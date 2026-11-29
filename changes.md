@@ -21,6 +21,7 @@
 
 ### Internal
 - Loadstone installer support: `loadstone-packages/` describes the game and the install, and each release now carries a `loadstone-release.json` (see `RELEASE-INSTRUCTIONS.md`).
+- Release tooling: `package-loadstone.sh` builds and validates `loadstone-release.json` on the Mac, and a `/release` Claude Code skill runs the whole release.
 
 ## v1.7.1
 

@@ -15,7 +15,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1 -Configuration Debug     # De
 
 **Note**: Run from the repo root. `-ExecutionPolicy Bypass` is required when running from bash.
 
-For release packaging, see `RELEASE-INSTRUCTIONS.md`.
+For release packaging, see `RELEASE-INSTRUCTIONS.md`; the `/release` skill (`.claude/skills/release/SKILL.md`) runs the whole release, and `package-loadstone.sh` (Mac) writes the Loadstone release manifest.
 
 ## Changelog
 

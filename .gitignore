@@ -19,12 +19,14 @@ game-source/
 # Log files
 *.log
 
-# Claude Code artifacts
-.claude/
+# Claude Code artifacts (the project skills under .claude/skills are tracked)
+.claude/*
+!.claude/skills/
 
 # Release packaging
 release-package/
 *.zip
+loadstone-release.json
 
 # Misc
 Against the Storm completed save/
