@@ -204,6 +204,19 @@
       ]
     }
   ],
+  "cleanupLegacy": [
+    "${gameDir}/BepInEx/plugins/ATSAccessibility/Tolk.dll",
+    "${gameDir}/BepInEx/plugins/ATSAccessibility/SAAPI64.dll",
+    "${gameDir}/BepInEx/plugins/ATSAccessibility/nvdaControllerClient64.dll",
+    "${gameDir}/nvdaControllerClient64.dll",
+    "${gameDir}/README.md",
+    "${gameDir}/tutorial.html",
+    "${gameDir}/tutorial.md",
+    "${gameDir}/LICENSE.txt",
+    "${gameDir}/LICENSE-BepInEx.txt",
+    "${gameDir}/LICENSE-Tolk.txt",
+    "${gameDir}/LICENSE-Prism.txt"
+  ],
   "userData": [
     "${gameDir}/BepInEx/config/com.accessibility.ats.cfg"
   ]
