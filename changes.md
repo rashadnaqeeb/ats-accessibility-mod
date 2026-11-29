@@ -14,6 +14,7 @@
 - Trade Routes and the Trader name the effect blocking them.
 - Destroying a production building warns that its stored goods will be lost.
 - The mod installs and updates through the Loadstone mod manager, which takes over a copy you extracted by hand.
+- When an update is out, the mod asks you to run the installer instead of opening the releases page.
 
 ## v1.7.1
 
