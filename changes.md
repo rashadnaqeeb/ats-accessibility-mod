@@ -2,15 +2,7 @@
 
 
 
-## Changes since v1.8.0
-
-### New features
-
-### Bug fixes
-
-### Internal
-
-## v1.8.0
+## Changes since v1.7.1
 
 ### New features
 - Traditional Chinese translation.
