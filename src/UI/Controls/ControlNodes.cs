@@ -100,8 +100,7 @@ namespace ATSAccessibility.UI.Controls {
 		// The enabled state a node says: the control can be used, or it is not shown at all. A
 		// control the game has just hidden is going away with the next render; until then it must
 		// not be read as "disabled". (A press on it is still refused, by Press.)
-		private static Func<bool> Usable(Component control)
-			=> () => !GraphBuilderControls.Shown(control) || Press.CanPress(control);
+		private static Func<bool> Usable(Component control) => () => Press.Usable(control);
 
 		private static Func<string> NameOf(Component control, Func<string> label) => label ?? (() => ControlLabels.Of(control));
 

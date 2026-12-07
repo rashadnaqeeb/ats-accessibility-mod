@@ -119,7 +119,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			Func<string> value = () => Loc.T("buildings.rainpunk.asked", new { level = Mathf.RoundToInt(engine.RequestedLevel) });
 			Action raise = () => { if (!Press.Left(gauge)) ControlNodes.Refuse(); };
 			Action lower = () => { if (!Press.Right(gauge)) ControlNodes.Refuse(); };
-			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(); else lower(); }, () => Press.CanPress(gauge));
+			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(); else lower(); }, () => Press.Usable(gauge));
 			node.OnActivate = raise;
 			node.OnSecondary = lower;
 			node.OnDetails = engine.usageTooltipTrigger != null ? Details.OfControl(engine.usageTooltipTrigger) : null;

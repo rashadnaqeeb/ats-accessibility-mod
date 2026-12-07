@@ -193,7 +193,8 @@ Reader(b, popup)                       // in a PopupScreen; or new ViewReader(b)
 All in `ATSAccessibility.UI.Controls`. The one-line methods already use them; you need them only for a node you build yourself.
 
 - `Press.Left(control)`, `Press.Right(control)`: a real pointer click through Unity's event system. Returns false when the control could not be used; then call `ControlNodes.Refuse()`, which says "Unavailable".
-- `Press.CanPress(control)`: shown, enabled, not blocked from above (the tutorial's locks), and its own gate open. Use it as a node's `enabled`.
+- `Press.CanPress(control)`: shown, enabled, not blocked from above (the tutorial's locks), and its own gate open.
+- `Press.Usable(control)`: what a node's `enabled` should be: `CanPress`, or the control is not shown at all. A control the game hides is going away with the next render and must not be read as "disabled" meanwhile. Combine your own conditions with it (`model.CanConstruct() && Press.Usable(slot.button)`).
 - `Press.Hold(chargedButton)`: for hold-to-confirm buttons.
 - `Set.Slider`, `Set.SliderStep`, `Set.Dropdown`, `Set.Toggle`, `Set.Text`: write through the Unity control so the game's listeners run.
 

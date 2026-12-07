@@ -128,7 +128,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			node.Announcements = new List<NodeAnnouncement> {
 				GraphNodes.LabelPart(name),
 				GraphNodes.ValuePart(value, live: false),
-				GraphNodes.DisabledPart(() => Press.CanPress(limit.minusButton) || Press.CanPress(limit.plusButton)),
+				GraphNodes.DisabledPart(() => Press.Usable(limit.minusButton) || Press.Usable(limit.plusButton)),
 			};
 			var afterStep = node.StateText;
 			node.StateText = () => _editFrame == Time.frameCount ? null : afterStep();
