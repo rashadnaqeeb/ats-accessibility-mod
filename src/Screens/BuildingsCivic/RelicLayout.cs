@@ -32,8 +32,9 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 	/// - Rewards, where they are not under an option: the reward sets to pick from, or rewards
 	///   that change with time.
 	/// - Workers (shared).
-	/// - The start button, whose text is the game's own and names what is missing; pressing it
-	///   while something is missing says the game's explanation. Cancel must be held.
+	/// - One line that is the start button (its text is the game's own and names what is
+	///   missing; pressing it while something is missing says the game's explanation), then
+	///   Cancel, which must be held, then "Completed".
 	/// - After solving: the reward goods waiting to be carried to the warehouse.
 	///
 	/// A goods reward and a waiting good can be moved up and down their list with Left and Right,
@@ -281,41 +282,51 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 
 		// ---- start and cancel ----
 
+		// One line for the whole life of the event, with one identity, so that focus stays on it
+		// and each change of its name is spoken:
+		// - Start, under the game's own text, which names what is missing. A press the game
+		//   refuses says the explanation from the button's tooltip.
+		// - Cancel, once started, which must be held.
+		// - "Completed" once the event is solved: most of the panel goes then, and this is how
+		//   a player waiting on the line hears it.
+		// The game hides Start at the press and shows Cancel, or resolves the event, a moment
+		// later; the line reads from the event's state, so it has no gap.
 		private static void Buttons(GraphBuilder b, RelicPanel panel) {
 			var relic = panel.current;
-			// The game writes what is missing on the button itself and explains it in the
-			// button's tooltip; a press it refuses says that explanation.
-			//
-			// Start and Cancel take each other's place, so they are one line with one identity:
-			// focus stays on it through the swap and the new name is spoken. The game shows
-			// Cancel a frame after the start; the line is already declared for that frame.
-			// When the event is solved both go and most of the panel with them: the same line
-			// then says so, which is how a player waiting on it hears that it finished.
-			NodeVtable node;
-			bool live = true;
-			if (relic.IsInvestigationFinished()) {
-				node = GraphNodes.Text(() => Loc.T("buildingscivic.relic.finished"));
-				// Not a second time when the press that solved it has just said so.
-				live = Time.unscaledTime - _saidSolved > SolvedEcho;
-			} else if (GraphBuilderControls.Shown(panel.startButton))
-				node = ControlNodes.Button(panel.startButton, () => panel.startButtonText.text)
-					.WithResult(() => {
-						if (!relic.IsInvestigationStarted()) return panel.GetButtonTooltipDesc();
-						if (!Instant(relic)) return Loc.T("buildingscivic.relic.started");
-						_saidSolved = Time.unscaledTime;
-						return Loc.T("buildingscivic.relic.finished");
-					})
-					.WithDetails(Details.OfControl(panel.buttonTooltipTrigger));
-			else if (GraphBuilderControls.Shown(panel.cancelButton) || relic.CanCancel())
-				node = ControlNodes.HoldButton(panel.cancelButton);
-			else return;
-			b.AddItem(BuildingNodes.Id(panel, "action"), live ? node.WithLiveName() : node);
-		}
+			var start = panel.startButton;
+			var cancel = panel.cancelButton;
+			Func<bool> solved = () => relic.IsInvestigationFinished() || (relic.IsInvestigationStarted() && Instant(relic));
+			Func<bool> starts = () => GraphBuilderControls.Shown(start);
+			Func<bool> cancels = () => GraphBuilderControls.Shown(cancel) || relic.CanCancel();
+			if (!solved() && !starts() && !cancels() && !relic.IsInvestigationStarted()) return;
 
-		// When a press of Start last said "Completed" (an event with nothing to wait for), so the
-		// line that turns to "Completed" a moment later does not say it again. Speech only.
-		private static float _saidSolved = float.NegativeInfinity;
-		private const float SolvedEcho = 3f;
+			// The cancel button's own text, also for the moment before the game shows it.
+			Func<string> cancelName = () => { var text = cancel.GetComponentInChildren<TMP_Text>(true); return text != null ? text.text : null; };
+			Func<string> name = () => solved() ? Loc.T("buildingscivic.relic.finished")
+				: starts() ? panel.startButtonText.text
+				: cancels() ? cancelName()
+				: Loc.T("buildingscivic.relic.started");
+			string result = null;
+			var node = GraphNodes.Button(name, () => {
+				result = null;
+				if (solved()) return;
+				if (starts()) {
+					if (!Press.Left(start)) { ControlNodes.Refuse(); return; }
+					result = !relic.IsInvestigationStarted() ? panel.GetButtonTooltipDesc()
+						: Instant(relic) ? Loc.T("buildingscivic.relic.finished")
+						: Spoken.Join(Loc.T("buildingscivic.relic.started"), relic.CanCancel() ? cancelName() : null);
+				} else if (cancels()) {
+					if (!Press.Hold(cancel)) ControlNodes.Refuse();
+					else result = Loc.T("common.press.hold");
+				}
+			}, () => solved() || (starts() ? Press.CanPress(start) : !GraphBuilderControls.Shown(cancel) || Press.CanPress(cancel)));
+			node.StateText = () => result;
+			node.OnDetails = () => {
+				if (starts()) Details.OpenControl(panel.buttonTooltipTrigger);
+				else Details.Open(relic);
+			};
+			b.AddItem(BuildingNodes.Id(panel, "action"), node.WithLiveName());
+		}
 
 		// Whether a started event has nothing left to wait for: the game resolves it on its next
 		// update, a moment after the press.
