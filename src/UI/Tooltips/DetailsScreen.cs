@@ -23,8 +23,12 @@ namespace ATSAccessibility.UI.Tooltips {
 		private DetailsDoc _doc;
 		private float _writtenAt;
 
-		public DetailsScreen(Action<DetailsDoc> source) {
+		/// <param name="written">The lines the source has just written, when the caller already
+		/// ran it to see what there is to open.</param>
+		public DetailsScreen(Action<DetailsDoc> source, DetailsDoc written = null) {
 			_source = source;
+			_doc = written;
+			_writtenAt = UnityEngine.Time.unscaledTime;
 		}
 
 		public override string Key => "overlay.details";

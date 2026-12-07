@@ -85,7 +85,7 @@ namespace ATSAccessibility.UI.Tooltips {
 				Tts.Speak(string.Join(". ", Spoken(doc)), interrupt: true);
 				return;
 			}
-			host.PushChild(new DetailsScreen(source));
+			host.PushChild(new DetailsScreen(source, doc));
 		}
 
 		/// <summary>Whether a thing has details.</summary>
