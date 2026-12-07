@@ -8,16 +8,14 @@ namespace ATSAccessibility.UI {
 	/// </summary>
 	public sealed class ElementAction {
 		public string Id { get; }
-		public Message Label { get; }
-		private readonly Action<object> _execute;
+		private readonly Action _execute;
 
-		public ElementAction(string id, Message label, Action<object> execute) {
+		public ElementAction(string id, Action execute) {
 			Id = id;
-			Label = label;
 			_execute = execute;
 		}
 
-		public void Execute(object args = null) => _execute?.Invoke(args);
+		public void Execute() => _execute?.Invoke();
 	}
 
 	/// <summary>Action ids the navigator maps keys to.</summary>

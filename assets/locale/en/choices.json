@@ -10,6 +10,8 @@
 	"choices.limit.title": "Choose cornerstone to remove",
 	"choices.limit.unmarked": "not selected",
 	"choices.limit.removed": "Removed {name}",
+	"_choices.limit.replaced": "At the cornerstone limit one cornerstone goes and the newly picked one takes its place.",
+	"choices.limit.replaced": "Removed {removed}. Picked: {picked}",
 	"choices.newcomers.title": "@GameUI_NewcomersPopup_Header Newcomers",
 	"_choices.newcomers.goods": "The goods a group of newcomers brings. {goods} is a list like \"10 Planks, 5 Berries\".",
 	"choices.newcomers.goods": "bringing {goods}",

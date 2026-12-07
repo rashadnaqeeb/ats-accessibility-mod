@@ -38,7 +38,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public override bool TakesTypedText => true;
 
 		public override IEnumerable<ElementAction> GetActions() {
-			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => {
+			yield return new ElementAction(ActionIds.Back, () => {
 				Close();
 				Tts.Speak(Loc.T("scanner.prompt.cancelled"), interrupt: true);
 			});

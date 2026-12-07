@@ -32,7 +32,6 @@ The two map screens and the seams the HUD, the scanner and the map tools build o
 - A stop that declares nothing this render is absent from the Tab order.
 - When every stop is empty while the HUD has the focus (the tutorial hides the HUD), the keyboard goes back to the map after a moment. "Map" is queued a second later, and dropped if anything covers the map or the game locks its input in the meantime (the game was clearing the screen for a view of its own).
 - On a return to the map from a screen that covered it, "Map" waits a quarter of a second and is dropped if anything covers the map, so a result popup that opens right after a menu closes is not preceded by it.
-- The placeholder stop disappears as soon as one real stop is registered.
 - A stop whose build throws loses one render and then sits out for two seconds, so the other stops keep working. It is logged.
 - Type-ahead is on in the HUD. Letters are map keys only while the map has the keyboard.
 - To send the player back to the map from a stop: `Navigation.Blur()`.
@@ -93,8 +92,6 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 - Keys: every map key is offered to the mode's `OnKey(actionKey)` before the map handles it. Return true to take it. So a mode can leave the arrows to the cursor and listen to `Cursor.Moved`, or take `SettlementMap.Actions.Up` and the rest over.
 - Keys that exist only in modes: `SettlementMap.Keys.RegisterModeKey("settlement.mode.rotate", labelKey).AddBinding(Key.R)`. They are live only while a mode is active and outrank map and menu keys on the same chord, so a mode can own Tab. Modes share them: register one per meaning, not one per mode. A mode key the active mode does not take (`OnKey` returns false) falls through to the map or menu key on that chord.
 - Escape goes to `OnCancel()`. Return true to stay in the mode; otherwise the mode ends as Cancelled.
-- `StillValid` is polled every frame while the map screen is the focused screen. Return false when the game has dropped the state the mode stands for. Under a popup it is not polled: check the game's state again in `OnKey` if it matters.
-- `Tick()` runs every frame while the map screen is the focused screen.
 - While a mode is active the player can still Tab into the HUD. The mode stays active and gets no keys there.
 
 ## Placement, moving, roads (`src/Map/Tools`)

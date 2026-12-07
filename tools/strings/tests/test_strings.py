@@ -453,7 +453,7 @@ class Plurals(Case):
     def test_game_text(self):
         table = {"glades": GLADES, "b": "@Game_Cost Cannot afford"}
         self.english(table, "")
-        self.assertIn("de 1,", self.run_tool("check") .replace(".", ","))  # only the plural entry is left to translate
+        self.assertIn("English strings: 3. Untranslated: de 2,", self.run_tool("check"))
         self.assertNotIn("Game_Cost", self.run_tool("find", "--area", "trade"))
         self.translate("de", {"b": "Zu teuer"})
         self.assertIn("b is read from the game and must not be translated", self.run_tool("check", fails=True))

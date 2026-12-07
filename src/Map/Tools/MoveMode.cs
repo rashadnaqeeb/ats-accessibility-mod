@@ -34,9 +34,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		/// <summary>"5 Planks": what moving the building costs.</summary>
 		public static string Cost(Building building) {
-			var cost = building.BuildingModel.movingCost.ToGood();
-			var good = Eremite.MB.Settings.GetGood(cost.name);
-			return GameData.Amount(cost.amount, good != null ? good.displayName.Text : cost.name);
+			return UI.Controls.Spoken.Good(building.BuildingModel.movingCost.ToGood());
 		}
 
 		protected override void Started() {

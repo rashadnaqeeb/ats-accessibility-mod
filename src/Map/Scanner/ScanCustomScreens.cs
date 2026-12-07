@@ -22,7 +22,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public override bool IsModWindow => true;
 
 		public override IEnumerable<ElementAction> GetActions() {
-			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => ParentScreen?.RemoveChild(this));
+			yield return new ElementAction(ActionIds.Back, () => ParentScreen?.RemoveChild(this));
 		}
 
 		public override void Build(GraphBuilder b) {
@@ -60,7 +60,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public override bool IsModWindow => true;
 
 		public override IEnumerable<ElementAction> GetActions() {
-			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => Close());
+			yield return new ElementAction(ActionIds.Back, () => Close());
 		}
 
 		private void Close() => ParentScreen?.RemoveChild(this);

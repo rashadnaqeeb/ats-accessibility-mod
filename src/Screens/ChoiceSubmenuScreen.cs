@@ -45,7 +45,7 @@ namespace ATSAccessibility.Screens {
 
 		public override IEnumerable<ElementAction> GetActions() {
 			// Back closes the list without changing the value.
-			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => Close());
+			yield return new ElementAction(ActionIds.Back, () => Close());
 		}
 
 		private void Close() => ParentScreen?.RemoveChild(this);
