@@ -1,0 +1,13 @@
+{
+  "buildingsservice.section.services": "Servicios",
+  "buildingsservice.section.happiness": "Felicidad",
+  "buildingsservice.section.needs": "Necesidades",
+  "buildingsservice.section.bait": "Cebo",
+  "buildingsservice.section.goods": "Bienes",
+  "buildingsservice.section.haulers": "Porteadores",
+  "buildingsservice.house.locked": "Bloqueado",
+  "buildingsservice.effect.active": "activo",
+  "buildingsservice.effect.workers": "requiere {workers} trabajadores",
+  "buildingsservice.goods.minimum_value": "reserva {amount}",
+  "buildingsservice.goods.tracked": "En seguimiento"
+}

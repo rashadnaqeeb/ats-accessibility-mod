@@ -106,13 +106,13 @@ States: done (tested in the game), untested (registered, not yet tested), open (
   - HearthPanel: S6, open
   - RelicPanel (glade events): S6, open
   - PortPanel: S6, open
-  - StoragePanel: S7, open
-  - ShrinePanel: S7, open
-  - InstitutionPanel: S7, open
-  - HousePanel: S7, open
-  - PoroPanel: S7, open
-  - HydrantPanel (adds S1's shared BlightFuelPanel section): S7, open
-  - FishingHutPanel (adds BaitPanel and NearbyLakesPanel to S1's sections): S7, open
+  - StoragePanel: S7, done
+  - ShrinePanel: S7, done
+  - InstitutionPanel: S7, done
+  - HousePanel: S7, done
+  - PoroPanel: S7, done
+  - HydrantPanel (adds S1's shared BlightFuelPanel section): S7, done
+  - FishingHutPanel (adds BaitPanel and NearbyLakesPanel to S1's sections): S7, done
   - VillagerPanel: S2, open
   - AutomatonPanel: S2, open
   - DepositPanel: S2, open
