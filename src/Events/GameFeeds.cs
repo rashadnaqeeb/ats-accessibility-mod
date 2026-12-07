@@ -27,7 +27,14 @@ namespace ATSAccessibility.Events {
 	/// waiting), the alert is spoken under that event's switch;</item>
 	/// <item>the plague alert is spoken under the plague event;</item>
 	/// <item>news of a lost villager and of the main hearth going out: their own events;</item>
-	/// <item>news of a reward chase is taken by the reward chase event.</item>
+	/// <item>news of a reward chase is taken by the reward chase event;</item>
+	/// <item>the game's "paused" news, published when one of its autopause options stops the
+	/// game, is not a line of its own when the mod says the same moment (a season, a glade,
+	/// newcomers, the trader) or the game has other news of it: its words are wrapped around that
+	/// line, "paused: Dangerous glade revealed: ...". With nothing else to say it, it is spoken as
+	/// it is;</item>
+	/// <item>a glade event growing worse and blight cysts spawning stay silent when the game
+	/// published news in the same moment: the news is the game's line for it.</item>
 	/// </list>
 	/// </summary>
 	internal static class GameFeeds {
@@ -41,13 +48,34 @@ namespace ATSAccessibility.Events {
 
 		// Events that have spoken and whose alert is still to come: how many times each.
 		private static readonly Dictionary<EventDef, int> _said = new Dictionary<EventDef, int>();
-		// News published and not spoken yet, each with the frame it came in: an event the game
-		// raises right after publishing may take it.
-		private static readonly List<KeyValuePair<News, int>> _fresh = new List<KeyValuePair<News, int>>();
+		/// <summary>The game's text key for its autopause news: a format that wraps the reason.</summary>
+		private const string PauseKey = "GameAlerts_AutoPause_Prefix";
+
+		// News published and not spoken yet: an event the game raises right after publishing may
+		// take it, and the game's "paused" notice may be wrapped around it.
+		private sealed class Fresh {
+			public News News;
+			public int Frame;
+			public string Text;
+			public bool Pause;
+		}
+
+		private static readonly List<Fresh> _fresh = new List<Fresh>();
+		// A line of the mod's from this frame that the game may still publish its pause for.
+		private static EventLine _pausable;
+		private static int _pausableFrame = -1;
+		private static EventDef _news;
+
+		/// <summary>The frame and the moment the game last published news that is spoken as news.</summary>
+		public static int LastNewsFrame { get; private set; } = -1;
+		public static double LastNewsAt { get; private set; } = double.MinValue;
+
+		/// <summary>Whether the player hears the game's news at all.</summary>
+		public static bool NewsEnabled => GameEvents.Enabled(_news);
 
 		public static void Register() {
 			GameEvents.Settlement("alerts", "game", "events.setting.alerts", Alerts, priority: 10, repeatSeconds: 60);
-			GameEvents.Settlement("news", "game", "events.setting.news", News, priority: 10, repeatSeconds: 5);
+			_news = GameEvents.Settlement("news", "game", "events.setting.news", News, priority: 10, repeatSeconds: 5);
 		}
 
 		// ---- alerts ----
@@ -158,15 +186,53 @@ namespace ATSAccessibility.Events {
 		/// raising right after: the event says it and the news feed does not. Null when the game
 		/// published none.</summary>
 		public static News TakeNewsOfThisFrame() {
-			if (_fresh.Count == 0) return null;
-			var last = _fresh[_fresh.Count - 1];
-			if (last.Value != Time.frameCount) return null;
-			_fresh.RemoveAt(_fresh.Count - 1);
-			return last.Key;
+			for (int i = _fresh.Count - 1; i >= 0; i--) {
+				if (_fresh[i].Frame != Time.frameCount) break;
+				if (_fresh[i].Pause) continue;
+				var news = _fresh[i].News;
+				_fresh.RemoveAt(i);
+				return news;
+			}
+			return null;
+		}
+
+		/// <summary>A line of the mod's for a moment the game may autopause at (a season, a glade,
+		/// newcomers, the trader arriving). The game publishes its "paused" news in the same call,
+		/// before or after the mod hears of the moment: either way the notice is wrapped around
+		/// this line and is no line of its own.</summary>
+		public static void MayPause(EventLine line) {
+			if (line == null) return;
+			for (int i = _fresh.Count - 1; i >= 0; i--) {
+				if (_fresh[i].Frame != Time.frameCount) break;
+				if (!_fresh[i].Pause) continue;
+				_fresh.RemoveAt(i);
+				line.Text = Paused(line.Text);
+				return;
+			}
+			_pausable = line;
+			_pausableFrame = Time.frameCount;
+		}
+
+		// The game's notice with another line in place of its own reason.
+		private static string Paused(string text) => SettlementEvents.GameText(PauseKey, text);
+
+		// The autopause news is the prefix format around one of the game's reasons, and points nowhere.
+		private static bool IsPause(News news) {
+			if (news.broadcaster != null) return false;
+			string format = MB.TextsService.GetLocaText(PauseKey);
+			int hole = format.IndexOf("{0}", System.StringComparison.Ordinal);
+			if (hole < 0) return false;
+			string head = format.Substring(0, hole), tail = format.Substring(hole + 3);
+			return head.Length + tail.Length > 0 && news.content.Length > head.Length + tail.Length
+				&& news.content.StartsWith(head, System.StringComparison.Ordinal)
+				&& news.content.EndsWith(tail, System.StringComparison.Ordinal);
 		}
 
 		private static void News(EventScope e) {
 			_fresh.Clear();
+			_pausable = null;
+			LastNewsFrame = -1;
+			LastNewsAt = double.MinValue;
 			HashSet<News> seen = null;
 			e.On(GameMB.NewsService.News, list => {
 				// The list as it is when the settlement loads is not news.
@@ -178,12 +244,34 @@ namespace ATSAccessibility.Events {
 					if (news == null || !seen.Add(news) || string.IsNullOrEmpty(news.content)) continue;
 					// Asked now: on the next frame the lost villager is gone from the list.
 					if (SaidByItsOwnEvent(news)) continue;
+					int frame = Time.frameCount;
+					var entry = new Fresh { News = news, Frame = frame, Text = news.content, Pause = IsPause(news) };
+					if (entry.Pause) {
+						// One moment, one line: the notice goes around the line that says the moment.
+						if (_pausable != null && _pausableFrame == frame) {
+							_pausable.Text = Paused(_pausable.Text);
+							_pausable = null;
+							continue;
+						}
+						var other = _fresh.LastOrDefault(fresh => fresh.Frame == frame && !fresh.Pause);
+						if (other != null) {
+							other.Text = Paused(other.Text);
+							continue;
+						}
+					} else {
+						var pause = _fresh.LastOrDefault(fresh => fresh.Frame == frame && fresh.Pause);
+						if (pause != null) {
+							_fresh.Remove(pause);
+							entry.Text = Paused(entry.Text);
+						}
+						LastNewsFrame = frame;
+						LastNewsAt = Time.unscaledTimeAsDouble;
+					}
 					// Spoken on the next frame, unless an event the game raises after it takes it.
-					var entry = new KeyValuePair<News, int>(news, Time.frameCount);
 					_fresh.Add(entry);
 					Vector2Int? place = PlaceOf(news.broadcaster);
 					e.Defer(() => {
-						if (_fresh.Remove(entry)) e.Say(news.content, place, news.description);
+						if (_fresh.Remove(entry)) e.Say(entry.Text, place, news.description);
 					});
 				}
 				seen.IntersectWith(list);

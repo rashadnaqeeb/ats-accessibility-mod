@@ -56,8 +56,9 @@ namespace ATSAccessibility.Events.Core {
 	public sealed class EventLine {
 		public EventDef Event { get; }
 
-		/// <summary>The spoken text, already localized.</summary>
-		public string Text { get; }
+		/// <summary>The spoken text, already localized. It can still be changed while the line
+		/// waits to be spoken (the game's "paused" notice wrapped around it).</summary>
+		public string Text { get; set; }
 
 		/// <summary>More about it, kept in the history after the text and not spoken when it
 		/// happens (a news item's tooltip).</summary>

@@ -63,7 +63,7 @@ namespace ATSAccessibility.Events {
 			// The game's own name of the season. The year, raised just before the first season of
 			// it, comes first.
 			GameEvents.Settlement("season", "time", "events.setting.season", e =>
-				e.On(GameMB.CalendarService.OnSeasonChanged, season => e.Say(season.Localize())));
+				e.On(GameMB.CalendarService.OnSeasonChanged, season => GameFeeds.MayPause(e.Say(season.Localize()))));
 		}
 
 		// ---- villagers ----
@@ -72,7 +72,7 @@ namespace ATSAccessibility.Events {
 			Newcomers = GameEvents.Settlement("newcomers", "villagers", "events.setting.newcomers", e =>
 				e.On(GameMB.NewcomersService.OnNewcomersArrival, _ => {
 					GameFeeds.Said(Newcomers);
-					e.Say(MB.Settings.monitorsConfig.newcomersAlert.Text);
+					GameFeeds.MayPause(e.Say(MB.Settings.monitorsConfig.newcomersAlert.Text));
 				}));
 
 			// Death, leaving and exile, in the game's words ("Beaver (Woodcutter) has died"), with
@@ -153,7 +153,7 @@ namespace ATSAccessibility.Events {
 			TraderArrived = GameEvents.Settlement("trader_arrived", "trade", "events.setting.trader_arrived", e => {
 				e.On(GameMB.TradeService.OnTraderArrived, visit => {
 					GameFeeds.Said(TraderArrived);
-					e.Say(GameText(MB.Settings.monitorsConfig.traderAlert.key, TraderName(visit)), TradingPost());
+					GameFeeds.MayPause(e.Say(GameText(MB.Settings.monitorsConfig.traderAlert.key, TraderName(visit)), TradingPost()));
 				});
 				e.On(GameMB.TradeService.OnExtraTraderAdded, visit => {
 					GameFeeds.Said(TraderArrived);
@@ -207,7 +207,7 @@ namespace ATSAccessibility.Events {
 						: Loc.T("events.glade.revealed");
 					string contents = string.Join(", ", glade.relics.Select(relic => MB.Settings.GetRelic(relic.name).displayName.Text));
 					if (contents.Length > 0) text = WithDetail(text, contents);
-					e.Say(text, GameMB.GladesService.GetCenterField(glade));
+					GameFeeds.MayPause(e.Say(text, GameMB.GladesService.GetCenterField(glade)));
 				}));
 
 			GameEvents.Settlement("relic_resolved", "glades", "events.setting.relic_resolved", e =>
@@ -218,28 +218,44 @@ namespace ATSAccessibility.Events {
 			// it: its panel only shows the countdown. So the tiers are watched.
 			GameEvents.Settlement("relic_threat", "glades", "events.setting.relic_threat", e => {
 				var known = new Dictionary<int, KeyValuePair<int, int>>();
+				// Lines held back: the effects a tier applies often publish news themselves ("A
+				// Blood Flower appeared nearby!"), up to a second or so after the tier changed.
+				// That news is then the game's line for it. Each line waits; news published since
+				// just before the change drops it.
+				var held = new List<KeyValuePair<double, System.Action>>();
 				bool first = true;
-				e.Every(1, () => {
+				double lastLook = UnityEngine.Time.unscaledTimeAsDouble;
+				e.Every(0.25, () => {
+					double now = UnityEngine.Time.unscaledTimeAsDouble;
+					for (int i = held.Count - 1; i >= 0; i--) {
+						double since = held[i].Key;
+						if (GameFeeds.NewsEnabled && GameFeeds.LastNewsAt >= since) held.RemoveAt(i);
+						else if (now - since >= RelicNewsWait) { held[i].Value(); held.RemoveAt(i); }
+					}
+					double changedAfter = lastLook;
+					lastLook = now;
 					var live = new HashSet<int>();
 					foreach (var relic in GameMB.BuildingsService.Relics.Values) {
 						if (!relic.model.hasDynamicEffects) continue;
 						live.Add(relic.Id);
-						var now = new KeyValuePair<int, int>(relic.state.currentDynamicEffect, relic.state.continuousTicks);
+						var state = new KeyValuePair<int, int>(relic.state.currentDynamicEffect, relic.state.continuousTicks);
 						bool seen = known.TryGetValue(relic.Id, out var before);
-						known[relic.Id] = now;
+						known[relic.Id] = state;
 						// A relic first seen (the glade just opened, or the save just loaded) is a baseline.
 						if (first || !seen || relic.state.investigationFinished) continue;
 						// A continuous last tier is applied again and again: the game steps the
 						// index back and counts the tick.
-						int tier = now.Value > before.Value ? now.Key + 1 : now.Key > before.Key ? now.Key : -1;
+						int tier = state.Value > before.Value ? state.Key + 1 : state.Key > before.Key ? state.Key : -1;
 						if (tier < 0 || tier >= relic.model.effectsTiers.Length) continue;
 						// An effect is often named after the event itself: only the other names add anything.
 						string effects = string.Join(", ", relic.model.effectsTiers[tier].effect
 							.Select(effect => effect.DisplayName)
 							.Where(name => !string.IsNullOrEmpty(name) && name != relic.DisplayName).Distinct());
-						e.Say(effects.Length > 0
+						string text = effects.Length > 0
 							? Loc.T("events.relic.threat", new { relic = relic.DisplayName, effects })
-							: Loc.T("events.relic.threat.bare", new { relic = relic.DisplayName }), relic.Field);
+							: Loc.T("events.relic.threat.bare", new { relic = relic.DisplayName });
+						var place = relic.Field;
+						held.Add(new KeyValuePair<double, System.Action>(changedAfter, () => e.Say(text, place)));
 					}
 					first = false;
 					foreach (int gone in known.Keys.Where(id => !live.Contains(id)).ToList()) known.Remove(gone);
@@ -285,6 +301,11 @@ namespace ATSAccessibility.Events {
 				known = places.Count;
 			});
 		}
+
+		// How long a glade event's threat line waits for the game's own news of it, in seconds
+		// from just before the tier changed. The game was heard publishing it up to a second
+		// after the change.
+		private const double RelicNewsWait = 2;
 
 		// ---- buildings ----
 
@@ -412,14 +433,20 @@ namespace ATSAccessibility.Events {
 			});
 
 			// Off by default: cysts come one by one all through a storm. The game's own blight
-			// alert says when they have become a danger.
+			// alert says when they have become a danger. Cysts an effect spawns come with news of
+			// the game's own, in the same frame: then the news is the line.
 			GameEvents.Settlement("blight_cyst", "threats", "events.setting.blight_cyst", e =>
 				e.On(GameMB.GameBlackboardService.OnBlightCystSpawned, cyst => {
 					var building = cyst.GetComponentInParent<Building>();
-					e.Say(building == null
+					string text = building == null
 						? Loc.T("events.blight.cyst")
-						: Loc.T("events.blight.cyst.on", new { building = building.DisplayName }),
-						building != null ? building.Field : cyst.transform.position.ToGrid());
+						: Loc.T("events.blight.cyst.on", new { building = building.DisplayName });
+					Vector2Int place = building != null ? building.Field : cyst.transform.position.ToGrid();
+					int frame = UnityEngine.Time.frameCount;
+					e.Defer(() => {
+						if (GameFeeds.NewsEnabled && GameFeeds.LastNewsFrame == frame) return;
+						e.Say(text, place);
+					});
 				}), on: false);
 		}
 

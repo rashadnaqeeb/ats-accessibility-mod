@@ -327,8 +327,7 @@ namespace ATSAccessibility.UI {
 						var after = _graph.CurrentNode?.Vtable;
 						var line = after?.SecondaryText ?? after?.StateText;
 						if (line != null) {
-							Speak(line(), interrupt: true);
-							_live.Rebaseline(); // the change was just spoken synchronously
+							Answered(_graph.CurrentNode, line());
 						}
 					}
 					return true;
@@ -501,6 +500,13 @@ namespace ATSAccessibility.UI {
 
 		// Run the focused node's vtable activation; speak its StateText as immediate feedback when it
 		// declares one, and rebaseline the live watch so the same change isn't spoken twice.
+		// Speak a press's answer, and tell the live watch it was answered: the change was just said.
+		private void Answered(GraphNode node, string text) {
+			Speak(text, interrupt: true);
+			_live.Rebaseline();
+			if (node != null && !string.IsNullOrEmpty(text)) _live.Answered(node.Id, UnityEngine.Time.unscaledTime);
+		}
+
 		private bool VtableActivate() {
 			var node = _graph.CurrentNode;
 			if (node?.Vtable.OnActivate == null) return false;
@@ -509,8 +515,7 @@ namespace ATSAccessibility.UI {
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
 			if (st != null) {
-				Speak(st(), interrupt: true);
-				_live.Rebaseline(); // the change was just spoken synchronously
+				Answered(node, st());
 			}
 			return true;
 		}
@@ -522,8 +527,7 @@ namespace ATSAccessibility.UI {
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
 			if (st != null) {
-				Speak(st(), interrupt: true);
-				_live.Rebaseline(); // the change was just spoken synchronously
+				Answered(node, st());
 			}
 			return true;
 		}

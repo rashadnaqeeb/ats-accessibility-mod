@@ -49,10 +49,11 @@ namespace ATSAccessibility.Tests {
 		[Fact]
 		public void An_event_switched_off_is_neither_spoken_nor_kept() {
 			_off.Add("glade");
-			Raise(Glade, "Glade revealed", 0);
+			Assert.False(_pipeline.Raise(new EventLine(Glade, "Glade revealed"), 0));
+			Assert.True(_pipeline.Raise(new EventLine(Good, "kept"), 0));
 			_pipeline.Flush(1);
-			Assert.Empty(_spoken);
-			Assert.Empty(_kept);
+			Assert.Equal(new[] { "kept" }, _spoken);
+			Assert.Single(_kept);
 		}
 
 		[Fact]
@@ -167,6 +168,16 @@ namespace ATSAccessibility.Tests {
 			Raise(Alert, "Low food", 2);
 			_pipeline.Flush(2);
 			Assert.Equal(new[] { "Low food" }, _spoken);
+		}
+
+		[Fact]
+		public void A_waiting_line_can_still_be_reworded() {
+			var line = new EventLine(Glade, "Glade revealed");
+			_pipeline.Raise(line, 0);
+			line.Text = "Paused: Glade revealed";
+			_pipeline.Flush(1);
+			Assert.Equal(new[] { "Paused: Glade revealed" }, _spoken);
+			Assert.Equal("Paused: Glade revealed", Assert.Single(_kept).Key);
 		}
 
 		[Fact]

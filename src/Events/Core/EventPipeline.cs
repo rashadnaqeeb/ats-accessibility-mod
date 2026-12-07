@@ -40,12 +40,13 @@ namespace ATSAccessibility.Events.Core {
 		public int PendingCount => _pending.Count;
 
 		/// <summary>Take a line. <paramref name="now"/> is any clock in seconds that does not stop
-		/// with the game's pause.</summary>
-		public void Raise(EventLine line, double now) {
-			if (line == null || line.Event == null || string.IsNullOrEmpty(line.Text)) return;
-			if (!Enabled(line.Event)) return;
+		/// with the game's pause. False when the line was dropped (its switch is off).</summary>
+		public bool Raise(EventLine line, double now) {
+			if (line == null || line.Event == null || string.IsNullOrEmpty(line.Text)) return false;
+			if (!Enabled(line.Event)) return false;
 			if (_pending.Count == 0) _batchStart = now;
 			_pending.Add(line);
+			return true;
 		}
 
 		/// <summary>Speak what has waited long enough. Call every frame.</summary>

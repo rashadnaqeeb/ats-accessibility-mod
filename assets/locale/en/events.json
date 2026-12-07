@@ -44,7 +44,9 @@
 	"events.setting.good_discovered": "Good discovered",
 	"events.setting.alerts": "Game alerts",
 	"events.setting.news": "Game news",
+	"events.setting.new_cycle": "New cycle",
 	"events.setting.world_calendar": "Cycle calendar changed",
+	"events.setting.trial_complete": "Queen's Hand trial complete",
 
 	"_events.repeated": "Several identical events at once: the line, then how many.",
 	"events.repeated": "{text} x{count}",
@@ -91,7 +93,6 @@
 	"events.good.discovered": "New good discovered: {good}",
 	"_events.alerts.standing": "The game's alerts that already stand when a save is loaded, as one line.",
 	"events.alerts.standing": "Alerts: {list}",
-	"events.world.calendar": "Cycle year {year} of {years}",
 
 	"events.history": "Events",
 	"events.history.no_place": "No location",

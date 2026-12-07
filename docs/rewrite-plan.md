@@ -273,3 +273,11 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Wave 3 milestone, 2026-12-07: T1 passed the repeat fix at 8785db8 (3 of 3 loads). The owner's real copy refreshed with the Release build of `rewrite` at d2deeac (same code as 8785db8). Then K1 (d0a53ca) and W1 (273e56f) were merged; T1 has K1's run queued.
 - HUD freeze cause, from T1: `HudViews` searches the whole scene once per view class, about 20 searches of 38 ms in one frame. With S3.
 - Orchestrator model switched by the owner to Opus 5.5 on 2026-12-07 evening; commits here now carry its attribution line.
+- W1 c38b766 merged. Open for W1: re-check of the tracked deeds stop (T1 request 5), then settle. The ironman ending's click area is inside the city view: W2's, in the Citadel screen (W2 told).
+- E1 merged at 0a8a376: one line per moment, new-cycle event, Queen's Hand trial banner. T1's retest queued; the banner is in W2's won-trial test. Settle E1 after the retest.
+- K1 merged at a943f65 (two regressions from d0a53ca fixed; T1 recheck queued).
+- K3 c0d3ba2 merged (an emptied HUD gives the keyboard back to the map, passed by T1) and K3 settled. "glade-small" is not a raw key: it is the old mod's own wording, kept.
+- E1 013fdd5 merged; its earlier fixes and the new-cycle event passed T1. One short retest queued (368992a), then settle.
+- S3's HUD freeze fix merged (first Tab from 0.78 seconds to one frame, passed by T1); S3 settled. For R2: look for other scene searches (`FindObjectOfType`) on a key press or per frame.
+- W1 finished and settled: the deeds stop passed. Not tested: a locked difficulty, a sealed-forest field, the Twitch poll, the demo picker, type-ahead off during the cycle's end.
+- Owner requirement, 2026-12-07: the old mod's race of popups when a settlement ends with a level up (it got stuck waiting to read the rewards, on the way to and on the world map) must be gone in the final mod. The new `LevelUpScreen` and `RewardsScreen` (W2) read live and wait for nothing. W2 must prove it in the real flow: two levels at once over the result screen, impatient keys, rewards arriving during the world map's loading with another popup due, more experience while the popup is open, and the first world tour. R3 repeats it in its play-through. Do not call the rewrite done without T1's pass on this.

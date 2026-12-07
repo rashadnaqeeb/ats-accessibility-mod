@@ -150,6 +150,21 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void AShapeChangeThatAnswersAPressIsNotReadAgain()
+        {
+            // "Created #3" was spoken for the press; the slot then turns into the new profile.
+            var c = Make();
+            var watch = new LiveWatch();
+            watch.Poll(c.Node, 0f);
+            watch.Answered(c.Node.Id, 1f);
+            c.Node.Vtable = new NodeVtable
+            {
+                Announcements = new List<NodeAnnouncement> { new NodeAnnouncement(() => "#3, 07 Dec", kind: AnnouncementKinds.Label) },
+            };
+            Assert.Null(watch.Poll(c.Node, 1.3f));
+        }
+
+        [Fact]
         public void ANodeThatGainsASilentPartSaysNothing()
         {
             var c = Make();

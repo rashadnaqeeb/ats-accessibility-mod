@@ -107,7 +107,9 @@ namespace ATSAccessibility.Screens {
 			// Once the focused screen has built its content (some build lazily in OnUpdate),
 			// make sure something is focused. No-op when focus already exists or the screen is meant to start
 			// unfocused (the map). Also announces focus changes and watches live values.
-			ATSAccessibility.UI.Navigation.EnsureFocus();
+			// In a held frame a focused screen whose view has gone is not watched either: its controls
+			// are going away with it, and "disabled" must not be read for them.
+			if (!held || cur != null) ATSAccessibility.UI.Navigation.EnsureFocus();
 		}
 
 		/// <summary>Active screens, ordered bottom (low layer) to top (high layer). The sort is stable,
