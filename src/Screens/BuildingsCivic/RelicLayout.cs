@@ -49,10 +49,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		public static void Register() {
 			BuildingSections.For<RelicPanel>((sections, panel) => {
 				if (panel.current == null) return;
-				sections.Add("relic.state", First - 5, null, b => {
-					// The panel empties when the event is solved; this line says why.
-					if (panel.current.IsInvestigationFinished()) b.Line(panel, "solved", () => Loc.T("buildingscivic.relic.finished"));
-				});
 				sections.Add("relic.threats", First, "buildingscivic.relic.section.threats", b => Threats(b, panel.effects), panel.effects);
 				sections.Add("relic.decision", First + 10, "buildingscivic.relic.section.decision", b => Decision(b, panel));
 				sections.Add("relic.requirements", First + 20, "buildingscivic.relic.section.requirements", b => Requirements(b, panel), panel.progress);
@@ -293,17 +289,33 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			// Start and Cancel take each other's place, so they are one line with one identity:
 			// focus stays on it through the swap and the new name is spoken. The game shows
 			// Cancel a frame after the start; the line is already declared for that frame.
+			// When the event is solved both go and most of the panel with them: the same line
+			// then says so, which is how a player waiting on it hears that it finished.
 			NodeVtable node;
-			if (GraphBuilderControls.Shown(panel.startButton))
+			bool live = true;
+			if (relic.IsInvestigationFinished()) {
+				node = GraphNodes.Text(() => Loc.T("buildingscivic.relic.finished"));
+				// Not a second time when the press that solved it has just said so.
+				live = Time.unscaledTime - _saidSolved > SolvedEcho;
+			} else if (GraphBuilderControls.Shown(panel.startButton))
 				node = ControlNodes.Button(panel.startButton, () => panel.startButtonText.text)
-					.WithResult(() => !relic.IsInvestigationStarted() ? panel.GetButtonTooltipDesc()
-						: Loc.T(Instant(relic) ? "buildingscivic.relic.finished" : "buildingscivic.relic.started"))
+					.WithResult(() => {
+						if (!relic.IsInvestigationStarted()) return panel.GetButtonTooltipDesc();
+						if (!Instant(relic)) return Loc.T("buildingscivic.relic.started");
+						_saidSolved = Time.unscaledTime;
+						return Loc.T("buildingscivic.relic.finished");
+					})
 					.WithDetails(Details.OfControl(panel.buttonTooltipTrigger));
 			else if (GraphBuilderControls.Shown(panel.cancelButton) || relic.CanCancel())
 				node = ControlNodes.HoldButton(panel.cancelButton);
 			else return;
-			b.AddItem(BuildingNodes.Id(panel, "action"), node.WithLiveName());
+			b.AddItem(BuildingNodes.Id(panel, "action"), live ? node.WithLiveName() : node);
 		}
+
+		// When a press of Start last said "Completed" (an event with nothing to wait for), so the
+		// line that turns to "Completed" a moment later does not say it again. Speech only.
+		private static float _saidSolved = float.NegativeInfinity;
+		private const float SolvedEcho = 3f;
 
 		// Whether a started event has nothing left to wait for: the game resolves it on its next
 		// update, a moment after the press.
