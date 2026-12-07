@@ -8,9 +8,9 @@ namespace ATSAccessibility.Speech {
 	/// neither managed COM activation (Activator.CreateInstance on a ProgID type throws
 	/// "Unmanaged activation is not supported") nor __ComObject late binding - but plain P/Invoke and
 	/// Marshal.GetDelegateForFunctionPointer work everywhere. Supports exactly what driving SAPI's
-	/// automation objects needs: name-to-DISPID lookup, property get/put/putref, method calls, and
-	/// VARIANT payloads of int / bool / string / IDispatch / byte-array (SAFEARRAY). Ported from
-	/// wotr-access by way of brante-access.
+	/// voice needs: name-to-DISPID lookup, property get and put, method calls, VARIANT arguments of
+	/// int, bool and string, and results that may also be another IDispatch. Ported from wotr-access
+	/// by way of brante-access.
 	/// </summary>
 	internal sealed class ComDispatch : IDisposable {
 		// ---- ole32 / oleaut32 ----
@@ -27,28 +27,12 @@ namespace ATSAccessibility.Speech {
 		[DllImport("oleaut32.dll")]
 		private static extern void SysFreeString(IntPtr bstr);
 
-		[DllImport("oleaut32.dll")]
-		private static extern int SafeArrayGetLBound(IntPtr sa, uint dim, out int bound);
-
-		[DllImport("oleaut32.dll")]
-		private static extern int SafeArrayGetUBound(IntPtr sa, uint dim, out int bound);
-
-		[DllImport("oleaut32.dll")]
-		private static extern int SafeArrayAccessData(IntPtr sa, out IntPtr data);
-
-		[DllImport("oleaut32.dll")]
-		private static extern int SafeArrayUnaccessData(IntPtr sa);
-
-		[DllImport("oleaut32.dll")]
-		private static extern int SafeArrayDestroy(IntPtr sa);
-
 		private const uint CLSCTX_INPROC_SERVER = 1;
 		private const uint COINIT_APARTMENTTHREADED = 2;
 		private const int DISPID_PROPERTYPUT = -3;
 		private const ushort DISPATCH_METHOD = 1;
 		private const ushort DISPATCH_PROPERTYGET = 2;
 		private const ushort DISPATCH_PROPERTYPUT = 4;
-		private const ushort DISPATCH_PROPERTYPUTREF = 8;
 
 		// VARIANT type tags we handle.
 		private const ushort VT_EMPTY = 0;
@@ -57,9 +41,6 @@ namespace ATSAccessibility.Speech {
 		private const ushort VT_BSTR = 8;
 		private const ushort VT_DISPATCH = 9;
 		private const ushort VT_BOOL = 11;
-		private const ushort VT_UNKNOWN = 13;
-		private const ushort VT_UI1 = 17;
-		private const ushort VT_ARRAY = 0x2000;
 
 		private const int VariantSize = 24; // x64 VARIANT: 8-byte header + 16-byte payload union
 		private static Guid IID_IDispatch = new Guid("00020400-0000-0000-C000-000000000046");
@@ -118,8 +99,6 @@ namespace ATSAccessibility.Speech {
 
 		public object Get(string name) => InvokeMember(name, DISPATCH_PROPERTYGET, null, true);
 		public void Set(string name, object value) => InvokeMember(name, DISPATCH_PROPERTYPUT, new[] { value }, false);
-		/// <summary>Property put BY REFERENCE - required for object-valued SAPI properties (Voice, AudioOutputStream).</summary>
-		public void SetRef(string name, ComDispatch value) => InvokeMember(name, DISPATCH_PROPERTYPUTREF, new object[] { value }, false);
 		public object Call(string name, params object[] args) => InvokeMember(name, DISPATCH_METHOD, args, true);
 
 		private object InvokeMember(string name, ushort flags, object[] args, bool wantResult) {
@@ -135,7 +114,7 @@ namespace ATSAccessibility.Speech {
 						WriteVariant(argMem + VariantSize * (argCount - 1 - i), args[i], bstrs);
 				}
 				var dp = new DISPPARAMS { rgvarg = argMem, cArgs = (uint)argCount };
-				if ((flags & (DISPATCH_PROPERTYPUT | DISPATCH_PROPERTYPUTREF)) != 0) {
+				if (flags == DISPATCH_PROPERTYPUT) {
 					namedMem = Marshal.AllocCoTaskMem(4);
 					Marshal.WriteInt32(namedMem, DISPID_PROPERTYPUT);
 					dp.rgdispidNamedArgs = namedMem;
@@ -195,17 +174,13 @@ namespace ATSAccessibility.Speech {
 					Marshal.WriteInt16(p, 0, (short)VT_BSTR);
 					Marshal.WriteIntPtr(p, 8, bstr);
 					break;
-				case ComDispatch d:
-					Marshal.WriteInt16(p, 0, (short)VT_DISPATCH);
-					Marshal.WriteIntPtr(p, 8, d._ptr); // borrowed for the call's duration
-					break;
 				default:
 					throw new ArgumentException("Unsupported COM argument type: " + value.GetType());
 			}
 		}
 
-		/// <summary>Read AND CONSUME a result VARIANT: strings are freed, object pointers' single
-		/// reference transfers into the returned ComDispatch, byte arrays are copied + destroyed.</summary>
+		/// <summary>Read AND CONSUME a result VARIANT: strings are freed, and an object
+		/// pointer's single reference transfers into the returned ComDispatch.</summary>
 		private static object ReadVariant(IntPtr p) {
 			ushort vt = (ushort)Marshal.ReadInt16(p, 0);
 			switch (vt) {
@@ -220,24 +195,9 @@ namespace ATSAccessibility.Speech {
 					SysFreeString(bstr);
 					return s;
 				}
-				case VT_DISPATCH:
-				case VT_UNKNOWN: {
+				case VT_DISPATCH: {
 					var ptr = Marshal.ReadIntPtr(p, 8);
 					return ptr == IntPtr.Zero ? null : new ComDispatch(ptr);
-				}
-				case VT_ARRAY | VT_UI1: {
-					var sa = Marshal.ReadIntPtr(p, 8);
-					if (sa == IntPtr.Zero) return null;
-					SafeArrayGetLBound(sa, 1, out int lo);
-					SafeArrayGetUBound(sa, 1, out int hi);
-					int len = hi - lo + 1;
-					var bytes = new byte[Math.Max(0, len)];
-					if (len > 0 && SafeArrayAccessData(sa, out var data) == 0) {
-						Marshal.Copy(data, bytes, 0, len);
-						SafeArrayUnaccessData(sa);
-					}
-					SafeArrayDestroy(sa);
-					return bytes;
 				}
 				default:
 					throw new InvalidOperationException("Unsupported VARIANT result type: " + vt);

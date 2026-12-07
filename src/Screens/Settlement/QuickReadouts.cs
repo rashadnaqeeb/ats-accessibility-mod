@@ -43,12 +43,8 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static void Map(string key, string labelKey, Key letter, Func<IEnumerable<string>> read)
 			=> SettlementMap.Keys.Register(key, labelKey, () => Say(read)).AddBinding(letter);
 
-		// Global, because the settlement's own keys are off while anything covers the map (the
-		// pattern of Alt+Space). It stands down with focus mode off and outside a settlement.
 		private static void Anywhere(string key, string labelKey, Key letter, Func<IEnumerable<string>> read)
-			=> InputManager.Register(key, labelKey, InputCategory.Global, () => {
-				if (FocusMode.Active && SettlementMap.Loaded) Say(read);
-			}).AddBinding(letter, alt: true);
+			=> InputManager.Register(key, labelKey, InputCategory.SettlementAnywhere, () => Say(read)).AddBinding(letter, alt: true);
 
 		// A readout answers its key, so its first line interrupts. A readout of several lines (one
 		// per order) queues the rest behind it.

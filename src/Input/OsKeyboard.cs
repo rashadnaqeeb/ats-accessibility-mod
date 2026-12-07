@@ -6,8 +6,7 @@ namespace ATSAccessibility.Input {
 	/// Reads the OS keyboard typematic settings (initial delay + repeat rate) so our nav
 	/// key-repeat feels like the rest of the user's system. The game is a Windows build, so this
 	/// queries user32 SystemParametersInfo (Wine and CrossOver answer it too); where that is
-	/// unavailable it falls back to sane defaults. Values are read once and cached (call Refresh
-	/// to re-read).
+	/// unavailable it falls back to sane defaults. Values are read once and cached.
 	/// </summary>
 	public static class OsKeyboard {
 		public const float DefaultInitialDelay = 0.4f;   // seconds before repeat starts
@@ -19,9 +18,6 @@ namespace ATSAccessibility.Input {
 
 		public static float InitialDelay { get { EnsureLoaded(); return _initialDelay; } }
 		public static float RepeatInterval { get { EnsureLoaded(); return _repeatInterval; } }
-
-		/// <summary>Force a re-read of the OS settings (e.g. if the user changed them mid-session).</summary>
-		public static void Refresh() { _loaded = false; EnsureLoaded(); }
 
 		private const uint SPI_GETKEYBOARDDELAY = 0x0016; // pvParam ← 0..3
 		private const uint SPI_GETKEYBOARDSPEED = 0x000A; // pvParam ← 0..31

@@ -114,7 +114,7 @@ namespace ATSAccessibility.Events {
 
 		/// <summary>Hand a line to the pipeline. Hooks speak through their <see cref="EventScope"/>.</summary>
 		internal static bool Raise(EventLine line) {
-			if (_pipeline == null || !Main.Enabled) return false;
+			if (_pipeline == null) return false;
 			double now = Time.unscaledTimeAsDouble;
 			if (now < _hushedUntil) return false;
 			return _pipeline.Raise(line, now);

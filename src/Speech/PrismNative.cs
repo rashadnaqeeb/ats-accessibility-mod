@@ -48,13 +48,8 @@ namespace ATSAccessibility.Speech {
 		/// <summary>Bits of <c>prism_backend_get_features</c> that the fallback reads.</summary>
 		[Flags]
 		public enum BackendFeatures: ulong {
-			SupportedAtRuntime = 1UL << 0,
-			SupportsSpeak = 1UL << 2,
-			SupportsBraille = 1UL << 4,
 			SupportsOutput = 1UL << 5,
 			SupportsStop = 1UL << 7,
-			IsScreenReader = 1UL << 56,
-			IsSpeechEngine = 1UL << 57,
 		}
 
 		[DllImport(Dll, CallingConvention = Cc, EntryPoint = "prism_init")]

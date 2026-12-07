@@ -57,7 +57,7 @@ That is all. The action is then listed under "Key bindings" in its category, can
 ### Rules for keys
 
 - Two actions of one category may not share a key. Two categories may: the focused screen decides which one is live.
-- An "everywhere" (Global) key must not be used in any other category, since it is always live.
+- An "everywhere" (Global) key must not be used in any other category, since it is always live. The same goes for the keys that work anywhere in a settlement (`SettlementAnywhere`) or on the world map (`WorldMapAnywhere`), except that these two may share a key with each other.
 - A Ctrl or Shift version of the same key on the same action is a variant (Shift+Left is Left in large steps). It is not listed on its own, and it moves along when the player picks a new key.
 - The menu keys and Ctrl+M can be changed but never left with no key.
 

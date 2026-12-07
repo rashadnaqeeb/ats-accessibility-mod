@@ -8,7 +8,7 @@ namespace ATSAccessibility.Input {
 	/// active screen's declared list, walked focus-first (the focused screen's deepest child down to the
 	/// base screen) so a deeper screen's categories take priority, until an
 	/// <see cref="ATSAccessibility.Screens.Screen.Exclusive"/> screen, which blocks everything below
-	/// it; plus Global. An identical chord in two live categories resolves to the higher-priority one
+	/// it; plus the loaded map's "anywhere" category and Global. An identical chord in two live categories resolves to the higher-priority one
 	/// (the lower twin is SHADOWED). UI-category presses dispatch into the active navigator first;
 	/// every other press fires its handler directly. With focus mode off only Global is live, so the
 	/// game keeps its own keys.
@@ -28,6 +28,10 @@ namespace ATSAccessibility.Input {
 		/// <summary>Set by the layer that knows the game's text fields: true while the player is typing
 		/// in one, so the mod stands down and the keys reach the field. Null means never.</summary>
 		public static Func<bool> TypingInGameField;
+
+		/// <summary>Set by the layer that knows the maps: the "anywhere" category of the map that is
+		/// loaded, or null with none. Live whatever screen is up, while focus mode is on.</summary>
+		public static Func<InputCategory?> MapAnywhere;
 
 		/// <summary>True while a mod-driven text entry owns the keyboard; the mod stands down.</summary>
 		public static bool SuppressInput;
@@ -93,7 +97,8 @@ namespace ATSAccessibility.Input {
 		}
 
 		// Live categories = the union of every active screen's declaration, walked focus-first (so a
-		// deeper screen's categories rank higher), stopping at the first Exclusive screen, plus Global;
+		// deeper screen's categories rank higher), stopping at the first Exclusive screen, plus the loaded
+		// map's "anywhere" category and Global;
 		// focus mode off = Global only. Then walk categories in priority order marking bindings live,
 		// shadowing any identical chord already claimed by a higher-priority category. Same-category
 		// duplicates are both live (the rebind capture prevents them; first wins).
@@ -113,6 +118,8 @@ namespace ATSAccessibility.Input {
 							if (!_activeCats.Contains(c)) _activeCats.Add(c);
 					if (screen.Exclusive) break;
 				}
+				var anywhere = LoadedMap();
+				if (anywhere != null) _activeCats.Add(anywhere.Value);
 			}
 			if (!_activeCats.Contains(InputCategory.Global)) _activeCats.Add(InputCategory.Global);
 
@@ -150,6 +157,15 @@ namespace ATSAccessibility.Input {
 
 		// Bindings this frame's type-ahead rule took out of the live set.
 		private static readonly HashSet<InputBinding> _typeaheadShadowed = new HashSet<InputBinding>();
+
+		private static InputCategory? LoadedMap() {
+			try {
+				return MapAnywhere?.Invoke();
+			} catch (Exception e) {
+				Main.Log?.Error("[input] MapAnywhere threw: " + e.Message);
+				return null;
+			}
+		}
 
 		private static bool TypeaheadLive() {
 			try {
@@ -334,6 +350,7 @@ namespace ATSAccessibility.Input {
 			Injecting = false;
 #endif
 			TypingInGameField = null;
+			MapAnywhere = null;
 			SuppressInput = false;
 			TypedText.Shutdown();
 		}

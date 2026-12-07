@@ -10,7 +10,7 @@ using UnityEngine.InputSystem;
 
 namespace ATSAccessibility.Map {
 	/// <summary>
-	/// The settlement map's shared parts, and the seams the settlement threads build on (see
+	/// The settlement map's shared parts, and the seams the HUD and the map tools build on (see
 	/// <c>docs/map.md</c>): the tile cursor, the HUD's Tab stops, map modes, map keys, the Enter
 	/// handlers and how the build menu starts a placement.
 	///
@@ -44,10 +44,6 @@ namespace ATSAccessibility.Map {
 			}
 		}
 
-		/// <summary>True while the map has the keyboard: the settlement screen is the focused screen
-		/// nothing in its HUD is focused and no popup of the game's is open. Map keys are live exactly then.</summary>
-		public static bool HasKeyboard => Screen != null && Screen.MapHasKeyboard;
-
 		// ---- Enter on a tile ----
 
 		private static readonly MapActivators<TileInfo> _activators = new MapActivators<TileInfo>();
@@ -73,8 +69,11 @@ namespace ATSAccessibility.Map {
 				Speak(Loc.T("map.activate.nothing"));
 				return true;
 			}
-			// The game takes no clicks while its input is locked (a tutorial step, a cutscene).
-			if (!target.CanBePicked() || MB.InputService.IsLocked()) {
+			// The game takes no clicks while its input is locked (a cutscene). During a tutorial and
+			// with its tree marking tool on, a building cannot be picked, and the other objects can
+			// but ignore it.
+			if (!target.CanBePicked() || MB.InputService.IsLocked()
+				|| MB.TutorialService.IsActive() || GameMB.ModeService.HarvestMode.Value) {
 				Speak(Loc.T("map.activate.refused"));
 				return true;
 			}
@@ -99,8 +98,8 @@ namespace ATSAccessibility.Map {
 
 		private static Func<BuildingModel, bool> _placement;
 
-		/// <summary>Set by the thread that owns placement: start placing a building, usually by
-		/// entering a <see cref="MapMode"/>. Answer false when the game refuses.</summary>
+		/// <summary>Set by the map tools: how placing a building starts. Answers false when the game
+		/// refuses.</summary>
 		public static void SetPlacementStarter(Func<BuildingModel, bool> start) => _placement = start;
 
 		/// <summary>Called by the HUD's build menu when the player chooses a building: the keyboard
@@ -167,11 +166,10 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Speed3, "map.bind.time.speed3", () => GameClock.SetSpeed(3)).AddBinding(Key.Digit3).AddBinding(Key.Numpad3);
 			Keys.Register(Actions.Speed4, "map.bind.time.speed4", () => GameClock.SetSpeed(4)).AddBinding(Key.Digit4).AddBinding(Key.Numpad4);
 
-			// Pause from inside panels and menus, where Space reads details. Global, because the
-			// settlement's own keys are off while anything covers the map; it stands down with focus
-			// mode off, when the game's own pause key is live.
-			InputManager.Register(Actions.PauseAnywhere, "map.bind.time.pauseAnywhere", InputCategory.Global,
-				() => { if (FocusMode.Active && Loaded) GameClock.TogglePause(); }).AddBinding(Key.Space, alt: true);
+			// Pause from inside panels and menus, where Space reads details and the settlement's own
+			// keys are off.
+			InputManager.Register(Actions.PauseAnywhere, "map.bind.time.pauseAnywhere", InputCategory.SettlementAnywhere,
+				GameClock.TogglePause).AddBinding(Key.Space, alt: true);
 		}
 
 		internal static void RegisterScreens() {
