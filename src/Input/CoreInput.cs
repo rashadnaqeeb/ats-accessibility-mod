@@ -40,7 +40,9 @@ namespace ATSAccessibility.Input {
 				.AddBinding(Key.Enter, ctrl: true).AddBinding(Key.NumpadEnter, ctrl: true);
 			// Backspace is the right click, where the control has one. Shift and Ctrl as for Enter.
 			InputManager.Register("ui.secondary", "common.bind.ui.secondary", InputCategory.UI)
-				.AddBinding(Key.Backspace).AddBinding(Key.Backspace, shift: true).AddBinding(Key.Backspace, ctrl: true);
+				.AddBinding(Key.Backspace).AddBinding(Key.Backspace, shift: true).AddBinding(Key.Backspace, ctrl: true)
+				// Held, it repeats only on a node where it deletes typed text; a right click never repeats.
+				.RepeatingWhen(() => UI.Navigation.SecondaryRepeats);
 			// Space or F1 reads the focused control's details. While a type-ahead search is live, Space
 			// extends the search instead, so F1 still reads details.
 			InputManager.Register("ui.details", "common.bind.ui.details", InputCategory.UI)
