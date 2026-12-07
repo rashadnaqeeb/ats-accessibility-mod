@@ -8,9 +8,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>
 	/// An entry of the trends popup, from a <see cref="StorageOperation"/>: what added to a
 	/// good's stock or took from it. What the game's StorageOperationSlot shows (the amount and
-	/// the name of the source) and its tooltip (label, description, the footnote of an entry
-	/// that can be previewed), with the good and the thing behind the entry as links: the
-	/// building, the effect or the order.
+	/// the name of the source) and its tooltip (label, description), with the good and the thing
+	/// behind the entry as links: the building, the effect or the order.
 	/// </summary>
 	public sealed class StorageOperationRenderer: DetailsRenderer<StorageOperation> {
 		private const string Source = "GameUI_PaymentsPopup_Label_Source";
@@ -30,11 +29,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				GoodModel good = settings.GetGood(operation.good);
 				doc.Line(GameData.Amount(operation.amount.ToString("+0;-0"), good.displayName.Text), good);
 			}
-			doc.Line(EffectFacts.Try(() => service.GetLabel(operation)));
+			// The game's tooltip gives a building's name as both name and label: once is enough.
+			string label = EffectFacts.Try(() => service.GetLabel(operation));
+			if (TextUtil.StripRichText(label) != TextUtil.StripRichText(Name(operation))) doc.Line(label);
 			doc.Text(EffectFacts.Try(() => service.GetDescription(operation)));
+			// The source is a link, which is what the tooltip's "click to preview" footnote
+			// offers with the mouse; the footnote itself is left out.
 			object behind = Behind(operation);
 			if (Details.Knows(behind)) doc.Fact(GameData.Text(Source), Details.NameOf(behind), behind);
-			doc.Text(EffectFacts.Try(() => service.GetPreviewFootnote(operation)));
 		}
 
 		// The thing an entry is about. The game keeps one solver per type of entry, and the
