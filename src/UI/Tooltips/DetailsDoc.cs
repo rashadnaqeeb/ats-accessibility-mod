@@ -45,8 +45,8 @@ namespace ATSAccessibility.UI.Tooltips {
 		public readonly List<DetailLine> Lines = new List<DetailLine>();
 
 		/// <summary>A line of text. <paramref name="things"/> are the things it names: each becomes
-		/// a link, and things named by icons inside the text are linked as well. Empty text adds
-		/// nothing, and so does a repeat of the line before.</summary>
+		/// a link. With none given, the things named by icons inside the text are linked. Empty
+		/// text adds nothing, and so does a repeat of the line before.</summary>
 		public DetailsDoc Line(string text, params object[] things) {
 			Add(text, heading: false, things);
 			return this;
@@ -94,7 +94,10 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == line.Spoken) return;
 			if (things != null)
 				foreach (object thing in things) AddLink(line, thing);
-			foreach (object thing in TextLinks.In(text)) AddLink(line, thing);
+			// Things named by icons in the text are linked when the caller named none itself: a
+			// line about an effect that gives a good links the effect, whose page links the good.
+			if (line.Links.Count == 0)
+				foreach (object thing in TextLinks.In(text)) AddLink(line, thing);
 			Lines.Add(line);
 		}
 

@@ -19,9 +19,9 @@ A renderer takes the game's own typed object and writes what the game's tooltip 
 1. Read the game's view for the thing first (its tooltip class, its panel, its encyclopedia preview). Write the same facts in the same order.
 2. Read live, on every call. Keep nothing in fields. The page calls the renderer again several times a second while it is open, so keep it cheap.
 3. `Name` is the short localized name, used as the label of links. The page's first line is `Title`, which is the name unless overridden. `Render` writes the lines after it.
-4. Text from the game goes in raw, markup and icons included: `doc.Text(model.Description)`. It is cleaned when spoken, and goods named by icons in it become links without any work.
+4. Text from the game goes in raw, markup and icons included: `doc.Text(model.Description)`. It is cleaned when spoken, and goods named by icons in it become links without any work. Things the text names in words can be passed as `doc.Text(text, things)`: each paragraph links the ones it says.
 5. Each fact is its own line. `doc.Fact(label, value)` writes "label: value" and nothing when the value is empty. `doc.Line(text, things...)` links the line to the things it names. `doc.Link(thing)` is a line that is the thing's name.
-6. A thing is linked by passing the game's object itself (a `GoodModel`, a `BuildingModel`, an `EffectModel`). Space on the line opens that thing with its own renderer. Link everything a line names that has a renderer.
+6. A thing is linked by passing the game's object itself (a `GoodModel`, a `BuildingModel`, an `EffectModel`). Space on the line opens that thing with its own renderer. Link everything a line names that has a renderer. A line given links of its own gets no icon links on top.
 7. Every word the mod adds is a string in `assets/locale/en/tooltips.json`, key `tooltips.<kind>.<what>`. Prefer the game's own text keys (`GameData.Text(key, args)`) where the game has the label already: they are translated.
 8. Work from anywhere: a renderer may be called at the main menu, on the world map or in a settlement. Guard settlement services with `GameData.InSettlement`.
 9. No English in code, no tables of names, no caching of anything the game can change.
