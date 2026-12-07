@@ -40,6 +40,14 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static readonly ControlId EffectsId = ControlId.Structural("settlement:status:effects");
 		private static readonly ControlId PerksId = ControlId.Structural("settlement:status:perks");
 
+		/// <summary>The first of the stop's collapsed lists the game has now, for the key that goes
+		/// there. Null when it has none (early in the tutorials).</summary>
+		public static ControlId FirstList() {
+			if (AnyMystery()) return MysteriesId;
+			if (!MB.TutorialService.IsAnyTutorial(GameMB.Biome)) return LandId;
+			return AnyPerk() ? PerksId : null;
+		}
+
 		public static void Build(GraphBuilder b) {
 			b.PushContext(Loc.T("settlement.status.name"));
 			Reputation(b);
@@ -273,11 +281,8 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// The HUD's row of mysteries: those the hostility level has reached, then those to come.
 		private static void Mysteries(GraphBuilder b) {
+			if (!AnyMystery()) return;
 			var hud = HudViews.Get<SeasonEffectsHUD>();
-			if (hud == null || !GraphBuilderControls.Shown(hud)) return;
-			if (!AnyShown(hud.simpleSlots) && !AnyShown(hud.conditionalSlots)
-				&& !AnyShown(hud.simpleFutureSlots) && !AnyShown(hud.conditionalFutureSlots)) return;
-
 			b.BeginGroup(MysteriesId, GraphNodes.Group(() => Loc.T("settlement.status.mysteries")));
 			if (b.IsExpanded(MysteriesId)) {
 				foreach (SeasonSimpleEffectSlot slot in hud.simpleSlots) Mystery(b, slot);
@@ -286,6 +291,13 @@ namespace ATSAccessibility.Screens.Settlement {
 				foreach (SeasonConditionalEffectSlot slot in hud.conditionalFutureSlots) Mystery(b, slot);
 			}
 			b.EndGroup();
+		}
+
+		private static bool AnyMystery() {
+			var hud = HudViews.Get<SeasonEffectsHUD>();
+			return hud != null && GraphBuilderControls.Shown(hud)
+				&& (AnyShown(hud.simpleSlots) || AnyShown(hud.conditionalSlots)
+					|| AnyShown(hud.simpleFutureSlots) || AnyShown(hud.conditionalFutureSlots));
 		}
 
 		private static bool AnyShown<T>(List<T> slots) where T : Component {
@@ -376,14 +388,8 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// Everything the HUD's perk row holds, in the game's order.
 		private static void Perks(GraphBuilder b) {
-			// Not while the game hides the row itself (the tutorial reveals the HUD part by part).
-			var row = HudViews.Get<Eremite.View.HUD.Perks.PerksHUD>();
-			if (row == null || !GraphBuilderControls.Shown(row)) return;
+			if (!AnyPerk()) return;
 			List<PerkState> perks = GameMB.PerksService.SortedPerks;
-			bool any = false;
-			foreach (PerkState perk in perks)
-				if (!perk.hidden) { any = true; break; }
-			if (!any) return;
 
 			b.BeginGroup(PerksId, GraphNodes.Group(() => Loc.T("settlement.status.perks")));
 			if (b.IsExpanded(PerksId))
@@ -394,6 +400,15 @@ namespace ATSAccessibility.Screens.Settlement {
 					b.AddItem(ControlId.Referenced(perk, "settlement:status:perk:" + perk.name), node);
 				}
 			b.EndGroup();
+		}
+
+		private static bool AnyPerk() {
+			// Not while the game hides the row itself (the tutorial reveals the HUD part by part).
+			var row = HudViews.Get<Eremite.View.HUD.Perks.PerksHUD>();
+			if (row == null || !GraphBuilderControls.Shown(row)) return false;
+			foreach (PerkState perk in GameMB.PerksService.SortedPerks)
+				if (!perk.hidden) return true;
+			return false;
 		}
 
 		// The name and the amount the perk's icon carries, and how many times it is held.

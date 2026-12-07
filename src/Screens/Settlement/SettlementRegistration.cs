@@ -20,6 +20,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		public static void RegisterInput() {
 			Map.SettlementMap.RegisterInput(); // first: it forgets the last load's map registrations
 			QuickReadouts.RegisterInput();
+			HudShortcuts.RegisterInput();
 		}
 		public static void RegisterSettings() {
 			Map.MapSettings.Register();
