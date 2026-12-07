@@ -63,7 +63,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 	}
 
 	/// <summary>The deeds the player tracks (the game's GoalsHUD), each with its progress, under
-	/// the panel's own header. Absent while none is tracked.</summary>
+	/// the panel's own header ("Deeds"). Absent while none is tracked.</summary>
 	internal static class GoalsStop {
 		public const string Key = "goals";
 
