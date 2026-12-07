@@ -151,7 +151,7 @@ namespace ATSAccessibility.Screens.Common {
 		protected override void Build(GraphBuilder b, GoodSlider view) {
 			b.Text(view.labelText);
 			b.Add(view.slider, () => {
-				var node = GraphNodes.Slider(() => Loc.T("common.amount.label"),
+				var node = GraphNodes.Slider(() => ControlLabels.RowLabel(view.slider) ?? Loc.T("common.amount.label"),
 					() => Loc.T("common.amount.of", new { amount = view.currentAmount, max = Mathf.RoundToInt(view.slider.maxValue) }),
 					(sign, large) => {
 						int step = large ? Mathf.Max(1, Mathf.RoundToInt(view.slider.maxValue / 10f)) : 1;
@@ -162,16 +162,21 @@ namespace ATSAccessibility.Screens.Common {
 				return node;
 			});
 			b.TextField(view.inputField, () => Loc.T("common.amount.type"));
-			foreach (var step in view.amountButtons) b.Button(step);
+			// The step buttons are pictures of their own number.
+			foreach (var step in view.amountButtons) {
+				int amount = step.amount;
+				b.Button(step, () => amount > 0 ? "+" + amount : amount.ToString());
+			}
 			b.Button(view.autoButton);
 			b.Button(view.confirmButton);
-			b.Button(view.cancelButton);
+			b.Button(view.cancelButton, () => Loc.T("common.amount.cancel"));
 		}
 	}
 
 	/// <summary>
-	/// The small editor a good in the main storage opens on a right click: its storage limit and
-	/// whether it is tracked on the HUD. Its title is the good's name.
+	/// The small editor a good in the main storage's grid view opens on a right click: the amount
+	/// to keep back (a switch and a number), and whether the good is tracked on the HUD. Its title
+	/// is the good's name; the controls carry the game's own labels.
 	/// </summary>
 	public sealed class StorageGoodScreen: TooltipScreen<SimpleStorageGoodSlotTooltip> {
 		protected override string Title(SimpleStorageGoodSlotTooltip view) => view.nameText.text;
@@ -180,10 +185,11 @@ namespace ATSAccessibility.Screens.Common {
 		protected override void Build(GraphBuilder b, SimpleStorageGoodSlotTooltip view) {
 			b.Text(view.descText);
 			b.Text(view.labelText);
-			b.Toggle(view.limitToggle, () => Loc.T("common.storage.limit_on"));
-			b.TextField(view.inputField, () => Loc.T("common.storage.limit"));
-			b.Toggle(view.trackedToggle, () => Loc.T("common.storage.tracked"));
-			b.Button(view.cancelButton);
+			// The limit row is a switch and an amount under one label of the game's ("Min.").
+			b.Toggle(view.limitToggle, () => ControlLabels.RowLabel(view.limitToggle));
+			b.TextField(view.inputField, () => ControlLabels.RowLabel(view.inputField));
+			b.Toggle(view.trackedToggle);
+			b.Button(view.cancelButton, () => Loc.T("common.action.close"));
 		}
 	}
 

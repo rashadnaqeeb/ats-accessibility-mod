@@ -196,7 +196,7 @@ The game has small widgets that pop up under the mouse and take it over. They ar
 - The ring of alternative ingredients (`IngredientsMenu`, from a recipe's ingredient slot). Each ingredient is a switch: Enter allows or forbids it. Right or Backspace is the game's Shift and click, which moves its priority one step round 0 to 3; Left goes the other way (three such clicks).
 - Every ring built on `RadialMenu`: a worker slot's species (`RacesMenu`, with "Remove worker"), the cornerstone forge's hook, effect and picture rings, a port's building category. One screen serves them all. The picked choice says "selected"; a species reads its name and how many are free.
 - The trade amount picker (`GoodSlider`). Title: the good. "Amount, 5 of 20": Left and Right change it by one, with Shift by a tenth. Then a field to type an amount, the game's own step buttons, Auto, Confirm, Cancel. Escape is Cancel.
-- The storage good editor (`SimpleStorageGoodSlotTooltip`, a right click on a good in the main storage): limit on or off, the limit amount, tracked on or off.
+- The storage good editor (`SimpleStorageGoodSlotTooltip`, a right click on a good in the main storage's grid view): the amount to keep back as a switch and a number, and tracked on or off, under the game's own labels.
 - The build menu's list of buildings (`BuildingsSmallListTooltip`). Title: the category. Enter on a building is the left click (the game starts placing it and closes the list, and the keyboard goes to the map), Backspace the right click, Space its details.
 
 For another widget of this kind (a `Tooltip` subclass the game keeps in its tooltips service), derive from `TooltipScreen<T>`: it finds the instance and is active while the object is on. Tell K1 so it can live with the others.
