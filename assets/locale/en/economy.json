@@ -25,5 +25,16 @@
 	"economy.trade.too_low": "offer too low",
 	"economy.trade.nothing_taken": "nothing taken from the trader",
 	"economy.trade.accepted": "trader accepts",
-	"economy.trade.done": "Trade completed"
+	"economy.trade.done": "Trade completed",
+	"economy.routes.good": "{good} {amount}",
+	"economy.routes.sale": "{good} {amount} for {price} {currency}",
+	"economy.routes.offer": "{sale}, {amount} {fuel}, {time}",
+	"economy.routes.active": "{sale}, {time} left",
+	"economy.routes.finished": "finished",
+	"economy.routes.collected": "Collected {amount} {currency}",
+	"economy.routes.no_offers": "No offers",
+	"economy.routes.stepped": "{number}, {offer}",
+	"economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
+	"economy.routes.cant_afford": "Not enough {good}",
+	"economy.routes.extended": "Offer added"
 }

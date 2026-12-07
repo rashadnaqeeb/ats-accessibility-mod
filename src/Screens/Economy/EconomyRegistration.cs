@@ -6,6 +6,7 @@ namespace ATSAccessibility.Screens.Economy {
 			// The question before an assault is a message with two buttons; Escape is Cancel.
 			ScreenManager.Register(new PopupScreen<Eremite.Buildings.UI.Trade.TraderAssaultPopup>(titleKey: "economy.assault.title", close: p => p.cancelButton));
 			ScreenManager.Register(new TraderAssaultResultScreen());
+			ScreenManager.Register(new TradeRoutesScreen());
 		}
 		public static void RegisterInput() { }
 		public static void RegisterSettings() { }
