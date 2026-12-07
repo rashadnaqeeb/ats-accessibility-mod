@@ -6,9 +6,9 @@ The tools need Python 3.9 or later and nothing else. Run them from the repo fold
 
 ## Add a string
 
-1. Add it to your area's English table: `"sell.row": "{good}, {stored} stored"`.
+1. Add it to your area's English table: `"trader.sell.row": "{good}, {stored} stored"`. Keys are unique across all tables, so start each with its area name.
 2. Variables have names in braces. Format numbers in code before passing them: `{price:F2}` does not work.
-3. Speak it with `Message.Localized("trader", "sell.row", new { good, stored })`, or the `Loc.T` shorthand.
+3. Speak it with `Message.Localized("trader", "trader.sell.row", new { good, stored })`, or the `Loc.T` shorthand, which finds the key in whichever table holds it.
 4. A key that starts with an underscore is a comment for translators.
 
 Do not write into the other languages' tables. New strings are translated at the end.
@@ -26,7 +26,7 @@ To search for one string: `python3 tools/strings/loc.py find "cannot afford"`. A
 
 A mapping line is the new key, an equals sign, the old key, then a name for `{0}`, `{1}` and so on, in that order:
 
-`sell.row = overlay.trader.good.sell good stored price`
+`trader.sell.row = overlay.trader.good.sell good stored price`
 
 - The names must be exactly the variables of your English string.
 - The wording may differ a little. The converter then prints a note, so you can decide whether the old translations still fit.
