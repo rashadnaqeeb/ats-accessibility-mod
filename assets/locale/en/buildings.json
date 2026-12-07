@@ -49,5 +49,6 @@
 	"buildings.farm.build": "Build {building}",
 	"buildings.rainpunk.asked": "set to {level}",
 	"buildings.rods.charge": "Power left",
-	"buildings.section.rods": "Fuel rod"
+	"buildings.section.rods": "Fuel rod",
+	"buildings.rainpunk.stopped": "Engines stopped"
 }

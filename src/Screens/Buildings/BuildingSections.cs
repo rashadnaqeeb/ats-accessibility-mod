@@ -57,6 +57,9 @@ namespace ATSAccessibility.Screens.Buildings {
 		public const string Effects = "effects";
 		public const string Statistics = "statistics";
 
+		/// <summary>The Tab stop of a section, for <c>Navigation.FocusStop</c>.</summary>
+		public static string StopKey(string section) => "buildings:" + section;
+
 		private sealed class Layout {
 			public Type Panel;
 			public Action<SectionList, BuildingPanel> Run;
@@ -192,7 +195,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			foreach (var section in ordered) {
 				string id = panelName + ":" + section.Key;
 				if (BuildingSections.SittingOut(id)) continue;
-				b.BeginStop("buildings:" + section.Key);
+				b.BeginStop(BuildingSections.StopKey(section.Key));
 				string name = HeaderOf(section.Part) ?? (section.NameKey != null ? Loc.T(section.NameKey) : null);
 				bool named = !string.IsNullOrWhiteSpace(name);
 				if (named) b.PushContext(name, null, positions: false);

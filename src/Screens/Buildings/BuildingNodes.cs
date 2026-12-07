@@ -4,6 +4,7 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using Eremite;
 using Eremite.Model;
 using UnityEngine;
 
@@ -42,8 +43,14 @@ namespace ATSAccessibility.Screens.Buildings {
 				return node;
 			});
 
+		/// <summary>A good's own name, without its amount.</summary>
+		public static string Name(Good good) {
+			var model = good.IsNone() ? null : MB.Settings.GetGood(good.name);
+			return model != null ? model.displayName.Text : null;
+		}
+
 		/// <summary>"3 Planks", with the good's own name.</summary>
-		public static string Amount(Good good) => GameData.Amount(good.amount, Details.NameOf(good));
+		public static string Amount(Good good) => GameData.Amount(good.amount, Name(good));
 
 		/// <summary>"label: value". Null when the value is empty.</summary>
 		public static string Fact(string label, string value)

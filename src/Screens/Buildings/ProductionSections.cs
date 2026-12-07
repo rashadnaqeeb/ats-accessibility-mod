@@ -34,12 +34,16 @@ namespace ATSAccessibility.Screens.Buildings {
 				any = true;
 				var held = slot;
 				// Keyed by the good: the game deals the slots out again as goods come and go.
-				b.AddItem(BuildingNodes.Id(storage, "good:" + held.good.name), ControlNodes.Button(held.multiButton, () => Details.NameOf(held.good))
-					.WithValue(() => held.good.amount.ToString())
-					.WithValue(() => held.constantDeliveryMarker.activeSelf ? Loc.T("buildings.storage.always")
-						: held.deliveryMarker.activeSelf ? Loc.T("buildings.storage.requested") : null)
+				Func<string> asked = () => held.constantDeliveryMarker.activeSelf ? Loc.T("buildings.storage.always")
+					: held.deliveryMarker.activeSelf ? Loc.T("buildings.storage.requested") : null;
+				var node = ControlNodes.Button(held.multiButton, () => BuildingNodes.Name(held.good))
+					.WithValue(() => held.good.amount.ToString(), live: false)
+					.WithValue(asked)
 					.WithModifiedClick(held.multiButton, ClickModifier.More)
-					.WithDetails(Details.Of(() => held.good)));
+					.WithDetails(Details.Of(() => held.good));
+				// After a press: what is asked for now, "off" when nothing is.
+				node.StateText = () => asked() ?? Loc.T("common.value.off");
+				b.AddItem(BuildingNodes.Id(storage, "good:" + held.good.name), node);
 			}
 			if (!any) b.Line(storage, "empty", () => Loc.T("buildings.empty"));
 		}
@@ -72,8 +76,13 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void Rainpunk(GraphBuilder b, BuildingRainpunkPanel rainpunk) {
 			if (!GraphBuilderControls.Shown(rainpunk)) return;
 			if (rainpunk.lockedContent.activeSelf) {
-				b.Button(rainpunk.unlockButton, () => rainpunk.unlockCounter.text)
+				var unlock = b.Button(rainpunk.unlockButton, () => rainpunk.unlockCounter.text)
 					.WithDetails(Details.OfControl(rainpunk.unlockButtonTooltipTrigger));
+				// Unlocking swaps the whole content: land on the first engine, not outside the section.
+				unlock.OnActivate = () => {
+					if (!Press.Left(rainpunk.unlockButton)) { ControlNodes.Refuse(); return; }
+					if (!rainpunk.lockedContent.activeSelf) Navigation.FocusStop(BuildingSections.StopKey(BuildingSections.Rainpunk));
+				};
 				foreach (var type in rainpunk.waterSlots) {
 					if (!GraphBuilderControls.Shown(type) || type.water == null) continue;
 					var shown = type;
@@ -86,11 +95,11 @@ namespace ATSAccessibility.Screens.Buildings {
 				if (!GraphBuilderControls.Shown(engine)) continue;
 				Engine(b, engine, ++number);
 			}
-			b.Button(rainpunk.stopButton);
+			b.Button(rainpunk.stopButton).StateText = () => Loc.T("buildings.rainpunk.stopped");
 			var water = rainpunk.waterSlot;
 			// The water bar: how much of the water this workshop has drawn is left.
 			if (water != null)
-				b.Line(water, "water", () => BuildingNodes.Fact(Details.NameOf(water.good),
+				b.Line(water, "water", () => BuildingNodes.Fact(BuildingNodes.Name(water.good),
 						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
 					.WithDetails(Details.Of(() => water.good));
 			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter);

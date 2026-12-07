@@ -52,7 +52,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			var parts = new List<string>();
 			if (!building.BuildingState.finished) parts.Add(Loc.T("buildings.status.construction"));
 			if (building.IsSleeping.Value) parts.Add(Loc.T("buildings.status.paused"));
-			if (GraphBuilderControls.Shown(panel.amountText)) parts.Add(panel.amountText.text);
+			// "(2/3)": which of the buildings of this kind, where the panel can step through them.
+			if (GraphBuilderControls.Shown(panel.amountText)) parts.Add(panel.amountText.text.Trim('(', ')', ' '));
 			return string.Join(", ", parts);
 		}
 
@@ -61,7 +62,8 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void Status(GraphBuilder b, BuildingPanel panel) {
 			b.Line(panel.nameText, "heading", () => Heading(panel))
 				.WithDetails(Details.Of(() => BuildingPanel.currentBuilding));
-			b.Text(panel.label);
+			// Some buildings carry their own name as the label too.
+			if (panel.label != null && panel.label.text != panel.nameText.text) b.Text(panel.label);
 			b.Text(panel.descText);
 			b.Text(panel.specializationText).WithDetails(Details.OfControl(panel.specializationTextTrigger));
 
@@ -90,7 +92,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// <summary>A good with "delivered of needed", as the construction site shows its materials.</summary>
 		public static void Material(GraphBuilder b, RangeGoodSlot slot) {
 			if (!GraphBuilderControls.Shown(slot)) return;
-			b.Line(slot, "material", () => BuildingNodes.Fact(Details.NameOf(slot.good), slot.counter.text))
+			b.Line(slot, "material", () => BuildingNodes.Fact(BuildingNodes.Name(slot.good), slot.counter.text))
 				.WithDetails(Details.Of(() => slot.good));
 		}
 
@@ -112,9 +114,15 @@ namespace ATSAccessibility.Screens.Buildings {
 			foreach (var slot in workers.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var worker = slot;
-				var node = b.Button(worker.button, () => WorkerName(worker.actor))
-					.WithValue(() => WorkerDoing(worker.actor))
-					.WithValue(() => WorkerGood(worker));
+				// The name is the live part: a slot that fills or empties under the focus says who
+				// is in it now. The task and the good change all the time and are read on arrival only.
+				var node = b.Button(worker.button, () => WorkerName(worker.actor));
+				node.Announcements = new List<NodeAnnouncement> {
+					new NodeAnnouncement(() => WorkerName(worker.actor), live: true, kind: AnnouncementKinds.Label),
+					GraphNodes.ValuePart(() => WorkerDoing(worker.actor), live: false),
+					GraphNodes.ValuePart(() => WorkerGood(worker), live: false),
+					GraphNodes.DisabledPart(() => Press.CanPress(worker.button)),
+				};
 				if (worker.actor is Villager) node.WithDetails(Details.Of(() => worker.actor));
 				else node.WithDetails(Details.OfControl(worker));
 			}

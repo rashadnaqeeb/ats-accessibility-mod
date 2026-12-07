@@ -119,7 +119,17 @@ namespace ATSAccessibility.Screens.Buildings {
 			// The game writes no limit as a dash.
 			Func<string> value = () => limit.Limit == 0 ? Loc.T("buildings.recipe.limit.none") : limit.input.text;
 			var node = ControlNodes.Stepper(name, value, limit.minusButton, limit.plusButton);
+			// The value is read on arrival and after each step, not watched: typing into the field
+			// already speaks every change and the result.
+			node.Announcements = new List<NodeAnnouncement> {
+				GraphNodes.LabelPart(name),
+				GraphNodes.ValuePart(value, live: false),
+				GraphNodes.DisabledPart(() => Press.CanPress(limit.minusButton) || Press.CanPress(limit.plusButton)),
+			};
+			var afterStep = node.StateText;
+			node.StateText = () => _editFrame == Time.frameCount ? null : afterStep();
 			node.OnActivate = () => {
+				_editFrame = Time.frameCount;
 				if (!TextEntry.Begin(limit.input, name)) ControlNodes.Refuse();
 			};
 			b.AddItem(BuildingNodes.Id(recipe, "limit"), node);
@@ -131,6 +141,9 @@ namespace ATSAccessibility.Screens.Buildings {
 				b.AddItem(BuildingNodes.Id(recipe, "limit.own"), own);
 			}
 		}
+
+		// The frame Enter started an edit of a limit: the edit speaks for itself on that frame.
+		private static int _editFrame = -1;
 
 		/// <summary>The ingredient slots of a recipe. A slot with alternatives is a button that
 		/// opens the game's ring of ingredients, where each is allowed or forbidden; a slot with
