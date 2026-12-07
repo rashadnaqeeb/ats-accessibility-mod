@@ -18,9 +18,10 @@ namespace ATSAccessibility.UI {
 	/// Emit rows in one region, then start the next; Finish() closes the last region. Raw mode
 	/// underneath (explicit edges), so no auto positions.
 	///
-	/// Every cell is stamped with its column (0 = the primary), so the navigator knows it is in a
-	/// table: Left and Right always move between columns here, and only Plus and Minus adjust a cell
-	/// that has an adjust behavior (a recipe's limit, a priority).
+	/// Every cell is stamped with its column (0 = the primary). A table is for values the player
+	/// reads and compares. A value the player changes does not go in a cell: a node that adjusts
+	/// takes Left and Right for itself and would block the way between columns. Give such a value a
+	/// line of its own, in a list or under a tree group.
 	/// </summary>
 	public sealed class GraphSheet {
 		private readonly GraphBuilder _b;

@@ -72,21 +72,26 @@ namespace ATSAccessibility.Map {
 			return true;
 		}
 
+		/// <summary>I on a hex: the details of the game's field object, read by its renderer
+		/// (src/UI/Tooltips), which follows the game's own hex tooltip.</summary>
+		public static void OpenDetails(HexInfo hex) {
+			if (hex != null) UI.Tooltips.Details.Open(hex.Field);
+		}
+
 		// ---- the cursor's own keys ----
 
 		/// <summary>The action keys of the cursor's own map keys.</summary>
 		public static class Actions {
-			public const string Up = "worldmap.cursor.up";
-			public const string Down = "worldmap.cursor.down";
-			public const string Left = "worldmap.cursor.left";
-			public const string Right = "worldmap.cursor.right";
 			public const string NorthWest = "worldmap.cursor.northWest";
+			public const string North = "worldmap.cursor.north";
 			public const string NorthEast = "worldmap.cursor.northEast";
-			public const string East = "worldmap.cursor.east";
-			public const string SouthEast = "worldmap.cursor.southEast";
 			public const string SouthWest = "worldmap.cursor.southWest";
-			public const string West = "worldmap.cursor.west";
+			public const string South = "worldmap.cursor.south";
+			public const string SouthEast = "worldmap.cursor.southEast";
+			public const string Here = "worldmap.cursor.here";
 			public const string Home = "worldmap.cursor.home";
+			public const string Coordinates = "worldmap.cursor.coordinates";
+			public const string ToggleCoordinates = "worldmap.cursor.toggleCoordinates";
 			public const string Details = "worldmap.hex.details";
 			public const string Activate = "worldmap.hex.activate";
 		}
@@ -94,22 +99,29 @@ namespace ATSAccessibility.Map {
 		internal static void RegisterInput() {
 			Reset(); // the first of the world map's registrations in a load
 
-			Keys.Register(Actions.Up, "map.bind.hex.up", () => Cursor.StepVertical(up: true)).AddBinding(Key.UpArrow).Repeating();
-			Keys.Register(Actions.Down, "map.bind.hex.down", () => Cursor.StepVertical(up: false)).AddBinding(Key.DownArrow).Repeating();
-			Keys.Register(Actions.Left, "map.bind.hex.left", () => Cursor.Step(HexCursor.West)).AddBinding(Key.LeftArrow).Repeating();
-			Keys.Register(Actions.Right, "map.bind.hex.right", () => Cursor.Step(HexCursor.East)).AddBinding(Key.RightArrow).Repeating();
-			Keys.Register(Actions.NorthWest, "map.bind.hex.northWest", () => Cursor.Step(HexCursor.NorthWest)).AddBinding(Key.Q).Repeating();
-			Keys.Register(Actions.NorthEast, "map.bind.hex.northEast", () => Cursor.Step(HexCursor.NorthEast)).AddBinding(Key.E).Repeating();
-			Keys.Register(Actions.East, "map.bind.hex.east", () => Cursor.Step(HexCursor.East)).AddBinding(Key.D).Repeating();
-			Keys.Register(Actions.SouthEast, "map.bind.hex.southEast", () => Cursor.Step(HexCursor.SouthEast)).AddBinding(Key.C).Repeating();
-			Keys.Register(Actions.SouthWest, "map.bind.hex.southWest", () => Cursor.Step(HexCursor.SouthWest)).AddBinding(Key.Z).Repeating();
-			Keys.Register(Actions.West, "map.bind.hex.west", () => Cursor.Step(HexCursor.West)).AddBinding(Key.A).Repeating();
+			// The six steps, laid out on the keyboard as the hexes lie on the screen (flat-topped):
+			// Q W E above, Z X C below, and the numpad the same way. The arrows do not move the
+			// cursor. Which neighbour each direction is, is HexMath.Steps.
+			Direction(HexMath.NW, Actions.NorthWest, "map.bind.hex.northWest", Key.Q, Key.Numpad7);
+			Direction(HexMath.N, Actions.North, "map.bind.hex.north", Key.W, Key.Numpad8);
+			Direction(HexMath.NE, Actions.NorthEast, "map.bind.hex.northEast", Key.E, Key.Numpad9);
+			Direction(HexMath.SW, Actions.SouthWest, "map.bind.hex.southWest", Key.Z, Key.Numpad1);
+			Direction(HexMath.S, Actions.South, "map.bind.hex.south", Key.X, Key.Numpad2);
+			Direction(HexMath.SE, Actions.SouthEast, "map.bind.hex.southEast", Key.C, Key.Numpad3);
+
+			// The middle of the numpad cluster reads the hex the cursor is on.
+			Keys.Register(Actions.Here, "map.bind.hex.here", Cursor.Announce).AddBinding(Key.Numpad5);
 			Keys.Register(Actions.Home, "map.bind.hex.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
+			Keys.Register(Actions.Coordinates, "map.bind.hex.coordinates", Cursor.AnnouncePosition).AddBinding(Key.K);
+			Keys.Register(Actions.ToggleCoordinates, "map.bind.hex.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
 			// F1 stays free here: on the world map it is the tutorials list.
-			Keys.Register(Actions.Details, "map.bind.hex.details", () => HexDetails.Open(Cursor.Hex)).AddBinding(Key.I);
+			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I);
 			Keys.Register(Actions.Activate, "map.bind.hex.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
 		}
+
+		private static void Direction(int direction, string key, string labelKey, Key letter, Key numpad)
+			=> Keys.Register(key, labelKey, () => Cursor.Step(direction)).AddBinding(letter).AddBinding(numpad).Repeating();
 
 		internal static void RegisterScreens() {
 			HexReadout.RegisterCorePieces();

@@ -12,7 +12,7 @@ namespace ATSAccessibility.UI {
 	///
 	/// The keys every menu shares: arrows move (Left and Right also expand, collapse and move in and
 	/// out of trees), Tab and Shift+Tab move between stops, Enter presses (and flips a toggle),
-	/// Backspace is the right click, Space or F1 reads the details, Plus and Minus adjust (with Shift a
+	/// Backspace is the right click, Space or F1 reads the details, Left and Right adjust (with Shift a
 	/// large step), Home and End jump, letters run the type-ahead, Escape goes back. Left and Right
 	/// adjust only outside tables: in a table they always move between columns.
 	/// </summary>
@@ -80,7 +80,7 @@ namespace ATSAccessibility.UI {
 				_lastSpokenNode = null;
 				_pendingFocus = null;
 				_pendingStop = null;
-				_liveKey = null;
+				_live.Rebaseline();
 			}
 			_graph = screen != null ? new KeyGraph(() => BuildRender(screen), _state) : null;
 		}
@@ -139,7 +139,8 @@ namespace ATSAccessibility.UI {
 			_lastSpokenKey = null;
 			_lastSpokenNode = null;
 			_pendingFocus = null;
-			_liveKey = null;
+			_pendingStop = null;
+			_live.Rebaseline();
 		}
 
 		/// <summary>The per-frame pull: rebuild + reconcile, establish initial focus when content appears,
@@ -163,7 +164,7 @@ namespace ATSAccessibility.UI {
 			}
 			_lastIdleRender = UnityEngine.Time.frameCount;
 
-			if (_state.CurKey == null && _pendingFocus == null) {
+			if (_state.CurKey == null && _pendingFocus == null && _pendingStop == null) {
 				// Unfocused screens (the map has the keyboard) stay unfocused until Tab seats a cursor.
 				if (Screen.StartUnfocused) return;
 				if (!_graph.Rerender()) return; // no content yet — Reconcile will seat the start node once there is
@@ -175,21 +176,27 @@ namespace ATSAccessibility.UI {
 					if (land != null) _graph.Focus(land.Id);
 				}
 			} else {
+				// A request made while nothing is focused (a map key that enters the HUD at a named
+				// stop): rerendering seats the start node as a side effect, so a request whose target
+				// is not there must put an unfocused screen back as it was.
+				bool wasUnfocused = _state.CurKey == null;
+				bool landed = !wasUnfocused;
 				if (!_graph.Rerender()) return; // nothing focusable this frame — retry
 				if (_pendingFocus != null) {
 					// One retry frame for a target focused mid-build; a target that still isn't in the
 					// render was removed — drop the request rather than re-seating every frame.
 					if (_graph.Current.Nodes.ContainsKey(_pendingFocus)) {
-						_graph.Focus(_pendingFocus);
+						landed |= _graph.Focus(_pendingFocus);
 						if (!_pendingAnnounce) { _lastSpokenKey = _pendingFocus; _lastSpokenNode = _graph.CurrentNode; }
 					}
 					_pendingFocus = null;
 				}
 				if (_pendingStop != null) {
 					var land = KeyGraph.StopLanding(_graph.Current, _graph.State, _pendingStop);
-					if (land != null) _graph.Focus(land.Id);
+					if (land != null) landed |= _graph.Focus(land.Id);
 					_pendingStop = null; // announce rides the normal differ below
 				}
+				if (!landed && Screen.StartUnfocused) { Blur(); return; }
 			}
 
 			var node = _graph.CurrentNode;
@@ -209,28 +216,12 @@ namespace ATSAccessibility.UI {
 		// changes (an async toggle settling, the game flipping a state) — state feedback in the
 		// architecture instead of per-element watcher machinery. Baselines silently whenever focus lands
 		// on a new identity (the focus announcement already spoke the initial state).
-		private ControlId _liveKey;
-		private readonly List<string> _liveValues = new List<string>();
+		private readonly LiveWatch _live = new LiveWatch();
 
 		private void WatchLive(GraphNode node) {
-			var anns = GraphAnnouncer.EffectiveAnnouncements(node); // type-merged + settings-filtered
-			if (anns.Count == 0) return;
-			bool baseline = _liveKey == null || !_liveKey.Equals(node.Id) || _liveValues.Count != anns.Count;
-			if (baseline) { _liveKey = node.Id; _liveValues.Clear(); }
-
-			for (int i = 0; i < anns.Count; i++) {
-				if (anns[i] == null || !anns[i].Live) {
-					if (baseline) _liveValues.Add(null);
-					continue;
-				}
-				string v = null;
-				try { v = anns[i].Text?.Invoke(); } catch { }
-				if (baseline) { _liveValues.Add(v); continue; }
-				if (!string.Equals(_liveValues[i], v)) {
-					_liveValues[i] = v;
-					if (!string.IsNullOrEmpty(v) && FocusMode.Active) Speak(v, interrupt: false);
-				}
-			}
+			var changed = _live.Poll(node, UnityEngine.Time.unscaledTime);
+			if (changed == null || !FocusMode.Active) return;
+			foreach (var text in changed) Speak(text, interrupt: false);
 		}
 
 		public override void AnnounceCurrent() {
@@ -287,7 +278,10 @@ namespace ATSAccessibility.UI {
 					return true;
 				case "ui.secondary":
 					if (_graph?.CurrentNode == null) return false;
-					if (_graph.CurrentNode.Vtable.OnSecondary != null) _graph.Secondary();
+					if (_graph.CurrentNode.Vtable.OnSecondary != null) {
+						_live.Activated(_graph.CurrentNode.Id, UnityEngine.Time.unscaledTime);
+						_graph.Secondary();
+					}
 					return true;
 				case "ui.back":
 					return Screen != null && Screen.InvokeAction(ActionIds.Back);
@@ -296,10 +290,6 @@ namespace ATSAccessibility.UI {
 					if (_graph.CurrentNode.Vtable.OnDetails != null) _graph.Details();
 					else Speak(Loc.T("common.nav.no_details"));
 					return true;
-				case "ui.increase": return Adjust(1, large: false);
-				case "ui.decrease": return Adjust(-1, large: false);
-				case "ui.increaseLarge": return Adjust(1, large: true);
-				case "ui.decreaseLarge": return Adjust(-1, large: true);
 				default:
 					return false;
 			}
@@ -318,10 +308,13 @@ namespace ATSAccessibility.UI {
 			var focusNode = _graph?.CurrentNode;
 			if (focusNode == null) return false;
 
-			// Outside a table, a focused slider adjusts on Left/Right (priority over navigation).
-			// Inside a table Left/Right always move between columns; Plus/Minus adjust there.
+			// A focused node that adjusts (a slider, a number) takes Left and Right before any
+			// navigation. Shift makes it a large step. Ctrl is a plain step with Ctrl held: where
+			// the step clicks one of the game's buttons, the game reads the held key itself.
 			if ((dir == NavDirection.Left || dir == NavDirection.Right) && KeyGraph.ArrowsAdjust(focusNode)) {
-				if (VtableAdjust(dir == NavDirection.Right ? 1 : -1, large: false)) return true;
+				var keyboard = UnityEngine.InputSystem.Keyboard.current;
+				bool large = keyboard != null && keyboard.shiftKey.isPressed;
+				if (VtableAdjust(dir == NavDirection.Right ? 1 : -1, large)) return true;
 			}
 
 			// Edge-wired movement first (rows/grids/flattened tree rows all ride edges).
@@ -362,7 +355,7 @@ namespace ATSAccessibility.UI {
 			Speak(GraphAnnouncer.LeafText(node), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
-			_liveKey = null;
+			_live.Rebaseline();
 		}
 
 		private bool Tab(int step) {
@@ -462,21 +455,14 @@ namespace ATSAccessibility.UI {
 		private bool VtableActivate() {
 			var node = _graph.CurrentNode;
 			if (node?.Vtable.OnActivate == null) return false;
+			_live.Activated(node.Id, UnityEngine.Time.unscaledTime); // a button disabling itself stays silent
 			_graph.Activate();
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
 			if (st != null) {
 				Speak(st(), interrupt: true);
-				_liveKey = null; // rebaseline: the change was just spoken synchronously
+				_live.Rebaseline(); // the change was just spoken synchronously
 			}
-			return true;
-		}
-
-		// Plus/Minus (Shift for a large step): adjust the focused node wherever it is, tables included.
-		// A node without an adjust slot takes the key silently.
-		private bool Adjust(int sign, bool large) {
-			if (_graph?.CurrentNode == null) return false;
-			VtableAdjust(sign, large);
 			return true;
 		}
 
@@ -488,7 +474,7 @@ namespace ATSAccessibility.UI {
 			var st = node?.Vtable.StateText;
 			if (st != null) {
 				Speak(st(), interrupt: true);
-				_liveKey = null; // rebaseline: the change was just spoken synchronously
+				_live.Rebaseline(); // the change was just spoken synchronously
 			}
 			return true;
 		}
