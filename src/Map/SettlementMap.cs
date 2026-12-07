@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using ATSAccessibility.Input;
 using ATSAccessibility.Screens;
-using ATSAccessibility.Settings;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Controller;
@@ -51,20 +50,6 @@ namespace ATSAccessibility.Map {
 			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus
 				&& !MB.PopupsService.AnyPopupActive();
 
-		// ---- settings ----
-
-		private static BoolSetting _coordinates;
-
-		/// <summary>Whether every tile readout ends with the tile's coordinates (Alt+K).</summary>
-		public static bool SpeakCoordinates => _coordinates != null && _coordinates.Value;
-
-		internal static void RegisterSettings() {
-			var category = new CategorySetting("map", "map.settings", localizationKey: "map.settings");
-			_coordinates = new BoolSetting("coordinates", "map.settings.coordinates", false, "map.settings.coordinates");
-			category.Add(_coordinates);
-			ModSettings.Root.Add(category);
-		}
-
 		// ---- Enter on a tile ----
 
 		private static readonly MapActivators<TileInfo> _activators = new MapActivators<TileInfo>();
@@ -97,6 +82,19 @@ namespace ATSAccessibility.Map {
 			}
 			GameMB.GameInputService.Pick(target);
 			return true;
+		}
+
+		// ---- details of a tile ----
+
+		/// <summary>What the details key reads on a tile: the unrevealed glade under fog, else what
+		/// stands on the tile, else the ground itself. The game's own live object, which the details
+		/// renderers (src/UI/Tooltips) know how to read.</summary>
+		public static object DetailsThing(TileInfo tile)
+			=> tile == null ? null : tile.Hidden ? tile.HiddenGlade : (object)tile.Object ?? tile.Field;
+
+		/// <summary>I or F1 on a tile: speak a one-line detail, or open the details reader over the map.</summary>
+		public static void OpenDetails(TileInfo tile) {
+			if (tile != null) UI.Tooltips.Details.Open(DetailsThing(tile));
 		}
 
 		// ---- placement: the build menu's way into the map ----
@@ -161,10 +159,10 @@ namespace ATSAccessibility.Map {
 
 			Keys.Register(Actions.Coordinates, "map.bind.cursor.coordinates",
 				() => { if (Loaded) Speak(Cursor.CoordinatesOf(Cursor.Position)); }).AddBinding(Key.K);
-			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", ToggleCoordinates).AddBinding(Key.K, alt: true);
+			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
 			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
 
-			Keys.Register(Actions.Details, "map.bind.tile.details", () => TileDetails.Open(Cursor.Tile))
+			Keys.Register(Actions.Details, "map.bind.tile.details", () => OpenDetails(Cursor.Tile))
 				.AddBinding(Key.I).AddBinding(Key.F1);
 			Keys.Register(Actions.Activate, "map.bind.tile.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
@@ -187,12 +185,6 @@ namespace ATSAccessibility.Map {
 			AddActivator(1000, PickObject);
 		}
 
-		private static void ToggleCoordinates() {
-			if (_coordinates == null) return;
-			_coordinates.Set(!_coordinates.Value);
-			Speak(Loc.T(_coordinates.Value ? "map.cursor.coordinates.on" : "map.cursor.coordinates.off"));
-		}
-
 		internal static void Speak(string text) => Tts.Speak(text, interrupt: true);
 
 		// Forget every registration and the state of the last load. The module can be loaded again
@@ -205,7 +197,7 @@ namespace ATSAccessibility.Map {
 			TileReadout.Clear();
 			_activators.Clear();
 			_placement = null;
-			_coordinates = null;
+			MapSettings.Reset();
 			Screen = null;
 		}
 	}

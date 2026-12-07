@@ -79,9 +79,11 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
-		public void ArrowsNeverAdjustInsideTables() {
-			Assert.False(KeyGraph.ArrowsAdjust(NodeWith((s, l) => { }, 0)));
-			Assert.False(KeyGraph.ArrowsAdjust(NodeWith((s, l) => { }, 3)));
+		public void ArrowsAdjustWhereverTheNodeIs() {
+			// Adjusting has priority over navigation everywhere, which is why screens keep
+			// adjustable values out of table rows.
+			Assert.True(KeyGraph.ArrowsAdjust(NodeWith((s, l) => { }, 0)));
+			Assert.True(KeyGraph.ArrowsAdjust(NodeWith((s, l) => { }, 3)));
 		}
 
 		[Fact]
@@ -91,8 +93,7 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
-		public void TableCellStillAdjustsThroughTryAdjust() {
-			// Plus and Minus reach a table cell's adjust even though the arrows do not.
+		public void AdjustPassesSignAndLargeStep() {
 			int got = 0;
 			bool gotLarge = false;
 			var state = new GraphState();
@@ -106,7 +107,7 @@ namespace ATSAccessibility.Tests {
 				return b.Build();
 			}, state);
 
-			Assert.False(KeyGraph.ArrowsAdjust(g.Rerender() ? g.CurrentNode : null));
+			Assert.True(KeyGraph.ArrowsAdjust(g.Rerender() ? g.CurrentNode : null));
 			Assert.True(g.TryAdjust(-1, true));
 			Assert.Equal(-1, got);
 			Assert.True(gotLarge);

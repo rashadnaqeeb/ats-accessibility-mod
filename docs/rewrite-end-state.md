@@ -44,12 +44,11 @@ Not copied from WOTR: sonar, wall tones, room maps, positional audio, party and 
 ### Same keys in every menu
 
 - Up and Down: move through a list, or rows of a table.
-- Left and Right: columns of a table; expand, collapse and move in and out of a tree.
+- Left and Right: change the number or slider under focus, as in WOTR; this takes priority over moving. Otherwise: columns of a table; expand, collapse and move in and out of a tree. Shift+Left and Shift+Right are a large step. Ctrl+Left and Ctrl+Right are the game's step of five where it has one.
 - Tab and Shift+Tab: next and previous part of the screen.
 - Enter: press (the left click). Also flips toggles.
 - Backspace: the right click, where the game has one.
 - Space or F1: read the details (tooltip).
-- Plus and Minus: change a number; with Shift, a large step. Addition to WOTR, so numbers inside tables can change while Left and Right still move. A slider outside a table also takes Left and Right.
 - Home and End: first and last. Letters: type-ahead. Escape: back.
 
 Focus follows the thing, not its position. If the game changes a list under you, you stay on the same item, or land on its neighbour and hear it. A value that changes while you are on it is spoken.
@@ -79,7 +78,7 @@ The scanner is the Civ V mod's scanner system, taken in completely (its model, k
 
 One screen over the game's BuildingPanel, with sections shared by every building type. Each section is a Tab stop, present only when the game shows it: status, workers, recipes, storage, rainpunk, upgrades, effects. Special buildings (hearth, port, glade event, storage, shrine, institution, poro, fishing hut) add their own sections.
 
-Recipes are a table. Columns: active, priority, limit, ingredients. Plus and Minus act on the cell you are on.
+Recipes are a list. Each recipe is one line: Enter turns it on or off, Right expands it into its own lines (priority, limit, ingredients). Left and Right change the number under focus. No value that can be changed sits in a table, because Left and Right would be trapped there; every such value gets a line of its own.
 
 ### World map
 
@@ -142,5 +141,6 @@ To prove in the first stage, in CrossOver:
 - Reflection is fine where the game forces it.
 - No catch-all reader. Popups are covered by generic handling for families, or by very short screens.
 - Hex handling and the whole scanner system come from the Civ V mod. No arrow keys on the world map.
+- No Plus and Minus keys. Left and Right adjust, as in WOTR. Recipes are an expanding list, not a table.
 
 The work is split up in `rewrite-plan.md`.

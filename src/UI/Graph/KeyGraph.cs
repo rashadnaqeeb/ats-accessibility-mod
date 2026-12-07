@@ -654,10 +654,11 @@ namespace ATSAccessibility.UI.Graph
         }
 
         /// <summary>Whether Left and Right adjust this node instead of navigating: it has an adjust
-        /// behavior and is not a table cell. Inside a table (<see cref="NodeVtable.Column"/> &gt;= 0)
-        /// Left and Right always move between columns and only Plus and Minus adjust.</summary>
+        /// behavior. Adjusting has priority over every kind of navigation, wherever the node is, so
+        /// an adjustable node traps Left and Right: screens do not put one in a table (it would block
+        /// the way between columns) but on a line of its own in a list or under a tree group.</summary>
         public static bool ArrowsAdjust(GraphNode node)
-            => node?.Vtable != null && node.Vtable.OnAdjust != null && node.Vtable.Column < 0;
+            => node?.Vtable != null && node.Vtable.OnAdjust != null;
 
         /// <summary>If the focused control adjusts (a slider, a number), adjust and return true;
         /// false = it has no adjust behavior.</summary>

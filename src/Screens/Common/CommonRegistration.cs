@@ -26,6 +26,14 @@ namespace ATSAccessibility.Screens.Common {
 			ScreenManager.Register(new ReportScreen());
 			ScreenManager.Register(new CreditsScreen());
 
+			// The game's small widgets that take over the pointer, whoever opens them.
+			ScreenManager.Register(new GoodsMenuScreen());
+			ScreenManager.Register(new IngredientsMenuScreen());
+			ScreenManager.Register(new RadialMenuScreen());
+			ScreenManager.Register(new GoodSliderScreen());
+			ScreenManager.Register(new StorageGoodScreen());
+			ScreenManager.Register(new BuildingListScreen());
+
 			// The game's one yes or no popup: its title is the screen's name, focus lands on the
 			// question, and Escape is Cancel.
 			ScreenManager.Register(new PopupScreen<DecisionPopup>(title: p => p.titleText, close: p => p.cancelButton));

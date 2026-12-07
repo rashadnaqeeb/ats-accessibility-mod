@@ -11,7 +11,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			Map.SettlementMap.RegisterInput(); // first: it forgets the last load's map registrations
 		}
 		public static void RegisterSettings() {
-			Map.SettlementMap.RegisterSettings();
+			Map.MapSettings.Register();
 		}
 	}
 }

@@ -1,0 +1,213 @@
+using System.Collections.Generic;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using Eremite;
+using Eremite.Buildings.UI;
+using Eremite.Controller;
+using Eremite.Services;
+using Eremite.View.HUD;
+using Eremite.View.HUD.Construction;
+using Eremite.View.UI;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.Common {
+	/// <summary>
+	/// The ring of goods the game shows when a requirement can be paid with one of several goods
+	/// (a glade event, the poro). The game has no control to click here: it marks the good the
+	/// mouse is over, and its own update loop watches the raw mouse button to take the marked one.
+	/// So Enter on a good does the two things the mouse does, through the game's own code: it
+	/// sends the slot the pointer (and takes it away from the others), which marks it, and then
+	/// runs the ring's own click handler, which takes the marked good, refuses a locked one with
+	/// the game's failed sound, and closes the ring. Escape is the ring's own back handler.
+	/// </summary>
+	public sealed class GoodsMenuScreen: TooltipScreen<GoodsMenu> {
+		protected override void Build(GraphBuilder b, GoodsMenu menu) {
+			foreach (var slot in menu.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				var node = GraphNodes.Button(
+					() => Loc.T("common.pick.counted", new { name = slot.Good.DisplayName, count = slot.GetAmount() }),
+					() => Pick(menu, slot), () => slot.isAllowed, pressWhenDisabled: true);
+				node.OnDetails = Details.Of(() => slot.Good);
+				b.AddItem(ControlNodes.Id(slot), node);
+			}
+		}
+
+		private static void Pick(GoodsMenu menu, GoodsMenuSlot pick) {
+			foreach (var slot in menu.slots)
+				if (slot != pick && slot.ActiveInHierarchy) Press.PointerExit(slot);
+			Press.PointerEnter(pick);
+			bool allowed = pick.isAllowed;
+			menu.OnClicked();
+			if (!allowed) ControlNodes.Refuse();
+		}
+	}
+
+	/// <summary>
+	/// The ring of alternative ingredients of a recipe. Each is a switch: Enter clicks its button,
+	/// which allows or forbids the ingredient. The game cycles an ingredient's priority (0 to 3) on
+	/// Shift and click; here that is Right (Left goes the other way round the cycle, by three such
+	/// clicks) or Backspace. Escape is the ring's own back handler.
+	/// </summary>
+	public sealed class IngredientsMenuScreen: TooltipScreen<IngredientsMenu> {
+		// The frame a priority was changed: the node is declared afresh on every render, so "this
+		// key changed the priority" cannot live in the node.
+		private int _priorityFrame = -1;
+
+		protected override void Build(GraphBuilder b, IngredientsMenu menu) {
+			foreach (var slot in menu.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				var node = b.Toggle(slot.button, () => slot.state.allowed,
+					() => Loc.T("common.pick.counted", new { name = MB.Settings.GetGood(slot.state.good).displayName.Text, count = slot.GetAmount() }));
+				node.With(new NodeAnnouncement(() => slot.state.priority > 0 ? Priority(slot) : null, kind: AnnouncementKinds.Value));
+				var allowed = node.StateText;
+				node.StateText = () => _priorityFrame == Time.frameCount ? Priority(slot) : allowed?.Invoke();
+				node.OnAdjust = (sign, large) => NextPriority(slot, sign > 0 ? 1 : 3);
+				node.OnSecondary = () => {
+					NextPriority(slot, 1);
+					Tts.Speak(Priority(slot), interrupt: true);
+				};
+				node.OnDetails = Details.Of(() => slot.state.good);
+			}
+		}
+
+		private static string Priority(IngredientsMenuSlot slot) => Loc.T("common.pick.priority", new { number = slot.state.priority });
+
+		private void NextPriority(IngredientsMenuSlot slot, int clicks) {
+			for (int i = 0; i < clicks; i++)
+				if (!Press.Left(slot.button, ClickModifier.More)) { ControlNodes.Refuse(); return; }
+			_priorityFrame = Time.frameCount;
+		}
+	}
+
+	/// <summary>
+	/// Every ring menu built on the game's RadialMenu: the worker's species (RacesMenu), a
+	/// cornerstone forge's hooks, effects and picture, a port's building category. One screen
+	/// serves them all, over whichever is showing. Each choice is the slot's own button; the
+	/// picked one says "selected". A species reads its name and how many of it are free. Escape
+	/// is the ring's own back handler.
+	/// </summary>
+	public sealed class RadialMenuScreen: ViewScreen<RadialMenu> {
+		public override string Key => "overlay.radialmenu";
+		public override int Layer => Layers.Overlay;
+
+		// Several ring classes, one showing at a time: looked up afresh while none is found shown.
+		protected override RadialMenu Resolve() {
+			var current = base.Resolve();
+			return current != null && current.gameObject.activeInHierarchy ? current : Locate();
+		}
+
+		protected override RadialMenu Locate() {
+			var controller = MainController.Instance;
+			var service = controller != null && controller.AppServices != null ? controller.AppServices.TooltipsService as TooltipsService : null;
+			if (service == null) return null;
+			foreach (var tooltip in service.tooltips.Values)
+				if (tooltip is RadialMenu menu && menu != null && menu.gameObject.activeInHierarchy) return menu;
+			return null;
+		}
+
+		protected override bool IsShown(RadialMenu menu) => menu.gameObject.activeInHierarchy;
+
+		protected override void Build(GraphBuilder b, RadialMenu menu) {
+			int number = 0;
+			var reader = new ViewReader(b)
+				.Skip(menu.backgroundButton)
+				.On<RadialMenuSlot>(slot => {
+					int option = ++number;
+					var node = b.Tab(slot.button, () => slot.highlight.activeSelf, () => NameOf(slot, option));
+					node.ControlType = ControlTypes.RadioButton;
+				})
+				.On<RacesMenuSlot>(slot => {
+					if (slot.IsHidden()) return;
+					b.Button(slot.button, () => Loc.T("common.pick.counted", new { name = slot.race.displayName.Text, count = slot.counter.text }))
+						.WithDetails(Details.Of(() => slot.race));
+				});
+			// The rings' extra buttons are pictures.
+			if (menu is RacesMenu races) reader.Use(races.removalButton, ControlNodes.Button(races.removalButton, () => Loc.T("common.pick.remove")));
+			if (menu is EffectsRadialMenu effects) reader.Use(effects.noneButton, ControlNodes.Button(effects.noneButton, () => ControlLabels.Of(effects.noneButton) ?? Loc.T("common.pick.none")));
+			reader.Read(menu.transform);
+		}
+
+		// A choice is a picture: its name is what its tooltip says, and a bare picture (the forge's
+		// cornerstone pictures) is told apart by its number.
+		private static string NameOf(RadialMenuSlot slot, int option) {
+			string name = Details.NameOfControl(slot.button);
+			if (string.IsNullOrWhiteSpace(name) && slot.HasTooltip) name = slot.GetTooltipDesc();
+			return string.IsNullOrWhiteSpace(name) ? Loc.T("common.pick.option", new { number = option }) : name;
+		}
+	}
+
+	/// <summary>
+	/// The amount picker the trader's panel opens for a good. Its title is the good's name. The
+	/// amount is one node: Left and Right change it by one through the picker's own slider (Shift:
+	/// a tenth of what there is), and a text field takes a typed amount. The game's own step
+	/// buttons, Auto, Confirm and Cancel follow. Escape is Cancel, which puts the old amount back.
+	/// </summary>
+	public sealed class GoodSliderScreen: TooltipScreen<GoodSlider> {
+		protected override string Title(GoodSlider view) => view.nameText.text;
+		protected override Component CloseControl(GoodSlider view) => view.cancelButton;
+
+		protected override void Build(GraphBuilder b, GoodSlider view) {
+			b.Text(view.labelText);
+			b.Add(view.slider, () => {
+				var node = GraphNodes.Slider(() => Loc.T("common.amount.label"),
+					() => Loc.T("common.amount.of", new { amount = view.currentAmount, max = Mathf.RoundToInt(view.slider.maxValue) }),
+					(sign, large) => {
+						int step = large ? Mathf.Max(1, Mathf.RoundToInt(view.slider.maxValue / 10f)) : 1;
+						if (!Set.Slider(view.slider, view.currentAmount + sign * step)) ControlNodes.Refuse();
+					},
+					() => Press.CanPress(view.slider));
+				node.OnDetails = Details.Of(() => view.good);
+				return node;
+			});
+			b.TextField(view.inputField, () => Loc.T("common.amount.type"));
+			foreach (var step in view.amountButtons) b.Button(step);
+			b.Button(view.autoButton);
+			b.Button(view.confirmButton);
+			b.Button(view.cancelButton);
+		}
+	}
+
+	/// <summary>
+	/// The small editor a good in the main storage opens on a right click: its storage limit and
+	/// whether it is tracked on the HUD. Its title is the good's name.
+	/// </summary>
+	public sealed class StorageGoodScreen: TooltipScreen<SimpleStorageGoodSlotTooltip> {
+		protected override string Title(SimpleStorageGoodSlotTooltip view) => view.nameText.text;
+		protected override Component CloseControl(SimpleStorageGoodSlotTooltip view) => view.cancelButton;
+
+		protected override void Build(GraphBuilder b, SimpleStorageGoodSlotTooltip view) {
+			b.Text(view.descText);
+			b.Text(view.labelText);
+			b.Toggle(view.limitToggle, () => Loc.T("common.storage.limit_on"));
+			b.TextField(view.inputField, () => Loc.T("common.storage.limit"));
+			b.Toggle(view.trackedToggle, () => Loc.T("common.storage.tracked"));
+			b.Button(view.cancelButton);
+		}
+	}
+
+	/// <summary>
+	/// The list of buildings the build menu shows for a category. Its title is the category. Each
+	/// building is its slot's own button: Enter is the left click (the game then starts placing
+	/// it and closes the list), Backspace the right click, Space the building's details. Escape is
+	/// the list's own back handler.
+	/// </summary>
+	public sealed class BuildingListScreen: TooltipScreen<BuildingsSmallListTooltip> {
+		public override int Layer => Layers.Panel;
+		// Picking a building starts placing it, which is the map's business: when the list goes,
+		// the keyboard goes to the map, not back to the HUD control that opened the list.
+		public override bool IsPlayerWindow => true;
+
+		protected override bool IsShown(BuildingsSmallListTooltip view) => view.isShown && view.gameObject.activeInHierarchy;
+		protected override string Title(BuildingsSmallListTooltip view) => view.model != null ? view.model.displayName.Text : null;
+
+		protected override void Build(GraphBuilder b, BuildingsSmallListTooltip view) {
+			foreach (var slot in view.slots) {
+				if (!GraphBuilderControls.Shown(slot) || !slot.HasModel()) continue;
+				var node = b.Button(slot.button, () => slot.model.displayName.Text).WithDetails(Details.Of(() => slot.model));
+				if (GraphBuilderControls.Shown(slot.counter)) node.WithValue(() => slot.counter.text);
+			}
+		}
+	}
+}
