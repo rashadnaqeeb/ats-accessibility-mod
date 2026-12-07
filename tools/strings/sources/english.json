@@ -67,6 +67,7 @@
   "075c4271224a1f6e": "trader accepts",
   "075eef08b31ffdc5": "Range: {count}",
   "07892edc8629046f": "Seeded with {crop}",
+  "078d987061445426": "Acute",
   "07b568af3e93eb8e": "No free {species} workers",
   "08351dfff41ee36f": "{count} {species}",
   "084189ee4cb4eeeb": "{count} skipped",
@@ -148,6 +149,10 @@
     "one": "{count} Crude Workstation",
     "other": "{count} Crude Workstations"
   },
+  "1245e6ba131a70da": {
+    "one": "No more than {count} bonus",
+    "other": "No more than {count} bonuses"
+  },
   "12698ce1ea5cd4ab": "Skipped",
   "1332fb5ec2c9e1c2": "{objective}, {stored} in storage",
   "13679bce9198282a": "Ready to collect",
@@ -216,6 +221,7 @@
     "other": "{count} Wandering Merchants - Seer"
   },
   "1a41465aa3d10812": "Orders to pick, {count}",
+  "1a68548f90da2bfc": "Semicolon",
   "1a77cb8de21b0515": "glade-small",
   "1add8801662727be": "Scanner: search by name",
   "1b16b1df538ba12d": "n",
@@ -231,12 +237,14 @@
     "one": "{count} Trappers' Camp",
     "other": "{count} Trappers' Camps"
   },
+  "1d24fd2270842def": "@GameUI_CornerstonesPopup_EtherealTooltip_Header Ephemeral",
   "1d3d9e3d97595445": "@MenuUI_KeyBindings_Action_BuildingMirroring Mirror Building",
   "1d753e4c2fb3171c": "{name}, won",
   "1d80063421d89862": "Maximum {name} reached",
   "1d9d5fe05b3639e6": "Hostility increased to level {level}",
   "1daee0c61f120235": "Speech reset to {voice}",
   "1dfe930a3745cb39": "Unknown species",
+  "1e29e69fb899939b": "Exclamation Mark",
   "1e397549255162d8": "Cost: {good}, {stored} in storage",
   "1e694dc76ba84647": "at hostility {level}, in {season}",
   "1e7827c7d2cf9671": {
@@ -305,6 +313,10 @@
   "2381c6d6ae0250f0": "blocked by unexplored glade",
   "23942a9495c7c8ef": "{name}, {count}",
   "239abf4110f0c338": "global limit {limit}",
+  "23aff3e3d6cf9c54": {
+    "one": "{count} forbidden",
+    "other": "{count} forbidden"
+  },
   "23ed4e77851f9c7b": "Claimed {rewards}",
   "23fde6031da44a11": "Change good",
   "24182237201a68d2": {
@@ -383,6 +395,7 @@
     "other": "{count} tiles of Fertile Soil"
   },
   "2daa8d4a05dfc643": "south",
+  "2df3eebf338da902": "At Sign",
   "2e1cfa82b035c26c": "empty",
   "2e26e5dda31046ab": {
     "one": "{count} Reed Field (Small)",
@@ -452,6 +465,7 @@
   "361e48d0308f20e3": "end",
   "367d0987e0d97785": "Forest mysteries: {positive} positive, {negative} negative",
   "36c79c5944604d98": "due {season}, year {year}, {time} left",
+  "36dde745cd4db015": "Forbidden glade revealed",
   "372df3a21e2e81ed": {
     "one": "{count} Blood Flower",
     "other": "{count} Blood Flowers"
@@ -519,6 +533,7 @@
   "3db6cdd303b68f98": "Cannot mirror",
   "3dffb66796d6bbd6": "Unpaused",
   "3e7a4315c41c6b9c": "no change till edge",
+  "3e87c2c2d11203db": "Right Bracket",
   "3e91b6413a5c25d9": "Open mod menu",
   "3e943835dcfc5f7b": "Set numbered bookmark",
   "3eb0ab93e55f450b": {
@@ -535,6 +550,7 @@
   "3fc9b689459d738f": "something",
   "400d36dcd634e994": "{name}, all {amount} taken",
   "401b04e4bd303f78": "Set bookmark",
+  "40e1aea0fb8ba86c": "Apostrophe",
   "40f02b41418d7e1c": {
     "one": "{count} Granary",
     "other": "{count} Granaries"
@@ -550,6 +566,11 @@
   },
   "41701ac048d53e69": "Close, or open the game menu",
   "41c06b57476067eb": "Skip left to the next different tile",
+  "420b1c381c708681": "Double Quote",
+  "427261729f994321": {
+    "one": "{count} dangerous",
+    "other": "{count} dangerous"
+  },
   "428d515bef53dcf4": "transport queued",
   "42b32a3e0351305c": "Maximum neighboring towns selected",
   "42ba1e3037167eb6": "Lowest priority",
@@ -730,6 +751,7 @@
   "52ca766d0765f2ed": "times {count}",
   "52dc540550435538": "Blueprints unlocked",
   "530690114b41bdf1": "favored",
+  "537b79e97710abea": "Caret",
   "53a34f4505ad9632": "{offer}. {reason}",
   "53ab6d9fe0779bc2": "{sale}, {time} left",
   "53d993c7a1658763": "@GameUI_Stats_NormalGladesDiscovered Small Glades",
@@ -799,6 +821,7 @@
     "one": "{count} Lurker",
     "other": "{count} Lurkers"
   },
+  "5c033324ae86f0b5": "Colon",
   "5c17050165a26b5d": "{count} east",
   "5c1df39b8c00c0a8": "Purchased {name}",
   "5c2a98182c42f2ed": "No glade events with workers",
@@ -852,6 +875,7 @@
   "633f4d93a148e46c": "{price} Impatience",
   "6354f629dbb8a7f4": "Tracked orders",
   "638e249f4a15ebb8": "Filter",
+  "6397d62c92f5203c": "Dollar",
   "63a3c4ea3523fb77": {
     "one": "{count} Advanced Rain Collector",
     "other": "{count} Advanced Rain Collectors"
@@ -873,6 +897,7 @@
   "654dec30f8c3afc5": "off the map",
   "658ace74701b4d47": "fits",
   "65a845155482f4a4": "selected, changes: {count}",
+  "66042131f7b533a3": "Tilde",
   "661d882f1495ec87": "key binding",
   "6637b88f6e6818d9": {
     "one": "{count} Fallen Harpy Scientists",
@@ -918,6 +943,7 @@
     "one": "{count} Water Barrels",
     "other": "{count} Water Barrels"
   },
+  "6abe4844606815f0": "Left Bracket",
   "6af11cc594045511": "Pitch",
   "6afaae5d24b64779": "Screen readers",
   "6b7abd2b1a04392c": "{count} unknown species",
@@ -940,6 +966,7 @@
     "other": "{count} Harvesters' Camps"
   },
   "6e3f8bb8e5317e98": "needs the previous upgrade",
+  "6e795d4d3cc21c5c": "Period",
   "6e86d6c582d6a0f1": "World map menu",
   "6e94fc2106584b2d": "@GameUI_IdleBuildingIconTooltip_Header Idle Building",
   "6eaa2f31ecb4a0bd": {
@@ -979,6 +1006,7 @@
     "one": "{count} Wandering Merchant - Shaman",
     "other": "{count} Wandering Merchants - Shaman"
   },
+  "72fddc2b9230f61b": "Grave",
   "735beee2e390c797": "Minimum",
   "73817b249283c8b9": "Lower priority",
   "7383e3feacc36f10": {
@@ -1021,6 +1049,7 @@
   "76a796208b71779c": "west",
   "76d81a541040e198": "not reached",
   "76f75e6129fe3013": "lost",
+  "774b3dff4a0e941f": "Greater Than",
   "774d536e68b64543": "Workers: {count} of {places}",
   "775497239acbb83c": "Created {name}",
   "777b37aaed281179": "{name}, {problem}",
@@ -1090,6 +1119,7 @@
   "7f09fbda00239c1f": "workers required: {workers}",
   "7f692bc6ed459316": "southwest",
   "7f9b14bb981bf08b": "Toggle tree mark",
+  "80f2d0366b04000c": "Comma",
   "80ff0c0642276f66": "{name} is off",
   "8116f24b1ebd9a12": "Embark status and the way to the last town",
   "81c3ef68524c4edf": "Numpad 9",
@@ -1139,6 +1169,7 @@
     "other": "{count} Totems of Denial"
   },
   "88159cd8e6def1ab": "Last minute",
+  "882f88ad7d13ab6f": "reserve set",
   "883361d5d682a157": "Right",
   "889969817ea39d83": "{species} {population}, resolve {resolve} of {threshold}",
   "88b04dfd984f00ab": "{name} delivered. Reward: {reward}",
@@ -1163,6 +1194,7 @@
     "other": "{count} Fox Houses"
   },
   "8a5e6355730ac925": "Blueprint available",
+  "8a7843789f8d740a": "Plus",
   "8a8ae8d4681434b9": "{key} is used by {other}. Press it again to take it, or press another key",
   "8a91c3ae834fb990": "Random seed",
   "8aa318eb7eaa233a": "Insert",
@@ -1186,6 +1218,7 @@
   "8c4d24d05846b964": "Move cancelled",
   "8c787a03154941d2": "Missing goods",
   "8c7a986a3cddc7c1": "1 tile",
+  "8c7bb17077372792": "Asterisk",
   "8cb70e83bd5126e7": "{goods} or {good}",
   "8d1421397830cbc3": "fair deal",
   "8d14f6e72de8f18a": "Events",
@@ -1208,6 +1241,7 @@
   "8ec3092cc381b9f9": "{x}, {y}",
   "8eddda868fa5acb0": "Seal candidate",
   "8eddde9b019c14cd": "Seal info",
+  "8f0054173c5d4ad5": "Diaeresis",
   "8fcf31c41d7435d1": "{state}, {impact}",
   "8febed5f4e9d601f": "Nearby: {suppliers}",
   "9077a22ccde693ea": "Hearth level change",
@@ -1310,11 +1344,13 @@
   "9afb3c792757d751": "ready: {action}",
   "9bbca064441fc60e": "{count}{direction}",
   "9bc8ae402fc2e198": "{buffer}: empty",
+  "9befa3c6323990ca": "Minus",
   "9c006b70dc607901": "{count} {race}",
   "9c1302b26341d804": "Show related goods",
   "9c1b398ec53e8aed": "No Blightrot Cysts",
   "9c643ee5a3bc7bd8": "{category} x{amount}: {species}, {met} of {total} villagers",
   "9c9060a2cd33ca55": "@MenuUI_KeyBindings_Action_SleepBuilding Activate/Deactivate Building",
+  "9c92721ec67ac82c": "Slash",
   "9c9863ee483cb3ea": "{goods} to reach {percent}",
   "9d43d9c64da1cd4d": {
     "one": "{count} Golden Treasure Stag",
@@ -1416,6 +1452,7 @@
   "a8e49a9d173a71c4": "radio button",
   "a8f47c1fbaeb0699": "Cannot build another {name}",
   "a9041da4472125cd": "Moving {name}, {shape}",
+  "a91069147f9bd924": "Hash",
   "a91d00879a3d42df": "Delete category",
   "a95ef0c91be9154a": "Keyword added",
   "aa079270e0782a9c": {
@@ -1449,6 +1486,7 @@
     "one": "{count} Guild House",
     "other": "{count} Guild Houses"
   },
+  "ab7e3aa3d0d8c787": "Less Than",
   "abd34f5fbe14dc0e": "Press again to confirm the move, cost {cost}",
   "abe0007230f37363": "Rewards to pick: {count}",
   "ac0394c311044182": {
@@ -1545,6 +1583,7 @@
     "one": "{count} Leech Broodmother (Large)",
     "other": "{count} Leech Broodmothers (Large)"
   },
+  "b4dc66dde806261b": "off",
   "b53557b24e111e0f": "no limit",
   "b595b214b5d4865e": "2x",
   "b59629af313134d1": "toggle",
@@ -1568,6 +1607,7 @@
     "other": "{count} Scribes"
   },
   "b8bd0f35de83388b": "{need}, {species}",
+  "b8d31e852725afb1": "on",
   "b8d98dc47e4a6530": "{altar}, next at {reputation} reputation",
   "b90583e5435b925c": "{name} cannot be moved",
   "b9857dd41850d6c8": "not allowed here",
@@ -1602,6 +1642,7 @@
   "bdbfc729c8b204ac": "No fishing ponds in range",
   "bdd254b65baac169": "Build",
   "bded50094180a59a": "{hearth} leveled down",
+  "be027807e7910405": "Dangerous glade revealed",
   "be176b0015c424b7": "Map",
   "be82159f2a173e66": {
     "one": "{count} Beaver House",
@@ -1878,6 +1919,7 @@
     "other": "{count} Hidden Trader Cemeteries"
   },
   "dc8659db6d416dc3": "Enter",
+  "dc937b59892604f5": "None",
   "dc95e1c065b5dd07": "{name}, {summary}",
   "dcc10bfd55acda92": "Everywhere",
   "dcc839a4015c4b7d": "View",
@@ -2051,6 +2093,7 @@
   "edc843e36ef77eca": "Distance at which the beep fades out",
   "edce70cca8ad4701": "under way",
   "ede76a47060bf7df": "combo box",
+  "ee1ae22b445cf1cc": "Underscore",
   "ee3e53653f5be750": "{buffer}: {item}",
   "ef41b24fb569d658": {
     "one": "{count} Butcher",
@@ -2079,6 +2122,7 @@
   "f121a28fa9c6f0e9": "Next building",
   "f12cdcb395a7af14": "Trees to cut",
   "f12f059791572157": "Sells for {value} {currency}",
+  "f144a3e6da53871b": "Backslash",
   "f144dcc35b208233": "{index} of {count}",
   "f173db6fca22bfcb": "burns {time}",
   "f19badb6df2335de": "Rewards: {rewards}",
@@ -2159,6 +2203,7 @@
   "f8c104249eb21c8b": "Nothing selected",
   "f8faf5fcaef561a7": "No more activations available this run.",
   "f91e547f8dc1d5ac": "Event not started",
+  "f939ae3d30c69e33": "Equals",
   "f950512b7c3982cf": "Speed 3x",
   "f95fa31f37d94745": "{count} with {grade}",
   "f95fe4815b80f8a8": "rewards: {count}",
