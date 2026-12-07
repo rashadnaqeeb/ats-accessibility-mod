@@ -432,9 +432,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? effect.Description : name;
 		}
 
+		// One link per line, to what the line says: the good where the line is "15 Amber", the
+		// effect otherwise.
 		internal static object[] EffectLinks(EffectModel effect) {
 			if (effect is GoodsEffectModel goods && goods.good != null && goods.good.good != null)
-				return new object[] { effect, goods.good.good };
+				return new object[] { goods.good.good };
 			return new object[] { effect };
 		}
 	}
