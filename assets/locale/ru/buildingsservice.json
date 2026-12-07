@@ -1,0 +1,13 @@
+{
+  "buildingsservice.section.services": "Услуги",
+  "buildingsservice.section.happiness": "Счастье",
+  "buildingsservice.section.needs": "Потребности",
+  "buildingsservice.section.bait": "Наживка",
+  "buildingsservice.section.goods": "Товары",
+  "buildingsservice.section.haulers": "Носильщики",
+  "buildingsservice.house.locked": "Заблокировано",
+  "buildingsservice.effect.active": "активно",
+  "buildingsservice.effect.workers": "требуется {workers} рабочих",
+  "buildingsservice.goods.minimum_value": "резерв {amount}",
+  "buildingsservice.goods.tracked": "Отслеживается"
+}
