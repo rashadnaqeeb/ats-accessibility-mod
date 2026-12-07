@@ -17,7 +17,7 @@
   "guidance.tutorial.hint.engines": "键盘操作：车间面板已打开。按 {next} 移到 {stop}，再到连接管道的按钮上按 {press}。",
   "guidance.tutorial.hint.capital": "键盘操作：按 {next} 移到 {stop}，再到 {line} 一项按 {press}。",
   "guidance.tutorial.hint.cycle": "键盘操作：按 {next} 移到 {stop}，再到 {line} 一项按 {press}。",
-  "guidance.tutorial.hint.embark": "键盘操作：用 {keys} 在地图上移动，到范围内的格子上按 {press}。按 {status} 可听取该格子能否出发。",
+  "guidance.tutorial.hint.embark": "键盘操作：用 {keys} 在地图上移动，到范围内的地块上按 {press}。按 {status} 可听取能否前往该地块。",
   "guidance.intro.title": "开场动画。按住 {key} 跳过。",
   "guidance.bind.tutorial.repeat": "重复教程指示"
 }

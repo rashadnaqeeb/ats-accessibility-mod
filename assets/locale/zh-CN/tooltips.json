@@ -7,12 +7,12 @@
   "tooltips.stars": {
     "other": "{count} 星"
   },
-  "tooltips.amount_of": "{amount} {name}",
+  "tooltips.amount_of": "{name} {amount}",
   "tooltips.villagers_of": "{count} 名{species}",
   "tooltips.category": "类别",
   "tooltips.stored": "库存",
-  "tooltips.good.sell_value": "售价 {value} {currency}",
-  "tooltips.good.buy_value": "买价 {value} {currency}",
+  "tooltips.good.sell_value": "卖出价 {value} {currency}",
+  "tooltips.good.buy_value": "买入价 {value} {currency}",
   "tooltips.good.used_for": "用于：{goods}",
   "tooltips.species.favored": "受偏袒",
   "tooltips.species.not_favored": "未受偏袒",

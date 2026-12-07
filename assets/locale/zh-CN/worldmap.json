@@ -1,6 +1,6 @@
 {
   "worldmap.fact": "{label}：{value}",
-  "worldmap.bind.readout.embark": "能否出发，以及到上一座城镇的方向",
+  "worldmap.bind.readout.embark": "能否出发，以及最近建立的城镇的方向",
   "worldmap.bind.readout.cycle": "循环信息",
   "worldmap.bind.readout.cycleAnywhere": "循环信息，世界地图任何菜单",
   "worldmap.bind.readout.seals": "封印信息",
@@ -17,7 +17,7 @@
     "other": "循环剩余 {count} 年"
   },
   "worldmap.cycle.storm": "疫腐风暴逼近",
-  "worldmap.cycle.games": "{played} 局胜 {won} 局",
+  "worldmap.cycle.games": "已玩 {played} 局，胜 {won} 局",
   "worldmap.cycle.city_won": "{name}，胜利",
   "worldmap.cycle.city_lost": "{name}，失败",
   "worldmap.cycle.end": "结束循环",

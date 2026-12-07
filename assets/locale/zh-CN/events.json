@@ -79,7 +79,7 @@
   "events.hearth.level_down": "{hearth} 降级：{level}",
   "events.hearth.level_none": "{hearth} 降级",
   "events.hearth.corrupted": "{hearth} 遭疫腐病腐蚀",
-  "events.altar.pick": "{altar}：有待选项，风暴结束前有效",
+  "events.altar.pick": "{altar}：等待选择，风暴结束前有效",
   "events.sacrifice.stopped": "献祭已停止：{good} 耗尽",
   "events.building.idle": "{building} 闲置",
   "events.hostility.up": "敌意升至等级 {level}",

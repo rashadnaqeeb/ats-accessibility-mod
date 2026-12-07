@@ -90,10 +90,10 @@
     "other": "{count} 片沼泽麦田（小）"
   },
   "plurals.deposit.Universal Node Dewberries - Big": {
-    "other": "{count} 丛露莓灌木丛（大）"
+    "other": "{count} 处露莓灌木丛（大）"
   },
   "plurals.deposit.Universal Node Dewberries - Small": {
-    "other": "{count} 丛露莓灌木丛（小）"
+    "other": "{count} 处露莓灌木丛（小）"
   },
   "plurals.deposit.Universal Node Leather - Big": {
     "other": "{count} 处水黾蜕皮（大）"
@@ -243,7 +243,7 @@
     "other": "{count} 座炼金术士的小屋"
   },
   "plurals.building.Artisan": {
-    "other": "{count} 座工匠"
+    "other": "{count} 家工匠"
   },
   "plurals.building.Brewery": {
     "other": "{count} 座啤酒厂"
@@ -255,13 +255,13 @@
     "other": "{count} 座砖厂"
   },
   "plurals.building.Carpenter": {
-    "other": "{count} 座木工"
+    "other": "{count} 家木工"
   },
   "plurals.building.Clothier": {
-    "other": "{count} 座裁缝"
+    "other": "{count} 家裁缝"
   },
   "plurals.building.Cobbler": {
-    "other": "{count} 座鞋匠"
+    "other": "{count} 家鞋匠"
   },
   "plurals.building.Cooperage": {
     "other": "{count} 座制桶工场"
@@ -288,7 +288,7 @@
     "other": "{count} 座压榨工坊"
   },
   "plurals.building.Provisioner": {
-    "other": "{count} 座杂货商"
+    "other": "{count} 家杂货商"
   },
   "plurals.building.Scribe": {
     "other": "{count} 座抄写室"
@@ -303,7 +303,7 @@
     "other": "{count} 座冲压厂"
   },
   "plurals.building.Supplier": {
-    "other": "{count} 座供应商"
+    "other": "{count} 家供应商"
   },
   "plurals.building.Tea House": {
     "other": "{count} 座茶室"
@@ -318,7 +318,7 @@
     "other": "{count} 座工具车间"
   },
   "plurals.building.Weaver": {
-    "other": "{count} 座编织工"
+    "other": "{count} 家编织工"
   },
   "plurals.building.Workshop": {
     "other": "{count} 座车间"
@@ -339,7 +339,7 @@
     "other": "{count} 座临时工作站"
   },
   "plurals.building.Apothecary": {
-    "other": "{count} 座药剂师"
+    "other": "{count} 家药剂师"
   },
   "plurals.building.Bakery": {
     "other": "{count} 座面包店"
@@ -600,7 +600,7 @@
     "other": "{count} 个幽灵宝箱"
   },
   "plurals.relic.Escaped Convicts": {
-    "other": "{count} 处逃犯"
+    "other": "{count} 伙逃犯"
   },
   "plurals.relic.Corrupted Caravan": {
     "other": "{count} 支腐烂的车队"
@@ -612,10 +612,10 @@
     "other": "{count} 处粘土节点（小）"
   },
   "plurals.relic.DebugNode_DewberryBushBig": {
-    "other": "{count} 丛露莓灌木丛（大）"
+    "other": "{count} 处露莓灌木丛（大）"
   },
   "plurals.relic.DebugNode_DewberryBushSmall": {
-    "other": "{count} 丛露莓灌木丛（小）"
+    "other": "{count} 处露莓灌木丛（小）"
   },
   "plurals.relic.DebugNode_FlaxBig": {
     "other": "{count} 片亚麻田（大）"
@@ -870,16 +870,16 @@
     "other": "{count} 座炼金术士的小屋"
   },
   "plurals.relic.Ruined Apothecary (no reward)": {
-    "other": "{count} 座药剂师"
+    "other": "{count} 家药剂师"
   },
   "plurals.relic.Ruined Apothecary": {
-    "other": "{count} 座药剂师"
+    "other": "{count} 家药剂师"
   },
   "plurals.relic.Ruined Artisan (no reward)": {
-    "other": "{count} 座工匠"
+    "other": "{count} 家工匠"
   },
   "plurals.relic.Ruined Artisan": {
-    "other": "{count} 座工匠"
+    "other": "{count} 家工匠"
   },
   "plurals.relic.Ruined Bakery (no reward)": {
     "other": "{count} 座面包店"
@@ -954,10 +954,10 @@
     "other": "{count} 座罐装厂"
   },
   "plurals.relic.Ruined Carpenter (no reward)": {
-    "other": "{count} 座木工"
+    "other": "{count} 家木工"
   },
   "plurals.relic.Ruined Carpenter": {
-    "other": "{count} 座木工"
+    "other": "{count} 家木工"
   },
   "plurals.relic.Ruined Cellar (no reward)": {
     "other": "{count} 座地窖"
@@ -978,10 +978,10 @@
     "other": "{count} 处粘土坑"
   },
   "plurals.relic.Ruined Cobbler (no reward)": {
-    "other": "{count} 座鞋匠"
+    "other": "{count} 家鞋匠"
   },
   "plurals.relic.Ruined Cobbler": {
-    "other": "{count} 座鞋匠"
+    "other": "{count} 家鞋匠"
   },
   "plurals.relic.Ruined Cookhouse (no reward)": {
     "other": "{count} 座厨房"
@@ -1197,10 +1197,10 @@
     "other": "{count} 座压榨工坊"
   },
   "plurals.relic.Ruined Provisioner (no reward)": {
-    "other": "{count} 座杂货商"
+    "other": "{count} 家杂货商"
   },
   "plurals.relic.Ruined Provisioner": {
-    "other": "{count} 座杂货商"
+    "other": "{count} 家杂货商"
   },
   "plurals.relic.Ruined Rain Catcher (no reward)": {
     "other": "{count} 个集雨器"
@@ -1224,10 +1224,10 @@
     "other": "{count} 座抄写室"
   },
   "plurals.relic.Ruined Sewer (no reward)": {
-    "other": "{count} 座裁缝"
+    "other": "{count} 家裁缝"
   },
   "plurals.relic.Ruined Sewer": {
-    "other": "{count} 座裁缝"
+    "other": "{count} 家裁缝"
   },
   "plurals.relic.Ruined Shelter (no reward)": {
     "other": "{count} 座庇护所"
@@ -1278,10 +1278,10 @@
     "other": "{count} 座小型仓库"
   },
   "plurals.relic.Ruined Supplier (no reward)": {
-    "other": "{count} 座供应商"
+    "other": "{count} 家供应商"
   },
   "plurals.relic.Ruined Supplier": {
-    "other": "{count} 座供应商"
+    "other": "{count} 家供应商"
   },
   "plurals.relic.Ruined Tavern (no reward)": {
     "other": "{count} 座酒馆"
@@ -1341,10 +1341,10 @@
     "other": "{count} 座设阱捕兽者营地"
   },
   "plurals.relic.Ruined Weaver (no reward)": {
-    "other": "{count} 座编织工"
+    "other": "{count} 家编织工"
   },
   "plurals.relic.Ruined Weaver": {
-    "other": "{count} 座编织工"
+    "other": "{count} 家编织工"
   },
   "plurals.relic.Ruined Woodcutters Camp (no reward)": {
     "other": "{count} 座伐木工营地"

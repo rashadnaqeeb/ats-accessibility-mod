@@ -11,7 +11,7 @@
   "mod.reset.nothing": "{what}：没有需要重置的内容",
   "mod.reset.list": "以下将恢复默认：{names}",
   "mod.reset.done": "{what}：已重置",
-  "mod.keys.details": "按键：{keys}。{press} 设置新按键，{secondary} 添加、清除或重置",
+  "mod.keys.details": "按键：{keys}。按 {press} 设置新按键，按 {secondary} 添加、清除或重置",
   "mod.keys.add": "再添加一个按键",
   "mod.keys.clear": "清除",
   "mod.keys.reset": "恢复默认",
