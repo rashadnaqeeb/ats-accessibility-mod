@@ -1,5 +1,4 @@
 {
-  "scanner.sub.all": "Все",
   "scanner.here": "здесь",
   "scanner.empty": "пусто",
   "scanner.search.prompt": "Поиск",
@@ -9,18 +8,8 @@
   "scanner.prompt.space": "пробел",
   "scanner.custom.name": "Название: {name}",
   "scanner.custom.name.prompt": "Название",
-  "scanner.settlement.buildings": "Здания",
-  "scanner.settlement.attention.no_workers": "Нет работников",
-  "scanner.settlement.attention.paused": "На паузе",
-  "scanner.settlement.attention.blight": "Гниль",
-  "scanner.settlement.villagers": "Поселенцы",
-  "scanner.settlement.resources": "Ресурсы",
-  "scanner.settlement.resources.soil": "Плодородная почва",
   "scanner.settlement.soil.many": "{name}, {count} клеток",
-  "scanner.settlement.glades.dangerous": "Опасные поляны",
-  "scanner.settlement.glades.forbidden": "Запретные поляны",
   "scanner.settlement.glade.unknown": "Неизвестная поляна",
   "scanner.settlement.glade.seal_candidate": "Кандидат на печать",
-  "scanner.world.biomes.available": "Можно отправиться",
-  "scanner.world.modifiers": "Модификаторы"
+  "scanner.world.biomes.available": "Можно отправиться"
 }

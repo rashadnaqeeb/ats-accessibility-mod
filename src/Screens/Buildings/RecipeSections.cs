@@ -4,10 +4,10 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite.Buildings;
 using Eremite.Buildings.UI;
 using Eremite.View.HUD;
-using TMPro;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.Buildings {
@@ -30,24 +30,16 @@ namespace ATSAccessibility.Screens.Buildings {
 			foreach (var slot in slots) Recipe(b, slot);
 		}
 
-		/// <summary>The game's recipes box that holds these slots (it carries the header the
-		/// section is named by), for <see cref="SectionList.Add"/>'s last argument.</summary>
-		public static Component PanelOf<T>(IList<T> slots) where T : BaseRecipeSlot {
-			if (slots == null || slots.Count == 0 || slots[0] == null) return null;
-			var list = slots[0].transform.parent;
-			return list != null ? list.parent : null;
-		}
-
 		/// <summary>One recipe with the lines of its slot class.</summary>
 		public static void Recipe(GraphBuilder b, BaseRecipeSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.recipeState == null) return;
-			object recipe = slot.recipeState;
+			var recipe = slot.recipeState;
 			Begin(b, slot);
 			Output(b, slot);
 			switch (slot) {
 				case WorkshopRecipeSlot workshop:
 					if (workshop.prioPanel != null)
-						Priority(b, recipe, workshop.prioPanel, workshop.prioPanel.counter, workshop.prioPanel.minusButton, workshop.prioPanel.plusButton);
+						Priority(b, recipe, workshop.prioPanel, workshop.prioPanel.minusButton, workshop.prioPanel.plusButton);
 					Limit(b, recipe, workshop.limitPanel);
 					Ingredients(b, workshop.ingredientsSlots);
 					AllRecipes(b, recipe, workshop.finalProductButton);
@@ -79,7 +71,8 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// methods below, then <see cref="End"/>.</summary>
 		public static void Begin(GraphBuilder b, BaseRecipeSlot slot) {
 			var head = ControlNodes.Toggle(slot.toggleButton, () => slot.toggleCheckmark.activeSelf, () => slot.nameText.text);
-			head.OnDetails = Details.Of(() => slot.recipeModel);
+			// The recipe as this building runs it: the time and amount with the building's bonuses.
+			head.OnDetails = Details.Of(() => new RecipeDetails(slot.recipeModel, slot.building));
 			// The numbers the slot shows beside the switch. Read on arrival only: they have lines of
 			// their own inside the recipe.
 			var limit = (slot as WorkshopRecipeSlot)?.limitPanel ?? (BaseRecipeLimitPanel)(slot as BlightPostRecipeSlot)?.limitPanel;
@@ -99,7 +92,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			var product = slot.goodSlot;
 			if (product == null) return;
 			b.Line(slot.recipeState, "output", () => {
-				string goods = BuildingNodes.Amount(product.good);
+				string goods = Spoken.Good(product.good);
 				return GraphBuilderControls.Shown(slot.timeText) && !string.IsNullOrWhiteSpace(slot.timeText.text)
 					? Loc.T("buildings.recipe.output_timed", new { goods, time = slot.timeText.text })
 					: Loc.T("buildings.recipe.output", new { goods });
@@ -108,18 +101,17 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		/// <summary>The priority of a recipe among the building's recipes, 0 to 3. Shift and Ctrl
 		/// mean nothing here: the game's buttons step by one.</summary>
-		public static void Priority(GraphBuilder b, object recipe, RecipePrioPanel panel) {
-			if (panel != null) Priority(b, recipe, panel, panel.counter, panel.minusButton, panel.plusButton);
+		public static void Priority(GraphBuilder b, RecipeState recipe, RecipePrioPanel panel) {
+			if (panel != null) Priority(b, recipe, panel, panel.minusButton, panel.plusButton);
 		}
 
-		public static void Priority(GraphBuilder b, object recipe, Component panel, TMP_Text counter, Component minus, Component plus) {
+		public static void Priority(GraphBuilder b, RecipeState recipe, Component panel, Component minus, Component plus) {
 			if (!GraphBuilderControls.Shown(panel)) return;
 			// The value is the recipe's own, not the counter's text: a step can make the game deal
 			// the slots out again in priority order, and this slot's counter then shows another
 			// recipe's number.
-			var state = recipe as Eremite.Buildings.RecipeState;
 			b.AddItem(BuildingNodes.Id(recipe, "priority"),
-				ControlNodes.Stepper(() => Loc.T("buildings.priority"), () => state != null ? state.prio.ToString() : counter.text, minus, plus));
+				ControlNodes.Stepper(() => Loc.T("buildings.priority"), () => recipe.prio.ToString(), minus, plus));
 		}
 
 		/// <summary>The production limit: Left and Right step it (Shift ten, Ctrl five, as in the
@@ -175,7 +167,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			}
 		}
 
-		private static bool Lacking(GoodsSetSlotHighlight highlight)
+		/// <summary>Whether the game marks a slot's good as short.</summary>
+		internal static bool Lacking(GoodsSetSlotHighlight highlight)
 			=> highlight != null && (highlight.activeHighlight.gameObject.activeSelf || highlight.lockedHighlight.gameObject.activeSelf);
 
 		// The goods a slot may use, the one the workers take first leading, as the slot's own icon
@@ -184,7 +177,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			var names = new List<string>();
 			for (int priority = 3; priority >= 0; priority--)
 				foreach (var option in options)
-					if (option.allowed && option.priority == priority) names.Add(BuildingNodes.Amount(option.good));
+					if (option.allowed && option.priority == priority) names.Add(Spoken.Good(option.good));
 			return names.Count == 0 ? Loc.T("buildings.recipe.ingredient.none") : string.Join(", ", names);
 		}
 

@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 
 namespace ATSAccessibility.Map {
 	/// <summary>
@@ -96,45 +95,10 @@ namespace ATSAccessibility.Map {
 			return (int)Math.Floor(angle.Value / (Math.PI / 4) + 0.5) % 8;
 		}
 
-		/// <summary>The centres of the four quarter-circle arcs a directional scan uses, in the
-		/// convention of <see cref="BearingAngle"/>. With a half width of pi / 4 they tile the circle.</summary>
-		public const double ArcEast = 0, ArcNorth = Math.PI / 2, ArcWest = Math.PI, ArcSouth = 3 * Math.PI / 2;
-
-		/// <summary>Whether a displacement's bearing lies within <paramref name="halfWidth"/> of
-		/// <paramref name="centre"/>. No displacement is always inside, so standing on a thing never
-		/// makes it vanish from a scan.</summary>
-		public static bool BearingInArc(int dx, int dz, double centre, double halfWidth) {
-			double? angle = BearingAngle(dx, dz);
-			if (angle == null) return true;
-			double diff = Math.Abs(angle.Value - centre);
-			if (diff > Math.PI) diff = 2 * Math.PI - diff;
-			return diff <= halfWidth + 1e-9;
-		}
-
-		/// <summary>A tie-break for places at the same distance: 0 for no displacement, else 1 to 6
-		/// for the first direction of the decomposition, clockwise from north. Lower comes first,
-		/// in the order the directions are spoken.</summary>
-		public static int Rank(int dx, int dz) {
-			var counts = Decompose(dx, dz);
-			for (int i = 0; i < counts.Length; i++)
-				if (counts[i] > 0) return i + 1;
-			return 0;
-		}
-
 		/// <summary>The spoken coordinates of a hex relative to an origin: column, and row with the
 		/// half-row shift, so a hex one step north-east of the origin is (1, 0.5) and one step north
 		/// is (0, 1).</summary>
 		public static void Coordinates(int dx, int dz, out double column, out double row)
 			=> Displacement(dx, dz, out column, out row);
-
-		/// <summary>Every displacement within <paramref name="radius"/> steps, the centre included:
-		/// 1 + 3 r (r + 1) of them.</summary>
-		public static IEnumerable<Step> Within(int radius) {
-			for (int dx = -radius; dx <= radius; dx++) {
-				int lo = Math.Max(-radius, -dx - radius), hi = Math.Min(radius, -dx + radius);
-				for (int dy = lo; dy <= hi; dy++)
-					yield return new Step(null, dx, dy, -dx - dy);
-			}
-		}
 	}
 }

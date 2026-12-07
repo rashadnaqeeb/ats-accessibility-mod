@@ -174,9 +174,9 @@ namespace ATSAccessibility.Tests
         {
             int id = _favorites.Add();
             Assert.Equal(ScanFavorites.KeywordResult.Added, _favorites.AddKeyword(id, "  iron  "));
-            Assert.Equal("iron", _favorites.Keywords(id)[0]);
+            Assert.Equal("iron", _favorites.Find(id).Keywords[0]);
             Assert.Equal(ScanFavorites.KeywordResult.Blank, _favorites.AddKeyword(id, "   "));
-            Assert.Single(_favorites.Keywords(id));
+            Assert.Single(_favorites.Find(id).Keywords);
         }
 
         [Fact]
@@ -185,7 +185,7 @@ namespace ATSAccessibility.Tests
             int id = _favorites.Add();
             _favorites.AddKeyword(id, "Iron");
             Assert.Equal(ScanFavorites.KeywordResult.Duplicate, _favorites.AddKeyword(id, "iron"));
-            Assert.Single(_favorites.Keywords(id));
+            Assert.Single(_favorites.Find(id).Keywords);
         }
 
         [Fact]
@@ -195,7 +195,7 @@ namespace ATSAccessibility.Tests
             _favorites.AddKeyword(id, "warrior");
             _favorites.AddKeyword(id, "iron");
             Assert.True(_favorites.RemoveKeyword(id, "WARRIOR")); // case-blind
-            var keywords = _favorites.Keywords(id);
+            var keywords = _favorites.Find(id).Keywords;
             Assert.Single(keywords);
             Assert.Equal("iron", keywords[0]);
             Assert.Equal(1, Stored("ScnCustKwCount:1"));
@@ -232,7 +232,7 @@ namespace ATSAccessibility.Tests
             _prefs.SetInt("ScnCustKwCount:1", 2);
             _prefs.SetString("ScnCustKw:1:1", "warrior");
             _prefs.SetString("ScnCustKw:1:2", "iron");
-            var keywords = New(_prefs).Keywords(1);
+            var keywords = New(_prefs).Find(1).Keywords;
             Assert.Equal(2, keywords.Count);
             Assert.Equal("warrior", keywords[0]);
             Assert.Equal("iron", keywords[1]);

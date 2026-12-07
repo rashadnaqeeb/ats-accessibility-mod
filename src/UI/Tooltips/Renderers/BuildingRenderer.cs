@@ -345,7 +345,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					string name = perk.DisplayName;
 					if (upgraded != null && upgraded.IsUpgraded(level, option))
 						name = Loc.T("tooltips.building.perk_bought", new { perk = name });
-					string description = perk.GetDescription(building);
+					string description = EffectFacts.Try(() => perk.GetDescription(building));
 					// The footnote of the perk's tooltip, joined as the game joins one to a
 					// description where it has a single text for both (RewardPickSlot).
 					string footnote = EffectFacts.Try(perk.GetTooltipFootnote);

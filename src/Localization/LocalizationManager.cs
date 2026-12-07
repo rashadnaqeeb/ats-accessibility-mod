@@ -20,7 +20,12 @@ namespace ATSAccessibility.Localization {
 	/// does any key a translation lacks. The code is polled every frame, so a language change in
 	/// the options applies at once.
 	///
-	/// Text that comes from the game is already localized by the game and never passes through here.
+	/// An English value that starts with @ stands for a text of the game's own: the game's text key,
+	/// then the English words ("@GameUI_TrendsPopup_Header Trends"). It is read from the game in the
+	/// game's language, so it is never translated; the English words are used while the game's texts
+	/// are not loaded, or if a game update drops the key.
+	///
+	/// Other text that comes from the game never passes through here.
 	/// </summary>
 	public static class LocalizationManager {
 		private const string Fallback = "en";
@@ -102,8 +107,15 @@ namespace ATSAccessibility.Localization {
 				&& _tables.TryGetValue(table, out var t) && t.TryGetValue(key, out var v))
 				return v;
 			if (_fallbackTables.TryGetValue(table, out var ft) && ft.TryGetValue(key, out var fv))
-				return fv;
+				return fv.Length > 0 && fv[0] == '@' ? GameText(fv) : fv;
 			return fallback;
+		}
+
+		private static string GameText(string reference) {
+			int space = reference.IndexOf(' ');
+			string text = null;
+			try { text = MB.TextsService?.GetLocaText(reference.Substring(1, space - 1)); } catch { } // the game's services are not up yet
+			return UI.Tooltips.GameData.IsMissing(text) ? reference.Substring(space + 1) : TextUtil.WithoutColon(text);
 		}
 
 		/// <summary>The forms of a plural entry, and the language they are in: the player's, else

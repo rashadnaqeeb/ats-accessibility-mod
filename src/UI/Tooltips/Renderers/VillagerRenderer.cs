@@ -29,11 +29,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var buildings = GameMB.BuildingsService;
 			if (state.workId > 0 && buildings.Buildings.TryGetValue(state.workId, out Building workplace) && workplace != null)
 				doc.Fact(GameData.Text("GameUI_VillagerPanel_TargetWorkplaceButton_Tooltip_Header"),
-					workplace.DisplayName, Linked(workplace));
+					workplace.DisplayName, workplace);
 			Task(villager, doc);
 			if (state.house > 0 && buildings.Houses.TryGetValue(state.house, out House house) && house != null)
 				doc.Fact(GameData.Text("GameUI_VillagerPanel_TargetHouseButton_Tooltip_Header"),
-					house.DisplayName, Linked(house));
+					house.DisplayName, house);
 			else
 				doc.Line(GameData.Text("GameUI_RaceSlot_HomelessCounterTooltip_Desc"));
 
@@ -46,10 +46,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			Effects(villager, doc, "GameUI_VillagerPanel_OthersNegative",
 				effect => effect.type == ResolveEffectType.Other && effect.resolve < 0, perksPositive: false);
 		}
-
-		// The live building where a renderer reads one, otherwise its model.
-		private static object Linked(Building building) =>
-			Details.Knows(building) ? (object)building : building.BuildingModel;
 
 		// The panel's status line: what the villager is doing, with the good it shows beside it.
 		private static void Task(Villager villager, DetailsDoc doc) {

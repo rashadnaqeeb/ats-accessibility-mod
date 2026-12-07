@@ -450,6 +450,19 @@ class Plurals(Case):
         self.assertEqual(self.german(), mine)
         self.run_tool("check")
 
+    def test_game_text(self):
+        table = {"glades": GLADES, "b": "@Game_Cost Cannot afford"}
+        self.english(table, "")
+        self.assertIn("English strings: 3. Untranslated: de 2,", self.run_tool("check"))
+        self.assertNotIn("Game_Cost", self.run_tool("find", "--area", "trade"))
+        self.translate("de", {"b": "Zu teuer"})
+        self.assertIn("b is read from the game and must not be translated", self.run_tool("check", fails=True))
+        self.translate("de", {})
+        self.english(table, "b = plain")
+        self.assertIn("b is read from the game, so it needs no old translation", self.run_tool("check", fails=True))
+        self.english({"glades": GLADES, "b": "@Game_Cost"}, "")
+        self.assertIn("a game text is @", self.run_tool("check", fails=True))
+
     def test_plural_entry_is_never_mapped(self):
         self.english({"glades": GLADES, "b": "Cannot afford"}, "glades = plain\nb = plain")
         problem = "glades is a plural entry. Those are never carried over"

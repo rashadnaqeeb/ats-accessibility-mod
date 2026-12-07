@@ -16,9 +16,17 @@ using TMPro;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.WorldMap {
-	/// <summary>What the world map's screens share that is theirs alone: the words for a cycle
-	/// effect and for a citadel resource.</summary>
+	/// <summary>What the world map's screens share: the words for a cycle effect and for a citadel
+	/// resource, and the texts the game's views keep in no field.</summary>
 	internal static class WorldParts {
+		/// <summary>The text at a path under an object, or null. For the headings and notes of the
+		/// game's views that no field of the view class holds: the name in the hierarchy is the only
+		/// way to them.</summary>
+		public static TMP_Text TextAt(Transform root, string path) {
+			var found = root != null ? root.Find(path) : null;
+			return found != null ? found.GetComponent<TMP_Text>() : null;
+		}
+
 		/// <summary>A cycle effect as its slot shows it: the name and the amount on its icon.</summary>
 		public static string CycleEffect(CycleEffectModel model)
 			=> model == null ? null : Spoken.Join(model.DisplayName, model.GetAmountText());
@@ -71,8 +79,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 		protected override void Build(GraphBuilder b, CycleEffectsPickPopup popup) {
 			b.BeginStop("options");
 			b.Dialogue(popup, "Dialogue");
-			var footnote = popup.content != null ? popup.content.Find("Footnote") : null;
-			if (footnote != null) b.Text(footnote.GetComponent<TMP_Text>());
+			b.Text(WorldParts.TextAt(popup.content, "Footnote"));
 			b.Line("worldmap:resupply:owed", () => Loc.T("worldmap.resupply.owed", new { count = Owed }));
 			bool first = true;
 			foreach (var slot in popup.slots) {
@@ -125,8 +132,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 		protected override void Build(GraphBuilder b, WorldEventRewardsPopup popup) {
 			b.BeginStop("result");
 			b.Text(popup.desc);
-			var header = popup.content != null ? popup.content.Find("RewardsHeader") : null;
-			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			var title = WorldParts.TextAt(popup.content, "RewardsHeader");
 			if (title != null) b.PushContext(title.text);
 			foreach (var slot in popup.cycleEffectsSlots) b.CycleEffect(slot);
 			if (title != null) b.PopContext();
@@ -148,7 +154,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var search = popup.searchBar;
 			b.BeginStop("search");
 			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
-			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear")).WithResult(() => Loc.T("common.value.blank"));
+			b.Button(search.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("common.search.cleared"));
 			b.Dropdown(search.typeDropdown, () => Loc.T("worldmap.modifierpick.kind"));
 
 			b.BeginStop("modifiers");
@@ -159,6 +165,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.AddItem(ControlId.Referenced(model, "worldmap:modifier:" + model.Name),
 					ControlNodes.Choice(slot.button, () => popup.currentModel == model, () => slot.nameText.text)
 						.WithDetails(Details.Of(model))
+						.WithResult(() => Loc.T(popup.currentModel == model ? "common.state.selected" : "choices.limit.unmarked"))
 						.WithRefusal(() => slot.CanBePicked() ? null : slot.GetBlockedTooltipDesc()));
 			}
 
@@ -181,7 +188,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var search = popup.searchBar;
 			b.BeginStop("search");
 			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
-			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear")).WithResult(() => Loc.T("common.value.blank"));
+			b.Button(search.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("common.search.cleared"));
 
 			b.BeginStop("effects");
 			foreach (var slot in popup.slots) {
@@ -231,8 +238,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 		// The header a block of the summary carries, as the block's name.
 		private static void Begin(GraphBuilder b, string stop, Component panel) {
 			b.BeginStop(stop);
-			var header = panel.transform.Find("BG/Header");
-			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			var title = WorldParts.TextAt(panel.transform, "BG/Header");
 			b.PushContext(title != null ? title.text : "");
 		}
 
@@ -241,12 +247,17 @@ namespace ATSAccessibility.Screens.WorldMap {
 		private static void Contracts(GraphBuilder b, SealContractsPanel panel) {
 			if (panel == null || !GraphBuilderControls.Shown(panel)) return;
 			Begin(b, "contracts", panel);
-			// Until a high enough seal is reforged the game covers the list and says so.
-			if (panel.lockedContent.activeInHierarchy)
-				b.Line(panel.trigger, panel.GetTooltipDesc);
+			// Until a high enough seal is reforged the game covers the list and says so. The cover is
+			// all that keeps the mouse off the switches, so under it the seals are plain lines.
+			bool locked = panel.lockedContent.activeInHierarchy;
+			if (locked) b.Line(panel.trigger, panel.GetTooltipDesc);
 			foreach (var slot in panel.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var seal = slot;
+				if (locked) {
+					b.Line(slot, () => seal.label.text);
+					continue;
+				}
 				b.Toggle(slot.toggle, () => seal.label.text)
 					.WithDetails(Details.OfText(() => seal.label.text, seal.GetTooltipDesc))
 					.WithRefusal(() => seal.IsInteractable() ? null : seal.GetTooltipDesc());
@@ -260,8 +271,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				if (GraphBuilderControls.Shown(slot)) { first = slot; break; }
 			if (first == null) return;
 			b.BeginStop("unlocks");
-			var header = Content(popup).Find("Unlocks Content/BG/Header");
-			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			var title = WorldParts.TextAt(Content(popup), "Unlocks Content/BG/Header");
 			b.PushContext(title != null ? title.text : "");
 			foreach (var slot in popup.slots) {
 				if (slot == null || slot.model == null) continue;
@@ -303,8 +313,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				if (value == null) continue;
 				var number = value;
 				// Each number sits beside its own label.
-				var label = value.transform.parent.Find("Label");
-				var name = label != null ? label.GetComponent<TMP_Text>() : null;
+				var name = WorldParts.TextAt(value.transform.parent, "Label");
 				b.Line(value, () => name != null
 					? Loc.T("worldmap.fact", new { label = name.text, value = number.text })
 					: number.text);

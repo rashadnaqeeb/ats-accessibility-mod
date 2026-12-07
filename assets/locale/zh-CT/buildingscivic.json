@@ -1,18 +1,9 @@
 {
-  "buildingscivic.hearth.section.fuels": "燃料",
-  "buildingscivic.hearth.section.sacrifices": "獻祭",
-  "buildingscivic.hearth.section.blight": "變異",
-  "buildingscivic.hearth.section.services": "服務",
   "buildingscivic.hearth.fire.none": "火焰",
   "buildingscivic.hearth.level.locked": "已鎖定",
-  "buildingscivic.relic.section.requirements": "要求",
-  "buildingscivic.relic.section.rewards": "獎勵",
   "buildingscivic.relic.accept": "領取獎勵",
   "buildingscivic.relic.active": "啟用",
-  "buildingscivic.port.requirements": "要求",
   "buildingscivic.port.progress": "進度",
-  "buildingscivic.port.rewards": "獎勵",
-  "buildingscivic.port.level": "等級",
   "buildingscivic.port.cancelled": "遠征已取消",
   "buildingscivic.seal.finished": "{name} 已繳交。封印已完成"
 }

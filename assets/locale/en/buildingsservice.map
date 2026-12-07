@@ -1,9 +1,4 @@
-buildingsservice.section.services = common.services
-buildingsservice.section.happiness = nav.poro.section.happiness
-buildingsservice.section.needs = nav.poro.section.needs
 buildingsservice.section.bait = nav.fishinghut.section.bait
-buildingsservice.section.goods = common.goods
-buildingsservice.section.haulers = nav.storage.section.haulers
 buildingsservice.house.locked = common.locked
 buildingsservice.effect.active = common.active_lower
 buildingsservice.effect.workers = nav.institution.effect.requires_workers workers

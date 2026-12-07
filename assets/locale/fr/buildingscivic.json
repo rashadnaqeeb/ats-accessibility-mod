@@ -1,18 +1,9 @@
 {
-  "buildingscivic.hearth.section.fuels": "Combustible",
-  "buildingscivic.hearth.section.sacrifices": "Sacrifice",
-  "buildingscivic.hearth.section.blight": "Corruption",
-  "buildingscivic.hearth.section.services": "Services",
   "buildingscivic.hearth.fire.none": "Feu",
   "buildingscivic.hearth.level.locked": "Verrouillé",
-  "buildingscivic.relic.section.requirements": "Exigences",
-  "buildingscivic.relic.section.rewards": "Récompenses",
   "buildingscivic.relic.accept": "Accepter les récompenses",
   "buildingscivic.relic.active": "actif",
-  "buildingscivic.port.requirements": "Exigences",
   "buildingscivic.port.progress": "Progression",
-  "buildingscivic.port.rewards": "Récompenses",
-  "buildingscivic.port.level": "Niveau",
   "buildingscivic.port.cancelled": "Expédition annulée",
   "buildingscivic.seal.finished": "{name} livré. Sceau terminé"
 }

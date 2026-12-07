@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// says that the intro is playing and how to skip it, and speaks each sentence when the
 	/// timeline shows it.
 	///
-	/// Skipping is the game's own: hold Escape for two seconds (its SkipCutscenePanel). The
+	/// Skipping is the game's own: hold its Cancel key (Escape unless changed) for two seconds (its SkipCutscenePanel). The
 	/// keyboard is left to the game for the whole scene, so that hold arrives.
 	/// </summary>
 	public sealed class IntroScreen: ViewScreen<IntroController> {
@@ -27,7 +27,7 @@ namespace ATSAccessibility.Screens.Guidance {
 		public override string Key => "guidance.intro";
 		public override bool CapturesRawInput => true;
 
-		protected override string Title(IntroController intro) => Loc.T("guidance.intro.title");
+		protected override string Title(IntroController intro) => Loc.T("guidance.intro.title", new { key = Eremite.MB.InputService.GetBindingsName(Eremite.MB.InputConfig.Cancel) });
 
 		// Nothing holds the controller, so the scene is searched, and only the intro scene.
 		protected override IntroController Locate()

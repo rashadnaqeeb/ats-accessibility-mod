@@ -21,7 +21,6 @@ namespace ATSAccessibility.Map {
 		public bool Revealed { get; }
 
 		public bool IsCapital => Field.IsCapitalField();
-		public bool IsCity => Field.IsCity();
 		public bool HasSeal => MB.WorldStateService.HasSeal(Position);
 		public bool HasModifier => MB.WorldStateService.HasModifier(Position);
 		public bool HasEvent => MB.WorldStateService.HasEvent(Position);

@@ -25,9 +25,9 @@ namespace ATSAccessibility.Screens {
 		public virtual IEnumerable<ElementAction> GetActions() { yield break; }
 
 		/// <summary>Find an advertised action by id and execute it. Returns true if found.</summary>
-		public bool InvokeAction(string id, object args = null) {
+		public bool InvokeAction(string id) {
 			foreach (var a in GetActions())
-				if (a.Id == id) { a.Execute(args); return true; }
+				if (a.Id == id) { a.Execute(); return true; }
 			return false;
 		}
 

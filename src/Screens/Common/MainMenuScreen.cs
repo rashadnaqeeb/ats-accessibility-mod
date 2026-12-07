@@ -1,6 +1,7 @@
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
+using Eremite.Controller;
 using Eremite.View.GameNews;
 using Eremite.View.HUD;
 using Eremite.View.Menu;
@@ -25,20 +26,15 @@ namespace ATSAccessibility.Screens.Common {
 	/// The popups these buttons open have screens of their own and cover this one.
 	/// </summary>
 	public sealed class MainMenuScreen: Screen {
-		private const string MenuScene = "Menu";
-
 		// The canvas is found through the Play button, the one component every menu build has.
 		// Only the reference is kept, and Unity's null check drops it when the scene unloads.
 		private LoadGameButton _anchor;
 
 		public override string Key => "common.mainmenu";
 		public override int Layer => Layers.Base;
-		// A popup with no screen of its own takes this screen off the stack while it is up; coming
-		// back should land on the button that opened it.
-		public override bool KeepStateOnPop => true;
 
 		public override bool IsActive() {
-			if (SceneManager.GetActiveScene().name != MenuScene) { _anchor = null; return false; }
+			if (SceneManager.GetActiveScene().buildIndex != Scenes.MenuIndex) { _anchor = null; return false; }
 			if (_anchor == null) _anchor = Object.FindObjectOfType<LoadGameButton>();
 			return _anchor != null && _anchor.gameObject.activeInHierarchy;
 		}

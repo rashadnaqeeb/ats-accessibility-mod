@@ -1,18 +1,9 @@
 {
-  "buildingscivic.hearth.section.fuels": "เชื้อเพลิง",
-  "buildingscivic.hearth.section.sacrifices": "บูชายัญ",
-  "buildingscivic.hearth.section.blight": "มลทิน",
-  "buildingscivic.hearth.section.services": "บริการ",
   "buildingscivic.hearth.fire.none": "ไฟ",
   "buildingscivic.hearth.level.locked": "ล็อก",
-  "buildingscivic.relic.section.requirements": "ข้อกำหนด",
-  "buildingscivic.relic.section.rewards": "รางวัล",
   "buildingscivic.relic.accept": "รับรางวัล",
   "buildingscivic.relic.active": "ทำงานอยู่",
-  "buildingscivic.port.requirements": "ข้อกำหนด",
   "buildingscivic.port.progress": "ความคืบหน้า",
-  "buildingscivic.port.rewards": "รางวัล",
-  "buildingscivic.port.level": "ระดับ",
   "buildingscivic.port.cancelled": "ยกเลิกการเดินทางแล้ว",
   "buildingscivic.seal.finished": "ส่งมอบ {name} แล้ว ผนึกเสร็จสิ้น"
 }

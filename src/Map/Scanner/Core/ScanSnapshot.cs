@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using ATSAccessibility.UI;
 
 namespace ATSAccessibility.Map.Scanner {
 	/// <summary>One thing in a snapshot: the entry, and where it was when the snapshot was built.</summary>
@@ -26,14 +25,12 @@ namespace ATSAccessibility.Map.Scanner {
 		public string Key;
 		public ScanLabel Label;
 		public List<SnapItem> Items = new List<SnapItem>();
-		internal Dictionary<string, SnapItem> ItemsById = new Dictionary<string, SnapItem>();
+		internal Dictionary<string, SnapItem> ItemsByName = new Dictionary<string, SnapItem>();
 	}
 
 	public sealed class SnapCategory {
 		public string Key;
 		public ScanLabel Label;
-		public bool Resort;
-		public bool AutoMove;
 		/// <summary>"All" first, then the named subcategories.</summary>
 		public List<SnapSubcategory> Subcategories = new List<SnapSubcategory>();
 		internal Dictionary<string, SnapSubcategory> SubsByKey;
@@ -42,8 +39,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 	internal sealed class CustomMatcher {
 		public SnapSubcategory Sub;
-		/// <summary>Entry, its lowercased name, its lowercased instance name (or null).</summary>
-		public Func<ScanEntry, string, string, bool> Matches;
+		public Func<ScanEntry, bool> Matches;
 	}
 
 	/// <summary>
@@ -60,7 +56,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// <summary>
 	/// Builds a snapshot from a flat list of entries.
 	///
-	/// Order: instances of an item by distance, then sort key, then place. Items of a subcategory by
+	/// Order: instances of an item by distance, then place. Items of a subcategory by
 	/// their nearest instance. Subcategories and categories in the taxonomy's order, "all" first, the
 	/// player's own categories before the rest.
 	///
@@ -78,8 +74,6 @@ namespace ATSAccessibility.Map.Scanner {
 			var category = new SnapCategory {
 				Key = def.Key,
 				Label = def.Label,
-				Resort = def.Resort,
-				AutoMove = def.AutoMove,
 				SubsByKey = new Dictionary<string, SnapSubcategory>(),
 			};
 			category.Subcategories.Add(NewSub(ScanTaxonomy.All, AllLabel));
@@ -88,22 +82,35 @@ namespace ATSAccessibility.Map.Scanner {
 			return category;
 		}
 
-		private static string ItemId(ScanEntry entry) => entry.ItemKey ?? entry.ItemName ?? "";
+		/// <summary>An entry as seen from a snapshot's origin. A thing that covers several places is
+		/// put on the one nearest the origin, so the order does not change when the cursor moves.</summary>
+		internal static SnapInstance NewInstance(ScanEntry entry, ScanPos origin, IScanGeometry geometry) {
+			if (entry.NearestTo != null) entry.Position = entry.NearestTo(origin);
+			return new SnapInstance {
+				Entry = entry,
+				Key = entry.Key,
+				Position = entry.Position,
+				Distance = geometry.Distance(origin, entry.Position),
+			};
+		}
 
-		// One entry into (category, subcategory): find or make the item, add an instance, and share
-		// a new item into the category's "all".
-		private static void PlaceEntry(SnapCategory category, SnapSubcategory sub, ScanEntry entry, int distance) {
-			var instance = new SnapInstance { Entry = entry, Key = entry.Key, Position = entry.Position, Distance = distance };
-			string id = ItemId(entry);
-			if (!sub.ItemsById.TryGetValue(id, out var item)) {
-				item = new SnapItem { Name = entry.ItemName };
-				sub.ItemsById[id] = item;
+		// One instance into a subcategory. Answers its item when that had to be made, else null.
+		internal static SnapItem Place(SnapSubcategory sub, SnapInstance instance) {
+			string name = instance.Entry.ItemName ?? "";
+			bool known = sub.ItemsByName.TryGetValue(name, out var item);
+			if (!known) {
+				item = new SnapItem { Name = name };
+				sub.ItemsByName[name] = item;
 				sub.Items.Add(item);
-				// A resorted category fills its own "all": sharing would list a thing once for
-				// every ranking it appears in.
-				if (sub.Key != ScanTaxonomy.All && !category.Resort) category.Subcategories[0].Items.Add(item);
 			}
 			item.Instances.Add(instance);
+			return known ? null : item;
+		}
+
+		// One entry into (category, subcategory), sharing a new item into the category's "all".
+		private static void PlaceEntry(SnapCategory category, SnapSubcategory sub, SnapInstance instance) {
+			var made = Place(sub, instance);
+			if (made != null && sub.Key != ScanTaxonomy.All) category.Subcategories[0].Items.Add(made);
 		}
 
 		// One of the player's own categories: "all", then a subcategory per selector, then one per
@@ -121,55 +128,34 @@ namespace ATSAccessibility.Map.Scanner {
 				string matchCategory = selector.Category, matchSub = selector.Subcategory;
 				category.Matchers.Add(new CustomMatcher {
 					Sub = sub,
-					Matches = (entry, name, alias) => entry.Category == matchCategory
+					Matches = entry => entry.Category == matchCategory
 						&& (matchSub == ScanTaxonomy.All || entry.Subcategory == matchSub),
 				});
 			}
 			foreach (string keyword in def.Keywords) {
 				var sub = NewSub("kw:" + keyword, ScanLabel.Text(keyword));
 				category.Subcategories.Add(sub);
-				string lowerKeyword = keyword.ToLowerInvariant();
-				category.Matchers.Add(new CustomMatcher {
-					Sub = sub,
-					Matches = (entry, name, alias) => MatchTier(name, lowerKeyword) >= 0
-						|| (alias != null && MatchTier(alias, lowerKeyword) >= 0),
-				});
+				var matcher = new NameMatcher(keyword);
+				category.Matchers.Add(new CustomMatcher { Sub = sub, Matches = entry => matcher.Tier(entry.ItemName) >= 0 });
 			}
 			return category;
 		}
 
-		/// <summary>How well a lowercased name matches a lowercased query: the type-ahead search's
-		/// tiers, 0 best, -1 for no match.</summary>
-		public static int MatchTier(string lowerName, string lowerQuery)
-			=> TypeAheadSearch.MatchTier(lowerName ?? "", lowerQuery ?? "", out _);
-
 		// One entry into a custom category. Each matched subcategory keeps its own item per name, so
 		// it lists only what matched it. "All" lists the entry once however many matched.
-		private static void PlaceCustom(SnapCategory category, List<SnapSubcategory> matched, ScanEntry entry, int distance) {
-			if (matched.Count == 0) return;
-			var instance = new SnapInstance { Entry = entry, Key = entry.Key, Position = entry.Position, Distance = distance };
-			string id = ItemId(entry);
-			foreach (var sub in matched) {
-				if (!sub.ItemsById.TryGetValue(id, out var item)) {
-					item = new SnapItem { Name = entry.ItemName };
-					sub.ItemsById[id] = item;
-					sub.Items.Add(item);
-				}
-				item.Instances.Add(instance);
+		private static void PlaceCustom(SnapCategory category, SnapInstance instance) {
+			bool any = false;
+			foreach (var matcher in category.Matchers) {
+				if (!matcher.Matches(instance.Entry)) continue;
+				Place(matcher.Sub, instance);
+				any = true;
 			}
-			var all = category.Subcategories[0];
-			if (!all.ItemsById.TryGetValue(id, out var allItem)) {
-				allItem = new SnapItem { Name = entry.ItemName };
-				all.ItemsById[id] = allItem;
-				all.Items.Add(allItem);
-			}
-			allItem.Instances.Add(instance);
+			if (any) Place(category.Subcategories[0], instance);
 		}
 
-		/// <summary>The order of instances: nearest first, then sort key, then place.</summary>
+		/// <summary>The order of instances: nearest first, then place.</summary>
 		public static int CompareInstances(SnapInstance a, SnapInstance b) {
 			if (a.Distance != b.Distance) return a.Distance.CompareTo(b.Distance);
-			if (a.Entry.SortKey != b.Entry.SortKey) return a.Entry.SortKey.CompareTo(b.Entry.SortKey);
 			return ScanPos.Compare(a.Entry.Position, b.Entry.Position);
 		}
 
@@ -187,18 +173,12 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		private static void Sort(ScanSnapshot snapshot) {
+			var sorted = new HashSet<SnapItem>(); // "all" shares the items: each is sorted once
 			foreach (var category in snapshot.Categories) {
-				bool resort = category.Resort;
 				foreach (var sub in category.Subcategories) {
-					foreach (var item in sub.Items) StableSort(item.Instances, CompareInstances);
-					StableSort(sub.Items, (a, b) => {
-						if (resort) {
-							// Highest sort key first; nearest breaks a tie.
-							double ka = a.Instances[0].Entry.SortKey, kb = b.Instances[0].Entry.SortKey;
-							if (ka != kb) return kb.CompareTo(ka);
-						}
-						return a.Instances[0].Distance.CompareTo(b.Instances[0].Distance);
-					});
+					foreach (var item in sub.Items)
+						if (sorted.Add(item)) StableSort(item.Instances, CompareInstances);
+					StableSort(sub.Items, (a, b) => a.Instances[0].Distance.CompareTo(b.Instances[0].Distance));
 				}
 			}
 		}
@@ -219,7 +199,6 @@ namespace ATSAccessibility.Map.Scanner {
 			if (customDefs != null)
 				foreach (var def in customDefs) custom.Add(NewCustomCategory(def));
 
-			var matched = new List<SnapSubcategory>();
 			foreach (var entry in entries) {
 				if (entry == null) continue;
 				if (entry.Category == null || !byKey.TryGetValue(entry.Category, out var category)) {
@@ -230,20 +209,10 @@ namespace ATSAccessibility.Map.Scanner {
 					warn?.Invoke("entry with unknown subcategory '" + entry.Subcategory + "' under '" + entry.Category + "'");
 					continue;
 				}
-				int distance = geometry.Distance(origin, entry.Position);
-				PlaceEntry(category, sub, entry, distance);
-				// Mirror into every custom category the entry matches. Not from a resorted
-				// category: its things appear once per ranking, and a custom view sorted by
-				// distance would throw the ranking away.
-				if (category.Resort || custom.Count == 0) continue;
-				string lowerName = (entry.ItemName ?? "").ToLowerInvariant();
-				string lowerAlias = entry.InstanceName?.ToLowerInvariant();
-				foreach (var customCategory in custom) {
-					matched.Clear();
-					foreach (var matcher in customCategory.Matchers)
-						if (matcher.Matches(entry, lowerName, lowerAlias)) matched.Add(matcher.Sub);
-					PlaceCustom(customCategory, matched, entry, distance);
-				}
+				var instance = NewInstance(entry, origin, geometry);
+				PlaceEntry(category, sub, instance);
+				// Mirror into every custom category the entry matches.
+				foreach (var customCategory in custom) PlaceCustom(customCategory, instance);
 			}
 
 			var snapshot = new ScanSnapshot { Origin = origin };
@@ -255,14 +224,16 @@ namespace ATSAccessibility.Map.Scanner {
 			foreach (var category in snapshot.Categories) {
 				category.SubsByKey = null;
 				category.Matchers = null;
-				foreach (var sub in category.Subcategories) sub.ItemsById = null;
+				foreach (var sub in category.Subcategories) sub.ItemsByName = null;
 			}
 			return snapshot;
 		}
 
 		/// <summary>Where the instance with <paramref name="key"/> is in a snapshot. The hinted
 		/// category and subcategory are searched first, so a player in a named subcategory stays in
-		/// it although "all" holds the same thing. False when it is nowhere.</summary>
+		/// it although "all" holds the same thing. While the hinted category exists nothing outside it
+		/// is searched: a building site that was finished is gone from the sites, and must not carry
+		/// the player into another category. False when it is not found.</summary>
 		public static bool Locate(ScanSnapshot snapshot, string key, int hintCategory, int hintSub,
 			out int categoryIndex, out int subIndex, out int itemIndex, out int instanceIndex) {
 			categoryIndex = subIndex = itemIndex = instanceIndex = -1;
@@ -276,6 +247,7 @@ namespace ATSAccessibility.Map.Scanner {
 				}
 			}
 			for (int c = 0; c < snapshot.Categories.Count; c++) {
+				if (hintCategory >= 0 && c != hintCategory) continue;
 				var category = snapshot.Categories[c];
 				for (int s = 0; s < category.Subcategories.Count; s++) {
 					if (c == hintCategory && s == hintSub) continue;

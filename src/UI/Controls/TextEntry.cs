@@ -54,7 +54,9 @@ namespace ATSAccessibility.UI.Controls {
 			_multiline = field.lineType == TMP_InputField.LineType.MultiLineNewline;
 			string name = null;
 			try { name = label?.Invoke(); } catch (Exception e) { Main.Log?.Error("[text] label threw: " + e.Message); }
-			Tts.Speak(Loc.T(_multiline ? "common.edit.begin_lines" : "common.edit.begin", new { label = name ?? "", value = Shown(field.text) }), interrupt: true);
+			Tts.Speak(Loc.T(_multiline ? "common.edit.begin_lines" : "common.edit.begin", new {
+				label = name ?? "", value = Shown(field.text), escape = Input.KeyboardBinding.KeyName(UnityEngine.InputSystem.Key.Escape),
+			}), interrupt: true);
 			return true;
 		}
 

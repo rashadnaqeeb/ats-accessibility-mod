@@ -12,8 +12,8 @@ namespace ATSAccessibility.Screens.Economy {
 	/// <summary>What the economy windows share.</summary>
 	internal static class EconomyParts {
 		/// <summary>The row of buttons the game puts on top of the trading post, trade routes,
-		/// recipes, consumption, trends and payments windows (and the orders): each opens that
-		/// window in place of this one. It is no field of the popups but the "Top Menu" child of
+		/// recipes, consumption, trends, payments and orders windows: each opens that window in
+		/// place of this one. It is no field of the popups but the "Top Menu" child of
 		/// their content. A window that has it starts its focus on its own content
 		/// (<see cref="Screen.InitialFocusStop"/>).</summary>
 		/// <typeparam name="TOwn">The class of the row's button for this window itself. It reads

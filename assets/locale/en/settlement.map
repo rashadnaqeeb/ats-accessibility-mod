@@ -1,15 +1,6 @@
-settlement.waiting.newcomers = common.newcomers
 settlement.status.name = common.status
 settlement.status.mystery.active = common.active_lower
-settlement.species.col.resolve = common.resolve
 settlement.species.favored = panel.villagers.favored_suffix
-settlement.goods.name = common.goods
-settlement.windows.orders = common.orders
-settlement.windows.recipes = common.recipes
-settlement.windows.routes = common.trade_routes
-settlement.windows.consumption = overlay.consumption.title
-settlement.windows.payments = common.payments
-settlement.windows.trends = common.trends
 settlement.readout.species.none = util.stats.no_species_present
 settlement.readout.orders.none = handler.settleinfo.no_tracked_orders
 settlement.bind.readout.summary = handler.settlement_key.help.quick_summary

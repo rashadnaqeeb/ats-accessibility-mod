@@ -45,22 +45,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 			}
 		}
 
-		private static class Anywhere<T> where T : Component {
-			public static T View;
-			public static float NextLocate;
-		}
-
-		/// <summary>The world scene's one object of this class, for a thing that is not on the
-		/// HUD's canvas (the citadel on the map itself). Null off the world map.</summary>
-		public static T InScene<T>() where T : Component {
-			if (!HexMap.Loaded) return null;
-			if (Anywhere<T>.View != null) return Anywhere<T>.View;
-			if (Time.unscaledTime < Anywhere<T>.NextLocate) return null;
-			Anywhere<T>.NextLocate = Time.unscaledTime + LocateEvery;
-			Anywhere<T>.View = Object.FindObjectOfType<T>(true);
-			return Anywhere<T>.View;
-		}
-
 		// The map's own canvas.
 		private static Transform Root {
 			get {

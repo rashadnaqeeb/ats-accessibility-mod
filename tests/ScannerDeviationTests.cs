@@ -38,17 +38,6 @@ namespace ATSAccessibility.Tests
             Assert.Equal("resources", rig.Nav.Snapshot.Categories[rig.Nav.CategoryIndex].Key);
         }
 
-        // A live name that says more than the item's name is not a group: the item's name is not
-        // put in front of it.
-        [Fact]
-        public void LiveNameLongerThanItemNameIsNotPrefixed()
-        {
-            var rig = new ScanRig();
-            rig.Entries = new List<ScanEntry> { rig.Entry("cities", "my", "Small glade", 3, 0) };
-            rig.Backend.Formatter = entry => "Small glade, 2 trees deep";
-            Assert.Equal("Small glade, 2 trees deep. 3e. 1 of 1", rig.Nav.CycleItem(1));
-        }
-
         // With auto-move, Backspace goes back to where the walk began, not one entry back.
         [Fact]
         public void AutoMoveWalkReturnsToWhereItBegan()

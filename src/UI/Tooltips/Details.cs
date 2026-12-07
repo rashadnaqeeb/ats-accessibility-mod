@@ -44,14 +44,6 @@ namespace ATSAccessibility.UI.Tooltips {
 		public static Action OfText(Func<string> header, Func<string> body) =>
 			() => Open(new Renderers.PlainDetails(header?.Invoke(), body?.Invoke()));
 
-		/// <summary>Sets a node's details and returns the node, for use inside a declaration.
-		/// An action (what <see cref="Of(object)"/> and its siblings return) is taken as it is, so
-		/// <c>.WithDetails(model)</c> and <c>.WithDetails(Details.Of(model))</c> mean the same.</summary>
-		public static NodeVtable WithDetails(this NodeVtable node, object thing) {
-			node.OnDetails = thing as Action ?? Of(thing);
-			return node;
-		}
-
 		/// <summary>Open the details of a thing now: speak a single plain line, or open the reader
 		/// on the focused screen.</summary>
 		public static void Open(object thing) {
@@ -67,11 +59,13 @@ namespace ATSAccessibility.UI.Tooltips {
 			});
 		}
 
-		/// <summary>Open the details of a live game control now (see <see cref="OfControl"/>).</summary>
+		/// <summary>Open the details of a live game control now (see <see cref="OfControl"/>). This
+		/// may show the game's tooltip for a moment: call it on a key press, never from a
+		/// label.</summary>
 		public static void OpenControl(Component control) => Open(TooltipReader.Read(control));
 
-		/// <summary>Open a page of lines written by <paramref name="source"/>, which runs again on
-		/// every render. For the rare screen whose details are not one thing; prefer
+		/// <summary>Open a page of lines written by <paramref name="source"/>, which runs again
+		/// twice a second while the page is open. For the rare screen whose details are not one thing; prefer
 		/// <see cref="Open(object)"/>.</summary>
 		public static void OpenPage(Action<DetailsDoc> source) {
 			bool failed = false;
@@ -118,24 +112,8 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// when the control has no trigger the mod can read that way.</summary>
 		public static string NameOfControl(Component control) => TooltipReader.NameOf(control);
 
-		/// <summary>The thing's details as spoken lines, for a caller that has no screen to open
-		/// (a readout on the map). Empty when it has none.</summary>
-		/// <param name="withTitle">False leaves out the first line, the thing's name, for a
-		/// caller that has just spoken it.</param>
-		public static List<string> LinesOf(object thing, bool withTitle = true) {
-			var renderer = DetailsRenderers.For(thing);
-			if (renderer == null) return new List<string>();
-			bool failed = false;
-			return Spoken(DetailsScreen.Run(doc => Write(renderer, thing, doc, withTitle), ref failed));
-		}
-
-		/// <summary>The details of a live game control as spoken lines (see <see cref="LinesOf"/>).
-		/// This may show the game's tooltip for a moment: call it on a key press, never from a
-		/// label.</summary>
-		public static List<string> LinesOfControl(Component control) => LinesOf(TooltipReader.Read(control));
-
-		private static void Write(DetailsRenderer renderer, object thing, DetailsDoc doc, bool withTitle = true) {
-			if (withTitle) doc.Heading(renderer.Title(thing));
+		private static void Write(DetailsRenderer renderer, object thing, DetailsDoc doc) {
+			doc.Heading(renderer.Title(thing));
 			renderer.Render(thing, doc);
 			// A page does not offer itself: an icon of the thing inside its own description.
 			foreach (var line in doc.Lines)

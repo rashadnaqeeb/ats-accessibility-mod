@@ -12,7 +12,7 @@ namespace ATSAccessibility.Map.Tools {
 	/// live and drives it.
 	///
 	/// A building: the game's ghost follows the cursor. Space puts it down and keeps placing, Enter
-	/// puts it down and leaves, as in the old mod. The game itself keeps placing only what it
+	/// puts it down and leaves. The game itself keeps placing only what it
 	/// marks repeatable (or with its "continuous" key held), so after a Space that ended the
 	/// game's mode this mode asks for the same building again, exactly as the game's own repeat
 	/// does.
@@ -65,7 +65,7 @@ namespace ATSAccessibility.Map.Tools {
 				FollowPointer();
 				MapToolsRegistration.Say(Loc.T("maptools.place.start", new { name, shape = Shape(ghost, withVerdict: true) }));
 			} else {
-				MapToolsRegistration.Say(Loc.T(request is FieldRequest ? "maptools.place.start.area" : "maptools.place.start.path", new { name }));
+				MapToolsRegistration.Say(Loc.T(request is FieldRequest ? "maptools.place.start.area" : "maptools.place.start.path", new { name, key = Input.InputManager.KeyOf(ModeKeys.Place) }));
 			}
 		}
 

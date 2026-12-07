@@ -3,6 +3,7 @@ using ATSAccessibility.Input;
 using ATSAccessibility.Screens;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Graph;
+using Eremite;
 using UnityEngine;
 
 namespace ATSAccessibility.Map {
@@ -11,7 +12,7 @@ namespace ATSAccessibility.Map {
 	/// the keyboard by default and Tab enters a HUD.
 	///
 	/// Nothing in the HUD is focused at first, so the arrows move the map cursor. Tab enters the
-	/// HUD, whose stops other threads register (<see cref="MapHud"/>); Tab past the last stop, or
+	/// HUD, whose stops are registered at load (<see cref="MapHud"/>); Tab past the last stop, or
 	/// Escape, returns to the map.
 	///
 	/// Who gets a key:
@@ -33,12 +34,22 @@ namespace ATSAccessibility.Map {
 		private readonly InputCategory[] _modeKeys;
 		private readonly MapHud _hud;
 		private readonly MapModes _modes;
+		private readonly MapKeys _keys;
+		private int _mapOwedSince;
+		private bool _mapOwedDropsOnLock;
 
 		private object _map;           // the loaded map this screen last stood on
 		private bool _arriving;        // the next focus is the first on a newly loaded map
 		private bool _returning;       // focus just came back from a covering screen: "Map" may be owed
 		private MapMode _modeWhenCovered; // the mode that was active when the map lost the focus
 		private int _hudEmptyFrames;   // frames in a row the HUD has held the focus with nothing in it
+		private float _mapOwedAt = -1; // when "Map" is due after an emptied HUD let go; -1 for none
+
+		// "Map" after the game took something away is often only the game clearing the screen for a
+		// view of its own (the capital, a result popup). It waits, and is dropped if anything covers
+		// the map meanwhile. An emptied HUD waits longer: the game may still be fading its views.
+		private const float MapOwedAfterEmptyHud = 1f;
+		private const float MapOwedAfterReturn = 0.25f;
 
 		// Longer than the navigator's idle render interval, so an empty HUD has been rendered empty
 		// at least once more before the keyboard is taken from it.
@@ -48,9 +59,10 @@ namespace ATSAccessibility.Map {
 		private bool _escapeSpent;
 		private int _escapeFrame = -1;
 
-		protected MapScreen(MapHud hud, MapModes modes, InputCategory mapCategory, InputCategory? modeCategory) {
+		protected MapScreen(MapHud hud, MapModes modes, MapKeys keys, InputCategory mapCategory, InputCategory? modeCategory) {
 			_hud = hud;
 			_modes = modes;
+			_keys = keys;
 			_mapKeys = new[] { mapCategory, InputCategory.UI };
 			_modeKeys = modeCategory == null ? _mapKeys : new[] { modeCategory.Value, mapCategory, InputCategory.UI };
 		}
@@ -81,9 +93,6 @@ namespace ATSAccessibility.Map {
 
 		protected abstract CameraFollow Camera { get; }
 
-		/// <summary>Declared instead of the HUD while no stop is registered.</summary>
-		protected abstract void BuildPlaceholder(GraphBuilder b);
-
 		private bool IsCurrent => ReferenceEquals(ScreenManager.Current, this);
 
 		/// <summary>True while a control of the HUD holds the focus. Asked of the navigator's seat,
@@ -110,9 +119,9 @@ namespace ATSAccessibility.Map {
 		// action is absent, and the key is the game's.
 		public override IEnumerable<ElementAction> GetActions() {
 			if (HudFocused)
-				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => ToMap());
+				yield return new ElementAction(ActionIds.Back, () => ToMap());
 			else if (_modes.Active)
-				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => {
+				yield return new ElementAction(ActionIds.Back, () => {
 					SpendEscape();
 					_modes.HandleCancel();
 				});
@@ -145,10 +154,7 @@ namespace ATSAccessibility.Map {
 			return !EscapeSpent();
 		}
 
-		public override void Build(GraphBuilder b) {
-			if (_hud.Count > 0) _hud.Build(b);
-			else BuildPlaceholder(b);
-		}
+		public override void Build(GraphBuilder b) => _hud.Build(b);
 
 		// The screen can leave the stack and come back on the same map (the screen manager sets base
 		// screens aside under a game popup no mod screen covers). Only a new map is an arrival, and
@@ -175,6 +181,7 @@ namespace ATSAccessibility.Map {
 
 		public override void OnUnfocus() {
 			_returning = false;
+			_mapOwedAt = -1;
 			_modeWhenCovered = _modes.Current;
 		}
 
@@ -186,11 +193,11 @@ namespace ATSAccessibility.Map {
 				// just said where the player is. A mode that was already on before says nothing on
 				// the way back, so "Map" is still owed.
 				bool modeJustStarted = _modes.Active && !ReferenceEquals(_modes.Current, _modeWhenCovered);
-				if (!HudFocused && !modeJustStarted) Tts.Speak(ScreenName);
+				if (!HudFocused && !modeJustStarted) OweMap(MapOwedAfterReturn, dropOnLock: false);
 				_modeWhenCovered = null;
 			}
 			ReleaseEmptyHud();
-			_modes.Tick();
+			SayOwedMap();
 			if (Camera.Active) {
 				if (CameraTaken) Camera.Stop();
 				else if (!CameraLocked) Camera.Tick(CameraRig);
@@ -199,12 +206,34 @@ namespace ATSAccessibility.Map {
 
 		// The HUD holds the focus but has nothing left to focus: the game hid every HUD control under
 		// the player (the tutorial does). The keyboard would be dead, so it goes back to the map, as
-		// Escape would send it. The game caused it, so "Map" queues.
+		// Escape would send it. The game caused it, so "Map" queues, and only once it is clear the
+		// map is what the player now has: not when the game was clearing the screen for a view of
+		// its own (the capital, a result popup), whose own name is what the player should hear.
 		private void ReleaseEmptyHud() {
 			if (!HudFocused || Navigation.HasFocus) { _hudEmptyFrames = 0; return; }
 			if (++_hudEmptyFrames < HudEmptyLimit) return;
 			_hudEmptyFrames = 0;
 			Navigation.Blur();
+			OweMap(MapOwedAfterEmptyHud, dropOnLock: true);
+		}
+
+		// An emptied HUD with the game's input locked is the game on its way to a view of its own
+		// (the zoom into the capital): that line is dropped. A return to the map is the answer to
+		// the player's Escape: the game locking its input then (the camera flying back from the
+		// capital) does not hold it up.
+		private void OweMap(float delay, bool dropOnLock) {
+			_mapOwedDropsOnLock = dropOnLock;
+			_mapOwedAt = Time.unscaledTime + delay;
+			_mapOwedSince = Time.frameCount;
+		}
+
+		private void SayOwedMap() {
+			if (_mapOwedAt < 0) return;
+			// Covered again, or the player already pressed a map key (its answer says enough).
+			if (!MapHasKeyboard || _keys.LastPressFrame >= _mapOwedSince) { _mapOwedAt = -1; return; }
+			if (_mapOwedDropsOnLock && MB.InputService.IsLocked()) { _mapOwedAt = -1; return; }
+			if (Time.unscaledTime < _mapOwedAt) return;
+			_mapOwedAt = -1;
 			Tts.Speak(ScreenName);
 		}
 

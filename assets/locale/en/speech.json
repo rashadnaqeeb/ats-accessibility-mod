@@ -2,7 +2,6 @@
 	"speech.settings": "Speech",
 	"speech.voice": "Voice",
 	"speech.voice.auto": "Automatic (your screen reader, or the default voice)",
-	"speech.voice.inherit": "Same as the default configuration",
 	"speech.voice.category_auto": "{category}: Default",
 	"speech.voice.not_running": "{voice} (not running)",
 	"speech.voice.unknown": "Unknown voice",
@@ -16,10 +15,5 @@
 	"speech.params.rate": "Rate",
 	"speech.params.pitch": "Pitch",
 	"speech.params.volume": "Volume",
-	"speech.additional": "Additional speech configurations",
-	"speech.config.name": "Name",
-	"speech.config.list": "Configuration list",
-	"speech.config.unnamed": "Configuration",
-	"speech.config.numbered": "Configuration {number}",
 	"speech.reset": "Speech reset to {voice}"
 }

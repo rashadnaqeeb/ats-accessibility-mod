@@ -58,16 +58,16 @@ A special building adds its sections from its own area, in a few lines, without 
 
 ```csharp
 BuildingSections.For<HydrantPanel>((sections, panel) =>
-	sections.Add("fuel", BuildingSections.Order.Storage, "buildingsservice.section.fuel",
-		b => ProductionSections.BlightFuel(b, panel.fuelPanel)));
+	sections.Add("fuel", BuildingSections.Order.Storage, "buildings.section.fuel",
+		b => ProductionSections.BlightFuel(b, panel.fuelPanel), panel.fuelPanel));
 ```
 
 3. `sections.Add(key, order, nameKey, build, part)`: `key` names the Tab stop and must be stable; `order` places it among the shared sections; `nameKey` is your string for the spoken name (null for none); `build` declares the nodes from the live panel, as in any screen's `Build`; `part` (optional) is the game's sub-panel the section reads, whose own header text then names the section.
-4. To change what a base class declared: `sections.Remove(BuildingSections.Workers)`, `sections.Replace(BuildingSections.Status, b => ...)`, or `Add` with the same key.
+4. To change what a base class declared: `sections.Remove(BuildingSections.Workers)`, or `Add` with the same key, which replaces the section.
 5. Keep nothing. The layout runs on every render with the live panel; every label is a closure.
 6. A section or a layout that throws sits out for two seconds and is logged; the rest of the panel keeps working.
 7. A class may have several layouts, so you can add a section to a panel that is not yours (`For<WorkshopPanel>`, or `For<ProductionBuildingPanel>` for all of them) without editing its owner's files.
-8. For a node that is not over one control, use `BuildingNodes.Id(owner, part)` or `b.Line(owner, part, text)`. Do not give two nodes the same object as their `ControlId` reference: the graph resolves a referenced id to the first node holding that reference, and focus would jump to it.
+8. For a node that is not over one control, use `BuildingNodes.Id(owner, part)` or `b.Line(owner, part, text)`. The node is then known by that object and that part of it, and focus follows the object.
 
 `DecorationPanel` in `PanelLayouts.cs` is the smallest example: one section, a few lines.
 
@@ -77,18 +77,19 @@ All public and static, in `src/Screens/Buildings/`:
 
 - `RecipeSections.Recipes(b, slots)`: the recipe list for any slot class built on `BaseRecipeSlot`. For a slot class it does not know: `Begin(b, slot)`, then `Output`, `Priority`, `Limit`, `Ingredients`, your own lines, then `End(b)`.
 - `ProductionSections`: `Storage` (a `BuildingStoragePanel`), `IngredientsStorage`, `Rainpunk`, `FuelRods`, `BlightFuel` (a `BlightFuelPanel`), `Water`.
-- `CommonSections`: `Priority` (any `BasePriorityPanel`), `Material` (a `RangeGoodSlot`), `Perk` (a `PerkSlot`), `Effect` (an `EffectSlot`), and the shared sections themselves.
-- `BuildingNodes`: `b.Line(owner, part, text)` for a line that belongs to a slot or a model, `node.Saying(control, result)` for a button that should say what came of the press, `Amount(good)` for "3 Planks", `Fact(label, value)`.
+- `CommonSections`: `Priority` (any `BasePriorityPanel`), `Material` (a `RangeGoodSlot`), `Perk` (a `PerkSlot`), `Effect` (an `EffectSlot`), `Objective` (an `ObjectiveSlot`), `VillagerName`, and the shared sections themselves.
+- `BuildingNodes`: `b.Line(owner, part, text)` for a line that belongs to a slot or a model, `Fact(label, value)`, `PanelOf(slots)` for the box whose header names a section made from a list of slots.
+- Goods are worded by `Spoken.Good(good)` ("3 Planks") and `Spoken.GoodName(good)`. A button that should say what came of the press takes `.WithResult(control, result)`.
 
 ## Who has which panel
 
-- S1 (`src/Screens/Buildings`): the shared sections, WorkshopPanel, CampPanel, FarmPanel, GathererHutPanel, CollectorPanel, MinePanel, BlightPostPanel, ExtractorPanel, RainCatcherPanel, SimplePanel, DecorationPanel.
-- S6 (`src/Screens/BuildingsCivic`): HearthPanel, RelicPanel, PortPanel.
-- S7 (`src/Screens/BuildingsService`): StoragePanel, ShrinePanel, InstitutionPanel, HousePanel, PoroPanel, HydrantPanel, FishingHutPanel.
-- S2: the panels of map objects (villager, automaton, deposit, ore, spring, lake). They are `PreviewPanel` subclasses but not building panels; each is its own `ViewScreen`.
+- `src/Screens/Buildings`: the shared sections, WorkshopPanel, CampPanel, FarmPanel, GathererHutPanel, CollectorPanel, MinePanel, BlightPostPanel, ExtractorPanel, RainCatcherPanel, SimplePanel, DecorationPanel.
+- `src/Screens/BuildingsCivic`: HearthPanel, RelicPanel, PortPanel.
+- `src/Screens/BuildingsService`: StoragePanel, ShrinePanel, InstitutionPanel, HousePanel, PoroPanel, HydrantPanel, FishingHutPanel.
+- `src/Map/Tools`: the panels of map objects (villager, automaton, deposit, ore, spring, lake). They are `PreviewPanel` subclasses but not building panels; each is its own `ViewScreen`.
 
 ## What the panel does not have
 
 - Destroying a building is not in the panel: the game does it from the map (its removal tool).
-- Move presses the panel's own button, which starts the game's moving mode on the map. The game leaves the panel open meanwhile, so the screen stands aside while `ModeService.BuildingMovingMode` is on and the map has the keyboard; it comes back when the move ends. The map's own move mode (S2) has to take the game's mode up from there.
-- "Build Farm Field" on a farm presses the panel's slot, which asks the game to start placing a field. The map's placement mode (S2) has to take that up too.
+- Move presses the panel's own button, which starts the game's moving mode on the map. The game leaves the panel open meanwhile, so the screen stands aside while `ModeService.BuildingMovingMode` is on and the map has the keyboard; it comes back when the move ends. The map's `MoveMode` starts by itself when the game's mode turns on (`docs/map.md`).
+- "Build Farm Field" on a farm presses the panel's slot, which asks the game to start placing a field. The screen stands aside in the same way, and the map's `PlacementMode` starts by itself.

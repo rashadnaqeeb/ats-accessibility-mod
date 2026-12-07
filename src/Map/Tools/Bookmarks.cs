@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 
 namespace ATSAccessibility.Map.Tools {
 	/// <summary>
-	/// Places the player marks on the settlement map to come back to: a quick one on B, and nine
+	/// Places the player marks on the settlement map to come back to: a quick one on B, and ten
 	/// numbered ones, 0 to 9. They are the player's own notes and belong to one loaded settlement.
 	///
 	/// A jump goes through the scanner, so the scanner's Backspace returns from it.
@@ -27,11 +27,11 @@ namespace ATSAccessibility.Map.Tools {
 				int slot = i;
 				var digit = i == 0 ? Key.Digit0 : Key.Digit1 + (i - 1);
 				keys.Register("settlement.tools.bookmark" + i + ".set", "maptools.bind.bookmark.setNumbered", () => Set(slot))
-					.AddBinding(digit, ctrl: true).Grouped("bookmarks");
+					.AddBinding(digit, ctrl: true);
 				keys.Register("settlement.tools.bookmark" + i + ".jump", "maptools.bind.bookmark.jumpNumbered", () => Jump(slot))
-					.AddBinding(digit, shift: true).Grouped("bookmarks");
+					.AddBinding(digit, shift: true);
 				keys.Register("settlement.tools.bookmark" + i + ".way", "maptools.bind.bookmark.wayNumbered", () => SayWay(slot))
-					.AddBinding(digit, alt: true).Grouped("bookmarks");
+					.AddBinding(digit, alt: true);
 			}
 		}
 

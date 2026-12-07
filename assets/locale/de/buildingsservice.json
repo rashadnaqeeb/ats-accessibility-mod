@@ -1,10 +1,5 @@
 {
-  "buildingsservice.section.services": "Dienste",
-  "buildingsservice.section.happiness": "Zufriedenheit",
-  "buildingsservice.section.needs": "Bedürfnisse",
   "buildingsservice.section.bait": "Köder",
-  "buildingsservice.section.goods": "Waren",
-  "buildingsservice.section.haulers": "Träger",
   "buildingsservice.house.locked": "Gesperrt",
   "buildingsservice.effect.active": "aktiv",
   "buildingsservice.effect.workers": "benötigt {workers} Arbeiter",

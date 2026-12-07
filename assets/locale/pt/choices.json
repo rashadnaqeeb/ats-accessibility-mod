@@ -1,11 +1,8 @@
 {
   "choices.encyclopedia": "Abrir enciclopédia",
-  "choices.cornerstones.ethereal": "etéreo",
   "choices.limit.title": "Escolha o Pilar a remover",
   "choices.limit.unmarked": "não selecionado",
   "choices.limit.removed": "{name} removido",
-  "choices.newcomers.title": "Recém-chegados",
-  "choices.orders.title": "Ordens",
   "choices.orders.to_pick": "Escolher ordem",
   "choices.orders.delivered": "Entregue, {name}",
   "choices.orders.track": "Rastreada",

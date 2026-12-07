@@ -65,7 +65,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			// Its click opens the altar.
 			var altar = HudViews.Get<AltarIndicator>();
 			if (altar != null && GraphBuilderControls.Shown(altar) && GameMB.AltarService.HasActivePick())
-				b.Button(altar.button, () => Loc.T("settlement.waiting.altar", new { time = StatusStop.Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()) }));
+				b.Button(altar.button, () => Loc.T("settlement.waiting.altar", new { altar = GameData.Text("Building_Altar_Name"), time = StatusStop.Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()) }));
 
 			b.PopContext();
 		}

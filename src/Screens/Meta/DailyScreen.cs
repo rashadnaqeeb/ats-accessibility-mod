@@ -1,4 +1,5 @@
 using System.Linq;
+using ATSAccessibility.Screens.WorldMap;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -59,8 +60,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("rewards").PushContext(Loc.T("meta.rewards.title"), Loc.T("common.role.list"));
 			if (popup.completedMarker.activeSelf) b.Line("daily:completed", () => Loc.T("meta.daily.completed"));
-			foreach (var slot in popup.metaCurrenciesSlots)
-				b.Line(slot, () => MetaParts.Currency(slot)).WithDetails(Details.Of(() => MB.Settings.GetMetaCurrency(slot.currency.name).good));
+			foreach (var slot in popup.metaCurrenciesSlots) b.Currency(slot);
 			b.Text(popup.expCounter);
 			b.PopContext();
 

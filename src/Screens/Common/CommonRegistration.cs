@@ -160,18 +160,10 @@ namespace ATSAccessibility.Screens.Common {
 		protected override void Build(GraphBuilder b, Eremite.Intro.CreditsController view) {
 			b.Line("credits:leave", Leave);
 			new ViewReader(b)
-				// A credit is a role and a name side by side: one line.
-				.On<Eremite.Intro.CreditsLine>(line => b.AddItem(
-					ControlId.Referenced(line, "credit:" + line.GetInstanceID()),
-					UI.GraphNodes.Text(() => string.Join(", ", TextsOf(line)))))
+				// A credit is a role and a name side by side: one line. There are hundreds, so its
+				// texts are read when it is spoken, not on every render (as b.Line would).
+				.On<Eremite.Intro.CreditsLine>(line => b.AddItem(ControlNodes.Id(line), UI.GraphNodes.Text(() => Spoken.Texts(line))))
 				.Read(view.scroll.content);
-		}
-
-		private static System.Collections.Generic.List<string> TextsOf(UnityEngine.Component line) {
-			var texts = new System.Collections.Generic.List<string>();
-			foreach (var text in line.GetComponentsInChildren<TMPro.TMP_Text>(false))
-				if (!string.IsNullOrWhiteSpace(text.text)) texts.Add(text.text);
-			return texts;
 		}
 	}
 
@@ -198,21 +190,8 @@ namespace ATSAccessibility.Screens.Common {
 				.Read(Content(popup));
 		}
 
-		// The frame an arrow last turned the page: the node is declared afresh on every render, so
-		// "this press turned the page" cannot live in the node.
-		private int _turnedFrame = -1;
-
-		private NodeVtable Arrow(UpdatesPopup popup, UnityEngine.UI.Button button, string labelKey) {
-			var node = ControlNodes.Button(button, () => Loc.T(labelKey));
-			var press = node.OnActivate;
-			node.OnActivate = () => {
-				string before = popup.nameText.text;
-				press();
-				if (popup.nameText.text != before) _turnedFrame = UnityEngine.Time.frameCount;
-			};
-			// A refused press has already said so.
-			node.StateText = () => _turnedFrame == UnityEngine.Time.frameCount ? popup.nameText.text : null;
-			return node;
-		}
+		private static NodeVtable Arrow(UpdatesPopup popup, UnityEngine.UI.Button button, string labelKey)
+			=> ControlNodes.Button(button, () => Loc.T(labelKey))
+				.WithResult(() => popup.nameText.text, was => popup.nameText.text == was ? null : popup.nameText.text);
 	}
 }

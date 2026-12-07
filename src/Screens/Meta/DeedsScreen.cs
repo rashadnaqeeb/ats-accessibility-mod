@@ -38,7 +38,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("search");
 			b.TextField(popup.searchBar.inputField, () => Loc.T("meta.search"));
-			b.Button(popup.searchBar.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("meta.search.cleared"));
+			b.Button(popup.searchBar.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("common.search.cleared"));
 			b.Dropdown(popup.searchBar.typeDropdown, () => Loc.T("meta.sort"));
 
 			b.BeginStop("buttons");

@@ -55,7 +55,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		// The list's own title ("Read More:").
 		private static string HeaderOf(TopicsHUD topics) {
 			var text = topics.header != null ? topics.header.GetComponentInChildren<TMP_Text>() : null;
-			return text != null && !string.IsNullOrWhiteSpace(text.text) ? text.text.Trim().TrimEnd(':') : null;
+			return text != null && !string.IsNullOrWhiteSpace(text.text) ? TextUtil.WithoutColon(text.text.Trim()) : null;
 		}
 
 		// One button of the row. Each is a small view class of its own that holds the Button; the

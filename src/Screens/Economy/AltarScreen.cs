@@ -1,3 +1,4 @@
+using ATSAccessibility.Screens.Choices;
 using ATSAccessibility.Screens.Settlement;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
@@ -74,33 +75,14 @@ namespace ATSAccessibility.Screens.Economy {
 			}
 		}
 
-		// A pick asked for at the cornerstone limit: what was asked for and the charge count then.
-		// The game makes the pick only after its removal popup, and then closes this window or
-		// turns it to the next pick, so the result is said when the screen leaves (OnPop).
-		private string _asked;
-		private int _askedAt;
-
-		// At the cornerstone limit the click only opens the popup for removing one: nothing is
-		// picked yet, and that popup speaks for itself.
-		private void Pick(AltarPanel panel, AltarEffectSlot slot) {
-			int picks = panel.State.lastPickedCharge;
+		// At the cornerstone limit the click only opens the popup for removing one, which says
+		// what came of it.
+		private static void Pick(AltarPanel panel, AltarEffectSlot slot) {
 			string name = slot.nameText.text;
-			_asked = null;
-			if (!EconomyParts.Click(slot.button, () => Unaffordable(slot.model))) return;
-			if (panel.State.lastPickedCharge != picks) {
+			bool removeFirst = panel.ShouldLimitPick(slot.model);
+			CornerstonesLimitScreen.Asked = removeFirst ? name : null;
+			if (EconomyParts.Click(slot.button, () => Unaffordable(slot.model)) && !removeFirst)
 				Tts.Speak(Loc.T("common.pick.picked", new { name }), interrupt: true);
-			} else {
-				_asked = name;
-				_askedAt = picks;
-			}
-		}
-
-		public override void OnPop() {
-			string asked = _asked;
-			_asked = null;
-			// Queued: it follows what the removal popup said. (Also runs when the module unloads.)
-			if (asked != null && Eremite.Controller.GameController.IsGameActive && GameMB.StateService.Altar.lastPickedCharge != _askedAt)
-				Tts.Speak(Loc.T("common.pick.picked", new { name = asked }));
 		}
 
 		// The two halves of the game's own check, in its order.

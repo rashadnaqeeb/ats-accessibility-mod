@@ -1,5 +1,4 @@
 {
-  "scanner.sub.all": "Todos",
   "scanner.here": "aquí",
   "scanner.empty": "vacío",
   "scanner.search.prompt": "Buscar",
@@ -9,18 +8,8 @@
   "scanner.prompt.space": "espacio",
   "scanner.custom.name": "Nombre: {name}",
   "scanner.custom.name.prompt": "Nombre",
-  "scanner.settlement.buildings": "Edificios",
-  "scanner.settlement.attention.no_workers": "Sin trabajadores",
-  "scanner.settlement.attention.paused": "Pausado",
-  "scanner.settlement.attention.blight": "Podredumbre",
-  "scanner.settlement.villagers": "Aldeanos",
-  "scanner.settlement.resources": "Recursos",
-  "scanner.settlement.resources.soil": "Suelo fértil",
   "scanner.settlement.soil.many": "{name}, {count} casillas",
-  "scanner.settlement.glades.dangerous": "Claros peligrosos",
-  "scanner.settlement.glades.forbidden": "Claros prohibidos",
   "scanner.settlement.glade.unknown": "Claro desconocido",
   "scanner.settlement.glade.seal_candidate": "Candidato a sello",
-  "scanner.world.biomes.available": "Puede embarcar",
-  "scanner.world.modifiers": "Modificadores"
+  "scanner.world.biomes.available": "Puede embarcar"
 }

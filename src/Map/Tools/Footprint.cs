@@ -35,8 +35,9 @@ namespace ATSAccessibility.Map.Tools {
 	/// it where it stands, why not, how far it reaches from the cursor, and where its entrance is.
 	///
 	/// Whether it fits is the game's own answer (<c>Building.CanBePlaced</c>). The reason is found
-	/// by asking the same questions of each tile in the same order as
-	/// <c>MapService.IsGridCheckPassed</c> does, because the game answers only yes or no.
+	/// by asking the questions of <c>MapService.IsGridCheckPassed</c> of each tile, because the
+	/// game answers only yes or no. Fog is asked about first: what stands in an undiscovered glade
+	/// is already on the grid, and the player must not hear its name.
 	/// </summary>
 	internal static class Footprint {
 		/// <summary>The game's answer for the building where it stands now.</summary>
@@ -57,11 +58,11 @@ namespace ATSAccessibility.Map.Tools {
 					var field = map.GetField(origin.x + i, origin.y + j);
 					Refusal why;
 					IMapObject blocker = null;
-					if (!map.IsFieldEmpty(field.Pos)) {
+					if (GameMB.GladesService.IsGlade(field.Pos)) {
+						why = Refusal.Fog;
+					} else if (!map.IsFieldEmpty(field.Pos)) {
 						why = Refusal.Occupied;
 						blocker = map.GetObjectOn(field.Pos);
-					} else if (GameMB.GladesService.IsGlade(field.Pos)) {
-						why = Refusal.Fog;
 					} else if (!ghost.CanBePlacedOn(field)) {
 						why = SelfRefusal(ghost, field);
 					} else continue;
@@ -110,7 +111,7 @@ namespace ATSAccessibility.Map.Tools {
 				case Refusal.OffMap: return Loc.T("maptools.place.no.offmap");
 				case Refusal.Occupied:
 					if (verdict.Tile == cursor || verdict.Blocker == null) return Loc.T("maptools.place.no.blocked");
-					return Loc.T("maptools.place.no.blockedBy", new { name = NameOf(verdict.Blocker, verdict.Tile) });
+					return Loc.T("maptools.place.no.blockedBy", new { name = NameAt(verdict.Tile) });
 				case Refusal.Fog:
 					return Loc.T(verdict.Tile == cursor ? "maptools.place.no.blocked" : "maptools.place.no.fog");
 				case Refusal.Ground: return Loc.T("maptools.place.no.ground");
@@ -127,13 +128,13 @@ namespace ATSAccessibility.Map.Tools {
 			switch (verdict.Why) {
 				case Refusal.Occupied:
 					return verdict.Blocker == null ? Loc.T("maptools.place.no.blocked")
-						: Loc.T("maptools.place.no.blockedBy", new { name = NameOf(verdict.Blocker, verdict.Tile) });
+						: Loc.T("maptools.place.no.blockedBy", new { name = NameAt(verdict.Tile) });
 				case Refusal.Fog: return Loc.T("maptools.place.no.fog");
 				default: return Short(verdict, verdict.Tile);
 			}
 		}
 
-		private static string NameOf(IMapObject blocker, Vector2Int tile) {
+		private static string NameAt(Vector2Int tile) {
 			string name = TileReadout.ObjectText(TileInfo.At(tile));
 			return string.IsNullOrEmpty(name) ? Loc.T("maptools.place.something") : name;
 		}

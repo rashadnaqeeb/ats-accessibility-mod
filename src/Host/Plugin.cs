@@ -16,9 +16,6 @@ namespace ATSAccessibility {
 
 		public static ModLogger Log;
 
-		/// <summary>Master switch. The module's Tick observes it.</summary>
-		public static bool Enabled = true;
-
 		/// <summary>The plugin folder: BepInEx/plugins/ATSAccessibility. Assets, natives and the
 		/// module live under it.</summary>
 		public static string ModDir { get; private set; }
@@ -120,7 +117,7 @@ namespace ATSAccessibility {
 					QualitySettings.vSyncCount = 0;
 					Application.targetFrameRate = Main.DevFrameCap;
 				}
-				// Dev jobs run even when the mod is switched off, so the driver stays usable.
+				// Apart from the module's tick, so the driver stays usable when no module is loaded.
 				try { Dev.DevServer.Instance.Pump(); } catch (Exception e) { Main.Log?.Error("[pump] " + e); }
 #endif
 				ModuleLoader.Tick();

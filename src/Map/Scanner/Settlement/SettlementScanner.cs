@@ -78,7 +78,10 @@ namespace ATSAccessibility.Map.Scanner {
 				.Sub(AttentionBackend.NoHearth, ScanLabel.Key("scanner.settlement.attention.no_hearth"))
 				.Sub(AttentionBackend.NoFields, ScanLabel.Key("scanner.settlement.attention.no_fields"))
 				.Sub(AttentionBackend.LowWater, ScanLabel.Key("scanner.settlement.attention.low_water"))
-				.Sub(AttentionBackend.Blight, ScanLabel.Key("scanner.settlement.attention.blight"));
+				.Sub(AttentionBackend.Blight, ScanLabel.Key("scanner.settlement.attention.blight"))
+				.Sub(AttentionBackend.NotStarted, ScanLabel.Key("scanner.settlement.attention.not_started"))
+				.Sub(AttentionBackend.Unhappy, ScanLabel.Key("scanner.settlement.attention.unhappy"))
+				.Sub(AttentionBackend.Full, ScanLabel.Key("scanner.settlement.attention.full"));
 
 			// Villagers: a subcategory per species of the game.
 			var villagers = taxonomy.Add(new ScanCategoryDef(Villagers, ScanLabel.Key("scanner.settlement.villagers")));
@@ -160,10 +163,6 @@ namespace ATSAccessibility.Map.Scanner {
 			}
 		}
 
-		/// <summary>The cursor's tile, the place "nearest" is measured from for things that cover
-		/// several tiles.</summary>
-		public static Vector2Int CursorField => SettlementMap.Cursor.Position;
-
 		/// <summary>The member of a group of tiles nearest to a tile, by cursor steps.</summary>
 		public static Vector2Int Nearest(List<Vector2Int> fields, Vector2Int to) {
 			var best = fields[0];
@@ -177,5 +176,9 @@ namespace ATSAccessibility.Map.Scanner {
 			}
 			return best;
 		}
+
+		/// <summary>The same, as a group's <see cref="ScanEntry.NearestTo"/>.</summary>
+		public static System.Func<ScanPos, ScanPos> NearestOf(List<Vector2Int> fields)
+			=> to => Pos(Nearest(fields, Field(to)));
 	}
 }

@@ -34,9 +34,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		/// <summary>"5 Planks": what moving the building costs.</summary>
 		public static string Cost(Building building) {
-			var cost = building.BuildingModel.movingCost.ToGood();
-			var good = Eremite.MB.Settings.GetGood(cost.name);
-			return GameData.Amount(cost.amount, good != null ? good.displayName.Text : cost.name);
+			return UI.Controls.Spoken.Good(building.BuildingModel.movingCost.ToGood());
 		}
 
 		protected override void Started() {
@@ -68,7 +66,7 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		// Nothing is removed while a building is in the air. (While placing, Shift+Space still
-		// removes what is under the cursor, as in the old mod: a road laid wrong.)
+		// removes what is under the cursor, such as a road laid wrong.)
 		public override bool OnKey(string actionKey) => actionKey == BuildTools.Destroy || base.OnKey(actionKey);
 
 		protected override void Place(bool finish) {
@@ -76,7 +74,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (ghost == null || _clicked) return;
 			if (!Accepts(ghost)) return;
 			var cursor = SettlementMap.Cursor.Position;
-			// As in the old mod: a move that costs something is confirmed with a second press.
+			// A move that costs something is confirmed with a second press.
 			if (_original != null && GameMB.ConstructionService.HasMovingCost(_original) && _confirmAt != cursor) {
 				_confirmAt = cursor;
 				MapToolsRegistration.Say(Loc.T("maptools.move.confirm", new { cost = Cost(_original) }));

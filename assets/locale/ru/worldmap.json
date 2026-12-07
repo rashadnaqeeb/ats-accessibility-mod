@@ -2,7 +2,6 @@
   "worldmap.bind.readout.embark": "Статус отправления и расстояние",
   "worldmap.bind.readout.cycle": "Информация о цикле",
   "worldmap.bind.readout.seals": "Информация о печати",
-  "worldmap.bind.readout.currencies": "Мета-ресурсы",
   "worldmap.bind.readout.level": "Информация об уровне",
   "worldmap.bind.cycle.end": "Завершить цикл",
   "worldmap.bind.tutorials.open": "Обучение",
@@ -16,12 +15,9 @@
   "worldmap.embark.can": "Можно отправиться",
   "worldmap.embark.out_of_reach": "Вне досягаемости",
   "worldmap.embark.range": "Дальность: {count}",
-  "worldmap.embark.capital": "Тлеющий город",
   "worldmap.embark.at": "У {name}",
   "worldmap.embark.caravan": "Караван {number}",
-  "worldmap.embark.points": "Очки отправления",
   "worldmap.embark.town_name": "Название поселения",
   "worldmap.embark.random_name": "Случайное название",
-  "worldmap.embark.no_caravan": "Сначала выберите караван",
-  "worldmap.resupply.title": "Королевское снабжение"
+  "worldmap.embark.no_caravan": "Сначала выберите караван"
 }

@@ -8,12 +8,8 @@ namespace ATSAccessibility {
 	/// key alone is enough. Text that comes from the game is already localized: pass it through.
 	/// </summary>
 	public static class Loc {
-		public static string T(string key) => Msg(key).Resolve();
-		public static string T(string key, object args) => Msg(key, args).Resolve();
-
-		/// <summary>The same lookup as a <see cref="Message"/>, for composing with others.</summary>
-		public static Message Msg(string key) => Message.Localized(LocalizationManager.TableOf(key) ?? Area(key), key);
-		public static Message Msg(string key, object args) => Message.Localized(LocalizationManager.TableOf(key) ?? Area(key), key, args);
+		public static string T(string key) => Message.Localized(LocalizationManager.TableOf(key) ?? Area(key), key).Resolve();
+		public static string T(string key, object args) => Message.Localized(LocalizationManager.TableOf(key) ?? Area(key), key, args).Resolve();
 
 		// A key no table holds still names its area, so the missing-string warning points at the right file.
 		private static string Area(string key) {

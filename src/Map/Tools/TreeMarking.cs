@@ -147,7 +147,7 @@ namespace ATSAccessibility.Map.Tools {
 				}
 			}
 			_corner = null;
-			_rectangle = false; // as before: after a rectangle, single trees
+			_rectangle = false; // after a rectangle, single trees
 			MapToolsRegistration.Say(count > 0
 				? Loc.T("maptools.trees.rectangle.selected", new { count })
 				: Loc.T("maptools.trees.rectangle.empty"));
@@ -186,7 +186,7 @@ namespace ATSAccessibility.Map.Tools {
 				}
 				if (edge > 0) {
 					_edgeAsked = true;
-					MapToolsRegistration.Say(Loc.T(edge == 1 ? "maptools.trees.edge.one" : "maptools.trees.edge.many", new { count = edge }));
+					MapToolsRegistration.Say(Loc.T(edge == 1 ? "maptools.trees.edge.one" : "maptools.trees.edge.many", new { count = edge, key = Input.InputManager.KeyOf(ModeKeys.Finish) }));
 					return;
 				}
 			}

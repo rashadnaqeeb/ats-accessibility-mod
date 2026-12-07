@@ -10,6 +10,7 @@ using Eremite.Characters;
 using Eremite.Characters.Automatons;
 using Eremite.Characters.Villagers;
 using Eremite.View.HUD;
+using Eremite.View.HUD.Orders;
 using Eremite.View.HUD.Perks;
 using Eremite.View.UI;
 using UnityEngine;
@@ -92,7 +93,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// <summary>A good with "delivered of needed", as the construction site shows its materials.</summary>
 		public static void Material(GraphBuilder b, RangeGoodSlot slot) {
 			if (!GraphBuilderControls.Shown(slot)) return;
-			b.Line(slot, "material", () => BuildingNodes.Fact(BuildingNodes.Name(slot.good), slot.counter.text))
+			b.Line(slot, "material", () => BuildingNodes.Fact(Spoken.GoodName(slot.good), slot.counter.text))
 				.WithDetails(Details.Of(() => slot.good));
 		}
 
@@ -123,6 +124,16 @@ namespace ATSAccessibility.Screens.Buildings {
 					GraphNodes.ValuePart(() => WorkerGood(worker), live: false),
 					GraphNodes.DisabledPart(() => Press.Usable(worker.button)),
 				};
+				// The game answers a click on a worker bound to the building (an automaton), and a
+				// right click on an empty slot, only with its failed sound.
+				node.OnActivate = () => {
+					bool bound = worker.actor != null && worker.actor.IsBoundToWorkplace;
+					if (!Press.Left(worker.button) || bound) ControlNodes.Refuse();
+				};
+				node.OnSecondary = () => {
+					bool none = worker.actor == null || worker.actor.IsBoundToWorkplace;
+					if (!Press.Right(worker.button) || none) ControlNodes.Refuse();
+				};
 				if (worker.actor is Villager) node.WithDetails(Details.Of(() => worker.actor));
 				else node.WithDetails(Details.OfControl(worker));
 			}
@@ -130,14 +141,14 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		private static string WorkerName(Actor actor) {
 			if (actor == null) return Loc.T("buildings.worker.empty");
-			if (actor is Villager villager) {
-				string race = villager.raceModel != null ? villager.raceModel.displayName.Text : null;
-				string name = Details.NameOf(villager);
-				return string.IsNullOrEmpty(race) ? name : name + ", " + race;
-			}
+			if (actor is Villager villager) return VillagerName(villager);
 			if (actor is Automaton automaton && automaton.model != null) return automaton.model.displayName.Text;
-			return actor.name;
+			return null;
 		}
+
+		/// <summary>A villager's name and species.</summary>
+		public static string VillagerName(Villager villager)
+			=> Spoken.Join(Details.NameOf(villager), villager.raceModel != null ? villager.raceModel.displayName.Text : null);
 
 		private static string WorkerDoing(Actor actor) => actor != null ? actor.GetTaskDescription() : null;
 
@@ -145,7 +156,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		private static string WorkerGood(BuildingWorkerSlot slot) {
 			var status = slot.statusSlot;
 			if (slot.actor == null || status == null || !GraphBuilderControls.Shown(status.goodSlot)) return null;
-			return BuildingNodes.Amount(status.goodSlot.good);
+			return Spoken.Good(status.goodSlot.good);
 		}
 
 		// ---- tabs ----
@@ -191,7 +202,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		private static void UpgradeCost(GraphBuilder b, BuildingUpgradesPanel upgrades, int index) {
 			var slot = upgrades.goods[index];
 			if (!GraphBuilderControls.Shown(slot)) return;
-			System.Func<string> label = () => BuildingNodes.Amount(slot.current);
+			System.Func<string> label = () => Spoken.Good(slot.current);
 			System.Func<string> lacking = () => upgrades.currentPerkSlot != null && !upgrades.HasEnoughGoodsFor(index)
 				? Loc.T("buildings.cost.lacking") : null;
 			// One identity either way: the game switches the slot's button on and off as the
@@ -228,6 +239,18 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.AddItem(BuildingNodes.Id(slot, "effect"), node
 				.WithValue(() => slot.amountText != null && slot.amountText.textMesh != null ? slot.amountText.textMesh.text : null)
 				.WithDetails(Details.Of(() => slot.model)));
+		}
+
+		// ---- objectives ----
+
+		/// <summary>One objective of an order (a glade event's, a seal part's), with the game's
+		/// warning when it shows one. It goes by the objective's state: the game fills the same
+		/// slots again for the next order.</summary>
+		public static void Objective(GraphBuilder b, ObjectiveSlot slot) {
+			if (!GraphBuilderControls.Shown(slot) || slot.logic == null) return;
+			b.Line(slot.state, "objective", () => OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)))
+				.WithValue(() => GraphBuilderControls.Shown(slot.warningMarker) ? slot.logic.GetWarningText() : null)
+				.WithDetails(Details.Of<object>(() => new OrderObjective(slot.logic, slot.state)));
 		}
 
 		// ---- statistics ----

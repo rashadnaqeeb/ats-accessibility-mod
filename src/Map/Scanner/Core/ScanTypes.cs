@@ -56,20 +56,13 @@ namespace ATSAccessibility.Map.Scanner {
 		/// are one item with several instances.</summary>
 		public string ItemName;
 
-		/// <summary>Optional. Groups by this instead of by <see cref="ItemName"/>: keeps things with
-		/// the same name apart, or puts things with different names in one item.</summary>
-		public string ItemKey;
-
-		/// <summary>Optional. The thing's own name inside an item that groups differently named
-		/// things. Spoken after the item name, and matched by search and keywords as well.</summary>
-		public string InstanceName;
-
 		/// <summary>Identifies the thing across scans, so the scanner stays on it when the list is
 		/// rebuilt. Two entries for the same thing carry the same key; different things never do.</summary>
 		public string Key;
 
-		/// <summary>Optional second sort value, after distance.</summary>
-		public double SortKey;
+		/// <summary>For a thing that covers several places: its place nearest to a given one. The
+		/// snapshot sets <see cref="Position"/> from it.</summary>
+		public Func<ScanPos, ScanPos> NearestTo;
 	}
 
 	/// <summary>A source of findable things for one map.</summary>
@@ -136,13 +129,6 @@ namespace ATSAccessibility.Map.Scanner {
 
 		/// <summary>The named subcategories, in spoken order. "All" is implied and comes first.</summary>
 		public List<ScanSubcategoryDef> Subcategories { get; } = new List<ScanSubcategoryDef>();
-
-		/// <summary>Items are ranked by <see cref="ScanEntry.SortKey"/>, highest first, instead of
-		/// nearest first, and the backend fills "all" itself.</summary>
-		public bool Resort { get; set; }
-
-		/// <summary>Every landing in this category moves the cursor, whatever the setting says.</summary>
-		public bool AutoMove { get; set; }
 
 		public ScanCategoryDef(string key, ScanLabel label) {
 			Key = key;

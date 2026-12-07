@@ -29,6 +29,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
 			sections.Add("goods", BuildingSections.Order.Recipes, "buildingsservice.section.goods", b => Goods(b, panel));
 			sections.Add("view", BuildingSections.Order.Recipes + 20, "buildingsservice.section.view", b => View(b, panel));
+			// The haulers' header sits under the panel's "BG" object, which no field holds.
 			sections.Add("haulers", BuildingSections.Order.Recipes + 40, "buildingsservice.section.haulers", b => Haulers(b, panel.haulersPrioPanel),
 				panel.haulersPrioPanel.transform.Find("BG"));
 			// The panel holds no field for the parts of the tabs below.

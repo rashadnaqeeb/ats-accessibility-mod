@@ -36,8 +36,7 @@ namespace ATSAccessibility.Screens.Meta {
 				if (!GraphBuilderControls.Shown(structure)) continue;
 				var id = ControlNodes.Id(structure);
 				b.BeginGroup(id, GraphNodes.Group(() => structure.structure.displayName.Text)
-					.WithValue(() => Count(structure))
-					.WithDetails(Details.OfText(() => structure.structure.displayName.Text, () => structure.structure.GetDesc())));
+					.WithValue(() => Count(structure)));
 				if (b.IsExpanded(id))
 					foreach (var slot in structure.slots)
 						b.Button(slot.button, () => Level(slot))
@@ -58,15 +57,16 @@ namespace ATSAccessibility.Screens.Meta {
 
 		private static string Count(StructureUpgradeSlot structure) {
 			var upgrades = structure.slots.Where(s => s.ActiveSelf).ToList();
-			int ready = upgrades.Count(s => !s.IsUnlocked() && WorldMB.CapitalService.CanBeBought(s.structure, s.model));
+			int ready = upgrades.Count(s => s.model.HasAccessTo() && !s.IsUnlocked() && WorldMB.CapitalService.CanBeBought(s.structure, s.model));
 			return Spoken.Join(
-				Loc.T("meta.upgrades.owned_of", new { owned = upgrades.Count(s => s.IsUnlocked()), total = upgrades.Count }),
+				Loc.T("meta.upgrades.owned_of", new { owned = upgrades.Count(s => s.model.HasAccessTo() && s.IsUnlocked()), total = upgrades.Count }),
 				ready > 0 ? Loc.T("meta.upgrades.ready", new { count = ready }) : null);
 		}
 
-		// An upgrade's state, in the order the game asks: owned, the citadel level it needs, the
-		// upgrades before it, the price.
+		// An upgrade's state, in the order the game asks: the DLC it belongs to, owned,
+		// the citadel level it needs, the upgrades before it, the price.
 		private static string State(CapitalUpgradeSlot slot) {
+			if (!slot.model.HasAccessTo()) return MB.DLCsService.GetLockedHeaderText(slot.model.dlc);
 			if (slot.IsUnlocked()) return Loc.T("meta.upgrades.owned");
 			string price = MetaParts.Currencies(slot.priceSlots);
 			if (!WorldMB.CapitalService.CanUnlockUpgradesFromLevel(slot.model.requiredLevel))

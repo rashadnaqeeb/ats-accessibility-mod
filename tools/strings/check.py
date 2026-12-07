@@ -78,6 +78,9 @@ class Check:
                     self.check_translation(name, language, key, value, self.english[area][key])
 
     def check_english(self, name, key, value):
+        if tables.is_game_text(value) and (not tables.GAME_TEXT.fullmatch(value) or tables.variables(value)):
+            self.error(name, f"{key}: a game text is @, the game's key, a space and the English words, "
+                             f"with no variables. Text: {value}")
         if tables.is_plural(value):
             self.check_categories(name, key, value, ENGLISH)
             if len({frozenset(tables.variables(t)) for t in value.values()}) > 1:
@@ -98,6 +101,10 @@ class Check:
                                  f"it uses {', '.join(wanted)}")
 
     def check_translation(self, name, language, key, value, english):
+        if tables.is_game_text(english) or tables.is_game_text(value):
+            self.error(name, f"{key} is read from the game and must not be translated" if tables.is_game_text(english)
+                       else f"{key}: only an English table may name a game text")
+            return
         if tables.is_plural(value) != tables.is_plural(english):
             what = "a plural entry" if tables.is_plural(value) else "a plain string"
             self.error(name, f"{key} is {what}, but the English is not. English: {tables.text_of(english)}")

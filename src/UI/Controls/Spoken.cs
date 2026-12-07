@@ -46,10 +46,10 @@ namespace ATSAccessibility.UI.Controls {
 		}
 
 		/// <summary>A good's own name, without an amount. (<c>Details.NameOf(good)</c> includes the
-		/// amount.) Null for no good.</summary>
+		/// amount.) Null for no good, or one the game has no name for.</summary>
 		public static string GoodName(Good good) {
 			var model = good.IsNone() ? null : MB.Settings.GetGood(good.name);
-			return model != null ? model.displayName.Text : null;
+			return model == null || GameData.IsMissing(model.displayName.Text) ? null : model.displayName.Text;
 		}
 
 		/// <summary>"3 Planks" for a good and its amount.</summary>

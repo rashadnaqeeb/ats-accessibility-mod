@@ -22,7 +22,7 @@ The saved name is the path of keys (`map.coordinates`). Do not rename keys once 
 - `ChoiceSetting`: Enter opens the list of choices. Pass a function in place of the list when the choices can change.
 - `StringSetting`: Enter opens a line to type in.
 - `ActionSetting`: a button; Enter runs it. It may open a screen of yours with `ScreenManager.Current.PushChild(...)`. Set `Value` to have it say where things stand ("Voice, Automatic"). Nothing is saved for it.
-- `NullableBoolSetting`, `NullableIntSetting`, `NullableChoiceSetting`: follow another setting until the player changes them. They say "on, inherited" or "on, overridden". Backspace makes them follow again.
+- `NullableBoolSetting`: follows another switch until the player changes it. It says "on, inherited" or "on, overridden". Backspace makes it follow again.
 - `CategorySetting` inside a category: a group that Right expands.
 
 Act on a change at once through the setting's `Changed` event, or just read the value live.
@@ -38,7 +38,7 @@ Act on a change at once through the setting's `Changed` event, or just read the 
 
 ### A part of the tree that changes while the menu is open
 
-Add, remove or relabel (`LabelProvider`) settings at any time: the menu reads the tree on every render. After adding or removing, call `ModSettings.Reindex()` and `ModSettings.MarkDirty()`. For parts built after the file was read, also `ModSettings.ReapplyUnknown()`, which gives them their saved values.
+Add, remove or relabel (`LabelProvider`) settings at any time: the menu reads the tree on every render. After adding or removing, call `ModSettings.Reindex()` and `ModSettings.MarkDirty()`.
 
 ### Reset
 
@@ -57,7 +57,7 @@ That is all. The action is then listed under "Key bindings" in its category, can
 ### Rules for keys
 
 - Two actions of one category may not share a key. Two categories may: the focused screen decides which one is live.
-- An "everywhere" (Global) key must not be used in any other category, since it is always live.
+- An "everywhere" (Global) key must not be used in any other category, since it is always live. The same goes for the keys that work anywhere in a settlement (`SettlementAnywhere`) or on the world map (`WorldMapAnywhere`), except that these two may share a key with each other.
 - A Ctrl or Shift version of the same key on the same action is a variant (Shift+Left is Left in large steps). It is not listed on its own, and it moves along when the player picks a new key.
 - The menu keys and "everywhere" keys cannot be plain letters, digits or punctuation, which search in menus. The question mark is the exception.
 - The menu keys and Ctrl+M can be changed but never left with no key.

@@ -39,8 +39,8 @@ namespace ATSAccessibility.UI.Tooltips {
 
 	/// <summary>
 	/// The lines of one details page, written by a renderer. A renderer reads its model live and
-	/// adds lines in the order a sighted player reads the game's tooltip; the page asks again on
-	/// every render, so nothing here outlives a moment.
+	/// adds lines in the order a sighted player reads the game's tooltip; the page asks again
+	/// twice a second, so nothing here outlives a moment.
 	/// </summary>
 	public sealed class DetailsDoc {
 		public readonly List<DetailLine> Lines = new List<DetailLine>();
@@ -62,10 +62,13 @@ namespace ATSAccessibility.UI.Tooltips {
 			return this;
 		}
 
-		/// <summary>"Label: value". Nothing when the value is empty.</summary>
+		/// <summary>"Label: value". Nothing when the value is empty. Links as <see cref="Line"/>
+		/// does: the things given, or those the icons in the value name.</summary>
 		public DetailsDoc Fact(string label, string value, params object[] things) {
-			if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(value))) return this;
-			return Line(Loc.T("tooltips.fact", new { label, value }), things);
+			if (GameData.IsMissing(TextUtil.StripRichText(value))) return this;
+			// The composed line has its icons written out as words already.
+			Add(Loc.T("tooltips.fact", new { label, value }), heading: false, things, icons: value);
+			return this;
 		}
 
 		/// <summary>A line that is the thing's own name and opens it. Null adds nothing.</summary>
@@ -146,16 +149,18 @@ namespace ATSAccessibility.UI.Tooltips {
 			return this;
 		}
 
-		private void Add(string text, bool heading, object[] things) {
+		// The icons are looked for in the text itself, unless the caller composed it from a text
+		// that still has them.
+		private void Add(string text, bool heading, object[] things, string icons = null) {
 			var line = new DetailLine { Text = text, Heading = heading };
-			if (string.IsNullOrWhiteSpace(line.Spoken)) return;
+			if (GameData.IsMissing(line.Spoken)) return; // nothing, or a text key the game has no text for
 			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == line.Spoken) return;
 			if (things != null)
 				foreach (object thing in things) AddLink(line, thing);
 			// Things named by icons in the text are linked when the caller named none itself: a
 			// line about an effect that gives a good links the effect, whose page links the good.
 			if (line.Links.Count == 0)
-				foreach (object thing in TextLinks.In(text)) AddLink(line, thing);
+				foreach (object thing in TextLinks.In(icons ?? text)) AddLink(line, thing);
 			Lines.Add(line);
 		}
 

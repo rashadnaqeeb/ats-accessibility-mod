@@ -53,7 +53,6 @@ namespace ATSAccessibility.Tests {
 		public void No_displacement_decomposes_to_nothing() {
 			Assert.Equal("", Path(0, 0));
 			Assert.Equal(0, HexMath.Distance(0, 0));
-			Assert.Equal(0, HexMath.Rank(0, 0));
 		}
 
 		[Fact]
@@ -91,24 +90,6 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
-		public void Within_counts_the_rings() {
-			Assert.Single(HexMath.Within(0));
-			Assert.Equal(7, HexMath.Within(1).Count());
-			Assert.Equal(37, HexMath.Within(3).Count());
-			Assert.Equal(91, HexMath.Within(5).Count());
-			Assert.All(HexMath.Within(4), s => Assert.True(HexMath.Distance(s.X, s.Z) <= 4));
-			Assert.Equal(18, HexMath.Within(3).Count(s => HexMath.Distance(s.X, s.Z) == 3));
-		}
-
-		[Fact]
-		public void Rank_follows_the_spoken_order() {
-			Assert.Equal(1, HexMath.Rank(0, 1));   // north
-			Assert.Equal(2, HexMath.Rank(1, 0));   // north-east
-			Assert.Equal(6, HexMath.Rank(-1, 1));  // north-west
-			Assert.Equal(1, HexMath.Rank(1, 2));   // north and north-east: north first
-		}
-
-		[Fact]
 		public void Compass_bearing_of_no_displacement_is_empty() {
 			Assert.Equal("", Bearing(0, 0));
 		}
@@ -131,25 +112,6 @@ namespace ATSAccessibility.Tests {
 			// single step is.
 			Assert.Equal("2e", Bearing(2, -1));
 			Assert.Equal("2w", Bearing(-2, 1));
-		}
-
-		[Fact]
-		public void Arcs_tile_the_circle() {
-			double half = Math.PI / 4;
-			Assert.True(HexMath.BearingInArc(0, 3, HexMath.ArcNorth, half));
-			Assert.False(HexMath.BearingInArc(0, 3, HexMath.ArcSouth, half));
-			Assert.False(HexMath.BearingInArc(0, 3, HexMath.ArcEast, half));
-			Assert.True(HexMath.BearingInArc(2, -1, HexMath.ArcEast, half));
-			Assert.False(HexMath.BearingInArc(2, -1, HexMath.ArcWest, half));
-			Assert.True(HexMath.BearingInArc(-2, 1, HexMath.ArcWest, half));
-			// Standing on the thing: inside every arc.
-			Assert.True(HexMath.BearingInArc(0, 0, HexMath.ArcSouth, half));
-			// Every hex is in at least one arc.
-			foreach (var s in HexMath.Within(5)) {
-				int arcs = new[] { HexMath.ArcEast, HexMath.ArcNorth, HexMath.ArcWest, HexMath.ArcSouth }
-					.Count(c => HexMath.BearingInArc(s.X, s.Z, c, half));
-				Assert.True(arcs >= 1);
-			}
 		}
 
 		[Fact]

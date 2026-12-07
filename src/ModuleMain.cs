@@ -11,14 +11,11 @@ namespace ATSAccessibility {
 	/// Dispose (the loader rolls back to the old generation when a new build fails to start), so
 	/// Dispose returns every static it touches to its empty state.
 	///
-	/// Each area registers through its own class under <c>src/Screens/&lt;Area&gt;</c>, so threads
-	/// working on different areas never edit the same file.
+	/// Each area registers through its own class, beside its code.
 	/// </summary>
 	public sealed class ModuleMain: IModModule {
 		// Focus mode engages on the first frame it can (the game's input may not exist at load).
 		private static bool _bootFocusPending;
-		// Tracks the host's master switch so turning the mod off releases the keyboard once.
-		private static bool _wasEnabled;
 #if DEBUG
 		// True once this assembly's Load has completed at least once.
 		private static bool _startedBefore;
@@ -31,14 +28,15 @@ namespace ATSAccessibility {
 			// Exceptions propagate on purpose: the loader disposes a module whose Load threw and keeps
 			// the previous generation running.
 			_bootFocusPending = true;
-			_wasEnabled = true;
 
 			// 1. Strings first: everything after may resolve a label.
 			Localization.LocalizationManager.Initialize();
 
-			// 2. Input actions. The mod's keys stand down while the player types in a game text field.
+			// 2. Input actions. Before settings, so the saved key bindings load onto them. The mod's
+			// keys stand down while the player types in a game text field.
 			InputManager.TypingInGameField = () => UI.Controls.GameState.TypingInField;
-			// Input actions. Before settings, so the saved key bindings load onto them.
+			InputManager.MapAnywhere = () => Map.SettlementMap.Loaded ? InputCategory.SettlementAnywhere
+				: Map.HexMap.Loaded ? InputCategory.WorldMapAnywhere : (InputCategory?)null;
 			CoreInput.Register();
 			Screens.Common.CommonRegistration.RegisterInput();
 			Screens.Settlement.SettlementRegistration.RegisterInput();
@@ -60,7 +58,6 @@ namespace ATSAccessibility {
 			var speech = Speech.SpeechManager.NewCategory();
 			Speech.SpeechManager.RegisterSettings(speech);
 			Settings.ModSettings.Root.Add(speech);
-			Speech.SpeechConfigRegistry.Register();
 			Screens.Common.CommonRegistration.RegisterSettings();
 			Screens.Settlement.SettlementRegistration.RegisterSettings();
 			Screens.Buildings.BuildingsRegistration.RegisterSettings();
@@ -80,7 +77,6 @@ namespace ATSAccessibility {
 
 			// 4. Speech, after settings so the saved speech choices apply.
 			Speech.SpeechManager.Initialize();
-			Speech.SpeechConfigRegistry.BuildConfigs();
 
 			// 5. Screens. None is active while the game's loading screen covers everything.
 			ScreenManager.Suspended = () => UI.Controls.GameState.Loading;
@@ -116,17 +112,6 @@ namespace ATSAccessibility {
 		}
 
 		public void Tick() {
-			if (!Main.Enabled) {
-				if (_wasEnabled) {
-					_wasEnabled = false;
-					try { FocusMode.Set(false); } catch (Exception e) { Main.Log?.Error("[tick] focus off: " + e); }
-				}
-				return;
-			}
-			if (!_wasEnabled) {
-				_wasEnabled = true;
-				_bootFocusPending = true;
-			}
 			if (_bootFocusPending) {
 				FocusMode.Set(true);
 				if (FocusMode.Active) _bootFocusPending = false; // silent: the first screen name says we're live
@@ -168,7 +153,7 @@ namespace ATSAccessibility {
 		/// <summary>Undo everything Load did, each step guarded so one failure cannot skip the rest,
 		/// and leave every static empty so Load can run again.</summary>
 		public void Dispose() {
-			Step("focus", () => FocusMode.Set(false));
+			Step("focus", FocusMode.Reset);
 #if DEBUG
 			Step("dev routes", Dev.DevModuleRoutes.Unregister);
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
@@ -178,6 +163,7 @@ namespace ATSAccessibility {
 			Step("events", Events.EventsRegistration.Dispose);
 			Step("mod menu", Screens.Mod.ModRegistration.Dispose);
 			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
+			Step("building layouts", Screens.Buildings.BuildingSections.Reset);
 			Step("screens", ScreenManager.Reset);
 			Step("navigation", UI.Navigation.Reset);
 			Step("input", InputManager.Reset);
@@ -185,6 +171,7 @@ namespace ATSAccessibility {
 			Step("settings", Settings.ModSettings.Reset);
 			Step("announcer", CoreSettings.Reset);
 			Step("speech", Speech.SpeechManager.Shutdown);
+			_stageErrors.Clear();
 		}
 
 		private static void Step(string what, Action undo) {

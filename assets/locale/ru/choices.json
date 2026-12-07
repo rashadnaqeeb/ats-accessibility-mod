@@ -1,11 +1,8 @@
 {
   "choices.encyclopedia": "Открыть энциклопедию",
-  "choices.cornerstones.ethereal": "эфирный",
   "choices.limit.title": "Выберите краевой камень для удаления",
   "choices.limit.unmarked": "не выбрано",
   "choices.limit.removed": "Удалено: {name}",
-  "choices.newcomers.title": "Новички",
-  "choices.orders.title": "Указы",
   "choices.orders.to_pick": "Выберите указ",
   "choices.orders.delivered": "Сдано, {name}",
   "choices.orders.track": "Отслеживается",

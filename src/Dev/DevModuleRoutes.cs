@@ -17,8 +17,8 @@ namespace ATSAccessibility.Dev {
 	public static class DevModuleRoutes {
 		private static readonly string[] Routes = { "/gui", "/graph", "/input", "/type", "/state" };
 
-		// Frames to wait for an injected action to be dispatched before giving up (the mod switched
-		// off, or the main thread stalled).
+		// Frames to wait for an injected action to be dispatched before giving up (the input stage
+		// is failing).
 		private const int MaxWaitFrames = 300;
 
 		public static void Register() {
@@ -59,7 +59,7 @@ namespace ATSAccessibility.Dev {
 				if (r.StartsWith("done:")) return r.Substring(5);
 				if (!r.StartsWith("pending")) return r; // a timeout or host error from OnMain
 			}
-			return "not dispatched within " + MaxWaitFrames + " frames (is the mod switched off?)";
+			return "not dispatched within " + MaxWaitFrames + " frames (is the input stage failing? see /log)";
 		}
 
 		// Characters for the type-ahead search, as if typed in one frame.
