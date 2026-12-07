@@ -11,7 +11,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 	/// <see cref="MapScreen"/>'s; the parts are <see cref="HexMap"/>'s.
 	/// </summary>
 	public sealed class WorldMapScreen: MapScreen {
-		public WorldMapScreen() : base(HexMap.Hud, HexMap.Modes, InputCategory.WorldMap, null) { }
+		public WorldMapScreen() : base(HexMap.Hud, HexMap.Modes, HexMap.Keys, InputCategory.WorldMap, null) { }
 
 		public override string Key => "worldmap.map";
 		protected override string ArrivalName => Loc.T("map.world.name");
