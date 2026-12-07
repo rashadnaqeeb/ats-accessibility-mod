@@ -6,31 +6,31 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 
 ## Popups, settlement
 
-- AltarPanel: S5, open
-- BlackMarketPopup: S5, open
-- PerkCrafterPopup (cornerstone forge): S5, open
+- AltarPanel: S5, done
+- BlackMarketPopup: S5, done
+- PerkCrafterPopup (cornerstone forge): S5, done
 - SealPanel: S6, open
-- TraderAssaultPopup: S5, open
-- TraderAssaultResultPopup: S5, open
-- TraderPanel: S5, open
+- TraderAssaultPopup: S5, done
+- TraderAssaultResultPopup: S5, done
+- TraderPanel: S5, done
 - SaveIOErrorPopup: K1, untested
 - OrderPickPopup: S4, done
 - OrdersPopup: S4, done
 - ResolvePopup: dead in the game (no object of the class in the scene or in resources, checked live by T1), no screen
 - GameResultPopup: S4, done
 - RewardsPackPopup: S4, done
-- TradeRoutesPopup: S5, open
+- TradeRoutesPopup: S5, done
 - MetaLevelUpPopup: W2, open
 - NewcomersPopup: S4, done
 - ReputationRewardsPopup (blueprints): S4, done
 - RewardPickPopup (cornerstones): S4, done
 - WildcardPopup: S4, done
-- ConsumptionPopup: S5, open
+- ConsumptionPopup: S5, done
 - CornerstonesLimitPickPopup: S4, done
-- PaymentsPopup: S5, open
-- RecipesPopup: S5, open
+- PaymentsPopup: S5, done
+- RecipesPopup: S5, done
 - GameMenuPopup: K1, done
-- TrendsPopup: S5, open
+- TrendsPopup: S5, done
 
 ## Popups, world map
 

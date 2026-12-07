@@ -255,3 +255,5 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - Not tested: tracked deeds stop, a locked difficulty, a sealed-forest field, the Twitch poll, the demo picker, the HUD under tutorial hiding, Enter on the capital starting the ironman ending.
   - Small items for the fix round: Alt+S and Alt+T are Global keys of both S3 and W1 (both fire, each checks its own map, the key list shows both); the new-cycle line should move to E1's dispatcher; re-test Enter on Smoldering City and the mysteries pick after W2 merges.
 - K2 merged again (details pages for W2's meta views and E2's encyclopedia gaps; not yet run in the game, T1's request 12 covers them).
+- S5 merged and settled 2026-12-07: eleven economy windows passed by T1, with a real trade through the panel's Trade button and a real route accepted. Not tested: moving a building without enough to pay, a second altar charge waiting. One place sets the pointer position before clicking the real button: the trends graph (it reads the mouse). 93 of 132 economy strings are new and untranslated.
+- K2 final commits merged and K2 settled.
