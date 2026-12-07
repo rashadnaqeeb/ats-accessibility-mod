@@ -139,5 +139,11 @@
 	"tooltips.tradetown.offer_blocked": "{offer}. {reason}",
 	"_tooltips.route.name": "A trade route under way: {good} is the goods sent, like 9 Planks.",
 	"tooltips.route.name": "{good} to {town}",
-	"tooltips.route.ready": "Ready to collect"
+	"tooltips.route.ready": "Ready to collect",
+	"_tooltips.upgrade.price": "The label in front of what a citadel upgrade costs, like Price: 5 Food Stockpiles, 2 Machinery.",
+	"tooltips.upgrade.price": "Price",
+	"_tooltips.upgrade.can_unlock": "A citadel upgrade the player has the resources and the level for.",
+	"tooltips.upgrade.can_unlock": "Can be unlocked",
+	"_tooltips.deed.to_collect": "A deed whose objective is met and whose reward waits to be collected in the citadel.",
+	"tooltips.deed.to_collect": "Completed, reward not collected"
 }
