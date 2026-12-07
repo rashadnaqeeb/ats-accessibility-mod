@@ -87,15 +87,16 @@ Same shape: the hex cursor has the keyboard, Tab enters the HUD (cycle, seals, c
 
 The game has 66 popup classes; the current mod has dedicated routes for about 30. End state:
 
-- Own screen: every popup a player meets in normal play, including the ones now read by the generic navigator (options, game menu, confirmation, resolve, trader assault, modifier pick, seasonal effects pick, custom game layouts, ironman contract and result, world event rewards).
-- Fallback screen: any popup without its own screen. It lists the live text and controls in reading order and presses them. It covers rare popups and whatever a game update adds.
+- Every popup a player meets is covered, including the ones now read by the generic navigator (options, game menu, confirmation, resolve, trader assault, modifier pick, seasonal effects pick, custom game layouts, ironman contract and result, world event rewards) and the rare ones.
+- Covered the way WOTR covers its windows. Popups that share a shape get one generic screen for the family, as WOTR's message modal covers every message box. The rest get a screen of a few lines built from the shared base class and node factories. A popup does not need a long hand-written screen.
+- There is no catch-all reader that scrapes whatever UI is on screen, as the old mod's UINavigator did. A popup nothing covers is not read, and the game keeps its own keys there.
 
 ## Speech
 
 - WOTR's speech layer: Loadstar over Prism, voice choice and settings, SAPI, F9 to reset to the screen reader.
 - Prism 0.18.4 or later. The repo vendors 0.18.2, which lacks the backend Sommelier uses in CrossOver; the local install already runs 0.18.4.
 - If Loadstar misbehaves under Wine, the same facade runs over plain Prism.
-- Moving focus interrupts. Events queue.
+- WOTR's interrupt model: only speech that answers something the player just did (moving focus or a cursor, the result of a key) interrupts. Everything else queues: events, alerts, live value changes, screens the game opens by itself.
 - Default wording stays terse: no role words, no "3 of 10". Both are settings, as in WOTR.
 
 ## Events and history
@@ -137,5 +138,6 @@ To prove in the first stage, in CrossOver:
 - Clean break: the old code leaves the build on day one. The game may be unplayable with the mod until the rewrite is complete. No release before then.
 - CrossOver is the main test target.
 - Reflection is fine where the game forces it.
+- No catch-all reader. Popups are covered by generic handling for families, or by very short screens.
 
 The work is split up in `rewrite-plan.md`.

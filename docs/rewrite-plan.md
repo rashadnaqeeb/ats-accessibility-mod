@@ -14,7 +14,8 @@ For the orchestrator thread. The target is `rewrite-end-state.md`. Started 2026-
 - The orchestrator's worktree for `rewrite`: `/Users/rashadnaqeeb/Documents/access-mods/ats-rewrite`.
 - Workers are top-level threads from `t3_thread_launch` (the owner asked for threads), with `projectId`, and `workspaceStrategy` type `worktree`, `baseRef: rewrite`, `startFromOrigin: false`, `branch: rewrite-<id>`. Not `delegate_task`: its worktree starts from the parent's commit, and this thread has no repo.
 - Wake-up: every brief ends with "send your report to the orchestrator thread with `t3_thread_send`, mode auto". The orchestrator ends its turn and is woken by that message. No polling. Test this with the first worker. Fallback: `t3_thread_wait`.
-- Follow-ups to the same worker, with its context: `t3_thread_send`. Settle a thread once its branch is merged.
+- Follow-ups to the same worker, with its context: `t3_thread_send`.
+- Settle threads, always (the owner's rule): as soon as a thread's work is merged and it has no open task, settle it. The watchdog also settles any finished thread it finds. A settled thread can still be sent a message if its area needs a fix later.
 - Worktrees do not contain ignored or uncommitted files. Briefs give absolute paths for:
   - decompiled game: `/Users/rashadnaqeeb/Documents/access-mods/ats-accessibility-mod/game-source`
   - old mod, as the feature reference: the main checkout, which stays on master, untouched
@@ -91,7 +92,7 @@ Wave 1:
 
 Wave 2, after F1:
 - T1 Tester: starts here and stays until the end.
-- K1 Controls: the click helper, node factories for every control type, fallback screen, confirmation popup, options, game and world menus, text entry.
+- K1 Controls: the click helper, node factories for every control type, the popup screen base, confirmation popup, options, game and world menus, text entry.
 - K2 Details: text cleanup and icon names, tooltip reader, a renderer for each kind of thing.
 - K3 Map core: settlement tile cursor, hex cursor, camera follow, tile readouts.
 
@@ -138,7 +139,7 @@ Wave 6, after strings stop changing:
 
 ## Merging
 
-For each report: read it, check the diff stays within the owned files, merge, build, run tests, have T1 smoke test the merged build when shared code changed, update Status below, start the next thread. Small fixes are made here; larger ones go back to the same worker.
+For each report: read it, check the diff stays within the owned files, merge, build, run tests, have T1 smoke test the merged build when shared code changed, settle the thread, update Status below, start the next thread. Small fixes are made here; larger ones go back to the same worker.
 
 ## When to involve the owner
 
@@ -156,3 +157,15 @@ For each report: read it, check the diff stays within the owned files, merge, bu
 - Area folders F1 was told to create under `src/Screens`: Common, Settlement, Buildings, BuildingsCivic, BuildingsService, Choices, Economy, WorldMap, Meta, Guidance, Mod. Also `src/Map`, `src/Events`, `src/UI/Tooltips`.
 - Strings: keys are unique across tables and start with the area name; `Loc.T(key)` searches all tables. Told to F1.
 - Wake-up by `t3_thread_send` from a worker works.
+- F1 merged 2026-12-07. All six proofs settled: private access works (needs `AllowUnsafeBlocks`), synthetic clicks work on all three button kinds, `UnityEngine.Input` throws so keys come from the new Input System, Loadstar speaks through Sommelier, dev server on 127.0.0.1:8773, the game runs unfocused. F1's thread is settled; send it a message if host, input, speech, dev, localization or settings need a fix: `mcp:launch:84363f2f998011baf671b32a5d8b348506335660a0d829a8a041280d709a467d`.
+- Not done by F1, moved to M1: voice picker, SAPI and clipboard as separate fallbacks.
+- Wave 2 running since 2026-12-07:
+  - T1 Tester, Opus, branch `rewrite-t1`: `mcp:launch:866d93fe57b2ec8461c80af4435734dff98ecd888324f2b58f00ffde5eff81b3`. Builds a requested commit in its own worktree with `git checkout --detach`.
+  - K1 Controls and common screens, keeper of the UI core, writes `docs/screens.md`: `mcp:launch:ff158ea5ca73c03a35287117bb81adaa6e9fc70ffd124e7f067edc03395788d5`.
+  - K2 Details and tooltips, owns `src/UI/Tooltips`, `src/TextUtil.cs`, `tooltips.json`: `mcp:launch:1b1f3a8d7a80dd11eb8b207eaf51a59d0a4d9920e64702da261acd220b15544c`.
+  - K3 Map core, owns `src/Map`, the settlement and world map base screens, `map.json`, writes `docs/map.md`; also pause and speed keys: `mcp:launch:fec63695f8617ddd3cd633856c78a9049b71c1370b71e1acdcebea6a5d5df6f2`.
+- Owner check with real keys and screen reader: the Release build of `rewrite` at e82f07f was installed into the owner's real Steam copy on 2026-12-07, at the owner's word. The old mod's plugin folder is backed up in `~/ats-rig/old-mod-backup/ATSAccessibility`. Result: real keys and speech work (Up, Down, Enter; lines interrupt; Options opens and returns). The owner did not press the other keys: the point was proven. Owner check done. Wart sent to K1: Quit says "disabled" as the game closes. The rig is attached to Steam as the same game, so Steam may refuse to start the real copy while the rig runs: stop the rig when the owner tests.
+- Decided: type-ahead keeps WOTR's behaviour (repeats the match on every letter).
+- 2026-12-07, owner: no catch-all reader, but popups need no dedicated screen each: generic handling for families as WOTR does, or screens of a few lines. K1 and K2 told. K1's report will list every popup class and its screen; hand each uncovered one to a wave 3 or 4 thread, and have R1 check the list is fully covered.
+- The scripts in `tools/rig/` are not executable in git; run them with `sh`, or fix the mode at the next merge.
+- T1 ready 2026-12-07: unlocked profile (level 20, all deeds, tutorials done) beside the owner's progress; snapshots for fresh settlement, mid-game with trader, picks waiting, storm, dangerous glade, orders waiting, world map, cycle end; reload in about 8 seconds. Not tried yet: losing a settlement, ironman, daily and custom games, debug modes; the resolve popup did not open on request.
