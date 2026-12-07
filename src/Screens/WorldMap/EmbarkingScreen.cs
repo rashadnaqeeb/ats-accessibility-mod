@@ -106,7 +106,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			foreach (var race in slot.raceSlots) {
 				if (!GraphBuilderControls.Shown(race)) continue;
 				if (race.race == null) unknown++;
-				else parts.Add(GameData.Amount(race.counter.text, race.race.GetDisplayNameFor(int.TryParse(race.counter.text, out int count) ? count : 2)));
+				else parts.Add(GameData.Villagers(race.counter.text, race.race));
 			}
 			if (unknown > 0) parts.Add(Loc.T("worldmap.embark.unknown_species", new { count = unknown }));
 			parts.Add(Spoken.Goods(slot.goodsSlots));
@@ -244,7 +244,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 						.WithDetails(it.Details)
 						.WithResult(() => Loc.T(it.Picked() ? "worldmap.embark.bonus_picked" : "worldmap.embark.bonus_removed",
 							new { points = Spoken.Join(BasePoints(pick), pick.bonusPointsCounter.text == "0" ? null : BonusPoints(pick)) }))
-						.WithRefusal(() => it.Picked() || pick.CanPickMore() ? null : Loc.T("worldmap.embark.bonus_limit", new { count = pick.maxInOffer })));
+						.WithRefusal(() => it.Picked() || pick.CanPickMore() ? null : Localization.Plurals.Text("worldmap.embark.bonus_limit", pick.maxInOffer, new { count = pick.maxInOffer })));
 			}
 			b.PopContext();
 		}

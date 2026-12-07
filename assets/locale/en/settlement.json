@@ -85,7 +85,7 @@
 	"settlement.goods.name": "@GameUI_MainStoragePanel_Header_Good Goods",
 	"settlement.goods.rising": "rising",
 	"settlement.goods.falling": "falling",
-	"settlement.goods.limit": "limit set",
+	"settlement.goods.limit": "reserve set",
 	"settlement.windows.name": "Windows",
 	"settlement.windows.orders": "@GameUI_Orders Orders",
 	"settlement.windows.recipes": "@GameUI_RecipesPopup_Header Recipes",

@@ -45,6 +45,20 @@ namespace ATSAccessibility.UI.Tooltips {
 			return true;
 		}
 
+		/// <summary>How dangerous a glade or a glade event is, in a word.</summary>
+		public static string Danger(Eremite.Model.DangerLevel level)
+			=> Loc.T(level >= Eremite.Model.DangerLevel.Forbidden ? "tooltips.danger.forbidden"
+				: level >= Eremite.Model.DangerLevel.Dangerous ? "tooltips.danger.dangerous"
+				: "tooltips.danger.regular");
+
+		/// <summary>"3 Beavers": villagers of one species.</summary>
+		public static string Villagers(int count, Eremite.Model.RaceModel race)
+			=> Loc.T("tooltips.villagers_of", new { count, species = race.GetDisplayNameFor(count) });
+
+		/// <summary>The same with the count as a view shows it.</summary>
+		public static string Villagers(string counter, Eremite.Model.RaceModel race)
+			=> Loc.T("tooltips.villagers_of", new { count = counter, species = race.GetDisplayNameFor(int.TryParse(counter, out int count) ? count : 2) });
+
 		/// <summary>"5 Wood": an amount of something, in the mod's one wording for it.</summary>
 		public static string Amount(object amount, string name) => Loc.T("tooltips.amount_of", new { amount, name });
 

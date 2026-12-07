@@ -41,7 +41,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!DangerKnown(glade)) doc.Line(Loc.T("tooltips.glade.danger_unknown"));
 			else if (glade.dangerLevel >= DangerLevel.Forbidden) doc.Text(GameData.Text("GameUI_ForbiddenIcon_Tooltip_Desc"));
 			else if (glade.dangerLevel >= DangerLevel.Dangerous) doc.Text(GameData.Text("GameUI_DangerIcon_Tooltip_Desc"));
-			else doc.Fact(Loc.T("tooltips.danger"), glade.dangerLevel.Localize());
+			else doc.Fact(Loc.T("tooltips.danger"), GameData.Danger(glade.dangerLevel));
 
 			// The treasure stag's bar on the marker (RewardChaseProgressBar).
 			if (glade.hasRewardChase && !glade.wasDiscovered && DangerKnown(glade)) {
@@ -79,7 +79,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 						var model = (RelicModel)item.Source;
 						// The tooltip colors the dangerous ones; here the danger is said.
 						doc.Line(model.IsDangerous
-							? Loc.T("tooltips.glade.event_danger", new { name = item.Text, danger = model.dangerLevel.Localize() })
+							? Loc.T("tooltips.glade.event_danger", new { name = item.Text, danger = GameData.Danger(model.dangerLevel) })
 							: item.Text, model);
 						break;
 					}
