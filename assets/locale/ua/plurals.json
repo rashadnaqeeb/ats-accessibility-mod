@@ -577,7 +577,7 @@
   "plurals.building.Grill": {
     "one": "{count} Мангальна",
     "few": "{count} Мангальні",
-    "many": "{count} Мангалень"
+    "many": "{count} Мангальних"
   },
   "plurals.building.Pantry": {
     "one": "{count} Буфет",
@@ -1687,12 +1687,12 @@
   "plurals.relic.Ruined Grill (no reward)": {
     "one": "{count} Мангальна",
     "few": "{count} Мангальні",
-    "many": "{count} Мангалень"
+    "many": "{count} Мангальних"
   },
   "plurals.relic.Ruined Grill": {
     "one": "{count} Мангальна",
     "few": "{count} Мангальні",
-    "many": "{count} Мангалень"
+    "many": "{count} Мангальних"
   },
   "plurals.relic.Ruined Grove (no reward)": {
     "one": "{count} Хатина лісника",

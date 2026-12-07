@@ -1,7 +1,7 @@
 {
   "scanner.here": "тут",
   "scanner.empty": "порожньо",
-  "scanner.gone": "вже немає",
+  "scanner.gone": "цього вже немає",
   "scanner.count": "{index} з {total}",
   "scanner.jump.no_return": "нікуди повертатись",
   "scanner.search.prompt": "Пошук",

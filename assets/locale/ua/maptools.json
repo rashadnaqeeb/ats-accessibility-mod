@@ -34,7 +34,7 @@
   "maptools.place.start": "Розміщення: {name}, {shape}",
   "maptools.place.start.path": "Розміщення: {name}. {key} позначає початок, ще раз {key} прокладає до курсора",
   "maptools.place.start.area": "Розміщення: {name}. {key} позначає один кут, ще раз {key} заповнює до курсора",
-  "maptools.place.fits": "місце підходить",
+  "maptools.place.fits": "підходить",
   "maptools.place.no.offmap": "за межами мапи",
   "maptools.place.no.blocked": "заблоковано",
   "maptools.place.no.blockedBy": "заважає {name}",
@@ -192,9 +192,9 @@
   "maptools.workers.count_with": "{count} з {max}: {workers}",
   "maptools.workers.species_count": "{species} {count}",
   "maptools.workers.automatons": {
-    "one": "{name}, {count} автоматон",
-    "few": "{name}, {count} автоматони",
-    "many": "{name}, {count} автоматонів"
+    "one": "{name} {count}",
+    "few": "{name} {count}",
+    "many": "{name} {count}"
   },
   "maptools.workers.specialty": "{specialty} ({kind}): {species}",
   "maptools.workers.specialty_own": "{specialty} ({kind})",

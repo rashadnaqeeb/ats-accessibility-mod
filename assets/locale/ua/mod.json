@@ -18,9 +18,9 @@
   "mod.rebind.prompt": "{action}. Натисніть нову клавішу або {escape}, щоб скасувати",
   "mod.rebind.cancelled": "Скасовано",
   "mod.rebind.taken": "Клавішу {key} вже зайнято: {other}. Натисніть її ще раз, щоб перепризначити, або натисніть іншу",
-  "mod.rebind.last": "{key} є єдиною клавішею для команди: {other}. Натисніть іншу клавішу",
+  "mod.rebind.last": "{key} – єдина клавіша команди «{other}». Натисніть іншу клавішу",
   "mod.rebind.needed": "{action}: потрібна клавіша",
-  "mod.rebind.types": "{key} шукає в меню. Натисніть іншу клавішу",
+  "mod.rebind.types": "{key} у меню слугує для пошуку. Натисніть іншу клавішу",
   "mod.help.title": "Клавіші",
   "mod.help.line": "{action}: {keys}",
   "mod.help.search": "Пошук",
@@ -28,5 +28,5 @@
   "mod.help.game": "Власні клавіші гри",
   "mod.help.game.cancel": "Закрити або відкрити меню гри",
   "mod.update.available": "Доступне оновлення мода. Запустіть інсталятор.",
-  "mod.update.current": "Мод оновлено до останньої версії"
+  "mod.update.current": "Встановлено останню версію мода"
 }

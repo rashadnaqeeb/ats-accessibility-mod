@@ -32,7 +32,7 @@
   "buildings.recipe.ingredient.none": "Немає",
   "buildings.recipe.all": "Показати в рецептурі",
   "buildings.storage.requested": "перевезення замовлено",
-  "buildings.storage.always": "автодоставку ввімкнено",
+  "buildings.storage.always": "автодоставка",
   "buildings.ingredients.return": "Повернути: {goods}",
   "buildings.rainpunk.engine": "Двигун {number}",
   "buildings.rainpunk.perk": "Рівень {level}: {name}",

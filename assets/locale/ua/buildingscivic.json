@@ -28,6 +28,7 @@
   "buildingscivic.port.phase.collecting": "збирає товари",
   "buildingscivic.port.phase.traveling": "у дорозі",
   "buildingscivic.port.phase.returned": "повернулась",
+  "buildingscivic.port.no_category": "не вибрано",
   "buildingscivic.port.category": "Категорія креслення",
   "buildingscivic.port.no_blueprint": "У цій експедиції немає креслення",
   "buildingscivic.port.blueprint": "Креслення",

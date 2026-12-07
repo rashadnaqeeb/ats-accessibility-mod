@@ -22,6 +22,7 @@
   "economy.altar.skipped": "Пропущено",
   "economy.forge.rating": "рейтинг {rating} з {max}",
   "economy.forge.link": "Штраф покращує: {part}",
+  "economy.forge.no_penalty": "не вибрано",
   "economy.forge.name": "Назва",
   "economy.forge.random_name": "Випадкова назва",
   "economy.forge.picture": "Змінити значок",

@@ -4,7 +4,7 @@
   "choices.blueprints.title": "Вибір креслення",
   "choices.blueprints.wanted": "потрібно для наказу",
   "choices.cornerstones.title": "Вибір наріжного каменя",
-  "choices.limit.title": "Виберіть наріжний камінь, який прибрати",
+  "choices.limit.title": "Який наріжний камінь прибрати",
   "choices.limit.unmarked": "не вибрано",
   "choices.limit.removed": "Прибрано: {name}",
   "choices.limit.replaced": "Прибрано: {removed}. Вибрано: {picked}",
