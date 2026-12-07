@@ -113,12 +113,12 @@ States: done (tested in the game), untested (registered, not yet tested), open (
   - PoroPanel: S7, done
   - HydrantPanel (adds S1's shared BlightFuelPanel section): S7, done
   - FishingHutPanel (adds BaitPanel and NearbyLakesPanel to S1's sections): S7, done
-  - VillagerPanel: S2, open
-  - AutomatonPanel: S2, open
-  - DepositPanel: S2, open
-  - OrePanel: S2, open
-  - SpringPanel: S2, open
-  - LakePanel: S2, open
+  - VillagerPanel: S2, done
+  - AutomatonPanel: S2, untested
+  - DepositPanel: S2, done
+  - OrePanel: S2, untested (no ore on the test map)
+  - SpringPanel: S2, done
+  - LakePanel: S2, done
 - EmbarkScreen with BuildingsPickScreen and TownNamePanel: W1, done
 - Shared widgets that take over the pointer (GoodsMenu, IngredientsMenu, every RadialMenu, GoodSlider, SimpleStorageGoodSlotTooltip, BuildingsSmallListTooltip), in `src/Screens/Common/PickerScreens.cs`: K1, done. BuildingsListTooltip is never used by the game.
 - TutorialTooltip and the tutorial overlays: E2, open

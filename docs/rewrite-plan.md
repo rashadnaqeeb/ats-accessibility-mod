@@ -261,3 +261,9 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - Could not be forced: order failed, a building destroyed by an effect, sacrifice stopped, hearth level, hearth corrupted, plague, locate markers.
   - Dropped from the old mod: the victory or defeat line (the result screen says it) and "Reputation lost" (the game never raises it).
   - For the owner's next batch of questions: a separate speech queue with its own voice for events, as WOTR has. Not announced: deeds completed during play (the game raises no event).
+- S2 merged and settled 2026-12-07: placement from the build stop and from any game button, moving, roads and fields, tree marking, bookmarks 1 to 9, range guide, worker and priority keys, removal, map object panels; passed by T1 with real keys and game state. Not tested: ore panel, automaton panel, the highlighted relic line.
+  - Keys changed from the old README (tell the owner at the milestone): tree mark toggle X (was Backspace); worker species and priority on the bracket keys, Shift adds or removes (were Plus and Minus); F mirrors (new); numbered bookmarks lose slot 0.
+  - How placement works: the game's own construction and moving modes are driven by standing the cursor in for the mouse (Harmony patches on `UpdateGamePointer`, `IsWorldClicked`, `IsTriggering`).
+  - Small items for the fix round: "glade-small" read raw in a readout (K3); "Map" after "Moving ..." from a panel (K3); no Automaton details renderer (K2); the game's popup still says "Hold Shift to skip".
+  - Three leftover subagent worktrees under the main checkout's `.claude/worktrees` were merged and clean; removed.
+- Still running: S6 (hearth, glade events, port, seal), W2 (capital and meta), E2 (encyclopedia, tutorial), E1 and W1 (one retest each), K1 (keeper), T1.
