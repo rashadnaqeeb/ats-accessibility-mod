@@ -31,3 +31,6 @@ loadstone-release.json
 # Misc
 Against the Storm completed save/
 nul
+
+# Staged build output (what tools/rig/deploy.sh copies)
+build/

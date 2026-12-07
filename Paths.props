@@ -1,0 +1,14 @@
+<Project>
+  <!-- Where the game assemblies come from. The default is the test rig, so a Steam update cannot
+       change the build. Override any of these on the command line (-p:ManagedDir=...) or in a
+       gitignored Directory.Build.props beside this file. A build never copies into a game folder. -->
+  <PropertyGroup>
+    <RepoRoot>$(MSBuildThisFileDirectory)</RepoRoot>
+    <RigDir Condition="'$(RigDir)' == ''">$(HOME)/ats-rig</RigDir>
+    <GameDir Condition="'$(GameDir)' == ''">$(RigDir)/game</GameDir>
+    <ManagedDir Condition="'$(ManagedDir)' == ''">$(GameDir)/Against the Storm_Data/Managed</ManagedDir>
+    <BepInExCoreDir Condition="'$(BepInExCoreDir)' == ''">$(GameDir)/BepInEx/core</BepInExCoreDir>
+    <!-- Staged output the deploy script copies from: build/<Configuration>/ -->
+    <StageDir>$(RepoRoot)build/$(Configuration)/</StageDir>
+  </PropertyGroup>
+</Project>
