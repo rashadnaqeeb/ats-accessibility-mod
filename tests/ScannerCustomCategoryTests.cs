@@ -15,8 +15,8 @@ namespace ATSAccessibility.Tests
         private static ScanSnapshot Build(ScanCustomDef def, params ScanEntry[] entries)
             => ScanSnap.Build(Taxonomy, entries, new ScanPos(0, 0), Geometry, new List<ScanCustomDef> { def });
 
-        private static ScanEntry Entry(string category, string sub, string name, int x, string itemKey = null, string instanceName = null)
-            => ScannerTestKit.Entry(category, sub, name, x, 0, itemKey: itemKey, instanceName: instanceName);
+        private static ScanEntry Entry(string category, string sub, string name, int x)
+            => ScannerTestKit.Entry(category, sub, name, x, 0);
 
         private static ScanCustomDef UnitsAllDef()
             => ScannerTestKit.CustomDef("custom:1", "Custom 1", new[] { ("units_my", ScanTaxonomy.All, "My Units") });
@@ -90,17 +90,6 @@ namespace ATSAccessibility.Tests
             Assert.NotNull(sub);
             Assert.Single(sub.Items);
             Assert.Equal("Warrior", sub.Items[0].Name);
-        }
-
-        [Fact]
-        public void KeywordMatchesInstanceNameAlias()
-        {
-            var snapshot = Build(KeywordDef(new[] { "antium" }),
-                Entry("cities", "my", "Rome", 0, itemKey: "civ:1", instanceName: "Antium"),
-                Entry("cities", "my", "Rome", 1, itemKey: "civ:1", instanceName: "Cumae"));
-            var sub = ScannerTestKit.FindSub(Custom(snapshot), "kw:antium");
-            Assert.Single(sub.Items);
-            Assert.Single(sub.Items[0].Instances); // not its grouped sibling
         }
 
         [Fact]

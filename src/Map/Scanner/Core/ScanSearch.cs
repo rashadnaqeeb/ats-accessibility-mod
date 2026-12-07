@@ -1,12 +1,32 @@
 using System.Collections.Generic;
+using ATSAccessibility.UI;
 
 namespace ATSAccessibility.Map.Scanner {
+	/// <summary>
+	/// Matches names against one query by the type-ahead search's tiers. Thousands of entries share
+	/// a few dozen names and a match is costly (accents are folded), so each name is matched once.
+	/// </summary>
+	internal sealed class NameMatcher {
+		private readonly string _lowerQuery;
+		private readonly Dictionary<string, int> _tiers = new Dictionary<string, int>();
+
+		public NameMatcher(string query) {
+			_lowerQuery = query.ToLowerInvariant();
+		}
+
+		/// <summary>How well a name matches: 0 best, -1 for no match.</summary>
+		public int Tier(string name) {
+			name = name ?? "";
+			if (!_tiers.TryGetValue(name, out int tier))
+				_tiers[name] = tier = TypeAheadSearch.MatchTier(name.ToLowerInvariant(), _lowerQuery, out _);
+			return tier;
+		}
+	}
+
 	/// <summary>
 	/// The scanner's search (Ctrl+F): every entry whose name matches the query, as a snapshot of one
 	/// category, "search results", whose subcategories are the categories the matches came from.
 	/// Items are ordered by how well they match (the type-ahead search's tiers), then by distance.
-	/// An entry's <see cref="ScanEntry.InstanceName"/> is matched too, and the better of the two
-	/// counts.
 	///
 	/// The snapshot has the shape <see cref="ScanSnap.Build"/> gives, so the navigator walks it with
 	/// no special case. It is frozen: the navigator does not rebuild it, and drops it when the
@@ -19,8 +39,9 @@ namespace ATSAccessibility.Map.Scanner {
 		public static ScanSnapshot Build(ScanTaxonomy taxonomy, IEnumerable<ScanEntry> entries, string query,
 			ScanPos origin, IScanGeometry geometry, System.Action<string> warn = null) {
 			if (query == null) return null;
-			string lowerQuery = query.Trim().ToLowerInvariant();
-			if (lowerQuery.Length == 0) return null;
+			query = query.Trim();
+			if (query.Length == 0) return null;
+			var matcher = new NameMatcher(query);
 
 			// One bucket per category of the taxonomy, in its order.
 			var buckets = new Dictionary<string, SnapSubcategory>();
@@ -34,32 +55,14 @@ namespace ATSAccessibility.Map.Scanner {
 			int matches = 0;
 			foreach (var entry in entries) {
 				if (entry == null) continue;
-				int tier = ScanSnap.MatchTier((entry.ItemName ?? "").ToLowerInvariant(), lowerQuery);
-				if (entry.InstanceName != null) {
-					int aliasTier = ScanSnap.MatchTier(entry.InstanceName.ToLowerInvariant(), lowerQuery);
-					if (aliasTier >= 0 && (tier < 0 || aliasTier < tier)) tier = aliasTier;
-				}
+				int tier = matcher.Tier(entry.ItemName);
 				if (tier < 0) continue;
 				if (entry.Category == null || !buckets.TryGetValue(entry.Category, out var bucket)) {
 					warn?.Invoke("search: entry with unknown category '" + entry.Category + "'");
 					continue;
 				}
-				var instance = new SnapInstance {
-					Entry = entry,
-					Key = entry.Key,
-					Position = entry.Position,
-					Distance = geometry.Distance(origin, entry.Position),
-				};
-				string id = entry.ItemKey ?? entry.ItemName ?? "";
-				if (!bucket.ItemsById.TryGetValue(id, out var item)) {
-					item = new SnapItem { Name = entry.ItemName, Tier = tier };
-					bucket.ItemsById[id] = item;
-					bucket.Items.Add(item);
-				} else if (tier < item.Tier) {
-					// The item keeps its best match.
-					item.Tier = tier;
-				}
-				item.Instances.Add(instance);
+				var made = ScanSnap.Place(bucket, ScanSnap.NewInstance(entry, origin, geometry));
+				if (made != null) made.Tier = tier;
 				matches++;
 			}
 			if (matches == 0) return null;
@@ -68,17 +71,14 @@ namespace ATSAccessibility.Map.Scanner {
 			var subs = new List<SnapSubcategory> { all };
 			foreach (var bucket in ordered) {
 				if (bucket.Items.Count == 0) continue;
-				foreach (var item in bucket.Items)
-					ScanSnap.StableSort(item.Instances, (a, b) => a.Distance != b.Distance
-						? a.Distance.CompareTo(b.Distance)
-						: ScanPos.Compare(a.Entry.Position, b.Entry.Position));
+				foreach (var item in bucket.Items) ScanSnap.StableSort(item.Instances, ScanSnap.CompareInstances);
 				ScanSnap.StableSort(bucket.Items, CompareItems);
-				bucket.ItemsById = null;
+				bucket.ItemsByName = null;
 				all.Items.AddRange(bucket.Items); // the same item objects, as in a normal snapshot
 				subs.Add(bucket);
 			}
 			ScanSnap.StableSort(all.Items, CompareItems);
-			all.ItemsById = null;
+			all.ItemsByName = null;
 
 			var category = new SnapCategory { Key = CategoryKey, Label = ScanLabel.Key("scanner.search.results") };
 			category.Subcategories.AddRange(subs);

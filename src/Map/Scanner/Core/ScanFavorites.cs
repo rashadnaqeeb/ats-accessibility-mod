@@ -259,8 +259,6 @@ namespace ATSAccessibility.Map.Scanner {
 			return false;
 		}
 
-		public IReadOnlyList<string> Keywords(int id) => Find(id)?.Keywords ?? (IReadOnlyList<string>)new List<string>();
-
 		// ---- for the snapshot ----
 
 		/// <summary>The categories as the snapshot builder takes them: in name order, each with its

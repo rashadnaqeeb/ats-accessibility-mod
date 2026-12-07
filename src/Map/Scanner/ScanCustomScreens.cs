@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using ATSAccessibility.Screens;
+using ATSAccessibility.Settings;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Graph;
 
@@ -26,7 +27,8 @@ namespace ATSAccessibility.Map.Scanner {
 		public override void Build(GraphBuilder b) {
 			var favorites = _scanner.Favorites;
 			b.AddItem(ControlId.Structural("scanner:custom:add"), GraphNodes.Button(() => Loc.T("scanner.custom.add"), () => {
-				int id = favorites.Add();
+				int id = 0;
+				ModSettings.Batch(() => id = favorites.Add());
 				PushChild(new ScanCustomEditScreen(_scanner, id));
 			}));
 			foreach (var group in favorites.Groups) {
@@ -82,7 +84,9 @@ namespace ATSAccessibility.Map.Scanner {
 			b.AddItem(ControlId.Structural("scanner:custom:keyword:add"), GraphNodes.Button(
 				() => Loc.T("scanner.custom.keyword.add"),
 				() => ScanPromptScreen.Open(Loc.T("scanner.custom.keyword.add"), "", keyword => {
-					switch (favorites.AddKeyword(_id, keyword)) {
+					var result = ScanFavorites.KeywordResult.Blank;
+					ModSettings.Batch(() => result = favorites.AddKeyword(_id, keyword));
+					switch (result) {
 						case ScanFavorites.KeywordResult.Added: Say(Loc.T("scanner.custom.keyword.added")); break;
 						case ScanFavorites.KeywordResult.Duplicate: Say(Loc.T("scanner.custom.keyword.duplicate")); break;
 						default: Say(Loc.T("scanner.custom.name.blank")); break;
@@ -92,7 +96,11 @@ namespace ATSAccessibility.Map.Scanner {
 				string word = keyword;
 				b.AddItem(ControlId.Structural("scanner:custom:keyword:" + word.ToLowerInvariant()), GraphNodes.Button(
 					() => Loc.T("scanner.custom.keyword.remove", new { keyword = word }),
-					() => { if (favorites.RemoveKeyword(_id, word)) Say(Loc.T("scanner.custom.keyword.removed")); }));
+					() => {
+						bool removed = false;
+						ModSettings.Batch(() => removed = favorites.RemoveKeyword(_id, word));
+						if (removed) Say(Loc.T("scanner.custom.keyword.removed"));
+					}));
 			}
 			b.EndGroup();
 
@@ -103,20 +111,20 @@ namespace ATSAccessibility.Map.Scanner {
 				b.AddItem(ControlId.Structural("scanner:custom:sel:" + categoryKey + ":all"), GraphNodes.Toggle(
 					() => Loc.T("scanner.sub.all"),
 					() => favorites.IsAll(_id, categoryKey),
-					() => favorites.SetAll(_id, categoryKey, !favorites.IsAll(_id, categoryKey))));
+					() => ModSettings.Batch(() => favorites.SetAll(_id, categoryKey, !favorites.IsAll(_id, categoryKey)))));
 				foreach (var sub in category.Subcategories) {
 					string subKey = sub.Key;
 					var subLabel = sub.Label;
 					b.AddItem(ControlId.Structural("scanner:custom:sel:" + categoryKey + ":" + subKey), GraphNodes.Toggle(
 						() => subLabel.Resolve(text),
 						() => favorites.IsSub(_id, categoryKey, subKey),
-						() => favorites.SetSub(_id, categoryKey, subKey, !favorites.IsSub(_id, categoryKey, subKey))));
+						() => ModSettings.Batch(() => favorites.SetSub(_id, categoryKey, subKey, !favorites.IsSub(_id, categoryKey, subKey)))));
 				}
 				b.EndGroup();
 			}
 
 			b.AddItem(ControlId.Structural("scanner:custom:delete"), GraphNodes.Button(() => Loc.T("scanner.custom.delete"), () => {
-				favorites.Delete(_id);
+				ModSettings.Batch(() => favorites.Delete(_id));
 				Close();
 				Say(Loc.T("scanner.custom.deleted"));
 			}));

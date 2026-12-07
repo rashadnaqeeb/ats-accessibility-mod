@@ -67,8 +67,9 @@ namespace ATSAccessibility.Map.Scanner {
 	/// <summary>
 	/// Buildings that show one of the game's problem icons over them, one subcategory per problem:
 	/// what a sighted player sees at a glance across the settlement. Read from the building views'
-	/// own icon objects, so it is exactly what the game is showing. A building with two problems is
-	/// listed under each.
+	/// own icon objects, so a listed problem is one the game is showing (blight has no such icon: its
+	/// active cysts are counted). Not listed: the icon of a glade event nobody has started, and the
+	/// poro's unhappy and full icons. A building with two problems is listed under each.
 	/// </summary>
 	internal sealed class AttentionBackend: IScanBackend {
 		public const string NoWorkers = "no_workers";

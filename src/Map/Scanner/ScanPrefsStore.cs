@@ -7,8 +7,9 @@ using Newtonsoft.Json;
 namespace ATSAccessibility.Map.Scanner {
 	/// <summary>
 	/// The player's custom scanner categories for one map, kept as one saved setting: a JSON object
-	/// of the flat names and values <see cref="ScanFavorites"/> reads and writes. One setting, so a
-	/// change is saved whole, and a deleted category leaves nothing behind.
+	/// of the flat names and values <see cref="ScanFavorites"/> reads and writes. A change that writes
+	/// several values sets it several times: make it inside <see cref="ModSettings.Batch"/>, so the
+	/// settings file is written once, with the whole change.
 	/// </summary>
 	internal sealed class ScanPrefsStore: IScanPrefs {
 		private readonly StringSetting _setting;

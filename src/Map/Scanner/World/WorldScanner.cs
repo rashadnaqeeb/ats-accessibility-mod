@@ -90,6 +90,8 @@ namespace ATSAccessibility.Map.Scanner {
 			public string Category;
 			public string Sub;
 			public string Name;
+			/// <summary>Why the player cannot embark on a biome hex, or null.</summary>
+			public string Reason;
 		}
 
 		private static Kind? Classify(Vector3Int position) {
@@ -131,25 +133,31 @@ namespace ATSAccessibility.Map.Scanner {
 			string biome = field.Biome.displayName.Text;
 			if (map.CanBePicked(field))
 				return new Kind { Category = WorldScanner.Biomes, Sub = WorldScanner.Available, Name = biome };
-			string reason = HexReadout.KindText(HexInfo.At(position));
 			return new Kind {
-				Category = WorldScanner.Biomes,
-				Sub = WorldScanner.Unavailable,
-				Name = string.IsNullOrEmpty(reason) ? biome : Loc.T("scanner.world.biome.unavailable", new { biome, reason }),
+				Category = WorldScanner.Biomes, Sub = WorldScanner.Unavailable, Name = biome,
+				Reason = HexReadout.KindText(HexInfo.At(position)),
 			};
 		}
 
+		private static string NameOf(Kind kind)
+			=> string.IsNullOrEmpty(kind.Reason) ? TextUtil.StripRichText(kind.Name)
+				: Loc.T("scanner.world.biome.unavailable", new { biome = kind.Name, reason = kind.Reason });
+
 		public IEnumerable<ScanEntry> Scan() {
+			// Hundreds of hexes share a few names: each is put together once.
+			var names = new Dictionary<string, string>();
 			// The keys are copied: classifying a hex may make the game fill in a model.
 			foreach (var position in new List<Vector3Int>(WorldMB.WorldMapService.FieldsMap.Keys)) {
 				var kind = Classify(position);
 				if (kind == null) continue;
+				string parts = kind.Value.Name + "\n" + kind.Value.Reason;
+				if (!names.TryGetValue(parts, out string name)) names[parts] = name = NameOf(kind.Value);
 				yield return new ScanEntry {
 					Backend = this,
 					Position = WorldScanner.Pos(position),
 					Category = kind.Value.Category,
 					Subcategory = kind.Value.Sub,
-					ItemName = TextUtil.StripRichText(kind.Value.Name),
+					ItemName = name,
 					Key = kind.Value.Category + ":" + position.x + ":" + position.z,
 				};
 			}
@@ -162,7 +170,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public string FormatName(ScanEntry entry) {
 			var kind = Classify(WorldScanner.Cube(entry.Position));
-			return kind != null ? TextUtil.StripRichText(kind.Value.Name) : entry.ItemName;
+			return kind != null ? NameOf(kind.Value) : entry.ItemName;
 		}
 	}
 }
