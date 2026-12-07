@@ -36,7 +36,6 @@
   "map.glade.lakes": "{count} jezior",
   "map.activate.nothing": "Brak budynku tutaj",
   "map.activate.refused": "Nie można otworzyć budynku",
-  "map.details.none": "Brak dostępnych informacji",
   "map.time.paused": "Wstrzymane",
   "map.time.unpaused": "Wznowione",
   "map.time.speed1": "1x",

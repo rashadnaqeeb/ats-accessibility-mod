@@ -72,6 +72,12 @@ namespace ATSAccessibility.Map {
 			return true;
 		}
 
+		/// <summary>I on a hex: the details of the game's field object, read by its renderer
+		/// (src/UI/Tooltips), which follows the game's own hex tooltip.</summary>
+		public static void OpenDetails(HexInfo hex) {
+			if (hex != null) UI.Tooltips.Details.Open(hex.Field);
+		}
+
 		// ---- the cursor's own keys ----
 
 		/// <summary>The action keys of the cursor's own map keys.</summary>
@@ -109,7 +115,7 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Coordinates, "map.bind.hex.coordinates", Cursor.AnnouncePosition).AddBinding(Key.K);
 			Keys.Register(Actions.ToggleCoordinates, "map.bind.hex.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
 			// F1 stays free here: on the world map it is the tutorials list.
-			Keys.Register(Actions.Details, "map.bind.hex.details", () => HexDetails.Open(Cursor.Hex)).AddBinding(Key.I);
+			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I);
 			Keys.Register(Actions.Activate, "map.bind.hex.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
 		}

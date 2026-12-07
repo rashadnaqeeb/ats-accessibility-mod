@@ -36,7 +36,6 @@
   "map.glade.lakes": "ทะเลสาบ {count} แห่ง",
   "map.activate.nothing": "ไม่มีสิ่งปลูกสร้างที่นี่",
   "map.activate.refused": "เปิดอาคารไม่ได้",
-  "map.details.none": "ไม่มีข้อมูล",
   "map.time.paused": "หยุดชั่วคราว",
   "map.time.unpaused": "ยกเลิกหยุดชั่วคราว",
   "map.time.speed1": "1x",

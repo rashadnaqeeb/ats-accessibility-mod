@@ -84,6 +84,19 @@ namespace ATSAccessibility.Map {
 			return true;
 		}
 
+		// ---- details of a tile ----
+
+		/// <summary>What the details key reads on a tile: the unrevealed glade under fog, else what
+		/// stands on the tile, else the ground itself. The game's own live object, which the details
+		/// renderers (src/UI/Tooltips) know how to read.</summary>
+		public static object DetailsThing(TileInfo tile)
+			=> tile == null ? null : tile.Hidden ? tile.HiddenGlade : (object)tile.Object ?? tile.Field;
+
+		/// <summary>I or F1 on a tile: speak a one-line detail, or open the details reader over the map.</summary>
+		public static void OpenDetails(TileInfo tile) {
+			if (tile != null) UI.Tooltips.Details.Open(DetailsThing(tile));
+		}
+
 		// ---- placement: the build menu's way into the map ----
 
 		private static Func<BuildingModel, bool> _placement;
@@ -149,7 +162,7 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
 			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
 
-			Keys.Register(Actions.Details, "map.bind.tile.details", () => TileDetails.Open(Cursor.Tile))
+			Keys.Register(Actions.Details, "map.bind.tile.details", () => OpenDetails(Cursor.Tile))
 				.AddBinding(Key.I).AddBinding(Key.F1);
 			Keys.Register(Actions.Activate, "map.bind.tile.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);

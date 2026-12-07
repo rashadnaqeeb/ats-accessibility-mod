@@ -36,7 +36,6 @@
   "map.glade.lakes": "{count} Seen",
   "map.activate.nothing": "Hier kein Gebäude",
   "map.activate.refused": "Gebäude kann nicht geöffnet werden",
-  "map.details.none": "Keine Informationen verfügbar",
   "map.time.paused": "Pausiert",
   "map.time.unpaused": "Fortgesetzt",
   "map.time.speed1": "1x",

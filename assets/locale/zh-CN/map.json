@@ -36,7 +36,6 @@
   "map.glade.lakes": "{count} 个湖泊",
   "map.activate.nothing": "此处无建筑",
   "map.activate.refused": "无法打开建筑",
-  "map.details.none": "无可用信息",
   "map.time.paused": "已暂停",
   "map.time.unpaused": "已取消暂停",
   "map.time.speed1": "1 倍速",

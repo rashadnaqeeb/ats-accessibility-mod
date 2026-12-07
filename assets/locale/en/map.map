@@ -18,7 +18,6 @@ map.glade.springs = reflection.map.glade_spring_plural count
 map.glade.lake = reflection.map.glade_lake_singular count
 map.glade.lakes = reflection.map.glade_lake_plural count
 map.activate.nothing = common.no_building_here
-map.details.none = util.tile_info.no_information
 map.time.unpaused = common.unpaused
 map.time.speed1 = handler.settlekey.speed_1
 map.time.speed2 = handler.settlekey.speed_2

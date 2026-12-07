@@ -36,7 +36,6 @@
   "map.glade.lakes": "{count} lagos",
   "map.activate.nothing": "Nenhum edifício aqui",
   "map.activate.refused": "Não é possível abrir o edifício",
-  "map.details.none": "Nenhuma informação disponível",
   "map.time.paused": "Pausado",
   "map.time.unpaused": "Despausado",
   "map.time.speed1": "1x",

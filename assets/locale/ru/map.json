@@ -36,7 +36,6 @@
   "map.glade.lakes": "{count} озёр",
   "map.activate.nothing": "Здесь нет здания",
   "map.activate.refused": "Невозможно открыть здание",
-  "map.details.none": "Информация недоступна",
   "map.time.paused": "На паузе",
   "map.time.unpaused": "Снято с паузы",
   "map.time.speed1": "1x",

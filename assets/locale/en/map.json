@@ -83,7 +83,6 @@
 
 	"map.activate.nothing": "No building here",
 	"map.activate.refused": "Cannot open building",
-	"map.details.none": "No information available",
 
 	"map.time.paused": "Paused",
 	"map.time.unpaused": "Unpaused",
