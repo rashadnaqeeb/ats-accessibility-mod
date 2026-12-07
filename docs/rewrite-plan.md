@@ -220,3 +220,9 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - S1 merged 2026-12-07: one `BuildingScreen` for every building panel, sections seam, `docs/buildings.md`; passed by T1 on workshop, camp, farm, huts, blight post, mine, rain collector, geyser pump, greenhouse, a construction site, a decoration. Not tested: a mine with recipes, a cost with alternative goods, rainpunk with engines running, CollectorPanel. Decided here: tabs stay a stop and only the picked tab's sections show, as the game does; "Paused, on or off" stands. S1 settled.
   - For S2: Move and a farm's "Farm Field" button leave the game in MovingMode or ConstructionMode with the panel open; S2's modes must adopt the game's mode from there. The panel has no destroy button: removal is a map tool.
   - For K1, with S4's list: press-then-say-result factory (S1's `node.Saying`), a live node name, `WithModifiedClick` on Backspace speaks no state line, typing a number says it twice, two additions to `docs/screens.md`.
+- S4 final commit merged and S4 settled 2026-12-07 (its last label change is queued with T1 unheard). K1's lift touches `OrdersScreen.cs`: K1 resolves when it merges `rewrite`.
+- Wave 4 started 2026-12-07:
+  - S6 Hearth, glade events, port, seal, Fable, branch `rewrite-s6`: `mcp:launch:c56f23c7d0cad21979bb09ef7682561597022c03a07af19874869180e4a92a7f`.
+  - S7 Service buildings (seven panels through the seam), Opus, branch `rewrite-s7`: `mcp:launch:8af9f46b589cb2de057a61b4671f00823384ab7aa671f6f96492a8ac74cca5bd`.
+  - M1 Mod menu, settings, key rebinding, F12 help, speech fallbacks and voice picker, update check, Opus, branch `rewrite-m1`; may change `src/Settings` and `src/Speech`; writes `docs/settings.md`: `mcp:launch:66f3124b850a21897fa3341350fecec549d0e143ab231570897d7ff7bcf232e3`.
+- Running now: T1, K1 (keeper; lifting helpers from S1 and S4), S2, S3, S5, S6, S7, M1. Still to start as T1's queue allows: W1, W2, E1, E2.
