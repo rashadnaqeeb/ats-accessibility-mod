@@ -300,3 +300,9 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - E2 merged and settled 2026-12-07: encyclopedia, tutorial texts with keyboard hints, intro; the scripted parts of tutorials 1 to 4 and the world tour to the embark screen passed, including the rewards popup in the world tour. Shift+F1 repeats the instruction. No tutorial has been played to its end by keys alone: R3 does that. Every view in `docs/coverage.md` is now covered.
   - Passed to K3: "Map" before "You Lost" on Skip Tutorial; after "Choose any map tile" the map is not named.
 - Before wave 5 starts: E1 (glade reveal, plurals), M1 (window sounds, question mark), K1 and K3 (small rechecks).
+- K1 cd11ea2 passed by T1; K1 settled (still keeper of the UI core: message it).
+- Wave 5 started 2026-12-07, all on Opus:
+  - R1 Parity review, branch `rewrite-r1`, fixes small gaps itself, full list in `~/ats-rig/parity.md`: `mcp:launch:f436cef25047bda5cce343e73612f4698072c698b35ad4f4c033d8e0c17966f7`.
+  - R2 Rules audit, branch `rewrite-r2`, fixes clear faults itself: `mcp:launch:a755236ca19646f5d3476eae4f23174d00b8b6ab351f96f3c4818e132b9829ab`.
+  - R3 Play-through by T1 with a fresh context: after the smoke test, E1 and M1. Tutorial 1 to its end, a full settlement, the world map and the level-up flow, by keys and speech only.
+  - T1 smoke test of 34c9b2e sent at priority; on a pass, refresh the owner's real copy.
