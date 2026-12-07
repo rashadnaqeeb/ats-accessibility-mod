@@ -33,15 +33,15 @@ namespace ATSAccessibility.Screens.Common {
 			// The menus behind Escape in a settlement and on the world map.
 			// Only the menu itself is read: the game menu's content object also holds two HUD panels.
 			// The game hides the menu while the options are open and shows it again after, so the
-			// menu keeps its place.
+			// menu keeps its place for that time. Opened afresh it starts at the top.
 			ScreenManager.Register(new PopupScreen<GameMenuPopup>(titleKey: "common.gamemenu.title",
-				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: true));
+				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: OptionsOpen));
 			ScreenManager.Register(new PopupScreen<WorldMenuPopup>(titleKey: "common.worldmenu.title",
-				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: true));
+				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: OptionsOpen));
 
 			// Notices the game shows from the main menu.
-			ScreenManager.Register(new PopupScreen<RoadmapPopup>());
-			ScreenManager.Register(new PopupScreen<UpdatesPopup>(title: p => p.nameText));
+			ScreenManager.Register(new RoadmapScreen());
+			ScreenManager.Register(new UpdatesScreen());
 			ScreenManager.Register(new PopupScreen<VotingPopup>());
 			ScreenManager.Register(new PopupScreen<EarlyAccessPopup>());
 			ScreenManager.Register(new PopupScreen<EarlyAccessEventPopup>());
@@ -61,6 +61,13 @@ namespace ATSAccessibility.Screens.Common {
 			ScreenManager.Register(new PopupScreen<CapitalSaveSupportPopup>());
 			ScreenManager.Register(new PopupScreen<SaveIOErrorPopup>());
 			ScreenManager.Register(new PopupScreen<TwitchErrorPopup>());
+		}
+
+		// The game hides a menu while the options opened from it are up, and shows it again after.
+		private static bool OptionsOpen() {
+			foreach (var popup in PopupScreens.Shown)
+				if (popup is Eremite.View.Popups.GameMenu.OptionsPopup) return true;
+			return false;
 		}
 
 		public static void RegisterInput() { }
@@ -157,6 +164,47 @@ namespace ATSAccessibility.Screens.Common {
 			foreach (var text in line.GetComponentsInChildren<TMPro.TMP_Text>(false))
 				if (!string.IsNullOrWhiteSpace(text.text)) texts.Add(text.text);
 			return texts;
+		}
+	}
+
+	/// <summary>The roadmap: a list of planned features, each with a checkmark once it is in the
+	/// game. The checkmark is a picture, so each feature is one line that says when it is done.</summary>
+	public sealed class RoadmapScreen: PopupScreen<RoadmapPopup> {
+		protected override void Build(GraphBuilder b, RoadmapPopup popup) {
+			Reader(b, popup)
+				.On<RoadmapSlot>(slot => b.Line("roadmap:" + slot.GetInstanceID(), () => slot.checkmark != null && slot.checkmark.activeSelf
+					? Loc.T("common.roadmap.done", new { feature = slot.text.text })
+					: slot.text.text))
+				.Read(Content(popup));
+		}
+	}
+
+	/// <summary>The "what's new" popup: one game update at a time, with two arrow buttons that page
+	/// through older and newer updates. The arrows are pictures, so they are named here, and
+	/// pressing one speaks the name of the update it turned to.</summary>
+	public sealed class UpdatesScreen: PopupScreen<UpdatesPopup> {
+		protected override void Build(GraphBuilder b, UpdatesPopup popup) {
+			Reader(b, popup)
+				.Use(popup.prevButton, Arrow(popup, popup.prevButton, "common.updates.previous"))
+				.Use(popup.nextButton, Arrow(popup, popup.nextButton, "common.updates.next"))
+				.Read(Content(popup));
+		}
+
+		// The frame an arrow last turned the page: the node is declared afresh on every render, so
+		// "this press turned the page" cannot live in the node.
+		private int _turnedFrame = -1;
+
+		private NodeVtable Arrow(UpdatesPopup popup, UnityEngine.UI.Button button, string labelKey) {
+			var node = ControlNodes.Button(button, () => Loc.T(labelKey));
+			var press = node.OnActivate;
+			node.OnActivate = () => {
+				string before = popup.nameText.text;
+				press();
+				if (popup.nameText.text != before) _turnedFrame = UnityEngine.Time.frameCount;
+			};
+			// A refused press has already said so.
+			node.StateText = () => _turnedFrame == UnityEngine.Time.frameCount ? popup.nameText.text : null;
+			return node;
 		}
 	}
 }

@@ -33,9 +33,9 @@ namespace ATSAccessibility.Screens {
 		private readonly Func<T, TMP_Text> _title;
 		private readonly Func<T, Component> _close;
 		private readonly Func<T, Component> _content;
-		private readonly bool _keepPlace;
+		private readonly Func<bool> _keepPlace;
 
-		public override bool KeepStateOnPop => _keepPlace;
+		public override bool KeepStateOnPop => _keepPlace != null && _keepPlace();
 
 		/// <summary>A screen for a popup of class <typeparamref name="T"/>.</summary>
 		/// <param name="title">The popup's own title text. It is spoken as the screen's name when the
@@ -44,10 +44,11 @@ namespace ATSAccessibility.Screens {
 		/// <param name="close">The control Escape presses, when the default finds the wrong one.</param>
 		/// <param name="content">The object to read, when the popup's content object also holds
 		/// things that are not the popup's own (the game menu carries two HUD panels).</param>
-		/// <param name="keepPlace">Reopen on the control the player was on. For a popup the game
-		/// hides and shows again around another one (the game menu around the options).</param>
+		/// <param name="keepPlace">Asked when the popup goes away: true means it will come back on
+		/// the control the player was on. For a popup the game hides and shows again around another
+		/// one (the game menu around the options): answer whether that other one is up.</param>
 		public PopupScreen(Func<T, TMP_Text> title = null, string titleKey = null, Func<T, Component> close = null,
-			Func<T, Component> content = null, bool keepPlace = false) {
+			Func<T, Component> content = null, Func<bool> keepPlace = null) {
 			_content = content;
 			_keepPlace = keepPlace;
 			_title = title;

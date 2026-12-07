@@ -155,5 +155,8 @@
 	"common.credits.title": "Credits",
 	"common.credits.leave": "Hold {key} for two seconds to leave",
 	"common.report.discord": "Discord",
-	"common.report.copy_email": "Copy email address"
+	"common.report.copy_email": "Copy email address",
+	"common.roadmap.done": "{feature}, done",
+	"common.updates.previous": "Previous update",
+	"common.updates.next": "Next update"
 }
