@@ -1,0 +1,17 @@
+{
+  "choices.picked": "Elegido: {name}",
+  "choices.encyclopedia": "Abrir enciclopedia",
+  "choices.cornerstones.ethereal": "etéreo",
+  "choices.limit.title": "Elige un elemento clave para eliminar",
+  "choices.limit.unmarked": "no seleccionado",
+  "choices.limit.removed": "{name} eliminado",
+  "choices.newcomers.title": "Colonos",
+  "choices.orders.title": "Órdenes",
+  "choices.orders.delivered": "Entregada, {name}",
+  "choices.orders.track": "En seguimiento",
+  "choices.orders.rewards": "Recompensas: {rewards}",
+  "choices.orderpick.title": "Elegir orden",
+  "choices.wildcard.search": "Buscar",
+  "choices.wildcard.done": "Planos desbloqueados",
+  "choices.result.seal_fragments": "Fragmentos de Sello, {amount}"
+}
