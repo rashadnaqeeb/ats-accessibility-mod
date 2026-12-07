@@ -139,14 +139,8 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		// A press while consumption control is blocked is answered with the game's reason.
-		private static NodeVtable Explain(ConsumptionPopup popup, NodeVtable node, Component button) {
-			var press = node.OnActivate;
-			node.OnActivate = () => {
-				if (!Press.CanPress(button) && GraphBuilderControls.Shown(popup.lockedText)) Tts.Speak(popup.lockedText.text, interrupt: true);
-				else press();
-			};
-			return node;
-		}
+		private static NodeVtable Explain(ConsumptionPopup popup, NodeVtable node, Component button)
+			=> node.WithRefusal(() => GraphBuilderControls.Shown(popup.lockedText) ? popup.lockedText.text : null);
 
 		// The picture beside the toggle is a button of its own: the game's recipes window for the good.
 		private static void Recipes(NodeVtable node, Component picture)

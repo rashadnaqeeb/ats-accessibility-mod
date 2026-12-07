@@ -67,7 +67,8 @@ namespace ATSAccessibility.Screens.Economy {
 			if (help != null) charges.WithDetails(Details.OfControl(help));
 			b.Button(popup.hookButton.button, Condition)
 				.WithValue(() => popup.hookButton.desc.text)
-				.WithValue(() => Rating(popup, popup.hookButton.tierIcon, popup.CraftingState.GetPickedHook()));
+				.WithValue(() => Rating(popup, popup.hookButton.tierIcon, popup.CraftingState.GetPickedHook()))
+				.WithDetails(Details.Of(() => new ATSAccessibility.UI.Tooltips.Renderers.HookDetails(popup.perkCrafter)));
 
 			b.Button(popup.positiveButton.button, Effect)
 				.WithValue(() => popup.positiveButton.desc.text)

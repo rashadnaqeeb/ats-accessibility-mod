@@ -135,6 +135,6 @@
 	"economy.trade.removed": "{name}, {amount} removed",
 	"economy.stored": "{amount} in storage",
 	"economy.search.clear": "Clear search",
-	"economy.trends.period_count": "Changes: {count}",
+	"economy.trends.period_count": "Total: {count}",
 	"economy.recipes.reserve_amount": "{name} amount"
 }

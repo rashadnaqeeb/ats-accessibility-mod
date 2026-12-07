@@ -225,7 +225,7 @@ namespace ATSAccessibility.Screens.Economy {
 			var view = slot.recipeSlot;
 			string key = prefix + slot.workshop.Base.Id + ":" + state.model;
 			var head = ControlNodes.Toggle(view.toggleButton, () => state.active, () => slot.buildingNameText.text);
-			Describe(head, owner, recipe);
+			Describe(head, owner, recipe, slot.workshop.Base);
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.goodSlot.good, view.timeText);
 			if (GraphBuilderControls.Shown(view.limitPanel)) {
@@ -282,10 +282,12 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		// What a recipe's line says after the building: searching by ingredient, what it makes; its grade.
-		private static void Describe(NodeVtable head, GlobalRecipeSlot owner, WorkshopRecipeModel recipe) {
+		// Its page is the recipe as that workshop runs it (its own time and yield) when the building
+		// stands, else the bare recipe.
+		private static void Describe(NodeVtable head, GlobalRecipeSlot owner, WorkshopRecipeModel recipe, Building building = null) {
 			head.WithValue(() => owner.type == SearchType.Ingredient ? recipe.producedGood.DisplayName : null, live: false)
 				.WithValue(() => Icons.Stars(recipe.grade.level), live: false)
-				.WithDetails(Details.Of(recipe));
+				.WithDetails(building != null ? Details.Of(new ATSAccessibility.UI.Tooltips.Renderers.RecipeDetails(recipe, building)) : Details.Of(recipe));
 		}
 
 		private static void Output(GraphBuilder b, string key, Func<Good> good, TMP_Text time)
