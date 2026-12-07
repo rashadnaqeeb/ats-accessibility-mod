@@ -3,6 +3,9 @@ namespace ATSAccessibility.Screens.Economy {
 	internal static class EconomyRegistration {
 		public static void RegisterScreens() {
 			ScreenManager.Register(new TraderScreen());
+			ScreenManager.Register(new BlackMarketScreen());
+			ScreenManager.Register(new AltarScreen());
+			ScreenManager.Register(new ForgeScreen());
 		}
 		public static void RegisterInput() { }
 		public static void RegisterSettings() { }
