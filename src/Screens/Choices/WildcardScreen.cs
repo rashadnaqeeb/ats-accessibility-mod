@@ -1,6 +1,7 @@
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite.View.HUD;
 
 namespace ATSAccessibility.Screens.Choices {
@@ -36,6 +37,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.StartRow();
 				b.Toggle(slot.button, () => popup.picks.Contains(slot.model), () => slot.nameText.text)
 					.WithValue(() => slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null)
+					.WithValue(() => BuildingRenderer.NewProducts(slot.model), live: false)
 					.WithDetails(Details.Of(() => slot.model));
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();

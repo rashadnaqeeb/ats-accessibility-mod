@@ -10,7 +10,7 @@ using UnityEngine.InputSystem;
 namespace ATSAccessibility.Map.Tools {
 	/// <summary>
 	/// Building on the map: the keys that act on the building under the cursor (move, rotate,
-	/// mirror, destroy, where its entrance is), the way a placement starts, and the watch that
+	/// mirror, copy, pause, destroy, where its entrance is), the way a placement starts, and the watch that
 	/// takes up the game's own construction and moving modes as map modes.
 	///
 	/// These keys have no control to press: on the bare map the game does them with a hotkey over
@@ -34,6 +34,8 @@ namespace ATSAccessibility.Map.Tools {
 			keys.Register(RotateBack, "maptools.bind.rotateBack", () => RotateHere(clockwise: false)).AddBinding(Key.R, shift: true);
 			keys.Register(Mirror, "maptools.bind.mirror", MirrorHere).AddBinding(Key.F);
 			keys.Register(Destroy, "maptools.bind.destroy", DestroyHere).AddBinding(Key.Space, shift: true);
+			keys.Register("settlement.tools.copy", "maptools.bind.copy", CopyHere).AddBinding(Key.C);
+			keys.Register("settlement.tools.sleep", "maptools.bind.sleep", SleepHere).AddBinding(Key.P, ctrl: true);
 			keys.Register(Entrance, "maptools.bind.entrance", EntranceHere).AddBinding(Key.E);
 		}
 
@@ -250,6 +252,39 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			new BuildingMover().MirrorBuildingInPlace(building);
 			MapToolsRegistration.Say(Turned(building));
+		}
+
+		// C. BuildingsInputController.TryToCopy: the same building again, turned the same way.
+		private static void CopyHere() {
+			if (Busy()) return;
+			var building = BuildingHere();
+			if (building == null) return;
+			var model = building.BuildingModel;
+			bool unlocked = GameMB.GameContentService.IsUnlocked(model);
+			if (unlocked && model.CanConstruct()) {
+				GameMB.ConstructionService.RecordRotation(building);
+				GameMB.ConstructionService.RecordIsMirrored(building);
+				if (SettlementMap.BeginPlacement(model)) return; // the placement announces itself
+			}
+			Eremite.MB.SoundsManager.PlayFailedSound();
+			string reason = unlocked ? model.GetConstructionBlockDesc() : null;
+			MapToolsRegistration.Say(string.IsNullOrEmpty(reason) ? Loc.T("maptools.copy.cannot", new { name = building.DisplayName }) : reason);
+		}
+
+		// Ctrl+P. BuildingsInputController.TryToSleep; the building plays its own sound.
+		private static void SleepHere() {
+			if (Busy()) return;
+			var building = BuildingHere();
+			if (building == null) return;
+			string name = building.DisplayName;
+			if (!building.CanSleep()) {
+				Eremite.MB.SoundsManager.PlayFailedSound();
+				MapToolsRegistration.Say(Loc.T("maptools.sleep.cannot", new { name }));
+				return;
+			}
+			if (building.IsSleeping.Value) building.WakeUp();
+			else building.Sleep();
+			MapToolsRegistration.Say(Loc.T(building.IsSleeping.Value ? "maptools.sleep.paused" : "maptools.sleep.resumed", new { name }));
 		}
 
 		private static string Turned(Building building)

@@ -22,19 +22,22 @@ namespace ATSAccessibility.Screens.WorldMap {
 		/// the number; the first year is spoken as year 1. Each part is a phrase of its own, so a
 		/// part with nothing to say is left out.</summary>
 		public static string Cycle() {
-			var calendar = WorldMB.WorldCalendarService;
 			var cycle = MB.WorldStateService.Cycle;
-			int left = calendar.YearsInCycle - calendar.Year;
-			bool storm = calendar.IsStormAboutToCome() || left <= 0;
-			string status = storm
-				? Loc.T("worldmap.cycle.storm")
-				: Loc.T(left == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = left });
 			// With no settlement finished yet there are no games to count.
 			string games = cycle.gamesPlayedInCycle > 0
 				? Loc.T("worldmap.cycle.games", new { won = cycle.gamesWonInCycle, played = cycle.gamesPlayedInCycle })
 				: null;
-			return Spoken.Join(storm ? null : Loc.T("worldmap.cycle.year", new { year = calendar.Year + 1 }), status, games);
+			return Spoken.Join(CycleOver ? null : Loc.T("worldmap.cycle.year", new { year = WorldMB.WorldCalendarService.Year + 1 }), Left(), games);
 		}
+
+		private static int YearsLeft => WorldMB.WorldCalendarService.YearsInCycle - WorldMB.WorldCalendarService.Year;
+
+		private static bool CycleOver => WorldMB.WorldCalendarService.IsStormAboutToCome() || YearsLeft <= 0;
+
+		/// <summary>"3 years left in cycle", or that the blightstorm is coming.</summary>
+		public static string Left() => CycleOver
+			? Loc.T("worldmap.cycle.storm")
+			: Loc.T(YearsLeft == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = YearsLeft });
 
 		// ---- the citadel level ----
 

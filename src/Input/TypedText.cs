@@ -47,6 +47,17 @@ namespace ATSAccessibility.Input {
 			return false;
 		}
 
+		// A key that types has fired a binding and may still be down: whatever it types is dropped.
+		private static bool _spentKey;
+
+		/// <summary>The letter of the key being handled is the key's own, not typing: drop it, and what
+		/// the key types while it stays down. For a map key that moves the focus into a menu, where its
+		/// own letter would otherwise start a search.</summary>
+		public static void SpendKey() {
+			_pending.Length = 0;
+			_spentKey = true;
+		}
+
 		private static bool Remove(char c) {
 			if (!Contains(c)) return false;
 			_pending.Replace(c.ToString(), "");
@@ -54,6 +65,11 @@ namespace ATSAccessibility.Input {
 		}
 
 		private static void DropRepeats(Keyboard kb) {
+			if (_spentKey) {
+				// The frame the key comes up is dropped too: a last repeat can arrive with it.
+				_pending.Length = 0;
+				_spentKey = TypingKeyDown(kb);
+			}
 			if (_spent == '\0') return;
 			if (TypingKeyDown(kb)) Remove(_spent);
 			else _spent = '\0';
@@ -90,6 +106,7 @@ namespace ATSAccessibility.Input {
 			Unsubscribe();
 			_pending.Length = 0;
 			_spent = '\0';
+			_spentKey = false;
 		}
 
 		private static void Unsubscribe() {

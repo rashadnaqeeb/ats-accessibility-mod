@@ -17,6 +17,7 @@ namespace ATSAccessibility.Map.Tools {
 			RangeGuide.RegisterInput();
 			WorkerKeys.RegisterInput();
 			MapPriority.RegisterInput();
+			BlightAndRain.RegisterInput();
 		}
 
 		public static void RegisterSettings() { }
