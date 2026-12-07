@@ -1,27 +1,18 @@
 {
-	"_choices.picked": "Spoken after a pick is made. {name} is the blueprint, cornerstone, order or group of newcomers picked.",
-	"choices.picked": "Picked: {name}",
-	"_choices.picked_next": "Spoken after a pick when another pick follows at once. {next} is the first option of the next pick.",
-	"choices.picked_next": "Picked: {name}. Next pick: {next}",
 	"choices.encyclopedia": "Open encyclopedia",
 	"_choices.next_pick": "Spoken when one pick is declined and the next follows. {options} are the names of the new options.",
 	"choices.next_pick": "Next pick: {options}",
-
 	"choices.blueprints.title": "Blueprint pick",
 	"_choices.blueprints.wanted": "Marks a building that an order asks for.",
 	"choices.blueprints.wanted": "needed for an order",
-
 	"choices.cornerstones.title": "Cornerstone pick",
 	"choices.cornerstones.ethereal": "ethereal",
-
 	"choices.limit.title": "Choose cornerstone to remove",
 	"choices.limit.unmarked": "not selected",
 	"choices.limit.removed": "Removed {name}",
-
 	"choices.newcomers.title": "Newcomers",
 	"_choices.newcomers.goods": "The goods a group of newcomers brings. {goods} is a list like \"10 Planks, 5 Berries\".",
 	"choices.newcomers.goods": "bringing {goods}",
-
 	"choices.orders.title": "Orders",
 	"choices.orders.ready": "ready to deliver",
 	"choices.orders.delivered": "Delivered, {name}",
@@ -29,15 +20,12 @@
 	"choices.orders.track": "Tracked",
 	"choices.orders.rewards": "Rewards: {rewards}",
 	"choices.orders.time_limit": "time limit {time}",
-
 	"choices.orderpick.title": "Pick order",
-
 	"choices.wildcard.title": "Wildcard blueprints",
 	"choices.wildcard.category": "Category",
 	"choices.wildcard.search": "Search",
 	"choices.wildcard.clear": "Clear search",
 	"choices.wildcard.done": "Blueprints unlocked",
-
 	"_choices.result.seal_fragments": "A reward line of the end of a settlement.",
 	"choices.result.seal_fragments": "Seal fragments, {amount}"
 }

@@ -27,11 +27,13 @@ If the popup is only texts and plain controls, register the base class as it is,
 
 It reads the popup's shown texts as lines and its shown controls as nodes, in the order the popup holds them. The options:
 
-- `title`: the popup's own title text. It is spoken as the screen's name when the popup opens, and focus lands on the first thing under it.
+- `title`: the popup's own title text. It is spoken as the screen's name when the popup opens, and focus lands on the first thing under it. Most popups keep their title in no field, as a child of their content object named "HeaderText" or "Header"; that one is found by itself, so pass `title` only when the title is somewhere else (`PopupScreens.Header(popup, "Name")` finds a child by another name).
 - `titleKey`: a string of yours to use as the name, when the popup shows no title.
 - `close`: the control Escape presses, when the default is wrong (see "Escape").
 - `content`: the object to read, when the popup's content object also holds things that are not the popup's own.
 - `keepPlace: true`: reopen on the control the player was on. For a popup the game hides and shows again around another one.
+
+A close cross that nothing names is read last, as "Close". Good slots and effect slots are read as lines ("10 Planks", "Box of Tools: 6") with their details on Space.
 
 Use this only when what it reads is what a sighted player understands from the popup. Look at the `/graph` dump: if a slot reads as a bare number, or an icon's meaning is lost, write a subclass.
 
@@ -104,6 +106,10 @@ Each of these skips a control that is null or that the game is not showing (inac
 - `b.Choice(button, () => picked)`: one of several exclusive buttons (a camp's cutting modes, an upgrade's perks). It says "selected" while picked.
 - `b.Text(tmpText)`: a line of the game's text. Skipped while hidden or empty.
 - `b.Line("key", () => text)`: a line you compose from the game's models and your strings.
+- `b.Line(slot, () => text)`: the same for a line that stands for a game object which is not a control (a slot, a row): it takes that object's identity, so focus follows the object. Without the text it is every shown text under the object, joined.
+- `b.Good(goodSlot)`, `b.Effect(effectSlot)`: the game's two commonest slots as lines, "10 Planks" and the effect's name and amount, with details on Space.
+- `b.Dialogue(bubbleObject, popup)` or `b.Dialogue(popup, "Dialogue")`: the speech bubble a popup opens with, as one line.
+- `b.Close(popup.closeButton)`: a close button; a cross with no name reads "Close". End a popup screen's `Build` with it.
 
 The second argument of most is `label`: a closure giving the name. Leave it out and the control is named as on screen: the text inside it; for a toggle, slider, dropdown or text field with none, the text beside it in its row; else a text field's placeholder; else its tooltip's name. Pass it when that is wrong or when the name should say more: `b.Button(slot.button, () => slot.nameText.text)`. A picture button with no tooltip has no name at all and would be a silent node: always pass a label for those.
 
@@ -112,10 +118,21 @@ Adjusting a node, chained after any of the above:
 - `.WithValue(() => text)`: a live value spoken after the name ("Change Profile, Default"). A value that changes while focused is spoken.
 - `.WithDetails(Details.Of(model))`: what Space reads (see "Details"). Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
 - `.WithRightClick(control)`, `.WithModifiedClick(control, ClickModifier.More)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
+- `.WithPrice(goodSlot)`: the price a good slot shows, after the name ("Reroll, 10 Amber").
+- `.WithResult(() => text)`: what to say after a press the control took (see "Saying what a press did").
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 - A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
 A node that is not over one control: build it with `GraphNodes` (`Button`, `Toggle`, `ChoiceOption`, `Text`, `Heading`) and add it with `b.AddItem(id, node)`. Its actions must still press game controls (`Press.Left`, `Set`).
+
+### Saying what a press did
+
+A node speaks when focus lands on it and when one of its live parts changes. A press that changes something elsewhere says nothing by itself: the player hears the game's click and no more. Say the result:
+
+- `b.Button(popup.rerollButton).WithResult(() => Names(popup))`: asked right after an Enter the control took, and spoken. A refused press says "Unavailable" and no result. There is a form that reads something just before the press (`.WithResult(() => before, was => text)`), for a result that names what the press removed, and one for a line that is not over the control it presses (`.WithResult(control, () => text)`).
+- A pick popup (blueprints, cornerstones, orders) fills the same slot objects with the next pick. Focus identity is the slot, so focus has not moved and nothing is read: the player would not know the options changed. `.WithPick(slot, shown, offer, name, line, first)` on an option's node says "Picked: name", and when another pick follows at once, the option now under the focus. See its comment in `ControlNodes`.
+- A text that counts down or up by itself (a timer, a progress count) must not be a live part, or it is spoken at every tick: `.WithValue(() => timerText.text, live: false)`. It is then read when focus lands on the node.
+- For words composed from several pieces use `Spoken.Join(a, b, c)` (empty pieces drop out), `Spoken.Texts(object)`, `Spoken.Good(slot)`, `Spoken.Goods(slots)`, `Spoken.Effect(model)`.
 
 ### Values the player changes
 

@@ -7,7 +7,6 @@ choices.orders.title = common.orders
 choices.orderpick.title = overlay.order_pick.title
 choices.wildcard.search = handler.settlekey.search
 choices.wildcard.done = overlay.wildcard.done
-choices.picked = nav.relic.picked name
 choices.encyclopedia = overlay.rep_reward.help.open_wiki
 choices.orders.delivered = overlay.orders.delivered name
 choices.orders.track = overlay.orders.tracked

@@ -285,6 +285,99 @@ namespace ATSAccessibility.UI.Controls {
 			return node;
 		}
 
+		/// <summary>Add the price a good slot shows after the name: "Reroll, 10 Amber".</summary>
+		public static NodeVtable WithPrice(this NodeVtable node, Eremite.View.HUD.GoodSlot price)
+			=> node.WithValue(() => GraphBuilderControls.Shown(price) ? Spoken.Good(price) : null);
+
+		/// <summary>Say what came of pressing the node: <paramref name="result"/> is asked right
+		/// after an Enter the control took, and spoken (it answers the key, so it interrupts). A
+		/// refused press says "Unavailable" as everywhere and no result. Use it wherever a press
+		/// changes something the player would otherwise have to go and look for: a reroll's new
+		/// offer, a delivered order, a mark set. Null or empty = nothing to say this time.</summary>
+		public static NodeVtable WithResult(this NodeVtable node, Func<string> result)
+			=> node.WithResult(() => null, _ => result());
+
+		/// <summary>The same on a node that is not itself over the control to press (a line that
+		/// stands for a whole slot): Enter clicks <paramref name="control"/>, then says the result.</summary>
+		public static NodeVtable WithResult(this NodeVtable node, Component control, Func<string> result)
+			=> node.Pressing(control).WithResult(result);
+
+		/// <summary>The same, with the text read before the press.</summary>
+		public static NodeVtable WithResult(this NodeVtable node, Component control, Func<string> before, Func<string, string> result)
+			=> node.Pressing(control).WithResult(before, result);
+
+		/// <summary>Make Enter on a node click this control (with the refusal spoken).</summary>
+		public static NodeVtable Pressing(this NodeVtable node, Component control) {
+			node.OnActivate = () => Click(control);
+			return node;
+		}
+
+		/// <summary>The same for a result that names something the press does away with:
+		/// <paramref name="before"/> is read just before the press and handed to
+		/// <paramref name="result"/>.</summary>
+		public static NodeVtable WithResult(this NodeVtable node, Func<string> before, Func<string, string> result) {
+			var press = node.OnActivate;
+			bool pressed = false;
+			string was = null;
+			node.OnActivate = () => {
+				was = before();
+				_refusedFrame = -1;
+				press?.Invoke();
+				pressed = press != null && !Refused;
+			};
+			node.StateText = () => pressed ? result(was) : null;
+			return node;
+		}
+
+		/// <summary>
+		/// For an option of a pick popup: say what was picked. After the pick the game either
+		/// closes the popup or fills the same slots with the next pick. The slots are the same
+		/// objects, so focus has not moved and nothing would be spoken by itself; in that case the
+		/// option now under the focus is read after the result, unless the next pick has fewer
+		/// options and this slot is gone. Nothing is said when the press changed nothing.
+		/// </summary>
+		/// <param name="button">The option's pick button, which Enter clicks.</param>
+		/// <param name="slot">The option's slot, which the game hides when it is not used.</param>
+		/// <param name="shown">Whether the popup is still up.</param>
+		/// <param name="offer">Everything on offer, as text, to tell that the game moved on to
+		/// another pick. (This slot alone will not do: the next pick may put the same option in
+		/// it.) Null for a popup that always closes on a pick.</param>
+		/// <param name="name">The option's name.</param>
+		/// <param name="line">The option as it is read on arrival.</param>
+		/// <param name="first">The control of the first option now shown, for the popups whose
+		/// next pick can have fewer options: when this slot is gone focus moves there, and it is
+		/// read after the result.</param>
+		public static NodeVtable WithPick(this NodeVtable node, Component button, Component slot, Func<bool> shown, Func<string> offer,
+			Func<string> name, Func<string> line, Func<Component> first = null)
+			=> node.Pressing(button).WithPick(slot, shown, offer, name, line, first);
+
+		/// <summary>The same on a node whose Enter already presses the option's button.</summary>
+		public static NodeVtable WithPick(this NodeVtable node, Component slot, Func<bool> shown, Func<string> offer,
+			Func<string> name, Func<string> line, Func<Component> first = null) {
+			var press = node.OnActivate;
+			bool pressed = false;
+			string was = null;
+			string picked = null;
+			node.OnActivate = () => {
+				was = offer?.Invoke();
+				picked = name();
+				_refusedFrame = -1;
+				press?.Invoke();
+				pressed = press != null && !Refused;
+				if (pressed && first != null && shown() && !GraphBuilderControls.Shown(slot)) {
+					var next = first();
+					if (next != null) Navigation.FocusNode(Id(next));
+				}
+			};
+			node.StateText = () => {
+				if (!pressed) return null;
+				if (!shown() || !GraphBuilderControls.Shown(slot)) return Loc.T("common.pick.picked", new { name = picked });
+				if (offer == null || offer() == was) return null;
+				return Loc.T("common.pick.picked_next", new { name = picked, next = line() });
+			};
+			return node;
+		}
+
 		/// <summary>Make Backspace right-click a control (for a right click the factory cannot see:
 		/// a second control that stands for it, or a handler outside MultiButton).</summary>
 		public static NodeVtable WithRightClick(this NodeVtable node, Component control) {
