@@ -32,6 +32,7 @@ namespace ATSAccessibility.Dev {
 			public readonly Queue<KeyboardState> Steps = new Queue<KeyboardState>();
 			public readonly Queue<char> Chars = new Queue<char>(); // one per step; '\0' = none
 			public int Wait;
+			public volatile bool Cancelled;
 			public readonly ManualResetEventSlim Done = new ManualResetEventSlim(false);
 		}
 
@@ -78,6 +79,11 @@ namespace ATSAccessibility.Dev {
 			}
 			var keyboard = Keyboard.current;
 			if (keyboard == null) { Finish(job); return; }
+			if (job.Cancelled) {
+				InputSystem.QueueStateEvent(keyboard, new KeyboardState()); // nothing stays held down
+				Finish(job);
+				return;
+			}
 			if (job.Wait > 0) { job.Wait--; return; }
 			if (job.Steps.Count == 0) { Finish(job); return; }
 			InputSystem.QueueStateEvent(keyboard, job.Steps.Dequeue());
@@ -125,7 +131,12 @@ namespace ATSAccessibility.Dev {
 
 			long cursor = DevServer.Instance.SpeechCursor;
 			lock (_keyJobs) _keyJobs.Enqueue(job);
-			if (!job.Done.Wait(30000)) return "[timeout] the keys were not all pressed within 30s\n";
+			if (!job.Done.Wait(30000)) {
+				// Drop what is left, so the rest of the keys are not pressed later, out of the blue.
+				job.Cancelled = true; // the tick releases the keys and drops the job
+				return "[timeout] the keys were not all pressed within 30s; the rest were cancelled\n";
+			}
+			job.Done.Dispose();
 			return "pressed: " + pressed.ToString().TrimEnd() + "\n" + DevServer.Instance.SpokenSince(cursor, 200);
 		}
 
