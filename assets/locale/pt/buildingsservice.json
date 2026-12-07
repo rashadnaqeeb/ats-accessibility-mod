@@ -15,7 +15,7 @@
   "buildingsservice.poro.change": "Trocar material",
   "buildingsservice.bait.mode": "Modo de isca",
   "buildingsservice.goods.minimum_value": "reserva {amount}",
-  "buildingsservice.goods.keep": "Usar reserva",
+  "buildingsservice.goods.keep": "Manter reserva",
   "buildingsservice.goods.tracked": "rastreado",
   "buildingsservice.view.clear": "Limpar busca",
   "buildingsservice.effect.inactive": "inativo",

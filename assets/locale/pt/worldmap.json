@@ -46,7 +46,7 @@
   "worldmap.embark.deed": "Feito: {name}",
   "worldmap.embark.caravan": "Caravana {number}",
   "worldmap.embark.caravan_locked": "Caravana bloqueada",
-  "worldmap.embark.unknown_species": "{count} de espécie desconhecida",
+  "worldmap.embark.unknown_species": "espécies desconhecidas: {count}",
   "worldmap.embark.bonus_limit": {
     "one": "No máximo {count} bônus",
     "other": "No máximo {count} bônus"

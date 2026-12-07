@@ -3,7 +3,7 @@
   "speech.voice": "Voz",
   "speech.voice.auto": "Automático (seu leitor de tela, ou a voz padrão)",
   "speech.voice.category_auto": "{category}: padrão",
-  "speech.voice.not_running": "{voice} (fora de execução)",
+  "speech.voice.not_running": "{voice} (não está em execução)",
   "speech.voice.unknown": "Voz desconhecida",
   "speech.voice.none": "nenhuma voz",
   "speech.category.screen_readers": "Leitores de tela",

@@ -45,7 +45,7 @@
   "tooltips.building.cannot_produce": "{recipe}, impossível produzir",
   "tooltips.building.new_products": "novidade: {products}",
   "tooltips.building.places": "Vagas",
-  "tooltips.building.needs": "Necessidades cumpridas",
+  "tooltips.building.needs": "Necessidades que cumpre",
   "tooltips.building.effect": "Efeito: {effect}",
   "tooltips.building.effect_workers": "Efeito: {effect}, trabalhadores necessários: {workers}",
   "tooltips.building.upgrade": "Melhoria {level}",

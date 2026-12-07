@@ -1807,6 +1807,18 @@
     "one": "{count} Espreitador",
     "other": "{count} Espreitadores"
   },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "one": "{count} Mercador Ambulante - Eremita",
+    "other": "{count} Mercadores Ambulantes - Eremita"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "one": "{count} Mercador Ambulante - Vidente",
+    "other": "{count} Mercadores Ambulantes - Vidente"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "one": "{count} Mercador Ambulante - Xamã",
+    "other": "{count} Mercadores Ambulantes - Xamã"
+  },
   "plurals.relic.Black Treasure Stag": {
     "one": "{count} Cervo Tesouro Preto",
     "other": "{count} Cervos Tesouro Pretos"

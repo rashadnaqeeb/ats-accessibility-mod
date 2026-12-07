@@ -9,6 +9,7 @@
   "buildings.section.active_effects": "Efeitos ativos",
   "buildings.section.statistics": "Estatísticas",
   "buildings.status.construction": "em construção",
+  "buildings.status.pause": "Modo inativo",
   "buildings.status.previous": "Construção anterior",
   "buildings.status.next": "Próxima construção",
   "buildings.construction.progress": "Progresso",
@@ -40,7 +41,7 @@
   "buildings.rainpunk.blight": "Podripraga: {percent}%",
   "buildings.blight.fuel": "{goods} no Armazém, {cysts}",
   "buildings.farm.build": "Construir {building}",
-  "buildings.rainpunk.asked": "ajustado em {level}",
+  "buildings.rainpunk.asked": "ajustado para {level}",
   "buildings.rainpunk.stopped": "Motores parados",
   "buildings.upgrade.done": "Melhoria feita"
 }
