@@ -79,15 +79,22 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// </summary>
 	public sealed class SeasonalEffectRenderer: DetailsRenderer {
 		public override bool Handles(object thing) =>
-			thing is SimpleSeasonalEffectModel || thing is ConditionalSeasonalEffectModel || thing is SeasonalEffectState;
+			thing is SimpleSeasonalEffectModel || thing is ConditionalSeasonalEffectModel
+			|| thing is SeasonalEffectState || thing is SeasonalEffect;
 
-		// The model behind any of the three: a state names its model.
+		// The model behind any of them: a settlement's state and a world map field's entry
+		// (name and type) both name their model.
 		private static ISeasonalEffectModel Model(object thing) {
-			if (!(thing is SeasonalEffectState state)) return thing as ISeasonalEffectModel;
+			string name;
+			switch (thing) {
+				case SeasonalEffectState state: name = state.model; break;
+				case SeasonalEffect entry: name = entry.name; break;
+				default: return thing as ISeasonalEffectModel;
+			}
 			var settings = GameData.Settings;
-			if (settings == null) return null;
-			if (settings.ContainsSimpleSeasonalEffect(state.model)) return settings.GetSimpleSeasonalEffect(state.model);
-			if (settings.ContainsConditionalSeasonalEffect(state.model)) return settings.GetConditionalSeasonalEffect(state.model);
+			if (settings == null || string.IsNullOrEmpty(name)) return null;
+			if (settings.ContainsSimpleSeasonalEffect(name)) return settings.GetSimpleSeasonalEffect(name);
+			if (settings.ContainsConditionalSeasonalEffect(name)) return settings.GetConditionalSeasonalEffect(name);
 			return null;
 		}
 
