@@ -132,14 +132,22 @@ namespace ATSAccessibility
             string following = RichTextTag.Replace(source.Substring(from, end - from), "").TrimStart();
             if (following.Length > NameLookahead + name.Length) following = following.Substring(0, NameLookahead + name.Length);
 
-            int at = following.IndexOf(name, System.StringComparison.OrdinalIgnoreCase);
+            return SaysName(following, name);
+        }
+
+        /// <summary>Whether a text says a name as whole words, ignoring case ("Wood" is not said
+        /// by "Woodcutters").</summary>
+        public static bool SaysName(string text, string name)
+        {
+            if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(name)) return false;
+            int at = text.IndexOf(name, System.StringComparison.OrdinalIgnoreCase);
             while (at >= 0)
             {
-                bool startsWord = at == 0 || !char.IsLetterOrDigit(following[at - 1]);
+                bool startsWord = at == 0 || !char.IsLetterOrDigit(text[at - 1]);
                 int after = at + name.Length;
-                bool endsWord = after >= following.Length || !char.IsLetterOrDigit(following[after]);
+                bool endsWord = after >= text.Length || !char.IsLetterOrDigit(text[after]);
                 if (startsWord && endsWord) return true;
-                at = following.IndexOf(name, at + 1, System.StringComparison.OrdinalIgnoreCase);
+                at = text.IndexOf(name, at + 1, System.StringComparison.OrdinalIgnoreCase);
             }
             return false;
         }

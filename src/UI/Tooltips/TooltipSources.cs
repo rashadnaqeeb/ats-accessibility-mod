@@ -98,6 +98,9 @@ namespace ATSAccessibility.UI.Tooltips {
 			Show<BuildButtonTooltip>(t => t.model);
 			Show<RaceSlotTooltip>(t => t.race);
 			Show<EffectTooltip>(t => t.model);
+			// A good's tooltip, unless the trigger replaced its texts with something else's.
+			Show<GoodTooltip>(t => t.model != null && t.nameText.text == t.model.displayName.Text
+				? (object)(t.amount > 1 ? new Good(t.model.Name, t.amount) : (object)t.model) : null);
 			Show<PerkTooltip>(t => t.model == null ? null : t.state == null ? (object)t.model : new PerkDetails(t.model, t.state));
 		}
 

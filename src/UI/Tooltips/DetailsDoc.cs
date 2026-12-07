@@ -20,12 +20,20 @@ namespace ATSAccessibility.UI.Tooltips {
 	/// <summary>One line of a details page. <see cref="Text"/> is as the game or the string tables
 	/// gave it, markup intact; it is cleaned when spoken.</summary>
 	public sealed class DetailLine {
-		public string Text;
+		private string _text;
+		private string _spoken;
+
+		public string Text {
+			get => _text;
+			set { _text = value; _spoken = null; }
+		}
+
 		public bool Heading;
 		public readonly List<DetailLink> Links = new List<DetailLink>();
 
-		/// <summary>The line as it is spoken.</summary>
-		public string Spoken => TextUtil.StripRichText(Text);
+		/// <summary>The line as it is spoken: cleaned, and with the game's mouse hints turned
+		/// into the keys that do the same here.</summary>
+		public string Spoken => _spoken ?? (_spoken = InputHints.Rewrite(TextUtil.StripRichText(_text)) ?? "");
 	}
 
 	/// <summary>
@@ -63,17 +71,27 @@ namespace ATSAccessibility.UI.Tooltips {
 		}
 
 		/// <summary>Prose from the game (a description): one line per paragraph, each linking the
-		/// things its icons name.</summary>
-		public DetailsDoc Text(string raw) {
-			foreach (string paragraph in TextUtil.Paragraphs(raw)) Line(paragraph);
+		/// things its icons name. <paramref name="named"/> are things the prose may name in
+		/// words (the buildings a good's description lists): each paragraph links those it
+		/// says.</summary>
+		public DetailsDoc Text(string raw, IEnumerable<object> named = null) {
+			foreach (string paragraph in TextUtil.Paragraphs(raw)) {
+				// The game separates the items of a list it breaks over lines with commas.
+				string line = paragraph.EndsWith(",") ? paragraph.Substring(0, paragraph.Length - 1) : paragraph;
+				int before = Lines.Count;
+				Line(line);
+				if (named == null || Lines.Count == before) continue;
+				var added = Lines[Lines.Count - 1];
+				foreach (object thing in named)
+					if (TextUtil.SaysName(added.Spoken, Details.NameOf(thing))) AddLink(added, thing);
+			}
 			return this;
 		}
 
 		private void Add(string text, bool heading, object[] things) {
-			string spoken = TextUtil.StripRichText(text);
-			if (string.IsNullOrWhiteSpace(spoken)) return;
-			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == spoken) return;
 			var line = new DetailLine { Text = text, Heading = heading };
+			if (string.IsNullOrWhiteSpace(line.Spoken)) return;
+			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == line.Spoken) return;
 			if (things != null)
 				foreach (object thing in things) AddLink(line, thing);
 			foreach (object thing in TextLinks.In(text)) AddLink(line, thing);

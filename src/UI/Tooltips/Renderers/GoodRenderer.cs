@@ -7,8 +7,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>
 	/// A good, from a <see cref="GoodModel"/>, a <see cref="Good"/> (name and amount) or a
 	/// <see cref="GoodRef"/>. What the game's GoodTooltip shows (name, description, category,
-	/// amount in storage, trade value), then where it is made, what it is made into and who needs
-	/// it, each a link.
+	/// amount in storage, trade value), with the buildings and species the description names as
+	/// links, then the goods it is made into.
 	/// </summary>
 	public sealed class GoodRenderer: DetailsRenderer {
 		public override bool Handles(object thing) => thing is GoodModel || thing is Good || thing is GoodRef;
@@ -42,7 +42,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var model = Model(thing, out _);
 			if (model == null) return;
 
-			doc.Text(model.Description);
+			// The description lists where the good is made, where it is used up and who needs
+			// it, in words: those lines link to the buildings and species they name.
+			var named = new List<object>();
+			foreach (var building in MB.StaticRecipesService.GetSourcesFor(model.Name)) named.Add(building);
+			foreach (var building in MB.StaticRecipesService.GetInstitutionsSinksFor(model.Name)) named.Add(building);
+			foreach (var race in MB.StaticRecipesService.GetRacesWithNeedFor(model.Name)) named.Add(race);
+			doc.Text(model.Description, named);
 			if (model.category != null)
 				doc.Fact(Loc.T("tooltips.good.category"), model.category.displayName.Text);
 
@@ -56,26 +62,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					value = GameMB.TradeService.GetBuyValueInCurrency(model).ToString("n2"), currency }));
 			}
 
-			// Where it is made: the buildings the game itself lists in the description, as links.
-			foreach (var building in MB.StaticRecipesService.GetSourcesFor(model.Name)) {
-				if (!model.ShouldShowAsSource(building)) continue;
-				var grade = building.GetGradeOf(model);
-				string name = building.displayName.Text;
-				doc.Line(grade != null
-					? Loc.T("tooltips.good.made_in_grade", new { building = name, grade = Icons.Stars(grade.level) })
-					: Loc.T("tooltips.good.made_in", new { building = name }), building);
-			}
-
 			var products = MadeInto(model);
 			if (products.Count > 0)
 				doc.Line(Loc.T("tooltips.good.used_for", new { goods = Names(products) }), products.ToArray());
-
-			var races = MB.StaticRecipesService.GetRacesWithNeedFor(model.Name);
-			if (races.Count > 0) {
-				var needing = new List<object>();
-				foreach (var race in races) needing.Add(race);
-				doc.Line(Loc.T("tooltips.good.needed_by", new { species = Names(needing) }), needing.ToArray());
-			}
 		}
 
 		// The goods a workshop makes from this one, in the game's own order of workshops.
