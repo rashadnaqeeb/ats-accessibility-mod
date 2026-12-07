@@ -14,6 +14,7 @@ using Eremite.Buildings.UI.Shrines;
 using Eremite.Characters.Villagers;
 using Eremite.Model;
 using Eremite.View.HUD;
+using TMPro;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.BuildingsService {
@@ -30,8 +31,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 			BuildingSections.For<HousePanel>((sections, panel) => {
 				sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
-				// The game's header counts them: "Residents: 2/3".
-				sections.Add("residents", BuildingSections.Order.Recipes, null, b => Residents(b, panel), Parent(panel.residentsText));
+				sections.Add("residents", BuildingSections.Order.Recipes, null, b => Residents(b, panel));
 			});
 
 			BuildingSections.For<ShrinePanel>((sections, panel) =>
@@ -58,7 +58,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes",
 					b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
 				sections.Add("bait", BuildingSections.Order.Recipes + 40, "buildingsservice.section.bait", b => Bait(b, panel.baitPanel), panel.baitPanel);
-				sections.Add("lakes", BuildingSections.Order.Recipes + 20, "buildingsservice.section.lakes", b => Lakes(b, panel.nearbyLakesPanel), panel.nearbyLakesPanel);
+				sections.Add("lakes", BuildingSections.Order.Recipes + 20, null, b => Lakes(b, panel.nearbyLakesPanel));
 			});
 		}
 
@@ -76,15 +76,26 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			return trigger != null ? Details.OfControl(trigger) : null;
 		}
 
+		/// <summary>A part's header as a line of its own, with the part's explanation on Space, for
+		/// a section whose other lines all have details of their own.</summary>
+		internal static void Header(GraphBuilder b, Component part, string path) {
+			var header = part.transform.Find(path);
+			if (header != null) b.Text(header.GetComponent<TMP_Text>()).WithDetails(Help(part));
+		}
+
 		private static string Percent(float value) => MB.TextsService.GetPercentage(value);
 
 		// ---- house ----
 
-		// One line per place: who lives there, or empty, or locked. Enter is the round button,
+		// The game's count of them, "Residents 2/2", with its explanation of the places' button on
+		// Space (on a resident Space is the resident's page). Then one line per place: who lives there, or empty, or locked. Enter is the round button,
 		// which locks or unlocks one place of the house, always the last (a resident without a
 		// place moves out), so the answer ends with the game's own count. Beside a resident with work is
 		// the button that goes to the workplace.
 		private static void Residents(GraphBuilder b, HousePanel panel) {
+			var first = panel.slots.FirstOrDefault(GraphBuilderControls.Shown);
+			if (first == null) return;
+			b.Text(panel.residentsText).WithDetails(Details.OfControl(first.mainButtonTrigger));
 			foreach (var place in panel.slots) {
 				if (!GraphBuilderControls.Shown(place)) continue;
 				var slot = place;
@@ -122,7 +133,9 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				foreach (var effect in tier.slots)
 					// The game draws a blend over a used-up tier, which takes the clicks.
 					HoldEffect(b, effect.button, effect.slot, () => tier.CanBeUsed(),
-						() => tier.model.charges > 0 ? GameData.Text("GameUI_ShrinePanel_ChargesLeft", tier.state.chargesLeft) : null);
+						() => tier.model.charges > 0 ? GameData.Text("GameUI_ShrinePanel_ChargesLeft", tier.state.chargesLeft)
+							// No limit: the state counts the uses all the same.
+							: tier.state.chargesLeft < tier.model.charges ? Loc.T("buildingsservice.shrine.used", new { count = tier.model.charges - tier.state.chargesLeft }) : null);
 				b.PopContext();
 			}
 		}
@@ -177,10 +190,10 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			b.EndGroup();
 		}
 
-		// The species of this settlement that have a need.
+		// The species of this settlement that have a need. The game hides the ones yet to arrive.
 		private static string SpeciesWith(NeedModel need) {
 			var names = new List<string>();
-			foreach (var race in GameMB.RacesService.Races)
+			foreach (var race in GameMB.RacesService.ReaveledRaces)
 				if (race.HasNeed(need)) names.Add(race.pluralName.Text);
 			return names.Count == 0 ? Loc.T("common.pick.none") : string.Join(", ", names);
 		}
@@ -198,9 +211,9 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void WorkerEffect(GraphBuilder b, InstitutionEffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			b.Line(slot, "effect", () => Spoken.Effect(slot.model.effect))
-				.WithValue(() => slot.institution != null && slot.institution.CountWorkers() >= slot.model.minWorkers
-					? Loc.T("buildingsservice.effect.active")
-					: Loc.T("buildingsservice.effect.workers", new { workers = slot.model.minWorkers }))
+				.WithValue(() => Loc.T("buildingsservice.effect.workers", new { workers = slot.model.minWorkers }), live: false)
+				.WithValue(() => Loc.T(slot.institution != null && slot.institution.CountWorkers() >= slot.model.minWorkers
+					? "buildingsservice.effect.active" : "buildingsservice.effect.inactive"))
 				.WithDetails(Details.Of(() => slot.model.effect));
 		}
 
@@ -266,6 +279,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// The lakes in reach. Enter moves the camera to one and opens its panel.
 		private static void Lakes(GraphBuilder b, NearbyLakesPanel panel) {
 			if (!GraphBuilderControls.Shown(panel)) return;
+			Header(b, panel, "Header");
 			bool any = false;
 			foreach (var shown in panel.slots) {
 				if (!GraphBuilderControls.Shown(shown) || shown.lake == null) continue;
@@ -276,7 +290,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 						.WithValue(() => slot.counter.text, live: false)
 						.WithDetails(Details.Of(() => slot.lake)));
 			}
-			if (!any) b.Line(panel, "none", () => Loc.T("common.pick.none")).WithDetails(Help(panel));
+			if (!any) b.Line(panel, "none", () => Loc.T("common.pick.none"));
 		}
 	}
 }

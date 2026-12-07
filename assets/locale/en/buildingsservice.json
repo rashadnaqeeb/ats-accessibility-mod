@@ -3,11 +3,9 @@
 	"buildingsservice.section.happiness": "Happiness",
 	"buildingsservice.section.needs": "Needs",
 	"buildingsservice.section.bait": "Bait",
-	"buildingsservice.section.lakes": "Nearby Ponds",
 	"buildingsservice.section.goods": "Goods",
 	"buildingsservice.section.view": "View",
 	"buildingsservice.section.haulers": "Haulers",
-	"buildingsservice.section.abilities": "Abilities",
 	"buildingsservice.house.locked": "Locked",
 	"buildingsservice.house.workplace": "Workplace",
 	"buildingsservice.service.free": "Uses no goods",
@@ -22,5 +20,7 @@
 	"buildingsservice.goods.minimum_value": "reserve {amount}",
 	"buildingsservice.goods.keep": "Reserve in use",
 	"buildingsservice.goods.tracked": "tracked",
-	"buildingsservice.view.clear": "Clear search"
+	"buildingsservice.view.clear": "Clear search",
+	"buildingsservice.effect.inactive": "inactive",
+	"buildingsservice.shrine.used": "used: {count}"
 }

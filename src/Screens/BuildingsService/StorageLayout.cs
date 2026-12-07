@@ -34,7 +34,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			// The panel holds no field for the parts of the tabs below.
 			var town = Shown<TownStatsPanel>(panel);
 			sections.Add("town", BuildingSections.Order.Recipes + 80, "buildings.section.statistics", b => Town(b, town), town);
-			sections.Add("abilities", BuildingSections.Order.Recipes + 60, "buildingsservice.section.abilities", b => Abilities(b, panel));
+			sections.Add("abilities", BuildingSections.Order.Recipes + 60, null, b => Abilities(b, panel));
 		});
 
 		private static T Shown<T>(StoragePanel panel) where T : Component => panel.GetComponentInChildren<T>(false);
@@ -45,7 +45,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// in the game's own order of categories.
 		private static void Goods(GraphBuilder b, StoragePanel panel) {
 			var shown = panel.GetCurrentSlots()
-				.Where(GraphBuilderControls.Shown)
+				// A slot just switched on by a change of view has no good until the panel's next update.
+				.Where(slot => GraphBuilderControls.Shown(slot) && !GoodOf(slot).IsNone())
 				.GroupBy(slot => MB.Settings.GetGood(GoodOf(slot)).category)
 				.OrderBy(group => group.Key.order);
 			foreach (var category in shown) {
@@ -102,7 +103,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void View(GraphBuilder b, StoragePanel panel) {
 			ViewButton(b, panel.listButton, () => !GameMB.StoragePrefsService.IsUsingGrid());
 			ViewButton(b, panel.gridButton, () => GameMB.StoragePrefsService.IsUsingGrid());
-			Search(b, panel.searchBar.inputField, panel.searchBar.clearButton);
+			Search(b, panel.searchBar.inputField, panel.searchBar.clearButton, panel.searchBar.transform.parent);
 		}
 
 		// The game greys out the button of the view in use. That is "selected", not "disabled", and
@@ -114,8 +115,9 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			node.OnActivate = () => { if (!picked()) press(); };
 		}
 
-		private static void Search(GraphBuilder b, TMP_InputField field, Component clear) {
-			b.TextField(field);
+		// Space on the search box reads the game's explanation of the part it searches.
+		private static void Search(GraphBuilder b, TMP_InputField field, Component clear, Component part) {
+			b.TextField(field).WithDetails(ServiceLayouts.Help(part));
 			b.Button(clear, () => Loc.T("buildingsservice.view.clear")).WithResult(() => Loc.T("common.search.cleared"));
 		}
 
@@ -140,7 +142,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 					if (value != null) b.Line(value, () => BuildingNodes.Fact(value.label.text, value.value.text));
 				}
 			if (open) b.PopContext();
-			Search(b, town.searchBar.inputField, town.searchBar.clearButton);
+			Search(b, town.searchBar.inputField, town.searchBar.clearButton, town);
 		}
 
 		// ---- haulers ----
@@ -172,6 +174,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void Abilities(GraphBuilder b, StoragePanel panel) {
 			var abilities = Shown<CycleAbilitiesPanel>(panel);
 			if (abilities == null) return;
+			ServiceLayouts.Header(b, abilities, "BG/Header");
 			foreach (var shown in abilities.slots) {
 				if (!GraphBuilderControls.Shown(shown) || shown.state == null) continue;
 				var slot = shown;
