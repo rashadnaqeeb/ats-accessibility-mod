@@ -73,7 +73,10 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - Never speak from a hook with `Tts`. `Say` is the only way out, so every event queues and has a switch.
 - Use the game's wording when it has one. The texts of its alerts are in `MB.Settings.monitorsConfig`; `SettlementEvents.GameText(key, args)` fills one in.
 - Do not announce what a screen says. If the game opens a popup, the popup's screen is the announcement.
-- If the game also raises an alert or publishes news for your event, the player would hear it twice. Tell E1: the alert or the news item is then left out in `GameFeeds` (see `Announce` and `SaidByItsOwnEvent`).
+- If the game also raises an alert or publishes news for your event, the player would hear it twice. Tell E1, who pairs them in `GameFeeds`:
+  - an alert: the event calls `GameFeeds.Said(itsEvent)` when it speaks and is named in `OwnerOf`; the alert is then left out, or spoken under the event's switch when the event has not spoken (a save loaded in that state);
+  - news the game publishes just before raising the event: the handler takes it with `GameFeeds.TakeNewsOfThisFrame()` and says the game's text itself;
+  - news the game publishes at another moment: `SaidByItsOwnEvent`.
 - A hook that throws while subscribing loses only its own event, and is logged. A handler that throws is logged once.
 - State lives in the hook's local variables, so it starts fresh with each settlement and nothing survives a reload.
 
