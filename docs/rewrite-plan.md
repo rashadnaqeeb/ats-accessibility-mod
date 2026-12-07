@@ -169,3 +169,10 @@ For each report: read it, check the diff stays within the owned files, merge, bu
 - 2026-12-07, owner: no catch-all reader, but popups need no dedicated screen each: generic handling for families as WOTR does, or screens of a few lines. K1 and K2 told. K1's report will list every popup class and its screen; hand each uncovered one to a wave 3 or 4 thread, and have R1 check the list is fully covered.
 - The scripts in `tools/rig/` are not executable in git; run them with `sh`, or fix the mode at the next merge.
 - T1 ready 2026-12-07: unlocked profile (level 20, all deeds, tutorials done) beside the owner's progress; snapshots for fresh settlement, mid-game with trader, picks waiting, storm, dangerous glade, orders waiting, world map, cycle end; reload in about 8 seconds. Not tried yet: losing a settlement, ironman, daily and custom games, debug modes; the resolve popup did not open on request.
+- K3 merged 2026-12-07 (both maps passed by T1 twice). Its thread stays open for one task: switch the details key to K2's `Details.Open` once K2 is in `rewrite`; tell it then, settle it after.
+  - Left for S2: tree marking and lake fish on Enter, highlighted relics in glade readouts. Left for W1: H, M, L, R, S, T, Ctrl+E, F1 on the world map.
+  - Until S1 and W1 screens exist, map keys stay live under building panels, the embark screen and the capital.
+  - Shortcuts into a named HUD stop need K1's `FocusStop` fix.
+  - Not tested: ore, glade contents with glade info, physical keys.
+  - For L1: plurals pick one of two strings by count, wrong for Russian and Polish. Needs plural forms in the localization layer before translating.
+  - Open with the owner: hex direction names are the old mod's and sit 30 degrees off the screen ("east" is up-right). Kept as today until the owner says otherwise.
