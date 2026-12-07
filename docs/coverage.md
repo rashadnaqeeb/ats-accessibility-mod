@@ -120,7 +120,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
   - SpringPanel: S2, open
   - LakePanel: S2, open
 - EmbarkScreen with BuildingsPickScreen and TownNamePanel: W1, open
-- Shared widgets that take over the pointer (GoodSlider, GoodsMenu, IngredientsMenu, RadialMenu and subclasses, SimpleStorageGoodSlotTooltip, BuildingsListTooltip, BuildingsSmallListTooltip): K1, open
+- Shared widgets that take over the pointer (GoodsMenu, IngredientsMenu, every RadialMenu, GoodSlider, SimpleStorageGoodSlotTooltip, BuildingsSmallListTooltip), in `src/Screens/Common/PickerScreens.cs`: K1, done. BuildingsListTooltip is never used by the game.
 - TutorialTooltip and the tutorial overlays: E2, open
 - Intro scene: E2, open
 - Ironman end cutscene: W2, open

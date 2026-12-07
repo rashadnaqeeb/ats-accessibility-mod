@@ -199,3 +199,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K2 follow-ups merged at 2910c6a. Also a newcomers group renderer and order line helpers for S4 (T1 check queued). K2 stays open while the pilots send it requests; settle when S4 reports.
 - Real copy refreshed 2026-12-07 with the Release build of `rewrite` at c572770 (wave 2 milestone: options, menus, both maps, details, hex keys, Left and Right adjust).
 - K2 fully tested and settled 2026-12-07; message it for a missing renderer or fact.
+- K1 merged again (widgets passed by T1; shared reference ids and `b.Choice` for S1). Three small checks still queued with T1. K1 stays open as keeper of the UI core while screen threads run.
