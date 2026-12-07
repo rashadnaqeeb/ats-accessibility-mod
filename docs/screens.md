@@ -76,7 +76,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 - `Layer`: `Layers.Panel` by default. Use `Layers.Overlay` for something the game shows over popups.
 - `Resolve`: override it instead of `Locate` when the game swaps the view object and holds the current one in a cheap place, and read that place every frame: `protected override BuildingPanel Resolve() => PreviewPanel.currentPreview as BuildingPanel;` (`Locate` must still be written; return the same thing.)
 - A view can stay up while the game runs a map mode started from it (moving a building, picking a place on the map). The map needs the keyboard then, so `IsShown` must answer false while the mode runs (`GameMB.ModeService`): the screen stands aside, the map screen under it has the keys, and the screen comes back when the mode ends.
-- `Subject`: when one view serves many things in turn (a building panel moved on by "next building"), return the game's object it is showing now. When that object changes the screen starts afresh: its name is spoken again and focus goes back to the top.
+- `Subject`: when one view serves many things in turn (a building panel moved on by "next building"), return the game's object it is showing now. When that object changes the screen starts afresh in place: its name is spoken again and focus goes back to the top, and the screen under it is not read in between.
 
 ## Declaring content
 
