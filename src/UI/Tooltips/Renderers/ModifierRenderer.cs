@@ -46,10 +46,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					return;
 				}
 				string description = goal.Description;
-				if (MB.GoalsService.IsCompleted(goal))
-					doc.Line(Loc.T("tooltips.modifier.goal_completed", new { goal = description }));
-				else
-					doc.Text(description);
+				doc.Text(description);
+				if (MB.GoalsService.IsCompleted(goal)) doc.Line(Loc.T("tooltips.modifier.goal_completed"));
 			} catch (Exception e) {
 				Main.Log?.Error("[details] goal of " + model.Name + " threw: " + e.Message);
 			}
@@ -166,8 +164,12 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (var condition in conditions) {
 				if (condition == null || condition.category == null) continue;
 				var affectedRaces = new List<RaceModel>();
-				foreach (var race in races)
-					if (race != null && race.HaveNeedFromCategory(condition.category)) affectedRaces.Add(race);
+				foreach (var race in races) {
+					if (race == null || !race.HaveNeedFromCategory(condition.category)) continue;
+					// In a settlement only its own species count, as in the game's tooltip.
+					if (live && !GameMB.RacesService.HasRace(race)) continue;
+					affectedRaces.Add(race);
+				}
 				if (affectedRaces.Count == 0) continue;
 				var names = new List<string>();
 				var links = new List<object>();

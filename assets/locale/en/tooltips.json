@@ -68,7 +68,7 @@
 	"tooltips.effect.concerns": "Concerns",
 	"tooltips.effect.includes": "Includes",
 	"tooltips.modifier.reward": "Reward",
-	"tooltips.modifier.goal_completed": "{goal}, completed",
+	"tooltips.modifier.goal_completed": "Goal completed",
 	"tooltips.modifier.active": "Active",
 	"tooltips.modifier.inactive": "Not active",
 	"tooltips.modifier.condition": "{category} x{amount}: {species}",

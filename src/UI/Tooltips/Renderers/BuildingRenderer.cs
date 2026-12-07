@@ -140,7 +140,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		// The game's "Specialization:" header with the tags it draws as icons: for a model the
 		// fixed ones, for a live building the ones active now.
-		private static void Specializations(BuildingModel model, Building building, DetailsDoc doc) {
+		internal static void Specializations(BuildingModel model, Building building, DetailsDoc doc) {
 			if (model.tags == null) return;
 			var names = new List<string>();
 			foreach (BuildingTagModel tag in model.tags) {

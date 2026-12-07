@@ -22,6 +22,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			RelicText.DifficultyLine(model, difficulty, doc);
 			if (model.workplaces != null && model.workplaces.Length > 0)
 				doc.Fact(Loc.T("tooltips.relic.workplaces"), model.workplaces.Length.ToString());
+			BuildingRenderer.Specializations(model, null, doc);
 
 			Threats(model, difficulty, doc);
 
@@ -135,6 +136,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			else doc.Line(Loc.T("tooltips.relic.not_started"));
 			if (model.workplaces != null && model.workplaces.Length > 0)
 				doc.Line(Loc.T("tooltips.relic.workers", new { count = relic.CountWorkers(), total = model.workplaces.Length }));
+			BuildingRenderer.Specializations(model, relic, doc);
 
 			int rewardSets = !model.hasDynamicRewards && state.rewardsSets != null ? state.rewardsSets.Length : 0;
 			int count = Mathf.Max(hasDecisions ? decisions.Length : 0, rewardSets);
@@ -342,13 +344,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		/// <summary>The decision's label and its tag, as <see cref="Relic.GetDecisionLabel"/>
-		/// writes them (the tag is an icon, named when spoken). A decision with neither is
+		/// writes them. The tag is an icon there; spoken it is its name, in brackets so it does
+		/// not run into the label ("Burn Down (Loyalty)"). A decision with neither is
 		/// numbered.</summary>
 		internal static string DecisionLabel(RelicDecision decision, int index) {
 			string label = null;
 			if (decision != null) {
 				label = decision.label != null ? decision.label.displayName.Text : "";
-				if (decision.decisionTag != null) label += " " + decision.decisionTag.GetTextIcon();
+				if (decision.decisionTag != null) label += " (" + decision.decisionTag.GetTextIcon() + ")";
 			}
 			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(label))
 				? Loc.T("tooltips.relic.decision_number", new { number = index + 1 })

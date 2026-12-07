@@ -104,8 +104,11 @@ namespace ATSAccessibility.UI.Tooltips {
 				if (given.Thing != null) line.Links.Add(given);
 				return;
 			}
+			// One link per thing, and per name: an effect that gives a good is named like the good,
+			// and the first of the two is the one the line is about.
+			string name = Details.NameOf(thing);
 			foreach (var link in line.Links)
-				if (Equals(link.Thing, thing)) return;
+				if (Equals(link.Thing, thing) || (name != null && link.Label == name)) return;
 			line.Links.Add(new DetailLink(thing));
 		}
 	}

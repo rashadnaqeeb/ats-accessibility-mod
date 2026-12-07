@@ -96,7 +96,8 @@ namespace ATSAccessibility.UI.Tooltips {
 			var renderer = DetailsRenderers.For(thing);
 			if (renderer == null) return null;
 			try {
-				return TextUtil.StripRichText(renderer.Name(thing));
+				string name = TextUtil.StripRichText(renderer.Name(thing));
+				return GameData.IsMissing(name) ? null : name;
 			} catch (Exception e) {
 				Main.Log?.Error("[details] name of " + thing.GetType().Name + " threw: " + e);
 				return null;

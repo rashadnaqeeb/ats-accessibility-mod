@@ -160,7 +160,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				string name = TextUtil.StripRichText(Try(() => nested.DisplayName));
 				// Most nested effects are parts of the description above and carry the parent's
 				// name or none.
-				if (string.IsNullOrWhiteSpace(name) || name == own || said.Contains(name)) continue;
+				if (GameData.IsMissing(name) || name == own || said.Contains(name)) continue;
 				said.Add(name);
 				doc.Fact(Loc.T("tooltips.effect.includes"), name, nested);
 			}
