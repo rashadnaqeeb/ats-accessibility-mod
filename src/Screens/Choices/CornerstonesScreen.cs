@@ -1,0 +1,90 @@
+using System.Collections.Generic;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using Eremite.View.HUD;
+using Eremite.View.Popups.CornerstonesLimitPick;
+
+namespace ATSAccessibility.Screens.Choices {
+	/// <summary>
+	/// The cornerstone pick (the game's RewardPickPopup). Two Tab stops: the cornerstones on
+	/// offer, then Reroll, the extra option, Skip with what skipping pays, the Twitch poll and
+	/// Close.
+	///
+	/// A cornerstone reads as its name and the card's own description; Space gives the effect's
+	/// page. Picking one at the cornerstone limit opens the game's popup for removing one first
+	/// (<see cref="CornerstonesLimitScreen"/>).
+	/// </summary>
+	public sealed class CornerstonesScreen: PopupScreen<RewardPickPopup> {
+		public CornerstonesScreen() : base(titleKey: "choices.cornerstones.title", close: p => p.closeButton) { }
+
+		protected override void Build(GraphBuilder b, RewardPickPopup popup) {
+			b.BeginStop("options");
+			// Who offers the cornerstones, and what they say.
+			b.Line("choices:cornerstones:dialogue", () => ChoiceParts.Join(new[] { popup.nameText.text, popup.dialogueText.text }));
+			bool first = true;
+			foreach (var slot in popup.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				if (first) b.SetStart(ControlNodes.Id(slot.button));
+				first = false;
+				b.Button(slot.button, () => slot.nameText.text)
+					.WithValue(() => Value(slot))
+					.WithDetails(Details.Of(() => slot.model))
+					.WithPick(slot.button, popup.IsShown, () => slot.model, () => slot.nameText.text, () => Line(slot));
+			}
+
+			b.BeginStop("buttons");
+			b.Button(popup.rerollButton).WithResult(popup.rerollButton, () => Names(popup));
+			b.Button(popup.extendSlot.button, () => Loc.T("choices.extend")).WithPrice(popup.extendSlot.good)
+				.WithResult(popup.extendSlot.button, () => Names(popup));
+			b.Button(popup.skipButton).WithPrice(popup.declineGoodSlot)
+				.WithResult(popup.skipButton, () => popup.IsShown() ? Names(popup) : null);
+			b.Poll(popup.pollPanel);
+			b.Button(popup.closeButton);
+		}
+
+		// The card's description, and its marker for a cornerstone that does not last.
+		private static string Value(RewardPickSlot slot) => ChoiceParts.Join(new[] {
+			slot.desc.text,
+			slot.etherealMarker.activeSelf ? Loc.T("choices.cornerstones.ethereal") : null,
+		});
+
+		private static string Line(RewardPickSlot slot) => ChoiceParts.Join(new[] { slot.nameText.text, Value(slot) });
+
+		// The cornerstones on offer, by name: what a reroll, an extra option or a skip changed.
+		private static string Names(RewardPickPopup popup) {
+			var names = new List<string>();
+			foreach (var slot in popup.slots)
+				if (GraphBuilderControls.Shown(slot)) names.Add(slot.nameText.text);
+			return ChoiceParts.Join(names);
+		}
+	}
+
+	/// <summary>
+	/// The popup the game shows when a cornerstone is picked at the cornerstone limit: the
+	/// cornerstones the settlement has, one of which must go. Enter on one marks it (Enter again
+	/// unmarks it), Confirm removes it and takes the new one, Cancel or Escape goes back to the
+	/// pick with nothing changed.
+	/// </summary>
+	public sealed class CornerstonesLimitScreen: PopupScreen<CornerstonesLimitPickPopup> {
+		public CornerstonesLimitScreen() : base(titleKey: "choices.limit.title", close: p => p.cancelButton) { }
+
+		protected override void Build(GraphBuilder b, CornerstonesLimitPickPopup popup) {
+			b.BeginStop("cornerstones");
+			foreach (var slot in popup.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				var node = GraphNodes.ChoiceOption(() => Details.NameOf(slot.state), () => popup.currentPerk == slot.state, null);
+				node.WithDetails(Details.Of(() => slot.state))
+					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
+				b.AddItem(ControlNodes.Id(slot.button), node);
+			}
+
+			b.BeginStop("buttons");
+			b.Button(popup.confirmButton)
+				.WithValue(() => popup.currentPerk != null ? Details.NameOf(popup.currentPerk) : null)
+				.WithResult(popup.confirmButton, () => Loc.T("choices.limit.removed"));
+			b.Button(popup.cancelButton);
+		}
+	}
+}
