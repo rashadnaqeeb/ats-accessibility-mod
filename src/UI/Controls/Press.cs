@@ -115,7 +115,7 @@ namespace ATSAccessibility.UI.Controls {
 
 		private static ChargedButton _held;
 		private static PointerEventData _heldPointer;
-		private static bool _heldUntilDone; // an injected press has no key to keep down
+		private static bool _heldUntilDone;
 
 		/// <summary>True while a hold started by <see cref="Hold"/> is charging.</summary>
 		public static bool Holding => _held != null;
@@ -123,18 +123,20 @@ namespace ATSAccessibility.UI.Controls {
 		/// <summary>Start holding a ChargedButton (a button the game makes the player hold down,
 		/// about a second, before it acts). The pointer goes down now and stays down while the
 		/// player keeps the press key held; the button fires by itself when charged. Letting go
-		/// early releases the pointer, which cancels the charge as it does for the mouse. Returns
-		/// false when the button cannot be used.</summary>
-		public static bool Hold(ChargedButton button) {
+		/// early releases the pointer, which cancels the charge as it does for the mouse. With
+		/// <paramref name="untilDone"/> the pointer stays down until the button fires, whatever the
+		/// key does. Returns false when the button cannot be used.</summary>
+		public static bool Hold(ChargedButton button, bool untilDone = false) {
 			Release();
 			if (!CanPress(button)) return false;
 			var eventSystem = EventSystem.current;
 			if (eventSystem == null) return false;
 			_held = button;
 			_heldPointer = Pointer(eventSystem, button.gameObject, PointerEventData.InputButton.Left);
-			_heldUntilDone = false;
+			_heldUntilDone = untilDone;
 #if DEBUG
-			_heldUntilDone = ATSAccessibility.Input.InputManager.Injecting;
+			// An injected press has no key to keep down.
+			_heldUntilDone |= ATSAccessibility.Input.InputManager.Injecting;
 #endif
 			ExecuteEvents.Execute(button.gameObject, _heldPointer, ExecuteEvents.pointerDownHandler);
 			ClearSelection(eventSystem);
