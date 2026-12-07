@@ -200,3 +200,9 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Real copy refreshed 2026-12-07 with the Release build of `rewrite` at c572770 (wave 2 milestone: options, menus, both maps, details, hex keys, Left and Right adjust).
 - K2 fully tested and settled 2026-12-07; message it for a missing renderer or fact.
 - K1 merged again (widgets passed by T1; shared reference ids and `b.Choice` for S1). Three small checks still queued with T1. K1 stays open as keeper of the UI core while screen threads run.
+- X1 scanner merged 2026-12-07 (cfd2e20; 314 tests; both maps passed by T1 twice). Owner's key decisions, sent to X1 as a follow-up: no direction limit at all; two custom categories on 0 and Minus (Shift backwards); Equals is the second key beside Home for jumping to the entry; J, U, Y, N freed. Settle X1 after that merge.
+  - For S2: numbered bookmarks are slots 1 to 9 (Shift+0 belongs to the scanner); bookmarks jump through `Scanners.Settlement.JumpCursor` so Backspace returns from them; Backspace is the scanner's return, so tree marking needs another key.
+  - For M1: render the two `ActionSetting`s that open the scanner's category editor, skip `Hidden` settings, and a settings reset clears custom categories.
+  - For K1 (sent when it next has a task): Backspace does not repeat in the scanner's search prompt; Enter on a collapsed group does nothing in mod screens.
+  - Not tested: highlighted relics, reward chases, seal candidates, the beep by ear.
+- K2 small fix merged (an icon is dropped when the text beside it names it in another form).
