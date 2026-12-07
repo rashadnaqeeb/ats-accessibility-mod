@@ -1,7 +1,9 @@
+using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using Eremite.View.HUD;
 using Eremite.View.HUD.Orders;
 
 namespace ATSAccessibility.Screens.Choices {
@@ -33,12 +35,7 @@ namespace ATSAccessibility.Screens.Choices {
 		public override object InitialFocusStop => "orders";
 
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
-			// The window switcher has no field on the popup: it is the content's "Top Menu" child.
-			var menu = popup.content.Find("Top Menu");
-			if (menu != null) {
-				b.BeginStop("windows");
-				Reader(b, popup).Read(menu);
-			}
+			b.Windows<OrdersPopupButton>(popup);
 
 			b.BeginStop("orders");
 			foreach (var slot in popup.slots)
@@ -111,8 +108,16 @@ namespace ATSAccessibility.Screens.Choices {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				if (first) b.SetStart(ControlNodes.Id(slot.pickButton));
 				first = false;
+				if (slot.failedContent.activeSelf) {
+					// The game hides the button and the name of an offer that ran out. The line keeps
+					// the button's identity, so focus stays on the offer when it runs out.
+					b.AddItem(ControlNodes.Id(slot.pickButton), GraphNodes.Text(() => slot.nameText.text)
+						.WithValue(() => Spoken.Texts(slot.failedContent.transform), live: false)
+						.WithDetails(Details.Of(() => slot.pick)));
+					continue;
+				}
 				b.Button(slot.pickButton, () => slot.nameText.text)
-					.WithValue(() => slot.failedContent.activeSelf ? Spoken.Texts(slot.failedContent.transform) : Value(slot), live: false)
+					.WithValue(() => Value(slot), live: false)
 					.WithDetails(Details.Of(() => slot.pick))
 					.WithPick(slot.pickButton, slot, popup.IsShown, null, () => slot.nameText.text, () => slot.nameText.text);
 			}

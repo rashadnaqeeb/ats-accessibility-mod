@@ -142,7 +142,8 @@ namespace ATSAccessibility.Screens.Meta {
 				node.OnAdjust = (sign, large) => {
 					if (!Step(slot, sign, large)) ControlNodes.Refuse();
 				};
-				node.StateText = () => slot.input.text;
+				// Not after Enter, which has just said that the edit began.
+				node.StateText = ControlNodes.Unrefused(() => TextEntry.Active ? null : slot.input.text);
 				return node.WithDetails(Details.Of(() => slot.good));
 			});
 
@@ -158,7 +159,7 @@ namespace ATSAccessibility.Screens.Meta {
 		private static void Modifiers(GraphBuilder b, CustomGameModifiersPanel panel) {
 			Begin(b, "modifiers", panel);
 			b.TextField(panel.searchBar.inputField, () => Loc.T("meta.search"));
-			b.Button(panel.searchBar.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("meta.search.cleared"));
+			b.Button(panel.searchBar.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("common.search.cleared"));
 			foreach (var category in panel.categorySlots) {
 				if (!GraphBuilderControls.Shown(category)) continue;
 				var header = GraphNodes.Group(() => category.label.text);

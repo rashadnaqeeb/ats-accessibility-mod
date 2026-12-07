@@ -206,12 +206,11 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("content");
 			b.Text(waiting.nameText);
 			b.Text(waiting.descText);
-			if (GraphBuilderControls.Shown(waiting.timeText))
-				b.Line("economy:trader:arrives", () => waiting.timeHeaderText.text + " " + waiting.timeText.text);
+			Func<string> arrives = () => waiting.timeHeaderText.text + " " + waiting.timeText.text;
+			if (GraphBuilderControls.Shown(waiting.timeText)) b.Line("economy:trader:arrives", arrives);
 			// Calling the trader costs Impatience (the game's tooltip says so; the button shows only
 			// the number). A refused press says the tooltip's reason; a press that went through,
 			// the new time of arrival.
-			Func<string> arrives = () => waiting.timeHeaderText.text + " " + waiting.timeText.text;
 			b.Button(waiting.forceButton, () => ControlLabels.Of(waiting.forceButton) ?? Loc.T("economy.trader.force"))
 				.WithValue(() => Loc.T("economy.trader.force_price", new { price = waiting.forcePriceText.text }))
 				.WithResult(arrives)

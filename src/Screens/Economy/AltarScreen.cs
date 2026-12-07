@@ -164,9 +164,11 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// ---- skip ----
 
-		private static void Skip(GraphBuilder b, AltarPanel panel) {
+		// A skip uses up a charge as a pick does, so a pick asked for and then cancelled at the
+		// cornerstone limit is forgotten just before the press: OnPop must not say it was made.
+		private void Skip(GraphBuilder b, AltarPanel panel) {
 			b.Button(panel.skipButton, () => ControlLabels.Of(panel.skipButton) ?? Loc.T("economy.altar.skip"))
-				.WithResult(() => Loc.T("economy.altar.skipped"));
+				.WithResult(() => _asked = null, _ => Loc.T("economy.altar.skipped"));
 		}
 	}
 }

@@ -144,8 +144,9 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (!Press.Left(favoring.button)) ControlNodes.Refuse();
 				return;
 			}
-			// The species' panel is closed: open it with the slot's own button, then click.
-			if (!Press.Left(slot.panelButton)) {
+			// The species' panel is closed: open it with the slot's own button, then click. During a
+			// tutorial the game takes that click and opens nothing.
+			if (!Press.Left(slot.panelButton) || !slot.racePanel.ActiveInHierarchy) {
 				ControlNodes.Refuse();
 				return;
 			}

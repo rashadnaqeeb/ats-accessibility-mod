@@ -64,10 +64,6 @@ namespace ATSAccessibility.Screens.Common {
 	/// clicks) or Backspace. Escape is the ring's own back handler.
 	/// </summary>
 	public sealed class IngredientsMenuScreen: TooltipScreen<IngredientsMenu> {
-		// The frame a priority was changed: the node is declared afresh on every render, so "this
-		// key changed the priority" cannot live in the node.
-		private int _priorityFrame = -1;
-
 		protected override void Build(GraphBuilder b, IngredientsMenu menu) {
 			foreach (var slot in menu.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -75,9 +71,12 @@ namespace ATSAccessibility.Screens.Common {
 					() => Loc.T("common.pick.good", new { name = MB.Settings.GetGood(slot.state.good).displayName.Text, need = slot.state.good.amount, have = slot.GetAmount() }));
 				node.With(new NodeAnnouncement(() => slot.state.priority > 0 ? Priority(slot) : null, kind: AnnouncementKinds.Value));
 				var allowed = node.StateText;
-				node.StateText = () => _priorityFrame == Time.frameCount ? PriorityChanged(slot) : allowed?.Invoke();
-				node.OnAdjust = (sign, large) => NextPriority(slot, sign > 0 ? 1 : 3);
-				node.OnSecondary = () => NextPriority(slot, 1); // the state line says the new priority
+				// Whether the key that ran changed the priority. Every key acts on a freshly declared
+				// node, so this starts false each time.
+				bool changed = false;
+				node.StateText = () => changed ? PriorityChanged(slot) : allowed?.Invoke();
+				node.OnAdjust = (sign, large) => changed = NextPriority(slot, sign > 0 ? 1 : 3);
+				node.OnSecondary = () => changed = NextPriority(slot, 1); // the state line says the new priority
 				node.OnDetails = Details.Of(() => slot.state.good);
 			}
 		}
@@ -89,10 +88,10 @@ namespace ATSAccessibility.Screens.Common {
 		private static string PriorityChanged(IngredientsMenuSlot slot) => Loc.T("common.pick.priority_state",
 			new { number = slot.state.priority, state = Loc.T(slot.state.allowed ? "common.value.on" : "common.value.off") });
 
-		private void NextPriority(IngredientsMenuSlot slot, int clicks) {
+		private static bool NextPriority(IngredientsMenuSlot slot, int clicks) {
 			for (int i = 0; i < clicks; i++)
-				if (!Press.Left(slot.button, ClickModifier.More)) { ControlNodes.Refuse(); return; }
-			_priorityFrame = Time.frameCount;
+				if (!Press.Left(slot.button, ClickModifier.More)) { ControlNodes.Refuse(); return false; }
+			return true;
 		}
 	}
 
@@ -226,10 +225,10 @@ namespace ATSAccessibility.Screens.Common {
 			// The step buttons are pictures of their own number.
 			foreach (var step in view.amountButtons) {
 				int amount = step.amount;
-				// Pressing one says what the amount is now (a refused press has already said so).
-				b.Button(step, () => amount > 0 ? "+" + amount : amount.ToString()).StateText = amountNow;
+				// Pressing one says what the amount is now.
+				b.Button(step, () => amount > 0 ? "+" + amount : amount.ToString()).WithResult(amountNow);
 			}
-			b.Button(view.autoButton).StateText = amountNow;
+			b.Button(view.autoButton).WithResult(amountNow);
 			b.Button(view.confirmButton);
 			b.Button(view.cancelButton, () => Loc.T("common.amount.cancel"));
 		}
@@ -260,8 +259,9 @@ namespace ATSAccessibility.Screens.Common {
 	/// <summary>
 	/// The list of buildings the build menu shows for a category. Its title is the category. Each
 	/// building is its slot's own button: Enter is the left click (the game then starts placing
-	/// it and closes the list), Backspace the right click, Space the building's details. Escape is
-	/// the list's own back handler.
+	/// it and closes the list), Backspace the right click, Space the building's details. A building
+	/// the game will not build says "disabled" and why; Enter there gets the game's failed sound
+	/// and the reason again. Escape is the list's own back handler.
 	/// </summary>
 	public sealed class BuildingListScreen: TooltipScreen<BuildingsSmallListTooltip> {
 		public override int Layer => Layers.Panel;
@@ -276,8 +276,21 @@ namespace ATSAccessibility.Screens.Common {
 			foreach (var slot in view.slots) {
 				if (!GraphBuilderControls.Shown(slot) || !slot.HasModel()) continue;
 				var node = b.Button(slot.button, () => slot.model.displayName.Text).WithDetails(Details.Of(() => slot.model));
+				// The slot only greys its picture: its button stays usable and answers with a sound.
+				node.With(GraphNodes.DisabledPart(() => !Press.Usable(slot.button) || slot.model.CanConstruct()));
 				if (GraphBuilderControls.Shown(slot.counter)) node.WithValue(() => slot.counter.text);
+				node.With(new NodeAnnouncement(() => Blocked(slot)));
+				var press = node.OnActivate;
+				node.OnActivate = () => {
+					string blocked = Blocked(slot); // asked first: a taken click closes the list
+					press();
+					if (blocked != null) Tts.Speak(blocked, interrupt: true);
+				};
 			}
 		}
+
+		// Why the game will not build it (its limit is reached), or null.
+		private static string Blocked(BuildingSlot slot)
+			=> slot.model.CanConstruct() ? null : slot.model.GetConstructionBlockDesc() ?? Loc.T("common.press.unavailable");
 	}
 }

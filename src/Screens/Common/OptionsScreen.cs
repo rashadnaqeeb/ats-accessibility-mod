@@ -6,7 +6,6 @@ using Eremite.Buildings.UI;
 using Eremite.Narration.UI;
 using Eremite.View.Popups.GameMenu;
 using Eremite.View.UI;
-using UnityEngine;
 
 namespace ATSAccessibility.Screens.Common {
 	/// <summary>
@@ -59,7 +58,7 @@ namespace ATSAccessibility.Screens.Common {
 			return Reader(b, popup)
 				.Skip(popup.closeButton, popup.twitchCloseButton, popup.resetButton, popup.tutorialSkipButton, popup.maxFPSCounter)
 				// The graphics card row is a label and a value: one line.
-				.At(popup.gpuText.transform.parent, () => b.Line("options:gpu", () => RowText(popup.gpuText.transform.parent)))
+				.At(popup.gpuText.transform.parent, () => b.Line("options:gpu", () => Spoken.Texts(popup.gpuText.transform.parent)))
 				// The frame rate limit shows its number in a counter beside the slider.
 				.Use(popup.maxFPSSlider, ControlNodes.Slider(popup.maxFPSSlider, null, () => popup.maxFPSCounter.text))
 				// A key: its action, then the key bound to it. Enter opens the game's prompt.
@@ -78,13 +77,6 @@ namespace ATSAccessibility.Screens.Common {
 				.On<OptionsGenderPicker>(picker => {
 					foreach (var slot in picker.slots) Gender(b, slot);
 				});
-		}
-
-		private static string RowText(Transform row) {
-			var parts = new System.Collections.Generic.List<string>();
-			foreach (var text in row.GetComponentsInChildren<TMPro.TMP_Text>(false))
-				if (!string.IsNullOrWhiteSpace(text.text)) parts.Add(text.text.Trim());
-			return string.Join(", ", parts);
 		}
 
 		// The narrator addresses the player by one of the genders picked here. The buttons are

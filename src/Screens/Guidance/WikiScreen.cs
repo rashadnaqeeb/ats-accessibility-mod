@@ -49,14 +49,14 @@ namespace ATSAccessibility.Screens.Guidance {
 				bool isOpen = open != null && ReferenceEquals(category.Panel, open);
 				var id = ControlNodes.Id(category.button);
 				b.BeginGroup(id, Category(category, isOpen), expanded: isOpen && !_folded);
-				if (isOpen) {
+				if (isOpen && !_folded) {
 					bool any = false;
 					foreach (var slot in shelf.Slots) {
-						if (!GraphBuilderControls.Shown(slot)) continue;
+						if (!Listed(slot)) continue;
 						any = true;
 						var entry = EntryId(slot);
 						b.AddItem(entry, Entry(slot));
-						if (ReferenceEquals(slot, shelf.Current) && !_folded) b.SetStart(entry);
+						if (ReferenceEquals(slot, shelf.Current)) b.SetStart(entry);
 					}
 					// A search can leave a category with nothing: say so, where the entries would be.
 					if (!any) b.Line("wiki:empty", () => Loc.T("guidance.wiki.empty"));
@@ -149,10 +149,15 @@ namespace ATSAccessibility.Screens.Guidance {
 			return null;
 		}
 
+		// Whether the open category lists this slot. The game switches the slots it does not need
+		// off, and the panel they sit in is up, so nothing above the slot is looked at: a category
+		// can have hundreds of slots, and their count is read every frame on the search field.
+		private static bool Listed(WikiSlot slot) => slot.gameObject.activeSelf;
+
 		private static int Count(IEnumerable<WikiSlot> slots) {
 			int count = 0;
 			foreach (var slot in slots)
-				if (GraphBuilderControls.Shown(slot)) count++;
+				if (Listed(slot)) count++;
 			return count;
 		}
 
