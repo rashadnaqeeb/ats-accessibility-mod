@@ -209,3 +209,21 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K1 merged again at be8ab7a: Enter expands or collapses a group; held Backspace repeats only where a node sets `SecondaryRepeats` (touched `src/Input`). T1 check queued.
 - X1 follow-up merged and X1 settled 2026-12-07: no direction limit, custom categories capped at two (0 and Minus), Equals jumps to the entry. Message X1 for scanner fixes.
   - From T1: on the map the mod's Minus and Equals now hide the game's own slower and faster keys (the mod has 1 to 4 and Space). Game hotkeys on keys the mod does not bind still reach the game on the bare map.
+- Wave 3 widened 2026-12-07 (pilots S1 and S4 are in testing; the shared pieces held up):
+  - S3 Settlement HUD (six stops, plus the quick readouts S, V, T, O moved here from S2), branch `rewrite-s3`: `mcp:launch:00243853efa51032b273ecc34e23bd7a0ab32e997f07655b24cacafa10ee7486`.
+  - S2 Settlement map tools (placement, moving, roads, tree marking, bookmarks 1 to 9, range guide, worker keys, map object panels), owns `src/Map/Tools`, `maptools.json`, branch `rewrite-s2`: `mcp:launch:c43fd30d00c6fed72e84a252e1705e203e29cb9cacd51df5e369a6b31c58186d`.
+  - S5 Economy windows (twelve views), branch `rewrite-s5`: `mcp:launch:39f98aeba2eb64589c4709f48e066ffdf5496cb1efb73b87e6c34fffb061d6eb`.
+  - Still to start, as T1's queue allows: W1, W2, E1, E2; then S6, S7 (after S1), M1.
+- S4 merged 2026-12-07: all nine choice popups passed by T1 (40 to 70 lines each). Not tested: a lost game, the result's world-event tab, a rewards pack effect with a preview button, the Twitch poll. A small regression check is queued with T1; settle S4 after it and the double "Choose an order" fix.
+  - S4's feedback on the shared pieces sent to K1: result speech after a press, a line node with an object's identity, names for close buttons, `ViewReader` knowing `GoodSlot` and `EffectSlot`, three additions to `docs/screens.md`.
+  - For S5: the orders popup has the game's window buttons that open S5's popups. For S3: the orders popup's reputation bar is not read there.
+- S1 merged 2026-12-07: one `BuildingScreen` for every building panel, sections seam, `docs/buildings.md`; passed by T1 on workshop, camp, farm, huts, blight post, mine, rain collector, geyser pump, greenhouse, a construction site, a decoration. Not tested: a mine with recipes, a cost with alternative goods, rainpunk with engines running, CollectorPanel. Decided here: tabs stay a stop and only the picked tab's sections show, as the game does; "Paused, on or off" stands. S1 settled.
+  - For S2: Move and a farm's "Farm Field" button leave the game in MovingMode or ConstructionMode with the panel open; S2's modes must adopt the game's mode from there. The panel has no destroy button: removal is a map tool.
+  - For K1, with S4's list: press-then-say-result factory (S1's `node.Saying`), a live node name, `WithModifiedClick` on Backspace speaks no state line, typing a number says it twice, two additions to `docs/screens.md`.
+- S4 final commit merged and S4 settled 2026-12-07 (its last label change is queued with T1 unheard). K1's lift touches `OrdersScreen.cs`: K1 resolves when it merges `rewrite`.
+- Wave 4 started 2026-12-07:
+  - S6 Hearth, glade events, port, seal, Fable, branch `rewrite-s6`: `mcp:launch:c56f23c7d0cad21979bb09ef7682561597022c03a07af19874869180e4a92a7f`.
+  - S7 Service buildings (seven panels through the seam), Opus, branch `rewrite-s7`: `mcp:launch:8af9f46b589cb2de057a61b4671f00823384ab7aa671f6f96492a8ac74cca5bd`.
+  - M1 Mod menu, settings, key rebinding, F12 help, speech fallbacks and voice picker, update check, Opus, branch `rewrite-m1`; may change `src/Settings` and `src/Speech`; writes `docs/settings.md`: `mcp:launch:66f3124b850a21897fa3341350fecec549d0e143ab231570897d7ff7bcf232e3`.
+- Running now: T1, K1 (keeper; lifting helpers from S1 and S4), S2, S3, S5, S6, S7, M1. Still to start as T1's queue allows: W1, W2, E1, E2.
+- K1's lift of the pilots' helpers merged early at 73a442b (K1's game run over it pending); S2, S3, S5, S6, S7 told to adopt it. ResolvePopup is dead code in the game: no screen.

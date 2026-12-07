@@ -37,6 +37,7 @@ namespace ATSAccessibility.UI.Controls {
 		private static int _focusFrame;
 		private static bool _multiline;
 		private static bool _settled;
+		private static string _echoed; // the run last spoken as typed
 		private static bool _restoreOnEscape;
 
 		/// <summary>True from the Enter that starts an edit until the keys are back with the mod.</summary>
@@ -75,6 +76,7 @@ namespace ATSAccessibility.UI.Controls {
 					_caret = _last.Length;
 					_focusFrame = UnityEngine.Time.frameCount;
 					_settled = false;
+					_echoed = null;
 					_phase = Phase.Editing;
 					break;
 				case Phase.Editing:
@@ -115,6 +117,7 @@ namespace ATSAccessibility.UI.Controls {
 				while (suffix < max - prefix && now[now.Length - 1 - suffix] == _last[_last.Length - 1 - suffix]) suffix++;
 				string added = now.Substring(prefix, now.Length - prefix - suffix);
 				string removed = _last.Substring(prefix, _last.Length - prefix - suffix);
+				_echoed = added.Length > 0 ? added : null;
 				if (added.Length > 0) Tts.Speak(Spoken(added), interrupt: true);
 				else if (removed.Length > 0) Tts.Speak(Loc.T("common.edit.deleted", new { text = Spoken(removed) }), interrupt: true);
 				_last = now;
@@ -132,7 +135,10 @@ namespace ATSAccessibility.UI.Controls {
 		private static void End() {
 			string value = Shown(_field.text);
 			bool cancelled = _field.wasCanceled && !_multiline;
-			Tts.Speak(cancelled ? Loc.T("common.edit.cancelled", new { value }) : value, interrupt: true);
+			// What was typed has just been echoed: when the whole text is that last echo (a number
+			// typed in one go), confirming does not say it a second time.
+			if (cancelled) Tts.Speak(Loc.T("common.edit.cancelled", new { value }), interrupt: true);
+			else if (_field.text != _echoed) Tts.Speak(value, interrupt: true);
 			_field.restoreOriginalTextOnEscape = _restoreOnEscape;
 			_phase = Phase.Ending;
 		}

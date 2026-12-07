@@ -39,7 +39,9 @@ namespace ATSAccessibility.Screens {
 
 		/// <summary>A screen for a popup of class <typeparamref name="T"/>.</summary>
 		/// <param name="title">The popup's own title text. It is spoken as the screen's name when the
-		/// popup opens and left out of the lines, so focus lands on the message under it.</param>
+		/// popup opens and left out of the lines, so focus lands on the message under it. Needed
+		/// only when the title is not the content object's "HeaderText" or "Header" child, which
+		/// is found by itself.</param>
 		/// <param name="titleKey">A mod string to use as the name when the popup shows no title.</param>
 		/// <param name="close">The control Escape presses, when the default finds the wrong one.</param>
 		/// <param name="content">The object to read, when the popup's content object also holds
@@ -57,10 +59,15 @@ namespace ATSAccessibility.Screens {
 		}
 
 		protected override string Title(T popup) {
-			var text = _title != null ? _title(popup) : null;
+			var text = TitleText(popup);
 			if (text != null && !string.IsNullOrWhiteSpace(text.text)) return text.text;
 			return _titleKey != null ? Loc.T(_titleKey) : null;
 		}
+
+		/// <summary>The popup's own title text: the one the constructor was given, else the one the
+		/// game's popups keep, in no field, as a plain child of their content object named
+		/// "HeaderText" or "Header" (<see cref="PopupScreens.Header"/>). Null when it has none.</summary>
+		protected TMP_Text TitleText(T popup) => _title != null ? _title(popup) : PopupScreens.Header(popup);
 
 		public override string Key => "popup." + typeof(T).Name.ToLowerInvariant();
 
@@ -88,12 +95,25 @@ namespace ATSAccessibility.Screens {
 
 		protected override void Build(GraphBuilder b, T popup) {
 			var content = _content != null ? _content(popup) : null;
-			Reader(b, popup).Read(content != null ? content.transform : Content(popup));
+			var cross = Cross(popup);
+			Reader(b, popup).Skip(cross).Read(content != null ? content.transform : Content(popup));
+			if (cross != null) b.Close(cross);
+		}
+
+		/// <summary>The popup's close cross: its close control when that is a button nothing names
+		/// (no text, no tooltip). The plain reader would leave such a button out, so it is added
+		/// last, as "Close". A subclass that declares its own content ends with
+		/// <c>b.Close(popup.closeButton)</c> instead. Null when the close control has a name of its
+		/// own (it is then read in its place) or is the click catcher behind the popup.</summary>
+		protected Component Cross(T popup) {
+			var close = CloseControl(popup);
+			if (close == null || ReferenceEquals(close, popup.blendButton)) return null;
+			return string.IsNullOrWhiteSpace(ControlLabels.Of(close)) ? close : null;
 		}
 
 		/// <summary>A reader set up for this popup: it leaves out the click catcher behind it.</summary>
 		protected ViewReader Reader(GraphBuilder b, T popup)
-			=> new ViewReader(b).Skip(popup.blendButton, _title != null ? _title(popup) : null);
+			=> new ViewReader(b).Skip(popup.blendButton, TitleText(popup));
 
 		/// <summary>The object that holds what the popup shows.</summary>
 		protected static Transform Content(T popup) => popup.content != null ? popup.content : popup.transform;
@@ -124,6 +144,20 @@ namespace ATSAccessibility.Screens {
 					if (popup != null && popup.gameObject.activeInHierarchy && popup.IsShown()) _shown.Add(popup);
 				return _shown;
 			}
+		}
+
+		/// <summary>A popup's title text when it is in no field of the popup class: the child of
+		/// the popup's content object with this name. Without a name, "HeaderText" (most popups)
+		/// and then "Header" (a few) are tried. Null when there is none.</summary>
+		public static TMP_Text Header(Popup popup, string name = null) {
+			if (popup == null || popup.content == null) return null;
+			if (name != null) return TextAt(popup.content, name);
+			return TextAt(popup.content, "HeaderText") ?? TextAt(popup.content, "Header");
+		}
+
+		private static TMP_Text TextAt(Transform content, string name) {
+			var child = content.Find(name);
+			return child != null ? child.GetComponent<TMP_Text>() : null;
 		}
 
 		/// <summary>The popup on top, or null.</summary>

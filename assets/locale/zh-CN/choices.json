@@ -1,0 +1,17 @@
+{
+  "choices.encyclopedia": "打开百科",
+  "choices.cornerstones.ethereal": "虚幻",
+  "choices.limit.title": "选择要移除的基石",
+  "choices.limit.unmarked": "未选择",
+  "choices.limit.removed": "已移除 {name}",
+  "choices.newcomers.title": "新来者",
+  "choices.orders.title": "指令",
+  "choices.orders.to_pick": "选择指令",
+  "choices.orders.delivered": "已交付,{name}",
+  "choices.orders.track": "已追踪",
+  "choices.orders.rewards": "奖励:{rewards}",
+  "choices.orderpick.title": "选择指令",
+  "choices.wildcard.search": "搜索",
+  "choices.wildcard.done": "蓝图已解锁",
+  "choices.result.seal_fragments": "封印碎片,{amount}"
+}

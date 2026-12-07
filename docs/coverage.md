@@ -14,19 +14,19 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - TraderAssaultResultPopup: S5, open
 - TraderPanel: S5, open
 - SaveIOErrorPopup: K1, untested
-- OrderPickPopup: S4, open
-- OrdersPopup: S4, open
-- ResolvePopup: S5, open
-- GameResultPopup: S4, open
-- RewardsPackPopup: S4, open
+- OrderPickPopup: S4, done
+- OrdersPopup: S4, done
+- ResolvePopup: dead in the game (no object of the class in the scene or in resources, checked live by T1), no screen
+- GameResultPopup: S4, done
+- RewardsPackPopup: S4, done
 - TradeRoutesPopup: S5, open
 - MetaLevelUpPopup: W2, open
-- NewcomersPopup: S4, open
-- ReputationRewardsPopup (blueprints): S4, open
-- RewardPickPopup (cornerstones): S4, open
-- WildcardPopup: S4, open
+- NewcomersPopup: S4, done
+- ReputationRewardsPopup (blueprints): S4, done
+- RewardPickPopup (cornerstones): S4, done
+- WildcardPopup: S4, done
 - ConsumptionPopup: S5, open
-- CornerstonesLimitPickPopup: S4, open
+- CornerstonesLimitPickPopup: S4, done
 - PaymentsPopup: S5, open
 - RecipesPopup: S5, open
 - GameMenuPopup: K1, done
@@ -90,19 +90,19 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - Credits scene: K1, done
 - ErrorPopup (not a Popup): K1, untested
 - Preview panels (27 concrete classes, all through `PreviewPanel.currentPreview`, one up at a time). Split by S1, 2026-12-07:
-  - BuildingPanel (abstract base: header, move, sleep, previous and next, construction, workers, upgrades, effects): S1, open
-  - ProductionBuildingPanel (abstract: tabs, stats): S1, open
-  - WorkshopPanel: S1, open
-  - CampPanel: S1, open
-  - FarmPanel: S1, open
-  - GathererHutPanel: S1, open
-  - CollectorPanel: S1, open
-  - MinePanel: S1, open
-  - BlightPostPanel, with the shared BlightFuelPanel section: S1, open
-  - SimplePanel (roads, farm fields, spawners, and trading post, black market, seal and altar under construction): S1, open
-  - DecorationPanel: S1, open
-  - ExtractorPanel: S1, open
-  - RainCatcherPanel: S1, open
+  - BuildingPanel (abstract base: header, move, sleep, previous and next, construction, workers, upgrades, effects): S1, done
+  - ProductionBuildingPanel (abstract: tabs, stats): S1, done
+  - WorkshopPanel: S1, done
+  - CampPanel: S1, done
+  - FarmPanel: S1, done
+  - GathererHutPanel: S1, done
+  - CollectorPanel: S1, untested (no building uses it)
+  - MinePanel: S1, done, recipes untested (no ore on the test map)
+  - BlightPostPanel, with the shared BlightFuelPanel section: S1, done
+  - SimplePanel (roads, farm fields, spawners, and trading post, black market, seal and altar under construction): S1, done
+  - DecorationPanel: S1, done
+  - ExtractorPanel: S1, done
+  - RainCatcherPanel: S1, done
   - HearthPanel: S6, open
   - RelicPanel (glade events): S6, open
   - PortPanel: S6, open
