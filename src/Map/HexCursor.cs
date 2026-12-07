@@ -6,21 +6,13 @@ using UnityEngine;
 namespace ATSAccessibility.Map {
 	/// <summary>
 	/// The world map's hex cursor: one position in the game's cube coordinates, moved by the six
-	/// direction keys, by the arrows, and by the tools (the scanner). Every move reads the hex and
-	/// brings the camera along. Fog does not stop the cursor; only the edge of the map does.
+	/// direction keys and by the tools (the scanner). Every move reads the hex and brings the
+	/// camera along. Fog does not stop the cursor; only the edge of the map does.
 	///
-	/// The six directions keep the names players know them by (Q north-west, E north-east, D east,
-	/// C south-east, Z south-west, A west). Left and Right are west and east; Up and Down zigzag
-	/// between the two upper or lower neighbours so that repeated presses run in a straight line.
+	/// The grid is flat-topped, so the six steps are north, north-east, south-east, south,
+	/// south-west and north-west (<see cref="HexGeometry"/>). The arrow keys do not move it.
 	/// </summary>
 	public sealed class HexCursor {
-		public static readonly Vector3Int NorthWest = new Vector3Int(-1, 0, 1);
-		public static readonly Vector3Int NorthEast = new Vector3Int(0, -1, 1);
-		public static readonly Vector3Int East = new Vector3Int(1, -1, 0);
-		public static readonly Vector3Int SouthEast = new Vector3Int(1, 0, -1);
-		public static readonly Vector3Int SouthWest = new Vector3Int(0, 1, -1);
-		public static readonly Vector3Int West = new Vector3Int(-1, 1, 0);
-
 		private Vector3Int _position;
 		private object _world; // the WorldController the position belongs to
 
@@ -49,10 +41,11 @@ namespace ATSAccessibility.Map {
 		/// <summary>Speak the cursor's hex.</summary>
 		public void Announce() => Speak(Describe());
 
-		/// <summary>Move one hex in a cube direction. At the edge of the map the cursor stays and says so.</summary>
-		public void Step(Vector3Int direction) {
+		/// <summary>Move one hex in one of the six directions (<see cref="HexMath.N"/> and the rest).
+		/// At the edge of the map the cursor stays and says so.</summary>
+		public void Step(int direction) {
 			if (!HexMap.Loaded) return;
-			var target = Position + direction;
+			var target = HexGeometry.Neighbour(Position, direction);
 			if (!WorldMB.WorldMapService.InBounds(target)) {
 				Speak(Loc.T("map.cursor.edge"));
 				return;
@@ -61,12 +54,13 @@ namespace ATSAccessibility.Map {
 			Announce();
 		}
 
-		/// <summary>Up or Down: the upper (or lower) right neighbour from an even row, the left one
-		/// from an odd row.</summary>
-		public void StepVertical(bool up) {
+		/// <summary>K: where the cursor is. With coordinate reading on, the hex's coordinates;
+		/// otherwise the way from here to the capital ("3se, 1n"), or "here" on the capital.</summary>
+		public void AnnouncePosition() {
 			if (!HexMap.Loaded) return;
-			bool even = (Position.z & 1) == 0;
-			Step(up ? (even ? NorthEast : NorthWest) : (even ? SouthEast : SouthWest));
+			if (MapSettings.Coordinates) { Speak(HexGeometry.Coordinates(Position)); return; }
+			string home = HexGeometry.Path(Position, Vector3Int.zero);
+			Speak(string.IsNullOrEmpty(home) ? Loc.T("map.hex.here") : home);
 		}
 
 		/// <summary>Put the cursor on a hex (a tool). The camera follows. With
