@@ -96,7 +96,7 @@ The game has 66 popup classes; the current mod has dedicated routes for about 30
 - WOTR's speech layer: Loadstar over Prism, voice choice and settings, SAPI, F9 to reset to the screen reader.
 - Prism 0.18.4 or later. The repo vendors 0.18.2, which lacks the backend Sommelier uses in CrossOver; the local install already runs 0.18.4.
 - If Loadstar misbehaves under Wine, the same facade runs over plain Prism.
-- Moving focus interrupts. Events queue.
+- WOTR's interrupt model: only speech that answers something the player just did (moving focus or a cursor, the result of a key) interrupts. Everything else queues: events, alerts, live value changes, screens the game opens by itself.
 - Default wording stays terse: no role words, no "3 of 10". Both are settings, as in WOTR.
 
 ## Events and history
