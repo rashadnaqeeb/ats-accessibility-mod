@@ -155,6 +155,30 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void WhenTheLastLineGoesFocusLandsOnWhatTheStopShowsInstead()
+        {
+            // The last good is returned and the section now shows an "empty" line that was not
+            // there before: focus belongs on it, not on the tab strip.
+            var goods = new System.Collections.Generic.List<string> { "wine" };
+            var state = new GraphState();
+            var g = new KeyGraph(() =>
+            {
+                var b = new GraphBuilder();
+                b.BeginStop("tabs");
+                b.AddItem(Id("tab"), Vt("Storage"));
+                b.BeginStop("storage");
+                foreach (var good in goods) b.AddItem(Id(good), Vt(good));
+                if (goods.Count == 0) b.AddItem(Id("empty"), Vt("Empty"));
+                return b.Build();
+            }, state);
+            g.Rerender();
+            Assert.True(g.Focus(Id("wine")));
+            goods.Clear();
+            g.Rerender();
+            Assert.Equal(Id("empty"), state.CurKey);
+        }
+
+        [Fact]
         public void EnterLeavesAGroupWithItsOwnActivationAlone()
         {
             var state = new GraphState();

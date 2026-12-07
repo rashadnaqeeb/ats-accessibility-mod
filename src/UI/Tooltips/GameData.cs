@@ -58,6 +58,19 @@ namespace ATSAccessibility.UI.Tooltips {
 			return settings != null && settings.ContainsEffect(name) ? settings.GetEffect(name) : null;
 		}
 
+		/// <summary>A label the game writes all in capitals, as a word: "THREAT" becomes
+		/// "Threat". Text with any lower-case letter is left alone.</summary>
+		public static string Calm(string text) {
+			if (string.IsNullOrEmpty(text) || text.Length < 2) return text;
+			bool letters = false;
+			foreach (char c in text) {
+				if (char.IsLower(c)) return text;
+				if (char.IsUpper(c)) letters = true;
+			}
+			if (!letters) return text;
+			return char.ToUpperInvariant(text[0]) + text.Substring(1).ToLowerInvariant();
+		}
+
 		/// <summary>Seconds as the game writes a duration: "02:30".</summary>
 		public static string MinSec(float seconds) => MB.RichTextService.GetMinSecTimer(seconds);
 	}

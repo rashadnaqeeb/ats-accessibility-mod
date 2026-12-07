@@ -111,6 +111,30 @@ namespace ATSAccessibility.UI.Tooltips {
 			Rest<HookPickButton>(b => b.perkCrafter == null ? null : new HookDetails(b.perkCrafter));
 			Rest<HookRadialSlot>(s => s.perkCrafter == null || s.option == null ? null : new HookDetails(s.perkCrafter, s.option));
 
+			// Outside a settlement: meta rewards, deeds, citadel upgrades. The rows of the
+			// upgrades and deeds popups have no tooltip of their own and hold the model all the same.
+			Rest<MetaRewardSlot>(s => s.model);
+			Rest<MetaRewardSimpleSlot>(s => s.model);
+			Rest<MetaRewardPreviewSlot>(s => s.model);
+			Rest<Eremite.View.HUD.Result.MetaRewardProgressionSlot>(s => s.model);
+			Rest<Eremite.View.HUD.Result.GoalProgressionSlot>(s => s.model);
+			Rest<Eremite.WorldMap.UI.Goals.StaticGoalSlot>(s => s.goal);
+			Rest<Eremite.WorldMap.UI.Goals.GoalSlot>(s => s.model);
+			Rest<CapitalUpgradeButtonPreviewSlot>(s => s.model);
+			Rest<CapitalUpgradePreviewSlot>(s => s.model);
+			Rest<CapitalUpgradeSlot>(s => s.model);
+			Rest<IronmanUpgradeSlot>(s => s.model);
+
+			// The difficulty: the picker of the embark, custom game and daily expedition panels
+			// with the biome it was set up for, and the settlement's indicator.
+			Rest<DifficultyPicker>(p => p.difficulty == null || p.biome == null
+				? null : new DifficultyDetails(p.difficulty, p.biome, p.ShouldShowSeasonalEffectsOnTooltip()));
+			Rest<DifficultyHUD>(h => GameData.InSettlement ? new DifficultyDetails(GameMB.BiomeService.Difficulty, GameMB.Biome) : null);
+			// The tooltip keeps the biome's two configs, and hides the lines about forest
+			// mysteries where the panel sets those itself.
+			Show<DifficultyTooltip>(t => t.difficulty == null ? null : new DifficultyDetails(t.difficulty, t.seasonsConfig, t.config,
+				t.negativeEffects.transform.parent.gameObject.activeSelf));
+
 			// Tooltips that hold the model they show, for triggers not listed above.
 			Show<BuildButtonTooltip>(t => t.model);
 			Show<RaceSlotTooltip>(t => t.race);
