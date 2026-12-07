@@ -7,7 +7,7 @@ namespace ATSAccessibility.Speech {
 	/// speak. It has no voice tree, no queues and no voice settings: the profile a caller passes is
 	/// ignored. Ported from brante-access's PrismHandler.
 	/// </summary>
-	internal sealed class PrismBackend {
+	internal sealed class PrismBackend: IFallbackBackend {
 		private IntPtr _ctx = IntPtr.Zero;
 		private IntPtr _backend = IntPtr.Zero;
 		private PrismNative.BackendFeatures _features;
@@ -15,10 +15,11 @@ namespace ATSAccessibility.Speech {
 		/// <summary>The backend's own name (NVDA, JAWS, SAPI and so on); empty when none is held.</summary>
 		public string Name { get; private set; } = "";
 
-		public bool IsOpen => _backend != IntPtr.Zero;
-
 		/// <summary>Whether the held backend is a screen reader rather than a synthesizer.</summary>
 		public bool IsScreenReader => (_features & PrismNative.BackendFeatures.IsScreenReader) != 0;
+
+		/// <summary>The screen reader's user owns its voice, and a synthesizer Prism picks keeps its own settings.</summary>
+		public bool TakesVoiceSettings => false;
 
 		/// <summary>Start Prism and take its best backend. On failure everything is released and
 		/// <paramref name="reason"/> says why.</summary>
@@ -94,7 +95,12 @@ namespace ATSAccessibility.Speech {
 		}
 
 		/// <summary>Speech plus braille where the backend has both, else plain speech.</summary>
-		public PrismNative.PrismError Output(string text, bool interrupt, bool braille) {
+		public string Output(string text, bool interrupt, bool braille, int rate, int volume) {
+			var err = Send(text, interrupt, braille);
+			return err == PrismNative.PrismError.Ok ? null : err.ToString();
+		}
+
+		private PrismNative.PrismError Send(string text, bool interrupt, bool braille) {
 			if (_backend == IntPtr.Zero) return PrismNative.PrismError.NotInitialized;
 			if (braille && (_features & PrismNative.BackendFeatures.SupportsOutput) != 0) {
 				var err = PrismNative.BackendOutput(_backend, text, interrupt);

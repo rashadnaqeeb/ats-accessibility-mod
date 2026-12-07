@@ -9,8 +9,8 @@ namespace ATSAccessibility.Speech {
 	/// <see cref="Loadstar.Speech.Profile"/> on every call. The default config is the root Speech
 	/// settings and drives all UI speech; the user can add more for the events system to speak
 	/// specific things through. An additional config follows the default's settings until
-	/// overridden (an empty voice pick means inherit). Under the plain-Prism fallback the profile is
-	/// ignored and every config speaks through Prism's best backend.
+	/// overridden (an empty voice pick means inherit). Under a fallback backend the pick is
+	/// Automatic, SAPI or the clipboard, and only SAPI takes the rate and volume.
 	/// </summary>
 	public sealed class SpeechConfig {
 		/// <summary>The config's settings subtree: a hidden "voice" pick and the "params" subnode.</summary>
@@ -48,6 +48,12 @@ namespace ATSAccessibility.Speech {
 			return _base != null ? _base.Int(key, fallback) : fallback;
 		}
 
+		/// <summary>The rate in effect, 0 to 100.</summary>
+		public int Rate => Int("rate", SpeechManager.DefaultRate);
+
+		/// <summary>The volume in effect, 0 to 100.</summary>
+		public int Volume => Int("volume", SpeechManager.DefaultVolume);
+
 		/// <summary>The flat Loadstar profile this config speaks through right now. Rate, pitch and
 		/// volume only matter on voices that take them (the library ignores them on a screen reader,
 		/// whose user owns its voice); the settings' 0 to 100 map onto the library's 0 to 1.</summary>
@@ -55,9 +61,9 @@ namespace ATSAccessibility.Speech {
 			get {
 				var p = Profile.Default;
 				p.Voice = SpeechVoices.Resolve(VoiceId);
-				p.Rate = Int("rate", SpeechManager.DefaultRate) / 100f;
+				p.Rate = Rate / 100f;
 				p.Pitch = Int("pitch", SpeechManager.DefaultPitch) / 100f;
-				p.Volume = Int("volume", SpeechManager.DefaultVolume) / 100f;
+				p.Volume = Volume / 100f;
 				return p;
 			}
 		}
@@ -74,17 +80,17 @@ namespace ATSAccessibility.Speech {
 		}
 
 		/// <summary>The name of what this config speaks through right now, for announcements: the
-		/// resolved Loadstar voice, or the Prism backend under the fallback.</summary>
+		/// resolved Loadstar voice, or the fallback backend.</summary>
 		public string ResolvedVoiceName {
 			get {
 				var ctx = SpeechManager.Context;
 				if (ctx != null) return ctx.GetVoice(ResolvedVoice)?.Name ?? "";
-				return SpeechManager.PrismBackendName;
+				return SpeechManager.FallbackFor(VoiceId)?.Name ?? "";
 			}
 		}
 
 		/// <summary>Whether the voice this config resolves to right now supports <paramref name="feature"/>.
-		/// Always false under the plain-Prism fallback, which has no voice settings.</summary>
+		/// Always false under a fallback backend (<see cref="ParamApplies"/> asks that itself).</summary>
 		public bool VoiceHas(SpeechFeature feature) {
 			var v = SpeechManager.Context?.GetVoice(ResolvedVoice);
 			return v != null && v.Has(feature);
@@ -93,6 +99,8 @@ namespace ATSAccessibility.Speech {
 		/// <summary>Whether a voice setting applies to the resolved voice, so the settings UI shows
 		/// only what takes effect (a synthesizer shows the knobs; a screen reader shows none).</summary>
 		public bool ParamApplies(string key) {
+			var fallback = SpeechManager.FallbackFor(VoiceId);
+			if (fallback != null) return fallback.TakesVoiceSettings && key != "pitch";
 			switch (key) {
 				case "rate": return VoiceHas(SpeechFeature.SetRate);
 				case "pitch": return VoiceHas(SpeechFeature.SetPitch);

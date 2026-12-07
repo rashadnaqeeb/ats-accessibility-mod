@@ -15,8 +15,12 @@ namespace ATSAccessibility.Speech {
 		None,
 		/// <summary>Loadstar (loadstar.dll), which reaches screen readers through Prism and has its own SAPI and clipboard voices.</summary>
 		Loadstar,
-		/// <summary>Plain Prism (prism.dll) through direct P/Invoke: the fallback when Loadstar cannot load or speak.</summary>
+		/// <summary>Plain Prism (prism.dll) through direct P/Invoke: the first fallback when Loadstar cannot load or speak.</summary>
 		Prism,
+		/// <summary>The system's SAPI 5 voice over COM, with no library of ours: the second fallback.</summary>
+		Sapi,
+		/// <summary>Lines are copied to the clipboard: the last fallback.</summary>
+		Clipboard,
 	}
 
 	/// <summary>
@@ -24,10 +28,12 @@ namespace ATSAccessibility.Speech {
 	/// (<c>loadstar.dll</c> with <c>prism.dll</c> for the screen readers, both in the plugin folder)
 	/// with two queues: the UI queue (0, sequential: announcements and menus) and the events queue
 	/// (unlimited overlap). If Loadstar cannot load, cannot open, or has nothing better than the
-	/// clipboard to speak through, the same API runs over plain Prism instead, chosen automatically
-	/// at <see cref="Initialize"/> with the reason logged. The environment variable
-	/// <c>ATS_SPEECH_BACKEND</c> (or a file <c>speech-backend.txt</c> in the plugin folder) set to
-	/// <c>loadstar</c> or <c>prism</c> forces one backend for testing.
+	/// clipboard to speak through, the same API runs over a fallback instead: plain Prism, then SAPI,
+	/// then the clipboard (<see cref="IFallbackBackend"/>), chosen automatically at
+	/// <see cref="Initialize"/> with the reason logged. Under a fallback the voice pick still offers
+	/// SAPI and the clipboard. The environment variable <c>ATS_SPEECH_BACKEND</c> (or a file
+	/// <c>speech-backend.txt</c> in the plugin folder) set to <c>loadstar</c>, <c>prism</c>,
+	/// <c>sapi</c> or <c>clipboard</c> forces one backend for testing.
 	///
 	/// The default config is the root Speech settings and drives all UI speech; the events system
 	/// speaks specific things through additional <see cref="SpeechConfig"/>s. Every line reaches a
@@ -36,11 +42,11 @@ namespace ATSAccessibility.Speech {
 	/// call-site facade. Nothing here needs a per-frame tick.
 	/// </summary>
 	public static class SpeechManager {
-		/// <summary>The environment variable that forces a backend: <c>loadstar</c> or <c>prism</c>.</summary>
+		/// <summary>The environment variable that forces a backend: <c>loadstar</c>, <c>prism</c>, <c>sapi</c> or <c>clipboard</c>.</summary>
 		public const string BackendEnvVar = "ATS_SPEECH_BACKEND";
 
 		/// <summary>A file in the plugin folder that forces a backend when the environment variable is
-		/// unset; its first line is <c>loadstar</c> or <c>prism</c>. Easier to set than an environment
+		/// unset; its first line is the backend's name. Easier to set than an environment
 		/// variable for a game Steam launches inside CrossOver.</summary>
 		public const string BackendMarkerFile = "speech-backend.txt";
 
@@ -56,22 +62,22 @@ namespace ATSAccessibility.Speech {
 
 		private static bool _initialized;
 		private static bool _opened;
-		private static StringSetting _voiceSetting;
 		private static List<SpeechCategory> _tree;
 		private static ulong _treeGeneration;
-		private static PrismBackend _prism;
+		// The fallback backends opened so far; null marks one that could not be opened.
+		private static readonly Dictionary<SpeechBackend, IFallbackBackend> _fallbacks = new Dictionary<SpeechBackend, IFallbackBackend>();
 		private static string _forced = "";
 		private static string _forcedFrom;
 		private static string _selection;
 		private static string _failure;
 		private static Status _lastLoadstarStatus = Status.Ok;
-		private static PrismNative.PrismError _lastPrismError = PrismNative.PrismError.Ok;
+		private static string _lastFallbackError;
 
 		/// <summary>The live Loadstar context; null when Loadstar is not the active backend.</summary>
 		internal static SpeechContext Context { get; private set; }
 
 		/// <summary>The unlimited-overlap queue the events system speaks through (Loadstar only;
-		/// the Prism fallback has one channel).</summary>
+		/// a fallback backend has one channel).</summary>
 		public static uint EventQueue { get; private set; }
 
 		/// <summary>The default speech config: the root Speech settings. Null until
@@ -84,8 +90,16 @@ namespace ATSAccessibility.Speech {
 		/// <summary>True once <see cref="Initialize"/> has run and a backend is open.</summary>
 		public static bool Ready => _initialized && Active != SpeechBackend.None;
 
-		/// <summary>The Prism backend's name under the fallback (NVDA, SAPI and so on); empty otherwise.</summary>
-		public static string PrismBackendName => _prism?.Name ?? "";
+		/// <summary>The fallback backend that speaks for a voice pick; null while Loadstar is active or
+		/// nothing is open. SAPI and the clipboard can be picked; any other pick means the fallback
+		/// chosen at load.</summary>
+		internal static IFallbackBackend FallbackFor(string voiceId) {
+			if (Active == SpeechBackend.Loadstar || Active == SpeechBackend.None) return null;
+			var picked = Active;
+			if (voiceId == SpeechVoices.CategoryAuto(SpeechVoices.Sapi5Key)) picked = SpeechBackend.Sapi;
+			else if (voiceId == SpeechVoices.CategoryAuto(SpeechVoices.ClipboardKey)) picked = SpeechBackend.Clipboard;
+			return OpenFallback(picked, out _) ?? OpenFallback(Active, out _);
+		}
 
 		// ---- lifecycle ----
 
@@ -95,7 +109,6 @@ namespace ATSAccessibility.Speech {
 		public static void Initialize() {
 			EnsureContext();
 			_initialized = true;
-			SubscribeVoiceChanges();
 			if (Context != null) {
 				try {
 					var st = Context.Resolve(DefaultProfile(), SpeechFeature.Speak, out var voice, out var fellBack, out _);
@@ -105,8 +118,8 @@ namespace ATSAccessibility.Speech {
 			}
 		}
 
-		/// <summary>Open the backend if it is not open yet: Loadstar first, plain Prism as the
-		/// fallback, or the one <see cref="BackendEnvVar"/> forces. A failure is logged once and
+		/// <summary>Open the backend if it is not open yet: Loadstar first, then the
+		/// fallbacks, or the one <see cref="BackendEnvVar"/> forces. A failure is logged once and
 		/// leaves speech recorded but silent; <see cref="ResetToPrism"/> tries again.</summary>
 		public static void EnsureContext() {
 			if (_opened) return;
@@ -130,7 +143,6 @@ namespace ATSAccessibility.Speech {
 		/// later <see cref="Initialize"/> in this one, opens the backend again.</summary>
 		public static void Shutdown() {
 			_initialized = false;
-			UnsubscribeVoiceChanges();
 			CloseBackends();
 			_opened = false;
 		}
@@ -139,33 +151,40 @@ namespace ATSAccessibility.Speech {
 
 		/// <summary>A new Speech settings category with its localized label, for the settings root.</summary>
 		public static CategorySetting NewCategory()
-			=> Localize(new CategorySetting("speech", "speech.settings", localizationKey: "speech.settings"), "speech.settings");
+			=> new CategorySetting("speech", "speech.settings", localizationKey: "speech.settings");
 
 		/// <summary>Build the default config into the Speech category (voice pick and voice settings)
 		/// and adopt it as <see cref="Default"/>. Call before settings load.</summary>
 		public static void RegisterSettings(CategorySetting speechCategory) {
 			BuildConfigSchema(speechCategory);
 			Default = new SpeechConfig(speechCategory);
-			SubscribeVoiceChanges();
 		}
 
-		/// <summary>One speech config's schema: the hidden voice pick and the voice settings (rate,
-		/// pitch, volume; the settings UI shows each only when the resolved voice supports it). An
-		/// additional config (<paramref name="inheritFrom"/> is the default's tree) inherits the
-		/// default's values until overridden.</summary>
+		/// <summary>One speech config's schema: the hidden voice pick, the button that opens the voice
+		/// list, and the voice settings (rate, pitch, volume; each is shown only while the voice in use
+		/// takes it). An additional config (<paramref name="inheritFrom"/> is the default's tree)
+		/// inherits the default's values until overridden.</summary>
 		public static void BuildConfigSchema(CategorySetting into, CategorySetting inheritFrom = null) {
-			into.Add(Localize(new StringSetting("voice", "speech.voice", "", "speech.voice") { Hidden = true }, "speech.voice"));
-			var prm = Localize(new CategorySetting("params", "speech.params", localizationKey: "speech.params"), "speech.params");
+			var config = new SpeechConfig(into, inheritFrom == null ? null : Default);
+			into.Add(new StringSetting("voice", "speech.voice", "", "speech.voice") { Hidden = true });
+			into.Add(new ActionSetting("voice_pick", "speech.voice", "speech.voice", () => Screens.Mod.VoiceListScreen.Open(config)) {
+				Value = () => config.VoiceLabel,
+			});
+			var prm = new CategorySetting("params", "speech.params", localizationKey: "speech.params") { Inline = true };
 			if (inheritFrom == null) BuildParams(prm);
 			else BuildInheritParams(prm, inheritFrom.Get<CategorySetting>("params"));
+			foreach (var child in prm.Children) {
+				string key = child.Key;
+				child.VisibleWhen = () => config.ParamApplies(key);
+			}
 			into.Add(prm);
 		}
 
 		// Loadstar's own scale: 0 to 100 maps to the library's 0 to 1, 50 is the voice's default rate or pitch.
 		private static void BuildParams(CategorySetting into) {
-			into.Add(Localize(new IntSetting("rate", "speech.params.rate", DefaultRate, 0, 100, 5, "speech.params.rate"), "speech.params.rate"));
-			into.Add(Localize(new IntSetting("pitch", "speech.params.pitch", DefaultPitch, 0, 100, 5, "speech.params.pitch"), "speech.params.pitch"));
-			into.Add(Localize(new IntSetting("volume", "speech.params.volume", DefaultVolume, 0, 100, 5, "speech.params.volume"), "speech.params.volume"));
+			into.Add(new IntSetting("rate", "speech.params.rate", DefaultRate, 0, 100, 5, "speech.params.rate"));
+			into.Add(new IntSetting("pitch", "speech.params.pitch", DefaultPitch, 0, 100, 5, "speech.params.pitch"));
+			into.Add(new IntSetting("volume", "speech.params.volume", DefaultVolume, 0, 100, 5, "speech.params.volume"));
 		}
 
 		// Inherit-aware mirror of the voice settings: each int becomes a NullableIntSetting that
@@ -175,39 +194,13 @@ namespace ATSAccessibility.Speech {
 			BuildParams(scratch);
 			foreach (var child in scratch.Children)
 				if (child is IntSetting i)
-					into.Add(Localize(new NullableIntSetting(i.Key, i.LocalizationKey, defaultSub?.Get<IntSetting>(i.Key), i.Min, i.Max, i.Step, i.LocalizationKey), i.LocalizationKey));
-		}
-
-		/// <summary>Give a speech setting its label from the speech string table. The settings classes
-		/// resolve <see cref="Setting.LocalizationKey"/> against the "settings" table only, so the
-		/// label comes through <see cref="Setting.LabelProvider"/> instead.</summary>
-		internal static T Localize<T>(T setting, string key) where T: Setting {
-			setting.LabelProvider = () => Loc.T(key);
-			return setting;
-		}
-
-		private static void SubscribeVoiceChanges() {
-			if (_voiceSetting != null || Default == null || !_initialized) return;
-			_voiceSetting = Default.Tree?.Get<StringSetting>("voice");
-			if (_voiceSetting != null) _voiceSetting.Changed += OnDefaultVoiceChanged;
-		}
-
-		private static void UnsubscribeVoiceChanges() {
-			if (_voiceSetting != null) _voiceSetting.Changed -= OnDefaultVoiceChanged;
-			_voiceSetting = null;
-		}
-
-		private static void OnDefaultVoiceChanged(string voiceId) {
-			if (!Ready) return;
-			var name = VoiceName(Default);
-			if (string.IsNullOrEmpty(name)) name = Default.VoiceLabel;
-			Output(Loc.T("speech.voice_changed", new { voice = name }));
+					into.Add(new NullableIntSetting(i.Key, i.LocalizationKey, defaultSub?.Get<IntSetting>(i.Key), i.Min, i.Max, i.Step, i.LocalizationKey));
 		}
 
 		// ---- the voice tree ----
 
 		/// <summary>The voice tree snapshot (categories in rank order with their voices), re-read when
-		/// the library publishes a new generation. Empty under the Prism fallback.</summary>
+		/// the library publishes a new generation. Empty under a fallback backend.</summary>
 		public static IReadOnlyList<SpeechCategory> Tree() {
 			if (Context == null) return Array.Empty<SpeechCategory>();
 			try {
@@ -251,6 +244,7 @@ namespace ATSAccessibility.Speech {
 			if (string.IsNullOrEmpty(text)) return false;
 #if DEBUG
 			Dev.DevServer.Instance.TapSpeech(text);
+			LastRoute = DescribeRoute(config, interrupt);
 #endif
 			if (Muted) return true;
 			if (!Ready) return false;
@@ -267,13 +261,15 @@ namespace ATSAccessibility.Speech {
 						}
 						return st == Status.Ok;
 					}
-					case SpeechBackend.Prism: {
-						var err = _prism.Output(text, interrupt, braille);
-						if (err != _lastPrismError) {
-							if (err != PrismNative.PrismError.Ok) Main.Log?.Warning("[speech] prism refused a line: " + err);
-							_lastPrismError = err;
+					default: {
+						var backend = FallbackFor(config?.VoiceId);
+						if (backend == null) return false;
+						string error = backend.Output(text, interrupt, braille, config?.Rate ?? DefaultRate, config?.Volume ?? DefaultVolume);
+						if (error != _lastFallbackError) {
+							if (error != null) Main.Log?.Warning("[speech] " + backend.Name + " refused a line: " + error);
+							_lastFallbackError = error;
 						}
-						return err == PrismNative.PrismError.Ok;
+						return error == null;
 					}
 				}
 			} catch (Exception e) {
@@ -282,7 +278,7 @@ namespace ATSAccessibility.Speech {
 			return false;
 		}
 
-		/// <summary>Cut one queue (the whole channel under the Prism fallback). Does nothing while
+		/// <summary>Cut one queue (the whole channel under a fallback). Does nothing while
 		/// muted, so a muted test rig never stops the user's screen reader.</summary>
 		internal static bool SilenceQueue(uint queue) {
 			if (Muted || !Ready) return false;
@@ -302,6 +298,24 @@ namespace ATSAccessibility.Speech {
 		}
 
 #if DEBUG
+		/// <summary>Where the last line went, or would have gone with speech on: the backend, the voice
+		/// and its settings, and whether it interrupted. Recorded while muted too, so a voice change can
+		/// be tested without sound.</summary>
+		public static string LastRoute { get; private set; }
+
+		private static string DescribeRoute(SpeechConfig config, bool interrupt) {
+			try {
+				string settings = "rate " + (config?.Rate ?? DefaultRate) + ", volume " + (config?.Volume ?? DefaultVolume);
+				string how = interrupt ? ", interrupting" : ", queued";
+				if (!Ready) return "nowhere: no backend" + how;
+				if (Active == SpeechBackend.Loadstar) return "loadstar: " + VoiceName(config) + ", " + settings + how;
+				var backend = FallbackFor(config?.VoiceId);
+				return backend?.GetType().Name + ": " + backend?.Name + (backend != null && backend.TakesVoiceSettings ? ", " + settings : "") + how;
+			} catch (Exception e) {
+				return "unknown: " + e.Message;
+			}
+		}
+
 		private static bool _wasMuted;
 
 		/// <summary>Called every frame in debug builds: the moment the dev mute goes on, cut whatever
@@ -323,8 +337,8 @@ namespace ATSAccessibility.Speech {
 						Context.Stop(queue);
 						Context.Flush(queue);
 						return true;
-					case SpeechBackend.Prism:
-						_prism.Stop();
+					default:
+						foreach (var backend in _fallbacks.Values) backend?.Stop();
 						return true;
 				}
 			} catch (Exception e) {
@@ -349,7 +363,7 @@ namespace ATSAccessibility.Speech {
 				Context.Resolve(DefaultProfile(), SpeechFeature.Speak, out var voice, out _, out _);
 				return Context.GetVoice(voice)?.Name ?? "";
 			}
-			return PrismBackendName;
+			return FallbackFor(SpeechVoices.Auto)?.Name ?? "";
 		}
 
 		// ---- recovery ----
@@ -371,22 +385,26 @@ namespace ATSAccessibility.Speech {
 					case SpeechBackend.Loadstar:
 						Context.Refresh();
 						break;
-					case SpeechBackend.Prism:
-						if (!_prism.Reacquire(out var reason)) Main.Log?.Warning("[speech] " + reason);
+					default:
+						// Plain Prism may find a reader started since; a lower fallback may be able to
+						// give way to a better backend by now.
+						if (Active == SpeechBackend.Prism) {
+							if (!OpenFallback(Active, out _).Reacquire(out var reason)) Main.Log?.Warning("[speech] " + reason);
+						} else {
+							CloseBackends();
+							_opened = false;
+							EnsureContext();
+						}
 						break;
 				}
 			} catch (Exception e) {
 				Main.Log?.Error("[speech] reset failed: " + e.Message);
 			}
-			var voice = Default?.Tree?.Get<StringSetting>("voice");
-			bool willAnnounceViaChange = Ready && voice != null && !SpeechVoices.IsInherit(voice.Get()) && voice.Get() != SpeechVoices.Auto;
-			voice?.Set(SpeechVoices.Auto); // persists; announces through OnDefaultVoiceChanged if it changed
-			if (!willAnnounceViaChange) {
-				string name = "";
-				try { name = VoiceName(Default); } catch (Exception e) { Main.Log?.Warning("[speech] naming the voice failed: " + e.Message); }
-				if (string.IsNullOrEmpty(name)) name = Loc.T("speech.voice.none");
-				Output(Loc.T("speech.reset", new { voice = name }), interrupt: true);
-			}
+			Default?.Tree?.Get<StringSetting>("voice")?.Set(SpeechVoices.Auto); // saved
+			string name = "";
+			try { name = VoiceName(Default); } catch (Exception e) { Main.Log?.Warning("[speech] naming the voice failed: " + e.Message); }
+			if (string.IsNullOrEmpty(name)) name = Loc.T("speech.voice.none");
+			Output(Loc.T("speech.reset", new { voice = name }), interrupt: true);
 		}
 
 		// ---- backend selection ----
@@ -408,11 +426,11 @@ namespace ATSAccessibility.Speech {
 				}
 			}
 			value = (value ?? "").Trim().ToLowerInvariant();
-			if (value == "loadstar" || value == "prism") {
+			if (value == "loadstar" || FallbackNamed(value) != SpeechBackend.None) {
 				_forced = value;
 			} else {
 				if (value.Length > 0 && value != "auto")
-					Main.Log?.Warning("[speech] " + _forcedFrom + " is '" + value + "'; expected loadstar or prism. Choosing automatically.");
+					Main.Log?.Warning("[speech] " + _forcedFrom + " is '" + value + "'; expected loadstar, prism, sapi or clipboard. Choosing automatically.");
 				_forcedFrom = null;
 			}
 		}
@@ -423,35 +441,47 @@ namespace ATSAccessibility.Speech {
 				else _failure = "loadstar (forced by " + _forcedFrom + "): " + why;
 				return;
 			}
-			if (_forced == "prism") {
-				if (OpenPrism(out var why)) Choose(SpeechBackend.Prism, "forced by " + _forcedFrom);
-				else _failure = "prism (forced by " + _forcedFrom + "): " + why;
+			if (_forced.Length > 0) {
+				var backend = FallbackNamed(_forced);
+				if (OpenFallback(backend, out var why) != null) Choose(backend, "forced by " + _forcedFrom);
+				else _failure = _forced + " (forced by " + _forcedFrom + "): " + why;
 				return;
 			}
 
 			if (OpenLoadstar(out var loadstarWhy)) {
 				var weak = LoadstarCannotSpeak();
 				if (weak == null) { Choose(SpeechBackend.Loadstar, "automatic"); return; }
-				// Loadstar opened but has nothing better than the clipboard. Plain Prism may still reach
-				// a backend Loadstar does not list, so try it, and go back to Loadstar if it fails. One
-				// Prism context at a time: Loadstar holds its own, so close Loadstar first.
-				Main.Log?.Warning("[speech] " + weak + "; trying plain prism");
+				// Loadstar opened but has nothing better than the clipboard. Plain Prism or SAPI may
+				// still reach a voice, so try them; the clipboard is the last of them too. One Prism
+				// context at a time: Loadstar holds its own, so close Loadstar first.
+				Main.Log?.Warning("[speech] " + weak + "; trying the fallbacks");
 				CloseBackends();
-				if (OpenPrism(out var prismWhy)) { Choose(SpeechBackend.Prism, "automatic fallback: " + weak); return; }
-				if (OpenLoadstar(out loadstarWhy)) { Choose(SpeechBackend.Loadstar, "automatic, although " + weak + "; plain prism failed too: " + prismWhy); return; }
-				_failure = "loadstar: " + weak + ", then " + loadstarWhy + "; prism: " + prismWhy;
-				return;
+				loadstarWhy = weak;
+			} else {
+				Main.Log?.Warning("[speech] loadstar unavailable (" + loadstarWhy + "); trying the fallbacks");
 			}
-			Main.Log?.Warning("[speech] loadstar unavailable (" + loadstarWhy + "); trying plain prism");
-			if (OpenPrism(out var prismReason)) { Choose(SpeechBackend.Prism, "automatic fallback: loadstar " + loadstarWhy); return; }
-			_failure = "loadstar: " + loadstarWhy + "; prism: " + prismReason;
+			string failures = "loadstar: " + loadstarWhy;
+			foreach (var backend in new[] { SpeechBackend.Prism, SpeechBackend.Sapi, SpeechBackend.Clipboard }) {
+				if (OpenFallback(backend, out var why) != null) { Choose(backend, "automatic fallback: " + failures); return; }
+				failures += "; " + backend.ToString().ToLowerInvariant() + ": " + why;
+			}
+			_failure = failures; // not reached while the clipboard always opens
+		}
+
+		private static SpeechBackend FallbackNamed(string name) {
+			switch (name) {
+				case "prism": return SpeechBackend.Prism;
+				case "sapi": return SpeechBackend.Sapi;
+				case "clipboard": return SpeechBackend.Clipboard;
+				default: return SpeechBackend.None;
+			}
 		}
 
 		private static void Choose(SpeechBackend backend, string why) {
 			Active = backend;
 			_selection = why;
 			_lastLoadstarStatus = Status.Ok;
-			_lastPrismError = PrismNative.PrismError.Ok;
+			_lastFallbackError = null;
 		}
 
 		private static bool OpenLoadstar(out string reason) {
@@ -489,7 +519,8 @@ namespace ATSAccessibility.Speech {
 
 		// Null when Loadstar has a real voice to speak through; otherwise why not.
 		private static string LoadstarCannotSpeak() {
-			var st = Context.Resolve(DefaultProfile(), SpeechFeature.Speak, out var voice, out _, out _);
+			// The automatic voice, not the saved pick: a player who picked the clipboard meant it.
+			var st = Context.Resolve(Profile.Default, SpeechFeature.Speak, out var voice, out _, out _);
 			if (st != Status.Ok) return "loadstar has no voice that can speak (" + st + ")";
 			if (Context.Generation == 0) return null; // not probed yet: trust it
 			var leaf = Context.GetVoice(voice);
@@ -500,13 +531,28 @@ namespace ATSAccessibility.Speech {
 			return null;
 		}
 
-		private static bool OpenPrism(out string reason) {
-			reason = Preload("prism.dll");
-			if (reason != null) return false;
-			var prism = new PrismBackend();
-			if (!prism.Open(out reason)) return false;
-			_prism = prism;
-			return true;
+		// The open backend of this kind, opening it on first use. Null when it cannot be opened; that
+		// is remembered until the backends are closed (F9, a reload), not retried for every line.
+		private static IFallbackBackend OpenFallback(SpeechBackend kind, out string reason) {
+			reason = null;
+			if (_fallbacks.TryGetValue(kind, out var open)) return open;
+			IFallbackBackend backend;
+			switch (kind) {
+				case SpeechBackend.Prism:
+					reason = Preload("prism.dll");
+					backend = new PrismBackend();
+					break;
+				case SpeechBackend.Sapi: backend = new SapiBackend(); break;
+				case SpeechBackend.Clipboard: backend = new ClipboardBackend(); break;
+				default: return null;
+			}
+			if (reason == null && backend.Open(out reason)) {
+				_fallbacks[kind] = backend;
+				return backend;
+			}
+			_fallbacks[kind] = null;
+			Main.Log?.Warning("[speech] " + kind + " could not be opened: " + reason);
+			return null;
 		}
 
 		private static void CloseBackends() {
@@ -518,11 +564,10 @@ namespace ATSAccessibility.Speech {
 			if (ctx != null) {
 				try { ctx.Dispose(); } catch (Exception e) { Main.Log?.Error("[speech] loadstar dispose: " + e.Message); }
 			}
-			var prism = _prism;
-			_prism = null;
-			if (prism != null) {
-				try { prism.Close(); } catch (Exception e) { Main.Log?.Error("[speech] prism close: " + e.Message); }
+			foreach (var backend in _fallbacks.Values) {
+				try { backend?.Close(); } catch (Exception e) { Main.Log?.Error("[speech] closing " + backend.GetType().Name + ": " + e.Message); }
 			}
+			_fallbacks.Clear();
 			Active = SpeechBackend.None;
 		}
 
@@ -584,14 +629,17 @@ namespace ATSAccessibility.Speech {
 					if (fellBack) sb.Append(", fell back");
 					if (leaf != null && leaf.Has(SpeechFeature.ScreenReader)) sb.Append(", screen reader");
 					sb.Append(')');
-				} else if (Active == SpeechBackend.Prism && _prism != null) {
-					sb.Append("\nvoice: prism backend ").Append(_prism.Name.Length > 0 ? _prism.Name : "<unnamed>")
-						.Append(_prism.IsScreenReader ? " (screen reader)" : " (synthesizer)");
+				} else {
+					var backend = FallbackFor(Default?.VoiceId);
+					if (backend != null) sb.Append("\nvoice: pick ").Append(Default?.VoiceId ?? SpeechVoices.Auto).Append(" speaks through ").Append(backend.Name);
 				}
 			} catch (Exception e) {
 				sb.Append("\nstate read failed: ").Append(e.Message);
 			}
 			if (_failure != null) sb.Append("\nfailure: ").Append(_failure);
+#if DEBUG
+			sb.Append("\nlast line: ").Append(LastRoute ?? "none");
+#endif
 			sb.Append("\nmuted: ").Append(Muted ? "yes" : "no");
 			return sb.ToString();
 		}

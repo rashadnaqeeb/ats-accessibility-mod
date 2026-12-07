@@ -68,6 +68,10 @@ namespace ATSAccessibility.Input {
 		/// <summary>Whether a category is live this frame.</summary>
 		public static bool IsLive(InputCategory category) => _activeCats.Contains(category);
 
+		/// <summary>Whether a binding would fire its action this frame: its category is live and no
+		/// higher claim has taken the chord.</summary>
+		public static bool IsLive(InputBinding binding) => _live.Contains(binding);
+
 		/// <summary>Whether the action with this key is held through a LIVE (unshadowed, active-category)
 		/// binding, for per-frame polling such as a held cursor key. A held key stops counting the
 		/// instant a higher claim takes the chord.</summary>
