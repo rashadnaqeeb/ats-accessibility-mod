@@ -91,14 +91,19 @@ namespace ATSAccessibility.Screens.Choices {
 
 		/// <summary>The speech bubble of a pick popup as one line: who speaks, their title, what
 		/// they say. <paramref name="bubble"/> is the object that holds those texts.</summary>
-		public static void Dialogue(this GraphBuilder b, Component bubble) {
-			if (bubble != null) b.LineOf(bubble, () => Texts(bubble));
+		/// <param name="popup">Some pick popups carry an "Info" icon whose tooltip explains the
+		/// pick; it is no field of theirs, so it is found by that name. Space on the line reads it.</param>
+		public static void Dialogue(this GraphBuilder b, Component bubble, Popup popup = null) {
+			if (bubble == null) return;
+			var node = b.LineOf(bubble, () => Texts(bubble));
+			var info = popup != null && popup.content != null ? popup.content.Find("Info") : null;
+			if (info != null) node.WithDetails(Details.OfControl(info));
 		}
 
 		/// <summary>The same for a popup that keeps no reference to its bubble: it is the child
 		/// of the content object with this name.</summary>
 		public static void Dialogue(this GraphBuilder b, Popup popup, string name)
-			=> b.Dialogue(popup.content != null ? popup.content.Find(name) : null);
+			=> b.Dialogue(popup.content != null ? popup.content.Find(name) : null, popup);
 
 		/// <summary>A popup's close button. Most are a cross with no text and no tooltip, which
 		/// nothing would name: those read "Close".</summary>
@@ -133,27 +138,37 @@ namespace ATSAccessibility.Screens.Choices {
 		/// <summary>Make Enter on a node click <paramref name="control"/> and then say what came
 		/// of it. <paramref name="result"/> is asked only after a click the control took; a
 		/// refused click says "Unavailable" as everywhere.</summary>
-		public static NodeVtable WithResult(this NodeVtable node, Component control, Func<string> result) {
+		public static NodeVtable WithResult(this NodeVtable node, Component control, Func<string> result)
+			=> node.WithResult(control, () => null, _ => result());
+
+		/// <summary>The same for a result that names something the click does away with:
+		/// <paramref name="before"/> is read just before the click and handed to
+		/// <paramref name="result"/>.</summary>
+		public static NodeVtable WithResult(this NodeVtable node, Component control, Func<string> before, Func<string, string> result) {
 			bool pressed = false;
+			string was = null;
 			node.OnActivate = () => {
+				was = before();
 				pressed = Press.Left(control);
 				if (!pressed) ControlNodes.Refuse();
 			};
-			node.StateText = () => pressed ? result() : null;
+			node.StateText = () => pressed ? result(was) : null;
 			return node;
 		}
 
 		/// <summary>
 		/// Make Enter on an option's node click its pick button and say what was picked. The game
 		/// then either closes the popup or fills the same slots with the next pick; in the second
-		/// case the option now under the focus is read after it. Nothing is said when the click
-		/// changed neither (the cornerstone pick waiting for the limit popup).
+		/// case the option now under the focus is read after it, unless the next pick has fewer
+		/// options and this slot is gone. Nothing is said when the click changed neither (the
+		/// cornerstone pick waiting for the limit popup).
 		/// </summary>
+		/// <param name="slot">The option's slot, which the game hides when it is not used.</param>
 		/// <param name="shown">Whether the popup is still up.</param>
 		/// <param name="option">What the slot holds, to tell that it was replaced.</param>
 		/// <param name="name">The option's name.</param>
 		/// <param name="line">The option as it is read on arrival.</param>
-		public static NodeVtable WithPick(this NodeVtable node, Component button, Func<bool> shown, Func<object> option,
+		public static NodeVtable WithPick(this NodeVtable node, Component button, Component slot, Func<bool> shown, Func<object> option,
 			Func<string> name, Func<string> line) {
 			bool pressed = false;
 			object was = null;
@@ -166,7 +181,7 @@ namespace ATSAccessibility.Screens.Choices {
 			};
 			node.StateText = () => {
 				if (!pressed) return null;
-				if (!shown()) return Loc.T("choices.picked", new { name = picked });
+				if (!shown() || !GraphBuilderControls.Shown(slot)) return Loc.T("choices.picked", new { name = picked });
 				if (ReferenceEquals(option(), was)) return null;
 				return Loc.T("choices.picked_next", new { name = picked, next = line() });
 			};

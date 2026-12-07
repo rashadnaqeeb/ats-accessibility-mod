@@ -4,6 +4,8 @@
 	"_choices.picked_next": "Spoken after a pick when another pick follows at once. {next} is the first option of the next pick.",
 	"choices.picked_next": "Picked: {name}. Next pick: {next}",
 	"choices.encyclopedia": "Open encyclopedia",
+	"_choices.next_pick": "Spoken when one pick is declined and the next follows. {options} are the names of the new options.",
+	"choices.next_pick": "Next pick: {options}",
 
 	"choices.blueprints.title": "Blueprint pick",
 	"_choices.blueprints.wanted": "Marks a building that an order asks for.",
@@ -14,7 +16,7 @@
 
 	"choices.limit.title": "Choose cornerstone to remove",
 	"choices.limit.unmarked": "not selected",
-	"choices.limit.removed": "Removed",
+	"choices.limit.removed": "Removed {name}",
 
 	"choices.newcomers.title": "Newcomers",
 	"_choices.newcomers.goods": "The goods a group of newcomers brings. {goods} is a list like \"10 Planks, 5 Berries\".",

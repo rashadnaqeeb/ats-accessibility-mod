@@ -4,7 +4,7 @@
   "choices.cornerstones.ethereal": "éthéré",
   "choices.limit.title": "Choisir un Pilier à retirer",
   "choices.limit.unmarked": "non sélectionné",
-  "choices.limit.removed": "Retiré",
+  "choices.limit.removed": "{name} retiré",
   "choices.newcomers.title": "Nouveaux arrivants",
   "choices.orders.title": "Missions",
   "choices.orders.delivered": "Livrée, {name}",

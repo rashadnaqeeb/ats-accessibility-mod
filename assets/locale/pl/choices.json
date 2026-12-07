@@ -4,7 +4,7 @@
   "choices.cornerstones.ethereal": "eteryczny",
   "choices.limit.title": "Wybierz Kamień Węgielny do usunięcia",
   "choices.limit.unmarked": "niewybrane",
-  "choices.limit.removed": "Usunięto",
+  "choices.limit.removed": "Usunięto {name}",
   "choices.newcomers.title": "Nowi przybysze",
   "choices.orders.title": "Rozkazy",
   "choices.orders.delivered": "Dostarczono, {name}",

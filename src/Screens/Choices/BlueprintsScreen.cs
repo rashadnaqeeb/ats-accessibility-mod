@@ -19,7 +19,7 @@ namespace ATSAccessibility.Screens.Choices {
 
 		protected override void Build(GraphBuilder b, ReputationRewardsPopup popup) {
 			b.BeginStop("options");
-			b.Dialogue(popup.textTyper.transform.parent);
+			b.Dialogue(popup.textTyper.transform.parent, popup);
 			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -29,7 +29,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
 					.WithDetails(Details.Of(() => slot.model))
-					.WithPick(slot.button, popup.IsShown, () => slot.model, () => slot.nameText.text, () => Line(slot));
+					.WithPick(slot.button, slot, popup.IsShown, () => slot.model, () => slot.nameText.text, () => Line(slot));
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}

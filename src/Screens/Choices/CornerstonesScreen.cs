@@ -30,7 +30,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
 					.WithDetails(Details.Of(() => slot.model))
-					.WithPick(slot.button, popup.IsShown, () => slot.model, () => slot.nameText.text, () => Line(slot));
+					.WithPick(slot.button, slot, popup.IsShown, () => slot.model, () => slot.nameText.text, () => Line(slot));
 			}
 
 			b.BeginStop("buttons");
@@ -39,7 +39,7 @@ namespace ATSAccessibility.Screens.Choices {
 				.WithDetails(Details.OfControl(popup.extendSlot))
 				.WithResult(popup.extendSlot.button, () => Names(popup));
 			b.Button(popup.skipButton).WithPrice(popup.declineGoodSlot)
-				.WithResult(popup.skipButton, () => popup.IsShown() ? Names(popup) : null);
+				.WithResult(popup.skipButton, () => popup.IsShown() ? Loc.T("choices.next_pick", new { options = Names(popup) }) : null);
 			b.Poll(popup.pollPanel);
 			b.Close(popup.closeButton);
 		}
@@ -77,7 +77,9 @@ namespace ATSAccessibility.Screens.Choices {
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var node = GraphNodes.ChoiceOption(() => Details.NameOf(slot.state), () => popup.currentPerk == slot.state, null);
-				node.WithDetails(Details.Of(() => slot.state))
+				// The amount written on the cornerstone's icon ("+50%"), where it has one.
+				node.WithValue(() => slot.slot.model != null ? slot.slot.model.GetAmountText() : null)
+					.WithDetails(Details.Of(() => slot.state))
 					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
 				if (first) b.SetStart(ControlNodes.Id(slot.button));
 				first = false;
@@ -87,7 +89,7 @@ namespace ATSAccessibility.Screens.Choices {
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton)
 				.WithValue(() => popup.currentPerk != null ? Details.NameOf(popup.currentPerk) : null)
-				.WithResult(popup.confirmButton, () => Loc.T("choices.limit.removed"));
+				.WithResult(popup.confirmButton, () => Details.NameOf(popup.currentPerk), name => Loc.T("choices.limit.removed", new { name }));
 			b.Button(popup.cancelButton);
 		}
 	}

@@ -58,7 +58,8 @@ namespace ATSAccessibility.Screens.Choices {
 				var active = slot.active;
 				b.StartRow();
 				b.AddItem(id, ControlNodes.Button(active.completeButton, () => active.nameText.text)
-					.WithValue(() => ChoiceParts.Objectives(active.objectives))
+					// Not live: the line carries what is in storage, which changes all the time.
+					.WithValue(() => ChoiceParts.Objectives(active.objectives), live: false)
 					// The game writes a timed order's time left on its Deliver button. Not live: it ticks.
 					.WithValue(() => active.model != null && active.model.canBeFailed ? active.buttonText.text : null, live: false)
 					.WithValue(() => active.readyToCompleteContent.activeSelf ? Loc.T("choices.orders.ready") : null)
@@ -68,7 +69,11 @@ namespace ATSAccessibility.Screens.Choices {
 				b.EndRow();
 			} else if (GraphBuilderControls.Shown(slot.toPick)) {
 				var toPick = slot.toPick;
-				b.AddItem(id, ControlNodes.Button(toPick.pickButton, () => toPick.header.text).WithDetails(details));
+				// With a single offer the game takes it at once and opens no pick: then say what it took.
+				b.AddItem(id, ControlNodes.Button(toPick.pickButton, () => toPick.header.text).WithDetails(details)
+					.WithResult(toPick.pickButton, () => GraphBuilderControls.Shown(slot.active)
+						? Loc.T("choices.picked", new { name = slot.active.nameText.text })
+						: null));
 			} else if (GraphBuilderControls.Shown(slot.locked)) {
 				// "Locked", then for a slot on a timer the slot's own "unlocks in" and time. Not live: it ticks.
 				b.AddItem(id, GraphNodes.Text(() => Details.NameOf(slot.state))
@@ -91,7 +96,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// A timed offer that ran out stays in the list, saying so, and cannot be picked.
 	/// </summary>
 	public sealed class OrderPickScreen: PopupScreen<OrderPickPopup> {
-		public OrderPickScreen() : base(titleKey: "choices.orderpick.title", close: p => p.hideButton) { }
+		public OrderPickScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.orderpick.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, OrderPickPopup popup) {
 			b.BeginStop("options");
@@ -102,9 +107,9 @@ namespace ATSAccessibility.Screens.Choices {
 				if (first) b.SetStart(ControlNodes.Id(slot.pickButton));
 				first = false;
 				b.Button(slot.pickButton, () => slot.nameText.text)
-					.WithValue(() => slot.failedContent.activeSelf ? ChoiceParts.Texts(slot.failedContent.transform) : Value(slot))
+					.WithValue(() => slot.failedContent.activeSelf ? ChoiceParts.Texts(slot.failedContent.transform) : Value(slot), live: false)
 					.WithDetails(Details.Of(() => slot.pick))
-					.WithPick(slot.pickButton, popup.IsShown, () => slot.pick, () => slot.nameText.text, () => slot.nameText.text);
+					.WithPick(slot.pickButton, slot, popup.IsShown, () => slot.pick, () => slot.nameText.text, () => slot.nameText.text);
 			}
 
 			b.BeginStop("buttons");

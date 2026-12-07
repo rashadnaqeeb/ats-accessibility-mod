@@ -4,7 +4,7 @@
   "choices.cornerstones.ethereal": "ätherisch",
   "choices.limit.title": "Grundstein zum Entfernen wählen",
   "choices.limit.unmarked": "nicht ausgewählt",
-  "choices.limit.removed": "Entfernt",
+  "choices.limit.removed": "{name} entfernt",
   "choices.newcomers.title": "Neuankömmlinge",
   "choices.orders.title": "Aufträge",
   "choices.orders.delivered": "Geliefert, {name}",

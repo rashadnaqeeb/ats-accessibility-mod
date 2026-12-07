@@ -4,7 +4,7 @@
   "choices.cornerstones.ethereal": "虚幻",
   "choices.limit.title": "选择要移除的基石",
   "choices.limit.unmarked": "未选择",
-  "choices.limit.removed": "已移除",
+  "choices.limit.removed": "已移除 {name}",
   "choices.newcomers.title": "新来者",
   "choices.orders.title": "指令",
   "choices.orders.delivered": "已交付,{name}",

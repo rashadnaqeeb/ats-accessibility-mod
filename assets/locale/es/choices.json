@@ -4,7 +4,7 @@
   "choices.cornerstones.ethereal": "etéreo",
   "choices.limit.title": "Elige un elemento clave para eliminar",
   "choices.limit.unmarked": "no seleccionado",
-  "choices.limit.removed": "Eliminado",
+  "choices.limit.removed": "{name} eliminado",
   "choices.newcomers.title": "Recién llegados",
   "choices.orders.title": "Órdenes",
   "choices.orders.delivered": "Entregado, {name}",

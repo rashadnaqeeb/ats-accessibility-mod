@@ -25,7 +25,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => Villagers(slot))
 					.WithValue(() => Goods(slot))
 					.WithDetails(Details.Of(() => slot.group))
-					.WithPick(slot.button, popup.IsShown, () => slot.group, () => Villagers(slot), () => Villagers(slot));
+					.WithPick(slot.button, slot, popup.IsShown, () => slot.group, () => Villagers(slot), () => Villagers(slot));
 			}
 
 			b.BeginStop("buttons");
