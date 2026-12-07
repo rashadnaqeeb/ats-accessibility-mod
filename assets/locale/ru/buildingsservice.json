@@ -1,8 +1,20 @@
 {
-  "buildingsservice.section.bait": "Наживка",
+  "buildingsservice.section.bait": "Приманка",
+  "buildingsservice.section.goods": "Товары",
+  "buildingsservice.section.view": "Вид",
   "buildingsservice.house.locked": "Заблокировано",
+  "buildingsservice.service.free": "Не расходует товары",
+  "buildingsservice.service.species": "Расы с этой нуждой: {species}",
   "buildingsservice.effect.active": "активно",
-  "buildingsservice.effect.workers": "требуется {workers} рабочих",
-  "buildingsservice.goods.minimum_value": "резерв {amount}",
-  "buildingsservice.goods.tracked": "Отслеживается"
+  "buildingsservice.effect.workers": "нужно рабочих: {workers}",
+  "buildingsservice.poro.effect": "от {percent}",
+  "buildingsservice.poro.feed": "{goods}, станет {percent}",
+  "buildingsservice.poro.change": "Сменить товар",
+  "buildingsservice.bait.mode": "Режим приманки",
+  "buildingsservice.goods.minimum_value": "запас {amount}",
+  "buildingsservice.goods.keep": "Держать запас",
+  "buildingsservice.goods.tracked": "отслеживается",
+  "buildingsservice.view.clear": "Очистить поиск",
+  "buildingsservice.effect.inactive": "неактивно",
+  "buildingsservice.shrine.used": "всего использований: {count}"
 }

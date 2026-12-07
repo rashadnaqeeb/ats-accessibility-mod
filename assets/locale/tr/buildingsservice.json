@@ -1,0 +1,20 @@
+{
+  "buildingsservice.section.bait": "Yem",
+  "buildingsservice.section.goods": "Ürünler",
+  "buildingsservice.section.view": "Görünüm",
+  "buildingsservice.house.locked": "Kilitli",
+  "buildingsservice.service.free": "Ürün kullanmaz",
+  "buildingsservice.service.species": "İsteyenler: {species}",
+  "buildingsservice.effect.active": "etkin",
+  "buildingsservice.effect.workers": "gereken işçi: {workers}",
+  "buildingsservice.poro.effect": "en az {percent}",
+  "buildingsservice.poro.feed": "{goods}, sonrasında {percent}",
+  "buildingsservice.poro.change": "Ürünü değiştir",
+  "buildingsservice.bait.mode": "Yem modu",
+  "buildingsservice.goods.minimum_value": "asgari sınır {amount}",
+  "buildingsservice.goods.keep": "Asgari sınırı kullan",
+  "buildingsservice.goods.tracked": "takip ediliyor",
+  "buildingsservice.view.clear": "Aramayı temizle",
+  "buildingsservice.effect.inactive": "etkin değil",
+  "buildingsservice.shrine.used": "toplam kullanım: {count}"
+}

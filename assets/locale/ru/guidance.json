@@ -1,1 +1,25 @@
-{}
+{
+  "guidance.wiki.search": "Поиск: {category}",
+  "guidance.wiki.count": {
+    "one": "{count} запись",
+    "few": "{count} записи",
+    "many": "{count} записей"
+  },
+  "guidance.wiki.filter": "Фильтр",
+  "guidance.wiki.clear": "Очистить поиск",
+  "guidance.wiki.empty": "Нет записей",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Подождите, обучение ещё не готово",
+  "guidance.tutorial.none": "Сейчас нет указаний обучения",
+  "guidance.tutorial.hint.camera": "С клавиатуры: двигайте курсор карты клавишами {keys}.",
+  "guidance.tutorial.hint.blueprint": "С клавиатуры: нажимайте {next} до раздела «{stop}», затем {press} на пункте «Чертежи».",
+  "guidance.tutorial.hint.time": "С клавиатуры: нажмите {anywhere} или, на карте, {map}.",
+  "guidance.tutorial.hint.reputation": "С клавиатуры: нажмите {map} на карте или {anywhere} в любом месте, чтобы услышать репутацию и нетерпение.",
+  "guidance.tutorial.hint.build": "С клавиатуры: после этого сообщения нажимайте {next} до раздела «{stop}», наберите название здания и нажмите {press}, затем выберите место клавишами {keys} и нажмите {place}.",
+  "guidance.tutorial.hint.engines": "С клавиатуры: панель мастерской открыта. Нажимайте {next} до раздела «{stop}», затем {press} на кнопке, которая соединяет трубы.",
+  "guidance.tutorial.hint.capital": "С клавиатуры: нажимайте {next} до раздела «{stop}», затем {press} на пункте «{line}».",
+  "guidance.tutorial.hint.cycle": "С клавиатуры: нажимайте {next} до раздела «{stop}», затем {press} на пункте «{line}».",
+  "guidance.tutorial.hint.embark": "С клавиатуры: перемещайтесь по карте клавишами {keys} и нажмите {press} на клетке в пределах досягаемости. {status} говорит, можно ли отправиться на эту клетку.",
+  "guidance.intro.title": "Вступление. Чтобы пропустить, удерживайте {key}.",
+  "guidance.bind.tutorial.repeat": "Повторить указание обучения"
+}

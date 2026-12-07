@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Konuşma",
+  "speech.voice": "Ses",
+  "speech.voice.auto": "Otomatik (ekran okuyucun veya varsayılan ses)",
+  "speech.voice.category_auto": "{category}: Varsayılan",
+  "speech.voice.not_running": "{voice} (çalışmıyor)",
+  "speech.voice.unknown": "Bilinmeyen ses",
+  "speech.voice.none": "ses yok",
+  "speech.category.screen_readers": "Ekran okuyucular",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "OneCore sesleri",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Pano",
+  "speech.params": "Ses ayarları",
+  "speech.params.rate": "Hız",
+  "speech.params.pitch": "Perde",
+  "speech.params.volume": "Ses düzeyi",
+  "speech.reset": "Konuşma sıfırlandı: {voice}"
+}
