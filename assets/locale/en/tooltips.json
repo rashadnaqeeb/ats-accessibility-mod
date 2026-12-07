@@ -18,5 +18,9 @@
 	"tooltips.good.made_in": "Made in {building}",
 	"tooltips.good.made_in_grade": "Made in {building}, {grade}",
 	"tooltips.good.used_for": "Used for: {goods}",
-	"tooltips.good.needed_by": "Needed by: {species}"
+	"tooltips.good.needed_by": "Needed by: {species}",
+	"tooltips.villager.needs_unmet": "Not met: {needs}",
+	"tooltips.worldfield.unexplored": "Unexplored",
+	"tooltips.worldfield.wants": "Wants: {goods}",
+	"tooltips.worldfield.seal_requires": "Requires {amount} {fragments}"
 }
