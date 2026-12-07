@@ -143,6 +143,8 @@ For each report: read it, check the diff stays within the owned files, merge, bu
 
 ## When to involve the owner
 
+The owner's rules, 2026-12-07: write in this thread only for a question or something broken ("questions only"); no summaries of reports or merges unless asked. Every open question goes through the question tool (AskUserQuestion, no previews), batched, never buried in a message. The watchdog runs hourly and answers "OK" when all is well. The real copy is refreshed at milestones (after wave 2, after wave 3, then as agreed), not after every merge.
+
 - Right after F1: a five-minute check by the owner with real keys and the real screen reader. T1 injects input and reads a speech tap, so nothing an agent does proves the physical keyboard path (including Ctrl+arrows through Karabiner) or audible speech through Sommelier. Ask the owner whether to install that build into the real copy or have them launch the rig.
 - After wave 2, and again after wave 3: say it can be tried, and how. Keep working meanwhile.
 - Design questions with no answer in the end state, and anything touching the VM, pushes or releases. The real install and saves need no permission, but say so when they are used.
@@ -180,3 +182,9 @@ For each report: read it, check the diff stays within the owned files, merge, bu
   - X1 Scanner, Fable, branch `rewrite-x1`, owns `src/Map/Scanner`, `scanner.json`, `docs/scanner.md`: `mcp:launch:e63e81e79cd0edc6ce851f6a267eaadd830a2240e413d1033d3b2d2d60e68153`. Will report key collisions between Civ V's scanner keys and the kept map keys; that needs the owner.
   - X1 early notes: it adds its registration calls to `src/ModuleMain.cs` (allowed); beeps are generated in code on its own AudioSource; search is a map mode. For M1: the scanner's custom categories are a settings subtree that changes while open (add, rename, keywords, toggles, delete), so the settings screen must render a dynamic subtree. Interim keys: Ctrl+Shift+arrows for direction scope, J, U, Y for custom categories.
 - Hex probe 2026-12-07: flat-topped on screen, confirmed by T1 (neighbours straight up and down, four diagonals, camera tilted 35 degrees, no turn). K3 is porting the Civ V hex handling with Q, W, E, Z, X, C and writing the shared hex geometry X1 will use. K3 reports again when done.
+- K2 merged 2026-12-07 (renderers, details reader, tooltip reader, text cleanup; 126 tests). Thread open for two follow-ups (one list-of-links helper instead of nine copies; icon-labelled numbers without labels), then settle. Screen threads use `Details.Of(model)`, `Details.OfControl(control)`, `Details.OfText(...)`; maps use `Details.Open(thing)`. Not tested: ore, a sealed hex, a named city, other game languages.
+  - Owner: no cue on a line that links to another thing. Stays as built.
+- K1 merged 2026-12-07 (controls, `PopupScreen<T>`, `ViewScreen<T>`, common screens, `docs/screens.md`; 136 tests). It changed `src/FocusMode.cs` (key block holds for the whole frame): accepted. Thread open as keeper of the UI core, with one task: the shared pointer widgets (GoodSlider, GoodsMenu, IngredientsMenu, RadialMenu, storage slot and building list tooltips).
+- `docs/coverage.md` lists every game view with its owner thread and state. Keep it current at each merge.
+- For the owner, at the wave 2 milestone (question tool): real typing into a text field, holding Enter on a hold button and Shift with steppers cannot be tested in the rig; type-ahead can land on Quit when a typed word is not in the current stop ("credits" matches "it" in Quit), and Enter then quits with no confirmation.
+- Wave 3 pilots started 2026-12-07: S1 and S4 (ids below when launched).

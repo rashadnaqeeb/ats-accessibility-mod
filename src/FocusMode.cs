@@ -47,9 +47,26 @@ namespace ATSAccessibility {
 		/// <summary>True while the game's keyboard actions are being swallowed.</summary>
 		public static bool Blocking {
 			get {
-				if (!Active) return false;
+				// From this frame's tick on, the answer is the one the tick saw. A key the mod acts on
+				// can close the screen that was blocking (Escape closing a popup with no mod screen
+				// under it); the game, polling later in the same frame, must still not see that key,
+				// or one press would close the popup and then do the game's own Escape as well.
+				return BlockingScreen != null;
+			}
+		}
+
+		private static int _latchFrame = -1;
+		private static Screen _latched;
+
+		// The screen that blocks the game's keys: the one this frame's tick saw, even after it has
+		// left the stack, so that it can still be asked which game actions it lets through.
+		private static Screen BlockingScreen => _latchFrame == UnityEngine.Time.frameCount ? _latched : BlockingScreenNow;
+
+		private static Screen BlockingScreenNow {
+			get {
+				if (!Active) return null;
 				var screen = ScreenManager.Current;
-				return screen != null && !screen.CapturesRawInput;
+				return screen != null && !screen.CapturesRawInput ? screen : null;
 			}
 		}
 
@@ -57,6 +74,8 @@ namespace ATSAccessibility {
 
 		public static void Set(bool on) {
 			if (on == Active) return;
+			_latchFrame = -1;
+			_latched = null;
 			if (!on) { Active = false; Unpatch(); return; }
 			if (_patchFailed) return; // logged once; a restart or reload is the retry
 			try {
@@ -72,7 +91,9 @@ namespace ATSAccessibility {
 
 		/// <summary>Per frame, before the mod's input poll and long before the UI module runs.</summary>
 		public static void Tick() {
-			if (!Blocking) return;
+			_latched = BlockingScreenNow;
+			_latchFrame = UnityEngine.Time.frameCount;
+			if (_latched == null) return;
 			var eventSystem = EventSystem.current;
 			if (eventSystem == null) return;
 			if (eventSystem.currentSelectedGameObject == null) return;
@@ -128,10 +149,23 @@ namespace ATSAccessibility {
 			_harmony = null;
 		}
 
+		// Runs inside the game's own input polls, many of them reactive loops that one exception
+		// ends for good: it must never throw. On any failure the game keeps the key.
 		private static bool Swallows(InputAction action) {
-			if (!Blocking) return false;
-			return action == null || !ScreenManager.Current.AllowsGameAction(action.name);
+			try {
+				var screen = BlockingScreen;
+				if (screen == null) return false;
+				return action == null || !screen.AllowsGameAction(action.name);
+			} catch (Exception e) {
+				if (!_swallowFailed) {
+					_swallowFailed = true;
+					Main.Log?.Error("[focus] deciding whether the game gets a key threw; the game keeps it: " + e);
+				}
+				return false;
+			}
 		}
+
+		private static bool _swallowFailed;
 
 		private static bool WasTriggeredPrefix(InputAction action, ref bool __result) {
 			if (!Swallows(action)) return true;
@@ -148,7 +182,7 @@ namespace ATSAccessibility {
 		}
 
 		private static bool KeyPrefix(ref bool __result) {
-			if (!Blocking) return true;
+			if (!Swallows(null)) return true;
 			__result = false;
 			return false;
 		}

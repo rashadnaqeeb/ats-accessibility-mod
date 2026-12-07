@@ -41,7 +41,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!DangerKnown(glade)) doc.Line(Loc.T("tooltips.glade.danger_unknown"));
 			else if (glade.dangerLevel >= DangerLevel.Forbidden) doc.Text(GameData.Text("GameUI_ForbiddenIcon_Tooltip_Desc"));
 			else if (glade.dangerLevel >= DangerLevel.Dangerous) doc.Text(GameData.Text("GameUI_DangerIcon_Tooltip_Desc"));
-			else doc.Fact(Loc.T("tooltips.glade.danger"), glade.dangerLevel.Localize());
+			else doc.Fact(Loc.T("tooltips.danger"), glade.dangerLevel.Localize());
 
 			// The treasure stag's bar on the marker (RewardChaseProgressBar).
 			if (glade.hasRewardChase && !glade.wasDiscovered && DangerKnown(glade)) {
@@ -147,7 +147,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		private static string Counted(int count, string name) =>
-			count > 1 ? Loc.T("tooltips.amount_of", new { amount = count, name }) : name;
+			count > 1 ? GameData.Amount(count, name) : name;
 
 		// Each name once, in the order first met, with how often it occurs.
 		private static List<KeyValuePair<string, int>> Tally(List<string> names) {

@@ -234,7 +234,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>"10 Planks", or the bare name when no amount is given.</summary>
 		public static string Amount(GoodModel good, int amount) {
 			string name = good.displayName.Text;
-			return amount > 0 ? Loc.T("tooltips.amount_of", new { amount, name }) : name;
+			return amount > 0 ? GameData.Amount(amount, name) : name;
 		}
 
 		/// <summary>A building's recipes in the game's order: in a settlement the ones it has in
