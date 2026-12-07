@@ -25,7 +25,9 @@ In the main menu, press Enter on Play.
 
 A short intro plays, and the mod reads its text. The world is plagued by the Blightstorm. You are a viceroy, sent out by the Scorched Queen to build settlements. To skip the intro, hold Escape for two seconds.
 
-Then the tutorial begins. The game shows its instructions one after another, and the mod reads each one. When the mod says "Continue", press Enter to go on. Before that, the game is still writing the text and will not react.
+Then the tutorial begins. The game shows its instructions one after another, and the mod reads each one. When the mod says "Continue", press Enter to go on. Before that, the game is still writing the text and will not react. If Enter does nothing, press Down, then Enter.
+
+The last message goes away by itself after a few seconds. Alt+Up reads past announcements again.
 
 When an instruction needs the mouse, the mod adds how to do it with the keyboard.
 
@@ -53,9 +55,11 @@ The keyboard starts on the map. Press Tab to leave the map and go through the ot
 3. Status: reputation, season and more.
 4. Species: your villagers.
 5. Goods: what you have in storage.
-6. Windows: orders, recipes and others.
+6. Windows: orders and others.
 
-Early in the tutorial some of these are still hidden. Escape always brings you back to the map.
+Some of these are hidden during the tutorial. Escape brings you back to the map.
+
+Remember that Escape. The map keys, such as the arrows, the scanner and S, only work on the map. After you choose or deliver something in these parts, press Escape before you go on.
 
 ### Losing: the Queen's Impatience
 
@@ -67,7 +71,7 @@ Reputation is your progress. You earn it by completing orders, solving glade eve
 
 Each full point of Reputation also lowers Impatience by one point.
 
-Press S on the map to hear both. Inside a menu, press Alt+S.
+Press S on the map to hear both. Inside a menu, or while a tutorial message is open, press Alt+S.
 
 ### Blueprints
 
@@ -82,7 +86,7 @@ The tutorial now asks you to choose a blueprint.
 1. Press Tab until you hear "Waiting for you".
 2. Press Enter on Blueprints.
 3. Move to the Woodcutters' Camp and press Enter.
-4. If you are not on the map afterwards, press Escape.
+4. Press Escape to return to the map. If you hear "Game menu", you were there already: press Escape again.
 
 After the tutorial, you always start with this blueprint.
 
@@ -137,7 +141,11 @@ You can also do this in the camp's panel. Press Enter on the camp, Tab to Worker
 
 ## Your First Orders
 
-Orders are tasks from the Queen. The mod says when a new one arrives. Press Shift+O to open the orders window, or Tab to Windows and press Enter on Orders.
+Orders are tasks from the Queen. The mod says when a new one arrives. Press Shift+O on the map to open the orders window, and Escape to close it.
+
+An order reads "disabled" until you can deliver it.
+
+Do this for every new order. The game only tracks an order once you have looked at it.
 
 In the tutorial, orders are given to you. Later, you usually choose each one from two or three.
 
@@ -154,7 +162,7 @@ Space on an order reads its rewards:
 - A perk that speeds up woodcutting.
 - 1 Reputation.
 
-Press O on the map to hear the progress of your tracked orders. Orders are tracked from the start. To change that, press Right on the order, then Enter on Tracked. In later games you can have up to twelve orders, so track only the ones you are working on.
+Press O on the map to hear the progress of your tracked orders. To stop tracking one, press Right on the order, then Enter on Tracked. In later games you can have up to twelve orders, so track only the ones you are working on.
 
 S, V, T and O also work inside menus, with Alt.
 
@@ -164,7 +172,7 @@ Build the second camp the same way as the first, and fill both with workers.
 
 When the order is complete, press Tab until "Waiting for you" and press Enter on the line that says Deliver. You can also press Enter on the order in the orders window.
 
-You gained Reputation, so "Waiting for you" may have new blueprints. Look there after every order.
+You gained Reputation, so "Waiting for you" may have new blueprints. Look there after every order. Then press Escape, and Shift+O to read the next order.
 
 ## Exploring the Forest
 
@@ -223,7 +231,7 @@ If no camp reaches the trees, move one closer. Press M on the camp, choose a new
 
 ### A Glade Opens
 
-When the last tree falls, the mod tells you what the glade holds. Press Alt+Up to hear that again, and Alt+Home to move the cursor there.
+When the last tree falls, the mod tells you what the glade holds. Press Alt+Up to hear that again, and Alt+Home to move the cursor to the middle of the glade.
 
 Deliver the order for 3 Humans, 30 Meat and 1 Reputation.
 
@@ -233,17 +241,19 @@ Deliver the order for 3 Humans, 30 Meat and 1 Reputation.
 
 You need a Small Foragers' Camp and 5 Vegetables.
 
-1. Pick the new blueprints in "Waiting for you".
-2. Find vegetables with the scanner: category Resources, subcategory Small Gathering Nodes, then Page Down through the items. Press Home on the one you want.
+1. Pick the new blueprints in "Waiting for you", then press Escape.
+2. Vegetables grow on a Moss Broccoli Patch. Find one with the scanner: category Resources, subcategory Small Gathering Nodes, then Page Down through the items. Or press Ctrl+F, type "broccoli" and press Enter. Press Home to go there.
 3. Press Tab, type "forag" and press Enter on the Small Foragers' Camp.
 4. Find a place near the node. Press D to check that the node is in range, then Enter to place the camp.
 5. Assign workers when it is built. Humans are the best choice, because they specialize in farming.
+
+Not sure what a node gives? Press I on it.
 
 Wait for the Vegetables, check with O, and deliver.
 
 ### Fourth Order: Clay
 
-This works the same way. Pick the Stonecutters' Camp blueprint, find a Clay node with the scanner, build the camp in range, and assign workers. You need 5 Clay.
+This works the same way. Pick the Stonecutters' Camp blueprint, find a Clay Node with the scanner, build the camp in range, and assign workers. You need 5 Clay.
 
 ### The Storm
 
@@ -255,7 +265,7 @@ A year has three seasons:
 - Clearance: 4 minutes, neutral.
 - Storm: 2 minutes, with harmful effects.
 
-These effects are called Forest Mysteries. Press Shift+M to find them in Status, then Right to open the list.
+These effects are called Forest Mysteries. In later games, Shift+M finds them in Status, and Right opens the list.
 
 During the Storm, villagers lose Resolve, which is their morale. Press V to hear the Resolve of a species, and again for the next one. If Resolve falls to zero, villagers leave, and Impatience rises. In the tutorial this should not be a problem. In later games, you prepare for every Storm.
 
@@ -270,7 +280,7 @@ Each one reads its description. Press Enter to pick.
 
 ### Fifth Order: Plant Fiber
 
-Pick the Harvesters' Camp blueprint, find a Plant Fiber node, build the camp in range, assign workers, and gather 5 Plant Fiber.
+Pick the Harvesters' Camp blueprint. Plant Fiber comes from a Flax Field: find one with the scanner, build the camp in range, assign workers, and gather 5 Plant Fiber.
 
 ## Production
 
@@ -292,7 +302,7 @@ Press Enter on the Crude Workstation and Tab to Recipes. It can make:
 On a recipe:
 
 - Enter turns it on or off.
-- Right opens it. Inside are what it makes, its priority, its limit and its ingredients.
+- Right opens it. Inside are what it makes, its priority and its ingredients. After the tutorial, you can also set a limit there.
 - Enter on an ingredient with alternatives opens the choice. There, Enter allows or forbids each good. Escape goes back.
 
 You can allow several ingredients at once. Workers use whichever is in storage. Make sure Planks, Fabric and Bricks are on, with ingredients you have.
@@ -311,7 +321,7 @@ Dangerous glades always hold a glade event. It threatens your settlement, but it
 
 ### The Ancient Shrine
 
-Go there with Alt+Home right after the glade opens, or with the scanner, in the category Glade Events and Ruins. Press Enter to open its panel, and Tab through its parts:
+Go there with the scanner, in the category Glade Events and Ruins. Press Enter to open its panel, and Tab through its parts:
 
 - Threats: what the event does, and when.
 - Requirements: the goods needed to solve it, and what happens while you work on it. An event with several solutions has Decision here instead.
@@ -328,8 +338,8 @@ Then the timer starts again, so hurry.
 ### Solving It
 
 1. The shrine asks for Scrolls, which you cannot get in this mission. Press Enter on that requirement and choose Fabric, which your Crude Workstation makes.
-2. Press Enter on the start button.
-3. Tab to Workers and fill every slot. More workers are faster.
+2. Tab to Workers and fill every slot. More workers are faster, and without any the event cannot start.
+3. Tab to the start button and press Enter.
 
 The workers bring the goods and then solve the event. The panel shows the progress.
 

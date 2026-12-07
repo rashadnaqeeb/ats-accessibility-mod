@@ -55,7 +55,7 @@ These work the same in every menu, window and panel.
 - Tab and Shift+Tab: next and previous part of the screen.
 - Up and Down: move through a list.
 - Right and Left: open and close a group, or move along the columns of a table.
-- Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can.
+- Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can. On a priority for building or gathering, Shift changes every one of that kind instead.
 - Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down.
 - Backspace: the game's right click, where it has one. For example, it takes a worker out of a slot.
 - Space or F1: read the details of what you are on.
@@ -71,9 +71,9 @@ This works for goods, buildings, recipes, effects, species, orders, glade events
 
 ### Finding by typing
 
-Type a name to jump to it. You can type the starts of words: "wo ca" finds Woodcutters' Camp. Pressing one letter again goes to the next match.
+Type a name to jump to it, within the part of the screen you are in. You can type the starts of words: "wo ca" finds Woodcutters' Camp. Pressing one letter again goes to the next match.
 
-While searching, Up and Down move through the matches, Backspace removes a letter, and Escape ends the search. Space is part of the search then, so use F1 for details.
+Right after typing, Up and Down move through the matches, Backspace removes a letter, Space adds a space, and Escape ends the search. Two seconds later the search is over and these keys do their usual work.
 
 ### Text fields
 
@@ -86,6 +86,7 @@ Enter starts typing. Enter again keeps the text, Escape restores the old text. I
 - F9: go back to your screen reader, at full volume, if you chose a voice you cannot hear.
 - Shift+F1: repeat the tutorial's current instruction.
 - Alt+Up and Alt+Down: previous and next event in the history.
+- Alt+Left and Alt+Right: switch to another history. Events is the only one so far.
 
 ## Settlement
 
@@ -104,7 +105,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 ### Time
 
 - Space: pause or resume.
-- 1, 2, 3 and 4: normal speed, 1.5 times, 2 times, 3 times.
+- 1, 2, 3 and 4, also on the numpad: normal speed, 1.5 times, 2 times, 3 times.
 - Alt+Space: pause or resume from inside any menu.
 
 ### Quick readouts
@@ -126,6 +127,8 @@ Press Tab to go through its parts. A part with nothing in it is skipped.
 4. Species: a table of resolve, population, free workers, homeless villagers and free housing. Below it you choose a species to favor.
 5. Goods: what is in storage, by category, and whether it is rising or falling. Enter on a good opens its recipes.
 6. Windows: orders, recipes, trade routes, consumption, payments, trends and the game menu.
+
+On an alert, Enter goes to what it is about, and Backspace dismisses it.
 
 Be careful with Woodcutters in Status: Enter removes every woodcutter, Backspace adds one.
 
@@ -200,6 +203,8 @@ While choosing:
 - Enter: apply. If that would open a glade, the mod warns you, and Enter again confirms.
 - Escape: cancel.
 
+A woodcutters' camp also has a part called Trees to cut. There you choose whether it avoids glades or cuts only marked trees.
+
 ### Bookmarks
 
 - Shift+B: set the quick bookmark.
@@ -241,9 +246,9 @@ You can make your own categories in the mod menu, under Settings, Scanner.
 
 Enter on a building opens its panel. Each section is one Tab stop, and only the sections the building has are there.
 
-- Status: name, description, and the Inactive switch, Move, and Previous and Next building.
+- The first part: name, description, the Inactive switch, Move, and Previous and Next building.
 - Construction: progress, materials and priority, until it is built.
-- Workers: Enter on an empty slot lets you pick a species, Backspace takes the worker out. With Shift, both apply to every slot.
+- Workers: Enter on an empty slot lets you pick a species, and Shift+Enter on the species fills every slot. Backspace takes a worker out, and Shift+Backspace empties every slot.
 - Tabs: production buildings split their panel into tabs. The sections after this one belong to the tab you pick.
 - Recipes: Enter turns a recipe on or off. Right opens it: what it makes, its priority, its limit and its ingredients.
 - Ingredients and Produced Goods: send ingredients back to the warehouse, or have goods collected.
@@ -264,8 +269,9 @@ On a fuel, Enter allows or forbids it, and Left and Right change its priority. O
 1. Threats: what the event does now, and what comes next and when.
 2. Decision: when there are several ways to solve it, Enter picks one. Right opens it: goods needed, effects while working, and rewards. With only one way, this part is called Requirements.
 3. Enter on a needed good with alternatives lets you choose another.
-4. Workers.
-5. The start button. If something is missing, it says what.
+4. Rewards, when they are a part of their own. If there are rewards to choose from, or an Accept rewards line, press Enter on one before you start.
+5. Workers. The event needs at least one before it can start.
+6. The start button. If something is missing, it says what.
 
 Once started, the panel shows progress, and Cancel, which you hold. When it is solved, workers carry the rewards to the warehouse.
 
@@ -275,7 +281,7 @@ Set the expedition's level with Left and Right, choose the goods for the strider
 
 ### Warehouse
 
-Goods, the town's statistics and effects, and in the main warehouse the haulers' priorities and the abilities you brought from the world map. Enter on a good tracks it. Right opens the amount to keep in reserve.
+Goods, the town's statistics and effects, and in the main warehouse the haulers' priorities and the abilities you brought from the world map. Enter on a good tracks it. Right opens the amount to keep in reserve. In the grid view, that is Backspace.
 
 ## Windows
 
@@ -291,7 +297,7 @@ At the cornerstone limit, the game asks which one to give up: mark it with Enter
 
 ### Trader
 
-Tab through the trader, your goods, your offer, the trader's goods, what you take, perks, and the deal.
+Tab through the trader, My Goods, My Offer, Trader Goods, Trader Offer, Perks, and the deal.
 
 - Enter on a good: choose an amount.
 - Backspace on a good: move all of it into the offer, or back out.
@@ -299,7 +305,7 @@ Tab through the trader, your goods, your offer, the trader's goods, what you tak
 
 You do not get full value for what you sell. Compare the totals, not the single prices.
 
-With no trader in the village, the window says who comes next and when. It opens from a trading post, from Waiting for you, and from the row of windows at the top of Orders and its sister windows.
+Open this window from a trading post, or from the first part of the orders window, which is a row of other windows. While a trader is in the village, it is also in Waiting for you. With no trader there, the window says who comes next and when.
 
 ### Trade routes
 
@@ -327,8 +333,8 @@ The world map is made of hexes. The arrow keys do not move on it.
 - Enter: choose the hex, to embark or to open what is there.
 - I: details of the hex.
 - H: whether you can embark here, and the way to your last town.
-- K: the way to the Smoldering City.
-- Alt+K: read coordinates, or stop.
+- K: the way to the Smoldering City, or your coordinates if you have them read.
+- Alt+K: read coordinates with every hex, or stop.
 - Alt+H: go to the Smoldering City.
 - T: the cycle.
 - S: seals.
@@ -402,7 +408,8 @@ Version 2 is a new mod. Your old settings are not carried over.
 - Backspace to mark a tree: now X. Backspace on the map undoes a scanner jump.
 - Alt+N for past events: now Alt+Up and Alt+Down. Shift+N is Alt+Home.
 - Alt+Home to make the cursor follow the scanner: now a setting.
-- Alt+M and Shift+W on a blueprint, S on an order pick, Alt+I in menus: now Space.
+- Alt+M on a blueprint, S on an order pick, Alt+I in menus: now Space.
+- Shift+W on a blueprint, for the encyclopedia: now Right, then Enter.
 - T in the orders window: now Right, then Enter on Tracked.
 - Alt+A and Alt+B at the trader: now Confirm and the totals, in the deal part.
 - Ctrl+T in Recipes: now the Show All switch in the window.
