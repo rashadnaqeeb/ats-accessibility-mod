@@ -9,7 +9,6 @@ namespace ATSAccessibility.Screens.Economy {
 			ScreenManager.Register(new TradeRoutesScreen());
 			ScreenManager.Register(new ConsumptionScreen());
 			ScreenManager.Register(new TrendsScreen());
-			ScreenManager.Register(new ResolveScreen());
 			ScreenManager.Register(new BlackMarketScreen());
 			ScreenManager.Register(new AltarScreen());
 			ScreenManager.Register(new ForgeScreen());
