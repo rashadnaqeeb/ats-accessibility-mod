@@ -79,5 +79,6 @@
 	"common.settings.announcement.position": "Position",
 	"common.settings.announcement.count": "Count",
 	"common.mainmenu.title": "Main menu",
-	"common.mainmenu.version": "Version {version}"
+	"common.mainmenu.version": "Version {version}",
+	"common.choice.inherit_default": "Inherit default"
 }

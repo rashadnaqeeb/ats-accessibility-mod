@@ -56,7 +56,7 @@ namespace ATSAccessibility.Settings
             _choices = choices ?? new List<Choice>();
             DefaultId = defaultId;
             LocalValue = defaultId;
-            InheritOption = inheritOption ?? new Choice(InheritToken, "Inherit default", "choice.inherit_default");
+            InheritOption = inheritOption ?? new Choice(InheritToken, "Inherit default", "common.choice.inherit_default");
         }
 
         /// <summary>Live-options overload (option sets that change at runtime).</summary>
@@ -67,7 +67,7 @@ namespace ATSAccessibility.Settings
             _choicesProvider = choicesProvider;
             DefaultId = defaultId;
             LocalValue = defaultId;
-            InheritOption = inheritOption ?? new Choice(InheritToken, "Inherit default", "choice.inherit_default");
+            InheritOption = inheritOption ?? new Choice(InheritToken, "Inherit default", "common.choice.inherit_default");
         }
 
         public bool IsOverridden => LocalValue != null;

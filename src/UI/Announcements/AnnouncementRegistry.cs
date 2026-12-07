@@ -42,6 +42,8 @@ namespace ATSAccessibility.UI.Announcements {
 
 		// Category labels are string keys; the key doubles as the label fallback, so a missing string
 		// shows up as its key, never as English.
+		// The setting labels are built from this prefix and the registry's own ids.
+		// loc-used: common.settings.announcements, common.settings.ui, common.settings.ann.enabled, common.settings.element.*, common.settings.announcement.*
 		private const string Prefix = "common.settings.";
 
 		private static void RegisterControlTypeOverrides(ControlType ct) {
