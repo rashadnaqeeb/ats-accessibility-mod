@@ -151,5 +151,6 @@
 	"_tooltips.upgrade.can_unlock": "A citadel upgrade the player has the resources and the level for.",
 	"tooltips.upgrade.can_unlock": "Can be unlocked",
 	"_tooltips.deed.to_collect": "A deed whose objective is met and whose reward waits to be collected in the citadel.",
-	"tooltips.deed.to_collect": "Completed, reward not collected"
+	"tooltips.deed.to_collect": "Completed, reward not collected",
+	"tooltips.relic.possible_rewards": "{header}, possible"
 }

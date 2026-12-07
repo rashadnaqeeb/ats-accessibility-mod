@@ -90,7 +90,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					doc.Line(GameData.Text("DecisionTag_Generic_Desc", decision.decisionTag.displayName.Text));
 				if (requirements) Requirements(model, decision, doc);
 				if (i < rewardSets && model.decisionsRewards[i] != null) {
-					doc.Heading(RelicText.RewardsHeader(decision, count > 1));
+					// The whole table the game draws the rewards from: the heading says so, or
+					// the list reads as if every one were given.
+					doc.Heading(Loc.T("tooltips.relic.possible_rewards", new { header = RelicText.RewardsHeader(decision, count > 1) }));
 					foreach (EffectModel reward in model.decisionsRewards[i].GetAllEffects())
 						RelicText.Effect(doc, reward);
 				}
@@ -360,7 +362,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>Category, label, danger and description: the head of the game's preview.</summary>
 		internal static void Identity(RelicModel model, DetailsDoc doc) {
 			if (model.category != null) doc.Line(model.category.displayName.Text);
-			if (model.label != null) doc.Line(model.label.displayName.Text);
+			// The game writes this label in capitals ("THREAT"), which a synthesizer may spell out.
+			if (model.label != null) doc.Line(GameData.Calm(model.label.displayName.Text));
 			doc.Fact(Loc.T("tooltips.danger"), model.dangerLevel.Localize());
 			doc.Text(model.Description);
 		}
