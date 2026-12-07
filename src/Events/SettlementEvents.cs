@@ -330,6 +330,23 @@ namespace ATSAccessibility.Events {
 				e.On(GameMB.GameBlackboardService.OnHubLeveledDown, hearth => e.Say(HubLevel(hearth, "events.hearth.level_down"), hearth.Field));
 			});
 
+			// A pick at the Forsaken Altar during the storm: it is lost when the storm ends. The
+			// game shows only an icon over the altar (AltarIndicatorController), by this same rule.
+			GameEvents.Settlement("altar_pick", "buildings", "events.setting.altar_pick", e => {
+				bool waiting = AltarPickWaiting();
+				void Look() {
+					bool now = AltarPickWaiting();
+					if (now && !waiting) {
+						var altar = GameMB.BuildingsService.Altars.Values.First(a => a.IsFinished());
+						e.Say(Loc.T("events.altar.pick", new { altar = altar.DisplayName }), altar.Field);
+					}
+					waiting = now;
+				}
+				e.On(GameMB.CalendarService.OnSeasonChanged, _ => e.Defer(Look));
+				e.On(GameMB.AltarService.OnPickChanged, _ => e.Defer(Look));
+				e.On(GameMB.GameBlackboardService.AltarFinished, _ => e.Defer(Look));
+			});
+
 			GameEvents.Settlement("hearth_corrupted", "buildings", "events.setting.hearth_corrupted", e =>
 				e.On(GameMB.GameBlackboardService.OnHearthCorrupted, hearth =>
 					e.Say(Loc.T("events.hearth.corrupted", new { hearth = hearth.DisplayName }), hearth.Field)), priority: -10);
@@ -438,6 +455,10 @@ namespace ATSAccessibility.Events {
 					});
 				}), on: false);
 		}
+
+		private static bool AltarPickWaiting()
+			=> GameMB.CalendarService.Season == Season.Storm && GameMB.AltarService.HasActivePick()
+				&& GameMB.BuildingsService.Altars.Values.Any(altar => altar.IsFinished());
 
 		private static bool PlagueActive() {
 			var seal = GameMB.StateService.SealGame;

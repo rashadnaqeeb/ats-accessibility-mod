@@ -149,7 +149,7 @@ namespace ATSAccessibility.Events {
 				string text = string.IsNullOrEmpty(alert.description)
 					? alert.text
 					: SettlementEvents.WithDetail(alert.text, alert.description);
-				e.SayAs(SettlementEvents.Plague, text);
+				e.SayAs(SettlementEvents.Plague, text, PlaceOf(alert));
 				return;
 			}
 			e.Say(alert.text, PlaceOf(alert), alert.description);
@@ -184,8 +184,19 @@ namespace ATSAccessibility.Events {
 				case RelicsMonitor m: return Owner(m.current, alert)?.Field;
 				case ExtraTradersMonitor m: return SettlementEvents.SourceOf(Owner(m.current, alert));
 				case TraderMonitor _: return SettlementEvents.TradingPost();
+				case BlightMonitor _: return First(GameMB.BuildingsService.Hearths.Values);
+				case NoFirekeeperMonitor _: return First(GameMB.BuildingsService.Hearths.Values);
+				case PortMonitor _: return First(GameMB.BuildingsService.Ports.Values);
+				case DeadlyHostilityMonitor m: return m.FindBestWoodcutters()?.Field;
+				case SealPlaguesMonitor _: return First(GameMB.BuildingsService.Seals.Values);
 				default: return null;
 			}
+		}
+
+		// The first of a kind of building, as the monitors that point at one do.
+		private static Vector2Int? First<T>(IEnumerable<T> buildings) where T : Building {
+			foreach (var building in buildings) return building.Field;
+			return null;
 		}
 
 		private static T Owner<T>(Dictionary<T, MonitorAlert> current, MonitorAlert alert) where T : class {

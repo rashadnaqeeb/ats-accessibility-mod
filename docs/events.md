@@ -18,7 +18,7 @@ Every spoken event is kept, the last 200, each with the place it happened at whe
 - Alt+Up: the previous event. After new events the first press reads the newest.
 - Alt+Down: the next event.
 - Alt+Left and Alt+Right: the previous and next review buffer. The event history is the only one so far; switching to it says "Events" and its newest line.
-- Alt+Home, on the settlement map: move the map cursor to the place of the event the history is on. The scanner's Backspace brings the cursor back. An event with no place says "No location".
+- Alt+Home, on the settlement map: move the map cursor to the place of the event the history is on. Before the player has stepped back to the newest events, it goes to the newest event that has a place. The scanner's Backspace brings the cursor back. An event with no place says "No location".
 
 The Alt+arrow keys work everywhere, under popups too. A news item or an alert with a longer description has it after the line in the history; it is not spoken when the event happens.
 
@@ -31,7 +31,7 @@ Settlement, by settings group:
 - Orders: order available; completed; failed.
 - Trade: trader arrived (extra traders too); trader departed; port expedition departed.
 - Glades: glade revealed, one line for the glades a tree or an effect opens together: the danger, then what came into view in the game's names, grouped with counts, "3 Clay Deposits" (glade events worst first, buildings, then deposits, ore, springs, ponds, fertile soil, and what the glade granted in the game's own news of it). A second setting under it gives the short line: the danger and the glade events only; glade event resolved; glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
-- Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; sacrifice stopped for lack of the good; production building idle.
+- Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; a pick waiting at the Forsaken Altar during the storm; sacrifice stopped for lack of the good; production building idle.
 - Threats: hostility level; impatience (each whole point); Sealed Forest plague; blight cyst spawned (off).
 - Progress: reputation; blueprint available; cornerstone available.
 - The game's alerts and news: the two lists on the game's HUD, passed through.

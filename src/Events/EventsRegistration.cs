@@ -59,7 +59,7 @@ namespace ATSAccessibility.Events {
 				Tts.Speak(Loc.T("common.buffers.empty", new { buffer = history.Label }), interrupt: true);
 				return;
 			}
-			var place = history.CurrentPlace;
+			var place = history.JumpPlace;
 			if (place == null) {
 				Tts.Speak(Loc.T("events.history.no_place"), interrupt: true);
 				return;
