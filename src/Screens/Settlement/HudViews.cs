@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using ATSAccessibility.Map;
+using ATSAccessibility.UI.Graph;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.Settlement {
@@ -13,11 +14,14 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// </summary>
 	internal static class HudViews {
 		private const float RetryAfter = 0.5f;
+		// A class this settlement has no view of at all is looked for less and less often.
+		private const float LongestRetry = 16f;
 
 		private static readonly Dictionary<Type, Component> _one = new Dictionary<Type, Component>();
 		private static readonly Dictionary<Type, Component[]> _all = new Dictionary<Type, Component[]>();
 		private static readonly Dictionary<Type, Component> _control = new Dictionary<Type, Component>();
 		private static readonly Dictionary<Type, float> _retryAt = new Dictionary<Type, float>();
+		private static readonly Dictionary<Type, float> _retryEvery = new Dictionary<Type, float>();
 
 		/// <summary>The settlement HUD's only view of this class, shown or not, or null.</summary>
 		public static T Get<T>() where T : Component {
@@ -56,9 +60,20 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (!SettlementMap.Loaded) return false;
 			float now = Time.unscaledTime;
 			if (_retryAt.TryGetValue(type, out float at) && now < at) return false;
-			_retryAt[type] = now + RetryAfter;
+			// A view that was found and is gone means a new settlement: start again quickly.
+			bool lost = _one.TryGetValue(type, out Component one) && !ReferenceEquals(one, null)
+				|| _control.TryGetValue(type, out Component control) && !ReferenceEquals(control, null);
+			float every = !lost && _retryEvery.TryGetValue(type, out float last) ? Mathf.Min(last * 2f, LongestRetry) : RetryAfter;
+			_retryEvery[type] = every;
+			_retryAt[type] = now + every;
 			return true;
 		}
+
+		/// <summary>The focus identity of a line that shows a thing through one of the HUD's pooled
+		/// slots. The game refills such slots in order, so the slot object says nothing about what
+		/// is in it: the line is known by the thing (the alert, the order, the effect), and when the
+		/// thing goes the focus lands on a neighbour and says so.</summary>
+		public static ControlId Shown(string kind, object thing) => ControlId.Referenced(thing, (kind, thing));
 
 		// A sort key that puts objects in the order the hierarchy draws them: each ancestor's place
 		// among its siblings, from the root down.

@@ -41,12 +41,12 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (topics != null && GraphBuilderControls.Shown(topics)) {
 				bool open = false;
 				foreach (TopicsHUDSlot slot in topics.slots) {
-					if (!GraphBuilderControls.Shown(slot)) continue;
+					if (!GraphBuilderControls.Shown(slot) || slot.topic == null) continue;
 					if (!open) {
 						b.PushContext(HeaderOf(topics) ?? Loc.T("settlement.windows.topics"), Loc.T("common.role.list"));
 						open = true;
 					}
-					b.Button(slot.button, () => slot.contentText.text);
+					b.AddItem(HudViews.Shown("settlement:windows:topic", slot.topic), ControlNodes.Button(slot.button, () => slot.contentText.text));
 				}
 				if (open) b.PopContext();
 			}

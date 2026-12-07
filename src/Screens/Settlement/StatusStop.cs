@@ -7,6 +7,7 @@ using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
 using Eremite.Model.State;
+using Eremite.Services.Monitors;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Goals;
 using Eremite.View.HUD.Hostility;
@@ -76,6 +77,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			// The game's own "Hostility level 2". The level is live: a level gained under the focus
 			// is spoken. The points move all the time and are read on arrival only.
 			b.Button(hud.button, () => Details.NameOf(HostilityDetails.Now))
+				.WithLiveName()
 				.With(new NodeAnnouncement(() => Loc.T("settlement.status.points", new {
 					points = GameMB.HostilityService.Points.Value,
 					next = GameMB.HostilityService.GetPointsForNextLevel(),
@@ -131,7 +133,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			// the build menu's category for one.
 			var blight = HudViews.Get<BlightHUD>();
 			if (blight != null && GraphBuilderControls.Shown(blight))
-				b.Button(blight.corruptionButton, () => Loc.T("settlement.status.corruption", new { percent = blight.corruptionText.text }));
+				// With Shift the game's click stops every rainpunk engine instead: Backspace here.
+				b.Button(blight.corruptionButton, () => Loc.T("settlement.status.corruption", new { percent = blight.corruptionText.text }))
+					.WithModifiedClick(blight.corruptionButton, ClickModifier.More)
+					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.corruption.hint")));
 
 			// One bar per kind of rainwater. The game's click goes to the pump that draws it.
 			var tanks = HudViews.Get<RainpunkHUD>();
@@ -149,11 +154,16 @@ namespace ATSAccessibility.Screens.Settlement {
 			// one on. The line says so, because Enter here undoes a lot at once.
 			var woodcutters = HudViews.Get<WoodcuttersHUD>();
 			if (woodcutters != null && GraphBuilderControls.Shown(woodcutters))
-				b.Button(woodcutters.button, () => Loc.T("settlement.status.woodcutters", new {
-					count = woodcutters.CountWoodcutters(),
-					places = woodcutters.CountWorkplaces(),
-				})).With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")));
+				b.Button(woodcutters.button, () => Woodcutters(woodcutters))
+					.WithResult(() => Woodcutters(woodcutters))
+					.WithRightClick(woodcutters.button, () => Woodcutters(woodcutters))
+					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")));
 		}
+
+		private static string Woodcutters(WoodcuttersHUD hud) => Loc.T("settlement.status.woodcutters", new {
+			count = hud.CountWoodcutters(),
+			places = hud.CountWorkplaces(),
+		});
 
 		// ---- a world event's goals ----
 
@@ -164,7 +174,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (hud == null || !GraphBuilderControls.Shown(hud.content)) return;
 			b.PushContext(hud.header.text, Loc.T("common.role.list"));
 			foreach (GoalsHUDSlot slot in hud.slots)
-				if (GraphBuilderControls.Shown(slot)) b.Text(slot.objectiveText);
+				// The HUD strikes a finished goal through, which speech cannot show.
+				if (GraphBuilderControls.Shown(slot) && slot.state != null)
+					b.Line(slot, () => slot.objectiveText.text)
+						.With(new NodeAnnouncement(() => slot.state.rewarded ? Loc.T("settlement.status.goal.done") : null));
 			b.PopContext();
 		}
 
@@ -176,18 +189,26 @@ namespace ATSAccessibility.Screens.Settlement {
 			var hud = HudViews.Get<MonitorsHUD>();
 			if (hud == null || !GraphBuilderControls.Shown(hud)) return;
 			bool open = false;
-			foreach (MonitorsHUDSlot slot in hud.slots) Alert(b, slot, ref open);
-			foreach (MonitorsHUDNewsSlot slot in hud.newsSlots) Alert(b, slot, ref open);
+			foreach (MonitorsHUDSlot slot in hud.slots) Alert(b, slot, slot.alert, ref open);
+			foreach (MonitorsHUDNewsSlot slot in hud.newsSlots) Alert(b, slot, slot.news, ref open);
 			if (open) b.PopContext();
 		}
 
-		private static void Alert(GraphBuilder b, BaseAlertHUDSlot slot, ref bool open) {
-			if (!GraphBuilderControls.Shown(slot)) return;
+		private static void Alert(GraphBuilder b, BaseAlertHUDSlot slot, object shown, ref bool open) {
+			if (!GraphBuilderControls.Shown(slot) || shown == null) return;
 			if (!open) {
 				b.PushContext(Loc.T("settlement.status.alerts"), Loc.T("common.role.list"));
 				open = true;
 			}
-			b.Button(slot.button, () => slot.contentText.text).WithDetails(Details.OfText(() => slot.GetDescription()));
+			var node = ControlNodes.Button(slot.button, () => slot.contentText.text)
+				.WithDetails(Details.OfText(() => slot.GetDescription()));
+			// The icon that marks a warning or a critical alert.
+			if (slot is MonitorsHUDSlot alert)
+				node.With(new NodeAnnouncement(() => alert.alert == null ? null
+					: alert.alert.severity == AlertSeverity.Critical ? Loc.T("settlement.status.alert.critical")
+					: alert.alert.severity == AlertSeverity.Warning ? Loc.T("settlement.status.alert.warning")
+					: null));
+			b.AddItem(HudViews.Shown("settlement:status:alert", shown), node);
 		}
 
 		// ---- forest mysteries ----
@@ -217,17 +238,25 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static void Mystery(GraphBuilder b, SeasonSimpleEffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
-			b.Button(slot.button, () => slot.model.DisplayName)
+			b.AddItem(HudViews.Shown("settlement:status:mystery", slot.model), ControlNodes.Button(slot.button, () => slot.model.DisplayName)
 				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
-				.WithDetails(Details.Of(() => slot.model));
+				.With(Kind(() => slot.model))
+				.WithDetails(Details.Of(() => slot.model)));
 		}
 
 		private static void Mystery(GraphBuilder b, SeasonConditionalEffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
-			b.Button(slot.button, () => slot.model.DisplayName)
+			b.AddItem(HudViews.Shown("settlement:status:mystery", slot.model), ControlNodes.Button(slot.button, () => slot.model.DisplayName)
 				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
-				.WithDetails(Details.Of(() => slot.model));
+				.With(Kind(() => slot.model))
+				.WithDetails(Details.Of(() => slot.model)));
 		}
+
+		// The colour of the slot's frame: a mystery that helps or one that harms.
+		private static NodeAnnouncement Kind(System.Func<ISeasonalEffectModel> model) => new NodeAnnouncement(() => {
+			ISeasonalEffectModel shown = model();
+			return shown == null ? null : Loc.T(shown.IsPositive ? "settlement.status.mystery.positive" : "settlement.status.mystery.negative");
+		});
 
 		// What the slot's picture says: lit now, waiting for its season, or waiting for a
 		// hostility level (the slot shows the season's icon once the level is reached).

@@ -67,7 +67,10 @@ namespace ATSAccessibility.Screens.Settlement {
 				() => villagers.VillagerCount.ToString(),
 				() => villagers.GetDefaultProfessionAmount().ToString(),
 				() => villagers.GetHomelessAmount().ToString(),
-				() => Housing(tip => tip.CalculateBasicHousingLeft(onlyFinished: true), tip => tip.CalculateBasicHousingLeft(onlyFinished: false)));
+				// Only the houses any species can live in: the species' own are in the rows above.
+				() => Loc.T("settlement.species.housing.basic", new {
+					places = Housing(tip => tip.CalculateBasicHousingLeft(onlyFinished: true), tip => tip.CalculateBasicHousingLeft(onlyFinished: false)),
+				}));
 			// The favouring switches are rows of the same sheet, so Down leads into them from any
 			// column of the table.
 			sheet.Region(Loc.T("settlement.species.favoring"));

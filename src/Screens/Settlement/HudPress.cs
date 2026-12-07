@@ -30,7 +30,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				yield return null;
 				Component found = control();
 				if (found == null || !GraphBuilderControls.Shown(found)) continue;
-				Press.Left(found);
+				// Shown, and still refused (a cooldown that began meanwhile): say so.
+				if (!Press.Left(found)) ControlNodes.Refuse();
 				yield break;
 			}
 		}

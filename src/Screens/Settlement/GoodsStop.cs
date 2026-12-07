@@ -60,6 +60,8 @@ namespace ATSAccessibility.Screens.Settlement {
 			var node = GraphNodes.Button(() => good.displayName.Text, () => Open(hud, category, good));
 			node.WithValue(() => GameMB.StorageService.GetAmount(good.Name).ToString(), live: false);
 			node.With(new NodeAnnouncement(() => Trend(good, category.trendMarker)));
+			// The mark the good's slot carries while the player keeps some of it back in storage.
+			node.With(new NodeAnnouncement(() => GameMB.StoragePrefsService.IsLimitActive(good.Name) ? Loc.T("settlement.goods.limit") : null));
 			node.OnDetails = Details.Of(good);
 			return node;
 		}

@@ -44,17 +44,20 @@ namespace ATSAccessibility.Screens.Settlement {
 			Orders(b);
 
 			var routes = HudViews.Control<TradeRoutesPopupButton>();
-			if (routes != null && GameMB.TradeRoutesService.CountRoutesToCollect() > 0)
-				b.Button(routes.button, () => Loc.T("settlement.waiting.routes", new { count = GameMB.TradeRoutesService.CountRoutesToCollect() }));
+			if (routes != null && GraphBuilderControls.Shown(routes.button) && GameMB.TradeRoutesService.CountRoutesToCollect() > 0)
+				// The same button is a line of the "windows" stop: this one has a key of its own.
+				b.AddItem(ControlId.Referenced(routes, "settlement:waiting:routes"), ControlNodes.Button(routes.button,
+					() => Loc.T("settlement.waiting.routes", new { count = GameMB.TradeRoutesService.CountRoutesToCollect() })));
 
 			// A trader in the village: the marker the game puts on the screen's edge. Its click
 			// opens the trading post, its right click puts the marker away.
 			var traders = HudViews.Get<TraderIndicatorController>();
 			if (traders != null)
 				foreach (TraderIndicator indicator in traders.indicators) {
-					if (!GraphBuilderControls.Shown(indicator) || indicator.trader == null) continue;
-					b.Button(indicator.button, () => Loc.T("settlement.waiting.trader", new { name = indicator.trader.displayName.Text }))
-						.WithDetails(Details.Of(() => indicator.visit));
+					if (!GraphBuilderControls.Shown(indicator) || indicator.trader == null || indicator.visit == null) continue;
+					b.AddItem(HudViews.Shown("settlement:waiting:trader", indicator.visit),
+						ControlNodes.Button(indicator.button, () => Loc.T("settlement.waiting.trader", new { name = indicator.trader.displayName.Text }))
+							.WithDetails(Details.Of(() => indicator.visit)));
 				}
 
 			b.PopContext();
@@ -66,20 +69,24 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static void Orders(GraphBuilder b) {
 			var orders = GameMB.OrdersService;
 			var window = HudViews.Control<OrdersPopupButton>();
-			if (window != null && !orders.AreOrdersLocked() && orders.CountUnpickedOrders() > 0)
-				b.Add(window.button, () => ControlNodes.Button(window.button,
+			bool windowShown = window != null && GraphBuilderControls.Shown(window.button) && !orders.AreOrdersLocked();
+			// The orders button is a line of the "windows" stop too: these have keys of their own.
+			if (windowShown && orders.CountUnpickedOrders() > 0)
+				b.AddItem(ControlId.Referenced(window, "settlement:waiting:orders"), ControlNodes.Button(window.button,
 					() => Loc.T("settlement.waiting.orders", new { count = GameMB.OrdersService.CountUnpickedOrders() })));
 
 			bool delivering = false;
 			var hud = HudViews.Get<OrdersHUD>();
 			if (hud != null)
 				foreach (OrderHUDSlot slot in hud.slots) {
-					if (!GraphBuilderControls.Shown(slot) || !GraphBuilderControls.Shown(slot.deliverButton)) continue;
+					if (!GraphBuilderControls.Shown(slot) || !GraphBuilderControls.Shown(slot.deliverButton) || slot.state == null) continue;
 					delivering = true;
-					b.Button(slot.deliverButton, () => Loc.T("settlement.waiting.deliver", new { order = slot.nameText.text }))
-						.WithDetails(Details.Of(() => slot.state));
+					b.AddItem(HudViews.Shown("settlement:waiting:deliver", slot.state),
+						ControlNodes.Button(slot.deliverButton, () => Loc.T("settlement.waiting.deliver", new { order = slot.nameText.text }))
+							.WithResult(() => slot.nameText.text, order => Loc.T("settlement.waiting.delivered", new { order }))
+							.WithDetails(Details.Of(() => slot.state)));
 				}
-			if (!delivering && window != null && !orders.AreOrdersLocked() && orders.IsAnyOrderReadyToComplete())
+			if (!delivering && windowShown && orders.IsAnyOrderReadyToComplete())
 				b.AddItem(ControlId.Referenced(window, "settlement:waiting:ready"), ControlNodes.Button(window.button,
 					() => Loc.T("settlement.waiting.ready")));
 		}

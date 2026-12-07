@@ -40,24 +40,37 @@ namespace ATSAccessibility.Screens.Settlement {
 			Anywhere("settlement.readout.ordersAnywhere", "settlement.bind.readout.ordersAnywhere", Key.O, Orders);
 		}
 
-		private static void Map(string key, string labelKey, Key letter, Func<string> read)
+		private static void Map(string key, string labelKey, Key letter, Func<IEnumerable<string>> read)
 			=> SettlementMap.Keys.Register(key, labelKey, () => Say(read)).AddBinding(letter);
 
 		// Global, because the settlement's own keys are off while anything covers the map (the
 		// pattern of Alt+Space). It stands down with focus mode off and outside a settlement.
-		private static void Anywhere(string key, string labelKey, Key letter, Func<string> read)
+		private static void Anywhere(string key, string labelKey, Key letter, Func<IEnumerable<string>> read)
 			=> InputManager.Register(key, labelKey, InputCategory.Global, () => {
 				if (FocusMode.Active && SettlementMap.Loaded) Say(read);
 			}).AddBinding(letter, alt: true);
 
-		private static void Say(Func<string> read) {
+		// A readout answers its key, so its first line interrupts. A readout of several lines (one
+		// per order) queues the rest behind it.
+		private static void Say(Func<IEnumerable<string>> read) {
 			if (!SettlementMap.Loaded) return;
-			Tts.Speak(read(), interrupt: true);
+			bool first = true;
+			foreach (string line in read()) {
+				if (string.IsNullOrWhiteSpace(line)) continue;
+				Tts.Speak(line, interrupt: first);
+				first = false;
+			}
+		}
+
+		private static IEnumerable<string> One(string line) {
+			yield return line;
 		}
 
 		// ---- S ----
 
-		private static string Summary() {
+		private static IEnumerable<string> Summary() => One(SummaryLine());
+
+		private static string SummaryLine() {
 			var reputation = GameMB.ReputationService;
 			var hostility = GameMB.HostilityService;
 			return Loc.T("settlement.readout.summary.text", new {
@@ -76,7 +89,9 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// ---- V ----
 
-		private static string Species() {
+		private static IEnumerable<string> Species() => One(SpeciesLine());
+
+		private static string SpeciesLine() {
 			var present = new List<RaceModel>();
 			foreach (RaceModel race in GameMB.RacesService.ReaveledRaces)
 				if (GameMB.VillagersService.GetRaceAmount(race.Name) > 0) present.Add(race);
@@ -108,12 +123,11 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// ---- T ----
 
-		private static string Season() {
-			string line = StatusStop.SeasonLine();
-			if (GameMB.EffectsService.IsSeasonChangeBlocked())
-				line += ". " + GameData.Text("GameUI_Calendar_LockTooltip_Desc",
-					GameMB.EffectsService.GetEffectsDisplayList(GameMB.StateService.Effects.seasonChangeLocks));
-			return line;
+		// The season line, and when an effect holds the season back, the calendar's own words for it.
+		private static IEnumerable<string> Season() {
+			yield return StatusStop.SeasonLine();
+			var calendar = HudViews.Get<CalendarDisplay>();
+			if (calendar != null && GameMB.EffectsService.IsSeasonChangeBlocked()) yield return calendar.GetLockTooltipDesc();
 		}
 
 		// ---- O ----
@@ -121,13 +135,14 @@ namespace ATSAccessibility.Screens.Settlement {
 		// The orders the HUD tracks, in its own words: each order's name line (with the time left
 		// when it can fail) and the lines of its objectives. The ancient seal's orders are listed
 		// by the HUD the same way.
-		private static string Orders() {
+		private static IEnumerable<string> Orders() {
 			var lines = new List<string>();
 			var seal = HudViews.Get<SealsOrdersHUD>();
 			if (seal != null && GraphBuilderControls.Shown(seal)) Tracked(seal.slots, lines);
 			var orders = HudViews.Get<OrdersHUD>();
 			if (orders != null && GraphBuilderControls.Shown(orders)) Tracked(orders.slots, lines);
-			return lines.Count > 0 ? string.Join(". ", lines) : Loc.T("settlement.readout.orders.none");
+			if (lines.Count == 0) lines.Add(Loc.T("settlement.readout.orders.none"));
+			return lines;
 		}
 
 		private static void Tracked(List<OrderHUDSlot> slots, List<string> lines) {
@@ -138,7 +153,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					if (GraphBuilderControls.Shown(objective) && !string.IsNullOrWhiteSpace(objective.text.text))
 						objectives.Add(objective.text.text);
 				lines.Add(objectives.Count == 0 ? slot.nameText.text
-					: Loc.T("settlement.readout.orders.text", new { order = slot.nameText.text, objectives = string.Join(", ", objectives) }));
+					: Loc.T("settlement.readout.orders.text", new { order = slot.nameText.text, objectives = Spoken.Join(objectives) }));
 			}
 		}
 	}
