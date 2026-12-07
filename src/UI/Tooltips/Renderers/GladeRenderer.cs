@@ -60,7 +60,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// GladeIndicatorTooltipView.SetUpSlots: one line per model, with how many there are.
 		private static void Contents(GladeState glade, GameSettings settings, DetailsDoc doc) {
 			if (settings == null) return;
-			foreach (var item in GladeContents.Of(new[] { glade })) {
+			foreach (var item in GladeContents.Of(new[] { glade }, scenery: true)) {
 				switch (item.Kind) {
 					case GladeContents.Deposit: {
 						int charges = MapObjectText.FullCharges((ResourceDepositModel)item.Source);
