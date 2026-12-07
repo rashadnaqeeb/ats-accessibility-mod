@@ -159,7 +159,6 @@ namespace ATSAccessibility.Screens.Buildings {
 				if (BuildingSections.SittingOut(id)) continue;
 				b.BeginStop("buildings:" + section.Key);
 				bool named = section.NameKey != null;
-				// loc-used: buildings.section.*
 				if (named) b.PushContext(Loc.T(section.NameKey), null, positions: false);
 				try {
 					section.Build(b);

@@ -1,0 +1,233 @@
+using System.Collections.Generic;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite.Buildings;
+using Eremite.Buildings.UI;
+using Eremite.Characters;
+using Eremite.Characters.Automatons;
+using Eremite.Characters.Villagers;
+using Eremite.View.HUD;
+using Eremite.View.HUD.Perks;
+using Eremite.View.UI;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.Buildings {
+	/// <summary>
+	/// The sections every building panel has, built from the parts the game's <c>BuildingPanel</c>
+	/// and <c>ProductionBuildingPanel</c> base classes hold: the status lines with the header
+	/// buttons, the construction site, the workers, the tabs, the upgrades, the effects and the
+	/// statistics. Each method declares one section from the live part it is given and declares
+	/// nothing while the game is not showing that part.
+	/// </summary>
+	public static class CommonSections {
+		internal static void Register() {
+			BuildingSections.For<BuildingPanel>((sections, panel) => {
+				sections.Add(BuildingSections.Status, BuildingSections.Order.Status, null, b => Status(b, panel));
+				sections.Add(BuildingSections.Construction, BuildingSections.Order.Construction, "buildings.section.construction", b => Construction(b, panel.constructionPanel));
+				sections.Add(BuildingSections.Workers, BuildingSections.Order.Workers, "buildings.section.workers", b => Workers(b, panel.workersPanel));
+				sections.Add(BuildingSections.Upgrades, BuildingSections.Order.Upgrades, "buildings.section.upgrades", b => Upgrades(b, panel.upgradesPanel));
+				sections.Add(BuildingSections.Effects, BuildingSections.Order.Effects, "buildings.section.effects", b => Effects(b, panel.effectsPanel));
+			});
+			BuildingSections.For<ProductionBuildingPanel>((sections, panel) => {
+				sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => Tabs(b, panel.tabsPanel));
+				sections.Add(BuildingSections.Statistics, BuildingSections.Order.Statistics, "buildings.section.statistics", b => Statistics(b, panel.statsPanel));
+			});
+		}
+
+		// ---- status ----
+
+		/// <summary>The building's name with its state: "Lumber Mill, paused". The first line of the
+		/// panel and what is spoken when the panel turns to another building.</summary>
+		public static string Heading(BuildingPanel panel) {
+			string state = State(panel);
+			return string.IsNullOrEmpty(state) ? panel.nameText.text : panel.nameText.text + ", " + state;
+		}
+
+		private static string State(BuildingPanel panel) {
+			var building = BuildingPanel.currentBuilding;
+			if (building == null) return null;
+			var parts = new List<string>();
+			if (!building.BuildingState.finished) {
+				var site = panel.constructionPanel;
+				string progress = site != null && site.progressText != null ? site.progressText.text : null;
+				parts.Add(string.IsNullOrWhiteSpace(progress)
+					? Loc.T("buildings.status.construction")
+					: Loc.T("buildings.status.construction_progress", new { progress }));
+			}
+			if (building.IsSleeping.Value) parts.Add(Loc.T("buildings.status.paused"));
+			if (GraphBuilderControls.Shown(panel.amountText)) parts.Add(panel.amountText.text);
+			return string.Join(", ", parts);
+		}
+
+		/// <summary>The top of the panel: name and state, the label, the description, the
+		/// specializations, then the header buttons: pause, move, previous and next building.</summary>
+		public static void Status(GraphBuilder b, BuildingPanel panel) {
+			b.Line(panel.nameText, "heading", () => Heading(panel))
+				.WithDetails(Details.Of(() => BuildingPanel.currentBuilding));
+			b.Text(panel.label);
+			b.Text(panel.descText);
+			b.Text(panel.specializationText).WithDetails(Details.OfControl(panel.specializationTextTrigger));
+
+			var sleep = panel.sleepButton;
+			if (sleep != null)
+				b.Toggle(sleep.button, () => BuildingPanel.currentBuilding != null && BuildingPanel.currentBuilding.IsSleeping.Value,
+					() => Loc.T("buildings.status.pause")).WithDetails(Details.OfControl(sleep.trigger));
+			var move = panel.moveButton;
+			if (move != null)
+				b.Button(move.button, () => Loc.T("buildings.status.move")).WithDetails(Details.OfControl(move.trigger));
+			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous"));
+			b.Button(panel.nextButton, () => Loc.T("buildings.status.next"));
+		}
+
+		// ---- construction ----
+
+		/// <summary>A building that is not finished: progress, the materials delivered out of
+		/// those needed, and the construction priority.</summary>
+		public static void Construction(GraphBuilder b, BuildingConstructionPanel site) {
+			if (!GraphBuilderControls.Shown(site)) return;
+			b.Line(site.progressText, "progress", () => BuildingNodes.Fact(Loc.T("buildings.construction.progress"), site.progressText.text));
+			foreach (var slot in site.ingredientsSlots) Material(b, slot);
+			Priority(b, site.priorityPanel);
+		}
+
+		/// <summary>A good with "delivered of needed", as the construction site shows its materials.</summary>
+		public static void Material(GraphBuilder b, RangeGoodSlot slot) {
+			if (!GraphBuilderControls.Shown(slot)) return;
+			b.Line(slot, "material", () => BuildingNodes.Fact(Details.NameOf(slot.good), slot.counter.text))
+				.WithDetails(Details.Of(() => slot.good));
+		}
+
+		/// <summary>One of the game's priority panels (construction, deposits, lakes): a number
+		/// from -5 to 5. Shift applies it to every building of the kind, as Shift and click does.</summary>
+		public static void Priority(GraphBuilder b, BasePriorityPanel priority) {
+			if (!GraphBuilderControls.Shown(priority)) return;
+			b.Stepper(() => Loc.T("buildings.priority"), () => priority.input.text, priority.minusButton, priority.plusButton);
+		}
+
+		// ---- workers ----
+
+		/// <summary>The worker slots. Enter opens the game's ring of species (and, on a taken slot,
+		/// "remove"); Backspace is the right click, which takes the worker out. With Shift held
+		/// either does it for every slot of the building.</summary>
+		public static void Workers(GraphBuilder b, BuildingWorkersPanel workers) {
+			if (!GraphBuilderControls.Shown(workers)) return;
+			foreach (var slot in workers.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				var worker = slot;
+				var node = b.Button(worker.button, () => WorkerName(worker.actor)).WithValue(() => WorkerDoing(worker.actor));
+				if (worker.actor is Villager) node.WithDetails(Details.Of(() => worker.actor));
+				else node.WithDetails(Details.OfControl(worker));
+			}
+		}
+
+		private static string WorkerName(Actor actor) {
+			if (actor == null) return Loc.T("buildings.worker.empty");
+			if (actor is Villager villager) {
+				string race = villager.raceModel != null ? villager.raceModel.displayName.Text : null;
+				string name = Details.NameOf(villager);
+				return string.IsNullOrEmpty(race) ? name : name + ", " + race;
+			}
+			if (actor is Automaton automaton && automaton.model != null) return automaton.model.displayName.Text;
+			return actor.name;
+		}
+
+		private static string WorkerDoing(Actor actor) => actor != null ? actor.GetTaskDescription() : null;
+
+		// ---- tabs ----
+
+		/// <summary>The panel's tabs. The game shows the parts of one tab at a time, so the
+		/// sections after this one are those of the picked tab.</summary>
+		public static void Tabs(GraphBuilder b, AnimatedTabsPanel tabs) {
+			if (!GraphBuilderControls.Shown(tabs)) return;
+			foreach (var tab in tabs.tabs) b.Tab(tab, tabs);
+		}
+
+		// ---- upgrades ----
+
+		/// <summary>The upgrade levels, each with its perks to choose from, then the cost of the
+		/// picked perk and the Upgrade button. Enter on a perk picks it, which shows its cost.</summary>
+		public static void Upgrades(GraphBuilder b, BuildingUpgradesPanel upgrades) {
+			if (!GraphBuilderControls.Shown(upgrades)) return;
+			foreach (var level in upgrades.levels) {
+				if (!GraphBuilderControls.Shown(level)) continue;
+				var slot = level;
+				b.PushContext(Loc.T("buildings.upgrade.level", new { level = slot.header.text }), null, positions: false);
+				foreach (var perk in slot.slots) UpgradePerk(b, slot, perk);
+				b.PopContext();
+			}
+
+			b.Text(upgrades.header);
+			if (upgrades.noGoodsText != null && upgrades.noGoodsText.activeInHierarchy)
+				foreach (var text in upgrades.noGoodsText.GetComponentsInChildren<TMPro.TMP_Text>(false)) b.Text(text);
+			for (int i = 0; i < upgrades.goods.Count; i++) UpgradeCost(b, upgrades, i);
+			b.Button(upgrades.upgradeButton);
+		}
+
+		private static void UpgradePerk(GraphBuilder b, BuildingLevelSlot level, UpgradePerkSlot perk) {
+			if (!GraphBuilderControls.Shown(perk)) return;
+			b.Tab(perk.button, () => level.current == perk, () => perk.model.DisplayName)
+				.WithValue(() => perk.completedMarker.activeSelf ? Loc.T("buildings.upgrade.owned") : null)
+				.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(perk.model, perk.building)));
+		}
+
+		// One good of the picked perk's cost. Where the game offers alternatives the slot is a
+		// button that opens its ring of goods; otherwise it is only a line.
+		private static void UpgradeCost(GraphBuilder b, BuildingUpgradesPanel upgrades, int index) {
+			var slot = upgrades.goods[index];
+			if (!GraphBuilderControls.Shown(slot)) return;
+			System.Func<string> label = () => BuildingNodes.Amount(slot.current);
+			System.Func<string> lacking = () => upgrades.currentPerkSlot != null && !upgrades.HasEnoughGoodsFor(index)
+				? Loc.T("buildings.cost.lacking") : null;
+			var node = slot.button.enabled ? b.Button(slot.button, label) : b.Line(slot, "cost", label);
+			node.WithValue(lacking).WithDetails(Details.Of(() => slot.current));
+		}
+
+		// ---- effects ----
+
+		/// <summary>The effects in force on this building, as the panel's Effects tab lists them.</summary>
+		public static void Effects(GraphBuilder b, BuildingEffectsPanel effects) {
+			if (!GraphBuilderControls.Shown(effects)) return;
+			foreach (var slot in effects.slots) Perk(b, slot);
+		}
+
+		/// <summary>One effect with its stacks; Space opens its page with the live numbers.</summary>
+		public static void Perk(GraphBuilder b, PerkSlot slot) {
+			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
+			b.Line(slot, "perk", () => slot.state != null && slot.state.stacks > 1
+					? Loc.T("buildings.effect.stacks", new { name = slot.model.DisplayName, stacks = slot.state.stacks })
+					: slot.model.DisplayName)
+				.WithDetails(Details.Of<object>(() => new PerkDetails(slot.model, slot.state)));
+		}
+
+		/// <summary>One effect shown by a plain effect slot (a decoration's, a fuel rod's).</summary>
+		public static void Effect(GraphBuilder b, EffectSlot slot) {
+			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
+			b.Line(slot, "effect", () => slot.model.DisplayName).WithDetails(Details.Of(() => slot.model));
+		}
+
+		// ---- statistics ----
+
+		/// <summary>The production statistics: per worker, the speed and the chances the game lists.</summary>
+		public static void Statistics(GraphBuilder b, ProductionBuildingStatsPanel stats) {
+			if (!GraphBuilderControls.Shown(stats)) return;
+			// Headers and values are siblings in the order the game shows them.
+			Transform list = null;
+			if (stats.cateogires.Count > 0 && stats.cateogires[0] != null) list = stats.cateogires[0].transform.parent;
+			else if (stats.slots.Count > 0 && stats.slots[0] != null) list = stats.slots[0].transform.parent;
+			if (list == null) return;
+			foreach (Transform child in list) {
+				if (!child.gameObject.activeInHierarchy) continue;
+				var category = child.GetComponent<LabelCategory>();
+				if (category != null) {
+					b.Text(category.text);
+					continue;
+				}
+				var value = child.GetComponent<LabelValueSlot>();
+				if (value != null) b.Line(value, "stat", () => BuildingNodes.Fact(value.label.text, value.value.text));
+			}
+		}
+	}
+}

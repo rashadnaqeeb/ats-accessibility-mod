@@ -1,7 +1,6 @@
 using ATSAccessibility.UI.Graph;
 using Eremite.Buildings;
 using Eremite.Buildings.UI;
-using UnityEngine;
 
 namespace ATSAccessibility.Screens.Buildings {
 	/// <summary>
@@ -36,11 +35,7 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		protected override void Build(GraphBuilder b, BuildingPanel panel) => BuildingSections.Build(b, panel);
 
-		// The panel has no close button. The game's Escape goes to the panel through its back
-		// list (PreviewPanel is an IBackable), which calls Back; so does this.
-		protected override Component CloseControl(BuildingPanel panel) => null;
-
-		protected override void Close(BuildingPanel panel) => panel.Back();
+		// Escape: the panel has no close button; the base sends it the game's own Back().
 
 		public override void OnPush() {
 			_heard = BuildingPanel.currentBuilding;
