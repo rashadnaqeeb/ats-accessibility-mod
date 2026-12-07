@@ -1,0 +1,5 @@
+mod.settings.title = nav.prod.section.settings
+mod.reset.no = nav.port.section.cancel
+mod.help.search = handler.settlekey.search
+mod.update.available = util.update_checker.update_available
+mod.update.current = util.update_checker.up_to_date

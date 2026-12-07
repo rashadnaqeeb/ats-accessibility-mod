@@ -29,24 +29,31 @@ namespace ATSAccessibility.Settings
 
         public string Label => LabelProvider != null
             ? LabelProvider()
-            : !string.IsNullOrEmpty(LocalizationKey)
-                ? ResolveLabel(LocalizationKey, _labelFallback)
-                : _labelFallback;
+            // A label given without a localization key may itself be a string key.
+            : ResolveLabel(!string.IsNullOrEmpty(LocalizationKey) ? LocalizationKey : _labelFallback, _labelFallback);
 
         /// <summary>A settings string by key, from the table that holds it (else <c>common</c>).</summary>
         internal static string ResolveLabel(string key, string fallback)
-            => ATSAccessibility.Localization.LocalizationManager.GetOrDefault(
+            => string.IsNullOrEmpty(key) ? fallback : ATSAccessibility.Localization.LocalizationManager.GetOrDefault(
                 ATSAccessibility.Localization.LocalizationManager.TableOf(key) ?? "common", key, fallback);
 
         /// <summary>Whether this node's key is part of its serialized path. UI-only grouping categories
         /// can opt out so reorganizing the menu doesn't move saved keys.</summary>
         public virtual bool IncludeInPath => true;
 
-        /// <summary>Lower sorts first; ties broken alphabetically by label.</summary>
+        /// <summary>Order among its siblings in the settings menu: lower comes first, equal ones keep
+        /// the order they were added in.</summary>
         public int SortPriority { get; set; }
 
         /// <summary>When true the settings menu skips this node (state edited indirectly).</summary>
         public bool Hidden { get; set; }
+
+        /// <summary>Asked on every render of the settings menu: false leaves the node out for now (a
+        /// speech rate while a screen reader speaks). Null means always shown.</summary>
+        public Func<bool> VisibleWhen { get; set; }
+
+        /// <summary>Whether the settings menu shows this node right now.</summary>
+        public bool Visible => !Hidden && (VisibleWhen == null || VisibleWhen());
 
         protected Setting(string key, string label, string localizationKey = "")
         {

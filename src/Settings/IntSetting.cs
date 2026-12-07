@@ -1,6 +1,5 @@
 using System;
 using Newtonsoft.Json.Linq;
-using UnityEngine;
 
 namespace ATSAccessibility.Settings
 {
@@ -19,10 +18,13 @@ namespace ATSAccessibility.Settings
         {
             Min = min;
             Max = max;
-            Step = Mathf.Max(1, step);
-            Default = Mathf.Clamp(defaultValue, min, max);
+            Step = Math.Max(1, step);
+            Default = Clamp(defaultValue, min, max);
             Value = Default;
         }
+
+        // Math.Clamp does not exist on net472.
+        internal static int Clamp(int value, int min, int max) => value < min ? min : value > max ? max : value;
 
         public int Get() => Value;
 
@@ -30,7 +32,7 @@ namespace ATSAccessibility.Settings
 
         public void Set(int value)
         {
-            value = Mathf.Clamp(value, Min, Max);
+            value = Clamp(value, Min, Max);
             if (Value == value) return;
             Value = value;
             ModSettings.MarkDirty();
@@ -44,7 +46,7 @@ namespace ATSAccessibility.Settings
         {
             if (value is JToken t && (t.Type == JTokenType.Integer || t.Type == JTokenType.Float))
             {
-                var v = Mathf.Clamp(t.Value<int>(), Min, Max);
+                var v = Clamp(t.Value<int>(), Min, Max);
                 if (v != Value) { Value = v; Changed?.Invoke(v); }
             }
         }
