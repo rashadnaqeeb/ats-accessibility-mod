@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Parole",
+  "speech.voice": "Voix",
+  "speech.voice.auto": "Automatique (votre lecteur d'écran, ou la voix par défaut)",
+  "speech.voice.category_auto": "{category} : par défaut",
+  "speech.voice.not_running": "{voice} (non lancé)",
+  "speech.voice.unknown": "Voix inconnue",
+  "speech.voice.none": "aucune voix",
+  "speech.category.screen_readers": "Lecteurs d'écran",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "Voix OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Presse-papiers",
+  "speech.params": "Réglages de la voix",
+  "speech.params.rate": "Débit",
+  "speech.params.pitch": "Hauteur",
+  "speech.params.volume": "Volume",
+  "speech.reset": "Parole rétablie : {voice}"
+}

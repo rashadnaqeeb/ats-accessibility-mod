@@ -230,6 +230,7 @@
     "one": "{count} Trappers' Camp",
     "other": "{count} Trappers' Camps"
   },
+  "1d3d9e3d97595445": "@MenuUI_KeyBindings_Action_BuildingMirroring Mirror Building",
   "1d753e4c2fb3171c": "{name}, won",
   "1d80063421d89862": "Maximum {name} reached",
   "1d9d5fe05b3639e6": "Hostility increased to level {level}",
@@ -838,6 +839,7 @@
     "one": "{count} Haunted Herb Garden",
     "other": "{count} Haunted Herb Gardens"
   },
+  "6202f9ec455f3a50": "@GameUI_NoFuelIconTooltip_Header Low fuel",
   "62a4a90e71cf7019": "Lower priority of all of this kind",
   "62b9ae150044c1f9": "from {percent}",
   "62fa4adcc9325cb5": "Nothing entered",
@@ -1368,6 +1370,7 @@
   "a258209457908b7b": "Editing {label}, {value}",
   "a27f041af226da83": "With the keyboard: move over the map with {keys} and press {press} on a tile in range. {status} says whether the tile can be embarked on.",
   "a2d46e5cee2a7ecf": "Num Lock",
+  "a2e1b8ec5cf63fc7": "@Common_All All",
   "a330395cc0a53ad1": "list",
   "a3835644677325aa": {
     "one": "{count} Rainpunk Barrels",
