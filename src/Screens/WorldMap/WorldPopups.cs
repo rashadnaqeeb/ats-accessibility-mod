@@ -212,6 +212,11 @@ namespace ATSAccessibility.Screens.WorldMap {
 		protected override void Build(GraphBuilder b, WorldCycleEndPopup popup) {
 			var content = Content(popup);
 			b.BeginStop("summary");
+			// The game opens this summary, and ends the cycle from it, however many years are left. So
+			// that comes first. The line is always here and focus starts on it: never on the button that
+			// ends the cycle, even while the game is still filling the summary in.
+			b.Line("worldmap:cycleend:left", WorldReadouts.Left);
+			b.SetStart(ControlId.Structural("worldmap:cycleend:left"));
 			b.Text(popup.desc);
 			Contracts(b, content.GetComponentInChildren<SealContractsPanel>(false));
 			Unlocks(b, popup);
