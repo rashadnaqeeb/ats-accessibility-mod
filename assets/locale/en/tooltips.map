@@ -1,5 +1,4 @@
 tooltips.icon.under_construction = nav.bsn.status.under_construction
-tooltips.icon.villagers = common.villagers
 tooltips.stars.0 = common.sprite.grade_0
 tooltips.stars.1 = common.sprite.grade_1
 tooltips.stars.2 = common.sprite.grade_2
@@ -10,8 +9,6 @@ tooltips.building.cost = overlay.encyclopedia.relic.cost good
 tooltips.building.effect = nav.hearth.upgrade_effect_suffix effect
 tooltips.building.upgrade = reflection.hearth.upgrade_fallback level
 tooltips.effect.stacks = util.event.duplicate name stacks
-tooltips.effect.ethereal = overlay.cornerstone.rarity_ethereal
-tooltips.modifier.reward = overlay.seal.section_name.reward
 tooltips.modifier.active = common.active
 tooltips.trader.perks = common.perks
 tooltips.trader.perk_sold = overlay.trader.perk.sold name

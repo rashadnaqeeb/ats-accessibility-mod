@@ -6,11 +6,10 @@ using Loadstar.Speech;
 
 namespace ATSAccessibility.Speech {
 	/// <summary>
-	/// The voice pick vocabulary: one setting per speech config, a string id over Loadstar's voice
+	/// The voice pick vocabulary: a string id over Loadstar's voice
 	/// tree. <c>auto</c> is the root auto (the running screen reader, else the default synthesizer
 	/// voice); <c>auto:&lt;category&gt;</c> is that category's best; <c>v:&lt;hex&gt;</c> is one voice
-	/// (a screen reader or an installed synthesizer voice); empty means an additional config inherits
-	/// the default's pick. Categories and voices come from the library; the mod localizes the built-in
+	/// (a screen reader or an installed synthesizer voice). Categories and voices come from the library; the mod localizes the built-in
 	/// category keys and passes voice names through.
 	/// </summary>
 	internal static class SpeechVoices {
@@ -23,12 +22,11 @@ namespace ATSAccessibility.Speech {
 
 		public static string CategoryAuto(string categoryKey) => CategoryPrefix + categoryKey;
 		public static string Leaf(ulong voiceId) => LeafPrefix + voiceId.ToString("x");
-		public static bool IsInherit(string id) => string.IsNullOrEmpty(id);
 
 		/// <summary>The Loadstar voice id a pick resolves to right now (0 is the root auto). An unknown
 		/// or absent voice keeps its id: the library's own fallback walk decides what speaks.</summary>
 		public static ulong Resolve(string id) {
-			if (IsInherit(id) || id == Auto) return 0;
+			if (id == Auto) return 0;
 			if (id.StartsWith(CategoryPrefix, StringComparison.Ordinal)) {
 				var cat = Category(id.Substring(CategoryPrefix.Length));
 				return cat?.Auto ?? 0;
@@ -40,8 +38,7 @@ namespace ATSAccessibility.Speech {
 		}
 
 		/// <summary>What a pick reads as in the UI: localized built-ins, voice names passed through.</summary>
-		public static string Label(string id, bool inheritAllowed) {
-			if (IsInherit(id)) return Loc.T(inheritAllowed ? "speech.voice.inherit" : "speech.voice.auto");
+		public static string Label(string id) {
 			if (id == Auto) return Loc.T("speech.voice.auto");
 			if (id.StartsWith(CategoryPrefix, StringComparison.Ordinal)) {
 				var key = id.Substring(CategoryPrefix.Length);

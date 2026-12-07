@@ -58,7 +58,6 @@ namespace ATSAccessibility {
 			var speech = Speech.SpeechManager.NewCategory();
 			Speech.SpeechManager.RegisterSettings(speech);
 			Settings.ModSettings.Root.Add(speech);
-			Speech.SpeechConfigRegistry.Register();
 			Screens.Common.CommonRegistration.RegisterSettings();
 			Screens.Settlement.SettlementRegistration.RegisterSettings();
 			Screens.Buildings.BuildingsRegistration.RegisterSettings();
@@ -78,7 +77,6 @@ namespace ATSAccessibility {
 
 			// 4. Speech, after settings so the saved speech choices apply.
 			Speech.SpeechManager.Initialize();
-			Speech.SpeechConfigRegistry.BuildConfigs();
 
 			// 5. Screens. None is active while the game's loading screen covers everything.
 			ScreenManager.Suspended = () => UI.Controls.GameState.Loading;

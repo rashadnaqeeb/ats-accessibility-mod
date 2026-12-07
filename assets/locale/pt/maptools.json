@@ -1,5 +1,4 @@
 {
-  "maptools.bind.move": "Mover edifício",
   "maptools.bind.rotate": "Rotacionar no sentido horário",
   "maptools.bind.rotateBack": "Rotacionar no sentido anti-horário",
   "maptools.bind.destroy": "Destruir edifício ou remover recurso",
@@ -49,7 +48,6 @@
   "maptools.bookmark.setNumbered": "Marcador {slot} definido",
   "maptools.bookmark.none": "Sem marcador",
   "maptools.bookmark.noneNumbered": "Sem marcador {slot}",
-  "maptools.relic.highlighted": "Destacado: {name}",
   "maptools.range.decorations": "decorações {count}",
   "maptools.range.no_buildings": "Nenhum edifício no alcance",
   "maptools.range.hearth_range": "Alcance da Lareira: {range} tiles",
@@ -70,10 +68,8 @@
   "maptools.workers.under_construction": "Em construção",
   "maptools.workers.no_slots": "Sem vagas de trabalhador",
   "maptools.workers.not_needed": "Trabalhadores não necessários",
-  "maptools.workers.no_workers": "Sem trabalhadores",
   "maptools.workers.full": "Edifício cheio",
   "maptools.workers.assign_failed": "Falha na atribuição",
-  "maptools.workers.efficiency": "Eficiência",
   "maptools.workers.comfort": "Conforto",
   "maptools.workers.no_free": "Nenhum trabalhador livre",
   "maptools.workers.species_free": "{species}, {count} livres",
@@ -81,11 +77,7 @@
   "maptools.workers.assigned": "Atribuído: {name}, {species}",
   "maptools.workers.removed": "Removido: {name}",
   "maptools.workers.none": "Sem edifícios com vagas de trabalhador",
-  "maptools.workers.category.all": "Todos",
-  "maptools.workers.category.gathering": "Coleta",
-  "maptools.workers.category.production": "Produção",
   "maptools.workers.category.service": "Serviço",
-  "maptools.workers.category.events": "Eventos",
   "maptools.priority.maximum": "Máximo",
   "maptools.priority.minimum": "Mínimo",
   "maptools.priority.set": "Prioridade: {value}",
@@ -93,6 +85,5 @@
   "maptools.priority.lowest": "-5 (mínima)",
   "maptools.priority.highest": "5 (máxima)",
   "maptools.priority.default": "0 (padrão)",
-  "maptools.panel.locked": "Bloqueado",
-  "maptools.panel.resolve": "Determinação"
+  "maptools.panel.locked": "Bloqueado"
 }

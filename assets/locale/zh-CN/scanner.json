@@ -1,5 +1,4 @@
 {
-  "scanner.sub.all": "全部",
   "scanner.here": "此处",
   "scanner.empty": "空",
   "scanner.search.prompt": "搜索",
@@ -9,18 +8,8 @@
   "scanner.prompt.space": "空格",
   "scanner.custom.name": "名称：{name}",
   "scanner.custom.name.prompt": "名称",
-  "scanner.settlement.buildings": "建筑",
-  "scanner.settlement.attention.no_workers": "无工人",
-  "scanner.settlement.attention.paused": "已暂停",
-  "scanner.settlement.attention.blight": "疫病",
-  "scanner.settlement.villagers": "村民",
-  "scanner.settlement.resources": "资源",
-  "scanner.settlement.resources.soil": "沃土",
   "scanner.settlement.soil.many": "{name},{count} 格",
-  "scanner.settlement.glades.dangerous": "危险的森林空地",
-  "scanner.settlement.glades.forbidden": "受禁森林空地",
   "scanner.settlement.glade.unknown": "未知森林空地",
   "scanner.settlement.glade.seal_candidate": "封印候选",
-  "scanner.world.biomes.available": "可出发",
-  "scanner.world.modifiers": "修正"
+  "scanner.world.biomes.available": "可出发"
 }

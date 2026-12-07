@@ -78,7 +78,10 @@ namespace ATSAccessibility.Map.Scanner {
 				.Sub(AttentionBackend.NoHearth, ScanLabel.Key("scanner.settlement.attention.no_hearth"))
 				.Sub(AttentionBackend.NoFields, ScanLabel.Key("scanner.settlement.attention.no_fields"))
 				.Sub(AttentionBackend.LowWater, ScanLabel.Key("scanner.settlement.attention.low_water"))
-				.Sub(AttentionBackend.Blight, ScanLabel.Key("scanner.settlement.attention.blight"));
+				.Sub(AttentionBackend.Blight, ScanLabel.Key("scanner.settlement.attention.blight"))
+				.Sub(AttentionBackend.NotStarted, ScanLabel.Key("scanner.settlement.attention.not_started"))
+				.Sub(AttentionBackend.Unhappy, ScanLabel.Key("scanner.settlement.attention.unhappy"))
+				.Sub(AttentionBackend.Full, ScanLabel.Key("scanner.settlement.attention.full"));
 
 			// Villagers: a subcategory per species of the game.
 			var villagers = taxonomy.Add(new ScanCategoryDef(Villagers, ScanLabel.Key("scanner.settlement.villagers")));

@@ -88,7 +88,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					break;
 				}
 			int altar = GameMB.EffectsService.IsAltarActive() ? NextAltarCharge() : 0;
-			if (altar > 0) lines.Add(Loc.T("settlement.status.next_altar", new { reputation = altar }));
+			if (altar > 0) lines.Add(Loc.T("settlement.status.next_altar", new { altar = GameData.Text("Building_Altar_Name"), reputation = altar }));
 			return string.Join("\n", lines);
 		}
 
@@ -220,10 +220,14 @@ namespace ATSAccessibility.Screens.Settlement {
 					.WithRightClick(woodcutters.button, () => Woodcutters(woodcutters))
 					// The button's axe turns red when one more would raise the hostility level.
 					.With(new NodeAnnouncement(() => woodcutters.WillNextWoodcutterRaiseHostilityLevel() ? Loc.T("settlement.status.woodcutters.red") : null))
-					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")))
+					.With(GraphNodes.TooltipPart(() => WoodcuttersHint()))
 					// The game's tooltip explains the button by mouse buttons: the mod's own words.
-					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => Loc.T("settlement.status.woodcutters.hint")));
+					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => WoodcuttersHint()));
 		}
+
+		private static string WoodcuttersHint() => Loc.T("settlement.status.woodcutters.hint", new {
+			press = Input.InputManager.KeyOf("ui.activate"), secondary = Input.InputManager.KeyOf("ui.secondary"),
+		});
 
 		private static string Woodcutters(WoodcuttersHUD hud) => Loc.T("settlement.status.woodcutters", new {
 			count = hud.CountWoodcutters(),

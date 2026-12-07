@@ -121,7 +121,7 @@ namespace ATSAccessibility.Screens.Common {
 		protected override bool IsShown(KeyBindingPrompt prompt) => prompt.gameObject.activeInHierarchy;
 
 		protected override string Title(KeyBindingPrompt prompt)
-			=> Loc.T("common.options.keyprompt", new { prompt = prompt.desc.text });
+			=> Loc.T("common.options.keyprompt", new { prompt = prompt.desc.text, escape = Input.KeyboardBinding.KeyName(UnityEngine.InputSystem.Key.Escape) });
 
 		protected override void Build(GraphBuilder b, KeyBindingPrompt prompt) { }
 

@@ -65,7 +65,7 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>"Label: value". Nothing when the value is empty. Links as <see cref="Line"/>
 		/// does: the things given, or those the icons in the value name.</summary>
 		public DetailsDoc Fact(string label, string value, params object[] things) {
-			if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(value))) return this;
+			if (GameData.IsMissing(TextUtil.StripRichText(value))) return this;
 			// The composed line has its icons written out as words already.
 			Add(Loc.T("tooltips.fact", new { label, value }), heading: false, things, icons: value);
 			return this;
@@ -153,7 +153,7 @@ namespace ATSAccessibility.UI.Tooltips {
 		// that still has them.
 		private void Add(string text, bool heading, object[] things, string icons = null) {
 			var line = new DetailLine { Text = text, Heading = heading };
-			if (string.IsNullOrWhiteSpace(line.Spoken)) return;
+			if (GameData.IsMissing(line.Spoken)) return; // nothing, or a text key the game has no text for
 			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == line.Spoken) return;
 			if (things != null)
 				foreach (object thing in things) AddLink(line, thing);

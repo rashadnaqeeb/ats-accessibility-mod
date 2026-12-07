@@ -1,5 +1,4 @@
 {
-  "scanner.sub.all": "Todos",
   "scanner.here": "aqui",
   "scanner.empty": "vazio",
   "scanner.search.prompt": "Buscar",
@@ -9,18 +8,8 @@
   "scanner.prompt.space": "espaço",
   "scanner.custom.name": "Nome: {name}",
   "scanner.custom.name.prompt": "Nome",
-  "scanner.settlement.buildings": "Edifícios",
-  "scanner.settlement.attention.no_workers": "Sem trabalhadores",
-  "scanner.settlement.attention.paused": "Pausado",
-  "scanner.settlement.attention.blight": "Podridão",
-  "scanner.settlement.villagers": "Aldeões",
-  "scanner.settlement.resources": "Recursos",
-  "scanner.settlement.resources.soil": "Solo Fértil",
   "scanner.settlement.soil.many": "{name}, {count} casas",
-  "scanner.settlement.glades.dangerous": "Clareiras Perigosas",
-  "scanner.settlement.glades.forbidden": "Clareiras Proibidas",
   "scanner.settlement.glade.unknown": "Clareira desconhecida",
   "scanner.settlement.glade.seal_candidate": "Candidata a selo",
-  "scanner.world.biomes.available": "Pode partir",
-  "scanner.world.modifiers": "Modificadores"
+  "scanner.world.biomes.available": "Pode partir"
 }

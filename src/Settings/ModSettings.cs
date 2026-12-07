@@ -15,8 +15,7 @@ namespace ATSAccessibility.Settings
     /// Only settings that differ from their default are written (<see cref="Setting.IsDefault"/>), so
     /// a default changed in a later version reaches every player who never changed that setting. A
     /// file that still lists defaults loads normally and is trimmed by the next save. Saved keys with no
-    /// setting yet are held until <see cref="ReapplyUnknown"/> (subtrees built after load) and kept
-    /// across saves. A value that fails to load is logged and skipped; the rest still load.
+    /// setting (another version's) are kept across saves. A value that fails to load is logged and skipped; the rest still load.
     ///
     /// A file that is not valid JSON is copied to <c>settings.bad.json</c>, everything starts from
     /// defaults, and Initialize leaves the original in place (the first real change overwrites it).
@@ -151,17 +150,6 @@ namespace ATSAccessibility.Settings
         {
             try { File.Copy(_path, Path.Combine(Path.GetDirectoryName(_path), name), overwrite: true); }
             catch (Exception e) { Main.Log?.Error("[settings] could not copy the file to " + name + ": " + e.Message); }
-        }
-
-        /// <summary>Apply previously-unknown saved keys to settings that now exist (subtrees created
-        /// after the initial Load). Call after creating the new settings + Reindex.</summary>
-        public static void ReapplyUnknown()
-        {
-            if (_unknownKeys.Count == 0) return;
-            var applied = new List<string>();
-            foreach (var kv in _unknownKeys)
-                if (_byPath.TryGetValue(kv.Key, out var s)) { LoadOne(kv.Key, s, kv.Value); applied.Add(kv.Key); }
-            foreach (var k in applied) _unknownKeys.Remove(k);
         }
 
         private static int _batchDepth;

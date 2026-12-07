@@ -27,10 +27,14 @@ namespace ATSAccessibility.Screens.Choices {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				if (first) b.SetStart(ControlNodes.Id(slot.button));
 				first = false;
-				b.Button(slot.button, () => slot.nameText.text)
+				var node = b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
-					.WithDetails(Details.Of(() => slot.model))
-					.WithPick(slot.button, slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup));
+					.WithDetails(Details.Of(() => slot.model));
+				node.OnActivate = () => {
+					CornerstonesLimitScreen.Asked = popup.ShouldLimitPick() ? slot.nameText.text : null;
+					if (!Press.Left(slot.button)) ControlNodes.Refuse();
+				};
+				node.WithPick(slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup));
 			}
 
 			b.BeginStop("buttons");
@@ -76,9 +80,14 @@ namespace ATSAccessibility.Screens.Choices {
 	/// The popup the game shows when a cornerstone is picked at the cornerstone limit: the
 	/// cornerstones the settlement has, one of which must go. Enter on one marks it (Enter again
 	/// unmarks it), Confirm removes it and takes the new one, Cancel or Escape goes back to the
-	/// pick with nothing changed.
+	/// pick with nothing changed. The game takes the new one the moment Confirm removes the old, so
+	/// Confirm says both.
 	/// </summary>
 	public sealed class CornerstonesLimitScreen: PopupScreen<CornerstonesLimitPickPopup> {
+		/// <summary>The cornerstone whose pick opened the popup, set by the two windows that open it
+		/// (the cornerstone pick and the Forsaken Altar) just before the click.</summary>
+		internal static string Asked;
+
 		public CornerstonesLimitScreen() : base(titleKey: "choices.limit.title", close: p => p.cancelButton) { }
 
 		protected override void Build(GraphBuilder b, CornerstonesLimitPickPopup popup) {
@@ -101,7 +110,8 @@ namespace ATSAccessibility.Screens.Choices {
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton)
 				.WithValue(() => popup.currentPerk != null ? Details.NameOf(popup.currentPerk) : null)
-				.WithResult(popup.confirmButton, () => Details.NameOf(popup.currentPerk), name => Loc.T("choices.limit.removed", new { name }));
+				.WithResult(popup.confirmButton, () => Details.NameOf(popup.currentPerk), name => Asked == null ? Loc.T("choices.limit.removed", new { name })
+					: Loc.T("choices.limit.replaced", new { removed = name, picked = Asked }));
 			b.Button(popup.cancelButton);
 		}
 	}

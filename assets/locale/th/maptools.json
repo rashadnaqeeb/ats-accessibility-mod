@@ -1,5 +1,4 @@
 {
-  "maptools.bind.move": "ย้ายอาคาร",
   "maptools.bind.rotate": "หมุนตามเข็มนาฬิกา",
   "maptools.bind.rotateBack": "หมุนทวนเข็มนาฬิกา",
   "maptools.bind.destroy": "ทำลายอาคารหรือลบทรัพยากร",
@@ -49,7 +48,6 @@
   "maptools.bookmark.setNumbered": "ตั้งบุ๊กมาร์ก {slot} แล้ว",
   "maptools.bookmark.none": "ไม่มีบุ๊กมาร์ก",
   "maptools.bookmark.noneNumbered": "ไม่มีบุ๊กมาร์ก {slot}",
-  "maptools.relic.highlighted": "เน้น: {name}",
   "maptools.range.decorations": "ของตกแต่ง {count}",
   "maptools.range.no_buildings": "ไม่มีสิ่งปลูกสร้างในระยะ",
   "maptools.range.hearth_range": "ระยะหลุมไฟ: {range} ช่อง",
@@ -70,10 +68,8 @@
   "maptools.workers.under_construction": "กำลังก่อสร้าง",
   "maptools.workers.no_slots": "ไม่มีช่องคนงาน",
   "maptools.workers.not_needed": "ไม่ต้องการคนงาน",
-  "maptools.workers.no_workers": "ไม่มีคนงาน",
   "maptools.workers.full": "สิ่งปลูกสร้างเต็ม",
   "maptools.workers.assign_failed": "มอบหมายไม่สำเร็จ",
-  "maptools.workers.efficiency": "ประสิทธิภาพ",
   "maptools.workers.comfort": "ความสบาย",
   "maptools.workers.no_free": "ไม่มีคนงานว่าง",
   "maptools.workers.species_free": "{species}, ว่าง {count}",
@@ -81,11 +77,7 @@
   "maptools.workers.assigned": "มอบหมาย: {name}, {species}",
   "maptools.workers.removed": "นำออก: {name}",
   "maptools.workers.none": "ไม่มีอาคารที่มีช่องคนงาน",
-  "maptools.workers.category.all": "ทั้งหมด",
-  "maptools.workers.category.gathering": "เก็บเกี่ยว",
-  "maptools.workers.category.production": "การผลิต",
   "maptools.workers.category.service": "บริการ",
-  "maptools.workers.category.events": "เหตุการณ์",
   "maptools.priority.maximum": "สูงสุด",
   "maptools.priority.minimum": "ต่ำสุด",
   "maptools.priority.set": "ความสำคัญ: {value}",
@@ -93,6 +85,5 @@
   "maptools.priority.lowest": "-5 (ต่ำสุด)",
   "maptools.priority.highest": "5 (สูงสุด)",
   "maptools.priority.default": "0 (ค่าเริ่มต้น)",
-  "maptools.panel.locked": "ล็อก",
-  "maptools.panel.resolve": "กำลังใจ"
+  "maptools.panel.locked": "ล็อก"
 }

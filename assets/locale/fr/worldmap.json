@@ -2,7 +2,6 @@
   "worldmap.bind.readout.embark": "Statut d'embarquement et distance",
   "worldmap.bind.readout.cycle": "Infos du cycle",
   "worldmap.bind.readout.seals": "Infos du sceau",
-  "worldmap.bind.readout.currencies": "Méta-ressources",
   "worldmap.bind.readout.level": "Infos du niveau",
   "worldmap.bind.cycle.end": "Fin de cycle",
   "worldmap.bind.tutorials.open": "Tutoriels",
@@ -16,12 +15,9 @@
   "worldmap.embark.can": "Embarquement possible",
   "worldmap.embark.out_of_reach": "Hors de portée",
   "worldmap.embark.range": "Portée : {count}",
-  "worldmap.embark.capital": "Capitale",
   "worldmap.embark.at": "À {name}",
   "worldmap.embark.caravan": "Caravane {number}",
-  "worldmap.embark.points": "Points d'embarquement",
   "worldmap.embark.town_name": "Nom de la colonie",
   "worldmap.embark.random_name": "Nom aléatoire",
-  "worldmap.embark.no_caravan": "Veuillez d'abord sélectionner une caravane",
-  "worldmap.resupply.title": "Ravitaillement royal"
+  "worldmap.embark.no_caravan": "Veuillez d'abord sélectionner une caravane"
 }

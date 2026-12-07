@@ -22,8 +22,18 @@ def brace_problem(text):
     return None
 
 
+GAME_TEXT = re.compile(r"@\S+ \S.*")
+
+
+def is_game_text(value):
+    """True for "@Game_Text_Key English words": the mod reads the game's own text, in every language."""
+    return isinstance(value, str) and value.startswith("@")
+
+
 def translatable(value):
-    """False for "{name}" alone, which is the same in every language."""
+    """False for a text of the game's, and for "{name}" alone, which is the same in every language."""
+    if is_game_text(value):
+        return False
     return any(VARIABLE.sub("", text).strip() for text in forms(value).values())
 
 

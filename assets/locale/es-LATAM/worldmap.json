@@ -2,7 +2,6 @@
   "worldmap.bind.readout.embark": "Estado de embarque y distancia",
   "worldmap.bind.readout.cycle": "Información del ciclo",
   "worldmap.bind.readout.seals": "Información del sello",
-  "worldmap.bind.readout.currencies": "Metarrecursos",
   "worldmap.bind.readout.level": "Información de nivel",
   "worldmap.bind.cycle.end": "Fin de ciclo",
   "worldmap.bind.tutorials.open": "Tutoriales",
@@ -16,12 +15,9 @@
   "worldmap.embark.can": "Puede embarcar",
   "worldmap.embark.out_of_reach": "Fuera de alcance",
   "worldmap.embark.range": "Alcance: {count}",
-  "worldmap.embark.capital": "Capital",
   "worldmap.embark.at": "En {name}",
   "worldmap.embark.caravan": "Caravana {number}",
-  "worldmap.embark.points": "Puntos de partida",
   "worldmap.embark.town_name": "Nombre del asentamiento",
   "worldmap.embark.random_name": "Nombre aleatorio",
-  "worldmap.embark.no_caravan": "Selecciona una caravana primero",
-  "worldmap.resupply.title": "Reabastecimiento Real"
+  "worldmap.embark.no_caravan": "Selecciona una caravana primero"
 }

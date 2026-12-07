@@ -1,10 +1,5 @@
 {
-  "buildingsservice.section.services": "Serviços",
-  "buildingsservice.section.happiness": "Felicidade",
-  "buildingsservice.section.needs": "Necessidades",
   "buildingsservice.section.bait": "Isca",
-  "buildingsservice.section.goods": "Bens",
-  "buildingsservice.section.haulers": "Carregadores",
   "buildingsservice.house.locked": "Bloqueado",
   "buildingsservice.effect.active": "ativo",
   "buildingsservice.effect.workers": "requer {workers} trabalhadores",

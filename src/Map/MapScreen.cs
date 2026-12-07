@@ -119,9 +119,9 @@ namespace ATSAccessibility.Map {
 		// action is absent, and the key is the game's.
 		public override IEnumerable<ElementAction> GetActions() {
 			if (HudFocused)
-				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => ToMap());
+				yield return new ElementAction(ActionIds.Back, () => ToMap());
 			else if (_modes.Active)
-				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => {
+				yield return new ElementAction(ActionIds.Back, () => {
 					SpendEscape();
 					_modes.HandleCancel();
 				});
@@ -198,7 +198,6 @@ namespace ATSAccessibility.Map {
 			}
 			ReleaseEmptyHud();
 			SayOwedMap();
-			_modes.Tick();
 			if (Camera.Active) {
 				if (CameraTaken) Camera.Stop();
 				else if (!CameraLocked) Camera.Tick(CameraRig);

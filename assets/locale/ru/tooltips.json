@@ -1,6 +1,5 @@
 {
   "tooltips.icon.under_construction": "строится",
-  "tooltips.icon.villagers": "Поселенцы",
   "tooltips.stars.0": "0 звёзд",
   "tooltips.stars.1": "1 звезда",
   "tooltips.stars.2": "2 звезды",
@@ -16,8 +15,6 @@
   "tooltips.building.effect": "Эффект: {effect}",
   "tooltips.building.upgrade": "Улучшение {level}",
   "tooltips.effect.stacks": "{name} x{stacks}",
-  "tooltips.effect.ethereal": "эфирный",
-  "tooltips.modifier.reward": "Награда",
   "tooltips.modifier.active": "Активно",
   "tooltips.order.objective_from": "{objective} из {source}",
   "tooltips.order.waits_for": "Заблокировано, требуется {order}",

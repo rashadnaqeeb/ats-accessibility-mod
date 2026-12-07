@@ -22,7 +22,7 @@ The saved name is the path of keys (`map.coordinates`). Do not rename keys once 
 - `ChoiceSetting`: Enter opens the list of choices. Pass a function in place of the list when the choices can change.
 - `StringSetting`: Enter opens a line to type in.
 - `ActionSetting`: a button; Enter runs it. It may open a screen of yours with `ScreenManager.Current.PushChild(...)`. Set `Value` to have it say where things stand ("Voice, Automatic"). Nothing is saved for it.
-- `NullableBoolSetting`, `NullableIntSetting`, `NullableChoiceSetting`: follow another setting until the player changes them. They say "on, inherited" or "on, overridden". Backspace makes them follow again.
+- `NullableBoolSetting`: follows another switch until the player changes it. It says "on, inherited" or "on, overridden". Backspace makes it follow again.
 - `CategorySetting` inside a category: a group that Right expands.
 
 Act on a change at once through the setting's `Changed` event, or just read the value live.
@@ -38,7 +38,7 @@ Act on a change at once through the setting's `Changed` event, or just read the 
 
 ### A part of the tree that changes while the menu is open
 
-Add, remove or relabel (`LabelProvider`) settings at any time: the menu reads the tree on every render. After adding or removing, call `ModSettings.Reindex()` and `ModSettings.MarkDirty()`. For parts built after the file was read, also `ModSettings.ReapplyUnknown()`, which gives them their saved values.
+Add, remove or relabel (`LabelProvider`) settings at any time: the menu reads the tree on every render. After adding or removing, call `ModSettings.Reindex()` and `ModSettings.MarkDirty()`.
 
 ### Reset
 

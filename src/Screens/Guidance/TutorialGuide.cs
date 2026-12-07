@@ -1,4 +1,6 @@
+using ATSAccessibility.Input;
 using ATSAccessibility.Map;
+using ATSAccessibility.Map.Tools;
 using ATSAccessibility.UI.Controls;
 using Eremite;
 using Eremite.Controller;
@@ -190,19 +192,41 @@ namespace ATSAccessibility.Screens.Guidance {
 		// resume": Space on the map, details in a menu). The other phases explain and ask for
 		// nothing but the button.
 		private static string Hint(TutorialPhase phase) {
+			string next = InputManager.KeyOf("ui.next"), press = InputManager.KeyOf("ui.activate");
 			switch (phase) {
-				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.hint.camera");
-				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.hint.blueprint");
-				case TutorialPhase.TimeControl: return Loc.T("guidance.tutorial.hint.time");
-				case TutorialPhase.Wood: return Loc.T("guidance.tutorial.hint.build");
-				case TutorialPhase.Reputation: return Loc.T("guidance.tutorial.hint.reputation");
-				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.hint.engines");
-				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital");
-				case TutorialPhase.CyclePreFinish: return Loc.T("guidance.tutorial.hint.cycle");
-				case TutorialPhase.EmbarkIntro: return Loc.T("guidance.tutorial.hint.embark");
+				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.hint.camera", new { keys = CursorKeys() });
+				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.hint.blueprint", new { next, press, stop = Loc.T("settlement.waiting.name") });
+				case TutorialPhase.TimeControl:
+					return Loc.T("guidance.tutorial.hint.time", new {
+						anywhere = InputManager.KeyOf(SettlementMap.Actions.PauseAnywhere), map = InputManager.KeyOf(SettlementMap.Actions.Pause),
+					});
+				case TutorialPhase.Wood:
+					return Loc.T("guidance.tutorial.hint.build", new {
+						next, press, stop = Loc.T("settlement.build.name"), keys = CursorKeys(), place = InputManager.KeyOf(ModeKeys.Finish),
+					});
+				case TutorialPhase.Reputation:
+					return Loc.T("guidance.tutorial.hint.reputation", new {
+						map = InputManager.KeyOf("settlement.readout.summary"), anywhere = InputManager.KeyOf("settlement.readout.summaryAnywhere"),
+					});
+				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.hint.engines", new { next, press, stop = Loc.T("buildings.section.rainpunk") });
+				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital", new {
+						next, press, stop = Loc.T("worldmap.windows.name"), line = Loc.T("meta.citadel.title"),
+					});
+				case TutorialPhase.CyclePreFinish:
+					return Loc.T("guidance.tutorial.hint.cycle", new { next, press, stop = Loc.T("worldmap.cycle.name"), line = Loc.T("worldmap.cycle.end") });
+				case TutorialPhase.EmbarkIntro:
+					return Loc.T("guidance.tutorial.hint.embark", new {
+						keys = InputManager.KeysOf(HexMap.Actions.NorthWest, HexMap.Actions.North, HexMap.Actions.NorthEast,
+							HexMap.Actions.SouthWest, HexMap.Actions.South, HexMap.Actions.SouthEast),
+						press = InputManager.KeyOf(HexMap.Actions.Activate),
+						status = InputManager.KeyOf("worldmap.readout.embark"),
+					});
 				default: return null;
 			}
 		}
+
+		private static string CursorKeys() => InputManager.KeysOf(SettlementMap.Actions.Up, SettlementMap.Actions.Down,
+			SettlementMap.Actions.Left, SettlementMap.Actions.Right);
 
 		/// <summary>Once a frame: speak a text the bubble did not show a moment ago.</summary>
 		public static void Poll() {

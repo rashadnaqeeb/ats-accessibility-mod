@@ -7,7 +7,6 @@
     "map.bind.cursor.toggleCoordinates": "50bd6e45854e8b1c",
     "map.bind.hex.coordinates": "222d0cc26cb68b59",
     "map.bind.hex.details": "ee92a0032c22edf4",
-    "map.bind.hex.home": "8945f73a2f0072cc",
     "map.bind.hex.toggleCoordinates": "50bd6e45854e8b1c",
     "map.bind.tile.details": "eda8f46ab2e2d96c",
     "map.bind.time.pause": "8828e9ea03b4a796",
@@ -26,7 +25,6 @@
     "map.dir.long.w": "01da4a7abe058c2a",
     "map.glade.unknown": "f7f69c276d8b93a4",
     "map.glade.with_contents": "bcf3b68e507478b9",
-    "map.hex.capital": "1b77391497dd80d4",
     "map.hex.event": "70ffaa57a4c5fc07",
     "map.hex.here": "529cbc8f212773f2",
     "map.hex.out_of_reach": "d5e4fc0425e044e8",
@@ -40,7 +38,6 @@
     "map.hex.unexplored.object": "0326d072e240d6c4",
     "map.hex.unexplored.seal": "726f15adb4b58b91",
     "map.settlement.name": "e7ca336b73d9c270",
-    "map.tile.ground.grass": "3602087336d3d118",
     "map.tile.ground.ruins": "9bbf75534dd6254e",
     "map.tile.ground.sand": "c76433d87fb44bbb",
     "map.tile.ground.water": "f942c0f4855b9008",
@@ -52,8 +49,7 @@
     "map.time.speed2": "6146d1d96ad3cc44",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "518a9f7449ee0993",
-    "map.world.name": "e730154ddc48c707"
+    "map.time.unpaused": "518a9f7449ee0993"
   },
   "es": {
     "map.activate.nothing": "d3bbad1bb33d492e",
@@ -63,7 +59,6 @@
     "map.bind.cursor.toggleCoordinates": "761840875e6727b5",
     "map.bind.hex.coordinates": "1028bec416e7239d",
     "map.bind.hex.details": "20bf30b9c9d7df78",
-    "map.bind.hex.home": "2bf71ff6cb2dc5bd",
     "map.bind.hex.toggleCoordinates": "761840875e6727b5",
     "map.bind.tile.details": "5762545084629e8c",
     "map.bind.time.pause": "c2ad8e455d8bfa9f",
@@ -82,7 +77,6 @@
     "map.dir.long.w": "343f6dc1ec2aaaee",
     "map.glade.unknown": "a7d39f9e7117acd2",
     "map.glade.with_contents": "bcf3b68e507478b9",
-    "map.hex.capital": "1a1cf792579989ad",
     "map.hex.event": "3f899ffbf34bd8b9",
     "map.hex.here": "1ccb3618344e9ce3",
     "map.hex.out_of_reach": "e015cdd587bb4dd5",
@@ -96,7 +90,6 @@
     "map.hex.unexplored.object": "950dd0093efbc98d",
     "map.hex.unexplored.seal": "5de32523f21ac713",
     "map.settlement.name": "29cd85a3b09104eb",
-    "map.tile.ground.grass": "b6f8172f44a2d9ad",
     "map.tile.ground.ruins": "1bfe7477fd5f810b",
     "map.tile.ground.sand": "962c1464c2e78f12",
     "map.tile.ground.water": "b86ac1730441aa85",
@@ -108,8 +101,7 @@
     "map.time.speed2": "6146d1d96ad3cc44",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "87ea8a9307bc5232",
-    "map.world.name": "73c61085ae02a50e"
+    "map.time.unpaused": "87ea8a9307bc5232"
   },
   "es-LATAM": {
     "map.activate.nothing": "d3bbad1bb33d492e",
@@ -119,7 +111,6 @@
     "map.bind.cursor.toggleCoordinates": "761840875e6727b5",
     "map.bind.hex.coordinates": "1028bec416e7239d",
     "map.bind.hex.details": "a8ade821c3d54387",
-    "map.bind.hex.home": "f5fc0f55da3e22f3",
     "map.bind.hex.toggleCoordinates": "761840875e6727b5",
     "map.bind.tile.details": "f39ae432d1296af5",
     "map.bind.time.pause": "c2ad8e455d8bfa9f",
@@ -138,7 +129,6 @@
     "map.dir.long.w": "343f6dc1ec2aaaee",
     "map.glade.unknown": "a7d39f9e7117acd2",
     "map.glade.with_contents": "bcf3b68e507478b9",
-    "map.hex.capital": "1a1cf792579989ad",
     "map.hex.event": "3f899ffbf34bd8b9",
     "map.hex.here": "1ccb3618344e9ce3",
     "map.hex.out_of_reach": "e015cdd587bb4dd5",
@@ -152,7 +142,6 @@
     "map.hex.unexplored.object": "950dd0093efbc98d",
     "map.hex.unexplored.seal": "5de32523f21ac713",
     "map.settlement.name": "29cd85a3b09104eb",
-    "map.tile.ground.grass": "b6f8172f44a2d9ad",
     "map.tile.ground.ruins": "1bfe7477fd5f810b",
     "map.tile.ground.sand": "962c1464c2e78f12",
     "map.tile.ground.water": "b86ac1730441aa85",
@@ -164,8 +153,7 @@
     "map.time.speed2": "9ff89eb345663007",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "87ea8a9307bc5232",
-    "map.world.name": "73c61085ae02a50e"
+    "map.time.unpaused": "87ea8a9307bc5232"
   },
   "fr": {
     "map.activate.nothing": "a0417798c9f89129",
@@ -175,7 +163,6 @@
     "map.bind.cursor.toggleCoordinates": "1ebd74477037e0f3",
     "map.bind.hex.coordinates": "7f4cff74ee036071",
     "map.bind.hex.details": "4e565902a3f3a61c",
-    "map.bind.hex.home": "00569d18eab2baae",
     "map.bind.hex.toggleCoordinates": "1ebd74477037e0f3",
     "map.bind.tile.details": "7d82b7df7819da8b",
     "map.bind.time.pause": "95669a602fd3dc1c",
@@ -194,7 +181,6 @@
     "map.dir.long.w": "e47ce92812da61f5",
     "map.glade.unknown": "4e4c9c70f0a0b4b8",
     "map.glade.with_contents": "ab88b9ea11fe411d",
-    "map.hex.capital": "27a75f604d1b630e",
     "map.hex.event": "ac468806058f6965",
     "map.hex.here": "af133f1c3385f7f7",
     "map.hex.out_of_reach": "a11744b39ea599fe",
@@ -208,7 +194,6 @@
     "map.hex.unexplored.object": "79a6e49dde0544e1",
     "map.hex.unexplored.seal": "29299fb62807c1c1",
     "map.settlement.name": "46ed9e82fa92fb23",
-    "map.tile.ground.grass": "cb1e538a927284ae",
     "map.tile.ground.ruins": "4eff5b2185d2ff14",
     "map.tile.ground.sand": "0bed482bfdca3f31",
     "map.tile.ground.water": "4fde2b7a7c68a307",
@@ -220,8 +205,7 @@
     "map.time.speed2": "6146d1d96ad3cc44",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "3d23c28d2c280a58",
-    "map.world.name": "ae4fefc0a6fac969"
+    "map.time.unpaused": "3d23c28d2c280a58"
   },
   "pl": {
     "map.activate.nothing": "ed1608f13ac40eb3",
@@ -231,7 +215,6 @@
     "map.bind.cursor.toggleCoordinates": "37fc057d09ff16b2",
     "map.bind.hex.coordinates": "e484c66847408dd6",
     "map.bind.hex.details": "c99a79a15f393bfa",
-    "map.bind.hex.home": "62791c37f296098e",
     "map.bind.hex.toggleCoordinates": "37fc057d09ff16b2",
     "map.bind.tile.details": "619c14b7af6337d9",
     "map.bind.time.pause": "c83676d71c0fd67a",
@@ -250,7 +233,6 @@
     "map.dir.long.w": "e85fcc443377d1f2",
     "map.glade.unknown": "f63e28130d31d080",
     "map.glade.with_contents": "bcf3b68e507478b9",
-    "map.hex.capital": "5139b5f5717997a4",
     "map.hex.event": "b98e81f63c078eb0",
     "map.hex.here": "1a9264123f0659d6",
     "map.hex.out_of_reach": "abbfced0ba47b88e",
@@ -264,7 +246,6 @@
     "map.hex.unexplored.object": "094476dc8f36b70f",
     "map.hex.unexplored.seal": "7a0671c110251004",
     "map.settlement.name": "52937af438763e5b",
-    "map.tile.ground.grass": "b8fc8a1384724ab0",
     "map.tile.ground.ruins": "4f7e64a00abf97e1",
     "map.tile.ground.sand": "23b0033007fda851",
     "map.tile.ground.water": "fcba3fc72bf84e90",
@@ -276,8 +257,7 @@
     "map.time.speed2": "6146d1d96ad3cc44",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "6f78045b09468d7f",
-    "map.world.name": "d1480d213ee60927"
+    "map.time.unpaused": "6f78045b09468d7f"
   },
   "pt": {
     "map.activate.nothing": "4aafd88c7c8892c2",
@@ -287,7 +267,6 @@
     "map.bind.cursor.toggleCoordinates": "761840875e6727b5",
     "map.bind.hex.coordinates": "8a1da708a58cbe38",
     "map.bind.hex.details": "f51635c3d0fd642e",
-    "map.bind.hex.home": "312ddf601c4934d5",
     "map.bind.hex.toggleCoordinates": "761840875e6727b5",
     "map.bind.tile.details": "867b757be95308c1",
     "map.bind.time.pause": "d73b0334e3d33cd4",
@@ -306,7 +285,6 @@
     "map.dir.long.w": "343f6dc1ec2aaaee",
     "map.glade.unknown": "9a01832afbe6c4eb",
     "map.glade.with_contents": "bcf3b68e507478b9",
-    "map.hex.capital": "1a1cf792579989ad",
     "map.hex.event": "3f899ffbf34bd8b9",
     "map.hex.here": "7d6a4e354a4da2cf",
     "map.hex.out_of_reach": "596104dc218a4d20",
@@ -320,7 +298,6 @@
     "map.hex.unexplored.object": "3cf1644ee7ac75c3",
     "map.hex.unexplored.seal": "e3a07c28a06d9e72",
     "map.settlement.name": "07827b5097bfbb9b",
-    "map.tile.ground.grass": "f2bba3d92aae31db",
     "map.tile.ground.ruins": "01cdf5e139f503a6",
     "map.tile.ground.sand": "a6db480094950db2",
     "map.tile.ground.water": "3c1da61d87862f8e",
@@ -332,8 +309,7 @@
     "map.time.speed2": "6146d1d96ad3cc44",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "577ec2406a9a8c0e",
-    "map.world.name": "077039aa08c92636"
+    "map.time.unpaused": "577ec2406a9a8c0e"
   },
   "ru": {
     "map.activate.nothing": "95b6425a35aa9ff7",
@@ -343,7 +319,6 @@
     "map.bind.cursor.toggleCoordinates": "8f684196b4e37dd9",
     "map.bind.hex.coordinates": "de41ed6a7c1c853a",
     "map.bind.hex.details": "d2b53fee316aa8ca",
-    "map.bind.hex.home": "796ab5ef8a65829e",
     "map.bind.hex.toggleCoordinates": "8f684196b4e37dd9",
     "map.bind.tile.details": "a94e42b808984278",
     "map.bind.time.pause": "a323d2eebde72510",
@@ -362,7 +337,6 @@
     "map.dir.long.w": "6b527794881fa67e",
     "map.glade.unknown": "ce87d88b360fa146",
     "map.glade.with_contents": "bcf3b68e507478b9",
-    "map.hex.capital": "126bcafe609b890a",
     "map.hex.event": "b3dd41c8ec40a263",
     "map.hex.here": "d2042de9f50ca27b",
     "map.hex.out_of_reach": "eb302c8d098caf95",
@@ -376,7 +350,6 @@
     "map.hex.unexplored.object": "ccf4bc050c9fb513",
     "map.hex.unexplored.seal": "2193f58100167914",
     "map.settlement.name": "4674880c7749b1ec",
-    "map.tile.ground.grass": "ffb49b154ae7a750",
     "map.tile.ground.ruins": "b10b5fc5954fede9",
     "map.tile.ground.sand": "908d3342f1a688e5",
     "map.tile.ground.water": "6cde33c7ddeb08cf",
@@ -388,8 +361,7 @@
     "map.time.speed2": "9ff89eb345663007",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "b2002c40b75a1414",
-    "map.world.name": "c550478d32f2e748"
+    "map.time.unpaused": "b2002c40b75a1414"
   },
   "th": {
     "map.activate.nothing": "7a39b51ac7760dbc",
@@ -399,7 +371,6 @@
     "map.bind.cursor.toggleCoordinates": "ed4eb88a3cb35f71",
     "map.bind.hex.coordinates": "ec985b4db512c742",
     "map.bind.hex.details": "81b6d1629e878c97",
-    "map.bind.hex.home": "cfa774dc26b2187d",
     "map.bind.hex.toggleCoordinates": "ed4eb88a3cb35f71",
     "map.bind.tile.details": "791c075db8590f13",
     "map.bind.time.pause": "de0fd02f0bdd7bc9",
@@ -418,7 +389,6 @@
     "map.dir.long.w": "9685004bed86371f",
     "map.glade.unknown": "48232742375b99f3",
     "map.glade.with_contents": "bcf3b68e507478b9",
-    "map.hex.capital": "5edc87fd924d16e5",
     "map.hex.event": "122515d83aae039f",
     "map.hex.here": "f6deac5e1e16ff4d",
     "map.hex.out_of_reach": "c2ab6f93cc51360f",
@@ -432,7 +402,6 @@
     "map.hex.unexplored.object": "698063b94e941e95",
     "map.hex.unexplored.seal": "8f8d33c19ff61719",
     "map.settlement.name": "5a73c7d78f639ea7",
-    "map.tile.ground.grass": "9a7309f6f56eef08",
     "map.tile.ground.ruins": "35f0d7e2f6c6b39e",
     "map.tile.ground.sand": "a847bbf50e4f7c54",
     "map.tile.ground.water": "2b0a69d5317d6800",
@@ -444,8 +413,7 @@
     "map.time.speed2": "9ff89eb345663007",
     "map.time.speed3": "b595b214b5d4865e",
     "map.time.speed4": "35e93eb65d07f8e8",
-    "map.time.unpaused": "0bb05bba36271efd",
-    "map.world.name": "fc5c63ba4b9fcd84"
+    "map.time.unpaused": "0bb05bba36271efd"
   },
   "zh-CN": {
     "map.activate.nothing": "a03c0a10ff72a768",
@@ -455,7 +423,6 @@
     "map.bind.cursor.toggleCoordinates": "b521a4b1b15e18fc",
     "map.bind.hex.coordinates": "d1bb2dd4024c2ec5",
     "map.bind.hex.details": "d1d5597337b36ff4",
-    "map.bind.hex.home": "c3107456ddb39c4c",
     "map.bind.hex.toggleCoordinates": "b521a4b1b15e18fc",
     "map.bind.tile.details": "81c7dc6295092f56",
     "map.bind.time.pause": "fbc07e0718bfa1c6",
@@ -474,7 +441,6 @@
     "map.dir.long.w": "b9f0c815459caa83",
     "map.glade.unknown": "2a9177ac42f966f7",
     "map.glade.with_contents": "af4772054d81f080",
-    "map.hex.capital": "db46d61660371d87",
     "map.hex.event": "339ae236226bc9bb",
     "map.hex.here": "e4b21a40b082eff4",
     "map.hex.out_of_reach": "d5572abaf71b4391",
@@ -488,7 +454,6 @@
     "map.hex.unexplored.object": "be825823044483eb",
     "map.hex.unexplored.seal": "f254d1524ac84212",
     "map.settlement.name": "96f73964b84fb2e5",
-    "map.tile.ground.grass": "e4a6ffa742c14042",
     "map.tile.ground.ruins": "dccb6844df396359",
     "map.tile.ground.sand": "c214ddf69f944931",
     "map.tile.ground.water": "327b54d04f71f212",
@@ -500,8 +465,7 @@
     "map.time.speed2": "841e0f8c79ac4639",
     "map.time.speed3": "ceb77fc4c370081b",
     "map.time.speed4": "d578cfc029d8240b",
-    "map.time.unpaused": "c2be813076b599d7",
-    "map.world.name": "13fb271ef486e8be"
+    "map.time.unpaused": "c2be813076b599d7"
   },
   "zh-CT": {
     "map.activate.nothing": "84f442c140d5a55b",
@@ -511,7 +475,6 @@
     "map.bind.cursor.toggleCoordinates": "b661bc0a93fe2278",
     "map.bind.hex.coordinates": "88980302353e0d13",
     "map.bind.hex.details": "ef735f8ea2d7e016",
-    "map.bind.hex.home": "f5f3a4304b908df5",
     "map.bind.hex.toggleCoordinates": "b661bc0a93fe2278",
     "map.bind.tile.details": "f5f51812627eb12a",
     "map.bind.time.pause": "793cfca497a08f87",
@@ -530,7 +493,6 @@
     "map.dir.long.w": "b9f0c815459caa83",
     "map.glade.unknown": "03fa096772a46074",
     "map.glade.with_contents": "af4772054d81f080",
-    "map.hex.capital": "95af570aa48521f8",
     "map.hex.event": "339ae236226bc9bb",
     "map.hex.here": "4d4604974d4ea2df",
     "map.hex.out_of_reach": "cb78fc7f2ee3ad0a",
@@ -544,7 +506,6 @@
     "map.hex.unexplored.object": "be825823044483eb",
     "map.hex.unexplored.seal": "f254d1524ac84212",
     "map.settlement.name": "96f73964b84fb2e5",
-    "map.tile.ground.grass": "e4a6ffa742c14042",
     "map.tile.ground.ruins": "3360907df1323e76",
     "map.tile.ground.sand": "c214ddf69f944931",
     "map.tile.ground.water": "327b54d04f71f212",
@@ -556,7 +517,6 @@
     "map.time.speed2": "841e0f8c79ac4639",
     "map.time.speed3": "ceb77fc4c370081b",
     "map.time.speed4": "d578cfc029d8240b",
-    "map.time.unpaused": "4513438ea33d632f",
-    "map.world.name": "58f78bc6a87573ee"
+    "map.time.unpaused": "4513438ea33d632f"
   }
 }

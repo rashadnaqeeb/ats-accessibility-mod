@@ -68,8 +68,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// Buildings that show one of the game's problem icons over them, one subcategory per problem:
 	/// what a sighted player sees at a glance across the settlement. Read from the building views'
 	/// own icon objects, so a listed problem is one the game is showing (blight has no such icon: its
-	/// active cysts are counted). Not listed: the icon of a glade event nobody has started, and the
-	/// poro's unhappy and full icons. A building with two problems is listed under each.
+	/// active cysts are counted). A building with two problems is listed under each.
 	/// </summary>
 	internal sealed class AttentionBackend: IScanBackend {
 		public const string NoWorkers = "no_workers";
@@ -82,6 +81,9 @@ namespace ATSAccessibility.Map.Scanner {
 		public const string NoFields = "no_fields";
 		public const string LowWater = "low_water";
 		public const string Blight = "blight";
+		public const string NotStarted = "not_started";
+		public const string Unhappy = "unhappy";
+		public const string Full = "full";
 
 		public string Name => "settlement.attention";
 
@@ -102,6 +104,9 @@ namespace ATSAccessibility.Map.Scanner {
 				case NoHearth: return view is HouseView house ? house.noHearthIcon : null;
 				case NoFields: return view is FarmView farm ? farm.noFieldsIcon : null;
 				case LowWater: return view is WorkshopView workshop ? workshop.pressureIcon : null;
+				case NotStarted: return view is RelicView relic ? relic.noActionIcon : null;
+				case Unhappy: return view is PoroView unhappy ? unhappy.unhappyIcon : null;
+				case Full: return view is PoroView full ? full.fullIcon : null;
 				default: return null;
 			}
 		}
@@ -113,9 +118,10 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		// What the problem is called. The game's own words when the icon has a tooltip (a camp's
-		// idle icon says "No gathering nodes"), else the subcategory's name.
+		// idle icon says "No gathering nodes"), else the subcategory's name. A glade event's icon
+		// has only "Glade Event", which says no more than the event's name.
 		private static string ProblemText(Building building, string problem) {
-			var icon = IconOf(building, problem);
+			var icon = problem == NotStarted ? null : IconOf(building, problem);
 			var trigger = icon != null ? icon.GetComponentInChildren<SimpleTooltipWorldTrigger>(true) : null;
 			if (trigger != null && !string.IsNullOrEmpty(trigger.headerKey)) {
 				string text = TextUtil.StripRichText(TextsGatekeeper.GetText(trigger.headerKey));
@@ -127,6 +133,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		private static readonly string[] Problems = {
 			NoWorkers, Idle, Paused, NoFuel, NoGoods, NoBuilders, NoHearth, NoFields, LowWater, Blight,
+			NotStarted, Unhappy, Full,
 		};
 
 		public IEnumerable<ScanEntry> Scan() {

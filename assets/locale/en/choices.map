@@ -1,9 +1,6 @@
-choices.cornerstones.ethereal = overlay.cornerstone.rarity_ethereal
 choices.limit.title = overlay.cornerstone_limit.title
 choices.limit.unmarked = overlay.custom_games.status.not_selected
 choices.limit.removed = overlay.cornerstone_limit.removed name
-choices.newcomers.title = common.newcomers
-choices.orders.title = common.orders
 choices.orderpick.title = overlay.order_pick.title
 choices.wildcard.search = handler.settlekey.search
 choices.wildcard.done = overlay.wildcard.done

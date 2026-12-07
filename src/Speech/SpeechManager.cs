@@ -24,10 +24,9 @@ namespace ATSAccessibility.Speech {
 	}
 
 	/// <summary>
-	/// Owns the speech backend and the mod's queues. Normally that is a Loadstar speech context
-	/// (<c>loadstar.dll</c> with <c>prism.dll</c> for the screen readers, both in the plugin folder)
-	/// with two queues: the UI queue (0, sequential: announcements and menus) and the events queue
-	/// (unlimited overlap). If Loadstar cannot load, cannot open, or has nothing better than the
+	/// Owns the speech backend. Normally that is a Loadstar speech context
+	/// (<c>loadstar.dll</c> with <c>prism.dll</c> for the screen readers, both in the plugin folder),
+	/// whose sequential queue every line goes through. If Loadstar cannot load, cannot open, or has nothing better than the
 	/// clipboard to speak through, the same API runs over a fallback instead: plain Prism, then SAPI,
 	/// then the clipboard (<see cref="IFallbackBackend"/>), chosen automatically at
 	/// <see cref="Initialize"/> with the reason logged. Under a fallback the voice pick still offers
@@ -35,9 +34,8 @@ namespace ATSAccessibility.Speech {
 	/// <c>speech-backend.txt</c> in the plugin folder) set to <c>loadstar</c>, <c>prism</c>,
 	/// <c>sapi</c> or <c>clipboard</c> forces one backend for testing.
 	///
-	/// The default config is the root Speech settings and drives all UI speech; the events system
-	/// speaks specific things through additional <see cref="SpeechConfig"/>s. Every line reaches a
-	/// backend through <see cref="Deliver"/>, the single chokepoint that strips rich text, records the
+	/// The voice and its settings are the root Speech settings (<see cref="Default"/>). Every line
+	/// reaches a backend through <see cref="Output"/>, the single chokepoint that strips rich text, records the
 	/// line for the dev server and honours <see cref="Main.SpeechMuted"/>. <see cref="Tts"/> is the
 	/// call-site facade. Nothing here needs a per-frame tick.
 	/// </summary>
@@ -50,8 +48,8 @@ namespace ATSAccessibility.Speech {
 		/// variable for a game Steam launches inside CrossOver.</summary>
 		public const string BackendMarkerFile = "speech-backend.txt";
 
-		/// <summary>The sequential queue every announcement goes through (queue 0 always exists).</summary>
-		public const uint UiQueue = 0;
+		// The sequential queue every line goes through. Loadstar always has queue 0.
+		private const uint Queue = 0;
 
 		internal const int DefaultRate = 60;
 		internal const int DefaultPitch = 50;
@@ -75,10 +73,6 @@ namespace ATSAccessibility.Speech {
 
 		/// <summary>The live Loadstar context; null when Loadstar is not the active backend.</summary>
 		internal static SpeechContext Context { get; private set; }
-
-		/// <summary>The unlimited-overlap queue the events system speaks through (Loadstar only;
-		/// a fallback backend has one channel).</summary>
-		public static uint EventQueue { get; private set; }
 
 		/// <summary>The default speech config: the root Speech settings. Null until
 		/// <see cref="RegisterSettings"/> runs; speech before then uses the default voice settings.</summary>
@@ -154,26 +148,17 @@ namespace ATSAccessibility.Speech {
 		public static CategorySetting NewCategory()
 			=> new CategorySetting("speech", "speech.settings", localizationKey: "speech.settings");
 
-		/// <summary>Build the default config into the Speech category (voice pick and voice settings)
-		/// and adopt it as <see cref="Default"/>. Call before settings load.</summary>
-		public static void RegisterSettings(CategorySetting speechCategory) {
-			BuildConfigSchema(speechCategory);
-			Default = new SpeechConfig(speechCategory);
-		}
-
-		/// <summary>One speech config's schema: the hidden voice pick, the button that opens the voice
+		/// <summary>Build the Speech category: the hidden voice pick, the button that opens the voice
 		/// list, and the voice settings (rate, pitch, volume; each is shown only while the voice in use
-		/// takes it). An additional config (<paramref name="inheritFrom"/> is the default's tree)
-		/// inherits the default's values until overridden.</summary>
-		public static void BuildConfigSchema(CategorySetting into, CategorySetting inheritFrom = null) {
-			var config = new SpeechConfig(into, inheritFrom == null ? null : Default);
+		/// takes it). Adopts it as <see cref="Default"/>. Call before settings load.</summary>
+		public static void RegisterSettings(CategorySetting into) {
+			var config = Default = new SpeechConfig(into);
 			into.Add(new StringSetting("voice", "speech.voice", "", "speech.voice") { Hidden = true });
 			into.Add(new ActionSetting("voice_pick", "speech.voice", "speech.voice", () => Screens.Mod.VoiceListScreen.Open(config)) {
 				Value = () => config.VoiceLabel,
 			});
 			var prm = new CategorySetting("params", "speech.params", localizationKey: "speech.params") { Inline = true };
-			if (inheritFrom == null) BuildParams(prm);
-			else BuildInheritParams(prm, inheritFrom.Get<CategorySetting>("params"));
+			BuildParams(prm);
 			foreach (var child in prm.Children) {
 				string key = child.Key;
 				child.VisibleWhen = () => config.ParamApplies(key);
@@ -186,16 +171,6 @@ namespace ATSAccessibility.Speech {
 			into.Add(new IntSetting("rate", "speech.params.rate", DefaultRate, 0, 100, 5, "speech.params.rate"));
 			into.Add(new IntSetting("pitch", "speech.params.pitch", DefaultPitch, 0, 100, 5, "speech.params.pitch"));
 			into.Add(new IntSetting("volume", "speech.params.volume", DefaultVolume, 0, 100, 5, "speech.params.volume"));
-		}
-
-		// Inherit-aware mirror of the voice settings: each int becomes a NullableIntSetting that
-		// follows the default config's same int.
-		private static void BuildInheritParams(CategorySetting into, CategorySetting defaultSub) {
-			var scratch = new CategorySetting("params", "speech.params");
-			BuildParams(scratch);
-			foreach (var child in scratch.Children)
-				if (child is IntSetting i)
-					into.Add(new NullableIntSetting(i.Key, i.LocalizationKey, defaultSub?.Get<IntSetting>(i.Key), i.Min, i.Max, i.Step, i.LocalizationKey));
 		}
 
 		// ---- the voice tree ----
@@ -219,27 +194,21 @@ namespace ATSAccessibility.Speech {
 
 		// ---- speaking ----
 
-		/// <summary>Speak through the default config on the UI queue.</summary>
-		public static void Speak(string text, bool interrupt = false) => Deliver(Default, UiQueue, text, interrupt, braille: false);
-
-		/// <summary>Speak through the default config on the UI queue, with braille where the voice has it.</summary>
-		public static void Output(string text, bool interrupt = false) => Deliver(Default, UiQueue, text, interrupt, braille: true);
-
-		/// <summary>Cut the UI queue: what is speaking and what is pending.</summary>
-		public static void Silence() => SilenceQueue(UiQueue);
-
-		/// <summary>Speak an event line through <paramref name="config"/> on the events queue:
-		/// synthesizer voices overlap, a screen reader queues as it always does.</summary>
-		public static bool SpeakEvent(SpeechConfig config, string text)
-			=> Deliver(config ?? Default, EventQueue, text, interrupt: false, braille: true);
+		/// <summary>Cut what is speaking and what is pending. Does nothing while muted, so a muted test
+		/// rig never stops the user's screen reader.</summary>
+		public static void Silence() {
+			if (!Muted && Ready) StopBackend();
+		}
 
 		/// <summary>
-		/// The single chokepoint between the mod and every backend. Strips rich text, records the
+		/// Speak a line, with braille where the voice has it. The single chokepoint between the mod and
+		/// every backend. Strips rich text, records the
 		/// line for the dev server exactly once, then hands it to the active backend unless
 		/// <see cref="Main.SpeechMuted"/> is set, in which case no backend is called at all. True when
 		/// the line was accepted or muted.
 		/// </summary>
-		internal static bool Deliver(SpeechConfig config, uint queue, string text, bool interrupt, bool braille) {
+		public static bool Output(string text, bool interrupt = false) {
+			var config = Default;
 			if (string.IsNullOrEmpty(text)) return false;
 			text = TextUtil.StripRichText(text);
 			if (string.IsNullOrEmpty(text)) return false;
@@ -252,10 +221,9 @@ namespace ATSAccessibility.Speech {
 			try {
 				switch (Active) {
 					case SpeechBackend.Loadstar: {
-						var flags = interrupt ? SpeakFlags.Interrupt : SpeakFlags.None;
-						if (braille) flags |= SpeakFlags.BrailleToo;
+						var flags = SpeakFlags.BrailleToo | (interrupt ? SpeakFlags.Interrupt : SpeakFlags.None);
 						var profile = config != null ? config.Profile : DefaultProfile();
-						var st = Context.Speak(queue, profile, text, flags, out _);
+						var st = Context.Speak(Queue, profile, text, flags, out _);
 						if (st != _lastLoadstarStatus) {
 							if (st != Status.Ok) Main.Log?.Warning("[speech] loadstar refused a line: " + st);
 							_lastLoadstarStatus = st;
@@ -265,7 +233,7 @@ namespace ATSAccessibility.Speech {
 					default: {
 						var backend = FallbackFor(config?.VoiceId);
 						if (backend == null) return false;
-						string error = backend.Output(text, interrupt, braille, config?.Rate ?? DefaultRate, config?.Volume ?? DefaultVolume);
+						string error = backend.Output(text, interrupt, config?.Rate ?? DefaultRate, config?.Volume ?? DefaultVolume);
 						if (error != _lastFallbackError) {
 							if (error != null) Main.Log?.Warning("[speech] " + backend.Name + " refused a line: " + error);
 							_lastFallbackError = error;
@@ -277,13 +245,6 @@ namespace ATSAccessibility.Speech {
 				Main.Log?.Error("[speech] speaking failed: " + e.Message);
 			}
 			return false;
-		}
-
-		/// <summary>Cut one queue (the whole channel under a fallback). Does nothing while
-		/// muted, so a muted test rig never stops the user's screen reader.</summary>
-		internal static bool SilenceQueue(uint queue) {
-			if (Muted || !Ready) return false;
-			return StopBackend(queue);
 		}
 
 		/// <summary>The dev mute (<see cref="Main.SpeechMuted"/>). It exists only in debug builds: a
@@ -323,20 +284,17 @@ namespace ATSAccessibility.Speech {
 		/// is already queued, so no line spoken just before the mute is still heard after it.</summary>
 		internal static void MuteWatch() {
 			bool muted = Main.SpeechMuted;
-			if (muted && !_wasMuted && Ready) {
-				StopBackend(UiQueue);
-				if (EventQueue != 0) StopBackend(EventQueue);
-			}
+			if (muted && !_wasMuted && Ready) StopBackend();
 			_wasMuted = muted;
 		}
 #endif
 
-		private static bool StopBackend(uint queue) {
+		private static bool StopBackend() {
 			try {
 				switch (Active) {
 					case SpeechBackend.Loadstar:
-						Context.Stop(queue);
-						Context.Flush(queue);
+						Context.Stop(Queue);
+						Context.Flush(Queue);
 						return true;
 					default:
 						foreach (var backend in _fallbacks.Values) backend?.Stop();
@@ -392,10 +350,10 @@ namespace ATSAccessibility.Speech {
 			} catch (Exception e) {
 				Main.Log?.Error("[speech] reset failed: " + e.Message);
 			}
-			Default?.Tree?.Get<StringSetting>("voice")?.Set(""); // automatic; saved
+			if (Default != null) Default.VoiceId = SpeechVoices.Auto; // saved
 			// With no screen reader the automatic voice takes the volume: one turned down to nothing must
 			// not keep the mod silent.
-			Default?.Tree?.Get<CategorySetting>("params")?.Get<IntSetting>("volume")?.ResetToDefault();
+			Default?.ResetVolume();
 			string name = "";
 			try { name = VoiceName(Default); } catch (Exception e) { Main.Log?.Warning("[speech] naming the voice failed: " + e.Message); }
 			if (string.IsNullOrEmpty(name)) name = Loc.T("speech.voice.none");
@@ -491,7 +449,6 @@ namespace ATSAccessibility.Speech {
 				while (ctx.Generation == 0 && (DateTime.UtcNow - t0).TotalMilliseconds < ProbeWaitMs)
 					Thread.Sleep(2);
 				var generation = ctx.Generation;
-				EventQueue = ctx.CreateQueue(QueueOptions.Unlimited);
 				Context = ctx;
 				_tree = null;
 				var prism = ctx.PrismVersion;
@@ -508,7 +465,6 @@ namespace ATSAccessibility.Speech {
 			}
 			try { ctx?.Dispose(); } catch (Exception e) { Main.Log?.Warning("[speech] loadstar dispose after failure: " + e.Message); }
 			Context = null;
-			EventQueue = 0;
 			return false;
 		}
 
@@ -553,7 +509,6 @@ namespace ATSAccessibility.Speech {
 		private static void CloseBackends() {
 			var ctx = Context;
 			Context = null;
-			EventQueue = 0;
 			_tree = null;
 			_treeGeneration = 0;
 			if (ctx != null) {

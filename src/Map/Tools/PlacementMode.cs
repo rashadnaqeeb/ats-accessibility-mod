@@ -65,7 +65,7 @@ namespace ATSAccessibility.Map.Tools {
 				FollowPointer();
 				MapToolsRegistration.Say(Loc.T("maptools.place.start", new { name, shape = Shape(ghost, withVerdict: true) }));
 			} else {
-				MapToolsRegistration.Say(Loc.T(request is FieldRequest ? "maptools.place.start.area" : "maptools.place.start.path", new { name }));
+				MapToolsRegistration.Say(Loc.T(request is FieldRequest ? "maptools.place.start.area" : "maptools.place.start.path", new { name, key = Input.InputManager.KeyOf(ModeKeys.Place) }));
 			}
 		}
 

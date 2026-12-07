@@ -143,7 +143,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (actor == null) return Loc.T("buildings.worker.empty");
 			if (actor is Villager villager) return VillagerName(villager);
 			if (actor is Automaton automaton && automaton.model != null) return automaton.model.displayName.Text;
-			return actor.name;
+			return null;
 		}
 
 		/// <summary>A villager's name and species.</summary>

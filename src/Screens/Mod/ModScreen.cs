@@ -12,7 +12,7 @@ namespace ATSAccessibility.Screens.Mod {
 		public override bool IsActive() => false; // a child screen, unless a subclass says otherwise
 
 		public override IEnumerable<ElementAction> GetActions() {
-			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => Close());
+			yield return new ElementAction(ActionIds.Back, () => Close());
 		}
 
 		protected virtual void Close() => ParentScreen?.RemoveChild(this);

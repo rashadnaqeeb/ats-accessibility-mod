@@ -1,6 +1,5 @@
 {
   "tooltips.icon.under_construction": "im Bau",
-  "tooltips.icon.villagers": "Dorfbewohner",
   "tooltips.stars.0": "0 Sterne",
   "tooltips.stars.1": "1 Stern",
   "tooltips.stars.2": "2 Sterne",
@@ -16,8 +15,6 @@
   "tooltips.building.effect": "Effekt: {effect}",
   "tooltips.building.upgrade": "Verbesserung {level}",
   "tooltips.effect.stacks": "{name} x{stacks}",
-  "tooltips.effect.ethereal": "ätherisch",
-  "tooltips.modifier.reward": "Belohnung",
   "tooltips.modifier.active": "Aktiv",
   "tooltips.order.objective_from": "{objective} aus {source}",
   "tooltips.order.waits_for": "Gesperrt, benötigt {order}",

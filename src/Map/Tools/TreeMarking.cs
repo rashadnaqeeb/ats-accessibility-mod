@@ -186,7 +186,7 @@ namespace ATSAccessibility.Map.Tools {
 				}
 				if (edge > 0) {
 					_edgeAsked = true;
-					MapToolsRegistration.Say(Loc.T(edge == 1 ? "maptools.trees.edge.one" : "maptools.trees.edge.many", new { count = edge }));
+					MapToolsRegistration.Say(Loc.T(edge == 1 ? "maptools.trees.edge.one" : "maptools.trees.edge.many", new { count = edge, key = Input.InputManager.KeyOf(ModeKeys.Finish) }));
 					return;
 				}
 			}

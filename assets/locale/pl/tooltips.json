@@ -1,6 +1,5 @@
 {
   "tooltips.icon.under_construction": "w budowie",
-  "tooltips.icon.villagers": "Mieszkańcy",
   "tooltips.stars.0": "0 gwiazdek",
   "tooltips.stars.1": "1 gwiazdka",
   "tooltips.stars.2": "2 gwiazdki",
@@ -16,8 +15,6 @@
   "tooltips.building.effect": "Efekt: {effect}",
   "tooltips.building.upgrade": "Ulepszenie {level}",
   "tooltips.effect.stacks": "{name} x{stacks}",
-  "tooltips.effect.ethereal": "eteryczny",
-  "tooltips.modifier.reward": "Nagroda",
   "tooltips.modifier.active": "Aktywne",
   "tooltips.order.objective_from": "{objective} z {source}",
   "tooltips.order.waits_for": "Zablokowane, wymaga {order}",

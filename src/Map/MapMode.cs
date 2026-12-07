@@ -31,13 +31,6 @@ namespace ATSAccessibility.Map {
 		/// <summary>Escape. Return true to stay in the mode (the mode used Escape for a step back of
 		/// its own); false, the default, ends the mode.</summary>
 		public virtual bool OnCancel() => false;
-
-		/// <summary>Every frame while the map screen is the focused screen.</summary>
-		public virtual void Tick() { }
-
-		/// <summary>Polled every frame: answer false when the game has dropped the state this mode
-		/// stands for (the game cancelled its own placement), and the mode ends as dropped.</summary>
-		public virtual bool StillValid => true;
 	}
 
 	/// <summary>How a <see cref="MapMode"/> ended.</summary>
@@ -118,26 +111,6 @@ namespace ATSAccessibility.Map {
 			} catch (Exception e) {
 				Main.Log?.Error("[map] mode " + mode.GetType().Name + " OnKey(" + actionKey + ") threw: " + e);
 				return true; // the key was the mode's; do not also run the map's handler on it
-			}
-		}
-
-		// Per frame, from the map screen.
-		internal void Tick() {
-			var mode = Current;
-			if (mode == null) return;
-			bool valid;
-			try {
-				valid = mode.StillValid;
-			} catch (Exception e) {
-				Main.Log?.Error("[map] mode " + mode.GetType().Name + " StillValid threw: " + e);
-				valid = false;
-			}
-			if (!valid) { End(MapModeEnd.Dropped); return; }
-			try {
-				mode.Tick();
-			} catch (Exception e) {
-				Main.Log?.Error("[map] mode " + mode.GetType().Name + " Tick threw: " + e);
-				if (ReferenceEquals(mode, Current)) End(MapModeEnd.Dropped);
 			}
 		}
 	}

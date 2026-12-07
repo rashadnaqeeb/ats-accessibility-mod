@@ -1,6 +1,5 @@
 {
   "tooltips.icon.under_construction": "建造中",
-  "tooltips.icon.villagers": "村民",
   "tooltips.stars.0": "0 星",
   "tooltips.stars.1": "1 星",
   "tooltips.stars.2": "2 星",
@@ -16,8 +15,6 @@
   "tooltips.building.effect": "效果：{effect}",
   "tooltips.building.upgrade": "升级 {level}",
   "tooltips.effect.stacks": "{name} x{stacks}",
-  "tooltips.effect.ethereal": "虚幻",
-  "tooltips.modifier.reward": "奖励",
   "tooltips.modifier.active": "启用",
   "tooltips.order.objective_from": "{objective}（来自 {source}）",
   "tooltips.order.waits_for": "已锁定,需要 {order}",

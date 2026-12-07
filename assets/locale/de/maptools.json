@@ -1,5 +1,4 @@
 {
-  "maptools.bind.move": "Gebäude verschieben",
   "maptools.bind.rotate": "Im Uhrzeigersinn drehen",
   "maptools.bind.rotateBack": "Gegen den Uhrzeigersinn drehen",
   "maptools.bind.destroy": "Gebäude zerstören oder Ressource entfernen",
@@ -49,7 +48,6 @@
   "maptools.bookmark.setNumbered": "Lesezeichen {slot} gesetzt",
   "maptools.bookmark.none": "Kein Lesezeichen",
   "maptools.bookmark.noneNumbered": "Kein Lesezeichen {slot}",
-  "maptools.relic.highlighted": "Hervorgehoben: {name}",
   "maptools.range.decorations": "{count} Dekorationen",
   "maptools.range.no_buildings": "Keine Gebäude in Reichweite",
   "maptools.range.hearth_range": "Feuerstellen-Reichweite: {range} Felder",
@@ -70,10 +68,8 @@
   "maptools.workers.under_construction": "Im Bau",
   "maptools.workers.no_slots": "Keine Arbeiterplätze",
   "maptools.workers.not_needed": "Arbeiter nicht benötigt",
-  "maptools.workers.no_workers": "Keine Arbeiter",
   "maptools.workers.full": "Gebäude voll",
   "maptools.workers.assign_failed": "Zuweisung fehlgeschlagen",
-  "maptools.workers.efficiency": "Effizienz",
   "maptools.workers.comfort": "Komfort",
   "maptools.workers.no_free": "Keine freien Arbeiter",
   "maptools.workers.species_free": "{species}, {count} frei",
@@ -81,11 +77,7 @@
   "maptools.workers.assigned": "Zugewiesen: {name}, {species}",
   "maptools.workers.removed": "Entfernt: {name}",
   "maptools.workers.none": "Keine Gebäude mit Arbeiterplätzen",
-  "maptools.workers.category.all": "Alle",
-  "maptools.workers.category.gathering": "Sammeln",
-  "maptools.workers.category.production": "Produktion",
   "maptools.workers.category.service": "Dienst",
-  "maptools.workers.category.events": "Ereignisse",
   "maptools.priority.maximum": "Maximum",
   "maptools.priority.minimum": "Minimum",
   "maptools.priority.set": "Priorität: {value}",
@@ -93,6 +85,5 @@
   "maptools.priority.lowest": "-5 (niedrigste)",
   "maptools.priority.highest": "5 (höchste)",
   "maptools.priority.default": "0 (Standard)",
-  "maptools.panel.locked": "Gesperrt",
-  "maptools.panel.resolve": "Entschlossenheit"
+  "maptools.panel.locked": "Gesperrt"
 }

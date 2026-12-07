@@ -1,5 +1,4 @@
 {
-  "scanner.sub.all": "Wszystkie",
   "scanner.here": "tutaj",
   "scanner.empty": "puste",
   "scanner.search.prompt": "Szukaj",
@@ -9,18 +8,8 @@
   "scanner.prompt.space": "spacja",
   "scanner.custom.name": "Nazwa: {name}",
   "scanner.custom.name.prompt": "Nazwa",
-  "scanner.settlement.buildings": "Budynki",
-  "scanner.settlement.attention.no_workers": "Brak pracowników",
-  "scanner.settlement.attention.paused": "Wstrzymane",
-  "scanner.settlement.attention.blight": "Zgnilizna",
-  "scanner.settlement.villagers": "Mieszkańcy",
-  "scanner.settlement.resources": "Zasoby",
-  "scanner.settlement.resources.soil": "Żyzna gleba",
   "scanner.settlement.soil.many": "{name}, {count} pól",
-  "scanner.settlement.glades.dangerous": "Niebezpieczne Polany",
-  "scanner.settlement.glades.forbidden": "Zakazane Polany",
   "scanner.settlement.glade.unknown": "Nieznana Polana",
   "scanner.settlement.glade.seal_candidate": "Kandydat na Pieczęć",
-  "scanner.world.biomes.available": "Można wyruszyć",
-  "scanner.world.modifiers": "Modyfikatory"
+  "scanner.world.biomes.available": "Można wyruszyć"
 }

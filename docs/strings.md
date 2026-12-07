@@ -13,6 +13,46 @@ The tools need Python 3.9 or later and nothing else. Run them from the repo fold
 
 Do not write into the other languages' tables. New strings are translated at the end.
 
+## The game's words
+
+The player hears only words the game shows players, never the names the code uses. The game's whole English text is in `~/ats-rig/game-texts/en.json`, with one file per language beside it. Look a term up there before writing it, and when translating, use the word the game uses in that language.
+
+Where the game has a text for exactly the same thing, do not write a string: name the game's text. The value is `@`, the game's key, a space, and the English words:
+
+`"settlement.windows.trends": "@GameUI_TrendsPopup_Header Trends"`
+
+- The mod reads that text from the game, so every language is right by itself. It is never translated, and it has no mapping line.
+- The English words are for the reader, and are spoken only while the game's texts are not loaded.
+- The game's text must have no placeholders such as `{0}`. A colon at its end is dropped.
+- It must be the same thing, not only the same English word: "Level" of a building and "Level" of the player can differ in another language.
+
+What the code calls things, and what the game calls them:
+
+- `Spring`: geyser.
+- `Poro`: Giant Fluffbeak, or Fluffbeak.
+- `Lake`: fishing pond.
+- `Deposit` (`ResourceDeposit`): gathering node, or resource node.
+- `NaturalResource`: tree.
+- `Relic`: glade event. Some are a ruin or a cache; say the thing's own name where there is one.
+- Highlighted relic, revealed location: a location revealed. The effects say "Reveals the location of".
+- `RewardChase`: the Treasure Stag, and its hideout.
+- `Institution`: service building.
+- `Race`: species.
+- `Goal`: deed.
+- `Capital`: the Smoldering City. The level and its resources belong to the Citadel.
+- Trade town: neighboring town.
+- `Hub` (of a hearth): Hearth level.
+- Blight: the thing is Blightrot and a growth is a Blightrot Cyst. "Blight" alone only in names: Blight Post, Blight Fighter. What it does to the hearth is Corruption.
+- `BlightFuel`: Purging Fire.
+- Ethereal: ephemeral.
+- Sleeping (a building): inactive. The button says Deactivate and Activate.
+- `SeasonalEffect`: Forest Mystery.
+- `PreparationPoints`: Embarkation Points. Bonus preparation points: Reserve Embarkation Points.
+- Profession specialties: Proficiency and Comfortable.
+- `Ironman`: Queen's Hand Trial.
+- `CustomGame`: training expedition.
+- `MetaCurrency`: Citadel resources.
+
 ## Plural forms
 
 A string that changes with a number is a plural entry. Its value is an object with one text per plural category:

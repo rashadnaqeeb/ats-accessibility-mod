@@ -45,8 +45,7 @@ namespace ATSAccessibility.Screens.Meta {
 			b.BeginStop("city").PushContext(Loc.T("meta.citadel.city"), Loc.T("common.role.list"));
 			foreach (var structure in MB.Settings.capitalStructures)
 				b.Line("structure:" + structure.Name, () => Spoken.Join(structure.displayName.Text,
-						GameData.Text("WorldUI_CapitalStructure_Level", WorldMB.CapitalService.GetStructureLevel(structure))))
-					.WithDetails(Details.OfText(() => structure.displayName.Text, structure.GetDesc));
+						GameData.Text("WorldUI_CapitalStructure_Level", WorldMB.CapitalService.GetStructureLevel(structure))));
 			b.PopContext();
 
 			b.BeginStop("buttons");
