@@ -21,7 +21,12 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// Nothing of the game's is kept but the last text spoken, to know a new one.
 	/// </summary>
 	internal static class TutorialGuide {
+		// The page last spoken, to know a new one.
 		private static string _spoken;
+		// Whether that page's button was seen and has gone again: the player pressed it.
+		private static bool _buttonSeen, _answered;
+		// The page the player stepped away from with Escape, leaving the bubble waiting.
+		private static string _left;
 
 		/// <summary>The game's tutorial bubble in the loaded scene, or null. The game keeps it in
 		/// its tooltips service and finds it there itself.</summary>
@@ -43,9 +48,22 @@ namespace ATSAccessibility.Screens.Guidance {
 		/// reveals it letter by letter, so it can be read from the first frame.</summary>
 		public static string Text(TutorialTooltip tip) => tip.textTyper.textMesh.text;
 
-		/// <summary>Whether the bubble waits for its button: another page follows, or the tutorial
-		/// goes on when the player has read this one.</summary>
-		public static bool Waiting(TutorialTooltip tip) => Shown(tip) && tip.button.gameObject.activeInHierarchy;
+		/// <summary>Whether the bubble's button is there to press. The game shows it only once it
+		/// has revealed the whole page, a letter at a time.</summary>
+		public static bool Ready(TutorialTooltip tip) => tip.button.gameObject.activeInHierarchy;
+
+		/// <summary>Whether the bubble's page waits, or will wait, for its button: from the moment
+		/// the page appears (the button itself comes seconds later) until the button is pressed.
+		/// A page that asks for something done elsewhere has no button and never waits.</summary>
+		public static bool Waiting(TutorialTooltip tip) {
+			if (!Shown(tip) || Text(tip) == _left) return false;
+			if (Ready(tip)) return true;
+			return tip.trigger != null && tip.trigger.buttonEnabled && Text(tip) == _spoken && !_answered;
+		}
+
+		/// <summary>Escape on the waiting bubble: the player steps away from it (to look at what it
+		/// describes) and it stays up. The repeat key brings it back.</summary>
+		public static void Leave(TutorialTooltip tip) => _left = Text(tip);
 
 		/// <summary>The tutorial's phase, read from the game's tutorial service.</summary>
 		public static TutorialPhase Phase {
@@ -99,17 +117,26 @@ namespace ATSAccessibility.Screens.Guidance {
 			var tip = Tip;
 			if (!Shown(tip)) {
 				_spoken = null;
+				_left = null;
 				return;
 			}
 			string text = Text(tip);
-			if (text == _spoken) return;
+			if (text == _spoken) {
+				if (Ready(tip)) _buttonSeen = true;
+				else if (_buttonSeen) _answered = true;
+				return;
+			}
 			_spoken = text;
+			_buttonSeen = false;
+			_answered = false;
+			_left = null;
 			Tts.Speak(Instruction(tip)); // the game started it: it waits its turn
 		}
 
 		/// <summary>The repeat key: the current instruction again, at once.</summary>
 		public static void Repeat() {
 			var tip = Tip;
+			_left = null; // a bubble the player stepped away from has the keyboard again
 			Tts.Speak(Shown(tip) ? Instruction(tip) : Loc.T("guidance.tutorial.none"), interrupt: true);
 		}
 

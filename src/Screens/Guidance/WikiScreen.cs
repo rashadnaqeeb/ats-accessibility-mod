@@ -3,7 +3,6 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
-using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite.View.UI.Wiki;
 using TMPro;
 using UnityEngine;
@@ -51,11 +50,16 @@ namespace ATSAccessibility.Screens.Guidance {
 				var id = ControlNodes.Id(category.button);
 				b.BeginGroup(id, Category(category, isOpen), expanded: isOpen && !_folded);
 				if (isOpen) {
+					bool any = false;
 					foreach (var slot in shelf.Slots) {
 						if (!GraphBuilderControls.Shown(slot)) continue;
-						b.Add(slot.button, () => Entry(slot));
-						if (ReferenceEquals(slot, shelf.Current) && !_folded) b.SetStart(ControlNodes.Id(slot.button));
+						any = true;
+						var entry = EntryId(slot);
+						b.AddItem(entry, Entry(slot));
+						if (ReferenceEquals(slot, shelf.Current) && !_folded) b.SetStart(entry);
 					}
+					// A search can leave a category with nothing: say so, where the entries would be.
+					if (!any) b.Line("wiki:empty", () => Loc.T("guidance.wiki.empty"));
 				}
 				b.EndGroup();
 			}
@@ -66,7 +70,8 @@ namespace ATSAccessibility.Screens.Guidance {
 				b.TextField(shelf.Field, () => Loc.T("guidance.wiki.search", new { category = name }))
 					.WithValue(() => Loc.T("guidance.wiki.count", new { count = Count(shelf.Slots) }));
 				if (shelf.Filter != null) b.Dropdown(shelf.Filter, () => Loc.T("guidance.wiki.filter"));
-				b.Button(shelf.Clear, () => Loc.T("guidance.wiki.clear"));
+				b.Button(shelf.Clear, () => Loc.T("guidance.wiki.clear"))
+					.WithResult(shelf.Clear, () => Loc.T("guidance.wiki.count", new { count = Count(shelf.Slots) }));
 			}
 
 			b.BeginStop("buttons");
@@ -80,7 +85,12 @@ namespace ATSAccessibility.Screens.Guidance {
 				_folded = false;
 				if (!isOpen && !Press.Left(category.button)) ControlNodes.Refuse();
 			};
-			node.OnCollapse = () => _folded = true;
+			// Only the open category folds. The engine also collapses a group it has just opened
+			// and found empty (a category whose button refused the press): that is not the player
+			// folding anything.
+			node.OnCollapse = () => {
+				if (isOpen) _folded = true;
+			};
 			return node;
 		}
 
@@ -104,16 +114,26 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		private static void Article(WikiSlot slot) {
 			if (slot is WikiBasicSlot basic) {
+				// A guide topic is its header and its text. Some topics compose their text from the
+				// game's state (the key bindings), so it is read again on every render of the page.
 				var topic = basic.Topic;
-				Details.Open(new PlainDetails(topic.label.Text, topic.Text));
+				Details.OpenPage(doc => doc.Heading(topic.label.Text).Text(topic.Text));
 				return;
 			}
 			Details.Open(Thing(slot));
 		}
 
+		// An entry is known by the thing it shows, not by its slot: the game reuses the same slot
+		// objects for whatever a search or a filter leaves, and focus must stay with the entry.
+		private static ControlId EntryId(WikiSlot slot) {
+			var thing = Thing(slot) as Object;
+			return thing != null ? ControlId.Referenced(thing, "wiki:entry:" + thing.GetType().Name + ":" + thing.name) : ControlNodes.Id(slot.button);
+		}
+
 		// The game's object behind an entry: what its details page is opened for.
 		private static object Thing(WikiSlot slot) {
 			switch (slot) {
+				case WikiBasicSlot topic: return topic.Topic;
 				case WikiBuildingSlot building: return building.Building;
 				case WikiEffectSlot effect: return effect.Effect;
 				case WikiRaceSlot race: return race.Race;

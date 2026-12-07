@@ -131,10 +131,10 @@ namespace ATSAccessibility {
 			Stage("localization", Localization.LocalizationManager.Tick); // pick up a game language change
 			Stage("focus", FocusMode.Tick);
 			Stage("input", InputManager.Tick);
+			Stage("guidance", Screens.Guidance.GuidanceRegistration.Tick); // before the screens: a tutorial text is spoken before its screen's focus
 			Stage("screens", ScreenManager.Tick);
 			Stage("typeahead", UI.Navigation.TickTypeahead); // typed letters, after dispatch
 			Stage("mod", Screens.Mod.ModRegistration.Tick);
-			Stage("guidance", Screens.Guidance.GuidanceRegistration.Tick); // the tutorial bubble's new texts
 			Stage("typed text", TypedText.EndFrame);         // drop characters nothing read this frame
 #if DEBUG
 			Stage("mute", Speech.SpeechManager.MuteWatch);

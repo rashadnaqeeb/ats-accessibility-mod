@@ -40,20 +40,21 @@ namespace ATSAccessibility.Screens.Guidance {
 		// No way out but the game's own skip.
 		protected override void Close(IntroController intro) { }
 
+		// The controller the sentences were found for: a screen that leaves the stack and comes
+		// back during the same intro does not say again what it has said.
+		private IntroController _for;
+
 		public override void OnPush() {
 			base.OnPush();
+			if (_lines != null && _for != null && ReferenceEquals(_for, View)) return;
+			_for = View;
 			var found = new List<LocalizationText>();
 			foreach (var text in UnityEngine.Object.FindObjectsOfType<LocalizationText>(true))
 				if (text.Key != null && text.Key.StartsWith("Intro_", StringComparison.Ordinal)) found.Add(text);
 			found.Sort((x, y) => string.CompareOrdinal(x.Key, y.Key));
 			_lines = found.ToArray();
 			_said = new bool[_lines.Length];
-		}
-
-		public override void OnPop() {
-			base.OnPop();
-			_lines = null;
-			_said = null;
+			if (_lines.Length == 0) Main.Log?.Error("[intro] no text with an Intro_ key in the scene: the intro's sentences are not read");
 		}
 
 		public override void OnUpdate() {
