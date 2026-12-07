@@ -87,7 +87,7 @@ namespace ATSAccessibility.UI {
 			// screen) must have its focused node at once: the next key reads it, and HasFocus is
 			// asked before the next idle render is due. So render now, and let the next EnsureFocus
 			// render too rather than wait out the idle throttle.
-			_lastIdleRender = int.MinValue;
+			_renderDue = true;
 			if (_graph != null && _state.CurKey != null) _graph.Rerender();
 		}
 
@@ -102,7 +102,9 @@ namespace ATSAccessibility.UI {
 		}
 
 		// Idle-rebuild throttle (see EnsureFocus): full immediate-mode rebuilds only every Nth frame.
-		private int _lastIdleRender = int.MinValue;
+		private int _lastIdleRender;
+		// Set by Attach: the next EnsureFocus renders and announces whatever the idle throttle says.
+		private bool _renderDue = true;
 		private const int IdleRenderEvery = 6; // ~100ms at 60fps
 
 		// A pending land-on-stop request (applied by EnsureFocus once the stop has nodes, like
@@ -164,7 +166,8 @@ namespace ATSAccessibility.UI {
 			// garbage-collector churn on big tables. On throttled frames
 			// still watch the focused node's live parts against the cached render (closures read live
 			// game state, so value flips are caught at full rate; only structure lags ~100ms).
-			bool mustRender = _state.CurKey == null || _pendingFocus != null || _pendingStop != null;
+			bool mustRender = _renderDue || _state.CurKey == null || _pendingFocus != null || _pendingStop != null;
+			_renderDue = false;
 			if (!mustRender && UnityEngine.Time.frameCount - _lastIdleRender < IdleRenderEvery) {
 				var cached = _graph.CurrentNode;
 				if (cached != null) WatchLive(cached);
