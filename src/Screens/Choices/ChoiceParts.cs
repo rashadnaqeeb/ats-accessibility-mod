@@ -155,24 +155,26 @@ namespace ATSAccessibility.Screens.Choices {
 		/// Make Enter on an option's node click its pick button and say what was picked. The game
 		/// then either closes the popup or fills the same slots with the next pick; in the second
 		/// case the option now under the focus is read after it, unless the next pick has fewer
-		/// options and this slot is gone. Nothing is said when the click changed neither (the
+		/// options and this slot is gone. Nothing is said when the click changed nothing (the
 		/// cornerstone pick waiting for the limit popup).
 		/// </summary>
 		/// <param name="slot">The option's slot, which the game hides when it is not used.</param>
 		/// <param name="shown">Whether the popup is still up.</param>
-		/// <param name="option">What the slot holds, to tell that it was replaced.</param>
+		/// <param name="offer">Everything on offer, as text, to tell that the game moved on to
+		/// another pick. (This slot alone will not do: the next pick may put the same option in
+		/// it.) Null for a popup that always closes on a pick.</param>
 		/// <param name="name">The option's name.</param>
 		/// <param name="line">The option as it is read on arrival.</param>
 		/// <param name="first">The pick button of the first option now shown, for the popups whose
 		/// next pick can have fewer options: when this slot is gone focus moves there, and it is
 		/// read after the result.</param>
-		public static NodeVtable WithPick(this NodeVtable node, Component button, Component slot, Func<bool> shown, Func<object> option,
+		public static NodeVtable WithPick(this NodeVtable node, Component button, Component slot, Func<bool> shown, Func<string> offer,
 			Func<string> name, Func<string> line, Func<Component> first = null) {
 			bool pressed = false;
-			object was = null;
+			string was = null;
 			string picked = null;
 			node.OnActivate = () => {
-				was = option();
+				was = offer?.Invoke();
 				picked = name();
 				pressed = Press.Left(button);
 				if (!pressed) ControlNodes.Refuse();
@@ -184,7 +186,7 @@ namespace ATSAccessibility.Screens.Choices {
 			node.StateText = () => {
 				if (!pressed) return null;
 				if (!shown() || !GraphBuilderControls.Shown(slot)) return Loc.T("choices.picked", new { name = picked });
-				if (ReferenceEquals(option(), was)) return null;
+				if (offer == null || offer() == was) return null;
 				return Loc.T("choices.picked_next", new { name = picked, next = line() });
 			};
 			return node;

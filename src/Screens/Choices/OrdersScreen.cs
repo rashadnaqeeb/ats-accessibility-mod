@@ -109,7 +109,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.pickButton, () => slot.nameText.text)
 					.WithValue(() => slot.failedContent.activeSelf ? ChoiceParts.Texts(slot.failedContent.transform) : Value(slot), live: false)
 					.WithDetails(Details.Of(() => slot.pick))
-					.WithPick(slot.pickButton, slot, popup.IsShown, () => slot.pick, () => slot.nameText.text, () => slot.nameText.text);
+					.WithPick(slot.pickButton, slot, popup.IsShown, null, () => slot.nameText.text, () => slot.nameText.text);
 			}
 
 			b.BeginStop("buttons");

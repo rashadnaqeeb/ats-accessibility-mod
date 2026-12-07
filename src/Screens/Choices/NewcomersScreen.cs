@@ -23,7 +23,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => Details.NameOf(slot.group))
 					.WithValue(() => Goods(slot))
 					.WithDetails(Details.Of(() => slot.group))
-					.WithPick(slot.button, slot, popup.IsShown, () => slot.group, () => Details.NameOf(slot.group), () => Details.NameOf(slot.group));
+					.WithPick(slot.button, slot, popup.IsShown, null, () => Details.NameOf(slot.group), () => Details.NameOf(slot.group));
 			}
 
 			b.BeginStop("buttons");
