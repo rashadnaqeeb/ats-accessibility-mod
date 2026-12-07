@@ -255,7 +255,7 @@ What the player gets: one plain line is spoken at once. Anything longer opens th
 Rules:
 
 - Do not build details text in a screen. If a thing has no renderer, or a page lacks a fact the game shows, ask K2.
-- Do not call `Details.LinesOfControl` or `Details.OpenControl` from a label or on every frame: they may show the game's tooltip for a moment. They belong on a key press. `Details.NameOf(thing)` and `Details.NameOfControl(control)` are cheap and safe in a label; the second names an icon-only button from its tooltip, and the one-line control methods already use it.
+- Do not call `Details.OpenControl` from a label or on every frame: it may show the game's tooltip for a moment. It belongs on a key press. `Details.NameOf(thing)` and `Details.NameOfControl(control)` are cheap and safe in a label; the second names an icon-only button from its tooltip, and the one-line control methods already use it.
 - Opening details answers a key press, so it interrupts speech. Nothing else about details speaks on its own.
 
 ## Escape

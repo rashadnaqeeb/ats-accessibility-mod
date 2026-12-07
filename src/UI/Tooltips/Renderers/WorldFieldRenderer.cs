@@ -39,8 +39,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (field.State == null || field.Biome == null || GameData.Settings == null) return false;
 			var world = WorldController.Instance;
 			if (world == null || world.WorldServices == null || !world.WorldServices.Loaded) return false;
-			var meta = MetaController.Instance;
-			if (meta == null || meta.MetaServices == null || !meta.MetaServices.Loaded) return false;
+			if (!MetaFacts.Ready) return false;
 			// A field object left over from a map that was generated anew.
 			return MB.WorldStateService.Fields.ContainsKey(field.CubicPos);
 		}

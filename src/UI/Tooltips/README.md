@@ -1,10 +1,10 @@
 # Details and tooltips
 
-What the player hears on Space or F1. Owner: thread K2.
+What the player hears on Space or F1.
 
 ## The parts
 
-- `Details`: the entry point for screens. `Details.Of(thing)`, `Details.OfControl(control)`, `Details.OfText(...)` give the action for `NodeVtable.OnDetails`. `Details.Open`, `Details.LinesOf` and `Details.NameOf` are for callers with no node (the map).
+- `Details`: the entry point for screens. `Details.Of(thing)`, `Details.OfControl(control)`, `Details.OfText(...)` give the action for `NodeVtable.OnDetails`. `Details.Open` and `Details.NameOf` are for callers with no node (the map).
 - `DetailsScreen`: the reader. A child screen with one line per node. Space or Enter on a line opens what the line names. Escape goes back one.
 - `DetailsDoc`: the lines of one page, written by a renderer.
 - `DetailsRenderer`: one per kind of thing, under `Renderers/`, listed in `DetailsRenderers`.
@@ -17,7 +17,7 @@ What the player hears on Space or F1. Owner: thread K2.
 A renderer takes the game's own typed object and writes what the game's tooltip or panel shows for it.
 
 1. Read the game's view for the thing first (its tooltip class, its panel, its encyclopedia preview). Write the same facts in the same order.
-2. Read live, on every call. Keep nothing in fields. The page calls the renderer again several times a second while it is open, so keep it cheap.
+2. Read live, on every call. Keep nothing in fields. The page calls the renderer again twice a second while it is open, so keep it cheap.
 3. `Name` is the short localized name, used as the label of links. The page's first line is `Title`, which is the name unless overridden. `Render` writes the lines after it.
 4. Text from the game goes in raw, markup and icons included: `doc.Text(model.Description)`. It is cleaned when spoken, and goods named by icons in it become links without any work. Things the text names in words can be passed as `doc.Text(text, things)`: each paragraph links the ones it says.
 5. Each fact is its own line. `doc.Fact(label, value)` writes "label: value" and nothing when the value is empty. `doc.Line(text, things...)` links the line to the things it names. `doc.Link(thing)` is a line that is the thing's name. `doc.List(label, things)` is one line that lists several, each a link ("Needs: Planks, Bricks"); never join names and collect links by hand.

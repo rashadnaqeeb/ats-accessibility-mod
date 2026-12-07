@@ -40,12 +40,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (model == null) return;
 			// A visit is the settlement's own state: there is none to read outside one.
 			var visit = GameData.InSettlement ? thing as TraderVisitState : null;
+			// A trader who left while the page was open: only the model is still true.
+			if (visit != null && !IsCurrent(visit)) visit = null;
 			bool arrived = visit != null && Arrived(visit);
 
 			if (model.label != null) doc.Line(model.label.displayName.Text);
-			doc.Text(Text(model.description));
+			doc.Text(SpeciesText.Of(model.description));
 			if (visit != null) WriteTimes(visit, arrived, doc);
-			if (arrived) doc.Text(Text(model.dialogue));
+			if (arrived) doc.Text(SpeciesText.Of(model.dialogue));
 
 			doc.List(model.desiredGoods, goods => Loc.T("tooltips.trader.buys", new { goods }));
 			if (arrived) {
@@ -61,12 +63,16 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			WriteAssault(model, doc);
 		}
 
+		// Whether the game still holds the visit: it drops one when the trader leaves.
+		private static bool IsCurrent(TraderVisitState visit) =>
+			visit.isExtra
+				? GameMB.StateService.Trade.extraVisits.Contains(visit)
+				: ReferenceEquals(GameMB.TradeService.GetCurrentMainVisit(), visit);
+
 		// The main trader is in the settlement between its arrival and its departure; a trader
 		// brought by a building is there from the moment its visit exists.
 		private static bool Arrived(TraderVisitState visit) =>
-			visit.isExtra
-			|| (ReferenceEquals(GameMB.TradeService.GetCurrentMainVisit(), visit)
-				&& GameMB.TradeService.IsMainTraderInTheVillage());
+			visit.isExtra || GameMB.TradeService.IsMainTraderInTheVillage();
 
 		private static void WriteTimes(TraderVisitState visit, bool arrived, DetailsDoc doc) {
 			var trade = GameMB.TradeService;
@@ -130,13 +136,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Line(Loc.T("tooltips.trader.can_assault"));
 				return;
 			}
-			string reason = Text(model.assaultLockedTooltipText);
+			string reason = SpeciesText.Of(model.assaultLockedTooltipText);
 			if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(reason))) doc.Line(Loc.T("tooltips.trader.cannot_assault"));
 			else doc.Text(reason);
 		}
-
-
-		private static string Text(LocaText text) => text != null && text.HasText ? text.Text : null;
 	}
 }
 

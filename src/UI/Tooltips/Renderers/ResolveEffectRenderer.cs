@@ -94,7 +94,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>A label of the game's own, by its text key, without the colon some of them
 		/// end in ("Free workers:").</summary>
 		public static string Label(string gameKey) =>
-			(GameData.Text(gameKey) ?? "").TrimEnd(' ', '\u00A0', ':', '\uFF1A');
+			TextUtil.WithoutColon(GameData.Text(gameKey) ?? "");
 
 		/// <summary>A resolve amount as the game writes it: "+5", "-3", "0".</summary>
 		public static string Signed(int amount) => MB.RichTextService.GetFormatedCounter(amount);
@@ -107,7 +107,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		public static bool Present(RaceModel race) =>
 			race != null && GameData.InSettlement && GameMB.RacesService.HasRace(race);
 	}
-
 }
 
 #if DEBUG
@@ -115,7 +114,6 @@ namespace ATSAccessibility.UI.Tooltips {
 	using ATSAccessibility.UI.Tooltips.Renderers;
 
 	// Finders for the dev server's eval, which sees only public members.
-
 	public static partial class DetailsDev {
 		/// <summary>The resolve effect with this model name ("Homelessness Penalty"), or the
 		/// first whose model name or shown name contains the text, ignoring case.</summary>

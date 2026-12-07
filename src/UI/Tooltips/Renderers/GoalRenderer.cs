@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using Eremite;
 using Eremite.Model;
 using Eremite.Model.Goals;
+using static ATSAccessibility.UI.Tooltips.Renderers.EffectLinks;
 
 namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>
@@ -99,16 +100,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 			Add(things, goal.minDifficulty);
 			return things;
-		}
-
-		private static void AddAll<T>(List<object> things, T[] models) where T : UnityEngine.Object {
-			if (models == null) return;
-			foreach (var model in models) Add(things, model);
-		}
-
-		private static void Add(List<object> things, UnityEngine.Object model) {
-			if (model == null || things.Contains(model)) return;
-			things.Add(model);
 		}
 	}
 }

@@ -104,7 +104,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			}
 		}
 
-				private static bool Same(string key, string tag) =>
+		private static bool Same(string key, string tag) =>
 			!string.IsNullOrEmpty(tag) && string.Equals(key, tag, StringComparison.OrdinalIgnoreCase);
 
 		private static object Model(string key) {

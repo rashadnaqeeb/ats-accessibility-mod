@@ -65,20 +65,28 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.List(MadeInto(model), goods => Loc.T("tooltips.good.used_for", new { goods }));
 		}
 
-		// The goods a workshop makes from this one, in the game's own order of workshops.
+		// The goods a workshop or a blight post makes from this one, in the order of the game's
+		// own search by ingredient (RecipesSearchBar). Only buildings this copy of the game has.
 		private static List<object> MadeInto(GoodModel model) {
 			var products = new List<object>();
-			var workshops = GameData.Settings?.workshops;
-			if (workshops == null) return products;
-			foreach (WorkshopModel workshop in workshops) {
-				if (workshop == null || workshop.recipes == null) continue;
-				foreach (WorkshopRecipeModel recipe in workshop.recipes) {
-					if (recipe == null || recipe.producedGood == null || recipe.producedGood.good == null) continue;
-					if (!Uses(recipe, model) || products.Contains(recipe.producedGood.good)) continue;
-					products.Add(recipe.producedGood.good);
-				}
-			}
+			var settings = GameData.Settings;
+			if (settings == null) return products;
+			if (settings.workshops != null)
+				foreach (WorkshopModel workshop in settings.workshops)
+					if (workshop != null && workshop.HasAccessTo()) AddProducts(products, workshop.recipes, model);
+			if (settings.blightPosts != null)
+				foreach (BlightPostModel post in settings.blightPosts)
+					if (post != null && post.HasAccessTo()) AddProducts(products, post.recipes, model);
 			return products;
+		}
+
+		private static void AddProducts(List<object> products, WorkshopRecipeModel[] recipes, GoodModel model) {
+			if (recipes == null) return;
+			foreach (WorkshopRecipeModel recipe in recipes) {
+				if (recipe == null || recipe.producedGood == null || recipe.producedGood.good == null) continue;
+				if (!Uses(recipe, model) || products.Contains(recipe.producedGood.good)) continue;
+				products.Add(recipe.producedGood.good);
+			}
 		}
 
 		private static bool Uses(WorkshopRecipeModel recipe, GoodModel model) {
