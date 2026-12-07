@@ -1,5 +1,317 @@
+using System;
+using System.Collections.Generic;
+using ATSAccessibility.Screens.Buildings;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
+using Eremite.Buildings;
+using Eremite.Buildings.UI;
+using Eremite.Buildings.UI.Relics;
+using Eremite.Model;
+using Eremite.View.HUD;
+using Eremite.View.HUD.Orders;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
 namespace ATSAccessibility.Screens.BuildingsCivic {
+	/// <summary>
+	/// A glade event or a ruin (the game's RelicPanel). Between the shared status and workers
+	/// sections come the panel's own boxes, then its buttons:
+	///
+	/// - Effects while the event stands unsolved: those in force, and for an event that gets
+	///   worse, what comes next and in how long.
+	/// - Decision, for an event with several ways to solve it: each option is one line that Enter
+	///   picks and Right opens into what it needs (goods, with the game's ring of alternatives
+	///   on Enter), what happens while it is worked on, and what it rewards. Then the working
+	///   time of the picked option and, once started, the progress.
+	/// - Requirements, for an event with one way: the same lines without the options.
+	/// - Rewards, where they are not under an option: the reward sets to pick from, or rewards
+	///   that change with time.
+	/// - Workers (shared).
+	/// - The start button, whose text is the game's own and names what is missing; pressing it
+	///   while something is missing says the game's explanation. Cancel must be held.
+	/// - After solving: the reward goods waiting to be carried to the warehouse.
+	///
+	/// A goods reward and a waiting good can be moved up and down their list with Left and Right,
+	/// which is the game's Shift and click and Ctrl and click on them.
+	/// </summary>
 	internal static class RelicLayout {
-		public static void Register() { }
+		private const int First = BuildingSections.Order.Construction + 10;
+		private const int Last = BuildingSections.Order.Workers + 10;
+
+		private const string RequirementsHeader = "GameUI_RelicPanel_RequirementsHeader";
+		private const string RewardsHeader = "GameUI_RelicPanel_RewardsHeader";
+
+		public static void Register() {
+			BuildingSections.For<RelicPanel>((sections, panel) => {
+				if (panel.current == null) return;
+				sections.Add("relic.threats", First, "buildingscivic.relic.section.threats", b => Threats(b, panel.effects), panel.effects);
+				sections.Add("relic.decision", First + 10, "buildingscivic.relic.section.decision", b => Decision(b, panel), panel.decision);
+				sections.Add("relic.requirements", First + 20, "buildingscivic.relic.section.requirements", b => Requirements(b, panel), panel.progress);
+				sections.Add("relic.rewards", First + 30, "buildingscivic.relic.section.rewards", b => Rewards(b, panel), panel.rewards);
+				sections.Add("relic.start", Last, null, b => Buttons(b, panel));
+				sections.Add("relic.waiting", Last + 10, "buildingscivic.relic.section.waiting", b => Waiting(b, panel.storagePanel), panel.storagePanel);
+			});
+		}
+
+		// ---- effects while unsolved ----
+
+		private static void Threats(GraphBuilder b, RelicEffectsPanel effects) {
+			if (!GraphBuilderControls.Shown(effects)) return;
+			if (effects.regularParent.activeInHierarchy)
+				foreach (var slot in effects.regularSlots) Effect(b, slot, "threat");
+			Changing(b, effects.dynamicPanel, effects.dynamicPanel.fromSlots, effects.dynamicPanel.toSlots, effects.dynamicPanel.timerText);
+			if (effects.permanentMarker.activeInHierarchy)
+				b.Line(effects, "permanent", () => GameData.Text("Effect_PermanentEffectAddon"));
+		}
+
+		// Effects or rewards that change with time: what holds now, then what comes when the
+		// game's timer runs out.
+		private static void Changing(GraphBuilder b, Component panel, List<EffectSlot> now, List<EffectSlot> next, TMP_Text timer) {
+			if (!GraphBuilderControls.Shown(panel)) return;
+			foreach (var slot in now) Effect(b, slot, "now");
+			foreach (var slot in next)
+				Effect(b, slot, "next", name => Loc.T("buildingscivic.relic.next", new { time = timer.text, effect = name }));
+		}
+
+		// One effect slot as a line: the effect's name and amount, in a phrase when given. The
+		// clock in a phrase is read on arrival only. Where the game gives the slot a button (an
+		// effect that can be looked at on the map), Enter presses it.
+		private static void Effect(GraphBuilder b, EffectSlot slot, string part, Func<string, string> phrase = null) {
+			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
+			Func<string> name = () => Spoken.Effect(slot.model);
+			Func<string> text = phrase != null ? () => phrase(name()) : name;
+			var node = GraphBuilderControls.Shown(slot.interactionButton) ? ControlNodes.Button(slot.interactionButton, text) : GraphNodes.Text(text);
+			node.SearchText = name;
+			b.AddItem(BuildingNodes.Id(slot, part), node.WithDetails(Details.Of(() => slot.model)));
+		}
+
+		// ---- the decision ----
+
+		private static void Decision(GraphBuilder b, RelicPanel panel) {
+			var decision = panel.decision;
+			if (!GraphBuilderControls.Shown(decision)) return;
+			var relic = panel.current;
+			foreach (var slot in decision.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				var option = slot;
+				var head = Option(relic, option.button, option.label, option.tooltipTrigger, option.decisionIndex);
+				b.BeginGroup(BuildingNodes.Id(option, "option"), head);
+				if (AnyShown(option.goodsSlots) || AnyShown(option.workingEffects)) {
+					b.PushContext(GameData.Text(RequirementsHeader), null, positions: false);
+					foreach (var good in option.goodsSlots) Good(b, good);
+					foreach (var effect in option.workingEffects) WorkingEffect(b, effect);
+					b.PopContext();
+				}
+				var set = SetFor(panel.rewards, option.decisionIndex);
+				if (set != null && AnyShown(set.slots)) {
+					b.PushContext(GameData.Text(RewardsHeader), null, positions: false);
+					RewardLines(b, set);
+					b.PopContext();
+				}
+				b.EndGroup();
+			}
+			Work(b, relic, decision.mainWorkingTimeText, decision.progressText);
+		}
+
+		// One way to solve the event, or one reward set: a choice the game marks with a tick.
+		// Space reads the game's note on the option's tag where it has one, else the event's page.
+		private static NodeVtable Option(Relic relic, Button button, TMP_Text label, SimpleTooltipRemoteTrigger tag, int index, string lone = null) {
+			var node = ControlNodes.Choice(button, () => relic.state.decisionIndex == index, () => {
+				if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(label.text))) return label.text;
+				return lone ?? Loc.T("common.pick.option", new { number = index + 1 });
+			});
+			node.OnDetails = () => {
+				if (tag != null && tag.enabled) Details.OpenControl(tag);
+				else Details.Open(relic);
+			};
+			return node;
+		}
+
+		// The reward set the game shows for a decision, when the rewards box is showing sets.
+		private static RelicRewardsSetSlot SetFor(RelicRewardsPanel rewards, int decisionIndex) {
+			if (!GraphBuilderControls.Shown(rewards) || !rewards.setsParent.activeInHierarchy) return null;
+			foreach (var set in rewards.sets)
+				if (GraphBuilderControls.Shown(set) && set.decisionIndex == decisionIndex) return set;
+			return null;
+		}
+
+		private static bool HasOption(RelicDecisionPanel decision, int decisionIndex) {
+			if (!GraphBuilderControls.Shown(decision)) return false;
+			foreach (var slot in decision.slots)
+				if (GraphBuilderControls.Shown(slot) && slot.decisionIndex == decisionIndex) return true;
+			return false;
+		}
+
+		private static bool AnyShown<T>(List<T> slots) where T : Component {
+			foreach (var slot in slots)
+				if (GraphBuilderControls.Shown(slot)) return true;
+			return false;
+		}
+
+		// ---- requirements ----
+
+		private static void Requirements(GraphBuilder b, RelicPanel panel) {
+			var progress = panel.progress;
+			if (!GraphBuilderControls.Shown(progress)) return;
+			foreach (var good in progress.goodsSlots) Good(b, good);
+			foreach (var objective in progress.objectives) Objective(b, objective);
+			foreach (var effect in progress.workingEffects) WorkingEffect(b, effect);
+			Work(b, panel.current, progress.mainWorkingTimeText, progress.progressText);
+		}
+
+		// One required good. Before the start: the good picked, the amount needed and what is in
+		// storage; where another good will do, it is a button and Enter opens the game's ring of
+		// goods. After the start: how much has been delivered of how much.
+		private static void Good(GraphBuilder b, GoodsSetSlot slot) {
+			if (!GraphBuilderControls.Shown(slot) || slot.current.IsNone()) return;
+			// The slot keeps its set only while the good can still be changed.
+			Func<int> stored = () => GameMB.StorageService.GetAmount(slot.current.name);
+			Func<string> label = () => slot.set != null
+				? Loc.T("common.pick.good", new { name = Spoken.GoodName(slot.current), need = slot.current.amount, have = stored() })
+				: BuildingNodes.Fact(Spoken.GoodName(slot.current), slot.counter.text);
+			Func<string> inStorage = () => slot.set != null ? null : Loc.T("buildingscivic.goods.stored", new { amount = stored() });
+			Func<string> choices = () => slot.set != null && slot.set.goods.Length > 1
+				? Loc.T("buildingscivic.goods.choices", new { count = slot.set.goods.Length }) : null;
+			// One identity either way: the game switches the slot's button off at the start.
+			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			node.SearchText = () => Spoken.GoodName(slot.current);
+			b.AddItem(BuildingNodes.Id(slot, "good"), node
+				.WithValue(inStorage, live: false)
+				.WithValue(choices, live: false)
+				.WithDetails(Details.Of(() => slot.current)));
+		}
+
+		private static void Objective(GraphBuilder b, ObjectiveSlot slot) {
+			if (!GraphBuilderControls.Shown(slot) || slot.logic == null) return;
+			b.Line(slot, () => OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)))
+				.WithDetails(Details.Of<object>(() => new OrderObjective(slot.logic, slot.state)));
+		}
+
+		private static void WorkingEffect(GraphBuilder b, RelicWorkingEffectSlot slot) {
+			if (!GraphBuilderControls.Shown(slot)) return;
+			Effect(b, slot.effectSlot, "working", name => Loc.T("buildingscivic.relic.while_working", new { effect = name }));
+		}
+
+		// The working time the game shows (it counts the workers assigned) and, once started,
+		// the progress. Both tick, so they are read on arrival only.
+		private static void Work(GraphBuilder b, Relic relic, TMP_Text time, TMP_Text progress) {
+			if (relic.HasWorkingTime()) b.Text(time);
+			if (relic.IsInvestigationStarted())
+				b.Line(progress, () => BuildingNodes.Fact(Loc.T("buildings.construction.progress"), progress.text));
+		}
+
+		// ---- rewards ----
+
+		private static void Rewards(GraphBuilder b, RelicPanel panel) {
+			var rewards = panel.rewards;
+			if (!GraphBuilderControls.Shown(rewards)) return;
+			var relic = panel.current;
+			if (rewards.setsParent.activeInHierarchy) {
+				// The sets that are not already read under a decision's option.
+				var sets = new List<RelicRewardsSetSlot>();
+				foreach (var set in rewards.sets)
+					if (GraphBuilderControls.Shown(set) && !HasOption(panel.decision, set.decisionIndex)) sets.Add(set);
+				foreach (var set in sets) {
+					if (sets.Count > 1) {
+						b.BeginGroup(BuildingNodes.Id(set, "option"), Option(relic, set.button, set.label, set.tooltipTrigger, set.decisionIndex));
+						RewardLines(b, set);
+						b.EndGroup();
+					} else {
+						// A lone set still has to be ticked before the game lets the event start.
+						b.AddItem(BuildingNodes.Id(set, "option"),
+							Option(relic, set.button, set.label, set.tooltipTrigger, set.decisionIndex, Loc.T("buildingscivic.relic.accept")));
+						RewardLines(b, set);
+					}
+				}
+			}
+			Changing(b, rewards.dynamicPanel, rewards.dynamicPanel.fromSlots, rewards.dynamicPanel.toSlots, rewards.dynamicPanel.timerText);
+			if (rewards.regularParent.activeInHierarchy)
+				foreach (var slot in rewards.regularSlots) Reward(b, slot, rewards.regularSlots, "reward");
+		}
+
+		private static void RewardLines(GraphBuilder b, RelicRewardsSetSlot set) {
+			foreach (var slot in set.slots) Reward(b, slot, set.slots, "reward:" + set.decisionIndex);
+		}
+
+		// One reward. The game lets goods rewards be put in order (Shift and click moves one
+		// earlier, Ctrl and click later): here Left and Right. The line goes by its effect, so
+		// focus moves with it.
+		private static void Reward(GraphBuilder b, RelicRewardSlot slot, List<RelicRewardSlot> all, string part) {
+			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
+			var model = slot.model;
+			Func<string> name = () => Spoken.Effect(model);
+			var node = GraphNodes.Text(name);
+			node.SearchText = name;
+			node.OnDetails = Details.Of(model);
+			if (slot.button.enabled)
+				Reorder(node, slot.button, () => {
+					int index = 0, count = 0;
+					foreach (var other in all) {
+						if (!GraphBuilderControls.Shown(other)) continue;
+						count++;
+						if (other.model == model) index = count;
+					}
+					return Loc.T("common.nav.position", new { index, count });
+				});
+			b.AddItem(BuildingNodes.Id(model, part), node);
+		}
+
+		// Left and Right as the game's two modified clicks on a slot that can be moved in its
+		// list; the place it has afterwards is spoken.
+		private static void Reorder(NodeVtable node, Button button, Func<string> place) {
+			node.OnAdjust = (sign, large) => {
+				if (!Press.Left(button, sign < 0 ? ClickModifier.More : ClickModifier.Control)) {
+					ControlNodes.Refuse();
+					return;
+				}
+				Tts.Speak(place(), interrupt: true);
+			};
+		}
+
+		// ---- start and cancel ----
+
+		private static void Buttons(GraphBuilder b, RelicPanel panel) {
+			var relic = panel.current;
+			// The game writes what is missing on the button itself and explains it in the
+			// button's tooltip; a press it refuses says that explanation.
+			b.Button(panel.startButton, () => panel.startButtonText.text)
+				.WithResult(() => relic.IsInvestigationFinished() ? Loc.T("buildingscivic.relic.finished")
+					: relic.IsInvestigationStarted() ? Loc.T("buildingscivic.relic.started")
+					: panel.GetButtonTooltipDesc())
+				.WithDetails(Details.OfControl(panel.buttonTooltipTrigger));
+			b.HoldButton(panel.cancelButton);
+		}
+
+		// ---- after solving ----
+
+		// The reward goods still lying at the event. Keyed by the good: the game deals the slots
+		// out again as goods are carried away or moved in the list.
+		private static void Waiting(GraphBuilder b, RelicStoragePanel storage) {
+			if (!GraphBuilderControls.Shown(storage)) return;
+			foreach (var slot in storage.slots) {
+				if (!GraphBuilderControls.Shown(slot) || slot.good.IsNone()) continue;
+				var held = slot;
+				string good = held.good.name;
+				Func<string> name = () => Spoken.Good(held.good);
+				var node = GraphNodes.Text(name);
+				node.SearchText = () => Spoken.GoodName(held.good);
+				node.OnDetails = Details.Of(() => held.good);
+				Reorder(node, held.button, () => {
+					int index = 0, count = 0;
+					foreach (var other in storage.slots) {
+						if (!GraphBuilderControls.Shown(other)) continue;
+						count++;
+						if (other.good.name == good) index = count;
+					}
+					return Loc.T("common.nav.position", new { index, count });
+				});
+				b.AddItem(BuildingNodes.Id(storage, "good:" + good), node);
+			}
+		}
 	}
 }

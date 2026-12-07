@@ -99,7 +99,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 						have = GameMB.StorageService.GetStorage().GetAmount(good().name),
 					});
 					node = slot.button.enabled
-						? ControlNodes.Button(slot.button, label).WithValue(() => Loc.T("buildingscivic.port.choices", new { count = side.Set[set].goods.Length }), live: false)
+						? ControlNodes.Button(slot.button, label).WithValue(() => Loc.T("buildingscivic.goods.choices", new { count = side.Set[set].goods.Length }), live: false)
 						: GraphNodes.Text(label);
 				}
 				node.SearchText = () => BuildingNodes.Name(good());
