@@ -72,19 +72,15 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		// One line per place: who lives there, or empty, or locked. Enter is the round button,
 		// which locks or unlocks one place of the house, always the last (a resident without a
-		// place moves out), so the answer is the game's own count. Beside a resident with work is
+		// place moves out), so the answer ends with the game's own count. Beside a resident with work is
 		// the button that goes to the workplace.
 		private static void Residents(GraphBuilder b, HousePanel panel) {
 			foreach (var place in panel.slots) {
 				if (!GraphBuilderControls.Shown(place)) continue;
 				var slot = place;
 				b.StartRow();
-				var node = b.Button(slot.mainButton, () => Resident(slot))
-					.Saying(slot.mainButton, () => panel.residentsText.text);
-				node.Announcements = new List<NodeAnnouncement> {
-					new NodeAnnouncement(() => Resident(slot), live: true, kind: AnnouncementKinds.Label),
-					GraphNodes.DisabledPart(() => Press.CanPress(slot.mainButton)),
-				};
+				var node = b.Button(slot.mainButton, () => Resident(slot)).WithLiveName()
+					.WithResult(() => Spoken.Join(Resident(slot), panel.residentsText.text));
 				if (slot.villager != null) node.WithDetails(Details.Of(() => slot.villager));
 				else node.WithDetails(Details.OfControl(slot.mainButtonTrigger));
 				b.Button(slot.workplaceButton, () => BuildingNodes.Fact(Loc.T("buildingsservice.house.workplace"), Workplace(slot.villager)?.displayName.Text))
@@ -98,8 +94,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			var villager = slot.villager;
 			if (villager == null) return Loc.T("buildings.empty");
 			string race = villager.raceModel != null ? villager.raceModel.displayName.Text : null;
-			string name = Details.NameOf(villager);
-			return string.IsNullOrEmpty(race) ? name : name + ", " + race;
+			return Spoken.Join(Details.NameOf(villager), race);
 		}
 
 		private static Eremite.Buildings.BuildingModel Workplace(Villager villager)
@@ -126,7 +121,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		/// The charges are live: they are what says the effect was used.</summary>
 		internal static void HoldEffect(GraphBuilder b, ChargedButton button, EffectSlot effect, Func<bool> usable, Func<string> charges) {
 			if (!GraphBuilderControls.Shown(button) || effect.model == null) return;
-			Func<string> name = () => effect.model.DisplayName;
+			Func<string> name = () => Spoken.Effect(effect.model);
 			var node = b.HoldButton(button, name).WithDetails(Details.Of(() => effect.model));
 			var hold = node.OnActivate;
 			node.OnActivate = () => {
@@ -135,7 +130,6 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			};
 			node.Announcements = new List<NodeAnnouncement> {
 				GraphNodes.LabelPart(name),
-				GraphNodes.ValuePart(() => effect.model.GetAmountText(), live: false),
 				GraphNodes.ValuePart(charges),
 				GraphNodes.DisabledPart(() => usable() && Press.CanPress(button)),
 			};
@@ -160,7 +154,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			b.BeginGroup(BuildingNodes.Id(recipe, "service"), head);
 
 			if (slot.model.isGoodConsumed) Good(b, BuildingNodes.Id(recipe, "good"), slot.setSlot,
-				() => Loc.T("buildings.recipe.ingredient", new { goods = BuildingNodes.Amount(slot.setSlot.current) }));
+				() => Loc.T("buildings.recipe.ingredient", new { goods = Spoken.Good(slot.setSlot.current) }));
 			else b.Line(recipe, "free", () => Loc.T("buildingsservice.service.free"));
 
 			b.Line(recipe, "species", () => Loc.T("buildingsservice.service.species", new { species = SpeciesWith(slot.model.servedNeed) }))
@@ -206,8 +200,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			foreach (var effect in panel.slots) {
 				if (!GraphBuilderControls.Shown(effect)) continue;
 				var slot = effect;
-				b.Line(slot, "effect", () => slot.effect.effect.DisplayName)
-					.WithValue(() => slot.slot.model.GetAmountText(), live: false)
+				b.Line(slot, "effect", () => Spoken.Effect(slot.effect.effect))
 					.WithValue(() => Loc.T("buildingsservice.poro.effect", new { percent = Percent(slot.effect.minHappines) }), live: false)
 					.WithValue(() => slot.poro.IsEffectActive(slot.effect) ? Loc.T("buildingsservice.effect.active") : null)
 					.WithDetails(Details.Of(() => slot.effect.effect));
@@ -219,10 +212,10 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void PoroNeed(GraphBuilder b, PoroNeedSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.state == null) return;
 			Func<string> level = () => Percent(slot.state.level);
-			Func<string> goods = () => BuildingNodes.Amount(slot.good.current);
+			Func<string> goods = () => Spoken.Good(slot.good.current);
 			b.StartRow();
 			b.Button(slot.button, () => slot.nameText.text)
-				.Saying(slot.button, level)
+				.WithResult(level)
 				.WithValue(level, live: false)
 				.WithValue(() => Loc.T("buildingsservice.poro.feed", new { goods = goods(), percent = Percent(Mathf.Clamp01(slot.state.level + slot.model.needPerServing)) }), live: false)
 				.WithValue(() => slot.poro.HasEnoughGoodsFor(slot.state, slot.model) ? null : Loc.T("buildings.cost.lacking"))
@@ -236,7 +229,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			if (!GraphBuilderControls.Shown(panel)) return;
 			CommonSections.Material(b, panel.good);
 			b.Line(panel, "progress", () => BuildingNodes.Fact(Loc.T("buildings.construction.progress"), panel.barCounter.text));
-			b.Button(panel.button).Saying(panel.button, () => BuildingNodes.Fact(BuildingNodes.Name(panel.good.good), panel.good.counter.text));
+			b.Button(panel.button).WithResult(() => BuildingNodes.Fact(Spoken.GoodName(panel.good.good), panel.good.counter.text));
 		}
 
 		// ---- fishing hut ----
@@ -247,10 +240,10 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			CommonSections.Material(b, bait.baitSlot.goodSlot);
 			// Enter opens the recipes window on the ingredient.
 			var ingredient = bait.ingredientSlot;
-			b.Button(ingredient.goodSlot.button, () => Loc.T("buildings.recipe.ingredient", new { goods = BuildingNodes.Amount(ingredient.good) }))
+			b.Button(ingredient.goodSlot.button, () => Loc.T("buildings.recipe.ingredient", new { goods = Spoken.Good(ingredient.good) }))
 				.WithValue(() => ingredient.missingHighlight.gameObject.activeSelf ? Loc.T("buildings.cost.lacking") : null)
 				.WithDetails(Details.Of(() => ingredient.good));
-			b.Line(bait.productSlot, "product", () => Loc.T("buildings.recipe.output", new { goods = BuildingNodes.Amount(bait.productSlot.good) }))
+			b.Line(bait.productSlot, () => Loc.T("buildings.recipe.output", new { goods = Spoken.Good(bait.productSlot) }))
 				.WithDetails(Details.Of(() => bait.productSlot.good));
 		}
 

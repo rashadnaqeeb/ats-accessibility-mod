@@ -56,7 +56,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// again by the search, so a good is known by its name.
 		private static NodeVtable Describe(NodeVtable node, Func<Good> good) {
 			node.Announcements = new List<NodeAnnouncement> {
-				GraphNodes.LabelPart(() => BuildingNodes.Name(good())),
+				GraphNodes.LabelPart(() => Spoken.GoodName(good())),
 				GraphNodes.ValuePart(() => good().amount.ToString()),
 				GraphNodes.ValuePart(() => {
 					int limit = GameMB.StoragePrefsService.GetActiveLimit(good().name);
@@ -70,7 +70,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		private static void ListGood(GraphBuilder b, StoragePanel panel, StorageGoodSlot slot) {
 			string key = slot.good.name;
-			Func<string> name = () => BuildingNodes.Name(slot.good);
+			Func<string> name = () => Spoken.GoodName(slot.good);
 			var head = ControlNodes.Toggle(slot.trackedToggle, name);
 			b.BeginGroup(BuildingNodes.Id(panel, "good:" + key), Describe(head, () => slot.good));
 
@@ -83,8 +83,9 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		}
 
 		private static void GridGood(GraphBuilder b, StoragePanel panel, SimpleStorageGoodSlot slot) {
-			var node = Describe(ControlNodes.Toggle(slot.toggle, () => BuildingNodes.Name(slot.good)), () => slot.good);
-			b.AddItem(BuildingNodes.Id(panel, "good:" + slot.good.name), node.WithRightClick(slot.button));
+			// The editor that Backspace opens speaks for itself.
+			var node = Describe(ControlNodes.Toggle(slot.toggle, () => Spoken.GoodName(slot.good)), () => slot.good);
+			b.AddItem(BuildingNodes.Id(panel, "good:" + slot.good.name), node.WithRightClick(slot.button, () => null));
 		}
 
 		private static void View(GraphBuilder b, StoragePanel panel) {
