@@ -40,6 +40,10 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>What Space does on a node whose details are plain text read live.</summary>
 		public static Action OfText(Func<string> text) => () => Open(text?.Invoke());
 
+		/// <summary>The same for text with a header: the header is the page's first line.</summary>
+		public static Action OfText(Func<string> header, Func<string> body) =>
+			() => Open(new Renderers.PlainDetails(header?.Invoke(), body?.Invoke()));
+
 		/// <summary>Sets a node's details and returns the node, for use inside a declaration.</summary>
 		public static NodeVtable WithDetails(this NodeVtable node, object thing) {
 			node.OnDetails = Of(thing);
