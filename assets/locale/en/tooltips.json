@@ -65,5 +65,15 @@
 	"tooltips.recipe.planting_time": "Planting time",
 	"tooltips.recipe.harvest_time": "Harvest time",
 	"tooltips.recipe.extra": "Extra: {good}, {chance} chance",
-	"tooltips.recipe.in_building": "In {building}"
+	"tooltips.recipe.in_building": "In {building}",
+	"tooltips.effect.stacks": "{name} x{stacks}",
+	"tooltips.effect.ethereal": "Ethereal",
+	"tooltips.effect.concerns": "Concerns",
+	"tooltips.effect.includes": "Includes",
+	"tooltips.modifier.reward": "Reward",
+	"tooltips.modifier.goal_completed": "{goal}, completed",
+	"tooltips.modifier.active": "Active",
+	"tooltips.modifier.inactive": "Not active",
+	"tooltips.modifier.condition": "{category} x{amount}: {species}",
+	"tooltips.modifier.condition_progress": "{category} x{amount}: {species}, {met} of {total} villagers"
 }
