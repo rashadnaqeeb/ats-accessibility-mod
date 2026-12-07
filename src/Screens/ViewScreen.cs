@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
@@ -34,6 +35,7 @@ namespace ATSAccessibility.Screens {
 		private float _nextLocate;
 		private int _shownSince = -1;
 		private object _subject;
+		private bool _subjectFailed;
 
 		/// <summary>The live view while the screen is active, else null.</summary>
 		protected T View { get; private set; }
@@ -107,7 +109,15 @@ namespace ATSAccessibility.Screens {
 			// showing it, sometimes after the object is already up.
 			// The same goes for a view object swapped for another, and for the same view turned to a
 			// new subject: the screen leaves for a frame and comes back, named again, focus at the top.
-			object subject = Subject(view);
+			object subject;
+			try {
+				subject = Subject(view);
+			} catch (Exception e) {
+				// The screen stays up on the subject it had.
+				if (!_subjectFailed) Main.Log?.Error("[screens] Subject threw for '" + Key + "': " + e.Message);
+				_subjectFailed = true;
+				subject = _subject;
+			}
 			if (_shownSince < 0 || !ReferenceEquals(view, View) || !ReferenceEquals(subject, _subject)) {
 				// A view that has just appeared holds the stack still for its one frame of waiting:
 				// when the game closes one popup and opens the next in the same call, the screen

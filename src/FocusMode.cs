@@ -70,7 +70,13 @@ namespace ATSAccessibility {
 			}
 		}
 
-		public static void Toggle() => Set(!Active);
+		/// <summary>Turn focus mode off and forget that patching ever failed, so the next Set(true)
+		/// tries again (module unload; a rollback reloads this same assembly).</summary>
+		public static void Reset() {
+			Set(false);
+			_patchFailed = false;
+			_swallowFailed = false;
+		}
 
 		public static void Set(bool on) {
 			if (on == Active) return;
@@ -101,19 +107,9 @@ namespace ATSAccessibility {
 			eventSystem.SetSelectedGameObject(null);
 		}
 
-		/// <summary>For the dev tools: which patches are live, so a silently lost patch can be told
-		/// from a working one.</summary>
-		public static string Describe() {
-			var screen = ScreenManager.Current;
-			return "focus mode: " + (Active ? "on" : "off")
-				+ "\nblocking game keys: " + (Blocking ? "yes" : "no")
-				+ "\npatched: " + (_harmony != null ? "yes (" + _harmony.Id + ")" : "no")
-				+ "\nfocused screen: " + (screen != null ? screen.Key : "none") + "\n";
-		}
-
 		private static void Patch() {
 			if (_harmony != null) return;
-			// A fresh id per load: an old generation's unpatch can then never strip a newer one's patches.
+			// A fresh id per load: an earlier generation's unpatch can then never strip a newer one's patches.
 			_harmony = new Harmony(Main.Guid + ".focus." + Guid.NewGuid().ToString("N"));
 			var type = typeof(InputService);
 			var self = typeof(FocusMode);
@@ -174,9 +170,12 @@ namespace ATSAccessibility {
 		}
 
 		private static bool IsTriggeringPrefix(InputAction action, ref bool __result) {
-			// A click the mod sends "with Shift": the game's handler asks for the modifier during it.
-			if (action != null && UI.Controls.Press.Simulates(action.name)) {
-				__result = true;
+			// A click the mod sends with a modifier: the game's handler asks for the modifiers during
+			// it, and is answered from that click alone. A key the player really holds (Shift held
+			// for the mod's own large step) must not be seen, or a handler testing Shift first would
+			// take the wrong path.
+			if (action != null && UI.Controls.Press.SendingModified && action.name.StartsWith("InputModifier", StringComparison.Ordinal)) {
+				__result = UI.Controls.Press.Simulates(action.name);
 				return false;
 			}
 			if (!Swallows(action)) return true;

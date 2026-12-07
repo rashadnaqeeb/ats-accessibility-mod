@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System;
 using System.Linq;
 using System.Reflection;
@@ -8,8 +9,7 @@ namespace ATSAccessibility.UI.Announcements {
 	/// <summary>
 	/// Builds the announcement settings. For EVERY concrete
 	/// <see cref="Announcement"/> subclass: a global category <c>announcements.{key}</c> with an
-	/// <c>enabled</c> toggle (plus anything a static <c>RegisterSettings(CategorySetting)</c> on the
-	/// announcement declares), hidden from the UI unless the announcement carries
+	/// <c>enabled</c> toggle, hidden from the UI unless the announcement carries
 	/// <see cref="ShowInGlobalSettingsAttribute"/>. For EVERY control type in
 	/// <see cref="ControlTypes.All"/>: per-type overrides at <c>ui.{type}.announcements.{kind}.enabled</c>,
 	/// a <see cref="NullableBoolSetting"/> that inherits the global toggle until the player overrides
@@ -20,6 +20,7 @@ namespace ATSAccessibility.UI.Announcements {
 	/// </summary>
 	public static class AnnouncementRegistry {
 		public static void RegisterDefaults() {
+			_lookup.Clear();
 			// Reflection over the mod's own marker classes (not the game): declaring an Announcement
 			// subclass is all it takes to get its settings, with no list to keep in step.
 			var asm = Assembly.GetExecutingAssembly();
@@ -65,13 +66,27 @@ namespace ATSAccessibility.UI.Announcements {
 		/// default. Kindless (custom) parts always speak.</summary>
 		public static bool PartEnabled(string typeKey, string kind) {
 			if (kind == null) return true;
-			if (typeKey != null) {
-				var ov = ModSettings.GetSetting<NullableBoolSetting>("ui." + typeKey + ".announcements." + kind + ".enabled");
-				if (ov != null && ov.IsOverridden) return ov.LocalValue.Value;
+			// Asked for every part of the focused node every frame: the two settings are looked up
+			// once per type and kind. The cache is emptied whenever the settings are registered.
+			var key = new KeyValuePair<string, string>(typeKey, kind);
+			if (!_lookup.TryGetValue(key, out var found)) {
+				found = new PartSettings {
+					Override = typeKey != null ? ModSettings.GetSetting<NullableBoolSetting>("ui." + typeKey + ".announcements." + kind + ".enabled") : null,
+					Global = ModSettings.GetSetting<BoolSetting>("announcements." + kind + ".enabled"),
+				};
+				_lookup[key] = found;
 			}
-			var global = ModSettings.GetSetting<BoolSetting>("announcements." + kind + ".enabled");
-			return global != null ? global.Get() : AnnouncementKinds.DefaultEnabled(kind);
+			if (found.Override != null && found.Override.IsOverridden) return found.Override.LocalValue.Value;
+			return found.Global != null ? found.Global.Get() : AnnouncementKinds.DefaultEnabled(kind);
 		}
+
+		private sealed class PartSettings {
+			public NullableBoolSetting Override;
+			public BoolSetting Global;
+		}
+
+		private static readonly Dictionary<KeyValuePair<string, string>, PartSettings> _lookup =
+			new Dictionary<KeyValuePair<string, string>, PartSettings>();
 
 		private static CategorySetting EnsureGlobalCategory(string key) {
 			string loc = Prefix + "announcements/" + Prefix + "announcement." + key;
@@ -88,8 +103,6 @@ namespace ATSAccessibility.UI.Announcements {
 			var category = EnsureGlobalCategory(key);
 			// Created either way (per-type overrides need it as a fallback); shown only if opted in.
 			category.Hidden = annType.GetCustomAttribute<ShowInGlobalSettingsAttribute>() == null;
-			annType.GetMethod("RegisterSettings", BindingFlags.Public | BindingFlags.Static,
-				null, new[] { typeof(CategorySetting) }, null)?.Invoke(null, new object[] { category });
 		}
 
 		// Mirror a global setting as a Nullable* override that inherits from it. Only Bool globals exist;

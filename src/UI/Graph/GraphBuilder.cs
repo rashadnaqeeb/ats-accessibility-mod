@@ -8,9 +8,8 @@ namespace ATSAccessibility.UI.Graph
     ///
     /// <para><b>Menu mode</b> — rows of controls, wired automatically: left/right within a row, up/down
     /// between consecutive rows (two rows sharing a non-null row key get column navigation — up/down
-    /// preserves the position instead of snapping to the first item; ported from Tanglebeep's
-    /// MenuBuilder, itself from Factorio Access's menu.lua). Items added outside an explicit row become
-    /// single-item rows (a plain vertical menu).</para>
+    /// preserves the position instead of snapping to the first item). Items added outside an explicit
+    /// row become single-item rows (a plain vertical menu).</para>
     ///
     /// <para><b>Raw mode</b> — <see cref="AddNode"/> + <see cref="Connect"/> for arbitrary topologies.</para>
     ///
@@ -54,7 +53,7 @@ namespace ATSAccessibility.UI.Graph
 
         // Every node in DECLARATION order regardless of mode — the render's node order (and so the
         // Tab-stop cycle) must interleave menu rows and raw nodes as the screen declared them, not
-        // rows-then-raw (which shoved FlowSheet stops behind later buttons).
+        // rows-then-raw (which would put a sheet's stop behind buttons declared after it).
         private readonly List<GraphNode> _declared = new List<GraphNode>();
 
         // The menu row each menu-mode node belongs to (null for raw nodes) — for stitching the
@@ -145,8 +144,8 @@ namespace ATSAccessibility.UI.Graph
         /// Push a FOCUSABLE, expandable group header (a tree section): the header emits as a navigable
         /// node here, and the children declared before <see cref="EndGroup"/> emit only while the group is
         /// expanded (a collapsed ancestor suppresses the whole subtree — recursion just works). Expansion
-        /// state: <paramref name="expanded"/> when given (the adapter passes the retained Container's
-        /// state), else the persistent expansion set the builder was constructed with, else
+        /// state: <paramref name="expanded"/> when given (a screen whose expansion lives in the game's
+        /// view or its own set), else the persistent expansion set the builder was constructed with, else
         /// <paramref name="defaultExpanded"/>. The engine's tree operations (Right/Left) expand/collapse
         /// via the vtable's OnExpand/OnCollapse overrides when set, else by mutating the persistent set.
         /// </summary>
@@ -207,8 +206,7 @@ namespace ATSAccessibility.UI.Graph
         public GraphBuilder EndRow()
         {
             if (_currentRow == null) throw new InvalidOperationException("No row to end");
-            if (_currentRow.Items.Count == 0 && !Suppressed)
-                throw new InvalidOperationException("Row cannot be empty");
+            // A row whose controls are all hidden this time declares nothing.
             if (_currentRow.Items.Count > 0) _rows.Add(_currentRow);
             _currentRow = null;
             return this;
@@ -234,10 +232,6 @@ namespace ATSAccessibility.UI.Graph
             }
             return this;
         }
-
-        /// <summary>Add a read-only line (label only; no actions).</summary>
-        public GraphBuilder AddLabel(ControlId id, Func<string> label)
-            => AddItem(id, new NodeVtable { Announcements = new[] { new NodeAnnouncement(label) } });
 
         // ---- raw mode ----
 
@@ -304,6 +298,19 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>Finalize into a render, or null when nothing was declared (treat as "closed").
         /// Menu rows and raw nodes/edges may coexist in one build (a screen mixing lists with a grid
         /// whose topology is computed): rows wire themselves; raw edges may reference any node.</summary>
+        /// <summary>Finalize what was declared so far after a declaration threw partway: an open row
+        /// is closed (dropped when empty) and the rest built as usual. Open contexts and groups need
+        /// no closing. Null when nothing was declared.</summary>
+        public GraphRender Salvage()
+        {
+            if (_currentRow != null)
+            {
+                if (_currentRow.Items.Count > 0) _rows.Add(_currentRow);
+                _currentRow = null;
+            }
+            return Build();
+        }
+
         public GraphRender Build()
         {
             if (_currentRow != null) throw new InvalidOperationException("Unclosed row - call EndRow()");
@@ -384,7 +391,7 @@ namespace ATSAccessibility.UI.Graph
             }
         }
 
-        // Auto-stamp "n of m" positions the way the old containers did: a multi-item row's members are
+        // Auto-stamp "n of m" positions: a multi-item row's members are
         // positioned within their ROW (a bar); single-item-row nodes among the siblings sharing their
         // (parent, stop) — the vertical list/tree level arrows actually traverse. Raw/grid nodes get
         // none. Announced only when m > 1 (a lone button reads no position).

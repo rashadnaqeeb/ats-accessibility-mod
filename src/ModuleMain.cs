@@ -155,7 +155,7 @@ namespace ATSAccessibility {
 		/// <summary>Undo everything Load did, each step guarded so one failure cannot skip the rest,
 		/// and leave every static empty so Load can run again.</summary>
 		public void Dispose() {
-			Step("focus", () => FocusMode.Set(false));
+			Step("focus", FocusMode.Reset);
 #if DEBUG
 			Step("dev routes", Dev.DevModuleRoutes.Unregister);
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
