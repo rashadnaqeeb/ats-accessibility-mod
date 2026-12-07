@@ -29,12 +29,17 @@ namespace ATSAccessibility.Screens.Economy {
 
 		protected override string Title(TradeRoutesPopup popup) => GameData.Text("GameUI_TraderPanel_TradeRoutesPanel");
 
+		public override bool IsPlayerWindow => true;
+
+		public override object InitialFocusStop => "routes";
+
 		protected override void Build(GraphBuilder b, TradeRoutesPopup popup) {
+			b.Windows(popup);
 			b.BeginStop("routes");
 			b.Text(popup.activeRoutesHeader);
 			foreach (var slot in popup.activeSlots)
 				if (Showing(slot)) Route(b, popup, slot);
-			b.Toggle(popup.autoCollectToggle, () => GameData.Text("GameUI_TradeRoutesPopup_AutoCollect"));
+			b.Toggle(popup.autoCollectToggle);
 
 			Offers(b, popup);
 
@@ -44,29 +49,18 @@ namespace ATSAccessibility.Screens.Economy {
 			b.PopContext();
 
 			b.BeginStop("buttons");
-			b.Button(popup.hideButton, () => Loc.T("common.action.close"));
+			b.Close(popup.hideButton);
 
 			Storage(b, popup);
 		}
 
 		// ---- shared ----
 
-		private static string NameOf(Good good) => MB.Settings.GetGood(good.name).displayName.Text;
+		private static string NameOf(Good good) => Spoken.GoodName(good);
 
 		// "Planks 20 for 12 Amber": what a route or an offer sells and what it pays.
 		private static string Sale(Good good, Good price) => Loc.T("economy.routes.sale", new {
 			good = NameOf(good), amount = good.amount, price = price.amount, currency = NameOf(price) });
-
-		// Press a button the game greys out with a reason: the result is said, or the reason.
-		private static void PressOrExplain(Component button, Func<string> reason, Func<string> done) {
-			if (Press.Left(button)) {
-				Tts.Speak(done(), interrupt: true);
-				return;
-			}
-			string why = reason();
-			if (string.IsNullOrEmpty(why)) ControlNodes.Refuse();
-			else Tts.Speak(why, interrupt: true);
-		}
 
 		// ---- routes in progress ----
 
@@ -92,11 +86,9 @@ namespace ATSAccessibility.Screens.Economy {
 			node.WithValue(() => Finished(Find(popup, state)) ? Loc.T("economy.routes.finished") : null)
 				.WithDetails(Details.OfControl(slot));
 			node.LandGroup = "routes"; // after collecting one, focus goes to the next
-			if (Finished(slot)) node.OnActivate = () => {
-				if (Press.Left(slot.collectButton))
-					Tts.Speak(Loc.T("economy.routes.collected", new { amount = state.price.amount, currency = NameOf(state.price) }), interrupt: true);
-				else ControlNodes.Refuse();
-			};
+			if (Finished(slot))
+				node.PressingOr(() => Find(popup, state)?.collectButton, null,
+					() => Loc.T("economy.routes.collected", new { amount = state.price.amount, currency = NameOf(state.price) }));
 			b.AddItem(ControlId.ForObject(state), node);
 		}
 
@@ -105,7 +97,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static void Offers(GraphBuilder b, TradeRoutesPopup popup) {
 			b.BeginStop("offers").PushContext(GameData.Text("GameUI_TradeRoutesPopup_RoutesHeader"), Loc.T("common.role.list"));
 			// First, so focus has a line to fall back to when the filter empties the list.
-			b.Toggle(popup.onlyAvailableToggle, () => GameData.Text("GameUI_TradeRoutesPopup_OnlyAvailable"));
+			b.Toggle(popup.onlyAvailableToggle);
 			TownOfferState previous = null;
 			foreach (var slot in popup.offersSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -137,9 +129,8 @@ namespace ATSAccessibility.Screens.Economy {
 			var model = MB.Settings.GetGood(state.good.name);
 			Func<string> blocked = () => Find(popup, state)?.GetOfferBlockedReasons();
 
-			var header = GraphNodes.Button(() => Describe(Find(popup, state)),
-				() => PressOrExplain(Find(popup, state)?.button, blocked, () => GameData.Text("GameUI_TradeRoutesPopup_InProgress")),
-				() => Press.CanPress(Find(popup, state)?.button), pressWhenDisabled: true);
+			var header = GraphNodes.Button(() => Describe(Find(popup, state)), null, () => Press.CanPress(Find(popup, state)?.button))
+				.PressingOr(() => Find(popup, state)?.button, blocked, () => GameData.Text("GameUI_TradeRoutesPopup_InProgress"));
 			header.With(GraphNodes.TooltipPart(blocked)).WithDetails(Details.Of(model));
 			header.LandGroup = "offers";
 			b.BeginGroup(ControlId.ForObject(state), header);
@@ -194,8 +185,8 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Button(extend.button, () => extend.GetTooltipHeader())
 				.WithValue(() => full() ?? GameData.Amount(price().amount, NameOf(price())))
 				.WithDetails(Details.OfControl(extend.tooltipTrigger))
-				.OnActivate = () => PressOrExplain(extend.button,
-					() => full() ?? (extend.CanAfford() ? null : Loc.T("economy.routes.cant_afford", new { good = NameOf(price()) })),
+				.PressingOr(extend.button,
+					() => full() ?? (extend.CanAfford() ? null : EconomyParts.NotEnough(NameOf(price()))),
 					() => Loc.T("economy.routes.extended"));
 		}
 

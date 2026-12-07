@@ -34,10 +34,10 @@ namespace ATSAccessibility.Screens.Economy {
 
 		protected override void Build(GraphBuilder b, PerkCrafterPopup popup) {
 			b.BeginStop("parts");
-			SpecialBuilding.Speaker(b, popup, "GameUI_PerkCrafterPanel_NPC_Name", "GameUI_PerkCrafterPanel_NPC_Label", () => popup.descText.text);
+			b.Dialogue(popup.content.Find("Dialogue With Title"), popup);
 			if (!Active(popup)) {
 				Forged(b, popup);
-				SpecialBuilding.Close(b, popup.hideButton);
+				b.Close(popup.hideButton);
 				return;
 			}
 			Parts(b, popup);
@@ -47,11 +47,11 @@ namespace ATSAccessibility.Screens.Economy {
 
 			b.BeginStop("forge");
 			b.Line("economy:forge:price", () => Loc.T("common.pick.good", new {
-					name = SpecialBuilding.Name(popup.priceSlot.good), need = popup.priceSlot.good.amount,
+					name = Spoken.GoodName(popup.priceSlot.good), need = popup.priceSlot.good.amount,
 					have = GameMB.StorageService.Main.GetAmount(popup.priceSlot.good.name) }))
 				.WithDetails(Details.Of(() => popup.priceSlot.good));
 			b.Button(popup.craftButton, () => GameData.Text("GameUI_PerkCrafterPanel_Button")).OnActivate = () => Forge(popup);
-			SpecialBuilding.Close(b, popup.hideButton);
+			b.Close(popup.hideButton);
 		}
 
 		// ---- the parts ----
@@ -110,7 +110,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		private static void Forge(PerkCrafterPopup popup) {
 			string name = popup.perkCrafter.GetCurrentResult().DisplayName;
-			if (SpecialBuilding.Press(popup.craftButton, () => SpecialBuilding.NotEnough(popup.priceSlot.good)))
+			if (EconomyParts.Click(popup.craftButton, () => EconomyParts.NotEnough(popup.priceSlot.good)))
 				Tts.Speak(Loc.T("economy.forge.forged", new { name }), interrupt: true);
 		}
 

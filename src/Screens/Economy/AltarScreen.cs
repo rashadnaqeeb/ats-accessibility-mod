@@ -43,16 +43,15 @@ namespace ATSAccessibility.Screens.Economy {
 			} else {
 				Reader(b, panel).Skip(panel.hideButton, panel.moveButton).Read(panel.inactiveContent.transform);
 			}
-			MoveButton.Add(b, panel.moveButton);
-			SpecialBuilding.Close(b, panel.hideButton);
+			b.Move(panel.moveButton);
+			b.Close(panel.hideButton);
 		}
 
 		// ---- the cornerstones ----
 
 		private static void Effects(GraphBuilder b, AltarPanel panel) {
 			b.BeginStop("effects");
-			SpecialBuilding.Speaker(b, panel, "GameUI_AltarPanel_NPC_Name", "GameUI_AltarPanel_NPC_Label",
-				() => GameData.Text("GameUI_AltarPanel_NPC_Description"));
+			b.Dialogue(panel.activeContent.transform.Find("Dialogue With Title"), panel);
 			bool first = true;
 			foreach (var slot in panel.effectsSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -73,7 +72,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static void Pick(AltarPanel panel, AltarEffectSlot slot) {
 			int picks = panel.State.lastPickedCharge;
 			string name = slot.nameText.text;
-			if (SpecialBuilding.Press(slot.button, () => Unaffordable(slot.model)) && panel.State.lastPickedCharge != picks)
+			if (EconomyParts.Click(slot.button, () => Unaffordable(slot.model)) && panel.State.lastPickedCharge != picks)
 				Tts.Speak(Loc.T("economy.altar.picked", new { name }), interrupt: true);
 		}
 
@@ -81,7 +80,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static string Unaffordable(AltarEffectModel model) {
 			var altar = GameMB.AltarService;
 			if (altar.CanBuy(model)) return null;
-			return SpecialBuilding.NotEnough(altar.SumAllowedMetaValue() < altar.GetFullMetaPriceFor(model)
+			return EconomyParts.NotEnough(altar.SumAllowedMetaValue() < altar.GetFullMetaPriceFor(model)
 				? Loc.T("tooltips.icon.citadel_resources")
 				: Loc.T("tooltips.icon.villagers"));
 		}
@@ -148,7 +147,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static void Skip(GraphBuilder b, AltarPanel panel) {
 			b.Button(panel.skipButton, () => ControlLabels.Of(panel.skipButton) ?? Loc.T("economy.altar.skip"))
 				.OnActivate = () => {
-					if (SpecialBuilding.Press(panel.skipButton)) Tts.Speak(Loc.T("economy.altar.skipped"), interrupt: true);
+					if (EconomyParts.Click(panel.skipButton)) Tts.Speak(Loc.T("economy.altar.skipped"), interrupt: true);
 				};
 		}
 	}

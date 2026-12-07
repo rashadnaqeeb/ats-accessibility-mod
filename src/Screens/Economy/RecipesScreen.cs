@@ -42,7 +42,7 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => GoodsStop;
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
-			Windows(b, popup);
+			b.Windows(popup);
 			Categories(b, popup);
 			Search(b, popup);
 			Goods(b, popup);
@@ -52,23 +52,13 @@ namespace ATSAccessibility.Screens.Economy {
 			// Save and Load are pictures named by their tooltips. The game answers neither with more
 			// than a sound.
 			b.Button(popup.saveButton, () => Details.NameOfControl(popup.saveButton) ?? Loc.T("economy.recipes.save"))
-				.Says(popup.saveButton, () => Loc.T("economy.recipes.saved"));
+				.WithResult(() => Loc.T("economy.recipes.saved"));
 			b.Button(popup.loadButton, () => Details.NameOfControl(popup.loadButton) ?? Loc.T("economy.recipes.load"))
-				.Says(popup.loadButton, () => Loc.T("economy.recipes.loaded"));
+				.WithResult(() => Loc.T("economy.recipes.loaded"));
 			// The button's own text names the game's key for it, which the mod's type-ahead takes.
 			b.Button(popup.resetButton, () => Loc.T("economy.recipes.reset"))
-				.Says(popup.resetButton, () => Changed(popup, popup.currentCategoryText.text));
-			b.Button(popup.hideButton, () => Loc.T("common.action.close"));
-		}
-
-		/// <summary>The row of buttons the game puts on top of this popup and its siblings (orders,
-		/// trading post, trade routes, consumption...): each opens that window in place of this one.
-		/// It is no field of the popup but the "Top Menu" child of its content.</summary>
-		internal static void Windows(GraphBuilder b, Popup popup) {
-			var menu = popup.content != null ? popup.content.Find("Top Menu") : null;
-			if (menu == null) return;
-			b.BeginStop("windows");
-			new ViewReader(b).Read(menu);
+				.WithResult(() => Changed(popup, popup.currentCategoryText.text));
+			b.Close(popup.hideButton);
 		}
 
 		// ---- what is listed ----
@@ -103,12 +93,12 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("search");
 			// The game searches when the edit ends; the count is live, so the result is then heard.
 			b.TextField(bar.inputField).WithValue(() => Found(popup));
-			b.Button(bar.clearButton, () => Loc.T("economy.recipes.clear")).Says(bar.clearButton, () => Found(popup));
+			b.Button(bar.clearButton, () => Loc.T("economy.recipes.clear")).WithResult(() => Found(popup));
 			Func<string> type = () => GameData.Text(bar.GetSearchType() == SearchType.Ingredient
 				? "GameUI_RecipesPopup_SearchType_Ingredient" : "GameUI_RecipesPopup_SearchType_Result");
 			b.Button(bar.typeToggle.button, () => Loc.T("economy.recipes.search_by")).WithValue(type, live: false)
 				.WithDetails(Details.OfControl(bar.GetSearchType() == SearchType.Ingredient ? bar.typeToggle.ingredientsIcon : bar.typeToggle.productsIcon))
-				.Says(bar.typeToggle.button, () => Changed(popup, type()));
+				.WithResult(() => Changed(popup, type()));
 			FiltersList(b.Toggle(bar.allToggle), popup);
 		}
 
@@ -389,17 +379,6 @@ namespace ATSAccessibility.Screens.Economy {
 					}
 				Navigation.FocusStop(GoodsStop);
 			};
-		}
-	}
-
-	internal static class RecipesScreenNodes {
-		/// <summary>Make Enter click the control and then say what came of it.</summary>
-		public static NodeVtable Says(this NodeVtable node, Component control, Func<string> result) {
-			node.OnActivate = () => {
-				if (!Press.Left(control)) ControlNodes.Refuse();
-				else Tts.Speak(result(), interrupt: true);
-			};
-			return node;
 		}
 	}
 }

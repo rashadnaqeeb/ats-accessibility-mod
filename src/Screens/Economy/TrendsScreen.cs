@@ -32,7 +32,12 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public TrendsScreen() : base(titleKey: "economy.trends.title", close: p => p.hideButton) { }
 
+		public override bool IsPlayerWindow => true;
+
+		public override object InitialFocusStop => "goods";
+
 		protected override void Build(GraphBuilder b, TrendsPopup popup) {
+			b.Windows(popup);
 			Goods(b, popup);
 			if (!string.IsNullOrEmpty(popup.currentGood)) {
 				string good = MB.Settings.GetGood(popup.currentGood).displayName.Text;
@@ -46,7 +51,7 @@ namespace ATSAccessibility.Screens.Economy {
 				History(b, popup, good);
 			}
 			b.BeginStop("buttons");
-			b.Button(popup.hideButton, () => ControlLabels.Of(popup.hideButton) ?? Loc.T("common.action.close"));
+			b.Close(popup.hideButton);
 		}
 
 		// ---- the goods ----

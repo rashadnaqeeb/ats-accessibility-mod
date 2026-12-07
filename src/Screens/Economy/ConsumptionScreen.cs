@@ -22,10 +22,16 @@ namespace ATSAccessibility.Screens.Economy {
 	public sealed class ConsumptionScreen: PopupScreen<ConsumptionPopup> {
 		public ConsumptionScreen() : base(titleKey: "economy.consumption.title", close: p => p.hideButton) { }
 
-		protected override void Build(GraphBuilder b, ConsumptionPopup popup) {
-			b.Text(popup.lockedText);
+		public override bool IsPlayerWindow => true;
 
-			b.BeginStop("raw").PushContext(Loc.T("economy.consumption.raw"), Loc.T("common.role.list"));
+		public override object InitialFocusStop => "raw";
+
+		protected override void Build(GraphBuilder b, ConsumptionPopup popup) {
+			b.Windows(popup);
+
+			b.BeginStop("raw");
+			b.Text(popup.lockedText);
+			b.PushContext(Loc.T("economy.consumption.raw"), Loc.T("common.role.list"));
 			Explain(popup, b.Toggle(popup.rawFoodMasterToggle, () => Loc.T("economy.consumption.raw_all")), popup.rawFoodMasterToggle.button);
 			foreach (var slot in popup.rawFoodToggles) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -62,7 +68,7 @@ namespace ATSAccessibility.Screens.Economy {
 			b.PopContext();
 
 			b.BeginStop("buttons");
-			b.Button(popup.hideButton, () => ControlLabels.Of(popup.hideButton) ?? Loc.T("common.action.close"));
+			b.Close(popup.hideButton);
 		}
 
 		// A species revealed while the window is open shifts the slots, so the lines are known by

@@ -31,24 +31,30 @@ namespace ATSAccessibility.Screens.Economy {
 	public sealed class TraderScreen: PopupScreen<TraderPanel> {
 		public TraderScreen() : base(titleKey: "economy.trader.title") { }
 
+		public override bool IsPlayerWindow => true;
+
+		public override object InitialFocusStop => "content";
+
 		private static bool Trading(TraderPanel panel) => panel.tradeContent.activeInHierarchy;
 
 		protected override string Title(TraderPanel panel)
 			=> Trading(panel) && !string.IsNullOrWhiteSpace(panel.nameText.text) ? panel.nameText.text : base.Title(panel);
 
-		// Cancel also plays the trader's parting sound; the waiting view has two close buttons.
+		// The panel's Cancel (it also plays the trader's parting sound) where the game shows one,
+		// else the cross the game itself presses on Escape.
 		protected override Component CloseControl(TraderPanel panel) {
-			if (Trading(panel)) return panel.cancelButton;
-			return GraphBuilderControls.Shown(panel.emptyCancelButton) ? panel.emptyCancelButton : panel.noTraderPanel.closeButton;
+			var cancel = Trading(panel) ? panel.cancelButton : panel.emptyCancelButton;
+			return GraphBuilderControls.Shown(cancel) ? cancel : base.CloseControl(panel);
 		}
 
 		protected override void Build(GraphBuilder b, TraderPanel panel) {
+			b.Windows(panel);
 			if (!Trading(panel)) {
 				Waiting(b, panel);
 				return;
 			}
 
-			b.BeginStop("trader");
+			b.BeginStop("content");
 			b.Text(panel.labelText);
 			b.Text(panel.dialogueText);
 			if (GraphBuilderControls.Shown(panel.timeLeftText))
@@ -64,8 +70,8 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("deal");
 			b.Line("economy:trade:balance", () => Balance(panel));
 			b.Add(panel.confirmButton, () => Confirm(panel));
-			b.Button(panel.cancelButton);
-			MoveButton.Add(b, panel.moveButton);
+			b.Move(panel.moveButton);
+			b.Close(CloseControl(panel));
 		}
 
 		// ---- the goods lists ----
@@ -73,7 +79,10 @@ namespace ATSAccessibility.Screens.Economy {
 		private static void Goods(GraphBuilder b, TradingGoodsPanel panel, string side, bool offered, string titleKey) {
 			var slots = offered ? panel.offerSlots : panel.storageSlots;
 			string prefix = "economy:trade:" + side + (offered ? ":offer:" : ":stock:");
-			b.BeginStop(prefix).PushContext(Loc.T(titleKey), Loc.T("common.role.list"));
+			// The game heads each list itself ("My Goods", "Trader Offer").
+			var header = panel.transform.Find(offered ? "OfferedGoods/Header" : "StoredGoods/Header");
+			var heading = header != null ? header.GetComponent<TMPro.TMP_Text>() : null;
+			b.BeginStop(prefix).PushContext(heading != null && !string.IsNullOrWhiteSpace(heading.text) ? heading.text : Loc.T(titleKey), Loc.T("common.role.list"));
 			// The panel's one total is the value of what is on the offer.
 			if (offered) b.Line(prefix + "total", () => Loc.T("economy.trade.total", new { value = panel.priceText.text }));
 			int rows = 0;
@@ -175,41 +184,26 @@ namespace ATSAccessibility.Screens.Economy {
 		// The game enables Confirm only while the trader accepts. A press it refuses says why, and
 		// a trade that went through says so: the panel itself only plays a sound and clears both offers.
 		private static NodeVtable Confirm(TraderPanel panel) {
-			var node = GraphNodes.Button(() => ControlLabels.Of(panel.confirmButton), () => {
-				if (!Press.CanPress(panel.confirmButton)) {
-					Tts.Speak(Loc.T(panel.traderBar.currentRatio < 0f ? "economy.trade.too_low" : "economy.trade.nothing_taken"), interrupt: true);
-					return;
-				}
-				if (!Press.Left(panel.confirmButton)) ControlNodes.Refuse();
-				else Tts.Speak(Loc.T("economy.trade.done"), interrupt: true);
-			}, () => Press.CanPress(panel.confirmButton), pressWhenDisabled: true);
-			node.OnDetails = Details.OfControl(panel.confirmButton);
-			return node;
+			return ControlNodes.Button(panel.confirmButton).PressingOr(panel.confirmButton,
+				() => Loc.T(panel.traderBar.currentRatio < 0f ? "economy.trade.too_low" : "economy.trade.nothing_taken"),
+				() => Loc.T("economy.trade.done"));
 		}
 
 		// ---- no trader in the village ----
 
-		private static void Waiting(GraphBuilder b, TraderPanel panel) {
+		private void Waiting(GraphBuilder b, TraderPanel panel) {
 			var waiting = panel.noTraderPanel;
+			b.BeginStop("content");
 			b.Text(waiting.nameText);
 			b.Text(waiting.descText);
 			if (GraphBuilderControls.Shown(waiting.timeText))
 				b.Line("economy:trader:arrives", () => waiting.timeHeaderText.text + " " + waiting.timeText.text);
-			b.Button(waiting.forceButton, () => Details.NameOfControl(waiting.forceButton) ?? Loc.T("economy.trader.force"))
+			b.Button(waiting.forceButton, () => ControlLabels.Of(waiting.forceButton) ?? Loc.T("economy.trader.force"))
 				.WithValue(() => Loc.T("economy.trader.force_price", new { price = waiting.forcePriceText.text, currency = MB.Settings.tradeCurrency.displayName.Text }));
 			b.Text(waiting.noTraderText);
-			MoveButton.Add(b, panel.moveButton);
-			b.Button(panel.emptyCancelButton);
-			b.Button(waiting.closeButton, () => ControlLabels.Of(waiting.closeButton) ?? Loc.T("common.action.close"));
-		}
-	}
-
-	/// <summary>The "move this building" button the trading post, black market, altar and forge
-	/// windows carry. It is a picture; the game's tooltip for it (Space) says what moving costs.</summary>
-	internal static class MoveButton {
-		public static void Add(GraphBuilder b, Eremite.Buildings.UI.BuildingMoveButton move) {
-			if (move == null || !GraphBuilderControls.Shown(move)) return;
-			b.Button(move.button, () => Loc.T("economy.building.move"));
+			b.Move(panel.moveButton);
+			if (GraphBuilderControls.Shown(waiting.closeButton)) b.Close(waiting.closeButton);
+			else b.Close(CloseControl(panel));
 		}
 	}
 }

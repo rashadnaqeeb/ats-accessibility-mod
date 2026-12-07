@@ -32,8 +32,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		protected override void Build(GraphBuilder b, BlackMarketPopup popup) {
 			b.BeginStop("offers");
-			SpecialBuilding.Speaker(b, popup, "GameUI_BlackMarketPopup_Npc_Name", "GameUI_BlackMarketPopup_Npc_Title",
-				() => GameData.Text("GameUI_BlackMarketPopup_Npc_Dialogue"));
+			b.Dialogue(popup.content.Find("Dialogue With Title"), popup);
 			bool first = true;
 			for (int i = 0; i < popup.slots.Count; i++) {
 				var slot = popup.slots[i];
@@ -52,42 +51,42 @@ namespace ATSAccessibility.Screens.Economy {
 					.WithValue(() => popup.amberSpentSlot.good.amount.ToString())
 					.WithDetails(Details.Of(() => popup.amberSpentSlot.good));
 			Reroll(b, popup);
-			MoveButton.Add(b, popup.moveButton);
-			SpecialBuilding.Close(b, popup.closeButton);
+			b.Move(popup.moveButton);
+			b.Close(popup.closeButton);
 		}
 
 		// ---- the offers ----
 
 		private static void Offer(GraphBuilder b, BlackMarketPopup popup, BlackMarketOfferSlot slot, ControlId id, string key) {
 			var offer = slot.offer;
-			b.BeginGroup(id, GraphNodes.Group(() => SpecialBuilding.Name(offer.good))
+			b.BeginGroup(id, GraphNodes.Group(() => Spoken.GoodName(offer.good))
 				.WithValue(() => offer.good.amount.ToString())
-				.WithValue(() => SpecialBuilding.Price(offer.buyPrice))
+				.WithValue(() => Spoken.Good(offer.buyPrice))
 				.WithValue(() => Rating(offer.buyRating))
-				.WithValue(() => Loc.T("economy.blackmarket.on_credit", new { price = SpecialBuilding.Price(offer.creditPrice) }))
+				.WithValue(() => Loc.T("economy.blackmarket.on_credit", new { price = Spoken.Good(offer.creditPrice) }))
 				.WithValue(() => Interest(offer.creditRating))
 				// Counts down by itself, so it is not a live part.
 				.WithValue(() => Loc.T("economy.blackmarket.time_left", new { time = TimeLeft(popup, offer) }), live: false)
 				.WithDetails(Details.Of(() => offer.good)));
 
 			var buy = ControlNodes.Button(slot.buyButton, () => GameData.Text("GameUI_BlackMarketPopup_Offer_Buy"))
-				.WithValue(() => SpecialBuilding.Price(offer.buyPrice))
+				.WithValue(() => Spoken.Good(offer.buyPrice))
 				.WithValue(() => Rating(offer.buyRating));
 			buy.OnActivate = () => {
-				if (SpecialBuilding.Press(slot.buyButton, () => slot.CanBuy() ? null : SpecialBuilding.NotEnough(offer.buyPrice)))
-					Tts.Speak(Loc.T("economy.blackmarket.bought", new { good = SpecialBuilding.Price(offer.good) }), interrupt: true);
+				if (EconomyParts.Click(slot.buyButton, () => slot.CanBuy() ? null : EconomyParts.NotEnough(offer.buyPrice)))
+					Tts.Speak(Loc.T("economy.blackmarket.bought", new { good = Spoken.Good(offer.good) }), interrupt: true);
 			};
 			b.AddItem(ControlId.Referenced(offer, key + ":buy"), buy);
 
 			// When the loan is due and what happens if it is not paid is the game's tooltip on the
 			// button. It is the price of this way of buying, so it is read with the line.
 			var credit = ControlNodes.Button(slot.creditButton, () => GameData.Text("GameUI_BlackMarketPopup_Offer_CreditBuy"))
-				.WithValue(() => SpecialBuilding.Price(offer.creditPrice))
+				.WithValue(() => Spoken.Good(offer.creditPrice))
 				.WithValue(() => Interest(offer.creditRating))
 				.With(GraphNodes.TooltipPart(slot.GetCreditButtonTooltip));
 			credit.OnActivate = () => {
-				if (SpecialBuilding.Press(slot.creditButton))
-					Tts.Speak(Loc.T("economy.blackmarket.bought_credit", new { good = SpecialBuilding.Price(offer.good) }), interrupt: true);
+				if (EconomyParts.Click(slot.creditButton))
+					Tts.Speak(Loc.T("economy.blackmarket.bought_credit", new { good = Spoken.Good(offer.good) }), interrupt: true);
 			};
 			b.AddItem(ControlId.Referenced(offer, key + ":credit"), credit);
 			b.EndGroup();
@@ -128,10 +127,10 @@ namespace ATSAccessibility.Screens.Economy {
 				? Loc.T("economy.blackmarket.reroll_wait", new { time = GameData.MinSec(popup.GetTimeToRerollLeft()) })
 				: null;
 			b.Button(popup.rerollButton, () => GameData.Text("GameUI_ReputationRewardPopup_RerollButton"))
-				.WithValue(() => SpecialBuilding.Price(popup.rerollPrice.good))
+				.WithValue(() => Spoken.Good(popup.rerollPrice.good))
 				.WithValue(cooldown, live: false)
 				.OnActivate = () => {
-					if (SpecialBuilding.Press(popup.rerollButton, () => cooldown() ?? SpecialBuilding.NotEnough(popup.rerollPrice.good)))
+					if (EconomyParts.Click(popup.rerollButton, () => cooldown() ?? EconomyParts.NotEnough(popup.rerollPrice.good)))
 						Tts.Speak(Loc.T("economy.blackmarket.rerolled", new { offers = Offers(popup) }), interrupt: true);
 				};
 		}
@@ -139,51 +138,8 @@ namespace ATSAccessibility.Screens.Economy {
 		// The goods now on offer: what the reroll brought.
 		private static string Offers(BlackMarketPopup popup) {
 			var goods = new List<string>();
-			foreach (var offer in popup.blackMarket.state.offers) goods.Add(SpecialBuilding.Price(offer.good));
+			foreach (var offer in popup.blackMarket.state.offers) goods.Add(Spoken.Good(offer.good));
 			return string.Join(", ", goods);
 		}
-	}
-
-	/// <summary>What the black market, altar and forge windows share.</summary>
-	internal static class SpecialBuilding {
-		public static string Name(Good good) => MB.Settings.GetGood(good.name).displayName.Text;
-
-		/// <summary>"12 Amber".</summary>
-		public static string Price(Good good) => GameData.Amount(good.amount, Name(good));
-
-		/// <summary>Why a price is refused: "Not enough Amber". Null when the storage has it.</summary>
-		public static string NotEnough(Good price)
-			=> GameMB.StorageService.Main.IsAvailable(price) ? null : NotEnough(Name(price));
-
-		public static string NotEnough(string what) => Loc.T("economy.building.not_enough", new { what });
-
-		/// <summary>Click a control. When it cannot be used, say why, or "Unavailable" when
-		/// <paramref name="refusal"/> has no reason to give (a tutorial lock). Answers whether the
-		/// click was taken.</summary>
-		public static bool Press(Component control, Func<string> refusal = null) {
-			string why = ATSAccessibility.UI.Controls.Press.CanPress(control) ? null : refusal?.Invoke();
-			if (why != null) {
-				Tts.Speak(why, interrupt: true);
-				return false;
-			}
-			if (ATSAccessibility.UI.Controls.Press.Left(control)) return true;
-			ControlNodes.Refuse();
-			return false;
-		}
-
-		/// <summary>Who speaks in the window and what they say, as one line. The window has no
-		/// field for the name and title, so they are read by the game's own text keys. Space reads
-		/// the window's help icon, which is the child of its content the game calls "Info", where
-		/// there is one.</summary>
-		public static void Speaker(GraphBuilder b, Popup popup, string gameName, string gameTitle, Func<string> says) {
-			var node = b.Line("economy:building:speaker", () => Loc.T("economy.building.speaker",
-				new { name = GameData.Text(gameName), title = GameData.Text(gameTitle), text = says() }));
-			var info = popup.content.Find("Info");
-			if (info != null) node.WithDetails(Details.OfControl(info));
-		}
-
-		/// <summary>The window's close cross, which has no text of its own.</summary>
-		public static void Close(GraphBuilder b, Component button)
-			=> b.Button(button, () => ControlLabels.Of(button) ?? Loc.T("common.action.close"));
 	}
 }

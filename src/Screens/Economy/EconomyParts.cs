@@ -54,7 +54,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		/// <summary>Make Enter on a node click <paramref name="control"/> as <see cref="Click"/>
 		/// does, and say <paramref name="result"/> after a click that was taken.</summary>
-		public static NodeVtable Pressing(this NodeVtable node, Func<Component> control, Func<string> reason, Func<string> result = null) {
+		public static NodeVtable PressingOr(this NodeVtable node, Func<Component> control, Func<string> reason, Func<string> result = null) {
 			node.OnActivate = () => {
 				if (!Click(control(), reason)) return;
 				string said = result?.Invoke();
@@ -63,7 +63,7 @@ namespace ATSAccessibility.Screens.Economy {
 			return node;
 		}
 
-		public static NodeVtable Pressing(this NodeVtable node, Component control, Func<string> reason, Func<string> result = null)
-			=> node.Pressing(() => control, reason, result);
+		public static NodeVtable PressingOr(this NodeVtable node, Component control, Func<string> reason, Func<string> result = null)
+			=> node.PressingOr(() => control, reason, result);
 	}
 }

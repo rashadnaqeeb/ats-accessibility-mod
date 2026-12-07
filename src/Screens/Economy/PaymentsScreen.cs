@@ -34,17 +34,10 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => PaymentsStop;
 
 		protected override void Build(GraphBuilder b, PaymentsPopup popup) {
-			RecipesScreen.Windows(b, popup);
+			b.Windows(popup);
 
-			// The popup holds no reference to its speech bubble; these are the bubble's texts.
-			string words = GameData.Text("GameUI_PaymentsPopup_Dialogue_Text");
-			if (!GameData.IsMissing(words)) {
-				b.BeginStop("dialogue");
-				b.Line("economy:payments:dialogue", () => Loc.T("economy.payments.dialogue", new {
-					name = GameData.Text("GameUI_PaymentsPopup_Dialogue_Name"),
-					title = GameData.Text("GameUI_PaymentsPopup_Dialogue_Title"),
-					text = GameData.Text("GameUI_PaymentsPopup_Dialogue_Text") }));
-			}
+			b.BeginStop("dialogue");
+			b.Dialogue(popup, "Dialogue With Title");
 
 			b.BeginStop(PaymentsStop);
 			// Always there, under one id: where focus lands when the last payment goes.
@@ -55,7 +48,7 @@ namespace ATSAccessibility.Screens.Economy {
 				if (GraphBuilderControls.Shown(slot)) Payment(b, popup, slot);
 
 			b.BeginStop("buttons");
-			b.Button(popup.hideButton, () => ControlLabels.Of(popup.hideButton) ?? Loc.T("common.action.close"));
+			b.Close(popup.hideButton);
 		}
 
 		private static int Count(PaymentsPopup popup) {
