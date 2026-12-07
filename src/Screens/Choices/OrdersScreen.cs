@@ -34,7 +34,7 @@ namespace ATSAccessibility.Screens.Choices {
 		public override object InitialFocusStop => "orders";
 
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
-			b.Windows<Eremite.View.HUD.OrdersPopupButton>(popup);
+			b.Windows<Eremite.View.HUD.SimpleOrdersPopupButton>(popup);
 
 			b.BeginStop("orders");
 			foreach (var slot in popup.slots)
