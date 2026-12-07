@@ -23,7 +23,7 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		public static void Register() {
 			BuildingSections.For<WorkshopPanel>((sections, panel) => {
-				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
+				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add(BuildingSections.Ingredients, BuildingSections.Order.Ingredients, "buildings.section.ingredients",
 					b => ProductionSections.IngredientsStorage(b, panel.ingredientsPanel, panel.ingredientsPanel.slots), panel.ingredientsPanel);
 				sections.Add(BuildingSections.Storage, BuildingSections.Order.Storage, "buildings.section.storage", b => ProductionSections.Storage(b, panel.storagePanel), panel.storagePanel);
@@ -34,47 +34,47 @@ namespace ATSAccessibility.Screens.Buildings {
 			});
 
 			BuildingSections.For<BlightPostPanel>((sections, panel) => {
-				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
+				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add(BuildingSections.Ingredients, BuildingSections.Order.Ingredients, "buildings.section.ingredients",
 					b => ProductionSections.IngredientsStorage(b, panel.ingredientsPanel, panel.ingredientsPanel.slots), panel.ingredientsPanel);
 				sections.Add(Fuel, BuildingSections.Order.Storage, "buildings.section.fuel", b => ProductionSections.BlightFuel(b, panel.fuelPanel), panel.fuelPanel);
 			});
 
 			BuildingSections.For<CampPanel>((sections, panel) => {
-				sections.Add(Mode, BuildingSections.Order.Recipes, "buildings.section.mode", b => CampModes(b, panel), Parent(panel.noneButton));
+				sections.Add(Mode, BuildingSections.Order.Recipes, "buildings.section.mode", b => CampModes(b, panel), BuildingNodes.Parent(panel.noneButton));
 				sections.Add(BuildingSections.Storage, BuildingSections.Order.Storage, "buildings.section.storage", b => ProductionSections.Storage(b, panel.storagePanel), panel.storagePanel);
 			});
 
 			BuildingSections.For<FarmPanel>((sections, panel) => {
-				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
-				sections.Add(Fields, BuildingSections.Order.Recipes + 50, "buildings.section.fields", b => FarmFields(b, panel), Parent(panel.fieldsText));
+				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
+				sections.Add(Fields, BuildingSections.Order.Recipes + 50, "buildings.section.fields", b => FarmFields(b, panel), BuildingNodes.Parent(panel.fieldsText));
 				sections.Add(BuildingSections.Storage, BuildingSections.Order.Storage, "buildings.section.storage", b => ProductionSections.Storage(b, panel.storagePanel), panel.storagePanel);
 			});
 
 			BuildingSections.For<GathererHutPanel>((sections, panel) => {
-				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
+				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add(BuildingSections.Storage, BuildingSections.Order.Storage, "buildings.section.storage", b => ProductionSections.Storage(b, panel.storagePanel), panel.storagePanel);
 			});
 
 			BuildingSections.For<CollectorPanel>((sections, panel) => {
-				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
+				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add(BuildingSections.Storage, BuildingSections.Order.Storage, "buildings.section.storage", b => ProductionSections.Storage(b, panel.storagePanel), panel.storagePanel);
 			});
 
 			BuildingSections.For<MinePanel>((sections, panel) => {
-				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
+				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes", b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add(BuildingSections.Storage, BuildingSections.Order.Storage, "buildings.section.storage", b => ProductionSections.Storage(b, panel.storagePanel), panel.storagePanel);
 			});
 
 			BuildingSections.For<ExtractorPanel>((sections, panel) =>
 				sections.Add(Water, BuildingSections.Order.Recipes, "buildings.section.water",
 					b => ProductionSections.Water(b, () => panel.current != null ? panel.current.GetWaterType() : null,
-						panel.waterCounter, panel.timeCounter, panel.tankBar, panel.waterTrigger), Parent(panel.tankBar)));
+						panel.waterCounter, panel.timeCounter, panel.tankBar, panel.waterTrigger), BuildingNodes.Parent(panel.tankBar)));
 
 			BuildingSections.For<RainCatcherPanel>((sections, panel) =>
 				sections.Add(Water, BuildingSections.Order.Recipes, "buildings.section.water",
 					b => ProductionSections.Water(b, () => panel.current != null ? panel.current.GetCurrentWaterType() : null,
-						panel.waterCounter, panel.timeCounter, panel.tankBar, panel.waterTrigger), Parent(panel.tankBar)));
+						panel.waterCounter, panel.timeCounter, panel.tankBar, panel.waterTrigger), BuildingNodes.Parent(panel.tankBar)));
 
 			// A decoration: the effects it has while it stands.
 			BuildingSections.For<DecorationPanel>((sections, panel) =>
@@ -83,8 +83,6 @@ namespace ATSAccessibility.Screens.Buildings {
 					foreach (var slot in panel.activeEffects) CommonSections.Effect(b, slot);
 				}, panel.activeEffectsParent != null ? panel.activeEffectsParent.transform : null));
 		}
-
-		private static UnityEngine.Component Parent(UnityEngine.Component part) => part != null ? part.transform.parent : null;
 
 		// A woodcutters' camp: which trees it may cut. One of the five is picked. With Shift held
 		// (or Backspace) the game sets the mode on every camp.

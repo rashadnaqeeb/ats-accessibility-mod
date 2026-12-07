@@ -40,9 +40,9 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			BuildingSections.For<InstitutionPanel>((sections, panel) => {
 				sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
 				sections.Add("services", BuildingSections.Order.Recipes, "buildingsservice.section.services",
-					b => { foreach (var slot in panel.recipesSlots) Service(b, slot); }, RecipeSections.PanelOf(panel.recipesSlots));
+					b => { foreach (var slot in panel.recipesSlots) Service(b, slot); }, BuildingNodes.PanelOf(panel.recipesSlots));
 				sections.Add("passive", BuildingSections.Order.Recipes + 50, "buildings.section.active_effects",
-					b => { foreach (var slot in panel.activeEffectsSlots) WorkerEffect(b, slot); }, PanelOf(panel.activeEffectsSlots));
+					b => { foreach (var slot in panel.activeEffectsSlots) WorkerEffect(b, slot); }, BuildingNodes.PanelOf(panel.activeEffectsSlots));
 				sections.Add(BuildingSections.Ingredients, BuildingSections.Order.Ingredients, "buildings.section.ingredients",
 					b => ProductionSections.IngredientsStorage(b, panel.storagePanel, panel.storagePanel.slots), panel.storagePanel);
 			});
@@ -50,23 +50,17 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			BuildingSections.For<PoroPanel>((sections, panel) => {
 				sections.Add("happiness", BuildingSections.Order.Recipes + 20, "buildingsservice.section.happiness", b => Happiness(b, panel.happinessPanel), panel.happinessPanel);
 				sections.Add("needs", BuildingSections.Order.Recipes, "buildingsservice.section.needs",
-					b => { foreach (var slot in panel.needsSlots) PoroNeed(b, slot); }, PanelOf(panel.needsSlots));
+					b => { foreach (var slot in panel.needsSlots) PoroNeed(b, slot); }, BuildingNodes.PanelOf(panel.needsSlots));
 				sections.Add("product", BuildingSections.Order.Storage, "buildings.section.storage", b => PoroProduct(b, panel.productPanel), panel.productPanel);
 			});
 
 			BuildingSections.For<FishingHutPanel>((sections, panel) => {
 				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes",
-					b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
+					b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add("bait", BuildingSections.Order.Recipes + 40, "buildingsservice.section.bait", b => Bait(b, panel.baitPanel), panel.baitPanel);
 				sections.Add("lakes", BuildingSections.Order.Recipes + 20, null, b => Lakes(b, panel.nearbyLakesPanel));
 			});
 		}
-
-		private static Component Parent(Component part) => part != null ? part.transform.parent : null;
-
-		// The box that holds a list of slots (it carries the header the section is named by).
-		private static Component PanelOf<T>(IList<T> slots) where T : Component
-			=> slots == null || slots.Count == 0 ? null : Parent(Parent(slots[0]));
 
 		/// <summary>What the game explains about a part of a panel when the mouse is over its
 		/// background. The prefabs keep it as a child with no field pointing at it, so it is found
@@ -112,10 +106,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		private static string Resident(HouseResidentButton slot) {
 			if (slot.isLocked) return Loc.T("buildingsservice.house.locked");
-			var villager = slot.villager;
-			if (villager == null) return Loc.T("buildings.empty");
-			string race = villager.raceModel != null ? villager.raceModel.displayName.Text : null;
-			return Spoken.Join(Details.NameOf(villager), race);
+			return slot.villager != null ? CommonSections.VillagerName(slot.villager) : Loc.T("buildings.empty");
 		}
 
 		private static Eremite.Buildings.BuildingModel Workplace(Villager villager)
@@ -223,7 +214,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// bars themselves slide to it).
 		private static void Happiness(GraphBuilder b, PoroHappinessPanel panel) {
 			if (!GraphBuilderControls.Shown(panel) || panel.poro == null) return;
-			b.Line(panel, "level", () => Percent(panel.poro.state.happiness)).WithDetails(Help(Parent(panel)));
+			b.Line(panel, "level", () => Percent(panel.poro.state.happiness)).WithDetails(Help(BuildingNodes.Parent(panel)));
 			foreach (var effect in panel.slots) {
 				if (!GraphBuilderControls.Shown(effect)) continue;
 				var slot = effect;

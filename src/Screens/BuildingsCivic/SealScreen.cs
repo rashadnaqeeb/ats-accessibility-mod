@@ -5,11 +5,9 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
-using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite.Buildings;
 using Eremite.Buildings.UI.Seals;
 using Eremite.View.HUD;
-using Eremite.View.HUD.Orders;
 
 namespace ATSAccessibility.Screens.BuildingsCivic {
 	/// <summary>
@@ -51,7 +49,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			if (reward != null) Effect(b, reward.slot, () => Heading(popup, "RewardPanel/Header"));
 			var threat = popup.content.GetComponentInChildren<SealEffectsPanel>(true);
 			if (threat != null)
-				Effect(b, threat.slot, () => Trim(threat.headerText.text))
+				Effect(b, threat.slot, () => TextUtil.WithoutColon(threat.headerText.text))
 					// Not live: it ticks.
 					.WithValue(() => GraphBuilderControls.Shown(threat.timerText)
 						? threat.timerText.text : null, live: false);
@@ -60,14 +58,12 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			b.Close(popup.hideButton);
 		}
 
-		// A heading of the popup that no field holds, by its place under the content object.
+		// A heading of the popup that no field holds, by its place under the content object. The
+		// line that uses it adds its own colon.
 		private static string Heading(SealPanel popup, string path) {
 			var text = PopupScreens.Header(popup, path);
-			return text != null ? Trim(text.text) : null;
+			return text != null ? TextUtil.WithoutColon(text.text) : null;
 		}
-
-		// A heading without the colon the game ends some with: the line adds its own.
-		private static string Trim(string heading) => heading != null ? heading.TrimEnd(' ', '\u00a0', ':', '\uff1a') : null;
 
 		private static int Number(Seal seal, SealKitState kit) => Array.IndexOf(seal.state.kits, kit) + 1;
 
@@ -119,7 +115,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			};
 
 			b.BeginGroup(PartId(slot), node);
-			foreach (var objective in slot.objectivesSlots) Objective(b, objective);
+			foreach (var objective in slot.objectivesSlots) CommonSections.Objective(b, objective);
 			b.Toggle(slot.trackToggle, () => Loc.T("choices.orders.track"));
 			b.EndGroup();
 		}
@@ -130,13 +126,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			return seal.IsSealCompleted()
 				? Loc.T("buildingscivic.seal.finished", new { name })
 				: Loc.T("buildingscivic.seal.delivered", new { name, reward = Spoken.Effect(seal.GetModelFor(kit).reward) });
-		}
-
-		private static void Objective(GraphBuilder b, ObjectiveSlot slot) {
-			if (!GraphBuilderControls.Shown(slot) || slot.logic == null) return;
-			b.Line(slot.state, "objective", () => OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)))
-				.WithValue(() => GraphBuilderControls.Shown(slot.warningMarker) ? slot.logic.GetWarningText() : null)
-				.WithDetails(Details.Of<object>(() => new OrderObjective(slot.logic, slot.state)));
 		}
 
 		// ---- the reward and the threat ----
