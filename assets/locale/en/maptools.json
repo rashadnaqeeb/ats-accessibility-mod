@@ -72,6 +72,7 @@
 
 	"maptools.destroy.nothing": "Nothing to remove",
 	"maptools.destroy.cannot": "Cannot destroy {name}",
+	"maptools.destroy.removed": "{name} removed",
 	"maptools.destroy.trees": "Cannot remove trees",
 
 	"_maptools.trees": "Marking trees for cutting.",

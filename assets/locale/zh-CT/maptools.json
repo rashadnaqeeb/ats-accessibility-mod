@@ -26,6 +26,7 @@
   "maptools.move.cancelled": "搬遷已取消",
   "maptools.destroy.nothing": "沒有可移除的東西",
   "maptools.destroy.cannot": "無法摧毀 {name}",
+  "maptools.destroy.removed": "{name} 已移除",
   "maptools.destroy.trees": "無法移除樹木",
   "maptools.trees.none": "這裡沒有樹",
   "maptools.trees.marked.one": "已標記",

@@ -66,6 +66,8 @@ namespace ATSAccessibility.Map.Tools {
 				return;
 			}
 			var current = SettlementMap.Modes.Current as GameMode;
+			// The pointer is the cursor only for as long as a mode of ours drives the game.
+			if (current == null && GamePointer.Held) GamePointer.Release();
 			current?.Watch();
 
 			var game = GameMB.ModeService;
@@ -105,14 +107,31 @@ namespace ATSAccessibility.Map.Tools {
 			if (!GameMB.ConstructionService.CanConstruct(model)) return false;
 			// Before the game makes its building, so that it starts on the cursor's tile.
 			if (!GamePointer.Hold()) return false;
-			GameMB.GameBlackboardService.BuildingConstructionRequested.OnNext(model);
-			Tick();
-			if (SettlementMap.Modes.Current is PlacementMode) return true;
-			GamePointer.Release();
-			return false;
+			try {
+				GameMB.GameBlackboardService.BuildingConstructionRequested.OnNext(model);
+				Tick();
+			} finally {
+				if (!(SettlementMap.Modes.Current is GameMode)) GamePointer.Release();
+			}
+			return SettlementMap.Modes.Current is PlacementMode;
 		}
 
 		// ---- keys on the building under the cursor ----
+
+		// The game takes no map input while its input is locked (a tutorial step, a cutscene).
+		private static bool Locked() {
+			if (!Eremite.MB.InputService.IsLocked()) return false;
+			UI.Controls.ControlNodes.Refuse();
+			return true;
+		}
+
+		// The game's own hotkeys for a building under the mouse work only in its idle mode
+		// (BuildingsInputController.ShouldIgnoreInput).
+		private static bool Busy() {
+			if (GameMB.ModeService.Idle.Value) return Locked();
+			UI.Controls.ControlNodes.Refuse();
+			return true;
+		}
 
 		private static Building BuildingHere(bool sayNone = true) {
 			var tile = SettlementMap.Cursor.Tile;
@@ -125,10 +144,10 @@ namespace ATSAccessibility.Map.Tools {
 		// M. BuildingsInputController.TryToMove: movable and affordable, else the failed sound;
 		// then a BuildingMover, which pays, lifts the building and enters the game's moving mode.
 		private static void MoveHere() {
+			if (Busy()) return;
 			var building = BuildingHere();
 			if (building == null) return;
 			var construction = GameMB.ConstructionService;
-			if (GameMB.ModeService.BuildingMovingMode.Value) return;
 			if (!construction.CanBeMoved(building)) {
 				Eremite.MB.SoundsManager.PlayFailedSound();
 				MapToolsRegistration.Say(Loc.T("maptools.move.cannot", new { name = building.DisplayName }));
@@ -143,9 +162,12 @@ namespace ATSAccessibility.Map.Tools {
 			// The copy starts on the cursor, which may be any tile of the building: from its corner.
 			SettlementMap.Cursor.JumpTo(building.Field, announce: false);
 			GamePointer.Sync();
-			new BuildingMover().MoveBuilding(building);
-			Tick();
-			if (!(SettlementMap.Modes.Current is MoveMode)) GamePointer.Release();
+			try {
+				new BuildingMover().MoveBuilding(building);
+				Tick();
+			} finally {
+				if (!(SettlementMap.Modes.Current is GameMode)) GamePointer.Release();
+			}
 		}
 
 		/// <summary>Turn a building a quarter, with the game's sound. Clockwise is the old mod's
@@ -159,6 +181,7 @@ namespace ATSAccessibility.Map.Tools {
 		// own test of the turned footprint, then BuildingMover's rotate in place (off the grid,
 		// turn, back on the grid, with the move events around it).
 		private static void RotateHere(bool clockwise) {
+			if (Busy()) return;
 			var building = BuildingHere();
 			if (building == null) return;
 			int rotation = (building.Rotation + (clockwise ? 3 : 1)) % 4;
@@ -178,6 +201,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		// F. BuildingsInputController.TryToMirror.
 		private static void MirrorHere() {
+			if (Busy()) return;
 			var building = BuildingHere();
 			if (building == null) return;
 			var model = building.BuildingModel;
@@ -212,23 +236,33 @@ namespace ATSAccessibility.Map.Tools {
 		// kind has its own handler, which asks with the game's own confirmation popup (unless the
 		// building needs none), plays the game's sound and refunds as the game does.
 		private static void DestroyHere() {
+			if (Locked()) return;
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
 			if (tile.Hidden || tile.Object == null) {
 				MapToolsRegistration.Say(Loc.T("maptools.destroy.nothing"));
 				return;
 			}
+			string name = TileReadout.ObjectText(tile);
 			switch (tile.Object) {
-				case Building building:
-					if (!building.CanBeDestroyed()) MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name = building.DisplayName }));
+				case Building building: {
+					name = building.DisplayName;
+					// What a click needs before the removal tool acts on it (GameInputService.PickTarget).
+					if (!building.CanBePicked()) { UI.Controls.ControlNodes.Refuse(); return; }
+					if (!building.CanBeDestroyed()) MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name }));
 					building.DestroyBuilding(); // plays the failed sound itself when it refuses
+					// A building that needs no confirmation is gone already: say so. Otherwise the
+					// game's popup is up and speaks for itself.
+					if (building.IsRemoved.Value) MapToolsRegistration.Say(Loc.T("maptools.destroy.removed", new { name }));
 					break;
-				case ResourceDeposit deposit when deposit.State.isAvailable: deposit.RemoveManually(); break;
-				case Lake lake when lake.State.isAvailable: lake.RemoveManually(); break;
-				case Spring spring when spring.State.isAvailable: spring.RemoveManually(); break;
+				}
+				// The nodes' own tests for a click (their ShouldIgnoreClick and ShouldDepleteOnPick).
+				case ResourceDeposit deposit when deposit.State.isAvailable && !deposit.ShouldIgnoreClick(): deposit.RemoveManually(); break;
+				case Lake lake when lake.State.isAvailable && !lake.ShouldIgnoreClick(): lake.RemoveManually(); break;
+				case Spring spring when spring.State.isAvailable && !spring.ShouldIgnoreClick(): spring.RemoveManually(); break;
 				case NaturalResource _: MapToolsRegistration.Say(Loc.T("maptools.destroy.trees")); break;
 				default:
-					MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name = TileReadout.ObjectText(tile) }));
+					MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name }));
 					break;
 			}
 		}

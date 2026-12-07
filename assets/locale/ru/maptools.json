@@ -26,6 +26,7 @@
   "maptools.move.cancelled": "Перемещение отменено",
   "maptools.destroy.nothing": "Нечего удалять",
   "maptools.destroy.cannot": "Невозможно уничтожить {name}",
+  "maptools.destroy.removed": "{name} удалено",
   "maptools.destroy.trees": "Невозможно удалить деревья",
   "maptools.trees.none": "Здесь нет дерева",
   "maptools.trees.marked.one": "Помечено",

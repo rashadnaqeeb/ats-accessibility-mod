@@ -26,6 +26,7 @@
   "maptools.move.cancelled": "Verschieben abgebrochen",
   "maptools.destroy.nothing": "Nichts zu entfernen",
   "maptools.destroy.cannot": "{name} kann nicht zerstört werden",
+  "maptools.destroy.removed": "{name} entfernt",
   "maptools.destroy.trees": "Bäume können nicht entfernt werden",
   "maptools.trees.none": "Hier kein Baum",
   "maptools.trees.marked.one": "Markiert",

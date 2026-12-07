@@ -15,9 +15,6 @@ namespace ATSAccessibility.Map.Tools {
 	/// key of the mod's), and ends it when the game's mode turns off.
 	/// </summary>
 	internal abstract class GameMode: MapMode {
-		/// <summary>True once the game has left its mode by itself.</summary>
-		protected bool GameEnded { get; private set; }
-
 		/// <summary>Whether the game's mode this stands for is on.</summary>
 		public abstract bool GameOn { get; }
 
@@ -36,10 +33,7 @@ namespace ATSAccessibility.Map.Tools {
 		protected abstract void Place(bool finish);
 
 		/// <summary>Called by <see cref="BuildTools"/> when the game's mode has turned off.</summary>
-		public void EndedByGame() {
-			GameEnded = true;
-			SettlementMap.Modes.Leave(this);
-		}
+		public void EndedByGame() => SettlementMap.Modes.Leave(this);
 
 		public override void OnEnter() {
 			if (!GamePointer.Hold()) throw new System.InvalidOperationException("the game's pointer is not available");

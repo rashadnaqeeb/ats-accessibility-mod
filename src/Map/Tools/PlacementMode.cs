@@ -137,6 +137,12 @@ namespace ATSAccessibility.Map.Tools {
 			if (_model != null && !GameMB.ConstructionService.CanConstruct(_model))
 				line = line + ". " + Loc.T("maptools.place.maxReached", new { name = _model.displayName.Text });
 			MapToolsRegistration.Say(line);
+			GoOn();
+		}
+
+		// After the game has dealt with a placement: leave when Enter asked for that, else keep
+		// placing.
+		private void GoOn() {
 			if (_finish) {
 				_finish = false;
 				_expected = true;
@@ -188,7 +194,15 @@ namespace ATSAccessibility.Map.Tools {
 			} else {
 				tiles = group.planner.GetPositions();
 				int frame = Time.frameCount;
-				bool settled = frame >= _movedFrame + 6 && frame > _layFrame && Same(tiles, _lastPath);
+				var cursor = SettlementMap.Cursor.Position;
+				var anchor = _anchor.Value;
+				// The planner keeps its last path until the next one arrives, so the path must be
+				// the one asked for: from the start to the cursor. A start or an end that cannot be
+				// walked gives a path to the nearest tile that can; that one is taken after a wait.
+				bool exact = anchor == cursor
+					|| (tiles.Count > 0 && tiles[0] == anchor && tiles[tiles.Count - 1] == cursor);
+				int since = frame - Mathf.Max(_movedFrame, _layFrame);
+				bool settled = frame > _layFrame && Same(tiles, _lastPath) && (exact ? since >= 1 : since >= 30);
 				_lastPath = tiles;
 				if (!settled && frame < _layFrame + 120) return;
 			}
@@ -204,6 +218,7 @@ namespace ATSAccessibility.Map.Tools {
 				_finish = false;
 				Eremite.MB.SoundsManager.PlayFailedSound();
 				MapToolsRegistration.Say(Loc.T("maptools.place.none"));
+				GoOn(); // the game counts an empty drag as done too
 				return;
 			}
 			Done(Loc.T(count == 1 ? "maptools.place.placed" : "maptools.place.placedMany", new { name, count }));

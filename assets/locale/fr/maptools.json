@@ -26,6 +26,7 @@
   "maptools.move.cancelled": "Déplacement annulé",
   "maptools.destroy.nothing": "Rien à supprimer",
   "maptools.destroy.cannot": "Impossible de détruire {name}",
+  "maptools.destroy.removed": "{name} supprimé",
   "maptools.destroy.trees": "Impossible de supprimer les arbres",
   "maptools.trees.none": "Aucun arbre ici",
   "maptools.trees.marked.one": "Marqué",

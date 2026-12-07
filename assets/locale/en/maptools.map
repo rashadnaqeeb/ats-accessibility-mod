@@ -93,3 +93,4 @@ maptools.bookmark.noneNumbered = handler.settlekey.no_bookmark_slot slot
 maptools.relic.highlighted = util.map_scanner.highlighted_group name
 maptools.panel.locked = common.locked
 maptools.panel.resolve = common.resolve
+maptools.destroy.removed = handler.buildmode.removed name

@@ -26,6 +26,7 @@
   "maptools.move.cancelled": "ยกเลิกการย้าย",
   "maptools.destroy.nothing": "ไม่มีอะไรให้ลบ",
   "maptools.destroy.cannot": "ทำลาย {name} ไม่ได้",
+  "maptools.destroy.removed": "รื้อ {name} แล้ว",
   "maptools.destroy.trees": "ลบต้นไม้ไม่ได้",
   "maptools.trees.none": "ไม่มีต้นไม้ที่นี่",
   "maptools.trees.marked.one": "ทำเครื่องหมายแล้ว",
