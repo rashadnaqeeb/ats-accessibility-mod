@@ -92,8 +92,14 @@ namespace ATSAccessibility.Screens.Meta {
 		public static void Reward(this GraphBuilder b, MetaRewardSlot slot)
 			=> b.Line(slot, () => Reward(slot.model)).WithDetails(Details.Of(() => slot.model));
 
+		/// <summary>"rewards: 6", for the shown slots of a reward popup. Null for none.</summary>
+		public static string Count(IEnumerable<MetaRewardSlot> slots) {
+			int count = slots.Count(GraphBuilderControls.Shown);
+			return count > 0 ? Loc.T("meta.rewards.count", new { count }) : null;
+		}
+
 		/// <summary>The slot of both reward popups that stands for new upgrades to buy: a picture.</summary>
-		public static void NewUpgrades(this GraphBuilder b, ProgressionSlot slot)
+		public static NodeVtable NewUpgrades(this GraphBuilder b, ProgressionSlot slot)
 			=> b.Line(slot, () => Loc.T("meta.rewards.upgrades")).WithDetails(Details.OfControl(slot));
 
 		/// <summary>The names of an upgrade's rewards: what the upgrade is, since the game shows an

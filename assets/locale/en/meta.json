@@ -41,6 +41,7 @@
 	"meta.cutscene.title": "Cutscene",
 	"meta.cutscene.skip": "Hold {key} to skip",
 	"meta.rewards.title": "Rewards",
+	"meta.rewards.count": "rewards: {count}",
 	"meta.rewards.upgrades": "New citadel upgrades",
 	"meta.deeds.title": "Deeds",
 	"meta.deeds.claimed": "Claimed {name}",
