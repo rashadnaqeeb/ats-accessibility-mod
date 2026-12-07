@@ -290,3 +290,19 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Owner: glade contents by their proper localised names, with plural rules. E1 builds a plural helper in `src/Localization`, a `plurals.json` table keyed by the game's model name (unknown names say "Name x3"), the checker support, and uses the same list in the fogged tile readout, the scanner and the details page. L1 then fills the other languages and converts the remaining count strings to the helper.
 - Owner, 2026-12-07: opening and closing the mod's own windows plays the game's popup open and close sounds. With M1: menu, settings, key rebinding, help, scanner category editor; not the details reader or small choice lists. This is the one allowed sound call in screens.
 - Owner: key help moves from F12 to the question mark (Shift+Slash); F12 unbound. With M1. D1: name it so in the README and tutorial.
+- W2 merged 2026-12-07: all 14 popups, the city and the ironman ending, run by T1. The level-up race is proven gone in the real flow (three levels over the result screen, key mashing, rewards plus Royal Resupply on arriving at the world map, more experience while the popup is open): nothing stuck, silent or closed by itself. Case 5, the first world tour, is in E2's test.
+  - Not tested: embarkation perks and hand-picked mysteries in training expeditions.
+  - The game's own: leaving the result screen early skips the last level-up popup (the level counts); rewards granted while the popup fills leave a wrong level on it; under CrossOver a deleted profile stays in the list (IOException).
+  - Open with K1: refilling the open rewards popup says "Map" first. Settle W2 when K1 has it.
+- K1 b8ae11e merged (rewards refills no longer say "Map"); T1 check queued.
+- K1 cd11ea2 merged (`Press.Usable`). The settled owners' screens (trader, payments, trade routes, recipes, service buildings, build stop, glade events) were moved onto it here; not heard in the game yet, K1's queued run and the next smoke test cover it.
+- S2 and X1 key change merged (passed by T1); both settled.
+- E2 merged and settled 2026-12-07: encyclopedia, tutorial texts with keyboard hints, intro; the scripted parts of tutorials 1 to 4 and the world tour to the embark screen passed, including the rewards popup in the world tour. Shift+F1 repeats the instruction. No tutorial has been played to its end by keys alone: R3 does that. Every view in `docs/coverage.md` is now covered.
+  - Passed to K3: "Map" before "You Lost" on Skip Tutorial; after "Choose any map tile" the map is not named.
+- Before wave 5 starts: E1 (glade reveal, plurals), M1 (window sounds, question mark), K1 and K3 (small rechecks).
+- K1 cd11ea2 passed by T1; K1 settled (still keeper of the UI core: message it).
+- Wave 5 started 2026-12-07, all on Opus:
+  - R1 Parity review, branch `rewrite-r1`, fixes small gaps itself, full list in `~/ats-rig/parity.md`: `mcp:launch:f436cef25047bda5cce343e73612f4698072c698b35ad4f4c033d8e0c17966f7`.
+  - R2 Rules audit, branch `rewrite-r2`, fixes clear faults itself: `mcp:launch:a755236ca19646f5d3476eae4f23174d00b8b6ab351f96f3c4818e132b9829ab`.
+  - R3 Play-through by T1 with a fresh context: after the smoke test, E1 and M1. Tutorial 1 to its end, a full settlement, the world map and the level-up flow, by keys and speech only.
+  - T1 smoke test of 34c9b2e sent at priority; on a pass, refresh the owner's real copy.

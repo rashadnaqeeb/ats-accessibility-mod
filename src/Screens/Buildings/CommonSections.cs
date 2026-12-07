@@ -121,7 +121,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					new NodeAnnouncement(() => WorkerName(worker.actor), live: true, kind: AnnouncementKinds.Label),
 					GraphNodes.ValuePart(() => WorkerDoing(worker.actor), live: false),
 					GraphNodes.ValuePart(() => WorkerGood(worker), live: false),
-					GraphNodes.DisabledPart(() => Press.CanPress(worker.button)),
+					GraphNodes.DisabledPart(() => Press.Usable(worker.button)),
 				};
 				if (worker.actor is Villager) node.WithDetails(Details.Of(() => worker.actor));
 				else node.WithDetails(Details.OfControl(worker));

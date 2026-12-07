@@ -1,12 +1,14 @@
 using Eremite;
+using UnityEngine.InputSystem;
 using Eremite.Buildings;
 using Eremite.MapObjects;
 
 namespace ATSAccessibility.Map.Tools {
 	/// <summary>
-	/// The brackets on a construction site, a resource deposit or a lake: raise or lower its
-	/// priority, as the plus and minus buttons of the game's priority widget do. With Shift, the
-	/// same change for every one of that kind, as the game does when its "more" modifier is held.
+	/// Minus and Equals (and the numpad's minus and plus) on a construction site, a resource
+	/// deposit or a lake: lower or raise its priority one step, as the minus and plus buttons of the
+	/// game's priority widget do. Ctrl goes straight to the lowest or highest. Shift makes the same
+	/// change for every one of that kind, as the game does when its "more" modifier is held.
 	///
 	/// A map shortcut with no panel open, so it calls the services the widget calls
 	/// (<c>BasePriorityPanel.OnPlusClicked</c> / <c>OnMinusClicked</c>, then
@@ -18,13 +20,34 @@ namespace ATSAccessibility.Map.Tools {
 		private const int Lowest = -5;
 		private const int Highest = 5;
 
-		/// <summary>Change the priority of what is on the tile by <paramref name="delta"/>, and
-		/// speak the result. False when the tile holds nothing with a priority.</summary>
-		public static bool TryAdjust(TileInfo tile, int delta, bool all) {
+		public static void RegisterInput() {
+			Bind("lower", -1, false, false, Key.Minus, Key.NumpadMinus);
+			Bind("raise", +1, false, false, Key.Equals, Key.NumpadPlus);
+			Bind("lowerAll", -1, false, true, Key.Minus, Key.NumpadMinus);
+			Bind("raiseAll", +1, false, true, Key.Equals, Key.NumpadPlus);
+			Bind("lowest", -1, true, false, Key.Minus, Key.NumpadMinus);
+			Bind("highest", +1, true, false, Key.Equals, Key.NumpadPlus);
+			Bind("lowestAll", -1, true, true, Key.Minus, Key.NumpadMinus);
+			Bind("highestAll", +1, true, true, Key.Equals, Key.NumpadPlus);
+		}
+
+		// loc-used: maptools.bind.priority.*
+		private static void Bind(string name, int direction, bool extreme, bool all, Key key, Key numpad) {
+			SettlementMap.Keys.Register("settlement.tools.priority." + name, "maptools.bind.priority." + name, () => {
+				var tile = SettlementMap.Cursor.Tile;
+				if (tile != null && !TryAdjust(tile, direction, all, extreme))
+					MapToolsRegistration.Say(Loc.T("maptools.priority.none"));
+			}).AddBinding(key, ctrl: extreme, shift: all).AddBinding(numpad, ctrl: extreme, shift: all);
+		}
+
+		/// <summary>Change the priority of what is on the tile one step in <paramref name="delta"/>'s
+		/// direction, or with <paramref name="extreme"/> to that end of the range, and speak the
+		/// result. False when the tile holds nothing with a priority.</summary>
+		public static bool TryAdjust(TileInfo tile, int delta, bool all, bool extreme) {
 			if (tile == null || tile.Hidden) return false;
 			if (tile.Deposit != null) {
 				var deposit = tile.Deposit;
-				Adjust(deposit.State.prio, delta, all, deposit.Model.displayName.Text, value => {
+				Adjust(deposit.State.prio, delta, all, extreme, deposit.Model.displayName.Text, value => {
 					// DepositPriorityPanel.ChangePriority
 					if (all) GameMB.DepositsService.ChangeGlobalPriorityTo(deposit, value);
 					else GameMB.DepositsService.ChangePriorityTo(deposit, value);
@@ -33,7 +56,7 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			if (tile.Lake != null) {
 				var lake = tile.Lake;
-				Adjust(lake.State.prio, delta, all, lake.Model.displayName.Text, value => {
+				Adjust(lake.State.prio, delta, all, extreme, lake.Model.displayName.Text, value => {
 					// LakePriorityPanel.ChangePriority
 					if (all) GameMB.LakesService.ChangeGlobalPriorityTo(lake, value);
 					else GameMB.LakesService.ChangePriorityTo(lake, value);
@@ -42,7 +65,7 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			var building = tile.Building;
 			if (building != null && !building.IsFinished()) {
-				Adjust(building.BuildingState.constructionPriority, delta, all, building.DisplayName, value => {
+				Adjust(building.BuildingState.constructionPriority, delta, all, extreme, building.DisplayName, value => {
 					// ConstructionPriorityPanel.ChangePriority
 					if (all) GameMB.BuildingsService.ChangeGlobalPriorityTo(building, value);
 					else GameMB.BuildingsService.ChangePriorityTo(building, value);
@@ -53,10 +76,12 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		// BasePriorityPanel.ChangePrio: the new value is the object's own priority plus or minus one,
-		// and nothing happens past the ends, where the widget's button is disabled.
-		private static void Adjust(int current, int delta, bool all, string name, System.Action<int> change) {
-			int value = current + delta;
-			if (value < Lowest || value > Highest) {
+		// and nothing happens past the ends, where the widget's button is disabled. The way to an end
+		// is the same calls with that end's value. For every one of the kind, the end is set even
+		// when this one is there already: the others may not be.
+		private static void Adjust(int current, int delta, bool all, bool extreme, string name, System.Action<int> change) {
+			int value = extreme ? (delta > 0 ? Highest : Lowest) : current + delta;
+			if (value < Lowest || value > Highest || (value == current && !all)) {
 				MapToolsRegistration.Say(Loc.T(delta > 0 ? "maptools.priority.maximum" : "maptools.priority.minimum"));
 				return;
 			}

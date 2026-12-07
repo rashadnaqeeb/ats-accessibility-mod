@@ -138,7 +138,7 @@ namespace ATSAccessibility.Screens.Economy {
 			var model = MB.Settings.GetGood(state.good.name);
 			Func<string> blocked = () => Find(popup, state)?.GetOfferBlockedReasons();
 
-			var header = GraphNodes.Button(() => Describe(Find(popup, state)), null, () => Press.CanPress(Find(popup, state)?.button))
+			var header = GraphNodes.Button(() => Describe(Find(popup, state)), null, () => Press.Usable(Find(popup, state)?.button))
 				.PressingOr(() => Find(popup, state)?.button, blocked, () => GameData.Text("GameUI_TradeRoutesPopup_InProgress"));
 			header.With(GraphNodes.TooltipPart(blocked)).WithDetails(Details.Of(model));
 			header.LandGroup = "offers";

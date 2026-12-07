@@ -26,11 +26,10 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public override void Build(GraphBuilder b) {
 			var favorites = _scanner.Favorites;
-			// One category per key: when both exist the button is disabled.
 			b.AddItem(ControlId.Structural("scanner:custom:add"), GraphNodes.Button(() => Loc.T("scanner.custom.add"), () => {
 				int id = favorites.Add();
 				PushChild(new ScanCustomEditScreen(_scanner, id));
-			}, enabled: () => favorites.Groups.Count < MapScanner.MaxCustomCategories));
+			}));
 			foreach (var group in favorites.Groups) {
 				int id = group.Id;
 				b.AddItem(ControlId.Structural("scanner:custom:group:" + id), GraphNodes.Button(

@@ -17,7 +17,6 @@
 	"scanner.prompt.space": "space",
 
 
-	"scanner.custom.none": "no custom category {number}",
 	"scanner.custom.default_name": "Custom {number}",
 	"_scanner.custom.title": "{map} is Settlement or World map.",
 	"scanner.custom.title": "Custom scanner categories, {map}",
@@ -52,11 +51,6 @@
 	"scanner.bind.item.prev": "Scanner: previous item",
 	"scanner.bind.instance.next": "Scanner: next instance of the item",
 	"scanner.bind.instance.prev": "Scanner: previous instance of the item",
-	"scanner.bind.custom1.next": "Scanner: next entry in custom category 1",
-	"scanner.bind.custom1.prev": "Scanner: previous entry in custom category 1",
-	"scanner.bind.custom2.next": "Scanner: next entry in custom category 2",
-	"scanner.bind.custom2.prev": "Scanner: previous entry in custom category 2",
-	"scanner.bind.custom.edit": "Scanner: edit custom categories",
 	"scanner.bind.jump": "Scanner: move cursor to entry",
 	"scanner.bind.distance": "Scanner: distance and direction to entry",
 	"scanner.bind.return": "Scanner: return cursor to where it was before the jump",

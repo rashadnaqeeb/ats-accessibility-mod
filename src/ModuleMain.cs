@@ -137,6 +137,7 @@ namespace ATSAccessibility {
 			Stage("localization", Localization.LocalizationManager.Tick); // pick up a game language change
 			Stage("focus", FocusMode.Tick);
 			Stage("input", InputManager.Tick);
+			Stage("guidance", Screens.Guidance.GuidanceRegistration.Tick); // before the screens: a tutorial text is spoken before its screen's focus
 			Stage("screens", ScreenManager.Tick);
 			Stage("map tools", Map.Tools.MapToolsRegistration.Tick); // adopts a placement the game started
 			Stage("typeahead", UI.Navigation.TickTypeahead); // typed letters, after dispatch
