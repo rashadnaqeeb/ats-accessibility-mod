@@ -2,71 +2,60 @@ using System;
 using System.Collections.Generic;
 using ATSAccessibility.Map;
 using ATSAccessibility.UI.Graph;
+using Eremite;
+using Eremite.Buildings.UI;
+using Eremite.Controller;
+using Eremite.View.HUD;
+using Eremite.View.Popups;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// Where the settlement HUD's views are. The game keeps no list of them: each is a component
-	/// somewhere on the HUD canvas that looks after itself. So a view is searched for once per
-	/// settlement and the object is kept; a kept object that the game has destroyed (a new
-	/// settlement) is searched for again. While a view is missing the search is repeated at most
-	/// twice a second. Only the reference is kept, never anything read from it.
+	/// somewhere on the HUD canvas that looks after itself.
+	///
+	/// They are found in one walk over the game's two interface canvases (the HUD and the markers
+	/// over the map), which the game's blackboard holds. The walk leaves out the windows, the
+	/// building panels and the tooltips, which hang on the same canvas and are most of it, and
+	/// notes every view component it passes by class. It is done once per settlement, the first
+	/// time a view is asked for, and again when the canvas is a new one. (Asking Unity for each
+	/// class in turn searched the whole scene every time: twenty such searches froze the first Tab
+	/// into the HUD for most of a second.)
+	///
+	/// Only references to the views are kept, never anything read from them.
 	/// </summary>
 	internal static class HudViews {
-		private const float RetryAfter = 0.5f;
-		// A class this settlement has no view of at all is looked for less and less often.
-		private const float LongestRetry = 16f;
+		// A class the walk did not find is not looked for again at once: every HUD view is in the
+		// scene from the start, so a miss is nearly always a view this game does not have.
+		private const float WalkAgainAfter = 5f;
 
-		private static readonly Dictionary<Type, Component> _one = new Dictionary<Type, Component>();
-		private static readonly Dictionary<Type, Component[]> _all = new Dictionary<Type, Component[]>();
-		private static readonly Dictionary<Type, Component> _control = new Dictionary<Type, Component>();
-		private static readonly Dictionary<Type, float> _retryAt = new Dictionary<Type, float>();
-		private static readonly Dictionary<Type, float> _retryEvery = new Dictionary<Type, float>();
+		private static readonly Dictionary<Type, List<Component>> _views = new Dictionary<Type, List<Component>>();
+		private static readonly List<MonoBehaviour> _found = new List<MonoBehaviour>();
+		private static Canvas _hud;     // the canvas the walk was made over
+		private static Canvas _markers;
+		private static float _walkAgainAt;
 
 		/// <summary>The settlement HUD's only view of this class, shown or not, or null.</summary>
 		public static T Get<T>() where T : Component {
-			if (_one.TryGetValue(typeof(T), out Component kept) && kept != null) return (T)kept;
-			if (!MaySearch(typeof(T))) return null;
-			var found = UnityEngine.Object.FindObjectOfType<T>(true);
-			_one[typeof(T)] = found;
-			return found;
+			List<Component> views = Of(typeof(T));
+			return views != null && views.Count > 0 ? (T)views[0] : null;
 		}
 
 		/// <summary>Every view of this class the HUD has, shown or not, in the order of the game's
-		/// hierarchy. For classes the HUD holds several of with nothing listing them (the speed
-		/// buttons, the two halves of the reputation bar).</summary>
-		public static IReadOnlyList<T> All<T>() where T : Component {
-			if (_all.TryGetValue(typeof(T), out Component[] kept) && kept.Length > 0 && kept[0] != null) return (T[])kept;
-			if (!MaySearch(typeof(T))) return Array.Empty<T>();
-			T[] found = UnityEngine.Object.FindObjectsOfType<T>(true);
-			Array.Sort(found, (a, b) => string.CompareOrdinal(HierarchyOrder(a.transform), HierarchyOrder(b.transform)));
-			_all[typeof(T)] = found;
-			return found;
-		}
+		/// hierarchy. For classes the HUD holds several of with nothing listing them (the two halves
+		/// of the reputation bar).</summary>
+		public static IReadOnlyList<Component> All<T>() where T : Component
+			=> (IReadOnlyList<Component>)Of(typeof(T)) ?? Array.Empty<Component>();
 
 		/// <summary>The view of this class in the HUD's row of buttons (ControlHUD). The game puts the
-		/// same button classes in the top menu of every window as well, so these are looked for
-		/// under the row and nowhere else.</summary>
+		/// same button classes in the top menu of every window as well; those are not the HUD's.</summary>
 		public static T Control<T>() where T : Component {
-			if (_control.TryGetValue(typeof(T), out Component kept) && kept != null) return (T)kept;
-			var row = Get<Eremite.View.HUD.ControlHUD>();
-			if (row == null || !MaySearch(typeof(T))) return null;
-			var found = row.GetComponentInChildren<T>(true);
-			_control[typeof(T)] = found;
-			return found;
-		}
-
-		private static bool MaySearch(Type type) {
-			if (!SettlementMap.Loaded) return false;
-			float now = Time.unscaledTime;
-			if (_retryAt.TryGetValue(type, out float at) && now < at) return false;
-			// A view that was found and is gone means a new settlement: start again quickly.
-			bool lost = _one.TryGetValue(type, out Component one) && !ReferenceEquals(one, null)
-				|| _control.TryGetValue(type, out Component control) && !ReferenceEquals(control, null);
-			float every = !lost && _retryEvery.TryGetValue(type, out float last) ? Mathf.Min(last * 2f, LongestRetry) : RetryAfter;
-			_retryEvery[type] = every;
-			_retryAt[type] = now + every;
-			return true;
+			var row = Get<ControlHUD>();
+			List<Component> views = row != null ? Of(typeof(T)) : null;
+			if (views == null) return null;
+			foreach (Component view in views)
+				if (view != null && view.transform.IsChildOf(row.transform)) return (T)view;
+			return null;
 		}
 
 		/// <summary>The focus identity of a line that shows a thing through one of the HUD's pooled
@@ -75,13 +64,47 @@ namespace ATSAccessibility.Screens.Settlement {
 		/// thing goes the focus lands on a neighbour and says so.</summary>
 		public static ControlId Shown(string kind, object thing) => ControlId.Referenced(thing, (kind, thing));
 
-		// A sort key that puts objects in the order the hierarchy draws them: each ancestor's place
-		// among its siblings, from the root down.
-		private static string HierarchyOrder(Transform t) {
-			var parts = new List<string>();
-			for (; t != null; t = t.parent) parts.Add(t.GetSiblingIndex().ToString("D4"));
-			parts.Reverse();
-			return string.Join("/", parts);
+		private static List<Component> Of(Type type) {
+			if (!SettlementMap.Loaded) return null;
+			Canvas hud = MB.BlackboardService.MainCanvas.Value;
+			if (hud == null) return null;
+			bool current = ReferenceEquals(hud, _hud) && ReferenceEquals(MB.BlackboardService.WorldCanvas.Value, _markers);
+			if (!current) Walk(hud);
+			if (_views.TryGetValue(type, out List<Component> views) && views.Count > 0 && views[0] != null) return views;
+			// Not there. Walk once more after a while, in case the game made the view late.
+			if (current && Time.unscaledTime >= _walkAgainAt) {
+				Walk(hud);
+				if (_views.TryGetValue(type, out views) && views.Count > 0) return views;
+			}
+			return null;
+		}
+
+		private static void Walk(Canvas hud) {
+			_views.Clear();
+			_hud = hud;
+			_markers = MB.BlackboardService.WorldCanvas.Value;
+			_walkAgainAt = Time.unscaledTime + WalkAgainAfter;
+			// From the top canvas, should the blackboard ever hold one nested in it.
+			Note(hud.rootCanvas.transform);
+			if (_markers != null) Note(_markers.rootCanvas.transform);
+		}
+
+		// Note the view components on this object and under it, in hierarchy order. A window, a
+		// building panel or the tooltips' holder is left out with everything in it.
+		private static void Note(Transform at) {
+			at.GetComponents(_found);
+			foreach (MonoBehaviour view in _found)
+				if (view is Popup || view is PreviewPanel || view is TooltipsRegister) return;
+			foreach (MonoBehaviour view in _found) {
+				// The game's own view classes only (they all derive from its MB), not Unity's images
+				// and layouts. A script the game no longer has is null here.
+				if (!(view is MB)) continue;
+				Type type = view.GetType();
+				if (!_views.TryGetValue(type, out List<Component> views)) _views.Add(type, views = new List<Component>());
+				views.Add(view);
+			}
+			// _found is reused by the calls below: nothing reads it after this point.
+			for (int i = 0; i < at.childCount; i++) Note(at.GetChild(i));
 		}
 	}
 }
