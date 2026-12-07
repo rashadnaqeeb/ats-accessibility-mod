@@ -49,7 +49,6 @@
   "events.trader.departed": "Kupiec odjechał",
   "events.expedition.departed": "Ekspedycja wyruszyła",
   "events.glade.revealed": "Odkryto polanę",
-  "events.glade.revealed.danger": "Odkryto polanę: {danger}",
   "events.glades.revealed": {
     "one": "Odkryto {count} polanę",
     "few": "Odkryto {count} polany",

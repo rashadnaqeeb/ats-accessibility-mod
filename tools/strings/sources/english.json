@@ -216,7 +216,6 @@
     "other": "{count} Wandering Merchants - Seer"
   },
   "1a41465aa3d10812": "Orders to pick, {count}",
-  "1a68548f90da2bfc": "Semicolon",
   "1a77cb8de21b0515": "glade-small",
   "1add8801662727be": "Scanner: search by name",
   "1b16b1df538ba12d": "n",
@@ -520,7 +519,6 @@
   "3db6cdd303b68f98": "Cannot mirror",
   "3dffb66796d6bbd6": "Unpaused",
   "3e7a4315c41c6b9c": "no change till edge",
-  "3e87c2c2d11203db": "Right Bracket",
   "3e91b6413a5c25d9": "Open mod menu",
   "3e943835dcfc5f7b": "Set numbered bookmark",
   "3eb0ab93e55f450b": {
@@ -537,7 +535,6 @@
   "3fc9b689459d738f": "something",
   "400d36dcd634e994": "{name}, all {amount} taken",
   "401b04e4bd303f78": "Set bookmark",
-  "40e1aea0fb8ba86c": "Apostrophe",
   "40f02b41418d7e1c": {
     "one": "{count} Granary",
     "other": "{count} Granaries"
@@ -883,7 +880,6 @@
   },
   "663ea1bfffe5038f": "to",
   "6693967a6bc9e1f3": "Removed {removed}. Picked: {picked}",
-  "669882abe6b2f02b": "{danger} glade revealed",
   "66bc81044cda307f": "Single select",
   "66c2ed5041474192": {
     "one": "{count} Plantation",
@@ -922,7 +918,6 @@
     "one": "{count} Water Barrels",
     "other": "{count} Water Barrels"
   },
-  "6abe4844606815f0": "Left Bracket",
   "6af11cc594045511": "Pitch",
   "6afaae5d24b64779": "Screen readers",
   "6b7abd2b1a04392c": "{count} unknown species",
@@ -945,7 +940,6 @@
     "other": "{count} Harvesters' Camps"
   },
   "6e3f8bb8e5317e98": "needs the previous upgrade",
-  "6e795d4d3cc21c5c": "Period",
   "6e86d6c582d6a0f1": "World map menu",
   "6e94fc2106584b2d": "@GameUI_IdleBuildingIconTooltip_Header Idle Building",
   "6eaa2f31ecb4a0bd": {
@@ -985,7 +979,6 @@
     "one": "{count} Wandering Merchant - Shaman",
     "other": "{count} Wandering Merchants - Shaman"
   },
-  "72fddc2b9230f61b": "Grave",
   "735beee2e390c797": "Minimum",
   "73817b249283c8b9": "Lower priority",
   "7383e3feacc36f10": {
@@ -1097,7 +1090,6 @@
   "7f09fbda00239c1f": "workers required: {workers}",
   "7f692bc6ed459316": "southwest",
   "7f9b14bb981bf08b": "Toggle tree mark",
-  "80f2d0366b04000c": "Comma",
   "80ff0c0642276f66": "{name} is off",
   "8116f24b1ebd9a12": "Embark status and the way to the last town",
   "81c3ef68524c4edf": "Numpad 9",
@@ -1318,13 +1310,11 @@
   "9afb3c792757d751": "ready: {action}",
   "9bbca064441fc60e": "{count}{direction}",
   "9bc8ae402fc2e198": "{buffer}: empty",
-  "9befa3c6323990ca": "Minus",
   "9c006b70dc607901": "{count} {race}",
   "9c1302b26341d804": "Show related goods",
   "9c1b398ec53e8aed": "No Blightrot Cysts",
   "9c643ee5a3bc7bd8": "{category} x{amount}: {species}, {met} of {total} villagers",
   "9c9060a2cd33ca55": "@MenuUI_KeyBindings_Action_SleepBuilding Activate/Deactivate Building",
-  "9c92721ec67ac82c": "Slash",
   "9c9863ee483cb3ea": "{goods} to reach {percent}",
   "9d43d9c64da1cd4d": {
     "one": "{count} Golden Treasure Stag",
@@ -1798,7 +1788,6 @@
   },
   "d2c5ddd1306e8e74": "Serves {need}",
   "d2e6fb5e42c95dcb": "@GameUI_TraderPanel_PickedAmount Amount",
-  "d30de707668bbb6f": "No more than {count} bonuses",
   "d31a82f683cb1adf": "Species resolve, from anywhere",
   "d31eada855b36e2d": {
     "one": "{count} Fallen Beaver Traders",
@@ -2090,7 +2079,6 @@
   "f121a28fa9c6f0e9": "Next building",
   "f12cdcb395a7af14": "Trees to cut",
   "f12f059791572157": "Sells for {value} {currency}",
-  "f144a3e6da53871b": "Backslash",
   "f144dcc35b208233": "{index} of {count}",
   "f173db6fca22bfcb": "burns {time}",
   "f19badb6df2335de": "Rewards: {rewards}",
@@ -2171,7 +2159,6 @@
   "f8c104249eb21c8b": "Nothing selected",
   "f8faf5fcaef561a7": "No more activations available this run.",
   "f91e547f8dc1d5ac": "Event not started",
-  "f939ae3d30c69e33": "Equals",
   "f950512b7c3982cf": "Speed 3x",
   "f95fa31f37d94745": "{count} with {grade}",
   "f95fe4815b80f8a8": "rewards: {count}",

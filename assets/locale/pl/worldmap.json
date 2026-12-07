@@ -45,7 +45,6 @@
   "worldmap.embark.caravan": "Karawana {number}",
   "worldmap.embark.caravan_locked": "Zablokowana karawana",
   "worldmap.embark.unknown_species": "nieznany gatunek {count}",
-  "worldmap.embark.bonus_limit": "Maksymalna liczba bonusów: {count}",
   "worldmap.embark.cost": {
     "one": "{count} punkt",
     "few": "{count} punkty",

@@ -43,7 +43,6 @@
   "worldmap.embark.caravan": "キャラバン {number}",
   "worldmap.embark.caravan_locked": "ロック中のキャラバン",
   "worldmap.embark.unknown_species": "不明な種族 {count}",
-  "worldmap.embark.bonus_limit": "ボーナスは最大 {count}個",
   "worldmap.embark.cost": {
     "other": "{count}ポイント"
   },

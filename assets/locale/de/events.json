@@ -49,7 +49,6 @@
   "events.trader.departed": "Händler abgereist",
   "events.expedition.departed": "Expedition aufgebrochen",
   "events.glade.revealed": "Lichtung entdeckt",
-  "events.glade.revealed.danger": "Lichtung entdeckt: {danger}",
   "events.glades.revealed": {
     "one": "{count} Lichtung entdeckt",
     "other": "{count} Lichtungen entdeckt"

@@ -49,7 +49,6 @@
   "events.trader.departed": "Le négociant est parti",
   "events.expedition.departed": "Expédition partie",
   "events.glade.revealed": "Clairière révélée",
-  "events.glade.revealed.danger": "Clairière révélée : {danger}",
   "events.glades.revealed": {
     "one": "{count} clairière révélée",
     "other": "{count} clairières révélées"

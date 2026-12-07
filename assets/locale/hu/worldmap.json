@@ -43,7 +43,6 @@
   "worldmap.embark.caravan": "{number}. karaván",
   "worldmap.embark.caravan_locked": "Zárolt karaván",
   "worldmap.embark.unknown_species": "{count} ismeretlen faj",
-  "worldmap.embark.bonus_limit": "Legfeljebb {count} bónusz",
   "worldmap.embark.cost": {
     "other": "{count} pont"
   },

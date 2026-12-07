@@ -49,7 +49,6 @@
   "events.trader.departed": "Торговець відбув",
   "events.expedition.departed": "Експедиція вирушила",
   "events.glade.revealed": "Відкрито галявину",
-  "events.glade.revealed.danger": "Відкрито галявину, тип: {danger}",
   "events.glades.revealed": {
     "one": "Відкрито {count} галявину",
     "few": "Відкрито {count} галявини",

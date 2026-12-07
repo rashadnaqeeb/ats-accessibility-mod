@@ -45,7 +45,6 @@
   "worldmap.embark.caravan": "Караван {number}",
   "worldmap.embark.caravan_locked": "Заблокований караван",
   "worldmap.embark.unknown_species": "невідома раса: {count}",
-  "worldmap.embark.bonus_limit": "Максимум бонусів: {count}",
   "worldmap.embark.cost": {
     "one": "{count} бал",
     "few": "{count} бали",

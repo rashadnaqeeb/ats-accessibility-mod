@@ -44,7 +44,6 @@
   "worldmap.embark.caravan": "Caravane {number}",
   "worldmap.embark.caravan_locked": "Caravane verrouillée",
   "worldmap.embark.unknown_species": "{count} d'espèce inconnue",
-  "worldmap.embark.bonus_limit": "Pas plus de {count} bonus",
   "worldmap.embark.cost": {
     "one": "{count} point",
     "other": "{count} points"

@@ -45,7 +45,6 @@
   "worldmap.embark.caravan": "Karavana {number}",
   "worldmap.embark.caravan_locked": "Zamčená karavana",
   "worldmap.embark.unknown_species": "neznámé druhy: {count}",
-  "worldmap.embark.bonus_limit": "Nejvyšší počet bonusů: {count}",
   "worldmap.embark.cost": {
     "one": "{count} bod",
     "few": "{count} body",

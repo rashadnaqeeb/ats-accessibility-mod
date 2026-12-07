@@ -43,7 +43,6 @@
   "worldmap.embark.caravan": "Kervan {number}",
   "worldmap.embark.caravan_locked": "Kilitli kervan",
   "worldmap.embark.unknown_species": "{count} bilinmeyen tür",
-  "worldmap.embark.bonus_limit": "En fazla {count} bonus",
   "worldmap.embark.cost": {
     "other": "{count} puan"
   },

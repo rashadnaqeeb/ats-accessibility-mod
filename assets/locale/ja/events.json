@@ -50,7 +50,6 @@
   "events.trader.departed": "交易商人が出発",
   "events.expedition.departed": "探索隊が出発",
   "events.glade.revealed": "空き地を発見",
-  "events.glade.revealed.danger": "{danger}空き地を発見",
   "events.glades.revealed": {
     "other": "空き地を{count}か所発見"
   },

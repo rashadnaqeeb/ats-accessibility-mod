@@ -49,7 +49,6 @@
   "events.trader.departed": "Торговец ушёл",
   "events.expedition.departed": "Экспедиция отправилась",
   "events.glade.revealed": "Обнаружена поляна",
-  "events.glade.revealed.danger": "{danger} поляны: обнаружена новая",
   "events.glades.revealed": {
     "one": "Обнаружена {count} поляна",
     "few": "Обнаружены {count} поляны",

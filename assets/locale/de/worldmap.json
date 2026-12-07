@@ -44,7 +44,6 @@
   "worldmap.embark.caravan": "Karawane {number}",
   "worldmap.embark.caravan_locked": "Gesperrte Karawane",
   "worldmap.embark.unknown_species": "{count} unbekannte Spezies",
-  "worldmap.embark.bonus_limit": "Höchstens {count} Boni",
   "worldmap.embark.cost": {
     "one": "{count} Punkt",
     "other": "{count} Punkte"

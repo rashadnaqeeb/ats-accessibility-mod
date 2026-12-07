@@ -50,7 +50,6 @@
   "events.trader.departed": "Tüccar ayrıldı",
   "events.expedition.departed": "Keşif seferi yola çıktı",
   "events.glade.revealed": "Kayran keşfedildi",
-  "events.glade.revealed.danger": "{danger} kayran keşfedildi",
   "events.glades.revealed": {
     "other": "{count} kayran keşfedildi"
   },
