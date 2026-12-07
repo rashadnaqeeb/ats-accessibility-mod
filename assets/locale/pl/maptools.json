@@ -192,9 +192,9 @@
   "maptools.workers.count_with": "{count} z {max}: {workers}",
   "maptools.workers.species_count": "{species} {count}",
   "maptools.workers.automatons": {
-    "one": "{name}, {count} robot",
-    "few": "{name}, {count} roboty",
-    "many": "{name}, {count} robotów"
+    "one": "{name} {count}",
+    "few": "{name} {count}",
+    "many": "{name} {count}"
   },
   "maptools.workers.specialty": "{specialty}, {kind} ({species})",
   "maptools.workers.specialty_own": "{specialty}, {kind}",

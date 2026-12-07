@@ -44,7 +44,12 @@
   "worldmap.embark.deed": "Czyn: {name}",
   "worldmap.embark.caravan": "Karawana {number}",
   "worldmap.embark.caravan_locked": "Zablokowana karawana",
-  "worldmap.embark.unknown_species": "nieznany gatunek {count}",
+  "worldmap.embark.unknown_species": "nieznane gatunki: {count}",
+  "worldmap.embark.bonus_limit": {
+    "one": "Najwyżej {count} bonus",
+    "few": "Najwyżej {count} bonusy",
+    "many": "Najwyżej {count} bonusów"
+  },
   "worldmap.embark.cost": {
     "one": "{count} punkt",
     "few": "{count} punkty",

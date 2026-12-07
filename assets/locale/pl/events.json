@@ -49,10 +49,22 @@
   "events.trader.departed": "Kupiec odjechał",
   "events.expedition.departed": "Ekspedycja wyruszyła",
   "events.glade.revealed": "Odkryto polanę",
+  "events.glade.revealed.dangerous": "Odkryto niebezpieczną polanę",
+  "events.glade.revealed.forbidden": "Odkryto zakazaną polanę",
   "events.glades.revealed": {
     "one": "Odkryto {count} polanę",
     "few": "Odkryto {count} polany",
     "many": "Odkryto {count} polan"
+  },
+  "events.glades.dangerous": {
+    "one": "niebezpieczna: {count}",
+    "few": "niebezpieczne: {count}",
+    "many": "niebezpieczne: {count}"
+  },
+  "events.glades.forbidden": {
+    "one": "zakazana: {count}",
+    "few": "zakazane: {count}",
+    "many": "zakazane: {count}"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "{relic}: rozwiązano",
@@ -83,7 +95,7 @@
   "events.reputation.gained": "Zdobyta Reputacja: {amount}",
   "events.alerts.standing": "Powiadomienia: {list}",
   "events.history": "Wydarzenia",
-  "events.history.no_place": "Brak miejsca na mapie",
+  "events.history.no_place": "Brak położenia na mapie",
   "events.bind.buffer.prev": "Poprzedni bufor przeglądu",
   "events.bind.buffer.next": "Następny bufor przeglądu",
   "events.bind.line.prev": "Poprzedni wiersz bufora przeglądu",

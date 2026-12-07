@@ -104,6 +104,16 @@
     "few": "{count} Gniazda Jęzopłodów (małe)",
     "many": "{count} Gniazd Jęzopłodów (małych)"
   },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "one": "{count} Grzyb Trawiasty (duży)",
+    "few": "{count} Grzyby Trawiaste (duże)",
+    "many": "{count} Grzybów Trawiastych (dużych)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "one": "{count} Grzyb Trawiasty (mały)",
+    "few": "{count} Grzyby Trawiaste (małe)",
+    "many": "{count} Grzybów Trawiastych (małych)"
+  },
   "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
     "one": "{count} Gniazdo Węży (duże)",
     "few": "{count} Gniazda Węży (duże)",
@@ -113,6 +123,16 @@
     "one": "{count} Gniazdo Węży (małe)",
     "few": "{count} Gniazda Węży (małe)",
     "many": "{count} Gniazd Węży (małych)"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "one": "{count} Zioło (duże)",
+    "few": "{count} Zioła (duże)",
+    "many": "{count} Ziół (dużych)"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "one": "{count} Zioło (małe)",
+    "few": "{count} Zioła (małe)",
+    "many": "{count} Ziół (małych)"
   },
   "plurals.deposit.Moor Node Swamp Wheat - Big": {
     "one": "{count} Pole Pszenicy Bagiennej (duże)",
@@ -144,6 +164,16 @@
     "few": "{count} Wylinki Łazika Wodnego (Małe)",
     "many": "{count} Wylinek Łazika Wodnego (Małych)"
   },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "one": "{count} Grzyb Krwawozębny (duży)",
+    "few": "{count} Grzyby Krwawozębne (duże)",
+    "many": "{count} Grzybów Krwawozębnych (dużych)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "one": "{count} Grzyb Krwawozębny (mały)",
+    "few": "{count} Grzyby Krwawozębne (małe)",
+    "many": "{count} Grzybów Krwawozębnych (małych)"
+  },
   "plurals.deposit.Universal Node Root Deposit - Big": {
     "one": "{count} Węzeł korzeni (duży)",
     "few": "{count} Węzły korzeni (duże)",
@@ -163,6 +193,16 @@
     "one": "{count} Gniazdo Mżawkolotów (małe)",
     "few": "{count} Gniazda Mżawkolotów (małe)",
     "many": "{count} Gniazd Mżawkolotów (małych)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "one": "{count} Mech Brokułowy (duży)",
+    "few": "{count} Mchy Brokułowe (duże)",
+    "many": "{count} Mchów Brokułowych (dużych)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "one": "{count} Mech Brokułowy (mały)",
+    "few": "{count} Mchy Brokułowe (małe)",
+    "many": "{count} Mchów Brokułowych (małych)"
   },
   "plurals.deposit.Wood Node Snail Broodmother - Big": {
     "one": "{count} Ślizgacz (duży)",
@@ -328,6 +368,11 @@
     "one": "{count} Znak drogowy",
     "few": "{count} Znaki drogowe",
     "many": "{count} Znaków drogowych"
+  },
+  "plurals.building.CornerFence": {
+    "one": "{count} Narożnik płotu",
+    "few": "{count} Narożniki płotu",
+    "many": "{count} Narożników płotu"
   },
   "plurals.building.Alchemist Hut": {
     "one": "{count} Chata alchemika",
@@ -874,6 +919,16 @@
     "few": "{count} Pola lnu (małe)",
     "many": "{count} Pól lnu (małych)"
   },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "one": "{count} Zioło (duże)",
+    "few": "{count} Zioła (duże)",
+    "many": "{count} Ziół (dużych)"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "one": "{count} Zioło (małe)",
+    "few": "{count} Zioła (małe)",
+    "many": "{count} Ziół (małych)"
+  },
   "plurals.relic.DebugNode_LeechBroodmotherBig": {
     "one": "{count} Pijawka (duża)",
     "few": "{count} Pijawki (duże)",
@@ -884,6 +939,16 @@
     "few": "{count} Pijawki (małe)",
     "many": "{count} Pijawek (małych)"
   },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "one": "{count} Grzyb Trawiasty (duży)",
+    "few": "{count} Grzyby Trawiaste (duże)",
+    "many": "{count} Grzybów Trawiastych (dużych)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "one": "{count} Grzyb Trawiasty (mały)",
+    "few": "{count} Grzyby Trawiaste (małe)",
+    "many": "{count} Grzybów Trawiastych (małych)"
+  },
   "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
     "one": "{count} Martwy Lewiatan",
     "few": "{count} Martwe Lewiatany",
@@ -893,6 +958,26 @@
     "one": "{count} Gigantyczny Proto-grzyb",
     "few": "{count} Gigantyczne Proto-grzyby",
     "many": "{count} Gigantycznych Proto-grzybów"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "one": "{count} Mech Brokułowy (duży)",
+    "few": "{count} Mchy Brokułowe (duże)",
+    "many": "{count} Mchów Brokułowych (dużych)"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "one": "{count} Mech Brokułowy (mały)",
+    "few": "{count} Mchy Brokułowe (małe)",
+    "many": "{count} Mchów Brokułowych (małych)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "one": "{count} Grzyb Trawiasty (duży)",
+    "few": "{count} Grzyby Trawiaste (duże)",
+    "many": "{count} Grzybów Trawiastych (dużych)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "one": "{count} Grzyb Trawiasty (mały)",
+    "few": "{count} Grzyby Trawiaste (małe)",
+    "many": "{count} Grzybów Trawiastych (małych)"
   },
   "plurals.relic.DebugNode_ReedBig": {
     "one": "{count} Pole trzciny (duże)",
@@ -1034,10 +1119,15 @@
     "few": "{count} Zwiędłe Drzewa",
     "many": "{count} Zwiędłych Drzew"
   },
+  "plurals.relic.Kelpie": {
+    "one": "{count} Rzeczne Kelpie",
+    "few": "{count} Rzeczne Kelpie",
+    "many": "{count} Rzecznych Kelpie"
+  },
   "plurals.relic.Merchant Ship Wreck": {
     "one": "{count} Wrak Statku Kupieckiego",
-    "few": "{count} Wraki Statku Kupieckiego",
-    "many": "{count} Wraków Statku Kupieckiego"
+    "few": "{count} Wraki Statków Kupieckich",
+    "many": "{count} Wraków Statków Kupieckich"
   },
   "plurals.relic.Mistworm_T1": {
     "one": "{count} Głodny Mglisty Czerw",

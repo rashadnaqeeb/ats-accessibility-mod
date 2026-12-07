@@ -1,6 +1,6 @@
 {
   "buildings.fact": "{label}: {value}",
-  "buildings.empty": "Puste",
+  "buildings.empty": "Pusto",
   "buildings.section.workers": "Pracownicy",
   "buildings.section.tabs": "Karty",
   "buildings.section.ingredients": "Składniki w budynku",
