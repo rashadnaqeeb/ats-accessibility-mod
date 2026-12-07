@@ -59,15 +59,12 @@ namespace ATSAccessibility.Screens.Settlement {
 			foreach (bool positive in new[] { true, false })
 				foreach (ReputationBarTooltipTrigger half in halves) {
 					if (half.positive != positive || !GraphBuilderControls.Shown(half)) continue;
-					var node = GraphNodes.Text(() => half.GetHeader());
-					node.OnDetails = Details.OfText(() => half.GetHeader(), () => half.GetDesc());
-					b.AddItem(ControlNodes.Id(half), node);
+					b.Line(half, () => half.GetHeader()).WithDetails(Details.OfText(() => half.GetHeader(), () => half.GetDesc()));
 				}
 
 			// The countdown the game starts when impatience is full.
 			var grace = HudViews.Get<GracePeriodTimer>();
-			if (grace != null && GraphBuilderControls.Shown(grace))
-				b.AddItem(ControlNodes.Id(grace), GraphNodes.Text(() => Loc.T("settlement.status.grace", new { time = grace.counter.text })));
+			if (grace != null) b.Line(grace, () => Loc.T("settlement.status.grace", new { time = grace.counter.text }));
 		}
 
 		// ---- hostility ----
@@ -89,14 +86,13 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static void Calendar(GraphBuilder b) {
 			var calendar = HudViews.Get<CalendarDisplay>();
-			if (calendar == null || !GraphBuilderControls.Shown(calendar)) return;
-			var node = GraphNodes.Text(SeasonLine);
-			// A season the game holds back (an effect blocks the change) says so, in the words of
-			// the lock's own tooltip.
-			node.With(new NodeAnnouncement(() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null));
-			node.OnDetails = Details.OfText(() => calendar.GetTooltipText(),
-				() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null);
-			b.AddItem(ControlNodes.Id(calendar), node);
+			if (calendar == null) return;
+			b.Line(calendar, SeasonLine)
+				// A season the game holds back (an effect blocks the change) says so, in the words
+				// of the lock's own tooltip.
+				.With(new NodeAnnouncement(() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null))
+				.WithDetails(Details.OfText(() => calendar.GetTooltipText(),
+					() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null));
 		}
 
 		private static bool SeasonLocked(CalendarDisplay calendar) => GraphBuilderControls.Shown(calendar.lockTooltipTrigger);
@@ -115,11 +111,9 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static void Gauges(GraphBuilder b) {
 			var difficulty = HudViews.Get<DifficultyHUD>();
-			if (difficulty != null && GraphBuilderControls.Shown(difficulty)) {
-				var node = GraphNodes.Text(() => Loc.T("settlement.status.difficulty", new { name = GameMB.BiomeService.Difficulty.GetDisplayName() }));
-				node.OnDetails = Details.OfControl(difficulty.trigger);
-				b.AddItem(ControlNodes.Id(difficulty), node);
-			}
+			if (difficulty != null)
+				b.Line(difficulty, () => Loc.T("settlement.status.difficulty", new { name = GameMB.BiomeService.Difficulty.GetDisplayName() }))
+					.WithDetails(Details.OfControl(difficulty.trigger));
 
 			// Corruption: shown where blight is on. The game's click goes to a blight post, or to
 			// the build menu's category for one.

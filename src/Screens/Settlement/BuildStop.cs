@@ -82,9 +82,8 @@ namespace ATSAccessibility.Screens.Settlement {
 			Good[] goods = GameMB.ConstructionService.GetConstructionCostFor(model);
 			if (goods == null || goods.Length == 0) return null;
 			var parts = new List<string>(goods.Length);
-			foreach (Good good in goods)
-				parts.Add(Loc.T("settlement.build.cost", new { amount = good.amount, name = MB.Settings.GetGood(good.name).displayName.Text }));
-			return string.Join(", ", parts);
+			foreach (Good good in goods) parts.Add(Spoken.Good(good));
+			return Spoken.Join(parts);
 		}
 
 		// The number the menu's slot shows in its corner, when there are any.

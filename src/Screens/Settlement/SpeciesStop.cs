@@ -68,13 +68,13 @@ namespace ATSAccessibility.Screens.Settlement {
 				() => villagers.GetDefaultProfessionAmount().ToString(),
 				() => villagers.GetHomelessAmount().ToString(),
 				() => Housing(tip => tip.CalculateBasicHousingLeft(onlyFinished: true), tip => tip.CalculateBasicHousingLeft(onlyFinished: false)));
-			sheet.Finish();
-
-			b.SetRegion(null);
-			b.PushContext(Loc.T("settlement.species.favoring"), Loc.T("common.role.list"));
+			// The favouring switches are rows of the same sheet, so Down leads into them from any
+			// column of the table.
+			sheet.Region(Loc.T("settlement.species.favoring"));
 			foreach (RacesHUDSlot slot in hud.slots)
-				if (Present(slot)) Favoring(b, slot);
-			b.PopContext();
+				if (Present(slot)) Favoring(sheet, slot);
+			sheet.Finish();
+			b.SetRegion(null);
 		}
 
 		// A species the HUD shows a slot for: the game switches the slot on when the species is
@@ -114,7 +114,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			return building > 0 ? Loc.T("settlement.species.housing.building", new { ready, building }) : ready.ToString();
 		}
 
-		private static void Favoring(GraphBuilder b, RacesHUDSlot slot) {
+		private static void Favoring(GraphSheet sheet, RacesHUDSlot slot) {
 			RaceModel race = slot.GetRaceModel();
 			FavoringButton favoring = slot.racePanel != null ? slot.racePanel.favoringButton : null;
 			if (favoring == null) return;
@@ -127,7 +127,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				announceOnActivate: false);
 			node.OnActivate = () => Favor(slot, favoring); // also when disabled, to say "Unavailable"
 			node.OnDetails = Details.OfText(() => favoring.GetTooltipHeader(), () => favoring.GetTooltipDesc());
-			b.AddItem(ControlId.Referenced(favoring, "settlement:species:favor:" + race.Name), node);
+			sheet.Row(node, favoring);
 		}
 
 		private static void Favor(RacesHUDSlot slot, FavoringButton favoring) {

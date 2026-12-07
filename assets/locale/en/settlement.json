@@ -9,8 +9,6 @@
 	"settlement.bind.readout.ordersAnywhere": "Read the tracked orders, from anywhere",
 
 	"settlement.build.name": "Build",
-	"_settlement.build.cost": "One good of a building's cost, as in '5 Planks'.",
-	"settlement.build.cost": "{amount} {name}",
 	"settlement.build.built": "{amount} built",
 
 	"settlement.waiting.name": "Waiting for you",
