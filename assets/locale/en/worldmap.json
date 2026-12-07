@@ -18,11 +18,12 @@
 	"worldmap.waiting.name": "Waiting for you",
 
 	"worldmap.cycle.name": "Cycle",
-	"_worldmap.cycle.summary": "{status} is one of the three lines after this one.",
+	"_worldmap.cycle.summary": "{status} is one of the two lines after the next one.",
 	"worldmap.cycle.summary": "Year {year}, {status}, {won} of {played} games won",
+	"_worldmap.cycle.summary_storm": "The cycle's years are used up.",
+	"worldmap.cycle.summary_storm": "Blightstorm approaching, {won} of {played} games won",
 	"worldmap.cycle.years_left": "{count} years left in cycle",
 	"worldmap.cycle.year_left": "{count} year left in cycle",
-	"worldmap.cycle.storm": "Blightstorm approaching",
 	"_worldmap.cycle.city_won": "A settlement of this cycle, as the calendar marks it.",
 	"worldmap.cycle.city_won": "{name}, won",
 	"worldmap.cycle.city_lost": "{name}, lost",
@@ -96,6 +97,7 @@
 	"worldmap.embark.embark": "Embark",
 	"worldmap.embark.no_caravan": "Pick a caravan first",
 	"worldmap.embark.over_budget": "Over budget by {count} points",
+	"worldmap.embark.over_budget_one": "Over budget by {count} point",
 
 	"worldmap.pick.search": "Search",
 	"worldmap.pick.clear": "Clear search",

@@ -23,14 +23,19 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		/// <summary>"12 Food Stockpiles": a citadel resource and its amount.</summary>
 		public static string Currency(MetaCurrency currency) {
-			if (currency.IsNone()) return null;
+			if (NoCurrency(currency)) return null;
 			var model = MB.Settings.GetMetaCurrency(currency.name);
 			return model == null ? null : GameData.Amount(currency.amount, model.DisplayName);
 		}
 
+		// The game's own IsNone also answers true for a resource the player has none of, which the
+		// currencies bar still shows, as 0.
+		private static bool NoCurrency(MetaCurrency currency)
+			=> string.IsNullOrEmpty(currency.name) || currency.name == MetaCurrency.None.name;
+
 		/// <summary>The good behind a citadel resource: what the game's own tooltip for it shows.</summary>
 		public static GoodModel CurrencyGood(MetaCurrency currency) {
-			if (currency.IsNone()) return null;
+			if (NoCurrency(currency)) return null;
 			var model = MB.Settings.GetMetaCurrency(currency.name);
 			return model != null ? model.good : null;
 		}

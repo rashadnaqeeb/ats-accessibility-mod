@@ -18,17 +18,17 @@ namespace ATSAccessibility.Screens.WorldMap {
 		// ---- the cycle ----
 
 		/// <summary>"Year 2, 3 years left in cycle, 1 of 2 games won". When the years are used
-		/// up the middle part is the blightstorm.</summary>
+		/// up it is the blightstorm and the games. The game counts years from 0 and never shows
+		/// the number; the first year is spoken as year 1.</summary>
 		public static string Cycle() {
 			var calendar = WorldMB.WorldCalendarService;
 			var cycle = MB.WorldStateService.Cycle;
 			int left = calendar.YearsInCycle - calendar.Year;
-			string status = calendar.IsStormAboutToCome() || left <= 0
-				? Loc.T("worldmap.cycle.storm")
-				: Loc.T(left == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = left });
+			if (calendar.IsStormAboutToCome() || left <= 0)
+				return Loc.T("worldmap.cycle.summary_storm", new { won = cycle.gamesWonInCycle, played = cycle.gamesPlayedInCycle });
 			return Loc.T("worldmap.cycle.summary", new {
-				year = calendar.Year,
-				status,
+				year = calendar.Year + 1,
+				status = Loc.T(left == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = left }),
 				won = cycle.gamesWonInCycle,
 				played = cycle.gamesPlayedInCycle,
 			});
@@ -86,6 +86,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var map = WorldMB.WorldMapService;
 			string status;
 			if (!hex.Revealed) status = Loc.T("worldmap.embark.unexplored");
+			// The capital, a town, a modifier or an event: never a place to settle. Say what it is.
+			else if (!map.IsPlayable(hex.Field)) status = HexReadout.KindText(hex) ?? HexReadout.RefusalText(hex);
 			else if (map.CanBePicked(hex.Field)) status = Loc.T("worldmap.embark.can");
 			else if (!map.HasAnyPathTo(hex.Field)) status = Loc.T("worldmap.embark.out_of_reach");
 			else status = HexReadout.RefusalText(hex);

@@ -184,7 +184,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			public object State;       // the game's GoodPickState or ConditionPickState
 			public Component Slot;
 			public Component Button;
-			public bool Picked;
+			public Func<bool> Picked;  // read from the game's lists at the moment of asking
 			public int Kind;           // goods first, as in the view
 			public string Group;       // what the game orders the offer by
 			public int Cost;
@@ -200,10 +200,10 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.Line(pick.basePointsCounter, () => Points(pick)).WithDetails(Details.OfControl(pick.basePointsTooltipTrigger));
 
 			var bonuses = new List<Bonus>();
-			Collect(bonuses, pick.goodsOfferSlots, false);
-			Collect(bonuses, pick.goodsPickedSlots, true);
-			Collect(bonuses, pick.rewardOfferSlots, false);
-			Collect(bonuses, pick.rewardPickedSlots, true);
+			Collect(bonuses, pick.goodsOfferSlots);
+			Collect(bonuses, pick.goodsPickedSlots);
+			Collect(bonuses, pick.rewardOfferSlots);
+			Collect(bonuses, pick.rewardPickedSlots);
 			// The game's own order of the offer (BuildingsPickScreen.SortState), with the name to
 			// settle ties, so that a bonus stays where it is when it is picked.
 			bonuses.Sort((x, y) => {
@@ -216,16 +216,16 @@ namespace ATSAccessibility.Screens.WorldMap {
 			foreach (var bonus in bonuses) {
 				var it = bonus;
 				b.AddItem(ControlId.Referenced(it.State, "worldmap:embark:bonus:" + it.Kind + ":" + it.Name + ":" + it.Amount),
-					ControlNodes.Toggle(it.Button, () => it.Picked, it.Label)
+					ControlNodes.Toggle(it.Button, it.Picked, it.Label)
 						.WithValue(() => Loc.T(it.Cost == 1 ? "worldmap.embark.cost_one" : "worldmap.embark.cost", new { count = it.Cost }))
 						.WithDetails(it.Details)
-						.WithResult(() => Loc.T(it.Picked ? "worldmap.embark.bonus_removed" : "worldmap.embark.bonus_picked",
+						.WithResult(() => Loc.T(it.Picked() ? "worldmap.embark.bonus_picked" : "worldmap.embark.bonus_removed",
 							new { points = Points(pick) })));
 			}
 			b.PopContext();
 		}
 
-		private static void Collect(List<Bonus> into, List<GoodPickSlot> slots, bool picked) {
+		private static void Collect(List<Bonus> into, List<GoodPickSlot> slots) {
 			foreach (var slot in slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.state == null) continue;
 				var state = slot.state;
@@ -234,7 +234,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					State = state,
 					Slot = slot,
 					Button = slot.button,
-					Picked = picked,
+					Picked = () => MB.MetaStateService.EmbarkBonuses.goodsPicked.Contains(state),
 					Kind = 0,
 					Group = (model != null && model.category != null ? model.category.order : 0).ToString("D6"),
 					Cost = state.cost,
@@ -246,7 +246,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			}
 		}
 
-		private static void Collect(List<Bonus> into, List<Eremite.View.Menu.Pick.RewardPickSlot> slots, bool picked) {
+		private static void Collect(List<Bonus> into, List<Eremite.View.Menu.Pick.RewardPickSlot> slots) {
 			foreach (var slot in slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.state == null || slot.model == null) continue;
 				var state = slot.state;
@@ -255,7 +255,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					State = state,
 					Slot = slot,
 					Button = slot.button,
-					Picked = picked,
+					Picked = () => MB.MetaStateService.EmbarkBonuses.rewardsPicked.Contains(state),
 					Kind = 1,
 					Group = model.GetType().Name,
 					Cost = state.cost,
@@ -296,7 +296,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 			if (MB.TutorialService.IsActive()) return null;
 			if (!pick.IsCaravanPicked()) return Loc.T("worldmap.embark.no_caravan");
 			int left = pick.CalculateTotalPointsLeft();
-			return left < 0 ? Loc.T("worldmap.embark.over_budget", new { count = -left }) : null;
+			if (left >= 0) return null;
+			return Loc.T(left == -1 ? "worldmap.embark.over_budget_one" : "worldmap.embark.over_budget", new { count = -left });
 		}
 	}
 }
