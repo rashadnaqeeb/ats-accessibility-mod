@@ -161,7 +161,7 @@ Reader(b, popup)                       // in a PopupScreen; or new ViewReader(b)
 - `At(object, () => ...)` does the same for one particular object (a row you want as one line).
 - It never reads inside a control: a button is its name and nothing more. A button that holds more than a name (a slot that is itself a button, with a price and a state inside) needs an `On<T>` handler or its own line.
 - It reads only the object you hand it. Do not point it at a canvas or a HUD.
-- It leaves out: hidden and transparent objects, switched-off canvases, progress bars, scrollbars, and buttons nothing names.
+- It leaves out: hidden and transparent objects, switched-off canvases, scrollbars, and buttons nothing names. A progress bar is not a control; the text it carries is read as a line.
 
 ## Pressing and setting
 
