@@ -315,7 +315,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		// The model's own recipes, for the kinds of building the game's RecipesService knows.
-		private static RecipeModel[] Static(BuildingModel building) {
+		internal static RecipeModel[] Static(BuildingModel building) {
 			switch (building) {
 				case WorkshopModel model: return model.recipes;
 				case BlightPostModel model: return model.recipes;

@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite.View.HUD;
 
 namespace ATSAccessibility.Screens.Choices {
@@ -28,6 +29,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.StartRow();
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
+					.WithValue(() => BuildingRenderer.NewProducts(slot.model), live: false)
 					.WithDetails(Details.Of(() => slot.model))
 					.WithPick(slot.button, slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup));
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
@@ -51,7 +53,7 @@ namespace ATSAccessibility.Screens.Choices {
 			slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null,
 		});
 
-		private static string Line(ReputationRewardSlot slot) => Spoken.Join(new[] { slot.nameText.text, Value(slot) });
+		private static string Line(ReputationRewardSlot slot) => Spoken.Join(new[] { slot.nameText.text, Value(slot), BuildingRenderer.NewProducts(slot.model) });
 
 		private static UnityEngine.Component First(ReputationRewardsPopup popup) {
 			foreach (var slot in popup.slots)

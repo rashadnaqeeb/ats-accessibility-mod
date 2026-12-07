@@ -73,7 +73,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Fact(Loc.T("tooltips.building.construction_time"),
 					GameData.MinSec(Mathf.RoundToInt(1f / model.constructionPerSec)));
 
-			RecipeLines(model, doc);
+			RecipeLines(model, building, doc);
 			Housing(model, building, doc);
 			Effects(model, doc);
 			Upgrades(model, building, doc);
@@ -197,7 +197,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// One line per recipe, each a link to the recipe. In a settlement a workshop's or an
 		// institution's recipe says how it compares with the best the player already has, as
 		// the markers of the build tooltip do.
-		private static void RecipeLines(BuildingModel model, DetailsDoc doc) {
+		private static void RecipeLines(BuildingModel model, Building building, DetailsDoc doc) {
 			var recipes = Recipes.Of(model);
 			if (recipes.Count == 0) return;
 			Dictionary<string, int> owned = null;
@@ -205,11 +205,39 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (model is WorkshopModel) owned = OwnedWorkshopGrades();
 				else if (model is InstitutionModel) owned = OwnedInstitutionGrades();
 			}
+			// Whether it can be made here is asked of a blueprint, not of a building that stands.
+			var goods = owned != null && building == null && model is WorkshopModel workshop ? Producible.With(workshop) : null;
 			foreach (object recipe in recipes) {
 				string name = Recipes.Name(recipe);
 				if (string.IsNullOrEmpty(name)) continue;
-				doc.Line(owned != null ? Compared(recipe, name, owned) : name, recipe);
+				if (owned != null) name = Compared(recipe, name, owned);
+				if (goods != null && recipe is WorkshopRecipeModel made && !Producible.Can(made, goods))
+					name = Loc.T("tooltips.building.cannot_produce", new { recipe = name });
+				doc.Line(name, recipe);
 			}
+		}
+
+		/// <summary>What a blueprint would let the settlement make or serve that nothing it has
+		/// does, for the pick's own line: "new: Pipes, Parts, cannot produce". Null when nothing.</summary>
+		public static string NewProducts(BuildingModel model) {
+			if (model == null || !GameData.InSettlement) return null;
+			var owned = model is WorkshopModel ? OwnedWorkshopGrades() : model is InstitutionModel ? OwnedInstitutionGrades() : null;
+			if (owned == null) return null;
+			HashSet<string> goods = null;
+			var names = new List<string>();
+			foreach (object recipe in Recipes.Of(model)) {
+				var good = Recipes.Product(recipe, out _);
+				var need = Recipes.Need(recipe);
+				string made = good?.Name ?? need?.Name;
+				if (made == null || owned.ContainsKey(made)) continue;
+				string name = good != null ? good.displayName.Text : need.DisplayName;
+				if (recipe is WorkshopRecipeModel workshop) {
+					if (goods == null) goods = Producible.With((WorkshopModel)model);
+					if (!Producible.Can(workshop, goods)) name = Loc.T("tooltips.building.cannot_produce", new { recipe = name });
+				}
+				if (!names.Contains(name)) names.Add(name);
+			}
+			return names.Count == 0 ? null : Loc.T("tooltips.building.new_products", new { products = string.Join(", ", names) });
 		}
 
 		private static string Compared(object recipe, string name, Dictionary<string, int> owned) {
