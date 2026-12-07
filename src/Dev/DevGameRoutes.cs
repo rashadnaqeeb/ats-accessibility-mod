@@ -30,6 +30,7 @@ namespace ATSAccessibility.Dev {
 
 		private sealed class KeyJob {
 			public readonly Queue<KeyboardState> Steps = new Queue<KeyboardState>();
+			public readonly Queue<char> Chars = new Queue<char>(); // one per step; '\0' = none
 			public int Wait;
 			public readonly ManualResetEventSlim Done = new ManualResetEventSlim(false);
 		}
@@ -80,6 +81,9 @@ namespace ATSAccessibility.Dev {
 			if (job.Wait > 0) { job.Wait--; return; }
 			if (job.Steps.Count == 0) { Finish(job); return; }
 			InputSystem.QueueStateEvent(keyboard, job.Steps.Dequeue());
+			// A real keyboard also sends the character a key types; the type-ahead listens for it.
+			char typed = job.Chars.Dequeue();
+			if (typed != '\0') InputSystem.QueueTextEvent(keyboard, typed);
 			job.Wait = 1; // each state is held for a full frame before the next
 		}
 
@@ -110,9 +114,11 @@ namespace ATSAccessibility.Dev {
 					keys.Add(key);
 				}
 				// Modifiers go down a frame before the key, as a hand would press them.
-				if (keys.Count > 1) job.Steps.Enqueue(new KeyboardState(keys.GetRange(0, keys.Count - 1).ToArray()));
+				if (keys.Count > 1) { job.Steps.Enqueue(new KeyboardState(keys.GetRange(0, keys.Count - 1).ToArray())); job.Chars.Enqueue('\0'); }
 				job.Steps.Enqueue(new KeyboardState(keys.ToArray()));
+				job.Chars.Enqueue(CharOf(keys));
 				job.Steps.Enqueue(new KeyboardState());
+				job.Chars.Enqueue('\0');
 				pressed.Append(chord).Append(' ');
 			}
 			if (job.Steps.Count == 0) return "[empty] POST key names as the body, for example: DownArrow Enter\n";
@@ -121,6 +127,26 @@ namespace ATSAccessibility.Dev {
 			lock (_keyJobs) _keyJobs.Enqueue(job);
 			if (!job.Done.Wait(30000)) return "[timeout] the keys were not all pressed within 30s\n";
 			return "pressed: " + pressed.ToString().TrimEnd() + "\n" + DevServer.Instance.SpokenSince(cursor, 200);
+		}
+
+		// The character a chord types: letters, digits and space, with Shift for capitals. Chords with
+		// Ctrl or Alt type nothing.
+		private static char CharOf(List<Key> keys) {
+			bool shift = false;
+			Key main = UnityEngine.InputSystem.Key.None;
+			foreach (var k in keys) {
+				if (k == UnityEngine.InputSystem.Key.LeftShift) shift = true;
+				else if (k == UnityEngine.InputSystem.Key.LeftCtrl || k == UnityEngine.InputSystem.Key.LeftAlt) return '\0';
+				else main = k;
+			}
+			if (main >= UnityEngine.InputSystem.Key.A && main <= UnityEngine.InputSystem.Key.Z) {
+				char c = (char)('a' + (main - UnityEngine.InputSystem.Key.A));
+				return shift ? char.ToUpperInvariant(c) : c;
+			}
+			if (main >= UnityEngine.InputSystem.Key.Digit1 && main <= UnityEngine.InputSystem.Key.Digit9) return (char)('1' + (main - UnityEngine.InputSystem.Key.Digit1));
+			if (main == UnityEngine.InputSystem.Key.Digit0) return '0';
+			if (main == UnityEngine.InputSystem.Key.Space) return ' ';
+			return '\0';
 		}
 
 		private static string LoadSave() {

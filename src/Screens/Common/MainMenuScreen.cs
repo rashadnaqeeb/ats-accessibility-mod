@@ -33,6 +33,8 @@ namespace ATSAccessibility.Screens.Common {
 
 		public override string Key => "common.mainmenu";
 		public override int Layer => 0;
+		// A popup over the menu pops this screen; closing it should return to the button that opened it.
+		public override bool KeepStateOnPop => true;
 
 		public override bool IsActive() {
 			if (SceneManager.GetActiveScene().name != MenuScene) { _anchor = null; return false; }

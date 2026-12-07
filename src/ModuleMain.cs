@@ -19,6 +19,8 @@ namespace ATSAccessibility {
 		private static bool _bootFocusPending;
 		// Tracks the host's master switch so turning the mod off releases the keyboard once.
 		private static bool _wasEnabled;
+		// True once this assembly's Load has completed at least once.
+		private static bool _startedBefore;
 
 		/// <summary>Where the mod's settings.json lives: survives a redeploy of the plugin folder.</summary>
 		private static string SettingsDir => Path.Combine(BepInEx.Paths.ConfigPath, "ATSAccessibility");
@@ -70,7 +72,8 @@ namespace ATSAccessibility {
 			Speech.SpeechManager.Initialize();
 			Speech.SpeechConfigRegistry.BuildConfigs();
 
-			// 5. Screens.
+			// 5. Screens. None is active while the game's loading screen covers everything.
+			ScreenManager.Suspended = () => UI.Controls.GameState.Loading;
 			Screens.Common.CommonRegistration.RegisterScreens();
 			Screens.Settlement.SettlementRegistration.RegisterScreens();
 			Screens.Buildings.BuildingsRegistration.RegisterScreens();
@@ -89,11 +92,13 @@ namespace ATSAccessibility {
 			// 6. Dev routes (inert unless the dev server started).
 			Dev.DevModuleRoutes.Register();
 			Dev.DevGameRoutes.Register();
-			// A test hook for the loader's rollback: with this marker in the plugin folder the module
-			// refuses to start, as a build with a broken Load would.
-			if (File.Exists(Path.Combine(Main.ModDir, "dev-fail-load")))
+			// A test hook for the loader's rollback: with this marker in the plugin folder a build
+			// that has never started refuses to, as a build with a broken Load would. A generation
+			// that has run before still starts, so the rollback to it can be watched.
+			if (!_startedBefore && File.Exists(Path.Combine(Main.ModDir, "dev-fail-load")))
 				throw new InvalidOperationException("dev-fail-load marker present: failing Load on purpose");
 #endif
+			_startedBefore = true;
 			Main.Log.Log("module loaded");
 		}
 

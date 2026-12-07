@@ -133,7 +133,8 @@ namespace ATSAccessibility.Modularity {
 			CurrentAssembly = asm;
 			_moduleType = type;
 			_module = module;
-			_loadedWriteTime = SafeWriteTime(_path);
+			// After a rollback the file on disk is still the build that failed: keep reporting it as stale.
+			if (countGeneration) _loadedWriteTime = SafeWriteTime(_path);
 			Main.Log?.Log("[module] gen " + Generation + " loaded: " + asm.GetName().Name);
 			return true;
 		}

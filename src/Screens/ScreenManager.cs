@@ -40,6 +40,10 @@ namespace ATSAccessibility.Screens {
 			}
 		}
 
+		/// <summary>While this answers true no screen is active, whatever each screen says: the game is
+		/// showing something over everything (its loading screen). Set by the module at load.</summary>
+		public static Func<bool> Suspended;
+
 		/// <summary>Add a screen to the poll. Call from an area's RegisterScreens. A screen that is only
 		/// ever pushed as a child (<see cref="Screen.PushChild"/>) is not registered.</summary>
 		public static void Register(Screen screen) {
@@ -68,6 +72,7 @@ namespace ATSAccessibility.Screens {
 		/// so screens on the same layer keep their registration order.</summary>
 		private static List<Screen> Resolve() {
 			var active = new List<Screen>();
+			if (Suspended != null && Suspended()) return active;
 			for (int i = 0; i < _registered.Count; i++)
 				if (SafeIsActive(_registered[i])) active.Add(_registered[i]);
 			return active.OrderBy(s => s.Layer).ToList();
@@ -131,6 +136,7 @@ namespace ATSAccessibility.Screens {
 			_registered.Clear();
 			_focused = null;
 			PreviousFocused = null;
+			Suspended = null;
 		}
 	}
 }
