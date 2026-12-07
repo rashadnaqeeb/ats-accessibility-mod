@@ -139,6 +139,7 @@ namespace ATSAccessibility.UI {
 			_lastSpokenKey = null;
 			_lastSpokenNode = null;
 			_pendingFocus = null;
+			_pendingStop = null;
 			_live.Rebaseline();
 		}
 
@@ -163,7 +164,7 @@ namespace ATSAccessibility.UI {
 			}
 			_lastIdleRender = UnityEngine.Time.frameCount;
 
-			if (_state.CurKey == null && _pendingFocus == null) {
+			if (_state.CurKey == null && _pendingFocus == null && _pendingStop == null) {
 				// Unfocused screens (the map has the keyboard) stay unfocused until Tab seats a cursor.
 				if (Screen.StartUnfocused) return;
 				if (!_graph.Rerender()) return; // no content yet — Reconcile will seat the start node once there is
@@ -175,21 +176,27 @@ namespace ATSAccessibility.UI {
 					if (land != null) _graph.Focus(land.Id);
 				}
 			} else {
+				// A request made while nothing is focused (a map key that enters the HUD at a named
+				// stop): rerendering seats the start node as a side effect, so a request whose target
+				// is not there must put an unfocused screen back as it was.
+				bool wasUnfocused = _state.CurKey == null;
+				bool landed = !wasUnfocused;
 				if (!_graph.Rerender()) return; // nothing focusable this frame — retry
 				if (_pendingFocus != null) {
 					// One retry frame for a target focused mid-build; a target that still isn't in the
 					// render was removed — drop the request rather than re-seating every frame.
 					if (_graph.Current.Nodes.ContainsKey(_pendingFocus)) {
-						_graph.Focus(_pendingFocus);
+						landed |= _graph.Focus(_pendingFocus);
 						if (!_pendingAnnounce) { _lastSpokenKey = _pendingFocus; _lastSpokenNode = _graph.CurrentNode; }
 					}
 					_pendingFocus = null;
 				}
 				if (_pendingStop != null) {
 					var land = KeyGraph.StopLanding(_graph.Current, _graph.State, _pendingStop);
-					if (land != null) _graph.Focus(land.Id);
+					if (land != null) landed |= _graph.Focus(land.Id);
 					_pendingStop = null; // announce rides the normal differ below
 				}
+				if (!landed && Screen.StartUnfocused) { Blur(); return; }
 			}
 
 			var node = _graph.CurrentNode;
