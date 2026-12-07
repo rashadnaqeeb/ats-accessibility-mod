@@ -1,51 +1,38 @@
-using Eremite.WorldMap;
 using UnityEngine;
 
 namespace ATSAccessibility.Map.Scanner {
 	/// <summary>
-	/// Distance and direction on the world map's hexes, for the scanner.
-	///
-	/// INTERIM: the map core is getting one hex geometry for the whole mod (thread K3). Until it is
-	/// on this branch, this class answers from the game's own cube and world-position helpers, and
-	/// gives every direction as one distance and a compass point. When K3's API lands, every method
-	/// here becomes a call into it and nothing else in the scanner changes.
+	/// The scanner's view of the world map's geometry. It has none of its own: every answer is the
+	/// map core's <see cref="HexGeometry"/>, the one hex geometry of the mod.
 	/// </summary>
 	internal sealed class HexScanGeometry: IScanGeometry {
-		private readonly ScanDirectionWords _words;
+		private static Vector3Int Cube(ScanPos position) => WorldScanner.Cube(position);
 
-		public HexScanGeometry(ScanDirectionWords words) {
-			_words = words;
-		}
+		public int Distance(ScanPos from, ScanPos to) => HexGeometry.Distance(Cube(from), Cube(to));
 
-		public int Distance(ScanPos from, ScanPos to) => WorldScanner.Cube(from).CubicDistanceTo(WorldScanner.Cube(to));
+		public string DirectionString(ScanPos from, ScanPos to) => HexGeometry.Path(Cube(from), Cube(to));
 
-		// Where the game draws the hexes, in hex widths.
-		private static Vector2 Offset(ScanPos from, ScanPos to) {
-			Vector3 a = WorldScanner.Cube(from).CubicToWorld(), b = WorldScanner.Cube(to).CubicToWorld();
-			return new Vector2(b.x - a.x, b.y - a.y) / WorldMapUtils.HexSize;
-		}
-
-		public string DirectionString(ScanPos from, ScanPos to) => CompassString(from, to);
-
-		public string CompassString(ScanPos from, ScanPos to) {
-			if (from == to) return "";
-			var offset = Offset(from, to);
-			return _words.Step(Distance(from, to), ScanBearing.Point(offset.x, offset.y));
-		}
+		public string CompassString(ScanPos from, ScanPos to) => HexGeometry.Bearing(Cube(from), Cube(to));
 
 		public bool InArc(ScanPos from, ScanPos to, ScanDirection direction) {
-			var offset = Offset(from, to);
-			return ScanBearing.InArc(offset.x, offset.y, direction);
+			float centre = direction == ScanDirection.North ? HexGeometry.ArcNorth
+				: direction == ScanDirection.East ? HexGeometry.ArcEast
+				: direction == ScanDirection.South ? HexGeometry.ArcSouth
+				: HexGeometry.ArcWest;
+			return HexGeometry.BearingInArc(Cube(from), Cube(to), centre, HexGeometry.QuarterArc);
 		}
 
 		public void Displacement(ScanPos from, ScanPos to, out double right, out double up) {
-			var offset = Offset(from, to);
-			right = offset.x;
-			up = offset.y;
+			var displacement = HexGeometry.Displacement(Cube(from), Cube(to));
+			right = displacement.x;
+			up = displacement.y;
 		}
 
-		public string CoordinateString(ScanPos position) => "";
+		public string CoordinateString(ScanPos position) => HexGeometry.Coordinates(Cube(position));
 
-		public string DirectionName(ScanDirection direction) => _words.Name(direction);
+		public string DirectionName(ScanDirection direction)
+			=> HexGeometry.DirectionText(direction == ScanDirection.North ? "n"
+				: direction == ScanDirection.East ? "e"
+				: direction == ScanDirection.South ? "s" : "w");
 	}
 }

@@ -4,7 +4,9 @@ namespace ATSAccessibility.Map.Scanner {
 	internal static class ScanDetails {
 		/// <summary>Open the details of a game object. False when it has none.</summary>
 		public static bool Open(object thing) {
-			return false; // until the details renderers are merged into this branch
+			if (!UI.Tooltips.Details.Knows(thing)) return false;
+			UI.Tooltips.Details.Open(thing);
+			return true;
 		}
 	}
 }

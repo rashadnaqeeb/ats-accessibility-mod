@@ -48,7 +48,7 @@ namespace ATSAccessibility.Map.Scanner {
 		protected override string Describe(ScanPos position) => TileReadout.Describe(new Vector2Int(position.X, position.Y));
 
 		protected override void OpenPlaceDetails(ScanPos position)
-			=> TileDetails.Open(TileInfo.At(new Vector2Int(position.X, position.Y)));
+			=> SettlementMap.OpenDetails(TileInfo.At(new Vector2Int(position.X, position.Y)));
 
 		// A settlement is some 70 tiles across: full pan at 24 tiles to the side, an octave over 24 up.
 		protected override void BeepScale(out double panSteps, out double stepsPerSemitone) {

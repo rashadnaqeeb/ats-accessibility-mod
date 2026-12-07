@@ -51,11 +51,29 @@ For S2 (scanner, bookmarks, range guide, quick readouts) and W1.
 - `SettlementMap.Cursor.CoordinatesOf(position)` gives the spoken coordinates, relative to the main hearth. `TileCursor.Home()` is that hearth tile.
 - The cursor's own action keys are constants in `SettlementMap.Actions` and `HexMap.Actions`.
 
+## Hex geometry
+
+The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests in `HexMath`). The scanner and every readout that says where something lies must use it and have none of their own. It is ported from the Civ V mod's HexGeom.
+
+- The grid is flat-topped, as measured on screen. The six steps, clockwise: north (0,-1,1), north-east (1,-1,0), south-east (1,0,-1), south (0,1,-1), south-west (-1,1,0), north-west (-1,0,1). Indexes: `HexMath.N`, `NE`, `SE`, `S`, `SW`, `NW`. There is no step straight east or west.
+- The layout is one table, `HexMath.Steps`. Names and keys hang off it.
+- Keys: Q north-west, W north, E north-east, Z south-west, X south, C south-east. The numpad mirrors them: 7, 8, 9, 1, 2, 3, and 5 reads the current hex. The arrow keys do not move the hex cursor, so Ctrl+arrows and the arrows themselves are free for tools.
+- `HexGeometry.Distance(from, to)`: steps.
+- `HexGeometry.Path(from, to)`: the way there along the two directions that span it, "2n, 3ne". Empty for the same hex: say your own "here" (`map.hex.here`).
+- `HexGeometry.Bearing(from, to)`: distance and the nearest of eight compass points, "5e".
+- `HexGeometry.BearingAngle(from, to)`: radians counter-clockwise from east, or null. `BearingInArc(from, to, centre, halfWidth)` with `ArcEast`, `ArcNorth`, `ArcWest`, `ArcSouth` and `QuarterArc` for a directional scan.
+- `HexGeometry.Displacement(from, to)`: a `Vector2` of columns (right) and rows (up), raw grid units, for a beep's pan and pitch.
+- `HexGeometry.Coordinates(position)`: spoken coordinates relative to the capital, "1, 0.5".
+- `HexGeometry.Rank(centre, target)`: tie-break among equal distances, in spoken order. `Within(centre, radius)`: every position in range.
+- `HexGeometry.Neighbour(position, direction)`, `Offset(direction)`, `DirectionName(direction)`, `DirectionText("ne")`.
+- Directions are short ("2ne") by default and long ("2 northeast") with the player's setting `MapSettings.LongDirections`. Always go through `HexGeometry` so the setting applies.
+- K on the world map speaks the way from the cursor to the capital, or the coordinates when coordinate reading (Alt+K, `MapSettings.Coordinates`) is on.
+
 ## Readout pieces
 
 - A tile readout is a list of pieces joined with commas. Add one without touching the core: `TileReadout.Add("rainpunk", 460, tile => ...)`. Hexes: `HexReadout.Add("distance", 350, hex => ...)`.
 - A piece returns a short phrase or null. It reads the live game each time.
-- Order values of the core's pieces are in `TileReadout.Order` (glade 100, object 200, ground 300, impassable 400, blight 450, villagers 500, coordinates 900; 0 is free for a mode's prefix such as "selected") and `HexReadout.Order` (unexplored 100, biome 200, kind 300).
+- Order values of the core's pieces are in `TileReadout.Order` (glade 100, object 200, ground 300, impassable 400, blight 450, villagers 500, coordinates 900; 0 is free for a mode's prefix such as "selected") and `HexReadout.Order` (unexplored 100, biome 200, kind 300, coordinates 900).
 - By default a piece is skipped under fog (an unrevealed glade, an unexplored hex). Pass `PieceVisibility.Hidden` or `Both` to speak there.
 - Pass `transient: true` for a phrase that changes without the tile changing. Ctrl+arrow compares tiles without those.
 - A piece that throws loses its own phrase and is logged once.
@@ -68,8 +86,9 @@ For S2 (scanner, bookmarks, range guide, quick readouts) and W1.
 
 ## Details
 
-- I on a tile or hex (also F1 in the settlement) calls `TileDetails.Open(tile)` or `HexDetails.Open(hex)`.
-- Today these speak the game's tooltip texts as one line. When the details renderers are merged, only `Lines` in those two files changes.
+- I on a tile or hex (also F1 in the settlement) calls `SettlementMap.OpenDetails(tile)` or `HexMap.OpenDetails(hex)`, which hand the game's live object to `Details.Open` (`src/UI/Tooltips`). One plain line is spoken; anything longer opens the details reader over the map, and Escape returns.
+- The object for a tile is `SettlementMap.DetailsThing(tile)`: the glade state under fog, else what stands on the tile, else the ground. For a hex it is the `WorldField`.
+- The map writes no details text. A kind that reads wrong is fixed in its renderer.
 
 ## Map modes
 

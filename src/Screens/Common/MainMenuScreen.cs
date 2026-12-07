@@ -1,10 +1,9 @@
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
-using Eremite;
+using Eremite.View.GameNews;
 using Eremite.View.HUD;
 using Eremite.View.Menu;
-using Eremite.View.UI.Platforms;
 using Eremite.Voting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -13,16 +12,17 @@ using UnityEngine.UI;
 namespace ATSAccessibility.Screens.Common {
 	/// <summary>
 	/// The game's main menu. The game has no single view class for it: the menu canvas holds
-	/// independent button components (LoadGameButton, OptionsButton, QuitAppButton,
-	/// CreditsMenuButton, RoadmapButton, LinkButton, ProfilesPanel, DlcShopButton, VotingPanel),
-	/// each wiring its own Unity Button. So the screen lists the canvas's shown buttons, in the
-	/// order the canvas holds them, and presses them.
+	/// independent button components (LoadGameButton, NewGameButton, OptionsButton,
+	/// QuitAppButton, CreditsMenuButton, RoadmapButton, LinkButton, ProfilesPanel, DlcShopButton,
+	/// VotingPanel, MenuNewsPanel), each wiring its own Unity Button. So the screen lists the
+	/// canvas's shown buttons, in the order the canvas holds them, and presses them.
 	///
-	/// Three Tab stops: the main buttons (Play, Options, Quit); everything else on the canvas
-	/// (credits, links, the profile button with the current profile's name, the DLC buttons named
-	/// by their tooltips); the version line.
+	/// Tab stops: the main buttons (Play, Options, Quit); everything else on the canvas (credits,
+	/// links, the profile button with the current profile's name, the vote button with its time
+	/// left, the DLC buttons, which are icons named by their tooltips); the news, when the game
+	/// shows any; the version line.
 	///
-	/// The screen steps aside while any game popup is open over the menu.
+	/// The popups these buttons open have screens of their own and cover this one.
 	/// </summary>
 	public sealed class MainMenuScreen: Screen {
 		private const string MenuScene = "Menu";
@@ -32,56 +32,58 @@ namespace ATSAccessibility.Screens.Common {
 		private LoadGameButton _anchor;
 
 		public override string Key => "common.mainmenu";
-		public override int Layer => 0;
-		// A popup over the menu pops this screen; closing it should return to the button that opened it.
+		public override int Layer => Layers.Base;
+		// A popup with no screen of its own takes this screen off the stack while it is up; coming
+		// back should land on the button that opened it.
 		public override bool KeepStateOnPop => true;
 
 		public override bool IsActive() {
 			if (SceneManager.GetActiveScene().name != MenuScene) { _anchor = null; return false; }
 			if (_anchor == null) _anchor = Object.FindObjectOfType<LoadGameButton>();
-			if (_anchor == null || !_anchor.gameObject.activeInHierarchy) return false;
-			return !MB.PopupsService.AnyPopupActive();
+			return _anchor != null && _anchor.gameObject.activeInHierarchy;
 		}
 
 		public override void Build(GraphBuilder b) {
 			if (_anchor == null) return;
 			Transform main = _anchor.transform.parent;
 			Transform canvas = _anchor.GetComponentInParent<Canvas>().rootCanvas.transform;
+			var news = canvas.GetComponentInChildren<MenuNewsPanel>(false);
 
 			b.BeginStop("main").PushContext(Loc.T("common.mainmenu.title"), Loc.T("common.role.list"));
-			foreach (var button in main.GetComponentsInChildren<Button>(false))
-				b.AddItem(ControlId.Referenced(button, "mainmenu:main:" + button.GetInstanceID()), ControlNodes.Button(button));
+			foreach (var button in main.GetComponentsInChildren<Button>(false)) b.Button(button);
 			b.PopContext();
 
 			b.BeginStop("more");
 			foreach (var button in canvas.GetComponentsInChildren<Button>(false)) {
 				if (button.transform.IsChildOf(main)) continue;
-				var id = ControlId.Referenced(button, "mainmenu:more:" + button.GetInstanceID());
+				if (news != null && button.transform.IsChildOf(news.transform)) continue;
+				if (string.IsNullOrWhiteSpace(ControlLabels.Of(button))) continue; // an unnamed decoration button
 
-				// The profile button says which profile is active beside it.
+				// The profile button says which profile is active beside it, the vote button how
+				// long the vote stays open.
 				var profiles = button.GetComponentInParent<ProfilesPanel>();
-				if (profiles != null) {
-					b.AddItem(id, ControlNodes.Button(button, null, () => profiles.profileText.text, null));
-					continue;
-				}
+				var voting = button.GetComponentInParent<VotingPanel>();
+				var node = b.Button(button);
+				if (profiles != null) node.WithValue(() => profiles.profileText.text);
+				else if (voting != null) node.WithValue(() => voting.timeText.text);
+			}
 
-				// A DLC button is an icon: its name and description are its tooltip's.
-				var dlc = button.GetComponent<DlcShopButton>();
-				if (dlc != null) {
-					SimpleTooltipRemoteTrigger tip = dlc.trigger;
-					b.AddItem(id, ControlNodes.Button(button, () => tip.headerSource?.Invoke(), () => tip.descSource?.Invoke()));
-					continue;
+			if (news != null) {
+				b.BeginStop("news").PushContext(Loc.T("common.mainmenu.news"), Loc.T("common.role.list"));
+				foreach (var slot in news.slots) {
+					if (slot == null || !slot.gameObject.activeInHierarchy) continue;
+					b.Text(slot.header);
+					b.Text(slot.content);
+					b.Button(slot.linkButton, () => slot.linkText.text);
 				}
-
-				if (ControlNodes.LabelOf(button) == null) continue; // an unlabeled decoration button
-				b.AddItem(id, ControlNodes.Button(button));
+				b.Button(news.updatesButton);
+				b.PopContext();
 			}
 
 			var version = canvas.GetComponentInChildren<VersionText>(false);
 			if (version != null) {
 				b.BeginStop("version");
-				b.AddItem(ControlId.Structural("mainmenu:version"),
-					GraphNodes.Text(() => Loc.T("common.mainmenu.version", new { version = version.text.text })));
+				b.Line("mainmenu:version", () => Loc.T("common.mainmenu.version", new { version = version.text.text }));
 			}
 		}
 	}

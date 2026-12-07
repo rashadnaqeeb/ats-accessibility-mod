@@ -98,7 +98,7 @@ namespace ATSAccessibility.Map.Scanner {
 				if (category != null && taxonomy.Find(category.Key) == null) taxonomy.Add(category);
 			}
 			var text = ScanText.Instance;
-			var words = new ScanDirectionWords(text, () => ScannerSettings.LongDirections);
+			var words = new ScanDirectionWords(text, () => MapSettings.LongDirections);
 			var nav = new ScanNav(taxonomy, CreateGeometry(words), this, text);
 			foreach (var backend in CreateBackends()) nav.AddBackend(backend);
 			foreach (var backend in _extraBackends) nav.AddBackend(backend);

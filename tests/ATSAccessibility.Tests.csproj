@@ -28,6 +28,11 @@
     <Compile Include="../src/Map/Scanner/Core/**/*.cs" LinkBase="ScannerSources" />
   </ItemGroup>
 
+  <!-- The world map's hex arithmetic: numbers only. -->
+  <ItemGroup>
+    <Compile Include="../src/Map/HexMath.cs" LinkBase="MapSources" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
     <PackageReference Include="xunit" Version="2.6.2" />

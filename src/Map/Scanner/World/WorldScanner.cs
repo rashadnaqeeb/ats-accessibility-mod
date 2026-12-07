@@ -45,7 +45,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		protected override void MoveCursor(ScanPos position) => HexMap.Cursor.JumpTo(Cube(position), announce: false);
 		protected override string Describe(ScanPos position) => HexReadout.Describe(Cube(position));
-		protected override void OpenPlaceDetails(ScanPos position) => HexDetails.Open(HexInfo.At(Cube(position)));
+		protected override void OpenPlaceDetails(ScanPos position) => HexMap.OpenDetails(HexInfo.At(Cube(position)));
 
 		// The world map is a dozen hexes across: the Civ V mod's scale.
 		protected override void BeepScale(out double panSteps, out double stepsPerSemitone) {
@@ -53,7 +53,7 @@ namespace ATSAccessibility.Map.Scanner {
 			stepsPerSemitone = 1;
 		}
 
-		protected override IScanGeometry CreateGeometry(ScanDirectionWords words) => new HexScanGeometry(words);
+		protected override IScanGeometry CreateGeometry(ScanDirectionWords words) => new HexScanGeometry();
 
 		protected override void BuildTaxonomy(ScanTaxonomy taxonomy) {
 			taxonomy.Add(new ScanCategoryDef(Settlements, ScanLabel.Key("scanner.world.settlements")));

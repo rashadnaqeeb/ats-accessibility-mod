@@ -71,7 +71,9 @@ The map has the keyboard by default. Tab enters the HUD; Tab past the end or Esc
 5. Goods: a tree by category, with amounts and trends.
 6. Windows: orders, trader, trade routes, recipes, consumption, payments, trends, encyclopedia. Replaces F2.
 
-Unfocused, the map keys stay as they are now: arrows, speed, pause, scanner, bookmarks, worker keys, D, E, and the S, V, T and O quick readouts.
+Unfocused, the map keys stay as they are now: arrows, speed, pause, bookmarks, worker keys, D, E, and the S, V, T and O quick readouts. The exception is the scanner.
+
+The scanner is the Civ V mod's scanner system, taken in completely (its model, keys, announcements, settings, search, favourites, snapping and beeps), on both maps. It replaces the old mod's scanner.
 
 ### Building panels
 
@@ -81,7 +83,7 @@ Recipes are a table. Columns: active, priority, limit, ingredients. Plus and Min
 
 ### World map
 
-Same shape: the hex cursor has the keyboard, Tab enters the HUD (cycle, seals, currencies, tutorials, windows). The field panel, embark screen, capital and upgrades are ordinary screens.
+Same shape: the hex cursor has the keyboard, Tab enters the HUD (cycle, seals, currencies, tutorials, windows). Hex handling comes from the Civ V mod: six hex keys and its distance and direction phrasing. The arrow keys do not move the hex cursor. This game's hexes are flat-topped on screen (measured), so the keys are Q north-west, W north, E north-east, Z south-west, X south, C south-east. The field panel, embark screen, capital and upgrades are ordinary screens.
 
 ### Coverage
 
@@ -139,5 +141,6 @@ To prove in the first stage, in CrossOver:
 - CrossOver is the main test target.
 - Reflection is fine where the game forces it.
 - No catch-all reader. Popups are covered by generic handling for families, or by very short screens.
+- Hex handling and the whole scanner system come from the Civ V mod. No arrow keys on the world map.
 
 The work is split up in `rewrite-plan.md`.

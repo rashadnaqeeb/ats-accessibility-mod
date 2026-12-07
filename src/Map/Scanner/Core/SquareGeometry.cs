@@ -17,14 +17,14 @@ namespace ATSAccessibility.Map.Scanner {
 
 		/// <summary>A compass point: one of n, ne, e, se, s, sw, w, nw.</summary>
 		public string Point(string point) {
-			// loc-used: scanner.dir.*
-			string key = "scanner.dir." + point;
-			return _text.Text(Long ? key + ".long" : key);
+			// The map core's words, shared with the world map's hex geometry.
+			// loc-used: map.dir.*
+			return _text.Text(Long ? "map.dir.long." + point : "map.dir." + point);
 		}
 
 		/// <summary>A count of steps one way: "3e", or "3 east".</summary>
 		public string Step(int count, string point)
-			=> _text.Text(Long ? "scanner.dir.step.long" : "scanner.dir.step", new { count, direction = Point(point) });
+			=> _text.Text(Long ? "map.dir.step.long" : "map.dir.step", new { count, direction = Point(point) });
 
 		public string Name(ScanDirection direction) {
 			switch (direction) {

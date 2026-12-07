@@ -108,7 +108,7 @@ namespace ATSAccessibility.Map {
 			Add("blight", Order.Blight, BlightText);
 			Add("villagers", Order.Villagers, VillagersText, transient: true);
 			Add("coordinates", Order.Coordinates,
-				t => SettlementMap.SpeakCoordinates ? SettlementMap.Cursor.CoordinatesOf(t.Position) : null,
+				t => MapSettings.Coordinates ? SettlementMap.Cursor.CoordinatesOf(t.Position) : null,
 				PieceVisibility.Both, transient: true);
 		}
 

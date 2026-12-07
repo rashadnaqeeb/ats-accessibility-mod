@@ -33,7 +33,7 @@ The scanner does not move the cursor unless asked. It looks at the game again on
 ### Distance and direction
 
 - Settlement: steps east or west, then north or south: "3e, 5n". East is the way the Right arrow moves, north the way Up moves.
-- World map: steps along the hex directions.
+- World map: steps along the two hex directions that span the way, clockwise from north: "2n, 3ne". The geometry is the map core's `HexGeometry`; the scanner has none of its own for hexes.
 - Distance is counted in cursor steps.
 
 ### Settlement categories
@@ -72,10 +72,11 @@ All off by default. Under "Scanner" in the mod settings:
 - Move the cursor to each scanner entry.
 - Scanner reads coordinates: adds the entry's coordinates before the count.
 - Scanner uses one compass direction: "6ne" in place of "3e, 5n". End always gives the steps.
-- Long compass directions: "3 east" in place of "3e".
 - Scanner can limit entries to one direction: turns on Ctrl+Shift+arrows.
 - Scanner plays a direction beep: a short tone on each landing. Left or right is the pan, higher or lower the pitch, further is quieter.
 - Distance at which the beep fades out.
+
+"Long compass directions" ("3 east" in place of "3e") is a map setting and applies here too.
 
 ## For other threads
 

@@ -62,6 +62,13 @@ namespace ATSAccessibility.UI {
 			Common = () => RoleWord("tab"),
 		};
 
+		/// <summary>A text field: value = its text; activation starts typing in it.</summary>
+		public static readonly ControlType TextField = new ControlType {
+			Key = "text_field",
+			Order = StandardOrder,
+			Common = () => RoleWord("text_field"),
+		};
+
 		/// <summary>One binding slot of a key-binding row (label and current combo; rebind and clear).</summary>
 		public static readonly ControlType KeyBinding = new ControlType {
 			Key = "key_binding",
@@ -90,6 +97,6 @@ namespace ATSAccessibility.UI {
 		};
 
 		/// <summary>Every registered type, for settings registration. New types are added here.</summary>
-		public static readonly ControlType[] All = { Button, Toggle, Slider, RadioButton, ComboBox, Tab, KeyBinding, Item, Group, Text };
+		public static readonly ControlType[] All = { Button, Toggle, Slider, RadioButton, ComboBox, Tab, TextField, KeyBinding, Item, Group, Text };
 	}
 }
