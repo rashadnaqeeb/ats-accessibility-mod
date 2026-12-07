@@ -32,9 +32,6 @@ namespace ATSAccessibility.Screens.Common {
 
 		public override string Key => "common.mainmenu";
 		public override int Layer => Layers.Base;
-		// A popup with no screen of its own takes this screen off the stack while it is up; coming
-		// back should land on the button that opened it.
-		public override bool KeepStateOnPop => true;
 
 		public override bool IsActive() {
 			if (SceneManager.GetActiveScene().buildIndex != Scenes.MenuIndex) { _anchor = null; return false; }

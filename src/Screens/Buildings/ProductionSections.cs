@@ -123,8 +123,15 @@ namespace ATSAccessibility.Screens.Buildings {
 				? engine.labelText.text
 				: Loc.T("buildings.rainpunk.engine", new { number });
 			Func<string> value = () => Loc.T("buildings.rainpunk.asked", new { level = Mathf.RoundToInt(engine.RequestedLevel) });
-			Action raise = () => { if (!Press.Left(gauge)) ControlNodes.Refuse(); };
-			Action lower = () => { if (!Press.Right(gauge)) ControlNodes.Refuse(); };
+			// At either end the game takes the click and only plays its failed sound.
+			Action raise = () => {
+				bool full = engine.RequestedLevel >= engine.MaxLevel;
+				if (!Press.Left(gauge) || full) ControlNodes.Refuse();
+			};
+			Action lower = () => {
+				bool off = engine.RequestedLevel <= 0f;
+				if (!Press.Right(gauge) || off) ControlNodes.Refuse();
+			};
 			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(); else lower(); }, () => Press.Usable(gauge));
 			node.StateText = ControlNodes.Unrefused(value);
 			node.OnActivate = raise;
