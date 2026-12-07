@@ -74,12 +74,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				Tts.Speak(model.GetConstructionBlockDesc() ?? Loc.T("common.press.unavailable"), interrupt: true);
 				return;
 			}
-			if (!Press.CanPress(slot.button)) {
-				ControlNodes.Refuse();
-				return;
-			}
-			// A starter that refuses says why itself.
-			SettlementMap.BeginPlacement(model);
+			// The starter says nothing when it refuses; what it starts announces itself.
+			if (!Press.CanPress(slot.button) || !SettlementMap.BeginPlacement(model)) ControlNodes.Refuse();
 		}
 
 		// "5 Planks, 2 Bricks", at the cost the settlement's effects make it now.
