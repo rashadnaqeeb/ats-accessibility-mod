@@ -174,6 +174,11 @@ namespace ATSAccessibility {
 		}
 
 		private static bool IsTriggeringPrefix(InputAction action, ref bool __result) {
+			// A click the mod sends "with Shift": the game's handler asks for the modifier during it.
+			if (action != null && UI.Controls.Press.Simulates(action.name)) {
+				__result = true;
+				return false;
+			}
 			if (!Swallows(action)) return true;
 			// Mouse clicks read these to tell a plain click from a Shift, Ctrl or Alt click.
 			if (action != null && action.name.StartsWith("InputModifier", StringComparison.Ordinal)) return true;

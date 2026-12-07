@@ -172,13 +172,16 @@ namespace ATSAccessibility.UI.Controls {
 		}
 
 		/// <summary>A number with a minus and a plus button beside it (priorities, recipe limits,
-		/// trade offer amounts). Plus and Minus click the game's buttons. The game reads Shift and
-		/// Ctrl itself while a button is clicked, so a large step (Shift) does whatever Shift and
-		/// click does in that panel: ten at a time on a recipe limit, "everywhere" on a priority.</summary>
+		/// trade offer amounts). Plus and Minus click the game's buttons. A large step (Shift) is
+		/// the game's own Shift and click (<see cref="ClickModifier.More"/>), so it does whatever
+		/// that does in the panel: ten at a time on a recipe limit, "everywhere" on a priority.
+		/// Where the panel gives Shift no meaning it is a plain click.</summary>
 		public static NodeVtable Stepper(Func<string> label, Func<string> value, Component minus, Component plus) {
 			var node = GraphNodes.Slider(label, value, null, () => Press.CanPress(minus) || Press.CanPress(plus));
 			node.StateText = Unrefused(value);
-			node.OnAdjust = (sign, large) => Click(sign > 0 ? plus : minus);
+			node.OnAdjust = (sign, large) => {
+				if (!Press.Left(sign > 0 ? plus : minus, large ? ClickModifier.More : ClickModifier.None)) Refuse();
+			};
 			return node;
 		}
 
@@ -275,6 +278,15 @@ namespace ATSAccessibility.UI.Controls {
 		/// a second control that stands for it, or a handler outside MultiButton).</summary>
 		public static NodeVtable WithRightClick(this NodeVtable node, Component control) {
 			node.OnSecondary = () => RightClick(control);
+			return node;
+		}
+
+		/// <summary>Make Backspace click a control with one of the game's click modifiers held
+		/// (what Shift and click, or Ctrl and click, does on it).</summary>
+		public static NodeVtable WithModifiedClick(this NodeVtable node, Component control, ClickModifier modifier) {
+			node.OnSecondary = () => {
+				if (!Press.Left(control, modifier)) Refuse();
+			};
 			return node;
 		}
 

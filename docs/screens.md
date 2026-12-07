@@ -95,7 +95,7 @@ Each of these skips a control that is null or that the game is not showing (inac
 - `b.Toggle(toggle)`: Unity `Toggle`, the game's `ToggleButton`, `ToggleMultiButton` and `MasterToggle` (on, off or mixed).
 - `b.Toggle(button, () => isOn)`: a plain button the view treats as a switch.
 - `b.Slider(slider)`: Plus and Minus step it, Shift for a large step; Left and Right too, outside a table. Pass `value:` when the game shows the number its own way.
-- `b.Stepper(label, value, minusButton, plusButton)`: a number between a minus and a plus button. Plus and Minus click the game's buttons.
+- `b.Stepper(label, value, minusButton, plusButton)`: a number between a minus and a plus button. Plus and Minus click the game's buttons; with Shift it is the game's own Shift and click (see "Clicks with Shift or Ctrl").
 - `b.Dropdown(dropdown)`: Enter opens the options as a list starting on the current one.
 - `b.TextField(inputField)`: Enter starts typing in the game's own field (see "Typing").
 - `b.Tab(tabsButton)`, `b.Tab(animatedTab, panel)`, `b.Tab(button, () => picked)`: tabs and category buttons.
@@ -108,7 +108,7 @@ Adjusting a node, chained after any of the above:
 
 - `.WithValue(() => text)`: a live value spoken after the name ("Change Profile, Default"). A value that changes while focused is spoken.
 - `.WithDetails(Details.Of(model))`: what Space reads (see "Details"). Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
-- `.WithRightClick(control)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
+- `.WithRightClick(control)`, `.WithModifiedClick(control, ClickModifier.More)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 
 A node that is not over one control: build it with `GraphNodes` (`Button`, `Toggle`, `ChoiceOption`, `Text`, `Heading`) and add it with `b.AddItem(id, node)`. Its actions must still press game controls (`Press.Left`, `Set`).
@@ -150,10 +150,30 @@ Facts about the game's controls that decide what works:
 
 - `ButtonAdv` does not fire `Button.onClick` and ignores `interactable`: it asks its own `CanInteract`. A refusing one is still clicked, so its failed-click sound plays.
 - Some views lock a button by disabling the `Button` component, not `interactable`. `Press.CanPress` covers both.
-- The game reads Shift and Ctrl itself at the moment of a click (`InputService.IsTriggering(InputModifierMore)`). The mod does not fake them. So Shift held while the mod clicks does what Shift and click does in that panel: ten at a time on a recipe limit, "apply everywhere" on a priority, "all workers" on a worker slot. Say so in your key help where it matters.
 - A search box acts when its edit ends, not per letter. An amount field acts per letter.
 - A dropdown may refuse a pick and put the old value back (a locked difficulty). The live value says what happened.
-- Two radial menus (`GoodsMenu`, hover to pick) have no control to click. If your area meets one, ask K1.
+
+### Clicks with Shift or Ctrl
+
+The game's click handlers ask its input service, at the moment of the click, whether a modifier is held: ten at a time on a recipe limit, "apply everywhere" on a priority, "all workers" on a worker slot, the next priority on an ingredient. The mod can send such a click without the key:
+
+- `Press.Left(control, ClickModifier.More)` (Shift by default), `ClickModifier.Control` (Ctrl), `ClickModifier.Alternative` (Alt). For the length of that one click the game's input service answers that the modifier is held, so the game's own handler takes its modified path. The mod writes no game state.
+- A stepper's large step (Shift and Plus or Minus) already is `ClickModifier.More`.
+- For a button, give the modified click to Backspace with `.WithModifiedClick(control, ClickModifier.More)`, or to a key of your own.
+- A real Shift or Ctrl the player holds is still seen by the game as well. Read the view's handler to know what each modifier means there, and say it in your key help.
+
+## The game's pick rings and amount pickers
+
+The game has small widgets that pop up under the mouse and take it over. They are covered already, in `src/Screens/Common/PickerScreens.cs`, whoever opens them. Your screen only presses the slot that opens one; the widget's screen takes the focus and gives it back when the widget closes. Do not declare their content in your screen.
+
+- The ring of alternative goods (`GoodsMenu`: a glade event's or the poro's requirement that takes one of several goods). Each good reads its name and the amount in storage. Enter picks it. The game has nothing to click here: it marks the good under the mouse and watches the raw mouse button. So the mod sends the slot the pointer through the event system, which marks it, and then runs the ring's own click handler, which takes the marked good, refuses a locked one with the game's failed sound, and closes the ring. This is the one place the mod calls a view's handler instead of pressing a control.
+- The ring of alternative ingredients (`IngredientsMenu`, from a recipe's ingredient slot). Each ingredient is a switch: Enter allows or forbids it. Plus or Backspace is the game's Shift and click, which moves its priority one step round 0 to 3; Minus goes the other way (three such clicks).
+- Every ring built on `RadialMenu`: a worker slot's species (`RacesMenu`, with "Remove worker"), the cornerstone forge's hook, effect and picture rings, a port's building category. One screen serves them all. The picked choice says "selected"; a species reads its name and how many are free.
+- The trade amount picker (`GoodSlider`). Title: the good. "Amount, 5 of 20": Plus and Minus change it by one, with Shift by a tenth. Then a field to type an amount, the game's own step buttons, Auto, Confirm, Cancel. Escape is Cancel.
+- The storage good editor (`SimpleStorageGoodSlotTooltip`, a right click on a good in the main storage): limit on or off, the limit amount, tracked on or off.
+- The build menu's list of buildings (`BuildingsSmallListTooltip`). Title: the category. Enter on a building is the left click (the game starts placing it and closes the list, and the keyboard goes to the map), Backspace the right click, Space its details.
+
+For another widget of this kind (a `Tooltip` subclass the game keeps in its tooltips service), derive from `TooltipScreen<T>`: it finds the instance and is active while the object is on. Tell K1 so it can live with the others.
 
 ## Typing
 
@@ -192,7 +212,8 @@ A screen's Escape presses the view's own close control.
 
 - `PopupScreen` default: the button the game itself presses on Escape (the one carrying `BackableButton`), else the click catcher behind the popup when the game lets a click there close it.
 - Many popups' close buttons do more than hide (release a time lock, save). Calling `Hide()` skips that. If the default is not the right button, pass `close: p => p.closeButton`.
-- A popup the game does not let the player leave (`HomePopup`, the game result) should do nothing on Escape: return null from `CloseControl`.
+- A view with no close control that takes the game's Escape itself (it implements the game's `IBackable`: building panels, the pick rings, and the popups that swallow Escape) is sent its own `Back()`, exactly what the game's Escape does to it.
+- A popup the game does not let the player leave already ends up doing nothing, or what the game does (a refusal sound).
 
 ## Speech
 

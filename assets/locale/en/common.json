@@ -158,5 +158,16 @@
 	"common.report.copy_email": "Copy email address",
 	"common.roadmap.done": "{feature}, done",
 	"common.updates.previous": "Previous update",
-	"common.updates.next": "Next update"
+	"common.updates.next": "Next update",
+	"common.pick.counted": "{name}, {count}",
+	"common.pick.priority": "priority {number}",
+	"common.pick.option": "Option {number}",
+	"common.pick.none": "None",
+	"common.pick.remove": "Remove worker",
+	"common.amount.label": "Amount",
+	"common.amount.of": "{amount} of {max}",
+	"common.amount.type": "Type amount",
+	"common.storage.limit_on": "Limit",
+	"common.storage.limit": "Limit amount",
+	"common.storage.tracked": "Tracked"
 }

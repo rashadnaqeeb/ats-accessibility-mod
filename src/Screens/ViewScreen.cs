@@ -19,7 +19,8 @@ namespace ATSAccessibility.Screens {
 	/// (a scene change) is looked for again.
 	///
 	/// Escape presses the view's own close control: by default the button the game itself presses
-	/// on Escape (its BackableButton), else nothing.
+	/// on Escape (its BackableButton); else, for a view that takes the game's Escape itself, that
+	/// view's own back handler; else nothing.
 	/// </summary>
 	public abstract class ViewScreen<T>: Screen where T : Component {
 		// How often a view that is not there is looked for. Finding scans the scene.
@@ -58,10 +59,16 @@ namespace ATSAccessibility.Screens {
 		/// Escape for this view, when it has one.</summary>
 		protected virtual Component CloseControl(T view) => BackButtonOf(view);
 
-		/// <summary>Escape. The default presses <see cref="CloseControl"/>.</summary>
+		/// <summary>Escape. The default presses <see cref="CloseControl"/>. A view with no such
+		/// control that takes the game's Escape itself (it implements the game's IBackable: building
+		/// panels, the pick rings) is sent exactly that, its own <c>Back()</c>.</summary>
 		protected virtual void Close(T view) {
 			var control = CloseControl(view);
-			if (control != null && !Press.Left(control)) ControlNodes.Refuse();
+			if (control != null) {
+				if (!Press.Left(control)) ControlNodes.Refuse();
+			} else if (view is IBackable backable) {
+				backable.Back();
+			}
 		}
 
 		/// <summary>The current view, found or re-found as needed. Popups override this.</summary>
