@@ -2,7 +2,7 @@
   "common.keys.unsupported": "El mod no puede controlar el teclado en esta versión del juego. Casi ninguna de sus teclas funcionará. Comprueba si hay una actualización del mod.",
   "common.bind.speech.reset": "Restablecer la voz al lector de pantalla",
   "common.bind.mod.menu": "Abrir el menú del mod",
-  "common.bind.help.keys": "Lista de teclas disponibles ahora",
+  "common.bind.help.keys": "Listar las teclas disponibles ahora",
   "common.bind.ui.up": "Ir arriba",
   "common.bind.ui.down": "Ir abajo",
   "common.bind.ui.left": "Ir a la izquierda o disminuir",
