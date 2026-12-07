@@ -60,7 +60,7 @@ namespace ATSAccessibility.UI.Tooltips {
 
 			// Effects, perks, modifiers.
 			Rest<EffectSlot>(s => s.model);
-			Rest<PerkSlot>(s => s.model);
+			Rest<PerkSlot>(s => s.model == null ? null : s.state == null ? (object)s.model : new PerkDetails(s.model, s.state));
 			Rest<Eremite.View.Menu.Pick.RewardPickSlot>(s => s.model);
 			Rest<ModifierPickSlot>(s => s.model);
 			Rest<SeasonSimpleEffectSlot>(s => s.model);
@@ -69,6 +69,10 @@ namespace ATSAccessibility.UI.Tooltips {
 			Rest<CyclePerkSlot>(s => s.model);
 			Rest<CycleAbilitySlot>(s => s.model);
 			Rest<CycleEffectSlot>(s => s.model);
+			Rest<Eremite.Buildings.UI.Rainpunk.BuildingPerkSlot>(s => s.model == null ? null : new BuildingPerkDetails(s.model, s.building));
+			Rest<Eremite.Buildings.UI.UpgradePerkSlot>(s => s.model == null ? null : new BuildingPerkDetails(s.model, s.building));
+			Rest<UpgradePerkPreviewSlot>(s => s.model);
+			Rest<VillagerPerkSlot>(s => s.model);
 
 			// Buildings.
 			Rest<BuildingSlot>(s => s.model);
@@ -93,6 +97,8 @@ namespace ATSAccessibility.UI.Tooltips {
 			// Tooltips that hold the model they show, for triggers not listed above.
 			Show<BuildButtonTooltip>(t => t.model);
 			Show<RaceSlotTooltip>(t => t.race);
+			Show<EffectTooltip>(t => t.model);
+			Show<PerkTooltip>(t => t.model == null ? null : t.state == null ? (object)t.model : new PerkDetails(t.model, t.state));
 		}
 
 		/// <summary>What the first known trigger or slot on this object holds, or null.</summary>
