@@ -78,7 +78,7 @@ namespace ATSAccessibility.Screens.Economy {
 			// With no penalty picked the game's text there says what one is for.
 			var penalty = b.Button(popup.negativeButton.button, () => GameData.Text("GameUI_PerkCrafterPanel_Negative_Header"));
 			if (popup.negativeButton.current == null)
-				penalty.WithValue(() => Loc.T("common.pick.none")).With(GraphNodes.TooltipPart(() => popup.negativeButton.desc.text));
+				penalty.WithValue(() => Loc.T("economy.forge.no_penalty")).With(GraphNodes.TooltipPart(() => popup.negativeButton.desc.text));
 			else
 				penalty.WithValue(() => popup.negativeButton.desc.text)
 					.WithDetails(Details.Of(() => popup.perkCrafter.GetEffect(popup.negativeButton.current)));

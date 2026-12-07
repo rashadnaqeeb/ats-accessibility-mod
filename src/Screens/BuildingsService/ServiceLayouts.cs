@@ -106,7 +106,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		private static string Resident(HouseResidentButton slot) {
 			if (slot.isLocked) return Loc.T("buildingsservice.house.locked");
-			return slot.villager != null ? CommonSections.VillagerName(slot.villager) : Loc.T("buildings.empty");
+			return slot.villager != null ? CommonSections.VillagerName(slot.villager) : Loc.T("buildingsservice.house.empty");
 		}
 
 		private static Eremite.Buildings.BuildingModel Workplace(Villager villager)
@@ -186,7 +186,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			var names = new List<string>();
 			foreach (var race in GameMB.RacesService.ReaveledRaces)
 				if (race.HasNeed(need)) names.Add(race.pluralName.Text);
-			return names.Count == 0 ? Loc.T("common.pick.none") : string.Join(", ", names);
+			return names.Count == 0 ? Loc.T("buildingsservice.service.no_species") : string.Join(", ", names);
 		}
 
 		// A requirement that takes one of several goods: a button that opens the game's ring of
@@ -281,7 +281,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 						.WithValue(() => slot.counter.text, live: false)
 						.WithDetails(Details.Of(() => slot.lake)));
 			}
-			if (!any) b.Line(panel, "none", () => Loc.T("common.pick.none"));
+			if (!any) b.Line(panel, "none", () => Loc.T("buildingsservice.ponds.none"));
 		}
 	}
 }

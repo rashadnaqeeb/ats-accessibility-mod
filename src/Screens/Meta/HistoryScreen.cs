@@ -66,8 +66,7 @@ namespace ATSAccessibility.Screens.Meta {
 				b.Line(slot.gameTime, () => Spoken.Join(slot.years.text, slot.gameTime.text));
 				b.Line(slot.level, () => Loc.T("meta.history.level", new { level = slot.level.text, upgrades = slot.upgrades.text }));
 				foreach (var race in slot.raceSlots)
-					b.Line(race, () => GameData.Amount(race.counter.text,
-						race.race.GetDisplayNameFor(int.TryParse(race.counter.text, out int count) ? count : 2))).WithDetails(Details.Of(() => race.race));
+					b.Line(race, () => GameData.Villagers(race.counter.text, race.race)).WithDetails(Details.Of(() => race.race));
 				List(b, slot, "meta.history.cornerstones", slot.cornerstones, slot.cornerstonesLimitSlot, s => b.Effect(s));
 				List(b, slot, "meta.history.modifiers", slot.modifiers, slot.modifiersLimitSlot, s => b.Effect(s));
 				List(b, slot, "meta.history.buildings", slot.buildings, slot.buildingsLimitSlot,

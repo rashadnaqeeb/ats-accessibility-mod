@@ -74,7 +74,7 @@
 	"_worldmap.embark.unknown_species": "Villagers of a caravan whose species the game does not show yet.",
 	"worldmap.embark.unknown_species": "{count} unknown species",
 	"worldmap.embark.points": "@Label_MetaReward_PreparationPoint Embarkation Points",
-	"worldmap.embark.bonus_limit": "No more than {count} bonuses",
+	"worldmap.embark.bonus_limit": { "one": "No more than {count} bonus", "other": "No more than {count} bonuses" },
 	"worldmap.embark.bonus_points": "@GameUI_BuildingsPickScreen_BonusPoints_Tooltip_Header Reserve Embarkation Points",
 	"worldmap.embark.cost": {
 		"one": "{count} point",

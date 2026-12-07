@@ -92,18 +92,19 @@ namespace ATSAccessibility.Events {
 			return text;
 		}
 
-		// "Dangerous glade revealed", "Glade revealed", or "3 glades revealed, 1 Dangerous".
+		// "Dangerous glade revealed", "Glade revealed", or "3 glades revealed, 1 dangerous".
 		private static string Header(List<GladeState> glades) {
 			var dangers = glades.Select(GameMB.GladesService.GetDangerLevel).ToList();
 			if (glades.Count == 1) {
 				var danger = dangers[0];
-				return danger >= DangerLevel.Dangerous
-					? Loc.T("events.glade.revealed.danger", new { danger = danger.Localize() })
-					: Loc.T("events.glade.revealed");
+				return Loc.T(danger >= DangerLevel.Forbidden ? "events.glade.revealed.forbidden"
+					: danger >= DangerLevel.Dangerous ? "events.glade.revealed.dangerous"
+					: "events.glade.revealed");
 			}
 			string text = Plurals.Text("events.glades.revealed", glades.Count, new { count = glades.Count });
 			var worse = dangers.Where(d => d >= DangerLevel.Dangerous).GroupBy(d => d).OrderByDescending(g => g.Key)
-				.Select(g => Loc.T("events.count_of", new { count = g.Count(), name = g.Key.Localize() })).ToList();
+				.Select(g => Plurals.Text(g.Key >= DangerLevel.Forbidden ? "events.glades.forbidden" : "events.glades.dangerous",
+					g.Count(), new { count = g.Count() })).ToList();
 			return worse.Count == 0 ? text : Loc.T("events.list_after", new { text, list = string.Join(", ", worse) });
 		}
 

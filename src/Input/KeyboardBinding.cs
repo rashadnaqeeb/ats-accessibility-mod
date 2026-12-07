@@ -51,22 +51,44 @@ namespace ATSAccessibility.Input {
 			}
 		}
 
-		/// <summary>The name of one key: from the string table when it has one, else its display name
-		/// in the current keyboard layout (letters, digits, function keys), else the enum name.</summary>
+		/// <summary>The name of one key: from the string table when it has one, else by what it types
+		/// in the current keyboard layout, else the enum name. A <see cref="Key"/> is a place on a US
+		/// keyboard, so a punctuation key is named by the character the layout has there (Key.Minus
+		/// is the sharp s on a German keyboard). A key of the digit row is its digit in every
+		/// layout, also where the digit needs Shift.</summary>
 		public static string KeyName(Key key) {
 			// Keys that type no character are named in the string table (common.key.Enter and so on),
 			// so they are spoken in the player's language whatever the keyboard layout calls them.
 			string named = Localization.LocalizationManager.GetOrDefault("common", "common.key." + key, null);
 			if (named != null) return named;
+			if (key >= Key.Digit1 && key <= Key.Digit0) return key == Key.Digit0 ? "0" : (key - Key.Digit1 + 1).ToString();
 			try {
 				var kb = Keyboard.current;
 				if (kb != null && key != Key.None && key <= Key.OEM5) {
 					string name = kb[key].displayName;
-					if (!string.IsNullOrEmpty(name)) return name;
+					if (!string.IsNullOrEmpty(name)) return name.Length == 1 ? SignName(name[0]) ?? name : name;
 				}
 			} catch { }
-			return key.ToString();
+			return UsSigns.TryGetValue(key, out char sign) ? SignName(sign) : key.ToString();
 		}
+
+		// What the punctuation keys type on a US keyboard, for when the layout cannot tell.
+		private static readonly Dictionary<Key, char> UsSigns = new Dictionary<Key, char> {
+			{ Key.Minus, '-' }, { Key.Equals, '=' }, { Key.Comma, ',' }, { Key.Period, '.' }, { Key.Slash, '/' }, { Key.Backslash, '\\' },
+			{ Key.Semicolon, ';' }, { Key.Quote, '\'' }, { Key.Backquote, '`' }, { Key.LeftBracket, '[' }, { Key.RightBracket, ']' },
+		};
+
+		private static readonly Dictionary<char, string> Signs = new Dictionary<char, string> {
+			{ '-', "Minus" }, { '=', "Equals" }, { ',', "Comma" }, { '.', "Period" }, { '/', "Slash" }, { '\\', "Backslash" },
+			{ ';', "Semicolon" }, { '\'', "Apostrophe" }, { '`', "Grave" }, { '[', "LeftBracket" }, { ']', "RightBracket" },
+			{ '+', "Plus" }, { '*', "Asterisk" }, { '#', "Hash" }, { '<', "Less" }, { '>', "Greater" }, { '^', "Caret" },
+			{ '\u00b4', "Acute" }, { '\u00a8', "Diaeresis" }, { '~', "Tilde" }, { ':', "Colon" }, { '@', "At" },
+			{ '"', "DoubleQuote" }, { '!', "Exclamation" }, { '$', "Dollar" }, { '_', "Underscore" },
+		};
+
+		// A punctuation character as a word, which a screen reader might not say. Null for any other.
+		// loc-used: common.sign.*
+		private static string SignName(char c) => Signs.TryGetValue(c, out string name) ? Loc.T("common.sign." + name) : null;
 
 		public override string Type => "keyboard";
 
