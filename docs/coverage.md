@@ -9,7 +9,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - AltarPanel: S5, done
 - BlackMarketPopup: S5, done
 - PerkCrafterPopup (cornerstone forge): S5, done
-- SealPanel: S6, open
+- SealPanel: S6, done
 - TraderAssaultPopup: S5, done
 - TraderAssaultResultPopup: S5, done
 - TraderPanel: S5, done
@@ -103,9 +103,9 @@ States: done (tested in the game), untested (registered, not yet tested), open (
   - DecorationPanel: S1, done
   - ExtractorPanel: S1, done
   - RainCatcherPanel: S1, done
-  - HearthPanel: S6, open
-  - RelicPanel (glade events): S6, open
-  - PortPanel: S6, open
+  - HearthPanel: S6, done
+  - RelicPanel (glade events): S6, done
+  - PortPanel: S6, done
   - StoragePanel: S7, done
   - ShrinePanel: S7, done
   - InstitutionPanel: S7, done

@@ -267,3 +267,6 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - Small items for the fix round: "glade-small" read raw in a readout (K3); "Map" after "Moving ..." from a panel (K3); no Automaton details renderer (K2); the game's popup still says "Hold Shift to skip".
   - Three leftover subagent worktrees under the main checkout's `.claude/worktrees` were merged and clean; removed.
 - Still running: S6 (hearth, glade events, port, seal), W2 (capital and meta), E2 (encyclopedia, tutorial), E1 and W1 (one retest each), K1 (keeper), T1.
+- S6 merged and settled 2026-12-07: glade events (eight read; one decided, staffed, cancelled, completed, collected), hearth, port, seal; passed by T1. Not tested: its last one-line fix, an event with a single reward set, the seal in a real sealed forest.
+  - Sent to K1: `LiveWatch` takes a silent new baseline when a node keeps its id but its number of parts changes; the goods ring says "selected" for every locked good.
+- The settlement side is complete. Wave 3 milestone: T1 smoke test of merged `rewrite` at priority, then refresh the owner's real copy and tell them what changed in the keys.
