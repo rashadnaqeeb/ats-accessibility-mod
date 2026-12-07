@@ -45,7 +45,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			// Plain text triggers. One without a description key shows its tooltip with the texts
 			// the prefab holds, whatever its header key: that one is left to be driven and read.
 			Rest<SimpleTooltipTrigger>(t => string.IsNullOrEmpty(t.descKey) ? null : Plain(Key(t.headerKey), t.GetDesc()));
-			Rest<SimpleTooltipRemoteTrigger>(t => Plain(t.headerSource?.Invoke(), t.descSource?.Invoke()));
+			Rest<SimpleTooltipRemoteTrigger>(t => OfferValue(t) ?? Plain(t.headerSource?.Invoke(), t.descSource?.Invoke()));
 			Rest<SimpleTooltipWorldTrigger>(t => string.IsNullOrEmpty(t.descKey) ? null : Plain(Key(t.headerKey), Key(t.descKey)));
 
 			// Goods.
@@ -93,6 +93,10 @@ namespace ATSAccessibility.UI.Tooltips {
 			Rest<NeedPreviewSlot>(s => s.model);
 			Rest<RaceNeedSlot>(s => s.need == null ? null : s.race == null ? (object)s.need : new RaceNeed(s.race, s.need));
 			Rest<RaceResolveEffectSlot>(s => s.effect == null ? null : s.race == null ? (object)s.effect : new RaceResolveEffect(s.race, s.effect));
+
+			// The hostility indicator: its tooltip labels its numbers with a bar and a column.
+			Rest<Eremite.View.HUD.Hostility.HostilityHUD>(h => HostilityDetails.Now);
+			Show<Eremite.View.HUD.Hostility.HostilityTooltip>(t => HostilityDetails.Now);
 
 			// Orders.
 			Rest<ObjectiveSlot>(s => s.logic == null ? null : new OrderObjective(s.logic, s.state));
@@ -149,6 +153,20 @@ namespace ATSAccessibility.UI.Tooltips {
 			for (; type != null && type != typeof(MonoBehaviour); type = type.BaseType)
 				if (table.TryGetValue(type, out var read)) return read;
 			return null;
+		}
+
+		// The value of what is on one side of the trade: the game's tooltip there is bare numbers
+		// ("12.50+ 3.10" and the Amber icon), goods at their worth plus the trader's margin.
+		private static PlainDetails OfferValue(SimpleTooltipRemoteTrigger trigger) {
+			var panel = trigger.GetComponentInParent<Eremite.Buildings.UI.Trade.TradingGoodsPanel>();
+			if (panel == null || panel.priceTextTrigger != trigger || panel.Offer == null || !GameData.InSettlement) return null;
+			string currency = GameData.Settings.tradeCurrency.displayName.Text;
+			float worth = GameMB.TradeService.GetValueInCurrency(panel.Offer);
+			if (panel.showSellValue)
+				return Plain(null, Loc.T("tooltips.trade.offer_value", new { value = worth.ToString("n2"), currency }));
+			float price = GameMB.TradeService.GetBuyValueInCurrency(panel.Offer);
+			return Plain(null, Loc.T("tooltips.trade.offer_price", new {
+				value = worth.ToString("n2"), margin = (price - worth).ToString("n2"), total = price.ToString("n2"), currency }));
 		}
 
 		private static string Key(string key) => string.IsNullOrEmpty(key) ? null : GameData.Text(key);

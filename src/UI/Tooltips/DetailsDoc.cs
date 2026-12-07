@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 
 namespace ATSAccessibility.UI.Tooltips {
@@ -69,6 +70,35 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (thing == null) return this;
 			return Line(text ?? Details.NameOf(thing), thing);
 		}
+
+		/// <summary>One line that lists things: their names joined with commas, each a link.
+		/// <paramref name="line"/> writes the line around the joined names ("Wants: Planks,
+		/// Bricks"). <paramref name="name"/> gives an item's words on this line when they are not
+		/// simply its name ("3 Planks", "Foragers' Camp (no blueprint)"); <paramref name="link"/>
+		/// gives the thing to open when it is not the item itself. Items that are missing or have
+		/// no name are left out, and with none left nothing is added.</summary>
+		public DetailsDoc List<T>(IEnumerable<T> items, Func<string, string> line,
+			Func<T, string> name = null, Func<T, object> link = null) {
+			if (items == null) return this;
+			var names = new List<string>();
+			var links = new List<object>();
+			foreach (T item in items) {
+				if (!Details.Present(item)) continue;
+				object thing = link != null ? link(item) : item;
+				if (!Details.Present(thing)) continue;
+				string said = TextUtil.StripRichText(name != null ? name(item) : Details.NameOf(thing));
+				if (GameData.IsMissing(said)) continue;
+				names.Add(said);
+				links.Add(new DetailLink(thing, said));
+			}
+			if (names.Count == 0) return this;
+			return Line(line(string.Join(", ", names)), links.ToArray());
+		}
+
+		/// <summary>"Label: A, B, C", each a link. See the other <c>List</c>.</summary>
+		public DetailsDoc List<T>(string label, IEnumerable<T> items,
+			Func<T, string> name = null, Func<T, object> link = null) =>
+			List(items, names => Loc.T("tooltips.fact", new { label, value = names }), name, link);
 
 		/// <summary>Prose from the game (a description): one line per paragraph, each linking the
 		/// things its icons name. <paramref name="named"/> are things the prose may name in

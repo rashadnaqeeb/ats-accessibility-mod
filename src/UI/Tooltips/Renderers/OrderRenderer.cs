@@ -179,7 +179,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		private static void WriteRewards(DetailsDoc doc, OrderModel model, List<string> names) {
 			var effects = new List<EffectModel>();
 			if (names != null)
-				foreach (string name in names) effects.Add(Effect(name));
+				foreach (string name in names) effects.Add(GameData.Effect(name));
 			WriteRewards(doc, model, effects);
 		}
 
@@ -196,13 +196,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(amount))) doc.Line(name, effect);
 				else doc.Fact(name, amount, effect);
 			}
-		}
-
-		private static EffectModel Effect(string name) {
-			if (string.IsNullOrEmpty(name)) return null;
-			if (GameData.InSettlement) return GameMB.GameModelService.GetEffect(name);
-			var settings = GameData.Settings;
-			return settings != null && settings.ContainsEffect(name) ? settings.GetEffect(name) : null;
 		}
 	}
 
@@ -231,7 +224,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Text(Read(() => logic.Description));
 			if (objective.State != null) doc.Line(Read(() => logic.GetObjectiveText(objective.State)));
 			else doc.Fact(Loc.T("tooltips.order.required"), Read(() => logic.GetAmountText()));
-			doc.Fact(Loc.T("tooltips.order.stored"), Stored(logic));
+			doc.Fact(Loc.T("tooltips.stored"), Stored(logic));
 			doc.Line(Warning(logic));
 			WriteConcerns(logic, doc);
 		}

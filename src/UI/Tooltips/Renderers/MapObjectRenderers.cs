@@ -93,16 +93,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// a warehouse only when the pond is empty or the net is pulled.
 		private static void Net(DetailsDoc doc, LockedGoodsCollection net) {
 			if (net == null || net.goods == null) return;
-			var names = new List<string>();
-			var links = new List<object>();
-			foreach (var entry in net.goods) {
-				if (entry.Value <= 0) continue;
-				var good = new Good(entry.Key, entry.Value);
-				names.Add(Details.NameOf(good));
-				links.Add(good);
-			}
-			if (links.Count > 0)
-				doc.Fact(GameData.Text("GameUI_LakePanel_Nets_Header"), string.Join(", ", names), links.ToArray());
+			var caught = new List<Good>();
+			foreach (var entry in net.goods)
+				if (entry.Value > 0) caught.Add(new Good(entry.Key, entry.Value));
+			doc.List(GameData.Text("GameUI_LakePanel_Nets_Header"), caught);
 		}
 	}
 
@@ -226,7 +220,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (GoodRefChance extra in extras) {
 				if (extra == null || extra.good == null) continue;
 				string good = extra.amount > 0
-					? Loc.T("tooltips.amount_of", new { amount = extra.amount, name = extra.DisplayName })
+					? GameData.Amount(extra.amount, extra.DisplayName)
 					: extra.DisplayName;
 				doc.Line(Loc.T("tooltips.mapobject.extra", new {
 					chance = MB.TextsService.GetPercentage(extra.chance.RoundToPerc()), good }), extra.good);
@@ -238,18 +232,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		internal static void Sources<T>(DetailsDoc doc, List<T> buildings) where T: BuildingModel {
 			if (buildings == null || buildings.Count == 0) return;
 			var owned = GameMB.GameContentService.Buildings.Value;
-			var names = new List<string>();
-			var links = new List<object>();
-			foreach (T building in buildings) {
-				if (building == null) continue;
-				string name = building.displayName.Text;
-				names.Add(owned != null && owned.Contains(building)
-					? name
-					: Loc.T("tooltips.mapobject.no_blueprint", new { building = name }));
-				links.Add(building);
-			}
-			if (links.Count > 0)
-				doc.Line(GameData.Text("GameUI_ResourceTooltip_Sources", string.Join(", ", names)), links.ToArray());
+			doc.List(buildings, names => GameData.Text("GameUI_ResourceTooltip_Sources", names),
+				building => owned != null && owned.Contains(building)
+					? building.displayName.Text
+					: Loc.T("tooltips.mapobject.no_blueprint", new { building = building.displayName.Text }));
 		}
 	}
 }
