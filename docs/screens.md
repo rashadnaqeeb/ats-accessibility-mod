@@ -123,6 +123,7 @@ Adjusting a node, chained after any of the above:
 - `.Pressing(control)` or `.Pressing(control, ClickModifier.More)`: make Enter click this control, for a node that was not built over it.
 - `.WithPrice(goodSlot)`: the price a good slot shows, after the name ("Reroll, 10 Amber").
 - `.WithResult(() => text)`: what to say after a press the control took (see "Saying what a press did").
+- `.WithRefusal(() => reason)`: when the press is refused, say the game's own reason (what it shows the player: "Not enough Amber") instead of "Unavailable". Put it last in the line.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 - A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
@@ -272,6 +273,7 @@ A screen's Escape presses the view's own close control.
 - Only speech that answers a key the player just pressed may interrupt (`Tts.Speak(text, interrupt: true)`): moving focus, the result of a command. Everything the game starts queues: a popup it opens by itself, a value changing under the focus, an event. `Tts.Speak` queues by default and the navigator follows this already; a screen rarely calls `Tts.Speak` at all.
 - State changes are spoken by the node: the value part is live, and an activation speaks the node's state line. Do not add your own "now on" speech.
 - A button that goes disabled because the player pressed it stays silent; you need do nothing.
+- A screen says its name when it opens. It does not say it again when focus comes back to it from something that was over it (its own dropdown list or details, a popup or picker opened from it): then only the control focus returns to is read. A screen that comes back with nothing focused (the map) does say its name.
 
 ## Layers
 

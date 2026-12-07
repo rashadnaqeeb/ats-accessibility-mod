@@ -23,6 +23,17 @@ namespace ATSAccessibility.Screens {
 		/// list, the details reader): the player never left the screen, so its name is not repeated.</summary>
 		public static bool ReturningFromChild { get; private set; }
 
+		/// <summary>True while focus is coming back to a screen that stayed on the stack while
+		/// something over it had the focus: a popup or a picker opened from it has closed. The player
+		/// never left the screen, so its name is not said again; the control focus returns to is.</summary>
+		public static bool Regained { get; private set; }
+
+		// The screens that have had the focus since they came onto the stack.
+		private static readonly HashSet<Screen> _hadFocus = new HashSet<Screen>();
+
+		/// <summary>A screen left the stack, or a child screen was removed: next time it is new.</summary>
+		internal static void Forget(Screen screen) => _hadFocus.Remove(screen);
+
 		/// <summary>The focused screen: the deepest active child of the top outer screen (the top itself
 		/// when no child screens are pushed).</summary>
 		public static Screen Current => _stack.Count > 0 ? _stack[_stack.Count - 1].DeepestActiveScreen() : null;
@@ -169,6 +180,7 @@ namespace ATSAccessibility.Screens {
 		// An outer screen leaving the stack disposes its child subtree (deepest first), then OnPops itself.
 		private static void PopTree(Screen s) {
 			if (s.ActiveChild != null) s.RemoveChild(s.ActiveChild);
+			Forget(s);
 			Safe(() => s.OnPop(), s, "OnPop");
 			// Closing a screen clears its nav state (reopening starts fresh), except screens that opt out.
 			SafeRead(() => s.KeepStateOnPop, s, "KeepStateOnPop", out bool keep);
@@ -186,6 +198,8 @@ namespace ATSAccessibility.Screens {
 			ReturningFromChild = false;
 			for (var s = prev; s != null && cur != null; s = s.OpenedFrom)
 				if (ReferenceEquals(s.OpenedFrom, cur)) { ReturningFromChild = true; break; }
+			// A screen that has had the focus since it came onto the stack is getting it back.
+			Regained = cur != null && !_hadFocus.Add(cur);
 			_focused = cur;
 			if (cur != null) Safe(() => cur.OnFocus(), cur, "OnFocus"); // speaks the screen name
 			// Bind the navigator; EnsureFocus announces the landing once content exists.
@@ -214,6 +228,8 @@ namespace ATSAccessibility.Screens {
 			_focused = null;
 			PreviousFocused = null;
 			ReturningFromChild = false;
+			Regained = false;
+			_hadFocus.Clear();
 			_underFloor.Clear();
 			_logged.Clear();
 			Suspended = null;

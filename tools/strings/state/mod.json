@@ -1,0 +1,72 @@
+{
+  "de": {
+    "mod.help.search": "a4f2922e2d958e6a",
+    "mod.reset.no": "f7ff1178af202f6f",
+    "mod.settings.title": "f5750a5d7231e1f7",
+    "mod.update.available": "61f51cba9eec0b88",
+    "mod.update.current": "6ca7af703f7704cc"
+  },
+  "es": {
+    "mod.help.search": "5f55edf900896012",
+    "mod.reset.no": "bb9dbb406dcbd524",
+    "mod.settings.title": "4f2debbbf4fab6c9",
+    "mod.update.available": "0457d53a530b3a3d",
+    "mod.update.current": "8a0204e40a7d8e96"
+  },
+  "es-LATAM": {
+    "mod.help.search": "5f55edf900896012",
+    "mod.reset.no": "bb9dbb406dcbd524",
+    "mod.settings.title": "4f2debbbf4fab6c9",
+    "mod.update.available": "0457d53a530b3a3d",
+    "mod.update.current": "8a0204e40a7d8e96"
+  },
+  "fr": {
+    "mod.help.search": "a12b73cf58da594f",
+    "mod.reset.no": "46ad3916f6a09798",
+    "mod.settings.title": "01923df7a446c42f",
+    "mod.update.available": "743c7e9e1db89eb0",
+    "mod.update.current": "70c203e5e4046bde"
+  },
+  "pl": {
+    "mod.help.search": "dcef96697b8a7e9d",
+    "mod.reset.no": "49285f0029725b67",
+    "mod.settings.title": "cbe8870c0411fa6c",
+    "mod.update.available": "a1fc209d6aec40b0",
+    "mod.update.current": "8ba315e42d42aa43"
+  },
+  "pt": {
+    "mod.help.search": "5f55edf900896012",
+    "mod.reset.no": "bb9dbb406dcbd524",
+    "mod.settings.title": "76b0fb6ad18939ac",
+    "mod.update.available": "eeaac26eb29337de",
+    "mod.update.current": "eb5ac18a97dbedc8"
+  },
+  "ru": {
+    "mod.help.search": "180f58ab975323f9",
+    "mod.reset.no": "7c47f7292ba4f2ae",
+    "mod.settings.title": "985b5e0f2ccf1ba0",
+    "mod.update.available": "f784810a3cf80cb6",
+    "mod.update.current": "b3271f19a21846ff"
+  },
+  "th": {
+    "mod.help.search": "869156cc60587685",
+    "mod.reset.no": "5c44a37466f9a740",
+    "mod.settings.title": "ea17e934452b3d1c",
+    "mod.update.available": "dab981c172cdf882",
+    "mod.update.current": "0f13f763ffaae6d9"
+  },
+  "zh-CN": {
+    "mod.help.search": "44ce7ae909bbb28b",
+    "mod.reset.no": "2cd0f3be8738a86c",
+    "mod.settings.title": "df3d58c7d84b85f2",
+    "mod.update.available": "224b9eb14fc11e07",
+    "mod.update.current": "baf3ab56b7e88609"
+  },
+  "zh-CT": {
+    "mod.help.search": "03c481a6ab85c30d",
+    "mod.reset.no": "2cd0f3be8738a86c",
+    "mod.settings.title": "0d8619aae051ae34",
+    "mod.update.available": "767e2953af5cfa7f",
+    "mod.update.current": "cbd96427c35938d8"
+  }
+}

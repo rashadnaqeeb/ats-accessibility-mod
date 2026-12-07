@@ -108,6 +108,9 @@ namespace ATSAccessibility.Screens {
 			// Screen-change announcement, queued after whatever was speaking. The navigator separately
 			// announces the focused element within the screen.
 			if (ScreenManager.ReturningFromChild) return; // back from its own list or details: no name again
+			// Back from a popup or picker that was over it: the same, except for a screen that comes
+			// back with nothing focused (a map), where the name is all there is to hear.
+			if (ScreenManager.Regained && !StartUnfocused) return;
 			if (!string.IsNullOrEmpty(ScreenName))
 				Tts.Speak(ScreenName);
 		}
@@ -159,6 +162,7 @@ namespace ATSAccessibility.Screens {
 			if (child.ActiveChild != null) child.RemoveChild(child.ActiveChild); // recurse: grandchildren first
 			// A throwing child still leaves: the unlink below always runs, so the chain never keeps a
 			// half-removed screen.
+			ScreenManager.Forget(child);
 			ScreenManager.Safe(child.OnPop, child, "OnPop");
 			ScreenManager.Safe(() => ATSAccessibility.UI.Navigation.ScreenClosed(child), child, "ScreenClosed");
 			child.ParentScreen = null;
