@@ -6,24 +6,55 @@ using Eremite.Model;
 using UnityEngine;
 
 namespace ATSAccessibility.UI.Tooltips.Renderers {
+	/// <summary>A recipe as a live building runs it: the page then gives the time and the
+	/// amount with that building's bonuses, as the building's own recipe slot shows them. A
+	/// screen over a built workshop passes this; a bare recipe model reads its base values.</summary>
+	public sealed class RecipeDetails {
+		/// <summary>A <see cref="RecipeModel"/> or a <see cref="HearthNeedRecipeModel"/>.</summary>
+		public readonly object Recipe;
+		public readonly Building Building;
+
+		public RecipeDetails(object recipe, Building building) {
+			Recipe = recipe;
+			Building = building;
+		}
+	}
+
 	/// <summary>
 	/// A recipe, from any <see cref="RecipeModel"/> or a <see cref="HearthNeedRecipeModel"/>. What
 	/// the game's recipe previews show (WorkshopRecipePreview, InstitutionRecipePreview and the
 	/// recipe slots of the building panels): the ingredients with every alternative, the product
 	/// or the served need, the time, the grade's description, then the buildings that have the
-	/// recipe. Static values only: limits, priorities and bonuses belong to the building panel.
+	/// recipe. A bare model reads its base values; a <see cref="RecipeDetails"/> reads the time
+	/// and amount in its building. Limits and priorities belong to the building panel.
 	/// </summary>
 	public sealed class RecipeRenderer: DetailsRenderer {
-		public override bool Handles(object thing) => Recipes.Is(thing);
+		public override bool Handles(object thing) => Recipes.Is(thing) || thing is RecipeDetails;
 
-		public override string Name(object thing) => Recipes.Name(thing);
+		// The recipe behind either kind of thing, and the live building it is read in, if any.
+		private static object Recipe(object thing, out Building building) {
+			building = null;
+			if (!(thing is RecipeDetails details)) return thing;
+			// A building demolished while the page was open: the recipe alone is still true.
+			if (details.Building != null && GameData.InSettlement) building = details.Building;
+			return details.Recipe;
+		}
+
+		public override string Name(object thing) {
+			object recipe = Recipe(thing, out Building building);
+			return Recipes.Name(recipe, building);
+		}
 
 		public override void Render(object thing, DetailsDoc doc) {
+			thing = Recipe(thing, out Building building);
+			if (!Recipes.Is(thing)) return;
 			Ingredients(thing, doc);
 
 			var product = Recipes.Product(thing, out int amount);
-			if (product != null)
+			if (product != null) {
+				amount = Recipes.Produced(thing, building, product, amount);
 				doc.Line(Loc.T("tooltips.recipe.makes", new { good = Recipes.Amount(product, amount) }), product);
+			}
 
 			var need = Recipes.Need(thing);
 			if (need != null) {
@@ -34,7 +65,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Line(Loc.T("tooltips.recipe.serves", new { need = name }), need);
 			}
 
-			Times(thing, doc);
+			Times(thing, building, doc);
 
 			if (thing is MineRecipeModel mine && mine.extraProduction != null)
 				foreach (GoodRefChance extra in mine.extraProduction) {
@@ -48,10 +79,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 			var buildings = GameData.Settings?.Buildings;
 			if (buildings == null) return;
-			foreach (BuildingModel building in buildings) {
-				if (building == null || !building.isActive || building is RelicModel) continue;
-				if (!Recipes.Has(building, thing)) continue;
-				doc.Line(Loc.T("tooltips.recipe.in_building", new { building = building.displayName.Text }), building);
+			foreach (BuildingModel maker in buildings) {
+				if (maker == null || !maker.isActive || maker is RelicModel) continue;
+				if (!Recipes.Has(maker, thing)) continue;
+				doc.Line(Loc.T("tooltips.recipe.in_building", new { building = maker.displayName.Text }), maker);
 			}
 		}
 
@@ -82,7 +113,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Line(Loc.T("tooltips.recipe.uses", new { goods }), links.ToArray());
 		}
 
-		private static void Times(object thing, DetailsDoc doc) {
+		private static void Times(object thing, Building building, DetailsDoc doc) {
 			if (thing is FarmRecipeModel farm) {
 				doc.Fact(Loc.T("tooltips.recipe.planting_time"), GameData.MinSec(farm.plantingTime));
 				doc.Fact(Loc.T("tooltips.recipe.harvest_time"), GameData.MinSec(farm.harvestTime));
@@ -99,6 +130,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				case RainCatcherRecipeModel recipe: time = recipe.productionTime; break;
 				default: return;
 			}
+			// In a building the time is the one its recipe slot shows, with the building's bonuses.
+			if (building != null && thing is RecipeModel model)
+				time = GameMB.EffectsService.GetBuildingProductionTime(building, model, time);
 			doc.Fact(Loc.T("tooltips.recipe.time"), GameData.MinSec(time));
 		}
 
@@ -218,9 +252,17 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
+		/// <summary>The amount a recipe makes: in a live building what its recipe slot shows,
+		/// with the building's bonuses, otherwise the recipe's own.</summary>
+		public static int Produced(object recipe, Building building, GoodModel product, int amount) {
+			if (building == null || product == null || amount <= 0 || !(recipe is RecipeModel model)) return amount;
+			return GameMB.EffectsService.GetProduction(building, new Good(product.Name, amount), model).amount;
+		}
+
 		/// <summary>"10 Planks, 2 stars", or the served need with its grade.</summary>
-		public static string Name(object recipe) {
+		public static string Name(object recipe, Building building = null) {
 			var product = Product(recipe, out int amount);
+			amount = Produced(recipe, building, product, amount);
 			string name = product != null ? Amount(product, amount) : Need(recipe)?.DisplayName;
 			if (string.IsNullOrEmpty(name)) return null;
 			// The game writes a grade next to a product only when the grade has an icon for text.
@@ -329,6 +371,13 @@ namespace ATSAccessibility.UI.Tooltips {
 		public static GoodsSet Ingredients(string recipe, int slot) {
 			var sets = (Recipe(recipe) as WorkshopRecipeModel)?.requiredGoods;
 			return sets != null && slot >= 0 && slot < sets.Length ? sets[slot] : null;
+		}
+
+		/// <summary>The recipe at this index of a live building, read in that building.</summary>
+		public static Renderers.RecipeDetails RecipeIn(string buildingName, int index) {
+			var building = LiveBuilding(buildingName);
+			var recipe = RecipeOf(building != null ? building.BuildingModel.Name : buildingName, index);
+			return building != null && recipe != null ? new Renderers.RecipeDetails(recipe, building) : null;
 		}
 	}
 }

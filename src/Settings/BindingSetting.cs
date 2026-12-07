@@ -24,6 +24,10 @@ namespace ATSAccessibility.Settings
         // BEFORE the saved config loads, so this snapshot is the registration-time default set.
         private readonly List<(string type, string data)> _defaults;
 
+        /// <summary>Fresh copies of the registration-time bindings, in order.</summary>
+        public IEnumerable<InputBinding> Defaults
+            => _defaults.Select(d => InputBinding.Deserialize(d.type, d.data)).Where(b => b != null);
+
         public BindingSetting(InputAction action) : base(action.Key, action.LabelKey, action.LabelKey)
         {
             _action = action;
@@ -33,15 +37,12 @@ namespace ATSAccessibility.Settings
 
         public override void ResetToDefault()
         {
+            if (IsDefault) return;
             _loading = true; // one save at the end, not per AddBinding
             try
             {
                 _action.ClearBindings();
-                foreach (var (type, data) in _defaults)
-                {
-                    var parsed = InputBinding.Deserialize(type, data);
-                    if (parsed != null) _action.AddBinding(parsed);
-                }
+                foreach (var binding in Defaults.ToList()) _action.AddBinding(binding);
             }
             finally { _loading = false; }
             ModSettings.MarkDirty();
