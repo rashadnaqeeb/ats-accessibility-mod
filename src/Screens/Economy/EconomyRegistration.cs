@@ -3,6 +3,9 @@ namespace ATSAccessibility.Screens.Economy {
 	internal static class EconomyRegistration {
 		public static void RegisterScreens() {
 			ScreenManager.Register(new TraderScreen());
+			// The question before an assault is a message with two buttons; Escape is Cancel.
+			ScreenManager.Register(new PopupScreen<Eremite.Buildings.UI.Trade.TraderAssaultPopup>(titleKey: "economy.assault.title", close: p => p.cancelButton));
+			ScreenManager.Register(new TraderAssaultResultScreen());
 		}
 		public static void RegisterInput() { }
 		public static void RegisterSettings() { }
