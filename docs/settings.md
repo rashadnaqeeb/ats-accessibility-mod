@@ -1,6 +1,6 @@
 # Settings, keys and help
 
-How to add a setting or a key so that the mod menu (Ctrl+M), the key list and the F12 help show it. None of those screens is ever edited for it. Code: `src/Settings/`, `src/Input/`, `src/Screens/Mod/`.
+How to add a setting or a key so that the mod menu (Ctrl+M), the key list and the key help (question mark) show it. None of those screens is ever edited for it. Code: `src/Settings/`, `src/Input/`, `src/Screens/Mod/`.
 
 ## Add a setting
 
@@ -52,18 +52,21 @@ In your area's `RegisterInput`:
 
 For a map key use the map's `Keys.Register` (see `docs/map.md`).
 
-That is all. The action is then listed under "Key bindings" in its category, can be given another key, is saved, and shows in F12 while it is live. The label should read well before a key: "Next scanner item: Page Down".
+That is all. The action is then listed under "Key bindings" in its category, can be given another key, is saved, and shows in the key help while it is live. The label should read well before a key: "Next scanner item: Page Down".
 
 ### Rules for keys
 
 - Two actions of one category may not share a key. Two categories may: the focused screen decides which one is live.
 - An "everywhere" (Global) key must not be used in any other category, since it is always live.
 - A Ctrl or Shift version of the same key on the same action is a variant (Shift+Left is Left in large steps). It is not listed on its own, and it moves along when the player picks a new key.
+- The menu keys and "everywhere" keys cannot be plain letters, digits or punctuation, which search in menus. The question mark is the exception.
 - The menu keys and Ctrl+M can be changed but never left with no key.
 
-## F12
+## Key help
 
-F12 reads the registered actions, the live bindings the dispatcher uses, and the focused control:
+The question mark opens and closes it, anywhere except in a text field, in the scanner's search prompt, or in the middle of a type-ahead search, where it is text. It is bound to the typed character (`new CharBinding('?')`), not to Shift+Slash, so it works on every keyboard layout; held down, it fires once. The key that types it runs nothing else in that press, even if its place on the keyboard has a command (Shift+Minus on a German keyboard). A screen that is a line to type into sets `TakesTypedText`.
+
+The help reads the registered actions, the live bindings the dispatcher uses, and the focused control:
 
 - one Tab stop per live category, with the focused screen's own first;
 - a key that another category has taken at that moment is left out;

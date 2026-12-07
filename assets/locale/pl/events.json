@@ -29,7 +29,6 @@
   "events.setting.reputation": "Zmiana Reputacji",
   "events.setting.blueprint_pick": "Dostępny plan budynku",
   "events.setting.cornerstone_pick": "Dostępny Kamień Węgielny",
-  "events.setting.good_discovered": "Odkryty towar",
   "events.setting.alerts": "Alerty gry",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "Wrogość spadła do poziomu {level}",
   "events.plague.ended": "Zaraza zakończona",
   "events.reputation.gained": "Zyskano Reputację: {amount}",
-  "events.good.discovered": "Odkryto nowe dobro: {good}",
   "events.history.no_place": "Brak lokalizacji"
 }

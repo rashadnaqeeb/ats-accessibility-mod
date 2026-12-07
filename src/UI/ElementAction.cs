@@ -2,11 +2,9 @@ using System;
 
 namespace ATSAccessibility.UI {
 	/// <summary>
-	/// An action a UIElement advertises (distinct from <c>InputAction</c>, which is a
-	/// keybinding). Navigators discover actions by <see cref="Id"/> and invoke them —
-	/// they never switch on element type. Parameterless actions (activate/increase/…)
-	/// ignore args; parameterized ones (setValue/…) read named values from the
-	/// anonymous-object <c>args</c> via <see cref="ActionArgs"/>.
+	/// An action a screen advertises (<see cref="Screens.Screen.GetActions"/>), distinct from
+	/// <c>InputAction</c>, which is a key binding. The navigator finds an action by <see cref="Id"/>
+	/// and runs it: Escape runs the screen's <see cref="ActionIds.Back"/> action.
 	/// </summary>
 	public sealed class ElementAction {
 		public string Id { get; }
@@ -22,14 +20,8 @@ namespace ATSAccessibility.UI {
 		public void Execute(object args = null) => _execute?.Invoke(args);
 	}
 
-	/// <summary>Standard action ids navigators map inputs to.</summary>
+	/// <summary>Action ids the navigator maps keys to.</summary>
 	public static class ActionIds {
-		public const string Activate = "activate";  // primary action (Enter / left click)
-		public const string Context = "context";    // secondary action (Backspace / right click)
-		public const string Back = "back";           // screen-level back/close (Escape)
-		public const string Increase = "increase";
-		public const string Decrease = "decrease";
-		public const string SetValue = "setValue";
-		public const string Reset = "reset";
+		public const string Back = "back"; // the screen's back or close (Escape)
 	}
 }

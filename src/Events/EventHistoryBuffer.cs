@@ -24,6 +24,17 @@ namespace ATSAccessibility.Events {
 			FollowLatest = true;
 		}
 
+		/// <summary>Where a jump goes. Before the player has read anything of the newest events,
+		/// the newest line that has a place; on a line the player chose, that line's place.</summary>
+		public EventPlace? JumpPlace {
+			get {
+				if (!_unread) return CurrentPlace;
+				for (int i = _places.Count - 1; i >= 0; i--)
+					if (_places[i] != null) return _places[i];
+				return null;
+			}
+		}
+
 		/// <summary>The place of the line the cursor is on, if it has one.</summary>
 		public EventPlace? CurrentPlace => IsEmpty || Position >= _places.Count ? null : _places[Position];
 

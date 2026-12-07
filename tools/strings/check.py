@@ -48,10 +48,9 @@ class Check:
             except BadTable as e:
                 self.error(self.project.show(path), e)
                 continue
-            for key, text in self.english[area].items():
-                problem = tables.brace_problem(text)
-                if problem and self.wanted(area):
-                    self.error(self.project.show(path), f"{key} {problem}. Text: {text}")
+            if self.wanted(area):
+                for key, value in self.english[area].items():
+                    self.check_english(self.project.show(path), key, value)
         if not self.project.areas():
             self.error(self.project.show(self.project.locale / ENGLISH), "no English tables")
 
@@ -72,20 +71,51 @@ class Check:
                         self.error(name, "there is no English table of this name")
                     continue
                 loaded[area] = table
-                for key, text in table.items():
+                for key, value in table.items():
                     if key not in self.english[area]:
                         self.error(name, f"{key} is not in the English table")
                         continue
-                    here, there = tables.variables(text), tables.variables(self.english[area][key])
-                    problem = tables.brace_problem(text)
-                    if problem:
-                        self.error(name, f"{key} {problem}. Text: {text}")
-                    elif here != there:
-                        parts = [f"{word} {{{v}}}" for word, group in
-                                 (("lacks", there - here), ("has unknown", here - there)) for v in sorted(group)]
-                        self.error(name, f"{key} {', '.join(parts)}. Text: {text}")
-                    elif not text.strip() and self.english[area][key].strip():
-                        self.error(name, f"{key} is blank")
+                    self.check_translation(name, language, key, value, self.english[area][key])
+
+    def check_english(self, name, key, value):
+        if tables.is_plural(value):
+            self.check_categories(name, key, value, ENGLISH)
+            if len({frozenset(tables.variables(t)) for t in value.values()}) > 1:
+                self.error(name, f"{key}: its plural forms have different variables. Text: {tables.text_of(value)}")
+        for form, text in tables.forms(value).items():
+            problem = tables.brace_problem(text)
+            if problem:
+                self.error(name, f"{label(key, form)} {problem}. Text: {text}")
+
+    def check_categories(self, name, key, value, language):
+        wanted = tables.categories(language)
+        for category in wanted:
+            if category not in value:
+                self.error(name, f"{key} lacks the plural form {category}. Text: {tables.text_of(value)}")
+        for category in value:
+            if category not in wanted:
+                self.error(name, f"{key} has the plural form {category}, which {language} does not use; "
+                                 f"it uses {', '.join(wanted)}")
+
+    def check_translation(self, name, language, key, value, english):
+        if tables.is_plural(value) != tables.is_plural(english):
+            what = "a plural entry" if tables.is_plural(value) else "a plain string"
+            self.error(name, f"{key} is {what}, but the English is not. English: {tables.text_of(english)}")
+            return
+        if tables.is_plural(value):
+            self.check_categories(name, key, value, language)
+        there = tables.variables_of(english)
+        for form, text in tables.forms(value).items():
+            here = tables.variables(text)
+            problem = tables.brace_problem(text)
+            if problem:
+                self.error(name, f"{label(key, form)} {problem}. Text: {text}")
+            elif here != there:
+                parts = [f"{word} {{{v}}}" for word, group in
+                         (("lacks", there - here), ("has unknown", here - there)) for v in sorted(group)]
+                self.error(name, f"{label(key, form)} {', '.join(parts)}. Text: {text}")
+            elif not text.strip() and tables.translatable(english):
+                self.error(name, f"{label(key, form)} is blank")
 
     def check_maps(self):
         maps = [a for a in self.project.maps() if self.wanted(a)]
@@ -151,7 +181,7 @@ class Check:
                 if len(found) > 1 and any(self.wanted(a) for a, _ in found):
                     self.error(where, f"{call.text}: {shown} is in several tables: {', '.join(a for a, _ in found)}")
                 elif call.names is not None and self.wanted(found[0][0]):
-                    template = tables.variables(english[found[0][0]][shown])
+                    template = tables.variables_of(english[found[0][0]][shown])
                     if template - call.names:
                         self.error(where, f"{call.text}: {shown} needs variables not passed: "
                                           + ", ".join(sorted(template - call.names)))
@@ -184,21 +214,44 @@ class Check:
                         self.error(project.show(project.table_path(ENGLISH, area)), f"{key} is not used by the code")
 
     def untranslated(self, language):
-        """Area -> {key: English} still missing in the language."""
+        """Area -> {key: English} still missing in the language. A plural entry that lacks one of the
+        language's categories is missing too."""
         done = self.translations.get(language, {})
         result = {}
         for area, table in self.english.items():
             if self.wanted(area):
-                missing = {k: v for k, v in table.items() if k not in done.get(area, {})
-                           and tables.translatable(v)}
+                there = done.get(area, {})
+                missing = {k: v for k, v in table.items() if tables.translatable(v)
+                           and not complete(v, there.get(k), language)}
                 if missing:
                     result[area] = missing
         return result
 
     def same_as_english(self, language):
-        return {area: {k: v for k, v in table.items() if self.english[area].get(k) == v
-                       and re.search(r"[^\W\d_]{4}", tables.VARIABLE.sub("", v))}
+        """Area -> {key: translation} where the translation, or a form of it, is the English one."""
+        def same(key, value, english):
+            if english is None or tables.is_plural(value) != tables.is_plural(english):
+                return False
+            ours, theirs = tables.forms(value), tables.forms(english)
+            return any(theirs.get(form) == text and re.search(r"[^\W\d_]{4}", tables.VARIABLE.sub("", text))
+                       for form, text in ours.items())
+
+        return {area: {k: v for k, v in table.items() if same(k, v, self.english[area].get(k))}
                 for area, table in self.translations.get(language, {}).items()}
+
+
+def label(key, form):
+    """How a report names one form: the key, or "key (few)" for a plural form."""
+    return f"{key} ({form})" if form else key
+
+
+def complete(english, translation, language):
+    """Whether a translation exists, with every plural category of its language where English is a plural entry."""
+    if translation is None:
+        return False
+    if tables.is_plural(english):
+        return tables.is_plural(translation) and all(c in translation for c in tables.categories(language))
+    return True
 
 
 def run(project, areas, report):
@@ -236,7 +289,7 @@ def run_todo(project, languages, areas, report, out=None, same=False):
         if not out:
             for area, table in by_area.items():
                 for key, text in table.items():
-                    report(f"{area} {key}: {text}")
+                    report(f"{area} {key}: {tables.text_of(text)}")
     for line in check.errors:
         report(line)
     return 1 if check.errors else 0

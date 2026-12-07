@@ -41,15 +41,15 @@ namespace ATSAccessibility.Screens.Mod {
 		/// <summary>Give the action this key, in place of its keys or beside them, taking it from any
 		/// other owner. A bare key brings the Shift and Ctrl variants the action has by default
 		/// (Shift+Left is Left in large steps), where those are free.</summary>
-		public static void Apply(BindingSetting setting, KeyboardBinding key, bool add) {
+		public static void Apply(BindingSetting setting, InputBinding key, bool add) {
 			var action = setting.Action;
 			ModSettings.Batch(() => {
 				foreach (var owner in Owners(action, key)) Take(owner, key);
 				if (!add) action.ClearBindings();
 				if (!Has(action, key)) action.AddBinding(key);
-				if (Modified(key)) return;
+				if (!(key is KeyboardBinding bare) || Modified(bare)) return;
 				foreach (var variant in Variants(action)) {
-					var mine = new KeyboardBinding(key.Key, variant.Ctrl, variant.Shift, variant.Alt);
+					var mine = new KeyboardBinding(bare.Key, variant.Ctrl, variant.Shift, variant.Alt);
 					if (!Has(action, mine) && Owners(action, mine).Count == 0) action.AddBinding(mine);
 				}
 			});

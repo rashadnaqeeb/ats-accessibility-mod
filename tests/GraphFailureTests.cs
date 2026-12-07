@@ -123,7 +123,7 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
-		public void NoMatchEndsTheSearch() {
+		public void NoMatchKeepsTheSearchUntilItIsCleared() {
 			var items = new[] { "Wood", "Clay", "Planks" };
 			var search = new TypeAheadSearch();
 			var spoken = new List<string>();
@@ -133,15 +133,20 @@ namespace ATSAccessibility.Tests {
 			search.AddChar('q');
 			search.Search(items.Length, i => items[i], landed.Add);
 			Assert.Equal(new[] { "q" }, spoken);
-			// Nothing is left: no live search to swallow the arrows, no buffer for the next letter to extend.
-			Assert.False(search.IsSearchActive);
-			Assert.False(search.HasBuffer);
-			Assert.Equal(0, search.ResultCount);
+			// The search stays live with the letter that matched nothing: a further letter joins it
+			// and matches nothing either, instead of starting a new search elsewhere.
+			Assert.True(search.IsSearchActive);
+			Assert.True(search.HasUnmatched);
+			search.AddChar('c');
+			search.Search(items.Length, i => items[i], landed.Add);
+			Assert.Equal(new[] { "q", "qc" }, spoken);
+			Assert.Empty(landed);
 
+			// Cleared (after a pause, or Escape), the next letter starts clean.
+			search.Clear();
 			search.AddChar('c');
 			search.Search(items.Length, i => items[i], landed.Add);
 			Assert.Equal("c", search.Buffer);
-			Assert.True(search.IsSearchActive);
 			Assert.Equal(new[] { 1 }, landed);
 		}
 	}

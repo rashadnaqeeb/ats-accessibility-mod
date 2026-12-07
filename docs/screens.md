@@ -212,7 +212,7 @@ The game's click handlers ask its input service, at the moment of the click, whe
 - `Press.Left(control, ClickModifier.More)` (Shift by default), `ClickModifier.Control` (Ctrl), `ClickModifier.Alternative` (Alt). For the length of that one click the game's input service answers that the modifier is held, so the game's own handler takes its modified path. The mod writes no game state.
 - A stepper's large step (Shift and Left or Right) already is `ClickModifier.More`. Ctrl and Left or Right is a plain click with Ctrl really held, which the game reads itself.
 - For a button, give the modified click to Backspace with `.WithModifiedClick(control, ClickModifier.More)`, or to a key of your own.
-- A real Shift or Ctrl the player holds is still seen by the game as well. Read the view's handler to know what each modifier means there, and say it in your key help.
+- During a click sent with a modifier the game sees that modifier only, whatever the player really holds (Shift held for the large step does not leak into a Ctrl click). A plain click (`ClickModifier.None`) lets the keys the player really holds through: that is how Ctrl and Left or Right reaches the game. Read the view's handler to know what each modifier means there, and say it in your key help.
 
 ## The game's pick rings and amount pickers
 
@@ -266,6 +266,10 @@ A screen's Escape presses the view's own close control.
 - Many popups' close buttons do more than hide (release a time lock, save). Calling `Hide()` skips that. If the default is not the right button, pass `close: p => p.closeButton`.
 - A view with no close control that takes the game's Escape itself (it implements the game's `IBackable`: building panels, the pick rings, and the popups that swallow Escape) is sent its own `Back()`, exactly what the game's Escape does to it.
 - A popup the game does not let the player leave already ends up doing nothing, or what the game does (a refusal sound).
+
+## Type-ahead
+
+Letters typed on a screen search the focused Tab stop and land on the best match. A letter that takes the search past everything in the list is not searched anew: the search says nothing matches, stays on its hit, and keeps that letter aside (further letters join it, so typing a word that is not there never wanders off elsewhere). While a search is live, Backspace takes the last letter off and searches again (held, it keeps deleting; with nothing left it says "Search cleared"); it never right-clicks then. Backspace takes the letters that matched nothing off first. A search stays live for two seconds after the last letter typed or taken off, or the last step through its results; after that Backspace is the right click again, and the next letter starts a new search. A screen does nothing for any of this.
 
 ## Speech
 

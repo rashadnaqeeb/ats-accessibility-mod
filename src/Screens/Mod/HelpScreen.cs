@@ -5,15 +5,15 @@ using ATSAccessibility.UI.Graph;
 namespace ATSAccessibility.Screens.Mod {
 	/// <summary>
 	/// The keys that were live when the player asked (<see cref="KeyHelp"/>): one Tab stop per input
-	/// category, one line per action. F12 opens and closes it over anything; the mod menu opens
+	/// category, one line per action. The question mark opens and closes it over anything; the mod menu opens
 	/// another instance as a child, for the screen under the menu.
 	/// </summary>
 	public sealed class HelpScreen: ModScreen {
-		private static List<KeyHelp.Section> _live; // null while F12's help is closed
+		private static List<KeyHelp.Section> _live; // null while the question mark's help is closed
 
 		private readonly List<KeyHelp.Section> _given;
 
-		/// <summary>F12's help, registered with the screen manager.</summary>
+		/// <summary>The question mark's help, registered with the screen manager.</summary>
 		public HelpScreen() { }
 
 		/// <summary>The mod menu's help, with the keys it captured.</summary>
@@ -21,7 +21,7 @@ namespace ATSAccessibility.Screens.Mod {
 			_given = keys;
 		}
 
-		/// <summary>What F12's help is showing; null while it is closed.</summary>
+		/// <summary>What the question mark's help is showing; null while it is closed.</summary>
 		internal static List<KeyHelp.Section> Live => _live;
 
 		public static void Toggle() => _live = _live == null && ModMenuScreen.CanOpen ? KeyHelp.Capture() : null;

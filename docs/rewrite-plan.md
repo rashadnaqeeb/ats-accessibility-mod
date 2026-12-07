@@ -306,3 +306,14 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - R2 Rules audit, branch `rewrite-r2`, fixes clear faults itself: `mcp:launch:a755236ca19646f5d3476eae4f23174d00b8b6ab351f96f3c4818e132b9829ab`.
   - R3 Play-through by T1 with a fresh context: after the smoke test, E1 and M1. Tutorial 1 to its end, a full settlement, the world map and the level-up flow, by keys and speech only.
   - T1 smoke test of 34c9b2e sent at priority; on a pass, refresh the owner's real copy.
+- R1 parity review done 2026-12-07 (list in `~/ats-rig/parity.md`): about 30 missing facts fixed on `rewrite-r1` 3eaed16, waiting for T1. The owner said yes to all eight proposals; R1 builds them: Alt+D, P, Shift+P (blight, rain engines); Shift+S, V, W, M, O, T jumps; "cannot produce" and "new" on blueprints; trade balance after an amount; building shortcuts from Options on the map; C copies and Ctrl+P pauses the building under the cursor (keys chosen here).
+  - With K1: during type-ahead Backspace must edit the search, never right-click; a letter that matches nothing keeps the word (replaces the earlier decision to keep WOTR's behaviour).
+  - With E1: announce a Forsaken Altar pick; respect blocked glade info; the event jump skips events without a place.
+  - For D1: about 25 tutorial instructions that changed, in the list.
+- Smoke pass 34c9b2e; the owner's real copy refreshed from it (every view covered). T1's notes are complete for a restart. Small, for K1 or the fix round: assigning a worker from the ring says "Empty" before the worker's name. Building shortcuts: R1 has strict limits (no modifiers, only keys the mod does not bind, bare map only), or leaves them out.
+- Owner: building shortcuts from the game's Options are dropped; they stay blocked. R1 told.
+- K1 407ffbe merged (type-ahead: Backspace edits a live search, stale after two seconds, unmatched letters kept aside; R2's audit of the core; worker slot). T1 test queued.
+- E1 merged at da7fd5f (glade reveal, plurals with 470 English names in `plurals.json`, altar pick, event jump). Owner: leave paths, fences and decoration out; several glades at once keep the full list. E1 does that, then is settled.
+- E1 5f6118e merged, E1 settled.
+- M1 86e9c6c merged (window sounds, key help on the typed question mark; passed by T1), M1 settled. D1: on a German keyboard Shift+Minus on the main keys opens help instead of lowering priorities; Shift+Numpad Minus still does.
+- R1's parity fixes merged at e8ff499 (passed by T1). Its second step is in testing. Ctrl+E's summary will say how many years are left, and focus must not land on End The Cycle by itself.

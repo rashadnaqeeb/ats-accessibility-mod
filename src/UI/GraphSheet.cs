@@ -4,16 +4,14 @@ using ATSAccessibility.UI.Graph;
 
 namespace ATSAccessibility.UI {
 	/// <summary>
-	/// The graph-native table/document emitter — the FlowSheet idiom rebuilt on graph primitives, with
-	/// no special composer: one Tab-stop of vertically-stacked REGIONS (each a Ctrl+arrow jump target
-	/// and a context level, so entering one announces its title once via the path diff), rows navigated
-	/// Up/Down with the column preserved, cells Left/Right. The old framing rules ride the graph's own
-	/// mechanisms:
+	/// The table/document emitter, built on graph primitives with no special composer: one Tab-stop of
+	/// vertically-stacked REGIONS (each a Ctrl+arrow jump target and a context level, so entering one
+	/// announces its title once via the path diff), rows navigated Up/Down with the column preserved,
+	/// cells Left/Right. The table's framing rides the graph's own mechanisms:
 	///  - column header on column change  = left/right EDGE LABELS (the destination column's header);
 	///  - row name when off in a metadata column = vertical edge labels into non-primary cells;
-	///  - the associated-element readout = the PRIMARY (column 0) cell's announcement list carrying the
-	///    row's metadata as extra parts — vertical navigation rides column 0, so moving down the table
-	///    reads the whole row, per-part filterable like any control;
+	///  - the row itself = its PRIMARY (column 0) cell, the caller's own node; Enter and Backspace on
+	///    any cell of the row do what they do on the primary, unless the cell has its own;
 	///  - empty cells read the localized "blank".
 	/// Emit rows in one region, then start the next; Finish() closes the last region. Raw mode
 	/// underneath (explicit edges), so no auto positions.
@@ -30,8 +28,7 @@ namespace ATSAccessibility.UI {
 		private bool _contextOpen;
 
 		// Current region state. Row cells carry their LOGICAL column (sparse rows skip empty cells --
-		// they aren't landable, like the old FlowSheet's visitability -- but vertical navigation still
-		// matches columns by logical number).
+		// they aren't landable -- but vertical navigation still matches columns by logical number).
 		private struct CellRef { public int Col; public ControlId Id; }
 
 		private string[] _columns; // headers for cells 1..N (null = a plain list region)
@@ -43,10 +40,6 @@ namespace ATSAccessibility.UI {
 		private object _rowRef;        // the current row's domain object (identity keys), or null
 		private Action _rowActivate;   // the primary's Enter/Backspace, inherited by the row's cells
 		private Action _rowSecondary;
-
-		/// <summary>Whether row primaries carry their domain object as a tier-1 focus reference (the
-		/// default). Turn OFF for sheets whose objects can MIGRATE to another sheet (see EmitCell).</summary>
-		public bool FollowRowRefs = true;
 
 		public GraphSheet(GraphBuilder b, string keyPrefix) {
 			_b = b;
@@ -80,7 +73,7 @@ namespace ATSAccessibility.UI {
 		/// A class instance is keyed by reference identity, so two distinct objects never share a key
 		/// however they compare. A string or a struct has no identity to follow: it is keyed by value,
 		/// so two rows with equal strings or equal structs collide (the builder numbers the second,
-		/// and its focus no longer follows the row). Pass the game object itself, not its name.</summary>
+		/// and its focus does not follow the row). Pass the game object itself, not its name.</summary>
 		public GraphSheet Row(NodeVtable primary, object rowRef, params Func<string>[] cells) {
 			BeginRow(primary, rowRef);
 			if (cells != null)
@@ -93,18 +86,6 @@ namespace ATSAccessibility.UI {
 						SearchText = _rowName, // type-ahead matches the row's name from any cell
 					}, i + 1);
 				}
-			WireVertical();
-			return this;
-		}
-
-		/// <summary>A row whose cells are pre-built vtables at explicit LOGICAL columns (sparse grids --
-		/// the progression level ruler). Column numbers are 1-based (0 is the primary).</summary>
-		public GraphSheet RowAt(NodeVtable primary, object rowRef,
-			IEnumerable<KeyValuePair<int, NodeVtable>> cells) {
-			BeginRow(primary, rowRef);
-			if (cells != null)
-				foreach (var kv in cells)
-					if (kv.Value != null) EmitCell(kv.Value, kv.Key);
 			WireVertical();
 			return this;
 		}
@@ -140,8 +121,8 @@ namespace ATSAccessibility.UI {
 
 		private void CloseRegion() {
 			if (_contextOpen) { _b.PopContext(); _contextOpen = false; }
-			// Rows don't chain across region boundaries here — they do: the last row of a region wires
-			// to the first of the next as rows are emitted (prev-row linkage carries across Region()).
+			// Rows chain across region boundaries: the last row of a region wires to the first of the
+			// next as rows are emitted (the previous-row linkage carries across Region()).
 			_columns = null;
 		}
 
@@ -161,14 +142,10 @@ namespace ATSAccessibility.UI {
 
 			// Identity keys when the row has a domain object: stable across reorders/removals (the
 			// primary also carries the reference for tier-1 follow); positional only for static lines.
-			// FollowRowRefs=false keeps the object-keyed STRUCTURAL key (focus still survives
-			// re-sorts within this sheet via tier-2 matching) but drops the tier-1 reference, so
-			// when the object MOVES TO ANOTHER SHEET (a good leaving the stock table for the trade
-			// offer), focus stays here on the nearest neighbour instead of chasing it across tables.
 			object skey = _rowRef != null
 				? new RowCellKey(_key, _rowRef, col)
 				: (object)(_key + "r" + _row + "c" + col);
-			var id = _rowRef != null && col == 0 && FollowRowRefs
+			var id = _rowRef != null && col == 0
 				? ControlId.Referenced(_rowRef, skey) : ControlId.Structural(skey);
 			_b.AddNode(id, vt);
 

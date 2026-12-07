@@ -13,6 +13,34 @@ The tools need Python 3.9 or later and nothing else. Run them from the repo fold
 
 Do not write into the other languages' tables. New strings are translated at the end.
 
+## Plural forms
+
+A string that changes with a number is a plural entry. Its value is an object with one text per plural category:
+
+`"events.glades.revealed": { "one": "{count} glade revealed", "other": "{count} glades revealed" }`
+
+- The mod picks the form by the rule of the player's language, then fills the variables as usual.
+- `{count}` is the usual variable. All forms of an entry have the same variables.
+- Any table may hold plural entries next to plain strings. Comments stay plain strings.
+- The old strings had no plural entries, so they are never carried over. A mapping line that names one is an error.
+
+The categories each language needs, exactly these and no others:
+
+- English, German, Spanish, Latin American Spanish, French and Portuguese: `one`, `other`.
+- Polish and Russian: `one`, `few`, `many`.
+- Thai and both Chinese: `other`.
+- Any other language: `one`, `other`.
+
+The table `plurals.json` holds the plural names of things the game names only in the singular. Its keys are `plurals.<kind>.<model name>`, such as `"plurals.deposit.Clay Deposit": { "one": "{count} Clay Deposit", "other": "{count} Clay Deposits" }`. Its keys are built at run time, so the code declares them with `// loc-used: plurals.*`.
+
+A thing with no entry, or with an entry not translated into the player's language, is said as "Clay Deposit x3". The mod never uses an English plural in another language.
+
+How the tools treat them:
+
+- Check fails when an entry lacks a category of its language or has one the language does not use, when a form's variables differ from the English, when a form is blank, and when the English has a plural entry and the translation a plain string, or the other way round.
+- Todo lists an English plural entry as untranslated when the language lacks it, or lacks any of its categories. The second case is also an error in check. It prints the forms on one line, `one: ... / other: ...`; `--out` writes the English forms as an object.
+- The count of English strings counts a plural entry once.
+
 ## Carry over an old translation
 
 The old mod's strings are in `legacy/Strings`. If your string means the same as an old one, its 10 translations carry over.
@@ -52,6 +80,7 @@ Without an area it checks everything. It fails on any of these:
 - A key the code uses is not in the English table, or an English key is not used.
 - A call does not pass a variable its string needs.
 - A translation has different variables from the English, or a key English does not have.
+- A plural entry is wrong: see Plural forms.
 - A table is not valid JSON, or a mapping line is wrong.
 
 It reads the source without compiling it, so help it a little:

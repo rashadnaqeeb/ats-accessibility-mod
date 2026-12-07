@@ -10,15 +10,6 @@ namespace ATSAccessibility.UI.Controls {
 	/// be used, so the caller can speak the refusal.
 	/// </summary>
 	public static class Set {
-		/// <summary>Flip a Unity Toggle by clicking it (the click also plays the toggle's sound).</summary>
-		public static bool Flip(Toggle toggle) => Press.Left(toggle);
-
-		/// <summary>Put a Unity Toggle in a given state; clicks it only when it differs.</summary>
-		public static bool Toggle(Toggle toggle, bool on) {
-			if (!Press.CanPress(toggle)) return false;
-			return toggle.isOn == on || Press.Left(toggle);
-		}
-
 		/// <summary>Set a slider's value, clamped to its range. The slider notifies its listeners.</summary>
 		public static bool Slider(Slider slider, float value) {
 			if (!Press.CanPress(slider)) return false;

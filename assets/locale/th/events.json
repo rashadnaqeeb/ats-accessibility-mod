@@ -29,7 +29,6 @@
   "events.setting.reputation": "ชื่อเสียงเปลี่ยน",
   "events.setting.blueprint_pick": "มีพิมพ์เขียวใหม่",
   "events.setting.cornerstone_pick": "มีฐานรากใหม่",
-  "events.setting.good_discovered": "ค้นพบสินค้า",
   "events.setting.alerts": "แจ้งเตือนเกม",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "ความเป็นศัตรูลดเป็นระดับ {level}",
   "events.plague.ended": "โรคระบาดสิ้นสุด",
   "events.reputation.gained": "ได้ชื่อเสียง: {amount}",
-  "events.good.discovered": "ค้นพบสินค้าใหม่: {good}",
   "events.history.no_place": "ไม่มีตำแหน่ง"
 }

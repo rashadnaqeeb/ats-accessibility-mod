@@ -76,13 +76,6 @@ namespace ATSAccessibility.UI {
 			Common = () => RoleWord("key_binding"),
 		};
 
-		/// <summary>A thing in a list of things (a good, a perk, a blueprint): "label, item[, state]".</summary>
-		public static readonly ControlType Item = new ControlType {
-			Key = "item",
-			Order = StandardOrder,
-			Common = () => RoleWord("item"),
-		};
-
 		/// <summary>An expandable group header (a tree section). No role word of its own; the announcer
 		/// appends the expanded or collapsed state word.</summary>
 		public static readonly ControlType Group = new ControlType {
@@ -97,6 +90,6 @@ namespace ATSAccessibility.UI {
 		};
 
 		/// <summary>Every registered type, for settings registration. New types are added here.</summary>
-		public static readonly ControlType[] All = { Button, Toggle, Slider, RadioButton, ComboBox, Tab, TextField, KeyBinding, Item, Group, Text };
+		public static readonly ControlType[] All = { Button, Toggle, Slider, RadioButton, ComboBox, Tab, TextField, KeyBinding, Group, Text };
 	}
 }
