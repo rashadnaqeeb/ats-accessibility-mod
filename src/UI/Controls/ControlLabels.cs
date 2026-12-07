@@ -1,4 +1,4 @@
-using Eremite.View.HUD;
+using ATSAccessibility.UI.Tooltips;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -62,12 +62,11 @@ namespace ATSAccessibility.UI.Controls {
 			return null;
 		}
 
-		/// <summary>The name the control's tooltip gives it, read at rest without showing the
-		/// tooltip. Null when it has no tooltip name.</summary>
+		/// <summary>The name the control's tooltip gives it (or the name of the thing its slot
+		/// holds), read at rest without showing the tooltip. Null when it has none.</summary>
 		public static string TooltipName(Component control) {
 			if (control == null) return null;
-			var trigger = control.GetComponentInChildren<SimpleTooltipRemoteTrigger>(false);
-			string name = trigger != null ? trigger.headerSource?.Invoke() : null;
+			string name = Details.NameOfControl(control);
 			return string.IsNullOrWhiteSpace(name) ? null : name;
 		}
 
