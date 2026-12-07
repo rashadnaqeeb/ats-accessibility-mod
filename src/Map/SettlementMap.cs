@@ -109,11 +109,7 @@ namespace ATSAccessibility.Map {
 			if (!Loaded) return false;
 			if (Screen != null && ReferenceEquals(ScreenManager.Current, Screen)) UI.Navigation.Blur();
 			var start = _placement;
-			if (start == null) {
-				Modes.Enter(new PlaceholderMode(building));
-				return true;
-			}
-			return start(building);
+			return start != null && start(building);
 		}
 
 		// ---- the cursor's own keys ----

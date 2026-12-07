@@ -6,10 +6,7 @@ For the orchestrator thread. The target is `rewrite-end-state.md`. Started 2026-
 
 - Orchestrator thread id: 8021474c-a583-421b-b1b7-4d5cdf13b531. It lives in a scratch folder, not in the repo.
 - Environment: Claude only (Codex and others unavailable). Workers run with full access, high effort.
-- Models, the owner's rule: hard work on Fable 5.2 (`claude-fable-5-2`), easy work on Opus 5.5 (`claude-opus-5-5`). Pin with `modelSelection` at launch (instanceId `claudeAgent`).
-  - Opus: T1, F2, M1, L1, D1.
-  - Fable: everything else. A Fable thread hands bulk copying from WOTR to Opus subagents (the Agent tool's `model: opus`).
-  - Later threads that only follow a pattern already proven (S7 is the likely one) may go to Opus; decide then.
+- Models, the owner's rule since 2026-12-07 evening: everything on Opus 5.5 (`claude-opus-5-5`), to save Fable usage. Pin it with `modelSelection` at launch (instanceId `claudeAgent`), for wave 5 and 6 threads too. Subagents as well. The Fable notes further down are history.
 - Beluga project "ATS Accessibility", id `mcp:872a4d89-785b-4c38-9db3-e877539e60bf`, workspaceRoot `/Users/rashadnaqeeb/Documents/access-mods/ats-accessibility-mod`.
 - The orchestrator's worktree for `rewrite`: `/Users/rashadnaqeeb/Documents/access-mods/ats-rewrite`.
 - Workers are top-level threads from `t3_thread_launch` (the owner asked for threads), with `projectId`, and `workspaceStrategy` type `worktree`, `baseRef: rewrite`, `startFromOrigin: false`, `branch: rewrite-<id>`. Not `delegate_task`: its worktree starts from the parent's commit, and this thread has no repo.
@@ -261,3 +258,22 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - Could not be forced: order failed, a building destroyed by an effect, sacrifice stopped, hearth level, hearth corrupted, plague, locate markers.
   - Dropped from the old mod: the victory or defeat line (the result screen says it) and "Reputation lost" (the game never raises it).
   - For the owner's next batch of questions: a separate speech queue with its own voice for events, as WOTR has. Not announced: deeds completed during play (the game raises no event).
+- S2 merged and settled 2026-12-07: placement from the build stop and from any game button, moving, roads and fields, tree marking, bookmarks 1 to 9, range guide, worker and priority keys, removal, map object panels; passed by T1 with real keys and game state. Not tested: ore panel, automaton panel, the highlighted relic line.
+  - Keys changed from the old README (tell the owner at the milestone): tree mark toggle X (was Backspace); worker species and priority on the bracket keys, Shift adds or removes (were Plus and Minus); F mirrors (new); numbered bookmarks lose slot 0.
+  - How placement works: the game's own construction and moving modes are driven by standing the cursor in for the mouse (Harmony patches on `UpdateGamePointer`, `IsWorldClicked`, `IsTriggering`).
+  - Small items for the fix round: "glade-small" read raw in a readout (K3); "Map" after "Moving ..." from a panel (K3); no Automaton details renderer (K2); the game's popup still says "Hold Shift to skip".
+  - Three leftover subagent worktrees under the main checkout's `.claude/worktrees` were merged and clean; removed.
+- Still running: S6 (hearth, glade events, port, seal), W2 (capital and meta), E2 (encyclopedia, tutorial), E1 and W1 (one retest each), K1 (keeper), T1.
+- S6 merged and settled 2026-12-07: glade events (eight read; one decided, staffed, cancelled, completed, collected), hearth, port, seal; passed by T1. Not tested: its last one-line fix, an event with a single reward set, the seal in a real sealed forest.
+  - Sent to K1: `LiveWatch` takes a silent new baseline when a node keeps its id but its number of parts changes; the goods ring says "selected" for every locked good.
+- The settlement side is complete. Wave 3 milestone: T1 smoke test of merged `rewrite` at priority, then refresh the owner's real copy and tell them what changed in the keys.
+- K1 d0a53ca is ready (LiveWatch re-reads a node whose number of parts changed; goods ring "selected" only for the slot's own good; focus returning to a control reads that control alone). Held: merge it after the smoke test of ede41fe has passed and the owner's copy is refreshed from ede41fe.
+- W1 273e56f is ready (cycle ending screen, summary levels, type-ahead off during the cycle's end; re-check passed). Held with K1 until the milestone build is out. "New cycle" is spoken by nobody until E1's `new_cycle` event merges. W1 reports once more after its request 4.
+- Smoke test of ede41fe: all eight steps work; one failure. The first Tab into the settlement HUD after each load takes a 0.8 second frame, and the key repeated during it, so focus landed on the second stop. Fixed here in `src/Input/InputManager.cs` (8785db8: the repeat pause is counted in held time, at most 0.1 second per frame); T1 is retesting at priority. The freeze itself is with S3 (unsettled again for it). Small, for the fix round: after assigning a worker, "Workers, Empty" is heard before the new worker's name.
+- Wave 3 milestone, 2026-12-07: T1 passed the repeat fix at 8785db8 (3 of 3 loads). The owner's real copy refreshed with the Release build of `rewrite` at d2deeac (same code as 8785db8). Then K1 (d0a53ca) and W1 (273e56f) were merged; T1 has K1's run queued.
+- HUD freeze cause, from T1: `HudViews` searches the whole scene once per view class, about 20 searches of 38 ms in one frame. With S3.
+- Orchestrator model switched by the owner to Opus 5.5 on 2026-12-07 evening; commits here now carry its attribution line.
+- W1 c38b766 merged. Open for W1: re-check of the tracked deeds stop (T1 request 5), then settle. The ironman ending's click area is inside the city view: W2's, in the Citadel screen (W2 told).
+- E1 merged at 0a8a376: one line per moment, new-cycle event, Queen's Hand trial banner. T1's retest queued; the banner is in W2's won-trial test. Settle E1 after the retest.
+- K1 merged at a943f65 (two regressions from d0a53ca fixed; T1 recheck queued).
+- K3 c0d3ba2 merged (an emptied HUD gives the keyboard back to the map, passed by T1) and K3 settled. "glade-small" is not a raw key: it is the old mod's own wording, kept.

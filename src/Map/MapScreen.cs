@@ -38,6 +38,11 @@ namespace ATSAccessibility.Map {
 		private bool _arriving;        // the next focus is the first on a newly loaded map
 		private bool _returning;       // focus just came back from a covering screen: "Map" may be owed
 		private MapMode _modeWhenCovered; // the mode that was active when the map lost the focus
+		private int _hudEmptyFrames;   // frames in a row the HUD has held the focus with nothing in it
+
+		// Longer than the navigator's idle render interval, so an empty HUD has been rendered empty
+		// at least once more before the keyboard is taken from it.
+		private const int HudEmptyLimit = 8;
 		// An Escape that did something here, or was still down when focus came back, is spent: the
 		// game does not get that press, in that frame or while the key stays down.
 		private bool _escapeSpent;
@@ -184,11 +189,23 @@ namespace ATSAccessibility.Map {
 				if (!HudFocused && !modeJustStarted) Tts.Speak(ScreenName);
 				_modeWhenCovered = null;
 			}
+			ReleaseEmptyHud();
 			_modes.Tick();
 			if (Camera.Active) {
 				if (CameraTaken) Camera.Stop();
 				else if (!CameraLocked) Camera.Tick(CameraRig);
 			}
+		}
+
+		// The HUD holds the focus but has nothing left to focus: the game hid every HUD control under
+		// the player (the tutorial does). The keyboard would be dead, so it goes back to the map, as
+		// Escape would send it. The game caused it, so "Map" queues.
+		private void ReleaseEmptyHud() {
+			if (!HudFocused || Navigation.HasFocus) { _hudEmptyFrames = 0; return; }
+			if (++_hudEmptyFrames < HudEmptyLimit) return;
+			_hudEmptyFrames = 0;
+			Navigation.Blur();
+			Tts.Speak(ScreenName);
 		}
 
 		public override void OnPop() {

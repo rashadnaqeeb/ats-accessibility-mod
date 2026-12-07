@@ -63,6 +63,9 @@ namespace ATSAccessibility.UI {
 
 		public override void Attach(Screens.Screen screen) {
 			bool same = ReferenceEquals(screen, Screen);
+			// Leaving a screen that stays alive: remember what was last read on it, so that coming
+			// back to the same control reads that control alone and not its whole path again.
+			if (!same && Screen != null && _lastSpokenKey != null && _states.ContainsKey(Screen)) _spokenOn[Screen] = _lastSpokenKey;
 			Screen = screen;
 			ClearSearch(announce: false);
 			if (!same) {
@@ -78,6 +81,8 @@ namespace ATSAccessibility.UI {
 				}
 				_lastSpokenKey = null;
 				_lastSpokenNode = null;
+				_returnKey = null;
+				if (screen != null) _spokenOn.TryGetValue(screen, out _returnKey);
 				_pendingFocus = null;
 				_pendingStop = null;
 				_live.Rebaseline();
@@ -92,8 +97,15 @@ namespace ATSAccessibility.UI {
 		}
 
 		public override void ScreenClosed(Screens.Screen screen) {
-			if (screen != null) _states.Remove(screen);
+			if (screen == null) return;
+			_states.Remove(screen);
+			_spokenOn.Remove(screen);
 		}
+
+		// Per live screen, the control last read on it before focus went to another screen; and, for
+		// the screen just attached, that control (null when the screen is new).
+		private readonly Dictionary<Screens.Screen, ControlId> _spokenOn = new Dictionary<Screens.Screen, ControlId>();
+		private ControlId _returnKey;
 
 		public override void FocusNode(ControlId id, bool announce = true) {
 			if (id == null) return;
@@ -215,7 +227,11 @@ namespace ATSAccessibility.UI {
 
 			if (_lastSpokenKey == null || !_lastSpokenKey.Equals(node.Id)) {
 				// Queued (not interrupting): landings follow the screen name / preceding feedback.
-				if (FocusMode.Active) Speak(ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				// Focus back on the control it left (a child screen or a popup over this screen
+				// closed): that control alone. Its list, group and tab were read on the way in.
+				bool returned = _lastSpokenNode == null && _returnKey != null && _returnKey.Equals(node.Id);
+				if (FocusMode.Active) Speak(returned ? GraphAnnouncer.LeafText(node) : ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				_returnKey = null;
 				_lastSpokenKey = node.Id;
 				_lastSpokenNode = node;
 			}
@@ -311,8 +327,7 @@ namespace ATSAccessibility.UI {
 						var after = _graph.CurrentNode?.Vtable;
 						var line = after?.SecondaryText ?? after?.StateText;
 						if (line != null) {
-							Speak(line(), interrupt: true);
-							_live.Rebaseline(); // the change was just spoken synchronously
+							Answered(_graph.CurrentNode, line());
 						}
 					}
 					return true;
@@ -485,6 +500,13 @@ namespace ATSAccessibility.UI {
 
 		// Run the focused node's vtable activation; speak its StateText as immediate feedback when it
 		// declares one, and rebaseline the live watch so the same change isn't spoken twice.
+		// Speak a press's answer, and tell the live watch it was answered: the change was just said.
+		private void Answered(GraphNode node, string text) {
+			Speak(text, interrupt: true);
+			_live.Rebaseline();
+			if (node != null && !string.IsNullOrEmpty(text)) _live.Answered(node.Id, UnityEngine.Time.unscaledTime);
+		}
+
 		private bool VtableActivate() {
 			var node = _graph.CurrentNode;
 			if (node?.Vtable.OnActivate == null) return false;
@@ -493,8 +515,7 @@ namespace ATSAccessibility.UI {
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
 			if (st != null) {
-				Speak(st(), interrupt: true);
-				_live.Rebaseline(); // the change was just spoken synchronously
+				Answered(node, st());
 			}
 			return true;
 		}
@@ -506,8 +527,7 @@ namespace ATSAccessibility.UI {
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
 			if (st != null) {
-				Speak(st(), interrupt: true);
-				_live.Rebaseline(); // the change was just spoken synchronously
+				Answered(node, st());
 			}
 			return true;
 		}

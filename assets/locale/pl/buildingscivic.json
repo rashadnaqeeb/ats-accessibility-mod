@@ -1,0 +1,18 @@
+{
+  "buildingscivic.hearth.section.fuels": "Paliwo",
+  "buildingscivic.hearth.section.sacrifices": "Ofiara",
+  "buildingscivic.hearth.section.blight": "Skażenie",
+  "buildingscivic.hearth.section.services": "Usługi",
+  "buildingscivic.hearth.fire.none": "Ogień",
+  "buildingscivic.hearth.level.locked": "Zablokowane",
+  "buildingscivic.relic.section.requirements": "Wymagania",
+  "buildingscivic.relic.section.rewards": "Nagrody",
+  "buildingscivic.relic.accept": "Odbierz nagrody",
+  "buildingscivic.relic.active": "aktywne",
+  "buildingscivic.port.requirements": "Wymagania",
+  "buildingscivic.port.progress": "Postęp",
+  "buildingscivic.port.rewards": "Nagrody",
+  "buildingscivic.port.level": "Poziom",
+  "buildingscivic.port.cancelled": "Wyprawa anulowana",
+  "buildingscivic.seal.finished": "{name} dostarczono. Pieczęć ukończona"
+}
