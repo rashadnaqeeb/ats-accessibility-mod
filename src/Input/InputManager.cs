@@ -212,6 +212,15 @@ namespace ATSAccessibility.Input {
 #endif
 			if (standDown != null) return;
 
+			// A typed character that is a binding is the whole press. The key that types it may have a
+			// command of its own by its place on the keyboard (the question mark is Shift and the Minus
+			// key on a German one): that one must not run as well.
+			var typed = TypedAction();
+			if (typed != null) {
+				Dispatch(typed);
+				return;
+			}
+
 			// Typematic repeat: fire once, pause, then repeat while held, at the user's own OS
 			// keyboard delay and rate. The pause is counted in held time, a frame at a time, and one
 			// frame counts for at most MaxRepeatStep: a single long frame (a screen that is slow to
@@ -244,6 +253,14 @@ namespace ATSAccessibility.Input {
 
 				if (fire) Dispatch(action);
 			}
+		}
+
+		// The action whose live character binding was typed this frame, or null. Takes the character.
+		private static InputAction TypedAction() {
+			for (int i = 0; i < _actions.Count; i++)
+				for (int j = 0; j < _actions[i].Bindings.Count; j++)
+					if (_actions[i].Bindings[j] is CharBinding c && _live.Contains(c) && c.JustPressed()) return _actions[i];
+			return null;
 		}
 
 		// The one dispatch point for a press, real or injected: UI presses go to the navigator first;

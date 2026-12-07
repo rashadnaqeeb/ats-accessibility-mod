@@ -64,7 +64,7 @@ That is all. The action is then listed under "Key bindings" in its category, can
 
 ## Key help
 
-The question mark opens and closes it, anywhere except in a text field, in the scanner's search prompt, or in the middle of a type-ahead search, where it is text. It is bound to the typed character (`new CharBinding('?')`), not to Shift+Slash, so it works on every keyboard layout; held down, it fires once. A screen that is a line to type into sets `TakesTypedText`.
+The question mark opens and closes it, anywhere except in a text field, in the scanner's search prompt, or in the middle of a type-ahead search, where it is text. It is bound to the typed character (`new CharBinding('?')`), not to Shift+Slash, so it works on every keyboard layout; held down, it fires once. The key that types it runs nothing else in that press, even if its place on the keyboard has a command (Shift+Minus on a German keyboard). A screen that is a line to type into sets `TakesTypedText`.
 
 The help reads the registered actions, the live bindings the dispatcher uses, and the focused control:
 
