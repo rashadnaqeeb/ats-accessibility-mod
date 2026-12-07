@@ -158,6 +158,14 @@ namespace ATSAccessibility.UI.Tooltips {
 					if (before.TryGetValue(tooltip, out Transform was) && was == TargetOf(tooltip)) continue;
 					shown.Add(tooltip);
 				}
+				// Nothing new came up: the tooltip may be up already, for this same object, because
+				// the mouse pointer rests on it.
+				if (shown.Count == 0)
+					foreach (var tooltip in tooltips) {
+						if (tooltip == null || !tooltip.gameObject.activeInHierarchy) continue;
+						Transform at = TargetOf(tooltip);
+						if (at != null && (at == target.transform || at.IsChildOf(target.transform))) shown.Add(tooltip);
+					}
 				try {
 					read = ReadShown(shown);
 				} catch (Exception e) {
@@ -204,13 +212,17 @@ namespace ATSAccessibility.UI.Tooltips {
 				return false;
 			}
 
-			// The game's tooltip objects: every Tooltip and WorldTooltip in the scene, shown or not.
+			// The game's tooltip objects: every Tooltip and WorldTooltip in the scene, shown or not,
+			// and the one tooltip the game built on neither.
 			private List<Component> Tooltips() {
 				if (_tooltips != null) return _tooltips;
 				_tooltips = new List<Component>();
 				foreach (var tooltip in Resources.FindObjectsOfTypeAll<Tooltip>())
 					if (tooltip.gameObject.scene.IsValid()) _tooltips.Add(tooltip);
 				foreach (var tooltip in Resources.FindObjectsOfTypeAll<WorldTooltip>())
+					if (tooltip.gameObject.scene.IsValid()) _tooltips.Add(tooltip);
+				// A tooltip in all but its base class: the list of a species' other resolve effects.
+				foreach (var tooltip in Resources.FindObjectsOfTypeAll<Eremite.Characters.UI.ResolveOtherEffectsTooltip>())
 					if (tooltip.gameObject.scene.IsValid()) _tooltips.Add(tooltip);
 				return _tooltips;
 			}
@@ -280,9 +292,12 @@ namespace ATSAccessibility.UI.Tooltips {
 					if (piece.Link != null) line.Links.Add(new DetailLink(piece.Link));
 				details.Lines.Add(line);
 			}
-			// The first row is the tooltip's header.
-			details.Header = details.Lines[0].Text;
-			if (details.Lines[0].Links.Count == 0) details.Lines.RemoveAt(0);
+			// The first row is the tooltip's header, unless it is a slot: that stays a line, with
+			// its link.
+			if (details.Lines[0].Links.Count == 0) {
+				details.Header = details.Lines[0].Text;
+				details.Lines.RemoveAt(0);
+			}
 			return details;
 		}
 

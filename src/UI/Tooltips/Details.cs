@@ -61,7 +61,10 @@ namespace ATSAccessibility.UI.Tooltips {
 				Tts.Speak(Loc.T("common.nav.no_details"), interrupt: true);
 				return;
 			}
-			OpenPage(doc => Write(renderer, thing, doc));
+			OpenPage(doc => {
+				// A thing destroyed while its page is open writes nothing, and the page closes.
+				if (Present(thing)) Write(renderer, thing, doc);
+			});
 		}
 
 		/// <summary>Open the details of a live game control now (see <see cref="OfControl"/>).</summary>
@@ -87,6 +90,9 @@ namespace ATSAccessibility.UI.Tooltips {
 				Tts.Speak(string.Join(". ", Spoken(doc)), interrupt: true);
 				return;
 			}
+			// Opening answers a key: the page's first line is not kept waiting behind whatever was
+			// being read.
+			Tts.Stop();
 			host.PushChild(new DetailsScreen(source, doc));
 		}
 

@@ -32,8 +32,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	}
 
 	public sealed class PlainDetailsRenderer: DetailsRenderer<PlainDetails> {
-		protected override string Name(PlainDetails text) =>
-			!string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.Header)) ? text.Header : text.Body;
+		protected override string Name(PlainDetails text) {
+			if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.Header))) return text.Header;
+			if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.Body))) return text.Body;
+			return text.Lines.Count > 0 ? text.Lines[0].Text : null;
+		}
 		protected override string Title(PlainDetails text) => text.Header;
 
 		protected override void Render(PlainDetails text, DetailsDoc doc) {

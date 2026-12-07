@@ -75,15 +75,31 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// words (the buildings a good's description lists): each paragraph links those it
 		/// says.</summary>
 		public DetailsDoc Text(string raw, IEnumerable<object> named = null) {
+			// Longest name first, so "Small Foragers' Camp" is not also taken for "Foragers' Camp".
+			List<KeyValuePair<string, object>> names = null;
+			if (named != null) {
+				names = new List<KeyValuePair<string, object>>();
+				foreach (object thing in named) {
+					string name = Details.NameOf(thing);
+					if (!string.IsNullOrEmpty(name)) names.Add(new KeyValuePair<string, object>(name, thing));
+				}
+				names.Sort((x, y) => y.Key.Length.CompareTo(x.Key.Length));
+			}
 			foreach (string paragraph in TextUtil.Paragraphs(raw)) {
 				// The game separates the items of a list it breaks over lines with commas.
 				string line = paragraph.EndsWith(",") ? paragraph.Substring(0, paragraph.Length - 1) : paragraph;
 				int before = Lines.Count;
 				Line(line);
-				if (named == null || Lines.Count == before) continue;
+				if (names == null || Lines.Count == before) continue;
 				var added = Lines[Lines.Count - 1];
-				foreach (object thing in named)
-					if (TextUtil.SaysName(added.Spoken, Details.NameOf(thing))) AddLink(added, thing);
+				string rest = added.Spoken;
+				foreach (var name in names) {
+					int at = TextUtil.IndexOfName(rest, name.Key);
+					if (at < 0) continue;
+					AddLink(added, name.Value);
+					// Each mention names one thing.
+					rest = rest.Substring(0, at) + new string(' ', name.Key.Length) + rest.Substring(at + name.Key.Length);
+				}
 			}
 			return this;
 		}

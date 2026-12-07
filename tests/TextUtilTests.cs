@@ -12,6 +12,12 @@ namespace ATSAccessibility {
 			{ "grade2", "2 stars" },
 			{ "arrow", "to" },
 			{ "arrow_green_right", "to" },
+			{ "dangerous", "Dangerous" },
+			{ "seal_fragments", "Seal Fragments" },
+			{ "coats_de", "Mäntel" },
+			{ "coats_pl", "Płaszcze" },
+			{ "wood_ru", "Древесина" },
+			{ "coats_zh", "外衣" },
 		};
 
 		static partial void ResolveIcon(string name, ref string spoken) {
@@ -70,6 +76,24 @@ namespace ATSAccessibility.Tests {
 		[InlineData("<sprite tint=1 name=\"grade2\">", "2 stars")]
 		[InlineData("3 <sprite name=\"arrow_green_right\"> 5", "3 to 5")]
 		public void AnIconBecomesItsName(string raw, string spoken) {
+			Assert.Equal(spoken, TextUtil.StripRichText(raw));
+		}
+
+		[Theory]
+		// The word first, the icon after it.
+		[InlineData("Dangerous Glades (<sprite name=\"dangerous\">) is increased", "Dangerous Glades is increased")]
+		[InlineData("10 Seal Fragments <sprite name=seal_fragments>", "10 Seal Fragments")]
+		[InlineData("<color=red>Seal Fragments</color>: 3 <sprite name=seal_fragments>", "Seal Fragments: 3")]
+		// Too far back to be the icon's own word.
+		[InlineData("Dangerous storms reduce the yield of glades (<sprite name=\"dangerous\">)", "Dangerous storms reduce the yield of glades (Dangerous)")]
+		// An inflected form of the name.
+		[InlineData("Bedürfnis nach <sprite name=\"coats_de\"> Mänteln", "Bedürfnis nach Mänteln")]
+		[InlineData("<sprite name=\"coats_pl\"> Płaszczy", "Płaszczy")]
+		[InlineData("больше <sprite name=\"wood_ru\"> древесины", "больше древесины")]
+		// A script without spaces: the name runs into the next word.
+		[InlineData("<sprite name=\"coats_zh\">外衣需求得到满足", "外衣需求得到满足")]
+		[InlineData("5 <sprite name=\"coats_zh\">", "5 外衣")]
+		public void AnIconBesideItsOwnWordIsDropped(string raw, string spoken) {
 			Assert.Equal(spoken, TextUtil.StripRichText(raw));
 		}
 

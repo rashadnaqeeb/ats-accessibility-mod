@@ -1,6 +1,7 @@
 {
 	"tooltips.fact": "{label}: {value}",
 	"tooltips.role.link": "link",
+	"tooltips.gone": "No longer there",
 	"tooltips.icon.arrow": "to",
 	"tooltips.icon.under_construction": "under construction",
 	"tooltips.icon.citadel_resources": "citadel resources",

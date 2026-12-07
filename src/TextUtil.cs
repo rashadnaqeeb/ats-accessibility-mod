@@ -14,8 +14,9 @@ namespace ATSAccessibility
     ///
     /// What happens to a string:
     /// - An icon becomes the localized name of what it shows ("5 [wood icon]" reads "5 Wood"). When
-    ///   the text right after the icon already says that name, as the game's "icon, name" pairs
-    ///   do, the icon is dropped instead. An icon with no name is dropped.
+    ///   the text right after or just before the icon already says that name, as the game's
+    ///   "icon, name" and "name (icon)" pairs do, the icon is dropped instead. An inflected form
+    ///   of the name counts. An icon with no name is dropped.
     /// - Every other tag goes and its content stays: content inside a tag, sub and sup included, is
     ///   real text the sighted player reads.
     /// - The non-breaking hyphen and en dash the game uses as a minus sign before a number become a
@@ -52,8 +53,11 @@ namespace ATSAccessibility
         /// <summary>The name <see cref="ResolveIcon"/> is asked for an arrow written in text.</summary>
         public const string ArrowIcon = "arrow";
 
-        // How far after an icon its own name counts as "already said".
+        // How far after and before an icon its own name counts as "already said", and the
+        // shortest name an inflected form is recognized for ("Wood" must not match "Woodcutters").
         private const int NameLookahead = 40;
+        private const int NameLookbehind = 16;
+        private const int MinStemName = 5;
 
         /// <summary>The localized name of an icon, by the sprite name inside its tag. Leaves
         /// <paramref name="spoken"/> null for an icon that has no name to speak.</summary>
@@ -111,18 +115,18 @@ namespace ATSAccessibility
         }
 
         // What an icon tag becomes: its name between spaces, or one space when it has no name or
-        // the text after it says the name already.
+        // the text beside it says the name already.
         private static string IconWord(string source, Match m)
         {
             string spoken = null;
             ResolveIcon(SpriteName(m), ref spoken);
             if (string.IsNullOrWhiteSpace(spoken)) return " ";
-            if (SaysNext(source, m.Index + m.Length, spoken)) return " ";
+            if (SaysNext(source, m.Index + m.Length, spoken) || SaidBefore(source, m.Index, spoken)) return " ";
             return " " + spoken + " ";
         }
 
-        // Whether the text following position `from`, up to the next icon or line end, says `name`
-        // as whole words within the lookahead.
+        // Whether the text following position `from`, up to the next icon or line end, mentions
+        // `name` within the lookahead.
         private static bool SaysNext(string source, int from, string name)
         {
             int end = source.IndexOf("<sprite", from, System.StringComparison.OrdinalIgnoreCase);
@@ -131,25 +135,74 @@ namespace ATSAccessibility
             if (lineEnd >= 0 && lineEnd < end) end = lineEnd;
             string following = RichTextTag.Replace(source.Substring(from, end - from), "").TrimStart();
             if (following.Length > NameLookahead + name.Length) following = following.Substring(0, NameLookahead + name.Length);
-
-            return SaysName(following, name);
+            return Mentions(following, name);
         }
+
+        // Whether the text just before position `to`, back to the previous icon or line start,
+        // mentions `name`: the game also writes the word first and the icon after it, often in
+        // brackets ("Dangerous Glades (icon)", "10 Seal Fragments icon").
+        private static bool SaidBefore(string source, int to, string name)
+        {
+            if (to <= 0) return false;
+            int from = 0;
+            int previousIcon = source.LastIndexOf("<sprite", to - 1, System.StringComparison.OrdinalIgnoreCase);
+            if (previousIcon >= 0)
+            {
+                int close = source.IndexOf('>', previousIcon);
+                if (close >= 0 && close < to) from = close + 1;
+            }
+            int lineStart = source.LastIndexOf('\n', to - 1) + 1;
+            if (lineStart > from) from = lineStart;
+            string preceding = RichTextTag.Replace(source.Substring(from, to - from), "").TrimEnd();
+            int window = NameLookbehind + name.Length;
+            if (preceding.Length > window) preceding = preceding.Substring(preceding.Length - window);
+            return Mentions(preceding, name);
+        }
+
+        // A text mentions a name when it says it as whole words, or holds a word that shares
+        // most of the name's start (an inflected form: "Mänteln" for "Mäntel"), or, in a script
+        // written without spaces, holds the name anywhere.
+        private static bool Mentions(string text, string name)
+        {
+            if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(name)) return false;
+            if (SaysName(text, name)) return true;
+            if (Unspaced(name[0])) return text.IndexOf(name, System.StringComparison.OrdinalIgnoreCase) >= 0;
+            if (name.Length < MinStemName) return false;
+
+            int need = System.Math.Max(MinStemName - 1, (name.Length * 7 + 9) / 10);
+            for (int i = 0; i + need <= text.Length; i++)
+            {
+                if (i > 0 && char.IsLetterOrDigit(text[i - 1])) continue; // word starts only
+                int shared = 0;
+                while (shared < name.Length && i + shared < text.Length
+                    && char.ToLowerInvariant(text[i + shared]) == char.ToLowerInvariant(name[shared])) shared++;
+                if (shared >= need) return true;
+            }
+            return false;
+        }
+
+        // Chinese, Japanese and Thai are written without spaces between words.
+        private static bool Unspaced(char c) =>
+            (c >= 0x0E00 && c <= 0x0E7F) || (c >= 0x2E80 && c <= 0x9FFF) || (c >= 0xF900 && c <= 0xFAFF);
 
         /// <summary>Whether a text says a name as whole words, ignoring case ("Wood" is not said
         /// by "Woodcutters").</summary>
-        public static bool SaysName(string text, string name)
+        public static bool SaysName(string text, string name) => IndexOfName(text, name) >= 0;
+
+        /// <summary>Where a text says a name as whole words, ignoring case, or -1.</summary>
+        public static int IndexOfName(string text, string name)
         {
-            if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(name)) return false;
+            if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(name)) return -1;
             int at = text.IndexOf(name, System.StringComparison.OrdinalIgnoreCase);
             while (at >= 0)
             {
                 bool startsWord = at == 0 || !char.IsLetterOrDigit(text[at - 1]);
                 int after = at + name.Length;
                 bool endsWord = after >= text.Length || !char.IsLetterOrDigit(text[after]);
-                if (startsWord && endsWord) return true;
+                if (startsWord && endsWord) return at;
                 at = text.IndexOf(name, at + 1, System.StringComparison.OrdinalIgnoreCase);
             }
-            return false;
+            return -1;
         }
 
         private static string Symbols(string s)

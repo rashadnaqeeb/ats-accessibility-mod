@@ -37,8 +37,12 @@ namespace ATSAccessibility.UI.Tooltips {
 		public override bool Exclusive => true;   // a page owns the keyboard, also over a map
 
 		public override IEnumerable<ElementAction> GetActions() {
-			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"),
-				_ => ParentScreen?.RemoveChild(this));
+			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => {
+				// Going back answers a key: the line it returns to is not kept waiting behind
+				// whatever was being read.
+				Tts.Stop();
+				ParentScreen?.RemoveChild(this);
+			});
 		}
 
 		/// <summary>Run a source into a fresh document. A source that throws gives the lines it
@@ -60,8 +64,31 @@ namespace ATSAccessibility.UI.Tooltips {
 				_doc = Run(_source, ref _sourceFailed);
 				_writtenAt = now;
 			}
-			for (int i = 0; i < _doc.Lines.Count; i++)
-				b.AddItem(ControlId.Structural("details:" + i), Node(_doc.Lines[i]));
+			// A line is known by what it says, numbers aside, so focus stays on "In storage: 31"
+			// when it becomes 32 and follows a line when another appears above it.
+			var seen = new Dictionary<string, int>();
+			foreach (var line in _doc.Lines) {
+				string key = Digits.Replace(line.Spoken, "#");
+				seen.TryGetValue(key, out int count);
+				seen[key] = count + 1;
+				b.AddItem(ControlId.Structural("details:" + key + ":" + count), Node(line));
+			}
+			// A page that had lines and has none: its thing is gone (a building demolished while
+			// its page was open).
+			if (_doc.Lines.Count == 0) _gone = true;
+		}
+
+		private static readonly System.Text.RegularExpressions.Regex Digits =
+			new System.Text.RegularExpressions.Regex(@"\d+", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+		private bool _gone;
+
+		public override void OnUpdate() {
+			if (!_gone) return;
+			_gone = false;
+			// The game did this, not a key: it waits its turn.
+			Tts.Speak(Loc.T("tooltips.gone"));
+			ParentScreen?.RemoveChild(this);
 		}
 
 		private static NodeVtable Node(DetailLine line) {

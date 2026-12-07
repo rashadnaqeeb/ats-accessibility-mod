@@ -48,6 +48,9 @@ namespace ATSAccessibility.UI.Tooltips {
 						return GameData.Settings?.tradeCurrency?.displayName.Text;
 					case "seal_fragments":
 						return GameData.Text(Texts.SealFragments);
+					case "cyst":
+					case "cysts":
+						return GameData.Text("GameUI_CystSlotTooltip_Header");
 					case "dangerous":
 						return GameData.Text(Texts.DangerKeys.Dangerous);
 					case "forbidden":
@@ -131,12 +134,20 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (settings.decisionTags != null)
 				foreach (var tag in settings.decisionTags)
 					if (tag != null) Add(tag.textIconTag, tag);
-			// Some texts name a good's icon without its category prefix ("blight fuel").
+			// Some texts name a good's icon without its category prefix ("blight fuel"). Not where
+			// the short name is a building tag's icon ("wood", "stone", "meat"): that icon is the
+			// specialization, never the good.
+			var tagIcons = new HashSet<string>();
+			if (settings.buildingsTags != null)
+				foreach (var tag in settings.buildingsTags)
+					if (tag != null && !string.IsNullOrEmpty(tag.iconTag)) tagIcons.Add(tag.iconTag.Trim().ToLowerInvariant());
 			if (settings.Goods != null)
 				foreach (var good in settings.Goods) {
 					if (good == null) continue;
 					int close = good.Name.IndexOf(']');
-					if (good.Name.StartsWith("[") && close > 0) Add(good.Name.Substring(close + 1), good);
+					if (!good.Name.StartsWith("[") || close <= 0) continue;
+					string shortName = good.Name.Substring(close + 1);
+					if (!tagIcons.Contains(shortName.Trim().ToLowerInvariant())) Add(shortName, good);
 				}
 			return index;
 		}
