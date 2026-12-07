@@ -87,8 +87,8 @@ Same shape: the hex cursor has the keyboard, Tab enters the HUD (cycle, seals, c
 
 The game has 66 popup classes; the current mod has dedicated routes for about 30. End state:
 
-- Own screen: every popup a player meets in normal play, including the ones now read by the generic navigator (options, game menu, confirmation, resolve, trader assault, modifier pick, seasonal effects pick, custom game layouts, ironman contract and result, world event rewards).
-- Fallback screen: any popup without its own screen. It lists the live text and controls in reading order and presses them. It covers rare popups and whatever a game update adds.
+- Every popup gets its own dedicated screen, including the ones now read by the generic navigator (options, game menu, confirmation, resolve, trader assault, modifier pick, seasonal effects pick, custom game layouts, ironman contract and result, world event rewards) and the rare ones.
+- There is no fallback reader. The owner's decision: nothing generic reads a popup's text and controls. A popup with no screen is not read, and the game keeps its own keys there. A popup added by a game update needs a screen written for it.
 
 ## Speech
 
@@ -137,5 +137,6 @@ To prove in the first stage, in CrossOver:
 - Clean break: the old code leaves the build on day one. The game may be unplayable with the mod until the rewrite is complete. No release before then.
 - CrossOver is the main test target.
 - Reflection is fine where the game forces it.
+- No fallback reader: every popup has its own screen.
 
 The work is split up in `rewrite-plan.md`.

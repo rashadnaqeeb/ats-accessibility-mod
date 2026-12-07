@@ -92,7 +92,7 @@ Wave 1:
 
 Wave 2, after F1:
 - T1 Tester: starts here and stays until the end.
-- K1 Controls: the click helper, node factories for every control type, fallback screen, confirmation popup, options, game and world menus, text entry.
+- K1 Controls: the click helper, node factories for every control type, the popup screen base, confirmation popup, options, game and world menus, text entry.
 - K2 Details: text cleanup and icon names, tooltip reader, a renderer for each kind of thing.
 - K3 Map core: settlement tile cursor, hex cursor, camera follow, tile readouts.
 
@@ -166,3 +166,6 @@ For each report: read it, check the diff stays within the owned files, merge, bu
   - K3 Map core, owns `src/Map`, the settlement and world map base screens, `map.json`, writes `docs/map.md`; also pause and speed keys: `mcp:launch:fec63695f8617ddd3cd633856c78a9049b71c1370b71e1acdcebea6a5d5df6f2`.
 - Owner check with real keys and screen reader: the Release build of `rewrite` at e82f07f was installed into the owner's real Steam copy on 2026-12-07, at the owner's word. The old mod's plugin folder is backed up in `~/ats-rig/old-mod-backup/ATSAccessibility`. Waiting for the owner's result. The rig is attached to Steam as the same game, so Steam may refuse to start the real copy while the rig runs: stop the rig when the owner tests.
 - Decided: type-ahead keeps WOTR's behaviour (repeats the match on every letter).
+- 2026-12-07, owner: no fallback reader. Every one of the 66 popups gets a dedicated screen. K1 and K2 told. K1's report will list every popup class and its screen; hand each uncovered one to a wave 3 or 4 thread, and have R1 check the list is fully covered.
+- The scripts in `tools/rig/` are not executable in git; run them with `sh`, or fix the mode at the next merge.
+- 2026-12-07: the rig is stopped and T1 paused while the owner tests in the real copy. Tell T1 when testing may resume.
