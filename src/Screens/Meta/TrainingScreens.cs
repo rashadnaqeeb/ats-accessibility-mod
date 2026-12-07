@@ -25,7 +25,7 @@ namespace ATSAccessibility.Screens.Meta {
 		protected override void Build(GraphBuilder b, CustomGamePopup popup) {
 			b.BeginStop("general");
 			var picker = popup.difficultyPicker;
-			b.Dropdown(picker.dropdown, () => Loc.T("meta.difficulty")).WithDetails(Details.OfControl(picker.tooltipTrigger));
+			b.Dropdown(picker.dropdown, () => Loc.T("meta.difficulty")).WithDetails(Details.OfControl(picker));
 			b.Text(picker.modifierText);
 			b.Dropdown(popup.biomePanel.dropdown, () => Loc.T("meta.biome"))
 				.WithDetails(Details.OfText(() => popup.biomePanel.GetBiome().displayName.Text, () => popup.biomePanel.GetBiome().description.Text));
