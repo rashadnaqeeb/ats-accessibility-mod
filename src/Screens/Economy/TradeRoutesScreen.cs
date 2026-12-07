@@ -194,9 +194,8 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Button(extend.button, () => extend.GetTooltipHeader())
 				.WithValue(() => full() ?? GameData.Amount(price().amount, NameOf(price())))
 				.WithDetails(Details.OfControl(extend.tooltipTrigger))
-				.PressingOr(extend.button,
-					() => full() ?? (extend.CanAfford() ? null : EconomyParts.NotEnough(NameOf(price()))),
-					() => Loc.T("economy.routes.extended"));
+				.WithResult(() => Loc.T("economy.routes.extended"))
+				.WithRefusal(() => full() ?? (extend.CanAfford() ? null : EconomyParts.NotEnough(NameOf(price()))));
 		}
 
 		// ---- storage ----

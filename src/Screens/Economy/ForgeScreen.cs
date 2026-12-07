@@ -50,7 +50,10 @@ namespace ATSAccessibility.Screens.Economy {
 					name = Spoken.GoodName(popup.priceSlot.good), need = popup.priceSlot.good.amount,
 					have = GameMB.StorageService.Main.GetAmount(popup.priceSlot.good.name) }))
 				.WithDetails(Details.Of(() => popup.priceSlot.good));
-			b.Button(popup.craftButton, () => GameData.Text("GameUI_PerkCrafterPanel_Button")).OnActivate = () => Forge(popup);
+			// The name is read before the press: after it the window shows the next cornerstone.
+			b.Button(popup.craftButton, () => GameData.Text("GameUI_PerkCrafterPanel_Button"))
+				.WithResult(() => popup.perkCrafter.GetCurrentResult().DisplayName, name => Loc.T("economy.forge.forged", new { name }))
+				.WithRefusal(() => EconomyParts.NotEnough(popup.priceSlot.good));
 			b.Close(popup.hideButton);
 		}
 
@@ -109,12 +112,6 @@ namespace ATSAccessibility.Screens.Economy {
 			b.TextField(popup.namePanel.inputField, () => Loc.T("economy.forge.name"));
 			b.Button(popup.namePanel.randomButton, () => Loc.T("economy.forge.random_name")).StateText = () => popup.namePanel.inputField.text;
 			b.Button(popup.resultSlot.button, () => Loc.T("economy.forge.picture"));
-		}
-
-		private static void Forge(PerkCrafterPopup popup) {
-			string name = popup.perkCrafter.GetCurrentResult().DisplayName;
-			if (EconomyParts.Click(popup.craftButton, () => EconomyParts.NotEnough(popup.priceSlot.good)))
-				Tts.Speak(Loc.T("economy.forge.forged", new { name }), interrupt: true);
 		}
 
 		// ---- all forged ----

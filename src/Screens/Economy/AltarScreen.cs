@@ -166,9 +166,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		private static void Skip(GraphBuilder b, AltarPanel panel) {
 			b.Button(panel.skipButton, () => ControlLabels.Of(panel.skipButton) ?? Loc.T("economy.altar.skip"))
-				.OnActivate = () => {
-					if (EconomyParts.Click(panel.skipButton)) Tts.Speak(Loc.T("economy.altar.skipped"), interrupt: true);
-				};
+				.WithResult(() => Loc.T("economy.altar.skipped"));
 		}
 	}
 }

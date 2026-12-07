@@ -66,8 +66,10 @@ namespace ATSAccessibility.Screens.Economy {
 			return false;
 		}
 
-		/// <summary>Make Enter on a node click <paramref name="control"/> as <see cref="Click"/>
-		/// does, and say <paramref name="result"/> after a click that was taken.</summary>
+		/// <summary>Make Enter on a node click a control that is only known at the moment of the
+		/// press (the slot showing a state object now) as <see cref="Click"/> does, and say
+		/// <paramref name="result"/> after a click that was taken. For a control known when the
+		/// node is declared use the core's <c>.WithResult(...).WithRefusal(...)</c>.</summary>
 		public static NodeVtable PressingOr(this NodeVtable node, Func<Component> control, Func<string> reason, Func<string> result = null) {
 			node.OnActivate = () => {
 				if (!Click(control(), reason)) return;
@@ -76,8 +78,5 @@ namespace ATSAccessibility.Screens.Economy {
 			};
 			return node;
 		}
-
-		public static NodeVtable PressingOr(this NodeVtable node, Component control, Func<string> reason, Func<string> result = null)
-			=> node.PressingOr(() => control, reason, result);
 	}
 }

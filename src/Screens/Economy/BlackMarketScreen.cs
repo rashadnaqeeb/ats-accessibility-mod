@@ -71,11 +71,9 @@ namespace ATSAccessibility.Screens.Economy {
 
 			var buy = ControlNodes.Button(slot.buyButton, () => GameData.Text("GameUI_BlackMarketPopup_Offer_Buy"))
 				.WithValue(() => Spoken.Good(offer.buyPrice))
-				.WithValue(() => Rating(offer.buyRating));
-			buy.OnActivate = () => {
-				if (EconomyParts.Click(slot.buyButton, () => slot.CanBuy() ? null : EconomyParts.NotEnough(offer.buyPrice)))
-					Tts.Speak(Loc.T("economy.blackmarket.bought", new { good = Spoken.Good(offer.good) }), interrupt: true);
-			};
+				.WithValue(() => Rating(offer.buyRating))
+				.WithResult(() => Loc.T("economy.blackmarket.bought", new { good = Spoken.Good(offer.good) }))
+				.WithRefusal(() => slot.CanBuy() ? null : EconomyParts.NotEnough(offer.buyPrice));
 			b.AddItem(ControlId.Referenced(offer, key + ":buy"), buy);
 
 			// When the loan is due and what happens if it is not paid is the game's tooltip on the
@@ -83,11 +81,8 @@ namespace ATSAccessibility.Screens.Economy {
 			var credit = ControlNodes.Button(slot.creditButton, () => GameData.Text("GameUI_BlackMarketPopup_Offer_CreditBuy"))
 				.WithValue(() => Spoken.Good(offer.creditPrice))
 				.WithValue(() => Interest(offer.creditRating))
-				.With(GraphNodes.TooltipPart(slot.GetCreditButtonTooltip));
-			credit.OnActivate = () => {
-				if (EconomyParts.Click(slot.creditButton))
-					Tts.Speak(Loc.T("economy.blackmarket.bought_credit", new { good = Spoken.Good(offer.good) }), interrupt: true);
-			};
+				.With(GraphNodes.TooltipPart(slot.GetCreditButtonTooltip))
+				.WithResult(() => Loc.T("economy.blackmarket.bought_credit", new { good = Spoken.Good(offer.good) }));
 			b.AddItem(ControlId.Referenced(offer, key + ":credit"), credit);
 			b.EndGroup();
 		}
@@ -129,10 +124,8 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Button(popup.rerollButton, () => GameData.Text("GameUI_ReputationRewardPopup_RerollButton"))
 				.WithValue(() => Spoken.Good(popup.rerollPrice.good))
 				.WithValue(cooldown, live: false)
-				.OnActivate = () => {
-					if (EconomyParts.Click(popup.rerollButton, () => cooldown() ?? EconomyParts.NotEnough(popup.rerollPrice.good)))
-						Tts.Speak(Loc.T("economy.blackmarket.rerolled", new { offers = Offers(popup) }), interrupt: true);
-				};
+				.WithResult(() => Loc.T("economy.blackmarket.rerolled", new { offers = Offers(popup) }))
+				.WithRefusal(() => cooldown() ?? EconomyParts.NotEnough(popup.rerollPrice.good));
 		}
 
 		// The goods now on offer: what the reroll brought.

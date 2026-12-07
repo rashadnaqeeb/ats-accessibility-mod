@@ -194,9 +194,9 @@ namespace ATSAccessibility.Screens.Economy {
 		// The game enables Confirm only while the trader accepts. A press it refuses says why, and
 		// a trade that went through says so: the panel itself only plays a sound and clears both offers.
 		private static NodeVtable Confirm(TraderPanel panel) {
-			return ControlNodes.Button(panel.confirmButton).PressingOr(panel.confirmButton,
-				() => Loc.T(panel.traderBar.currentRatio < 0f ? "economy.trade.too_low" : "economy.trade.nothing_taken"),
-				() => Loc.T("economy.trade.done"));
+			return ControlNodes.Button(panel.confirmButton)
+				.WithResult(() => Loc.T("economy.trade.done"))
+				.WithRefusal(() => Loc.T(panel.traderBar.currentRatio < 0f ? "economy.trade.too_low" : "economy.trade.nothing_taken"));
 		}
 
 		// ---- no trader in the village ----
@@ -214,7 +214,8 @@ namespace ATSAccessibility.Screens.Economy {
 			Func<string> arrives = () => waiting.timeHeaderText.text + " " + waiting.timeText.text;
 			b.Button(waiting.forceButton, () => ControlLabels.Of(waiting.forceButton) ?? Loc.T("economy.trader.force"))
 				.WithValue(() => Loc.T("economy.trader.force_price", new { price = waiting.forcePriceText.text }))
-				.PressingOr(waiting.forceButton, () => GameData.Text(waiting.GetForceButtonTooltipTextKey()), arrives);
+				.WithResult(arrives)
+				.WithRefusal(() => GameData.Text(waiting.GetForceButtonTooltipTextKey()));
 			b.Text(waiting.noTraderText);
 			b.Move(panel.moveButton);
 			if (GraphBuilderControls.Shown(waiting.closeButton)) b.Close(waiting.closeButton);
