@@ -90,7 +90,8 @@ namespace ATSAccessibility.Map.Scanner {
 			// The key that opened the prompt may have typed something too: not part of the text.
 			if (typed.Length == 0 || Time.frameCount == _openFrame) return;
 			var kb = UnityEngine.InputSystem.Keyboard.current;
-			if (kb != null && (kb.ctrlKey.isPressed || kb.altKey.isPressed)) return;
+			// A chord types nothing. Ctrl and Alt together are AltGr, which does (Polish, German).
+			if (kb != null && kb.ctrlKey.isPressed != kb.altKey.isPressed) return;
 			foreach (char c in typed) {
 				if (char.IsControl(c)) continue; // Enter and Backspace arrive as keys
 				_text.Append(c);

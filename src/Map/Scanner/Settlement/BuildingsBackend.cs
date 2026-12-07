@@ -118,9 +118,9 @@ namespace ATSAccessibility.Map.Scanner {
 						Position = SettlementScan.Pos(building.Field),
 						Category = SettlementScanner.Attention,
 						Subcategory = problem,
-						ItemName = building.DisplayName,
-						// The same building under two problems is two things.
-						ItemKey = problem + ":" + building.DisplayName,
+						// "Woodcutters' Camp, No workers": the problem is part of the name, since
+						// "all" mixes the problems.
+						ItemName = NameOf(building, problem),
 						Key = "attention:" + problem + ":" + building.Id,
 					};
 				}
@@ -134,11 +134,12 @@ namespace ATSAccessibility.Map.Scanner {
 			return true;
 		}
 
-		// "Woodcutters' Camp, no workers": in "all" the problem is not known from the subcategory.
-		public string FormatName(ScanEntry entry) {
+		private static string NameOf(Building building, string problem) {
 			// loc-used: scanner.settlement.attention.*
-			string problem = Loc.T("scanner.settlement.attention." + entry.Subcategory);
-			return Loc.T("scanner.settlement.attention.entry", new { name = ((Building)entry.Data).DisplayName, problem });
+			return Loc.T("scanner.settlement.attention.entry",
+				new { name = building.DisplayName, problem = Loc.T("scanner.settlement.attention." + problem) });
 		}
+
+		public string FormatName(ScanEntry entry) => NameOf((Building)entry.Data, entry.Subcategory);
 	}
 }

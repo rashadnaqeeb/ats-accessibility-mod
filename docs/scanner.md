@@ -13,7 +13,12 @@ Everything findable is in four levels:
 
 Each landing says the name, the distance and direction from the cursor, and which one of how many: "Woodcutters' Camp. 3e, 5n. 1 of 2". Changing category or subcategory says its name first. An empty list says "empty".
 
-The scanner does not move the cursor unless asked. It looks at the game again on every key, so nothing it says is stale.
+The scanner does not move the cursor unless asked. It looks at the game again on every key, and checks that a thing is still there each time it lands on one.
+
+Two things to know about the order:
+
+- Changing category or subcategory sorts the list from where the cursor is. Stepping through items and instances keeps that order, even if the cursor has moved since, so the scanner never jumps off the thing it is on. The direction spoken is always from the cursor as it is now. To sort again from the cursor, change category or subcategory.
+- A search result is a fixed list until the next search or category change.
 
 ### Keys, on both maps
 
@@ -43,7 +48,7 @@ The scanner does not move the cursor unless asked. It looks at the game again on
 - Needs Attention: buildings that show a problem icon. Subcategories: no workers, idle, paused, no fuel, missing goods, no builders, no hearth in range, no farm fields, low rainwater, blight.
 - Villagers: subcategories are the species; items are species and profession. A villager is where it stands at that moment.
 - Resources: trees and plants, small deposits, large deposits, ore and springs, fertile soil. Fertile soil is listed as patches with their size, not tile by tile.
-- Glades: the glades still under fog, by danger (small, dangerous, forbidden), and what effects reveal or point at inside them. With glade information the name is followed by the contents. Nothing else under fog is ever listed.
+- Glades: the glades still under fog, by danger (small, dangerous, forbidden), and what effects reveal or point at inside them. A glade's name is followed by its contents (with glade information) and by how many trees deep it lies. Further subcategories: the markers effects reveal, relics the game highlights, reward chases, and on a sealed forest the glades the guideposts point at. No building or resource under fog is ever listed.
 - Glade Events and Ruins: by the game's own kinds.
 
 ### World map categories
@@ -71,7 +76,7 @@ All off by default. Under "Scanner" in the mod settings:
 
 - Move the cursor to each scanner entry.
 - Scanner reads coordinates: adds the entry's coordinates before the count.
-- Scanner uses one compass direction: "6ne" in place of "3e, 5n". End always gives the steps.
+- Scanner uses one compass direction: "8ne" in place of "3e, 5n". End always gives the steps.
 - Scanner can limit entries to one direction: turns on Ctrl+Shift+arrows.
 - Scanner plays a direction beep: a short tone on each landing. Left or right is the pan, higher or lower the pitch, further is quieter.
 - Distance at which the beep fades out.
@@ -112,7 +117,7 @@ A backend is a class that finds one kind of thing.
 1. At load, from `RegisterScreens`:
    `Scanners.Settlement.AddCategory(new ScanCategoryDef("rainpunk", ScanLabel.Key("rainpunk.scanner")).Sub("running", ScanLabel.Key("rainpunk.scanner.running")));`
 2. A label is `ScanLabel.Key` (a key of your string table) or `ScanLabel.Live` (text the game supplies, read when spoken).
-3. If the definition needs the game's data, pass a function: `AddCategory(() => ...)`. It runs on first use, with a map loaded.
+3. If the definition needs the game's data, pass a function: `AddCategory(() => ...)`. It runs on first use. That may be in the mod menu with no map loaded (the custom category editor), so read only what exists everywhere, such as `MB.Settings`.
 4. Added categories come after the built-in ones. Category and subcategory keys are saved in the players' custom categories: do not rename them.
 
 ### Jump the cursor from another tool

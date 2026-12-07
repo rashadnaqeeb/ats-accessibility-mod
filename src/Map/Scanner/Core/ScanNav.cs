@@ -301,8 +301,10 @@ namespace ATSAccessibility.Map.Scanner {
 				: DirectionFor(origin, instance.Position);
 			string position = _text.Text("scanner.count", new { index, total = count });
 			string name = NameOf(instance.Entry);
-			// An item that groups differently named things leads with its own name on landing.
-			if (groupName != null && groupName != name) name = groupName + ". " + name;
+			// An item that groups differently named things (its entries carry a name of their own)
+			// leads with the item's name on landing. A live name that merely says more than the
+			// item's does not: "Small glade. Small glade, 2 trees deep" would say it twice.
+			if (groupName != null && instance.Entry.InstanceName != null && groupName != name) name = groupName + ". " + name;
 			if (_host.Coordinates) {
 				string coordinates = _geometry.CoordinateString(instance.Position);
 				if (!string.IsNullOrEmpty(coordinates))
@@ -388,9 +390,14 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>Next or previous category that has anything. Measures from the cursor, lands at
 		/// the front of the category's "all". From a search result this leaves the search.</summary>
 		public string CycleCategory(int direction) {
+			// The very first scanner key on a map: forward lands on the first category, not the
+			// second. (The Civ V mod steps from the first, and so never says it until the cycle
+			// comes round.)
+			bool first = _snapshot == null && _preSearchCategory < 0 && _category == 0;
 			LeaveSearch();
 			RebuildFromCursor();
-			int index = NextMatching(_snapshot.Categories, _category, direction, CategoryHasItems);
+			int from = first && direction > 0 ? -1 : _category;
+			int index = NextMatching(_snapshot.Categories, from, direction, CategoryHasItems);
 			if (index < 0) return Empty();
 			_category = index;
 			SnapToCategoryFront();

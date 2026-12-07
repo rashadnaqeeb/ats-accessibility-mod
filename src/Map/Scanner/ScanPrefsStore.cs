@@ -19,6 +19,10 @@ namespace ATSAccessibility.Map.Scanner {
 			_setting = setting;
 		}
 
+		/// <summary>True when the saved text is not what this store last read or wrote: the settings
+		/// were reset or loaded since.</summary>
+		public bool Stale => _values != null && (_setting != null ? _setting.Value ?? "" : "") != _loadedFrom;
+
 		// Read again whenever the saved text is not the one last written or read here (the settings
 		// were reset, or loaded after this store was made).
 		private Dictionary<string, string> Values {

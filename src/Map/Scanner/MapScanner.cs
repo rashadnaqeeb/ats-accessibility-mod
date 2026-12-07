@@ -25,6 +25,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		private ScanNav _nav;
 		private ScanFavorites _favorites;
+		private ScanPrefsStore _store;
 		private object _navMap;
 
 		/// <summary>"settlement" or "worldmap": the prefix of this scanner's action keys and the
@@ -102,7 +103,8 @@ namespace ATSAccessibility.Map.Scanner {
 			var nav = new ScanNav(taxonomy, CreateGeometry(words), this, text);
 			foreach (var backend in CreateBackends()) nav.AddBackend(backend);
 			foreach (var backend in _extraBackends) nav.AddBackend(backend);
-			_favorites = new ScanFavorites(taxonomy, new ScanPrefsStore(ScannerSettings.CustomData(Id)),
+			_store = new ScanPrefsStore(ScannerSettings.CustomData(Id));
+			_favorites = new ScanFavorites(taxonomy, _store,
 				position => Loc.T("scanner.custom.default_name", new { number = position }));
 			_nav = nav;
 			_navMap = map;
@@ -115,7 +117,14 @@ namespace ATSAccessibility.Map.Scanner {
 
 		/// <summary>The player's own categories for this map.</summary>
 		public ScanFavorites Favorites {
-			get { Ensure(); return _favorites; }
+			get { Ensure(); return Fresh(); }
+		}
+
+		// The categories in memory are dropped when the saved ones changed under them (a reset of
+		// the settings).
+		private ScanFavorites Fresh() {
+			if (_favorites != null && _store != null && _store.Stale) _favorites.Invalidate();
+			return _favorites;
 		}
 
 		/// <summary>Lift the direction limit, if one is set.</summary>
@@ -125,6 +134,7 @@ namespace ATSAccessibility.Map.Scanner {
 		internal void Reset() {
 			_nav = null;
 			_favorites = null;
+			_store = null;
 			_navMap = null;
 			_extraCategories.Clear();
 			_extraBackends.Clear();
@@ -155,7 +165,7 @@ namespace ATSAccessibility.Map.Scanner {
 			ScanBeep.Play(pan, pitch, volume);
 		}
 
-		public IReadOnlyList<ScanCustomDef> CustomCategories() => _favorites?.Defs() ?? new List<ScanCustomDef>();
+		public IReadOnlyList<ScanCustomDef> CustomCategories() => Fresh()?.Defs() ?? new List<ScanCustomDef>();
 
 		// A backend that throws on every key press is logged once.
 		public void Error(string message) {
@@ -199,6 +209,11 @@ namespace ATSAccessibility.Map.Scanner {
 				return;
 			}
 			try {
+				// The thing may be gone since it was spoken (a search result is not rebuilt).
+				if (entry.Backend != null && !entry.Backend.Validate(entry, Cursor)) {
+					Tts.Speak(Loc.T("scanner.gone"), interrupt: true);
+					return;
+				}
 				// A backend whose things are not what stands on a tile gives its own details.
 				if (entry.Backend is IScanDetails own && own.OpenDetails(entry)) return;
 				OpenPlaceDetails(entry.Position);

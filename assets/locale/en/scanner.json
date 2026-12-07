@@ -4,6 +4,8 @@
 	"scanner.sub.all": "All",
 	"scanner.here": "here",
 	"scanner.empty": "empty",
+	"_scanner.gone": "The thing the scanner was on is no longer on the map.",
+	"scanner.gone": "no longer there",
 	"_scanner.count": "Which one of how many with the same name, nearest first.",
 	"scanner.count": "{index} of {total}",
 	"scanner.jump.no_return": "no jump to return from",

@@ -1,0 +1,52 @@
+using System.Collections.Generic;
+using ATSAccessibility.Map.Scanner;
+using Xunit;
+
+namespace ATSAccessibility.Tests
+{
+    // Where this scanner departs from the Civ V mod's on purpose.
+    public class ScannerDeviationTests
+    {
+        // The first Ctrl+PageDown on a map says the first category that has anything, not the one
+        // after it.
+        [Fact]
+        public void FirstCategoryCycleForwardLandsOnTheFirstCategory()
+        {
+            var rig = new ScanRig();
+            rig.Entries = new List<ScanEntry>
+            {
+                rig.Entry("cities", "my", "Rome", 1, 0),
+                rig.Entry("resources", "strategic", "Iron", 2, 0),
+            };
+            string line = rig.Nav.CycleCategory(1);
+            Assert.Equal("cities", rig.Nav.Snapshot.Categories[rig.Nav.CategoryIndex].Key);
+            Assert.Contains("Rome", line);
+            rig.Nav.CycleCategory(1);
+            Assert.Equal("resources", rig.Nav.Snapshot.Categories[rig.Nav.CategoryIndex].Key);
+        }
+
+        [Fact]
+        public void FirstCategoryCycleBackwardLandsOnTheLastCategory()
+        {
+            var rig = new ScanRig();
+            rig.Entries = new List<ScanEntry>
+            {
+                rig.Entry("cities", "my", "Rome", 1, 0),
+                rig.Entry("resources", "strategic", "Iron", 2, 0),
+            };
+            rig.Nav.CycleCategory(-1);
+            Assert.Equal("resources", rig.Nav.Snapshot.Categories[rig.Nav.CategoryIndex].Key);
+        }
+
+        // A live name that says more than the item's name is not a group: the item's name is not
+        // put in front of it.
+        [Fact]
+        public void LiveNameLongerThanItemNameIsNotPrefixed()
+        {
+            var rig = new ScanRig();
+            rig.Entries = new List<ScanEntry> { rig.Entry("cities", "my", "Small glade", 3, 0) };
+            rig.Backend.Formatter = entry => "Small glade, 2 trees deep";
+            Assert.Equal("Small glade, 2 trees deep. 3e. 1 of 1", rig.Nav.CycleItem(1));
+        }
+    }
+}
