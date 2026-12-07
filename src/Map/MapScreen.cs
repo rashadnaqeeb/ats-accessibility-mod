@@ -24,7 +24,7 @@ namespace ATSAccessibility.Map {
 	/// </summary>
 	public abstract class MapScreen: Screens.Screen {
 		private static readonly InputCategory[] Covered = { };
-		private static readonly InputCategory[] HudFocused = { InputCategory.UI };
+		private static readonly InputCategory[] HudKeys = { InputCategory.UI };
 
 		// The game's name for Escape in its input config (InputConfig.Default.Cancel).
 		private const string GameCancel = "Cancel";
@@ -36,7 +36,7 @@ namespace ATSAccessibility.Map {
 
 		private object _map;           // the loaded map this screen last stood on
 		private bool _arriving;        // the next focus is the first on a newly loaded map
-		private int _sayMapAfter = -1; // the frame of a return to the map, whose "Map" is still owed
+		private bool _returning;       // focus just came back from a covering screen: "Map" may be owed
 		// An Escape that did something here, or was still down when focus came back, is spent: the
 		// game does not get that press, in that frame or while the key stays down.
 		private bool _escapeSpent;
@@ -80,20 +80,30 @@ namespace ATSAccessibility.Map {
 
 		private bool IsCurrent => ReferenceEquals(ScreenManager.Current, this);
 
+		/// <summary>True while a control of the HUD holds the focus. Asked of the navigator's seat,
+		/// not <see cref="Navigation.HasFocus"/>: when the map is uncovered, the remembered HUD
+		/// control is seated at once but only rendered some frames later, and the HUD must own the
+		/// keys, and "Map" must stay unsaid, from the first frame.</summary>
+		public bool HudFocused => IsCurrent && Navigation.Active is GraphNavigator navigator && navigator.CursorId != null;
+
+		/// <summary>True while the map has the keyboard: this is the focused screen, nothing in its
+		/// HUD is focused and no popup of the game's is open.</summary>
+		public bool MapHasKeyboard => IsCurrent && !GamePopupOpen && !HudFocused;
+
 		// A popup of the game's with no mod screen over it still covers the map: a sighted player
 		// could not click through it either.
 		private static bool GamePopupOpen => Eremite.MB.PopupsService.AnyPopupActive();
 
 		public override IReadOnlyList<InputCategory> InputCategories
 			=> !IsCurrent || GamePopupOpen ? Covered
-			: Navigation.HasFocus ? HudFocused
+			: HudFocused ? HudKeys
 			: _modes.Active ? _modeKeys
 			: _mapKeys;
 
 		// Escape: out of the HUD back to the map, or out of the active mode. On the bare map the
 		// action is absent, and the key is the game's.
 		public override IEnumerable<ElementAction> GetActions() {
-			if (Navigation.HasFocus)
+			if (HudFocused)
 				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => ToMap());
 			else if (_modes.Active)
 				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => {
@@ -125,7 +135,7 @@ namespace ATSAccessibility.Map {
 		// something here or on the screen that just closed: the game polls the same press later.
 		public override bool AllowsGameAction(string actionName) {
 			if (actionName != GameCancel) return false;
-			if (!GamePopupOpen && (Navigation.HasFocus || _modes.Active)) return false;
+			if (!GamePopupOpen && (HudFocused || _modes.Active)) return false;
 			return !EscapeSpent();
 		}
 
@@ -150,18 +160,19 @@ namespace ATSAccessibility.Map {
 			SpendEscape();
 			// Arriving says which map this is. Coming back from a screen that covered the map says
 			// "Map", but only if the map gets the keyboard: when focus returns to a HUD control, the
-			// navigator reads that control instead. Which of the two is known a frame from now.
+			// navigator reads that control instead. Which of the two is known once the navigator is
+			// attached, which happens right after this hook: OnUpdate decides.
 			if (_arriving) Tts.Speak(ArrivalName);
-			else _sayMapAfter = Time.frameCount;
+			else _returning = true;
 			_arriving = false;
 		}
 
-		public override void OnUnfocus() => _sayMapAfter = -1;
+		public override void OnUnfocus() => _returning = false;
 
 		public override void OnUpdate() {
-			if (_sayMapAfter >= 0 && Time.frameCount > _sayMapAfter) {
-				_sayMapAfter = -1;
-				if (!Navigation.HasFocus) Tts.Speak(ScreenName);
+			if (_returning) {
+				_returning = false;
+				if (!HudFocused) Tts.Speak(ScreenName);
 			}
 			_modes.Tick();
 			if (Camera.Active) {
