@@ -65,10 +65,16 @@ namespace ATSAccessibility.UI {
 
 		public void AddChar(char c) => _buffer.Append(c);
 
-		public bool RemoveChar() {
-			if (_buffer.Length == 0) return false;
-			_buffer.Length--;
-			return true;
+		/// <summary>Take the last character off the buffer and forget the results, so the next
+		/// <see cref="Search"/> searches the shorter text afresh (not as a repeat of one letter).
+		/// Returns whether anything is left to search for.</summary>
+		public bool Backspace() {
+			if (_buffer.Length > 0) _buffer.Length--;
+			_isSearchActive = false;
+			_resultIndices.Clear();
+			_resultNames.Clear();
+			_resultCursor = 0;
+			return _buffer.ToString().Trim().Length > 0;
 		}
 
 		public void Clear() {

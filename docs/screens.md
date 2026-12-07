@@ -267,6 +267,10 @@ A screen's Escape presses the view's own close control.
 - A view with no close control that takes the game's Escape itself (it implements the game's `IBackable`: building panels, the pick rings, and the popups that swallow Escape) is sent its own `Back()`, exactly what the game's Escape does to it.
 - A popup the game does not let the player leave already ends up doing nothing, or what the game does (a refusal sound).
 
+## Type-ahead
+
+Letters typed on a screen search the focused Tab stop and land on the best match. While a search is live, Backspace takes the last letter off and searches again (held, it keeps deleting; with nothing left it says "Search cleared"); it never right-clicks then. A search stays live for two seconds after the last letter typed or taken off, or the last step through its results; after that Backspace is the right click again. A screen does nothing for any of this.
+
 ## Speech
 
 - Terse: the name, then the value. No role words ("button") and no positions; the player can turn both on. Do not write them into labels.

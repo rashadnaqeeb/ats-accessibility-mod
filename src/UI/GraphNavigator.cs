@@ -147,7 +147,28 @@ namespace ATSAccessibility.UI {
 
 		public override object FocusedStopKey => _graph?.CurrentNode?.StopKey;
 
-		public override bool SecondaryRepeats => _graph?.CurrentNode?.Vtable?.SecondaryRepeats == true;
+		public override bool SecondaryRepeats => (_search.IsSearchActive && SearchFresh) || _graph?.CurrentNode?.Vtable?.SecondaryRepeats == true;
+
+		// How long after the last letter typed (or taken off) Backspace still edits the search. After
+		// that the search is over, and Backspace is the right click again: a deliberate right click a
+		// moment after a search lands is not swallowed.
+		private const float SearchEditWindow = 2f;
+		private float _lastSearchKey = -100f;
+		private void SearchKeyNow() => _lastSearchKey = UnityEngine.Time.unscaledTime;
+		private bool SearchFresh => UnityEngine.Time.unscaledTime - _lastSearchKey <= SearchEditWindow;
+
+		// Backspace in a live search: one letter fewer, searched again and the landing read; with
+		// nothing left, the search ends and says so.
+		private void SearchBackspace() {
+			_lastSearchKey = UnityEngine.Time.unscaledTime;
+			if (!_search.Backspace()) {
+				ClearSearch(announce: true);
+				return;
+			}
+			RebuildSearchScope();
+			if (_searchNodes.Count == 0) { ClearSearch(announce: true); return; }
+			_search.Search(_searchNodes.Count, i => SearchTextOf(_searchNodes[i]), SearchFocusNodeResult);
+		}
 
 		/// <summary>The live render and focused node id (dev inspection).</summary>
 		internal GraphRender CurrentRender => _graph?.Current;
@@ -309,14 +330,21 @@ namespace ATSAccessibility.UI {
 			// A remembered focus with no render behind it yet (a build that failed at attach): try
 			// again now, so the key acts on the focused node instead of falling through.
 			if (_graph != null && _graph.Current == null && _state.CurKey != null) _graph.Rerender();
+			if (_search.IsSearchActive && !SearchFresh)
+				ClearSearch(announce: false); // the player stopped searching a while ago
 			if (_search.IsSearchActive) {
 				if (_searchFocusId != null && !_searchFocusId.Equals(_graph?.CurrentNode?.Id))
 					ClearSearch(announce: false); // focus moved under us → results are stale
+				else if (action.Key == "ui.secondary") {
+					// Backspace edits the search while it is live, and never right-clicks.
+					SearchBackspace();
+					return true;
+				}
 				else if (action.Key == "ui.home" && _search.ResultCount > 0) {
-					_search.JumpToFirstResult();
+					SearchKeyNow(); _search.JumpToFirstResult();
 					return true;
 				} else if (action.Key == "ui.end" && _search.ResultCount > 0) {
-					_search.JumpToLastResult();
+					SearchKeyNow(); _search.JumpToLastResult();
 					return true;
 				}
 #if DEBUG
@@ -642,14 +670,14 @@ namespace ATSAccessibility.UI {
 			if (dir != _searchHeldDir) {
 				_searchHeldDir = dir;
 				_searchRepeatIn = ATSAccessibility.Input.OsKeyboard.InitialDelay;
-				_search.NavigateResults(dir);
+				SearchKeyNow(); _search.NavigateResults(dir);
 				return true;
 			}
 
 			_searchRepeatIn -= UnityEngine.Time.unscaledDeltaTime;
 			if (_searchRepeatIn <= 0f) {
 				_searchRepeatIn = ATSAccessibility.Input.OsKeyboard.RepeatInterval;
-				_search.NavigateResults(dir);
+				SearchKeyNow(); _search.NavigateResults(dir);
 			}
 			return true;
 		}
@@ -675,8 +703,8 @@ namespace ATSAccessibility.UI {
 		// results, Escape clears the search, Space extends it.
 		private bool InjectedSearchKey(InputAction action) {
 			switch (action.Key) {
-				case "ui.up": if (_search.ResultCount > 0) { _search.NavigateResults(-1); return true; } return false;
-				case "ui.down": if (_search.ResultCount > 0) { _search.NavigateResults(1); return true; } return false;
+				case "ui.up": if (_search.ResultCount > 0) { SearchKeyNow(); _search.NavigateResults(-1); return true; } return false;
+				case "ui.down": if (_search.ResultCount > 0) { SearchKeyNow(); _search.NavigateResults(1); return true; } return false;
 				case "ui.back": ClearSearch(announce: true); return true;
 				case "ui.details": if (_search.HasBuffer) { TypeChar(' '); return true; } return false;
 				default: return false;
@@ -691,6 +719,7 @@ namespace ATSAccessibility.UI {
 				_searchColumn = _graph?.CurrentNode?.Vtable?.Column ?? -1;
 			RebuildSearchScope();
 			if (_searchNodes.Count > 0) {
+				_lastSearchKey = UnityEngine.Time.unscaledTime;
 				_search.AddChar(c);
 				_search.Search(_searchNodes.Count, i => SearchTextOf(_searchNodes[i]), SearchFocusNodeResult);
 			}
