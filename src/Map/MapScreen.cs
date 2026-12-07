@@ -3,6 +3,7 @@ using ATSAccessibility.Input;
 using ATSAccessibility.Screens;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Graph;
+using Eremite;
 using UnityEngine;
 
 namespace ATSAccessibility.Map {
@@ -39,6 +40,11 @@ namespace ATSAccessibility.Map {
 		private bool _returning;       // focus just came back from a covering screen: "Map" may be owed
 		private MapMode _modeWhenCovered; // the mode that was active when the map lost the focus
 		private int _hudEmptyFrames;   // frames in a row the HUD has held the focus with nothing in it
+		private float _mapOwedAt = -1; // when "Map" is due after an emptied HUD let go; -1 for none
+
+		// An emptied HUD is often only the game clearing the screen for something of its own (the
+		// capital, a result popup). "Map" waits this long and is dropped if anything covers the map.
+		private const float MapOwedDelay = 1f;
 
 		// Longer than the navigator's idle render interval, so an empty HUD has been rendered empty
 		// at least once more before the keyboard is taken from it.
@@ -175,6 +181,7 @@ namespace ATSAccessibility.Map {
 
 		public override void OnUnfocus() {
 			_returning = false;
+			_mapOwedAt = -1;
 			_modeWhenCovered = _modes.Current;
 		}
 
@@ -190,6 +197,7 @@ namespace ATSAccessibility.Map {
 				_modeWhenCovered = null;
 			}
 			ReleaseEmptyHud();
+			SayOwedMap();
 			_modes.Tick();
 			if (Camera.Active) {
 				if (CameraTaken) Camera.Stop();
@@ -199,12 +207,23 @@ namespace ATSAccessibility.Map {
 
 		// The HUD holds the focus but has nothing left to focus: the game hid every HUD control under
 		// the player (the tutorial does). The keyboard would be dead, so it goes back to the map, as
-		// Escape would send it. The game caused it, so "Map" queues.
+		// Escape would send it. The game caused it, so "Map" queues, and only once it is clear the
+		// map is what the player now has: not when the game was clearing the screen for a view of
+		// its own (the capital, a result popup), whose own name is what the player should hear.
 		private void ReleaseEmptyHud() {
 			if (!HudFocused || Navigation.HasFocus) { _hudEmptyFrames = 0; return; }
 			if (++_hudEmptyFrames < HudEmptyLimit) return;
 			_hudEmptyFrames = 0;
 			Navigation.Blur();
+			_mapOwedAt = Time.unscaledTime + MapOwedDelay;
+		}
+
+		private void SayOwedMap() {
+			if (_mapOwedAt < 0) return;
+			// The game moving its camera or holding its input is a view of its own on the way.
+			if (!MapHasKeyboard || MB.InputService.IsLocked()) { _mapOwedAt = -1; return; }
+			if (Time.unscaledTime < _mapOwedAt) return;
+			_mapOwedAt = -1;
 			Tts.Speak(ScreenName);
 		}
 

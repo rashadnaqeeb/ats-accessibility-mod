@@ -32,7 +32,7 @@ For S3 (settlement) and W1 (world map).
 - The key names the Tab stop and must be stable. Stops are built in ascending order.
 - The callback gets a `GraphBuilder` already inside its own `BeginStop(key)`. Declare the controls fresh from the live game on every call, as in any screen's `Build`. Close every context and row you open.
 - A stop that declares nothing this render is absent from the Tab order.
-- When every stop is empty while the HUD has the focus (the tutorial hides the HUD), the keyboard goes back to the map after a moment and "Map" is queued.
+- When every stop is empty while the HUD has the focus (the tutorial hides the HUD), the keyboard goes back to the map after a moment. "Map" is queued a second later, and dropped if anything covers the map or the game locks its input in the meantime (it was clearing the screen for a view of its own).
 - The placeholder stop disappears as soon as one real stop is registered.
 - A stop whose build throws loses one render and then sits out for two seconds, so the other stops keep working. It is logged.
 - Type-ahead is on in the HUD. Letters are map keys only while the map has the keyboard.
