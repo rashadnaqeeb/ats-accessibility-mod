@@ -40,6 +40,10 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>What Space does on a node whose details are plain text read live.</summary>
 		public static Action OfText(Func<string> text) => () => Open(text?.Invoke());
 
+		/// <summary>The same for text with a header: the header is the page's first line.</summary>
+		public static Action OfText(Func<string> header, Func<string> body) =>
+			() => Open(new Renderers.PlainDetails(header?.Invoke(), body?.Invoke()));
+
 		/// <summary>Sets a node's details and returns the node, for use inside a declaration.</summary>
 		public static NodeVtable WithDetails(this NodeVtable node, object thing) {
 			node.OnDetails = Of(thing);
@@ -98,6 +102,12 @@ namespace ATSAccessibility.UI.Tooltips {
 				return null;
 			}
 		}
+
+		/// <summary>The name the game's tooltip gives a live control, for labelling a control that
+		/// shows only an icon: the header of its plain tooltip, or the name of the model its slot
+		/// holds. Read at rest (no tooltip is shown), so a label may call it on every render. Null
+		/// when the control has no trigger the mod can read that way.</summary>
+		public static string NameOfControl(Component control) => TooltipReader.NameOf(control);
 
 		/// <summary>The thing's details as spoken lines, for a caller that has no screen to open
 		/// (a readout on the map). Empty when it has none.</summary>

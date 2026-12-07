@@ -1,0 +1,333 @@
+using System;
+using System.Collections.Generic;
+using Eremite;
+using Eremite.Buildings;
+using Eremite.Model;
+using UnityEngine;
+
+namespace ATSAccessibility.UI.Tooltips.Renderers {
+	/// <summary>
+	/// A building, from any <see cref="BuildingModel"/> or a live <see cref="Building"/> on the
+	/// map. Glade events (<see cref="RelicModel"/>, <see cref="Relic"/>) have their own renderer.
+	///
+	/// The facts are those of the game's build tooltip (BuildButtonTooltip: description or the
+	/// reason it cannot be built, count, cost against storage, recipes compared with what the
+	/// player owns), its map tooltip (BuildingTooltip: category) and its encyclopedia page
+	/// (BuildingPreview: size, moving, workplaces, specializations, construction time, recipes,
+	/// upgrades, the species it belongs to). A live building says its own state in place of the
+	/// cost: construction progress, workers, the upgrades bought.
+	/// </summary>
+	public sealed class BuildingRenderer: DetailsRenderer {
+		public override bool Handles(object thing) =>
+			(thing is BuildingModel && !(thing is RelicModel)) || (thing is Building && !(thing is Relic));
+
+		private static BuildingModel Model(object thing, out Building building) {
+			building = thing as Building;
+			return building != null ? building.BuildingModel : thing as BuildingModel;
+		}
+
+		public override string Name(object thing) {
+			var model = Model(thing, out _);
+			return model != null ? model.displayName.Text : null;
+		}
+
+		public override void Render(object thing, DetailsDoc doc) {
+			var model = Model(thing, out Building building);
+			if (model == null) return;
+			bool settled = GameData.InSettlement;
+			bool live = building != null;
+			bool underConstruction = live && !building.BuildingState.finished;
+
+			// The build tooltip shows the reason in place of the description; a page has room for both.
+			if (!live && settled && !model.CanConstruct()) doc.Text(model.GetConstructionBlockDesc());
+			doc.Text(model.Description);
+
+			if (underConstruction) Construction(building, doc);
+			if (live && building.BuildingState.isSleeping) doc.Line(Loc.T("tooltips.building.paused"));
+
+			if (model.category != null)
+				doc.Fact(Loc.T("tooltips.building.category"), model.category.displayName.Text);
+
+			if (!live) {
+				if (settled) {
+					int built = model.showAggregateAmount
+						? GameMB.ConstructionService.GetAggregatedAmount(model)
+						: GameMB.BuildingsService.GetBuildingAmount(model);
+					doc.Line(GameData.Text("GameUI_BuildingSlotTooltip_BuildingCounter", built));
+				}
+				Cost(model, doc);
+			}
+
+			doc.Line(GameData.Text("GameUI_BuildingPreview_Size", model.size.x, model.size.y));
+			doc.Line(MoveText(model, building));
+
+			if (building is ProductionBuilding workplace && workplace.Workplaces != null && workplace.Workplaces.Length > 0)
+				doc.Line(Loc.T("tooltips.building.workers", new {
+					count = workplace.CountWorkers(), places = workplace.Workplaces.Length }));
+			else if (model.WorkplacesCount > 0)
+				doc.Fact(Loc.T("tooltips.building.workplaces"), model.WorkplacesCount.ToString());
+
+			Specializations(model, building, doc);
+
+			if ((!live || underConstruction) && model.RequiresConstruction && model.constructionPerSec > 0f)
+				doc.Fact(Loc.T("tooltips.building.construction_time"),
+					GameData.MinSec(Mathf.RoundToInt(1f / model.constructionPerSec)));
+
+			RecipeLines(model, doc);
+			Housing(model, building, doc);
+			Effects(model, doc);
+			Upgrades(model, building, doc);
+
+			// The encyclopedia's species marker: the building comes with one species.
+			var races = GameData.Settings?.Races;
+			if (races != null)
+				foreach (RaceModel race in races) {
+					if (race == null || race.racialBuildings == null || !race.HasAccessTo()) continue;
+					if (Array.IndexOf(race.racialBuildings, model) < 0) continue;
+					doc.Line(GameData.Text("MenuUI_Buildings_LockedByRaceIcon_Tooltip_Desc", race.pluralName.Text), race);
+					break;
+				}
+		}
+
+		// What the building panel shows of a construction site: progress and the goods delivered.
+		private static void Construction(Building building, DetailsDoc doc) {
+			var state = building.BuildingState;
+			int percent = Mathf.Clamp(Mathf.FloorToInt(state.buildingProgress * 100f), 0, 100);
+			doc.Line(Loc.T("tooltips.building.under_construction", new { progress = MB.TextsService.GetPercentage(percent) }));
+			if (!GameData.InSettlement || state.deliveredGoods == null) return;
+			foreach (Good good in GameMB.ConstructionService.GetConstructionCostFor(building.BuildingModel))
+				doc.Line(Loc.T("tooltips.building.delivered", new {
+					delivered = state.deliveredGoods.GetAmount(good.name), good = Details.NameOf(good) }), good);
+		}
+
+		// The cost as the build tooltip shows it, each good against the amount in storage. Outside
+		// a settlement there is no storage and no cost modifier: the model's own cost, as in the
+		// encyclopedia.
+		private static void Cost(BuildingModel model, DetailsDoc doc) {
+			if (!GameData.InSettlement) {
+				if (model.requiredGoods == null) return;
+				foreach (GoodRef good in model.requiredGoods)
+					if (good != null && good.good != null)
+						doc.Line(Loc.T("tooltips.building.cost", new { good = Details.NameOf(good) }), good);
+				return;
+			}
+			var storage = GameMB.StorageService.GetStorage();
+			foreach (Good good in GameMB.ConstructionService.GetConstructionCostFor(model)) {
+				int stored = storage.GetAmount(good.name);
+				string name = Details.NameOf(good);
+				doc.Line(stored >= good.amount
+					? Loc.T("tooltips.building.cost_stored", new { good = name, stored })
+					: Loc.T("tooltips.building.cost_short", new { good = name, stored }), good);
+			}
+		}
+
+		// The encyclopedia's sentence about moving; in a settlement by the game's own rule, which
+		// effects can change, and for a live building by its own state.
+		private static string MoveText(BuildingModel model, Building building) {
+			bool movable = model.movable;
+			bool free = !model.HasMovingCost();
+			if (GameData.InSettlement) {
+				var construction = GameMB.ConstructionService;
+				movable = building != null ? construction.CanBeMoved(building) : construction.CanBeMoved(model);
+				free = building != null
+					? !construction.HasMovingCost(building)
+					: free || GameMB.EffectsService.IsMovingAllBuildingsEnabled();
+			}
+			if (!movable) return GameData.Text("GameUI_BuildingPreview_UnmovableDesc");
+			if (free) return GameData.Text("GameUI_BuildingPreview_FreeToMoveDesc");
+			return GameData.Text("GameUI_BuildingPreview_MovableCostDesc", model.movingCost.ToIconString());
+		}
+
+		// The game's "Specialization:" header with the tags it draws as icons: for a model the
+		// fixed ones, for a live building the ones active now.
+		private static void Specializations(BuildingModel model, Building building, DetailsDoc doc) {
+			if (model.tags == null) return;
+			var names = new List<string>();
+			foreach (BuildingTagModel tag in model.tags) {
+				if (tag == null || !tag.ShouldBeShown()) continue;
+				if (building != null ? !building.IsTagActive(tag) : tag.IsDynamic) continue;
+				names.Add(tag.displayName.Text);
+			}
+			if (names.Count == 0) return;
+			doc.Line(GameData.Text("GameUI_BuildingPanel_SpecializationHeader") + " " + string.Join(", ", names));
+		}
+
+		// One line per recipe, each a link to the recipe. In a settlement a workshop's or an
+		// institution's recipe says how it compares with the best the player already has, as
+		// the markers of the build tooltip do.
+		private static void RecipeLines(BuildingModel model, DetailsDoc doc) {
+			var recipes = Recipes.Of(model);
+			if (recipes.Count == 0) return;
+			Dictionary<string, int> owned = null;
+			if (GameData.InSettlement) {
+				if (model is WorkshopModel) owned = OwnedWorkshopGrades();
+				else if (model is InstitutionModel) owned = OwnedInstitutionGrades();
+			}
+			foreach (object recipe in recipes) {
+				string name = Recipes.Name(recipe);
+				if (string.IsNullOrEmpty(name)) continue;
+				doc.Line(owned != null ? Compared(recipe, name, owned) : name, recipe);
+			}
+		}
+
+		private static string Compared(object recipe, string name, Dictionary<string, int> owned) {
+			var grade = Recipes.Grade(recipe);
+			string made = Recipes.Product(recipe, out _)?.Name ?? Recipes.Need(recipe)?.Name;
+			if (grade == null || made == null) return name;
+			if (!owned.TryGetValue(made, out int best))
+				return Loc.T("tooltips.building.recipe_new", new { recipe = name });
+			if (best < grade.level)
+				return Loc.T("tooltips.building.recipe_better", new { recipe = name, owned = Icons.Stars(best) });
+			if (best > grade.level)
+				return Loc.T("tooltips.building.recipe_worse", new { recipe = name, owned = Icons.Stars(best) });
+			return name;
+		}
+
+		// BuildButtonTooltipRecipesPanel's reckoning: the workshops the player has unlocked plus
+		// any other standing in the settlement, and the best grade among their recipes for each
+		// good. One pass over the game's workshops instead of the game's one pass per recipe.
+		private static Dictionary<string, int> OwnedWorkshopGrades() {
+			var best = new Dictionary<string, int>();
+			var settings = GameData.Settings;
+			void Note(WorkshopModel workshop) {
+				foreach (string name in GameMB.RecipesService.GetRecipesFor(workshop.Name)) {
+					var recipe = settings.GetWorkshopRecipe(name);
+					if (recipe.producedGood?.good == null || recipe.grade == null) continue;
+					Raise(best, recipe.producedGood.Name, recipe.grade.level);
+				}
+			}
+			foreach (WorkshopModel workshop in settings.workshops)
+				if (workshop != null && GameMB.GameContentService.IsUnlocked(workshop)) Note(workshop);
+			foreach (Workshop workshop in GameMB.BuildingsService.Workshops.Values)
+				if (!GameMB.GameContentService.IsUnlocked(workshop.model)) Note(workshop.model);
+			return best;
+		}
+
+		// The same for institutions, by served need. The game compares their fixed recipes.
+		private static Dictionary<string, int> OwnedInstitutionGrades() {
+			var best = new Dictionary<string, int>();
+			void Note(InstitutionModel institution) {
+				foreach (InstitutionRecipeModel recipe in institution.recipes) {
+					if (recipe == null || recipe.servedNeed == null || recipe.grade == null) continue;
+					Raise(best, recipe.servedNeed.Name, recipe.grade.level);
+				}
+			}
+			foreach (InstitutionModel institution in GameData.Settings.Institutions)
+				if (institution != null && GameMB.GameContentService.IsUnlocked(institution)) Note(institution);
+			foreach (Institution institution in GameMB.BuildingsService.Institutions.Values)
+				if (!GameMB.GameContentService.IsUnlocked(institution.model)) Note(institution.model);
+			return best;
+		}
+
+		private static void Raise(Dictionary<string, int> best, string name, int level) {
+			if (!best.TryGetValue(name, out int known) || level > known) best[name] = level;
+		}
+
+		// A house: its places, with the bonuses of this game in a settlement, who lives in it and
+		// the needs it serves.
+		private static void Housing(BuildingModel model, Building building, DetailsDoc doc) {
+			if (!(model is HouseModel house)) return;
+			int places = house.housingPlaces;
+			if (GameData.InSettlement)
+				places = building is House lived
+					? GameMB.EffectsService.GetHouseCapacity(lived)
+					: GameMB.EffectsService.GetHouseCapacity(house);
+			doc.Fact(Loc.T("tooltips.building.places"), places.ToString());
+			Listed(doc, "tooltips.building.species", house.housingRaces, race => race.displayName.Text);
+			Listed(doc, "tooltips.building.needs", house.servedNeeds, need => need.DisplayName);
+		}
+
+		private static void Listed<T>(DetailsDoc doc, string labelKey, T[] models, Func<T, string> name) where T : class {
+			if (models == null) return;
+			var names = new List<string>();
+			var links = new List<object>();
+			foreach (T model in models) {
+				if (!Details.Present(model)) continue;
+				names.Add(name(model));
+				links.Add(model);
+			}
+			doc.Fact(Loc.T(labelKey), string.Join(", ", names), links.ToArray());
+		}
+
+		// The effects a building gives while it stands or is staffed, as the encyclopedia lists
+		// them for an institution.
+		private static void Effects(BuildingModel model, DetailsDoc doc) {
+			if (model is InstitutionModel institution && institution.activeEffects != null)
+				foreach (InstitutionEffectModel active in institution.activeEffects) {
+					if (active == null || active.effect == null) continue;
+					doc.Line(Loc.T("tooltips.building.effect_workers", new {
+						effect = active.effect.DisplayName, workers = active.minWorkers }), active.effect);
+				}
+			if (model is DecorationModel decoration && decoration.activeEffects != null)
+				foreach (EffectModel effect in decoration.activeEffects)
+					if (effect != null)
+						doc.Line(Loc.T("tooltips.building.effect", new { effect = effect.DisplayName }), effect);
+		}
+
+		// The upgrade levels with their cost and perks: for a model where the encyclopedia shows
+		// them, for a live building where its panel does, with the perks already bought marked.
+		private static void Upgrades(BuildingModel model, Building building, DetailsDoc doc) {
+			if (!(model is UpgradableBuildingModel upgradable) || upgradable.levels == null) return;
+			if (building != null ? !building.HasUpgrades : upgradable.hideUpgradesInWiki) return;
+			var upgraded = building as UpgradableBuilding;
+			// Level 0 is the building as built: the game lists from 1.
+			for (int level = 1; level < upgradable.levels.Length; level++) {
+				var step = upgradable.levels[level];
+				if (step == null) continue;
+
+				var costs = new List<string>();
+				var sets = new List<object>();
+				if (step.requiredGoods != null)
+					foreach (GoodsSet set in step.requiredGoods) {
+						string goods = GoodsSetRenderer.NameOf(set);
+						if (string.IsNullOrEmpty(goods)) continue;
+						costs.Add(goods);
+						sets.Add(set);
+					}
+				doc.Line(costs.Count > 0
+					? Loc.T("tooltips.building.upgrade_cost", new { level, goods = string.Join(", ", costs) })
+					: Loc.T("tooltips.building.upgrade", new { level }), sets.ToArray());
+
+				if (step.options == null) continue;
+				for (int option = 0; option < step.options.Length; option++) {
+					var perk = step.options[option];
+					if (perk == null) continue;
+					string name = perk.DisplayName;
+					if (upgraded != null && upgraded.IsUpgraded(level, option))
+						name = Loc.T("tooltips.building.perk_bought", new { perk = name });
+					string description = perk.GetDescription(building);
+					if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(description))) doc.Line(name);
+					else doc.Fact(name, description);
+				}
+			}
+		}
+	}
+}
+
+#if DEBUG
+namespace ATSAccessibility.UI.Tooltips {
+	public static partial class DetailsDev {
+		/// <summary>The building with this model name ("Lumbermill"), or the first whose name
+		/// contains the text, ignoring case.</summary>
+		public static BuildingModel Building(string name) {
+			var buildings = GameData.Settings.Buildings;
+			foreach (var building in buildings)
+				if (building.Name == name) return building;
+			foreach (var building in buildings)
+				if (building.Name.IndexOf(name, StringComparison.OrdinalIgnoreCase) >= 0) return building;
+			return null;
+		}
+
+		/// <summary>The first building standing in the settlement whose model
+		/// <see cref="Building"/> finds, or null when none stands.</summary>
+		public static Eremite.Buildings.Building LiveBuilding(string name) {
+			if (!GameData.InSettlement) return null;
+			var model = Building(name);
+			if (model == null) return null;
+			foreach (var building in GameMB.BuildingsService.Buildings.Values)
+				if (building != null && building.BuildingModel == model) return building;
+			return null;
+		}
+	}
+}
+#endif
