@@ -5,8 +5,8 @@
 #   curl -X POST --data '' http://127.0.0.1:8773/reload
 # swaps the new module in without a restart. A full deploy needs the game stopped (the host
 # dll is locked while it runs).
-# Every deploy writes the markers that switch the dev server on and mute speech and game audio
-# from the first frame. The rig never speaks aloud.
+# Every deploy writes the markers that switch the dev server on, mute speech and game audio
+# from the first frame, and cap the frame rate at 30. The rig never speaks aloud.
 set -e
 here=$(cd "$(dirname "$0")" && pwd)
 . "$here/common.sh"
@@ -56,6 +56,7 @@ fi
 if [ "$config" = Debug ]; then
   : > "$dest/dev-server"
   : > "$dest/dev-mute"
+  echo 30 > "$dest/dev-fps"   # the rig runs in the background: keep it off the owner's GPU
 fi
 
 echo "deployed $config to $dest$( [ "$module_only" = 1 ] && echo ' (module and assets only)')"

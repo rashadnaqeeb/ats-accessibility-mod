@@ -1,4 +1,6 @@
 using Eremite.Controller;
+using TMPro;
+using UnityEngine.EventSystems;
 
 namespace ATSAccessibility.UI.Controls {
 	/// <summary>Facts about the game as a whole, read live.</summary>
@@ -13,6 +15,18 @@ namespace ATSAccessibility.UI.Controls {
 				if (controller == null || controller.refs == null) return true;
 				var screen = controller.refs.loadingScreen;
 				return screen != null && !screen.Destroyed && screen.IsLocked();
+			}
+		}
+
+		/// <summary>True while the keyboard focus is in one of the game's own text fields (a name,
+		/// a search box): the player is typing, so the mod's keys stand down and every key reaches
+		/// the field.</summary>
+		public static bool TypingInField {
+			get {
+				var selected = EventSystem.current != null ? EventSystem.current.currentSelectedGameObject : null;
+				if (selected == null) return false;
+				var input = selected.GetComponent<TMP_InputField>();
+				return input != null && input.isFocused;
 			}
 		}
 	}

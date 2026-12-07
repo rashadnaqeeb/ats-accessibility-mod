@@ -31,6 +31,11 @@ namespace ATSAccessibility {
 		/// <summary>Dev only. While true the host holds Unity's master volume at zero.</summary>
 		public static bool AudioMuted;
 
+		/// <summary>Dev only. When above zero the host holds the game at this frame rate, with
+		/// vsync off: a test rig running in the background should not take the owner's GPU.
+		/// Set by the marker file <c>dev-fps</c> (a number) in the plugin folder.</summary>
+		public static int DevFrameCap;
+
 		internal static void Init(string modDir, ModLogger log) {
 			ModDir = modDir;
 			Log = log;
@@ -67,6 +72,11 @@ namespace ATSAccessibility {
 					AudioListener.volume = 0f;
 					log.Log("dev-mute marker found: speech and game audio muted");
 				}
+				string fpsMarker = Path.Combine(modDir, Dev.DevServer.FpsMarker);
+				if (File.Exists(fpsMarker) && int.TryParse(File.ReadAllText(fpsMarker).Trim(), out int cap) && cap > 0) {
+					Main.DevFrameCap = cap;
+					log.Log("dev-fps marker found: frame rate capped at " + cap);
+				}
 #endif
 
 				// BepInEx's own manager object can be destroyed by a game; drive the frame loop from
@@ -100,6 +110,10 @@ namespace ATSAccessibility {
 				} else if (_volumeBeforeMute >= 0f) {
 					AudioListener.volume = _volumeBeforeMute;
 					_volumeBeforeMute = -1f;
+				}
+				if (Main.DevFrameCap > 0 && (Application.targetFrameRate != Main.DevFrameCap || QualitySettings.vSyncCount != 0)) {
+					QualitySettings.vSyncCount = 0;
+					Application.targetFrameRate = Main.DevFrameCap;
 				}
 #if DEBUG
 				// Dev jobs run even when the mod is switched off, so the driver stays usable.

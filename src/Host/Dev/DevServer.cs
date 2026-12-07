@@ -39,6 +39,7 @@ namespace ATSAccessibility.Dev {
 		public const string PortEnv = "ATS_DEV_PORT";
 		public const string EnableMarker = "dev-server";
 		public const string MuteMarker = "dev-mute";
+		public const string FpsMarker = "dev-fps";
 		public const int DefaultPort = 8773;
 
 		// handler(method, body, query). Runs on the HTTP thread; use OnMain to touch the game.

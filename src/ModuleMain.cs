@@ -34,7 +34,9 @@ namespace ATSAccessibility {
 			// 1. Strings first: everything after may resolve a label.
 			Localization.LocalizationManager.Initialize();
 
-			// 2. Input actions. Before settings, so the saved key bindings load onto them.
+			// 2. Input actions. The mod's keys stand down while the player types in a game text field.
+			InputManager.TypingInGameField = () => UI.Controls.GameState.TypingInField;
+			// Input actions. Before settings, so the saved key bindings load onto them.
 			CoreInput.Register();
 			Screens.Common.CommonRegistration.RegisterInput();
 			Screens.Settlement.SettlementRegistration.RegisterInput();
