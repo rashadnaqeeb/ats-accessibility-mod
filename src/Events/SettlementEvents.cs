@@ -292,9 +292,9 @@ namespace ATSAccessibility.Events {
 		}
 
 		// How long a glade event's threat line waits for the game's own news of it, in seconds
-		// from just before the tier changed. The game was heard publishing it up to a second
+		// from just before the tier changed. The game was heard publishing it up to 3.6 seconds
 		// after the change.
-		private const double RelicNewsWait = 2;
+		private const double RelicNewsWait = 4.5;
 
 		// ---- buildings ----
 
