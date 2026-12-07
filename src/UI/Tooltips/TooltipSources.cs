@@ -92,7 +92,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			Rest<RaceResolveEffectSlot>(s => s.effect == null ? null : s.race == null ? (object)s.effect : new RaceResolveEffect(s.race, s.effect));
 
 			// Orders.
-			Rest<ObjectiveSlot>(s => s.logic);
+			Rest<ObjectiveSlot>(s => s.logic == null ? null : new OrderObjective(s.logic, s.state));
 
 			// Tooltips that hold the model they show, for triggers not listed above.
 			Show<BuildButtonTooltip>(t => t.model);
