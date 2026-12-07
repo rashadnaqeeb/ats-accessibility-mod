@@ -125,6 +125,8 @@
 	"scanner.world.biomes": "Biomes",
 	"scanner.world.biomes.available": "Can Embark",
 	"scanner.world.biomes.unavailable": "Cannot Embark",
+	"_scanner.world.biome.unavailable": "A biome and why the player cannot embark there, such as: Royal Woodlands, out of reach.",
+	"scanner.world.biome.unavailable": "{biome}, {reason}",
 	"scanner.world.events": "World Events",
 	"scanner.world.modifiers": "Modifiers",
 	"scanner.world.modifiers.positive": "Positive",

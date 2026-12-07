@@ -48,5 +48,27 @@ namespace ATSAccessibility.Tests
             rig.Backend.Formatter = entry => "Small glade, 2 trees deep";
             Assert.Equal("Small glade, 2 trees deep. 3e. 1 of 1", rig.Nav.CycleItem(1));
         }
+
+        // With auto-move, Backspace goes back to where the walk began, not one entry back.
+        [Fact]
+        public void AutoMoveWalkReturnsToWhereItBegan()
+        {
+            var rig = new ScanRig();
+            rig.Host.AutoMove = true;
+            rig.Host.FollowJumps = true;
+            rig.Host.Cursor = new ScanPos(0, 0);
+            rig.Entries = new List<ScanEntry>
+            {
+                rig.Entry("cities", "my", "Rome", 2, 0),
+                rig.Entry("cities", "my", "Athens", 5, 0),
+                rig.Entry("cities", "my", "Sparta", 9, 0),
+            };
+            rig.Nav.CycleItem(1);
+            rig.Nav.CycleItem(1);
+            rig.Nav.CycleItem(1);
+            Assert.Equal(new ScanPos(0, 0), rig.Nav.PreJump);
+            rig.Nav.ReturnToPreJump();
+            Assert.Equal(new ScanPos(0, 0), rig.Host.Jumps[rig.Host.Jumps.Count - 1]);
+        }
     }
 }

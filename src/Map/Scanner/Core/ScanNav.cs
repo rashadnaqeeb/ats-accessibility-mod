@@ -32,6 +32,8 @@ namespace ATSAccessibility.Map.Scanner {
 		private int _instance = -1;
 		private ScanSnapshot _snapshot;
 		private ScanPos? _preJump;
+		// Where the last auto-move put the cursor.
+		private ScanPos? _autoMovedTo;
 		// The category the player was in when a search began: leaving the search cycles from there.
 		private int _preSearchCategory = -1;
 		private ScanDirection? _direction;
@@ -76,6 +78,7 @@ namespace ATSAccessibility.Map.Scanner {
 			_instance = -1;
 			_snapshot = null;
 			_preJump = null;
+			_autoMovedTo = null;
 			_preSearchCategory = -1;
 			_direction = null;
 		}
@@ -345,7 +348,10 @@ namespace ATSAccessibility.Map.Scanner {
 			if (instance == null) return;
 			var cursor = _host.Cursor;
 			if (cursor == null || cursor.Value == instance.Position) return;
-			_preJump = cursor;
+			// A cursor still where the last auto-move left it is in the middle of a walk: Backspace
+			// goes back to where the walk began, not one entry back. (The Civ V mod goes one back.)
+			if (_autoMovedTo == null || cursor.Value != _autoMovedTo.Value) _preJump = cursor;
+			_autoMovedTo = instance.Position;
 			_host.MoveTo(instance.Position);
 		}
 

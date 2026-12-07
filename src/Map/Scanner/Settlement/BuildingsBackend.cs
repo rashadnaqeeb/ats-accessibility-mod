@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using Eremite;
 using Eremite.Buildings;
+using Eremite.Services;
+using Eremite.View.HUD;
 using UnityEngine;
 
 namespace ATSAccessibility.Map.Scanner {
@@ -84,23 +86,42 @@ namespace ATSAccessibility.Map.Scanner {
 
 		private static bool Shown(GameObject icon) => icon != null && icon.activeSelf;
 
+		// The icon object the game shows for a problem over this building, or null when this kind
+		// of building has none.
+		private static GameObject IconOf(Building building, string problem) {
+			var view = building.BuildingView;
+			if (view == null) return null;
+			switch (problem) {
+				case NoBuilders: return view.noBuildersIcon;
+				case Paused: return view.sleepingIcon;
+				case NoGoods: return view.noGoodsIcon;
+				case NoWorkers: return view is ProductionBuildingView production ? production.noWorkersIcon : null;
+				case Idle: return view is ProductionBuildingView idle ? idle.idleIcon : null;
+				case NoFuel: return view is HearthView hearth ? hearth.noFuelIcon : null;
+				case NoHearth: return view is HouseView house ? house.noHearthIcon : null;
+				case NoFields: return view is FarmView farm ? farm.noFieldsIcon : null;
+				case LowWater: return view is WorkshopView workshop ? workshop.pressureIcon : null;
+				default: return null;
+			}
+		}
+
 		// Whether the game shows this problem over the building right now.
 		private static bool Has(Building building, string problem) {
-			var view = building.BuildingView;
-			if (view == null) return false;
-			switch (problem) {
-				case NoBuilders: return Shown(view.noBuildersIcon);
-				case Paused: return Shown(view.sleepingIcon);
-				case NoGoods: return Shown(view.noGoodsIcon);
-				case NoWorkers: return view is ProductionBuildingView production && Shown(production.noWorkersIcon);
-				case Idle: return view is ProductionBuildingView idle && Shown(idle.idleIcon);
-				case NoFuel: return view is HearthView hearth && Shown(hearth.noFuelIcon);
-				case NoHearth: return view is HouseView house && Shown(house.noHearthIcon);
-				case NoFields: return view is FarmView farm && Shown(farm.noFieldsIcon);
-				case LowWater: return view is WorkshopView workshop && Shown(workshop.pressureIcon);
-				case Blight: return building.HasBlight() && building.GetBuildingBlight().GetActiveCysts() > 0;
-				default: return false;
+			if (problem == Blight) return building.HasBlight() && building.GetBuildingBlight().GetActiveCysts() > 0;
+			return Shown(IconOf(building, problem));
+		}
+
+		// What the problem is called. The game's own words when the icon has a tooltip (a camp's
+		// idle icon says "No gathering nodes"), else the subcategory's name.
+		private static string ProblemText(Building building, string problem) {
+			var icon = IconOf(building, problem);
+			var trigger = icon != null ? icon.GetComponentInChildren<SimpleTooltipWorldTrigger>(true) : null;
+			if (trigger != null && !string.IsNullOrEmpty(trigger.headerKey)) {
+				string text = TextUtil.StripRichText(TextsGatekeeper.GetText(trigger.headerKey));
+				if (!string.IsNullOrWhiteSpace(text)) return text.Trim();
 			}
+			// loc-used: scanner.settlement.attention.*
+			return Loc.T("scanner.settlement.attention." + problem);
 		}
 
 		private static readonly string[] Problems = {
@@ -134,11 +155,8 @@ namespace ATSAccessibility.Map.Scanner {
 			return true;
 		}
 
-		private static string NameOf(Building building, string problem) {
-			// loc-used: scanner.settlement.attention.*
-			return Loc.T("scanner.settlement.attention.entry",
-				new { name = building.DisplayName, problem = Loc.T("scanner.settlement.attention." + problem) });
-		}
+		private static string NameOf(Building building, string problem)
+			=> Loc.T("scanner.settlement.attention.entry", new { name = building.DisplayName, problem = ProblemText(building, problem) });
 
 		public string FormatName(ScanEntry entry) => NameOf((Building)entry.Data, entry.Subcategory);
 	}

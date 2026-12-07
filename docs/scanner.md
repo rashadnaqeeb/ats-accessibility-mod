@@ -27,7 +27,7 @@ Two things to know about the order:
 - Page Down and Page Up: next and previous item.
 - Alt+Page Down and Alt+Page Up: next and previous instance of the item.
 - Home, or N: move the cursor to the entry. Says what the cursor reads there, or "here".
-- Backspace: put the cursor back where it was before the jump.
+- Backspace: put the cursor back where it was before the jump. With the cursor following the scanner (the auto-move setting), that is where the cursor was before the walk began.
 - End: distance and direction from the cursor to the entry.
 - Alt+I: details of the entry, without moving the cursor.
 - Ctrl+F: search. Type a name, Enter. The matches become a category "Search results", whose subcategories are the categories the matches came from. Changing category leaves the search.
@@ -45,7 +45,7 @@ Two things to know about the order:
 
 - Buildings: every finished building. Subcategories are the game's own build menu categories. A road or a field is one item with many instances.
 - Construction Sites.
-- Needs Attention: buildings that show a problem icon. Subcategories: no workers, idle, paused, no fuel, missing goods, no builders, no hearth in range, no farm fields, low rainwater, blight.
+- Needs Attention: buildings that show a problem icon. Subcategories: no workers, idle, paused, no fuel, missing goods, no builders, no hearth in range, no farm fields, low rainwater, blight. An entry is the building and its problem, in the words of the icon's own tooltip where it has one ("Stonecutters' Camp, No gathering nodes").
 - Villagers: subcategories are the species; items are species and profession. A villager is where it stands at that moment.
 - Resources: trees and plants, small deposits, large deposits, ore and springs, fertile soil. Fertile soil is listed as patches with their size, not tile by tile.
 - Glades: the glades still under fog, by danger (small, dangerous, forbidden), and what effects reveal or point at inside them. A glade's name is followed by its contents (with glade information) and by how many trees deep it lies. Further subcategories: the markers effects reveal, relics the game highlights, reward chases, and on a sealed forest the glades the guideposts point at. No building or resource under fog is ever listed.
@@ -54,7 +54,7 @@ Two things to know about the order:
 ### World map categories
 
 - Settlements: the capital and this cycle's towns.
-- Biomes: every revealed hex a settlement could stand on, one item per biome. Subcategories: can embark now, cannot.
+- Biomes: every revealed hex a settlement could stand on, one item per biome. Subcategories: can embark now, cannot. A hex the player cannot embark on says why after the biome ("Royal Woodlands, out of reach"), as the cursor does.
 - World Events.
 - Modifiers: positive and negative.
 - Seals. The game shows these through the fog, so the scanner does too.

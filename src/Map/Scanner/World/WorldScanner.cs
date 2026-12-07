@@ -126,10 +126,16 @@ namespace ATSAccessibility.Map.Scanner {
 				var model = MB.Settings.GetWorldEvent(state.GetRevealedEvent(position).model);
 				return new Kind { Category = WorldScanner.Events, Sub = ScanTaxonomy.All, Name = model.displayName.Text };
 			}
+			// A hex the player cannot embark on says why, as the cursor does there ("out of reach"),
+			// so in "all" it is a different item from the same biome's hexes that can be picked.
+			string biome = field.Biome.displayName.Text;
+			if (map.CanBePicked(field))
+				return new Kind { Category = WorldScanner.Biomes, Sub = WorldScanner.Available, Name = biome };
+			string reason = HexReadout.KindText(HexInfo.At(position));
 			return new Kind {
 				Category = WorldScanner.Biomes,
-				Sub = map.CanBePicked(field) ? WorldScanner.Available : WorldScanner.Unavailable,
-				Name = field.Biome.displayName.Text,
+				Sub = WorldScanner.Unavailable,
+				Name = string.IsNullOrEmpty(reason) ? biome : Loc.T("scanner.world.biome.unavailable", new { biome, reason }),
 			};
 		}
 
