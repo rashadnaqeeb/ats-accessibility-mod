@@ -7,6 +7,7 @@
   "choices.limit.removed": "{name} entfernt",
   "choices.newcomers.title": "Neuankömmlinge",
   "choices.orders.title": "Aufträge",
+  "choices.orders.to_pick": "Auftrag wählen",
   "choices.orders.delivered": "Geliefert, {name}",
   "choices.orders.track": "Verfolgt",
   "choices.orders.rewards": "Belohnungen: {rewards}",

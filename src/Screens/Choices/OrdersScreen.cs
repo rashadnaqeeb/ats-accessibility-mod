@@ -69,8 +69,13 @@ namespace ATSAccessibility.Screens.Choices {
 				b.EndRow();
 			} else if (GraphBuilderControls.Shown(slot.toPick)) {
 				var toPick = slot.toPick;
+				// The slot's own header is the pick popup's name word for word ("Choose an order"), which
+				// would be heard twice on Enter, so an open slot reads "Pick order". A slot the game
+				// holds back keeps the game's text, which says why ("Finish previous choice").
 				// With a single offer the game takes it at once and opens no pick: then say what it took.
-				b.AddItem(id, ControlNodes.Button(toPick.pickButton, () => toPick.header.text).WithDetails(details)
+				b.AddItem(id, ControlNodes.Button(toPick.pickButton,
+						() => toPick.pickButton.interactable ? Loc.T("choices.orders.to_pick") : toPick.header.text)
+					.WithDetails(details)
 					.WithResult(toPick.pickButton, () => GraphBuilderControls.Shown(slot.active)
 						? Loc.T("choices.picked", new { name = slot.active.nameText.text })
 						: null));

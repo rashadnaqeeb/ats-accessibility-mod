@@ -23,6 +23,8 @@
 	"choices.newcomers.goods": "bringing {goods}",
 
 	"choices.orders.title": "Orders",
+	"_choices.orders.to_pick": "An order slot whose order has not been chosen yet. Enter opens the choice.",
+	"choices.orders.to_pick": "Pick order",
 	"choices.orders.ready": "ready to deliver",
 	"choices.orders.delivered": "Delivered, {name}",
 	"_choices.orders.track": "A switch: whether the order is shown in the tracked list on the main screen.",
