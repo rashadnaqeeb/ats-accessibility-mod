@@ -29,7 +29,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 	/// part. Delivering the last one closes the popup and wins the game.
 	/// </summary>
 	public sealed class SealScreen: PopupScreen<SealPanel> {
-		public SealScreen() : base(title: p => ChoiceParts.Header(p, "Header"), close: p => p.hideButton) { }
+		public SealScreen() : base(close: p => p.hideButton) { }
 
 		public override object InitialFocusStop => "parts";
 
@@ -62,7 +62,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 
 		// A heading of the popup that no field holds, by its place under the content object.
 		private static string Heading(SealPanel popup, string path) {
-			var text = ChoiceParts.Header(popup, path);
+			var text = PopupScreens.Header(popup, path);
 			return text != null ? text.text.TrimEnd(' ', '\u00a0', ':', '\uff1a') : null;
 		}
 
@@ -126,7 +126,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			string name = part.displayName.Text;
 			return seal.IsSealCompleted()
 				? Loc.T("buildingscivic.seal.finished", new { name })
-				: Loc.T("buildingscivic.seal.delivered", new { name, reward = ChoiceParts.Effect(seal.GetModelFor(kit).reward) });
+				: Loc.T("buildingscivic.seal.delivered", new { name, reward = Spoken.Effect(seal.GetModelFor(kit).reward) });
 		}
 
 		private static void Objective(GraphBuilder b, ObjectiveSlot slot) {
