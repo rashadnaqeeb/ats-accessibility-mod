@@ -34,14 +34,18 @@ namespace ATSAccessibility.UI.Tooltips {
 			public object Source;
 			/// <summary>For a glade event, how dangerous it is.</summary>
 			public DangerLevel Danger;
+			/// <summary>A road, a farm field or a decoration standing in the glade (the remains of
+			/// a ruined town): listed on the details page only, not in the spoken lines.</summary>
+			public bool Scenery;
 
 			/// <summary>"Clay Deposit", "3 Clay Deposits", or "Clay Deposit x3" when the mod has
 			/// no plural for it in the player's language.</summary>
 			public string Text => Plurals.Name(Kind, Model, Name, Count);
 		}
 
-		/// <summary>The contents of one glade or of several together, same models counted as one.</summary>
-		public static List<Item> Of(IEnumerable<GladeState> glades) {
+		/// <summary>The contents of one glade or of several together, same models counted as one.
+		/// Roads, farm fields and decorations are left out unless <paramref name="scenery"/>.</summary>
+		public static List<Item> Of(IEnumerable<GladeState> glades, bool scenery = false) {
 			var settings = MB.Settings;
 			var items = new List<Item>();
 			if (settings == null) return items;
@@ -84,7 +88,10 @@ namespace ATSAccessibility.UI.Tooltips {
 				if (glade.buildings != null)
 					foreach (GladeObjectState building in glade.buildings) {
 						var model = settings.GetBuilding(building.name);
-						if (model != null) Count(items, Building, model.Name, model.displayName.Text, model);
+						if (model == null) continue;
+						bool isScenery = IsScenery(model);
+						if (isScenery && !scenery) continue;
+						Count(items, Building, model.Name, model.displayName.Text, model).Scenery = isScenery;
 					}
 			// Glade events, mildest first, as the tooltip orders them.
 			var relics = new List<Item>();
@@ -107,6 +114,12 @@ namespace ATSAccessibility.UI.Tooltips {
 			foreach (var item in items) parts.Add(item.Text);
 			return parts.Count == 0 ? null : string.Join(", ", parts);
 		}
+
+		/// <summary>Whether a building is a ruined town's roads and ornaments rather than a building:
+		/// by the game's own model kind.</summary>
+		public static bool IsScenery(Eremite.Buildings.BuildingModel model)
+			=> model is Eremite.Buildings.RoadModel || model is Eremite.Buildings.DecorationModel
+				|| model is Eremite.Buildings.FarmfieldModel;
 
 		/// <summary>The glade's tiles of fertile soil, which the tooltip counts.</summary>
 		public static int GrassOf(GladeState glade) {
