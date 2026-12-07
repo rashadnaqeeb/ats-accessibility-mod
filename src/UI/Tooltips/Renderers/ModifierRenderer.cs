@@ -47,7 +47,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					return;
 				}
 				// The tooltip heads it "Deed"; here the word leads the sentence.
-				doc.Fact(GameData.Text("Label_MetaGoal"), goal.Description);
+				doc.Fact(GameData.Text("Label_MetaGoal"), goal.Description, goal);
 				if (MB.GoalsService.IsCompleted(goal)) doc.Line(Loc.T("tooltips.modifier.goal_completed"));
 			} catch (Exception e) {
 				Main.Log?.Error("[details] goal of " + model.Name + " threw: " + e.Message);
