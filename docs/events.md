@@ -18,7 +18,7 @@ Every spoken event is kept, the last 200, each with the place it happened at whe
 - Alt+Up: the previous event. After new events the first press reads the newest.
 - Alt+Down: the next event.
 - Alt+Left and Alt+Right: the previous and next review buffer. The event history is the only one so far; switching to it says "Events" and its newest line.
-- Alt+Home or Alt+Equals, on the settlement map: move the map cursor to the place of the event the history is on. The scanner's Backspace brings the cursor back. An event with no place says "No location".
+- Alt+Home, on the settlement map: move the map cursor to the place of the event the history is on. The scanner's Backspace brings the cursor back. An event with no place says "No location".
 
 The Alt+arrow keys work everywhere, under popups too. A news item or an alert with a longer description has it after the line in the history; it is not spoken when the event happens.
 

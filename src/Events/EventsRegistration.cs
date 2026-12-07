@@ -23,7 +23,7 @@ namespace ATSAccessibility.Events {
 
 			// A map key: it moves the map cursor, so it is live while the map has the keyboard.
 			SettlementMap.Keys.Register("settlement.events.jump", "events.bind.jump", JumpToEvent)
-				.AddBinding(Key.Home, alt: true).AddBinding(Key.Equals, alt: true);
+				.AddBinding(Key.Home, alt: true);
 		}
 
 		private static Input.InputAction Review(string key, string labelKey, Action handler)
