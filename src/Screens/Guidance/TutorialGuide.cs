@@ -208,8 +208,10 @@ namespace ATSAccessibility.Screens.Guidance {
 					return Loc.T("guidance.tutorial.hint.reputation", new {
 						map = InputManager.KeyOf("settlement.readout.summary"), anywhere = InputManager.KeyOf("settlement.readout.summaryAnywhere"),
 					});
-				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.hint.engines", new { next, press });
-				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital", new { next, press, stop = Loc.T("worldmap.windows.name") });
+				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.hint.engines", new { next, press, stop = Loc.T("buildings.section.rainpunk") });
+				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital", new {
+						next, press, stop = Loc.T("worldmap.windows.name"), line = Loc.T("meta.citadel.title"),
+					});
 				case TutorialPhase.CyclePreFinish:
 					return Loc.T("guidance.tutorial.hint.cycle", new { next, press, stop = Loc.T("worldmap.cycle.name"), line = Loc.T("worldmap.cycle.end") });
 				case TutorialPhase.EmbarkIntro:

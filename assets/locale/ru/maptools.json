@@ -1,5 +1,4 @@
 {
-  "maptools.bind.move": "Переместить здание",
   "maptools.bind.rotate": "Повернуть по часовой стрелке",
   "maptools.bind.rotateBack": "Повернуть против часовой стрелки",
   "maptools.bind.destroy": "Уничтожить здание или удалить ресурс",
@@ -49,7 +48,6 @@
   "maptools.bookmark.setNumbered": "Закладка {slot} установлена",
   "maptools.bookmark.none": "Нет закладки",
   "maptools.bookmark.noneNumbered": "Нет закладки {slot}",
-  "maptools.relic.highlighted": "Выделено: {name}",
   "maptools.range.decorations": "украшения: {count}",
   "maptools.range.no_buildings": "Нет зданий в радиусе",
   "maptools.range.hearth_range": "Радиус Очага: {range} клеток",
@@ -70,10 +68,8 @@
   "maptools.workers.under_construction": "Строится",
   "maptools.workers.no_slots": "Нет слотов работников",
   "maptools.workers.not_needed": "Работники не требуются",
-  "maptools.workers.no_workers": "Нет работников",
   "maptools.workers.full": "Здание заполнено",
   "maptools.workers.assign_failed": "Назначение не удалось",
-  "maptools.workers.efficiency": "Эффективность",
   "maptools.workers.comfort": "Комфорт",
   "maptools.workers.no_free": "Нет свободных работников",
   "maptools.workers.species_free": "{species}, свободно {count}",
@@ -81,11 +77,7 @@
   "maptools.workers.assigned": "Назначен: {name}, {species}",
   "maptools.workers.removed": "Снят: {name}",
   "maptools.workers.none": "Нет зданий со слотами рабочих",
-  "maptools.workers.category.all": "Все",
-  "maptools.workers.category.gathering": "Сбор",
-  "maptools.workers.category.production": "Производство",
   "maptools.workers.category.service": "Обслуживание",
-  "maptools.workers.category.events": "События",
   "maptools.priority.maximum": "Максимум",
   "maptools.priority.minimum": "Минимум",
   "maptools.priority.set": "Приоритет: {value}",
@@ -93,6 +85,5 @@
   "maptools.priority.lowest": "-5 (наименьший)",
   "maptools.priority.highest": "5 (наивысший)",
   "maptools.priority.default": "0 (по умолчанию)",
-  "maptools.panel.locked": "Заблокировано",
-  "maptools.panel.resolve": "Настрой"
+  "maptools.panel.locked": "Заблокировано"
 }

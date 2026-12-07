@@ -1,5 +1,4 @@
 {
-  "maptools.bind.move": "Déplacer le bâtiment",
   "maptools.bind.rotate": "Pivoter dans le sens horaire",
   "maptools.bind.rotateBack": "Pivoter dans le sens antihoraire",
   "maptools.bind.destroy": "Détruire un bâtiment ou supprimer une ressource",
@@ -49,7 +48,6 @@
   "maptools.bookmark.setNumbered": "Signet {slot} enregistré",
   "maptools.bookmark.none": "Aucun signet",
   "maptools.bookmark.noneNumbered": "Aucun signet {slot}",
-  "maptools.relic.highlighted": "Mise en évidence : {name}",
   "maptools.range.decorations": "Décorations {count}",
   "maptools.range.no_buildings": "Aucun bâtiment à portée",
   "maptools.range.hearth_range": "Portée du Foyer : {range} tuiles",
@@ -70,10 +68,8 @@
   "maptools.workers.under_construction": "En construction",
   "maptools.workers.no_slots": "Aucun emplacement de travailleur",
   "maptools.workers.not_needed": "Travailleurs non requis",
-  "maptools.workers.no_workers": "Aucun travailleur",
   "maptools.workers.full": "Bâtiment plein",
   "maptools.workers.assign_failed": "Échec de l'affectation",
-  "maptools.workers.efficiency": "Efficacité",
   "maptools.workers.comfort": "Confort",
   "maptools.workers.no_free": "Aucun travailleur libre",
   "maptools.workers.species_free": "{species}, {count} libres",
@@ -81,11 +77,7 @@
   "maptools.workers.assigned": "Affecté : {name}, {species}",
   "maptools.workers.removed": "Retiré : {name}",
   "maptools.workers.none": "Aucun bâtiment avec emplacements d'ouvriers",
-  "maptools.workers.category.all": "Tout",
-  "maptools.workers.category.gathering": "Cueillette",
-  "maptools.workers.category.production": "Production",
   "maptools.workers.category.service": "Services",
-  "maptools.workers.category.events": "Événements",
   "maptools.priority.maximum": "Maximum",
   "maptools.priority.minimum": "Minimum",
   "maptools.priority.set": "Priorité : {value}",
@@ -93,6 +85,5 @@
   "maptools.priority.lowest": "-5 (plus bas)",
   "maptools.priority.highest": "5 (plus élevé)",
   "maptools.priority.default": "0 (par défaut)",
-  "maptools.panel.locked": "Verrouillé",
-  "maptools.panel.resolve": "Résolution"
+  "maptools.panel.locked": "Verrouillé"
 }

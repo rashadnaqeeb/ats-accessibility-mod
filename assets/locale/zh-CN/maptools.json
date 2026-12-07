@@ -1,5 +1,4 @@
 {
-  "maptools.bind.move": "移动建筑",
   "maptools.bind.rotate": "顺时针旋转",
   "maptools.bind.rotateBack": "逆时针旋转",
   "maptools.bind.destroy": "摧毁建筑或移除资源",
@@ -49,7 +48,6 @@
   "maptools.bookmark.setNumbered": "书签 {slot} 已设定",
   "maptools.bookmark.none": "无书签",
   "maptools.bookmark.noneNumbered": "无书签 {slot}",
-  "maptools.relic.highlighted": "高亮:{name}",
   "maptools.range.decorations": "{count} 装饰",
   "maptools.range.no_buildings": "范围内无建筑",
   "maptools.range.hearth_range": "火塘范围:{range} 格",
@@ -70,10 +68,8 @@
   "maptools.workers.under_construction": "建造中",
   "maptools.workers.no_slots": "无工人槽位",
   "maptools.workers.not_needed": "无需工人",
-  "maptools.workers.no_workers": "无工人",
   "maptools.workers.full": "建筑已满",
   "maptools.workers.assign_failed": "分配失败",
-  "maptools.workers.efficiency": "效率",
   "maptools.workers.comfort": "舒适",
   "maptools.workers.no_free": "无闲置工人",
   "maptools.workers.species_free": "{species},{count} 空闲",
@@ -81,11 +77,7 @@
   "maptools.workers.assigned": "已分配:{name},{species}",
   "maptools.workers.removed": "已移除:{name}",
   "maptools.workers.none": "无含工人槽位的建筑",
-  "maptools.workers.category.all": "全部",
-  "maptools.workers.category.gathering": "采集",
-  "maptools.workers.category.production": "生产",
   "maptools.workers.category.service": "服务",
-  "maptools.workers.category.events": "事件",
   "maptools.priority.maximum": "最大",
   "maptools.priority.minimum": "最小",
   "maptools.priority.set": "优先级：{value}",
@@ -93,6 +85,5 @@
   "maptools.priority.lowest": "-5(最低)",
   "maptools.priority.highest": "5(最高)",
   "maptools.priority.default": "0(默认)",
-  "maptools.panel.locked": "已锁定",
-  "maptools.panel.resolve": "满意度"
+  "maptools.panel.locked": "已锁定"
 }

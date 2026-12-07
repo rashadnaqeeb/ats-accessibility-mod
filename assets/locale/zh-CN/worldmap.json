@@ -2,7 +2,6 @@
   "worldmap.bind.readout.embark": "出发状态与距离",
   "worldmap.bind.readout.cycle": "轮次信息",
   "worldmap.bind.readout.seals": "封印信息",
-  "worldmap.bind.readout.currencies": "元资源",
   "worldmap.bind.readout.level": "等级信息",
   "worldmap.bind.cycle.end": "结束周期",
   "worldmap.bind.tutorials.open": "教程",
@@ -16,12 +15,9 @@
   "worldmap.embark.can": "可出发",
   "worldmap.embark.out_of_reach": "超出范围",
   "worldmap.embark.range": "范围：{count}",
-  "worldmap.embark.capital": "火山城",
   "worldmap.embark.at": "位于 {name}",
   "worldmap.embark.caravan": "商队 {number}",
-  "worldmap.embark.points": "出征点数",
   "worldmap.embark.town_name": "定居点名称",
   "worldmap.embark.random_name": "随机名称",
-  "worldmap.embark.no_caravan": "请先选择商队",
-  "worldmap.resupply.title": "皇家补给"
+  "worldmap.embark.no_caravan": "请先选择商队"
 }

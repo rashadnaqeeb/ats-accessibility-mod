@@ -2,7 +2,6 @@
   "worldmap.bind.readout.embark": "Aufbruchsstatus und Entfernung",
   "worldmap.bind.readout.cycle": "Zyklus-Info",
   "worldmap.bind.readout.seals": "Siegel-Info",
-  "worldmap.bind.readout.currencies": "Meta-Ressourcen",
   "worldmap.bind.readout.level": "Level-Info",
   "worldmap.bind.cycle.end": "Zyklus beenden",
   "worldmap.bind.tutorials.open": "Tutorials",
@@ -16,12 +15,9 @@
   "worldmap.embark.can": "Aufbruch möglich",
   "worldmap.embark.out_of_reach": "Außer Reichweite",
   "worldmap.embark.range": "Reichweite: {count}",
-  "worldmap.embark.capital": "Hauptstadt",
   "worldmap.embark.at": "Bei {name}",
   "worldmap.embark.caravan": "Karawane {number}",
-  "worldmap.embark.points": "Aufbruchspunkte",
   "worldmap.embark.town_name": "Siedlungsname",
   "worldmap.embark.random_name": "Namen zufällig wählen",
-  "worldmap.embark.no_caravan": "Bitte zuerst eine Karawane wählen",
-  "worldmap.resupply.title": "Königlicher Nachschub"
+  "worldmap.embark.no_caravan": "Bitte zuerst eine Karawane wählen"
 }

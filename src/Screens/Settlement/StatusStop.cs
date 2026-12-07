@@ -88,7 +88,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					break;
 				}
 			int altar = GameMB.EffectsService.IsAltarActive() ? NextAltarCharge() : 0;
-			if (altar > 0) lines.Add(Loc.T("settlement.status.next_altar", new { reputation = altar }));
+			if (altar > 0) lines.Add(Loc.T("settlement.status.next_altar", new { altar = GameData.Text("Building_Altar_Name"), reputation = altar }));
 			return string.Join("\n", lines);
 		}
 

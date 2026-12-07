@@ -41,6 +41,8 @@ def entry_problem(entry, english, old_english):
     """Why this mapping line cannot work in any language, or None."""
     if entry.key not in english:
         return f"{entry.key} is not in the English table"
+    if tables.is_game_text(english[entry.key]):
+        return f"{entry.key} is read from the game, so it needs no old translation"
     if tables.is_plural(english[entry.key]):
         return f"{entry.key} is a plural entry. Those are never carried over from the old strings: remove the line"
     if entry.old not in old_english:

@@ -1,10 +1,5 @@
 {
-  "buildingsservice.section.services": "服務",
-  "buildingsservice.section.happiness": "幸福度",
-  "buildingsservice.section.needs": "需求",
   "buildingsservice.section.bait": "魚餌",
-  "buildingsservice.section.goods": "貨物",
-  "buildingsservice.section.haulers": "送貨員",
   "buildingsservice.house.locked": "已鎖定",
   "buildingsservice.effect.active": "啟用",
   "buildingsservice.effect.workers": "需要 {workers} 名工人",

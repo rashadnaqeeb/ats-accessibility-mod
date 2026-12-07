@@ -1,6 +1,5 @@
 {
   "tooltips.icon.under_construction": "em construção",
-  "tooltips.icon.villagers": "Aldeões",
   "tooltips.stars.0": "0 estrelas",
   "tooltips.stars.1": "1 estrela",
   "tooltips.stars.2": "2 estrelas",
@@ -16,8 +15,6 @@
   "tooltips.building.effect": "Efeito: {effect}",
   "tooltips.building.upgrade": "Melhoria {level}",
   "tooltips.effect.stacks": "{name} x{stacks}",
-  "tooltips.effect.ethereal": "etéreo",
-  "tooltips.modifier.reward": "Recompensa",
   "tooltips.modifier.active": "Ativo",
   "tooltips.order.objective_from": "{objective} de {source}",
   "tooltips.order.waits_for": "Bloqueada, requer {order}",
