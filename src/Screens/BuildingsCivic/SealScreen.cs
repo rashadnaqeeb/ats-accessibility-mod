@@ -51,7 +51,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			if (reward != null) Effect(b, reward.slot, () => Heading(popup, "RewardPanel/Header"));
 			var threat = popup.content.GetComponentInChildren<SealEffectsPanel>(true);
 			if (threat != null)
-				Effect(b, threat.slot, () => threat.headerText.text)
+				Effect(b, threat.slot, () => Trim(threat.headerText.text))
 					// Not live: it ticks.
 					.WithValue(() => GraphBuilderControls.Shown(threat.timerText)
 						? Loc.T("buildingscivic.seal.threat_in", new { time = threat.timerText.text }) : null, live: false);
@@ -63,8 +63,11 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		// A heading of the popup that no field holds, by its place under the content object.
 		private static string Heading(SealPanel popup, string path) {
 			var text = PopupScreens.Header(popup, path);
-			return text != null ? text.text.TrimEnd(' ', '\u00a0', ':', '\uff1a') : null;
+			return text != null ? Trim(text.text) : null;
 		}
+
+		// A heading without the colon the game ends some with: the line adds its own.
+		private static string Trim(string heading) => heading != null ? heading.TrimEnd(' ', '\u00a0', ':', '\uff1a') : null;
 
 		private static int Number(Seal seal, SealKitState kit) => Array.IndexOf(seal.state.kits, kit) + 1;
 
@@ -141,7 +144,10 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		// "Next Reward: Box of Tools, 6". An effect that gives a building has a preview button;
 		// Enter presses it.
 		private static NodeVtable Effect(GraphBuilder b, EffectSlot slot, Func<string> heading) {
-			Func<string> label = () => BuildingNodes.Fact(heading(), slot.model.DisplayName);
+			Func<string> label = () => {
+				string head = heading();
+				return string.IsNullOrWhiteSpace(head) ? slot.model.DisplayName : BuildingNodes.Fact(head, slot.model.DisplayName);
+			};
 			bool shown = GraphBuilderControls.Shown(slot) && slot.model != null;
 			var node = shown && GraphBuilderControls.Shown(slot.interactionButton)
 				? ControlNodes.Button(slot.interactionButton, label)

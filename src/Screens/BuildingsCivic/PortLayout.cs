@@ -34,8 +34,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			BuildingSections.For<PortPanel>((sections, panel) => {
 				if (panel.port == null) return;
 				bool returned = GraphBuilderControls.Shown(panel.rewardsPanel);
-				sections.Add("port.requirements", First, null, b => Requirements(b, panel), panel.requirementsPanel);
-				sections.Add("port.progress", First + 10, null, b => Progress(b, panel), panel.timePanel);
+				sections.Add("port.requirements", First, "buildingscivic.port.requirements", b => Requirements(b, panel), panel.requirementsPanel);
+				sections.Add("port.progress", First + 10, "buildingscivic.port.progress", b => Progress(b, panel), panel.timePanel);
 				sections.Add("port.rewards", First + 20, "buildingscivic.port.rewards", b => {
 					if (returned) Rewards(b, panel.rewardsPanel);
 					else Chances(b, panel.rewardsPickPanel);
@@ -68,7 +68,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var stepped = level.StateText;
 			level.StateText = () => {
 				string now = stepped?.Invoke();
-				return string.IsNullOrEmpty(now) ? null : now + ", " + duration(); // empty after a refusal
+				return string.IsNullOrEmpty(now) ? null : Spoken.Join(now, duration()); // empty after a refusal
 			};
 
 			Goods(b, box.strider, "GameUI_PortPanel_Requirements_StriderHeader");
@@ -81,7 +81,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		// the decision is made it reads how much has been delivered.
 		private static void Goods(GraphBuilder b, PortBaseGoodsPanel side, string gameKey) {
 			if (!GraphBuilderControls.Shown(side)) return;
-			b.PushContext(GameData.Text(gameKey), null, positions: false);
+			string header = GameData.Text(gameKey);
+			b.PushContext(GameData.IsMissing(header) ? null : header, null, positions: false);
 			for (int i = 0; i < side.goodsSlots.Count; i++) {
 				var slot = side.goodsSlots[i];
 				if (!GraphBuilderControls.Shown(slot) || i >= side.Set.Length) continue;
@@ -91,7 +92,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				Func<string> lacking = () => side.HasEnoughGoods(good()) ? null : Loc.T("buildings.cost.lacking");
 				NodeVtable node;
 				if (side.port.WasDecisionMade()) {
-					node = GraphNodes.Text(() => BuildingNodes.Name(good())).WithValue(() => slot.counter.text);
+					// Not live: the count goes up with every load the workers bring.
+					node = GraphNodes.Text(() => BuildingNodes.Name(good())).WithValue(() => slot.counter.text, live: false);
 				} else {
 					Func<string> label = () => Loc.T("common.pick.good", new {
 						name = BuildingNodes.Name(good()),
@@ -125,7 +127,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			if (!port.WasExpeditionStarted()) return BuildingNodes.Fact(Loc.T("buildingscivic.port.duration"), time);
 			string percent = Loc.T("common.value.percent", new { value = Mathf.FloorToInt(port.CalculateProgress() * 100f) });
 			// Back home, the game's clock shows a dash.
-			return port.AreRewardsWaiting() ? percent : BuildingNodes.Fact(Loc.T("buildingscivic.port.time_left"), time) + ", " + percent;
+			return port.AreRewardsWaiting() ? percent : Spoken.Join(BuildingNodes.Fact(Loc.T("buildingscivic.port.time_left"), time), percent);
 		}
 
 		// What the expedition is doing. Null while it is being planned.
@@ -156,7 +158,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				b.Line(box, "no blueprint", () => Loc.T("buildingscivic.port.no_blueprint")).WithDetails(Hint(box));
 			}
 
-			b.PushContext(GameData.Text("GameUI_PortPanel_ExtraRewards_Tooltip_Header"), null, positions: false);
+			string chests = GameData.Text("GameUI_PortPanel_ExtraRewards_Tooltip_Header");
+			b.PushContext(GameData.IsMissing(chests) ? null : chests, null, positions: false);
 			foreach (var slot in box.slots) {
 				// A chance of zero is a bar of no width.
 				if (!GraphBuilderControls.Shown(slot) || slot.chance == null || slot.chance.chance <= 0) continue;
@@ -197,7 +200,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			}
 			// With no category picked the game refuses and blinks the category.
 			string result = noCategory ? Loc.T("buildingscivic.port.pick_category")
-				: returned ? Loc.T("buildingscivic.port.claimed", new { rewards = brought })
+				: returned ? (string.IsNullOrEmpty(brought) ? Loc.T("buildingscivic.port.claimed_nothing") : Loc.T("buildingscivic.port.claimed", new { rewards = brought }))
 				: planned ? Phase(port)
 				: Loc.T("buildingscivic.port.cancelled");
 			Tts.Speak(result, interrupt: true);

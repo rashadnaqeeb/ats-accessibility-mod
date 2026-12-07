@@ -27,16 +27,17 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		private const string Services = "services";
 
 		public static void Register() {
-			// The sections after the fire are named by the headers the game shows on them.
+			// The sections after the fire are named by the headers the game shows on them, where
+			// the header is where the framework looks for it; otherwise by a string of the mod's.
 			BuildingSections.For<HearthPanel>((sections, panel) => {
 				sections.Remove(BuildingSections.Upgrades);
 				sections.Add(Fire, BuildingSections.Order.Workers + 50, null, b => FireState(b, panel));
 				sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
-				sections.Add(Fuels, BuildingSections.Order.Recipes, null, b => AllowedFuels(b, panel.fuelsPanel), panel.fuelsPanel);
-				sections.Add(Sacrifices, BuildingSections.Order.Recipes + 50, null, b => Sacrifice(b, panel), SacrificePart(panel));
-				sections.Add(Hub, BuildingSections.Order.Ingredients, null, b => Level(b, panel.hubPanel), panel.hubPanel);
-				sections.Add(Blight, BuildingSections.Order.Storage, null, b => Corruption(b, panel.hearthBlightPanel), panel.hearthBlightPanel);
-				sections.Add(Services, BuildingSections.Order.Storage + 50, null, b => Commons(b, panel.servicesPanel), panel.servicesPanel);
+				sections.Add(Fuels, BuildingSections.Order.Recipes, "buildingscivic.hearth.section.fuels", b => AllowedFuels(b, panel.fuelsPanel), panel.fuelsPanel);
+				sections.Add(Sacrifices, BuildingSections.Order.Recipes + 50, "buildingscivic.hearth.section.sacrifices", b => Sacrifice(b, panel), SacrificePart(panel));
+				sections.Add(Hub, BuildingSections.Order.Ingredients, "buildingscivic.hearth.section.hub", b => Level(b, panel.hubPanel), panel.hubPanel);
+				sections.Add(Blight, BuildingSections.Order.Storage, "buildingscivic.hearth.section.blight", b => Corruption(b, panel.hearthBlightPanel), panel.hearthBlightPanel);
+				sections.Add(Services, BuildingSections.Order.Storage + 50, "buildingscivic.hearth.section.services", b => Commons(b, panel.servicesPanel), panel.servicesPanel);
 			});
 		}
 
@@ -153,7 +154,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				int at = i;
 				var tier = tiers[i];
 				var head = GraphNodes.Group(() => tier.displayName.Text)
-					.WithValue(() => tier.effect.GetAmountText(), live: false)
+					.WithValue(() => Spoken.Effect(tier.effect), live: false)
 					.WithValue(() => TierState(hub.hearth, at))
 					.WithDetails(Details.Of(tier.effect));
 				b.BeginGroup(BuildingNodes.Id(tier, "tier"), head);
@@ -172,9 +173,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				: Loc.T("buildingscivic.hearth.level.locked");
 		}
 
-		// What a level needs, counted by the panel itself. Read from the level and not from the
-		// panel's slots: those name every kind of decoration just "Decorations" and tell them apart
-		// by colour.
+		// What a level needs, counted by the panel itself and named as the panel's slots name it.
+		// Read from the level and not from those slots: the panel only has slots for the next level.
 		private static void Requirements(GraphBuilder b, HearthHubPanel hub, HubTier tier, string part) {
 			var config = hub.Config;
 			if (tier.minPopulation > 0)
@@ -187,7 +187,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				var need = each;
 				if (need.amount <= 0) continue;
 				Requirement(b, tier, part + need.tier.Name,
-					() => Loc.T("buildingscivic.hearth.decorations", new { kind = need.tier.displayName.Text }),
+					() => GameData.Text(config.decorationsName.key, need.tier.displayName.Text),
 					() => hub.CountDecorationsFor(need.tier), need.amount,
 					() => GameData.Text(config.decorationsDesc.key, need.tier.displayName.Text, need.amount));
 			}
@@ -244,6 +244,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				var slot = each;
 				var head = GraphNodes.Group(() => slot.nameText.text)
 					.WithValue(() => BuildingNodes.Amount(slot.goodSlot.good), live: false)
+					.WithValue(() => slot.model.grade != null && slot.model.grade.isVisible ? Icons.Stars(slot.model.grade.level) : null, live: false)
 					.WithValue(() => Loc.T(slot.GetToggleStatus() ? "common.value.on" : "common.value.off"))
 					.WithDetails(Details.Of(() => slot.model));
 				b.BeginGroup(BuildingNodes.Id(slot.model, "service"), head);

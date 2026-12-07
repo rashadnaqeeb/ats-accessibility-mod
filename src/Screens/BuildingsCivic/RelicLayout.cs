@@ -81,12 +81,13 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		// One effect slot as a line: the effect's name and amount, in a phrase when given. The
 		// clock in a phrase is read on arrival only. Where the game gives the slot a button (an
 		// effect that can be looked at on the map), Enter presses it.
-		private static void Effect(GraphBuilder b, EffectSlot slot, string part, Func<string, string> phrase = null) {
+		private static void Effect(GraphBuilder b, EffectSlot slot, string part, Func<string, string> phrase = null, Func<string> value = null) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			Func<string> name = () => Spoken.Effect(slot.model);
 			Func<string> text = phrase != null ? () => phrase(name()) : name;
 			var node = GraphBuilderControls.Shown(slot.interactionButton) ? ControlNodes.Button(slot.interactionButton, text) : GraphNodes.Text(text);
 			node.SearchText = name;
+			if (value != null) node.WithValue(value);
 			b.AddItem(BuildingNodes.Id(slot, part), node.WithDetails(Details.Of(() => slot.model)));
 		}
 
@@ -103,7 +104,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				b.BeginGroup(BuildingNodes.Id(option, "option"), head);
 				if (AnyShown(option.goodsSlots) || AnyShown(option.workingEffects)) {
 					b.PushContext(GameData.Text(RequirementsHeader), null, positions: false);
-					foreach (var good in option.goodsSlots) Good(b, good);
+					foreach (var good in option.goodsSlots) Good(b, good, option.HasEnoughGoods);
 					foreach (var effect in option.workingEffects) WorkingEffect(b, effect);
 					b.PopContext();
 				}
@@ -158,7 +159,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		private static void Requirements(GraphBuilder b, RelicPanel panel) {
 			var progress = panel.progress;
 			if (!GraphBuilderControls.Shown(progress)) return;
-			foreach (var good in progress.goodsSlots) Good(b, good);
+			foreach (var good in progress.goodsSlots) Good(b, good, progress.HasEnoughGoods);
 			foreach (var objective in progress.objectives) Objective(b, objective);
 			foreach (var effect in progress.workingEffects) WorkingEffect(b, effect);
 			Work(b, panel.current, progress.mainWorkingTimeText, progress.progressText);
@@ -166,8 +167,9 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 
 		// One required good. Before the start: the good picked, the amount needed and what is in
 		// storage; where another good will do, it is a button and Enter opens the game's ring of
-		// goods. After the start: how much has been delivered of how much.
-		private static void Good(GraphBuilder b, GoodsSetSlot slot) {
+		// goods. After the start: how much has been delivered of how much. A good the game marks
+		// as short (it counts what is already on its way) says so.
+		private static void Good(GraphBuilder b, GoodsSetSlot slot, Func<Good, bool> enough) {
 			if (!GraphBuilderControls.Shown(slot) || slot.current.IsNone()) return;
 			// The slot keeps its set only while the good can still be changed.
 			Func<int> stored = () => GameMB.StorageService.GetAmount(slot.current.name);
@@ -183,18 +185,22 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			b.AddItem(BuildingNodes.Id(slot, "good"), node
 				.WithValue(inStorage, live: false)
 				.WithValue(choices, live: false)
+				.WithValue(() => slot.set == null || enough(slot.current) ? null : Loc.T("buildings.cost.lacking"))
 				.WithDetails(Details.Of(() => slot.current)));
 		}
 
 		private static void Objective(GraphBuilder b, ObjectiveSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.logic == null) return;
 			b.Line(slot, () => OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)))
+				.WithValue(() => GraphBuilderControls.Shown(slot.warningMarker) ? slot.logic.GetWarningText() : null)
 				.WithDetails(Details.Of<object>(() => new OrderObjective(slot.logic, slot.state)));
 		}
 
 		private static void WorkingEffect(GraphBuilder b, RelicWorkingEffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot)) return;
-			Effect(b, slot.effectSlot, "working", name => Loc.T("buildingscivic.relic.while_working", new { effect = name }));
+			// The game frames the effect differently while it is in force.
+			Effect(b, slot.effectSlot, "working", name => Loc.T("buildingscivic.relic.while_working", new { effect = name }),
+				() => slot.activeFrame.gameObject.activeSelf ? Loc.T("buildingscivic.relic.active") : null);
 		}
 
 		// The working time the game shows (it counts the workers assigned) and, once started,
@@ -280,12 +286,17 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			// The game writes what is missing on the button itself and explains it in the
 			// button's tooltip; a press it refuses says that explanation.
 			b.Button(panel.startButton, () => panel.startButtonText.text)
-				.WithResult(() => relic.IsInvestigationFinished() ? Loc.T("buildingscivic.relic.finished")
-					: relic.IsInvestigationStarted() ? Loc.T("buildingscivic.relic.started")
-					: panel.GetButtonTooltipDesc())
+				.WithResult(() => !relic.IsInvestigationStarted() ? panel.GetButtonTooltipDesc()
+					: Loc.T(Instant(relic) ? "buildingscivic.relic.finished" : "buildingscivic.relic.started"))
 				.WithDetails(Details.OfControl(panel.buttonTooltipTrigger));
 			b.HoldButton(panel.cancelButton);
 		}
+
+		// Whether a started event has nothing left to wait for: the game resolves it on its next
+		// update, a moment after the press.
+		private static bool Instant(Relic relic)
+			=> relic.IsInvestigationFinished()
+				|| (relic.AllRelicGoodsDelivered() && !relic.HasWorkingTime() && (!relic.HasOrder() || relic.IsOrderCompleted()));
 
 		// ---- after solving ----
 
