@@ -300,8 +300,16 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			Func<bool> cancels = () => GraphBuilderControls.Shown(cancel) || relic.CanCancel();
 			if (!solved() && !starts() && !cancels() && !relic.IsInvestigationStarted()) return;
 
-			// The cancel button's own text, also for the moment before the game shows it.
-			Func<string> cancelName = () => { var text = cancel.GetComponentInChildren<TMP_Text>(true); return text != null ? text.text : null; };
+			// The cancel button's own text. In the moment before the game shows the button it is
+			// asked for by the text's key: a text that was never shown still holds the prefab's.
+			Func<string> cancelName = () => {
+				if (!GraphBuilderControls.Shown(cancel)) {
+					var key = cancel.GetComponentInChildren<Eremite.View.LocalizationText>(true);
+					if (key != null) return GameData.Text(key.Key);
+				}
+				var text = cancel.GetComponentInChildren<TMP_Text>(true);
+				return text != null ? text.text : null;
+			};
 			Func<string> name = () => solved() ? Loc.T("buildingscivic.relic.finished")
 				: starts() ? panel.startButtonText.text
 				: cancels() ? cancelName()
