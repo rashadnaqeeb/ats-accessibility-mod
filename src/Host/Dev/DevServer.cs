@@ -17,8 +17,9 @@ namespace ATSAccessibility.Dev {
 	///
 	/// Host routes:
 	///   GET  /health                 liveness and state, answered off the main thread.
-	///   POST /eval?settle=MS         body = C#, run on the main thread. The reply ends with the
-	///                                lines the code caused to be spoken.
+	///   POST /eval?settle=MS&amp;timeout=MS  body = C#, run on the main thread. The reply ends with
+	///                                the lines the code caused to be spoken. Code still running
+	///                                after the timeout (default 20000) is interrupted.
 	///   POST /wait?timeout=MS        body = C# bool expression, checked every frame until true.
 	///   GET  /speech?since=N&amp;wait=MS lines spoken since cursor N; wait blocks for the next one.
 	///   GET  /log?since=N&amp;grep=TEXT  BepInEx log lines (the mod's and Unity's).
@@ -103,6 +104,7 @@ namespace ATSAccessibility.Dev {
 					return "[timeout] the main thread did not run the job within " + timeoutSeconds + "s (loading, or frozen?). It was cancelled; retry.\n";
 				job.Done.Wait(); // it started just now: let it finish
 			}
+			job.Done.Dispose();
 			return job.Result;
 		}
 
@@ -164,7 +166,10 @@ namespace ATSAccessibility.Dev {
 			for (int i = _waits.Count - 1; i >= 0; i--) {
 				var w = _waits[i];
 				w.Frames++;
-				try { w.Satisfied = w.Predicate(); } catch (Exception e) { w.Error = e.GetBaseException().Message; }
+				try {
+					w.Satisfied = _evaluator.RunPredicate(w.Predicate, out bool aborted);
+					if (aborted) w.Error = "the expression ran too long and was interrupted";
+				} catch (Exception e) { w.Error = e.GetBaseException().Message; }
 				if (w.Satisfied || w.Error != null || DateTime.UtcNow >= w.Deadline) {
 					_waits.RemoveAt(i);
 					w.Done.Set();
@@ -203,7 +208,7 @@ namespace ATSAccessibility.Dev {
 			if (route == "/eval" && method == "POST") {
 				if (string.IsNullOrWhiteSpace(body)) return "[empty] POST C# source as the request body\n";
 				long cursor = _speech.Next;
-				string result = OnMain(() => _evaluator.Eval(body));
+				string result = Eval(body, (int)QueryLong(q, "timeout", 20000));
 				return result + SpokenSince(cursor, (int)QueryLong(q, "settle", 100));
 			}
 
@@ -250,6 +255,34 @@ namespace ATSAccessibility.Dev {
 			return sb.Append('\n').ToString();
 		}
 
+		/// <summary>Run an eval on the main thread with a watchdog: code that is still running after
+		/// <paramref name="timeoutMs"/> is interrupted, so a loop that never ends cannot freeze the
+		/// game for good.</summary>
+		private string Eval(string body, int timeoutMs) {
+			var job = new Job { Work = () => _evaluator.Eval(body) };
+			_jobs.Enqueue(job);
+			var waited = System.Diagnostics.Stopwatch.StartNew();
+			bool interrupted = false;
+			long interruptedAt = 0;
+			while (!job.Done.Wait(100)) {
+				if (Volatile.Read(ref job.State) == 0) {
+					// Not started: the main thread is busy elsewhere (loading). Cancel after 30 seconds.
+					if (waited.ElapsedMilliseconds > 30000 && Interlocked.CompareExchange(ref job.State, 2, 0) == 0)
+						return "[timeout] the main thread did not run the eval within 30s (loading, or frozen?). It was cancelled; retry.\n";
+					continue;
+				}
+				if (!interrupted && _evaluator.RunningMs > timeoutMs) {
+					interrupted = _evaluator.Interrupt();
+					interruptedAt = waited.ElapsedMilliseconds;
+				} else if (interrupted && waited.ElapsedMilliseconds - interruptedAt > 10000) {
+					// The abort did not land: the code is stuck somewhere it cannot be interrupted.
+					return "[hung] the eval ran past " + timeoutMs + " ms and could not be interrupted. The game's main thread is stuck: stop and relaunch.\n";
+				}
+			}
+			job.Done.Dispose();
+			return job.Result;
+		}
+
 		private string Health() {
 			long last = Interlocked.Read(ref _lastPumpTicks);
 			double ago = last == 0 ? -1 : (DateTime.UtcNow.Ticks - last) / 10000.0;
@@ -262,6 +295,9 @@ namespace ATSAccessibility.Dev {
 				+ "module: " + (ModuleLoader.CurrentAssembly != null ? "gen " + ModuleLoader.Generation + " " + ModuleLoader.CurrentAssembly.GetName().Name : "none") + "\n"
 				+ "speech muted: " + (Main.SpeechMuted ? "yes" : "no") + "\n"
 				+ "audio muted: " + (Main.AudioMuted ? "yes" : "no") + "\n"
+				+ "eval assemblies: " + _evaluator.Compiles + " (never unloaded; restart the game when this reaches tens of thousands)\n"
+				+ "eval cache hits: " + _evaluator.Reuses + "\n"
+				+ "evals interrupted: " + _evaluator.Aborts + "\n"
 				+ "speech cursor: " + _speech.Next + "\n"
 				+ "log cursor: " + _log.Next + "\n";
 		}
@@ -294,7 +330,12 @@ namespace ATSAccessibility.Dev {
 				return "";
 			});
 			if (compileError.Length > 0) return "[compile] " + compileError + "\n";
-			if (!job.Done.Wait(timeoutMs + 30000)) return "[timeout] the main thread stopped running frames\n";
+			if (!job.Done.Wait(timeoutMs + 5000)) {
+				// Past its deadline and not released: either frames stopped, or the expression itself never returns.
+				if (_evaluator.RunningMs > 5000) _evaluator.Interrupt();
+				if (!job.Done.Wait(25000)) return "[timeout] the main thread stopped running frames\n";
+			}
+			job.Done.Dispose();
 			if (job.Error != null) return "[exception] " + job.Error + "\n";
 			return "satisfied: " + (job.Satisfied ? "yes" : "no") + "\nframes: " + job.Frames + "\nelapsed ms: " + job.Timer.ElapsedMilliseconds + "\n";
 		}
