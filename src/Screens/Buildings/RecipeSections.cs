@@ -111,7 +111,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			// the slots out again in priority order, and this slot's counter then shows another
 			// recipe's number.
 			b.AddItem(BuildingNodes.Id(recipe, "priority"),
-				ControlNodes.Stepper(() => Loc.T("buildings.priority"), () => recipe.prio.ToString(), minus, plus));
+				ControlNodes.Stepper(() => Loc.T("buildings.priority"), () => GameData.Signed(recipe.prio), minus, plus));
 		}
 
 		/// <summary>The production limit: Left and Right step it (Shift ten, Ctrl five, as in the

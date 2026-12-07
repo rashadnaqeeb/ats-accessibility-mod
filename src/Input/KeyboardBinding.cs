@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Globalization;
 using UnityEngine.InputSystem;
 
 namespace ATSAccessibility.Input {
@@ -66,10 +67,22 @@ namespace ATSAccessibility.Input {
 				var kb = Keyboard.current;
 				if (kb != null && key != Key.None && key <= Key.OEM5) {
 					string name = kb[key].displayName;
-					if (!string.IsNullOrEmpty(name)) return name.Length == 1 ? SignName(name[0]) ?? name : name;
+					if (Sayable(name)) return name.Length == 1 ? SignName(name[0]) ?? name : name;
 				}
 			} catch { }
 			return UsSigns.TryGetValue(key, out char sign) ? SignName(sign) : key.ToString();
+		}
+
+		// Whether a voice can say what the layout calls a key. A Thai layout has lone tone marks on
+		// some letter keys, which are silent; such a key goes by its US name.
+		private static bool Sayable(string name) {
+			if (string.IsNullOrWhiteSpace(name)) return false;
+			foreach (char c in name) {
+				var category = char.GetUnicodeCategory(c);
+				if (category != UnicodeCategory.NonSpacingMark && category != UnicodeCategory.SpacingCombiningMark
+					&& category != UnicodeCategory.EnclosingMark && !char.IsWhiteSpace(c)) return true;
+			}
+			return false;
 		}
 
 		// What the punctuation keys type on a US keyboard, for when the layout cannot tell.
@@ -85,6 +98,7 @@ namespace ATSAccessibility.Input {
 			{ '\u00b4', "Acute" }, { '\u00a8', "Diaeresis" }, { '~', "Tilde" }, { ':', "Colon" }, { '@', "At" },
 			{ '"', "DoubleQuote" }, { '!', "Exclamation" }, { '$', "Dollar" }, { '_', "Underscore" }, { '\u00a5', "Yen" },
 			{ '(', "LeftParenthesis" }, { ')', "RightParenthesis" }, { '\u00b2', "SuperscriptTwo" },
+			{ '\u00a7', "Section" }, { '\u00ba', "MasculineOrdinal" }, { '\u00a1', "InvertedExclamation" },
 		};
 
 		// A punctuation character as a word, which a screen reader might not say. Null for any other.

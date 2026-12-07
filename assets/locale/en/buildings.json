@@ -19,7 +19,6 @@
 	"buildings.section.statistics": "Statistics",
 	"buildings.status.construction": "under construction",
 	"buildings.status.paused": "@GameUI_SleepingIconTooltip_Header Inactive",
-	"buildings.status.pause": "@GameUI_SleepingIconTooltip_Header Inactive",
 	"buildings.status.previous": "Previous building",
 	"buildings.status.next": "Next building",
 	"buildings.construction.progress": "Progress",

@@ -83,7 +83,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				// The first tutorial hides the priorities.
 				if (GraphBuilderControls.Shown(prio)) {
 					Func<int> priority = () => GameMB.HearthService.GetPriority(good.Name);
-					Func<string> said = () => Loc.T("common.pick.priority", new { number = priority() });
+					Func<string> said = () => Loc.T("common.pick.priority", new { number = GameData.Signed(priority()) });
 					node.WithValue(() => priority() > 0 ? said() : null, live: false);
 					var allowed = node.StateText;
 					node.StateText = () => _priorityFrame == Time.frameCount ? said() : allowed();

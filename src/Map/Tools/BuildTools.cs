@@ -284,7 +284,7 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			if (building.IsSleeping.Value) building.WakeUp();
 			else building.Sleep();
-			MapToolsRegistration.Say(Loc.T(building.IsSleeping.Value ? "maptools.sleep.paused" : "maptools.sleep.resumed", new { name }));
+			MapToolsRegistration.Say(Screens.Buildings.CommonSections.SleepState(building));
 		}
 
 		private static string Turned(Building building)

@@ -118,17 +118,19 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		// What the problem is called. The game's own words when the icon has a tooltip (a camp's
-		// idle icon says "No gathering nodes"), else the subcategory's name. A glade event's icon
+		// idle icon says "No gathering nodes"), else the subcategory's name, also where the icon
+		// says just that: a translation may word it differently from the game. A glade event's icon
 		// has only "Glade Event", which says no more than the event's name.
 		private static string ProblemText(Building building, string problem) {
 			var icon = problem == NotStarted ? null : IconOf(building, problem);
 			var trigger = icon != null ? icon.GetComponentInChildren<SimpleTooltipWorldTrigger>(true) : null;
-			if (trigger != null && !string.IsNullOrEmpty(trigger.headerKey)) {
+			// loc-used: scanner.settlement.attention.*
+			string name = "scanner.settlement.attention." + problem;
+			if (trigger != null && !string.IsNullOrEmpty(trigger.headerKey) && !Localization.LocalizationManager.StandsFor(name, trigger.headerKey)) {
 				string text = TextUtil.StripRichText(TextsGatekeeper.GetText(trigger.headerKey));
 				if (!string.IsNullOrWhiteSpace(text)) return text.Trim();
 			}
-			// loc-used: scanner.settlement.attention.*
-			return Loc.T("scanner.settlement.attention." + problem);
+			return Loc.T(name);
 		}
 
 		private static readonly string[] Problems = {

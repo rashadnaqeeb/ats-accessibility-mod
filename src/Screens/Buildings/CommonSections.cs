@@ -70,14 +70,19 @@ namespace ATSAccessibility.Screens.Buildings {
 
 			var sleep = panel.sleepButton;
 			if (sleep != null)
-				b.Toggle(sleep.button, () => BuildingPanel.currentBuilding != null && BuildingPanel.currentBuilding.IsSleeping.Value,
-					() => Loc.T("buildings.status.pause")).WithDetails(Details.OfControl(sleep.trigger));
+				// The game's label says what the button does now: "Deactivate" or "Activate".
+				b.Button(sleep.button, () => sleep.label.text).WithDetails(Details.OfControl(sleep.trigger))
+					.WithResult(() => SleepState(BuildingPanel.currentBuilding));
 			var move = panel.moveButton;
 			if (move != null)
 				b.Button(move.button).WithDetails(Details.OfControl(move.trigger));
 			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous"));
 			b.Button(panel.nextButton, () => Loc.T("buildings.status.next"));
 		}
+
+		/// <summary>"Cookhouse inactive": what came of switching a building on or off.</summary>
+		public static string SleepState(Building building) => building == null ? null
+			: Loc.T(building.IsSleeping.Value ? "maptools.sleep.paused" : "maptools.sleep.resumed", new { name = building.DisplayName });
 
 		// ---- construction ----
 
@@ -102,7 +107,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// does there.</summary>
 		public static void Priority(GraphBuilder b, BasePriorityPanel priority) {
 			if (!GraphBuilderControls.Shown(priority)) return;
-			b.Stepper(() => Loc.T("buildings.priority"), () => priority.input.text, priority.minusButton, priority.plusButton);
+			b.Stepper(() => Loc.T("buildings.priority"), () => GameData.Signed(priority.input.text), priority.minusButton, priority.plusButton);
 		}
 
 		// ---- workers ----

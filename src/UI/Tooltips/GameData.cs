@@ -45,6 +45,14 @@ namespace ATSAccessibility.UI.Tooltips {
 			return true;
 		}
 
+		/// <summary>A whole number that can be below zero (a priority), with the minus in the
+		/// language's own form: some voices leave a bare "-" out.</summary>
+		public static string Signed(int value)
+			=> value < 0 ? Loc.T("common.value.negative", new { value = -value }) : value.ToString();
+
+		/// <summary>The same for a number as a view shows it.</summary>
+		public static string Signed(string value) => int.TryParse(value, out int number) ? Signed(number) : value;
+
 		/// <summary>How dangerous a glade or a glade event is, in a word.</summary>
 		public static string Danger(Eremite.Model.DangerLevel level)
 			=> Loc.T(level >= Eremite.Model.DangerLevel.Forbidden ? "tooltips.danger.forbidden"

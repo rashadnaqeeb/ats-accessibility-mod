@@ -97,7 +97,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (value == Lowest) return Loc.T("maptools.priority.lowest");
 			if (value == Highest) return Loc.T("maptools.priority.highest");
 			if (value == 0) return Loc.T("maptools.priority.default");
-			return value.ToString(System.Globalization.CultureInfo.CurrentCulture);
+			return UI.Tooltips.GameData.Signed(value);
 		}
 	}
 }
