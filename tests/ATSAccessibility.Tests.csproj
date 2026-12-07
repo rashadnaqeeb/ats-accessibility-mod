@@ -47,7 +47,7 @@
   <ItemGroup>
     <Compile Include="../src/Events/Core/**/*.cs" LinkBase="EventsSources" />
     <Compile Include="../src/Events/EventHistoryBuffer.cs;../src/Events/EventSettings.cs" LinkBase="EventsSources" />
-    <Compile Include="../src/Buffers/Buffer.cs" LinkBase="BuffersSources" />
+    <Compile Include="../src/Buffers/*.cs" LinkBase="BuffersSources" />
   </ItemGroup>
 
   <ItemGroup>

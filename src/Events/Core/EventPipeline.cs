@@ -12,7 +12,7 @@ namespace ATSAccessibility.Events.Core {
 	/// <item>Identical lines of one event become one line with a count ("Glade revealed x3"); the
 	/// first place among them is kept.</item>
 	/// <item>Lines are ordered by their event's priority, then by arrival.</item>
-	/// <item>A line an event with a repeat time spoke that recently is dropped.</item>
+	/// <item>A line an event with a repeat time spoke that recently, about the same place, is dropped.</item>
 	/// </list>
 	/// Speech and the history are the two callbacks. The pipeline never interrupts: that is the
 	/// caller's speech function, which queues.
@@ -106,7 +106,8 @@ namespace ATSAccessibility.Events.Core {
 		private bool TooSoon(EventLine line, double now) {
 			double window = line.Event.RepeatSeconds;
 			if (window <= 0) return false;
-			string key = line.Event.Key + "\n" + line.Text;
+			// Per place: two camps of one kind running dry are two things, with the same text.
+			string key = line.Event.Key + "\n" + line.Text + "\n" + line.Place;
 			if (_spokenAt.TryGetValue(key, out double at) && now - at < window) return true;
 			_spokenAt[key] = now;
 			return false;

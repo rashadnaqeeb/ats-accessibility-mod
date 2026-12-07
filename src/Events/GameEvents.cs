@@ -125,6 +125,7 @@ namespace ATSAccessibility.Events {
 			_world = null;
 			_registrations.Clear();
 			_switches.Clear();
+			EventSession.Forget();
 			_pipeline = null;
 			History = null;
 		}
@@ -181,6 +182,9 @@ namespace ATSAccessibility.Events {
 		// One event that throws must not take the others with it. The same failure is logged once.
 		private static readonly HashSet<string> _reported = new HashSet<string>();
 
+		/// <summary>Start logging failures afresh (module Dispose).</summary>
+		public static void Forget() => _reported.Clear();
+
 		public static void Guard(string owner, Action run) {
 			try {
 				run();
@@ -218,6 +222,10 @@ namespace ATSAccessibility.Events {
 		/// <summary>True while the visit is still settling in. <see cref="Say"/> is silent then
 		/// unless told otherwise.</summary>
 		public bool Starting => Time.unscaledTimeAsDouble - _session.StartedAt < GameEvents.StartGraceSeconds;
+
+		/// <summary>True while nothing may be announced at all: the game is building an adopted
+		/// town under its loading screen.</summary>
+		public bool Quiet => _session.Settlement && SettlementQuiet();
 
 		/// <summary>Seconds since the visit started.</summary>
 		public double Age => Time.unscaledTimeAsDouble - _session.StartedAt;
@@ -265,7 +273,7 @@ namespace ATSAccessibility.Events {
 		private void Raise(EventDef def, string text, Vector2Int? place, string detail, bool evenAtStart, bool silent, bool unrecorded) {
 			if (_session.Disposed || string.IsNullOrEmpty(text)) return;
 			if (!evenAtStart && Starting) return;
-			if (_session.Settlement && SettlementQuiet()) return;
+			if (Quiet) return;
 			GameEvents.Raise(new EventLine(def, text) {
 				Detail = detail,
 				Place = place == null ? (EventPlace?)null : new EventPlace(place.Value.x, place.Value.y),

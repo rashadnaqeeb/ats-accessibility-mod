@@ -30,12 +30,18 @@ namespace ATSAccessibility.Events {
 	/// </list>
 	/// </summary>
 	internal static class SettlementEvents {
-		/// <summary>The reward chase event: the news feed speaks under it when the game publishes
-		/// the chase's own news.</summary>
-		public static EventDef RewardChase { get; private set; }
-
 		/// <summary>The plague event: the alert list speaks under it.</summary>
 		public static EventDef Plague { get; private set; }
+
+		/// <summary>Events that say, the moment it happens, what one of the game's alerts says a
+		/// little later. <see cref="GameFeeds"/> leaves that alert out when the event has spoken,
+		/// and speaks it under the event's switch when it has not (a save loaded with newcomers
+		/// already waiting).</summary>
+		public static EventDef Newcomers { get; private set; }
+		public static EventDef TraderArrived { get; private set; }
+		public static EventDef OrderAvailable { get; private set; }
+		public static EventDef BlueprintPick { get; private set; }
+		public static EventDef CornerstonePick { get; private set; }
 
 		public static void Register() {
 			Time();
@@ -63,8 +69,11 @@ namespace ATSAccessibility.Events {
 		// ---- villagers ----
 
 		private static void Villagers() {
-			GameEvents.Settlement("newcomers", "villagers", "events.setting.newcomers", e =>
-				e.On(GameMB.NewcomersService.OnNewcomersArrival, _ => e.Say(MB.Settings.monitorsConfig.newcomersAlert.Text)));
+			Newcomers = GameEvents.Settlement("newcomers", "villagers", "events.setting.newcomers", e =>
+				e.On(GameMB.NewcomersService.OnNewcomersArrival, _ => {
+					GameFeeds.Said(Newcomers);
+					e.Say(MB.Settings.monitorsConfig.newcomersAlert.Text);
+				}));
 
 			// Death, leaving and exile, in the game's words ("Beaver (Woodcutter) has died"), with
 			// the game's reason. The game's own news of it is left out of the news feed.
@@ -111,8 +120,11 @@ namespace ATSAccessibility.Events {
 		// ---- orders ----
 
 		private static void Orders() {
-			GameEvents.Settlement("order_available", "orders", "events.setting.order_available", e =>
-				e.On(GameMB.OrdersService.OnOrderStarted, _ => e.Say(MB.Settings.monitorsConfig.newOrdersAlert.Text)));
+			OrderAvailable = GameEvents.Settlement("order_available", "orders", "events.setting.order_available", e =>
+				e.On(GameMB.OrdersService.OnOrderStarted, _ => {
+					GameFeeds.Said(OrderAvailable);
+					e.Say(MB.Settings.monitorsConfig.newOrdersAlert.Text);
+				}));
 
 			GameEvents.Settlement("order_completed", "orders", "events.setting.order_completed", e =>
 				e.On(GameMB.OrdersService.OnOrderCompleted, order => e.Say(Named("events.order.completed", OrderName(order)))));
@@ -134,11 +146,15 @@ namespace ATSAccessibility.Events {
 
 		private static void Trade() {
 			// The texts of the game's own trader alerts, which then stay out of the alert feed.
-			GameEvents.Settlement("trader_arrived", "trade", "events.setting.trader_arrived", e => {
-				e.On(GameMB.TradeService.OnTraderArrived, visit =>
-					e.Say(GameText(MB.Settings.monitorsConfig.traderAlert.key, TraderName(visit)), TradingPost()));
-				e.On(GameMB.TradeService.OnExtraTraderAdded, visit =>
-					e.Say(GameText(MB.Settings.monitorsConfig.extraTraderAlert.key, TraderName(visit)), TradingPost()));
+			TraderArrived = GameEvents.Settlement("trader_arrived", "trade", "events.setting.trader_arrived", e => {
+				e.On(GameMB.TradeService.OnTraderArrived, visit => {
+					GameFeeds.Said(TraderArrived);
+					e.Say(GameText(MB.Settings.monitorsConfig.traderAlert.key, TraderName(visit)), TradingPost());
+				});
+				e.On(GameMB.TradeService.OnExtraTraderAdded, visit => {
+					GameFeeds.Said(TraderArrived);
+					e.Say(GameText(MB.Settings.monitorsConfig.extraTraderAlert.key, TraderName(visit)), SourceOf(visit));
+				});
 			});
 
 			GameEvents.Settlement("trader_departed", "trade", "events.setting.trader_departed", e =>
@@ -151,7 +167,14 @@ namespace ATSAccessibility.Events {
 		private static string TraderName(TraderVisitState visit)
 			=> visit == null ? null : GameMB.TradeService.GetTrader(visit)?.displayName.Text;
 
-		private static Vector2Int? TradingPost() {
+		/// <summary>The building an extra trader came through: where the game's alert of it points.</summary>
+		internal static Vector2Int? SourceOf(TraderVisitState visit)
+			=> visit != null && GameMB.BuildingsService.HasBuilding(visit.sourceId)
+				? GameMB.BuildingsService.GetBuilding(visit.sourceId).Field
+				: (Vector2Int?)null;
+
+		/// <summary>The trading post, where the game's alert of the main trader points.</summary>
+		internal static Vector2Int? TradingPost() {
 			foreach (var post in GameMB.BuildingsService.TradingPosts.Values)
 				if (post.IsFinished()) return post.Field;
 			return null;
@@ -214,16 +237,14 @@ namespace ATSAccessibility.Events {
 				});
 			});
 
-			// The start is said in the game's words when it publishes news of the chase, which it
-			// does in the same call: the news feed then speaks under this event. Otherwise the
-			// mod's own line follows on the next frame.
-			RewardChase = GameEvents.Settlement("reward_chase", "glades", "events.setting.reward_chase", e => {
+			// The start is said in the game's words when it has published news of the chase, which
+			// it does just before raising this event, in the same call. That news item then
+			// belongs to this event and stays out of the news feed.
+			GameEvents.Settlement("reward_chase", "glades", "events.setting.reward_chase", e => {
 				e.On(GameMB.GameBlackboardService.OnRewardChaseStarted, glade => {
-					Vector2Int place = GameMB.GladesService.GetCenterField(glade);
-					GameFeeds.ExpectChaseNews();
-					e.Defer(() => {
-						if (!GameFeeds.TakeChaseNews()) e.Say(Loc.T("events.chase.started"), place);
-					});
+					var news = GameFeeds.TakeNewsOfThisFrame();
+					if (news == null) e.Say(Loc.T("events.chase.started"), GameMB.GladesService.GetCenterField(glade));
+					else e.Say(news.content, GameFeeds.PlaceOf(news.broadcaster) ?? GameMB.GladesService.GetCenterField(glade), news.description);
 				});
 				e.On(GameMB.GameBlackboardService.OnRewardChaseEnded, glade =>
 					e.Say(Loc.T("events.chase.ended"), GameMB.GladesService.GetCenterField(glade)));
@@ -237,9 +258,12 @@ namespace ATSAccessibility.Events {
 				Watch(e, effects.revealedGrassLocations, "events.marker.soil");
 				Watch(e, effects.revealedSpringsLocations, "events.marker.spring");
 				Watch(e, effects.revealedRelicsByTagLocations, "events.marker.relic");
+				// The game asks for the highlight again each time the building that gives it is
+				// selected: a relic is said once.
+				var highlighted = new HashSet<Vector2Int>();
 				e.On(GameMB.RelicsService.OnRelicsHighlightRequested, request => {
 					var relic = GameMB.RelicsService.FindRelicFor(request);
-					if (relic == null) return;
+					if (relic == null || !highlighted.Add(relic.field)) return;
 					e.Say(Loc.T("events.marker.highlighted", new { relic = MB.Settings.GetRelic(relic.name).displayName.Text }), relic.field);
 				});
 			});
@@ -258,15 +282,15 @@ namespace ATSAccessibility.Events {
 		private static void Buildings() {
 			// Only what builders finished. The game raises the same subject for everything it
 			// creates complete (the relics of a glade, a ruin, a spawned building), and for those
-			// the "placed" event comes after "finished", not before. Roads are left out: they
-			// finish tile by tile.
+			// the "placed" event comes after "finished", not before. Roads and farm fields are
+			// left out: they are one building per tile.
 			GameEvents.Settlement("construction", "buildings", "events.setting.construction", e => {
 				var sites = new HashSet<int>(GameMB.BuildingsService.Constructions.Keys);
 				e.On(GameMB.GameBlackboardService.BuildingPlaced, building => sites.Add(building.Id));
 				e.On(GameMB.GameBlackboardService.FinishedBuildingRemoved, building => sites.Remove(building.Id));
 				e.On(GameMB.GameBlackboardService.UnfinishedBuildingRemoved, building => sites.Remove(building.Id));
 				e.On(GameMB.GameBlackboardService.BuildingFinished, building => {
-					if (!sites.Remove(building.Id) || building is Road) return;
+					if (!sites.Remove(building.Id) || building is Road || building is Farmfield) return;
 					e.Say(Loc.T("events.construction.complete", new { building = building.DisplayName }), building.Field);
 				});
 			});
@@ -296,7 +320,7 @@ namespace ATSAccessibility.Events {
 			GameEvents.Settlement("sacrifice", "buildings", "events.setting.sacrifice", e => {
 				var burning = new HashSet<string>();
 				bool first = true;
-				e.Every(1, () => {
+				e.Every(0.5, () => {
 					var now = new HashSet<string>();
 					foreach (var hearth in GameMB.BuildingsService.Hearths.Values) {
 						foreach (var recipe in hearth.state.sacrificeRecipes) {
@@ -398,26 +422,31 @@ namespace ATSAccessibility.Events {
 		// ---- progress ----
 
 		private static void Progress() {
-			// Whole steps only: reputation from resolve trickles in by hundredths.
+			// The game raises this for gains only. Whole steps: reputation from resolve trickles in
+			// by hundredths.
 			GameEvents.Settlement("reputation", "progress", "events.setting.reputation", e =>
 				e.On(GameMB.ReputationService.OnReputationChanged, change => {
-					if (Mathf.Abs(change.amount) < 0.1f) return;
-					e.Say(Loc.T(change.amount > 0 ? "events.reputation.gained" : "events.reputation.lost",
-						new { amount = Mathf.Abs(change.amount).ToString("F1") }));
+					if (change.amount < 0.1f) return;
+					e.Say(Loc.T("events.reputation.gained", new { amount = change.amount.ToString("F1") }));
 				}));
 
 			// A blueprint to pick: the count of rewards waiting went up. The game's own words for it.
-			GameEvents.Settlement("blueprint_pick", "progress", "events.setting.blueprint_pick", e => {
+			BlueprintPick = GameEvents.Settlement("blueprint_pick", "progress", "events.setting.blueprint_pick", e => {
 				int known = -1;
 				e.On(GameMB.ReputationRewardsService.RewardsToCollect, waiting => {
-					if (known >= 0 && waiting > known) e.Say(MB.Settings.monitorsConfig.reputationRewardsAlert.Text);
+					if (known >= 0 && waiting > known) {
+						GameFeeds.Said(BlueprintPick);
+						e.Say(MB.Settings.monitorsConfig.reputationRewardsAlert.Text);
+					}
 					known = waiting;
 				});
 			});
 
-			GameEvents.Settlement("cornerstone_pick", "progress", "events.setting.cornerstone_pick", e =>
+			CornerstonePick = GameEvents.Settlement("cornerstone_pick", "progress", "events.setting.cornerstone_pick", e =>
 				e.On(GameMB.CornerstonesService.OnPicksChanged, _ => {
-					if (GameMB.CornerstonesService.GetCurrentPick() != null) e.Say(MB.Settings.monitorsConfig.seasonRewardsAlert.Text);
+					if (GameMB.CornerstonesService.GetCurrentPick() == null) return;
+					GameFeeds.Said(CornerstonePick);
+					e.Say(MB.Settings.monitorsConfig.seasonRewardsAlert.Text);
 				}));
 
 			GameEvents.Settlement("good_discovered", "progress", "events.setting.good_discovered", e =>

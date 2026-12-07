@@ -1,4 +1,5 @@
 using System;
+using ATSAccessibility.Buffers;
 using ATSAccessibility.Events;
 using ATSAccessibility.Events.Core;
 using ATSAccessibility.Settings;
@@ -95,6 +96,51 @@ namespace ATSAccessibility.Tests {
 			_history.MoveToPosition(0);
 			Assert.Equal("line 1", _history.CurrentItem);
 			Assert.Equal(new EventPlace(1, 0), _history.CurrentPlace);
+		}
+
+		[Fact]
+		public void Switching_to_the_history_reads_the_newest_line_and_the_cursor_follows_from_there() {
+			var buffers = BufferManager.Instance;
+			buffers.Reset();
+			Tts.Spoken.Clear();
+			try {
+				buffers.Add(_history);
+				buffers.EnableBuffer(EventHistoryBuffer.BufferKey, true);
+				_history.Append("one", null);
+				_history.Append("two", null);
+				BufferControls.PrevItem();
+				BufferControls.PrevItem(); // reading "one": no longer following
+				_history.Append("three", null);
+				BufferControls.NextBuffer(); // the only buffer: lands on its newest line
+				_history.Append("four", null);
+				BufferControls.PrevItem(); // following again: the newest
+				BufferControls.PrevItem();
+				Assert.Equal(new[] {
+					"! two", "! one", "! common.buffers.current(events.history three)", "! four", "! three",
+				}, Tts.Spoken);
+			} finally {
+				buffers.Reset();
+				Tts.Spoken.Clear();
+			}
+		}
+
+		[Fact]
+		public void The_line_read_on_switching_is_not_read_again_by_the_first_step_back() {
+			var buffers = BufferManager.Instance;
+			buffers.Reset();
+			Tts.Spoken.Clear();
+			try {
+				buffers.Add(_history);
+				buffers.EnableBuffer(EventHistoryBuffer.BufferKey, true);
+				_history.Append("one", null);
+				_history.Append("two", null);
+				BufferControls.NextBuffer();
+				BufferControls.PrevItem();
+				Assert.Equal(new[] { "! common.buffers.current(events.history two)", "! one" }, Tts.Spoken);
+			} finally {
+				buffers.Reset();
+				Tts.Spoken.Clear();
+			}
 		}
 
 		[Fact]

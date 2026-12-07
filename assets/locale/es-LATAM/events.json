@@ -52,7 +52,6 @@
   "events.hostility.down": "Hostilidad disminuida al nivel {level}",
   "events.plague.ended": "Plaga terminada",
   "events.reputation.gained": "Reputación ganada: {amount}",
-  "events.reputation.lost": "Reputación perdida: {amount}",
   "events.good.discovered": "Nuevo bien descubierto: {good}",
   "events.history.no_place": "Sin ubicación"
 }

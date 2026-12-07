@@ -48,6 +48,17 @@ namespace ATSAccessibility.Events {
 			_following = true;
 		}
 
+		// Switching to this buffer lands on the newest line and reads it: from there the cursor
+		// follows again, and that line counts as read.
+		public override bool MoveToPosition(int position) {
+			bool moved = base.MoveToPosition(position);
+			if (moved) {
+				_unread = false;
+				_following = Position >= Count - 1;
+			}
+			return moved;
+		}
+
 		public override bool MoveToPrevious() {
 			if (_unread) {
 				_unread = false; // the cursor is already on the newest line: read that one

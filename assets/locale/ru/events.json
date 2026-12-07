@@ -52,7 +52,6 @@
   "events.hostility.down": "Враждебность понижена до уровня {level}",
   "events.plague.ended": "Чума закончилась",
   "events.reputation.gained": "Получена Репутация: {amount}",
-  "events.reputation.lost": "Потеряна Репутация: {amount}",
   "events.good.discovered": "Открыт новый товар: {good}",
   "events.history.no_place": "Нет местоположения"
 }

@@ -52,7 +52,6 @@
   "events.hostility.down": "Wrogość spadła do poziomu {level}",
   "events.plague.ended": "Zaraza zakończona",
   "events.reputation.gained": "Zyskano Reputację: {amount}",
-  "events.reputation.lost": "Utracono Reputację: {amount}",
   "events.good.discovered": "Odkryto nowe dobro: {good}",
   "events.history.no_place": "Brak lokalizacji"
 }

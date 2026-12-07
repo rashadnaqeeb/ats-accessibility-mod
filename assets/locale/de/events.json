@@ -52,7 +52,6 @@
   "events.hostility.down": "Feindseligkeit verringert auf Stufe {level}",
   "events.plague.ended": "Seuche beendet",
   "events.reputation.gained": "Reputation gewonnen: {amount}",
-  "events.reputation.lost": "Reputation verloren: {amount}",
   "events.good.discovered": "Neues Gut entdeckt: {good}",
   "events.history.no_place": "Kein Ort"
 }

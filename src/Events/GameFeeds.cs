@@ -18,14 +18,16 @@ namespace ATSAccessibility.Events {
 	/// own words, each with the place the game would focus on a click. An item's longer
 	/// description is kept in the history and not spoken.
 	///
-	/// An alert or a news item that another event already says is left out here, so nothing is
-	/// said twice and each topic has one switch:
+	/// An alert or a news item that another event says is not said twice, and each topic has one
+	/// switch:
 	/// <list type="bullet">
 	/// <item>alerts for newcomers, the trader, new orders and the two picks: their own events say
-	/// the same text the moment it happens, and the game's alert follows a second later;</item>
+	/// the same text the moment it happens, and the game's alert follows later. The alert is left
+	/// out when its event has spoken; when it has not (a save loaded with newcomers already
+	/// waiting), the alert is spoken under that event's switch;</item>
 	/// <item>the plague alert is spoken under the plague event;</item>
 	/// <item>news of a lost villager and of the main hearth going out: their own events;</item>
-	/// <item>news of a reward chase is spoken under the reward chase event.</item>
+	/// <item>news of a reward chase is taken by the reward chase event.</item>
 	/// </list>
 	/// </summary>
 	internal static class GameFeeds {
@@ -37,8 +39,11 @@ namespace ATSAccessibility.Events {
 		// already true. Those are said as one line; later ones one by one.
 		private const double StandingSeconds = 4;
 
-		private static int _chaseFrame = -1;
-		private static bool _chaseTaken;
+		// Events that have spoken and whose alert is still to come: how many times each.
+		private static readonly Dictionary<EventDef, int> _said = new Dictionary<EventDef, int>();
+		// News published and not spoken yet, each with the frame it came in: an event the game
+		// raises right after publishing may take it.
+		private static readonly List<KeyValuePair<News, int>> _fresh = new List<KeyValuePair<News, int>>();
 
 		public static void Register() {
 			GameEvents.Settlement("alerts", "game", "events.setting.alerts", Alerts, priority: 10, repeatSeconds: 60);
@@ -47,7 +52,21 @@ namespace ATSAccessibility.Events {
 
 		// ---- alerts ----
 
+		/// <summary>An event has just said what its alert will say: leave that alert out.</summary>
+		public static void Said(EventDef def) {
+			if (def == null) return;
+			_said.TryGetValue(def, out int times);
+			_said[def] = times + 1;
+		}
+
+		private static bool TakeSaid(EventDef def) {
+			if (!_said.TryGetValue(def, out int times) || times <= 0) return false;
+			_said[def] = times - 1;
+			return true;
+		}
+
 		private static void Alerts(EventScope e) {
+			_said.Clear();
 			var seen = new HashSet<MonitorAlert>();
 			var standing = new List<MonitorAlert>();
 			bool summarized = false;
@@ -62,7 +81,7 @@ namespace ATSAccessibility.Events {
 				seen.IntersectWith(alerts); // an alert that is gone comes back as a new object
 			});
 			e.Every(0.5, () => {
-				if (summarized || e.Age < StandingSeconds) return;
+				if (summarized || e.Age < StandingSeconds || e.Quiet) return;
 				summarized = true;
 				var still = standing.Where(alert => live != null && live.Contains(alert) && !alert.dismissed).ToList();
 				standing.Clear();
@@ -78,8 +97,11 @@ namespace ATSAccessibility.Events {
 
 		private static void Announce(EventScope e, MonitorAlert alert) {
 			var monitor = MonitorOf(alert);
-			if (monitor is NewcomersMonitor || monitor is TraderMonitor || monitor is ExtraTradersMonitor
-				|| monitor is NewOrdersMonitor || monitor is SeasonRewardsMonitor || monitor is ReputationRewardsMonitor) return;
+			var owner = OwnerOf(monitor);
+			if (owner != null) {
+				if (!TakeSaid(owner)) e.SayAs(owner, alert.text, PlaceOf(alert), alert.description);
+				return;
+			}
 			if (monitor is SealPlaguesMonitor) {
 				// What the plague does is in the description: say it.
 				string text = string.IsNullOrEmpty(alert.description)
@@ -89,6 +111,19 @@ namespace ATSAccessibility.Events {
 				return;
 			}
 			e.Say(alert.text, PlaceOf(alert), alert.description);
+		}
+
+		// The event that says what this monitor's alert says, if there is one.
+		private static EventDef OwnerOf(GameMonitor monitor) {
+			switch (monitor) {
+				case NewcomersMonitor _: return SettlementEvents.Newcomers;
+				case TraderMonitor _:
+				case ExtraTradersMonitor _: return SettlementEvents.TraderArrived;
+				case NewOrdersMonitor _: return SettlementEvents.OrderAvailable;
+				case SeasonRewardsMonitor _: return SettlementEvents.CornerstonePick;
+				case ReputationRewardsMonitor _: return SettlementEvents.BlueprintPick;
+				default: return null;
+			}
 		}
 
 		// The monitor that raised an alert is the object its click handler belongs to.
@@ -105,14 +140,13 @@ namespace ATSAccessibility.Events {
 				case FarmsMonitor m: return Owner(m.current, alert)?.Field;
 				case GathererHutsMonitor m: return Owner(m.current, alert)?.Field;
 				case RelicsMonitor m: return Owner(m.current, alert)?.Field;
-				case TraderMonitor _:
-				case ExtraTradersMonitor _:
-					return GameMB.BuildingsService.TradingPosts.Values.FirstOrDefault(post => post.IsFinished())?.Field;
+				case ExtraTradersMonitor m: return SettlementEvents.SourceOf(Owner(m.current, alert));
+				case TraderMonitor _: return SettlementEvents.TradingPost();
 				default: return null;
 			}
 		}
 
-		private static T Owner<T>(Dictionary<T, MonitorAlert> current, MonitorAlert alert) where T : Building {
+		private static T Owner<T>(Dictionary<T, MonitorAlert> current, MonitorAlert alert) where T : class {
 			foreach (var pair in current)
 				if (ReferenceEquals(pair.Value, alert)) return pair.Key;
 			return null;
@@ -120,18 +154,19 @@ namespace ATSAccessibility.Events {
 
 		// ---- news ----
 
-		/// <summary>The reward chase event has just seen a chase start: news published in this
-		/// same frame is the game's line for it.</summary>
-		public static void ExpectChaseNews() {
-			_chaseFrame = Time.frameCount;
-			_chaseTaken = false;
+		/// <summary>The news item the game published just now, in this frame, for an event it is
+		/// raising right after: the event says it and the news feed does not. Null when the game
+		/// published none.</summary>
+		public static News TakeNewsOfThisFrame() {
+			if (_fresh.Count == 0) return null;
+			var last = _fresh[_fresh.Count - 1];
+			if (last.Value != Time.frameCount) return null;
+			_fresh.RemoveAt(_fresh.Count - 1);
+			return last.Key;
 		}
 
-		/// <summary>Whether the game's news stood in for the chase's start.</summary>
-		public static bool TakeChaseNews() => _chaseTaken;
-
 		private static void News(EventScope e) {
-			_chaseFrame = -1;
+			_fresh.Clear();
 			HashSet<News> seen = null;
 			e.On(GameMB.NewsService.News, list => {
 				// The list as it is when the settlement loads is not news.
@@ -141,14 +176,15 @@ namespace ATSAccessibility.Events {
 				}
 				foreach (var news in list) {
 					if (news == null || !seen.Add(news) || string.IsNullOrEmpty(news.content)) continue;
-					Vector2Int? place = PlaceOf(news.broadcaster);
-					if (Time.frameCount == _chaseFrame && !_chaseTaken && news.broadcaster is RemoteBroadcaster) {
-						_chaseTaken = true;
-						e.SayAs(SettlementEvents.RewardChase, news.content, place, news.description);
-						continue;
-					}
+					// Asked now: on the next frame the lost villager is gone from the list.
 					if (SaidByItsOwnEvent(news)) continue;
-					e.Say(news.content, place, news.description);
+					// Spoken on the next frame, unless an event the game raises after it takes it.
+					var entry = new KeyValuePair<News, int>(news, Time.frameCount);
+					_fresh.Add(entry);
+					Vector2Int? place = PlaceOf(news.broadcaster);
+					e.Defer(() => {
+						if (_fresh.Remove(entry)) e.Say(news.content, place, news.description);
+					});
 				}
 				seen.IntersectWith(list);
 			});
@@ -164,7 +200,8 @@ namespace ATSAccessibility.Events {
 			return false;
 		}
 
-		private static Vector2Int? PlaceOf(IBroadcaster broadcaster) {
+		/// <summary>The tile a click on a news item would focus, when it has one.</summary>
+		public static Vector2Int? PlaceOf(IBroadcaster broadcaster) {
 			switch (broadcaster) {
 				case Building building: return building.Field;
 				case Spring spring: return spring.Field;

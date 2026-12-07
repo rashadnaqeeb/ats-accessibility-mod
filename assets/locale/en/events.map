@@ -47,7 +47,6 @@ events.hostility.up = util.event.hostility_increased level
 events.hostility.down = util.event.hostility_decreased level
 events.plague.ended = util.event.plague_ended
 events.reputation.gained = util.event.reputation_gained amount
-events.reputation.lost = util.event.reputation_lost amount
 events.good.discovered = util.event.good_discovered good
 events.history.no_place = panel.announcement_history.no_location
 events.with_detail = util.event.with_reason text detail

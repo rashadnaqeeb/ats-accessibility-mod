@@ -52,7 +52,6 @@
   "events.hostility.down": "ความเป็นศัตรูลดเป็นระดับ {level}",
   "events.plague.ended": "โรคระบาดสิ้นสุด",
   "events.reputation.gained": "ได้ชื่อเสียง: {amount}",
-  "events.reputation.lost": "เสียชื่อเสียง: {amount}",
   "events.good.discovered": "ค้นพบสินค้าใหม่: {good}",
   "events.history.no_place": "ไม่มีตำแหน่ง"
 }

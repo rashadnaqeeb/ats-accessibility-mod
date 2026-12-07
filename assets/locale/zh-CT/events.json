@@ -52,7 +52,6 @@
   "events.hostility.down": "敵意降至等級 {level}",
   "events.plague.ended": "瘟疫結束",
   "events.reputation.gained": "獲得聲望:{amount}",
-  "events.reputation.lost": "失去聲望:{amount}",
   "events.good.discovered": "發現新物資:{good}",
   "events.history.no_place": "無位置"
 }

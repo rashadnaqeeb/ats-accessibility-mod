@@ -69,7 +69,7 @@ namespace ATSAccessibility.Buffers {
 			return true;
 		}
 
-		public bool MoveToPosition(int position) {
+		public virtual bool MoveToPosition(int position) {
 			if (position < 0 || position >= _contents.Count) return false;
 			Position = position;
 			return true;

@@ -110,6 +110,17 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
+		public void The_repeat_time_is_per_place() {
+			Raise(Alert, "Camp: nothing in range", 0, new EventPlace(1, 1));
+			_pipeline.Flush(0);
+			Raise(Alert, "Camp: nothing in range", 30, new EventPlace(8, 8));
+			Raise(Alert, "Camp: nothing in range", 30.1, new EventPlace(1, 1));
+			_pipeline.Flush(31);
+			Assert.Equal(2, _spoken.Count);
+			Assert.Equal(new EventPlace(8, 8), _kept[1].Value);
+		}
+
+		[Fact]
 		public void An_event_without_a_repeat_time_repeats_freely() {
 			Raise(Glade, "Glade revealed", 0);
 			_pipeline.Flush(0);

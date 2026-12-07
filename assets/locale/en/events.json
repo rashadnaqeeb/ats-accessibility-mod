@@ -87,7 +87,6 @@
 	"events.blight.cyst": "Blight cyst spawned",
 	"events.blight.cyst.on": "Blight cyst on {building}",
 	"events.reputation.gained": "Reputation gained: {amount}",
-	"events.reputation.lost": "Reputation lost: {amount}",
 	"events.good.discovered": "New good discovered: {good}",
 	"_events.alerts.standing": "The game's alerts that already stand when a save is loaded, as one line.",
 	"events.alerts.standing": "Alerts: {list}",

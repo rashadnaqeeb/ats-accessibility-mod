@@ -52,7 +52,6 @@
   "events.hostility.down": "Hostilidade diminuiu para o nível {level}",
   "events.plague.ended": "Praga encerrada",
   "events.reputation.gained": "Reputação ganha: {amount}",
-  "events.reputation.lost": "Reputação perdida: {amount}",
   "events.good.discovered": "Novo bem descoberto: {good}",
   "events.history.no_place": "Sem localização"
 }
