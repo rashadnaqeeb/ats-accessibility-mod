@@ -1,0 +1,424 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using ATSAccessibility.Events.Core;
+using Eremite;
+using Eremite.Buildings;
+using Eremite.Characters.Villagers;
+using Eremite.Model;
+using Eremite.Model.Orders;
+using Eremite.Model.State;
+using Eremite.Services;
+using UniRx;
+using UnityEngine;
+
+namespace ATSAccessibility.Events {
+	/// <summary>
+	/// The settlement's events. Each registration names the event, its settings group and its
+	/// switch, then hooks the game and says what happened. The game's own wording is used wherever
+	/// it has one: the texts of its alerts, its names for seasons, glades, buildings and goods.
+	///
+	/// What is not here on purpose:
+	/// <list type="bullet">
+	/// <item>Game won or lost: the result popup opens by itself and its screen says it.</item>
+	/// <item>The blueprint and cornerstone popups opening: their screens say it. The events here
+	/// say that a pick has become available.</item>
+	/// <item>A building destroyed by an event, roads flooded, goods granted: the game publishes
+	/// news for those, in its own words (see <see cref="GameFeeds"/>).</item>
+	/// <item>Goods running low, low fire, no resources in range, orders ready: the game's alerts
+	/// (see <see cref="GameFeeds"/>).</item>
+	/// </list>
+	/// </summary>
+	internal static class SettlementEvents {
+		/// <summary>The reward chase event: the news feed speaks under it when the game publishes
+		/// the chase's own news.</summary>
+		public static EventDef RewardChase { get; private set; }
+
+		/// <summary>The plague event: the alert list speaks under it.</summary>
+		public static EventDef Plague { get; private set; }
+
+		public static void Register() {
+			Time();
+			Villagers();
+			Orders();
+			Trade();
+			Glades();
+			Buildings();
+			Threats();
+			Progress();
+		}
+
+		// ---- time ----
+
+		private static void Time() {
+			GameEvents.Settlement("year", "time", "events.setting.year", e =>
+				e.On(GameMB.CalendarService.OnYearChanged, year => e.Say(Loc.T("events.year", new { year }))));
+
+			// The game's own name of the season. The year, raised just before the first season of
+			// it, comes first.
+			GameEvents.Settlement("season", "time", "events.setting.season", e =>
+				e.On(GameMB.CalendarService.OnSeasonChanged, season => e.Say(season.Localize())));
+		}
+
+		// ---- villagers ----
+
+		private static void Villagers() {
+			GameEvents.Settlement("newcomers", "villagers", "events.setting.newcomers", e =>
+				e.On(GameMB.NewcomersService.OnNewcomersArrival, _ => e.Say(MB.Settings.monitorsConfig.newcomersAlert.Text)));
+
+			// Death, leaving and exile, in the game's words ("Beaver (Woodcutter) has died"), with
+			// the game's reason. The game's own news of it is left out of the news feed.
+			GameEvents.Settlement("villager_lost", "villagers", "events.setting.villager_lost", e =>
+				e.On(GameMB.VillagersService.OnVillagerRemoved, villager => {
+					if (villager == null || villager.state.lossType == VillagerLossType.None) return;
+					string text = villager.GetLossText();
+					string reasonKey = villager.state.lossReasonKey;
+					if (reasonKey.IsNotNone())
+						text = Loc.T("events.with_detail", new { text, detail = MB.TextsService.GetLocaText(reasonKey) });
+					e.Say(text, PlaceOf(villager));
+				}), priority: -10);
+
+			// Off by default: villagers mostly arrive because the player just picked them.
+			GameEvents.Settlement("villagers_arrived", "villagers", "events.setting.villagers_arrived", e => {
+				var arrived = new List<Villager>();
+				e.On(GameMB.VillagersService.OnNewVillager, villager => {
+					if (villager == null) return;
+					if (arrived.Count == 0)
+						e.Defer(() => {
+							e.Say(Loc.T("events.villagers.arrived", new { list = CountByRace(arrived) }));
+							arrived.Clear();
+						});
+					arrived.Add(villager);
+				});
+			}, on: false);
+		}
+
+		// "3 Beavers, 2 Humans": the game's own singular and plural names.
+		private static string CountByRace(List<Villager> villagers)
+			=> string.Join(", ", villagers.GroupBy(v => v.raceModel).Select(group => Loc.T("events.count_of", new {
+				count = group.Count(),
+				name = group.Count() == 1 ? group.Key.displayName.Text : group.Key.pluralName.Text,
+			})));
+
+		// Where the game itself points for a lost villager: the last workplace. Failing that, where
+		// the villager stood.
+		private static Vector2Int? PlaceOf(Villager villager) {
+			int work = villager.state.lastWorkId;
+			if (work > 0 && GameMB.BuildingsService.HasBuilding(work)) return GameMB.BuildingsService.GetBuilding(work).Field;
+			return villager.Position.ToGrid();
+		}
+
+		// ---- orders ----
+
+		private static void Orders() {
+			GameEvents.Settlement("order_available", "orders", "events.setting.order_available", e =>
+				e.On(GameMB.OrdersService.OnOrderStarted, _ => e.Say(MB.Settings.monitorsConfig.newOrdersAlert.Text)));
+
+			GameEvents.Settlement("order_completed", "orders", "events.setting.order_completed", e =>
+				e.On(GameMB.OrdersService.OnOrderCompleted, order => e.Say(Named("events.order.completed", OrderName(order)))));
+
+			GameEvents.Settlement("order_failed", "orders", "events.setting.order_failed", e =>
+				e.On(GameMB.OrdersService.OnOrderFailed, order => e.Say(Named("events.order.failed", OrderName(order)))));
+		}
+
+		private static string OrderName(OrderState order)
+			=> order != null && order.model.IsNotNone() ? MB.Settings.GetOrder(order.model).displayName.Text : null;
+
+		// "Order completed: Clay Delivery", or the bare line when the thing has no name.
+		private static string Named(string textKey, string name) {
+			string text = Loc.T(textKey);
+			return string.IsNullOrEmpty(name) ? text : Loc.T("events.with_detail", new { text, detail = name });
+		}
+
+		// ---- trade ----
+
+		private static void Trade() {
+			// The texts of the game's own trader alerts, which then stay out of the alert feed.
+			GameEvents.Settlement("trader_arrived", "trade", "events.setting.trader_arrived", e => {
+				e.On(GameMB.TradeService.OnTraderArrived, visit =>
+					e.Say(GameText(MB.Settings.monitorsConfig.traderAlert.key, TraderName(visit)), TradingPost()));
+				e.On(GameMB.TradeService.OnExtraTraderAdded, visit =>
+					e.Say(GameText(MB.Settings.monitorsConfig.extraTraderAlert.key, TraderName(visit)), TradingPost()));
+			});
+
+			GameEvents.Settlement("trader_departed", "trade", "events.setting.trader_departed", e =>
+				e.On(GameMB.TradeService.OnTraderDepartured, visit => e.Say(Named("events.trader.departed", TraderName(visit)))));
+
+			GameEvents.Settlement("expedition", "trade", "events.setting.expedition", e =>
+				e.On(GameMB.GameBlackboardService.OnPortExpeditionStarted, port => e.Say(Loc.T("events.expedition.departed"), port.Field)));
+		}
+
+		private static string TraderName(TraderVisitState visit)
+			=> visit == null ? null : GameMB.TradeService.GetTrader(visit)?.displayName.Text;
+
+		private static Vector2Int? TradingPost() {
+			foreach (var post in GameMB.BuildingsService.TradingPosts.Values)
+				if (post.IsFinished()) return post.Field;
+			return null;
+		}
+
+		/// <summary>One of the game's own texts with its arguments filled in, as the game does it.</summary>
+		internal static string GameText(string key, params object[] args) {
+			string text = MB.TextsService.GetLocaText(key);
+			try {
+				return string.Format(text, args);
+			} catch (FormatException) {
+				return text; // a translation with other placeholders than the English: say it unfilled
+			}
+		}
+
+		// ---- glades and their events ----
+
+		private static void Glades() {
+			// "Dangerous glade revealed: Fallen Scout". One tree can open several glades at once:
+			// each is its own line, with its own place.
+			GameEvents.Settlement("glade", "glades", "events.setting.glade", e =>
+				e.On(GameMB.GladesService.OnGladeRevealed, glade => {
+					var danger = GameMB.GladesService.GetDangerLevel(glade);
+					string text = danger == DangerLevel.Dangerous || danger == DangerLevel.Forbidden
+						? Loc.T("events.glade.revealed.danger", new { danger = danger.Localize() })
+						: Loc.T("events.glade.revealed");
+					string contents = string.Join(", ", glade.relics.Select(relic => MB.Settings.GetRelic(relic.name).displayName.Text));
+					if (contents.Length > 0) text = Loc.T("events.with_detail", new { text, detail = contents });
+					e.Say(text, GameMB.GladesService.GetCenterField(glade));
+				}));
+
+			GameEvents.Settlement("relic_resolved", "glades", "events.setting.relic_resolved", e =>
+				e.On(GameMB.GameBlackboardService.OnRelicResolved, relic =>
+					e.Say(Loc.T("events.relic.resolved", new { relic = relic.DisplayName }), relic.Field)));
+
+			// A glade event left alone grows worse on a timer, and the game has no observable for
+			// it: its panel only shows the countdown. So the tiers are watched.
+			GameEvents.Settlement("relic_threat", "glades", "events.setting.relic_threat", e => {
+				var known = new Dictionary<int, KeyValuePair<int, int>>();
+				bool first = true;
+				e.Every(1, () => {
+					var live = new HashSet<int>();
+					foreach (var relic in GameMB.BuildingsService.Relics.Values) {
+						if (!relic.model.hasDynamicEffects) continue;
+						live.Add(relic.Id);
+						var now = new KeyValuePair<int, int>(relic.state.currentDynamicEffect, relic.state.continuousTicks);
+						bool seen = known.TryGetValue(relic.Id, out var before);
+						known[relic.Id] = now;
+						// A relic first seen (the glade just opened, or the save just loaded) is a baseline.
+						if (first || !seen || relic.state.investigationFinished) continue;
+						// A continuous last tier is applied again and again: the game steps the
+						// index back and counts the tick.
+						int tier = now.Value > before.Value ? now.Key + 1 : now.Key > before.Key ? now.Key : -1;
+						if (tier < 0 || tier >= relic.model.effectsTiers.Length) continue;
+						string effects = string.Join(", ", relic.model.effectsTiers[tier].effect.Select(effect => effect.DisplayName));
+						e.Say(Loc.T("events.relic.threat", new { relic = relic.DisplayName, effects }), relic.Field);
+					}
+					first = false;
+					foreach (int gone in known.Keys.Where(id => !live.Contains(id)).ToList()) known.Remove(gone);
+				});
+			});
+
+			// The start is said in the game's words when it publishes news of the chase, which it
+			// does in the same call: the news feed then speaks under this event. Otherwise the
+			// mod's own line follows on the next frame.
+			RewardChase = GameEvents.Settlement("reward_chase", "glades", "events.setting.reward_chase", e => {
+				e.On(GameMB.GameBlackboardService.OnRewardChaseStarted, glade => {
+					Vector2Int place = GameMB.GladesService.GetCenterField(glade);
+					GameFeeds.ExpectChaseNews();
+					e.Defer(() => {
+						if (!GameFeeds.TakeChaseNews()) e.Say(Loc.T("events.chase.started"), place);
+					});
+				});
+				e.On(GameMB.GameBlackboardService.OnRewardChaseEnded, glade =>
+					e.Say(Loc.T("events.chase.ended"), GameMB.GladesService.GetCenterField(glade)));
+			});
+
+			// Effects that point at a place under the fog. The game keeps what it has revealed in
+			// lists; a longer list is a new place, and the request subjects fire even when
+			// nothing was left to reveal.
+			GameEvents.Settlement("markers", "glades", "events.setting.markers", e => {
+				var effects = GameMB.StateService.Effects;
+				Watch(e, effects.revealedGrassLocations, "events.marker.soil");
+				Watch(e, effects.revealedSpringsLocations, "events.marker.spring");
+				Watch(e, effects.revealedRelicsByTagLocations, "events.marker.relic");
+				e.On(GameMB.RelicsService.OnRelicsHighlightRequested, request => {
+					var relic = GameMB.RelicsService.FindRelicFor(request);
+					if (relic == null) return;
+					e.Say(Loc.T("events.marker.highlighted", new { relic = MB.Settings.GetRelic(relic.name).displayName.Text }), relic.field);
+				});
+			});
+		}
+
+		private static void Watch(EventScope e, List<Vector2Int> places, string textKey) {
+			int known = places.Count;
+			e.Every(0.5, () => {
+				for (int i = known; i < places.Count; i++) e.Say(Loc.T(textKey), places[i]);
+				known = places.Count;
+			});
+		}
+
+		// ---- buildings ----
+
+		private static void Buildings() {
+			// Only what builders finished. The game raises the same subject for everything it
+			// creates complete (the relics of a glade, a ruin, a spawned building), and for those
+			// the "placed" event comes after "finished", not before. Roads are left out: they
+			// finish tile by tile.
+			GameEvents.Settlement("construction", "buildings", "events.setting.construction", e => {
+				var sites = new HashSet<int>(GameMB.BuildingsService.Constructions.Keys);
+				e.On(GameMB.GameBlackboardService.BuildingPlaced, building => sites.Add(building.Id));
+				e.On(GameMB.GameBlackboardService.UnfinishedBuildingRemoved, building => sites.Remove(building.Id));
+				e.On(GameMB.GameBlackboardService.BuildingFinished, building => {
+					if (!sites.Remove(building.Id) || building is Road) return;
+					e.Say(Loc.T("events.construction.complete", new { building = building.DisplayName }), building.Field);
+				});
+			});
+
+			// The main hearth going out is said in the game's own words, which are also its news
+			// of it; that news is left out of the news feed.
+			GameEvents.Settlement("hearth_fire", "buildings", "events.setting.hearth_fire", e => {
+				e.On(GameMB.GameBlackboardService.OnHearthIgnited, hearth =>
+					e.Say(Loc.T("events.hearth.ignited", new { hearth = hearth.DisplayName }), hearth.Field));
+				e.On(GameMB.GameBlackboardService.OnHearthDiedDown, hearth =>
+					e.Say(hearth.IsMainHearth()
+						? MB.TextsService.GetLocaText(GameFeeds.HearthDownKey)
+						: Loc.T("events.hearth.out", new { hearth = hearth.DisplayName }), hearth.Field));
+			}, priority: -10);
+
+			GameEvents.Settlement("hearth_level", "buildings", "events.setting.hearth_level", e => {
+				e.On(GameMB.GameBlackboardService.OnHubLeveledUp, hearth => e.Say(HubLevel(hearth, "events.hearth.level_up"), hearth.Field));
+				e.On(GameMB.GameBlackboardService.OnHubLeveledDown, hearth => e.Say(HubLevel(hearth, "events.hearth.level_down"), hearth.Field));
+			});
+
+			GameEvents.Settlement("hearth_corrupted", "buildings", "events.setting.hearth_corrupted", e =>
+				e.On(GameMB.GameBlackboardService.OnHearthCorrupted, hearth =>
+					e.Say(Loc.T("events.hearth.corrupted", new { hearth = hearth.DisplayName }), hearth.Field)), priority: -10);
+
+			// A sacrifice the game stopped because the good ran out. One the player stops leaves
+			// goods in storage, and is not announced.
+			GameEvents.Settlement("sacrifice", "buildings", "events.setting.sacrifice", e => {
+				var burning = new HashSet<string>();
+				bool first = true;
+				e.Every(1, () => {
+					var now = new HashSet<string>();
+					foreach (var hearth in GameMB.BuildingsService.Hearths.Values) {
+						foreach (var recipe in hearth.state.sacrificeRecipes) {
+							string id = hearth.Id + ":" + recipe.model;
+							if (recipe.active && recipe.level > 0) {
+								now.Add(id);
+								continue;
+							}
+							if (first || !burning.Contains(id)) continue;
+							var good = hearth.GetModel(recipe).goodPerMin;
+							if (GameMB.StorageService.GetAmount(good.Name) > 0) continue;
+							e.Say(Loc.T("events.sacrifice.stopped", new { good = MB.Settings.GetGood(good.Name).displayName.Text }), hearth.Field);
+						}
+					}
+					burning = now;
+					first = false;
+				});
+			});
+
+			// A production building whose workers have nothing to do. The kinds the game has its
+			// own "nothing in range" alert for are left to that alert. A building that flickers
+			// between idle and working is said once a minute at most.
+			GameEvents.Settlement("idle", "buildings", "events.setting.idle", e => {
+				var idle = new HashSet<int>();
+				var saidAt = new Dictionary<int, double>();
+				bool first = true;
+				e.Every(1, () => {
+					var now = new HashSet<int>();
+					foreach (var building in GameMB.BuildingsService.Buildings.Values) {
+						if (!(building is ProductionBuilding production) || !production.IsFinished() || !production.IsIdle) continue;
+						if (building is Camp || building is Mine || building is FishingHut || building is GathererHut || building is Farm) continue;
+						now.Add(building.Id);
+						if (first || idle.Contains(building.Id)) continue;
+						if (saidAt.TryGetValue(building.Id, out double at) && e.Age - at < 60) continue;
+						saidAt[building.Id] = e.Age;
+						e.Say(Loc.T("events.building.idle", new { building = building.DisplayName }), building.Field);
+					}
+					idle = now;
+					first = false;
+				});
+			});
+		}
+
+		// "Ancient Hearth: Encampment", the game's name of the hub level reached.
+		private static string HubLevel(Hearth hearth, string textKey) {
+			int index = hearth.state.hubIndex;
+			var tiers = MB.Settings.hubsTiers;
+			if (index < 0 || index >= tiers.Length) return Loc.T("events.hearth.level_none", new { hearth = hearth.DisplayName });
+			return Loc.T(textKey, new { hearth = hearth.DisplayName, level = tiers[index].displayName.Text });
+		}
+
+		// ---- threats ----
+
+		private static void Threats() {
+			GameEvents.Settlement("hostility", "threats", "events.setting.hostility", e => {
+				e.On(GameMB.HostilityService.OnLevelUp, level => e.Say(Loc.T("events.hostility.up", new { level })));
+				e.On(GameMB.HostilityService.OnLevelDown, level => e.Say(Loc.T("events.hostility.down", new { level })));
+			});
+
+			// The Queen's impatience creeps up all the time: each whole point reached is said.
+			GameEvents.Settlement("impatience", "threats", "events.setting.impatience", e => {
+				int known = Mathf.FloorToInt(GameMB.ReputationService.ReputationPenalty.Value);
+				e.Every(1, () => {
+					int now = Mathf.FloorToInt(GameMB.ReputationService.ReputationPenalty.Value);
+					if (now > known)
+						e.Say(Loc.T("events.impatience", new { value = now, max = GameMB.ReputationService.GetReputationPenaltyToLoose() }));
+					known = now;
+				});
+			});
+
+			// The start of a Sealed Forest plague comes from the game's alert of it, in its words
+			// (GameFeeds speaks it under this event). The end has no alert.
+			Plague = GameEvents.Settlement("plague", "threats", "events.setting.plague", e => {
+				bool active = GameMB.StateService.SealGame.currentEffect.IsNotNone();
+				e.On(GameMB.CalendarService.OnSeasonChanged, _ => e.Defer(() => {
+					bool now = GameMB.StateService.SealGame.currentEffect.IsNotNone();
+					if (active && !now) e.Say(Loc.T("events.plague.ended"));
+					active = now;
+				}));
+			});
+
+			// Off by default: cysts come one by one all through a storm. The game's own blight
+			// alert says when they have become a danger.
+			GameEvents.Settlement("blight_cyst", "threats", "events.setting.blight_cyst", e =>
+				e.On(GameMB.GameBlackboardService.OnBlightCystSpawned, cyst => {
+					var building = cyst.GetComponentInParent<Building>();
+					e.Say(building == null
+						? Loc.T("events.blight.cyst")
+						: Loc.T("events.blight.cyst.on", new { building = building.DisplayName }),
+						building != null ? building.Field : cyst.transform.position.ToGrid());
+				}), on: false);
+		}
+
+		// ---- progress ----
+
+		private static void Progress() {
+			// Whole steps only: reputation from resolve trickles in by hundredths.
+			GameEvents.Settlement("reputation", "progress", "events.setting.reputation", e =>
+				e.On(GameMB.ReputationService.OnReputationChanged, change => {
+					if (Mathf.Abs(change.amount) < 0.1f) return;
+					e.Say(Loc.T(change.amount > 0 ? "events.reputation.gained" : "events.reputation.lost",
+						new { amount = Mathf.Abs(change.amount).ToString("F1") }));
+				}));
+
+			// A blueprint to pick: the count of rewards waiting went up. The game's own words for it.
+			GameEvents.Settlement("blueprint_pick", "progress", "events.setting.blueprint_pick", e => {
+				int known = -1;
+				e.On(GameMB.ReputationRewardsService.RewardsToCollect, waiting => {
+					if (known >= 0 && waiting > known) e.Say(MB.Settings.monitorsConfig.reputationRewardsAlert.Text);
+					known = waiting;
+				});
+			});
+
+			GameEvents.Settlement("cornerstone_pick", "progress", "events.setting.cornerstone_pick", e =>
+				e.On(GameMB.CornerstonesService.OnPicksChanged, _ => {
+					if (GameMB.CornerstonesService.GetCurrentPick() != null) e.Say(MB.Settings.monitorsConfig.seasonRewardsAlert.Text);
+				}));
+
+			GameEvents.Settlement("good_discovered", "progress", "events.setting.good_discovered", e =>
+				e.On(GameMB.GameBlackboardService.OnGoodDiscovered, name => {
+					if (name.IsNone()) return;
+					e.Say(Loc.T("events.good.discovered", new { good = MB.Settings.GetGood(name).displayName.Text }));
+				}), priority: 20);
+		}
+	}
+}

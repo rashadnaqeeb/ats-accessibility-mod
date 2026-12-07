@@ -42,6 +42,14 @@
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
   </ItemGroup>
 
+  <!-- The event pipeline (batching, collapsing, order, repeats), the history buffer and the
+       events' settings: no Unity and no game types. The hooks beside them stay out. -->
+  <ItemGroup>
+    <Compile Include="../src/Events/Core/**/*.cs" LinkBase="EventsSources" />
+    <Compile Include="../src/Events/EventHistoryBuffer.cs;../src/Events/EventSettings.cs" LinkBase="EventsSources" />
+    <Compile Include="../src/Buffers/Buffer.cs" LinkBase="BuffersSources" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
     <PackageReference Include="xunit" Version="2.6.2" />

@@ -1,0 +1,148 @@
+using System;
+using ATSAccessibility.Events;
+using ATSAccessibility.Events.Core;
+using ATSAccessibility.Settings;
+using Xunit;
+
+namespace ATSAccessibility.Tests {
+	/// <summary>The history buffer: where the cursor is as events arrive and as the player steps,
+	/// the places it keeps, and its cap.</summary>
+	public class EventHistoryTests {
+		private readonly EventHistoryBuffer _history = new EventHistoryBuffer();
+
+		[Fact]
+		public void The_first_step_back_reads_the_newest_event_and_the_next_the_one_before() {
+			_history.Append("one", null);
+			_history.Append("two", null);
+			_history.Append("three", null);
+			_history.MoveToPrevious();
+			Assert.Equal("three", _history.CurrentItem);
+			_history.MoveToPrevious();
+			Assert.Equal("two", _history.CurrentItem);
+		}
+
+		[Fact]
+		public void New_events_after_reading_the_newest_are_read_first_again() {
+			_history.Append("one", null);
+			_history.MoveToPrevious();
+			Assert.Equal("one", _history.CurrentItem);
+			_history.Append("two", null);
+			_history.Append("three", null);
+			_history.MoveToPrevious();
+			Assert.Equal("three", _history.CurrentItem);
+			_history.MoveToPrevious();
+			Assert.Equal("two", _history.CurrentItem);
+		}
+
+		[Fact]
+		public void A_player_reading_older_lines_is_not_moved_by_new_events() {
+			_history.Append("one", null);
+			_history.Append("two", null);
+			_history.Append("three", null);
+			_history.MoveToPrevious();
+			_history.MoveToPrevious();
+			_history.Append("four", null);
+			Assert.Equal("two", _history.CurrentItem);
+			_history.MoveToNext();
+			Assert.Equal("three", _history.CurrentItem);
+			_history.MoveToNext();
+			Assert.Equal("four", _history.CurrentItem);
+			// At the end again: the cursor follows.
+			_history.Append("five", null);
+			_history.MoveToPrevious();
+			Assert.Equal("five", _history.CurrentItem);
+		}
+
+		[Fact]
+		public void Stepping_past_either_end_stays_on_the_last_line_that_way() {
+			_history.Append("one", null);
+			_history.Append("two", null);
+			_history.MoveToPrevious();
+			Assert.False(_history.MoveToNext());
+			Assert.Equal("two", _history.CurrentItem);
+			_history.MoveToPrevious();
+			Assert.False(_history.MoveToPrevious());
+			Assert.Equal("one", _history.CurrentItem);
+		}
+
+		[Fact]
+		public void Each_line_keeps_its_own_place() {
+			_history.Append("here", new EventPlace(3, 4));
+			_history.Append("nowhere", null);
+			_history.MoveToPrevious();
+			Assert.Null(_history.CurrentPlace);
+			_history.MoveToPrevious();
+			Assert.Equal(new EventPlace(3, 4), _history.CurrentPlace);
+		}
+
+		[Fact]
+		public void An_empty_history_has_no_line_and_no_place() {
+			Assert.True(_history.IsEmpty);
+			Assert.Null(_history.CurrentItem);
+			Assert.Null(_history.CurrentPlace);
+			Assert.False(_history.MoveToPrevious());
+		}
+
+		[Fact]
+		public void Only_the_newest_lines_are_kept_and_a_reader_stays_on_their_line() {
+			for (int i = 0; i < EventHistoryBuffer.Capacity; i++) _history.Append("line " + i, new EventPlace(i, 0));
+			_history.MoveToPrevious();
+			_history.MoveToPrevious(); // on "line 198"
+			_history.Append("extra", new EventPlace(-1, -1));
+			Assert.Equal(EventHistoryBuffer.Capacity, _history.Count);
+			Assert.Equal("line " + (EventHistoryBuffer.Capacity - 2), _history.CurrentItem);
+			Assert.Equal(new EventPlace(EventHistoryBuffer.Capacity - 2, 0), _history.CurrentPlace);
+			_history.MoveToPosition(0);
+			Assert.Equal("line 1", _history.CurrentItem);
+			Assert.Equal(new EventPlace(1, 0), _history.CurrentPlace);
+		}
+
+		[Fact]
+		public void Reset_empties_it_and_follows_again() {
+			_history.Append("one", new EventPlace(1, 1));
+			_history.MoveToPrevious();
+			_history.Reset();
+			Assert.True(_history.IsEmpty);
+			_history.Append("two", null);
+			_history.MoveToPrevious();
+			Assert.Equal("two", _history.CurrentItem);
+			Assert.Null(_history.CurrentPlace);
+		}
+	}
+
+	/// <summary>The events' switches in the settings tree.</summary>
+	public class EventSettingsTests: IDisposable {
+		public EventSettingsTests() => ModSettings.Reset();
+		public void Dispose() => ModSettings.Reset();
+
+		[Fact]
+		public void An_event_gets_one_switch_at_its_group_and_key_with_its_default() {
+			var on = EventSettings.Add(new EventDef("season", "time", "events.setting.season"));
+			var off = EventSettings.Add(new EventDef("blight_cyst", "threats", "events.setting.blight_cyst", defaultOn: false));
+			ModSettings.Reindex();
+			Assert.True(on.Value);
+			Assert.False(off.Value);
+			Assert.Equal("events.time.season.enabled", on.FullPath);
+			Assert.Same(off, ModSettings.GetSetting<BoolSetting>("events.threats.blight_cyst.enabled"));
+		}
+
+		[Fact]
+		public void Groups_are_listed_in_the_fixed_order_whatever_order_events_register_in() {
+			EventSettings.Add(new EventDef("alerts", "game", "label"));
+			EventSettings.Add(new EventDef("mine", "another_area", "label"));
+			EventSettings.Add(new EventDef("season", "time", "label"));
+			var root = ModSettings.GetCategory(EventSettings.RootKey);
+			var time = root.Get<CategorySetting>("time");
+			var game = root.Get<CategorySetting>("game");
+			var other = root.Get<CategorySetting>("another_area");
+			Assert.True(time.SortPriority < game.SortPriority);
+			Assert.True(game.SortPriority < other.SortPriority);
+		}
+
+		[Fact]
+		public void The_same_event_twice_is_refused() {
+			EventSettings.Add(new EventDef("season", "time", "label"));
+			Assert.Throws<InvalidOperationException>(() => EventSettings.Add(new EventDef("season", "time", "label")));
+		}
+	}
+}
