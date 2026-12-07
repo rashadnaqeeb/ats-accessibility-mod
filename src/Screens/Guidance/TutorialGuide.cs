@@ -195,6 +195,7 @@ namespace ATSAccessibility.Screens.Guidance {
 				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.hint.blueprint");
 				case TutorialPhase.TimeControl: return Loc.T("guidance.tutorial.hint.time");
 				case TutorialPhase.Wood: return Loc.T("guidance.tutorial.hint.build");
+				case TutorialPhase.Reputation: return Loc.T("guidance.tutorial.hint.reputation");
 				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.hint.engines");
 				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital");
 				case TutorialPhase.CyclePreFinish: return Loc.T("guidance.tutorial.hint.cycle");

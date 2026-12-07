@@ -25,5 +25,7 @@
   "meta.history.modifiers": "Modifikatoren",
   "meta.history.buildings": "Gebäude",
   "meta.profiles.delete": "Löschen",
-  "meta.training.title": "Übungsexpedition"
+  "meta.training.title": "Übungsexpedition",
+  "meta.training.max_species": "Maximale Anzahl Völker ausgewählt",
+  "meta.training.max_towns": "Maximale Anzahl Handelsstädte ausgewählt"
 }

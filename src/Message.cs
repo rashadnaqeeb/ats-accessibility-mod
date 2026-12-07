@@ -39,6 +39,9 @@ namespace ATSAccessibility
         public static Message Localized(string table, string key) => new Message(null, table, key, null);
         public static Message Localized(string table, string key, object vars) => new Message(null, table, key, ObjectToDict(vars));
 
+        /// <summary>A text already looked up (a plural form) with its variables.</summary>
+        public static Message Raw(string text, object vars) => new Message(text, null, null, ObjectToDict(vars));
+
         // A variable's value that is not a Message itself.
         private static Message Raw(string text) => new Message(text, null, null, null);
 

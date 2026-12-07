@@ -5,6 +5,8 @@
   "economy.blackmarket.deal.bad": "плохая сделка",
   "economy.blackmarket.bought_credit": "Куплено в кредит: {good}",
   "economy.blackmarket.rerolled": "Переброшено. {offers}",
+  "economy.altar.next": "Следующая активация при репутации {reputation}.",
+  "economy.altar.none": "Больше активаций в этом забеге нет.",
   "economy.altar.skipped": "Пропущено",
   "economy.forge.name": "Название",
   "economy.forge.random_name": "Случайное название",

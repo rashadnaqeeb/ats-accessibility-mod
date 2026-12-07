@@ -19,6 +19,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public override string Key => "scanner.custom.list";
 		public override string ScreenName => Loc.T("scanner.custom.title", new { map = _scanner.MapName });
 		public override bool IsActive() => false; // only ever a child screen
+		public override bool IsModWindow => true;
 
 		public override IEnumerable<ElementAction> GetActions() {
 			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => ParentScreen?.RemoveChild(this));
@@ -56,6 +57,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public override string Key => "scanner.custom.edit";
 		public override string ScreenName => _scanner.Favorites.Find(_id)?.Name;
 		public override bool IsActive() => false; // only ever a child screen
+		public override bool IsModWindow => true;
 
 		public override IEnumerable<ElementAction> GetActions() {
 			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => Close());

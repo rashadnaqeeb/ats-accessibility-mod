@@ -28,6 +28,7 @@ namespace ATSAccessibility.Input {
 		public static InputBinding Deserialize(string type, string data) {
 			switch (type) {
 				case "keyboard": return KeyboardBinding.Deserialize(data);
+				case "char": return CharBinding.Deserialize(data);
 				default: return null;
 			}
 		}

@@ -25,5 +25,7 @@
   "meta.history.modifiers": "修正",
   "meta.history.buildings": "建筑",
   "meta.profiles.delete": "删除",
-  "meta.training.title": "试炼探险"
+  "meta.training.title": "试炼探险",
+  "meta.training.max_species": "已达种族选择上限",
+  "meta.training.max_towns": "已达贸易城镇选择上限"
 }

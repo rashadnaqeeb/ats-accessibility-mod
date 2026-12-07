@@ -195,7 +195,7 @@ namespace ATSAccessibility.Map.Scanner {
 			}
 			if (!(entry.Data is GladeState glade)) return entry.ItemName;
 			string name = LevelName(entry.Subcategory);
-			if (GameMB.EffectsService.GladeInfo.Value)
+			if (TileReadout.GladeContentsKnown)
 				name = Loc.T("map.glade.with_contents", new { glade = name, contents = TileReadout.GladeContents(glade) });
 			int depth = Depth(glade);
 			if (depth <= 0) return name;
@@ -210,7 +210,7 @@ namespace ATSAccessibility.Map.Scanner {
 		private static RelicsIndicatorsController _indicators;
 		private static int _indicatorsFrame = -1;
 
-		private static RelicsIndicatorsController Indicators {
+		internal static RelicsIndicatorsController Indicators {
 			get {
 				if (_indicators == null && _indicatorsFrame != Time.frameCount) {
 					_indicatorsFrame = Time.frameCount;

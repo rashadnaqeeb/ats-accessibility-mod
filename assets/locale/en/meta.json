@@ -73,5 +73,7 @@
 	"meta.layouts.loaded": "Loaded {name}",
 	"meta.training.title": "Training expedition",
 	"meta.training.random_seed": "Random seed",
+	"meta.training.max_species": "Maximum races selected",
+	"meta.training.max_towns": "Maximum trade towns selected",
 	"meta.training.pick": "Pick mysteries"
 }

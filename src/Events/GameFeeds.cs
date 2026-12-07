@@ -46,10 +46,11 @@ namespace ATSAccessibility.Events {
 		// already true. Those are said as one line; later ones one by one.
 		private const double StandingSeconds = 4;
 
-		// Events that have spoken and whose alert is still to come: how many times each.
-		private static readonly Dictionary<EventDef, int> _said = new Dictionary<EventDef, int>();
 		/// <summary>The game's text key for its autopause news: a format that wraps the reason.</summary>
 		private const string PauseKey = "GameAlerts_AutoPause_Prefix";
+
+		// For each event that has spoken, how many of its alerts are still to come.
+		private static readonly Dictionary<EventDef, int> _said = new Dictionary<EventDef, int>();
 
 		// News published and not spoken yet: an event the game raises right after publishing may
 		// take it, and the game's "paused" notice may be wrapped around it.
@@ -72,6 +73,19 @@ namespace ATSAccessibility.Events {
 
 		/// <summary>Whether the player hears the game's news at all.</summary>
 		public static bool NewsEnabled => GameEvents.Enabled(_news);
+
+		/// <summary>Forget everything held between frames (module Dispose).</summary>
+		public static void Reset() {
+			_said.Clear();
+			_fresh.Clear();
+			_claimFrames.Clear();
+			_claimed.Clear();
+			_pausable = null;
+			_pausableFrame = -1;
+			_news = null;
+			LastNewsFrame = -1;
+			LastNewsAt = double.MinValue;
+		}
 
 		public static void Register() {
 			GameEvents.Settlement("alerts", "game", "events.setting.alerts", Alerts, priority: 10, repeatSeconds: 60);
@@ -135,7 +149,7 @@ namespace ATSAccessibility.Events {
 				string text = string.IsNullOrEmpty(alert.description)
 					? alert.text
 					: SettlementEvents.WithDetail(alert.text, alert.description);
-				e.SayAs(SettlementEvents.Plague, text);
+				e.SayAs(SettlementEvents.Plague, text, PlaceOf(alert));
 				return;
 			}
 			e.Say(alert.text, PlaceOf(alert), alert.description);
@@ -170,8 +184,19 @@ namespace ATSAccessibility.Events {
 				case RelicsMonitor m: return Owner(m.current, alert)?.Field;
 				case ExtraTradersMonitor m: return SettlementEvents.SourceOf(Owner(m.current, alert));
 				case TraderMonitor _: return SettlementEvents.TradingPost();
+				case BlightMonitor _: return First(GameMB.BuildingsService.Hearths.Values);
+				case NoFirekeeperMonitor _: return First(GameMB.BuildingsService.Hearths.Values);
+				case PortMonitor _: return First(GameMB.BuildingsService.Ports.Values);
+				case DeadlyHostilityMonitor m: return m.FindBestWoodcutters()?.Field;
+				case SealPlaguesMonitor _: return First(GameMB.BuildingsService.Seals.Values);
 				default: return null;
 			}
+		}
+
+		// The first of a kind of building, as the monitors that point at one do.
+		private static Vector2Int? First<T>(IEnumerable<T> buildings) where T : Building {
+			foreach (var building in buildings) return building.Field;
+			return null;
 		}
 
 		private static T Owner<T>(Dictionary<T, MonitorAlert> current, MonitorAlert alert) where T : class {
@@ -228,7 +253,44 @@ namespace ATSAccessibility.Events {
 				&& news.content.EndsWith(tail, System.StringComparison.Ordinal);
 		}
 
+		// Frames an event has claimed the news of, and the news claimed so far.
+		private static readonly HashSet<int> _claimFrames = new HashSet<int>();
+		private static readonly List<Fresh> _claimed = new List<Fresh>();
+
+		/// <summary>Everything the game publishes in this frame belongs to the line an event is
+		/// building (a glade's reveal: the game's autopause and the rewards granted come in the
+		/// same frame, before or after the event hears of it). News of this frame already waiting
+		/// is taken too. Collect it with <see cref="TakeClaimed"/>.</summary>
+		public static void ClaimThisFrame() {
+			int frame = Time.frameCount;
+			if (!_claimFrames.Add(frame)) return;
+			for (int i = 0; i < _fresh.Count; i++) {
+				if (_fresh[i].Frame != frame) continue;
+				_claimed.Add(_fresh[i]);
+				_fresh.RemoveAt(i--);
+			}
+			if (_pausable != null && _pausableFrame == frame) _pausable = null;
+		}
+
+		/// <summary>The news claimed since the last call: whether the game paused, and the texts of
+		/// the rest, in the order published. Ends the claim.</summary>
+		public static bool TakeClaimed(List<string> texts) {
+			bool paused = false;
+			foreach (var fresh in _claimed) {
+				if (fresh.Pause) paused = true;
+				else if (!texts.Contains(fresh.Text)) texts.Add(fresh.Text);
+			}
+			_claimed.Clear();
+			_claimFrames.Clear();
+			return paused;
+		}
+
+		/// <summary>Wrap a line in the game's autopause notice.</summary>
+		public static string PausedLine(string text) => Paused(text);
+
 		private static void News(EventScope e) {
+			_claimFrames.Clear();
+			_claimed.Clear();
 			_fresh.Clear();
 			_pausable = null;
 			LastNewsFrame = -1;
@@ -246,6 +308,11 @@ namespace ATSAccessibility.Events {
 					if (SaidByItsOwnEvent(news)) continue;
 					int frame = Time.frameCount;
 					var entry = new Fresh { News = news, Frame = frame, Text = news.content, Pause = IsPause(news) };
+					// A frame some event has claimed: its news is part of that event's line.
+					if (_claimFrames.Contains(frame)) {
+						_claimed.Add(entry);
+						continue;
+					}
 					if (entry.Pause) {
 						// One moment, one line: the notice goes around the line that says the moment.
 						if (_pausable != null && _pausableFrame == frame) {

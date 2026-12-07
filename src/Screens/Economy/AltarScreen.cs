@@ -1,3 +1,4 @@
+using ATSAccessibility.Screens.Settlement;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -42,6 +43,12 @@ namespace ATSAccessibility.Screens.Economy {
 				Skip(b, panel);
 			} else {
 				Reader(b, panel).Skip(panel.hideButton, panel.moveButton).Read(panel.inactiveContent.transform);
+				// When it next has something to offer, which the game only marks on the reputation bar.
+				if (!GameMB.AltarService.HasActivePick())
+					b.Line("economy:altar:next", () => {
+						int reputation = StatusStop.NextAltarCharge();
+						return reputation > 0 ? Loc.T("economy.altar.next", new { reputation }) : Loc.T("economy.altar.none");
+					});
 			}
 			b.Move(panel.moveButton);
 			b.Close(panel.hideButton);

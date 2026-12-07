@@ -25,6 +25,7 @@
 	"common.key.shift": "Shift",
 	"common.key.alt": "Alt",
 	"common.key.none": "none",
+	"common.key.QuestionMark": "Question mark",
 	"common.key.Enter": "Enter",
 	"common.key.NumpadEnter": "Numpad Enter",
 	"common.key.Escape": "Escape",

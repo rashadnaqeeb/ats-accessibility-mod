@@ -22,7 +22,7 @@ namespace ATSAccessibility.Screens.Mod {
 				Reset();
 			} else if (CanOpen) {
 				_open = true;
-				_keys = HelpScreen.Live ?? KeyHelp.Capture(); // over F12's help: the screen under that
+				_keys = HelpScreen.Live ?? KeyHelp.Capture(); // over the key help: the screen under that
 			}
 			HelpScreen.CloseHelp();
 		}

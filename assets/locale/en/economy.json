@@ -18,6 +18,8 @@
 	"economy.blackmarket.rerolled": "Rerolled: {offers}",
 	"_economy.altar.spend": "Name of the list of citadel resources (Food Stockpiles, Machinery, Artifacts) the altar may take as payment.",
 	"economy.altar.spend": "May be spent",
+	"economy.altar.next": "Next activation at {reputation} reputation.",
+	"economy.altar.none": "No more activations available this run.",
 	"economy.altar.unknown_species": "Unknown species",
 	"_economy.altar.blood_off": "{name} is the game's switch, Pay with Blood.",
 	"economy.altar.blood_off": "{name} is off",

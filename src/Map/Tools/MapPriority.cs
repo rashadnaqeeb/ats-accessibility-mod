@@ -93,7 +93,7 @@ namespace ATSAccessibility.Map.Tools {
 				: Loc.T("maptools.priority.set", new { value = level }));
 		}
 
-		private static string Format(int value) {
+		internal static string Format(int value) {
 			if (value == Lowest) return Loc.T("maptools.priority.lowest");
 			if (value == Highest) return Loc.T("maptools.priority.highest");
 			if (value == 0) return Loc.T("maptools.priority.default");

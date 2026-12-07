@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using ATSAccessibility.Map.Tools;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -142,7 +143,8 @@ namespace ATSAccessibility.Screens.Common {
 						() => { if (!Press.Left(slot.button)) ControlNodes.Refuse(); },
 						() => Free(slot) > 0 && Press.CanReceive(slot.button), pressWhenDisabled: true);
 					node.OnDetails = Details.Of(() => slot.race);
-					b.AddItem(ControlNodes.Id(slot.button), node);
+					b.AddItem(ControlNodes.Id(slot.button),
+						node.WithValue(() => WorkerKeys.SpecialtyOf(slot.race, slot.building), live: false));
 				});
 			// The rings' extra buttons are pictures.
 			if (menu is RacesMenu races) reader.Use(races.removalButton, ControlNodes.Button(races.removalButton, () => Loc.T("common.pick.remove")));

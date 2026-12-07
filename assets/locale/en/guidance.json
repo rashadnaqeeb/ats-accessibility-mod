@@ -22,6 +22,7 @@
 	"guidance.tutorial.hint.camera": "With the keyboard: move the map cursor with the arrow keys.",
 	"guidance.tutorial.hint.blueprint": "With the keyboard: press Tab until Waiting for you, then Enter on Blueprints.",
 	"guidance.tutorial.hint.time": "With the keyboard: press Alt+Space, or Space on the map.",
+	"guidance.tutorial.hint.reputation": "With the keyboard: press S on the map, or Alt+S anywhere, to hear reputation and impatience.",
 	"guidance.tutorial.hint.build": "With the keyboard: after this message, press Tab for Build, type the building's name and press Enter, then choose a place with the arrow keys and press Enter.",
 	"guidance.tutorial.hint.engines": "With the keyboard: the workshop's panel is open. Press Tab until Rain Engine, then Enter on Connect pipes.",
 	"guidance.tutorial.hint.capital": "With the keyboard: press Tab until Windows, then Enter on Smoldering City.",

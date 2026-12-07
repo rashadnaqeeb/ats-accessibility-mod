@@ -29,7 +29,6 @@
   "events.setting.reputation": "聲望變化",
   "events.setting.blueprint_pick": "藍圖可用",
   "events.setting.cornerstone_pick": "基石可用",
-  "events.setting.good_discovered": "發現物資",
   "events.setting.alerts": "遊戲警報",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}:{detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "敵意降至等級 {level}",
   "events.plague.ended": "瘟疫結束",
   "events.reputation.gained": "獲得聲望:{amount}",
-  "events.good.discovered": "發現新物資:{good}",
   "events.history.no_place": "無位置"
 }

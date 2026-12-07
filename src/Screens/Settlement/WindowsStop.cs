@@ -69,9 +69,11 @@ namespace ATSAccessibility.Screens.Settlement {
 				b.Button(routes.button, () => Loc.T("settlement.windows.routes"))
 					// The two counters on the button: routes to collect and routes that can start.
 					.With(Counter(routes.toCollectCounter, "settlement.windows.routes.collect"))
-					.With(Counter(routes.toStartCounter, "settlement.windows.routes.start"));
+					.With(Counter(routes.toStartCounter, "settlement.windows.routes.start"))
+					.WithRefusal(routes.GetTooltipDesc);
 			else if (element.TryGetComponent(out ConsumptionPopupButton consumption))
-				b.Button(consumption.button, () => Loc.T("settlement.windows.consumption"));
+				b.Button(consumption.button, () => Loc.T("settlement.windows.consumption"))
+					.WithRefusal(() => consumption.IsUnlocked() ? null : consumption.GetTooltipDesc());
 			else if (element.TryGetComponent(out PaymentsPopupButton payments))
 				b.Button(payments.button, () => Loc.T("settlement.windows.payments"))
 					.WithValue(() => GameMB.StateService.Effects.payments.Count.ToString(), live: false);

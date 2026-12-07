@@ -171,6 +171,7 @@ namespace ATSAccessibility.Screens.Economy {
 			var node = b.Button(slot.button, () => Spoken.Effect(slot.model))
 				.WithValue(() => slot.state.sold ? Loc.T("economy.trader.sold") : slot.price.text)
 				.WithValue(() => GraphBuilderControls.Shown(slot.discountText) ? Loc.T("economy.trader.discount", new { percent = slot.discountText.text }) : null)
+				.With(GraphNodes.TooltipPart(() => slot.model.Description))
 				.WithDetails(Details.Of(() => slot.model));
 			var press = node.OnActivate;
 			node.OnActivate = () => {

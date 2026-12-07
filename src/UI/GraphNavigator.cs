@@ -164,7 +164,9 @@ namespace ATSAccessibility.UI {
 		private void SearchBackspace() {
 			_lastSearchKey = UnityEngine.Time.unscaledTime;
 			if (!_search.Backspace()) {
-				ClearSearch(announce: true);
+				// The buffer is already empty here, so the search is ended and said over explicitly.
+				ClearSearch(announce: false);
+				Speak(Loc.T("common.search.cleared"), interrupt: true);
 				return;
 			}
 			// Letters that matched nothing are still typed: say so again, focus stays on the hit.
@@ -619,6 +621,9 @@ namespace ATSAccessibility.UI {
 		/// and no category below UI fires on them (<see cref="InputManager.TypesCharacter"/>).</summary>
 		public bool TypeaheadLive => Screen != null && !Screen.CapturesRawInput && Screen.AllowsTypeahead
 			&& FocusMode.Active && _graph?.CurrentNode != null;
+
+		/// <summary>A type-ahead search is under way: the next typed character belongs to it.</summary>
+		public bool Searching => _search.IsSearchActive || _search.HasBuffer;
 
 		public override void TickTypeahead() {
 			// The keys belong to someone else (a game text field, a mod text entry, a raw-capture

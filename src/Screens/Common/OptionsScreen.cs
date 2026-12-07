@@ -72,7 +72,7 @@ namespace ATSAccessibility.Screens.Common {
 					b.Button(slot.button, () => Loc.T("common.options.shortcut.key", args)).WithValue(() => slot.currentKeyText.text);
 					b.EndRow();
 				})
-				.On<HaulersPrioritySlot>(slot => b.Stepper(() => slot.label.text, () => slot.input.text, slot.minusButton, slot.plusButton))
+				.On<HaulersPrioritySlot>(slot => b.Add(slot.input, () => BuildingsService.StorageLayout.Priority(slot)))
 				.On<AllowedFuelToggle>(slot => b.Toggle(slot.toggle, () => slot.label.text))
 				.On<OptionsGenderPicker>(picker => {
 					foreach (var slot in picker.slots) Gender(b, slot);

@@ -35,7 +35,7 @@ namespace ATSAccessibility.Screens.Choices {
 		public override object InitialFocusStop => "orders";
 
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
-			b.Windows<OrdersPopupButton>(popup);
+			b.Windows<SimpleOrdersPopupButton>(popup);
 
 			b.BeginStop("orders");
 			foreach (var slot in popup.slots)

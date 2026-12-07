@@ -26,7 +26,9 @@ namespace ATSAccessibility.Screens.Choices {
 			var parts = new List<string>();
 			foreach (var slot in slots)
 				if (GraphBuilderControls.Shown(slot) && slot.logic != null)
-					parts.Add(OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)));
+					// The marker on an objective the settlement cannot meet yet (a building it lacks).
+					parts.Add(Spoken.Join(OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)),
+						GraphBuilderControls.Shown(slot.warningMarker) ? OrderObjectiveRenderer.Warning(slot.logic) : null));
 			return Spoken.Join(parts);
 		}
 

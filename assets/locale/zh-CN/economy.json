@@ -5,6 +5,8 @@
   "economy.blackmarket.deal.bad": "不划算",
   "economy.blackmarket.bought_credit": "已赊账购买 {good}",
   "economy.blackmarket.rerolled": "已重掷。{offers}",
+  "economy.altar.next": "下次激活需在声望 {reputation}。",
+  "economy.altar.none": "本局不再有可用激活次数。",
   "economy.altar.skipped": "已跳过",
   "economy.forge.name": "名称",
   "economy.forge.random_name": "随机名称",

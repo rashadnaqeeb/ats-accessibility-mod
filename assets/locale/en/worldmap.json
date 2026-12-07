@@ -72,6 +72,7 @@
 	"_worldmap.embark.unknown_species": "Villagers of a caravan whose species the game does not show yet.",
 	"worldmap.embark.unknown_species": "{count} unknown species",
 	"worldmap.embark.points": "Embark points",
+	"worldmap.embark.bonus_limit": "No more than {count} bonuses",
 	"worldmap.embark.bonus_points": "Bonus points",
 	"worldmap.embark.cost": "{count} points",
 	"worldmap.embark.cost_one": "{count} point",

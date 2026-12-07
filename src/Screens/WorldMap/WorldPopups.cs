@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using ATSAccessibility.Screens.Meta;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -196,7 +197,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.AddItem(ControlId.Referenced(effect, "worldmap:seasonal:" + effect.name),
 					ControlNodes.Toggle(slot.button, () => popup.IsPicked(effect), () => slot.nameText.text)
 						// The colour of the slot's frame.
-						.WithValue(() => Meta.MetaParts.Polarity(MB.Settings.GetSeasonalEffect(effect.name).IsPositive))
+						.WithValue(() => MetaParts.Polarity(MB.Settings.GetSeasonalEffect(effect.name).IsPositive), live: false)
 						.WithDetails(Details.Of(() => MB.Settings.GetSeasonalEffect(effect.name))));
 			}
 

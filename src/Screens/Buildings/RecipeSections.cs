@@ -73,6 +73,14 @@ namespace ATSAccessibility.Screens.Buildings {
 			var head = ControlNodes.Toggle(slot.toggleButton, () => slot.toggleCheckmark.activeSelf, () => slot.nameText.text);
 			// The recipe as this building runs it: the time and amount with the building's bonuses.
 			head.OnDetails = Details.Of(() => new RecipeDetails(slot.recipeModel, slot.building));
+			// The numbers the slot shows beside the switch. Read on arrival only: they have lines of
+			// their own inside the recipe.
+			var limit = (slot as WorkshopRecipeSlot)?.limitPanel ?? (BaseRecipeLimitPanel)(slot as BlightPostRecipeSlot)?.limitPanel;
+			if (limit != null)
+				head.WithValue(() => !GraphBuilderControls.Shown(limit) || limit.Limit <= 0 ? null
+					: Loc.T(limit.IsLimitLocal ? "buildings.recipe.limited" : "buildings.recipe.limited_shared", new { limit = limit.Limit }), live: false);
+			if (slot is MineRecipeSlot mine)
+				head.WithValue(() => BuildingNodes.Fact(Loc.T("buildings.recipe.charges"), mine.progressText.text), live: false);
 			b.BeginGroup(BuildingNodes.Id(slot.recipeState, "recipe"), head);
 		}
 

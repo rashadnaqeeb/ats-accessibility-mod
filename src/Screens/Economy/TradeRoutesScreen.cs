@@ -3,6 +3,7 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
 using Eremite.Model.State;
@@ -84,6 +85,7 @@ namespace ATSAccessibility.Screens.Economy {
 				return live == null || Finished(live) ? sale : Loc.T("economy.routes.active", new { sale, time = live.counter.text });
 			});
 			node.WithValue(() => Finished(Find(popup, state)) ? Loc.T("economy.routes.finished") : null)
+				.WithValue(() => TradeRouteTexts.TownName(state.townName, state.hasStaticName), live: false)
 				.WithDetails(Details.OfControl(slot));
 			node.LandGroup = "routes"; // after collecting one, focus goes to the next
 			if (Finished(slot))
