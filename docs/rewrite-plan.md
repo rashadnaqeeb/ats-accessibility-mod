@@ -188,3 +188,7 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - `docs/coverage.md` lists every game view with its owner thread and state. Keep it current at each merge.
 - For the owner, at the wave 2 milestone (question tool): real typing into a text field, holding Enter on a hold button and Shift with steppers cannot be tested in the rig; type-ahead can land on Quit when a typed word is not in the current stop ("credits" matches "it" in Quit), and Enter then quits with no confirmation.
 - Wave 3 pilots started 2026-12-07: S1 and S4 (ids below when launched).
+  - S1 Building panels, Fable, branch `rewrite-s1`: `mcp:launch:9ab04ca691acb3689427d94b95003517fa3b6c22e0d84a16aca041164039649f`. Sends the split of panel subclasses between S1, S6, S7 and S2 early.
+  - S4 Choice popups, Fable, branch `rewrite-s4`: `mcp:launch:e7ca51160d16015802e12c69a54f7a199be8ebd8e9d0f959036369229dbb72a2`.
+- K3 second merge 2026-12-07: world map on Q, W, E, Z, X, C and numpad, no arrows; shared `HexGeometry` with tests; details through `Details.Open` on both maps. No key collisions (W and X were unbound; S, A, D free). Added by K3: K speaks the way to the capital as Civ's Shift+S, a "Long compass directions" setting. K3 settled; message it for map core fixes.
+- T1 smoke test of merged `rewrite` requested (K1, K2, K3 together).
