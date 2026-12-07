@@ -102,6 +102,11 @@ namespace ATSAccessibility.Screens {
 		/// to the unfocused map, not to the HUD control that opened it.</summary>
 		public virtual bool IsPlayerWindow => false;
 
+		/// <summary>A window of the mod's own that takes over the screen (the mod menu, settings, the
+		/// scanner's category editor). Opening and closing one plays the game's popup sounds. Not for a
+		/// screen over a game view, where the game plays its own, nor for a reader, prompt or option list.</summary>
+		public virtual bool IsModWindow => false;
+
 		public virtual void OnPush() { }
 
 		public virtual void OnFocus() {

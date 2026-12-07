@@ -65,6 +65,7 @@ namespace ATSAccessibility.Screens.Mod {
 		public static void Open(Screen host, BindingSetting setting, bool add) => host?.PushChild(new KeyCaptureScreen(setting, add));
 
 		public override string Key => "mod.keycapture";
+		public override bool IsModWindow => false; // a prompt, not a window
 		public override string ScreenName => Loc.T("mod.rebind.prompt", new { action = _setting.Action.DisplayLabel });
 
 		// Standing down this way, and not by capturing raw input, keeps the game from seeing the key.
