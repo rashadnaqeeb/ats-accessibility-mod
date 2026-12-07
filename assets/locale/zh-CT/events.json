@@ -1,6 +1,6 @@
 {
   "events.settings": "遊戲事件",
-  "events.setting.enabled": "播報",
+  "events.setting.enabled": "報讀",
   "events.group.time": "時間",
   "events.group.progress": "進度",
   "events.group.game": "遊戲的警報和消息",
@@ -14,7 +14,7 @@
   "events.setting.trader_departed": "商人已離開",
   "events.setting.expedition": "遠征隊已出發",
   "events.setting.glade": "發現林間空地",
-  "events.setting.glade.contents": "播報林間空地的所有內容",
+  "events.setting.glade.contents": "報讀林間空地的所有內容",
   "events.setting.relic_resolved": "林間空地事件已解決",
   "events.setting.relic_threat": "林間空地事件惡化",
   "events.setting.reward_chase": "寶藏雄鹿",
@@ -92,9 +92,9 @@
   "events.alerts.standing": "警報：{list}",
   "events.history": "事件",
   "events.history.no_place": "沒有位置",
-  "events.bind.buffer.prev": "上一類瀏覽紀錄",
-  "events.bind.buffer.next": "下一類瀏覽紀錄",
-  "events.bind.line.prev": "瀏覽紀錄的上一則",
-  "events.bind.line.next": "瀏覽紀錄的下一則",
+  "events.bind.buffer.prev": "上一類回顧紀錄",
+  "events.bind.buffer.next": "下一類回顧紀錄",
+  "events.bind.line.prev": "回顧紀錄的上一則",
+  "events.bind.line.next": "回顧紀錄的下一則",
   "events.bind.jump": "將游標移到事件位置"
 }

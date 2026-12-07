@@ -44,7 +44,7 @@
   "worldmap.embark.deed": "功績：{name}",
   "worldmap.embark.caravan": "商隊 {number}",
   "worldmap.embark.caravan_locked": "商隊，已鎖定",
-  "worldmap.embark.unknown_species": "{count}名未知種族",
+  "worldmap.embark.unknown_species": "{count}個未知種族",
   "worldmap.embark.bonus_limit": {
     "other": "最多{count}項加成"
   },

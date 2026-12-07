@@ -26,7 +26,7 @@
   "scanner.custom.deleted": "類別已刪除",
   "scanner.settings": "掃描器",
   "scanner.settings.auto_move": "游標隨掃描器項目移動",
-  "scanner.settings.coordinates": "掃描器播報座標",
+  "scanner.settings.coordinates": "掃描器報讀座標",
   "scanner.settings.compass": "掃描器只用單一方位",
   "scanner.settings.beep": "掃描器播放方向提示音",
   "scanner.settings.beep_range": "提示音消失的距離",
