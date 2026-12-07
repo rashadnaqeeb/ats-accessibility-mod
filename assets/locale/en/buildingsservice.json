@@ -11,7 +11,7 @@
 	"buildingsservice.service.free": "Uses no goods",
 	"buildingsservice.service.species": "Wanted by: {species}",
 	"buildingsservice.effect.active": "active",
-	"buildingsservice.effect.workers": "requires {workers} workers",
+	"buildingsservice.effect.workers": "workers required: {workers}",
 	"buildingsservice.poro.effect": "from {percent}",
 	"buildingsservice.poro.feed": "{goods} to reach {percent}",
 	"buildingsservice.poro.change": "Change good",
@@ -22,5 +22,5 @@
 	"buildingsservice.goods.tracked": "tracked",
 	"buildingsservice.view.clear": "Clear search",
 	"buildingsservice.effect.inactive": "inactive",
-	"buildingsservice.shrine.used": "used: {count}"
+	"buildingsservice.shrine.used": "total uses: {count}"
 }

@@ -117,7 +117,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		// Space on the search box reads the game's explanation of the part it searches.
 		private static void Search(GraphBuilder b, TMP_InputField field, Component clear, Component part) {
-			b.TextField(field).WithDetails(ServiceLayouts.Help(part));
+			// Named by its placeholder, which the field hides once there is text in it.
+			b.TextField(field, () => (field.placeholder as TMP_Text)?.text).WithDetails(ServiceLayouts.Help(part));
 			b.Button(clear, () => Loc.T("buildingsservice.view.clear")).WithResult(() => Loc.T("common.search.cleared"));
 		}
 
