@@ -44,7 +44,7 @@
   "worldmap.embark.deed": "วีรกรรม: {name}",
   "worldmap.embark.caravan": "คาราวาน {number}",
   "worldmap.embark.caravan_locked": "คาราวานที่ล็อก",
-  "worldmap.embark.unknown_species": "ไม่ทราบเผ่าพันธุ์ {count} กลุ่ม",
+  "worldmap.embark.unknown_species": "ไม่ทราบ {count} เผ่าพันธุ์",
   "worldmap.embark.bonus_limit": {
     "other": "โบนัสได้ไม่เกิน {count} อย่าง"
   },
@@ -64,6 +64,6 @@
   "worldmap.cycleend.new": "วัฏจักรใหม่, {cycle}",
   "worldmap.cycleend.exp": "ประสบการณ์: {exp} จาก {target}",
   "worldmap.resupply.owed": "รางวัลที่เลือกได้: {count}",
-  "worldmap.resupply.picked_more": "เลือกแล้ว: {name} เลือกได้อีก {count}",
+  "worldmap.resupply.picked_more": "เลือกแล้ว: {name}, เลือกได้อีก {count}",
   "worldmap.modifierpick.kind": "ชนิด"
 }

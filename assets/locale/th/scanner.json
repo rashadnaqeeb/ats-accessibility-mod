@@ -60,8 +60,8 @@
   },
   "scanner.settlement.glades.markers": "จุดที่ทำเครื่องหมาย",
   "scanner.settlement.glade.small": "ลานป่าเล็ก",
-  "scanner.settlement.glade.unknown": "ลานป่าไม่รู้จัก",
-  "scanner.settlement.glades.highlighted": "ตำแหน่งที่เปิดเผย",
+  "scanner.settlement.glade.unknown": "ลานป่าที่ไม่รู้จัก",
+  "scanner.settlement.glades.highlighted": "ตำแหน่งที่เผยแล้ว",
   "scanner.settlement.glades.seal": "ลานป่าที่อาจมีผนึก",
   "scanner.settlement.glade.deep": {
     "other": "{glade}, ต้นไม้ขวาง {count} ต้น"
