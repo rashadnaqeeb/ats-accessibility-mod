@@ -1,0 +1,233 @@
+# Writing a screen
+
+For a thread that makes one of the game's views readable. Read `docs/rewrite-end-state.md` first. This page says which pieces to use and how.
+
+## The idea
+
+- A screen is a class that says three things: when it is showing, what it contains, and how Escape leaves it.
+- "What it contains" is declared fresh from the live game view every time the mod needs it (several times a second). Declare nodes; keep nothing. Every label and value is a closure that reads the game at the moment of speaking.
+- Every action presses or sets the game's own live control. A screen never calls the service a button would have called.
+- Focus follows the game object a node was made from, so when the game rebuilds a list under the player, focus stays on the same thing.
+
+## Before you write
+
+1. Open the game's view class in `~/ats-rig/game-source` and read it: its fields, what `Show` or `SetUp` does, what each button's listener does.
+2. Ask the tester for a `/gui` dump of the live view if the layout matters (which texts sit beside which control, what is hidden). See "Asking the tester".
+3. Decide the stops: each part of the view a sighted player sees as one block is one Tab stop.
+
+## A popup
+
+The game has 66 popup classes, all subclasses of `Popup`. A popup is covered by registering a `PopupScreen<T>` for its class. A popup with no screen registered is not read, and while it is on top every mod screen under it stands aside, so the game keeps its own keys there.
+
+### A message with buttons: one line
+
+If the popup is only texts and plain controls, register the base class as it is, from your area's `<Area>Registration.RegisterScreens`:
+
+`ScreenManager.Register(new PopupScreen<DLCLandingPopup>(title: p => p.headerText));`
+
+It reads the popup's shown texts as lines and its shown controls as nodes, in the order the popup holds them. The options:
+
+- `title`: the popup's own title text. It is spoken as the screen's name when the popup opens, and focus lands on the first thing under it.
+- `titleKey`: a string of yours to use as the name, when the popup shows no title.
+- `close`: the control Escape presses, when the default is wrong (see "Escape").
+- `content`: the object to read, when the popup's content object also holds things that are not the popup's own.
+
+Use this only when what it reads is what a sighted player understands from the popup. Look at the `/graph` dump: if a slot reads as a bare number, or an icon's meaning is lost, write a subclass.
+
+### Anything else: a short subclass
+
+```csharp
+public sealed class NewcomersScreen: PopupScreen<NewcomersPopup> {
+	public NewcomersScreen() : base(titleKey: "choices.newcomers.title", close: p => p.hideButton) { }
+
+	protected override void Build(GraphBuilder b, NewcomersPopup popup) {
+		b.BeginStop("groups");
+		foreach (var slot in popup.slots) {
+			if (!GraphBuilderControls.Shown(slot)) continue;
+			b.Button(slot.button, () => Describe(slot));
+		}
+		b.BeginStop("buttons");
+		b.Button(popup.hideButton);
+	}
+}
+```
+
+- `Build` gets the live popup. Declare from it, top to bottom.
+- The base class finds the popup in the game's popup list, makes the screen active while the popup is shown, puts it at the right height in the stack when popups are stacked, and removes it when the popup closes. You write none of that.
+- You can mix: declare the special parts yourself and let a reader do the rest (see "Reading a part of a view").
+
+## A view that is not a popup
+
+Building panels, the embark view, tooltips that take over, the key binding prompt: use `ViewScreen<T>` with the game's view class.
+
+```csharp
+public sealed class HearthScreen: ViewScreen<HearthPanel> {
+	protected override HearthPanel Locate() => PreviewPanel.currentPreview as HearthPanel;
+	protected override bool IsShown(HearthPanel panel) => panel.IsActive();
+	protected override void Build(GraphBuilder b, HearthPanel panel) { ... }
+}
+```
+
+- `IsShown`: how the game itself knows the view is up (an active content object, a private `shown` flag). Required.
+- `Locate`: where the view object is. The default searches the scene for the one instance, at most twice a second while it is missing. Override it when the game already holds a reference (a static, a field of a controller, a child of a popup), which is nearly always.
+- `Layer`: `Layers.Panel` by default. Use `Layers.Overlay` for something the game shows over popups.
+
+## Declaring content
+
+`GraphBuilder` builds the screen. The extension methods in `ATSAccessibility.UI.Controls` add one live control per line.
+
+### Stops, lists, names
+
+- `b.BeginStop("name")`: start a Tab stop. Everything added until the next `BeginStop` belongs to it. Up and Down move inside a stop; Tab moves between stops.
+- `b.PushContext(label, Loc.T("common.role.list"))` ... `b.PopContext()`: names a block. The name is spoken once, when focus enters it.
+- `b.StartRow()` ... `b.EndRow()`: controls side by side, moved through with Left and Right.
+- `b.SetStart(id)`: where focus lands first (for example the picked tab).
+- `b.BeginGroup(id, GraphNodes.Group(label))` ... `b.EndGroup()`: a tree section that Right expands and Left collapses.
+- Tables: `GraphSheet` (see its class comment). Use it when rows have columns the player compares.
+
+### One control, one line
+
+Each of these skips a control that is null or that the game is not showing, so list every control the view has. Each returns the node for adjusting in the same line.
+
+- `b.Button(control)`: Unity `Button`, the game's `ButtonAdv` and `MultiButton`, `AmountButton`, anything with a click handler. Enter is the left click. Backspace is the right click when the control is a `MultiButton` with a right listener.
+- `b.HoldButton(chargedButton)`: a `ChargedButton`, which the game makes the player hold down. Enter must be held too.
+- `b.Toggle(toggle)`: Unity `Toggle`, the game's `ToggleButton`, `ToggleMultiButton` and `MasterToggle` (on, off or mixed).
+- `b.Toggle(button, () => isOn)`: a plain button the view treats as a switch.
+- `b.Slider(slider)`: Plus and Minus step it, Shift for a large step; Left and Right too, outside a table. Pass `value:` when the game shows the number its own way.
+- `b.Stepper(label, value, minusButton, plusButton)`: a number between a minus and a plus button. Plus and Minus click the game's buttons.
+- `b.Dropdown(dropdown)`: Enter opens the options as a list starting on the current one.
+- `b.TextField(inputField)`: Enter starts typing in the game's own field (see "Typing").
+- `b.Tab(tabsButton)`, `b.Tab(animatedTab, panel)`, `b.Tab(button, () => picked)`: tabs and category buttons.
+- `b.Text(tmpText)`: a line of the game's text. Skipped while hidden or empty.
+- `b.Line("key", () => text)`: a line you compose from the game's models and your strings.
+
+The second argument of most is `label`: a closure giving the name. Leave it out and the control is named as on screen: the text inside it, else the text beside it in its row, else a text field's placeholder, else its tooltip's name. Pass it when that is wrong or when the name should say more: `b.Button(slot.button, () => slot.nameText.text)`.
+
+Adjusting a node, chained after any of the above:
+
+- `.WithValue(() => text)`: a live value spoken after the name ("Change Profile, Default"). A value that changes while focused is spoken.
+- `.WithDetails(Details.Of(model))`: what Space reads (see "Details").
+- `.WithRightClick(control)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
+- `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
+
+A node that is not over one control: build it with `GraphNodes` (`Button`, `Toggle`, `ChoiceOption`, `Text`, `Heading`) and add it with `b.AddItem(id, node)`. Its actions must still press game controls (`Press.Left`, `Set`).
+
+### Identity
+
+- The one-line methods give each node the identity of its control: focus follows the control object.
+- For `b.AddItem`, use `ControlId.Referenced(gameObjectOrModel, "area:kind:" + stableKey)` when a game object stands behind the node, and `ControlId.Structural("area:name")` when none does.
+- Never key by list position when rows can come and go: the next row would silently take over the focus. Key by the row's object.
+
+### Reading a part of a view
+
+`ViewReader` declares everything shown under one object: texts as lines, known controls as their nodes, a control's name text spoken with the control and not again. It is how the one-line popup screen works, and a subclass can use it for the plain part of a view:
+
+```csharp
+Reader(b, popup)                       // in a PopupScreen; or new ViewReader(b)
+	.Skip(popup.closeButton)           // declared elsewhere, or not wanted
+	.On<GoodSlot>(slot => b.Button(slot.button, () => Describe(slot)))   // a slot class: you declare it
+	.Use(popup.speedSlider, ControlNodes.Slider(popup.speedSlider, null, () => popup.speedText.text))
+	.Read(popup.listParent);
+```
+
+- `On<T>` is the important one: when the reader meets an object with the game component `T`, it calls you and does not read inside. Give every slot class a handler.
+- It reads only the object you hand it. Do not point it at a canvas or a HUD.
+- It leaves out: hidden and transparent objects, switched-off canvases, progress bars, scrollbars, and buttons nothing names.
+
+## Pressing and setting
+
+All in `ATSAccessibility.UI.Controls`. The one-line methods already use them; you need them only for a node you build yourself.
+
+- `Press.Left(control)`, `Press.Right(control)`: a real pointer click through Unity's event system. Returns false when the control could not be used; then call `ControlNodes.Refuse()`, which says "Unavailable".
+- `Press.CanPress(control)`: shown, enabled, not blocked from above (the tutorial's locks), and its own gate open. Use it as a node's `enabled`.
+- `Press.Hold(chargedButton)`: for hold-to-confirm buttons.
+- `Set.Slider`, `Set.SliderStep`, `Set.Dropdown`, `Set.Toggle`, `Set.Text`: write through the Unity control so the game's listeners run.
+
+Facts about the game's controls that decide what works:
+
+- `ButtonAdv` does not fire `Button.onClick` and ignores `interactable`: it asks its own `CanInteract`. A refusing one is still clicked, so its failed-click sound plays.
+- Some views lock a button by disabling the `Button` component, not `interactable`. `Press.CanPress` covers both.
+- The game reads Shift and Ctrl itself at the moment of a click (`InputService.IsTriggering(InputModifierMore)`). The mod does not fake them. So Shift held while the mod clicks does what Shift and click does in that panel: ten at a time on a recipe limit, "apply everywhere" on a priority, "all workers" on a worker slot. Say so in your key help where it matters.
+- A search box acts when its edit ends, not per letter. An amount field acts per letter.
+- A dropdown may refuse a pick and put the old value back (a locked difficulty). The live value says what happened.
+- Two radial menus (`GoodsMenu`, hover to pick) have no control to click. If your area meets one, ask K1.
+
+## Typing
+
+`b.TextField(field)` is all a screen does. On Enter the game's own field gets the real keyboard focus and the mod's keys stand down:
+
+- The mod speaks "Editing name, text", then each typed or deleted run, the character under the caret when it moves, and the result when the edit ends.
+- Enter confirms and Escape puts the old text back: the field does both itself, and the game's listener decides what the text does.
+- A field of several lines has no confirming key; there Escape ends the edit and keeps the text.
+- A field the game focuses by itself (its "auto focus text boxes" option) is put down again at once. An edit always starts with the player's Enter.
+
+To test without a keyboard: Enter on the node, set the field's `text` by eval (the change is echoed), then call `DeactivateInputField()` on it.
+
+## Details
+
+Space or F1 reads the details of the focused node. The slot is `NodeVtable.OnDetails`; K2's `Details` class in `ATSAccessibility.UI.Tooltips` supplies what goes in it.
+
+- Every one-line control method sets `Details.OfControl(control)`: Space reads the game's own tooltip for that control. You get it without writing anything.
+- When the node stands for a thing the game has a model for, say so: `.WithDetails(Details.Of(slot.good))`, or `Details.Of(() => slot.model)` when the thing can be replaced under the node.
+- Plain text: `.WithDetails(Details.OfText(() => text))`.
+- Never speak details yourself from a key handler. One path for Space everywhere.
+
+## Escape
+
+A screen's Escape presses the view's own close control.
+
+- `PopupScreen` default: the button the game itself presses on Escape (the one carrying `BackableButton`), else the click catcher behind the popup when the game lets a click there close it.
+- Many popups' close buttons do more than hide (release a time lock, save). Calling `Hide()` skips that. If the default is not the right button, pass `close: p => p.closeButton`.
+- A popup the game does not let the player leave (`HomePopup`, the game result) should do nothing on Escape: return null from `CloseControl`.
+
+## Speech
+
+- Terse: the name, then the value. No role words ("button") and no positions; the player can turn both on. Do not write them into labels.
+- Pass the game's text through raw. The speech layer strips rich text and names icons. Never clean tags yourself.
+- Only speech that answers a key the player just pressed may interrupt (`Tts.Speak(text, interrupt: true)`): moving focus, the result of a command. Everything the game starts queues: a popup it opens by itself, a value changing under the focus, an event. `Tts.Speak` queues by default and the navigator follows this already; a screen rarely calls `Tts.Speak` at all.
+- State changes are spoken by the node: the value part is live, and an activation speaks the node's state line. Do not add your own "now on" speech.
+- A button that goes disabled because the player pressed it stays silent; you need do nothing.
+
+## Layers
+
+`Screen.Layer` decides which screen is on top. Use `Layers`:
+
+- `Layers.Base` (0): the scene itself. Main menu, settlement, world map.
+- `Layers.Panel` (10): panels docked on the scene.
+- `Layers.Popup` (100): popups. `PopupScreen` adds the popup's place in the game's own order.
+- `Layers.Overlay` (150): what the game shows over popups.
+- `Layers.Mod` (200): the mod's own menus.
+
+A popup or view screen is `Exclusive`: the keys of the scene under it are off while it is up.
+
+## Files, strings, keys
+
+- A screen: `src/Screens/<Area>/<Name>Screen.cs`, namespace `ATSAccessibility.Screens.<Area>`. Small screens of one family may share a file.
+- Register it in `src/Screens/<Area>/<Area>Registration.cs`, in `RegisterScreens`. One instance per screen.
+- Strings: `assets/locale/en/<area>.json`, keys starting with the area name. Speak them with `Loc.T("area.key", new { name })`. See `docs/strings.md`; run `python3 tools/strings/loc.py check` before committing.
+- Keys: the keys every menu shares exist already (arrows, Tab, Enter, Backspace, Space, Plus and Minus, Home and End, Escape, letters). A screen needs a key of its own only for something no control stands for. Register it in the same file's `RegisterInput` with `InputManager.Register("area.action", "area.bind.action", InputCategory.UI, handler).AddBinding(Key.X)`.
+- Everything a screen hooks must be undone when the module unloads. A screen that only declares content hooks nothing.
+
+## Checking your work
+
+- `dotnet build`, `dotnet test`, `python3 tools/strings/loc.py check`.
+- No field on the screen holds game state. A reference to the view object is fine; a copied list, count or text is not.
+- No call to a game service that a visible control would have made.
+- No English in code.
+- Controls the view hides are not declared (the one-line methods see to it; your own loops must check `GraphBuilderControls.Shown`).
+
+## Asking the tester
+
+Only the tester thread (T1) runs the game. Send it a request with `t3_thread_send`, mode `queue`. A request gives:
+
+- your branch and commit;
+- the game state needed (which save or scene, what must be open);
+- the steps as mod actions (`ui.down`, `ui.activate`, `ui.next`, `ui.back`) or real keys;
+- what should be heard, in quotes;
+- which `/graph` dumps you want. `/graph` prints the focused screen as it would be spoken, one line per node; it is the fastest way to see a whole screen.
+
+Batch several screens into one request. Ask for a `/gui?path=<ViewName>` dump first when you need the live layout. Things worth asking every time: the popup opened by the game itself is announced without cutting off speech; Escape closes it and focus returns where it was; a disabled control says "disabled" and refuses with "Unavailable"; nothing is read twice.
+
+## Asking for a change in the shared code
+
+`src/UI`, `src/UI/Controls`, `src/Screens/Screen.cs`, `ScreenManager.cs`, `ViewScreen.cs`, `PopupScreen.cs` belong to K1. If a control kind has no factory, a factory names a control wrongly for a whole class of rows, or the reader mishandles something, send K1 the view class and the dump rather than working around it in your area. A helper that only your area needs stays in your area.
