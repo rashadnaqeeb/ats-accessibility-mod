@@ -36,6 +36,8 @@ namespace ATSAccessibility.Screens.Guidance {
 		// When the player last answered a bubble (unscaled seconds): its button was pressed, or the
 		// bubble closed after showing it.
 		private static float _answeredAt = float.MinValue;
+		// The step whose bubble was answered: some steps make the game wait a while before the next.
+		private static TutorialPhase _answeredStep;
 		// The tutorial's phase as last seen, and when it changed and when a popup was last up
 		// (unscaled seconds).
 		private static TutorialPhase _phase;
@@ -101,7 +103,7 @@ namespace ATSAccessibility.Screens.Guidance {
 		public static bool Upcoming(TutorialTooltip tip) {
 			// The press is answered: the game moves on a frame or more later, when its tutorial
 			// controller notices, so the gap is covered until then.
-			if (Time.unscaledTime - _answeredAt < AnswerGrace) return true;
+			if (Time.unscaledTime - _answeredAt < AnswerGrace + PauseAfter(_answeredStep)) return true;
 			var next = StepFor(_phase);
 			if (next == null || !next.buttonEnabled) return false;
 			if (tip != null && tip.isShown && ReferenceEquals(tip.trigger, next)) return false; // it is here
@@ -113,6 +115,20 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		// How long after an answer the game may take to move to its next phase.
 		private const float AnswerGrace = 1f;
+
+		// What the game does between an answered step and the next one, where it does more than
+		// notice the answer (GameTutorialController): a set pause after "Press any key" in the
+		// second tutorial, the camera flying back after the farm and the blightrot texts.
+		private static float PauseAfter(TutorialPhase step) {
+			var config = MB.Settings != null ? MB.Settings.tutorialsConfig : null;
+			if (config == null) return 0f;
+			switch (step) {
+				case TutorialPhase.Tut2Input: return config.resolvePreDelay;
+				case TutorialPhase.Farm:
+				case TutorialPhase.BlightrotGrowth: return config.farmMovementDuration;
+				default: return 0f;
+			}
+		}
 
 		// The text the game shows on a phase: the trigger of a TutorialText in the scene.
 		private static TutorialTextTrigger StepFor(TutorialPhase phase) {
@@ -199,6 +215,7 @@ namespace ATSAccessibility.Screens.Guidance {
 				if (_spoken != null && _buttonSeen && !_answered) {
 					_answered = true;
 					_answeredAt = now;
+					_answeredStep = tip.trigger != null ? tip.trigger.showOn : TutorialPhase.None;
 				}
 				_spoken = null;
 				_left = null;
@@ -213,6 +230,7 @@ namespace ATSAccessibility.Screens.Guidance {
 				else if (_buttonSeen && !_answered) {
 					_answered = true;
 					_answeredAt = now;
+					_answeredStep = tip.trigger != null ? tip.trigger.showOn : TutorialPhase.None;
 				}
 				return;
 			}

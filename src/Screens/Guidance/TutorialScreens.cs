@@ -43,10 +43,10 @@ namespace ATSAccessibility.Screens.Guidance {
 		// place to ask.
 		protected override TutorialTooltip Resolve() => TutorialGuide.Tip;
 
-		// Not at "Press any key to start": that bubble has a button too, but any key will do
-		// (TutorialStartScreen).
+		// Not while "Press any key to start" is up: that bubble has a button too, but any key will
+		// do (TutorialStartScreen). Once it is answered, the gap to the first text is covered.
 		protected override bool IsShown(TutorialTooltip tip)
-			=> !TutorialGuide.AwaitsAnyKey && (TutorialGuide.Waiting(tip) || TutorialGuide.Upcoming(tip));
+			=> !(TutorialGuide.AwaitsAnyKey && TutorialGuide.Shown(tip)) && (TutorialGuide.Waiting(tip) || TutorialGuide.Upcoming(tip));
 
 		protected override void Build(GraphBuilder b, TutorialTooltip tip) {
 			// No text line in the gap before the next text shows.
