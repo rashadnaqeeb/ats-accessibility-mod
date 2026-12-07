@@ -7,6 +7,7 @@ What the game does by itself is announced by one dispatcher, with a switch per e
 - An event is spoken queued. It never cuts off what is being said.
 - Events that happen together are said together: identical ones as one line with a count ("Glade revealed x3"), urgent ones first (a villager lost, the hearth out).
 - Wherever the game has its own words, those are spoken: its alerts, its news, its names of seasons, glades, buildings and goods.
+- One moment, one line. Where the game publishes news of something an event also says, only one of the two is spoken. When the game pauses itself (its autopause options), its "paused" notice is wrapped around the line that says why, and is no line of its own.
 - Nothing is announced in the first two seconds after a settlement loads. The alerts already standing on the HUD at that moment are then said as one line, "Alerts: ...".
 - Each event has a switch under "Game events" in the mod settings (Ctrl+M), grouped by topic. All are on at first except "Villagers arrived" and "Blight cyst spawned".
 
@@ -35,7 +36,7 @@ Settlement, by settings group:
 - Progress: reputation; blueprint available; cornerstone available; new good discovered.
 - The game's alerts and news: the two lists on the game's HUD, passed through.
 
-World map: the cycle's calendar changing.
+World map: a new cycle; the cycle's calendar changing; after a won Queen's Hand trial, the game's banner telling the player to enter the Citadel. Both say the world map's own cycle line (`WorldReadouts.Cycle()`).
 
 Not events, because a screen says them: game won or lost (the result popup), every popup the game opens by itself.
 
@@ -64,7 +65,7 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - `e.On(observable, handler)`: subscribe to one of the game's observables. The subscription ends with the settlement and with the module. Never subscribe yourself.
 - `e.Every(seconds, poll)`: look at the game on a timer, for what it has no observable for. Real seconds, running while the game is paused. Remember what you saw in a local variable of the hook, and treat the first look as a baseline.
 - `e.Defer(action)`: run once on the next frame, when the game has finished what it was doing.
-- `e.Say(text, place, detail)`: announce. `text` is already localized: the game's text, or `Loc.T` of your string. `place` is a `Vector2Int` field the history can jump to. `detail` goes to the history only.
+- `e.Say(text, place, detail)`: announce. It answers the line while it waits to be spoken, or null when it was dropped. `text` is already localized: the game's text, or `Loc.T` of your string. `place` is a `Vector2Int` field the history can jump to. `detail` goes to the history only.
 - `e.Keep(...)` keeps a line without speaking it; `e.SayUnkept(text)` speaks without keeping; `e.SayAs(otherEvent, ...)` speaks under another event's switch.
 - `e.Starting` is true in the first two seconds, when `Say` is silent. Pass `evenAtStart: true` only for something the player must hear even then.
 
@@ -76,7 +77,9 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - If the game also raises an alert or publishes news for your event, the player would hear it twice. Tell E1, who pairs them in `GameFeeds`:
   - an alert: the event calls `GameFeeds.Said(itsEvent)` when it speaks and is named in `OwnerOf`; the alert is then left out, or spoken under the event's switch when the event has not spoken (a save loaded in that state);
   - news the game publishes just before raising the event: the handler takes it with `GameFeeds.TakeNewsOfThisFrame()` and says the game's text itself;
-  - news the game publishes at another moment: `SaidByItsOwnEvent`.
+  - news the game publishes at another moment: `SaidByItsOwnEvent`;
+  - a moment the game may autopause at: pass the line to `GameFeeds.MayPause(e.Say(...))`, and the game's "paused" news goes around it;
+  - an event that is only worth saying when the game published no news of it: `GameFeeds.LastNewsFrame` and `LastNewsAt` (see the glade event threat and the blight cyst).
 - A hook that throws while subscribing loses only its own event, and is logged. A handler that throws is logged once.
 - State lives in the hook's local variables, so it starts fresh with each settlement and nothing survives a reload.
 

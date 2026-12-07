@@ -113,11 +113,11 @@ namespace ATSAccessibility.Events {
 		}
 
 		/// <summary>Hand a line to the pipeline. Hooks speak through their <see cref="EventScope"/>.</summary>
-		internal static void Raise(EventLine line) {
-			if (_pipeline == null || !Main.Enabled) return;
+		internal static bool Raise(EventLine line) {
+			if (_pipeline == null || !Main.Enabled) return false;
 			double now = Time.unscaledTimeAsDouble;
-			if (now < _hushedUntil) return;
-			_pipeline.Raise(line, now);
+			if (now < _hushedUntil) return false;
+			return _pipeline.Raise(line, now);
 		}
 
 		/// <summary>Drop the lines that are waiting to be spoken and stay silent for a moment: a
@@ -264,33 +264,35 @@ namespace ATSAccessibility.Events {
 
 		/// <summary>Announce: queued speech and a history line. <paramref name="text"/> is already
 		/// localized. <paramref name="place"/> is the tile the history can jump to.
-		/// <paramref name="detail"/> is kept in the history only.</summary>
-		public void Say(string text, Vector2Int? place = null, string detail = null, bool evenAtStart = false)
+		/// <paramref name="detail"/> is kept in the history only. Answers the line as it now waits to
+		/// be spoken, or null when it was dropped.</summary>
+		public EventLine Say(string text, Vector2Int? place = null, string detail = null, bool evenAtStart = false)
 			=> Raise(Event, text, place, detail, evenAtStart, silent: false, unrecorded: false);
 
 		/// <summary>Keep a line in the history without speaking it.</summary>
-		public void Keep(string text, Vector2Int? place = null, string detail = null, bool evenAtStart = false)
+		public EventLine Keep(string text, Vector2Int? place = null, string detail = null, bool evenAtStart = false)
 			=> Raise(Event, text, place, detail, evenAtStart, silent: true, unrecorded: false);
 
 		/// <summary>Speak a line without keeping it (a summary of lines kept one by one).</summary>
-		public void SayUnkept(string text, bool evenAtStart = false)
+		public EventLine SayUnkept(string text, bool evenAtStart = false)
 			=> Raise(Event, text, null, null, evenAtStart, silent: false, unrecorded: true);
 
 		/// <summary>Announce under another event's switch: for a source that carries several
 		/// events (the game's alert list).</summary>
-		public void SayAs(EventDef def, string text, Vector2Int? place = null, string detail = null, bool evenAtStart = false)
+		public EventLine SayAs(EventDef def, string text, Vector2Int? place = null, string detail = null, bool evenAtStart = false)
 			=> Raise(def, text, place, detail, evenAtStart, silent: false, unrecorded: false);
 
-		private void Raise(EventDef def, string text, Vector2Int? place, string detail, bool evenAtStart, bool silent, bool unrecorded) {
-			if (_session.Disposed || string.IsNullOrEmpty(text)) return;
-			if (!evenAtStart && Starting) return;
-			if (Quiet) return;
-			GameEvents.Raise(new EventLine(def, text) {
+		private EventLine Raise(EventDef def, string text, Vector2Int? place, string detail, bool evenAtStart, bool silent, bool unrecorded) {
+			if (_session.Disposed || string.IsNullOrEmpty(text)) return null;
+			if (!evenAtStart && Starting) return null;
+			if (Quiet) return null;
+			var line = new EventLine(def, text) {
 				Detail = detail,
 				Place = place == null ? (EventPlace?)null : new EventPlace(place.Value.x, place.Value.y),
 				Silent = silent,
 				Unrecorded = unrecorded,
-			});
+			};
+			return GameEvents.Raise(line) ? line : null;
 		}
 
 		// While the game builds an adopted town under its loading screen it places buildings,
