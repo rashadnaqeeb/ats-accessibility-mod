@@ -1,5 +1,4 @@
 {
-  "choices.picked": "已選擇：{name}",
   "choices.encyclopedia": "開啟百科",
   "choices.cornerstones.ethereal": "虛幻",
   "choices.limit.title": "選擇要移除的基石",
@@ -7,6 +6,7 @@
   "choices.limit.removed": "已移除 {name}",
   "choices.newcomers.title": "新來者",
   "choices.orders.title": "詔令",
+  "choices.orders.to_pick": "選擇詔令",
   "choices.orders.delivered": "已交付,{name}",
   "choices.orders.track": "已追蹤",
   "choices.orders.rewards": "獎勵:{rewards}",
