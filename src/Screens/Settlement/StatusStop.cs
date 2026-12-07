@@ -357,7 +357,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				.WithDetails(Details.OfText(() => GameMB.Biome.displayName.Text, () => GameMB.Biome.description.Text)));
 			if (b.IsExpanded(LandId)) {
 				b.Line("settlement:status:soil", () => Loc.T("settlement.status.soil", new {
-					soil = GameMB.FitnessService.NoGrassOnMap() ? GameData.Text("Common_None_NoDash") : GameMB.Biome.soilGrade.Text }));
+					soil = GameMB.FitnessService.NoGrassOnMap() ? Loc.T("settlement.status.soil.none") : GameMB.Biome.soilGrade.Text }));
 				Goods(b, "deposit", "settlement.status.deposits", GameMB.Biome.GetDepositsGoods());
 				Goods(b, "tree", "settlement.status.trees", GameMB.Biome.GetTreesGoods());
 			}

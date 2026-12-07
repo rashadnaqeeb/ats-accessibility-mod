@@ -71,7 +71,7 @@
 	"worldmap.embark.deed": "Deed: {name}",
 	"worldmap.embark.caravan": "Caravan {number}",
 	"worldmap.embark.caravan_locked": "Locked caravan",
-	"_worldmap.embark.unknown_species": "Villagers of a caravan whose species the game does not show yet.",
+	"_worldmap.embark.unknown_species": "How many of a caravan's species are not shown yet. It counts species, not villagers.",
 	"worldmap.embark.unknown_species": "{count} unknown species",
 	"worldmap.embark.points": "@Label_MetaReward_PreparationPoint Embarkation Points",
 	"worldmap.embark.bonus_limit": { "one": "No more than {count} bonus", "other": "No more than {count} bonuses" },

@@ -84,6 +84,7 @@ namespace ATSAccessibility.Input {
 			{ '+', "Plus" }, { '*', "Asterisk" }, { '#', "Hash" }, { '<', "Less" }, { '>', "Greater" }, { '^', "Caret" },
 			{ '\u00b4', "Acute" }, { '\u00a8', "Diaeresis" }, { '~', "Tilde" }, { ':', "Colon" }, { '@', "At" },
 			{ '"', "DoubleQuote" }, { '!', "Exclamation" }, { '$', "Dollar" }, { '_', "Underscore" }, { '\u00a5', "Yen" },
+			{ '(', "LeftParenthesis" }, { ')', "RightParenthesis" }, { '\u00b2', "SuperscriptTwo" },
 		};
 
 		// A punctuation character as a word, which a screen reader might not say. Null for any other.
