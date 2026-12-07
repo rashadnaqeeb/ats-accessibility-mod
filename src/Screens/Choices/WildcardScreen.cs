@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Choices {
 	///   popup's own "picked n of m" text, and Close.
 	/// </summary>
 	public sealed class WildcardScreen: PopupScreen<WildcardPopup> {
-		public WildcardScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.wildcard.title", close: p => p.hideButton) { }
+		public WildcardScreen() : base(titleKey: "choices.wildcard.title", close: p => p.hideButton) { }
 
 		public override object InitialFocusStop => "buildings";
 

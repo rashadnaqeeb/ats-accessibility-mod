@@ -42,8 +42,8 @@ namespace ATSAccessibility.Screens.Buildings {
 				var node = ControlNodes.Button(held.multiButton, () => BuildingNodes.Name(held.good))
 					.WithValue(() => held.good.amount.ToString(), live: false)
 					.WithValue(asked, live: false)
-					.Saying(held.multiButton, now)
-					.Saying(held.multiButton, now, ClickModifier.More, secondary: true)
+					.WithResult(held.multiButton, now)
+					.WithModifiedClick(held.multiButton, ClickModifier.More, now)
 					.WithDetails(Details.Of(() => held.good));
 				b.AddItem(BuildingNodes.Id(storage, "good:" + held.good.name), node);
 			}
@@ -97,7 +97,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				if (!GraphBuilderControls.Shown(engine)) continue;
 				Engine(b, engine, ++number);
 			}
-			b.Button(rainpunk.stopButton).Saying(rainpunk.stopButton, () => Loc.T("buildings.rainpunk.stopped"));
+			b.Button(rainpunk.stopButton).WithResult(rainpunk.stopButton, () => Loc.T("buildings.rainpunk.stopped"));
 			var water = rainpunk.waterSlot;
 			// The water bar: how much of the water this workshop has drawn is left.
 			if (water != null)
@@ -145,7 +145,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (!GraphBuilderControls.Shown(rods)) return;
 			b.Line(rods.counter, "charge", () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text));
 			b.Button(rods.button)
-				.Saying(rods.button, () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text))
+				.WithResult(rods.button, () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text))
 				.WithValue(() => BuildingNodes.Amount(rods.rodSlot.good))
 				.WithDetails(Details.Of(() => rods.rodSlot.good));
 			var gain = rods.positiveSlot;

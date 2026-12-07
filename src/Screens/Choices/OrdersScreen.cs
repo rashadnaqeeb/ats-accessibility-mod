@@ -51,7 +51,7 @@ namespace ATSAccessibility.Screens.Choices {
 		// Every state's node carries the slot's identity, so focus stays on the order when the
 		// game moves it from one state to the next (picked, delivered, failed).
 		private static void Order(GraphBuilder b, OrderSlot slot) {
-			var id = ChoiceParts.Id(slot);
+			var id = ControlNodes.Id(slot);
 			var details = Details.Of(() => slot.state);
 
 			if (GraphBuilderControls.Shown(slot.active)) {
@@ -77,12 +77,12 @@ namespace ATSAccessibility.Screens.Choices {
 						() => toPick.pickButton.interactable ? Loc.T("choices.orders.to_pick") : toPick.header.text)
 					.WithDetails(details)
 					.WithResult(toPick.pickButton, () => GraphBuilderControls.Shown(slot.active)
-						? Loc.T("choices.picked", new { name = slot.active.nameText.text })
+						? Loc.T("common.pick.picked", new { name = slot.active.nameText.text })
 						: null));
 			} else if (GraphBuilderControls.Shown(slot.locked)) {
 				// "Locked", then for a slot on a timer the slot's own "unlocks in" and time. Not live: it ticks.
 				b.AddItem(id, GraphNodes.Text(() => Details.NameOf(slot.state))
-					.WithValue(() => slot.locked.timerContent.activeSelf ? ChoiceParts.Texts(slot.locked.timerContent.transform) : null, live: false)
+					.WithValue(() => slot.locked.timerContent.activeSelf ? Spoken.Texts(slot.locked.timerContent.transform) : null, live: false)
 					.WithDetails(details));
 			} else if (GraphBuilderControls.Shown(slot.completed)) {
 				b.AddItem(id, GraphNodes.Text(() => slot.completed.nameText.text)
@@ -101,7 +101,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// A timed offer that ran out stays in the list, saying so, and cannot be picked.
 	/// </summary>
 	public sealed class OrderPickScreen: PopupScreen<OrderPickPopup> {
-		public OrderPickScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.orderpick.title", close: p => p.hideButton) { }
+		public OrderPickScreen() : base(titleKey: "choices.orderpick.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, OrderPickPopup popup) {
 			b.BeginStop("options");
@@ -112,7 +112,7 @@ namespace ATSAccessibility.Screens.Choices {
 				if (first) b.SetStart(ControlNodes.Id(slot.pickButton));
 				first = false;
 				b.Button(slot.pickButton, () => slot.nameText.text)
-					.WithValue(() => slot.failedContent.activeSelf ? ChoiceParts.Texts(slot.failedContent.transform) : Value(slot), live: false)
+					.WithValue(() => slot.failedContent.activeSelf ? Spoken.Texts(slot.failedContent.transform) : Value(slot), live: false)
 					.WithDetails(Details.Of(() => slot.pick))
 					.WithPick(slot.pickButton, slot, popup.IsShown, null, () => slot.nameText.text, () => slot.nameText.text);
 			}
@@ -123,11 +123,11 @@ namespace ATSAccessibility.Screens.Choices {
 		}
 
 		private static string Value(OrderPickSlot slot) {
-			string rewards = ChoiceParts.Join(new[] {
-				ChoiceParts.Effects(slot.rewards),
-				GraphBuilderControls.Shown(slot.reputationReward) ? ChoiceParts.Effect(slot.reputationReward.model) : null,
+			string rewards = Spoken.Join(new[] {
+				Spoken.Effects(slot.rewards),
+				GraphBuilderControls.Shown(slot.reputationReward) ? Spoken.Effect(slot.reputationReward.model) : null,
 			});
-			return ChoiceParts.Join(new[] {
+			return Spoken.Join(new[] {
 				ChoiceParts.Objectives(slot.objectives),
 				rewards == null ? null : Loc.T("choices.orders.rewards", new { rewards }),
 				GraphBuilderControls.Shown(slot.timeLeftText) ? Loc.T("choices.orders.time_limit", new { time = slot.timeLeftText.text }) : null,

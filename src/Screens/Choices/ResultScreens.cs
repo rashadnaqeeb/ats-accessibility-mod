@@ -76,18 +76,18 @@ namespace ATSAccessibility.Screens.Choices {
 		// The reader, taught the slot classes of this popup: each is one line.
 		private ViewReader Slots(GraphBuilder b, GameResultPopup popup) => Reader(b, popup)
 			// A score line: what was counted and the points it gave; its page says how.
-			.On<ScoreSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.score.text }))
+			.On<ScoreSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.score.text }))
 				.WithDetails(Details.OfText(() => slot.label.text, () => slot.data?.tooltip)))
 			// A group header of the statistics page.
-			.On<LabelCategory>(category => b.LineOf(category, () => category.text.text))
-			.On<LabelValueSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.value.text })))
-			.On<GoalProgressionSlot>(slot => b.LineOf(slot, () => slot.amountText.text)
+			.On<LabelCategory>(category => b.Line(category, () => category.text.text))
+			.On<LabelValueSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.value.text })))
+			.On<GoalProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
 				.WithDetails(Details.OfText(() => slot.model.displayName.Text, () => slot.model.Description)))
-			.On<MetaRewardProgressionSlot>(slot => b.LineOf(slot, () => slot.amountText.text)
+			.On<MetaRewardProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
 				.WithDetails(Details.OfText(() => slot.model.DisplayName, () => slot.model.Description)))
-			.On<MetaCurrencySlot>(slot => b.LineOf(slot, () => Currency(slot))
+			.On<MetaCurrencySlot>(slot => b.Line(slot, () => Currency(slot))
 				.WithDetails(Details.Of(() => MB.Settings.GetMetaCurrency(slot.currency.name).good)))
-			.On<SealFragmentsSlot>(slot => b.LineOf(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text }))
+			.On<SealFragmentsSlot>(slot => b.Line(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text }))
 				.WithDetails(Details.OfControl(slot)));
 
 		private static string Currency(MetaCurrencySlot slot)
