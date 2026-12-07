@@ -49,7 +49,8 @@ namespace ATSAccessibility.Screens.Choices {
 
 		// What the card says under the name, and the marker of a building an order asks for.
 		private static string Value(ReputationRewardSlot slot) => Spoken.Join(new[] {
-			slot.descText.text,
+			// Sentences, with more after them: without the last full stop.
+			TextUtil.StripRichText(slot.descText.text)?.TrimEnd().TrimEnd('.'),
 			slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null,
 		});
 

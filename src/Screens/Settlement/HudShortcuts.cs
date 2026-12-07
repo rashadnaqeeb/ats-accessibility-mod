@@ -1,4 +1,5 @@
 using System;
+using ATSAccessibility.Input;
 using ATSAccessibility.Map;
 using ATSAccessibility.Map.Tools;
 using ATSAccessibility.UI;
@@ -39,6 +40,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (!SettlementMap.Loaded) return;
 				// What the focus lands on is spoken queued: the key cuts off what came before it.
 				Tts.Stop();
+				TypedText.SpendKey(); // its letter must not start a search where the focus lands
 				go();
 			}).AddBinding(key, shift: true);
 
