@@ -23,7 +23,7 @@ namespace ATSAccessibility.Events {
 
 			// A map key: it moves the map cursor, so it is live while the map has the keyboard.
 			SettlementMap.Keys.Register("settlement.events.jump", "events.bind.jump", JumpToEvent)
-				.AddBinding(Key.Home, alt: true).AddBinding(Key.Equals, alt: true);
+				.AddBinding(Key.Home, alt: true);
 		}
 
 		private static Input.InputAction Review(string key, string labelKey, Action handler)
@@ -45,7 +45,10 @@ namespace ATSAccessibility.Events {
 
 		public static void Tick() => GameEvents.Tick();
 
-		public static void Dispose() => GameEvents.Dispose();
+		public static void Dispose() {
+			GameEvents.Dispose();
+			GameFeeds.Reset();
+		}
 
 		// Move the map cursor to where the history line under the buffer cursor happened. Through
 		// the scanner's jump, so its Backspace brings the cursor back.
@@ -56,7 +59,7 @@ namespace ATSAccessibility.Events {
 				Tts.Speak(Loc.T("common.buffers.empty", new { buffer = history.Label }), interrupt: true);
 				return;
 			}
-			var place = history.CurrentPlace;
+			var place = history.JumpPlace;
 			if (place == null) {
 				Tts.Speak(Loc.T("events.history.no_place"), interrupt: true);
 				return;

@@ -29,7 +29,6 @@
   "events.setting.reputation": "Reputação alterada",
   "events.setting.blueprint_pick": "Projeto disponível",
   "events.setting.cornerstone_pick": "Pilar disponível",
-  "events.setting.good_discovered": "Bem descoberto",
   "events.setting.alerts": "Alertas do jogo",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "Hostilidade diminuiu para o nível {level}",
   "events.plague.ended": "Praga encerrada",
   "events.reputation.gained": "Reputação ganha: {amount}",
-  "events.good.discovered": "Novo bem descoberto: {good}",
   "events.history.no_place": "Sem localização"
 }

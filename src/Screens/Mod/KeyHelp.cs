@@ -8,7 +8,7 @@ namespace ATSAccessibility.Screens.Mod {
 	/// <summary>
 	/// The keys that do something at this moment, taken from the registered actions, the dispatcher's
 	/// own live set and the focused control. Nothing here names a screen or a feature, so an action
-	/// another thread registers shows up by itself.
+	/// another area registers shows up by itself.
 	/// </summary>
 	internal static class KeyHelp {
 		/// <summary>The live keys of one category, as lines.</summary>

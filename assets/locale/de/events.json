@@ -29,7 +29,6 @@
   "events.setting.reputation": "Reputation geändert",
   "events.setting.blueprint_pick": "Entwurf verfügbar",
   "events.setting.cornerstone_pick": "Grundstein verfügbar",
-  "events.setting.good_discovered": "Ware entdeckt",
   "events.setting.alerts": "Spielhinweise",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "Feindseligkeit verringert auf Stufe {level}",
   "events.plague.ended": "Seuche beendet",
   "events.reputation.gained": "Reputation gewonnen: {amount}",
-  "events.good.discovered": "Neues Gut entdeckt: {good}",
   "events.history.no_place": "Kein Ort"
 }

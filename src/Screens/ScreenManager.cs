@@ -138,6 +138,7 @@ namespace ATSAccessibility.Screens {
 			}
 			if (cur != null) Safe(() => cur.OnUpdate(), cur, "OnUpdate"); // may push/remove child screens
 			SyncFocus();          // re-sync if OnUpdate (or this frame's input) changed the child tree
+			Safe(WindowSounds, null, "WindowSounds");
 			// Once the focused screen has built its content (some build lazily in OnUpdate),
 			// make sure something is focused. No-op when focus already exists or the screen is meant to start
 			// unfocused (the map). Also announces focus changes and watches live values.
@@ -274,6 +275,23 @@ namespace ATSAccessibility.Screens {
 				ATSAccessibility.UI.Navigation.Blur();
 		}
 
+		// The mod windows that were open after the last tick.
+		private static List<Screen> _windows = new List<Screen>();
+
+		// The game's popup sound when a mod window opens, its button click when one closes (the game
+		// has no closing sound: what is heard there is the close button). The windows are compared once
+		// a frame, so one key plays one sound however many windows it opens or closes. A window that
+		// went only because what it stood on went (a loading screen, the map) is silent.
+		private static void WindowSounds() {
+			var windows = FocusedFirst().Where(s => s.IsModWindow).ToList();
+			var before = _windows;
+			_windows = windows;
+			if (windows.Except(before).Any())
+				Eremite.MB.SoundsManager.PlaySoundEffect(Eremite.MB.Sounds.PopupShow);
+			else if (!SafeSuspended() && before.Except(windows).Any(s => s.OpenedFrom == null || FocusedFirst().Contains(s.OpenedFrom)))
+				Eremite.MB.SoundsManager.PlayButtonSound();
+		}
+
 		/// <summary>Run one screen hook, logging a throw instead of letting it escape the tick. Also
 		/// used by <see cref="Screen"/> for its child screens' hooks.</summary>
 		internal static void Safe(Action a, Screen s, string hook) {
@@ -286,6 +304,7 @@ namespace ATSAccessibility.Screens {
 			if (_focused != null) { var f = _focused; Safe(() => f.OnUnfocus(), f, "OnUnfocus"); }
 			for (int i = _stack.Count - 1; i >= 0; i--) PopTree(_stack[i]);
 			_stack = new List<Screen>();
+			_windows = new List<Screen>();
 			_registered.Clear();
 			_focused = null;
 			PreviousFocused = null;

@@ -331,6 +331,136 @@ class CheckCode(Case):
         self.assertEqual(output.count("does not use"), 2)
 
 
+GLADES = {"one": "{count} glade revealed", "other": "{count} glades revealed"}
+
+
+class Plurals(Case):
+    """Entries whose value is an object of plural forms."""
+
+    def setUp(self):
+        super().setUp()
+        self.put("legacy/Strings/pl.properties", "plain=Za drogo\n")
+        self.put("legacy/Strings/th.properties", "plain=x\n")
+        self.put("src/A.cs", 'class A { string x = Loc.T("glades", new { count = 1 }); string y = Loc.T("b"); '
+                             'string z = Loc.T("plurals." + kind + "." + name, new { count }); }')
+        self.english({"glades": GLADES, "b": "Bee", "_note": "comment"})
+        self.english({"plurals.deposit.Clay Deposit": {"one": "{count} Clay Deposit", "other": "{count} Clay Deposits"}},
+                     area="plurals")
+
+    def translate(self, language, table, area="trade"):
+        self.put(f"assets/locale/{language}/{area}.json", table)
+
+    def test_read_and_helpers(self):
+        self.put("t.json", {"a": "x", "p": {"other": "{n} b", "one": "{n} a {m}"}})
+        table = tables.read(self.root / "t.json")
+        self.assertTrue(tables.is_plural(table["p"]))
+        self.assertFalse(tables.is_plural(table["a"]))
+        self.assertEqual(list(tables.forms(table["p"])), ["one", "other"])
+        self.assertEqual(tables.variables_of(table["p"]), {"n", "m"})
+        self.assertEqual(tables.text_of(table["p"]), "one: {n} a {m} / other: {n} b")
+        self.assertEqual(tables.text_of("x"), "x")
+        self.assertEqual(tables.categories("pl"), ("one", "few", "many"))
+        self.assertEqual(tables.categories("th"), ("other",))
+        self.assertEqual(tables.categories("xx"), ("one", "other"))
+
+    def test_bad_entries(self):
+        for content, problem in (({"a": {}}, "no forms"), ({"a": {"one": "x", "lots": "y"}}, "not a plural category"),
+                                 ({"a": {"one": 1}}, "one form of a is not a string"),
+                                 ({"a": {"one": {"other": "x"}}}, "one form of a is not a string"),
+                                 ({"_c": {"one": "x"}}, "_c is not a string"), ({"a": ["x"]}, "plural forms"),
+                                 ('{"a": {"one": "x", "one": "y"}}', "appears twice")):
+            self.put("t.json", content)
+            with self.assertRaises(tables.BadTable) as caught:
+                tables.read(self.root / "t.json")
+            self.assertIn(problem, str(caught.exception))
+
+    def test_clean_translations(self):
+        self.translate("de", {"glades": {"one": "{count} Lichtung", "other": "{count} Lichtungen"}, "b": "Biene"})
+        self.translate("pl", {"glades": {"one": "{count} polana", "few": "{count} polany", "many": "{count} polan"}})
+        self.translate("th", {"glades": {"other": "{count} ทุ่ง"}, "b": "ผึ้ง"})
+        output = self.run_tool("check")
+        self.assertIn("English strings: 3.", output)
+        self.assertIn("de 1, pl 2, th 1", output)
+
+    def test_english_entry(self):
+        self.english({"glades": {"one": "glade", "other": "{count} glades", "few": "{count}"}, "b": "Bee"})
+        output = self.run_tool("check", fails=True)
+        self.assertIn("glades has the plural form few, which en does not use", output)
+        self.assertIn("glades: its plural forms have different variables", output)
+        self.english({"glades": {"other": "{count} glades{"}, "b": "Bee"})
+        output = self.run_tool("check", fails=True)
+        self.assertIn("glades lacks the plural form one", output)
+        self.assertIn("glades (other) has a brace", output)
+
+    def test_bad_translations(self):
+        self.translate("pl", {"glades": {"one": "{count} polana", "few": "{n} polany", "other": "polan"}, "b": {"one": "x"}})
+        self.translate("de", {"glades": "Lichtungen", "b": "Biene"})
+        self.translate("th", {"glades": {"other": ""}})
+        output = self.run_tool("check", fails=True)
+        self.assertIn("pl/trade.json: error: glades lacks the plural form many", output)
+        self.assertIn("glades has the plural form other, which pl does not use", output)
+        self.assertIn("glades (few) lacks {count}, has unknown {n}", output)
+        self.assertIn("glades (other) lacks {count}", output)
+        self.assertIn("pl/trade.json: error: b is a plural entry, but the English is not", output)
+        self.assertIn("de/trade.json: error: glades is a plain string, but the English is not", output)
+        self.assertIn("th/trade.json: error: glades (other) lacks {count}", output)
+        self.translate("th", {"glades": {"other": " "}})
+        self.english({"glades": {"one": "One glade", "other": "Glades"}, "b": "Bee"})
+        self.assertIn("glades (other) is blank", self.run_tool("check", fails=True))
+
+    def test_todo(self):
+        self.translate("pl", {"glades": {"one": "{count} polana", "few": "{count} polany"}, "b": "Pszczoła"})
+        output = self.run_tool("todo", "--lang", "pl", "--lang", "de", fails=True)
+        self.assertIn("pl: 2 untranslated", output)  # glades lacks many, and the plurals table
+        self.assertIn("glades lacks the plural form many", output)
+        self.assertIn("trade glades: one: {count} glade revealed / other: {count} glades revealed", output)
+        self.assertIn("de: 3 untranslated", output)
+        out = self.root / "todo.json"
+        self.run_tool("todo", "--lang", "de", "--out", str(out), fails=True)  # the error in pl
+        self.assertEqual(json.loads(out.read_text())["de"]["trade"], {"glades": GLADES, "b": "Bee"})
+
+    def test_same_as_english(self):
+        self.translate("de", {"glades": {"one": "{count} Lichtung", "other": "{count} glades revealed"}, "b": "Biene"})
+        output = self.run_tool("todo", "--lang", "de", "--same")
+        self.assertIn("de: 1 same as English", output)
+        self.assertIn("trade glades: one: {count} Lichtung / other: {count} glades revealed", output)
+
+    def test_code(self):
+        self.put("src/A.cs", 'class A { string x = Loc.T("glades", new { n = 1 }); string y = Loc.T("b"); } '
+                             '// loc-used: plurals.deposit.*')
+        output = self.run_tool("check", fails=True)
+        self.assertIn("glades needs variables not passed: count", output)
+        self.assertIn("Errors: 1.", output)
+
+    def test_unused_plural_entry(self):
+        self.put("src/A.cs", 'class A { string y = Loc.T("b"); } // loc-used: plurals.*')
+        self.assertIn("glades is not used by the code", self.run_tool("check", fails=True))
+
+    def test_convert_leaves_plural_entries_alone(self):
+        self.english({"glades": GLADES, "b": "Cannot afford"}, "b = plain")
+        mine = {"glades": {"one": "{count} Lichtung", "other": "{count} Lichtungen"}}
+        self.translate("de", mine)
+        self.translate("de", {"plurals.deposit.Clay Deposit": {"one": "{count} Lehm", "other": "{count} Lehme"}},
+                       area="plurals")
+        self.assertIn("3 added", self.run_tool("convert"))
+        self.assertEqual(self.german(), {**mine, "b": "Zu teuer"})
+        self.assertIn("3 unchanged", self.run_tool("convert"))
+        self.english({"glades": GLADES, "b": "Cannot afford"}, "")
+        self.run_tool("convert")
+        self.assertEqual(self.german(), mine)
+        self.run_tool("check")
+
+    def test_plural_entry_is_never_mapped(self):
+        self.english({"glades": GLADES, "b": "Cannot afford"}, "glades = plain\nb = plain")
+        problem = "glades is a plural entry. Those are never carried over"
+        self.assertIn(problem, self.run_tool("convert", fails=True))
+        self.assertIn(problem, self.run_tool("check", fails=True))
+        self.english({"glades": GLADES, "b": "Cannot afford"}, "")
+        output = self.run_tool("find", "--area", "trade")
+        self.assertNotIn("glades", output)
+        self.assertIn("glades is a plural entry", self.run_tool("find", "--area", "trade", "glades"))
+
+
 class Find(Case):
     def test_text(self):
         self.assertIn("new.key = build count what", self.run_tool("find", "Build {count} {what}"))

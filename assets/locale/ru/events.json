@@ -29,7 +29,6 @@
   "events.setting.reputation": "Репутация изменилась",
   "events.setting.blueprint_pick": "Доступен чертеж",
   "events.setting.cornerstone_pick": "Доступен Краевой камень",
-  "events.setting.good_discovered": "Товар обнаружен",
   "events.setting.alerts": "Игровые оповещения",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "Враждебность понижена до уровня {level}",
   "events.plague.ended": "Чума закончилась",
   "events.reputation.gained": "Получена Репутация: {amount}",
-  "events.good.discovered": "Открыт новый товар: {good}",
   "events.history.no_place": "Нет местоположения"
 }
