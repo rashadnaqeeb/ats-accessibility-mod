@@ -59,6 +59,9 @@ namespace ATSAccessibility.Map.Scanner {
 				ExcludeFromSearch = true,
 				OnActivate = Commit,
 				OnSecondary = DeleteLast,
+				// Holding Backspace keeps deleting, and stops once the line is empty, so "blank" is
+				// said once and not on every repeat.
+				SecondaryRepeats = _text.Length > 0,
 				OnDetails = () => { }, // Space types a space (it arrives as text); nothing to read
 			});
 		}

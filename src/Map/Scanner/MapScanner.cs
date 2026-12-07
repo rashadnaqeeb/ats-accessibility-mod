@@ -127,9 +127,6 @@ namespace ATSAccessibility.Map.Scanner {
 			return _favorites;
 		}
 
-		/// <summary>Lift the direction limit, if one is set.</summary>
-		internal void ClearDirection() => _nav?.ClearDirection();
-
 		/// <summary>Forget the navigator and every addition: the module is loading again.</summary>
 		internal void Reset() {
 			_nav = null;
@@ -152,7 +149,6 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public bool AutoMove => ScannerSettings.AutoMove;
 		public bool CompassDirection => ScannerSettings.CompassDirection;
-		public bool DirectionScope => ScannerSettings.DirectionScope;
 		public bool Coordinates => ScannerSettings.Coordinates;
 
 		public void Beep(ScanPos origin, ScanPos target) {
@@ -229,6 +225,9 @@ namespace ATSAccessibility.Map.Scanner {
 			current.PushChild(new ScanCustomListScreen(this));
 		}
 
+		/// <summary>How many custom categories a map has room for: one per key.</summary>
+		public const int MaxCustomCategories = 2;
+
 		/// <summary>The name of this scanner's map, for the editor's title.</summary>
 		public abstract string MapName { get; }
 
@@ -245,29 +244,20 @@ namespace ATSAccessibility.Map.Scanner {
 			Bind("instance.next", "scanner.bind.instance.next", () => Run(n => n.CycleInstance(1))).AddBinding(Key.PageDown, alt: true).Repeating();
 			Bind("instance.prev", "scanner.bind.instance.prev", () => Run(n => n.CycleInstance(-1))).AddBinding(Key.PageUp, alt: true).Repeating();
 
-			// One key each for the first three of the player's own categories; Shift goes back.
-			// J, U and Y, where the Civ V mod has J, K and L: K and L are taken on these maps.
-			Bind("custom1.next", "scanner.bind.custom1.next", () => Run(n => n.CycleCustomFlat(0, 1))).AddBinding(Key.J).Repeating();
-			Bind("custom1.prev", "scanner.bind.custom1.prev", () => Run(n => n.CycleCustomFlat(0, -1))).AddBinding(Key.J, shift: true).Repeating();
-			Bind("custom2.next", "scanner.bind.custom2.next", () => Run(n => n.CycleCustomFlat(1, 1))).AddBinding(Key.U).Repeating();
-			Bind("custom2.prev", "scanner.bind.custom2.prev", () => Run(n => n.CycleCustomFlat(1, -1))).AddBinding(Key.U, shift: true).Repeating();
-			Bind("custom3.next", "scanner.bind.custom3.next", () => Run(n => n.CycleCustomFlat(2, 1))).AddBinding(Key.Y).Repeating();
-			Bind("custom3.prev", "scanner.bind.custom3.prev", () => Run(n => n.CycleCustomFlat(2, -1))).AddBinding(Key.Y, shift: true).Repeating();
+			// One key each for the two custom categories; Shift goes back. The owner's keys: 0 and
+			// Minus (the Civ V mod has J, K and L for three).
+			Bind("custom1.next", "scanner.bind.custom1.next", () => Run(n => n.CycleCustomFlat(0, 1))).AddBinding(Key.Digit0).Repeating();
+			Bind("custom1.prev", "scanner.bind.custom1.prev", () => Run(n => n.CycleCustomFlat(0, -1))).AddBinding(Key.Digit0, shift: true).Repeating();
+			Bind("custom2.next", "scanner.bind.custom2.next", () => Run(n => n.CycleCustomFlat(1, 1))).AddBinding(Key.Minus).Repeating();
+			Bind("custom2.prev", "scanner.bind.custom2.prev", () => Run(n => n.CycleCustomFlat(1, -1))).AddBinding(Key.Minus, shift: true).Repeating();
 			Bind("custom.edit", "scanner.bind.custom.edit", EditCustomCategories).AddBinding(Key.J, ctrl: true);
 
-			// N is Home again, next to J (the Civ V mod's M is taken on both maps).
-			Bind("jump", "scanner.bind.jump", () => Run(n => n.JumpToEntry())).AddBinding(Key.Home).AddBinding(Key.N);
+			// Equals is Home again, beside Minus (the Civ V mod's M is taken on both maps).
+			Bind("jump", "scanner.bind.jump", () => Run(n => n.JumpToEntry())).AddBinding(Key.Home).AddBinding(Key.Equals);
 			Bind("distance", "scanner.bind.distance", () => Run(n => n.DistanceFromCursor())).AddBinding(Key.End);
 			Bind("return", "scanner.bind.return", () => Run(n => n.ReturnToPreJump())).AddBinding(Key.Backspace);
 			Bind("search", "scanner.bind.search", Search).AddBinding(Key.F, ctrl: true);
 			Bind("details", "scanner.bind.details", Details).AddBinding(Key.I, alt: true);
-
-			// Limit the scanner to one direction (a setting; the keys say nothing while it is off).
-			// Ctrl+Shift, where the Civ V mod has Ctrl: Ctrl+arrows skip tiles on the settlement.
-			Bind("direction.north", "scanner.bind.direction.north", () => Run(n => n.SetDirection(ScanDirection.North))).AddBinding(Key.UpArrow, ctrl: true, shift: true);
-			Bind("direction.south", "scanner.bind.direction.south", () => Run(n => n.SetDirection(ScanDirection.South))).AddBinding(Key.DownArrow, ctrl: true, shift: true);
-			Bind("direction.west", "scanner.bind.direction.west", () => Run(n => n.SetDirection(ScanDirection.West))).AddBinding(Key.LeftArrow, ctrl: true, shift: true);
-			Bind("direction.east", "scanner.bind.direction.east", () => Run(n => n.SetDirection(ScanDirection.East))).AddBinding(Key.RightArrow, ctrl: true, shift: true);
 		}
 	}
 

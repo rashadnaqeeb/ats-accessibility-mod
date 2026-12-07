@@ -67,10 +67,7 @@ namespace ATSAccessibility.Screens.Common {
 				var allowed = node.StateText;
 				node.StateText = () => _priorityFrame == Time.frameCount ? PriorityChanged(slot) : allowed?.Invoke();
 				node.OnAdjust = (sign, large) => NextPriority(slot, sign > 0 ? 1 : 3);
-				node.OnSecondary = () => {
-					NextPriority(slot, 1);
-					Tts.Speak(PriorityChanged(slot), interrupt: true);
-				};
+				node.OnSecondary = () => NextPriority(slot, 1); // the state line says the new priority
 				node.OnDetails = Details.Of(() => slot.state.good);
 			}
 		}
@@ -123,7 +120,8 @@ namespace ATSAccessibility.Screens.Common {
 				.Skip(menu.backgroundButton)
 				.On<RadialMenuSlot>(slot => {
 					int option = ++number;
-					b.Choice(slot.button, () => slot.highlight.activeSelf, () => NameOf(slot, option));
+					b.Choice(slot.button, () => slot.highlight.activeSelf, () => NameOf(slot, option))
+						.WithValue(() => Rating(slot), live: false);
 				})
 				.On<RacesMenuSlot>(slot => {
 					if (slot.IsHidden()) return;
@@ -154,6 +152,19 @@ namespace ATSAccessibility.Screens.Common {
 			if (string.IsNullOrWhiteSpace(name) && slot.HasTooltip) name = slot.GetTooltipDesc();
 			if (string.IsNullOrWhiteSpace(name)) return Loc.T("common.pick.option", new { number = option });
 			return name.Trim().TrimEnd('.'); // a description used as a name: no full stop before what follows
+		}
+
+		// The stars on a forge choice (its tier): two choices can share their text and differ only
+		// by these. The game hides them where they do not apply (the penalty).
+		private static string Rating(RadialMenuSlot slot) {
+			UnityEngine.UI.Image stars;
+			Eremite.Model.Effects.TierState tier;
+			Eremite.Buildings.PerkCrafter forge;
+			if (slot is HookRadialSlot hook) { stars = hook.tierIcon; tier = hook.option; forge = hook.perkCrafter; }
+			else if (slot is EffectRadialSlot effect) { stars = effect.tierIcon; tier = effect.option; forge = effect.perkCrafter; }
+			else return null;
+			if (stars == null || !stars.enabled || tier == null || forge == null) return null;
+			return Loc.T("common.pick.rating", new { rating = tier.tierIndex + 1, max = forge.model.effectsElements.gradeIcons.Length });
 		}
 
 		private static int Free(RacesMenuSlot slot) => GameMB.VillagersService.GetDefaultProfessionAmount(slot.race.Name);

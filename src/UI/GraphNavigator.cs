@@ -110,6 +110,8 @@ namespace ATSAccessibility.UI {
 
 		public override object FocusedStopKey => _graph?.CurrentNode?.StopKey;
 
+		public override bool SecondaryRepeats => _graph?.CurrentNode?.Vtable?.SecondaryRepeats == true;
+
 		/// <summary>The live render and focused node id (dev inspection).</summary>
 		internal GraphRender CurrentRender => _graph?.Current;
 		internal ControlId FocusedNodeId => _graph?.CurrentNode?.Id;
@@ -272,15 +274,34 @@ namespace ATSAccessibility.UI {
 				case "ui.regionPrev": return _graph?.CurrentNode?.RegionKey != null && RegionJump(-1);
 				case "ui.regionNext": return _graph?.CurrentNode?.RegionKey != null && RegionJump(1);
 				case "ui.activate":
-					// Enter presses; on a toggle the node's own activation flips it.
+					// Enter presses; on a toggle the node's own activation flips it. On a group that
+					// has no activation of its own, Enter expands or collapses it.
 					if (_graph?.CurrentNode == null) return false;
-					VtableActivate();
+					if (!VtableActivate()) {
+						switch (_graph.ToggleExpanded().Kind) {
+							case KeyGraph.TreeMove.Expanded:
+							case KeyGraph.TreeMove.Collapsed:
+								SpeakFocusedState();
+								break;
+							case KeyGraph.TreeMove.EmptyGroup:
+								Speak(Loc.T("common.nav.no_details"), interrupt: true);
+								break;
+						}
+					}
 					return true;
 				case "ui.secondary":
 					if (_graph?.CurrentNode == null) return false;
 					if (_graph.CurrentNode.Vtable.OnSecondary != null) {
 						_live.Activated(_graph.CurrentNode.Id, UnityEngine.Time.unscaledTime);
 						_graph.Secondary();
+						// The same immediate feedback as after Enter: the node's line for this action,
+						// or its state line.
+						var after = _graph.CurrentNode?.Vtable;
+						var line = after?.SecondaryText ?? after?.StateText;
+						if (line != null) {
+							Speak(line(), interrupt: true);
+							_live.Rebaseline(); // the change was just spoken synchronously
+						}
 					}
 					return true;
 				case "ui.back":

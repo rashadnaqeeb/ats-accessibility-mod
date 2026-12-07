@@ -555,6 +555,41 @@ namespace ATSAccessibility.UI.Graph
 
         /// <summary>Left on an expanded group: collapse. Left elsewhere in a tree: ascend to the nearest
         /// focusable ancestor. Assumes a current render.</summary>
+        /// <summary>Enter on a group that has no activation of its own: expand it when collapsed,
+        /// collapse it when expanded. Focus stays on the header. <see cref="TreeMove.None"/> when the
+        /// focused node is not such a group (it is not expandable, or Enter already means something
+        /// on it).</summary>
+        public TreeResult ToggleExpanded()
+        {
+            var result = new TreeResult { Kind = TreeMove.None };
+            if (!Rerender()) return result;
+            var node = CurrentNode;
+            if (node == null || !node.Expandable || node.Vtable.OnActivate != null) return result;
+
+            if (node.Expanded)
+            {
+                SetExpanded(node, false);
+                Rerender();
+                result.Kind = TreeMove.Collapsed;
+                return result;
+            }
+
+            SetExpanded(node, true);
+            if (!Rerender()) return result;
+            var header = _current.NodeAt(node.Id);
+            if (header == null) return result;
+            if (FirstChildOf(header) == null)
+            {
+                // Nothing inside: do not leave a silent empty-expanded node.
+                SetExpanded(header, false);
+                Rerender();
+                result.Kind = TreeMove.EmptyGroup;
+                return result;
+            }
+            result.Kind = TreeMove.Expanded;
+            return result;
+        }
+
         public TreeResult TreeLeft()
         {
             var result = new TreeResult { Kind = TreeMove.None };
@@ -621,10 +656,17 @@ namespace ATSAccessibility.UI.Graph
             else _state.Expanded.Remove(group.Id);
         }
 
+        // The first node inside a group: its first child, or the first node under a context level
+        // declared straight inside it (a labelled block as the group's first content). Nodes inside
+        // a nested group belong to that group's header, which is itself the child.
         private GraphNode FirstChildOf(GraphNode group)
         {
             foreach (var n in _current.Order)
-                if (ReferenceEquals(n.Parent, group)) return n;
+                for (var p = n.Parent; p != null; p = p.Parent)
+                {
+                    if (ReferenceEquals(p, group)) return n;
+                    if (p.Focusable) break; // inside another group
+                }
             return null;
         }
 

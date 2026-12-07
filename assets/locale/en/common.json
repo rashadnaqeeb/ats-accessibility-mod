@@ -165,5 +165,11 @@
 	"common.amount.type": "Type amount",
 	"common.amount.cancel": "Cancel",
 	"common.pick.good": "{name} {need}, {have} in storage",
-	"common.pick.priority_state": "priority {number}, {state}"
+	"common.pick.priority_state": "priority {number}, {state}",
+	"_common.pick.picked": "Spoken after a pick is made. {name} is the blueprint, cornerstone, order or group of newcomers picked.",
+	"common.pick.picked": "Picked: {name}",
+	"_common.pick.picked_next": "Spoken after a pick when another pick follows at once. {next} is the first option of the next pick.",
+	"common.pick.picked_next": "Picked: {name}. Next pick: {next}",
+	"_common.pick.rating": "The stars on a part of a cornerstone in the forge's pick rings.",
+	"common.pick.rating": "rating {rating} of {max}"
 }

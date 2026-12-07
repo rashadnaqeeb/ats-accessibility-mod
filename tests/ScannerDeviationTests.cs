@@ -70,5 +70,19 @@ namespace ATSAccessibility.Tests
             rig.Nav.ReturnToPreJump();
             Assert.Equal(new ScanPos(0, 0), rig.Host.Jumps[rig.Host.Jumps.Count - 1]);
         }
+
+        // A new category takes the first default name that is free.
+        [Fact]
+        public void NewCustomCategoryDoesNotRepeatAName()
+        {
+            var favorites = new ScanFavorites(ScannerTestKit.Taxonomy(), new MemoryPrefs(), position => "Custom " + position);
+            int first = favorites.Add();
+            favorites.Add();
+            favorites.Delete(first);
+            int third = favorites.Add();
+            Assert.Equal("Custom 1", favorites.Find(third).Name);
+            Assert.Equal(2, favorites.Groups.Count);
+            Assert.NotEqual(favorites.Groups[0].Name, favorites.Groups[1].Name);
+        }
     }
 }
