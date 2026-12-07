@@ -108,7 +108,7 @@ Opening a glade says what it revealed, as the Civ V mod does for new tiles: the 
 
 ## Settings and help
 
-Ctrl+M opens the mod menu: settings, key rebinding, help. Settings start fresh; old config is not imported. F12 lists the keys live right now, generated from the registered actions, so it cannot drift.
+Ctrl+M opens the mod menu: settings, key rebinding, help. Settings start fresh; old config is not imported. The question mark (Shift+Slash) lists the keys live right now, generated from the registered actions, so it cannot drift.
 
 ## Languages
 
