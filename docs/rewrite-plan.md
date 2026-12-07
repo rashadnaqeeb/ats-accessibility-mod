@@ -330,3 +330,5 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - R2 618dd43 merged (plural entries, default keys give way).
 - L1's tools step merged. After changing an English string, run `python3 tools/strings/loc.py record` and commit what it writes.
 - R2's second step merged (passed by T1), R2 settled. Prism: the vendored dll reports 0.18.3; D1 checks.
+- D1 Docs and packaging launched 2026-12-08, Opus, branch `rewrite-d1`: `mcp:launch:6469f1c10f8f94fb563c2c8bb7f095b02d63d49ef32b502eff7171c0738e8076`. Its last commit (CLAUDE.md, removal of the rewrite documents and `legacy/`) is merged at the very end. The vendored prism.dll is 0.18.4 (Loadstar reports 0.18.3).
+- Running: T1 (play-through), L1, D1. Left after them: fixes, the VM pass (ask the owner), the owner's play, the release on their word.
