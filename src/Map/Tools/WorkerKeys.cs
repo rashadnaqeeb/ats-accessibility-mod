@@ -14,10 +14,10 @@ namespace ATSAccessibility.Map.Tools {
 	/// The worker keys of the settlement map, which work with no panel open:
 	///
 	/// - W: the workers of the building under the cursor.
-	/// - Right and Left bracket: choose the species the next "add worker" uses. On a construction
-	///   site, a deposit or a lake they raise and lower its priority instead (<see cref="MapPriority"/>).
-	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one. On a
-	///   construction site, deposit or lake: the priority of all of that kind.
+	/// - Right and Left bracket: choose the species the next "add worker" uses.
+	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one.
+	/// The brackets act only on a building that takes workers. Priorities are
+	/// <see cref="MapPriority"/>'s keys.
 	/// - Period and Comma: jump to the next and previous building with worker slots.
 	/// - Shift+Period and Shift+Comma: which kind of building Period and Comma visit.
 	///
@@ -77,17 +77,21 @@ namespace ATSAccessibility.Map.Tools {
 			MapToolsRegistration.Say(building == null ? Loc.T("maptools.workers.no_building") : SummaryOf(building));
 		}
 
-		// A bracket: the priority of a construction site, deposit or lake; elsewhere the species
-		// (alone) or a worker (with Shift).
+		// A bracket: the species (alone) or a worker (with Shift), on a building that takes workers.
+		// Elsewhere it says why not and does nothing: priorities have their own keys.
 		private static void Bracket(int direction, bool shift) {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			if (MapPriority.TryAdjust(tile, direction, all: shift)) return;
+			var building = tile.Hidden ? null : tile.Building;
+			string refusal = Refusal(building);
+			if (refusal != null) {
+				MapToolsRegistration.Say(refusal);
+				return;
+			}
 			if (!shift) {
 				CycleSpecies(direction);
 				return;
 			}
-			var building = tile.Hidden ? null : tile.Building;
 			MapToolsRegistration.Say(direction > 0 ? AddWorker(building) : RemoveWorker(building));
 		}
 
