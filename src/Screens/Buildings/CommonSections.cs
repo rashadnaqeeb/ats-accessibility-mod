@@ -50,13 +50,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			var building = BuildingPanel.currentBuilding;
 			if (building == null) return null;
 			var parts = new List<string>();
-			if (!building.BuildingState.finished) {
-				var site = panel.constructionPanel;
-				string progress = site != null && site.progressText != null ? site.progressText.text : null;
-				parts.Add(string.IsNullOrWhiteSpace(progress)
-					? Loc.T("buildings.status.construction")
-					: Loc.T("buildings.status.construction_progress", new { progress }));
-			}
+			if (!building.BuildingState.finished) parts.Add(Loc.T("buildings.status.construction"));
 			if (building.IsSleeping.Value) parts.Add(Loc.T("buildings.status.paused"));
 			if (GraphBuilderControls.Shown(panel.amountText)) parts.Add(panel.amountText.text);
 			return string.Join(", ", parts);
@@ -101,7 +95,8 @@ namespace ATSAccessibility.Screens.Buildings {
 		}
 
 		/// <summary>One of the game's priority panels (construction, deposits, lakes): a number
-		/// from -5 to 5. Shift applies it to every building of the kind, as Shift and click does.</summary>
+		/// from -5 to 5. On a construction site Shift applies it to every site, as Shift and click
+		/// does there.</summary>
 		public static void Priority(GraphBuilder b, BasePriorityPanel priority) {
 			if (!GraphBuilderControls.Shown(priority)) return;
 			b.Stepper(() => Loc.T("buildings.priority"), () => priority.input.text, priority.minusButton, priority.plusButton);
@@ -117,7 +112,9 @@ namespace ATSAccessibility.Screens.Buildings {
 			foreach (var slot in workers.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var worker = slot;
-				var node = b.Button(worker.button, () => WorkerName(worker.actor)).WithValue(() => WorkerDoing(worker.actor));
+				var node = b.Button(worker.button, () => WorkerName(worker.actor))
+					.WithValue(() => WorkerDoing(worker.actor))
+					.WithValue(() => WorkerGood(worker));
 				if (worker.actor is Villager) node.WithDetails(Details.Of(() => worker.actor));
 				else node.WithDetails(Details.OfControl(worker));
 			}
@@ -135,6 +132,13 @@ namespace ATSAccessibility.Screens.Buildings {
 		}
 
 		private static string WorkerDoing(Actor actor) => actor != null ? actor.GetTaskDescription() : null;
+
+		// The good the slot shows beside a worker: what the worker is making or carrying.
+		private static string WorkerGood(BuildingWorkerSlot slot) {
+			var status = slot.statusSlot;
+			if (slot.actor == null || status == null || !GraphBuilderControls.Shown(status.goodSlot)) return null;
+			return BuildingNodes.Amount(status.goodSlot.good);
+		}
 
 		// ---- tabs ----
 
@@ -169,7 +173,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		private static void UpgradePerk(GraphBuilder b, BuildingLevelSlot level, UpgradePerkSlot perk) {
 			if (!GraphBuilderControls.Shown(perk)) return;
 			b.Choice(perk.button, () => level.current == perk, () => perk.model.DisplayName)
-				.WithValue(() => perk.completedMarker.activeSelf ? Loc.T("buildings.upgrade.owned") : null)
+				.WithValue(() => perk.completedMarker.activeSelf ? Loc.T("buildings.upgrade.owned") : perk.model.GetAmountText())
 				.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(perk.model, perk.building)));
 		}
 
@@ -181,8 +185,10 @@ namespace ATSAccessibility.Screens.Buildings {
 			System.Func<string> label = () => BuildingNodes.Amount(slot.current);
 			System.Func<string> lacking = () => upgrades.currentPerkSlot != null && !upgrades.HasEnoughGoodsFor(index)
 				? Loc.T("buildings.cost.lacking") : null;
-			var node = slot.button.enabled ? b.Button(slot.button, label) : b.Line(slot, "cost", label);
-			node.WithValue(lacking).WithDetails(Details.Of(() => slot.current));
+			// One identity either way: the game switches the slot's button on and off as the
+			// picked perk changes.
+			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			b.AddItem(BuildingNodes.Id(slot, "cost"), node.WithValue(lacking).WithDetails(Details.Of(() => slot.current)));
 		}
 
 		// ---- effects ----
@@ -202,10 +208,17 @@ namespace ATSAccessibility.Screens.Buildings {
 				.WithDetails(Details.Of<object>(() => new PerkDetails(slot.model, slot.state)));
 		}
 
-		/// <summary>One effect shown by a plain effect slot (a decoration's, a fuel rod's).</summary>
+		/// <summary>One effect shown by a plain effect slot (a decoration's, a fuel rod's): its
+		/// name and the amount the slot shows. Where the game gives the slot a button (an effect
+		/// that can be previewed on the map), Enter presses it.</summary>
 		public static void Effect(GraphBuilder b, EffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
-			b.Line(slot, "effect", () => slot.model.DisplayName).WithDetails(Details.Of(() => slot.model));
+			System.Func<string> name = () => slot.model.DisplayName;
+			var node = GraphBuilderControls.Shown(slot.interactionButton) ? ControlNodes.Button(slot.interactionButton, name) : GraphNodes.Text(name);
+			node.SearchText = name;
+			b.AddItem(BuildingNodes.Id(slot, "effect"), node
+				.WithValue(() => slot.amountText != null && slot.amountText.textMesh != null ? slot.amountText.textMesh.text : null)
+				.WithDetails(Details.Of(() => slot.model)));
 		}
 
 		// ---- statistics ----

@@ -68,24 +68,38 @@ namespace ATSAccessibility.Screens.Buildings {
 		private static readonly Dictionary<string, float> _broken = new Dictionary<string, float>();
 		private const float RetryAfter = 2f;
 
-		/// <summary>Register the layout of panel class <typeparamref name="TPanel"/>. Call it from
-		/// your area's <c>RegisterScreens</c>. It also runs for every subclass of the class.</summary>
+		/// <summary>Register a layout for panel class <typeparamref name="TPanel"/>. Call it from
+		/// your area's <c>RegisterScreens</c>. It also runs for every subclass of the class. A class
+		/// may have several layouts (another area adding a section to a panel that is not its
+		/// own); they run in the order they were registered.</summary>
 		public static void For<TPanel>(Action<SectionList, TPanel> layout) where TPanel : BuildingPanel {
 			if (layout == null) throw new ArgumentNullException(nameof(layout));
-			foreach (var l in _layouts)
-				if (l.Panel == typeof(TPanel)) throw new InvalidOperationException("building layout registered twice: " + typeof(TPanel).Name);
 			_layouts.Add(new Layout { Panel = typeof(TPanel), Run = (sections, panel) => layout(sections, (TPanel)panel) });
 		}
 
 		/// <summary>Declare the sections of a live panel into the builder.</summary>
 		internal static void Build(GraphBuilder b, BuildingPanel panel) {
 			var sections = new SectionList();
-			// Base classes first: collect the panel's chain, then run it from the top.
-			var chain = new List<Layout>();
+			// Base classes first: the panel's class chain from the top down, and for each class its
+			// layouts in the order they were registered.
+			var chain = new List<Type>();
 			for (var type = panel.GetType(); type != null && typeof(BuildingPanel).IsAssignableFrom(type); type = type.BaseType)
-				foreach (var l in _layouts)
-					if (l.Panel == type) chain.Add(l);
-			for (int i = chain.Count - 1; i >= 0; i--) chain[i].Run(sections, panel);
+				chain.Add(type);
+			for (int i = chain.Count - 1; i >= 0; i--)
+				for (int at = 0; at < _layouts.Count; at++) {
+					var layout = _layouts[at];
+					if (layout.Panel != chain[i]) continue;
+					// A layout that throws would blank the panel on every render. It loses this
+					// one render, then sits out for a moment so the rest of the panel reads.
+					string id = "layout:" + layout.Panel.Name + ":" + at;
+					if (SittingOut(id)) continue;
+					try {
+						layout.Run(sections, panel);
+					} catch (Exception e) {
+						SitOut(id);
+						throw new InvalidOperationException("building layout for " + layout.Panel.Name + " threw; it sits out for a moment", e);
+					}
+				}
 			sections.Emit(b, panel.GetType().Name);
 		}
 

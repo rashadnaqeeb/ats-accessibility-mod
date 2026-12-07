@@ -19,6 +19,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		private const string Water = "water";
 		private const string Fuel = "fuel";
 		private const string ActiveEffects = "active";
+		private const string FuelRods = "rods";
 
 		public static void Register() {
 			BuildingSections.For<WorkshopPanel>((sections, panel) => {
@@ -26,10 +27,10 @@ namespace ATSAccessibility.Screens.Buildings {
 				sections.Add(BuildingSections.Ingredients, BuildingSections.Order.Ingredients, "buildings.section.ingredients",
 					b => ProductionSections.IngredientsStorage(b, panel.ingredientsPanel, panel.ingredientsPanel.slots), panel.ingredientsPanel);
 				sections.Add(BuildingSections.Storage, BuildingSections.Order.Storage, "buildings.section.storage", b => ProductionSections.Storage(b, panel.storagePanel), panel.storagePanel);
-				sections.Add(BuildingSections.Rainpunk, BuildingSections.Order.Rainpunk, "buildings.section.rainpunk", b => {
-					ProductionSections.Rainpunk(b, panel.rainpunkPanel);
-					ProductionSections.FuelRods(b, panel.fuelRodsPanel);
-				}, panel.rainpunkPanel);
+				sections.Add(BuildingSections.Rainpunk, BuildingSections.Order.Rainpunk, "buildings.section.rainpunk",
+					b => ProductionSections.Rainpunk(b, panel.rainpunkPanel), panel.rainpunkPanel);
+				sections.Add(FuelRods, BuildingSections.Order.Rainpunk + 50, "buildings.section.rods",
+					b => ProductionSections.FuelRods(b, panel.fuelRodsPanel), panel.fuelRodsPanel);
 			});
 
 			BuildingSections.For<BlightPostPanel>((sections, panel) => {
@@ -78,9 +79,9 @@ namespace ATSAccessibility.Screens.Buildings {
 			// A decoration: the effects it has while it stands.
 			BuildingSections.For<DecorationPanel>((sections, panel) =>
 				sections.Add(ActiveEffects, BuildingSections.Order.Effects - 50, "buildings.section.active_effects", b => {
-					if (!panel.activeEffectsParent.activeInHierarchy) return;
+					if (panel.activeEffectsParent == null || !panel.activeEffectsParent.activeInHierarchy) return;
 					foreach (var slot in panel.activeEffects) CommonSections.Effect(b, slot);
-				}, panel.activeEffectsParent.transform));
+				}, panel.activeEffectsParent != null ? panel.activeEffectsParent.transform : null));
 		}
 
 		private static UnityEngine.Component Parent(UnityEngine.Component part) => part != null ? part.transform.parent : null;
@@ -88,11 +89,12 @@ namespace ATSAccessibility.Screens.Buildings {
 		// A woodcutters' camp: which trees it may cut. One of the five is picked. With Shift held
 		// (or Backspace) the game sets the mode on every camp.
 		private static void CampModes(GraphBuilder b, CampPanel panel) {
+			// In the order the panel lists them.
 			CampMode(b, panel.noneButton);
-			CampMode(b, panel.onlyMarked);
 			CampMode(b, panel.noGlades);
-			CampMode(b, panel.noGladesAndOnlyMarked);
 			CampMode(b, panel.onlyMarkedGlades);
+			CampMode(b, panel.onlyMarked);
+			CampMode(b, panel.noGladesAndOnlyMarked);
 		}
 
 		private static void CampMode(GraphBuilder b, ToggleButton mode) {

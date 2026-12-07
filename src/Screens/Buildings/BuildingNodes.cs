@@ -13,9 +13,15 @@ namespace ATSAccessibility.Screens.Buildings {
 	/// game object (a slot, a state) rather than on one control, and the wording of goods.
 	/// </summary>
 	public static class BuildingNodes {
-		/// <summary>The identity of a node that stands for one part of a game object: focus follows
-		/// the object. <paramref name="part"/> tells the nodes of one object apart.</summary>
-		public static ControlId Id(object owner, string part) => ControlId.Referenced(owner, new PartKey(owner, part));
+		/// <summary>The identity of a node that stands for one part of a game object (a recipe's
+		/// priority line, a storage's good): focus follows the object. <paramref name="part"/>
+		/// tells the nodes of one object apart.
+		///
+		/// The object is inside the key, compared by reference, and the id carries no reference of
+		/// its own: the graph resolves a referenced id to the first node holding that reference,
+		/// so several nodes sharing one object as their reference would all collapse onto the
+		/// first of them.</summary>
+		public static ControlId Id(object owner, string part) => ControlId.Structural(new PartKey(owner, part));
 
 		/// <summary>A read-only line that belongs to a game object (a slot, a model), read live.
 		/// Skipped while the text is empty.</summary>

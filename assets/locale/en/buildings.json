@@ -18,7 +18,6 @@
 	"buildings.section.active_effects": "Active effects",
 	"buildings.section.statistics": "Statistics",
 	"buildings.status.construction": "under construction",
-	"buildings.status.construction_progress": "under construction, {progress}",
 	"buildings.status.paused": "paused",
 	"buildings.status.pause": "Paused",
 	"buildings.status.previous": "Previous building",
@@ -46,8 +45,9 @@
 	"buildings.rainpunk.engine": "Engine {number}",
 	"buildings.rainpunk.perk": "Level {level}: {name}",
 	"buildings.rainpunk.blight": "Blightrot: {percent}%",
-	"buildings.rods.insert": "Insert fuel rod, {goods}",
 	"buildings.blight.fuel": "{goods} in storage, {cysts} cysts",
 	"buildings.farm.build": "Build {building}",
-	"buildings.rainpunk.asked": "set to {level} of {max}"
+	"buildings.rainpunk.asked": "set to {level}",
+	"buildings.rods.charge": "Power left",
+	"buildings.section.rods": "Fuel rod"
 }

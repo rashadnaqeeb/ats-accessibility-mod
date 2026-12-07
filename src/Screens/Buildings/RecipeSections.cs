@@ -50,12 +50,12 @@ namespace ATSAccessibility.Screens.Buildings {
 						Priority(b, recipe, workshop.prioPanel, workshop.prioPanel.counter, workshop.prioPanel.minusButton, workshop.prioPanel.plusButton);
 					Limit(b, recipe, workshop.limitPanel);
 					Ingredients(b, workshop.ingredientsSlots);
-					AllRecipes(b, workshop.finalProductButton);
+					AllRecipes(b, recipe, workshop.finalProductButton);
 					break;
 				case BlightPostRecipeSlot post:
 					Limit(b, recipe, post.limitPanel);
 					Ingredients(b, post.ingredientsSlots);
-					AllRecipes(b, post.finalProductButton);
+					AllRecipes(b, recipe, post.finalProductButton);
 					break;
 				case GathererHutRecipeSlot hut:
 					Priority(b, recipe, hut.prioPanel);
@@ -98,7 +98,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			}).WithDetails(Details.Of(() => product.good));
 		}
 
-		/// <summary>The priority of a recipe among the building's recipes, 0 to 3.</summary>
+		/// <summary>The priority of a recipe among the building's recipes, 0 to 3. Shift and Ctrl
+		/// mean nothing here: the game's buttons step by one.</summary>
 		public static void Priority(GraphBuilder b, object recipe, RecipePrioPanel panel) {
 			if (panel != null) Priority(b, recipe, panel, panel.counter, panel.minusButton, panel.plusButton);
 		}
@@ -140,13 +141,17 @@ namespace ATSAccessibility.Screens.Buildings {
 				if (!GraphBuilderControls.Shown(slot) || slot.state == null) continue;
 				var ingredient = slot;
 				Func<string> label = () => Loc.T("buildings.recipe.ingredient", new { goods = Allowed(ingredient.state) });
+				// The slot marks an ingredient no allowed good of which is in stock.
+				Func<string> lacking = () => Lacking(ingredient.highlight) ? Loc.T("buildings.cost.lacking") : null;
 				Action details = Details.Of(() => ingredient.GetGood());
+				var node = ingredient.button.enabled ? ControlNodes.Button(ingredient.button, label) : GraphNodes.Text(label);
 				// Keyed by the recipe's own ingredient list, so it moves with the recipe.
-				if (ingredient.button.enabled)
-					b.AddItem(BuildingNodes.Id(ingredient.state, "ingredient"), ControlNodes.Button(ingredient.button, label).WithDetails(details));
-				else b.Line(ingredient.state, "ingredient", label).WithDetails(details);
+				b.AddItem(BuildingNodes.Id(ingredient.state, "ingredient"), node.WithValue(lacking).WithDetails(details));
 			}
 		}
+
+		private static bool Lacking(GoodsSetSlotHighlight highlight)
+			=> highlight != null && (highlight.activeHighlight.gameObject.activeSelf || highlight.lockedHighlight.gameObject.activeSelf);
 
 		// The goods a slot may use, the one the workers take first leading, as the slot's own icon
 		// picks it: by priority, highest first.
@@ -159,9 +164,9 @@ namespace ATSAccessibility.Screens.Buildings {
 		}
 
 		/// <summary>The slot's button that opens the game's recipes window on the product.</summary>
-		public static void AllRecipes(GraphBuilder b, Component button) {
-			if (button == null) return;
-			b.Button(button, () => Loc.T("buildings.recipe.all"));
+		public static void AllRecipes(GraphBuilder b, object recipe, Component button) {
+			if (!GraphBuilderControls.Shown(button)) return;
+			b.AddItem(BuildingNodes.Id(recipe, "all"), ControlNodes.Button(button, () => Loc.T("buildings.recipe.all")));
 		}
 	}
 }

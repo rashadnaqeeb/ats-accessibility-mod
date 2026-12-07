@@ -49,8 +49,10 @@ namespace ATSAccessibility.Screens.Buildings {
 			var building = BuildingPanel.currentBuilding;
 			if (View == null || building == null || ReferenceEquals(building, _heard)) return;
 			_heard = building;
-			// The game changed the building under the focus: queued, like any change it makes.
-			Tts.Speak(CommonSections.Heading(View));
+			// The panel turns to another building only when its previous or next button is
+			// pressed, so this answers the player's key: it interrupts, and a quick run of
+			// presses leaves no trail of old names.
+			Tts.Speak(CommonSections.Heading(View), interrupt: true);
 		}
 	}
 }
