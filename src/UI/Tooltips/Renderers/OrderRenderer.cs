@@ -190,12 +190,20 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (effect == null) continue;
 				if (!headed) doc.Heading(GameData.Text(Rewards));
 				headed = true;
-				// The slot's own two texts: the effect's name and the amount written on its icon.
-				string name = effect.DisplayName;
-				string amount = OrderObjectiveRenderer.Read(() => effect.GetAmountText());
-				if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(amount))) doc.Line(name, effect);
-				else doc.Fact(name, amount, effect);
+				doc.Line(RewardLine(effect), effect);
 			}
+		}
+
+		/// <summary>An effect as a reward, on one line: the reward slot's own two texts, the
+		/// effect's name and the amount written on its icon ("Box of Tools: 6"), or the name
+		/// alone. Screens that speak a reward use this, so their line and the page agree.</summary>
+		public static string RewardLine(EffectModel effect) {
+			if (effect == null) return null;
+			string name = effect.DisplayName;
+			string amount = OrderObjectiveRenderer.Read(() => effect.GetAmountText());
+			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(amount))
+				? name
+				: Loc.T("tooltips.fact", new { label = name, value = amount });
 		}
 	}
 
@@ -232,7 +240,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>The objective as one line of its order's page: the HUD's own line for a
 		/// running order ("3/10 Planks"), the name and the amount asked otherwise, then what is
 		/// in storage when the objective is about something stored.</summary>
-		internal static string Summary(OrderObjective objective) {
+		public static string Summary(OrderObjective objective) {
 			var logic = objective.Logic;
 			string text = objective.State != null
 				? Read(() => logic.GetObjectiveText(objective.State))
@@ -261,7 +269,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		/// <summary>The objective slot's warning (a building the settlement cannot build), or
 		/// null. It reads the settlement's content, so there is none outside one.</summary>
-		internal static string Warning(OrderLogic logic) =>
+		public static string Warning(OrderLogic logic) =>
 			GameData.InSettlement ? Read(() => logic.GetWarningText()) : null;
 
 		/// <summary>A text of an objective or an effect. Some of them read the settlement's
