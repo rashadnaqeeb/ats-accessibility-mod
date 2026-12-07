@@ -13,6 +13,8 @@ namespace ATSAccessibility.Screens.Economy {
 			ScreenManager.Register(new BlackMarketScreen());
 			ScreenManager.Register(new AltarScreen());
 			ScreenManager.Register(new ForgeScreen());
+			ScreenManager.Register(new RecipesScreen());
+			ScreenManager.Register(new PaymentsScreen());
 		}
 		public static void RegisterInput() { }
 		public static void RegisterSettings() { }

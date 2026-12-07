@@ -1,0 +1,405 @@
+using System;
+using System.Collections.Generic;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using Eremite;
+using Eremite.Buildings;
+using Eremite.Buildings.UI;
+using Eremite.Model;
+using Eremite.View.HUD;
+using Eremite.View.Popups;
+using Eremite.View.Popups.Recipes;
+using TMPro;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.Economy {
+	/// <summary>
+	/// The recipes window: every good that can be made (or, searching by ingredient, every good
+	/// that is used), and which buildings do it. The stops: the game's row of windows, the goods
+	/// categories, the search (text, by product or by ingredient, Show All), the goods, the goods
+	/// related to the picked recipe, the window's buttons. Focus starts in the goods.
+	///
+	/// A good is a tree group, and its expansion is the game's own: Right, Left or Enter press the
+	/// slot's expand button, and the group is open while the slot is. Expanding picks the first
+	/// recipe in the game, which fills the related goods. Inside are the limits, then one group
+	/// per recipe: a built workshop's is the recipe's switch (Enter turns it on or off) and holds
+	/// the workshop's own limit and ingredients; one not built yet only shows the recipe and, with
+	/// its blueprint, a Build button.
+	///
+	/// The game reuses its slots by position on every search and takes the recipe slots from a
+	/// pool, so nothing here is identified by a slot: a good by its name, a recipe by the good,
+	/// the building and the recipe's name.
+	/// </summary>
+	public sealed class RecipesScreen: PopupScreen<RecipesPopup> {
+		private const string GoodsStop = "goods";
+
+		public RecipesScreen() : base(titleKey: "economy.recipes.title", close: p => p.hideButton) { }
+
+		public override bool IsPlayerWindow => true;
+
+		public override object InitialFocusStop => GoodsStop;
+
+		protected override void Build(GraphBuilder b, RecipesPopup popup) {
+			Windows(b, popup);
+			Categories(b, popup);
+			Search(b, popup);
+			Goods(b, popup);
+			Related(b, popup);
+
+			b.BeginStop("buttons");
+			// Save and Load are pictures named by their tooltips. The game answers neither with more
+			// than a sound.
+			b.Button(popup.saveButton, () => Details.NameOfControl(popup.saveButton) ?? Loc.T("economy.recipes.save"))
+				.Says(popup.saveButton, () => Loc.T("economy.recipes.saved"));
+			b.Button(popup.loadButton, () => Details.NameOfControl(popup.loadButton) ?? Loc.T("economy.recipes.load"))
+				.Says(popup.loadButton, () => Loc.T("economy.recipes.loaded"));
+			// The button's own text names the game's key for it, which the mod's type-ahead takes.
+			b.Button(popup.resetButton, () => Loc.T("economy.recipes.reset"))
+				.Says(popup.resetButton, () => Changed(popup, popup.currentCategoryText.text));
+			b.Button(popup.hideButton, () => Loc.T("common.action.close"));
+		}
+
+		/// <summary>The row of buttons the game puts on top of this popup and its siblings (orders,
+		/// trading post, trade routes, consumption...): each opens that window in place of this one.
+		/// It is no field of the popup but the "Top Menu" child of its content.</summary>
+		internal static void Windows(GraphBuilder b, Popup popup) {
+			var menu = popup.content != null ? popup.content.Find("Top Menu") : null;
+			if (menu == null) return;
+			b.BeginStop("windows");
+			new ViewReader(b).Read(menu);
+		}
+
+		// ---- what is listed ----
+
+		private static int Count(RecipesPopup popup) {
+			int count = 0;
+			foreach (var slot in popup.globalSlots)
+				if (slot.gameObject.activeSelf) count++;
+			return count;
+		}
+
+		private static string Found(RecipesPopup popup) => Loc.T("economy.recipes.found", new { count = Count(popup) });
+
+		// The answer to a key that changed the list: the control's new state and how many goods it left.
+		private static string Changed(RecipesPopup popup, string state)
+			=> string.IsNullOrEmpty(state) ? null : Loc.T("economy.recipes.changed", new { state, found = Found(popup) });
+
+		private static void FiltersList(NodeVtable node, RecipesPopup popup) {
+			var state = node.StateText;
+			if (state != null) node.StateText = () => Changed(popup, state());
+		}
+
+		private static void Categories(GraphBuilder b, RecipesPopup popup) {
+			b.BeginStop("categories").PushContext(Loc.T("economy.recipes.categories"), Loc.T("common.role.list"));
+			foreach (var slot in popup.categoriesSlots)
+				FiltersList(b.Choice(slot.button, () => popup.currentCategorySlot == slot, () => slot.GetTooltipDesc()), popup);
+			b.PopContext();
+		}
+
+		private static void Search(GraphBuilder b, RecipesPopup popup) {
+			var bar = popup.searchBar;
+			b.BeginStop("search");
+			// The game searches when the edit ends; the count is live, so the result is then heard.
+			b.TextField(bar.inputField).WithValue(() => Found(popup));
+			b.Button(bar.clearButton, () => Loc.T("economy.recipes.clear")).Says(bar.clearButton, () => Found(popup));
+			Func<string> type = () => GameData.Text(bar.GetSearchType() == SearchType.Ingredient
+				? "GameUI_RecipesPopup_SearchType_Ingredient" : "GameUI_RecipesPopup_SearchType_Result");
+			b.Button(bar.typeToggle.button, () => Loc.T("economy.recipes.search_by")).WithValue(type, live: false)
+				.WithDetails(Details.OfControl(bar.GetSearchType() == SearchType.Ingredient ? bar.typeToggle.ingredientsIcon : bar.typeToggle.productsIcon))
+				.Says(bar.typeToggle.button, () => Changed(popup, type()));
+			FiltersList(b.Toggle(bar.allToggle), popup);
+		}
+
+		// ---- the goods ----
+
+		private static ControlId GoodId(string good) => ControlId.Structural("economy:recipes:good:" + good);
+
+		private static void Goods(GraphBuilder b, RecipesPopup popup) {
+			// The game's heading: the category and what is searched by, "All (Product)".
+			b.BeginStop(GoodsStop).PushContext(popup.currentCategoryText.text, Loc.T("common.role.list"));
+			bool any = false;
+			foreach (var slot in popup.globalSlots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				any = true;
+				Good(b, popup, slot);
+			}
+			if (!any) b.Line("economy:recipes:none", () => Loc.T("economy.recipes.none"));
+			b.PopContext();
+		}
+
+		private static void Good(GraphBuilder b, RecipesPopup popup, GlobalRecipeSlot slot) {
+			string good = slot.good;
+			var model = MB.Settings.GetGood(good);
+			var head = GraphNodes.Group(() => model.displayName.Text)
+				// None is live: the line would speak with every good made while the game runs.
+				.WithValue(() => Loc.T("economy.recipes.stored", new { amount = GameMB.StorageService.Main.GetAmount(good) }), live: false)
+				.WithValue(() => GraphBuilderControls.Shown(slot.limitPanel) && slot.limitPanel.current > 0
+					? Loc.T("economy.recipes.limited", new { amount = slot.limitPanel.current }) : null, live: false)
+				.WithValue(() => GameMB.StoragePrefsService.IsLimitActive(good)
+					? Loc.T("economy.recipes.reserved", new { amount = GameMB.StoragePrefsService.GetLimit(good) }) : null, live: false)
+				.With(GraphNodes.TooltipPart(() => Grades(slot)))
+				.WithDetails(Details.Of(model));
+			head.OnExpand = () => SetExpanded(slot, true);
+			head.OnCollapse = () => SetExpanded(slot, false);
+			b.BeginGroup(GoodId(good), head, expanded: slot.isExpanded);
+			if (slot.isExpanded) {
+				string prefix = "economy:recipes:" + good + ":";
+				if (GraphBuilderControls.Shown(slot.limitPanel)) {
+					var limit = slot.limitPanel;
+					Limit(b, prefix + "limit", () => ControlLabels.RowLabel(limit.minusButton), () => limit.current,
+						limit.input, limit.minusButton, limit.plusButton).WithDetails(Details.Of(model));
+				}
+				Reserve(b, prefix, good, slot.storageLimitPanel);
+				foreach (var workshop in slot.usedSlots)
+					if (GraphBuilderControls.Shown(workshop)) Workshop(b, popup, slot, workshop, prefix);
+				foreach (var preview in slot.usedPreviewSlots)
+					if (GraphBuilderControls.Shown(preview)) Preview(b, slot, preview, prefix);
+			}
+			b.EndGroup();
+		}
+
+		// The button flips the slot, so it is pressed only when the slot is not already as wanted.
+		private static void SetExpanded(GlobalRecipeSlot slot, bool expanded) {
+			if (slot.isExpanded != expanded && !Press.Left(slot.expandButton)) ControlNodes.Refuse();
+		}
+
+		// The counters of the collapsed slot: how many of the listed recipes have each grade, best first.
+		private static string Grades(GlobalRecipeSlot slot) {
+			var grades = new List<RecipeGradeModel>();
+			foreach (var grade in MB.Settings.recipesGrades)
+				if (grade.isVisible && slot.CountRecipesWithGrade(grade) > 0) grades.Add(grade);
+			grades.Sort((x, y) => y.level.CompareTo(x.level));
+			var parts = new List<string>();
+			foreach (var grade in grades)
+				parts.Add(Loc.T("economy.recipes.graded", new { count = slot.CountRecipesWithGrade(grade), grade = Icons.Stars(grade.level) }));
+			return string.Join(", ", parts);
+		}
+
+		// ---- limits ----
+
+		// The frame Enter started an edit of a limit: the edit speaks for itself on that frame.
+		private static int _editFrame = -1;
+
+		// A production limit: Left and Right press its minus and plus (Shift ten, Ctrl five, as in the
+		// game), Enter types into its field. The game writes no limit as a dash.
+		private static NodeVtable Limit(GraphBuilder b, string key, Func<string> label, Func<int> amount, TMP_InputField input, Component minus, Component plus) {
+			Func<string> value = () => amount() == 0 ? Loc.T("economy.recipes.unlimited") : amount().ToString();
+			var node = ControlNodes.Stepper(label, value, minus, plus);
+			// Not live: typing into the field already speaks every change.
+			node.Announcements = new List<NodeAnnouncement> {
+				GraphNodes.LabelPart(label),
+				GraphNodes.ValuePart(value, live: false),
+				GraphNodes.DisabledPart(() => Press.CanPress(minus) || Press.CanPress(plus)),
+			};
+			var stepped = node.StateText;
+			node.StateText = () => _editFrame == Time.frameCount ? null : stepped();
+			node.OnActivate = () => {
+				_editFrame = Time.frameCount;
+				if (!TextEntry.Begin(input, label)) ControlNodes.Refuse();
+			};
+			b.AddItem(ControlId.Structural(key), node);
+			return node;
+		}
+
+		// The amount of the good kept back from production: a switch and a number under one label of
+		// the game's ("Minimum Reserve"). Typing an amount switches the reserve on or off in the
+		// service without the switch noticing, so the state is asked of the service, and a click
+		// that only brought the switch back in step is followed by the one the player meant.
+		private static void Reserve(GraphBuilder b, string prefix, string good, GlobalRecipeStorageLimitPanel panel) {
+			Func<string> label = () => ControlLabels.RowLabel(panel.inputField);
+			Func<bool> active = () => GameMB.StoragePrefsService.IsLimitActive(good);
+			var button = panel.limitToggle.button;
+			if (GraphBuilderControls.Shown(button)) {
+				var node = ControlNodes.Toggle(button, active, label);
+				var press = node.OnActivate;
+				node.OnActivate = () => {
+					bool was = active();
+					press();
+					if (active() == was && Press.CanPress(button)) press();
+				};
+				b.AddItem(ControlId.Structural(prefix + "reserve"), node);
+			}
+			if (GraphBuilderControls.Shown(panel.inputField))
+				b.AddItem(ControlId.Structural(prefix + "reserve.amount"),
+					ControlNodes.TextField(panel.inputField, label).WithDetails(Details.OfControl(panel)));
+		}
+
+		// ---- the recipes of a good ----
+
+		private static void Workshop(GraphBuilder b, RecipesPopup popup, GlobalRecipeSlot owner, RecipesPopupWorkshopSlot slot, string prefix) {
+			var state = slot.recipe;
+			var recipe = slot.GetRecipe();
+			var view = slot.recipeSlot;
+			string key = prefix + slot.workshop.Base.Id + ":" + state.model;
+			var head = ControlNodes.Toggle(view.toggleButton, () => state.active, () => slot.buildingNameText.text);
+			Describe(head, owner, recipe);
+			b.BeginGroup(ControlId.Structural(key), head);
+			Output(b, key, () => view.goodSlot.good, view.timeText);
+			if (GraphBuilderControls.Shown(view.limitPanel)) {
+				var limit = view.limitPanel;
+				Limit(b, key + ":limit", () => Loc.T("economy.recipes.limit"), () => state.limit, limit.input, limit.minusButton, limit.plusButton);
+				// Its own limit, or the one set above for every workshop.
+				if (GraphBuilderControls.Shown(limit.lockButton))
+					b.AddItem(ControlId.Structural(key + ":own"),
+						ControlNodes.Toggle(limit.lockButton, () => state.isLimitLocal, () => Loc.T("economy.recipes.own_limit"))
+							.WithDetails(Details.OfControl(limit.lockTooltipTrigger)));
+			} else if (slot.noLimitPanel.activeInHierarchy) {
+				// The blight post has no limit of its own; the game says so in this place.
+				var text = slot.noLimitPanel.GetComponentInChildren<TMP_Text>(false);
+				if (text != null) b.Line(key + ":nolimit", () => text.text);
+			}
+			int index = 0;
+			foreach (var ingredient in view.ingredientsSlots)
+				if (GraphBuilderControls.Shown(ingredient)) Ingredient(b, key + ":ingredient:" + index++, ingredient);
+			if (view.finalProductButton != null && Press.CanPress(view.finalProductButton)) {
+				string product = recipe.producedGood.Name;
+				var node = ControlNodes.Button(view.finalProductButton, () => Loc.T("economy.recipes.recipes_for", new { name = recipe.producedGood.DisplayName }));
+				Follow(node, popup, product);
+				b.AddItem(ControlId.Structural(key + ":product"), node.WithDetails(Details.Of(recipe.producedGood)));
+			}
+			ShowRelated(b, key, slot.button, slot.highlight);
+			// The game closes the window and opens the building.
+			b.AddItem(ControlId.Structural(key + ":go"),
+				ControlNodes.Button(slot.previewButton, () => Loc.T("economy.recipes.go")).WithDetails(Details.Of(slot.workshop.Base)));
+			b.EndGroup();
+		}
+
+		private static void Preview(GraphBuilder b, GlobalRecipeSlot owner, RecipesPopupWorkshopPreviewSlot slot, string prefix) {
+			var recipe = slot.recipe;
+			var view = slot.recipeSlot;
+			string key = prefix + slot.workshop.Name + ":" + recipe.Name;
+			var head = GraphNodes.Group(() => slot.buildingNameText.text)
+				// The game shows the build button only for a building the player has the blueprint of.
+				.WithValue(() => Loc.T(slot.buildButton.gameObject.activeSelf ? "economy.recipes.not_built" : "economy.recipes.no_blueprint"));
+			Describe(head, owner, recipe);
+			b.BeginGroup(ControlId.Structural(key), head);
+			Output(b, key, () => view.finalGood.good, view.timeText);
+			// Clicking one of these in the game only changes which alternative it pictures: the line
+			// names them all.
+			for (int i = 0; i < recipe.requiredGoods.Length; i++) {
+				var set = recipe.requiredGoods[i];
+				b.Line(key + ":ingredient:" + i, () => Loc.T("economy.recipes.ingredient", new { goods = Details.NameOf(set) }))
+					.WithDetails(Details.Of(set));
+			}
+			ShowRelated(b, key, slot.button, slot.highlight);
+			if (GraphBuilderControls.Shown(slot.buildButton))
+				b.AddItem(ControlId.Structural(key + ":build"),
+					ControlNodes.Button(slot.buildButton, () => Loc.T("economy.recipes.build")).WithDetails(Details.Of(slot.workshop)));
+			b.EndGroup();
+		}
+
+		// What a recipe's line says after the building: searching by ingredient, what it makes; its grade.
+		private static void Describe(NodeVtable head, GlobalRecipeSlot owner, WorkshopRecipeModel recipe) {
+			head.WithValue(() => owner.type == SearchType.Ingredient ? recipe.producedGood.DisplayName : null, live: false)
+				.WithValue(() => Icons.Stars(recipe.grade.level), live: false)
+				.WithDetails(Details.Of(recipe));
+		}
+
+		private static void Output(GraphBuilder b, string key, Func<Good> good, TMP_Text time)
+			=> b.Line(key + ":output", () => Loc.T("economy.recipes.output", new { goods = Details.NameOf(good()), time = time.text }))
+				.WithDetails(Details.Of(good));
+
+		// A slot with alternatives is a button that opens the game's ring of ingredients
+		// (IngredientsMenuScreen); a slot with one good is only a line.
+		private static void Ingredient(GraphBuilder b, string key, IngredientSlot slot) {
+			Func<string> label = () => Loc.T("economy.recipes.ingredient", new { goods = Allowed(slot.state) });
+			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			b.AddItem(ControlId.Structural(key), node
+				.WithValue(() => Lacking(slot.highlight) ? Loc.T("economy.recipes.lacking") : null)
+				.WithDetails(Details.Of(() => slot.GetGood())));
+		}
+
+		// The slot marks an ingredient none of whose allowed goods is in stock.
+		private static bool Lacking(GoodsSetSlotHighlight highlight)
+			=> highlight != null && (highlight.activeHighlight.gameObject.activeSelf || highlight.lockedHighlight.gameObject.activeSelf);
+
+		// The goods a slot may use, by priority, highest first, as the slot picks its picture.
+		private static string Allowed(IngredientState[] options) {
+			var names = new List<string>();
+			for (int priority = 3; priority >= 0; priority--)
+				foreach (var option in options)
+					if (option.allowed && option.priority == priority) names.Add(Details.NameOf(option.good));
+			return names.Count == 0 ? Loc.T("economy.recipes.ingredient_none") : string.Join(", ", names);
+		}
+
+		// The click on the recipe's row: it fills the related goods. The game ignores it when the row
+		// is a pooled slot that was the picked one before it was reused; that must be heard.
+		private static void ShowRelated(GraphBuilder b, string key, Component button, UIHighlight highlight) {
+			var node = ControlNodes.Choice(button, () => highlight.isOn, () => Loc.T("economy.recipes.show_related"));
+			var press = node.OnActivate;
+			node.OnActivate = () => {
+				press();
+				if (!highlight.isOn) ControlNodes.Refuse();
+			};
+			b.AddItem(ControlId.Structural(key + ":related"), node);
+		}
+
+		// ---- the goods related to the picked recipe ----
+
+		private static void Related(GraphBuilder b, RecipesPopup popup) {
+			b.BeginStop("related").PushContext(Loc.T("economy.recipes.related"), Loc.T("common.role.list"));
+			b.Text(popup.noRelatedGoodsText);
+			int open = 0;
+			foreach (var slot in popup.relatedGoodsSlots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				// The game parts the recipe's ingredients with a gap; the goods between two gaps are
+				// alternatives of one ingredient.
+				int number = 1;
+				foreach (var gap in popup.relatedGoodsSpaces)
+					if (gap.gameObject.activeSelf && gap.transform.GetSiblingIndex() < slot.transform.GetSiblingIndex()) number++;
+				if (number != open) {
+					if (open != 0) b.PopContext();
+					b.PushContext(Loc.T("economy.recipes.ingredient_number", new { number }));
+					open = number;
+				}
+				RelatedGood(b, popup, slot, number.ToString());
+			}
+			if (open != 0) b.PopContext();
+			if (GraphBuilderControls.Shown(popup.relatedProductSlot)) {
+				b.PushContext(Loc.T("economy.recipes.product"));
+				RelatedGood(b, popup, popup.relatedProductSlot, "product");
+				b.PopContext();
+			}
+			b.PopContext();
+		}
+
+		// Enter searches: an ingredient for what makes it, the product for what it is used in.
+		private static void RelatedGood(GraphBuilder b, RecipesPopup popup, GoodSlotButton slot, string place) {
+			string good = slot.good.name;
+			var model = MB.Settings.GetGood(good);
+			var node = ControlNodes.Button(slot.button, () => model.displayName.Text)
+				.WithValue(() => Loc.T("economy.recipes.stored", new { amount = GameMB.StorageService.Main.GetAmount(good) }), live: false)
+				.WithDetails(Details.Of(model));
+			Follow(node, popup, good);
+			b.AddItem(ControlId.Structural("economy:recipes:related:" + place + ":" + good), node);
+		}
+
+		// A press that searches for a good replaces the list, and what was focused with it: focus goes
+		// to that good in the new list, or to the list when the search did not find it.
+		private static void Follow(NodeVtable node, RecipesPopup popup, string good) {
+			var press = node.OnActivate;
+			node.OnActivate = () => {
+				press();
+				foreach (var slot in popup.globalSlots)
+					if (GraphBuilderControls.Shown(slot) && slot.good == good) {
+						Navigation.FocusNode(GoodId(good));
+						return;
+					}
+				Navigation.FocusStop(GoodsStop);
+			};
+		}
+	}
+
+	internal static class RecipesScreenNodes {
+		/// <summary>Make Enter click the control and then say what came of it.</summary>
+		public static NodeVtable Says(this NodeVtable node, Component control, Func<string> result) {
+			node.OnActivate = () => {
+				if (!Press.Left(control)) ControlNodes.Refuse();
+				else Tts.Speak(result(), interrupt: true);
+			};
+			return node;
+		}
+	}
+}
