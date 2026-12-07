@@ -7,6 +7,9 @@ namespace ATSAccessibility.Screens.Economy {
 			ScreenManager.Register(new PopupScreen<Eremite.Buildings.UI.Trade.TraderAssaultPopup>(titleKey: "economy.assault.title", close: p => p.cancelButton));
 			ScreenManager.Register(new TraderAssaultResultScreen());
 			ScreenManager.Register(new TradeRoutesScreen());
+			ScreenManager.Register(new ConsumptionScreen());
+			ScreenManager.Register(new TrendsScreen());
+			ScreenManager.Register(new ResolveScreen());
 		}
 		public static void RegisterInput() { }
 		public static void RegisterSettings() { }
