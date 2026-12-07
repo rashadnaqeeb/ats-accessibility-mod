@@ -34,7 +34,8 @@ namespace ATSAccessibility.Map {
 		private readonly MapHud _hud;
 		private readonly MapModes _modes;
 
-		private bool _arriving;        // the next focus is the first since the map appeared
+		private object _map;           // the loaded map this screen last stood on
+		private bool _arriving;        // the next focus is the first on a newly loaded map
 		private int _sayMapAfter = -1; // the frame of a return to the map, whose "Map" is still owed
 		// An Escape that did something here, or was still down when focus came back, is spent: the
 		// game does not get that press, in that frame or while the key stays down.
@@ -56,6 +57,10 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>Spoken on arriving: which map this is.</summary>
 		protected abstract string ArrivalName { get; }
+
+		/// <summary>The game object that stands for the loaded map (its controller): a different one
+		/// means a different settlement or a fresh world map. Null with no map.</summary>
+		protected abstract object MapIdentity { get; }
 
 		/// <summary>The game's live camera rig for this map, or null.</summary>
 		protected abstract Transform CameraRig { get; }
@@ -129,7 +134,17 @@ namespace ATSAccessibility.Map {
 			else BuildPlaceholder(b);
 		}
 
-		public override void OnPush() => _arriving = true;
+		// The screen can leave the stack and come back on the same map (the screen manager sets base
+		// screens aside under a game popup no mod screen covers). Only a new map is an arrival, and
+		// only a new map ends what belonged to the old one.
+		public override void OnPush() {
+			object map = MapIdentity;
+			if (ReferenceEquals(map, _map)) return;
+			_map = map;
+			_arriving = true;
+			_modes.Drop();
+			Camera.Stop();
+		}
 
 		public override void OnFocus() {
 			SpendEscape();
@@ -156,7 +171,9 @@ namespace ATSAccessibility.Map {
 		}
 
 		public override void OnPop() {
-			// The map is gone: its mode and the camera glide go with it.
+			if (MapIdentity != null) return; // set aside, not gone
+			// The map is gone: its mode and the camera hold go with it.
+			_map = null;
 			_modes.Drop();
 			Camera.Stop();
 		}

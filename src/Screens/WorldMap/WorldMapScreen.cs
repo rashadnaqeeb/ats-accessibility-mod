@@ -21,6 +21,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		public override bool IsActive() => HexMap.Loaded;
 
+		protected override object MapIdentity => HexMap.Loaded ? WorldController.Instance : null;
+
 		private static Eremite.View.Cameras.WorldCameraController GameCamera {
 			get {
 				var controller = WorldController.Instance;

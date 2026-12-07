@@ -22,6 +22,8 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		public override bool IsActive() => SettlementMap.Loaded;
 
+		protected override object MapIdentity => SettlementMap.Loaded ? GameController.Instance : null;
+
 		private static Eremite.View.Cameras.CameraController GameCamera {
 			get {
 				var controller = GameController.Instance;
