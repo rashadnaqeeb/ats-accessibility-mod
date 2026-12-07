@@ -12,12 +12,16 @@ namespace ATSAccessibility.Screens.Choices {
 	/// Enter presses the group's own button.
 	/// </summary>
 	public sealed class NewcomersScreen: PopupScreen<NewcomersPopup> {
-		public NewcomersScreen() : base(titleKey: "choices.newcomers.title", close: p => p.hideButton) { }
+		public NewcomersScreen() : base(title: p => ChoiceParts.Header(p, "Header"), titleKey: "choices.newcomers.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, NewcomersPopup popup) {
 			b.BeginStop("groups");
+			b.Dialogue(popup.dialogueRect);
+			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
+				if (first) b.SetStart(ControlNodes.Id(slot.button));
+				first = false;
 				b.Button(slot.button, () => Villagers(slot))
 					.WithValue(() => Goods(slot))
 					.WithDetails(Details.Of(() => slot.group))
@@ -26,7 +30,7 @@ namespace ATSAccessibility.Screens.Choices {
 
 			b.BeginStop("buttons");
 			b.Poll(popup.pollPanel);
-			b.Button(popup.hideButton);
+			b.Close(popup.hideButton);
 		}
 
 		// "3 Beavers, 2 Humans": the group the slot was set up with.

@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Choices {
 	///   popup's own "picked n of m" text, and Close.
 	/// </summary>
 	public sealed class WildcardScreen: PopupScreen<WildcardPopup> {
-		public WildcardScreen() : base(titleKey: "choices.wildcard.title", close: p => p.hideButton) { }
+		public WildcardScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.wildcard.title", close: p => p.hideButton) { }
 
 		public override object InitialFocusStop => "buildings";
 
@@ -27,8 +27,12 @@ namespace ATSAccessibility.Screens.Choices {
 			b.Button(search.clearButton, () => Loc.T("choices.wildcard.clear"));
 
 			b.BeginStop("buildings");
+			b.Dialogue(popup, "Dialogue");
+			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
+				if (first) b.SetStart(ControlNodes.Id(slot.button));
+				first = false;
 				b.StartRow();
 				b.Toggle(slot.button, () => popup.picks.Contains(slot.model), () => slot.nameText.text)
 					.WithValue(() => slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null)
@@ -40,7 +44,7 @@ namespace ATSAccessibility.Screens.Choices {
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text)
 				.WithResult(popup.confirmButton, () => Loc.T("choices.wildcard.done"));
-			b.Button(popup.hideButton);
+			b.Close(popup.hideButton);
 		}
 	}
 }

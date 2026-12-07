@@ -5,7 +5,6 @@ using Eremite;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Result;
 using Eremite.View.HUD.Rewards;
-using Eremite.View.UI;
 using Eremite.WorldMap.UI;
 using UnityEngine;
 
@@ -13,26 +12,37 @@ namespace ATSAccessibility.Screens.Choices {
 	/// <summary>
 	/// The rewards pack popup (the game's RewardsPackPopup): what an event has just granted. The
 	/// popup's header is the screen's name; its text, each good with its amount and each effect
-	/// follow as lines, then its one button. Space on a good or an effect gives its page.
+	/// follow as lines, then its OK button. Space on a good or an effect gives its page. Right of
+	/// an effect is its preview button, where the game shows one.
 	/// </summary>
 	public sealed class RewardsPackScreen: PopupScreen<RewardsPackPopup> {
 		public RewardsPackScreen() : base(title: p => p.header, close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, RewardsPackPopup popup) {
-			Reader(b, popup)
-				.On<GoodSlot>(slot => b.Good(slot))
-				.On<EffectSlot>(slot => b.Effect(slot))
-				.Read(Content(popup));
+			b.Text(popup.desc);
+			b.Text(popup.rewardsHeader);
+			foreach (var slot in popup.goodsSlots) b.Good(slot);
+			foreach (var slot in popup.effectsSlots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				b.StartRow();
+				b.Effect(slot);
+				b.Button(slot.interactionButton);
+				b.EndRow();
+			}
+			b.Close(popup.hideButton);
 		}
 	}
 
 	/// <summary>
 	/// The end of a settlement (the game's GameResultPopup): won or lost. The header is the
-	/// screen's name. The first Tab stop is everything the popup shows: the verdict, the score
-	/// or the world event's outcome (two tabs, when the game shows both), the experience gained,
-	/// the deeds completed and the rewards, which the game adds one by one over a few seconds.
-	/// The second is its buttons: Continue, where the game allows playing on, and the way back
-	/// to the world map.
+	/// screen's name. Tab stops, in the popup's own order:
+	///
+	/// - the verdict, the level and experience gained, the rewards and the deeds completed, which
+	///   the game adds one by one over a few seconds;
+	/// - the tabs of the right-hand panel (score, statistics, the world event), where the game
+	///   shows it, and after them the shown tab's page;
+	/// - the buttons: Continue, where the game allows playing on, and the way back to the world
+	///   map.
 	///
 	/// The game lets nobody leave this popup except by one of those buttons, so Escape does
 	/// nothing here.
@@ -43,28 +53,42 @@ namespace ATSAccessibility.Screens.Choices {
 		protected override Component CloseControl(GameResultPopup popup) => null;
 
 		protected override void Build(GraphBuilder b, GameResultPopup popup) {
-			var tabs = popup.GetComponentInChildren<AnimatedTabsPanel>(false);
 			b.BeginStop("result");
-			Reader(b, popup)
-				.Skip(popup.menuButton, popup.continueButton, popup.decisionPopup)
-				.On<AnimatedTab>(tab => b.Tab(tab, tabs))
-				// A score line: what was counted and the points it gave; its page says how.
-				.On<ScoreSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.score.text }))
-					.WithDetails(Details.OfText(() => slot.label.text, () => slot.data?.tooltip)))
-				.On<LabelValueSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.value.text })))
-				.On<GoalProgressionSlot>(slot => b.LineOf(slot, () => slot.amountText.text)
-					.WithDetails(Details.OfText(() => slot.model.displayName.Text, () => slot.model.Description)))
-				.On<MetaRewardProgressionSlot>(slot => b.LineOf(slot, () => slot.amountText.text)
-					.WithDetails(Details.OfText(() => slot.model.DisplayName, () => slot.model.Description)))
-				.On<MetaCurrencySlot>(slot => b.LineOf(slot, () => Currency(slot))
-					.WithDetails(Details.Of(() => MB.Settings.GetMetaCurrency(slot.currency.name).good)))
-				.On<SealFragmentsSlot>(slot => b.LineOf(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text })))
-				.Read(Content(popup));
+			Slots(b, popup).Read(popup.progressionPanel.transform);
+
+			// Absent in a tutorial settlement.
+			var right = popup.GetComponentInChildren<GameResultTabsPanel>(false);
+			if (right != null) {
+				var tabs = right.tabsPanel;
+				b.BeginStop("tabs");
+				foreach (var tab in tabs.tabs) {
+					b.Tab(tab, tabs);
+					if (tabs.current == tab) b.SetStart(ControlNodes.Id(tab));
+				}
+				// The pages are siblings of the tabs; the game keeps only the picked one active.
+				b.BeginStop("page");
+				Slots(b, popup).Skip(tabs).Read(right.transform);
+			}
 
 			b.BeginStop("buttons");
 			b.Button(popup.continueButton);
 			b.Button(popup.menuButton);
 		}
+
+		// The reader, taught the slot classes of this popup: each is one line.
+		private ViewReader Slots(GraphBuilder b, GameResultPopup popup) => Reader(b, popup)
+			// A score line: what was counted and the points it gave; its page says how.
+			.On<ScoreSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.score.text }))
+				.WithDetails(Details.OfText(() => slot.label.text, () => slot.data?.tooltip)))
+			.On<LabelValueSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.value.text })))
+			.On<GoalProgressionSlot>(slot => b.LineOf(slot, () => slot.amountText.text)
+				.WithDetails(Details.OfText(() => slot.model.displayName.Text, () => slot.model.Description)))
+			.On<MetaRewardProgressionSlot>(slot => b.LineOf(slot, () => slot.amountText.text)
+				.WithDetails(Details.OfText(() => slot.model.DisplayName, () => slot.model.Description)))
+			.On<MetaCurrencySlot>(slot => b.LineOf(slot, () => Currency(slot))
+				.WithDetails(Details.Of(() => MB.Settings.GetMetaCurrency(slot.currency.name).good)))
+			.On<SealFragmentsSlot>(slot => b.LineOf(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text }))
+				.WithDetails(Details.OfControl(slot)));
 
 		private static string Currency(MetaCurrencySlot slot)
 			=> GameData.Amount(slot.currency.amount, MB.Settings.GetMetaCurrency(slot.currency.name).DisplayName);

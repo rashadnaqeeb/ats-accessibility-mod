@@ -16,6 +16,10 @@ namespace ATSAccessibility.Screens.Choices {
 	/// - locked, completed, failed: a line saying so.
 	///
 	/// Space on any of them gives the order's page: objectives, rewards, time.
+	///
+	/// The first Tab stop is the row of buttons the game puts on top of this popup and of its
+	/// siblings (trading post, trade routes, recipes, consumption, trends, payments): each opens
+	/// that window in place of this one. Focus starts in the orders.
 	/// </summary>
 	public sealed class OrdersScreen: PopupScreen<OrdersPopup> {
 		// The game's own words for the two states it shows without a text the slot holds.
@@ -26,13 +30,22 @@ namespace ATSAccessibility.Screens.Choices {
 
 		public override bool IsPlayerWindow => true;
 
+		public override object InitialFocusStop => "orders";
+
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
+			// The window switcher has no field on the popup: it is the content's "Top Menu" child.
+			var menu = popup.content.Find("Top Menu");
+			if (menu != null) {
+				b.BeginStop("windows");
+				Reader(b, popup).Read(menu);
+			}
+
 			b.BeginStop("orders");
 			foreach (var slot in popup.slots)
 				if (GraphBuilderControls.Shown(slot)) Order(b, slot);
 
 			b.BeginStop("buttons");
-			b.Button(popup.hideButton);
+			b.Close(popup.hideButton);
 		}
 
 		// Every state's node carries the slot's identity, so focus stays on the order when the
@@ -57,9 +70,9 @@ namespace ATSAccessibility.Screens.Choices {
 				var toPick = slot.toPick;
 				b.AddItem(id, ControlNodes.Button(toPick.pickButton, () => toPick.header.text).WithDetails(details));
 			} else if (GraphBuilderControls.Shown(slot.locked)) {
-				// "Locked", then the timer or what the slot says it waits for. Not live: the timer ticks.
+				// "Locked", then for a slot on a timer the slot's own "unlocks in" and time. Not live: it ticks.
 				b.AddItem(id, GraphNodes.Text(() => Details.NameOf(slot.state))
-					.WithValue(() => ChoiceParts.Texts(slot.locked), live: false)
+					.WithValue(() => slot.locked.timerContent.activeSelf ? ChoiceParts.Texts(slot.locked.timerContent.transform) : null, live: false)
 					.WithDetails(details));
 			} else if (GraphBuilderControls.Shown(slot.completed)) {
 				b.AddItem(id, GraphNodes.Text(() => slot.completed.nameText.text)
@@ -75,31 +88,28 @@ namespace ATSAccessibility.Screens.Choices {
 	/// The order pick (the game's OrderPickPopup): the orders offered for one slot, then the
 	/// Twitch poll and Close. An option reads as its name, its objectives with what is in storage
 	/// for each, its rewards, and its time limit when it has one. Space gives the order's page.
+	/// A timed offer that ran out stays in the list, saying so, and cannot be picked.
 	/// </summary>
 	public sealed class OrderPickScreen: PopupScreen<OrderPickPopup> {
-		private const string Failed = "GameUI_Orders_Failed";
-
 		public OrderPickScreen() : base(titleKey: "choices.orderpick.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, OrderPickPopup popup) {
 			b.BeginStop("options");
+			b.Dialogue(popup.dialogueRect);
+			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				var details = Details.Of(() => slot.pick);
-				// A timed offer that ran out shows no button.
-				if (!GraphBuilderControls.Shown(slot.pickButton)) {
-					b.LineOf(slot, () => Details.NameOf(slot.pick)).WithValue(() => GameData.Text(Failed)).WithDetails(details);
-					continue;
-				}
+				if (first) b.SetStart(ControlNodes.Id(slot.pickButton));
+				first = false;
 				b.Button(slot.pickButton, () => slot.nameText.text)
-					.WithValue(() => Value(slot))
-					.WithDetails(details)
+					.WithValue(() => slot.failedContent.activeSelf ? ChoiceParts.Texts(slot.failedContent.transform) : Value(slot))
+					.WithDetails(Details.Of(() => slot.pick))
 					.WithPick(slot.pickButton, popup.IsShown, () => slot.pick, () => slot.nameText.text, () => slot.nameText.text);
 			}
 
 			b.BeginStop("buttons");
 			b.Poll(popup.pollPanel);
-			b.Button(popup.hideButton);
+			b.Close(popup.hideButton);
 		}
 
 		private static string Value(OrderPickSlot slot) {

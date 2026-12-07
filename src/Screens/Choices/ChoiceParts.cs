@@ -5,9 +5,11 @@ using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
 using Eremite.Model;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Orders;
+using Eremite.View.Popups;
 using TMPro;
 using UnityEngine;
 
@@ -28,8 +30,13 @@ namespace ATSAccessibility.Screens.Choices {
 			return said.Count == 0 ? null : string.Join(", ", said);
 		}
 
-		/// <summary>"10 Planks": the good a slot shows, with its amount.</summary>
-		public static string Good(GoodSlot slot) => Details.NameOf(slot.good);
+		/// <summary>"10 Planks": the good a slot shows, with the amount on its counter (a price of
+		/// nothing reads "0 Amber", as the slot shows it).</summary>
+		public static string Good(GoodSlot slot) {
+			var good = slot.good;
+			if (good.IsNone()) return null;
+			return GameData.Amount(good.amount, MB.Settings.GetGood(good.name).displayName.Text);
+		}
 
 		/// <summary>The goods of the shown slots: "10 Planks, 5 Berries".</summary>
 		public static string Goods(IEnumerable<GoodSlot> slots) {
@@ -73,6 +80,30 @@ namespace ATSAccessibility.Screens.Choices {
 				if (GraphBuilderControls.Shown(text)) parts.Add(text.text);
 			return Join(parts);
 		}
+
+		/// <summary>The popup's own title text. The game's popups keep it as a plain child of their
+		/// content object ("HeaderText" in most, "Header" in a few) and in no field, so it is found
+		/// by that name. Null when the popup has none.</summary>
+		public static TMP_Text Header(Popup popup, string name = "HeaderText") {
+			var header = popup.content != null ? popup.content.Find(name) : null;
+			return header != null ? header.GetComponent<TMP_Text>() : null;
+		}
+
+		/// <summary>The speech bubble of a pick popup as one line: who speaks, their title, what
+		/// they say. <paramref name="bubble"/> is the object that holds those texts.</summary>
+		public static void Dialogue(this GraphBuilder b, Component bubble) {
+			if (bubble != null) b.LineOf(bubble, () => Texts(bubble));
+		}
+
+		/// <summary>The same for a popup that keeps no reference to its bubble: it is the child
+		/// of the content object with this name.</summary>
+		public static void Dialogue(this GraphBuilder b, Popup popup, string name)
+			=> b.Dialogue(popup.content != null ? popup.content.Find(name) : null);
+
+		/// <summary>A popup's close button. Most are a cross with no text and no tooltip, which
+		/// nothing would name: those read "Close".</summary>
+		public static NodeVtable Close(this GraphBuilder b, Component button)
+			=> b.Button(button, () => ControlLabels.Of(button) ?? Loc.T("common.action.close"));
 
 		/// <summary>The identity of a node that stands for a whole slot, whichever of the slot's
 		/// controls it presses at the moment: focus stays on the slot when the game swaps what is

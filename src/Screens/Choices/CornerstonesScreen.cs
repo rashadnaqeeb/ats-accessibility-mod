@@ -17,12 +17,11 @@ namespace ATSAccessibility.Screens.Choices {
 	/// (<see cref="CornerstonesLimitScreen"/>).
 	/// </summary>
 	public sealed class CornerstonesScreen: PopupScreen<RewardPickPopup> {
-		public CornerstonesScreen() : base(titleKey: "choices.cornerstones.title", close: p => p.closeButton) { }
+		public CornerstonesScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.cornerstones.title", close: p => p.closeButton) { }
 
 		protected override void Build(GraphBuilder b, RewardPickPopup popup) {
 			b.BeginStop("options");
-			// Who offers the cornerstones, and what they say.
-			b.Line("choices:cornerstones:dialogue", () => ChoiceParts.Join(new[] { popup.nameText.text, popup.dialogueText.text }));
+			b.Dialogue(popup.nameText.transform.parent);
 			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -36,12 +35,13 @@ namespace ATSAccessibility.Screens.Choices {
 
 			b.BeginStop("buttons");
 			b.Button(popup.rerollButton).WithResult(popup.rerollButton, () => Names(popup));
-			b.Button(popup.extendSlot.button, () => Loc.T("choices.extend")).WithPrice(popup.extendSlot.good)
+			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
+				.WithDetails(Details.OfControl(popup.extendSlot))
 				.WithResult(popup.extendSlot.button, () => Names(popup));
 			b.Button(popup.skipButton).WithPrice(popup.declineGoodSlot)
 				.WithResult(popup.skipButton, () => popup.IsShown() ? Names(popup) : null);
 			b.Poll(popup.pollPanel);
-			b.Button(popup.closeButton);
+			b.Close(popup.closeButton);
 		}
 
 		// The card's description, and its marker for a cornerstone that does not last.
@@ -68,15 +68,19 @@ namespace ATSAccessibility.Screens.Choices {
 	/// pick with nothing changed.
 	/// </summary>
 	public sealed class CornerstonesLimitScreen: PopupScreen<CornerstonesLimitPickPopup> {
-		public CornerstonesLimitScreen() : base(titleKey: "choices.limit.title", close: p => p.cancelButton) { }
+		public CornerstonesLimitScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.limit.title", close: p => p.cancelButton) { }
 
 		protected override void Build(GraphBuilder b, CornerstonesLimitPickPopup popup) {
 			b.BeginStop("cornerstones");
+			b.Dialogue(popup, "Dialogue With Title");
+			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var node = GraphNodes.ChoiceOption(() => Details.NameOf(slot.state), () => popup.currentPerk == slot.state, null);
 				node.WithDetails(Details.Of(() => slot.state))
 					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
+				if (first) b.SetStart(ControlNodes.Id(slot.button));
+				first = false;
 				b.AddItem(ControlNodes.Id(slot.button), node);
 			}
 

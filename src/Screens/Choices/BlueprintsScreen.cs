@@ -15,11 +15,11 @@ namespace ATSAccessibility.Screens.Choices {
 	/// the card's button for its encyclopedia page, where the card has one.
 	/// </summary>
 	public sealed class BlueprintsScreen: PopupScreen<ReputationRewardsPopup> {
-		public BlueprintsScreen() : base(titleKey: "choices.blueprints.title", close: p => p.hideButton) { }
+		public BlueprintsScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.blueprints.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, ReputationRewardsPopup popup) {
 			b.BeginStop("options");
-			b.Text(popup.textTyper.textMesh);
+			b.Dialogue(popup.textTyper.transform.parent);
 			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -37,10 +37,12 @@ namespace ATSAccessibility.Screens.Choices {
 			b.BeginStop("buttons");
 			b.Button(popup.rerollButton).WithPrice(popup.rerollPrice)
 				.WithResult(popup.rerollButton, () => Names(popup));
-			b.Button(popup.extendSlot.button, () => Loc.T("choices.extend")).WithPrice(popup.extendSlot.good)
+			// The extra option: its own header names it, and its page is the slot's explanation.
+			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
+				.WithDetails(Details.OfControl(popup.extendSlot))
 				.WithResult(popup.extendSlot.button, () => Names(popup));
 			b.Poll(popup.pollPanel);
-			b.Button(popup.hideButton);
+			b.Close(popup.hideButton);
 		}
 
 		// What the card says under the name, and the marker of a building an order asks for.

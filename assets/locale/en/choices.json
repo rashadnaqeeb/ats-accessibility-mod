@@ -4,8 +4,6 @@
 	"_choices.picked_next": "Spoken after a pick when another pick follows at once. {next} is the first option of the next pick.",
 	"choices.picked_next": "Picked: {name}. Next pick: {next}",
 	"choices.encyclopedia": "Open encyclopedia",
-	"_choices.extend": "A button that adds one more option to the pick, for a price.",
-	"choices.extend": "Extra option",
 
 	"choices.blueprints.title": "Blueprint pick",
 	"_choices.blueprints.wanted": "Marks a building that an order asks for.",
