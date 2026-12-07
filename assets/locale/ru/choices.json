@@ -1,0 +1,17 @@
+{
+  "choices.picked": "Выбрано: {name}",
+  "choices.encyclopedia": "Открыть энциклопедию",
+  "choices.cornerstones.ethereal": "эфирный",
+  "choices.limit.title": "Выберите краевой камень для удаления",
+  "choices.limit.unmarked": "не выбрано",
+  "choices.limit.removed": "Удалено: {name}",
+  "choices.newcomers.title": "Новички",
+  "choices.orders.title": "Указы",
+  "choices.orders.delivered": "Сдано, {name}",
+  "choices.orders.track": "Отслеживается",
+  "choices.orders.rewards": "Награды: {rewards}",
+  "choices.orderpick.title": "Выберите указ",
+  "choices.wildcard.search": "Поиск",
+  "choices.wildcard.done": "Чертежи открыты",
+  "choices.result.seal_fragments": "Фрагменты печати, {amount}"
+}
