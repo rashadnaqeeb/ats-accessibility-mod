@@ -4,8 +4,10 @@ using System.Text;
 using UnityEngine;
 
 namespace ATSAccessibility.UI.Tooltips {
-	/// <summary>For the dev server's eval: details as text, without opening anything.</summary>
-	public static class DetailsDev {
+	/// <summary>For the dev server's eval: details as text, without opening anything. Partial:
+	/// a renderer's file may add finders for its own kind of thing inside <c>#if DEBUG</c>, so
+	/// an eval line can reach a model by name (eval sees only the game's public members).</summary>
+	public static partial class DetailsDev {
 		/// <summary>The page a thing would open: one line each, with the names of the things a
 		/// line links to in square brackets.</summary>
 		public static string Page(object thing) {
@@ -33,6 +35,17 @@ namespace ATSAccessibility.UI.Tooltips {
 			var found = GameObject.Find(path);
 			if (found == null) return "(no object " + path + ")";
 			return Page(TooltipReader.Read(found.transform));
+		}
+
+		/// <summary>The good with this model name ("[Mat Raw] Wood"), or the first whose name
+		/// contains the text, ignoring case.</summary>
+		public static Eremite.Model.GoodModel Good(string name) {
+			var goods = GameData.Settings.Goods;
+			foreach (var good in goods)
+				if (good.Name == name) return good;
+			foreach (var good in goods)
+				if (good.Name.IndexOf(name, System.StringComparison.OrdinalIgnoreCase) >= 0) return good;
+			return null;
 		}
 
 		/// <summary>A game string as it would be spoken.</summary>
