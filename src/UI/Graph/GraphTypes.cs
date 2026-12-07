@@ -120,6 +120,11 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>Optional. Secondary activation — the right-click equivalent (Backspace).</summary>
         public Action OnSecondary;
 
+        /// <summary>Optional. The line spoken right after a secondary activation (Backspace), as
+        /// <see cref="StateText"/> is after Enter. Null = <see cref="StateText"/> is used, so a
+        /// node whose state the secondary action changes says its new state either way.</summary>
+        public Func<string> SecondaryText;
+
         /// <summary>Whether holding Backspace repeats <see cref="OnSecondary"/>. Off for a right click,
         /// which must never repeat. On for a node where Backspace deletes typed text (a line the
         /// player types into), so holding it keeps deleting.</summary>

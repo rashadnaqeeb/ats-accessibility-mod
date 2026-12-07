@@ -45,6 +45,16 @@ namespace ATSAccessibility.UI.Controls {
 			return GameData.Amount(good.amount, MB.Settings.GetGood(good.name).displayName.Text);
 		}
 
+		/// <summary>A good's own name, without an amount. (<c>Details.NameOf(good)</c> includes the
+		/// amount.) Null for no good.</summary>
+		public static string GoodName(Good good) {
+			var model = good.IsNone() ? null : MB.Settings.GetGood(good.name);
+			return model != null ? model.displayName.Text : null;
+		}
+
+		/// <summary>"3 Planks" for a good and its amount.</summary>
+		public static string Good(Good good) => good.IsNone() ? null : GameData.Amount(good.amount, GoodName(good));
+
 		/// <summary>The goods of the shown slots: "10 Planks, 5 Berries".</summary>
 		public static string Goods(IEnumerable<GoodSlot> slots) {
 			var parts = new List<string>();

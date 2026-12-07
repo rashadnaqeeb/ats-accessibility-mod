@@ -75,6 +75,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 - `Locate`: where the view object is, shown or not. Required. Take it from where the game already holds it: a static, a field of a controller, a child of a popup. It is called at most twice a second while the view is missing and not again once found. Search the scene (`Object.FindObjectOfType<T>(true)`) only when nothing holds the view, and then only in the scene that has it.
 - `Layer`: `Layers.Panel` by default. Use `Layers.Overlay` for something the game shows over popups.
 - `Resolve`: override it instead of `Locate` when the game swaps the view object and holds the current one in a cheap place, and read that place every frame: `protected override BuildingPanel Resolve() => PreviewPanel.currentPreview as BuildingPanel;` (`Locate` must still be written; return the same thing.)
+- A view can stay up while the game runs a map mode started from it (moving a building, picking a place on the map). The map needs the keyboard then, so `IsShown` must answer false while the mode runs (`GameMB.ModeService`): the screen stands aside, the map screen under it has the keys, and the screen comes back when the mode ends.
 - `Subject`: when one view serves many things in turn (a building panel moved on by "next building"), return the game's object it is showing now. When that object changes the screen starts afresh: its name is spoken again and focus goes back to the top.
 
 ## Declaring content
@@ -117,7 +118,9 @@ Adjusting a node, chained after any of the above:
 
 - `.WithValue(() => text)`: a live value spoken after the name ("Change Profile, Default"). A value that changes while focused is spoken.
 - `.WithDetails(Details.Of(model))`: what Space reads (see "Details"). Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
-- `.WithRightClick(control)`, `.WithModifiedClick(control, ClickModifier.More)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
+- `.WithRightClick(control)`, `.WithModifiedClick(control, ClickModifier.More)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it. The first two take a result to say after the click (`.WithModifiedClick(button, ClickModifier.More, () => text)`); without one the node says its state line, as after Enter.
+- `.WithLiveName()`: the name is spoken again when it changes under the focus (a slot that fills). Not for a name that changes by itself all the time.
+- `.Pressing(control)` or `.Pressing(control, ClickModifier.More)`: make Enter click this control, for a node that was not built over it.
 - `.WithPrice(goodSlot)`: the price a good slot shows, after the name ("Reroll, 10 Amber").
 - `.WithResult(() => text)`: what to say after a press the control took (see "Saying what a press did").
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
@@ -133,6 +136,7 @@ A node speaks when focus lands on it and when one of its live parts changes. A p
 - A pick popup (blueprints, cornerstones, orders) fills the same slot objects with the next pick. Focus identity is the slot, so focus has not moved and nothing is read: the player would not know the options changed. `.WithPick(slot, shown, offer, name, line, first)` on an option's node says "Picked: name", and when another pick follows at once, the option now under the focus. See its comment in `ControlNodes`.
 - A text that counts down or up by itself (a timer, a progress count) must not be a live part, or it is spoken at every tick: `.WithValue(() => timerText.text, live: false)`. It is then read when focus lands on the node.
 - For words composed from several pieces use `Spoken.Join(a, b, c)` (empty pieces drop out), `Spoken.Texts(object)`, `Spoken.Good(slot)`, `Spoken.Goods(slots)`, `Spoken.Effect(model)`.
+- A good's bare name is `Spoken.GoodName(good)`; "3 Planks" is `Spoken.Good(good)`. `Details.NameOf(good)` includes the amount, so it is not a name for a label that states the amount itself.
 
 ### Values the player changes
 
@@ -226,7 +230,7 @@ For another widget of this kind (a `Tooltip` subclass the game keeps in its tool
 `b.TextField(field)` is all a screen does. On Enter the game's own field gets the real keyboard focus and the mod's keys stand down:
 
 - The mod speaks "Editing name, text", then each typed or deleted run, the character under the caret when it moves, and the result when the edit ends.
-- Enter confirms and Escape puts the old text back: the field does both itself, and the game's listener decides what the text does.
+- Enter confirms and Escape puts the old text back: the field does both itself, and the game's listener decides what the text does. The result is spoken once: a number typed in one go and just echoed is not said again on Enter.
 - A field of several lines has no confirming key; there Escape ends the edit and keeps the text.
 - A field the game focuses by itself (its "auto focus text boxes" option) is put down again at once. An edit always starts with the player's Enter.
 

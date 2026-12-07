@@ -306,9 +306,12 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable WithResult(this NodeVtable node, Component control, Func<string> before, Func<string, string> result)
 			=> node.Pressing(control).WithResult(before, result);
 
-		/// <summary>Make Enter on a node click this control (with the refusal spoken).</summary>
-		public static NodeVtable Pressing(this NodeVtable node, Component control) {
-			node.OnActivate = () => Click(control);
+		/// <summary>Make Enter on a node click this control (with the refusal spoken), with one of
+		/// the game's click modifiers held when given.</summary>
+		public static NodeVtable Pressing(this NodeVtable node, Component control, ClickModifier modifier = ClickModifier.None) {
+			node.OnActivate = () => {
+				if (!Press.Left(control, modifier)) Refuse();
+			};
 			return node;
 		}
 
@@ -379,20 +382,37 @@ namespace ATSAccessibility.UI.Controls {
 		}
 
 		/// <summary>Make Backspace right-click a control (for a right click the factory cannot see:
-		/// a second control that stands for it, or a handler outside MultiButton).</summary>
-		public static NodeVtable WithRightClick(this NodeVtable node, Component control) {
-			node.OnSecondary = () => RightClick(control);
+		/// a second control that stands for it, or a handler outside MultiButton). After the click
+		/// the node says <paramref name="result"/> when given, else its state line.</summary>
+		public static NodeVtable WithRightClick(this NodeVtable node, Component control, Func<string> result = null)
+			=> node.WithSecondaryPress(() => Press.Right(control), result);
+
+		private static NodeVtable WithSecondaryPress(this NodeVtable node, Func<bool> press, Func<string> result) {
+			bool pressed = false;
+			node.OnSecondary = () => {
+				pressed = press();
+				if (!pressed) Refuse();
+			};
+			if (result != null) node.SecondaryText = () => pressed ? result() : null;
+			return node;
+		}
+
+		/// <summary>Make the node's name a live part: spoken again when it changes while focused.
+		/// For a node whose name is the state the player watches (a slot that fills, a line that
+		/// counts). Not for anything that changes by itself all the time.</summary>
+		public static NodeVtable WithLiveName(this NodeVtable node) {
+			var parts = new List<NodeAnnouncement>(node.Announcements);
+			for (int i = 0; i < parts.Count; i++)
+				if (parts[i].Kind == AnnouncementKinds.Label) parts[i] = new NodeAnnouncement(parts[i].Text, live: true, kind: AnnouncementKinds.Label);
+			node.Announcements = parts;
 			return node;
 		}
 
 		/// <summary>Make Backspace click a control with one of the game's click modifiers held
-		/// (what Shift and click, or Ctrl and click, does on it).</summary>
-		public static NodeVtable WithModifiedClick(this NodeVtable node, Component control, ClickModifier modifier) {
-			node.OnSecondary = () => {
-				if (!Press.Left(control, modifier)) Refuse();
-			};
-			return node;
-		}
+		/// (what Shift and click, or Ctrl and click, does on it). After the click the node says
+		/// <paramref name="result"/> when given, else its state line.</summary>
+		public static NodeVtable WithModifiedClick(this NodeVtable node, Component control, ClickModifier modifier, Func<string> result = null)
+			=> node.WithSecondaryPress(() => Press.Left(control, modifier), result);
 
 		/// <summary>Make Backspace do something else the game offers on this control.</summary>
 		public static NodeVtable WithSecondary(this NodeVtable node, Action secondary) {
