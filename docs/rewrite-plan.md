@@ -156,3 +156,12 @@ For each report: read it, check the diff stays within the owned files, merge, bu
 - Area folders F1 was told to create under `src/Screens`: Common, Settlement, Buildings, BuildingsCivic, BuildingsService, Choices, Economy, WorldMap, Meta, Guidance, Mod. Also `src/Map`, `src/Events`, `src/UI/Tooltips`.
 - Strings: keys are unique across tables and start with the area name; `Loc.T(key)` searches all tables. Told to F1.
 - Wake-up by `t3_thread_send` from a worker works.
+- F1 merged 2026-12-07. All six proofs settled: private access works (needs `AllowUnsafeBlocks`), synthetic clicks work on all three button kinds, `UnityEngine.Input` throws so keys come from the new Input System, Loadstar speaks through Sommelier, dev server on 127.0.0.1:8773, the game runs unfocused. F1's thread stays open as owner of host, input, speech, dev, localization and settings: `mcp:launch:84363f2f998011baf671b32a5d8b348506335660a0d829a8a041280d709a467d`.
+- Not done by F1, moved to M1: voice picker, SAPI and clipboard as separate fallbacks.
+- Wave 2 running since 2026-12-07:
+  - T1 Tester, Opus, branch `rewrite-t1`: `mcp:launch:866d93fe57b2ec8461c80af4435734dff98ecd888324f2b58f00ffde5eff81b3`. Builds a requested commit in its own worktree with `git checkout --detach`.
+  - K1 Controls and common screens, keeper of the UI core, writes `docs/screens.md`: `mcp:launch:ff158ea5ca73c03a35287117bb81adaa6e9fc70ffd124e7f067edc03395788d5`.
+  - K2 Details and tooltips, owns `src/UI/Tooltips`, `src/TextUtil.cs`, `tooltips.json`: `mcp:launch:1b1f3a8d7a80dd11eb8b207eaf51a59d0a4d9920e64702da261acd220b15544c`.
+  - K3 Map core, owns `src/Map`, the settlement and world map base screens, `map.json`, writes `docs/map.md`; also pause and speed keys: `mcp:launch:fec63695f8617ddd3cd633856c78a9049b71c1370b71e1acdcebea6a5d5df6f2`.
+- Owner check with real keys and screen reader: asked 2026-12-07, waiting for the owner's choice of how.
+- Decided: type-ahead keeps WOTR's behaviour (repeats the match on every letter).
