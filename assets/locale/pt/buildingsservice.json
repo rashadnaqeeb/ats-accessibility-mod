@@ -1,8 +1,23 @@
 {
   "buildingsservice.section.bait": "Isca",
-  "buildingsservice.house.locked": "Bloqueado",
+  "buildingsservice.section.goods": "Materiais",
+  "buildingsservice.section.view": "Exibição",
+  "buildingsservice.house.empty": "Vaga livre",
+  "buildingsservice.house.locked": "Vaga bloqueada",
+  "buildingsservice.service.free": "Não usa materiais",
+  "buildingsservice.service.no_species": "ninguém",
+  "buildingsservice.ponds.none": "Nenhuma",
+  "buildingsservice.service.species": "Quem deseja: {species}",
   "buildingsservice.effect.active": "ativo",
-  "buildingsservice.effect.workers": "requer {workers} trabalhadores",
+  "buildingsservice.effect.workers": "trabalhadores necessários: {workers}",
+  "buildingsservice.poro.effect": "a partir de {percent}",
+  "buildingsservice.poro.feed": "{goods} para chegar a {percent}",
+  "buildingsservice.poro.change": "Trocar material",
+  "buildingsservice.bait.mode": "Modo de isca",
   "buildingsservice.goods.minimum_value": "reserva {amount}",
-  "buildingsservice.goods.tracked": "Rastreada"
+  "buildingsservice.goods.keep": "Usar reserva",
+  "buildingsservice.goods.tracked": "rastreado",
+  "buildingsservice.view.clear": "Limpar busca",
+  "buildingsservice.effect.inactive": "inativo",
+  "buildingsservice.shrine.used": "total de usos: {count}"
 }

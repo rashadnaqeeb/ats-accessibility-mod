@@ -1,1 +1,24 @@
-{}
+{
+  "guidance.wiki.search": "Buscar em {category}",
+  "guidance.wiki.count": {
+    "one": "{count} item",
+    "other": "{count} itens"
+  },
+  "guidance.wiki.filter": "Filtro",
+  "guidance.wiki.clear": "Limpar busca",
+  "guidance.wiki.empty": "Nenhum item",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Aguarde, o tutorial ainda não está pronto",
+  "guidance.tutorial.none": "Nenhuma instrução do tutorial",
+  "guidance.tutorial.hint.camera": "No teclado: mova o cursor do mapa com {keys}.",
+  "guidance.tutorial.hint.blueprint": "No teclado: pressione {next} até {stop}, depois {press} em Projetos.",
+  "guidance.tutorial.hint.time": "No teclado: pressione {anywhere}, ou {map} no mapa.",
+  "guidance.tutorial.hint.reputation": "No teclado: pressione {map} no mapa, ou {anywhere} em qualquer lugar, para ouvir a Reputação e a Impaciência.",
+  "guidance.tutorial.hint.build": "No teclado: depois desta mensagem, pressione {next} até {stop}, digite o nome da construção e pressione {press}. Depois escolha um lugar com {keys} e pressione {place}.",
+  "guidance.tutorial.hint.engines": "No teclado: o painel da oficina está aberto. Pressione {next} até {stop}, depois {press} no botão que conecta os canos.",
+  "guidance.tutorial.hint.capital": "No teclado: pressione {next} até {stop}, depois {press} em {line}.",
+  "guidance.tutorial.hint.cycle": "No teclado: pressione {next} até {stop}, depois {press} em {line}.",
+  "guidance.tutorial.hint.embark": "No teclado: percorra o mapa com {keys} e pressione {press} em um bloco dentro do alcance. {status} diz se dá para embarcar nesse bloco.",
+  "guidance.intro.title": "Introdução. Segure {key} para pular.",
+  "guidance.bind.tutorial.repeat": "Repetir a instrução do tutorial"
+}

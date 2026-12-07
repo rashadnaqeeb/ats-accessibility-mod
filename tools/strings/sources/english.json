@@ -1432,6 +1432,7 @@
     "one": "{count} Market",
     "other": "{count} Markets"
   },
+  "a6d514d16a16b6ab": "@Common_DangerLevel_Forbidden Forbidden",
   "a6fffccf2d95e20b": "sold",
   "a70d6c30ac4a746c": "Biome: {name}",
   "a727f662f3eeba6e": "{count} can start",
@@ -1730,6 +1731,7 @@
   },
   "c62da13cab2a70a5": "Saved {name}",
   "c69e84f8d3cf1101": "Choose cornerstone to remove",
+  "c6be733cf66b78eb": "@Common_DangerLevel_Dangerous Dangerous",
   "c6c094bc0054f9cb": "Empty",
   "c6cf7de52182949a": "{price} each",
   "c6db78f3c7f33c74": "{count} fertile soil",

@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Fala",
+  "speech.voice": "Voz",
+  "speech.voice.auto": "Automático (seu leitor de tela, ou a voz padrão)",
+  "speech.voice.category_auto": "{category}: padrão",
+  "speech.voice.not_running": "{voice} (fora de execução)",
+  "speech.voice.unknown": "Voz desconhecida",
+  "speech.voice.none": "nenhuma voz",
+  "speech.category.screen_readers": "Leitores de tela",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "Vozes OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Área de transferência",
+  "speech.params": "Configurações de voz",
+  "speech.params.rate": "Velocidade",
+  "speech.params.pitch": "Tom",
+  "speech.params.volume": "Volume",
+  "speech.reset": "Fala redefinida para {voice}"
+}
