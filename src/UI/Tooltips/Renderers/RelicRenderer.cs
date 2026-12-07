@@ -6,20 +6,65 @@ using Eremite.Model.Effects;
 using UnityEngine;
 
 namespace ATSAccessibility.UI.Tooltips.Renderers {
+	/// <summary>A glade event's encyclopedia page for one entry of its
+	/// <see cref="RelicModel.difficulties"/>: what the game's preview shows with that entry picked
+	/// in its difficulty dropdown.</summary>
+	public sealed class RelicAtDifficulty {
+		public readonly RelicModel Relic;
+		/// <summary>The place in <see cref="RelicModel.difficulties"/>, from 0.</summary>
+		public readonly int Index;
+
+		public RelicAtDifficulty(RelicModel relic, int index) {
+			Relic = relic;
+			Index = index;
+		}
+	}
+
 	/// <summary>
 	/// A glade event as the encyclopedia shows it (the game's RelicPreview and its panels), from a
-	/// <see cref="RelicModel"/>: category, danger, description, workplaces, the threats while it
-	/// stands unsolved, then each decision with its time, goods, working effects and possible
-	/// rewards. The game's preview has a difficulty dropdown; this page shows the difficulty of
-	/// the running settlement, or outside one the difficulty last picked, as the preview opens.
+	/// <see cref="RelicModel"/>: category, danger, description, size, moving, workplaces, the
+	/// threats while it stands unsolved, then each decision with its time, goods, working effects
+	/// and possible rewards. The game's preview has a difficulty dropdown; this page shows the
+	/// difficulty of the running settlement, or outside one the difficulty last picked, as the
+	/// preview opens, and links the others: each is a <see cref="RelicAtDifficulty"/>, the same
+	/// page for that difficulty.
 	/// </summary>
-	public sealed class RelicModelRenderer: DetailsRenderer<RelicModel> {
-		protected override string Name(RelicModel model) => model.displayName.Text;
+	public sealed class RelicModelRenderer: DetailsRenderer {
+		public override bool Handles(object thing) => thing is RelicModel || thing is RelicAtDifficulty;
 
-		protected override void Render(RelicModel model, DetailsDoc doc) {
+		// The model and the entry of its difficulties the page is for: the one asked for, or the
+		// one the preview opens on.
+		private static RelicModel Model(object thing, out RelicDifficulty difficulty) {
+			difficulty = null;
+			var model = thing as RelicModel;
+			if (thing is RelicAtDifficulty at) {
+				model = at.Relic;
+				var all = model != null ? model.difficulties : null;
+				if (all != null && at.Index >= 0 && at.Index < all.Length) difficulty = all[at.Index];
+			}
+			if (model != null && difficulty == null)
+				difficulty = RelicText.DifficultyFor(model, RelicText.PreferredDifficulty());
+			return model;
+		}
+
+		public override string Name(object thing) {
+			var model = Model(thing, out RelicDifficulty difficulty);
+			if (model == null) return null;
+			string name = model.displayName.Text;
+			// One of several pages of the same event: said with its difficulty.
+			string level = thing is RelicAtDifficulty ? RelicText.DifficultyName(difficulty) : null;
+			return string.IsNullOrEmpty(level)
+				? name
+				: Loc.T("tooltips.relic.at_difficulty", new { relic = name, difficulty = level });
+		}
+
+		public override void Render(object thing, DetailsDoc doc) {
+			var model = Model(thing, out RelicDifficulty difficulty);
+			if (model == null) return;
 			RelicText.Identity(model, doc);
-			var difficulty = RelicText.DifficultyFor(model, RelicText.PreferredDifficulty());
 			RelicText.DifficultyLine(model, difficulty, doc);
+			OtherDifficulties(model, difficulty, doc);
+			BuildingRenderer.SizeAndMoving(model, null, doc);
 			if (model.workplaces != null && model.workplaces.Length > 0)
 				doc.Fact(Loc.T("tooltips.workplaces"), model.workplaces.Length.ToString());
 			BuildingRenderer.Specializations(model, null, doc);
@@ -27,16 +72,23 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			Threats(model, difficulty, doc);
 
 			var decisions = difficulty?.decisions;
+			// The preview shows an event with a choice in its decision panel, one slot a decision,
+			// and any other in its requirements panel, which the model may hide.
+			bool choice = decisions != null && decisions.Length > 1;
 			int rewardSets = !model.hasDynamicRewards && model.decisionsRewards != null ? model.decisionsRewards.Length : 0;
 			int count = Mathf.Max(decisions != null ? decisions.Length : 0, rewardSets);
 			for (int i = 0; i < count; i++) {
 				var decision = RelicText.DecisionAt(decisions, i);
 				string label = RelicText.DecisionLabel(decision, i);
 				bool own = decisions != null && i < decisions.Length;
+				bool requirements = own && (choice || !model.hideRequirementsPanel);
 				if (count > 1) doc.Heading(label);
-				else if (own && RelicText.HasRequirements(model, decision))
+				else if (requirements && RelicText.HasRequirements(model, decision))
 					doc.Heading(GameData.Text("GameUI_RelicPanel_RequirementsHeader"));
-				if (own) Requirements(model, decision, doc);
+				// The tooltip of the decision's slot.
+				if (own && choice && decision.decisionTag != null)
+					doc.Line(GameData.Text("DecisionTag_Generic_Desc", decision.decisionTag.displayName.Text));
+				if (requirements) Requirements(model, decision, doc);
 				if (i < rewardSets && model.decisionsRewards[i] != null) {
 					doc.Heading(RelicText.RewardsHeader(decision, count > 1));
 					foreach (EffectModel reward in model.decisionsRewards[i].GetAllEffects())
@@ -45,6 +97,17 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 
 			if (model.hasDynamicRewards) RewardTiers(model, doc);
+		}
+
+		// The rest of the game's RelicPreviewDifficultyPicker: every other entry of the model's
+		// difficulties by its name, each opening the page for it.
+		private static void OtherDifficulties(RelicModel model, RelicDifficulty shown, DetailsDoc doc) {
+			var all = model.difficulties;
+			if (shown == null || all == null || all.Length < 2) return;
+			var others = new List<RelicAtDifficulty>();
+			for (int i = 0; i < all.Length; i++)
+				if (all[i] != null && all[i] != shown) others.Add(new RelicAtDifficulty(model, i));
+			doc.List(Loc.T("tooltips.relic.other_difficulties"), others, other => RelicText.DifficultyName(all[other.Index]));
 		}
 
 		// The game's RelicPreviewEffectsPanel: the fixed threats, or each tier with its time.
@@ -327,13 +390,18 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// event that is the same on every difficulty.</summary>
 		internal static void DifficultyLine(RelicModel model, RelicDifficulty difficulty, DetailsDoc doc) {
 			if (difficulty == null || model.difficulties.Length < 2) return;
+			doc.Fact(GameData.Text("WorldUI_FieldPanel_Difficulty"), DifficultyName(difficulty));
+		}
+
+		/// <summary>The name of the game difficulty an entry of a model's difficulties is for.
+		/// Null when the game has no such difficulty to pick.</summary>
+		internal static string DifficultyName(RelicDifficulty difficulty) {
 			var all = GameData.Settings?.difficulties;
-			if (all == null) return;
-			foreach (DifficultyModel entry in all) {
-				if (entry == null || !entry.canBePicked || entry.index != difficulty.difficulty) continue;
-				doc.Fact(GameData.Text("WorldUI_FieldPanel_Difficulty"), entry.GetRawDisplayName());
-				return;
-			}
+			if (difficulty == null || all == null) return null;
+			foreach (DifficultyModel entry in all)
+				if (entry != null && entry.canBePicked && entry.index == difficulty.difficulty)
+					return entry.GetRawDisplayName();
+			return null;
 		}
 
 		/// <summary>The decision at an index, clamped as <see cref="RelicModel.GetDecisionFor"/>
@@ -449,6 +517,17 @@ namespace ATSAccessibility.UI.Tooltips {
 				if (relic.Name.IndexOf(name, System.StringComparison.OrdinalIgnoreCase) >= 0
 					|| relic.displayName.Text.IndexOf(name, System.StringComparison.OrdinalIgnoreCase) >= 0) return relic;
 			return null;
+		}
+
+		/// <summary>The page of the glade event <see cref="Relic"/> finds for one entry of its
+		/// difficulties, by the entry's place from 0: what a link of the model page's other
+		/// difficulties opens. Null when there is no such event or entry.</summary>
+		public static Renderers.RelicAtDifficulty RelicAt(string name, int difficulty) {
+			var relic = Relic(name);
+			if (relic == null || relic.difficulties == null) return null;
+			return difficulty >= 0 && difficulty < relic.difficulties.Length
+				? new Renderers.RelicAtDifficulty(relic, difficulty)
+				: null;
 		}
 
 		/// <summary>The glade event standing in the settlement at this place in the game's list,
