@@ -257,3 +257,7 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K2 merged again (details pages for W2's meta views and E2's encyclopedia gaps; not yet run in the game, T1's request 12 covers them).
 - S5 merged and settled 2026-12-07: eleven economy windows passed by T1, with a real trade through the panel's Trade button and a real route accepted. Not tested: moving a building without enough to pay, a second altar charge waiting. One place sets the pointer position before clicking the real button: the trends graph (it reads the mouse). 93 of 132 economy strings are new and untranslated.
 - K2 final commits merged and K2 settled.
+- E1 merged 2026-12-07: 33 game events, one setting each, all queued; history on Alt+Up and Alt+Down, review buffers on Alt+Left and Alt+Right, Alt+Home or Alt+Equals jumps to an event's place; `docs/events.md`. Three small fixes are queued with T1 unretested; settle E1 after that and the two items sent to it (the doubled autopause line; the new-cycle line shared with W1).
+  - Could not be forced: order failed, a building destroyed by an effect, sacrifice stopped, hearth level, hearth corrupted, plague, locate markers.
+  - Dropped from the old mod: the victory or defeat line (the result screen says it) and "Reputation lost" (the game never raises it).
+  - For the owner's next batch of questions: a separate speech queue with its own voice for events, as WOTR has. Not announced: deeds completed during play (the game raises no event).
