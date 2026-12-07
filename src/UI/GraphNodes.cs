@@ -113,8 +113,8 @@ namespace ATSAccessibility.UI {
 		}
 
 		/// <summary>A number the player changes ("label[, slider], value[, disabled][, description]").
-		/// Plus and Minus call <paramref name="adjust"/> with a sign of +1 or -1 and large = true with
-		/// Shift; Left and Right do the same outside a table. The value is spoken after each step.</summary>
+		/// Right and Left call <paramref name="adjust"/> with a sign of +1 or -1 and large = true with
+		/// Shift, before any navigation. The value is spoken after each step.</summary>
 		public static NodeVtable Slider(Func<string> label, Func<string> value, Action<int, bool> adjust,
 			Func<bool> enabled = null, Func<string> description = null, NodeAnnouncement position = null) {
 			var anns = new List<NodeAnnouncement> {

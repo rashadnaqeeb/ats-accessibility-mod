@@ -132,8 +132,8 @@ namespace ATSAccessibility.UI.Graph
         public Func<bool> LandHere;
 
         /// <summary>Optional. Value adjust (a slider, a number): sign is -1 (decrease) / +1 (increase),
-        /// large requests a coarse step. Plus and Minus call it everywhere; Left and Right call it
-        /// only outside a table (<see cref="Column"/> &lt; 0), where they would otherwise navigate.</summary>
+        /// large requests a coarse step. Left and Right call it (Shift for large), with priority over any
+        /// navigation, so a node that adjusts never sits in a table row.</summary>
         public Action<int, bool> OnAdjust;
 
         /// <summary>Optional. The control's state line, spoken IMMEDIATELY (interrupting) after an

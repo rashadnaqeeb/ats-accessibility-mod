@@ -89,10 +89,36 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - ReportController (feedback form): K1, done
 - Credits scene: K1, done
 - ErrorPopup (not a Popup): K1, untested
-- BuildingPanel and its subclasses for production buildings: S1, open
-- RelicPanel (glade events), PortPanel, and the hearth's panel: S6, open
-- PoroPanel, ShrinePanel, and the panels for storage, institution, house, fishing hut, water, hydrant, farm field: S7, open
-- VillagerPanel, AutomatonPanel, DepositPanel, OrePanel, SpringPanel, LakePanel (opened by picking the object on the map): S2, open
+- Preview panels (27 concrete classes, all through `PreviewPanel.currentPreview`, one up at a time). Split by S1, 2026-12-07:
+  - BuildingPanel (abstract base: header, move, sleep, previous and next, construction, workers, upgrades, effects): S1, open
+  - ProductionBuildingPanel (abstract: tabs, stats): S1, open
+  - WorkshopPanel: S1, open
+  - CampPanel: S1, open
+  - FarmPanel: S1, open
+  - GathererHutPanel: S1, open
+  - CollectorPanel: S1, open
+  - MinePanel: S1, open
+  - BlightPostPanel, with the shared BlightFuelPanel section: S1, open
+  - SimplePanel (roads, farm fields, spawners, and trading post, black market, seal and altar under construction): S1, open
+  - DecorationPanel: S1, open
+  - ExtractorPanel: S1, open
+  - RainCatcherPanel: S1, open
+  - HearthPanel: S6, open
+  - RelicPanel (glade events): S6, open
+  - PortPanel: S6, open
+  - StoragePanel: S7, open
+  - ShrinePanel: S7, open
+  - InstitutionPanel: S7, open
+  - HousePanel: S7, open
+  - PoroPanel: S7, open
+  - HydrantPanel (adds S1's shared BlightFuelPanel section): S7, open
+  - FishingHutPanel (adds BaitPanel and NearbyLakesPanel to S1's sections): S7, open
+  - VillagerPanel: S2, open
+  - AutomatonPanel: S2, open
+  - DepositPanel: S2, open
+  - OrePanel: S2, open
+  - SpringPanel: S2, open
+  - LakePanel: S2, open
 - EmbarkScreen with BuildingsPickScreen and TownNamePanel: W1, open
 - Shared widgets that take over the pointer (GoodSlider, GoodsMenu, IngredientsMenu, RadialMenu and subclasses, SimpleStorageGoodSlotTooltip, BuildingsListTooltip, BuildingsSmallListTooltip): K1, open
 - TutorialTooltip and the tutorial overlays: E2, open
@@ -102,4 +128,4 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - Settlement HUD: S3, open
 - World map HUD: W1, open
 
-S1 decides the exact split of `BuildingPanel` subclasses between S1, S6 and S7 and reports it; this file is then corrected.
+S6 and S7 do not register screens for building panels: they register sections for their panel class through S1's seam (`docs/buildings.md`).
