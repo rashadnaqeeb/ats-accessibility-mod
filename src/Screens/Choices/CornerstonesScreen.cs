@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
@@ -76,14 +75,14 @@ namespace ATSAccessibility.Screens.Choices {
 			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				var node = GraphNodes.ChoiceOption(() => Details.NameOf(slot.state), () => popup.currentPerk == slot.state, null);
-				// The amount written on the cornerstone's icon ("+50%"), where it has one.
-				node.WithValue(() => slot.slot.model != null ? slot.slot.model.GetAmountText() : null)
-					.WithDetails(Details.Of(() => slot.state))
-					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
 				if (first) b.SetStart(ControlNodes.Id(slot.button));
 				first = false;
-				b.AddItem(ControlNodes.Id(slot.button), node);
+				b.Choice(slot.button, () => popup.currentPerk == slot.state, () => Details.NameOf(slot.state))
+					// The amount written on the cornerstone's icon ("+50%"), where it has one.
+					.WithValue(() => slot.slot.model != null ? slot.slot.model.GetAmountText() : null)
+					.WithDetails(Details.Of(() => slot.state))
+					// Unmarking speaks too, which the shared node leaves silent.
+					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
 			}
 
 			b.BeginStop("buttons");

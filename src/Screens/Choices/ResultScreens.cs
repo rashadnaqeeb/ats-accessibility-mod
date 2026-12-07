@@ -75,10 +75,6 @@ namespace ATSAccessibility.Screens.Choices {
 
 		// The reader, taught the slot classes of this popup: each is one line.
 		private ViewReader Slots(GraphBuilder b, GameResultPopup popup) => Reader(b, popup)
-			// The level, the experience counter under its bar and the experience gained: one line.
-			// (Left to itself the reader takes the level for the bar's name and drops both.)
-			.At(popup.progressionPanel.levelText.transform.parent, () => b.LineOf(popup.progressionPanel.levelText.transform.parent,
-				() => ChoiceParts.Texts(popup.progressionPanel.levelText.transform.parent)))
 			// A score line: what was counted and the points it gave; its page says how.
 			.On<ScoreSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.score.text }))
 				.WithDetails(Details.OfText(() => slot.label.text, () => slot.data?.tooltip)))

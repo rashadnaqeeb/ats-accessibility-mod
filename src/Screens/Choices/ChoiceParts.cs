@@ -46,14 +46,9 @@ namespace ATSAccessibility.Screens.Choices {
 			return Join(parts);
 		}
 
-		/// <summary>An effect as a slot shows it: its name, with the amount written on its icon
-		/// in front when it has one ("10 Amber").</summary>
-		public static string Effect(EffectModel model) {
-			if (model == null) return null;
-			string name = model.DisplayName;
-			string amount = TextUtil.StripRichText(model.GetAmountText());
-			return string.IsNullOrWhiteSpace(amount) ? name : GameData.Amount(amount, name);
-		}
+		/// <summary>An effect as a slot shows it: its name and the amount written on its icon
+		/// ("Box of Tools: 6"), in the words of the effect's own page.</summary>
+		public static string Effect(EffectModel model) => OrderRenderer.RewardLine(model);
 
 		/// <summary>The effects of the shown slots, as a spoken list.</summary>
 		public static string Effects(IEnumerable<EffectSlot> slots) {
