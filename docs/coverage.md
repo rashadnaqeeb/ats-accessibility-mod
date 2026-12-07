@@ -126,7 +126,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - Ironman end cutscene: W2, open
 - CapitalHUD (the capital itself: level, experience, buttons for upgrades, deeds, home and history; a world-scene view, not a popup): W2, open
 - LoadingScreen: no screen by design; all screens are suspended while it is up
-- Settlement HUD: S3, open
+- Settlement HUD (six stops) and the quick readouts: S3, done
 - World map HUD: W1, open
 
 S6 and S7 do not register screens for building panels: they register sections for their panel class through S1's seam (`docs/buildings.md`).
