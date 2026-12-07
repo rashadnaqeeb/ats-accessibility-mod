@@ -226,3 +226,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - S7 Service buildings (seven panels through the seam), Opus, branch `rewrite-s7`: `mcp:launch:8af9f46b589cb2de057a61b4671f00823384ab7aa671f6f96492a8ac74cca5bd`.
   - M1 Mod menu, settings, key rebinding, F12 help, speech fallbacks and voice picker, update check, Opus, branch `rewrite-m1`; may change `src/Settings` and `src/Speech`; writes `docs/settings.md`: `mcp:launch:66f3124b850a21897fa3341350fecec549d0e143ab231570897d7ff7bcf232e3`.
 - Running now: T1, K1 (keeper; lifting helpers from S1 and S4), S2, S3, S5, S6, S7, M1. Still to start as T1's queue allows: W1, W2, E1, E2.
+- K1's lift of the pilots' helpers merged early at 73a442b (K1's game run over it pending); S2, S3, S5, S6, S7 told to adopt it. ResolvePopup is dead code in the game: no screen.

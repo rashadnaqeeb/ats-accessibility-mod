@@ -45,7 +45,43 @@ namespace ATSAccessibility.UI.Controls {
 		/// for this press, so the refusal is what the player hears.</summary>
 		public static void Refuse() {
 			_refusedFrame = Time.frameCount;
-			Tts.Speak(Loc.T("common.press.unavailable"), interrupt: true);
+			string why = null;
+			try {
+				why = _reason?.Invoke();
+			} catch (Exception e) {
+				Main.Log?.Error("[controls] refusal reason threw: " + e.Message);
+			}
+			Tts.Speak(string.IsNullOrWhiteSpace(why) ? Loc.T("common.press.unavailable") : why, interrupt: true);
+		}
+
+		// The reason the node being pressed gives for a refusal (see WithRefusal), for the length of
+		// that press.
+		private static Func<string> _reason;
+
+		/// <summary>When a press on this node is refused, say the game's own reason instead of
+		/// "Unavailable": what the game shows the player for it (a price in red, the tooltip on the
+		/// greyed button: "Not enough Amber"). <paramref name="reason"/> is asked at the moment of
+		/// the refusal; when it has nothing to say (a tutorial lock) the node says "Unavailable" as
+		/// everywhere. Put it last in the line: it covers the node's Enter, Backspace and Left and
+		/// Right as they are at that point.</summary>
+		public static NodeVtable WithRefusal(this NodeVtable node, Func<string> reason) {
+			var activate = node.OnActivate;
+			var secondary = node.OnSecondary;
+			var adjust = node.OnAdjust;
+			if (activate != null) node.OnActivate = () => Reasoned(reason, activate);
+			if (secondary != null) node.OnSecondary = () => Reasoned(reason, secondary);
+			if (adjust != null) node.OnAdjust = (sign, large) => Reasoned(reason, () => adjust(sign, large));
+			return node;
+		}
+
+		private static void Reasoned(Func<string> reason, Action press) {
+			var outer = _reason;
+			_reason = reason;
+			try {
+				press();
+			} finally {
+				_reason = outer;
+			}
 		}
 
 		private static bool Refused => _refusedFrame == Time.frameCount;

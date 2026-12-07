@@ -123,6 +123,7 @@ Adjusting a node, chained after any of the above:
 - `.Pressing(control)` or `.Pressing(control, ClickModifier.More)`: make Enter click this control, for a node that was not built over it.
 - `.WithPrice(goodSlot)`: the price a good slot shows, after the name ("Reroll, 10 Amber").
 - `.WithResult(() => text)`: what to say after a press the control took (see "Saying what a press did").
+- `.WithRefusal(() => reason)`: when the press is refused, say the game's own reason (what it shows the player: "Not enough Amber") instead of "Unavailable". Put it last in the line.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 - A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
