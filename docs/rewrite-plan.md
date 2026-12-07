@@ -311,3 +311,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - With E1: announce a Forsaken Altar pick; respect blocked glade info; the event jump skips events without a place.
   - For D1: about 25 tutorial instructions that changed, in the list.
 - Smoke pass 34c9b2e; the owner's real copy refreshed from it (every view covered). T1's notes are complete for a restart. Small, for K1 or the fix round: assigning a worker from the ring says "Empty" before the worker's name. Building shortcuts: R1 has strict limits (no modifiers, only keys the mod does not bind, bare map only), or leaves them out.
+- Owner: building shortcuts from the game's Options are dropped; they stay blocked. R1 told.
