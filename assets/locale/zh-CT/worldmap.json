@@ -23,7 +23,9 @@
   "worldmap.cycle.end": "終止循環",
   "worldmap.goals.name": "已追蹤的功績",
   "worldmap.effects.name": "循環效果",
-  "worldmap.effects.stacks": "{count}層",
+  "worldmap.effects.stacks": {
+    "other": "{count}層"
+  },
   "worldmap.seals.name": "封印",
   "worldmap.seals.none": "尚未重建封印",
   "worldmap.seals.highest": "最高重建封印：{name}",

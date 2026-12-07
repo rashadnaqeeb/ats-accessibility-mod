@@ -17,7 +17,9 @@
   "buildings.upgrade.previous_first": "Előbb az előző szint kell",
   "buildings.upgrade.owned": "megvéve",
   "buildings.cost.lacking": "nincs elég",
-  "buildings.effect.stacks": "{name}, halmozódás: {stacks}",
+  "buildings.effect.stacks": {
+    "other": "{name}, halmozódás: {stacks}"
+  },
   "buildings.recipe.output": "Termel: {goods}",
   "buildings.recipe.output_timed": "Termel: {goods}, idő: {time}",
   "buildings.recipe.planting": "Ültetés",

@@ -18,7 +18,9 @@
   "buildings.upgrade.previous_first": "ต้องอัปเกรดเลเวลก่อนหน้าก่อน",
   "buildings.upgrade.owned": "ซื้อแล้ว",
   "buildings.cost.lacking": "ไม่พอ",
-  "buildings.effect.stacks": "{name}, สแตก {stacks}",
+  "buildings.effect.stacks": {
+    "other": "{name}, สแตก {stacks}"
+  },
   "buildings.recipe.output": "ผลิต {goods}",
   "buildings.recipe.output_timed": "ผลิต {goods} ใน {time}",
   "buildings.recipe.planting": "เวลาเพาะปลูก",

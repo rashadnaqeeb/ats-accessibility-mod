@@ -38,7 +38,9 @@
   "events.setting.new_cycle": "새 주기",
   "events.setting.world_calendar": "주기 달력 변경",
   "events.setting.trial_complete": "여왕의 수관 시험 완료",
-  "events.repeated": "{text}, {count}건",
+  "events.repeated": {
+    "other": "{text}, {count}건"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{name} {count}명",
   "events.list_after": "{text}, {list}",

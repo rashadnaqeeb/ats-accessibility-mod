@@ -73,8 +73,12 @@
   "economy.trends.range": "最高 {max}，最低 {min}",
   "economy.trends.latest": "最新",
   "economy.trends.ago.seconds": "{seconds}秒前",
-  "economy.trends.ago.minutes": "{minutes}分鐘前",
-  "economy.trends.ago.both": "{minutes}分{seconds}秒前",
+  "economy.trends.ago.minutes": {
+    "other": "{minutes}分鐘前"
+  },
+  "economy.trends.ago.both": {
+    "other": "{minutes}分{seconds}秒前"
+  },
   "economy.trends.picked": "已選擇，變化：{count}",
   "economy.trends.period": "變化，{time}",
   "economy.recipes.save": "儲存限額",
@@ -104,6 +108,7 @@
   "economy.payments.due": "到期：第{year}年{season}，剩餘 {time}",
   "economy.payments.paid": "已支付：{goods}",
   "economy.payments.cant_pay": "{name}不足，庫存 {amount}",
+  "economy.payments.auto_none": "無",
   "economy.payments.auto": "自動付款",
   "economy.payments.penalty": "若未付款：{effect}",
   "economy.trade.taken_all": "{name}，已選取全部 {amount}",

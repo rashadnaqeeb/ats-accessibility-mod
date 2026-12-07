@@ -24,7 +24,10 @@
   "worldmap.cycle.end": "Zyklus beenden",
   "worldmap.goals.name": "Verfolgte Taten",
   "worldmap.effects.name": "Zykluseffekte",
-  "worldmap.effects.stacks": "{count} Mal",
+  "worldmap.effects.stacks": {
+    "one": "{count} Mal",
+    "other": "{count} Mal"
+  },
   "worldmap.seals.name": "Siegel",
   "worldmap.seals.none": "Keine Siegel wiederhergestellt",
   "worldmap.seals.highest": "Höchstes wiederhergestelltes Siegel: {name}",

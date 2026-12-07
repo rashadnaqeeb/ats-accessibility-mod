@@ -38,7 +38,10 @@
   "events.setting.new_cycle": "Nouveau cycle",
   "events.setting.world_calendar": "Changement du calendrier du cycle",
   "events.setting.trial_complete": "Initiation de la Main de la reine accomplie",
-  "events.repeated": "{text}, {count} fois",
+  "events.repeated": {
+    "one": "{text}, {count} fois",
+    "other": "{text}, {count} fois"
+  },
   "events.with_detail": "{text} : {detail}",
   "events.count_of": "{count} {name}",
   "events.list_after": "{text}, {list}",

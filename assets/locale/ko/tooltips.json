@@ -61,7 +61,9 @@
   "tooltips.recipe.harvest_time": "수확 시간",
   "tooltips.recipe.extra": "추가: {good}, 확률 {chance}",
   "tooltips.recipe.in_building": "장소: {building}",
-  "tooltips.effect.stacks": "{name}, 중첩 {stacks}",
+  "tooltips.effect.stacks": {
+    "other": "{name}, 중첩 {stacks}"
+  },
   "tooltips.effect.concerns": "관련 항목",
   "tooltips.effect.includes": "포함",
   "tooltips.modifier.goal_completed": "공적 완료됨",

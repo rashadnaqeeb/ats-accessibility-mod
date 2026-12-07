@@ -17,7 +17,9 @@
   "buildings.upgrade.previous_first": "이전 레벨을 먼저 완료해야 함",
   "buildings.upgrade.owned": "구매 완료",
   "buildings.cost.lacking": "부족",
-  "buildings.effect.stacks": "{name}, 중첩 {stacks}",
+  "buildings.effect.stacks": {
+    "other": "{name}, 중첩 {stacks}"
+  },
   "buildings.recipe.output": "생산: {goods}",
   "buildings.recipe.output_timed": "생산: {goods}, 시간 {time}",
   "buildings.recipe.planting": "심기",

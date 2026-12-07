@@ -176,9 +176,7 @@
   "maptools.workers.count": "{max}人中{count}人",
   "maptools.workers.count_with": "{max}人中{count}人：{workers}",
   "maptools.workers.species_count": "{species} {count}人",
-  "maptools.workers.automatons": {
-    "other": "{name} {count}体"
-  },
+  "maptools.workers.automatons": "{name} {count}体",
   "maptools.workers.specialty": "{specialty}で{kind}（{species}）",
   "maptools.workers.specialty_own": "{specialty}で{kind}",
   "maptools.workers.efficiency": "熟練",

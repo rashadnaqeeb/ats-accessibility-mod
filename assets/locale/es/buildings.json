@@ -19,7 +19,10 @@
   "buildings.upgrade.previous_first": "Completa primero el nivel anterior",
   "buildings.upgrade.owned": "comprada",
   "buildings.cost.lacking": "insuficiente",
-  "buildings.effect.stacks": "{name}, {stacks} veces",
+  "buildings.effect.stacks": {
+    "one": "{name}, {stacks} vez",
+    "other": "{name}, {stacks} veces"
+  },
   "buildings.recipe.output": "Produce {goods}",
   "buildings.recipe.output_timed": "Produce {goods} en {time}",
   "buildings.recipe.planting": "Siembra",

@@ -38,7 +38,11 @@
   "events.setting.new_cycle": "Новий цикл",
   "events.setting.world_calendar": "Зміна календаря циклу",
   "events.setting.trial_complete": "Випробування Правиці королеви завершено",
-  "events.repeated": "{text}, разів: {count}",
+  "events.repeated": {
+    "one": "{text}, {count} раз",
+    "few": "{text}, {count} рази",
+    "many": "{text}, {count} разів"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{name} {count}",
   "events.list_after": "{text}, {list}",

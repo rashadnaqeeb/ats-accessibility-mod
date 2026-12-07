@@ -39,7 +39,9 @@
   "events.setting.new_cycle": "新たな周期",
   "events.setting.world_calendar": "周期カレンダーの変化",
   "events.setting.trial_complete": "女王の手の試験の完了",
-  "events.repeated": "{text}、{count}件",
+  "events.repeated": {
+    "other": "{text}、{count}件"
+  },
   "events.with_detail": "{text}：{detail}",
   "events.count_of": "{name} {count}",
   "events.list_after": "{text}、{list}",

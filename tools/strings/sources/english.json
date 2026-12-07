@@ -114,6 +114,10 @@
   "0e66373f45dcf3dd": "Label",
   "0ea5045a924d9a48": "Game alerts",
   "0f122d4c078cb99b": "Numpad 2",
+  "0f87572bea4f18d4": {
+    "one": "{name} x{stacks}",
+    "other": "{name} x{stacks}"
+  },
   "0f9aae1b4463b3a3": "needed for an order",
   "0fdb1e283e115dfe": "Trade routes to collect, {count}",
   "0fe98778838710c1": "Navigate left, or decrease",
@@ -463,6 +467,10 @@
   "35e93eb65d07f8e8": "3x",
   "3610c0dbab4c53ae": "The mod cannot take over the keyboard in this version of the game. Most of its keys will not work. Check for a mod update.",
   "361e48d0308f20e3": "end",
+  "3673cec4a1f637ae": {
+    "one": "{minutes} min {seconds} sec ago",
+    "other": "{minutes} min {seconds} sec ago"
+  },
   "367d0987e0d97785": "Forest mysteries: {positive} positive, {negative} negative",
   "36c79c5944604d98": "due {season}, year {year}, {time} left",
   "36dde745cd4db015": "Forbidden glade revealed",
@@ -1153,6 +1161,10 @@
   },
   "858e4ba7a29fd38b": "Pause",
   "8596086dad365186": "{count}/{max}",
+  "859bb69edc8c551e": {
+    "one": "{minutes} min ago",
+    "other": "{minutes} min ago"
+  },
   "869c25668a204c41": "{order}, delivered",
   "86b1c5829812568c": "Glade revealed",
   "86d4b67bc1cd7697": "Direction to bookmark",
@@ -1240,6 +1252,10 @@
   "8e37953d23daca5f": "Value",
   "8e4e13bece7e15ae": "Wanted by: {species}",
   "8e5ea509893e6dfd": "Tabs",
+  "8ea2ef5a43ed8925": {
+    "one": "times {count}",
+    "other": "times {count}"
+  },
   "8ec3092cc381b9f9": "{x}, {y}",
   "8eddda868fa5acb0": "Seal candidate",
   "8eddde9b019c14cd": "Seal info",
@@ -1318,6 +1334,10 @@
     "other": "{count} {name} automatons"
   },
   "994fe2cbc5f37133": "Bookmark {slot} set",
+  "9975ea3113f9359e": {
+    "one": "{text} x{count}",
+    "other": "{text} x{count}"
+  },
   "998a621cebd618f3": "Unknown species: {count}",
   "999510b5e5c62ba3": {
     "one": "{count} Forsaken Altar",

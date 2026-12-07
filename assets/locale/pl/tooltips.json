@@ -64,7 +64,11 @@
   "tooltips.recipe.harvest_time": "Czas zbiorów",
   "tooltips.recipe.extra": "Dodatkowo: {good}, szansa {chance}",
   "tooltips.recipe.in_building": "Budynek: {building}",
-  "tooltips.effect.stacks": "{name}, razy {stacks}",
+  "tooltips.effect.stacks": {
+    "one": "{name}, {stacks} raz",
+    "few": "{name}, {stacks} razy",
+    "many": "{name}, {stacks} razy"
+  },
   "tooltips.effect.concerns": "Dotyczy",
   "tooltips.effect.includes": "Zawiera",
   "tooltips.modifier.goal_completed": "Czyn ukończony",

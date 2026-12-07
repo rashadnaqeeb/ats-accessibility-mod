@@ -35,7 +35,7 @@
 
 	"worldmap.effects.name": "Cycle effects",
 	"_worldmap.effects.stacks": "How many times the player holds a cycle effect.",
-	"worldmap.effects.stacks": "times {count}",
+	"worldmap.effects.stacks": { "one": "times {count}", "other": "times {count}" },
 	"_worldmap.effects.all": "A switch: whether the HUD shows every cycle effect or only the first few.",
 	"worldmap.effects.all": "@GameUI_RecipesPopup_ShowAll Show All",
 

@@ -38,7 +38,10 @@
   "events.setting.new_cycle": "Novo Ciclo",
   "events.setting.world_calendar": "Mudança no calendário do Ciclo",
   "events.setting.trial_complete": "Desafio da Mão da Rainha concluído",
-  "events.repeated": "{text}, {count} vezes",
+  "events.repeated": {
+    "one": "{text}, {count} vez",
+    "other": "{text}, {count} vezes"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{count} {name}",
   "events.list_after": "{text}, {list}",

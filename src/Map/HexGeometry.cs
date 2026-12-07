@@ -70,6 +70,7 @@ namespace ATSAccessibility.Map {
 			=> Loc.T(MapSettings.LongDirections ? "map.dir.step.long" : "map.dir.step",
 				new { count, direction = DirectionText(id) });
 
-		private static string Number(double value) => value.ToString("0.#", CultureInfo.InvariantCulture);
+		// The game sets the culture to its language's, so the voice gets its own decimal sign.
+		private static string Number(double value) => value.ToString("0.#", CultureInfo.CurrentCulture);
 	}
 }

@@ -62,7 +62,10 @@
   "tooltips.recipe.harvest_time": "Temps de récolte",
   "tooltips.recipe.extra": "Bonus : {good}, {chance} de chances",
   "tooltips.recipe.in_building": "Bâtiment : {building}",
-  "tooltips.effect.stacks": "{name}, {stacks} fois",
+  "tooltips.effect.stacks": {
+    "one": "{name}, {stacks} fois",
+    "other": "{name}, {stacks} fois"
+  },
   "tooltips.effect.concerns": "Concerne",
   "tooltips.effect.includes": "Comprend",
   "tooltips.modifier.reward": "Récompense",

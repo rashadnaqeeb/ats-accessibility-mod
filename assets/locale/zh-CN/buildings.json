@@ -18,7 +18,9 @@
   "buildings.upgrade.previous_first": "请先完成上一等级",
   "buildings.upgrade.owned": "已购买",
   "buildings.cost.lacking": "不足",
-  "buildings.effect.stacks": "{name}，{stacks} 层",
+  "buildings.effect.stacks": {
+    "other": "{name}，{stacks} 层"
+  },
   "buildings.recipe.output": "生产 {goods}",
   "buildings.recipe.output_timed": "生产 {goods}，用时 {time}",
   "buildings.recipe.planting": "种植",

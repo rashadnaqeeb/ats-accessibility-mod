@@ -18,7 +18,9 @@
   "buildings.upgrade.previous_first": "先に前のレベルが必要",
   "buildings.upgrade.owned": "購入済み",
   "buildings.cost.lacking": "不足",
-  "buildings.effect.stacks": "{name}、スタック {stacks}",
+  "buildings.effect.stacks": {
+    "other": "{name}、スタック {stacks}"
+  },
   "buildings.recipe.output": "生産 {goods}",
   "buildings.recipe.output_timed": "生産 {goods}、{time}",
   "buildings.recipe.planting": "種蒔き",

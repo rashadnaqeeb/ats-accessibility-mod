@@ -61,7 +61,9 @@
   "tooltips.recipe.harvest_time": "เวลาเก็บเกี่ยว",
   "tooltips.recipe.extra": "ของเพิ่ม: {good}, โอกาส {chance}",
   "tooltips.recipe.in_building": "ที่ {building}",
-  "tooltips.effect.stacks": "{name}, สแตก {stacks}",
+  "tooltips.effect.stacks": {
+    "other": "{name}, สแตก {stacks}"
+  },
   "tooltips.effect.concerns": "เกี่ยวข้องกับ",
   "tooltips.effect.includes": "ประกอบด้วย",
   "tooltips.modifier.goal_completed": "วีรกรรมสำเร็จแล้ว",

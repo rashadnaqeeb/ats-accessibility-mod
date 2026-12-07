@@ -25,7 +25,11 @@
   "worldmap.cycle.end": "Завершить цикл",
   "worldmap.goals.name": "Отслеживаемые акты",
   "worldmap.effects.name": "Эффекты цикла",
-  "worldmap.effects.stacks": "всего {count}",
+  "worldmap.effects.stacks": {
+    "one": "{count} раз",
+    "few": "{count} раза",
+    "many": "{count} раз"
+  },
   "worldmap.seals.name": "Печати",
   "worldmap.seals.none": "Восстановленных печатей нет",
   "worldmap.seals.highest": "Высшая восстановленная печать: {name}",

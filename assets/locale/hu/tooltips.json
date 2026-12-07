@@ -62,7 +62,9 @@
   "tooltips.recipe.harvest_time": "Betakarítási idő",
   "tooltips.recipe.extra": "Plusz: {good}, {chance} esély",
   "tooltips.recipe.in_building": "Itt: {building}",
-  "tooltips.effect.stacks": "{name}, halmozódás: {stacks}",
+  "tooltips.effect.stacks": {
+    "other": "{name}, halmozódás: {stacks}"
+  },
   "tooltips.effect.concerns": "Érintettek",
   "tooltips.effect.includes": "Tartalma",
   "tooltips.modifier.reward": "Jutalom",

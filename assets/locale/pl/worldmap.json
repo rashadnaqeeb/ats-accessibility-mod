@@ -25,7 +25,11 @@
   "worldmap.cycle.end": "Zakończ Cykl",
   "worldmap.goals.name": "Śledzone Czyny",
   "worldmap.effects.name": "Efekty Cyklu",
-  "worldmap.effects.stacks": "razy {count}",
+  "worldmap.effects.stacks": {
+    "one": "{count} raz",
+    "few": "{count} razy",
+    "many": "{count} razy"
+  },
   "worldmap.seals.name": "Pieczęcie",
   "worldmap.seals.none": "Brak przekutych Pieczęci",
   "worldmap.seals.highest": "Najwyższa przekuta Pieczęć: {name}",

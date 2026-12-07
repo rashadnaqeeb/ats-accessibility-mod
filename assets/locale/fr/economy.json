@@ -74,8 +74,14 @@
   "economy.trends.range": "Maximum {max}, minimum {min}",
   "economy.trends.latest": "Dernière valeur",
   "economy.trends.ago.seconds": "il y a {seconds} secondes",
-  "economy.trends.ago.minutes": "il y a {minutes} minutes",
-  "economy.trends.ago.both": "il y a {minutes} minutes {seconds} secondes",
+  "economy.trends.ago.minutes": {
+    "one": "il y a {minutes} minute",
+    "other": "il y a {minutes} minutes"
+  },
+  "economy.trends.ago.both": {
+    "one": "il y a {minutes} minute {seconds} secondes",
+    "other": "il y a {minutes} minutes {seconds} secondes"
+  },
   "economy.trends.picked": "sélectionné, changements : {count}",
   "economy.trends.period": "Changements, {time}",
   "economy.recipes.save": "Enregistrer les limites",
@@ -105,6 +111,7 @@
   "economy.payments.due": "échéance {season}, année {year}, reste {time}",
   "economy.payments.paid": "Payé : {goods}",
   "economy.payments.cant_pay": "Quantité insuffisante : {name}, {amount} en stock",
+  "economy.payments.auto_none": "Aucun",
   "economy.payments.auto": "Paiement automatique",
   "economy.payments.penalty": "En cas de non-paiement : {effect}",
   "economy.trade.taken_all": "{name}, tout pris, {amount}",

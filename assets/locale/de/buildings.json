@@ -17,7 +17,10 @@
   "buildings.upgrade.previous_first": "Erst die vorherige Stufe abschließen",
   "buildings.upgrade.owned": "gekauft",
   "buildings.cost.lacking": "nicht genug",
-  "buildings.effect.stacks": "{name}, {stacks} Mal",
+  "buildings.effect.stacks": {
+    "one": "{name}, {stacks} Mal",
+    "other": "{name}, {stacks} Mal"
+  },
   "buildings.recipe.output": "Produziert {goods}",
   "buildings.recipe.output_timed": "Produziert {goods} in {time}",
   "buildings.recipe.planting": "Pflanzen",

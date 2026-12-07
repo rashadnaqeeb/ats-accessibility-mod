@@ -38,7 +38,10 @@
   "events.setting.new_cycle": "Neuer Zyklus",
   "events.setting.world_calendar": "Zykluskalender geändert",
   "events.setting.trial_complete": "„Hand der Königin“-Prüfung abgeschlossen",
-  "events.repeated": "{text}, {count} Mal",
+  "events.repeated": {
+    "one": "{text}, {count} Mal",
+    "other": "{text}, {count} Mal"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{count} {name}",
   "events.list_after": "{text}, {list}",

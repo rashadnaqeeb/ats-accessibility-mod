@@ -77,8 +77,12 @@
   "economy.trends.range": "Legtöbb {max}, legkevesebb {min}",
   "economy.trends.latest": "Legutóbbi",
   "economy.trends.ago.seconds": "{seconds} másodperce",
-  "economy.trends.ago.minutes": "{minutes} perce",
-  "economy.trends.ago.both": "{minutes} perc {seconds} másodperce",
+  "economy.trends.ago.minutes": {
+    "other": "{minutes} perce"
+  },
+  "economy.trends.ago.both": {
+    "other": "{minutes} perc {seconds} másodperce"
+  },
   "economy.trends.picked": "kiválasztva, változások: {count}",
   "economy.trends.period": "Változások, {time}",
   "economy.recipes.save": "Korlátok mentése",
@@ -109,6 +113,7 @@
   "economy.payments.due": "határidő: {season}, {year}. év, még {time}",
   "economy.payments.paid": "Kifizetve: {goods}",
   "economy.payments.cant_pay": "Nincs elég: {name}, raktárban {amount}",
+  "economy.payments.auto_none": "Nincs",
   "economy.payments.auto": "Automatikus fizetés",
   "economy.payments.penalty": "Ha nem fizetsz: {effect}",
   "economy.trade.taken_all": "{name}, mind kérve, {amount}",

@@ -184,10 +184,7 @@
   "maptools.workers.count": "{count} su {max}",
   "maptools.workers.count_with": "{count} su {max}: {workers}",
   "maptools.workers.species_count": "{count} {species}",
-  "maptools.workers.automatons": {
-    "one": "{count} {name}",
-    "other": "{name}: {count}"
-  },
+  "maptools.workers.automatons": "{name}: {count}",
   "maptools.workers.specialty": "{specialty}, {kind}: {species}",
   "maptools.workers.specialty_own": "{specialty}, {kind}",
   "maptools.workers.efficiency": "competenza",

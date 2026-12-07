@@ -23,7 +23,9 @@
   "worldmap.cycle.end": "จบวัฏจักร",
   "worldmap.goals.name": "วีรกรรมที่ติดตาม",
   "worldmap.effects.name": "เอฟเฟกต์วัฏจักร",
-  "worldmap.effects.stacks": "สแตก {count}",
+  "worldmap.effects.stacks": {
+    "other": "สแตก {count}"
+  },
   "worldmap.seals.name": "ผนึก",
   "worldmap.seals.none": "ยังไม่ได้สร้างผนึกขึ้นใหม่",
   "worldmap.seals.highest": "ผนึกสูงสุดที่สร้างขึ้นใหม่: {name}",

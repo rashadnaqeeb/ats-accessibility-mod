@@ -71,7 +71,7 @@ namespace ATSAccessibility.Events {
 			History = new EventHistoryBuffer();
 			_pipeline = new EventPipeline {
 				Enabled = Enabled,
-				Repeated = (text, count) => Loc.T("events.repeated", new { text, count }),
+				Repeated = (text, count) => Localization.Plurals.Text("events.repeated", count, new { text, count }),
 				Speak = text => Tts.Speak(text), // queued: an event never cuts off what is being said
 				Record = (text, place) => History.Append(TextUtil.StripRichText(text), place),
 			};

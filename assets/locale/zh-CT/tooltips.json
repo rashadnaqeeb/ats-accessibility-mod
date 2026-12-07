@@ -62,7 +62,9 @@
   "tooltips.recipe.harvest_time": "採收時間",
   "tooltips.recipe.extra": "額外：{good}，機率 {chance}",
   "tooltips.recipe.in_building": "地點：{building}",
-  "tooltips.effect.stacks": "{name}，{stacks}層",
+  "tooltips.effect.stacks": {
+    "other": "{name}，{stacks}層"
+  },
   "tooltips.effect.concerns": "相關項目",
   "tooltips.effect.includes": "包含",
   "tooltips.modifier.goal_completed": "功績已完成",

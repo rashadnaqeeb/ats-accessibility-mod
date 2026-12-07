@@ -62,7 +62,9 @@
   "tooltips.recipe.harvest_time": "収穫時間",
   "tooltips.recipe.extra": "追加：{good}、確率 {chance}",
   "tooltips.recipe.in_building": "生産場所：{building}",
-  "tooltips.effect.stacks": "{name}、スタック {stacks}",
+  "tooltips.effect.stacks": {
+    "other": "{name}、スタック {stacks}"
+  },
   "tooltips.effect.concerns": "関連",
   "tooltips.effect.includes": "含まれる効果",
   "tooltips.modifier.goal_completed": "業績は達成済み",

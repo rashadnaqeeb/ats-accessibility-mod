@@ -63,7 +63,11 @@
   "tooltips.recipe.harvest_time": "Час збору врожаю",
   "tooltips.recipe.extra": "Додатково: {good}, шанс {chance}",
   "tooltips.recipe.in_building": "Будівля: {building}",
-  "tooltips.effect.stacks": "{name}, разів: {stacks}",
+  "tooltips.effect.stacks": {
+    "one": "{name}, {stacks} раз",
+    "few": "{name}, {stacks} рази",
+    "many": "{name}, {stacks} разів"
+  },
   "tooltips.effect.concerns": "Стосується",
   "tooltips.effect.includes": "Містить",
   "tooltips.modifier.reward": "Нагорода",

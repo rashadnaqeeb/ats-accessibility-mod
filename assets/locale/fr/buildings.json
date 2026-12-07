@@ -17,7 +17,10 @@
   "buildings.upgrade.previous_first": "Niveau précédent à terminer d'abord",
   "buildings.upgrade.owned": "achetée",
   "buildings.cost.lacking": "pas assez",
-  "buildings.effect.stacks": "{name}, {stacks} fois",
+  "buildings.effect.stacks": {
+    "one": "{name}, {stacks} fois",
+    "other": "{name}, {stacks} fois"
+  },
   "buildings.recipe.output": "Produit {goods}",
   "buildings.recipe.output_timed": "Produit {goods} en {time}",
   "buildings.recipe.planting": "Plantage",

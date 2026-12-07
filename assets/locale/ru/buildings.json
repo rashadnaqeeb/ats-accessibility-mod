@@ -18,7 +18,11 @@
   "buildings.upgrade.previous_first": "Сначала нужен предыдущий уровень",
   "buildings.upgrade.owned": "куплено",
   "buildings.cost.lacking": "не хватает",
-  "buildings.effect.stacks": "{name}, всего {stacks}",
+  "buildings.effect.stacks": {
+    "one": "{name}, {stacks} раз",
+    "few": "{name}, {stacks} раза",
+    "many": "{name}, {stacks} раз"
+  },
   "buildings.recipe.output": "Производит: {goods}",
   "buildings.recipe.output_timed": "Производит: {goods} за {time}",
   "buildings.recipe.planting": "Посев",

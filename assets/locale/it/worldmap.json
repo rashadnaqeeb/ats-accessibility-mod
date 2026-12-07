@@ -24,7 +24,10 @@
   "worldmap.cycle.end": "Termina il ciclo",
   "worldmap.goals.name": "Imprese tracciate",
   "worldmap.effects.name": "Effetti del ciclo",
-  "worldmap.effects.stacks": "{count} volte",
+  "worldmap.effects.stacks": {
+    "one": "{count} volta",
+    "other": "{count} volte"
+  },
   "worldmap.seals.name": "Sigilli",
   "worldmap.seals.none": "Nessun sigillo riforgiato",
   "worldmap.seals.highest": "Sigillo più alto riforgiato: {name}",

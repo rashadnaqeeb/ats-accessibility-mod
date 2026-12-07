@@ -24,7 +24,10 @@
   "worldmap.cycle.end": "Terminer le cycle",
   "worldmap.goals.name": "Hauts faits suivis",
   "worldmap.effects.name": "Effets de cycle",
-  "worldmap.effects.stacks": "{count} fois",
+  "worldmap.effects.stacks": {
+    "one": "{count} fois",
+    "other": "{count} fois"
+  },
   "worldmap.seals.name": "Sceaux",
   "worldmap.seals.none": "Aucun sceau reforgé",
   "worldmap.seals.highest": "Plus haut sceau reforgé : {name}",

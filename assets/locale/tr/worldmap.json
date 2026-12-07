@@ -23,7 +23,9 @@
   "worldmap.cycle.end": "Döngüyü bitir",
   "worldmap.goals.name": "Takip edilen Özel Görevler",
   "worldmap.effects.name": "Döngü etkileri",
-  "worldmap.effects.stacks": "{count} kez",
+  "worldmap.effects.stacks": {
+    "other": "{count} kez"
+  },
   "worldmap.seals.name": "Mühürler",
   "worldmap.seals.none": "Yenilenen mühür yok",
   "worldmap.seals.highest": "Yenilenen en yüksek mühür: {name}",

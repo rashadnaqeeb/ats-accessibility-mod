@@ -38,7 +38,9 @@
   "events.setting.new_cycle": "新循环",
   "events.setting.world_calendar": "循环日历变化",
   "events.setting.trial_complete": "女王之手试炼完成",
-  "events.repeated": "{text}，{count} 次",
+  "events.repeated": {
+    "other": "{text}，{count} 次"
+  },
   "events.with_detail": "{text}：{detail}",
   "events.count_of": "{count} 名{name}",
   "events.list_after": "{text}，{list}",

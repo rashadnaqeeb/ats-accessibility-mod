@@ -23,7 +23,9 @@
   "worldmap.cycle.end": "Ciklus befejezése",
   "worldmap.goals.name": "Követett cselekedetek",
   "worldmap.effects.name": "Ciklushatások",
-  "worldmap.effects.stacks": "halmozódás: {count}",
+  "worldmap.effects.stacks": {
+    "other": "halmozódás: {count}"
+  },
   "worldmap.seals.name": "Pecsétek",
   "worldmap.seals.none": "Nincs újrakovácsolt pecsét",
   "worldmap.seals.highest": "Legmagasabb újrakovácsolt pecsét: {name}",

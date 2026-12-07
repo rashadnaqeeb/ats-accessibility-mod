@@ -50,7 +50,7 @@
 	"events.setting.trial_complete": "Queen's Hand trial complete",
 
 	"_events.repeated": "Several identical events at once: the line, then how many.",
-	"events.repeated": "{text} x{count}",
+	"events.repeated": { "one": "{text} x{count}", "other": "{text} x{count}" },
 	"_events.with_detail": "An event and what it is about: 'Order completed: Clay Delivery', 'Beaver has died: hunger'.",
 	"events.with_detail": "{text}: {detail}",
 	"_events.count_of": "One entry of a list of counted things: '3 Beavers'.",

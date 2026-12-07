@@ -7,7 +7,7 @@ obj/
 *.user
 *.suo
 
-# Local build configuration (copy from Directory.Build.props.template)
+# Local build configuration (see CONTRIBUTING.md)
 Directory.Build.props
 
 # Library DLLs (don't redistribute game/Unity assemblies)

@@ -38,7 +38,9 @@
   "events.setting.new_cycle": "วัฏจักรใหม่",
   "events.setting.world_calendar": "ปฏิทินวัฏจักรเปลี่ยน",
   "events.setting.trial_complete": "บททดสอบหัตถ์ของราชินีสำเร็จ",
-  "events.repeated": "{text}, {count} ครั้ง",
+  "events.repeated": {
+    "other": "{text}, {count} ครั้ง"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{name} {count} คน",
   "events.list_after": "{text}, {list}",

@@ -19,7 +19,6 @@ events.setting.reputation = panel.announcements_settings.reputation_changed
 events.setting.blueprint_pick = panel.announcements_settings.blueprint_available
 events.setting.cornerstone_pick = panel.announcements_settings.cornerstone_available
 events.setting.alerts = panel.announcements_settings.game_alerts
-events.repeated = util.event.duplicate text count
 events.year = util.event.year year
 events.order.completed = common.order_completed
 events.order.failed = common.order_failed

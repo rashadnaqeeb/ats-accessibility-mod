@@ -191,11 +191,7 @@
   "maptools.workers.count": "{count} z {max}",
   "maptools.workers.count_with": "{count} z {max}: {workers}",
   "maptools.workers.species_count": "{species} {count}",
-  "maptools.workers.automatons": {
-    "one": "{name} {count}",
-    "few": "{name} {count}",
-    "many": "{name} {count}"
-  },
+  "maptools.workers.automatons": "{name} {count}",
   "maptools.workers.specialty": "{specialty}, {kind} ({species})",
   "maptools.workers.specialty_own": "{specialty}, {kind}",
   "maptools.workers.efficiency": "Biegłość",

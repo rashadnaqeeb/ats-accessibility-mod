@@ -61,7 +61,9 @@
   "tooltips.recipe.harvest_time": "收获时间",
   "tooltips.recipe.extra": "额外：{good}，几率 {chance}",
   "tooltips.recipe.in_building": "建筑：{building}",
-  "tooltips.effect.stacks": "{name}，{stacks} 层",
+  "tooltips.effect.stacks": {
+    "other": "{name}，{stacks} 层"
+  },
   "tooltips.effect.concerns": "相关内容",
   "tooltips.effect.includes": "包含",
   "tooltips.modifier.goal_completed": "功绩已完成",

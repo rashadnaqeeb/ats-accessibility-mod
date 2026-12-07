@@ -175,9 +175,7 @@
   "maptools.workers.count": "{count} per {max}",
   "maptools.workers.count_with": "{count} per {max}: {workers}",
   "maptools.workers.species_count": "{species} {count}",
-  "maptools.workers.automatons": {
-    "other": "automata: {name} {count}"
-  },
+  "maptools.workers.automatons": "{name} {count}",
   "maptools.workers.specialty": "{specialty} {kind} ({species})",
   "maptools.workers.specialty_own": "{specialty} {kind}",
   "maptools.workers.efficiency": "jártasság",

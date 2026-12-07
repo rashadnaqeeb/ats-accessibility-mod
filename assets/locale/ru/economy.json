@@ -75,8 +75,16 @@
   "economy.trends.range": "Максимум {max}, минимум {min}",
   "economy.trends.latest": "Сейчас",
   "economy.trends.ago.seconds": "{seconds} секунд назад",
-  "economy.trends.ago.minutes": "{minutes} мин назад",
-  "economy.trends.ago.both": "{minutes} мин {seconds} секунд назад",
+  "economy.trends.ago.minutes": {
+    "one": "{minutes} минуту назад",
+    "few": "{minutes} минуты назад",
+    "many": "{minutes} минут назад"
+  },
+  "economy.trends.ago.both": {
+    "one": "{minutes} минуту {seconds} секунд назад",
+    "few": "{minutes} минуты {seconds} секунд назад",
+    "many": "{minutes} минут {seconds} секунд назад"
+  },
   "economy.trends.picked": "выбрано, изменений: {count}",
   "economy.trends.period": "Изменения, {time}",
   "economy.recipes.save": "Сохранить лимиты",
@@ -107,6 +115,7 @@
   "economy.payments.due": "срок: {season}, год {year}, осталось {time}",
   "economy.payments.paid": "Оплачено: {goods}",
   "economy.payments.cant_pay": "Не хватает: {name}, на складе {amount}",
+  "economy.payments.auto_none": "Нет",
   "economy.payments.auto": "Автоплатёж",
   "economy.payments.penalty": "Если не оплатить: {effect}",
   "economy.trade.taken_all": "{name}, взято всё: {amount}",

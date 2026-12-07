@@ -74,8 +74,12 @@
   "economy.trends.range": "En yüksek {max}, en düşük {min}",
   "economy.trends.latest": "En son",
   "economy.trends.ago.seconds": "{seconds} saniye önce",
-  "economy.trends.ago.minutes": "{minutes} dakika önce",
-  "economy.trends.ago.both": "{minutes} dakika {seconds} saniye önce",
+  "economy.trends.ago.minutes": {
+    "other": "{minutes} dakika önce"
+  },
+  "economy.trends.ago.both": {
+    "other": "{minutes} dakika {seconds} saniye önce"
+  },
   "economy.trends.picked": "seçili, değişim sayısı: {count}",
   "economy.trends.period": "Değişimler, {time}",
   "economy.recipes.save": "Limitleri kaydet",
@@ -106,6 +110,7 @@
   "economy.payments.due": "son ödeme {season}, Yıl {year}, kalan {time}",
   "economy.payments.paid": "{goods} ödendi",
   "economy.payments.cant_pay": "{name} yetersiz, depoda {amount}",
+  "economy.payments.auto_none": "Yok",
   "economy.payments.auto": "Otomatik ödeme",
   "economy.payments.penalty": "Ödenmezse: {effect}",
   "economy.trade.taken_all": "{name}, tamamı alındı: {amount}",

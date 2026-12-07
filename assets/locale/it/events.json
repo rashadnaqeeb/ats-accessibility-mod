@@ -38,7 +38,10 @@
   "events.setting.new_cycle": "Nuovo ciclo",
   "events.setting.world_calendar": "Cambio nel calendario del ciclo",
   "events.setting.trial_complete": "Prova della Mano della Regina completata",
-  "events.repeated": "{text}, {count} volte",
+  "events.repeated": {
+    "one": "{text}, {count} volta",
+    "other": "{text}, {count} volte"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{count} {name}",
   "events.list_after": "{text}, {list}",

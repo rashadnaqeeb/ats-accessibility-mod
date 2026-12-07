@@ -62,7 +62,10 @@
   "tooltips.recipe.harvest_time": "Tiempo de cosecha",
   "tooltips.recipe.extra": "Adicional: {good}, {chance} de probabilidad",
   "tooltips.recipe.in_building": "En {building}",
-  "tooltips.effect.stacks": "{name}, {stacks} veces",
+  "tooltips.effect.stacks": {
+    "one": "{name}, {stacks} vez",
+    "other": "{name}, {stacks} veces"
+  },
   "tooltips.effect.ethereal": "Efímero",
   "tooltips.effect.concerns": "Se relaciona con",
   "tooltips.effect.includes": "Incluye",

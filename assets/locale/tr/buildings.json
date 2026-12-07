@@ -17,7 +17,9 @@
   "buildings.upgrade.previous_first": "Önce önceki seviyeyi tamamla",
   "buildings.upgrade.owned": "satın alındı",
   "buildings.cost.lacking": "yetersiz",
-  "buildings.effect.stacks": "{name}, {stacks} kez",
+  "buildings.effect.stacks": {
+    "other": "{name}, {stacks} kez"
+  },
   "buildings.recipe.output": "Üretilen: {goods}",
   "buildings.recipe.output_timed": "Üretilen: {goods}, süre {time}",
   "buildings.recipe.planting": "Ekim",

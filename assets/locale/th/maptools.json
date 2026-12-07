@@ -176,9 +176,7 @@
   "maptools.workers.count": "{count} จาก {max}",
   "maptools.workers.count_with": "{count} จาก {max}: {workers}",
   "maptools.workers.species_count": "{species} {count} คน",
-  "maptools.workers.automatons": {
-    "other": "หุ่นยนต์ {name} {count} ตัว"
-  },
+  "maptools.workers.automatons": "{name} {count} ตัว",
   "maptools.workers.specialty": "{kind} {specialty} ({species})",
   "maptools.workers.specialty_own": "{kind} {specialty}",
   "maptools.workers.efficiency": "ความถนัด",

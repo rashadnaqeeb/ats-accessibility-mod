@@ -18,7 +18,11 @@
   "buildings.upgrade.previous_first": "Спершу завершіть попередній рівень",
   "buildings.upgrade.owned": "придбано",
   "buildings.cost.lacking": "недостатньо",
-  "buildings.effect.stacks": "{name}, разів: {stacks}",
+  "buildings.effect.stacks": {
+    "one": "{name}, {stacks} раз",
+    "few": "{name}, {stacks} рази",
+    "many": "{name}, {stacks} разів"
+  },
   "buildings.recipe.output": "Виробляє: {goods}",
   "buildings.recipe.output_timed": "Виробляє: {goods}, за {time}",
   "buildings.recipe.planting": "Саджання",

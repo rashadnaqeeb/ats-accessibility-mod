@@ -23,7 +23,9 @@
   "worldmap.cycle.end": "周期を終了",
   "worldmap.goals.name": "追跡中の業績",
   "worldmap.effects.name": "周期の効果",
-  "worldmap.effects.stacks": "スタック {count}",
+  "worldmap.effects.stacks": {
+    "other": "スタック {count}"
+  },
   "worldmap.seals.name": "封印",
   "worldmap.seals.none": "再強化した封印なし",
   "worldmap.seals.highest": "再強化した最高の封印：{name}",

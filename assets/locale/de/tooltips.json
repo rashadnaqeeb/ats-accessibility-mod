@@ -62,7 +62,10 @@
   "tooltips.recipe.harvest_time": "Erntezeit",
   "tooltips.recipe.extra": "Extra: {good}, Chance {chance}",
   "tooltips.recipe.in_building": "In: {building}",
-  "tooltips.effect.stacks": "{name}, {stacks} Mal",
+  "tooltips.effect.stacks": {
+    "one": "{name}, {stacks} Mal",
+    "other": "{name}, {stacks} Mal"
+  },
   "tooltips.effect.concerns": "Betrifft",
   "tooltips.effect.includes": "Enthält",
   "tooltips.modifier.goal_completed": "Tat abgeschlossen",

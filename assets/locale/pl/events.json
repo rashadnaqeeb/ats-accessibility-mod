@@ -38,7 +38,11 @@
   "events.setting.new_cycle": "Nowy Cykl",
   "events.setting.world_calendar": "Zmiana w kalendarzu Cyklu",
   "events.setting.trial_complete": "Ukończenie Próby Ręki Królowej",
-  "events.repeated": "{text}, razy {count}",
+  "events.repeated": {
+    "one": "{text}, {count} raz",
+    "few": "{text}, {count} razy",
+    "many": "{text}, {count} razy"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{name} {count}",
   "events.list_after": "{text}, {list}",

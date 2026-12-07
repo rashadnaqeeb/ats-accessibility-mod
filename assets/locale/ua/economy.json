@@ -74,8 +74,16 @@
   "economy.trends.range": "Найбільше {max}, найменше {min}",
   "economy.trends.latest": "Зараз",
   "economy.trends.ago.seconds": "{seconds} секунд тому",
-  "economy.trends.ago.minutes": "Хвилин тому: {minutes}",
-  "economy.trends.ago.both": "Хвилин тому: {minutes}, секунд: {seconds}",
+  "economy.trends.ago.minutes": {
+    "one": "{minutes} хвилину тому",
+    "few": "{minutes} хвилини тому",
+    "many": "{minutes} хвилин тому"
+  },
+  "economy.trends.ago.both": {
+    "one": "{minutes} хвилину {seconds} секунд тому",
+    "few": "{minutes} хвилини {seconds} секунд тому",
+    "many": "{minutes} хвилин {seconds} секунд тому"
+  },
   "economy.trends.picked": "вибрано, змін: {count}",
   "economy.trends.period": "Зміни, {time}",
   "economy.recipes.save": "Зберегти обмеження",
@@ -106,6 +114,7 @@
   "economy.payments.due": "термін: {season}, рік {year}, залишилось {time}",
   "economy.payments.paid": "Сплачено: {goods}",
   "economy.payments.cant_pay": "Недостатньо: {name}, у сховищі {amount}",
+  "economy.payments.auto_none": "Немає",
   "economy.payments.auto": "Автоплатіж",
   "economy.payments.penalty": "Якщо не сплатити: {effect}",
   "economy.trade.taken_all": "{name}, взято все: {amount}",

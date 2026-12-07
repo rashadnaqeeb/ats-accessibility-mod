@@ -23,7 +23,9 @@
   "worldmap.cycle.end": "结束循环",
   "worldmap.goals.name": "追踪中的功绩",
   "worldmap.effects.name": "循环效果",
-  "worldmap.effects.stacks": "{count} 层",
+  "worldmap.effects.stacks": {
+    "other": "{count} 层"
+  },
   "worldmap.seals.name": "封印",
   "worldmap.seals.none": "尚未重铸封印",
   "worldmap.seals.highest": "最高重铸封印：{name}",

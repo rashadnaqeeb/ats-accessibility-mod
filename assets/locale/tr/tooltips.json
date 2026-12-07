@@ -61,7 +61,9 @@
   "tooltips.recipe.harvest_time": "Hasat süresi",
   "tooltips.recipe.extra": "Ekstra: {good}, ihtimal {chance}",
   "tooltips.recipe.in_building": "Bina: {building}",
-  "tooltips.effect.stacks": "{name}, {stacks} kez",
+  "tooltips.effect.stacks": {
+    "other": "{name}, {stacks} kez"
+  },
   "tooltips.effect.concerns": "İlgili olanlar",
   "tooltips.effect.includes": "İçerdiği",
   "tooltips.modifier.goal_completed": "Özel Görev tamamlandı",

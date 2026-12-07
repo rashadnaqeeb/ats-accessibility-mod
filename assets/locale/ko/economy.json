@@ -73,8 +73,12 @@
   "economy.trends.range": "최고 {max}, 최저 {min}",
   "economy.trends.latest": "최신",
   "economy.trends.ago.seconds": "{seconds}초 전",
-  "economy.trends.ago.minutes": "{minutes}분 전",
-  "economy.trends.ago.both": "{minutes}분 {seconds}초 전",
+  "economy.trends.ago.minutes": {
+    "other": "{minutes}분 전"
+  },
+  "economy.trends.ago.both": {
+    "other": "{minutes}분 {seconds}초 전"
+  },
   "economy.trends.picked": "선택됨, 변동 {count}건",
   "economy.trends.period": "변동, {time}",
   "economy.recipes.save": "한도 저장",
@@ -105,6 +109,7 @@
   "economy.payments.due": "기한 {year}년 차 {season}, 남은 시간 {time}",
   "economy.payments.paid": "납부 완료: {goods}",
   "economy.payments.cant_pay": "{name} 부족, 재고 {amount}",
+  "economy.payments.auto_none": "없음",
   "economy.payments.auto": "자동 지불",
   "economy.payments.penalty": "납부하지 않으면: {effect}",
   "economy.trade.taken_all": "{name}, {amount}개 모두 받기",

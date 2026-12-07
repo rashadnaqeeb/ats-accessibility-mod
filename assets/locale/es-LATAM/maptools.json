@@ -183,10 +183,7 @@
   "maptools.workers.count": "{count} de {max}",
   "maptools.workers.count_with": "{count} de {max}: {workers}",
   "maptools.workers.species_count": "{count} {species}",
-  "maptools.workers.automatons": {
-    "one": "{count} autómata: {name}",
-    "other": "{count} autómatas: {name}"
-  },
+  "maptools.workers.automatons": "{name}: {count}",
   "maptools.workers.specialty": "{specialty}, {kind} ({species})",
   "maptools.workers.specialty_own": "{specialty}, {kind}",
   "maptools.workers.efficiency": "Dominio",

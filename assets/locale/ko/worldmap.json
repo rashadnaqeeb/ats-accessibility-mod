@@ -23,7 +23,9 @@
   "worldmap.cycle.end": "주기 끝내기",
   "worldmap.goals.name": "추적 중인 공적",
   "worldmap.effects.name": "주기 효과",
-  "worldmap.effects.stacks": "중첩 {count}",
+  "worldmap.effects.stacks": {
+    "other": "중첩 {count}"
+  },
   "worldmap.seals.name": "봉인",
   "worldmap.seals.none": "재련된 봉인 없음",
   "worldmap.seals.highest": "최고 등급의 재련된 봉인: {name}",

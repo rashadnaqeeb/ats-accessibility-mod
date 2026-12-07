@@ -39,7 +39,9 @@
   "events.setting.new_cycle": "Yeni döngü",
   "events.setting.world_calendar": "Döngü takvimi değişti",
   "events.setting.trial_complete": "Kraliçe'nin Eli Sınavı tamamlandı",
-  "events.repeated": "{text}, {count} kez",
+  "events.repeated": {
+    "other": "{text}, {count} kez"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{name} {count}",
   "events.list_after": "{text}, {list}",

@@ -24,7 +24,10 @@
   "worldmap.cycle.end": "Terminar ciclo",
   "worldmap.goals.name": "Hazañas rastreadas",
   "worldmap.effects.name": "Efectos del ciclo",
-  "worldmap.effects.stacks": "{count} veces",
+  "worldmap.effects.stacks": {
+    "one": "{count} vez",
+    "other": "{count} veces"
+  },
   "worldmap.seals.name": "Sellos",
   "worldmap.seals.none": "Ningún sello reforjado",
   "worldmap.seals.highest": "Sello más alto reforjado: {name}",
