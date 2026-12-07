@@ -72,7 +72,10 @@ namespace ATSAccessibility.Input {
 		public bool Repeats => _repeats || (_repeatWhen != null && _repeatWhen());
 		private bool _repeats;
 		private Func<bool> _repeatWhen;
-		internal float NextRepeatTime;
+		// Seconds of holding still to go before the next auto-repeat, and whether this hold began
+		// with a real press of this action (so it may repeat at all).
+		internal float RepeatCountdown;
+		internal bool RepeatArmed;
 
 		public InputAction Repeating() { _repeats = true; return this; }
 
