@@ -431,6 +431,7 @@
   "32e030ee657d1517": "blocked by {name}",
   "3319525d8044c7cd": "After {time}: {effect}",
   "339904e5a9ae55a8": "Seal Candidates",
+  "33a221f0a22591d2": "@GameUI_TraderPanel_TraderGoods Trader Goods",
   "33b93476cf597a33": "Time",
   "33fb9171095b9b43": "Blueprints, {count} remaining",
   "34ca0e76608842ff": "Group",
@@ -610,6 +611,7 @@
     "one": "{count} Clay Pit",
     "other": "{count} Clay Pits"
   },
+  "4777252afd2746df": "@GameUI_TraderPanel_MyGoods My Goods",
   "478029fed77625d0": "A Treasure Stag is hiding in a glade",
   "47ad5bbed660a30b": "Trade completed",
   "47d007a1ae453349": "Cannot place: {reason}",
@@ -646,6 +648,7 @@
   "4b263039d93c0628": "Last 10 seconds",
   "4ba29a51611a6702": "Open encyclopedia",
   "4bdbd1b392be53a4": "{specialty} {kind}",
+  "4c0ce284ad7677eb": "@Common_Species Species",
   "4c4a436ae04b9bac": "In the settlement",
   "4c6e8da13cb1bc2a": {
     "one": "{count} Bakery",
@@ -683,6 +686,7 @@
   "4f15359014d38e49": "bringing {goods}",
   "4f2a0aa8e41e55f1": "Villagers arrived",
   "4f2c15f586218bda": "Keep holding",
+  "4f36c1eb8a71f7ab": "@GameUI_Stats_Category_Resources Resources",
   "4f7a31b66e38932b": "Ingredient {number}",
   "4fa1def37444500f": {
     "one": "{count} Mine",
@@ -729,6 +733,7 @@
   "530690114b41bdf1": "favored",
   "53a34f4505ad9632": "{offer}. {reason}",
   "53ab6d9fe0779bc2": "{sale}, {time} left",
+  "53d993c7a1658763": "@GameUI_Stats_NormalGladesDiscovered Small Glades",
   "540b680b23c2e05e": "{name}, {charges}",
   "54137e3119f0a318": "List the keys live now",
   "54356c8ca7f100af": "Engine {number}",
@@ -970,6 +975,7 @@
   "71988c4d8e0803ba": "Text",
   "71c8e9dcbe4236a1": "Caps Lock",
   "71d4cf953e59506f": "Scanner",
+  "71f2180393295917": "@GameUI_Stats_ForbiddenGladesDiscovered Forbidden Glades",
   "726aed34dce2d051": "Read the current hex",
   "72a37ea2264d12cf": "{action}. Press the new key, or {escape} to cancel",
   "72ac68ec9bcdf7a8": "won",
@@ -1102,6 +1108,7 @@
     "one": "{count} Barrels",
     "other": "{count} Barrels"
   },
+  "82cc1a5e862873ef": "@MenuUI_Options_KeyBindingsTab Key Bindings",
   "831f6247873be4b6": "Announce position",
   "8382fc92ae3487d0": "{hearth} leveled up: {level}",
   "83b12c2216efb4fd": "Clear",
@@ -1166,6 +1173,7 @@
   "8a91c3ae834fb990": "Random seed",
   "8aa318eb7eaa233a": "Insert",
   "8abbb4bc7c751c40": "Move the cursor to each scanner entry",
+  "8ae8862ffc193dab": "@GameUI_Stats_DangGladesDiscovered Dangerous Glades",
   "8b0405c22241573f": "Speed 1.5x",
   "8b4654b8e308b279": "Active effects",
   "8b47045eb7b8ca42": "cancelled",
@@ -1786,6 +1794,7 @@
     "other": "{count} minutes"
   },
   "d2c5ddd1306e8e74": "Serves {need}",
+  "d2e6fb5e42c95dcb": "@GameUI_TraderPanel_PickedAmount Amount",
   "d30de707668bbb6f": "No more than {count} bonuses",
   "d31a82f683cb1adf": "Species resolve, from anywhere",
   "d31eada855b36e2d": {
@@ -1992,6 +2001,7 @@
     "other": "{count} Fallen Frog Architects"
   },
   "e88ac42603f6e6b4": "can afford an upgrade",
+  "e890d070811be020": "@GameAlerts_HUD_Header Alerts",
   "e8a2150fe22d9d31": "Worker summary",
   "e8e15da8d17ae6c7": "While working: {effect}",
   "e978b00de465a271": "Search results",
