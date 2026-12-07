@@ -115,9 +115,6 @@ namespace ATSAccessibility.Dev {
 		/// <summary>The cursor a later /speech?since= call would pass to see only newer lines.</summary>
 		public long SpeechCursor => _speech.Next;
 
-		/// <summary>Lines spoken since <paramref name="since"/>, as "index: text" lines.</summary>
-		public string SpeechSince(long since) => _speech.Render(since, out _);
-
 		private static bool DevEnabled(out string how) {
 			how = null;
 			if (Environment.GetEnvironmentVariable(EnableEnv) == "1") { how = "env"; return true; }

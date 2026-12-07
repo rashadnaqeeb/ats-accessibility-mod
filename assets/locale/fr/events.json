@@ -29,7 +29,6 @@
   "events.setting.reputation": "Réputation changée",
   "events.setting.blueprint_pick": "Plan disponible",
   "events.setting.cornerstone_pick": "Pilier disponible",
-  "events.setting.good_discovered": "Bien découvert",
   "events.setting.alerts": "Alertes de jeu",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text} : {detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "Hostilité diminuée au niveau {level}",
   "events.plague.ended": "Fléau terminé",
   "events.reputation.gained": "Réputation gagnée : {amount}",
-  "events.good.discovered": "Nouveau bien découvert : {good}",
   "events.history.no_place": "Aucun emplacement"
 }

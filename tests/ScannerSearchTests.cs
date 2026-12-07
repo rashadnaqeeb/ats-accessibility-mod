@@ -13,8 +13,8 @@ namespace ATSAccessibility.Tests
         private static ScanSnapshot Search(string query, params ScanEntry[] entries)
             => ScanSearch.Build(Taxonomy, entries, query, new ScanPos(0, 0), Geometry);
 
-        private static ScanEntry Entry(string category, string sub, string name, int x, string itemKey = null, string instanceName = null)
-            => ScannerTestKit.Entry(category, sub, name, x, 0, itemKey: itemKey, instanceName: instanceName);
+        private static ScanEntry Entry(string category, string sub, string name, int x)
+            => ScannerTestKit.Entry(category, sub, name, x, 0);
 
         // Every subcategory but "all".
         private static List<SnapSubcategory> NamedSubs(ScanSnapshot snapshot)
@@ -99,24 +99,6 @@ namespace ATSAccessibility.Tests
                 Entry("resources", "strategic", "Iron", 0)));
             Assert.Single(subs[0].Items);
             Assert.Single(subs[1].Items);
-        }
-
-        [Fact]
-        public void InstanceNameAliasMatchesQuery()
-        {
-            var snapshot = Search("antium", Entry("cities", "my", "Rome", 0, itemKey: "civ:1", instanceName: "Antium"));
-            Assert.NotNull(snapshot);
-            Assert.Equal("Rome", NamedSubs(snapshot)[0].Items[0].Name); // keeps the grouping name
-        }
-
-        [Fact]
-        public void ItemKeyGroupsMatchesIntoOneItem()
-        {
-            var subs = NamedSubs(Search("rome",
-                Entry("cities", "my", "Rome", 0, itemKey: "civ:1", instanceName: "Antium"),
-                Entry("cities", "my", "Rome", 1, itemKey: "civ:1", instanceName: "Cumae")));
-            Assert.Single(subs[0].Items);
-            Assert.Equal(2, subs[0].Items[0].Instances.Count);
         }
 
         [Fact]

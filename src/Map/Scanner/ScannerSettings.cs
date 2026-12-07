@@ -34,7 +34,7 @@ namespace ATSAccessibility.Map.Scanner {
 			_beepRange = new IntSetting("beep_range", "scanner.settings.beep_range", 60, 10, 200, 10, "scanner.settings.beep_range");
 			category.Add(_autoMove).Add(_coordinates).Add(_compass).Add(_beep).Add(_beepRange);
 
-			// The custom categories have an editor of their own, opened from here or from the map.
+			// The custom categories have an editor of their own, opened from here.
 			category.Add(new ActionSetting("custom_settlement_edit", "scanner.settings.custom.settlement",
 				"scanner.settings.custom.settlement", () => Scanners.Settlement.EditCustomCategories()));
 			category.Add(new ActionSetting("custom_world_edit", "scanner.settings.custom.world",

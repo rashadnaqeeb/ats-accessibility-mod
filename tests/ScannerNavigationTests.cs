@@ -58,24 +58,6 @@ namespace ATSAccessibility.Tests
             Assert.Null(rig.Nav.PreJump);
         }
 
-        // Not in the Lua suite: a category marked AutoMove (targets) moves the cursor on every
-        // landing although the setting is off, and reads distances from the snapshot's origin.
-        [Fact]
-        public void AutoMoveCategoryMovesTheCursorWithTheSettingOff()
-        {
-            var rig = new ScanRig();
-            rig.Entries = new List<ScanEntry>
-            {
-                rig.Entry("cities", "my", "Rome", 2, 0),
-                rig.Entry("targets", "units", "Wolf", 3, 0),
-            };
-            rig.Nav.CycleCategory(0); // cities
-            Assert.Empty(rig.Host.Moves);
-            Assert.Equal("Targets. Wolf. 3e. 1 of 1", rig.Nav.CycleCategory(1));
-            Assert.Equal(new[] { new ScanPos(3, 0) }, rig.Host.Moves);
-            Assert.Equal(new ScanPos(0, 0), rig.Nav.PreJump);
-        }
-
         // ===== Item and instance wrap =====
 
         [Fact]
@@ -174,14 +156,14 @@ namespace ATSAccessibility.Tests
                 rig.Entry("cities", "my", "B", 5, 0, key: "stub:B"),
                 rig.Entry("cities", "my", "New", 2, 0, key: "stub:New"),
             };
-            rig.Nav.Refresh();
+            rig.Nav.CycleItem(0);
             // A (0), New (2), B (5): the scanner stays on B, now the third item.
             Assert.Equal(2, rig.Nav.ItemIndex);
             Assert.Equal("B", rig.CurrentItem.Name);
         }
 
         [Fact]
-        public void IdentityLostResetsToSentinel()
+        public void LastItemGoneWrapsToTheFirst()
         {
             var rig = new ScanRig();
             rig.Entries = new List<ScanEntry>
@@ -193,7 +175,7 @@ namespace ATSAccessibility.Tests
             rig.Nav.CycleSubcategory(1);
             rig.Nav.CycleItem(1); // B
             rig.Entries = new List<ScanEntry> { rig.Entry("cities", "my", "A", 0, 0, key: "stub:A") };
-            rig.Nav.CycleItem(1); // B is gone: the step starts from "before the first" and lands on A
+            rig.Nav.CycleItem(1); // B is gone, and nothing follows it: the step wraps to A
             Assert.Equal(0, rig.Nav.ItemIndex);
         }
 
@@ -240,7 +222,7 @@ namespace ATSAccessibility.Tests
             int my = ScannerTestKit.SubIndex(rig.Nav.Snapshot.Categories[0], "my");
             Assert.Equal(2, rig.Nav.Snapshot.Categories[0].Subcategories[my].Items[0].Instances.Count);
             rig.Backend.Validator = (entry, cursor) => entry.Position != new ScanPos(0, 0);
-            rig.Nav.Refresh();
+            rig.Nav.CycleItem(0);
             // The invalid current instance is pruned before it is announced.
             Assert.Single(rig.Nav.Snapshot.Categories[0].Subcategories[my].Items[0].Instances);
         }
@@ -257,7 +239,7 @@ namespace ATSAccessibility.Tests
             rig.Nav.CycleCategory(0);
             rig.Nav.CycleSubcategory(1);
             rig.Backend.Validator = (entry, cursor) => false;
-            Assert.Equal("empty", rig.Nav.Refresh());
+            Assert.Equal("empty", rig.Nav.CycleItem(0));
             int my = ScannerTestKit.SubIndex(rig.Nav.Snapshot.Categories[0], "my");
             Assert.Empty(rig.Nav.Snapshot.Categories[0].Subcategories[my].Items);
         }
@@ -270,7 +252,7 @@ namespace ATSAccessibility.Tests
             rig.Backend.Formatter = entry => "LiveName";
             rig.Nav.CycleCategory(0);
             rig.Nav.CycleSubcategory(1);
-            Assert.Contains("LiveName", rig.Nav.Refresh());
+            Assert.Contains("LiveName", rig.Nav.CycleItem(0));
         }
 
         [Fact]
@@ -364,10 +346,9 @@ namespace ATSAccessibility.Tests
             var rig = new ScanRig();
             rig.Entries = new List<ScanEntry> { rig.Entry("cities", "my", "Rome", 0, 0) };
             rig.Nav.CycleCategory(0);
-            int before = rig.Nav.CategoryIndex;
             rig.Nav.ApplySearch("rom");
             Assert.True(rig.Nav.Snapshot.IsSearch);
-            Assert.Equal(before, rig.Nav.PreSearchCategory);
+            Assert.Equal("cities", rig.Nav.PreSearchCategory);
         }
 
         [Fact]
@@ -407,11 +388,10 @@ namespace ATSAccessibility.Tests
             rig.Nav.CycleCategory(1);
             rig.Nav.CycleCategory(1);
             rig.Nav.CycleCategory(1); // resources
-            int before = rig.Nav.CategoryIndex;
-            Assert.Equal(rig.CategoryIndex("resources"), before);
+            Assert.Equal("resources", rig.CurrentCategory.Key);
             rig.Nav.ApplySearch("iron");
             rig.Nav.ApplySearch("iron"); // again, from inside the search
-            Assert.Equal(before, rig.Nav.PreSearchCategory);
+            Assert.Equal("resources", rig.Nav.PreSearchCategory);
         }
 
         // New in the C# port: a search result is frozen, so stepping its subcategories steps the
@@ -474,118 +454,136 @@ namespace ATSAccessibility.Tests
             Assert.Equal("custom:1", rig.CurrentCategory.Key);
         }
 
-        // ===== The flat walk of a custom category =====
-
-        private static ScanCustomDef UnitsDef()
-            => ScannerTestKit.CustomDef("custom:1", "Alpha", new[] { ("units_my", ScanTaxonomy.All, "My Units") });
-
-        private static ScanRig CustomFlatRig(params ScanCustomDef[] defs)
+        // Adding a category while a search is up renumbers the rest: leaving the search goes on from
+        // the category it began in.
+        [Fact]
+        public void LeavingASearchAnchorsAfterCustomAddedMidsession()
         {
             var rig = new ScanRig();
-            rig.Host.CustomDefs = new List<ScanCustomDef>(defs);
+            rig.Entries = new List<ScanEntry>
+            {
+                rig.Entry("cities", "my", "Rome", 1, 0),
+                rig.Entry("resources", "strategic", "Iron", 2, 0),
+                rig.Entry("special", "ancient_ruins", "Ruins", 3, 0),
+            };
+            rig.Nav.CycleCategory(1); // cities
+            rig.Nav.CycleCategory(1); // resources
+            rig.Nav.ApplySearch("rome");
+            rig.Host.CustomDefs = new List<ScanCustomDef> { StrategicResourceDef() };
+            rig.Nav.CycleCategory(1);
+            Assert.Equal("special", rig.CurrentCategory.Key);
+        }
+
+        // The same with nothing under the scanner: the chosen category is kept, not its number.
+        [Fact]
+        public void EmptiedCategoryIsKeptAfterCustomAddedMidsession()
+        {
+            var rig = new ScanRig();
+            rig.Entries = new List<ScanEntry> { rig.Entry("resources", "strategic", "Iron", 3, 0) };
+            rig.Nav.CycleItem(1);
+            rig.Entries = new List<ScanEntry>();
+            rig.Nav.CycleItem(1);
+            rig.Host.CustomDefs = new List<ScanCustomDef> { StrategicResourceDef() };
+            rig.Nav.CycleItem(1);
+            Assert.Equal("resources", rig.CurrentCategory.Key);
+        }
+
+        // ===== The thing the scanner was on is gone =====
+
+        // Four camps, the scanner on the one at 2 (the second), which then goes.
+        private static ScanRig OnACampThatGoes()
+        {
+            var rig = new ScanRig();
+            rig.Entries = new List<ScanEntry>
+            {
+                rig.Entry("cities", "my", "Camp", 1, 0),
+                rig.Entry("cities", "my", "Camp", 2, 0),
+                rig.Entry("cities", "my", "Camp", 3, 0),
+                rig.Entry("cities", "my", "Camp", 4, 0),
+            };
+            rig.Nav.CycleItem(1);
+            Assert.Equal("Camp. 2e. 2 of 4", rig.Nav.CycleInstance(1));
+            rig.Entries.RemoveAt(1);
             return rig;
         }
 
-        private static List<ScanEntry> TwoWarriorsAndArcher(ScanRig rig) => new List<ScanEntry>
-        {
-            rig.Entry("units_my", "melee", "Warrior", 1, 0, key: "stub:w1"),
-            rig.Entry("units_my", "ranged", "Archer", 2, 0, key: "stub:a"),
-            rig.Entry("units_my", "melee", "Warrior", 3, 0, key: "stub:w2"),
-        };
+        [Fact]
+        public void NextInstanceGoesOnFromAThingThatIsGone()
+            => Assert.Equal("Camp. 3e. 2 of 3", OnACampThatGoes().Nav.CycleInstance(1));
 
         [Fact]
-        public void CustomFlatEntryPressLandsOnClosestWithoutLabel()
+        public void PreviousInstanceGoesOnFromAThingThatIsGone()
+            => Assert.Equal("Camp. 1e. 1 of 3", OnACampThatGoes().Nav.CycleInstance(-1));
+
+        [Fact]
+        public void HomeAndEndSayTheThingIsGoneAndKeepItsPlace()
         {
-            var rig = CustomFlatRig(UnitsDef());
+            var rig = OnACampThatGoes();
+            Assert.Equal("no longer there", rig.Nav.JumpToEntry());
+            Assert.Equal("no longer there", rig.Nav.DistanceFromCursor());
+            Assert.Empty(rig.Host.Jumps);
+            Assert.Equal("Camp. 3e. 2 of 3", rig.Nav.CycleInstance(1));
+        }
+
+        [Theory]
+        [InlineData(1, "C. 3e. 1 of 1")]
+        [InlineData(-1, "A. 1e. 1 of 1")]
+        public void NextItemGoesOnFromAnItemThatIsGone(int direction, string expected)
+        {
+            var rig = new ScanRig();
             rig.Entries = new List<ScanEntry>
             {
-                rig.Entry("units_my", "ranged", "Archer", 1, 0, key: "stub:archer"),
-                rig.Entry("units_my", "melee", "Warrior", 2, 0, key: "stub:warrior"),
+                rig.Entry("cities", "my", "A", 1, 0),
+                rig.Entry("cities", "my", "B", 2, 0),
+                rig.Entry("cities", "my", "C", 3, 0),
+                rig.Entry("cities", "my", "D", 4, 0),
             };
-            Assert.Equal("Archer. 1e. 1 of 2", rig.Nav.CycleCustomFlat(0, 1));
-            Assert.Equal(0, rig.Nav.CategoryIndex); // the custom category comes first
-            Assert.Equal(0, rig.Nav.SubcategoryIndex); // on "all"
+            rig.Nav.CycleItem(1);
+            rig.Nav.CycleItem(1); // B
+            rig.Entries.RemoveAt(1);
+            Assert.Equal("no longer there", rig.Nav.CycleInstance(1)); // B has no instances left
+            Assert.Equal(expected, rig.Nav.CycleItem(direction));
         }
 
+        // A site that is finished turns up in another category under the same key. The scanner stays
+        // in the category the player chose.
         [Fact]
-        public void CustomFlatStepsInterleaveAcrossItemGrouping()
+        public void AThingThatChangedCategoryDoesNotTakeTheScannerAlong()
         {
-            // Two Warriors (1 and 3 away) are one item, the Archer (2 away) is between them. The flat
-            // walk visits W1, Archer, W2 and counts the walk.
-            var rig = CustomFlatRig(UnitsDef());
-            rig.Entries = TwoWarriorsAndArcher(rig);
-            string spoken = rig.Nav.CycleCustomFlat(0, 1);
-            Assert.Equal(1, rig.CurrentInstance.Position.X);
-            Assert.Contains("1 of 3", spoken);
-            spoken = rig.Nav.CycleCustomFlat(0, 1);
-            Assert.Equal(2, rig.CurrentInstance.Position.X);
-            Assert.Contains("2 of 3", spoken);
-            spoken = rig.Nav.CycleCustomFlat(0, 1);
-            Assert.Equal(3, rig.CurrentInstance.Position.X); // the second Warrior, not a wrap to W1
-            Assert.Contains("3 of 3", spoken);
-            rig.Nav.CycleCustomFlat(0, 1);
-            Assert.Equal(1, rig.CurrentInstance.Position.X); // wraps to the first
-            rig.Nav.CycleCustomFlat(0, -1);
-            Assert.Equal(3, rig.CurrentInstance.Position.X); // backward wraps to the last
-        }
-
-        [Fact]
-        public void CustomFlatCursorMoveRestartsAtNearest()
-        {
-            var rig = CustomFlatRig(UnitsDef());
-            rig.Entries = TwoWarriorsAndArcher(rig);
-            rig.Nav.CycleCustomFlat(0, 1); // W1
-            rig.Nav.CycleCustomFlat(0, 1); // Archer
-            rig.Host.Cursor = new ScanPos(3, 0);
-            string spoken = rig.Nav.CycleCustomFlat(0, 1);
-            Assert.Equal(3, rig.CurrentInstance.Position.X); // the one nearest the moved cursor
-            Assert.Contains("1 of 3", spoken); // renumbered from the new origin
-        }
-
-        [Fact]
-        public void CustomFlatOnCurrentEntryHopsToNextNearest()
-        {
-            var rig = CustomFlatRig(UnitsDef());
-            rig.Entries = TwoWarriorsAndArcher(rig);
-            rig.Nav.CycleCustomFlat(0, 1); // W1 at (1,0)
-            rig.Host.Cursor = new ScanPos(1, 0); // parked on it
-            string spoken = rig.Nav.CycleCustomFlat(0, 1);
-            Assert.Equal(2, rig.CurrentInstance.Position.X); // hops past the parked-on entry
-            Assert.Contains("2 of 3", spoken);
-        }
-
-        [Fact]
-        public void CustomFlatMissingSlotSpeaksNoCustom()
-        {
-            var rig = CustomFlatRig(UnitsDef());
-            rig.Entries = new List<ScanEntry> { rig.Entry("units_my", "melee", "Warrior", 1, 0, key: "stub:w") };
-            // The Lua slot 2 (1-based) is slot 1 here; the spoken number stays 2.
-            Assert.Equal("no custom category 2", rig.Nav.CycleCustomFlat(1, 1));
-        }
-
-        [Fact]
-        public void CustomFlatEmptyCategorySpeaksEmpty()
-        {
-            var rig = CustomFlatRig(ScannerTestKit.CustomDef("custom:1", "Alpha"));
-            rig.Entries = new List<ScanEntry> { rig.Entry("units_my", "melee", "Warrior", 1, 0, key: "stub:w") };
-            Assert.Equal("empty", rig.Nav.CycleCustomFlat(0, 1));
-        }
-
-        [Fact]
-        public void CustomFlatFromNamedSubReentersAtAllFront()
-        {
-            var rig = CustomFlatRig(UnitsDef());
+            var rig = new ScanRig();
             rig.Entries = new List<ScanEntry>
             {
-                rig.Entry("units_my", "ranged", "Archer", 1, 0, key: "stub:archer"),
-                rig.Entry("units_my", "melee", "Warrior", 2, 0, key: "stub:warrior"),
+                rig.Entry("improvements", "my", "Farm", 1, 0, key: "building:1"),
+                rig.Entry("improvements", "my", "Mine", 2, 0, key: "building:2"),
             };
-            rig.Nav.CycleCustomFlat(0, 1);
-            rig.Nav.CycleSubcategory(1); // the first named subcategory
-            Assert.True(rig.Nav.SubcategoryIndex > 0);
-            string spoken = rig.Nav.CycleCustomFlat(0, 1);
-            Assert.Equal(0, rig.Nav.SubcategoryIndex); // back on "all"
-            Assert.Contains("1 of 2", spoken); // at the front of the walk
+            rig.Nav.CycleItem(1); // Farm
+            rig.Entries[0] = rig.Entry("cities", "my", "Farm", 1, 0, key: "building:1");
+            Assert.Equal("Mine. 2e. 1 of 1", rig.Nav.CycleItem(1));
+            Assert.Equal("improvements", rig.CurrentCategory.Key);
+        }
+
+        // ===== Things that cover several places =====
+
+        // Two glades. From (0, 0) the long one is nearer; from the far end it is not. Moving the
+        // cursor there must not change the order.
+        [Fact]
+        public void AMovedCursorDoesNotReorderThingsOfSeveralPlaces()
+        {
+            var rig = new ScanRig();
+            ScanEntry Glade(string key, int from, int to)
+            {
+                var entry = rig.Entry("cities", "my", "Glade", from, 0, key: key);
+                entry.NearestTo = p => new ScanPos(System.Math.Max(from, System.Math.Min(to, p.X)), 0);
+                return entry;
+            }
+            rig.Backend.ScanOverride = () => new[] { Glade("short", 5, 5), Glade("long", 2, 20) };
+            rig.Nav.CycleItem(1);
+            Assert.Equal("long", rig.CurrentInstance.Key);
+            Assert.Equal(new ScanPos(2, 0), rig.CurrentInstance.Position);
+            rig.Host.Cursor = new ScanPos(20, 0);
+            rig.Nav.CycleInstance(1);
+            Assert.Equal("short", rig.CurrentInstance.Key);
+            Assert.Equal(1, rig.Nav.InstanceIndex);
         }
     }
 }

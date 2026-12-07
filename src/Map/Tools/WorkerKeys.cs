@@ -14,10 +14,10 @@ namespace ATSAccessibility.Map.Tools {
 	/// The worker keys of the settlement map, which work with no panel open:
 	///
 	/// - W: the workers of the building under the cursor.
-	/// - Right and Left bracket: choose the species the next "add worker" uses. On a construction
-	///   site, a deposit or a lake they raise and lower its priority instead (<see cref="MapPriority"/>).
-	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one. On a
-	///   construction site, deposit or lake: the priority of all of that kind.
+	/// - Right and Left bracket: choose the species the next "add worker" uses.
+	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one.
+	/// The brackets act only on a building that takes workers. Priorities are
+	/// <see cref="MapPriority"/>'s keys.
 	/// - Period and Comma: jump to the next and previous building with worker slots.
 	/// - Shift+Period and Shift+Comma: which kind of building Period and Comma visit.
 	///
@@ -29,6 +29,7 @@ namespace ATSAccessibility.Map.Tools {
 		// The player's choices. Everything else is read live.
 		private static RaceModel _species;
 		private static Category _category;
+		private static object _settlement; // the settlement the last visit belongs to
 		private static ProductionBuilding _visited;
 		private static string _visitedName;
 		private static Vector2Int _visitedField;
@@ -63,6 +64,11 @@ namespace ATSAccessibility.Map.Tools {
 		public static void Reset() {
 			_species = null;
 			_category = Category.All;
+			_settlement = null;
+			ForgetVisit();
+		}
+
+		private static void ForgetVisit() {
 			_visited = null;
 			_visitedName = null;
 			_visitedField = default(Vector2Int);
@@ -77,17 +83,21 @@ namespace ATSAccessibility.Map.Tools {
 			MapToolsRegistration.Say(building == null ? Loc.T("maptools.workers.no_building") : SummaryOf(building));
 		}
 
-		// A bracket: the priority of a construction site, deposit or lake; elsewhere the species
-		// (alone) or a worker (with Shift).
+		// A bracket: the species (alone) or a worker (with Shift), on a building that takes workers.
+		// Elsewhere it says why not and does nothing: priorities have their own keys.
 		private static void Bracket(int direction, bool shift) {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			if (MapPriority.TryAdjust(tile, direction, all: shift)) return;
+			var building = tile.Hidden ? null : tile.Building;
+			string refusal = Refusal(building);
+			if (refusal != null) {
+				MapToolsRegistration.Say(refusal);
+				return;
+			}
 			if (!shift) {
 				CycleSpecies(direction);
 				return;
 			}
-			var building = tile.Hidden ? null : tile.Building;
 			MapToolsRegistration.Say(direction > 0 ? AddWorker(building) : RemoveWorker(building));
 		}
 
@@ -110,7 +120,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (production is Hearth) {
 				// The firekeeper's effect, as the hearth's worker slot shows it on hover.
 				string effect = FirekeeperEffect(production);
-				if (effect != null) parts.Add(effect);
+				if (!string.IsNullOrEmpty(effect)) parts.Add(effect);
 			} else {
 				parts.AddRange(Specialties(production));
 			}
@@ -184,16 +194,37 @@ namespace ATSAccessibility.Map.Tools {
 					species.Add(race.pluralName.Text);
 				}
 				if (first == null) continue;
-				bool comfort = first.effect is VillagerResolveEffectPerkModel || first.effect is VillagerGrowingResolveEffectPerkModel;
-				string kind = Loc.T(comfort ? "maptools.workers.comfort" : "maptools.workers.efficiency");
 				yield return Loc.T("maptools.workers.specialty",
-					new { specialty, kind, species = string.Join(", ", species) });
+					new { specialty, kind = KindOf(first), species = string.Join(", ", species) });
 			}
 		}
 
+		private static string KindOf(RaceCharacteristicModel characteristic) {
+			bool comfort = characteristic.effect is VillagerResolveEffectPerkModel || characteristic.effect is VillagerGrowingResolveEffectPerkModel;
+			return Loc.T(comfort ? "maptools.workers.comfort" : "maptools.workers.efficiency");
+		}
+
+		/// <summary>What a species is good at in this building: "Woodworking Efficiency", or the
+		/// effect it has as a firekeeper. The game's ring of species shows the first as icons on
+		/// the species and the second as its tooltip. Null when it is no specialist here.</summary>
+		public static string SpecialtyOf(RaceModel race, Building building) {
+			if (building == null || building.BuildingModel.tags == null) return null;
+			var parts = new List<string>();
+			foreach (var tag in building.BuildingModel.tags) {
+				if (tag == null || !building.IsTagActive(tag)) continue;
+				var characteristic = CharacteristicFor(race, tag);
+				if (characteristic == null) continue;
+				if (tag.showTooltip && characteristic.globalEffect != null)
+					parts.Add(TextUtil.StripRichText(characteristic.globalEffect.DisplayName));
+				else if (tag.ShouldBeShown())
+					parts.Add(Loc.T("maptools.workers.specialty_own", new { specialty = tag.displayName.Text, kind = KindOf(characteristic) }));
+			}
+			return parts.Count == 0 ? null : string.Join(", ", parts);
+		}
+
 		// The hearth's worker effect: the characteristic of the first villager at the hearth for
-		// the hearth's active tags, named and described as BuildingWorkerSlot.GetCharacteristicTexts
-		// does in the slot's tooltip.
+		// the hearth's active tags, named as BuildingWorkerSlot.GetCharacteristicTexts does in the
+		// slot's tooltip.
 		private static string FirekeeperEffect(ProductionBuilding hearth) {
 			foreach (int id in hearth.Workers) {
 				if (!(ActorOf(id) is Villager villager)) continue;
@@ -201,15 +232,10 @@ namespace ATSAccessibility.Map.Tools {
 					if (tag == null || !hearth.IsTagActive(tag)) continue;
 					var c = CharacteristicFor(villager.raceModel, tag);
 					if (c == null) continue;
-					string name, description;
-					if (c.globalEffect != null) { name = c.globalEffect.DisplayName; description = c.globalEffect.Description; }
-					else if (c.buildingPerk != null) { name = c.buildingPerk.DisplayName; description = c.buildingPerk.GetDescription(hearth); }
-					else if (c.effect != null) { name = c.effect.displayName.Text; description = c.effect.Description; }
-					else continue;
-					name = TextUtil.StripRichText(name);
-					description = TextUtil.StripRichText(description);
 					// The name alone: this is a summary, and the effect's text runs to sentences.
-					return string.IsNullOrEmpty(name) ? description : name;
+					if (c.globalEffect != null) return c.globalEffect.DisplayName;
+					if (c.buildingPerk != null) return c.buildingPerk.DisplayName;
+					if (c.effect != null) return c.effect.displayName.Text;
 				}
 				return null;
 			}
@@ -328,8 +354,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		private static void CycleCategory(int direction) {
 			_category = (Category)(((int)_category + direction + CategoryCount) % CategoryCount);
-			_visited = null;
-			_visitedName = null;
+			ForgetVisit();
 			string key;
 			switch (_category) {
 				case Category.Gathering: key = "maptools.workers.category.gathering"; break;
@@ -382,6 +407,12 @@ namespace ATSAccessibility.Map.Tools {
 
 		private static void CycleBuilding(int direction) {
 			if (!SettlementMap.Loaded) return;
+			// A visit in another settlement is no place to go on from here.
+			object settlement = Eremite.Controller.GameController.Instance;
+			if (!ReferenceEquals(settlement, _settlement)) {
+				_settlement = settlement;
+				ForgetVisit();
+			}
 			var list = Workplaces();
 			if (list.Count == 0) {
 				MapToolsRegistration.Say(Loc.T(NoneKey()));

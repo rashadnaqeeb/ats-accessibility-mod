@@ -9,7 +9,9 @@ namespace ATSAccessibility.Screens.Mod {
 	///
 	/// - Two actions of one category cannot share a key: both would fire. Nor can an action of any
 	///   category share one with an "everywhere" action, since those are always live and the other
-	///   would hide it. Between other categories a shared key is meant: the focused screen decides.
+	///   would hide it. The keys live anywhere in a settlement or on the world map are the same for
+	///   their own map, and may share a key with the other map's. Between other categories a shared
+	///   key is meant: the focused screen decides.
 	/// - Taking a key from its owner takes its Shift and Ctrl variants too.
 	/// - The menu keys and the key that opens the mod menu always keep one key, or the player could
 	///   not get back here to repair them.
@@ -20,8 +22,18 @@ namespace ATSAccessibility.Screens.Mod {
 		/// <paramref name="action"/>.</summary>
 		public static List<InputAction> Owners(InputAction action, InputBinding key)
 			=> InputManager.Actions.Where(a => a != action
-				&& (a.Category == action.Category || a.Category == InputCategory.Global || action.Category == InputCategory.Global)
+				&& (a.Category == action.Category || Covers(a.Category, action.Category) || Covers(action.Category, a.Category))
 				&& Has(a, key)).ToList();
+
+		// Whether the first category is live whenever the second is, whatever screen is up.
+		private static bool Covers(InputCategory always, InputCategory other) {
+			switch (always) {
+				case InputCategory.Global: return true;
+				case InputCategory.SettlementAnywhere: return other != InputCategory.WorldMap && other != InputCategory.WorldMapAnywhere;
+				case InputCategory.WorldMapAnywhere: return other == InputCategory.UI || other == InputCategory.WorldMap || other == InputCategory.Global;
+				default: return false;
+			}
+		}
 
 		/// <summary>Whether this action must keep at least one key.</summary>
 		public static bool Essential(InputAction action) => action.Category == InputCategory.UI || action.Key == "mod.menu";
@@ -34,22 +46,22 @@ namespace ATSAccessibility.Screens.Mod {
 		/// can be a menu key: it only continues a search.</summary>
 		public static bool TypesSearch(InputAction action, InputBinding key) {
 			if (!InputManager.TypesCharacter(key)) return false;
-			return action.Category == InputCategory.Global
+			return Covers(action.Category, InputCategory.UI) && action.Category != InputCategory.UI
 				|| action.Category == InputCategory.UI && ((KeyboardBinding)key).Key != UnityEngine.InputSystem.Key.Space;
 		}
 
 		/// <summary>Give the action this key, in place of its keys or beside them, taking it from any
 		/// other owner. A bare key brings the Shift and Ctrl variants the action has by default
 		/// (Shift+Left is Left in large steps), where those are free.</summary>
-		public static void Apply(BindingSetting setting, KeyboardBinding key, bool add) {
+		public static void Apply(BindingSetting setting, InputBinding key, bool add) {
 			var action = setting.Action;
 			ModSettings.Batch(() => {
 				foreach (var owner in Owners(action, key)) Take(owner, key);
 				if (!add) action.ClearBindings();
 				if (!Has(action, key)) action.AddBinding(key);
-				if (Modified(key)) return;
+				if (!(key is KeyboardBinding bare) || Modified(bare)) return;
 				foreach (var variant in Variants(action)) {
-					var mine = new KeyboardBinding(key.Key, variant.Ctrl, variant.Shift, variant.Alt);
+					var mine = new KeyboardBinding(bare.Key, variant.Ctrl, variant.Shift, variant.Alt);
 					if (!Has(action, mine) && Owners(action, mine).Count == 0) action.AddBinding(mine);
 				}
 			});

@@ -21,11 +21,49 @@ namespace ATSAccessibility.Input {
 		/// <summary>Keep the subscription on the live keyboard. Called once per frame before dispatch.</summary>
 		public static void Tick() {
 			var kb = Keyboard.current;
+			DropRepeats(kb);
 			if (ReferenceEquals(kb, _subscribed)) return;
 			Unsubscribe();
 			if (kb == null) return;
 			kb.onTextInput += Handler;
 			_subscribed = kb;
+		}
+
+		// A character that has fired a binding and whose key may still be down.
+		private static char _spent;
+
+		/// <summary>Whether this character was typed this frame; takes it out of the buffer. Held down,
+		/// a key types its character again and again: those repeats are dropped until it is released.</summary>
+		public static bool Consume(char c) {
+			if (!Remove(c)) return false;
+			_spent = c;
+			return true;
+		}
+
+		/// <summary>Whether this character was typed this frame and is still in the buffer.</summary>
+		public static bool Contains(char c) {
+			for (int i = 0; i < _pending.Length; i++)
+				if (_pending[i] == c) return true;
+			return false;
+		}
+
+		private static bool Remove(char c) {
+			if (!Contains(c)) return false;
+			_pending.Replace(c.ToString(), "");
+			return true;
+		}
+
+		private static void DropRepeats(Keyboard kb) {
+			if (_spent == '\0') return;
+			if (TypingKeyDown(kb)) Remove(_spent);
+			else _spent = '\0';
+		}
+
+		private static bool TypingKeyDown(Keyboard kb) {
+			if (kb == null) return false;
+			foreach (var key in kb.allKeys)
+				if (key.isPressed && (key.keyCode < Key.LeftShift || key.keyCode > Key.RightMeta)) return true;
+			return false;
 		}
 
 #if DEBUG
@@ -51,6 +89,7 @@ namespace ATSAccessibility.Input {
 		public static void Shutdown() {
 			Unsubscribe();
 			_pending.Length = 0;
+			_spent = '\0';
 		}
 
 		private static void Unsubscribe() {

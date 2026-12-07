@@ -120,7 +120,7 @@ namespace ATSAccessibility.Speech {
 
 		/// <summary>Open the backend if it is not open yet: Loadstar first, then the
 		/// fallbacks, or the one <see cref="BackendEnvVar"/> forces. A failure is logged once and
-		/// leaves speech recorded but silent; <see cref="ResetToPrism"/> tries again.</summary>
+		/// leaves speech recorded but silent; <see cref="ResetToAutomatic"/> tries again.</summary>
 		public static void EnsureContext() {
 			if (_opened) return;
 			_opened = true;
@@ -139,12 +139,13 @@ namespace ATSAccessibility.Speech {
 		}
 
 		/// <summary>Release every native handle (module teardown before a hot reload). Safe after a
-		/// partly failed <see cref="Initialize"/> and safe to call twice. The next generation, or a
-		/// later <see cref="Initialize"/> in this one, opens the backend again.</summary>
+		/// partly failed <see cref="Initialize"/> and safe to call twice. The next module load
+		/// registers the settings and opens the backend again.</summary>
 		public static void Shutdown() {
 			_initialized = false;
 			CloseBackends();
 			_opened = false;
+			Default = null;
 		}
 
 		// ---- settings ----
@@ -372,7 +373,7 @@ namespace ATSAccessibility.Speech {
 		/// (the screen reader, else the best voice) at full volume and re-probe, so a reader started after the game,
 		/// or a stuck pick, cannot keep the mod silent. With no backend open it tries to open one
 		/// again. Safe to call any time.</summary>
-		public static void ResetToPrism() {
+		public static void ResetToAutomatic() {
 			if (!_initialized) return;
 			Main.Log?.Log("[speech] reset to the automatic voice requested");
 			try {

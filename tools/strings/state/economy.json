@@ -1,5 +1,7 @@
 {
   "de": {
+    "economy.altar.next": "613f774cc04eac3c",
+    "economy.altar.none": "eba6dc96ff868542",
     "economy.altar.skipped": "538eb08f13670a61",
     "economy.assault.killed": "ff2686d9ce52276a",
     "economy.assault.result": "b1fe551b36655d4b",
@@ -41,6 +43,8 @@
     "economy.trends.window.ten_seconds": "938462e5761c5bff"
   },
   "es": {
+    "economy.altar.next": "109ea3df1d7def2f",
+    "economy.altar.none": "1664fd903be0445a",
     "economy.altar.skipped": "b2749bdf771161b2",
     "economy.assault.killed": "40b6ca1e911ee566",
     "economy.assault.result": "e90e5c5c141aded0",
@@ -82,6 +86,8 @@
     "economy.trends.window.ten_seconds": "3b0492f907945cf6"
   },
   "es-LATAM": {
+    "economy.altar.next": "1957cdb1523fb2e9",
+    "economy.altar.none": "1664fd903be0445a",
     "economy.altar.skipped": "b2749bdf771161b2",
     "economy.assault.killed": "40b6ca1e911ee566",
     "economy.assault.result": "e90e5c5c141aded0",
@@ -123,6 +129,8 @@
     "economy.trends.window.ten_seconds": "3b0492f907945cf6"
   },
   "fr": {
+    "economy.altar.next": "08b9a4c6f26ae752",
+    "economy.altar.none": "40e6de931fab10d8",
     "economy.altar.skipped": "9d06aa301cb597f4",
     "economy.assault.killed": "b1d9e33d32f08b5d",
     "economy.assault.result": "2e90f05b748bb7a5",
@@ -164,6 +172,8 @@
     "economy.trends.window.ten_seconds": "e331b43c1f5e4640"
   },
   "pl": {
+    "economy.altar.next": "900a630a793f24b5",
+    "economy.altar.none": "e1f2c82286641fb4",
     "economy.altar.skipped": "fb7fac928de08fe1",
     "economy.assault.killed": "7de8f10c20fb5362",
     "economy.assault.result": "0e5f989051496bca",
@@ -205,6 +215,8 @@
     "economy.trends.window.ten_seconds": "aacab6770c49f8af"
   },
   "pt": {
+    "economy.altar.next": "f8c8694680f935aa",
+    "economy.altar.none": "050671c3a94d9153",
     "economy.altar.skipped": "df758bd09611aaa3",
     "economy.assault.killed": "bf5373ffbb3eaf2d",
     "economy.assault.result": "41eb3982282fc7e3",
@@ -246,6 +258,8 @@
     "economy.trends.window.ten_seconds": "3b0492f907945cf6"
   },
   "ru": {
+    "economy.altar.next": "db05506539cecefb",
+    "economy.altar.none": "139ec264bc26cd72",
     "economy.altar.skipped": "4c414dbf180037ec",
     "economy.assault.killed": "2abe049e7b9dd5b9",
     "economy.assault.result": "20bd3c8bf637aaac",
@@ -287,6 +301,8 @@
     "economy.trends.window.ten_seconds": "0a42d304e5e67dc0"
   },
   "th": {
+    "economy.altar.next": "1571643146c11573",
+    "economy.altar.none": "adf6e2cf615be60b",
     "economy.altar.skipped": "d4c6d43e8b98747c",
     "economy.assault.killed": "0a863f2aaffb1ad5",
     "economy.assault.result": "a1705e52fabd4f5b",
@@ -328,6 +344,8 @@
     "economy.trends.window.ten_seconds": "6f8eb1711ec2c088"
   },
   "zh-CN": {
+    "economy.altar.next": "51f631b9b33255f4",
+    "economy.altar.none": "238eaa1fb67ac1af",
     "economy.altar.skipped": "71e95b289aad1f6a",
     "economy.assault.killed": "cc39f4b6a97c1180",
     "economy.assault.result": "4f423908554c7f56",
@@ -369,6 +387,8 @@
     "economy.trends.window.ten_seconds": "2884e489e8ecadf5"
   },
   "zh-CT": {
+    "economy.altar.next": "5151fd973103412f",
+    "economy.altar.none": "fdd4a937b2e94e9e",
     "economy.altar.skipped": "be4160ff608ba98a",
     "economy.assault.killed": "c124d7d5e4a7f44f",
     "economy.assault.result": "190cccea2c4e1ec8",

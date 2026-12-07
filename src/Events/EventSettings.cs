@@ -38,5 +38,14 @@ namespace ATSAccessibility.Events {
 			group.Add(category);
 			return enabled;
 		}
+
+		/// <summary>Add a further setting of one event, beside its switch. The saved path is
+		/// <c>events.&lt;group&gt;.&lt;event&gt;.&lt;key&gt;</c>.</summary>
+		public static T AddOption<T>(EventDef def, T setting) where T : Setting {
+			var category = ModSettings.GetCategory(RootKey + "." + def.Group + "." + def.Key)
+				?? throw new InvalidOperationException("no such event: " + def.Group + "." + def.Key);
+			category.Add(setting);
+			return setting;
+		}
 	}
 }

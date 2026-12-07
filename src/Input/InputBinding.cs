@@ -9,7 +9,6 @@ namespace ATSAccessibility.Input {
 
 		public abstract bool JustPressed();
 		public abstract bool Held();
-		public abstract bool Released();
 
 		// ---- persistence (for BindingSetting) ----
 
@@ -20,8 +19,8 @@ namespace ATSAccessibility.Input {
 		public abstract string Serialize();
 
 		// Stable identity key for chord shadowing (Type + serialized data). A binding is immutable — a
-		// rebind makes a NEW binding — so this is constant and cached: InputManager.RebuildLive runs every
-		// frame and used to rebuild this string per binding, which dominated the mod's per-frame allocation.
+		// rebind makes a NEW binding — so this is constant and cached: InputManager.RebuildLive asks
+		// for it per binding every frame.
 		private string _chord;
 		public string Chord => _chord ?? (_chord = Type + "\n" + Serialize());
 
@@ -29,6 +28,7 @@ namespace ATSAccessibility.Input {
 		public static InputBinding Deserialize(string type, string data) {
 			switch (type) {
 				case "keyboard": return KeyboardBinding.Deserialize(data);
+				case "char": return CharBinding.Deserialize(data);
 				default: return null;
 			}
 		}

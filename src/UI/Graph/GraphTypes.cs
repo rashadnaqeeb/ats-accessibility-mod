@@ -16,8 +16,8 @@ namespace ATSAccessibility.UI.Graph
     }
 
     /// <summary>The well-known announcement-part kinds. A part's kind is its identity for control-type
-    /// ordering, node-over-type overriding, and the user's per-kind announcement settings — the same keys
-    /// the legacy per-announcement settings used, so the global toggles cover both systems.</summary>
+    /// ordering, node-over-type overriding, and the user's per-kind announcement settings (each kind
+    /// keys a global toggle and the per-type overrides).</summary>
     public static class AnnouncementKinds
     {
         public const string Label = "label";
@@ -68,9 +68,8 @@ namespace ATSAccessibility.UI.Graph
     }
 
     /// <summary>
-    /// A CONTROL TYPE — "button", "toggle", "slider" — as a registry value rather than a C# class (the
-    /// legacy system derived type identity from proxy classes via [AnnouncementOrder]/[ElementSettingsKey],
-    /// which forced attribute unions and class collapsing to share settings). A type owns the speak ORDER
+    /// A CONTROL TYPE — "button", "toggle", "slider" — as a registry value rather than a C# class
+    /// (<see cref="ControlTypes"/> lists them). A type owns the speak ORDER
     /// of its announcement kinds and the parts COMMON to every control of the type (the localized role
     /// word); nodes contribute their specific parts, overriding a common part of the same kind. The user's
     /// per-type announcement settings key off <see cref="Key"/>.
@@ -134,13 +133,6 @@ namespace ATSAccessibility.UI.Graph
         /// behavior (speak, or open the drill-in details reader), so the core stays game-agnostic.</summary>
         public Action OnDetails;
 
-        /// <summary>Optional. A stop-entry LANDING hint for multi-select lists: when Tab enters this
-        /// node's stop with no remembered position, the first node whose hint is true is where focus
-        /// lands (before the generic "selected radio/tab" rule, which such lists don't satisfy —
-        /// their items say on/off, not selected). Opt-in per list: a settings page must NOT jump to
-        /// its first enabled toggle; a pick-several list with a pick already made should.</summary>
-        public Func<bool> LandHere;
-
         /// <summary>Optional. Value adjust (a slider, a number): sign is -1 (decrease) / +1 (increase),
         /// large requests a coarse step. Left and Right call it (Shift for large), with priority over any
         /// navigation, so a node that adjusts never sits in a table row.</summary>
@@ -151,11 +143,6 @@ namespace ATSAccessibility.UI.Graph
         /// Asynchronous/game-driven changes ride the Live announcement watch instead.</summary>
         public Func<string> StateText;
 
-        /// <summary>Optional. Plays this control's hover sound when focus lands on it, replacing the
-        /// navigator's default. A plain action so the core stays game-agnostic (some game views
-        /// assign non-default hover sounds in code, e.g. dialogue answers).</summary>
-        public Action HoverSound;
-
         /// <summary>Optional. The text type-ahead matches against; null = the first announcement part
         /// (the label). (A cell whose label is a bare number can search as its row's name, etc.)</summary>
         public Func<string> SearchText;
@@ -164,18 +151,15 @@ namespace ATSAccessibility.UI.Graph
         public bool ExcludeFromSearch;
 
         /// <summary>Optional (Expandable groups): override HOW expansion state changes. When null the
-        /// engine mutates the persistent expansion set (<see cref="GraphState.Expanded"/>); the adapter
-        /// wires these to the retained Container's Expand/Collapse instead.</summary>
+        /// engine mutates the persistent expansion set (<see cref="GraphState.Expanded"/>); a screen
+        /// whose expansion lives elsewhere (the game's own view, the screen's own set) sets these, and
+        /// passes the state to <see cref="GraphBuilder.BeginGroup"/>.</summary>
         public Action OnExpand;
         public Action OnCollapse;
 
-        /// <summary>Set when this group's own announcements already include its expanded/collapsed state
-        /// (the adapter's composed element messages do), so the announcer doesn't append it again.</summary>
+        /// <summary>Set when this group's own announcements already include its expanded/collapsed state,
+        /// so the announcer doesn't append it again.</summary>
         public bool SpeaksOwnExpansion;
-
-        /// <summary>Set when this node's announcements already include its list position (the adapter's
-        /// composed element messages do), so the announcer doesn't append the auto-stamped one.</summary>
-        public bool SpeaksOwnPosition;
 
         /// <summary>The node's LOGICAL COLUMN in a tabular row (0 = the row's primary), or -1 when not
         /// tabular. Stamped by GraphSheet; the engine uses it to PRESERVE the column when focus jumps
@@ -242,7 +226,7 @@ namespace ATSAccessibility.UI.Graph
         public int PositionCount;
 
         /// <summary>On a parent (context/group) node: its direct children get NO auto position — for
-        /// log-like streams where "37 of 200" is noise (the old FlowSheet's AnnouncePosition=false).</summary>
+        /// log-like streams where "37 of 200" is noise.</summary>
         public bool SuppressChildPositions;
     }
 

@@ -93,10 +93,10 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				NodeVtable node;
 				if (side.port.WasDecisionMade()) {
 					// Not live: the count goes up with every load the workers bring.
-					node = GraphNodes.Text(() => BuildingNodes.Name(good())).WithValue(() => slot.counter.text, live: false);
+					node = GraphNodes.Text(() => Spoken.GoodName(good())).WithValue(() => slot.counter.text, live: false);
 				} else {
 					Func<string> label = () => Loc.T("common.pick.good", new {
-						name = BuildingNodes.Name(good()),
+						name = Spoken.GoodName(good()),
 						need = good().amount,
 						have = GameMB.StorageService.GetStorage().GetAmount(good().name),
 					});
@@ -104,7 +104,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 						? ControlNodes.Button(slot.button, label).WithValue(() => Loc.T("buildingscivic.goods.choices", new { count = side.Set[set].goods.Length }), live: false)
 						: GraphNodes.Text(label);
 				}
-				node.SearchText = () => BuildingNodes.Name(good());
+				node.SearchText = () => Spoken.GoodName(good());
 				// One identity in every phase, so focus stays when the decision is made or undone.
 				b.AddItem(BuildingNodes.Id(slot, "good"), node.WithValue(lacking).WithDetails(Details.Of(good)));
 			}

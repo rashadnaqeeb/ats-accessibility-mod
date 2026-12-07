@@ -147,7 +147,7 @@ namespace ATSAccessibility.Map.Tools {
 				}
 			}
 			_corner = null;
-			_rectangle = false; // as before: after a rectangle, single trees
+			_rectangle = false; // after a rectangle, single trees
 			MapToolsRegistration.Say(count > 0
 				? Loc.T("maptools.trees.rectangle.selected", new { count })
 				: Loc.T("maptools.trees.rectangle.empty"));

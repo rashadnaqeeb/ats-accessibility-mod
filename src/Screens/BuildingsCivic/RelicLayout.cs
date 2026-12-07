@@ -5,14 +5,12 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
-using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Buildings.UI;
 using Eremite.Buildings.UI.Relics;
 using Eremite.Model;
 using Eremite.View.HUD;
-using Eremite.View.HUD.Orders;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -161,7 +159,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var progress = panel.progress;
 			if (!GraphBuilderControls.Shown(progress)) return;
 			foreach (var good in progress.goodsSlots) Good(b, good, progress.HasEnoughGoods);
-			foreach (var objective in progress.objectives) Objective(b, objective);
+			foreach (var objective in progress.objectives) CommonSections.Objective(b, objective);
 			foreach (var effect in progress.workingEffects) WorkingEffect(b, effect);
 			Work(b, panel.current, progress.mainWorkingTimeText, progress.progressText);
 		}
@@ -186,15 +184,9 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			b.AddItem(BuildingNodes.Id(slot, "good"), node
 				.WithValue(inStorage, live: false)
 				.WithValue(choices, live: false)
-				.WithValue(() => slot.set == null || enough(slot.current) ? null : Loc.T("buildings.cost.lacking"))
+				// After the start the slot holds what was delivered, not what is needed: its mark tells.
+				.WithValue(() => (slot.set != null ? !enough(slot.current) : RecipeSections.Lacking(slot.highlight)) ? Loc.T("buildings.cost.lacking") : null)
 				.WithDetails(Details.Of(() => slot.current)));
-		}
-
-		private static void Objective(GraphBuilder b, ObjectiveSlot slot) {
-			if (!GraphBuilderControls.Shown(slot) || slot.logic == null) return;
-			b.Line(slot, () => OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)))
-				.WithValue(() => GraphBuilderControls.Shown(slot.warningMarker) ? slot.logic.GetWarningText() : null)
-				.WithDetails(Details.Of<object>(() => new OrderObjective(slot.logic, slot.state)));
 		}
 
 		private static void WorkingEffect(GraphBuilder b, RelicWorkingEffectSlot slot) {
@@ -327,7 +319,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					if (!Press.Hold(cancel)) ControlNodes.Refuse();
 					else result = Loc.T("common.press.hold");
 				}
-			}, () => solved() || (starts() ? Press.CanPress(start) : !GraphBuilderControls.Shown(cancel) || Press.CanPress(cancel)));
+			}, () => solved() || (Press.Usable(starts() ? (Component)start : cancel)));
 			node.StateText = () => result;
 			node.OnDetails = () => {
 				if (starts()) Details.OpenControl(panel.buttonTooltipTrigger);

@@ -10,17 +10,9 @@ namespace ATSAccessibility.Map.Scanner {
 	/// the world map each have one (<see cref="Scanners"/>). See <c>docs/scanner.md</c>.
 	///
 	/// The navigator is made on first use on a loaded map, so the taxonomy can take its labels and
-	/// subcategories from the game's own data, and is thrown away when another map is loaded.
-	///
-	/// Other threads add to a scanner at load, from their RegisterScreens:
-	/// <code>
-	/// Scanners.Settlement.AddCategory(new ScanCategoryDef("rainpunk", ScanLabel.Bind("rainpunk.scanner")));
-	/// Scanners.Settlement.AddBackend(new RainpunkBackend());
-	/// </code>
+	/// subcategories from the game's own data. The first use on another map makes a new one.
 	/// </summary>
 	public abstract class MapScanner: IScanHost {
-		private readonly List<Func<ScanCategoryDef>> _extraCategories = new List<Func<ScanCategoryDef>>();
-		private readonly List<IScanBackend> _extraBackends = new List<IScanBackend>();
 		private readonly List<string> _reported = new List<string>();
 
 		private ScanNav _nav;
@@ -41,10 +33,11 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>The map's keys.</summary>
 		protected abstract MapKeys Keys { get; }
 
-		/// <summary>The built-in categories, in spoken order. Called with the game's data loaded.</summary>
+		/// <summary>The categories, in spoken order. Called with the game's data loaded, but perhaps with
+		/// no map (the custom category editor in the mod menu).</summary>
 		protected abstract void BuildTaxonomy(ScanTaxonomy taxonomy);
 
-		/// <summary>The built-in backends.</summary>
+		/// <summary>The sources of entries.</summary>
 		protected abstract IEnumerable<IScanBackend> CreateBackends();
 
 		protected abstract IScanGeometry CreateGeometry(ScanDirectionWords words);
@@ -64,29 +57,6 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public abstract ScanPos? Cursor { get; }
 
-		// ---- additions from other threads ----
-
-		/// <summary>Add a category after the built-in ones. Call at load (RegisterScreens).</summary>
-		public void AddCategory(ScanCategoryDef category) {
-			if (category == null) throw new ArgumentNullException(nameof(category));
-			_extraCategories.Add(() => category);
-			_nav = null;
-		}
-
-		/// <summary>Add a category whose definition needs the game's data: made on first use.</summary>
-		public void AddCategory(Func<ScanCategoryDef> category) {
-			if (category == null) throw new ArgumentNullException(nameof(category));
-			_extraCategories.Add(category);
-			_nav = null;
-		}
-
-		/// <summary>Add a source of entries. Call at load (RegisterScreens).</summary>
-		public void AddBackend(IScanBackend backend) {
-			if (backend == null) throw new ArgumentNullException(nameof(backend));
-			_extraBackends.Add(backend);
-			_nav = null;
-		}
-
 		// ---- the navigator ----
 
 		private void Ensure() {
@@ -94,15 +64,10 @@ namespace ATSAccessibility.Map.Scanner {
 			if (_nav != null && ReferenceEquals(map, _navMap)) return;
 			var taxonomy = new ScanTaxonomy();
 			BuildTaxonomy(taxonomy);
-			foreach (var extra in _extraCategories) {
-				var category = extra();
-				if (category != null && taxonomy.Find(category.Key) == null) taxonomy.Add(category);
-			}
 			var text = ScanText.Instance;
 			var words = new ScanDirectionWords(text, () => MapSettings.LongDirections);
 			var nav = new ScanNav(taxonomy, CreateGeometry(words), this, text);
 			foreach (var backend in CreateBackends()) nav.AddBackend(backend);
-			foreach (var backend in _extraBackends) nav.AddBackend(backend);
 			_store = new ScanPrefsStore(ScannerSettings.CustomData(Id));
 			_favorites = new ScanFavorites(taxonomy, _store,
 				position => Loc.T("scanner.custom.default_name", new { number = position }));
@@ -127,14 +92,12 @@ namespace ATSAccessibility.Map.Scanner {
 			return _favorites;
 		}
 
-		/// <summary>Forget the navigator and every addition: the module is loading again.</summary>
+		/// <summary>Forget the navigator: the module is loading or unloading.</summary>
 		internal void Reset() {
 			_nav = null;
 			_favorites = null;
 			_store = null;
 			_navMap = null;
-			_extraCategories.Clear();
-			_extraBackends.Clear();
 			_reported.Clear();
 		}
 
@@ -193,7 +156,10 @@ namespace ATSAccessibility.Map.Scanner {
 
 		private void Search() {
 			if (!Loaded) return;
-			ScanPromptScreen.Open(Loc.T("scanner.search.prompt"), "", query => Run(nav => nav.ApplySearch(query)));
+			ScanPromptScreen.Open(Loc.T("scanner.search.prompt"), "", query => {
+				if (string.IsNullOrWhiteSpace(query)) Tts.Speak(Loc.T("scanner.prompt.cancelled"), interrupt: true);
+				else Run(nav => nav.ApplySearch(query));
+			});
 		}
 
 		/// <summary>Details of the entry the scanner is on, without moving the cursor.</summary>
@@ -201,7 +167,7 @@ namespace ATSAccessibility.Map.Scanner {
 			if (!Loaded) return;
 			var entry = Nav.CurrentEntry;
 			if (entry == null) {
-				Tts.Speak(Loc.T("scanner.empty"), interrupt: true);
+				Tts.Speak(Nav.NoEntry(), interrupt: true);
 				return;
 			}
 			try {
@@ -225,9 +191,6 @@ namespace ATSAccessibility.Map.Scanner {
 			current.PushChild(new ScanCustomListScreen(this));
 		}
 
-		/// <summary>How many custom categories a map has room for: one per key.</summary>
-		public const int MaxCustomCategories = 2;
-
 		/// <summary>The name of this scanner's map, for the editor's title.</summary>
 		public abstract string MapName { get; }
 
@@ -244,16 +207,7 @@ namespace ATSAccessibility.Map.Scanner {
 			Bind("instance.next", "scanner.bind.instance.next", () => Run(n => n.CycleInstance(1))).AddBinding(Key.PageDown, alt: true).Repeating();
 			Bind("instance.prev", "scanner.bind.instance.prev", () => Run(n => n.CycleInstance(-1))).AddBinding(Key.PageUp, alt: true).Repeating();
 
-			// One key each for the two custom categories; Shift goes back. The owner's keys: 0 and
-			// Minus (the Civ V mod has J, K and L for three).
-			Bind("custom1.next", "scanner.bind.custom1.next", () => Run(n => n.CycleCustomFlat(0, 1))).AddBinding(Key.Digit0).Repeating();
-			Bind("custom1.prev", "scanner.bind.custom1.prev", () => Run(n => n.CycleCustomFlat(0, -1))).AddBinding(Key.Digit0, shift: true).Repeating();
-			Bind("custom2.next", "scanner.bind.custom2.next", () => Run(n => n.CycleCustomFlat(1, 1))).AddBinding(Key.Minus).Repeating();
-			Bind("custom2.prev", "scanner.bind.custom2.prev", () => Run(n => n.CycleCustomFlat(1, -1))).AddBinding(Key.Minus, shift: true).Repeating();
-			Bind("custom.edit", "scanner.bind.custom.edit", EditCustomCategories).AddBinding(Key.J, ctrl: true);
-
-			// Equals is Home again, beside Minus (the Civ V mod's M is taken on both maps).
-			Bind("jump", "scanner.bind.jump", () => Run(n => n.JumpToEntry())).AddBinding(Key.Home).AddBinding(Key.Equals);
+			Bind("jump", "scanner.bind.jump", () => Run(n => n.JumpToEntry())).AddBinding(Key.Home);
 			Bind("distance", "scanner.bind.distance", () => Run(n => n.DistanceFromCursor())).AddBinding(Key.End);
 			Bind("return", "scanner.bind.return", () => Run(n => n.ReturnToPreJump())).AddBinding(Key.Backspace);
 			Bind("search", "scanner.bind.search", Search).AddBinding(Key.F, ctrl: true);

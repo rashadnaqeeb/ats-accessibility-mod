@@ -60,7 +60,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				.WithDetails(Help(panel.fuelsPanel));
 			var fuel = fire.fuelSlot;
 			if (GraphBuilderControls.Shown(fuel))
-				b.Line(fuel, "fuel", () => Loc.T("buildingscivic.hearth.burning", new { good = BuildingNodes.Name(fuel.good) }))
+				b.Line(fuel, "fuel", () => Loc.T("buildingscivic.hearth.burning", new { good = Spoken.GoodName(fuel.good) }))
 					.WithDetails(Details.Of(() => fuel.good));
 		}
 
@@ -240,7 +240,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				if (!GraphBuilderControls.Shown(each) || each.model == null) continue;
 				var slot = each;
 				var head = GraphNodes.Group(() => slot.nameText.text)
-					.WithValue(() => BuildingNodes.Amount(slot.goodSlot.good), live: false)
+					.WithValue(() => Spoken.Good(slot.goodSlot.good), live: false)
 					.WithValue(() => slot.model.grade != null && slot.model.grade.isVisible ? Icons.Stars(slot.model.grade.level) : null, live: false)
 					.WithValue(() => Loc.T(slot.GetToggleStatus() ? "common.value.on" : "common.value.off"))
 					.WithDetails(Details.Of(() => slot.model));

@@ -3,8 +3,8 @@ using System.Text;
 
 namespace ATSAccessibility.UI {
 	/// <summary>
-	/// Type-ahead search engine, ported with permission from OniAccess (VisionNotIncluded,
-	/// Handlers/TypeAheadSearch.cs). Speech and key routing live in <see cref="GraphNavigator"/>,
+	/// Type-ahead search engine, adapted from OniAccess (VisionNotIncluded), with permission.
+	/// Speech and key routing live in <see cref="GraphNavigator"/>,
 	/// which feeds characters in from the one typed-text source
 	/// (<see cref="ATSAccessibility.Input.TypedText"/>: real typing and the dev server's injected text
 	/// alike) and steps the results with the arrows; this class is pure matching and result state.
@@ -12,31 +12,30 @@ namespace ATSAccessibility.UI {
 	/// Builds a filtered results list over a flat item list with TIERED matching: start-of-string
 	/// whole word, start-of-string prefix, mid-string whole word, mid-string word prefix, substring
 	/// anywhere, then space-delimited word-prefix abbreviation ("ga pi" matches "gas pipe"). Within a
-	/// tier, items keep their LIST ORDER (the screen's element order, not OniAccess's shortest-name
-	/// ranking: "l" must land on Load Game by menu position, not License by length), and
+	/// tier, items keep their LIST ORDER (the screen's element order, not shortest name first: "l"
+	/// must land on Load Game by menu position, not License by length), and
 	/// matches in the item's NAME (before the first comma) rank ahead of matches in its appended
 	/// metadata. Diacritics are ignored. Typing the same letter repeatedly cycles ALL of that
 	/// letter's matches in list order (starts-with first, then the weaker tiers — so "l" reaches
-	/// Load Game, License, then DLC). A buffer that matches nothing ends the search: the next
-	/// letter starts a new one.
+	/// Load Game, License, then DLC). A letter that takes the buffer past every item is kept aside:
+	/// the search stays on its hit and says nothing matches, and later letters join the unmatched
+	/// ones until Backspace takes them off or the search is cleared.
 	/// </summary>
 	public class TypeAheadSearch {
 		private readonly StringBuilder _buffer = new StringBuilder(32);
+		// Letters typed after the buffer stopped matching. While there are any, the search stays on
+		// its current hit and every further letter is part of an attempt that matches nothing.
+		private readonly StringBuilder _unmatched = new StringBuilder(16);
 
 		private bool _isSearchActive;
 		private List<int> _resultIndices = new List<int>();
-		private List<string> _resultNames = new List<string>();
 		private int _resultCursor;
 
 		// Working lists for search, one set per match tier (avoids allocation).
 		private const int TierCount = 6;
 		private readonly List<int>[] _tierIndices;
-		private readonly List<string>[] _tierNames;
-		private readonly List<int>[] _tierPositions;
-		private readonly List<int>[] _tierSortLengths;
 		private readonly List<int>[] _tierInSegment;
 		private List<int> _workIndices = new List<int>();
-		private List<string> _workNames = new List<string>();
 
 		// Announce-and-move callback (called with the ORIGINAL item index).
 		private System.Action<int> _announceResult;
@@ -45,43 +44,63 @@ namespace ATSAccessibility.UI {
 
 		public TypeAheadSearch() {
 			_tierIndices = new List<int>[TierCount];
-			_tierNames = new List<string>[TierCount];
-			_tierPositions = new List<int>[TierCount];
-			_tierSortLengths = new List<int>[TierCount];
 			_tierInSegment = new List<int>[TierCount];
 			for (int t = 0; t < TierCount; t++) {
 				_tierIndices[t] = new List<int>();
-				_tierNames[t] = new List<string>();
-				_tierPositions[t] = new List<int>();
-				_tierSortLengths[t] = new List<int>();
 				_tierInSegment[t] = new List<int>();
 			}
 		}
 
+		/// <summary>The letters that match: what the search is landed on.</summary>
 		public string Buffer => _buffer.ToString();
-		public bool HasBuffer => _buffer.Length > 0;
-		public bool IsSearchActive => _isSearchActive;
+		/// <summary>Everything typed in this search, the letters that match nothing included.</summary>
+		public string Typed => _buffer.ToString() + _unmatched.ToString();
+		public bool HasBuffer => _buffer.Length > 0 || _unmatched.Length > 0;
+		public bool IsSearchActive => _isSearchActive || _unmatched.Length > 0;
+		/// <summary>Letters were typed that match nothing (the search stays on its hit).</summary>
+		public bool HasUnmatched => _unmatched.Length > 0;
 		public int ResultCount => _resultIndices.Count;
 
-		public void AddChar(char c) => _buffer.Append(c);
+		public void AddChar(char c) {
+			if (_unmatched.Length > 0) _unmatched.Append(c);
+			else _buffer.Append(c);
+		}
 
-		public bool RemoveChar() {
-			if (_buffer.Length == 0) return false;
-			_buffer.Length--;
-			return true;
+		/// <summary>Take the last character off the buffer and forget the results, so the next
+		/// <see cref="Search"/> searches the shorter text afresh (not as a repeat of one letter).
+		/// Returns whether anything is left to search for.</summary>
+		public bool Backspace() {
+			// A letter that matched nothing goes first, and the search stays where it is.
+			if (_unmatched.Length > 0) {
+				_unmatched.Length--;
+				if (_unmatched.Length > 0 || _isSearchActive) return true;
+				return _buffer.ToString().Trim().Length > 0;
+			}
+			if (_buffer.Length > 0) _buffer.Length--;
+			_isSearchActive = false;
+			_resultIndices.Clear();
+			_resultCursor = 0;
+			return _buffer.ToString().Trim().Length > 0;
 		}
 
 		public void Clear() {
 			_buffer.Length = 0;
+			_unmatched.Length = 0;
 			_isSearchActive = false;
 			_resultIndices.Clear();
-			_resultNames.Clear();
 			_resultCursor = 0;
 			_announceResult = null;
 		}
 
 		/// <summary>Run the tiered search over the items and move/announce the best result.</summary>
 		public void Search(int itemCount, System.Func<int, string> nameByIndex, System.Action<int> announceResult) {
+			// Letters typed after the search stopped matching: still nothing, and the search stays put.
+			if (_unmatched.Length > 0) {
+				if (announceResult != null) _announceResult = announceResult;
+				OnNoMatch?.Invoke(Typed);
+				return;
+			}
+
 			// Repeat single-letter: typing the same letter again cycles ALL its matches in list
 			// order (l -> Load Game, l -> License, l -> DLC), wrapping.
 			string bufferStr = _buffer.ToString();
@@ -102,9 +121,6 @@ namespace ATSAccessibility.UI {
 
 			for (int t = 0; t < TierCount; t++) {
 				_tierIndices[t].Clear();
-				_tierNames[t].Clear();
-				_tierPositions[t].Clear();
-				_tierSortLengths[t].Clear();
 				_tierInSegment[t].Clear();
 			}
 			string lowerBuffer = trimmed.ToLowerInvariant();
@@ -115,13 +131,10 @@ namespace ATSAccessibility.UI {
 				int tier = MatchTier(name.ToLowerInvariant(), lowerBuffer, out int pos);
 				if (tier >= 0) {
 					_tierIndices[tier].Add(i);
-					_tierNames[tier].Add(name);
-					_tierPositions[tier].Add(pos);
 					// Matches inside the name (before the first comma) rank ahead of matches inside the
-					// appended metadata; sort length is likewise name-only.
+					// appended metadata.
 					int comma = name.IndexOf(',');
 					int nameLen = comma >= 0 ? comma : name.Length;
-					_tierSortLengths[tier].Add(nameLen);
 					_tierInSegment[tier].Add(pos < nameLen ? 0 : 1);
 				}
 			}
@@ -129,24 +142,25 @@ namespace ATSAccessibility.UI {
 			// Within a tier, entries stay in ITEM order (collected 0..n above) — no length re-ranking.
 			// Merge: name (pre-comma) matches across all tiers before metadata (post-comma) matches.
 			_workIndices.Clear();
-			_workNames.Clear();
 			for (int inSeg = 0; inSeg <= 1; inSeg++)
 				for (int t = 0; t < TierCount; t++)
 					for (int i = 0; i < _tierIndices[t].Count; i++)
-						if (_tierInSegment[t][i] == inSeg) {
+						if (_tierInSegment[t][i] == inSeg)
 							_workIndices.Add(_tierIndices[t][i]);
-							_workNames.Add(_tierNames[t][i]);
-						}
 
 			if (_workIndices.Count == 0) {
-				NoMatch(bufferStr);
+				// The last letter took the buffer past anything in the list: it is kept aside, the
+				// search stays on its current hit, and further letters join it until a pause ends
+				// the search or Backspace takes them off.
+				if (_buffer.Length > 0) {
+					_unmatched.Insert(0, _buffer[_buffer.Length - 1]);
+					_buffer.Length--;
+				}
+				OnNoMatch?.Invoke(Typed);
 			} else {
 				var tempIndices = _resultIndices;
-				var tempNames = _resultNames;
 				_resultIndices = _workIndices;
-				_resultNames = _workNames;
 				_workIndices = tempIndices;
-				_workNames = tempNames;
 				_resultCursor = 0;
 				_isSearchActive = true;
 				AnnounceCurrentResult();

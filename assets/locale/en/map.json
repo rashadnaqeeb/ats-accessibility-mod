@@ -69,17 +69,6 @@
 	"map.glade.marker.spring": "spring marker",
 	"map.glade.marker.relic": "relic marker",
 	"map.glade.empty": "empty",
-	"map.glade.deposit": "{count} deposit",
-	"map.glade.deposits": "{count} deposits",
-	"map.glade.relic": "{count} relic",
-	"map.glade.relics": "{count} relics",
-	"map.glade.building": "{count} building",
-	"map.glade.buildings": "{count} buildings",
-	"map.glade.spring": "{count} spring",
-	"map.glade.springs": "{count} springs",
-	"map.glade.lake": "{count} lake",
-	"map.glade.lakes": "{count} lakes",
-	"map.glade.ore": "{count} ore",
 
 	"map.activate.nothing": "No building here",
 	"map.activate.refused": "Cannot open building",
@@ -126,10 +115,5 @@
 	"map.hex.refused": "Unavailable",
 	"map.hex.refused.final_played": "Seal already attempted",
 	"map.hex.refused.fragments": "Need {need} seal fragments, have {have}",
-	"map.hex.refused.storm": "Blightstorm approaching",
-
-	"_placeholder": "Placeholders that prove the seams. They go when the settlement threads register the real HUD stops and placement.",
-	"map.placeholder.hud": "Placeholder",
-	"map.placeholder.hud.text": "The HUD stops go here",
-	"map.placeholder.hud.place": "Test placement"
+	"map.hex.refused.storm": "Blightstorm approaching"
 }

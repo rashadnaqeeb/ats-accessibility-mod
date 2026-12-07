@@ -181,7 +181,7 @@ namespace ATSAccessibility.Screens.Economy {
 			node.Announcements = new List<NodeAnnouncement> {
 				GraphNodes.LabelPart(label),
 				GraphNodes.ValuePart(value, live: false),
-				GraphNodes.DisabledPart(() => Press.CanPress(minus) || Press.CanPress(plus)),
+				GraphNodes.DisabledPart(() => Press.Usable(minus) || Press.Usable(plus)),
 			};
 			var stepped = node.StateText;
 			node.StateText = () => _editFrame == Time.frameCount ? null : stepped();

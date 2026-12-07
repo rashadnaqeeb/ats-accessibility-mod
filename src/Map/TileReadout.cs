@@ -31,8 +31,6 @@ namespace ATSAccessibility.Map {
 		public Building Building => Object as Building;
 		public NaturalResource NaturalResource => Object as NaturalResource;
 		public ResourceDeposit Deposit => Object as ResourceDeposit;
-		public Ore Ore => Object as Ore;
-		public Spring Spring => Object as Spring;
 		public Lake Lake => Object as Lake;
 
 		private TileInfo(Vector2Int position, Field field, GladeState hiddenGlade, IMapObject obj) {
@@ -58,7 +56,7 @@ namespace ATSAccessibility.Map {
 	/// <summary>
 	/// What the cursor says about a settlement tile: an ordered list of pieces, each answering one
 	/// short phrase or nothing, joined with commas. The core's own pieces are registered the same
-	/// way a later thread adds one, so adding a line never means editing this file:
+	/// way as any other area's, so adding a line never means editing this file:
 	///
 	/// <c>TileReadout.Add("rainpunk", 460, tile => ...);</c>
 	///
@@ -193,7 +191,7 @@ namespace ATSAccessibility.Map {
 					: level >= Eremite.Model.DangerLevel.Dangerous ? "map.glade.dangerous"
 					: "map.glade.small");
 			}
-			if (GameMB.EffectsService.GladeInfo.Value)
+			if (GladeContentsKnown)
 				text = Loc.T("map.glade.with_contents", new { glade = text, contents = GladeContents(glade) });
 
 			var effects = GameMB.StateService.Effects;
@@ -205,21 +203,15 @@ namespace ATSAccessibility.Map {
 			return text;
 		}
 
-		/// <summary>What an unrevealed glade holds, as counts, the way the glade's marker lists it
-		/// for a player with glade information.</summary>
-		public static string GladeContents(GladeState glade) {
-			var parts = new List<string>();
-			Count(parts, glade.deposits.Count, "map.glade.deposit", "map.glade.deposits");
-			Count(parts, glade.relics.Count, "map.glade.relic", "map.glade.relics");
-			Count(parts, glade.buildings.Count, "map.glade.building", "map.glade.buildings");
-			Count(parts, glade.springs.Count, "map.glade.spring", "map.glade.springs");
-			Count(parts, glade.lakes.Count, "map.glade.lake", "map.glade.lakes");
-			Count(parts, glade.ore.Count, "map.glade.ore", "map.glade.ore");
-			return parts.Count == 0 ? Loc.T("map.glade.empty") : string.Join(", ", parts);
-		}
+		/// <summary>What an unrevealed glade holds, each thing by the game's own name with how
+		/// many there are, as the glade's tooltip lists it for a player with glade information.</summary>
+		public static string GladeContents(GladeState glade)
+			=> UI.Tooltips.GladeContents.Text(UI.Tooltips.GladeContents.Of(new[] { glade })) ?? Loc.T("map.glade.empty");
 
-		private static void Count(List<string> parts, int count, string oneKey, string manyKey) {
-			if (count > 0) parts.Add(Loc.T(count == 1 ? oneKey : manyKey, new { count }));
-		}
+		/// <summary>Whether the player sees what a closed glade holds: the game's tooltip lists it
+		/// only with glade information and danger information both granted.</summary>
+		public static bool GladeContentsKnown
+			=> GameMB.EffectsService.DangerousGladeInfo.Value && GameMB.EffectsService.GladeInfo.Value;
+
 	}
 }

@@ -67,7 +67,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					if (need == null || (settled && !need.isVisible)) continue;
 					if (!any) doc.Heading(SpeciesText.Label(NeedsKey));
 					any = true;
-					doc.Link(present ? (object)new RaceNeed(race, need) : need);
+					if (!present) doc.Link(need);
+					else doc.Link(new RaceNeed(race, need), Loc.T("tooltips.species.need_met", new {
+						need = need.DisplayName,
+						count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),
+						population = GameMB.VillagersService.GetRaceAmount(race.Name) }));
 				}
 			}
 

@@ -29,6 +29,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
 			sections.Add("goods", BuildingSections.Order.Recipes, "buildingsservice.section.goods", b => Goods(b, panel));
 			sections.Add("view", BuildingSections.Order.Recipes + 20, "buildingsservice.section.view", b => View(b, panel));
+			// The haulers' header sits under the panel's "BG" object, which no field holds.
 			sections.Add("haulers", BuildingSections.Order.Recipes + 40, "buildingsservice.section.haulers", b => Haulers(b, panel.haulersPrioPanel),
 				panel.haulersPrioPanel.transform.Find("BG"));
 			// The panel holds no field for the parts of the tabs below.
@@ -162,13 +163,21 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			foreach (var shown in panel.slots) {
 				if (!GraphBuilderControls.Shown(shown) || shown.isProduct != products) continue;
 				var slot = shown;
-				b.AddItem(BuildingNodes.Id(panel, (products ? "product:" : "ingredient:") + slot.type),
-					ServiceNodes.Number(() => slot.label.text, () => slot.input.text, slot.input,
-						(sign, large) => Press.Left(sign > 0 ? slot.plusButton : slot.minusButton),
-						// While its switch is off the game draws a blend over the row, which takes the clicks.
-						() => !slot.blend.activeSelf));
+				b.AddItem(BuildingNodes.Id(panel, (products ? "product:" : "ingredient:") + slot.type), Priority(slot));
 			}
 		}
+
+		/// <summary>One kind of building's hauling priority, here and in the options: Left and Right
+		/// press the row's buttons, with Shift ten is written into its field (the game keeps it
+		/// within -99 and 99), Enter types a number.</summary>
+		internal static NodeVtable Priority(HaulersPrioritySlot slot)
+			=> ServiceNodes.Number(() => slot.label.text, () => slot.input.text, slot.input,
+				(sign, large) => {
+					var button = sign > 0 ? slot.plusButton : slot.minusButton;
+					return large ? Press.CanPress(button) && Set.Text(slot.input, (slot.prio + sign * 10).ToString(), commit: false) : Press.Left(button);
+				},
+				// While its switch is off the game draws a blend over the row, which takes the clicks.
+				() => !slot.blend.activeSelf);
 
 		// ---- abilities ----
 

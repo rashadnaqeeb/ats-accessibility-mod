@@ -19,16 +19,16 @@ namespace ATSAccessibility.Dev {
 	///
 	/// 1. The process's console is never touched. BepInEx patches <c>Console.SetOut</c>: a call
 	///    does not replace the console writer, it only re-parents BepInEx's own writer. Saving
-	///    <c>Console.Out</c>, redirecting and "restoring" it therefore made that writer its own
-	///    parent, and the next console write anywhere in the process recursed forever. Output is
+	///    <c>Console.Out</c>, redirecting and "restoring" it would make that writer its own
+	///    parent, and the next console write anywhere in the process would never return. Output is
 	///    captured through Mono.CSharp's own <c>InteractiveBase.Output</c> instead, which only
 	///    the evaluator's <c>print</c> writes to. <c>Console.WriteLine</c> in evaluated code goes
 	///    where the game's console output goes: BepInEx's log, readable with /log.
 	///
 	/// 2. Compiled code is reused. Mono.CSharp builds a new dynamic assembly for every compile,
-	///    and this runtime can never unload one, so the same source polled a thousand times used
-	///    to leave a thousand assemblies behind. A compiled eval is now cached by its source text
-	///    and run again. The cache is dropped whenever a compile declares or redeclares a session
+	///    and this runtime can never unload one, so the same source polled a thousand times would
+	///    leave a thousand assemblies behind. A compiled eval is cached by its source text and
+	///    run again. The cache is dropped whenever a compile declares or redeclares a session
 	///    variable, because code compiled earlier is bound to the variable's old slot.
 	///
 	/// 3. Evaluated code cannot hang the game for good. It runs on the main thread, so a loop that

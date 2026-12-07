@@ -9,7 +9,8 @@ namespace ATSAccessibility.Map {
 	/// - every map key is offered to <see cref="OnKey"/> first, by its action key
 	///   (<see cref="MapKeys"/>); answer true to take it, false to let the map do its usual thing.
 	///   So a mode can leave the arrows alone and follow the cursor, or take them over entirely.
-	/// - the mode keys (<see cref="MapKeys.RegisterModeKey"/>) are live and go to OnKey only.
+	/// - the mode keys (<see cref="MapKeys.RegisterModeKey"/>) are live and go to OnKey the same way;
+	///   one the mode does not take does what the map or menu key on its chord does.
 	/// - Escape goes to <see cref="OnCancel"/>, then ends the mode.
 	///
 	/// A mode never outlives its settlement: the map screen ends it when the map goes away.
@@ -41,7 +42,7 @@ namespace ATSAccessibility.Map {
 
 	/// <summary>How a <see cref="MapMode"/> ended.</summary>
 	public enum MapModeEnd {
-		/// <summary>The mode ended itself with <see cref="MapModes.Leave()"/>: the job is done.</summary>
+		/// <summary>The mode ended itself with <see cref="MapModes.Leave"/>: the job is done.</summary>
 		Finished,
 		/// <summary>The player pressed Escape.</summary>
 		Cancelled,
@@ -75,13 +76,10 @@ namespace ATSAccessibility.Map {
 			}
 		}
 
-		/// <summary>End the active mode as finished. For the mode's own use ("placed, done").</summary>
-		public void Leave() => End(MapModeEnd.Finished);
-
 		/// <summary>End the active mode because the map went away or the module is reloading.</summary>
 		internal void Drop() => End(MapModeEnd.Dropped);
 
-		/// <summary>End <paramref name="mode"/> if it is the active one (a mode ending itself from a
+		/// <summary>End <paramref name="mode"/> as finished if it is the active one (a mode ending itself from a
 		/// callback that may arrive after another mode replaced it).</summary>
 		public void Leave(MapMode mode) {
 			if (mode != null && ReferenceEquals(mode, Current)) End(MapModeEnd.Finished);

@@ -40,20 +40,10 @@ namespace ATSAccessibility.Buffers {
 		public void EnableBuffer(string key, bool enabled) {
 			var b = GetBuffer(key);
 			if (b == null) return;
+			bool leaving = !enabled && b == CurrentBuffer; // asked first: a disabled buffer is never current
 			b.Enabled = enabled;
-			if (!enabled && b == CurrentBuffer) MoveToPrevious();
+			if (leaving) MoveToPrevious();
 			else if (enabled && _position == -1) { _position = _buffers.IndexOf(b); b.Update(); }
-		}
-
-		public void SetCurrentBuffer(string key) {
-			for (int i = 0; i < _buffers.Count; i++)
-				if (_buffers[i].Key == key) {
-					_buffers[i].Update();
-					if (_buffers[i].FollowLatest && _buffers[i].Count > 0)
-						_buffers[i].MoveToPosition(_buffers[i].Count - 1);
-					_position = i;
-					return;
-				}
 		}
 
 		public bool MoveToNext() => Step(+1);

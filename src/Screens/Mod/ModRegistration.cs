@@ -16,7 +16,7 @@ namespace ATSAccessibility.Screens.Mod {
 			InputManager.Find("help.keys").Performed += HelpScreen.Toggle;
 		}
 
-		/// <summary>Called after every area's settings, so this is also where the top categories get
+		/// <summary>Called after speech and the control parts are registered, so this is also where they get
 		/// their place: speech first, the per-control details last, the rest as registered.</summary>
 		public static void RegisterSettings() {
 			var general = new CategorySetting("mod", "mod.settings.general", localizationKey: "mod.settings.general") { SortPriority = 50 };

@@ -65,6 +65,7 @@ namespace ATSAccessibility.Screens.Mod {
 		public static void Open(Screen host, BindingSetting setting, bool add) => host?.PushChild(new KeyCaptureScreen(setting, add));
 
 		public override string Key => "mod.keycapture";
+		public override bool IsModWindow => false; // a prompt, not a window
 		public override string ScreenName => Loc.T("mod.rebind.prompt", new { action = _setting.Action.DisplayLabel });
 
 		// Standing down this way, and not by capturing raw input, keeps the game from seeing the key.
@@ -85,12 +86,14 @@ namespace ATSAccessibility.Screens.Mod {
 			}
 			foreach (var control in keyboard.allKeys) {
 				if (!control.wasPressedThisFrame || !Bindable(control.keyCode)) continue;
-				Pressed(new KeyboardBinding(control.keyCode, keyboard.ctrlKey.isPressed, keyboard.shiftKey.isPressed, keyboard.altKey.isPressed));
+				// The question mark is bound as the character, so it stays itself on every layout.
+				if (TypedText.Contains('?')) Pressed(new CharBinding('?'));
+				else Pressed(new KeyboardBinding(control.keyCode, keyboard.ctrlKey.isPressed, keyboard.shiftKey.isPressed, keyboard.altKey.isPressed));
 				return;
 			}
 		}
 
-		private void Pressed(KeyboardBinding key) {
+		private void Pressed(Input.InputBinding key) {
 			var action = _setting.Action;
 			if (KeyRebinding.TypesSearch(action, key)) {
 				Say(Loc.T("mod.rebind.types", new { key = key.DisplayName }));
@@ -108,6 +111,7 @@ namespace ATSAccessibility.Screens.Mod {
 				return;
 			}
 			KeyRebinding.Apply(_setting, key, _add);
+			TypedText.Take(); // the letter just bound must not start a search in the list
 			Close(); // back on the row, which reads the action with its new keys
 		}
 

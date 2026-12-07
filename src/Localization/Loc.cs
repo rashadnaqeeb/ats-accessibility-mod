@@ -10,7 +10,6 @@ namespace ATSAccessibility {
 	public static class Loc {
 		public static string T(string key) => Msg(key).Resolve();
 		public static string T(string key, object args) => Msg(key, args).Resolve();
-		public static string T(string table, string key, object args) => Message.Localized(table, key, args).Resolve();
 
 		/// <summary>The same lookup as a <see cref="Message"/>, for composing with others.</summary>
 		public static Message Msg(string key) => Message.Localized(LocalizationManager.TableOf(key) ?? Area(key), key);

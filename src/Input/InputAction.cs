@@ -5,8 +5,7 @@ using UnityEngine.InputSystem;
 
 namespace ATSAccessibility.Input {
 	/// <summary>
-	/// A named mod command with one or more bindings. Exposes per-frame phase state
-	/// (JustPressed/Held/Released); the dispatcher routes a UI press into the active navigator and
+	/// A named mod command with one or more bindings. The dispatcher routes a UI press into the active navigator and
 	/// fires <see cref="Performed"/> for a press the navigator didn't consume.
 	/// </summary>
 	public class InputAction {
@@ -63,10 +62,6 @@ namespace ATSAccessibility.Input {
 			if (_bindings.Remove(binding)) BindingsChanged?.Invoke();
 		}
 
-		public bool JustPressed { get { for (int i = 0; i < _bindings.Count; i++) if (_bindings[i].JustPressed()) return true; return false; } }
-		public bool Held { get { for (int i = 0; i < _bindings.Count; i++) if (_bindings[i].Held()) return true; return false; } }
-		public bool Released { get { for (int i = 0; i < _bindings.Count; i++) if (_bindings[i].Released()) return true; return false; } }
-
 		/// <summary>Whether this action auto-repeats while held (directions, Tab). Set via
 		/// Repeating().</summary>
 		public bool Repeats => _repeats || (_repeatWhen != null && _repeatWhen());
@@ -83,11 +78,6 @@ namespace ATSAccessibility.Input {
 		/// each frame the key is held. For a key whose meaning depends on where focus is: Backspace
 		/// repeats where it deletes typed text and not where it is the right click.</summary>
 		public InputAction RepeatingWhen(Func<bool> condition) { _repeatWhen = condition; return this; }
-
-		/// <summary>Display-only subgroup within the category's settings tree; dispatch ignores it.</summary>
-		public string Group { get; private set; }
-
-		public InputAction Grouped(string group) { Group = group; return this; }
 
 		internal void InvokePerformed() => Performed?.Invoke();
 	}

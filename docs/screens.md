@@ -76,7 +76,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 - `Layer`: `Layers.Panel` by default. Use `Layers.Overlay` for something the game shows over popups.
 - `Resolve`: override it instead of `Locate` when the game swaps the view object and holds the current one in a cheap place, and read that place every frame: `protected override BuildingPanel Resolve() => PreviewPanel.currentPreview as BuildingPanel;` (`Locate` must still be written; return the same thing.)
 - A view can stay up while the game runs a map mode started from it (moving a building, picking a place on the map). The map needs the keyboard then, so `IsShown` must answer false while the mode runs (`GameMB.ModeService`): the screen stands aside, the map screen under it has the keys, and the screen comes back when the mode ends.
-- `Subject`: when one view serves many things in turn (a building panel moved on by "next building"), return the game's object it is showing now. When that object changes the screen starts afresh: its name is spoken again and focus goes back to the top.
+- `Subject`: when one view serves many things in turn (a building panel moved on by "next building"), return the game's object it is showing now. When that object changes the screen starts afresh in place: its name is spoken again and focus goes back to the top, and the screen under it is not read in between.
 
 ## Declaring content
 
@@ -193,7 +193,8 @@ Reader(b, popup)                       // in a PopupScreen; or new ViewReader(b)
 All in `ATSAccessibility.UI.Controls`. The one-line methods already use them; you need them only for a node you build yourself.
 
 - `Press.Left(control)`, `Press.Right(control)`: a real pointer click through Unity's event system. Returns false when the control could not be used; then call `ControlNodes.Refuse()`, which says "Unavailable".
-- `Press.CanPress(control)`: shown, enabled, not blocked from above (the tutorial's locks), and its own gate open. Use it as a node's `enabled`.
+- `Press.CanPress(control)`: shown, enabled, not blocked from above (the tutorial's locks), and its own gate open.
+- `Press.Usable(control)`: what a node's `enabled` should be: `CanPress`, or the control is not shown at all. A control the game hides is going away with the next render and must not be read as "disabled" meanwhile. Combine your own conditions with it (`model.CanConstruct() && Press.Usable(slot.button)`).
 - `Press.Hold(chargedButton)`: for hold-to-confirm buttons.
 - `Set.Slider`, `Set.SliderStep`, `Set.Dropdown`, `Set.Toggle`, `Set.Text`: write through the Unity control so the game's listeners run.
 
@@ -211,7 +212,7 @@ The game's click handlers ask its input service, at the moment of the click, whe
 - `Press.Left(control, ClickModifier.More)` (Shift by default), `ClickModifier.Control` (Ctrl), `ClickModifier.Alternative` (Alt). For the length of that one click the game's input service answers that the modifier is held, so the game's own handler takes its modified path. The mod writes no game state.
 - A stepper's large step (Shift and Left or Right) already is `ClickModifier.More`. Ctrl and Left or Right is a plain click with Ctrl really held, which the game reads itself.
 - For a button, give the modified click to Backspace with `.WithModifiedClick(control, ClickModifier.More)`, or to a key of your own.
-- A real Shift or Ctrl the player holds is still seen by the game as well. Read the view's handler to know what each modifier means there, and say it in your key help.
+- During a click sent with a modifier the game sees that modifier only, whatever the player really holds (Shift held for the large step does not leak into a Ctrl click). A plain click (`ClickModifier.None`) lets the keys the player really holds through: that is how Ctrl and Left or Right reaches the game. Read the view's handler to know what each modifier means there, and say it in your key help.
 
 ## The game's pick rings and amount pickers
 
@@ -254,7 +255,7 @@ What the player gets: one plain line is spoken at once. Anything longer opens th
 Rules:
 
 - Do not build details text in a screen. If a thing has no renderer, or a page lacks a fact the game shows, ask K2.
-- Do not call `Details.LinesOfControl` or `Details.OpenControl` from a label or on every frame: they may show the game's tooltip for a moment. They belong on a key press. `Details.NameOf(thing)` and `Details.NameOfControl(control)` are cheap and safe in a label; the second names an icon-only button from its tooltip, and the one-line control methods already use it.
+- Do not call `Details.OpenControl` from a label or on every frame: it may show the game's tooltip for a moment. It belongs on a key press. `Details.NameOf(thing)` and `Details.NameOfControl(control)` are cheap and safe in a label; the second names an icon-only button from its tooltip, and the one-line control methods already use it.
 - Opening details answers a key press, so it interrupts speech. Nothing else about details speaks on its own.
 
 ## Escape
@@ -265,6 +266,10 @@ A screen's Escape presses the view's own close control.
 - Many popups' close buttons do more than hide (release a time lock, save). Calling `Hide()` skips that. If the default is not the right button, pass `close: p => p.closeButton`.
 - A view with no close control that takes the game's Escape itself (it implements the game's `IBackable`: building panels, the pick rings, and the popups that swallow Escape) is sent its own `Back()`, exactly what the game's Escape does to it.
 - A popup the game does not let the player leave already ends up doing nothing, or what the game does (a refusal sound).
+
+## Type-ahead
+
+Letters typed on a screen search the focused Tab stop and land on the best match. A letter that takes the search past everything in the list is not searched anew: the search says nothing matches, stays on its hit, and keeps that letter aside (further letters join it, so typing a word that is not there never wanders off elsewhere). While a search is live, Backspace takes the last letter off and searches again (held, it keeps deleting; with nothing left it says "Search cleared"); it never right-clicks then. Backspace takes the letters that matched nothing off first. A search stays live for two seconds after the last letter typed or taken off, or the last step through its results; after that Backspace is the right click again, and the next letter starts a new search. A screen does nothing for any of this.
 
 ## Speech
 

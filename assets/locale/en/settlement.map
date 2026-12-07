@@ -25,3 +25,7 @@ settlement.time.seconds = util.stats.time_seconds seconds
 settlement.readout.summary.text = util.stats.quick_summary reputation reputationMax impatience impatienceMax level points next
 settlement.readout.species.text = util.stats.species_cycle species population resolve threshold
 settlement.readout.orders.text = handler.settleinfo.order_with_objectives order objectives
+settlement.status.reputation_from = util.stats.rep_breakdown_entry amount source
+settlement.status.next_blueprint = panel.rewards.blueprints_next reputation
+settlement.status.next_cornerstone = panel.rewards.cornerstones_next season year
+settlement.status.soil = panel.mysteries.biome_soil soil

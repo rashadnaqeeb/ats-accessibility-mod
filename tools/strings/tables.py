@@ -22,9 +22,47 @@ def brace_problem(text):
     return None
 
 
-def translatable(text):
+def translatable(value):
     """False for "{name}" alone, which is the same in every language."""
-    return bool(VARIABLE.sub("", text).strip())
+    return any(VARIABLE.sub("", text).strip() for text in forms(value).values())
+
+
+# Plural entries: {"one": "...", "other": "..."}. The categories each language uses, as the mod's PluralRules.cs.
+KNOWN_CATEGORIES = ("zero", "one", "two", "few", "many", "other")  # the Unicode order
+CATEGORIES = {
+    "en": ("one", "other"), "de": ("one", "other"), "es": ("one", "other"), "es-LATAM": ("one", "other"),
+    "fr": ("one", "other"), "pt": ("one", "other"),
+    "pl": ("one", "few", "many"), "ru": ("one", "few", "many"),
+    "th": ("other",), "zh-CN": ("other",), "zh-CT": ("other",),
+}
+
+
+def categories(language):
+    """The plural categories an entry of this language must have. An unknown language is treated like English."""
+    return CATEGORIES.get(language, ("one", "other"))
+
+
+def is_plural(value):
+    return isinstance(value, dict)
+
+
+def forms(value):
+    """Category -> text of a plural entry, in the Unicode order. A plain string is the one form "": text."""
+    if not is_plural(value):
+        return {"": value}
+    return {c: value[c] for c in sorted(value, key=lambda c: KNOWN_CATEGORIES.index(c) if c in KNOWN_CATEGORIES else 99)}
+
+
+def variables_of(value):
+    """The variables of a string, or of all forms of a plural entry together."""
+    return set().union(*(variables(text) for text in forms(value).values()))
+
+
+def text_of(value):
+    """One line for reports: the string, or "one: ... / other: ..." for a plural entry."""
+    if not is_plural(value):
+        return value
+    return " / ".join(f"{c}: {t}" for c, t in forms(value).items())
 
 
 class BadTable(Exception):
@@ -32,7 +70,8 @@ class BadTable(Exception):
 
 
 def read(path):
-    """A table as a dict. Raises BadTable when the file is not a flat JSON object of strings."""
+    """A table as a dict. Raises BadTable unless every value is a string or a plural entry,
+    an object of plural category -> string. Comments, keys starting with an underscore, are strings."""
     def pairs(items):
         table = {}
         for key, value in items:
@@ -48,8 +87,19 @@ def read(path):
     if not isinstance(table, dict):
         raise BadTable("not a JSON object")
     for key, value in table.items():
-        if not isinstance(value, str):
-            raise BadTable(f"the value of {key} is not a string")
+        if isinstance(value, str):
+            continue
+        if not is_plural(value) or key.startswith("_"):
+            raise BadTable(f"the value of {key} is not a string" + ("" if key.startswith("_") else
+                                                                     " or an object of plural forms"))
+        if not value:
+            raise BadTable(f"the plural entry {key} has no forms")
+        for category, text in value.items():
+            if category not in KNOWN_CATEGORIES:
+                raise BadTable(f"the plural entry {key} has {category!r}, which is not a plural category: "
+                               + ", ".join(KNOWN_CATEGORIES))
+            if not isinstance(text, str):
+                raise BadTable(f"the {category} form of {key} is not a string")
     return table
 
 

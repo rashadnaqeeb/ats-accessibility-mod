@@ -19,8 +19,10 @@ namespace ATSAccessibility.Map.Scanner {
 		private static AudioSource _source;
 		private static AudioClip _clip;
 
+#if DEBUG
 		/// <summary>The values last played, for the dev server (the tester cannot hear).</summary>
 		public static string LastPlayed { get; private set; }
+#endif
 
 		public static void Play(float pan, float pitch, float volume) {
 			try {
@@ -30,7 +32,9 @@ namespace ATSAccessibility.Map.Scanner {
 				_source.volume = volume;
 				_source.Stop();
 				_source.Play();
+#if DEBUG
 				LastPlayed = "pan " + pan.ToString("F2") + " pitch " + pitch.ToString("F3") + " volume " + volume.ToString("F2");
+#endif
 			} catch (Exception e) {
 				Main.Log?.Error("[scanner] beep: " + e.Message);
 			}
@@ -80,7 +84,9 @@ namespace ATSAccessibility.Map.Scanner {
 			_object = null;
 			_source = null;
 			_clip = null;
+#if DEBUG
 			LastPlayed = null;
+#endif
 		}
 	}
 }

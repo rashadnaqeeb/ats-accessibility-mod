@@ -39,8 +39,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (field.State == null || field.Biome == null || GameData.Settings == null) return false;
 			var world = WorldController.Instance;
 			if (world == null || world.WorldServices == null || !world.WorldServices.Loaded) return false;
-			var meta = MetaController.Instance;
-			if (meta == null || meta.MetaServices == null || !meta.MetaServices.Loaded) return false;
+			if (!MetaFacts.Ready) return false;
 			// A field object left over from a map that was generated anew.
 			return MB.WorldStateService.Fields.ContainsKey(field.CubicPos);
 		}
@@ -222,6 +221,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var pos = field.CubicPos;
 			var least = WorldMB.WorldMapService.GetMinDifficultyFor(field);
 			doc.Line(GameData.Text("WorldUI_FieldTooltip_MinDifficulty", least.GetDisplayName()));
+			// What that difficulty takes off the embarkation points, which the game shows only on
+			// the embark screen.
+			if (least.preparationPointsPenalty != 0)
+				doc.Fact(Loc.T("worldmap.embark.points"), least.preparationPointsPenalty.ToString());
 			Biome(field, doc, withEffects: false);
 			int negative = Effects(field, doc);
 			if (negative > 0) doc.Fact(GameData.Text("WorldUI_ModifierRewardsPopup_Header"), negative.ToString());

@@ -10,14 +10,14 @@ using UnityEngine.EventSystems;
 
 namespace ATSAccessibility.Dev {
 	/// <summary>
-	/// Compiled probes for the rig, called from /eval. They answer the questions the first stage
-	/// had to settle in the running game, and stay as regression checks for the tester.
+	/// Compiled probes for the rig, called from /eval: checks of what the mod takes for granted
+	/// about the running game and its runtime.
 	/// </summary>
 	public static class Probe {
 		private static Harmony _harmony;
 		public static int Sounds;
 
-		/// <summary>Item 1: members that are private or protected in the game, reached as ordinary
+		/// <summary>Members that are private or protected in the game, reached as ordinary
 		/// code through the publicized reference. A runtime that enforced access would throw here.</summary>
 		public static string PrivateAccess() {
 			var sb = new StringBuilder();
@@ -29,7 +29,7 @@ namespace ATSAccessibility.Dev {
 			return sb.ToString();
 		}
 
-		/// <summary>Item 3: does the legacy Input class answer, or does it throw because the game
+		/// <summary>Does the legacy Input class answer, or does it throw because the game
 		/// switched it off?</summary>
 		public static string LegacyInput() {
 			try {

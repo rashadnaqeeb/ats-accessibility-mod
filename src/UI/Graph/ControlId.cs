@@ -4,11 +4,10 @@ namespace ATSAccessibility.UI.Graph
 {
     /// <summary>
     /// The identity of a control (graph node) — a two-tier identity so focus can be followed across
-    /// rebuilds even when the world shifts under us. Ported from Tanglebeep (with permission), which
-    /// upgraded Factorio Access's plain string node key.
+    /// rebuilds even when the world shifts under us. Adapted from Tanglebeep, with permission.
     ///
-    /// <para><b>Reference</b> (optional) is the game/domain object a node was derived from (a VM, a
-    /// UIElement, an item), compared by reference identity. <b>StructuralKey</b> (always present) is a
+    /// <para><b>Reference</b> (optional) is the game/domain object a node was derived from (a game
+    /// control, a model, an item), compared by reference identity. <b>StructuralKey</b> (always present) is a
     /// value-equatable key — a string, or a composite such as a (region, row, col) tuple.</para>
     ///
     /// <para>Two controls are "the same" when their references are identical (tier 1 — a perfect match

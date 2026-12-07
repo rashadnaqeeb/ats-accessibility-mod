@@ -1,4 +1,3 @@
-using System;
 using Eremite;
 using Eremite.Controller;
 using UnityEngine;
@@ -15,10 +14,6 @@ namespace ATSAccessibility.Map {
 	public sealed class HexCursor {
 		private Vector3Int _position;
 		private object _world; // the WorldController the position belongs to
-
-		/// <summary>Raised after the cursor has moved to another hex, before the hex is read aloud.
-		/// Listeners are dropped when the module reloads; subscribe at load.</summary>
-		public event Action<Vector3Int> Moved;
 
 		/// <summary>The cursor's hex. On first use on a world map it is the capital.</summary>
 		public Vector3Int Position {
@@ -77,25 +72,12 @@ namespace ATSAccessibility.Map {
 
 		private void Place(Vector3Int position) {
 			Ensure();
-			bool moved = position != _position;
 			_position = position;
 			// Not GetField: it throws for a hex the state has and the map has not built yet.
 			if (WorldMB.WorldMapService.FieldsMap.TryGetValue(position, out var field) && field != null)
 				HexMap.Camera.GoTo(field.transform.position);
-			if (!moved) return;
-			var listeners = Moved;
-			if (listeners == null) return;
-			foreach (Action<Vector3Int> listener in listeners.GetInvocationList()) {
-				try {
-					listener(position);
-				} catch (Exception e) {
-					Main.Log?.Error("[map] hex cursor listener threw: " + e);
-				}
-			}
 		}
 
 		private static void Speak(string text) => Tts.Speak(text, interrupt: true);
-
-		internal void ClearListeners() => Moved = null;
 	}
 }

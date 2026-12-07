@@ -17,11 +17,11 @@ namespace ATSAccessibility.Tests
         {
             ["scanner.here"] = "here",
             ["scanner.empty"] = "empty",
+            ["scanner.gone"] = "no longer there",
             ["scanner.count"] = "{index} of {total}",
             ["scanner.jump.no_return"] = "no jump to return from",
             ["scanner.search.results"] = "search results",
             ["scanner.search.no_match"] = "no match for {query}",
-            ["scanner.custom.none"] = "no custom category {number}",
             ["scanner.sub.all"] = "All",
             ["map.dir.n"] = "n",
             ["map.dir.ne"] = "ne",
@@ -99,8 +99,7 @@ namespace ATSAccessibility.Tests
         public List<ScanEntry> Entries = new List<ScanEntry>();
         public Func<IEnumerable<ScanEntry>> ScanOverride;
         public Func<ScanEntry, ScanPos?, bool> Validator = (entry, cursor) => true;
-        // The grouped-entry contract: the instance's own name when it has one.
-        public Func<ScanEntry, string> Formatter = entry => entry.InstanceName ?? entry.ItemName;
+        public Func<ScanEntry, string> Formatter = entry => entry.ItemName;
         public int ScanCount;
 
         public string Name => "stub";
@@ -175,7 +174,7 @@ namespace ATSAccessibility.Tests
                 .Sub("luxury", ScanLabel.Text("Luxury"))
                 .Sub("bonus", ScanLabel.Text("Bonus"));
             t.Add(new ScanCategoryDef("worked_tiles", ScanLabel.Text("Worked tiles")));
-            var yields = t.Add(new ScanCategoryDef("yields", ScanLabel.Text("Yields")) { Resort = true });
+            var yields = t.Add(new ScanCategoryDef("yields", ScanLabel.Text("Yields")));
             foreach (var y in new[] { "food", "production", "gold", "science", "culture", "faith" })
                 yields.Sub(y, ScanLabel.Text(y));
             t.Add(new ScanCategoryDef("special", ScanLabel.Text("Special")))
@@ -190,7 +189,7 @@ namespace ATSAccessibility.Tests
                 .Sub("landmasses", ScanLabel.Text("Landmasses"))
                 .Sub("oceans", ScanLabel.Text("Oceans"));
             t.Add(new ScanCategoryDef("waypoints", ScanLabel.Text("Waypoints")));
-            t.Add(new ScanCategoryDef("targets", ScanLabel.Text("Targets")) { AutoMove = true })
+            t.Add(new ScanCategoryDef("targets", ScanLabel.Text("Targets")))
                 .Sub("units", ScanLabel.Text("Units"))
                 .Sub("cities", ScanLabel.Text("Cities"));
             return t;
@@ -198,7 +197,7 @@ namespace ATSAccessibility.Tests
 
         /// <summary>The Lua T.mkEntry. The default key mirrors its "test:plotIndex:name".</summary>
         public static ScanEntry Entry(string category, string sub, string name, int x, int y, string key = null,
-            string itemKey = null, string instanceName = null, double sortKey = 0, IScanBackend backend = null)
+            IScanBackend backend = null)
             => new ScanEntry
             {
                 Position = new ScanPos(x, y),
@@ -206,10 +205,7 @@ namespace ATSAccessibility.Tests
                 Category = category,
                 Subcategory = sub,
                 ItemName = name,
-                ItemKey = itemKey,
-                InstanceName = instanceName,
                 Key = key ?? "test:" + x + "," + y + ":" + name,
-                SortKey = sortKey,
             };
 
         public static int CategoryIndex(ScanTaxonomy taxonomy, string key)
@@ -261,9 +257,8 @@ namespace ATSAccessibility.Tests
             set => Backend.Entries = value;
         }
 
-        public ScanEntry Entry(string category, string sub, string name, int x, int y, string key = null,
-            string itemKey = null, string instanceName = null, double sortKey = 0)
-            => ScannerTestKit.Entry(category, sub, name, x, y, key, itemKey, instanceName, sortKey, Backend);
+        public ScanEntry Entry(string category, string sub, string name, int x, int y, string key = null)
+            => ScannerTestKit.Entry(category, sub, name, x, y, key, Backend);
 
         public int CategoryIndex(string key) => ScannerTestKit.CategoryIndex(Taxonomy, key);
 

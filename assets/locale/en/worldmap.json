@@ -72,6 +72,7 @@
 	"_worldmap.embark.unknown_species": "Villagers of a caravan whose species the game does not show yet.",
 	"worldmap.embark.unknown_species": "{count} unknown species",
 	"worldmap.embark.points": "Embark points",
+	"worldmap.embark.bonus_limit": "No more than {count} bonuses",
 	"worldmap.embark.bonus_points": "Bonus points",
 	"worldmap.embark.cost": "{count} points",
 	"worldmap.embark.cost_one": "{count} point",
@@ -83,8 +84,6 @@
 	"worldmap.embark.no_caravan": "Pick a caravan first",
 	"worldmap.embark.over_budget": "Over budget by {count} points",
 	"worldmap.embark.over_budget_one": "Over budget by {count} point",
-
-	"worldmap.pick.clear": "Clear search",
 
 	"_worldmap.cycleend.ending": "The name of the stretch after the player ends a cycle, while the storm passes and the game makes a new world.",
 	"worldmap.cycleend.ending": "Cycle ending",

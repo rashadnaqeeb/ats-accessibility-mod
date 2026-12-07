@@ -8,14 +8,15 @@ namespace ATSAccessibility.Input {
 	internal static class CoreInput {
 		public static void Register() {
 			// ---- Global: always live ----
-			InputManager.Register("speech.reset", "common.bind.speech.reset", InputCategory.Global, Speech.SpeechManager.ResetToPrism)
+			InputManager.Register("speech.reset", "common.bind.speech.reset", InputCategory.Global, Speech.SpeechManager.ResetToAutomatic)
 				.AddBinding(Key.F9);
-			// Filled by the mod menu thread.
+			// Handled by ModRegistration.
 			InputManager.Register("mod.menu", "common.bind.mod.menu", InputCategory.Global)
 				.AddBinding(Key.M, ctrl: true);
-			// Filled by the help thread: lists the keys live right now.
+			// Handled by ModRegistration: lists the keys live right now. The character, wherever the
+			// keyboard layout has it.
 			InputManager.Register("help.keys", "common.bind.help.keys", InputCategory.Global)
-				.AddBinding(Key.F12);
+				.AddBinding(new CharBinding('?'));
 
 			// ---- UI: menu navigation, dispatched into the active navigator ----
 			InputManager.Register("ui.up", "common.bind.ui.up", InputCategory.UI).AddBinding(Key.UpArrow).Repeating();

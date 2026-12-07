@@ -1,27 +1,21 @@
 using System;
 using System.Collections.Generic;
 using ATSAccessibility.UI;
-using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
-using ATSAccessibility.UI.Tooltips;
-using Eremite;
-using Eremite.Model;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.Buildings {
 	/// <summary>
-	/// Small node helpers for the sections of a building panel: lines that stand on a
-	/// game object (a slot, a state) rather than on one control, and the wording of goods.
+	/// Small helpers for the sections of a building panel: lines that stand on a game object (a
+	/// slot, a state) rather than on one control, and the game's box around a list of slots.
 	/// </summary>
 	public static class BuildingNodes {
 		/// <summary>The identity of a node that stands for one part of a game object (a recipe's
 		/// priority line, a storage's good): focus follows the object. <paramref name="part"/>
 		/// tells the nodes of one object apart.
 		///
-		/// The object is inside the key, compared by reference, and the id carries no reference of
-		/// its own: the graph resolves a referenced id to the first node holding that reference,
-		/// so several nodes sharing one object as their reference would all collapse onto the
-		/// first of them.</summary>
+		/// The object is inside the key, compared by reference, so the node's identity is this
+		/// object and this part of it.</summary>
 		public static ControlId Id(object owner, string part) => ControlId.Structural(new PartKey(owner, part));
 
 		/// <summary>A read-only line that belongs to a game object (a slot, a model), read live.
@@ -34,14 +28,13 @@ namespace ATSAccessibility.Screens.Buildings {
 			return node;
 		}
 
-		/// <summary>A good's own name, without its amount.</summary>
-		public static string Name(Good good) {
-			var model = good.IsNone() ? null : MB.Settings.GetGood(good.name);
-			return model != null ? model.displayName.Text : null;
-		}
+		/// <summary>The object a part of the panel sits in. Null for no part.</summary>
+		public static Component Parent(Component part) => part != null ? part.transform.parent : null;
 
-		/// <summary>"3 Planks", with the good's own name.</summary>
-		public static string Amount(Good good) => GameData.Amount(good.amount, Name(good));
+		/// <summary>The game's box that holds a list of slots (it carries the header the section is
+		/// named by), for <see cref="SectionList.Add"/>'s last argument.</summary>
+		public static Component PanelOf<T>(IList<T> slots) where T : Component
+			=> slots == null || slots.Count == 0 ? null : Parent(Parent(slots[0]));
 
 		/// <summary>"label: value". Null when the value is empty.</summary>
 		public static string Fact(string label, string value)

@@ -133,7 +133,7 @@ namespace ATSAccessibility.Map.Tools {
 		// The panel greys out the icon of a building that is not unlocked.
 		private static bool Dimmed(BuildingSlot slot) => slot.icon != null && slot.icon.material == MB.Prefabs.UIGreyscaleMaterial;
 
-		/// <summary>A building's live name from its id, as the game keeps a villager's workplace. Null for none.</summary>
+		/// <summary>The live building with an id, which is how the game keeps a villager's workplace. Null for none.</summary>
 		public static Building BuildingOf(int id) {
 			if (id <= 0) return null;
 			return GameMB.BuildingsService.Buildings.TryGetValue(id, out var building) && building != null ? building : null;

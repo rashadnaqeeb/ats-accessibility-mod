@@ -3,6 +3,7 @@ using Eremite;
 using Eremite.Controller;
 using Eremite.Model;
 using Eremite.Model.Meta;
+using static ATSAccessibility.UI.Tooltips.Renderers.EffectLinks;
 
 namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>The player's progress outside a settlement (citadel upgrades, deeds, the
@@ -67,18 +68,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				case BuildingMetaRewardModel r: Add(things, r.building); break;
 				case EssentialRacialBuildingMetaRewardModel r: Add(things, r.building); Add(things, r.race); break;
 				case EssentialBuildingMetaRewardModel r: Add(things, r.building); break;
-				case HouseUpgradesUnlockMetaRewardModel r:
-					if (r.houses != null)
-						foreach (var house in r.houses) Add(things, house);
-					break;
+				case HouseUpgradesUnlockMetaRewardModel r: AddAll(things, r.houses); break;
 
 				// Effects.
 				case EffectMetaRewardModel r: Add(things, r.effect); break;
 				case EmbarkEffectMetaRewardModel r: Add(things, r.effect); break;
 
 				// Goods. An embark bonus and a caravan good are an amount of the good.
-				case EmbarkGoodMetaRewardModel r: Add(things, r.good); break;
-				case CaravanGoodMetaRewardModel r: Add(things, r.good); break;
+				case EmbarkGoodMetaRewardModel r: AddAmount(things, r.good); break;
+				case CaravanGoodMetaRewardModel r: AddAmount(things, r.good); break;
 				case CurrencyMetaRewardModel r:
 					if (r.currency != null && r.currency.currency != null) Add(things, r.currency.currency.good);
 					break;
@@ -94,13 +92,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return things;
 		}
 
-		private static void Add(List<object> things, UnityEngine.Object model) {
-			if (model == null || things.Contains(model)) return;
-			things.Add(model);
-		}
-
 		// A good with its amount, so the line says how much.
-		private static void Add(List<object> things, GoodRef good) {
+		private static void AddAmount(List<object> things, GoodRef good) {
 			if (good == null || good.good == null) return;
 			things.Add(good.amount > 0 ? (object)good : good.good);
 		}

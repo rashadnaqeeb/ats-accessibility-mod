@@ -15,8 +15,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// lasts half a second at most, so a module reload has nothing to undo.
 	/// </summary>
 	internal static class HudPress {
-		// How long to wait for the control before giving up: the game refused to open the part
-		// (the tutorial locks some), and the first click has already said so with its sound.
+		// How long to wait for the control before giving up and saying "Unavailable": the game did
+		// not open the part.
 		private const int MaxFrames = 30;
 
 		/// <summary>Click <paramref name="control"/> once the game shows it, at the earliest next
@@ -34,6 +34,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (!Press.Left(found)) ControlNodes.Refuse();
 				yield break;
 			}
+			ControlNodes.Refuse();
 		}
 	}
 }

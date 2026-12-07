@@ -4,9 +4,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 	internal static class WorldMapRegistration {
 		public static void RegisterScreens() {
 			Map.HexMap.RegisterScreens();
-			var screen = new WorldMapScreen();
-			Map.HexMap.Screen = screen;
-			ScreenManager.Register(screen);
+			ScreenManager.Register(new WorldMapScreen());
 
 			// The HUD's Tab stops, in order. Each declares the game's live HUD views afresh on every
 			// render; "waiting", "goals" and "effects" are absent while they have nothing.

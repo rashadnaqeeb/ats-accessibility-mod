@@ -18,7 +18,7 @@ Every spoken event is kept, the last 200, each with the place it happened at whe
 - Alt+Up: the previous event. After new events the first press reads the newest.
 - Alt+Down: the next event.
 - Alt+Left and Alt+Right: the previous and next review buffer. The event history is the only one so far; switching to it says "Events" and its newest line.
-- Alt+Home or Alt+Equals, on the settlement map: move the map cursor to the place of the event the history is on. The scanner's Backspace brings the cursor back. An event with no place says "No location".
+- Alt+Home, on the settlement map: move the map cursor to the place of the event the history is on. Before the player has stepped back to the newest events, it goes to the newest event that has a place. The scanner's Backspace brings the cursor back. An event with no place says "No location".
 
 The Alt+arrow keys work everywhere, under popups too. A news item or an alert with a longer description has it after the line in the history; it is not spoken when the event happens.
 
@@ -30,10 +30,10 @@ Settlement, by settings group:
 - Villagers: newcomers waiting; villager lost (died, left, exiled, with the game's reason); villagers arrived (off).
 - Orders: order available; completed; failed.
 - Trade: trader arrived (extra traders too); trader departed; port expedition departed.
-- Glades: glade revealed (danger and the glade events in it); glade event resolved; glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
-- Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; sacrifice stopped for lack of the good; production building idle.
+- Glades: glade revealed, one line for the glades a tree or an effect opens together: the danger, then what came into view in the game's names, grouped with counts, "3 Clay Deposits" (glade events worst first, buildings (not a ruin's roads, farm fields and decorations, which only the details page lists), then deposits, ore, springs, ponds, fertile soil, and what the glade granted in the game's own news of it). A second setting under it gives the short line: the danger and the glade events only; glade event resolved; glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
+- Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; a pick waiting at the Forsaken Altar during the storm; sacrifice stopped for lack of the good; production building idle.
 - Threats: hostility level; impatience (each whole point); Sealed Forest plague; blight cyst spawned (off).
-- Progress: reputation; blueprint available; cornerstone available; new good discovered.
+- Progress: reputation; blueprint available; cornerstone available.
 - The game's alerts and news: the two lists on the game's HUD, passed through.
 
 World map: a new cycle; the cycle's calendar changing; after a won Queen's Hand trial, the game's banner telling the player to enter the Citadel. Both say the world map's own cycle line (`WorldReadouts.Cycle()`).
@@ -67,7 +67,11 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - `e.Defer(action)`: run once on the next frame, when the game has finished what it was doing.
 - `e.Say(text, place, detail)`: announce. It answers the line while it waits to be spoken, or null when it was dropped. `text` is already localized: the game's text, or `Loc.T` of your string. `place` is a `Vector2Int` field the history can jump to. `detail` goes to the history only.
 - `e.Keep(...)` keeps a line without speaking it; `e.SayUnkept(text)` speaks without keeping; `e.SayAs(otherEvent, ...)` speaks under another event's switch.
-- `e.Starting` is true in the first two seconds, when `Say` is silent. Pass `evenAtStart: true` only for something the player must hear even then.
+- Several of a thing the game names only in the singular: `Plurals.Name(kind, model, name, count)` (`src/Localization`), "3 Clay Deposits" from `plurals.json`, else "Clay Deposit x3". A counted string of your own is a plural entry, said with `Plurals.Text(key, count, args)`. See `docs/strings.md`, "Plural forms".
+- A glade's contents, in the game's names and its tooltip's order: `UI.Tooltips.GladeContents.Of(glades)`. The reveal event, the fogged tile, the scanner and the details page all use it.
+- A further setting of an event, beside its switch: `EventSettings.AddOption(def, setting)`.
+- `GameFeeds.ClaimThisFrame()` makes everything the game publishes in this frame part of your line; `GameFeeds.TakeClaimed(texts)` collects it (see `GladeReveal`).
+- `e.Starting` is true in the first two seconds, when `Say` is silent.
 
 ### Rules
 

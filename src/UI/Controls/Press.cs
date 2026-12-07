@@ -5,6 +5,10 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 namespace ATSAccessibility.UI.Controls {
+	/// <summary>The game's three click modifiers, by the names of its input actions. The keys are
+	/// the player's to rebind: by default More is Shift, Control is Ctrl, Alternative is Alt.</summary>
+	public enum ClickModifier { None, More, Control, Alternative }
+
 	/// <summary>
 	/// Presses the game's live controls with a real pointer click sent through Unity's event
 	/// system, so the control's own handlers run: its listeners, its click and failed-click
@@ -23,10 +27,6 @@ namespace ATSAccessibility.UI.Controls {
 	/// <see cref="Left"/> and <see cref="Right"/> answer whether the control could be used, so the
 	/// caller can speak the refusal when it could not.
 	/// </summary>
-	/// <summary>The game's three click modifiers, by the names of its input actions. The keys are
-	/// the player's to rebind: by default More is Shift, Control is Ctrl, Alternative is Alt.</summary>
-	public enum ClickModifier { None, More, Control, Alternative }
-
 	public static class Press {
 		/// <summary>Left click. False when the control could not be used (see <see cref="CanPress"/>).</summary>
 		public static bool Left(Component control) => Click(control, PointerEventData.InputButton.Left);
@@ -49,6 +49,10 @@ namespace ATSAccessibility.UI.Controls {
 
 		private static ClickModifier _modifier;
 
+		/// <summary>True for the length of a click sent with a modifier. The game's modifiers are
+		/// then answered from <see cref="Simulates"/> alone, whatever keys are really held.</summary>
+		public static bool SendingModified => _modifier != ClickModifier.None;
+
 		/// <summary>Whether the game's modifier action with this name counts as held right now
 		/// because the mod is sending a modified click.</summary>
 		public static bool Simulates(string actionName) {
@@ -63,9 +67,6 @@ namespace ATSAccessibility.UI.Controls {
 		/// <summary>Right click, for controls that have one (MultiButton).</summary>
 		public static bool Right(Component control) => Click(control, PointerEventData.InputButton.Right);
 
-		/// <summary>Middle click, for the few MultiButtons that have one.</summary>
-		public static bool Middle(Component control) => Click(control, PointerEventData.InputButton.Middle);
-
 		/// <summary>Whether a click would do the control's job now: it exists, is shown and enabled,
 		/// nothing above it blocks it, and its own gate is open (Unity's interactable chain, a
 		/// ButtonAdv's <c>CanInteract</c>).</summary>
@@ -76,6 +77,12 @@ namespace ATSAccessibility.UI.Controls {
 			if (selectable is ButtonAdv inner) return inner.CanInteract;
 			return selectable == null || selectable.IsInteractable();
 		}
+
+		/// <summary>The enabled state a node over this control says: it can be used, or the game is
+		/// not showing it at all. A control the game has just hidden is going away with the next
+		/// render and must not be read as "disabled" until then. Use this, not <see cref="CanPress"/>,
+		/// for a node's enabled part.</summary>
+		public static bool Usable(Component control) => !GraphBuilderControls.Shown(control) || CanPress(control);
 
 		/// <summary>Whether Unity would deliver a click to the control at all: it exists, its object
 		/// is shown, the component is enabled (some views disable the Button component instead of
@@ -165,9 +172,6 @@ namespace ATSAccessibility.UI.Controls {
 		private static ChargedButton _held;
 		private static PointerEventData _heldPointer;
 		private static bool _heldUntilDone;
-
-		/// <summary>True while a hold started by <see cref="Hold"/> is charging.</summary>
-		public static bool Holding => _held != null;
 
 		/// <summary>Start holding a ChargedButton (a button the game makes the player hold down,
 		/// about a second, before it acts). The pointer goes down now and stays down while the

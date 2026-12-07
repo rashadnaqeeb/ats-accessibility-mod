@@ -164,7 +164,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		/// <summary>"Concerns: A, B", each a link. Nothing when there is nothing to name.</summary>
 		public static void Concerns(List<object> things, DetailsDoc doc) =>
-			doc.List(Loc.T("tooltips.effect.concerns"), things, EffectLinks.NameOf);
+			doc.List(Loc.T("tooltips.effect.concerns"), things);
 	}
 
 	/// <summary>A building perk (an upgrade, a rainpunk engine level), from a

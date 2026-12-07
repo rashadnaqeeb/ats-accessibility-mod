@@ -80,7 +80,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var buildings = GameData.Settings?.Buildings;
 			if (buildings == null) return;
 			foreach (BuildingModel maker in buildings) {
-				if (maker == null || !maker.isActive || maker is RelicModel) continue;
+				if (maker == null || !maker.isActive || maker is RelicModel || !maker.HasAccessTo()) continue;
 				if (!Recipes.Has(maker, thing)) continue;
 				doc.Line(Loc.T("tooltips.recipe.in_building", new { building = maker.displayName.Text }), maker);
 			}
@@ -115,8 +115,12 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		private static void Times(object thing, Building building, DetailsDoc doc) {
 			if (thing is FarmRecipeModel farm) {
-				doc.Fact(Loc.T("tooltips.recipe.planting_time"), GameData.MinSec(farm.plantingTime));
-				doc.Fact(Loc.T("tooltips.recipe.harvest_time"), GameData.MinSec(farm.harvestTime));
+				// A live farm's slot divides both by the farm's own rates.
+				var live = building as Farm;
+				doc.Fact(Loc.T("tooltips.recipe.planting_time"),
+					GameData.MinSec(live != null ? farm.plantingTime / live.GetPlantingRate() : farm.plantingTime));
+				doc.Fact(Loc.T("tooltips.recipe.harvest_time"),
+					GameData.MinSec(live != null ? farm.harvestTime / live.GetHarvestingRate() : farm.harvestTime));
 				return;
 			}
 			float time;

@@ -43,6 +43,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Text(model.Description);
 
 			if (underConstruction) Construction(building, doc);
+			else if (live && settled) Standing(building, doc);
 			if (live && building.BuildingState.isSleeping) doc.Line(Loc.T("tooltips.building.paused"));
 
 			if (model.category != null)
@@ -97,6 +98,41 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (Good good in GameMB.ConstructionService.GetConstructionCostFor(building.BuildingModel))
 				doc.Line(Loc.T("tooltips.building.delivered", new {
 					delivered = state.deliveredGoods.GetAmount(good.name), good = Details.NameOf(good) }), good);
+			MapObjectText.Priority(doc, state.constructionPriority);
+		}
+
+		// What a sighted player sees on the map of a building that has no text for it: the way a
+		// guidepost points, the crop on a field. And the ore a mine stands on with the charges it
+		// can reach, which its panel shows recipe by recipe.
+		private static void Standing(Building building, DetailsDoc doc) {
+			switch (building) {
+				case Decoration post when post.view is SealGuidepostView view && GameMB.GameSealService.IsSealedBiome():
+					// As the view turns the post, clockwise from north.
+					Vector3 way = view.GetCenter(view.GetTargetField()) - view.Position;
+					int degrees = Mathf.RoundToInt(Mathf.Atan2(way.x, way.z) * Mathf.Rad2Deg);
+					doc.Line(Loc.T("tooltips.building.pointing", new { degrees = (degrees + 360) % 360 }));
+					break;
+				case Farmfield field:
+					if (field.IsSeeded()) doc.Line(Loc.T("tooltips.building.seeded", new { crop = GameData.Settings.GetGood(field.state.plant.good.name).displayName.Text }), field.state.plant.good);
+					else doc.Line(Loc.T(field.IsPlowed() ? "tooltips.building.plowed" : "tooltips.building.empty_field"));
+					break;
+				case Mine mine:
+					Ores(mine, doc);
+					break;
+			}
+		}
+
+		private static void Ores(Mine mine, DetailsDoc doc) {
+			// One ore object per tile under the mine: added up by kind.
+			var sums = new Dictionary<OreModel, Vector2Int>();
+			foreach (var ore in mine.GetOreUnderMine()) {
+				if (ore == null) continue;
+				sums.TryGetValue(ore.Model, out Vector2Int sum);
+				sums[ore.Model] = sum + new Vector2Int(ore.GetAvailableChargesFor(mine), ore.GetMaxChargesFor(mine));
+			}
+			foreach (var ore in sums)
+				doc.Line(Loc.T("tooltips.building.mine_ore", new {
+					ore = ore.Key.displayName.Text, charges = ore.Value.x, max = ore.Value.y }), ore.Key);
 		}
 
 		// The cost as the build tooltip shows it, each good against the amount in storage. Outside
@@ -281,7 +317,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					string name = perk.DisplayName;
 					if (upgraded != null && upgraded.IsUpgraded(level, option))
 						name = Loc.T("tooltips.building.perk_bought", new { perk = name });
-					string description = perk.GetDescription(building);
+					string description = EffectFacts.Try(() => perk.GetDescription(building));
 					// The footnote of the perk's tooltip, joined as the game joins one to a
 					// description where it has a single text for both (RewardPickSlot).
 					string footnote = EffectFacts.Try(perk.GetTooltipFootnote);

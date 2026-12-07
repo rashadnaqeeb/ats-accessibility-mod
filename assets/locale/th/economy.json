@@ -5,6 +5,8 @@
   "economy.blackmarket.deal.bad": "ดีลแย่",
   "economy.blackmarket.bought_credit": "ซื้อ {good} แบบเครดิตแล้ว",
   "economy.blackmarket.rerolled": "สุ่มใหม่แล้ว {offers}",
+  "economy.altar.next": "เปิดใช้งานครั้งถัดไปเมื่อชื่อเสียง {reputation}",
+  "economy.altar.none": "ไม่มีการเปิดใช้งานเหลือในรอบนี้",
   "economy.altar.skipped": "ข้ามแล้ว",
   "economy.forge.name": "ชื่อ",
   "economy.forge.random_name": "สุ่มชื่อ",

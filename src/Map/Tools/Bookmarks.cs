@@ -5,34 +5,33 @@ using UnityEngine.InputSystem;
 
 namespace ATSAccessibility.Map.Tools {
 	/// <summary>
-	/// Places the player marks on the settlement map to come back to: a quick one on B, and nine
-	/// numbered ones. They are the player's own notes and belong to one loaded settlement.
+	/// Places the player marks on the settlement map to come back to: a quick one on B, and ten
+	/// numbered ones, 0 to 9. They are the player's own notes and belong to one loaded settlement.
 	///
 	/// A jump goes through the scanner, so the scanner's Backspace returns from it.
 	/// </summary>
 	internal static class Bookmarks {
-		private const int Slots = 9;
+		private const int Slots = 10; // 0 to 9
 
 		private static object _settlement; // the settlement the marks belong to
+		private static readonly Vector2Int?[] _numbered = new Vector2Int?[Slots];
 		private static Vector2Int? _quick;
-		private static readonly Vector2Int?[] _numbered = new Vector2Int?[Slots + 1];
 
 		public static void RegisterInput() {
 			Reset();
 			var keys = SettlementMap.Keys;
-			keys.Register("settlement.tools.bookmark.set", "maptools.bind.bookmark.set", () => Set(0)).AddBinding(Key.B, shift: true);
-			keys.Register("settlement.tools.bookmark.jump", "maptools.bind.bookmark.jump", () => Jump(0)).AddBinding(Key.B);
-			keys.Register("settlement.tools.bookmark.way", "maptools.bind.bookmark.way", () => SayWay(0)).AddBinding(Key.B, alt: true);
-			// 1 to 9. Shift+0 is the scanner's.
-			for (int i = 1; i <= Slots; i++) {
+			keys.Register("settlement.tools.bookmark.set", "maptools.bind.bookmark.set", () => Set(Quick)).AddBinding(Key.B, shift: true);
+			keys.Register("settlement.tools.bookmark.jump", "maptools.bind.bookmark.jump", () => Jump(Quick)).AddBinding(Key.B);
+			keys.Register("settlement.tools.bookmark.way", "maptools.bind.bookmark.way", () => SayWay(Quick)).AddBinding(Key.B, alt: true);
+			for (int i = 0; i < Slots; i++) {
 				int slot = i;
-				var digit = Key.Digit1 + (i - 1);
+				var digit = i == 0 ? Key.Digit0 : Key.Digit1 + (i - 1);
 				keys.Register("settlement.tools.bookmark" + i + ".set", "maptools.bind.bookmark.setNumbered", () => Set(slot))
-					.AddBinding(digit, ctrl: true).Grouped("bookmarks");
+					.AddBinding(digit, ctrl: true);
 				keys.Register("settlement.tools.bookmark" + i + ".jump", "maptools.bind.bookmark.jumpNumbered", () => Jump(slot))
-					.AddBinding(digit, shift: true).Grouped("bookmarks");
+					.AddBinding(digit, shift: true);
 				keys.Register("settlement.tools.bookmark" + i + ".way", "maptools.bind.bookmark.wayNumbered", () => SayWay(slot))
-					.AddBinding(digit, alt: true).Grouped("bookmarks");
+					.AddBinding(digit, alt: true);
 			}
 		}
 
@@ -57,13 +56,16 @@ namespace ATSAccessibility.Map.Tools {
 			return true;
 		}
 
-		private static Vector2Int? Get(int slot) => slot == 0 ? _quick : _numbered[slot];
+		// The quick bookmark's slot number, apart from the numbered ones, 0 to 9.
+		private const int Quick = -1;
+
+		private static Vector2Int? Get(int slot) => slot == Quick ? _quick : _numbered[slot];
 
 		private static void Set(int slot) {
 			if (!Ready()) return;
 			var position = SettlementMap.Cursor.Position;
-			if (slot == 0) _quick = position; else _numbered[slot] = position;
-			MapToolsRegistration.Say(slot == 0 ? Loc.T("maptools.bookmark.set") : Loc.T("maptools.bookmark.setNumbered", new { slot }));
+			if (slot == Quick) _quick = position; else _numbered[slot] = position;
+			MapToolsRegistration.Say(slot == Quick ? Loc.T("maptools.bookmark.set") : Loc.T("maptools.bookmark.setNumbered", new { slot }));
 		}
 
 		private static bool Have(int slot, out Vector2Int position) {
@@ -71,7 +73,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (!Ready()) return false;
 			var mark = Get(slot);
 			if (mark == null) {
-				MapToolsRegistration.Say(slot == 0 ? Loc.T("maptools.bookmark.none") : Loc.T("maptools.bookmark.noneNumbered", new { slot }));
+				MapToolsRegistration.Say(slot == Quick ? Loc.T("maptools.bookmark.none") : Loc.T("maptools.bookmark.noneNumbered", new { slot }));
 				return false;
 			}
 			position = mark.Value;

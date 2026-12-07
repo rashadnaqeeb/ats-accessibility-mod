@@ -11,8 +11,7 @@ namespace ATSAccessibility.UI.Graph
     /// radio button, selected", recursing as deep as the hierarchy goes. Sibling moves share the whole
     /// prefix and read just the control; ascends likewise; and descending from a group onto its own child
     /// re-announces nothing but the child — the group is on the child's chain AND is the from-node, so the
-    /// prefix swallows it. This is the original retained-path diff, reconstructed per render from parent
-    /// pointers.
+    /// prefix swallows it. The paths are rebuilt on every render from the parent pointers.
     /// </summary>
     public static class GraphAnnouncer
     {
@@ -156,12 +155,16 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>A node's own readout: its effective announcement parts, resolved live, non-empty ones
         /// joined — plus, for an expandable group, its expanded/collapsed state word. The first part is
         /// the control's label, so path dedupe's prefix check applies.</summary>
-        public static string LeafText(GraphNode node)
+        public static string LeafText(GraphNode node) => LeafText(node, null);
+
+        /// <summary>The node's own readout without the parts of one kind (null = all parts).</summary>
+        public static string LeafText(GraphNode node, string withoutKind)
         {
             var anns = EffectiveAnnouncements(node);
             var sb = new StringBuilder();
             for (int i = 0; i < anns.Count; i++)
             {
+                if (withoutKind != null && anns[i] != null && anns[i].Kind == withoutKind) continue;
                 string t = PartText(anns[i]);
                 if (string.IsNullOrEmpty(t)) continue;
                 if (sb.Length > 0) sb.Append(", ");
@@ -177,10 +180,10 @@ namespace ATSAccessibility.UI.Graph
                 }
             }
 
-            // The auto-stamped sibling position, unless the node carries its own (an explicit
-            // position-kind part, or the adapter's composed message). Honors the user's per-kind setting.
+            // The auto-stamped sibling position, unless the node carries its own position-kind part.
+            // Honors the user's per-kind setting.
             if (node != null && node.PositionCount > 1 && PositionText != null
-                && !node.Vtable.SpeaksOwnPosition && !HasKind(node.Vtable.Announcements, AnnouncementKinds.Position)
+                && !HasKind(node.Vtable.Announcements, AnnouncementKinds.Position)
                 && (PartFilter == null || PartFilter(node.Vtable.ControlType, AutoPositionProbe)))
             {
                 var pos = PositionText(node.PositionIndex, node.PositionCount);
@@ -234,7 +237,7 @@ namespace ATSAccessibility.UI.Graph
         // (a control's readout leads with its label: "Game difficulty, menu button").
         private static bool DuplicatesNext(string label, string next)
         {
-            if (!next.StartsWith(label)) return false;
+            if (!next.StartsWith(label, StringComparison.Ordinal)) return false;
             return next.Length == label.Length || next[label.Length] == ',';
         }
     }
