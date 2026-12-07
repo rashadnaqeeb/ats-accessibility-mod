@@ -1,1 +1,35 @@
-{}
+{
+	"guidance.wiki.title": "Encyclopedia",
+	"_guidance.wiki.search": "The name of the encyclopedia's search field. {category} is the category being searched, such as \"Buildings\".",
+	"guidance.wiki.search": "Search {category}",
+	"_guidance.wiki.count": "How many entries the encyclopedia's open category lists, spoken after a search.",
+	"guidance.wiki.count": "{count} entries",
+	"_guidance.wiki.filter": "The name of the dropdown that narrows the encyclopedia's entries (by building category, rarity or danger).",
+	"guidance.wiki.filter": "Filter",
+	"guidance.wiki.clear": "Clear search",
+	"_guidance.wiki.empty": "Read in place of the entries when a search or filter leaves the encyclopedia's category with none.",
+	"guidance.wiki.empty": "No entries",
+
+	"_guidance.tutorial.with_hint": "A tutorial text of the game's ({text}, a full sentence or more) followed by the mod's own sentence saying how to do it with the keyboard ({hint}).",
+	"guidance.tutorial.with_hint": "{text} {hint}",
+	"_guidance.tutorial.continue": "The button of the tutorial's text bubble, when the game gives it no name.",
+	"guidance.tutorial.continue": "Continue",
+	"_guidance.tutorial.wait": "Answer to Enter pressed before the game has finished showing a tutorial text, or before the next one has appeared; only then can the tutorial go on.",
+	"guidance.tutorial.wait": "Wait, the tutorial is not ready",
+	"_guidance.tutorial.none": "Answer to the key that repeats the tutorial's instruction, when the tutorial shows none.",
+	"guidance.tutorial.none": "No tutorial instruction",
+	"_guidance.tutorial.hint": "The hints follow a tutorial text of the game's that asks for the mouse or points at a place on screen. Each says how the same is done with the mod's keys.",
+	"guidance.tutorial.hint.camera": "With the keyboard: move the map cursor with the arrow keys.",
+	"guidance.tutorial.hint.blueprint": "With the keyboard: press Tab until Waiting for you, then Enter on Blueprints.",
+	"guidance.tutorial.hint.time": "With the keyboard: press Alt+Space, or Space on the map.",
+	"guidance.tutorial.hint.build": "With the keyboard: after this message, press Tab for Build, type the building's name and press Enter, then choose a place with the arrow keys and press Enter.",
+	"guidance.tutorial.hint.engines": "With the keyboard: the workshop's panel is open. Press Tab until Rain Engine, then Enter on Connect pipes.",
+	"guidance.tutorial.hint.capital": "With the keyboard: press Tab until Windows, then Enter on Smoldering City.",
+	"guidance.tutorial.hint.cycle": "With the keyboard: press Tab until Cycle, then Enter on End cycle.",
+	"guidance.tutorial.hint.embark": "With the keyboard: move over the map with Q, W, E, Z, X and C and press Enter on a tile in range. H says whether the tile can be embarked on.",
+
+	"_guidance.intro.title": "Spoken when the intro cutscene starts. Holding Escape is how the game skips it.",
+	"guidance.intro.title": "Intro. Hold Escape to skip.",
+
+	"guidance.bind.tutorial.repeat": "Repeat the tutorial's instruction"
+}
