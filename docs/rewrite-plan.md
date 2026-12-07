@@ -317,3 +317,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - E1 5f6118e merged, E1 settled.
 - M1 86e9c6c merged (window sounds, key help on the typed question mark; passed by T1), M1 settled. D1: on a German keyboard Shift+Minus on the main keys opens help instead of lowering priorities; Shift+Numpad Minus still does.
 - R1's parity fixes merged at e8ff499 (passed by T1). Its second step is in testing. Ctrl+E's summary will say how many years are left, and focus must not land on End The Cycle by itself.
+- Owner, 2026-12-08: the translations are ours to do (L1), all 10 languages. Start L1 as soon as R1's second step and R2 are merged, alongside R3's play-through; strings the fix round changes are retranslated at the end. L1 needs a way to flag a translation whose English has changed since.
