@@ -16,7 +16,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - SaveIOErrorPopup: K1, untested
 - OrderPickPopup: S4, done
 - OrdersPopup: S4, done
-- ResolvePopup: S5, open
+- ResolvePopup: dead in the game (no object of the class in the scene or in resources, checked live by T1), no screen
 - GameResultPopup: S4, done
 - RewardsPackPopup: S4, done
 - TradeRoutesPopup: S5, open
