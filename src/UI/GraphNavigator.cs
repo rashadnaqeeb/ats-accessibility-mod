@@ -65,7 +65,10 @@ namespace ATSAccessibility.UI {
 			bool same = ReferenceEquals(screen, Screen);
 			// Leaving a screen that stays alive: remember what was last read on it, so that coming
 			// back to the same control reads that control alone and not its whole path again.
-			if (!same && Screen != null && _lastSpokenKey != null && _states.ContainsKey(Screen)) _spokenOn[Screen] = _lastSpokenKey;
+			if (!same && Screen != null && _lastSpokenKey != null && _states.ContainsKey(Screen)) {
+				_spokenOn[Screen] = _lastSpokenKey;
+				if (_pressedHere != null) _pressedOn[Screen] = _pressedHere; else _pressedOn.Remove(Screen);
+			}
 			Screen = screen;
 			ClearSearch(announce: false);
 			if (!same) {
@@ -82,7 +85,12 @@ namespace ATSAccessibility.UI {
 				_lastSpokenKey = null;
 				_lastSpokenNode = null;
 				_returnKey = null;
-				if (screen != null) _spokenOn.TryGetValue(screen, out _returnKey);
+				_returnPressed = null;
+				_pressedHere = null;
+				if (screen != null) {
+					_spokenOn.TryGetValue(screen, out _returnKey);
+					_pressedOn.TryGetValue(screen, out _returnPressed);
+				}
 				_pendingFocus = null;
 				_pendingStop = null;
 				_live.Rebaseline();
@@ -100,12 +108,21 @@ namespace ATSAccessibility.UI {
 			if (screen == null) return;
 			_states.Remove(screen);
 			_spokenOn.Remove(screen);
+			_pressedOn.Remove(screen);
 		}
 
 		// Per live screen, the control last read on it before focus went to another screen; and, for
 		// the screen just attached, that control (null when the screen is new).
 		private readonly Dictionary<Screens.Screen, ControlId> _spokenOn = new Dictionary<Screens.Screen, ControlId>();
 		private ControlId _returnKey;
+
+		// The control last pressed on the focused screen; per live screen, the one pressed before
+		// focus went elsewhere; and for the screen just attached, that control. A button the player
+		// pressed to open something over the screen, which the game greyed out meanwhile, is read on
+		// return without "disabled": that is the press's own doing.
+		private ControlId _pressedHere;
+		private readonly Dictionary<Screens.Screen, ControlId> _pressedOn = new Dictionary<Screens.Screen, ControlId>();
+		private ControlId _returnPressed;
 
 		public override void FocusNode(ControlId id, bool announce = true) {
 			if (id == null) return;
@@ -230,7 +247,11 @@ namespace ATSAccessibility.UI {
 				// Focus back on the control it left (a child screen or a popup over this screen
 				// closed): that control alone. Its list, group and tab were read on the way in.
 				bool returned = _lastSpokenNode == null && _returnKey != null && _returnKey.Equals(node.Id);
-				if (FocusMode.Active) Speak(returned ? GraphAnnouncer.LeafText(node) : ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				bool pressedIt = returned && _returnPressed != null && _returnPressed.Equals(node.Id);
+				if (FocusMode.Active) Speak(returned
+					? GraphAnnouncer.LeafText(node, pressedIt ? AnnouncementKinds.Enabled : null)
+					: ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				if (pressedIt) _live.Activated(node.Id, UnityEngine.Time.unscaledTime); // nor right after it
 				_returnKey = null;
 				_lastSpokenKey = node.Id;
 				_lastSpokenNode = node;
@@ -511,6 +532,7 @@ namespace ATSAccessibility.UI {
 			var node = _graph.CurrentNode;
 			if (node?.Vtable.OnActivate == null) return false;
 			_live.Activated(node.Id, UnityEngine.Time.unscaledTime); // a button disabling itself stays silent
+			_pressedHere = node.Id;
 			_graph.Activate();
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
