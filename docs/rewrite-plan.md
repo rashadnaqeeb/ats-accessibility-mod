@@ -277,3 +277,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - E1 merged at 0a8a376: one line per moment, new-cycle event, Queen's Hand trial banner. T1's retest queued; the banner is in W2's won-trial test. Settle E1 after the retest.
 - K1 merged at a943f65 (two regressions from d0a53ca fixed; T1 recheck queued).
 - K3 c0d3ba2 merged (an emptied HUD gives the keyboard back to the map, passed by T1) and K3 settled. "glade-small" is not a raw key: it is the old mod's own wording, kept.
+- E1 013fdd5 merged; its earlier fixes and the new-cycle event passed T1. One short retest queued (368992a), then settle.
