@@ -90,4 +90,5 @@ All public and static, in `src/Screens/Buildings/`:
 ## What the panel does not have
 
 - Destroying a building is not in the panel: the game does it from the map (its removal tool).
-- Move presses the panel's own button, which starts the game's moving mode on the map.
+- Move presses the panel's own button, which starts the game's moving mode on the map. The game leaves the panel open meanwhile, so the screen stands aside while `ModeService.BuildingMovingMode` is on and the map has the keyboard; it comes back when the move ends. The map's own move mode (S2) has to take the game's mode up from there.
+- "Build Farm Field" on a farm presses the panel's slot, which asks the game to start placing a field. The map's placement mode (S2) has to take that up too.
