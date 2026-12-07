@@ -72,6 +72,14 @@ namespace ATSAccessibility {
 
 		public static void Toggle() => Set(!Active);
 
+		/// <summary>Turn focus mode off and forget that patching ever failed, so the next Set(true)
+		/// tries again (module unload; a rollback reloads this same assembly).</summary>
+		public static void Reset() {
+			Set(false);
+			_patchFailed = false;
+			_swallowFailed = false;
+		}
+
 		public static void Set(bool on) {
 			if (on == Active) return;
 			_latchFrame = -1;

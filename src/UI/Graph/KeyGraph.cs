@@ -174,7 +174,11 @@ namespace ATSAccessibility.UI.Graph
             }
 
             state.CurKey = resolved;
-            RememberStop(render, state, resolved);
+            // A first seat (nothing was focused: the HUD entered from the map) must not overwrite
+            // what its stop remembers, or Tab into that stop would never land on the place it left.
+            var seated = render.NodeAt(resolved);
+            if (old != null || seated?.StopKey == null || !state.StopMemory.ContainsKey(seated.StopKey))
+                RememberStop(render, state, resolved);
             RememberColumn(render, state, resolved);
             RememberLandGroup(render, state, resolved);
             state.KeyOrder = ComputeOrder(render);

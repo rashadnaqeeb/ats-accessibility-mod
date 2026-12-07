@@ -238,7 +238,7 @@ namespace ATSAccessibility.UI.Graph
         // (a control's readout leads with its label: "Game difficulty, menu button").
         private static bool DuplicatesNext(string label, string next)
         {
-            if (!next.StartsWith(label)) return false;
+            if (!next.StartsWith(label, StringComparison.Ordinal)) return false;
             return next.Length == label.Length || next[label.Length] == ',';
         }
     }

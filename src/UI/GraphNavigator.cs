@@ -162,14 +162,31 @@ namespace ATSAccessibility.UI {
 
 		// Screens declare fresh from live game state on every render (immediate mode). A build that
 		// throws gives no render: the screen reads as empty until its build succeeds again.
+		// A build that throws gives nothing for a moment (a view caught half filled in). One that keeps
+		// throwing would leave the whole screen silent and its keys dead, so after half a second the
+		// screen shows what it declared before the throw. While builds fail, they run at the idle pace.
+		private const float SalvageAfter = 0.5f;
+		private float _failingSince = -1f;
+		private bool BuildFailing => _failingSince >= 0f;
+
 		private GraphRender BuildRender(Screens.Screen screen) {
+			var b = new GraphBuilder(_state.Expanded); // groups consult the persistent expansion set
 			try {
-				var b = new GraphBuilder(_state.Expanded); // groups consult the persistent expansion set
 				screen.Build(b);
-				return b.Build();
+				var render = b.Build();
+				_failingSince = -1f;
+				return render;
 			} catch (Exception e) {
 				LogOnce(screen, "build threw: " + e);
-				return null;
+				float now = UnityEngine.Time.unscaledTime;
+				if (_failingSince < 0f) _failingSince = now;
+				if (now - _failingSince < SalvageAfter) return null;
+				try {
+					return b.Salvage();
+				} catch (Exception again) {
+					LogOnce(screen, "salvage threw: " + again.Message);
+					return null;
+				}
 			}
 		}
 
@@ -195,7 +212,7 @@ namespace ATSAccessibility.UI {
 			// garbage-collector churn on big tables. On throttled frames
 			// still watch the focused node's live parts against the cached render (closures read live
 			// game state, so value flips are caught at full rate; only structure lags ~100ms).
-			bool mustRender = _renderDue || _state.CurKey == null || _pendingFocus != null || _pendingStop != null;
+			bool mustRender = _renderDue || (!BuildFailing && (_state.CurKey == null || _pendingFocus != null || _pendingStop != null));
 			_renderDue = false;
 			if (!mustRender && UnityEngine.Time.frameCount - _lastIdleRender < IdleRenderEvery) {
 				var cached = _graph.CurrentNode;
@@ -357,7 +374,7 @@ namespace ATSAccessibility.UI {
 				case "ui.details":
 					if (_graph?.CurrentNode == null) return false;
 					if (_graph.CurrentNode.Vtable.OnDetails != null) _graph.Details();
-					else Speak(Loc.T("common.nav.no_details"));
+					else Speak(Loc.T("common.nav.no_details"), interrupt: true);
 					return true;
 				default:
 					return false;

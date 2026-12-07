@@ -207,8 +207,7 @@ namespace ATSAccessibility.UI.Graph
         public GraphBuilder EndRow()
         {
             if (_currentRow == null) throw new InvalidOperationException("No row to end");
-            if (_currentRow.Items.Count == 0 && !Suppressed)
-                throw new InvalidOperationException("Row cannot be empty");
+            // A row whose controls are all hidden this time declares nothing.
             if (_currentRow.Items.Count > 0) _rows.Add(_currentRow);
             _currentRow = null;
             return this;
@@ -304,6 +303,19 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>Finalize into a render, or null when nothing was declared (treat as "closed").
         /// Menu rows and raw nodes/edges may coexist in one build (a screen mixing lists with a grid
         /// whose topology is computed): rows wire themselves; raw edges may reference any node.</summary>
+        /// <summary>Finalize what was declared so far after a declaration threw partway: an open row
+        /// is closed (dropped when empty) and the rest built as usual. Open contexts and groups need
+        /// no closing. Null when nothing was declared.</summary>
+        public GraphRender Salvage()
+        {
+            if (_currentRow != null)
+            {
+                if (_currentRow.Items.Count > 0) _rows.Add(_currentRow);
+                _currentRow = null;
+            }
+            return Build();
+        }
+
         public GraphRender Build()
         {
             if (_currentRow != null) throw new InvalidOperationException("Unclosed row - call EndRow()");
