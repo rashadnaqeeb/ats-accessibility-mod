@@ -48,6 +48,7 @@ namespace ATSAccessibility {
 			Screens.Choices.ChoicesRegistration.RegisterInput();
 			Screens.Economy.EconomyRegistration.RegisterInput();
 			Screens.WorldMap.WorldMapRegistration.RegisterInput();
+			Map.Scanner.ScannerRegistration.RegisterInput(); // after both maps: it registers through their keys
 			Screens.Meta.MetaRegistration.RegisterInput();
 			Screens.Guidance.GuidanceRegistration.RegisterInput();
 			Screens.Mod.ModRegistration.RegisterInput();
@@ -66,6 +67,7 @@ namespace ATSAccessibility {
 			Screens.Choices.ChoicesRegistration.RegisterSettings();
 			Screens.Economy.EconomyRegistration.RegisterSettings();
 			Screens.WorldMap.WorldMapRegistration.RegisterSettings();
+			Map.Scanner.ScannerRegistration.RegisterSettings();
 			Screens.Meta.MetaRegistration.RegisterSettings();
 			Screens.Guidance.GuidanceRegistration.RegisterSettings();
 			Screens.Mod.ModRegistration.RegisterSettings();
@@ -86,6 +88,7 @@ namespace ATSAccessibility {
 			Screens.Choices.ChoicesRegistration.RegisterScreens();
 			Screens.Economy.EconomyRegistration.RegisterScreens();
 			Screens.WorldMap.WorldMapRegistration.RegisterScreens();
+			Map.Scanner.ScannerRegistration.RegisterScreens();
 			Screens.Meta.MetaRegistration.RegisterScreens();
 			Screens.Guidance.GuidanceRegistration.RegisterScreens();
 			Screens.Mod.ModRegistration.RegisterScreens();
@@ -161,6 +164,7 @@ namespace ATSAccessibility {
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
 			Step("probe", Dev.Probe.Dispose);
 #endif
+			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
 			Step("screens", ScreenManager.Reset);
 			Step("navigation", UI.Navigation.Reset);
 			Step("input", InputManager.Reset);

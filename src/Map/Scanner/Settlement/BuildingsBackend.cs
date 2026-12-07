@@ -1,0 +1,163 @@
+using System.Collections.Generic;
+using Eremite;
+using Eremite.Buildings;
+using Eremite.Services;
+using Eremite.View.HUD;
+using UnityEngine;
+
+namespace ATSAccessibility.Map.Scanner {
+	/// <summary>
+	/// Everything in the game's building list: finished buildings (category "buildings", by the
+	/// game's build menu category), construction sites ("construction"), and glade events, ruins
+	/// and the like ("relics", by the game's kind). A building is at its origin tile, where the
+	/// hearth key puts the cursor too.
+	/// </summary>
+	internal sealed class BuildingsBackend: IScanBackend {
+		private readonly SettlementScanner _scanner;
+
+		public BuildingsBackend(SettlementScanner scanner) {
+			_scanner = scanner;
+		}
+
+		public string Name => "settlement.buildings";
+
+		/// <summary>Whether a building is on the map for the player: not destroyed, not removed, not
+		/// lifted off the ground to be moved.</summary>
+		public static bool Present(Building building)
+			=> building != null && !building.Destroyed && !building.IsRemoved.Value && !building.BuildingState.lifted;
+
+		private static string CategoryOf(Building building)
+			=> building is Relic ? SettlementScanner.Relics
+				: building.IsFinished() ? SettlementScanner.Buildings
+				: SettlementScanner.Construction;
+
+		public IEnumerable<ScanEntry> Scan() {
+			foreach (var building in GameMB.BuildingsService.Buildings.Values) {
+				if (!Present(building)) continue;
+				string category = CategoryOf(building);
+				string sub = ScanTaxonomy.All;
+				if (category != SettlementScanner.Construction) {
+					string kind = building.BuildingModel.category != null ? building.BuildingModel.category.Name : null;
+					if (_scanner.HasSub(category, kind)) sub = kind;
+				}
+				yield return new ScanEntry {
+					Backend = this,
+					Data = building,
+					Position = SettlementScan.Pos(building.Field),
+					Category = category,
+					Subcategory = sub,
+					ItemName = building.DisplayName,
+					Key = "building:" + building.Id,
+				};
+			}
+		}
+
+		public bool Validate(ScanEntry entry, ScanPos? cursor) {
+			var building = (Building)entry.Data;
+			if (!Present(building)) return false;
+			if (!GameMB.BuildingsService.Buildings.TryGetValue(building.Id, out var live) || !ReferenceEquals(live, building)) return false;
+			if (CategoryOf(building) != entry.Category) return false; // a site that was finished since
+			entry.Position = SettlementScan.Pos(building.Field);      // a building that was moved
+			return true;
+		}
+
+		public string FormatName(ScanEntry entry) => ((Building)entry.Data).DisplayName;
+	}
+
+	/// <summary>
+	/// Buildings that show one of the game's problem icons over them, one subcategory per problem:
+	/// what a sighted player sees at a glance across the settlement. Read from the building views'
+	/// own icon objects, so it is exactly what the game is showing. A building with two problems is
+	/// listed under each.
+	/// </summary>
+	internal sealed class AttentionBackend: IScanBackend {
+		public const string NoWorkers = "no_workers";
+		public const string Idle = "idle";
+		public const string Paused = "paused";
+		public const string NoFuel = "no_fuel";
+		public const string NoGoods = "no_goods";
+		public const string NoBuilders = "no_builders";
+		public const string NoHearth = "no_hearth";
+		public const string NoFields = "no_fields";
+		public const string LowWater = "low_water";
+		public const string Blight = "blight";
+
+		public string Name => "settlement.attention";
+
+		private static bool Shown(GameObject icon) => icon != null && icon.activeSelf;
+
+		// The icon object the game shows for a problem over this building, or null when this kind
+		// of building has none.
+		private static GameObject IconOf(Building building, string problem) {
+			var view = building.BuildingView;
+			if (view == null) return null;
+			switch (problem) {
+				case NoBuilders: return view.noBuildersIcon;
+				case Paused: return view.sleepingIcon;
+				case NoGoods: return view.noGoodsIcon;
+				case NoWorkers: return view is ProductionBuildingView production ? production.noWorkersIcon : null;
+				case Idle: return view is ProductionBuildingView idle ? idle.idleIcon : null;
+				case NoFuel: return view is HearthView hearth ? hearth.noFuelIcon : null;
+				case NoHearth: return view is HouseView house ? house.noHearthIcon : null;
+				case NoFields: return view is FarmView farm ? farm.noFieldsIcon : null;
+				case LowWater: return view is WorkshopView workshop ? workshop.pressureIcon : null;
+				default: return null;
+			}
+		}
+
+		// Whether the game shows this problem over the building right now.
+		private static bool Has(Building building, string problem) {
+			if (problem == Blight) return building.HasBlight() && building.GetBuildingBlight().GetActiveCysts() > 0;
+			return Shown(IconOf(building, problem));
+		}
+
+		// What the problem is called. The game's own words when the icon has a tooltip (a camp's
+		// idle icon says "No gathering nodes"), else the subcategory's name.
+		private static string ProblemText(Building building, string problem) {
+			var icon = IconOf(building, problem);
+			var trigger = icon != null ? icon.GetComponentInChildren<SimpleTooltipWorldTrigger>(true) : null;
+			if (trigger != null && !string.IsNullOrEmpty(trigger.headerKey)) {
+				string text = TextUtil.StripRichText(TextsGatekeeper.GetText(trigger.headerKey));
+				if (!string.IsNullOrWhiteSpace(text)) return text.Trim();
+			}
+			// loc-used: scanner.settlement.attention.*
+			return Loc.T("scanner.settlement.attention." + problem);
+		}
+
+		private static readonly string[] Problems = {
+			NoWorkers, Idle, Paused, NoFuel, NoGoods, NoBuilders, NoHearth, NoFields, LowWater, Blight,
+		};
+
+		public IEnumerable<ScanEntry> Scan() {
+			foreach (var building in GameMB.BuildingsService.Buildings.Values) {
+				if (!BuildingsBackend.Present(building)) continue;
+				foreach (string problem in Problems) {
+					if (!Has(building, problem)) continue;
+					yield return new ScanEntry {
+						Backend = this,
+						Data = building,
+						Position = SettlementScan.Pos(building.Field),
+						Category = SettlementScanner.Attention,
+						Subcategory = problem,
+						// "Woodcutters' Camp, No workers": the problem is part of the name, since
+						// "all" mixes the problems.
+						ItemName = NameOf(building, problem),
+						Key = "attention:" + problem + ":" + building.Id,
+					};
+				}
+			}
+		}
+
+		public bool Validate(ScanEntry entry, ScanPos? cursor) {
+			var building = (Building)entry.Data;
+			if (!BuildingsBackend.Present(building) || !Has(building, entry.Subcategory)) return false;
+			entry.Position = SettlementScan.Pos(building.Field);
+			return true;
+		}
+
+		private static string NameOf(Building building, string problem)
+			=> Loc.T("scanner.settlement.attention.entry", new { name = building.DisplayName, problem = ProblemText(building, problem) });
+
+		public string FormatName(ScanEntry entry) => NameOf((Building)entry.Data, entry.Subcategory);
+	}
+}

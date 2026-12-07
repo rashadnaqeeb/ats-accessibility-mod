@@ -69,10 +69,17 @@ namespace ATSAccessibility.Input {
 
 		/// <summary>Whether this action auto-repeats while held (directions, Tab). Set via
 		/// Repeating().</summary>
-		public bool Repeats { get; private set; }
+		public bool Repeats => _repeats || (_repeatWhen != null && _repeatWhen());
+		private bool _repeats;
+		private Func<bool> _repeatWhen;
 		internal float NextRepeatTime;
 
-		public InputAction Repeating() { Repeats = true; return this; }
+		public InputAction Repeating() { _repeats = true; return this; }
+
+		/// <summary>Auto-repeat while held only while <paramref name="condition"/> answers true, asked
+		/// each frame the key is held. For a key whose meaning depends on where focus is: Backspace
+		/// repeats where it deletes typed text and not where it is the right click.</summary>
+		public InputAction RepeatingWhen(Func<bool> condition) { _repeatWhen = condition; return this; }
 
 		/// <summary>Display-only subgroup within the category's settings tree; dispatch ignores it.</summary>
 		public string Group { get; private set; }
