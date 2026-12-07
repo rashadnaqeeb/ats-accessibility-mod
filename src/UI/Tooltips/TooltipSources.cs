@@ -84,8 +84,8 @@ namespace ATSAccessibility.UI.Tooltips {
 			Rest<CustomGameRaceSlot>(s => s.model);
 			Rest<NeedSlot>(s => s.need);
 			Rest<NeedPreviewSlot>(s => s.model);
-			Rest<RaceNeedSlot>(s => s.need);
-			Rest<RaceResolveEffectSlot>(s => s.effect);
+			Rest<RaceNeedSlot>(s => s.need == null ? null : s.race == null ? (object)s.need : new RaceNeed(s.race, s.need));
+			Rest<RaceResolveEffectSlot>(s => s.effect == null ? null : s.race == null ? (object)s.effect : new RaceResolveEffect(s.race, s.effect));
 
 			// Orders.
 			Rest<ObjectiveSlot>(s => s.logic);
