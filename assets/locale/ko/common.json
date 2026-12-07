@@ -149,7 +149,7 @@
   "common.mainmenu.title": "메인 메뉴",
   "common.mainmenu.version": "버전 {version}",
   "common.press.unavailable": "이용 불가",
-  "common.press.hold": "계속 누르세요",
+  "common.press.hold": "계속 누르고 있으세요",
   "common.edit.begin": "{label} 편집, {value}",
   "common.edit.begin_lines": "{label} 편집, {value}. {escape} 키로 마침",
   "common.edit.deleted": "{text} 삭제",

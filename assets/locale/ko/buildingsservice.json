@@ -18,5 +18,5 @@
   "buildingsservice.goods.tracked": "추적 중",
   "buildingsservice.view.clear": "검색 지우기",
   "buildingsservice.effect.inactive": "적용 안 됨",
-  "buildingsservice.shrine.used": "총사용 횟수: {count}"
+  "buildingsservice.shrine.used": "사용 횟수: {count}"
 }

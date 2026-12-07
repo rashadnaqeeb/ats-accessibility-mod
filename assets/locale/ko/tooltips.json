@@ -11,8 +11,8 @@
   "tooltips.villagers_of": "{species} {count}명",
   "tooltips.category": "범주",
   "tooltips.stored": "재고",
-  "tooltips.good.sell_value": "파는 값 {currency} {value}",
-  "tooltips.good.buy_value": "사는 값 {currency} {value}",
+  "tooltips.good.sell_value": "판매 가격 {currency} {value}",
+  "tooltips.good.buy_value": "구매 가격 {currency} {value}",
   "tooltips.good.used_for": "용도: {goods}",
   "tooltips.species.favored": "편드는 중",
   "tooltips.species.not_favored": "편들지 않음",
@@ -75,7 +75,7 @@
   "tooltips.order.variant": "변형 {number}",
   "tooltips.order.required": "필요량",
   "tooltips.order.objective_stored": "{objective}, 재고 {stored}",
-  "tooltips.order.objective_from": "{objective}, 출처 {source}",
+  "tooltips.order.objective_from": "{source}에서 {objective}",
   "tooltips.order.objective_target": "{objective}, 목표 {target}",
   "tooltips.order.waits_for": "잠김, 필요한 지령 {order}",
   "tooltips.trader.arrived": "정착지에 있음",
@@ -109,7 +109,7 @@
   "tooltips.relic.other_difficulties": "다른 난이도",
   "tooltips.relic.at_difficulty": "{relic}, {difficulty}",
   "tooltips.mapobject.produces": "생산: {good}",
-  "tooltips.mapobject.extra": "확률 {chance}, {good}",
+  "tooltips.mapobject.extra": "{good}, 확률 {chance}",
   "tooltips.mapobject.no_blueprint": "{building}(설계도 없음)",
   "tooltips.glade.name": "빈터",
   "tooltips.glade.danger_unknown": "위험도 알 수 없음",
@@ -137,5 +137,5 @@
   "tooltips.upgrade.price": "가격",
   "tooltips.upgrade.can_unlock": "해제 가능",
   "tooltips.deed.to_collect": "완료됨, 보상 받지 않음",
-  "tooltips.relic.possible_rewards": "{header}, 가능한 보상"
+  "tooltips.relic.possible_rewards": "{header} 후보"
 }

@@ -1,6 +1,6 @@
 {
   "plurals.times": {
-    "other": "{name} {count}"
+    "other": "{name} {count}곳"
   },
   "plurals.grass.Grass": {
     "other": "비옥토 {count}칸"

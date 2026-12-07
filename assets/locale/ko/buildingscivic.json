@@ -39,7 +39,7 @@
   "buildingscivic.seal.stage_of": "{count}단계 중 {number}단계",
   "buildingscivic.seal.completed": "완료됨",
   "buildingscivic.seal.current": "진행 중",
-  "buildingscivic.seal.ready": "가능: {action}",
+  "buildingscivic.seal.ready": "{action} 가능",
   "buildingscivic.seal.delivered": "{name} 배달됨. 보상: {reward}",
   "buildingscivic.seal.finished": "{name} 배달됨. 봉인 완성"
 }
