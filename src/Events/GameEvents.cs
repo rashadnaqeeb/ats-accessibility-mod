@@ -36,6 +36,7 @@ namespace ATSAccessibility.Events {
 		private static EventPipeline _pipeline;
 		private static EventSession _settlement;
 		private static EventSession _world;
+		private static double _hushedUntil;
 
 		/// <summary>The history of spoken events. Null until <see cref="Start"/>.</summary>
 		public static EventHistoryBuffer History { get; private set; }
@@ -114,7 +115,16 @@ namespace ATSAccessibility.Events {
 		/// <summary>Hand a line to the pipeline. Hooks speak through their <see cref="EventScope"/>.</summary>
 		internal static void Raise(EventLine line) {
 			if (_pipeline == null || !Main.Enabled) return;
-			_pipeline.Raise(line, Time.unscaledTimeAsDouble);
+			double now = Time.unscaledTimeAsDouble;
+			if (now < _hushedUntil) return;
+			_pipeline.Raise(line, now);
+		}
+
+		/// <summary>Drop the lines that are waiting to be spoken and stay silent for a moment: a
+		/// screen is about to say what they lead up to.</summary>
+		public static void Hush(double seconds) {
+			_pipeline?.DropPending();
+			_hushedUntil = Time.unscaledTimeAsDouble + seconds;
 		}
 
 		/// <summary>Undo everything (module Dispose).</summary>
@@ -127,6 +137,7 @@ namespace ATSAccessibility.Events {
 			_switches.Clear();
 			EventSession.Forget();
 			_pipeline = null;
+			_hushedUntil = 0;
 			History = null;
 		}
 	}

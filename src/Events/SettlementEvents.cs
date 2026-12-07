@@ -82,8 +82,7 @@ namespace ATSAccessibility.Events {
 					if (villager == null || villager.state.lossType == VillagerLossType.None) return;
 					string text = villager.GetLossText();
 					string reasonKey = villager.state.lossReasonKey;
-					if (reasonKey.IsNotNone())
-						text = Loc.T("events.with_detail", new { text, detail = MB.TextsService.GetLocaText(reasonKey) });
+					if (reasonKey.IsNotNone()) text = WithDetail(text, MB.TextsService.GetLocaText(reasonKey));
 					e.Say(text, PlaceOf(villager));
 				}), priority: -10);
 
@@ -127,7 +126,7 @@ namespace ATSAccessibility.Events {
 				}));
 
 			GameEvents.Settlement("order_completed", "orders", "events.setting.order_completed", e =>
-				e.On(GameMB.OrdersService.OnOrderCompleted, order => e.Say(Named("events.order.completed", OrderName(order)))));
+				e.On(GameMB.OrdersService.OnOrderCompleted, order => e.Say(Named("events.order.completed", OrderName(order)))), priority: -2);
 
 			GameEvents.Settlement("order_failed", "orders", "events.setting.order_failed", e =>
 				e.On(GameMB.OrdersService.OnOrderFailed, order => e.Say(Named("events.order.failed", OrderName(order)))));
@@ -139,8 +138,13 @@ namespace ATSAccessibility.Events {
 		// "Order completed: Clay Delivery", or the bare line when the thing has no name.
 		private static string Named(string textKey, string name) {
 			string text = Loc.T(textKey);
-			return string.IsNullOrEmpty(name) ? text : Loc.T("events.with_detail", new { text, detail = name });
+			return string.IsNullOrEmpty(name) ? text : WithDetail(text, name);
 		}
+
+		/// <summary>"text: detail". The game ends many of its lines with an exclamation mark or a
+		/// full stop, which would sit before the colon: it is dropped.</summary>
+		internal static string WithDetail(string text, string detail)
+			=> Loc.T("events.with_detail", new { text = text.TrimEnd(' ', '!', '.', ':', '\uFF01', '\u3002', '\uFF1A'), detail });
 
 		// ---- trade ----
 
@@ -202,7 +206,7 @@ namespace ATSAccessibility.Events {
 						? Loc.T("events.glade.revealed.danger", new { danger = danger.Localize() })
 						: Loc.T("events.glade.revealed");
 					string contents = string.Join(", ", glade.relics.Select(relic => MB.Settings.GetRelic(relic.name).displayName.Text));
-					if (contents.Length > 0) text = Loc.T("events.with_detail", new { text, detail = contents });
+					if (contents.Length > 0) text = WithDetail(text, contents);
 					e.Say(text, GameMB.GladesService.GetCenterField(glade));
 				}));
 
@@ -229,8 +233,13 @@ namespace ATSAccessibility.Events {
 						// index back and counts the tick.
 						int tier = now.Value > before.Value ? now.Key + 1 : now.Key > before.Key ? now.Key : -1;
 						if (tier < 0 || tier >= relic.model.effectsTiers.Length) continue;
-						string effects = string.Join(", ", relic.model.effectsTiers[tier].effect.Select(effect => effect.DisplayName));
-						e.Say(Loc.T("events.relic.threat", new { relic = relic.DisplayName, effects }), relic.Field);
+						// An effect is often named after the event itself: only the other names add anything.
+						string effects = string.Join(", ", relic.model.effectsTiers[tier].effect
+							.Select(effect => effect.DisplayName)
+							.Where(name => !string.IsNullOrEmpty(name) && name != relic.DisplayName).Distinct());
+						e.Say(effects.Length > 0
+							? Loc.T("events.relic.threat", new { relic = relic.DisplayName, effects })
+							: Loc.T("events.relic.threat.bare", new { relic = relic.DisplayName }), relic.Field);
 					}
 					first = false;
 					foreach (int gone in known.Keys.Where(id => !live.Contains(id)).ToList()) known.Remove(gone);
@@ -424,11 +433,16 @@ namespace ATSAccessibility.Events {
 		private static void Progress() {
 			// The game raises this for gains only. Whole steps: reputation from resolve trickles in
 			// by hundredths.
-			GameEvents.Settlement("reputation", "progress", "events.setting.reputation", e =>
+			GameEvents.Settlement("reputation", "progress", "events.setting.reputation", e => {
 				e.On(GameMB.ReputationService.OnReputationChanged, change => {
 					if (change.amount < 0.1f) return;
 					e.Say(Loc.T("events.reputation.gained", new { amount = change.amount.ToString("F1") }));
-				}));
+				});
+				// The game is won or lost: the result popup opens and its screen says so. What led
+				// to it in the same moment (the last reputation, a pick it unlocked) is not said
+				// after the result.
+				e.On(GameMB.ReputationService.OnGameResult, _ => GameEvents.Hush(1));
+			}, priority: -1);
 
 			// A blueprint to pick: the count of rewards waiting went up. The game's own words for it.
 			BlueprintPick = GameEvents.Settlement("blueprint_pick", "progress", "events.setting.blueprint_pick", e => {
@@ -440,14 +454,14 @@ namespace ATSAccessibility.Events {
 					}
 					known = waiting;
 				});
-			});
+			}, priority: 5);
 
 			CornerstonePick = GameEvents.Settlement("cornerstone_pick", "progress", "events.setting.cornerstone_pick", e =>
 				e.On(GameMB.CornerstonesService.OnPicksChanged, _ => {
 					if (GameMB.CornerstonesService.GetCurrentPick() == null) return;
 					GameFeeds.Said(CornerstonePick);
 					e.Say(MB.Settings.monitorsConfig.seasonRewardsAlert.Text);
-				}));
+				}), priority: 5);
 
 			GameEvents.Settlement("good_discovered", "progress", "events.setting.good_discovered", e =>
 				e.On(GameMB.GameBlackboardService.OnGoodDiscovered, name => {

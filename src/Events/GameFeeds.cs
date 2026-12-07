@@ -106,7 +106,7 @@ namespace ATSAccessibility.Events {
 				// What the plague does is in the description: say it.
 				string text = string.IsNullOrEmpty(alert.description)
 					? alert.text
-					: Loc.T("events.with_detail", new { text = alert.text, detail = alert.description });
+					: SettlementEvents.WithDetail(alert.text, alert.description);
 				e.SayAs(SettlementEvents.Plague, text);
 				return;
 			}

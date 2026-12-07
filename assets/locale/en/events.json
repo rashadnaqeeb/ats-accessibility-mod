@@ -65,6 +65,7 @@
 	"events.relic.resolved": "{relic} resolved",
 	"_events.relic.threat": "A glade event left alone has applied its next effects: the event's name, then the effects.",
 	"events.relic.threat": "{relic}: {effects}",
+	"events.relic.threat.bare": "{relic} grows worse",
 	"events.chase.started": "Reward chase started",
 	"events.chase.ended": "Reward chase ended",
 	"events.marker.soil": "Fertile soil location revealed",

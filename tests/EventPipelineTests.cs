@@ -159,6 +159,17 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
+		public void Dropping_what_waits_keeps_the_repeat_memory() {
+			Raise(Alert, "Low food", 0);
+			_pipeline.Flush(0);
+			Raise(Glade, "waiting", 1);
+			_pipeline.DropPending();
+			Raise(Alert, "Low food", 2);
+			_pipeline.Flush(2);
+			Assert.Equal(new[] { "Low food" }, _spoken);
+		}
+
+		[Fact]
 		public void Empty_lines_are_ignored() {
 			Raise(Glade, "", 0);
 			Raise(Glade, null, 0);

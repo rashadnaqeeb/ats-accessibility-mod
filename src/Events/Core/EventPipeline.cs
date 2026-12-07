@@ -79,6 +79,9 @@ namespace ATSAccessibility.Events.Core {
 			}
 		}
 
+		/// <summary>Drop what is waiting to be spoken, unspoken and unkept.</summary>
+		public void DropPending() => _pending.Clear();
+
 		/// <summary>Drop what is waiting and what was remembered (the settlement is gone).</summary>
 		public void Clear() {
 			_pending.Clear();
