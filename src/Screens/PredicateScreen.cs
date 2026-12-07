@@ -1,29 +1,29 @@
 using System;
 
-namespace ATSAccessibility.Screens
-{
-    /// <summary>
-    /// A screen whose activity is a simple predicate against game state. Lets us
-    /// register the many simple screens (contexts, service windows, overlays)
-    /// without a subclass each. Screens that need real lifecycle behaviour
-    /// (nav tree, focus memory) get their own Screen subclass instead.
-    /// </summary>
-    public sealed class PredicateScreen : Screen
-    {
-        private readonly Func<bool> _isActive;
+namespace ATSAccessibility.Screens {
+	/// <summary>
+	/// A screen whose activity is a simple predicate against live game state, with no content of its
+	/// own: it marks a game state on the stack (so the input categories and the screen name follow it)
+	/// without a subclass each. Screens with content get their own Screen subclass.
+	/// </summary>
+	public sealed class PredicateScreen: Screen {
+		private readonly Func<bool> _isActive;
+		private readonly string _nameKey;
 
-        public override string Key { get; }
-        public override string ScreenName { get; }
-        public override int Layer { get; }
+		public override string Key { get; }
+		public override int Layer { get; }
 
-        public PredicateScreen(string key, string screenName, int layer, Func<bool> isActive)
-        {
-            Key = key;
-            ScreenName = screenName;
-            Layer = layer;
-            _isActive = isActive;
-        }
+		/// <summary>The screen's name, resolved from <c>nameKey</c> at the moment of speaking so a game
+		/// language change applies at once. Null key = silent.</summary>
+		public override string ScreenName => _nameKey == null ? null : Loc.T(_nameKey);
 
-        public override bool IsActive() => _isActive();
-    }
+		public PredicateScreen(string key, string nameKey, int layer, Func<bool> isActive) {
+			Key = key;
+			_nameKey = nameKey;
+			Layer = layer;
+			_isActive = isActive;
+		}
+
+		public override bool IsActive() => _isActive != null && _isActive();
+	}
 }

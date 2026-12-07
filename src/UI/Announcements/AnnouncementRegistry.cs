@@ -1,174 +1,114 @@
 using System;
-using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
-using System.Text;
 using ATSAccessibility.Settings;
+using ATSAccessibility.UI.Graph;
 
-namespace ATSAccessibility.UI.Announcements
-{
-    /// <summary>
-    /// Builds the announcement settings (ported from SayTheSpire2). For EVERY concrete
-    /// <see cref="Announcement"/> subclass: a global category <c>announcements.{key}</c> with an
-    /// <c>enabled</c> toggle + <c>include_suffix</c> toggle (+ anything a static
-    /// <c>RegisterSettings(CategorySetting)</c> on the announcement declares), hidden from the UI unless
-    /// the announcement carries <see cref="ShowInGlobalSettingsAttribute"/>. For EVERY concrete
-    /// <see cref="UIElement"/> with an <c>[AnnouncementOrder]</c>: per-element-type overrides at
-    /// <c>ui.{element}.announcements.{ann}.{setting}</c> — a <see cref="NullableBoolSetting"/> mirroring
-    /// each global setting (inherits the global until the user overrides it). <see cref="AnnouncementContext"/>
-    /// resolves per-element override → global → default. (WotR has no buffer/hotkey contexts; the
-    /// announcement-reorder feature is not ported yet.)
-    /// </summary>
-    public static class AnnouncementRegistry
-    {
-        public static void RegisterDefaults()
-        {
-            var asm = Assembly.GetExecutingAssembly();
-            Type[] types;
-            try { types = asm.GetTypes(); }
-            catch (ReflectionTypeLoadException e) { types = e.Types.Where(t => t != null).ToArray(); }
+namespace ATSAccessibility.UI.Announcements {
+	/// <summary>
+	/// Builds the announcement settings. For EVERY concrete
+	/// <see cref="Announcement"/> subclass: a global category <c>announcements.{key}</c> with an
+	/// <c>enabled</c> toggle (plus anything a static <c>RegisterSettings(CategorySetting)</c> on the
+	/// announcement declares), hidden from the UI unless the announcement carries
+	/// <see cref="ShowInGlobalSettingsAttribute"/>. For EVERY control type in
+	/// <see cref="ControlTypes.All"/>: per-type overrides at <c>ui.{type}.announcements.{kind}.enabled</c>,
+	/// a <see cref="NullableBoolSetting"/> that inherits the global toggle until the player overrides
+	/// it. <see cref="PartEnabled"/> resolves per-type override, then global, then on.
+	///
+	/// Speech is terse by default: the global toggle's default comes from
+	/// <see cref="AnnouncementKinds.DefaultEnabled"/>, which turns the role word and the position off.
+	/// </summary>
+	public static class AnnouncementRegistry {
+		public static void RegisterDefaults() {
+			// Reflection over the mod's own marker classes (not the game): declaring an Announcement
+			// subclass is all it takes to get its settings, with no list to keep in step.
+			var asm = Assembly.GetExecutingAssembly();
+			Type[] types;
+			try { types = asm.GetTypes(); } catch (ReflectionTypeLoadException e) { types = e.Types.Where(t => t != null).ToArray(); }
 
-            // Globals first — per-element overrides reference them as fallbacks.
-            foreach (var t in types.Where(t => !t.IsAbstract && typeof(Announcement).IsAssignableFrom(t)))
-            {
-                try { RegisterGlobal(t); }
-                catch (Exception e) { Main.Log?.Error("[ann] global register failed for " + t.Name + ": " + e.Message); }
-            }
+			// Globals first: per-type overrides reference them as fallbacks.
+			foreach (var t in types.Where(t => !t.IsAbstract && typeof(Announcement).IsAssignableFrom(t))) {
+				try { RegisterGlobal(t); } catch (Exception e) { Main.Log?.Error("[ann] global register failed for " + t.Name + ": " + e.Message); }
+			}
 
+			foreach (var ct in ControlTypes.All) {
+				try {
+					RegisterControlTypeOverrides(ct);
+				} catch (Exception e) {
+					Main.Log?.Error("[ann] control-type register failed for " + ct.Key + ": " + e.Message);
+				}
+			}
+		}
 
-            // Graph control types (the registry): the same per-type override schema, keyed on the registry
-            // entry instead of a proxy class. Keys shared with legacy collapsed element keys ("toggle",
-            // "slider") land in the SAME categories — one settings identity across both systems.
-            foreach (var ct in ATSAccessibility.UI.ControlTypes.All)
-            {
-                try { RegisterControlTypeOverrides(ct); }
-                catch (Exception e) { Main.Log?.Error("[ann] control-type register failed for " + ct.Key + ": " + e.Message); }
-            }
-        }
+		// Category labels are string keys; the key doubles as the label fallback, so a missing string
+		// shows up as its key, never as English.
+		private const string Prefix = "common.settings.";
 
-        private static void RegisterControlTypeOverrides(ATSAccessibility.UI.Graph.ControlType ct)
-        {
-            if (ct?.Key == null || ct.Order == null) return;
-            var typeDisplay = SnakeToTitle(ct.Key);
-            foreach (var kind in ct.Order)
-            {
-                var kindDisplay = SnakeToTitle(kind);
-                var global = ModSettingsRegistry.EnsureCategory("announcements." + kind, "Announcements/" + kindDisplay);
-                var perType = ModSettingsRegistry.EnsureCategory(
-                    "ui." + ct.Key + ".announcements." + kind,
-                    "UI/" + typeDisplay + "/Announcements/" + kindDisplay,
-                    "/element." + ct.Key + "/announcements_group/announcement." + kind);
-                foreach (var child in global.Children)
-                {
-                    if (perType.GetByKey(child.Key) != null) continue;
-                    var ov = CreateOverride(child);
-                    if (ov != null) perType.Add(ov);
-                }
-            }
-        }
+		private static void RegisterControlTypeOverrides(ControlType ct) {
+			if (ct?.Key == null || ct.Order == null) return;
+			foreach (var kind in ct.Order) {
+				var global = EnsureGlobalCategory(kind);
+				string loc = Prefix + "ui/" + Prefix + "element." + ct.Key + "/" + Prefix + "announcements/" + Prefix + "announcement." + kind;
+				var perType = ModSettingsRegistry.EnsureCategory("ui." + ct.Key + ".announcements." + kind, loc, loc);
+				foreach (var child in global.Children) {
+					if (perType.GetByKey(child.Key) != null) continue;
+					var ov = CreateOverride(child);
+					if (ov != null) perType.Add(ov);
+				}
+			}
+		}
 
-        /// <summary>Is an announcement part enabled for a control type — the graph announcer's
-        /// PartFilter resolver: per-type override → global per-kind toggle → true. Kindless (custom)
-        /// parts always speak.</summary>
-        public static bool PartEnabled(string typeKey, string kind)
-        {
-            if (kind == null) return true;
-            if (typeKey != null)
-            {
-                var ov = ModSettings.GetSetting<NullableBoolSetting>(
-                    "ui." + typeKey + ".announcements." + kind + ".enabled");
-                if (ov != null && ov.IsOverridden) return ov.LocalValue.Value;
-            }
-            var global = ModSettings.GetSetting<BoolSetting>("announcements." + kind + ".enabled");
-            return global == null || global.Get();
-        }
+		/// <summary>Is an announcement part enabled for a control type: the graph announcer's
+		/// PartFilter resolver. Per-type override, then the global per-kind toggle, then the kind's
+		/// default. Kindless (custom) parts always speak.</summary>
+		public static bool PartEnabled(string typeKey, string kind) {
+			if (kind == null) return true;
+			if (typeKey != null) {
+				var ov = ModSettings.GetSetting<NullableBoolSetting>("ui." + typeKey + ".announcements." + kind + ".enabled");
+				if (ov != null && ov.IsOverridden) return ov.LocalValue.Value;
+			}
+			var global = ModSettings.GetSetting<BoolSetting>("announcements." + kind + ".enabled");
+			return global != null ? global.Get() : AnnouncementKinds.DefaultEnabled(kind);
+		}
 
-        private static void RegisterGlobal(Type annType)
-        {
-            var key = DeriveAnnouncementKey(annType);
-            var display = DeriveDisplayName(StripSuffix(annType.Name, "Announcement"));
-            var category = ModSettingsRegistry.EnsureCategory("announcements." + key, "Announcements/" + display,
-                "/announcement." + key); // "announcements" root segment skipped (empty), leaf gets the loc key
+		private static CategorySetting EnsureGlobalCategory(string key) {
+			string loc = Prefix + "announcements/" + Prefix + "announcement." + key;
+			var category = ModSettingsRegistry.EnsureCategory("announcements." + key, loc, loc);
+			if (category.GetByKey("enabled") == null) {
+				string enabledKey = Prefix + "ann.enabled";
+				category.Add(new BoolSetting("enabled", enabledKey, AnnouncementKinds.DefaultEnabled(key), enabledKey));
+			}
+			return category;
+		}
 
-            // Created either way (per-element overrides need it as a fallback); shown only if opted in.
-            category.Hidden = annType.GetCustomAttribute<ShowInGlobalSettingsAttribute>() == null;
+		private static void RegisterGlobal(Type annType) {
+			var key = DeriveAnnouncementKey(annType);
+			var category = EnsureGlobalCategory(key);
+			// Created either way (per-type overrides need it as a fallback); shown only if opted in.
+			category.Hidden = annType.GetCustomAttribute<ShowInGlobalSettingsAttribute>() == null;
+			annType.GetMethod("RegisterSettings", BindingFlags.Public | BindingFlags.Static,
+				null, new[] { typeof(CategorySetting) }, null)?.Invoke(null, new object[] { category });
+		}
 
-            if (category.GetByKey("enabled") == null)
-                category.Add(new BoolSetting("enabled", "Announce", true, "ann.enabled"));
-            if (category.GetByKey("include_suffix") == null)
-                category.Add(new BoolSetting("include_suffix", "Include suffix punctuation", true, "ann.suffix"));
+		// Mirror a global setting as a Nullable* override that inherits from it. Only Bool globals exist;
+		// extend for Int/Choice if an announcement declares them.
+		private static Setting CreateOverride(Setting global) {
+			switch (global) {
+				case BoolSetting b: return new NullableBoolSetting(b.Key, b.LocalizationKey, b, b.LocalizationKey);
+				default: return null;
+			}
+		}
 
-            annType.GetMethod("RegisterSettings", BindingFlags.Public | BindingFlags.Static,
-                null, new[] { typeof(CategorySetting) }, null)?.Invoke(null, new object[] { category });
-        }
-        // Mirror a global setting as a Nullable* override that inherits from it. (Only Bool globals exist
-        // today — enabled / include_suffix; extend for Int/Choice if an announcement declares them.)
-        private static Setting CreateOverride(Setting global)
-        {
-            switch (global)
-            {
-                case BoolSetting b: return new NullableBoolSetting(b.Key, b.Label, b, b.LocalizationKey);
-                default: return null;
-            }
-        }
-
-        // ---- key / label derivation ----
-
-        public static string DeriveAnnouncementKey(Type annType) => ToSnake(StripSuffix(annType.Name, "Announcement"));
-
-        public static string DeriveElementKey(Type elType)
-        {
-            var attr = elType.GetCustomAttribute<ElementSettingsKeyAttribute>();
-            if (attr != null) return attr.Key;
-            return ToSnake(StripPrefix(StripSuffix(elType.Name, "Element"), "Proxy"));
-        }
-
-        private static string DeriveElementDisplayName(Type elType)
-        {
-            var attr = elType.GetCustomAttribute<ElementSettingsKeyAttribute>();
-            if (attr != null) return SnakeToTitle(attr.Key);
-            return DeriveDisplayName(StripPrefix(StripSuffix(elType.Name, "Element"), "Proxy"));
-        }
-
-        private static string DeriveDisplayName(string pascal)
-        {
-            var sb = new StringBuilder(pascal.Length + 4);
-            for (int i = 0; i < pascal.Length; i++)
-            {
-                if (i > 0 && char.IsUpper(pascal[i])) sb.Append(' ');
-                sb.Append(pascal[i]);
-            }
-            return sb.ToString();
-        }
-
-        private static string SnakeToTitle(string snake)
-        {
-            var parts = snake.Split('_');
-            var sb = new StringBuilder();
-            foreach (var p in parts)
-            {
-                if (p.Length == 0) continue;
-                if (sb.Length > 0) sb.Append(' ');
-                sb.Append(char.ToUpperInvariant(p[0]));
-                if (p.Length > 1) sb.Append(p.Substring(1));
-            }
-            return sb.ToString();
-        }
-
-        private static string ToSnake(string pascal)
-        {
-            var sb = new StringBuilder(pascal.Length + 4);
-            for (int i = 0; i < pascal.Length; i++)
-            {
-                if (i > 0 && char.IsUpper(pascal[i])) sb.Append('_');
-                sb.Append(char.ToLowerInvariant(pascal[i]));
-            }
-            return sb.ToString();
-        }
-
-        private static string StripSuffix(string name, string suffix)
-            => name.EndsWith(suffix) ? name.Substring(0, name.Length - suffix.Length) : name;
-        private static string StripPrefix(string name, string prefix)
-            => name.StartsWith(prefix) ? name.Substring(prefix.Length) : name;
-    }
+		/// <summary>The announcement key of a marker class: "RoleAnnouncement" becomes "role".</summary>
+		public static string DeriveAnnouncementKey(Type annType) {
+			const string suffix = "Announcement";
+			string name = annType.Name.EndsWith(suffix) ? annType.Name.Substring(0, annType.Name.Length - suffix.Length) : annType.Name;
+			var sb = new System.Text.StringBuilder(name.Length + 4);
+			for (int i = 0; i < name.Length; i++) {
+				if (i > 0 && char.IsUpper(name[i])) sb.Append('_');
+				sb.Append(char.ToLowerInvariant(name[i]));
+			}
+			return sb.ToString();
+		}
+	}
 }

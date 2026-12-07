@@ -643,38 +643,24 @@ namespace ATSAccessibility.UI.Graph
             return true;
         }
 
-        /// <summary>Run the focused control's tooltip behavior. False = it has none.</summary>
-        public bool Tooltip()
+        /// <summary>Run the focused control's details behavior. False = it has none.</summary>
+        public bool Details()
         {
             if (!Rerender()) return false;
             var node = CurrentNode;
-            if (node?.Vtable.OnTooltip == null) return false;
-            node.Vtable.OnTooltip();
+            if (node?.Vtable.OnDetails == null) return false;
+            node.Vtable.OnDetails();
             return true;
         }
 
-        /// <summary>Run the focused control's delete behavior. False = it has none.</summary>
-        public bool Delete()
-        {
-            if (!Rerender()) return false;
-            var node = CurrentNode;
-            if (node?.Vtable.OnDelete == null) return false;
-            node.Vtable.OnDelete();
-            return true;
-        }
+        /// <summary>Whether Left and Right adjust this node instead of navigating: it has an adjust
+        /// behavior and is not a table cell. Inside a table (<see cref="NodeVtable.Column"/> &gt;= 0)
+        /// Left and Right always move between columns and only Plus and Minus adjust.</summary>
+        public static bool ArrowsAdjust(GraphNode node)
+            => node?.Vtable != null && node.Vtable.OnAdjust != null && node.Vtable.Column < 0;
 
-        /// <summary>Run the focused control's drag behavior. False = it has none.</summary>
-        public bool Drag()
-        {
-            if (!Rerender()) return false;
-            var node = CurrentNode;
-            if (node?.Vtable.OnDrag == null) return false;
-            node.Vtable.OnDrag();
-            return true;
-        }
-
-        /// <summary>If the focused control adjusts horizontally (a slider), adjust and return true;
-        /// false = the caller should navigate instead.</summary>
+        /// <summary>If the focused control adjusts (a slider, a number), adjust and return true;
+        /// false = it has no adjust behavior.</summary>
         public bool TryAdjust(int sign, bool large)
         {
             if (!Rerender()) return false;

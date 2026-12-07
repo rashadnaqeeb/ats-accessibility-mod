@@ -248,7 +248,7 @@ namespace ATSAccessibility.Tests
             Assert.True(g.TryAdjust(+1, false));
             Assert.True(adjusted);
             Assert.False(g.Secondary());
-            Assert.False(g.Tooltip());
+            Assert.False(g.Details());
         }
 
         private static NodeVtable Radio(string label, bool selected) => new NodeVtable

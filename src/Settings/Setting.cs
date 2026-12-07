@@ -7,8 +7,9 @@ namespace ATSAccessibility.Settings
     /// (<see cref="BoolSetting"/>, <see cref="IntSetting"/>, <see cref="ChoiceSetting"/>,
     /// <see cref="BindingSetting"/>) carry a typed value; <see cref="CategorySetting"/> nests children.
     /// <see cref="FullPath"/> (the dot-path down the tree) is the serialization key, so reorganizing the
-    /// menu doesn't break saved settings as long as keys are stable. Labels resolve from the "settings"
-    /// locale table (<see cref="LocalizationKey"/>) with a raw fallback, or a live <see cref="LabelProvider"/>.
+    /// menu doesn't break saved settings as long as keys are stable. Labels resolve their
+    /// <see cref="LocalizationKey"/> from whichever table holds it (the <c>common</c> table when none
+    /// does), with the raw label as a last resort, or come from a live <see cref="LabelProvider"/>.
     /// </summary>
     public abstract class Setting
     {
@@ -29,8 +30,13 @@ namespace ATSAccessibility.Settings
         public string Label => LabelProvider != null
             ? LabelProvider()
             : !string.IsNullOrEmpty(LocalizationKey)
-                ? ATSAccessibility.Localization.LocalizationManager.GetOrDefault("settings", LocalizationKey, _labelFallback)
+                ? ResolveLabel(LocalizationKey, _labelFallback)
                 : _labelFallback;
+
+        /// <summary>A settings string by key, from the table that holds it (else <c>common</c>).</summary>
+        internal static string ResolveLabel(string key, string fallback)
+            => ATSAccessibility.Localization.LocalizationManager.GetOrDefault(
+                ATSAccessibility.Localization.LocalizationManager.TableOf(key) ?? "common", key, fallback);
 
         /// <summary>Whether this node's key is part of its serialized path. UI-only grouping categories
         /// can opt out so reorganizing the menu doesn't move saved keys.</summary>
