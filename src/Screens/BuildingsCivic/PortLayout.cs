@@ -151,7 +151,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				Func<string> label = () => Loc.T("buildingscivic.port.category");
 				var node = category.button.enabled ? ControlNodes.Button(category.button, label) : GraphNodes.Text(label);
 				b.AddItem(BuildingNodes.Id(category, "category"), node
-					.WithValue(() => category.current != null ? category.current.displayName.Text : Loc.T("common.pick.none"))
+					.WithValue(() => category.current != null ? category.current.displayName.Text : Loc.T("buildingscivic.port.no_category"))
 					.WithDetails(Hint(box)));
 			} else {
 				// Every other expedition brings only a chest; the game then leaves the category out.

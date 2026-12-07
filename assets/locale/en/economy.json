@@ -29,6 +29,8 @@
 	"economy.forge.rating": "rating {rating} of {max}",
 	"_economy.forge.link": "{part} is the game's word Condition or Effect.",
 	"economy.forge.link": "Penalty improves: {part}",
+	"_economy.forge.no_penalty": "No penalty picked for the cornerstone.",
+	"economy.forge.no_penalty": "None",
 	"economy.forge.name": "Name",
 	"economy.forge.random_name": "Random name",
 	"economy.forge.picture": "Change picture",
