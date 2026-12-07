@@ -36,13 +36,15 @@ namespace ATSAccessibility.Screens.Buildings {
 				// Keyed by the good: the game deals the slots out again as goods come and go.
 				Func<string> asked = () => held.constantDeliveryMarker.activeSelf ? Loc.T("buildings.storage.always")
 					: held.deliveryMarker.activeSelf ? Loc.T("buildings.storage.requested") : null;
+				// After a press: what is asked for now, "off" when nothing is. The parts are read
+				// on arrival only, so a press is not answered twice.
+				Func<string> now = () => asked() ?? Loc.T("common.value.off");
 				var node = ControlNodes.Button(held.multiButton, () => BuildingNodes.Name(held.good))
 					.WithValue(() => held.good.amount.ToString(), live: false)
-					.WithValue(asked)
-					.WithModifiedClick(held.multiButton, ClickModifier.More)
+					.WithValue(asked, live: false)
+					.Saying(held.multiButton, now)
+					.Saying(held.multiButton, now, ClickModifier.More, secondary: true)
 					.WithDetails(Details.Of(() => held.good));
-				// After a press: what is asked for now, "off" when nothing is.
-				node.StateText = () => asked() ?? Loc.T("common.value.off");
 				b.AddItem(BuildingNodes.Id(storage, "good:" + held.good.name), node);
 			}
 			if (!any) b.Line(storage, "empty", () => Loc.T("buildings.empty"));
@@ -95,14 +97,14 @@ namespace ATSAccessibility.Screens.Buildings {
 				if (!GraphBuilderControls.Shown(engine)) continue;
 				Engine(b, engine, ++number);
 			}
-			b.Button(rainpunk.stopButton).StateText = () => Loc.T("buildings.rainpunk.stopped");
+			b.Button(rainpunk.stopButton).Saying(rainpunk.stopButton, () => Loc.T("buildings.rainpunk.stopped"));
 			var water = rainpunk.waterSlot;
 			// The water bar: how much of the water this workshop has drawn is left.
 			if (water != null)
 				b.Line(water, "water", () => BuildingNodes.Fact(BuildingNodes.Name(water.good),
 						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
 					.WithDetails(Details.Of(() => water.good));
-			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter);
+			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithDetails(Details.OfControl(rainpunk.tankBar));
 			b.Line(rainpunk.blightBar, "blight", () => Loc.T("buildings.rainpunk.blight", new { percent = Mathf.RoundToInt(rainpunk.GetBlightBar() * 100f) }))
 				.WithDetails(Details.OfControl(rainpunk.blightBarTrigger));
 		}
@@ -143,6 +145,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (!GraphBuilderControls.Shown(rods)) return;
 			b.Line(rods.counter, "charge", () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text));
 			b.Button(rods.button)
+				.Saying(rods.button, () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text))
 				.WithValue(() => BuildingNodes.Amount(rods.rodSlot.good))
 				.WithDetails(Details.Of(() => rods.rodSlot.good));
 			var gain = rods.positiveSlot;
@@ -175,7 +178,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				goods = GameData.Amount(amount.text, water()?.displayName.Text),
 				time = time.text,
 			})).WithDetails(Details.OfControl(trigger));
-			if (tank != null) b.Text(tank.tankCounter);
+			if (tank != null) b.Text(tank.tankCounter).WithDetails(Details.OfControl(tank));
 		}
 	}
 }

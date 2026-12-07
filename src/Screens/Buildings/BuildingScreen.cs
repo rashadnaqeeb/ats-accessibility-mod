@@ -33,10 +33,14 @@ namespace ATSAccessibility.Screens.Buildings {
 		protected override BuildingPanel Locate() => PreviewPanel.currentPreview as BuildingPanel;
 
 		// The game leaves the panel up while its building is being moved (the panel's own Move
-		// button). The moving is done on the map, so the screen stands aside for that time and
-		// the map has the keyboard; it comes back when the move ends.
-		protected override bool IsShown(BuildingPanel panel)
-			=> panel.IsActive() && BuildingPanel.currentBuilding != null && !GameMB.ModeService.BuildingMovingMode.Value;
+		// button) and while a building asked for from the panel is being placed (a farm's "Farm
+		// Field"). Both are done on the map, so the screen stands aside for that time and the map
+		// has the keyboard; it comes back when the game's mode ends with the panel still up.
+		protected override bool IsShown(BuildingPanel panel) {
+			if (!panel.IsActive() || BuildingPanel.currentBuilding == null) return false;
+			var modes = GameMB.ModeService;
+			return !modes.BuildingMovingMode.Value && !modes.BuildingConstructionMode.Value;
+		}
 
 		protected override void Build(GraphBuilder b, BuildingPanel panel) => BuildingSections.Build(b, panel);
 

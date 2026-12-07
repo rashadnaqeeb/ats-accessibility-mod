@@ -175,7 +175,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (upgrades.noGoodsText != null && upgrades.noGoodsText.activeInHierarchy)
 				foreach (var text in upgrades.noGoodsText.GetComponentsInChildren<TMPro.TMP_Text>(false)) b.Text(text);
 			for (int i = 0; i < upgrades.goods.Count; i++) UpgradeCost(b, upgrades, i);
-			b.Button(upgrades.upgradeButton);
+			b.Button(upgrades.upgradeButton).Saying(upgrades.upgradeButton, () => Loc.T("buildings.upgrade.done"));
 		}
 
 		private static void UpgradePerk(GraphBuilder b, BuildingLevelSlot level, UpgradePerkSlot perk) {
@@ -247,7 +247,8 @@ namespace ATSAccessibility.Screens.Buildings {
 					continue;
 				}
 				var value = child.GetComponent<LabelValueSlot>();
-				if (value != null) b.Line(value, "stat", () => BuildingNodes.Fact(value.label.text, value.value.text));
+				if (value != null)
+					b.Line(value, "stat", () => BuildingNodes.Fact(value.label.text, value.value.text)).WithDetails(Details.OfControl(value));
 			}
 		}
 	}
