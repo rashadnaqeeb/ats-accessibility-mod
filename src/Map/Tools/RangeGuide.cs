@@ -38,7 +38,6 @@ namespace ATSAccessibility.Map.Tools {
 
 		/// <summary>What a placed building reaches.</summary>
 		public static string ForBuilding(Building building) {
-			if (building == null) return Loc.T("maptools.range.nothing");
 			switch (building) {
 				case Camp camp: return CampText(camp);
 				case GathererHut hut: return DepositsText(hut);
@@ -61,7 +60,6 @@ namespace ATSAccessibility.Map.Tools {
 		/// field, rotation and size already where the player's cursor is.</summary>
 		public static string ForPlacement(Building ghost, bool fits) {
 			if (!fits) return Loc.T("maptools.range.invalid");
-			if (ghost == null) return Loc.T("maptools.range.nothing");
 			switch (ghost) {
 				case Camp camp: return CampText(camp);
 				case GathererHut hut: return DepositsText(hut);
@@ -82,12 +80,11 @@ namespace ATSAccessibility.Map.Tools {
 		/// <summary>The reverse guide: which of the player's finished buildings reach this tile's
 		/// resource, or, on grass, which farms work it.</summary>
 		public static string ForTile(TileInfo tile) {
-			if (tile == null || tile.Hidden) return Loc.T("maptools.range.nothing");
+			if (tile.Hidden) return Loc.T("maptools.range.nothing");
 			switch (tile.Object) {
-				case NaturalResource resource: return CampsReaching(resource, tile.Position);
-				case ResourceDeposit deposit: return HutsReaching(deposit, tile.Position);
-				case Lake lake: return FishingHutsReaching(lake, tile.Position);
-				case Farmfield field: return FarmsReaching(field.Field);
+				case NaturalResource resource: return CampsReaching(resource);
+				case ResourceDeposit deposit: return HutsReaching(deposit);
+				case Lake lake: return FishingHutsReaching(lake);
 				case null:
 					if (tile.Field.Type == FieldType.Grass) return FarmsReaching(tile.Position);
 					return Loc.T("maptools.range.nothing");
@@ -166,18 +163,18 @@ namespace ATSAccessibility.Map.Tools {
 
 		// ---- the reverse guide: who reaches this resource ----
 
-		private static string CampsReaching(NaturalResource resource, Vector2Int from) {
+		private static string CampsReaching(NaturalResource resource) {
 			var matches = new Matches();
 			string good = resource.Model.RefGoodName;
 			foreach (var camp in GameMB.BuildingsService.Camps.Values) {
 				if (camp == null || !camp.IsFinished() || !CampGoods(camp).Contains(good)) continue;
 				if (!GameMB.ResourcesService.InDistance(camp, resource)) continue;
-				matches.Add(camp, Nearest(camp, resource.Field, resource.Size, out _), from);
+				matches.Add(camp, Nearest(camp, resource.Field, resource.Size, out _));
 			}
 			return matches.Text("maptools.range.no_buildings");
 		}
 
-		private static string HutsReaching(ResourceDeposit deposit, Vector2Int from) {
+		private static string HutsReaching(ResourceDeposit deposit) {
 			var matches = new Matches();
 			string good = deposit.Model.GoodName;
 			foreach (var hut in GameMB.BuildingsService.GathererHuts.Values) {
@@ -186,12 +183,12 @@ namespace ATSAccessibility.Map.Tools {
 				foreach (var recipe in HutRecipes(hut))
 					if (recipe.GetProducedGood() == good && deposit.IsRecipeGoodEnough(recipe)) { works = true; break; }
 				if (!works || !GameMB.DepositsService.InDistance(hut, deposit)) continue;
-				matches.Add(hut, Nearest(hut, deposit.Field, deposit.Size, out _), from);
+				matches.Add(hut, Nearest(hut, deposit.Field, deposit.Size, out _));
 			}
 			return matches.Text("maptools.range.no_buildings");
 		}
 
-		private static string FishingHutsReaching(Lake lake, Vector2Int from) {
+		private static string FishingHutsReaching(Lake lake) {
 			var matches = new Matches();
 			string good = lake.Model.GoodName;
 			foreach (var hut in GameMB.BuildingsService.FishingHuts.Values) {
@@ -200,7 +197,7 @@ namespace ATSAccessibility.Map.Tools {
 				foreach (var recipe in HutRecipes(hut))
 					if (recipe.GetProducedGood() == good && lake.IsRecipeGoodEnough(recipe)) { works = true; break; }
 				if (!works || !GameMB.LakesService.InDistance(hut, lake)) continue;
-				matches.Add(hut, Nearest(hut, lake.Field, lake.Size, out _), from);
+				matches.Add(hut, Nearest(hut, lake.Field, lake.Size, out _));
 			}
 			return matches.Text("maptools.range.no_buildings");
 		}
@@ -211,7 +208,7 @@ namespace ATSAccessibility.Map.Tools {
 			var matches = new Matches();
 			foreach (var farm in GameMB.BuildingsService.Farms.Values) {
 				if (farm == null || !farm.IsFinished() || !farm.AreaRect.Contains(tile)) continue;
-				matches.Add(farm, Nearest(farm, tile, Vector2Int.one, out _), tile);
+				matches.Add(farm, Nearest(farm, tile, Vector2Int.one, out _));
 			}
 			return matches.Text("maptools.range.no_farms");
 		}
@@ -242,7 +239,6 @@ namespace ATSAccessibility.Map.Tools {
 		// Hearth.IsInRange(IMapObject) checks every tile the building covers, so it works on a ghost.
 		private static string HearthConnection(Building building) {
 			var hearths = new List<string>();
-			var from = CentreTile(building);
 			foreach (var hearth in GameMB.BuildingsService.Hearths.Values) {
 				if (hearth == null || hearth == building || !hearth.IsFinished() || !hearth.IsInRange(building)) continue;
 				hearths.Add(Loc.T("maptools.range.reach", new { name = hearth.DisplayName, way = WayTo(CentreTile(hearth)) }));
@@ -320,7 +316,6 @@ namespace ATSAccessibility.Map.Tools {
 			var goods = new List<List<string>>();
 			var distances = new List<float>();
 			var ways = new List<string>();
-			var from = EntranceTile(building);
 			foreach (var good in inputs) {
 				foreach (var storage in GameMB.StorageService.LocalStorages.Values) {
 					var owner = storage?.Owner;
@@ -474,7 +469,7 @@ namespace ATSAccessibility.Map.Tools {
 		private sealed class Matches {
 			private readonly List<(float distance, string text)> _items = new List<(float, string)>();
 
-			public void Add(Building building, float distance, Vector2Int from)
+			public void Add(Building building, float distance)
 				=> _items.Add((distance, Loc.T("maptools.range.reach",
 					new { name = building.DisplayName, way = WayTo(CentreTile(building)) })));
 

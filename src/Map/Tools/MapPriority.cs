@@ -47,7 +47,8 @@ namespace ATSAccessibility.Map.Tools {
 			if (tile == null || tile.Hidden) return false;
 			if (tile.Deposit != null) {
 				var deposit = tile.Deposit;
-				Adjust(deposit.State.prio, delta, all, extreme, deposit.Model.displayName.Text, value => {
+				// "All" is every deposit of the same good, whatever its kind, so the good names them.
+				Adjust(deposit.State.prio, delta, all, extreme, deposit.Model.production.DisplayName, value => {
 					// DepositPriorityPanel.ChangePriority
 					if (all) GameMB.DepositsService.ChangeGlobalPriorityTo(deposit, value);
 					else GameMB.DepositsService.ChangePriorityTo(deposit, value);
@@ -56,7 +57,7 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			if (tile.Lake != null) {
 				var lake = tile.Lake;
-				Adjust(lake.State.prio, delta, all, extreme, lake.Model.displayName.Text, value => {
+				Adjust(lake.State.prio, delta, all, extreme, lake.Model.production.DisplayName, value => {
 					// LakePriorityPanel.ChangePriority
 					if (all) GameMB.LakesService.ChangeGlobalPriorityTo(lake, value);
 					else GameMB.LakesService.ChangePriorityTo(lake, value);

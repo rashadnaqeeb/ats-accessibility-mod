@@ -11,7 +11,7 @@ namespace ATSAccessibility.Map {
 	/// the keyboard by default and Tab enters a HUD.
 	///
 	/// Nothing in the HUD is focused at first, so the arrows move the map cursor. Tab enters the
-	/// HUD, whose stops other threads register (<see cref="MapHud"/>); Tab past the last stop, or
+	/// HUD, whose stops are registered at load (<see cref="MapHud"/>); Tab past the last stop, or
 	/// Escape, returns to the map.
 	///
 	/// Who gets a key:
@@ -81,9 +81,6 @@ namespace ATSAccessibility.Map {
 
 		protected abstract CameraFollow Camera { get; }
 
-		/// <summary>Declared instead of the HUD while no stop is registered.</summary>
-		protected abstract void BuildPlaceholder(GraphBuilder b);
-
 		private bool IsCurrent => ReferenceEquals(ScreenManager.Current, this);
 
 		/// <summary>True while a control of the HUD holds the focus. Asked of the navigator's seat,
@@ -145,10 +142,7 @@ namespace ATSAccessibility.Map {
 			return !EscapeSpent();
 		}
 
-		public override void Build(GraphBuilder b) {
-			if (_hud.Count > 0) _hud.Build(b);
-			else BuildPlaceholder(b);
-		}
+		public override void Build(GraphBuilder b) => _hud.Build(b);
 
 		// The screen can leave the stack and come back on the same map (the screen manager sets base
 		// screens aside under a game popup no mod screen covers). Only a new map is an arrival, and

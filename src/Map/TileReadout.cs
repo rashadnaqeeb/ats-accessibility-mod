@@ -31,8 +31,6 @@ namespace ATSAccessibility.Map {
 		public Building Building => Object as Building;
 		public NaturalResource NaturalResource => Object as NaturalResource;
 		public ResourceDeposit Deposit => Object as ResourceDeposit;
-		public Ore Ore => Object as Ore;
-		public Spring Spring => Object as Spring;
 		public Lake Lake => Object as Lake;
 
 		private TileInfo(Vector2Int position, Field field, GladeState hiddenGlade, IMapObject obj) {
@@ -58,7 +56,7 @@ namespace ATSAccessibility.Map {
 	/// <summary>
 	/// What the cursor says about a settlement tile: an ordered list of pieces, each answering one
 	/// short phrase or nothing, joined with commas. The core's own pieces are registered the same
-	/// way a later thread adds one, so adding a line never means editing this file:
+	/// way as any other area's, so adding a line never means editing this file:
 	///
 	/// <c>TileReadout.Add("rainpunk", 460, tile => ...);</c>
 	///

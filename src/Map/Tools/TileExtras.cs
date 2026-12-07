@@ -1,5 +1,4 @@
 using Eremite;
-using Eremite.Buildings;
 using Eremite.Characters;
 using Eremite.Services;
 using Eremite.MapObjects.UI;
@@ -19,13 +18,15 @@ namespace ATSAccessibility.Map.Tools {
 
 		// Enter on a tile where nothing can be opened but somebody stands: what a click on a
 		// villager or an automaton does (GameInputService.PickTarget: the object under the pointer
-		// first, else the actor there), which opens the game's panel for them.
+		// first, else the actor there), which opens the game's panel for them. A finished road or
+		// field is a building nothing opens. When the game would ignore the click, the core's
+		// handler says so.
 		private static bool PickActor(TileInfo tile) {
 			if (tile.Hidden) return false;
 			var target = tile.Object;
-			if (target != null && (target is Building || target.CanBePicked())) return false;
+			if (target != null && target.CanBePicked()) return false;
 			var actor = ActorOn(tile.Position);
-			if (actor == null) return false;
+			if (actor == null || MB.InputService.IsLocked() || actor.ShouldIgnoreClick()) return false;
 			if (GameMB.GameInputService is GameInputService input) input.Unpick();
 			actor.Pick();
 			return true;

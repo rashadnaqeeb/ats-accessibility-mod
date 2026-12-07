@@ -1,7 +1,5 @@
 using System;
-using System.Collections.Generic;
 using ATSAccessibility.Input;
-using ATSAccessibility.Screens;
 using Eremite;
 using Eremite.Controller;
 using UnityEngine.InputSystem;
@@ -26,9 +24,6 @@ namespace ATSAccessibility.Map {
 
 		internal static readonly CameraFollow Camera = new CameraFollow(planeXZ: false);
 
-		/// <summary>The world map screen, once registered.</summary>
-		public static MapScreen Screen { get; internal set; }
-
 		/// <summary>True while the world map is loaded and its fields exist.</summary>
 		public static bool Loaded {
 			get {
@@ -37,10 +32,6 @@ namespace ATSAccessibility.Map {
 					&& WorldMB.WorldMapService.FieldsMap != null;
 			}
 		}
-
-		/// <summary>True while the map has the keyboard: the world map screen is the focused screen
-		/// and nothing in its HUD is focused.</summary>
-		public static bool HasKeyboard => Screen != null && Screen.MapHasKeyboard;
 
 		// ---- Enter on a hex ----
 
@@ -64,10 +55,21 @@ namespace ATSAccessibility.Map {
 				Tts.Speak(Loc.T("map.hex.refused"), interrupt: true);
 				return true;
 			}
-			bool refused = !hex.Field.IsCapitalField() && !hex.HasEvent && !WorldMB.WorldMapService.CanBePicked(hex.Field);
+			string refusal = ClickRefusal(hex);
 			WorldMB.WorldBlackboardService.OnFieldClicked.OnNext(hex.Position);
-			if (refused) Tts.Speak(HexReadout.Describe(hex), interrupt: true);
+			if (refusal != null) Tts.Speak(refusal, interrupt: true);
 			return true;
+		}
+
+		// What to say when the game is going to refuse a click on the hex, or null when it will not:
+		// the branches of the game's WorldMap.FieldClicked, and for an event WorldEvent.CanBeClicked.
+		private static string ClickRefusal(HexInfo hex) {
+			var map = WorldMB.WorldMapService;
+			if (hex.IsCapital) return null;
+			if (!hex.HasEvent) return map.CanBePicked(hex.Field) ? null : HexReadout.Describe(hex);
+			if (!hex.Revealed) return HexReadout.Describe(hex);
+			if (!map.CanReachEvent(hex.Field)) return Loc.T("map.hex.out_of_reach");
+			return WorldMB.WorldCalendarService.IsStormAboutToCome() ? Loc.T("map.hex.refused.storm") : null;
 		}
 
 		/// <summary>I on a hex: the details of the game's field object, read by its renderer
@@ -129,11 +131,9 @@ namespace ATSAccessibility.Map {
 		private static void Reset() {
 			Modes.Drop();
 			Hud.Clear();
-			Cursor.ClearListeners();
 			Camera.Stop();
 			HexReadout.Clear();
 			_activators.Clear();
-			Screen = null;
 		}
 	}
 }
