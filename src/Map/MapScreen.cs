@@ -36,6 +36,7 @@ namespace ATSAccessibility.Map {
 		private readonly MapModes _modes;
 		private readonly MapKeys _keys;
 		private int _mapOwedSince;
+		private bool _mapOwedDropsOnLock;
 
 		private object _map;           // the loaded map this screen last stood on
 		private bool _arriving;        // the next focus is the first on a newly loaded map
@@ -198,7 +199,7 @@ namespace ATSAccessibility.Map {
 				// just said where the player is. A mode that was already on before says nothing on
 				// the way back, so "Map" is still owed.
 				bool modeJustStarted = _modes.Active && !ReferenceEquals(_modes.Current, _modeWhenCovered);
-				if (!HudFocused && !modeJustStarted) OweMap(MapOwedAfterReturn);
+				if (!HudFocused && !modeJustStarted) OweMap(MapOwedAfterReturn, dropOnLock: false);
 				_modeWhenCovered = null;
 			}
 			ReleaseEmptyHud();
@@ -220,10 +221,15 @@ namespace ATSAccessibility.Map {
 			if (++_hudEmptyFrames < HudEmptyLimit) return;
 			_hudEmptyFrames = 0;
 			Navigation.Blur();
-			OweMap(MapOwedAfterEmptyHud);
+			OweMap(MapOwedAfterEmptyHud, dropOnLock: true);
 		}
 
-		private void OweMap(float delay) {
+		// An emptied HUD with the game's input locked is the game on its way to a view of its own
+		// (the zoom into the capital): that line is dropped. A return to the map is the answer to
+		// the player's Escape: the game locking its input then (the camera flying back from the
+		// capital) does not hold it up.
+		private void OweMap(float delay, bool dropOnLock) {
+			_mapOwedDropsOnLock = dropOnLock;
 			_mapOwedAt = Time.unscaledTime + delay;
 			_mapOwedSince = Time.frameCount;
 		}
@@ -232,9 +238,8 @@ namespace ATSAccessibility.Map {
 			if (_mapOwedAt < 0) return;
 			// Covered again, or the player already pressed a map key (its answer says enough).
 			if (!MapHasKeyboard || _keys.LastPressFrame >= _mapOwedSince) { _mapOwedAt = -1; return; }
-			// The game holding its input (a zoom, a transition) may be a view of its own on the
-			// way: wait it out. If the view comes, it covers the map and the line is dropped above.
-			if (MB.InputService.IsLocked() || Time.unscaledTime < _mapOwedAt) return;
+			if (_mapOwedDropsOnLock && MB.InputService.IsLocked()) { _mapOwedAt = -1; return; }
+			if (Time.unscaledTime < _mapOwedAt) return;
 			_mapOwedAt = -1;
 			Tts.Speak(ScreenName);
 		}
