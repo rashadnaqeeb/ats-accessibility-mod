@@ -8,6 +8,13 @@ namespace ATSAccessibility.UI.Tooltips {
 			new PlainTextRenderer(),
 			new PlainDetailsRenderer(),
 			new GoodRenderer(),
+			new EffectRenderer(),
+			new BuildingPerkRenderer(),
+			new VillagerPerkRenderer(),
+			new CycleEffectRenderer(),
+			new WorldModifierRenderer(),
+			new AscensionModifierRenderer(),
+			new SeasonalEffectRenderer(),
 		};
 
 		/// <summary>The renderer for a thing, or null when it is null, destroyed or of a kind
