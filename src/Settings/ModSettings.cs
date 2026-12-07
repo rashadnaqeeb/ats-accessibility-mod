@@ -12,8 +12,8 @@ namespace ATSAccessibility.Settings
     /// (a flat <c>{ fullPath: value }</c> map), applies saved values over the in-code defaults, and saves
     /// back. Every <c>Set</c> auto-saves (<see cref="MarkDirty"/>). Saved keys with no setting yet are
     /// held until <see cref="ReapplyUnknown"/> (subtrees built after load) and kept across save; a corrupt
-    /// file falls back to defaults without overwriting blindly. Stored under
-    /// <c>Application.persistentDataPath</c> so it survives a mod redeploy.
+    /// file falls back to defaults without overwriting blindly. Stored in the
+    /// directory the module passes (under BepInEx's config folder) so it survives a mod redeploy.
     ///
     /// No migrations: a file from another <see cref="SchemaVersion"/> is set aside as
     /// <c>settings.old.json</c> and everything starts from defaults. Bump the version whenever the
@@ -41,6 +41,19 @@ namespace ATSAccessibility.Settings
             Load();
             Save(); // normalize the file (defaults + preserved unknown keys)
             Main.Log?.Log("[settings] initialized at " + _path);
+        }
+
+        /// <summary>Save pending changes, then forget the whole tree and the file path. Called from
+        /// module Dispose, so the next Load builds the tree fresh instead of adding to it.</summary>
+        public static void Reset()
+        {
+            SaveIfDirty();
+            foreach (var child in new List<Setting>(Root.Children)) Root.Remove(child);
+            _byPath.Clear();
+            _unknownKeys.Clear();
+            _path = null;
+            _dirty = false;
+            _batchDepth = 0;
         }
 
         public static void MarkDirty() { _dirty = true; SaveIfDirty(); }

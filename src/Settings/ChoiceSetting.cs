@@ -6,7 +6,7 @@ using Newtonsoft.Json.Linq;
 namespace ATSAccessibility.Settings
 {
     /// <summary>One option of a <see cref="ChoiceSetting"/>: a stable <see cref="Id"/> (persisted) and a
-    /// display label (localized via the "settings" table with a raw fallback).</summary>
+    /// display label (localized by key from the table that holds it, with a raw fallback).</summary>
     public sealed class Choice
     {
         public string Id { get; }
@@ -22,7 +22,7 @@ namespace ATSAccessibility.Settings
 
         public string Label => string.IsNullOrEmpty(_localizationKey)
             ? _labelFallback
-            : ATSAccessibility.Localization.LocalizationManager.GetOrDefault("settings", _localizationKey, _labelFallback);
+            : Setting.ResolveLabel(_localizationKey, _labelFallback);
     }
 
     /// <summary>A pick-one-of-N setting (→ a dropdown in the menu). Persisted by the chosen option's Id.</summary>

@@ -27,6 +27,14 @@ namespace ATSAccessibility.UI.Graph
         public const string Enabled = "enabled";
         public const string Tooltip = "tooltip";
         public const string Position = "position";
+
+        /// <summary>The kinds that are OFF until the user turns them on: the role word ("button") and
+        /// the list position ("3 of 10"). Speech is terse by default; both stay per-kind and per-type
+        /// settings. The settings layer reads this when it creates each kind's global toggle.</summary>
+        private static readonly string[] OffByDefault = { Role, Position };
+
+        /// <summary>Whether a kind speaks before the user has changed any setting.</summary>
+        public static bool DefaultEnabled(string kind) => kind == null || Array.IndexOf(OffByDefault, kind) < 0;
     }
 
     /// <summary>
@@ -112,18 +120,9 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>Optional. Secondary activation — the right-click equivalent (Backspace).</summary>
         public Action OnSecondary;
 
-        /// <summary>Optional. Read / open the control's tooltip (Space, F1). The action owns the whole
-        /// behavior (speak, or open the drill-in tooltip reader), so the core stays game-agnostic.</summary>
-        public Action OnTooltip;
-
-        /// <summary>Optional. Drag/drop participation (Backslash) — pick up here, or place the held
-        /// thing here. The action owns the whole pick-up/place state machine (see ItemDrag); the core
-        /// only dispatches.</summary>
-        public Action OnDrag;
-
-        /// <summary>Optional. Remove / clear the focused thing (Delete) — the sighted "drag it off
-        /// the bar". The action owns the behavior; the core only dispatches.</summary>
-        public Action OnDelete;
+        /// <summary>Optional. Read / open the control's details (Space, F1). The action owns the whole
+        /// behavior (speak, or open the drill-in details reader), so the core stays game-agnostic.</summary>
+        public Action OnDetails;
 
         /// <summary>Optional. A stop-entry LANDING hint for multi-select lists: when Tab enters this
         /// node's stop with no remembered position, the first node whose hint is true is where focus
@@ -132,8 +131,9 @@ namespace ATSAccessibility.UI.Graph
         /// its first enabled toggle; a spell picker with a slot already filled should.</summary>
         public Func<bool> LandHere;
 
-        /// <summary>Optional. Horizontal value adjust (a slider): sign is -1 (decrease) / +1 (increase),
-        /// large requests a coarse step. When set, left/right do NOT navigate.</summary>
+        /// <summary>Optional. Value adjust (a slider, a number): sign is -1 (decrease) / +1 (increase),
+        /// large requests a coarse step. Plus and Minus call it everywhere; Left and Right call it
+        /// only outside a table (<see cref="Column"/> &lt; 0), where they would otherwise navigate.</summary>
         public Action<int, bool> OnAdjust;
 
         /// <summary>Optional. The control's state line, spoken IMMEDIATELY (interrupting) after an

@@ -10,7 +10,7 @@ namespace ATSAccessibility.Settings
     /// SayTheSpire2). Serializes the action's bindings as [{type, data}] and reloads them by clearing then
     /// re-adding. Auto-saves whenever the action's bindings change (a rebind), guarded so loading saved
     /// bindings doesn't re-trigger a save. The default bindings registered in code stand until a saved
-    /// config overrides them. Label defaults to the action's label; the value shows the current combo.
+    /// config overrides them. The label is the action's own spoken name.
     /// </summary>
     public sealed class BindingSetting : Setting
     {
@@ -23,7 +23,7 @@ namespace ATSAccessibility.Settings
         // BEFORE the saved config loads, so this snapshot is the registration-time default set.
         private readonly List<(string type, string data)> _defaults;
 
-        public BindingSetting(InputAction action) : base(action.Key, action.Label, "bind." + action.Key)
+        public BindingSetting(InputAction action) : base(action.Key, action.LabelKey, action.LabelKey)
         {
             _action = action;
             _defaults = action.Bindings.Select(b => (b.Type, b.Serialize())).ToList();

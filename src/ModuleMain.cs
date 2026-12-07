@@ -1,35 +1,150 @@
+using System;
+using System.IO;
+using ATSAccessibility.Input;
 using ATSAccessibility.Modularity;
+using ATSAccessibility.Screens;
 
 namespace ATSAccessibility {
 	/// <summary>
-	/// The module entry: the host creates it, calls Load once, Tick every frame, and Dispose
-	/// before a reload swaps in the next generation.
+	/// The module entry: the host creates it, calls Load once, Tick every frame, and Dispose before a
+	/// reload swaps in the next generation. Load may also run again on this same assembly after
+	/// Dispose (the loader rolls back to the old generation when a new build fails to start), so
+	/// Dispose returns every static it touches to its empty state.
+	///
+	/// Each area registers through its own class under <c>src/Screens/&lt;Area&gt;</c>, so threads
+	/// working on different areas never edit the same file.
 	/// </summary>
 	public sealed class ModuleMain: IModModule {
+		// Focus mode engages on the first frame it can (the game's input may not exist at load).
+		private static bool _bootFocusPending;
+		// Tracks the host's master switch so turning the mod off releases the keyboard once.
+		private static bool _wasEnabled;
+
+		/// <summary>Where the mod's settings.json lives: survives a redeploy of the plugin folder.</summary>
+		private static string SettingsDir => Path.Combine(BepInEx.Paths.ConfigPath, "ATSAccessibility");
+
 		public void Load() {
+			// Exceptions propagate on purpose: the loader disposes a module whose Load threw and keeps
+			// the previous generation running.
+			_bootFocusPending = true;
+			_wasEnabled = true;
+
+			// 1. Strings first: everything after may resolve a label.
 			Localization.LocalizationManager.Initialize();
+
+			// 2. Input actions. Before settings, so the saved key bindings load onto them.
+			CoreInput.Register();
+			Screens.Common.CommonRegistration.RegisterInput();
+			Screens.Settlement.SettlementRegistration.RegisterInput();
+			Screens.Buildings.BuildingsRegistration.RegisterInput();
+			Screens.BuildingsCivic.BuildingsCivicRegistration.RegisterInput();
+			Screens.BuildingsService.BuildingsServiceRegistration.RegisterInput();
+			Screens.Choices.ChoicesRegistration.RegisterInput();
+			Screens.Economy.EconomyRegistration.RegisterInput();
+			Screens.WorldMap.WorldMapRegistration.RegisterInput();
+			Screens.Meta.MetaRegistration.RegisterInput();
+			Screens.Guidance.GuidanceRegistration.RegisterInput();
+			Screens.Mod.ModRegistration.RegisterInput();
+
+			// 3. The settings tree, then load the saved values over the defaults.
+			CoreSettings.Register();
+			var speech = Speech.SpeechManager.NewCategory();
+			Speech.SpeechManager.RegisterSettings(speech);
+			Settings.ModSettings.Root.Add(speech);
+			Speech.SpeechConfigRegistry.Register();
+			Screens.Common.CommonRegistration.RegisterSettings();
+			Screens.Settlement.SettlementRegistration.RegisterSettings();
+			Screens.Buildings.BuildingsRegistration.RegisterSettings();
+			Screens.BuildingsCivic.BuildingsCivicRegistration.RegisterSettings();
+			Screens.BuildingsService.BuildingsServiceRegistration.RegisterSettings();
+			Screens.Choices.ChoicesRegistration.RegisterSettings();
+			Screens.Economy.EconomyRegistration.RegisterSettings();
+			Screens.WorldMap.WorldMapRegistration.RegisterSettings();
+			Screens.Meta.MetaRegistration.RegisterSettings();
+			Screens.Guidance.GuidanceRegistration.RegisterSettings();
+			Screens.Mod.ModRegistration.RegisterSettings();
+			CoreSettings.RegisterBindings(); // after every area's input, so every action gets a row
+			Settings.ModSettings.Initialize(SettingsDir);
+
+			// 4. Speech, after settings so the saved speech choices apply.
 			Speech.SpeechManager.Initialize();
+			Speech.SpeechConfigRegistry.BuildConfigs();
+
+			// 5. Screens.
+			Screens.Common.CommonRegistration.RegisterScreens();
+			Screens.Settlement.SettlementRegistration.RegisterScreens();
+			Screens.Buildings.BuildingsRegistration.RegisterScreens();
+			Screens.BuildingsCivic.BuildingsCivicRegistration.RegisterScreens();
+			Screens.BuildingsService.BuildingsServiceRegistration.RegisterScreens();
+			Screens.Choices.ChoicesRegistration.RegisterScreens();
+			Screens.Economy.EconomyRegistration.RegisterScreens();
+			Screens.WorldMap.WorldMapRegistration.RegisterScreens();
+			Screens.Meta.MetaRegistration.RegisterScreens();
+			Screens.Guidance.GuidanceRegistration.RegisterScreens();
+			Screens.Mod.ModRegistration.RegisterScreens();
+			Main.Log.Log("ScreenManager: " + ScreenManager.Registered.Count + " screens, "
+				+ InputManager.Actions.Count + " input actions registered.");
+
 #if DEBUG
+			// 6. Dev routes (inert unless the dev server started).
 			Dev.DevModuleRoutes.Register();
 			Dev.DevGameRoutes.Register();
+			// A test hook for the loader's rollback: with this marker in the plugin folder the module
+			// refuses to start, as a build with a broken Load would.
+			if (File.Exists(Path.Combine(Main.ModDir, "dev-fail-load")))
+				throw new InvalidOperationException("dev-fail-load marker present: failing Load on purpose");
 #endif
 			Main.Log.Log("module loaded");
 		}
 
 		public void Tick() {
-			if (!Main.Enabled) return;
+			if (!Main.Enabled) {
+				if (_wasEnabled) {
+					_wasEnabled = false;
+					try { FocusMode.Set(false); } catch (Exception e) { Main.Log?.Error("[tick] focus off: " + e); }
+				}
+				return;
+			}
+			if (!_wasEnabled) {
+				_wasEnabled = true;
+				_bootFocusPending = true;
+			}
+			if (_bootFocusPending) {
+				FocusMode.Set(true);
+				if (FocusMode.Active) _bootFocusPending = false; // silent: the first screen name says we're live
+			}
+
+			Localization.LocalizationManager.Tick(); // pick up a game language change
+			FocusMode.Tick();
+			InputManager.Tick();
+			ScreenManager.Tick();
+			UI.Navigation.TickTypeahead(); // typed letters into the type-ahead search, after dispatch
+			TypedText.EndFrame();          // drop characters nothing read this frame
 #if DEBUG
-			Dev.DevGameRoutes.Tick();
+			Dev.DevGameRoutes.Tick();      // last: a key queued now is seen by next frame's poll
 #endif
 		}
 
+		/// <summary>Undo everything Load did, each step guarded so one failure cannot skip the rest,
+		/// and leave every static empty so Load can run again.</summary>
 		public void Dispose() {
-			try { Speech.SpeechManager.Shutdown(); } catch (System.Exception e) { Main.Log.Error("[dispose] speech: " + e); }
+			Step("focus", () => FocusMode.Set(false));
 #if DEBUG
-			Dev.DevModuleRoutes.Unregister();
-			Dev.DevGameRoutes.Unregister();
-			Dev.Probe.Dispose();
+			Step("dev routes", Dev.DevModuleRoutes.Unregister);
+			Step("dev game routes", Dev.DevGameRoutes.Unregister);
+			Step("probe", Dev.Probe.Dispose);
 #endif
+			Step("screens", ScreenManager.Reset);
+			Step("navigation", UI.Navigation.Reset);
+			Step("input", InputManager.Reset);
+			Step("buffers", Buffers.BufferManager.Instance.Reset);
+			Step("settings", Settings.ModSettings.Reset);
+			Step("announcer", CoreSettings.Reset);
+			Step("speech", Speech.SpeechManager.Shutdown);
+		}
+
+		private static void Step(string what, Action undo) {
+			try { undo(); } catch (Exception e) { Main.Log?.Error("[dispose] " + what + ": " + e); }
 		}
 	}
 }
