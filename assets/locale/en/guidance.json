@@ -6,5 +6,25 @@
 	"guidance.wiki.count": "{count} entries",
 	"_guidance.wiki.filter": "The name of the dropdown that narrows the encyclopedia's entries (by building category, rarity or danger).",
 	"guidance.wiki.filter": "Filter",
-	"guidance.wiki.clear": "Clear search"
+	"guidance.wiki.clear": "Clear search",
+
+	"_guidance.tutorial.with_hint": "A tutorial text of the game's ({text}, a full sentence or more) followed by the mod's own sentence saying how to do it with the keyboard ({hint}).",
+	"guidance.tutorial.with_hint": "{text} {hint}",
+	"_guidance.tutorial.continue": "The button of the tutorial's text bubble, when the game gives it no name.",
+	"guidance.tutorial.continue": "Continue",
+	"_guidance.tutorial.none": "Answer to the key that repeats the tutorial's instruction, when the tutorial shows none.",
+	"guidance.tutorial.none": "No tutorial instruction",
+	"_guidance.tutorial.hint": "The hints follow a tutorial text of the game's that asks for the mouse or points at a place on screen. Each says how the same is done with the mod's keys.",
+	"guidance.tutorial.hint.camera": "With the keyboard: move the map cursor with the arrow keys.",
+	"guidance.tutorial.hint.blueprint": "With the keyboard: press Tab until Waiting for you, then Enter on the blueprint pick.",
+	"guidance.tutorial.hint.build": "With the keyboard: after this message, press Tab for the build menu, type the building's name and press Enter, then choose a place with the arrow keys and press Enter.",
+	"guidance.tutorial.hint.engines": "With the keyboard: the workshop's panel is open. Press Tab until Rainpunk, then Enter on the button.",
+	"guidance.tutorial.hint.capital": "With the keyboard: press Tab to reach the Smoldering City button and press Enter.",
+	"guidance.tutorial.hint.cycle": "With the keyboard: press Tab to reach the cycle, then Enter on the button that ends it.",
+	"guidance.tutorial.hint.embark": "With the keyboard: move over the map with Q, W, E, Z, X and C and press Enter on a tile in range.",
+
+	"_guidance.intro.title": "Spoken when the intro cutscene starts. Holding Escape is how the game skips it.",
+	"guidance.intro.title": "Intro. Hold Escape to skip.",
+
+	"guidance.bind.tutorial.repeat": "Repeat the tutorial's instruction"
 }
