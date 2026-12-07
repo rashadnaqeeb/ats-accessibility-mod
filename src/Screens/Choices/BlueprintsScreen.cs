@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// the card's button for its encyclopedia page, where the card has one.
 	/// </summary>
 	public sealed class BlueprintsScreen: PopupScreen<ReputationRewardsPopup> {
-		public BlueprintsScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.blueprints.title", close: p => p.hideButton) { }
+		public BlueprintsScreen() : base(titleKey: "choices.blueprints.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, ReputationRewardsPopup popup) {
 			b.BeginStop("options");
@@ -46,12 +46,12 @@ namespace ATSAccessibility.Screens.Choices {
 		}
 
 		// What the card says under the name, and the marker of a building an order asks for.
-		private static string Value(ReputationRewardSlot slot) => ChoiceParts.Join(new[] {
+		private static string Value(ReputationRewardSlot slot) => Spoken.Join(new[] {
 			slot.descText.text,
 			slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null,
 		});
 
-		private static string Line(ReputationRewardSlot slot) => ChoiceParts.Join(new[] { slot.nameText.text, Value(slot) });
+		private static string Line(ReputationRewardSlot slot) => Spoken.Join(new[] { slot.nameText.text, Value(slot) });
 
 		private static UnityEngine.Component First(ReputationRewardsPopup popup) {
 			foreach (var slot in popup.slots)
@@ -64,7 +64,7 @@ namespace ATSAccessibility.Screens.Choices {
 			var names = new List<string>();
 			foreach (var slot in popup.slots)
 				if (GraphBuilderControls.Shown(slot)) names.Add(slot.nameText.text);
-			return ChoiceParts.Join(names);
+			return Spoken.Join(names);
 		}
 	}
 }

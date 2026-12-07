@@ -95,5 +95,11 @@
 	"maptools.priority.all": "All {name} set to priority {value}",
 	"maptools.priority.lowest": "-5 (lowest)",
 	"maptools.priority.highest": "5 (highest)",
-	"maptools.priority.default": "0 (default)"
+	"maptools.priority.default": "0 (default)",
+
+	"_maptools.panel": "The panels of map objects (villager, automaton, resource node, ore, geyser, pond). Only words the panel shows as icons, not as text.",
+	"maptools.panel.locked": "locked",
+	"maptools.panel.built": "{count} built",
+	"maptools.panel.resolve": "Resolve",
+	"maptools.panel.unmet": "not met"
 }

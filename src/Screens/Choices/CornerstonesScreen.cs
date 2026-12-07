@@ -16,7 +16,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// (<see cref="CornerstonesLimitScreen"/>).
 	/// </summary>
 	public sealed class CornerstonesScreen: PopupScreen<RewardPickPopup> {
-		public CornerstonesScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.cornerstones.title", close: p => p.closeButton) { }
+		public CornerstonesScreen() : base(titleKey: "choices.cornerstones.title", close: p => p.closeButton) { }
 
 		protected override void Build(GraphBuilder b, RewardPickPopup popup) {
 			b.BeginStop("options");
@@ -44,12 +44,12 @@ namespace ATSAccessibility.Screens.Choices {
 		}
 
 		// The card's description, and its marker for a cornerstone that does not last.
-		private static string Value(RewardPickSlot slot) => ChoiceParts.Join(new[] {
+		private static string Value(RewardPickSlot slot) => Spoken.Join(new[] {
 			slot.desc.text,
 			slot.etherealMarker.activeSelf ? Loc.T("choices.cornerstones.ethereal") : null,
 		});
 
-		private static string Line(RewardPickSlot slot) => ChoiceParts.Join(new[] { slot.nameText.text, Value(slot) });
+		private static string Line(RewardPickSlot slot) => Spoken.Join(new[] { slot.nameText.text, Value(slot) });
 
 		private static UnityEngine.Component First(RewardPickPopup popup) {
 			foreach (var slot in popup.slots)
@@ -62,7 +62,7 @@ namespace ATSAccessibility.Screens.Choices {
 			var names = new List<string>();
 			foreach (var slot in popup.slots)
 				if (GraphBuilderControls.Shown(slot)) names.Add(slot.nameText.text);
-			return ChoiceParts.Join(names);
+			return Spoken.Join(names);
 		}
 	}
 
@@ -73,7 +73,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// pick with nothing changed.
 	/// </summary>
 	public sealed class CornerstonesLimitScreen: PopupScreen<CornerstonesLimitPickPopup> {
-		public CornerstonesLimitScreen() : base(title: p => ChoiceParts.Header(p), titleKey: "choices.limit.title", close: p => p.cancelButton) { }
+		public CornerstonesLimitScreen() : base(titleKey: "choices.limit.title", close: p => p.cancelButton) { }
 
 		protected override void Build(GraphBuilder b, CornerstonesLimitPickPopup popup) {
 			b.BeginStop("cornerstones");
