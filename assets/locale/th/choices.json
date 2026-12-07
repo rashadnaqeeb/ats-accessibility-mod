@@ -1,0 +1,17 @@
+{
+  "choices.picked": "เลือก: {name}",
+  "choices.encyclopedia": "เปิดสารานุกรม",
+  "choices.cornerstones.ethereal": "อีเทอเรียล",
+  "choices.limit.title": "เลือกฐานรากเพื่อนำออก",
+  "choices.limit.unmarked": "ไม่ได้เลือก",
+  "choices.limit.removed": "นำออกแล้ว",
+  "choices.newcomers.title": "ผู้มาใหม่",
+  "choices.orders.title": "คำสั่ง",
+  "choices.orders.delivered": "ส่งมอบแล้ว {name}",
+  "choices.orders.track": "กำลังติดตาม",
+  "choices.orders.rewards": "รางวัล: {rewards}",
+  "choices.orderpick.title": "เลือกคำสั่ง",
+  "choices.wildcard.search": "ค้นหา",
+  "choices.wildcard.done": "ปลดล็อกพิมพ์เขียวแล้ว",
+  "choices.result.seal_fragments": "เศษผนึก {amount}"
+}

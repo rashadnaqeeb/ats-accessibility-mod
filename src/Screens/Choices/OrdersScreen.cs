@@ -50,7 +50,7 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithValue(() => active.model != null && active.model.canBeFailed ? active.buttonText.text : null, live: false)
 					.WithValue(() => active.readyToCompleteContent.activeSelf ? Loc.T("choices.orders.ready") : null)
 					.WithDetails(details)
-					.WithResult(active.completeButton, () => Loc.T("choices.orders.delivered")));
+					.WithResult(active.completeButton, () => Loc.T("choices.orders.delivered", new { name = Details.NameOf(slot.state) })));
 				b.Toggle(active.trackToggle, () => Loc.T("choices.orders.track"));
 				b.EndRow();
 			} else if (GraphBuilderControls.Shown(slot.toPick)) {

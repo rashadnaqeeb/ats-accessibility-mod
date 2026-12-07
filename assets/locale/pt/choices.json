@@ -1,0 +1,17 @@
+{
+  "choices.picked": "Escolhido: {name}",
+  "choices.encyclopedia": "Abrir enciclopédia",
+  "choices.cornerstones.ethereal": "etéreo",
+  "choices.limit.title": "Escolha o Pilar a remover",
+  "choices.limit.unmarked": "não selecionado",
+  "choices.limit.removed": "Removido",
+  "choices.newcomers.title": "Recém-chegados",
+  "choices.orders.title": "Ordens",
+  "choices.orders.delivered": "Entregue, {name}",
+  "choices.orders.track": "Rastreada",
+  "choices.orders.rewards": "Recompensas: {rewards}",
+  "choices.orderpick.title": "Escolher ordem",
+  "choices.wildcard.search": "Buscar",
+  "choices.wildcard.done": "Projetos desbloqueados",
+  "choices.result.seal_fragments": "Fragmentos de Selo, {amount}"
+}

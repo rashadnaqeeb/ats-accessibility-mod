@@ -1,0 +1,17 @@
+{
+  "choices.picked": "Gewählt: {name}",
+  "choices.encyclopedia": "Enzyklopädie öffnen",
+  "choices.cornerstones.ethereal": "ätherisch",
+  "choices.limit.title": "Grundstein zum Entfernen wählen",
+  "choices.limit.unmarked": "nicht ausgewählt",
+  "choices.limit.removed": "Entfernt",
+  "choices.newcomers.title": "Neuankömmlinge",
+  "choices.orders.title": "Aufträge",
+  "choices.orders.delivered": "Geliefert, {name}",
+  "choices.orders.track": "Verfolgt",
+  "choices.orders.rewards": "Belohnungen: {rewards}",
+  "choices.orderpick.title": "Auftrag wählen",
+  "choices.wildcard.search": "Suche",
+  "choices.wildcard.done": "Entwürfe freigeschaltet",
+  "choices.result.seal_fragments": "Siegelfragmente, {amount}"
+}

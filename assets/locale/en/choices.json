@@ -1,9 +1,9 @@
 {
 	"_choices.picked": "Spoken after a pick is made. {name} is the blueprint, cornerstone, order or group of newcomers picked.",
-	"choices.picked": "{name} picked",
+	"choices.picked": "Picked: {name}",
 	"_choices.picked_next": "Spoken after a pick when another pick follows at once. {next} is the first option of the next pick.",
-	"choices.picked_next": "{name} picked. Next pick: {next}",
-	"choices.encyclopedia": "Encyclopedia page",
+	"choices.picked_next": "Picked: {name}. Next pick: {next}",
+	"choices.encyclopedia": "Open encyclopedia",
 	"_choices.extend": "A button that adds one more option to the pick, for a price.",
 	"choices.extend": "Extra option",
 
@@ -24,10 +24,10 @@
 
 	"choices.orders.title": "Orders",
 	"choices.orders.ready": "ready to deliver",
-	"choices.orders.delivered": "Delivered",
+	"choices.orders.delivered": "Delivered, {name}",
 	"_choices.orders.track": "A switch: whether the order is shown in the tracked list on the main screen.",
-	"choices.orders.track": "Track",
-	"choices.orders.rewards": "rewards: {rewards}",
+	"choices.orders.track": "Tracked",
+	"choices.orders.rewards": "Rewards: {rewards}",
 	"choices.orders.time_limit": "time limit {time}",
 
 	"choices.orderpick.title": "Pick order",
@@ -39,5 +39,5 @@
 	"choices.wildcard.done": "Blueprints unlocked",
 
 	"_choices.result.seal_fragments": "A reward line of the end of a settlement.",
-	"choices.result.seal_fragments": "{amount} seal fragments"
+	"choices.result.seal_fragments": "Seal fragments, {amount}"
 }

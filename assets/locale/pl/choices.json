@@ -1,0 +1,17 @@
+{
+  "choices.picked": "Wybrano: {name}",
+  "choices.encyclopedia": "Otwórz encyklopedię",
+  "choices.cornerstones.ethereal": "eteryczny",
+  "choices.limit.title": "Wybierz Kamień Węgielny do usunięcia",
+  "choices.limit.unmarked": "niewybrane",
+  "choices.limit.removed": "Usunięto",
+  "choices.newcomers.title": "Nowi przybysze",
+  "choices.orders.title": "Rozkazy",
+  "choices.orders.delivered": "Dostarczono, {name}",
+  "choices.orders.track": "Śledzony",
+  "choices.orders.rewards": "Nagrody: {rewards}",
+  "choices.orderpick.title": "Wybierz Rozkaz",
+  "choices.wildcard.search": "Szukaj",
+  "choices.wildcard.done": "Plany budynków odblokowane",
+  "choices.result.seal_fragments": "Fragmenty Pieczęci, {amount}"
+}

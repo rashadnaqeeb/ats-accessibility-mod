@@ -1,0 +1,17 @@
+{
+  "choices.picked": "Choisi : {name}",
+  "choices.encyclopedia": "Ouvrir l'encyclopédie",
+  "choices.cornerstones.ethereal": "éthéré",
+  "choices.limit.title": "Choisir un Pilier à retirer",
+  "choices.limit.unmarked": "non sélectionné",
+  "choices.limit.removed": "Retiré",
+  "choices.newcomers.title": "Nouveaux arrivants",
+  "choices.orders.title": "Missions",
+  "choices.orders.delivered": "Livrée, {name}",
+  "choices.orders.track": "Suivie",
+  "choices.orders.rewards": "Récompenses : {rewards}",
+  "choices.orderpick.title": "Choisir une Mission",
+  "choices.wildcard.search": "Recherche",
+  "choices.wildcard.done": "Plans débloqués",
+  "choices.result.seal_fragments": "Fragments de sceau, {amount}"
+}
