@@ -59,7 +59,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		private static string Cysts(BuildingBlight blight) {
 			int count = blight.GetActiveCysts();
-			return Loc.T(count == 1 ? "map.tile.cyst" : "map.tile.cysts", new { count });
+			return Localization.Plurals.Text("map.tile.cysts", count, new { count });
 		}
 
 		// ---- rain engines ----

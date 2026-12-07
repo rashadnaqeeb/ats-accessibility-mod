@@ -23,14 +23,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 		/// part with nothing to say is left out.</summary>
 		public static string Cycle() {
 			var cycle = MB.WorldStateService.Cycle;
-<<<<<<< HEAD
-=======
-			int left = calendar.YearsInCycle - calendar.Year;
-			bool storm = calendar.IsStormAboutToCome() || left <= 0;
-			string status = storm
-				? Loc.T("worldmap.cycle.storm")
-				: Localization.Plurals.Text("worldmap.cycle.years_left", left, new { count = left });
->>>>>>> rewrite-r2
 			// With no settlement finished yet there are no games to count.
 			string games = cycle.gamesPlayedInCycle > 0
 				? Loc.T("worldmap.cycle.games", new { won = cycle.gamesWonInCycle, played = cycle.gamesPlayedInCycle })
@@ -45,7 +37,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 		/// <summary>"3 years left in cycle", or that the blightstorm is coming.</summary>
 		public static string Left() => CycleOver
 			? Loc.T("worldmap.cycle.storm")
-			: Loc.T(YearsLeft == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = YearsLeft });
+			: Localization.Plurals.Text("worldmap.cycle.years_left", YearsLeft, new { count = YearsLeft });
 
 		// ---- the citadel level ----
 
