@@ -151,7 +151,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 						() => Loc.T("worldmap.embark.caravan", new { number = index }))
 					.WithValue(() => CaravanContents(caravan))
 					.WithDetails(Details.OfControl(caravan));
-				if (ReferenceEquals(caravans.current, caravan)) b.SetStart(ControlNodes.Id(slot.button));
 			}
 			foreach (var slot in caravans.lockedSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -188,6 +187,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			public int Kind;           // goods first, as in the view
 			public string Group;       // what the game orders the offer by
 			public int Cost;
+			public int Amount;         // goods only: the same good may be offered in two sizes
 			public string Name;
 			public Func<string> Label;
 			public Action Details;
@@ -209,11 +209,12 @@ namespace ATSAccessibility.Screens.WorldMap {
 				int by = x.Kind.CompareTo(y.Kind);
 				if (by == 0) by = string.CompareOrdinal(x.Group, y.Group);
 				if (by == 0) by = x.Cost.CompareTo(y.Cost);
+				if (by == 0) by = x.Amount.CompareTo(y.Amount);
 				return by != 0 ? by : string.CompareOrdinal(x.Name, y.Name);
 			});
 			foreach (var bonus in bonuses) {
 				var it = bonus;
-				b.AddItem(ControlId.Referenced(it.State, "worldmap:embark:bonus:" + it.Kind + ":" + it.Name),
+				b.AddItem(ControlId.Referenced(it.State, "worldmap:embark:bonus:" + it.Kind + ":" + it.Name + ":" + it.Amount),
 					ControlNodes.Toggle(it.Button, () => it.Picked, it.Label)
 						.WithValue(() => Loc.T(it.Cost == 1 ? "worldmap.embark.cost_one" : "worldmap.embark.cost", new { count = it.Cost }))
 						.WithDetails(it.Details)
@@ -236,6 +237,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					Kind = 0,
 					Group = (model != null && model.category != null ? model.category.order : 0).ToString("D6"),
 					Cost = state.cost,
+					Amount = state.amount,
 					Name = state.name,
 					Label = () => Spoken.Good(new Good(state.name, state.amount)),
 					Details = Details.Of(new Good(state.name, state.amount)),
