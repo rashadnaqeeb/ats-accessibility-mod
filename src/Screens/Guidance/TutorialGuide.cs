@@ -1,4 +1,5 @@
 using ATSAccessibility.Map;
+using ATSAccessibility.UI.Controls;
 using Eremite.Controller;
 using Eremite.Tutorial.Model;
 using Eremite.Tutorial.Views;
@@ -92,6 +93,9 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		/// <summary>Once a frame: speak a text the bubble did not show a moment ago.</summary>
 		public static void Poll() {
+			// Nothing is read under the loading screen, as for every screen: the tutorial holds it
+			// up itself until its first step.
+			if (GameState.Loading) return;
 			var tip = Tip;
 			if (!Shown(tip)) {
 				_spoken = null;

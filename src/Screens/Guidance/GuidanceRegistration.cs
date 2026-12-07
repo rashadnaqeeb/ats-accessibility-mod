@@ -8,7 +8,6 @@ namespace ATSAccessibility.Screens.Guidance {
 			ScreenManager.Register(new WikiScreen());
 			ScreenManager.Register(new TutorialScreen());
 			ScreenManager.Register(new TutorialStartScreen());
-			ScreenManager.Register(new TutorialWatch());
 			ScreenManager.Register(new IntroScreen());
 			TutorialGuide.Register();
 		}
@@ -21,5 +20,8 @@ namespace ATSAccessibility.Screens.Guidance {
 		}
 
 		public static void RegisterSettings() { }
+
+		/// <summary>Once a frame, from the module's tick.</summary>
+		public static void Tick() => TutorialGuide.Poll();
 	}
 }

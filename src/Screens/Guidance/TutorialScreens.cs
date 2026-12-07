@@ -59,18 +59,4 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		public override bool IsActive() => TutorialGuide.AwaitsAnyKey && TutorialGuide.Shown(TutorialGuide.Tip);
 	}
-
-	/// <summary>
-	/// Never shown. The screen manager asks every registered screen once a frame whether it is
-	/// showing, and an area has no other tick: this is where the tutorial bubble is watched for a
-	/// new text.
-	/// </summary>
-	public sealed class TutorialWatch: Screen {
-		public override string Key => "guidance.tutorial.watch";
-
-		public override bool IsActive() {
-			TutorialGuide.Poll();
-			return false;
-		}
-	}
 }
