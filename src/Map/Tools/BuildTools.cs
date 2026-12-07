@@ -121,8 +121,9 @@ namespace ATSAccessibility.Map.Tools {
 			bool gone = _removing == null || there == null || !ReferenceEquals(there.Object, _removing);
 			if (gone) {
 				_removing = null;
-				// The answer to the player's Shift+Space, or to their Yes in the game's popup.
-				MapToolsRegistration.Say(Loc.T("maptools.destroy.removed", new { name = _removingName }));
+				// The answer to the player's Shift+Space interrupts. After their Yes in the game's
+				// popup it follows the "Map" the closing popup leaves behind, and does not cut it.
+				Tts.Speak(Loc.T("maptools.destroy.removed", new { name = _removingName }), interrupt: !_removingAsked);
 			} else if (Eremite.MB.PopupsService.AnyPopupActive()) {
 				_removingAsked = true;
 			} else if (_removingAsked || Time.frameCount > _removingFrame + 30) {
