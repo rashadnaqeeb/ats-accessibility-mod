@@ -21,7 +21,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var difficulty = RelicText.DifficultyFor(model, RelicText.PreferredDifficulty());
 			RelicText.DifficultyLine(model, difficulty, doc);
 			if (model.workplaces != null && model.workplaces.Length > 0)
-				doc.Fact(Loc.T("tooltips.relic.workplaces"), model.workplaces.Length.ToString());
+				doc.Fact(Loc.T("tooltips.workplaces"), model.workplaces.Length.ToString());
 			BuildingRenderer.Specializations(model, null, doc);
 
 			Threats(model, difficulty, doc);
@@ -298,7 +298,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		internal static void Identity(RelicModel model, DetailsDoc doc) {
 			if (model.category != null) doc.Line(model.category.displayName.Text);
 			if (model.label != null) doc.Line(model.label.displayName.Text);
-			doc.Fact(Loc.T("tooltips.relic.danger"), model.dangerLevel.Localize());
+			doc.Fact(Loc.T("tooltips.danger"), model.dangerLevel.Localize());
 			doc.Text(model.Description);
 		}
 
@@ -382,16 +382,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>One goods slot: the good it takes, or the goods it takes one of.</summary>
 		internal static void Needs(DetailsDoc doc, GoodsSet set) {
 			if (set == null || set.goods == null) return;
-			var names = new List<string>();
-			var links = new List<object>();
-			foreach (GoodRef good in set.goods) {
-				if (good == null || good.good == null) continue;
-				names.Add(Details.NameOf(good));
-				links.Add(good);
-			}
-			if (links.Count == 0) return;
-			doc.Line(Loc.T(links.Count > 1 ? "tooltips.relic.needs_one_of" : "tooltips.relic.needs",
-				new { goods = string.Join(", ", names) }), links.ToArray());
+			int count = 0;
+			foreach (GoodRef good in set.goods)
+				if (good != null && good.good != null) count++;
+			doc.List(set.goods, goods => Loc.T(count > 1 ? "tooltips.relic.needs_one_of" : "tooltips.relic.needs", new { goods }));
 		}
 
 		internal static void WorkingEffects(DetailsDoc doc, RelicDecision decision) {
@@ -427,7 +421,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// the good, which is what the game's slot shows.</summary>
 		internal static string EffectName(EffectModel effect) {
 			if (effect is GoodsEffectModel goods && goods.good != null && goods.good.good != null)
-				return Loc.T("tooltips.amount_of", new { amount = goods.GetAmountText(), name = goods.good.DisplayName });
+				return GameData.Amount(goods.GetAmountText(), goods.good.DisplayName);
 			string name = effect.DisplayName;
 			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? effect.Description : name;
 		}

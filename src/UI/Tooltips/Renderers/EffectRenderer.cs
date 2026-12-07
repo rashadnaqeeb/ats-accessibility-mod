@@ -53,11 +53,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					return perk.Effect;
 				case PerkState state:
 					stacks = state.stacks;
-					// As the game's perk slot does: effects made during a game are known only to
-					// the settlement's own model service.
-					if (GameData.InSettlement) return GameMB.GameModelService.GetEffect(state.name);
-					var settings = GameData.Settings;
-					return settings != null && settings.ContainsEffect(state.name) ? settings.GetEffect(state.name) : null;
+					return GameData.Effect(state.name);
 				default:
 					return null;
 			}
@@ -92,7 +88,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Line(Kind(model, withLabel));
 			// The good an effect gives or takes, as the tooltip's counter shows it.
 			if (GameData.InSettlement && model.HasStoredAmount)
-				doc.Fact(Loc.T("tooltips.good.stored"), Try(() => model.GetStoredAmount.ToString()));
+				doc.Fact(Loc.T("tooltips.stored"), Try(() => model.GetStoredAmount.ToString()));
 			doc.Text(Try(model.GetTooltipFootnote));
 			State(model, doc);
 			Links(model, description, doc);
@@ -167,18 +163,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		/// <summary>"Concerns: A, B", each a link. Nothing when there is nothing to name.</summary>
-		public static void Concerns(List<object> things, DetailsDoc doc) {
-			var names = new List<string>();
-			var links = new List<object>();
-			foreach (object thing in things) {
-				string name = EffectLinks.NameOf(thing);
-				if (string.IsNullOrWhiteSpace(name)) continue;
-				names.Add(name);
-				links.Add(new DetailLink(thing, name));
-			}
-			if (names.Count > 0)
-				doc.Fact(Loc.T("tooltips.effect.concerns"), string.Join(", ", names), links.ToArray());
-		}
+		public static void Concerns(List<object> things, DetailsDoc doc) =>
+			doc.List(Loc.T("tooltips.effect.concerns"), things, EffectLinks.NameOf);
 	}
 
 	/// <summary>A building perk (an upgrade, a rainpunk engine level), from a

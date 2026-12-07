@@ -164,14 +164,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Line(field.Biome.displayName.Text);
 			var wanted = field.Biome.wantedGoods;
 			if (wanted == null || wanted.Length == 0 || !MB.MetaPerksService.AreTradeRoutesEnabled()) return;
-			var names = new List<string>();
-			var links = new List<object>();
-			foreach (GoodModel good in wanted) {
-				if (good == null) continue;
-				names.Add(good.displayName.Text);
-				links.Add(new DetailLink(good, good.displayName.Text));
-			}
-			doc.Line(Loc.T("tooltips.worldfield.wants", new { goods = string.Join(", ", names) }), links.ToArray());
+			doc.List(wanted, goods => Loc.T("tooltips.worldfield.wants", new { goods }));
 		}
 
 		// WorldFieldSealTooltip, or the shorter WorldFieldIronmanSealTooltip in the Queen's Hand
@@ -220,20 +213,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 			if (!field.State.taken) Rewards(modifier.rewards, doc);
 
-			WinGamesWithModifierGoalModel deed = null;
-			foreach (GoalModel goal in GameData.Settings.goals) {
-				if (goal is WinGamesWithModifierGoalModel candidate && candidate.modifier == modifier
-						&& !candidate.isLegacy && candidate.HasAccessTo()) {
-					deed = candidate;
-					break;
-				}
-			}
-			if (deed == null) {
-				doc.Line(GameData.Text("WorldUI_FieldTooltip_ModifierGoal_None"));
-				return;
-			}
-			doc.Text(deed.Description);
-			if (MB.GoalsService.IsCompleted(deed)) doc.Line(GameData.Text("GameUI_Orders_CompletedLower"));
+			WorldModifierRenderer.Goal(modifier, doc);
 		}
 
 		// WorldFieldTooltip: the least difficulty, the effects on the field, the Royal Resupply
@@ -303,18 +283,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		// Citadel resources, each opening the good behind it as the game's own slot does.
 		private static void Rewards(List<MetaCurrency> currencies, DetailsDoc doc) {
-			var names = new List<string>();
-			var links = new List<object>();
+			var given = new List<KeyValuePair<MetaCurrencyModel, int>>();
 			foreach (MetaCurrency currency in currencies) {
 				if (currency.IsNone()) continue;
 				var model = GameData.Settings.GetMetaCurrency(currency.name);
-				if (model == null || model.good == null) continue;
-				string name = model.DisplayName;
-				names.Add(Loc.T("tooltips.amount_of", new { amount = currency.amount, name }));
-				links.Add(new DetailLink(model.good, name));
+				if (model != null && model.good != null) given.Add(new KeyValuePair<MetaCurrencyModel, int>(model, currency.amount));
 			}
-			if (names.Count == 0) return;
-			doc.Fact(GameData.Text("WorldUI_FieldPanel_Rewards"), string.Join(", ", names), links.ToArray());
+			doc.List(GameData.Text("WorldUI_FieldPanel_Rewards"), given,
+				reward => GameData.Amount(reward.Value, reward.Key.DisplayName),
+				reward => reward.Key.good);
 		}
 
 #if DEBUG

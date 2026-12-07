@@ -8,6 +8,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			new PlainTextRenderer(),
 			new PlainDetailsRenderer(),
 			new GoodRenderer(),
+			new HostilityRenderer(),
 			new VillagerRenderer(),
 			// Glade events derive from the building types: these stay before the building renderers.
 			new RelicModelRenderer(),

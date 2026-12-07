@@ -35,7 +35,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var model = Model(thing, out int amount);
 			if (model == null) return null;
 			string name = model.displayName.Text;
-			return amount > 0 ? Loc.T("tooltips.amount_of", new { amount, name }) : name;
+			return amount > 0 ? GameData.Amount(amount, name) : name;
 		}
 
 		public override void Render(object thing, DetailsDoc doc) {
@@ -50,11 +50,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (var race in MB.StaticRecipesService.GetRacesWithNeedFor(model.Name)) named.Add(race);
 			doc.Text(model.Description, named);
 			if (model.category != null)
-				doc.Fact(Loc.T("tooltips.good.category"), model.category.displayName.Text);
+				doc.Fact(Loc.T("tooltips.category"), model.category.displayName.Text);
 
 			if (GameData.InSettlement) {
 				if (model.showStorageAmount)
-					doc.Fact(Loc.T("tooltips.good.stored"), GameMB.StorageService.GetAmount(model.Name).ToString());
+					doc.Fact(Loc.T("tooltips.stored"), GameMB.StorageService.GetAmount(model.Name).ToString());
 				string currency = GameData.Settings.tradeCurrency.displayName.Text;
 				doc.Line(Loc.T("tooltips.good.sell_value", new {
 					value = GameMB.TradeService.GetValueInCurrency(model).ToString("n2"), currency }));
@@ -62,9 +62,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					value = GameMB.TradeService.GetBuyValueInCurrency(model).ToString("n2"), currency }));
 			}
 
-			var products = MadeInto(model);
-			if (products.Count > 0)
-				doc.Line(Loc.T("tooltips.good.used_for", new { goods = Names(products) }), products.ToArray());
+			doc.List(MadeInto(model), goods => Loc.T("tooltips.good.used_for", new { goods }));
 		}
 
 		// The goods a workshop makes from this one, in the game's own order of workshops.
@@ -89,15 +87,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				foreach (GoodRef ingredient in set.goods)
 					if (ingredient.good == model) return true;
 			return false;
-		}
-
-		private static string Names(List<object> things) {
-			var names = new List<string>(things.Count);
-			foreach (object thing in things) {
-				string name = Details.NameOf(thing);
-				if (!string.IsNullOrEmpty(name)) names.Add(name);
-			}
-			return string.Join(", ", names);
 		}
 	}
 }
