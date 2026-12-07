@@ -12,7 +12,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Ir para marcador numerado",
   "maptools.bind.bookmark.wayNumbered": "Direção do marcador numerado",
   "maptools.place.no.blocked": "Bloqueado",
-  "maptools.place.max": "{name} no máximo, não é possível posicionar mais",
   "maptools.place.maxReached": "Máximo de {name} atingido",
   "maptools.place.placed": "{name} posicionado",
   "maptools.extent": "estende {parts}",

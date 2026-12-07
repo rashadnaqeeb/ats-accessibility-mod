@@ -12,7 +12,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Skocz do ponumerowanej zakładki",
   "maptools.bind.bookmark.wayNumbered": "Kierunek do ponumerowanej zakładki",
   "maptools.place.no.blocked": "Zablokowane",
-  "maptools.place.max": "{name} na maksimum, nie można postawić więcej",
   "maptools.place.maxReached": "Osiągnięto maksimum {name}",
   "maptools.place.placed": "{name} postawiony",
   "maptools.extent": "rozciąga się {parts}",

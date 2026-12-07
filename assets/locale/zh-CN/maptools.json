@@ -12,7 +12,6 @@
   "maptools.bind.bookmark.jumpNumbered": "跳到编号书签",
   "maptools.bind.bookmark.wayNumbered": "到编号书签的方向",
   "maptools.place.no.blocked": "已阻止",
-  "maptools.place.max": "{name} 已达上限，无法继续放置",
   "maptools.place.maxReached": "{name} 已达上限",
   "maptools.place.placed": "{name} 已放置",
   "maptools.extent": "延伸 {parts}",

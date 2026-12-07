@@ -12,7 +12,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Aller au signet numéroté",
   "maptools.bind.bookmark.wayNumbered": "Direction du signet numéroté",
   "maptools.place.no.blocked": "Bloqué",
-  "maptools.place.max": "{name} au maximum, impossible d'en placer plus",
   "maptools.place.maxReached": "Maximum {name} atteint",
   "maptools.place.placed": "{name} placé",
   "maptools.extent": "s'étend sur {parts}",

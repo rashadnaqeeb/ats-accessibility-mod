@@ -12,7 +12,6 @@
   "maptools.bind.bookmark.jumpNumbered": "ไปยังบุ๊กมาร์กหมายเลข",
   "maptools.bind.bookmark.wayNumbered": "ทิศทางไปยังบุ๊กมาร์กหมายเลข",
   "maptools.place.no.blocked": "ถูกบล็อก",
-  "maptools.place.max": "{name} ถึงขีดสูงสุด วางเพิ่มไม่ได้",
   "maptools.place.maxReached": "{name} ถึงขีดสูงสุดแล้ว",
   "maptools.place.placed": "วาง {name} แล้ว",
   "maptools.extent": "ขยาย {parts}",

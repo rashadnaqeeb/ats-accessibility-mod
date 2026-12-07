@@ -54,7 +54,6 @@ maptools.bind.bookmark.setNumbered = handler.settlement_key.help.set_n_bookmark
 maptools.bind.bookmark.jumpNumbered = handler.settlement_key.help.jump_n_bookmark
 maptools.bind.bookmark.wayNumbered = handler.settlement_key.help.dir_n_bookmark
 maptools.place.no.blocked = overlay.consumption.toggle.blocked
-maptools.place.max = handler.buildmode.at_max name
 maptools.place.maxReached = handler.buildmode.max_reached name
 maptools.place.placed = handler.buildmode.placed name
 maptools.extent = util.navigation.extension_format parts

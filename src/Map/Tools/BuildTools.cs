@@ -99,16 +99,10 @@ namespace ATSAccessibility.Map.Tools {
 		// placement. The watch above then takes it up.
 		private static bool StartPlacing(BuildingModel model) {
 			if (model == null || !SettlementMap.Loaded) return false;
-			string name = model.displayName.Text;
-			if (!GameMB.GameContentService.IsUnlocked(model) && !DebugModes.Construction) {
-				MapToolsRegistration.Say(Loc.T("maptools.place.locked", new { name }));
-				return false;
-			}
-			if (!GameMB.ConstructionService.CanConstruct(model)) {
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.place.max", new { name }));
-				return false;
-			}
+			// A refusal is the caller's to speak (it knows the game's own reason,
+			// BuildingModel.GetConstructionBlockDesc): here it is only answered.
+			if (!GameMB.GameContentService.IsUnlocked(model) && !DebugModes.Construction) return false;
+			if (!GameMB.ConstructionService.CanConstruct(model)) return false;
 			// Before the game makes its building, so that it starts on the cursor's tile.
 			if (!GamePointer.Hold()) return false;
 			GameMB.GameBlackboardService.BuildingConstructionRequested.OnNext(model);

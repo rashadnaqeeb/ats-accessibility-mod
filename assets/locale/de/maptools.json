@@ -12,7 +12,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Zum nummerierten Lesezeichen springen",
   "maptools.bind.bookmark.wayNumbered": "Richtung zum nummerierten Lesezeichen",
   "maptools.place.no.blocked": "Blockiert",
-  "maptools.place.max": "{name} am Maximum, keine weiteren platzierbar",
   "maptools.place.maxReached": "Maximum {name} erreicht",
   "maptools.place.placed": "{name} platziert",
   "maptools.extent": "erstreckt sich {parts}",

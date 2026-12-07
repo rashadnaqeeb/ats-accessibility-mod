@@ -36,8 +36,6 @@
 	"maptools.place.no.other": "not allowed here",
 	"maptools.place.something": "something",
 	"maptools.place.refused": "Cannot place: {reason}",
-	"maptools.place.locked": "{name} is not unlocked",
-	"maptools.place.max": "{name} at maximum, cannot place more",
 	"maptools.place.maxReached": "Maximum {name} reached",
 	"maptools.place.placed": "{name} placed",
 	"maptools.place.placedMany": "{count} {name} placed",

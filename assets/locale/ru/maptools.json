@@ -12,7 +12,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Перейти к нумерованной закладке",
   "maptools.bind.bookmark.wayNumbered": "Направление к нумерованной закладке",
   "maptools.place.no.blocked": "Заблокировано",
-  "maptools.place.max": "{name}: достигнут максимум, больше нельзя разместить",
   "maptools.place.maxReached": "Достигнут максимум {name}",
   "maptools.place.placed": "{name} размещено",
   "maptools.extent": "простирается на {parts}",
