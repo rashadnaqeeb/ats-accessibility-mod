@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Globalization;
 using ATSAccessibility.Localization;
 using Loadstar.Speech;
@@ -47,7 +48,8 @@ namespace ATSAccessibility.Speech {
 				var cat = Category(key);
 				return Loc.T("speech.voice.category_auto", new { category = CategoryLabel(key, cat?.Name ?? key) });
 			}
-			var voice = SpeechManager.Context?.GetVoice(Resolve(id));
+			if (SpeechManager.Context == null) return Loc.T("speech.voice.auto"); // a fallback cannot use a single voice's pick
+			var voice = SpeechManager.Context.GetVoice(Resolve(id));
 			if (voice == null) return Loc.T("speech.voice.unknown");
 			return VoiceLabel(voice);
 		}
@@ -60,6 +62,31 @@ namespace ATSAccessibility.Speech {
 		/// library supplied.</summary>
 		public static string CategoryLabel(string key, string libraryName)
 			=> LocalizationManager.GetOrDefault("speech", "speech.category." + key, libraryName);
+
+		/// <summary>One category of the voice list and the single voices offered in it.</summary>
+		public sealed class Offer {
+			public string Category;
+			public string Label;
+			public readonly List<string> Voices = new List<string>();
+		}
+
+		/// <summary>What the voice list offers below Automatic: Loadstar's categories with the voices
+		/// that can speak now, or under a fallback backend SAPI and the clipboard.</summary>
+		public static List<Offer> Offers() {
+			var offers = new List<Offer>();
+			if (SpeechManager.Context == null) {
+				foreach (var key in new[] { Sapi5Key, ClipboardKey })
+					offers.Add(new Offer { Category = key, Label = CategoryLabel(key, key) });
+				return offers;
+			}
+			foreach (var c in SpeechManager.Tree()) {
+				var offer = new Offer { Category = c.Key, Label = CategoryLabel(c.Key, c.Name) };
+				foreach (var v in c.Voices)
+					if (v.Available) offer.Voices.Add(Leaf(v.Id));
+				offers.Add(offer);
+			}
+			return offers;
+		}
 
 		public static SpeechCategory Category(string key) {
 			foreach (var c in SpeechManager.Tree())

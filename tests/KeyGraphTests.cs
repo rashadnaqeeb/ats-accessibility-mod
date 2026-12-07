@@ -119,6 +119,42 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void AVanishedLineLandsOnTheNextLineOfItsStop()
+        {
+            // "Return 12 Ale" is pressed and its line goes: focus belongs on "Return 16 Wine", not
+            // on the tab strip before the section.
+            var goods = new System.Collections.Generic.List<string> { "ale", "wine" };
+            var state = new GraphState();
+            var g = new KeyGraph(() =>
+            {
+                var b = new GraphBuilder();
+                b.BeginStop("tabs");
+                b.AddItem(Id("tab"), Vt("Storage"));
+                b.BeginStop("storage");
+                foreach (var good in goods) b.AddItem(Id(good), Vt(good));
+                b.BeginStop("after");
+                b.AddItem(Id("after"), Vt("After"));
+                return b.Build();
+            }, state);
+            g.Rerender();
+            Assert.True(g.Focus(Id("ale")));
+            goods.Remove("ale");
+            g.Rerender();
+            Assert.Equal(Id("wine"), state.CurKey);
+
+            goods.Add("mead"); // wine, mead: the last line goes, focus steps back within the stop
+            g.Rerender();
+            Assert.True(g.Focus(Id("mead")));
+            goods.Remove("mead");
+            g.Rerender();
+            Assert.Equal(Id("wine"), state.CurKey);
+
+            goods.Clear(); // the stop is empty: only then does focus leave it, backward
+            g.Rerender();
+            Assert.Equal(Id("tab"), state.CurKey);
+        }
+
+        [Fact]
         public void EnterLeavesAGroupWithItsOwnActivationAlone()
         {
             var state = new GraphState();

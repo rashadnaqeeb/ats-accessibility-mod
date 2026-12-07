@@ -121,6 +121,24 @@ namespace ATSAccessibility.UI.Graph
                     }
                 }
 
+                // The same within the Tab stop focus was in, for nodes with no landing group: the
+                // nearest survivor of that stop, next first, then previous. Removing a line (returning
+                // a good, picking an option) lands on the line that took its place, and never on
+                // another part of the screen while the stop still has something in it.
+                if (resolved == null && state.KeyOrder != null && state.LastStopKey != null)
+                {
+                    int oldIndex = IndexOf(state.KeyOrder, old);
+                    if (oldIndex >= 0)
+                    {
+                        for (int off = 1; off < state.KeyOrder.Count && resolved == null; off++)
+                        {
+                            resolved = StopSurvivorAt(render, state, oldIndex + off);
+                            if (resolved == null) resolved = StopSurvivorAt(render, state, oldIndex - off);
+                        }
+                        if (resolved != null) resolved = SlideToColumn(render, resolved, state.LastColumn);
+                    }
+                }
+
                 // Fallback: nearest survivor walking the previous order backward. The order interleaves
                 // row cells, so when a whole row vanished (an equipped item's row) the walk lands on
                 // the previous row's LAST cell — a different column. Slide along that row to the column
@@ -166,11 +184,23 @@ namespace ATSAccessibility.UI.Graph
             return n.Vtable != null && n.Vtable.LandGroup == state.LastLandGroup ? n.Id : null;
         }
 
-        // Track the focused node's landing group (null when it has none) for the row-vanish rule.
+        // A survivor at a previous-order index belonging to the stop focus was in, else null.
+        private static ControlId StopSurvivorAt(GraphRender render, GraphState state, int index)
+        {
+            if (index < 0 || index >= state.KeyOrder.Count) return null;
+            GraphNode n;
+            if (!render.Nodes.TryGetValue(state.KeyOrder[index], out n)) return null;
+            return Equals(n.StopKey, state.LastStopKey) ? n.Id : null;
+        }
+
+        // Track the focused node's landing group (null when it has none) and its stop, for the
+        // row-vanish rules.
         private static void RememberLandGroup(GraphRender render, GraphState state, ControlId key)
         {
             var node = render.NodeAt(key);
-            if (node != null) state.LastLandGroup = node.Vtable?.LandGroup;
+            if (node == null) return;
+            state.LastLandGroup = node.Vtable?.LandGroup;
+            state.LastStopKey = node.StopKey;
         }
 
         // Track the tabular column focus sits on (nodes outside tables leave it untouched, so a detour
@@ -265,6 +295,7 @@ namespace ATSAccessibility.UI.Graph
             if (node.StopKey != null) _state.StopMemory[node.StopKey] = node.Id;
             if (node.Vtable != null && node.Vtable.Column >= 0) _state.LastColumn = node.Vtable.Column;
             _state.LastLandGroup = node.Vtable?.LandGroup; // row-vanish rule (see Reconcile tier 3)
+            _state.LastStopKey = node.StopKey;
         }
 
         /// <summary>Focus <paramref name="id"/> slid to <paramref name="prefCol"/> within its row (the
