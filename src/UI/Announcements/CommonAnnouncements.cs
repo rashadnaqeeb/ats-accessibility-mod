@@ -31,9 +31,4 @@ namespace ATSAccessibility.UI.Announcements {
 	public sealed class PositionAnnouncement: Announcement {
 		public override string Key => "position";
 	}
-
-	public sealed class CountAnnouncement: Announcement {
-		public override string Key => "count";
-	}
-
 }

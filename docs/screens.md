@@ -269,7 +269,7 @@ A screen's Escape presses the view's own close control.
 
 ## Type-ahead
 
-Letters typed on a screen search the focused Tab stop and land on the best match. While a search is live, Backspace takes the last letter off and searches again (held, it keeps deleting; with nothing left it says "Search cleared"); it never right-clicks then. A search stays live for two seconds after the last letter typed or taken off, or the last step through its results; after that Backspace is the right click again. A screen does nothing for any of this.
+Letters typed on a screen search the focused Tab stop and land on the best match. A letter that takes the search past everything in the list is not searched anew: the search says nothing matches, stays on its hit, and keeps that letter aside (further letters join it, so typing a word that is not there never wanders off elsewhere). While a search is live, Backspace takes the last letter off and searches again (held, it keeps deleting; with nothing left it says "Search cleared"); it never right-clicks then. Backspace takes the letters that matched nothing off first. A search stays live for two seconds after the last letter typed or taken off, or the last step through its results; after that Backspace is the right click again, and the next letter starts a new search. A screen does nothing for any of this.
 
 ## Speech
 

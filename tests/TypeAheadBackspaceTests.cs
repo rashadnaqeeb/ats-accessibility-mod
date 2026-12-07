@@ -7,6 +7,7 @@ namespace ATSAccessibility.Tests
     public class TypeAheadBackspaceTests
     {
         private static readonly string[] Items = { "Farm", "Field Kitchen", "Fishing Hut", "Forager" };
+        private static readonly string[] Menu = { "Play", "Options", "Quit" };
 
         private static (TypeAheadSearch search, List<int> landed) Make()
         {
@@ -55,6 +56,59 @@ namespace ATSAccessibility.Tests
             Assert.False(search.Backspace());
             Assert.False(search.IsSearchActive);
             Assert.False(search.HasBuffer);
+        }
+    
+        [Fact]
+        public void ALetterThatMatchesNothingIsDroppedAndTheSearchStays()
+        {
+            var search = new TypeAheadSearch();
+            var landed = new List<int>();
+            var missed = new List<string>();
+            search.OnNoMatch = missed.Add;
+            foreach (char c in "fix")
+            {
+                search.AddChar(c);
+                search.Search(Items.Length, i => Items[i], landed.Add);
+            }
+            Assert.Equal(1, landed[landed.Count - 1]);    // still on Field Kitchen, where "fi" landed
+            Assert.Equal("fix", missed[missed.Count - 1]); // "fix, no match"
+            Assert.Equal("fi", search.Buffer);
+            Assert.True(search.IsSearchActive);
+        }
+
+        [Fact]
+        public void TypingAWordThatIsNotThereNeverWanders()
+        {
+            // "credits" at the main menu: "it" would match Quit if each failure started anew.
+            var search = new TypeAheadSearch();
+            var landed = new List<int>();
+            var missed = new List<string>();
+            search.OnNoMatch = missed.Add;
+            foreach (char c in "credits")
+            {
+                search.AddChar(c);
+                search.Search(Menu.Length, i => Menu[i], landed.Add);
+            }
+            Assert.Empty(landed);
+            Assert.Equal("credits", missed[missed.Count - 1]);
+        }
+
+        [Fact]
+        public void BackspaceTakesTheUnmatchedLettersOffFirst()
+        {
+            var search = new TypeAheadSearch();
+            var landed = new List<int>();
+            search.OnNoMatch = _ => { };
+            foreach (char c in "fixy")
+            {
+                search.AddChar(c);
+                search.Search(Items.Length, i => Items[i], landed.Add);
+            }
+            Assert.True(search.Backspace());
+            Assert.True(search.HasUnmatched);              // "fix"
+            Assert.True(search.Backspace());
+            Assert.False(search.HasUnmatched);             // "fi", on the hit
+            Assert.Equal("fi", search.Typed);
         }
     }
 }

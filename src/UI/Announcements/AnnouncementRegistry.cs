@@ -9,8 +9,7 @@ namespace ATSAccessibility.UI.Announcements {
 	/// <summary>
 	/// Builds the announcement settings. For EVERY concrete
 	/// <see cref="Announcement"/> subclass: a global category <c>announcements.{key}</c> with an
-	/// <c>enabled</c> toggle (plus anything a static <c>RegisterSettings(CategorySetting)</c> on the
-	/// announcement declares), hidden from the UI unless the announcement carries
+	/// <c>enabled</c> toggle, hidden from the UI unless the announcement carries
 	/// <see cref="ShowInGlobalSettingsAttribute"/>. For EVERY control type in
 	/// <see cref="ControlTypes.All"/>: per-type overrides at <c>ui.{type}.announcements.{kind}.enabled</c>,
 	/// a <see cref="NullableBoolSetting"/> that inherits the global toggle until the player overrides
@@ -104,8 +103,6 @@ namespace ATSAccessibility.UI.Announcements {
 			var category = EnsureGlobalCategory(key);
 			// Created either way (per-type overrides need it as a fallback); shown only if opted in.
 			category.Hidden = annType.GetCustomAttribute<ShowInGlobalSettingsAttribute>() == null;
-			annType.GetMethod("RegisterSettings", BindingFlags.Public | BindingFlags.Static,
-				null, new[] { typeof(CategorySetting) }, null)?.Invoke(null, new object[] { category });
 		}
 
 		// Mirror a global setting as a Nullable* override that inherits from it. Only Bool globals exist;

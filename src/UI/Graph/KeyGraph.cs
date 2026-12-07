@@ -15,8 +15,8 @@ namespace ATSAccessibility.UI.Graph
 
     /// <summary>
     /// The navigation engine: a directed graph of controls rebuilt from a render callback on each
-    /// operation, with focus persisting in an external <see cref="GraphState"/>. Ported from Tanglebeep
-    /// (with permission), itself from Factorio Access's key-graph.lua. Two invariants carry over:
+    /// operation, with focus persisting in an external <see cref="GraphState"/>. Adapted from
+    /// Tanglebeep's key graph, with permission. Two invariants:
     ///
     /// <para><b>Down-right total order</b> (<see cref="ComputeOrder"/>): from the start node, go right
     /// until stuck, queueing each down — visits a planar UI in reading order. Nodes down-right can't reach
@@ -26,8 +26,9 @@ namespace ATSAccessibility.UI.Graph
     /// land on the nearest survivor rather than jumping to the start — following the backing object that
     /// moved (tier 1) or the logical control whose backing object was rebuilt (tier 2) first.</para>
     ///
-    /// Extensions over the original: Tab-stop cycling and region jumps as operations over node metadata
-    /// (with per-stop remembered positions), and per-node secondary/tooltip/adjust behaviors.
+    /// Also: Tab-stop cycling and region jumps as operations over node metadata (with per-stop
+    /// remembered positions), tree operations over expandable groups, and the per-node activate,
+    /// secondary, details and adjust behaviors.
     /// </summary>
     public sealed class KeyGraph
     {
@@ -374,8 +375,8 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
-        /// <summary>Cycle to the next/previous Tab-stop (declaration order), landing on the stop's
-        /// remembered position (else its first node). <paramref name="wrap"/> continues past the ends;
+        /// <summary>Cycle to the next/previous Tab-stop (declaration order), landing as
+        /// <see cref="StopLanding(object)"/> does. <paramref name="wrap"/> continues past the ends;
         /// without it, at the last/first stop the result is not-moved (the caller may blur instead).</summary>
         public MoveResult MoveStop(int dir, bool wrap)
         {
@@ -471,9 +472,9 @@ namespace ATSAccessibility.UI.Graph
             return stops;
         }
 
-        /// <summary>Where focus lands when entering a stop with no active cursor: the remembered
-        /// position, else the SELECTED member (a radio/tab/list item currently checked — the old
-        /// RepresentativeChild behavior; a boon on long lists), else the stop's first node.</summary>
+        /// <summary>Where focus lands when entering a stop: the remembered position, else the SELECTED
+        /// member (the checked radio, tab or option, so a long list opens on the current pick), else
+        /// the stop's first node.</summary>
         public GraphNode StopLanding(object stopKey) => StopLanding(_current, _state, stopKey);
 
         internal static GraphNode StopLanding(GraphRender render, GraphState state, object stopKey)
@@ -492,19 +493,9 @@ namespace ATSAccessibility.UI.Graph
         }
 
         /// <summary>The first node in a stop that reads as SELECTED — carries a non-empty selected-kind
-        /// announcement part (SelectionItem / ChoiceOption / Tab / radio all declare one), or null.</summary>
+        /// announcement part (choice options, tabs and other picks declare one), or null.</summary>
         public static GraphNode SelectedNodeInStop(GraphRender render, object stopKey)
         {
-            // Explicit landing hints first (an opted-in multi-select's first toggled-on item).
-            foreach (var n in render.Order)
-            {
-                if (!Equals(n.StopKey, stopKey)) continue;
-                var hint = n.Vtable?.LandHere;
-                if (hint == null) continue;
-                bool land = false;
-                try { land = hint(); } catch { }
-                if (land) return n;
-            }
             foreach (var n in render.Order)
             {
                 if (!Equals(n.StopKey, stopKey)) continue;
@@ -551,7 +542,7 @@ namespace ATSAccessibility.UI.Graph
         }
 
         /// <summary>Right on a group: expand (auto-recollapse when it turns out empty), or descend into an
-        /// expanded one. Right elsewhere in a tree: Leaf (consume). Assumes a current render.</summary>
+        /// expanded one. Right elsewhere in a tree: Leaf (consume). Rerenders first.</summary>
         public TreeResult TreeRight()
         {
             var result = new TreeResult { Kind = TreeMove.None };
@@ -593,8 +584,6 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
-        /// <summary>Left on an expanded group: collapse. Left elsewhere in a tree: ascend to the nearest
-        /// focusable ancestor. Assumes a current render.</summary>
         /// <summary>Enter on a group that has no activation of its own: expand it when collapsed,
         /// collapse it when expanded. Focus stays on the header. <see cref="TreeMove.None"/> when the
         /// focused node is not such a group (it is not expandable, or Enter already means something
@@ -630,6 +619,8 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
+        /// <summary>Left on an expanded group: collapse. Left elsewhere in a tree: ascend to the nearest
+        /// focusable ancestor. Rerenders first.</summary>
         public TreeResult TreeLeft()
         {
             var result = new TreeResult { Kind = TreeMove.None };
@@ -662,7 +653,7 @@ namespace ATSAccessibility.UI.Graph
         }
 
         /// <summary>Home/End inside a tree: the first/last node sharing the focused node's parent (its
-        /// siblings at the current depth). Assumes a current render.</summary>
+        /// siblings at the current depth). Rerenders first.</summary>
         public MoveResult MoveToSiblingEdge(bool first)
         {
             var result = default(MoveResult);
@@ -686,8 +677,8 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
-        // Change a group's expansion: through its vtable override when declared (the adapter driving a
-        // retained Container), else the persistent set.
+        // Change a group's expansion: through its vtable override when declared (a screen whose
+        // expansion lives in the game's view or its own set), else the persistent set.
         private void SetExpanded(GraphNode group, bool expanded)
         {
             if (expanded && group.Vtable.OnExpand != null) { group.Vtable.OnExpand(); return; }

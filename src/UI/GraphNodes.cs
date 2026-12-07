@@ -5,8 +5,8 @@ using ATSAccessibility.UI.Graph;
 namespace ATSAccessibility.UI {
 	/// <summary>
 	/// Game-agnostic node factories: assemble <see cref="NodeVtable"/>s with the shared spoken
-	/// conventions (the label first, the role word from the control type, "disabled", "selected",
-	/// "n of m"). Every behavior is a closure the caller supplies, so these know nothing of the game:
+	/// conventions (the label first, the role word from the control type, "disabled", "selected").
+	/// Positions ("n of m") are stamped by the builder. Every behavior is a closure the caller supplies, so these know nothing of the game:
 	/// a screen passes a closure that presses the live control (<see cref="Controls.Press"/>) or sets
 	/// it, and reads labels and values live. The factories for the game's own controls live in
 	/// <c>src/UI/Controls</c> and build on these.
@@ -15,11 +15,6 @@ namespace ATSAccessibility.UI {
 	/// returned vtable.
 	/// </summary>
 	public static class GraphNodes {
-		/// <summary>An "index of count" part. Off by default (terse speech); the builder also stamps
-		/// positions automatically for list items, so most screens never need this.</summary>
-		public static NodeAnnouncement Position(int index, int count)
-			=> new NodeAnnouncement(() => Loc.T("common.nav.position", new { index, count }), kind: AnnouncementKinds.Position);
-
 		/// <summary>The label part (always first in the standard order).</summary>
 		public static NodeAnnouncement LabelPart(Func<string> label)
 			=> new NodeAnnouncement(label, kind: AnnouncementKinds.Label);
@@ -67,12 +62,11 @@ namespace ATSAccessibility.UI {
 		/// <paramref name="pressWhenDisabled"/> is true, so a game button that answers a refused click
 		/// with its own failed-click sound gets the click; otherwise Enter on it does nothing.</summary>
 		public static NodeVtable Button(Func<string> label, Action activate, Func<bool> enabled = null,
-			NodeAnnouncement position = null, bool pressWhenDisabled = false) {
+			bool pressWhenDisabled = false) {
 			var anns = new List<NodeAnnouncement> {
 				LabelPart(label),
 				DisabledPart(enabled),
 			};
-			if (position != null) anns.Add(position);
 			return new NodeVtable {
 				ControlType = ControlTypes.Button,
 				Announcements = anns,
@@ -90,7 +84,7 @@ namespace ATSAccessibility.UI {
 		/// false and the live value part speaks the settled state. The value part is LIVE, so a
 		/// game-driven flip under focus announces itself.</summary>
 		public static NodeVtable Toggle(Func<string> label, Func<bool> isChecked, Action onToggle,
-			Func<bool> enabled = null, NodeAnnouncement position = null, bool announceOnActivate = true) {
+			Func<bool> enabled = null, bool announceOnActivate = true) {
 			Func<string> value = () => Loc.T(isChecked != null && isChecked() ? "common.value.on" : "common.value.off");
 			var anns = new List<NodeAnnouncement> {
 				LabelPart(label),
@@ -99,7 +93,6 @@ namespace ATSAccessibility.UI {
 				ValuePart(value),
 				DisabledPart(enabled),
 			};
-			if (position != null) anns.Add(position);
 			return new NodeVtable {
 				ControlType = ControlTypes.Toggle,
 				Announcements = anns,
@@ -116,14 +109,13 @@ namespace ATSAccessibility.UI {
 		/// Right and Left call <paramref name="adjust"/> with a sign of +1 or -1 and large = true with
 		/// Shift, before any navigation. The value is spoken after each step.</summary>
 		public static NodeVtable Slider(Func<string> label, Func<string> value, Action<int, bool> adjust,
-			Func<bool> enabled = null, Func<string> description = null, NodeAnnouncement position = null) {
+			Func<bool> enabled = null, Func<string> description = null) {
 			var anns = new List<NodeAnnouncement> {
 				LabelPart(label),
 				ValuePart(value),
 				DisabledPart(enabled),
 			};
 			if (description != null) anns.Add(TooltipPart(description));
-			if (position != null) anns.Add(position);
 			return new NodeVtable {
 				ControlType = ControlTypes.Slider,
 				Announcements = anns,
@@ -138,13 +130,11 @@ namespace ATSAccessibility.UI {
 
 		/// <summary>One option of a single-select group ("label[, radio button][, selected]"): a
 		/// dropdown option, a choice in a list. Enter selects it.</summary>
-		public static NodeVtable ChoiceOption(Func<string> label, Func<bool> selected, Action select,
-			NodeAnnouncement position = null) {
+		public static NodeVtable ChoiceOption(Func<string> label, Func<bool> selected, Action select) {
 			var anns = new List<NodeAnnouncement> {
 				LabelPart(label),
 				SelectedPart(selected),
 			};
-			if (position != null) anns.Add(position);
 			return new NodeVtable {
 				ControlType = ControlTypes.RadioButton,
 				Announcements = anns,
@@ -158,14 +148,13 @@ namespace ATSAccessibility.UI {
 		/// adjust, since in a tree those collapse and ascend. The value part is LIVE, so returning from
 		/// the list with a new pick announces it.</summary>
 		public static NodeVtable Dropdown(Func<string> label, Func<string> value, Action openList,
-			Func<bool> enabled = null, Func<string> description = null, NodeAnnouncement position = null) {
+			Func<bool> enabled = null, Func<string> description = null) {
 			var anns = new List<NodeAnnouncement> {
 				LabelPart(label),
 				ValuePart(value),
 				DisabledPart(enabled),
 			};
 			if (description != null) anns.Add(TooltipPart(description));
-			if (position != null) anns.Add(position);
 			return new NodeVtable {
 				ControlType = ControlTypes.ComboBox,
 				Announcements = anns,
@@ -178,13 +167,11 @@ namespace ATSAccessibility.UI {
 		}
 
 		/// <summary>A tab ("label[, tab][, selected]"): Enter selects it and says "selected" at once.</summary>
-		public static NodeVtable Tab(Func<string> label, Func<bool> selected, Action select,
-			NodeAnnouncement position = null) {
+		public static NodeVtable Tab(Func<string> label, Func<bool> selected, Action select) {
 			var anns = new List<NodeAnnouncement> {
 				LabelPart(label),
 				SelectedPart(selected),
 			};
-			if (position != null) anns.Add(position);
 			return new NodeVtable {
 				ControlType = ControlTypes.Tab,
 				Announcements = anns,
