@@ -90,16 +90,20 @@ namespace ATSAccessibility.Screens.Settlement {
 
 			string name = next.Name;
 			var resolve = GameMB.ResolveService;
-			string line = Loc.T("settlement.readout.species.text", new {
-				species = next.pluralName.Text,
-				population = GameMB.VillagersService.GetRaceAmount(name),
-				resolve = resolve.GetRoundedResolveFor(name),
-				target = resolve.GetTargetResolveFor(name),
-			});
-			if (!GameMB.EffectsService.IsReputationFromResolveBlocked())
-				line += ", " + Loc.T("settlement.readout.species.threshold", new { threshold = resolve.GetMinResolveForReputation(name) });
-			if (resolve.IsRaceLeaving(name)) line += ", " + Loc.T("settlement.species.leaving");
-			return line;
+			int population = GameMB.VillagersService.GetRaceAmount(name);
+			// The resolve that starts giving reputation is left out while an effect stops resolve
+			// from giving any.
+			string line = GameMB.EffectsService.IsReputationFromResolveBlocked()
+				? Loc.T("settlement.readout.species.unrewarded", new { species = next.pluralName.Text, population, resolve = resolve.GetRoundedResolveFor(name) })
+				: Loc.T("settlement.readout.species.text", new {
+					species = next.pluralName.Text,
+					population,
+					resolve = resolve.GetRoundedResolveFor(name),
+					threshold = resolve.GetMinResolveForReputation(name),
+				});
+			return Spoken.Join(line,
+				Loc.T("settlement.readout.species.target", new { target = resolve.GetTargetResolveFor(name) }),
+				resolve.IsRaceLeaving(name) ? Loc.T("settlement.species.leaving") : null);
 		}
 
 		// ---- T ----

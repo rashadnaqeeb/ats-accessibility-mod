@@ -64,7 +64,8 @@ namespace ATSAccessibility.Screens.Settlement {
 
 			// The countdown the game starts when impatience is full.
 			var grace = HudViews.Get<GracePeriodTimer>();
-			if (grace != null) b.Line(grace, () => Loc.T("settlement.status.grace", new { time = grace.counter.text }));
+			if (grace != null)
+				b.Line(grace, () => Loc.T("settlement.status.grace", new { time = Duration(GameMB.StateService.GameObjectives.gracePeriodLeft) }));
 		}
 
 		// ---- hostility ----
@@ -97,14 +98,25 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static bool SeasonLocked(CalendarDisplay calendar) => GraphBuilderControls.Shown(calendar.lockTooltipTrigger);
 
-		/// <summary>"Drizzle, year 2, 01:35 left".</summary>
+		/// <summary>"Drizzle, 1 minutes 35 seconds remaining, Year 2".</summary>
 		internal static string SeasonLine() {
 			var service = GameMB.CalendarService;
 			return Loc.T("settlement.status.season", new {
 				season = service.Season.Localize(),
 				year = service.Year,
-				time = GameData.MinSec(Mathf.Max(0f, service.GetTimeTillNextSeasonChange())),
+				time = Duration(service.GetTimeTillNextSeasonChange()),
 			});
+		}
+
+		/// <summary>A length of time in words. The HUD's clocks tick every second, so these lines
+		/// are read when asked for and never as a live value.</summary>
+		internal static string Duration(float seconds) {
+			int total = Mathf.Max(0, Mathf.CeilToInt(seconds));
+			int minutes = total / 60;
+			seconds = total % 60;
+			if (minutes == 0) return Loc.T("settlement.time.seconds", new { seconds });
+			if (seconds == 0) return Loc.T("settlement.time.minutes", new { minutes });
+			return Loc.T("settlement.time.minutes_seconds", new { minutes, seconds });
 		}
 
 		// ---- the smaller gauges ----
