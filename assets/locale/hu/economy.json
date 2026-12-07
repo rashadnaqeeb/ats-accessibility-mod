@@ -22,6 +22,7 @@
   "economy.altar.skipped": "Kihagyva",
   "economy.forge.rating": "értékelés {rating} per {max}",
   "economy.forge.link": "A büntetés ezt javítja: {part}",
+  "economy.forge.no_penalty": "nincs",
   "economy.forge.name": "Név",
   "economy.forge.random_name": "Véletlenszerű név",
   "economy.forge.picture": "Kép cseréje",

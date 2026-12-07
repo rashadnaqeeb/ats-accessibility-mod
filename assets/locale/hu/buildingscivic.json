@@ -27,6 +27,7 @@
   "buildingscivic.port.phase.collecting": "áruk összegyűjtése",
   "buildingscivic.port.phase.traveling": "úton",
   "buildingscivic.port.phase.returned": "visszatért",
+  "buildingscivic.port.no_category": "nincs",
   "buildingscivic.port.category": "Tervrajzkategória",
   "buildingscivic.port.no_blueprint": "Ezen az expedíción nincs tervrajz",
   "buildingscivic.port.blueprint": "Tervrajz",

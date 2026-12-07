@@ -3,7 +3,7 @@
   "scanner.empty": "üres",
   "scanner.gone": "már nincs ott",
   "scanner.count": "{index} per {total}",
-  "scanner.jump.no_return": "nincs ugrás, ahonnan vissza lehetne térni",
+  "scanner.jump.no_return": "nincs hová visszatérni",
   "scanner.search.prompt": "Keresés",
   "scanner.search.results": "Keresési találatok",
   "scanner.search.no_match": "nincs találat: {query}",

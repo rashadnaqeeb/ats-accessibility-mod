@@ -22,7 +22,7 @@
   "events.setting.construction": "Építés kész",
   "events.setting.hearth_fire": "Tűzhely meggyújtva vagy kialudt",
   "events.setting.hearth_level": "Tűzhely-szint változása",
-  "events.setting.hearth_corrupted": "Tűzhely rontás alatt",
+  "events.setting.hearth_corrupted": "Tűzhely megrontva",
   "events.setting.altar_pick": "Oltári választás vihar idején",
   "events.setting.sacrifice": "Áldozat leállt",
   "events.setting.idle": "Tétlen épület",
@@ -49,8 +49,16 @@
   "events.trader.departed": "Kereskedő távozott",
   "events.expedition.departed": "Expedíció elindult",
   "events.glade.revealed": "Tisztás felfedezve",
+  "events.glade.revealed.dangerous": "Veszélyes tisztás felfedezve",
+  "events.glade.revealed.forbidden": "Tiltott tisztás felfedezve",
   "events.glades.revealed": {
     "other": "{count} tisztás felfedezve"
+  },
+  "events.glades.dangerous": {
+    "other": "{count} veszélyes"
+  },
+  "events.glades.forbidden": {
+    "other": "{count} tiltott"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "{relic} megoldva",
@@ -81,7 +89,7 @@
   "events.reputation.gained": "Szerzett Hírnév: {amount}",
   "events.alerts.standing": "Figyelmeztetések: {list}",
   "events.history": "Események",
-  "events.history.no_place": "Nincs helye",
+  "events.history.no_place": "Nincs hozzá hely",
   "events.bind.buffer.prev": "Előző áttekintő lista",
   "events.bind.buffer.next": "Következő áttekintő lista",
   "events.bind.line.prev": "Áttekintő lista előző sora",

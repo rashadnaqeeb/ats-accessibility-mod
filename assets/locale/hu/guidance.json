@@ -7,7 +7,7 @@
   "guidance.wiki.clear": "Keresés törlése",
   "guidance.wiki.empty": "Nincs bejegyzés",
   "guidance.tutorial.with_hint": "{text} {hint}",
-  "guidance.tutorial.wait": "Várj, az oktatójáték még nem áll készen",
+  "guidance.tutorial.wait": "Várj, az oktatójáték még nem folytatható",
   "guidance.tutorial.none": "Nincs oktatójáték-utasítás",
   "guidance.tutorial.hint.camera": "Billentyűzettel: a térképkurzort ezekkel mozgathatod: {keys}.",
   "guidance.tutorial.hint.blueprint": "Billentyűzettel: {next}, amíg ezt nem hallod: {stop}, majd {press} a Tervrajzok soron.",
