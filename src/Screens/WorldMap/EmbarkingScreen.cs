@@ -42,7 +42,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		protected override string Title(EmbarkScreen view) => view.biomName.text;
 
-		protected override Component CloseControl(EmbarkScreen view) => view.cancelButton;
+		// Escape is left to the default: the cancel button while the game itself takes Escape there
+		// (its BackableButton), and nothing during the tutorial, when the game switches that off.
 
 		protected override void Build(GraphBuilder b, EmbarkScreen view) {
 			var panel = view.fieldPanel;
