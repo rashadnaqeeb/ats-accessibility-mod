@@ -99,6 +99,12 @@ namespace ATSAccessibility.UI.Tooltips {
 			}
 		}
 
+		/// <summary>The name the game's tooltip gives a live control, for labelling a control that
+		/// shows only an icon: the header of its plain tooltip, or the name of the model its slot
+		/// holds. Read at rest (no tooltip is shown), so a label may call it on every render. Null
+		/// when the control has no trigger the mod can read that way.</summary>
+		public static string NameOfControl(Component control) => TooltipReader.NameOf(control);
+
 		/// <summary>The thing's details as spoken lines, for a caller that has no screen to open
 		/// (a readout on the map). Empty when it has none.</summary>
 		/// <param name="withTitle">False leaves out the first line, the thing's name, for a

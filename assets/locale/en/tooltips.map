@@ -1,0 +1,7 @@
+tooltips.icon.under_construction = nav.bsn.status.under_construction
+tooltips.icon.villagers = common.villagers
+tooltips.stars.0 = common.sprite.grade_0
+tooltips.stars.1 = common.sprite.grade_1
+tooltips.stars.2 = common.sprite.grade_2
+tooltips.stars.3 = common.sprite.grade_3
+tooltips.good.sell_value = overlay.trade_routes.offer.sells value currency
