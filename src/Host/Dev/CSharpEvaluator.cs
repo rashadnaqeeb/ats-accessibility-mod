@@ -55,29 +55,28 @@ namespace ATSAccessibility.Dev {
 			} catch { /* a missing default namespace should not sink the evaluator */ }
 		}
 
-		/// <summary>Compile a bool expression once, for /wait to run every frame. Null with
-		/// <paramref name="error"/> set when it does not compile.</summary>
+		/// <summary>Turn a bool expression into a delegate, for /wait to run every frame. Null with
+		/// <paramref name="error"/> set when it does not compile. The expression is evaluated as a
+		/// lambda through the same path as /eval: the evaluator's separate Compile entry point fails
+		/// on some game types.</summary>
 		public Func<bool> CompilePredicate(string expression, out string error) {
 			if (_evaluator == null) Initialize();
 			error = null;
 			int reportStart = _report.GetStringBuilder().Length;
-			CompiledMethod method;
+			object result = null;
+			bool set = false;
 			try {
-				method = _evaluator.Compile("(bool)(" + expression.Trim().TrimEnd(';') + ");");
+				_evaluator.Evaluate("new System.Func<bool>(() => (" + expression.Trim().TrimEnd(';') + "));", out result, out set);
 			} catch (Exception e) {
 				error = e.Message;
 				return null;
 			}
 			string diagnostics = _report.ToString().Substring(reportStart).Trim();
-			if (method == null || diagnostics.Length > 0) {
-				error = diagnostics.Length > 0 ? diagnostics : "expression did not compile";
+			if (!set || !(result is Func<bool>) || diagnostics.Length > 0) {
+				error = diagnostics.Length > 0 ? diagnostics : "not a bool expression";
 				return null;
 			}
-			return () => {
-				object result = null;
-				method(ref result);
-				return result is bool b && b;
-			};
+			return (Func<bool>)result;
 		}
 
 		/// <summary>Compile and run <paramref name="code"/>; return output and result or errors.</summary>

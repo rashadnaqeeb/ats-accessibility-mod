@@ -52,6 +52,9 @@ namespace ATSAccessibility.UI.Controls {
 			ExecuteEvents.Execute(target, data, ExecuteEvents.pointerDownHandler);
 			ExecuteEvents.Execute(target, data, ExecuteEvents.pointerUpHandler);
 			ExecuteEvents.Execute(target, data, ExecuteEvents.pointerClickHandler);
+			// Pointer down selects a Selectable, and the game's UI module sends Enter to the selected
+			// object later in the same frame. The key that caused this press must not press it again.
+			if (eventSystem.currentSelectedGameObject == target) eventSystem.SetSelectedGameObject(null);
 			return true;
 		}
 

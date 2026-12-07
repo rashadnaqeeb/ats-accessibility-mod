@@ -60,6 +60,7 @@ namespace ATSAccessibility.Dev {
 
 		private static string Describe(Transform t) {
 			var parts = new List<string>();
+			var views = new List<string>();
 			var canvasGroup = t.GetComponent<CanvasGroup>();
 			if (canvasGroup != null && (canvasGroup.alpha <= 0f || !canvasGroup.interactable))
 				parts.Add("group alpha " + canvasGroup.alpha.ToString("0.##") + (canvasGroup.interactable ? "" : " not interactable"));
@@ -74,8 +75,14 @@ namespace ATSAccessibility.Dev {
 					case TMP_InputField input: parts.Add("InputField \"" + input.text + "\"" + Flags(input)); break;
 					case TMP_Text text: if (!string.IsNullOrWhiteSpace(text.text)) parts.Add("\"" + text.text.Replace("\n", " / ") + "\""); break;
 					case Text legacy: if (!string.IsNullOrWhiteSpace(legacy.text)) parts.Add("\"" + legacy.text.Replace("\n", " / ") + "\""); break;
+					default:
+						// The game's own view classes: name them, so a reader knows which class to open.
+						if (c != null && c.GetType().Namespace != null && c.GetType().Namespace.StartsWith("Eremite"))
+							views.Add(c.GetType().Name);
+						break;
 				}
 			}
+			if (views.Count > 0) parts.Add("[" + string.Join(" ", views) + "]");
 			return parts.Count == 0 ? null : string.Join(", ", parts);
 		}
 

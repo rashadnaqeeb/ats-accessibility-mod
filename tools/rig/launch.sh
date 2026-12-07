@@ -20,7 +20,8 @@ run="${NOTPROTON_RUN:-$(ls -d "$STEAM_ROOT"/compatibilitytools.d/notproton-*/run
 [ -x "$run" ] || die "NotProton's run script not found (set NOTPROTON_RUN)"
 
 mkdir -p "$rig/logs"
-front_before=$(lsappinfo info -only name "$(lsappinfo front)" 2>/dev/null | cut -d'"' -f4)
+front_app() { lsappinfo info "$(lsappinfo front)" 2>/dev/null | head -1 | cut -d'"' -f2; }
+front_before=$(front_app)
 
 (
   cd "$rig/game"
@@ -44,8 +45,9 @@ echo "launched; front app before: ${front_before:-unknown}"
 i=0
 while [ $i -lt 180 ]; do
   if dev_up; then
-    front_after=$(lsappinfo info -only name "$(lsappinfo front)" 2>/dev/null | cut -d'"' -f4)
+    front_after=$(front_app)
     echo "dev server up after ${i}s; front app now: ${front_after:-unknown}"
+    if [ "$front_after" != "$front_before" ]; then echo "warning: the front app changed during launch (the game may have taken focus)"; fi
     exit 0
   fi
   sleep 1
