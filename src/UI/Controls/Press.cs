@@ -23,9 +23,42 @@ namespace ATSAccessibility.UI.Controls {
 	/// <see cref="Left"/> and <see cref="Right"/> answer whether the control could be used, so the
 	/// caller can speak the refusal when it could not.
 	/// </summary>
+	/// <summary>The game's three click modifiers, by the names of its input actions. The keys are
+	/// the player's to rebind: by default More is Shift, Control is Ctrl, Alternative is Alt.</summary>
+	public enum ClickModifier { None, More, Control, Alternative }
+
 	public static class Press {
 		/// <summary>Left click. False when the control could not be used (see <see cref="CanPress"/>).</summary>
 		public static bool Left(Component control) => Click(control, PointerEventData.InputButton.Left);
+
+		/// <summary>Left click as if the player held one of the game's click modifiers. The game's
+		/// click handlers ask its input service, at the moment of the click, whether Shift, Ctrl or
+		/// Alt is down (ten at a time on a recipe limit, "everywhere" on a priority, the next
+		/// priority on an ingredient). For the length of this click the service answers yes for
+		/// that one modifier (<see cref="Simulates"/>, read by the mod's patch on the service), so
+		/// the game's own handler takes its modified path. Nothing is pressed for real and no
+		/// game state is written by the mod.</summary>
+		public static bool Left(Component control, ClickModifier modifier) {
+			_modifier = modifier;
+			try {
+				return Left(control);
+			} finally {
+				_modifier = ClickModifier.None;
+			}
+		}
+
+		private static ClickModifier _modifier;
+
+		/// <summary>Whether the game's modifier action with this name counts as held right now
+		/// because the mod is sending a modified click.</summary>
+		public static bool Simulates(string actionName) {
+			switch (_modifier) {
+				case ClickModifier.More: return actionName == "InputModifierMore";
+				case ClickModifier.Control: return actionName == "InputModifierControl";
+				case ClickModifier.Alternative: return actionName == "InputModifierAlternative";
+				default: return false;
+			}
+		}
 
 		/// <summary>Right click, for controls that have one (MultiButton).</summary>
 		public static bool Right(Component control) => Click(control, PointerEventData.InputButton.Right);
@@ -109,6 +142,22 @@ namespace ATSAccessibility.UI.Controls {
 			var canvas = target.GetComponentInParent<Canvas>();
 			Camera camera = canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay ? canvas.worldCamera : null;
 			return RectTransformUtility.WorldToScreenPoint(camera, rect.TransformPoint(rect.rect.center));
+		}
+
+		// ---- the pointer over a control ----
+
+		/// <summary>Tell an object the pointer has come over it, through Unity's event system, as
+		/// the mouse would. For the game's views that act on what the mouse is over (the goods ring
+		/// marks the good under the pointer).</summary>
+		public static void PointerEnter(Component target) => Hover(target, ExecuteEvents.pointerEnterHandler);
+
+		/// <summary>Tell an object the pointer has left it.</summary>
+		public static void PointerExit(Component target) => Hover(target, ExecuteEvents.pointerExitHandler);
+
+		private static void Hover<T>(Component target, ExecuteEvents.EventFunction<T> handler) where T : IEventSystemHandler {
+			var eventSystem = EventSystem.current;
+			if (target == null || eventSystem == null || !target.gameObject.activeInHierarchy) return;
+			ExecuteEvents.Execute(target.gameObject, Pointer(eventSystem, target.gameObject, PointerEventData.InputButton.Left), handler);
 		}
 
 		// ---- hold to confirm (ChargedButton) ----

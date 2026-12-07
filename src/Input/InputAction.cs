@@ -67,7 +67,7 @@ namespace ATSAccessibility.Input {
 		public bool Held { get { for (int i = 0; i < _bindings.Count; i++) if (_bindings[i].Held()) return true; return false; } }
 		public bool Released { get { for (int i = 0; i < _bindings.Count; i++) if (_bindings[i].Released()) return true; return false; } }
 
-		/// <summary>Whether this action auto-repeats while held (directions, Tab, Plus and Minus). Set via
+		/// <summary>Whether this action auto-repeats while held (directions, Tab). Set via
 		/// Repeating().</summary>
 		public bool Repeats { get; private set; }
 		internal float NextRepeatTime;
