@@ -153,5 +153,7 @@
 	"common.worldmenu.title": "World map menu",
 	"common.report.category": "Category",
 	"common.credits.title": "Credits",
-	"common.credits.leave": "Hold Escape for two seconds to leave"
+	"common.credits.leave": "Hold {key} for two seconds to leave",
+	"common.report.discord": "Discord",
+	"common.report.copy_email": "Copy email address"
 }

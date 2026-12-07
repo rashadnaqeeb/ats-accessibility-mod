@@ -58,6 +58,8 @@ namespace ATSAccessibility.Screens.Common {
 			var service = MB.InputService;
 			return Reader(b, popup)
 				.Skip(popup.closeButton, popup.twitchCloseButton, popup.resetButton, popup.tutorialSkipButton, popup.maxFPSCounter)
+				// The graphics card row is a label and a value: one line.
+				.At(popup.gpuText.transform.parent, () => b.Line("options:gpu", () => RowText(popup.gpuText.transform.parent)))
 				// The frame rate limit shows its number in a counter beside the slider.
 				.Use(popup.maxFPSSlider, ControlNodes.Slider(popup.maxFPSSlider, null, () => popup.maxFPSCounter.text))
 				// A key: its action, then the key bound to it. Enter opens the game's prompt.
@@ -78,6 +80,13 @@ namespace ATSAccessibility.Screens.Common {
 				});
 		}
 
+		private static string RowText(Transform row) {
+			var parts = new System.Collections.Generic.List<string>();
+			foreach (var text in row.GetComponentsInChildren<TMPro.TMP_Text>(false))
+				if (!string.IsNullOrWhiteSpace(text.text)) parts.Add(text.text.Trim());
+			return string.Join(", ", parts);
+		}
+
 		// The narrator addresses the player by one of the genders picked here. The buttons are
 		// pictures; one that carries no name is read by its number.
 		private static void Gender(GraphBuilder b, GenderPickSlot slot) {
@@ -92,11 +101,22 @@ namespace ATSAccessibility.Screens.Common {
 	/// <summary>
 	/// The game's "press a key" prompt, shown over the options popup while a key is being changed.
 	/// The game takes the next key from any device as the new binding, so the mod reads no keys
-	/// while it is up. The prompt's text is spoken when it opens. The game itself offers no key to
-	/// cancel (only a Cancel button for the mouse); Escape presses that button, before the game
-	/// can take Escape as the binding.
+	/// while it is up. The prompt's text is spoken when it opens.
+	///
+	/// The game offers no key to cancel, only a Cancel button for the mouse, and would take Escape
+	/// as the new binding (it settles on a key a fifth of a second after it is pressed). So Escape
+	/// presses the prompt's Cancel button within that time. The game's rebinding swallows the key
+	/// event before the keyboard's state shows it, so the screen listens to the Input System's raw
+	/// events for as long as it is on the stack, and to nothing else.
 	/// </summary>
 	public sealed class KeyBindingPromptScreen: ViewScreen<KeyBindingPrompt> {
+		private readonly System.Action<UnityEngine.InputSystem.LowLevel.InputEventPtr, UnityEngine.InputSystem.InputDevice> _onEvent;
+		private bool _escape;
+
+		public KeyBindingPromptScreen() {
+			_onEvent = OnEvent;
+		}
+
 		public override int Layer => Layers.Overlay;
 		public override bool CapturesRawInput => true;
 
@@ -114,9 +134,30 @@ namespace ATSAccessibility.Screens.Common {
 
 		protected override void Build(GraphBuilder b, KeyBindingPrompt prompt) { }
 
+		public override void OnPush() {
+			_escape = false;
+			UnityEngine.InputSystem.InputSystem.onEvent += _onEvent;
+		}
+
+		// Also runs when the module unloads: the manager pops every screen.
+		public override void OnPop() {
+			UnityEngine.InputSystem.InputSystem.onEvent -= _onEvent;
+			_escape = false;
+		}
+
+		// Called inside the Input System's update, so it only notes the key; the click is sent from
+		// the screen's own update, later in the same frame.
+		private void OnEvent(UnityEngine.InputSystem.LowLevel.InputEventPtr eventPtr, UnityEngine.InputSystem.InputDevice device) {
+			var keyboard = device as UnityEngine.InputSystem.Keyboard;
+			if (keyboard == null) return;
+			if (!eventPtr.IsA<UnityEngine.InputSystem.LowLevel.StateEvent>() && !eventPtr.IsA<UnityEngine.InputSystem.LowLevel.DeltaStateEvent>()) return;
+			if (UnityEngine.InputSystem.InputControlExtensions.ReadValueFromEvent(keyboard.escapeKey, eventPtr, out float value) && value > 0f) _escape = true;
+		}
+
 		public override void OnUpdate() {
-			var keyboard = UnityEngine.InputSystem.Keyboard.current;
-			if (View != null && keyboard != null && keyboard.escapeKey.wasPressedThisFrame) Press.Left(View.cancelButton);
+			if (!_escape) return;
+			_escape = false;
+			if (View != null) Press.Left(View.cancelButton);
 		}
 	}
 }

@@ -36,6 +36,7 @@ namespace ATSAccessibility.UI.Controls {
 		private static int _caret;
 		private static int _focusFrame;
 		private static bool _multiline;
+		private static bool _settled;
 		private static bool _restoreOnEscape;
 
 		/// <summary>True from the Enter that starts an edit until the keys are back with the mod.</summary>
@@ -73,14 +74,24 @@ namespace ATSAccessibility.UI.Controls {
 					_last = _field.text;
 					_caret = _last.Length;
 					_focusFrame = UnityEngine.Time.frameCount;
+					_settled = false;
 					_phase = Phase.Editing;
 					break;
 				case Phase.Editing:
 					if (_field == null) { Finish(); break; }
 					// The field takes the focus in its own late update, so give it two frames.
 					if (!_field.isFocused) {
-						if (UnityEngine.Time.frameCount - _focusFrame < 2) break;
-						End();
+						if (_settled || UnityEngine.Time.frameCount - _focusFrame >= 2) End();
+						break;
+					}
+					if (!_settled) {
+						// The field has just taken the focus, and with it selected all its text. Put
+						// the caret at the end instead, so typing adds to what was read out, and
+						// start echoing from here.
+						_settled = true;
+						_field.MoveTextEnd(false);
+						_last = _field.text ?? "";
+						_caret = _field.caretPosition;
 						break;
 					}
 					Echo();

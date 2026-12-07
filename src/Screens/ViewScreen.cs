@@ -3,6 +3,8 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using Eremite;
+using Eremite.Controller;
+using Eremite.Services;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens {
@@ -12,9 +14,9 @@ namespace ATSAccessibility.Screens {
 	/// screen is active while the game shows the view and goes away with it; a subclass says how
 	/// to tell that the view is shown and what the screen contains.
 	///
-	/// The view is found once and the reference kept; only the reference: everything spoken is
-	/// read from the view at the moment of speaking. A view the game destroys (a scene change) is
-	/// looked for again.
+	/// The view is found once (<see cref="Locate"/>) and the reference kept; only the reference:
+	/// everything spoken is read from the view at the moment of speaking. A view the game destroys
+	/// (a scene change) is looked for again.
 	///
 	/// Escape presses the view's own close control: by default the button the game itself presses
 	/// on Escape (its BackableButton), else nothing.
@@ -36,8 +38,12 @@ namespace ATSAccessibility.Screens {
 		/// <summary>A view owns the keyboard while it is up: the scene's own keys (the map) are off.</summary>
 		public override bool Exclusive => true;
 
-		/// <summary>Find the view. The default finds the one instance in the scene, shown or not.</summary>
-		protected virtual T Locate() => Object.FindObjectOfType<T>(true);
+		/// <summary>Find the view object, shown or not; null when it does not exist now. Called at
+		/// most twice a second while the view is missing, and not at all once it is found. Take it
+		/// from where the game already holds it (a static, a field of a controller, a child of a
+		/// popup). Only when nothing holds it, search the scene with
+		/// <c>Object.FindObjectOfType&lt;T&gt;(true)</c>, and then only in the scene that has it.</summary>
+		protected abstract T Locate();
 
 		/// <summary>Whether the game is showing the view now.</summary>
 		protected abstract bool IsShown(T view);
@@ -96,14 +102,19 @@ namespace ATSAccessibility.Screens {
 			});
 		}
 
-		/// <summary>The button the game presses on Escape inside a view: the last shown
-		/// BackableButton under it. Null when the view has none.</summary>
+		/// <summary>The button the game presses on Escape inside a view: the most recently
+		/// registered BackableButton under it, as the game's own back handling picks the most
+		/// recent. Null when the view has none.</summary>
 		protected static Component BackButtonOf(Component view) {
 			if (view == null) return null;
-			Component found = null;
-			foreach (var back in view.GetComponentsInChildren<BackableButton>(false))
-				if (back.button != null) found = back.button;
-			return found;
+			var controller = MainController.Instance;
+			var service = controller != null && controller.AppServices != null ? controller.AppServices.BackableService as BackableService : null;
+			if (service == null) return null;
+			for (int i = service.list.Count - 1; i >= 0; i--)
+				if (service.list[i] is BackableButton back && back != null && back.button != null
+					&& back.transform.IsChildOf(view.transform) && back.gameObject.activeInHierarchy)
+					return back.button;
+			return null;
 		}
 	}
 }

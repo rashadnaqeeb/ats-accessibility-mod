@@ -17,7 +17,7 @@ For a thread that makes one of the game's views readable. Read `docs/rewrite-end
 
 ## A popup
 
-The game has 66 popup classes, all subclasses of `Popup`. A popup is covered by registering a `PopupScreen<T>` for its class. A popup with no screen registered is not read, and while it is on top every mod screen under it stands aside, so the game keeps its own keys there.
+The game has 66 popup classes, all subclasses of `Popup`. A popup is covered by registering a `PopupScreen<T>` (or a subclass of it) for its class; nothing else counts as covering it. A popup with no such screen is not read, and while it is on top every mod screen under it stands aside, so the game keeps its own keys there.
 
 ### A message with buttons: one line
 
@@ -31,6 +31,7 @@ It reads the popup's shown texts as lines and its shown controls as nodes, in th
 - `titleKey`: a string of yours to use as the name, when the popup shows no title.
 - `close`: the control Escape presses, when the default is wrong (see "Escape").
 - `content`: the object to read, when the popup's content object also holds things that are not the popup's own.
+- `keepPlace: true`: reopen on the control the player was on. For a popup the game hides and shows again around another one.
 
 Use this only when what it reads is what a sighted player understands from the popup. Look at the `/graph` dump: if a slot reads as a bare number, or an icon's meaning is lost, write a subclass.
 
@@ -69,7 +70,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 ```
 
 - `IsShown`: how the game itself knows the view is up (an active content object, a private `shown` flag). Required.
-- `Locate`: where the view object is. The default searches the scene for the one instance, at most twice a second while it is missing. Override it when the game already holds a reference (a static, a field of a controller, a child of a popup), which is nearly always.
+- `Locate`: where the view object is, shown or not. Required. Take it from where the game already holds it: a static, a field of a controller, a child of a popup. It is called at most twice a second while the view is missing and not again once found. Search the scene (`Object.FindObjectOfType<T>(true)`) only when nothing holds the view, and then only in the scene that has it.
 - `Layer`: `Layers.Panel` by default. Use `Layers.Overlay` for something the game shows over popups.
 
 ## Declaring content
@@ -87,7 +88,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 
 ### One control, one line
 
-Each of these skips a control that is null or that the game is not showing, so list every control the view has. Each returns the node for adjusting in the same line.
+Each of these skips a control that is null or that the game is not showing (inactive, under a fully transparent CanvasGroup, or on a switched-off Canvas: `GraphBuilderControls.Shown`), so list every control the view has. Each returns the node for adjusting in the same line.
 
 - `b.Button(control)`: Unity `Button`, the game's `ButtonAdv` and `MultiButton`, `AmountButton`, anything with a click handler. Enter is the left click. Backspace is the right click when the control is a `MultiButton` with a right listener.
 - `b.HoldButton(chargedButton)`: a `ChargedButton`, which the game makes the player hold down. Enter must be held too.
@@ -101,12 +102,12 @@ Each of these skips a control that is null or that the game is not showing, so l
 - `b.Text(tmpText)`: a line of the game's text. Skipped while hidden or empty.
 - `b.Line("key", () => text)`: a line you compose from the game's models and your strings.
 
-The second argument of most is `label`: a closure giving the name. Leave it out and the control is named as on screen: the text inside it, else the text beside it in its row, else a text field's placeholder, else its tooltip's name. Pass it when that is wrong or when the name should say more: `b.Button(slot.button, () => slot.nameText.text)`.
+The second argument of most is `label`: a closure giving the name. Leave it out and the control is named as on screen: the text inside it; for a toggle, slider, dropdown or text field with none, the text beside it in its row; else a text field's placeholder; else its tooltip's name. Pass it when that is wrong or when the name should say more: `b.Button(slot.button, () => slot.nameText.text)`. A picture button with no tooltip has no name at all and would be a silent node: always pass a label for those.
 
 Adjusting a node, chained after any of the above:
 
 - `.WithValue(() => text)`: a live value spoken after the name ("Change Profile, Default"). A value that changes while focused is spoken.
-- `.WithDetails(Details.Of(model))`: what Space reads (see "Details").
+- `.WithDetails(Details.Of(model))`: what Space reads (see "Details"). Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
 - `.WithRightClick(control)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 
@@ -131,6 +132,8 @@ Reader(b, popup)                       // in a PopupScreen; or new ViewReader(b)
 ```
 
 - `On<T>` is the important one: when the reader meets an object with the game component `T`, it calls you and does not read inside. Give every slot class a handler.
+- `At(object, () => ...)` does the same for one particular object (a row you want as one line).
+- It never reads inside a control: a button is its name and nothing more. A button that holds more than a name (a slot that is itself a button, with a price and a state inside) needs an `On<T>` handler or its own line.
 - It reads only the object you hand it. Do not point it at a canvas or a HUD.
 - It leaves out: hidden and transparent objects, switched-off canvases, progress bars, scrollbars, and buttons nothing names.
 

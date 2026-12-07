@@ -34,6 +34,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// ones that are already spoken as a control's name.</summary>
 		public static TMP_Text TextOf(Component control) {
 			if (control == null) return null;
+			if (IsButton(control)) return Inside(control); // a button is never named by a text beside it
 			return (HasOwnText(control) ? Inside(control) : null) ?? Beside(control);
 		}
 
@@ -75,6 +76,11 @@ namespace ATSAccessibility.UI.Controls {
 		private static bool HasOwnText(Component control)
 			=> !(control is TMP_Dropdown) && !(control is TMP_InputField) && !(control is Slider);
 
-		private static bool Shown(TMP_Text text) => text != null && text.enabled && !string.IsNullOrWhiteSpace(text.text);
+		// A lone picture button would otherwise take the nearest heading as its name.
+		private static bool IsButton(Component control) => control is Button || control is Eremite.MultiButton;
+
+		// Shown and readable: a text faded out to nothing (a note a button flashes when used) is not a name.
+		private static bool Shown(TMP_Text text)
+			=> text != null && text.enabled && text.alpha > 0.01f && !string.IsNullOrWhiteSpace(text.text);
 	}
 }

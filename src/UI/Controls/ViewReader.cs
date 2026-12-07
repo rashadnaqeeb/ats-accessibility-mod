@@ -30,6 +30,7 @@ namespace ATSAccessibility.UI.Controls {
 	///   itself, elsewhere or differently);
 	/// - <see cref="On{T}"/>: when an object carries the game component T (a slot class, a row
 	///   class), call the screen instead and do not read inside it;
+	/// - <see cref="At"/>: the same for one particular object;
 	/// - <see cref="Use"/>: use the screen's own node for one control.
 	/// </summary>
 	public sealed class ViewReader {
@@ -37,6 +38,7 @@ namespace ATSAccessibility.UI.Controls {
 		private readonly HashSet<Transform> _skip = new HashSet<Transform>();
 		private readonly HashSet<TMP_Text> _names = new HashSet<TMP_Text>();
 		private readonly Dictionary<Component, NodeVtable> _own = new Dictionary<Component, NodeVtable>();
+		private readonly Dictionary<Transform, Action> _at = new Dictionary<Transform, Action>();
 		private readonly List<KeyValuePair<Type, Action<Component>>> _handlers = new List<KeyValuePair<Type, Action<Component>>>();
 
 		public ViewReader(GraphBuilder b) {
@@ -68,6 +70,13 @@ namespace ATSAccessibility.UI.Controls {
 			return this;
 		}
 
+		/// <summary>When the reader reaches this one object, call <paramref name="declare"/> and do
+		/// not read inside it (a row the screen wants as one line, say a label and its value).</summary>
+		public ViewReader At(Component place, Action declare) {
+			if (place != null && declare != null) _at[place.transform] = declare;
+			return this;
+		}
+
 		/// <summary>Use this node for this control instead of the reader's own.</summary>
 		public ViewReader Use(Component control, NodeVtable node) {
 			if (control != null && node != null) _own[control] = node;
@@ -96,35 +105,45 @@ namespace ATSAccessibility.UI.Controls {
 		}
 
 		private void Walk(Transform t) {
-			if (!t.gameObject.activeSelf || _skip.Contains(t)) return;
-			var group = t.GetComponent<CanvasGroup>();
-			if (group != null && group.alpha <= 0.01f) return;
-			var canvas = t.GetComponent<Canvas>();
-			if (canvas != null && !canvas.enabled) return; // a panel the game hides by switching its canvas off
+			if (!t.gameObject.activeSelf || _skip.Contains(t) || GraphBuilderControls.HiddenHere(t)) return;
 			if (Declare(t)) return;
 			for (int i = 0; i < t.childCount; i++) Walk(t.GetChild(i));
 		}
 
+		// One list for every object's components: the walk runs several times a second.
+		private readonly List<Component> _components = new List<Component>();
+
+		private T Find<T>() where T : class {
+			foreach (var component in _components)
+				if (component is T found) return found;
+			return null;
+		}
+
 		// True when the object was handled as a whole and its children are not to be read.
 		private bool Declare(Transform t) {
-			foreach (var handler in _handlers) {
-				var component = t.GetComponent(handler.Key);
-				if (component == null) continue;
-				handler.Value(component);
+			if (_at.TryGetValue(t, out var declare)) {
+				declare();
 				return true;
 			}
+			t.GetComponents(_components);
+			foreach (var handler in _handlers)
+				foreach (var component in _components)
+					if (handler.Key.IsInstanceOfType(component)) {
+						handler.Value(component);
+						return true;
+					}
 
 			// The game's wrappers first: each owns a plain Button that must not be read again.
-			var tab = t.GetComponent<TabsButton>();
+			var tab = Find<TabsButton>();
 			if (tab != null) return Add(tab, () => ControlNodes.Tab(tab));
-			var toggleButton = t.GetComponent<ToggleButton>();
+			var toggleButton = Find<ToggleButton>();
 			if (toggleButton != null) return Add(toggleButton, () => ControlNodes.Toggle(toggleButton));
-			var toggleMulti = t.GetComponent<ToggleMultiButton>();
+			var toggleMulti = Find<ToggleMultiButton>();
 			if (toggleMulti != null) return Add(toggleMulti, () => ControlNodes.Toggle(toggleMulti));
-			var master = t.GetComponent<MasterToggle>();
+			var master = Find<MasterToggle>();
 			if (master != null) return Add(master, () => ControlNodes.Toggle(master));
 
-			var selectable = t.GetComponent<Selectable>();
+			var selectable = Find<Selectable>();
 			if (selectable != null) {
 				switch (selectable) {
 					case ChargedButton charged: return Add(charged, () => ControlNodes.HoldButton(charged));
@@ -146,7 +165,7 @@ namespace ATSAccessibility.UI.Controls {
 				}
 			}
 
-			var text = t.GetComponent<TMP_Text>();
+			var text = Find<TMP_Text>();
 			if (text != null && !_names.Contains(text)) _b.Text(text);
 			return false;
 		}

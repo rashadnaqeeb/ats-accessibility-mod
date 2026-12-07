@@ -47,6 +47,20 @@ namespace ATSAccessibility {
 		/// <summary>True while the game's keyboard actions are being swallowed.</summary>
 		public static bool Blocking {
 			get {
+				// From this frame's tick on, the answer is the one the tick saw. A key the mod acts on
+				// can close the screen that was blocking (Escape closing a popup with no mod screen
+				// under it); the game, polling later in the same frame, must still not see that key,
+				// or one press would close the popup and then do the game's own Escape as well.
+				if (_latchFrame == UnityEngine.Time.frameCount) return _latched;
+				return BlockingNow;
+			}
+		}
+
+		private static int _latchFrame = -1;
+		private static bool _latched;
+
+		private static bool BlockingNow {
+			get {
 				if (!Active) return false;
 				var screen = ScreenManager.Current;
 				return screen != null && !screen.CapturesRawInput;
@@ -57,6 +71,7 @@ namespace ATSAccessibility {
 
 		public static void Set(bool on) {
 			if (on == Active) return;
+			_latchFrame = -1;
 			if (!on) { Active = false; Unpatch(); return; }
 			if (_patchFailed) return; // logged once; a restart or reload is the retry
 			try {
@@ -72,7 +87,9 @@ namespace ATSAccessibility {
 
 		/// <summary>Per frame, before the mod's input poll and long before the UI module runs.</summary>
 		public static void Tick() {
-			if (!Blocking) return;
+			_latched = BlockingNow;
+			_latchFrame = UnityEngine.Time.frameCount;
+			if (!_latched) return;
 			var eventSystem = EventSystem.current;
 			if (eventSystem == null) return;
 			if (eventSystem.currentSelectedGameObject == null) return;

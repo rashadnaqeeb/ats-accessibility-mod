@@ -33,6 +33,9 @@ namespace ATSAccessibility.Screens {
 		private readonly Func<T, TMP_Text> _title;
 		private readonly Func<T, Component> _close;
 		private readonly Func<T, Component> _content;
+		private readonly bool _keepPlace;
+
+		public override bool KeepStateOnPop => _keepPlace;
 
 		/// <summary>A screen for a popup of class <typeparamref name="T"/>.</summary>
 		/// <param name="title">The popup's own title text. It is spoken as the screen's name when the
@@ -41,9 +44,12 @@ namespace ATSAccessibility.Screens {
 		/// <param name="close">The control Escape presses, when the default finds the wrong one.</param>
 		/// <param name="content">The object to read, when the popup's content object also holds
 		/// things that are not the popup's own (the game menu carries two HUD panels).</param>
+		/// <param name="keepPlace">Reopen on the control the player was on. For a popup the game
+		/// hides and shows again around another one (the game menu around the options).</param>
 		public PopupScreen(Func<T, TMP_Text> title = null, string titleKey = null, Func<T, Component> close = null,
-			Func<T, Component> content = null) {
+			Func<T, Component> content = null, bool keepPlace = false) {
 			_content = content;
+			_keepPlace = keepPlace;
 			_title = title;
 			_titleKey = titleKey;
 			_close = close;
@@ -61,7 +67,10 @@ namespace ATSAccessibility.Screens {
 
 		public bool Claims(Popup popup) => popup is T;
 
-		protected override T Resolve() {
+		// The game's popup list is the place to look, and cheap: it is asked every frame.
+		protected sealed override T Resolve() => Locate();
+
+		protected sealed override T Locate() {
 			foreach (var popup in PopupScreens.Shown)
 				if (popup is T mine) return mine;
 			return null;
@@ -134,11 +143,12 @@ namespace ATSAccessibility.Screens {
 			return false;
 		}
 
-		/// <summary>The screen manager's floor: while the popup on top has no screen, only the
-		/// mod's own menus stay active.</summary>
+		/// <summary>The screen manager's floor: while the popup on top has no screen, only what
+		/// shows over popups (the feedback form, the error message) and the mod's own menus stay
+		/// active.</summary>
 		public static int Floor() {
 			var top = Top;
-			return top != null && !Covered(top) ? Layers.Mod : int.MinValue;
+			return top != null && !Covered(top) ? Layers.Overlay : int.MinValue;
 		}
 	}
 }

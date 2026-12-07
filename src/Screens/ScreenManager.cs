@@ -19,6 +19,10 @@ namespace ATSAccessibility.Screens {
 		/// screen can react to what it's returning from.</summary>
 		public static Screen PreviousFocused { get; private set; }
 
+		/// <summary>True while focus is coming back to a screen from a child it opened (a dropdown's
+		/// list, the details reader): the player never left the screen, so its name is not repeated.</summary>
+		public static bool ReturningFromChild { get; private set; }
+
 		/// <summary>The focused screen: the deepest active child of the top outer screen (the top itself
 		/// when no child screens are pushed).</summary>
 		public static Screen Current => _stack.Count > 0 ? _stack[_stack.Count - 1].DeepestActiveScreen() : null;
@@ -63,8 +67,8 @@ namespace ATSAccessibility.Screens {
 		}
 
 		public static void Tick() {
-			UI.Controls.Press.Tick();     // a held button: fired, or let go
-			UI.Controls.TextEntry.Tick(); // typing in a game text field
+			Safe(UI.Controls.Press.Tick, null, "Press.Tick");         // a held button: fired, or let go
+			Safe(UI.Controls.TextEntry.Tick, null, "TextEntry.Tick"); // typing in a game text field
 			ApplyDiff(Resolve()); // poll the outer (game-driven) screens, push/pop on the persistent stack
 			SyncFocus();          // focus the deepest screen
 			var cur = Current;
@@ -84,9 +88,12 @@ namespace ATSAccessibility.Screens {
 			if (SafeSuspended()) return active;
 			var layers = new Dictionary<Screen, int>();
 			int floor = SafeFloor();
+			_underFloor.Clear();
 			for (int i = 0; i < _registered.Count; i++) {
 				var s = _registered[i];
-				if (SafeIsActive(s) && SafeRead(() => s.Layer, s, "Layer", out int layer) && layer >= floor) {
+				if (!SafeIsActive(s) || !SafeRead(() => s.Layer, s, "Layer", out int layer)) continue;
+				if (layer < floor) { _underFloor.Add(s); continue; } // still showing, only standing aside
+				{
 					active.Add(s);
 					layers[s] = layer;
 				}
@@ -94,11 +101,22 @@ namespace ATSAccessibility.Screens {
 			return active.OrderBy(s => layers[s]).ToList();
 		}
 
+		// Screens that are showing but stand aside under the floor this frame. One that leaves the
+		// stack for that reason keeps its place: it comes back on the control the player left.
+		private static readonly HashSet<Screen> _underFloor = new HashSet<Screen>();
+
+		// The polls run every frame: a poll that keeps throwing is logged once, not sixty times a second.
+		private static readonly HashSet<string> _logged = new HashSet<string>();
+
+		private static void LogOnce(string message) {
+			if (_logged.Count < 256 && _logged.Add(message)) Main.Log?.Error(message);
+		}
+
 		private static int SafeFloor() {
 			try {
 				return Floor != null ? Floor() : int.MinValue;
 			} catch (Exception e) {
-				Main.Log?.Error("ScreenManager.Floor threw: " + e.Message);
+				LogOnce("ScreenManager.Floor threw: " + e.Message);
 				return int.MinValue;
 			}
 		}
@@ -107,7 +125,7 @@ namespace ATSAccessibility.Screens {
 			try {
 				return Suspended != null && Suspended();
 			} catch (Exception e) {
-				Main.Log?.Error("ScreenManager.Suspended threw: " + e.Message);
+				LogOnce("ScreenManager.Suspended threw: " + e.Message);
 				return false;
 			}
 		}
@@ -118,7 +136,7 @@ namespace ATSAccessibility.Screens {
 				value = read();
 				return true;
 			} catch (Exception e) {
-				Main.Log?.Error("Screen." + what + " threw for '" + (s?.Key ?? "?") + "': " + e.Message);
+				LogOnce("Screen." + what + " threw for '" + (s?.Key ?? "?") + "': " + e.Message);
 				value = default(T);
 				return false;
 			}
@@ -128,7 +146,7 @@ namespace ATSAccessibility.Screens {
 			try {
 				return s.IsActive();
 			} catch (Exception e) {
-				Main.Log?.Error("Screen.IsActive threw for '" + s.Key + "': " + e.Message);
+				LogOnce("Screen.IsActive threw for '" + s.Key + "': " + e.Message);
 				return false;
 			}
 		}
@@ -154,7 +172,7 @@ namespace ATSAccessibility.Screens {
 			Safe(() => s.OnPop(), s, "OnPop");
 			// Closing a screen clears its nav state (reopening starts fresh), except screens that opt out.
 			SafeRead(() => s.KeepStateOnPop, s, "KeepStateOnPop", out bool keep);
-			if (!keep) ATSAccessibility.UI.Navigation.ScreenClosed(s);
+			if (!keep && !_underFloor.Contains(s)) ATSAccessibility.UI.Navigation.ScreenClosed(s);
 		}
 
 		// Re-attach the navigator whenever the deepest (focused) screen changes, from an outer push/pop
@@ -165,6 +183,9 @@ namespace ATSAccessibility.Screens {
 			var prev = _focused;
 			if (prev != null) Safe(() => prev.OnUnfocus(), prev, "OnUnfocus");
 			PreviousFocused = prev;
+			ReturningFromChild = false;
+			for (var s = prev; s != null && cur != null; s = s.OpenedFrom)
+				if (ReferenceEquals(s.OpenedFrom, cur)) { ReturningFromChild = true; break; }
 			_focused = cur;
 			if (cur != null) Safe(() => cur.OnFocus(), cur, "OnFocus"); // speaks the screen name
 			// Bind the navigator; EnsureFocus announces the landing once content exists.
@@ -180,7 +201,7 @@ namespace ATSAccessibility.Screens {
 		/// <summary>Run one screen hook, logging a throw instead of letting it escape the tick. Also
 		/// used by <see cref="Screen"/> for its child screens' hooks.</summary>
 		internal static void Safe(Action a, Screen s, string hook) {
-			try { a(); } catch (Exception e) { Main.Log?.Error("Screen." + hook + " threw for '" + (s?.Key ?? "?") + "': " + e); }
+			try { a(); } catch (Exception e) { LogOnce("Screen." + hook + " threw for '" + (s?.Key ?? "?") + "': " + e); }
 		}
 
 		/// <summary>Pop every screen (children first, then top to bottom), unfocus, and forget every
@@ -192,6 +213,9 @@ namespace ATSAccessibility.Screens {
 			_registered.Clear();
 			_focused = null;
 			PreviousFocused = null;
+			ReturningFromChild = false;
+			_underFloor.Clear();
+			_logged.Clear();
 			Suspended = null;
 			Floor = null;
 			Safe(UI.Controls.TextEntry.Reset, null, "TextEntry.Reset");

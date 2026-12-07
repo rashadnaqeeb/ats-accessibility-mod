@@ -32,10 +32,12 @@ namespace ATSAccessibility.Screens.Common {
 
 			// The menus behind Escape in a settlement and on the world map.
 			// Only the menu itself is read: the game menu's content object also holds two HUD panels.
+			// The game hides the menu while the options are open and shows it again after, so the
+			// menu keeps its place.
 			ScreenManager.Register(new PopupScreen<GameMenuPopup>(titleKey: "common.gamemenu.title",
-				close: p => p.closeButton, content: p => p.closeButton.transform.parent));
+				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: true));
 			ScreenManager.Register(new PopupScreen<WorldMenuPopup>(titleKey: "common.worldmenu.title",
-				close: p => p.closeButton, content: p => p.closeButton.transform.parent));
+				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: true));
 
 			// Notices the game shows from the main menu.
 			ScreenManager.Register(new PopupScreen<RoadmapPopup>());
@@ -99,20 +101,31 @@ namespace ATSAccessibility.Screens.Common {
 	public sealed class ReportScreen: ViewScreen<ReportController> {
 		public override int Layer => Layers.Overlay;
 
+		// The form exists in the settlement and on the world map, one per scene, held by nothing.
+		protected override ReportController Locate() {
+			int scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
+			return scene == Scenes.GameIndex || scene == Scenes.WorldMapIndex ? UnityEngine.Object.FindObjectOfType<ReportController>(true) : null;
+		}
+
 		protected override bool IsShown(ReportController view) => view.isActive;
 
 		protected override void Build(GraphBuilder b, ReportController view) {
 			var form = view.userReportPopup;
 			new ViewReader(b)
 				.Use(form.CategoryDropdown, ControlNodes.Dropdown(form.CategoryDropdown, () => Loc.T("common.report.category")))
+				// Two picture buttons: one opens the developers' Discord, one copies their email
+				// address (the only text inside it is the "copied" note it flashes).
+				.On<Eremite.View.UI.LinkButton>(link => b.Button(link.button, () => Loc.T("common.report.discord")))
+				.On<Eremite.View.HUD.CopyTextButton>(copy => b.Button(copy.button, () => Loc.T("common.report.copy_email")))
 				.Read(view.content.transform);
 		}
 	}
 
 	/// <summary>
 	/// The credits, a scene of their own that scrolls by itself. Each heading and each credit is a
-	/// line to arrow through. The game leaves the credits when Escape is held for two seconds (it
-	/// listens to the key itself, whatever the mod does), so a tap of Escape says so.
+	/// line to arrow through. The game leaves the credits when its Cancel key (Escape unless the
+	/// player changed it) is held for two seconds; it listens to the key itself, whatever the mod
+	/// does. So the first line says so, and so does a tap of Escape.
 	/// </summary>
 	public sealed class CreditsScreen: ViewScreen<Eremite.Intro.CreditsController> {
 		public override int Layer => Layers.Base;
@@ -124,10 +137,13 @@ namespace ATSAccessibility.Screens.Common {
 
 		protected override bool IsShown(Eremite.Intro.CreditsController view) => view.gameObject.activeInHierarchy;
 		protected override string Title(Eremite.Intro.CreditsController view) => Loc.T("common.credits.title");
-		protected override void Close(Eremite.Intro.CreditsController view) => Tts.Speak(Loc.T("common.credits.leave"), interrupt: true);
+		protected override void Close(Eremite.Intro.CreditsController view) => Tts.Speak(Leave(), interrupt: true);
+
+		private static string Leave()
+			=> Loc.T("common.credits.leave", new { key = Eremite.MB.InputService.GetBindingsName(Eremite.MB.InputConfig.Cancel) });
 
 		protected override void Build(GraphBuilder b, Eremite.Intro.CreditsController view) {
-			b.Line("credits:leave", () => Loc.T("common.credits.leave"));
+			b.Line("credits:leave", Leave);
 			new ViewReader(b)
 				// A credit is a role and a name side by side: one line.
 				.On<Eremite.Intro.CreditsLine>(line => b.AddItem(

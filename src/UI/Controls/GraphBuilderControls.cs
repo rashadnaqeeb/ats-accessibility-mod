@@ -21,8 +21,23 @@ namespace ATSAccessibility.UI.Controls {
 	/// (For a skipped control the returned node is a detached one: adjusting it is harmless.)
 	/// </summary>
 	public static class GraphBuilderControls {
-		/// <summary>Whether the game is showing this control now.</summary>
-		public static bool Shown(Component control) => control != null && control.gameObject.activeInHierarchy;
+		/// <summary>Whether the game is showing this object now: it is active, and nothing above it
+		/// hides it the other two ways the game uses, a fully transparent CanvasGroup (the tutorial
+		/// hides HUD parts so) or a switched-off Canvas (the feedback form's notices).</summary>
+		public static bool Shown(Component control) {
+			if (control == null || !control.gameObject.activeInHierarchy) return false;
+			for (Transform t = control.transform; t != null; t = t.parent)
+				if (HiddenHere(t)) return false;
+			return true;
+		}
+
+		/// <summary>Whether this one object hides itself and everything under it while active.</summary>
+		public static bool HiddenHere(Transform t) {
+			var group = t.GetComponent<CanvasGroup>();
+			if (group != null && group.alpha <= 0.01f) return true;
+			var canvas = t.GetComponent<Canvas>();
+			return canvas != null && !canvas.enabled;
+		}
 
 		/// <summary>Add a node over a live control, under the control's own identity.</summary>
 		public static NodeVtable Add(this GraphBuilder b, Component control, Func<NodeVtable> node) {
