@@ -67,10 +67,7 @@ namespace ATSAccessibility.Screens.Common {
 				var allowed = node.StateText;
 				node.StateText = () => _priorityFrame == Time.frameCount ? PriorityChanged(slot) : allowed?.Invoke();
 				node.OnAdjust = (sign, large) => NextPriority(slot, sign > 0 ? 1 : 3);
-				node.OnSecondary = () => {
-					NextPriority(slot, 1);
-					Tts.Speak(PriorityChanged(slot), interrupt: true);
-				};
+				node.OnSecondary = () => NextPriority(slot, 1); // the state line says the new priority
 				node.OnDetails = Details.Of(() => slot.state.good);
 			}
 		}

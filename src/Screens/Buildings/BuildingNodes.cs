@@ -34,20 +34,6 @@ namespace ATSAccessibility.Screens.Buildings {
 			return node;
 		}
 
-		/// <summary>Make Enter on a node press a control and then say what came of it, for a
-		/// button whose effect shows elsewhere in the panel (Upgrade, Stop, a fuel rod going in).
-		/// A press the game refuses says "Unavailable" and nothing more.</summary>
-		public static NodeVtable Saying(this NodeVtable node, Component control, Func<string> result, ClickModifier modifier = ClickModifier.None, bool secondary = false) {
-			Action press = () => {
-				if (!Press.Left(control, modifier)) { ControlNodes.Refuse(); return; }
-				string text = result();
-				if (!string.IsNullOrWhiteSpace(text)) Tts.Speak(text, interrupt: true);
-			};
-			if (secondary) node.OnSecondary = press;
-			else node.OnActivate = press;
-			return node;
-		}
-
 		/// <summary>A good's own name, without its amount.</summary>
 		public static string Name(Good good) {
 			var model = good.IsNone() ? null : MB.Settings.GetGood(good.name);

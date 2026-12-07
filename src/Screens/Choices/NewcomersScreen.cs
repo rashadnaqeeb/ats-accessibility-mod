@@ -10,7 +10,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// Enter presses the group's own button.
 	/// </summary>
 	public sealed class NewcomersScreen: PopupScreen<NewcomersPopup> {
-		public NewcomersScreen() : base(title: p => ChoiceParts.Header(p, "Header"), titleKey: "choices.newcomers.title", close: p => p.hideButton) { }
+		public NewcomersScreen() : base(titleKey: "choices.newcomers.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, NewcomersPopup popup) {
 			b.BeginStop("groups");
@@ -32,7 +32,7 @@ namespace ATSAccessibility.Screens.Choices {
 		}
 
 		private static string Goods(NewcomersGroupSlot slot) {
-			string goods = ChoiceParts.Goods(slot.goodsSlots);
+			string goods = Spoken.Goods(slot.goodsSlots);
 			return goods == null ? null : Loc.T("choices.newcomers.goods", new { goods });
 		}
 	}
