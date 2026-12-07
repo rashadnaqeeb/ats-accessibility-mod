@@ -244,7 +244,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					break;
 				default: return null;
 			}
-			return TextUtil.StripRichText(name);
+			name = TextUtil.StripRichText(name);
+			return GameData.IsMissing(name) ? null : name;
 		}
 
 		// A good is linked by its model, the same object an icon in a description links to, so

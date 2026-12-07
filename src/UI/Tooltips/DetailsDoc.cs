@@ -20,12 +20,20 @@ namespace ATSAccessibility.UI.Tooltips {
 	/// <summary>One line of a details page. <see cref="Text"/> is as the game or the string tables
 	/// gave it, markup intact; it is cleaned when spoken.</summary>
 	public sealed class DetailLine {
-		public string Text;
+		private string _text;
+		private string _spoken;
+
+		public string Text {
+			get => _text;
+			set { _text = value; _spoken = null; }
+		}
+
 		public bool Heading;
 		public readonly List<DetailLink> Links = new List<DetailLink>();
 
-		/// <summary>The line as it is spoken.</summary>
-		public string Spoken => TextUtil.StripRichText(Text);
+		/// <summary>The line as it is spoken: cleaned, and with the game's mouse hints turned
+		/// into the keys that do the same here.</summary>
+		public string Spoken => _spoken ?? (_spoken = InputHints.Rewrite(TextUtil.StripRichText(_text)) ?? "");
 	}
 
 	/// <summary>
@@ -37,8 +45,8 @@ namespace ATSAccessibility.UI.Tooltips {
 		public readonly List<DetailLine> Lines = new List<DetailLine>();
 
 		/// <summary>A line of text. <paramref name="things"/> are the things it names: each becomes
-		/// a link, and things named by icons inside the text are linked as well. Empty text adds
-		/// nothing, and so does a repeat of the line before.</summary>
+		/// a link. With none given, the things named by icons inside the text are linked. Empty
+		/// text adds nothing, and so does a repeat of the line before.</summary>
 		public DetailsDoc Line(string text, params object[] things) {
 			Add(text, heading: false, things);
 			return this;
@@ -63,20 +71,53 @@ namespace ATSAccessibility.UI.Tooltips {
 		}
 
 		/// <summary>Prose from the game (a description): one line per paragraph, each linking the
-		/// things its icons name.</summary>
-		public DetailsDoc Text(string raw) {
-			foreach (string paragraph in TextUtil.Paragraphs(raw)) Line(paragraph);
+		/// things its icons name. <paramref name="named"/> are things the prose may name in
+		/// words (the buildings a good's description lists): each paragraph links those it
+		/// says.</summary>
+		public DetailsDoc Text(string raw, IEnumerable<object> named = null) {
+			// Longest name first, so "Small Foragers' Camp" is not also taken for "Foragers' Camp".
+			List<KeyValuePair<string, object>> names = null;
+			if (named != null) {
+				names = new List<KeyValuePair<string, object>>();
+				foreach (object thing in named) {
+					string name = Details.NameOf(thing);
+					if (!string.IsNullOrEmpty(name)) names.Add(new KeyValuePair<string, object>(name, thing));
+				}
+				names.Sort((x, y) => y.Key.Length.CompareTo(x.Key.Length));
+			}
+			foreach (string paragraph in TextUtil.Paragraphs(raw)) {
+				// The game separates the items of a list it breaks over lines with commas.
+				string line = paragraph.EndsWith(",") ? paragraph.Substring(0, paragraph.Length - 1) : paragraph;
+				int before = Lines.Count;
+				Line(line);
+				if (names == null || Lines.Count == before) continue;
+				var added = Lines[Lines.Count - 1];
+				string rest = added.Spoken;
+				var found = new List<KeyValuePair<int, object>>();
+				foreach (var name in names) {
+					int at = TextUtil.IndexOfName(rest, name.Key);
+					if (at < 0) continue;
+					found.Add(new KeyValuePair<int, object>(at, name.Value));
+					// Each mention names one thing.
+					rest = rest.Substring(0, at) + new string(' ', name.Key.Length) + rest.Substring(at + name.Key.Length);
+				}
+				// Linked in the order the line says them.
+				found.Sort((x, y) => x.Key.CompareTo(y.Key));
+				foreach (var mention in found) AddLink(added, mention.Value);
+			}
 			return this;
 		}
 
 		private void Add(string text, bool heading, object[] things) {
-			string spoken = TextUtil.StripRichText(text);
-			if (string.IsNullOrWhiteSpace(spoken)) return;
-			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == spoken) return;
 			var line = new DetailLine { Text = text, Heading = heading };
+			if (string.IsNullOrWhiteSpace(line.Spoken)) return;
+			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == line.Spoken) return;
 			if (things != null)
 				foreach (object thing in things) AddLink(line, thing);
-			foreach (object thing in TextLinks.In(text)) AddLink(line, thing);
+			// Things named by icons in the text are linked when the caller named none itself: a
+			// line about an effect that gives a good links the effect, whose page links the good.
+			if (line.Links.Count == 0)
+				foreach (object thing in TextLinks.In(text)) AddLink(line, thing);
 			Lines.Add(line);
 		}
 
@@ -86,8 +127,11 @@ namespace ATSAccessibility.UI.Tooltips {
 				if (given.Thing != null) line.Links.Add(given);
 				return;
 			}
+			// One link per thing, and per name: an effect that gives a good is named like the good,
+			// and the first of the two is the one the line is about.
+			string name = Details.NameOf(thing);
 			foreach (var link in line.Links)
-				if (Equals(link.Thing, thing)) return;
+				if (Equals(link.Thing, thing) || (name != null && link.Label == name)) return;
 			line.Links.Add(new DetailLink(thing));
 		}
 	}

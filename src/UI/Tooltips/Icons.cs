@@ -18,8 +18,11 @@ namespace ATSAccessibility.UI.Tooltips {
 	/// <summary>
 	/// What the icons in the game's texts are called. The game writes an icon as a sprite tag
 	/// whose name is a lower-cased model name ("[mat raw] wood" for the good "[Mat Raw] Wood"),
-	/// a tag's own icon name ("farming"), or a fixed word ("amber_a"). This finds the model
-	/// behind the name and reads its display name live, in the game's language.
+	/// a decision tag's icon name, or a fixed word ("amber_a"). This finds the model behind the
+	/// name and reads its display name live, in the game's language.
+	///
+	/// The icons of building tags ("farming", "wood") are not named: several tags share one
+	/// icon, and the game always writes the tag's word beside it.
 	///
 	/// The table from sprite name to model is built once per <see cref="Settings"/> object: the
 	/// game's models are assets, fixed for a run. Names are never kept.
@@ -45,6 +48,9 @@ namespace ATSAccessibility.UI.Tooltips {
 						return GameData.Settings?.tradeCurrency?.displayName.Text;
 					case "seal_fragments":
 						return GameData.Text(Texts.SealFragments);
+					case "cyst":
+					case "cysts":
+						return GameData.Text("GameUI_CystSlotTooltip_Header");
 					case "dangerous":
 						return GameData.Text(Texts.DangerKeys.Dangerous);
 					case "forbidden":
@@ -56,7 +62,9 @@ namespace ATSAccessibility.UI.Tooltips {
 					if (Same(key, settings.altarConfig.metaValueTextTag)) return Loc.T("tooltips.icon.citadel_resources");
 					if (Same(key, settings.altarConfig.villagersTextTag)) return Loc.T("tooltips.icon.villagers");
 				}
-				return NameOf(Model(key));
+				string name = NameOf(Model(key));
+				// A name that carries an icon of its own would be resolved without end.
+				return name != null && name.IndexOf("<sprite", StringComparison.OrdinalIgnoreCase) >= 0 ? null : name;
 			} catch (Exception e) {
 				Main.Log?.Error("[icons] " + spriteName + ": " + e.Message);
 				return null;
@@ -78,7 +86,6 @@ namespace ATSAccessibility.UI.Tooltips {
 		private static string NameOf(object model) {
 			switch (model) {
 				case GoodModel good: return good.displayName.Text;
-				case BuildingTagModel tag: return tag.displayName.Text;
 				case DecisionTag decision: return decision.displayName.Text;
 				case RecipeGradeModel grade: return Stars(grade.level);
 				default: return null;
@@ -124,18 +131,23 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (settings.recipesGrades != null)
 				foreach (var grade in settings.recipesGrades)
 					if (grade != null) Add(grade.Name, grade);
-			if (settings.buildingsTags != null)
-				foreach (var tag in settings.buildingsTags)
-					if (tag != null) Add(tag.iconTag, tag);
 			if (settings.decisionTags != null)
 				foreach (var tag in settings.decisionTags)
 					if (tag != null) Add(tag.textIconTag, tag);
-			// Some texts name a good's icon without its category prefix ("blight fuel").
+			// Some texts name a good's icon without its category prefix ("blight fuel"). Not where
+			// the short name is a building tag's icon ("wood", "stone", "meat"): that icon is the
+			// specialization, never the good.
+			var tagIcons = new HashSet<string>();
+			if (settings.buildingsTags != null)
+				foreach (var tag in settings.buildingsTags)
+					if (tag != null && !string.IsNullOrEmpty(tag.iconTag)) tagIcons.Add(tag.iconTag.Trim().ToLowerInvariant());
 			if (settings.Goods != null)
 				foreach (var good in settings.Goods) {
 					if (good == null) continue;
 					int close = good.Name.IndexOf(']');
-					if (good.Name.StartsWith("[") && close > 0) Add(good.Name.Substring(close + 1), good);
+					if (!good.Name.StartsWith("[") || close <= 0) continue;
+					string shortName = good.Name.Substring(close + 1);
+					if (!tagIcons.Contains(shortName.Trim().ToLowerInvariant())) Add(shortName, good);
 				}
 			return index;
 		}

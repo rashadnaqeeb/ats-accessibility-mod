@@ -42,10 +42,11 @@ namespace ATSAccessibility.UI.Tooltips {
 		private static void Show<T>(Func<T, object> read) where T : Component => Showing[typeof(T)] = c => read((T)c);
 
 		static TooltipSources() {
-			// Plain text triggers.
-			Rest<SimpleTooltipTrigger>(t => Plain(Key(t.headerKey), string.IsNullOrEmpty(t.descKey) ? null : t.GetDesc()));
+			// Plain text triggers. One without a description key shows its tooltip with the texts
+			// the prefab holds, whatever its header key: that one is left to be driven and read.
+			Rest<SimpleTooltipTrigger>(t => string.IsNullOrEmpty(t.descKey) ? null : Plain(Key(t.headerKey), t.GetDesc()));
 			Rest<SimpleTooltipRemoteTrigger>(t => Plain(t.headerSource?.Invoke(), t.descSource?.Invoke()));
-			Rest<SimpleTooltipWorldTrigger>(t => Plain(Key(t.headerKey), Key(t.descKey)));
+			Rest<SimpleTooltipWorldTrigger>(t => string.IsNullOrEmpty(t.descKey) ? null : Plain(Key(t.headerKey), Key(t.descKey)));
 
 			// Goods.
 			Rest<GoodTooltipTrigger>(t => Some(t.good));
@@ -66,9 +67,11 @@ namespace ATSAccessibility.UI.Tooltips {
 			Rest<SeasonSimpleEffectSlot>(s => s.model);
 			Rest<SeasonConditionalEffectSlot>(s => s.model);
 			Rest<StaticSeasonalEffectsSlot>(s => s.model);
-			Rest<CyclePerkSlot>(s => s.model);
+			Rest<CyclePerkSlot>(s => s.state != null ? (object)s.state : s.model);
 			Rest<CycleAbilitySlot>(s => s.model);
-			Rest<CycleEffectSlot>(s => s.model);
+			// A cycle perk's slot carries a plain effect slot on the same object: the perk slot,
+			// which knows the perk's state, answers for both.
+			Rest<CycleEffectSlot>(s => s.GetComponent<CyclePerkSlot>() != null ? null : s.model);
 			Rest<Eremite.Buildings.UI.Rainpunk.BuildingPerkSlot>(s => s.model == null ? null : new BuildingPerkDetails(s.model, s.building));
 			Rest<Eremite.Buildings.UI.UpgradePerkSlot>(s => s.model == null ? null : new BuildingPerkDetails(s.model, s.building));
 			Rest<UpgradePerkPreviewSlot>(s => s.model);
@@ -98,6 +101,9 @@ namespace ATSAccessibility.UI.Tooltips {
 			Show<BuildButtonTooltip>(t => t.model);
 			Show<RaceSlotTooltip>(t => t.race);
 			Show<EffectTooltip>(t => t.model);
+			// A good's tooltip, unless the trigger replaced its texts with something else's.
+			Show<GoodTooltip>(t => t.model != null && t.nameText.text == t.model.displayName.Text
+				? (object)(t.amount > 1 ? new Good(t.model.Name, t.amount) : (object)t.model) : null);
 			Show<PerkTooltip>(t => t.model == null ? null : t.state == null ? (object)t.model : new PerkDetails(t.model, t.state));
 		}
 

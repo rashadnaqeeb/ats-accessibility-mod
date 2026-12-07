@@ -44,9 +44,11 @@ namespace ATSAccessibility.UI.Tooltips {
 		public static Action OfText(Func<string> header, Func<string> body) =>
 			() => Open(new Renderers.PlainDetails(header?.Invoke(), body?.Invoke()));
 
-		/// <summary>Sets a node's details and returns the node, for use inside a declaration.</summary>
+		/// <summary>Sets a node's details and returns the node, for use inside a declaration.
+		/// An action (what <see cref="Of(object)"/> and its siblings return) is taken as it is, so
+		/// <c>.WithDetails(model)</c> and <c>.WithDetails(Details.Of(model))</c> mean the same.</summary>
 		public static NodeVtable WithDetails(this NodeVtable node, object thing) {
-			node.OnDetails = Of(thing);
+			node.OnDetails = thing as Action ?? Of(thing);
 			return node;
 		}
 
@@ -59,7 +61,10 @@ namespace ATSAccessibility.UI.Tooltips {
 				Tts.Speak(Loc.T("common.nav.no_details"), interrupt: true);
 				return;
 			}
-			OpenPage(doc => Write(renderer, thing, doc));
+			OpenPage(doc => {
+				// A thing destroyed while its page is open writes nothing, and the page closes.
+				if (Present(thing)) Write(renderer, thing, doc);
+			});
 		}
 
 		/// <summary>Open the details of a live game control now (see <see cref="OfControl"/>).</summary>
@@ -85,7 +90,10 @@ namespace ATSAccessibility.UI.Tooltips {
 				Tts.Speak(string.Join(". ", Spoken(doc)), interrupt: true);
 				return;
 			}
-			host.PushChild(new DetailsScreen(source));
+			// Opening answers a key: the page's first line is not kept waiting behind whatever was
+			// being read.
+			Tts.Stop();
+			host.PushChild(new DetailsScreen(source, doc));
 		}
 
 		/// <summary>Whether a thing has details.</summary>
@@ -96,7 +104,8 @@ namespace ATSAccessibility.UI.Tooltips {
 			var renderer = DetailsRenderers.For(thing);
 			if (renderer == null) return null;
 			try {
-				return TextUtil.StripRichText(renderer.Name(thing));
+				string name = TextUtil.StripRichText(renderer.Name(thing));
+				return GameData.IsMissing(name) ? null : name;
 			} catch (Exception e) {
 				Main.Log?.Error("[details] name of " + thing.GetType().Name + " threw: " + e);
 				return null;

@@ -1,6 +1,7 @@
 {
 	"tooltips.fact": "{label}: {value}",
 	"tooltips.role.link": "link",
+	"tooltips.gone": "No longer there",
 	"tooltips.icon.arrow": "to",
 	"tooltips.icon.under_construction": "under construction",
 	"tooltips.icon.citadel_resources": "citadel resources",
@@ -15,10 +16,7 @@
 	"tooltips.good.stored": "In storage",
 	"tooltips.good.sell_value": "Sells for {value} {currency}",
 	"tooltips.good.buy_value": "Costs {value} {currency}",
-	"tooltips.good.made_in": "Made in {building}",
-	"tooltips.good.made_in_grade": "Made in {building}, {grade}",
 	"tooltips.good.used_for": "Used for: {goods}",
-	"tooltips.good.needed_by": "Needed by: {species}",
 	"tooltips.species.favored": "Favored",
 	"tooltips.species.not_favored": "Not favored",
 	"_tooltips.species.effect": "One resolve effect acting on a species: its name, its average resolve impact such as +3, how many villagers of the species have it, and how many there are.",
@@ -71,7 +69,7 @@
 	"tooltips.effect.concerns": "Concerns",
 	"tooltips.effect.includes": "Includes",
 	"tooltips.modifier.reward": "Reward",
-	"tooltips.modifier.goal_completed": "{goal}, completed",
+	"tooltips.modifier.goal_completed": "Goal completed",
 	"tooltips.modifier.active": "Active",
 	"tooltips.modifier.inactive": "Not active",
 	"tooltips.modifier.condition": "{category} x{amount}: {species}",
@@ -125,5 +123,9 @@
 	"_tooltips.glade.times": "A reward inside a glade that is there more than once. {text} is the game's sentence for it.",
 	"tooltips.glade.times": "{text} ({count} times)",
 	"_tooltips.glade.event_danger": "A dangerous glade event inside a glade. {danger} is the game's word: Dangerous or Forbidden.",
-	"tooltips.glade.event_danger": "{name}, {danger}"
+	"tooltips.glade.event_danger": "{name}, {danger}",
+	"tooltips.villager.needs_unmet": "Not met: {needs}",
+	"tooltips.worldfield.unexplored": "Unexplored",
+	"tooltips.worldfield.wants": "Wants: {goods}",
+	"tooltips.worldfield.seal_requires": "Requires {amount} {fragments}"
 }

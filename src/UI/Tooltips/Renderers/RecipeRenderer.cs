@@ -225,7 +225,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (string.IsNullOrEmpty(name)) return null;
 			// The game writes a grade next to a product only when the grade has an icon for text.
 			var grade = Grade(recipe);
-			return grade != null && grade.textIcon != null
+			// A hearth service has the lowest grade for form's sake: "0 stars" says nothing.
+			return grade != null && grade.textIcon != null && !(recipe is HearthNeedRecipeModel && grade.level == 0)
 				? Loc.T("tooltips.recipe.name_grade", new { name, grade = Icons.Stars(grade.level) })
 				: name;
 		}

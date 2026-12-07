@@ -32,6 +32,19 @@ namespace ATSAccessibility.UI.Tooltips {
 			}
 		}
 
+		/// <summary>True for what the game hands back when a model has no text: nothing, its
+		/// "&gt;Missing key&lt;" marker, or the bare key ("HaulerUpgrade_Cart_Name"). Such a
+		/// name is never spoken.</summary>
+		public static bool IsMissing(string text) {
+			if (string.IsNullOrWhiteSpace(text)) return true;
+			text = text.Trim();
+			if (text[0] == '>' && text[text.Length - 1] == '<') return true;
+			if (text.IndexOf(' ') >= 0 || text.IndexOf('_') < 0) return false;
+			foreach (char c in text)
+				if (!char.IsLetterOrDigit(c) && c != '_') return false;
+			return true;
+		}
+
 		/// <summary>Seconds as the game writes a duration: "02:30".</summary>
 		public static string MinSec(float seconds) => MB.RichTextService.GetMinSecTimer(seconds);
 	}

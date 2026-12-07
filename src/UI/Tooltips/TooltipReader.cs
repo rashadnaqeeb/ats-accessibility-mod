@@ -158,6 +158,14 @@ namespace ATSAccessibility.UI.Tooltips {
 					if (before.TryGetValue(tooltip, out Transform was) && was == TargetOf(tooltip)) continue;
 					shown.Add(tooltip);
 				}
+				// Nothing new came up: the tooltip may be up already, for this same object, because
+				// the mouse pointer rests on it.
+				if (shown.Count == 0)
+					foreach (var tooltip in tooltips) {
+						if (tooltip == null || !tooltip.gameObject.activeInHierarchy) continue;
+						Transform at = TargetOf(tooltip);
+						if (at != null && (at == target.transform || at.IsChildOf(target.transform))) shown.Add(tooltip);
+					}
 				try {
 					read = ReadShown(shown);
 				} catch (Exception e) {
@@ -185,6 +193,8 @@ namespace ATSAccessibility.UI.Tooltips {
 				if (shown.Count == 0) return null;
 				var parts = new List<object>();
 				foreach (var tooltip in shown) {
+					// A tooltip nested in another that came up is read as part of it.
+					if (InsideAnother(tooltip, shown)) continue;
 					// Some tooltips fill their texts when the show animation starts; that is now.
 					if (tooltip is Tooltip flat) flat.OnShow();
 					else if (tooltip is WorldTooltip world) world.OnShow();
@@ -196,13 +206,23 @@ namespace ATSAccessibility.UI.Tooltips {
 				return parts.Count == 1 ? parts[0] : Combine(parts);
 			}
 
-			// The game's tooltip objects: every Tooltip and WorldTooltip in the scene, shown or not.
+			private static bool InsideAnother(Component tooltip, List<Component> shown) {
+				foreach (var other in shown)
+					if (other != tooltip && tooltip.transform.IsChildOf(other.transform)) return true;
+				return false;
+			}
+
+			// The game's tooltip objects: every Tooltip and WorldTooltip in the scene, shown or not,
+			// and the one tooltip the game built on neither.
 			private List<Component> Tooltips() {
 				if (_tooltips != null) return _tooltips;
 				_tooltips = new List<Component>();
 				foreach (var tooltip in Resources.FindObjectsOfTypeAll<Tooltip>())
 					if (tooltip.gameObject.scene.IsValid()) _tooltips.Add(tooltip);
 				foreach (var tooltip in Resources.FindObjectsOfTypeAll<WorldTooltip>())
+					if (tooltip.gameObject.scene.IsValid()) _tooltips.Add(tooltip);
+				// A tooltip in all but its base class: the list of a species' other resolve effects.
+				foreach (var tooltip in Resources.FindObjectsOfTypeAll<Eremite.Characters.UI.ResolveOtherEffectsTooltip>())
 					if (tooltip.gameObject.scene.IsValid()) _tooltips.Add(tooltip);
 				return _tooltips;
 			}
@@ -238,15 +258,16 @@ namespace ATSAccessibility.UI.Tooltips {
 
 	/// <summary>
 	/// Reads a tooltip the game is showing as lines. A tooltip is texts and slots laid out in
-	/// rows; a sighted player reads it row by row. So texts that share a row become one line
-	/// ("Homeless: 3"), rows are read top to bottom, and a slot that shows a model (a good with
-	/// its amount, an effect) is read as that model's name and links to it.
+	/// rows; a sighted player reads it row by row. So texts that sit side by side become one line
+	/// ("Homeless: 3"), lines run top to bottom (or, while the tooltip has not settled, in the
+	/// order it holds its texts), and a slot that shows a model (a good with its amount, an
+	/// effect) is read as that model's name and links to it.
 	/// </summary>
 	public static class TooltipScraper {
 		private sealed class Piece {
 			public string Text;
 			public object Link;
-			public float Top, Bottom, Left;
+			public float Top, Bottom, Left, Right;
 			public int Order;
 		}
 
@@ -257,6 +278,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			Vector3 scale = root.localScale;
 			root.localScale = Vector3.one;
 			try {
+				Canvas.ForceUpdateCanvases();
 				if (root is RectTransform rect) LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
 				Collect(root, pieces, isRoot: true);
 			} finally {
@@ -271,9 +293,12 @@ namespace ATSAccessibility.UI.Tooltips {
 					if (piece.Link != null) line.Links.Add(new DetailLink(piece.Link));
 				details.Lines.Add(line);
 			}
-			// The first row is the tooltip's header.
-			details.Header = details.Lines[0].Text;
-			if (details.Lines[0].Links.Count == 0) details.Lines.RemoveAt(0);
+			// The first row is the tooltip's header, unless it is a slot: that stays a line, with
+			// its link.
+			if (details.Lines[0].Links.Count == 0) {
+				details.Header = details.Lines[0].Text;
+				details.Lines.RemoveAt(0);
+			}
 			return details;
 		}
 
@@ -290,45 +315,55 @@ namespace ATSAccessibility.UI.Tooltips {
 				}
 			}
 			var text = at.GetComponent<TMP_Text>();
-			if (text != null && text.enabled && !string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.text)))
-				Add(pieces, at, text.text, null);
+			if (text != null && text.enabled && !string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.text))) {
+				// Where the words are drawn, not the text box: a box is often larger than its words
+				// and overlaps its neighbours.
+				text.ForceMeshUpdate();
+				Bounds drawn = text.textBounds;
+				if (drawn.size.y > 0f) Add(pieces, at, text.text, null, at.TransformPoint(drawn.min), at.TransformPoint(drawn.max));
+				else Add(pieces, at, text.text, null);
+			}
 			foreach (Transform child in at) Collect(child, pieces);
 		}
 
 		private static readonly Vector3[] Corners = new Vector3[4];
 
 		private static void Add(List<Piece> pieces, Transform at, string text, object link) {
-			var piece = new Piece { Text = text, Link = link, Order = pieces.Count };
 			if (at is RectTransform rect) {
 				rect.GetWorldCorners(Corners); // bottom left, top left, top right, bottom right
-				piece.Bottom = Corners[0].y;
-				piece.Top = Corners[1].y;
-				piece.Left = Corners[0].x;
+				Add(pieces, at, text, link, Corners[0], Corners[2]);
+			} else {
+				Add(pieces, at, text, link, Vector3.zero, Vector3.zero);
 			}
-			pieces.Add(piece);
 		}
 
-		// A piece whose vertical middle falls inside another's height, or the other way round,
-		// shares its row. Without
-		// usable geometry (nothing laid out yet) every piece is its own row, in hierarchy order.
-		private static List<List<Piece>> Rows(List<Piece> pieces) {
-			var rows = new List<List<Piece>>();
-			bool measured = false;
-			foreach (var piece in pieces)
-				if (piece.Top - piece.Bottom > 0.001f && Math.Abs(piece.Top - pieces[0].Top) > 0.001f) measured = true;
-			if (!measured) {
-				foreach (var piece in pieces) rows.Add(new List<Piece> { piece });
-				return rows;
-			}
-
-			var sorted = new List<Piece>(pieces);
-			sorted.Sort((a, b) => {
-				int byTop = b.Top.CompareTo(a.Top);
-				return byTop != 0 ? byTop : a.Order.CompareTo(b.Order);
+		private static void Add(List<Piece> pieces, Transform at, string text, object link, Vector3 bottomLeft, Vector3 topRight) {
+			pieces.Add(new Piece {
+				Text = text, Link = link, Order = pieces.Count,
+				Bottom = Mathf.Min(bottomLeft.y, topRight.y), Top = Mathf.Max(bottomLeft.y, topRight.y),
+				Left = Mathf.Min(bottomLeft.x, topRight.x), Right = Mathf.Max(bottomLeft.x, topRight.x),
 			});
-			foreach (var piece in sorted) {
+		}
+
+		// Rows are read top to bottom when the tooltip's layout can be trusted, and otherwise in
+		// the order the tooltip holds its texts, which is the order its designer laid them out.
+		// A tooltip that has just come up has often not placed its blocks yet (the game's own
+		// sizers run a frame later); the sign of that is drawn texts lying on top of each other,
+		// which a settled layout never has. Either way two pieces share a line when they sit side
+		// by side: they overlap vertically by at least half the height of the shorter one and do
+		// not overlap horizontally.
+		private static List<List<Piece>> Rows(List<Piece> pieces) {
+			var ordered = new List<Piece>(pieces);
+			if (Settled(pieces))
+				ordered.Sort((a, b) => {
+					int byTop = b.Top.CompareTo(a.Top);
+					return byTop != 0 ? byTop : a.Order.CompareTo(b.Order);
+				});
+
+			var rows = new List<List<Piece>>();
+			foreach (var piece in ordered) {
 				List<Piece> row = rows.Count > 0 ? rows[rows.Count - 1] : null;
-				if (row != null && SameRow(row[0], piece)) row.Add(piece);
+				if (row != null && Beside(row, piece)) row.Add(piece);
 				else rows.Add(new List<Piece> { piece });
 			}
 			foreach (var row in rows)
@@ -339,10 +374,31 @@ namespace ATSAccessibility.UI.Tooltips {
 			return rows;
 		}
 
-		private static bool SameRow(Piece first, Piece next) {
-			float middle = (next.Top + next.Bottom) / 2f;
-			float firstMiddle = (first.Top + first.Bottom) / 2f;
-			return (middle <= first.Top && middle >= first.Bottom) || (firstMiddle <= next.Top && firstMiddle >= next.Bottom);
+		// Every piece has a size and no two lie on top of each other.
+		private static bool Settled(List<Piece> pieces) {
+			for (int i = 0; i < pieces.Count; i++) {
+				var a = pieces[i];
+				if (a.Top - a.Bottom <= 0.001f || a.Right - a.Left <= 0.001f) return false;
+				for (int j = i + 1; j < pieces.Count; j++) {
+					var b = pieces[j];
+					float down = Mathf.Min(a.Top, b.Top) - Mathf.Max(a.Bottom, b.Bottom);
+					float across = Mathf.Min(a.Right, b.Right) - Mathf.Max(a.Left, b.Left);
+					float shorter = Mathf.Min(a.Top - a.Bottom, b.Top - b.Bottom);
+					if (across > 0.001f && down > shorter * 0.5f) return false;
+				}
+			}
+			return true;
+		}
+
+		private static bool Beside(List<Piece> row, Piece next) {
+			foreach (var piece in row) {
+				float overlap = Mathf.Min(piece.Top, next.Top) - Mathf.Max(piece.Bottom, next.Bottom);
+				float shorter = Mathf.Min(piece.Top - piece.Bottom, next.Top - next.Bottom);
+				if (shorter <= 0f || overlap < shorter * 0.5f) return false;
+				float across = Mathf.Min(piece.Right, next.Right) - Mathf.Max(piece.Left, next.Left);
+				if (across > 0.001f) return false;
+			}
+			return true;
 		}
 
 		private static string Join(List<Piece> row) {
