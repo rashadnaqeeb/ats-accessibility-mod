@@ -92,6 +92,8 @@ namespace ATSAccessibility {
 				_patchFailed = true;
 				Unpatch();
 				Main.Log?.Error("[focus] patching the game's input failed; game hotkeys are not blocked: " + e);
+				// Without focus mode only the keys that work everywhere are live: the player must know why.
+				Tts.Speak(Loc.T("common.keys.unsupported"));
 			}
 		}
 

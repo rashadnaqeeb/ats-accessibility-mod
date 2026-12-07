@@ -21,8 +21,6 @@ namespace ATSAccessibility.Tests {
 		private ChoiceSetting _choice;
 		private StringSetting _text, _hidden;
 		private NullableBoolSetting _inheritBool;
-		private NullableIntSetting _inheritInt;
-		private NullableChoiceSetting _inheritChoice;
 
 		public ModSettingsTests() {
 			Tts.Spoken.Clear();
@@ -46,8 +44,6 @@ namespace ATSAccessibility.Tests {
 			cat.Add(_text = new StringSetting("text", "Text"));
 			cat.Add(_hidden = new StringSetting("hidden", "Custom things") { Hidden = true });
 			cat.Add(_inheritBool = new NullableBoolSetting("ibool", "IBool", _bool));
-			cat.Add(_inheritInt = new NullableIntSetting("iint", "IInt", _int, 0, 100, 5));
-			cat.Add(_inheritChoice = new NullableChoiceSetting("ichoice", "IChoice", choices) { ResolveInherited = () => _choice.ValueId });
 			ModSettings.Root.Add(cat);
 			ModSettings.Initialize(_dir);
 		}
@@ -77,7 +73,7 @@ namespace ATSAccessibility.Tests {
 		public void EveryKindReadsItsNameAndValue() {
 			Assert.Equal(new[] {
 				"Cat", "Bool, common.value.off", "Int, 50", "Choice, A", "Text, common.value.blank",
-				"IBool, mod.value.inherited(common.value.off)", "IInt, mod.value.inherited(50)", "IChoice, mod.value.inherited(A)",
+				"IBool, mod.value.inherited(common.value.off)",
 			}, Lines());
 		}
 
@@ -92,16 +88,11 @@ namespace ATSAccessibility.Tests {
 			Node("Text").Vtable.OnActivate();
 			ScanPromptScreen.Commit("hello");
 			Node("IBool").Vtable.OnActivate();
-			Node("IInt").Vtable.OnAdjust(-1, false);
-			Node("IChoice").Vtable.OnActivate();
-			Assert.Equal(3, ChoiceSubmenuScreen.Options.Count); // inherit first
-			Assert.Equal(0, ChoiceSubmenuScreen.Current);
-			ChoiceSubmenuScreen.Select(1);
 
 			Load();
 			Assert.Equal(new[] {
 				"Cat", "Bool, common.value.on", "Int, 80", "Choice, B", "Text, hello",
-				"IBool, mod.value.overridden(common.value.off)", "IInt, mod.value.overridden(75)", "IChoice, mod.value.overridden(A)",
+				"IBool, mod.value.overridden(common.value.off)",
 			}, Lines());
 		}
 
@@ -116,10 +107,8 @@ namespace ATSAccessibility.Tests {
 		[Fact]
 		public void BackspaceMakesAnOverrideInheritAgain() {
 			_inheritBool.SetExplicit(true);
-			_inheritInt.SetExplicit(5);
-			_inheritChoice.SetExplicit("b");
-			foreach (var label in new[] { "IBool", "IInt", "IChoice" }) Node(label).Vtable.OnSecondary();
-			Assert.False(_inheritBool.IsOverridden || _inheritInt.IsOverridden || _inheritChoice.IsOverridden);
+			Node("IBool").Vtable.OnSecondary();
+			Assert.False(_inheritBool.IsOverridden);
 		}
 
 		[Fact]

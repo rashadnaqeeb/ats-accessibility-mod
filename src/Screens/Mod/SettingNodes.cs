@@ -85,15 +85,6 @@ namespace ATSAccessibility.Screens.Mod {
 					toggle.StateText = on;
 					toggle.OnSecondary = s.Reset; // the live value then says the inherited one
 					return toggle;
-				case NullableIntSetting s:
-					var slider = GraphNodes.Slider(label, () => Inheriting(s.Resolved.ToString(), s),
-						(sign, large) => s.SetExplicit(s.Resolved + Step(sign, large, s.Step)));
-					slider.OnSecondary = s.Reset;
-					return slider;
-				case NullableChoiceSetting s:
-					var choice = GraphNodes.Dropdown(label, () => Inheriting(s.ResolvedLabel ?? s.InheritOption.Label, s), () => Pick(s, label()));
-					choice.OnSecondary = s.Reset;
-					return choice;
 				case ActionSetting s:
 					if (s.Value != null) return GraphNodes.Dropdown(label, s.Value, () => s.Run?.Invoke());
 					return GraphNodes.Button(label, () => s.Run?.Invoke());
@@ -111,17 +102,6 @@ namespace ATSAccessibility.Screens.Mod {
 			var choices = setting.Choices;
 			ChoiceSubmenuScreen.Open(title, choices.Select(c => c.Label).ToList(), IndexOf(choices, setting.ValueId),
 				i => setting.Set(choices[i].Id));
-		}
-
-		// The first option is to inherit.
-		private static void Pick(NullableChoiceSetting setting, string title) {
-			var choices = setting.Choices;
-			var labels = new List<string> { setting.InheritOption.Label };
-			labels.AddRange(choices.Select(c => c.Label));
-			ChoiceSubmenuScreen.Open(title, labels, setting.IsOverridden ? IndexOf(choices, setting.LocalValue) + 1 : 0, i => {
-				if (i == 0) setting.Reset();
-				else setting.SetExplicit(choices[i - 1].Id);
-			});
 		}
 
 		private static int IndexOf(IReadOnlyList<Choice> choices, string id) {

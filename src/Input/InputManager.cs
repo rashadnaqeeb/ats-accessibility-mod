@@ -61,6 +61,16 @@ namespace ATSAccessibility.Input {
 			return null;
 		}
 
+		/// <summary>The name of the first key an action has now ("Enter"), for a sentence that tells the
+		/// player what to press. The localized "none" when it has no key.</summary>
+		public static string KeyOf(string actionKey) {
+			var action = Find(actionKey);
+			return action == null || action.Bindings.Count == 0 ? Loc.T("common.key.none") : action.Bindings[0].DisplayName;
+		}
+
+		/// <summary><see cref="KeyOf"/> for several actions, as a list ("Up, Down, Left, Right").</summary>
+		public static string KeysOf(params string[] actionKeys) => string.Join(", ", Array.ConvertAll(actionKeys, KeyOf));
+
 		// The frame's live state, rebuilt at the top of Tick.
 		private static readonly List<InputCategory> _activeCats = new List<InputCategory>();
 		private static readonly HashSet<InputBinding> _live = new HashSet<InputBinding>();

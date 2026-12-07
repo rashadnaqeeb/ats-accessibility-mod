@@ -39,7 +39,7 @@
 	"settlement.status.corruption": "Corruption {percent}",
 	"settlement.status.tank": "{amount} of {capacity}",
 	"settlement.status.woodcutters": "Woodcutters, {count} of {places}",
-	"settlement.status.woodcutters.hint": "Enter removes all woodcutters, Backspace assigns one",
+	"settlement.status.woodcutters.hint": "{press} removes all woodcutters, {secondary} assigns one",
 	"settlement.status.woodcutters.red": "one more raises hostility",
 	"settlement.status.alerts": "Alerts",
 	"settlement.status.goal.done": "completed",

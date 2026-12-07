@@ -17,7 +17,7 @@ namespace ATSAccessibility.Speech {
 
 		/// <summary>Speak. <paramref name="rate"/> and <paramref name="volume"/> are 0 to 100. Null
 		/// when the line was accepted, else why not.</summary>
-		string Output(string text, bool interrupt, bool braille, int rate, int volume);
+		string Output(string text, bool interrupt, int rate, int volume);
 
 		void Stop();
 
@@ -60,7 +60,7 @@ namespace ATSAccessibility.Speech {
 			return false;
 		}
 
-		public string Output(string text, bool interrupt, bool braille, int rate, int volume) {
+		public string Output(string text, bool interrupt, int rate, int volume) {
 			if (_voice == null) return "SAPI is not open";
 			// A voice that refuses a setting must still speak.
 			try {
@@ -97,7 +97,7 @@ namespace ATSAccessibility.Speech {
 			return true;
 		}
 
-		public string Output(string text, bool interrupt, bool braille, int rate, int volume) {
+		public string Output(string text, bool interrupt, int rate, int volume) {
 			UnityEngine.GUIUtility.systemCopyBuffer = text;
 			return null;
 		}

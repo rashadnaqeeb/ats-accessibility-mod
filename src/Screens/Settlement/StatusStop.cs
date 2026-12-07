@@ -220,10 +220,14 @@ namespace ATSAccessibility.Screens.Settlement {
 					.WithRightClick(woodcutters.button, () => Woodcutters(woodcutters))
 					// The button's axe turns red when one more would raise the hostility level.
 					.With(new NodeAnnouncement(() => woodcutters.WillNextWoodcutterRaiseHostilityLevel() ? Loc.T("settlement.status.woodcutters.red") : null))
-					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")))
+					.With(GraphNodes.TooltipPart(() => WoodcuttersHint()))
 					// The game's tooltip explains the button by mouse buttons: the mod's own words.
-					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => Loc.T("settlement.status.woodcutters.hint")));
+					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => WoodcuttersHint()));
 		}
+
+		private static string WoodcuttersHint() => Loc.T("settlement.status.woodcutters.hint", new {
+			press = Input.InputManager.KeyOf("ui.activate"), secondary = Input.InputManager.KeyOf("ui.secondary"),
+		});
 
 		private static string Woodcutters(WoodcuttersHUD hud) => Loc.T("settlement.status.woodcutters", new {
 			count = hud.CountWoodcutters(),

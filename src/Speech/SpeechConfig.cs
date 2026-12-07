@@ -4,49 +4,33 @@ using Loadstar.Speech;
 
 namespace ATSAccessibility.Speech {
 	/// <summary>
-	/// A named, reusable way to speak: a voice pick (<see cref="SpeechVoices"/>) plus the voice
-	/// settings (rate, pitch, volume), held in a settings subtree and turned into a Loadstar
-	/// <see cref="Loadstar.Speech.Profile"/> on every call. The default config is the root Speech
-	/// settings and drives all UI speech; the user can add more for the events system to speak
-	/// specific things through. An additional config follows the default's settings until
-	/// overridden (an empty voice pick means inherit). Under a fallback backend the pick is
+	/// How the mod speaks: a voice pick (<see cref="SpeechVoices"/>) plus the voice settings (rate,
+	/// pitch, volume), held in the Speech settings and turned into a Loadstar
+	/// <see cref="Loadstar.Speech.Profile"/> on every call. Under a fallback backend the pick is
 	/// Automatic, SAPI or the clipboard, and only SAPI takes the rate and volume.
 	/// </summary>
 	public sealed class SpeechConfig {
-		/// <summary>The config's settings subtree: a hidden "voice" pick and the "params" subnode.</summary>
-		public CategorySetting Tree { get; }
+		// The Speech settings: a hidden "voice" pick and the "params" subnode.
+		private readonly CategorySetting _tree;
 
-		// The config this one inherits from (the default config); null for the default itself.
-		private readonly SpeechConfig _base;
+		public SpeechConfig(CategorySetting tree) { _tree = tree; }
 
-		public SpeechConfig(CategorySetting tree, SpeechConfig baseConfig = null) { Tree = tree; _base = baseConfig; }
-
-		/// <summary>Whether this is an additional config, following the default until overridden.</summary>
-		public bool InheritsFromDefault => _base != null;
-
-		/// <summary>This config's own pick as saved; empty means inherit, or automatic for the default.</summary>
-		public string RawVoiceId => Tree?.Get<StringSetting>("voice")?.Get() ?? "";
-
-		/// <summary>The effective pick: the default config's when this one inherits; "auto" when unset.</summary>
+		/// <summary>The voice pick. Automatic is saved as nothing, so it is the default.</summary>
 		public string VoiceId {
 			get {
-				var mine = RawVoiceId;
-				if (_base != null && SpeechVoices.IsInherit(mine)) return _base.VoiceId;
-				return SpeechVoices.IsInherit(mine) ? SpeechVoices.Auto : mine;
+				string saved = _tree.Get<StringSetting>("voice").Get();
+				return saved.Length == 0 ? SpeechVoices.Auto : saved;
 			}
+			set => _tree.Get<StringSetting>("voice").Set(value == SpeechVoices.Auto ? "" : value);
 		}
 
 		/// <summary>What the pick reads as in the UI.</summary>
-		public string VoiceLabel => SpeechVoices.Label(RawVoiceId, InheritsFromDefault);
+		public string VoiceLabel => SpeechVoices.Label(VoiceId);
 
-		private int Int(string key, int fallback) {
-			var mine = Tree?.Get<CategorySetting>("params");
-			var own = mine?.Get<IntSetting>(key);
-			if (own != null) return own.Get();
-			var ni = mine?.Get<NullableIntSetting>(key);
-			if (ni != null && ni.IsOverridden && ni.LocalValue.HasValue) return ni.LocalValue.Value;
-			return _base != null ? _base.Int(key, fallback) : fallback;
-		}
+		private int Int(string key, int fallback)
+			=> _tree.Get<CategorySetting>("params")?.Get<IntSetting>(key)?.Get() ?? fallback;
+
+		public void ResetVolume() => _tree.Get<CategorySetting>("params")?.Get<IntSetting>("volume")?.ResetToDefault();
 
 		/// <summary>The rate in effect, 0 to 100.</summary>
 		public int Rate => Int("rate", SpeechManager.DefaultRate);
@@ -108,16 +92,5 @@ namespace ATSAccessibility.Speech {
 				default: return true;
 			}
 		}
-
-		/// <summary>Speak on the UI queue. True when a backend accepted the line (or speech is muted).</summary>
-		public bool Speak(string text, bool interrupt = false)
-			=> SpeechManager.Deliver(this, SpeechManager.UiQueue, text, interrupt, braille: false);
-
-		/// <summary>Speak on the UI queue, with braille where the voice has it.</summary>
-		public bool Output(string text, bool interrupt = false)
-			=> SpeechManager.Deliver(this, SpeechManager.UiQueue, text, interrupt, braille: true);
-
-		/// <summary>Cut the UI queue: what is speaking and what is pending.</summary>
-		public bool Silence() => SpeechManager.SilenceQueue(SpeechManager.UiQueue);
 	}
 }

@@ -75,14 +75,14 @@ namespace ATSAccessibility.Speech {
 		}
 
 		/// <summary>Speech plus braille where the backend has both, else plain speech.</summary>
-		public string Output(string text, bool interrupt, bool braille, int rate, int volume) {
-			var err = Send(text, interrupt, braille);
+		public string Output(string text, bool interrupt, int rate, int volume) {
+			var err = Send(text, interrupt);
 			return err == PrismNative.PrismError.Ok ? null : err.ToString();
 		}
 
-		private PrismNative.PrismError Send(string text, bool interrupt, bool braille) {
+		private PrismNative.PrismError Send(string text, bool interrupt) {
 			if (_backend == IntPtr.Zero) return PrismNative.PrismError.NotInitialized;
-			if (braille && (_features & PrismNative.BackendFeatures.SupportsOutput) != 0) {
+			if ((_features & PrismNative.BackendFeatures.SupportsOutput) != 0) {
 				var err = PrismNative.BackendOutput(_backend, text, interrupt);
 				if (err != PrismNative.PrismError.NotImplemented) return err;
 			}

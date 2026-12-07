@@ -29,7 +29,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (string.IsNullOrEmpty(button) || text.IndexOf(button, StringComparison.Ordinal) < 0) return text;
 			var action = InputManager.Find(actionKey);
 			if (action == null || action.Bindings.Count == 0) return text;
-			string key = action.Bindings[0].DisplayName;
+			string key = InputManager.KeyOf(actionKey);
 			// Whole words only: the button's name inside a longer word is something else.
 			return Regex.Replace(text, @"(?<![\p{L}\p{N}])" + Regex.Escape(button) + @"(?![\p{L}\p{N}])", key.Replace("$", "$$"));
 		}

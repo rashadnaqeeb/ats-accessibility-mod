@@ -19,7 +19,9 @@ namespace ATSAccessibility.Screens.Mod {
 				() => KeyCaptureScreen.Open(ScreenManager.Current, setting, add: false));
 			row.ControlType = ControlTypes.KeyBinding;
 			row.OnSecondary = () => Options(setting);
-			row.OnDetails = Details.OfText(() => Loc.T("mod.keys.details", new { keys = action.BindingsDisplay }));
+			row.OnDetails = Details.OfText(() => Loc.T("mod.keys.details", new {
+				keys = action.BindingsDisplay, press = InputManager.KeyOf("ui.activate"), secondary = InputManager.KeyOf("ui.secondary"),
+			}));
 			return row;
 		}
 
@@ -66,7 +68,9 @@ namespace ATSAccessibility.Screens.Mod {
 
 		public override string Key => "mod.keycapture";
 		public override bool IsModWindow => false; // a prompt, not a window
-		public override string ScreenName => Loc.T("mod.rebind.prompt", new { action = _setting.Action.DisplayLabel });
+		public override string ScreenName => Loc.T("mod.rebind.prompt", new {
+			action = _setting.Action.DisplayLabel, escape = KeyboardBinding.KeyName(UnityEngine.InputSystem.Key.Escape),
+		});
 
 		// Standing down this way, and not by capturing raw input, keeps the game from seeing the key.
 		public override void OnPush() {
