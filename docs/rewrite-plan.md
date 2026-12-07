@@ -285,3 +285,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K1 ccbbb73 merged (a control the game has just hidden does not read "disabled"; T1 check queued).
 - Owner, 2026-12-07: the "New good discovered" announcement goes; opening a glade announces what was revealed, modelled on Civ V's RevealAnnounce. With E1; it reports with real spoken lines for the owner to judge.
 - X1's key change is committed at e00e382 on `rewrite-x1`; it comes in with S2's branch after their joint test. Then settle both.
+- Owner clarified: the buggy announcement was "construction complete" for glade contents (the game reports them as finished buildings). The new mod says it only for what builders finish: kept. "New good discovered" still goes. E1 tests that a glade opening says no construction line.
