@@ -46,7 +46,7 @@
   "worldmap.embark.deed": "Proeza: {name}",
   "worldmap.embark.caravan": "Caravana {number}",
   "worldmap.embark.caravan_locked": "Caravana bloqueada",
-  "worldmap.embark.unknown_species": "{count} de especie desconocida",
+  "worldmap.embark.unknown_species": "especies desconocidas: {count}",
   "worldmap.embark.bonus_limit": {
     "one": "No más de {count} bonificación",
     "other": "No más de {count} bonificaciones"
@@ -61,8 +61,8 @@
   "worldmap.embark.random_name": "Nombre al azar",
   "worldmap.embark.no_caravan": "Elige primero una caravana",
   "worldmap.embark.over_budget": {
-    "one": "Te pasas por {count} punto",
-    "other": "Te pasas por {count} puntos"
+    "one": "Te excedes por {count} punto",
+    "other": "Te excedes por {count} puntos"
   },
   "worldmap.cycleend.ending": "Fin del ciclo",
   "worldmap.cycleend.ending.text": "La Tempestad azota el mundo",

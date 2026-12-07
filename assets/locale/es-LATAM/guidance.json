@@ -18,7 +18,7 @@
   "guidance.tutorial.hint.engines": "Con el teclado: el panel del taller está abierto. Presiona {next} hasta {stop} y luego {press} en el botón que conecta las tuberías.",
   "guidance.tutorial.hint.capital": "Con el teclado: presiona {next} hasta {stop} y luego {press} en {line}.",
   "guidance.tutorial.hint.cycle": "Con el teclado: presiona {next} hasta {stop} y luego {press} en {line}.",
-  "guidance.tutorial.hint.embark": "Con el teclado: recorre el mapa con {keys} y presiona {press} en un espacio del mapa a tu alcance. {status} dice si puedes embarcar ahí.",
+  "guidance.tutorial.hint.embark": "Con el teclado: recorre el mapa con {keys} y presiona {press} en un hexágono a tu alcance. {status} dice si puedes embarcar ahí.",
   "guidance.intro.title": "Introducción. Mantén {key} para omitirla.",
   "guidance.bind.tutorial.repeat": "Repetir la instrucción del tutorial"
 }

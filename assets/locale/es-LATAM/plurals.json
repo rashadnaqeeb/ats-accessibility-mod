@@ -4,8 +4,8 @@
     "other": "{count} veces {name}"
   },
   "plurals.grass.Grass": {
-    "one": "{count} espacio de Suelo fértil",
-    "other": "{count} espacios de Suelo fértil"
+    "one": "{count} casilla de Suelo fértil",
+    "other": "{count} casillas de Suelo fértil"
   },
   "plurals.deposit.Marsh Infinite Node Grain": {
     "one": "{count} Prototrigo ancestral",

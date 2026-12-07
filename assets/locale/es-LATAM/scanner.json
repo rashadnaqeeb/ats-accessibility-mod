@@ -47,6 +47,7 @@
   "scanner.bind.details": "Escáner: detalles del elemento",
   "scanner.settlement.construction": "Lugares de construcción",
   "scanner.settlement.attention": "Requiere atención",
+  "scanner.settlement.attention.paused": "Desactivado",
   "scanner.settlement.attention.no_goods": "Faltan bienes",
   "scanner.settlement.attention.not_started": "Evento sin iniciar",
   "scanner.settlement.attention.entry": "{name}, {problem}",
@@ -56,8 +57,8 @@
   "scanner.settlement.resources.large": "Nodos de recolección grandes",
   "scanner.settlement.resources.extracted": "Minerales y géiseres",
   "scanner.settlement.soil.tiles": {
-    "one": "{name}, {count} espacio",
-    "other": "{name}, {count} espacios"
+    "one": "{name}, {count} casilla",
+    "other": "{name}, {count} casillas"
   },
   "scanner.settlement.glades.markers": "Indicadores",
   "scanner.settlement.glade.small": "Claro pequeño",

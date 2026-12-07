@@ -17,7 +17,7 @@
   "mod.keys.reset": "Restablecer valor predeterminado",
   "mod.rebind.prompt": "{action}. Presiona la nueva tecla, o {escape} para cancelar",
   "mod.rebind.cancelled": "Cancelado",
-  "mod.rebind.taken": "{key} ya se usa en {other}. Presiónala de nuevo para cambiarla, o presiona otra tecla",
+  "mod.rebind.taken": "{key} ya se usa en {other}. Presiónala de nuevo para usarla aquí, o presiona otra tecla",
   "mod.rebind.last": "{key} es la única tecla de {other}. Presiona otra tecla",
   "mod.rebind.needed": "{action} necesita una tecla",
   "mod.rebind.types": "{key} sirve para buscar en los menús. Presiona otra tecla",

@@ -12,7 +12,7 @@
   "maptools.bind.enginesStop": "Detener motores pluviales",
   "maptools.copy.cannot": "No se puede construir más: {name}",
   "maptools.sleep.cannot": "No se puede desactivar: {name}",
-  "maptools.sleep.paused": "{name}, inactivo",
+  "maptools.sleep.paused": "{name}, desactivado",
   "maptools.sleep.resumed": "{name}, activo",
   "maptools.blight.none": "Sin podredumbre",
   "maptools.blight.no_cysts": "Sin quistes putrefactos",
@@ -58,8 +58,8 @@
   "maptools.extent": "se extiende {parts}",
   "maptools.extent.east": "{count} al este",
   "maptools.extent.north": "{count} al norte",
-  "maptools.extent.one": "1 espacio",
-  "maptools.entrance": "Entrada a {way}, mira al {side}",
+  "maptools.extent.one": "1 casilla",
+  "maptools.entrance": "Entrada: {way}, mira al {side}",
   "maptools.entrance.here": "En la entrada, mira al {side}",
   "maptools.entrance.of": "En la entrada de: {name}",
   "maptools.entrance.side": "entrada al {side}",
@@ -90,7 +90,7 @@
   "maptools.trees.prefix.selected": "seleccionado",
   "maptools.trees.corner": "Primera esquina",
   "maptools.trees.selected": "Seleccionado",
-  "maptools.trees.deselected": "Deseleccionado",
+  "maptools.trees.deselected": "No seleccionado",
   "maptools.trees.notMarked": "Sin marcar",
   "maptools.trees.alreadyMarked": "Ya marcado",
   "maptools.trees.rectangle.selected": "Seleccionados: {count}. Ahora selección individual",
@@ -118,7 +118,7 @@
   "maptools.bookmark.noneNumbered": "Sin marcador {slot}",
   "maptools.relic.highlighted": "ubicación revelada: {name}",
   "maptools.bind.range": "Guía de alcance",
-  "maptools.range.resource": "{name}: {count}, más cercano {way}",
+  "maptools.range.resource": "{name}: {count}, más cercano: {way}",
   "maptools.range.no_resources": "Sin recursos al alcance",
   "maptools.range.no_deposits": "Sin nodos de recolección al alcance",
   "maptools.range.no_lakes": "Sin estanques de pesca al alcance",
@@ -136,8 +136,8 @@
   },
   "maptools.range.no_buildings": "Sin edificaciones al alcance",
   "maptools.range.hearth_range": {
-    "one": "Alcance del hogar: {range} espacio",
-    "other": "Alcance del hogar: {range} espacios"
+    "one": "Alcance del hogar: {range} casilla",
+    "other": "Alcance del hogar: {range} casillas"
   },
   "maptools.range.farm_fields": {
     "one": "{count} campo de cultivo",
