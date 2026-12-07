@@ -96,8 +96,10 @@ namespace ATSAccessibility.UI.Tooltips {
 			public override void Build(GraphBuilder b) {
 				for (int i = 0; i < Things.Count; i++) {
 					object thing = Things[i];
-					var node = GraphNodes.Text(() => Details.NameOf(thing) ?? "(unnamed)");
-					node.OnDetails = thing is Component control ? Details.OfControl(control) : Details.Of(thing);
+					var node = GraphNodes.Text(() => (thing is Transform at ? at.name : Details.NameOf(thing)) ?? "(unnamed)");
+					// A Transform stands for a live control; any other object is a thing, live game
+					// objects (a villager, a building) included.
+					node.OnDetails = thing is Transform control ? Details.OfControl(control) : Details.Of(thing);
 					b.AddItem(ControlId.Structural("devhost:" + i), node);
 				}
 			}
