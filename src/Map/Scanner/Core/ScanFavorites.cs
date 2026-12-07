@@ -121,7 +121,13 @@ namespace ATSAccessibility.Map.Scanner {
 		public int Add() {
 			Hydrate();
 			int id = _nextId++;
-			string name = _defaultName(_groups.Count + 1);
+			// The first default name no category has: after "Custom 1" is deleted a new one is not
+			// a second "Custom 2".
+			string name = null;
+			for (int position = 1; position <= _groups.Count + 1; position++) {
+				name = _defaultName(position);
+				if (!_groups.Exists(g => string.Equals(g.Name, name, StringComparison.OrdinalIgnoreCase))) break;
+			}
 			_groups.Add(new ScanCustomGroup { Id = id, Name = name });
 			_prefs.SetInt(NextIdKey, _nextId);
 			_prefs.SetBool(ActiveKey(id), true);

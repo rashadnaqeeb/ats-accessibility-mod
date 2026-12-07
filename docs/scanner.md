@@ -26,14 +26,13 @@ Two things to know about the order:
 - Shift+Page Down and Shift+Page Up: next and previous subcategory.
 - Page Down and Page Up: next and previous item.
 - Alt+Page Down and Alt+Page Up: next and previous instance of the item.
-- Home, or N: move the cursor to the entry. Says what the cursor reads there, or "here".
+- Home, or Equals: move the cursor to the entry. Says what the cursor reads there, or "here".
 - Backspace: put the cursor back where it was before the jump. With the cursor following the scanner (the auto-move setting), that is where the cursor was before the walk began.
 - End: distance and direction from the cursor to the entry.
 - Alt+I: details of the entry, without moving the cursor.
 - Ctrl+F: search. Type a name, Enter. The matches become a category "Search results", whose subcategories are the categories the matches came from. Changing category leaves the search.
-- J, U, Y: step through the first, second and third custom category, everything in it, nearest first. With Shift, backwards.
+- 0 and Minus: step through the first and the second custom category, everything in it, nearest first. With Shift, backwards.
 - Ctrl+J: edit the custom categories.
-- Ctrl+Shift+arrows: limit the scanner to things in that direction from the cursor. The same arrow again lifts the limit. Only with the setting on.
 
 ### Distance and direction
 
@@ -68,7 +67,7 @@ A custom category collects parts of other categories under one name, and comes f
 - "Add category" makes one and opens its editor.
 - In the editor: the name; keywords; then one group per category, with a toggle for the whole category and one per subcategory; Delete.
 - A keyword is a subcategory holding every entry whose name matches it, by the same matching as the search.
-- Categories are in order of name. J, U and Y are the first three.
+- There are two, one per key, in order of name: 0 is the first, Minus the second. With two made, "Add category" is disabled.
 
 ### Settings
 
@@ -77,7 +76,6 @@ All off by default. Under "Scanner" in the mod settings:
 - Move the cursor to each scanner entry.
 - Scanner reads coordinates: adds the entry's coordinates before the count.
 - Scanner uses one compass direction: "8ne" in place of "3e, 5n". End always gives the steps.
-- Scanner can limit entries to one direction: turns on Ctrl+Shift+arrows.
 - Scanner plays a direction beep: a short tone on each landing. Left or right is the pan, higher or lower the pitch, further is quieter.
 - Distance at which the beep fades out.
 

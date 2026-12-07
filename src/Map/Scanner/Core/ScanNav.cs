@@ -36,7 +36,6 @@ namespace ATSAccessibility.Map.Scanner {
 		private ScanPos? _autoMovedTo;
 		// The category the player was in when a search began: leaving the search cycles from there.
 		private int _preSearchCategory = -1;
-		private ScanDirection? _direction;
 
 		public ScanNav(ScanTaxonomy taxonomy, IScanGeometry geometry, IScanHost host, IScanText text) {
 			_taxonomy = taxonomy ?? throw new ArgumentNullException(nameof(taxonomy));
@@ -65,7 +64,6 @@ namespace ATSAccessibility.Map.Scanner {
 		public int InstanceIndex => _instance;
 		public ScanPos? PreJump => _preJump;
 		public int PreSearchCategory => _preSearchCategory;
-		public ScanDirection? Direction => _direction;
 
 		/// <summary>The entry the scanner is on, or null. Not validated: it is what was last spoken.</summary>
 		public ScanEntry CurrentEntry => CurrentInstance()?.Entry;
@@ -80,11 +78,7 @@ namespace ATSAccessibility.Map.Scanner {
 			_preJump = null;
 			_autoMovedTo = null;
 			_preSearchCategory = -1;
-			_direction = null;
 		}
-
-		/// <summary>Drop the direction the scanner is limited to (the setting was turned off).</summary>
-		public void ClearDirection() => _direction = null;
 
 		// ---- the current position ----
 
@@ -159,9 +153,8 @@ namespace ATSAccessibility.Map.Scanner {
 
 		// ---- building ----
 
-		// Every backend's entries. With a direction set and an arc origin given, only the entries in
-		// that quarter circle from the origin. A search passes no origin: it covers the whole map.
-		private List<ScanEntry> Gather(ScanPos? arcOrigin) {
+		// Every backend's entries.
+		private List<ScanEntry> Gather() {
 			var entries = new List<ScanEntry>();
 			foreach (var backend in _backends) {
 				try {
@@ -173,28 +166,22 @@ namespace ATSAccessibility.Map.Scanner {
 					_host.Error("backend '" + backend.Name + "' Scan failed: " + e);
 				}
 			}
-			if (_direction == null || arcOrigin == null) return entries;
-			var kept = new List<ScanEntry>(entries.Count);
-			foreach (var entry in entries)
-				if (_geometry.InArc(arcOrigin.Value, entry.Position, _direction.Value)) kept.Add(entry);
-			return kept;
+			return entries;
 		}
 
 		private ScanPos CursorOrDefault() => _host.Cursor ?? default(ScanPos);
 
-		private void Rebuild(ScanPos origin, bool applyArc) {
-			var entries = Gather(applyArc ? origin : (ScanPos?)null);
-			_snapshot = ScanSnap.Build(_taxonomy, entries, origin, _geometry, _host.CustomCategories(), _host.Error);
+		private void Rebuild(ScanPos origin) {
+			_snapshot = ScanSnap.Build(_taxonomy, Gather(), origin, _geometry, _host.CustomCategories(), _host.Error);
 		}
 
 		// Rebuild and stay on the thing the player was on. The place distances are sorted from is
-		// kept, so they do not drift with a cursor that auto-move has put on the entry itself. With
-		// a direction set (and applyArc) the origin follows the cursor instead, so the arc sweeps
-		// with it. True when the thing was found again.
+		// kept, so they do not drift with a cursor that auto-move has put on the entry itself. True
+		// when the thing was found again.
 		//
 		// On the very first build the scanner skips forward to the first category that has anything:
 		// the first one may well be empty. Later an emptied category stays put and says "empty".
-		private bool RebuildAndLocate(bool applyArc) {
+		private bool RebuildAndLocate() {
 			if (IsSearch) return false;
 			bool first = _snapshot == null;
 			string key = null, hintKey = null;
@@ -205,8 +192,7 @@ namespace ATSAccessibility.Map.Scanner {
 				hintSub = _sub;
 				hintKey = CurrentCategory()?.Key;
 			}
-			ScanPos origin = first || (_direction != null && applyArc) ? CursorOrDefault() : _snapshot.Origin;
-			Rebuild(origin, applyArc);
+			Rebuild(first ? CursorOrDefault() : _snapshot.Origin);
 			if (key != null && ScanSnap.Locate(_snapshot, key, CategoryIndexByKey(hintKey), hintSub,
 					out int c, out int s, out int i, out int n)) {
 				_category = c;
@@ -239,7 +225,7 @@ namespace ATSAccessibility.Map.Scanner {
 		// caller decides where to land.
 		private void RebuildFromCursor() {
 			string previous = CurrentCategory()?.Key;
-			Rebuild(CursorOrDefault(), applyArc: true);
+			Rebuild(CursorOrDefault());
 			ReanchorCategory(previous);
 			_item = -1;
 			_instance = -1;
@@ -434,7 +420,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		/// <summary>Next or previous item of the subcategory, landing on its nearest instance.</summary>
 		public string CycleItem(int direction) {
-			RebuildAndLocate(applyArc: true);
+			RebuildAndLocate();
 			var sub = CurrentSub();
 			if (sub == null || sub.Items.Count == 0) return Empty();
 			_item = _item < 0 ? StepFromNone(direction, sub.Items.Count) : Wrap(_item, sub.Items.Count, direction);
@@ -447,7 +433,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		/// <summary>Next or previous instance of the item.</summary>
 		public string CycleInstance(int direction) {
-			RebuildAndLocate(applyArc: true);
+			RebuildAndLocate();
 			var item = CurrentItem();
 			if (item == null || item.Instances.Count == 0) return Empty();
 			_instance = _instance < 0 ? StepFromNone(direction, item.Instances.Count) : Wrap(_instance, item.Instances.Count, direction);
@@ -513,7 +499,7 @@ namespace ATSAccessibility.Map.Scanner {
 			var category = CurrentCategory();
 			bool continuing = atOrigin && category != null && category.Key == def.Key && _sub == 0 && CurrentInstance() != null;
 			if (continuing) {
-				RebuildAndLocate(applyArc: true);
+				RebuildAndLocate();
 				category = CurrentCategory();
 				continuing = category != null && category.Key == def.Key && _sub == 0;
 			}
@@ -561,7 +547,7 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>Home: put the cursor on the current entry and answer what the cursor reads there,
 		/// or "here" when it is on it already.</summary>
 		public string JumpToEntry() {
-			RebuildAndLocate(applyArc: false);
+			RebuildAndLocate();
 			EnsureCurrentInstanceValid();
 			var instance = CurrentInstance();
 			if (instance == null) return Empty();
@@ -571,7 +557,7 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>End: distance and direction from the cursor to the current entry. Always as
 		/// steps along the axes, whatever the compass setting says: this is the precise answer.</summary>
 		public string DistanceFromCursor() {
-			RebuildAndLocate(applyArc: false);
+			RebuildAndLocate();
 			EnsureCurrentInstanceValid();
 			var instance = CurrentInstance();
 			if (instance == null) return Empty();
@@ -607,7 +593,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public string ApplySearch(string query) {
 			if (string.IsNullOrEmpty(query)) return _text.Text("scanner.search.no_match", new { query = query ?? "" });
 			var origin = CursorOrDefault();
-			var snapshot = ScanSearch.Build(_taxonomy, Gather(null), query, origin, _geometry, _host.Error);
+			var snapshot = ScanSearch.Build(_taxonomy, Gather(), query, origin, _geometry, _host.Error);
 			if (snapshot == null) return _text.Text("scanner.search.no_match", new { query });
 			// A second search from inside a search keeps the first one's way back.
 			if (!IsSearch) _preSearchCategory = _category;
@@ -619,30 +605,10 @@ namespace ATSAccessibility.Map.Scanner {
 			return AnnounceWithLabel(CurrentCategory().Label);
 		}
 
-		/// <summary>Limit the scanner to one direction from the cursor, or lift the limit when that
-		/// direction is the active one. Null (nothing to say) while the setting is off.</summary>
-		public string SetDirection(ScanDirection direction) {
-			if (!_host.DirectionScope) return null;
-			LeaveSearch();
-			if (_direction == direction) {
-				_direction = null;
-				// Refresh the unlimited list and stay on the same thing.
-				RebuildAndLocate(applyArc: false);
-				return _text.Text("scanner.direction.cleared");
-			}
-			_direction = direction;
-			RebuildFromCursor();
-			LandOnCurrentSub();
-			EnsureCurrentInstanceValid();
-			AutoMoveIfEnabled();
-			return _text.Text("scanner.direction.set", new { direction = _geometry.DirectionName(direction) })
-				+ ". " + AnnounceCurrent(true);
-		}
-
 		/// <summary>Rebuild, drop what is gone and announce where the scanner is, without stepping.
 		/// For tests of the rebuild itself.</summary>
 		public string Refresh() {
-			RebuildAndLocate(applyArc: true);
+			RebuildAndLocate();
 			EnsureCurrentInstanceValid();
 			AutoMoveIfEnabled();
 			return AnnounceCurrent(true);
