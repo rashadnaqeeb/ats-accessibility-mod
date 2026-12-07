@@ -10,7 +10,6 @@
   "tooltips.building.cost": "花费:{good}",
   "tooltips.building.effect": "效果：{effect}",
   "tooltips.building.upgrade": "升级 {level}",
-  "tooltips.effect.stacks": "{name} x{stacks}",
   "tooltips.modifier.active": "启用",
   "tooltips.order.objective_from": "{objective}（来自 {source}）",
   "tooltips.order.waits_for": "已锁定,需要 {order}",

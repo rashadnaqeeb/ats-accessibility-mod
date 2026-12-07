@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "Dostępny plan budynku",
   "events.setting.cornerstone_pick": "Dostępny Kamień Węgielny",
   "events.setting.alerts": "Alerty gry",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
   "events.year": "Rok {year}",
   "events.order.completed": "Rozkaz zakończony",

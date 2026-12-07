@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "Plano disponible",
   "events.setting.cornerstone_pick": "Elemento clave disponible",
   "events.setting.alerts": "Alertas de juego",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
   "events.year": "Año {year}",
   "events.order.completed": "Orden completada",

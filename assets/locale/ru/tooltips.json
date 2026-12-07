@@ -10,7 +10,6 @@
   "tooltips.building.cost": "Стоимость: {good}",
   "tooltips.building.effect": "Эффект: {effect}",
   "tooltips.building.upgrade": "Улучшение {level}",
-  "tooltips.effect.stacks": "{name} x{stacks}",
   "tooltips.modifier.active": "Активно",
   "tooltips.order.objective_from": "{objective} из {source}",
   "tooltips.order.waits_for": "Заблокировано, требуется {order}",

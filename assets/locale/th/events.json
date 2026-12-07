@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "มีพิมพ์เขียวใหม่",
   "events.setting.cornerstone_pick": "มีฐานรากใหม่",
   "events.setting.alerts": "แจ้งเตือนเกม",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
   "events.year": "ปี {year}",
   "events.order.completed": "คำสั่งสำเร็จ",

@@ -9,7 +9,6 @@
   "buildings.worker.empty": "ว่างเปล่า",
   "buildings.upgrade.level": "ระดับ {level}",
   "buildings.upgrade.previous_first": "ต้องผ่านระดับก่อนหน้า",
-  "buildings.effect.stacks": "{name} x{stacks}",
   "buildings.recipe.output": "ผลิต {goods}",
   "buildings.recipe.limit.none": "ไม่จำกัด",
   "buildings.recipe.limited": "ขีดจำกัด {limit}",

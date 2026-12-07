@@ -4,7 +4,6 @@ tooltips.species.favored = panel.villagers.favored_suffix
 tooltips.building.cost = overlay.encyclopedia.relic.cost good
 tooltips.building.effect = nav.hearth.upgrade_effect_suffix effect
 tooltips.building.upgrade = reflection.hearth.upgrade_fallback level
-tooltips.effect.stacks = util.event.duplicate name stacks
 tooltips.modifier.active = common.active
 tooltips.trader.perks = common.perks
 tooltips.trader.perk_sold = overlay.trader.perk.sold name

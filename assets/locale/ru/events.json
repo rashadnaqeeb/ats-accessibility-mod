@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "Доступен чертеж",
   "events.setting.cornerstone_pick": "Доступен Краевой камень",
   "events.setting.alerts": "Игровые оповещения",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
   "events.year": "Год {year}",
   "events.order.completed": "Указ выполнен",

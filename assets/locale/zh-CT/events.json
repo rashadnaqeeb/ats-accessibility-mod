@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "藍圖可用",
   "events.setting.cornerstone_pick": "基石可用",
   "events.setting.alerts": "遊戲警報",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}:{detail}",
   "events.year": "第 {year} 年",
   "events.order.completed": "詔令已完成",

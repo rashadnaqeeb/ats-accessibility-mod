@@ -28,7 +28,7 @@
 	"buildings.upgrade.previous_first": "Complete previous level first",
 	"buildings.upgrade.owned": "purchased",
 	"buildings.cost.lacking": "not enough",
-	"buildings.effect.stacks": "{name} x{stacks}",
+	"buildings.effect.stacks": { "one": "{name} x{stacks}", "other": "{name} x{stacks}" },
 	"buildings.recipe.output": "Produces {goods}",
 	"buildings.recipe.output_timed": "Produces {goods} in {time}",
 	"buildings.recipe.planting": "Planting",

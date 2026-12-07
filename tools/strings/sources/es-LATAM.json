@@ -1,6 +1,5 @@
 {
   "buildings.construction.progress": "4664827f8e890192 1d4a9eeb215d2221",
-  "buildings.effect.stacks": "7945826ba10b660a 7945826ba10b660a",
   "buildings.empty": "c6c094bc0054f9cb d22e8689353545d8",
   "buildings.fact": "228959acecadf2e1 228959acecadf2e1",
   "buildings.rainpunk.blight": "dd11607d505a07db 041aa505008efd4b",
@@ -86,7 +85,6 @@
   "events.order.failed": "50df3e1c710f885f b3456662300fcb2c",
   "events.plague.ended": "ac86ef8a4531ca9a 451409db1c1c4b1e",
   "events.relic.resolved": "b9dd8784370a16ab 4e541b833f472694",
-  "events.repeated": "0e29c594946ce78b 0e29c594946ce78b",
   "events.reputation.gained": "eaa090416bfb2baf 1c74829c4798a6fc",
   "events.setting.alerts": "0ea5045a924d9a48 615c0d8e955a23d4",
   "events.setting.blueprint_pick": "8a5e6355730ac925 7d7b4f25e362c562",
@@ -307,7 +305,6 @@
   "tooltips.building.pointing": "18ec78704c819392 6b0022f1f2f31c68",
   "tooltips.building.seeded": "07892edc8629046f 9ea7d43556816a16",
   "tooltips.building.upgrade": "694c63cb3d30d4b7 d9a5db077d08f910",
-  "tooltips.effect.stacks": "7945826ba10b660a 7945826ba10b660a",
   "tooltips.good.sell_value": "f12f059791572157 6193df420d95265b",
   "tooltips.icon.under_construction": "a7ca631b3db4bfcb 201a05d736253595",
   "tooltips.mapobject.produces": "0684fe2020eb54d9 e0e1aa3357221c0f",

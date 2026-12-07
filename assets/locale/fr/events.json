@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "Plan disponible",
   "events.setting.cornerstone_pick": "Pilier disponible",
   "events.setting.alerts": "Alertes de jeu",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text} : {detail}",
   "events.year": "Année {year}",
   "events.order.completed": "Mission accomplie",

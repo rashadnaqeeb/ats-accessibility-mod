@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "Entwurf verfügbar",
   "events.setting.cornerstone_pick": "Grundstein verfügbar",
   "events.setting.alerts": "Spielhinweise",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
   "events.year": "Jahr {year}",
   "events.order.completed": "Auftrag abgeschlossen",

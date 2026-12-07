@@ -223,7 +223,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void Perk(GraphBuilder b, PerkSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			b.Line(slot, "perk", () => slot.state != null && slot.state.stacks > 1
-					? Loc.T("buildings.effect.stacks", new { name = slot.model.DisplayName, stacks = slot.state.stacks })
+					? Localization.Plurals.Text("buildings.effect.stacks", slot.state.stacks, new { name = slot.model.DisplayName, stacks = slot.state.stacks })
 					: slot.model.DisplayName)
 				.WithDetails(Details.Of<object>(() => new PerkDetails(slot.model, slot.state)));
 		}

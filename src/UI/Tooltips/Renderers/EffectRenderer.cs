@@ -96,7 +96,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		/// <summary>"Name x3", as the perk tooltip writes stacks; the bare name for one.</summary>
 		public static string WithStacks(string name, int stacks) =>
-			stacks > 1 ? Loc.T("tooltips.effect.stacks", new { name, stacks }) : name;
+			stacks > 1 ? Localization.Plurals.Text("tooltips.effect.stacks", stacks, new { name, stacks }) : name;
 
 		/// <summary>Reads a text of the game's that may fail. Some effects ask the settlement's
 		/// services for the numbers in their texts and throw outside one: that line is then left

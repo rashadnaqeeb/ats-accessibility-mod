@@ -9,7 +9,6 @@
   "buildings.worker.empty": "Leer",
   "buildings.upgrade.level": "Stufe {level}",
   "buildings.upgrade.previous_first": "Zuerst vorherige Stufe abschließen",
-  "buildings.effect.stacks": "{name} x{stacks}",
   "buildings.recipe.output": "Produziert {goods}",
   "buildings.recipe.limit.none": "unbegrenzt",
   "buildings.recipe.limited": "Limit {limit}",

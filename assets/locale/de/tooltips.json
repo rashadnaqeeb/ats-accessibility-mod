@@ -10,7 +10,6 @@
   "tooltips.building.cost": "Kosten: {good}",
   "tooltips.building.effect": "Effekt: {effect}",
   "tooltips.building.upgrade": "Verbesserung {level}",
-  "tooltips.effect.stacks": "{name} x{stacks}",
   "tooltips.modifier.active": "Aktiv",
   "tooltips.order.objective_from": "{objective} aus {source}",
   "tooltips.order.waits_for": "Gesperrt, benötigt {order}",

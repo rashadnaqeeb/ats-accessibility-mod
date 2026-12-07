@@ -9,7 +9,6 @@
   "buildings.worker.empty": "空",
   "buildings.upgrade.level": "等级 {level}",
   "buildings.upgrade.previous_first": "请先完成上一等级",
-  "buildings.effect.stacks": "{name} x{stacks}",
   "buildings.recipe.output": "产出 {goods}",
   "buildings.recipe.limit.none": "无限",
   "buildings.recipe.limited": "上限 {limit}",

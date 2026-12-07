@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "蓝图可用",
   "events.setting.cornerstone_pick": "基石可用",
   "events.setting.alerts": "游戏警报",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}:{detail}",
   "events.year": "第 {year} 年",
   "events.order.completed": "指令已完成",

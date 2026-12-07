@@ -10,7 +10,6 @@
   "tooltips.building.cost": "ค่าใช้จ่าย: {good}",
   "tooltips.building.effect": "ผล: {effect}",
   "tooltips.building.upgrade": "อัปเกรด {level}",
-  "tooltips.effect.stacks": "{name} x{stacks}",
   "tooltips.modifier.active": "ทำงานอยู่",
   "tooltips.order.objective_from": "{objective} จาก {source}",
   "tooltips.order.waits_for": "ล็อก ต้องการ {order}",

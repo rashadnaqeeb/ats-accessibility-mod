@@ -20,7 +20,6 @@
   "events.setting.blueprint_pick": "Projeto disponível",
   "events.setting.cornerstone_pick": "Pilar disponível",
   "events.setting.alerts": "Alertas do jogo",
-  "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
   "events.year": "Ano {year}",
   "events.order.completed": "Ordem concluída",
