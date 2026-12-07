@@ -22,8 +22,10 @@ namespace ATSAccessibility.UI.Controls {
 	/// - a text that is the name of a control (inside or beside it) is spoken with the control and
 	///   not again as a line;
 	/// - any other shown, non-empty text becomes a line;
-	/// - a button with no name at all (no text, no tooltip) is left out, as are progress bars,
-	///   scrollbars and anything hidden, fully transparent or on a switched-off canvas.
+	/// - a button with no name at all (no text, no tooltip) is left out, as are scrollbars and
+	///   anything hidden, fully transparent or on a switched-off canvas;
+	/// - a progress bar (a slider the player cannot move) is not a control: only the text it
+	///   carries is read, as a line.
 	///
 	/// A screen steers it before <see cref="Read"/>:
 	/// - <see cref="Skip"/>: leave an object and everything under it out (the screen declares it
@@ -92,7 +94,10 @@ namespace ATSAccessibility.UI.Controls {
 
 		// The texts that name a control: spoken with it, so not also as lines.
 		private void CollectNames(Transform root) {
-			foreach (var selectable in root.GetComponentsInChildren<Selectable>(false)) Name(selectable);
+			// Only controls the reader declares take a name: a progress bar or a scrollbar must not
+			// swallow the heading beside it.
+			foreach (var selectable in root.GetComponentsInChildren<Selectable>(false))
+				if (!(selectable is Scrollbar) && !(selectable is Slider slider && !Movable(slider))) Name(selectable);
 			foreach (var toggle in root.GetComponentsInChildren<ToggleButton>(false)) Name(toggle);
 			foreach (var toggle in root.GetComponentsInChildren<ToggleMultiButton>(false)) Name(toggle);
 			foreach (var toggle in root.GetComponentsInChildren<MasterToggle>(false)) Name(toggle);
@@ -151,9 +156,10 @@ namespace ATSAccessibility.UI.Controls {
 					case TMP_Dropdown dropdown: return Add(dropdown, () => ControlNodes.Dropdown(dropdown));
 					case Toggle toggle: return Add(toggle, () => ControlNodes.Toggle(toggle));
 					case Slider slider:
-						// A slider the player cannot move is a progress bar: a dedicated line's job.
-						if (slider.interactable && slider.handleRect != null) Add(slider, () => ControlNodes.Slider(slider));
-						return true;
+						// A slider the player cannot move is a progress bar: not a control, but any
+						// text it carries ("0/10000") is read as a line like any other.
+						if (!Movable(slider)) return false;
+						return Add(slider, () => ControlNodes.Slider(slider));
 					case Scrollbar _: return true;
 					case Button _:
 					case MultiButton _:
@@ -169,6 +175,8 @@ namespace ATSAccessibility.UI.Controls {
 			if (text != null && !_names.Contains(text)) _b.Text(text);
 			return false;
 		}
+
+		private static bool Movable(Slider slider) => slider.interactable && slider.handleRect != null;
 
 		private bool Add(Component control, Func<NodeVtable> node) {
 			_b.Add(control, () => _own.TryGetValue(control, out var own) ? own : node());
