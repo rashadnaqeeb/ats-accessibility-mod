@@ -455,8 +455,12 @@ class Plurals(Case):
         self.english(table, "")
         self.assertIn("English strings: 3. Untranslated: de 2,", self.run_tool("check"))
         self.assertNotIn("Game_Cost", self.run_tool("find", "--area", "trade"))
-        self.translate("de", {"b": "Zu teuer"})
-        self.assertIn("b is read from the game and must not be translated", self.run_tool("check", fails=True))
+        self.translate("de", {"b": "Zu teuer"})  # a translation may replace a game text that reads badly
+        self.run_tool("check")
+        self.translate("de", {"b": " "})
+        self.assertIn("b is blank", self.run_tool("check", fails=True))
+        self.translate("de", {"b": "@Game_Cost Zu teuer"})
+        self.assertIn("only an English table may name a game text", self.run_tool("check", fails=True))
         self.translate("de", {})
         self.english(table, "b = plain")
         self.assertIn("b is read from the game, so it needs no old translation", self.run_tool("check", fails=True))
@@ -472,6 +476,90 @@ class Plurals(Case):
         output = self.run_tool("find", "--area", "trade")
         self.assertNotIn("glades", output)
         self.assertIn("glades is a plural entry", self.run_tool("find", "--area", "trade", "glades"))
+
+
+class Record(Case):
+    """Translations remember the English they were made from."""
+
+    def setUp(self):
+        super().setUp()
+        self.put("src/A.cs", 'Loc.T("a", new { n }); Loc.T("b");')
+        self.english({"a": "{n} of them", "b": "Bee"})
+        self.translate({"a": "{n} davon", "b": "Biene"})
+        self.assertIn("Not recorded yet, run loc.py record: de 2", self.run_tool("check"))
+        self.assertIn("de: 2 recorded, 0 stale", self.run_tool("record"))
+        self.assertNotIn("recorded", self.run_tool("check"))
+
+    def translate(self, table):
+        self.put("assets/locale/de/trade.json", table)
+
+    def test_changed_english_shows_until_the_translation_follows(self):
+        self.english({"a": "{n} of them", "b": "Wasp"})
+        for _ in range(2):
+            self.assertIn("Made from an older English: de 1", self.run_tool("check"))
+            self.assertIn("trade b: Wasp Was: Bee Translation: Biene", self.run_tool("todo"))
+            self.assertIn("0 recorded, 1 stale", self.run_tool("record"))
+        out = self.root / "todo.json"
+        self.run_tool("todo", "--out", str(out))
+        self.assertEqual(json.loads(out.read_text()), {"de": {"trade": {"b": "Wasp"}}})
+        self.translate({"a": "{n} davon", "b": "Wespe"})
+        self.assertIn("1 recorded, 0 stale", self.run_tool("record"))
+        self.assertNotIn("older English", self.run_tool("check"))
+        self.assertNotIn("Bee", (self.root / "tools/strings/sources/english.json").read_text())
+
+    def test_keep(self):
+        self.english({"a": "{n} of them", "b": "A bee"})
+        self.assertIn("1 recorded, 0 stale", self.run_tool("record", "--keep", "b"))
+        self.assertNotIn("older English", self.run_tool("check"))
+        self.run_tool("record", "--keep", "nothing", fails=True)
+
+    def test_what_no_longer_works_is_removed(self):
+        self.english({"a": "{count} of them"})
+        self.assertIn("2 removed", self.run_tool("record"))
+        self.assertEqual(self.german(), {})
+
+    def test_a_new_translation_that_does_not_fit_is_kept_for_its_author(self):
+        self.english({"a": "{count} of them", "b": "Bee"})
+        self.translate({"a": "{zahl} davon", "b": "Biene"})
+        self.assertIn("a does not fit its English", self.run_tool("record", fails=True))
+        self.assertEqual(self.german()["a"], "{zahl} davon")
+
+
+class Game(Case):
+    """The commands that read the game's own texts."""
+
+    def setUp(self):
+        super().setUp()
+        self.english({"t": "@Trends Trends", "b": "Bee"})
+        self.english({"plurals.ore.A": {"one": "{count} Vein", "other": "{count} Veins"},
+                      "plurals.ore.B": {"one": "{count} Vein", "other": "{count} Veins"},
+                      "plurals.times": {"one": "{name} x{count}", "other": "{name} x{count}"}}, area="plurals")
+        self.put("game/en.json", {"Trends": "Trends", "Ore_Vein": "Vein", "Profession_Vein": "Vein"})
+        self.put("game/de.json", {"Trends": "Verlauf", "Ore_Vein": "Ader", "Profession_Vein": "Falsch"})
+
+    def run_game(self, command, *more, **how):
+        return self.run_tool(command, "--lang", "de", "--game-texts", str(self.root / "game"), *more, **how)
+
+    def test_lookups(self):
+        self.assertIn("t: Trends = Verlauf", self.run_game("terms"))
+        self.assertIn("Ore_Vein: Vein = Ader", self.run_game("game", "vei"))
+
+    def test_names(self):
+        sheet = self.root / "sheet.json"
+        self.run_game("names", str(sheet))
+        self.assertEqual(json.loads(sheet.read_text()), {"Vein": {"game": "Ader", "one": "", "other": ""}})
+        forms = {"one": "{count} Ader", "other": "{count} Adern"}
+        self.put("sheet.json", {"Vein": {"game": "Ader", **forms}})
+        self.translate_times()
+        self.run_game("names", str(sheet))
+        self.assertEqual({k: v for k, v in self.german("plurals").items() if "ore" in k},
+                         {"plurals.ore.A": forms, "plurals.ore.B": forms})
+        self.assertIn("plurals.times", self.german("plurals"))
+        self.put("sheet.json", {"Vein": {"one": "Ader", "other": "{count} Adern"}})
+        self.run_game("names", str(sheet), fails=True)
+
+    def translate_times(self):
+        self.put("assets/locale/de/plurals.json", {"plurals.times": {"one": "{name} x{count}", "other": "{name} x{count}"}})
 
 
 class Find(Case):

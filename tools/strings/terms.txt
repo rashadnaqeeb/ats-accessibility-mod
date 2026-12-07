@@ -1,0 +1,211 @@
+# The game's words the mod uses most. Each line is one of the game's text keys; a note may follow after a hash.
+# "loc.py terms --lang de" prints them with the game's English and the game's own wording in that language.
+# The game's texts themselves are not in this repo.
+
+# The player and the world
+Biome_Difficulty_4 # the player is the Viceroy; also the name of a difficulty
+Common_Ironman # the Queen
+MetaReward_QueensHandTrial_Name
+WorldUI_Map_Capital
+Biome_Town_Capital_Name
+GameUI_ErrorPopup_NewGame # settlement
+WorldUI_CycleEnd_Header # cycle
+WorldUI_CycleEnd_ConfirmButton
+WorldUI_MetaCalendar_MainTooltip_Desc # Blightstorm, years left
+WorldSeals_1_DisplayName # seal
+WorldUI_SealFragments_Name
+Deed_GoldSeal_Desc # to reforge a seal
+WorldUI_WorldEventSummary_Header # world event
+Common_Biome
+Influence_Modifier_Label
+Label_Modifier
+WorldUI_FieldTooltip_OutOfReach # out of reach
+MetaReward_FarmRange_Desc # tile
+Race_Beaver_RevealEffect_Desc_Long # neighboring town
+
+# Embarking
+MenuUI_BuildingsPick_EmbarkButton
+WorldUI_CustomGamesLayout_Embark_Header
+Label_MetaReward_PreparationPoint
+GameUI_BuildingsPickScreen_BonusPoints_Tooltip_Header
+GameUI_BuildingsPickScreen_Title
+WorldUI_CustomGames_EmbarkGoods
+MenuUI_BuildingsPick_CaravansPanelButton # caravan
+WorldUI_FieldPanel_Difficulty
+WorldUI_CustomGame_Header
+WorldUI_DailyChallenge_Header
+WorldUI_CustomGame_Seed
+WorldUI_ModifierRewardsPopup_Header
+
+# The citadel
+Label_Reward_MetaGoods
+Good_FoodStockpiles_Name
+Good_Machinery_Name
+Good_Artifacts_Name
+WorldUI_CapitalUpgradesPopup_Header
+WorldUI_CapitalUpgradesPopup_Preview_BuyButton
+Label_MetaGoal
+Label_MetaReward_GoalsUnlock
+WorldUI_GoalsPopup_Slot_ClickToComplete # to claim
+Common_Experience
+WorldUI_CycleEnd_LevelHeader
+MenuUI_ProfilesPopup_ChangeProfile # profile
+
+# A settlement's state
+GameUI_Stats_Category_Reputation
+Wiki_Reputation_Title
+Label_Reward_Impatience
+WorldUI_FieldPanel_ReputationPenaltyTooltip_Header
+Effect_StatePreview_Hostility # hostility
+GameUI_Orders_Logics_HostilityBelow_Desc # hostility level
+GameUI_RaceResolveBarTooltip_MainHeader # morale of a species, the noun
+GameUI_UnfairTreatment_Header
+GameUI_UnfairTreatment_CantBeFavored_Description # favored
+MenuUI_GamesHistory_Year
+Common_Drizzle
+Common_Clearance
+Common_Storm
+WorldUI_CustomGame_SeasonsDuration_Header # season
+WorldUI_ForestMysteries
+Label_SeasonalEffect_Generic
+Effect_RemovalStatePreview_Generic_TimeLeft # time left
+
+# People
+Common_Species
+GameUI_GameEffects_CategoryVillagers
+MenuUI_Options_Alerts_VillagerLoss # one villager
+GameUI_NewcomersPopup_Header
+GameUI_NoWorkersIconTooltip_Header # worker
+GameUI_RaceSlotTooltip_FreeWorkers
+GameUI_VillagerPanel_TargetWorkplaceButton_Tooltip_Header
+Profession_Woodcutter_Name
+Profession_Woodcutter_Name_Plural
+BuildingPerk_Automaton_Name
+VillagerPerk_Proficiency_Header
+VillagerPerk_Comfortable_Header
+GameUI_RaceSlot_HomelessCounterTooltip_Desc
+GameUI_VillagerPanel_Needs
+Label_ResolveEffect_Need
+GameUI_GameEffects_LeavingRate # leaving
+
+# Picks
+Label_MetaReward_Cornerstone
+GameUI_WikiPopup_Effects # cornerstones
+GameUI_CornerstonesPopup_EtherealTooltip_Header
+Label_Reward_Perk
+WorldUI_CustomGames_EmbarkEffects # perks
+GameUI_PortPanel_ButtonTooltip_PickCategory # blueprint
+Label_MetaReward_Blueprint # blueprints
+GameUI_WildcardPopup_Header
+GameUI_Order
+GameUI_Orders
+GameUI_Orders_Deliver
+GameUI_OrdersPopup_Locked
+GameUI_Orders_CompletedLower
+GameUI_ReputationRewardPopup_RerollButton
+GameUI_GoodsHUD_TrackedGoods # tracked
+
+# The map
+GameUI_Orders_Logics_GladeDiscovery_Name
+MenuUI_Options_Autopause_RegularGlade # small glade, discovered
+GameUI_DangerIcon_Tooltip_Header
+GameUI_ForbiddenIcon_Tooltip_Header
+Common_DangerLevel_Dangerous # fills {danger}
+Common_DangerLevel_Forbidden # fills {danger}
+BuildingCategory_Event_Name
+GameUI_Stats_Category_Relics
+BuildingCategory_Ruins_Name
+Label_RelicDisplayLabel_Cache # cache
+GameUI_GladeIcon_RewardChase_Tooltip_Header
+Building_BiomePoro_Name
+Label_Deposit
+GameUI_NoDepositconTooltip_Header # gathering nodes
+GameUI_ResourceTooltip_Charges # charges
+Effect_RemovalStatePreview_Generic_ChargesLeft
+Label_Lake
+GameUI_SpringPanel_Spring
+Good_CopperOre_Name # ore
+WorldUI_FieldPanel_Food # trees
+GameAlerts_NoTreesMarked_Alert # to mark trees
+GameUI_HUD_Harvest_Cancel # marked trees
+GameUI_GladeTooltip_Grass
+Building_Farmfield_Name
+GameUI_NoFieldsIconTooltip_Header
+
+# Buildings
+GameUI_WikiPopup_Buildings
+MenuUI_KeyBindings_Action_MoveBuilding
+GameUI_LowerHUD_Texts_Rotate # to rotate, to mirror
+GameUI_ProductionSlot_Tooltip_MovingToConstruct_Desc # construction site
+GameUI_BuildingPanel_ConstructionHeader
+GameUI_BuildingPanel_SleepButton_Label_Sleep
+GameUI_SleepingIconTooltip_Header
+GameUI_IdleBuildingIconTooltip_Header
+GameUI_BuildingPanel_Tabs_Main_Hearth
+Building_SmallHearth_Name
+GameUI_HearthPanel_Hub_Header
+GameUI_HearthPanel_SacrificeHeader
+Label_BuildingDisplayLabel_House
+Building_Shelter_Name
+GameUI_HousingHUDTooltip_Shelters # free places in shelters
+Label_BuildingDisplayLabel_ServiceBuilding
+GameUI_HearthPanel_Hub_InstitutionName
+Building_Decorations_ShortName
+Building_MainStorage_Name
+GameUI_BuildingPanel_Tab_Storage
+GameUI_BuildingPanel_Storage_Empty # empty
+Building_Port_Name
+GameUI_PortPanel_Button_Start # expedition
+Building_Altar_Name
+Building_BiomePerkCrafter_Name
+GameUI_PerkCrafterPanel_Tooltip_Desc # rating, stars
+GameUI_PerkCrafterPanel_Hook_Header
+GameUI_PerkCrafterPanel_Negative_Header
+Building_BiomeBlackMarket_Name
+GameUI_BlackMarketPopup_Offer_CreditBuy # on credit
+GameUI_BlackMarketPopup_CreditRating_Medium # interest
+GameUI_FishingHutPanel_BaitHeader
+GameUI_RelicPanel_Decision_Tooltip_Header # decision
+
+# Blightrot and rain
+GameUI_BlightPanel_Tooltip_Header
+GameUI_CystSlotTooltip_Header
+GameUI_ProductionSlot_Tooltip_MovingToCyst_Desc # one cyst
+GameUI_HearthPanel_Blight_Tooltip_Header
+Good_BlightFuel_Name
+Label_Plague
+GameUI_RainpunkPanel_Header
+GameUI_RainCatcherPanel_RainHeader
+
+# Production and goods
+GameUI_RelicPanel_Requirements_GoodsHeader
+GameUI_RecipesPopup_Header
+GameUI_RecipesPopup_SearchType_Ingredient
+GameUI_RecipesPopup_SearchType_Result
+GameUI_BuildingPanel_RecipesPanel_LimitHeader
+GameUI_RecipesPopup_Tooltip_LimitCheckbox # global limit
+GameUI_MainStoragePanel_LockTooltip_Header
+GameUI_NoFuelIconTooltip_Header # fuel
+GameUI_BuildingPanel_ConstructionPriority_Header
+
+# Trade
+Label_Upgrade_Trader
+Good_Amber_Name
+GameUI_TraderPanel_TradeRoutesPanel
+GameUI_TradeRoutesPopup_FuelLabel
+GameUI_TradeRoutesPopup_CollectButton
+GameUI_BlackMarketPopup_Offer
+GameUI_TraderAssaultPopup_ConfirmButton
+GameUI_PaymentsPopup_Label_Payment
+GameUI_PaymentsPopup_Label_AutoPayment
+
+# General words
+GameUI_WikiPopup_Header
+GameUI_RecipesPopup_SearchBar # search
+WorldUI_GoalsPopup_Categories
+MenuUI_Options_Video_MenuSkin # main menu
+MenuUI_KeyBindings_Action_Pause
+GameUI_GameMenu_Options
+CycleEffect_BlockedReason_NoStatus
+WorldUI_ModifierPickPopup_Type_Positive
+WorldUI_ModifierPickPopup_Type_Negative

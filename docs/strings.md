@@ -13,6 +13,8 @@ The tools need Python 3.9 or later and nothing else. Run them from the repo fold
 
 Do not write into the other languages' tables. New strings are translated at the end.
 
+After changing, renaming or removing an English string, run `python3 tools/strings/loc.py record` and commit what it writes. See Changed English.
+
 ## The game's words
 
 The player hears only words the game shows players, never the names the code uses. The game's whole English text is in `~/ats-rig/game-texts/en.json`, with one file per language beside it. Look a term up there before writing it, and when translating, use the word the game uses in that language.
@@ -21,7 +23,8 @@ Where the game has a text for exactly the same thing, do not write a string: nam
 
 `"settlement.windows.trends": "@GameUI_TrendsPopup_Header Trends"`
 
-- The mod reads that text from the game, so every language is right by itself. It is never translated, and it has no mapping line.
+- The mod reads that text from the game, so every language is right by itself. It needs no translation, and it has no mapping line.
+- A translation may hold the key all the same, to replace a game text that reads badly aloud: an abbreviation, a lone dash, a wrong number or sense.
 - The English words are for the reader, and are spoken only while the game's texts are not loaded.
 - The game's text must have no placeholders such as `{0}`. A colon at its end is dropped.
 - It must be the same thing, not only the same English word: "Level" of a building and "Level" of the player can differ in another language.
@@ -66,9 +69,11 @@ A string that changes with a number is a plural entry. Its value is an object wi
 
 The categories each language needs, exactly these and no others:
 
-- English, German, Spanish, Latin American Spanish, French and Portuguese: `one`, `other`.
-- Polish and Russian: `one`, `few`, `many`.
-- Thai and both Chinese: `other`.
+- English, German, Spanish, Latin American Spanish, French, Portuguese and Italian: `one`, `other`.
+- Polish, Russian and Ukrainian: `one`, `few`, `many`. In Russian and Ukrainian `one` is also 21, 31 and so on.
+- Czech: `one`, `few` (2 to 4), `other` (the rest, and 0).
+- Thai, both Chinese, Japanese and Korean: `other`.
+- Hungarian and Turkish: `other`. A counted noun stays singular there.
 - Any other language: `one`, `other`.
 
 The table `plurals.json` holds the plural names of things the game names only in the singular. Its keys are `plurals.<kind>.<model name>`, such as `"plurals.deposit.Clay Deposit": { "one": "{count} Clay Deposit", "other": "{count} Clay Deposits" }`. Its keys are built at run time, so the code declares them with `// loc-used: plurals.*`.
@@ -131,8 +136,35 @@ It reads the source without compiling it, so help it a little:
 
 ## For translators
 
-- `python3 tools/strings/loc.py todo --lang de` lists what is untranslated, with the English text.
+The languages are the game's, with its codes as folder names: cs, de, es, es-LATAM, fr, hu, it, ja, ko, pl, pt (Brazilian), ru, th, tr, ua (Ukrainian), zh-CN and zh-CT (Traditional). A new one also needs its plural rule in `src/Localization/PluralRules.cs` and in `tools/strings/tables.py`.
+
+The game's own text in each language is the glossary. These commands read it from `~/ats-rig/game-texts`:
+
+- `python3 tools/strings/loc.py terms --lang de` prints the words the mod uses most, as the game says them, then every game text the mod speaks as it is. The list of words is `tools/strings/terms.txt`.
+- `python3 tools/strings/loc.py game "gathering node" --lang de` finds English words in the game's texts and shows the same texts in the language.
+- `python3 tools/strings/loc.py names --lang de sheet.json` makes a sheet with every name in `plurals.json` once. Fill in the forms and run it again: it writes the table. Leave out a form you are not sure of by leaving the whole name blank.
+
+How to write a string:
+
+- It is heard, not read. Terse and natural, as a fellow player would say it.
+- Variables are filled with the game's names in their dictionary form. Build the string so that they can stay that way: "Building: {name}", not a construction that needs a case ending or an article.
+- Adjectives such as "active" or "locked" follow things of any gender. Prefer a form that fits all.
+- Do not gender the player. No abbreviations a screen reader mangles.
+
+What is left to do:
+
+- `python3 tools/strings/loc.py todo --lang de` lists what is untranslated, with the English text, and then the translations made from an older English.
 - `--out todo.json` writes the same list to a file, for all languages unless you name one.
 - `--same` lists translations that are identical to the English.
+
+## Changed English
+
+`tools/strings/sources` remembers which English each translation was made from. When the English changes, `check` counts the translation as made from an older English, and `todo` lists it with the old and the new text. The mod keeps speaking it meanwhile.
+
+`python3 tools/strings/loc.py record` brings that memory up to date. Run it after translating, and after changing English:
+
+- A new translation, or one that was changed along with its English, is recorded as current.
+- A translation that did not change while its English did stays on the list. If it is still right, say so with `--keep the.key`.
+- A translation whose English key is gone, or that no longer fits (other variables, a plural entry now), is removed. The mod then speaks English there until it is translated again.
 
 Tests for the tools: `python3 -m unittest discover tools/strings/tests`
