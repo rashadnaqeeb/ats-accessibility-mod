@@ -123,8 +123,7 @@ namespace ATSAccessibility.Screens.Common {
 				.Skip(menu.backgroundButton)
 				.On<RadialMenuSlot>(slot => {
 					int option = ++number;
-					var node = b.Tab(slot.button, () => slot.highlight.activeSelf, () => NameOf(slot, option));
-					node.ControlType = ControlTypes.RadioButton;
+					b.Choice(slot.button, () => slot.highlight.activeSelf, () => NameOf(slot, option));
 				})
 				.On<RacesMenuSlot>(slot => {
 					if (slot.IsHidden()) return;
@@ -142,10 +141,8 @@ namespace ATSAccessibility.Screens.Common {
 			if (menu is RacesMenu races) reader.Use(races.removalButton, ControlNodes.Button(races.removalButton, () => Loc.T("common.pick.remove")));
 			if (menu is EffectsRadialMenu effects) {
 				// "None" is the current choice while no effect is picked.
-				var none = ControlNodes.Tab(effects.noneButton, () => effects.current == null,
-					() => ControlLabels.Of(effects.noneButton) ?? Loc.T("common.pick.none"));
-				none.ControlType = ControlTypes.RadioButton;
-				reader.Use(effects.noneButton, none);
+				reader.Use(effects.noneButton, ControlNodes.Choice(effects.noneButton, () => effects.current == null,
+					() => ControlLabels.Of(effects.noneButton) ?? Loc.T("common.pick.none")));
 			}
 			reader.Read(menu.transform);
 		}

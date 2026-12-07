@@ -248,6 +248,15 @@ namespace ATSAccessibility.UI.Controls {
 			return Finish(node, button);
 		}
 
+		/// <summary>One of several exclusive buttons (a camp's cutting modes, a ring's choices): a
+		/// button of the game's with the picked state read from the view. It says "selected" while
+		/// picked; Enter clicks it.</summary>
+		public static NodeVtable Choice(Component button, Func<bool> selected, Func<string> label = null) {
+			var node = Tab(button, selected, label);
+			node.ControlType = ControlTypes.RadioButton;
+			return node;
+		}
+
 		/// <summary>A tab of the game's TabsPanel (options, profiles): picked while its page is shown.</summary>
 		public static NodeVtable Tab(TabsButton tab, Func<string> label = null)
 			=> Tab(tab.button, () => tab.content != null && tab.content.activeSelf, label ?? (() => ControlLabels.Of(tab)));

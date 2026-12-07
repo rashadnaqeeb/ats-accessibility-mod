@@ -101,6 +101,7 @@ Each of these skips a control that is null or that the game is not showing (inac
 - `b.Dropdown(dropdown)`: Enter opens the options as a list starting on the current one.
 - `b.TextField(inputField)`: Enter starts typing in the game's own field (see "Typing").
 - `b.Tab(tabsButton)`, `b.Tab(animatedTab, panel)`, `b.Tab(button, () => picked)`: tabs and category buttons.
+- `b.Choice(button, () => picked)`: one of several exclusive buttons (a camp's cutting modes, an upgrade's perks). It says "selected" while picked.
 - `b.Text(tmpText)`: a line of the game's text. Skipped while hidden or empty.
 - `b.Line("key", () => text)`: a line you compose from the game's models and your strings.
 
@@ -144,6 +145,7 @@ foreach (var slot in panel.recipeSlots) {
 - The one-line methods give each node the identity of its control: focus follows the control object.
 - For `b.AddItem`, use `ControlId.Referenced(gameObjectOrModel, "area:kind:" + stableKey)` when a game object stands behind the node, and `ControlId.Structural("area:name")` when none does.
 - Never key by list position when rows can come and go: the next row would silently take over the focus. Key by the row's object.
+- Several nodes may share one game object as their reference (a recipe's header, priority and limit lines), as long as their keys differ: focus stays on the line it was on, and follows the object if all of them move.
 
 ### Reading a part of a view
 

@@ -92,9 +92,8 @@ namespace ATSAccessibility.Screens.Common {
 		private static void Gender(GraphBuilder b, GenderPickSlot slot) {
 			if (!GraphBuilderControls.Shown(slot)) return;
 			int gender = slot.gender;
-			b.Add(slot.button, () => ControlNodes.Tab(slot.button,
-				() => MB.MetaStateService.Narration.handType == gender,
-				() => ControlLabels.Of(slot.button) ?? Loc.T("common.options.gender", new { number = gender + 1 })));
+			b.Choice(slot.button, () => MB.MetaStateService.Narration.handType == gender,
+				() => ControlLabels.Of(slot.button) ?? Loc.T("common.options.gender", new { number = gender + 1 }));
 		}
 	}
 
