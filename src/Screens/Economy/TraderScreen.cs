@@ -183,7 +183,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// ---- the deal ----
 
-		private static string Balance(TraderPanel panel) {
+		internal static string Balance(TraderPanel panel) {
 			string state;
 			if (panel.traderBar.currentRatio < 0f) state = Loc.T("economy.trade.too_low");
 			else if (!panel.traderBar.IsAccepted()) state = Loc.T("economy.trade.nothing_taken");

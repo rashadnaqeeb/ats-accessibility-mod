@@ -192,12 +192,16 @@ namespace ATSAccessibility.Screens.Common {
 		// Unlike the other widgets it is not in the tooltips service: it is a child of the trader's
 		// window, held by that window's goods panels.
 		protected override GoodSlider Locate() {
+			var trader = Trader();
+			if (trader == null) return null;
+			var village = trader.villagePanel != null ? trader.villagePanel.goodSlider : null;
+			var theirs = trader.traderPanel != null ? trader.traderPanel.goodSlider : null;
+			return theirs != null && theirs.gameObject.activeInHierarchy ? theirs : village ?? theirs;
+		}
+
+		private static Eremite.Buildings.UI.Trade.TraderPanel Trader() {
 			foreach (var popup in PopupScreens.Shown)
-				if (popup is Eremite.Buildings.UI.Trade.TraderPanel trader) {
-					var village = trader.villagePanel != null ? trader.villagePanel.goodSlider : null;
-					var theirs = trader.traderPanel != null ? trader.traderPanel.goodSlider : null;
-					return theirs != null && theirs.gameObject.activeInHierarchy ? theirs : village ?? theirs;
-				}
+				if (popup is Eremite.Buildings.UI.Trade.TraderPanel trader) return trader;
 			return null;
 		}
 
@@ -232,7 +236,11 @@ namespace ATSAccessibility.Screens.Common {
 				b.Button(step, () => amount > 0 ? "+" + amount : amount.ToString()).StateText = amountNow;
 			}
 			b.Button(view.autoButton).StateText = amountNow;
-			b.Button(view.confirmButton);
+			// What the new amount does to the deal, from the panel behind the picker.
+			b.Button(view.confirmButton).WithResult(() => {
+				var trader = Trader();
+				return trader != null ? Economy.TraderScreen.Balance(trader) : null;
+			});
 			b.Button(view.cancelButton, () => Loc.T("common.amount.cancel"));
 		}
 	}
