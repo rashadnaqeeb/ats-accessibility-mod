@@ -148,8 +148,8 @@ namespace ATSAccessibility.UI.Controls {
 
 		// ---- sliders and steppers ----
 
-		/// <summary>A Unity Slider the player can move. Plus and Minus step it (Left and Right too,
-		/// outside a table); with Shift a large step. The value is spoken as the game shows it when
+		/// <summary>A Unity Slider the player can move. Left and Right step it; with Shift a large
+		/// step. The value is spoken as the game shows it when
 		/// <paramref name="value"/> gives the game's own text for it, else as a whole number or a
 		/// percentage of the range.</summary>
 		public static NodeVtable Slider(Slider slider, Func<string> label = null, Func<string> value = null) {
@@ -172,10 +172,12 @@ namespace ATSAccessibility.UI.Controls {
 		}
 
 		/// <summary>A number with a minus and a plus button beside it (priorities, recipe limits,
-		/// trade offer amounts). Plus and Minus click the game's buttons. A large step (Shift) is
+		/// trade offer amounts). Left and Right click the game's buttons. A large step (Shift) is
 		/// the game's own Shift and click (<see cref="ClickModifier.More"/>), so it does whatever
 		/// that does in the panel: ten at a time on a recipe limit, "everywhere" on a priority.
-		/// Where the panel gives Shift no meaning it is a plain click.</summary>
+		/// Where the panel gives Shift no meaning it is a plain click. Ctrl and Left or Right is a
+		/// plain click with Ctrl really held, which the game reads itself (five at a time on a
+		/// recipe limit).</summary>
 		public static NodeVtable Stepper(Func<string> label, Func<string> value, Component minus, Component plus) {
 			var node = GraphNodes.Slider(label, value, null, () => Press.CanPress(minus) || Press.CanPress(plus));
 			node.StateText = Unrefused(value);

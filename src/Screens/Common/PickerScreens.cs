@@ -47,7 +47,7 @@ namespace ATSAccessibility.Screens.Common {
 	/// <summary>
 	/// The ring of alternative ingredients of a recipe. Each is a switch: Enter clicks its button,
 	/// which allows or forbids the ingredient. The game cycles an ingredient's priority (0 to 3) on
-	/// Shift and click; here that is Plus (Minus goes the other way round the cycle, by three such
+	/// Shift and click; here that is Right (Left goes the other way round the cycle, by three such
 	/// clicks) or Backspace. Escape is the ring's own back handler.
 	/// </summary>
 	public sealed class IngredientsMenuScreen: TooltipScreen<IngredientsMenu> {
@@ -140,7 +140,7 @@ namespace ATSAccessibility.Screens.Common {
 
 	/// <summary>
 	/// The amount picker the trader's panel opens for a good. Its title is the good's name. The
-	/// amount is one node: Plus and Minus change it by one through the picker's own slider (Shift:
+	/// amount is one node: Left and Right change it by one through the picker's own slider (Shift:
 	/// a tenth of what there is), and a text field takes a typed amount. The game's own step
 	/// buttons, Auto, Confirm and Cancel follow. Escape is Cancel, which puts the old amount back.
 	/// </summary>
