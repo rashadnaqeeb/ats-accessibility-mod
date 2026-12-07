@@ -5,6 +5,7 @@ using Eremite;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Result;
 using Eremite.View.HUD.Rewards;
+using Eremite.View.UI;
 using Eremite.WorldMap.UI;
 using UnityEngine;
 
@@ -41,8 +42,8 @@ namespace ATSAccessibility.Screens.Choices {
 	///   the game adds one by one over a few seconds;
 	/// - the tabs of the right-hand panel (score, statistics, the world event), where the game
 	///   shows it, and after them the shown tab's page;
-	/// - the buttons: Continue, where the game allows playing on, and the way back to the world
-	///   map.
+	/// - the buttons: the way back to the world map and, where the game allows playing on,
+	///   Continue.
 	///
 	/// The game lets nobody leave this popup except by one of those buttons, so Escape does
 	/// nothing here.
@@ -68,8 +69,8 @@ namespace ATSAccessibility.Screens.Choices {
 			}
 
 			b.BeginStop("buttons");
-			b.Button(popup.continueButton);
 			b.Button(popup.menuButton);
+			b.Button(popup.continueButton);
 		}
 
 		// The reader, taught the slot classes of this popup: each is one line.
@@ -81,6 +82,8 @@ namespace ATSAccessibility.Screens.Choices {
 			// A score line: what was counted and the points it gave; its page says how.
 			.On<ScoreSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.score.text }))
 				.WithDetails(Details.OfText(() => slot.label.text, () => slot.data?.tooltip)))
+			// A group header of the statistics page.
+			.On<LabelCategory>(category => b.LineOf(category, () => category.text.text))
 			.On<LabelValueSlot>(slot => b.LineOf(slot, () => ChoiceParts.Join(new[] { slot.label.text, slot.value.text })))
 			.On<GoalProgressionSlot>(slot => b.LineOf(slot, () => slot.amountText.text)
 				.WithDetails(Details.OfText(() => slot.model.displayName.Text, () => slot.model.Description)))
