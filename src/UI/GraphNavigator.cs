@@ -164,7 +164,9 @@ namespace ATSAccessibility.UI {
 		private void SearchBackspace() {
 			_lastSearchKey = UnityEngine.Time.unscaledTime;
 			if (!_search.Backspace()) {
-				ClearSearch(announce: true);
+				// The buffer is already empty here, so the search is ended and said over explicitly.
+				ClearSearch(announce: false);
+				Speak(Loc.T("common.search.cleared"), interrupt: true);
 				return;
 			}
 			// Letters that matched nothing are still typed: say so again, focus stays on the hit.
