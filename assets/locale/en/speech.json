@@ -21,6 +21,5 @@
 	"speech.config.list": "Configuration list",
 	"speech.config.unnamed": "Configuration",
 	"speech.config.numbered": "Configuration {number}",
-	"speech.voice_changed": "Voice changed to {voice}",
 	"speech.reset": "Speech reset to {voice}"
 }

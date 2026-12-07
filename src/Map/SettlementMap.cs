@@ -33,7 +33,7 @@ namespace ATSAccessibility.Map {
 		internal static readonly CameraFollow Camera = new CameraFollow(planeXZ: true);
 
 		/// <summary>The settlement screen, once registered.</summary>
-		public static Screens.Screen Screen { get; internal set; }
+		public static MapScreen Screen { get; internal set; }
 
 		/// <summary>True while a settlement is loaded and running (not while it is still loading).</summary>
 		public static bool Loaded {
@@ -46,9 +46,7 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>True while the map has the keyboard: the settlement screen is the focused screen
 		/// nothing in its HUD is focused and no popup of the game's is open. Map keys are live exactly then.</summary>
-		public static bool HasKeyboard
-			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus
-				&& !MB.PopupsService.AnyPopupActive();
+		public static bool HasKeyboard => Screen != null && Screen.MapHasKeyboard;
 
 		// ---- Enter on a tile ----
 
