@@ -112,7 +112,7 @@ This section describes S2's code on `rewrite-s2`; it holds once that branch is m
 - While such a mode is active the tile cursor is the game's pointer (`GamePointer`, a Harmony patch): `GameInputService.Pointer*Position` is the cursor's tile, and the game's own map hover and click-to-open are off.
 - A screen over a panel that the game leaves open during its construction or moving mode must stand aside (`IsShown` false) while that mode is on, as `BuildingScreen` does. Otherwise the map never gets the keyboard and the building cannot be put down.
 - `PlaceholderMode` and the `map.placeholder.mode.*` strings are deleted on `rewrite-s2`, and `BeginPlacement` answers false until a starter is set.
-- Coming back to the map with a mode active, the map does not say "Map": the mode's own line has just said where the player is.
+- Coming back to the map into a mode that started while the map was covered (the game entered its moving mode from a panel), the map does not say "Map": the mode's own line has just said where the player is. Coming back into a mode that was already on, it does.
 
 ## What the map tools registered
 

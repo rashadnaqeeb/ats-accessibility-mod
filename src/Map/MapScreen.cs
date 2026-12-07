@@ -37,6 +37,7 @@ namespace ATSAccessibility.Map {
 		private object _map;           // the loaded map this screen last stood on
 		private bool _arriving;        // the next focus is the first on a newly loaded map
 		private bool _returning;       // focus just came back from a covering screen: "Map" may be owed
+		private MapMode _modeWhenCovered; // the mode that was active when the map lost the focus
 		// An Escape that did something here, or was still down when focus came back, is spent: the
 		// game does not get that press, in that frame or while the key stays down.
 		private bool _escapeSpent;
@@ -167,14 +168,21 @@ namespace ATSAccessibility.Map {
 			_arriving = false;
 		}
 
-		public override void OnUnfocus() => _returning = false;
+		public override void OnUnfocus() {
+			_returning = false;
+			_modeWhenCovered = _modes.Current;
+		}
 
 		public override void OnUpdate() {
 			if (_returning) {
 				_returning = false;
-				// Not into an active mode either: the mode's own line ("Moving Crude Workstation")
-				// has just said where the player is.
-				if (!HudFocused && !_modes.Active) Tts.Speak(ScreenName);
+				// Not into a mode that started while the map was covered either (the game entered
+				// its moving mode from a panel): the mode's own line ("Moving Crude Workstation") has
+				// just said where the player is. A mode that was already on before says nothing on
+				// the way back, so "Map" is still owed.
+				bool modeJustStarted = _modes.Active && !ReferenceEquals(_modes.Current, _modeWhenCovered);
+				if (!HudFocused && !modeJustStarted) Tts.Speak(ScreenName);
+				_modeWhenCovered = null;
 			}
 			_modes.Tick();
 			if (Camera.Active) {
