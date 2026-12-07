@@ -25,19 +25,9 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>A count of steps one way: "3e", or "3 east".</summary>
 		public string Step(int count, string point)
 			=> _text.Text(Long ? "map.dir.step.long" : "map.dir.step", new { count, direction = Point(point) });
-
-		public string Name(ScanDirection direction) {
-			switch (direction) {
-				case ScanDirection.North: return Point("n");
-				case ScanDirection.East: return Point("e");
-				case ScanDirection.South: return Point("s");
-				default: return Point("w");
-			}
-		}
 	}
 
-	/// <summary>Angles shared by every geometry: the eight compass points and the four quarter
-	/// circles the scanner can be limited to. Angles run counter-clockwise from east, as atan2 gives
+	/// <summary>The eight compass points. Angles run counter-clockwise from east, as atan2 gives
 	/// them for a screen where right is +x and up is +y.</summary>
 	public static class ScanBearing {
 		private static readonly string[] Points = { "e", "ne", "n", "nw", "w", "sw", "s", "se" };
@@ -54,25 +44,6 @@ namespace ATSAccessibility.Map.Scanner {
 			const double slot = Math.PI / 4;
 			int index = (int)Math.Floor(Angle(right, up) / slot + 0.5) % 8;
 			return Points[index];
-		}
-
-		private static double Center(ScanDirection direction) {
-			switch (direction) {
-				case ScanDirection.East: return 0;
-				case ScanDirection.North: return Math.PI / 2;
-				case ScanDirection.West: return Math.PI;
-				default: return 3 * Math.PI / 2;
-			}
-		}
-
-		/// <summary>Whether an offset lies in the quarter circle around a direction. The four
-		/// quarters cover the circle with no gap; an offset exactly on a diagonal belongs to both
-		/// its neighbours. No offset at all is in every quarter.</summary>
-		public static bool InArc(double right, double up, ScanDirection direction) {
-			if (right == 0 && up == 0) return true;
-			double difference = Math.Abs(Angle(right, up) - Center(direction));
-			if (difference > Math.PI) difference = 2 * Math.PI - difference;
-			return difference <= Math.PI / 4 + 1e-9;
 		}
 	}
 
@@ -106,17 +77,12 @@ namespace ATSAccessibility.Map.Scanner {
 			return _words.Step(Distance(from, to), ScanBearing.Point(to.X - from.X, to.Y - from.Y));
 		}
 
-		public bool InArc(ScanPos from, ScanPos to, ScanDirection direction)
-			=> ScanBearing.InArc(to.X - from.X, to.Y - from.Y, direction);
-
 		public void Displacement(ScanPos from, ScanPos to, out double right, out double up) {
 			right = to.X - from.X;
 			up = to.Y - from.Y;
 		}
 
 		public string CoordinateString(ScanPos position) => _coordinates?.Invoke(position) ?? "";
-
-		public string DirectionName(ScanDirection direction) => _words.Name(direction);
 	}
 
 	/// <summary>

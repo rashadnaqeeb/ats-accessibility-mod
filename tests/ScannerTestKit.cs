@@ -19,8 +19,6 @@ namespace ATSAccessibility.Tests
             ["scanner.empty"] = "empty",
             ["scanner.count"] = "{index} of {total}",
             ["scanner.jump.no_return"] = "no jump to return from",
-            ["scanner.direction.set"] = "scanning {direction}",
-            ["scanner.direction.cleared"] = "direction cleared",
             ["scanner.search.results"] = "search results",
             ["scanner.search.no_match"] = "no match for {query}",
             ["scanner.custom.none"] = "no custom category {number}",
@@ -72,7 +70,6 @@ namespace ATSAccessibility.Tests
 
         public bool AutoMove { get; set; }
         public bool CompassDirection { get; set; }
-        public bool DirectionScope { get; set; }
         public bool Coordinates { get; set; }
 
         public string JumpTo(ScanPos position)

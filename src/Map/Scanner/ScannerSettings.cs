@@ -6,7 +6,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// are the Civ V mod's: everything off.
 	/// </summary>
 	public static class ScannerSettings {
-		private static BoolSetting _autoMove, _coordinates, _compass, _directionScope, _beep;
+		private static BoolSetting _autoMove, _coordinates, _compass, _beep;
 		private static IntSetting _beepRange;
 		private static StringSetting _customSettlement, _customWorld;
 
@@ -16,8 +16,6 @@ namespace ATSAccessibility.Map.Scanner {
 		public static bool Coordinates => _coordinates != null && _coordinates.Value;
 		/// <summary>One distance and a compass point ("6ne") instead of steps along the axes ("3e, 3n").</summary>
 		public static bool CompassDirection => _compass != null && _compass.Value;
-		/// <summary>The direction keys may limit the scanner to one direction.</summary>
-		public static bool DirectionScope => _directionScope != null && _directionScope.Value;
 		/// <summary>A short tone on each entry: left or right by where it is, higher or lower by how far up.</summary>
 		public static bool Beep => _beep != null && _beep.Value;
 		/// <summary>The distance at which the tone has faded to nothing.</summary>
@@ -32,16 +30,9 @@ namespace ATSAccessibility.Map.Scanner {
 			_autoMove = new BoolSetting("auto_move", "scanner.settings.auto_move", false, "scanner.settings.auto_move");
 			_coordinates = new BoolSetting("coordinates", "scanner.settings.coordinates", false, "scanner.settings.coordinates");
 			_compass = new BoolSetting("compass", "scanner.settings.compass", false, "scanner.settings.compass");
-			_directionScope = new BoolSetting("direction_scope", "scanner.settings.direction_scope", false, "scanner.settings.direction_scope");
 			_beep = new BoolSetting("beep", "scanner.settings.beep", false, "scanner.settings.beep");
 			_beepRange = new IntSetting("beep_range", "scanner.settings.beep_range", 60, 10, 200, 10, "scanner.settings.beep_range");
-			// Turning the direction limit off also lifts a limit that is set.
-			_directionScope.Changed += on => {
-				if (on) return;
-				Scanners.Settlement.ClearDirection();
-				Scanners.World.ClearDirection();
-			};
-			category.Add(_autoMove).Add(_coordinates).Add(_compass).Add(_directionScope).Add(_beep).Add(_beepRange);
+			category.Add(_autoMove).Add(_coordinates).Add(_compass).Add(_beep).Add(_beepRange);
 
 			// The custom categories have an editor of their own, opened from here or from the map.
 			category.Add(new ActionSetting("custom_settlement_edit", "scanner.settings.custom.settlement",
@@ -56,7 +47,7 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		internal static void Reset() {
-			_autoMove = _coordinates = _compass = _directionScope = _beep = null;
+			_autoMove = _coordinates = _compass = _beep = null;
 			_beepRange = null;
 			_customSettlement = _customWorld = null;
 		}
