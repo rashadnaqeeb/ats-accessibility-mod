@@ -1,7 +1,7 @@
 {
   "events.settings": "Événements du jeu",
   "events.setting.enabled": "Annoncer",
-  "events.group.time": "Temps",
+  "events.group.time": "Calendrier",
   "events.group.progress": "Progression",
   "events.group.game": "Alertes et nouvelles du jeu",
   "events.setting.year": "Changement d'année",
@@ -42,16 +42,26 @@
   "events.with_detail": "{text} : {detail}",
   "events.count_of": "{count} {name}",
   "events.list_after": "{text}, {list}",
-  "events.year": "An {year}",
+  "events.year": "Année {year}",
   "events.villagers.arrived": "Arrivée : {list}",
   "events.order.completed": "Mission accomplie",
   "events.order.failed": "Mission échouée",
   "events.trader.departed": "Le négociant est parti",
   "events.expedition.departed": "Expédition partie",
   "events.glade.revealed": "Clairière révélée",
+  "events.glade.revealed.dangerous": "Clairière dangereuse révélée",
+  "events.glade.revealed.forbidden": "Clairière interdite révélée",
   "events.glades.revealed": {
     "one": "{count} clairière révélée",
     "other": "{count} clairières révélées"
+  },
+  "events.glades.dangerous": {
+    "one": "{count} dangereuse",
+    "other": "{count} dangereuses"
+  },
+  "events.glades.forbidden": {
+    "one": "{count} interdite",
+    "other": "{count} interdites"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "Événement résolu : {relic}",
@@ -83,9 +93,9 @@
   "events.alerts.standing": "Alertes : {list}",
   "events.history": "Événements",
   "events.history.no_place": "Aucun emplacement",
-  "events.bind.buffer.prev": "Tampon de relecture précédent",
-  "events.bind.buffer.next": "Tampon de relecture suivant",
-  "events.bind.line.prev": "Ligne précédente du tampon de relecture",
-  "events.bind.line.next": "Ligne suivante du tampon de relecture",
+  "events.bind.buffer.prev": "Historique précédent",
+  "events.bind.buffer.next": "Historique suivant",
+  "events.bind.line.prev": "Ligne précédente de l'historique",
+  "events.bind.line.next": "Ligne suivante de l'historique",
   "events.bind.jump": "Placer le curseur sur le lieu de l'événement"
 }

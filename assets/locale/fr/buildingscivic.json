@@ -27,6 +27,7 @@
   "buildingscivic.port.phase.collecting": "collecte des marchandises",
   "buildingscivic.port.phase.traveling": "en route",
   "buildingscivic.port.phase.returned": "de retour",
+  "buildingscivic.port.no_category": "Aucune",
   "buildingscivic.port.category": "Catégorie de plan",
   "buildingscivic.port.no_blueprint": "Pas de plan pour cette expédition",
   "buildingscivic.port.blueprint": "Plan",

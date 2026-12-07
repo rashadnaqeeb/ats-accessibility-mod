@@ -16,7 +16,7 @@
   "meta.citadel.affordable": "de quoi acheter une amélioration",
   "meta.upgrades.owned": "acquise",
   "meta.upgrades.owned_of": "{owned} sur {total}",
-  "meta.upgrades.ready": "{count} à acheter",
+  "meta.upgrades.ready": "{count} disponibles",
   "meta.upgrades.previous": "amélioration précédente requise",
   "meta.upgrades.unaffordable": "trop chère",
   "meta.upgrades.bought": "Achetée : {name}",

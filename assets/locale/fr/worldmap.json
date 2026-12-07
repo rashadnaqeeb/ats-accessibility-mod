@@ -12,7 +12,7 @@
   "worldmap.bind.tutorials.open": "Liste des tutoriels",
   "worldmap.waiting.name": "En attente",
   "worldmap.cycle.name": "Cycle",
-  "worldmap.cycle.year": "An {year}",
+  "worldmap.cycle.year": "Année {year}",
   "worldmap.cycle.years_left": {
     "one": "{count} an restant dans le cycle",
     "other": "{count} ans restants dans le cycle"
@@ -44,6 +44,10 @@
   "worldmap.embark.caravan": "Caravane {number}",
   "worldmap.embark.caravan_locked": "Caravane verrouillée",
   "worldmap.embark.unknown_species": "{count} d'espèce inconnue",
+  "worldmap.embark.bonus_limit": {
+    "one": "Pas plus de {count} bonus",
+    "other": "Pas plus de {count} bonus"
+  },
   "worldmap.embark.cost": {
     "one": "{count} point",
     "other": "{count} points"

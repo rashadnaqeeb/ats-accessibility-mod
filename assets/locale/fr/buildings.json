@@ -24,7 +24,7 @@
   "buildings.recipe.harvesting": "Récolte",
   "buildings.recipe.charges": "Charges",
   "buildings.recipe.limit.none": "illimitée",
-  "buildings.recipe.limit.own": "Limite propre",
+  "buildings.recipe.limit.own": "Limite locale",
   "buildings.recipe.limited": "limite {limit}",
   "buildings.recipe.limited_shared": "limite globale {limit}",
   "buildings.recipe.ingredient": "Ingrédient : {goods}",

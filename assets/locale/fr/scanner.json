@@ -2,7 +2,7 @@
   "scanner.sub.all": "Tout",
   "scanner.here": "ici",
   "scanner.empty": "vide",
-  "scanner.gone": "plus là",
+  "scanner.gone": "disparu",
   "scanner.count": "{index} sur {total}",
   "scanner.jump.no_return": "aucun saut à annuler",
   "scanner.search.prompt": "Recherche",
