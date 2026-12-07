@@ -18,6 +18,26 @@ namespace ATSAccessibility.Events {
 					e.Defer(() => e.Say(Loc.T("worldmap.cycleend.new", new { cycle = WorldReadouts.Cycle() })));
 				}));
 
+			// After a won Queen's Hand trial the world map shows a banner over its calendar telling
+			// the player to enter the Citadel. Said once per visit, in the banner's own words, once
+			// the grace after loading is over and the calendar has written it.
+			GameEvents.WorldMap("trial_complete", "world", "events.setting.trial_complete", e => {
+				bool done = false;
+				e.Every(0.5, () => {
+					if (done || e.Starting) return;
+					if (e.Age > 15) { done = true; return; } // the banner never came: nothing to say
+					if (!MB.IsIronman || !MB.IronmanService.IsIronmanWon() || MB.IronmanService.HasSeenCutscene()) {
+						done = true;
+						return;
+					}
+					var calendar = WorldViews.Calendar;
+					string text = calendar != null && calendar.finishHeader != null ? calendar.finishHeader.text : null;
+					if (string.IsNullOrEmpty(text)) return;
+					done = true;
+					e.Say(text);
+				});
+			});
+
 			GameEvents.WorldMap("world_calendar", "world", "events.setting.world_calendar", e =>
 				e.On(WorldMB.WorldBlackboardService.OnWorldCalendarChanged, _ => e.Say(WorldReadouts.Cycle())));
 		}

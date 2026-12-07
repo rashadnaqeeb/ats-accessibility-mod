@@ -36,7 +36,7 @@ Settlement, by settings group:
 - Progress: reputation; blueprint available; cornerstone available; new good discovered.
 - The game's alerts and news: the two lists on the game's HUD, passed through.
 
-World map: a new cycle; the cycle's calendar changing. Both say the world map's own cycle line (`WorldReadouts.Cycle()`).
+World map: a new cycle; the cycle's calendar changing; after a won Queen's Hand trial, the game's banner telling the player to enter the Citadel. Both say the world map's own cycle line (`WorldReadouts.Cycle()`).
 
 Not events, because a screen says them: game won or lost (the result popup), every popup the game opens by itself.
 

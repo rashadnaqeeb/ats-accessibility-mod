@@ -46,6 +46,7 @@
 	"events.setting.news": "Game news",
 	"events.setting.new_cycle": "New cycle",
 	"events.setting.world_calendar": "Cycle calendar changed",
+	"events.setting.trial_complete": "Queen's Hand trial complete",
 
 	"_events.repeated": "Several identical events at once: the line, then how many.",
 	"events.repeated": "{text} x{count}",
