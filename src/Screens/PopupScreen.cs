@@ -5,6 +5,7 @@ using ATSAccessibility.UI.Graph;
 using Eremite.Controller;
 using Eremite.Services;
 using Eremite.View.Popups;
+using TMPro;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens {
@@ -15,7 +16,7 @@ namespace ATSAccessibility.Screens {
 	///
 	/// Used as it is, it reads the popup as its texts and plain controls in order
 	/// (<see cref="ViewReader"/>): enough for a message with buttons, and one line to register:
-	/// <c>ScreenManager.Register(new PopupScreen&lt;RoadmapPopup&gt;())</c>. A popup with slots,
+	/// <c>ScreenManager.Register(new PopupScreen&lt;DLCLandingPopup&gt;(title: p => p.headerText))</c>. A popup with slots,
 	/// lists or anything the player must understand gets a subclass that overrides
 	/// <see cref="Build"/> and declares the content itself.
 	///
@@ -28,6 +29,32 @@ namespace ATSAccessibility.Screens {
 	/// a better one.
 	/// </summary>
 	public class PopupScreen<T>: ViewScreen<T>, IPopupScreen where T : Popup {
+		private readonly string _titleKey;
+		private readonly Func<T, TMP_Text> _title;
+		private readonly Func<T, Component> _close;
+		private readonly Func<T, Component> _content;
+
+		/// <summary>A screen for a popup of class <typeparamref name="T"/>.</summary>
+		/// <param name="title">The popup's own title text. It is spoken as the screen's name when the
+		/// popup opens and left out of the lines, so focus lands on the message under it.</param>
+		/// <param name="titleKey">A mod string to use as the name when the popup shows no title.</param>
+		/// <param name="close">The control Escape presses, when the default finds the wrong one.</param>
+		/// <param name="content">The object to read, when the popup's content object also holds
+		/// things that are not the popup's own (the game menu carries two HUD panels).</param>
+		public PopupScreen(Func<T, TMP_Text> title = null, string titleKey = null, Func<T, Component> close = null,
+			Func<T, Component> content = null) {
+			_content = content;
+			_title = title;
+			_titleKey = titleKey;
+			_close = close;
+		}
+
+		protected override string Title(T popup) {
+			var text = _title != null ? _title(popup) : null;
+			if (text != null && !string.IsNullOrWhiteSpace(text.text)) return text.text;
+			return _titleKey != null ? Loc.T(_titleKey) : null;
+		}
+
 		public override string Key => "popup." + typeof(T).Name.ToLowerInvariant();
 
 		public override int Layer => View != null ? Layers.Popup + PopupScreens.Depth(View) : Layers.Popup;
@@ -43,15 +70,20 @@ namespace ATSAccessibility.Screens {
 		protected override bool IsShown(T popup) => true; // Resolve only returns shown popups
 
 		protected override Component CloseControl(T popup) {
+			if (_close != null) return _close(popup);
 			var back = BackButtonOf(popup);
 			if (back != null) return back;
 			return Press.CanPress(popup.blendButton) ? popup.blendButton : null;
 		}
 
-		protected override void Build(GraphBuilder b, T popup) => Reader(b, popup).Read(Content(popup));
+		protected override void Build(GraphBuilder b, T popup) {
+			var content = _content != null ? _content(popup) : null;
+			Reader(b, popup).Read(content != null ? content.transform : Content(popup));
+		}
 
 		/// <summary>A reader set up for this popup: it leaves out the click catcher behind it.</summary>
-		protected ViewReader Reader(GraphBuilder b, T popup) => new ViewReader(b).Skip(popup.blendButton);
+		protected ViewReader Reader(GraphBuilder b, T popup)
+			=> new ViewReader(b).Skip(popup.blendButton, _title != null ? _title(popup) : null);
 
 		/// <summary>The object that holds what the popup shows.</summary>
 		protected static Transform Content(T popup) => popup.content != null ? popup.content : popup.transform;

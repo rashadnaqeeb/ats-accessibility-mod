@@ -14,7 +14,9 @@ namespace ATSAccessibility.UI.Controls {
 	/// the caret when it moves, and the result when the edit ends.
 	///
 	/// An edit ends when the field lets go of the focus: Enter confirms, Escape puts the old text
-	/// back. Nothing here interprets those keys.
+	/// back. Nothing here interprets those keys. A field of several lines takes Enter as a new
+	/// line and so has no key that confirms; for the length of the edit such a field is told not
+	/// to put the old text back, and Escape ends the edit keeping what was typed.
 	///
 	/// The field is given the focus only once the key that started the edit is released, and the
 	/// mod's keys come back only once the key that ended it is released, so neither key is read
@@ -33,6 +35,8 @@ namespace ATSAccessibility.UI.Controls {
 		private static string _last;
 		private static int _caret;
 		private static int _focusFrame;
+		private static bool _multiline;
+		private static bool _restoreOnEscape;
 
 		/// <summary>True from the Enter that starts an edit until the keys are back with the mod.</summary>
 		public static bool Active => _phase != Phase.Idle;
@@ -45,9 +49,10 @@ namespace ATSAccessibility.UI.Controls {
 			_field = field;
 			_phase = Phase.Waiting;
 			InputManager.SuppressInput = true;
+			_multiline = field.lineType == TMP_InputField.LineType.MultiLineNewline;
 			string name = null;
 			try { name = label?.Invoke(); } catch (Exception e) { Main.Log?.Error("[text] label threw: " + e.Message); }
-			Tts.Speak(Loc.T("common.edit.begin", new { label = name ?? "", value = Shown(field.text) }), interrupt: true);
+			Tts.Speak(Loc.T(_multiline ? "common.edit.begin_lines" : "common.edit.begin", new { label = name ?? "", value = Shown(field.text) }), interrupt: true);
 			return true;
 		}
 
@@ -60,6 +65,8 @@ namespace ATSAccessibility.UI.Controls {
 				case Phase.Waiting:
 					if (_field == null || !Press.CanPress(_field)) { Finish(); break; }
 					if (KeysDown()) break;
+					_restoreOnEscape = _field.restoreOriginalTextOnEscape;
+					if (_multiline) _field.restoreOriginalTextOnEscape = false;
 					_field.Select();
 					_field.ActivateInputField();
 					_field.MoveTextEnd(false);
@@ -113,7 +120,9 @@ namespace ATSAccessibility.UI.Controls {
 		// text in its end-of-edit listener: an empty town name becomes a random one).
 		private static void End() {
 			string value = Shown(_field.text);
-			Tts.Speak(_field.wasCanceled ? Loc.T("common.edit.cancelled", new { value }) : value, interrupt: true);
+			bool cancelled = _field.wasCanceled && !_multiline;
+			Tts.Speak(cancelled ? Loc.T("common.edit.cancelled", new { value }) : value, interrupt: true);
+			_field.restoreOriginalTextOnEscape = _restoreOnEscape;
 			_phase = Phase.Ending;
 		}
 
@@ -127,6 +136,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// <summary>Drop any edit and give the keys back (module unload).</summary>
 		public static void Reset() {
 			if (_phase == Phase.Editing && _field != null) {
+				_field.restoreOriginalTextOnEscape = _restoreOnEscape;
 				try { _field.DeactivateInputField(); } catch (Exception e) { Main.Log?.Error("[text] deactivate threw: " + e.Message); }
 			}
 			Finish();

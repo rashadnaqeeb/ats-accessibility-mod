@@ -18,10 +18,15 @@ namespace ATSAccessibility.UI.Controls {
 		private const int RowDepth = 3;
 
 		/// <summary>The control's name: the text inside it (for a control that carries its own),
-		/// else the text beside it in its row, else its tooltip's name. Null when it has none.</summary>
+		/// else the text beside it in its row, else a text field's placeholder, else its tooltip's
+		/// name. Null when it has none.</summary>
 		public static string Of(Component control) {
 			var text = TextOf(control);
-			return text != null ? text.text : TooltipName(control);
+			if (text != null) return text.text;
+			// A text field with nothing beside it is named by its placeholder, as on screen.
+			if (control is TMP_InputField field && field.placeholder is TMP_Text placeholder
+				&& !string.IsNullOrWhiteSpace(placeholder.text)) return placeholder.text;
+			return TooltipName(control);
 		}
 
 		/// <summary>The text object that names the control: inside it, else beside it. Null when

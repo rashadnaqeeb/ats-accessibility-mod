@@ -23,7 +23,7 @@ namespace ATSAccessibility.UI.Controls {
 	///   not again as a line;
 	/// - any other shown, non-empty text becomes a line;
 	/// - a button with no name at all (no text, no tooltip) is left out, as are progress bars,
-	///   scrollbars and anything hidden or fully transparent.
+	///   scrollbars and anything hidden, fully transparent or on a switched-off canvas.
 	///
 	/// A screen steers it before <see cref="Read"/>:
 	/// - <see cref="Skip"/>: leave an object and everything under it out (the screen declares it
@@ -99,6 +99,8 @@ namespace ATSAccessibility.UI.Controls {
 			if (!t.gameObject.activeSelf || _skip.Contains(t)) return;
 			var group = t.GetComponent<CanvasGroup>();
 			if (group != null && group.alpha <= 0.01f) return;
+			var canvas = t.GetComponent<Canvas>();
+			if (canvas != null && !canvas.enabled) return; // a panel the game hides by switching its canvas off
 			if (Declare(t)) return;
 			for (int i = 0; i < t.childCount; i++) Walk(t.GetChild(i));
 		}

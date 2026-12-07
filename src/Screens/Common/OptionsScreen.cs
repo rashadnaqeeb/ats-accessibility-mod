@@ -1,0 +1,122 @@
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using Eremite;
+using Eremite.Buildings.UI;
+using Eremite.Narration.UI;
+using Eremite.View.Popups.GameMenu;
+using Eremite.View.UI;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.Common {
+	/// <summary>
+	/// The game's options popup. Three Tab stops: the tabs (General, Gameplay, Alerts, Key
+	/// Bindings, Twitch), the shown tab's page, and the popup's own buttons (Close, Reset, Skip
+	/// tutorial).
+	///
+	/// The pages hold about 130 controls laid out as rows of a label and one control under section
+	/// headers, so the page is read from the live popup (<see cref="ViewReader"/>): each header as
+	/// a line, each row as its control named by the row's label. The rows that are not one plain
+	/// control are declared here: key binding rows, the building shortcut rows, the hauler
+	/// priorities, the fuel list, the narrator's gender, the frame rate slider with its counter.
+	///
+	/// Every change is made on the live control, so the game's own listeners save the preference.
+	/// Changing a key opens the game's own prompt (<see cref="KeyBindingPromptScreen"/>).
+	/// </summary>
+	public sealed class OptionsScreen: PopupScreen<OptionsPopup> {
+		public OptionsScreen() : base(titleKey: "common.options.title", close: p => p.buttonsContent.activeInHierarchy ? p.closeButton : p.twitchCloseButton) { }
+
+		protected override void Build(GraphBuilder b, OptionsPopup popup) {
+			var tabs = popup.GetComponentInChildren<TabsPanel>(false);
+			TabsButton shown = null;
+			if (tabs != null) {
+				b.BeginStop("tabs").PushContext(Loc.T("common.options.tabs"), Loc.T("common.role.list"));
+				foreach (var tab in tabs.buttons) {
+					if (!GraphBuilderControls.Shown(tab)) continue;
+					b.Tab(tab);
+					if (tab.content != null && tab.content.activeSelf) {
+						shown = tab;
+						b.SetStart(ControlNodes.Id(tab));
+					}
+				}
+				b.PopContext();
+			}
+
+			if (shown != null) {
+				b.BeginStop("page");
+				Page(b, popup).Read(shown.content.transform);
+			}
+
+			b.BeginStop("buttons");
+			b.Button(popup.closeButton);
+			b.Button(popup.twitchCloseButton);
+			b.Button(popup.resetButton);
+			b.Button(popup.tutorialSkipButton);
+		}
+
+		private ViewReader Page(GraphBuilder b, OptionsPopup popup) {
+			var service = MB.InputService;
+			return Reader(b, popup)
+				.Skip(popup.closeButton, popup.twitchCloseButton, popup.resetButton, popup.tutorialSkipButton, popup.maxFPSCounter)
+				// The frame rate limit shows its number in a counter beside the slider.
+				.Use(popup.maxFPSSlider, ControlNodes.Slider(popup.maxFPSSlider, null, () => popup.maxFPSCounter.text))
+				// A key: its action, then the key bound to it. Enter opens the game's prompt.
+				.On<KeyBindingSlot>(slot => b.Button(slot.button, () => slot.label.text).WithValue(() => slot.current.text))
+				.On<MouseBindingSlot>(slot => b.Dropdown(slot.dropdown, () => slot.label.text))
+				// A building shortcut: which building, and beside it (Right) the key that places it.
+				.On<BuildingKeyBindingSlot>(slot => {
+					object args = new { name = service.GetShortcutLabel(slot.action), number = slot.index + 1 };
+					b.StartRow();
+					b.Dropdown(slot.dropdown, () => Loc.T("common.options.shortcut.building", args));
+					b.Button(slot.button, () => Loc.T("common.options.shortcut.key", args)).WithValue(() => slot.currentKeyText.text);
+					b.EndRow();
+				})
+				.On<HaulersPrioritySlot>(slot => b.Stepper(() => slot.label.text, () => slot.input.text, slot.minusButton, slot.plusButton))
+				.On<AllowedFuelToggle>(slot => b.Toggle(slot.toggle, () => slot.label.text))
+				.On<OptionsGenderPicker>(picker => {
+					foreach (var slot in picker.slots) Gender(b, slot);
+				});
+		}
+
+		// The narrator addresses the player by one of the genders picked here. The buttons are
+		// pictures; one that carries no name is read by its number.
+		private static void Gender(GraphBuilder b, GenderPickSlot slot) {
+			if (!GraphBuilderControls.Shown(slot)) return;
+			int gender = slot.gender;
+			b.Add(slot.button, () => ControlNodes.Tab(slot.button,
+				() => MB.MetaStateService.Narration.handType == gender,
+				() => ControlLabels.Of(slot.button) ?? Loc.T("common.options.gender", new { number = gender + 1 })));
+		}
+	}
+
+	/// <summary>
+	/// The game's "press a key" prompt, shown over the options popup while a key is being changed.
+	/// The game takes the next key from any device as the new binding, so the mod reads no keys
+	/// while it is up. The prompt's text is spoken when it opens. The game itself offers no key to
+	/// cancel (only a Cancel button for the mouse); Escape presses that button, before the game
+	/// can take Escape as the binding.
+	/// </summary>
+	public sealed class KeyBindingPromptScreen: ViewScreen<KeyBindingPrompt> {
+		public override int Layer => Layers.Overlay;
+		public override bool CapturesRawInput => true;
+
+		// The prompt lives inside the options popup, so it is only looked for while that is up.
+		protected override KeyBindingPrompt Locate() {
+			foreach (var popup in PopupScreens.Shown)
+				if (popup is OptionsPopup options) return options.GetComponentInChildren<KeyBindingPrompt>(true);
+			return null;
+		}
+
+		protected override bool IsShown(KeyBindingPrompt prompt) => prompt.gameObject.activeInHierarchy;
+
+		protected override string Title(KeyBindingPrompt prompt)
+			=> Loc.T("common.options.keyprompt", new { prompt = prompt.desc.text });
+
+		protected override void Build(GraphBuilder b, KeyBindingPrompt prompt) { }
+
+		public override void OnUpdate() {
+			var keyboard = UnityEngine.InputSystem.Keyboard.current;
+			if (View != null && keyboard != null && keyboard.escapeKey.wasPressedThisFrame) Press.Left(View.cancelButton);
+		}
+	}
+}
