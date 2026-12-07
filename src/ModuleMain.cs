@@ -52,6 +52,7 @@ namespace ATSAccessibility {
 			Screens.Meta.MetaRegistration.RegisterInput();
 			Screens.Guidance.GuidanceRegistration.RegisterInput();
 			Screens.Mod.ModRegistration.RegisterInput();
+			Events.EventsRegistration.RegisterInput();
 
 			// 3. The settings tree, then load the saved values over the defaults.
 			CoreSettings.Register();
@@ -71,6 +72,7 @@ namespace ATSAccessibility {
 			Screens.Meta.MetaRegistration.RegisterSettings();
 			Screens.Guidance.GuidanceRegistration.RegisterSettings();
 			Screens.Mod.ModRegistration.RegisterSettings();
+			Events.EventsRegistration.RegisterSettings();
 			CoreSettings.RegisterBindings(); // after every area's input, so every action gets a row
 			Settings.ModSettings.Initialize(SettingsDir);
 
@@ -92,6 +94,7 @@ namespace ATSAccessibility {
 			Screens.Meta.MetaRegistration.RegisterScreens();
 			Screens.Guidance.GuidanceRegistration.RegisterScreens();
 			Screens.Mod.ModRegistration.RegisterScreens();
+			Events.EventsRegistration.Start();
 			Main.Log.Log("ScreenManager: " + ScreenManager.Registered.Count + " screens, "
 				+ InputManager.Actions.Count + " input actions registered.");
 
@@ -134,6 +137,7 @@ namespace ATSAccessibility {
 			Stage("screens", ScreenManager.Tick);
 			Stage("typeahead", UI.Navigation.TickTypeahead); // typed letters, after dispatch
 			Stage("mod", Screens.Mod.ModRegistration.Tick);
+			Stage("events", Events.EventsRegistration.Tick);
 			Stage("typed text", TypedText.EndFrame);         // drop characters nothing read this frame
 #if DEBUG
 			Stage("mute", Speech.SpeechManager.MuteWatch);
@@ -165,6 +169,7 @@ namespace ATSAccessibility {
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
 			Step("probe", Dev.Probe.Dispose);
 #endif
+			Step("events", Events.EventsRegistration.Dispose);
 			Step("mod menu", Screens.Mod.ModRegistration.Dispose);
 			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
 			Step("screens", ScreenManager.Reset);
