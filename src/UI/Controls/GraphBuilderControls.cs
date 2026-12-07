@@ -45,9 +45,26 @@ namespace ATSAccessibility.UI.Controls {
 		/// <summary>Add a node over a live control, under the control's own identity.</summary>
 		public static NodeVtable Add(this GraphBuilder b, Component control, Func<NodeVtable> node) {
 			if (!Shown(control)) return Detached();
-			var made = node();
+			NodeVtable made;
+			try {
+				made = node();
+			} catch (Exception e) {
+				// One control that cannot be made is left out; the rest of the screen still reads.
+				GraphErrors.Report("control node threw: " + e.Message);
+				return Detached();
+			}
 			b.AddItem(ControlNodes.Id(control), made);
 			return made;
+		}
+
+		// A text asked for at declaration time (to skip an empty line), contained like a spoken part.
+		private static string TextNow(Func<string> text) {
+			try {
+				return text();
+			} catch (Exception e) {
+				GraphErrors.Report("line text threw: " + e.Message);
+				return null;
+			}
 		}
 
 		private static NodeVtable Detached() => new NodeVtable { Announcements = new List<NodeAnnouncement>() };
@@ -108,7 +125,7 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable Line(this GraphBuilder b, Component owner, Func<string> text = null) {
 			Func<string> said = text ?? (() => Spoken.Texts(owner));
 			var node = GraphNodes.Text(said);
-			if (Shown(owner) && !string.IsNullOrWhiteSpace(said())) b.AddItem(ControlNodes.Id(owner), node);
+			if (Shown(owner) && !string.IsNullOrWhiteSpace(TextNow(said))) b.AddItem(ControlNodes.Id(owner), node);
 			return node;
 		}
 
@@ -158,7 +175,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// strings), read live. <paramref name="key"/> is its identity on this screen. Skipped while
 		/// the text is empty.</summary>
 		public static NodeVtable Line(this GraphBuilder b, string key, Func<string> text) {
-			if (string.IsNullOrWhiteSpace(text())) return Detached();
+			if (string.IsNullOrWhiteSpace(TextNow(text))) return Detached();
 			var node = GraphNodes.Text(text);
 			b.AddItem(ControlId.Structural(key), node);
 			return node;

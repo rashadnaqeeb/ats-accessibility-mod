@@ -24,8 +24,6 @@ namespace ATSAccessibility.UI {
 		/// <summary>Feed typed characters to the active navigator's type-ahead search (per frame).</summary>
 		public static void TickTypeahead() => Active?.TickTypeahead();
 
-		public static void AnnounceCurrent() => Active?.AnnounceCurrent();
-
 		/// <summary>Re-establish initial focus if the focused screen has focusable content but nothing is
 		/// focused yet (e.g. a screen that built its content lazily after attach). Ticked each frame.</summary>
 		public static void EnsureFocus() => Active?.EnsureFocus();
@@ -37,17 +35,14 @@ namespace ATSAccessibility.UI {
 		/// <summary>Notify that a screen closed (its per-screen nav state is dropped).</summary>
 		public static void ScreenClosed(Screens.Screen screen) => Active?.ScreenClosed(screen);
 
-		/// <summary>Move focus to a graph node by id (graph-native screens).</summary>
-		public static void FocusNode(UI.Graph.ControlId id, bool announce = true) => Active?.FocusNode(id, announce);
+		/// <summary>Move focus to a graph node by id (see <see cref="Navigator.FocusNode"/>).</summary>
+		public static void FocusNode(UI.Graph.ControlId id) => Active?.FocusNode(id);
 
-		/// <summary>Move focus to the first node of a Tab-stop (graph-native screens).</summary>
+		/// <summary>Move focus into a Tab-stop (see <see cref="Navigator.FocusStop"/>).</summary>
 		public static void FocusStop(object stopKey) => Active?.FocusStop(stopKey);
 
 		/// <summary>Whether Backspace, held, repeats on the focused node: true where it deletes typed
 		/// text (<see cref="UI.Graph.NodeVtable.SecondaryRepeats"/>), never for a right click.</summary>
 		public static bool SecondaryRepeats => Active != null && Active.SecondaryRepeats;
-
-		/// <summary>The Tab-stop the focused node belongs to, or null.</summary>
-		public static object FocusedStopKey => Active?.FocusedStopKey;
 	}
 }

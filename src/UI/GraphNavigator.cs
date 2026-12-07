@@ -14,13 +14,14 @@ namespace ATSAccessibility.UI {
 	/// out of trees), Tab and Shift+Tab move between stops, Enter presses (and flips a toggle),
 	/// Backspace is the right click, Space or F1 reads the details, Left and Right adjust (with Shift a
 	/// large step), Home and End jump, letters run the type-ahead, Escape goes back. Left and Right
-	/// adjust only outside tables: in a table they always move between columns.
+	/// adjust any node that has an adjust behaviour, before any navigation, so screens keep such a
+	/// node out of tables.
 	/// </summary>
 	public sealed class GraphNavigator: Navigator {
 		// One GraphState per LIVE screen (focus cursor, per-stop memory, tree expansion): a screen
 		// covered by another (a tooltip reader, a dropdown submenu, any higher layer) keeps its state
 		// and restores exactly where you were when focus returns; a POPPED screen's state is dropped
-		// (ScreenClosed), so reopening starts fresh — matching the old retained-tree lifecycle.
+		// (ScreenClosed), so reopening starts fresh.
 		private readonly Dictionary<Screens.Screen, GraphState> _states =
 			new Dictionary<Screens.Screen, GraphState>();
 		private GraphState _state = new GraphState();
@@ -30,9 +31,9 @@ namespace ATSAccessibility.UI {
 		private ControlId _lastSpokenKey;
 		private GraphNode _lastSpokenNode;
 
-		// A focus request whose target isn't in the render yet (lazy content): applied by EnsureFocus.
+		// A FocusNode request: applied by EnsureFocus at the next render that has content, or dropped
+		// when its node is not in that render.
 		private ControlId _pendingFocus;
-		private bool _pendingAnnounce;
 
 		public GraphNavigator() {
 			_search.OnNoMatch = text => Speak(Loc.T("common.search.no_match", new { text }), interrupt: true);
@@ -86,6 +87,7 @@ namespace ATSAccessibility.UI {
 				_lastSpokenNode = null;
 				_returnKey = null;
 				_returnPressed = null;
+				_returnHoldUntil = -1;
 				_pressedHere = null;
 				if (screen != null) {
 					_spokenOn.TryGetValue(screen, out _returnKey);
@@ -123,11 +125,12 @@ namespace ATSAccessibility.UI {
 		private ControlId _pressedHere;
 		private readonly Dictionary<Screens.Screen, ControlId> _pressedOn = new Dictionary<Screens.Screen, ControlId>();
 		private ControlId _returnPressed;
+		private const int ReturnHoldFrames = 3;
+		private int _returnHoldUntil = -1;
 
-		public override void FocusNode(ControlId id, bool announce = true) {
+		public override void FocusNode(ControlId id) {
 			if (id == null) return;
 			_pendingFocus = id;
-			_pendingAnnounce = announce;
 		}
 
 		// Idle-rebuild throttle (see EnsureFocus): full immediate-mode rebuilds only every Nth frame.
@@ -136,18 +139,43 @@ namespace ATSAccessibility.UI {
 		private bool _renderDue = true;
 		private const int IdleRenderEvery = 6; // ~100ms at 60fps
 
-		// A pending land-on-stop request (applied by EnsureFocus once the stop has nodes, like
-		// _pendingFocus): resolves to the stop's FIRST node at apply time, so it works when the
-		// caller can't know the node keys (a wizard page whose content varies per step).
+		// A FocusStop request, applied by EnsureFocus at the next render that has content, like
+		// _pendingFocus: it resolves to the stop's landing node (remembered, else selected, else first)
+		// at that time, so it works when the caller can't know the node keys (a wizard page whose
+		// content varies per step). Dropped when the stop has no node in that render.
 		private object _pendingStop;
 
 		public override void FocusStop(object stopKey) {
 			_pendingStop = stopKey;
 		}
 
-		public override object FocusedStopKey => _graph?.CurrentNode?.StopKey;
+		public override bool SecondaryRepeats => (_search.IsSearchActive && SearchFresh) || _graph?.CurrentNode?.Vtable?.SecondaryRepeats == true;
 
-		public override bool SecondaryRepeats => _graph?.CurrentNode?.Vtable?.SecondaryRepeats == true;
+		// How long after the last letter typed (or taken off) Backspace still edits the search. After
+		// that the search is over, and Backspace is the right click again: a deliberate right click a
+		// moment after a search lands is not swallowed.
+		private const float SearchEditWindow = 2f;
+		private float _lastSearchKey = -100f;
+		private void SearchKeyNow() => _lastSearchKey = UnityEngine.Time.unscaledTime;
+		private bool SearchFresh => UnityEngine.Time.unscaledTime - _lastSearchKey <= SearchEditWindow;
+
+		// Backspace in a live search: one letter fewer, searched again and the landing read; with
+		// nothing left, the search ends and says so.
+		private void SearchBackspace() {
+			_lastSearchKey = UnityEngine.Time.unscaledTime;
+			if (!_search.Backspace()) {
+				ClearSearch(announce: true);
+				return;
+			}
+			// Letters that matched nothing are still typed: say so again, focus stays on the hit.
+			if (_search.HasUnmatched) {
+				Speak(Loc.T("common.search.no_match", new { text = _search.Typed }), interrupt: true);
+				return;
+			}
+			RebuildSearchScope();
+			if (_searchNodes.Count == 0) { ClearSearch(announce: true); return; }
+			_search.Search(_searchNodes.Count, i => SearchTextOf(_searchNodes[i]), SearchFocusNodeResult);
+		}
 
 		/// <summary>The live render and focused node id (dev inspection).</summary>
 		internal GraphRender CurrentRender => _graph?.Current;
@@ -162,14 +190,31 @@ namespace ATSAccessibility.UI {
 
 		// Screens declare fresh from live game state on every render (immediate mode). A build that
 		// throws gives no render: the screen reads as empty until its build succeeds again.
+		// A build that throws gives nothing for a moment (a view caught half filled in). One that keeps
+		// throwing would leave the whole screen silent and its keys dead, so after half a second the
+		// screen shows what it declared before the throw. While builds fail, they run at the idle pace.
+		private const float SalvageAfter = 0.5f;
+		private float _failingSince = -1f;
+		private bool BuildFailing => _failingSince >= 0f;
+
 		private GraphRender BuildRender(Screens.Screen screen) {
+			var b = new GraphBuilder(_state.Expanded); // groups consult the persistent expansion set
 			try {
-				var b = new GraphBuilder(_state.Expanded); // groups consult the persistent expansion set
 				screen.Build(b);
-				return b.Build();
+				var render = b.Build();
+				_failingSince = -1f;
+				return render;
 			} catch (Exception e) {
 				LogOnce(screen, "build threw: " + e);
-				return null;
+				float now = UnityEngine.Time.unscaledTime;
+				if (_failingSince < 0f) _failingSince = now;
+				if (now - _failingSince < SalvageAfter) return null;
+				try {
+					return b.Salvage();
+				} catch (Exception again) {
+					LogOnce(screen, "salvage threw: " + again.Message);
+					return null;
+				}
 			}
 		}
 
@@ -183,9 +228,8 @@ namespace ATSAccessibility.UI {
 		}
 
 		/// <summary>The per-frame pull: rebuild + reconcile, establish initial focus when content appears,
-		/// apply pending focus requests, and announce any focus-identity change exactly once. This single
-		/// path replaces the initial-focus debt, the per-callsite announce decisions, and the stranded-
-		/// panel special case of the old navigator.</summary>
+		/// apply pending focus requests, and announce any focus-identity change exactly once, whatever
+		/// caused it.</summary>
 		public override void EnsureFocus() {
 			if (Screen == null || _graph == null) return;
 
@@ -195,7 +239,7 @@ namespace ATSAccessibility.UI {
 			// garbage-collector churn on big tables. On throttled frames
 			// still watch the focused node's live parts against the cached render (closures read live
 			// game state, so value flips are caught at full rate; only structure lags ~100ms).
-			bool mustRender = _renderDue || _state.CurKey == null || _pendingFocus != null || _pendingStop != null;
+			bool mustRender = _renderDue || (!BuildFailing && (_state.CurKey == null || _pendingFocus != null || _pendingStop != null));
 			_renderDue = false;
 			if (!mustRender && UnityEngine.Time.frameCount - _lastIdleRender < IdleRenderEvery) {
 				var cached = _graph.CurrentNode;
@@ -223,12 +267,10 @@ namespace ATSAccessibility.UI {
 				bool landed = !wasUnfocused;
 				if (!_graph.Rerender()) return; // nothing focusable this frame — retry
 				if (_pendingFocus != null) {
-					// One retry frame for a target focused mid-build; a target that still isn't in the
-					// render was removed — drop the request rather than re-seating every frame.
-					if (_graph.Current.Nodes.ContainsKey(_pendingFocus)) {
+					// Applied once, on this render: a target that is not in it is dropped rather than
+					// re-seated every frame. The landing is announced by the differ below.
+					if (_graph.Current.Nodes.ContainsKey(_pendingFocus))
 						landed |= _graph.Focus(_pendingFocus);
-						if (!_pendingAnnounce) { _lastSpokenKey = _pendingFocus; _lastSpokenNode = _graph.CurrentNode; }
-					}
 					_pendingFocus = null;
 				}
 				if (_pendingStop != null) {
@@ -248,10 +290,26 @@ namespace ATSAccessibility.UI {
 				// closed): that control alone. Its list, group and tab were read on the way in.
 				bool returned = _lastSpokenNode == null && _returnKey != null && _returnKey.Equals(node.Id);
 				bool pressedIt = returned && _returnPressed != null && _returnPressed.Equals(node.Id);
+				// The control the player pressed to open what just closed (a worker slot and its
+				// species ring): the game may still be filling it in with the result of the choice.
+				// Read it a few frames later, once, so the player hears the result and not what was
+				// there before.
+				if (pressedIt) {
+					int frame = UnityEngine.Time.frameCount;
+					if (_returnHoldUntil < 0) _returnHoldUntil = frame + ReturnHoldFrames;
+					if (frame < _returnHoldUntil) {
+						_renderDue = true; // look again next frame, not at the idle pace
+						return;
+					}
+				}
+				_returnHoldUntil = -1;
 				if (FocusMode.Active) Speak(returned
 					? GraphAnnouncer.LeafText(node, pressedIt ? AnnouncementKinds.Enabled : null)
 					: ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
-				if (pressedIt) _live.Activated(node.Id, UnityEngine.Time.unscaledTime); // nor right after it
+				if (pressedIt) {
+					_live.Activated(node.Id, UnityEngine.Time.unscaledTime); // nor right after it
+					_live.Rebaseline(); // what changed while held has just been read
+				}
 				_returnKey = null;
 				_lastSpokenKey = node.Id;
 				_lastSpokenNode = node;
@@ -272,34 +330,27 @@ namespace ATSAccessibility.UI {
 			foreach (var text in changed) Speak(text, interrupt: false);
 		}
 
-		public override void AnnounceCurrent() {
-			if (_graph == null) return;
-			// An unfocused screen with nothing focused has nothing to announce — and Rerender would
-			// auto-seat a phantom focus at the start node.
-			if (_state.CurKey == null && Screen != null && Screen.StartUnfocused) return;
-			if (!_graph.Rerender()) return;
-			var node = _graph.CurrentNode;
-			if (node == null) return;
-			Speak(ComposeMove(null, node, entry: true));
-			_lastSpokenKey = node.Id;
-			_lastSpokenNode = node;
-		}
-
-
 		// ---- input ----
 
 		public override bool OnInputJustPressed(InputAction action) {
 			// A remembered focus with no render behind it yet (a build that failed at attach): try
 			// again now, so the key acts on the focused node instead of falling through.
 			if (_graph != null && _graph.Current == null && _state.CurKey != null) _graph.Rerender();
+			if (_search.IsSearchActive && !SearchFresh)
+				ClearSearch(announce: false); // the player stopped searching a while ago
 			if (_search.IsSearchActive) {
 				if (_searchFocusId != null && !_searchFocusId.Equals(_graph?.CurrentNode?.Id))
 					ClearSearch(announce: false); // focus moved under us → results are stale
+				else if (action.Key == "ui.secondary") {
+					// Backspace edits the search while it is live, and never right-clicks.
+					SearchBackspace();
+					return true;
+				}
 				else if (action.Key == "ui.home" && _search.ResultCount > 0) {
-					_search.JumpToFirstResult();
+					SearchKeyNow(); _search.JumpToFirstResult();
 					return true;
 				} else if (action.Key == "ui.end" && _search.ResultCount > 0) {
-					_search.JumpToLastResult();
+					SearchKeyNow(); _search.JumpToLastResult();
 					return true;
 				}
 #if DEBUG
@@ -357,7 +408,7 @@ namespace ATSAccessibility.UI {
 				case "ui.details":
 					if (_graph?.CurrentNode == null) return false;
 					if (_graph.CurrentNode.Vtable.OnDetails != null) _graph.Details();
-					else Speak(Loc.T("common.nav.no_details"));
+					else Speak(Loc.T("common.nav.no_details"), interrupt: true);
 					return true;
 				default:
 					return false;
@@ -472,24 +523,17 @@ namespace ATSAccessibility.UI {
 			if (land == null || !_graph.Focus(land.Id)) return true;
 
 			var node = _graph.CurrentNode;
-			PlayHover(node);
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
 			return true;
 		}
 
-		// The landed node's own hover sound, when it declares one.
-		private static void PlayHover(ATSAccessibility.UI.Graph.GraphNode node) {
-			var custom = node?.Vtable?.HoverSound;
-			if (custom != null) { try { custom(); } catch { } }
-		}
-
 		private bool JumpEdge(bool first) {
 			var focusNode = _graph?.CurrentNode;
 			if (focusNode == null) return false;
 
-			// In a tree (adapter or native): first/last sibling at the current depth.
+			// In a tree: first/last sibling at the current depth.
 			if (KeyGraph.InTree(focusNode)) {
 				var sib = _graph.MoveToSiblingEdge(first);
 				if (sib.Moved) AnnounceMove(sib);
@@ -505,22 +549,19 @@ namespace ATSAccessibility.UI {
 		private bool RegionJump(int dir) {
 			var result = _graph.MoveRegion(dir);
 			if (!result.Moved) return true; // no region that way → consume
-			AnnounceMove(result, regionEntry: true);
+			AnnounceMove(result);
 			return true;
 		}
 
 
-		private void AnnounceMove(MoveResult result, bool regionEntry = false) {
+		private void AnnounceMove(MoveResult result) {
 			var node = result.To;
 			if (node == null) return;
-			PlayHover(node);
-			Speak(ComposeMove(result.From, node, entry: false, transitionLabel: result.TransitionLabel, regionEntry: regionEntry), interrupt: true);
+			Speak(ComposeMove(result.From, node, entry: false, transitionLabel: result.TransitionLabel), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
 		}
 
-		// Run the focused node's vtable activation; speak its StateText as immediate feedback when it
-		// declares one, and rebaseline the live watch so the same change isn't spoken twice.
 		// Speak a press's answer, and tell the live watch it was answered: the change was just said.
 		private void Answered(GraphNode node, string text) {
 			Speak(text, interrupt: true);
@@ -528,6 +569,8 @@ namespace ATSAccessibility.UI {
 			if (node != null && !string.IsNullOrEmpty(text)) _live.Answered(node.Id, UnityEngine.Time.unscaledTime);
 		}
 
+		// Run the focused node's vtable activation; speak its StateText as immediate feedback when it
+		// declares one, and rebaseline the live watch so the same change isn't spoken twice.
 		private bool VtableActivate() {
 			var node = _graph.CurrentNode;
 			if (node?.Vtable.OnActivate == null) return false;
@@ -554,14 +597,14 @@ namespace ATSAccessibility.UI {
 			return true;
 		}
 
-		// ---- composition (GraphAnnouncer for lists/trees; ported sheet/table framing for grids) ----
+		// ---- composition (GraphAnnouncer: the path diff, plus the crossed edge's line) ----
 
-		private string ComposeMove(GraphNode from, GraphNode to, bool entry, string transitionLabel = null, bool regionEntry = false) {
+		private string ComposeMove(GraphNode from, GraphNode to, bool entry, string transitionLabel = null) {
 			return GraphAnnouncer.Compose(entry ? null : from, to, transitionLabel);
 		}
 
 
-		// ---- type-ahead search (glue ported from TraditionalNavigator; landing goes via the graph) ----
+		// ---- type-ahead search (keys and speech here, matching in TypeAheadSearch; landing goes via the graph) ----
 
 		private readonly TypeAheadSearch _search = new TypeAheadSearch();
 		private readonly List<GraphNode> _searchNodes = new List<GraphNode>(); // the focused stop's nodes
@@ -625,14 +668,14 @@ namespace ATSAccessibility.UI {
 			if (dir != _searchHeldDir) {
 				_searchHeldDir = dir;
 				_searchRepeatIn = ATSAccessibility.Input.OsKeyboard.InitialDelay;
-				_search.NavigateResults(dir);
+				SearchKeyNow(); _search.NavigateResults(dir);
 				return true;
 			}
 
 			_searchRepeatIn -= UnityEngine.Time.unscaledDeltaTime;
 			if (_searchRepeatIn <= 0f) {
 				_searchRepeatIn = ATSAccessibility.Input.OsKeyboard.RepeatInterval;
-				_search.NavigateResults(dir);
+				SearchKeyNow(); _search.NavigateResults(dir);
 			}
 			return true;
 		}
@@ -658,8 +701,8 @@ namespace ATSAccessibility.UI {
 		// results, Escape clears the search, Space extends it.
 		private bool InjectedSearchKey(InputAction action) {
 			switch (action.Key) {
-				case "ui.up": if (_search.ResultCount > 0) { _search.NavigateResults(-1); return true; } return false;
-				case "ui.down": if (_search.ResultCount > 0) { _search.NavigateResults(1); return true; } return false;
+				case "ui.up": if (_search.ResultCount > 0) { SearchKeyNow(); _search.NavigateResults(-1); return true; } return false;
+				case "ui.down": if (_search.ResultCount > 0) { SearchKeyNow(); _search.NavigateResults(1); return true; } return false;
 				case "ui.back": ClearSearch(announce: true); return true;
 				case "ui.details": if (_search.HasBuffer) { TypeChar(' '); return true; } return false;
 				default: return false;
@@ -668,12 +711,15 @@ namespace ATSAccessibility.UI {
 #endif
 
 		private void TypeChar(char c) {
+			// A search left alone for a while is over: this letter starts a new one.
+			if (_search.HasBuffer && !SearchFresh) ClearSearch(announce: false);
 			// A fresh search remembers the column you're on — every result lands there (row changes,
 			// column doesn't). Captured before the first result moves focus to a primary.
 			if (!_search.HasBuffer)
 				_searchColumn = _graph?.CurrentNode?.Vtable?.Column ?? -1;
 			RebuildSearchScope();
 			if (_searchNodes.Count > 0) {
+				_lastSearchKey = UnityEngine.Time.unscaledTime;
 				_search.AddChar(c);
 				_search.Search(_searchNodes.Count, i => SearchTextOf(_searchNodes[i]), SearchFocusNodeResult);
 			}
@@ -716,7 +762,6 @@ namespace ATSAccessibility.UI {
 			if (index < 0 || index >= _searchNodes.Count) return;
 			if (!_graph.FocusAtColumn(_searchNodes[index].Id, _searchColumn)) return;
 			var node = _graph.CurrentNode;
-			PlayHover(node);
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;

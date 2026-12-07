@@ -297,3 +297,19 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K1 b8ae11e merged (rewards refills no longer say "Map"); T1 check queued.
 - K1 cd11ea2 merged (`Press.Usable`). The settled owners' screens (trader, payments, trade routes, recipes, service buildings, build stop, glade events) were moved onto it here; not heard in the game yet, K1's queued run and the next smoke test cover it.
 - S2 and X1 key change merged (passed by T1); both settled.
+- E2 merged and settled 2026-12-07: encyclopedia, tutorial texts with keyboard hints, intro; the scripted parts of tutorials 1 to 4 and the world tour to the embark screen passed, including the rewards popup in the world tour. Shift+F1 repeats the instruction. No tutorial has been played to its end by keys alone: R3 does that. Every view in `docs/coverage.md` is now covered.
+  - Passed to K3: "Map" before "You Lost" on Skip Tutorial; after "Choose any map tile" the map is not named.
+- Before wave 5 starts: E1 (glade reveal, plurals), M1 (window sounds, question mark), K1 and K3 (small rechecks).
+- K1 cd11ea2 passed by T1; K1 settled (still keeper of the UI core: message it).
+- Wave 5 started 2026-12-07, all on Opus:
+  - R1 Parity review, branch `rewrite-r1`, fixes small gaps itself, full list in `~/ats-rig/parity.md`: `mcp:launch:f436cef25047bda5cce343e73612f4698072c698b35ad4f4c033d8e0c17966f7`.
+  - R2 Rules audit, branch `rewrite-r2`, fixes clear faults itself: `mcp:launch:a755236ca19646f5d3476eae4f23174d00b8b6ab351f96f3c4818e132b9829ab`.
+  - R3 Play-through by T1 with a fresh context: after the smoke test, E1 and M1. Tutorial 1 to its end, a full settlement, the world map and the level-up flow, by keys and speech only.
+  - T1 smoke test of 34c9b2e sent at priority; on a pass, refresh the owner's real copy.
+- R1 parity review done 2026-12-07 (list in `~/ats-rig/parity.md`): about 30 missing facts fixed on `rewrite-r1` 3eaed16, waiting for T1. The owner said yes to all eight proposals; R1 builds them: Alt+D, P, Shift+P (blight, rain engines); Shift+S, V, W, M, O, T jumps; "cannot produce" and "new" on blueprints; trade balance after an amount; building shortcuts from Options on the map; C copies and Ctrl+P pauses the building under the cursor (keys chosen here).
+  - With K1: during type-ahead Backspace must edit the search, never right-click; a letter that matches nothing keeps the word (replaces the earlier decision to keep WOTR's behaviour).
+  - With E1: announce a Forsaken Altar pick; respect blocked glade info; the event jump skips events without a place.
+  - For D1: about 25 tutorial instructions that changed, in the list.
+- Smoke pass 34c9b2e; the owner's real copy refreshed from it (every view covered). T1's notes are complete for a restart. Small, for K1 or the fix round: assigning a worker from the ring says "Empty" before the worker's name. Building shortcuts: R1 has strict limits (no modifiers, only keys the mod does not bind, bare map only), or leaves them out.
+- Owner: building shortcuts from the game's Options are dropped; they stay blocked. R1 told.
+- K1 407ffbe merged (type-ahead: Backspace edits a live search, stale after two seconds, unmatched letters kept aside; R2's audit of the core; worker slot). T1 test queued.

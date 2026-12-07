@@ -157,7 +157,14 @@ namespace ATSAccessibility.Screens {
 			_underFloor.Clear();
 			for (int i = 0; i < _registered.Count; i++) {
 				var s = _registered[i];
-				if (!SafeIsActive(s) || !SafeRead(() => s.Layer, s, "Layer", out int layer)) continue;
+				if (!SafeIsActive(s)) continue;
+				int layer;
+				try {
+					layer = s.Layer;
+				} catch (Exception e) {
+					LogOnce("Screen.Layer threw for '" + s.Key + "': " + e.Message);
+					continue;
+				}
 				if (layer < floor) { _underFloor.Add(s); continue; } // still showing, only standing aside
 				{
 					active.Add(s);
