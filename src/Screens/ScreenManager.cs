@@ -23,6 +23,17 @@ namespace ATSAccessibility.Screens {
 		/// list, the details reader): the player never left the screen, so its name is not repeated.</summary>
 		public static bool ReturningFromChild { get; private set; }
 
+		/// <summary>True while focus is coming back to a screen that stayed on the stack while
+		/// something over it had the focus: a popup or a picker opened from it has closed. The player
+		/// never left the screen, so its name is not said again; the control focus returns to is.</summary>
+		public static bool Regained { get; private set; }
+
+		// The screens that have had the focus since they came onto the stack.
+		private static readonly HashSet<Screen> _hadFocus = new HashSet<Screen>();
+
+		/// <summary>A screen left the stack, or a child screen was removed: next time it is new.</summary>
+		internal static void Forget(Screen screen) => _hadFocus.Remove(screen);
+
 		/// <summary>The focused screen: the deepest active child of the top outer screen (the top itself
 		/// when no child screens are pushed).</summary>
 		public static Screen Current => _stack.Count > 0 ? _stack[_stack.Count - 1].DeepestActiveScreen() : null;
@@ -54,6 +65,12 @@ namespace ATSAccessibility.Screens {
 		/// instead of the mod holding the keyboard over something it cannot read.</summary>
 		public static Func<int> Floor;
 
+		private static int _arrivalFrame = -1;
+
+		/// <summary>A view screen's view has just appeared and the screen counts from next frame
+		/// (the game is still filling the view in). Called from that screen's IsActive.</summary>
+		internal static void NoteArrival() => _arrivalFrame = UnityEngine.Time.frameCount;
+
 		/// <summary>Add a screen to the poll. Call from an area's RegisterScreens. A screen that is only
 		/// ever pushed as a child (<see cref="Screen.PushChild"/>) is not registered.</summary>
 		public static void Register(Screen screen) {
@@ -69,9 +86,22 @@ namespace ATSAccessibility.Screens {
 		public static void Tick() {
 			Safe(UI.Controls.Press.Tick, null, "Press.Tick");         // a held button: fired, or let go
 			Safe(UI.Controls.TextEntry.Tick, null, "TextEntry.Tick"); // typing in a game text field
-			ApplyDiff(Resolve()); // poll the outer (game-driven) screens, push/pop on the persistent stack
-			SyncFocus();          // focus the deepest screen
+			var desired = Resolve(); // poll the outer (game-driven) screens
+			// A view screen is in its frame of waiting (see NoteArrival): the stack and the focus
+			// stay as they were for this frame, and next frame's diff does it all at once.
+			bool held = _arrivalFrame == UnityEngine.Time.frameCount;
+			if (!held) {
+				ApplyDiff(desired); // push/pop on the persistent stack
+				SyncFocus();        // focus the deepest screen
+			}
 			var cur = Current;
+			// In a held frame the focused screen may be one whose view has already gone: it gets no
+			// update, only its removal next frame.
+			if (cur != null && held) {
+				var outer = cur;
+				while (outer.ParentScreen != null) outer = outer.ParentScreen;
+				if (!desired.Contains(outer)) cur = null;
+			}
 			if (cur != null) Safe(() => cur.OnUpdate(), cur, "OnUpdate"); // may push/remove child screens
 			SyncFocus();          // re-sync if OnUpdate (or this frame's input) changed the child tree
 			// Once the focused screen has built its content (some build lazily in OnUpdate),
@@ -169,6 +199,7 @@ namespace ATSAccessibility.Screens {
 		// An outer screen leaving the stack disposes its child subtree (deepest first), then OnPops itself.
 		private static void PopTree(Screen s) {
 			if (s.ActiveChild != null) s.RemoveChild(s.ActiveChild);
+			Forget(s);
 			Safe(() => s.OnPop(), s, "OnPop");
 			// Closing a screen clears its nav state (reopening starts fresh), except screens that opt out.
 			SafeRead(() => s.KeepStateOnPop, s, "KeepStateOnPop", out bool keep);
@@ -186,6 +217,8 @@ namespace ATSAccessibility.Screens {
 			ReturningFromChild = false;
 			for (var s = prev; s != null && cur != null; s = s.OpenedFrom)
 				if (ReferenceEquals(s.OpenedFrom, cur)) { ReturningFromChild = true; break; }
+			// A screen that has had the focus since it came onto the stack is getting it back.
+			Regained = cur != null && !_hadFocus.Add(cur);
 			_focused = cur;
 			if (cur != null) Safe(() => cur.OnFocus(), cur, "OnFocus"); // speaks the screen name
 			// Bind the navigator; EnsureFocus announces the landing once content exists.
@@ -214,6 +247,9 @@ namespace ATSAccessibility.Screens {
 			_focused = null;
 			PreviousFocused = null;
 			ReturningFromChild = false;
+			Regained = false;
+			_arrivalFrame = -1;
+			_hadFocus.Clear();
 			_underFloor.Clear();
 			_logged.Clear();
 			Suspended = null;

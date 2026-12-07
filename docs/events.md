@@ -1,0 +1,90 @@
+# Events and history
+
+What the game does by itself is announced by one dispatcher, with a switch per event, and kept in a history the player can step through. Code: `src/Events/`. Strings: `assets/locale/en/events.json`. Tests: `tests/EventPipelineTests.cs`, `tests/EventHistoryTests.cs`.
+
+## For the player
+
+- An event is spoken queued. It never cuts off what is being said.
+- Events that happen together are said together: identical ones as one line with a count ("Glade revealed x3"), urgent ones first (a villager lost, the hearth out).
+- Wherever the game has its own words, those are spoken: its alerts, its news, its names of seasons, glades, buildings and goods.
+- Nothing is announced in the first two seconds after a settlement loads. The alerts already standing on the HUD at that moment are then said as one line, "Alerts: ...".
+- Each event has a switch under "Game events" in the mod settings (Ctrl+M), grouped by topic. All are on at first except "Villagers arrived" and "Blight cyst spawned".
+
+### The history
+
+Every spoken event is kept, the last 200, each with the place it happened at when it has one. The history starts over with each settlement.
+
+- Alt+Up: the previous event. After new events the first press reads the newest.
+- Alt+Down: the next event.
+- Alt+Left and Alt+Right: the previous and next review buffer. The event history is the only one so far; switching to it says "Events" and its newest line.
+- Alt+Home or Alt+Equals, on the settlement map: move the map cursor to the place of the event the history is on. The scanner's Backspace brings the cursor back. An event with no place says "No location".
+
+The Alt+arrow keys work everywhere, under popups too. A news item or an alert with a longer description has it after the line in the history; it is not spoken when the event happens.
+
+## The events
+
+Settlement, by settings group:
+
+- Time: year changed; season changed (storm included).
+- Villagers: newcomers waiting; villager lost (died, left, exiled, with the game's reason); villagers arrived (off).
+- Orders: order available; completed; failed.
+- Trade: trader arrived (extra traders too); trader departed; port expedition departed.
+- Glades: glade revealed (danger and the glade events in it); glade event resolved; glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
+- Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; sacrifice stopped for lack of the good; production building idle.
+- Threats: hostility level; impatience (each whole point); Sealed Forest plague; blight cyst spawned (off).
+- Progress: reputation; blueprint available; cornerstone available; new good discovered.
+- The game's alerts and news: the two lists on the game's HUD, passed through.
+
+World map: the cycle's calendar changing.
+
+Not events, because a screen says them: game won or lost (the result popup), every popup the game opens by itself.
+
+## Add an event
+
+One call, from your area's `RegisterSettings` (it must run before the saved settings load):
+
+```csharp
+GameEvents.Settlement("trader_departed", "trade", "events.setting.trader_departed", e =>
+	e.On(GameMB.TradeService.OnTraderDepartured, visit =>
+		e.Say(Loc.T("events.trader.departed"), place)));
+```
+
+- The first argument is the event's name. With the group it is the saved settings path, `events.trade.trader_departed.enabled`: do not rename it once released.
+- The group is one of `time`, `villagers`, `orders`, `trade`, `glades`, `buildings`, `threats`, `progress`, `game`, `world`. A new group needs a string `events.group.<name>` in `events.json`: ask E1 or the orchestrator.
+- The third argument is the string key of the switch's name. Put it in your own area's table.
+- The last argument is the hook. It runs each time a settlement has finished loading, so `GameMB` services are there and are this settlement's own. Use `GameEvents.WorldMap(...)` for the world map; its hook runs when the world map has loaded.
+- Optional: `on: false` for an event that is off until the player wants it; `priority` (lower is spoken first among events that happen together; 0 is normal, -10 urgent, 10 and up can wait); `repeatSeconds` (the same text is not said again within that time).
+
+Nothing else is needed: the switch appears in the settings, and the line is queued, collapsed, ordered and kept in the history.
+
+### Inside the hook
+
+`e` is an `EventScope`:
+
+- `e.On(observable, handler)`: subscribe to one of the game's observables. The subscription ends with the settlement and with the module. Never subscribe yourself.
+- `e.Every(seconds, poll)`: look at the game on a timer, for what it has no observable for. Real seconds, running while the game is paused. Remember what you saw in a local variable of the hook, and treat the first look as a baseline.
+- `e.Defer(action)`: run once on the next frame, when the game has finished what it was doing.
+- `e.Say(text, place, detail)`: announce. `text` is already localized: the game's text, or `Loc.T` of your string. `place` is a `Vector2Int` field the history can jump to. `detail` goes to the history only.
+- `e.Keep(...)` keeps a line without speaking it; `e.SayUnkept(text)` speaks without keeping; `e.SayAs(otherEvent, ...)` speaks under another event's switch.
+- `e.Starting` is true in the first two seconds, when `Say` is silent. Pass `evenAtStart: true` only for something the player must hear even then.
+
+### Rules
+
+- Never speak from a hook with `Tts`. `Say` is the only way out, so every event queues and has a switch.
+- Use the game's wording when it has one. The texts of its alerts are in `MB.Settings.monitorsConfig`; `SettlementEvents.GameText(key, args)` fills one in.
+- Do not announce what a screen says. If the game opens a popup, the popup's screen is the announcement.
+- If the game also raises an alert or publishes news for your event, the player would hear it twice. Tell E1, who pairs them in `GameFeeds`:
+  - an alert: the event calls `GameFeeds.Said(itsEvent)` when it speaks and is named in `OwnerOf`; the alert is then left out, or spoken under the event's switch when the event has not spoken (a save loaded in that state);
+  - news the game publishes just before raising the event: the handler takes it with `GameFeeds.TakeNewsOfThisFrame()` and says the game's text itself;
+  - news the game publishes at another moment: `SaidByItsOwnEvent`.
+- A hook that throws while subscribing loses only its own event, and is logged. A handler that throws is logged once.
+- State lives in the hook's local variables, so it starts fresh with each settlement and nothing survives a reload.
+
+## How it works
+
+- `GameEvents`: the registrations and the tick. It follows the game's services object: a new one is a new visit, which disposes the old visit's subscriptions and runs every hook again.
+- `Core/EventPipeline`: no Unity and no game types. Lines wait a quarter of a second from the first one, then identical lines of one event collapse, lines are ordered by priority, repeats inside an event's repeat time are dropped, and each line goes to speech and to the history.
+- `EventSettings`: the "Game events" part of the settings tree.
+- `EventHistoryBuffer`: the history, a `Buffer` of the buffers layer (`src/Buffers`). Other areas can add buffers of their own to `BufferManager.Instance`; the Alt+arrow keys step through all of them.
+- `SettlementEvents`, `GameFeeds`, `WorldEvents`: the registrations.
+- `EventsRegistration`: what `ModuleMain` calls.

@@ -105,6 +105,10 @@ namespace ATSAccessibility.Screens {
 			// new subject: the screen leaves for a frame and comes back, named again, focus at the top.
 			object subject = Subject(view);
 			if (_shownSince < 0 || !ReferenceEquals(view, View) || !ReferenceEquals(subject, _subject)) {
+				// A view that has just appeared holds the stack still for its one frame of waiting:
+				// when the game closes one popup and opens the next in the same call, the screen
+				// under both must not get the focus, and be read, for the frame in between.
+				if (_shownSince < 0) ScreenManager.NoteArrival();
 				View = view;
 				_subject = subject;
 				_shownSince = Time.frameCount;

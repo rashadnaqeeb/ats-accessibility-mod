@@ -291,6 +291,10 @@ namespace ATSAccessibility.UI.Graph
         /// the row-vanish fallback prefers survivors of this group.</summary>
         public string LastLandGroup;
 
+        /// <summary>The focused node's Tab stop: when the node vanishes and no landing group
+        /// applies, the fallback prefers the nearest survivor of this stop.</summary>
+        public object LastStopKey;
+
         /// <summary>Remembered position per Tab-stop: where Tab lands when cycling back into a stop.</summary>
         public readonly Dictionary<object, ControlId> StopMemory = new Dictionary<object, ControlId>();
 

@@ -58,8 +58,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				Cost(model, doc);
 			}
 
-			doc.Line(GameData.Text("GameUI_BuildingPreview_Size", model.size.x, model.size.y));
-			doc.Line(MoveText(model, building));
+			SizeAndMoving(model, building, doc);
 
 			if (building is ProductionBuilding workplace && workplace.Workplaces != null && workplace.Workplaces.Length > 0)
 				doc.Line(Loc.T("tooltips.building.workers", new {
@@ -119,6 +118,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					? Loc.T("tooltips.building.cost_stored", new { good = name, stored })
 					: Loc.T("tooltips.building.cost_short", new { good = name, stored }), good);
 			}
+		}
+
+		/// <summary>The two sentences the encyclopedia ends every building's description with:
+		/// its size and whether it can be moved. Glade events have them too.</summary>
+		internal static void SizeAndMoving(BuildingModel model, Building building, DetailsDoc doc) {
+			doc.Line(GameData.Text("GameUI_BuildingPreview_Size", model.size.x, model.size.y));
+			doc.Line(MoveText(model, building));
 		}
 
 		// The encyclopedia's sentence about moving; in a settlement by the game's own rule, which
@@ -276,6 +282,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					if (upgraded != null && upgraded.IsUpgraded(level, option))
 						name = Loc.T("tooltips.building.perk_bought", new { perk = name });
 					string description = perk.GetDescription(building);
+					// The footnote of the perk's tooltip, joined as the game joins one to a
+					// description where it has a single text for both (RewardPickSlot).
+					string footnote = EffectFacts.Try(perk.GetTooltipFootnote);
+					if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(footnote)))
+						description = string.IsNullOrWhiteSpace(TextUtil.StripRichText(description))
+							? footnote
+							: description + " (" + footnote + ")";
 					if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(description))) doc.Line(name);
 					else doc.Fact(name, description);
 				}

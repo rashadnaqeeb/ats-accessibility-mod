@@ -49,9 +49,11 @@ namespace ATSAccessibility {
 			Screens.Economy.EconomyRegistration.RegisterInput();
 			Screens.WorldMap.WorldMapRegistration.RegisterInput();
 			Map.Scanner.ScannerRegistration.RegisterInput(); // after both maps: it registers through their keys
+			Map.Tools.MapToolsRegistration.RegisterInput();  // after the settlement map, through its keys
 			Screens.Meta.MetaRegistration.RegisterInput();
 			Screens.Guidance.GuidanceRegistration.RegisterInput();
 			Screens.Mod.ModRegistration.RegisterInput();
+			Events.EventsRegistration.RegisterInput();
 
 			// 3. The settings tree, then load the saved values over the defaults.
 			CoreSettings.Register();
@@ -68,9 +70,11 @@ namespace ATSAccessibility {
 			Screens.Economy.EconomyRegistration.RegisterSettings();
 			Screens.WorldMap.WorldMapRegistration.RegisterSettings();
 			Map.Scanner.ScannerRegistration.RegisterSettings();
+			Map.Tools.MapToolsRegistration.RegisterSettings();
 			Screens.Meta.MetaRegistration.RegisterSettings();
 			Screens.Guidance.GuidanceRegistration.RegisterSettings();
 			Screens.Mod.ModRegistration.RegisterSettings();
+			Events.EventsRegistration.RegisterSettings();
 			CoreSettings.RegisterBindings(); // after every area's input, so every action gets a row
 			Settings.ModSettings.Initialize(SettingsDir);
 
@@ -89,9 +93,11 @@ namespace ATSAccessibility {
 			Screens.Economy.EconomyRegistration.RegisterScreens();
 			Screens.WorldMap.WorldMapRegistration.RegisterScreens();
 			Map.Scanner.ScannerRegistration.RegisterScreens();
+			Map.Tools.MapToolsRegistration.RegisterScreens();
 			Screens.Meta.MetaRegistration.RegisterScreens();
 			Screens.Guidance.GuidanceRegistration.RegisterScreens();
 			Screens.Mod.ModRegistration.RegisterScreens();
+			Events.EventsRegistration.Start();
 			Main.Log.Log("ScreenManager: " + ScreenManager.Registered.Count + " screens, "
 				+ InputManager.Actions.Count + " input actions registered.");
 
@@ -132,7 +138,10 @@ namespace ATSAccessibility {
 			Stage("focus", FocusMode.Tick);
 			Stage("input", InputManager.Tick);
 			Stage("screens", ScreenManager.Tick);
+			Stage("map tools", Map.Tools.MapToolsRegistration.Tick); // adopts a placement the game started
 			Stage("typeahead", UI.Navigation.TickTypeahead); // typed letters, after dispatch
+			Stage("mod", Screens.Mod.ModRegistration.Tick);
+			Stage("events", Events.EventsRegistration.Tick);
 			Stage("typed text", TypedText.EndFrame);         // drop characters nothing read this frame
 #if DEBUG
 			Stage("mute", Speech.SpeechManager.MuteWatch);
@@ -164,6 +173,9 @@ namespace ATSAccessibility {
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
 			Step("probe", Dev.Probe.Dispose);
 #endif
+			Step("map tools", Map.Tools.MapToolsRegistration.Dispose);
+			Step("events", Events.EventsRegistration.Dispose);
+			Step("mod menu", Screens.Mod.ModRegistration.Dispose);
 			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
 			Step("screens", ScreenManager.Reset);
 			Step("navigation", UI.Navigation.Reset);
