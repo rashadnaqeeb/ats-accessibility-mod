@@ -1,0 +1,242 @@
+using System;
+using Eremite;
+using Eremite.Buildings;
+using Eremite.MapObjects;
+using Eremite.Services;
+using Eremite.View.HUD.Construction;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace ATSAccessibility.Map.Tools {
+	/// <summary>
+	/// Building on the map: the keys that act on the building under the cursor (move, rotate,
+	/// mirror, destroy, where its entrance is), the way a placement starts, and the watch that
+	/// takes up the game's own construction and moving modes as map modes.
+	///
+	/// These keys have no control to press: on the bare map the game does them with a hotkey over
+	/// the building under the mouse (<c>BuildingsInputController</c>) or with its removal tool.
+	/// Each makes the same checks and the same call as the game's own handler, named at the call.
+	/// </summary>
+	internal static class BuildTools {
+		public const string Move = "settlement.tools.move";
+		public const string Rotate = "settlement.tools.rotate";
+		public const string RotateBack = "settlement.tools.rotateBack";
+		public const string Mirror = "settlement.tools.mirror";
+		public const string Destroy = "settlement.tools.destroy";
+		public const string Entrance = "settlement.tools.entrance";
+
+		public static void RegisterInput() {
+			_panel = null;
+			_refused = false;
+			var keys = SettlementMap.Keys;
+			keys.Register(Move, "maptools.bind.move", MoveHere).AddBinding(Key.M);
+			keys.Register(Rotate, "maptools.bind.rotate", () => RotateHere(clockwise: true)).AddBinding(Key.R);
+			keys.Register(RotateBack, "maptools.bind.rotateBack", () => RotateHere(clockwise: false)).AddBinding(Key.R, shift: true);
+			keys.Register(Mirror, "maptools.bind.mirror", MirrorHere).AddBinding(Key.F);
+			keys.Register(Destroy, "maptools.bind.destroy", DestroyHere).AddBinding(Key.Space, shift: true);
+			keys.Register(Entrance, "maptools.bind.entrance", EntranceHere).AddBinding(Key.E);
+		}
+
+		public static void RegisterScreens() {
+			SettlementMap.SetPlacementStarter(StartPlacing);
+			SettlementMap.Cursor.Moved += tile => (SettlementMap.Modes.Current as GameMode)?.CursorMoved(tile);
+			// Whether the building fits, before everything else the tile says. Under fog too.
+			TileReadout.Add("maptools.placement", TileReadout.Order.Prefix,
+				tile => (SettlementMap.Modes.Current as GameMode)?.TilePrefix(tile), PieceVisibility.Both);
+		}
+
+		// ---- the game's modes, taken up as map modes ----
+
+		private static BuildingsPanel _panel;
+		private static bool _refused; // a mode of ours could not start for the game's mode now on
+
+		/// <summary>The game's build menu, which holds the placement in progress.</summary>
+		public static BuildingsPanel Panel {
+			get {
+				// Nothing in the game holds it, so it is found once per settlement and kept.
+				if (_panel == null && SettlementMap.Loaded) _panel = UnityEngine.Object.FindObjectOfType<BuildingsPanel>();
+				return _panel;
+			}
+		}
+
+		public static void Tick() {
+			if (!SettlementMap.Loaded) {
+				_panel = null;
+				_refused = false;
+				return;
+			}
+			var current = SettlementMap.Modes.Current as GameMode;
+			current?.Watch();
+
+			var game = GameMB.ModeService;
+			bool placing = game.BuildingConstructionMode.Value, moving = game.BuildingMovingMode.Value;
+			if (!placing && !moving) {
+				_refused = false;
+				(SettlementMap.Modes.Current as GameMode)?.EndedByGame();
+				return;
+			}
+			var mode = SettlementMap.Modes.Current;
+			if (placing ? mode is PlacementMode : mode is MoveMode) return;
+			if (_refused) return;
+			try {
+				SettlementMap.Modes.Enter(placing ? (MapMode)new PlacementMode() : new MoveMode());
+			} catch (Exception e) {
+				_refused = true;
+				Main.Log?.Error("[maptools] could not take up the game's " + (placing ? "construction" : "moving") + " mode: " + e);
+			}
+		}
+
+		public static void Dispose() {
+			_panel = null;
+			_refused = false;
+		}
+
+		// ---- starting a placement ----
+
+		// The build menu's way in (SettlementMap.BeginPlacement). What the game's own panels do to
+		// offer a building (a deposit's "build a camp here", a farm's "Farm Field"): raise
+		// BuildingConstructionRequested, which the game's build menu answers by starting its
+		// placement. The watch above then takes it up.
+		private static bool StartPlacing(BuildingModel model) {
+			if (model == null || !SettlementMap.Loaded) return false;
+			string name = model.displayName.Text;
+			if (!GameMB.GameContentService.IsUnlocked(model) && !DebugModes.Construction) {
+				MapToolsRegistration.Say(Loc.T("maptools.place.locked", new { name }));
+				return false;
+			}
+			if (!GameMB.ConstructionService.CanConstruct(model)) {
+				Eremite.MB.SoundsManager.PlayFailedSound();
+				MapToolsRegistration.Say(Loc.T("maptools.place.max", new { name }));
+				return false;
+			}
+			// Before the game makes its building, so that it starts on the cursor's tile.
+			if (!GamePointer.Hold()) return false;
+			GameMB.GameBlackboardService.BuildingConstructionRequested.OnNext(model);
+			Tick();
+			if (SettlementMap.Modes.Current is PlacementMode) return true;
+			GamePointer.Release();
+			return false;
+		}
+
+		// ---- keys on the building under the cursor ----
+
+		private static Building BuildingHere(bool sayNone = true) {
+			var tile = SettlementMap.Cursor.Tile;
+			if (tile == null) return null;
+			var building = tile.Hidden ? null : tile.Building;
+			if (building == null && sayNone) MapToolsRegistration.Say(Loc.T("maptools.building.none"));
+			return building;
+		}
+
+		// M. BuildingsInputController.TryToMove: movable and affordable, else the failed sound;
+		// then a BuildingMover, which pays, lifts the building and enters the game's moving mode.
+		private static void MoveHere() {
+			var building = BuildingHere();
+			if (building == null) return;
+			var construction = GameMB.ConstructionService;
+			if (GameMB.ModeService.BuildingMovingMode.Value) return;
+			if (!construction.CanBeMoved(building)) {
+				Eremite.MB.SoundsManager.PlayFailedSound();
+				MapToolsRegistration.Say(Loc.T("maptools.move.cannot", new { name = building.DisplayName }));
+				return;
+			}
+			if (!construction.CanAffordMove(building)) {
+				Eremite.MB.SoundsManager.PlayFailedSound();
+				MapToolsRegistration.Say(Loc.T("maptools.move.cannotAfford", new { cost = MoveMode.Cost(building) }));
+				return;
+			}
+			if (!GamePointer.Hold()) return;
+			// The copy starts on the cursor, which may be any tile of the building: from its corner.
+			SettlementMap.Cursor.JumpTo(building.Field, announce: false);
+			GamePointer.Sync();
+			new BuildingMover().MoveBuilding(building);
+			Tick();
+			if (!(SettlementMap.Modes.Current is MoveMode)) GamePointer.Release();
+		}
+
+		/// <summary>Turn a building a quarter, with the game's sound. Clockwise is the old mod's
+		/// R; the game's own key turns the other way unless its "reverse rotation" option is on.</summary>
+		public static void RotateOnce(Building building, bool clockwise) {
+			building.Rotate((building.Rotation + (clockwise ? 3 : 1)) % 4);
+			Eremite.MB.SoundsManager.PlaySoundEffect(Eremite.MB.Sounds.BuildingRotated);
+		}
+
+		// R and Shift+R. BuildingsInputController.TryToRotate, for either direction: the game's
+		// own test of the turned footprint, then BuildingMover's rotate in place (off the grid,
+		// turn, back on the grid, with the move events around it).
+		private static void RotateHere(bool clockwise) {
+			var building = BuildingHere();
+			if (building == null) return;
+			int rotation = (building.Rotation + (clockwise ? 3 : 1)) % 4;
+			var construction = GameMB.ConstructionService as ConstructionService;
+			if (construction == null || !building.BuildingModel.canRotate || !construction.CanBeMoved(building)
+				|| !construction.IsGridEmptyToRotate(building, building.Field, rotation, building.IsMirrored)) {
+				Eremite.MB.SoundsManager.PlayFailedSound();
+				MapToolsRegistration.Say(Loc.T("maptools.rotate.cannot"));
+				return;
+			}
+			var mover = new BuildingMover();
+			mover.PrepareForOperationInPlace(building);
+			RotateOnce(building, clockwise);
+			mover.FinishOperationInPlace(building);
+			MapToolsRegistration.Say(Turned(building));
+		}
+
+		// F. BuildingsInputController.TryToMirror.
+		private static void MirrorHere() {
+			var building = BuildingHere();
+			if (building == null) return;
+			var model = building.BuildingModel;
+			if (!model.canRotate || !model.canBeMirrored || !GameMB.ConstructionService.CanBeMirroredInPlace(building)) {
+				Eremite.MB.SoundsManager.PlayFailedSound();
+				MapToolsRegistration.Say(Loc.T("maptools.mirror.cannot"));
+				return;
+			}
+			new BuildingMover().MirrorBuildingInPlace(building);
+			MapToolsRegistration.Say(Turned(building));
+		}
+
+		private static string Turned(Building building)
+			=> Footprint.EntranceSide(building) ?? Loc.T("maptools.rotate.done");
+
+		// E: where the entrance of the building under the cursor is, from the cursor.
+		private static void EntranceHere() {
+			var tile = SettlementMap.Cursor.Tile;
+			if (tile == null) return;
+			var building = tile.Hidden ? null : tile.Building;
+			if (building != null) {
+				MapToolsRegistration.Say(Footprint.Entrance(building, tile.Position));
+				return;
+			}
+			var neighbour = tile.Hidden ? null : Footprint.EnteredFrom(tile.Position);
+			MapToolsRegistration.Say(neighbour != null
+				? Loc.T("maptools.entrance.of", new { name = neighbour.DisplayName })
+				: Loc.T("maptools.building.none"));
+		}
+
+		// Shift+Space: what a click with the game's removal tool does to the thing under it. Each
+		// kind has its own handler, which asks with the game's own confirmation popup (unless the
+		// building needs none), plays the game's sound and refunds as the game does.
+		private static void DestroyHere() {
+			var tile = SettlementMap.Cursor.Tile;
+			if (tile == null) return;
+			if (tile.Hidden || tile.Object == null) {
+				MapToolsRegistration.Say(Loc.T("maptools.destroy.nothing"));
+				return;
+			}
+			switch (tile.Object) {
+				case Building building:
+					if (!building.CanBeDestroyed()) MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name = building.DisplayName }));
+					building.DestroyBuilding(); // plays the failed sound itself when it refuses
+					break;
+				case ResourceDeposit deposit when deposit.State.isAvailable: deposit.RemoveManually(); break;
+				case Lake lake when lake.State.isAvailable: lake.RemoveManually(); break;
+				case Spring spring when spring.State.isAvailable: spring.RemoveManually(); break;
+				case NaturalResource _: MapToolsRegistration.Say(Loc.T("maptools.destroy.trees")); break;
+				default:
+					MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name = TileReadout.ObjectText(tile) }));
+					break;
+			}
+		}
+	}
+}

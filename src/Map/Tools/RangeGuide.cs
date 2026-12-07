@@ -107,7 +107,7 @@ namespace ATSAccessibility.Map.Tools {
 				foreach (var resource in list) {
 					if (resource == null || !GameMB.ResourcesService.InDistance(camp, resource)) continue;
 					float distance = Nearest(camp, resource.Field, resource.Size, out var nearest);
-					groups.Add(resource.Model.displayName.Text, distance, Way(CentreTile(camp), nearest));
+					groups.Add(resource.Model.displayName.Text, distance, WayTo(nearest));
 				}
 			}
 			return groups.Count == 0 ? Loc.T("maptools.range.no_resources") : groups.Text();
@@ -123,7 +123,7 @@ namespace ATSAccessibility.Map.Tools {
 					if (deposit == null || !deposit.IsRecipeGoodEnough(recipe)) continue;
 					if (!GameMB.DepositsService.InDistance(hut, deposit)) continue;
 					float distance = Nearest(hut, deposit.Field, deposit.Size, out var nearest);
-					groups.Add(deposit.Model.displayName.Text, distance, Way(CentreTile(hut), nearest));
+					groups.Add(deposit.Model.displayName.Text, distance, WayTo(nearest));
 				}
 			}
 			return groups.Count == 0 ? Loc.T("maptools.range.no_deposits") : groups.Text();
@@ -139,7 +139,7 @@ namespace ATSAccessibility.Map.Tools {
 					if (lake == null || !lake.IsRecipeGoodEnough(recipe)) continue;
 					if (!GameMB.LakesService.InDistance(hut, lake)) continue;
 					float distance = Nearest(hut, lake.Field, lake.Size, out var nearest);
-					groups.Add(lake.Model.displayName.Text, distance, Way(CentreTile(hut), nearest));
+					groups.Add(lake.Model.displayName.Text, distance, WayTo(nearest));
 				}
 			}
 			return groups.Count == 0 ? Loc.T("maptools.range.no_lakes") : groups.Text();
@@ -245,7 +245,7 @@ namespace ATSAccessibility.Map.Tools {
 			var from = CentreTile(building);
 			foreach (var hearth in GameMB.BuildingsService.Hearths.Values) {
 				if (hearth == null || hearth == building || !hearth.IsFinished() || !hearth.IsInRange(building)) continue;
-				hearths.Add(Loc.T("maptools.range.reach", new { name = hearth.DisplayName, way = Way(from, CentreTile(hearth)) }));
+				hearths.Add(Loc.T("maptools.range.reach", new { name = hearth.DisplayName, way = WayTo(CentreTile(hearth)) }));
 			}
 			return hearths.Count == 0 ? Loc.T("maptools.range.not_in_hearth_range")
 				: Loc.T("maptools.range.connected", new { hearths = string.Join("; ", hearths) });
@@ -288,7 +288,7 @@ namespace ATSAccessibility.Map.Tools {
 			var storage = hasEntrance ? NearestStorage(building) : null;
 			if (storage != null)
 				parts.Add(Loc.T("maptools.range.storage",
-					new { name = storage.DisplayName, way = Way(EntranceTile(building), EntranceTile(storage)) }));
+					new { name = storage.DisplayName, way = WayTo(EntranceTile(storage)) }));
 			else if (preview)
 				parts.Add(Loc.T("maptools.range.no_storage"));
 			return parts.Count == 0 ? Loc.T("maptools.range.no_info") : string.Join(". ", parts);
@@ -341,7 +341,7 @@ namespace ATSAccessibility.Map.Tools {
 					if (!goods[at].Contains(goodName)) goods[at].Add(goodName);
 					if (distance < distances[at]) {
 						distances[at] = distance;
-						ways[at] = Way(from, EntranceTile(owner));
+						ways[at] = WayTo(EntranceTile(owner));
 					}
 				}
 			}
@@ -433,19 +433,9 @@ namespace ATSAccessibility.Map.Tools {
 			return new Vector2Int(Mathf.FloorToInt(entrance.x), Mathf.FloorToInt(entrance.y));
 		}
 
-		// The way from one tile to another: steps east or west, then north or south. "3e, 5n", or
-		// "3 east, 5 north" with long directions. Up the grid (+y) is north.
-		private static string Way(Vector2Int from, Vector2Int to) {
-			int dx = to.x - from.x, dy = to.y - from.y;
-			if (dx == 0 && dy == 0) return Loc.T("maptools.range.here");
-			bool longForm = MapSettings.LongDirections;
-			var parts = new List<string>(2);
-			if (dx > 0) parts.Add(Loc.T(longForm ? "maptools.range.east.long" : "maptools.range.east", new { count = dx }));
-			if (dx < 0) parts.Add(Loc.T(longForm ? "maptools.range.west.long" : "maptools.range.west", new { count = -dx }));
-			if (dy > 0) parts.Add(Loc.T(longForm ? "maptools.range.north.long" : "maptools.range.north", new { count = dy }));
-			if (dy < 0) parts.Add(Loc.T(longForm ? "maptools.range.south.long" : "maptools.range.south", new { count = -dy }));
-			return string.Join(", ", parts);
-		}
+		// The way to a tile, always from the cursor, where the player stands: the same frame of
+		// reference as the scanner's directions. "3e, 5n", or "here".
+		private static string WayTo(Vector2Int to) => Tools.Way.Between(SettlementMap.Cursor.Position, to);
 
 		// Resources in range grouped by name, in the order first met: count and the closest.
 		private sealed class Groups {
@@ -486,7 +476,7 @@ namespace ATSAccessibility.Map.Tools {
 
 			public void Add(Building building, float distance, Vector2Int from)
 				=> _items.Add((distance, Loc.T("maptools.range.reach",
-					new { name = building.DisplayName, way = Way(from, CentreTile(building)) })));
+					new { name = building.DisplayName, way = WayTo(CentreTile(building)) })));
 
 			public string Text(string noneTextKey) {
 				if (_items.Count == 0) return Loc.T(noneTextKey);
