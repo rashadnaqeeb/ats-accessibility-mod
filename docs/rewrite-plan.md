@@ -273,3 +273,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Wave 3 milestone, 2026-12-07: T1 passed the repeat fix at 8785db8 (3 of 3 loads). The owner's real copy refreshed with the Release build of `rewrite` at d2deeac (same code as 8785db8). Then K1 (d0a53ca) and W1 (273e56f) were merged; T1 has K1's run queued.
 - HUD freeze cause, from T1: `HudViews` searches the whole scene once per view class, about 20 searches of 38 ms in one frame. With S3.
 - Orchestrator model switched by the owner to Opus 5.5 on 2026-12-07 evening; commits here now carry its attribution line.
+- W1 c38b766 merged. Open for W1: re-check of the tracked deeds stop (T1 request 5), then settle. The ironman ending's click area is inside the city view: W2's, in the Citadel screen (W2 told).
