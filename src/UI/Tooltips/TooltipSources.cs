@@ -88,6 +88,7 @@ namespace ATSAccessibility.UI.Tooltips {
 
 			// Species and needs.
 			Rest<RacesHUDSlot>(s => s.race);
+			Rest<NewcomersGroupSlot>(s => s.group);
 			Rest<CustomGameRaceSlot>(s => s.model);
 			Rest<NeedSlot>(s => s.need);
 			Rest<NeedPreviewSlot>(s => s.model);
