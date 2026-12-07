@@ -228,7 +228,44 @@ namespace ATSAccessibility.Events {
 				&& news.content.EndsWith(tail, System.StringComparison.Ordinal);
 		}
 
+		// Frames an event has claimed the news of, and the news claimed so far.
+		private static readonly HashSet<int> _claimFrames = new HashSet<int>();
+		private static readonly List<Fresh> _claimed = new List<Fresh>();
+
+		/// <summary>Everything the game publishes in this frame belongs to the line an event is
+		/// building (a glade's reveal: the game's autopause and the rewards granted come in the
+		/// same frame, before or after the event hears of it). News of this frame already waiting
+		/// is taken too. Collect it with <see cref="TakeClaimed"/>.</summary>
+		public static void ClaimThisFrame() {
+			int frame = Time.frameCount;
+			if (!_claimFrames.Add(frame)) return;
+			for (int i = 0; i < _fresh.Count; i++) {
+				if (_fresh[i].Frame != frame) continue;
+				_claimed.Add(_fresh[i]);
+				_fresh.RemoveAt(i--);
+			}
+			if (_pausable != null && _pausableFrame == frame) _pausable = null;
+		}
+
+		/// <summary>The news claimed since the last call: whether the game paused, and the texts of
+		/// the rest, in the order published. Ends the claim.</summary>
+		public static bool TakeClaimed(List<string> texts) {
+			bool paused = false;
+			foreach (var fresh in _claimed) {
+				if (fresh.Pause) paused = true;
+				else if (!texts.Contains(fresh.Text)) texts.Add(fresh.Text);
+			}
+			_claimed.Clear();
+			_claimFrames.Clear();
+			return paused;
+		}
+
+		/// <summary>Wrap a line in the game's autopause notice.</summary>
+		public static string PausedLine(string text) => Paused(text);
+
 		private static void News(EventScope e) {
+			_claimFrames.Clear();
+			_claimed.Clear();
 			_fresh.Clear();
 			_pausable = null;
 			LastNewsFrame = -1;
@@ -246,6 +283,11 @@ namespace ATSAccessibility.Events {
 					if (SaidByItsOwnEvent(news)) continue;
 					int frame = Time.frameCount;
 					var entry = new Fresh { News = news, Frame = frame, Text = news.content, Pause = IsPause(news) };
+					// A frame some event has claimed: its news is part of that event's line.
+					if (_claimFrames.Contains(frame)) {
+						_claimed.Add(entry);
+						continue;
+					}
 					if (entry.Pause) {
 						// One moment, one line: the notice goes around the line that says the moment.
 						if (_pausable != null && _pausableFrame == frame) {

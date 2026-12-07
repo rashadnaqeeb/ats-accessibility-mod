@@ -103,10 +103,10 @@ namespace ATSAccessibility.Events {
 
 		// "3 Beavers, 2 Humans": the game's own singular and plural names.
 		private static string CountByRace(List<Villager> villagers)
-			=> string.Join(", ", villagers.GroupBy(v => v.raceModel).Select(group => Loc.T("events.count_of", new {
-				count = group.Count(),
-				name = group.Count() == 1 ? group.Key.displayName.Text : group.Key.pluralName.Text,
-			})));
+			=> string.Join(", ", villagers.GroupBy(v => v.raceModel).Select(group =>
+				group.Count() == 1
+					? Loc.T("events.count_of", new { count = 1, name = group.Key.displayName.Text })
+					: EventSettings.Counted(group.Count(), group.Key.displayName.Text, group.Key.pluralName.Text)));
 
 		// Where the game itself points for a lost villager: the last workplace. Failing that, where
 		// the villager stood.
@@ -197,18 +197,7 @@ namespace ATSAccessibility.Events {
 		// ---- glades and their events ----
 
 		private static void Glades() {
-			// "Dangerous glade revealed: Fallen Scout". One tree can open several glades at once:
-			// each is its own line, with its own place.
-			GameEvents.Settlement("glade", "glades", "events.setting.glade", e =>
-				e.On(GameMB.GladesService.OnGladeRevealed, glade => {
-					var danger = GameMB.GladesService.GetDangerLevel(glade);
-					string text = danger == DangerLevel.Dangerous || danger == DangerLevel.Forbidden
-						? Loc.T("events.glade.revealed.danger", new { danger = danger.Localize() })
-						: Loc.T("events.glade.revealed");
-					string contents = string.Join(", ", glade.relics.Select(relic => MB.Settings.GetRelic(relic.name).displayName.Text));
-					if (contents.Length > 0) text = WithDetail(text, contents);
-					GameFeeds.MayPause(e.Say(text, GameMB.GladesService.GetCenterField(glade)));
-				}));
+			GladeReveal.Register();
 
 			GameEvents.Settlement("relic_resolved", "glades", "events.setting.relic_resolved", e =>
 				e.On(GameMB.GameBlackboardService.OnRelicResolved, relic =>
@@ -490,11 +479,6 @@ namespace ATSAccessibility.Events {
 					e.Say(MB.Settings.monitorsConfig.seasonRewardsAlert.Text);
 				}), priority: 5);
 
-			GameEvents.Settlement("good_discovered", "progress", "events.setting.good_discovered", e =>
-				e.On(GameMB.GameBlackboardService.OnGoodDiscovered, name => {
-					if (name.IsNone()) return;
-					e.Say(Loc.T("events.good.discovered", new { good = MB.Settings.GetGood(name).displayName.Text }));
-				}), priority: 20);
 		}
 	}
 }

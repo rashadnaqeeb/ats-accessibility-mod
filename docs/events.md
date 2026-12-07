@@ -30,10 +30,10 @@ Settlement, by settings group:
 - Villagers: newcomers waiting; villager lost (died, left, exiled, with the game's reason); villagers arrived (off).
 - Orders: order available; completed; failed.
 - Trade: trader arrived (extra traders too); trader departed; port expedition departed.
-- Glades: glade revealed (danger and the glade events in it); glade event resolved; glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
+- Glades: glade revealed, one line for the glades a tree or an effect opens together: the danger, then what came into view in the game's names, grouped with counts (glade events worst first, buildings, then deposits, ore, springs, ponds, fertile soil, and what the glade granted in the game's own news of it). A second setting under it gives the short line: the danger and the glade events only; glade event resolved; glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
 - Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; sacrifice stopped for lack of the good; production building idle.
 - Threats: hostility level; impatience (each whole point); Sealed Forest plague; blight cyst spawned (off).
-- Progress: reputation; blueprint available; cornerstone available; new good discovered.
+- Progress: reputation; blueprint available; cornerstone available.
 - The game's alerts and news: the two lists on the game's HUD, passed through.
 
 World map: a new cycle; the cycle's calendar changing; after a won Queen's Hand trial, the game's banner telling the player to enter the Citadel. Both say the world map's own cycle line (`WorldReadouts.Cycle()`).
@@ -67,6 +67,9 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - `e.Defer(action)`: run once on the next frame, when the game has finished what it was doing.
 - `e.Say(text, place, detail)`: announce. It answers the line while it waits to be spoken, or null when it was dropped. `text` is already localized: the game's text, or `Loc.T` of your string. `place` is a `Vector2Int` field the history can jump to. `detail` goes to the history only.
 - `e.Keep(...)` keeps a line without speaking it; `e.SayUnkept(text)` speaks without keeping; `e.SayAs(otherEvent, ...)` speaks under another event's switch.
+- Counts of things the game names go through `EventSettings.Counted(count, name, plural)`, so every language's forms are in one place.
+- A further setting of an event, beside its switch: `EventSettings.AddOption(def, setting)`.
+- `GameFeeds.ClaimThisFrame()` makes everything the game publishes in this frame part of your line; `GameFeeds.TakeClaimed(texts)` collects it (see `GladeReveal`).
 - `e.Starting` is true in the first two seconds, when `Say` is silent. Pass `evenAtStart: true` only for something the player must hear even then.
 
 ### Rules

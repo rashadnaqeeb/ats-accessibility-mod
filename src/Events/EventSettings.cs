@@ -38,5 +38,25 @@ namespace ATSAccessibility.Events {
 			group.Add(category);
 			return enabled;
 		}
+
+		/// <summary>Add a further setting of one event, beside its switch. The saved path is
+		/// <c>events.&lt;group&gt;.&lt;event&gt;.&lt;key&gt;</c>.</summary>
+		public static T AddOption<T>(EventDef def, T setting) where T : Setting {
+			var category = ModSettings.GetCategory(RootKey + "." + def.Group + "." + def.Key)
+				?? throw new InvalidOperationException("no such event: " + def.Group + "." + def.Key);
+			category.Add(setting);
+			return setting;
+		}
+
+		/// <summary>A count of things the game names. With the game's own plural ("3 Beavers"),
+		/// the count goes before it; the game has no plural for most of its names, and those are
+		/// "Clay Deposit x3". One alone is its bare name. Every count of things the events name
+		/// goes through here, so a language can be given its own forms in one place.</summary>
+		public static string Counted(int count, string name, string plural = null) {
+			if (count == 1) return name;
+			return string.IsNullOrEmpty(plural)
+				? Loc.T("events.times", new { name, count })
+				: Loc.T("events.count_of", new { count, name = plural });
+		}
 	}
 }

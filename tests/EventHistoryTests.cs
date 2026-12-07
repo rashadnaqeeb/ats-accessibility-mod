@@ -186,6 +186,22 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
+		public void Counts_use_the_games_plural_when_it_has_one_and_one_is_the_bare_name() {
+			Assert.Equal("Clay Deposit", EventSettings.Counted(1, "Clay Deposit"));
+			Assert.Equal("events.times(Clay Deposit 3)", EventSettings.Counted(3, "Clay Deposit"));
+			Assert.Equal("events.count_of(3 Beavers)", EventSettings.Counted(3, "Beaver", "Beavers"));
+		}
+
+		[Fact]
+		public void An_event_can_have_a_further_setting_beside_its_switch() {
+			var def = new EventDef("glade", "glades", "label");
+			EventSettings.Add(def);
+			var contents = EventSettings.AddOption(def, new BoolSetting("contents", "label", true, "label"));
+			ModSettings.Reindex();
+			Assert.Same(contents, ModSettings.GetSetting<BoolSetting>("events.glades.glade.contents"));
+		}
+
+		[Fact]
 		public void The_same_event_twice_is_refused() {
 			EventSettings.Add(new EventDef("season", "time", "label"));
 			Assert.Throws<InvalidOperationException>(() => EventSettings.Add(new EventDef("season", "time", "label")));
