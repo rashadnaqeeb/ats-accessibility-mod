@@ -163,14 +163,25 @@ Facts about the game's controls that decide what works:
 
 To test without a keyboard: Enter on the node, set the field's `text` by eval (the change is echoed), then call `DeactivateInputField()` on it.
 
-## Details
+## Details (Space and F1)
 
-Space or F1 reads the details of the focused node. The slot is `NodeVtable.OnDetails`; K2's `Details` class in `ATSAccessibility.UI.Tooltips` supplies what goes in it.
+This section is K2's, who owns `src/UI/Tooltips`.
 
-- Every one-line control method sets `Details.OfControl(control)`: Space reads the game's own tooltip for that control. You get it without writing anything.
-- When the node stands for a thing the game has a model for, say so: `.WithDetails(Details.Of(slot.good))`, or `Details.Of(() => slot.model)` when the thing can be replaced under the node.
-- Plain text: `.WithDetails(Details.OfText(() => text))`.
-- Never speak details yourself from a key handler. One path for Space everywhere.
+Space or F1 on a node runs its `NodeVtable.OnDetails`. A screen never writes tooltip text and never speaks details itself. It sets the slot from `ATSAccessibility.UI.Tooltips.Details`, usually with `.WithDetails(...)` on the node:
+
+- `Details.Of(model)`: the node shows a thing the game has an object for. Pass the game's own object as is: `GoodModel`, `Good`, `GoodRef`, `GoodsSet`, `BuildingModel`, a live `Building`, `RecipeModel`, `EffectModel`, `RaceModel`, `NeedModel`, `OrderModel`, `OrderState`, `OrderPickState`, `TraderModel`, `TraderVisitState`, `RelicModel`, a live `Relic`, `ModifierModel`, a seasonal effect model, a map object, a villager.
+- `Details.Of(() => slot.model)`: the same when the object under the node can be replaced: it is looked up when the key is pressed.
+- Context wrappers, where the page should show live numbers for a pair: `new PerkDetails(effect, perkState)`, `new BuildingPerkDetails(perk, building)`, `new RaceNeed(race, need)`, `new RaceResolveEffect(race, effect)`, `new OrderObjective(logic, objectiveState)` (namespace `ATSAccessibility.UI.Tooltips.Renderers`).
+- `Details.OfControl(control)`: whatever the game's own tooltip shows for a live control. This is the default every one-line control method sets, so a node built from a game control needs nothing. Override it with `Details.Of(model)` when the screen knows the model: the page is then richer and follows the game live.
+- `Details.OfText(() => text)` or `Details.OfText(() => header, () => body)`: plain text the screen already has.
+
+What the player gets: one plain line is spoken at once. Anything longer opens the details reader, a child screen: Up and Down move through the lines, Space or Enter on a line that names another thing opens that thing's page, Escape goes back one page and finally to the node. The screen does nothing for any of this.
+
+Rules:
+
+- Do not build details text in a screen. If a thing has no renderer, or a page lacks a fact the game shows, ask K2.
+- Do not call `Details.LinesOfControl` or `Details.OpenControl` from a label or on every frame: they may show the game's tooltip for a moment. They belong on a key press. `Details.NameOf(thing)` and `Details.NameOfControl(control)` are cheap and safe in a label; the second names an icon-only button from its tooltip, and the one-line control methods already use it.
+- Opening details answers a key press, so it interrupts speech. Nothing else about details speaks on its own.
 
 ## Escape
 
