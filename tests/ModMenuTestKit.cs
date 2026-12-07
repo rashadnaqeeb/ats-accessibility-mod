@@ -33,7 +33,7 @@ namespace ATSAccessibility {
 namespace ATSAccessibility.Localization {
 	public static class LocalizationManager {
 		public static string TableOf(string key) => null;
-		public static string GetOrDefault(string table, string key, string fallback) => fallback;
+		public static string GetOrDefault(string table, string key, string fallback) => key == "known.key" ? "A known string" : fallback;
 	}
 }
 

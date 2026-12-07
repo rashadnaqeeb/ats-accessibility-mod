@@ -189,6 +189,10 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
+		public void ALabelThatIsAStringKeyIsResolved()
+			=> Assert.Equal("A known string", new StringSetting("state", "known.key") { Hidden = true }.Label);
+
+		[Fact]
 		public void ResetOfSeveralCategoriesSaysWhereEachSettingIs() {
 			_bool.Set(true);
 			var other = new CategorySetting("other", "Other");

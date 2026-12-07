@@ -369,7 +369,7 @@ namespace ATSAccessibility.Speech {
 		// ---- recovery ----
 
 		/// <summary>Panic recovery, bound to a global key: force the default config back to Automatic
-		/// (the screen reader, else the best voice) and re-probe, so a reader started after the game,
+		/// (the screen reader, else the best voice) at full volume and re-probe, so a reader started after the game,
 		/// or a stuck pick, cannot keep the mod silent. With no backend open it tries to open one
 		/// again. Safe to call any time.</summary>
 		public static void ResetToPrism() {
@@ -392,6 +392,9 @@ namespace ATSAccessibility.Speech {
 				Main.Log?.Error("[speech] reset failed: " + e.Message);
 			}
 			Default?.Tree?.Get<StringSetting>("voice")?.Set(""); // automatic; saved
+			// With no screen reader the automatic voice takes the volume: one turned down to nothing must
+			// not keep the mod silent.
+			Default?.Tree?.Get<CategorySetting>("params")?.Get<IntSetting>("volume")?.ResetToDefault();
 			string name = "";
 			try { name = VoiceName(Default); } catch (Exception e) { Main.Log?.Warning("[speech] naming the voice failed: " + e.Message); }
 			if (string.IsNullOrEmpty(name)) name = Loc.T("speech.voice.none");

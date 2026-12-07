@@ -77,7 +77,7 @@ In the mod menu, "Help" shows the same list for the screen the menu was opened f
 
 - Voice: "Speech", "Voice" in the settings. The list has Automatic, then screen readers, SAPI and the other kinds of voice, and the clipboard.
 - Rate, pitch and volume are shown only while the voice in use takes them. A screen reader does not.
-- F9 goes back to Automatic and looks for a screen reader again.
+- F9 goes back to Automatic at full volume (the rate is kept) and looks for a screen reader again.
 - When Loadstar cannot speak, the mod tries plain Prism, then SAPI directly, then the clipboard. The voice list then has Automatic, SAPI and the clipboard.
 - To force one: a file `speech-backend.txt` in the plugin folder with `loadstar`, `prism`, `sapi` or `clipboard`.
 - Debug builds: `SpeechManager.Describe()` tells the backend, the voice and where the last line went, also while muted.
