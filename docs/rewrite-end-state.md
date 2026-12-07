@@ -83,7 +83,7 @@ Recipes are a table. Columns: active, priority, limit, ingredients. Plus and Min
 
 ### World map
 
-Same shape: the hex cursor has the keyboard, Tab enters the HUD (cycle, seals, currencies, tutorials, windows). Hex handling comes from the Civ V mod: six hex keys and its distance and direction phrasing. The arrow keys do not move the hex cursor. Pointy-topped hexes use Q, A, Z, E, D, C; flat-topped use Q, W, E, Z, X, C. The field panel, embark screen, capital and upgrades are ordinary screens.
+Same shape: the hex cursor has the keyboard, Tab enters the HUD (cycle, seals, currencies, tutorials, windows). Hex handling comes from the Civ V mod: six hex keys and its distance and direction phrasing. The arrow keys do not move the hex cursor. This game's hexes are flat-topped on screen (measured), so the keys are Q north-west, W north, E north-east, Z south-west, X south, C south-east. The field panel, embark screen, capital and upgrades are ordinary screens.
 
 ### Coverage
 
