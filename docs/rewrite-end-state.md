@@ -112,7 +112,7 @@ Ctrl+M opens the mod menu: settings, key rebinding, help. Settings start fresh; 
 
 ## Languages
 
-All 10 translations survive. WOTR's JSON tables and named variables replace the .properties files. A script converts each string that is still used, in every language, as its screen is ported. English is the fallback. The string and translation checks are ported too.
+The mod speaks every language the game supports: English and 17 translations (owner's decision). The old mod's 10 survive; Italian, Korean, Japanese, Czech, Ukrainian (`ua`), Hungarian and Turkish are new. WOTR's JSON tables and named variables replace the .properties files. A script converts each string that is still used, in every language, as its screen is ported. English is the fallback. The string and translation checks are ported too.
 
 ## Dev tooling
 
