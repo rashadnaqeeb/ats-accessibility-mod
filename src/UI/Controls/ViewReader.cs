@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using ATSAccessibility.UI.Graph;
 using Eremite;
 using Eremite.View;
+using Eremite.View.HUD;
 using Eremite.View.Popups.Consumption;
 using Eremite.View.UI;
 using TMPro;
@@ -19,6 +20,8 @@ namespace ATSAccessibility.UI.Controls {
 	///
 	/// What it does with what it meets, top to bottom:
 	/// - a control of a kind <see cref="ControlNodes"/> knows becomes that node;
+	/// - a good slot or an effect slot (the game's GoodSlot, EffectSlot) becomes one line, "10
+	///   Planks" or the effect's name and amount, with the thing's details on Space;
 	/// - a text that is the name of a control (inside or beside it) is spoken with the control and
 	///   not again as a line;
 	/// - any other shown, non-empty text becomes a line;
@@ -137,6 +140,13 @@ namespace ATSAccessibility.UI.Controls {
 						handler.Value(component);
 						return true;
 					}
+
+			// The two slots nearly every view shows: a good with its amount, an effect. Each is one
+			// line with the thing's details on Space.
+			var good = Find<GoodSlot>();
+			if (good != null) { _b.Good(good); return true; }
+			var effect = Find<EffectSlot>();
+			if (effect != null) { _b.Effect(effect); return true; }
 
 			// The game's wrappers first: each owns a plain Button that must not be read again.
 			var tab = Find<TabsButton>();

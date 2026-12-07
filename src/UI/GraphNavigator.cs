@@ -294,6 +294,14 @@ namespace ATSAccessibility.UI {
 					if (_graph.CurrentNode.Vtable.OnSecondary != null) {
 						_live.Activated(_graph.CurrentNode.Id, UnityEngine.Time.unscaledTime);
 						_graph.Secondary();
+						// The same immediate feedback as after Enter: the node's line for this action,
+						// or its state line.
+						var after = _graph.CurrentNode?.Vtable;
+						var line = after?.SecondaryText ?? after?.StateText;
+						if (line != null) {
+							Speak(line(), interrupt: true);
+							_live.Rebaseline(); // the change was just spoken synchronously
+						}
 					}
 					return true;
 				case "ui.back":

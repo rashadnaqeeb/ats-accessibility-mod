@@ -2,7 +2,10 @@ using System;
 using System.Collections.Generic;
 using ATSAccessibility.UI.Graph;
 using Eremite;
+using ATSAccessibility.UI.Tooltips;
 using Eremite.View;
+using Eremite.View.HUD;
+using Eremite.View.Popups;
 using Eremite.View.Popups.Consumption;
 using Eremite.View.UI;
 using TMPro;
@@ -97,6 +100,47 @@ namespace ATSAccessibility.UI.Controls {
 
 		public static NodeVtable Tab(this GraphBuilder b, Component button, Func<bool> selected, Func<string> label = null)
 			=> b.Add(button, () => ControlNodes.Tab(button, selected, label));
+
+		/// <summary>A line of text that stands for a game object which is not a control (a slot, a
+		/// row), under that object's identity, so focus follows the object. Skipped while the
+		/// object is hidden or the text empty. Without <paramref name="text"/> it is every shown
+		/// text under the object, joined.</summary>
+		public static NodeVtable Line(this GraphBuilder b, Component owner, Func<string> text = null) {
+			Func<string> said = text ?? (() => Spoken.Texts(owner));
+			var node = GraphNodes.Text(said);
+			if (Shown(owner) && !string.IsNullOrWhiteSpace(said())) b.AddItem(ControlNodes.Id(owner), node);
+			return node;
+		}
+
+		/// <summary>A good slot as a line: "10 Planks", with the good's details on Space.</summary>
+		public static NodeVtable Good(this GraphBuilder b, GoodSlot slot)
+			=> b.Line(slot, () => Spoken.Good(slot)).WithDetails(Details.Of(() => slot.good));
+
+		/// <summary>An effect slot as a line: its name and amount, with the effect's details.</summary>
+		public static NodeVtable Effect(this GraphBuilder b, EffectSlot slot)
+			=> b.Line(slot, () => Spoken.Effect(slot.model)).WithDetails(Details.Of(() => slot.model));
+
+		/// <summary>A view's close button. Most are a cross with no text and no tooltip, which
+		/// nothing would name: those read "Close".</summary>
+		public static NodeVtable Close(this GraphBuilder b, Component button)
+			=> b.Button(button, () => ControlLabels.Of(button) ?? Loc.T("common.action.close"));
+
+		/// <summary>The speech bubble many popups open with (who speaks, their title, what they
+		/// say) as one line. <paramref name="bubble"/> is the object that holds those texts. Some
+		/// popups carry an "Info" icon beside it whose tooltip explains the popup; it is no field
+		/// of theirs, so with <paramref name="popup"/> given it is found by that name and Space on
+		/// the line reads it.</summary>
+		public static NodeVtable Dialogue(this GraphBuilder b, Component bubble, Popup popup = null) {
+			var node = b.Line(bubble);
+			var info = popup != null && popup.content != null ? popup.content.Find("Info") : null;
+			if (info != null) node.WithDetails(Details.OfControl(info));
+			return node;
+		}
+
+		/// <summary>The same for a popup that keeps no reference to its bubble: it is the child of
+		/// the popup's content object with this name (often "Dialogue").</summary>
+		public static NodeVtable Dialogue(this GraphBuilder b, Popup popup, string name)
+			=> b.Dialogue(popup.content != null ? popup.content.Find(name) : null, popup);
 
 		/// <summary>See <see cref="ControlNodes.Choice"/>.</summary>
 		public static NodeVtable Choice(this GraphBuilder b, Component button, Func<bool> selected, Func<string> label = null)
