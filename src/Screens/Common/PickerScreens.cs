@@ -19,16 +19,19 @@ namespace ATSAccessibility.Screens.Common {
 	/// mouse is over, and its own update loop watches the raw mouse button to take the marked one.
 	/// So Enter on a good does the two things the mouse does, through the game's own code: it
 	/// sends the slot the pointer (and takes it away from the others), which marks it, and then
-	/// runs the ring's own click handler, which takes the marked good, refuses a locked one with
-	/// the game's failed sound, and closes the ring. Escape is the ring's own back handler.
+	/// runs the ring's own click handler, which takes the marked good and closes the ring, or
+	/// refuses the locked one (the good already chosen, read as "selected") with the game's
+	/// failed sound. Escape is the ring's own back handler.
 	/// </summary>
 	public sealed class GoodsMenuScreen: TooltipScreen<GoodsMenu> {
 		protected override void Build(GraphBuilder b, GoodsMenu menu) {
 			foreach (var slot in menu.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				var node = GraphNodes.Button(
+				// The one good the ring locks is the one already chosen: it reads as selected, and
+				// picking it again is refused by the game.
+				var node = GraphNodes.ChoiceOption(
 					() => Loc.T("common.pick.good", new { name = slot.Good.DisplayName, need = slot.Good.amount, have = slot.GetAmount() }),
-					() => Pick(menu, slot), () => slot.isAllowed, pressWhenDisabled: true);
+					() => !slot.isAllowed, () => Pick(menu, slot));
 				node.OnDetails = Details.Of(() => slot.Good);
 				b.AddItem(ControlNodes.Id(slot), node);
 			}
