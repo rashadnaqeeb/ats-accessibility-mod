@@ -162,13 +162,21 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			foreach (var shown in panel.slots) {
 				if (!GraphBuilderControls.Shown(shown) || shown.isProduct != products) continue;
 				var slot = shown;
-				b.AddItem(BuildingNodes.Id(panel, (products ? "product:" : "ingredient:") + slot.type),
-					ServiceNodes.Number(() => slot.label.text, () => slot.input.text, slot.input,
-						(sign, large) => Press.Left(sign > 0 ? slot.plusButton : slot.minusButton),
-						// While its switch is off the game draws a blend over the row, which takes the clicks.
-						() => !slot.blend.activeSelf));
+				b.AddItem(BuildingNodes.Id(panel, (products ? "product:" : "ingredient:") + slot.type), Priority(slot));
 			}
 		}
+
+		/// <summary>One kind of building's hauling priority, here and in the options: Left and Right
+		/// press the row's buttons, with Shift ten is written into its field (the game keeps it
+		/// within -99 and 99), Enter types a number.</summary>
+		internal static NodeVtable Priority(HaulersPrioritySlot slot)
+			=> ServiceNodes.Number(() => slot.label.text, () => slot.input.text, slot.input,
+				(sign, large) => {
+					var button = sign > 0 ? slot.plusButton : slot.minusButton;
+					return large ? Press.CanPress(button) && Set.Text(slot.input, (slot.prio + sign * 10).ToString(), commit: false) : Press.Left(button);
+				},
+				// While its switch is off the game draws a blend over the row, which takes the clicks.
+				() => !slot.blend.activeSelf);
 
 		// ---- abilities ----
 

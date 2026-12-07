@@ -188,11 +188,32 @@ namespace ATSAccessibility.Map.Tools {
 					species.Add(race.pluralName.Text);
 				}
 				if (first == null) continue;
-				bool comfort = first.effect is VillagerResolveEffectPerkModel || first.effect is VillagerGrowingResolveEffectPerkModel;
-				string kind = Loc.T(comfort ? "maptools.workers.comfort" : "maptools.workers.efficiency");
 				yield return Loc.T("maptools.workers.specialty",
-					new { specialty, kind, species = string.Join(", ", species) });
+					new { specialty, kind = KindOf(first), species = string.Join(", ", species) });
 			}
+		}
+
+		private static string KindOf(RaceCharacteristicModel characteristic) {
+			bool comfort = characteristic.effect is VillagerResolveEffectPerkModel || characteristic.effect is VillagerGrowingResolveEffectPerkModel;
+			return Loc.T(comfort ? "maptools.workers.comfort" : "maptools.workers.efficiency");
+		}
+
+		/// <summary>What a species is good at in this building: "Woodworking Efficiency", or the
+		/// effect it has as a firekeeper. The game's ring of species shows the first as icons on
+		/// the species and the second as its tooltip. Null when it is no specialist here.</summary>
+		public static string SpecialtyOf(RaceModel race, Building building) {
+			if (building == null || building.BuildingModel.tags == null) return null;
+			var parts = new List<string>();
+			foreach (var tag in building.BuildingModel.tags) {
+				if (tag == null || !building.IsTagActive(tag)) continue;
+				var characteristic = CharacteristicFor(race, tag);
+				if (characteristic == null) continue;
+				if (tag.showTooltip && characteristic.globalEffect != null)
+					parts.Add(TextUtil.StripRichText(characteristic.globalEffect.DisplayName));
+				else if (tag.ShouldBeShown())
+					parts.Add(Loc.T("maptools.workers.specialty_own", new { specialty = tag.displayName.Text, kind = KindOf(characteristic) }));
+			}
+			return parts.Count == 0 ? null : string.Join(", ", parts);
 		}
 
 		// The hearth's worker effect: the characteristic of the first villager at the hearth for

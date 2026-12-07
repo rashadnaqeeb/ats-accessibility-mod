@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using Eremite.Model;
 using Eremite.View.HUD;
 using Eremite.View.Popups.CornerstonesLimitPick;
 
@@ -11,7 +12,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// offer, then Reroll, the extra option, Skip with what skipping pays, the Twitch poll and
 	/// Close.
 	///
-	/// A cornerstone reads as its name and the card's own description; Space gives the effect's
+	/// A cornerstone reads as its name, its rarity and the card's own description; Space gives the effect's
 	/// page. Picking one at the cornerstone limit opens the game's popup for removing one first
 	/// (<see cref="CornerstonesLimitScreen"/>).
 	/// </summary>
@@ -43,8 +44,13 @@ namespace ATSAccessibility.Screens.Choices {
 			b.Close(popup.closeButton);
 		}
 
-		// The card's description, and its marker for a cornerstone that does not last.
+		// The colour of the card's frame.
+		internal static string Rarity(EffectModel model)
+			=> model == null || model.rarity == EffectRarity.None ? null : model.rarity.Localize();
+
+		// The card's rarity and description, and its marker for a cornerstone that does not last.
 		private static string Value(RewardPickSlot slot) => Spoken.Join(new[] {
+			Rarity(slot.model),
 			slot.desc.text,
 			slot.etherealMarker.activeSelf ? Loc.T("choices.cornerstones.ethereal") : null,
 		});
@@ -86,6 +92,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Choice(slot.button, () => popup.currentPerk == slot.state, () => Details.NameOf(slot.state))
 					// The amount written on the cornerstone's icon ("+50%"), where it has one.
 					.WithValue(() => slot.slot.model != null ? slot.slot.model.GetAmountText() : null)
+					.WithValue(() => CornerstonesScreen.Rarity(slot.slot.model))
 					.WithDetails(Details.Of(() => slot.state))
 					// Unmarking speaks too, which the shared node leaves silent.
 					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
