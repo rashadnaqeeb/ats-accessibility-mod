@@ -89,6 +89,11 @@ namespace ATSAccessibility.Screens.Economy {
 			if (Finished(slot))
 				node.PressingOr(() => Find(popup, state)?.collectButton, null,
 					() => Loc.T("economy.routes.collected", new { amount = state.price.amount, currency = NameOf(state.price) }));
+			else {
+				// Enter on a route still on its way: nothing to collect yet, and the line says how long.
+				var line = node.Announcements[0].Text;
+				node.OnActivate = () => Tts.Speak(line(), interrupt: true);
+			}
 			b.AddItem(ControlId.ForObject(state), node);
 		}
 

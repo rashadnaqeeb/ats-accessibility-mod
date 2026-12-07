@@ -142,9 +142,8 @@ namespace ATSAccessibility.Screens.Economy {
 		private static NodeVtable Explain(ConsumptionPopup popup, NodeVtable node, Component button) {
 			var press = node.OnActivate;
 			node.OnActivate = () => {
-				bool blocked = !Press.CanPress(button) && GraphBuilderControls.Shown(popup.lockedText);
-				press();
-				if (blocked) Tts.Speak(popup.lockedText.text, interrupt: true);
+				if (!Press.CanPress(button) && GraphBuilderControls.Shown(popup.lockedText)) Tts.Speak(popup.lockedText.text, interrupt: true);
+				else press();
 			};
 			return node;
 		}

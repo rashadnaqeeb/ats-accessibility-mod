@@ -213,7 +213,8 @@ namespace ATSAccessibility.Screens.Economy {
 			}
 			if (GraphBuilderControls.Shown(panel.inputField))
 				b.AddItem(ControlId.Structural(prefix + "reserve.amount"),
-					ControlNodes.TextField(panel.inputField, label).WithDetails(Details.OfControl(panel)));
+					ControlNodes.TextField(panel.inputField, () => Loc.T("economy.recipes.reserve_amount", new { name = label() }))
+						.WithDetails(Details.OfControl(panel)));
 		}
 
 		// ---- the recipes of a good ----
