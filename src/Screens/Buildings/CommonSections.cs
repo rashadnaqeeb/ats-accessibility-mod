@@ -26,14 +26,14 @@ namespace ATSAccessibility.Screens.Buildings {
 		internal static void Register() {
 			BuildingSections.For<BuildingPanel>((sections, panel) => {
 				sections.Add(BuildingSections.Status, BuildingSections.Order.Status, null, b => Status(b, panel));
-				sections.Add(BuildingSections.Construction, BuildingSections.Order.Construction, "buildings.section.construction", b => Construction(b, panel.constructionPanel));
+				sections.Add(BuildingSections.Construction, BuildingSections.Order.Construction, "buildings.section.construction", b => Construction(b, panel.constructionPanel), panel.constructionPanel);
 				sections.Add(BuildingSections.Workers, BuildingSections.Order.Workers, "buildings.section.workers", b => Workers(b, panel.workersPanel));
 				sections.Add(BuildingSections.Upgrades, BuildingSections.Order.Upgrades, "buildings.section.upgrades", b => Upgrades(b, panel.upgradesPanel));
-				sections.Add(BuildingSections.Effects, BuildingSections.Order.Effects, "buildings.section.effects", b => Effects(b, panel.effectsPanel));
+				sections.Add(BuildingSections.Effects, BuildingSections.Order.Effects, "buildings.section.effects", b => Effects(b, panel.effectsPanel), panel.effectsPanel);
 			});
 			BuildingSections.For<ProductionBuildingPanel>((sections, panel) => {
 				sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => Tabs(b, panel.tabsPanel));
-				sections.Add(BuildingSections.Statistics, BuildingSections.Order.Statistics, "buildings.section.statistics", b => Statistics(b, panel.statsPanel));
+				sections.Add(BuildingSections.Statistics, BuildingSections.Order.Statistics, "buildings.section.statistics", b => Statistics(b, panel.statsPanel), panel.statsPanel);
 			});
 		}
 
@@ -77,7 +77,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					() => Loc.T("buildings.status.pause")).WithDetails(Details.OfControl(sleep.trigger));
 			var move = panel.moveButton;
 			if (move != null)
-				b.Button(move.button, () => Loc.T("buildings.status.move")).WithDetails(Details.OfControl(move.trigger));
+				b.Button(move.button).WithDetails(Details.OfControl(move.trigger));
 			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous"));
 			b.Button(panel.nextButton, () => Loc.T("buildings.status.next"));
 		}

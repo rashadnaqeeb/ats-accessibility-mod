@@ -21,7 +21,6 @@
 	"buildings.status.construction_progress": "under construction, {progress}",
 	"buildings.status.paused": "paused",
 	"buildings.status.pause": "Paused",
-	"buildings.status.move": "Move",
 	"buildings.status.previous": "Previous building",
 	"buildings.status.next": "Next building",
 	"buildings.construction.progress": "Progress",
@@ -45,12 +44,10 @@
 	"buildings.storage.always": "always collected",
 	"buildings.ingredients.return": "Return {goods}",
 	"buildings.rainpunk.engine": "Engine {number}",
-	"buildings.rainpunk.level": "{level} of {max}",
-	"buildings.rainpunk.level_reaching": "{level} of {max}, now at {now}",
 	"buildings.rainpunk.perk": "Level {level}: {name}",
-	"buildings.rainpunk.stop": "Stop engines",
 	"buildings.rainpunk.blight": "Blightrot: {percent}%",
 	"buildings.rods.insert": "Insert fuel rod, {goods}",
 	"buildings.blight.fuel": "{goods} in storage, {cysts} cysts",
-	"buildings.farm.build": "Build {building}"
+	"buildings.farm.build": "Build {building}",
+	"buildings.rainpunk.asked": "set to {level} of {max}"
 }

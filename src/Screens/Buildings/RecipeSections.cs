@@ -30,6 +30,14 @@ namespace ATSAccessibility.Screens.Buildings {
 			foreach (var slot in slots) Recipe(b, slot);
 		}
 
+		/// <summary>The game's recipes box that holds these slots (it carries the header the
+		/// section is named by), for <see cref="SectionList.Add"/>'s last argument.</summary>
+		public static Component PanelOf<T>(IList<T> slots) where T : BaseRecipeSlot {
+			if (slots == null || slots.Count == 0 || slots[0] == null) return null;
+			var list = slots[0].transform.parent;
+			return list != null ? list.parent : null;
+		}
+
 		/// <summary>One recipe with the lines of its slot class.</summary>
 		public static void Recipe(GraphBuilder b, BaseRecipeSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.recipeState == null) return;
@@ -115,7 +123,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			};
 			b.AddItem(BuildingNodes.Id(recipe, "limit"), node);
 
-			if (GraphBuilderControls.Shown(limit.lockButton)) {
+			// The blight post's limit is always the shared one: its lock is shown but dead.
+			if (Press.CanPress(limit.lockButton)) {
 				var own = ControlNodes.Toggle(limit.lockButton, () => limit.IsLimitLocal, () => Loc.T("buildings.recipe.limit.own"));
 				own.OnDetails = Details.OfControl(limit.lockTooltipTrigger);
 				b.AddItem(BuildingNodes.Id(recipe, "limit.own"), own);

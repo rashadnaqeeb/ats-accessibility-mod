@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using ATSAccessibility.UI.Graph;
 using Eremite.Buildings.UI;
+using TMPro;
+using UnityEngine;
 
 namespace ATSAccessibility.Screens.Buildings {
 	/// <summary>
@@ -101,6 +103,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			public string Key;
 			public int Order;
 			public string NameKey;
+			public Component Part;
 			public Action<GraphBuilder> Build;
 		}
 
@@ -110,14 +113,20 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// stable. <paramref name="nameKey"/> is the string spoken when focus enters the section
 		/// ("Workers"); null for none. <paramref name="build"/> declares the section's nodes from
 		/// the live panel, and leaves every row, context and group it opens closed. Adding a key
-		/// that exists replaces that section and keeps its place.</summary>
-		public SectionList Add(string key, int order, string nameKey, Action<GraphBuilder> build) {
+		/// that exists replaces that section.
+		///
+		/// Pass as <paramref name="part"/> the game's sub-panel the section reads, when it has
+		/// one: most carry a header text of the game's own ("Produced Goods", "Fuel Reserves"),
+		/// already in the player's language, and that is then the spoken name instead of
+		/// <paramref name="nameKey"/>.</summary>
+		public SectionList Add(string key, int order, string nameKey, Action<GraphBuilder> build, Component part = null) {
 			if (string.IsNullOrEmpty(key)) throw new ArgumentException("a section needs a key", nameof(key));
 			if (build == null) throw new ArgumentNullException(nameof(build));
 			var section = Find(key);
 			if (section == null) _sections.Add(section = new Section { Key = key });
 			section.Order = order;
 			section.NameKey = nameKey;
+			section.Part = part;
 			section.Build = build;
 			return this;
 		}
@@ -139,6 +148,18 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// <summary>Whether a section with this key has been declared.</summary>
 		public bool Has(string key) => Find(key) != null;
 
+		// The header text the game shows on one of its sub-panels. The prefabs keep it as a child
+		// object named "Header" with no field pointing at it, so it is found by that name.
+		private static string HeaderOf(Component part) {
+			if (part == null) return null;
+			foreach (Transform child in part.transform) {
+				if (child.name != "Header" || !child.gameObject.activeInHierarchy) continue;
+				var text = child.GetComponent<TMP_Text>();
+				if (text != null && !string.IsNullOrWhiteSpace(text.text)) return text.text;
+			}
+			return null;
+		}
+
 		private Section Find(string key) {
 			foreach (var s in _sections)
 				if (s.Key == key) return s;
@@ -158,8 +179,9 @@ namespace ATSAccessibility.Screens.Buildings {
 				string id = panelName + ":" + section.Key;
 				if (BuildingSections.SittingOut(id)) continue;
 				b.BeginStop("buildings:" + section.Key);
-				bool named = section.NameKey != null;
-				if (named) b.PushContext(Loc.T(section.NameKey), null, positions: false);
+				string name = HeaderOf(section.Part) ?? (section.NameKey != null ? Loc.T(section.NameKey) : null);
+				bool named = !string.IsNullOrWhiteSpace(name);
+				if (named) b.PushContext(name, null, positions: false);
 				try {
 					section.Build(b);
 				} catch (Exception e) {

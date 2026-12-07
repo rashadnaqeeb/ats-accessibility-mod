@@ -78,7 +78,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				if (!GraphBuilderControls.Shown(engine)) continue;
 				Engine(b, engine, ++number);
 			}
-			b.Button(rainpunk.stopButton, () => Loc.T("buildings.rainpunk.stop"));
+			b.Button(rainpunk.stopButton);
 			var water = rainpunk.waterSlot;
 			if (water != null)
 				b.Line(water, "water", () => Details.NameOf(water.good)).WithDetails(Details.Of(() => water.good));
@@ -89,14 +89,12 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		private static void Engine(GraphBuilder b, EnginePanel engine, int number) {
 			var gauge = engine.pressureButton;
-			Func<string> name = () => Loc.T("buildings.rainpunk.engine", new { number });
-			// The level asked for; the level the engine has reached follows when it differs.
-			Func<string> value = () => {
-				int asked = Mathf.RoundToInt(engine.RequestedLevel), max = Mathf.RoundToInt(engine.MaxLevel), now = Mathf.FloorToInt(engine.Level);
-				return asked == now
-					? Loc.T("buildings.rainpunk.level", new { level = asked, max })
-					: Loc.T("buildings.rainpunk.level_reaching", new { level = asked, max, now });
-			};
+			// The game's own label carries the engine's name and the level it runs at, "Engine I
+			// (1/3)". The value is the level asked for, which is what the gauge sets.
+			Func<string> name = () => engine.labelText != null && !string.IsNullOrWhiteSpace(engine.labelText.text)
+				? engine.labelText.text
+				: Loc.T("buildings.rainpunk.engine", new { number });
+			Func<string> value = () => Loc.T("buildings.rainpunk.asked", new { level = Mathf.RoundToInt(engine.RequestedLevel), max = Mathf.RoundToInt(engine.MaxLevel) });
 			Action raise = () => { if (!Press.Left(gauge)) ControlNodes.Refuse(); };
 			Action lower = () => { if (!Press.Right(gauge)) ControlNodes.Refuse(); };
 			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(); else lower(); }, () => Press.CanPress(gauge));

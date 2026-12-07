@@ -11,5 +11,4 @@ buildings.recipe.output = util.tile_info.produces goods
 buildings.recipe.limit = nav.prod.search.limit
 buildings.rainpunk.engine = nav.prod.rainpunk.engine_name number
 buildings.rainpunk.perk = overlay.encyclopedia.upgrade.level level name
-buildings.rainpunk.stop = handler.settlement_key.help.stop_engines
 buildings.rainpunk.blight = nav.prod.rainpunk.blightrot percent
