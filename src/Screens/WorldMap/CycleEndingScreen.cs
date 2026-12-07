@@ -1,9 +1,7 @@
 using ATSAccessibility.Map;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
-using Eremite.WorldMap;
 using Eremite.WorldMap.CycleEnd;
-using UnityEngine;
 
 namespace ATSAccessibility.Screens.WorldMap {
 	/// <summary>
@@ -34,20 +32,5 @@ namespace ATSAccessibility.Screens.WorldMap {
 		// the moment this screen goes (src/Events, world map event "new_cycle"), with this area's
 		// string and WorldReadouts.Cycle.
 		// loc-used: worldmap.cycleend.new
-	}
-
-	/// <summary>
-	/// Enter on the capital after a won Queen's Hand trial. The game then puts a click area over
-	/// the citadel on the map (IronmanCitadelHelper) that starts the ending, and a mouse click
-	/// lands on it before it reaches the map's field. Enter sends that same click while the game
-	/// has the area switched on; otherwise the hex is clicked as always and the city opens.
-	/// </summary>
-	internal static class IronmanEnding {
-		public static bool Activate(HexInfo hex) {
-			if (hex == null || !hex.IsCapital) return false;
-			var helper = WorldViews.InScene<IronmanCitadelHelper>();
-			if (helper == null || helper.clickCollider == null || !helper.clickCollider.enabled) return false;
-			return Press.Left(helper);
-		}
 	}
 }
