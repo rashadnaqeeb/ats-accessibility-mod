@@ -8,6 +8,9 @@ namespace ATSAccessibility.UI.Tooltips {
 			new PlainTextRenderer(),
 			new PlainDetailsRenderer(),
 			new GoodRenderer(),
+			new BuildingRenderer(),
+			new RecipeRenderer(),
+			new GoodsSetRenderer(),
 		};
 
 		/// <summary>The renderer for a thing, or null when it is null, destroyed or of a kind
