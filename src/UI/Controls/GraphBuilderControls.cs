@@ -98,6 +98,10 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable Tab(this GraphBuilder b, Component button, Func<bool> selected, Func<string> label = null)
 			=> b.Add(button, () => ControlNodes.Tab(button, selected, label));
 
+		/// <summary>See <see cref="ControlNodes.Choice"/>.</summary>
+		public static NodeVtable Choice(this GraphBuilder b, Component button, Func<bool> selected, Func<string> label = null)
+			=> b.Add(button, () => ControlNodes.Choice(button, selected, label));
+
 		/// <summary>A line of the game's own text, read live. Skipped while hidden or empty.</summary>
 		public static NodeVtable Text(this GraphBuilder b, TMP_Text text) {
 			if (!Shown(text) || string.IsNullOrWhiteSpace(text.text)) return Detached();

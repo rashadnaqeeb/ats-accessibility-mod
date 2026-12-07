@@ -28,6 +28,47 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void NodesSharingOneReferenceKeepTheirOwnFocus()
+        {
+            // A recipe's header, priority and limit lines are all made from the recipe object.
+            var recipe = new object();
+            var state = new GraphState();
+            var g = new KeyGraph(() =>
+            {
+                var b = new GraphBuilder();
+                b.AddItem(ControlId.Referenced(recipe, "recipe:header"), Vt("Planks"));
+                b.AddItem(ControlId.Referenced(recipe, "recipe:priority"), Vt("Priority"));
+                b.AddItem(ControlId.Referenced(recipe, "recipe:limit"), Vt("Limit"));
+                return b.Build();
+            }, state);
+            g.Rerender();
+            Assert.True(g.Focus(ControlId.Structural("recipe:limit")));
+            g.Rerender();
+            g.Rerender();
+            Assert.Equal(ControlId.Structural("recipe:limit"), state.CurKey);
+        }
+
+        [Fact]
+        public void AReferenceStillFollowsAnObjectWhoseKeyChanged()
+        {
+            var row = new object();
+            string key = "row:1";
+            var state = new GraphState();
+            var g = new KeyGraph(() =>
+            {
+                var b = new GraphBuilder();
+                b.AddItem(Id("first"), Vt("First"));
+                b.AddItem(ControlId.Referenced(row, key), Vt("Row"));
+                return b.Build();
+            }, state);
+            g.Rerender();
+            Assert.True(g.Focus(ControlId.Structural("row:1")));
+            key = "row:7"; // the row moved
+            g.Rerender();
+            Assert.Equal(ControlId.Structural("row:7"), state.CurKey);
+        }
+
+        [Fact]
         public void MoveStepsAndStopsAtEdges()
         {
             var state = new GraphState();
