@@ -46,8 +46,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			});
 
 			BuildingSections.For<PoroPanel>((sections, panel) => {
-				sections.Add("happiness", BuildingSections.Order.Recipes, "buildingsservice.section.happiness", b => Happiness(b, panel.happinessPanel), panel.happinessPanel);
-				sections.Add("needs", BuildingSections.Order.Recipes + 20, "buildingsservice.section.needs",
+				sections.Add("happiness", BuildingSections.Order.Recipes + 20, "buildingsservice.section.happiness", b => Happiness(b, panel.happinessPanel), panel.happinessPanel);
+				sections.Add("needs", BuildingSections.Order.Recipes, "buildingsservice.section.needs",
 					b => { foreach (var slot in panel.needsSlots) PoroNeed(b, slot); }, PanelOf(panel.needsSlots));
 				sections.Add("product", BuildingSections.Order.Storage, "buildings.section.storage", b => PoroProduct(b, panel.productPanel), panel.productPanel);
 			});
@@ -55,8 +55,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			BuildingSections.For<FishingHutPanel>((sections, panel) => {
 				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes",
 					b => RecipeSections.Recipes(b, panel.recipesButtons), RecipeSections.PanelOf(panel.recipesButtons));
-				sections.Add("bait", BuildingSections.Order.Recipes + 20, "buildingsservice.section.bait", b => Bait(b, panel.baitPanel), panel.baitPanel);
-				sections.Add("lakes", BuildingSections.Order.Recipes + 40, "buildingsservice.section.lakes", b => Lakes(b, panel.nearbyLakesPanel), panel.nearbyLakesPanel);
+				sections.Add("bait", BuildingSections.Order.Recipes + 40, "buildingsservice.section.bait", b => Bait(b, panel.baitPanel), panel.baitPanel);
+				sections.Add("lakes", BuildingSections.Order.Recipes + 20, "buildingsservice.section.lakes", b => Lakes(b, panel.nearbyLakesPanel), panel.nearbyLakesPanel);
 			});
 		}
 
@@ -65,6 +65,14 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// The box that holds a list of slots (it carries the header the section is named by).
 		private static Component PanelOf<T>(IList<T> slots) where T : Component
 			=> slots == null || slots.Count == 0 ? null : Parent(Parent(slots[0]));
+
+		/// <summary>What the game explains about a part of a panel when the mouse is over its
+		/// background. The prefabs keep it as a child with no field pointing at it, so it is found
+		/// by name. Null when the part has none.</summary>
+		internal static Action Help(Component part) {
+			var trigger = part != null ? part.transform.Find("BG/TooltipTrigger") : null;
+			return trigger != null ? Details.OfControl(trigger) : null;
+		}
 
 		private static string Percent(float value) => MB.TextsService.GetPercentage(value);
 
@@ -150,7 +158,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				bool open = slot.IsConsumptionControlActive();
 				if (!Press.Left(slot.toggleButton) || !open) ControlNodes.Refuse();
 			};
-			head.OnDetails = Details.Of(() => slot.model);
+			head.WithDetails(Details.Of(() => slot.model)).WithRefusal(() => GameData.Text(MB.MetaPerksService.IsConsumptionControlEnabled()
+				? "GameUI_ConsumptionPopupButton_Blocked" : "GameUI_ConsumptionPopupButton_LockedInMeta_Desc"));
 			b.BeginGroup(BuildingNodes.Id(recipe, "service"), head);
 
 			if (slot.model.isGoodConsumed) Good(b, BuildingNodes.Id(recipe, "good"), slot.setSlot,
@@ -183,7 +192,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// An effect the building gives while enough workers are in it.
 		private static void WorkerEffect(GraphBuilder b, InstitutionEffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
-			b.Line(slot, "effect", () => slot.nameText.text)
+			b.Line(slot, "effect", () => Spoken.Effect(slot.model.effect))
 				.WithValue(() => slot.institution != null && slot.institution.CountWorkers() >= slot.model.minWorkers
 					? Loc.T("buildingsservice.effect.active")
 					: Loc.T("buildingsservice.effect.workers", new { workers = slot.model.minWorkers }))
@@ -196,7 +205,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// bars themselves slide to it).
 		private static void Happiness(GraphBuilder b, PoroHappinessPanel panel) {
 			if (!GraphBuilderControls.Shown(panel) || panel.poro == null) return;
-			b.Line(panel, "level", () => BuildingNodes.Fact(Loc.T("buildingsservice.section.happiness"), Percent(panel.poro.state.happiness)));
+			b.Line(panel, "level", () => Percent(panel.poro.state.happiness)).WithDetails(Help(Parent(panel)));
 			foreach (var effect in panel.slots) {
 				if (!GraphBuilderControls.Shown(effect)) continue;
 				var slot = effect;
@@ -213,13 +222,15 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			if (!GraphBuilderControls.Shown(slot) || slot.state == null) return;
 			Func<string> level = () => Percent(slot.state.level);
 			Func<string> goods = () => Spoken.Good(slot.good.current);
+			Func<string> lacking = () => slot.poro.HasEnoughGoodsFor(slot.state, slot.model) ? null : Loc.T("buildings.cost.lacking");
 			b.StartRow();
 			b.Button(slot.button, () => slot.nameText.text)
 				.WithResult(level)
 				.WithValue(level, live: false)
 				.WithValue(() => Loc.T("buildingsservice.poro.feed", new { goods = goods(), percent = Percent(Mathf.Clamp01(slot.state.level + slot.model.needPerServing)) }), live: false)
-				.WithValue(() => slot.poro.HasEnoughGoodsFor(slot.state, slot.model) ? null : Loc.T("buildings.cost.lacking"))
-				.WithDetails(Details.Of(() => slot.good.current));
+				.WithValue(lacking)
+				.WithDetails(Details.Of(() => slot.good.current))
+				.WithRefusal(lacking);
 			if (slot.good.button.enabled)
 				Good(b, ControlNodes.Id(slot.good), slot.good, () => Loc.T("buildingsservice.poro.change")).WithValue(goods);
 			b.EndRow();
@@ -228,7 +239,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void PoroProduct(GraphBuilder b, PoroProductPanel panel) {
 			if (!GraphBuilderControls.Shown(panel)) return;
 			CommonSections.Material(b, panel.good);
-			b.Line(panel, "progress", () => BuildingNodes.Fact(Loc.T("buildings.construction.progress"), panel.barCounter.text));
+			b.Line(panel, "progress", () => BuildingNodes.Fact(Loc.T("buildings.construction.progress"), panel.barCounter.text)).WithDetails(Help(panel));
 			b.Button(panel.button).WithResult(() => BuildingNodes.Fact(Spoken.GoodName(panel.good.good), panel.good.counter.text));
 		}
 
@@ -244,7 +255,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				.WithValue(() => ingredient.missingHighlight.gameObject.activeSelf ? Loc.T("buildings.cost.lacking") : null)
 				.WithDetails(Details.Of(() => ingredient.good));
 			b.Line(bait.productSlot, () => Loc.T("buildings.recipe.output", new { goods = Spoken.Good(bait.productSlot) }))
-				.WithDetails(Details.Of(() => bait.productSlot.good));
+				.WithDetails(Help(bait));
 		}
 
 		// The lakes in reach. Enter moves the camera to one and opens its panel.
@@ -260,7 +271,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 						.WithValue(() => slot.counter.text, live: false)
 						.WithDetails(Details.Of(() => slot.lake)));
 			}
-			if (!any) b.Line(panel, "none", () => Loc.T("common.pick.none"));
+			if (!any) b.Line(panel, "none", () => Loc.T("common.pick.none")).WithDetails(Help(panel));
 		}
 	}
 }

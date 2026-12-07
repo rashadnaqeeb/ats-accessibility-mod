@@ -9,13 +9,16 @@ using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.Buildings.UI;
 using Eremite.Model;
+using Eremite.View.HUD;
+using Eremite.View.UI;
 using TMPro;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.BuildingsService {
 	/// <summary>
-	/// The warehouse panel: the goods, how the list is shown, the haulers' priorities and the
-	/// abilities brought from the world map. The last two are tabs of the main warehouse.
+	/// The warehouse panel, one tab at a time: the goods and how their list is shown, the town's
+	/// statistics, its global effects, the haulers' priorities and the abilities brought from the
+	/// world map (the last two only in the main warehouse).
 	///
 	/// The goods come in the two views the panel has. In both, Enter on a good switches its
 	/// tracking on the HUD. In the list view Right opens the good's minimum; in the grid view
@@ -26,9 +29,15 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
 			sections.Add("goods", BuildingSections.Order.Recipes, "buildingsservice.section.goods", b => Goods(b, panel));
 			sections.Add("view", BuildingSections.Order.Recipes + 20, "buildingsservice.section.view", b => View(b, panel));
-			sections.Add("haulers", BuildingSections.Order.Recipes + 40, "buildingsservice.section.haulers", b => Haulers(b, panel.haulersPrioPanel), panel.haulersPrioPanel);
+			sections.Add("haulers", BuildingSections.Order.Recipes + 40, "buildingsservice.section.haulers", b => Haulers(b, panel.haulersPrioPanel),
+				panel.haulersPrioPanel.transform.Find("BG"));
+			// The panel holds no field for the parts of the tabs below.
+			var town = Shown<TownStatsPanel>(panel);
+			sections.Add("town", BuildingSections.Order.Recipes + 80, "buildings.section.statistics", b => Town(b, town), town);
 			sections.Add("abilities", BuildingSections.Order.Recipes + 60, "buildingsservice.section.abilities", b => Abilities(b, panel));
 		});
+
+		private static T Shown<T>(StoragePanel panel) where T : Component => panel.GetComponentInChildren<T>(false);
 
 		// ---- goods ----
 
@@ -75,9 +84,10 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			b.BeginGroup(BuildingNodes.Id(panel, "good:" + key), Describe(head, () => slot.good));
 
 			Func<string> minimum = () => Loc.T("buildingsservice.goods.minimum");
-			b.AddItem(BuildingNodes.Id(panel, "minimum:" + key), ServiceNodes.Number(minimum, () => slot.inputField.text, slot.inputField,
+			// The tutorial hides both.
+			if (GraphBuilderControls.Shown(slot.inputField)) b.AddItem(BuildingNodes.Id(panel, "minimum:" + key), ServiceNodes.Number(minimum, () => slot.inputField.text, slot.inputField,
 				(sign, large) => Set.Text(slot.inputField, Math.Max(0, slot.GetLimit() + sign * (large ? 10 : 1)).ToString(), commit: false)));
-			b.AddItem(BuildingNodes.Id(panel, "limit:" + key),
+			if (GraphBuilderControls.Shown(slot.limitToggle)) b.AddItem(BuildingNodes.Id(panel, "limit:" + key),
 				ControlNodes.Toggle(slot.limitToggle.button, () => GameMB.StoragePrefsService.IsLimitActive(slot.good.name), () => Loc.T("buildingsservice.goods.keep")));
 			b.EndGroup();
 		}
@@ -90,10 +100,38 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		private static void View(GraphBuilder b, StoragePanel panel) {
 			// The button of the view in use is the one the game greys out.
-			b.Choice(panel.listButton, () => !panel.listButton.interactable, () => Loc.T("buildingsservice.view.list"));
-			b.Choice(panel.gridButton, () => !panel.gridButton.interactable, () => Loc.T("buildingsservice.view.grid"));
-			b.TextField(panel.searchBar.inputField, () => Loc.T("buildingsservice.view.search"));
-			b.Button(panel.searchBar.clearButton, () => Loc.T("buildingsservice.view.clear"));
+			b.Choice(panel.listButton, () => !panel.listButton.interactable);
+			b.Choice(panel.gridButton, () => !panel.gridButton.interactable);
+			Search(b, panel.searchBar.inputField, panel.searchBar.clearButton);
+		}
+
+		private static void Search(GraphBuilder b, TMP_InputField field, Component clear) {
+			b.TextField(field);
+			b.Button(clear, () => Loc.T("buildingsservice.view.clear")).WithResult(() => Loc.T("common.search.cleared"));
+		}
+
+		// ---- town statistics and global effects ----
+
+		// Both tabs are the same list: values under category headings, which are siblings in the
+		// order the game shows them, then a search box.
+		private static void Town(GraphBuilder b, TownStatsPanel town) {
+			if (!GraphBuilderControls.Shown(town)) return;
+			bool open = false;
+			if (town.slots.Count > 0)
+				foreach (Transform child in town.slots[0].transform.parent) {
+					if (!child.gameObject.activeInHierarchy) continue;
+					var category = child.GetComponent<LabelCategory>();
+					if (category != null) {
+						if (open) b.PopContext();
+						b.PushContext(category.text.text, null, positions: false);
+						open = true;
+						continue;
+					}
+					var value = child.GetComponent<LabelValueSlot>();
+					if (value != null) b.Line(value, () => BuildingNodes.Fact(value.label.text, value.value.text));
+				}
+			if (open) b.PopContext();
+			Search(b, town.searchBar.inputField, town.searchBar.clearButton);
 		}
 
 		// ---- haulers ----
@@ -102,7 +140,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// every kind of building.
 		private static void Haulers(GraphBuilder b, HaulersPriorityPanel panel) {
 			if (!GraphBuilderControls.Shown(panel)) return;
-			b.Toggle(panel.haulProductsToggle);
+			b.Toggle(panel.haulProductsToggle).WithDetails(ServiceLayouts.Help(panel));
 			Priorities(b, panel, true);
 			b.Toggle(panel.haulIngredientsToggle);
 			Priorities(b, panel, false);
@@ -121,9 +159,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// ---- abilities ----
 
 		private static void Abilities(GraphBuilder b, StoragePanel panel) {
-			if (panel.tabsPanel.current != panel.cycleAbilitiesTab) return;
-			// The panel holds no field for this part.
-			var abilities = panel.GetComponentInChildren<CycleAbilitiesPanel>(false);
+			var abilities = Shown<CycleAbilitiesPanel>(panel);
 			if (abilities == null) return;
 			foreach (var shown in abilities.slots) {
 				if (!GraphBuilderControls.Shown(shown) || shown.state == null) continue;

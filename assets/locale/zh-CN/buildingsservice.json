@@ -1,0 +1,15 @@
+{
+  "buildingsservice.section.services": "服务",
+  "buildingsservice.section.happiness": "幸福度",
+  "buildingsservice.section.needs": "需求",
+  "buildingsservice.section.bait": "鱼饵",
+  "buildingsservice.section.lakes": "附近池塘",
+  "buildingsservice.section.goods": "物品",
+  "buildingsservice.section.haulers": "搬运工",
+  "buildingsservice.section.abilities": "能力",
+  "buildingsservice.house.locked": "已锁定",
+  "buildingsservice.effect.active": "启用",
+  "buildingsservice.effect.workers": "需要 {workers} 名工人",
+  "buildingsservice.goods.minimum_value": "保留 {amount}",
+  "buildingsservice.goods.tracked": "已追踪"
+}

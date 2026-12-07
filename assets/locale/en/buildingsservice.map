@@ -11,4 +11,3 @@ buildingsservice.effect.active = common.active_lower
 buildingsservice.effect.workers = nav.institution.effect.requires_workers workers
 buildingsservice.goods.minimum_value = nav.storage.reserve_suffix amount
 buildingsservice.goods.tracked = overlay.orders.tracked
-buildingsservice.view.search = handler.settlekey.search
