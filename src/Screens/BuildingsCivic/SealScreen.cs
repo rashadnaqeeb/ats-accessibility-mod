@@ -54,7 +54,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				Effect(b, threat.slot, () => Trim(threat.headerText.text))
 					// Not live: it ticks.
 					.WithValue(() => GraphBuilderControls.Shown(threat.timerText)
-						? Loc.T("buildingscivic.seal.threat_in", new { time = threat.timerText.text }) : null, live: false);
+						? threat.timerText.text : null, live: false);
 
 			b.BeginStop("buttons");
 			b.Close(popup.hideButton);

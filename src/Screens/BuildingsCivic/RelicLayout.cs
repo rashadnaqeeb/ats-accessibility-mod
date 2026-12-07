@@ -49,8 +49,12 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		public static void Register() {
 			BuildingSections.For<RelicPanel>((sections, panel) => {
 				if (panel.current == null) return;
+				sections.Add("relic.state", First - 5, null, b => {
+					// The panel empties when the event is solved; this line says why.
+					if (panel.current.IsInvestigationFinished()) b.Line(panel, "solved", () => Loc.T("buildingscivic.relic.finished"));
+				});
 				sections.Add("relic.threats", First, "buildingscivic.relic.section.threats", b => Threats(b, panel.effects), panel.effects);
-				sections.Add("relic.decision", First + 10, "buildingscivic.relic.section.decision", b => Decision(b, panel), panel.decision);
+				sections.Add("relic.decision", First + 10, "buildingscivic.relic.section.decision", b => Decision(b, panel));
 				sections.Add("relic.requirements", First + 20, "buildingscivic.relic.section.requirements", b => Requirements(b, panel), panel.progress);
 				sections.Add("relic.rewards", First + 30, "buildingscivic.relic.section.rewards", b => Rewards(b, panel), panel.rewards);
 				sections.Add("relic.start", Last, null, b => Buttons(b, panel));
@@ -285,11 +289,20 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var relic = panel.current;
 			// The game writes what is missing on the button itself and explains it in the
 			// button's tooltip; a press it refuses says that explanation.
-			b.Button(panel.startButton, () => panel.startButtonText.text)
-				.WithResult(() => !relic.IsInvestigationStarted() ? panel.GetButtonTooltipDesc()
-					: Loc.T(Instant(relic) ? "buildingscivic.relic.finished" : "buildingscivic.relic.started"))
-				.WithDetails(Details.OfControl(panel.buttonTooltipTrigger));
-			b.HoldButton(panel.cancelButton);
+			//
+			// Start and Cancel take each other's place, so they are one line with one identity:
+			// focus stays on it through the swap and the new name is spoken. The game shows
+			// Cancel a frame after the start; the line is already declared for that frame.
+			NodeVtable node;
+			if (GraphBuilderControls.Shown(panel.startButton))
+				node = ControlNodes.Button(panel.startButton, () => panel.startButtonText.text)
+					.WithResult(() => !relic.IsInvestigationStarted() ? panel.GetButtonTooltipDesc()
+						: Loc.T(Instant(relic) ? "buildingscivic.relic.finished" : "buildingscivic.relic.started"))
+					.WithDetails(Details.OfControl(panel.buttonTooltipTrigger));
+			else if (GraphBuilderControls.Shown(panel.cancelButton) || relic.CanCancel())
+				node = ControlNodes.HoldButton(panel.cancelButton);
+			else return;
+			b.AddItem(BuildingNodes.Id(panel, "action"), node.WithLiveName());
 		}
 
 		// Whether a started event has nothing left to wait for: the game resolves it on its next

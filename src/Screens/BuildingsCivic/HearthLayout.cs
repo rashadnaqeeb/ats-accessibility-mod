@@ -144,8 +144,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 
 		// ---- the hearth's level ----
 
-		// The level reached; every level there is, with what it needs under it; then what the next
-		// one needs, which is all the game's panel shows of that.
+		// The level reached; every level there is, as the panel's row of effect icons shows them;
+		// then what the next one needs.
 		private static void Level(GraphBuilder b, HearthHubPanel hub) {
 			if (!GraphBuilderControls.Shown(hub) || hub.hearth == null) return;
 			b.Text(hub.currentText).WithDetails(Help(hub));
@@ -153,13 +153,10 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			for (int i = 0; i < tiers.Length; i++) {
 				int at = i;
 				var tier = tiers[i];
-				var head = GraphNodes.Group(() => tier.displayName.Text)
-					.WithValue(() => Spoken.Effect(tier.effect), live: false)
+				// The level is named after its effect; Space reads what the effect does.
+				b.Line(tier, "tier", () => tier.displayName.Text)
 					.WithValue(() => TierState(hub.hearth, at))
 					.WithDetails(Details.Of(tier.effect));
-				b.BeginGroup(BuildingNodes.Id(tier, "tier"), head);
-				Requirements(b, hub, tier, "tier:");
-				b.EndGroup();
 			}
 			b.Text(hub.requirmentsText);
 			b.Text(hub.nextLockedText);

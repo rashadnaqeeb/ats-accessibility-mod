@@ -63,7 +63,5 @@
 	"_buildingscivic.seal.ready": "A part that can be delivered now. {action} is the game's own text on its button, such as Deliver.",
 	"buildingscivic.seal.ready": "ready: {action}",
 	"buildingscivic.seal.delivered": "{name} delivered. Reward: {reward}",
-	"buildingscivic.seal.finished": "{name} delivered. Seal completed",
-	"_buildingscivic.seal.threat_in": "Spoken after the name of the seal's next threat. {time} is like 02:30.",
-	"buildingscivic.seal.threat_in": "starts in {time}"
+	"buildingscivic.seal.finished": "{name} delivered. Seal completed"
 }
