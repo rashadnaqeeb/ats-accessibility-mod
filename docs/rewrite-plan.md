@@ -274,3 +274,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - HUD freeze cause, from T1: `HudViews` searches the whole scene once per view class, about 20 searches of 38 ms in one frame. With S3.
 - Orchestrator model switched by the owner to Opus 5.5 on 2026-12-07 evening; commits here now carry its attribution line.
 - W1 c38b766 merged. Open for W1: re-check of the tracked deeds stop (T1 request 5), then settle. The ironman ending's click area is inside the city view: W2's, in the Citadel screen (W2 told).
+- E1 merged at 0a8a376: one line per moment, new-cycle event, Queen's Hand trial banner. T1's retest queued; the banner is in W2's won-trial test. Settle E1 after the retest.
