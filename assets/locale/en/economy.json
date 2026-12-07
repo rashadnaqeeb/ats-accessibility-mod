@@ -1,1 +1,26 @@
-{}
+{
+	"economy.building.move": "Move building",
+	"economy.trader.title": "Trader",
+	"economy.trader.leaves": "Leaves in {time}",
+	"economy.trader.assault": "Assault",
+	"economy.trader.perks": "Perks",
+	"economy.trader.sold": "sold",
+	"economy.trader.discount": "discount {percent}",
+	"economy.trader.cant_afford": "Not enough amber",
+	"economy.trader.force": "Call the trader now",
+	"economy.trader.force_price": "{price} {currency}",
+	"economy.trade.village.stock": "Your goods",
+	"economy.trade.village.offer": "Your offer",
+	"economy.trade.trader.stock": "Trader's goods",
+	"economy.trade.trader.offer": "You take",
+	"economy.trade.total": "Total {value}",
+	"economy.trade.none": "Nothing",
+	"economy.trade.each": "{price} each",
+	"economy.trade.offered_all": "{name}, all {amount} offered",
+	"economy.trade.taken_back": "{name}, {amount} taken back",
+	"economy.trade.balance": "You offer {offer}, you take {asked}, {state}",
+	"economy.trade.too_low": "offer too low",
+	"economy.trade.nothing_taken": "nothing taken from the trader",
+	"economy.trade.accepted": "trader accepts",
+	"economy.trade.done": "Trade completed"
+}
