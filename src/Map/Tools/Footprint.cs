@@ -159,22 +159,28 @@ namespace ATSAccessibility.Map.Tools {
 			side = null;
 			// The game's own test for drawing the entrance marker.
 			if (building == null || !building.ShouldShowEntrance || building.entrance == null) return false;
+			// The entrance marker is a point inside the building, on the tile behind the door, and
+			// its forward axis points into the building (measured in the game: rotation 0 south,
+			// 1 east, 2 north, 3 west). TransformVector, not the transform's rotation, so that a
+			// mirrored building (a negative scale above the marker) still answers truly.
+			Vector3 inward = building.entrance.TransformVector(Vector3.forward);
+			Vector2Int step;
+			if (Mathf.Abs(inward.z) >= Mathf.Abs(inward.x)) {
+				if (inward.z > 0f) { side = "s"; step = Vector2Int.down; } else { side = "n"; step = Vector2Int.up; }
+			} else {
+				if (inward.x > 0f) { side = "w"; step = Vector2Int.left; } else { side = "e"; step = Vector2Int.right; }
+			}
 			Vector3 at = building.Entrance;
 			var origin = building.Field;
 			var size = building.Size;
-			float x = at.x, y = at.z;
-			float west = x - origin.x, east = origin.x + size.x - x;
-			float south = y - origin.y, north = origin.y + size.y - y;
-			int tx = Mathf.FloorToInt(x), ty = Mathf.FloorToInt(y);
-			// The entrance marker sits on the building's edge or just outside it. Outside: that tile
-			// is the one. On or inside the edge: the tile across the nearest edge.
-			float least = Mathf.Min(Mathf.Min(west, east), Mathf.Min(south, north));
-			if (least == south) { side = "s"; tile = new Vector2Int(Mathf.Clamp(tx, origin.x, origin.x + size.x - 1), Mathf.Min(ty, origin.y - 1)); }
-			else if (least == north) { side = "n"; tile = new Vector2Int(Mathf.Clamp(tx, origin.x, origin.x + size.x - 1), Mathf.Max(ty, origin.y + size.y)); }
-			else if (least == west) { side = "w"; tile = new Vector2Int(Mathf.Min(tx, origin.x - 1), Mathf.Clamp(ty, origin.y, origin.y + size.y - 1)); }
-			else { side = "e"; tile = new Vector2Int(Mathf.Max(tx, origin.x + size.x), Mathf.Clamp(ty, origin.y, origin.y + size.y - 1)); }
+			tile = new Vector2Int(Mathf.FloorToInt(at.x), Mathf.FloorToInt(at.z));
+			// Out through the door to the first tile that is not the building's own.
+			for (int i = 0; i < size.x + size.y && Inside(tile, origin, size); i++) tile += step;
 			return true;
 		}
+
+		private static bool Inside(Vector2Int tile, Vector2Int origin, Vector2Int size)
+			=> tile.x >= origin.x && tile.x < origin.x + size.x && tile.y >= origin.y && tile.y < origin.y + size.y;
 
 		/// <summary>Where the entrance is, from a tile: "Entrance 1e, 2s, faces south".</summary>
 		public static string Entrance(Building building, Vector2Int from) {

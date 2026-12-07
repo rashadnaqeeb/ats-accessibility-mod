@@ -9,6 +9,7 @@ namespace ATSAccessibility.Map.Tools {
 	internal static class MapToolsRegistration {
 		public static void RegisterInput() {
 			GamePointer.Reset();
+			HeldModifiers.Reset();
 			ModeKeys.RegisterInput();
 			BuildTools.RegisterInput();
 			TreeMarking.RegisterInput();
@@ -32,6 +33,7 @@ namespace ATSAccessibility.Map.Tools {
 		public static void Dispose() {
 			BuildTools.Dispose();
 			GamePointer.Dispose();
+			HeldModifiers.Dispose();
 			Bookmarks.Reset();
 			WorkerKeys.Reset();
 		}

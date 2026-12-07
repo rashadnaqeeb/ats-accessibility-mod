@@ -250,7 +250,10 @@ namespace ATSAccessibility.Map.Tools {
 					// What a click needs before the removal tool acts on it (GameInputService.PickTarget).
 					if (!building.CanBePicked()) { UI.Controls.ControlNodes.Refuse(); return; }
 					if (!building.CanBeDestroyed()) MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name }));
-					building.DestroyBuilding(); // plays the failed sound itself when it refuses
+					// The key is Shift+Space, and the game skips its "Are you sure?" popup while its
+					// "more" modifier (Shift) is held: the question is asked whatever the key.
+					// DestroyBuilding plays the failed sound itself when it refuses.
+					if (!HeldModifiers.WithoutMore(building.DestroyBuilding)) { UI.Controls.ControlNodes.Refuse(); return; }
 					// A building that needs no confirmation is gone already: say so. Otherwise the
 					// game's popup is up and speaks for itself.
 					if (building.IsRemoved.Value) MapToolsRegistration.Say(Loc.T("maptools.destroy.removed", new { name }));

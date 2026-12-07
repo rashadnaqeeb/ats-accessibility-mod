@@ -246,7 +246,9 @@ namespace ATSAccessibility.Map.Tools {
 
 		protected override void Left(MapModeEnd end) {
 			if (end == MapModeEnd.Cancelled) {
-				MapToolsRegistration.Say(Loc.T("maptools.place.cancelled"));
+				// Escape after something was placed ends the placing; only with nothing placed is
+				// it a cancellation.
+				MapToolsRegistration.Say(Loc.T(_placed ? "maptools.place.ended" : "maptools.place.cancelled"));
 				return;
 			}
 			if (end == MapModeEnd.Replaced || _expected) return;

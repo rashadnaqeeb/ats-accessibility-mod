@@ -208,8 +208,8 @@ namespace ATSAccessibility.Map.Tools {
 					else continue;
 					name = TextUtil.StripRichText(name);
 					description = TextUtil.StripRichText(description);
-					if (string.IsNullOrEmpty(description)) return name;
-					return string.IsNullOrEmpty(name) ? description : name + ", " + description;
+					// The name alone: this is a summary, and the effect's text runs to sentences.
+					return string.IsNullOrEmpty(name) ? description : name;
 				}
 				return null;
 			}
