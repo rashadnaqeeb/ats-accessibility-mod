@@ -1,7 +1,11 @@
 namespace ATSAccessibility.Screens.BuildingsService {
-	/// <summary>Building panels for service, production and gathering buildings.</summary>
+	/// <summary>The panels of the warehouse, shrines, service buildings, houses, the poro, the
+	/// hydrant and the fishing hut. They add sections to the one building screen.</summary>
 	internal static class BuildingsServiceRegistration {
-		public static void RegisterScreens() { }
+		public static void RegisterScreens() {
+			ServiceLayouts.Register();
+			StorageLayout.Register();
+		}
 		public static void RegisterInput() { }
 		public static void RegisterSettings() { }
 	}

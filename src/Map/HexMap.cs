@@ -27,7 +27,7 @@ namespace ATSAccessibility.Map {
 		internal static readonly CameraFollow Camera = new CameraFollow(planeXZ: false);
 
 		/// <summary>The world map screen, once registered.</summary>
-		public static Screens.Screen Screen { get; internal set; }
+		public static MapScreen Screen { get; internal set; }
 
 		/// <summary>True while the world map is loaded and its fields exist.</summary>
 		public static bool Loaded {
@@ -40,9 +40,7 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>True while the map has the keyboard: the world map screen is the focused screen
 		/// and nothing in its HUD is focused.</summary>
-		public static bool HasKeyboard
-			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus
-				&& !MB.PopupsService.AnyPopupActive();
+		public static bool HasKeyboard => Screen != null && Screen.MapHasKeyboard;
 
 		// ---- Enter on a hex ----
 
