@@ -1,0 +1,22 @@
+{
+  "buildingsservice.section.bait": "미끼",
+  "buildingsservice.section.view": "보기",
+  "buildingsservice.house.empty": "빈자리",
+  "buildingsservice.house.locked": "잠김",
+  "buildingsservice.service.free": "물품 소비 없음",
+  "buildingsservice.service.no_species": "없음",
+  "buildingsservice.ponds.none": "없음",
+  "buildingsservice.service.species": "원하는 종족: {species}",
+  "buildingsservice.effect.active": "적용 중",
+  "buildingsservice.effect.workers": "필요한 일꾼: {workers}",
+  "buildingsservice.poro.effect": "{percent}부터",
+  "buildingsservice.poro.feed": "{goods} 주면 {percent}",
+  "buildingsservice.poro.change": "물품 변경",
+  "buildingsservice.bait.mode": "미끼 모드",
+  "buildingsservice.goods.minimum_value": "최소 보유량 {amount}",
+  "buildingsservice.goods.keep": "최소 보유량 사용",
+  "buildingsservice.goods.tracked": "추적 중",
+  "buildingsservice.view.clear": "검색 지우기",
+  "buildingsservice.effect.inactive": "적용 안 됨",
+  "buildingsservice.shrine.used": "총사용 횟수: {count}"
+}
