@@ -43,6 +43,10 @@ namespace ATSAccessibility.UI {
 		/// <summary>Move focus to the first node of a Tab-stop (graph-native screens).</summary>
 		public static void FocusStop(object stopKey) => Active?.FocusStop(stopKey);
 
+		/// <summary>Whether Backspace, held, repeats on the focused node: true where it deletes typed
+		/// text (<see cref="UI.Graph.NodeVtable.SecondaryRepeats"/>), never for a right click.</summary>
+		public static bool SecondaryRepeats => Active != null && Active.SecondaryRepeats;
+
 		/// <summary>The Tab-stop the focused node belongs to, or null.</summary>
 		public static object FocusedStopKey => Active?.FocusedStopKey;
 	}
