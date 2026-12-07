@@ -188,10 +188,11 @@ namespace ATSAccessibility.Screens.Common {
 		protected override Component CloseControl(GoodSlider view) => view.cancelButton;
 
 		protected override void Build(GraphBuilder b, GoodSlider view) {
+			System.Func<string> amountNow = () => Loc.T("common.amount.of", new { amount = view.currentAmount, max = Mathf.RoundToInt(view.slider.maxValue) });
 			b.Text(view.labelText);
 			b.Add(view.slider, () => {
 				var node = GraphNodes.Slider(() => ControlLabels.RowLabel(view.slider) ?? Loc.T("common.amount.label"),
-					() => Loc.T("common.amount.of", new { amount = view.currentAmount, max = Mathf.RoundToInt(view.slider.maxValue) }),
+					amountNow,
 					(sign, large) => {
 						int step = large ? Mathf.Max(1, Mathf.RoundToInt(view.slider.maxValue / 10f)) : 1;
 						if (!Set.Slider(view.slider, view.currentAmount + sign * step)) ControlNodes.Refuse();
@@ -204,9 +205,10 @@ namespace ATSAccessibility.Screens.Common {
 			// The step buttons are pictures of their own number.
 			foreach (var step in view.amountButtons) {
 				int amount = step.amount;
-				b.Button(step, () => amount > 0 ? "+" + amount : amount.ToString());
+				// Pressing one says what the amount is now (a refused press has already said so).
+				b.Button(step, () => amount > 0 ? "+" + amount : amount.ToString()).StateText = amountNow;
 			}
-			b.Button(view.autoButton);
+			b.Button(view.autoButton).StateText = amountNow;
 			b.Button(view.confirmButton);
 			b.Button(view.cancelButton, () => Loc.T("common.amount.cancel"));
 		}
