@@ -270,3 +270,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - S6 merged and settled 2026-12-07: glade events (eight read; one decided, staffed, cancelled, completed, collected), hearth, port, seal; passed by T1. Not tested: its last one-line fix, an event with a single reward set, the seal in a real sealed forest.
   - Sent to K1: `LiveWatch` takes a silent new baseline when a node keeps its id but its number of parts changes; the goods ring says "selected" for every locked good.
 - The settlement side is complete. Wave 3 milestone: T1 smoke test of merged `rewrite` at priority, then refresh the owner's real copy and tell them what changed in the keys.
+- K1 d0a53ca is ready (LiveWatch re-reads a node whose number of parts changed; goods ring "selected" only for the slot's own good; focus returning to a control reads that control alone). Held: merge it after the smoke test of ede41fe has passed and the owner's copy is refreshed from ede41fe.
