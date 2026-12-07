@@ -10,6 +10,7 @@
     "other": "{count} hvězd"
   },
   "tooltips.amount_of": "{name} {amount}",
+  "tooltips.villagers_of": "{species} {count}",
   "tooltips.category": "Kategorie",
   "tooltips.stored": "Na skladě",
   "tooltips.good.sell_value": "Prodejní cena: {currency} {value}",
@@ -62,7 +63,11 @@
   "tooltips.recipe.harvest_time": "Doba sklizně",
   "tooltips.recipe.extra": "Navíc: {good}, šance {chance}",
   "tooltips.recipe.in_building": "Budova: {building}",
-  "tooltips.effect.stacks": "{name}, {stacks} krát",
+  "tooltips.effect.stacks": {
+    "one": "{name}, {stacks} krát",
+    "few": "{name}, {stacks} krát",
+    "other": "{name}, {stacks} krát"
+  },
   "tooltips.effect.concerns": "Týká se",
   "tooltips.effect.includes": "Zahrnuje",
   "tooltips.modifier.reward": "Odměna",
@@ -88,7 +93,7 @@
   "tooltips.trader.perk_sold": "{name}, prodáno",
   "tooltips.trader.can_assault": "Lze přepadnout",
   "tooltips.trader.cannot_assault": "Nelze přepadnout",
-  "tooltips.danger": "Hrozba",
+  "tooltips.danger": "Úroveň hrozby",
   "tooltips.relic.after": "Po {time}: {effect}",
   "tooltips.relic.next": "Za {time}: {effect}",
   "tooltips.relic.repeats": "Poslední hrozba se opakuje",
@@ -112,7 +117,7 @@
   "tooltips.mapobject.extra": "{good}, šance {chance}",
   "tooltips.mapobject.no_blueprint": "{building} (chybí nákres)",
   "tooltips.glade.name": "Háj",
-  "tooltips.glade.danger_unknown": "Neznámá hrozba",
+  "tooltips.glade.danger_unknown": "Úroveň hrozby neznámá",
   "tooltips.glade.unknown": "Neznámý obsah",
   "tooltips.glade.deposit": "{name}, {charges}",
   "tooltips.glade.times": {

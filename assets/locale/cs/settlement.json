@@ -57,7 +57,7 @@
     "other": "{name}, {count} krát"
   },
   "settlement.species.all": "Všechny druhy",
-  "settlement.species.col.target": "Směřuje k",
+  "settlement.species.col.target": "Míří na",
   "settlement.species.col.threshold": "Práh reputace",
   "settlement.species.col.housing": "Volné bydlení",
   "settlement.species.row": "odhodlání {resolve}, vesničané {population}, volní {free}",
@@ -79,7 +79,7 @@
   "settlement.readout.orders.none": "Žádné sledované zakázky",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, odhodlání {resolve}",
-  "settlement.readout.species.target": "směřuje k {target}",
+  "settlement.readout.species.target": "míří na {target}",
   "settlement.time.minutes": {
     "one": "{count} minuta",
     "few": "{count} minuty",

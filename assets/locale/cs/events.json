@@ -38,7 +38,11 @@
   "events.setting.new_cycle": "Nový cyklus",
   "events.setting.world_calendar": "Změna kalendáře cyklu",
   "events.setting.trial_complete": "Dokončení zkoušky královnina poručníka",
-  "events.repeated": "{text}, {count} krát",
+  "events.repeated": {
+    "one": "{text}, {count} krát",
+    "few": "{text}, {count} krát",
+    "other": "{text}, {count} krát"
+  },
   "events.with_detail": "{text}: {detail}",
   "events.count_of": "{name} {count}",
   "events.list_after": "{text}, {list}",
@@ -49,10 +53,22 @@
   "events.trader.departed": "Obchodník odjel",
   "events.expedition.departed": "Výprava vyrazila",
   "events.glade.revealed": "Objeven háj",
+  "events.glade.revealed.dangerous": "Objeven nebezpečný háj",
+  "events.glade.revealed.forbidden": "Objeven zapovězený háj",
   "events.glades.revealed": {
     "one": "Objeven {count} háj",
     "few": "Objeveny {count} háje",
     "other": "Objeveno {count} hájů"
+  },
+  "events.glades.dangerous": {
+    "one": "{count} nebezpečný",
+    "few": "{count} nebezpečné",
+    "other": "{count} nebezpečných"
+  },
+  "events.glades.forbidden": {
+    "one": "{count} zapovězený",
+    "few": "{count} zapovězené",
+    "other": "{count} zapovězených"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "{relic}: vyřešeno",

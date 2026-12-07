@@ -108,7 +108,6 @@
   "0da7bcda04856a85": "{prompt} Press the new key, or {escape} to cancel",
   "0dc2f8ac353bfb90": "New cycle",
   "0dd0a5ceb7714c92": "@GameUI_NoWorkersIconTooltip_Header No workers",
-  "0e29c594946ce78b": "{text} x{count}",
   "0e37c2f7b2919e31": "0 (default)",
   "0e3807e347fb74c9": "{points} of {next}",
   "0e66373f45dcf3dd": "Label",
@@ -607,6 +606,7 @@
     "one": "{count} Giant Proto Fungus",
     "other": "{count} Giant Proto Fungi"
   },
+  "4560f0de210e05ac": "@GameUI_BuildingPanel_StorageHeader Produced Goods",
   "458de44c1ec663d2": {
     "one": "{count} Haunted Druid's Hut",
     "other": "{count} Haunted Druid's Huts"
@@ -727,7 +727,6 @@
     "one": "{count} Haunted Frog House",
     "other": "{count} Haunted Frog Houses"
   },
-  "509ffa4256b7e44c": "{minutes} min {seconds} sec ago",
   "50dbde6ea784d808": "Numpad Divide",
   "50df3e1c710f885f": "Order failed",
   "50e721e49c013f00": "w",
@@ -757,7 +756,6 @@
     "other": "{count} Large Destroyed Caravans"
   },
   "529aacfdfd2b17bf": "{count} selected",
-  "52ca766d0765f2ed": "times {count}",
   "52dc540550435538": "Blueprints unlocked",
   "530690114b41bdf1": "favored",
   "537b79e97710abea": "Caret",
@@ -810,7 +808,6 @@
   "58eb9032e3bb83f0": "Left",
   "58edd73d84a5fe31": "Scanner: details of entry",
   "5918a52c57299daa": "Current level",
-  "5a0d9752dcc98ad1": "{minutes} min ago",
   "5a34eb932c795d45": "Cannot unpause now",
   "5a3e09902ee33d82": "Unknown glade",
   "5a3f7b15b38b4486": "Wildcard blueprints",
@@ -1039,7 +1036,6 @@
     "one": "{count} Path",
     "other": "{count} Paths"
   },
-  "74a3f9e9d59b9e81": "@GameUI_General_On On",
   "74a883a037bc227f": "Settings",
   "74c007de69fe2d59": {
     "one": "{count} Leaking Cauldron",
@@ -1078,7 +1074,6 @@
   "78cbc872d873c8d4": "Numpad 0",
   "78f72b9326259029": "not enough",
   "790f5dfff0cec7ee": "{index} of {total}",
-  "7945826ba10b660a": "{name} x{stacks}",
   "796baaa691de04c4": "Pick a blueprint category first",
   "796efc9a6ddb7dd4": "Ready to deliver",
   "799c269135742a36": "Controls",
@@ -1326,14 +1321,9 @@
   "976f018e79957773": "Costs {value} {currency}",
   "97a5c6dcd86cdde1": "Search cleared",
   "97b0560280ed60a5": "current",
-  "98b4b8e2c8ece9e2": "limit set",
   "993f17afaf1fa379": {
     "one": "{count} Workshop",
     "other": "{count} Workshops"
-  },
-  "9946315f3b91e95b": {
-    "one": "{count} {name} automaton",
-    "other": "{count} {name} automatons"
   },
   "994fe2cbc5f37133": "Bookmark {slot} set",
   "9975ea3113f9359e": {
@@ -2139,7 +2129,6 @@
   },
   "f07d5fcf8b43aff4": "First corner",
   "f0d66a79c138e951": "Keys",
-  "f0e21ad9c7c15870": "@GameUI_General_Off Off",
   "f0eecf28297c38f1": "With the keyboard: the workshop's panel is open. Press {next} until {stop}, then {press} on the button that connects the pipes.",
   "f0feb580305eca94": "Location revealed: {relic}",
   "f0ffff85fdc7257e": "Reputation changed",
