@@ -206,3 +206,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - For K1 (sent when it next has a task): Backspace does not repeat in the scanner's search prompt; Enter on a collapsed group does nothing in mod screens.
   - Not tested: highlighted relics, reward chases, seal candidates, the beep by ear.
 - K2 small fix merged (an icon is dropped when the text beside it names it in another form).
+- K1 merged again at be8ab7a: Enter expands or collapses a group; held Backspace repeats only where a node sets `SecondaryRepeats` (touched `src/Input`). T1 check queued.

@@ -85,7 +85,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 - `b.PushContext(label, Loc.T("common.role.list"))` ... `b.PopContext()`: names a block. The name is spoken once, when focus enters it.
 - `b.StartRow()` ... `b.EndRow()`: controls side by side, moved through with Left and Right.
 - `b.SetStart(id)`: where focus lands first (for example the picked tab).
-- `b.BeginGroup(id, GraphNodes.Group(label))` ... `b.EndGroup()`: a tree section that Right expands and Left collapses.
+- `b.BeginGroup(id, GraphNodes.Group(label))` ... `b.EndGroup()`: a tree section that Right expands and Left collapses. Enter does both too, unless the header has an activation of its own (a recipe line that Enter switches on and off).
 - Tables: `GraphSheet` (see its class comment). Use it when rows have columns the player reads and compares. Never for values the player changes: see "Values the player changes".
 
 ### One control, one line
@@ -113,6 +113,7 @@ Adjusting a node, chained after any of the above:
 - `.WithDetails(Details.Of(model))`: what Space reads (see "Details"). Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
 - `.WithRightClick(control)`, `.WithModifiedClick(control, ClickModifier.More)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
+- A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
 A node that is not over one control: build it with `GraphNodes` (`Button`, `Toggle`, `ChoiceOption`, `Text`, `Heading`) and add it with `b.AddItem(id, node)`. Its actions must still press game controls (`Press.Left`, `Set`).
 

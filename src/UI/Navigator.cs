@@ -61,6 +61,9 @@ namespace ATSAccessibility.UI {
 		/// where focus is — e.g. Escape drills back only from the page stop, closes from the tree).</summary>
 		public virtual object FocusedStopKey => null;
 
+		/// <summary>Whether Backspace, held, repeats on the focused node (it deletes typed text there).</summary>
+		public virtual bool SecondaryRepeats => false;
+
 		// interrupt: true for focus MOVES (so held key-repeat reads the item you land on instead of
 		// backing up a queue); false for screen-entry / landing readouts.
 		protected static void Speak(string text, bool interrupt = false) {

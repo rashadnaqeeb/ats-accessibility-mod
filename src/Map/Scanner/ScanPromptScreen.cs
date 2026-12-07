@@ -59,6 +59,7 @@ namespace ATSAccessibility.Map.Scanner {
 				ExcludeFromSearch = true,
 				OnActivate = Commit,
 				OnSecondary = DeleteLast,
+				SecondaryRepeats = true, // holding Backspace keeps deleting
 				OnDetails = () => { }, // Space types a space (it arrives as text); nothing to read
 			});
 		}
