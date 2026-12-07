@@ -44,7 +44,8 @@ namespace ATSAccessibility.Screens.Meta {
 
 			Begin(b, "species", popup.racesPanel);
 			foreach (var slot in popup.racesPanel.slots)
-				b.Toggle(slot.toggle, () => slot.model.displayName.Text).WithDetails(Details.Of(() => slot.model));
+				b.Toggle(slot.toggle, () => slot.model.displayName.Text).WithDetails(Details.Of(() => slot.model))
+					.WithRefusal(() => popup.racesPanel.picked.Count >= popup.racesPanel.GetMaxRacesAmount() ? Loc.T("meta.training.max_species") : null);
 			End(b, popup.racesPanel);
 
 			b.BeginStop("reputation");
@@ -68,7 +69,8 @@ namespace ATSAccessibility.Screens.Meta {
 
 			Begin(b, "towns", popup.tradeTownsPanel);
 			foreach (var slot in popup.tradeTownsPanel.slots)
-				b.Toggle(slot.toggle, () => slot.label.text).WithDetails(Details.OfControl(slot.trigger));
+				b.Toggle(slot.toggle, () => slot.label.text).WithDetails(Details.OfControl(slot.trigger))
+					.WithRefusal(() => popup.tradeTownsPanel.picked.Count >= MB.Settings.customGameConfig.maxTradeTowns ? Loc.T("meta.training.max_towns") : null);
 			End(b, popup.tradeTownsPanel);
 
 			Begin(b, "goods", popup.goodsPanel);

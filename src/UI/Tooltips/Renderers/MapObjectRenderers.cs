@@ -74,7 +74,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			else
 				MapObjectText.Charges(doc, full, full);
 
-			if (thing is Lake lake && lake.State != null) Net(doc, lake.State.goods);
+			if (thing is ResourceDeposit worked && worked.State != null) MapObjectText.Priority(doc, worked.State.prio);
+			if (thing is Lake lake && lake.State != null) {
+				MapObjectText.Priority(doc, lake.State.prio);
+				Net(doc, lake.State.goods);
+			}
 			doc.Text(model.Description);
 			MapObjectText.Produces(doc, model.production);
 			MapObjectText.Extras(doc, model.extraProduction);
@@ -198,6 +202,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>"3/5 charges", in the game's words.</summary>
 		internal static void Charges(DetailsDoc doc, int left, int max) =>
 			doc.Line(GameData.Text("GameUI_ResourceTooltip_Charges", left, max));
+
+		/// <summary>The priority the player gave a node or a construction site, when it has one.</summary>
+		internal static void Priority(DetailsDoc doc, int priority) {
+			if (priority != 0) doc.Line(Loc.T("maptools.priority.set", new { value = Map.Tools.MapPriority.Format(priority) }));
+		}
 
 		/// <summary>The charges a fresh node of this model has: a gathering node gets the
 		/// settlement's bonus for its size, as <see cref="ResourceDeposit"/> counts it; a pond

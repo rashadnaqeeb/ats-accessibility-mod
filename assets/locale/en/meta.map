@@ -25,3 +25,5 @@ meta.upgrades.owned_of = overlay.trade_routes.town.progress owned total
 meta.upgrades.previous = overlay.capital_upgrade.requires_previous
 meta.upgrades.bought = overlay.capital_upgrade.purchased name
 meta.history.buildings = util.map_scanner.category_buildings
+meta.training.max_species = overlay.custom_games.races.max
+meta.training.max_towns = overlay.custom_games.trade_towns.max

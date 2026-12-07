@@ -25,5 +25,7 @@
   "meta.history.modifiers": "Modificateurs",
   "meta.history.buildings": "Bâtiments",
   "meta.profiles.delete": "Supprimer",
-  "meta.training.title": "Expédition d'entraînement"
+  "meta.training.title": "Expédition d'entraînement",
+  "meta.training.max_species": "Nombre maximum de races sélectionnées",
+  "meta.training.max_towns": "Nombre maximum de villes marchandes sélectionnées"
 }

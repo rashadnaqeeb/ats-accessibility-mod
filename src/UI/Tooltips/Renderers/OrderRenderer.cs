@@ -99,7 +99,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!state.started) {
 				// A timer, unless the order waits for another one.
 				bool waitsForOrder = model != null && model.unlockAfter != null;
-				if (!waitsForOrder && GameData.InSettlement)
+				if (waitsForOrder) doc.Line(Loc.T("tooltips.order.waits_for", new { order = model.unlockAfter.displayName.Text }), model.unlockAfter);
+				else if (GameData.InSettlement)
 					doc.Fact(GameData.Text(UnlocksIn), GameData.MinSec(state.startTime - GameMB.GameTime));
 				return;
 			}
@@ -230,7 +231,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (logic == null) return;
 
 			doc.Text(Read(() => logic.Description));
-			if (objective.State != null) doc.Line(Read(() => logic.GetObjectiveText(objective.State)));
+			if (objective.State != null) doc.Line(Qualified(Read(() => logic.GetObjectiveText(objective.State)), logic, objective.State));
 			else doc.Fact(Loc.T("tooltips.order.required"), Read(() => logic.GetAmountText()));
 			doc.Fact(Loc.T("tooltips.stored"), Stored(logic));
 			doc.Line(Warning(logic));
@@ -245,10 +246,24 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			string text = objective.State != null
 				? Read(() => logic.GetObjectiveText(objective.State))
 				: Unstarted(logic);
+			text = Qualified(text, logic, objective.State);
 			string stored = Stored(logic);
 			return stored == null || string.IsNullOrEmpty(text)
 				? text
 				: Loc.T("tooltips.order.objective_stored", new { objective = text, stored });
+		}
+
+		/// <summary>An objective's line with what the game's leaves out. A reputation objective
+		/// says which reputation counts (orders, resolve, glade events), which is otherwise only in
+		/// its icon. One that must hold for a time says its target again once it holds: the game
+		/// then writes the clock, or "Done", in the number's place.</summary>
+		public static string Qualified(string text, OrderLogic logic, ObjectiveState state) {
+			if (logic == null || string.IsNullOrEmpty(text)) return text;
+			if (logic is ReputationGainedFromSourceLogic reputation)
+				return Loc.T("tooltips.order.objective_from", new { objective = text, source = Read(reputation.GetSourceText) });
+			if (state == null || !logic.Timed || !(state.completed || state.complyTime > 0f)) return text;
+			string target = Read(() => logic.GetAmountText());
+			return string.IsNullOrEmpty(target) ? text : Loc.T("tooltips.order.objective_target", new { objective = text, target });
 		}
 
 		private static string Unstarted(OrderLogic logic) {

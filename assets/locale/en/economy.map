@@ -37,3 +37,5 @@ economy.forge.random_name = panel.embark.menu.randomize_name
 economy.trends.window.minute = overlay.trends.range.1min
 economy.recipes.limited = overlay.recipes.limit.value amount
 economy.recipes.ingredient_none = reflection.payments.auto_none
+economy.altar.next = overlay.altar.inactive.next reputation
+economy.altar.none = overlay.altar.inactive.none

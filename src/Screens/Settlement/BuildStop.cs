@@ -63,9 +63,15 @@ namespace ATSAccessibility.Screens.Settlement {
 				() => model.CanConstruct() && Press.Usable(slot.button), pressWhenDisabled: true);
 			node.WithValue(() => Cost(model), live: false);
 			node.With(new NodeAnnouncement(() => Built(model), kind: AnnouncementKinds.Value));
+			// The glow the menu puts on a building unlocked since it was last looked at.
+			node.With(new NodeAnnouncement(() => GameMB.GameContentService.NewBuildings.Contains(model) ? Loc.T("settlement.build.new") : null));
 			// Why the game will not build it (its limit is reached), after "disabled".
 			node.With(new NodeAnnouncement(() => model.CanConstruct() ? null : model.GetConstructionBlockDesc()));
-			node.OnDetails = Details.Of(model);
+			var details = Details.Of(model);
+			node.OnDetails = () => {
+				GameMB.GameContentService.NewBuildings.Remove(model); // as the pointer over the slot does
+				details();
+			};
 			return node;
 		}
 
@@ -74,6 +80,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				Tts.Speak(model.GetConstructionBlockDesc() ?? Loc.T("common.press.unavailable"), interrupt: true);
 				return;
 			}
+			GameMB.GameContentService.NewBuildings.Remove(model);
 			// The starter says nothing when it refuses; what it starts announces itself.
 			if (!Press.CanPress(slot.button) || !SettlementMap.BeginPlacement(model)) ControlNodes.Refuse();
 		}
@@ -83,7 +90,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			Good[] goods = GameMB.ConstructionService.GetConstructionCostFor(model);
 			if (goods == null || goods.Length == 0) return null;
 			var parts = new List<string>(goods.Length);
-			foreach (Good good in goods) parts.Add(Spoken.Good(good));
+			var storage = GameMB.StorageService.GetStorage();
+			foreach (Good good in goods)
+				parts.Add(storage.GetAmount(good.name) >= good.amount ? Spoken.Good(good)
+					: Loc.T("settlement.build.short", new { good = Spoken.Good(good) }));
 			return Spoken.Join(parts);
 		}
 

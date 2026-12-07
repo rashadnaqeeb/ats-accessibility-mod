@@ -25,5 +25,7 @@
   "meta.history.modifiers": "ตัวปรับแต่ง",
   "meta.history.buildings": "สิ่งปลูกสร้าง",
   "meta.profiles.delete": "ลบ",
-  "meta.training.title": "การเดินทางฝึกซ้อม"
+  "meta.training.title": "การเดินทางฝึกซ้อม",
+  "meta.training.max_species": "เลือกเผ่าพันธุ์ครบจำนวนสูงสุดแล้ว",
+  "meta.training.max_towns": "เลือกเมืองการค้าครบจำนวนสูงสุดแล้ว"
 }

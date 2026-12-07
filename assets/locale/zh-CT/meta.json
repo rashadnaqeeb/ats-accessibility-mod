@@ -25,5 +25,7 @@
   "meta.history.modifiers": "變數",
   "meta.history.buildings": "建築",
   "meta.profiles.delete": "刪除",
-  "meta.training.title": "訓練遠征"
+  "meta.training.title": "訓練遠征",
+  "meta.training.max_species": "已達種族選擇上限",
+  "meta.training.max_towns": "已達貿易城鎮選擇上限"
 }

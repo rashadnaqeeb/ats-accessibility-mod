@@ -180,6 +180,8 @@
 	"maptools.workers.automatons": "{count} {name} automatons",
 	"_maptools.workers.specialty": "A building specialization, the kind of bonus, and the species that have it, as in: Woodworking Efficiency (Beavers, Humans).",
 	"maptools.workers.specialty": "{specialty} {kind} ({species})",
+	"_maptools.workers.specialty_own": "One species' own specialization in a building, beside its name: Woodworking Efficiency.",
+	"maptools.workers.specialty_own": "{specialty} {kind}",
 	"maptools.workers.efficiency": "Efficiency",
 	"maptools.workers.comfort": "Comfort",
 	"maptools.workers.no_free": "No free workers",

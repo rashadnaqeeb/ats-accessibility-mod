@@ -5,6 +5,8 @@
   "economy.blackmarket.deal.bad": "schlechter Handel",
   "economy.blackmarket.bought_credit": "{good} auf Kredit gekauft",
   "economy.blackmarket.rerolled": "Neu gewürfelt. {offers}",
+  "economy.altar.next": "Nächste Aktivierung bei {reputation} Reputation.",
+  "economy.altar.none": "Keine weiteren Aktivierungen in diesem Durchlauf verfügbar.",
   "economy.altar.skipped": "Übersprungen",
   "economy.forge.name": "Name",
   "economy.forge.random_name": "Namen zufällig wählen",
