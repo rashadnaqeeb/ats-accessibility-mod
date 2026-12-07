@@ -63,6 +63,9 @@ namespace ATSAccessibility.UI {
 
 		public override void Attach(Screens.Screen screen) {
 			bool same = ReferenceEquals(screen, Screen);
+			// Leaving a screen that stays alive: remember what was last read on it, so that coming
+			// back to the same control reads that control alone and not its whole path again.
+			if (!same && Screen != null && _lastSpokenKey != null && _states.ContainsKey(Screen)) _spokenOn[Screen] = _lastSpokenKey;
 			Screen = screen;
 			ClearSearch(announce: false);
 			if (!same) {
@@ -78,16 +81,31 @@ namespace ATSAccessibility.UI {
 				}
 				_lastSpokenKey = null;
 				_lastSpokenNode = null;
+				_returnKey = null;
+				if (screen != null) _spokenOn.TryGetValue(screen, out _returnKey);
 				_pendingFocus = null;
 				_pendingStop = null;
 				_live.Rebaseline();
 			}
 			_graph = screen != null ? new KeyGraph(() => BuildRender(screen), _state) : null;
+			// A screen whose focus is remembered (focus coming back to it from a popup or a child
+			// screen) must have its focused node at once: the next key reads it, and HasFocus is
+			// asked before the next idle render is due. So render now, and let the next EnsureFocus
+			// render too rather than wait out the idle throttle.
+			_renderDue = true;
+			if (_graph != null && _state.CurKey != null) _graph.Rerender();
 		}
 
 		public override void ScreenClosed(Screens.Screen screen) {
-			if (screen != null) _states.Remove(screen);
+			if (screen == null) return;
+			_states.Remove(screen);
+			_spokenOn.Remove(screen);
 		}
+
+		// Per live screen, the control last read on it before focus went to another screen; and, for
+		// the screen just attached, that control (null when the screen is new).
+		private readonly Dictionary<Screens.Screen, ControlId> _spokenOn = new Dictionary<Screens.Screen, ControlId>();
+		private ControlId _returnKey;
 
 		public override void FocusNode(ControlId id, bool announce = true) {
 			if (id == null) return;
@@ -96,7 +114,9 @@ namespace ATSAccessibility.UI {
 		}
 
 		// Idle-rebuild throttle (see EnsureFocus): full immediate-mode rebuilds only every Nth frame.
-		private int _lastIdleRender = int.MinValue;
+		private int _lastIdleRender;
+		// Set by Attach: the next EnsureFocus renders and announces whatever the idle throttle says.
+		private bool _renderDue = true;
 		private const int IdleRenderEvery = 6; // ~100ms at 60fps
 
 		// A pending land-on-stop request (applied by EnsureFocus once the stop has nodes, like
@@ -158,7 +178,8 @@ namespace ATSAccessibility.UI {
 			// garbage-collector churn on big tables. On throttled frames
 			// still watch the focused node's live parts against the cached render (closures read live
 			// game state, so value flips are caught at full rate; only structure lags ~100ms).
-			bool mustRender = _state.CurKey == null || _pendingFocus != null || _pendingStop != null;
+			bool mustRender = _renderDue || _state.CurKey == null || _pendingFocus != null || _pendingStop != null;
+			_renderDue = false;
 			if (!mustRender && UnityEngine.Time.frameCount - _lastIdleRender < IdleRenderEvery) {
 				var cached = _graph.CurrentNode;
 				if (cached != null) WatchLive(cached);
@@ -206,7 +227,11 @@ namespace ATSAccessibility.UI {
 
 			if (_lastSpokenKey == null || !_lastSpokenKey.Equals(node.Id)) {
 				// Queued (not interrupting): landings follow the screen name / preceding feedback.
-				if (FocusMode.Active) Speak(ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				// Focus back on the control it left (a child screen or a popup over this screen
+				// closed): that control alone. Its list, group and tab were read on the way in.
+				bool returned = _lastSpokenNode == null && _returnKey != null && _returnKey.Equals(node.Id);
+				if (FocusMode.Active) Speak(returned ? GraphAnnouncer.LeafText(node) : ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				_returnKey = null;
 				_lastSpokenKey = node.Id;
 				_lastSpokenNode = node;
 			}
@@ -243,6 +268,9 @@ namespace ATSAccessibility.UI {
 		// ---- input ----
 
 		public override bool OnInputJustPressed(InputAction action) {
+			// A remembered focus with no render behind it yet (a build that failed at attach): try
+			// again now, so the key acts on the focused node instead of falling through.
+			if (_graph != null && _graph.Current == null && _state.CurKey != null) _graph.Rerender();
 			if (_search.IsSearchActive) {
 				if (_searchFocusId != null && !_searchFocusId.Equals(_graph?.CurrentNode?.Id))
 					ClearSearch(announce: false); // focus moved under us → results are stale

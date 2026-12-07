@@ -1,0 +1,98 @@
+using System;
+using System.Collections.Generic;
+using ATSAccessibility.Map;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using Eremite;
+using Eremite.Buildings;
+using Eremite.Model;
+using Eremite.View.HUD.Construction;
+
+namespace ATSAccessibility.Screens.Settlement {
+	/// <summary>
+	/// The HUD's first stop: the game's construction menu. One list of every building the menu
+	/// offers, under its category, in the game's order. The categories are the menu's own shown
+	/// category buttons and the buildings are what the game lists under each. They are all in the
+	/// stop at once so that typing a name finds a building in any category; Ctrl+Up and Ctrl+Down
+	/// jump from category to category.
+	///
+	/// A building reads its name, what it costs and how many stand already; one the game will not
+	/// let the player build says "disabled" and why. Space reads its details.
+	///
+	/// Enter starts placing the building. Placement is the one thing the player has no button for
+	/// that works without a mouse (the game's own list starts a placement that follows the
+	/// pointer), so the building goes to the map's placement starter instead of a click. The
+	/// category button's own state still decides whether Enter may act: the tutorial locks the
+	/// menu through it.
+	/// </summary>
+	internal static class BuildStop {
+		public const string Key = "build";
+
+		public static void Build(GraphBuilder b) {
+			var panel = HudViews.Get<BuildingsPanel>();
+			if (panel == null || !GraphBuilderControls.Shown(panel)) return;
+			List<BuildingModel> buildings = GameMB.GameContentService.Buildings.Value;
+			var construction = GameMB.ConstructionService;
+
+			b.PushContext(Loc.T("settlement.build.name"));
+			foreach (BuildingCategorySlot slot in panel.categories) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				BuildingCategoryModel category = slot.GetModel();
+				if (category == null) continue;
+				bool open = false;
+				foreach (BuildingModel model in buildings) {
+					// What the game's own list shows for the category (BuildingsSmallListTooltip.ShouldShow).
+					if (model.category != category || !construction.ShouldShowInShop(model)) continue;
+					if (!open) {
+						b.SetRegion("build:" + category.Name);
+						b.PushContext(category.displayName.Text, Loc.T("common.role.list"));
+						open = true;
+					}
+					b.AddItem(ControlId.Referenced(model, "settlement:build:" + model.Name), Node(model, slot));
+				}
+				if (open) b.PopContext();
+			}
+			b.SetRegion(null);
+			b.PopContext();
+		}
+
+		private static NodeVtable Node(BuildingModel model, BuildingCategorySlot slot) {
+			var node = GraphNodes.Button(() => model.displayName.Text, () => Start(model, slot),
+				() => model.CanConstruct() && Press.CanPress(slot.button), pressWhenDisabled: true);
+			node.WithValue(() => Cost(model), live: false);
+			node.With(new NodeAnnouncement(() => Built(model), kind: AnnouncementKinds.Value));
+			// Why the game will not build it (its limit is reached), after "disabled".
+			node.With(new NodeAnnouncement(() => model.CanConstruct() ? null : model.GetConstructionBlockDesc()));
+			node.OnDetails = Details.Of(model);
+			return node;
+		}
+
+		private static void Start(BuildingModel model, BuildingCategorySlot slot) {
+			if (!model.CanConstruct()) {
+				Tts.Speak(model.GetConstructionBlockDesc() ?? Loc.T("common.press.unavailable"), interrupt: true);
+				return;
+			}
+			// The starter says nothing when it refuses; what it starts announces itself.
+			if (!Press.CanPress(slot.button) || !SettlementMap.BeginPlacement(model)) ControlNodes.Refuse();
+		}
+
+		// "5 Planks, 2 Bricks", at the cost the settlement's effects make it now.
+		private static string Cost(BuildingModel model) {
+			Good[] goods = GameMB.ConstructionService.GetConstructionCostFor(model);
+			if (goods == null || goods.Length == 0) return null;
+			var parts = new List<string>(goods.Length);
+			foreach (Good good in goods) parts.Add(Spoken.Good(good));
+			return Spoken.Join(parts);
+		}
+
+		// The number the menu's slot shows in its corner, when there are any.
+		private static string Built(BuildingModel model) {
+			int amount = model.showAggregateAmount
+				? GameMB.ConstructionService.GetAggregatedAmount(model)
+				: GameMB.BuildingsService.GetBuildingAmount(model);
+			return amount > 0 ? Loc.T("settlement.build.built", new { amount }) : null;
+		}
+	}
+}

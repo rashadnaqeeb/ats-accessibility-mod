@@ -137,6 +137,11 @@ namespace ATSAccessibility.UI.Graph
                         }
                         if (resolved != null) resolved = SlideToColumn(render, resolved, state.LastColumn);
                     }
+                    // None of the stop's old lines survived, but the stop now shows something new in
+                    // their place (the "empty" line of a list whose last item went): its first node.
+                    if (resolved == null)
+                        foreach (var n in render.Order)
+                            if (Equals(n.StopKey, state.LastStopKey)) { resolved = n.Id; break; }
                 }
 
                 // Fallback: nearest survivor walking the previous order backward. The order interleaves

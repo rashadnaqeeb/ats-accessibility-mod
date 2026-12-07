@@ -60,9 +60,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 			if (race.needs != null && race.needs.Length > 0) {
 				bool any = false;
+				// In a settlement the needs the game's own species panel shows; outside one every
+				// need, as the encyclopedia lists them.
+				bool settled = GameData.InSettlement;
 				foreach (NeedModel need in race.needs) {
-					// The needs the game's own species panel shows.
-					if (need == null || !need.isVisible) continue;
+					if (need == null || (settled && !need.isVisible)) continue;
 					if (!any) doc.Heading(SpeciesText.Label(NeedsKey));
 					any = true;
 					doc.Link(present ? (object)new RaceNeed(race, need) : need);
@@ -120,14 +122,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Line(Loc.T(resolve.IsFavored(name) ? "tooltips.species.favored" : "tooltips.species.not_favored"));
 		}
 
-		// The starting ability, once the player has unlocked it in the citadel, and the passive one.
+		// The starting ability, which the encyclopedia describes whether or not the player has
+		// unlocked it in the citadel, and the passive one.
 		private static void RenderAbilities(RaceModel race, DetailsDoc doc) {
 			if (race.revealEffect != null) {
-				if (RevealUnlocked(race))
-					doc.Fact(SpeciesText.Label(RevealKey),
-						SpeciesText.Of(race.revealEffectLongDesc) ?? race.revealEffect.DisplayName, race.revealEffect);
-				else
-					doc.Fact(SpeciesText.Label(RevealKey), GameData.Text(Texts.Locked));
+				string label = SpeciesText.Label(RevealKey);
+				if (!RevealUnlocked(race))
+					label = Loc.T("tooltips.species.ability_locked", new { ability = label, locked = GameData.Text(Texts.Locked) });
+				doc.Fact(label,
+					SpeciesText.Of(race.revealEffectLongDesc) ?? race.revealEffect.DisplayName, race.revealEffect);
 			}
 			doc.Fact(SpeciesText.Label(PassiveKey),
 				SpeciesText.Of(race.passiveEffectLongDesc) ?? SpeciesText.Of(race.passiveEffectDesc), race.passiveEffect);

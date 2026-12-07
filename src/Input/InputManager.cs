@@ -189,6 +189,9 @@ namespace ATSAccessibility.Input {
 			return null;
 		}
 
+		// The most held time one frame may count towards a key repeat, in seconds.
+		private const float MaxRepeatStep = 0.1f;
+
 		public static void Tick() {
 			TypedText.Tick();
 			RebuildLive(); // this frame's category claims and chord shadowing
@@ -200,8 +203,11 @@ namespace ATSAccessibility.Input {
 			if (standDown != null) return;
 
 			// Typematic repeat: fire once, pause, then repeat while held, at the user's own OS
-			// keyboard delay and rate.
-			float now = UnityEngine.Time.unscaledTime;
+			// keyboard delay and rate. The pause is counted in held time, a frame at a time, and one
+			// frame counts for at most MaxRepeatStep: a single long frame (a screen that is slow to
+			// build on the very key press being handled) must not look like the key was held for
+			// that long and fire a repeat the player never asked for.
+			float step = UnityEngine.Mathf.Min(UnityEngine.Time.unscaledDeltaTime, MaxRepeatStep);
 			float initialDelay = OsKeyboard.InitialDelay;
 			float repeatInterval = OsKeyboard.RepeatInterval;
 			for (int i = 0; i < _actions.Count; i++) {
@@ -211,16 +217,20 @@ namespace ATSAccessibility.Input {
 				bool fire = false;
 				if (JustPressedLive(action)) {
 					fire = true;
-					action.NextRepeatTime = now + initialDelay;
-				} else if (action.Repeats && held && action.NextRepeatTime > 0f && now >= action.NextRepeatTime) {
-					// Held past the delay: auto-repeat, at most one step per frame. The
-					// NextRepeatTime > 0 guard repeats only an action that was actually pressed this
-					// hold, not one that became held because a shared key's modifier was released
-					// (releasing Shift while holding Tab must not fire a stray forward Tab).
-					fire = true;
-					action.NextRepeatTime = now + repeatInterval;
+					action.RepeatArmed = true;
+					action.RepeatCountdown = initialDelay;
+				} else if (action.Repeats && held && action.RepeatArmed) {
+					// Held past the delay: auto-repeat, at most one step per frame. RepeatArmed
+					// repeats only an action that was actually pressed this hold, not one that
+					// became held because a shared key's modifier was released (releasing Shift
+					// while holding Tab must not fire a stray forward Tab).
+					action.RepeatCountdown -= step;
+					if (action.RepeatCountdown <= 0f) {
+						fire = true;
+						action.RepeatCountdown = repeatInterval;
+					}
 				}
-				if (!held) action.NextRepeatTime = 0f;
+				if (!held) action.RepeatArmed = false;
 
 				if (fire) Dispatch(action);
 			}

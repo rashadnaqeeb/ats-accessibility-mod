@@ -135,6 +135,32 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void ANodeThatChangesShapeIsReadAgainAsAWhole()
+        {
+            // A button under the focus becomes a plain line: fewer parts, same identity.
+            var c = Make();
+            var watch = new LiveWatch();
+            watch.Poll(c.Node, 0f);
+            c.Node.Vtable = new NodeVtable
+            {
+                Announcements = new List<NodeAnnouncement> { new NodeAnnouncement(() => "Quitting", kind: AnnouncementKinds.Label) },
+            };
+            Assert.Equal(new[] { "Quitting" }, watch.Poll(c.Node, 0.1f));
+            Assert.Null(watch.Poll(c.Node, 0.2f));
+        }
+
+        [Fact]
+        public void ANodeThatGainsASilentPartSaysNothing()
+        {
+            var c = Make();
+            var watch = new LiveWatch();
+            watch.Poll(c.Node, 0f);
+            var parts = new List<NodeAnnouncement>(c.Node.Vtable.Announcements) { new NodeAnnouncement(() => null, live: true) };
+            c.Node.Vtable = new NodeVtable { Announcements = parts };
+            Assert.Null(watch.Poll(c.Node, 0.1f));
+        }
+
+        [Fact]
         public void RebaselineSwallowsTheChangeJustSpoken()
         {
             var c = Make();
