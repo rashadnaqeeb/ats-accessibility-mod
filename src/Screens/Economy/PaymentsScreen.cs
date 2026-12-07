@@ -116,7 +116,7 @@ namespace ATSAccessibility.Screens.Economy {
 				},
 				() => {
 					var slot = Find(popup, state);
-					return slot != null && Press.CanPress(slot.button);
+					return slot == null || Press.Usable(slot.button);
 				}, pressWhenDisabled: true).WithDetails(Details.Of(() => state.payment));
 		}
 
@@ -146,7 +146,7 @@ namespace ATSAccessibility.Screens.Economy {
 				},
 				() => {
 					var slot = Find(popup, state);
-					return slot != null && Press.CanPress(slot.autoDropdown.dropdown);
+					return slot == null || Press.Usable(slot.autoDropdown.dropdown);
 				});
 			node.OnDetails = () => {
 				var slot = Find(popup, state);

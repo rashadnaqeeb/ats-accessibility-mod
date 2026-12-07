@@ -97,6 +97,11 @@ namespace ATSAccessibility.UI.Controls {
 			if (!Press.Right(control)) Refuse();
 		}
 
+		// The enabled state a node says: the control can be used, or it is not shown at all. A
+		// control the game has just hidden is going away with the next render; until then it must
+		// not be read as "disabled". (A press on it is still refused, by Press.)
+		private static Func<bool> Usable(Component control) => () => Press.Usable(control);
+
 		private static Func<string> NameOf(Component control, Func<string> label) => label ?? (() => ControlLabels.Of(control));
 
 		private static NodeVtable Finish(NodeVtable node, Component control) {
@@ -110,7 +115,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// MultiButton, an AmountButton, or any other object with a click handler. Enter is the left
 		/// click. Backspace is the right click when the control is a MultiButton that has one.</summary>
 		public static NodeVtable Button(Component button, Func<string> label = null) {
-			var node = GraphNodes.Button(NameOf(button, label), null, () => Press.CanPress(button));
+			var node = GraphNodes.Button(NameOf(button, label), null, Usable(button));
 			node.OnActivate = () => Click(button);
 			if (HasRightClick(button)) node.OnSecondary = () => RightClick(button);
 			return Finish(node, button);
@@ -130,7 +135,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// letting go early cancels, as it does for the mouse. The game plays its own charging and
 		/// done sounds.</summary>
 		public static NodeVtable HoldButton(ChargedButton button, Func<string> label = null) {
-			var node = GraphNodes.Button(NameOf(button, label), null, () => Press.CanPress(button));
+			var node = GraphNodes.Button(NameOf(button, label), null, Usable(button));
 			node.OnActivate = () => {
 				if (!Press.Hold(button)) Refuse();
 				else Tts.Speak(Loc.T("common.press.hold"), interrupt: true);
@@ -148,7 +153,7 @@ namespace ATSAccessibility.UI.Controls {
 				Announcements = new List<NodeAnnouncement> {
 					GraphNodes.LabelPart(NameOf(owner, label)),
 					GraphNodes.ValuePart(state),
-					GraphNodes.DisabledPart(() => Press.CanPress(clicked)),
+					GraphNodes.DisabledPart(Usable(clicked)),
 				},
 				SearchText = NameOf(owner, label),
 				StateText = Unrefused(state),
@@ -190,7 +195,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// percentage of the range.</summary>
 		public static NodeVtable Slider(Slider slider, Func<string> label = null, Func<string> value = null) {
 			Func<string> shown = value ?? (() => SliderValue(slider));
-			var node = GraphNodes.Slider(NameOf(slider, label), shown, null, () => Press.CanPress(slider));
+			var node = GraphNodes.Slider(NameOf(slider, label), shown, null, Usable(slider));
 			node.StateText = Unrefused(shown);
 			node.OnAdjust = (sign, large) => {
 				if (!Set.SliderStep(slider, sign, large)) Refuse();
@@ -215,7 +220,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// plain click with Ctrl really held, which the game reads itself (five at a time on a
 		/// recipe limit).</summary>
 		public static NodeVtable Stepper(Func<string> label, Func<string> value, Component minus, Component plus) {
-			var node = GraphNodes.Slider(label, value, null, () => Press.CanPress(minus) || Press.CanPress(plus));
+			var node = GraphNodes.Slider(label, value, null, () => Usable(minus)() || Usable(plus)());
 			node.StateText = Unrefused(value);
 			node.OnAdjust = (sign, large) => {
 				if (!Press.Left(sign > 0 ? plus : minus, large ? ClickModifier.More : ClickModifier.None)) Refuse();
@@ -229,7 +234,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// Enter there picks, Escape leaves it unchanged.</summary>
 		public static NodeVtable Dropdown(TMP_Dropdown dropdown, Func<string> label = null) {
 			Func<string> name = NameOf(dropdown, label);
-			var node = GraphNodes.Dropdown(name, () => DropdownValue(dropdown), null, () => Press.CanPress(dropdown));
+			var node = GraphNodes.Dropdown(name, () => DropdownValue(dropdown), null, Usable(dropdown));
 			node.OnActivate = () => {
 				if (!Press.CanPress(dropdown)) { Refuse(); return; }
 				var options = new List<string>();
@@ -259,7 +264,7 @@ namespace ATSAccessibility.UI.Controls {
 					GraphNodes.LabelPart(name),
 					// Not live: the edit speaks its own result when it ends.
 					GraphNodes.ValuePart(() => string.IsNullOrEmpty(field.text) ? Loc.T("common.value.blank") : field.text, live: false),
-					GraphNodes.DisabledPart(() => Press.CanPress(field)),
+					GraphNodes.DisabledPart(Usable(field)),
 				},
 				SearchText = name,
 				OnActivate = () => {
@@ -278,7 +283,7 @@ namespace ATSAccessibility.UI.Controls {
 		/// from the view. Enter clicks it.</summary>
 		public static NodeVtable Tab(Component button, Func<bool> selected, Func<string> label = null) {
 			var node = GraphNodes.Tab(NameOf(button, label), selected, () => Click(button));
-			var parts = new List<NodeAnnouncement>(node.Announcements) { GraphNodes.DisabledPart(() => Press.CanPress(button)) };
+			var parts = new List<NodeAnnouncement>(node.Announcements) { GraphNodes.DisabledPart(Usable(button)) };
 			node.Announcements = parts;
 			node.StateText = Unrefused(node.StateText);
 			return Finish(node, button);

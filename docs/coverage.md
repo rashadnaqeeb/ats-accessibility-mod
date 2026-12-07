@@ -20,7 +20,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - GameResultPopup: S4, done
 - RewardsPackPopup: S4, done
 - TradeRoutesPopup: S5, done
-- MetaLevelUpPopup: W2, open
+- MetaLevelUpPopup: W2, done
 - NewcomersPopup: S4, done
 - ReputationRewardsPopup (blueprints): S4, done
 - RewardPickPopup (cornerstones): S4, done
@@ -34,30 +34,30 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 
 ## Popups, world map
 
-- GenderPickPopup: W2, open
-- HomePopup (the conversation with the Queen's hand): W2, open
+- GenderPickPopup: W2, done
+- HomePopup (the conversation with the Queen's hand): W2, done
 - CycleEffectsPickPopup, with the ModifiersRewardsPopup controller that drives it: W1, done
 - WorldMenuPopup: K1, done
 - DevPasswordPopup: K1, untested
 - ExperimentalLandingPopup: K1, untested
-- CustomGameLayoutsPopup: W2, open
-- CustomGamePopup: W2, open
+- CustomGameLayoutsPopup: W2, done
+- CustomGamePopup: W2, done
 - SeasonalEffectsPickPopup: W1, done
-- GamesHistoryPopup: W2, open
+- GamesHistoryPopup: W2, done
 - ModifierPickPopup: W1, done
 - WorldEventPopup: W1, done
 - WorldEventRewardsPopup: W1, done
-- CapitalUpgradePopup: W2, open
-- DailyChallengePopup: W2, open
-- IronmanContractPopup: W2, open
-- IronmanResultPopup: W2, open
-- IronmanUpgradePopup: W2, open
+- CapitalUpgradePopup: W2, done
+- DailyChallengePopup: W2, done
+- IronmanContractPopup: W2, done
+- IronmanResultPopup: W2, done
+- IronmanUpgradePopup: W2, done
 - WorldCycleEndPopup: W1, done
-- MetaRewardsPopup: W2, open
+- MetaRewardsPopup: W2, done
 
 ## Popups, both scenes
 
-- GoalsPopup (deeds): W2, open
+- GoalsPopup (deeds): W2, done
 - WikiPopup (encyclopedia): E2, open
 - OptionsPopup: K1, done
 - DecisionPopup: K1, done
@@ -65,7 +65,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 
 ## Popups, main menu
 
-- ProfilesPopup: W2, open
+- ProfilesPopup: W2, done
 - VotingPopup: K1, untested
 - RoadmapPopup: K1, done
 - UpdatesPopup: K1, done
@@ -123,8 +123,8 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - Shared widgets that take over the pointer (GoodsMenu, IngredientsMenu, every RadialMenu, GoodSlider, SimpleStorageGoodSlotTooltip, BuildingsSmallListTooltip), in `src/Screens/Common/PickerScreens.cs`: K1, done. BuildingsListTooltip is never used by the game.
 - TutorialTooltip and the tutorial overlays: E2, open
 - Intro scene: E2, open
-- Ironman end cutscene: W2, open
-- CapitalHUD (the capital itself: level, experience, buttons for upgrades, deeds, home and history; a world-scene view, not a popup): W2, open
+- Ironman end cutscene: W2, done
+- CapitalHUD (the capital itself: level, experience, buttons for upgrades, deeds, home and history; a world-scene view, not a popup): W2, done
 - LoadingScreen: no screen by design; all screens are suspended while it is up
 - Settlement HUD (six stops) and the quick readouts: S3, done
 - World map HUD: W1, done

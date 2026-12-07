@@ -16,6 +16,7 @@ namespace ATSAccessibility.Map.Tools {
 			Bookmarks.RegisterInput();
 			RangeGuide.RegisterInput();
 			WorkerKeys.RegisterInput();
+			MapPriority.RegisterInput();
 		}
 
 		public static void RegisterSettings() { }

@@ -77,6 +77,12 @@ namespace ATSAccessibility.UI.Controls {
 			return selectable == null || selectable.IsInteractable();
 		}
 
+		/// <summary>The enabled state a node over this control says: it can be used, or the game is
+		/// not showing it at all. A control the game has just hidden is going away with the next
+		/// render and must not be read as "disabled" until then. Use this, not <see cref="CanPress"/>,
+		/// for a node's enabled part.</summary>
+		public static bool Usable(Component control) => !GraphBuilderControls.Shown(control) || CanPress(control);
+
 		/// <summary>Whether Unity would deliver a click to the control at all: it exists, its object
 		/// is shown, the component is enabled (some views disable the Button component instead of
 		/// its interactable flag), and no CanvasGroup above it has switched interaction or raycasts

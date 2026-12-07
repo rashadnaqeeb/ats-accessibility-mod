@@ -218,34 +218,44 @@ namespace ATSAccessibility.Events {
 			// it: its panel only shows the countdown. So the tiers are watched.
 			GameEvents.Settlement("relic_threat", "glades", "events.setting.relic_threat", e => {
 				var known = new Dictionary<int, KeyValuePair<int, int>>();
+				// Lines held back: the effects a tier applies often publish news themselves ("A
+				// Blood Flower appeared nearby!"), up to a second or so after the tier changed.
+				// That news is then the game's line for it. Each line waits; news published since
+				// just before the change drops it.
+				var held = new List<KeyValuePair<double, System.Action>>();
 				bool first = true;
-				double lastLook = double.MinValue;
-				e.Every(1, () => {
-					// The effects a tier applies often publish news themselves ("A Blood Flower
-					// appeared nearby!"): that is then the game's line for it, and this event
-					// would only say the same moment again.
-					bool gameSaidIt = GameFeeds.NewsEnabled && GameFeeds.LastNewsAt >= lastLook;
-					lastLook = UnityEngine.Time.unscaledTimeAsDouble;
+				double lastLook = UnityEngine.Time.unscaledTimeAsDouble;
+				e.Every(0.25, () => {
+					double now = UnityEngine.Time.unscaledTimeAsDouble;
+					for (int i = held.Count - 1; i >= 0; i--) {
+						double since = held[i].Key;
+						if (GameFeeds.NewsEnabled && GameFeeds.LastNewsAt >= since) held.RemoveAt(i);
+						else if (now - since >= RelicNewsWait) { held[i].Value(); held.RemoveAt(i); }
+					}
+					double changedAfter = lastLook;
+					lastLook = now;
 					var live = new HashSet<int>();
 					foreach (var relic in GameMB.BuildingsService.Relics.Values) {
 						if (!relic.model.hasDynamicEffects) continue;
 						live.Add(relic.Id);
-						var now = new KeyValuePair<int, int>(relic.state.currentDynamicEffect, relic.state.continuousTicks);
+						var state = new KeyValuePair<int, int>(relic.state.currentDynamicEffect, relic.state.continuousTicks);
 						bool seen = known.TryGetValue(relic.Id, out var before);
-						known[relic.Id] = now;
+						known[relic.Id] = state;
 						// A relic first seen (the glade just opened, or the save just loaded) is a baseline.
 						if (first || !seen || relic.state.investigationFinished) continue;
 						// A continuous last tier is applied again and again: the game steps the
 						// index back and counts the tick.
-						int tier = now.Value > before.Value ? now.Key + 1 : now.Key > before.Key ? now.Key : -1;
-						if (gameSaidIt || tier < 0 || tier >= relic.model.effectsTiers.Length) continue;
+						int tier = state.Value > before.Value ? state.Key + 1 : state.Key > before.Key ? state.Key : -1;
+						if (tier < 0 || tier >= relic.model.effectsTiers.Length) continue;
 						// An effect is often named after the event itself: only the other names add anything.
 						string effects = string.Join(", ", relic.model.effectsTiers[tier].effect
 							.Select(effect => effect.DisplayName)
 							.Where(name => !string.IsNullOrEmpty(name) && name != relic.DisplayName).Distinct());
-						e.Say(effects.Length > 0
+						string text = effects.Length > 0
 							? Loc.T("events.relic.threat", new { relic = relic.DisplayName, effects })
-							: Loc.T("events.relic.threat.bare", new { relic = relic.DisplayName }), relic.Field);
+							: Loc.T("events.relic.threat.bare", new { relic = relic.DisplayName });
+						var place = relic.Field;
+						held.Add(new KeyValuePair<double, System.Action>(changedAfter, () => e.Say(text, place)));
 					}
 					first = false;
 					foreach (int gone in known.Keys.Where(id => !live.Contains(id)).ToList()) known.Remove(gone);
@@ -291,6 +301,11 @@ namespace ATSAccessibility.Events {
 				known = places.Count;
 			});
 		}
+
+		// How long a glade event's threat line waits for the game's own news of it, in seconds
+		// from just before the tier changed. The game was heard publishing it up to a second
+		// after the change.
+		private const double RelicNewsWait = 2;
 
 		// ---- buildings ----
 
