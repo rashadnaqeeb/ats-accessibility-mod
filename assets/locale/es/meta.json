@@ -25,5 +25,7 @@
   "meta.history.modifiers": "Modificadores",
   "meta.history.buildings": "Edificios",
   "meta.profiles.delete": "Eliminar",
-  "meta.training.title": "Expedición de entrenamiento"
+  "meta.training.title": "Expedición de entrenamiento",
+  "meta.training.max_species": "Máximo de razas seleccionadas",
+  "meta.training.max_towns": "Máximo de ciudades comerciales seleccionadas"
 }

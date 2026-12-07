@@ -25,5 +25,7 @@
   "meta.history.modifiers": "Модификаторы",
   "meta.history.buildings": "Здания",
   "meta.profiles.delete": "Удалить",
-  "meta.training.title": "Тренировочная экспедиция"
+  "meta.training.title": "Тренировочная экспедиция",
+  "meta.training.max_species": "Выбрано максимум рас",
+  "meta.training.max_towns": "Выбрано максимум торговых городов"
 }

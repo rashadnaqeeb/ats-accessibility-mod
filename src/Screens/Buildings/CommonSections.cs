@@ -182,7 +182,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (!GraphBuilderControls.Shown(perk)) return;
 			b.Choice(perk.button, () => level.current == perk, () => perk.model.DisplayName)
 				.WithValue(() => perk.completedMarker.activeSelf ? Loc.T("buildings.upgrade.owned") : perk.model.GetAmountText())
-				.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(perk.model, perk.building)));
+				.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(perk.model, perk.building)))
+				.WithRefusal(() => level.Level > perk.building.GetCurrentLevel() + 1 ? Loc.T("buildings.upgrade.previous_first") : null);
 		}
 
 		// One good of the picked perk's cost. Where the game offers alternatives the slot is a

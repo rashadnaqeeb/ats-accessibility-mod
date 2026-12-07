@@ -243,7 +243,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 						.WithValue(() => Loc.T(it.Cost == 1 ? "worldmap.embark.cost_one" : "worldmap.embark.cost", new { count = it.Cost }))
 						.WithDetails(it.Details)
 						.WithResult(() => Loc.T(it.Picked() ? "worldmap.embark.bonus_picked" : "worldmap.embark.bonus_removed",
-							new { points = Spoken.Join(BasePoints(pick), pick.bonusPointsCounter.text == "0" ? null : BonusPoints(pick)) })));
+							new { points = Spoken.Join(BasePoints(pick), pick.bonusPointsCounter.text == "0" ? null : BonusPoints(pick)) }))
+						.WithRefusal(() => it.Picked() || pick.CanPickMore() ? null : Loc.T("worldmap.embark.bonus_limit", new { count = pick.maxInOffer })));
 			}
 			b.PopContext();
 		}
