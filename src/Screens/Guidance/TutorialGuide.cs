@@ -95,19 +95,25 @@ namespace ATSAccessibility.Screens.Guidance {
 			return tip.trigger != null && tip.trigger.buttonEnabled && Text(tip) == _spoken && !_answered;
 		}
 
-		/// <summary>Whether a text with a button is on its way: the tutorial has moved to a phase
-		/// whose text has not shown yet (each waits a second or more first). The bubble's screen
-		/// stays up over that gap, so that the keyboard does not go back to the map and announce
-		/// it between one text and the next. Never longer than the text's own delay and a
-		/// margin.</summary>
+		/// <summary>Whether the next text is on its way: the tutorial has moved, or is about to move,
+		/// to a phase whose text has not shown yet (each waits a second or more first). The
+		/// bubble's screen stays up over that gap, so that the keyboard does not go back to the map
+		/// and announce it between one text and the next. A text the player answers elsewhere (no
+		/// button: "choose a tile") is waited for too when it follows a text just answered, so the
+		/// map is named after that instruction, not before it. Never longer than the game's own
+		/// pause, the text's delay and a margin.</summary>
 		public static bool Upcoming(TutorialTooltip tip) {
+			float now = Time.unscaledTime;
+			float grace = AnswerGrace + PauseAfter(_answeredStep);
 			// The press is answered: the game moves on a frame or more later, when its tutorial
 			// controller notices, so the gap is covered until then.
-			if (Time.unscaledTime - _answeredAt < AnswerGrace + PauseAfter(_answeredStep)) return true;
+			if (now - _answeredAt < grace) return true;
 			var next = StepFor(_phase);
-			if (next == null || !next.buttonEnabled) return false;
+			if (next == null) return false;
 			if (tip != null && tip.isShown && ReferenceEquals(tip.trigger, next)) return false; // it is here
-			return Time.unscaledTime - _phaseAt < next.showDelay + ArrivalMargin;
+			if (now - _phaseAt >= next.showDelay + ArrivalMargin) return false;
+			if (next.buttonEnabled) return true;
+			return _phaseAt >= _answeredAt && _phaseAt - _answeredAt < grace + AnswerGrace;
 		}
 
 		// The bubble's own fade and start-up after its delay.
@@ -118,7 +124,8 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		// What the game does between an answered step and the next one, where it does more than
 		// notice the answer (GameTutorialController): a set pause after "Press any key" in the
-		// second tutorial, the camera flying back after the farm and the blightrot texts.
+		// second tutorial, the camera flying back after the farm and the blightrot texts, and on
+		// the world map the camera moving to the embark view after the seals text.
 		private static float PauseAfter(TutorialPhase step) {
 			var config = MB.Settings != null ? MB.Settings.tutorialsConfig : null;
 			if (config == null) return 0f;
@@ -126,6 +133,7 @@ namespace ATSAccessibility.Screens.Guidance {
 				case TutorialPhase.Tut2Input: return config.resolvePreDelay;
 				case TutorialPhase.Farm:
 				case TutorialPhase.BlightrotGrowth: return config.farmMovementDuration;
+				case TutorialPhase.SealsGoal: return config.worldEmbarkMovementDuration;
 				default: return 0f;
 			}
 		}
