@@ -87,8 +87,9 @@ Same shape: the hex cursor has the keyboard, Tab enters the HUD (cycle, seals, c
 
 The game has 66 popup classes; the current mod has dedicated routes for about 30. End state:
 
-- Every popup gets its own dedicated screen, including the ones now read by the generic navigator (options, game menu, confirmation, resolve, trader assault, modifier pick, seasonal effects pick, custom game layouts, ironman contract and result, world event rewards) and the rare ones.
-- There is no fallback reader. The owner's decision: nothing generic reads a popup's text and controls. A popup with no screen is not read, and the game keeps its own keys there. A popup added by a game update needs a screen written for it.
+- Every popup a player meets is covered, including the ones now read by the generic navigator (options, game menu, confirmation, resolve, trader assault, modifier pick, seasonal effects pick, custom game layouts, ironman contract and result, world event rewards) and the rare ones.
+- Covered the way WOTR covers its windows. Popups that share a shape get one generic screen for the family, as WOTR's message modal covers every message box. The rest get a screen of a few lines built from the shared base class and node factories. A popup does not need a long hand-written screen.
+- There is no catch-all reader that scrapes whatever UI is on screen, as the old mod's UINavigator did. A popup nothing covers is not read, and the game keeps its own keys there.
 
 ## Speech
 
@@ -137,6 +138,6 @@ To prove in the first stage, in CrossOver:
 - Clean break: the old code leaves the build on day one. The game may be unplayable with the mod until the rewrite is complete. No release before then.
 - CrossOver is the main test target.
 - Reflection is fine where the game forces it.
-- No fallback reader: every popup has its own screen.
+- No catch-all reader. Popups are covered by generic handling for families, or by very short screens.
 
 The work is split up in `rewrite-plan.md`.
