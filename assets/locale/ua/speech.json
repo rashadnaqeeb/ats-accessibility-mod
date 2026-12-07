@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Мовлення",
+  "speech.voice": "Голос",
+  "speech.voice.auto": "Автоматично (програма зчитування з екрана або стандартний голос)",
+  "speech.voice.category_auto": "{category}: стандартний голос",
+  "speech.voice.not_running": "{voice} (не запущено)",
+  "speech.voice.unknown": "Невідомий голос",
+  "speech.voice.none": "немає голосу",
+  "speech.category.screen_readers": "Програми зчитування з екрана",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "Голоси OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Буфер обміну",
+  "speech.params": "Налаштування голосу",
+  "speech.params.rate": "Швидкість",
+  "speech.params.pitch": "Висота",
+  "speech.params.volume": "Гучність",
+  "speech.reset": "Мовлення скинуто: {voice}"
+}

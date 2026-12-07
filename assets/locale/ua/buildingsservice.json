@@ -1,0 +1,20 @@
+{
+  "buildingsservice.section.bait": "Приманка",
+  "buildingsservice.section.goods": "Товари",
+  "buildingsservice.section.view": "Вигляд",
+  "buildingsservice.house.locked": "Заблоковано",
+  "buildingsservice.service.free": "Не потребує товарів",
+  "buildingsservice.service.species": "Потрібно расам: {species}",
+  "buildingsservice.effect.active": "активно",
+  "buildingsservice.effect.workers": "потрібно робітників: {workers}",
+  "buildingsservice.poro.effect": "від {percent}",
+  "buildingsservice.poro.feed": "{goods}, щоб стало {percent}",
+  "buildingsservice.poro.change": "Змінити товар",
+  "buildingsservice.bait.mode": "Режим приманки",
+  "buildingsservice.goods.minimum_value": "запас {amount}",
+  "buildingsservice.goods.keep": "Зберігати запас",
+  "buildingsservice.goods.tracked": "відстежується",
+  "buildingsservice.view.clear": "Очистити пошук",
+  "buildingsservice.effect.inactive": "неактивно",
+  "buildingsservice.shrine.used": "усього використань: {count}"
+}
