@@ -259,6 +259,12 @@ class CheckTables(Case):
         self.run_tool("check", "trade")
         self.run_tool("check", "other", fails=True)
 
+    def test_what_needs_translating(self):
+        self.assertFalse(tables.translatable("{name}"))
+        self.assertFalse(tables.translatable("@Game_Text Words"))
+        self.assertTrue(tables.translatable("{count} {species}"))
+        self.assertTrue(tables.translatable("Bee"))
+
     def test_todo_file(self):
         out = self.root / "todo.json"
         self.run_tool("todo", "--out", str(out))

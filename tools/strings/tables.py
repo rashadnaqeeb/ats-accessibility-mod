@@ -31,10 +31,11 @@ def is_game_text(value):
 
 
 def translatable(value):
-    """False for a text of the game's, and for "{name}" alone, which is the same in every language."""
+    """False for a text of the game's, and for "{name}" alone, which is the same in every language.
+    "{count} {species}" is not: many languages want another order or a counter word."""
     if is_game_text(value):
         return False
-    return any(VARIABLE.sub("", text).strip() for text in forms(value).values())
+    return any(VARIABLE.sub("", text).strip() for text in forms(value).values()) or len(variables_of(value)) > 1
 
 
 # Plural entries: {"one": "...", "other": "..."}. The categories each language uses, as the mod's PluralRules.cs.
