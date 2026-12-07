@@ -87,7 +87,20 @@ namespace ATSAccessibility.UI.Controls {
 		private static bool Refused => _refusedFrame == Time.frameCount;
 
 		// A state line that stays silent on the frame of a refusal.
-		private static Func<string> Unrefused(Func<string> state) => () => Refused ? null : state();
+		// Read a text before a press, contained: a throw here must not stop the click being sent.
+		private static string Safely(Func<string> text) {
+			if (text == null) return null;
+			try {
+				return text();
+			} catch (Exception e) {
+				Main.Log?.Error("[controls] text read before a press threw: " + e.Message);
+				return null;
+			}
+		}
+
+		/// <summary>A state line that stays silent on the frame of a refusal (the refusal is what the
+		/// player hears).</summary>
+		public static Func<string> Unrefused(Func<string> state) => () => Refused ? null : state();
 
 		private static void Click(Component control) {
 			if (!Press.Left(control)) Refuse();
@@ -364,7 +377,7 @@ namespace ATSAccessibility.UI.Controls {
 			bool pressed = false;
 			string was = null;
 			node.OnActivate = () => {
-				was = before();
+				was = Safely(before);
 				_refusedFrame = -1;
 				press?.Invoke();
 				pressed = press != null && !Refused;
@@ -403,8 +416,8 @@ namespace ATSAccessibility.UI.Controls {
 			string was = null;
 			string picked = null;
 			node.OnActivate = () => {
-				was = offer?.Invoke();
-				picked = name();
+				was = Safely(offer);
+				picked = Safely(name);
 				_refusedFrame = -1;
 				press?.Invoke();
 				pressed = press != null && !Refused;
