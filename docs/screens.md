@@ -273,7 +273,7 @@ A screen's Escape presses the view's own close control.
 - Only speech that answers a key the player just pressed may interrupt (`Tts.Speak(text, interrupt: true)`): moving focus, the result of a command. Everything the game starts queues: a popup it opens by itself, a value changing under the focus, an event. `Tts.Speak` queues by default and the navigator follows this already; a screen rarely calls `Tts.Speak` at all.
 - State changes are spoken by the node: the value part is live, and an activation speaks the node's state line. Do not add your own "now on" speech.
 - A button that goes disabled because the player pressed it stays silent; you need do nothing.
-- A screen says its name when it opens. It does not say it again when focus comes back to it from something that was over it (its own dropdown list or details, a popup or picker opened from it): then only the control focus returns to is read. A screen that comes back with nothing focused (the map) does say its name.
+- A screen says its name when it opens. It does not say it again when focus comes back to it from something that was over it (its own dropdown list or details, a popup or picker opened from it): then only the control focus returns to is read, without the list, group or tab it sits in. A screen that comes back with nothing focused (the map) does say its name.
 
 ## Layers
 

@@ -63,6 +63,9 @@ namespace ATSAccessibility.UI {
 
 		public override void Attach(Screens.Screen screen) {
 			bool same = ReferenceEquals(screen, Screen);
+			// Leaving a screen that stays alive: remember what was last read on it, so that coming
+			// back to the same control reads that control alone and not its whole path again.
+			if (!same && Screen != null && _lastSpokenKey != null && _states.ContainsKey(Screen)) _spokenOn[Screen] = _lastSpokenKey;
 			Screen = screen;
 			ClearSearch(announce: false);
 			if (!same) {
@@ -78,6 +81,8 @@ namespace ATSAccessibility.UI {
 				}
 				_lastSpokenKey = null;
 				_lastSpokenNode = null;
+				_returnKey = null;
+				if (screen != null) _spokenOn.TryGetValue(screen, out _returnKey);
 				_pendingFocus = null;
 				_pendingStop = null;
 				_live.Rebaseline();
@@ -92,8 +97,15 @@ namespace ATSAccessibility.UI {
 		}
 
 		public override void ScreenClosed(Screens.Screen screen) {
-			if (screen != null) _states.Remove(screen);
+			if (screen == null) return;
+			_states.Remove(screen);
+			_spokenOn.Remove(screen);
 		}
+
+		// Per live screen, the control last read on it before focus went to another screen; and, for
+		// the screen just attached, that control (null when the screen is new).
+		private readonly Dictionary<Screens.Screen, ControlId> _spokenOn = new Dictionary<Screens.Screen, ControlId>();
+		private ControlId _returnKey;
 
 		public override void FocusNode(ControlId id, bool announce = true) {
 			if (id == null) return;
@@ -215,7 +227,11 @@ namespace ATSAccessibility.UI {
 
 			if (_lastSpokenKey == null || !_lastSpokenKey.Equals(node.Id)) {
 				// Queued (not interrupting): landings follow the screen name / preceding feedback.
-				if (FocusMode.Active) Speak(ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				// Focus back on the control it left (a child screen or a popup over this screen
+				// closed): that control alone. Its list, group and tab were read on the way in.
+				bool returned = _lastSpokenNode == null && _returnKey != null && _returnKey.Equals(node.Id);
+				if (FocusMode.Active) Speak(returned ? GraphAnnouncer.LeafText(node) : ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
+				_returnKey = null;
 				_lastSpokenKey = node.Id;
 				_lastSpokenNode = node;
 			}
