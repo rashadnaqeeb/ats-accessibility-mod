@@ -10,8 +10,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 	/// The end of a cycle as it plays out: after "End The Cycle" the game locks its input, lets
 	/// the Blightstorm pass over the map and makes a new world, about ten seconds with nothing to
 	/// do. The game marks that stretch itself (its CycleEndInputBlocker covers the screen), and
-	/// this screen stands for it: it says what is happening, keeps the map's keys off as the game
-	/// keeps the mouse off, and when the new cycle is there says so, with the new cycle's year.
+	/// this screen stands for it: it says what is happening and keeps the map's keys off as the
+	/// game keeps the mouse off. The new cycle is announced by the event dispatcher.
 	/// </summary>
 	public sealed class CycleEndingScreen: ViewScreen<CycleEndInputBlocker> {
 		protected override CycleEndInputBlocker Locate() => WorldViews.Get<CycleEndInputBlocker>();
@@ -27,11 +27,10 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.Line("worldmap:cycleend:ending", () => Loc.T("worldmap.cycleend.ending.text"));
 		}
 
-		// The game started this, so it queues behind whatever is being said.
-		public override void OnPop() {
-			base.OnPop();
-			if (HexMap.Loaded) Tts.Speak(Loc.T("worldmap.cycleend.new", new { cycle = WorldReadouts.Cycle() }));
-		}
+		// "New cycle" is not said here: it is a game event, and the event dispatcher says it at
+		// the moment this screen goes (src/Events, world map event "new_cycle"), with this area's
+		// string and WorldReadouts.Cycle.
+		// loc-used: worldmap.cycleend.new
 	}
 
 	/// <summary>
