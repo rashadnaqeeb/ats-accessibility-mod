@@ -1,1 +1,25 @@
-{}
+{
+  "guidance.wiki.search": "Szukaj: {category}",
+  "guidance.wiki.count": {
+    "one": "{count} hasło",
+    "few": "{count} hasła",
+    "many": "{count} haseł"
+  },
+  "guidance.wiki.filter": "Filtr",
+  "guidance.wiki.clear": "Wyczyść wyszukiwanie",
+  "guidance.wiki.empty": "Brak haseł",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Zaczekaj, samouczek nie jest jeszcze gotowy",
+  "guidance.tutorial.none": "Brak polecenia samouczka",
+  "guidance.tutorial.hint.camera": "Na klawiaturze: kursor na mapie przesuwają klawisze {keys}.",
+  "guidance.tutorial.hint.blueprint": "Na klawiaturze: naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji Plany budynków.",
+  "guidance.tutorial.hint.time": "Na klawiaturze: naciśnij {anywhere} albo, na mapie, {map}.",
+  "guidance.tutorial.hint.reputation": "Na klawiaturze: naciśnij {map} na mapie albo {anywhere} w dowolnym miejscu, aby usłyszeć Reputację i Zniecierpliwienie.",
+  "guidance.tutorial.hint.build": "Na klawiaturze: po tej wiadomości naciskaj {next}, aż usłyszysz: {stop}, wpisz nazwę budynku i naciśnij {press}, a potem wybierz miejsce klawiszami {keys} i naciśnij {place}.",
+  "guidance.tutorial.hint.engines": "Na klawiaturze: panel warsztatu jest otwarty. Naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na przycisku podłączania rur.",
+  "guidance.tutorial.hint.capital": "Na klawiaturze: naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji {line}.",
+  "guidance.tutorial.hint.cycle": "Na klawiaturze: naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji {line}.",
+  "guidance.tutorial.hint.embark": "Na klawiaturze: poruszaj się po mapie klawiszami {keys} i naciśnij {press} na polu w zasięgu. {status} mówi, czy na to pole można wyruszyć.",
+  "guidance.intro.title": "Intro. Przytrzymaj {key}, aby pominąć.",
+  "guidance.bind.tutorial.repeat": "Powtórz polecenie samouczka"
+}

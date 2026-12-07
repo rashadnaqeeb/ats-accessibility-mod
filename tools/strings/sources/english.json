@@ -1378,6 +1378,7 @@
   "a18745121bb8af6d": "Version {version}",
   "a1d9188021783121": "Scanner plays a direction beep",
   "a1d963c513c860da": "{species} {population}, resolve {resolve}",
+  "a24844a17f8d8aae": "@GameUI_BuildingPanel_Tab_Effects Effects",
   "a258209457908b7b": "Editing {label}, {value}",
   "a27f041af226da83": "With the keyboard: move over the map with {keys} and press {press} on a tile in range. {status} says whether the tile can be embarked on.",
   "a2d46e5cee2a7ecf": "Num Lock",

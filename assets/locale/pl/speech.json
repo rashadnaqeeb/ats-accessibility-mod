@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Mowa",
+  "speech.voice": "Głos",
+  "speech.voice.auto": "Automatycznie (twój czytnik ekranu lub głos domyślny)",
+  "speech.voice.category_auto": "{category}: domyślny",
+  "speech.voice.not_running": "{voice} (nie działa)",
+  "speech.voice.unknown": "Nieznany głos",
+  "speech.voice.none": "brak głosu",
+  "speech.category.screen_readers": "Czytniki ekranu",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "Głosy OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Schowek",
+  "speech.params": "Ustawienia głosu",
+  "speech.params.rate": "Szybkość",
+  "speech.params.pitch": "Wysokość",
+  "speech.params.volume": "Głośność",
+  "speech.reset": "Mowa zresetowana: {voice}"
+}
