@@ -16,6 +16,13 @@ namespace ATSAccessibility.Tests {
 		[InlineData("ru", 14, "many")] [InlineData("ru", 5, "many")] [InlineData("ru", 0, "many")] [InlineData("ru", 111, "many")]
 		[InlineData("pl", 1, "one")] [InlineData("pl", 21, "many")] [InlineData("pl", 2, "few")] [InlineData("pl", 24, "few")]
 		[InlineData("pl", 12, "many")] [InlineData("pl", 5, "many")] [InlineData("pl", 0, "many")] [InlineData("pl", 112, "many")]
+		[InlineData("ua", 1, "one")] [InlineData("ua", 21, "one")] [InlineData("ua", 11, "many")] [InlineData("ua", 3, "few")]
+		[InlineData("ua", 13, "many")] [InlineData("ua", 33, "few")] [InlineData("ua", 5, "many")] [InlineData("ua", 0, "many")]
+		[InlineData("cs", 1, "one")] [InlineData("cs", 2, "few")] [InlineData("cs", 4, "few")] [InlineData("cs", 5, "other")]
+		[InlineData("cs", 0, "other")] [InlineData("cs", 21, "other")] [InlineData("cs", 22, "other")]
+		[InlineData("it", 0, "other")] [InlineData("it", 1, "one")] [InlineData("it", 2, "other")]
+		[InlineData("hu", 1, "other")] [InlineData("hu", 3, "other")] [InlineData("tr", 1, "other")] [InlineData("tr", 3, "other")]
+		[InlineData("ja", 1, "other")] [InlineData("ko", 1, "other")] [InlineData("ko", 5, "other")]
 		[InlineData("th", 1, "other")] [InlineData("zh-CN", 1, "other")] [InlineData("zh-CT", 5, "other")]
 		[InlineData("xx", 1, "one")] [InlineData("xx", 2, "other")]
 		public void Each_language_picks_by_its_own_rule(string language, int count, string category)
@@ -27,7 +34,11 @@ namespace ATSAccessibility.Tests {
 			Assert.Equal(new[] { "one", "other" }, PluralRules.Categories("fr"));
 			Assert.Equal(new[] { "one", "few", "many" }, PluralRules.Categories("ru"));
 			Assert.Equal(new[] { "one", "few", "many" }, PluralRules.Categories("pl"));
-			Assert.Equal(new[] { "other" }, PluralRules.Categories("zh-CN"));
+			Assert.Equal(new[] { "one", "few", "many" }, PluralRules.Categories("ua"));
+			Assert.Equal(new[] { "one", "few", "other" }, PluralRules.Categories("cs"));
+			Assert.Equal(new[] { "one", "other" }, PluralRules.Categories("it"));
+			foreach (string language in new[] { "zh-CN", "zh-CT", "th", "ja", "ko", "hu", "tr" })
+				Assert.Equal(new[] { "other" }, PluralRules.Categories(language));
 		}
 
 		[Fact]

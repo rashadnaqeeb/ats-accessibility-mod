@@ -15,6 +15,7 @@ namespace ATSAccessibility.Localization {
 
 		private static readonly string[] OneOther = { One, Other };
 		private static readonly string[] OneFewMany = { One, Few, Many };
+		private static readonly string[] OneFewOther = { One, Few, Other };
 		private static readonly string[] OnlyOther = { Other };
 
 		/// <summary>The categories a plural entry of this language holds.</summary>
@@ -22,13 +23,20 @@ namespace ATSAccessibility.Localization {
 			switch (language) {
 				case "pl":
 				case "ru":
+				case "ua":
 					return OneFewMany;
+				case "cs":
+					return OneFewOther;
 				case "th":
 				case "zh-CN":
 				case "zh-CT":
+				case "ja":
+				case "ko":
+				case "hu": // a counted noun stays singular in Hungarian and Turkish
+				case "tr":
 					return OnlyOther;
 				default:
-					return OneOther; // en, de, es, es-LATAM, fr, pt, and English for anything else
+					return OneOther; // en, de, es, es-LATAM, fr, pt, it, and English for anything else
 			}
 		}
 
@@ -36,7 +44,8 @@ namespace ATSAccessibility.Localization {
 		public static string Category(string language, int count) {
 			int n = count < 0 ? -count : count;
 			switch (language) {
-				case "ru": {
+				case "ru":
+				case "ua": {
 					int last = n % 10, lastTwo = n % 100;
 					if (last == 1 && lastTwo != 11) return One;
 					if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) return Few;
@@ -48,12 +57,18 @@ namespace ATSAccessibility.Localization {
 					if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) return Few;
 					return Many;
 				}
+				case "cs":
+					return n == 1 ? One : n >= 2 && n <= 4 ? Few : Other; // 22 and up do not go back to few
 				case "fr":
 				case "pt":
 					return n <= 1 ? One : Other; // 0 and 1 are singular
 				case "th":
 				case "zh-CN":
 				case "zh-CT":
+				case "ja":
+				case "ko":
+				case "hu":
+				case "tr":
 					return Other;
 				default:
 					return n == 1 ? One : Other;

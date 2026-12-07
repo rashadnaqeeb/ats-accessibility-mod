@@ -15,15 +15,16 @@ namespace ATSAccessibility.Localization {
 	/// belong to the string tools.
 	///
 	/// The language follows the game's: its language code (<c>TextsService.CurrentLocaCode</c>) is
-	/// the folder name: en, de, es, es-LATAM, fr, pl, pt,
-	/// ru, th, zh-CN, zh-CT. A game language the mod has no folder for reads in English, and so
-	/// does any key a translation lacks. The code is polled every frame, so a language change in
+	/// the folder name: en, cs, de, es, es-LATAM, fr, hu, it, ja, ko, pl, pt, ru, th, tr, ua
+	/// (Ukrainian), zh-CN, zh-CT. A game language the mod has no folder for reads in English, and
+	/// so does any key a translation lacks. The code is polled every frame, so a language change in
 	/// the options applies at once.
 	///
 	/// An English value that starts with @ stands for a text of the game's own: the game's text key,
 	/// then the English words ("@GameUI_TrendsPopup_Header Trends"). It is read from the game in the
-	/// game's language, so it is never translated; the English words are used while the game's texts
-	/// are not loaded, or if a game update drops the key.
+	/// game's language, so it needs no translation; the English words are used while the game's texts
+	/// are not loaded, or if a game update drops the key. A translation may still hold the key, to
+	/// replace a game text that reads badly aloud in its language (an abbreviation, a lone dash).
 	///
 	/// Other text that comes from the game never passes through here.
 	/// </summary>

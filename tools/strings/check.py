@@ -4,6 +4,7 @@ import re
 import convert
 import csharp
 import legacy
+import sources
 import tables
 from tables import BadTable, ENGLISH
 
@@ -20,6 +21,7 @@ class Check:
         self.errors, self.warnings = [], []
         self.english = {}       # area -> table
         self.translations = {}  # language -> area -> table
+        self.sources = sources.Sources(project)
 
     def wanted(self, area):
         return not self.only or area in self.only
@@ -101,9 +103,8 @@ class Check:
                                  f"it uses {', '.join(wanted)}")
 
     def check_translation(self, name, language, key, value, english):
-        if tables.is_game_text(english) or tables.is_game_text(value):
-            self.error(name, f"{key} is read from the game and must not be translated" if tables.is_game_text(english)
-                       else f"{key}: only an English table may name a game text")
+        if tables.is_game_text(value):
+            self.error(name, f"{key}: only an English table may name a game text")
             return
         if tables.is_plural(value) != tables.is_plural(english):
             what = "a plural entry" if tables.is_plural(value) else "a plain string"
@@ -121,7 +122,7 @@ class Check:
                 parts = [f"{word} {{{v}}}" for word, group in
                          (("lacks", there - here), ("has unknown", here - there)) for v in sorted(group)]
                 self.error(name, f"{label(key, form)} {', '.join(parts)}. Text: {text}")
-            elif not text.strip() and tables.translatable(english):
+            elif not text.strip() and (tables.translatable(english) or tables.is_game_text(english)):
                 self.error(name, f"{label(key, form)} is blank")
 
     def check_maps(self):
@@ -234,6 +235,17 @@ class Check:
                     result[area] = missing
         return result
 
+    def stale(self, language):
+        """Area -> {key: English} whose translation was made from an older English."""
+        result = {area: {k: self.english[area][k] for k in table if k in self.english[area]
+                         and self.sources.is_stale(language, k, self.english[area][k])}
+                  for area, table in self.translations.get(language, {}).items()}
+        return {area: table for area, table in result.items() if table}
+
+    def unrecorded(self, language):
+        return sum(not self.sources.is_recorded(language, k)
+                   for table in self.translations.get(language, {}).values() for k in table)
+
     def same_as_english(self, language):
         """Area -> {key: translation} where the translation, or a form of it, is the English one."""
         def same(key, value, english):
@@ -273,12 +285,18 @@ def run(project, areas, report):
     missing = {lang: sum(map(len, check.untranslated(lang).values())) for lang in project.languages()}
     report(f"English strings: {total}. Untranslated: "
            + (", ".join(f"{lang} {n}" for lang, n in missing.items()) or "no languages"))
+    stale = {lang: sum(map(len, check.stale(lang).values())) for lang in project.languages()}
+    if any(stale.values()):
+        report("Made from an older English: " + ", ".join(f"{lang} {n}" for lang, n in stale.items() if n))
+    loose = {lang: check.unrecorded(lang) for lang in project.languages()}
+    if any(loose.values()):
+        report("Not recorded yet, run loc.py record: " + ", ".join(f"{lang} {n}" for lang, n in loose.items() if n))
     report(f"Errors: {len(check.errors)}. Warnings: {len(check.warnings)}.")
     return 1 if check.errors else 0
 
 
 def run_todo(project, languages, areas, report, out=None, same=False):
-    """Lists what is untranslated. Never fails because of it."""
+    """Lists what is untranslated, and translations made from an older English. Never fails because of them."""
     unknown = sorted(set(languages) - set(project.languages())) + sorted(set(areas) - set(project.areas()))
     if unknown:
         report(f"error: unknown: {', '.join(unknown)}")
@@ -288,8 +306,12 @@ def run_todo(project, languages, areas, report, out=None, same=False):
     check.check_translations()
     result = {lang: check.same_as_english(lang) if same else check.untranslated(lang)
               for lang in languages or project.languages()}
+    stale = {lang: {} if same else check.stale(lang) for lang in result}
     if out:
-        tables.write(out, result)
+        both = {lang: {area: {**by_area.get(area, {}), **stale[lang].get(area, {})}
+                       for area in check.english if area in by_area or area in stale[lang]}
+                for lang, by_area in result.items()}
+        tables.write(out, both)
     for lang, by_area in result.items():
         count = sum(map(len, by_area.values()))
         report(f"{lang}: {count} {'same as English' if same else 'untranslated'}")
@@ -297,6 +319,12 @@ def run_todo(project, languages, areas, report, out=None, same=False):
             for area, table in by_area.items():
                 for key, text in table.items():
                     report(f"{area} {key}: {tables.text_of(text)}")
+        if stale[lang]:
+            report(f"{lang}: {sum(map(len, stale[lang].values()))} made from an older English")
+            for area, table in stale[lang].items() if not out else ():
+                for key, text in table.items():
+                    report(f"{area} {key}: {tables.text_of(text)} Was: {check.sources.made_from(lang, key)} "
+                           f"Translation: {tables.text_of(check.translations[lang][area][key])}")
     for line in check.errors:
         report(line)
     return 1 if check.errors else 0
