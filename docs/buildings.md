@@ -78,7 +78,7 @@ All public and static, in `src/Screens/Buildings/`:
 - `RecipeSections.Recipes(b, slots)`: the recipe list for any slot class built on `BaseRecipeSlot`. For a slot class it does not know: `Begin(b, slot)`, then `Output`, `Priority`, `Limit`, `Ingredients`, your own lines, then `End(b)`.
 - `ProductionSections`: `Storage` (a `BuildingStoragePanel`), `IngredientsStorage`, `Rainpunk`, `FuelRods`, `BlightFuel` (a `BlightFuelPanel`), `Water`.
 - `CommonSections`: `Priority` (any `BasePriorityPanel`), `Material` (a `RangeGoodSlot`), `Perk` (a `PerkSlot`), `Effect` (an `EffectSlot`), and the shared sections themselves.
-- `BuildingNodes`: `b.Line(owner, part, text)` for a line that belongs to a slot or a model, `b.Choice(button, selected, label)` for one of several exclusive buttons, `Amount(good)` for "3 Planks", `Fact(label, value)`.
+- `BuildingNodes`: `b.Line(owner, part, text)` for a line that belongs to a slot or a model, `node.Saying(control, result)` for a button that should say what came of the press, `Amount(good)` for "3 Planks", `Fact(label, value)`.
 
 ## Who has which panel
 

@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace ATSAccessibility.Screens.Buildings {
 	/// <summary>
-	/// Small node helpers for the sections of a building panel: lines and choices that stand on a
+	/// Small node helpers for the sections of a building panel: lines that stand on a
 	/// game object (a slot, a state) rather than on one control, and the wording of goods.
 	/// </summary>
 	public static class BuildingNodes {
@@ -33,15 +33,6 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.AddItem(Id(owner, part), node);
 			return node;
 		}
-
-		/// <summary>One of several buttons of which the game keeps exactly one picked (a camp's
-		/// cutting modes): its name, "selected" on the picked one. Enter clicks it.</summary>
-		public static NodeVtable Choice(this GraphBuilder b, Component button, Func<bool> selected, Func<string> label)
-			=> b.Add(button, () => {
-				var node = ControlNodes.Tab(button, selected, label);
-				node.ControlType = ControlTypes.RadioButton;
-				return node;
-			});
 
 		/// <summary>Make Enter on a node press a control and then say what came of it, for a
 		/// button whose effect shows elsewhere in the panel (Upgrade, Stop, a fuel rod going in).
