@@ -14,7 +14,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// </summary>
 	public sealed class SettlementScreen: MapScreen {
 		public SettlementScreen()
-			: base(SettlementMap.Hud, SettlementMap.Modes, InputCategory.Settlement, InputCategory.Placement) { }
+			: base(SettlementMap.Hud, SettlementMap.Modes, SettlementMap.Keys, InputCategory.Settlement, InputCategory.Placement) { }
 
 		public override string Key => "settlement.map";
 		protected override string ArrivalName => Loc.T("map.settlement.name");

@@ -16,6 +16,9 @@ namespace ATSAccessibility.Map {
 		private readonly InputCategory? _modeCategory;
 		private readonly MapModes _modes;
 
+		/// <summary>The frame of the last map or mode key pressed.</summary>
+		internal int LastPressFrame { get; private set; } = -1;
+
 		internal MapKeys(InputCategory category, InputCategory? modeCategory, MapModes modes) {
 			_category = category;
 			_modeCategory = modeCategory;
@@ -27,6 +30,7 @@ namespace ATSAccessibility.Map {
 		public InputAction Register(string key, string labelKey, Action handler) {
 			if (handler == null) throw new ArgumentNullException(nameof(handler));
 			return InputManager.Register(key, labelKey, _category, () => {
+				LastPressFrame = UnityEngine.Time.frameCount;
 				if (_modes.Offer(key)) return;
 				handler();
 			});
@@ -43,6 +47,7 @@ namespace ATSAccessibility.Map {
 			if (_modeCategory == null) throw new InvalidOperationException("this map has no modes");
 			InputAction action = null;
 			action = InputManager.Register(key, labelKey, _modeCategory.Value, () => {
+				LastPressFrame = UnityEngine.Time.frameCount;
 				if (!_modes.Offer(key)) PassDown(action);
 			});
 			return action;

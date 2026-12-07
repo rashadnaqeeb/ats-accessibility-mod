@@ -34,6 +34,8 @@ namespace ATSAccessibility.Map {
 		private readonly InputCategory[] _modeKeys;
 		private readonly MapHud _hud;
 		private readonly MapModes _modes;
+		private readonly MapKeys _keys;
+		private int _mapOwedSince;
 
 		private object _map;           // the loaded map this screen last stood on
 		private bool _arriving;        // the next focus is the first on a newly loaded map
@@ -42,9 +44,11 @@ namespace ATSAccessibility.Map {
 		private int _hudEmptyFrames;   // frames in a row the HUD has held the focus with nothing in it
 		private float _mapOwedAt = -1; // when "Map" is due after an emptied HUD let go; -1 for none
 
-		// An emptied HUD is often only the game clearing the screen for something of its own (the
-		// capital, a result popup). "Map" waits this long and is dropped if anything covers the map.
-		private const float MapOwedDelay = 1f;
+		// "Map" after the game took something away is often only the game clearing the screen for a
+		// view of its own (the capital, a result popup). It waits, and is dropped if anything covers
+		// the map meanwhile. An emptied HUD waits longer: the game may still be fading its views.
+		private const float MapOwedAfterEmptyHud = 1f;
+		private const float MapOwedAfterReturn = 0.25f;
 
 		// Longer than the navigator's idle render interval, so an empty HUD has been rendered empty
 		// at least once more before the keyboard is taken from it.
@@ -54,9 +58,10 @@ namespace ATSAccessibility.Map {
 		private bool _escapeSpent;
 		private int _escapeFrame = -1;
 
-		protected MapScreen(MapHud hud, MapModes modes, InputCategory mapCategory, InputCategory? modeCategory) {
+		protected MapScreen(MapHud hud, MapModes modes, MapKeys keys, InputCategory mapCategory, InputCategory? modeCategory) {
 			_hud = hud;
 			_modes = modes;
+			_keys = keys;
 			_mapKeys = new[] { mapCategory, InputCategory.UI };
 			_modeKeys = modeCategory == null ? _mapKeys : new[] { modeCategory.Value, mapCategory, InputCategory.UI };
 		}
@@ -193,7 +198,7 @@ namespace ATSAccessibility.Map {
 				// just said where the player is. A mode that was already on before says nothing on
 				// the way back, so "Map" is still owed.
 				bool modeJustStarted = _modes.Active && !ReferenceEquals(_modes.Current, _modeWhenCovered);
-				if (!HudFocused && !modeJustStarted) Tts.Speak(ScreenName);
+				if (!HudFocused && !modeJustStarted) OweMap(MapOwedAfterReturn);
 				_modeWhenCovered = null;
 			}
 			ReleaseEmptyHud();
@@ -215,14 +220,21 @@ namespace ATSAccessibility.Map {
 			if (++_hudEmptyFrames < HudEmptyLimit) return;
 			_hudEmptyFrames = 0;
 			Navigation.Blur();
-			_mapOwedAt = Time.unscaledTime + MapOwedDelay;
+			OweMap(MapOwedAfterEmptyHud);
+		}
+
+		private void OweMap(float delay) {
+			_mapOwedAt = Time.unscaledTime + delay;
+			_mapOwedSince = Time.frameCount;
 		}
 
 		private void SayOwedMap() {
 			if (_mapOwedAt < 0) return;
-			// The game moving its camera or holding its input is a view of its own on the way.
-			if (!MapHasKeyboard || MB.InputService.IsLocked()) { _mapOwedAt = -1; return; }
-			if (Time.unscaledTime < _mapOwedAt) return;
+			// Covered again, or the player already pressed a map key (its answer says enough).
+			if (!MapHasKeyboard || _keys.LastPressFrame >= _mapOwedSince) { _mapOwedAt = -1; return; }
+			// The game holding its input (a zoom, a transition) may be a view of its own on the
+			// way: wait it out. If the view comes, it covers the map and the line is dropped above.
+			if (MB.InputService.IsLocked() || Time.unscaledTime < _mapOwedAt) return;
 			_mapOwedAt = -1;
 			Tts.Speak(ScreenName);
 		}
