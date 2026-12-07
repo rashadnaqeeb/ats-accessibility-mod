@@ -197,7 +197,7 @@
   "maptools.priority.set": "Prioritás: {value}",
   "maptools.priority.none": "Itt nincs prioritás",
   "maptools.priority.all": "{name}, mindegyik prioritása: {value}",
-  "maptools.priority.lowest": "-5 (legalacsonyabb)",
+  "maptools.priority.lowest": "mínusz 5 (legalacsonyabb)",
   "maptools.priority.highest": "5 (legmagasabb)",
   "maptools.priority.default": "0 (alapértelmezett)",
   "maptools.panel.locked": "zárolt",

@@ -207,7 +207,7 @@
   "maptools.priority.set": "Prioridade: {value}",
   "maptools.priority.none": "Nada com prioridade aqui",
   "maptools.priority.all": "Prioridade de todos, {name}: {value}",
-  "maptools.priority.lowest": "-5 (mínima)",
+  "maptools.priority.lowest": "menos 5 (mínima)",
   "maptools.priority.highest": "5 (máxima)",
   "maptools.priority.default": "0 (padrão)",
   "maptools.panel.locked": "bloqueado",

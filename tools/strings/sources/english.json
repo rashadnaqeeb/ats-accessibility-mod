@@ -436,6 +436,7 @@
   "3172429f47edbb99": "Check for updates when the game starts",
   "318504c6283811cb": "Assault result",
   "319626b10ba0d8da": "Wait, the tutorial is not ready",
+  "319e1145de5e2247": "Masculine Ordinal",
   "322d25f87a3e9535": {
     "one": "{count} Tinctury",
     "other": "{count} Tincturies"
@@ -791,6 +792,7 @@
   "55fb940579b62f2c": "{count} to choose from",
   "560bebb5ec8d655b": "losses {count}",
   "566ac3a5d3534d1e": "Tooltip info",
+  "56779242abf3e51d": "Section Sign",
   "568102b94d4671e5": "Long compass directions",
   "568348631eee5124": "Decision {number}",
   "56db3898eac9ead6": "off. {points}",
@@ -1036,6 +1038,7 @@
     "one": "{count} Path",
     "other": "{count} Paths"
   },
+  "745ad4bd0bd6a84a": "-{value}",
   "74a883a037bc227f": "Settings",
   "74c007de69fe2d59": {
     "one": "{count} Leaking Cauldron",
@@ -2188,6 +2191,7 @@
   },
   "f5b0c3004512731c": "Jump to bookmark",
   "f5e6d024c05c9cc2": "owned",
+  "f620743fc91c0724": "Inverted Exclamation Mark",
   "f62b40cce331c3d9": "Corruption {percent}",
   "f62fd49e69ccbb71": "{name}, {kind}",
   "f669f95d0b03c505": {

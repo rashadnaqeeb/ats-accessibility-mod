@@ -197,7 +197,7 @@
   "maptools.priority.set": "Öncelik: {value}",
   "maptools.priority.none": "Burada öncelik yok",
   "maptools.priority.all": "{name}, hepsinin önceliği {value}",
-  "maptools.priority.lowest": "-5 (en düşük)",
+  "maptools.priority.lowest": "eksi 5 (en düşük)",
   "maptools.priority.highest": "5 (en yüksek)",
   "maptools.priority.default": "0 (varsayılan)",
   "maptools.panel.locked": "kilitli",
