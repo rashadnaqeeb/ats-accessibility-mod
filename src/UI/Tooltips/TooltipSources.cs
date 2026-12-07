@@ -69,7 +69,9 @@ namespace ATSAccessibility.UI.Tooltips {
 			Rest<StaticSeasonalEffectsSlot>(s => s.model);
 			Rest<CyclePerkSlot>(s => s.state != null ? (object)s.state : s.model);
 			Rest<CycleAbilitySlot>(s => s.model);
-			Rest<CycleEffectSlot>(s => s.model);
+			// A cycle perk's slot carries a plain effect slot on the same object: the perk slot,
+			// which knows the perk's state, answers for both.
+			Rest<CycleEffectSlot>(s => s.GetComponent<CyclePerkSlot>() != null ? null : s.model);
 			Rest<Eremite.Buildings.UI.Rainpunk.BuildingPerkSlot>(s => s.model == null ? null : new BuildingPerkDetails(s.model, s.building));
 			Rest<Eremite.Buildings.UI.UpgradePerkSlot>(s => s.model == null ? null : new BuildingPerkDetails(s.model, s.building));
 			Rest<UpgradePerkPreviewSlot>(s => s.model);
