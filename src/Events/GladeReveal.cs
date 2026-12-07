@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using ATSAccessibility.Localization;
 using ATSAccessibility.Settings;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
@@ -71,36 +72,21 @@ namespace ATSAccessibility.Events {
 
 		private static string Line(List<GladeState> glades, bool full, List<string> news) {
 			var header = Header(glades);
+			var items = GladeContents.Of(glades);
 			var parts = new List<string>();
-			var settings = MB.Settings;
-
-			// Glade events, worst first; one the game has blocked is not there.
-			var relics = glades.SelectMany(glade => glade.relics ?? new List<GladeRelicState>())
-				.Where(relic => !relic.blocked)
-				.Select(relic => settings.GetRelic(relic.name)).Where(model => model != null).ToList();
-			foreach (var group in relics.GroupBy(model => model).OrderByDescending(group => group.Key.dangerLevel))
-				parts.Add(EventSettings.Counted(group.Count(), group.Key.displayName.Text));
-			Add(parts, glades.SelectMany(glade => glade.buildings ?? new List<GladeObjectState>()).Select(b => b.name),
-				name => settings.GetBuilding(name)?.displayName.Text);
-
+			// What the player must react to first: glade events, worst first, then the buildings
+			// standing in the glade. The short line stops there.
+			parts.AddRange(items.Where(item => item.Kind == GladeContents.Relic)
+				.OrderByDescending(item => item.Danger).Select(item => item.Text));
 			if (full) {
-				Add(parts, glades.SelectMany(glade => glade.deposits ?? new List<ResourceDepositState>()).Select(d => d.model),
-					name => settings.GetResourceDeposit(name)?.displayName.Text);
-				Add(parts, glades.SelectMany(glade => glade.ore ?? new List<OreState>()).Select(o => o.model),
-					name => settings.GetOre(name)?.displayName.Text);
-				Add(parts, glades.SelectMany(glade => glade.springs ?? new List<SpringState>()).Select(s => s.model),
-					name => settings.GetSpring(name)?.displayName.Text);
-				Add(parts, glades.SelectMany(glade => glade.lakes ?? new List<LakeState>()).Select(l => l.model),
-					name => settings.GetLake(name)?.displayName.Text);
-				int grass = glades.Sum(Grass);
-				if (grass > 0) parts.Add(EventSettings.Counted(grass, GameData.Text("GameUI_GladeTooltip_Grass")));
+				foreach (string kind in new[] { GladeContents.Building, GladeContents.Deposit, GladeContents.Ore,
+					GladeContents.Spring, GladeContents.Lake, GladeContents.Grass })
+					parts.AddRange(items.Where(item => item.Kind == kind).Select(item => item.Text));
 				// What the glade granted at once. The game's news of it says it best; a reward
 				// that published none is named.
 				if (news.Count == 0)
-					Add(parts, glades.SelectMany(glade => glade.rewards ?? new List<GladeObjectState>()).Select(r => r.name),
-						name => GameMB.GameModelService.GetEffect(name)?.DisplayName);
+					parts.AddRange(items.Where(item => item.Kind == GladeContents.Reward).Select(item => item.Text));
 			}
-
 			string text = parts.Count == 0 ? header : SettlementEvents.WithDetail(header, string.Join(", ", parts));
 			if (news.Count > 0) text = Loc.T("events.glade.then", new { text, news = string.Join(". ", news) });
 			return text;
@@ -115,34 +101,10 @@ namespace ATSAccessibility.Events {
 					? Loc.T("events.glade.revealed.danger", new { danger = danger.Localize() })
 					: Loc.T("events.glade.revealed");
 			}
-			string text = Loc.T("events.glades.revealed", new { count = glades.Count });
+			string text = Plurals.Text("events.glades.revealed", glades.Count, new { count = glades.Count });
 			var worse = dangers.Where(d => d >= DangerLevel.Dangerous).GroupBy(d => d).OrderByDescending(g => g.Key)
 				.Select(g => Loc.T("events.count_of", new { count = g.Count(), name = g.Key.Localize() })).ToList();
 			return worse.Count == 0 ? text : Loc.T("events.list_after", new { text, list = string.Join(", ", worse) });
-		}
-
-		// The same name grouped, in order of first appearance.
-		private static void Add(List<string> parts, IEnumerable<string> names, System.Func<string, string> display) {
-			var tally = new List<KeyValuePair<string, int>>();
-			foreach (string name in names) {
-				string shown = string.IsNullOrEmpty(name) ? null : display(name);
-				if (string.IsNullOrEmpty(shown)) continue;
-				int at = tally.FindIndex(entry => entry.Key == shown);
-				if (at < 0) tally.Add(new KeyValuePair<string, int>(shown, 1));
-				else tally[at] = new KeyValuePair<string, int>(shown, tally[at].Value + 1);
-			}
-			foreach (var entry in tally) parts.Add(EventSettings.Counted(entry.Value, entry.Key));
-		}
-
-		// Fertile soil: the glade's tiles of grass, which the game counts in its own glade tooltip.
-		private static int Grass(GladeState glade) {
-			int count = 0;
-			if (glade.fields == null) return 0;
-			foreach (var position in glade.fields) {
-				var field = GameMB.MapService.GetField(position);
-				if (field != null && field.Type == FieldType.Grass) count++;
-			}
-			return count;
 		}
 
 		// The most dangerous glade's middle: where the player most needs to go.

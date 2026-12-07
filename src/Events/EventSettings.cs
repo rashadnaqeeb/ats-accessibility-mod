@@ -47,16 +47,5 @@ namespace ATSAccessibility.Events {
 			category.Add(setting);
 			return setting;
 		}
-
-		/// <summary>A count of things the game names. With the game's own plural ("3 Beavers"),
-		/// the count goes before it; the game has no plural for most of its names, and those are
-		/// "Clay Deposit x3". One alone is its bare name. Every count of things the events name
-		/// goes through here, so a language can be given its own forms in one place.</summary>
-		public static string Counted(int count, string name, string plural = null) {
-			if (count == 1) return name;
-			return string.IsNullOrEmpty(plural)
-				? Loc.T("events.times", new { name, count })
-				: Loc.T("events.count_of", new { count, name = plural });
-		}
 	}
 }

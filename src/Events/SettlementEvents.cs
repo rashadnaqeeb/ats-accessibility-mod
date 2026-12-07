@@ -106,7 +106,7 @@ namespace ATSAccessibility.Events {
 			=> string.Join(", ", villagers.GroupBy(v => v.raceModel).Select(group =>
 				group.Count() == 1
 					? Loc.T("events.count_of", new { count = 1, name = group.Key.displayName.Text })
-					: EventSettings.Counted(group.Count(), group.Key.displayName.Text, group.Key.pluralName.Text)));
+					: Loc.T("events.count_of", new { count = group.Count(), name = group.Key.pluralName.Text })));
 
 		// Where the game itself points for a lost villager: the last workplace. Failing that, where
 		// the villager stood.

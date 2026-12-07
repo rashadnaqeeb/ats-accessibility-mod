@@ -1,0 +1,4 @@
+{
+	"_plurals.times": "A count of a thing the game names, when there is no plural for it in this language: 'Clay Deposit x3'.",
+	"plurals.times": { "one": "{name} x{count}", "other": "{name} x{count}" }
+}

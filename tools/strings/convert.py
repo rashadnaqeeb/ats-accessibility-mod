@@ -41,6 +41,8 @@ def entry_problem(entry, english, old_english):
     """Why this mapping line cannot work in any language, or None."""
     if entry.key not in english:
         return f"{entry.key} is not in the English table"
+    if tables.is_plural(english[entry.key]):
+        return f"{entry.key} is a plural entry. Those are never carried over from the old strings: remove the line"
     if entry.old not in old_english:
         return f"{entry.key}: the old key {entry.old} does not exist"
     old = old_english[entry.old]
@@ -81,7 +83,9 @@ def translate(entry, how, old_english, old_strings):
     return text, None
 
 
-def digest(text):
+def digest(value):
+    """A short hash of a string, or of a plural entry, which the converter never writes."""
+    text = value if isinstance(value, str) else tables.json.dumps(value, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
 
 
