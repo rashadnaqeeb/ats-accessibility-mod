@@ -1,16 +1,20 @@
-using System;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.View.HUD;
+using Eremite.View.HUD.Goals;
+using Eremite.View.HUD.Monitors;
 using Eremite.WorldMap.UI;
 using Eremite.WorldMap.UI.Perks;
+using TMPro;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.WorldMap {
 	// The world map HUD's Tab stops. Each declares the game's live HUD views afresh on every
-	// render; a line that is a button in the game is one here, and Enter clicks it.
+	// render; a line that is a button in the game is one here, and Enter clicks it. A part the
+	// game hides (the tutorial reveals the HUD piece by piece) is not declared, and a stop with
+	// nothing to declare is absent.
 
 	/// <summary>What waits for the player: the Royal Resupply rewards still to pick. Absent while
 	/// nothing waits.</summary>
@@ -28,13 +32,13 @@ namespace ATSAccessibility.Screens.WorldMap {
 	}
 
 	/// <summary>The cycle: the year and what is left of it, the header the game shows when the
-	/// storm is due, the settlements of this cycle as the calendar marks them, the button that
-	/// ends the cycle, and the cycle's effects.</summary>
+	/// storm is due, the settlements of this cycle as the calendar marks them, and the button that
+	/// ends the cycle.</summary>
 	internal static class CycleStop {
 		public const string Key = "cycle";
 
 		public static void Build(GraphBuilder b) {
-			var calendar = WorldViews.Get<WorldCalendarDisplay>();
+			var calendar = WorldViews.Calendar;
 			if (calendar == null || !GraphBuilderControls.Shown(calendar)) return;
 			b.PushContext(Loc.T("worldmap.cycle.name"));
 			b.Line(calendar, WorldReadouts.Cycle).WithDetails(Details.OfControl(calendar.barTrigger));
@@ -58,6 +62,29 @@ namespace ATSAccessibility.Screens.WorldMap {
 		}
 	}
 
+	/// <summary>The deeds the player tracks (the game's GoalsHUD), each with its progress, under
+	/// the panel's own header. Absent while none is tracked.</summary>
+	internal static class GoalsStop {
+		public const string Key = "goals";
+
+		public static void Build(GraphBuilder b) {
+			var hud = WorldViews.Get<GoalsHUD>();
+			if (hud == null || !GraphBuilderControls.Shown(hud.content)) return;
+			var header = hud.content.Find("HeaderText");
+			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			b.PushContext(title != null ? title.text : Loc.T("worldmap.goals.name"));
+			foreach (var slot in hud.slots) {
+				if (slot == null || slot.model == null) continue;
+				var goal = slot;
+				b.Line(slot, () => goal.objectiveText.text)
+					.WithDetails(Details.Knows(goal.model)
+						? Details.Of(() => goal.model)
+						: Details.OfText(() => goal.model.displayName.Text, () => goal.model.Description));
+			}
+			b.PopContext();
+		}
+	}
+
 	/// <summary>The cycle's effects (the game's CyclePerksHUD): perks with their stacks, and
 	/// abilities with their charges. Absent while there are none.</summary>
 	internal static class EffectsStop {
@@ -69,15 +96,17 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.PushContext(Loc.T("worldmap.effects.name"));
 			foreach (var slot in hud.slots) {
 				if (slot == null || slot.state == null) continue;
-				b.Line(slot, () => Spoken.Join(Details.NameOf(slot.model),
-						slot.state.stacks > 1 ? Loc.T("worldmap.effects.stacks", new { count = slot.state.stacks }) : null))
-					.WithDetails(Details.Of(() => slot.state));
+				var perk = slot;
+				b.Line(slot, () => Spoken.Join(WorldParts.CycleEffect(perk.model),
+						perk.state.stacks > 1 ? Loc.T("worldmap.effects.stacks", new { count = perk.state.stacks }) : null))
+					.WithDetails(Details.Of(() => perk.state));
 			}
 			foreach (var slot in hud.abilitiesSlots) {
 				if (slot == null || slot.state == null) continue;
-				b.Line(slot, () => Spoken.Join(Details.NameOf(slot.model),
-						GameData.Text("WorldUI_CyclePerksHUD_ChargesLeft", slot.state.charges)))
-					.WithDetails(Details.Of(() => slot.model));
+				var ability = slot;
+				b.Line(slot, () => Spoken.Join(Details.NameOf(ability.model),
+						GameData.Text("WorldUI_CyclePerksHUD_ChargesLeft", ability.state.charges)))
+					.WithDetails(Details.Of(() => ability.model));
 			}
 			// The game folds a long list behind this button.
 			if (hud.expandButton != null)
@@ -86,28 +115,16 @@ namespace ATSAccessibility.Screens.WorldMap {
 		}
 	}
 
-	/// <summary>The seals: the fragments held, and the highest seal reforged where the HUD
-	/// shows it.</summary>
+	/// <summary>The seal fragments held, under the name the game's tooltip gives them.</summary>
 	internal static class SealsStop {
 		public const string Key = "seals";
 
 		public static void Build(GraphBuilder b) {
 			var seals = WorldViews.Get<SealsHUD>();
-			bool shown = seals != null && GraphBuilderControls.Shown(seals.fragments);
-			HighestWonSealHUD highest = null;
-			foreach (var view in WorldViews.All<HighestWonSealHUD>())
-				if (GraphBuilderControls.Shown(view)) highest = view;
-			if (!shown && highest == null) return;
-
+			if (seals == null || !GraphBuilderControls.Shown(seals.fragments)) return;
 			b.PushContext(Loc.T("worldmap.seals.name"));
-			if (shown)
-				b.Line(seals.fragments, () => WorldReadouts.Fragments(seals.fragments.counter.text))
-					.WithDetails(Details.OfControl(seals.fragments));
-			if (highest != null) {
-				var view = highest;
-				b.Line(view, () => Loc.T("worldmap.seals.highest", new { name = view.nameText.text }))
-					.WithDetails(Details.OfControl(view.trigger));
-			}
+			b.Line(seals.fragments, () => WorldReadouts.Fragments(seals.fragments.counter.text))
+				.WithDetails(Details.OfControl(seals.fragments));
 			b.PopContext();
 		}
 	}
@@ -125,69 +142,71 @@ namespace ATSAccessibility.Screens.WorldMap {
 		}
 	}
 
-	/// <summary>The tutorials list (WorldTutorialsHUD): the button that folds it away, and while
-	/// it is unfolded each tutorial, with "completed" where the game marks it. Enter on one asks
-	/// the game's own question before it starts. The Queen's Hand trial has no such list.</summary>
+	/// <summary>The tutorials panel (WorldTutorialsHUD): the button that slides it away, and
+	/// while it is out each tutorial, with "completed" where the game marks it, and the
+	/// encyclopedia topics the game suggests reading. Enter on a tutorial asks the game's own
+	/// question before it starts. Enter on a topic opens it; Backspace dismisses it, as the right
+	/// click does. The Queen's Hand trial has no such panel.</summary>
 	internal static class TutorialsStop {
 		public const string Key = "tutorials";
 
 		public static void Build(GraphBuilder b) {
 			var hud = WorldViews.Get<WorldTutorialsHUD>();
 			if (hud == null || MB.IronmanService.IsIronmanMode || !GraphBuilderControls.Shown(hud.button)) return;
-			b.PushContext(Loc.T("worldmap.tutorials.name"));
-			b.Toggle(hud.button, () => hud.IsShown, () => Loc.T("worldmap.tutorials.list"));
-			if (hud.IsShown)
+			b.PushContext(GameData.Text("WorldUI_WorldTutorialsHUD_Header"));
+			var about = hud.transform.Find("Content/MainPanel/Desc");
+			var node = b.Toggle(hud.button, () => hud.IsShown, () => Loc.T("worldmap.tutorials.list"));
+			if (about != null) node.WithDetails(Details.OfText(() => about.GetComponent<TMP_Text>()?.text));
+			// The button only slides the panel off the screen: its objects stay active.
+			if (hud.IsShown) {
 				foreach (var slot in hud.slots) {
 					if (slot == null) continue;
-					b.Button(slot.button, () => slot.label.text)
-						.WithValue(() => slot.completedMarker.activeSelf ? Loc.T("worldmap.tutorials.completed") : null)
-						.WithDetails(Details.OfControl(slot.trigger))
-						.WithRefusal(() => slot.button.interactable ? null : slot.GetTooltipDesc());
+					var tutorial = slot;
+					b.Button(slot.button, () => tutorial.label.text)
+						.WithValue(() => tutorial.completedMarker.activeSelf ? Loc.T("worldmap.tutorials.completed") : null)
+						.WithDetails(Details.OfControl(tutorial.trigger))
+						.WithRefusal(() => tutorial.button.interactable ? null : tutorial.GetTooltipDesc());
 				}
+				Topics(b, hud.GetComponent<TopicsWorldHUD>());
+			}
 			b.PopContext();
+		}
+
+		private static void Topics(GraphBuilder b, TopicsWorldHUD topics) {
+			if (topics == null || topics.content == null || !topics.content.activeInHierarchy) return;
+			var header = topics.content.transform.Find("Header");
+			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			if (title != null) b.PushContext(title.text);
+			foreach (var slot in topics.slots) {
+				if (!GraphBuilderControls.Shown(slot) || slot.topic == null) continue;
+				var topic = slot;
+				// The game fills the same slots again when a topic is dismissed: focus follows the topic.
+				b.AddItem(ControlId.Referenced(slot.topic, "worldmap:topic:" + slot.topic.Name),
+					ControlNodes.Button(slot.button, () => topic.contentText.text));
+			}
+			if (title != null) b.PopContext();
 		}
 	}
 
-	/// <summary>The HUD's buttons that open something: the citadel, and the windows the game
-	/// puts beside the map. A locked one says the game's own reason.</summary>
+	/// <summary>The HUD's buttons that open something: the Smoldering City, the daily and the
+	/// training expedition. A locked one says the game's own reason. (The world menu's button is
+	/// Escape on the map.)</summary>
 	internal static class WindowsStop {
 		public const string Key = "windows";
 
 		public static void Build(GraphBuilder b) {
 			b.PushContext(Loc.T("worldmap.windows.name"));
 			foreach (var view in WorldViews.All<EnterCitadelButton>())
-				Window(b, view.button, "worldmap.windows.citadel");
-			foreach (var view in WorldViews.All<CapitalUpgradesPopupButton>()) {
-				var upgrades = view;
-				Window(b, view.button, "worldmap.windows.upgrades")
-					.WithValue(() => upgrades.indicator != null && GraphBuilderControls.Shown(upgrades.indicator) ? upgrades.indicator.text : null);
-			}
-			foreach (var view in WorldViews.All<CapitalGoalsButton>()) {
-				var deeds = view;
-				Window(b, view.button, "worldmap.windows.deeds")
-					.WithValue(() => deeds.amountCounter != null && GraphBuilderControls.Shown(deeds.amountCounter)
-						? Loc.T("worldmap.windows.deeds.ready", new { count = deeds.amountCounter.text })
-						: null)
-					.WithRefusal(() => deeds.button.interactable ? null : deeds.GetTooltipDesc());
-			}
-			foreach (var view in WorldViews.All<GamesHistoryPopupButton>())
-				Window(b, view.button, "worldmap.windows.history");
+				b.Button(view.button);
 			foreach (var view in WorldViews.All<DailyChallengePopupButton>()) {
 				var daily = view;
-				Window(b, view.button, "worldmap.windows.daily")
-					.WithRefusal(() => daily.button.interactable ? null : daily.GetTooltipDesc());
+				b.Button(view.button).WithRefusal(() => daily.button.interactable ? null : daily.GetTooltipDesc());
 			}
 			foreach (var view in WorldViews.All<CustomGamePopupButton>()) {
 				var training = view;
-				Window(b, view.button, "worldmap.windows.training")
-					.WithRefusal(() => training.button.interactable ? null : training.GetTooltipDesc());
+				b.Button(view.button).WithRefusal(() => training.button.interactable ? null : training.GetTooltipDesc());
 			}
 			b.PopContext();
 		}
-
-		// A window's button under the name the game gives it (its text or its tooltip), else the
-		// mod's own word for it.
-		private static NodeVtable Window(GraphBuilder b, Component button, string nameKey)
-			=> b.Button(button, () => ControlLabels.Of(button) ?? Loc.T(nameKey));
 	}
 }

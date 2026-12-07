@@ -11,6 +11,7 @@ using Eremite.WorldMap.UI;
 using Eremite.WorldMap.UI.CustomGames;
 using Eremite.WorldMap.UI.ModifierPick;
 using Eremite.WorldMap.UI.WorldEvents;
+using TMPro;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.WorldMap {
@@ -40,6 +41,12 @@ namespace ATSAccessibility.Screens.WorldMap {
 			return model != null ? model.good : null;
 		}
 
+		/// <summary>The words a search field shows while empty ("Search..."): its name.</summary>
+		public static string Placeholder(TMP_InputField field) {
+			var text = field.placeholder as TMP_Text;
+			return text != null ? text.text : null;
+		}
+
 		/// <summary>A citadel resource slot as a line, with the good's details on Space.</summary>
 		public static NodeVtable Currency(this GraphBuilder b, MetaCurrencySlot slot)
 			=> b.Line(slot, () => Currency(slot.currency)).WithDetails(Details.Of(() => CurrencyGood(slot.currency)));
@@ -62,16 +69,21 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		protected override void Build(GraphBuilder b, CycleEffectsPickPopup popup) {
 			b.BeginStop("options");
+			b.Dialogue(popup, "Dialogue");
+			var footnote = popup.content != null ? popup.content.Find("Footnote") : null;
+			if (footnote != null) b.Text(footnote.GetComponent<TMP_Text>());
 			b.Line("worldmap:resupply:owed", () => Loc.T("worldmap.resupply.owed", new { count = Owed }));
 			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				if (first) b.SetStart(ControlNodes.Id(slot.button));
 				first = false;
-				b.Button(slot.button, () => slot.nameText.text)
-					.WithValue(() => slot.model != null ? slot.model.Description : null)
-					.WithDetails(Details.Of(() => slot.model))
-					.WithResult(() => slot.nameText.text, name => Owed > 0
+				var option = slot;
+				b.Button(slot.button, () => option.nameText.text)
+					// The card's own description.
+					.WithValue(() => option.effectSlot.desc != null ? option.effectSlot.desc.text : null)
+					.WithDetails(Details.Of(() => option.model))
+					.WithResult(() => option.nameText.text, name => Owed > 0
 						? Loc.T("worldmap.resupply.picked_more", new { name, count = Owed })
 						: Loc.T("common.pick.picked", new { name }));
 			}
@@ -105,16 +117,20 @@ namespace ATSAccessibility.Screens.WorldMap {
 	}
 
 	/// <summary>What a world event's decision came to (WorldEventRewardsPopup): the outcome and the
-	/// cycle effects it gives. Closing it takes them.</summary>
+	/// cycle effects it gives. OK, or Escape, closes it and takes them.</summary>
 	public sealed class WorldEventRewardsScreen: PopupScreen<WorldEventRewardsPopup> {
 		public WorldEventRewardsScreen() : base(title: p => p.header, close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, WorldEventRewardsPopup popup) {
 			b.BeginStop("result");
 			b.Text(popup.desc);
+			var header = popup.content != null ? popup.content.Find("RewardsHeader") : null;
+			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			if (title != null) b.PushContext(title.text);
 			foreach (var slot in popup.cycleEffectsSlots) b.CycleEffect(slot);
+			if (title != null) b.PopContext();
 			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
+			b.Button(popup.hideButton);
 		}
 	}
 
@@ -125,12 +141,12 @@ namespace ATSAccessibility.Screens.WorldMap {
 	/// field cannot have says the game's reason.
 	/// </summary>
 	public sealed class ModifierPickScreen: PopupScreen<ModifierPickPopup> {
-		public ModifierPickScreen() : base(titleKey: "worldmap.modifierpick.title", close: p => p.hideButton) { }
+		public ModifierPickScreen() : base(close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, ModifierPickPopup popup) {
 			var search = popup.searchBar;
 			b.BeginStop("search");
-			b.TextField(search.inputField, () => Loc.T("worldmap.pick.search"));
+			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
 			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear"));
 			b.Dropdown(search.typeDropdown, () => Loc.T("worldmap.modifierpick.kind"));
 
@@ -154,16 +170,16 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 	/// <summary>
 	/// Choosing a custom game's forest mysteries (SeasonalEffectsPickPopup, opened from the
-	/// training expedition's window). The search, then the mysteries as switches, then Confirm
-	/// with the count, and Cancel.
+	/// training expedition's window). The search, then the mysteries as switches, then the pick
+	/// button with the count, and Close, which keeps the mysteries as they were.
 	/// </summary>
 	public sealed class SeasonalEffectsPickScreen: PopupScreen<SeasonalEffectsPickPopup> {
-		public SeasonalEffectsPickScreen() : base(titleKey: "worldmap.seasonalpick.title", close: p => p.hideButton) { }
+		public SeasonalEffectsPickScreen() : base(close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, SeasonalEffectsPickPopup popup) {
 			var search = popup.searchBar;
 			b.BeginStop("search");
-			b.TextField(search.inputField, () => Loc.T("worldmap.pick.search"));
+			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
 			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear"));
 
 			b.BeginStop("effects");
@@ -177,42 +193,121 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text);
-			b.Button(popup.hideButton, () => ControlLabels.Of(popup.hideButton) ?? Loc.T("worldmap.pick.cancel"));
+			b.Close(popup.hideButton);
 		}
 	}
 
 	/// <summary>
-	/// The end of a cycle (WorldCycleEndPopup): what the cycle earned, then Confirm, which ends
-	/// it and makes a new world. Escape closes the summary and ends nothing.
+	/// The end of a cycle (WorldCycleEndPopup). Tab stops as the summary lays them out: the seal
+	/// contracts for the next cycle (switches), what the citadel unlocked this cycle, the level,
+	/// the cycle's numbers, what the seal fragments pay, and the button that ends the cycle and
+	/// makes a new world. Escape closes the summary and ends nothing.
 	/// </summary>
 	public sealed class WorldCycleEndScreen: PopupScreen<WorldCycleEndPopup> {
 		public WorldCycleEndScreen() : base(close: p => p.closeButton) { }
 
 		protected override void Build(GraphBuilder b, WorldCycleEndPopup popup) {
+			var content = Content(popup);
 			b.BeginStop("summary");
-			Reader(b, popup)
-				.Skip(popup.closeButton, popup.confirmButton)
-				.On<CapitalUpgradePreviewSlot>(slot => b.Line(slot, () => slot.model != null ? slot.model.displayName.Text : null)
-					.WithDetails(Details.OfControl(slot)))
-				.On<CycleEndCurrencySlot>(slot => b.Line(slot, () => Currency(slot)).WithDetails(Details.Of(() => slot.model != null ? slot.model.good : null)))
-				.On<MetaCurrencySlot>(slot => b.Currency(slot))
-				.On<SealFragmentsSlot>(slot => b.Line(slot, () => WorldReadouts.Fragments(slot.counter.text)))
-				.Read(Content(popup));
+			b.Text(popup.desc);
+			Contracts(b, content.GetComponentInChildren<SealContractsPanel>(false));
+			Unlocks(b, popup);
+			Level(b, popup.levelPanel);
+			Stats(b, content.GetComponentInChildren<CycleStatsPanel>(false));
+			Rewards(b, content.GetComponentInChildren<CycleRewardsPanel>(false));
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton);
 			b.Close(popup.closeButton);
 		}
 
-		// A citadel resource over the cycle: what it earned, what the upgrades bought with it
-		// cost, and what is left.
-		private static string Currency(CycleEndCurrencySlot slot) {
-			if (slot.model == null) return null;
-			return Loc.T("worldmap.cycleend.currency", new {
-				name = slot.model.DisplayName,
-				gained = slot.gained.text,
-				spent = slot.spent.text,
-				left = slot.left.text,
-			});
+		// The header a block of the summary carries, as the block's name.
+		private static void Begin(GraphBuilder b, string stop, Component panel) {
+			b.BeginStop(stop);
+			var header = panel.transform.Find("BG/Header");
+			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			b.PushContext(title != null ? title.text : "");
+		}
+
+		// Which seals the next cycle may offer: a switch each, with the game's own words for
+		// what the seal asks, or for why it cannot be switched now.
+		private static void Contracts(GraphBuilder b, SealContractsPanel panel) {
+			if (panel == null || !GraphBuilderControls.Shown(panel)) return;
+			Begin(b, "contracts", panel);
+			// Until a high enough seal is reforged the game covers the list and says so.
+			if (panel.lockedContent.activeInHierarchy)
+				b.Line(panel.trigger, panel.GetTooltipDesc);
+			foreach (var slot in panel.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				var seal = slot;
+				b.Toggle(slot.toggle, () => seal.label.text)
+					.WithDetails(Details.OfText(() => seal.label.text, seal.GetTooltipDesc))
+					.WithRefusal(() => seal.IsInteractable() ? null : seal.GetTooltipDesc());
+			}
+			b.PopContext();
+		}
+
+		private static void Unlocks(GraphBuilder b, WorldCycleEndPopup popup) {
+			CapitalUpgradePreviewSlot first = null;
+			foreach (var slot in popup.slots)
+				if (GraphBuilderControls.Shown(slot)) { first = slot; break; }
+			if (first == null) return;
+			b.BeginStop("unlocks");
+			var header = Content(popup).Find("Unlocks Content/BG/Header");
+			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			b.PushContext(title != null ? title.text : "");
+			foreach (var slot in popup.slots) {
+				if (slot == null || slot.model == null) continue;
+				var upgrade = slot;
+				b.Line(slot, () => MB.IsIronman && !string.IsNullOrEmpty(upgrade.model.ironmanDisplayName.Text)
+						? upgrade.model.ironmanDisplayName.Text
+						: upgrade.model.displayName.Text)
+					.WithDetails(Details.OfControl(upgrade));
+			}
+			b.PopContext();
+		}
+
+		private static void Level(GraphBuilder b, WorldCycleEndLevelPanel panel) {
+			if (panel == null || !GraphBuilderControls.Shown(panel)) return;
+			Begin(b, "level", panel);
+			b.Text(panel.level);
+			b.Line(panel.progressBar, () => Loc.T("worldmap.cycleend.exp", new {
+				exp = Mathf.RoundToInt(panel.progressBar.value),
+				target = Mathf.RoundToInt(panel.progressBar.maxValue),
+			}));
+			b.Text(panel.gainedExp);
+			b.PopContext();
+		}
+
+		private static void Stats(GraphBuilder b, CycleStatsPanel panel) {
+			if (panel == null || !GraphBuilderControls.Shown(panel)) return;
+			Begin(b, "stats", panel);
+			foreach (var value in new[] { panel.gamesWon, panel.gamesLost, panel.totalSealFragments,
+				panel.spentSealFragments, panel.positiveModifiers, panel.negativeModifiers }) {
+				if (value == null) continue;
+				var number = value;
+				// Each number sits beside its own label.
+				var label = value.transform.parent.Find("Label");
+				var name = label != null ? label.GetComponent<TMP_Text>() : null;
+				b.Line(value, () => name != null
+					? Loc.T("worldmap.fact", new { label = name.text, value = number.text })
+					: number.text);
+			}
+			b.PopContext();
+		}
+
+		// What the cycle pays: for the seal reforged in it, if any, and for the fragments left.
+		private static void Rewards(GraphBuilder b, CycleRewardsPanel panel) {
+			if (panel == null || !GraphBuilderControls.Shown(panel)) return;
+			Begin(b, "rewards", panel);
+			if (panel.sealRewardsContent.activeInHierarchy) {
+				b.Line(panel.sealTooltipTrigger, panel.GetSealTooltipHeader)
+					.WithDetails(Details.OfText(panel.GetSealTooltipHeader, panel.GetSealTooltipDesc));
+				foreach (var slot in panel.sealRewards) b.Currency(slot);
+			}
+			b.Line(panel.sealFragments, () => WorldReadouts.Fragments(panel.sealFragments.counter.text))
+				.WithDetails(Details.OfControl(panel.sealFragments));
+			foreach (var slot in panel.fragmentsRewards) b.Currency(slot);
+			b.PopContext();
 		}
 	}
 }

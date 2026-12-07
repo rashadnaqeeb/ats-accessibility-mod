@@ -62,7 +62,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 		// Ctrl+E: the calendar's own finish button, which opens the cycle summary (or, in the
 		// Queen's Hand trial, the game's question about giving the trial up).
 		private static void EndCycle() {
-			var calendar = WorldViews.Get<WorldCalendarDisplay>();
+			var calendar = WorldViews.Calendar;
 			if (calendar == null || !Press.Left(calendar.finishButton)) ControlNodes.Refuse();
 		}
 
