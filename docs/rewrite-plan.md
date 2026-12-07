@@ -297,3 +297,6 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K1 b8ae11e merged (rewards refills no longer say "Map"); T1 check queued.
 - K1 cd11ea2 merged (`Press.Usable`). The settled owners' screens (trader, payments, trade routes, recipes, service buildings, build stop, glade events) were moved onto it here; not heard in the game yet, K1's queued run and the next smoke test cover it.
 - S2 and X1 key change merged (passed by T1); both settled.
+- E2 merged and settled 2026-12-07: encyclopedia, tutorial texts with keyboard hints, intro; the scripted parts of tutorials 1 to 4 and the world tour to the embark screen passed, including the rewards popup in the world tour. Shift+F1 repeats the instruction. No tutorial has been played to its end by keys alone: R3 does that. Every view in `docs/coverage.md` is now covered.
+  - Passed to K3: "Map" before "You Lost" on Skip Tutorial; after "Choose any map tile" the map is not named.
+- Before wave 5 starts: E1 (glade reveal, plurals), M1 (window sounds, question mark), K1 and K3 (small rechecks).

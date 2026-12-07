@@ -58,7 +58,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 ## Popups, both scenes
 
 - GoalsPopup (deeds): W2, done
-- WikiPopup (encyclopedia): E2, open
+- WikiPopup (encyclopedia): E2, done
 - OptionsPopup: K1, done
 - DecisionPopup: K1, done
 - TwitchErrorPopup: K1, untested
@@ -121,8 +121,8 @@ States: done (tested in the game), untested (registered, not yet tested), open (
   - LakePanel: S2, done
 - EmbarkScreen with BuildingsPickScreen and TownNamePanel: W1, done
 - Shared widgets that take over the pointer (GoodsMenu, IngredientsMenu, every RadialMenu, GoodSlider, SimpleStorageGoodSlotTooltip, BuildingsSmallListTooltip), in `src/Screens/Common/PickerScreens.cs`: K1, done. BuildingsListTooltip is never used by the game.
-- TutorialTooltip and the tutorial overlays: E2, open
-- Intro scene: E2, open
+- TutorialTooltip and the tutorial overlays: E2, done
+- Intro scene: E2, done
 - Ironman end cutscene: W2, done
 - CapitalHUD (the capital itself: level, experience, buttons for upgrades, deeds, home and history; a world-scene view, not a popup): W2, done
 - LoadingScreen: no screen by design; all screens are suspended while it is up
