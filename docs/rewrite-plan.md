@@ -294,3 +294,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - Not tested: embarkation perks and hand-picked mysteries in training expeditions.
   - The game's own: leaving the result screen early skips the last level-up popup (the level counts); rewards granted while the popup fills leave a wrong level on it; under CrossOver a deleted profile stays in the list (IOException).
   - Open with K1: refilling the open rewards popup says "Map" first. Settle W2 when K1 has it.
+- K1 b8ae11e merged (rewards refills no longer say "Map"); T1 check queued.
