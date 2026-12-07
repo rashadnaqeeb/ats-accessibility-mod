@@ -29,9 +29,6 @@ namespace ATSAccessibility.Map.Scanner {
 		public static int Compare(ScanPos a, ScanPos b) => a.Y != b.Y ? a.Y.CompareTo(b.Y) : a.X.CompareTo(b.X);
 	}
 
-	/// <summary>The four directions the scanner can be limited to.</summary>
-	public enum ScanDirection { North, East, South, West }
-
 	/// <summary>
 	/// One findable thing, produced by a backend's <see cref="IScanBackend.Scan"/>. A backend makes
 	/// fresh entries on every scan and keeps none.
@@ -199,10 +196,6 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>The same as one distance and the nearest of eight compass points ("6ne").</summary>
 		string CompassString(ScanPos from, ScanPos to);
 
-		/// <summary>Whether <paramref name="to"/> lies in the quarter circle that opens from
-		/// <paramref name="from"/> towards <paramref name="direction"/>. The same place always does.</summary>
-		bool InArc(ScanPos from, ScanPos to, ScanDirection direction);
-
 		/// <summary>How far right and how far up <paramref name="to"/> is on screen, in grid steps:
 		/// the beep's pan and pitch.</summary>
 		void Displacement(ScanPos from, ScanPos to, out double right, out double up);
@@ -210,8 +203,6 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>The spoken coordinates of a place. Empty when the map has none to give.</summary>
 		string CoordinateString(ScanPos position);
 
-		/// <summary>The spoken name of a direction ("north", or "n").</summary>
-		string DirectionName(ScanDirection direction);
 	}
 
 	/// <summary>What the navigator needs from the map it runs on.</summary>
@@ -231,9 +222,6 @@ namespace ATSAccessibility.Map.Scanner {
 
 		/// <summary>Setting: one distance and a compass point instead of steps along the axes.</summary>
 		bool CompassDirection { get; }
-
-		/// <summary>Setting: the direction keys may limit the scanner to one direction.</summary>
-		bool DirectionScope { get; }
 
 		/// <summary>Setting: each entry is followed by its coordinates.</summary>
 		bool Coordinates { get; }

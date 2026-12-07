@@ -113,74 +113,6 @@ namespace ATSAccessibility.Tests
             Assert.Equal("2 southwest", _geometry.CompassString(P(0, 0), P(-1, -1)));
         }
 
-        // ===== InArc =====
-
-        [Fact]
-        public void InArcDueWestPassesWestOnly()
-        {
-            Assert.True(_geometry.InArc(P(0, 0), P(-3, 0), ScanDirection.West));
-            Assert.False(_geometry.InArc(P(0, 0), P(-3, 0), ScanDirection.East));
-            Assert.False(_geometry.InArc(P(0, 0), P(-3, 0), ScanDirection.North));
-            Assert.False(_geometry.InArc(P(0, 0), P(-3, 0), ScanDirection.South));
-        }
-
-        [Fact]
-        public void InArcDueEastPassesEastOnly()
-        {
-            Assert.True(_geometry.InArc(P(0, 0), P(3, 0), ScanDirection.East));
-            Assert.False(_geometry.InArc(P(0, 0), P(3, 0), ScanDirection.West));
-            Assert.False(_geometry.InArc(P(0, 0), P(3, 0), ScanDirection.North));
-            Assert.False(_geometry.InArc(P(0, 0), P(3, 0), ScanDirection.South));
-        }
-
-        [Fact]
-        public void InArcDueNorthPassesNorth()
-        {
-            Assert.True(_geometry.InArc(P(0, 0), P(0, 2), ScanDirection.North));
-            Assert.False(_geometry.InArc(P(0, 0), P(0, 2), ScanDirection.South));
-            Assert.False(_geometry.InArc(P(0, 0), P(0, 2), ScanDirection.East));
-        }
-
-        [Fact]
-        public void InArcDueSouthPassesSouth()
-        {
-            Assert.True(_geometry.InArc(P(0, 0), P(0, -2), ScanDirection.South));
-            Assert.False(_geometry.InArc(P(0, 0), P(0, -2), ScanDirection.North));
-            Assert.False(_geometry.InArc(P(0, 0), P(0, -2), ScanDirection.West));
-        }
-
-        // The hex test's 60-degree NE step had no square counterpart; on the square grid an exact
-        // diagonal sits on the boundary and belongs to both neighbouring quarters.
-        [Fact]
-        public void InArcDiagonalBelongsToBothNeighbours()
-        {
-            Assert.True(_geometry.InArc(P(0, 0), P(1, 1), ScanDirection.North));
-            Assert.True(_geometry.InArc(P(0, 0), P(1, 1), ScanDirection.East));
-            Assert.False(_geometry.InArc(P(0, 0), P(1, 1), ScanDirection.West));
-            Assert.False(_geometry.InArc(P(0, 0), P(1, 1), ScanDirection.South));
-            Assert.True(_geometry.InArc(P(0, 0), P(-2, -2), ScanDirection.West));
-            Assert.True(_geometry.InArc(P(0, 0), P(-2, -2), ScanDirection.South));
-            Assert.False(_geometry.InArc(P(0, 0), P(-2, -2), ScanDirection.North));
-        }
-
-        [Fact]
-        public void InArcJustOffTheDiagonalBelongsToOneQuarter()
-        {
-            Assert.True(_geometry.InArc(P(0, 0), P(2, 1), ScanDirection.East));
-            Assert.False(_geometry.InArc(P(0, 0), P(2, 1), ScanDirection.North));
-            Assert.True(_geometry.InArc(P(0, 0), P(1, 2), ScanDirection.North));
-            Assert.False(_geometry.InArc(P(0, 0), P(1, 2), ScanDirection.East));
-            Assert.True(_geometry.InArc(P(0, 0), P(-1, -2), ScanDirection.South));
-            Assert.False(_geometry.InArc(P(0, 0), P(-1, -2), ScanDirection.West));
-        }
-
-        [Fact]
-        public void InArcZeroDeltaAlwaysTrue()
-        {
-            foreach (ScanDirection direction in Enum.GetValues(typeof(ScanDirection)))
-                Assert.True(_geometry.InArc(P(5, 5), P(5, 5), direction));
-        }
-
         // ===== Displacement, names, coordinates =====
 
         [Fact]
@@ -189,18 +121,6 @@ namespace ATSAccessibility.Tests
             _geometry.Displacement(P(2, 3), P(5, 1), out double right, out double up);
             Assert.Equal(3, right);
             Assert.Equal(-2, up);
-        }
-
-        [Fact]
-        public void DirectionNameShortAndLong()
-        {
-            Assert.Equal("n", _geometry.DirectionName(ScanDirection.North));
-            Assert.Equal("e", _geometry.DirectionName(ScanDirection.East));
-            Assert.Equal("s", _geometry.DirectionName(ScanDirection.South));
-            Assert.Equal("w", _geometry.DirectionName(ScanDirection.West));
-            _long = true;
-            Assert.Equal("north", _geometry.DirectionName(ScanDirection.North));
-            Assert.Equal("west", _geometry.DirectionName(ScanDirection.West));
         }
 
         [Fact]
@@ -254,35 +174,5 @@ namespace ATSAccessibility.Tests
             Assert.Equal("e", ScanBearing.Point(r, u)); // the last bin wraps back to e
         }
 
-        [Fact]
-        public void BearingInArcQuartersTileTheCircle()
-        {
-            // Every bearing falls in at least one quarter, and only a diagonal falls in two.
-            foreach (ScanDirection direction in Enum.GetValues(typeof(ScanDirection)))
-                Assert.True(ScanBearing.InArc(0, 0, direction));
-            for (int degrees = 0; degrees < 360; degrees++)
-            {
-                var (r, u) = AtDegrees(degrees);
-                int count = 0;
-                foreach (ScanDirection direction in Enum.GetValues(typeof(ScanDirection)))
-                    if (ScanBearing.InArc(r, u, direction)) count++;
-                Assert.Equal(degrees % 90 == 45 ? 2 : 1, count);
-            }
-        }
-
-        [Fact]
-        public void BearingInArcCentresAreTheCompassDirections()
-        {
-            Assert.True(ScanBearing.InArc(1, 0, ScanDirection.East));
-            Assert.True(ScanBearing.InArc(0, 1, ScanDirection.North));
-            Assert.True(ScanBearing.InArc(-1, 0, ScanDirection.West));
-            Assert.True(ScanBearing.InArc(0, -1, ScanDirection.South));
-            var (r, u) = AtDegrees(44);
-            Assert.True(ScanBearing.InArc(r, u, ScanDirection.East));
-            Assert.False(ScanBearing.InArc(r, u, ScanDirection.North));
-            (r, u) = AtDegrees(316); // 44 degrees below east: still the east quarter
-            Assert.True(ScanBearing.InArc(r, u, ScanDirection.East));
-            Assert.False(ScanBearing.InArc(r, u, ScanDirection.South));
-        }
     }
 }

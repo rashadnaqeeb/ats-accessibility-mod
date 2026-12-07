@@ -14,14 +14,6 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public string CompassString(ScanPos from, ScanPos to) => HexGeometry.Bearing(Cube(from), Cube(to));
 
-		public bool InArc(ScanPos from, ScanPos to, ScanDirection direction) {
-			float centre = direction == ScanDirection.North ? HexGeometry.ArcNorth
-				: direction == ScanDirection.East ? HexGeometry.ArcEast
-				: direction == ScanDirection.South ? HexGeometry.ArcSouth
-				: HexGeometry.ArcWest;
-			return HexGeometry.BearingInArc(Cube(from), Cube(to), centre, HexGeometry.QuarterArc);
-		}
-
 		public void Displacement(ScanPos from, ScanPos to, out double right, out double up) {
 			var displacement = HexGeometry.Displacement(Cube(from), Cube(to));
 			right = displacement.x;
@@ -29,10 +21,5 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		public string CoordinateString(ScanPos position) => HexGeometry.Coordinates(Cube(position));
-
-		public string DirectionName(ScanDirection direction)
-			=> HexGeometry.DirectionText(direction == ScanDirection.North ? "n"
-				: direction == ScanDirection.East ? "e"
-				: direction == ScanDirection.South ? "s" : "w");
 	}
 }
