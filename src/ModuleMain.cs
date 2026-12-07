@@ -49,6 +49,7 @@ namespace ATSAccessibility {
 			Screens.Economy.EconomyRegistration.RegisterInput();
 			Screens.WorldMap.WorldMapRegistration.RegisterInput();
 			Map.Scanner.ScannerRegistration.RegisterInput(); // after both maps: it registers through their keys
+			Map.Tools.MapToolsRegistration.RegisterInput();  // after the settlement map, through its keys
 			Screens.Meta.MetaRegistration.RegisterInput();
 			Screens.Guidance.GuidanceRegistration.RegisterInput();
 			Screens.Mod.ModRegistration.RegisterInput();
@@ -69,6 +70,7 @@ namespace ATSAccessibility {
 			Screens.Economy.EconomyRegistration.RegisterSettings();
 			Screens.WorldMap.WorldMapRegistration.RegisterSettings();
 			Map.Scanner.ScannerRegistration.RegisterSettings();
+			Map.Tools.MapToolsRegistration.RegisterSettings();
 			Screens.Meta.MetaRegistration.RegisterSettings();
 			Screens.Guidance.GuidanceRegistration.RegisterSettings();
 			Screens.Mod.ModRegistration.RegisterSettings();
@@ -91,6 +93,7 @@ namespace ATSAccessibility {
 			Screens.Economy.EconomyRegistration.RegisterScreens();
 			Screens.WorldMap.WorldMapRegistration.RegisterScreens();
 			Map.Scanner.ScannerRegistration.RegisterScreens();
+			Map.Tools.MapToolsRegistration.RegisterScreens();
 			Screens.Meta.MetaRegistration.RegisterScreens();
 			Screens.Guidance.GuidanceRegistration.RegisterScreens();
 			Screens.Mod.ModRegistration.RegisterScreens();
@@ -135,6 +138,7 @@ namespace ATSAccessibility {
 			Stage("focus", FocusMode.Tick);
 			Stage("input", InputManager.Tick);
 			Stage("screens", ScreenManager.Tick);
+			Stage("map tools", Map.Tools.MapToolsRegistration.Tick); // adopts a placement the game started
 			Stage("typeahead", UI.Navigation.TickTypeahead); // typed letters, after dispatch
 			Stage("mod", Screens.Mod.ModRegistration.Tick);
 			Stage("events", Events.EventsRegistration.Tick);
@@ -169,6 +173,7 @@ namespace ATSAccessibility {
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
 			Step("probe", Dev.Probe.Dispose);
 #endif
+			Step("map tools", Map.Tools.MapToolsRegistration.Dispose);
 			Step("events", Events.EventsRegistration.Dispose);
 			Step("mod menu", Screens.Mod.ModRegistration.Dispose);
 			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
