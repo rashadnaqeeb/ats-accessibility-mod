@@ -163,8 +163,11 @@ namespace ATSAccessibility.Screens.Choices {
 		/// <param name="option">What the slot holds, to tell that it was replaced.</param>
 		/// <param name="name">The option's name.</param>
 		/// <param name="line">The option as it is read on arrival.</param>
+		/// <param name="first">The pick button of the first option now shown, for the popups whose
+		/// next pick can have fewer options: when this slot is gone focus moves there, and it is
+		/// read after the result.</param>
 		public static NodeVtable WithPick(this NodeVtable node, Component button, Component slot, Func<bool> shown, Func<object> option,
-			Func<string> name, Func<string> line) {
+			Func<string> name, Func<string> line, Func<Component> first = null) {
 			bool pressed = false;
 			object was = null;
 			string picked = null;
@@ -173,6 +176,10 @@ namespace ATSAccessibility.Screens.Choices {
 				picked = name();
 				pressed = Press.Left(button);
 				if (!pressed) ControlNodes.Refuse();
+				else if (first != null && shown() && !GraphBuilderControls.Shown(slot)) {
+					var next = first();
+					if (next != null) Navigation.FocusNode(ControlNodes.Id(next));
+				}
 			};
 			node.StateText = () => {
 				if (!pressed) return null;

@@ -29,7 +29,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
 					.WithDetails(Details.Of(() => slot.model))
-					.WithPick(slot.button, slot, popup.IsShown, () => slot.model, () => slot.nameText.text, () => Line(slot));
+					.WithPick(slot.button, slot, popup.IsShown, () => slot.model, () => slot.nameText.text, () => Line(slot), () => First(popup));
 			}
 
 			b.BeginStop("buttons");
@@ -50,6 +50,12 @@ namespace ATSAccessibility.Screens.Choices {
 		});
 
 		private static string Line(RewardPickSlot slot) => ChoiceParts.Join(new[] { slot.nameText.text, Value(slot) });
+
+		private static UnityEngine.Component First(RewardPickPopup popup) {
+			foreach (var slot in popup.slots)
+				if (GraphBuilderControls.Shown(slot)) return slot.button;
+			return null;
+		}
 
 		// The cornerstones on offer, by name: what a reroll, an extra option or a skip changed.
 		private static string Names(RewardPickPopup popup) {
