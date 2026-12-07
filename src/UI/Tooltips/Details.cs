@@ -44,9 +44,11 @@ namespace ATSAccessibility.UI.Tooltips {
 		public static Action OfText(Func<string> header, Func<string> body) =>
 			() => Open(new Renderers.PlainDetails(header?.Invoke(), body?.Invoke()));
 
-		/// <summary>Sets a node's details and returns the node, for use inside a declaration.</summary>
+		/// <summary>Sets a node's details and returns the node, for use inside a declaration.
+		/// An action (what <see cref="Of(object)"/> and its siblings return) is taken as it is, so
+		/// <c>.WithDetails(model)</c> and <c>.WithDetails(Details.Of(model))</c> mean the same.</summary>
 		public static NodeVtable WithDetails(this NodeVtable node, object thing) {
-			node.OnDetails = Of(thing);
+			node.OnDetails = thing as Action ?? Of(thing);
 			return node;
 		}
 
