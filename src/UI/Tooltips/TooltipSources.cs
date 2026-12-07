@@ -102,6 +102,15 @@ namespace ATSAccessibility.UI.Tooltips {
 			// Orders.
 			Rest<ObjectiveSlot>(s => s.logic == null ? null : new OrderObjective(s.logic, s.state));
 
+			// Trade routes and trends.
+			Rest<TradeTownSlot>(s => s.state);
+			Rest<ActiveRouteSlot>(s => s.state);
+			Rest<Eremite.View.Trends.StorageOperationSlot>(s => s.operation);
+
+			// The cornerstone forge: the condition picked, and each one its radial menu offers.
+			Rest<HookPickButton>(b => b.perkCrafter == null ? null : new HookDetails(b.perkCrafter));
+			Rest<HookRadialSlot>(s => s.perkCrafter == null || s.option == null ? null : new HookDetails(s.perkCrafter, s.option));
+
 			// Tooltips that hold the model they show, for triggers not listed above.
 			Show<BuildButtonTooltip>(t => t.model);
 			Show<RaceSlotTooltip>(t => t.race);
