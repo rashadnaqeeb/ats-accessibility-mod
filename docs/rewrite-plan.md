@@ -323,3 +323,5 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Owner: no separate voice for events; R2 deletes the extra speech configurations.
 - Owner, 2026-12-08: only the game's player-facing words, never code names (springs are geysers, the poro is the Fluffbeak). Rule in `CLAUDE.md`. R2 does a terminology pass over all English strings before L1 starts; wrong old translations lose their mapping. L1 and D1 briefs carry the rule.
 - K3 6f40d6c merged (passed by T1), K3 settled. R2 may remove the map mode leftovers.
+- R2's item 6 and terminology pass merged at 0f60ae8 (about 165 strings read the game's own texts). L1 launched, Opus; its thread id is in the next line.
+  - L1 Translations, branch `rewrite-l1`: `mcp:launch:c753206df365bb00ddf14d95df700bee158ca72fd5e51479e33b858fa2a0435e`.
