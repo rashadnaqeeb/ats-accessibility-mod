@@ -1,18 +1,25 @@
+using ATSAccessibility.Screens.WorldMap;
 using Eremite;
 
 namespace ATSAccessibility.Events {
 	/// <summary>
 	/// The world map's events. The game announces almost nothing there by itself: it has no news
 	/// or alert list, and what happens opens a popup, whose screen says it. What is left is the
-	/// cycle's calendar moving because of a world event or a modifier.
+	/// cycle: a new one starting, and its calendar moving because of a world event or a modifier.
+	/// The cycle line itself is the world map's own readout.
 	/// </summary>
 	internal static class WorldEvents {
 		public static void Register() {
-			GameEvents.WorldMap("world_calendar", "world", "events.setting.world_calendar", e =>
-				e.On(WorldMB.WorldBlackboardService.OnWorldCalendarChanged, _ => {
-					var cycle = MB.WorldStateService.Cycle;
-					e.Say(Loc.T("events.world.calendar", new { year = cycle.year, years = cycle.yearsInCycle }));
+			// The moment the game lets go of the map after a cycle's end: the storm has passed and
+			// the new world is there. A frame later, so every listener of the game has caught up.
+			GameEvents.WorldMap("new_cycle", "world", "events.setting.new_cycle", e =>
+				e.On(WorldMB.WorldBlackboardService.OnCycleEndPhase, phase => {
+					if (phase != CycleEndPhase.CycleEnded) return;
+					e.Defer(() => e.Say(Loc.T("worldmap.cycleend.new", new { cycle = WorldReadouts.Cycle() })));
 				}));
+
+			GameEvents.WorldMap("world_calendar", "world", "events.setting.world_calendar", e =>
+				e.On(WorldMB.WorldBlackboardService.OnWorldCalendarChanged, _ => e.Say(WorldReadouts.Cycle())));
 		}
 	}
 }
