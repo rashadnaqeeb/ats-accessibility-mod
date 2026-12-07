@@ -296,3 +296,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - Open with K1: refilling the open rewards popup says "Map" first. Settle W2 when K1 has it.
 - K1 b8ae11e merged (rewards refills no longer say "Map"); T1 check queued.
 - K1 cd11ea2 merged (`Press.Usable`). The settled owners' screens (trader, payments, trade routes, recipes, service buildings, build stop, glade events) were moved onto it here; not heard in the game yet, K1's queued run and the next smoke test cover it.
+- S2 and X1 key change merged (passed by T1); both settled.
