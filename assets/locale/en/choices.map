@@ -13,3 +13,4 @@ choices.orders.delivered = overlay.orders.delivered name
 choices.orders.track = overlay.orders.tracked
 choices.orders.rewards = util.meta_rewards.rewards rewards
 choices.result.seal_fragments = overlay.game_result.seal_fragments amount
+choices.orders.to_pick = overlay.order_pick.title

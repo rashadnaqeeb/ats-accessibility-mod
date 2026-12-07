@@ -7,6 +7,7 @@
   "choices.limit.removed": "{name} removido",
   "choices.newcomers.title": "Recém-chegados",
   "choices.orders.title": "Ordens",
+  "choices.orders.to_pick": "Escolher ordem",
   "choices.orders.delivered": "Entregue, {name}",
   "choices.orders.track": "Rastreada",
   "choices.orders.rewards": "Recompensas: {rewards}",
