@@ -1,39 +1,286 @@
 using System;
 using System.Collections.Generic;
+using ATSAccessibility.Screens;
 using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using Eremite;
+using Eremite.View;
+using Eremite.View.Popups.Consumption;
+using Eremite.View.UI;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 namespace ATSAccessibility.UI.Controls {
 	/// <summary>
-	/// Graph nodes over the game's live controls. Each node reads its control at the moment of
-	/// speaking and activates it with a real click (<see cref="Press"/>); none keeps a copy of
-	/// the control's state.
+	/// Graph nodes over the game's live controls: one factory per kind of control the game uses.
+	/// Given the live control a factory produces its name, its state read at the moment of
+	/// speaking, and its actions, which press or set that same control (<see cref="Press"/>,
+	/// <see cref="Set"/>, <see cref="TextEntry"/>). No node keeps a copy of the control's state.
+	///
+	/// Every node made here:
+	/// - is named by <see cref="ControlLabels.Of"/> unless the screen passes its own label;
+	/// - says "disabled" while the control cannot be used, and "Unavailable" when the player
+	///   presses it anyway (a ButtonAdv also plays its own failed-click sound);
+	/// - reads the game's own tooltip for the control on Space (<see cref="Details.OfControl"/>).
+	///   A screen that knows what the control stands for replaces it with
+	///   <c>.WithDetails(model)</c>.
+	///
+	/// Most screens do not call these directly: the <see cref="GraphBuilderControls"/> extensions
+	/// (<c>b.Button(control)</c>, <c>b.Toggle(control)</c>...) add a node in one line and skip a
+	/// control the game is not showing.
 	/// </summary>
 	public static class ControlNodes {
-		/// <summary>The text a sighted player reads on a control: its first shown, non-empty text.
-		/// Null when it shows none (an icon button).</summary>
-		public static string LabelOf(Component control) {
-			if (control == null) return null;
-			foreach (var text in control.GetComponentsInChildren<TMP_Text>(false))
-				if (!string.IsNullOrWhiteSpace(text.text)) return TextUtil.StripRichText(text.text);
-			return null;
+		// ---- identity ----
+
+		/// <summary>The focus identity of a node over a live control: focus follows the control
+		/// object, and falls back to its instance id.</summary>
+		public static ControlId Id(Component control) => ControlId.Referenced(control, "control:" + control.GetInstanceID());
+
+		// ---- refusal ----
+
+		private static int _refusedFrame = -1;
+
+		/// <summary>Say that the control could not be used. Also keeps the node's state line quiet
+		/// for this press, so the refusal is what the player hears.</summary>
+		public static void Refuse() {
+			_refusedFrame = Time.frameCount;
+			Tts.Speak(Loc.T("common.press.unavailable"), interrupt: true);
 		}
 
-		/// <summary>A Unity <see cref="UnityEngine.UI.Button"/>. Enter clicks it. The label is the
-		/// button's own text unless <paramref name="label"/> gives another source (an icon button
-		/// named by its tooltip). <paramref name="details"/>, when given, is what Space reads.</summary>
-		public static NodeVtable Button(Button button, Func<string> label = null, Func<string> details = null) {
-			var node = GraphNodes.Button(label ?? (() => LabelOf(button)), () => Press.Left(button), () => Press.CanPress(button));
-			if (details != null) node.OnDetails = () => Tts.Speak(details(), interrupt: true);
+		private static bool Refused => _refusedFrame == Time.frameCount;
+
+		// A state line that stays silent on the frame of a refusal.
+		private static Func<string> Unrefused(Func<string> state) => () => Refused ? null : state();
+
+		private static void Click(Component control) {
+			if (!Press.Left(control)) Refuse();
+		}
+
+		private static void RightClick(Component control) {
+			if (!Press.Right(control)) Refuse();
+		}
+
+		private static Func<string> NameOf(Component control, Func<string> label) => label ?? (() => ControlLabels.Of(control));
+
+		private static NodeVtable Finish(NodeVtable node, Component control) {
+			node.OnDetails = Details.OfControl(control);
 			return node;
 		}
 
-		/// <summary>The same node with a live value spoken after the label ("Change Profile, Default").</summary>
-		public static NodeVtable Button(Button button, Func<string> label, Func<string> value, Func<string> details) {
-			var node = Button(button, label, details);
-			node.Announcements = new List<NodeAnnouncement>(node.Announcements) { GraphNodes.ValuePart(value) };
+		// ---- buttons ----
+
+		/// <summary>Anything the player clicks: Unity's Button, the game's ButtonAdv and
+		/// MultiButton, an AmountButton, or any other object with a click handler. Enter is the left
+		/// click. Backspace is the right click when the control is a MultiButton that has one.</summary>
+		public static NodeVtable Button(Component button, Func<string> label = null) {
+			var node = GraphNodes.Button(NameOf(button, label), null, () => Press.CanPress(button));
+			node.OnActivate = () => Click(button);
+			if (HasRightClick(button)) node.OnSecondary = () => RightClick(button);
+			return Finish(node, button);
+		}
+
+		/// <summary>Whether a control answers a right click: a MultiButton with a right listener of
+		/// the game's own (its sound component adds one of its own to every MultiButton).</summary>
+		public static bool HasRightClick(Component control) {
+			var multi = control as MultiButton ?? (control != null ? control.GetComponent<MultiButton>() : null);
+			if (multi == null) return false;
+			int sounds = multi.GetComponent<MultiButtonSound>() != null ? 1 : 0;
+			return multi.RightClickCallbacks > sounds;
+		}
+
+		/// <summary>A button the game makes the player hold down before it acts (a ChargedButton:
+		/// cancelling a glade event, declining a save fix). Enter must be held too, about a second;
+		/// letting go early cancels, as it does for the mouse. The game plays its own charging and
+		/// done sounds.</summary>
+		public static NodeVtable HoldButton(ChargedButton button, Func<string> label = null) {
+			var node = GraphNodes.Button(NameOf(button, label), null, () => Press.CanPress(button));
+			node.OnActivate = () => {
+				if (!Press.Hold(button)) Refuse();
+				else Tts.Speak(Loc.T("common.press.hold"), interrupt: true);
+			};
+			return Finish(node, button);
+		}
+
+		// ---- toggles ----
+
+		private static string OnOff(bool on) => Loc.T(on ? "common.value.on" : "common.value.off");
+
+		private static NodeVtable ToggleNode(Component owner, Component clicked, Func<string> label, Func<string> state) {
+			var node = new NodeVtable {
+				ControlType = ControlTypes.Toggle,
+				Announcements = new List<NodeAnnouncement> {
+					GraphNodes.LabelPart(NameOf(owner, label)),
+					GraphNodes.ValuePart(state),
+					GraphNodes.DisabledPart(() => Press.CanPress(clicked)),
+				},
+				SearchText = NameOf(owner, label),
+				StateText = Unrefused(state),
+				OnActivate = () => Click(clicked),
+			};
+			return Finish(node, owner);
+		}
+
+		/// <summary>A Unity Toggle (the options popup's checkboxes, the order and deed trackers).
+		/// Enter clicks it.</summary>
+		public static NodeVtable Toggle(Toggle toggle, Func<string> label = null)
+			=> ToggleNode(toggle, toggle, label, () => OnOff(toggle.isOn));
+
+		/// <summary>The game's ToggleButton (a checkmark or icon over a plain Button). It has no
+		/// label of its own, so the row's text names it unless the screen passes one.</summary>
+		public static NodeVtable Toggle(ToggleButton toggle, Func<string> label = null)
+			=> ToggleNode(toggle, toggle.button, label, () => OnOff(toggle.IsOn()));
+
+		/// <summary>The game's ToggleMultiButton (the storage panel's good checkboxes).</summary>
+		public static NodeVtable Toggle(ToggleMultiButton toggle, Func<string> label = null)
+			=> ToggleNode(toggle, toggle.button, label, () => OnOff(toggle.IsOn()));
+
+		/// <summary>The consumption popup's three-state master toggle: on, off or mixed.</summary>
+		public static NodeVtable Toggle(MasterToggle toggle, Func<string> label = null)
+			=> ToggleNode(toggle, toggle.button, label, () => toggle.state == MasterToggleState.Mixed
+				? Loc.T("common.value.mixed")
+				: OnOff(toggle.state == MasterToggleState.All));
+
+		/// <summary>Any button the game treats as a two-state switch, with the state read from the
+		/// view (a lock button, a mode switch).</summary>
+		public static NodeVtable Toggle(Component button, Func<bool> isOn, Func<string> label = null)
+			=> ToggleNode(button, button, label, () => OnOff(isOn()));
+
+		// ---- sliders and steppers ----
+
+		/// <summary>A Unity Slider the player can move. Plus and Minus step it (Left and Right too,
+		/// outside a table); with Shift a large step. The value is spoken as the game shows it when
+		/// <paramref name="value"/> gives the game's own text for it, else as a whole number or a
+		/// percentage of the range.</summary>
+		public static NodeVtable Slider(Slider slider, Func<string> label = null, Func<string> value = null) {
+			Func<string> shown = value ?? (() => SliderValue(slider));
+			var node = GraphNodes.Slider(NameOf(slider, label), shown, null, () => Press.CanPress(slider));
+			node.StateText = Unrefused(shown);
+			node.OnAdjust = (sign, large) => {
+				if (!Set.SliderStep(slider, sign, large)) Refuse();
+			};
+			return Finish(node, slider);
+		}
+
+		/// <summary>A slider's value for speech: the number itself on a whole-number slider, else
+		/// its place in the range as a percentage.</summary>
+		public static string SliderValue(Slider slider) {
+			if (slider.wholeNumbers) return Mathf.RoundToInt(slider.value).ToString();
+			float range = slider.maxValue - slider.minValue;
+			int percent = range <= 0f ? 0 : Mathf.RoundToInt((slider.value - slider.minValue) / range * 100f);
+			return Loc.T("common.value.percent", new { value = percent });
+		}
+
+		/// <summary>A number with a minus and a plus button beside it (priorities, recipe limits,
+		/// trade offer amounts). Plus and Minus click the game's buttons. The game reads Shift and
+		/// Ctrl itself while a button is clicked, so a large step (Shift) does whatever Shift and
+		/// click does in that panel: ten at a time on a recipe limit, "everywhere" on a priority.</summary>
+		public static NodeVtable Stepper(Func<string> label, Func<string> value, Component minus, Component plus) {
+			var node = GraphNodes.Slider(label, value, null, () => Press.CanPress(minus) || Press.CanPress(plus));
+			node.StateText = Unrefused(value);
+			node.OnAdjust = (sign, large) => Click(sign > 0 ? plus : minus);
+			return node;
+		}
+
+		// ---- dropdowns ----
+
+		/// <summary>A dropdown. Enter opens its options as a list, starting on the current one;
+		/// Enter there picks, Escape leaves it unchanged.</summary>
+		public static NodeVtable Dropdown(TMP_Dropdown dropdown, Func<string> label = null) {
+			Func<string> name = NameOf(dropdown, label);
+			var node = GraphNodes.Dropdown(name, () => DropdownValue(dropdown), null, () => Press.CanPress(dropdown));
+			node.OnActivate = () => {
+				if (!Press.CanPress(dropdown)) { Refuse(); return; }
+				var options = new List<string>();
+				foreach (var option in dropdown.options) options.Add(option.text);
+				ChoiceSubmenuScreen.Open(name(), options, dropdown.value, index => {
+					if (!Set.Dropdown(dropdown, index)) Refuse();
+				});
+			};
+			return Finish(node, dropdown);
+		}
+
+		/// <summary>The text of a dropdown's current option.</summary>
+		public static string DropdownValue(TMP_Dropdown dropdown) {
+			int index = dropdown.value;
+			return index >= 0 && index < dropdown.options.Count ? dropdown.options[index].text : null;
+		}
+
+		// ---- text ----
+
+		/// <summary>One of the game's text fields. Enter starts typing in it
+		/// (<see cref="TextEntry"/>); the field's text is its value.</summary>
+		public static NodeVtable TextField(TMP_InputField field, Func<string> label = null) {
+			Func<string> name = NameOf(field, label);
+			var node = new NodeVtable {
+				ControlType = ControlTypes.TextField,
+				Announcements = new List<NodeAnnouncement> {
+					GraphNodes.LabelPart(name),
+					// Not live: the edit speaks its own result when it ends.
+					GraphNodes.ValuePart(() => string.IsNullOrEmpty(field.text) ? Loc.T("common.value.blank") : field.text, live: false),
+					GraphNodes.DisabledPart(() => Press.CanPress(field)),
+				},
+				SearchText = name,
+				OnActivate = () => {
+					if (!TextEntry.Begin(field, name)) Refuse();
+				},
+			};
+			return Finish(node, field);
+		}
+
+		/// <summary>A line of the game's own text, read live.</summary>
+		public static NodeVtable Text(TMP_Text text) => GraphNodes.Text(() => text.text);
+
+		// ---- tabs ----
+
+		/// <summary>A tab: any button the game uses to switch pages, with the picked state read
+		/// from the view. Enter clicks it.</summary>
+		public static NodeVtable Tab(Component button, Func<bool> selected, Func<string> label = null) {
+			var node = GraphNodes.Tab(NameOf(button, label), selected, () => Click(button));
+			var parts = new List<NodeAnnouncement>(node.Announcements) { GraphNodes.DisabledPart(() => Press.CanPress(button)) };
+			node.Announcements = parts;
+			node.StateText = Unrefused(node.StateText);
+			return Finish(node, button);
+		}
+
+		/// <summary>A tab of the game's TabsPanel (options, profiles): picked while its page is shown.</summary>
+		public static NodeVtable Tab(TabsButton tab, Func<string> label = null)
+			=> Tab(tab.button, () => tab.content != null && tab.content.activeSelf, label ?? (() => ControlLabels.Of(tab)));
+
+		/// <summary>A tab of a building panel's AnimatedTabsPanel.</summary>
+		public static NodeVtable Tab(AnimatedTab tab, AnimatedTabsPanel panel, Func<string> label = null)
+			=> Tab(tab.button, () => panel.current == tab, label ?? (() => ControlLabels.Of(tab)));
+
+		// ---- fluent adjustments ----
+
+		/// <summary>Add a live value after the label ("Change profile, Default").</summary>
+		public static NodeVtable WithValue(this NodeVtable node, Func<string> value, bool live = true) {
+			node.Announcements = new List<NodeAnnouncement>(node.Announcements) { GraphNodes.ValuePart(value, live) };
+			return node;
+		}
+
+		/// <summary>Add any other announcement part.</summary>
+		public static NodeVtable With(this NodeVtable node, NodeAnnouncement part) {
+			node.Announcements = new List<NodeAnnouncement>(node.Announcements) { part };
+			return node;
+		}
+
+		/// <summary>Set what Space reads. Usually <c>Details.Of(model)</c> or <c>Details.OfText(...)</c>.</summary>
+		public static NodeVtable WithDetails(this NodeVtable node, Action details) {
+			node.OnDetails = details;
+			return node;
+		}
+
+		/// <summary>Make Backspace right-click a control (for a right click the factory cannot see:
+		/// a second control that stands for it, or a handler outside MultiButton).</summary>
+		public static NodeVtable WithRightClick(this NodeVtable node, Component control) {
+			node.OnSecondary = () => RightClick(control);
+			return node;
+		}
+
+		/// <summary>Make Backspace do something else the game offers on this control.</summary>
+		public static NodeVtable WithSecondary(this NodeVtable node, Action secondary) {
+			node.OnSecondary = secondary;
 			return node;
 		}
 	}

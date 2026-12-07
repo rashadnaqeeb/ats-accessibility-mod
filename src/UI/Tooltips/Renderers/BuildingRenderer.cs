@@ -46,7 +46,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (live && building.BuildingState.isSleeping) doc.Line(Loc.T("tooltips.building.paused"));
 
 			if (model.category != null)
-				doc.Fact(Loc.T("tooltips.building.category"), model.category.displayName.Text);
+				doc.Fact(Loc.T("tooltips.category"), model.category.displayName.Text);
 
 			if (!live) {
 				if (settled) {
@@ -65,7 +65,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Line(Loc.T("tooltips.building.workers", new {
 					count = workplace.CountWorkers(), places = workplace.Workplaces.Length }));
 			else if (model.WorkplacesCount > 0)
-				doc.Fact(Loc.T("tooltips.building.workplaces"), model.WorkplacesCount.ToString());
+				doc.Fact(Loc.T("tooltips.workplaces"), model.WorkplacesCount.ToString());
 
 			Specializations(model, building, doc);
 
@@ -233,20 +233,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					? GameMB.EffectsService.GetHouseCapacity(lived)
 					: GameMB.EffectsService.GetHouseCapacity(house);
 			doc.Fact(Loc.T("tooltips.building.places"), places.ToString());
-			Listed(doc, "tooltips.building.species", house.housingRaces, race => race.displayName.Text);
-			Listed(doc, "tooltips.building.needs", house.servedNeeds, need => need.DisplayName);
-		}
-
-		private static void Listed<T>(DetailsDoc doc, string labelKey, T[] models, Func<T, string> name) where T : class {
-			if (models == null) return;
-			var names = new List<string>();
-			var links = new List<object>();
-			foreach (T model in models) {
-				if (!Details.Present(model)) continue;
-				names.Add(name(model));
-				links.Add(model);
-			}
-			doc.Fact(Loc.T(labelKey), string.Join(", ", names), links.ToArray());
+			doc.List(Loc.T("tooltips.building.species"), house.housingRaces, race => race.displayName.Text);
+			doc.List(Loc.T("tooltips.building.needs"), house.servedNeeds, need => need.DisplayName);
 		}
 
 		// The effects a building gives while it stands or is staffed, as the encyclopedia lists
@@ -275,18 +263,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				var step = upgradable.levels[level];
 				if (step == null) continue;
 
-				var costs = new List<string>();
-				var sets = new List<object>();
-				if (step.requiredGoods != null)
-					foreach (GoodsSet set in step.requiredGoods) {
-						string goods = GoodsSetRenderer.NameOf(set);
-						if (string.IsNullOrEmpty(goods)) continue;
-						costs.Add(goods);
-						sets.Add(set);
-					}
-				doc.Line(costs.Count > 0
-					? Loc.T("tooltips.building.upgrade_cost", new { level, goods = string.Join(", ", costs) })
-					: Loc.T("tooltips.building.upgrade", new { level }), sets.ToArray());
+				int before = doc.Lines.Count;
+				doc.List(step.requiredGoods, goods => Loc.T("tooltips.building.upgrade_cost", new { level, goods }),
+					GoodsSetRenderer.NameOf);
+				if (doc.Lines.Count == before) doc.Line(Loc.T("tooltips.building.upgrade", new { level }));
 
 				if (step.options == null) continue;
 				for (int option = 0; option < step.options.Length; option++) {

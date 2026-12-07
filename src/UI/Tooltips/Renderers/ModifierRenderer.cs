@@ -25,14 +25,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				foreach (var reward in model.rewards) {
 					if (reward == null || reward.currency == null) continue;
 					doc.Fact(Loc.T("tooltips.modifier.reward"),
-						Loc.T("tooltips.amount_of", new { amount = reward.amount, name = reward.DisplayName }),
+						GameData.Amount(reward.amount, reward.DisplayName),
 						reward.currency.good);
 				}
 			Goal(model, doc);
 		}
 
-		// The deed for winning with this modifier, as the tooltip's goal panel finds it.
-		private static void Goal(ModifierModel model, DetailsDoc doc) {
+		/// <summary>The deed for winning with this modifier, as the game's tooltip finds it: its
+		/// sentence, and whether it is done. Also the last part of a modifier hex's page.</summary>
+		internal static void Goal(ModifierModel model, DetailsDoc doc) {
 			try {
 				WinGamesWithModifierGoalModel goal = null;
 				foreach (var candidate in GameData.Settings.goals) {
@@ -45,8 +46,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					doc.Text(GameData.Text("WorldUI_FieldTooltip_ModifierGoal_None"));
 					return;
 				}
-				string description = goal.Description;
-				doc.Text(description);
+				doc.Text(goal.Description);
 				if (MB.GoalsService.IsCompleted(goal)) doc.Line(Loc.T("tooltips.modifier.goal_completed"));
 			} catch (Exception e) {
 				Main.Log?.Error("[details] goal of " + model.Name + " threw: " + e.Message);
@@ -171,26 +171,17 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					affectedRaces.Add(race);
 				}
 				if (affectedRaces.Count == 0) continue;
-				var names = new List<string>();
-				var links = new List<object>();
-				foreach (var race in affectedRaces) {
-					string name = race.displayName.Text;
-					names.Add(name);
-					links.Add(new DetailLink(race, TextUtil.StripRichText(name)));
-				}
 				string category = condition.category.displayName.Text;
-				string species = string.Join(", ", names);
-				if (!live) {
-					doc.Line(Loc.T("tooltips.modifier.condition",
-						new { category, amount = condition.amount, species }), links.ToArray());
-					continue;
-				}
 				int met = 0;
-				foreach (Villager villager in GameMB.VillagersService.Villagers.Values)
-					if (affectedRaces.Contains(villager.raceModel)
-						&& villager.CountFulfilledNeeds(condition.category) >= condition.amount) met++;
-				doc.Line(Loc.T("tooltips.modifier.condition_progress",
-					new { category, amount = condition.amount, species, met, total = Population(affectedRaces) }), links.ToArray());
+				if (live)
+					foreach (Villager villager in GameMB.VillagersService.Villagers.Values)
+						if (affectedRaces.Contains(villager.raceModel)
+							&& villager.CountFulfilledNeeds(condition.category) >= condition.amount) met++;
+				doc.List(affectedRaces, species => live
+					? Loc.T("tooltips.modifier.condition_progress",
+						new { category, amount = condition.amount, species, met, total = Population(affectedRaces) })
+					: Loc.T("tooltips.modifier.condition", new { category, amount = condition.amount, species }),
+					race => race.displayName.Text);
 			}
 		}
 

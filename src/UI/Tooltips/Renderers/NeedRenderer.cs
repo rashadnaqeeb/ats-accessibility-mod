@@ -77,7 +77,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (need.presentation != null) doc.Text(need.Description);
 			else doc.Text(need.effect.description.Text);
 			if (need.category != null)
-				doc.Fact(Loc.T("tooltips.need.category"), need.category.displayName.Text);
+				doc.Fact(Loc.T("tooltips.category"), need.category.displayName.Text);
 
 			var good = need.referenceGood;
 			if (good == null && need.presentation is GoodPresentationModel shown) good = shown.good;

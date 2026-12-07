@@ -47,14 +47,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (visit != null) WriteTimes(visit, arrived, doc);
 			if (arrived) doc.Text(Text(model.dialogue));
 
-			WriteGoods(doc, "tooltips.trader.buys", model.desiredGoods);
+			doc.List(model.desiredGoods, goods => Loc.T("tooltips.trader.buys", new { goods }));
 			if (arrived) {
 				WriteOffer(visit, doc);
 			} else {
 				// What the trader may bring. The visit has its goods rolled already, but the game
 				// shows them only once the trader is here.
-				WriteGoods(doc, "tooltips.trader.always_sells", model.guaranteedOfferedGoods);
-				WriteGoods(doc, "tooltips.trader.may_sell", model.offeredGoods);
+				doc.List(model.guaranteedOfferedGoods, goods => Loc.T("tooltips.trader.always_sells", new { goods }));
+				doc.List(model.offeredGoods, goods => Loc.T("tooltips.trader.may_sell", new { goods }));
 			}
 			WriteAssault(model, doc);
 		}
@@ -133,50 +133,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			else doc.Text(reason);
 		}
 
-		private static void WriteGoods(DetailsDoc doc, string labelKey, GoodModel[] goods) {
-			if (goods == null) return;
-			var names = new List<string>(goods.Length);
-			var things = new List<object>(goods.Length);
-			foreach (var good in goods) {
-				if (good == null) continue;
-				names.Add(good.displayName.Text);
-				things.Add(good);
-			}
-			WriteList(doc, labelKey, names, things);
-		}
-
-		private static void WriteGoods(DetailsDoc doc, string labelKey, GoodRef[] goods) {
-			if (goods == null) return;
-			var names = new List<string>(goods.Length);
-			var things = new List<object>(goods.Length);
-			foreach (var good in goods) {
-				if (good == null || good.good == null) continue;
-				names.Add(Amount(good.amount, good.good));
-				things.Add(good.good);
-			}
-			WriteList(doc, labelKey, names, things);
-		}
-
-		private static void WriteGoods(DetailsDoc doc, string labelKey, GoodRefWeight[] goods) {
-			if (goods == null) return;
-			var names = new List<string>(goods.Length);
-			var things = new List<object>(goods.Length);
-			foreach (var good in goods) {
-				if (good == null || good.good == null) continue;
-				names.Add(Amount(good.amount, good.good));
-				things.Add(good.good);
-			}
-			WriteList(doc, labelKey, names, things);
-		}
-
 		private static string Amount(int amount, GoodModel good) =>
-			Loc.T("tooltips.amount_of", new { amount, name = good.displayName.Text });
-
-		// loc-used: tooltips.trader.buys, tooltips.trader.always_sells, tooltips.trader.may_sell
-		private static void WriteList(DetailsDoc doc, string labelKey, List<string> names, List<object> things) {
-			if (names.Count == 0) return;
-			doc.Line(Loc.T(labelKey, new { goods = string.Join(", ", names) }), things.ToArray());
-		}
+			GameData.Amount(amount, good.displayName.Text);
 
 		private static string Text(LocaText text) => text != null && text.HasText ? text.Text : null;
 	}

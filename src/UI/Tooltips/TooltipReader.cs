@@ -287,11 +287,20 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (pieces.Count == 0) return null;
 
 			var details = new PlainDetails();
+			DetailLine open = null; // a line that ends in a colon waits for what it labels
 			foreach (var row in Rows(pieces)) {
-				var line = new DetailLine { Text = Join(row) };
+				string text = Join(row);
+				DetailLine line;
+				if (open != null) {
+					line = open;
+					line.Text = line.Text.TrimEnd() + " " + text;
+				} else {
+					line = new DetailLine { Text = text };
+					details.Lines.Add(line);
+				}
 				foreach (var piece in row)
 					if (piece.Link != null) line.Links.Add(new DetailLink(piece.Link));
-				details.Lines.Add(line);
+				open = TextUtil.StripRichText(text).EndsWith(":") ? line : null;
 			}
 			// The first row is the tooltip's header, unless it is a slot: that stays a line, with
 			// its link.

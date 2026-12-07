@@ -45,6 +45,19 @@ namespace ATSAccessibility.UI.Tooltips {
 			return true;
 		}
 
+		/// <summary>"5 Wood": an amount of something, in the mod's one wording for it.</summary>
+		public static string Amount(object amount, string name) => Loc.T("tooltips.amount_of", new { amount, name });
+
+		/// <summary>The effect with this model name. In a settlement the settlement's own model
+		/// service is asked, as the game's slots do: effects made during a game (crafted perks)
+		/// are known only to it. Null when there is none.</summary>
+		public static Eremite.Model.EffectModel Effect(string name) {
+			if (string.IsNullOrEmpty(name)) return null;
+			if (InSettlement) return Eremite.GameMB.GameModelService.GetEffect(name);
+			var settings = Settings;
+			return settings != null && settings.ContainsEffect(name) ? settings.GetEffect(name) : null;
+		}
+
 		/// <summary>Seconds as the game writes a duration: "02:30".</summary>
 		public static string MinSec(float seconds) => MB.RichTextService.GetMinSecTimer(seconds);
 	}

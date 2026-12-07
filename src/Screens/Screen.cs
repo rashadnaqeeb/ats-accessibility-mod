@@ -107,6 +107,7 @@ namespace ATSAccessibility.Screens {
 		public virtual void OnFocus() {
 			// Screen-change announcement, queued after whatever was speaking. The navigator separately
 			// announces the focused element within the screen.
+			if (ScreenManager.ReturningFromChild) return; // back from its own list or details: no name again
 			if (!string.IsNullOrEmpty(ScreenName))
 				Tts.Speak(ScreenName);
 		}
@@ -126,6 +127,10 @@ namespace ATSAccessibility.Screens {
 		/// <summary>The screen hosting this one as a child, or null for an outer (poll-driven) screen.</summary>
 		public Screen ParentScreen { get; private set; }
 
+		/// <summary>The screen that pushed this one as a child. Unlike <see cref="ParentScreen"/> it
+		/// is kept after the child is removed, so the manager can tell where focus is returning from.</summary>
+		public Screen OpenedFrom { get; private set; }
+
 		/// <summary>This screen's single active child sub-screen, or null.</summary>
 		public Screen ActiveChild { get; private set; }
 
@@ -142,6 +147,7 @@ namespace ATSAccessibility.Screens {
 			if (child == null || child == ActiveChild) return;
 			if (ActiveChild != null) RemoveChild(ActiveChild);
 			child.ParentScreen = this;
+			child.OpenedFrom = this;
 			ActiveChild = child;
 			ScreenManager.Safe(child.OnPush, child, "OnPush");
 		}

@@ -89,15 +89,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var needs = villager.raceModel.needs;
 			if (needs == null) return;
 			bool headed = false;
-			var unmet = new List<object>();
-			var unmetNames = new List<string>();
+			var unmet = new List<ResolveEffectModel>();
 			foreach (NeedModel need in needs) {
 				if (need == null || !need.isVisible || need.effect == null) continue;
 				var effect = need.HasFallbackEffect && villager.IsImpactedBy(need.fallbackEffect)
 					? need.fallbackEffect : need.effect;
 				if (!villager.IsImpactedBy(effect)) {
-					unmet.Add(new DetailLink(effect, effect.displayName.Text));
-					unmetNames.Add(effect.displayName.Text);
+					unmet.Add(effect);
 					continue;
 				}
 				Head(doc, "GameUI_VillagerPanel_Needs", ref headed);
@@ -105,7 +103,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 			if (unmet.Count == 0) return;
 			Head(doc, "GameUI_VillagerPanel_Needs", ref headed);
-			doc.Line(Loc.T("tooltips.villager.needs_unmet", new { needs = string.Join(", ", unmetNames) }), unmet.ToArray());
+			doc.List(unmet, needs => Loc.T("tooltips.villager.needs_unmet", new { needs }), effect => effect.displayName.Text);
 		}
 
 		// One of the panel's groups of effects on the villager, under the game's own header. The
@@ -127,7 +125,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (model == null || model.isPositive != perksPositive.Value || model is VillagerResolveEffectPerkModel) continue;
 				Head(doc, header, ref headed);
 				string perkName = model.displayName.Text;
-				doc.Line(perk.Value > 1 ? Loc.T("tooltips.amount_of", new { amount = perk.Value, name = perkName }) : perkName, model);
+				doc.Line(perk.Value > 1 ? GameData.Amount(perk.Value, perkName) : perkName, model);
 			}
 		}
 
