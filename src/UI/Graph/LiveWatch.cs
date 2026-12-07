@@ -30,6 +30,18 @@ namespace ATSAccessibility.UI.Graph
         /// silence.</summary>
         public void Rebaseline() => _key = null;
 
+        /// <summary>A press on this node was answered in words at <paramref name="now"/> (its result
+        /// or new state was spoken). The node changing its shape as a result of that press is then
+        /// not read again: the answer said it.</summary>
+        public void Answered(ControlId id, float now)
+        {
+            _answeredKey = id;
+            _answeredAt = now;
+        }
+
+        private ControlId _answeredKey;
+        private float _answeredAt;
+
         /// <summary>The player pressed (or right-clicked) this node at <paramref name="now"/>.</summary>
         public void Activated(ControlId id, float now)
         {
@@ -81,7 +93,8 @@ namespace ATSAccessibility.UI.Graph
                 if (spoken == null) spoken = new List<string>();
                 spoken.Add(v);
             }
-            if (reshaped && !string.IsNullOrEmpty(whole) && whole != before) return new List<string> { whole };
+            bool answered = _answeredKey != null && _answeredKey.Equals(node.Id) && now - _answeredAt <= PressGrace;
+            if (reshaped && !answered && !string.IsNullOrEmpty(whole) && whole != before) return new List<string> { whole };
             return spoken;
         }
 
