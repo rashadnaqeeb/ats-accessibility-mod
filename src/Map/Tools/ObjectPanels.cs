@@ -1,6 +1,5 @@
 using System;
 using ATSAccessibility.Screens;
-using ATSAccessibility.Screens.Buildings;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -8,7 +7,6 @@ using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Buildings.UI;
-using Eremite.Model;
 using Eremite.View.HUD;
 using TMPro;
 using UnityEngine;
@@ -104,32 +102,17 @@ namespace ATSAccessibility.Map.Tools {
 		public static NodeVtable Title(GraphBuilder b, TMP_Text name, Func<object> subject)
 			=> b.Text(name).WithDetails(Details.Of(subject));
 
-		/// <summary>A good as its slot shows it: "3 Wood" where the slot shows a count, else the name.</summary>
-		public static string GoodText(GoodSlot slot) {
-			if (slot == null || slot.good.IsNone()) return null;
-			return GraphBuilderControls.Shown(slot.counter) ? BuildingNodes.Amount(slot.good) : BuildingNodes.Name(slot.good);
-		}
-
-		/// <summary>One good slot as a line; Space reads the good's page.</summary>
-		public static void GoodLine(GraphBuilder b, GoodSlot slot) {
-			if (!GraphBuilderControls.Shown(slot)) return;
-			b.Line(slot, "good", () => GoodText(slot)).WithDetails(Details.Of(() => slot.good));
-		}
-
-		/// <summary>A good that comes with a chance: "Insects, 20%".</summary>
-		public static void Chance(GraphBuilder b, GoodSlotChance slot) {
-			if (!GraphBuilderControls.Shown(slot)) return;
-			b.Line(slot, "chance", () => GoodText(slot.slot))
-				.WithValue(() => slot.chance.text, live: false)
-				.WithDetails(Details.Of(() => slot.slot.good));
-		}
-
-		/// <summary>A resource panel's production block: the charges left, the main product, then
-		/// the extra products with their chances.</summary>
+		/// <summary>A resource panel's production block: the charges left, the main product ("1
+		/// Herbs"), then the extra products with their chances ("1 Insects, 20%"). Space on a good
+		/// reads its page.</summary>
 		public static void Production(GraphBuilder b, TMP_Text charges, GoodSlot main, System.Collections.Generic.List<GoodSlotChance> extras) {
 			b.Text(charges);
-			GoodLine(b, main);
-			foreach (var extra in extras) Chance(b, extra);
+			b.Good(main);
+			foreach (var extra in extras) {
+				if (!GraphBuilderControls.Shown(extra)) continue;
+				var chance = extra;
+				b.Good(chance.slot).WithValue(() => chance.chance.text, live: false);
+			}
 		}
 
 		/// <summary>A building the panel offers to build (a camp on a resource node, a mine on an

@@ -84,10 +84,12 @@ namespace ATSAccessibility.Map.Tools {
 			if (!GraphBuilderControls.Shown(trigger)) return;
 			var label = trigger.transform.parent != null ? trigger.transform.parent.GetComponentInChildren<TMP_Text>(false) : null;
 			Func<string> water = () => SpringPanel.current != null ? SpringPanel.current.Model.water.displayName.Text : null;
-			b.Line(trigger, "water", () => {
-				string name = water();
-				return label != null && !string.IsNullOrWhiteSpace(label.text) ? BuildingNodes.Fact(label.text, name) : name;
-			}).WithDetails(Details.Of(() => SpringPanel.current != null ? SpringPanel.current.Model.water.good : null));
+			if (label == null || string.IsNullOrWhiteSpace(label.text)) {
+				b.Line(trigger, water).WithDetails(Details.Of(() => SpringPanel.current != null ? SpringPanel.current.Model.water.good : null));
+				return;
+			}
+			b.Line(trigger, () => label.text).WithValue(water, live: false)
+				.WithDetails(Details.Of(() => SpringPanel.current != null ? SpringPanel.current.Model.water.good : null));
 		}
 	}
 
@@ -131,7 +133,7 @@ namespace ATSAccessibility.Map.Tools {
 			var node = GraphNodes.Slider(
 				() => {
 					var now = live();
-					return now != null ? BuildingNodes.Amount(now.good) : null;
+					return now != null ? Spoken.Good(now.good) : null;
 				},
 				() => Place(panel, good),
 				(sign, large) => {

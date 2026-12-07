@@ -1,5 +1,4 @@
 using System;
-using ATSAccessibility.Screens.Buildings;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -33,7 +32,7 @@ namespace ATSAccessibility.Map.Tools {
 			ActorParts.Task(b, panel.statusPanel);
 			var resolve = panel.resolveCounter;
 			if (GraphBuilderControls.Shown(resolve))
-				b.Line(resolve, "resolve", () => BuildingNodes.Fact(Loc.T("maptools.panel.resolve"), resolve.counter.text))
+				b.Line(resolve, () => Loc.T("maptools.panel.resolve")).WithValue(() => resolve.counter.text)
 					.WithDetails(Details.Of(() => VillagerPanel.current));
 
 			// The three picture buttons, named by their tooltips. Workplace and house move the
@@ -85,7 +84,7 @@ namespace ATSAccessibility.Map.Tools {
 		// is grey and shows no number.
 		private static void Effect(GraphBuilder b, ResolveEffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.effect == null) return;
-			b.Line(slot, "effect", () => slot.effect.displayName.Text)
+			b.Line(slot, () => slot.effect.displayName.Text)
 				.WithValue(() => string.IsNullOrWhiteSpace(slot.counter.text) ? Loc.T("maptools.panel.unmet") : slot.counter.text)
 				.WithDetails(Details.Of(() => slot.effect));
 		}
@@ -93,7 +92,7 @@ namespace ATSAccessibility.Map.Tools {
 		// A perk of the villager's, with the count the panel shows beside it ("x2").
 		private static void Perk(GraphBuilder b, VillagerPerkSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
-			b.Line(slot, "perk", () => slot.model.displayName.Text)
+			b.Line(slot, () => slot.model.displayName.Text)
 				.WithValue(() => GraphBuilderControls.Shown(slot.counter) ? slot.counter.text : null, live: false)
 				.WithDetails(Details.Of(() => slot.model));
 		}
@@ -129,7 +128,7 @@ namespace ATSAccessibility.Map.Tools {
 		public static void Task(GraphBuilder b, ActorStatusPanel status) {
 			if (status == null) return;
 			b.Text(status.desc)
-				.WithValue(() => GraphBuilderControls.Shown(status.goodSlot) ? PanelParts.GoodText(status.goodSlot) : null, live: false)
+				.WithValue(() => GraphBuilderControls.Shown(status.goodSlot) ? Spoken.Good(status.goodSlot) : null, live: false)
 				.WithValue(() => Progress(status.progressBar), live: false)
 				.WithDetails(Details.Of(() => GraphBuilderControls.Shown(status.goodSlot) ? (object)status.goodSlot.good : null));
 		}

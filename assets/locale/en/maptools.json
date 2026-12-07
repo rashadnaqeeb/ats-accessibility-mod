@@ -1,3 +1,9 @@
 {
-	"_maptools": "The settlement map's tools: placing and moving buildings, roads, tree marking, bookmarks, the range guide, the worker keys, and the panels of map objects."
+	"_maptools": "The settlement map's tools: placing and moving buildings, roads, tree marking, bookmarks, the range guide, the worker keys, and the panels of map objects.",
+
+	"_maptools.panel": "The panels of map objects (villager, automaton, resource node, ore, geyser, pond). Only words the panel shows as icons, not as text.",
+	"maptools.panel.locked": "locked",
+	"maptools.panel.built": "{count} built",
+	"maptools.panel.resolve": "Resolve",
+	"maptools.panel.unmet": "not met"
 }
