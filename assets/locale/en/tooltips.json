@@ -18,5 +18,21 @@
 	"tooltips.good.made_in": "Made in {building}",
 	"tooltips.good.made_in_grade": "Made in {building}, {grade}",
 	"tooltips.good.used_for": "Used for: {goods}",
-	"tooltips.good.needed_by": "Needed by: {species}"
+	"tooltips.good.needed_by": "Needed by: {species}",
+	"tooltips.species.favored": "Favored",
+	"tooltips.species.not_favored": "Not favored",
+	"_tooltips.species.effect": "One resolve effect acting on a species: its name, its average resolve impact such as +3, how many villagers of the species have it, and how many there are.",
+	"tooltips.species.effect": "{effect}: {impact}, {affected} of {population}",
+	"_tooltips.need.for_species": "Title of a need's page when it is about one species: Biscuits, Beavers.",
+	"tooltips.need.for_species": "{need}, {species}",
+	"tooltips.need.category": "Category",
+	"tooltips.need.good": "Fulfilled with {good}",
+	"tooltips.need.fulfilled_in": "Fulfilled in {building}",
+	"tooltips.need.permitted": "Consumption allowed",
+	"tooltips.need.prohibited": "Consumption forbidden",
+	"_tooltips.resolve.for_species": "Title of a resolve effect's page when it is about one species: Homeless, Beavers.",
+	"tooltips.resolve.for_species": "{effect}, {species}",
+	"tooltips.resolve.stacks": "Stacks",
+	"_tooltips.resolve.no_limit": "The maximum bonus of a resolve effect that can grow without end.",
+	"tooltips.resolve.no_limit": "no limit"
 }
