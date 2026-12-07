@@ -72,6 +72,8 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 - `IsShown`: how the game itself knows the view is up (an active content object, a private `shown` flag). Required.
 - `Locate`: where the view object is, shown or not. Required. Take it from where the game already holds it: a static, a field of a controller, a child of a popup. It is called at most twice a second while the view is missing and not again once found. Search the scene (`Object.FindObjectOfType<T>(true)`) only when nothing holds the view, and then only in the scene that has it.
 - `Layer`: `Layers.Panel` by default. Use `Layers.Overlay` for something the game shows over popups.
+- `Resolve`: override it instead of `Locate` when the game swaps the view object and holds the current one in a cheap place, and read that place every frame: `protected override BuildingPanel Resolve() => PreviewPanel.currentPreview as BuildingPanel;` (`Locate` must still be written; return the same thing.)
+- `Subject`: when one view serves many things in turn (a building panel moved on by "next building"), return the game's object it is showing now. When that object changes the screen starts afresh: its name is spoken again and focus goes back to the top.
 
 ## Declaring content
 

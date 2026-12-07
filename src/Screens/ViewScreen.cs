@@ -29,6 +29,7 @@ namespace ATSAccessibility.Screens {
 		private T _view;
 		private float _nextLocate;
 		private int _shownSince = -1;
+		private object _subject;
 
 		/// <summary>The live view while the screen is active, else null.</summary>
 		protected T View { get; private set; }
@@ -55,6 +56,13 @@ namespace ATSAccessibility.Screens {
 		/// <summary>The screen's spoken name: usually the view's own title text. Null = silent.</summary>
 		protected virtual string Title(T view) => null;
 
+		/// <summary>What the view is showing, when one view object serves many things in turn (a
+		/// building panel and its building, moved on by "next building"). When the object returned
+		/// here changes, the screen starts afresh: its name is spoken again and focus goes back to
+		/// the top. Return the game's own object (compared by reference). Null = the view has no
+		/// such subject.</summary>
+		protected virtual object Subject(T view) => null;
+
 		/// <summary>The control Escape presses. The default is the button the game presses on
 		/// Escape for this view, when it has one.</summary>
 		protected virtual Component CloseControl(T view) => BackButtonOf(view);
@@ -71,7 +79,9 @@ namespace ATSAccessibility.Screens {
 			}
 		}
 
-		/// <summary>The current view, found or re-found as needed. Popups override this.</summary>
+		/// <summary>The current view. The default keeps the one <see cref="Locate"/> found until the
+		/// game destroys it. Override it to read the view every frame when the game swaps the object
+		/// and holds the current one somewhere cheap (a static: the open building panel).</summary>
 		protected virtual T Resolve() {
 			if (_view != null) return _view;
 			if (Time.unscaledTime < _nextLocate) return null;
@@ -85,13 +95,18 @@ namespace ATSAccessibility.Screens {
 			bool shown = view != null && IsShown(view);
 			if (!shown) {
 				View = null;
+				_subject = null;
 				_shownSince = -1;
 				return false;
 			}
 			// A view counts from the frame after it appears: the game fills in its texts while
 			// showing it, sometimes after the object is already up.
-			if (_shownSince < 0 || !ReferenceEquals(view, View)) {
+			// The same goes for a view object swapped for another, and for the same view turned to a
+			// new subject: the screen leaves for a frame and comes back, named again, focus at the top.
+			object subject = Subject(view);
+			if (_shownSince < 0 || !ReferenceEquals(view, View) || !ReferenceEquals(subject, _subject)) {
 				View = view;
+				_subject = subject;
 				_shownSince = Time.frameCount;
 			}
 			return Time.frameCount > _shownSince;
