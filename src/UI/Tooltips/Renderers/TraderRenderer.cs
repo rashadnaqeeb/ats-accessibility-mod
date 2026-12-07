@@ -54,7 +54,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				// What the trader may bring. The visit has its goods rolled already, but the game
 				// shows them only once the trader is here.
 				doc.List(model.guaranteedOfferedGoods, goods => Loc.T("tooltips.trader.always_sells", new { goods }));
-				doc.List(model.offeredGoods, goods => Loc.T("tooltips.trader.may_sell", new { goods }));
+				// A weighted good is not a thing with details: its good and amount are.
+				doc.List(model.offeredGoods, goods => Loc.T("tooltips.trader.may_sell", new { goods }),
+					link: offered => offered.good != null ? (object)offered.ToGood() : null);
 			}
 			WriteAssault(model, doc);
 		}
@@ -133,8 +135,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			else doc.Text(reason);
 		}
 
-		private static string Amount(int amount, GoodModel good) =>
-			GameData.Amount(amount, good.displayName.Text);
 
 		private static string Text(LocaText text) => text != null && text.HasText ? text.Text : null;
 	}
