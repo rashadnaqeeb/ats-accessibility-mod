@@ -100,11 +100,11 @@ The shared interfaces are frozen after this wave, but expect the first real scre
 
 Wave 3, after K1 and K2; the map threads also need K3. Started in this order as slots free up:
 - S1 Building panel framework: shared sections, workers, recipes table, storage, upgrades, production buildings.
-- S2 Settlement map: scanner, placement, moving, roads, tree marking, bookmarks, range guide, quick readouts, worker keys.
+- S2 Settlement map: placement, moving, roads, tree marking, bookmarks, range guide, quick readouts, worker keys.
 - S3 Settlement HUD: the six stops, including the build menu, which hands over to S2's placement through an interface K3 defines.
 - S4 Choices: blueprints, cornerstones and limit, newcomers, orders and order pick, wildcard, reward packs, game result.
 - S5 Economy: trader and assault, trade routes, recipes, consumption, payments, trends, resolve, black market, altar, cornerstone forge.
-- W1 World map: scanner, HUD, field panel, embark, modifier pick, world events, cycle end, resupply.
+- W1 World map: HUD, field panel, embark, modifier pick, world events, cycle end, resupply.
 - W2 Capital and meta: capital, upgrades, deeds, history, profiles, daily, training expeditions and their sub-popups, ironman, level up and meta rewards.
 - E1 Events: dispatcher, every announcement with its setting, history buffer with locations.
 - E2 Guidance: encyclopedia, dialogue, tutorial tooltips on both maps.
@@ -169,3 +169,14 @@ For each report: read it, check the diff stays within the owned files, merge, bu
 - 2026-12-07, owner: no catch-all reader, but popups need no dedicated screen each: generic handling for families as WOTR does, or screens of a few lines. K1 and K2 told. K1's report will list every popup class and its screen; hand each uncovered one to a wave 3 or 4 thread, and have R1 check the list is fully covered.
 - The scripts in `tools/rig/` are not executable in git; run them with `sh`, or fix the mode at the next merge.
 - T1 ready 2026-12-07: unlocked profile (level 20, all deeds, tutorials done) beside the owner's progress; snapshots for fresh settlement, mid-game with trader, picks waiting, storm, dangerous glade, orders waiting, world map, cycle end; reload in about 8 seconds. Not tried yet: losing a settlement, ironman, daily and custom games, debug modes; the resolve popup did not open on request.
+- K3 merged 2026-12-07 (both maps passed by T1 twice). Its thread stays open for one task: switch the details key to K2's `Details.Open` once K2 is in `rewrite`; tell it then, settle it after.
+  - Left for S2: tree marking and lake fish on Enter, highlighted relics in glade readouts. Left for W1: H, M, L, R, S, T, Ctrl+E, F1 on the world map.
+  - Until S1 and W1 screens exist, map keys stay live under building panels, the embark screen and the capital.
+  - Shortcuts into a named HUD stop need K1's `FocusStop` fix.
+  - Not tested: ore, glade contents with glade info, physical keys.
+  - For L1: plurals pick one of two strings by count, wrong for Russian and Polish. Needs plural forms in the localization layer before translating.
+  - Hex handling, owner's decision 2026-12-07: bring it in from the Civ V mod (`/Users/rashadnaqeeb/Documents/access-mods/civ-v/Civ-V-Access`: `src/dlc/UI/InGame/CivVAccess_HexGeom.lua`, `CivVAccess_CursorCore.lua`, its README's cursor section). Pointy-top hexes keep its keys Q A Z E D C; if this game's hexes are flat-top, use Q W E Z X C. The game's `WorldMapUtils.AxialToWorld` reads as flat-top; the owner remembers pointy-top; T1 is probing the live screen. Then K3 does it, and W1's scanner uses the same geometry.
+- Owner 2026-12-07: the Civ V mod's scanner replaces ours completely, on both maps; the world map loses arrow key movement. Scanner taken out of S2 and W1 and given to its own thread:
+  - X1 Scanner, Fable, branch `rewrite-x1`, owns `src/Map/Scanner`, `scanner.json`, `docs/scanner.md`: `mcp:launch:e63e81e79cd0edc6ce851f6a267eaadd830a2240e413d1033d3b2d2d60e68153`. Will report key collisions between Civ V's scanner keys and the kept map keys; that needs the owner.
+  - X1 early notes: it adds its registration calls to `src/ModuleMain.cs` (allowed); beeps are generated in code on its own AudioSource; search is a map mode. For M1: the scanner's custom categories are a settings subtree that changes while open (add, rename, keywords, toggles, delete), so the settings screen must render a dynamic subtree. Interim keys: Ctrl+Shift+arrows for direction scope, J, U, Y for custom categories.
+- Hex probe 2026-12-07: flat-topped on screen, confirmed by T1 (neighbours straight up and down, four diagonals, camera tilted 35 degrees, no turn). K3 is porting the Civ V hex handling with Q, W, E, Z, X, C and writing the shared hex geometry X1 will use. K3 reports again when done.
