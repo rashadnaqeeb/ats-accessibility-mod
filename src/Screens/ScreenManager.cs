@@ -66,6 +66,39 @@ namespace ATSAccessibility.Screens {
 		public static Func<int> Floor;
 
 		private static int _arrivalFrame = -1;
+		private static readonly List<Screen> _restart = new List<Screen>();
+
+		/// <summary>Start a screen afresh in place, from next tick on: its navigation state is
+		/// dropped, it is popped and pushed again, and when focused it is focused again, so its name
+		/// is spoken and focus goes to the top. The screens under it are not touched. For a view
+		/// that turned to a new subject.</summary>
+		internal static void Restart(Screen screen) {
+			if (screen != null && !_restart.Contains(screen)) _restart.Add(screen);
+		}
+
+		private static void ApplyRestarts() {
+			if (_restart.Count == 0) return;
+			var due = new List<Screen>(_restart);
+			_restart.Clear();
+			foreach (var s in due) {
+				if (!_stack.Contains(s)) continue;
+				bool focused = _focused != null && ReferenceEquals(s, OuterOf(_focused));
+				if (focused) {
+					var f = _focused;
+					Safe(() => f.OnUnfocus(), f, "OnUnfocus");
+					ATSAccessibility.UI.Navigation.Attach(null); // the next attach is a new screen
+					_focused = null;
+				}
+				Safe(() => PopTree(s), s, "pop");
+				ATSAccessibility.UI.Navigation.ScreenClosed(s); // even a screen that keeps its state
+				Safe(() => s.OnPush(), s, "OnPush");
+			}
+		}
+
+		private static Screen OuterOf(Screen s) {
+			while (s.ParentScreen != null) s = s.ParentScreen;
+			return s;
+		}
 
 		/// <summary>A view screen's view has just appeared and the screen counts from next frame
 		/// (the game is still filling the view in). Called from that screen's IsActive.</summary>
@@ -92,6 +125,7 @@ namespace ATSAccessibility.Screens {
 			bool held = _arrivalFrame == UnityEngine.Time.frameCount;
 			if (!held) {
 				ApplyDiff(desired); // push/pop on the persistent stack
+				ApplyRestarts();    // screens whose view turned to a new subject
 				SyncFocus();        // focus the deepest screen
 			}
 			var cur = Current;
@@ -251,6 +285,7 @@ namespace ATSAccessibility.Screens {
 			ReturningFromChild = false;
 			Regained = false;
 			_arrivalFrame = -1;
+			_restart.Clear();
 			_hadFocus.Clear();
 			_underFloor.Clear();
 			_logged.Clear();
