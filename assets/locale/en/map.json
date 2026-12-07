@@ -131,10 +131,5 @@
 	"_placeholder": "Placeholders that prove the seams. They go when the settlement threads register the real HUD stops and placement.",
 	"map.placeholder.hud": "Placeholder",
 	"map.placeholder.hud.text": "The HUD stops go here",
-	"map.placeholder.hud.place": "Test placement",
-	"map.placeholder.mode.name": "test building",
-	"map.placeholder.mode.entered": "Placing {name}. Space reads the tile, Enter finishes, Escape cancels",
-	"map.placeholder.mode.key": "Would place on {tile}",
-	"map.placeholder.mode.done": "Placement finished",
-	"map.placeholder.mode.cancelled": "Placement cancelled"
+	"map.placeholder.hud.place": "Test placement"
 }

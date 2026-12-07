@@ -6,31 +6,31 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 
 ## Popups, settlement
 
-- AltarPanel: S5, open
-- BlackMarketPopup: S5, open
-- PerkCrafterPopup (cornerstone forge): S5, open
-- SealPanel: S6, open
-- TraderAssaultPopup: S5, open
-- TraderAssaultResultPopup: S5, open
-- TraderPanel: S5, open
+- AltarPanel: S5, done
+- BlackMarketPopup: S5, done
+- PerkCrafterPopup (cornerstone forge): S5, done
+- SealPanel: S6, done
+- TraderAssaultPopup: S5, done
+- TraderAssaultResultPopup: S5, done
+- TraderPanel: S5, done
 - SaveIOErrorPopup: K1, untested
 - OrderPickPopup: S4, done
 - OrdersPopup: S4, done
 - ResolvePopup: dead in the game (no object of the class in the scene or in resources, checked live by T1), no screen
 - GameResultPopup: S4, done
 - RewardsPackPopup: S4, done
-- TradeRoutesPopup: S5, open
+- TradeRoutesPopup: S5, done
 - MetaLevelUpPopup: W2, open
 - NewcomersPopup: S4, done
 - ReputationRewardsPopup (blueprints): S4, done
 - RewardPickPopup (cornerstones): S4, done
 - WildcardPopup: S4, done
-- ConsumptionPopup: S5, open
+- ConsumptionPopup: S5, done
 - CornerstonesLimitPickPopup: S4, done
-- PaymentsPopup: S5, open
-- RecipesPopup: S5, open
+- PaymentsPopup: S5, done
+- RecipesPopup: S5, done
 - GameMenuPopup: K1, done
-- TrendsPopup: S5, open
+- TrendsPopup: S5, done
 
 ## Popups, world map
 
@@ -103,9 +103,9 @@ States: done (tested in the game), untested (registered, not yet tested), open (
   - DecorationPanel: S1, done
   - ExtractorPanel: S1, done
   - RainCatcherPanel: S1, done
-  - HearthPanel: S6, open
-  - RelicPanel (glade events): S6, open
-  - PortPanel: S6, open
+  - HearthPanel: S6, done
+  - RelicPanel (glade events): S6, done
+  - PortPanel: S6, done
   - StoragePanel: S7, done
   - ShrinePanel: S7, done
   - InstitutionPanel: S7, done
@@ -113,12 +113,12 @@ States: done (tested in the game), untested (registered, not yet tested), open (
   - PoroPanel: S7, done
   - HydrantPanel (adds S1's shared BlightFuelPanel section): S7, done
   - FishingHutPanel (adds BaitPanel and NearbyLakesPanel to S1's sections): S7, done
-  - VillagerPanel: S2, open
-  - AutomatonPanel: S2, open
-  - DepositPanel: S2, open
-  - OrePanel: S2, open
-  - SpringPanel: S2, open
-  - LakePanel: S2, open
+  - VillagerPanel: S2, done
+  - AutomatonPanel: S2, untested
+  - DepositPanel: S2, done
+  - OrePanel: S2, untested (no ore on the test map)
+  - SpringPanel: S2, done
+  - LakePanel: S2, done
 - EmbarkScreen with BuildingsPickScreen and TownNamePanel: W1, done
 - Shared widgets that take over the pointer (GoodsMenu, IngredientsMenu, every RadialMenu, GoodSlider, SimpleStorageGoodSlotTooltip, BuildingsSmallListTooltip), in `src/Screens/Common/PickerScreens.cs`: K1, done. BuildingsListTooltip is never used by the game.
 - TutorialTooltip and the tutorial overlays: E2, open

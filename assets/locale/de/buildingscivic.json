@@ -1,0 +1,18 @@
+{
+  "buildingscivic.hearth.section.fuels": "Brennstoff",
+  "buildingscivic.hearth.section.sacrifices": "Opfer",
+  "buildingscivic.hearth.section.blight": "Verderbnis",
+  "buildingscivic.hearth.section.services": "Dienste",
+  "buildingscivic.hearth.fire.none": "Feuer",
+  "buildingscivic.hearth.level.locked": "Gesperrt",
+  "buildingscivic.relic.section.requirements": "Anforderungen",
+  "buildingscivic.relic.section.rewards": "Belohnungen",
+  "buildingscivic.relic.accept": "Belohnungen annehmen",
+  "buildingscivic.relic.active": "aktiv",
+  "buildingscivic.port.requirements": "Anforderungen",
+  "buildingscivic.port.progress": "Fortschritt",
+  "buildingscivic.port.rewards": "Belohnungen",
+  "buildingscivic.port.level": "Stufe",
+  "buildingscivic.port.cancelled": "Expedition abgebrochen",
+  "buildingscivic.seal.finished": "{name} geliefert. Siegel abgeschlossen"
+}

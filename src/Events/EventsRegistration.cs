@@ -1,0 +1,67 @@
+using System;
+using ATSAccessibility.Buffers;
+using ATSAccessibility.Input;
+using ATSAccessibility.Map;
+using ATSAccessibility.Map.Scanner;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace ATSAccessibility.Events {
+	/// <summary>
+	/// The events area's entry points, called from <see cref="ModuleMain"/>: the review keys, the
+	/// events and their switches, the history buffer, the per-frame tick, and the undoing of all
+	/// of it.
+	/// </summary>
+	internal static class EventsRegistration {
+		public static void RegisterInput() {
+			// The review buffers. Everywhere, so the history can be read under a popup too; the
+			// handlers do nothing while the mod's keys are off.
+			Review("buffer.prev", "events.bind.buffer.prev", BufferControls.PrevBuffer).AddBinding(Key.LeftArrow, alt: true);
+			Review("buffer.next", "events.bind.buffer.next", BufferControls.NextBuffer).AddBinding(Key.RightArrow, alt: true);
+			Review("buffer.line.prev", "events.bind.line.prev", BufferControls.PrevItem).AddBinding(Key.UpArrow, alt: true).Repeating();
+			Review("buffer.line.next", "events.bind.line.next", BufferControls.NextItem).AddBinding(Key.DownArrow, alt: true).Repeating();
+
+			// A map key: it moves the map cursor, so it is live while the map has the keyboard.
+			SettlementMap.Keys.Register("settlement.events.jump", "events.bind.jump", JumpToEvent)
+				.AddBinding(Key.Home, alt: true).AddBinding(Key.Equals, alt: true);
+		}
+
+		private static Input.InputAction Review(string key, string labelKey, Action handler)
+			=> InputManager.Register(key, labelKey, InputCategory.Global, () => { if (FocusMode.Active) handler(); });
+
+		/// <summary>Every event and its switch. Before the saved settings load.</summary>
+		public static void RegisterSettings() {
+			SettlementEvents.Register();
+			GameFeeds.Register();
+			WorldEvents.Register();
+		}
+
+		/// <summary>After the saved settings have loaded: the dispatcher and the history buffer.</summary>
+		public static void Start() {
+			GameEvents.Start();
+			BufferManager.Instance.Add(GameEvents.History);
+			BufferManager.Instance.EnableBuffer(EventHistoryBuffer.BufferKey, true);
+		}
+
+		public static void Tick() => GameEvents.Tick();
+
+		public static void Dispose() => GameEvents.Dispose();
+
+		// Move the map cursor to where the history line under the buffer cursor happened. Through
+		// the scanner's jump, so its Backspace brings the cursor back.
+		private static void JumpToEvent() {
+			var history = GameEvents.History;
+			if (history == null) return;
+			if (history.IsEmpty) {
+				Tts.Speak(Loc.T("common.buffers.empty", new { buffer = history.Label }), interrupt: true);
+				return;
+			}
+			var place = history.CurrentPlace;
+			if (place == null) {
+				Tts.Speak(Loc.T("events.history.no_place"), interrupt: true);
+				return;
+			}
+			Scanners.Settlement.JumpCursor(SettlementScan.Pos(new Vector2Int(place.Value.X, place.Value.Y)));
+		}
+	}
+}

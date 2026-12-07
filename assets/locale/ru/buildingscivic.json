@@ -1,0 +1,18 @@
+{
+  "buildingscivic.hearth.section.fuels": "Топливо",
+  "buildingscivic.hearth.section.sacrifices": "Жертвоприношение",
+  "buildingscivic.hearth.section.blight": "Заражение",
+  "buildingscivic.hearth.section.services": "Услуги",
+  "buildingscivic.hearth.fire.none": "Огонь",
+  "buildingscivic.hearth.level.locked": "Заблокировано",
+  "buildingscivic.relic.section.requirements": "Требования",
+  "buildingscivic.relic.section.rewards": "Награды",
+  "buildingscivic.relic.accept": "Принять награды",
+  "buildingscivic.relic.active": "активно",
+  "buildingscivic.port.requirements": "Требования",
+  "buildingscivic.port.progress": "Прогресс",
+  "buildingscivic.port.rewards": "Награды",
+  "buildingscivic.port.level": "Уровень",
+  "buildingscivic.port.cancelled": "Экспедиция отменена",
+  "buildingscivic.seal.finished": "{name} доставлено. Печать завершена"
+}
