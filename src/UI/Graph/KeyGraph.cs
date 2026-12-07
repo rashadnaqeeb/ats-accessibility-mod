@@ -656,10 +656,17 @@ namespace ATSAccessibility.UI.Graph
             else _state.Expanded.Remove(group.Id);
         }
 
+        // The first node inside a group: its first child, or the first node under a context level
+        // declared straight inside it (a labelled block as the group's first content). Nodes inside
+        // a nested group belong to that group's header, which is itself the child.
         private GraphNode FirstChildOf(GraphNode group)
         {
             foreach (var n in _current.Order)
-                if (ReferenceEquals(n.Parent, group)) return n;
+                for (var p = n.Parent; p != null; p = p.Parent)
+                {
+                    if (ReferenceEquals(p, group)) return n;
+                    if (p.Focusable) break; // inside another group
+                }
             return null;
         }
 
