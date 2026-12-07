@@ -1,0 +1,22 @@
+using ATSAccessibility.UI.Tooltips.Renderers;
+
+namespace ATSAccessibility.UI.Tooltips {
+	/// <summary>Every details renderer, asked in order: the first that handles a thing writes
+	/// it. Put a renderer for a more specific type before the one for its base type.</summary>
+	public static class DetailsRenderers {
+		private static readonly DetailsRenderer[] All = {
+			new PlainTextRenderer(),
+			new PlainDetailsRenderer(),
+			new GoodRenderer(),
+		};
+
+		/// <summary>The renderer for a thing, or null when it is null, destroyed or of a kind
+		/// that has none.</summary>
+		public static DetailsRenderer For(object thing) {
+			if (!Details.Present(thing)) return null;
+			foreach (var renderer in All)
+				if (renderer.Handles(thing)) return renderer;
+			return null;
+		}
+	}
+}
