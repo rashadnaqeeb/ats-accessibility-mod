@@ -263,6 +263,7 @@ namespace ATSAccessibility.Events {
 			GameEvents.Settlement("construction", "buildings", "events.setting.construction", e => {
 				var sites = new HashSet<int>(GameMB.BuildingsService.Constructions.Keys);
 				e.On(GameMB.GameBlackboardService.BuildingPlaced, building => sites.Add(building.Id));
+				e.On(GameMB.GameBlackboardService.FinishedBuildingRemoved, building => sites.Remove(building.Id));
 				e.On(GameMB.GameBlackboardService.UnfinishedBuildingRemoved, building => sites.Remove(building.Id));
 				e.On(GameMB.GameBlackboardService.BuildingFinished, building => {
 					if (!sites.Remove(building.Id) || building is Road) return;
@@ -369,9 +370,9 @@ namespace ATSAccessibility.Events {
 			// The start of a Sealed Forest plague comes from the game's alert of it, in its words
 			// (GameFeeds speaks it under this event). The end has no alert.
 			Plague = GameEvents.Settlement("plague", "threats", "events.setting.plague", e => {
-				bool active = GameMB.StateService.SealGame.currentEffect.IsNotNone();
+				bool active = PlagueActive();
 				e.On(GameMB.CalendarService.OnSeasonChanged, _ => e.Defer(() => {
-					bool now = GameMB.StateService.SealGame.currentEffect.IsNotNone();
+					bool now = PlagueActive();
 					if (active && !now) e.Say(Loc.T("events.plague.ended"));
 					active = now;
 				}));
@@ -387,6 +388,11 @@ namespace ATSAccessibility.Events {
 						: Loc.T("events.blight.cyst.on", new { building = building.DisplayName }),
 						building != null ? building.Field : cyst.transform.position.ToGrid());
 				}), on: false);
+		}
+
+		private static bool PlagueActive() {
+			var seal = GameMB.StateService.SealGame;
+			return seal != null && seal.currentEffect.IsNotNone();
 		}
 
 		// ---- progress ----
