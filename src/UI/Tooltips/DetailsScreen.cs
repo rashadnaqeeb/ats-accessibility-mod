@@ -10,12 +10,18 @@ namespace ATSAccessibility.UI.Tooltips {
 	/// details pushes another page on top and Escape goes back one, to the line it was opened
 	/// from.
 	///
-	/// The page keeps no text. It holds the source that writes its lines and runs it on every
-	/// render, so a page left open follows the game.
+	/// The page owns no text. It holds the source that writes its lines and runs it again while
+	/// it is open, so a page left open follows the game. The navigator renders a screen several
+	/// times a second and before every key; the lines are written at most twice a second, which
+	/// is as fast as anyone can re-read a line, and spares the game the rest.
 	/// </summary>
 	public sealed class DetailsScreen: Screen {
+		private const float RefreshSeconds = 0.5f;
+
 		private readonly Action<DetailsDoc> _source;
 		private bool _sourceFailed;
+		private DetailsDoc _doc;
+		private float _writtenAt;
 
 		public DetailsScreen(Action<DetailsDoc> source) {
 			_source = source;
@@ -45,9 +51,13 @@ namespace ATSAccessibility.UI.Tooltips {
 		}
 
 		public override void Build(GraphBuilder b) {
-			var doc = Run(_source, ref _sourceFailed);
-			for (int i = 0; i < doc.Lines.Count; i++)
-				b.AddItem(ControlId.Structural("details:" + i), Node(doc.Lines[i]));
+			float now = UnityEngine.Time.unscaledTime;
+			if (_doc == null || now - _writtenAt >= RefreshSeconds) {
+				_doc = Run(_source, ref _sourceFailed);
+				_writtenAt = now;
+			}
+			for (int i = 0; i < _doc.Lines.Count; i++)
+				b.AddItem(ControlId.Structural("details:" + i), Node(_doc.Lines[i]));
 		}
 
 		private static NodeVtable Node(DetailLine line) {
