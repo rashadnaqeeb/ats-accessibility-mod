@@ -163,7 +163,7 @@
 	"common.amount.label": "Amount",
 	"common.amount.of": "{amount} of {max}",
 	"common.amount.type": "Type amount",
-	"common.storage.limit_on": "Limit",
-	"common.storage.limit": "Limit amount",
-	"common.storage.tracked": "Tracked"
+	"common.amount.cancel": "Cancel",
+	"common.pick.good": "{name} {need}, {have} in storage",
+	"common.pick.priority_state": "priority {number}, {state}"
 }
