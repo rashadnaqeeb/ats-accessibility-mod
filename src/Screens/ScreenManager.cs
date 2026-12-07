@@ -1,0 +1,180 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace ATSAccessibility.Screens {
+	/// <summary>
+	/// Resolves the active screen stack each frame by polling every registered screen's
+	/// <see cref="Screen.IsActive"/> against the live game (poll and diff: no game events to miss,
+	/// nothing cached), and dispatches lifecycle events. The stack is ordered bottom to top by
+	/// <see cref="Screen.Layer"/>; the focused screen is the top one's deepest child
+	/// (<see cref="Screen.PushChild"/>). Ticked from the module's Tick.
+	/// </summary>
+	public static class ScreenManager {
+		private static readonly List<Screen> _registered = new List<Screen>();
+		private static List<Screen> _stack = new List<Screen>();
+		private static Screen _focused; // the deepest screen the navigator is currently attached to
+
+		/// <summary>The screen focus just moved AWAY from (set before the new screen's OnFocus), so a
+		/// screen can react to what it's returning from.</summary>
+		public static Screen PreviousFocused { get; private set; }
+
+		/// <summary>The focused screen: the deepest active child of the top outer screen (the top itself
+		/// when no child screens are pushed).</summary>
+		public static Screen Current => _stack.Count > 0 ? _stack[_stack.Count - 1].DeepestActiveScreen() : null;
+
+		/// <summary>The outer screens, bottom to top.</summary>
+		public static IReadOnlyList<Screen> Stack => _stack;
+
+		/// <summary>Every registered screen, in registration order.</summary>
+		public static IReadOnlyList<Screen> Registered => _registered;
+
+		/// <summary>Active screens in focus-priority order: the focused screen first (the top outer
+		/// screen's deepest child), then outward and down to the base screen. The input layer walks this
+		/// order, so a deeper screen's categories shadow a shallower one's.</summary>
+		public static IEnumerable<Screen> FocusedFirst() {
+			for (int i = _stack.Count - 1; i >= 0; i--) {
+				var chain = new List<Screen>();
+				for (var s = _stack[i]; s != null; s = s.ActiveChild) chain.Add(s); // outer to deepest
+				for (int j = chain.Count - 1; j >= 0; j--) yield return chain[j];    // deepest to outer
+			}
+		}
+
+		/// <summary>While this answers true no screen is active, whatever each screen says: the game is
+		/// showing something over everything (its loading screen). Set by the module at load.</summary>
+		public static Func<bool> Suspended;
+
+		/// <summary>Add a screen to the poll. Call from an area's RegisterScreens. A screen that is only
+		/// ever pushed as a child (<see cref="Screen.PushChild"/>) is not registered.</summary>
+		public static void Register(Screen screen) {
+			if (screen == null) return;
+			foreach (var r in _registered)
+				if (r.Key == screen.Key) {
+					Main.Log?.Error("ScreenManager: screen key registered twice: " + screen.Key);
+					return;
+				}
+			_registered.Add(screen);
+		}
+
+		public static void Tick() {
+			ApplyDiff(Resolve()); // poll the outer (game-driven) screens, push/pop on the persistent stack
+			SyncFocus();          // focus the deepest screen
+			var cur = Current;
+			if (cur != null) Safe(() => cur.OnUpdate(), cur, "OnUpdate"); // may push/remove child screens
+			SyncFocus();          // re-sync if OnUpdate (or this frame's input) changed the child tree
+			// Once the focused screen has built its content (some build lazily in OnUpdate),
+			// make sure something is focused. No-op when focus already exists or the screen is meant to start
+			// unfocused (the map). Also announces focus changes and watches live values.
+			ATSAccessibility.UI.Navigation.EnsureFocus();
+		}
+
+		/// <summary>Active screens, ordered bottom (low layer) to top (high layer). The sort is stable,
+		/// so screens on the same layer keep their registration order. A screen whose IsActive or
+		/// Layer throws counts as inactive this frame.</summary>
+		private static List<Screen> Resolve() {
+			var active = new List<Screen>();
+			if (SafeSuspended()) return active;
+			var layers = new Dictionary<Screen, int>();
+			for (int i = 0; i < _registered.Count; i++) {
+				var s = _registered[i];
+				if (SafeIsActive(s) && SafeRead(() => s.Layer, s, "Layer", out int layer)) {
+					active.Add(s);
+					layers[s] = layer;
+				}
+			}
+			return active.OrderBy(s => layers[s]).ToList();
+		}
+
+		private static bool SafeSuspended() {
+			try {
+				return Suspended != null && Suspended();
+			} catch (Exception e) {
+				Main.Log?.Error("ScreenManager.Suspended threw: " + e.Message);
+				return false;
+			}
+		}
+
+		// Read one screen property, logging a throw. False when it threw (value is then default).
+		private static bool SafeRead<T>(Func<T> read, Screen s, string what, out T value) {
+			try {
+				value = read();
+				return true;
+			} catch (Exception e) {
+				Main.Log?.Error("Screen." + what + " threw for '" + (s?.Key ?? "?") + "': " + e.Message);
+				value = default(T);
+				return false;
+			}
+		}
+
+		private static bool SafeIsActive(Screen s) {
+			try {
+				return s.IsActive();
+			} catch (Exception e) {
+				Main.Log?.Error("Screen.IsActive threw for '" + s.Key + "': " + e.Message);
+				return false;
+			}
+		}
+
+		// Diff the polled active set against the persistent stack: pop outer screens that went inactive
+		// (each with its whole child subtree, top to bottom) and push newly active ones (bottom to top).
+		// The new stack is committed even when a hook throws, so the same screens never pop or push
+		// again next frame.
+		private static void ApplyDiff(List<Screen> desired) {
+			try {
+				for (int i = _stack.Count - 1; i >= 0; i--)
+					if (!desired.Contains(_stack[i])) { var s = _stack[i]; Safe(() => PopTree(s), s, "pop"); }
+				for (int i = 0; i < desired.Count; i++)
+					if (!_stack.Contains(desired[i])) { var s = desired[i]; Safe(() => s.OnPush(), s, "OnPush"); }
+			} finally {
+				_stack = desired;
+			}
+		}
+
+		// An outer screen leaving the stack disposes its child subtree (deepest first), then OnPops itself.
+		private static void PopTree(Screen s) {
+			if (s.ActiveChild != null) s.RemoveChild(s.ActiveChild);
+			Safe(() => s.OnPop(), s, "OnPop");
+			// Closing a screen clears its nav state (reopening starts fresh), except screens that opt out.
+			SafeRead(() => s.KeepStateOnPop, s, "KeepStateOnPop", out bool keep);
+			if (!keep) ATSAccessibility.UI.Navigation.ScreenClosed(s);
+		}
+
+		// Re-attach the navigator whenever the deepest (focused) screen changes, from an outer push/pop
+		// or a child push/remove. Idempotent.
+		private static void SyncFocus() {
+			var cur = Current;
+			if (ReferenceEquals(cur, _focused)) return;
+			var prev = _focused;
+			if (prev != null) Safe(() => prev.OnUnfocus(), prev, "OnUnfocus");
+			PreviousFocused = prev;
+			_focused = cur;
+			if (cur != null) Safe(() => cur.OnFocus(), cur, "OnFocus"); // speaks the screen name
+			// Bind the navigator; EnsureFocus announces the landing once content exists.
+			ATSAccessibility.UI.Navigation.Attach(cur);
+			// Closing a window the player opened from the map lands back on the map, not on the HUD
+			// control that opened it.
+			if (cur != null && prev != null
+				&& SafeRead(() => cur.StartUnfocused, cur, "StartUnfocused", out bool unfocused) && unfocused
+				&& SafeRead(() => prev.IsPlayerWindow, prev, "IsPlayerWindow", out bool window) && window)
+				ATSAccessibility.UI.Navigation.Blur();
+		}
+
+		/// <summary>Run one screen hook, logging a throw instead of letting it escape the tick. Also
+		/// used by <see cref="Screen"/> for its child screens' hooks.</summary>
+		internal static void Safe(Action a, Screen s, string hook) {
+			try { a(); } catch (Exception e) { Main.Log?.Error("Screen." + hook + " threw for '" + (s?.Key ?? "?") + "': " + e); }
+		}
+
+		/// <summary>Pop every screen (children first, then top to bottom), unfocus, and forget every
+		/// registration. Called from module Dispose, so the next Load registers into an empty manager.</summary>
+		public static void Reset() {
+			if (_focused != null) { var f = _focused; Safe(() => f.OnUnfocus(), f, "OnUnfocus"); }
+			for (int i = _stack.Count - 1; i >= 0; i--) PopTree(_stack[i]);
+			_stack = new List<Screen>();
+			_registered.Clear();
+			_focused = null;
+			PreviousFocused = null;
+			Suspended = null;
+		}
+	}
+}

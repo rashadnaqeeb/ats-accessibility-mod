@@ -1,0 +1,156 @@
+using System;
+using ATSAccessibility.Screens;
+using Eremite.Buildings.UI;
+using Eremite.MapObjects.UI;
+using Eremite.Services;
+using Eremite.WorldMap.UI;
+using HarmonyLib;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+
+namespace ATSAccessibility {
+	/// <summary>
+	/// Keeps the game's own keyboard handling quiet while a mod screen has the keyboard, and
+	/// leaves the mouse alone.
+	///
+	/// The game reads its hotkeys through <c>InputService</c>. Its own input lock is not enough:
+	/// Escape (BackableService), the tutorial's Space and Enter, and F11 all pass
+	/// <c>ignoreLock</c>, and holding the lock also stops mouse clicks on the world map and the
+	/// Shift, Ctrl and Alt click modifiers. So four methods are patched instead, with a Harmony id
+	/// per module generation, removed again in <see cref="Set"/>(false):
+	///
+	/// - <c>WasTriggered</c>: false for every action the focused screen does not let through.
+	/// - <c>IsTriggering</c>: the same, except the three modifier actions, which mouse clicks read.
+	/// - <c>GetKey</c>, <c>GetKeyDown</c>: false (Tab between text fields, debug chords).
+	///
+	/// The UI module is a second path the patches cannot see: it sends Enter to whatever uGUI
+	/// control is selected, and a mouse click (or the mod's own synthetic click) selects a button.
+	/// While blocking, <see cref="Tick"/> clears that selection every frame, unless it is a text
+	/// field the player is typing in.
+	///
+	/// The game's highlight overlays (Tab for rainpunk, Z for blight, Ctrl for recipes, B for
+	/// resources, Alt for species and for seals) are driven by Input System callbacks, not by
+	/// InputService polls, so the handlers that switch each one ON are patched too. The handlers
+	/// that switch them off are left alone, so releasing a key can always clear an overlay. These
+	/// patches are best effort: one that fails is logged and the rest of focus mode still works.
+	///
+	/// Blocking is on only while focus mode is active AND a mod screen is focused AND that screen
+	/// does not hand the raw keyboard to the game. With no mod screen up (loading, cutscenes) the
+	/// game keeps all its keys.
+	/// </summary>
+	public static class FocusMode {
+		private static Harmony _harmony;
+		private static bool _patchFailed;
+
+		public static bool Active { get; private set; }
+
+		/// <summary>True while the game's keyboard actions are being swallowed.</summary>
+		public static bool Blocking {
+			get {
+				if (!Active) return false;
+				var screen = ScreenManager.Current;
+				return screen != null && !screen.CapturesRawInput;
+			}
+		}
+
+		public static void Toggle() => Set(!Active);
+
+		public static void Set(bool on) {
+			if (on == Active) return;
+			if (!on) { Active = false; Unpatch(); return; }
+			if (_patchFailed) return; // logged once; a restart or reload is the retry
+			try {
+				Patch();
+				Active = true;
+			} catch (Exception e) {
+				// Half-patched is worse than off: some game keys blocked, others not.
+				_patchFailed = true;
+				Unpatch();
+				Main.Log?.Error("[focus] patching the game's input failed; game hotkeys are not blocked: " + e);
+			}
+		}
+
+		/// <summary>Per frame, before the mod's input poll and long before the UI module runs.</summary>
+		public static void Tick() {
+			if (!Blocking) return;
+			var eventSystem = EventSystem.current;
+			if (eventSystem == null) return;
+			if (eventSystem.currentSelectedGameObject == null) return;
+			if (UI.Controls.GameState.TypingInField) return;
+			eventSystem.SetSelectedGameObject(null);
+		}
+
+		/// <summary>For the dev tools: which patches are live, so a silently lost patch can be told
+		/// from a working one.</summary>
+		public static string Describe() {
+			var screen = ScreenManager.Current;
+			return "focus mode: " + (Active ? "on" : "off")
+				+ "\nblocking game keys: " + (Blocking ? "yes" : "no")
+				+ "\npatched: " + (_harmony != null ? "yes (" + _harmony.Id + ")" : "no")
+				+ "\nfocused screen: " + (screen != null ? screen.Key : "none") + "\n";
+		}
+
+		private static void Patch() {
+			if (_harmony != null) return;
+			// A fresh id per load: an old generation's unpatch can then never strip a newer one's patches.
+			_harmony = new Harmony(Main.Guid + ".focus." + Guid.NewGuid().ToString("N"));
+			var type = typeof(InputService);
+			var self = typeof(FocusMode);
+			_harmony.Patch(AccessTools.Method(type, nameof(InputService.WasTriggered)), prefix: new HarmonyMethod(self, nameof(WasTriggeredPrefix)));
+			_harmony.Patch(AccessTools.Method(type, nameof(InputService.IsTriggering)), prefix: new HarmonyMethod(self, nameof(IsTriggeringPrefix)));
+			_harmony.Patch(AccessTools.Method(type, nameof(InputService.GetKey)), prefix: new HarmonyMethod(self, nameof(KeyPrefix)));
+			_harmony.Patch(AccessTools.Method(type, nameof(InputService.GetKeyDown)), prefix: new HarmonyMethod(self, nameof(KeyPrefix)));
+
+			var overlay = new HarmonyMethod(self, nameof(OverlayStartPrefix));
+			PatchOverlay(typeof(RainpunkOverlaysManager), nameof(RainpunkOverlaysManager.OnHighlightStarted), overlay);
+			PatchOverlay(typeof(BlightOverlaysManager), nameof(BlightOverlaysManager.OnHighlightStarted), overlay);
+			PatchOverlay(typeof(RecipesOverlaysManager), nameof(RecipesOverlaysManager.OnHighlightStarted), overlay);
+			PatchOverlay(typeof(SpringsIndicatorController), nameof(SpringsIndicatorController.HighlightAll), overlay);
+			PatchOverlay(typeof(OreIndicatorsController), nameof(OreIndicatorsController.HighlightAll), overlay);
+			PatchOverlay(typeof(DepositsIndicatorsController), nameof(DepositsIndicatorsController.HighlightAllInput), overlay);
+			PatchOverlay(typeof(LakesIndicatorsController), nameof(LakesIndicatorsController.HighlightAllInput), overlay);
+			PatchOverlay(typeof(WorldSealIndicatorsController), nameof(WorldSealIndicatorsController.HighlightAllInput), overlay);
+			PatchOverlay(typeof(ModeService), nameof(ModeService.OnHighlightStarted), overlay);
+		}
+
+		private static void PatchOverlay(Type type, string method, HarmonyMethod prefix) {
+			try {
+				_harmony.Patch(AccessTools.Method(type, method), prefix: prefix);
+			} catch (Exception e) {
+				Main.Log?.Warning("[focus] overlay handler " + type.Name + "." + method + " not patched: " + e.Message);
+			}
+		}
+
+		private static bool OverlayStartPrefix(InputAction.CallbackContext context) => !Swallows(context.action);
+
+		private static void Unpatch() {
+			_harmony?.UnpatchSelf();
+			_harmony = null;
+		}
+
+		private static bool Swallows(InputAction action) {
+			if (!Blocking) return false;
+			return action == null || !ScreenManager.Current.AllowsGameAction(action.name);
+		}
+
+		private static bool WasTriggeredPrefix(InputAction action, ref bool __result) {
+			if (!Swallows(action)) return true;
+			__result = false;
+			return false;
+		}
+
+		private static bool IsTriggeringPrefix(InputAction action, ref bool __result) {
+			if (!Swallows(action)) return true;
+			// Mouse clicks read these to tell a plain click from a Shift, Ctrl or Alt click.
+			if (action != null && action.name.StartsWith("InputModifier", StringComparison.Ordinal)) return true;
+			__result = false;
+			return false;
+		}
+
+		private static bool KeyPrefix(ref bool __result) {
+			if (!Blocking) return true;
+			__result = false;
+			return false;
+		}
+	}
+}

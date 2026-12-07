@@ -46,4 +46,31 @@ Work is split across threads by an orchestrator. `docs/rewrite-plan.md` has the 
 
 ## Build and dev tooling
 
-To be written by the foundation thread.
+Three projects, one solution (`ATSAccessibility.slnx`):
+
+- `host/` builds `ATSAccessibility.dll`, the BepInEx plugin, from `src/Host` only: entry, tick, module loader, dev server core. Changing it needs a game restart.
+- `module/` builds `ATSAccessibility.Module.dll` from everything else under `src/`. The host loads it from bytes; it hot-reloads.
+- `tests/` compiles `src/UI/Graph` by link and runs its unit tests with no game.
+
+Commands, run natively on the Mac from the repo root:
+
+- `dotnet build` builds all three. `dotnet build module/ATSAccessibility.Module.csproj` builds the module alone.
+- `dotnet test` runs the graph tests.
+- `python3 tools/strings/loc.py check` checks the string tables (see `docs/strings.md`).
+
+Facts that are easy to get wrong:
+
+- A build only compiles, then stages its output in `build/<Configuration>/`. It never copies into a game folder. Deploying is `tools/rig/deploy.sh <rig path>`, which refuses any path under Steam's folder.
+- The projects compile against the rig's game copy, `~/ats-rig/game` (`Paths.props`). Override with `-p:ManagedDir=...` and `-p:BepInExCoreDir=...`, or a gitignored `Directory.Build.props`.
+- `Assembly-CSharp` is referenced publicized, so private and protected game members compile as ordinary code. Mono allows it at run time because the module is built with unsafe code enabled. Do not remove `AllowUnsafeBlocks`.
+- The module's assembly name carries a timestamp in Debug builds. Do not remove it: Mono would hand back the old image and the reload would silently do nothing.
+- The legacy `UnityEngine.Input` class throws in this game. All key reading goes through the new Input System (`Keyboard.current`), inside `src/Input`.
+- Dev code is inside `#if DEBUG`. A Release build has no dev server.
+- The dev server (debug builds, loopback, port 8773) is how the tester drives and hears the mod. Its routes, the rig scripts and how to recover from a hang are in `~/ats-rig/NOTES.md`. Only the tester thread uses it.
+- The decompiled game matching the rig is `~/ats-rig/game-source`.
+
+Where new code goes:
+
+- A screen: `src/Screens/<Area>/`, registered from that area's `<Area>Registration.cs`. Its keys go in the same file's `RegisterInput`, its strings in `assets/locale/en/<area>.json` (keys start with the area name).
+- Pressing a game control: `src/UI/Controls` (`Press` and the node factories). A screen never calls the service a button would have called.
+- Checking the rules across the codebase: the `audit` skill.

@@ -1,0 +1,79 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The MODULE: every feature of the mod. The host loads it from bytes, so the file is never
+       locked and a rebuilt copy swaps in with POST /reload.
+
+       The assembly name carries a timestamp in Debug builds. Do not remove it: Mono binds
+       assemblies without a strong name by simple name, so loading rebuilt bytes under an unchanged
+       name returns the OLD image and the reload silently does nothing. The staged file name stays
+       ATSAccessibility.Module.dll. -->
+  <Import Project="../Paths.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>ATSAccessibility.Module</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'Debug'">ATSAccessibility.Module_$([System.DateTime]::UtcNow.ToString(yyyyMMddHHmmss))</AssemblyName>
+    <RootNamespace>ATSAccessibility</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- Required by the publicized reference: unsafe code makes the compiler mark the assembly
+         unverifiable, and Mono then skips the member access checks at run time. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <!-- Everything under src/ except the host's files. -->
+  <ItemGroup>
+    <Compile Include="../src/**/*.cs" Exclude="../src/Host/**/*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.2" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The host: Main.Log, Main.ModDir, the dev server's registration surface. -->
+    <ProjectReference Include="../host/ATSAccessibility.csproj"><Private>false</Private></ProjectReference>
+
+    <!-- The game, publicized: private members are ordinary, compiler-checked code. -->
+    <Reference Include="Assembly-CSharp" Publicize="true"><HintPath>$(ManagedDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp-firstpass"><HintPath>$(ManagedDir)/Assembly-CSharp-firstpass.dll</HintPath><Private>false</Private></Reference>
+
+    <Reference Include="BepInEx"><HintPath>$(BepInExCoreDir)/BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCoreDir)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+
+    <!-- Unity: every engine module and package the game ships. -->
+    <Reference Include="$(ManagedDir)/UnityEngine.dll;$(ManagedDir)/UnityEngine.*.dll;$(ManagedDir)/Unity.*.dll"><Private>false</Private></Reference>
+
+    <!-- Libraries the game's own types are built on. -->
+    <Reference Include="UniRx"><HintPath>$(ManagedDir)/UniRx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UniTask"><HintPath>$(ManagedDir)/UniTask.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UniTask.Linq"><HintPath>$(ManagedDir)/UniTask.Linq.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DOTween"><HintPath>$(ManagedDir)/DOTween.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(ManagedDir)/Newtonsoft.Json.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Sirenix.Serialization"><HintPath>$(ManagedDir)/Sirenix.Serialization.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Sirenix.OdinInspector.Attributes"><HintPath>$(ManagedDir)/Sirenix.OdinInspector.Attributes.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Sirenix.Utilities"><HintPath>$(ManagedDir)/Sirenix.Utilities.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Cinemachine"><HintPath>$(ManagedDir)/Cinemachine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="AstarPathfindingProject"><HintPath>$(ManagedDir)/AstarPathfindingProject.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="com.rlabrecque.steamworks.net"><HintPath>$(ManagedDir)/com.rlabrecque.steamworks.net.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- Stage under the stable file name, with the symbols. Old timestamped outputs are removed so
+       bin/ does not grow with every build. -->
+  <Target Name="StageModule" AfterTargets="Build">
+    <MakeDir Directories="$(StageDir)module" />
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFiles="$(StageDir)module/ATSAccessibility.Module.dll" />
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).pdb" DestinationFiles="$(StageDir)module/ATSAccessibility.Module.pdb" Condition="Exists('$(OutputPath)$(AssemblyName).pdb')" />
+    <ItemGroup>
+      <StaleModule Include="$(OutputPath)ATSAccessibility.Module_*.*" Exclude="$(OutputPath)$(AssemblyName).*" />
+    </ItemGroup>
+    <Delete Files="@(StaleModule)" ContinueOnError="true" />
+    <Message Text="Staged module $(AssemblyName) to $(StageDir)module" Importance="high" />
+  </Target>
+
+</Project>

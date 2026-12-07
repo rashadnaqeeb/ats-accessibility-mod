@@ -1,0 +1,135 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using Eremite;
+using Newtonsoft.Json;
+
+namespace ATSAccessibility.Localization {
+	/// <summary>
+	/// Loads the mod's own strings from JSON tables and resolves them for <see cref="Message"/>.
+	/// One file per area under <c>assets/locale/&lt;lang&gt;/&lt;area&gt;.json</c>, each a flat
+	/// <c>{ "key": "template with {vars}" }</c>. Keys are unique across all tables and start with
+	/// their area name, so a key alone finds its string (<see cref="Find"/>, used by
+	/// <c>Loc.T</c>). Only <c>*.json</c> is read; the <c>.map</c> files beside the English tables
+	/// belong to the string tools.
+	///
+	/// The language follows the game's: its language code (<c>TextsService.CurrentLocaCode</c>) is
+	/// the folder name, as it was the file name in the old mod: en, de, es, es-LATAM, fr, pl, pt,
+	/// ru, th, zh-CN, zh-CT. A game language the mod has no folder for reads in English, and so
+	/// does any key a translation lacks. The code is polled every frame, so a language change in
+	/// the options applies at once.
+	///
+	/// Text that comes from the game is already localized by the game and never passes through here.
+	/// </summary>
+	public static class LocalizationManager {
+		private const string Fallback = "en";
+
+		// table -> (key -> string). _tables = current language; _fallbackTables = English, always loaded.
+		private static readonly Dictionary<string, Dictionary<string, string>> _tables =
+			new Dictionary<string, Dictionary<string, string>>();
+		private static readonly Dictionary<string, Dictionary<string, string>> _fallbackTables =
+			new Dictionary<string, Dictionary<string, string>>();
+		// key -> table, over the English tables (the complete set of keys).
+		private static readonly Dictionary<string, string> _tableOfKey = new Dictionary<string, string>();
+
+		private static string _language = Fallback;
+		private static string _gameCode;
+
+		/// <summary>The language folder in use.</summary>
+		public static string Language => _language;
+
+#if DEBUG
+		/// <summary>Dev override: when set, this language folder is used whatever the game says.</summary>
+		public static string ForcedLanguage;
+#endif
+
+		private static string Root => Path.Combine(Main.ModDir, "assets", "locale");
+
+		public static void Initialize() {
+			Reload();
+			Message.LocalizationResolver = Get;
+			Main.Log?.Log("[loc] initialized, language " + _language + ", " + _tableOfKey.Count + " keys");
+		}
+
+		/// <summary>Read every table again from disk: the dev loop's way to pick up edited strings
+		/// without a rebuild.</summary>
+		public static void Reload() {
+			LoadLanguage(Fallback, _fallbackTables);
+			_tableOfKey.Clear();
+			foreach (var table in _fallbackTables)
+				foreach (var key in table.Value.Keys)
+					_tableOfKey[key] = table.Key;
+			_gameCode = null;
+			_language = Fallback;
+			_tables.Clear();
+			Tick();
+		}
+
+		/// <summary>Poll the game's language; load the matching folder when it changes.</summary>
+		public static void Tick() {
+			string code = CurrentGameCode();
+#if DEBUG
+			if (ForcedLanguage != null) code = ForcedLanguage;
+#endif
+			if (code == _gameCode) return;
+			_gameCode = code;
+			string lang = !string.IsNullOrEmpty(code) && Directory.Exists(Path.Combine(Root, code)) ? code : Fallback;
+			if (lang == _language) return;
+			_language = lang;
+			_tables.Clear();
+			if (lang != Fallback) LoadLanguage(lang, _tables);
+			Main.Log?.Log("[loc] language changed to " + lang);
+		}
+
+		/// <summary>Current language, else English. Null only if the key is missing from both (a
+		/// dev error, logged; <see cref="Message"/> then falls back to the raw key).</summary>
+		public static string Get(string table, string key) {
+			string v = GetOrDefault(table, key, null);
+			if (v == null) Main.Log?.Warning("[loc] missing string: " + table + "." + key);
+			return v;
+		}
+
+		/// <summary>Like <see cref="Get"/> but quiet, returning the given fallback instead of null:
+		/// for callers that carry a default on purpose.</summary>
+		public static string GetOrDefault(string table, string key, string fallback) {
+			if (_language != Fallback
+				&& _tables.TryGetValue(table, out var t) && t.TryGetValue(key, out var v))
+				return v;
+			if (_fallbackTables.TryGetValue(table, out var ft) && ft.TryGetValue(key, out var fv))
+				return fv;
+			return fallback;
+		}
+
+		/// <summary>The table that holds this key, or null when no English table has it.</summary>
+		public static string TableOf(string key) =>
+			key != null && _tableOfKey.TryGetValue(key, out var table) ? table : null;
+
+		/// <summary>Resolve a key from whichever table holds it. Null (logged) when none does.</summary>
+		public static string Find(string key) {
+			string table = TableOf(key);
+			if (table == null) {
+				Main.Log?.Warning("[loc] missing string: " + key);
+				return null;
+			}
+			return Get(table, key);
+		}
+
+		private static string CurrentGameCode() {
+			// The game's services are not up at mod load; English until they are.
+			try { return MB.TextsService?.CurrentLocaCode; } catch { return null; }
+		}
+
+		private static void LoadLanguage(string lang, Dictionary<string, Dictionary<string, string>> target) {
+			target.Clear();
+			var dir = Path.Combine(Root, lang);
+			if (!Directory.Exists(dir)) { Main.Log?.Log("[loc] no locale folder: " + dir); return; }
+			foreach (var file in Directory.GetFiles(dir, "*.json")) {
+				try {
+					var table = Path.GetFileNameWithoutExtension(file);
+					var entries = JsonConvert.DeserializeObject<Dictionary<string, string>>(File.ReadAllText(file));
+					if (entries != null) target[table] = entries;
+				} catch (Exception e) { Main.Log?.Error("[loc] failed to load " + file + ": " + e.Message); }
+			}
+		}
+	}
+}

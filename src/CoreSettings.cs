@@ -1,0 +1,46 @@
+using System;
+using System.Linq;
+using ATSAccessibility.Input;
+using ATSAccessibility.Settings;
+using ATSAccessibility.UI.Announcements;
+using ATSAccessibility.UI.Graph;
+
+namespace ATSAccessibility {
+	/// <summary>
+	/// The settings every area shares: the per-kind and per-control-type announcement toggles (which
+	/// the graph announcer consults live), and the key bindings, one row per registered action, grouped
+	/// by input category. Built before the saved settings load, so saved values override the defaults.
+	/// </summary>
+	internal static class CoreSettings {
+		/// <summary>The announcement settings, and the announcer's hooks that read them.</summary>
+		public static void Register() {
+			AnnouncementRegistry.RegisterDefaults();
+			GraphAnnouncer.PartFilter = (type, part) => AnnouncementRegistry.PartEnabled(type?.Key, part.Kind);
+			GraphAnnouncer.ExpandedStateText = expanded => Loc.T(expanded ? "common.role.expanded" : "common.role.collapsed");
+			GraphAnnouncer.PositionText = (index, count) => Loc.T("common.nav.position", new { index, count });
+		}
+
+		/// <summary>The key bindings tree: settings path <c>bindings.&lt;category&gt;.&lt;action key&gt;</c>.
+		/// Call after every area has registered its input.</summary>
+		public static void RegisterBindings() {
+			const string inputKey = "common.settings.input";
+			var bindings = new CategorySetting("bindings", inputKey, localizationKey: inputKey);
+			foreach (InputCategory cat in Enum.GetValues(typeof(InputCategory))) {
+				string id = cat.ToString().ToLowerInvariant();
+				string catKey = "common.settings.input." + id;
+				var group = new CategorySetting(id, catKey, localizationKey: catKey);
+				foreach (var a in InputManager.Actions.Where(a => a.Category == cat))
+					group.Add(new BindingSetting(a));
+				if (group.Children.Count > 0) bindings.Add(group);
+			}
+			ModSettings.Root.Add(bindings);
+		}
+
+		/// <summary>Unhook the announcer (module Dispose).</summary>
+		public static void Reset() {
+			GraphAnnouncer.PartFilter = null;
+			GraphAnnouncer.ExpandedStateText = null;
+			GraphAnnouncer.PositionText = null;
+		}
+	}
+}
