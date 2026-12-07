@@ -22,6 +22,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		protected override string Title(CycleEndInputBlocker view) => Loc.T("worldmap.cycleend.ending");
 
+		// Nothing to search in one line: letters do nothing here, as the game takes none.
+		public override bool AllowsTypeahead => false;
+
 		protected override void Build(GraphBuilder b, CycleEndInputBlocker view) {
 			b.BeginStop("ending");
 			b.Line("worldmap:cycleend:ending", () => Loc.T("worldmap.cycleend.ending.text"));
