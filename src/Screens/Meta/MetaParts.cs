@@ -8,10 +8,16 @@ using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.Model;
 using Eremite.Model.Meta;
+using Eremite.Narration.UI;
 using Eremite.View.HUD;
+using Eremite.View.HUD.Result;
+using Eremite.View.Popups;
 using Eremite.WorldMap;
 using Eremite.WorldMap.UI;
+using Eremite.WorldMap.UI.CustomGames;
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
@@ -31,6 +37,38 @@ namespace ATSAccessibility.Screens.Meta {
 		public static string Price(MetaCurrencyRef[] price)
 			=> Spoken.Join(price.Select(p => GameData.Amount(p.amount, p.currency.DisplayName)));
 
+		/// <summary>The strip the game puts on top of the citadel's popups and of the daily and
+		/// training expeditions (the content's "World Map Top Menu" child, no field holds it): the
+		/// buttons that open each of those windows in place of this one, then the currencies.</summary>
+		public static void TopMenu(this GraphBuilder b, Popup popup) {
+			var menu = popup.content.Find("World Map Top Menu");
+			if (menu == null) return;
+			b.BeginStop("windows");
+			Windows(b, new ViewReader(b)).Read(menu);
+			Owned(b);
+		}
+
+		/// <summary>Teaches a reader the buttons that open the citadel's windows: each with the mark
+		/// the game hangs on it, and a locked one refusing with the reason in its tooltip. The
+		/// currency bar is left out: its slots show bare numbers.</summary>
+		public static ViewReader Windows(GraphBuilder b, ViewReader reader) => reader
+			.On<WorldCurrenciesBar>(_ => { })
+			.On<CapitalUpgradesPopupButton>(o => b.Button(o.button).WithValue(() => Mark(o.indicator, "meta.citadel.upgrades")))
+			.On<CapitalGoalsButton>(o => Window(b, o.button, o.GetTooltipDesc, () => Mark(o.amountCounter, "meta.citadel.deeds")))
+			.On<HomePopupButton>(o => Window(b, o.button, o.GetTooltipDesc, () => o.topicsMarker.activeSelf ? Loc.T("meta.citadel.home") : null))
+			.On<CustomGamePopupButton>(o => Window(b, o.button, o.GetTooltipDesc))
+			.On<DailyChallengePopupButton>(o => Window(b, o.button, o.GetTooltipDesc));
+
+		private static void Window(GraphBuilder b, Button button, Func<string> locked, Func<string> mark = null)
+			=> b.Button(button).WithValue(mark ?? (() => null)).WithRefusal(() => button.interactable ? null : locked());
+
+		// The number on a button, with what it counts. An ironman profile's mark on the upgrades is
+		// an exclamation mark, which counts nothing.
+		private static string Mark(TMP_Text number, string labelKey) {
+			if (!GraphBuilderControls.Shown(number)) return null;
+			return int.TryParse(number.text, out int count) ? Loc.T(labelKey, new { count }) : Loc.T("meta.citadel.affordable");
+		}
+
 		/// <summary>What the player owns of each currency, one line each, as the game's currency bar
 		/// over the world map shows them.</summary>
 		public static void Owned(GraphBuilder b) {
@@ -41,17 +79,26 @@ namespace ATSAccessibility.Screens.Meta {
 			b.PopContext();
 		}
 
-		/// <summary>A meta reward's name with the amount the game writes on its icon.</summary>
-		public static string Reward(MetaRewardModel reward)
-			=> reward == null ? null : Spoken.Join(reward.DisplayName, reward.GetAmountText());
+		/// <summary>A meta reward's name with the amount the game writes on its icon: "Queen's
+		/// Patience: -2%".</summary>
+		public static string Reward(MetaRewardModel reward) {
+			if (reward == null) return null;
+			string amount = reward.GetAmountText();
+			return string.IsNullOrWhiteSpace(amount) ? reward.DisplayName : Loc.T("tooltips.fact", new { label = reward.DisplayName, value = amount });
+		}
 
 		/// <summary>A reward slot of the level up and rewards popups as a line.</summary>
 		public static void Reward(this GraphBuilder b, MetaRewardSlot slot)
 			=> b.Line(slot, () => Reward(slot.model)).WithDetails(Details.Of(() => slot.model));
 
+		/// <summary>The slot of both reward popups that stands for new upgrades to buy: a picture.</summary>
+		public static void NewUpgrades(this GraphBuilder b, ProgressionSlot slot)
+			=> b.Line(slot, () => Loc.T("meta.rewards.upgrades")).WithDetails(Details.OfControl(slot));
+
 		/// <summary>The names of an upgrade's rewards: what the upgrade is, since the game shows an
-		/// upgrade as an icon.</summary>
-		public static string Rewards(CapitalUpgradeModel upgrade) => Spoken.Join(upgrade.rewards.Select(Reward));
+		/// upgrade as an icon. Last first: the game begins each with the small bonus that every
+		/// upgrade of a structure shares.</summary>
+		public static string Rewards(CapitalUpgradeModel upgrade) => Spoken.Join(upgrade.rewards.Reverse().Select(Reward));
 
 		/// <summary>The preview panel: the picked upgrade's name, its rewards with their
 		/// descriptions, its price and the Buy button. Present only while an upgrade is picked.
@@ -101,7 +148,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 		/// <summary>Move focus to the node over this control, or leave it when there is none.</summary>
 		public static void Focus(Component control) {
-			if (control != null) Navigation.FocusNode(ControlNodes.Id(control));
+			if (control != null) UI.Navigation.FocusNode(ControlNodes.Id(control));
 		}
 
 		/// <summary>"positive" or "negative", which the game shows as the colour of a frame.</summary>

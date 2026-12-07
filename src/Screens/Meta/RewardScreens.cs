@@ -16,7 +16,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public LevelUpScreen() : base(title: p => p.levelText, close: p => p.closeButton) { }
 
 		protected override void Build(GraphBuilder b, MetaLevelUpPopup popup) {
-			b.Line(popup.upgradesSlot);
+			b.NewUpgrades(popup.upgradesSlot);
 			foreach (var slot in popup.rewardsSlots) b.Reward(slot);
 			b.Close(popup.closeButton);
 		}
@@ -29,13 +29,13 @@ namespace ATSAccessibility.Screens.Meta {
 	/// spoken by itself.
 	/// </summary>
 	public sealed class RewardsScreen: PopupScreen<MetaRewardsPopup> {
-		public RewardsScreen() : base(titleKey: "meta.rewards.title", close: p => p.closeButton) { }
+		public RewardsScreen() : base(close: p => p.closeButton) { }
 
 		protected override void Build(GraphBuilder b, MetaRewardsPopup popup) {
 			b.Text(popup.gainedExpText);
 			b.Line(popup.levelText, () => Spoken.Join(popup.levelText.text,
 				GraphBuilderControls.Shown(popup.expText) ? popup.expText.text : null));
-			b.Line(popup.upgradesSlot);
+			b.NewUpgrades(popup.upgradesSlot);
 			foreach (var slot in popup.rewardsSlots) b.Reward(slot);
 			b.Close(popup.closeButton);
 		}

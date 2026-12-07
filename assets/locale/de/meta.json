@@ -4,7 +4,6 @@
   "meta.search": "Suche",
   "meta.categories": "Kategorien",
   "meta.difficulty": "Schwierigkeit",
-  "meta.biome": "Biom",
   "meta.biome_is": "Biom: {name}",
   "meta.embark_goods": "Startwaren",
   "meta.positive": "positiv",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "Modifikatoren",
   "meta.history.buildings": "Gebäude",
   "meta.profiles.delete": "Löschen",
-  "meta.training.title": "Übungsexpedition",
-  "meta.training.reputation": "Reputation",
-  "meta.training.blight": "Pestfäule"
+  "meta.training.title": "Übungsexpedition"
 }

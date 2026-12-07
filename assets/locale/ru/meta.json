@@ -4,7 +4,6 @@
   "meta.search": "Поиск",
   "meta.categories": "Категории",
   "meta.difficulty": "Сложность",
-  "meta.biome": "Биом",
   "meta.biome_is": "Биом: {name}",
   "meta.embark_goods": "Стартовые товары",
   "meta.positive": "положительный",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "Модификаторы",
   "meta.history.buildings": "Здания",
   "meta.profiles.delete": "Удалить",
-  "meta.training.title": "Тренировочная экспедиция",
-  "meta.training.reputation": "Репутация",
-  "meta.training.blight": "Гниль"
+  "meta.training.title": "Тренировочная экспедиция"
 }

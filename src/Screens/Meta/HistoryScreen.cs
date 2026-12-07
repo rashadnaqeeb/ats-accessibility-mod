@@ -5,6 +5,7 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using Eremite.WorldMap.UI;
 using Eremite.WorldMap.UI.History;
 using UnityEngine;
 
@@ -13,14 +14,18 @@ namespace ATSAccessibility.Screens.Meta {
 	/// The settlements played (the game's GamesHistoryPopup). A settlement is one line: its name,
 	/// won or lost, biome and difficulty. Right opens the rest of its card: the kind of game, time
 	/// and years, the citadel's level and upgrades then, species, and as lists of their own the
-	/// cornerstones, modifiers, buildings and forest mysteries, each with its page on Space.
+	/// cornerstones, modifiers, buildings and forest mysteries, each with its page on Space. Then
+	/// the player's statistics and the sum of the citadel's upgrades.
 	/// </summary>
 	public sealed class HistoryScreen: PopupScreen<GamesHistoryPopup> {
 		public HistoryScreen() : base(titleKey: "meta.history.title", close: p => p.hideButton) { }
 
 		public override bool IsPlayerWindow => true;
 
+		public override object InitialFocusStop => "games";
+
 		protected override void Build(GraphBuilder b, GamesHistoryPopup popup) {
+			b.TopMenu(popup);
 			b.BeginStop("games");
 			bool any = false;
 			foreach (var slot in popup.slots) {
@@ -29,13 +34,24 @@ namespace ATSAccessibility.Screens.Meta {
 				Game(b, slot);
 			}
 			if (!any) b.Line("history:none", () => Loc.T("meta.history.none"));
-			// Whatever else the popup shows beside the cards (the player's statistics).
-			b.BeginStop("more");
-			Reader(b, popup).Skip(popup.hideButton)
-				.On<GameHistorySlot>(_ => { })
-				.On<Eremite.View.HUD.LabelValueSlot>(slot => b.Line(slot, () => Spoken.Join(slot.label.text, slot.value.text)))
-				.Read(Content(popup));
+
+			Panel(b, popup.GetComponentInChildren<GoalsStatsPanel>(false));
+			Panel(b, popup.GetComponentInChildren<MetaPerksSummaryPanel>(false));
+
+			b.BeginStop("buttons");
 			b.Close(popup.hideButton);
+		}
+
+		// The two panels beside the cards, the player's statistics and what the citadel's upgrades
+		// add up to: a header, then rows of a label and a value, one line each.
+		private static void Panel(GraphBuilder b, Component panel) {
+			if (panel == null) return;
+			var header = panel.transform.Find("Header");
+			b.BeginStop(panel.GetType().Name);
+			if (header != null) b.PushContext(Spoken.Texts(header), Loc.T("common.role.list"));
+			foreach (Transform row in panel.transform)
+				if (row != header) b.Line(row);
+			if (header != null) b.PopContext();
 		}
 
 		private static void Game(GraphBuilder b, GameHistorySlot slot) {

@@ -4,7 +4,6 @@
   "meta.search": "Buscar",
   "meta.categories": "Categorias",
   "meta.difficulty": "Dificuldade",
-  "meta.biome": "Bioma",
   "meta.biome_is": "Bioma: {name}",
   "meta.embark_goods": "Bens de Embarque",
   "meta.positive": "positivo",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "Modificadores",
   "meta.history.buildings": "Edifícios",
   "meta.profiles.delete": "Excluir",
-  "meta.training.title": "Expedição de Treinamento",
-  "meta.training.reputation": "Reputação",
-  "meta.training.blight": "Podripraga"
+  "meta.training.title": "Expedição de Treinamento"
 }

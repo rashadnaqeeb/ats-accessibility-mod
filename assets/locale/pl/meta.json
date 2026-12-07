@@ -4,7 +4,6 @@
   "meta.search": "Szukaj",
   "meta.categories": "Kategorie",
   "meta.difficulty": "Poziom trudności",
-  "meta.biome": "Biom",
   "meta.biome_is": "Biom: {name}",
   "meta.embark_goods": "Dobra startowe",
   "meta.positive": "pozytywny",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "Modyfikatory",
   "meta.history.buildings": "Budynki",
   "meta.profiles.delete": "Usuń",
-  "meta.training.title": "Ekspedycja treningowa",
-  "meta.training.reputation": "Reputacja",
-  "meta.training.blight": "Zgnilizna"
+  "meta.training.title": "Ekspedycja treningowa"
 }

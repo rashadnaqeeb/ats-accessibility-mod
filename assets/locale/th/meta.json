@@ -4,7 +4,6 @@
   "meta.search": "ค้นหา",
   "meta.categories": "หมวดหมู่",
   "meta.difficulty": "ระดับความยาก",
-  "meta.biome": "ระบบนิเวศ",
   "meta.biome_is": "ระบบนิเวศ: {name}",
   "meta.embark_goods": "สินค้าเริ่มต้น",
   "meta.positive": "เชิงบวก",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "ตัวปรับแต่ง",
   "meta.history.buildings": "สิ่งปลูกสร้าง",
   "meta.profiles.delete": "ลบ",
-  "meta.training.title": "การเดินทางฝึกซ้อม",
-  "meta.training.reputation": "ชื่อเสียง",
-  "meta.training.blight": "ไบลต์รอต"
+  "meta.training.title": "การเดินทางฝึกซ้อม"
 }

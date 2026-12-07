@@ -12,11 +12,12 @@ namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// The citadel's upgrades (the game's CapitalUpgradePopup). Tab stops:
 	///
-	/// - the structures, as a tree. A structure says how many of its upgrades are owned and how
+	/// - the citadel's other windows, then the currencies the player owns (the strip on top);
+	/// - the structures, as a tree, where focus starts. A structure says how many of its upgrades are owned and how
 	///   many can be bought now; Right opens its upgrades, lowest level first. An upgrade reads its
 	///   level, what it gives, and its state: owned, its price, what it still needs.
 	/// - the preview, while an upgrade is picked: its rewards in full, and Buy.
-	/// - the currencies the player owns, and Close.
+	/// - Close.
 	///
 	/// Enter on an upgrade picks it and lands on Buy; Enter there buys it and lands back on the
 	/// upgrade.
@@ -24,7 +25,10 @@ namespace ATSAccessibility.Screens.Meta {
 	public sealed class CapitalUpgradesScreen: PopupScreen<CapitalUpgradePopup> {
 		public CapitalUpgradesScreen() : base(titleKey: "meta.upgrades.title", close: p => p.closeButton) { }
 
+		public override object InitialFocusStop => "structures";
+
 		protected override void Build(GraphBuilder b, CapitalUpgradePopup popup) {
+			b.TopMenu(popup);
 			var preview = popup.GetComponentInChildren<CapitalUpgradePreview>(false);
 
 			b.BeginStop("structures");
@@ -45,7 +49,6 @@ namespace ATSAccessibility.Screens.Meta {
 			}
 
 			MetaParts.Preview(b, preview, upgrade => Slot(popup, upgrade));
-			MetaParts.Owned(b);
 			b.BeginStop("buttons");
 			b.Close(popup.closeButton);
 		}
@@ -79,12 +82,15 @@ namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// The Queen's Hand trial's upgrades (the game's IronmanUpgradePopup): the upgrades on offer
 	/// for the current pick, the core upgrades that are always there, the preview with Buy while one is
-	/// picked, the upgrades owned, the currencies. Buying an offered upgrade brings the next pick.
+	/// picked, the upgrades owned. Before them the strip of windows and currencies. Buying an offered upgrade brings the next pick.
 	/// </summary>
 	public sealed class IronmanUpgradesScreen: PopupScreen<IronmanUpgradePopup> {
 		public IronmanUpgradesScreen() : base(titleKey: "meta.upgrades.title", close: p => p.closeButton) { }
 
+		public override object InitialFocusStop => "picks";
+
 		protected override void Build(GraphBuilder b, IronmanUpgradePopup popup) {
+			b.TopMenu(popup);
 			var preview = popup.GetComponentInChildren<CapitalUpgradePreview>(false);
 
 			b.BeginStop("picks").PushContext(popup.picksHeader.text, Loc.T("common.role.list"));
@@ -108,7 +114,6 @@ namespace ATSAccessibility.Screens.Meta {
 					.Previewing(slot.button, preview);
 			b.PopContext();
 
-			MetaParts.Owned(b);
 			b.BeginStop("buttons");
 			b.Close(popup.closeButton);
 		}

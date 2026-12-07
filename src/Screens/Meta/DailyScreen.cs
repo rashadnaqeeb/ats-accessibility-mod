@@ -8,7 +8,8 @@ using Eremite.WorldMap.UI;
 
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
-	/// The daily expedition (the game's DailyChallengePopup). Tab stops: the challenge (its text,
+	/// The daily expedition (the game's DailyChallengePopup). Tab stops: the strip of
+	/// windows and currencies, the challenge, where focus starts (its text,
 	/// time left, biome, species), the difficulty with what it changes, the modifiers, what the
 	/// expedition starts with, the rewards, then Embark and Close. Everything but the difficulty
 	/// is fixed for the day.
@@ -18,17 +19,24 @@ namespace ATSAccessibility.Screens.Meta {
 
 		public override bool IsPlayerWindow => true;
 
+		public override object InitialFocusStop => "challenge";
+
 		protected override void Build(GraphBuilder b, DailyChallengePopup popup) {
+			b.TopMenu(popup);
 			b.BeginStop("challenge");
 			b.Text(popup.descText);
 			b.Text(popup.timeLeft);
 			b.Line(popup.biomeText, () => Loc.T("meta.biome_is", new { name = popup.biomeText.text }))
 				.WithDetails(Details.OfText(() => popup.GetBiome().displayName.Text, () => popup.GetBiome().description.Text));
 			// The slots hold only a picture, so the species come from the challenge they were filled from.
-			foreach (string name in popup.challange.initialVillagers.Distinct()) {
+			// A challenge may name fewer than a settlement has; the game shows question marks for the rest.
+			var species = popup.challange.initialVillagers.Distinct().ToList();
+			foreach (string name in species) {
 				var race = MB.Settings.GetRace(name);
 				b.Line("daily:race:" + name, () => race.displayName.Text).WithDetails(Details.Of(race));
 			}
+			if (species.Count < MB.Settings.gameplayRaces)
+				b.Line("daily:race:unknown", () => Loc.T("meta.daily.unknown_species", new { count = MB.Settings.gameplayRaces - species.Count }));
 
 			b.BeginStop("difficulty");
 			var picker = popup.difficultyPicker;

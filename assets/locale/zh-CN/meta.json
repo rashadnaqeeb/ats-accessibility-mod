@@ -4,7 +4,6 @@
   "meta.search": "搜索",
   "meta.categories": "类别",
   "meta.difficulty": "难度",
-  "meta.biome": "生物群落",
   "meta.biome_is": "生物群落:{name}",
   "meta.embark_goods": "启程物资",
   "meta.positive": "正面",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "修正",
   "meta.history.buildings": "建筑",
   "meta.profiles.delete": "删除",
-  "meta.training.title": "试炼探险",
-  "meta.training.reputation": "声望",
-  "meta.training.blight": "疫腐病"
+  "meta.training.title": "试炼探险"
 }

@@ -7,7 +7,8 @@ using Eremite.WorldMap.UI.Goals;
 
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
-	/// The deeds (the game's GoalsPopup). Tab stops: the deeds, the categories, the search field
+	/// The deeds (the game's GoalsPopup). Tab stops: the strip of windows and
+	/// currencies, the deeds (where focus starts), the categories, the search field
 	/// with the order of the list, Close.
 	///
 	/// A deed reads its name, its progress and what it asks. Enter claims a finished one, in the
@@ -21,7 +22,10 @@ namespace ATSAccessibility.Screens.Meta {
 
 		public override bool IsPlayerWindow => true;
 
+		public override object InitialFocusStop => "deeds";
+
 		protected override void Build(GraphBuilder b, GoalsPopup popup) {
+			b.TopMenu(popup);
 			b.BeginStop("deeds");
 			foreach (var slot in popup.slots)
 				if (GraphBuilderControls.Shown(slot)) Deed(b, slot);
@@ -33,7 +37,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("search");
 			b.TextField(popup.searchBar.inputField, () => Loc.T("meta.search"));
-			b.Button(popup.searchBar.clearButton, () => Loc.T("meta.search.clear"));
+			b.Button(popup.searchBar.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("meta.search.cleared"));
 			b.Dropdown(popup.searchBar.typeDropdown, () => Loc.T("meta.sort"));
 
 			b.BeginStop("buttons");

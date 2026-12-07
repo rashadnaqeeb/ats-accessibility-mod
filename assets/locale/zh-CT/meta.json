@@ -4,7 +4,6 @@
   "meta.search": "搜尋",
   "meta.categories": "類別",
   "meta.difficulty": "難易度",
-  "meta.biome": "主題區域",
   "meta.biome_is": "主題區域:{name}",
   "meta.embark_goods": "啟程物資",
   "meta.positive": "正面",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "變數",
   "meta.history.buildings": "建築",
   "meta.profiles.delete": "刪除",
-  "meta.training.title": "訓練遠征",
-  "meta.training.reputation": "聲望",
-  "meta.training.blight": "枯腐黴"
+  "meta.training.title": "訓練遠征"
 }

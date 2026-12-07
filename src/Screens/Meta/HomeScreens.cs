@@ -47,23 +47,6 @@ namespace ATSAccessibility.Screens.Meta {
 	}
 
 	/// <summary>
-	/// The choice of the player character's gender before the first visit home (the game's
-	/// GenderPickPopup): two pictures, named here. The game's narrator and the player's hands
-	/// follow it, and the options can change it later.
-	/// </summary>
-	public sealed class GenderPickScreen: PopupScreen<GenderPickPopup> {
-		public GenderPickScreen() : base(close: p => p.hideButton) { }
-
-		protected override void Build(GraphBuilder b, GenderPickPopup popup) {
-			Reader(b, popup).Skip(popup.hideButton)
-				.On<GenderPickSlot>(slot => b.Button(slot.button, () => ControlLabels.Of(slot.button)
-					?? Loc.T(slot.gender == 1 ? "meta.gender.female" : "meta.gender.male")))
-				.Read(Content(popup));
-			b.Close(popup.hideButton);
-		}
-	}
-
-	/// <summary>
 	/// The film at the end of a won Queen's Hand trial, a scene of its own. It plays by itself for
 	/// about half a minute; the game skips it when its Cancel key (Escape unless the player changed
 	/// it) is held for two seconds, and listens to the key itself. The screen says so when it

@@ -1,22 +1,19 @@
-using System;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.Controller;
-using Eremite.Narration.UI;
 using Eremite.WorldMap;
 using Eremite.WorldMap.UI;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
 
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// The citadel (the game's CapitalHUD): the Smoldering City the world map opens, a view of its
 	/// own over the same scene and not a popup. Tab stops: its windows (upgrades, deeds, home and
 	/// whatever else the game puts there), each with the mark the game shows on it; the level and
-	/// the currencies; the city's structures. Escape goes back to the world map.
+	/// the highest seal reforged; the currencies; the city's structures. Escape goes back to the world map.
 	/// </summary>
 	public sealed class CitadelScreen: ViewScreen<CapitalHUD> {
 		public override bool IsPlayerWindow => true;
@@ -33,19 +30,15 @@ namespace ATSAccessibility.Screens.Meta {
 
 		protected override void Build(GraphBuilder b, CapitalHUD view) {
 			b.BeginStop("windows");
-			new ViewReader(b).Skip(view.closeButton, view.levelText, view.expText)
-				.On<WorldCurrenciesBar>(_ => { })
-				.On<CapitalUpgradesPopupButton>(o => b.Button(o.button).WithValue(() => Mark(o.indicator, "meta.citadel.upgrades")))
-				.On<CapitalGoalsButton>(o => Window(b, o.button, o.GetTooltipDesc).WithValue(() => Mark(o.amountCounter, "meta.citadel.deeds")))
-				.On<HomePopupButton>(o => Window(b, o.button, o.GetTooltipDesc)
-					.WithValue(() => o.topicsMarker.activeSelf ? Loc.T("meta.citadel.home") : null))
-				.On<CustomGamePopupButton>(o => Window(b, o.button, o.GetTooltipDesc))
-				.On<DailyChallengePopupButton>(o => Window(b, o.button, o.GetTooltipDesc))
-				.Read(view.transform);
+			var seal = view.GetComponentInChildren<HighestWonSealHUD>(false);
+			// The level and experience sit under a "Stats" header in a panel of their own.
+			MetaParts.Windows(b, new ViewReader(b).Skip(view.closeButton, view.levelText.transform.parent, seal)).Read(view.transform);
 
 			b.BeginStop("level");
 			b.Text(view.levelText);
 			b.Text(view.expText);
+			// "Highest Reforged Seal", then its name.
+			if (seal != null) b.Line(seal).WithDetails(Details.OfControl(seal));
 			MetaParts.Owned(b);
 
 			b.BeginStop("city").PushContext(Loc.T("meta.citadel.city"), Loc.T("common.role.list"));
@@ -57,17 +50,6 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("buttons");
 			b.Close(view.closeButton);
-		}
-
-		// A window the player may not have unlocked: the game greys its button and says why in a tooltip.
-		private static NodeVtable Window(GraphBuilder b, Button button, Func<string> locked)
-			=> b.Button(button).WithRefusal(() => button.interactable ? null : locked());
-
-		// The number the game hangs on a button, with what it counts. An ironman profile's mark is
-		// an exclamation mark, which counts nothing.
-		private static string Mark(TMPro.TMP_Text number, string labelKey) {
-			if (!GraphBuilderControls.Shown(number)) return null;
-			return int.TryParse(number.text, out int count) ? Loc.T(labelKey, new { count }) : Loc.T("meta.citadel.affordable");
 		}
 	}
 }

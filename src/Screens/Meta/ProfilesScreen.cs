@@ -42,7 +42,7 @@ namespace ATSAccessibility.Screens.Meta {
 		private static void Slot(GraphBuilder b, ProfileSlot slot) {
 			var id = ControlNodes.Id(slot);
 			if (slot.profile == null) {
-				b.AddItem(id, ControlNodes.Button(slot.newButton, () => slot.emptyText.text)
+				b.AddItem(id, ControlNodes.Button(slot.newButton, () => Loc.T("meta.profiles.new"))
 					.WithResult(() => slot.profile != null ? Loc.T("meta.profiles.created", new { name = slot.nameInput.text }) : null));
 				return;
 			}

@@ -4,7 +4,6 @@
   "meta.search": "Recherche",
   "meta.categories": "Catégories",
   "meta.difficulty": "Difficulté",
-  "meta.biome": "Biome",
   "meta.biome_is": "Biome : {name}",
   "meta.embark_goods": "Biens d'embarquement",
   "meta.positive": "positif",
@@ -26,7 +25,5 @@
   "meta.history.modifiers": "Modificateurs",
   "meta.history.buildings": "Bâtiments",
   "meta.profiles.delete": "Supprimer",
-  "meta.training.title": "Expédition d'entraînement",
-  "meta.training.reputation": "Réputation",
-  "meta.training.blight": "Calamitite"
+  "meta.training.title": "Expédition d'entraînement"
 }

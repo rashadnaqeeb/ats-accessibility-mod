@@ -1,3 +1,4 @@
+using Eremite.Narration.UI;
 using Eremite.WorldMap.UI;
 
 namespace ATSAccessibility.Screens.Meta {
@@ -8,7 +9,8 @@ namespace ATSAccessibility.Screens.Meta {
 		public static void RegisterScreens() {
 			ScreenManager.Register(new CitadelScreen());
 			ScreenManager.Register(new HomeScreen());
-			ScreenManager.Register(new GenderPickScreen());
+			// "Nephew" or "Niece", asked before the first visit home.
+			ScreenManager.Register(new PopupScreen<GenderPickPopup>(title: p => PopupScreens.Header(p, "Title"), close: p => p.hideButton));
 			ScreenManager.Register(new CapitalUpgradesScreen());
 			ScreenManager.Register(new DeedsScreen());
 			ScreenManager.Register(new HistoryScreen());
@@ -22,10 +24,11 @@ namespace ATSAccessibility.Screens.Meta {
 
 			// The Queen's Hand trial. Its contract is a text with Accept and Decline, and the game
 			// refuses Escape there.
-			ScreenManager.Register(new PopupScreen<IronmanContractPopup>());
+			ScreenManager.Register(new PopupScreen<IronmanContractPopup>(title: p => PopupScreens.Header(p, "Title")));
 			ScreenManager.Register(new IronmanUpgradesScreen());
 			ScreenManager.Register(new IronmanResultScreen());
 			ScreenManager.Register(new IronmanCutsceneScreen());
+			IronmanEnding.Register();
 		}
 
 		public static void RegisterInput() { }

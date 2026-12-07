@@ -1,6 +1,5 @@
 {
   "de": {
-    "meta.biome": "d0d55f76c3805380",
     "meta.biome_is": "a457bca4bf4e5c24",
     "meta.categories": "055b8f9b9e5064b3",
     "meta.deeds.title": "cb6274d8d74ba707",
@@ -22,8 +21,6 @@
     "meta.profiles.delete": "6c2d352161df5809",
     "meta.rewards.title": "de248f8355b853ae",
     "meta.search": "a4f2922e2d958e6a",
-    "meta.training.blight": "85cdad45cf42d15b",
-    "meta.training.reputation": "d11e6e7899feb37d",
     "meta.training.title": "6ea567fcf66c45b8",
     "meta.upgrades.bought": "12a67e6e624d8e31",
     "meta.upgrades.owned_of": "0227c1ad02bf41e8",
@@ -32,7 +29,6 @@
     "meta.upgrades.unaffordable": "c9e748f788e540b7"
   },
   "es": {
-    "meta.biome": "2ee46a2e46758446",
     "meta.biome_is": "1ad75d9b3d8cc73a",
     "meta.categories": "7ef4eab73ebc9b95",
     "meta.deeds.title": "4f9465b195f69688",
@@ -54,8 +50,6 @@
     "meta.profiles.delete": "c9894cf002f90bd0",
     "meta.rewards.title": "bcef2cdc0f89354b",
     "meta.search": "5f55edf900896012",
-    "meta.training.blight": "34d9e12ca695059b",
-    "meta.training.reputation": "ea11d56bd6b2d10e",
     "meta.training.title": "b560d66f0060e7ad",
     "meta.upgrades.bought": "2b82c1b9119671d6",
     "meta.upgrades.owned_of": "722a0c80e8fbfe48",
@@ -64,7 +58,6 @@
     "meta.upgrades.unaffordable": "83d59b7db9e8afb8"
   },
   "es-LATAM": {
-    "meta.biome": "2ee46a2e46758446",
     "meta.biome_is": "1ad75d9b3d8cc73a",
     "meta.categories": "7ef4eab73ebc9b95",
     "meta.deeds.title": "bf88179c9a5e71eb",
@@ -86,8 +79,6 @@
     "meta.profiles.delete": "c9894cf002f90bd0",
     "meta.rewards.title": "bcef2cdc0f89354b",
     "meta.search": "5f55edf900896012",
-    "meta.training.blight": "40661ed987bac8e6",
-    "meta.training.reputation": "ea11d56bd6b2d10e",
     "meta.training.title": "b560d66f0060e7ad",
     "meta.upgrades.bought": "59662e7463ff915a",
     "meta.upgrades.owned_of": "722a0c80e8fbfe48",
@@ -96,7 +87,6 @@
     "meta.upgrades.unaffordable": "ddf6370a010f577b"
   },
   "fr": {
-    "meta.biome": "e3bc8307be2a1e90",
     "meta.biome_is": "120adb4df06521f2",
     "meta.categories": "4b151208bce659bb",
     "meta.deeds.title": "7687044886abd4e8",
@@ -118,8 +108,6 @@
     "meta.profiles.delete": "5e5d0216ce0b5b9e",
     "meta.rewards.title": "38838b15c0bd2114",
     "meta.search": "a12b73cf58da594f",
-    "meta.training.blight": "3a0e22597eda53c7",
-    "meta.training.reputation": "dd31e36ab66f5147",
     "meta.training.title": "29525aa4e74fa421",
     "meta.upgrades.bought": "63238f8961d3d822",
     "meta.upgrades.owned_of": "74966e4a5948cc36",
@@ -128,7 +116,6 @@
     "meta.upgrades.unaffordable": "7aae0af6e9706482"
   },
   "pl": {
-    "meta.biome": "d0d55f76c3805380",
     "meta.biome_is": "a457bca4bf4e5c24",
     "meta.categories": "52f2a87a419c0666",
     "meta.deeds.title": "4b34a6c3972a9769",
@@ -150,8 +137,6 @@
     "meta.profiles.delete": "ae2d7e6c046a5b00",
     "meta.rewards.title": "42c731d63062c639",
     "meta.search": "dcef96697b8a7e9d",
-    "meta.training.blight": "62892f60eb0da040",
-    "meta.training.reputation": "254a704129c68b99",
     "meta.training.title": "89ffd226f4444f45",
     "meta.upgrades.bought": "53645008b4abbd15",
     "meta.upgrades.owned_of": "7411b9565782087a",
@@ -160,7 +145,6 @@
     "meta.upgrades.unaffordable": "2b20d72ef1d30982"
   },
   "pt": {
-    "meta.biome": "2ee46a2e46758446",
     "meta.biome_is": "1ad75d9b3d8cc73a",
     "meta.categories": "cba7e08a07787029",
     "meta.deeds.title": "48ab271fc3f8a3ef",
@@ -182,8 +166,6 @@
     "meta.profiles.delete": "8b19518ff49b2e29",
     "meta.rewards.title": "bcef2cdc0f89354b",
     "meta.search": "5f55edf900896012",
-    "meta.training.blight": "b130621349317375",
-    "meta.training.reputation": "3ecc8b775c5de82d",
     "meta.training.title": "6018ce1522d8da90",
     "meta.upgrades.bought": "2b82c1b9119671d6",
     "meta.upgrades.owned_of": "722a0c80e8fbfe48",
@@ -192,7 +174,6 @@
     "meta.upgrades.unaffordable": "faf22c9c0e91f7b5"
   },
   "ru": {
-    "meta.biome": "b8eac790d306556f",
     "meta.biome_is": "3810617aaa35d9e4",
     "meta.categories": "05f6c615a3518d94",
     "meta.deeds.title": "9e5d96a6affe884a",
@@ -214,8 +195,6 @@
     "meta.profiles.delete": "be99b13612015a48",
     "meta.rewards.title": "8de848092baa6d9e",
     "meta.search": "180f58ab975323f9",
-    "meta.training.blight": "2c8e6938f1cb133f",
-    "meta.training.reputation": "aef9b51312e76f85",
     "meta.training.title": "8349883984aa3e2a",
     "meta.upgrades.bought": "f69a6fed27efebde",
     "meta.upgrades.owned_of": "ad212a82100e2c23",
@@ -224,7 +203,6 @@
     "meta.upgrades.unaffordable": "075f203409c16bc3"
   },
   "th": {
-    "meta.biome": "2eb6a57d5e4eea6c",
     "meta.biome_is": "6d648fda71c5f31a",
     "meta.categories": "86750159f3d25558",
     "meta.deeds.title": "040903e95b643b52",
@@ -246,8 +224,6 @@
     "meta.profiles.delete": "4c6e6f3bb187780f",
     "meta.rewards.title": "0c7cc7e6af0169f4",
     "meta.search": "869156cc60587685",
-    "meta.training.blight": "7c59e0ce6b4e0c7c",
-    "meta.training.reputation": "9fe87951e7a03162",
     "meta.training.title": "23cf25c4b2a320d4",
     "meta.upgrades.bought": "10ff08894e833563",
     "meta.upgrades.owned_of": "081f4bca8bae63e2",
@@ -256,7 +232,6 @@
     "meta.upgrades.unaffordable": "dd6f1478c03278b8"
   },
   "zh-CN": {
-    "meta.biome": "02a186c82ec4cf6e",
     "meta.biome_is": "4eb10d0ceed5c23c",
     "meta.categories": "0d12cbd6562bfbff",
     "meta.deeds.title": "86c7b08beeaf8d64",
@@ -278,8 +253,6 @@
     "meta.profiles.delete": "2f9daa828907b93f",
     "meta.rewards.title": "a2191178067236f3",
     "meta.search": "44ce7ae909bbb28b",
-    "meta.training.blight": "69cfa6c65ebacc62",
-    "meta.training.reputation": "22cc9072ab1e6a92",
     "meta.training.title": "c486e7ee8bc3ded8",
     "meta.upgrades.bought": "14c917aea5efedeb",
     "meta.upgrades.owned_of": "c6cf72be982a3710",
@@ -288,7 +261,6 @@
     "meta.upgrades.unaffordable": "f9dd98a6942203f7"
   },
   "zh-CT": {
-    "meta.biome": "bd75e1cc5da5632f",
     "meta.biome_is": "6c9f57e86a9b53f8",
     "meta.categories": "b4d250d23bedfd0e",
     "meta.deeds.title": "6901a096d9e4e46d",
@@ -310,8 +282,6 @@
     "meta.profiles.delete": "3c8f5b363ab3ab0b",
     "meta.rewards.title": "025e1f00000419ed",
     "meta.search": "03c481a6ab85c30d",
-    "meta.training.blight": "1ec7a10110158910",
-    "meta.training.reputation": "2b2ff058859ce780",
     "meta.training.title": "e2427b8f23fe49d3",
     "meta.upgrades.bought": "aeafc6b0522c61b1",
     "meta.upgrades.owned_of": "c6cf72be982a3710",
