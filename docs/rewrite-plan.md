@@ -314,3 +314,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Owner: building shortcuts from the game's Options are dropped; they stay blocked. R1 told.
 - K1 407ffbe merged (type-ahead: Backspace edits a live search, stale after two seconds, unmatched letters kept aside; R2's audit of the core; worker slot). T1 test queued.
 - E1 merged at da7fd5f (glade reveal, plurals with 470 English names in `plurals.json`, altar pick, event jump). Owner: leave paths, fences and decoration out; several glades at once keep the full list. E1 does that, then is settled.
+- E1 5f6118e merged, E1 settled.
