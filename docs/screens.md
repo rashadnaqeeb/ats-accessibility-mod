@@ -1,6 +1,6 @@
 # Writing a screen
 
-For a thread that makes one of the game's views readable. Read `docs/rewrite-end-state.md` first. This page says which pieces to use and how.
+How to make one of the game's views readable. Read `docs/design.md` first. This page says which pieces to use and how.
 
 ## The idea
 
@@ -12,7 +12,7 @@ For a thread that makes one of the game's views readable. Read `docs/rewrite-end
 ## Before you write
 
 1. Open the game's view class in `~/ats-rig/game-source` and read it: its fields, what `Show` or `SetUp` does, what each button's listener does.
-2. Ask the tester for a `/gui` dump of the live view if the layout matters (which texts sit beside which control, what is hidden). See "Asking the tester".
+2. Look at a `/gui` dump of the live view if the layout matters (which texts sit beside which control, what is hidden). See "Trying it in the game".
 3. Decide the stops: each part of the view a sighted player sees as one block is one Tab stop.
 
 ## A popup
@@ -225,7 +225,7 @@ The game has small widgets that pop up under the mouse and take it over. They ar
 - The storage good editor (`SimpleStorageGoodSlotTooltip`, a right click on a good in the main storage's grid view): the amount to keep back as a switch and a number, and tracked on or off, under the game's own labels.
 - The build menu's list of buildings (`BuildingsSmallListTooltip`). Title: the category. Enter on a building is the left click (the game starts placing it and closes the list, and the keyboard goes to the map), Backspace the right click, Space its details.
 
-For another widget of this kind (a `Tooltip` subclass the game keeps in its tooltips service), derive from `TooltipScreen<T>`: it finds the instance and is active while the object is on. Tell K1 so it can live with the others.
+For another widget of this kind (a `Tooltip` subclass the game keeps in its tooltips service), derive from `TooltipScreen<T>`: it finds the instance and is active while the object is on. Put it in `PickerScreens.cs`, with the others.
 
 ## Typing
 
@@ -240,8 +240,6 @@ To test without a keyboard: Enter on the node, set the field's `text` by eval (t
 
 ## Details (Space and F1)
 
-This section is K2's, who owns `src/UI/Tooltips`.
-
 Space or F1 on a node runs its `NodeVtable.OnDetails`. A screen never writes tooltip text and never speaks details itself. It sets the slot from `ATSAccessibility.UI.Tooltips.Details`, usually with `.WithDetails(...)` on the node:
 
 - `Details.Of(model)`: the node shows a thing the game has an object for. Pass the game's own object as is: `GoodModel`, `Good`, `GoodRef`, `GoodsSet`, `BuildingModel`, a live `Building`, `RecipeModel`, `EffectModel`, `RaceModel`, `NeedModel`, `OrderModel`, `OrderState`, `OrderPickState`, `TraderModel`, `TraderVisitState`, `RelicModel`, a live `Relic`, `ModifierModel`, a seasonal effect model, a map object, a villager.
@@ -254,7 +252,7 @@ What the player gets: one plain line is spoken at once. Anything longer opens th
 
 Rules:
 
-- Do not build details text in a screen. If a thing has no renderer, or a page lacks a fact the game shows, ask K2.
+- Do not build details text in a screen. If a thing has no renderer, or a page lacks a fact the game shows, change the renderer in `src/UI/Tooltips`.
 - Do not call `Details.OpenControl` from a label or on every frame: it may show the game's tooltip for a moment. It belongs on a key press. `Details.NameOf(thing)` and `Details.NameOfControl(control)` are cheap and safe in a label; the second names an icon-only button from its tooltip, and the one-line control methods already use it.
 - Opening details answers a key press, so it interrupts speech. Nothing else about details speaks on its own.
 
@@ -308,18 +306,20 @@ A popup or view screen is `Exclusive`: the keys of the scene under it are off wh
 - No English in code.
 - Controls the view hides are not declared (the one-line methods see to it; your own loops must check `GraphBuilderControls.Shown`).
 
-## Asking the tester
+## Trying it in the game
 
-Only the tester thread (T1) runs the game. Send it a request with `t3_thread_send`, mode `queue`. A request gives:
+`CONTRIBUTING.md` says how to get a build into the game. With the dev server on:
 
-- your branch and commit;
-- the game state needed (which save or scene, what must be open);
-- the steps as mod actions (`ui.down`, `ui.activate`, `ui.next`, `ui.back`) or real keys;
-- what should be heard, in quotes;
-- which `/graph` dumps you want. `/graph` prints the focused screen as it would be spoken, one line per node; it is the fastest way to see a whole screen.
+- `/graph` prints the focused screen as it would be spoken, one line per node. It is the fastest way to see a whole screen.
+- `/gui?path=<ViewName>` prints the game's live view: its texts, its controls and what is hidden.
 
-Batch several screens into one request. Ask for a `/gui?path=<ViewName>` dump first when you need the live layout. Things worth asking every time: the popup opened by the game itself is announced without cutting off speech; Escape closes it and focus returns where it was; a disabled control says "disabled" and refuses with "Unavailable"; nothing is read twice.
+Check every time:
 
-## Asking for a change in the shared code
+- A popup the game opens by itself is announced without cutting off speech.
+- Escape closes it, and focus returns where it was.
+- A disabled control says "disabled", and refuses with "Unavailable".
+- Nothing is read twice.
 
-`src/UI`, `src/UI/Controls`, `src/Screens/Screen.cs`, `ScreenManager.cs`, `ViewScreen.cs`, `PopupScreen.cs` belong to K1. If a control kind has no factory, a factory names a control wrongly for a whole class of rows, or the reader mishandles something, send K1 the view class and the dump rather than working around it in your area. A helper that only your area needs stays in your area.
+## Changing the shared code
+
+If a control kind has no factory, a factory names a whole class of rows wrongly, or the reader mishandles something, fix it in `src/UI` rather than working around it in your area. A helper that only your area needs stays in your area.

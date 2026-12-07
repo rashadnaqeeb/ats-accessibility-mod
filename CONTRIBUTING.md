@@ -97,7 +97,8 @@ The full list is in `src/Host/Dev` and `src/Dev`.
 
 Guides in `docs`:
 
-- `screens.md`: writing a screen. Start here.
+- `design.md`: why the mod is the way it is. Start here.
+- `screens.md`: writing a screen.
 - `buildings.md`: building panels.
 - `map.md`: the maps and their tools.
 - `scanner.md`: the scanner.

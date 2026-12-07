@@ -51,7 +51,7 @@ GameEvents.Settlement("trader_departed", "trade", "events.setting.trader_departe
 ```
 
 - The first argument is the event's name. With the group it is the saved settings path, `events.trade.trader_departed.enabled`: do not rename it once released.
-- The group is one of `time`, `villagers`, `orders`, `trade`, `glades`, `buildings`, `threats`, `progress`, `game`, `world`. A new group needs a string `events.group.<name>` in `events.json`: ask E1 or the orchestrator.
+- The group is one of `time`, `villagers`, `orders`, `trade`, `glades`, `buildings`, `threats`, `progress`, `game`, `world`. A new group needs a string `events.group.<name>` in `events.json`.
 - The third argument is the string key of the switch's name. Put it in your own area's table.
 - The last argument is the hook. It runs each time a settlement has finished loading, so `GameMB` services are there and are this settlement's own. Use `GameEvents.WorldMap(...)` for the world map; its hook runs when the world map has loaded.
 - Optional: `on: false` for an event that is off until the player wants it; `priority` (lower is spoken first among events that happen together; 0 is normal, -10 urgent, 10 and up can wait); `repeatSeconds` (the same text is not said again within that time).
@@ -78,7 +78,7 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - Never speak from a hook with `Tts`. `Say` is the only way out, so every event queues and has a switch.
 - Use the game's wording when it has one. The texts of its alerts are in `MB.Settings.monitorsConfig`; `SettlementEvents.GameText(key, args)` fills one in.
 - Do not announce what a screen says. If the game opens a popup, the popup's screen is the announcement.
-- If the game also raises an alert or publishes news for your event, the player would hear it twice. Tell E1, who pairs them in `GameFeeds`:
+- If the game also raises an alert or publishes news for your event, the player would hear it twice. Pair them in `GameFeeds`:
   - an alert: the event calls `GameFeeds.Said(itsEvent)` when it speaks and is named in `OwnerOf`; the alert is then left out, or spoken under the event's switch when the event has not spoken (a save loaded in that state);
   - news the game publishes just before raising the event: the handler takes it with `GameFeeds.TakeNewsOfThisFrame()` and says the game's text itself;
   - news the game publishes at another moment: `SaidByItsOwnEvent`;

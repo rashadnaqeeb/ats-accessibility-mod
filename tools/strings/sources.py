@@ -2,7 +2,6 @@
 
 tools/strings/sources/<language>.json holds, per key, a short hash of the English and one of the translation.
 english.json beside them holds the English texts themselves, by hash, so a report can show the old wording."""
-import convert
 import tables
 from tables import ENGLISH
 
@@ -30,7 +29,7 @@ class Sources:
     def is_stale(self, language, key, english):
         """True when the English changed after the translation was made, and nobody has looked at it since."""
         record = self.of(language).get(key)
-        return record is not None and record.split()[0] != convert.digest(english)
+        return record is not None and record.split()[0] != tables.digest(english)
 
     def made_from(self, language, key):
         """The English this translation was made from."""
@@ -88,9 +87,9 @@ def run(project, languages, keep, report):
                     kept[key] = value
                     continue
                 known = old.get(key, "").split()
-                ours = convert.digest(value)
+                ours = tables.digest(value)
                 source = texts.get(key)
-                changed = source is None or bool(known) and known[0] != convert.digest(source)
+                changed = source is None or bool(known) and known[0] != tables.digest(source)
                 if source is None or changed and not fits(value, source, language):
                     if known and known[1] != ours and source is not None:
                         report(f"{project.show(path)}: error: {key} does not fit its English. Text: {tables.text_of(value)}")
@@ -107,7 +106,7 @@ def run(project, languages, keep, report):
                     new[key] = old[key]
                     stale += 1
                     continue
-                now = convert.digest(source)
+                now = tables.digest(source)
                 sources.texts[now] = source
                 new[key] = f"{now} {ours}"
                 recorded += new[key] != old.get(key)

@@ -1,4 +1,5 @@
-"""The new string tables: assets/locale/<language>/<area>.json, and the mapping files next to the English ones."""
+"""The string tables: assets/locale/<language>/<area>.json."""
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -124,66 +125,29 @@ def write(path, data, **options):
         f.write(text)
 
 
-class Entry:
-    """One mapping line: new key = old key, then a name for each of {0}, {1} and so on."""
-
-    def __init__(self, key, old, names, line):
-        self.key, self.old, self.names, self.line = key, old, names, line
-
-
-def read_map(path):
-    """Returns (entries by new key, list of (line number, problem))."""
-    entries, problems = {}, []
-    for number, line in enumerate(Path(path).read_text(encoding="utf-8-sig").splitlines(), 1):
-        line = line.strip()
-        if not line or line.startswith("#"):
-            continue
-        key, eq, rest = line.partition("=")
-        key, words = key.strip(), rest.split()
-        if not key or not words:
-            problems.append((number, "expected: new.key = old.key name name"))
-            continue
-        names = [w.strip("{},") for w in words[1:]]
-        bad = [n for n in names if not NAME.fullmatch(n)]
-        if bad:
-            problems.append((number, f"{key}: {bad[0]!r} is not a variable name"))
-        elif len(set(names)) < len(names):
-            problems.append((number, f"{key}: the same variable name is given twice"))
-        elif key in entries:
-            problems.append((number, f"{key} is mapped twice"))
-        else:
-            entries[key] = Entry(key, words[0], names, number)
-    return entries, problems
+def digest(value):
+    """A short hash of a string or of a plural entry."""
+    text = value if isinstance(value, str) else json.dumps(value, sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
 
 
 class Project:
     """Where everything lives. Every path can be moved, for tests and trial runs."""
 
-    def __init__(self, root, legacy=None):
+    def __init__(self, root):
         self.root = Path(root).resolve()
         self.locale = self.root / "assets" / "locale"
-        self.legacy = Path(legacy).resolve() if legacy else self.root / "legacy" / "Strings"
-        self.state = self.root / "tools" / "strings" / "state"
         self.source = self.root / "src"
 
     def table_path(self, language, area):
         return self.locale / language / f"{area}.json"
 
-    def map_path(self, area):
-        return self.locale / ENGLISH / f"{area}.map"
-
     def areas(self):
         return sorted(p.stem for p in (self.locale / ENGLISH).glob("*.json"))
 
-    def maps(self):
-        return sorted(p.stem for p in (self.locale / ENGLISH).glob("*.map"))
-
     def languages(self):
-        """Every translation language: the old ones, plus any folder added since."""
-        found = {p.stem for p in self.legacy.glob("*.properties")}
-        if self.locale.is_dir():
-            found |= {p.name for p in self.locale.iterdir() if p.is_dir()}
-        return sorted(found - {ENGLISH})
+        """Every translation language: the folders beside the English one."""
+        return sorted(p.name for p in self.locale.iterdir() if p.is_dir() and p.name != ENGLISH) if self.locale.is_dir() else []
 
     def show(self, path):
         try:

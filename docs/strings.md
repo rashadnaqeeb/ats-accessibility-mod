@@ -11,19 +11,19 @@ The tools need Python 3.9 or later and nothing else. Run them from the repo fold
 3. Speak it with `Message.Localized("trader", "trader.sell.row", new { good, stored })`, or the `Loc.T` shorthand, which finds the key in whichever table holds it.
 4. A key that starts with an underscore is a comment for translators.
 
-Do not write into the other languages' tables. New strings are translated at the end.
+A string that is not translated yet is spoken in English.
 
 After changing, renaming or removing an English string, run `python3 tools/strings/loc.py record` and commit what it writes. See Changed English.
 
 ## The game's words
 
-The player hears only words the game shows players, never the names the code uses. The game's whole English text is in `~/ats-rig/game-texts/en.json`, with one file per language beside it. Look a term up there before writing it, and when translating, use the word the game uses in that language.
+The player hears only words the game shows players, never the names the code uses. On the owner's Mac, the game's whole English text is in `~/ats-rig/game-texts/en.json`, with one file per language beside it. Elsewhere, look in the game itself. Look a term up there before writing it, and when translating, use the word the game uses in that language.
 
 Where the game has a text for exactly the same thing, do not write a string: name the game's text. The value is `@`, the game's key, a space, and the English words:
 
 `"settlement.windows.trends": "@GameUI_TrendsPopup_Header Trends"`
 
-- The mod reads that text from the game, so every language is right by itself. It needs no translation, and it has no mapping line.
+- The mod reads that text from the game, so every language is right by itself. It needs no translation.
 - A translation may hold the key all the same, to replace a game text that reads badly aloud: an abbreviation, a lone dash, a wrong number or sense.
 - The English words are for the reader, and are spoken only while the game's texts are not loaded.
 - The game's text must have no placeholders such as `{0}`. A colon at its end is dropped.
@@ -65,7 +65,6 @@ A string that changes with a number is a plural entry. Its value is an object wi
 - The mod picks the form by the rule of the player's language, then fills the variables as usual.
 - `{count}` is the usual variable. All forms of an entry have the same variables.
 - Any table may hold plural entries next to plain strings. Comments stay plain strings.
-- The old strings had no plural entries, so they are never carried over. A mapping line that names one is an error.
 
 The categories each language needs, exactly these and no others:
 
@@ -86,36 +85,6 @@ How the tools treat them:
 - Todo lists an English plural entry as untranslated when the language lacks it, or lacks any of its categories. The second case is also an error in check. It prints the forms on one line, `one: ... / other: ...`; `--out` writes the English forms as an object.
 - The count of English strings counts a plural entry once.
 
-## Carry over an old translation
-
-The old mod's strings are in `legacy/Strings`. If your string means the same as an old one, its 10 translations carry over.
-
-1. Write your English table first, then run:
-   `python3 tools/strings/loc.py find --area trader --add`
-2. Strings with the same English text and only one translation are now in `assets/locale/en/trader.map`. Read those lines: the tool matches text, not meaning.
-3. For the rest it lists likely old strings with their context, each with a ready mapping line. Copy the line that has your meaning into the `.map` file. If none does, add nothing.
-
-To search for one string: `python3 tools/strings/loc.py find "cannot afford"`. An old key, or part of one, works too.
-
-A mapping line is the new key, an equals sign, the old key, then a name for `{0}`, `{1}` and so on, in that order:
-
-`trader.sell.row = overlay.trader.good.sell good stored price`
-
-- The names must be exactly the variables of your English string.
-- The wording may differ a little. The converter then prints a note, so you can decide whether the old translations still fit.
-- Commas, full stops and spaces that only glued an old fragment to its neighbours are trimmed from the translations when your English drops them.
-- Lines starting with `#` are comments.
-
-## Convert
-
-`python3 tools/strings/loc.py convert trader`
-
-- This writes the mapped strings into every language's `trader.json`. Without an area it does all of them. Run it as often as you like.
-- Commit the tables together with `tools/strings/state/trader.json`. That file is how the converter knows its own output from a person's edits.
-- A translation someone edited is kept and reported. To replace it anyway, add `--overwrite the.key`.
-- If you remove a mapping line, the next run removes what it wrote for that line.
-- `--dry-run` reports and writes nothing.
-
 ## Check
 
 `python3 tools/strings/loc.py check trader`
@@ -126,7 +95,7 @@ Without an area it checks everything. It fails on any of these:
 - A call does not pass a variable its string needs.
 - A translation has different variables from the English, or a key English does not have.
 - A plural entry is wrong: see Plural forms.
-- A table is not valid JSON, or a mapping line is wrong.
+- A table is not valid JSON.
 
 It reads the source without compiling it, so help it a little:
 

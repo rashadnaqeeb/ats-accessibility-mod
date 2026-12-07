@@ -1,6 +1,0 @@
-buildingsservice.section.bait = nav.fishinghut.section.bait
-buildingsservice.house.locked = common.locked
-buildingsservice.effect.active = common.active_lower
-buildingsservice.effect.workers = nav.institution.effect.requires_workers workers
-buildingsservice.goods.minimum_value = nav.storage.reserve_suffix amount
-buildingsservice.goods.tracked = overlay.orders.tracked

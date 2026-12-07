@@ -1,7 +1,0 @@
-buildingscivic.hearth.fire.none = nav.hearth.section.fire
-buildingscivic.hearth.level.locked = common.locked
-buildingscivic.relic.accept = common.accept_rewards
-buildingscivic.relic.active = common.active_lower
-buildingscivic.port.progress = overlay.seal.section_name.progress
-buildingscivic.port.cancelled = nav.port.expedition_cancelled
-buildingscivic.seal.finished = overlay.seal.deliver.done_completed name
