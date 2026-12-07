@@ -67,6 +67,7 @@ namespace ATSAccessibility.Map {
 			public const int Unexplored = 100;
 			public const int Biome = 200;
 			public const int Kind = 300;
+			public const int Coordinates = 900;
 		}
 
 		private static readonly ReadoutPieces<HexInfo> _pieces = new ReadoutPieces<HexInfo>("hex", h => !h.Revealed);
@@ -88,6 +89,9 @@ namespace ATSAccessibility.Map {
 			Add("unexplored", Order.Unexplored, UnexploredText, PieceVisibility.Hidden);
 			Add("biome", Order.Biome, h => h.Field.Biome.displayName.Text);
 			Add("kind", Order.Kind, KindText);
+			Add("coordinates", Order.Coordinates,
+				h => MapSettings.Coordinates ? HexGeometry.Coordinates(h.Position) : null,
+				PieceVisibility.Both, transient: true);
 		}
 
 		// Under fog a seal still shows. A modifier and an event show the same marker there, so
