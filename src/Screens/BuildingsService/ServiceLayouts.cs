@@ -1,10 +1,12 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using ATSAccessibility.Screens.Buildings;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Buildings.UI;
 using Eremite.Buildings.UI.Poros;
@@ -138,6 +140,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			};
 			node.Announcements = new List<NodeAnnouncement> {
 				GraphNodes.LabelPart(name),
+				// A court's choices share one name and differ in the picture of a species.
+				GraphNodes.ValuePart(() => Spoken.Join(EffectLinks.Concerns(effect.model).OfType<RaceModel>().Select(race => race.pluralName.Text)), live: false),
 				GraphNodes.ValuePart(charges),
 				GraphNodes.DisabledPart(() => usable() && Press.CanPress(button)),
 			};
@@ -158,8 +162,9 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				bool open = slot.IsConsumptionControlActive();
 				if (!Press.Left(slot.toggleButton) || !open) ControlNodes.Refuse();
 			};
-			head.WithDetails(Details.Of(() => slot.model)).WithRefusal(() => GameData.Text(MB.MetaPerksService.IsConsumptionControlEnabled()
-				? "GameUI_ConsumptionPopupButton_Blocked" : "GameUI_ConsumptionPopupButton_LockedInMeta_Desc"));
+			head.WithDetails(Details.Of(() => slot.model)).WithRefusal(() => MB.MetaPerksService.IsConsumptionControlEnabled()
+				? GameData.Text("GameUI_ConsumptionPopupButton_Blocked", GameMB.EffectsService.GetEffectsDisplayList(GameMB.StateService.Effects.consumptionControlLocks))
+				: GameData.Text("GameUI_ConsumptionPopupButton_LockedInMeta_Desc"));
 			b.BeginGroup(BuildingNodes.Id(recipe, "service"), head);
 
 			if (slot.model.isGoodConsumed) Good(b, BuildingNodes.Id(recipe, "good"), slot.setSlot,

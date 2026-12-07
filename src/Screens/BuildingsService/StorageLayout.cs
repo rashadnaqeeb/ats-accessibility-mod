@@ -66,7 +66,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static NodeVtable Describe(NodeVtable node, Func<Good> good) {
 			node.Announcements = new List<NodeAnnouncement> {
 				GraphNodes.LabelPart(() => Spoken.GoodName(good())),
-				GraphNodes.ValuePart(() => good().amount.ToString()),
+				// Not live: at speed an amount changes several times a second.
+				GraphNodes.ValuePart(() => good().amount.ToString(), live: false),
 				GraphNodes.ValuePart(() => {
 					int limit = GameMB.StoragePrefsService.GetActiveLimit(good().name);
 					return limit > 0 ? Loc.T("buildingsservice.goods.minimum_value", new { amount = limit }) : null;
@@ -99,10 +100,18 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		}
 
 		private static void View(GraphBuilder b, StoragePanel panel) {
-			// The button of the view in use is the one the game greys out.
-			b.Choice(panel.listButton, () => !panel.listButton.interactable);
-			b.Choice(panel.gridButton, () => !panel.gridButton.interactable);
+			ViewButton(b, panel.listButton, () => !GameMB.StoragePrefsService.IsUsingGrid());
+			ViewButton(b, panel.gridButton, () => GameMB.StoragePrefsService.IsUsingGrid());
 			Search(b, panel.searchBar.inputField, panel.searchBar.clearButton);
+		}
+
+		// The game greys out the button of the view in use. That is "selected", not "disabled", and
+		// Enter on it has nothing to do.
+		private static void ViewButton(GraphBuilder b, Component button, Func<bool> picked) {
+			var node = b.Choice(button, picked);
+			node.Announcements = node.Announcements.Where(part => part.Kind != AnnouncementKinds.Enabled).ToList();
+			var press = node.OnActivate;
+			node.OnActivate = () => { if (!picked()) press(); };
 		}
 
 		private static void Search(GraphBuilder b, TMP_InputField field, Component clear) {
@@ -152,7 +161,9 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				var slot = shown;
 				b.AddItem(BuildingNodes.Id(panel, (products ? "product:" : "ingredient:") + slot.type),
 					ServiceNodes.Number(() => slot.label.text, () => slot.input.text, slot.input,
-						(sign, large) => Press.Left(sign > 0 ? slot.plusButton : slot.minusButton)));
+						(sign, large) => Press.Left(sign > 0 ? slot.plusButton : slot.minusButton),
+						// While its switch is off the game draws a blend over the row, which takes the clicks.
+						() => !slot.blend.activeSelf));
 			}
 		}
 

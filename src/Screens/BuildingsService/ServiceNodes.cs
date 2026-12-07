@@ -15,26 +15,27 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		/// <summary>A number in one of the game's fields: Left and Right step it
 		/// (<paramref name="step"/> returns false when the game refuses), Enter types into the
-		/// field. The value is read on arrival and after each step, not watched: typing already
+		/// field. <paramref name="usable"/> is for what blocks the row besides the field itself. The value is read on arrival and after each step, not watched: typing already
 		/// speaks every change.</summary>
-		public static NodeVtable Number(Func<string> name, Func<string> value, TMP_InputField field, Func<int, bool, bool> step) {
+		public static NodeVtable Number(Func<string> name, Func<string> value, TMP_InputField field, Func<int, bool, bool> step, Func<bool> usable = null) {
+			Func<bool> open = () => (usable == null || usable()) && Press.CanPress(field);
 			return new NodeVtable {
 				ControlType = ControlTypes.Slider,
 				Announcements = new List<NodeAnnouncement> {
 					GraphNodes.LabelPart(name),
 					GraphNodes.ValuePart(value, live: false),
-					GraphNodes.DisabledPart(() => Press.CanPress(field)),
+					GraphNodes.DisabledPart(open),
 				},
 				SearchText = name,
 				StateText = () => _quietFrame == Time.frameCount ? null : value(),
 				OnAdjust = (sign, large) => {
-					if (step(sign, large)) return;
+					if (open() && step(sign, large)) return;
 					_quietFrame = Time.frameCount;
 					ControlNodes.Refuse();
 				},
 				OnActivate = () => {
 					_quietFrame = Time.frameCount;
-					if (!TextEntry.Begin(field, name)) ControlNodes.Refuse();
+					if (!open() || !TextEntry.Begin(field, name)) ControlNodes.Refuse();
 				},
 			};
 		}
