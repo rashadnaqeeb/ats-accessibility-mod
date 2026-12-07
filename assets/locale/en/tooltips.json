@@ -6,11 +6,10 @@
 	"tooltips.icon.under_construction": "under construction",
 	"tooltips.icon.citadel_resources": "@Label_Reward_MetaGoods Citadel Resources",
 	"tooltips.icon.villagers": "@GameUI_GameEffects_CategoryVillagers Villagers",
-	"tooltips.stars.0": "0 stars",
-	"tooltips.stars.1": "1 star",
-	"tooltips.stars.2": "2 stars",
-	"tooltips.stars.3": "3 stars",
-	"tooltips.stars.many": "{count} stars",
+	"tooltips.stars": {
+		"one": "{count} star",
+		"other": "{count} stars"
+	},
 	"tooltips.amount_of": "{amount} {name}",
 	"tooltips.category": "Category",
 	"tooltips.stored": "In storage",
@@ -139,7 +138,10 @@
 	"_tooltips.glade.deposit": "A gathering node inside an unopened glade. {charges} is the game's own text, like 6/6 charges.",
 	"tooltips.glade.deposit": "{name}, {charges}",
 	"_tooltips.glade.times": "A reward inside a glade that is there more than once. {text} is the game's sentence for it.",
-	"tooltips.glade.times": "{text} ({count} times)",
+	"tooltips.glade.times": {
+		"one": "{text} ({count} time)",
+		"other": "{text} ({count} times)"
+	},
 	"_tooltips.glade.event_danger": "A dangerous glade event inside a glade. {danger} is the game's word: Dangerous or Forbidden.",
 	"tooltips.glade.event_danger": "{name}, {danger}",
 	"tooltips.villager.needs_unmet": "Not met: {needs}",

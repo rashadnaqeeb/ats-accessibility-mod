@@ -93,16 +93,7 @@ namespace ATSAccessibility.UI.Tooltips {
 		}
 
 		/// <summary>"2 stars": a recipe grade as words.</summary>
-		public static string Stars(int level) {
-			// loc-used: tooltips.stars.*
-			switch (level) {
-				case 0: return Loc.T("tooltips.stars.0");
-				case 1: return Loc.T("tooltips.stars.1");
-				case 2: return Loc.T("tooltips.stars.2");
-				case 3: return Loc.T("tooltips.stars.3");
-				default: return Loc.T("tooltips.stars.many", new { count = level });
-			}
-		}
+		public static string Stars(int level) => Localization.Plurals.Text("tooltips.stars", level, new { count = level });
 
 		private static bool Same(string key, string tag) =>
 			!string.IsNullOrEmpty(tag) && string.Equals(key, tag, StringComparison.OrdinalIgnoreCase);

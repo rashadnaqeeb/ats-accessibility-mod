@@ -20,8 +20,10 @@
 	"worldmap.cycle.name": "Cycle",
 	"_worldmap.cycle.year": "The parts of the cycle line, spoken in this order with commas between: the year, what is left, the games. The first year of a cycle is 1.",
 	"worldmap.cycle.year": "Year {year}",
-	"worldmap.cycle.years_left": "{count} years left in cycle",
-	"worldmap.cycle.year_left": "{count} year left in cycle",
+	"worldmap.cycle.years_left": {
+		"one": "{count} year left in cycle",
+		"other": "{count} years left in cycle"
+	},
 	"worldmap.cycle.storm": "Blightstorm approaching",
 	"worldmap.cycle.games": "{won} of {played} games won",
 	"_worldmap.cycle.city_won": "A settlement of this cycle, as the calendar marks it.",
@@ -74,16 +76,20 @@
 	"worldmap.embark.points": "@Label_MetaReward_PreparationPoint Embarkation Points",
 	"worldmap.embark.bonus_limit": "No more than {count} bonuses",
 	"worldmap.embark.bonus_points": "@GameUI_BuildingsPickScreen_BonusPoints_Tooltip_Header Reserve Embarkation Points",
-	"worldmap.embark.cost": "{count} points",
-	"worldmap.embark.cost_one": "{count} point",
+	"worldmap.embark.cost": {
+		"one": "{count} point",
+		"other": "{count} points"
+	},
 	"_worldmap.embark.bonus_picked": "Spoken when an embark bonus is switched on. {points} is the line of points left.",
 	"worldmap.embark.bonus_picked": "on. {points}",
 	"worldmap.embark.bonus_removed": "off. {points}",
 	"worldmap.embark.town_name": "Settlement name",
 	"worldmap.embark.random_name": "Random name",
 	"worldmap.embark.no_caravan": "Pick a caravan first",
-	"worldmap.embark.over_budget": "Over budget by {count} points",
-	"worldmap.embark.over_budget_one": "Over budget by {count} point",
+	"worldmap.embark.over_budget": {
+		"one": "Over budget by {count} point",
+		"other": "Over budget by {count} points"
+	},
 
 	"_worldmap.cycleend.ending": "The name of the stretch after the player ends a cycle, while the storm passes and the game makes a new world.",
 	"worldmap.cycleend.ending": "Cycle ending",

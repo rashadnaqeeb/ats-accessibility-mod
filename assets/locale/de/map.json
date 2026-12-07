@@ -42,7 +42,6 @@
   "map.hex.unexplored.seal": "Unerforscht, {seal}",
   "map.hex.unexplored.object": "Unerforscht, {name}",
   "map.hex.seal": "Siegel: {name}",
-  "map.hex.seal.fragments": "{seal}, {count} Fragmente",
   "map.hex.event": "Ereignis: {name}",
   "map.hex.out_of_reach": "Außer Reichweite",
   "map.hex.refused": "Nicht verfügbar",

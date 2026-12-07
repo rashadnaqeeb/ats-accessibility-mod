@@ -18,7 +18,5 @@
   "settlement.readout.species.none": "Brak obecnych gatunków",
   "settlement.readout.species.text": "{species} {population}, Determinacja {resolve} z {threshold}",
   "settlement.readout.orders.none": "Brak śledzonych Rozkazów",
-  "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.time.minutes": "{minutes} min",
-  "settlement.time.seconds": "{seconds} s"
+  "settlement.readout.orders.text": "{order}: {objectives}"
 }

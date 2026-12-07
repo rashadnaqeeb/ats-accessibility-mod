@@ -3,7 +3,10 @@
 	"_guidance.wiki.search": "The name of the encyclopedia's search field. {category} is the category being searched, such as \"Buildings\".",
 	"guidance.wiki.search": "Search {category}",
 	"_guidance.wiki.count": "How many entries the encyclopedia's open category lists, spoken after a search.",
-	"guidance.wiki.count": "{count} entries",
+	"guidance.wiki.count": {
+		"one": "{count} entry",
+		"other": "{count} entries"
+	},
 	"_guidance.wiki.filter": "The name of the dropdown that narrows the encyclopedia's entries (by building category, rarity or danger).",
 	"guidance.wiki.filter": "Filter",
 	"guidance.wiki.clear": "Clear search",

@@ -1,9 +1,5 @@
 {
   "tooltips.icon.under_construction": "建造中",
-  "tooltips.stars.0": "0 星",
-  "tooltips.stars.1": "1 星",
-  "tooltips.stars.2": "2 星",
-  "tooltips.stars.3": "3 星",
   "tooltips.good.sell_value": "售價 {value} {currency}",
   "tooltips.species.favored": "受偏愛",
   "tooltips.building.pointing": "指向 {degrees} 度",

@@ -96,7 +96,7 @@ namespace ATSAccessibility.Map {
 				if (TileReadout.Describe(probe, includeTransient: false) != here) break;
 			}
 			Place(probe);
-			Speak(Loc.T(count == 1 ? "map.cursor.skip.one" : "map.cursor.skip.many", new { count, tile = Describe() }));
+			Speak(Localization.Plurals.Text("map.cursor.skip.tiles", count, new { count, tile = Describe() }));
 		}
 
 		/// <summary>Put the cursor on a tile (a tool: the scanner, a bookmark, an event's place).

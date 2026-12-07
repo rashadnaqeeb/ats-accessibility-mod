@@ -66,7 +66,7 @@ namespace ATSAccessibility.Map.Tools {
 				case FishingHut hut: return LakesText(hut);
 				case Hearth hearth:
 					// The game's own range, with the effects that widen it.
-					return Loc.T("maptools.range.hearth_range",
+					return Localization.Plurals.Text("maptools.range.hearth_range", Mathf.RoundToInt(hearth.GetRange()),
 						new { range = hearth.GetRange().ToString("0.#", CultureInfo.InvariantCulture) });
 				case Farm farm: return FarmText(farm);
 				case House _:
@@ -229,9 +229,9 @@ namespace ATSAccessibility.Map.Tools {
 			if (houses == 0 && institutions == 0 && decorations == 0) return Loc.T("maptools.range.no_buildings");
 
 			var parts = new List<string>(3);
-			if (houses > 0) parts.Add(Loc.T(houses == 1 ? "maptools.range.house" : "maptools.range.houses", new { count = houses }));
-			if (institutions > 0) parts.Add(Loc.T(institutions == 1 ? "maptools.range.institution" : "maptools.range.institutions", new { count = institutions }));
-			if (decorations > 0) parts.Add(Loc.T(decorations == 1 ? "maptools.range.decoration" : "maptools.range.decorations", new { count = decorations }));
+			if (houses > 0) parts.Add(Localization.Plurals.Text("maptools.range.houses", houses, new { count = houses }));
+			if (institutions > 0) parts.Add(Localization.Plurals.Text("maptools.range.institutions", institutions, new { count = institutions }));
+			if (decorations > 0) parts.Add(Localization.Plurals.Text("maptools.range.decorations", decorations, new { count = decorations }));
 			return string.Join(", ", parts);
 		}
 
@@ -264,7 +264,7 @@ namespace ATSAccessibility.Map.Tools {
 			});
 			if (fields == 0 && soil == 0) return Loc.T("maptools.range.no_fertile_soil");
 			var parts = new List<string>(2);
-			if (fields > 0) parts.Add(Loc.T(fields == 1 ? "maptools.range.farm_field" : "maptools.range.farm_fields", new { count = fields }));
+			if (fields > 0) parts.Add(Localization.Plurals.Text("maptools.range.farm_fields", fields, new { count = fields }));
 			if (soil > 0) parts.Add(Loc.T("maptools.range.fertile_soil", new { count = soil }));
 			return string.Join(", ", parts);
 		}

@@ -5,7 +5,6 @@ worldmap.bind.readout.seals = handler.worldmap_key.help.seal_info
 worldmap.bind.readout.level = handler.worldmap_key.help.level_info
 worldmap.bind.cycle.end = common.end_cycle
 worldmap.bind.tutorials.open = handler.worldmap_key.help.tutorials
-worldmap.cycle.years_left = util.worldmap_stats.years_left count
 worldmap.cycle.end = common.end_cycle
 worldmap.cycle.storm = handler.worldmap.reason_blightstorm
 worldmap.level.summary = util.worldmap_stats.level level left

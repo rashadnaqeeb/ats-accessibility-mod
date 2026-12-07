@@ -1,9 +1,5 @@
 {
   "tooltips.icon.under_construction": "im Bau",
-  "tooltips.stars.0": "0 Sterne",
-  "tooltips.stars.1": "1 Stern",
-  "tooltips.stars.2": "2 Sterne",
-  "tooltips.stars.3": "3 Sterne",
   "tooltips.good.sell_value": "verkauft für {value} {currency}",
   "tooltips.species.favored": "bevorzugt",
   "tooltips.building.pointing": "Zeigt auf {degrees} Grad",

@@ -18,7 +18,5 @@
   "settlement.readout.species.none": "Aucune espèce présente",
   "settlement.readout.species.text": "{species} {population}, résolution {resolve} sur {threshold}",
   "settlement.readout.orders.none": "Aucune mission suivie",
-  "settlement.readout.orders.text": "{order} : {objectives}",
-  "settlement.time.minutes": "{minutes} minutes",
-  "settlement.time.seconds": "{seconds} secondes"
+  "settlement.readout.orders.text": "{order} : {objectives}"
 }

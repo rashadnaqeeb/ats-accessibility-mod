@@ -49,7 +49,7 @@
 	"buildings.rainpunk.engine": "Engine {number}",
 	"buildings.rainpunk.perk": "Level {level}: {name}",
 	"buildings.rainpunk.blight": "Blightrot: {percent}%",
-	"buildings.blight.fuel": "{goods} in storage, {cysts} cysts",
+	"buildings.blight.fuel": "{goods} in storage, {cysts}",
 	"buildings.farm.build": "Build {building}",
 	"buildings.rainpunk.asked": "set to {level}",
 	"buildings.rods.charge": "@GameUI_FuelRodPanel_Bar_Label Power left",

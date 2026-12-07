@@ -22,18 +22,8 @@ namespace ATSAccessibility.Screens.Mod {
 		/// <paramref name="action"/>.</summary>
 		public static List<InputAction> Owners(InputAction action, InputBinding key)
 			=> InputManager.Actions.Where(a => a != action
-				&& (a.Category == action.Category || Covers(a.Category, action.Category) || Covers(action.Category, a.Category))
+				&& KeyClashes.Clash(a.Category, action.Category)
 				&& Has(a, key)).ToList();
-
-		// Whether the first category is live whenever the second is, whatever screen is up.
-		private static bool Covers(InputCategory always, InputCategory other) {
-			switch (always) {
-				case InputCategory.Global: return true;
-				case InputCategory.SettlementAnywhere: return other != InputCategory.WorldMap && other != InputCategory.WorldMapAnywhere;
-				case InputCategory.WorldMapAnywhere: return other == InputCategory.UI || other == InputCategory.WorldMap || other == InputCategory.Global;
-				default: return false;
-			}
-		}
 
 		/// <summary>Whether this action must keep at least one key.</summary>
 		public static bool Essential(InputAction action) => action.Category == InputCategory.UI || action.Key == "mod.menu";
@@ -46,7 +36,7 @@ namespace ATSAccessibility.Screens.Mod {
 		/// can be a menu key: it only continues a search.</summary>
 		public static bool TypesSearch(InputAction action, InputBinding key) {
 			if (!InputManager.TypesCharacter(key)) return false;
-			return Covers(action.Category, InputCategory.UI) && action.Category != InputCategory.UI
+			return KeyClashes.Covers(action.Category, InputCategory.UI) && action.Category != InputCategory.UI
 				|| action.Category == InputCategory.UI && ((KeyboardBinding)key).Key != UnityEngine.InputSystem.Key.Space;
 		}
 
@@ -86,6 +76,28 @@ namespace ATSAccessibility.Screens.Mod {
 						queue.Enqueue(theirs);
 					}
 			}
+		}
+
+		/// <summary>After the saved keys have loaded: a default key of one action that the player has
+		/// given to another gives way (<see cref="KeyClashes.GiveWay"/>). Rebinding never leaves such a
+		/// pair, so it only comes with a new version's new default.</summary>
+		public static void GiveWay() {
+			var all = InputManager.Actions.Select(a => new KeyClashes.ActionKeys {
+				Action = a.Key, Category = a.Category, Essential = Essential(a),
+				Changed = SettingOf(a)?.IsDefault == false,
+				Chords = a.Bindings.Select(b => b.Chord).ToList(),
+			}).ToList();
+			var losses = KeyClashes.GiveWay(all);
+			if (losses.Count == 0) return;
+			ModSettings.Batch(() => {
+				foreach (var (key, chord) in losses) {
+					var action = InputManager.Find(key);
+					var binding = action.Bindings.FirstOrDefault(b => b.Chord == chord);
+					if (binding == null) continue;
+					action.RemoveBinding(binding);
+					Main.Log?.Log("[keys] " + key + " gives up " + binding.Serialize() + ", which another action has too");
+				}
+			});
 		}
 
 		/// <summary>Whether a binding is one of the action's Shift and Ctrl variants of a bare key in

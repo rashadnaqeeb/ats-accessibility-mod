@@ -1,9 +1,5 @@
 {
   "tooltips.icon.under_construction": "строится",
-  "tooltips.stars.0": "0 звёзд",
-  "tooltips.stars.1": "1 звезда",
-  "tooltips.stars.2": "2 звезды",
-  "tooltips.stars.3": "3 звезды",
   "tooltips.good.sell_value": "продаёт за {value} {currency}",
   "tooltips.species.favored": "в фаворе",
   "tooltips.building.pointing": "Указывает на {degrees} градусов",

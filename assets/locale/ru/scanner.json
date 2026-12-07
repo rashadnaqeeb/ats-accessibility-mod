@@ -8,7 +8,6 @@
   "scanner.prompt.space": "пробел",
   "scanner.custom.name": "Название: {name}",
   "scanner.custom.name.prompt": "Название",
-  "scanner.settlement.soil.many": "{name}, {count} клеток",
   "scanner.settlement.glade.unknown": "Неизвестная поляна",
   "scanner.settlement.glade.seal_candidate": "Кандидат на печать",
   "scanner.world.biomes.available": "Можно отправиться"

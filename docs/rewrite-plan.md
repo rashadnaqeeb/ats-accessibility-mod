@@ -327,3 +327,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - L1 Translations, branch `rewrite-l1`: `mcp:launch:c753206df365bb00ddf14d95df700bee158ca72fd5e51479e33b858fa2a0435e`.
 - R1's second step merged 2026-12-08 and R1 settled. Keys for D1: Alt+D Blightrot Cysts, P and Shift+P Rain Engines, C copy, Ctrl+P activate or deactivate, Shift+S Status, Shift+M Forest Mysteries, Shift+V and Shift+W Species, Shift+O Orders, Shift+T Trends. Left until the owner misses one: workers by profession and species, needs shared across species, tracked deeds in a settlement, a key for removing one woodcutter, activating a building from any section of its panel.
 - R3 play-through sent to T1 in three legs, the first with a fresh context: tutorial 1; a full settlement; the end, the world map and the next embark.
+- R2 618dd43 merged (plural entries, default keys give way).

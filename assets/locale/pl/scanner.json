@@ -8,7 +8,6 @@
   "scanner.prompt.space": "spacja",
   "scanner.custom.name": "Nazwa: {name}",
   "scanner.custom.name.prompt": "Nazwa",
-  "scanner.settlement.soil.many": "{name}, {count} pól",
   "scanner.settlement.glade.unknown": "Nieznana Polana",
   "scanner.settlement.glade.seal_candidate": "Kandydat na Pieczęć",
   "scanner.world.biomes.available": "Można wyruszyć"

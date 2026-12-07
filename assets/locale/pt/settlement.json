@@ -18,7 +18,5 @@
   "settlement.readout.species.none": "Nenhuma espécie presente",
   "settlement.readout.species.text": "{species} {population}, determinação {resolve} de {threshold}",
   "settlement.readout.orders.none": "Sem Ordens rastreadas",
-  "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.time.minutes": "{minutes} minutos",
-  "settlement.time.seconds": "{seconds} segundos"
+  "settlement.readout.orders.text": "{order}: {objectives}"
 }

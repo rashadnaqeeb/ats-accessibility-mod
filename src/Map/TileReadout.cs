@@ -153,7 +153,7 @@ namespace ATSAccessibility.Map {
 			if (building == null || !building.HasBlight()) return null;
 			int count = building.GetBuildingBlight().GetActiveCysts();
 			if (count <= 0) return null;
-			return Loc.T(count == 1 ? "map.tile.cyst" : "map.tile.cysts", new { count });
+			return Localization.Plurals.Text("map.tile.cysts", count, new { count });
 		}
 
 		// Villagers standing on the tile, counted by species, named with the game's own singular

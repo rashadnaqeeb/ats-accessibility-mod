@@ -1,9 +1,5 @@
 {
   "tooltips.icon.under_construction": "กำลังก่อสร้าง",
-  "tooltips.stars.0": "0 ดาว",
-  "tooltips.stars.1": "1 ดาว",
-  "tooltips.stars.2": "2 ดาว",
-  "tooltips.stars.3": "3 ดาว",
   "tooltips.good.sell_value": "ขายได้ {value} {currency}",
   "tooltips.species.favored": "ได้รับการสนับสนุน",
   "tooltips.building.pointing": "ชี้ไป {degrees} องศา",

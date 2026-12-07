@@ -88,8 +88,10 @@
 	"scanner.settlement.resources.extracted": "Ore and Geysers",
 	"scanner.settlement.resources.soil": "@GameUI_GladeTooltip_Grass Fertile Soil",
 	"_scanner.settlement.soil": "A patch of fertile soil and its size. {name} is the game's own word for fertile soil.",
-	"scanner.settlement.soil.one": "{name}, {count} tile",
-	"scanner.settlement.soil.many": "{name}, {count} tiles",
+	"scanner.settlement.soil.tiles": {
+		"one": "{name}, {count} tile",
+		"other": "{name}, {count} tiles"
+	},
 	"scanner.settlement.glades": "@GameUI_Orders_Logics_GladeDiscovery_Name Glades",
 	"scanner.settlement.glades.small": "@GameUI_Stats_NormalGladesDiscovered Small Glades",
 	"scanner.settlement.glades.dangerous": "@GameUI_Stats_DangGladesDiscovered Dangerous Glades",
@@ -103,8 +105,10 @@
 	"scanner.settlement.glades.chase": "@GameUI_GladeIcon_RewardChase_Tooltip_Header Treasure Stag Hideout",
 	"scanner.settlement.glades.seal": "Seal Candidates",
 	"_scanner.settlement.glade.deep": "A glade and the number of trees to cut to reach it. {glade} is the glade's name, with its contents when known.",
-	"scanner.settlement.glade.deep.one": "{glade}, {count} tree deep",
-	"scanner.settlement.glade.deep.many": "{glade}, {count} trees deep",
+	"scanner.settlement.glade.deep": {
+		"one": "{glade}, {count} tree deep",
+		"other": "{glade}, {count} trees deep"
+	},
 	"_scanner.settlement.glade.chase": "The Treasure Stag hiding in a glade and the time left, such as: Treasure Stag, 02:15. {time} is the game's own countdown text.",
 	"scanner.settlement.glade.chase": "{relic}, {time} left",
 	"_scanner.settlement.glade.seal_candidate": "An unrevealed glade that every discovered guidepost points towards.",

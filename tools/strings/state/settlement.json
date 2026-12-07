@@ -19,8 +19,6 @@
     "settlement.status.season": "29f7473585a1ac1f",
     "settlement.status.soil": "e8aecf4987883a02",
     "settlement.status.tank": "ec3a946afe271931",
-    "settlement.time.minutes": "387e3c4a7423da6c",
-    "settlement.time.seconds": "a491dccf5cf6b8d7",
     "settlement.waiting.blueprints": "39f6372898903351"
   },
   "es": {
@@ -43,8 +41,6 @@
     "settlement.status.season": "877e3f734a8fab21",
     "settlement.status.soil": "f7c4166f7dd1d042",
     "settlement.status.tank": "b11dd1a1671c6430",
-    "settlement.time.minutes": "cf15d301bf01c297",
-    "settlement.time.seconds": "4b0bcc3a4661e28a",
     "settlement.waiting.blueprints": "56606c9b37010383"
   },
   "es-LATAM": {
@@ -67,8 +63,6 @@
     "settlement.status.season": "ba20aacd6deb3022",
     "settlement.status.soil": "f7c4166f7dd1d042",
     "settlement.status.tank": "b11dd1a1671c6430",
-    "settlement.time.minutes": "cf15d301bf01c297",
-    "settlement.time.seconds": "4b0bcc3a4661e28a",
     "settlement.waiting.blueprints": "56606c9b37010383"
   },
   "fr": {
@@ -91,8 +85,6 @@
     "settlement.status.season": "945238c0d708fc32",
     "settlement.status.soil": "fa7ecfcf9f1a9e69",
     "settlement.status.tank": "7636e3e0d66d28d0",
-    "settlement.time.minutes": "fc339bac371eeb97",
-    "settlement.time.seconds": "d07e6c032a53c5a2",
     "settlement.waiting.blueprints": "f2fe2a327b00a34a"
   },
   "pl": {
@@ -115,8 +107,6 @@
     "settlement.status.season": "1fdb52fe5e900252",
     "settlement.status.soil": "eb7bbdd453d17168",
     "settlement.status.tank": "ac4d54651e6a5568",
-    "settlement.time.minutes": "e1bded87ee24b702",
-    "settlement.time.seconds": "fde82d3dd95e8edb",
     "settlement.waiting.blueprints": "06012fd3a78ae898"
   },
   "pt": {
@@ -139,8 +129,6 @@
     "settlement.status.season": "123c1506acffbadf",
     "settlement.status.soil": "ec440b4fbccb0c2a",
     "settlement.status.tank": "b11dd1a1671c6430",
-    "settlement.time.minutes": "cf15d301bf01c297",
-    "settlement.time.seconds": "4b0bcc3a4661e28a",
     "settlement.waiting.blueprints": "35d6377ea9a513bd"
   },
   "ru": {
@@ -163,8 +151,6 @@
     "settlement.status.season": "0ee3479e929aabbb",
     "settlement.status.soil": "1886d79a30b28dfe",
     "settlement.status.tank": "e3c1e84842d3bc85",
-    "settlement.time.minutes": "0089f5a96de50602",
-    "settlement.time.seconds": "297e4c696514b9e4",
     "settlement.waiting.blueprints": "03209dae6d82fe6b"
   },
   "th": {
@@ -187,8 +173,6 @@
     "settlement.status.season": "a1a04273a8321e9b",
     "settlement.status.soil": "3f62e18693a071af",
     "settlement.status.tank": "97fd719e38c10bcb",
-    "settlement.time.minutes": "a77f66b5ee865143",
-    "settlement.time.seconds": "e17d4d3643f7d946",
     "settlement.waiting.blueprints": "cdb955879b3fde59"
   },
   "zh-CN": {
@@ -211,8 +195,6 @@
     "settlement.status.season": "48157498dd687016",
     "settlement.status.soil": "64398cf1b8d5c21a",
     "settlement.status.tank": "12c5c3670be2a270",
-    "settlement.time.minutes": "6c58478fb440026b",
-    "settlement.time.seconds": "622b117f298b1865",
     "settlement.waiting.blueprints": "faa555b0ba443017"
   },
   "zh-CT": {
@@ -235,8 +217,6 @@
     "settlement.status.season": "7eb316afb4d22d74",
     "settlement.status.soil": "64398cf1b8d5c21a",
     "settlement.status.tank": "12c5c3670be2a270",
-    "settlement.time.minutes": "82ff512a5266b449",
-    "settlement.time.seconds": "622b117f298b1865",
     "settlement.waiting.blueprints": "54ce736564146659"
   }
 }
