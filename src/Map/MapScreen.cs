@@ -172,7 +172,9 @@ namespace ATSAccessibility.Map {
 		public override void OnUpdate() {
 			if (_returning) {
 				_returning = false;
-				if (!HudFocused) Tts.Speak(ScreenName);
+				// Not into an active mode either: the mode's own line ("Moving Crude Workstation")
+				// has just said where the player is.
+				if (!HudFocused && !_modes.Active) Tts.Speak(ScreenName);
 			}
 			_modes.Tick();
 			if (Camera.Active) {

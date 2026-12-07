@@ -82,7 +82,7 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 
 - `SettlementMap.AddActivator(100, tile => { ...; return true; })`. Handlers run in ascending order until one returns true.
 - The core's handler runs last, at 1000. On a tile it does what a click does: `GameInputService.Pick` on the object, which opens the game's panel. On a hex it raises the game's `OnFieldClicked`, as the pointer does.
-- Trees (marking) and lakes (fish) belong to S2: register them below 1000.
+- S2's handlers are listed under "What the map tools registered".
 
 ## Details
 
@@ -103,11 +103,25 @@ For S2: placement, moving, roads, tree marking.
 - `Tick()` runs every frame while the map screen is the focused screen.
 - While a mode is active the player can still Tab into the HUD. The mode stays active and gets no keys there.
 
-## How the build menu starts placement
+## Placement, moving, roads (S2, `src/Map/Tools`)
 
-- S3's build stop calls `SettlementMap.BeginPlacement(buildingModel)` when the player chooses a building. That blurs the HUD, so the map has the keyboard, and calls the placement starter.
-- S2 supplies the starter once at load: `SettlementMap.SetPlacementStarter(model => { SettlementMap.Modes.Enter(new MyPlacement(model)); return true; })`. Return false when the game refuses.
-- Until a starter is set, `BeginPlacement` enters `PlaceholderMode`. Delete that class and its strings (`map.placeholder.*`) once the real ones exist.
+This section describes S2's code on `rewrite-s2`; it holds once that branch is merged.
+
+- The game holds the state. `BuildTools.Tick` enters `PlacementMode` whenever the game's `ModeService.BuildingConstructionMode` turns on and `MoveMode` whenever `BuildingMovingMode` does, whoever turned it on, and ends them when the game's mode turns off. So to start placing a building, press the game's own control (a build slot, a panel's button) or call `SettlementMap.BeginPlacement(model)`, which raises the game's `BuildingConstructionRequested`. Never enter a map mode of your own for building or moving.
+- `BeginPlacement` blurs the HUD, so the map has the keyboard. It returns false and says nothing when the building is locked or at its limit: the caller speaks the refusal (the game's reason is `model.GetConstructionBlockDesc()`).
+- While such a mode is active the tile cursor is the game's pointer (`GamePointer`, a Harmony patch): `GameInputService.Pointer*Position` is the cursor's tile, and the game's own map hover and click-to-open are off.
+- A screen over a panel that the game leaves open during its construction or moving mode must stand aside (`IsShown` false) while that mode is on, as `BuildingScreen` does. Otherwise the map never gets the keyboard and the building cannot be put down.
+- `PlaceholderMode` and the `map.placeholder.mode.*` strings are deleted on `rewrite-s2`, and `BeginPlacement` answers false until a starter is set.
+- Coming back to the map with a mode active, the map does not say "Map": the mode's own line has just said where the player is.
+
+## What the map tools registered
+
+- Mode keys, shared by all modes: Space `settlement.mode.place`, Enter `settlement.mode.finish`, Tab `settlement.mode.toggle`, C `settlement.mode.all`. Reuse them in a new mode; do not register a second key on those chords.
+- Map keys: M, R, Shift+R, F, X, E, D, W, B (plain, Shift, Alt), Ctrl / Shift / Alt with 1 to 9, Comma and Period (plain, Shift), Left and Right bracket (plain, Shift), Shift+Space.
+- Readout pieces at `Order.Prefix`: `maptools.placement` (whether the building fits, under fog too) and `maptools.treemark` ("selected", "first corner"). At `Order.Glade + 50`, under fog: `maptools.highlightedRelic`.
+- Enter handlers: 100, a tree starts tree marking; 900, a tile where nothing can be opened but a villager or an automaton stands opens their panel (what a click on them does).
+- `Way.Between(from, to)`: the way between two settlement tiles in the scanner's words, honouring the long directions setting. `Way.Side("s")`: "south".
+- A key pressed with Shift that calls into the game: the game may read that Shift as its own "more" modifier (removing a building with it held skips the confirmation). `HeldModifiers.WithoutMore(call)` runs a call with the modifier reading as not held.
 
 ## Pause and speed
 
