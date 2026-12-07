@@ -10,12 +10,12 @@ namespace ATSAccessibility.Localization {
 	/// Loads the mod's own strings from JSON tables and resolves them for <see cref="Message"/>.
 	/// One file per area under <c>assets/locale/&lt;lang&gt;/&lt;area&gt;.json</c>, each a flat
 	/// <c>{ "key": "template with {vars}" }</c>. Keys are unique across all tables and start with
-	/// their area name, so a key alone finds its string (<see cref="Find"/>, used by
+	/// their area name, so a key alone finds its string (<see cref="TableOf"/>, used by
 	/// <c>Loc.T</c>). Only <c>*.json</c> is read; the <c>.map</c> files beside the English tables
 	/// belong to the string tools.
 	///
 	/// The language follows the game's: its language code (<c>TextsService.CurrentLocaCode</c>) is
-	/// the folder name, as it was the file name in the old mod: en, de, es, es-LATAM, fr, pl, pt,
+	/// the folder name: en, de, es, es-LATAM, fr, pl, pt,
 	/// ru, th, zh-CN, zh-CT. A game language the mod has no folder for reads in English, and so
 	/// does any key a translation lacks. The code is polled every frame, so a language change in
 	/// the options applies at once.
@@ -41,9 +41,6 @@ namespace ATSAccessibility.Localization {
 
 		private static string _language = Fallback;
 		private static string _gameCode;
-
-		/// <summary>The language folder in use.</summary>
-		public static string Language => _language;
 
 #if DEBUG
 		/// <summary>Dev override: when set, this language folder is used whatever the game says.</summary>
@@ -123,16 +120,6 @@ namespace ATSAccessibility.Localization {
 		/// <summary>The table that holds this key, or null when no English table has it.</summary>
 		public static string TableOf(string key) =>
 			key != null && _tableOfKey.TryGetValue(key, out var table) ? table : null;
-
-		/// <summary>Resolve a key from whichever table holds it. Null (logged) when none does.</summary>
-		public static string Find(string key) {
-			string table = TableOf(key);
-			if (table == null) {
-				Main.Log?.Warning("[loc] missing string: " + key);
-				return null;
-			}
-			return Get(table, key);
-		}
 
 		private static string CurrentGameCode() {
 			// The game's services are not up at mod load; English until they are.

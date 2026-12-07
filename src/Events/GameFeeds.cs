@@ -46,10 +46,11 @@ namespace ATSAccessibility.Events {
 		// already true. Those are said as one line; later ones one by one.
 		private const double StandingSeconds = 4;
 
-		// Events that have spoken and whose alert is still to come: how many times each.
-		private static readonly Dictionary<EventDef, int> _said = new Dictionary<EventDef, int>();
 		/// <summary>The game's text key for its autopause news: a format that wraps the reason.</summary>
 		private const string PauseKey = "GameAlerts_AutoPause_Prefix";
+
+		// For each event that has spoken, how many of its alerts are still to come.
+		private static readonly Dictionary<EventDef, int> _said = new Dictionary<EventDef, int>();
 
 		// News published and not spoken yet: an event the game raises right after publishing may
 		// take it, and the game's "paused" notice may be wrapped around it.
@@ -72,6 +73,19 @@ namespace ATSAccessibility.Events {
 
 		/// <summary>Whether the player hears the game's news at all.</summary>
 		public static bool NewsEnabled => GameEvents.Enabled(_news);
+
+		/// <summary>Forget everything held between frames (module Dispose).</summary>
+		public static void Reset() {
+			_said.Clear();
+			_fresh.Clear();
+			_claimFrames.Clear();
+			_claimed.Clear();
+			_pausable = null;
+			_pausableFrame = -1;
+			_news = null;
+			LastNewsFrame = -1;
+			LastNewsAt = double.MinValue;
+		}
 
 		public static void Register() {
 			GameEvents.Settlement("alerts", "game", "events.setting.alerts", Alerts, priority: 10, repeatSeconds: 60);

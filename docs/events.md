@@ -71,7 +71,7 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - A glade's contents, in the game's names and its tooltip's order: `UI.Tooltips.GladeContents.Of(glades)`. The reveal event, the fogged tile, the scanner and the details page all use it.
 - A further setting of an event, beside its switch: `EventSettings.AddOption(def, setting)`.
 - `GameFeeds.ClaimThisFrame()` makes everything the game publishes in this frame part of your line; `GameFeeds.TakeClaimed(texts)` collects it (see `GladeReveal`).
-- `e.Starting` is true in the first two seconds, when `Say` is silent. Pass `evenAtStart: true` only for something the player must hear even then.
+- `e.Starting` is true in the first two seconds, when `Say` is silent.
 
 ### Rules
 

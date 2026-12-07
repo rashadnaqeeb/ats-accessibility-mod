@@ -45,7 +45,10 @@ namespace ATSAccessibility.Events {
 
 		public static void Tick() => GameEvents.Tick();
 
-		public static void Dispose() => GameEvents.Dispose();
+		public static void Dispose() {
+			GameEvents.Dispose();
+			GameFeeds.Reset();
+		}
 
 		// Move the map cursor to where the history line under the buffer cursor happened. Through
 		// the scanner's jump, so its Backspace brings the cursor back.
