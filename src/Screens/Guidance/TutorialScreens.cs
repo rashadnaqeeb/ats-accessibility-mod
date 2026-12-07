@@ -16,6 +16,10 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// does not land on the map; the button's line is silent until the button is there and then
 	/// says "Continue", which is the cue that the tutorial can go on.
 	///
+	/// The screen also stays up over the second or two between one such text and the next, so
+	/// the keyboard does not go back to the map, and the map does not announce itself, between
+	/// every two texts of a row.
+	///
 	/// The text is not this screen's to announce (it was spoken when it appeared), and the screen
 	/// has no name for the same reason: what is heard is the text and then "Continue".
 	///
@@ -27,8 +31,11 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		public override string Key => "guidance.tutorial";
 
-		// Over popups: the bubble is drawn over everything, and the tutorial waits for it.
-		public override int Layer => Layers.Overlay;
+		// Over the map and every panel on it (the embark screen, a building's panel), and under
+		// popups: a popup the game opens beside the bubble must be answered first. At the start
+		// of the world tour the game waits for the level-up popup to close before it listens to
+		// the bubble at all.
+		public override int Layer => Layers.Popup - 1;
 
 		protected override TutorialTooltip Locate() => TutorialGuide.Tip;
 
@@ -38,12 +45,14 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		// Not at "Press any key to start": that bubble has a button too, but any key will do
 		// (TutorialStartScreen).
-		protected override bool IsShown(TutorialTooltip tip) => TutorialGuide.Waiting(tip) && !TutorialGuide.AwaitsAnyKey;
+		protected override bool IsShown(TutorialTooltip tip)
+			=> !TutorialGuide.AwaitsAnyKey && (TutorialGuide.Waiting(tip) || TutorialGuide.Upcoming(tip));
 
 		protected override void Build(GraphBuilder b, TutorialTooltip tip) {
-			b.Line("tutorial:text", () => TutorialGuide.Instruction(tip));
+			// No text line in the gap before the next text shows.
+			b.Line("tutorial:text", () => TutorialGuide.Shown(tip) ? TutorialGuide.Instruction(tip) : null);
 			// Always declared, so focus has a place to wait; named only once it can be pressed.
-			b.AddItem(ContinueId, GraphNodes.Button(() => TutorialGuide.Ready(tip) ? ButtonName(tip) : null, () => Continue(tip)).WithLiveName());
+			b.AddItem(ContinueId, GraphNodes.Button(() => Pressable(tip) ? ButtonName(tip) : null, () => Continue(tip)).WithLiveName());
 			b.SetStart(ContinueId);
 		}
 
@@ -52,8 +61,10 @@ namespace ATSAccessibility.Screens.Guidance {
 			return string.IsNullOrWhiteSpace(label) ? Loc.T("guidance.tutorial.continue") : label;
 		}
 
+		private static bool Pressable(TutorialTooltip tip) => TutorialGuide.Shown(tip) && TutorialGuide.Ready(tip);
+
 		private static void Continue(TutorialTooltip tip) {
-			if (!TutorialGuide.Ready(tip)) {
+			if (!Pressable(tip)) {
 				Tts.Speak(Loc.T("guidance.tutorial.wait"), interrupt: true);
 				return;
 			}

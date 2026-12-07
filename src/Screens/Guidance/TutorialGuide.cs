@@ -1,9 +1,11 @@
 using ATSAccessibility.Map;
 using ATSAccessibility.UI.Controls;
+using Eremite;
 using Eremite.Controller;
 using Eremite.Tutorial.Model;
 using Eremite.Tutorial.Views;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace ATSAccessibility.Screens.Guidance {
 	/// <summary>
@@ -27,6 +29,13 @@ namespace ATSAccessibility.Screens.Guidance {
 		private static bool _buttonSeen, _answered;
 		// The page the player stepped away from with Escape, leaving the bubble waiting.
 		private static string _left;
+		// The tutorial's phase as last seen, and when it changed and when a popup was last up
+		// (unscaled seconds).
+		private static TutorialPhase _phase;
+		private static float _phaseAt = float.MinValue, _popupAt = float.MinValue;
+		// The scene's step definitions, found once per scene: references to the game's own objects.
+		private static TutorialText[] _steps;
+		private static int _stepsScene = -1;
 
 		/// <summary>The game's tutorial bubble in the loaded scene, or null. The game keeps it in
 		/// its tooltips service and finds it there itself.</summary>
@@ -50,15 +59,61 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		/// <summary>Whether the bubble's button is there to press. The game shows it only once it
 		/// has revealed the whole page, a letter at a time.</summary>
-		public static bool Ready(TutorialTooltip tip) => tip.button.gameObject.activeInHierarchy;
+		public static bool Ready(TutorialTooltip tip) {
+			if (!ButtonUp(tip)) return false;
+			// The world tour's first text is the one place where the game is not yet listening
+			// when the button shows: it first waits for the level-up popup to be closed, then for
+			// a set delay (WorldTutorialController.ShowWorldIntroTutorial), and a press before that
+			// is lost and leaves the tour stuck with the game's input locked. The button counts as
+			// there only once the game listens.
+			if (tip.trigger != null && tip.trigger.showOn == TutorialPhase.WorldIntro) {
+				if (PopupScreens.Shown.Count > 0) return false;
+				if (Time.unscaledTime - _popupAt < MB.Settings.tutorialsConfig.worldIntroMovementDelay + ListenMargin) return false;
+			}
+			return true;
+		}
+
+		private const float ListenMargin = 0.5f;
+
+		private static bool ButtonUp(TutorialTooltip tip) => tip.button.gameObject.activeInHierarchy;
 
 		/// <summary>Whether the bubble's page waits, or will wait, for its button: from the moment
 		/// the page appears (the button itself comes seconds later) until the button is pressed.
 		/// A page that asks for something done elsewhere has no button and never waits.</summary>
 		public static bool Waiting(TutorialTooltip tip) {
 			if (!Shown(tip) || Text(tip) == _left) return false;
-			if (Ready(tip)) return true;
+			if (ButtonUp(tip)) return true;
 			return tip.trigger != null && tip.trigger.buttonEnabled && Text(tip) == _spoken && !_answered;
+		}
+
+		/// <summary>Whether a text with a button is on its way: the tutorial has moved to a phase
+		/// whose text has not shown yet (each waits a second or more first). The bubble's screen
+		/// stays up over that gap, so that the keyboard does not go back to the map and announce
+		/// it between one text and the next. Never longer than the text's own delay and a
+		/// margin.</summary>
+		public static bool Upcoming(TutorialTooltip tip) {
+			var next = StepFor(_phase);
+			if (next == null || !next.buttonEnabled) return false;
+			if (tip != null && tip.isShown && ReferenceEquals(tip.trigger, next)) return false; // it is here
+			return Time.unscaledTime - _phaseAt < next.showDelay + ArrivalMargin;
+		}
+
+		// The bubble's own fade and start-up after its delay.
+		private const float ArrivalMargin = 2f;
+
+		// The text the game shows on a phase: the trigger of a TutorialText in the scene.
+		private static TutorialTextTrigger StepFor(TutorialPhase phase) {
+			int scene = SceneManager.GetActiveScene().handle;
+			if (_steps == null || _stepsScene != scene) {
+				_steps = Object.FindObjectsOfType<TutorialText>();
+				_stepsScene = scene;
+			}
+			foreach (var step in _steps) {
+				if (step == null || !step.isActiveAndEnabled || step.triggers == null) continue;
+				foreach (var trigger in step.triggers)
+					if (trigger != null && trigger.showOn == phase) return trigger;
+			}
+			return null;
 		}
 
 		/// <summary>Escape on the waiting bubble: the player steps away from it (to look at what it
@@ -94,12 +149,14 @@ namespace ATSAccessibility.Screens.Guidance {
 		}
 
 		// What the mod adds to a phase whose text asks for something done with the mouse or names a
-		// place on screen. The other phases explain and ask for nothing but the button, or name a
-		// key that is the mod's key too ("Press Space to resume").
+		// place on screen, or names a key that is the mod's only in one place ("Press Space to
+		// resume": Space on the map, details in a menu). The other phases explain and ask for
+		// nothing but the button.
 		private static string Hint(TutorialPhase phase) {
 			switch (phase) {
 				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.hint.camera");
 				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.hint.blueprint");
+				case TutorialPhase.TimeControl: return Loc.T("guidance.tutorial.hint.time");
 				case TutorialPhase.Wood: return Loc.T("guidance.tutorial.hint.build");
 				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.hint.engines");
 				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital");
@@ -114,15 +171,26 @@ namespace ATSAccessibility.Screens.Guidance {
 			// Nothing is read under the loading screen, as for every screen: the tutorial holds it
 			// up itself until its first step.
 			if (GameState.Loading) return;
+			float now = Time.unscaledTime;
+			var phase = Phase;
+			if (phase != _phase) {
+				_phase = phase;
+				_phaseAt = now;
+			}
+			if (PopupScreens.Shown.Count > 0) _popupAt = now;
+
 			var tip = Tip;
-			if (!Shown(tip)) {
+			if (tip == null || !tip.isShown) {
 				_spoken = null;
 				_left = null;
 				return;
 			}
+			// Up, but its part of the screen is switched off (the player is inside the Smoldering
+			// City): it has been read, and is not read again on the way back.
+			if (!Shown(tip)) return;
 			string text = Text(tip);
 			if (text == _spoken) {
-				if (Ready(tip)) _buttonSeen = true;
+				if (ButtonUp(tip)) _buttonSeen = true;
 				else if (_buttonSeen) _answered = true;
 				return;
 			}
