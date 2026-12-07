@@ -21,6 +21,10 @@ namespace ATSAccessibility.Screens {
 	/// Escape presses the view's own close control: by default the button the game itself presses
 	/// on Escape (its BackableButton); else, for a view that takes the game's Escape itself, that
 	/// view's own back handler; else nothing.
+	///
+	/// When the view object is swapped for another, or turns to a new <see cref="Subject"/>, while
+	/// shown, the screen starts afresh in place: its name is spoken again and focus goes to the top,
+	/// and the screen under it is not read in between.
 	/// </summary>
 	public abstract class ViewScreen<T>: Screen where T : Component {
 		// How often a view that is not there is looked for. Finding scans the scene.
@@ -108,7 +112,10 @@ namespace ATSAccessibility.Screens {
 				// A view that has just appeared holds the stack still for its one frame of waiting:
 				// when the game closes one popup and opens the next in the same call, the screen
 				// under both must not get the focus, and be read, for the frame in between.
-				if (_shownSince < 0) ScreenManager.NoteArrival();
+				ScreenManager.NoteArrival();
+				// A view swapped or turned to a new subject while shown: the screen stays on the
+				// stack (the screen under it never gets the focus) and starts afresh.
+				if (_shownSince >= 0) ScreenManager.Restart(this);
 				View = view;
 				_subject = subject;
 				_shownSince = Time.frameCount;

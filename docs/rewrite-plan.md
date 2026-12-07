@@ -285,3 +285,15 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K1 ccbbb73 merged (a control the game has just hidden does not read "disabled"; T1 check queued).
 - Owner, 2026-12-07: the "New good discovered" announcement goes; opening a glade announces what was revealed, modelled on Civ V's RevealAnnounce. With E1; it reports with real spoken lines for the owner to judge.
 - X1's key change is committed at e00e382 on `rewrite-x1`; it comes in with S2's branch after their joint test. Then settle both.
+- Owner clarified: the buggy announcement was "construction complete" for glade contents (the game reports them as finished buildings). The new mod says it only for what builders finish: kept. "New good discovered" still goes. E1 tests that a glade opening says no construction line.
+- Sounds checked 2026-12-07: no screen plays a game sound; the old SoundManager (337 lines, used in 55 files) has no successor. Nine calls remain, all in `src/Map/Tools` where no game control is pressed, none doubling one the game plays. The scanner beep is the mod's own. R2: keep it so; a sound call in a screen is a fault.
+- Owner: glade contents by their proper localised names, with plural rules. E1 builds a plural helper in `src/Localization`, a `plurals.json` table keyed by the game's model name (unknown names say "Name x3"), the checker support, and uses the same list in the fogged tile readout, the scanner and the details page. L1 then fills the other languages and converts the remaining count strings to the helper.
+- Owner, 2026-12-07: opening and closing the mod's own windows plays the game's popup open and close sounds. With M1: menu, settings, key rebinding, help, scanner category editor; not the details reader or small choice lists. This is the one allowed sound call in screens.
+- Owner: key help moves from F12 to the question mark (Shift+Slash); F12 unbound. With M1. D1: name it so in the README and tutorial.
+- W2 merged 2026-12-07: all 14 popups, the city and the ironman ending, run by T1. The level-up race is proven gone in the real flow (three levels over the result screen, key mashing, rewards plus Royal Resupply on arriving at the world map, more experience while the popup is open): nothing stuck, silent or closed by itself. Case 5, the first world tour, is in E2's test.
+  - Not tested: embarkation perks and hand-picked mysteries in training expeditions.
+  - The game's own: leaving the result screen early skips the last level-up popup (the level counts); rewards granted while the popup fills leave a wrong level on it; under CrossOver a deleted profile stays in the list (IOException).
+  - Open with K1: refilling the open rewards popup says "Map" first. Settle W2 when K1 has it.
+- K1 b8ae11e merged (rewards refills no longer say "Map"); T1 check queued.
+- K1 cd11ea2 merged (`Press.Usable`). The settled owners' screens (trader, payments, trade routes, recipes, service buildings, build stop, glade events) were moved onto it here; not heard in the game yet, K1's queued run and the next smoke test cover it.
+- S2 and X1 key change merged (passed by T1); both settled.

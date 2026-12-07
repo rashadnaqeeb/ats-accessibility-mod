@@ -21,7 +21,6 @@ namespace ATSAccessibility.Tests
             ["scanner.jump.no_return"] = "no jump to return from",
             ["scanner.search.results"] = "search results",
             ["scanner.search.no_match"] = "no match for {query}",
-            ["scanner.custom.none"] = "no custom category {number}",
             ["scanner.sub.all"] = "All",
             ["map.dir.n"] = "n",
             ["map.dir.ne"] = "ne",

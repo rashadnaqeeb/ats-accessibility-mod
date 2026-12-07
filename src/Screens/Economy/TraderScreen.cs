@@ -120,7 +120,7 @@ namespace ATSAccessibility.Screens.Economy {
 				},
 				() => {
 					var live = slot();
-					return live != null && Press.CanPress(live.multiButton);
+					return live == null || Press.Usable(live.multiButton);
 				}, pressWhenDisabled: true);
 			node.OnSecondary = () => {
 				var live = slot();

@@ -24,7 +24,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				Announcements = new List<NodeAnnouncement> {
 					GraphNodes.LabelPart(name),
 					GraphNodes.ValuePart(value, live: false),
-					GraphNodes.DisabledPart(open),
+					GraphNodes.DisabledPart(() => (usable == null || usable()) && Press.Usable(field)),
 				},
 				SearchText = name,
 				StateText = () => _quietFrame == Time.frameCount ? null : value(),
