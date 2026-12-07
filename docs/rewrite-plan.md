@@ -6,10 +6,7 @@ For the orchestrator thread. The target is `rewrite-end-state.md`. Started 2026-
 
 - Orchestrator thread id: 8021474c-a583-421b-b1b7-4d5cdf13b531. It lives in a scratch folder, not in the repo.
 - Environment: Claude only (Codex and others unavailable). Workers run with full access, high effort.
-- Models, the owner's rule: hard work on Fable 5.2 (`claude-fable-5-2`), easy work on Opus 5.5 (`claude-opus-5-5`). Pin with `modelSelection` at launch (instanceId `claudeAgent`).
-  - Opus: T1, F2, M1, L1, D1.
-  - Fable: everything else. A Fable thread hands bulk copying from WOTR to Opus subagents (the Agent tool's `model: opus`).
-  - Later threads that only follow a pattern already proven (S7 is the likely one) may go to Opus; decide then.
+- Models, the owner's rule since 2026-12-07 evening: everything on Opus 5.5 (`claude-opus-5-5`), to save Fable usage. Pin it with `modelSelection` at launch (instanceId `claudeAgent`), for wave 5 and 6 threads too. Subagents as well. The Fable notes further down are history.
 - Beluga project "ATS Accessibility", id `mcp:872a4d89-785b-4c38-9db3-e877539e60bf`, workspaceRoot `/Users/rashadnaqeeb/Documents/access-mods/ats-accessibility-mod`.
 - The orchestrator's worktree for `rewrite`: `/Users/rashadnaqeeb/Documents/access-mods/ats-rewrite`.
 - Workers are top-level threads from `t3_thread_launch` (the owner asked for threads), with `projectId`, and `workspaceStrategy` type `worktree`, `baseRef: rewrite`, `startFromOrigin: false`, `branch: rewrite-<id>`. Not `delegate_task`: its worktree starts from the parent's commit, and this thread has no repo.
