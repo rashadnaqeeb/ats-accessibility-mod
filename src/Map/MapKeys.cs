@@ -34,11 +34,41 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>Register a key that exists only inside modes (Tab to switch between rectangle and
 		/// single marking, say). It outranks every map and menu key on the same chord while a mode is
-		/// active, and goes to <see cref="MapMode.OnKey"/> alone. Modes share these keys: register one
-		/// per meaning ("confirm", "rotate"), not one per mode.</summary>
+		/// active, and goes to <see cref="MapMode.OnKey"/>. Modes share these keys: register one
+		/// per meaning ("confirm", "rotate"), not one per mode.
+		/// <para>A mode key the active mode does not take (OnKey answers false) falls through to
+		/// the map key or menu key on the same chord, so one mode's Tab does not kill Tab in the
+		/// others.</para></summary>
 		public InputAction RegisterModeKey(string key, string labelKey) {
 			if (_modeCategory == null) throw new InvalidOperationException("this map has no modes");
-			return InputManager.Register(key, labelKey, _modeCategory.Value, () => _modes.Offer(key));
+			InputAction action = null;
+			action = InputManager.Register(key, labelKey, _modeCategory.Value, () => {
+				if (!_modes.Offer(key)) PassDown(action);
+			});
+			return action;
+		}
+
+		// Run what the mode key's chord would have done with no mode key on it: the map's key on
+		// that chord, else the menu's. The chord is the binding being pressed, or the first one for
+		// a press that came without a key (the dev server).
+		private void PassDown(InputAction modeAction) {
+			InputBinding pressed = null;
+			foreach (var b in modeAction.Bindings)
+				if (b.Held()) { pressed = b; break; }
+			if (pressed == null && modeAction.Bindings.Count > 0) pressed = modeAction.Bindings[0];
+			if (pressed == null) return;
+			string chord = pressed.Chord;
+			foreach (var category in new[] { _category, InputCategory.UI }) {
+				foreach (var action in InputManager.Actions) {
+					if (action.Category != category) continue;
+					foreach (var b in action.Bindings) {
+						if (b.Chord != chord) continue;
+						if (category == InputCategory.UI && UI.Navigation.DispatchJustPressed(action)) return;
+						action.InvokePerformed();
+						return;
+					}
+				}
+			}
 		}
 	}
 }

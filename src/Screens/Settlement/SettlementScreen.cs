@@ -2,6 +2,7 @@ using ATSAccessibility.Input;
 using ATSAccessibility.Map;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Graph;
+using Eremite;
 using Eremite.Controller;
 using UnityEngine;
 
@@ -21,13 +22,25 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		public override bool IsActive() => SettlementMap.Loaded;
 
-		protected override Transform CameraRig {
+		private static Eremite.View.Cameras.CameraController GameCamera {
 			get {
 				var controller = GameController.Instance;
 				var camera = controller != null ? controller.CameraController : null;
-				return camera != null ? camera.transform : null;
+				return camera != null ? camera : null; // a destroyed camera reads as none
 			}
 		}
+
+		protected override Transform CameraRig => GameCamera?.transform;
+
+		protected override bool CameraTaken {
+			get {
+				var camera = GameCamera;
+				return camera == null || camera.target != null
+					|| MB.InputService.IsWorldDragging(MB.ClientPrefsService.CameraMovementMouseButton.Value);
+			}
+		}
+
+		protected override bool CameraLocked => GameCamera == null || GameCamera.MovementLock.IsLocked();
 
 		// PLACEHOLDER stop, shown only until a real stop is registered: proves Tab into the HUD and
 		// the build menu's way into placement.

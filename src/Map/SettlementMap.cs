@@ -67,37 +67,16 @@ namespace ATSAccessibility.Map {
 
 		// ---- Enter on a tile ----
 
-		private sealed class Handler {
-			public int Order;
-			public Func<TileInfo, bool> Run;
-		}
-
-		private static readonly List<Handler> _activators = new List<Handler>();
+		private static readonly MapActivators<TileInfo> _activators = new MapActivators<TileInfo>();
 
 		/// <summary>Register what Enter does on some kind of tile (a tree starts marking, a lake
 		/// offers its fish). Handlers run in ascending <paramref name="order"/> until one answers
 		/// true. The core's own handler runs last (order 1000) and does what a click on the tile
 		/// does in the game: it picks the object, which opens its panel.</summary>
-		public static void AddActivator(int order, Func<TileInfo, bool> handler) {
-			if (handler == null) throw new ArgumentNullException(nameof(handler));
-			int at = _activators.Count;
-			while (at > 0 && _activators[at - 1].Order > order) at--;
-			_activators.Insert(at, new Handler { Order = order, Run = handler });
-		}
+		public static void AddActivator(int order, Func<TileInfo, bool> handler) => _activators.Add(order, handler);
 
 		/// <summary>Enter on the cursor's tile.</summary>
-		public static void Activate() {
-			var tile = Cursor.Tile;
-			if (tile == null) return;
-			foreach (var handler in _activators.ToArray()) {
-				try {
-					if (handler.Run(tile)) return;
-				} catch (Exception e) {
-					Main.Log?.Error("[map] Enter handler threw: " + e);
-					return;
-				}
-			}
-		}
+		public static void Activate() => _activators.Run(Cursor.Tile);
 
 		// What a left click on the tile does (GameInputService.PickTarget): pick the object when it
 		// lets itself be picked. The object's own Pick opens its panel.
@@ -111,7 +90,8 @@ namespace ATSAccessibility.Map {
 				Speak(Loc.T("map.activate.nothing"));
 				return true;
 			}
-			if (!target.CanBePicked()) {
+			// The game takes no clicks while its input is locked (a tutorial step, a cutscene).
+			if (!target.CanBePicked() || MB.InputService.IsLocked()) {
 				Speak(Loc.T("map.activate.refused"));
 				return true;
 			}

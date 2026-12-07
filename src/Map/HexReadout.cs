@@ -26,8 +26,19 @@ namespace ATSAccessibility.Map {
 		public bool HasModifier => MB.WorldStateService.HasModifier(Position);
 		public bool HasEvent => MB.WorldStateService.HasEvent(Position);
 
-		/// <summary>The seal on this hex or next to it, or null.</summary>
-		public Eremite.Model.WorldSealModel NearbySeal => MB.WorldStateService.GetNearbySeal(Position);
+		/// <summary>The seal on this hex or next to it, or null. The game's own
+		/// <c>GetNearbySeal</c> does the same search but throws when there is none.</summary>
+		public Eremite.Model.WorldSealModel NearbySeal {
+			get {
+				var state = MB.WorldStateService;
+				if (state.HasSeal(Position)) return state.GetSealModel(Position);
+				foreach (var direction in Constants.CubicDirections) {
+					var next = Position + direction;
+					if (state.Fields.ContainsKey(next) && state.HasSeal(next)) return state.GetSealModel(next);
+				}
+				return null;
+			}
+		}
 
 		private HexInfo(Vector3Int position, WorldField field, bool revealed) {
 			Position = position;

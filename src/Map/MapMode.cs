@@ -63,7 +63,8 @@ namespace ATSAccessibility.Map {
 		/// <summary>Start a mode. A mode already active is cancelled first.</summary>
 		public void Enter(MapMode mode) {
 			if (mode == null) throw new ArgumentNullException(nameof(mode));
-			if (Current != null) End(MapModeEnd.Replaced);
+			// A mode whose OnLeave starts another is ended in turn: the new mode is the one asked for.
+			for (int i = 0; Current != null && i < 4; i++) End(MapModeEnd.Replaced);
 			Current = mode;
 			try {
 				mode.OnEnter();

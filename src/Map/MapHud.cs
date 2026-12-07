@@ -17,7 +17,11 @@ namespace ATSAccessibility.Map {
 			public string Key;
 			public int Order;
 			public Action<GraphBuilder> Build;
+			public float BrokenUntil; // a stop whose build threw sits out until then
 		}
+
+		// How long a stop that threw is left out before it is tried again.
+		private const float RetryAfter = 2f;
 
 		private readonly List<Stop> _stops = new List<Stop>();
 
@@ -39,11 +43,22 @@ namespace ATSAccessibility.Map {
 			_stops.Insert(at, new Stop { Key = key, Order = order, Build = build });
 		}
 
-		/// <summary>Declare every stop, in order. Called from the map screen's Build.</summary>
+		/// <summary>Declare every stop, in order. Called from the map screen's Build.
+		///
+		/// A stop whose build throws cannot be cut out of a half-built graph, so that one render is
+		/// lost (the navigator logs it). The stop then sits out for a moment, so the other stops
+		/// keep working, and is tried again.</summary>
 		public void Build(GraphBuilder b) {
+			float now = UnityEngine.Time.unscaledTime;
 			foreach (var s in _stops) {
+				if (now < s.BrokenUntil) continue;
 				b.BeginStop(s.Key);
-				s.Build(b);
+				try {
+					s.Build(b);
+				} catch (Exception e) {
+					s.BrokenUntil = now + RetryAfter;
+					throw new InvalidOperationException("HUD stop '" + s.Key + "' threw; it sits out for a moment", e);
+				}
 			}
 		}
 

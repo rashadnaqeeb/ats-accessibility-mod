@@ -35,6 +35,7 @@ namespace ATSAccessibility.Map {
 		private readonly MapModes _modes;
 
 		private bool _arriving;        // the next focus is the first since the map appeared
+		private int _sayMapAfter = -1; // the frame of a return to the map, whose "Map" is still owed
 		// An Escape that did something here, or was still down when focus came back, is spent: the
 		// game does not get that press, in that frame or while the key stays down.
 		private bool _escapeSpent;
@@ -58,6 +59,14 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>The game's live camera rig for this map, or null.</summary>
 		protected abstract Transform CameraRig { get; }
+
+		/// <summary>True when something else has taken the camera for good (the mouse drags the map,
+		/// the game set a target of its own): the cursor lets go until it next moves.</summary>
+		protected abstract bool CameraTaken { get; }
+
+		/// <summary>True while the game holds its camera still or moves it itself (its zoom to the
+		/// capital): the cursor waits.</summary>
+		protected abstract bool CameraLocked { get; }
 
 		protected abstract CameraFollow Camera { get; }
 
@@ -124,13 +133,26 @@ namespace ATSAccessibility.Map {
 
 		public override void OnFocus() {
 			SpendEscape();
-			Tts.Speak(_arriving ? ArrivalName : ScreenName);
+			// Arriving says which map this is. Coming back from a screen that covered the map says
+			// "Map", but only if the map gets the keyboard: when focus returns to a HUD control, the
+			// navigator reads that control instead. Which of the two is known a frame from now.
+			if (_arriving) Tts.Speak(ArrivalName);
+			else _sayMapAfter = Time.frameCount;
 			_arriving = false;
 		}
 
+		public override void OnUnfocus() => _sayMapAfter = -1;
+
 		public override void OnUpdate() {
+			if (_sayMapAfter >= 0 && Time.frameCount > _sayMapAfter) {
+				_sayMapAfter = -1;
+				if (!Navigation.HasFocus) Tts.Speak(ScreenName);
+			}
 			_modes.Tick();
-			Camera.Tick(CameraRig);
+			if (Camera.Active) {
+				if (CameraTaken) Camera.Stop();
+				else if (!CameraLocked) Camera.Tick(CameraRig);
+			}
 		}
 
 		public override void OnPop() {

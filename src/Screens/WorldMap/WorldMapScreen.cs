@@ -2,6 +2,7 @@ using ATSAccessibility.Input;
 using ATSAccessibility.Map;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Graph;
+using Eremite;
 using Eremite.Controller;
 using UnityEngine;
 
@@ -20,13 +21,20 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		public override bool IsActive() => HexMap.Loaded;
 
-		protected override Transform CameraRig {
+		private static Eremite.View.Cameras.WorldCameraController GameCamera {
 			get {
 				var controller = WorldController.Instance;
 				var camera = controller != null ? controller.CameraController : null;
-				return camera != null ? camera.transform : null;
+				return camera != null ? camera : null; // a destroyed camera reads as none
 			}
 		}
+
+		protected override Transform CameraRig => GameCamera?.transform;
+
+		protected override bool CameraTaken
+			=> GameCamera == null || MB.InputService.IsWorldDragging(MB.ClientPrefsService.CameraMovementMouseButton.Value);
+
+		protected override bool CameraLocked => GameCamera == null || GameCamera.MovementLock.IsLocked();
 
 		// PLACEHOLDER stop, shown only until a real stop is registered: proves Tab into the HUD.
 		protected override void BuildPlaceholder(GraphBuilder b) {

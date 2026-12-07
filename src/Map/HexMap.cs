@@ -46,41 +46,26 @@ namespace ATSAccessibility.Map {
 
 		// ---- Enter on a hex ----
 
-		private sealed class Handler {
-			public int Order;
-			public Func<HexInfo, bool> Run;
-		}
-
-		private static readonly List<Handler> _activators = new List<Handler>();
+		private static readonly MapActivators<HexInfo> _activators = new MapActivators<HexInfo>();
 
 		/// <summary>Register what Enter does on some kind of hex. Handlers run in ascending
 		/// <paramref name="order"/> until one answers true. The core's own runs last (order 1000)
 		/// and does what a click on the hex does in the game.</summary>
-		public static void AddActivator(int order, Func<HexInfo, bool> handler) {
-			if (handler == null) throw new ArgumentNullException(nameof(handler));
-			int at = _activators.Count;
-			while (at > 0 && _activators[at - 1].Order > order) at--;
-			_activators.Insert(at, new Handler { Order = order, Run = handler });
-		}
+		public static void AddActivator(int order, Func<HexInfo, bool> handler) => _activators.Add(order, handler);
 
 		/// <summary>Enter on the cursor's hex.</summary>
-		public static void Activate() {
-			var hex = Cursor.Hex;
-			if (hex == null) return;
-			foreach (var handler in _activators.ToArray()) {
-				try {
-					if (handler.Run(hex)) return;
-				} catch (Exception e) {
-					Main.Log?.Error("[map] Enter handler threw: " + e);
-					return;
-				}
-			}
-		}
+		public static void Activate() => _activators.Run(Cursor.Hex);
 
 		// What a click on the hex does: the pointer raises OnFieldClicked, and the game's WorldMap
 		// decides between the capital, an event, the embark screen and its failed-pick sound. When
 		// it is going to refuse, the reason is spoken along with the game's sound.
 		private static bool ClickField(HexInfo hex) {
+			// The game's pointer takes no clicks while its input is locked: the capital or embark
+			// screen is up, the camera is zooming, the map is being regenerated.
+			if (MB.InputService.IsLocked()) {
+				Tts.Speak(Loc.T("map.hex.refused"), interrupt: true);
+				return true;
+			}
 			bool refused = !hex.Field.IsCapitalField() && !hex.HasEvent && !WorldMB.WorldMapService.CanBePicked(hex.Field);
 			WorldMB.WorldBlackboardService.OnFieldClicked.OnNext(hex.Position);
 			if (refused) Tts.Speak(HexReadout.Describe(hex), interrupt: true);

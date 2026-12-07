@@ -27,7 +27,7 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>The cursor's tile. On first use in a settlement it is the main hearth.</summary>
 		public Vector2Int Position {
-			get { Ensure(); return _position; }
+			get { if (SettlementMap.Loaded) Ensure(); return _position; }
 		}
 
 		/// <summary>The live tile under the cursor, or null with no settlement.</summary>
@@ -44,6 +44,7 @@ namespace ATSAccessibility.Map {
 		/// <summary>The main hearth's tile (its origin corner), the zero point of the spoken
 		/// coordinates. The middle of the map when the settlement has no hearth.</summary>
 		public static Vector2Int Home() {
+			if (!SettlementMap.Loaded) return default(Vector2Int);
 			// Not GetMainHearth: it throws on a map with no hearth yet.
 			foreach (var hearth in GameMB.BuildingsService.Hearths.Values)
 				if (hearth != null) return hearth.Field;
@@ -53,12 +54,13 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>The coordinates of a tile as spoken: relative to the main hearth, x then y.</summary>
 		public string CoordinatesOf(Vector2Int position) {
+			if (!SettlementMap.Loaded) return null;
 			var home = Home();
 			return Loc.T("map.cursor.coordinates", new { x = position.x - home.x, y = position.y - home.y });
 		}
 
 		/// <summary>The cursor's tile as spoken on a move: the readout with every piece.</summary>
-		public string Describe() => TileReadout.Describe(Position);
+		public string Describe() => SettlementMap.Loaded ? TileReadout.Describe(Position) : null;
 
 		/// <summary>Speak the cursor's tile.</summary>
 		public void Announce() => Speak(Describe());
@@ -117,6 +119,10 @@ namespace ATSAccessibility.Map {
 			Ensure();
 			bool moved = position != _position;
 			_position = position;
+			// The game's own camera target (set by its "show on map" controls) would pull the camera
+			// back every frame. Moving the cursor drops it, as a camera key does.
+			var controller = GameController.Instance;
+			if (controller != null && controller.CameraController != null) controller.CameraController.target = null;
 			SettlementMap.Camera.GoTo(position.ToWorldCenter());
 			if (!moved) return;
 			var listeners = Moved;

@@ -10,7 +10,7 @@ The two map screens and the seams other threads build on. Code: `src/Map/`, `src
 
 ## Who gets a key
 
-- A panel, popup or details reader covers the map: the map's keys are all off.
+- A mod screen (a panel, popup or details reader) covers the map, or a popup of the game's is open: the map's keys are all off.
 - The HUD is focused: the menu keys only. No map key works there.
 - The map has the keyboard: the map's keys first (`InputCategory.Settlement` or `WorldMap`), then the menu keys they do not use.
 - A mode is active on the settlement map: the mode keys (`InputCategory.Placement`) first, then the same.
@@ -33,6 +33,7 @@ For S3 (settlement) and W1 (world map).
 - The callback gets a `GraphBuilder` already inside its own `BeginStop(key)`. Declare the controls fresh from the live game on every call, as in any screen's `Build`. Close every context and row you open.
 - A stop that declares nothing this render is absent from the Tab order.
 - The placeholder stop disappears as soon as one real stop is registered.
+- A stop whose build throws loses one render and then sits out for two seconds, so the other stops keep working. It is logged.
 - Type-ahead is on in the HUD. Letters are map keys only while the map has the keyboard.
 - To send the player back to the map from a stop: `Navigation.Blur()`.
 - A window opened from a stop: give its screen `IsPlayerWindow => true` and closing it lands on the map, not on the stop.
@@ -77,9 +78,9 @@ For S2: placement, moving, roads, tree marking.
 - A mode is a class derived from `MapMode`. Start it with `SettlementMap.Modes.Enter(mode)`. One mode is active at a time; starting another ends the first.
 - `OnEnter`: arm the game and say what started. `OnLeave(end)`: undo it. `end` is Finished (the mode called `Modes.Leave(this)`), Cancelled (Escape), Replaced (another mode started) or Dropped (the game, a failure, or the map going away). Speech in `OnLeave` may interrupt for every case but Dropped.
 - Keys: every map key is offered to the mode's `OnKey(actionKey)` before the map handles it. Return true to take it. So a mode can leave the arrows to the cursor and listen to `Cursor.Moved`, or take `SettlementMap.Actions.Up` and the rest over.
-- Keys that exist only in modes: `SettlementMap.Keys.RegisterModeKey("settlement.mode.rotate", labelKey).AddBinding(Key.R)`. They are live only while a mode is active, they outrank map and menu keys on the same chord (so a mode can own Tab), and they go to `OnKey` only. Modes share them: register one per meaning, not one per mode.
+- Keys that exist only in modes: `SettlementMap.Keys.RegisterModeKey("settlement.mode.rotate", labelKey).AddBinding(Key.R)`. They are live only while a mode is active and outrank map and menu keys on the same chord, so a mode can own Tab. Modes share them: register one per meaning, not one per mode. A mode key the active mode does not take (`OnKey` returns false) falls through to the map or menu key on that chord.
 - Escape goes to `OnCancel()`. Return true to stay in the mode; otherwise the mode ends as Cancelled.
-- `StillValid` is polled every frame. Return false when the game has dropped the state the mode stands for.
+- `StillValid` is polled every frame while the map screen is the focused screen. Return false when the game has dropped the state the mode stands for. Under a popup it is not polled: check the game's state again in `OnKey` if it matters.
 - `Tick()` runs every frame while the map screen is the focused screen.
 - While a mode is active the player can still Tab into the HUD. The mode stays active and gets no keys there.
 
@@ -95,4 +96,6 @@ For S2: placement, moving, roads, tree marking.
 
 ## Camera
 
-- The cursor moves the camera itself, a little each frame (`CameraFollow`). Nothing is patched. The glide runs only while the map screen is the focused screen.
+- The cursor moves the camera itself, a little each frame, and holds it on the cursor's place (`CameraFollow`). Nothing is patched. It runs only while the map screen is the focused screen.
+- The hold lets go when the mouse drags the map or the game sets a camera target of its own, and waits while the game has the camera locked. Moving the cursor clears the game's camera target.
+- A cursor's `Position`, `Describe` and the readouts answer a default or null with no map loaded. They do not throw.

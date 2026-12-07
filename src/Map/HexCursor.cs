@@ -30,7 +30,7 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>The cursor's hex. On first use on a world map it is the capital.</summary>
 		public Vector3Int Position {
-			get { Ensure(); return _position; }
+			get { if (HexMap.Loaded) Ensure(); return _position; }
 		}
 
 		/// <summary>The live hex under the cursor, or null off the world map.</summary>
@@ -43,7 +43,8 @@ namespace ATSAccessibility.Map {
 			_position = Vector3Int.zero;
 		}
 
-		public string Describe() => HexReadout.Describe(Position);
+		/// <summary>The cursor's hex as spoken on a move. Null off the world map.</summary>
+		public string Describe() => HexMap.Loaded ? HexReadout.Describe(Position) : null;
 
 		/// <summary>Speak the cursor's hex.</summary>
 		public void Announce() => Speak(Describe());
@@ -84,8 +85,9 @@ namespace ATSAccessibility.Map {
 			Ensure();
 			bool moved = position != _position;
 			_position = position;
-			var field = WorldMB.WorldMapService.GetField(position);
-			if (field != null) HexMap.Camera.GoTo(field.transform.position);
+			// Not GetField: it throws for a hex the state has and the map has not built yet.
+			if (WorldMB.WorldMapService.FieldsMap.TryGetValue(position, out var field) && field != null)
+				HexMap.Camera.GoTo(field.transform.position);
 			if (!moved) return;
 			var listeners = Moved;
 			if (listeners == null) return;
