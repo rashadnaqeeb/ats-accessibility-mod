@@ -29,6 +29,13 @@ namespace ATSAccessibility.Screens.Guidance {
 		private static bool _buttonSeen, _answered;
 		// The page the player stepped away from with Escape, leaving the bubble waiting.
 		private static string _left;
+		// The bubble object the page was spoken from: the bubble leaves the game's registry while
+		// its canvas is off (inside the Smoldering City) and comes back as the same object, while
+		// a new scene brings another one, whose first page is new even when its words are not.
+		private static TutorialTooltip _spokenBy;
+		// When the player last answered a bubble (unscaled seconds): its button was pressed, or the
+		// bubble closed after showing it.
+		private static float _answeredAt = float.MinValue;
 		// The tutorial's phase as last seen, and when it changed and when a popup was last up
 		// (unscaled seconds).
 		private static TutorialPhase _phase;
@@ -92,6 +99,9 @@ namespace ATSAccessibility.Screens.Guidance {
 		/// it between one text and the next. Never longer than the text's own delay and a
 		/// margin.</summary>
 		public static bool Upcoming(TutorialTooltip tip) {
+			// The press is answered: the game moves on a frame or more later, when its tutorial
+			// controller notices, so the gap is covered until then.
+			if (Time.unscaledTime - _answeredAt < AnswerGrace) return true;
 			var next = StepFor(_phase);
 			if (next == null || !next.buttonEnabled) return false;
 			if (tip != null && tip.isShown && ReferenceEquals(tip.trigger, next)) return false; // it is here
@@ -100,6 +110,9 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		// The bubble's own fade and start-up after its delay.
 		private const float ArrivalMargin = 2f;
+
+		// How long after an answer the game may take to move to its next phase.
+		private const float AnswerGrace = 1f;
 
 		// The text the game shows on a phase: the trigger of a TutorialText in the scene.
 		private static TutorialTextTrigger StepFor(TutorialPhase phase) {
@@ -180,7 +193,13 @@ namespace ATSAccessibility.Screens.Guidance {
 			if (PopupScreens.Shown.Count > 0) _popupAt = now;
 
 			var tip = Tip;
-			if (tip == null || !tip.isShown) {
+			// Out of the registry for a moment (its canvas is off): nothing has changed yet.
+			if (tip == null) return;
+			if (!tip.isShown) {
+				if (_spoken != null && _buttonSeen && !_answered) {
+					_answered = true;
+					_answeredAt = now;
+				}
 				_spoken = null;
 				_left = null;
 				return;
@@ -189,12 +208,16 @@ namespace ATSAccessibility.Screens.Guidance {
 			// City): it has been read, and is not read again on the way back.
 			if (!Shown(tip)) return;
 			string text = Text(tip);
-			if (text == _spoken) {
+			if (text == _spoken && ReferenceEquals(tip, _spokenBy)) {
 				if (ButtonUp(tip)) _buttonSeen = true;
-				else if (_buttonSeen) _answered = true;
+				else if (_buttonSeen && !_answered) {
+					_answered = true;
+					_answeredAt = now;
+				}
 				return;
 			}
 			_spoken = text;
+			_spokenBy = tip;
 			_buttonSeen = false;
 			_answered = false;
 			_left = null;
