@@ -63,8 +63,10 @@ namespace ATSAccessibility.Map.Tools {
 			if (!SettlementMap.Loaded) {
 				_panel = null;
 				_refused = false;
+				_removing = null;
 				return;
 			}
+			WatchRemoval();
 			var current = SettlementMap.Modes.Current as GameMode;
 			// The pointer is the cursor only for as long as a mode of ours drives the game.
 			if (current == null && GamePointer.Held) GamePointer.Release();
@@ -91,6 +93,41 @@ namespace ATSAccessibility.Map.Tools {
 		public static void Dispose() {
 			_panel = null;
 			_refused = false;
+			_removing = null;
+		}
+
+		// ---- a removal the game is asking about ----
+
+		// The thing Shift+Space asked the game to remove, until the game has removed it or the
+		// player has said no in the game's popup. Only to say "removed" when it goes.
+		private static UnityEngine.Object _removing;
+		private static Vector2Int _removingAt;
+		private static string _removingName;
+		private static bool _removingAsked;   // the game's popup has been seen
+		private static int _removingFrame;
+
+		private static void Removing(UnityEngine.Object thing, Vector2Int tile, string name) {
+			_removing = thing;
+			_removingAt = tile;
+			_removingName = name;
+			_removingAsked = false;
+			_removingFrame = Time.frameCount;
+			WatchRemoval(); // a building that needs no confirmation is gone already
+		}
+
+		private static void WatchRemoval() {
+			if (ReferenceEquals(_removing, null)) return;
+			var there = TileInfo.At(_removingAt);
+			bool gone = _removing == null || there == null || !ReferenceEquals(there.Object, _removing);
+			if (gone) {
+				_removing = null;
+				// The answer to the player's Shift+Space, or to their Yes in the game's popup.
+				MapToolsRegistration.Say(Loc.T("maptools.destroy.removed", new { name = _removingName }));
+			} else if (Eremite.MB.PopupsService.AnyPopupActive()) {
+				_removingAsked = true;
+			} else if (_removingAsked || Time.frameCount > _removingFrame + 30) {
+				_removing = null; // the player said no, or the game refused
+			}
 		}
 
 		// ---- starting a placement ----
@@ -247,22 +284,34 @@ namespace ATSAccessibility.Map.Tools {
 			switch (tile.Object) {
 				case Building building: {
 					name = building.DisplayName;
-					// What a click needs before the removal tool acts on it (GameInputService.PickTarget).
-					if (!building.CanBePicked()) { UI.Controls.ControlNodes.Refuse(); return; }
+					// What the game asks of a click with its removal tool, which works in its
+					// demolish mode: Building.CanBePicked's own test (no tree-marking tool, no
+					// tutorial). Not CanBePicked itself: roads and fields answer no outside that mode.
+					if (GameMB.ModeService.HarvestMode.Value || Eremite.MB.TutorialService.IsActive()) {
+						UI.Controls.ControlNodes.Refuse();
+						return;
+					}
 					if (!building.CanBeDestroyed()) MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name }));
 					// The key is Shift+Space, and the game skips its "Are you sure?" popup while its
 					// "more" modifier (Shift) is held: the question is asked whatever the key.
 					// DestroyBuilding plays the failed sound itself when it refuses.
 					if (!HeldModifiers.WithoutMore(building.DestroyBuilding)) { UI.Controls.ControlNodes.Refuse(); return; }
-					// A building that needs no confirmation is gone already: say so. Otherwise the
-					// game's popup is up and speaks for itself.
-					if (building.IsRemoved.Value) MapToolsRegistration.Say(Loc.T("maptools.destroy.removed", new { name }));
+					Removing(building, tile.Position, name);
 					break;
 				}
 				// The nodes' own tests for a click (their ShouldIgnoreClick and ShouldDepleteOnPick).
-				case ResourceDeposit deposit when deposit.State.isAvailable && !deposit.ShouldIgnoreClick(): deposit.RemoveManually(); break;
-				case Lake lake when lake.State.isAvailable && !lake.ShouldIgnoreClick(): lake.RemoveManually(); break;
-				case Spring spring when spring.State.isAvailable && !spring.ShouldIgnoreClick(): spring.RemoveManually(); break;
+				case ResourceDeposit deposit when deposit.State.isAvailable && !deposit.ShouldIgnoreClick():
+					deposit.RemoveManually();
+					Removing(deposit, tile.Position, name);
+					break;
+				case Lake lake when lake.State.isAvailable && !lake.ShouldIgnoreClick():
+					lake.RemoveManually();
+					Removing(lake, tile.Position, name);
+					break;
+				case Spring spring when spring.State.isAvailable && !spring.ShouldIgnoreClick():
+					spring.RemoveManually();
+					Removing(spring, tile.Position, name);
+					break;
 				case NaturalResource _: MapToolsRegistration.Say(Loc.T("maptools.destroy.trees")); break;
 				default:
 					MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name }));
