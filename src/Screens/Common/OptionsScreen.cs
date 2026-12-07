@@ -68,7 +68,7 @@ namespace ATSAccessibility.Screens.Common {
 				// A building shortcut: which building, and beside it (Right) the key that places it.
 				.On<BuildingKeyBindingSlot>(slot => {
 					object args = new { name = service.GetShortcutLabel(slot.action), number = slot.index + 1 };
-					b.StartRow();
+					b.StartRow("shortcuts"); // one key for all these rows: Up and Down keep the column
 					b.Dropdown(slot.dropdown, () => Loc.T("common.options.shortcut.building", args));
 					b.Button(slot.button, () => Loc.T("common.options.shortcut.key", args)).WithValue(() => slot.currentKeyText.text);
 					b.EndRow();
@@ -92,9 +92,8 @@ namespace ATSAccessibility.Screens.Common {
 		private static void Gender(GraphBuilder b, GenderPickSlot slot) {
 			if (!GraphBuilderControls.Shown(slot)) return;
 			int gender = slot.gender;
-			b.Add(slot.button, () => ControlNodes.Tab(slot.button,
-				() => MB.MetaStateService.Narration.handType == gender,
-				() => ControlLabels.Of(slot.button) ?? Loc.T("common.options.gender", new { number = gender + 1 })));
+			b.Choice(slot.button, () => MB.MetaStateService.Narration.handType == gender,
+				() => ControlLabels.Of(slot.button) ?? Loc.T("common.options.gender", new { number = gender + 1 }));
 		}
 	}
 

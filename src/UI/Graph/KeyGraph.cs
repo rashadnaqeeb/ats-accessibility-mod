@@ -82,8 +82,15 @@ namespace ATSAccessibility.UI.Graph
 
             if (old != null)
             {
+                // The same control exactly: same key and same backing object. Checked first, because
+                // several nodes may share one backing object (a recipe's header, priority and limit
+                // lines all made from the recipe): the first of them must not capture the others.
+                GraphNode exact;
+                if (old.Reference != null && render.Nodes.TryGetValue(old, out exact) && exact.Id.ReferenceMatches(old.Reference))
+                    resolved = exact.Id;
+
                 // Tier 1: the same backing object, even if its structural key changed (it moved).
-                if (old.Reference != null)
+                if (resolved == null && old.Reference != null)
                 {
                     foreach (var kv in render.Nodes)
                         if (kv.Value.Id.ReferenceMatches(old.Reference)) { resolved = kv.Value.Id; break; }
