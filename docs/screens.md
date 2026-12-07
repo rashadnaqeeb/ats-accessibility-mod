@@ -85,7 +85,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 - `b.PushContext(label, Loc.T("common.role.list"))` ... `b.PopContext()`: names a block. The name is spoken once, when focus enters it.
 - `b.StartRow()` ... `b.EndRow()`: controls side by side, moved through with Left and Right.
 - `b.SetStart(id)`: where focus lands first (for example the picked tab).
-- `b.BeginGroup(id, GraphNodes.Group(label))` ... `b.EndGroup()`: a tree section that Right expands and Left collapses.
+- `b.BeginGroup(id, GraphNodes.Group(label))` ... `b.EndGroup()`: a tree section that Right expands and Left collapses. Enter does both too, unless the header has an activation of its own (a recipe line that Enter switches on and off).
 - Tables: `GraphSheet` (see its class comment). Use it when rows have columns the player reads and compares. Never for values the player changes: see "Values the player changes".
 
 ### One control, one line
@@ -101,6 +101,7 @@ Each of these skips a control that is null or that the game is not showing (inac
 - `b.Dropdown(dropdown)`: Enter opens the options as a list starting on the current one.
 - `b.TextField(inputField)`: Enter starts typing in the game's own field (see "Typing").
 - `b.Tab(tabsButton)`, `b.Tab(animatedTab, panel)`, `b.Tab(button, () => picked)`: tabs and category buttons.
+- `b.Choice(button, () => picked)`: one of several exclusive buttons (a camp's cutting modes, an upgrade's perks). It says "selected" while picked.
 - `b.Text(tmpText)`: a line of the game's text. Skipped while hidden or empty.
 - `b.Line("key", () => text)`: a line you compose from the game's models and your strings.
 
@@ -112,6 +113,7 @@ Adjusting a node, chained after any of the above:
 - `.WithDetails(Details.Of(model))`: what Space reads (see "Details"). Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
 - `.WithRightClick(control)`, `.WithModifiedClick(control, ClickModifier.More)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
+- A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
 A node that is not over one control: build it with `GraphNodes` (`Button`, `Toggle`, `ChoiceOption`, `Text`, `Heading`) and add it with `b.AddItem(id, node)`. Its actions must still press game controls (`Press.Left`, `Set`).
 
@@ -144,6 +146,7 @@ foreach (var slot in panel.recipeSlots) {
 - The one-line methods give each node the identity of its control: focus follows the control object.
 - For `b.AddItem`, use `ControlId.Referenced(gameObjectOrModel, "area:kind:" + stableKey)` when a game object stands behind the node, and `ControlId.Structural("area:name")` when none does.
 - Never key by list position when rows can come and go: the next row would silently take over the focus. Key by the row's object.
+- Several nodes may share one game object as their reference (a recipe's header, priority and limit lines), as long as their keys differ: focus stays on the line it was on, and follows the object if all of them move.
 
 ### Reading a part of a view
 
@@ -161,7 +164,7 @@ Reader(b, popup)                       // in a PopupScreen; or new ViewReader(b)
 - `At(object, () => ...)` does the same for one particular object (a row you want as one line).
 - It never reads inside a control: a button is its name and nothing more. A button that holds more than a name (a slot that is itself a button, with a price and a state inside) needs an `On<T>` handler or its own line.
 - It reads only the object you hand it. Do not point it at a canvas or a HUD.
-- It leaves out: hidden and transparent objects, switched-off canvases, progress bars, scrollbars, and buttons nothing names.
+- It leaves out: hidden and transparent objects, switched-off canvases, scrollbars, and buttons nothing names. A progress bar is not a control; the text it carries is read as a line.
 
 ## Pressing and setting
 
@@ -192,11 +195,11 @@ The game's click handlers ask its input service, at the moment of the click, whe
 
 The game has small widgets that pop up under the mouse and take it over. They are covered already, in `src/Screens/Common/PickerScreens.cs`, whoever opens them. Your screen only presses the slot that opens one; the widget's screen takes the focus and gives it back when the widget closes. Do not declare their content in your screen.
 
-- The ring of alternative goods (`GoodsMenu`: a glade event's or the poro's requirement that takes one of several goods). Each good reads its name and the amount in storage. Enter picks it. The game has nothing to click here: it marks the good under the mouse and watches the raw mouse button. So the mod sends the slot the pointer through the event system, which marks it, and then runs the ring's own click handler, which takes the marked good, refuses a locked one with the game's failed sound, and closes the ring. This is the one place the mod calls a view's handler instead of pressing a control.
+- The ring of alternative goods (`GoodsMenu`: a glade event's or the poro's requirement that takes one of several goods). Each good reads its name, the amount needed and the amount in storage ("Stone 20, 36 in storage"). Enter picks it. The game has nothing to click here: it marks the good under the mouse and watches the raw mouse button. So the mod sends the slot the pointer through the event system, which marks it, and then runs the ring's own click handler, which takes the marked good, refuses a locked one with the game's failed sound, and closes the ring. This is the one place the mod calls a view's handler instead of pressing a control.
 - The ring of alternative ingredients (`IngredientsMenu`, from a recipe's ingredient slot). Each ingredient is a switch: Enter allows or forbids it. Right or Backspace is the game's Shift and click, which moves its priority one step round 0 to 3; Left goes the other way (three such clicks).
 - Every ring built on `RadialMenu`: a worker slot's species (`RacesMenu`, with "Remove worker"), the cornerstone forge's hook, effect and picture rings, a port's building category. One screen serves them all. The picked choice says "selected"; a species reads its name and how many are free.
-- The trade amount picker (`GoodSlider`). Title: the good. "Amount, 5 of 20": Left and Right change it by one, with Shift by a tenth. Then a field to type an amount, the game's own step buttons, Auto, Confirm, Cancel. Escape is Cancel.
-- The storage good editor (`SimpleStorageGoodSlotTooltip`, a right click on a good in the main storage): limit on or off, the limit amount, tracked on or off.
+- The trade amount picker (`GoodSlider`, a child of the trader's window, not in the tooltips service). Title: the good. "Amount, 5 of 20": Left and Right change it by one, with Shift by a tenth. Then a field to type an amount, the game's own step buttons, Auto, Confirm, Cancel. Escape is Cancel.
+- The storage good editor (`SimpleStorageGoodSlotTooltip`, a right click on a good in the main storage's grid view): the amount to keep back as a switch and a number, and tracked on or off, under the game's own labels.
 - The build menu's list of buildings (`BuildingsSmallListTooltip`). Title: the category. Enter on a building is the left click (the game starts placing it and closes the list, and the keyboard goes to the map), Backspace the right click, Space its details.
 
 For another widget of this kind (a `Tooltip` subclass the game keeps in its tooltips service), derive from `TooltipScreen<T>`: it finds the instance and is active while the object is on. Tell K1 so it can live with the others.

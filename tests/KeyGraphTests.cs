@@ -28,6 +28,104 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void NodesSharingOneReferenceKeepTheirOwnFocus()
+        {
+            // A recipe's header, priority and limit lines are all made from the recipe object.
+            var recipe = new object();
+            var state = new GraphState();
+            var g = new KeyGraph(() =>
+            {
+                var b = new GraphBuilder();
+                b.AddItem(ControlId.Referenced(recipe, "recipe:header"), Vt("Planks"));
+                b.AddItem(ControlId.Referenced(recipe, "recipe:priority"), Vt("Priority"));
+                b.AddItem(ControlId.Referenced(recipe, "recipe:limit"), Vt("Limit"));
+                return b.Build();
+            }, state);
+            g.Rerender();
+            Assert.True(g.Focus(ControlId.Structural("recipe:limit")));
+            g.Rerender();
+            g.Rerender();
+            Assert.Equal(ControlId.Structural("recipe:limit"), state.CurKey);
+        }
+
+        [Fact]
+        public void AReferenceStillFollowsAnObjectWhoseKeyChanged()
+        {
+            var row = new object();
+            string key = "row:1";
+            var state = new GraphState();
+            var g = new KeyGraph(() =>
+            {
+                var b = new GraphBuilder();
+                b.AddItem(Id("first"), Vt("First"));
+                b.AddItem(ControlId.Referenced(row, key), Vt("Row"));
+                return b.Build();
+            }, state);
+            g.Rerender();
+            Assert.True(g.Focus(ControlId.Structural("row:1")));
+            key = "row:7"; // the row moved
+            g.Rerender();
+            Assert.Equal(ControlId.Structural("row:7"), state.CurKey);
+        }
+
+        private static KeyGraph Tree(GraphState state, System.Action activate = null, bool children = true)
+        {
+            return new KeyGraph(() =>
+            {
+                var b = new GraphBuilder(state.Expanded);
+                var header = Vt("Recipes");
+                if (activate != null) header.OnActivate = activate;
+                b.BeginGroup(Id("group"), header);
+                if (children) b.AddItem(Id("child"), Vt("Planks"));
+                b.EndGroup();
+                b.AddItem(Id("after"), Vt("After"));
+                return b.Build();
+            }, state);
+        }
+
+        [Fact]
+        public void EnterExpandsAndCollapsesAGroup()
+        {
+            var state = new GraphState();
+            var g = Tree(state);
+            g.Rerender();
+            Assert.Equal(KeyGraph.TreeMove.Expanded, g.ToggleExpanded().Kind);
+            Assert.Equal(Id("group"), state.CurKey); // focus stays on the header
+            Assert.True(g.Current.Nodes.ContainsKey(Id("child")));
+            Assert.Equal(KeyGraph.TreeMove.Collapsed, g.ToggleExpanded().Kind);
+            Assert.False(g.Current.Nodes.ContainsKey(Id("child")));
+        }
+
+        [Fact]
+        public void EnterLeavesAGroupWithItsOwnActivationAlone()
+        {
+            var state = new GraphState();
+            var g = Tree(state, activate: () => { });
+            g.Rerender();
+            Assert.Equal(KeyGraph.TreeMove.None, g.ToggleExpanded().Kind);
+            Assert.False(g.Current.Nodes.ContainsKey(Id("child")));
+        }
+
+        [Fact]
+        public void EnterOnAnEmptyGroupDoesNotLeaveItExpanded()
+        {
+            var state = new GraphState();
+            var g = Tree(state, children: false);
+            g.Rerender();
+            Assert.Equal(KeyGraph.TreeMove.EmptyGroup, g.ToggleExpanded().Kind);
+            Assert.False(g.CurrentNode.Expanded);
+        }
+
+        [Fact]
+        public void EnterOnAPlainNodeIsNotATreeMove()
+        {
+            var state = new GraphState();
+            var g = Menu(state, "a", "b");
+            g.Rerender();
+            Assert.Equal(KeyGraph.TreeMove.None, g.ToggleExpanded().Kind);
+        }
+
+        [Fact]
         public void MoveStepsAndStopsAtEdges()
         {
             var state = new GraphState();

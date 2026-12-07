@@ -63,6 +63,17 @@ namespace ATSAccessibility.UI.Controls {
 			return null;
 		}
 
+		/// <summary>The label of a row that holds several controls: the first shown text directly
+		/// under the control's parent row that is not part of any control. For a screen to name
+		/// each control of such a row itself (<see cref="Beside"/> gives up on a row of several).</summary>
+		public static string RowLabel(Component control) {
+			if (control == null || control.transform.parent == null) return null;
+			Transform row = control.transform.parent;
+			foreach (var text in row.GetComponentsInChildren<TMP_Text>(false))
+				if (Shown(text) && text.GetComponentInParent<Selectable>() == null) return text.text;
+			return null;
+		}
+
 		/// <summary>The name the control's tooltip gives it (or the name of the thing its slot
 		/// holds), read at rest without showing the tooltip. Null when it has none.</summary>
 		public static string TooltipName(Component control) {

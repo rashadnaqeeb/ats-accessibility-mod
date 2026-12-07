@@ -18,6 +18,7 @@ namespace ATSAccessibility {
 			{ "coats_pl", "Płaszcze" },
 			{ "wood_ru", "Древесина" },
 			{ "coats_zh", "外衣" },
+			{ "[packs] pack of trade goods", "Pack of Trade Goods" },
 		};
 
 		static partial void ResolveIcon(string name, ref string spoken) {
@@ -90,6 +91,10 @@ namespace ATSAccessibility.Tests {
 		[InlineData("Bedürfnis nach <sprite name=\"coats_de\"> Mänteln", "Bedürfnis nach Mänteln")]
 		[InlineData("<sprite name=\"coats_pl\"> Płaszczy", "Płaszczy")]
 		[InlineData("больше <sprite name=\"wood_ru\"> древесины", "больше древесины")]
+		// Each word of the name in another form: a plural inside the name.
+		[InlineData("<sprite name=\"[packs] pack of trade goods\"> Packs of trade goods are worth 25% more.", "Packs of trade goods are worth 25% more.")]
+		[InlineData("3 <sprite name=\"[packs] pack of trade goods\"> for a pack", "3 Pack of Trade Goods for a pack")]
+		[InlineData("<sprite name=\"[mat raw] wood\"> Woods", "Woods")]
 		// A script without spaces: the name runs into the next word.
 		[InlineData("<sprite name=\"coats_zh\">外衣需求得到满足", "外衣需求得到满足")]
 		[InlineData("5 <sprite name=\"coats_zh\">", "5 外衣")]

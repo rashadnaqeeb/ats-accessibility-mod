@@ -82,8 +82,15 @@ namespace ATSAccessibility.UI.Graph
 
             if (old != null)
             {
+                // The same control exactly: same key and same backing object. Checked first, because
+                // several nodes may share one backing object (a recipe's header, priority and limit
+                // lines all made from the recipe): the first of them must not capture the others.
+                GraphNode exact;
+                if (old.Reference != null && render.Nodes.TryGetValue(old, out exact) && exact.Id.ReferenceMatches(old.Reference))
+                    resolved = exact.Id;
+
                 // Tier 1: the same backing object, even if its structural key changed (it moved).
-                if (old.Reference != null)
+                if (resolved == null && old.Reference != null)
                 {
                     foreach (var kv in render.Nodes)
                         if (kv.Value.Id.ReferenceMatches(old.Reference)) { resolved = kv.Value.Id; break; }
@@ -548,6 +555,41 @@ namespace ATSAccessibility.UI.Graph
 
         /// <summary>Left on an expanded group: collapse. Left elsewhere in a tree: ascend to the nearest
         /// focusable ancestor. Assumes a current render.</summary>
+        /// <summary>Enter on a group that has no activation of its own: expand it when collapsed,
+        /// collapse it when expanded. Focus stays on the header. <see cref="TreeMove.None"/> when the
+        /// focused node is not such a group (it is not expandable, or Enter already means something
+        /// on it).</summary>
+        public TreeResult ToggleExpanded()
+        {
+            var result = new TreeResult { Kind = TreeMove.None };
+            if (!Rerender()) return result;
+            var node = CurrentNode;
+            if (node == null || !node.Expandable || node.Vtable.OnActivate != null) return result;
+
+            if (node.Expanded)
+            {
+                SetExpanded(node, false);
+                Rerender();
+                result.Kind = TreeMove.Collapsed;
+                return result;
+            }
+
+            SetExpanded(node, true);
+            if (!Rerender()) return result;
+            var header = _current.NodeAt(node.Id);
+            if (header == null) return result;
+            if (FirstChildOf(header) == null)
+            {
+                // Nothing inside: do not leave a silent empty-expanded node.
+                SetExpanded(header, false);
+                Rerender();
+                result.Kind = TreeMove.EmptyGroup;
+                return result;
+            }
+            result.Kind = TreeMove.Expanded;
+            return result;
+        }
+
         public TreeResult TreeLeft()
         {
             var result = new TreeResult { Kind = TreeMove.None };
