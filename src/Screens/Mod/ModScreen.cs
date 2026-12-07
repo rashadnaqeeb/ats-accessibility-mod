@@ -18,7 +18,7 @@ namespace ATSAccessibility.Screens.Mod {
 		protected virtual void Close() => ParentScreen?.RemoveChild(this);
 
 		public override void OnFocus() {
-			if (ScreenManager.ReturningFromChild || string.IsNullOrEmpty(ScreenName)) return;
+			if (ScreenManager.ReturningFromChild || ScreenManager.Regained || string.IsNullOrEmpty(ScreenName)) return;
 			Tts.Speak(ScreenName, interrupt: true);
 		}
 	}

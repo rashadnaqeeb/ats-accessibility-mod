@@ -111,6 +111,7 @@ namespace ATSAccessibility.Screens.Mod {
 				return;
 			}
 			KeyRebinding.Apply(_setting, key, _add);
+			TypedText.Take(); // the letter just bound must not start a search in the list
 			Close(); // back on the row, which reads the action with its new keys
 		}
 
