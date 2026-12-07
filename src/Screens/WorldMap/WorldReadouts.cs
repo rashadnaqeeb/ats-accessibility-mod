@@ -1,0 +1,105 @@
+using System.Collections.Generic;
+using ATSAccessibility.Map;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Tooltips;
+using Eremite;
+using Eremite.Model;
+using Eremite.WorldMap.UI;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.WorldMap {
+	/// <summary>
+	/// The world map's numbers as spoken lines: the cycle, the citadel level, the citadel
+	/// resources, the seals, and whether the cursor's hex can be embarked on. The HUD stops and
+	/// the one-key readouts both speak these, so a number has one wording wherever it is heard.
+	/// Every value is read from the game when the line is asked for.
+	/// </summary>
+	internal static class WorldReadouts {
+		// ---- the cycle ----
+
+		/// <summary>"Year 2, 3 years left in cycle, 1 of 2 games won". When the years are used
+		/// up the middle part is the blightstorm.</summary>
+		public static string Cycle() {
+			var calendar = WorldMB.WorldCalendarService;
+			var cycle = MB.WorldStateService.Cycle;
+			int left = calendar.YearsInCycle - calendar.Year;
+			string status = calendar.IsStormAboutToCome() || left <= 0
+				? Loc.T("worldmap.cycle.storm")
+				: Loc.T(left == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = left });
+			return Loc.T("worldmap.cycle.summary", new {
+				year = calendar.Year,
+				status,
+				won = cycle.gamesWonInCycle,
+				played = cycle.gamesPlayedInCycle,
+			});
+		}
+
+		// ---- the citadel level ----
+
+		/// <summary>"Level 5, 120 experience to next level".</summary>
+		public static string Level() {
+			var level = MB.MetaStateService.Level;
+			return Loc.T("worldmap.level.summary", new { level = level.level, left = Mathf.Max(0, level.targetExp - level.exp) });
+		}
+
+		// ---- citadel resources ----
+
+		/// <summary>Every citadel resource the player holds, "12 Food Stockpiles" each, as the
+		/// currencies bar counts them.</summary>
+		public static IEnumerable<string> Currencies() {
+			bool any = false;
+			foreach (MetaCurrencyModel model in MB.Settings.metaCurrencies) {
+				int amount = MB.MetaEconomyService.GetAmount(model);
+				if (amount <= 0) continue;
+				any = true;
+				yield return GameData.Amount(amount, model.DisplayName);
+			}
+			if (!any) yield return Loc.T("worldmap.currencies.none");
+		}
+
+		// ---- seals ----
+
+		/// <summary>"Seal fragments: 3".</summary>
+		public static string Fragments() => Fragments(MB.WorldStateService.Cycle.sealFragments.ToString());
+
+		public static string Fragments(string count)
+			=> Loc.T("worldmap.fact", new { label = GameData.Text(Texts.SealFragments), value = count });
+
+		/// <summary>The seal fragments held, and the highest seal ever reforged with what it pays.</summary>
+		public static string Seals() {
+			var seals = WorldMB.WorldSealsService;
+			if (!seals.WasAnySealEverCompleted()) return Spoken.Join(Loc.T("worldmap.seals.none"), Fragments());
+			var seal = seals.GetHighestWonSeal();
+			return Spoken.Join(
+				Loc.T("worldmap.seals.highest", new { name = seal.displayName.Text }),
+				GameData.Text("WorldUI_FieldTooltip_Seal_Rewards", MB.TextsService.GetPercentage(seal.rewardsMultiplier.RoundToPerc())),
+				GameData.Text("WorldUI_CapitalPanel_SealPanel_Tooltip", seal.bonusYearsPerCycle),
+				Fragments());
+		}
+
+		// ---- embarking from the cursor's hex ----
+
+		/// <summary>Whether the hex can be embarked on, how far a caravan reaches, and the way to
+		/// the town it would set out from.</summary>
+		public static string Embark(HexInfo hex) {
+			if (hex == null) return null;
+			var map = WorldMB.WorldMapService;
+			string status;
+			if (!hex.Revealed) status = Loc.T("worldmap.embark.unexplored");
+			else if (map.CanBePicked(hex.Field)) status = Loc.T("worldmap.embark.can");
+			else if (!map.HasAnyPathTo(hex.Field)) status = Loc.T("worldmap.embark.out_of_reach");
+			else status = HexReadout.RefusalText(hex);
+
+			// The game takes the latest town, or the capital, as the start, and lets a caravan go
+			// a path one field shorter than its range figure (WorldPathfindingService.InRange).
+			var town = map.FindLastTown();
+			string range = Loc.T("worldmap.embark.range", new { count = Mathf.Max(0, map.GetDistanceToStartTown(town.field) - 1) });
+			string name = map.IsCapital(town.field) ? Loc.T("worldmap.embark.capital") : MB.WorldStateService.GetDisplayNameFor(town.field);
+			string way = HexGeometry.Path(hex.Position, town.field);
+			string from = string.IsNullOrEmpty(way)
+				? Loc.T("worldmap.embark.at", new { name })
+				: Loc.T("worldmap.embark.way", new { name, way });
+			return Spoken.Join(status, range, from);
+		}
+	}
+}

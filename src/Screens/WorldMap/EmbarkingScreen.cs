@@ -1,0 +1,299 @@
+using System;
+using System.Collections.Generic;
+using ATSAccessibility.Map;
+using ATSAccessibility.Screens.Choices;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using Eremite;
+using Eremite.Model;
+using Eremite.Model.State;
+using Eremite.View.HUD;
+using Eremite.View.Menu.Pick;
+using Eremite.WorldMap.UI;
+using Eremite.WorldMap.UI.FieldPanel;
+using Eremite.WorldMap.UI.Goals;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.WorldMap {
+	/// <summary>
+	/// The game's embark view (EmbarkScreen with its WorldFieldPanel, BuildingsPickScreen and
+	/// TownNamePanel), which Enter on a hex one can settle opens. Its name is the biome. Five Tab
+	/// stops, top to bottom as the view lays them out:
+	///
+	/// - the field: the biome, what a win takes and pays, what grows and lies there;
+	/// - the effects on the field: modifiers, the cycle's effects, the forest mysteries to
+	///   expect, the deeds a win here counts for;
+	/// - the caravans: one is picked, Enter picks another;
+	/// - the embark bonuses: the points left, then every good and effect on offer as a switch.
+	///   The game shows the offer and the picks as two rows and moves a bonus between them; here
+	///   each bonus keeps its place in one list and says "on" while picked;
+	/// - setting off: difficulty, the town's name, Embark and Cancel.
+	///
+	/// Every press is the view's own control: a caravan's button, a bonus slot's button, the
+	/// difficulty dropdown, the name field, the confirm and cancel buttons.
+	/// </summary>
+	public sealed class EmbarkingScreen: ViewScreen<EmbarkScreen> {
+		protected override EmbarkScreen Locate() => WorldViews.Get<EmbarkScreen>();
+
+		// The view's own flag: set when a field's preview opens, cleared when it is cancelled.
+		protected override bool IsShown(EmbarkScreen view) => view.shown;
+
+		protected override string Title(EmbarkScreen view) => view.biomName.text;
+
+		protected override Component CloseControl(EmbarkScreen view) => view.cancelButton;
+
+		protected override void Build(GraphBuilder b, EmbarkScreen view) {
+			var panel = view.fieldPanel;
+			// The demo has a picker of its own in the same place; both are the game's DifficultyPicker.
+			DifficultyPicker picker = MB.Build.isDemo ? (DifficultyPicker)view.demoDifficultyPicker : view.difficultyPicker;
+			Field(b, panel.summary);
+			Effects(b, panel);
+			Caravans(b, panel.caravans);
+			Bonuses(b, view.pickScreen);
+			SettingOff(b, view, picker);
+		}
+
+		// ---- the field ----
+
+		private static void Field(GraphBuilder b, SummaryPanel summary) {
+			b.BeginStop("field");
+			b.Text(summary.descText);
+			b.Line(summary.sizeText, () => Fact(Loc.T("worldmap.embark.size"), summary.sizeText.text));
+			b.Line(summary.soilText, () => Fact(GameData.Text("WorldUI_FieldPanel_Soil"), summary.soilText.text));
+			Goods(b, "worldmap.embark.deposits", summary.resourceSlots);
+			Goods(b, "worldmap.embark.trees", summary.foodSlots);
+
+			// What a win takes: the game names both numbers in their tooltips.
+			b.Line(summary.reputationTooltipTrigger, () => Fact(summary.GetReputationTooltipHeader(), summary.reputationPoints.text))
+				.WithDetails(Details.OfText(summary.GetReputationTooltipHeader, summary.GetReputationTooltipDesc));
+			b.Line(summary.reputationPenaltyTooltipTrigger, () => Fact(summary.GetReputationPenaltyTooltipHeader(), summary.reputationPenaltyPoints.text))
+				.WithDetails(Details.OfText(summary.GetReputationPenaltyTooltipHeader, summary.GetReputationPenaltyTooltipDesc));
+
+			// What a win pays.
+			b.PushContext(GameData.Text("WorldUI_FieldPanel_Rewards"));
+			b.Text(summary.expCounter);
+			b.Line(summary.fragmentsSlot, () => WorldReadouts.Fragments(summary.fragmentsSlot.counter.text));
+			foreach (var slot in summary.metaCurrenciesSlots) b.Currency(slot);
+			b.Line(summary.negativeModifierRewardsSlot, () => Loc.T("worldmap.fact", new {
+				label = GameData.Text("WorldUI_ModifierRewardsPopup_Header"),
+				value = summary.negativeModifierRewardsSlot.counter.text,
+			})).WithDetails(Details.OfControl(summary.negativeModifierRewardsSlot));
+			// A field of the sealed forest: the seal it stands by, and what closing it brings.
+			if (summary.sealIcon != null && GraphBuilderControls.Shown(summary.sealIcon))
+				b.Line(summary.sealTooltipTrigger, () => SealName(summary))
+					.WithDetails(Details.OfText(() => SealName(summary), summary.GetSealDesc));
+			b.PopContext();
+		}
+
+		private static string SealName(SummaryPanel summary) {
+			var seal = summary.field != null ? HexInfo.At(summary.field.CubicPos)?.NearbySeal : null;
+			return seal != null ? seal.displayName.Text : null;
+		}
+
+		// The goods a row of the field panel shows as icons, as one line that names them.
+		private static void Goods(GraphBuilder b, string labelKey, List<WorldFieldResourceSlot> slots) {
+			WorldFieldResourceSlot first = null;
+			foreach (var slot in slots)
+				if (GraphBuilderControls.Shown(slot)) { first = slot; break; }
+			if (first == null) return;
+			b.Line(first.transform.parent, () => {
+				var names = new List<string>();
+				foreach (var slot in slots)
+					if (GraphBuilderControls.Shown(slot) && slot.good != null) names.Add(slot.good.displayName.Text);
+				return Fact(Loc.T(labelKey), Spoken.Join(names));
+			}).WithDetails(Details.OfControl(first.transform.parent));
+		}
+
+		// "label: value", nothing when there is no value.
+		private static string Fact(string label, string value)
+			=> string.IsNullOrWhiteSpace(value) ? null : Loc.T("worldmap.fact", new { label, value });
+
+		// ---- the effects on the field ----
+
+		private static void Effects(GraphBuilder b, WorldFieldPanel panel) {
+			b.BeginStop("effects");
+			b.PushContext(Loc.T("worldmap.embark.effects"));
+			foreach (var slot in panel.fieldEffects) b.Effect(slot);
+			foreach (var slot in panel.cycleEffects) b.CycleEffect(slot);
+			b.Line(panel.magnitudeText, () => Mysteries(panel)).WithDetails(Details.OfControl(panel.magnitudeText));
+			foreach (var slot in panel.goalsSlots) {
+				if (slot == null || slot.goal == null) continue;
+				var goal = slot;
+				b.Line(slot, () => Loc.T("worldmap.embark.deed", new { name = goal.goal.displayName.Text }))
+					.WithDetails(Details.OfControl(slot.trigger));
+			}
+			b.PopContext();
+		}
+
+		// The forest mysteries the difficulty brings: the game draws them as unknown slots, some
+		// good and some bad, with the difficulty's magnitude beside them.
+		private static string Mysteries(WorldFieldPanel panel) {
+			var difficulty = panel.difficulty;
+			if (difficulty == null) return null;
+			return Spoken.Join(
+				Loc.T("worldmap.embark.mysteries", new { positive = difficulty.positiveEffects, negative = difficulty.negativeEffects }),
+				panel.magnitudeText.text);
+		}
+
+		// ---- caravans ----
+
+		private static void Caravans(GraphBuilder b, CaravanPickPanel caravans) {
+			b.BeginStop("caravans");
+			b.PushContext(Loc.T("worldmap.embark.caravans"));
+			int number = 0;
+			foreach (var slot in caravans.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				int index = ++number;
+				var caravan = slot;
+				b.Choice(slot.button, () => ReferenceEquals(caravans.current, caravan),
+						() => Loc.T("worldmap.embark.caravan", new { number = index }))
+					.WithValue(() => CaravanContents(caravan))
+					.WithDetails(Details.OfControl(caravan));
+				if (ReferenceEquals(caravans.current, caravan)) b.SetStart(ControlNodes.Id(slot.button));
+			}
+			foreach (var slot in caravans.lockedSlots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				b.Button(slot.button, () => Loc.T("worldmap.embark.caravan_locked"));
+			}
+			b.Poll(caravans.pollPanel);
+			b.PopContext();
+		}
+
+		// A caravan as its card shows it: the villagers by species, with the ones not yet known
+		// counted, then the goods and effects it brings beyond the usual.
+		private static string CaravanContents(CaravanPickSlot slot) {
+			var parts = new List<string>();
+			int unknown = 0;
+			foreach (var race in slot.raceSlots) {
+				if (!GraphBuilderControls.Shown(race)) continue;
+				if (race.race == null) unknown++;
+				else parts.Add(GameData.Amount(race.counter.text, race.race.displayName.Text));
+			}
+			if (unknown > 0) parts.Add(Loc.T("worldmap.embark.unknown_species", new { count = unknown }));
+			parts.Add(Spoken.Goods(slot.goodsSlots));
+			parts.Add(Spoken.Effects(slot.effectsSlots));
+			return Spoken.Join(parts);
+		}
+
+		// ---- embark bonuses ----
+
+		// One bonus of either kind, wherever the game now shows it.
+		private sealed class Bonus {
+			public object State;       // the game's GoodPickState or ConditionPickState
+			public Component Slot;
+			public Component Button;
+			public bool Picked;
+			public int Kind;           // goods first, as in the view
+			public string Group;       // what the game orders the offer by
+			public int Cost;
+			public string Name;
+			public Func<string> Label;
+			public Action Details;
+		}
+
+		private static void Bonuses(GraphBuilder b, BuildingsPickScreen pick) {
+			b.BeginStop("bonuses");
+			b.PushContext(Loc.T("worldmap.embark.bonuses"));
+			b.Line(pick.basePointsCounter, () => Points(pick)).WithDetails(Details.OfControl(pick.basePointsTooltipTrigger));
+
+			var bonuses = new List<Bonus>();
+			Collect(bonuses, pick.goodsOfferSlots, false);
+			Collect(bonuses, pick.goodsPickedSlots, true);
+			Collect(bonuses, pick.rewardOfferSlots, false);
+			Collect(bonuses, pick.rewardPickedSlots, true);
+			// The game's own order of the offer (BuildingsPickScreen.SortState), with the name to
+			// settle ties, so that a bonus stays where it is when it is picked.
+			bonuses.Sort((x, y) => {
+				int by = x.Kind.CompareTo(y.Kind);
+				if (by == 0) by = string.CompareOrdinal(x.Group, y.Group);
+				if (by == 0) by = x.Cost.CompareTo(y.Cost);
+				return by != 0 ? by : string.CompareOrdinal(x.Name, y.Name);
+			});
+			foreach (var bonus in bonuses) {
+				var it = bonus;
+				b.AddItem(ControlId.Referenced(it.State, "worldmap:embark:bonus:" + it.Kind + ":" + it.Name),
+					ControlNodes.Toggle(it.Button, () => it.Picked, it.Label)
+						.WithValue(() => Loc.T(it.Cost == 1 ? "worldmap.embark.cost_one" : "worldmap.embark.cost", new { count = it.Cost }))
+						.WithDetails(it.Details)
+						.WithResult(() => Loc.T(it.Picked ? "worldmap.embark.bonus_removed" : "worldmap.embark.bonus_picked",
+							new { points = Points(pick) })));
+			}
+			b.PopContext();
+		}
+
+		private static void Collect(List<Bonus> into, List<GoodPickSlot> slots, bool picked) {
+			foreach (var slot in slots) {
+				if (!GraphBuilderControls.Shown(slot) || slot.state == null) continue;
+				var state = slot.state;
+				var model = MB.Settings.GetGood(state.name);
+				into.Add(new Bonus {
+					State = state,
+					Slot = slot,
+					Button = slot.button,
+					Picked = picked,
+					Kind = 0,
+					Group = (model != null && model.category != null ? model.category.order : 0).ToString("D6"),
+					Cost = state.cost,
+					Name = state.name,
+					Label = () => Spoken.Good(new Good(state.name, state.amount)),
+					Details = Details.Of(new Good(state.name, state.amount)),
+				});
+			}
+		}
+
+		private static void Collect(List<Bonus> into, List<Eremite.View.Menu.Pick.RewardPickSlot> slots, bool picked) {
+			foreach (var slot in slots) {
+				if (!GraphBuilderControls.Shown(slot) || slot.state == null || slot.model == null) continue;
+				var state = slot.state;
+				var model = slot.model;
+				into.Add(new Bonus {
+					State = state,
+					Slot = slot,
+					Button = slot.button,
+					Picked = picked,
+					Kind = 1,
+					Group = model.GetType().Name,
+					Cost = state.cost,
+					Name = state.name,
+					Label = () => Spoken.Effect(model),
+					Details = Details.Of(model),
+				});
+			}
+		}
+
+		// "Embark points: 5, bonus points: 2", as the two counters show them.
+		private static string Points(BuildingsPickScreen pick) => Loc.T("worldmap.embark.points",
+			new { points = pick.basePointsCounter.text, bonus = pick.bonusPointsCounter.text });
+
+		// ---- setting off ----
+
+		private static void SettingOff(GraphBuilder b, EmbarkScreen view, DifficultyPicker picker) {
+			var pick = view.pickScreen;
+			var name = view.namePanel;
+			b.BeginStop("setoff");
+			b.Dropdown(picker.dropdown, () => Loc.T("worldmap.embark.difficulty"))
+				.WithDetails(Details.OfControl(picker.tooltipTrigger));
+			b.Text(picker.modifierText);
+			b.TextField(name.inputField, () => Loc.T("worldmap.embark.town_name"));
+			b.Button(name.randomButton, () => Loc.T("worldmap.embark.random_name"))
+				.WithResult(() => name.inputField.text);
+			// A field of the sealed forest embarked on before the storm ends the cycle early.
+			if (view.earlyEndMarker != null && GraphBuilderControls.Shown(view.earlyEndMarker))
+				b.Line(view.earlyEndMarker, () => Details.NameOfControl(view.earlyEndMarker) ?? Loc.T("worldmap.embark.early_end"))
+					.WithDetails(Details.OfControl(view.earlyEndMarker));
+			b.Button(pick.confirmButton, () => ControlLabels.Of(pick.confirmButton) ?? Loc.T("worldmap.embark.embark"))
+				.WithRefusal(() => EmbarkRefusal(pick));
+			b.Button(view.cancelButton, () => ControlLabels.Of(view.cancelButton) ?? Loc.T("worldmap.pick.cancel"));
+		}
+
+		// Why the game's confirm button refuses (BuildingsPickScreen.ShouldConfirmBeInteractable).
+		private static string EmbarkRefusal(BuildingsPickScreen pick) {
+			if (MB.TutorialService.IsActive()) return null;
+			if (!pick.IsCaravanPicked()) return Loc.T("worldmap.embark.no_caravan");
+			int left = pick.CalculateTotalPointsLeft();
+			return left < 0 ? Loc.T("worldmap.embark.over_budget", new { count = -left }) : null;
+		}
+	}
+}
