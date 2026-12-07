@@ -14,12 +14,12 @@
   "worldmap.cycle.name": "Döngü",
   "worldmap.cycle.year": "Yıl {year}",
   "worldmap.cycle.years_left": {
-    "other": "döngüde kalan {count} yıl"
+    "other": "döngüde {count} yıl kaldı"
   },
   "worldmap.cycle.storm": "Çürüme Fırtınası yaklaşıyor",
-  "worldmap.cycle.games": "{played} oyun, {won} galibiyet",
-  "worldmap.cycle.city_won": "{name}, kazanıldı",
-  "worldmap.cycle.city_lost": "{name}, kaybedildi",
+  "worldmap.cycle.games": "{played} oyun, {won} zafer",
+  "worldmap.cycle.city_won": "{name}, zafer",
+  "worldmap.cycle.city_lost": "{name}, yenilgi",
   "worldmap.cycle.end": "Döngüyü bitir",
   "worldmap.goals.name": "Takip edilen Özel Görevler",
   "worldmap.effects.name": "Döngü etkileri",
@@ -43,6 +43,9 @@
   "worldmap.embark.caravan": "Kervan {number}",
   "worldmap.embark.caravan_locked": "Kilitli kervan",
   "worldmap.embark.unknown_species": "{count} bilinmeyen tür",
+  "worldmap.embark.bonus_limit": {
+    "other": "En fazla {count} bonus"
+  },
   "worldmap.embark.cost": {
     "other": "{count} puan"
   },
@@ -57,7 +60,7 @@
   "worldmap.cycleend.ending": "Döngü bitiyor",
   "worldmap.cycleend.ending.text": "Çürüme Fırtınası dünyanın üzerinden geçiyor",
   "worldmap.cycleend.new": "Yeni döngü. {cycle}",
-  "worldmap.cycleend.exp": "Tecrübe: {exp} / {target}",
+  "worldmap.cycleend.exp": "Tecrübe: {target} üzerinden {exp}",
   "worldmap.resupply.owed": "Seçilecek ödül: {count}",
   "worldmap.resupply.picked_more": "Seçildi: {name}. Seçilecek {count} ödül daha var",
   "worldmap.modifierpick.kind": "Çeşit"

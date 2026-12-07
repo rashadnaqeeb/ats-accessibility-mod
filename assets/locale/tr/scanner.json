@@ -2,7 +2,7 @@
   "scanner.here": "burada",
   "scanner.empty": "boş",
   "scanner.gone": "artık orada değil",
-  "scanner.count": "{index} / {total}",
+  "scanner.count": "{total} içinden {index}",
   "scanner.jump.no_return": "geri dönülecek atlama yok",
   "scanner.search.prompt": "Ara",
   "scanner.search.results": "Arama sonuçları",

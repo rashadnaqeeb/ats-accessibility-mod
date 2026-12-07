@@ -14,7 +14,7 @@
   "mod.keys.details": "Tuşlar: {keys}. {press} yeni tuş atar, {secondary} ekler, temizler veya sıfırlar",
   "mod.keys.add": "Başka bir tuş ekle",
   "mod.keys.clear": "Temizle",
-  "mod.keys.reset": "Varsayılana sıfırla",
+  "mod.keys.reset": "Varsayılana döndür",
   "mod.rebind.prompt": "{action}. Yeni tuşa bas veya iptal etmek için {escape} tuşuna bas",
   "mod.rebind.cancelled": "İptal edildi",
   "mod.rebind.taken": "{key} şu komutta kullanılıyor: {other}. Yine de atamak için tekrar bas veya başka bir tuşa bas",

@@ -50,8 +50,16 @@
   "events.trader.departed": "Tüccar ayrıldı",
   "events.expedition.departed": "Keşif seferi yola çıktı",
   "events.glade.revealed": "Kayran keşfedildi",
+  "events.glade.revealed.dangerous": "Tehlikeli kayran keşfedildi",
+  "events.glade.revealed.forbidden": "Yasak kayran keşfedildi",
   "events.glades.revealed": {
     "other": "{count} kayran keşfedildi"
+  },
+  "events.glades.dangerous": {
+    "other": "{count} tehlikeli"
+  },
+  "events.glades.forbidden": {
+    "other": "{count} yasak"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "{relic} tamamlandı",
@@ -75,7 +83,7 @@
   "events.building.idle": "{building} boşta",
   "events.hostility.up": "Düşmanlık arttı, seviye {level}",
   "events.hostility.down": "Düşmanlık azaldı, seviye {level}",
-  "events.impatience": "Sabırsızlık {value} / {max}",
+  "events.impatience": "Sabırsızlık {max} üzerinden {value}",
   "events.plague.ended": "Musibet sona erdi",
   "events.blight.cyst": "Çürüme Kisti ortaya çıktı",
   "events.blight.cyst.on": "{building} üzerinde Çürüme Kisti",
