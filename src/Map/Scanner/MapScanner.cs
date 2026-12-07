@@ -225,9 +225,6 @@ namespace ATSAccessibility.Map.Scanner {
 			current.PushChild(new ScanCustomListScreen(this));
 		}
 
-		/// <summary>How many custom categories a map has room for: one per key.</summary>
-		public const int MaxCustomCategories = 2;
-
 		/// <summary>The name of this scanner's map, for the editor's title.</summary>
 		public abstract string MapName { get; }
 
@@ -244,16 +241,7 @@ namespace ATSAccessibility.Map.Scanner {
 			Bind("instance.next", "scanner.bind.instance.next", () => Run(n => n.CycleInstance(1))).AddBinding(Key.PageDown, alt: true).Repeating();
 			Bind("instance.prev", "scanner.bind.instance.prev", () => Run(n => n.CycleInstance(-1))).AddBinding(Key.PageUp, alt: true).Repeating();
 
-			// One key each for the two custom categories; Shift goes back. The owner's keys: 0 and
-			// Minus (the Civ V mod has J, K and L for three).
-			Bind("custom1.next", "scanner.bind.custom1.next", () => Run(n => n.CycleCustomFlat(0, 1))).AddBinding(Key.Digit0).Repeating();
-			Bind("custom1.prev", "scanner.bind.custom1.prev", () => Run(n => n.CycleCustomFlat(0, -1))).AddBinding(Key.Digit0, shift: true).Repeating();
-			Bind("custom2.next", "scanner.bind.custom2.next", () => Run(n => n.CycleCustomFlat(1, 1))).AddBinding(Key.Minus).Repeating();
-			Bind("custom2.prev", "scanner.bind.custom2.prev", () => Run(n => n.CycleCustomFlat(1, -1))).AddBinding(Key.Minus, shift: true).Repeating();
-			Bind("custom.edit", "scanner.bind.custom.edit", EditCustomCategories).AddBinding(Key.J, ctrl: true);
-
-			// Equals is Home again, beside Minus (the Civ V mod's M is taken on both maps).
-			Bind("jump", "scanner.bind.jump", () => Run(n => n.JumpToEntry())).AddBinding(Key.Home).AddBinding(Key.Equals);
+			Bind("jump", "scanner.bind.jump", () => Run(n => n.JumpToEntry())).AddBinding(Key.Home);
 			Bind("distance", "scanner.bind.distance", () => Run(n => n.DistanceFromCursor())).AddBinding(Key.End);
 			Bind("return", "scanner.bind.return", () => Run(n => n.ReturnToPreJump())).AddBinding(Key.Backspace);
 			Bind("search", "scanner.bind.search", Search).AddBinding(Key.F, ctrl: true);
