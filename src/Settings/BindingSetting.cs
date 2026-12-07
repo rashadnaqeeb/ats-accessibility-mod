@@ -10,7 +10,8 @@ namespace ATSAccessibility.Settings
     /// SayTheSpire2). Serializes the action's bindings as [{type, data}] and reloads them by clearing then
     /// re-adding. Auto-saves whenever the action's bindings change (a rebind), guarded so loading saved
     /// bindings doesn't re-trigger a save. The default bindings registered in code stand until a saved
-    /// config overrides them. The label is the action's own spoken name.
+    /// config overrides them; bindings equal to the defaults are not saved, so a changed default reaches
+    /// players who never rebound the action. The label is the action's own spoken name.
     /// </summary>
     public sealed class BindingSetting : Setting
     {
@@ -52,6 +53,19 @@ namespace ATSAccessibility.Settings
                 { "type", b.Type },
                 { "binding", b.Serialize() },
             }).ToList();
+
+        /// <summary>True while the action has exactly its registration-time bindings, in order.</summary>
+        public override bool IsDefault
+        {
+            get
+            {
+                var bindings = _action.Bindings;
+                if (bindings.Count != _defaults.Count) return false;
+                for (int i = 0; i < bindings.Count; i++)
+                    if (bindings[i].Type != _defaults[i].type || bindings[i].Serialize() != _defaults[i].data) return false;
+                return true;
+            }
+        }
 
         public override void LoadValue(object value)
         {

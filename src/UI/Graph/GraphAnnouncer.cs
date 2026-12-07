@@ -101,7 +101,15 @@ namespace ATSAccessibility.UI.Graph
             if (vt == null) return result;
             var type = vt.ControlType;
 
-            var common = type?.Common?.Invoke();
+            IEnumerable<NodeAnnouncement> common = null;
+            try
+            {
+                common = type?.Common?.Invoke();
+            }
+            catch (Exception e)
+            {
+                GraphErrors.Report("control type " + type.Key + " common parts threw: " + e);
+            }
             if (common != null)
                 foreach (var c in common)
                     if (c != null && !HasKind(vt.Announcements, c.Kind)) result.Add(c);
@@ -154,8 +162,7 @@ namespace ATSAccessibility.UI.Graph
             var sb = new StringBuilder();
             for (int i = 0; i < anns.Count; i++)
             {
-                string t = null;
-                if (anns[i]?.Text != null) t = anns[i].Text();
+                string t = PartText(anns[i]);
                 if (string.IsNullOrEmpty(t)) continue;
                 if (sb.Length > 0) sb.Append(", ");
                 sb.Append(t);
@@ -203,7 +210,24 @@ namespace ATSAccessibility.UI.Graph
         {
             var anns = node?.Vtable?.Announcements;
             if (anns == null || anns.Count == 0) return null;
-            return anns[0]?.Text?.Invoke();
+            return PartText(anns[0]);
+        }
+
+        /// <summary>One part's text resolved live, or null. A part whose closure throws is skipped (it
+        /// reads as empty) and reported through <see cref="GraphErrors"/>, so one broken label cannot
+        /// silence the whole control or abort the frame.</summary>
+        public static string PartText(NodeAnnouncement part)
+        {
+            if (part?.Text == null) return null;
+            try
+            {
+                return part.Text();
+            }
+            catch (Exception e)
+            {
+                GraphErrors.Report("announcement part threw: " + e);
+                return null;
+            }
         }
 
         // The next part "starts as" this label: equal, or its first comma-separated segment is the label

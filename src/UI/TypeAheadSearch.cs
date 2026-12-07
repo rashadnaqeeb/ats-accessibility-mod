@@ -17,7 +17,8 @@ namespace ATSAccessibility.UI {
 	/// matches in the item's NAME (before the first comma) rank ahead of matches in its appended
 	/// metadata. Diacritics are ignored. Typing the same letter repeatedly cycles ALL of that
 	/// letter's matches in list order (starts-with first, then the weaker tiers — so "l" reaches
-	/// Load Game, License, then DLC).
+	/// Load Game, License, then DLC). A buffer that matches nothing ends the search: the next
+	/// letter starts a new one.
 	/// </summary>
 	public class TypeAheadSearch {
 		private readonly StringBuilder _buffer = new StringBuilder(32);
@@ -95,11 +96,7 @@ namespace ATSAccessibility.UI {
 
 			string trimmed = bufferStr.TrimEnd();
 			if (!HasBuffer || itemCount == 0 || trimmed.Length == 0) {
-				_resultIndices.Clear();
-				_resultNames.Clear();
-				_resultCursor = 0;
-				_isSearchActive = true;
-				OnNoMatch?.Invoke(bufferStr);
+				NoMatch(bufferStr);
 				return;
 			}
 
@@ -142,11 +139,7 @@ namespace ATSAccessibility.UI {
 						}
 
 			if (_workIndices.Count == 0) {
-				_resultIndices.Clear();
-				_resultNames.Clear();
-				_resultCursor = 0;
-				_isSearchActive = true;
-				OnNoMatch?.Invoke(bufferStr);
+				NoMatch(bufferStr);
 			} else {
 				var tempIndices = _resultIndices;
 				var tempNames = _resultNames;
@@ -158,6 +151,14 @@ namespace ATSAccessibility.UI {
 				_isSearchActive = true;
 				AnnounceCurrentResult();
 			}
+		}
+
+		// Nothing matched: say so, then end the search. A failed search keeps no state: the arrows go
+		// back to navigation and the next letter starts a new buffer instead of extending one that
+		// can never match.
+		private void NoMatch(string bufferStr) {
+			Clear();
+			OnNoMatch?.Invoke(bufferStr);
 		}
 
 		/// <summary>Step within the filtered results (wrapping). +1 next, -1 previous.</summary>

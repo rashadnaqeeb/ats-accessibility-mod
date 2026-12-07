@@ -26,12 +26,18 @@ rig_plugin_dir() { printf '%s\n' "$1/game/BepInEx/plugins/ATSAccessibility"; }
 rig_prefix() { printf '%s\n' "$1/compatdata/$APP_ID/pfx"; }
 rig_saves_dir() { printf '%s\n' "$1/compatdata/$APP_ID/pfx/drive_c/users/steamuser/AppData/LocalLow/Eremite Games/Against the Storm"; }
 
-# The rig's game process, if any. Wine shows the Windows path with Z: and backslashes, the
-# launcher shows the Mac path, so match on the folder name both share.
+# The rig's game processes, if any: the launcher, Wine's steam.exe shim and the game itself.
+# Wine shows the path with Z: and backslashes, the launcher shows the Mac path, so match the
+# rig's full path with either separator. The owner's real game never matches.
 rig_pids() {
-  pgrep -f "$(basename "$1")[/\\\\]game[/\\\\]Against the Storm.exe" 2>/dev/null || true
+  pattern=$(printf '%s' "$1/game/Against the Storm.exe" | sed -e 's/[.[\*^$()+?{|]/\\&/g' -e 's#/#[/\\\\]#g')
+  pgrep -f "$pattern" 2>/dev/null || true
 }
 
 rig_running() { [ -n "$(rig_pids "$1")" ]; }
 
-dev_up() { curl -s -m 2 "$DEV_URL/health" 2>/dev/null | head -1 | grep -q '^ok'; }
+# dev_up <rig>: the dev server answers AND it is this rig's game. Another copy of the game with a
+# debug build would answer on the same port; nothing here may ever talk to it.
+dev_up() {
+  curl -s -m 2 "$DEV_URL/health" 2>/dev/null | grep '^plugin folder: ' | tr '\\' '/' | grep -qF "$1/game/"
+}

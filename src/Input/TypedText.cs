@@ -28,10 +28,12 @@ namespace ATSAccessibility.Input {
 			_subscribed = kb;
 		}
 
+#if DEBUG
 		/// <summary>Add characters as if typed (dev server injection).</summary>
 		public static void Inject(string chars) {
 			if (!string.IsNullOrEmpty(chars)) _pending.Append(chars);
 		}
+#endif
 
 		/// <summary>This frame's characters, emptying the buffer. Empty string when nothing was typed.</summary>
 		public static string Take() {

@@ -49,6 +49,30 @@ namespace ATSAccessibility.UI.Graph
             return new ControlId(reference, reference);
         }
 
+        /// <summary>This control with a numbered structural key: the same reference, and a key equal to
+        /// no other key, which reads as the original followed by "#" and the ordinal. The builder
+        /// gives the second declaration of a colliding id ordinal 2, the third 3, and so on.</summary>
+        public ControlId WithOrdinal(int ordinal) => new ControlId(Reference, new OrdinalKey(StructuralKey, ordinal));
+
+        // A structural key plus an ordinal. A separate type, so it can never collide with a key a
+        // screen declares itself (a string that happens to end in "#2").
+        private sealed class OrdinalKey : IEquatable<OrdinalKey>
+        {
+            private readonly object _key;
+            private readonly int _ordinal;
+
+            public OrdinalKey(object key, int ordinal)
+            {
+                _key = key;
+                _ordinal = ordinal;
+            }
+
+            public bool Equals(OrdinalKey other) => other != null && _ordinal == other._ordinal && Equals(_key, other._key);
+            public override bool Equals(object obj) => Equals(obj as OrdinalKey);
+            public override int GetHashCode() => _key.GetHashCode() * 31 + _ordinal;
+            public override string ToString() => _key + "#" + _ordinal;
+        }
+
         /// <summary>Tier-1 test: is <paramref name="obj"/> this control's backing object?</summary>
         public bool ReferenceMatches(object obj) => Reference != null && ReferenceEquals(Reference, obj);
 

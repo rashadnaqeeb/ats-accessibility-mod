@@ -70,9 +70,18 @@ namespace ATSAccessibility.Dev {
 			string path = requestLine.Length > 1 ? requestLine[1] : "/";
 
 			int contentLength = 0;
-			foreach (string line in lines)
+			foreach (string line in lines) {
 				if (line.StartsWith("Content-Length:", StringComparison.OrdinalIgnoreCase))
 					int.TryParse(line.Substring("Content-Length:".Length).Trim(), out contentLength);
+				// A web page open in a browser on this machine can reach a loopback port. Browsers
+				// always send Origin on such requests and curl never does, so refuse any that carry it,
+				// and any addressed to a name other than this loopback port.
+				else if (line.StartsWith("Origin:", StringComparison.OrdinalIgnoreCase)) { Write(stream, 403, "requests from web pages are refused\n"); return; }
+				else if (line.StartsWith("Host:", StringComparison.OrdinalIgnoreCase)) {
+					string host = line.Substring("Host:".Length).Trim();
+					if (host != "127.0.0.1:" + _port && host != "localhost:" + _port) { Write(stream, 403, "unexpected Host\n"); return; }
+				}
+			}
 
 			int bodyStart = headerEnd + 4;
 			while (data.Count - bodyStart < contentLength) {

@@ -28,6 +28,8 @@ namespace ATSAccessibility.Modularity {
 		private static Type _moduleType;
 		private static string _path;
 		private static DateTime _loadedWriteTime;
+		private static string _lastTickError;
+		private static int _tickErrorRepeats;
 
 		public static bool LoadInitial(string modulePath) {
 			_path = modulePath;
@@ -47,6 +49,8 @@ namespace ATSAccessibility.Modularity {
 				return "module: gen " + Generation + " unchanged (" + current + "): rebuild the module before reloading\n";
 
 			// 1. Check the new build. The running generation is untouched.
+			_lastTickError = null;
+			_tickErrorRepeats = 0;
 			if (!Prepare(out var asm, out var type, out var module, out var error)) {
 				FailedReloads++;
 				Fail("[reload refused] " + error);
@@ -72,11 +76,24 @@ namespace ATSAccessibility.Modularity {
 					report += "[rollback failed] " + e + "\n";
 				}
 			}
+			// Nothing is running now; do not go on naming the old generation as loaded.
+			CurrentAssembly = null;
+			_moduleType = null;
 			return report;
 		}
 
 		public static void Tick() {
-			try { _module?.Tick(); } catch (Exception e) { Main.Log?.Error("[module tick] " + e); }
+			try {
+				_module?.Tick();
+			} catch (Exception e) {
+				// The same failure every frame is logged once, then counted.
+				string message = e.GetType().Name + ": " + e.Message;
+				if (message == _lastTickError) { _tickErrorRepeats++; return; }
+				if (_tickErrorRepeats > 0) Main.Log?.Error("[module tick] the previous error repeated " + _tickErrorRepeats + " more times");
+				_lastTickError = message;
+				_tickErrorRepeats = 0;
+				Main.Log?.Error("[module tick] " + e);
+			}
 		}
 
 		public static string Describe() {
@@ -100,10 +117,16 @@ namespace ATSAccessibility.Modularity {
 				string pdbPath = Path.ChangeExtension(_path, ".pdb");
 				byte[] pdb = File.Exists(pdbPath) ? File.ReadAllBytes(pdbPath) : null;
 				asm = pdb != null ? Assembly.Load(bytes, pdb) : Assembly.Load(bytes);
-				// GetTypes resolves every type: a build against missing or changed game members fails here.
+				// GetTypes resolves every type definition: a build against a missing game type or base
+				// class fails here. A missing field or method inside a method body does not; that
+				// fails at the first call, and the per-frame guard reports it.
 				foreach (var t in asm.GetTypes())
 					if (typeof(IModModule).IsAssignableFrom(t) && !t.IsAbstract && !t.IsInterface) { type = t; break; }
 				if (type == null) { error = "no IModModule implementor in " + asm.GetName().Name; return false; }
+#if DEBUG
+				error = CompileAll(asm);
+				if (error != null) return false;
+#endif
 				module = (IModModule)Activator.CreateInstance(type);
 				return true;
 			} catch (ReflectionTypeLoadException e) {
@@ -116,6 +139,35 @@ namespace ATSAccessibility.Modularity {
 				return false;
 			}
 		}
+
+#if DEBUG
+		/// <summary>Compile every method of the new build now, while the old one still runs. A method
+		/// that names a field, method or type the game or the host no longer has fails to compile, and
+		/// that is found here instead of at its first call in the middle of play. Debug builds only:
+		/// it costs a moment per reload and players never reload.</summary>
+		private static string CompileAll(Assembly asm) {
+			const BindingFlags all = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static | BindingFlags.DeclaredOnly;
+			var failures = new System.Text.StringBuilder();
+			int count = 0;
+			foreach (var t in asm.GetTypes()) {
+				if (t.ContainsGenericParameters) continue;
+				foreach (var member in t.GetMembers(all)) {
+					var method = member as MethodBase;
+					if (method == null || method.IsAbstract || method.ContainsGenericParameters) continue;
+					if ((method.GetMethodImplementationFlags() & MethodImplAttributes.InternalCall) != 0) continue;
+					if ((method.Attributes & MethodAttributes.PinvokeImpl) != 0) continue; // a native import: resolved at first call
+					try {
+						method.MethodHandle.GetFunctionPointer(); // asks the runtime to compile it
+					} catch (Exception e) {
+						if (count++ < 20)
+							failures.Append("\n  ").Append(t.FullName).Append('.').Append(method.Name).Append(": ").Append(e.GetBaseException().Message);
+					}
+				}
+			}
+			if (count == 0) return null;
+			return count + " method(s) do not compile against the running game and host:" + failures + (count > 20 ? "\n  ..." : "");
+		}
+#endif
 
 		private static bool Start(Assembly asm, Type type, IModModule module, out string error, bool countGeneration = true) {
 			error = null;

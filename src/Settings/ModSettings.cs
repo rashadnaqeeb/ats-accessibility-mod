@@ -9,11 +9,20 @@ namespace ATSAccessibility.Settings
     /// <summary>
     /// The mod's settings tree + JSON persistence (ported from SayTheSpire2). Build the <see cref="Root"/>
     /// tree, then <see cref="Initialize"/> with a persistent directory: it loads <c>settings.json</c>
-    /// (a flat <c>{ fullPath: value }</c> map), applies saved values over the in-code defaults, and saves
-    /// back. Every <c>Set</c> auto-saves (<see cref="MarkDirty"/>). Saved keys with no setting yet are
-    /// held until <see cref="ReapplyUnknown"/> (subtrees built after load) and kept across save; a corrupt
-    /// file falls back to defaults without overwriting blindly. Stored in the
-    /// directory the module passes (under BepInEx's config folder) so it survives a mod redeploy.
+    /// (a flat <c>{ fullPath: value }</c> map), applies saved values over the in-code defaults, and
+    /// saves back the normalized file. Every <c>Set</c> auto-saves (<see cref="MarkDirty"/>).
+    ///
+    /// Only settings that differ from their default are written (<see cref="Setting.IsDefault"/>), so
+    /// a default changed in a later version reaches every player who never changed that setting. A
+    /// file that still lists defaults loads normally and is trimmed by the next save. Saved keys with no
+    /// setting yet are held until <see cref="ReapplyUnknown"/> (subtrees built after load) and kept
+    /// across saves. A value that fails to load is logged and skipped; the rest still load.
+    ///
+    /// A file that is not valid JSON is copied to <c>settings.bad.json</c>, everything starts from
+    /// defaults, and Initialize leaves the original in place (the first real change overwrites it).
+    /// Writes go to a temporary file that then replaces the original, so a crash mid-write never leaves
+    /// a truncated file. Stored in the directory the module passes (under BepInEx's config folder) so
+    /// it survives a mod redeploy.
     ///
     /// No migrations: a file from another <see cref="SchemaVersion"/> is set aside as
     /// <c>settings.old.json</c> and everything starts from defaults. Bump the version whenever the
@@ -38,8 +47,9 @@ namespace ATSAccessibility.Settings
             catch (Exception e) { Main.Log?.Error("[settings] could not create dir: " + e.Message); }
             _path = Path.Combine(settingsDir, "settings.json");
             Reindex();
-            Load();
-            Save(); // normalize the file (defaults + preserved unknown keys)
+            // Normalize the file (changed values and preserved unknown keys), unless it could not be
+            // read: then the original stays as it is, beside its settings.bad.json copy.
+            if (Load()) Save();
             Main.Log?.Log("[settings] initialized at " + _path);
         }
 
@@ -91,41 +101,66 @@ namespace ATSAccessibility.Settings
             }
         }
 
-        public static void Load()
+        /// <summary>Apply the saved file over the defaults. False when the file exists but could not
+        /// be read or parsed: it is then copied to <c>settings.bad.json</c> and nothing is applied, and
+        /// the caller should not overwrite it with a normalizing save.</summary>
+        public static bool Load()
         {
             _unknownKeys.Clear();
-            if (_path == null || !File.Exists(_path)) return;
+            if (_path == null || !File.Exists(_path)) return true;
+            Dictionary<string, JToken> doc;
             try
             {
-                var doc = JsonConvert.DeserializeObject<Dictionary<string, JToken>>(File.ReadAllText(_path));
-                if (doc == null) return;
-                int version = doc.TryGetValue(VersionKey, out var v) && v.Type == JTokenType.Integer ? v.ToObject<int>() : 0;
-                if (version != SchemaVersion)
-                {
-                    var old = Path.Combine(Path.GetDirectoryName(_path), "settings.old.json");
-                    File.Copy(_path, old, overwrite: true);
-                    Main.Log?.Log("[settings] file is version " + version + ", not " + SchemaVersion
-                        + ": starting from defaults (the old file is kept as settings.old.json)");
-                    return;
-                }
-                foreach (var kv in doc)
-                {
-                    if (kv.Key == VersionKey) continue;
-                    if (_byPath.TryGetValue(kv.Key, out var s)) s.LoadValue(kv.Value);
-                    else _unknownKeys[kv.Key] = kv.Value; // unknown (other version) — keep it across save
-                }
+                doc = JsonConvert.DeserializeObject<Dictionary<string, JToken>>(File.ReadAllText(_path));
             }
-            catch (Exception e) { Main.Log?.Error("[settings] load failed (using defaults): " + e.Message); }
+            catch (Exception e)
+            {
+                SetAside("settings.bad.json");
+                Main.Log?.Error("[settings] could not read the file (using defaults; a copy is kept as settings.bad.json): " + e.Message);
+                return false;
+            }
+            if (doc == null) return true; // an empty file
+
+            int version = doc.TryGetValue(VersionKey, out var v) && v.Type == JTokenType.Integer ? v.ToObject<int>() : 0;
+            if (version != SchemaVersion)
+            {
+                SetAside("settings.old.json");
+                Main.Log?.Log("[settings] file is version " + version + ", not " + SchemaVersion
+                    + ": starting from defaults (the old file is kept as settings.old.json)");
+                return true;
+            }
+            foreach (var kv in doc)
+            {
+                if (kv.Key == VersionKey) continue;
+                if (_byPath.TryGetValue(kv.Key, out var s)) LoadOne(kv.Key, s, kv.Value);
+                else _unknownKeys[kv.Key] = kv.Value; // unknown (other version): keep it across saves
+            }
+            return true;
         }
 
-        /// <summary>Apply previously-unknown saved keys to settings that now exist (e.g. dynamic overlay
-        /// subtrees created after the initial Load). Call after creating the new settings + Reindex.</summary>
+        // One saved value onto its setting. A value that throws is skipped (the setting keeps its
+        // default) so it cannot cost the values after it.
+        private static void LoadOne(string path, Setting setting, JToken value)
+        {
+            try { setting.LoadValue(value); }
+            catch (Exception e) { Main.Log?.Error("[settings] could not load " + path + " (keeping the default): " + e.Message); }
+        }
+
+        // Copy the settings file beside itself under another name, logging a failure.
+        private static void SetAside(string name)
+        {
+            try { File.Copy(_path, Path.Combine(Path.GetDirectoryName(_path), name), overwrite: true); }
+            catch (Exception e) { Main.Log?.Error("[settings] could not copy the file to " + name + ": " + e.Message); }
+        }
+
+        /// <summary>Apply previously-unknown saved keys to settings that now exist (subtrees created
+        /// after the initial Load). Call after creating the new settings + Reindex.</summary>
         public static void ReapplyUnknown()
         {
             if (_unknownKeys.Count == 0) return;
             var applied = new List<string>();
             foreach (var kv in _unknownKeys)
-                if (_byPath.TryGetValue(kv.Key, out var s)) { s.LoadValue(kv.Value); applied.Add(kv.Key); }
+                if (_byPath.TryGetValue(kv.Key, out var s)) { LoadOne(kv.Key, s, kv.Value); applied.Add(kv.Key); }
             foreach (var k in applied) _unknownKeys.Remove(k);
         }
 
@@ -151,14 +186,37 @@ namespace ATSAccessibility.Settings
                 var dict = new Dictionary<string, object> { [VersionKey] = SchemaVersion };
                 foreach (var kv in _byPath)
                 {
-                    var boxed = kv.Value.BoxedValue;
-                    if (boxed != null) dict[kv.Key] = boxed;
+                    if (kv.Value.IsDefault) continue; // defaults are not persisted
+                    dict[kv.Key] = kv.Value.BoxedValue ?? JValue.CreateNull(); // null = an inheriting override
                 }
                 foreach (var kv in _unknownKeys)
                     if (!dict.ContainsKey(kv.Key)) dict[kv.Key] = kv.Value;
-                File.WriteAllText(_path, JsonConvert.SerializeObject(dict, Formatting.Indented));
+                WriteAtomic(_path, JsonConvert.SerializeObject(dict, Formatting.Indented));
             }
             catch (Exception e) { Main.Log?.Error("[settings] save failed: " + e.Message); }
+        }
+
+        // Write the whole file to a temporary sibling, then swap it in, so a crash or a full disk
+        // mid-write leaves the previous file whole.
+        private static void WriteAtomic(string path, string text)
+        {
+            var tmp = path + ".tmp";
+            File.WriteAllText(tmp, text);
+            if (!File.Exists(path))
+            {
+                File.Move(tmp, path);
+                return;
+            }
+            try
+            {
+                File.Replace(tmp, path, null);
+            }
+            catch (Exception e) when (e is PlatformNotSupportedException || e is IOException)
+            {
+                // Some runtimes and file systems cannot replace in place: overwrite, then clean up.
+                File.Copy(tmp, path, overwrite: true);
+                File.Delete(tmp);
+            }
         }
     }
 }

@@ -23,6 +23,7 @@ namespace ATSAccessibility {
 		/// module live under it.</summary>
 		public static string ModDir { get; private set; }
 
+#if DEBUG
 		/// <summary>Dev only. While true the speech layer sends nothing to a screen reader or voice;
 		/// the dev server's speech tap still records every line. Set from the first frame by the
 		/// marker file <c>dev-mute</c> in the plugin folder, and by POST /mute.</summary>
@@ -35,6 +36,7 @@ namespace ATSAccessibility {
 		/// vsync off: a test rig running in the background should not take the owner's GPU.
 		/// Set by the marker file <c>dev-fps</c> (a number) in the plugin folder.</summary>
 		public static int DevFrameCap;
+#endif
 
 		internal static void Init(string modDir, ModLogger log) {
 			ModDir = modDir;
@@ -101,9 +103,12 @@ namespace ATSAccessibility {
 		/// scripts each frame, so a key the mod consumes is consumed before the game looks.</summary>
 		[DefaultExecutionOrder(-10000)]
 		private sealed class Ticker: MonoBehaviour {
+#if DEBUG
 			private float _volumeBeforeMute = -1f;
+#endif
 
 			private void Update() {
+#if DEBUG
 				if (Main.AudioMuted) {
 					if (_volumeBeforeMute < 0f) _volumeBeforeMute = AudioListener.volume > 0f ? AudioListener.volume : 1f;
 					AudioListener.volume = 0f;
@@ -115,7 +120,6 @@ namespace ATSAccessibility {
 					QualitySettings.vSyncCount = 0;
 					Application.targetFrameRate = Main.DevFrameCap;
 				}
-#if DEBUG
 				// Dev jobs run even when the mod is switched off, so the driver stays usable.
 				try { Dev.DevServer.Instance.Pump(); } catch (Exception e) { Main.Log?.Error("[pump] " + e); }
 #endif

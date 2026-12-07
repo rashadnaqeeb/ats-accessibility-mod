@@ -16,6 +16,12 @@
     <Compile Include="../src/UI/Graph/**/*.cs" LinkBase="GraphSources" />
   </ItemGroup>
 
+  <!-- The type-ahead matcher and the text cleaner are BCL-only as well. -->
+  <ItemGroup>
+    <Compile Include="../src/UI/TypeAheadSearch.cs" LinkBase="UISources" />
+    <Compile Include="../src/TextUtil.cs" LinkBase="UISources" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
     <PackageReference Include="xunit" Version="2.6.2" />

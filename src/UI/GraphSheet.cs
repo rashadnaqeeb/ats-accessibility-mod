@@ -74,7 +74,12 @@ namespace ATSAccessibility.UI {
 		/// be passed whenever rows can appear/vanish/reorder: keys derive from it, so a removed row's
 		/// focus slides to a genuinely different identity and the differ announces the landing — index
 		/// keys would silently rebadge the next row as "the same control". The primary additionally
-		/// carries it as its reference (tier-1 follow when the row moves).</summary>
+		/// carries it as its reference (tier-1 follow when the row moves).
+		///
+		/// A class instance is keyed by reference identity, so two distinct objects never share a key
+		/// however they compare. A string or a struct has no identity to follow: it is keyed by value,
+		/// so two rows with equal strings or equal structs collide (the builder numbers the second,
+		/// and its focus no longer follows the row). Pass the game object itself, not its name.</summary>
 		public GraphSheet Row(NodeVtable primary, object rowRef, params Func<string>[] cells) {
 			BeginRow(primary, rowRef);
 			if (cells != null)
@@ -122,7 +127,7 @@ namespace ATSAccessibility.UI {
 			EmitCell(primary, 0);
 		}
 
-		/// <summary>A single full-width line (a lead row like "Your gold", a section note).</summary>
+		/// <summary>A single full-width line (a lead row such as a total, a section note).</summary>
 		public GraphSheet Line(NodeVtable vt) {
 			BeginRow(vt, null);
 			WireVertical();
@@ -150,19 +155,18 @@ namespace ATSAccessibility.UI {
 			vt.Column = col; // tabular position — the engine preserves it across row-vanish/type-ahead jumps
 			// DATA rows join this sheet's landing group (the general row-vanish rule: land on a
 			// neighbouring row of the same list, never a lead line/header/another panel). Static
-			// lines (a gold lead row, "return all" trailers, empty messages) stay out.
+			// lines (a lead total, trailing action rows, empty messages) stay out.
 			if (_rowRef != null) vt.LandGroup = _key;
 
 			// Identity keys when the row has a domain object: stable across reorders/removals (the
 			// primary also carries the reference for tier-1 follow); positional only for static lines.
-			// FollowRowRefs=false keeps the hash-based STRUCTURAL key (focus still survives
-			// re-sorts within this sheet via tier-2 matching) but drops the tier-1 reference — so
-			// when the object MOVES TO ANOTHER SHEET (a sold-out stack's entity landing in the
-			// vendor's cart), focus stays here on the nearest neighbour instead of chasing it
-			// across tables (tester repro: selling a single item jumped focus to the selling panel).
-			string skey = _rowRef != null
-				? _key + "row" + _rowRef.GetHashCode() + "c" + col
-				: _key + "r" + _row + "c" + col;
+			// FollowRowRefs=false keeps the object-keyed STRUCTURAL key (focus still survives
+			// re-sorts within this sheet via tier-2 matching) but drops the tier-1 reference, so
+			// when the object MOVES TO ANOTHER SHEET (a good leaving the stock table for the trade
+			// offer), focus stays here on the nearest neighbour instead of chasing it across tables.
+			object skey = _rowRef != null
+				? new RowCellKey(_key, _rowRef, col)
+				: (object)(_key + "r" + _row + "c" + col);
 			var id = _rowRef != null && col == 0 && FollowRowRefs
 				? ControlId.Referenced(_rowRef, skey) : ControlId.Structural(skey);
 			_b.AddNode(id, vt);
@@ -210,6 +214,36 @@ namespace ATSAccessibility.UI {
 			=> _columns != null && col - 1 >= 0 && col - 1 < _columns.Length ? _columns[col - 1] : null;
 
 		private static string Text(Func<string> f) => f?.Invoke();
+
+		// A cell of a row keyed by its domain object: the sheet's prefix, the object, and the column.
+		// The object compares by reference (see Row), except strings and structs, which compare by value.
+		private sealed class RowCellKey: IEquatable<RowCellKey> {
+			private readonly string _prefix;
+			private readonly object _row;
+			private readonly int _col;
+			private readonly bool _byValue;
+
+			public RowCellKey(string prefix, object row, int col) {
+				_prefix = prefix;
+				_row = row;
+				_col = col;
+				_byValue = row is string || row is ValueType;
+			}
+
+			public bool Equals(RowCellKey other) {
+				if (other == null || _col != other._col || _prefix != other._prefix) return false;
+				return _byValue ? Equals(_row, other._row) : ReferenceEquals(_row, other._row);
+			}
+
+			public override bool Equals(object obj) => Equals(obj as RowCellKey);
+
+			public override int GetHashCode() {
+				int h = _byValue ? _row.GetHashCode() : System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(_row);
+				return (h * 31 + _col) * 31 + (_prefix?.GetHashCode() ?? 0);
+			}
+
+			public override string ToString() => _prefix + "row(" + _row + ")c" + _col;
+		}
 
 		private static string Blank(string v) => string.IsNullOrWhiteSpace(v) ? Loc.T("common.value.blank") : v;
 	}

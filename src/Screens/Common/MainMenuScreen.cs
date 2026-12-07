@@ -48,9 +48,9 @@ namespace ATSAccessibility.Screens.Common {
 			Transform main = _anchor.transform.parent;
 			Transform canvas = _anchor.GetComponentInParent<Canvas>().rootCanvas.transform;
 
-			b.BeginStop("main").PushContext(Loc.T("common.mainmenu.title"), "list");
+			b.BeginStop("main").PushContext(Loc.T("common.mainmenu.title"), Loc.T("common.role.list"));
 			foreach (var button in main.GetComponentsInChildren<Button>(false))
-				b.AddItem(ControlId.Referenced(button, "mainmenu:" + button.name), ControlNodes.Button(button));
+				b.AddItem(ControlId.Referenced(button, "mainmenu:main:" + button.GetInstanceID()), ControlNodes.Button(button));
 			b.PopContext();
 
 			b.BeginStop("more");

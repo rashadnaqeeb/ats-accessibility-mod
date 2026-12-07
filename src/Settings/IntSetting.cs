@@ -38,6 +38,7 @@ namespace ATSAccessibility.Settings
         }
 
         public override object BoxedValue => Value;
+        public override bool IsDefault => Value == Default;
 
         public override void LoadValue(object value)
         {

@@ -98,7 +98,7 @@ namespace ATSAccessibility.UI.Graph
 
                 // Tier 3 — the GENERAL row-vanish rule: land on the nearest survivor OF THE SAME
                 // LANDING GROUP (this list's rows), next-first then previous — never a header, a
-                // lead line (the vendor's gold row) or another panel. Only nodes stamped with a
+                // lead line (a summary row above the list) or another panel. Only nodes stamped with a
                 // LandGroup participate; the vanished node's group was remembered at focus time.
                 if (resolved == null && state.KeyOrder != null && state.LastLandGroup != null)
                 {

@@ -57,9 +57,13 @@ namespace ATSAccessibility.Input {
 			}
 		}
 
-		/// <summary>The name of one key: its display name in the current keyboard layout, else the
-		/// enum name.</summary>
+		/// <summary>The name of one key: from the string table when it has one, else its display name
+		/// in the current keyboard layout (letters, digits, function keys), else the enum name.</summary>
 		public static string KeyName(Key key) {
+			// Keys that type no character are named in the string table (common.key.Enter and so on),
+			// so they are spoken in the player's language whatever the keyboard layout calls them.
+			string named = Localization.LocalizationManager.GetOrDefault("common", "common.key." + key, null);
+			if (named != null) return named;
 			try {
 				var kb = Keyboard.current;
 				if (kb != null && key != Key.None && key <= Key.OEM5) {

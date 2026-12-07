@@ -29,13 +29,13 @@ namespace ATSAccessibility.Settings
             return this;
         }
 
-        /// <summary>Remove a child (e.g. deleting a user-created overlay's subtree). Reindex + save after.</summary>
         /// <summary>Reset every child (recursively) to its default.</summary>
         public override void ResetToDefault()
         {
             for (int i = 0; i < _children.Count; i++) _children[i].ResetToDefault();
         }
 
+        /// <summary>Remove a child and its subtree. Reindex and save after.</summary>
         public void Remove(Setting child)
         {
             if (child != null && _children.Remove(child)) child.Parent = null;
@@ -47,6 +47,7 @@ namespace ATSAccessibility.Settings
         public Setting GetByKey(string key) => _children.FirstOrDefault(c => c.Key == key);
 
         public override object BoxedValue => null;
+        public override bool IsDefault => true; // not persisted itself; its leaves are
         public override void LoadValue(object value) { }
     }
 

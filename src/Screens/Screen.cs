@@ -143,7 +143,7 @@ namespace ATSAccessibility.Screens {
 			if (ActiveChild != null) RemoveChild(ActiveChild);
 			child.ParentScreen = this;
 			ActiveChild = child;
-			child.OnPush();
+			ScreenManager.Safe(child.OnPush, child, "OnPush");
 		}
 
 		/// <summary>Remove this screen's active child, disposing its whole subtree first (deepest-first
@@ -151,8 +151,10 @@ namespace ATSAccessibility.Screens {
 		public void RemoveChild(Screen child) {
 			if (child == null || ActiveChild != child) return;
 			if (child.ActiveChild != null) child.RemoveChild(child.ActiveChild); // recurse: grandchildren first
-			child.OnPop();
-			ATSAccessibility.UI.Navigation.ScreenClosed(child);
+			// A throwing child still leaves: the unlink below always runs, so the chain never keeps a
+			// half-removed screen.
+			ScreenManager.Safe(child.OnPop, child, "OnPop");
+			ScreenManager.Safe(() => ATSAccessibility.UI.Navigation.ScreenClosed(child), child, "ScreenClosed");
 			child.ParentScreen = null;
 			ActiveChild = null;
 		}

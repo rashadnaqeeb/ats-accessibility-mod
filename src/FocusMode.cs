@@ -1,11 +1,12 @@
 using System;
 using ATSAccessibility.Screens;
+using Eremite.Buildings.UI;
+using Eremite.MapObjects.UI;
 using Eremite.Services;
+using Eremite.WorldMap.UI;
 using HarmonyLib;
-using TMPro;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
-using UnityEngine.UI;
 
 namespace ATSAccessibility {
 	/// <summary>
@@ -27,12 +28,19 @@ namespace ATSAccessibility {
 	/// While blocking, <see cref="Tick"/> clears that selection every frame, unless it is a text
 	/// field the player is typing in.
 	///
+	/// The game's highlight overlays (Tab for rainpunk, Z for blight, Ctrl for recipes, B for
+	/// resources, Alt for species and for seals) are driven by Input System callbacks, not by
+	/// InputService polls, so the handlers that switch each one ON are patched too. The handlers
+	/// that switch them off are left alone, so releasing a key can always clear an overlay. These
+	/// patches are best effort: one that fails is logged and the rest of focus mode still works.
+	///
 	/// Blocking is on only while focus mode is active AND a mod screen is focused AND that screen
 	/// does not hand the raw keyboard to the game. With no mod screen up (loading, cutscenes) the
 	/// game keeps all its keys.
 	/// </summary>
 	public static class FocusMode {
 		private static Harmony _harmony;
+		private static bool _patchFailed;
 
 		public static bool Active { get; private set; }
 
@@ -49,8 +57,17 @@ namespace ATSAccessibility {
 
 		public static void Set(bool on) {
 			if (on == Active) return;
-			Active = on;
-			if (on) Patch(); else Unpatch();
+			if (!on) { Active = false; Unpatch(); return; }
+			if (_patchFailed) return; // logged once; a restart or reload is the retry
+			try {
+				Patch();
+				Active = true;
+			} catch (Exception e) {
+				// Half-patched is worse than off: some game keys blocked, others not.
+				_patchFailed = true;
+				Unpatch();
+				Main.Log?.Error("[focus] patching the game's input failed; game hotkeys are not blocked: " + e);
+			}
 		}
 
 		/// <summary>Per frame, before the mod's input poll and long before the UI module runs.</summary>
@@ -58,9 +75,8 @@ namespace ATSAccessibility {
 			if (!Blocking) return;
 			var eventSystem = EventSystem.current;
 			if (eventSystem == null) return;
-			var selected = eventSystem.currentSelectedGameObject;
-			if (selected == null) return;
-			if (selected.GetComponent<TMP_InputField>() != null || selected.GetComponent<InputField>() != null) return;
+			if (eventSystem.currentSelectedGameObject == null) return;
+			if (UI.Controls.GameState.TypingInField) return;
 			eventSystem.SetSelectedGameObject(null);
 		}
 
@@ -84,7 +100,28 @@ namespace ATSAccessibility {
 			_harmony.Patch(AccessTools.Method(type, nameof(InputService.IsTriggering)), prefix: new HarmonyMethod(self, nameof(IsTriggeringPrefix)));
 			_harmony.Patch(AccessTools.Method(type, nameof(InputService.GetKey)), prefix: new HarmonyMethod(self, nameof(KeyPrefix)));
 			_harmony.Patch(AccessTools.Method(type, nameof(InputService.GetKeyDown)), prefix: new HarmonyMethod(self, nameof(KeyPrefix)));
+
+			var overlay = new HarmonyMethod(self, nameof(OverlayStartPrefix));
+			PatchOverlay(typeof(RainpunkOverlaysManager), nameof(RainpunkOverlaysManager.OnHighlightStarted), overlay);
+			PatchOverlay(typeof(BlightOverlaysManager), nameof(BlightOverlaysManager.OnHighlightStarted), overlay);
+			PatchOverlay(typeof(RecipesOverlaysManager), nameof(RecipesOverlaysManager.OnHighlightStarted), overlay);
+			PatchOverlay(typeof(SpringsIndicatorController), nameof(SpringsIndicatorController.HighlightAll), overlay);
+			PatchOverlay(typeof(OreIndicatorsController), nameof(OreIndicatorsController.HighlightAll), overlay);
+			PatchOverlay(typeof(DepositsIndicatorsController), nameof(DepositsIndicatorsController.HighlightAllInput), overlay);
+			PatchOverlay(typeof(LakesIndicatorsController), nameof(LakesIndicatorsController.HighlightAllInput), overlay);
+			PatchOverlay(typeof(WorldSealIndicatorsController), nameof(WorldSealIndicatorsController.HighlightAllInput), overlay);
+			PatchOverlay(typeof(ModeService), nameof(ModeService.OnHighlightStarted), overlay);
 		}
+
+		private static void PatchOverlay(Type type, string method, HarmonyMethod prefix) {
+			try {
+				_harmony.Patch(AccessTools.Method(type, method), prefix: prefix);
+			} catch (Exception e) {
+				Main.Log?.Warning("[focus] overlay handler " + type.Name + "." + method + " not patched: " + e.Message);
+			}
+		}
+
+		private static bool OverlayStartPrefix(InputAction.CallbackContext context) => !Swallows(context.action);
 
 		private static void Unpatch() {
 			_harmony?.UnpatchSelf();

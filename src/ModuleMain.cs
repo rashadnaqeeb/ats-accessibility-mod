@@ -19,8 +19,10 @@ namespace ATSAccessibility {
 		private static bool _bootFocusPending;
 		// Tracks the host's master switch so turning the mod off releases the keyboard once.
 		private static bool _wasEnabled;
+#if DEBUG
 		// True once this assembly's Load has completed at least once.
 		private static bool _startedBefore;
+#endif
 
 		/// <summary>Where the mod's settings.json lives: survives a redeploy of the plugin folder.</summary>
 		private static string SettingsDir => Path.Combine(BepInEx.Paths.ConfigPath, "ATSAccessibility");
@@ -99,8 +101,8 @@ namespace ATSAccessibility {
 			// that has run before still starts, so the rollback to it can be watched.
 			if (!_startedBefore && File.Exists(Path.Combine(Main.ModDir, "dev-fail-load")))
 				throw new InvalidOperationException("dev-fail-load marker present: failing Load on purpose");
-#endif
 			_startedBefore = true;
+#endif
 			Main.Log.Log("module loaded");
 		}
 
@@ -121,15 +123,33 @@ namespace ATSAccessibility {
 				if (FocusMode.Active) _bootFocusPending = false; // silent: the first screen name says we're live
 			}
 
-			Localization.LocalizationManager.Tick(); // pick up a game language change
-			FocusMode.Tick();
-			InputManager.Tick();
-			ScreenManager.Tick();
-			UI.Navigation.TickTypeahead(); // typed letters into the type-ahead search, after dispatch
-			TypedText.EndFrame();          // drop characters nothing read this frame
+			// Each stage is contained: one that throws must not take the others down with it (a bad
+			// screen must not silence the keys, and the keys must not stop the screens).
+			Stage("localization", Localization.LocalizationManager.Tick); // pick up a game language change
+			Stage("focus", FocusMode.Tick);
+			Stage("input", InputManager.Tick);
+			Stage("screens", ScreenManager.Tick);
+			Stage("typeahead", UI.Navigation.TickTypeahead); // typed letters, after dispatch
+			Stage("typed text", TypedText.EndFrame);         // drop characters nothing read this frame
 #if DEBUG
-			Dev.DevGameRoutes.Tick();      // last: a key queued now is seen by next frame's poll
+			Stage("mute", Speech.SpeechManager.MuteWatch);
+			Stage("dev keys", Dev.DevGameRoutes.Tick);       // last: a key queued now is seen by next frame's poll
 #endif
+		}
+
+		// The last failure of each stage, so a stage that throws every frame is logged once, not 60 times a second.
+		private static readonly System.Collections.Generic.Dictionary<string, string> _stageErrors
+			= new System.Collections.Generic.Dictionary<string, string>();
+
+		private static void Stage(string what, Action run) {
+			try {
+				run();
+			} catch (Exception e) {
+				string message = e.GetType().Name + ": " + e.Message;
+				if (_stageErrors.TryGetValue(what, out string last) && last == message) return;
+				_stageErrors[what] = message;
+				Main.Log?.Error("[tick] " + what + ": " + e);
+			}
 		}
 
 		/// <summary>Undo everything Load did, each step guarded so one failure cannot skip the rest,

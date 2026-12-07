@@ -53,8 +53,10 @@ namespace ATSAccessibility.UI.Controls {
 			ExecuteEvents.Execute(target, data, ExecuteEvents.pointerUpHandler);
 			ExecuteEvents.Execute(target, data, ExecuteEvents.pointerClickHandler);
 			// Pointer down selects a Selectable, and the game's UI module sends Enter to the selected
-			// object later in the same frame. The key that caused this press must not press it again.
-			if (eventSystem.currentSelectedGameObject == target) eventSystem.SetSelectedGameObject(null);
+			// object later in the same frame. The key that caused this press must not press anything
+			// again: not this control, and not one the click handler selected in its place. A text
+			// field the click put the caret in keeps its selection.
+			if (eventSystem.currentSelectedGameObject != null && !GameState.TypingInField) eventSystem.SetSelectedGameObject(null);
 			return true;
 		}
 

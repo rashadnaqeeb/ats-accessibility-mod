@@ -10,8 +10,8 @@ namespace ATSAccessibility.Settings
     /// <see cref="NullableIntSetting"/>/<see cref="NullableBoolSetting"/>, replacing the old pattern of a
     /// magic "inherit" sentinel Choice inside the option list with externally-wired display resolution.
     /// Stores a nullable id: null = inheriting; the setting OWNS its resolution
-    /// (<see cref="ResolveInherited"/> returns the effective id it falls back to — the parent taxonomy
-    /// pick, the default speech config's same setting, the per-source global). The menu offers
+    /// (<see cref="ResolveInherited"/> returns the effective id it falls back to, such as the default
+    /// speech config's same setting). The menu offers
     /// <see cref="InheritOption"/> as the chooser's leading option (picking it calls <see cref="Reset"/>),
     /// and Backspace resets too, exactly like the nullable sliders/toggles.
     ///
@@ -106,7 +106,7 @@ namespace ATSAccessibility.Settings
             Changed?.Invoke(null);
         }
 
-        // Default = the declared default id (concrete for e.g. taxonomy sounds), or inherit when none.
+        // Default = the declared default id when there is one, or inherit when none.
         public override void ResetToDefault()
         {
             if (DefaultId == null) Reset();
@@ -114,6 +114,7 @@ namespace ATSAccessibility.Settings
         }
 
         public override object BoxedValue => LocalValue ?? InheritToken; // legacy disk format
+        public override bool IsDefault => LocalValue == DefaultId;
 
         public override void LoadValue(object value)
         {

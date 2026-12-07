@@ -90,7 +90,7 @@ namespace ATSAccessibility.Tests
         [Fact]
         public void VanishedTopRowLandsOnItsOwnListsNextRow()
         {
-            // Two Tab-stop lists (the loot window's containers). Taking the TOP row of the second
+            // Two Tab-stop lists (two storage lists). Taking the TOP row of the second
             // list must land on that list's next row — not walk backward into the first list's
             // last row (tester repro: "as if I'd pressed Shift+Tab"). Rows carry a landing group.
             var state = new GraphState();
@@ -100,20 +100,20 @@ namespace ATSAccessibility.Tests
             {
                 var b = new GraphBuilder();
                 b.BeginStop("src0");
-                b.AddItem(Id("s0:a"), Row("sword", "src0"));
-                b.AddItem(Id("s0:b"), Row("shield", "src0"));
+                b.AddItem(Id("s0:a"), Row("wood", "src0"));
+                b.AddItem(Id("s0:b"), Row("clay", "src0"));
                 b.BeginStop("src1");
-                if (!taken) b.AddItem(Id("s1:a"), Row("potion", "src1"));
-                b.AddItem(Id("s1:b"), Row("scroll", "src1"));
-                b.AddItem(Id("s1:c"), Row("gem", "src1"));
+                if (!taken) b.AddItem(Id("s1:a"), Row("planks", "src1"));
+                b.AddItem(Id("s1:b"), Row("bricks", "src1"));
+                b.AddItem(Id("s1:c"), Row("fabric", "src1"));
                 return b.Build();
             }, state);
 
             Assert.True(g.Rerender());
-            g.MoveStop(1, false); // into the second container, at its top row
+            g.MoveStop(1, false); // into the second list, at its top row
             Assert.Equal(Id("s1:a"), state.CurKey);
 
-            taken = true; // the top row is looted and vanishes
+            taken = true; // the top row is used up and vanishes
             Assert.True(g.Rerender());
             Assert.Equal(Id("s1:b"), state.CurKey); // its own list's next row
         }
@@ -302,8 +302,8 @@ namespace ATSAccessibility.Tests
         {
             // Menu row, raw block (its own internal wiring), menu row — all one stop. Menu wiring must
             // BREAK at the raw block (declaration order), and the stitcher wires the seams; otherwise
-            // the menu edges skip over the block and it becomes an unreachable island (the class
-            // progression grid between the skills list and the auto-level button).
+            // the menu edges skip over the block and it becomes an unreachable island (a table between
+            // a filter list and a confirm button).
             var state = new GraphState();
             var g = new KeyGraph(() => new GraphBuilder()
                 .AddItem(Id("above"), Vt("Above"))

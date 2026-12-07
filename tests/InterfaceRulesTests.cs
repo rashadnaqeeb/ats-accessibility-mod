@@ -6,7 +6,7 @@ using Xunit;
 [assembly: CollectionBehavior(DisableTestParallelization = true)]
 
 namespace ATSAccessibility.Tests {
-	/// <summary>The interface rules that differ from WOTR: terse speech by default, Left and Right
+	/// <summary>The interface rules this mod sets: terse speech by default, Left and Right
 	/// adjust only outside tables, and the details slot.</summary>
 	public class InterfaceRulesTests {
 		private static ControlId Id(string key) => ControlId.Structural(key);

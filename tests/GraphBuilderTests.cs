@@ -207,8 +207,8 @@ namespace ATSAccessibility.Tests
         [Fact]
         public void MixedStopStitchesMenuToRawVertically()
         {
-            // A stop with menu controls above raw sheet content (the inventory stash: search/sort/
-            // filters over the item table) must be arrow-traversable across the mode boundary.
+            // A stop with menu controls above raw sheet content (a warehouse: search/sort/
+            // filters over the goods table) must be arrow-traversable across the mode boundary.
             var render = new GraphBuilder()
                 .AddItem(Id("search"), Vt("Search"))
                 .StartRow().AddItem(Id("f1"), Vt("F1")).AddItem(Id("f2"), Vt("F2")).EndRow()
@@ -246,9 +246,6 @@ namespace ATSAccessibility.Tests
         public void GuardsRejectMisuse()
         {
             Assert.Null(new GraphBuilder().Build()); // empty = closed
-
-            var dup = new GraphBuilder().AddItem(Id("a"), Vt("A"));
-            Assert.Throws<InvalidOperationException>(() => dup.AddItem(Id("a"), Vt("A2")));
 
             Assert.Throws<ArgumentException>(() => new GraphBuilder().AddItem(Id("x"), new NodeVtable()));
         }

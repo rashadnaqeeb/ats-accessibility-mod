@@ -6,19 +6,20 @@ namespace ATSAccessibility
 {
     /// <summary>
     /// A composable speech value carrying its text (raw or localized) and resolving
-    /// it through a pipeline: localization lookup → {variable} substitution → rich-text
-    /// strip. Ported from SayTheSpire2; adapted to WotR TMP rich text. Template vars
-    /// are stored as Messages so any Message passed in resolves lazily at the parent's
-    /// Resolve time. Compose with the + operator or Message.Join.
+    /// it through a pipeline: localization lookup, then {variable} substitution, then
+    /// rich-text strip (the game's texts are TextMeshPro rich text). Ported from
+    /// SayTheSpire2. Template vars are stored as Messages so any Message passed in resolves
+    /// lazily at the parent's Resolve time. Compose with the + operator or Message.Join.
     ///
-    /// Localization isn't wired yet: <see cref="LocalizationResolver"/> is null, so use
-    /// <see cref="Raw(string)"/> for now; swapping a literal to <see cref="Localized"/>
-    /// later is a per-string change, not a type-wide refactor (the whole point of having
-    /// Message everywhere from the start).
+    /// The mod's own words come from the string tables under <c>assets/locale</c>:
+    /// <see cref="Localized(string, string)"/> looks a key up through
+    /// <see cref="LocalizationResolver"/>, which the localization manager installs at load
+    /// (<c>Loc.T</c> is the shorthand for an immediate string). <see cref="Raw(string)"/> is
+    /// for text that comes from the game, which is already localized: pass it through.
     /// </summary>
     public class Message
     {
-        /// <summary>table, key → localized string (or null). Set during init once localization exists.</summary>
+        /// <summary>table, key to localized string (or null). Installed by the localization manager at load.</summary>
         public static System.Func<string, string, string> LocalizationResolver { get; set; }
 
         private static readonly Regex VariablePattern = new Regex(@"\{(\w+)\}", RegexOptions.Compiled);

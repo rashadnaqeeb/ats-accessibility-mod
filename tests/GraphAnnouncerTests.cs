@@ -215,10 +215,10 @@ namespace ATSAccessibility.Tests
         [Fact]
         public void ContextChangeAtSameDepthReadsNewLevel()
         {
-            var from = Node("Fireball", Context("Level 1 spells", "table"));
-            var to = Node("Haste", Context("Level 2 spells", "table"));
+            var from = Node("Wood", Context("Raw materials", "table"));
+            var to = Node("Planks", Context("Building materials", "table"));
 
-            Assert.Equal("Level 2 spells, table, Haste", GraphAnnouncer.Compose(from, to));
+            Assert.Equal("Building materials, table, Planks", GraphAnnouncer.Compose(from, to));
         }
     }
 }

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Copy the built mod into the rig. A build never does this itself.
-#   tools/rig/deploy.sh <rig path> [--module-only] [--release]
+#   tools/rig/deploy.sh <rig path> [--module-only]
 # Build first: dotnet build. Then, with the game running, a module-only deploy followed by
 #   curl -X POST --data '' http://127.0.0.1:8773/reload
 # swaps the new module in without a restart. A full deploy needs the game stopped (the host
@@ -19,7 +19,6 @@ module_only=0
 for arg in "$@"; do
   case $arg in
     --module-only) module_only=1 ;;
-    --release) config=Release ;;
     *) die "unknown option $arg" ;;
   esac
 done
@@ -53,6 +52,7 @@ if [ "$module_only" = 0 ]; then
   if [ -f "$bridge" ]; then cp -f "$bridge" "$dest/"; fi
 fi
 
+# Only debug builds go to the rig: a release build has no mute and no dev server.
 if [ "$config" = Debug ]; then
   : > "$dest/dev-server"
   : > "$dest/dev-mute"

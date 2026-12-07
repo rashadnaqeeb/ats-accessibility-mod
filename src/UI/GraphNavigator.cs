@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using ATSAccessibility.Input;
 using ATSAccessibility.UI.Graph;
@@ -35,6 +36,25 @@ namespace ATSAccessibility.UI {
 
 		public GraphNavigator() {
 			_search.OnNoMatch = text => Speak(Loc.T("common.search.no_match", new { text }), interrupt: true);
+			// The graph core reports the failures it contains (a throwing label, a duplicate id) here.
+			// Navigation.Reset replaces the navigator, and with it this hook, on every module load.
+			GraphErrors.OnError = message => LogOnce(Screen, message);
+		}
+
+		// ---- failure containment: a screen that throws reads as empty (or loses one part) instead of
+		// aborting the module tick. Each distinct failure is logged once per screen, not every frame.
+		private readonly HashSet<string> _loggedErrors = new HashSet<string>();
+		private const int MaxLoggedErrors = 256; // a fault whose message varies cannot grow this forever
+
+		private void LogOnce(Screens.Screen screen, string message) {
+			string key;
+			try {
+				key = screen?.Key ?? "no screen";
+			} catch {
+				key = screen.GetType().Name;
+			}
+			if (_loggedErrors.Count >= MaxLoggedErrors || !_loggedErrors.Add(key + "|" + message)) return;
+			Main.Log?.Error("[nav] " + key + ": " + message);
 		}
 
 
@@ -101,11 +121,17 @@ namespace ATSAccessibility.UI {
 		/// <summary>The focused node id in the persistent cursor (null when nothing is focused).</summary>
 		internal ControlId CursorId => _state?.CurKey;
 
-		// Screens declare fresh from live game state on every render (immediate mode).
+		// Screens declare fresh from live game state on every render (immediate mode). A build that
+		// throws gives no render: the screen reads as empty until its build succeeds again.
 		private GraphRender BuildRender(Screens.Screen screen) {
-			var b = new GraphBuilder(_state.Expanded); // groups consult the persistent expansion set
-			screen.Build(b);
-			return b.Build();
+			try {
+				var b = new GraphBuilder(_state.Expanded); // groups consult the persistent expansion set
+				screen.Build(b);
+				return b.Build();
+			} catch (Exception e) {
+				LogOnce(screen, "build threw: " + e);
+				return null;
+			}
 		}
 
 		public override void Blur() {
@@ -125,8 +151,8 @@ namespace ATSAccessibility.UI {
 
 			// Throttle the IDLE rebuild: every input path rerenders on its own before acting, so this
 			// per-frame pull only needs to catch content appearing, external focus drift, and live-state
-			// flips — none of which need 60Hz. A full screen.Build each frame burned ~6ms + Boehm GC
-			// churn on big item tables (audible-fans vendor lag repro, 2026-08-18). On throttled frames
+			// flips, none of which need 60Hz. A full screen.Build each frame costs milliseconds and
+			// garbage-collector churn on big tables. On throttled frames
 			// still watch the focused node's live parts against the cached render (closures read live
 			// game state, so value flips are caught at full rate; only structure lags ~100ms).
 			bool mustRender = _state.CurKey == null || _pendingFocus != null || _pendingStop != null;
@@ -233,8 +259,11 @@ namespace ATSAccessibility.UI {
 				} else if (action.Key == "ui.end" && _search.ResultCount > 0) {
 					_search.JumpToLastResult();
 					return true;
-				} else if (InputManager.Injecting && InjectedSearchKey(action)) return true;
-				else if (FiredFromSearchKey(action)) return true; // reserved key: TickTypeahead owns it
+				}
+#if DEBUG
+				else if (InputManager.Injecting && InjectedSearchKey(action)) return true;
+#endif
+				else if (FiredFromSearchKey(action, arrows: _search.ResultCount > 0)) return true; // reserved key: TickTypeahead owns it
 				else ClearSearch(announce: false);
 			}
 
@@ -480,9 +509,21 @@ namespace ATSAccessibility.UI {
 		private int _searchHeldDir;
 		private float _searchRepeatIn;
 
+		/// <summary>Whether typed characters go to the type-ahead now: focus mode is on and the navigator
+		/// has a focused node on a screen that allows the search and does not capture raw input. The
+		/// input layer reads this too: while it holds, keys that type a character belong to the search
+		/// and no category below UI fires on them (<see cref="InputManager.TypesCharacter"/>).</summary>
+		public bool TypeaheadLive => Screen != null && !Screen.CapturesRawInput && Screen.AllowsTypeahead
+			&& FocusMode.Active && _graph?.CurrentNode != null;
+
 		public override void TickTypeahead() {
-			if (Screen == null || Screen.CapturesRawInput || !Screen.AllowsTypeahead
-				|| !FocusMode.Active || _graph?.CurrentNode == null) {
+			// The keys belong to someone else (a game text field, a mod text entry, a raw-capture
+			// screen): the same stand-down the input dispatch observes, so typed letters never search.
+			if (InputManager.StandingDown) {
+				if (_search.IsSearchActive || _search.HasBuffer) ClearSearch(announce: false);
+				return;
+			}
+			if (!TypeaheadLive) {
 				if (_search.IsSearchActive || _search.HasBuffer) ClearSearch(announce: false);
 				_lastTypeaheadScreen = Screen;
 				return;
@@ -535,20 +576,23 @@ namespace ATSAccessibility.UI {
 			return true;
 		}
 
-		// A key the type-ahead reads for itself while a search is live (letters, Space, Up/Down,
-		// Escape): the action it is also bound to stands aside. Physical keys only; an injected press
-		// has no held key, so OnInputJustPressed handles it directly.
-		private static bool FiredFromSearchKey(InputAction action) {
+		// A key the type-ahead reads for itself while a search is live (letters, Space, Escape, and
+		// Up/Down when <paramref name="arrows"/>: only while there are results to step through): the
+		// action it is also bound to stands aside. Physical keys only; an injected press has no held
+		// key, so OnInputJustPressed handles it directly.
+		private static bool FiredFromSearchKey(InputAction action, bool arrows) {
 			foreach (var b in action.Bindings) {
 				if (!(b is KeyboardBinding kb) || kb.Ctrl || kb.Alt || !kb.Held()) continue;
 				if (kb.Key >= UnityEngine.InputSystem.Key.A && kb.Key <= UnityEngine.InputSystem.Key.Z) return true;
-				if (!kb.Shift && (kb.Key == UnityEngine.InputSystem.Key.Space
-					|| kb.Key == UnityEngine.InputSystem.Key.UpArrow || kb.Key == UnityEngine.InputSystem.Key.DownArrow
-					|| kb.Key == UnityEngine.InputSystem.Key.Escape)) return true;
+				if (kb.Shift) continue;
+				if (kb.Key == UnityEngine.InputSystem.Key.Space || kb.Key == UnityEngine.InputSystem.Key.Escape) return true;
+				if (arrows && (kb.Key == UnityEngine.InputSystem.Key.UpArrow
+					|| kb.Key == UnityEngine.InputSystem.Key.DownArrow)) return true;
 			}
 			return false;
 		}
 
+#if DEBUG
 		// An injected press during a live search does what the physical key would: Up/Down step the
 		// results, Escape clears the search, Space extends it.
 		private bool InjectedSearchKey(InputAction action) {
@@ -560,6 +604,7 @@ namespace ATSAccessibility.UI {
 				default: return false;
 			}
 		}
+#endif
 
 		private void TypeChar(char c) {
 			// A fresh search remembers the column you're on — every result lands there (row changes,
@@ -579,12 +624,14 @@ namespace ATSAccessibility.UI {
 		// starts with '<', losing to a plain "DLC" substring match.
 		private static string SearchTextOf(GraphNode n) {
 			string t;
-			if (n.Vtable.SearchText != null) t = n.Vtable.SearchText();
-			else {
-				var first = n.Vtable.Announcements != null && n.Vtable.Announcements.Count > 0
-					? n.Vtable.Announcements[0] : null;
-				t = first?.Text?.Invoke();
-			}
+			if (n.Vtable.SearchText != null) {
+				try {
+					t = n.Vtable.SearchText();
+				} catch (Exception e) {
+					GraphErrors.Report("search text threw: " + e);
+					t = null;
+				}
+			} else t = GraphAnnouncer.FirstPartText(n);
 			return t == null ? null : TextUtil.StripRichText(t);
 		}
 

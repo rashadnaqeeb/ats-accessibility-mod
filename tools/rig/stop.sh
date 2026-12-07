@@ -7,7 +7,7 @@ here=$(cd "$(dirname "$0")" && pwd)
 
 rig=$(rig_path "${1:-}") || exit 1
 
-if dev_up; then
+if dev_up "$rig"; then
   curl -s -m 5 -X POST --data '' "$DEV_URL/quit" > /dev/null
   i=0
   while rig_running "$rig" && [ $i -lt 20 ]; do sleep 1; i=$((i + 1)); done

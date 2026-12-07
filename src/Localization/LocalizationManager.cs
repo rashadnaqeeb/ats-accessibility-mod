@@ -38,8 +38,10 @@ namespace ATSAccessibility.Localization {
 		/// <summary>The language folder in use.</summary>
 		public static string Language => _language;
 
+#if DEBUG
 		/// <summary>Dev override: when set, this language folder is used whatever the game says.</summary>
 		public static string ForcedLanguage;
+#endif
 
 		private static string Root => Path.Combine(Main.ModDir, "assets", "locale");
 
@@ -65,7 +67,10 @@ namespace ATSAccessibility.Localization {
 
 		/// <summary>Poll the game's language; load the matching folder when it changes.</summary>
 		public static void Tick() {
-			string code = ForcedLanguage ?? CurrentGameCode();
+			string code = CurrentGameCode();
+#if DEBUG
+			if (ForcedLanguage != null) code = ForcedLanguage;
+#endif
 			if (code == _gameCode) return;
 			_gameCode = code;
 			string lang = !string.IsNullOrEmpty(code) && Directory.Exists(Path.Combine(Root, code)) ? code : Fallback;

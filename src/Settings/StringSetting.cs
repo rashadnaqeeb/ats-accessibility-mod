@@ -3,8 +3,8 @@ using Newtonsoft.Json.Linq;
 
 namespace ATSAccessibility.Settings
 {
-    /// <summary>A free-text setting (persisted as a JSON string). Used for things like the overlay-id
-    /// list and per-overlay display names. Often <see cref="Setting.Hidden"/> (edited indirectly).</summary>
+    /// <summary>A free-text setting (persisted as a JSON string). Often <see cref="Setting.Hidden"/>
+    /// (edited indirectly).</summary>
     public sealed class StringSetting : Setting
     {
         public string Default { get; }
@@ -32,6 +32,7 @@ namespace ATSAccessibility.Settings
         }
 
         public override object BoxedValue => Value;
+        public override bool IsDefault => Value == Default;
 
         public override void LoadValue(object value)
         {

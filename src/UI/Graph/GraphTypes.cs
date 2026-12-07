@@ -128,7 +128,7 @@ namespace ATSAccessibility.UI.Graph
         /// node's stop with no remembered position, the first node whose hint is true is where focus
         /// lands (before the generic "selected radio/tab" rule, which such lists don't satisfy —
         /// their items say on/off, not selected). Opt-in per list: a settings page must NOT jump to
-        /// its first enabled toggle; a spell picker with a slot already filled should.</summary>
+        /// its first enabled toggle; a pick-several list with a pick already made should.</summary>
         public Func<bool> LandHere;
 
         /// <summary>Optional. Value adjust (a slider, a number): sign is -1 (decrease) / +1 (increase),

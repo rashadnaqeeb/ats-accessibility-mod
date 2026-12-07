@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Text;
 
 namespace ATSAccessibility.Input {
 	/// <summary>
@@ -14,8 +13,13 @@ namespace ATSAccessibility.Input {
 	/// every other press fires its handler directly. With focus mode off only Global is live, so the
 	/// game keeps its own keys.
 	///
-	/// The dev server drives the same dispatch point with <see cref="Inject"/>: the game window never
-	/// has focus during automated tests, so no physical key ever reaches the game there.
+	/// Type-ahead letters shadow too: while the navigator's type-ahead is live, a key that types a
+	/// character belongs to the search, so a lower category's binding on that key stands aside (see
+	/// <see cref="TypesCharacter"/>).
+	///
+	/// In debug builds the dev server drives the same dispatch point with Inject: the game window
+	/// never has focus during automated tests, so no physical key ever reaches the game there. Release
+	/// builds contain no injection code.
 	/// </summary>
 	public static class InputManager {
 		private static readonly List<InputAction> _actions = new List<InputAction>();
@@ -28,9 +32,11 @@ namespace ATSAccessibility.Input {
 		/// <summary>True while a mod-driven text entry owns the keyboard; the mod stands down.</summary>
 		public static bool SuppressInput;
 
+#if DEBUG
 		/// <summary>True while an injected action is being dispatched (dev server). Code that reads
 		/// physical key state to decide what a press means (the type-ahead's held arrows) checks this.</summary>
 		public static bool Injecting { get; private set; }
+#endif
 
 		/// <summary>Register an action. <paramref name="labelKey"/> is the string-table key of its
 		/// spoken name, in the registering area's table. A duplicate <paramref name="key"/> is a
@@ -87,6 +93,12 @@ namespace ATSAccessibility.Input {
 		// focus mode off = Global only. Then walk categories in priority order marking bindings live,
 		// shadowing any identical chord already claimed by a higher-priority category. Same-category
 		// duplicates are both live (the rebind capture prevents them; first wins).
+		//
+		// The type-ahead rule: while the type-ahead is live (the navigator has focus on a screen that
+		// allows it), every category ranked below UI loses its bindings on keys that type a character,
+		// bare or with Shift alone, exactly as if UI had bound them: typing S searches and does not
+		// also fire a map shortcut on S. Global ranks last unless a screen lists it, so the rule
+		// covers it too. Ctrl and Alt chords and non-printing keys (F-keys, arrows, Enter) are untouched.
 		private static void RebuildLive() {
 			_activeCats.Clear();
 			if (FocusMode.Active) {
@@ -102,6 +114,9 @@ namespace ATSAccessibility.Input {
 
 			_live.Clear();
 			_chordRank.Clear();
+			_typeaheadShadowed.Clear();
+			int uiRank = _activeCats.IndexOf(InputCategory.UI);
+			bool typeahead = uiRank >= 0 && TypeaheadLive();
 			for (int rank = 0; rank < _activeCats.Count; rank++) {
 				var cat = _activeCats[rank];
 				for (int i = 0; i < _actions.Count; i++) {
@@ -109,6 +124,10 @@ namespace ATSAccessibility.Input {
 					if (a.Category != cat) continue;
 					for (int j = 0; j < a.Bindings.Count; j++) {
 						var b = a.Bindings[j];
+						if (typeahead && rank > uiRank && TypesCharacter(b)) {
+							_typeaheadShadowed.Add(b);
+							continue; // claimed by the type-ahead
+						}
 						var chord = b.Chord;
 						if (_chordRank.TryGetValue(chord, out int owner)) {
 							if (owner < rank) continue; // shadowed by a higher category
@@ -117,6 +136,38 @@ namespace ATSAccessibility.Input {
 					}
 				}
 			}
+		}
+
+		/// <summary>True while the mod is not reading keys: the player is typing in a game text field, a
+		/// mod text entry owns the keyboard, or the focused screen captures raw input. The same test
+		/// <see cref="Tick"/> stands down on, for code outside the dispatch that also reads keys (the
+		/// type-ahead's typed letters).</summary>
+		public static bool StandingDown => StandDownReason() != null;
+
+		// Bindings this frame's type-ahead rule took out of the live set.
+		private static readonly HashSet<InputBinding> _typeaheadShadowed = new HashSet<InputBinding>();
+
+		private static bool TypeaheadLive() {
+			try {
+				return ATSAccessibility.UI.Navigation.Active is ATSAccessibility.UI.GraphNavigator nav && nav.TypeaheadLive;
+			} catch (Exception e) {
+				Main.Log?.Error("[input] type-ahead check threw: " + e.Message);
+				return false;
+			}
+		}
+
+		/// <summary>Whether a binding is a key that types a character (a letter, a digit, Space, or a
+		/// punctuation key of the main block, including the layout-specific OEM keys), bare or with
+		/// Shift alone. Such a binding in a category below UI stands aside while the type-ahead is
+		/// live. The numpad is left out: it doubles as a navigation pad.</summary>
+		public static bool TypesCharacter(InputBinding binding) {
+			if (!(binding is KeyboardBinding kb) || kb.Ctrl || kb.Alt) return false;
+			var k = kb.Key;
+			return k == UnityEngine.InputSystem.Key.Space
+				|| (k >= UnityEngine.InputSystem.Key.Backquote && k <= UnityEngine.InputSystem.Key.Equals)
+				|| (k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z)
+				|| (k >= UnityEngine.InputSystem.Key.Digit1 && k <= UnityEngine.InputSystem.Key.Digit0)
+				|| (k >= UnityEngine.InputSystem.Key.OEM1 && k <= UnityEngine.InputSystem.Key.OEM5);
 		}
 
 		// Why the mod is not reading keys this frame, or null when it is.
@@ -139,7 +190,9 @@ namespace ATSAccessibility.Input {
 			RebuildLive(); // this frame's category claims and chord shadowing
 
 			string standDown = StandDownReason();
+#if DEBUG
 			DrainInjection(standDown);
+#endif
 			if (standDown != null) return;
 
 			// Typematic repeat: fire once, pause, then repeat while held, at the user's own OS
@@ -183,6 +236,7 @@ namespace ATSAccessibility.Input {
 			return consumed;
 		}
 
+#if DEBUG
 		// ---- injection (dev server) ----
 
 		private static readonly Queue<string> _injected = new Queue<string>();
@@ -202,7 +256,7 @@ namespace ATSAccessibility.Input {
 		/// (shadowed by Y)", or "standing down: ...".</summary>
 		public static string Inject(string actionKey) {
 			if (Find(actionKey) == null) {
-				var sb = new StringBuilder("unknown action: " + actionKey + "\nregistered:");
+				var sb = new System.Text.StringBuilder("unknown action: " + actionKey + "\nregistered:");
 				foreach (var a in _actions) sb.Append(' ').Append(a.Key);
 				return sb.ToString();
 			}
@@ -242,12 +296,15 @@ namespace ATSAccessibility.Input {
 			if (action.Bindings.Count == 0) return null;
 			for (int i = 0; i < action.Bindings.Count; i++)
 				if (_live.Contains(action.Bindings[i])) return null;
+			for (int i = 0; i < action.Bindings.Count; i++)
+				if (_typeaheadShadowed.Contains(action.Bindings[i])) return "type-ahead";
 			string chord = action.Bindings[0].Chord;
 			foreach (var a in _actions)
 				foreach (var b in a.Bindings)
 					if (b.Chord == chord && _live.Contains(b)) return a.Key;
 			return "another category";
 		}
+#endif
 
 		/// <summary>Forget every action, hook and queued injection, and drop the keyboard subscription.
 		/// Called from module Dispose, so loading the module again cannot register anything twice.</summary>
@@ -256,11 +313,14 @@ namespace ATSAccessibility.Input {
 			_activeCats.Clear();
 			_live.Clear();
 			_chordRank.Clear();
+			_typeaheadShadowed.Clear();
+#if DEBUG
 			_injected.Clear();
 			LastInjectOutcome = null;
+			Injecting = false;
+#endif
 			TypingInGameField = null;
 			SuppressInput = false;
-			Injecting = false;
 			TypedText.Shutdown();
 		}
 	}

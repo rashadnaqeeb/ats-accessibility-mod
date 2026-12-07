@@ -69,13 +69,41 @@ namespace ATSAccessibility.Screens {
 		}
 
 		/// <summary>Active screens, ordered bottom (low layer) to top (high layer). The sort is stable,
-		/// so screens on the same layer keep their registration order.</summary>
+		/// so screens on the same layer keep their registration order. A screen whose IsActive or
+		/// Layer throws counts as inactive this frame.</summary>
 		private static List<Screen> Resolve() {
 			var active = new List<Screen>();
-			if (Suspended != null && Suspended()) return active;
-			for (int i = 0; i < _registered.Count; i++)
-				if (SafeIsActive(_registered[i])) active.Add(_registered[i]);
-			return active.OrderBy(s => s.Layer).ToList();
+			if (SafeSuspended()) return active;
+			var layers = new Dictionary<Screen, int>();
+			for (int i = 0; i < _registered.Count; i++) {
+				var s = _registered[i];
+				if (SafeIsActive(s) && SafeRead(() => s.Layer, s, "Layer", out int layer)) {
+					active.Add(s);
+					layers[s] = layer;
+				}
+			}
+			return active.OrderBy(s => layers[s]).ToList();
+		}
+
+		private static bool SafeSuspended() {
+			try {
+				return Suspended != null && Suspended();
+			} catch (Exception e) {
+				Main.Log?.Error("ScreenManager.Suspended threw: " + e.Message);
+				return false;
+			}
+		}
+
+		// Read one screen property, logging a throw. False when it threw (value is then default).
+		private static bool SafeRead<T>(Func<T> read, Screen s, string what, out T value) {
+			try {
+				value = read();
+				return true;
+			} catch (Exception e) {
+				Main.Log?.Error("Screen." + what + " threw for '" + (s?.Key ?? "?") + "': " + e.Message);
+				value = default(T);
+				return false;
+			}
 		}
 
 		private static bool SafeIsActive(Screen s) {
@@ -89,12 +117,17 @@ namespace ATSAccessibility.Screens {
 
 		// Diff the polled active set against the persistent stack: pop outer screens that went inactive
 		// (each with its whole child subtree, top to bottom) and push newly active ones (bottom to top).
+		// The new stack is committed even when a hook throws, so the same screens never pop or push
+		// again next frame.
 		private static void ApplyDiff(List<Screen> desired) {
-			for (int i = _stack.Count - 1; i >= 0; i--)
-				if (!desired.Contains(_stack[i])) PopTree(_stack[i]);
-			for (int i = 0; i < desired.Count; i++)
-				if (!_stack.Contains(desired[i])) { var s = desired[i]; Safe(() => s.OnPush(), s, "OnPush"); }
-			_stack = desired;
+			try {
+				for (int i = _stack.Count - 1; i >= 0; i--)
+					if (!desired.Contains(_stack[i])) { var s = _stack[i]; Safe(() => PopTree(s), s, "pop"); }
+				for (int i = 0; i < desired.Count; i++)
+					if (!_stack.Contains(desired[i])) { var s = desired[i]; Safe(() => s.OnPush(), s, "OnPush"); }
+			} finally {
+				_stack = desired;
+			}
 		}
 
 		// An outer screen leaving the stack disposes its child subtree (deepest first), then OnPops itself.
@@ -102,7 +135,8 @@ namespace ATSAccessibility.Screens {
 			if (s.ActiveChild != null) s.RemoveChild(s.ActiveChild);
 			Safe(() => s.OnPop(), s, "OnPop");
 			// Closing a screen clears its nav state (reopening starts fresh), except screens that opt out.
-			if (!s.KeepStateOnPop) ATSAccessibility.UI.Navigation.ScreenClosed(s);
+			SafeRead(() => s.KeepStateOnPop, s, "KeepStateOnPop", out bool keep);
+			if (!keep) ATSAccessibility.UI.Navigation.ScreenClosed(s);
 		}
 
 		// Re-attach the navigator whenever the deepest (focused) screen changes, from an outer push/pop
@@ -119,11 +153,15 @@ namespace ATSAccessibility.Screens {
 			ATSAccessibility.UI.Navigation.Attach(cur);
 			// Closing a window the player opened from the map lands back on the map, not on the HUD
 			// control that opened it.
-			if (cur != null && cur.StartUnfocused && prev != null && prev.IsPlayerWindow)
+			if (cur != null && prev != null
+				&& SafeRead(() => cur.StartUnfocused, cur, "StartUnfocused", out bool unfocused) && unfocused
+				&& SafeRead(() => prev.IsPlayerWindow, prev, "IsPlayerWindow", out bool window) && window)
 				ATSAccessibility.UI.Navigation.Blur();
 		}
 
-		private static void Safe(Action a, Screen s, string hook) {
+		/// <summary>Run one screen hook, logging a throw instead of letting it escape the tick. Also
+		/// used by <see cref="Screen"/> for its child screens' hooks.</summary>
+		internal static void Safe(Action a, Screen s, string hook) {
 			try { a(); } catch (Exception e) { Main.Log?.Error("Screen." + hook + " threw for '" + (s?.Key ?? "?") + "': " + e); }
 		}
 

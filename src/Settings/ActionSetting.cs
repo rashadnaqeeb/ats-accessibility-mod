@@ -2,8 +2,8 @@ using System;
 
 namespace ATSAccessibility.Settings
 {
-    /// <summary>A settings-menu BUTTON: no value, nothing persisted — activating it runs
-    /// <see cref="Run"/> (e.g. the Enhancements "claim earned achievements" sweep).</summary>
+    /// <summary>A settings-menu BUTTON: no value, nothing persisted. Activating it runs
+    /// <see cref="Run"/>.</summary>
     public sealed class ActionSetting : Setting
     {
         public Action Run { get; set; }
@@ -16,6 +16,7 @@ namespace ATSAccessibility.Settings
 
         public override bool IncludeInPath => false; // never a saved key
         public override object BoxedValue => null;   // not serialized
+        public override bool IsDefault => true;      // holds no value
         public override void LoadValue(object value) { }
     }
 }

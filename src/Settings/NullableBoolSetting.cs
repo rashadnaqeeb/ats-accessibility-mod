@@ -7,8 +7,9 @@ namespace ATSAccessibility.Settings
     /// A bool override that inherits from a global <see cref="Fallback"/> setting (ported from
     /// SayTheSpire2). Stores <c>bool?</c>: null = inherit, true/false = explicit override. The menu renders
     /// it as a checkbox showing the RESOLVED value (the user never sees "inherit"); toggling writes an
-    /// explicit value, and the secondary action <see cref="Reset"/>s it back to inherit. Only an explicit
-    /// value is persisted (null isn't), so the file holds just real overrides. Used for per-element-type
+    /// explicit value, and the secondary action <see cref="Reset"/>s it back to inherit. Like every
+    /// setting it is persisted only when it differs from its default, so the file holds just real
+    /// overrides (inherit saves as JSON null where the default is explicit). Used for per-element-type
     /// announcement overrides.
     /// </summary>
     public sealed class NullableBoolSetting : Setting, INullableSetting
@@ -17,7 +18,7 @@ namespace ATSAccessibility.Settings
         public bool? LocalValue { get; private set; }
 
         // The out-of-box state: null = inherit (the norm); an explicit value makes the override itself
-        // the default (e.g. ally sonar pings default OFF while the units category defaults on).
+        // the default (a part that is off by default while its category's global toggle is on).
         private readonly bool? _default;
 
         public NullableBoolSetting(string key, string label, BoolSetting fallback, string localizationKey = "",
@@ -59,7 +60,8 @@ namespace ATSAccessibility.Settings
             ModSettings.MarkDirty();
         }
 
-        public override object BoxedValue => LocalValue.HasValue ? (object)LocalValue.Value : null; // null → not saved
+        public override object BoxedValue => LocalValue.HasValue ? (object)LocalValue.Value : null; // null = inherit
+        public override bool IsDefault => LocalValue == _default;
 
         public override void LoadValue(object value)
         {

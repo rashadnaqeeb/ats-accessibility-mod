@@ -122,7 +122,7 @@ namespace ATSAccessibility.UI.Graph
             {
                 // Stable synthetic identity so cross-render chain diffs match up — SCOPED BY THE STOP:
                 // a purely label-pathed id collided for same-named contexts on different stops (two
-                // "Corpse of Mongrel" loot lists), so the announcer's prefix diff thought focus never
+                // lists both titled "Storage"), so the announcer's prefix diff thought focus never
                 // left the first one and tabbing spoke just the bare item.
                 Id = ControlId.Structural("ctx:" + _stopKey + ":" + (parent?.Id.StructuralKey ?? "") + "/" + label),
                 Vtable = new NodeVtable { Announcements = anns },
@@ -155,12 +155,14 @@ namespace ATSAccessibility.UI.Graph
         {
             if (id == null) throw new ArgumentNullException(nameof(id));
             if (_currentRow != null) throw new InvalidOperationException("Cannot begin a group inside an open row");
-            bool isExpanded = expanded ?? (_expansion != null ? _expansion.Contains(id) : defaultExpanded);
+            // The header is made first so a duplicate id's numbered key is the one the expansion set
+            // is consulted with (the engine expands and collapses by the header's id).
+            GraphNode header = Suppressed ? null : MakeNode(id, vtable);
+            var key = header?.Id ?? id;
+            bool isExpanded = expanded ?? (_expansion != null ? _expansion.Contains(key) : defaultExpanded);
 
-            GraphNode header = null;
-            if (!Suppressed)
+            if (header != null)
             {
-                header = MakeNode(id, vtable);
                 header.Expandable = true;
                 header.Expanded = isExpanded;
                 var row = new Row { StopKey = _stopKey };
@@ -263,10 +265,9 @@ namespace ATSAccessibility.UI.Graph
             if (id == null) throw new ArgumentNullException(nameof(id));
             if (vtable == null || vtable.Announcements == null || vtable.Announcements.Count == 0)
                 throw new ArgumentException("A control must have at least one announcement", nameof(vtable));
-            if (!_ids.Add(id)) throw new InvalidOperationException("Duplicate control id: " + id);
             var node = new GraphNode
             {
-                Id = id,
+                Id = Unique(id),
                 Vtable = vtable,
                 Parent = CurrentParent,
                 StopKey = _stopKey,
@@ -275,6 +276,28 @@ namespace ATSAccessibility.UI.Graph
             _declared.Add(node);
             return node;
         }
+
+        // The id a new node gets: its own, or for a colliding id a numbered one (the second
+        // declaration "#2", the third "#3"), so a screen with a duplicate stays readable instead of
+        // the whole build failing. The numbering follows declaration order, so it is the same every
+        // rebuild and focus stays put. Each colliding id is reported once per build.
+        private ControlId Unique(ControlId id)
+        {
+            if (_ids.Add(id)) return id;
+            int n = _lastOrdinal.TryGetValue(id, out var last) ? last : 1;
+            ControlId numbered;
+            do
+            {
+                n++;
+                numbered = id.WithOrdinal(n);
+            } while (!_ids.Add(numbered));
+            if (!_lastOrdinal.ContainsKey(id)) GraphErrors.Report("duplicate control id: " + id);
+            _lastOrdinal[id] = n;
+            return numbered;
+        }
+
+        // Per colliding id, the last ordinal handed out.
+        private readonly Dictionary<ControlId, int> _lastOrdinal = new Dictionary<ControlId, int>();
 
         // ---- build ----
 
@@ -412,8 +435,8 @@ namespace ATSAccessibility.UI.Graph
         {
             // Segment rows in DECLARATION order: within a stop, consecutive menu rows chain vertically
             // only when no raw node was declared between them. Interleaved raw content (a sheet between
-            // menu controls, e.g. the class progression grid between the skills list and the auto-level
-            // button) BREAKS the chain — StitchModeBoundaries wires the seams. Without the break, menu
+            // menu controls, such as a table between a filter list and a confirm button) BREAKS the
+            // chain, and StitchModeBoundaries wires the seams. Without the break, menu
             // edges would skip straight over the raw block; the stitcher (which only fills missing
             // edges) would find the gap already bridged, leaving the block an unreachable island.
             var byStop = new List<List<Row>>();

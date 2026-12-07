@@ -68,8 +68,15 @@ namespace ATSAccessibility.Settings
 
         public virtual bool IsRoot => false;
 
-        /// <summary>The value to serialize (null for categories — they're not persisted directly).</summary>
+        /// <summary>The value to serialize (null for categories and buttons, which hold none; null for a
+        /// nullable override that inherits, which saves as JSON null).</summary>
         public abstract object BoxedValue { get; }
+
+        /// <summary>Whether the setting holds its registration-time default. Only settings that differ
+        /// from their default are written to the file, so a default changed in a later version takes
+        /// effect on a machine that never changed the setting. Categories and buttons hold no value and
+        /// always answer true.</summary>
+        public abstract bool IsDefault { get; }
 
         /// <summary>Load a value from deserialized JSON (a Newtonsoft JToken).</summary>
         public abstract void LoadValue(object value);

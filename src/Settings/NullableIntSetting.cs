@@ -8,8 +8,8 @@ namespace ATSAccessibility.Settings
     /// <see cref="NullableBoolSetting"/>. Stores <c>int?</c>: null = inherit, a value = explicit override.
     /// The menu renders it as a slider over the RESOLVED value (the user never sees a raw "inherit" slot);
     /// stepping writes an explicit value, the secondary action <see cref="Reset"/>s back to inherit, and
-    /// only an explicit value is persisted (null isn't). Used for per-speech-config handler params (SAPI
-    /// rate/volume/boost) that follow the default config until deliberately overridden.
+    /// only an explicit value is persisted (inherit is the default). Used for per-speech-config
+    /// parameters (rate, volume) that follow the default config until deliberately overridden.
     /// </summary>
     public sealed class NullableIntSetting : Setting, INullableSetting
     {
@@ -51,7 +51,8 @@ namespace ATSAccessibility.Settings
             ModSettings.MarkDirty();
         }
 
-        public override object BoxedValue => LocalValue.HasValue ? (object)LocalValue.Value : null; // null → not saved
+        public override object BoxedValue => LocalValue.HasValue ? (object)LocalValue.Value : null; // null = inherit
+        public override bool IsDefault => !LocalValue.HasValue; // the default is no override
 
         public override void LoadValue(object value)
         {

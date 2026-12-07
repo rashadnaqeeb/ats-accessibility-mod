@@ -9,7 +9,10 @@ here=$(cd "$(dirname "$0")" && pwd)
 . "$here/common.sh"
 
 rig="${1:-$HOME/ats-rig}"
-case "$rig/" in "$STEAM_ROOT"/*|*/steamapps/*) die "refusing a path under Steam's folder: $rig" ;; esac
+mkdir -p "$rig"
+rig=$(cd "$rig" && pwd -P)
+steam=$(cd "$STEAM_ROOT" && pwd -P)
+case "$rig/" in "$steam"/*|*/steamapps/*|*/Steam/*) die "refusing a path under Steam's folder: $rig" ;; esac
 steamapps="$STEAM_ROOT/steamapps"
 mkdir -p "$rig/compatdata"
 

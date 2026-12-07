@@ -23,19 +23,23 @@ mkdir -p "$rig/logs"
 front_app() { lsappinfo info "$(lsappinfo front)" 2>/dev/null | head -1 | cut -d'"' -f2; }
 front_before=$(front_app)
 
+# A clean environment: nothing from the calling shell reaches the game.
+# SOMMELIER_PORT points the speech forwarder at a port no Sommelier helper listens on, so even if
+# the owner is playing another game through Sommelier, the rig cannot reach its helper. This is
+# the second barrier; the mute marker is the first.
 (
   cd "$rig/game"
-  export STEAM_COMPAT_DATA_PATH="$rig/compatdata/$APP_ID"
-  export STEAM_COMPAT_INSTALL_PATH="$rig/game"
-  export STEAM_COMPAT_APP_ID=$APP_ID
-  export STEAM_COMPAT_CLIENT_INSTALL_PATH="$STEAM_ROOT/Steam.AppBundle/Steam/Contents/MacOS"
-  export SteamAppId=$APP_ID
-  export SteamGameId=$APP_ID
-  export WINEDLLOVERRIDES="winhttp=n,b"
-  export ATS_DEV=1
-  export ATS_DEV_PORT="$DEV_PORT"
-  nohup "$run" waitforexitandrun "$rig/game/Against the Storm.exe" \
-    -screen-fullscreen 0 -screen-width 1280 -screen-height 720 \
+  nohup env -i HOME="$HOME" USER="${USER:-$(id -un)}" LOGNAME="${LOGNAME:-$(id -un)}" \
+    PATH="/usr/bin:/bin:/usr/sbin:/sbin" TMPDIR="${TMPDIR:-/tmp}" LANG="${LANG:-en_US.UTF-8}" \
+    STEAM_COMPAT_DATA_PATH="$rig/compatdata/$APP_ID" \
+    STEAM_COMPAT_INSTALL_PATH="$rig/game" \
+    STEAM_COMPAT_APP_ID=$APP_ID \
+    STEAM_COMPAT_CLIENT_INSTALL_PATH="$STEAM_ROOT/Steam.AppBundle/Steam/Contents/MacOS" \
+    SteamAppId=$APP_ID SteamGameId=$APP_ID \
+    WINEDLLOVERRIDES="winhttp=n,b" \
+    SOMMELIER_PORT=47899 \
+    ATS_DEV=1 ATS_DEV_PORT="$DEV_PORT" \
+    "$run" waitforexitandrun "$rig/game/Against the Storm.exe" \
     > "$rig/logs/launch.log" 2>&1 &
 )
 
@@ -44,7 +48,7 @@ echo "launched; front app before: ${front_before:-unknown}"
 
 i=0
 while [ $i -lt 180 ]; do
-  if dev_up; then
+  if dev_up "$rig"; then
     front_after=$(front_app)
     echo "dev server up after ${i}s; front app now: ${front_after:-unknown}"
     if [ "$front_after" != "$front_before" ]; then echo "warning: the front app changed during launch (the game may have taken focus)"; fi

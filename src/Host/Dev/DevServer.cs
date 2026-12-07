@@ -50,6 +50,7 @@ namespace ATSAccessibility.Dev {
 		private sealed class Job {
 			public Func<string> Work;
 			public string Result = "";
+			public int State; // 0 pending, 1 running or done, 2 abandoned by a caller that timed out
 			public readonly ManualResetEventSlim Done = new ManualResetEventSlim(false);
 		}
 
@@ -96,8 +97,12 @@ namespace ATSAccessibility.Dev {
 		public string OnMain(Func<string> work, int timeoutSeconds = 30) {
 			var job = new Job { Work = work };
 			_jobs.Enqueue(job);
-			if (!job.Done.Wait(TimeSpan.FromSeconds(timeoutSeconds)))
-				return "[timeout] the main thread did not run the job within " + timeoutSeconds + "s (loading, or frozen?)\n";
+			if (!job.Done.Wait(TimeSpan.FromSeconds(timeoutSeconds))) {
+				// Abandon it if it has not started: the caller will retry, and the work must not run twice.
+				if (Interlocked.CompareExchange(ref job.State, 2, 0) == 0)
+					return "[timeout] the main thread did not run the job within " + timeoutSeconds + "s (loading, or frozen?). It was cancelled; retry.\n";
+				job.Done.Wait(); // it started just now: let it finish
+			}
 			return job.Result;
 		}
 
@@ -151,6 +156,7 @@ namespace ATSAccessibility.Dev {
 			_focused = UnityEngine.Application.isFocused;
 
 			while (_jobs.TryDequeue(out Job job)) {
+				if (Interlocked.CompareExchange(ref job.State, 1, 0) != 0) continue; // abandoned
 				try { job.Result = job.Work() ?? ""; } catch (Exception e) { job.Result = "[host error] " + e + "\n"; }
 				job.Done.Set();
 			}
@@ -249,6 +255,7 @@ namespace ATSAccessibility.Dev {
 			double ago = last == 0 ? -1 : (DateTime.UtcNow.Ticks - last) / 10000.0;
 			return "ok\n"
 				+ "version: " + Main.Version + "\n"
+				+ "plugin folder: " + Main.ModDir + "\n"
 				+ "frame: " + _frame + "\n"
 				+ "last frame ms ago: " + (ago < 0 ? "never" : ago.ToString("0")) + "\n"
 				+ "window focused: " + (_focused ? "yes" : "no") + "\n"

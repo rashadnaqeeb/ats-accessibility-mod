@@ -68,7 +68,7 @@ namespace ATSAccessibility.Speech {
 		private static PrismNative.PrismError _lastPrismError = PrismNative.PrismError.Ok;
 
 		/// <summary>The live Loadstar context; null when Loadstar is not the active backend.</summary>
-		public static SpeechContext Context { get; private set; }
+		internal static SpeechContext Context { get; private set; }
 
 		/// <summary>The unlimited-overlap queue the events system speaks through (Loadstar only;
 		/// the Prism fallback has one channel).</summary>
@@ -252,7 +252,7 @@ namespace ATSAccessibility.Speech {
 #if DEBUG
 			Dev.DevServer.Instance.TapSpeech(text);
 #endif
-			if (Main.SpeechMuted) return true;
+			if (Muted) return true;
 			if (!Ready) return false;
 			try {
 				switch (Active) {
@@ -285,7 +285,38 @@ namespace ATSAccessibility.Speech {
 		/// <summary>Cut one queue (the whole channel under the Prism fallback). Does nothing while
 		/// muted, so a muted test rig never stops the user's screen reader.</summary>
 		internal static bool SilenceQueue(uint queue) {
-			if (Main.SpeechMuted || !Ready) return false;
+			if (Muted || !Ready) return false;
+			return StopBackend(queue);
+		}
+
+		/// <summary>The dev mute (<see cref="Main.SpeechMuted"/>). It exists only in debug builds: a
+		/// release build can never be muted.</summary>
+		private static bool Muted {
+			get {
+#if DEBUG
+				return Main.SpeechMuted;
+#else
+				return false;
+#endif
+			}
+		}
+
+#if DEBUG
+		private static bool _wasMuted;
+
+		/// <summary>Called every frame in debug builds: the moment the dev mute goes on, cut whatever
+		/// is already queued, so no line spoken just before the mute is still heard after it.</summary>
+		internal static void MuteWatch() {
+			bool muted = Main.SpeechMuted;
+			if (muted && !_wasMuted && Ready) {
+				StopBackend(UiQueue);
+				if (EventQueue != 0) StopBackend(EventQueue);
+			}
+			_wasMuted = muted;
+		}
+#endif
+
+		private static bool StopBackend(uint queue) {
 			try {
 				switch (Active) {
 					case SpeechBackend.Loadstar:
@@ -561,7 +592,7 @@ namespace ATSAccessibility.Speech {
 				sb.Append("\nstate read failed: ").Append(e.Message);
 			}
 			if (_failure != null) sb.Append("\nfailure: ").Append(_failure);
-			sb.Append("\nmuted: ").Append(Main.SpeechMuted ? "yes" : "no");
+			sb.Append("\nmuted: ").Append(Muted ? "yes" : "no");
 			return sb.ToString();
 		}
 	}
