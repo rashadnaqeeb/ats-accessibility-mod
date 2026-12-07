@@ -259,9 +259,9 @@ namespace ATSAccessibility.UI.Tooltips {
 	/// <summary>
 	/// Reads a tooltip the game is showing as lines. A tooltip is texts and slots laid out in
 	/// rows; a sighted player reads it row by row. So texts that sit side by side become one line
-	/// ("Homeless: 3"), lines follow the order the tooltip holds its texts in, and a slot that
-	/// shows a model (a good with its amount, an effect) is read as that model's name and links
-	/// to it.
+	/// ("Homeless: 3"), lines run top to bottom (or, while the tooltip has not settled, in the
+	/// order it holds its texts), and a slot that shows a model (a good with its amount, an
+	/// effect) is read as that model's name and links to it.
 	/// </summary>
 	public static class TooltipScraper {
 		private sealed class Piece {
@@ -345,15 +345,23 @@ namespace ATSAccessibility.UI.Tooltips {
 			});
 		}
 
-		// Rows are read in the order the tooltip holds its texts, which is the order its designer
-		// laid them out, header first. Geometry decides one thing only: whether a piece sits
-		// beside the ones before it, and so belongs on their line. Two pieces sit side by side
-		// when they overlap vertically by at least half the height of the shorter one and do not
-		// overlap horizontally. (Top-to-bottom positions are not used: a tooltip that has just
-		// come up has often not placed its blocks yet.)
+		// Rows are read top to bottom when the tooltip's layout can be trusted, and otherwise in
+		// the order the tooltip holds its texts, which is the order its designer laid them out.
+		// A tooltip that has just come up has often not placed its blocks yet (the game's own
+		// sizers run a frame later); the sign of that is drawn texts lying on top of each other,
+		// which a settled layout never has. Either way two pieces share a line when they sit side
+		// by side: they overlap vertically by at least half the height of the shorter one and do
+		// not overlap horizontally.
 		private static List<List<Piece>> Rows(List<Piece> pieces) {
+			var ordered = new List<Piece>(pieces);
+			if (Settled(pieces))
+				ordered.Sort((a, b) => {
+					int byTop = b.Top.CompareTo(a.Top);
+					return byTop != 0 ? byTop : a.Order.CompareTo(b.Order);
+				});
+
 			var rows = new List<List<Piece>>();
-			foreach (var piece in pieces) {
+			foreach (var piece in ordered) {
 				List<Piece> row = rows.Count > 0 ? rows[rows.Count - 1] : null;
 				if (row != null && Beside(row, piece)) row.Add(piece);
 				else rows.Add(new List<Piece> { piece });
@@ -364,6 +372,22 @@ namespace ATSAccessibility.UI.Tooltips {
 					return byLeft != 0 ? byLeft : a.Order.CompareTo(b.Order);
 				});
 			return rows;
+		}
+
+		// Every piece has a size and no two lie on top of each other.
+		private static bool Settled(List<Piece> pieces) {
+			for (int i = 0; i < pieces.Count; i++) {
+				var a = pieces[i];
+				if (a.Top - a.Bottom <= 0.001f || a.Right - a.Left <= 0.001f) return false;
+				for (int j = i + 1; j < pieces.Count; j++) {
+					var b = pieces[j];
+					float down = Mathf.Min(a.Top, b.Top) - Mathf.Max(a.Bottom, b.Bottom);
+					float across = Mathf.Min(a.Right, b.Right) - Mathf.Max(a.Left, b.Left);
+					float shorter = Mathf.Min(a.Top - a.Bottom, b.Top - b.Bottom);
+					if (across > 0.001f && down > shorter * 0.5f) return false;
+				}
+			}
+			return true;
 		}
 
 		private static bool Beside(List<Piece> row, Piece next) {

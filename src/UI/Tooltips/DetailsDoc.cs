@@ -93,13 +93,17 @@ namespace ATSAccessibility.UI.Tooltips {
 				if (names == null || Lines.Count == before) continue;
 				var added = Lines[Lines.Count - 1];
 				string rest = added.Spoken;
+				var found = new List<KeyValuePair<int, object>>();
 				foreach (var name in names) {
 					int at = TextUtil.IndexOfName(rest, name.Key);
 					if (at < 0) continue;
-					AddLink(added, name.Value);
+					found.Add(new KeyValuePair<int, object>(at, name.Value));
 					// Each mention names one thing.
 					rest = rest.Substring(0, at) + new string(' ', name.Key.Length) + rest.Substring(at + name.Key.Length);
 				}
+				// Linked in the order the line says them.
+				found.Sort((x, y) => x.Key.CompareTo(y.Key));
+				foreach (var mention in found) AddLink(added, mention.Value);
 			}
 			return this;
 		}
