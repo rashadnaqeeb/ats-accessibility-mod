@@ -316,3 +316,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - E1 merged at da7fd5f (glade reveal, plurals with 470 English names in `plurals.json`, altar pick, event jump). Owner: leave paths, fences and decoration out; several glades at once keep the full list. E1 does that, then is settled.
 - E1 5f6118e merged, E1 settled.
 - M1 86e9c6c merged (window sounds, key help on the typed question mark; passed by T1), M1 settled. D1: on a German keyboard Shift+Minus on the main keys opens help instead of lowering priorities; Shift+Numpad Minus still does.
+- R1's parity fixes merged at e8ff499 (passed by T1). Its second step is in testing. Ctrl+E's summary will say how many years are left, and focus must not land on End The Cycle by itself.
