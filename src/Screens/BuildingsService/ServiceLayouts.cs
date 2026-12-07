@@ -156,7 +156,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				// A court's choices share one name and differ in the picture of a species.
 				GraphNodes.ValuePart(() => Spoken.Join(EffectLinks.Concerns(effect.model).OfType<RaceModel>().Select(race => race.pluralName.Text)), live: false),
 				GraphNodes.ValuePart(charges),
-				GraphNodes.DisabledPart(() => usable() && Press.CanPress(button)),
+				GraphNodes.DisabledPart(() => usable() && Press.Usable(button)),
 			};
 		}
 

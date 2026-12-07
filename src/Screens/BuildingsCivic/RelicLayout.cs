@@ -327,7 +327,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					if (!Press.Hold(cancel)) ControlNodes.Refuse();
 					else result = Loc.T("common.press.hold");
 				}
-			}, () => solved() || (starts() ? Press.CanPress(start) : !GraphBuilderControls.Shown(cancel) || Press.CanPress(cancel)));
+			}, () => solved() || (Press.Usable(starts() ? (Component)start : cancel)));
 			node.StateText = () => result;
 			node.OnDetails = () => {
 				if (starts()) Details.OpenControl(panel.buttonTooltipTrigger);

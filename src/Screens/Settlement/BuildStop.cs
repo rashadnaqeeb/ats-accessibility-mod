@@ -60,7 +60,7 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static NodeVtable Node(BuildingModel model, BuildingCategorySlot slot) {
 			var node = GraphNodes.Button(() => model.displayName.Text, () => Start(model, slot),
-				() => model.CanConstruct() && Press.CanPress(slot.button), pressWhenDisabled: true);
+				() => model.CanConstruct() && Press.Usable(slot.button), pressWhenDisabled: true);
 			node.WithValue(() => Cost(model), live: false);
 			node.With(new NodeAnnouncement(() => Built(model), kind: AnnouncementKinds.Value));
 			// Why the game will not build it (its limit is reached), after "disabled".
