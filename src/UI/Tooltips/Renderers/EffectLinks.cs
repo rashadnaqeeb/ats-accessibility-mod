@@ -192,26 +192,39 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
+		/// <summary>The things a hook watches: the good, need, species or building its condition
+		/// names.</summary>
+		public static List<object> Concerns(HookLogic hook) {
+			var things = new List<object>();
+			Hook(hook, things);
+			return things;
+		}
+
 		private static void Hooks(HookLogic[] hooks, List<object> things) {
 			if (hooks == null) return;
-			foreach (var hook in hooks) {
-				switch (hook) {
-					case GoodProducedHook h: Add(things, h.good); break;
-					case GoodStoredAmountHook h: Add(things, h.good); break;
-					case IngredientUsedHook h: Add(things, h.good); break;
-					case GoodProducedByListHook h: AddAll(things, h.goods); break;
-					case IngredientUsedByListHook h: AddAll(things, h.goods); break;
-					case NeedFulfilledHook h: Add(things, h.need); break;
-					case NeedSatisfiedByListHook h: AddAll(things, h.needs); break;
-					case RaceAmountHook h: Add(things, h.race); break;
-					case RaceAmountWorkingWithSpecializationHook h: Add(things, h.race); break;
-					case ReputationGainedByRaceHook h: Add(things, h.race); break;
-					case VillagerDeathByRaceHook h: AddAll(things, h.races); break;
-					case UniqueBuildingsOwnedHook h: AddAll(things, h.buildings); break;
-					case HouseFullyUpgradedHook h: AddAll(things, h.houses); break;
-					case VillagerHousedInUpgradedHouseHook h: Add(things, h.house); break;
-					case WorkerInUpgradedBuildingHook h: Add(things, h.building); break;
-				}
+			foreach (var hook in hooks) Hook(hook, things);
+		}
+
+		private static void Hook(HookLogic hook, List<object> things) {
+			switch (hook) {
+				case GoodProducedHook h: Add(things, h.good); break;
+				case GoodStoredAmountHook h: Add(things, h.good); break;
+				case IngredientUsedHook h: Add(things, h.good); break;
+				case GoodProducedByListHook h: AddAll(things, h.goods); break;
+				case IngredientUsedByListHook h: AddAll(things, h.goods); break;
+				case WaterUsedHook h:
+					if (h.water != null) Add(things, h.water.good);
+					break;
+				case NeedFulfilledHook h: Add(things, h.need); break;
+				case NeedSatisfiedByListHook h: AddAll(things, h.needs); break;
+				case RaceAmountHook h: Add(things, h.race); break;
+				case RaceAmountWorkingWithSpecializationHook h: Add(things, h.race); break;
+				case ReputationGainedByRaceHook h: Add(things, h.race); break;
+				case VillagerDeathByRaceHook h: AddAll(things, h.races); break;
+				case UniqueBuildingsOwnedHook h: AddAll(things, h.buildings); break;
+				case HouseFullyUpgradedHook h: AddAll(things, h.houses); break;
+				case VillagerHousedInUpgradedHouseHook h: Add(things, h.house); break;
+				case WorkerInUpgradedBuildingHook h: Add(things, h.building); break;
 			}
 		}
 

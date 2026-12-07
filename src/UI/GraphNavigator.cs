@@ -12,7 +12,7 @@ namespace ATSAccessibility.UI {
 	///
 	/// The keys every menu shares: arrows move (Left and Right also expand, collapse and move in and
 	/// out of trees), Tab and Shift+Tab move between stops, Enter presses (and flips a toggle),
-	/// Backspace is the right click, Space or F1 reads the details, Plus and Minus adjust (with Shift a
+	/// Backspace is the right click, Space or F1 reads the details, Left and Right adjust (with Shift a
 	/// large step), Home and End jump, letters run the type-ahead, Escape goes back. Left and Right
 	/// adjust only outside tables: in a table they always move between columns.
 	/// </summary>
@@ -109,6 +109,8 @@ namespace ATSAccessibility.UI {
 		}
 
 		public override object FocusedStopKey => _graph?.CurrentNode?.StopKey;
+
+		public override bool SecondaryRepeats => _graph?.CurrentNode?.Vtable?.SecondaryRepeats == true;
 
 		/// <summary>The live render and focused node id (dev inspection).</summary>
 		internal GraphRender CurrentRender => _graph?.Current;
@@ -272,15 +274,34 @@ namespace ATSAccessibility.UI {
 				case "ui.regionPrev": return _graph?.CurrentNode?.RegionKey != null && RegionJump(-1);
 				case "ui.regionNext": return _graph?.CurrentNode?.RegionKey != null && RegionJump(1);
 				case "ui.activate":
-					// Enter presses; on a toggle the node's own activation flips it.
+					// Enter presses; on a toggle the node's own activation flips it. On a group that
+					// has no activation of its own, Enter expands or collapses it.
 					if (_graph?.CurrentNode == null) return false;
-					VtableActivate();
+					if (!VtableActivate()) {
+						switch (_graph.ToggleExpanded().Kind) {
+							case KeyGraph.TreeMove.Expanded:
+							case KeyGraph.TreeMove.Collapsed:
+								SpeakFocusedState();
+								break;
+							case KeyGraph.TreeMove.EmptyGroup:
+								Speak(Loc.T("common.nav.no_details"), interrupt: true);
+								break;
+						}
+					}
 					return true;
 				case "ui.secondary":
 					if (_graph?.CurrentNode == null) return false;
 					if (_graph.CurrentNode.Vtable.OnSecondary != null) {
 						_live.Activated(_graph.CurrentNode.Id, UnityEngine.Time.unscaledTime);
 						_graph.Secondary();
+						// The same immediate feedback as after Enter: the node's line for this action,
+						// or its state line.
+						var after = _graph.CurrentNode?.Vtable;
+						var line = after?.SecondaryText ?? after?.StateText;
+						if (line != null) {
+							Speak(line(), interrupt: true);
+							_live.Rebaseline(); // the change was just spoken synchronously
+						}
 					}
 					return true;
 				case "ui.back":
@@ -290,10 +311,6 @@ namespace ATSAccessibility.UI {
 					if (_graph.CurrentNode.Vtable.OnDetails != null) _graph.Details();
 					else Speak(Loc.T("common.nav.no_details"));
 					return true;
-				case "ui.increase": return Adjust(1, large: false);
-				case "ui.decrease": return Adjust(-1, large: false);
-				case "ui.increaseLarge": return Adjust(1, large: true);
-				case "ui.decreaseLarge": return Adjust(-1, large: true);
 				default:
 					return false;
 			}
@@ -312,10 +329,13 @@ namespace ATSAccessibility.UI {
 			var focusNode = _graph?.CurrentNode;
 			if (focusNode == null) return false;
 
-			// Outside a table, a focused slider adjusts on Left/Right (priority over navigation).
-			// Inside a table Left/Right always move between columns; Plus/Minus adjust there.
+			// A focused node that adjusts (a slider, a number) takes Left and Right before any
+			// navigation. Shift makes it a large step. Ctrl is a plain step with Ctrl held: where
+			// the step clicks one of the game's buttons, the game reads the held key itself.
 			if ((dir == NavDirection.Left || dir == NavDirection.Right) && KeyGraph.ArrowsAdjust(focusNode)) {
-				if (VtableAdjust(dir == NavDirection.Right ? 1 : -1, large: false)) return true;
+				var keyboard = UnityEngine.InputSystem.Keyboard.current;
+				bool large = keyboard != null && keyboard.shiftKey.isPressed;
+				if (VtableAdjust(dir == NavDirection.Right ? 1 : -1, large)) return true;
 			}
 
 			// Edge-wired movement first (rows/grids/flattened tree rows all ride edges).
@@ -464,14 +484,6 @@ namespace ATSAccessibility.UI {
 				Speak(st(), interrupt: true);
 				_live.Rebaseline(); // the change was just spoken synchronously
 			}
-			return true;
-		}
-
-		// Plus/Minus (Shift for a large step): adjust the focused node wherever it is, tables included.
-		// A node without an adjust slot takes the key silently.
-		private bool Adjust(int sign, bool large) {
-			if (_graph?.CurrentNode == null) return false;
-			VtableAdjust(sign, large);
 			return true;
 		}
 

@@ -48,6 +48,7 @@ namespace ATSAccessibility {
 			Screens.Choices.ChoicesRegistration.RegisterInput();
 			Screens.Economy.EconomyRegistration.RegisterInput();
 			Screens.WorldMap.WorldMapRegistration.RegisterInput();
+			Map.Scanner.ScannerRegistration.RegisterInput(); // after both maps: it registers through their keys
 			Screens.Meta.MetaRegistration.RegisterInput();
 			Screens.Guidance.GuidanceRegistration.RegisterInput();
 			Screens.Mod.ModRegistration.RegisterInput();
@@ -66,6 +67,7 @@ namespace ATSAccessibility {
 			Screens.Choices.ChoicesRegistration.RegisterSettings();
 			Screens.Economy.EconomyRegistration.RegisterSettings();
 			Screens.WorldMap.WorldMapRegistration.RegisterSettings();
+			Map.Scanner.ScannerRegistration.RegisterSettings();
 			Screens.Meta.MetaRegistration.RegisterSettings();
 			Screens.Guidance.GuidanceRegistration.RegisterSettings();
 			Screens.Mod.ModRegistration.RegisterSettings();
@@ -86,6 +88,7 @@ namespace ATSAccessibility {
 			Screens.Choices.ChoicesRegistration.RegisterScreens();
 			Screens.Economy.EconomyRegistration.RegisterScreens();
 			Screens.WorldMap.WorldMapRegistration.RegisterScreens();
+			Map.Scanner.ScannerRegistration.RegisterScreens();
 			Screens.Meta.MetaRegistration.RegisterScreens();
 			Screens.Guidance.GuidanceRegistration.RegisterScreens();
 			Screens.Mod.ModRegistration.RegisterScreens();
@@ -130,6 +133,7 @@ namespace ATSAccessibility {
 			Stage("input", InputManager.Tick);
 			Stage("screens", ScreenManager.Tick);
 			Stage("typeahead", UI.Navigation.TickTypeahead); // typed letters, after dispatch
+			Stage("mod", Screens.Mod.ModRegistration.Tick);
 			Stage("typed text", TypedText.EndFrame);         // drop characters nothing read this frame
 #if DEBUG
 			Stage("mute", Speech.SpeechManager.MuteWatch);
@@ -161,6 +165,8 @@ namespace ATSAccessibility {
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
 			Step("probe", Dev.Probe.Dispose);
 #endif
+			Step("mod menu", Screens.Mod.ModRegistration.Dispose);
+			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
 			Step("screens", ScreenManager.Reset);
 			Step("navigation", UI.Navigation.Reset);
 			Step("input", InputManager.Reset);

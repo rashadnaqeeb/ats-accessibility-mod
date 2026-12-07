@@ -14,19 +14,19 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - TraderAssaultResultPopup: S5, open
 - TraderPanel: S5, open
 - SaveIOErrorPopup: K1, untested
-- OrderPickPopup: S4, open
-- OrdersPopup: S4, open
-- ResolvePopup: S5, open
-- GameResultPopup: S4, open
-- RewardsPackPopup: S4, open
+- OrderPickPopup: S4, done
+- OrdersPopup: S4, done
+- ResolvePopup: dead in the game (no object of the class in the scene or in resources, checked live by T1), no screen
+- GameResultPopup: S4, done
+- RewardsPackPopup: S4, done
 - TradeRoutesPopup: S5, open
 - MetaLevelUpPopup: W2, open
-- NewcomersPopup: S4, open
-- ReputationRewardsPopup (blueprints): S4, open
-- RewardPickPopup (cornerstones): S4, open
-- WildcardPopup: S4, open
+- NewcomersPopup: S4, done
+- ReputationRewardsPopup (blueprints): S4, done
+- RewardPickPopup (cornerstones): S4, done
+- WildcardPopup: S4, done
 - ConsumptionPopup: S5, open
-- CornerstonesLimitPickPopup: S4, open
+- CornerstonesLimitPickPopup: S4, done
 - PaymentsPopup: S5, open
 - RecipesPopup: S5, open
 - GameMenuPopup: K1, done
@@ -35,7 +35,7 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 ## Popups, world map
 
 - GenderPickPopup: W2, open
-- HomePopup (capital): W2, open
+- HomePopup (the conversation with the Queen's hand): W2, open
 - CycleEffectsPickPopup, with the ModifiersRewardsPopup controller that drives it: W1, open
 - WorldMenuPopup: K1, done
 - DevPasswordPopup: K1, untested
@@ -89,17 +89,44 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - ReportController (feedback form): K1, done
 - Credits scene: K1, done
 - ErrorPopup (not a Popup): K1, untested
-- BuildingPanel and its subclasses for production buildings: S1, open
-- RelicPanel (glade events), PortPanel, and the hearth's panel: S6, open
-- PoroPanel, ShrinePanel, and the panels for storage, institution, house, fishing hut, water, hydrant, farm field: S7, open
-- VillagerPanel, AutomatonPanel, DepositPanel, OrePanel, SpringPanel, LakePanel (opened by picking the object on the map): S2, open
+- Preview panels (27 concrete classes, all through `PreviewPanel.currentPreview`, one up at a time). Split by S1, 2026-12-07:
+  - BuildingPanel (abstract base: header, move, sleep, previous and next, construction, workers, upgrades, effects): S1, done
+  - ProductionBuildingPanel (abstract: tabs, stats): S1, done
+  - WorkshopPanel: S1, done
+  - CampPanel: S1, done
+  - FarmPanel: S1, done
+  - GathererHutPanel: S1, done
+  - CollectorPanel: S1, untested (no building uses it)
+  - MinePanel: S1, done, recipes untested (no ore on the test map)
+  - BlightPostPanel, with the shared BlightFuelPanel section: S1, done
+  - SimplePanel (roads, farm fields, spawners, and trading post, black market, seal and altar under construction): S1, done
+  - DecorationPanel: S1, done
+  - ExtractorPanel: S1, done
+  - RainCatcherPanel: S1, done
+  - HearthPanel: S6, open
+  - RelicPanel (glade events): S6, open
+  - PortPanel: S6, open
+  - StoragePanel: S7, open
+  - ShrinePanel: S7, open
+  - InstitutionPanel: S7, open
+  - HousePanel: S7, open
+  - PoroPanel: S7, open
+  - HydrantPanel (adds S1's shared BlightFuelPanel section): S7, open
+  - FishingHutPanel (adds BaitPanel and NearbyLakesPanel to S1's sections): S7, open
+  - VillagerPanel: S2, open
+  - AutomatonPanel: S2, open
+  - DepositPanel: S2, open
+  - OrePanel: S2, open
+  - SpringPanel: S2, open
+  - LakePanel: S2, open
 - EmbarkScreen with BuildingsPickScreen and TownNamePanel: W1, open
-- Shared widgets that take over the pointer (GoodSlider, GoodsMenu, IngredientsMenu, RadialMenu and subclasses, SimpleStorageGoodSlotTooltip, BuildingsListTooltip, BuildingsSmallListTooltip): K1, open
+- Shared widgets that take over the pointer (GoodsMenu, IngredientsMenu, every RadialMenu, GoodSlider, SimpleStorageGoodSlotTooltip, BuildingsSmallListTooltip), in `src/Screens/Common/PickerScreens.cs`: K1, done. BuildingsListTooltip is never used by the game.
 - TutorialTooltip and the tutorial overlays: E2, open
 - Intro scene: E2, open
 - Ironman end cutscene: W2, open
+- CapitalHUD (the capital itself: level, experience, buttons for upgrades, deeds, home and history; a world-scene view, not a popup): W2, open
 - LoadingScreen: no screen by design; all screens are suspended while it is up
 - Settlement HUD: S3, open
 - World map HUD: W1, open
 
-S1 decides the exact split of `BuildingPanel` subclasses between S1, S6 and S7 and reports it; this file is then corrected.
+S6 and S7 do not register screens for building panels: they register sections for their panel class through S1's seam (`docs/buildings.md`).

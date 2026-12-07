@@ -46,7 +46,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					doc.Text(GameData.Text("WorldUI_FieldTooltip_ModifierGoal_None"));
 					return;
 				}
-				doc.Text(goal.Description);
+				// The tooltip heads it "Deed"; here the word leads the sentence.
+				doc.Fact(GameData.Text("Label_MetaGoal"), goal.Description);
 				if (MB.GoalsService.IsCompleted(goal)) doc.Line(Loc.T("tooltips.modifier.goal_completed"));
 			} catch (Exception e) {
 				Main.Log?.Error("[details] goal of " + model.Name + " threw: " + e.Message);

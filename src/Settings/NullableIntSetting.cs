@@ -1,5 +1,5 @@
+using System;
 using Newtonsoft.Json.Linq;
-using UnityEngine;
 
 namespace ATSAccessibility.Settings
 {
@@ -25,17 +25,17 @@ namespace ATSAccessibility.Settings
             Fallback = fallback;
             Min = min;
             Max = max;
-            Step = Mathf.Max(1, step);
+            Step = Math.Max(1, step);
         }
 
         public bool IsOverridden => LocalValue.HasValue;
 
         /// <summary>The value that takes effect: explicit override if set, else the fallback's value.</summary>
-        public int Resolved => Mathf.Clamp(LocalValue ?? (Fallback?.Get() ?? Min), Min, Max);
+        public int Resolved => IntSetting.Clamp(LocalValue ?? (Fallback?.Get() ?? Min), Min, Max);
 
         public void SetExplicit(int value)
         {
-            value = Mathf.Clamp(value, Min, Max);
+            value = IntSetting.Clamp(value, Min, Max);
             if (LocalValue == value) return;
             LocalValue = value;
             ModSettings.MarkDirty();
@@ -59,7 +59,7 @@ namespace ATSAccessibility.Settings
             if (value is JToken t)
             {
                 if (t.Type == JTokenType.Integer || t.Type == JTokenType.Float)
-                    LocalValue = Mathf.Clamp(t.Value<int>(), Min, Max);
+                    LocalValue = IntSetting.Clamp(t.Value<int>(), Min, Max);
                 else if (t.Type == JTokenType.Null) LocalValue = null;
             }
         }

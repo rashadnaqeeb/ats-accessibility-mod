@@ -125,5 +125,19 @@
 	"tooltips.worldfield.seal_requires": "Requires {amount} {fragments}",
 	"tooltips.hostility.points": "{points} of {next} points to the next level",
 	"tooltips.trade.offer_value": "Goods offered are worth {value} {currency}",
-	"tooltips.trade.offer_price": "Goods worth {value}, trader's margin {margin}, price {total} {currency}"
+	"tooltips.trade.offer_price": "Goods worth {value}, trader's margin {margin}, price {total} {currency}",
+	"_tooltips.hook.rating": "The stars of a condition in the cornerstone forge.",
+	"tooltips.hook.rating": "{stars} of {max} stars",
+	"_tooltips.hook.linked": "In the cornerstone forge a line joins the penalty to the condition or to the effect: choosing a penalty raises the rating of the one it joins.",
+	"tooltips.hook.linked": "Choosing a penalty raises this condition's rating",
+	"tooltips.hook.raised": "Rating raised by the penalty",
+	"_tooltips.hook.raised_amounts": "{from} and {to} are the condition's number before and after, like 40 and 30.",
+	"tooltips.hook.raised_amounts": "Rating raised by the penalty: {from} to {to}",
+	"_tooltips.tradetown.offer": "An offer of a town in the trade routes popup. {good} is what the town wants, like 9 Planks; {price} what it pays, like 2 Amber. {cost_label} and {time_label} are the game's own labels, Travel Cost and Travel Time.",
+	"tooltips.tradetown.offer": "{good} for {price}, {cost_label} {cost}, {time_label} {time}",
+	"_tooltips.tradetown.offer_blocked": "{offer} is the line above; {reason} is the game's sentence for why the route cannot be started.",
+	"tooltips.tradetown.offer_blocked": "{offer}. {reason}",
+	"_tooltips.route.name": "A trade route under way: {good} is the goods sent, like 9 Planks.",
+	"tooltips.route.name": "{good} to {town}",
+	"tooltips.route.ready": "Ready to collect"
 }

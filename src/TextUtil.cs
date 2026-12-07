@@ -54,10 +54,10 @@ namespace ATSAccessibility
         public const string ArrowIcon = "arrow";
 
         // How far after and before an icon its own name counts as "already said", and the
-        // shortest name an inflected form is recognized for ("Wood" must not match "Woodcutters").
+        // shortest word an inflected form is recognized for.
         private const int NameLookahead = 40;
         private const int NameLookbehind = 16;
-        private const int MinStemName = 5;
+        private const int MinStemWord = 4;
 
         /// <summary>The localized name of an icon, by the sprite name inside its tag. Leaves
         /// <paramref name="spoken"/> null for an icon that has no name to speak.</summary>
@@ -159,26 +159,59 @@ namespace ATSAccessibility
             return Mentions(preceding, name);
         }
 
-        // A text mentions a name when it says it as whole words, or holds a word that shares
-        // most of the name's start (an inflected form: "Mänteln" for "Mäntel"), or, in a script
-        // written without spaces, holds the name anywhere.
+        // A text mentions a name when it says it as whole words, or says each of its words in
+        // an inflected form, one after the other ("Mänteln" for "Mäntel", "Packs of trade goods"
+        // for "Pack of Trade Goods"), or, in a script written without spaces, holds the name
+        // anywhere.
         private static bool Mentions(string text, string name)
         {
             if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(name)) return false;
             if (SaysName(text, name)) return true;
             if (Unspaced(name[0])) return text.IndexOf(name, System.StringComparison.OrdinalIgnoreCase) >= 0;
-            if (name.Length < MinStemName) return false;
 
-            int need = System.Math.Max(MinStemName - 1, (name.Length * 7 + 9) / 10);
-            for (int i = 0; i + need <= text.Length; i++)
+            string[] nameWords = Words(name);
+            string[] textWords = Words(text);
+            if (nameWords.Length == 0) return false;
+            for (int start = 0; start + nameWords.Length <= textWords.Length; start++)
             {
-                if (i > 0 && char.IsLetterOrDigit(text[i - 1])) continue; // word starts only
-                int shared = 0;
-                while (shared < name.Length && i + shared < text.Length
-                    && char.ToLowerInvariant(text[i + shared]) == char.ToLowerInvariant(name[shared])) shared++;
-                if (shared >= need) return true;
+                int matched = 0;
+                while (matched < nameWords.Length && SameWord(textWords[start + matched], nameWords[matched])) matched++;
+                if (matched == nameWords.Length) return true;
             }
             return false;
+        }
+
+        // Whether a word of the text is a form of a word of the name: the same word, or one that
+        // shares most of its start and is at most a short ending longer. A short word must be
+        // the same ("Wood" is not "Woodcutters", "Ale" is not "Alert").
+        private static bool SameWord(string textWord, string nameWord)
+        {
+            if (string.Equals(textWord, nameWord, System.StringComparison.OrdinalIgnoreCase)) return true;
+            if (nameWord.Length < MinStemWord) return false;
+            int longer = System.Math.Min(3, System.Math.Max(1, nameWord.Length / 3));
+            if (textWord.Length > nameWord.Length + longer) return false;
+            int need = System.Math.Max(MinStemWord - 1, (nameWord.Length * 7 + 9) / 10);
+            int shared = 0;
+            while (shared < nameWord.Length && shared < textWord.Length
+                && char.ToLowerInvariant(textWord[shared]) == char.ToLowerInvariant(nameWord[shared])) shared++;
+            return shared >= need;
+        }
+
+        private static string[] Words(string text)
+        {
+            var words = new List<string>();
+            int start = -1;
+            for (int i = 0; i <= text.Length; i++)
+            {
+                bool inWord = i < text.Length && (char.IsLetterOrDigit(text[i]) || text[i] == '\'' || text[i] == '\u2019');
+                if (inWord && start < 0) start = i;
+                else if (!inWord && start >= 0)
+                {
+                    words.Add(text.Substring(start, i - start));
+                    start = -1;
+                }
+            }
+            return words.ToArray();
         }
 
         // Chinese, Japanese and Thai are written without spaces between words.

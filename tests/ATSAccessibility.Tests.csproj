@@ -22,9 +22,24 @@
     <Compile Include="../src/TextUtil.cs" LinkBase="UISources" />
   </ItemGroup>
 
+  <!-- The scanner's core (snapshot, search, navigation, the player's own categories, the square
+       grid's geometry) is BCL-only too. The backends beside it are not and stay out. -->
+  <ItemGroup>
+    <Compile Include="../src/Map/Scanner/Core/**/*.cs" LinkBase="ScannerSources" />
+  </ItemGroup>
+
   <!-- The world map's hex arithmetic: numbers only. -->
   <ItemGroup>
     <Compile Include="../src/Map/HexMath.cs" LinkBase="MapSources" />
+  </ItemGroup>
+
+  <!-- The settings tree, its file and the menu that renders it. The few classes they reach outside
+       the base library (logging, strings, the screens they open) are stand-ins in ModMenuTestKit.cs. -->
+  <ItemGroup>
+    <Compile Include="../src/Settings/*.cs" Exclude="../src/Settings/BindingSetting.cs" LinkBase="SettingsSources" />
+    <Compile Include="../src/UI/GraphNodes.cs;../src/UI/ControlTypes.cs" LinkBase="UISources" />
+    <Compile Include="../src/Screens/Mod/SettingNodes.cs;../src/Screens/Mod/SettingsReset.cs;../src/Screens/Mod/ReleaseVersion.cs" LinkBase="ModSources" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
   </ItemGroup>
 
   <ItemGroup>

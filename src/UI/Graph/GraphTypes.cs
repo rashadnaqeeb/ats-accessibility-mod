@@ -120,6 +120,16 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>Optional. Secondary activation — the right-click equivalent (Backspace).</summary>
         public Action OnSecondary;
 
+        /// <summary>Optional. The line spoken right after a secondary activation (Backspace), as
+        /// <see cref="StateText"/> is after Enter. Null = <see cref="StateText"/> is used, so a
+        /// node whose state the secondary action changes says its new state either way.</summary>
+        public Func<string> SecondaryText;
+
+        /// <summary>Whether holding Backspace repeats <see cref="OnSecondary"/>. Off for a right click,
+        /// which must never repeat. On for a node where Backspace deletes typed text (a line the
+        /// player types into), so holding it keeps deleting.</summary>
+        public bool SecondaryRepeats;
+
         /// <summary>Optional. Read / open the control's details (Space, F1). The action owns the whole
         /// behavior (speak, or open the drill-in details reader), so the core stays game-agnostic.</summary>
         public Action OnDetails;
@@ -132,8 +142,8 @@ namespace ATSAccessibility.UI.Graph
         public Func<bool> LandHere;
 
         /// <summary>Optional. Value adjust (a slider, a number): sign is -1 (decrease) / +1 (increase),
-        /// large requests a coarse step. Plus and Minus call it everywhere; Left and Right call it
-        /// only outside a table (<see cref="Column"/> &lt; 0), where they would otherwise navigate.</summary>
+        /// large requests a coarse step. Left and Right call it (Shift for large), with priority over any
+        /// navigation, so a node that adjusts never sits in a table row.</summary>
         public Action<int, bool> OnAdjust;
 
         /// <summary>Optional. The control's state line, spoken IMMEDIATELY (interrupting) after an
@@ -280,6 +290,10 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>The focused node's <see cref="NodeVtable.LandGroup"/> (null when it had none) —
         /// the row-vanish fallback prefers survivors of this group.</summary>
         public string LastLandGroup;
+
+        /// <summary>The focused node's Tab stop: when the node vanishes and no landing group
+        /// applies, the fallback prefers the nearest survivor of this stop.</summary>
+        public object LastStopKey;
 
         /// <summary>Remembered position per Tab-stop: where Tab lands when cycling back into a stop.</summary>
         public readonly Dictionary<object, ControlId> StopMemory = new Dictionary<object, ControlId>();

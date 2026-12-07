@@ -45,6 +45,9 @@ namespace ATSAccessibility.UI.Tooltips {
 	public sealed class DetailsDoc {
 		public readonly List<DetailLine> Lines = new List<DetailLine>();
 
+		// Kinds already reported as unnamed in a list, so the log says it once.
+		private static readonly HashSet<Type> Unnamed = new HashSet<Type>();
+
 		/// <summary>A line of text. <paramref name="things"/> are the things it names: each becomes
 		/// a link. With none given, the things named by icons inside the text are linked. Empty
 		/// text adds nothing, and so does a repeat of the line before.</summary>
@@ -87,7 +90,12 @@ namespace ATSAccessibility.UI.Tooltips {
 				object thing = link != null ? link(item) : item;
 				if (!Details.Present(thing)) continue;
 				string said = TextUtil.StripRichText(name != null ? name(item) : Details.NameOf(thing));
-				if (GameData.IsMissing(said)) continue;
+				if (GameData.IsMissing(said)) {
+					// An item of a kind with no renderer and no name given would vanish unnoticed.
+					if (name == null && !Details.Knows(thing) && Unnamed.Add(thing.GetType()))
+						Main.Log?.Error("[details] a list holds " + thing.GetType().Name + ", which has no name: give List a name or a link");
+					continue;
+				}
 				names.Add(said);
 				links.Add(new DetailLink(thing, said));
 			}
