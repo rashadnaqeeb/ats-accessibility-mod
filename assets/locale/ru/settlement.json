@@ -24,7 +24,6 @@
   "settlement.readout.species.text": "{species} {population}, настрой {resolve} из {threshold}",
   "settlement.readout.orders.none": "Нет отслеживаемых указов",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.time.minutes_seconds": "{minutes} мин {seconds} сек",
   "settlement.time.minutes": "{minutes} мин",
   "settlement.time.seconds": "{seconds} сек"
 }

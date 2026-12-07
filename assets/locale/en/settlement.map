@@ -20,7 +20,6 @@ settlement.waiting.blueprints = panel.rewards.blueprints_remaining count
 settlement.status.points = overlay.trade_routes.town.progress points next
 settlement.status.tank = overlay.trade_routes.town.progress amount capacity
 settlement.status.season = util.stats.time_summary season time year
-settlement.time.minutes_seconds = util.stats.time_minutes_seconds minutes seconds
 settlement.time.minutes = util.stats.time_minutes minutes
 settlement.time.seconds = util.stats.time_seconds seconds
 settlement.readout.summary.text = util.stats.quick_summary reputation reputationMax impatience impatienceMax level points next

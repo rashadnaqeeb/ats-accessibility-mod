@@ -24,7 +24,6 @@
   "settlement.readout.species.text": "{species} {population}, Entschlossenheit {resolve} von {threshold}",
   "settlement.readout.orders.none": "Keine verfolgten Aufträge",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.time.minutes_seconds": "{minutes} Minuten {seconds} Sekunden",
   "settlement.time.minutes": "{minutes} Minuten",
   "settlement.time.seconds": "{seconds} Sekunden"
 }

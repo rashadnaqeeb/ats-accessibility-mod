@@ -24,7 +24,6 @@
   "settlement.readout.species.text": "{species} {population},信念 {resolve}/{threshold}",
   "settlement.readout.orders.none": "沒有追蹤中的詔令",
   "settlement.readout.orders.text": "{order}：{objectives}",
-  "settlement.time.minutes_seconds": "{minutes} 分 {seconds} 秒",
   "settlement.time.minutes": "{minutes} 分鐘",
   "settlement.time.seconds": "{seconds} 秒"
 }

@@ -24,7 +24,6 @@
   "settlement.readout.species.text": "{species} {population}, กำลังใจ {resolve} จาก {threshold}",
   "settlement.readout.orders.none": "ไม่มีคำสั่งที่ติดตาม",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.time.minutes_seconds": "{minutes} นาที {seconds} วินาที",
   "settlement.time.minutes": "{minutes} นาที",
   "settlement.time.seconds": "{seconds} วินาที"
 }

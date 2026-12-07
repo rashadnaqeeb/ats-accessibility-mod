@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
@@ -7,7 +8,6 @@ using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
 using Eremite.Model.State;
-using Eremite.Services.Monitors;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Goals;
 using Eremite.View.HUD.Hostility;
@@ -116,10 +116,12 @@ namespace ATSAccessibility.Screens.Settlement {
 		internal static string Duration(float seconds) {
 			int total = Mathf.Max(0, Mathf.CeilToInt(seconds));
 			int minutes = total / 60;
-			seconds = total % 60;
-			if (minutes == 0) return Loc.T("settlement.time.seconds", new { seconds });
-			if (seconds == 0) return Loc.T("settlement.time.minutes", new { minutes });
-			return Loc.T("settlement.time.minutes_seconds", new { minutes, seconds });
+			int rest = total % 60;
+			string minutesPart = minutes == 1 ? Loc.T("settlement.time.minute") : Loc.T("settlement.time.minutes", new { minutes });
+			string secondsPart = rest == 1 ? Loc.T("settlement.time.second") : Loc.T("settlement.time.seconds", new { seconds = rest });
+			if (minutes == 0) return secondsPart;
+			if (rest == 0) return minutesPart;
+			return Loc.T("settlement.time.both", new { minutes = minutesPart, seconds = secondsPart });
 		}
 
 		// ---- the smaller gauges ----
@@ -134,21 +136,26 @@ namespace ATSAccessibility.Screens.Settlement {
 			// the build menu's category for one.
 			var blight = HudViews.Get<BlightHUD>();
 			if (blight != null && GraphBuilderControls.Shown(blight))
-				// With Shift the game's click stops every rainpunk engine instead: Backspace here.
-				b.Button(blight.corruptionButton, () => Loc.T("settlement.status.corruption", new { percent = blight.corruptionText.text }))
-					.WithModifiedClick(blight.corruptionButton, ClickModifier.More)
-					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.corruption.hint")));
+				// With Shift held the game's click stops every rainpunk engine instead; the game reads
+				// the real key, so Shift and Enter does it, as the button's own tooltip says.
+				b.Button(blight.corruptionButton, () => Loc.T("settlement.status.corruption", new { percent = blight.corruptionText.text }));
 
 			// One bar per kind of rainwater. The game's click goes to the pump that draws it.
 			var tanks = HudViews.Get<RainpunkHUD>();
 			if (tanks != null && GraphBuilderControls.Shown(tanks))
 				foreach (WaterTankHUDBar bar in tanks.bars) {
 					if (!GraphBuilderControls.Shown(bar) || bar.water == null) continue;
-					b.Button(bar.button, () => bar.GetTooltipHeader())
+					var tank = b.Button(bar.button, () => bar.GetTooltipHeader())
 						.WithValue(() => Loc.T("settlement.status.tank", new {
 							amount = GameMB.RainpunkService.CountWaterLeft(bar.water),
 							capacity = GameMB.RainpunkService.CountTanksCapacity(bar.water),
 						}), live: false);
+					// With no pump for this water the game's click does nothing at all: say so.
+					Action click = tank.OnActivate;
+					tank.OnActivate = () => {
+						if (bar.GetMatchingExtractor() == null && !MB.InputService.IsTriggering(MB.InputConfig.InputModifierMore)) ControlNodes.Refuse();
+						else click?.Invoke();
+					};
 				}
 
 			// The woodcutters button: a left click takes every woodcutter off, a right click puts
@@ -203,15 +210,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				b.PushContext(Loc.T("settlement.status.alerts"), Loc.T("common.role.list"));
 				open = true;
 			}
-			var node = ControlNodes.Button(slot.button, () => slot.contentText.text)
-				.WithDetails(Details.OfText(() => slot.GetDescription()));
-			// The icon that marks a warning or a critical alert.
-			if (slot is MonitorsHUDSlot alert)
-				node.With(new NodeAnnouncement(() => alert.alert == null ? null
-					: alert.alert.severity == AlertSeverity.Critical ? Loc.T("settlement.status.alert.critical")
-					: alert.alert.severity == AlertSeverity.Warning ? Loc.T("settlement.status.alert.warning")
-					: null));
-			b.AddItem(HudViews.Shown("settlement:status:alert", shown), node);
+			b.AddItem(HudViews.Shown("settlement:status:alert", shown), ControlNodes.Button(slot.button, () => slot.contentText.text)
+				.WithDetails(Details.OfText(() => slot.GetDescription())));
 		}
 
 		// ---- forest mysteries ----
