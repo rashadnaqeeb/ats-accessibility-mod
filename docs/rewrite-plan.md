@@ -194,3 +194,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - T1 smoke test of merged `rewrite` requested (K1, K2, K3 together).
 - Owner 2026-12-07: Plus and Minus removed; Left and Right adjust as in WOTR, Shift for the large step, Ctrl passes through for the game's step of five; recipes are an expanding list, no adjustable value in a table. K1 changes the UI core (may edit `src/Input/CoreInput.cs` for it) and tells me in one line; merge at once and tell S1. S1 told.
 - T1 smoke pass on merged `rewrite` at 9ab5ee5 (K1, K2, K3 together). Wave 2 milestone install into the real copy waits for K1's adjust-key change, then the owner's batch of questions.
+- K1 adjust-key change merged at 2332ed2 (also pointer widget screens, untested until T1's run; `Press.Left(control, ClickModifier.More)`; `ViewScreen.Subject`). K1 reports again after T1.
