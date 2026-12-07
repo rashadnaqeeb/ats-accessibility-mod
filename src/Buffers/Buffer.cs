@@ -36,6 +36,14 @@ namespace ATSAccessibility.Buffers {
 
 		public void Add(string item) { if (!string.IsNullOrEmpty(item)) _contents.Add(item); }
 		public void Clear() { _contents.Clear(); Position = 0; }
+
+		/// <summary>Drop the oldest line, for a stream that keeps only so many. The cursor stays on
+		/// the line it was on (or on the new oldest, if it was on the one dropped).</summary>
+		public void RemoveFirst() {
+			if (_contents.Count == 0) return;
+			_contents.RemoveAt(0);
+			if (Position > 0) Position--;
+		}
 		public bool IsEmpty => _contents.Count == 0;
 		public int Count => _contents.Count;
 
@@ -47,21 +55,21 @@ namespace ATSAccessibility.Buffers {
 			}
 		}
 
-		public bool MoveToNext() {
+		public virtual bool MoveToNext() {
 			Update();
 			if (Position + 1 >= _contents.Count) return false;
 			Position++;
 			return true;
 		}
 
-		public bool MoveToPrevious() {
+		public virtual bool MoveToPrevious() {
 			Update();
 			if (Position - 1 < 0) return false;
 			Position--;
 			return true;
 		}
 
-		public bool MoveToPosition(int position) {
+		public virtual bool MoveToPosition(int position) {
 			if (position < 0 || position >= _contents.Count) return false;
 			Position = position;
 			return true;
