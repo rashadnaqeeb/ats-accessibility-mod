@@ -35,7 +35,10 @@ namespace ATSAccessibility.Map {
 		private readonly MapModes _modes;
 
 		private bool _arriving;        // the next focus is the first since the map appeared
-		private int _escapeFrame = -1; // the frame an Escape was used here, or focus came back
+		// An Escape that did something here, or was still down when focus came back, is spent: the
+		// game does not get that press, in that frame or while the key stays down.
+		private bool _escapeSpent;
+		private int _escapeFrame = -1;
 
 		protected MapScreen(MapHud hud, MapModes modes, InputCategory mapCategory, InputCategory? modeCategory) {
 			_hud = hud;
@@ -63,8 +66,12 @@ namespace ATSAccessibility.Map {
 
 		private bool IsCurrent => ReferenceEquals(ScreenManager.Current, this);
 
+		// A popup of the game's with no mod screen over it still covers the map: a sighted player
+		// could not click through it either.
+		private static bool GamePopupOpen => Eremite.MB.PopupsService.AnyPopupActive();
+
 		public override IReadOnlyList<InputCategory> InputCategories
-			=> !IsCurrent ? Covered
+			=> !IsCurrent || GamePopupOpen ? Covered
 			: Navigation.HasFocus ? HudFocused
 			: _modes.Active ? _modeKeys
 			: _mapKeys;
@@ -76,25 +83,37 @@ namespace ATSAccessibility.Map {
 				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => ToMap());
 			else if (_modes.Active)
 				yield return new ElementAction(ActionIds.Back, Loc.Msg("map.name"), _ => {
-					_escapeFrame = Time.frameCount;
+					SpendEscape();
 					_modes.HandleCancel();
 				});
 		}
 
-		private void ToMap() {
+		private void SpendEscape() {
+			_escapeSpent = true;
 			_escapeFrame = Time.frameCount;
+		}
+
+		private bool EscapeSpent() {
+			if (!_escapeSpent) return false;
+			if (Time.frameCount == _escapeFrame || InputManager.Held("ui.back")) return true;
+			_escapeSpent = false;
+			return false;
+		}
+
+		private void ToMap() {
+			SpendEscape();
 			Navigation.Blur();
 			Tts.Speak(ScreenName, interrupt: true);
 		}
 
-		// The game keeps Escape (its menu, closing its own panels) while the bare map has the
-		// keyboard. Not in a frame where Escape already did something here or on the screen that
-		// just closed: the game polls the same key press later in that frame.
-		public override bool AllowsGameAction(string actionName)
-			=> actionName == GameCancel
-				&& !Navigation.HasFocus
-				&& !_modes.Active
-				&& Time.frameCount != _escapeFrame;
+		// The game keeps Escape (its menu, closing its own panels and popups) while the bare map
+		// has the keyboard or a popup of the game's covers it. Not an Escape that already did
+		// something here or on the screen that just closed: the game polls the same press later.
+		public override bool AllowsGameAction(string actionName) {
+			if (actionName != GameCancel) return false;
+			if (!GamePopupOpen && (Navigation.HasFocus || _modes.Active)) return false;
+			return !EscapeSpent();
+		}
 
 		public override void Build(GraphBuilder b) {
 			if (_hud.Count > 0) _hud.Build(b);
@@ -104,7 +123,7 @@ namespace ATSAccessibility.Map {
 		public override void OnPush() => _arriving = true;
 
 		public override void OnFocus() {
-			_escapeFrame = Time.frameCount;
+			SpendEscape();
 			Tts.Speak(_arriving ? ArrivalName : ScreenName);
 			_arriving = false;
 		}

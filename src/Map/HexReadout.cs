@@ -79,11 +79,13 @@ namespace ATSAccessibility.Map {
 			Add("kind", Order.Kind, KindText);
 		}
 
-		// Under fog a seal still shows, and a modifier or event shows as an unknown object.
+		// Under fog a seal still shows. A modifier and an event show the same marker there, so
+		// they are not told apart: both get the game's own name for it ("Point of Interest").
 		private static string UnexploredText(HexInfo hex) {
 			if (hex.HasSeal) return Loc.T("map.hex.unexplored.seal", new { seal = SealText(hex) });
-			if (hex.HasModifier) return Loc.T("map.hex.unexplored.modifier");
-			if (hex.HasEvent) return Loc.T("map.hex.unexplored.event");
+			if (hex.HasModifier || hex.HasEvent)
+				return Loc.T("map.hex.unexplored.object",
+					new { name = Eremite.Services.TextsGatekeeper.GetText("WorldUI_FieldTooltip_HiddenObject_Header") });
 			return Loc.T("map.hex.unexplored");
 		}
 

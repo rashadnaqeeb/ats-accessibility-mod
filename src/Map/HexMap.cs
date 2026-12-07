@@ -41,7 +41,8 @@ namespace ATSAccessibility.Map {
 		/// <summary>True while the map has the keyboard: the world map screen is the focused screen
 		/// and nothing in its HUD is focused.</summary>
 		public static bool HasKeyboard
-			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus;
+			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus
+				&& !MB.PopupsService.AnyPopupActive();
 
 		// ---- Enter on a hex ----
 

@@ -119,7 +119,11 @@ namespace ATSAccessibility.Map {
 				case Building building: {
 					string name = building.DisplayName;
 					if (!building.IsFinished()) return Loc.T("map.tile.under_construction", new { name });
-					if (building is Relic) return Loc.T("map.tile.ruin", new { name });
+					// A relic is a ruin, a glade event, a cache: the game's own word for which.
+					if (building is Relic && building.BuildingModel.category != null) {
+						string kind = building.BuildingModel.category.displayName.Text;
+						if (!string.IsNullOrEmpty(kind)) return Loc.T("map.tile.relic", new { name, kind });
+					}
 					return name;
 				}
 				case NaturalResource resource: {

@@ -48,7 +48,7 @@
 	"map.cursor.skip.many": "{count} tiles, {tile}",
 
 	"map.tile.under_construction": "{name}, under construction",
-	"map.tile.ruin": "{name}, ruin",
+	"map.tile.relic": "{name}, {kind}",
 	"map.tile.marked": "Marked {name}",
 	"map.tile.ground.grass": "Fertile Soil",
 	"map.tile.ground.sand": "Soil",
@@ -97,8 +97,7 @@
 
 	"map.hex.unexplored": "Unexplored",
 	"map.hex.unexplored.seal": "Unexplored, {seal}",
-	"map.hex.unexplored.modifier": "Unexplored, unknown modifier",
-	"map.hex.unexplored.event": "Unexplored, unknown event",
+	"map.hex.unexplored.object": "Unexplored, {name}",
 	"map.hex.capital": "Capital",
 	"map.hex.seal": "Seal: {name}",
 	"map.hex.seal.fragments": "{seal}, {count} fragments",

@@ -46,9 +46,10 @@ namespace ATSAccessibility.Map {
 		}
 
 		/// <summary>True while the map has the keyboard: the settlement screen is the focused screen
-		/// and nothing in its HUD is focused. Map keys are live exactly then.</summary>
+		/// nothing in its HUD is focused and no popup of the game's is open. Map keys are live exactly then.</summary>
 		public static bool HasKeyboard
-			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus;
+			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus
+				&& !MB.PopupsService.AnyPopupActive();
 
 		// ---- settings ----
 
@@ -106,7 +107,7 @@ namespace ATSAccessibility.Map {
 				return true;
 			}
 			var target = tile.Object;
-			if (target == null) {
+			if (target == null || (!(target is Building) && !target.CanBePicked())) {
 				Speak(Loc.T("map.activate.nothing"));
 				return true;
 			}
