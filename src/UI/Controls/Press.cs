@@ -49,6 +49,10 @@ namespace ATSAccessibility.UI.Controls {
 
 		private static ClickModifier _modifier;
 
+		/// <summary>True for the length of a click sent with a modifier. The game's modifiers are
+		/// then answered from <see cref="Simulates"/> alone, whatever keys are really held.</summary>
+		public static bool SendingModified => _modifier != ClickModifier.None;
+
 		/// <summary>Whether the game's modifier action with this name counts as held right now
 		/// because the mod is sending a modified click.</summary>
 		public static bool Simulates(string actionName) {

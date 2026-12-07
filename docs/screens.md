@@ -212,7 +212,7 @@ The game's click handlers ask its input service, at the moment of the click, whe
 - `Press.Left(control, ClickModifier.More)` (Shift by default), `ClickModifier.Control` (Ctrl), `ClickModifier.Alternative` (Alt). For the length of that one click the game's input service answers that the modifier is held, so the game's own handler takes its modified path. The mod writes no game state.
 - A stepper's large step (Shift and Left or Right) already is `ClickModifier.More`. Ctrl and Left or Right is a plain click with Ctrl really held, which the game reads itself.
 - For a button, give the modified click to Backspace with `.WithModifiedClick(control, ClickModifier.More)`, or to a key of your own.
-- A real Shift or Ctrl the player holds is still seen by the game as well. Read the view's handler to know what each modifier means there, and say it in your key help.
+- During a click sent with a modifier the game sees that modifier only, whatever the player really holds (Shift held for the large step does not leak into a Ctrl click). A plain click (`ClickModifier.None`) lets the keys the player really holds through: that is how Ctrl and Left or Right reaches the game. Read the view's handler to know what each modifier means there, and say it in your key help.
 
 ## The game's pick rings and amount pickers
 

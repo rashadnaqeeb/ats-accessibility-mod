@@ -174,9 +174,12 @@ namespace ATSAccessibility {
 		}
 
 		private static bool IsTriggeringPrefix(InputAction action, ref bool __result) {
-			// A click the mod sends "with Shift": the game's handler asks for the modifier during it.
-			if (action != null && UI.Controls.Press.Simulates(action.name)) {
-				__result = true;
+			// A click the mod sends with a modifier: the game's handler asks for the modifiers during
+			// it, and is answered from that click alone. A key the player really holds (Shift held
+			// for the mod's own large step) must not be seen, or a handler testing Shift first would
+			// take the wrong path.
+			if (action != null && UI.Controls.Press.SendingModified && action.name.StartsWith("InputModifier", StringComparison.Ordinal)) {
+				__result = UI.Controls.Press.Simulates(action.name);
 				return false;
 			}
 			if (!Swallows(action)) return true;

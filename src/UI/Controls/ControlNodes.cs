@@ -87,7 +87,9 @@ namespace ATSAccessibility.UI.Controls {
 		private static bool Refused => _refusedFrame == Time.frameCount;
 
 		// A state line that stays silent on the frame of a refusal.
-		private static Func<string> Unrefused(Func<string> state) => () => Refused ? null : state();
+		/// <summary>A state line that stays silent on the frame of a refusal (the refusal is what the
+		/// player hears).</summary>
+		public static Func<string> Unrefused(Func<string> state) => () => Refused ? null : state();
 
 		private static void Click(Component control) {
 			if (!Press.Left(control)) Refuse();
