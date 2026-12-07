@@ -149,3 +149,10 @@ For each report: read it, check the diff stays within the owned files, merge, bu
 ## Status
 
 - Wave 0 done: project registered, `rewrite` branch and worktree, old source removed, new CLAUDE.md. Old strings kept in `legacy/Strings`, old string checks in `legacy/Tools`.
+- Watchdog: scheduled task `scheduled-task:bb7e2c3c-c034-410d-a8ad-b28bec49ce62`, every 30 minutes.
+- Wave 1 running since 2026-12-07:
+  - F1 Foundation, Fable, branch `rewrite-f1`, thread `mcp:launch:84363f2f998011baf671b32a5d8b348506335660a0d829a8a041280d709a467d`.
+  - F2 Translation tools: merged. `python3 tools/strings/loc.py check` is run at every merge. Was Opus, branch `rewrite-f2`, thread `mcp:launch:597ec8d4275589977980826a2b2859daf40f672fe323bcdfc854f2bc24aee913`. Owns `tools/strings/` and `docs/strings.md`.
+- Area folders F1 was told to create under `src/Screens`: Common, Settlement, Buildings, BuildingsCivic, BuildingsService, Choices, Economy, WorldMap, Meta, Guidance, Mod. Also `src/Map`, `src/Events`, `src/UI/Tooltips`.
+- Strings: keys are unique across tables and start with the area name; `Loc.T(key)` searches all tables. Told to F1.
+- Wake-up by `t3_thread_send` from a worker works.

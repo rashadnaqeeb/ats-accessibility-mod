@@ -1,0 +1,242 @@
+"""Checks the string tables against the code, the translations against English, and the mapping files."""
+import re
+
+import convert
+import csharp
+import legacy
+import tables
+from tables import BadTable, ENGLISH
+
+
+def strings(path):
+    """A table without its comments, which are keys starting with an underscore."""
+    return {k: v for k, v in tables.read(path).items() if not k.startswith("_")}
+
+
+class Check:
+    def __init__(self, project, areas=()):
+        self.project = project
+        self.only = set(areas)
+        self.errors, self.warnings = [], []
+        self.english = {}       # area -> table
+        self.translations = {}  # language -> area -> table
+
+    def wanted(self, area):
+        return not self.only or area in self.only
+
+    def error(self, where, text):
+        self.errors.append(f"{where}: error: {text}")
+
+    def warn(self, where, text):
+        self.warnings.append(f"{where}: warning: {text}")
+
+    def run(self):
+        self.load()
+        self.check_translations()
+        self.check_maps()
+        if self.project.source.is_dir():
+            self.check_code()
+        else:
+            self.warn(self.project.show(self.project.source), "no such folder, the code was not checked")
+        return self
+
+    def load(self):
+        for area in self.project.areas():
+            path = self.project.table_path(ENGLISH, area)
+            try:
+                self.english[area] = strings(path)
+            except BadTable as e:
+                self.error(self.project.show(path), e)
+                continue
+            for key, text in self.english[area].items():
+                problem = tables.brace_problem(text)
+                if problem and self.wanted(area):
+                    self.error(self.project.show(path), f"{key} {problem}. Text: {text}")
+        if not self.project.areas():
+            self.error(self.project.show(self.project.locale / ENGLISH), "no English tables")
+
+    def check_translations(self):
+        for language in self.project.languages():
+            loaded = self.translations[language] = {}
+            for path in sorted((self.project.locale / language).glob("*.json")):
+                area, name = path.stem, self.project.show(path)
+                if not self.wanted(area):
+                    continue
+                try:
+                    table = strings(path)
+                except BadTable as e:
+                    self.error(name, e)
+                    continue
+                if area not in self.english:
+                    if not self.project.table_path(ENGLISH, area).exists():
+                        self.error(name, "there is no English table of this name")
+                    continue
+                loaded[area] = table
+                for key, text in table.items():
+                    if key not in self.english[area]:
+                        self.error(name, f"{key} is not in the English table")
+                        continue
+                    here, there = tables.variables(text), tables.variables(self.english[area][key])
+                    problem = tables.brace_problem(text)
+                    if problem:
+                        self.error(name, f"{key} {problem}. Text: {text}")
+                    elif here != there:
+                        parts = [f"{word} {{{v}}}" for word, group in
+                                 (("lacks", there - here), ("has unknown", here - there)) for v in sorted(group)]
+                        self.error(name, f"{key} {', '.join(parts)}. Text: {text}")
+                    elif not text.strip() and self.english[area][key].strip():
+                        self.error(name, f"{key} is blank")
+
+    def check_maps(self):
+        maps = [a for a in self.project.maps() if self.wanted(a)]
+        if not maps:
+            return
+        path = self.project.legacy / f"{ENGLISH}.properties"
+        if not path.exists():
+            self.error(self.project.show(path), "mapping files exist but the old strings do not")
+            return
+        old = legacy.parse(path.read_text(encoding="utf-8-sig"))
+        for area in maps:
+            path = self.project.map_path(area)
+            name = self.project.show(path)
+            if not self.project.table_path(ENGLISH, area).exists():
+                self.error(name, f"there is no English table {area}.json next to it")
+                continue
+            if area not in self.english:
+                continue
+            entries, problems = tables.read_map(path)
+            problems += [(e.line, p) for e in entries.values()
+                         for p in [convert.entry_problem(e, self.english[area], old)] if p]
+            for line, text in sorted(problems):
+                self.error(f"{name}:{line}", text)
+
+    def check_code(self):
+        project, english = self.project, self.english
+        broken = set(project.areas()) - set(english)  # already reported; do not blame the code for them
+        source = csharp.scan(csharp.read_source(project.source, project.show), set(project.areas()))
+        owners = {}
+        for area, table in english.items():
+            for key in table:
+                owners.setdefault(key, []).append(area)
+        used = set()  # (area, key)
+
+        def matching(pattern, table=None):
+            if csharp.is_plain(pattern):
+                found = [("".join(pattern), a) for a in owners.get("".join(pattern), ())]
+            else:
+                rx = csharp.regex(pattern)
+                found = [(k, a) for k in owners if rx.fullmatch(k) for a in owners[k]]
+            return [(a, k) for k, a in found if table is None or a == table]
+
+        in_calls = set()
+        for call in source.calls:
+            where = f"{call.path}:{call.line}"
+            about_us = call.table is None or self.wanted(call.table)
+            if call.table is not None and call.table not in english:
+                if about_us and call.table not in broken:
+                    self.error(where, f"{call.text}: there is no English table {call.table}")
+                continue
+            for pattern in call.patterns:
+                found = matching(pattern, call.table)
+                used.update(found)
+                shown = csharp.spell(pattern)
+                in_calls.add(shown)
+                if not found:
+                    if about_us and not (broken and call.table is None):
+                        place = f"the {call.table} table" if call.table else "any English table"
+                        self.error(where, f"{call.text}: {shown} is not in {place}")
+                    continue
+                if not csharp.is_plain(pattern):
+                    continue
+                if len(found) > 1 and any(self.wanted(a) for a, _ in found):
+                    self.error(where, f"{call.text}: {shown} is in several tables: {', '.join(a for a, _ in found)}")
+                elif call.names is not None and self.wanted(found[0][0]):
+                    template = tables.variables(english[found[0][0]][shown])
+                    if template - call.names:
+                        self.error(where, f"{call.text}: {shown} needs variables not passed: "
+                                          + ", ".join(sorted(template - call.names)))
+                    # With several possible keys, some may ignore a variable on purpose.
+                    if len(call.patterns) == 1 and call.names - template:
+                        self.warn(where, f"{call.text}: {shown} does not use: "
+                                         + ", ".join(sorted(call.names - template)))
+
+        for literal in source.literals:
+            # A literal that is only the key of calls naming their table was counted above.
+            if literal not in in_calls:
+                used.update(matching((literal,)))
+            if "/" in literal:
+                for part in literal.split("/"):
+                    used.update(matching((part,)))
+        for pattern in [p for whole in source.patterns for p in csharp.segments(whole)]:
+            # Only text that starts like a key. Otherwise " of " + x would match anything.
+            if pattern[0] and re.fullmatch(r"[a-z][\w-]*[._][\w. -]*", pattern[0]) and csharp.spell(pattern) not in in_calls:
+                used.update(matching(pattern))
+        for pattern, path, line in source.declared:
+            found = matching(pattern)
+            used.update(found)
+            if not found:
+                self.error(f"{path}:{line}", f"loc-used: {csharp.spell(pattern)} matches no English key")
+
+        for area, table in english.items():
+            if self.wanted(area):
+                for key in table:
+                    if (area, key) not in used:
+                        self.error(project.show(project.table_path(ENGLISH, area)), f"{key} is not used by the code")
+
+    def untranslated(self, language):
+        """Area -> {key: English} still missing in the language."""
+        done = self.translations.get(language, {})
+        result = {}
+        for area, table in self.english.items():
+            if self.wanted(area):
+                missing = {k: v for k, v in table.items() if k not in done.get(area, {})
+                           and tables.translatable(v)}
+                if missing:
+                    result[area] = missing
+        return result
+
+    def same_as_english(self, language):
+        return {area: {k: v for k, v in table.items() if self.english[area].get(k) == v
+                       and re.search(r"[^\W\d_]{4}", tables.VARIABLE.sub("", v))}
+                for area, table in self.translations.get(language, {}).items()}
+
+
+def run(project, areas, report):
+    unknown = set(areas) - set(project.areas()) - set(project.maps())
+    if unknown:
+        report(f"error: no English table for {', '.join(sorted(unknown))}")
+        return 1
+    check = Check(project, areas).run()
+    for line in check.errors + check.warnings:
+        report(line)
+    total = sum(len(t) for a, t in check.english.items() if check.wanted(a))
+    missing = {lang: sum(map(len, check.untranslated(lang).values())) for lang in project.languages()}
+    report(f"English strings: {total}. Untranslated: "
+           + (", ".join(f"{lang} {n}" for lang, n in missing.items()) or "no languages"))
+    report(f"Errors: {len(check.errors)}. Warnings: {len(check.warnings)}.")
+    return 1 if check.errors else 0
+
+
+def run_todo(project, languages, areas, report, out=None, same=False):
+    """Lists what is untranslated. Never fails because of it."""
+    unknown = sorted(set(languages) - set(project.languages())) + sorted(set(areas) - set(project.areas()))
+    if unknown:
+        report(f"error: unknown: {', '.join(unknown)}")
+        return 1
+    check = Check(project, areas)
+    check.load()
+    check.check_translations()
+    result = {lang: check.same_as_english(lang) if same else check.untranslated(lang)
+              for lang in languages or project.languages()}
+    if out:
+        tables.write(out, result)
+    for lang, by_area in result.items():
+        count = sum(map(len, by_area.values()))
+        report(f"{lang}: {count} {'same as English' if same else 'untranslated'}")
+        if not out:
+            for area, table in by_area.items():
+                for key, text in table.items():
+                    report(f"{area} {key}: {text}")
+    for line in check.errors:
+        report(line)
+    return 1 if check.errors else 0
