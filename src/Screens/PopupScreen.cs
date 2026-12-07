@@ -1,0 +1,112 @@
+using System;
+using System.Collections.Generic;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using Eremite.Controller;
+using Eremite.Services;
+using Eremite.View.Popups;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens {
+	/// <summary>
+	/// A screen over one of the game's popup classes. It is active while the game shows a popup of
+	/// class <typeparamref name="T"/>, sits where the game's own popup order puts that popup (the
+	/// popup the game has on top is the focused screen), and goes away with it.
+	///
+	/// Used as it is, it reads the popup as its texts and plain controls in order
+	/// (<see cref="ViewReader"/>): enough for a message with buttons, and one line to register:
+	/// <c>ScreenManager.Register(new PopupScreen&lt;RoadmapPopup&gt;())</c>. A popup with slots,
+	/// lists or anything the player must understand gets a subclass that overrides
+	/// <see cref="Build"/> and declares the content itself.
+	///
+	/// A popup with no screen registered for its class is not read, and while it is on top every
+	/// mod screen under it stands aside so the game keeps its own keys there.
+	///
+	/// Escape presses the popup's close control: by default the button the game itself presses on
+	/// Escape (its BackableButton), else the click catcher behind the popup when the game lets a
+	/// click there close it. Override <see cref="ViewScreen{T}.CloseControl"/> when the popup has
+	/// a better one.
+	/// </summary>
+	public class PopupScreen<T>: ViewScreen<T>, IPopupScreen where T : Popup {
+		public override string Key => "popup." + typeof(T).Name.ToLowerInvariant();
+
+		public override int Layer => View != null ? Layers.Popup + PopupScreens.Depth(View) : Layers.Popup;
+
+		public bool Claims(Popup popup) => popup is T;
+
+		protected override T Resolve() {
+			foreach (var popup in PopupScreens.Shown)
+				if (popup is T mine) return mine;
+			return null;
+		}
+
+		protected override bool IsShown(T popup) => true; // Resolve only returns shown popups
+
+		protected override Component CloseControl(T popup) {
+			var back = BackButtonOf(popup);
+			if (back != null) return back;
+			return Press.CanPress(popup.blendButton) ? popup.blendButton : null;
+		}
+
+		protected override void Build(GraphBuilder b, T popup) => Reader(b, popup).Read(Content(popup));
+
+		/// <summary>A reader set up for this popup: it leaves out the click catcher behind it.</summary>
+		protected ViewReader Reader(GraphBuilder b, T popup) => new ViewReader(b).Skip(popup.blendButton);
+
+		/// <summary>The object that holds what the popup shows.</summary>
+		protected static Transform Content(T popup) => popup.content != null ? popup.content : popup.transform;
+	}
+
+	/// <summary>Marks a screen that covers a game popup class.</summary>
+	public interface IPopupScreen {
+		bool Claims(Popup popup);
+	}
+
+	/// <summary>The game's shown popups, read live from its popup service, and which of them a mod
+	/// screen covers.</summary>
+	public static class PopupScreens {
+		private static readonly List<Popup> _shown = new List<Popup>();
+		private static int _shownFrame = -1;
+
+		/// <summary>The popups the game is showing, top first. The game's list can hold a popup that
+		/// was destroyed or switched off without being closed; those are left out.</summary>
+		public static IReadOnlyList<Popup> Shown {
+			get {
+				if (_shownFrame == Time.frameCount) return _shown;
+				_shownFrame = Time.frameCount;
+				_shown.Clear();
+				var controller = MainController.Instance;
+				var service = controller != null && controller.AppServices != null ? controller.AppServices.PopupsService as PopupsService : null;
+				if (service == null) return _shown;
+				foreach (var popup in service.activePopups)
+					if (popup != null && popup.gameObject.activeInHierarchy && popup.IsShown()) _shown.Add(popup);
+				return _shown;
+			}
+		}
+
+		/// <summary>The popup on top, or null.</summary>
+		public static Popup Top => Shown.Count > 0 ? Shown[0] : null;
+
+		/// <summary>How many shown popups are under this one.</summary>
+		public static int Depth(Popup popup) {
+			var shown = Shown;
+			for (int i = 0; i < shown.Count; i++)
+				if (ReferenceEquals(shown[i], popup)) return shown.Count - 1 - i;
+			return 0;
+		}
+
+		/// <summary>Whether a registered screen covers this popup's class.</summary>
+		public static bool Covered(Popup popup) {
+			foreach (var screen in ScreenManager.Registered)
+				if (screen is IPopupScreen cover && cover.Claims(popup)) return true;
+			return false;
+		}
+
+		/// <summary>The screen manager's floor: while the popup on top has no screen, only the
+		/// mod's own menus stay active.</summary>
+		public static int Floor() {
+			var top = Top;
+			return top != null && !Covered(top) ? Layers.Mod : int.MinValue;
+		}
+	}
+}

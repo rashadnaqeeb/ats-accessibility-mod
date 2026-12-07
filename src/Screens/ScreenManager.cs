@@ -44,6 +44,12 @@ namespace ATSAccessibility.Screens {
 		/// showing something over everything (its loading screen). Set by the module at load.</summary>
 		public static Func<bool> Suspended;
 
+		/// <summary>The lowest layer that may be active this frame, or null for no limit. Screens on a
+		/// lower layer count as inactive. Set by the popup layer: while the game shows a popup no mod
+		/// screen covers, every screen under it stands aside, so the game keeps its own keys there
+		/// instead of the mod holding the keyboard over something it cannot read.</summary>
+		public static Func<int> Floor;
+
 		/// <summary>Add a screen to the poll. Call from an area's RegisterScreens. A screen that is only
 		/// ever pushed as a child (<see cref="Screen.PushChild"/>) is not registered.</summary>
 		public static void Register(Screen screen) {
@@ -57,6 +63,8 @@ namespace ATSAccessibility.Screens {
 		}
 
 		public static void Tick() {
+			UI.Controls.Press.Tick();     // a held button: fired, or let go
+			UI.Controls.TextEntry.Tick(); // typing in a game text field
 			ApplyDiff(Resolve()); // poll the outer (game-driven) screens, push/pop on the persistent stack
 			SyncFocus();          // focus the deepest screen
 			var cur = Current;
@@ -75,14 +83,24 @@ namespace ATSAccessibility.Screens {
 			var active = new List<Screen>();
 			if (SafeSuspended()) return active;
 			var layers = new Dictionary<Screen, int>();
+			int floor = SafeFloor();
 			for (int i = 0; i < _registered.Count; i++) {
 				var s = _registered[i];
-				if (SafeIsActive(s) && SafeRead(() => s.Layer, s, "Layer", out int layer)) {
+				if (SafeIsActive(s) && SafeRead(() => s.Layer, s, "Layer", out int layer) && layer >= floor) {
 					active.Add(s);
 					layers[s] = layer;
 				}
 			}
 			return active.OrderBy(s => layers[s]).ToList();
+		}
+
+		private static int SafeFloor() {
+			try {
+				return Floor != null ? Floor() : int.MinValue;
+			} catch (Exception e) {
+				Main.Log?.Error("ScreenManager.Floor threw: " + e.Message);
+				return int.MinValue;
+			}
 		}
 
 		private static bool SafeSuspended() {
@@ -175,6 +193,9 @@ namespace ATSAccessibility.Screens {
 			_focused = null;
 			PreviousFocused = null;
 			Suspended = null;
+			Floor = null;
+			Safe(UI.Controls.TextEntry.Reset, null, "TextEntry.Reset");
+			Safe(UI.Controls.Press.Release, null, "Press.Release");
 		}
 	}
 }
