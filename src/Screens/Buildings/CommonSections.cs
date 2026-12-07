@@ -168,7 +168,7 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		private static void UpgradePerk(GraphBuilder b, BuildingLevelSlot level, UpgradePerkSlot perk) {
 			if (!GraphBuilderControls.Shown(perk)) return;
-			b.Tab(perk.button, () => level.current == perk, () => perk.model.DisplayName)
+			b.Choice(perk.button, () => level.current == perk, () => perk.model.DisplayName)
 				.WithValue(() => perk.completedMarker.activeSelf ? Loc.T("buildings.upgrade.owned") : null)
 				.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(perk.model, perk.building)));
 		}
