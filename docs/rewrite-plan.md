@@ -279,3 +279,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K3 c0d3ba2 merged (an emptied HUD gives the keyboard back to the map, passed by T1) and K3 settled. "glade-small" is not a raw key: it is the old mod's own wording, kept.
 - E1 013fdd5 merged; its earlier fixes and the new-cycle event passed T1. One short retest queued (368992a), then settle.
 - S3's HUD freeze fix merged (first Tab from 0.78 seconds to one frame, passed by T1); S3 settled. For R2: look for other scene searches (`FindObjectOfType`) on a key press or per frame.
+- W1 finished and settled: the deeds stop passed. Not tested: a locked difficulty, a sealed-forest field, the Twitch poll, the demo picker, type-ahead off during the cycle's end.
