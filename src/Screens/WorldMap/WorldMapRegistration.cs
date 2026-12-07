@@ -19,7 +19,11 @@ namespace ATSAccessibility.Screens.WorldMap {
 			hud.Add(TutorialsStop.Key, 600, TutorialsStop.Build);
 			hud.Add(WindowsStop.Key, 700, WindowsStop.Build);
 
+			// Before the core's click on a hex (order 1000).
+			Map.HexMap.AddActivator(900, IronmanEnding.Activate);
+
 			ScreenManager.Register(new EmbarkingScreen());
+			ScreenManager.Register(new CycleEndingScreen());
 			ScreenManager.Register(new CycleEffectsPickScreen());
 			ScreenManager.Register(new WorldEventScreen());
 			ScreenManager.Register(new WorldEventRewardsScreen());

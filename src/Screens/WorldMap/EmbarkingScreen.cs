@@ -106,7 +106,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			foreach (var race in slot.raceSlots) {
 				if (!GraphBuilderControls.Shown(race)) continue;
 				if (race.race == null) unknown++;
-				else parts.Add(GameData.Amount(race.counter.text, race.race.displayName.Text));
+				else parts.Add(GameData.Amount(race.counter.text, race.race.GetDisplayNameFor(int.TryParse(race.counter.text, out int count) ? count : 2)));
 			}
 			if (unknown > 0) parts.Add(Loc.T("worldmap.embark.unknown_species", new { count = unknown }));
 			parts.Add(Spoken.Goods(slot.goodsSlots));

@@ -25,7 +25,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			HexMap.Keys.Register("worldmap.readout.embark", "worldmap.bind.readout.embark",
 				() => Say(One(WorldReadouts.Embark(HexMap.Cursor.Hex)))).AddBinding(Key.H);
 			Readout("cycle", "worldmap.bind.readout.cycle", "worldmap.bind.readout.cycleAnywhere", Key.T, () => One(WorldReadouts.Cycle()));
-			Readout("seals", "worldmap.bind.readout.seals", "worldmap.bind.readout.sealsAnywhere", Key.S, () => One(WorldReadouts.Seals()));
+			Readout("seals", "worldmap.bind.readout.seals", "worldmap.bind.readout.sealsAnywhere", Key.S, WorldReadouts.Seals);
 			Readout("currencies", "worldmap.bind.readout.currencies", "worldmap.bind.readout.currenciesAnywhere", Key.R, WorldReadouts.Currencies);
 			Readout("level", "worldmap.bind.readout.level", "worldmap.bind.readout.levelAnywhere", Key.L, () => One(WorldReadouts.Level()));
 
@@ -78,7 +78,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 				ControlNodes.Refuse();
 				return;
 			}
-			Navigation.FocusStop(TutorialsStop.Key);
+			// The top of the stop, wherever focus was in it last.
+			Navigation.FocusNode(ControlNodes.Id(hud.button));
 		}
 	}
 }

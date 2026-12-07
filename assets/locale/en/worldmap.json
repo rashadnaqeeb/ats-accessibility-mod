@@ -18,12 +18,12 @@
 	"worldmap.waiting.name": "Waiting for you",
 
 	"worldmap.cycle.name": "Cycle",
-	"_worldmap.cycle.summary": "{status} is one of the two lines after the next one.",
-	"worldmap.cycle.summary": "Year {year}, {status}, {won} of {played} games won",
-	"_worldmap.cycle.summary_storm": "The cycle's years are used up.",
-	"worldmap.cycle.summary_storm": "Blightstorm approaching, {won} of {played} games won",
+	"_worldmap.cycle.year": "The parts of the cycle line, spoken in this order with commas between: the year, what is left, the games. The first year of a cycle is 1.",
+	"worldmap.cycle.year": "Year {year}",
 	"worldmap.cycle.years_left": "{count} years left in cycle",
 	"worldmap.cycle.year_left": "{count} year left in cycle",
+	"worldmap.cycle.storm": "Blightstorm approaching",
+	"worldmap.cycle.games": "{won} of {played} games won",
 	"_worldmap.cycle.city_won": "A settlement of this cycle, as the calendar marks it.",
 	"worldmap.cycle.city_won": "{name}, won",
 	"worldmap.cycle.city_lost": "{name}, lost",
@@ -86,6 +86,11 @@
 
 	"worldmap.pick.clear": "Clear search",
 
+	"_worldmap.cycleend.ending": "The name of the stretch after the player ends a cycle, while the storm passes and the game makes a new world.",
+	"worldmap.cycleend.ending": "Cycle ending",
+	"worldmap.cycleend.ending.text": "The Blightstorm passes over the world",
+	"_worldmap.cycleend.new": "Spoken when the new cycle is ready. {cycle} is the cycle line: \"Year 1, 6 years left in cycle\".",
+	"worldmap.cycleend.new": "New cycle. {cycle}",
 	"_worldmap.cycleend.exp": "Experience towards the next citadel level, in the cycle summary.",
 	"worldmap.cycleend.exp": "Experience: {exp} of {target}",
 

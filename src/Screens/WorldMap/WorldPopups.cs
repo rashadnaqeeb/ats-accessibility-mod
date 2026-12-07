@@ -147,7 +147,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var search = popup.searchBar;
 			b.BeginStop("search");
 			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
-			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear"));
+			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear")).WithResult(() => Loc.T("common.value.blank"));
 			b.Dropdown(search.typeDropdown, () => Loc.T("worldmap.modifierpick.kind"));
 
 			b.BeginStop("modifiers");
@@ -180,7 +180,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var search = popup.searchBar;
 			b.BeginStop("search");
 			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
-			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear"));
+			b.Button(search.clearButton, () => Loc.T("worldmap.pick.clear")).WithResult(() => Loc.T("common.value.blank"));
 
 			b.BeginStop("effects");
 			foreach (var slot in popup.slots) {
@@ -258,12 +258,21 @@ namespace ATSAccessibility.Screens.WorldMap {
 			foreach (var slot in popup.slots) {
 				if (slot == null || slot.model == null) continue;
 				var upgrade = slot;
-				b.Line(slot, () => MB.IsIronman && !string.IsNullOrEmpty(upgrade.model.ironmanDisplayName.Text)
-						? upgrade.model.ironmanDisplayName.Text
-						: upgrade.model.displayName.Text)
+				b.Line(slot, () => Spoken.Join(
+						MB.IsIronman && !string.IsNullOrEmpty(upgrade.model.ironmanDisplayName.Text)
+							? upgrade.model.ironmanDisplayName.Text
+							: upgrade.model.displayName.Text,
+						UpgradeLevel(upgrade.model)))
 					.WithDetails(Details.OfControl(upgrade));
 			}
 			b.PopContext();
+		}
+
+		// A citadel building's upgrades share its name: the level tells them apart, in the words of
+		// the game's own tooltip for the upgrade ("Level 3").
+		private static string UpgradeLevel(Eremite.WorldMap.CapitalUpgradeModel model) {
+			int level = WorldMB.CapitalService.GetUpgradeLevel(model);
+			return level > 0 ? GameData.Text("WorldUI_CapitalStructure_Level", level) : null;
 		}
 
 		private static void Level(GraphBuilder b, WorldCycleEndLevelPanel panel) {

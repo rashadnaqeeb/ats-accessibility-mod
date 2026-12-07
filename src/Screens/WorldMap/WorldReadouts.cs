@@ -19,19 +19,21 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		/// <summary>"Year 2, 3 years left in cycle, 1 of 2 games won". When the years are used
 		/// up it is the blightstorm and the games. The game counts years from 0 and never shows
-		/// the number; the first year is spoken as year 1.</summary>
+		/// the number; the first year is spoken as year 1. Each part is a phrase of its own, so a
+		/// part with nothing to say is left out.</summary>
 		public static string Cycle() {
 			var calendar = WorldMB.WorldCalendarService;
 			var cycle = MB.WorldStateService.Cycle;
 			int left = calendar.YearsInCycle - calendar.Year;
-			if (calendar.IsStormAboutToCome() || left <= 0)
-				return Loc.T("worldmap.cycle.summary_storm", new { won = cycle.gamesWonInCycle, played = cycle.gamesPlayedInCycle });
-			return Loc.T("worldmap.cycle.summary", new {
-				year = calendar.Year + 1,
-				status = Loc.T(left == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = left }),
-				won = cycle.gamesWonInCycle,
-				played = cycle.gamesPlayedInCycle,
-			});
+			bool storm = calendar.IsStormAboutToCome() || left <= 0;
+			string status = storm
+				? Loc.T("worldmap.cycle.storm")
+				: Loc.T(left == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = left });
+			// With no settlement finished yet there are no games to count.
+			string games = cycle.gamesPlayedInCycle > 0
+				? Loc.T("worldmap.cycle.games", new { won = cycle.gamesWonInCycle, played = cycle.gamesPlayedInCycle })
+				: null;
+			return Spoken.Join(storm ? null : Loc.T("worldmap.cycle.year", new { year = calendar.Year + 1 }), status, games);
 		}
 
 		// ---- the citadel level ----
@@ -65,16 +67,19 @@ namespace ATSAccessibility.Screens.WorldMap {
 		public static string Fragments(string count)
 			=> Loc.T("worldmap.fact", new { label = GameData.Text(Texts.SealFragments), value = count });
 
-		/// <summary>The seal fragments held, and the highest seal ever reforged with what it pays.</summary>
-		public static string Seals() {
+		/// <summary>The seal fragments held, then the highest seal ever reforged and, in the game's
+		/// own sentences, what it pays. One line each.</summary>
+		public static IEnumerable<string> Seals() {
+			yield return Fragments();
 			var seals = WorldMB.WorldSealsService;
-			if (!seals.WasAnySealEverCompleted()) return Spoken.Join(Loc.T("worldmap.seals.none"), Fragments());
+			if (!seals.WasAnySealEverCompleted()) {
+				yield return Loc.T("worldmap.seals.none");
+				yield break;
+			}
 			var seal = seals.GetHighestWonSeal();
-			return Spoken.Join(
-				Loc.T("worldmap.seals.highest", new { name = seal.displayName.Text }),
-				GameData.Text("WorldUI_FieldTooltip_Seal_Rewards", MB.TextsService.GetPercentage(seal.rewardsMultiplier.RoundToPerc())),
-				GameData.Text("WorldUI_CapitalPanel_SealPanel_Tooltip", seal.bonusYearsPerCycle),
-				Fragments());
+			yield return Loc.T("worldmap.seals.highest", new { name = seal.displayName.Text });
+			yield return GameData.Text("WorldUI_FieldTooltip_Seal_Rewards", MB.TextsService.GetPercentage(seal.rewardsMultiplier.RoundToPerc()));
+			yield return GameData.Text("WorldUI_CapitalPanel_SealPanel_Tooltip", seal.bonusYearsPerCycle);
 		}
 
 		// ---- embarking from the cursor's hex ----

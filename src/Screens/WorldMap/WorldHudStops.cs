@@ -176,7 +176,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 			if (topics == null || topics.content == null || !topics.content.activeInHierarchy) return;
 			var header = topics.content.transform.Find("Header");
 			var title = header != null ? header.GetComponent<TMP_Text>() : null;
-			if (title != null) b.PushContext(title.text);
+			// The header ends in a colon on screen ("Read More:"), which a spoken name does not need.
+			if (title != null) b.PushContext(title.text.TrimEnd(':', ' '));
 			foreach (var slot in topics.slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.topic == null) continue;
 				var topic = slot;
