@@ -8,6 +8,15 @@ namespace ATSAccessibility.UI.Tooltips {
 			new PlainTextRenderer(),
 			new PlainDetailsRenderer(),
 			new GoodRenderer(),
+			// Glade events derive from the building types: these stay before the building renderers.
+			new RelicModelRenderer(),
+			new RelicRenderer(),
+			new NaturalResourceRenderer(),
+			new ResourceNodeRenderer(),
+			new OreRenderer(),
+			new SpringRenderer(),
+			new GrassFieldRenderer(),
+			new GladeRenderer(),
 		};
 
 		/// <summary>The renderer for a thing, or null when it is null, destroyed or of a kind
