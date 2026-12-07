@@ -8,7 +8,7 @@
 # github.com/bradjrenshaw/loadstone), or wherever LOADSTONE_DIR points.
 #
 # Usage: ./package-loadstone.sh [options] [VERSION]
-#   VERSION                 X.Y.Z (a leading v is fine). Default: ModVersion in Plugin.cs.
+#   VERSION                 X.Y.Z (a leading v is fine). Default: Main.Version in Plugin.cs.
 #   --zip FILE              The release zip. Default: ATSAccessibility-vX.Y.Z-with-BepInEx.zip
 #                           in the repo root.
 #   --out FILE              Where to write the manifest. Default: loadstone-release.json in the
@@ -47,13 +47,13 @@ while [ $# -gt 0 ]; do
     esac
 done
 
-mod_version="$(sed -n 's/.*const string ModVersion = "\(.*\)".*/\1/p' "$repo/ATSAccessibility/Core/Plugin.cs" | head -1)"
-[ -n "$mod_version" ] || die "could not read ModVersion from ATSAccessibility/Core/Plugin.cs"
+mod_version="$(sed -n 's/.*const string Version = "\(.*\)".*/\1/p' "$repo/src/Host/Plugin.cs" | head -1)"
+[ -n "$mod_version" ] || die "could not read Main.Version from src/Host/Plugin.cs"
 version="${version:-$mod_version}"
 version="${version#v}"
 echo "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || die "version must be three-part X.Y.Z, got: $version"
 if [ "$version" != "$mod_version" ]; then
-    echo "package-loadstone: warning: packaging v$version but Plugin.cs says ModVersion $mod_version" >&2
+    echo "package-loadstone: warning: packaging v$version but Plugin.cs says Main.Version $mod_version" >&2
 fi
 
 zip="${zip:-$repo/ATSAccessibility-v$version-with-BepInEx.zip}"

@@ -1,14 +1,52 @@
 # Changelog
 
-
-
 ## Changes since v1.8.0
+
+Version 2 is the mod written again from the start. It covers every window of the game, and all menus work the same way. Many keys changed: the README lists what moved. Your old mod settings are not carried over.
 
 ### New features
 
+Menus:
+
+- The same keys everywhere: Tab for the parts of a screen, arrows inside a part, Enter to press, Backspace for the right click, Left and Right to change a number.
+- Space reads the details of anything, and the details of whatever those lines name.
+- The question mark lists the keys that work at that moment.
+- Windows the old mod could not read well now have proper screens.
+- When the game changes a list, you stay on the item you were on. A value that changes while you are on it is spoken.
+
+Settlement:
+
+- Tab goes from the map through building, waiting choices, status, species, goods and windows.
+- A new scanner. It finds construction sites, buildings that need attention and villagers too, says how deep a glade lies, and can have your own categories.
+- While you place a building, every tile says whether it fits, or what is in the way.
+- Opening a glade tells you everything it holds.
+- New map keys: F mirrors a building, C places another one like it, Ctrl+P deactivates or activates it.
+- A longer event history, from anywhere, with Alt+Up and Alt+Down.
+
+World map:
+
+- Six keys for the six directions of a hex: Q, W, E, Z, X and C. The arrows no longer move there.
+- The scanner also finds biomes, and says where you can embark.
+
+Mod menu, on Ctrl+M:
+
+- Settings, with a switch for every event.
+- Every key can be changed.
+- You can choose the voice the mod speaks with.
+
+Languages:
+
+- All 18 languages of the game. New: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian.
+- The intro is read in your language.
+
 ### Bug fixes
 
+- Leveling up at the end of a settlement no longer leaves the mod stuck.
+- "Construction complete" is no longer said for buildings found in a glade.
+
 ### Internal
+
+- The mod builds on a Mac as well as on Windows, and is packaged on a Mac.
 
 ## v1.8.0
 
