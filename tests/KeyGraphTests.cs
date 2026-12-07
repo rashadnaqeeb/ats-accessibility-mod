@@ -97,6 +97,28 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void AGroupWhoseFirstContentIsALabelledBlockStillOpens()
+        {
+            var state = new GraphState();
+            var g = new KeyGraph(() =>
+            {
+                var b = new GraphBuilder(state.Expanded);
+                b.BeginGroup(Id("group"), Vt("Species"));
+                b.PushContext("Humans");
+                b.AddItem(Id("child"), Vt("Biscuits"));
+                b.PopContext();
+                b.EndGroup();
+                return b.Build();
+            }, state);
+            g.Rerender();
+            Assert.Equal(KeyGraph.TreeMove.Expanded, g.TreeRight().Kind); // not "empty", not collapsed again
+            Assert.True(g.CurrentNode.Expanded);
+            var down = g.TreeRight();
+            Assert.Equal(KeyGraph.TreeMove.Descended, down.Kind);
+            Assert.Equal(Id("child"), state.CurKey);
+        }
+
+        [Fact]
         public void EnterLeavesAGroupWithItsOwnActivationAlone()
         {
             var state = new GraphState();
