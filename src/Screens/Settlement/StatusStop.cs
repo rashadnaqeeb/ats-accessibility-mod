@@ -1,0 +1,276 @@
+using System.Collections.Generic;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
+using Eremite.Model;
+using Eremite.Model.State;
+using Eremite.View.HUD;
+using Eremite.View.HUD.Goals;
+using Eremite.View.HUD.Hostility;
+using Eremite.View.HUD.Monitors;
+using Eremite.View.HUD.Orders;
+using Eremite.View.HUD.Rainpunk;
+using Eremite.View.HUD.Reputation;
+using Eremite.View.HUD.SeasonConditions;
+using Eremite.View.HUD.Woodcutters;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.Settlement {
+	/// <summary>
+	/// The HUD's third stop: how the settlement stands. Reputation and the queen's impatience (the
+	/// two halves of the game's bar, in the words of their own tooltips), hostility, the season
+	/// and the time left in it, and the smaller gauges the HUD shows when they apply: difficulty,
+	/// corruption, the water tanks, the woodcutters. Then the game's alerts, and three lists that
+	/// start collapsed: forest mysteries, the settlement's effects, and cornerstones and perks.
+	///
+	/// A line that is a button in the game is one here, and Enter clicks it. Space reads the
+	/// details of anything.
+	/// </summary>
+	internal static class StatusStop {
+		public const string Key = "status";
+
+		private static readonly ControlId MysteriesId = ControlId.Structural("settlement:status:mysteries");
+		private static readonly ControlId EffectsId = ControlId.Structural("settlement:status:effects");
+		private static readonly ControlId PerksId = ControlId.Structural("settlement:status:perks");
+
+		public static void Build(GraphBuilder b) {
+			b.PushContext(Loc.T("settlement.status.name"));
+			Reputation(b);
+			Hostility(b);
+			Calendar(b);
+			Gauges(b);
+			Goals(b);
+			Alerts(b);
+			Mysteries(b);
+			Effects(b);
+			Perks(b);
+			b.PopContext();
+		}
+
+		// ---- reputation and impatience ----
+
+		// The bar's two halves each carry a tooltip whose header is the label with the live
+		// numbers ("Reputation 3.5/14") and whose text is the change per minute.
+		private static void Reputation(GraphBuilder b) {
+			var halves = HudViews.All<ReputationBarTooltipTrigger>();
+			foreach (bool positive in new[] { true, false })
+				foreach (ReputationBarTooltipTrigger half in halves) {
+					if (half.positive != positive || !GraphBuilderControls.Shown(half)) continue;
+					var node = GraphNodes.Text(() => half.GetHeader());
+					node.OnDetails = Details.OfText(() => half.GetHeader(), () => half.GetDesc());
+					b.AddItem(ControlNodes.Id(half), node);
+				}
+
+			// The countdown the game starts when impatience is full.
+			var grace = HudViews.Get<GracePeriodTimer>();
+			if (grace != null && GraphBuilderControls.Shown(grace))
+				b.AddItem(ControlNodes.Id(grace), GraphNodes.Text(() => Loc.T("settlement.status.grace", new { time = grace.counter.text })));
+		}
+
+		// ---- hostility ----
+
+		private static void Hostility(GraphBuilder b) {
+			var hud = HudViews.Get<HostilityHUD>();
+			if (hud == null) return;
+			// The game's own "Hostility level 2". The level is live: a level gained under the focus
+			// is spoken. The points move all the time and are read on arrival only.
+			b.Button(hud.button, () => Details.NameOf(HostilityDetails.Now))
+				.With(new NodeAnnouncement(() => Loc.T("settlement.status.points", new {
+					points = GameMB.HostilityService.Points.Value,
+					next = GameMB.HostilityService.GetPointsForNextLevel(),
+				}), kind: AnnouncementKinds.Value))
+				.WithDetails(Details.Of(HostilityDetails.Now));
+		}
+
+		// ---- season and time ----
+
+		private static void Calendar(GraphBuilder b) {
+			var calendar = HudViews.Get<CalendarDisplay>();
+			if (calendar == null || !GraphBuilderControls.Shown(calendar)) return;
+			var node = GraphNodes.Text(SeasonLine);
+			// A season the game holds back (an effect blocks the change) says so, in the words of
+			// the lock's own tooltip.
+			node.With(new NodeAnnouncement(() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null));
+			node.OnDetails = Details.OfText(() => calendar.GetTooltipText(),
+				() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null);
+			b.AddItem(ControlNodes.Id(calendar), node);
+		}
+
+		private static bool SeasonLocked(CalendarDisplay calendar) => GraphBuilderControls.Shown(calendar.lockTooltipTrigger);
+
+		/// <summary>"Drizzle, year 2, 01:35 left".</summary>
+		internal static string SeasonLine() {
+			var service = GameMB.CalendarService;
+			return Loc.T("settlement.status.season", new {
+				season = service.Season.Localize(),
+				year = service.Year,
+				time = GameData.MinSec(Mathf.Max(0f, service.GetTimeTillNextSeasonChange())),
+			});
+		}
+
+		// ---- the smaller gauges ----
+
+		private static void Gauges(GraphBuilder b) {
+			var difficulty = HudViews.Get<DifficultyHUD>();
+			if (difficulty != null && GraphBuilderControls.Shown(difficulty)) {
+				var node = GraphNodes.Text(() => Loc.T("settlement.status.difficulty", new { name = GameMB.BiomeService.Difficulty.GetDisplayName() }));
+				node.OnDetails = Details.OfControl(difficulty.trigger);
+				b.AddItem(ControlNodes.Id(difficulty), node);
+			}
+
+			// Corruption: shown where blight is on. The game's click goes to a blight post, or to
+			// the build menu's category for one.
+			var blight = HudViews.Get<BlightHUD>();
+			if (blight != null && GraphBuilderControls.Shown(blight))
+				b.Button(blight.corruptionButton, () => Loc.T("settlement.status.corruption", new { percent = blight.corruptionText.text }));
+
+			// One bar per kind of rainwater. The game's click goes to the pump that draws it.
+			var tanks = HudViews.Get<RainpunkHUD>();
+			if (tanks != null && GraphBuilderControls.Shown(tanks))
+				foreach (WaterTankHUDBar bar in tanks.bars) {
+					if (!GraphBuilderControls.Shown(bar) || bar.water == null) continue;
+					b.Button(bar.button, () => bar.GetTooltipHeader())
+						.WithValue(() => Loc.T("settlement.status.tank", new {
+							amount = GameMB.RainpunkService.CountWaterLeft(bar.water),
+							capacity = GameMB.RainpunkService.CountTanksCapacity(bar.water),
+						}), live: false);
+				}
+
+			// The woodcutters button: a left click takes every woodcutter off, a right click puts
+			// one on. The line says so, because Enter here undoes a lot at once.
+			var woodcutters = HudViews.Get<WoodcuttersHUD>();
+			if (woodcutters != null && GraphBuilderControls.Shown(woodcutters))
+				b.Button(woodcutters.button, () => Loc.T("settlement.status.woodcutters", new {
+					count = woodcutters.CountWoodcutters(),
+					places = woodcutters.CountWorkplaces(),
+				})).With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")));
+		}
+
+		// ---- a world event's goals ----
+
+		// The goals of the world event this settlement belongs to, which the HUD lists under the
+		// event's name while there are any.
+		private static void Goals(GraphBuilder b) {
+			var hud = HudViews.Get<EventGoalsHUD>();
+			if (hud == null || !GraphBuilderControls.Shown(hud.content)) return;
+			b.PushContext(hud.header.text, Loc.T("common.role.list"));
+			foreach (GoalsHUDSlot slot in hud.slots)
+				if (GraphBuilderControls.Shown(slot)) b.Text(slot.objectiveText);
+			b.PopContext();
+		}
+
+		// ---- alerts ----
+
+		// The game's list of alerts and news. Enter is the click (the game goes to what the alert
+		// is about), Backspace the right click that dismisses one.
+		private static void Alerts(GraphBuilder b) {
+			var hud = HudViews.Get<MonitorsHUD>();
+			if (hud == null || !GraphBuilderControls.Shown(hud)) return;
+			bool open = false;
+			foreach (MonitorsHUDSlot slot in hud.slots) Alert(b, slot, ref open);
+			foreach (MonitorsHUDNewsSlot slot in hud.newsSlots) Alert(b, slot, ref open);
+			if (open) b.PopContext();
+		}
+
+		private static void Alert(GraphBuilder b, BaseAlertHUDSlot slot, ref bool open) {
+			if (!GraphBuilderControls.Shown(slot)) return;
+			if (!open) {
+				b.PushContext(Loc.T("settlement.status.alerts"), Loc.T("common.role.list"));
+				open = true;
+			}
+			b.Button(slot.button, () => slot.contentText.text).WithDetails(Details.OfText(() => slot.GetDescription()));
+		}
+
+		// ---- forest mysteries ----
+
+		// The HUD's row of mysteries: those the hostility level has reached, then those to come.
+		private static void Mysteries(GraphBuilder b) {
+			var hud = HudViews.Get<SeasonEffectsHUD>();
+			if (hud == null || !GraphBuilderControls.Shown(hud)) return;
+			if (!AnyShown(hud.simpleSlots) && !AnyShown(hud.conditionalSlots)
+				&& !AnyShown(hud.simpleFutureSlots) && !AnyShown(hud.conditionalFutureSlots)) return;
+
+			b.BeginGroup(MysteriesId, GraphNodes.Group(() => Loc.T("settlement.status.mysteries")));
+			if (b.IsExpanded(MysteriesId)) {
+				foreach (SeasonSimpleEffectSlot slot in hud.simpleSlots) Mystery(b, slot);
+				foreach (SeasonConditionalEffectSlot slot in hud.conditionalSlots) Mystery(b, slot);
+				foreach (SeasonSimpleEffectSlot slot in hud.simpleFutureSlots) Mystery(b, slot);
+				foreach (SeasonConditionalEffectSlot slot in hud.conditionalFutureSlots) Mystery(b, slot);
+			}
+			b.EndGroup();
+		}
+
+		private static bool AnyShown<T>(List<T> slots) where T : Component {
+			foreach (T slot in slots)
+				if (GraphBuilderControls.Shown(slot)) return true;
+			return false;
+		}
+
+		private static void Mystery(GraphBuilder b, SeasonSimpleEffectSlot slot) {
+			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
+			b.Button(slot.button, () => slot.model.DisplayName)
+				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
+				.WithDetails(Details.Of(() => slot.model));
+		}
+
+		private static void Mystery(GraphBuilder b, SeasonConditionalEffectSlot slot) {
+			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
+			b.Button(slot.button, () => slot.model.DisplayName)
+				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
+				.WithDetails(Details.Of(() => slot.model));
+		}
+
+		// What the slot's picture says: lit now, waiting for its season, or waiting for a
+		// hostility level (the slot shows the season's icon once the level is reached).
+		private static string When(ISeasonalEffectModel model, bool reached, bool active, string level) {
+			if (active) return Loc.T("settlement.status.mystery.active");
+			if (reached) return Loc.T("settlement.status.mystery.season", new { season = model.Season.Localize() });
+			return Loc.T("settlement.status.mystery.hostility", new { level, season = model.Season.Localize() });
+		}
+
+		// ---- effects ----
+
+		// What the game lists as the settlement's conditions: the map's modifiers, the biome's
+		// effects, the difficulty's.
+		private static void Effects(GraphBuilder b) {
+			b.BeginGroup(EffectsId, GraphNodes.Group(() => Loc.T("settlement.status.effects")));
+			if (b.IsExpanded(EffectsId))
+				foreach (EffectModel effect in GameMB.EffectsService.GetAllConditions()) {
+					if (effect == null) continue;
+					var node = GraphNodes.Text(() => effect.DisplayName);
+					node.OnDetails = Details.Of(effect);
+					b.AddItem(ControlId.Referenced(effect, "settlement:status:effect:" + effect.Name), node);
+				}
+			b.EndGroup();
+		}
+
+		// ---- cornerstones and perks ----
+
+		// Everything the HUD's perk row holds, in the game's order.
+		private static void Perks(GraphBuilder b) {
+			List<PerkState> perks = GameMB.PerksService.SortedPerks;
+			bool any = false;
+			foreach (PerkState perk in perks)
+				if (!perk.hidden) { any = true; break; }
+			if (!any) return;
+
+			b.BeginGroup(PerksId, GraphNodes.Group(() => Loc.T("settlement.status.perks")));
+			if (b.IsExpanded(PerksId))
+				foreach (PerkState perk in perks) {
+					if (perk.hidden) continue;
+					var node = GraphNodes.Text(() => PerkName(perk));
+					node.OnDetails = Details.Of(perk);
+					b.AddItem(ControlId.Referenced(perk, "settlement:status:perk:" + perk.name), node);
+				}
+			b.EndGroup();
+		}
+
+		private static string PerkName(PerkState perk) {
+			string name = Details.NameOf(perk);
+			return perk.stacks > 1 ? Loc.T("settlement.status.stacks", new { name, stacks = perk.stacks }) : name;
+		}
+	}
+}
