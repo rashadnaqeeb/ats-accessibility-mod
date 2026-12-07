@@ -1,0 +1,22 @@
+{
+	"tooltips.fact": "{label}: {value}",
+	"tooltips.role.link": "link",
+	"tooltips.icon.arrow": "to",
+	"tooltips.icon.under_construction": "under construction",
+	"tooltips.icon.citadel_resources": "citadel resources",
+	"tooltips.icon.villagers": "villagers",
+	"tooltips.stars.0": "0 stars",
+	"tooltips.stars.1": "1 star",
+	"tooltips.stars.2": "2 stars",
+	"tooltips.stars.3": "3 stars",
+	"tooltips.stars.many": "{count} stars",
+	"tooltips.amount_of": "{amount} {name}",
+	"tooltips.good.category": "Category",
+	"tooltips.good.stored": "In storage",
+	"tooltips.good.sell_value": "Sells for {value} {currency}",
+	"tooltips.good.buy_value": "Costs {value} {currency}",
+	"tooltips.good.made_in": "Made in {building}",
+	"tooltips.good.made_in_grade": "Made in {building}, {grade}",
+	"tooltips.good.used_for": "Used for: {goods}",
+	"tooltips.good.needed_by": "Needed by: {species}"
+}
