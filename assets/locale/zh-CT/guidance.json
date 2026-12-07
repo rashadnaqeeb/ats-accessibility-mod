@@ -1,1 +1,23 @@
-{}
+{
+  "guidance.wiki.search": "搜尋{category}",
+  "guidance.wiki.count": {
+    "other": "{count}個條目"
+  },
+  "guidance.wiki.filter": "篩選",
+  "guidance.wiki.clear": "清除搜尋",
+  "guidance.wiki.empty": "沒有條目",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "請稍候，教學尚未就緒",
+  "guidance.tutorial.none": "沒有教學指示",
+  "guidance.tutorial.hint.camera": "使用鍵盤：以 {keys} 移動地圖游標。",
+  "guidance.tutorial.hint.blueprint": "使用鍵盤：按 {next} 直到「{stop}」，然後在「藍圖」上按 {press}。",
+  "guidance.tutorial.hint.time": "使用鍵盤：按 {anywhere}，或在地圖上按 {map}。",
+  "guidance.tutorial.hint.reputation": "使用鍵盤：在地圖上按 {map}，或在任何畫面按 {anywhere}，即可聽取聲望和厭煩值。",
+  "guidance.tutorial.hint.build": "使用鍵盤：在這則訊息之後，按 {next} 到「{stop}」，找到建築後按 {press}，再以 {keys} 選擇位置並按 {place}。",
+  "guidance.tutorial.hint.engines": "使用鍵盤：工坊的面板已開啟。按 {next} 直到「{stop}」，然後在連接管線的按鈕上按 {press}。",
+  "guidance.tutorial.hint.capital": "使用鍵盤：按 {next} 直到「{stop}」，然後在「{line}」上按 {press}。",
+  "guidance.tutorial.hint.cycle": "使用鍵盤：按 {next} 直到「{stop}」，然後在「{line}」上按 {press}。",
+  "guidance.tutorial.hint.embark": "使用鍵盤：以 {keys} 在地圖上移動，並在範圍內的地塊上按 {press}。按 {status} 可得知該地塊能否啟程。",
+  "guidance.intro.title": "開場動畫。按住 {key} 跳過。",
+  "guidance.bind.tutorial.repeat": "重複教學指示"
+}

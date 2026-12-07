@@ -45,6 +45,11 @@
   "worldmap.embark.caravan": "Караван {number}",
   "worldmap.embark.caravan_locked": "Караван заблокирован",
   "worldmap.embark.unknown_species": "неизвестных рас: {count}",
+  "worldmap.embark.bonus_limit": {
+    "one": "Не больше {count} бонуса",
+    "few": "Не больше {count} бонусов",
+    "many": "Не больше {count} бонусов"
+  },
   "worldmap.embark.bonus_points": "Дополнительные начальные очки",
   "worldmap.embark.cost": {
     "one": "{count} очко",

@@ -13,7 +13,7 @@
   "buildings.status.previous": "Предыдущее здание",
   "buildings.status.next": "Следующее здание",
   "buildings.construction.progress": "Прогресс",
-  "buildings.worker.empty": "Пусто",
+  "buildings.worker.empty": "Свободно",
   "buildings.upgrade.level": "Уровень {level}",
   "buildings.upgrade.previous_first": "Сначала нужен предыдущий уровень",
   "buildings.upgrade.owned": "куплено",

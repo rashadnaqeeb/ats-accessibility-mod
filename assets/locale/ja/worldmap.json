@@ -42,7 +42,10 @@
   "worldmap.embark.deed": "業績：{name}",
   "worldmap.embark.caravan": "キャラバン {number}",
   "worldmap.embark.caravan_locked": "ロック中のキャラバン",
-  "worldmap.embark.unknown_species": "不明な種族 {count}",
+  "worldmap.embark.unknown_species": "不明な種族 {count}種類",
+  "worldmap.embark.bonus_limit": {
+    "other": "ボーナスは{count}個まで"
+  },
   "worldmap.embark.cost": {
     "other": "{count}ポイント"
   },

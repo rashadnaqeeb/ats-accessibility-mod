@@ -4,7 +4,7 @@
   "choices.blueprints.title": "Выбор чертежа",
   "choices.blueprints.wanted": "нужно для указа",
   "choices.cornerstones.title": "Выбор краевого камня",
-  "choices.limit.title": "Выберите краевой камень, который убрать",
+  "choices.limit.title": "Какой краевой камень убрать",
   "choices.limit.unmarked": "не выбрано",
   "choices.limit.removed": "Убрано: {name}",
   "choices.limit.replaced": "Убрано: {removed}. Выбрано: {picked}",

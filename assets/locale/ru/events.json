@@ -40,19 +40,31 @@
   "events.setting.trial_complete": "Испытание на звание десницы королевы пройдено",
   "events.repeated": "{text}, событий: {count}",
   "events.with_detail": "{text}: {detail}",
-  "events.count_of": "{name}: {count}",
+  "events.count_of": "{name} {count}",
   "events.list_after": "{text}, {list}",
   "events.year": "Год {year}",
-  "events.villagers.arrived": "Прибыли поселенцы. {list}",
+  "events.villagers.arrived": "Прибыли: {list}",
   "events.order.completed": "Указ выполнен",
   "events.order.failed": "Указ провален",
   "events.trader.departed": "Торговец ушёл",
   "events.expedition.departed": "Экспедиция отправилась",
   "events.glade.revealed": "Обнаружена поляна",
+  "events.glade.revealed.dangerous": "Обнаружена опасная поляна",
+  "events.glade.revealed.forbidden": "Обнаружена запретная поляна",
   "events.glades.revealed": {
     "one": "Обнаружена {count} поляна",
     "few": "Обнаружены {count} поляны",
     "many": "Обнаружено {count} полян"
+  },
+  "events.glades.dangerous": {
+    "one": "{count} опасная",
+    "few": "{count} опасные",
+    "many": "{count} опасных"
+  },
+  "events.glades.forbidden": {
+    "one": "{count} запретная",
+    "few": "{count} запретные",
+    "many": "{count} запретных"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "{relic}: событие завершено",

@@ -50,8 +50,16 @@
   "events.trader.departed": "交易商人が出発",
   "events.expedition.departed": "探索隊が出発",
   "events.glade.revealed": "空き地を発見",
+  "events.glade.revealed.dangerous": "危険な空き地を発見",
+  "events.glade.revealed.forbidden": "禁断の空き地を発見",
   "events.glades.revealed": {
     "other": "空き地を{count}か所発見"
+  },
+  "events.glades.dangerous": {
+    "other": "危険 {count}か所"
+  },
+  "events.glades.forbidden": {
+    "other": "禁断 {count}か所"
   },
   "events.glade.then": "{text}。{news}",
   "events.relic.resolved": "{relic}を解決",

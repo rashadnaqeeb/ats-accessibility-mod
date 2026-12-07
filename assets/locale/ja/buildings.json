@@ -32,13 +32,13 @@
   "buildings.recipe.all": "レシピ画面で表示",
   "buildings.storage.requested": "搬出待ち",
   "buildings.storage.always": "自動搬出オン",
-  "buildings.ingredients.return": "{goods}を返却",
+  "buildings.ingredients.return": "返却：{goods}",
   "buildings.rainpunk.engine": "エンジン {number}",
   "buildings.rainpunk.perk": "レベル {level}：{name}",
   "buildings.rainpunk.blight": "ブライトロット：{percent}%",
   "buildings.blight.fuel": "在庫 {goods}、{cysts}",
   "buildings.farm.build": "{building}を建設",
-  "buildings.rainpunk.asked": "設定 {level}",
+  "buildings.rainpunk.asked": "設定レベル {level}",
   "buildings.rainpunk.stopped": "エンジンを停止",
   "buildings.upgrade.done": "アップグレード完了"
 }

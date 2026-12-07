@@ -49,9 +49,19 @@
   "events.trader.departed": "Händler abgereist",
   "events.expedition.departed": "Expedition aufgebrochen",
   "events.glade.revealed": "Lichtung entdeckt",
+  "events.glade.revealed.dangerous": "Gefährliche Lichtung entdeckt",
+  "events.glade.revealed.forbidden": "Verbotene Lichtung entdeckt",
   "events.glades.revealed": {
     "one": "{count} Lichtung entdeckt",
     "other": "{count} Lichtungen entdeckt"
+  },
+  "events.glades.dangerous": {
+    "one": "{count} gefährlich",
+    "other": "{count} gefährlich"
+  },
+  "events.glades.forbidden": {
+    "one": "{count} verboten",
+    "other": "{count} verboten"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "{relic}: abgeschlossen",
@@ -70,7 +80,7 @@
   "events.hearth.level_down": "{hearth} abgestiegen: {level}",
   "events.hearth.level_none": "{hearth} abgestiegen",
   "events.hearth.corrupted": "{hearth} von Pestfäule verdorben",
-  "events.altar.pick": "{altar}: Auswahl wartet, bis der Sturm endet",
+  "events.altar.pick": "{altar}: Auswahl möglich bis Sturmende",
   "events.sacrifice.stopped": "Opfer gestoppt, aufgebraucht: {good}",
   "events.building.idle": "{building} untätig",
   "events.hostility.up": "Feindseligkeit gestiegen auf Stufe {level}",

@@ -7,6 +7,7 @@
   "maptools.bind.rotateBack": "反時計回りに回転",
   "maptools.bind.destroy": "建物の解体、または資源の除去",
   "maptools.bind.entrance": "入り口の情報",
+  "maptools.bind.sleep": "建物の有効化と無効化",
   "maptools.bind.blight": "ブライトロットの情報",
   "maptools.bind.engines": "雨力エンジンの情報",
   "maptools.bind.enginesStop": "雨力エンジンを停止",
@@ -48,7 +49,7 @@
   "maptools.place.refused": "配置できません：{reason}",
   "maptools.place.maxReached": "{name}は上限に到達",
   "maptools.place.placed": "{name}を配置",
-  "maptools.place.placedMany": "{name}を{count}個配置",
+  "maptools.place.placedMany": "{name}を{count}か所に配置",
   "maptools.place.none": "配置なし",
   "maptools.place.anchor": "始点",
   "maptools.place.anchor.set": "始点",
@@ -176,7 +177,7 @@
   "maptools.workers.count_with": "{max}人中{count}人：{workers}",
   "maptools.workers.species_count": "{species} {count}人",
   "maptools.workers.automatons": {
-    "other": "オートマトン {name} {count}体"
+    "other": "{name} {count}体"
   },
   "maptools.workers.specialty": "{specialty}で{kind}（{species}）",
   "maptools.workers.specialty_own": "{specialty}で{kind}",
@@ -200,7 +201,7 @@
   "maptools.priority.set": "優先度：{value}",
   "maptools.priority.none": "ここに優先度の設定なし",
   "maptools.priority.all": "{name}すべて、優先度 {value}",
-  "maptools.priority.lowest": "-5、最低",
+  "maptools.priority.lowest": "マイナス5、最低",
   "maptools.priority.highest": "5、最高",
   "maptools.priority.default": "0、標準",
   "maptools.panel.locked": "ロック中",

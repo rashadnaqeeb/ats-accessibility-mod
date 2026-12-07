@@ -28,6 +28,7 @@
   "buildingscivic.port.phase.collecting": "сбор товаров",
   "buildingscivic.port.phase.traveling": "в пути",
   "buildingscivic.port.phase.returned": "вернулась",
+  "buildingscivic.port.no_category": "не выбрана",
   "buildingscivic.port.category": "Категория чертежа",
   "buildingscivic.port.no_blueprint": "В этой экспедиции чертежа нет",
   "buildingscivic.port.blueprint": "Чертёж",

@@ -68,7 +68,7 @@
   "settlement.goods.name": "Waren",
   "settlement.goods.rising": "steigend",
   "settlement.goods.falling": "fallend",
-  "settlement.goods.limit": "Limit gesetzt",
+  "settlement.goods.limit": "Reserve gesetzt",
   "settlement.windows.name": "Fenster",
   "settlement.windows.routes.collect": "{count} zum Einsammeln",
   "settlement.windows.routes.start": "{count} startbereit",

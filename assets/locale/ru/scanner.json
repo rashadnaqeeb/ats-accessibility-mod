@@ -1,7 +1,7 @@
 {
   "scanner.here": "здесь",
   "scanner.empty": "пусто",
-  "scanner.gone": "этого здесь больше нет",
+  "scanner.gone": "этого больше нет",
   "scanner.count": "{index} из {total}",
   "scanner.jump.no_return": "возвращаться некуда",
   "scanner.search.prompt": "Поиск",

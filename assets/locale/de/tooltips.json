@@ -9,6 +9,7 @@
     "other": "{count} Sterne"
   },
   "tooltips.amount_of": "{amount} {name}",
+  "tooltips.villagers_of": "{count} {species}",
   "tooltips.category": "Kategorie",
   "tooltips.stored": "Auf Lager",
   "tooltips.good.sell_value": "Verkaufswert: {value} {currency}",

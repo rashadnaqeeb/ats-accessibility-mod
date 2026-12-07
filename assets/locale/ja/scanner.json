@@ -53,8 +53,8 @@
   "scanner.settlement.attention.entry": "{name}、{problem}",
   "scanner.settlement.villager": "{race}、{profession}",
   "scanner.settlement.resources.natural": "木と植物",
-  "scanner.settlement.resources.small": "小さな採集ノード",
-  "scanner.settlement.resources.large": "大きな採集ノード",
+  "scanner.settlement.resources.small": "小規模な採集ノード",
+  "scanner.settlement.resources.large": "大規模な採集ノード",
   "scanner.settlement.resources.extracted": "鉱石と噴出孔",
   "scanner.settlement.soil.tiles": {
     "other": "{name}、{count}タイル"
@@ -65,7 +65,7 @@
   "scanner.settlement.glades.highlighted": "判明した場所",
   "scanner.settlement.glades.seal": "封印の候補地",
   "scanner.settlement.glade.deep": {
-    "other": "{glade}、到達まで木 {count}本"
+    "other": "{glade}、木 {count}本先"
   },
   "scanner.settlement.glade.chase": "{relic}、残り {time}",
   "scanner.settlement.glade.seal_candidate": "封印の候補地",

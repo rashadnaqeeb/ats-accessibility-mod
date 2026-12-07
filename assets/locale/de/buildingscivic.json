@@ -27,6 +27,7 @@
   "buildingscivic.port.phase.collecting": "Waren werden gesammelt",
   "buildingscivic.port.phase.traveling": "unterwegs",
   "buildingscivic.port.phase.returned": "zurückgekehrt",
+  "buildingscivic.port.no_category": "keine",
   "buildingscivic.port.category": "Entwurfskategorie",
   "buildingscivic.port.no_blueprint": "Kein Entwurf bei dieser Expedition",
   "buildingscivic.port.blueprint": "Entwurf",

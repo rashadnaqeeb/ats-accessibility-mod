@@ -249,7 +249,7 @@
     "other": "醸造所 {count}軒"
   },
   "plurals.building.Brick Oven": {
-    "other": "石窯 {count}軒"
+    "other": "石窯 {count}基"
   },
   "plurals.building.Brickyard": {
     "other": "レンガ工房 {count}軒"
@@ -357,7 +357,7 @@
     "other": "調理小屋 {count}軒"
   },
   "plurals.building.Furnace": {
-    "other": "溶鉱炉 {count}軒"
+    "other": "溶鉱炉 {count}基"
   },
   "plurals.building.Granary": {
     "other": "穀物庫 {count}軒"
@@ -924,10 +924,10 @@
     "other": "醸造所 {count}軒"
   },
   "plurals.relic.Ruined Brick Oven (no reward)": {
-    "other": "石窯 {count}軒"
+    "other": "石窯 {count}基"
   },
   "plurals.relic.Ruined Brick Oven": {
-    "other": "石窯 {count}軒"
+    "other": "石窯 {count}基"
   },
   "plurals.relic.Ruined Brickyard (no reward)": {
     "other": "レンガ工房 {count}軒"
@@ -1062,10 +1062,10 @@
     "other": "フロッグの住居 {count}軒"
   },
   "plurals.relic.Ruined Furnace (no reward)": {
-    "other": "溶鉱炉 {count}軒"
+    "other": "溶鉱炉 {count}基"
   },
   "plurals.relic.Ruined Furnace": {
-    "other": "溶鉱炉 {count}軒"
+    "other": "溶鉱炉 {count}基"
   },
   "plurals.relic.Ruined Granary (no reward)": {
     "other": "穀物庫 {count}軒"

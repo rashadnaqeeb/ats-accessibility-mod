@@ -10,9 +10,9 @@
     "many": "{count} клеток плодородной почвы"
   },
   "plurals.deposit.Marsh Infinite Node Meat": {
-    "one": "{count} Мертвый левиафан",
-    "few": "{count} Мертвых левиафана",
-    "many": "{count} Мертвых левиафанов"
+    "one": "{count} Мёртвый левиафан",
+    "few": "{count} Мёртвых левиафана",
+    "many": "{count} Мёртвых левиафанов"
   },
   "plurals.deposit.Marsh Infinite Node Mushrooms": {
     "one": "{count} Исполинская первогрибница",
@@ -97,22 +97,22 @@
   "plurals.deposit.Marsh Node Insect Nest - Big": {
     "one": "{count} Гнездо желтояза (большое)",
     "few": "{count} Гнезда желтояза (больших)",
-    "many": "{count} Гнезд желтояза (больших)"
+    "many": "{count} Гнёзд желтояза (больших)"
   },
   "plurals.deposit.Marsh Node Insect Nest - Small": {
     "one": "{count} Гнездо желтояза (малое)",
     "few": "{count} Гнезда желтояза (малых)",
-    "many": "{count} Гнезд желтояза (малых)"
+    "many": "{count} Гнёзд желтояза (малых)"
   },
   "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
     "one": "{count} Змеиное гнездо (большое)",
     "few": "{count} Змеиных гнезда (больших)",
-    "many": "{count} Змеиных гнезд (больших)"
+    "many": "{count} Змеиных гнёзд (больших)"
   },
   "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
     "one": "{count} Змеиное гнездо (малое)",
     "few": "{count} Змеиных гнезда (малых)",
-    "many": "{count} Змеиных гнезд (малых)"
+    "many": "{count} Змеиных гнёзд (малых)"
   },
   "plurals.deposit.Moor Node Herbs - Big": {
     "one": "{count} Источник трав (большой)",
@@ -167,12 +167,12 @@
   "plurals.deposit.Universal Node Stormbird Nest - Big": {
     "one": "{count} Гнездо каплёнки (большое)",
     "few": "{count} Гнезда каплёнки (больших)",
-    "many": "{count} Гнезд каплёнки (больших)"
+    "many": "{count} Гнёзд каплёнки (больших)"
   },
   "plurals.deposit.Universal Node Stormbird Nest - Small": {
     "one": "{count} Гнездо каплёнки (маленькое)",
     "few": "{count} Гнезда каплёнки (маленьких)",
-    "many": "{count} Гнезд каплёнки (маленьких)"
+    "many": "{count} Гнёзд каплёнки (маленьких)"
   },
   "plurals.deposit.Wood Node Moss Broccoli - Big": {
     "one": "{count} Пласт мохоброкколи (большой)",
@@ -197,12 +197,12 @@
   "plurals.deposit.Wood Node Wormtongue Nest - Big": {
     "one": "{count} Гнездо желтояза (большое)",
     "few": "{count} Гнезда желтояза (больших)",
-    "many": "{count} Гнезд желтояза (больших)"
+    "many": "{count} Гнёзд желтояза (больших)"
   },
   "plurals.deposit.Wood Node Wormtongue Nest - Small": {
     "one": "{count} Гнездо желтояза (малое)",
     "few": "{count} Гнезда желтояза (малых)",
-    "many": "{count} Гнезд желтояза (малых)"
+    "many": "{count} Гнёзд желтояза (малых)"
   },
   "plurals.ore.Coal Ore": {
     "one": "{count} Залежь угля",
@@ -835,7 +835,7 @@
     "many": "{count} Багряных цветков"
   },
   "plurals.relic.Blightrot Cauldron": {
-    "one": "{count} Котел гнили",
+    "one": "{count} Котёл гнили",
     "few": "{count} Котла гнили",
     "many": "{count} Котлов гнили"
   },
@@ -890,9 +890,9 @@
     "many": "{count} Сундуков призрака"
   },
   "plurals.relic.Corrupted Caravan": {
-    "one": "{count} Оскверненный караван",
-    "few": "{count} Оскверненных каравана",
-    "many": "{count} Оскверненных караванов"
+    "one": "{count} Осквернённый караван",
+    "few": "{count} Осквернённых каравана",
+    "many": "{count} Осквернённых караванов"
   },
   "plurals.relic.DebugNode_ClayBig": {
     "one": "{count} Источник глины (большой)",
@@ -945,9 +945,9 @@
     "many": "{count} Маток пиявок (малых)"
   },
   "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
-    "one": "{count} Мертвый левиафан",
-    "few": "{count} Мертвых левиафана",
-    "many": "{count} Мертвых левиафанов"
+    "one": "{count} Мёртвый левиафан",
+    "few": "{count} Мёртвых левиафана",
+    "many": "{count} Мёртвых левиафанов"
   },
   "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
     "one": "{count} Исполинская первогрибница",
@@ -1007,12 +1007,12 @@
   "plurals.relic.DebugNode_SnakeNestBig": {
     "one": "{count} Змеиное гнездо (большое)",
     "few": "{count} Змеиных гнезда (больших)",
-    "many": "{count} Змеиных гнезд (больших)"
+    "many": "{count} Змеиных гнёзд (больших)"
   },
   "plurals.relic.DebugNode_SnakeNestSmall": {
     "one": "{count} Змеиное гнездо (малое)",
     "few": "{count} Змеиных гнезда (малых)",
-    "many": "{count} Змеиных гнезд (малых)"
+    "many": "{count} Змеиных гнёзд (малых)"
   },
   "plurals.relic.DebugNode_StoneBig": {
     "one": "{count} Источник камня (большой)",
@@ -1027,12 +1027,12 @@
   "plurals.relic.DebugNode_StormbirdNestBig": {
     "one": "{count} Гнездо каплёнки (большое)",
     "few": "{count} Гнезда каплёнки (больших)",
-    "many": "{count} Гнезд каплёнки (больших)"
+    "many": "{count} Гнёзд каплёнки (больших)"
   },
   "plurals.relic.DebugNode_StormbirdNestSmall": {
     "one": "{count} Гнездо каплёнки (маленькое)",
     "few": "{count} Гнезда каплёнки (маленьких)",
-    "many": "{count} Гнезд каплёнки (маленьких)"
+    "many": "{count} Гнёзд каплёнки (маленьких)"
   },
   "plurals.relic.DebugNode_SwampWheatBig": {
     "one": "{count} Поле болотной пшеницы (большое)",
@@ -1047,12 +1047,12 @@
   "plurals.relic.DebugNode_WormtongueNestBig": {
     "one": "{count} Гнездо желтояза (большое)",
     "few": "{count} Гнезда желтояза (больших)",
-    "many": "{count} Гнезд желтояза (больших)"
+    "many": "{count} Гнёзд желтояза (больших)"
   },
   "plurals.relic.DebugNode_WormtongueNestSmall": {
     "one": "{count} Гнездо желтояза (малое)",
     "few": "{count} Гнезда желтояза (малых)",
-    "many": "{count} Гнезд желтояза (малых)"
+    "many": "{count} Гнёзд желтояза (малых)"
   },
   "plurals.relic.Decay Altar": {
     "one": "{count} Алтарь осквернения",
@@ -1100,9 +1100,9 @@
     "many": "{count} Алтарей духа гармонии"
   },
   "plurals.relic.Infected Mole": {
-    "one": "{count} Зараженный сточный крот",
-    "few": "{count} Зараженных сточных крота",
-    "many": "{count} Зараженных сточных кротов"
+    "one": "{count} Заражённый сточный крот",
+    "few": "{count} Заражённых сточных крота",
+    "many": "{count} Заражённых сточных кротов"
   },
   "plurals.relic.Infected Tree": {
     "one": "{count} Увядшее дерево",
@@ -1135,9 +1135,9 @@
     "many": "{count} Обелисков"
   },
   "plurals.relic.Noxious Machinery": {
-    "one": "{count} Оскверненный агрегат",
-    "few": "{count} Оскверненных агрегата",
-    "many": "{count} Оскверненных агрегатов"
+    "one": "{count} Осквернённый агрегат",
+    "few": "{count} Осквернённых агрегата",
+    "many": "{count} Осквернённых агрегатов"
   },
   "plurals.relic.PetrifiedTree_T1": {
     "one": "{count} Каменное дерево",
@@ -1145,7 +1145,7 @@
     "many": "{count} Каменных деревьев"
   },
   "plurals.relic.Leaking Cauldron": {
-    "one": "{count} Дырявый котел",
+    "one": "{count} Дырявый котёл",
     "few": "{count} Дырявых котла",
     "many": "{count} Дырявых котлов"
   },
@@ -2110,9 +2110,9 @@
     "many": "{count} Цехов"
   },
   "plurals.relic.Black Stag": {
-    "one": "{count} Черный олень с сокровищем",
-    "few": "{count} Черных оленя с сокровищем",
-    "many": "{count} Черных оленей с сокровищем"
+    "one": "{count} Чёрный олень с сокровищем",
+    "few": "{count} Чёрных оленя с сокровищем",
+    "many": "{count} Чёрных оленей с сокровищем"
   },
   "plurals.relic.Gold Stag": {
     "one": "{count} Золотой олень с сокровищем",
@@ -2132,7 +2132,7 @@
   "plurals.relic.Giant Stormbird": {
     "one": "{count} Огромное гнездо буревестника",
     "few": "{count} Огромных гнезда буревестника",
-    "many": "{count} Огромных гнезд буревестника"
+    "many": "{count} Огромных гнёзд буревестника"
   },
   "plurals.relic.Termite Burrow": {
     "one": "{count} Нора камнезубых термитов",
@@ -2160,9 +2160,9 @@
     "many": "{count} Бродячих торговцев — шаманов"
   },
   "plurals.relic.Black Treasure Stag": {
-    "one": "{count} Черный олень с сокровищем",
-    "few": "{count} Черных оленя с сокровищем",
-    "many": "{count} Черных оленей с сокровищем"
+    "one": "{count} Чёрный олень с сокровищем",
+    "few": "{count} Чёрных оленя с сокровищем",
+    "many": "{count} Чёрных оленей с сокровищем"
   },
   "plurals.relic.Ghost Treasure Stag": {
     "one": "{count} Призрачный олень",

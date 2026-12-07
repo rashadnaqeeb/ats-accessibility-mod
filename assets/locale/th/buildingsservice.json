@@ -1,8 +1,22 @@
 {
   "buildingsservice.section.bait": "เหยื่อ",
+  "buildingsservice.section.view": "มุมมอง",
+  "buildingsservice.house.empty": "ว่าง",
   "buildingsservice.house.locked": "ล็อก",
+  "buildingsservice.service.free": "ไม่ใช้สินค้า",
+  "buildingsservice.service.no_species": "ไม่มี",
+  "buildingsservice.ponds.none": "ไม่มี",
+  "buildingsservice.service.species": "เผ่าพันธุ์ที่ต้องการ: {species}",
   "buildingsservice.effect.active": "ทำงานอยู่",
-  "buildingsservice.effect.workers": "ต้องใช้คนงาน {workers}",
+  "buildingsservice.effect.workers": "ต้องใช้คนงาน {workers} คน",
+  "buildingsservice.poro.effect": "ตั้งแต่ {percent}",
+  "buildingsservice.poro.feed": "ให้ {goods} เพื่อเพิ่มเป็น {percent}",
+  "buildingsservice.poro.change": "เปลี่ยนสินค้า",
+  "buildingsservice.bait.mode": "โหมดเหยื่อ",
   "buildingsservice.goods.minimum_value": "สำรอง {amount}",
-  "buildingsservice.goods.tracked": "กำลังติดตาม"
+  "buildingsservice.goods.keep": "ใช้เกณฑ์สำรอง",
+  "buildingsservice.goods.tracked": "ติดตามอยู่",
+  "buildingsservice.view.clear": "ล้างการค้นหา",
+  "buildingsservice.effect.inactive": "ไม่ทำงาน",
+  "buildingsservice.shrine.used": "ใช้ไปทั้งหมด: {count} ครั้ง"
 }

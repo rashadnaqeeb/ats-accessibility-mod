@@ -9,7 +9,7 @@
   },
   "plurals.deposit.Marsh Infinite Node Grain": {
     "one": "{count} Uralter Proto-Weizen",
-    "other": "{count} Uralter Proto-Weizen"
+    "other": "{count} mal Uralter Proto-Weizen"
   },
   "plurals.deposit.Marsh Infinite Node Meat": {
     "one": "{count} Toter Leviathan",
@@ -663,6 +663,10 @@
     "one": "{count} Archäologische Entdeckung",
     "other": "{count} Archäologische Entdeckungen"
   },
+  "plurals.relic.Scorpion 2": {
+    "one": "{count} Archäologische Ausgrabung",
+    "other": "{count} Archäologische Ausgrabungen"
+  },
   "plurals.relic.Scorpion 3": {
     "one": "{count} Archäologische Rekonstruktion",
     "other": "{count} Archäologische Rekonstruktionen"
@@ -671,6 +675,10 @@
     "one": "{count} Archäologische Entdeckung",
     "other": "{count} Archäologische Entdeckungen"
   },
+  "plurals.relic.Snake 2": {
+    "one": "{count} Archäologische Ausgrabung",
+    "other": "{count} Archäologische Ausgrabungen"
+  },
   "plurals.relic.Snake 3": {
     "one": "{count} Archäologische Rekonstruktion",
     "other": "{count} Archäologische Rekonstruktionen"
@@ -678,6 +686,10 @@
   "plurals.relic.Spider 1": {
     "one": "{count} Archäologische Entdeckung",
     "other": "{count} Archäologische Entdeckungen"
+  },
+  "plurals.relic.Spider 2": {
+    "one": "{count} Archäologische Ausgrabung",
+    "other": "{count} Archäologische Ausgrabungen"
   },
   "plurals.relic.Spider 3": {
     "one": "{count} Archäologische Rekonstruktion",
@@ -785,7 +797,7 @@
   },
   "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
     "one": "{count} Uralter Proto-Weizen",
-    "other": "{count} Uralter Proto-Weizen"
+    "other": "{count} mal Uralter Proto-Weizen"
   },
   "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
     "one": "{count} Toter Leviathan",

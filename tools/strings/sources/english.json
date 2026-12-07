@@ -883,6 +883,7 @@
   "63cdbf0ebd1d2d8e": "Needs Attention",
   "640ae4baf96061fe": "Decision",
   "6412aa4504ecb157": "Page Up",
+  "644a27a7d3355e02": "@Common_DangerLevel_Normal Regular",
   "647059d5d6b2174d": "Template {number}",
   "64a92b926238c43c": {
     "one": "{count} Human House",
@@ -965,6 +966,7 @@
     "one": "{count} Harvesters' Camp",
     "other": "{count} Harvesters' Camps"
   },
+  "6d7f565aac015500": "@GameUI_FarmPanel_FieldsHeader Fields",
   "6e3f8bb8e5317e98": "needs the previous upgrade",
   "6e795d4d3cc21c5c": "Period",
   "6e86d6c582d6a0f1": "World map menu",
@@ -1686,6 +1688,7 @@
     "one": "{count} Drizzlewing Nest (Large)",
     "other": "{count} Drizzlewing Nests (Large)"
   },
+  "c1cb4b5ef2272c01": "@GameUI_RaceSlotTooltip_FreeWorkers Free workers",
   "c1edde6fe0f5d978": {
     "one": "{count} Clearance Water Geyser",
     "other": "{count} Clearance Water Geysers"
