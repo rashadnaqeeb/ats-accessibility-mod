@@ -243,3 +243,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - E1 Events and history, owns `src/Events`, `src/Buffers`, `events.json`, `docs/events.md`, Fable, branch `rewrite-e1`: `mcp:launch:7f79ed02af5b887a606c1b2185a44c4d18b3cabced9ba8a73ff8727aed856c0f`.
   - E2 Encyclopedia, tutorial, dialogue, intro, Fable, branch `rewrite-e2`: `mcp:launch:7347666fc362adfdd95c90b99b380b2442c5aca9eeed2e804f2101127523e796`.
 - Every planned build thread is now started. Running: T1, K1 and K2 (keepers), S2, S3, S5, S6, S7, M1 (one request left), W1, W2, E1, E2. After they merge: wave 5 (R1 parity, R2 rules audit, R3 play-through, VM pass), then wave 6 (L1 translations, D1 docs and packaging).
+- Do not merge `rewrite-k1` at ca4d4e4: T1 found the focused line is not read when a popup closes over another screen. Wait for K1's fix and T1's pass.
