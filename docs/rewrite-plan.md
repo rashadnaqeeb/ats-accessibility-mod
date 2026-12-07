@@ -1,0 +1,151 @@
+# Rewrite: orchestration plan
+
+For the orchestrator thread. The target is `rewrite-end-state.md`. Started 2026-12-07.
+
+## Facts
+
+- Orchestrator thread id: 8021474c-a583-421b-b1b7-4d5cdf13b531. It lives in a scratch folder, not in the repo.
+- Environment: Claude only (Codex and others unavailable). Workers run with full access, high effort.
+- Models, the owner's rule: hard work on Fable 5.2 (`claude-fable-5-2`), easy work on Opus 5.5 (`claude-opus-5-5`). Pin with `modelSelection` at launch (instanceId `claudeAgent`).
+  - Opus: T1, F2, M1, L1, D1.
+  - Fable: everything else. A Fable thread hands bulk copying from WOTR to Opus subagents (the Agent tool's `model: opus`).
+  - Later threads that only follow a pattern already proven (S7 is the likely one) may go to Opus; decide then.
+- Beluga project "ATS Accessibility", id `mcp:872a4d89-785b-4c38-9db3-e877539e60bf`, workspaceRoot `/Users/rashadnaqeeb/Documents/access-mods/ats-accessibility-mod`.
+- The orchestrator's worktree for `rewrite`: `/Users/rashadnaqeeb/Documents/access-mods/ats-rewrite`.
+- Workers are top-level threads from `t3_thread_launch` (the owner asked for threads), with `projectId`, and `workspaceStrategy` type `worktree`, `baseRef: rewrite`, `startFromOrigin: false`, `branch: rewrite-<id>`. Not `delegate_task`: its worktree starts from the parent's commit, and this thread has no repo.
+- Wake-up: every brief ends with "send your report to the orchestrator thread with `t3_thread_send`, mode auto". The orchestrator ends its turn and is woken by that message. No polling. Test this with the first worker. Fallback: `t3_thread_wait`.
+- Follow-ups to the same worker, with its context: `t3_thread_send`. Settle a thread once its branch is merged.
+- Worktrees do not contain ignored or uncommitted files. Briefs give absolute paths for:
+  - decompiled game: `/Users/rashadnaqeeb/Documents/access-mods/ats-accessibility-mod/game-source`
+  - old mod, as the feature reference: the main checkout, which stays on master, untouched
+  - WOTR: `/Users/rashadnaqeeb/Documents/access-mods/wotr-access`
+  - lessons from sibling mods: `/Users/rashadnaqeeb/Documents/access-mods/endless-space-2-access/docs/generic`
+- The game is at `~/Library/Application Support/Steam/steamapps/common/Against the Storm` (6.5 GB), its Wine prefix at `steamapps/compatdata/1336490/pfx` (492 MB), and the saves inside the prefix under `drive_c/users/steamuser/AppData/LocalLow/Eremite Games/Against the Storm`. Steam Cloud syncs those saves.
+- Unity 2021.3.45, BepInEx 5.4.23, net472. `dotnet` 10 on the Mac.
+
+## Watchdog
+
+A worker that crashes, hits a usage limit or stops on a question never reports, and the orchestrator would wait forever. At begin, create a `schedule_task` bound to this thread, interval 30 minutes: list the rewrite threads, check for failed, interrupted or long-idle ones and for pending questions, and act. Delete it when the rewrite ends or the owner pauses.
+
+## Builds never deploy
+
+WOTR's build copies into the game folder by default. Here `dotnet build` only compiles, in every configuration. Deploying is a separate script that takes the rig path and refuses any path under Steam's folder. Only F1 and T1 run it. References compile against the rig's Managed folder once the rig exists, so a Steam update cannot change the build under us.
+
+## Mac, not the VM
+
+Decided: development and testing stay on the Mac in CrossOver. It is where the owner plays, everything is local (build, deploy, dev server), and with Steam isolation dropped nothing about it is awkward. The VM gets one pass in wave 5: real Windows with NVDA is what most players run. Move T1 to the VM only if game windows appearing on the owner's desktop become a nuisance; ask first.
+
+## Git
+
+- Integration branch `rewrite`, local, from master, in its own worktree that only the orchestrator uses. Workers branch from it; the orchestrator merges back.
+- Commits on these branches are part of the job. No push, no merge to master, no release without the owner.
+
+## Game testing: one tester thread
+
+The owner's decision: only the tester thread T1 touches a running game. The one exception is F1, which has to build and prove the rig before T1 exists; it then hands over and stops using it.
+
+The rig:
+
+- The rig is an APFS clone (`cp -c`) of the game folder and the prefix in `~/ats-rig`, launched outside Steam, with the dev server.
+- It keeps snapshots of useful saves (fresh settlement, mid-game, storm, world map, cycle end) to restore in seconds. Missing game states are forced through eval.
+- Steam: the game's PlatformService waits for Steam to initialise, so the rig runs with Steam attached. The owner does not care about achievements, stats or saves, so no isolation work. If the clone gives any trouble, use the real install directly.
+- Before the first test, copy the owner's save folder once to `~/ats-rig/owner-saves-backup` and never write to that copy.
+- Everything unlocked: T1 makes a separate save profile (the game has profiles; `IProfilesService.CreateNewProfile`) with all meta progress unlocked, next to a copy of the owner's real progress. Screens gated behind unlocks are tested there.
+- The game ships its developers' debug commands as public static methods in `Eremite.Tools.Runtime` (about 30 files: meta, goals, trader, newcomers, orders, relics, reputation, time, world map, blight, hostility, effects, altar, ironman, and `DebugModes` switches such as free instant construction). Call them from eval to unlock things and to force game states. T1 lists the useful ones in its notes.
+- F1 re-decompiles the rig's Assembly-CSharp.dll (ilspycmd is installed) to `~/ats-rig/game-source`: the existing decompile is from Nov 14, the installed game from Nov 30. Briefs point to the new one.
+- Speech and game sound are always muted. Launching must not take keyboard focus from the owner if that can be avoided.
+
+T1:
+
+- Started once F1 is merged. It writes no mod code. It tests what it is asked, when asked.
+- Workers and the orchestrator send requests straight to it with `t3_thread_send`, mode `queue`, so requests run one at a time, each in its own turn, and never interrupt a test. It answers the sender the same way.
+- A request gives: worktree path and commit, the game state needed, the steps, what should be heard. Batch them: several screens per request.
+- Two kinds: a test, or a probe (a question about the live game a worker cannot answer from the source, such as which panel is active or what a slot holds).
+- It builds that worktree's module, reloads it, runs the steps through the dev server's input route, and replies with the exact lines spoken, pass or fail, the screen dump from the gui route on any failure, and any log errors. It also reports anything odd it notices. It reports failures and does not fix them.
+- It keeps `~/ats-rig/NOTES.md`: how to launch, reach states and recover. That lets it restart with `freshContext` when its context fills, or be replaced.
+
+## Avoiding merge conflicts
+
+F1 sets these up:
+
+- One folder per area under `src/Screens`, each with its own registration file, created empty in advance.
+- One English string table per area: `assets/locale/en/<area>.json`.
+- One input registration file per area.
+- Shared code (`UI`, `UI/Graph`, node factories, tooltips) changes only in its owner thread after wave 2. Others ask the orchestrator, or add a helper in their own area.
+- Only the orchestrator edits `changes.md` and `CLAUDE.md`.
+
+## Waves
+
+No fixed cap on workers. Wave 3 opens with the two pilots; once the first couple merge cleanly, start more as long as T1's queue stays short. Watch the owner's usage limits.
+
+Threads do their own research, so wave 3 threads may start during wave 2: they study the game's views and the old feature, and draft their screens. They write code against the shared pieces only once those are merged and the orchestrator tells them to rebase.
+
+Wave 0, orchestrator:
+- Register the project. Create `rewrite` and its worktree. Move these two documents there.
+- Replace `CLAUDE.md`: the old one teaches MenuBase and reflection, and every worker loads it.
+- Take the old source out of the branch.
+
+Wave 1:
+- F1 Foundation: host, module, loader, dev server, speech, input, focus mode, graph and its tests, settings, localization, screen manager, main menu, the rig and its notes. Must settle every item in the end state's "To prove" list. Nothing else that needs the module starts before this is merged.
+- F2 Translation tools, alongside F1: the converter from .properties to JSON with named variables for all languages, and the validators. Files only, no game.
+
+Wave 2, after F1:
+- T1 Tester: starts here and stays until the end.
+- K1 Controls: the click helper, node factories for every control type, fallback screen, confirmation popup, options, game and world menus, text entry.
+- K2 Details: text cleanup and icon names, tooltip reader, a renderer for each kind of thing.
+- K3 Map core: settlement tile cursor, hex cursor, camera follow, tile readouts.
+
+The shared interfaces are frozen after this wave, but expect the first real screens to find gaps. So wave 3 opens with two pilots, S1 and S4 (one building panel, one popup family), taken to a T1 pass before the rest write code.
+
+Wave 3, after K1 and K2; the map threads also need K3. Started in this order as slots free up:
+- S1 Building panel framework: shared sections, workers, recipes table, storage, upgrades, production buildings.
+- S2 Settlement map: scanner, placement, moving, roads, tree marking, bookmarks, range guide, quick readouts, worker keys.
+- S3 Settlement HUD: the six stops, including the build menu, which hands over to S2's placement through an interface K3 defines.
+- S4 Choices: blueprints, cornerstones and limit, newcomers, orders and order pick, wildcard, reward packs, game result.
+- S5 Economy: trader and assault, trade routes, recipes, consumption, payments, trends, resolve, black market, altar, cornerstone forge.
+- W1 World map: scanner, HUD, field panel, embark, modifier pick, world events, cycle end, resupply.
+- W2 Capital and meta: capital, upgrades, deeds, history, profiles, daily, training expeditions and their sub-popups, ironman, level up and meta rewards.
+- E1 Events: dispatcher, every announcement with its setting, history buffer with locations.
+- E2 Guidance: encyclopedia, dialogue, tutorial tooltips on both maps.
+
+Wave 4, after S1:
+- S6 Special buildings one: hearth, glade events, port, seal.
+- S7 Special buildings two: storage, shrine, institution, house, poro, fishing hut, water, hydrant, farm field, automatons.
+- M1 Mod menu, settings screens, key rebinding, F12 help, update check.
+
+Wave 5, fresh threads that did not write the code:
+- R1 Parity: every feature in the old README and every old class, checked in the code, with T1 confirming anything doubtful.
+- R2 Rules: reflection, recreated button logic, hardcoded English, per-frame cost, reload leaks.
+- R3 Play, done by T1 with fresh context: the tutorial, then a full settlement and the world map around it, by keyboard actions and speech only.
+- Fix threads for what they find. Repeat until clean.
+
+Wave 6, after strings stop changing:
+- L1 Translations: convert the kept strings, translate the new ones, validate, all 10 languages.
+- D1 Docs and packaging: README, tutorial, contributor docs, build and release scripts, Loadstone manifest, release skill, Prism files and licences.
+- Then the owner plays it. Release only on the owner's word.
+
+## Every brief contains
+
+- Goal, the end-state sections to read, files owned, files not to touch.
+- Absolute paths to references, and the old classes that hold the feature list.
+- Read the game's own view class first. Press its controls. Read live.
+- Done means: builds, unit tests pass, each screen passed by T1 with the spoken lines as evidence, strings in the area table, committed on its branch.
+- Report back in under 300 words: what works, what was not tested and why, shared-code requests, open questions. No diffs.
+- The thread owns its area from research to tested code. The brief gives the goal and boundaries, not a recipe.
+- It may spawn its own subagents (research, separate screens, a fresh review before reporting). Say so explicitly in the brief, since workers otherwise assume they may not. Subagents share its worktree, so it coordinates them and answers for the result.
+- Never launch, drive or deploy to the game. Ask T1.
+- No new top-level threads. No pushing.
+
+## Merging
+
+For each report: read it, check the diff stays within the owned files, merge, build, run tests, have T1 smoke test the merged build when shared code changed, update Status below, start the next thread. Small fixes are made here; larger ones go back to the same worker.
+
+## When to involve the owner
+
+- Right after F1: a five-minute check by the owner with real keys and the real screen reader. T1 injects input and reads a speech tap, so nothing an agent does proves the physical keyboard path (including Ctrl+arrows through Karabiner) or audible speech through Sommelier. Ask the owner whether to install that build into the real copy or have them launch the rig.
+- After wave 2, and again after wave 3: say it can be tried, and how. Keep working meanwhile.
+- Design questions with no answer in the end state, and anything touching the VM, pushes or releases. The real install and saves need no permission, but say so when they are used.
+
+## Status
+
+- Wave 0 done: project registered, `rewrite` branch and worktree, old source removed, new CLAUDE.md. Old strings kept in `legacy/Strings`, old string checks in `legacy/Tools`.
