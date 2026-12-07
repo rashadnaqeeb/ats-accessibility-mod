@@ -214,3 +214,6 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - S2 Settlement map tools (placement, moving, roads, tree marking, bookmarks 1 to 9, range guide, worker keys, map object panels), owns `src/Map/Tools`, `maptools.json`, branch `rewrite-s2`: `mcp:launch:c43fd30d00c6fed72e84a252e1705e203e29cb9cacd51df5e369a6b31c58186d`.
   - S5 Economy windows (twelve views), branch `rewrite-s5`: `mcp:launch:39f98aeba2eb64589c4709f48e066ffdf5496cb1efb73b87e6c34fffb061d6eb`.
   - Still to start, as T1's queue allows: W1, W2, E1, E2; then S6, S7 (after S1), M1.
+- S4 merged 2026-12-07: all nine choice popups passed by T1 (40 to 70 lines each). Not tested: a lost game, the result's world-event tab, a rewards pack effect with a preview button, the Twitch poll. A small regression check is queued with T1; settle S4 after it and the double "Choose an order" fix.
+  - S4's feedback on the shared pieces sent to K1: result speech after a press, a line node with an object's identity, names for close buttons, `ViewReader` knowing `GoodSlot` and `EffectSlot`, three additions to `docs/screens.md`.
+  - For S5: the orders popup has the game's window buttons that open S5's popups. For S3: the orders popup's reputation bar is not read there.

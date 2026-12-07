@@ -14,19 +14,19 @@ States: done (tested in the game), untested (registered, not yet tested), open (
 - TraderAssaultResultPopup: S5, open
 - TraderPanel: S5, open
 - SaveIOErrorPopup: K1, untested
-- OrderPickPopup: S4, open
-- OrdersPopup: S4, open
+- OrderPickPopup: S4, done
+- OrdersPopup: S4, done
 - ResolvePopup: S5, open
-- GameResultPopup: S4, open
-- RewardsPackPopup: S4, open
+- GameResultPopup: S4, done
+- RewardsPackPopup: S4, done
 - TradeRoutesPopup: S5, open
 - MetaLevelUpPopup: W2, open
-- NewcomersPopup: S4, open
-- ReputationRewardsPopup (blueprints): S4, open
-- RewardPickPopup (cornerstones): S4, open
-- WildcardPopup: S4, open
+- NewcomersPopup: S4, done
+- ReputationRewardsPopup (blueprints): S4, done
+- RewardPickPopup (cornerstones): S4, done
+- WildcardPopup: S4, done
 - ConsumptionPopup: S5, open
-- CornerstonesLimitPickPopup: S4, open
+- CornerstonesLimitPickPopup: S4, done
 - PaymentsPopup: S5, open
 - RecipesPopup: S5, open
 - GameMenuPopup: K1, done
