@@ -7,8 +7,6 @@ using Eremite.View.HUD.Goals;
 using Eremite.View.HUD.Monitors;
 using Eremite.WorldMap.UI;
 using Eremite.WorldMap.UI.Perks;
-using TMPro;
-using UnityEngine;
 
 namespace ATSAccessibility.Screens.WorldMap {
 	// The world map HUD's Tab stops. Each declares the game's live HUD views afresh on every
@@ -70,8 +68,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 		public static void Build(GraphBuilder b) {
 			var hud = WorldViews.Get<GoalsHUD>();
 			if (hud == null || !GraphBuilderControls.Shown(hud.content)) return;
-			var header = hud.content.Find("HeaderText");
-			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			var title = WorldParts.TextAt(hud.content, "HeaderText");
 			b.PushContext(title != null ? title.text : Loc.T("worldmap.goals.name"));
 			foreach (var slot in hud.slots) {
 				if (slot == null || slot.model == null) continue;
@@ -154,9 +151,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var hud = WorldViews.Get<WorldTutorialsHUD>();
 			if (hud == null || MB.IronmanService.IsIronmanMode || !GraphBuilderControls.Shown(hud.button)) return;
 			b.PushContext(GameData.Text("WorldUI_WorldTutorialsHUD_Header"));
-			var about = hud.transform.Find("Content/MainPanel/Desc");
+			var about = WorldParts.TextAt(hud.transform, "Content/MainPanel/Desc");
 			var node = b.Toggle(hud.button, () => hud.IsShown, () => Loc.T("worldmap.tutorials.list"));
-			if (about != null) node.WithDetails(Details.OfText(() => about.GetComponent<TMP_Text>()?.text));
+			if (about != null) node.WithDetails(Details.OfText(() => about.text));
 			// The button only slides the panel off the screen: its objects stay active.
 			if (hud.IsShown) {
 				foreach (var slot in hud.slots) {
@@ -174,10 +171,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		private static void Topics(GraphBuilder b, TopicsWorldHUD topics) {
 			if (topics == null || topics.content == null || !topics.content.activeInHierarchy) return;
-			var header = topics.content.transform.Find("Header");
-			var title = header != null ? header.GetComponent<TMP_Text>() : null;
+			var title = WorldParts.TextAt(topics.content.transform, "Header");
 			// The header ends in a colon on screen ("Read More:"), which a spoken name does not need.
-			if (title != null) b.PushContext(title.text.TrimEnd(':', ' '));
+			if (title != null) b.PushContext(TextUtil.WithoutColon(title.text));
 			foreach (var slot in topics.slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.topic == null) continue;
 				var topic = slot;

@@ -39,7 +39,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				// After a press: what is asked for now, "off" when nothing is. The parts are read
 				// on arrival only, so a press is not answered twice.
 				Func<string> now = () => asked() ?? Loc.T("common.value.off");
-				var node = ControlNodes.Button(held.multiButton, () => BuildingNodes.Name(held.good))
+				var node = ControlNodes.Button(held.multiButton, () => Spoken.GoodName(held.good))
 					.WithValue(() => held.good.amount.ToString(), live: false)
 					.WithValue(asked, live: false)
 					.WithResult(held.multiButton, now)
@@ -63,7 +63,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				var held = slot;
 				// Keyed by the good: a slot passes to the next good when one runs out.
 				b.AddItem(BuildingNodes.Id(panel, "good:" + held.good.name),
-					ControlNodes.Button(held.removeButton, () => Loc.T("buildings.ingredients.return", new { goods = BuildingNodes.Amount(held.good) }))
+					ControlNodes.Button(held.removeButton, () => Loc.T("buildings.ingredients.return", new { goods = Spoken.Good(held.good) }))
 						.WithDetails(Details.Of(() => held.good)));
 			}
 			if (!any) b.Line(panel, "empty", () => Loc.T("buildings.empty"));
@@ -97,11 +97,17 @@ namespace ATSAccessibility.Screens.Buildings {
 				if (!GraphBuilderControls.Shown(engine)) continue;
 				Engine(b, engine, ++number);
 			}
-			b.Button(rainpunk.stopButton).WithResult(rainpunk.stopButton, () => Loc.T("buildings.rainpunk.stopped"));
+			var stop = b.Button(rainpunk.stopButton);
+			stop.OnActivate = () => {
+				// With no level asked for the game only plays its failed sound.
+				bool running = rainpunk.GetRequestedPressure() > 0;
+				if (!Press.Left(rainpunk.stopButton) || !running) ControlNodes.Refuse();
+			};
+			stop.WithResult(() => Loc.T("buildings.rainpunk.stopped"));
 			var water = rainpunk.waterSlot;
 			// The water bar: how much of the water this workshop has drawn is left.
 			if (water != null)
-				b.Line(water, "water", () => BuildingNodes.Fact(BuildingNodes.Name(water.good),
+				b.Line(water, "water", () => BuildingNodes.Fact(Spoken.GoodName(water.good),
 						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
 					.WithDetails(Details.Of(() => water.good));
 			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithDetails(Details.OfControl(rainpunk.tankBar));
@@ -117,9 +123,17 @@ namespace ATSAccessibility.Screens.Buildings {
 				? engine.labelText.text
 				: Loc.T("buildings.rainpunk.engine", new { number });
 			Func<string> value = () => Loc.T("buildings.rainpunk.asked", new { level = Mathf.RoundToInt(engine.RequestedLevel) });
-			Action raise = () => { if (!Press.Left(gauge)) ControlNodes.Refuse(); };
-			Action lower = () => { if (!Press.Right(gauge)) ControlNodes.Refuse(); };
+			// At either end the game takes the click and only plays its failed sound.
+			Action raise = () => {
+				bool full = engine.RequestedLevel >= engine.MaxLevel;
+				if (!Press.Left(gauge) || full) ControlNodes.Refuse();
+			};
+			Action lower = () => {
+				bool off = engine.RequestedLevel <= 0f;
+				if (!Press.Right(gauge) || off) ControlNodes.Refuse();
+			};
 			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(); else lower(); }, () => Press.Usable(gauge));
+			node.StateText = ControlNodes.Unrefused(value);
 			node.OnActivate = raise;
 			node.OnSecondary = lower;
 			node.OnDetails = engine.usageTooltipTrigger != null ? Details.OfControl(engine.usageTooltipTrigger) : null;
@@ -146,7 +160,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.Line(rods.counter, "charge", () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text));
 			b.Button(rods.button)
 				.WithResult(rods.button, () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text))
-				.WithValue(() => BuildingNodes.Amount(rods.rodSlot.good))
+				.WithValue(() => Spoken.Good(rods.rodSlot.good))
 				.WithDetails(Details.Of(() => rods.rodSlot.good));
 			var gain = rods.positiveSlot;
 			if (GraphBuilderControls.Shown(gain) && gain.model != null)
@@ -163,7 +177,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (!GraphBuilderControls.Shown(fuel)) return;
 			// The cysts are counted as the panel counts them for its bar.
 			b.Line(fuel, "fuel", () => Loc.T("buildings.blight.fuel", new {
-				goods = BuildingNodes.Amount(fuel.slot.good),
+				goods = Spoken.Good(fuel.slot.good),
 				cysts = GameMB.BlightService.CountGlobalFreeCysts(),
 			})).WithDetails(Details.Of(() => fuel.slot.good));
 		}

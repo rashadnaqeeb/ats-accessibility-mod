@@ -85,8 +85,6 @@
 	"worldmap.embark.over_budget": "Over budget by {count} points",
 	"worldmap.embark.over_budget_one": "Over budget by {count} point",
 
-	"worldmap.pick.clear": "Clear search",
-
 	"_worldmap.cycleend.ending": "The name of the stretch after the player ends a cycle, while the storm passes and the game makes a new world.",
 	"worldmap.cycleend.ending": "Cycle ending",
 	"worldmap.cycleend.ending.text": "The Blightstorm passes over the world",

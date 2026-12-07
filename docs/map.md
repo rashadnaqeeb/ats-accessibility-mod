@@ -1,11 +1,11 @@
 # The map core
 
-The two map screens and the seams other threads build on. Code: `src/Map/`, `src/Screens/Settlement/SettlementScreen.cs`, `src/Screens/WorldMap/WorldMapScreen.cs`. Strings: `assets/locale/en/map.json`.
+The two map screens and the seams the HUD, the scanner and the map tools build on. Code: `src/Map/`, `src/Screens/Settlement/SettlementScreen.cs`, `src/Screens/WorldMap/WorldMapScreen.cs`. Strings: `assets/locale/en/map.json`.
 
 ## What exists
 
 - `SettlementScreen` (key `settlement.map`): active whenever a settlement is loaded. `WorldMapScreen` (key `worldmap.map`): active whenever the world map is loaded. Both are `MapScreen`, layer 0.
-- `SettlementMap`: the settlement's shared parts. `HexMap`: the world map's. Both are static and hold the same members: `Cursor`, `Hud`, `Modes`, `Keys`, `Loaded`, `HasKeyboard`, `AddActivator`.
+- `SettlementMap`: the settlement's shared parts. `HexMap`: the world map's. Both are static and hold the same members: `Cursor`, `Hud`, `Modes`, `Keys`, `Loaded`, `AddActivator`.
 - The map has the keyboard by default. Tab enters the HUD. Tab past the last stop, or Escape, returns to the map and says "Map".
 
 ## Who gets a key
@@ -15,7 +15,7 @@ The two map screens and the seams other threads build on. Code: `src/Map/`, `src
 - The map has the keyboard: the map's keys first (`InputCategory.Settlement` or `WorldMap`), then the menu keys they do not use.
 - A mode is active on the settlement map: the mode keys (`InputCategory.Placement`) first, then the same.
 - Escape on the bare map is passed to the game, which opens its menu. Every other game hotkey is blocked.
-- A key that must work under panels and popups (Alt+Space to pause) is registered in `InputCategory.Global`, and its handler checks `FocusMode.Active` and `SettlementMap.Loaded` itself. Follow that pattern for Alt+S and the like.
+- A key that must work under panels and popups (Alt+Space to pause, the Alt readouts) is registered with `InputManager.Register` in `InputCategory.SettlementAnywhere`, or `WorldMapAnywhere` for the world map. Such a category is live whatever is open, only while its map is loaded and the mod has the keyboard. The two maps may use one key for different things.
 
 ## Rules for every seam
 
@@ -25,8 +25,6 @@ The two map screens and the seams other threads build on. Code: `src/Map/`, `src
 - Text from the game is passed through. The mod's own words come from a string table.
 
 ## HUD stops
-
-For S3 (settlement) and W1 (world map).
 
 - `SettlementMap.Hud.Add("build", 100, b => { ... })`. The world map: `HexMap.Hud.Add(...)`.
 - The key names the Tab stop and must be stable. Stops are built in ascending order.
@@ -41,13 +39,11 @@ For S3 (settlement) and W1 (world map).
 
 ## Map keys and tools
 
-For S2 (scanner, bookmarks, range guide, quick readouts) and W1.
-
 - Register through the map, not `InputManager`: `SettlementMap.Keys.Register("settlement.scanner.next", "settlement.bind.scanner.next", handler).AddBinding(Key.PageDown)`. World map: `HexMap.Keys.Register(...)`.
 - Such a key is live only while the map has the keyboard, and an active mode is offered it first.
 - The cursor: `SettlementMap.Cursor.Position` (a `Vector2Int`, x and y of the game's field grid, where world is x, 0, y). `HexMap.Cursor.Position` (a `Vector3Int`, the game's cube coordinates, capital at 0, 0, 0).
 - Move it: `Cursor.JumpTo(position)` moves, brings the camera and reads the tile, interrupting. That is right when a key caused it. `JumpTo(position, announce: false)` moves silently so you can speak your own line.
-- Follow it: `Cursor.Moved += position => ...`. Subscribe at load.
+- Follow the settlement's: `SettlementMap.Cursor.Moved += position => ...`. Subscribe at load.
 - Read a place: `TileReadout.Describe(position)` or `HexReadout.Describe(position)`. The live facts: `TileInfo.At(position)` (field, object on it, hidden glade) and `HexInfo.At(position)`.
 - `SettlementMap.Cursor.CoordinatesOf(position)` gives the spoken coordinates, relative to the main hearth. `TileCursor.Home()` is that hearth tile.
 - The cursor's own action keys are constants in `SettlementMap.Actions` and `HexMap.Actions`.
@@ -62,11 +58,9 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 - `HexGeometry.Distance(from, to)`: steps.
 - `HexGeometry.Path(from, to)`: the way there along the two directions that span it, "2n, 3ne". Empty for the same hex: say your own "here" (`map.hex.here`).
 - `HexGeometry.Bearing(from, to)`: distance and the nearest of eight compass points, "5e".
-- `HexGeometry.BearingAngle(from, to)`: radians counter-clockwise from east, or null. `BearingInArc(from, to, centre, halfWidth)` with `ArcEast`, `ArcNorth`, `ArcWest`, `ArcSouth` and `QuarterArc` for a directional scan.
 - `HexGeometry.Displacement(from, to)`: a `Vector2` of columns (right) and rows (up), raw grid units, for a beep's pan and pitch.
 - `HexGeometry.Coordinates(position)`: spoken coordinates relative to the capital, "1, 0.5".
-- `HexGeometry.Rank(centre, target)`: tie-break among equal distances, in spoken order. `Within(centre, radius)`: every position in range.
-- `HexGeometry.Neighbour(position, direction)`, `Offset(direction)`, `DirectionName(direction)`, `DirectionText("ne")`.
+- `HexGeometry.Neighbour(position, direction)`, `Offset(direction)`, `DirectionText("ne")`.
 - Directions are short ("2ne") by default and long ("2 northeast") with the player's setting `MapSettings.LongDirections`. Always go through `HexGeometry` so the setting applies.
 - K on the world map speaks the way from the cursor to the capital, or the coordinates when coordinate reading (Alt+K, `MapSettings.Coordinates`) is on.
 
@@ -83,7 +77,7 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 
 - `SettlementMap.AddActivator(100, tile => { ...; return true; })`. Handlers run in ascending order until one returns true.
 - The core's handler runs last, at 1000. On a tile it does what a click does: `GameInputService.Pick` on the object, which opens the game's panel. On a hex it raises the game's `OnFieldClicked`, as the pointer does.
-- S2's handlers are listed under "What the map tools registered".
+- The map tools' handlers are listed under "What the map tools registered".
 
 ## Details
 
@@ -93,9 +87,7 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 
 ## Map modes
 
-For S2: placement, moving, roads, tree marking.
-
-- A mode is a class derived from `MapMode`. Start it with `SettlementMap.Modes.Enter(mode)`. One mode is active at a time; starting another ends the first.
+- A mode (placement, moving, tree marking) is a class derived from `MapMode`. Start it with `SettlementMap.Modes.Enter(mode)`. One mode is active at a time; starting another ends the first.
 - `OnEnter`: arm the game and say what started. `OnLeave(end)`: undo it. `end` is Finished (the mode called `Modes.Leave(this)`), Cancelled (Escape), Replaced (another mode started) or Dropped (the game, a failure, or the map going away). Speech in `OnLeave` may interrupt for every case but Dropped.
 - Keys: every map key is offered to the mode's `OnKey(actionKey)` before the map handles it. Return true to take it. So a mode can leave the arrows to the cursor and listen to `Cursor.Moved`, or take `SettlementMap.Actions.Up` and the rest over.
 - Keys that exist only in modes: `SettlementMap.Keys.RegisterModeKey("settlement.mode.rotate", labelKey).AddBinding(Key.R)`. They are live only while a mode is active and outrank map and menu keys on the same chord, so a mode can own Tab. Modes share them: register one per meaning, not one per mode. A mode key the active mode does not take (`OnKey` returns false) falls through to the map or menu key on that chord.
@@ -104,15 +96,12 @@ For S2: placement, moving, roads, tree marking.
 - `Tick()` runs every frame while the map screen is the focused screen.
 - While a mode is active the player can still Tab into the HUD. The mode stays active and gets no keys there.
 
-## Placement, moving, roads (S2, `src/Map/Tools`)
-
-This section describes S2's code on `rewrite-s2`; it holds once that branch is merged.
+## Placement, moving, roads (`src/Map/Tools`)
 
 - The game holds the state. `BuildTools.Tick` enters `PlacementMode` whenever the game's `ModeService.BuildingConstructionMode` turns on and `MoveMode` whenever `BuildingMovingMode` does, whoever turned it on, and ends them when the game's mode turns off. So to start placing a building, press the game's own control (a build slot, a panel's button) or call `SettlementMap.BeginPlacement(model)`, which raises the game's `BuildingConstructionRequested`. Never enter a map mode of your own for building or moving.
 - `BeginPlacement` blurs the HUD, so the map has the keyboard. It returns false and says nothing when the building is locked or at its limit: the caller speaks the refusal (the game's reason is `model.GetConstructionBlockDesc()`).
 - While such a mode is active the tile cursor is the game's pointer (`GamePointer`, a Harmony patch): `GameInputService.Pointer*Position` is the cursor's tile, and the game's own map hover and click-to-open are off.
 - A screen over a panel that the game leaves open during its construction or moving mode must stand aside (`IsShown` false) while that mode is on, as `BuildingScreen` does. Otherwise the map never gets the keyboard and the building cannot be put down.
-- `PlaceholderMode` and the `map.placeholder.mode.*` strings are deleted on `rewrite-s2`, and `BeginPlacement` answers false until a starter is set.
 - Coming back to the map into a mode that started while the map was covered (the game entered its moving mode from a panel), the map does not say "Map": the mode's own line has just said where the player is. Coming back into a mode that was already on, it does.
 
 ## What the map tools registered

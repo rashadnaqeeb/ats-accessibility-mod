@@ -240,27 +240,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
-		/// <summary>The thing's localized name: from its renderer, or for a kind whose renderer
-		/// is not there, from the model itself.</summary>
-		public static string NameOf(object thing) {
-			string name = Details.NameOf(thing);
-			if (!string.IsNullOrEmpty(name)) return name;
-			switch (thing) {
-				case GoodModel good: name = good.displayName.Text; break;
-				case BuildingModel building: name = building.displayName.Text; break;
-				case RaceModel race: name = race.displayName.Text; break;
-				case NeedModel need: name = need.DisplayName; break;
-				case TraderModel trader: name = trader.displayName.Text; break;
-				case RecipeModel recipe:
-					var produced = GameData.Settings?.GetGood(recipe.GetProducedGood());
-					name = produced != null ? produced.displayName.Text : null;
-					break;
-				default: return null;
-			}
-			name = TextUtil.StripRichText(name);
-			return GameData.IsMissing(name) ? null : name;
-		}
-
 		// A good is linked by its model, the same object an icon in a description links to, so
 		// the two are seen as one.
 		private static void Add(List<object> things, GoodRef good) {
@@ -273,12 +252,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (good != null) Add(things, good.good);
 		}
 
-		private static void AddAll<T>(List<object> things, T[] models) where T : UnityEngine.Object {
+		/// <summary>Each of the models, as <see cref="Add(List{object}, UnityEngine.Object)"/>
+		/// adds one.</summary>
+		public static void AddAll<T>(List<object> things, T[] models) where T : UnityEngine.Object {
 			if (models == null) return;
 			foreach (var model in models) Add(things, model);
 		}
 
-		private static void Add(List<object> things, UnityEngine.Object model) {
+		/// <summary>A model, unless it is missing or in the list already.</summary>
+		public static void Add(List<object> things, UnityEngine.Object model) {
 			if (model == null || things.Contains(model)) return;
 			things.Add(model);
 		}

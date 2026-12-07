@@ -11,8 +11,8 @@ namespace ATSAccessibility.Map.Scanner {
 	/// <summary>
 	/// The glades still under fog, by the danger their marker shows, and the places some effects
 	/// reveal inside them (fertile soil, a spring, a relic). A glade is placed on its tile nearest
-	/// the cursor. With glade information, a glade's name is followed by what it holds, as the
-	/// cursor reads it, and always by how many trees must be cut to reach it.
+	/// the cursor when landed on. With glade information, a glade's name is followed by what it
+	/// holds, as the cursor reads it, and always by how many trees must be cut to reach it.
 	///
 	/// Also: the relics the game points at under the fog (an order or a building's perk highlights
 	/// them), the relics of a running reward chase with the time left, and, in the sealed biome, the
@@ -62,14 +62,13 @@ namespace ATSAccessibility.Map.Scanner {
 
 		private static string RelicName(GladeObjectState relic) => MB.Settings.GetRelic(relic.name).displayName.Text;
 
-		// The handles of the three new kinds of entry. A glade by danger carries the GladeState
-		// itself, a marker its kind as a string.
+		// What a highlighted relic, a chased relic and a seal candidate carry as Data. A glade by
+		// danger carries the GladeState itself, a marker its kind as a string.
 		private sealed class HighlightedRelic { public GladeObjectState Relic; }
 		private sealed class ChaseRelic { public GladeState Glade; public GladeRelicState Relic; }
 		private sealed class SealCandidate { public GladeState Glade; }
 
 		public IEnumerable<ScanEntry> Scan() {
-			var cursor = SettlementScan.CursorField;
 			foreach (var glade in GameMB.GladesService.Glades) {
 				if (!Hidden(glade)) continue;
 				string sub = SubOf(glade);
@@ -77,7 +76,8 @@ namespace ATSAccessibility.Map.Scanner {
 				yield return new ScanEntry {
 					Backend = this,
 					Data = glade,
-					Position = SettlementScan.Pos(SettlementScan.Nearest(glade.fields, cursor)),
+					Position = SettlementScan.Pos(first),
+					NearestTo = SettlementScan.NearestOf(glade.fields),
 					Category = SettlementScanner.Glades,
 					Subcategory = sub,
 					ItemName = LevelName(sub),
@@ -134,7 +134,8 @@ namespace ATSAccessibility.Map.Scanner {
 				yield return new ScanEntry {
 					Backend = this,
 					Data = new SealCandidate { Glade = glade },
-					Position = SettlementScan.Pos(SettlementScan.Nearest(glade.fields, cursor)),
+					Position = SettlementScan.Pos(first),
+					NearestTo = SettlementScan.NearestOf(glade.fields),
 					Category = SettlementScanner.Glades,
 					Subcategory = Seal,
 					ItemName = Loc.T("scanner.settlement.glade.seal_candidate"),
@@ -209,7 +210,7 @@ namespace ATSAccessibility.Map.Scanner {
 		private static RelicsIndicatorsController _indicators;
 		private static int _indicatorsFrame = -1;
 
-		private static RelicsIndicatorsController Indicators {
+		internal static RelicsIndicatorsController Indicators {
 			get {
 				if (_indicators == null && _indicatorsFrame != Time.frameCount) {
 					_indicatorsFrame = Time.frameCount;
@@ -322,8 +323,8 @@ namespace ATSAccessibility.Map.Scanner {
 		private static HashSet<GladeState> _seal;
 		private static int _sealFrame = -1;
 
-		/// <summary>The unrevealed glades every discovered guidepost points at, in the sealed biome.
-		/// Worked out at most once a frame.</summary>
+		/// <summary>The unrevealed glades every discovered guidepost points at, in the sealed biome,
+		/// until the seal is found. Worked out at most once a frame.</summary>
 		private static HashSet<GladeState> SealCandidates {
 			get {
 				if (_seal == null || _sealFrame != Time.frameCount) {
@@ -343,17 +344,9 @@ namespace ATSAccessibility.Map.Scanner {
 		private static HashSet<GladeState> ComputeSealCandidates() {
 			var result = new HashSet<GladeState>();
 			if (!GameMB.GameSealService.IsSealedBiome()) return result;
+			if (GameMB.BuildingsService.Seals.Count > 0) return result; // found: nothing left to look for
 
-			// The seal itself once found, else where the game will put it: the guidepost's own choice.
-			var target = default(Vector2Int);
-			bool found = false;
-			foreach (var seal in GameMB.BuildingsService.Seals.Values) {
-				if (seal == null) continue;
-				target = seal.Field;
-				found = true;
-				break;
-			}
-			if (!found) target = GameMB.GameSealService.GetSealField();
+			var target = GameMB.GameSealService.GetSealField();
 			if (target == default) return result;
 
 			var difficulty = GameMB.BiomeService.Difficulty;

@@ -11,7 +11,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// springs, and fertile soil. Nothing under the fog of an unrevealed glade is listed.
 	///
 	/// Fertile soil is listed as patches, not tiles: each connected stretch of free soil is one
-	/// entry, named with its size, and placed on its tile nearest the cursor.
+	/// entry, named with its size, and placed on its tile nearest the cursor when landed on.
 	/// </summary>
 	internal sealed class ResourcesBackend: IScanBackend {
 		public const string Natural = "natural";
@@ -35,18 +35,27 @@ namespace ATSAccessibility.Map.Scanner {
 
 		private static string NameOf(NaturalResource resource) {
 			string name = resource.Model.displayName.Text;
-			return resource.State.isMarked ? Loc.T("map.tile.marked", new { name }) : name;
+			return resource.State.isMarked ? MarkedName(name) : name;
 		}
+
+		private static string MarkedName(string name) => Loc.T("map.tile.marked", new { name });
 
 		private static string SizeSub(ResourceModel model) => model.type == ResourceSize.Small ? Small : Large;
 
 		public IEnumerable<ScanEntry> Scan() {
 			var fog = SettlementScan.Fog;
 
+			// Hundreds of trees may be marked, under a few names: each is put together once.
+			var marked = new Dictionary<string, string>();
 			foreach (var pair in GameMB.ResourcesService.NaturalResources) {
 				var resource = pair.Value;
 				if (resource == null || resource.Destroyed || resource.IsRemoved.Value || fog.Contains(pair.Key)) continue;
-				yield return Entry(pair.Key, Natural, NameOf(resource), "natural:" + pair.Key.x + ":" + pair.Key.y, resource);
+				string name = resource.Model.displayName.Text;
+				if (resource.State.isMarked) {
+					if (!marked.TryGetValue(name, out string markedName)) marked[name] = markedName = MarkedName(name);
+					name = markedName;
+				}
+				yield return Entry(pair.Key, Natural, name, "natural:" + pair.Key.x + ":" + pair.Key.y, resource);
 			}
 			foreach (var pair in GameMB.DepositsService.Deposits) {
 				var deposit = pair.Value;
@@ -72,9 +81,10 @@ namespace ATSAccessibility.Map.Scanner {
 			}
 
 			foreach (var patch in SoilPatches(fog)) {
-				var nearest = SettlementScan.Nearest(patch, SettlementScan.CursorField);
 				var first = patch[0]; // the lowest row, then the lowest column: the scan order
-				yield return Entry(nearest, Soil, SoilName(patch.Count), "soil:" + first.x + ":" + first.y, patch);
+				var entry = Entry(first, Soil, SoilName(patch.Count), "soil:" + first.x + ":" + first.y, patch);
+				entry.NearestTo = SettlementScan.NearestOf(patch);
+				yield return entry;
 			}
 		}
 

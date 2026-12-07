@@ -218,6 +218,10 @@ namespace ATSAccessibility
         private static bool Unspaced(char c) =>
             (c >= 0x0E00 && c <= 0x0E7F) || (c >= 0x2E80 && c <= 0x9FFF) || (c >= 0xF900 && c <= 0xFAFF);
 
+        /// <summary>A heading or label without the colon some of the game's end in ("Read More:"),
+        /// in any language's form of it. Null for null.</summary>
+        public static string WithoutColon(string s) => s?.TrimEnd(' ', '\u00a0', ':', '\uff1a');
+
         /// <summary>Whether a text says a name as whole words, ignoring case ("Wood" is not said
         /// by "Woodcutters").</summary>
         public static bool SaysName(string text, string name) => IndexOfName(text, name) >= 0;

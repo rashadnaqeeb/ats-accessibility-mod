@@ -32,14 +32,14 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("raw");
 			b.Text(popup.lockedText);
 			b.PushContext(Loc.T("economy.consumption.raw"), Loc.T("common.role.list"));
-			Explain(popup, b.Toggle(popup.rawFoodMasterToggle, () => Loc.T("economy.consumption.raw_all")), popup.rawFoodMasterToggle.button);
+			Explain(popup, b.Toggle(popup.rawFoodMasterToggle, () => Loc.T("economy.consumption.raw_all")));
 			foreach (var slot in popup.rawFoodToggles) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var good = MB.Settings.GetGood(slot.good);
 				var node = b.Toggle(slot.toggle, () => good.displayName.Text)
 					.WithValue(() => Stored(GameMB.StorageService.GetAmount(good.Name)), live: false)
 					.WithDetails(Details.Of(good));
-				Recipes(Explain(popup, node, slot.toggle.button), slot.button.button);
+				Recipes(Explain(popup, node), slot.button.button);
 			}
 			b.PopContext();
 
@@ -56,7 +56,7 @@ namespace ATSAccessibility.Screens.Economy {
 					var node = b.Toggle(slot.toggle, () => need.DisplayName)
 						.WithValue(() => Stored(need.presentation.GetAmount()), live: false)
 						.WithDetails(Details.Of(need));
-					Recipes(Explain(popup, node, slot.toggle.button), slot.needSlot.button);
+					Recipes(Explain(popup, node), slot.needSlot.button);
 				}
 				if (any) b.PopContext();
 			}
@@ -81,7 +81,14 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithValue(() => Resolve(race), live: false)
 				.WithValue(impact, live: false)
 				.WithDetails(Details.Of(race));
-			b.BeginGroup(ControlId.Structural("economy:consumption:race:" + race.Name), Explain(popup, SayImpact(header, impact), slot.masterToggle.button));
+			var id = ControlId.Structural("economy:consumption:race:" + race.Name);
+			b.BeginGroup(id, Explain(popup, SayImpact(header, impact)));
+			if (b.IsExpanded(id)) Needs(b, popup, slot);
+			b.EndGroup();
+		}
+
+		private static void Needs(GraphBuilder b, ConsumptionPopup popup, RaceConsumptionSlot slot) {
+			string race = slot.race.Name;
 			foreach (var category in slot.slots) {
 				if (!GraphBuilderControls.Shown(category)) continue;
 				bool any = false;
@@ -91,13 +98,12 @@ namespace ATSAccessibility.Screens.Economy {
 					// A line, not a context: Right on the species goes to its first direct child.
 					if (!any) {
 						var model = need.need.category;
-						b.AddItem(ControlId.Structural("economy:consumption:category:" + race.Name + ":" + model.Name), GraphNodes.Heading(() => model.displayName.Text));
+						b.AddItem(ControlId.Structural("economy:consumption:category:" + race + ":" + model.Name), GraphNodes.Heading(() => model.displayName.Text));
 					}
 					any = true;
-					b.AddItem(ControlId.Structural("economy:consumption:need:" + race.Name + ":" + need.need.Name), Need(popup, need));
+					b.AddItem(ControlId.Structural("economy:consumption:need:" + race + ":" + need.need.Name), Need(popup, need));
 				}
 			}
-			b.EndGroup();
 		}
 
 		private static NodeVtable Need(ConsumptionPopup popup, NeedConsumptionSlot slot) {
@@ -111,7 +117,7 @@ namespace ATSAccessibility.Screens.Economy {
 				// which the game switches on for exactly these, explains it: Space reads that.
 				node.WithValue(() => Loc.T("economy.consumption.not_needed"));
 			}
-			return Explain(popup, node, slot.toggle.button);
+			return Explain(popup, node);
 		}
 
 		private static string Stored(int amount) => Loc.T("economy.stored", new { amount });
@@ -139,7 +145,7 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		// A press while consumption control is blocked is answered with the game's reason.
-		private static NodeVtable Explain(ConsumptionPopup popup, NodeVtable node, Component button)
+		private static NodeVtable Explain(ConsumptionPopup popup, NodeVtable node)
 			=> node.WithRefusal(() => GraphBuilderControls.Shown(popup.lockedText) ? popup.lockedText.text : null);
 
 		// The picture beside the toggle is a button of its own: the game's recipes window for the good.

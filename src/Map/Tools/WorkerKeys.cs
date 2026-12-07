@@ -29,6 +29,7 @@ namespace ATSAccessibility.Map.Tools {
 		// The player's choices. Everything else is read live.
 		private static RaceModel _species;
 		private static Category _category;
+		private static object _settlement; // the settlement the last visit belongs to
 		private static ProductionBuilding _visited;
 		private static string _visitedName;
 		private static Vector2Int _visitedField;
@@ -63,6 +64,11 @@ namespace ATSAccessibility.Map.Tools {
 		public static void Reset() {
 			_species = null;
 			_category = Category.All;
+			_settlement = null;
+			ForgetVisit();
+		}
+
+		private static void ForgetVisit() {
 			_visited = null;
 			_visitedName = null;
 			_visitedField = default(Vector2Int);
@@ -114,7 +120,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (production is Hearth) {
 				// The firekeeper's effect, as the hearth's worker slot shows it on hover.
 				string effect = FirekeeperEffect(production);
-				if (effect != null) parts.Add(effect);
+				if (!string.IsNullOrEmpty(effect)) parts.Add(effect);
 			} else {
 				parts.AddRange(Specialties(production));
 			}
@@ -217,8 +223,8 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		// The hearth's worker effect: the characteristic of the first villager at the hearth for
-		// the hearth's active tags, named and described as BuildingWorkerSlot.GetCharacteristicTexts
-		// does in the slot's tooltip.
+		// the hearth's active tags, named as BuildingWorkerSlot.GetCharacteristicTexts does in the
+		// slot's tooltip.
 		private static string FirekeeperEffect(ProductionBuilding hearth) {
 			foreach (int id in hearth.Workers) {
 				if (!(ActorOf(id) is Villager villager)) continue;
@@ -226,15 +232,10 @@ namespace ATSAccessibility.Map.Tools {
 					if (tag == null || !hearth.IsTagActive(tag)) continue;
 					var c = CharacteristicFor(villager.raceModel, tag);
 					if (c == null) continue;
-					string name, description;
-					if (c.globalEffect != null) { name = c.globalEffect.DisplayName; description = c.globalEffect.Description; }
-					else if (c.buildingPerk != null) { name = c.buildingPerk.DisplayName; description = c.buildingPerk.GetDescription(hearth); }
-					else if (c.effect != null) { name = c.effect.displayName.Text; description = c.effect.Description; }
-					else continue;
-					name = TextUtil.StripRichText(name);
-					description = TextUtil.StripRichText(description);
 					// The name alone: this is a summary, and the effect's text runs to sentences.
-					return string.IsNullOrEmpty(name) ? description : name;
+					if (c.globalEffect != null) return c.globalEffect.DisplayName;
+					if (c.buildingPerk != null) return c.buildingPerk.DisplayName;
+					if (c.effect != null) return c.effect.displayName.Text;
 				}
 				return null;
 			}
@@ -353,8 +354,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		private static void CycleCategory(int direction) {
 			_category = (Category)(((int)_category + direction + CategoryCount) % CategoryCount);
-			_visited = null;
-			_visitedName = null;
+			ForgetVisit();
 			string key;
 			switch (_category) {
 				case Category.Gathering: key = "maptools.workers.category.gathering"; break;
@@ -407,6 +407,12 @@ namespace ATSAccessibility.Map.Tools {
 
 		private static void CycleBuilding(int direction) {
 			if (!SettlementMap.Loaded) return;
+			// A visit in another settlement is no place to go on from here.
+			object settlement = Eremite.Controller.GameController.Instance;
+			if (!ReferenceEquals(settlement, _settlement)) {
+				_settlement = settlement;
+				ForgetVisit();
+			}
 			var list = Workplaces();
 			if (list.Count == 0) {
 				MapToolsRegistration.Say(Loc.T(NoneKey()));

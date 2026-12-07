@@ -34,14 +34,11 @@ namespace ATSAccessibility.Screens.WorldMap {
 		}
 
 		// One readout on two keys: the plain letter on the map, and Alt with it everywhere on the
-		// world map. The second is Global, because the map's own keys are off while anything
-		// covers the map (the pattern of the settlement's Alt+Space); it stands down with focus
-		// mode off and off the world map.
+		// world map, where the map's own keys are off.
 		private static void Readout(string name, string labelKey, string anywhereLabelKey, Key letter, Func<IEnumerable<string>> read) {
 			HexMap.Keys.Register("worldmap.readout." + name, labelKey, () => Say(read())).AddBinding(letter);
-			InputManager.Register("worldmap.readout." + name + "Anywhere", anywhereLabelKey, InputCategory.Global, () => {
-				if (FocusMode.Active && HexMap.Loaded) Say(read());
-			}).AddBinding(letter, alt: true);
+			InputManager.Register("worldmap.readout." + name + "Anywhere", anywhereLabelKey, InputCategory.WorldMapAnywhere,
+				() => Say(read())).AddBinding(letter, alt: true);
 		}
 
 		// A readout answers its key, so its first line interrupts; further lines queue behind it.

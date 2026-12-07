@@ -160,10 +160,6 @@ namespace ATSAccessibility.Map.Scanner {
 			}
 		}
 
-		/// <summary>The cursor's tile, the place "nearest" is measured from for things that cover
-		/// several tiles.</summary>
-		public static Vector2Int CursorField => SettlementMap.Cursor.Position;
-
 		/// <summary>The member of a group of tiles nearest to a tile, by cursor steps.</summary>
 		public static Vector2Int Nearest(List<Vector2Int> fields, Vector2Int to) {
 			var best = fields[0];
@@ -177,5 +173,9 @@ namespace ATSAccessibility.Map.Scanner {
 			}
 			return best;
 		}
+
+		/// <summary>The same, as a group's <see cref="ScanEntry.NearestTo"/>.</summary>
+		public static System.Func<ScanPos, ScanPos> NearestOf(List<Vector2Int> fields)
+			=> to => Pos(Nearest(fields, Field(to)));
 	}
 }

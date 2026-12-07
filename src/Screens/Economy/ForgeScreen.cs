@@ -34,7 +34,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		protected override void Build(GraphBuilder b, PerkCrafterPopup popup) {
 			b.BeginStop("parts");
-			b.Dialogue(popup.content.Find("Dialogue With Title"), popup);
+			b.Dialogue(popup, "Dialogue With Title");
 			if (!Active(popup)) {
 				Forged(b, popup);
 				b.Close(popup.hideButton);

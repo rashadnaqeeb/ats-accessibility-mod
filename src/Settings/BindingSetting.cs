@@ -20,8 +20,8 @@ namespace ATSAccessibility.Settings
 
         public InputAction Action => _action;
 
-        // The default combos, captured at construction — BuildSettings runs after registration but
-        // BEFORE the saved config loads, so this snapshot is the registration-time default set.
+        // The default combos, captured at construction: CoreSettings.RegisterBindings runs after every
+        // action is registered and before the saved settings load.
         private readonly List<(string type, string data)> _defaults;
 
         /// <summary>Fresh copies of the registration-time bindings, in order.</summary>

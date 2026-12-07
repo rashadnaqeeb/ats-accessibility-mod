@@ -115,10 +115,5 @@
 	"map.hex.refused": "Unavailable",
 	"map.hex.refused.final_played": "Seal already attempted",
 	"map.hex.refused.fragments": "Need {need} seal fragments, have {have}",
-	"map.hex.refused.storm": "Blightstorm approaching",
-
-	"_placeholder": "Placeholders that prove the seams. They go when the settlement threads register the real HUD stops and placement.",
-	"map.placeholder.hud": "Placeholder",
-	"map.placeholder.hud.text": "The HUD stops go here",
-	"map.placeholder.hud.place": "Test placement"
+	"map.hex.refused.storm": "Blightstorm approaching"
 }

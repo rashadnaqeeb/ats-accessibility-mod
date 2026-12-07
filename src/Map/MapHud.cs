@@ -6,8 +6,8 @@ namespace ATSAccessibility.Map {
 	/// <summary>
 	/// The Tab stops of a map screen's HUD. The map has the keyboard by default; Tab enters the first
 	/// stop, Tab past the last one or Escape returns to the map (the navigator and the map screen do
-	/// that part). A thread that owns a stop registers it here once, at load, and declares its
-	/// controls fresh from the live game on every render, like any screen's Build.
+	/// that part). A stop is registered here once, at load, and declares its controls fresh from
+	/// the live game on every render, like any screen's Build.
 	///
 	/// A stop that declares no controls this render is simply absent, so "Waiting for you" can
 	/// vanish while it is empty.
@@ -24,9 +24,6 @@ namespace ATSAccessibility.Map {
 		private const float RetryAfter = 2f;
 
 		private readonly List<Stop> _stops = new List<Stop>();
-
-		/// <summary>How many stops are registered.</summary>
-		public int Count => _stops.Count;
 
 		/// <summary>Register a stop. <paramref name="key"/> names the Tab stop (it keys the remembered
 		/// position, so keep it stable). Stops are built in ascending <paramref name="order"/>; equal

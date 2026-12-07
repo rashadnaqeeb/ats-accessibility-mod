@@ -20,8 +20,8 @@ namespace ATSAccessibility.Screens.Buildings {
 	/// Layouts run from the base class down on every render: the layout for <c>BuildingPanel</c>
 	/// first (status, construction, workers, upgrades, effects), then
 	/// <c>ProductionBuildingPanel</c>'s (tabs, statistics), then the panel's own. So a layout only
-	/// adds what its class adds, and may <see cref="SectionList.Remove"/> or
-	/// <see cref="SectionList.Replace"/> what a base class declared.
+	/// adds what its class adds, and may <see cref="SectionList.Remove"/> what a base class
+	/// declared, or replace it by adding the same key.
 	///
 	/// A layout keeps nothing: it gets the live panel and declares closures that read it. A section
 	/// that declares no node this render is absent from the Tab order, so a layout lists every part
@@ -43,8 +43,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			public const int Statistics = 1100;
 		}
 
-		/// <summary>The keys of the shared sections, for <see cref="SectionList.Remove"/> and
-		/// <see cref="SectionList.Replace"/>.</summary>
+		/// <summary>The keys of the shared sections, for <see cref="SectionList.Add"/> and
+		/// <see cref="SectionList.Remove"/>.</summary>
 		public const string Status = "status";
 		public const string Construction = "construction";
 		public const string Workers = "workers";
@@ -78,6 +78,12 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void For<TPanel>(Action<SectionList, TPanel> layout) where TPanel : BuildingPanel {
 			if (layout == null) throw new ArgumentNullException(nameof(layout));
 			_layouts.Add(new Layout { Panel = typeof(TPanel), Run = (sections, panel) => layout(sections, (TPanel)panel) });
+		}
+
+		/// <summary>Forget every layout, on module unload: a second load registers them again.</summary>
+		internal static void Reset() {
+			_layouts.Clear();
+			_broken.Clear();
 		}
 
 		/// <summary>Declare the sections of a live panel into the builder.</summary>
@@ -148,22 +154,11 @@ namespace ATSAccessibility.Screens.Buildings {
 			return this;
 		}
 
-		/// <summary>Give an existing section other content, keeping its place and name.</summary>
-		public SectionList Replace(string key, Action<GraphBuilder> build) {
-			var section = Find(key);
-			if (section == null) throw new InvalidOperationException("no section '" + key + "' to replace");
-			section.Build = build ?? throw new ArgumentNullException(nameof(build));
-			return this;
-		}
-
 		/// <summary>Drop a section a base class declared. Unknown keys are ignored.</summary>
 		public SectionList Remove(string key) {
 			_sections.RemoveAll(s => s.Key == key);
 			return this;
 		}
-
-		/// <summary>Whether a section with this key has been declared.</summary>
-		public bool Has(string key) => Find(key) != null;
 
 		// The header text the game shows on one of its sub-panels. The prefabs keep it as a child
 		// object named "Header" with no field pointing at it, so it is found by that name.

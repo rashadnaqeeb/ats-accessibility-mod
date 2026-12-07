@@ -32,7 +32,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		protected override void Build(GraphBuilder b, BlackMarketPopup popup) {
 			b.BeginStop("offers");
-			b.Dialogue(popup.content.Find("Dialogue With Title"), popup);
+			b.Dialogue(popup, "Dialogue With Title");
 			bool first = true;
 			for (int i = 0; i < popup.slots.Count; i++) {
 				var slot = popup.slots[i];

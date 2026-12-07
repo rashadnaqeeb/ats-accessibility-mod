@@ -265,8 +265,15 @@ namespace ATSAccessibility.Screens.Settlement {
 				b.PushContext(Loc.T("settlement.status.alerts"), Loc.T("common.role.list"));
 				open = true;
 			}
-			b.AddItem(HudViews.Shown("settlement:status:alert", shown), ControlNodes.Button(slot.button, () => slot.contentText.text)
-				.WithDetails(Details.OfText(() => slot.GetDescription())));
+			var node = ControlNodes.Button(slot.button, () => slot.contentText.text).WithDetails(Details.OfText(() => slot.GetDescription()));
+			// The game ignores the right click on an alert that has to stay: say so.
+			Action dismiss = node.OnSecondary;
+			if (dismiss != null)
+				node.OnSecondary = () => {
+					if (slot.CanBeDismissed()) dismiss();
+					else ControlNodes.Refuse();
+				};
+			b.AddItem(HudViews.Shown("settlement:status:alert", shown), node);
 		}
 
 		// ---- forest mysteries ----

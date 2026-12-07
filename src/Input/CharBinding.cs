@@ -15,7 +15,6 @@ namespace ATSAccessibility.Input {
 		// Takes the character, so a menu does not also search for it.
 		public override bool JustPressed() => TypedText.Consume(Character);
 		public override bool Held() => false;
-		public override bool Released() => false;
 
 		public override string DisplayName => Character == '?' ? Loc.T("common.key.QuestionMark") : Character.ToString();
 

@@ -15,10 +15,6 @@ namespace ATSAccessibility.Screens {
 		private static List<Screen> _stack = new List<Screen>();
 		private static Screen _focused; // the deepest screen the navigator is currently attached to
 
-		/// <summary>The screen focus just moved AWAY from (set before the new screen's OnFocus), so a
-		/// screen can react to what it's returning from.</summary>
-		public static Screen PreviousFocused { get; private set; }
-
 		/// <summary>True while focus is coming back to a screen from a child it opened (a dropdown's
 		/// list, the details reader): the player never left the screen, so its name is not repeated.</summary>
 		public static bool ReturningFromChild { get; private set; }
@@ -257,7 +253,6 @@ namespace ATSAccessibility.Screens {
 			if (ReferenceEquals(cur, _focused)) return;
 			var prev = _focused;
 			if (prev != null) Safe(() => prev.OnUnfocus(), prev, "OnUnfocus");
-			PreviousFocused = prev;
 			ReturningFromChild = false;
 			for (var s = prev; s != null && cur != null; s = s.OpenedFrom)
 				if (ReferenceEquals(s.OpenedFrom, cur)) { ReturningFromChild = true; break; }
@@ -307,7 +302,6 @@ namespace ATSAccessibility.Screens {
 			_windows = new List<Screen>();
 			_registered.Clear();
 			_focused = null;
-			PreviousFocused = null;
 			ReturningFromChild = false;
 			Regained = false;
 			_arrivalFrame = -1;

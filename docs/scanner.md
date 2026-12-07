@@ -15,6 +15,8 @@ Each landing says the name, the distance and direction from the cursor, and whic
 
 The scanner does not move the cursor unless asked. It looks at the game again on every key, and checks that a thing is still there each time it lands on one.
 
+When the thing the scanner was on is gone (a tree was cut, a site was finished), Home and End say "no longer there", and the next step goes on from the place it had in the list.
+
 Two things to know about the order:
 
 - Changing category or subcategory sorts the list from where the cursor is. Stepping through items and instances keeps that order, even if the cursor has moved since, so the scanner never jumps off the thing it is on. The direction spoken is always from the cursor as it is now. To sort again from the cursor, change category or subcategory.
@@ -30,7 +32,7 @@ Two things to know about the order:
 - Backspace: put the cursor back where it was before the jump. With the cursor following the scanner (the auto-move setting), that is where the cursor was before the walk began.
 - End: distance and direction from the cursor to the entry.
 - Alt+I: details of the entry, without moving the cursor.
-- Ctrl+F: search. Type a name, Enter. The matches become a category "Search results", whose subcategories are the categories the matches came from. Changing category leaves the search.
+- Ctrl+F: search. Type a name, Enter. The matches become a category "Search results", whose subcategories are the categories the matches came from. Changing category leaves the search. Enter with nothing typed cancels.
 
 ### Distance and direction
 
@@ -42,10 +44,10 @@ Two things to know about the order:
 
 - Buildings: every finished building. Subcategories are the game's own build menu categories. A road or a field is one item with many instances.
 - Construction Sites.
-- Needs Attention: buildings that show a problem icon. Subcategories: no workers, idle, paused, no fuel, missing goods, no builders, no hearth in range, no farm fields, low rainwater, blight. An entry is the building and its problem, in the words of the icon's own tooltip where it has one ("Stonecutters' Camp, No gathering nodes").
+- Needs Attention: buildings that show a problem icon. Subcategories: no workers, idle, paused, no fuel, missing goods, no builders, no hearth in range, no farm fields, low rainwater, blight. Not listed: the icon of a glade event nobody has started, and the poro's icons. An entry is the building and its problem, in the words of the icon's own tooltip where it has one ("Stonecutters' Camp, No gathering nodes").
 - Villagers: subcategories are the species; items are species and profession. A villager is where it stands at that moment.
 - Resources: trees and plants, small deposits, large deposits, ore and springs, fertile soil. Fertile soil is listed as patches with their size, not tile by tile.
-- Glades: the glades still under fog, by danger (small, dangerous, forbidden), and what effects reveal or point at inside them. A glade's name is followed by its contents (with glade information) and by how many trees deep it lies. Further subcategories: the markers effects reveal, relics the game highlights, reward chases, and on a sealed forest the glades the guideposts point at. No building or resource under fog is ever listed.
+- Glades: the glades still under fog, by danger (small, dangerous, forbidden), and what effects reveal or point at inside them. A glade's name is followed by its contents (with glade information) and by how many trees deep it lies. Further subcategories: the markers effects reveal, relics the game highlights, reward chases, and on a sealed forest, until the seal is found, the glades the guideposts point at. No building or resource under fog is ever listed.
 - Glade Events and Ruins: by the game's own kinds.
 
 ### World map categories
@@ -79,7 +81,7 @@ All off by default. Under "Scanner" in the mod settings:
 
 "Long compass directions" ("3 east" in place of "3e") is a map setting and applies here too.
 
-## For other threads
+## For the code
 
 ### The parts
 
@@ -94,31 +96,30 @@ All off by default. Under "Scanner" in the mod settings:
 A backend is a class that finds one kind of thing.
 
 1. Implement `IScanBackend`:
-   - `Scan()` returns a fresh `ScanEntry` for each thing, read from the live game. It runs on every scanner key, so keep it cheap and keep nothing between calls.
+   - `Scan()` returns a fresh `ScanEntry` for each thing, read from the live game. It runs on every scanner key, so keep it cheap and keep nothing between calls. A string put together with `Loc.T` and values is not cheap: when many things share one, make it once per scan.
    - `Validate(entry, cursor)` says whether the thing is still there. It may update `entry.Position` (a villager has walked on).
    - `FormatName(entry)` is the name as spoken now.
 2. Fill each entry:
    - `Position`: `SettlementScan.Pos(field)` or `WorldScanner.Pos(cube)`.
+   - `NearestTo`, for a thing that covers several tiles (a glade): `SettlementScan.NearestOf(tiles)`. The list is sorted by it, so the order holds while the cursor moves. `Validate` then puts the entry on the tile nearest the cursor.
    - `Category` and `Subcategory`: keys of the map's taxonomy. `ScanTaxonomy.All` for a thing in no named subcategory.
    - `ItemName`: the spoken name, in the player's language. Text from the game is passed through. Same name, same item.
    - `Key`: the same string for the same thing on every scan, different for different things. It is how the scanner stays on a thing while the list changes.
    - `Data`: your own handle, such as the game object.
-   - Optional: `ItemKey` to group by something other than the name, `InstanceName` for a thing's own name inside a group, `SortKey`.
-3. Register it at load, from your area's `RegisterScreens`: `Scanners.Settlement.AddBackend(new MyBackend());`
+3. Add it to `CreateBackends` of `SettlementScanner` or `WorldScanner`.
 4. Skip what the player cannot see. On the settlement that is every tile in `SettlementScan.Fog`.
 5. Details: Alt+I opens the details of the entry's tile or hex. If the thing is not what stands there, implement `IScanDetails` on the backend and open `Details.Open(thing)` yourself.
 
 ### Add a category
 
-1. At load, from `RegisterScreens`:
-   `Scanners.Settlement.AddCategory(new ScanCategoryDef("rainpunk", ScanLabel.Key("rainpunk.scanner")).Sub("running", ScanLabel.Key("rainpunk.scanner.running")));`
-2. A label is `ScanLabel.Key` (a key of your string table) or `ScanLabel.Live` (text the game supplies, read when spoken).
-3. If the definition needs the game's data, pass a function: `AddCategory(() => ...)`. It runs on first use. That may be in the mod menu with no map loaded (the custom category editor), so read only what exists everywhere, such as `MB.Settings`.
-4. Added categories come after the built-in ones. Category and subcategory keys are saved in the players' custom categories: do not rename them.
+1. Add a `ScanCategoryDef` in `BuildTaxonomy` of `SettlementScanner` or `WorldScanner`, with a `.Sub(key, label)` for each subcategory. The order there is the spoken order.
+2. A label is `ScanLabel.Key` (a key of the string table) or `ScanLabel.Live` (text the game supplies, read when spoken).
+3. `BuildTaxonomy` also runs in the mod menu with no map loaded (the custom category editor), so read only what exists everywhere, such as `MB.Settings`.
+4. Category and subcategory keys are saved in the players' custom categories: do not rename them.
 
 ### Jump the cursor from another tool
 
-`Scanners.Settlement.JumpCursor(SettlementScan.Pos(tile))` moves the cursor, reads the tile, and remembers where the cursor was, so the scanner's Backspace brings it back. Bookmarks should use it.
+`Scanners.Settlement.JumpCursor(SettlementScan.Pos(tile))` moves the cursor, reads the tile, and remembers where the cursor was, so the scanner's Backspace brings it back. Bookmarks and the event jump use it.
 
 ### Rules
 

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using ATSAccessibility.Screens.WorldMap;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -26,13 +27,9 @@ namespace ATSAccessibility.Screens.Meta {
 	/// meta reward, and the preview panel both upgrade popups show beside their upgrades.
 	/// </summary>
 	internal static class MetaParts {
-		/// <summary>"10 Food Stockpiles": a currency slot with its amount.</summary>
-		public static string Currency(MetaCurrencySlot slot)
-			=> GameData.Amount(slot.currency.amount, MB.Settings.GetMetaCurrency(slot.currency.name).DisplayName);
-
 		/// <summary>The currencies of the shown slots, as a spoken list.</summary>
 		public static string Currencies(IEnumerable<MetaCurrencySlot> slots)
-			=> Spoken.Join(slots.Where(GraphBuilderControls.Shown).Select(Currency));
+			=> Spoken.Join(slots.Where(GraphBuilderControls.Shown).Select(slot => WorldParts.Currency(slot.currency)));
 
 		/// <summary>The strip the game puts on top of the citadel's popups and of the daily and
 		/// training expeditions (the content's "World Map Top Menu" child, no field holds it): the

@@ -46,25 +46,6 @@ namespace ATSAccessibility.Map {
 			return point < 0 ? "" : StepText(Distance(from, to), HexMath.Compass[point]);
 		}
 
-		/// <summary>The bearing on the screen in radians counter-clockwise from east, in [0, 2 pi).
-		/// Null for the same hex.</summary>
-		public static float? BearingAngle(Vector3Int from, Vector3Int to) {
-			double? angle = HexMath.BearingAngle(to.x - from.x, to.z - from.z);
-			return angle == null ? (float?)null : (float)angle.Value;
-		}
-
-		/// <summary>The centres of the four quarter-circle arcs of a directional scan. Pair with a
-		/// half width of <see cref="QuarterArc"/> to tile the circle.</summary>
-		public const float ArcEast = (float)HexMath.ArcEast, ArcNorth = (float)HexMath.ArcNorth,
-			ArcWest = (float)HexMath.ArcWest, ArcSouth = (float)HexMath.ArcSouth;
-
-		public const float QuarterArc = Mathf.PI / 4;
-
-		/// <summary>Whether a hex lies within <paramref name="halfWidth"/> of a bearing. The same hex
-		/// is always inside.</summary>
-		public static bool BearingInArc(Vector3Int from, Vector3Int to, float centre, float halfWidth)
-			=> HexMath.BearingInArc(to.x - from.x, to.z - from.z, centre, halfWidth);
-
 		/// <summary>The raw displacement in columns (x, to the right) and rows (y, up), with the
 		/// half-row shift of every other column applied. For a beep's pan and pitch.</summary>
 		public static Vector2 Displacement(Vector3Int from, Vector3Int to) {
@@ -78,21 +59,6 @@ namespace ATSAccessibility.Map {
 			HexMath.Coordinates(position.x, position.z, out double column, out double row);
 			return Loc.T("map.cursor.coordinates", new { x = Number(column), y = Number(row) });
 		}
-
-		/// <summary>A tie-break among hexes at the same distance from a centre: lower first, in the
-		/// order directions are spoken. 0 for the centre itself.</summary>
-		public static int Rank(Vector3Int centre, Vector3Int target) => HexMath.Rank(target.x - centre.x, target.z - centre.z);
-
-		/// <summary>Every cube position within <paramref name="radius"/> steps of a centre, the
-		/// centre included. Positions off the map are included too: test with
-		/// <see cref="HexInfo.At"/>.</summary>
-		public static IEnumerable<Vector3Int> Within(Vector3Int centre, int radius) {
-			foreach (var step in HexMath.Within(radius))
-				yield return new Vector3Int(centre.x + step.X, centre.y + step.Y, centre.z + step.Z);
-		}
-
-		/// <summary>The name of one of the six steps, short or long by the player's setting.</summary>
-		public static string DirectionName(int direction) => DirectionText(HexMath.Steps[direction].Id);
 
 		/// <summary>The name of a direction by its id ("n", "ne", "e", ...), short or long by the
 		/// player's setting.</summary>

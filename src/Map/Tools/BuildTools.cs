@@ -208,8 +208,8 @@ namespace ATSAccessibility.Map.Tools {
 			}
 		}
 
-		/// <summary>Turn a building a quarter, with the game's sound. Clockwise is the old mod's
-		/// R; the game's own key turns the other way unless its "reverse rotation" option is on.</summary>
+		/// <summary>Turn a building a quarter, with the game's sound. The mod's R is
+		/// clockwise; the game's own key turns the other way unless its "reverse rotation" option is on.</summary>
 		public static void RotateOnce(Building building, bool clockwise) {
 			building.Rotate((building.Rotation + (clockwise ? 3 : 1)) % 4);
 			Eremite.MB.SoundsManager.PlaySoundEffect(Eremite.MB.Sounds.BuildingRotated);

@@ -7,20 +7,18 @@ namespace ATSAccessibility.Settings
 {
     /// <summary>
     /// A pick-one-of-N override that inherits until explicitly set — the choice counterpart of
-    /// <see cref="NullableIntSetting"/>/<see cref="NullableBoolSetting"/>, replacing the old pattern of a
-    /// magic "inherit" sentinel Choice inside the option list with externally-wired display resolution.
+    /// <see cref="NullableIntSetting"/>/<see cref="NullableBoolSetting"/>.
     /// Stores a nullable id: null = inheriting; the setting OWNS its resolution
     /// (<see cref="ResolveInherited"/> returns the effective id it falls back to, such as the default
     /// speech config's same setting). The menu offers
     /// <see cref="InheritOption"/> as the chooser's leading option (picking it calls <see cref="Reset"/>),
     /// and Backspace resets too, exactly like the nullable sliders/toggles.
     ///
-    /// Persistence keeps the OLD on-disk format: inheriting saves as the literal string "inherit", so
-    /// existing settings.json files load unchanged.
+    /// Inheriting saves as the string "inherit".
     /// </summary>
     public sealed class NullableChoiceSetting : Setting, INullableSetting
     {
-        private const string InheritToken = "inherit"; // the legacy sentinel, kept as the disk format
+        private const string InheritToken = "inherit"; // what inheriting saves as
 
         private readonly IReadOnlyList<Choice> _choices;
         private readonly Func<IReadOnlyList<Choice>> _choicesProvider;
@@ -113,7 +111,7 @@ namespace ATSAccessibility.Settings
             else SetExplicit(DefaultId);
         }
 
-        public override object BoxedValue => LocalValue ?? InheritToken; // legacy disk format
+        public override object BoxedValue => LocalValue ?? InheritToken;
         public override bool IsDefault => LocalValue == DefaultId;
 
         public override void LoadValue(object value)

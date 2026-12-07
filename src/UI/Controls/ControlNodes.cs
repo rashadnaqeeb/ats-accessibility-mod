@@ -86,7 +86,6 @@ namespace ATSAccessibility.UI.Controls {
 
 		private static bool Refused => _refusedFrame == Time.frameCount;
 
-		// A state line that stays silent on the frame of a refusal.
 		// Read a text before a press, contained: a throw here must not stop the click being sent.
 		private static string Safely(Func<string> text) {
 			if (text == null) return null;

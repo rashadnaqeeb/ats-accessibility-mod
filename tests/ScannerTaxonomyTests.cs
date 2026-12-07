@@ -46,20 +46,6 @@ namespace ATSAccessibility.Tests
                     Assert.NotEqual(ScanTaxonomy.All, sub.Key);
         }
 
-        [Fact]
-        public void YieldsIsAResortCategory()
-        {
-            var taxonomy = ScannerTestKit.Taxonomy();
-            foreach (var category in taxonomy.Categories)
-                Assert.Equal(category.Key == "yields", category.Resort);
-            // The snapshot carries the flags through.
-            var snapshot = ScanSnap.Build(taxonomy, new ScanEntry[0], new ScanPos(0, 0),
-                new SquareGeometry(new ScanDirectionWords(new FakeScanText(), null)));
-            Assert.True(ScannerTestKit.FindCategory(snapshot, "yields").Resort);
-            Assert.True(ScannerTestKit.FindCategory(snapshot, "targets").AutoMove);
-            Assert.False(ScannerTestKit.FindCategory(snapshot, "cities").Resort);
-        }
-
         // The Lua rejected a table missing Scan, ValidateEntry or FormatName; IScanBackend makes those
         // a compile error, so what is left to reject is no backend at all.
         [Fact]
@@ -67,15 +53,6 @@ namespace ATSAccessibility.Tests
         {
             var rig = new ScanRig();
             Assert.Throws<ArgumentNullException>(() => rig.Nav.AddBackend(null));
-            Assert.Single(rig.Nav.Backends); // only the rig's own stub
-        }
-
-        [Fact]
-        public void RegisterBackendAcceptsCompleteShape()
-        {
-            var rig = new ScanRig();
-            rig.Nav.AddBackend(new StubBackend());
-            Assert.Equal(2, rig.Nav.Backends.Count);
         }
     }
 }

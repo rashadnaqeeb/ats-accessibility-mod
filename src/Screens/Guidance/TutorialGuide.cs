@@ -277,7 +277,16 @@ namespace ATSAccessibility.Screens.Guidance {
 		// fraction of a tile before the cursor's hold brings it back.
 		private const float CameraNudge = 1f;
 
+		/// <summary>At module load, which can run again on this same assembly (a rolled back
+		/// reload): start with nothing spoken and no game objects held.</summary>
 		public static void Register() {
+			_spoken = _left = null;
+			_spokenBy = null;
+			_buttonSeen = _answered = false;
+			_answeredAt = _phaseAt = _popupAt = float.MinValue;
+			_answeredStep = _phase = TutorialPhase.None;
+			_steps = null;
+			_stepsScene = -1;
 			SettlementMap.Cursor.Moved += OnCursorMoved;
 		}
 	}

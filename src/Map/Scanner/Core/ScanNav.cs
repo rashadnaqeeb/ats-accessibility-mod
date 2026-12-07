@@ -13,11 +13,12 @@ namespace ATSAccessibility.Map.Scanner {
 	/// - Changing category or subcategory, and a search, measure and sort from where the cursor is
 	///   now, and land at the front of the new list.
 	/// - Every other key keeps the place distances were sorted from, and finds the thing the player
-	///   was on again by its key, so a rebuild never moves them off it.
+	///   was on again by its key, so a rebuild never moves them off it. When the thing is gone, the
+	///   place it had is kept (<see cref="Gap"/>): the next step goes on from there.
 	/// - A search result is frozen. Changing category leaves it and rebuilds from the cursor.
 	///
-	/// Index -1 for item or instance means "before the first": a fresh snapshot, or an item that
-	/// emptied out. The next step lands on the first (or last), not past it.
+	/// Index -1 for item or instance means "before the first". The next step lands on the first
+	/// (or last), not past it.
 	/// </summary>
 	public sealed class ScanNav {
 		private readonly ScanTaxonomy _taxonomy;
@@ -34,8 +35,23 @@ namespace ATSAccessibility.Map.Scanner {
 		private ScanPos? _preJump;
 		// Where the last auto-move put the cursor.
 		private ScanPos? _autoMovedTo;
-		// The category the player was in when a search began: leaving the search cycles from there.
-		private int _preSearchCategory = -1;
+		// The key of the category the player was in when a search began: leaving the search cycles
+		// from there.
+		private string _preSearchCategory;
+		// Set while the scanner is on nothing because the thing it was on is gone.
+		private Gap _gap;
+
+		/// <summary>The place in the list of a thing that is gone: its item, and its indexes.</summary>
+		private sealed class Gap {
+			public string ItemName;
+			public int Item;
+			public int Instance;
+
+			/// <summary>The index to step from, in a list that now has <paramref name="count"/>
+			/// elements, so that the step lands on the gap's neighbour in that direction.</summary>
+			public static int Beside(int index, int count, int direction)
+				=> Math.Min(index, count) - (direction > 0 ? 1 : 0);
+		}
 
 		public ScanNav(ScanTaxonomy taxonomy, IScanGeometry geometry, IScanHost host, IScanText text) {
 			_taxonomy = taxonomy ?? throw new ArgumentNullException(nameof(taxonomy));
@@ -53,8 +69,6 @@ namespace ATSAccessibility.Map.Scanner {
 			_backends.Add(backend);
 		}
 
-		public IReadOnlyList<IScanBackend> Backends => _backends;
-
 		// ---- state, for the host and the tests ----
 
 		public ScanSnapshot Snapshot => _snapshot;
@@ -63,22 +77,10 @@ namespace ATSAccessibility.Map.Scanner {
 		public int ItemIndex => _item;
 		public int InstanceIndex => _instance;
 		public ScanPos? PreJump => _preJump;
-		public int PreSearchCategory => _preSearchCategory;
+		public string PreSearchCategory => _preSearchCategory;
 
 		/// <summary>The entry the scanner is on, or null. Not validated: it is what was last spoken.</summary>
 		public ScanEntry CurrentEntry => CurrentInstance()?.Entry;
-
-		/// <summary>Forget everything: a new map, or a test starting over.</summary>
-		public void Reset() {
-			_category = 0;
-			_sub = 0;
-			_item = -1;
-			_instance = -1;
-			_snapshot = null;
-			_preJump = null;
-			_autoMovedTo = null;
-			_preSearchCategory = -1;
-		}
 
 		// ---- the current position ----
 
@@ -107,13 +109,6 @@ namespace ATSAccessibility.Map.Scanner {
 
 		private bool IsSearch => _snapshot != null && _snapshot.IsSearch;
 
-		// Whether landings move the cursor: the setting, or a category that forces it.
-		private bool AutoMoveActive() {
-			if (_host.AutoMove) return true;
-			var category = CurrentCategory();
-			return category != null && category.AutoMove;
-		}
-
 		// The player's own categories come first, so adding or removing one renumbers the rest.
 		// A category is therefore found again by its key, never trusted by its old index.
 		private int CategoryIndexByKey(string key) {
@@ -136,6 +131,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		// The front of the current subcategory.
 		private void LandOnCurrentSub() {
+			_gap = null;
 			var sub = CurrentSub();
 			if (sub != null && sub.Items.Count > 0) {
 				_item = 0;
@@ -176,31 +172,30 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		// Rebuild and stay on the thing the player was on. The place distances are sorted from is
-		// kept, so they do not drift with a cursor that auto-move has put on the entry itself. True
-		// when the thing was found again.
+		// kept, so they do not drift with a cursor that auto-move has put on the entry itself. A thing
+		// that is gone leaves a gap.
 		//
 		// On the very first build the scanner skips forward to the first category that has anything:
 		// the first one may well be empty. Later an emptied category stays put and says "empty".
-		private bool RebuildAndLocate() {
-			if (IsSearch) return false;
+		private void RebuildAndLocate() {
+			if (IsSearch) return;
 			bool first = _snapshot == null;
-			string key = null, hintKey = null;
-			int hintSub = -1;
+			string category = CurrentCategory()?.Key;
+			string itemName = CurrentItem()?.Name;
 			var instance = CurrentInstance();
-			if (instance != null) {
-				key = instance.Key;
-				hintSub = _sub;
-				hintKey = CurrentCategory()?.Key;
-			}
 			Rebuild(first ? CursorOrDefault() : _snapshot.Origin);
-			if (key != null && ScanSnap.Locate(_snapshot, key, CategoryIndexByKey(hintKey), hintSub,
-					out int c, out int s, out int i, out int n)) {
-				_category = c;
-				_sub = s;
-				_item = i;
-				_instance = n;
-				return true;
+			if (instance != null) {
+				if (ScanSnap.Locate(_snapshot, instance.Key, CategoryIndexByKey(category), _sub,
+						out int c, out int s, out int i, out int n)) {
+					_category = c;
+					_sub = s;
+					_item = i;
+					_instance = n;
+					return;
+				}
+				_gap = new Gap { ItemName = itemName, Item = _item, Instance = _instance };
 			}
+			ReanchorCategory(category);
 			_item = -1;
 			_instance = -1;
 			if (first) {
@@ -218,17 +213,17 @@ namespace ATSAccessibility.Map.Scanner {
 					}
 				}
 			}
-			return false;
 		}
 
-		// Rebuild from where the cursor is now. Item and instance are left "before the first"; the
-		// caller decides where to land.
+		// Rebuild from where the cursor is now, leaving a search for the category it began in. Item
+		// and instance are left "before the first"; the caller decides where to land.
 		private void RebuildFromCursor() {
-			string previous = CurrentCategory()?.Key;
+			string previous = IsSearch ? _preSearchCategory : CurrentCategory()?.Key;
 			Rebuild(CursorOrDefault());
 			ReanchorCategory(previous);
 			_item = -1;
 			_instance = -1;
+			_gap = null;
 		}
 
 		// Ask the backend whether the current instance is still there. If not, drop it and land on
@@ -274,7 +269,7 @@ namespace ATSAccessibility.Map.Scanner {
 		// after every step, so the snapshot's origin is used: it is what the list is sorted from.
 		// Without, the live cursor: walking towards an entry counts the distance down.
 		private ScanPos ReadoutOrigin() {
-			if (AutoMoveActive()) return _snapshot.Origin;
+			if (_host.AutoMove) return _snapshot.Origin;
 			return _host.Cursor ?? _snapshot.Origin;
 		}
 
@@ -283,17 +278,13 @@ namespace ATSAccessibility.Map.Scanner {
 
 		// "name. direction. [coordinates.] n of m". The count is kept although menus do not speak
 		// one: "Woodcutters' Camp, 1 of 3" says there are three and this is the nearest.
-		private string FormatInstance(SnapInstance instance, int index, int count, string groupName) {
+		private string FormatInstance(SnapInstance instance, int index, int count) {
 			var origin = ReadoutOrigin();
 			string direction = origin == instance.Position
 				? _text.Text("scanner.here")
 				: DirectionFor(origin, instance.Position);
 			string position = _text.Text("scanner.count", new { index, total = count });
 			string name = NameOf(instance.Entry);
-			// An item that groups differently named things (its entries carry a name of their own)
-			// leads with the item's name on landing. A live name that merely says more than the
-			// item's does not: "Small glade. Small glade, 2 trees deep" would say it twice.
-			if (groupName != null && instance.Entry.InstanceName != null && groupName != name) name = groupName + ". " + name;
 			if (_host.Coordinates) {
 				string coordinates = _geometry.CoordinateString(instance.Position);
 				if (!string.IsNullOrEmpty(coordinates))
@@ -309,27 +300,28 @@ namespace ATSAccessibility.Map.Scanner {
 			} catch (Exception e) {
 				_host.Error("backend '" + entry.Backend?.Name + "' FormatName failed: " + e);
 			}
-			return entry.InstanceName ?? entry.ItemName ?? "";
+			return entry.ItemName ?? "";
 		}
 
 		private string Empty() => _text.Text("scanner.empty");
 
-		// withGroupName: a landing that changed the item leads with the item's name when it groups
-		// differently named things. A step between instances of one item does not.
-		private string AnnounceCurrent(bool withGroupName) {
+		/// <summary>The line for a key that needs an entry while the scanner is on none.</summary>
+		public string NoEntry() => _gap != null ? _text.Text("scanner.gone") : Empty();
+
+		private string AnnounceCurrent() {
 			var item = CurrentItem();
 			var instance = CurrentInstance();
 			if (item == null || instance == null) return Empty();
 			_host.Beep(ReadoutOrigin(), instance.Position);
-			return FormatInstance(instance, _instance + 1, item.Instances.Count, withGroupName ? item.Name : null);
+			return FormatInstance(instance, _instance + 1, item.Instances.Count);
 		}
 
-		private string AnnounceWithLabel(ScanLabel label) => label.Resolve(_text) + ". " + AnnounceCurrent(true);
+		private string AnnounceWithLabel(ScanLabel label) => label.Resolve(_text) + ". " + AnnounceCurrent();
 
 		// Auto-move: put the cursor on the current instance, silently. The step's own line already
 		// says what and where.
 		private void AutoMoveIfEnabled() {
-			if (!AutoMoveActive()) return;
+			if (!_host.AutoMove) return;
 			var instance = CurrentInstance();
 			if (instance == null) return;
 			var cursor = _host.Cursor;
@@ -373,20 +365,13 @@ namespace ATSAccessibility.Map.Scanner {
 			return -1;
 		}
 
-		private void LeaveSearch() {
-			if (!IsSearch) return;
-			_category = _preSearchCategory >= 0 ? _preSearchCategory : 0;
-			_snapshot = null;
-		}
-
 		/// <summary>Next or previous category that has anything. Measures from the cursor, lands at
 		/// the front of the category's "all". From a search result this leaves the search.</summary>
 		public string CycleCategory(int direction) {
 			// The very first scanner key on a map: forward lands on the first category, not the
 			// second. (The Civ V mod steps from the first, and so never says it until the cycle
 			// comes round.)
-			bool first = _snapshot == null && _preSearchCategory < 0 && _category == 0;
-			LeaveSearch();
+			bool first = _snapshot == null;
 			RebuildFromCursor();
 			int from = first && direction > 0 ? -1 : _category;
 			int index = NextMatching(_snapshot.Categories, from, direction, CategoryHasItems);
@@ -423,23 +408,33 @@ namespace ATSAccessibility.Map.Scanner {
 			RebuildAndLocate();
 			var sub = CurrentSub();
 			if (sub == null || sub.Items.Count == 0) return Empty();
+			if (_gap != null) {
+				_item = sub.Items.FindIndex(i => i.Name == _gap.ItemName);
+				if (_item < 0) _item = Gap.Beside(_gap.Item, sub.Items.Count, direction);
+				_gap = null;
+			}
 			_item = _item < 0 ? StepFromNone(direction, sub.Items.Count) : Wrap(_item, sub.Items.Count, direction);
 			var item = CurrentItem();
 			_instance = item != null && item.Instances.Count > 0 ? 0 : -1;
 			EnsureCurrentInstanceValid();
 			AutoMoveIfEnabled();
-			return AnnounceCurrent(true);
+			return AnnounceCurrent();
 		}
 
 		/// <summary>Next or previous instance of the item.</summary>
 		public string CycleInstance(int direction) {
 			RebuildAndLocate();
+			if (_gap != null) _item = CurrentSub()?.Items.FindIndex(i => i.Name == _gap.ItemName) ?? -1;
 			var item = CurrentItem();
-			if (item == null || item.Instances.Count == 0) return Empty();
+			if (item == null || item.Instances.Count == 0) return NoEntry();
+			if (_gap != null) {
+				_instance = Gap.Beside(_gap.Instance, item.Instances.Count, direction);
+				_gap = null;
+			}
 			_instance = _instance < 0 ? StepFromNone(direction, item.Instances.Count) : Wrap(_instance, item.Instances.Count, direction);
 			EnsureCurrentInstanceValid();
 			AutoMoveIfEnabled();
-			return AnnounceCurrent(false);
+			return AnnounceCurrent();
 		}
 
 		/// <summary>Home: put the cursor on the current entry and answer what the cursor reads there,
@@ -448,7 +443,7 @@ namespace ATSAccessibility.Map.Scanner {
 			RebuildAndLocate();
 			EnsureCurrentInstanceValid();
 			var instance = CurrentInstance();
-			if (instance == null) return Empty();
+			if (instance == null) return NoEntry();
 			return JumpCursorTo(instance.Position);
 		}
 
@@ -458,16 +453,13 @@ namespace ATSAccessibility.Map.Scanner {
 			RebuildAndLocate();
 			EnsureCurrentInstanceValid();
 			var instance = CurrentInstance();
-			if (instance == null) return Empty();
+			if (instance == null) return NoEntry();
 			var cursor = _host.Cursor;
 			if (cursor == null) return "";
 			if (cursor.Value == instance.Position) return _text.Text("scanner.here");
 			_host.Beep(cursor.Value, instance.Position);
 			return _geometry.DirectionString(cursor.Value, instance.Position);
 		}
-
-		/// <summary>Remember a place for Backspace. For other tools that jump the cursor (bookmarks).</summary>
-		public void MarkPreJump(ScanPos position) => _preJump = position;
 
 		/// <summary>Jump the cursor somewhere it can come back from with Backspace. "Here" when it
 		/// is there already, and the earlier return place is then kept.</summary>
@@ -494,22 +486,13 @@ namespace ATSAccessibility.Map.Scanner {
 			var snapshot = ScanSearch.Build(_taxonomy, Gather(), query, origin, _geometry, _host.Error);
 			if (snapshot == null) return _text.Text("scanner.search.no_match", new { query });
 			// A second search from inside a search keeps the first one's way back.
-			if (!IsSearch) _preSearchCategory = _category;
+			if (!IsSearch) _preSearchCategory = CurrentCategory()?.Key;
 			_snapshot = snapshot;
 			_category = 0;
 			SnapToCategoryFront();
 			EnsureCurrentInstanceValid();
 			AutoMoveIfEnabled();
 			return AnnounceWithLabel(CurrentCategory().Label);
-		}
-
-		/// <summary>Rebuild, drop what is gone and announce where the scanner is, without stepping.
-		/// For tests of the rebuild itself.</summary>
-		public string Refresh() {
-			RebuildAndLocate();
-			EnsureCurrentInstanceValid();
-			AutoMoveIfEnabled();
-			return AnnounceCurrent(true);
 		}
 	}
 }

@@ -4,8 +4,7 @@ using UnityEngine.InputSystem;
 namespace ATSAccessibility.Input {
 	/// <summary>
 	/// A keyboard combo polled through Unity's Input System (the game runs with the Input System
-	/// package only, so the legacy <c>UnityEngine.Input</c> class throws). Phase-agnostic: it reports
-	/// JustPressed/Held/Released so the dispatcher can route each phase.
+	/// package only, so the legacy <c>UnityEngine.Input</c> class throws).
 	/// </summary>
 	public class KeyboardBinding: InputBinding {
 		public Key Key { get; }
@@ -31,17 +30,12 @@ namespace ATSAccessibility.Input {
 
 		public override bool JustPressed() {
 			var kb = Keyboard.current;
-			return kb != null && Valid && ModifiersMatch(kb) && kb[Key].wasPressedThisFrame;
+			return kb != null && Valid && kb[Key].wasPressedThisFrame && ModifiersMatch(kb);
 		}
 
 		public override bool Held() {
 			var kb = Keyboard.current;
-			return kb != null && Valid && ModifiersMatch(kb) && kb[Key].isPressed;
-		}
-
-		public override bool Released() {
-			var kb = Keyboard.current;
-			return kb != null && Valid && ModifiersMatch(kb) && kb[Key].wasReleasedThisFrame;
+			return kb != null && Valid && kb[Key].isPressed && ModifiersMatch(kb);
 		}
 
 		/// <summary>The combo as spoken: localized modifier names, then the key's name in the player's
