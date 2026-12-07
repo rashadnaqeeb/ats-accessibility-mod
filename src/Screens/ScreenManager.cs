@@ -65,6 +65,12 @@ namespace ATSAccessibility.Screens {
 		/// instead of the mod holding the keyboard over something it cannot read.</summary>
 		public static Func<int> Floor;
 
+		private static int _arrivalFrame = -1;
+
+		/// <summary>A view screen's view has just appeared and the screen counts from next frame
+		/// (the game is still filling the view in). Called from that screen's IsActive.</summary>
+		internal static void NoteArrival() => _arrivalFrame = UnityEngine.Time.frameCount;
+
 		/// <summary>Add a screen to the poll. Call from an area's RegisterScreens. A screen that is only
 		/// ever pushed as a child (<see cref="Screen.PushChild"/>) is not registered.</summary>
 		public static void Register(Screen screen) {
@@ -80,15 +86,30 @@ namespace ATSAccessibility.Screens {
 		public static void Tick() {
 			Safe(UI.Controls.Press.Tick, null, "Press.Tick");         // a held button: fired, or let go
 			Safe(UI.Controls.TextEntry.Tick, null, "TextEntry.Tick"); // typing in a game text field
-			ApplyDiff(Resolve()); // poll the outer (game-driven) screens, push/pop on the persistent stack
-			SyncFocus();          // focus the deepest screen
+			var desired = Resolve(); // poll the outer (game-driven) screens
+			// A view screen is in its frame of waiting (see NoteArrival): the stack and the focus
+			// stay as they were for this frame, and next frame's diff does it all at once.
+			bool held = _arrivalFrame == UnityEngine.Time.frameCount;
+			if (!held) {
+				ApplyDiff(desired); // push/pop on the persistent stack
+				SyncFocus();        // focus the deepest screen
+			}
 			var cur = Current;
+			// In a held frame the focused screen may be one whose view has already gone: it gets no
+			// update, only its removal next frame.
+			if (cur != null && held) {
+				var outer = cur;
+				while (outer.ParentScreen != null) outer = outer.ParentScreen;
+				if (!desired.Contains(outer)) cur = null;
+			}
 			if (cur != null) Safe(() => cur.OnUpdate(), cur, "OnUpdate"); // may push/remove child screens
 			SyncFocus();          // re-sync if OnUpdate (or this frame's input) changed the child tree
 			// Once the focused screen has built its content (some build lazily in OnUpdate),
 			// make sure something is focused. No-op when focus already exists or the screen is meant to start
 			// unfocused (the map). Also announces focus changes and watches live values.
-			ATSAccessibility.UI.Navigation.EnsureFocus();
+			// In a held frame a focused screen whose view has gone is not watched either: its controls
+			// are going away with it, and "disabled" must not be read for them.
+			if (!held || cur != null) ATSAccessibility.UI.Navigation.EnsureFocus();
 		}
 
 		/// <summary>Active screens, ordered bottom (low layer) to top (high layer). The sort is stable,
@@ -229,6 +250,7 @@ namespace ATSAccessibility.Screens {
 			PreviousFocused = null;
 			ReturningFromChild = false;
 			Regained = false;
+			_arrivalFrame = -1;
 			_hadFocus.Clear();
 			_underFloor.Clear();
 			_logged.Clear();

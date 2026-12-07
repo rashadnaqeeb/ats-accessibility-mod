@@ -27,14 +27,24 @@ namespace ATSAccessibility.Screens.Common {
 		protected override void Build(GraphBuilder b, GoodsMenu menu) {
 			foreach (var slot in menu.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				// The one good the ring locks is the one already chosen: it reads as selected, and
-				// picking it again is refused by the game.
+				// The ring locks the goods that are already chosen: this slot's own, which reads as
+				// selected, and any chosen in another slot of the same side, which reads as
+				// disabled. The game refuses a pick of either.
 				var node = GraphNodes.ChoiceOption(
 					() => Loc.T("common.pick.good", new { name = slot.Good.DisplayName, need = slot.Good.amount, have = slot.GetAmount() }),
-					() => !slot.isAllowed, () => Pick(menu, slot));
+					() => IsCurrent(menu, slot), () => Pick(menu, slot));
+				node.Announcements = new List<NodeAnnouncement>(node.Announcements) {
+					GraphNodes.DisabledPart(() => slot.isAllowed || IsCurrent(menu, slot)),
+				};
 				node.OnDetails = Details.Of(() => slot.Good);
 				b.AddItem(ControlNodes.Id(slot), node);
 			}
+		}
+
+		// The ring is shown at the goods slot that opened it, and that slot knows its current good.
+		private static bool IsCurrent(GoodsMenu menu, GoodsMenuSlot slot) {
+			var opener = menu.target != null ? menu.target.GetComponent<GoodsSetSlot>() : null;
+			return opener != null && slot.Good != null && opener.current.name == slot.Good.Name;
 		}
 
 		private static void Pick(GoodsMenu menu, GoodsMenuSlot pick) {

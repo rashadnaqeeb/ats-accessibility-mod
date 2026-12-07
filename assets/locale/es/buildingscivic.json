@@ -1,0 +1,18 @@
+{
+  "buildingscivic.hearth.section.fuels": "Combustible",
+  "buildingscivic.hearth.section.sacrifices": "Sacrificio",
+  "buildingscivic.hearth.section.blight": "Corrupción",
+  "buildingscivic.hearth.section.services": "Servicios",
+  "buildingscivic.hearth.fire.none": "Fuego",
+  "buildingscivic.hearth.level.locked": "Bloqueado",
+  "buildingscivic.relic.section.requirements": "Requisitos",
+  "buildingscivic.relic.section.rewards": "Recompensas",
+  "buildingscivic.relic.accept": "Aceptar recompensas",
+  "buildingscivic.relic.active": "activo",
+  "buildingscivic.port.requirements": "Requisitos",
+  "buildingscivic.port.progress": "Progreso",
+  "buildingscivic.port.rewards": "Recompensas",
+  "buildingscivic.port.level": "Nivel",
+  "buildingscivic.port.cancelled": "Expedición cancelada",
+  "buildingscivic.seal.finished": "{name} entregada. Sello completado"
+}

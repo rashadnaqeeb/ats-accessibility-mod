@@ -1,0 +1,13 @@
+{
+  "buildingsservice.section.services": "Usługi",
+  "buildingsservice.section.happiness": "Zadowolenie",
+  "buildingsservice.section.needs": "Potrzeby",
+  "buildingsservice.section.bait": "Przynęta",
+  "buildingsservice.section.goods": "Towary",
+  "buildingsservice.section.haulers": "Tragarze",
+  "buildingsservice.house.locked": "Zablokowane",
+  "buildingsservice.effect.active": "aktywne",
+  "buildingsservice.effect.workers": "wymaga pracowników: {workers}",
+  "buildingsservice.goods.minimum_value": "rezerwa {amount}",
+  "buildingsservice.goods.tracked": "Śledzony"
+}

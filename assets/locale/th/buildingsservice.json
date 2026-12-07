@@ -1,0 +1,13 @@
+{
+  "buildingsservice.section.services": "บริการ",
+  "buildingsservice.section.happiness": "ความสุข",
+  "buildingsservice.section.needs": "ความต้องการ",
+  "buildingsservice.section.bait": "เหยื่อ",
+  "buildingsservice.section.goods": "สินค้า",
+  "buildingsservice.section.haulers": "ผู้ขนส่ง",
+  "buildingsservice.house.locked": "ล็อก",
+  "buildingsservice.effect.active": "ทำงานอยู่",
+  "buildingsservice.effect.workers": "ต้องใช้คนงาน {workers}",
+  "buildingsservice.goods.minimum_value": "สำรอง {amount}",
+  "buildingsservice.goods.tracked": "กำลังติดตาม"
+}
