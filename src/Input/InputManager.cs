@@ -121,6 +121,7 @@ namespace ATSAccessibility.Input {
 			_typeaheadShadowed.Clear();
 			int uiRank = _activeCats.IndexOf(InputCategory.UI);
 			bool typeahead = uiRank >= 0 && TypeaheadLive();
+			bool charactersFree = CharactersFree();
 			for (int rank = 0; rank < _activeCats.Count; rank++) {
 				var cat = _activeCats[rank];
 				for (int i = 0; i < _actions.Count; i++) {
@@ -128,6 +129,7 @@ namespace ATSAccessibility.Input {
 					if (a.Category != cat) continue;
 					for (int j = 0; j < a.Bindings.Count; j++) {
 						var b = a.Bindings[j];
+						if (b is CharBinding && !charactersFree) continue; // it is text being typed
 						if (typeahead && rank > uiRank && TypesCharacter(b)) {
 							_typeaheadShadowed.Add(b);
 							continue; // claimed by the type-ahead
@@ -150,6 +152,14 @@ namespace ATSAccessibility.Input {
 
 		// Bindings this frame's type-ahead rule took out of the live set.
 		private static readonly HashSet<InputBinding> _typeaheadShadowed = new HashSet<InputBinding>();
+
+		// Whether a typed character may fire a binding: not while the focused screen is a line the
+		// player types into, nor in the middle of a type-ahead search.
+		private static bool CharactersFree() {
+			var screen = ATSAccessibility.Screens.ScreenManager.Current;
+			if (screen != null && screen.TakesTypedText) return false;
+			return !(ATSAccessibility.UI.Navigation.Active is ATSAccessibility.UI.GraphNavigator nav && nav.Searching);
+		}
 
 		private static bool TypeaheadLive() {
 			try {
@@ -202,6 +212,15 @@ namespace ATSAccessibility.Input {
 #endif
 			if (standDown != null) return;
 
+			// A typed character that is a binding is the whole press. The key that types it may have a
+			// command of its own by its place on the keyboard (the question mark is Shift and the Minus
+			// key on a German one): that one must not run as well.
+			var typed = TypedAction();
+			if (typed != null) {
+				Dispatch(typed);
+				return;
+			}
+
 			// Typematic repeat: fire once, pause, then repeat while held, at the user's own OS
 			// keyboard delay and rate. The pause is counted in held time, a frame at a time, and one
 			// frame counts for at most MaxRepeatStep: a single long frame (a screen that is slow to
@@ -234,6 +253,14 @@ namespace ATSAccessibility.Input {
 
 				if (fire) Dispatch(action);
 			}
+		}
+
+		// The action whose live character binding was typed this frame, or null. Takes the character.
+		private static InputAction TypedAction() {
+			for (int i = 0; i < _actions.Count; i++)
+				for (int j = 0; j < _actions[i].Bindings.Count; j++)
+					if (_actions[i].Bindings[j] is CharBinding c && _live.Contains(c) && c.JustPressed()) return _actions[i];
+			return null;
 		}
 
 		// The one dispatch point for a press, real or injected: UI presses go to the navigator first;

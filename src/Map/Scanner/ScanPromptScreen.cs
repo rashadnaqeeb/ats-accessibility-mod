@@ -35,6 +35,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public override string Key => "scanner.prompt";
 		public override bool IsActive() => false;      // only ever a child screen
 		public override bool AllowsTypeahead => false; // the letters are the text
+		public override bool TakesTypedText => true;
 
 		public override IEnumerable<ElementAction> GetActions() {
 			yield return new ElementAction(ActionIds.Back, Loc.Msg("common.action.close"), _ => {

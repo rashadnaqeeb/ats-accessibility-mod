@@ -80,6 +80,10 @@ namespace ATSAccessibility.Screens {
 		/// letters are map shortcuts.</summary>
 		public virtual bool AllowsTypeahead => true;
 
+		/// <summary>The screen is a line the player types into: typed characters are its text and fire
+		/// no key binding (the question mark for help).</summary>
+		public virtual bool TakesTypedText => false;
+
 		private static readonly ATSAccessibility.Input.InputCategory[] UiOnly = { ATSAccessibility.Input.InputCategory.UI };
 
 		/// <summary>The input categories this screen uses while it's the TOP screen, in priority order
@@ -101,6 +105,11 @@ namespace ATSAccessibility.Screens {
 		/// <summary>A window the player opens from the map (orders, trade, recipes): leaving it returns
 		/// to the unfocused map, not to the HUD control that opened it.</summary>
 		public virtual bool IsPlayerWindow => false;
+
+		/// <summary>A window of the mod's own that takes over the screen (the mod menu, settings, the
+		/// scanner's category editor). Opening and closing one plays the game's popup sounds. Not for a
+		/// screen over a game view, where the game plays its own, nor for a reader, prompt or option list.</summary>
+		public virtual bool IsModWindow => false;
 
 		public virtual void OnPush() { }
 

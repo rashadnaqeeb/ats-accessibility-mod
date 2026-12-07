@@ -13,9 +13,9 @@ namespace ATSAccessibility.Input {
 			// Filled by the mod menu thread.
 			InputManager.Register("mod.menu", "common.bind.mod.menu", InputCategory.Global)
 				.AddBinding(Key.M, ctrl: true);
-			// Filled by the help thread: lists the keys live right now.
+			// Lists the keys live right now. The character, wherever the keyboard layout has it.
 			InputManager.Register("help.keys", "common.bind.help.keys", InputCategory.Global)
-				.AddBinding(Key.F12);
+				.AddBinding(new CharBinding('?'));
 
 			// ---- UI: menu navigation, dispatched into the active navigator ----
 			InputManager.Register("ui.up", "common.bind.ui.up", InputCategory.UI).AddBinding(Key.UpArrow).Repeating();

@@ -8,6 +8,7 @@ namespace ATSAccessibility.Screens.Mod {
 	/// </summary>
 	public abstract class ModScreen: Screen {
 		public override bool Exclusive => true;
+		public override bool IsModWindow => true;
 		public override bool IsActive() => false; // a child screen, unless a subclass says otherwise
 
 		public override IEnumerable<ElementAction> GetActions() {
@@ -17,7 +18,7 @@ namespace ATSAccessibility.Screens.Mod {
 		protected virtual void Close() => ParentScreen?.RemoveChild(this);
 
 		public override void OnFocus() {
-			if (ScreenManager.ReturningFromChild || string.IsNullOrEmpty(ScreenName)) return;
+			if (ScreenManager.ReturningFromChild || ScreenManager.Regained || string.IsNullOrEmpty(ScreenName)) return;
 			Tts.Speak(ScreenName, interrupt: true);
 		}
 	}
