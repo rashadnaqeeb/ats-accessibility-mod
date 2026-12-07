@@ -163,5 +163,7 @@
 	"common.amount.label": "Amount",
 	"common.amount.of": "{amount} of {max}",
 	"common.amount.type": "Type amount",
-	"common.amount.cancel": "Cancel"
+	"common.amount.cancel": "Cancel",
+	"common.pick.good": "{name} {need}, {have} in storage",
+	"common.pick.priority_state": "priority {number}, {state}"
 }

@@ -27,7 +27,7 @@ namespace ATSAccessibility.Screens.Common {
 			foreach (var slot in menu.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var node = GraphNodes.Button(
-					() => Loc.T("common.pick.counted", new { name = slot.Good.DisplayName, count = slot.GetAmount() }),
+					() => Loc.T("common.pick.good", new { name = slot.Good.DisplayName, need = slot.Good.amount, have = slot.GetAmount() }),
 					() => Pick(menu, slot), () => slot.isAllowed, pressWhenDisabled: true);
 				node.OnDetails = Details.Of(() => slot.Good);
 				b.AddItem(ControlNodes.Id(slot), node);
@@ -59,20 +59,25 @@ namespace ATSAccessibility.Screens.Common {
 			foreach (var slot in menu.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var node = b.Toggle(slot.button, () => slot.state.allowed,
-					() => Loc.T("common.pick.counted", new { name = MB.Settings.GetGood(slot.state.good).displayName.Text, count = slot.GetAmount() }));
+					() => Loc.T("common.pick.good", new { name = MB.Settings.GetGood(slot.state.good).displayName.Text, need = slot.state.good.amount, have = slot.GetAmount() }));
 				node.With(new NodeAnnouncement(() => slot.state.priority > 0 ? Priority(slot) : null, kind: AnnouncementKinds.Value));
 				var allowed = node.StateText;
-				node.StateText = () => _priorityFrame == Time.frameCount ? Priority(slot) : allowed?.Invoke();
+				node.StateText = () => _priorityFrame == Time.frameCount ? PriorityChanged(slot) : allowed?.Invoke();
 				node.OnAdjust = (sign, large) => NextPriority(slot, sign > 0 ? 1 : 3);
 				node.OnSecondary = () => {
 					NextPriority(slot, 1);
-					Tts.Speak(Priority(slot), interrupt: true);
+					Tts.Speak(PriorityChanged(slot), interrupt: true);
 				};
 				node.OnDetails = Details.Of(() => slot.state.good);
 			}
 		}
 
 		private static string Priority(IngredientsMenuSlot slot) => Loc.T("common.pick.priority", new { number = slot.state.priority });
+
+		// After a change of priority: the game also switches an ingredient on when its priority is
+		// raised, so the line says both.
+		private static string PriorityChanged(IngredientsMenuSlot slot) => Loc.T("common.pick.priority_state",
+			new { number = slot.state.priority, state = Loc.T(slot.state.allowed ? "common.value.on" : "common.value.off") });
 
 		private void NextPriority(IngredientsMenuSlot slot, int clicks) {
 			for (int i = 0; i < clicks; i++)
@@ -120,12 +125,25 @@ namespace ATSAccessibility.Screens.Common {
 				})
 				.On<RacesMenuSlot>(slot => {
 					if (slot.IsHidden()) return;
-					b.Button(slot.button, () => Loc.T("common.pick.counted", new { name = slot.race.displayName.Text, count = slot.counter.text }))
-						.WithDetails(Details.Of(() => slot.race));
+					// The slot writes its counter and greys its button in its own update, a frame or
+					// two after the ring opens; until then both hold what the prefab had. So the
+					// count is asked of the same service the slot asks.
+					var node = GraphNodes.Button(
+						() => Loc.T("common.pick.counted", new { name = slot.race.displayName.Text, count = Free(slot) }),
+						() => { if (!Press.Left(slot.button)) ControlNodes.Refuse(); },
+						() => Free(slot) > 0 && Press.CanReceive(slot.button), pressWhenDisabled: true);
+					node.OnDetails = Details.Of(() => slot.race);
+					b.AddItem(ControlNodes.Id(slot.button), node);
 				});
 			// The rings' extra buttons are pictures.
 			if (menu is RacesMenu races) reader.Use(races.removalButton, ControlNodes.Button(races.removalButton, () => Loc.T("common.pick.remove")));
-			if (menu is EffectsRadialMenu effects) reader.Use(effects.noneButton, ControlNodes.Button(effects.noneButton, () => ControlLabels.Of(effects.noneButton) ?? Loc.T("common.pick.none")));
+			if (menu is EffectsRadialMenu effects) {
+				// "None" is the current choice while no effect is picked.
+				var none = ControlNodes.Tab(effects.noneButton, () => effects.current == null,
+					() => ControlLabels.Of(effects.noneButton) ?? Loc.T("common.pick.none"));
+				none.ControlType = ControlTypes.RadioButton;
+				reader.Use(effects.noneButton, none);
+			}
 			reader.Read(menu.transform);
 		}
 
@@ -134,8 +152,11 @@ namespace ATSAccessibility.Screens.Common {
 		private static string NameOf(RadialMenuSlot slot, int option) {
 			string name = Details.NameOfControl(slot.button);
 			if (string.IsNullOrWhiteSpace(name) && slot.HasTooltip) name = slot.GetTooltipDesc();
-			return string.IsNullOrWhiteSpace(name) ? Loc.T("common.pick.option", new { number = option }) : name;
+			if (string.IsNullOrWhiteSpace(name)) return Loc.T("common.pick.option", new { number = option });
+			return name.Trim().TrimEnd('.'); // a description used as a name: no full stop before what follows
 		}
+
+		private static int Free(RacesMenuSlot slot) => GameMB.VillagersService.GetDefaultProfessionAmount(slot.race.Name);
 	}
 
 	/// <summary>
@@ -145,6 +166,24 @@ namespace ATSAccessibility.Screens.Common {
 	/// buttons, Auto, Confirm and Cancel follow. Escape is Cancel, which puts the old amount back.
 	/// </summary>
 	public sealed class GoodSliderScreen: TooltipScreen<GoodSlider> {
+		// Unlike the other widgets it is not in the tooltips service: it is a child of the trader's
+		// window, held by that window's goods panels.
+		protected override GoodSlider Locate() {
+			foreach (var popup in PopupScreens.Shown)
+				if (popup is Eremite.Buildings.UI.Trade.TraderPanel trader) {
+					var village = trader.villagePanel != null ? trader.villagePanel.goodSlider : null;
+					var theirs = trader.traderPanel != null ? trader.traderPanel.goodSlider : null;
+					return theirs != null && theirs.gameObject.activeInHierarchy ? theirs : village ?? theirs;
+				}
+			return null;
+		}
+
+		// Two goods panels may each hold one: looked at afresh while the one in hand is not showing.
+		protected override GoodSlider Resolve() {
+			var current = base.Resolve();
+			return current != null && current.gameObject.activeInHierarchy ? current : Locate() ?? current;
+		}
+
 		protected override string Title(GoodSlider view) => view.nameText.text;
 		protected override Component CloseControl(GoodSlider view) => view.cancelButton;
 
@@ -186,7 +225,9 @@ namespace ATSAccessibility.Screens.Common {
 			b.Text(view.descText);
 			b.Text(view.labelText);
 			// The limit row is a switch and an amount under one label of the game's ("Min.").
-			b.Toggle(view.limitToggle, () => ControlLabels.RowLabel(view.limitToggle));
+			// The switch's own picture goes stale when typing an amount switches the limit on, so
+			// its state is asked of the service the switch writes to.
+			b.Toggle(view.limitToggle.button, () => GameMB.StoragePrefsService.IsLimitActive(view.good.name), () => ControlLabels.RowLabel(view.limitToggle));
 			b.TextField(view.inputField, () => ControlLabels.RowLabel(view.inputField));
 			b.Toggle(view.trackedToggle);
 			b.Button(view.cancelButton, () => Loc.T("common.action.close"));
