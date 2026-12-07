@@ -104,7 +104,7 @@ The game has 66 popup classes; the current mod has dedicated routes for about 30
 
 Game events go through one dispatcher with a setting per event, replacing the announcement config entries. Every spoken event also goes to a history buffer with its map location, so jumping to it still works.
 
-Opening a glade says what it revealed, as the Civ V mod does for new tiles: the glade, its events and ruins, then deposits and the rest with counts, in one queued line. The old "new good discovered" announcement is gone (owner's decision).
+Opening a glade says what it revealed, as the Civ V mod does for new tiles: the glade, its events and ruins, then deposits and the rest with counts, in one queued line. Each thing is called by the game's own localised name, with correct plurals per language. The old "new good discovered" announcement is gone (owner's decision).
 
 ## Settings and help
 
