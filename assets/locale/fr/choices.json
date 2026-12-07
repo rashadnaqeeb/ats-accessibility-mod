@@ -6,6 +6,7 @@
   "choices.limit.removed": "{name} retiré",
   "choices.newcomers.title": "Nouveaux arrivants",
   "choices.orders.title": "Missions",
+  "choices.orders.to_pick": "Choisir une Mission",
   "choices.orders.delivered": "Livrée, {name}",
   "choices.orders.track": "Suivie",
   "choices.orders.rewards": "Récompenses : {rewards}",

@@ -6,6 +6,7 @@
   "choices.limit.removed": "Usunięto {name}",
   "choices.newcomers.title": "Nowi przybysze",
   "choices.orders.title": "Rozkazy",
+  "choices.orders.to_pick": "Wybierz Rozkaz",
   "choices.orders.delivered": "Dostarczono, {name}",
   "choices.orders.track": "Śledzony",
   "choices.orders.rewards": "Nagrody: {rewards}",
