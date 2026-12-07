@@ -1,0 +1,148 @@
+using System;
+using System.Collections.Generic;
+using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
+using Eremite.Characters.UI;
+using Eremite.Model;
+using Eremite.Sound;
+using Eremite.View;
+using Eremite.View.HUD;
+using Eremite.View.HUD.Construction;
+using Eremite.View.HUD.Orders;
+using Eremite.View.HUD.Perks;
+using Eremite.View.HUD.SeasonConditions;
+using Eremite.View.HUD.TradeRoutes;
+using Eremite.View.Menu.Pick;
+using Eremite.View.UI;
+using Eremite.View.UI.Wiki;
+using Eremite.WorldMap.UI;
+using Eremite.WorldMap.UI.CustomGames;
+using Eremite.WorldMap.UI.ModifierPick;
+using Eremite.WorldMap.UI.Perks;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+
+namespace ATSAccessibility.UI.Tooltips {
+	/// <summary>
+	/// What the game's tooltip triggers and slots hold, by component type. Each entry reads one
+	/// component at rest and returns the thing its tooltip is about: the game's own model, which
+	/// then has a renderer, or the texts of a plain tooltip.
+	///
+	/// A trigger that is not listed still works: the reader sends it the pointer and reads the
+	/// tooltip the game shows. An entry here is better where the slot holds a model, because the
+	/// page then reads live and links to other things. Add the slot's class and the field that
+	/// holds its model.
+	/// </summary>
+	public static class TooltipSources {
+		private static readonly Dictionary<Type, Func<Component, object>> Resting = new Dictionary<Type, Func<Component, object>>();
+		private static readonly Dictionary<Type, Func<Component, object>> Showing = new Dictionary<Type, Func<Component, object>>();
+
+		private static void Rest<T>(Func<T, object> read) where T : Component => Resting[typeof(T)] = c => read((T)c);
+		private static void Show<T>(Func<T, object> read) where T : Component => Showing[typeof(T)] = c => read((T)c);
+
+		static TooltipSources() {
+			// Plain text triggers.
+			Rest<SimpleTooltipTrigger>(t => Plain(Key(t.headerKey), string.IsNullOrEmpty(t.descKey) ? null : t.GetDesc()));
+			Rest<SimpleTooltipRemoteTrigger>(t => Plain(t.headerSource?.Invoke(), t.descSource?.Invoke()));
+			Rest<SimpleTooltipWorldTrigger>(t => Plain(Key(t.headerKey), Key(t.descKey)));
+
+			// Goods.
+			Rest<GoodTooltipTrigger>(t => Some(t.good));
+			Rest<GoodSlot>(s => Some(s.good));
+			Rest<RangeGoodSlot>(s => Some(s.good));
+			Rest<GoodsSetSlot>(s => s.set);
+			Rest<TradeRouteGoodSlot>(s => s.good);
+			Rest<GoodsHUDSlot>(s => s.model);
+			Rest<WorldFieldResourceSlot>(s => s.good);
+			Rest<CustomGameEmbarkGoodSlot>(s => Some(s.good));
+			Rest<CycleEndCurrencySlot>(s => s.model != null ? s.model.good : null);
+
+			// Effects, perks, modifiers.
+			Rest<EffectSlot>(s => s.model);
+			Rest<PerkSlot>(s => s.model);
+			Rest<Eremite.View.Menu.Pick.RewardPickSlot>(s => s.model);
+			Rest<ModifierPickSlot>(s => s.model);
+			Rest<SeasonSimpleEffectSlot>(s => s.model);
+			Rest<SeasonConditionalEffectSlot>(s => s.model);
+			Rest<StaticSeasonalEffectsSlot>(s => s.model);
+			Rest<CyclePerkSlot>(s => s.model);
+			Rest<CycleAbilitySlot>(s => s.model);
+			Rest<CycleEffectSlot>(s => s.model);
+
+			// Buildings.
+			Rest<BuildingSlot>(s => s.model);
+			Rest<WildcardSlot>(s => s.model);
+			Rest<ReputationRewardSlot>(s => s.model);
+			Rest<SimpleBlueprintSlot>(s => s.model);
+			Rest<IconBlueprintSlot>(s => s.model);
+			Rest<StaticBuildingSlot>(s => s.model);
+			Rest<BuildingLockedSlot>(s => s.model);
+
+			// Species and needs.
+			Rest<RacesHUDSlot>(s => s.race);
+			Rest<CustomGameRaceSlot>(s => s.model);
+			Rest<NeedSlot>(s => s.need);
+			Rest<NeedPreviewSlot>(s => s.model);
+			Rest<RaceNeedSlot>(s => s.need);
+			Rest<RaceResolveEffectSlot>(s => s.effect);
+
+			// Orders.
+			Rest<ObjectiveSlot>(s => s.logic);
+
+			// Tooltips that hold the model they show, for triggers not listed above.
+			Show<BuildButtonTooltip>(t => t.model);
+			Show<RaceSlotTooltip>(t => t.race);
+		}
+
+		/// <summary>What the first known trigger or slot on this object holds, or null.</summary>
+		public static object AtRest(GameObject target) {
+			foreach (var behaviour in target.GetComponents<MonoBehaviour>()) {
+				object held = AtRest(behaviour);
+				if (held != null) return held;
+			}
+			return null;
+		}
+
+		/// <summary>What this component holds, when it is a known trigger or slot with something
+		/// to show.</summary>
+		public static object AtRest(MonoBehaviour behaviour) {
+			if (behaviour == null || !behaviour.isActiveAndEnabled) return null;
+			var read = Lookup(Resting, behaviour.GetType());
+			if (read == null) return null;
+			object held = read(behaviour);
+			if (held is PlainDetails text && text.IsEmpty) return null;
+			return Details.Knows(held) ? held : null;
+		}
+
+		/// <summary>The model a shown tooltip holds, when it is one that keeps it, or null.</summary>
+		public static object Shown(Component tooltip) {
+			var read = Lookup(Showing, tooltip.GetType());
+			object held = read?.Invoke(tooltip);
+			return Details.Knows(held) ? held : null;
+		}
+
+		/// <summary>Pointer-enter handlers that never show a tooltip: Unity's own controls and the
+		/// game's buttons built on them (a highlight), and the game's hover sounds and
+		/// animations. MultiButton is the exception among the controls: views hang their tooltips
+		/// on its pointer-enter listeners.</summary>
+		public static bool NeverATooltip(IPointerEnterHandler handler) {
+			if (handler is Selectable && !(handler is MultiButton)) return true;
+			return handler is ButtonSound || handler is MultiButtonSound || handler is ButtonScaleAnimator
+				|| handler is ButtonHighlightAnimator || handler is ButtonMaterial || handler is ButtonAdvMaterial;
+		}
+
+		// A subclass of a listed type is read as its base (SimpleKeybindTooltipTrigger).
+		private static Func<Component, object> Lookup(Dictionary<Type, Func<Component, object>> table, Type type) {
+			for (; type != null && type != typeof(MonoBehaviour); type = type.BaseType)
+				if (table.TryGetValue(type, out var read)) return read;
+			return null;
+		}
+
+		private static string Key(string key) => string.IsNullOrEmpty(key) ? null : GameData.Text(key);
+
+		private static PlainDetails Plain(string header, string body) => new PlainDetails(header, body);
+
+		private static object Some(Good good) => good.IsNone() ? null : (object)good;
+	}
+}
