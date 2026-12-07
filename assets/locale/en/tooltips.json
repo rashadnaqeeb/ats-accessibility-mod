@@ -75,5 +75,20 @@
 	"tooltips.modifier.active": "Active",
 	"tooltips.modifier.inactive": "Not active",
 	"tooltips.modifier.condition": "{category} x{amount}: {species}",
-	"tooltips.modifier.condition_progress": "{category} x{amount}: {species}, {met} of {total} villagers"
+	"tooltips.modifier.condition_progress": "{category} x{amount}: {species}, {met} of {total} villagers",
+	"tooltips.order.ready": "Ready to deliver",
+	"tooltips.order.variant": "Variant {number}",
+	"tooltips.order.required": "Required",
+	"tooltips.order.stored": "In storage",
+	"tooltips.order.objective_stored": "{objective}, {stored} in storage",
+	"tooltips.trader.arrived": "In the settlement",
+	"tooltips.trader.buys": "Buys: {goods}",
+	"tooltips.trader.always_sells": "Always sells: {goods}",
+	"tooltips.trader.may_sell": "May sell: {goods}",
+	"tooltips.trader.perks": "Perks",
+	"tooltips.trader.perk": "{name}, {price} {currency}",
+	"tooltips.trader.perk_discounted": "{name}, {price} {currency}, {discount}",
+	"tooltips.trader.perk_sold": "{name}, sold",
+	"tooltips.trader.can_assault": "Can be attacked",
+	"tooltips.trader.cannot_assault": "Cannot be attacked"
 }
