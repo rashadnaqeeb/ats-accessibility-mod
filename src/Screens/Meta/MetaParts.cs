@@ -5,6 +5,7 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
 using Eremite.Model.Meta;
@@ -33,18 +34,17 @@ namespace ATSAccessibility.Screens.Meta {
 		public static string Currencies(IEnumerable<MetaCurrencySlot> slots)
 			=> Spoken.Join(slots.Where(GraphBuilderControls.Shown).Select(Currency));
 
-		/// <summary>A price as the model holds it, for a line whose slot does not show it.</summary>
-		public static string Price(MetaCurrencyRef[] price)
-			=> Spoken.Join(price.Select(p => GameData.Amount(p.amount, p.currency.DisplayName)));
-
 		/// <summary>The strip the game puts on top of the citadel's popups and of the daily and
 		/// training expeditions (the content's "World Map Top Menu" child, no field holds it): the
 		/// buttons that open each of those windows in place of this one, then the currencies.</summary>
-		public static void TopMenu(this GraphBuilder b, Popup popup) {
+		/// <typeparam name="TOwn">The class of the strip's button for this window itself. It reads
+		/// "selected" and Enter on it does nothing: in the game a click there shows the window
+		/// again from scratch, which wipes a training expedition's settings.</typeparam>
+		public static void TopMenu<TOwn>(this GraphBuilder b, Popup popup) where TOwn : Component {
 			var menu = popup.content.Find("World Map Top Menu");
 			if (menu == null) return;
 			b.BeginStop("windows");
-			Windows(b, new ViewReader(b)).Read(menu);
+			Windows(b, new ViewReader(b).On<TOwn>(own => b.Line(own).With(GraphNodes.SelectedPart(() => true)))).Read(menu);
 			Owned(b);
 		}
 
@@ -79,12 +79,13 @@ namespace ATSAccessibility.Screens.Meta {
 			b.PopContext();
 		}
 
-		/// <summary>A meta reward's name with the amount the game writes on its icon: "Queen's
-		/// Patience: -2%".</summary>
+		/// <summary>A meta reward with the amount the game writes on its icon: "5 Food Stockpiles"
+		/// for a number of something, as on the reward's page, else "Queen's Patience: -2%".</summary>
 		public static string Reward(MetaRewardModel reward) {
 			if (reward == null) return null;
-			string amount = reward.GetAmountText();
-			return string.IsNullOrWhiteSpace(amount) ? reward.DisplayName : Loc.T("tooltips.fact", new { label = reward.DisplayName, value = amount });
+			string said = MetaRewards.Said(reward);
+			string amount = reward is CurrencyMetaRewardModel || reward is ExpMetaRewardModel ? null : reward.GetAmountText();
+			return string.IsNullOrWhiteSpace(amount) ? said : Loc.T("tooltips.fact", new { label = said, value = amount });
 		}
 
 		/// <summary>A reward slot of the level up and rewards popups as a line.</summary>

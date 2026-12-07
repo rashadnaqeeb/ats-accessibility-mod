@@ -1,25 +1,26 @@
 using ATSAccessibility.Map;
 using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
 using Eremite;
 using Eremite.WorldMap;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
-	/// The way to the ending of a won Queen's Hand trial. The game lights up the Smoldering City on
-	/// the world map and plays the film when the city itself is clicked (IronmanCitadelHelper, an
-	/// object over the hex), where a click on the hex would open the citadel. So the city's hex
-	/// says that the ending waits there, and Enter on it clicks that object for as long as the
-	/// game has it lit.
+	/// The way to the ending of a won Queen's Hand trial. The player enters the Smoldering City and
+	/// clicks the citadel in its picture, which the game has lit (IronmanCitadelHelper), and the
+	/// film plays. So the city's hex on the world map says that the ending waits there, and the
+	/// city's screen begins with the citadel for as long as it does.
 	/// </summary>
 	internal static class IronmanEnding {
-		public static void Register() {
-			HexReadout.Add("ironman_ending", 310, hex => hex.IsCapital && Waiting ? Loc.T("meta.ironman.ending") : null);
-			HexMap.AddActivator(100, hex => {
-				if (!hex.IsCapital || !Waiting) return false;
-				var city = Object.FindObjectOfType<IronmanCitadelHelper>();
-				return city != null && city.clickCollider.enabled && Press.Left(city);
-			});
+		public static void Register()
+			=> HexReadout.Add("ironman_ending", 310, hex => hex.IsCapital && Waiting ? Loc.T("meta.ironman.ending") : null);
+
+		public static void Build(GraphBuilder b) {
+			if (!Waiting) return;
+			// The citadel belongs to the city's picture, beside the HUD in the scene and held by nothing.
+			var citadel = Object.FindObjectOfType<IronmanCitadelHelper>();
+			if (citadel != null) b.Button(citadel, () => Loc.T("meta.ironman.enter")).WithValue(() => Loc.T("meta.ironman.ending"));
 		}
 
 		private static bool Waiting => MB.IsIronman && MB.IronmanService.IsIronmanWon() && !MB.IronmanService.HasSeenCutscene();

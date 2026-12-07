@@ -28,7 +28,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "structures";
 
 		protected override void Build(GraphBuilder b, CapitalUpgradePopup popup) {
-			b.TopMenu(popup);
+			b.TopMenu<CapitalUpgradesPopupButton>(popup);
 			var preview = popup.GetComponentInChildren<CapitalUpgradePreview>(false);
 
 			b.BeginStop("structures");
@@ -90,7 +90,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "picks";
 
 		protected override void Build(GraphBuilder b, IronmanUpgradePopup popup) {
-			b.TopMenu(popup);
+			b.TopMenu<CapitalUpgradesPopupButton>(popup);
 			var preview = popup.GetComponentInChildren<CapitalUpgradePreview>(false);
 
 			b.BeginStop("picks").PushContext(popup.picksHeader.text, Loc.T("common.role.list"));

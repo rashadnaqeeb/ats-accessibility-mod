@@ -22,7 +22,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "challenge";
 
 		protected override void Build(GraphBuilder b, DailyChallengePopup popup) {
-			b.TopMenu(popup);
+			b.TopMenu<DailyChallengePopupButton>(popup);
 			b.BeginStop("challenge");
 			b.Text(popup.descText);
 			b.Text(popup.timeLeft);

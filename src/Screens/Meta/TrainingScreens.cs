@@ -5,6 +5,7 @@ using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.View.HUD;
+using Eremite.WorldMap.UI;
 using Eremite.WorldMap.UI.CustomGames;
 using UnityEngine;
 
@@ -28,7 +29,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "general";
 
 		protected override void Build(GraphBuilder b, CustomGamePopup popup) {
-			b.TopMenu(popup);
+			b.TopMenu<CustomGamePopupButton>(popup);
 
 			b.BeginStop("general");
 			var picker = popup.difficultyPicker;

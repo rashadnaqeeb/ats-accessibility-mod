@@ -3,6 +3,7 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using Eremite.WorldMap.UI;
 using Eremite.WorldMap.UI.Goals;
 
 namespace ATSAccessibility.Screens.Meta {
@@ -25,7 +26,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "deeds";
 
 		protected override void Build(GraphBuilder b, GoalsPopup popup) {
-			b.TopMenu(popup);
+			b.TopMenu<CapitalGoalsButton>(popup);
 			b.BeginStop("deeds");
 			foreach (var slot in popup.slots)
 				if (GraphBuilderControls.Shown(slot)) Deed(b, slot);

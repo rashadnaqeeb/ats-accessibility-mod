@@ -25,7 +25,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "games";
 
 		protected override void Build(GraphBuilder b, GamesHistoryPopup popup) {
-			b.TopMenu(popup);
+			b.TopMenu<GamesHistoryPopupButton>(popup);
 			b.BeginStop("games");
 			bool any = false;
 			foreach (var slot in popup.slots) {

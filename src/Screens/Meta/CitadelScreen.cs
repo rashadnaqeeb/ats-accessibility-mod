@@ -30,6 +30,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 		protected override void Build(GraphBuilder b, CapitalHUD view) {
 			b.BeginStop("windows");
+			IronmanEnding.Build(b);
 			var seal = view.GetComponentInChildren<HighestWonSealHUD>(false);
 			// The level and experience sit under a "Stats" header in a panel of their own.
 			MetaParts.Windows(b, new ViewReader(b).Skip(view.closeButton, view.levelText.transform.parent, seal)).Read(view.transform);
