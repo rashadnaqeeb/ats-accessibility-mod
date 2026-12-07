@@ -42,6 +42,11 @@
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
   </ItemGroup>
 
+  <!-- Which actions may share a key. -->
+  <ItemGroup>
+    <Compile Include="../src/Input/InputCategory.cs;../src/Input/KeyClashes.cs" LinkBase="InputSources" />
+  </ItemGroup>
+
   <!-- The event pipeline (batching, collapsing, order, repeats), the history buffer and the
        events' settings: no Unity and no game types. The hooks beside them stay out. -->
   <ItemGroup>

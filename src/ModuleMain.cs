@@ -74,6 +74,7 @@ namespace ATSAccessibility {
 			Events.EventsRegistration.RegisterSettings();
 			CoreSettings.RegisterBindings(); // after every area's input, so every action gets a row
 			Settings.ModSettings.Initialize(SettingsDir);
+			Screens.Mod.KeyRebinding.GiveWay();
 
 			// 4. Speech, after settings so the saved speech choices apply.
 			Speech.SpeechManager.Initialize();
