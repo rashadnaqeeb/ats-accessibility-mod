@@ -29,7 +29,6 @@
   "events.setting.reputation": "Reputación cambiada",
   "events.setting.blueprint_pick": "Plano disponible",
   "events.setting.cornerstone_pick": "Elemento clave disponible",
-  "events.setting.good_discovered": "Bien descubierto",
   "events.setting.alerts": "Alertas de juego",
   "events.repeated": "{text} x{count}",
   "events.with_detail": "{text}: {detail}",
@@ -52,6 +51,5 @@
   "events.hostility.down": "Hostilidad disminuida al nivel {level}",
   "events.plague.ended": "Plaga terminada",
   "events.reputation.gained": "Reputación ganada: {amount}",
-  "events.good.discovered": "Nuevo bien descubierto: {good}",
   "events.history.no_place": "Sin ubicación"
 }

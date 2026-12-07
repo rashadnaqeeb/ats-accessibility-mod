@@ -126,7 +126,10 @@ def run_area(project, area, keys, add, limit, report):
         return 1
     lines, unsure, new = [], [], []
     for key in keys or [k for k in english if k not in mapped and not k.startswith("_")
-                        and tables.translatable(english[k])]:
+                        and not tables.is_plural(english[k]) and tables.translatable(english[k])]:
+        if tables.is_plural(english[key]):
+            report(f"{key} is a plural entry. Those are never carried over from the old strings")
+            continue
         if key in mapped:
             report(f"{key} is already mapped to {mapped[key].old}")
             continue

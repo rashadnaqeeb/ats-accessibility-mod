@@ -3,18 +3,19 @@ using System.Collections.Generic;
 using System.IO;
 using Eremite;
 using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 
 namespace ATSAccessibility.Localization {
 	/// <summary>
 	/// Loads the mod's own strings from JSON tables and resolves them for <see cref="Message"/>.
 	/// One file per area under <c>assets/locale/&lt;lang&gt;/&lt;area&gt;.json</c>, each a flat
 	/// <c>{ "key": "template with {vars}" }</c>. Keys are unique across all tables and start with
-	/// their area name, so a key alone finds its string (<see cref="Find"/>, used by
+	/// their area name, so a key alone finds its string (<see cref="TableOf"/>, used by
 	/// <c>Loc.T</c>). Only <c>*.json</c> is read; the <c>.map</c> files beside the English tables
 	/// belong to the string tools.
 	///
 	/// The language follows the game's: its language code (<c>TextsService.CurrentLocaCode</c>) is
-	/// the folder name, as it was the file name in the old mod: en, de, es, es-LATAM, fr, pl, pt,
+	/// the folder name: en, de, es, es-LATAM, fr, pl, pt,
 	/// ru, th, zh-CN, zh-CT. A game language the mod has no folder for reads in English, and so
 	/// does any key a translation lacks. The code is polled every frame, so a language change in
 	/// the options applies at once.
@@ -31,12 +32,15 @@ namespace ATSAccessibility.Localization {
 			new Dictionary<string, Dictionary<string, string>>();
 		// key -> table, over the English tables (the complete set of keys).
 		private static readonly Dictionary<string, string> _tableOfKey = new Dictionary<string, string>();
+		// Plural entries, key -> category -> text: an entry whose value is an object of forms
+		// (see PluralRules). Current language, and English.
+		private static readonly Dictionary<string, Dictionary<string, string>> _plurals =
+			new Dictionary<string, Dictionary<string, string>>();
+		private static readonly Dictionary<string, Dictionary<string, string>> _fallbackPlurals =
+			new Dictionary<string, Dictionary<string, string>>();
 
 		private static string _language = Fallback;
 		private static string _gameCode;
-
-		/// <summary>The language folder in use.</summary>
-		public static string Language => _language;
 
 #if DEBUG
 		/// <summary>Dev override: when set, this language folder is used whatever the game says.</summary>
@@ -54,7 +58,7 @@ namespace ATSAccessibility.Localization {
 		/// <summary>Read every table again from disk: the dev loop's way to pick up edited strings
 		/// without a rebuild.</summary>
 		public static void Reload() {
-			LoadLanguage(Fallback, _fallbackTables);
+			LoadLanguage(Fallback, _fallbackTables, _fallbackPlurals);
 			_tableOfKey.Clear();
 			foreach (var table in _fallbackTables)
 				foreach (var key in table.Value.Keys)
@@ -62,6 +66,7 @@ namespace ATSAccessibility.Localization {
 			_gameCode = null;
 			_language = Fallback;
 			_tables.Clear();
+			_plurals.Clear();
 			Tick();
 		}
 
@@ -77,7 +82,8 @@ namespace ATSAccessibility.Localization {
 			if (lang == _language) return;
 			_language = lang;
 			_tables.Clear();
-			if (lang != Fallback) LoadLanguage(lang, _tables);
+			_plurals.Clear();
+			if (lang != Fallback) LoadLanguage(lang, _tables, _plurals);
 			Main.Log?.Log("[loc] language changed to " + lang);
 		}
 
@@ -100,34 +106,44 @@ namespace ATSAccessibility.Localization {
 			return fallback;
 		}
 
+		/// <summary>The forms of a plural entry, and the language they are in: the player's, else
+		/// English when <paramref name="englishFallback"/>. Null when there is none.</summary>
+		public static IReadOnlyDictionary<string, string> PluralForms(string key, bool englishFallback, out string language) {
+			language = _language;
+			if (key == null) return null;
+			if (_language != Fallback && _plurals.TryGetValue(key, out var forms)) return forms;
+			if (_language != Fallback && !englishFallback) return null;
+			language = Fallback;
+			return _fallbackPlurals.TryGetValue(key, out var english) ? english : null;
+		}
+
 		/// <summary>The table that holds this key, or null when no English table has it.</summary>
 		public static string TableOf(string key) =>
 			key != null && _tableOfKey.TryGetValue(key, out var table) ? table : null;
-
-		/// <summary>Resolve a key from whichever table holds it. Null (logged) when none does.</summary>
-		public static string Find(string key) {
-			string table = TableOf(key);
-			if (table == null) {
-				Main.Log?.Warning("[loc] missing string: " + key);
-				return null;
-			}
-			return Get(table, key);
-		}
 
 		private static string CurrentGameCode() {
 			// The game's services are not up at mod load; English until they are.
 			try { return MB.TextsService?.CurrentLocaCode; } catch { return null; }
 		}
 
-		private static void LoadLanguage(string lang, Dictionary<string, Dictionary<string, string>> target) {
+		private static void LoadLanguage(string lang, Dictionary<string, Dictionary<string, string>> target,
+			Dictionary<string, Dictionary<string, string>> plurals) {
 			target.Clear();
+			plurals.Clear();
 			var dir = Path.Combine(Root, lang);
 			if (!Directory.Exists(dir)) { Main.Log?.Log("[loc] no locale folder: " + dir); return; }
 			foreach (var file in Directory.GetFiles(dir, "*.json")) {
 				try {
 					var table = Path.GetFileNameWithoutExtension(file);
-					var entries = JsonConvert.DeserializeObject<Dictionary<string, string>>(File.ReadAllText(file));
-					if (entries != null) target[table] = entries;
+					// A value is a string, or an object of plural forms.
+					var raw = JsonConvert.DeserializeObject<Dictionary<string, JToken>>(File.ReadAllText(file));
+					if (raw == null) continue;
+					var entries = new Dictionary<string, string>();
+					foreach (var pair in raw) {
+						if (pair.Value.Type == JTokenType.String) entries[pair.Key] = pair.Value.Value<string>();
+						else if (pair.Value is JObject forms) plurals[pair.Key] = forms.ToObject<Dictionary<string, string>>();
+					}
+					target[table] = entries;
 				} catch (Exception e) { Main.Log?.Error("[loc] failed to load " + file + ": " + e.Message); }
 			}
 		}

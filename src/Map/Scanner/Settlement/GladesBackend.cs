@@ -194,7 +194,7 @@ namespace ATSAccessibility.Map.Scanner {
 			}
 			if (!(entry.Data is GladeState glade)) return entry.ItemName;
 			string name = LevelName(entry.Subcategory);
-			if (GameMB.EffectsService.GladeInfo.Value)
+			if (TileReadout.GladeContentsKnown)
 				name = Loc.T("map.glade.with_contents", new { glade = name, contents = TileReadout.GladeContents(glade) });
 			int depth = Depth(glade);
 			if (depth <= 0) return name;

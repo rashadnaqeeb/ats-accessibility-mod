@@ -77,6 +77,17 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
+		public void Before_reading_the_jump_goes_to_the_newest_event_with_a_place_then_to_the_chosen_line() {
+			_history.Append("glade", new EventPlace(5, 5));
+			_history.Append("season", null);
+			Assert.Equal(new EventPlace(5, 5), _history.JumpPlace);
+			_history.MoveToPrevious(); // reads "season": the player's own line now
+			Assert.Null(_history.JumpPlace);
+			_history.MoveToPrevious();
+			Assert.Equal(new EventPlace(5, 5), _history.JumpPlace);
+		}
+
+		[Fact]
 		public void An_empty_history_has_no_line_and_no_place() {
 			Assert.True(_history.IsEmpty);
 			Assert.Null(_history.CurrentItem);
@@ -183,6 +194,15 @@ namespace ATSAccessibility.Tests {
 			var other = root.Get<CategorySetting>("another_area");
 			Assert.True(time.SortPriority < game.SortPriority);
 			Assert.True(game.SortPriority < other.SortPriority);
+		}
+
+		[Fact]
+		public void An_event_can_have_a_further_setting_beside_its_switch() {
+			var def = new EventDef("glade", "glades", "label");
+			EventSettings.Add(def);
+			var contents = EventSettings.AddOption(def, new BoolSetting("contents", "label", true, "label"));
+			ModSettings.Reindex();
+			Assert.Same(contents, ModSettings.GetSetting<BoolSetting>("events.glades.glade.contents"));
 		}
 
 		[Fact]
