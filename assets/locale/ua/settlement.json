@@ -43,6 +43,7 @@
   "settlement.status.woodcutters.red": "ще один підвищить ворожість",
   "settlement.status.goal.done": "завершено",
   "settlement.status.soil": "Родючий ґрунт: {soil}",
+  "settlement.status.soil.none": "немає",
   "settlement.status.deposits": "Джерела збору",
   "settlement.status.trees": "Ресурси з дерев",
   "settlement.status.mystery.active": "активно",

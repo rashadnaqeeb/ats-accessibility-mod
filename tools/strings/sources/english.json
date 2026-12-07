@@ -344,6 +344,7 @@
   "25cb4c0cbfae44e6": "resolve {current}",
   "25ce59f98a1a8012": "No tree here",
   "25f89895f250b8a4": "May be spent",
+  "264705511825497c": "Yen",
   "268fb51ad5d47d82": "{amount} of {max}",
   "26c164899bbbc9c3": "not built",
   "26dbbf66c90acea7": "In {time}: {effect}",
@@ -849,6 +850,7 @@
   "5d699024835167a6": "Connected to {hearths}",
   "5d713d6f8d6d09ee": "SAPI 4",
   "5ddadc03f6e17e7d": "Read details",
+  "5deab961662124ed": "Left Parenthesis",
   "5e08429e411ab5c5": "Unexplored",
   "5e471f457826d174": "Seal info from any world map menu",
   "5e60ff5ac0ec0f50": "heading",
@@ -1448,6 +1450,7 @@
     "other": "{count} Fallen Bat Miners"
   },
   "a595e165e94aa2ad": "Villagers killed: {count}",
+  "a5e3133c5fbfa53e": "Right Parenthesis",
   "a60986e5b9542285": "Mark mode, rectangle",
   "a656107e99c71dea": "Statistics",
   "a6d2fc5bec915669": {
@@ -2215,6 +2218,7 @@
   },
   "f72ceae5655c1203": "Previous line of the review buffer",
   "f73a0253f1e9ee98": "{amount} of {capacity}",
+  "f76358b66d706f99": "Superscript Two",
   "f794608137d1facd": "Accept rewards",
   "f7abbd2bb61d1c95": "{text}, no match",
   "f7b4a44b28141edd": "Cornerstones and perks",
