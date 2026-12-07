@@ -106,8 +106,12 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		public static void Priority(GraphBuilder b, object recipe, Component panel, TMP_Text counter, Component minus, Component plus) {
 			if (!GraphBuilderControls.Shown(panel)) return;
+			// The value is the recipe's own, not the counter's text: a step can make the game deal
+			// the slots out again in priority order, and this slot's counter then shows another
+			// recipe's number.
+			var state = recipe as Eremite.Buildings.RecipeState;
 			b.AddItem(BuildingNodes.Id(recipe, "priority"),
-				ControlNodes.Stepper(() => Loc.T("buildings.priority"), () => counter.text, minus, plus));
+				ControlNodes.Stepper(() => Loc.T("buildings.priority"), () => state != null ? state.prio.ToString() : counter.text, minus, plus));
 		}
 
 		/// <summary>The production limit: Left and Right step it (Shift ten, Ctrl five, as in the
