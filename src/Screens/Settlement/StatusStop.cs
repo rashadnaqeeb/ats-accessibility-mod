@@ -94,7 +94,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				// A season the game holds back (an effect blocks the change) says so, in the words
 				// of the lock's own tooltip.
 				.With(new NodeAnnouncement(() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null))
-				.WithDetails(Details.OfText(() => calendar.GetTooltipText(),
+				// The calendar's tooltip ends in "... starts in:" and shows the time beside it.
+				.WithDetails(Details.OfText(() => calendar.GetTooltipText() + " " + Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()),
 					() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null));
 		}
 
@@ -157,7 +158,9 @@ namespace ATSAccessibility.Screens.Settlement {
 				b.Button(woodcutters.button, () => Woodcutters(woodcutters))
 					.WithResult(() => Woodcutters(woodcutters))
 					.WithRightClick(woodcutters.button, () => Woodcutters(woodcutters))
-					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")));
+					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")))
+					// The game's tooltip explains the button by mouse buttons: the mod's own words.
+					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => Loc.T("settlement.status.woodcutters.hint")));
 		}
 
 		private static string Woodcutters(WoodcuttersHUD hud) => Loc.T("settlement.status.woodcutters", new {
@@ -275,7 +278,8 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (b.IsExpanded(EffectsId))
 				foreach (EffectModel effect in GameMB.EffectsService.GetAllConditions()) {
 					if (effect == null) continue;
-					var node = GraphNodes.Text(() => effect.DisplayName);
+					// The name and the amount the effect's icon carries ("Settler's Luck: +3").
+					var node = GraphNodes.Text(() => Spoken.Effect(effect));
 					node.OnDetails = Details.Of(effect);
 					b.AddItem(ControlId.Referenced(effect, "settlement:status:effect:" + effect.Name), node);
 				}
@@ -303,8 +307,9 @@ namespace ATSAccessibility.Screens.Settlement {
 			b.EndGroup();
 		}
 
+		// The name and the amount the perk's icon carries, and how many times it is held.
 		private static string PerkName(PerkState perk) {
-			string name = Details.NameOf(perk);
+			string name = Spoken.Effect(GameData.Effect(perk.name)) ?? Details.NameOf(perk);
 			return perk.stacks > 1 ? Loc.T("settlement.status.stacks", new { name, stacks = perk.stacks }) : name;
 		}
 	}
