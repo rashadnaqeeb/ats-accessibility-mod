@@ -258,9 +258,10 @@ namespace ATSAccessibility.UI.Tooltips {
 
 	/// <summary>
 	/// Reads a tooltip the game is showing as lines. A tooltip is texts and slots laid out in
-	/// rows; a sighted player reads it row by row. So texts that share a row become one line
-	/// ("Homeless: 3"), rows are read top to bottom, and a slot that shows a model (a good with
-	/// its amount, an effect) is read as that model's name and links to it.
+	/// rows; a sighted player reads it row by row. So texts that sit side by side become one line
+	/// ("Homeless: 3"), lines follow the order the tooltip holds its texts in, and a slot that
+	/// shows a model (a good with its amount, an effect) is read as that model's name and links
+	/// to it.
 	/// </summary>
 	public static class TooltipScraper {
 		private sealed class Piece {
@@ -344,26 +345,15 @@ namespace ATSAccessibility.UI.Tooltips {
 			});
 		}
 
-		// Two pieces share a row when they sit side by side: they overlap vertically by at least
-		// half the height of the shorter one and do not overlap horizontally. A header over its
-		// text is never one row, however their boxes overlap. Without usable geometry (nothing
-		// laid out yet) every piece is its own row, in hierarchy order.
+		// Rows are read in the order the tooltip holds its texts, which is the order its designer
+		// laid them out, header first. Geometry decides one thing only: whether a piece sits
+		// beside the ones before it, and so belongs on their line. Two pieces sit side by side
+		// when they overlap vertically by at least half the height of the shorter one and do not
+		// overlap horizontally. (Top-to-bottom positions are not used: a tooltip that has just
+		// come up has often not placed its blocks yet.)
 		private static List<List<Piece>> Rows(List<Piece> pieces) {
 			var rows = new List<List<Piece>>();
-			bool measured = false;
-			foreach (var piece in pieces)
-				if (piece.Top - piece.Bottom > 0.001f && Math.Abs(piece.Top - pieces[0].Top) > 0.001f) measured = true;
-			if (!measured) {
-				foreach (var piece in pieces) rows.Add(new List<Piece> { piece });
-				return rows;
-			}
-
-			var sorted = new List<Piece>(pieces);
-			sorted.Sort((a, b) => {
-				int byTop = b.Top.CompareTo(a.Top);
-				return byTop != 0 ? byTop : a.Order.CompareTo(b.Order);
-			});
-			foreach (var piece in sorted) {
+			foreach (var piece in pieces) {
 				List<Piece> row = rows.Count > 0 ? rows[rows.Count - 1] : null;
 				if (row != null && Beside(row, piece)) row.Add(piece);
 				else rows.Add(new List<Piece> { piece });
