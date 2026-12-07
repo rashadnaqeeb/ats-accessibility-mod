@@ -1,0 +1,162 @@
+using System.Collections.Generic;
+using Eremite;
+using Eremite.Controller;
+using Eremite.Services;
+using UnityEngine;
+
+namespace ATSAccessibility.Map.Scanner {
+	/// <summary>
+	/// The world map's scanner: its categories, its backend, and the hex cursor.
+	///
+	/// Categories, in spoken order:
+	/// - Settlements: the capital and the towns of this cycle.
+	/// - Biomes: every revealed hex a settlement could stand on, an item per biome; split into the
+	///   hexes the player can embark on now and the rest.
+	/// - World events.
+	/// - Modifiers, positive and negative.
+	/// - Seals (the game shows these through the fog).
+	/// - Unknown places: the markers under the fog, which may be an event or a modifier.
+	///
+	/// A hex is a <see cref="ScanPos"/> of the x and z of the game's cube coordinates.
+	/// </summary>
+	internal sealed class WorldScanner: MapScanner {
+		public const string Settlements = "settlements";
+		public const string Biomes = "biomes";
+		public const string Events = "events";
+		public const string Modifiers = "modifiers";
+		public const string Seals = "seals";
+		public const string Unknown = "unknown";
+
+		public const string Available = "available";
+		public const string Unavailable = "unavailable";
+		public const string Positive = "positive";
+		public const string Negative = "negative";
+
+		public override string Id => "worldmap";
+		public override string MapName => Loc.T("map.world.name");
+		public override bool Loaded => HexMap.Loaded;
+		protected override object MapIdentity => HexMap.Loaded ? WorldController.Instance : null;
+		protected override MapKeys Keys => HexMap.Keys;
+
+		public static ScanPos Pos(Vector3Int cube) => new ScanPos(cube.x, cube.z);
+		public static Vector3Int Cube(ScanPos position) => new Vector3Int(position.X, -position.X - position.Y, position.Y);
+
+		public override ScanPos? Cursor => HexMap.Loaded ? Pos(HexMap.Cursor.Position) : (ScanPos?)null;
+
+		protected override void MoveCursor(ScanPos position) => HexMap.Cursor.JumpTo(Cube(position), announce: false);
+		protected override string Describe(ScanPos position) => HexReadout.Describe(Cube(position));
+		protected override void OpenPlaceDetails(ScanPos position) => HexDetails.Open(HexInfo.At(Cube(position)));
+
+		// The world map is a dozen hexes across: the Civ V mod's scale.
+		protected override void BeepScale(out double panSteps, out double stepsPerSemitone) {
+			panSteps = 12;
+			stepsPerSemitone = 1;
+		}
+
+		protected override IScanGeometry CreateGeometry(ScanDirectionWords words) => new HexScanGeometry(words);
+
+		protected override void BuildTaxonomy(ScanTaxonomy taxonomy) {
+			taxonomy.Add(new ScanCategoryDef(Settlements, ScanLabel.Key("scanner.world.settlements")));
+			taxonomy.Add(new ScanCategoryDef(Biomes, ScanLabel.Key("scanner.world.biomes")))
+				.Sub(Available, ScanLabel.Key("scanner.world.biomes.available"))
+				.Sub(Unavailable, ScanLabel.Key("scanner.world.biomes.unavailable"));
+			taxonomy.Add(new ScanCategoryDef(Events, ScanLabel.Key("scanner.world.events")));
+			taxonomy.Add(new ScanCategoryDef(Modifiers, ScanLabel.Key("scanner.world.modifiers")))
+				.Sub(Positive, ScanLabel.Key("scanner.world.modifiers.positive"))
+				.Sub(Negative, ScanLabel.Key("scanner.world.modifiers.negative"));
+			taxonomy.Add(new ScanCategoryDef(Seals, ScanLabel.Key("scanner.world.seals")));
+			taxonomy.Add(new ScanCategoryDef(Unknown, ScanLabel.Key("scanner.world.unknown")));
+		}
+
+		protected override IEnumerable<IScanBackend> CreateBackends() {
+			yield return new WorldBackend();
+		}
+	}
+
+	/// <summary>
+	/// Everything on the world map. Each hex is one thing at most, by the same order the game's
+	/// own hover tooltip decides what a hex is: under fog a seal or an unknown marker; otherwise
+	/// capital or town, seal, modifier, event, and else its biome.
+	///
+	/// "Revealed" is the tooltip's test, which reaches one hex into the fog. The game's
+	/// <c>GetRevealedEvent</c> and <c>GetRevealedModifier</c> make up a model for a hex that has
+	/// none yet and save it, so they are only called for hexes that pass that test, where the game
+	/// has called them already.
+	/// </summary>
+	internal sealed class WorldBackend: IScanBackend {
+		public string Name => "worldmap";
+
+		private struct Kind {
+			public string Category;
+			public string Sub;
+			public string Name;
+		}
+
+		private static Kind? Classify(Vector3Int position) {
+			var map = WorldMB.WorldMapService;
+			var state = MB.WorldStateService;
+			if (!map.InBounds(position) || !map.FieldsMap.TryGetValue(position, out var field) || field == null) return null;
+			bool revealed = map.IsRevealed(position, 1);
+
+			if (state.HasSeal(position))
+				return new Kind { Category = WorldScanner.Seals, Sub = ScanTaxonomy.All, Name = state.GetSealModel(position).displayName.Text };
+			if (!revealed) {
+				if (!state.HasModifier(position) && !state.HasEvent(position)) return null;
+				return new Kind {
+					Category = WorldScanner.Unknown, Sub = ScanTaxonomy.All,
+					Name = TextsGatekeeper.GetText("WorldUI_FieldTooltip_HiddenObject_Header"),
+				};
+			}
+			if (map.IsCapital(position)) {
+				// The capital covers its hex and the ring around it: it is listed once, at its centre.
+				if (position != Vector3Int.zero) return null;
+				return new Kind { Category = WorldScanner.Settlements, Sub = ScanTaxonomy.All, Name = state.GetDisplayNameFor(position) };
+			}
+			if (map.IsCity(position))
+				return new Kind { Category = WorldScanner.Settlements, Sub = ScanTaxonomy.All, Name = state.GetDisplayNameFor(position) };
+			if (state.HasModifier(position)) {
+				var effect = state.GetRevealedModifierModel(position).effect;
+				return new Kind {
+					Category = WorldScanner.Modifiers,
+					Sub = effect.IsPositive ? WorldScanner.Positive : WorldScanner.Negative,
+					Name = effect.DisplayName,
+				};
+			}
+			if (state.HasEvent(position)) {
+				var model = MB.Settings.GetWorldEvent(state.GetRevealedEvent(position).model);
+				return new Kind { Category = WorldScanner.Events, Sub = ScanTaxonomy.All, Name = model.displayName.Text };
+			}
+			return new Kind {
+				Category = WorldScanner.Biomes,
+				Sub = map.CanBePicked(field) ? WorldScanner.Available : WorldScanner.Unavailable,
+				Name = field.Biome.displayName.Text,
+			};
+		}
+
+		public IEnumerable<ScanEntry> Scan() {
+			// The keys are copied: classifying a hex may make the game fill in a model.
+			foreach (var position in new List<Vector3Int>(WorldMB.WorldMapService.FieldsMap.Keys)) {
+				var kind = Classify(position);
+				if (kind == null) continue;
+				yield return new ScanEntry {
+					Backend = this,
+					Position = WorldScanner.Pos(position),
+					Category = kind.Value.Category,
+					Subcategory = kind.Value.Sub,
+					ItemName = TextUtil.StripRichText(kind.Value.Name),
+					Key = kind.Value.Category + ":" + position.x + ":" + position.z,
+				};
+			}
+		}
+
+		public bool Validate(ScanEntry entry, ScanPos? cursor) {
+			var kind = Classify(WorldScanner.Cube(entry.Position));
+			return kind != null && kind.Value.Category == entry.Category && kind.Value.Sub == entry.Subcategory;
+		}
+
+		public string FormatName(ScanEntry entry) {
+			var kind = Classify(WorldScanner.Cube(entry.Position));
+			return kind != null ? TextUtil.StripRichText(kind.Value.Name) : entry.ItemName;
+		}
+	}
+}

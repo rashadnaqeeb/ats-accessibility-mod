@@ -64,10 +64,11 @@ namespace ATSAccessibility.Map.Scanner {
 		private static string KeywordKey(int id, int n) => "ScnCustKw:" + id + ":" + n;
 
 		// Sorted by name without regard to case, the id breaking a tie, so the category cycle and
-		// the editor's list read in the same order.
+		// the editor's list read in the same order. The lowercased names are compared, as the Civ V
+		// mod did: folding to upper case instead would sort "_" after the letters, not before.
 		private void SortGroups() {
 			_groups.Sort((a, b) => {
-				int byName = string.Compare(a.Name, b.Name, StringComparison.OrdinalIgnoreCase);
+				int byName = string.CompareOrdinal((a.Name ?? "").ToLowerInvariant(), (b.Name ?? "").ToLowerInvariant());
 				return byName != 0 ? byName : a.Id.CompareTo(b.Id);
 			});
 		}
