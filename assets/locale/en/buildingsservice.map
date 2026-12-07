@@ -1,0 +1,14 @@
+buildingsservice.section.services = common.services
+buildingsservice.section.happiness = nav.poro.section.happiness
+buildingsservice.section.needs = nav.poro.section.needs
+buildingsservice.section.bait = nav.fishinghut.section.bait
+buildingsservice.section.lakes = nav.fishinghut.section.nearby_ponds
+buildingsservice.section.goods = common.goods
+buildingsservice.section.haulers = nav.storage.section.haulers
+buildingsservice.section.abilities = common.abilities
+buildingsservice.house.locked = common.locked
+buildingsservice.effect.active = common.active_lower
+buildingsservice.effect.workers = nav.institution.effect.requires_workers workers
+buildingsservice.goods.minimum_value = nav.storage.reserve_suffix amount
+buildingsservice.goods.tracked = overlay.orders.tracked
+buildingsservice.view.search = handler.settlekey.search
