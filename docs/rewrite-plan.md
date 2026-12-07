@@ -207,3 +207,5 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
   - Not tested: highlighted relics, reward chases, seal candidates, the beep by ear.
 - K2 small fix merged (an icon is dropped when the text beside it names it in another form).
 - K1 merged again at be8ab7a: Enter expands or collapses a group; held Backspace repeats only where a node sets `SecondaryRepeats` (touched `src/Input`). T1 check queued.
+- X1 follow-up merged and X1 settled 2026-12-07: no direction limit, custom categories capped at two (0 and Minus), Equals jumps to the entry. Message X1 for scanner fixes.
+  - From T1: on the map the mod's Minus and Equals now hide the game's own slower and faster keys (the mod has 1 to 4 and Space). Game hotkeys on keys the mod does not bind still reach the game on the bare map.
