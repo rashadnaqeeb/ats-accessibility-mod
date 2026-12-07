@@ -364,7 +364,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (model.category != null) doc.Line(model.category.displayName.Text);
 			// The game writes this label in capitals ("THREAT"), which a synthesizer may spell out.
 			if (model.label != null) doc.Line(GameData.Calm(model.label.displayName.Text));
-			doc.Fact(Loc.T("tooltips.danger"), model.dangerLevel.Localize());
+			doc.Fact(Loc.T("tooltips.danger"), GameData.Danger(model.dangerLevel));
 			doc.Text(model.Description);
 		}
 

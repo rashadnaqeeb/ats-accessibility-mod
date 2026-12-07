@@ -11,6 +11,8 @@
 		"other": "{count} stars"
 	},
 	"tooltips.amount_of": "{amount} {name}",
+	"_tooltips.villagers_of": "Villagers of one species: '3 Beavers'. {species} is the game's plural name for more than one.",
+	"tooltips.villagers_of": "{count} {species}",
 	"tooltips.category": "Category",
 	"tooltips.stored": "In storage",
 	"tooltips.good.sell_value": "Sells for {value} {currency}",
@@ -105,6 +107,10 @@
 	"tooltips.trader.can_assault": "Can be attacked",
 	"tooltips.trader.cannot_assault": "Cannot be attacked",
 	"tooltips.danger": "Danger",
+	"_tooltips.danger.regular": "The danger of a glade or of a glade event, after \"Danger:\" or after the event's name.",
+	"tooltips.danger.regular": "@Common_DangerLevel_Normal Regular",
+	"tooltips.danger.dangerous": "@Common_DangerLevel_Dangerous Dangerous",
+	"tooltips.danger.forbidden": "@Common_DangerLevel_Forbidden Forbidden",
 	"_tooltips.relic.after": "A threat or reward of a glade event that starts some time after the one before it. {time} is minutes and seconds, like 02:30.",
 	"tooltips.relic.after": "After {time}: {effect}",
 	"_tooltips.relic.next": "The next threat or reward of a glade event, with the time left on its running timer.",
@@ -142,7 +148,7 @@
 		"one": "{text} ({count} time)",
 		"other": "{text} ({count} times)"
 	},
-	"_tooltips.glade.event_danger": "A dangerous glade event inside a glade. {danger} is the game's word: Dangerous or Forbidden.",
+	"_tooltips.glade.event_danger": "A dangerous glade event inside a glade. {danger} is tooltips.danger.dangerous or .forbidden.",
 	"tooltips.glade.event_danger": "{name}, {danger}",
 	"tooltips.villager.needs_unmet": "Not met: {needs}",
 	"tooltips.worldfield.unexplored": "Unexplored",

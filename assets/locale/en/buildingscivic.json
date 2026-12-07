@@ -48,6 +48,8 @@
 	"buildingscivic.port.phase.collecting": "collecting goods",
 	"buildingscivic.port.phase.traveling": "under way",
 	"buildingscivic.port.phase.returned": "returned",
+	"_buildingscivic.port.no_category": "No blueprint category picked yet.",
+	"buildingscivic.port.no_category": "None",
 	"buildingscivic.port.category": "Blueprint category",
 	"buildingscivic.port.no_blueprint": "No blueprint this expedition",
 	"buildingscivic.port.blueprint": "Blueprint",

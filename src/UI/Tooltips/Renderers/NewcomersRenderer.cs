@@ -13,7 +13,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		protected override string Name(NewcomersGroup group) {
 			var names = new List<string>();
 			foreach (var entry in Villagers(group))
-				names.Add(GameData.Amount(entry.Value, entry.Key.GetDisplayNameFor(entry.Value)));
+				names.Add(GameData.Villagers(entry.Value, entry.Key));
 			return names.Count > 0 ? string.Join(", ", names) : null;
 		}
 
@@ -22,7 +22,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			// A group of one species is its own title: its line would only repeat it.
 			if (villagers.Count > 1)
 				foreach (var entry in villagers)
-					doc.Line(GameData.Amount(entry.Value, entry.Key.GetDisplayNameFor(entry.Value)), entry.Key);
+					doc.Line(GameData.Villagers(entry.Value, entry.Key), entry.Key);
 			else if (villagers.Count == 1)
 				doc.Link(villagers[0].Key);
 
