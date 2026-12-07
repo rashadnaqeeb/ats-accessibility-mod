@@ -121,6 +121,7 @@ namespace ATSAccessibility.Input {
 			_typeaheadShadowed.Clear();
 			int uiRank = _activeCats.IndexOf(InputCategory.UI);
 			bool typeahead = uiRank >= 0 && TypeaheadLive();
+			bool charactersFree = CharactersFree();
 			for (int rank = 0; rank < _activeCats.Count; rank++) {
 				var cat = _activeCats[rank];
 				for (int i = 0; i < _actions.Count; i++) {
@@ -128,6 +129,7 @@ namespace ATSAccessibility.Input {
 					if (a.Category != cat) continue;
 					for (int j = 0; j < a.Bindings.Count; j++) {
 						var b = a.Bindings[j];
+						if (b is CharBinding && !charactersFree) continue; // it is text being typed
 						if (typeahead && rank > uiRank && TypesCharacter(b)) {
 							_typeaheadShadowed.Add(b);
 							continue; // claimed by the type-ahead
@@ -150,6 +152,14 @@ namespace ATSAccessibility.Input {
 
 		// Bindings this frame's type-ahead rule took out of the live set.
 		private static readonly HashSet<InputBinding> _typeaheadShadowed = new HashSet<InputBinding>();
+
+		// Whether a typed character may fire a binding: not while the focused screen is a line the
+		// player types into, nor in the middle of a type-ahead search.
+		private static bool CharactersFree() {
+			var screen = ATSAccessibility.Screens.ScreenManager.Current;
+			if (screen != null && screen.TakesTypedText) return false;
+			return !(ATSAccessibility.UI.Navigation.Active is ATSAccessibility.UI.GraphNavigator nav && nav.Searching);
+		}
 
 		private static bool TypeaheadLive() {
 			try {

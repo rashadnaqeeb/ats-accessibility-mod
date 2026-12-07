@@ -86,12 +86,14 @@ namespace ATSAccessibility.Screens.Mod {
 			}
 			foreach (var control in keyboard.allKeys) {
 				if (!control.wasPressedThisFrame || !Bindable(control.keyCode)) continue;
-				Pressed(new KeyboardBinding(control.keyCode, keyboard.ctrlKey.isPressed, keyboard.shiftKey.isPressed, keyboard.altKey.isPressed));
+				// The question mark is bound as the character, so it stays itself on every layout.
+				if (TypedText.Contains('?')) Pressed(new CharBinding('?'));
+				else Pressed(new KeyboardBinding(control.keyCode, keyboard.ctrlKey.isPressed, keyboard.shiftKey.isPressed, keyboard.altKey.isPressed));
 				return;
 			}
 		}
 
-		private void Pressed(KeyboardBinding key) {
+		private void Pressed(Input.InputBinding key) {
 			var action = _setting.Action;
 			if (KeyRebinding.TypesSearch(action, key)) {
 				Say(Loc.T("mod.rebind.types", new { key = key.DisplayName }));

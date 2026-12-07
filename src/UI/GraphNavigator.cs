@@ -555,6 +555,9 @@ namespace ATSAccessibility.UI {
 		public bool TypeaheadLive => Screen != null && !Screen.CapturesRawInput && Screen.AllowsTypeahead
 			&& FocusMode.Active && _graph?.CurrentNode != null;
 
+		/// <summary>A type-ahead search is under way: the next typed character belongs to it.</summary>
+		public bool Searching => _search.IsSearchActive || _search.HasBuffer;
+
 		public override void TickTypeahead() {
 			// The keys belong to someone else (a game text field, a mod text entry, a raw-capture
 			// screen): the same stand-down the input dispatch observes, so typed letters never search.

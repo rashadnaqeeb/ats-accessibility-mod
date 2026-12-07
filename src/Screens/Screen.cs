@@ -80,6 +80,10 @@ namespace ATSAccessibility.Screens {
 		/// letters are map shortcuts.</summary>
 		public virtual bool AllowsTypeahead => true;
 
+		/// <summary>The screen is a line the player types into: typed characters are its text and fire
+		/// no key binding (the question mark for help).</summary>
+		public virtual bool TakesTypedText => false;
+
 		private static readonly ATSAccessibility.Input.InputCategory[] UiOnly = { ATSAccessibility.Input.InputCategory.UI };
 
 		/// <summary>The input categories this screen uses while it's the TOP screen, in priority order
