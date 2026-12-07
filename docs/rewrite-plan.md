@@ -175,4 +175,4 @@ For each report: read it, check the diff stays within the owned files, merge, bu
   - Shortcuts into a named HUD stop need K1's `FocusStop` fix.
   - Not tested: ore, glade contents with glade info, physical keys.
   - For L1: plurals pick one of two strings by count, wrong for Russian and Polish. Needs plural forms in the localization layer before translating.
-  - Open with the owner: hex direction names are the old mod's and sit 30 degrees off the screen ("east" is up-right). Kept as today until the owner says otherwise.
+  - Hex handling, owner's decision 2026-12-07: bring it in from the Civ V mod (`/Users/rashadnaqeeb/Documents/access-mods/civ-v/Civ-V-Access`: `src/dlc/UI/InGame/CivVAccess_HexGeom.lua`, `CivVAccess_CursorCore.lua`, its README's cursor section). Pointy-top hexes keep its keys Q A Z E D C; if this game's hexes are flat-top, use Q W E Z X C. The game's `WorldMapUtils.AxialToWorld` reads as flat-top; the owner remembers pointy-top; T1 is probing the live screen. Then K3 does it, and W1's scanner uses the same geometry.
