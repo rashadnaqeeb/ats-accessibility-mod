@@ -329,3 +329,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - R3 play-through sent to T1 in three legs, the first with a fresh context: tutorial 1; a full settlement; the end, the world map and the next embark.
 - R2 618dd43 merged (plural entries, default keys give way).
 - L1's tools step merged. After changing an English string, run `python3 tools/strings/loc.py record` and commit what it writes.
+- R2's second step merged (passed by T1), R2 settled. Prism: the vendored dll reports 0.18.3; D1 checks.
