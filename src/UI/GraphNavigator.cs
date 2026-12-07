@@ -83,6 +83,12 @@ namespace ATSAccessibility.UI {
 				_live.Rebaseline();
 			}
 			_graph = screen != null ? new KeyGraph(() => BuildRender(screen), _state) : null;
+			// A screen whose focus is remembered (focus coming back to it from a popup or a child
+			// screen) must have its focused node at once: the next key reads it, and HasFocus is
+			// asked before the next idle render is due. So render now, and let the next EnsureFocus
+			// render too rather than wait out the idle throttle.
+			_lastIdleRender = int.MinValue;
+			if (_graph != null && _state.CurKey != null) _graph.Rerender();
 		}
 
 		public override void ScreenClosed(Screens.Screen screen) {
@@ -243,6 +249,9 @@ namespace ATSAccessibility.UI {
 		// ---- input ----
 
 		public override bool OnInputJustPressed(InputAction action) {
+			// A remembered focus with no render behind it yet (a build that failed at attach): try
+			// again now, so the key acts on the focused node instead of falling through.
+			if (_graph != null && _graph.Current == null && _state.CurKey != null) _graph.Rerender();
 			if (_search.IsSearchActive) {
 				if (_searchFocusId != null && !_searchFocusId.Equals(_graph?.CurrentNode?.Id))
 					ClearSearch(announce: false); // focus moved under us → results are stale
