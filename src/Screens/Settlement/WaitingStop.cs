@@ -2,6 +2,7 @@ using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
+using Eremite.Buildings.View;
 using Eremite.Trade.Controller;
 using Eremite.Trade.View;
 using Eremite.View.HUD;
@@ -13,7 +14,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// The HUD's second stop: what the game is holding for the player. Each line is the game's own
 	/// indicator or button, present only while the game shows it and something waits behind it:
 	/// blueprints to pick, a cornerstone to pick, newcomers at the gate, orders to pick, orders
-	/// ready to hand in, trade routes to collect. Enter presses the game's control, which opens
+	/// ready to hand in, trade routes to collect, a trader, the Forsaken Altar. Enter presses the game's control, which opens
 	/// the game's popup. With nothing waiting the stop declares nothing and is not in the Tab order.
 	/// </summary>
 	internal static class WaitingStop {
@@ -59,6 +60,12 @@ namespace ATSAccessibility.Screens.Settlement {
 						ControlNodes.Button(indicator.button, () => Loc.T("settlement.waiting.trader", new { name = indicator.trader.displayName.Text }))
 							.WithDetails(Details.Of(() => indicator.visit)));
 				}
+
+			// A pick at the Forsaken Altar, open only while the storm lasts: the same kind of marker.
+			// Its click opens the altar.
+			var altar = HudViews.Get<AltarIndicator>();
+			if (altar != null && GraphBuilderControls.Shown(altar) && GameMB.AltarService.HasActivePick())
+				b.Button(altar.button, () => Loc.T("settlement.waiting.altar", new { time = StatusStop.Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()) }));
 
 			b.PopContext();
 		}

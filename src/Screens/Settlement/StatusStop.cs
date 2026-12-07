@@ -8,6 +8,7 @@ using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
 using Eremite.Model.State;
+using Eremite.Services;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Goals;
 using Eremite.View.HUD.Hostility;
@@ -24,8 +25,9 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// The HUD's third stop: how the settlement stands. Reputation and the queen's impatience (the
 	/// two halves of the game's bar, in the words of their own tooltips), hostility, the season
 	/// and the time left in it, and the smaller gauges the HUD shows when they apply: difficulty,
-	/// corruption, the water tanks, the woodcutters. Then the game's alerts, and three lists that
-	/// start collapsed: forest mysteries, the settlement's effects, and cornerstones and perks.
+	/// corruption, the water tanks, the woodcutters. Then the game's alerts, and four lists that
+	/// start collapsed: forest mysteries, what the land offers (under the biome's name), the
+	/// settlement's effects, and cornerstones and perks.
 	///
 	/// A line that is a button in the game is one here, and Enter clicks it. Space reads the
 	/// details of anything.
@@ -34,6 +36,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		public const string Key = "status";
 
 		private static readonly ControlId MysteriesId = ControlId.Structural("settlement:status:mysteries");
+		private static readonly ControlId LandId = ControlId.Structural("settlement:status:land");
 		private static readonly ControlId EffectsId = ControlId.Structural("settlement:status:effects");
 		private static readonly ControlId PerksId = ControlId.Structural("settlement:status:perks");
 
@@ -46,6 +49,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			Goals(b);
 			Alerts(b);
 			Mysteries(b);
+			Land(b);
 			Effects(b);
 			Perks(b);
 			b.PopContext();
@@ -60,13 +64,47 @@ namespace ATSAccessibility.Screens.Settlement {
 			foreach (bool positive in new[] { true, false })
 				foreach (ReputationBarTooltipTrigger half in halves) {
 					if (half.positive != positive || !GraphBuilderControls.Shown(half)) continue;
-					b.Line(half, () => half.GetHeader()).WithDetails(Details.OfText(() => half.GetHeader(), () => half.GetDesc()));
+					b.Line(half, () => half.GetHeader()).WithDetails(Details.OfText(() => half.GetHeader(),
+						() => half.positive ? half.GetDesc() + "\n" + ReputationFacts() : half.GetDesc()));
 				}
 
 			// The countdown the game starts when impatience is full.
 			var grace = HudViews.Get<GracePeriodTimer>();
 			if (grace != null)
 				b.Line(grace, () => Loc.T("settlement.status.grace", new { time = Duration(GameMB.StateService.GameObjectives.gracePeriodLeft) }));
+		}
+
+		// Where the reputation so far came from, and the markers on the bar: the reputation that
+		// brings the next blueprint, and the next charge of the Forsaken Altar.
+		private static string ReputationFacts() {
+			var lines = new List<string>();
+			From(lines, ReputationChangeSource.Order, "ReputationSource_Orders");
+			From(lines, ReputationChangeSource.Resolve, "ReputationSource_Resolve");
+			From(lines, ReputationChangeSource.Relics, "ReputationSource_Relics");
+			int win = GameMB.ReputationService.GetReputationToWin();
+			for (int i = 1; i < win; i++)
+				if (i > GameMB.ReputationService.Reputation.Value && GameMB.ReputationRewardsService.HasRewardFor(i)) {
+					lines.Add(Loc.T("settlement.status.next_blueprint", new { reputation = i }));
+					break;
+				}
+			int altar = GameMB.EffectsService.IsAltarActive() ? NextAltarCharge() : 0;
+			if (altar > 0) lines.Add(Loc.T("settlement.status.next_altar", new { reputation = altar }));
+			return string.Join("\n", lines);
+		}
+
+		private static void From(List<string> lines, ReputationChangeSource source, string gameKey) {
+			float gained = GameMB.ReputationService.GetReputationGainedFrom(source);
+			if (gained > 0f)
+				lines.Add(Loc.T("settlement.status.reputation_from", new { amount = QuickReadouts.Number(gained), source = GameData.Text(gameKey) }));
+		}
+
+		/// <summary>The reputation at which the Forsaken Altar next gets a charge, as the bar marks
+		/// it, or 0 when there is none left.</summary>
+		internal static int NextAltarCharge() {
+			int from = Math.Max(GameMB.StateService.Altar.lastPickedCharge, (int)GameMB.ReputationService.Reputation.Value) + 1;
+			for (int i = from; i < GameMB.ReputationService.GetReputationToWin(); i++)
+				if (GameMB.AltarService.HasChargeFor(i)) return i;
+			return 0;
 		}
 
 		// ---- hostility ----
@@ -96,7 +134,22 @@ namespace ATSAccessibility.Screens.Settlement {
 				.With(new NodeAnnouncement(() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null))
 				// The calendar's tooltip ends in "... starts in:" and shows the time beside it.
 				.WithDetails(Details.OfText(() => calendar.GetTooltipText() + " " + Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()),
-					() => SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null));
+					() => Spoken.Join(SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null, NextCornerstone())));
+
+			// Between visits the newcomers' button stays on the HUD, greyed out, and its tooltip
+			// says when the next group comes. While a group waits it is in the "waiting" stop.
+			var newcomers = HudViews.Control<NewcomersPopupButton>();
+			if (newcomers != null && GraphBuilderControls.Shown(newcomers) && !GameMB.NewcomersService.AreNewcomersWaitning())
+				b.AddItem(ControlId.Referenced(newcomers, "settlement:status:newcomers"), GraphNodes.Text(newcomers.GetTooltipDesc));
+		}
+
+		// The date of the next cornerstone pick: the first the biome has after today.
+		private static string NextCornerstone() {
+			GameDate today = GameMB.CalendarService.GameDate;
+			SeasonRewardModel next = null;
+			foreach (SeasonRewardModel reward in GameMB.Biome.seasons.SeasonRewards)
+				if (reward.Date > today && (next == null || reward.Date < next.Date)) next = reward;
+			return next == null ? null : Loc.T("settlement.status.next_cornerstone", new { season = next.season.Localize(), year = next.year });
 		}
 
 		private static bool SeasonLocked(CalendarDisplay calendar) => GraphBuilderControls.Shown(calendar.lockTooltipTrigger);
@@ -165,6 +218,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				b.Button(woodcutters.button, () => Woodcutters(woodcutters))
 					.WithResult(() => Woodcutters(woodcutters))
 					.WithRightClick(woodcutters.button, () => Woodcutters(woodcutters))
+					// The button's axe turns red when one more would raise the hostility level.
+					.With(new NodeAnnouncement(() => woodcutters.WillNextWoodcutterRaiseHostilityLevel() ? Loc.T("settlement.status.woodcutters.red") : null))
 					.With(GraphNodes.TooltipPart(() => Loc.T("settlement.status.woodcutters.hint")))
 					// The game's tooltip explains the button by mouse buttons: the mod's own words.
 					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => Loc.T("settlement.status.woodcutters.hint")));
@@ -267,6 +322,35 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (active) return Loc.T("settlement.status.mystery.active");
 			if (reached) return Loc.T("settlement.status.mystery.season", new { season = model.Season.Localize() });
 			return Loc.T("settlement.status.mystery.hostility", new { level, season = model.Season.Localize() });
+		}
+
+		// ---- what the land offers ----
+
+		// The other half of the game's list of conditions: the biome's soil, the goods its deposits
+		// give and the goods its trees give.
+		private static void Land(GraphBuilder b) {
+			if (MB.TutorialService.IsAnyTutorial(GameMB.Biome)) return;
+			b.BeginGroup(LandId, GraphNodes.Group(() => GameMB.Biome.displayName.Text)
+				.WithDetails(Details.OfText(() => GameMB.Biome.displayName.Text, () => GameMB.Biome.description.Text)));
+			if (b.IsExpanded(LandId)) {
+				b.Line("settlement:status:soil", () => Loc.T("settlement.status.soil", new {
+					soil = GameMB.FitnessService.NoGrassOnMap() ? GameData.Text(Texts.None) : GameMB.Biome.soilGrade.Text }));
+				Goods(b, "deposit", "settlement.status.deposits", GameMB.Biome.GetDepositsGoods());
+				Goods(b, "tree", "settlement.status.trees", GameMB.Biome.GetTreesGoods());
+			}
+			b.EndGroup();
+		}
+
+		private static void Goods(GraphBuilder b, string kind, string nameKey, IEnumerable<GoodModel> goods) {
+			bool open = false;
+			foreach (GoodModel good in goods) {
+				if (good == null) continue;
+				if (!open) b.PushContext(Loc.T(nameKey), Loc.T("common.role.list"));
+				open = true;
+				b.AddItem(ControlId.Structural("settlement:status:" + kind + ":" + good.Name),
+					GraphNodes.Text(() => good.displayName.Text).WithDetails(Details.Of(good)));
+			}
+			if (open) b.PopContext();
 		}
 
 		// ---- effects ----

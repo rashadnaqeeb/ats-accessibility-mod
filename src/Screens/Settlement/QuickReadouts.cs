@@ -5,6 +5,7 @@ using ATSAccessibility.Input;
 using ATSAccessibility.Map;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
 using Eremite.View.HUD;
@@ -85,7 +86,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		}
 
 		// The reputation bar's own rounding (its tooltip shows two decimals).
-		private static string Number(float value) => value.RoundTo(2).ToString("0.##", CultureInfo.CurrentCulture);
+		internal static string Number(float value) => value.RoundTo(2).ToString("0.##", CultureInfo.CurrentCulture);
 
 		// ---- V ----
 
@@ -151,7 +152,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				var objectives = new List<string>();
 				foreach (OrderHUDObjectiveSlot objective in slot.objectiveSlots)
 					if (GraphBuilderControls.Shown(objective) && !string.IsNullOrWhiteSpace(objective.text.text))
-						objectives.Add(objective.text.text);
+						objectives.Add(OrderObjectiveRenderer.Qualified(objective.text.text, objective.lastLogic, objective.lastState));
 				lines.Add(objectives.Count == 0 ? slot.nameText.text
 					: Loc.T("settlement.readout.orders.text", new { order = slot.nameText.text, objectives = Spoken.Join(objectives) }));
 			}
