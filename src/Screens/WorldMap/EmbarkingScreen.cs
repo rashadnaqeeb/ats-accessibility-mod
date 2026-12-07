@@ -240,7 +240,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				var it = item;
 				b.AddItem(ControlId.Referenced(it.State, "worldmap:embark:bonus:" + it.Kind + ":" + it.Name + ":" + it.Amount),
 					ControlNodes.Toggle(it.Button, it.Picked, it.Label)
-						.WithValue(() => Loc.T(it.Cost == 1 ? "worldmap.embark.cost_one" : "worldmap.embark.cost", new { count = it.Cost }))
+						.WithValue(() => Localization.Plurals.Text("worldmap.embark.cost", it.Cost, new { count = it.Cost }))
 						.WithDetails(it.Details)
 						.WithResult(() => Loc.T(it.Picked() ? "worldmap.embark.bonus_picked" : "worldmap.embark.bonus_removed",
 							new { points = Spoken.Join(BasePoints(pick), pick.bonusPointsCounter.text == "0" ? null : BonusPoints(pick)) }))
@@ -323,7 +323,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			if (!pick.IsCaravanPicked()) return Loc.T("worldmap.embark.no_caravan");
 			int left = pick.CalculateTotalPointsLeft();
 			if (left >= 0) return null;
-			return Loc.T(left == -1 ? "worldmap.embark.over_budget_one" : "worldmap.embark.over_budget", new { count = -left });
+			return Localization.Plurals.Text("worldmap.embark.over_budget", -left, new { count = -left });
 		}
 	}
 }

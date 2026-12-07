@@ -89,7 +89,7 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		private static string SoilName(int tiles)
-			=> Loc.T(tiles == 1 ? "scanner.settlement.soil.one" : "scanner.settlement.soil.many",
+			=> Localization.Plurals.Text("scanner.settlement.soil.tiles", tiles,
 				new { name = Loc.T("map.tile.ground.grass"), count = tiles });
 
 		// Free fertile soil: grass with no building on it, not under fog.

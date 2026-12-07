@@ -42,7 +42,6 @@
   "map.hex.unexplored.seal": "ยังไม่สำรวจ, {seal}",
   "map.hex.unexplored.object": "ยังไม่สำรวจ, {name}",
   "map.hex.seal": "ผนึก: {name}",
-  "map.hex.seal.fragments": "{seal}, {count} ชิ้นส่วน",
   "map.hex.event": "เหตุการณ์: {name}",
   "map.hex.out_of_reach": "เกินระยะ",
   "map.hex.refused": "ไม่พร้อมใช้งาน",

@@ -18,7 +18,5 @@
   "settlement.readout.species.none": "ไม่มีเผ่าพันธุ์อยู่",
   "settlement.readout.species.text": "{species} {population}, กำลังใจ {resolve} จาก {threshold}",
   "settlement.readout.orders.none": "ไม่มีคำสั่งที่ติดตาม",
-  "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.time.minutes": "{minutes} นาที",
-  "settlement.time.seconds": "{seconds} วินาที"
+  "settlement.readout.orders.text": "{order}: {objectives}"
 }

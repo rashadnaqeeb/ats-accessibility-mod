@@ -54,7 +54,10 @@
 	"settlement.status.mystery.negative": "negative",
 	"settlement.status.effects": "@GameUI_BuildingPanel_Tab_Effects Effects",
 	"settlement.status.perks": "Cornerstones and perks",
-	"settlement.status.stacks": "{name}, {stacks} times",
+	"settlement.status.stacks": {
+		"one": "{name}, {count} time",
+		"other": "{name}, {count} times"
+	},
 	"settlement.species.name": "@Common_Species Species",
 	"settlement.species.all": "All species",
 	"settlement.species.col.resolve": "@GameUI_RaceResolveBarTooltip_MainHeader Resolve",
@@ -95,10 +98,14 @@
 	"settlement.readout.orders.text": "{order}: {objectives}",
 	"settlement.readout.species.unrewarded": "{species} {population}, resolve {resolve}",
 	"settlement.readout.species.target": "heading to {target}",
-	"settlement.time.minutes": "{minutes} minutes",
-	"settlement.time.seconds": "{seconds} seconds",
-	"settlement.time.minute": "1 minute",
-	"settlement.time.second": "1 second",
+	"settlement.time.minutes": {
+		"one": "{count} minute",
+		"other": "{count} minutes"
+	},
+	"settlement.time.seconds": {
+		"one": "{count} second",
+		"other": "{count} seconds"
+	},
 	"_settlement.time.both": "{minutes} and {seconds} are whole phrases already, like '2 minutes' and '30 seconds'.",
 	"settlement.time.both": "{minutes} {seconds}"
 }

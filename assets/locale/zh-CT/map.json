@@ -42,7 +42,6 @@
   "map.hex.unexplored.seal": "未探索，{seal}",
   "map.hex.unexplored.object": "未探索，{name}",
   "map.hex.seal": "封印：{name}",
-  "map.hex.seal.fragments": "{seal}，{count} 個碎片",
   "map.hex.event": "事件：{name}",
   "map.hex.out_of_reach": "超出範圍",
   "map.hex.refused": "不可用",

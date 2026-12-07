@@ -42,7 +42,6 @@
   "map.hex.unexplored.seal": "Не исследовано, {seal}",
   "map.hex.unexplored.object": "Не исследовано, {name}",
   "map.hex.seal": "Печать: {name}",
-  "map.hex.seal.fragments": "{seal}, фрагментов: {count}",
   "map.hex.event": "Событие: {name}",
   "map.hex.out_of_reach": "Вне досягаемости",
   "map.hex.refused": "Недоступно",

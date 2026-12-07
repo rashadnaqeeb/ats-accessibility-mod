@@ -97,12 +97,18 @@
 	"maptools.trees.all.selected": "{count} selected",
 	"maptools.trees.all.none": "None marked",
 	"maptools.trees.nothing": "Nothing selected",
-	"maptools.trees.edge.one": "{count} tree near glade edge. {key} to confirm",
-	"maptools.trees.edge.many": "{count} trees near glade edge. {key} to confirm",
-	"maptools.trees.marked": "Marked {count} tree",
-	"maptools.trees.marked.many": "Marked {count} trees",
-	"maptools.trees.unmarked": "Unmarked {count} tree",
-	"maptools.trees.unmarked.many": "Unmarked {count} trees",
+	"maptools.trees.edge": {
+		"one": "{count} tree near glade edge. {key} to confirm",
+		"other": "{count} trees near glade edge. {key} to confirm"
+	},
+	"maptools.trees.marked.count": {
+		"one": "Marked {count} tree",
+		"other": "Marked {count} trees"
+	},
+	"maptools.trees.unmarked.count": {
+		"one": "Unmarked {count} tree",
+		"other": "Unmarked {count} trees"
+	},
 
 	"maptools.bookmark.set": "Bookmark set",
 	"maptools.bookmark.setNumbered": "Bookmark {slot} set",
@@ -119,16 +125,27 @@
 	"maptools.range.no_resources": "No resources in range",
 	"maptools.range.no_deposits": "No gathering nodes in range",
 	"maptools.range.no_lakes": "No fishing ponds in range",
-	"maptools.range.house": "{count} house",
-	"maptools.range.houses": "{count} houses",
-	"maptools.range.institution": "{count} service building",
-	"maptools.range.institutions": "{count} service buildings",
-	"maptools.range.decoration": "{count} decoration",
-	"maptools.range.decorations": "{count} decorations",
+	"maptools.range.houses": {
+		"one": "{count} house",
+		"other": "{count} houses"
+	},
+	"maptools.range.institutions": {
+		"one": "{count} service building",
+		"other": "{count} service buildings"
+	},
+	"maptools.range.decorations": {
+		"one": "{count} decoration",
+		"other": "{count} decorations"
+	},
 	"maptools.range.no_buildings": "No buildings in range",
-	"maptools.range.hearth_range": "Hearth range: {range} tiles",
-	"maptools.range.farm_field": "{count} farm field",
-	"maptools.range.farm_fields": "{count} farm fields",
+	"maptools.range.hearth_range": {
+		"one": "Hearth range: {range} tile",
+		"other": "Hearth range: {range} tiles"
+	},
+	"maptools.range.farm_fields": {
+		"one": "{count} farm field",
+		"other": "{count} farm fields"
+	},
 	"maptools.range.fertile_soil": "{count} fertile soil",
 	"maptools.range.no_fertile_soil": "No fertile soil in range",
 	"_maptools.range.reach": "A building that reaches the tile, or a hearth a building stands in, with the way to it.",
@@ -176,8 +193,10 @@
 	"maptools.workers.count_with": "{count}/{max}: {workers}",
 	"_maptools.workers.species_count": "The species name is already singular or plural, from the game.",
 	"maptools.workers.species_count": "{count} {species}",
-	"maptools.workers.automaton": "{count} {name} automaton",
-	"maptools.workers.automatons": "{count} {name} automatons",
+	"maptools.workers.automatons": {
+		"one": "{count} {name} automaton",
+		"other": "{count} {name} automatons"
+	},
 	"_maptools.workers.specialty": "A building specialization, the kind of bonus, and the species that have it, as in: Woodworking Efficiency (Beavers, Humans).",
 	"maptools.workers.specialty": "{specialty} {kind} ({species})",
 	"_maptools.workers.specialty_own": "One species' own specialization in a building, beside its name: Woodworking Efficiency.",

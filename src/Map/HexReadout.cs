@@ -128,7 +128,7 @@ namespace ATSAccessibility.Map {
 			if (seal == null) return null;
 			string text = Loc.T("map.hex.seal", new { name = seal.displayName.Text });
 			if (seal.minFragmentsToStart > 0)
-				text = Loc.T("map.hex.seal.fragments", new { seal = text, count = seal.minFragmentsToStart });
+				text = Localization.Plurals.Text("map.hex.seal.fragments", seal.minFragmentsToStart, new { seal = text, count = seal.minFragmentsToStart });
 			return text;
 		}
 

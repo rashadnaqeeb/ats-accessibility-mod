@@ -42,7 +42,6 @@
   "map.hex.unexplored.seal": "Sin explorar, {seal}",
   "map.hex.unexplored.object": "Sin explorar, {name}",
   "map.hex.seal": "Sello: {name}",
-  "map.hex.seal.fragments": "{seal}, {count} fragmentos",
   "map.hex.event": "Evento: {name}",
   "map.hex.out_of_reach": "Fuera de alcance",
   "map.hex.refused": "No disponible",

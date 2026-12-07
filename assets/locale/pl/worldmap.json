@@ -5,7 +5,6 @@
   "worldmap.bind.readout.level": "Informacje o poziomie",
   "worldmap.bind.cycle.end": "Zakończ cykl",
   "worldmap.bind.tutorials.open": "Samouczki",
-  "worldmap.cycle.years_left": "pozostało lat w cyklu: {count}",
   "worldmap.cycle.storm": "Nadchodzi burza zgnilizny",
   "worldmap.cycle.end": "Zakończ cykl",
   "worldmap.currencies.none": "Brak meta zasobów",

@@ -170,8 +170,8 @@ namespace ATSAccessibility.Screens.Settlement {
 			int total = Mathf.Max(0, Mathf.CeilToInt(seconds));
 			int minutes = total / 60;
 			int rest = total % 60;
-			string minutesPart = minutes == 1 ? Loc.T("settlement.time.minute") : Loc.T("settlement.time.minutes", new { minutes });
-			string secondsPart = rest == 1 ? Loc.T("settlement.time.second") : Loc.T("settlement.time.seconds", new { seconds = rest });
+			string minutesPart = Localization.Plurals.Text("settlement.time.minutes", minutes, new { count = minutes });
+			string secondsPart = Localization.Plurals.Text("settlement.time.seconds", rest, new { count = rest });
 			if (minutes == 0) return secondsPart;
 			if (rest == 0) return minutesPart;
 			return Loc.T("settlement.time.both", new { minutes = minutesPart, seconds = secondsPart });
@@ -410,7 +410,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		// The name and the amount the perk's icon carries, and how many times it is held.
 		private static string PerkName(PerkState perk) {
 			string name = Spoken.Effect(GameData.Effect(perk.name)) ?? Details.NameOf(perk);
-			return perk.stacks > 1 ? Loc.T("settlement.status.stacks", new { name, stacks = perk.stacks }) : name;
+			return perk.stacks > 1 ? Localization.Plurals.Text("settlement.status.stacks", perk.stacks, new { name, count = perk.stacks }) : name;
 		}
 	}
 }

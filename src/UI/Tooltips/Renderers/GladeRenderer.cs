@@ -72,7 +72,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					case GladeContents.Reward: {
 						// The tooltip writes a reward as its description, with the count beside it.
 						string text = ((EffectModel)item.Source).Description;
-						doc.Line(item.Count > 1 ? Loc.T("tooltips.glade.times", new { text, count = item.Count }) : text, item.Source);
+						doc.Line(item.Count > 1 ? Localization.Plurals.Text("tooltips.glade.times", item.Count, new { text, count = item.Count }) : text, item.Source);
 						break;
 					}
 					case GladeContents.Relic: {

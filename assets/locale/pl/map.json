@@ -42,7 +42,6 @@
   "map.hex.unexplored.seal": "Nieodkryte, {seal}",
   "map.hex.unexplored.object": "Nieodkryte, {name}",
   "map.hex.seal": "Pieczęć: {name}",
-  "map.hex.seal.fragments": "{seal}, fragmentów: {count}",
   "map.hex.event": "Wydarzenie: {name}",
   "map.hex.out_of_reach": "Poza zasięgiem",
   "map.hex.refused": "Niedostępne",

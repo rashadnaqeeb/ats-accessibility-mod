@@ -44,8 +44,10 @@
 	"map.cursor.coordinates.on": "Coordinates on",
 	"map.cursor.coordinates.off": "Coordinates off",
 	"map.cursor.skip.none": "no change till edge",
-	"map.cursor.skip.one": "{count} tile, {tile}",
-	"map.cursor.skip.many": "{count} tiles, {tile}",
+	"map.cursor.skip.tiles": {
+		"one": "{count} tile, {tile}",
+		"other": "{count} tiles, {tile}"
+	},
 
 	"map.tile.under_construction": "{name}, under construction",
 	"map.tile.relic": "{name}, {kind}",
@@ -56,8 +58,10 @@
 	"map.tile.ground.ruins": "Ruins",
 	"map.tile.ground.none": "Blocked",
 	"map.tile.impassable": "impassable",
-	"map.tile.cyst": "{count} Blightrot Cyst",
-	"map.tile.cysts": "{count} Blightrot Cysts",
+	"map.tile.cysts": {
+		"one": "{count} Blightrot Cyst",
+		"other": "{count} Blightrot Cysts"
+	},
 	"map.tile.villagers": "{count} {race}",
 
 	"map.glade.unknown": "glade-unknown",
@@ -109,7 +113,10 @@
 	"map.hex.unexplored.object": "Unexplored, {name}",
 	"map.hex.capital": "@WorldUI_Map_Capital Smoldering City",
 	"map.hex.seal": "Seal: {name}",
-	"map.hex.seal.fragments": "{seal}, {count} fragments",
+	"map.hex.seal.fragments": {
+		"one": "{seal}, {count} fragment",
+		"other": "{seal}, {count} fragments"
+	},
 	"map.hex.event": "Event: {name}",
 	"map.hex.out_of_reach": "Out of reach",
 	"map.hex.refused": "Unavailable",

@@ -8,7 +8,6 @@
   "scanner.prompt.space": "空格",
   "scanner.custom.name": "名稱：{name}",
   "scanner.custom.name.prompt": "名稱",
-  "scanner.settlement.soil.many": "{name},{count} 格",
   "scanner.settlement.glade.unknown": "未知林間空地",
   "scanner.settlement.glade.seal_candidate": "封印候選點",
   "scanner.world.biomes.available": "可啟程"

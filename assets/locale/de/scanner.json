@@ -8,7 +8,6 @@
   "scanner.prompt.space": "Leerzeichen",
   "scanner.custom.name": "Name: {name}",
   "scanner.custom.name.prompt": "Name",
-  "scanner.settlement.soil.many": "{name}, {count} Felder",
   "scanner.settlement.glade.unknown": "Unbekannte Lichtung",
   "scanner.settlement.glade.seal_candidate": "Siegel-Kandidat",
   "scanner.world.biomes.available": "Aufbruch möglich"

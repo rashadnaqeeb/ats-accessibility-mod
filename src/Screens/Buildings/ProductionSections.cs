@@ -176,10 +176,12 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void BlightFuel(GraphBuilder b, BlightFuelPanel fuel) {
 			if (!GraphBuilderControls.Shown(fuel)) return;
 			// The cysts are counted as the panel counts them for its bar.
-			b.Line(fuel, "fuel", () => Loc.T("buildings.blight.fuel", new {
-				goods = Spoken.Good(fuel.slot.good),
-				cysts = GameMB.BlightService.CountGlobalFreeCysts(),
-			})).WithDetails(Details.Of(() => fuel.slot.good));
+			b.Line(fuel, "fuel", () => {
+				int count = GameMB.BlightService.CountGlobalFreeCysts();
+				return Loc.T("buildings.blight.fuel", new {
+					goods = Spoken.Good(fuel.slot.good), cysts = Localization.Plurals.Text("map.tile.cysts", count, new { count }),
+				});
+			}).WithDetails(Details.Of(() => fuel.slot.good));
 		}
 
 		// ---- water ----

@@ -8,7 +8,6 @@
   "scanner.prompt.space": "espace",
   "scanner.custom.name": "Nom : {name}",
   "scanner.custom.name.prompt": "Nom",
-  "scanner.settlement.soil.many": "{name}, {count} tuiles",
   "scanner.settlement.glade.unknown": "Clairière inconnue",
   "scanner.settlement.glade.seal_candidate": "Candidat sceau",
   "scanner.world.biomes.available": "Embarquement possible"

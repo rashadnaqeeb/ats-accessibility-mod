@@ -28,7 +28,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			bool storm = calendar.IsStormAboutToCome() || left <= 0;
 			string status = storm
 				? Loc.T("worldmap.cycle.storm")
-				: Loc.T(left == 1 ? "worldmap.cycle.year_left" : "worldmap.cycle.years_left", new { count = left });
+				: Localization.Plurals.Text("worldmap.cycle.years_left", left, new { count = left });
 			// With no settlement finished yet there are no games to count.
 			string games = cycle.gamesPlayedInCycle > 0
 				? Loc.T("worldmap.cycle.games", new { won = cycle.gamesWonInCycle, played = cycle.gamesPlayedInCycle })

@@ -186,7 +186,7 @@ namespace ATSAccessibility.Map.Tools {
 				}
 				if (edge > 0) {
 					_edgeAsked = true;
-					MapToolsRegistration.Say(Loc.T(edge == 1 ? "maptools.trees.edge.one" : "maptools.trees.edge.many", new { count = edge, key = Input.InputManager.KeyOf(ModeKeys.Finish) }));
+					MapToolsRegistration.Say(Localization.Plurals.Text("maptools.trees.edge", edge, new { count = edge, key = Input.InputManager.KeyOf(ModeKeys.Finish) }));
 					return;
 				}
 			}
@@ -197,10 +197,7 @@ namespace ATSAccessibility.Map.Tools {
 				if (_unmark) tree.Unmark(); else tree.Mark();
 				count++;
 			}
-			string key = _unmark
-				? (count == 1 ? "maptools.trees.unmarked" : "maptools.trees.unmarked.many")
-				: (count == 1 ? "maptools.trees.marked" : "maptools.trees.marked.many");
-			MapToolsRegistration.Say(Loc.T(key, new { count }));
+			MapToolsRegistration.Say(Localization.Plurals.Text(_unmark ? "maptools.trees.unmarked.count" : "maptools.trees.marked.count", count, new { count }));
 			SettlementMap.Modes.Leave(this);
 		}
 	}

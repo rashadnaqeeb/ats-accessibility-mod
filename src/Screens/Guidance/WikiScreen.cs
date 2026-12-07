@@ -68,10 +68,10 @@ namespace ATSAccessibility.Screens.Guidance {
 				b.BeginStop("search");
 				string name = Name(popup, open);
 				b.TextField(shelf.Field, () => Loc.T("guidance.wiki.search", new { category = name }))
-					.WithValue(() => Loc.T("guidance.wiki.count", new { count = Count(shelf.Slots) }));
+					.WithValue(() => Found(shelf.Slots));
 				if (shelf.Filter != null) b.Dropdown(shelf.Filter, () => Loc.T("guidance.wiki.filter"));
 				b.Button(shelf.Clear, () => Loc.T("guidance.wiki.clear"))
-					.WithResult(shelf.Clear, () => Loc.T("guidance.wiki.count", new { count = Count(shelf.Slots) }));
+					.WithResult(shelf.Clear, () => Found(shelf.Slots));
 			}
 
 			b.BeginStop("buttons");
@@ -154,11 +154,11 @@ namespace ATSAccessibility.Screens.Guidance {
 		// can have hundreds of slots, and their count is read every frame on the search field.
 		private static bool Listed(WikiSlot slot) => slot.gameObject.activeSelf;
 
-		private static int Count(IEnumerable<WikiSlot> slots) {
+		private static string Found(IEnumerable<WikiSlot> slots) {
 			int count = 0;
 			foreach (var slot in slots)
 				if (Listed(slot)) count++;
-			return count;
+			return Localization.Plurals.Text("guidance.wiki.count", count, new { count });
 		}
 
 		/// <summary>What every category panel has, under one shape: the game gives each panel

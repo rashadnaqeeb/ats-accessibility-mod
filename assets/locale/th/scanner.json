@@ -8,7 +8,6 @@
   "scanner.prompt.space": "เว้นวรรค",
   "scanner.custom.name": "ชื่อ: {name}",
   "scanner.custom.name.prompt": "ชื่อ",
-  "scanner.settlement.soil.many": "{name}, {count} ช่อง",
   "scanner.settlement.glade.unknown": "ลานป่าที่ไม่รู้จัก",
   "scanner.settlement.glade.seal_candidate": "ผู้ท้าชิงผนึก",
   "scanner.world.biomes.available": "ออกเดินทางได้"

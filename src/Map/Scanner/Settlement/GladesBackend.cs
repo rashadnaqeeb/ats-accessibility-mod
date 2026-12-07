@@ -199,7 +199,7 @@ namespace ATSAccessibility.Map.Scanner {
 				name = Loc.T("map.glade.with_contents", new { glade = name, contents = TileReadout.GladeContents(glade) });
 			int depth = Depth(glade);
 			if (depth <= 0) return name;
-			return Loc.T(depth == 1 ? "scanner.settlement.glade.deep.one" : "scanner.settlement.glade.deep.many", new { glade = name, count = depth });
+			return Localization.Plurals.Text("scanner.settlement.glade.deep", depth, new { glade = name, count = depth });
 		}
 
 		// ---- Highlighted relics ----

@@ -5,7 +5,6 @@
   "worldmap.bind.readout.level": "ข้อมูลระดับ",
   "worldmap.bind.cycle.end": "จบรอบ",
   "worldmap.bind.tutorials.open": "บทช่วยสอน",
-  "worldmap.cycle.years_left": "เหลือ {count} ปีในรอบ",
   "worldmap.cycle.storm": "ไบลต์รอตสตอร์มกำลังเข้าใกล้",
   "worldmap.cycle.end": "จบรอบ",
   "worldmap.currencies.none": "ไม่มีทรัพยากรเมตา",

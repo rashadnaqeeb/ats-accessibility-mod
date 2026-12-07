@@ -8,7 +8,6 @@
   "scanner.prompt.space": "espacio",
   "scanner.custom.name": "Nombre: {name}",
   "scanner.custom.name.prompt": "Nombre",
-  "scanner.settlement.soil.many": "{name}, {count} casillas",
   "scanner.settlement.glade.unknown": "Claro desconocido",
   "scanner.settlement.glade.seal_candidate": "Candidato a sello",
   "scanner.world.biomes.available": "Se puede embarcar"

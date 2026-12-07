@@ -8,7 +8,6 @@
   "scanner.prompt.space": "espaço",
   "scanner.custom.name": "Nome: {name}",
   "scanner.custom.name.prompt": "Nome",
-  "scanner.settlement.soil.many": "{name}, {count} casas",
   "scanner.settlement.glade.unknown": "Clareira desconhecida",
   "scanner.settlement.glade.seal_candidate": "Candidata a selo",
   "scanner.world.biomes.available": "Pode partir"
