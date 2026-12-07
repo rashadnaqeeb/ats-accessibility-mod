@@ -274,6 +274,8 @@ namespace ATSAccessibility.Screens.Settlement {
 		// What the game lists as the settlement's conditions: the map's modifiers, the biome's
 		// effects, the difficulty's.
 		private static void Effects(GraphBuilder b) {
+			// The game's own list of them (ConditionsHUD) stays hidden in the tutorials.
+			if (MB.TutorialService.IsAnyTutorial(GameMB.Biome)) return;
 			b.BeginGroup(EffectsId, GraphNodes.Group(() => Loc.T("settlement.status.effects")));
 			if (b.IsExpanded(EffectsId))
 				foreach (EffectModel effect in GameMB.EffectsService.GetAllConditions()) {
@@ -290,6 +292,9 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// Everything the HUD's perk row holds, in the game's order.
 		private static void Perks(GraphBuilder b) {
+			// Not while the game hides the row itself (the tutorial reveals the HUD part by part).
+			var row = HudViews.Get<Eremite.View.HUD.Perks.PerksHUD>();
+			if (row == null || !GraphBuilderControls.Shown(row)) return;
 			List<PerkState> perks = GameMB.PerksService.SortedPerks;
 			bool any = false;
 			foreach (PerkState perk in perks)
