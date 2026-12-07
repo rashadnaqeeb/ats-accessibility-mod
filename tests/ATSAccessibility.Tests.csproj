@@ -22,6 +22,12 @@
     <Compile Include="../src/TextUtil.cs" LinkBase="UISources" />
   </ItemGroup>
 
+  <!-- The scanner's core (snapshot, search, navigation, the player's own categories, the square
+       grid's geometry) is BCL-only too. The backends beside it are not and stay out. -->
+  <ItemGroup>
+    <Compile Include="../src/Map/Scanner/Core/**/*.cs" LinkBase="ScannerSources" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
     <PackageReference Include="xunit" Version="2.6.2" />
