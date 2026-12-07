@@ -27,6 +27,7 @@
   "buildingscivic.port.phase.collecting": "raccolta dei beni",
   "buildingscivic.port.phase.traveling": "in viaggio",
   "buildingscivic.port.phase.returned": "rientrata",
+  "buildingscivic.port.no_category": "Nessuna",
   "buildingscivic.port.category": "Categoria del progetto",
   "buildingscivic.port.no_blueprint": "Nessun progetto in questa spedizione",
   "buildingscivic.port.blueprint": "Progetto",
@@ -39,6 +40,6 @@
   "buildingscivic.seal.completed": "completata",
   "buildingscivic.seal.current": "in corso",
   "buildingscivic.seal.ready": "pronto: {action}",
-  "buildingscivic.seal.delivered": "Consegna: {name}. Ricompensa: {reward}",
-  "buildingscivic.seal.finished": "Consegna: {name}. Sigillo completato"
+  "buildingscivic.seal.delivered": "Consegnato: {name}. Ricompensa: {reward}",
+  "buildingscivic.seal.finished": "Consegnato: {name}. Sigillo completato"
 }

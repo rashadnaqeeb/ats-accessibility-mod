@@ -49,9 +49,19 @@
   "events.trader.departed": "Mercante partito",
   "events.expedition.departed": "Spedizione partita",
   "events.glade.revealed": "Radura scoperta",
+  "events.glade.revealed.dangerous": "Radura pericolosa scoperta",
+  "events.glade.revealed.forbidden": "Radura proibita scoperta",
   "events.glades.revealed": {
     "one": "{count} radura scoperta",
     "other": "{count} radure scoperte"
+  },
+  "events.glades.dangerous": {
+    "one": "{count} pericolosa",
+    "other": "{count} pericolose"
+  },
+  "events.glades.forbidden": {
+    "one": "{count} proibita",
+    "other": "{count} proibite"
   },
   "events.glade.then": "{text}. {news}",
   "events.relic.resolved": "Evento completato: {relic}",

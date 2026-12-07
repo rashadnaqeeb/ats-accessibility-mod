@@ -1,8 +1,11 @@
 {
   "buildingsservice.section.bait": "Esca",
   "buildingsservice.section.view": "Visualizzazione",
+  "buildingsservice.house.empty": "Posto libero",
   "buildingsservice.house.locked": "Bloccato",
   "buildingsservice.service.free": "Non usa beni",
+  "buildingsservice.service.no_species": "nessuna specie",
+  "buildingsservice.ponds.none": "Nessuno",
   "buildingsservice.service.species": "Richiesto da: {species}",
   "buildingsservice.effect.active": "attivo",
   "buildingsservice.effect.workers": "lavoratori richiesti: {workers}",

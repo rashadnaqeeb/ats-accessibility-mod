@@ -87,6 +87,14 @@
     "one": "{count} Nido di lingue di verme (piccolo)",
     "other": "{count} Nidi di lingue di verme (piccoli)"
   },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "one": "{count} Fungo dal cappello verde (grande)",
+    "other": "{count} Funghi dal cappello verde (grandi)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "one": "{count} Fungo dal cappello verde (piccolo)",
+    "other": "{count} Funghi dal cappello verde (piccoli)"
+  },
   "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
     "one": "{count} Nido di serpenti (grande)",
     "other": "{count} Nidi di serpenti (grandi)"
@@ -791,6 +799,14 @@
     "one": "{count} Matriarca delle sanguisughe (piccola)",
     "other": "{count} Matriarche delle sanguisughe (piccole)"
   },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "one": "{count} Fungo dal cappello verde (grande)",
+    "other": "{count} Funghi dal cappello verde (grandi)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "one": "{count} Fungo dal cappello verde (piccolo)",
+    "other": "{count} Funghi dal cappello verde (piccoli)"
+  },
   "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
     "one": "{count} Proto-grano antico",
     "other": "{count} Proto-grani antichi"
@@ -810,6 +826,14 @@
   "plurals.relic.DebugNode_MossBroccoliSmall": {
     "one": "{count} Appezzamento di broccoli di muschio (piccolo)",
     "other": "{count} Appezzamenti di broccoli di muschio (piccoli)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "one": "{count} Fungo dal cappello verde (grande)",
+    "other": "{count} Funghi dal cappello verde (grandi)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "one": "{count} Fungo dal cappello verde (piccolo)",
+    "other": "{count} Funghi dal cappello verde (piccoli)"
   },
   "plurals.relic.DebugNode_ReedBig": {
     "one": "{count} Campo di giunchi (grande)",

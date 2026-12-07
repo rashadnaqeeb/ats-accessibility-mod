@@ -5,7 +5,7 @@
   "choices.blueprints.wanted": "serve per un ordine",
   "choices.cornerstones.title": "Scelta della pietra angolare",
   "choices.limit.title": "Scegli la pietra angolare da distruggere",
-  "choices.limit.unmarked": "non selezionata",
+  "choices.limit.unmarked": "non selezionato",
   "choices.limit.removed": "Pietra distrutta: {name}",
   "choices.limit.replaced": "Pietra distrutta: {removed}. Scelta: {picked}",
   "choices.newcomers.goods": "portano {goods}",

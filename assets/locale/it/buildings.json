@@ -14,7 +14,7 @@
   "buildings.status.previous": "Edificio precedente",
   "buildings.status.next": "Edificio successivo",
   "buildings.construction.progress": "Avanzamento",
-  "buildings.worker.empty": "Vuoto",
+  "buildings.worker.empty": "Posto libero",
   "buildings.upgrade.level": "Livello {level}",
   "buildings.upgrade.previous_first": "Completa prima il livello precedente",
   "buildings.upgrade.owned": "acquistato",
