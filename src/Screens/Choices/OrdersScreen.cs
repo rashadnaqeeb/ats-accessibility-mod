@@ -1,3 +1,4 @@
+using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -33,12 +34,7 @@ namespace ATSAccessibility.Screens.Choices {
 		public override object InitialFocusStop => "orders";
 
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
-			// The window switcher has no field on the popup: it is the content's "Top Menu" child.
-			var menu = popup.content.Find("Top Menu");
-			if (menu != null) {
-				b.BeginStop("windows");
-				Reader(b, popup).Read(menu);
-			}
+			b.Windows<Eremite.View.HUD.OrdersPopupButton>(popup);
 
 			b.BeginStop("orders");
 			foreach (var slot in popup.slots)
