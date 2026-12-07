@@ -73,7 +73,7 @@ namespace ATSAccessibility.Screens.Economy {
 			int picks = panel.State.lastPickedCharge;
 			string name = slot.nameText.text;
 			if (EconomyParts.Click(slot.button, () => Unaffordable(slot.model)) && panel.State.lastPickedCharge != picks)
-				Tts.Speak(Loc.T("economy.altar.picked", new { name }), interrupt: true);
+				Tts.Speak(Loc.T("common.pick.picked", new { name }), interrupt: true);
 		}
 
 		// The two halves of the game's own check, in its order.

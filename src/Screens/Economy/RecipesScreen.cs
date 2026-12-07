@@ -42,7 +42,7 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => GoodsStop;
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
-			b.Windows(popup);
+			b.Windows<RecipesPopupButton>(popup);
 			Categories(b, popup);
 			Search(b, popup);
 			Goods(b, popup);
@@ -93,7 +93,7 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("search");
 			// The game searches when the edit ends; the count is live, so the result is then heard.
 			b.TextField(bar.inputField).WithValue(() => Found(popup));
-			b.Button(bar.clearButton, () => Loc.T("economy.recipes.clear")).WithResult(() => Found(popup));
+			b.Button(bar.clearButton, () => Loc.T("economy.search.clear")).WithResult(() => Found(popup));
 			Func<string> type = () => GameData.Text(bar.GetSearchType() == SearchType.Ingredient
 				? "GameUI_RecipesPopup_SearchType_Ingredient" : "GameUI_RecipesPopup_SearchType_Result");
 			b.Button(bar.typeToggle.button, () => Loc.T("economy.recipes.search_by")).WithValue(type, live: false)
@@ -124,7 +124,7 @@ namespace ATSAccessibility.Screens.Economy {
 			var model = MB.Settings.GetGood(good);
 			var head = GraphNodes.Group(() => model.displayName.Text)
 				// None is live: the line would speak with every good made while the game runs.
-				.WithValue(() => Loc.T("economy.recipes.stored", new { amount = GameMB.StorageService.Main.GetAmount(good) }), live: false)
+				.WithValue(() => Loc.T("economy.stored", new { amount = GameMB.StorageService.Main.GetAmount(good) }), live: false)
 				.WithValue(() => GraphBuilderControls.Shown(slot.limitPanel) && slot.limitPanel.current > 0
 					? Loc.T("economy.recipes.limited", new { amount = slot.limitPanel.current }) : null, live: false)
 				.WithValue(() => GameMB.StoragePrefsService.IsLimitActive(good)
@@ -360,7 +360,7 @@ namespace ATSAccessibility.Screens.Economy {
 			string good = slot.good.name;
 			var model = MB.Settings.GetGood(good);
 			var node = ControlNodes.Button(slot.button, () => model.displayName.Text)
-				.WithValue(() => Loc.T("economy.recipes.stored", new { amount = GameMB.StorageService.Main.GetAmount(good) }), live: false)
+				.WithValue(() => Loc.T("economy.stored", new { amount = GameMB.StorageService.Main.GetAmount(good) }), live: false)
 				.WithDetails(Details.Of(model));
 			Follow(node, popup, good);
 			b.AddItem(ControlId.Structural("economy:recipes:related:" + place + ":" + good), node);

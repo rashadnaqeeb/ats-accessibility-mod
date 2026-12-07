@@ -34,7 +34,7 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => PaymentsStop;
 
 		protected override void Build(GraphBuilder b, PaymentsPopup popup) {
-			b.Windows(popup);
+			b.Windows<PaymentsPopupButton>(popup);
 
 			b.BeginStop("dialogue");
 			b.Dialogue(popup, "Dialogue With Title");
@@ -123,8 +123,13 @@ namespace ATSAccessibility.Screens.Economy {
 		// The slot's dropdown. Its list stays open over the popup while payments come and go, so the
 		// slot that shows this payment is looked up again when the player picks.
 		private static NodeVtable Auto(PaymentsPopup popup, PaymentState state) {
-			Func<string> name = () => Loc.T("economy.payments.auto");
-			return GraphNodes.Dropdown(name,
+			// The game heads the column itself ("Auto Payment"); its tooltip explains the options.
+			Func<string> name = () => {
+				var label = popup.content.Find("Scroll/Labels/Auto");
+				var text = label != null ? label.GetComponent<TMPro.TMP_Text>() : null;
+				return text != null && !string.IsNullOrWhiteSpace(text.text) ? text.text : Loc.T("economy.payments.auto");
+			};
+			var node = GraphNodes.Dropdown(name,
 				() => {
 					var slot = Find(popup, state);
 					return slot != null ? ControlNodes.DropdownValue(slot.autoDropdown.dropdown) : null;
@@ -143,6 +148,11 @@ namespace ATSAccessibility.Screens.Economy {
 					var slot = Find(popup, state);
 					return slot != null && Press.CanPress(slot.autoDropdown.dropdown);
 				});
+			node.OnDetails = () => {
+				var slot = Find(popup, state);
+				if (slot != null) Details.OpenControl(slot.autoDropdown.dropdown);
+			};
+			return node;
 		}
 	}
 }

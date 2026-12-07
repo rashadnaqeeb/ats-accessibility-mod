@@ -27,7 +27,7 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => "raw";
 
 		protected override void Build(GraphBuilder b, ConsumptionPopup popup) {
-			b.Windows(popup);
+			b.Windows<Eremite.View.HUD.ConsumptionPopupButton>(popup);
 
 			b.BeginStop("raw");
 			b.Text(popup.lockedText);
@@ -77,8 +77,9 @@ namespace ATSAccessibility.Screens.Economy {
 			var race = slot.race;
 			Func<string> impact = () => Loc.T("economy.consumption.needs_impact", new { current = slot.curretnImpactText.text, max = slot.maxImpactText.text });
 			var header = ControlNodes.Toggle(slot.masterToggle, () => race.pluralName.Text)
-				.WithValue(() => Resolve(race))
-				.WithValue(impact)
+				// Not live: resolve creeps for a long time after a need is switched.
+				.WithValue(() => Resolve(race), live: false)
+				.WithValue(impact, live: false)
 				.WithDetails(Details.Of(race));
 			b.BeginGroup(ControlId.Structural("economy:consumption:race:" + race.Name), Explain(popup, SayImpact(header, impact), slot.masterToggle.button));
 			foreach (var category in slot.slots) {
@@ -113,7 +114,7 @@ namespace ATSAccessibility.Screens.Economy {
 			return Explain(popup, node, slot.toggle.button);
 		}
 
-		private static string Stored(int amount) => Loc.T("economy.consumption.stored", new { amount });
+		private static string Stored(int amount) => Loc.T("economy.stored", new { amount });
 
 		// The slot's resolve counter, whose text tells current from target by an arrow picture. It
 		// shows a dash while none of the species lives here.
@@ -150,6 +151,10 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// The picture beside the toggle is a button of its own: the game's recipes window for the good.
 		private static void Recipes(NodeVtable node, Component picture)
-			=> node.WithSecondary(() => { if (!Press.Left(picture)) ControlNodes.Refuse(); });
+		{
+			node.WithSecondary(() => { if (!Press.Left(picture)) ControlNodes.Refuse(); });
+			// The window that opens speaks for itself; the switch has not changed.
+			node.SecondaryText = () => null;
+		}
 	}
 }

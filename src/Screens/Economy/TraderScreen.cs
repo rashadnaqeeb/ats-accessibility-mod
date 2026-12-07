@@ -48,7 +48,7 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		protected override void Build(GraphBuilder b, TraderPanel panel) {
-			b.Windows(panel);
+			b.Windows<Eremite.View.HUD.TraderPanelPopupButton>(panel);
 			if (!Trading(panel)) {
 				Waiting(b, panel);
 				return;
@@ -61,10 +61,10 @@ namespace ATSAccessibility.Screens.Economy {
 				b.Line("economy:trader:leaves", () => Loc.T("economy.trader.leaves", new { time = panel.timeLeftText.text }));
 			b.Button(panel.assaultButton, () => ControlLabels.Of(panel.assaultButton) ?? Loc.T("economy.trader.assault"));
 
-			Goods(b, panel.villagePanel, "village", offered: false, "economy.trade.village.stock");
-			Goods(b, panel.villagePanel, "village", offered: true, "economy.trade.village.offer");
-			Goods(b, panel.traderPanel, "trader", offered: false, "economy.trade.trader.stock");
-			Goods(b, panel.traderPanel, "trader", offered: true, "economy.trade.trader.offer");
+			Goods(b, panel.villagePanel, village: true, offered: false, "economy.trade.village.stock");
+			Goods(b, panel.villagePanel, village: true, offered: true, "economy.trade.village.offer");
+			Goods(b, panel.traderPanel, village: false, offered: false, "economy.trade.trader.stock");
+			Goods(b, panel.traderPanel, village: false, offered: true, "economy.trade.trader.offer");
 			Perks(b, panel.traderPanel);
 
 			b.BeginStop("deal");
@@ -76,23 +76,30 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// ---- the goods lists ----
 
-		private static void Goods(GraphBuilder b, TradingGoodsPanel panel, string side, bool offered, string titleKey) {
+		private static void Goods(GraphBuilder b, TradingGoodsPanel panel, bool village, bool offered, string titleKey) {
 			var slots = offered ? panel.offerSlots : panel.storageSlots;
-			string prefix = "economy:trade:" + side + (offered ? ":offer:" : ":stock:");
+			string prefix = "economy:trade:" + (village ? "village" : "trader") + (offered ? ":offer:" : ":stock:");
 			// The game heads each list itself ("My Goods", "Trader Offer").
 			var header = panel.transform.Find(offered ? "OfferedGoods/Header" : "StoredGoods/Header");
 			var heading = header != null ? header.GetComponent<TMPro.TMP_Text>() : null;
 			b.BeginStop(prefix).PushContext(heading != null && !string.IsNullOrWhiteSpace(heading.text) ? heading.text : Loc.T(titleKey), Loc.T("common.role.list"));
-			// The panel's one total is the value of what is on the offer.
-			if (offered) b.Line(prefix + "total", () => Loc.T("economy.trade.total", new { value = panel.priceText.text }));
+			// A row that leaves its list hands the focus to a neighbour in the same list (LandGroup),
+			// never to another list or the assault button.
+			// The panel's one total is the value of what is on the offer; Space reads the game's
+			// tooltip on it (the goods' worth and the trader's margin).
+			if (offered)
+				b.Line(prefix + "total", () => Loc.T("economy.trade.total", new { value = panel.priceText.text }))
+					.WithDetails(Details.OfControl(panel.priceTextTrigger)).LandGroup = prefix;
 			int rows = 0;
 			foreach (var slot in slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				rows++;
 				string good = slot.GoodName;
-				b.AddItem(ControlId.Structural(prefix + good), Good(slots, good, offered));
+				var node = Good(panel, slots, good, village, offered);
+				node.LandGroup = prefix;
+				b.AddItem(ControlId.Structural(prefix + good), node);
 			}
-			if (rows == 0 && !offered) b.Line(prefix + "none", () => Loc.T("economy.trade.none"));
+			if (rows == 0 && !offered) b.Line(prefix + "none", () => Loc.T("economy.trade.none")).LandGroup = prefix;
 			b.PopContext();
 		}
 
@@ -102,7 +109,7 @@ namespace ATSAccessibility.Screens.Economy {
 			return null;
 		}
 
-		private static NodeVtable Good(List<TradingGoodSlot> slots, string good, bool offered) {
+		private static NodeVtable Good(TradingGoodsPanel panel, List<TradingGoodSlot> slots, string good, bool village, bool offered) {
 			var model = MB.Settings.GetGood(good);
 			Func<string> name = () => model.displayName.Text;
 			Func<TradingGoodSlot> slot = () => Find(slots, good);
@@ -122,8 +129,11 @@ namespace ATSAccessibility.Screens.Economy {
 					ControlNodes.Refuse();
 					return;
 				}
-				// The row leaves this list, so the key's result is said here.
-				Tts.Speak(Loc.T(offered ? "economy.trade.taken_back" : "economy.trade.offered_all", new { name = name(), amount }), interrupt: true);
+				// The row leaves this list, so the key's result is said here: what came off the
+				// offer, or how much of the good is on it now.
+				string result = offered ? Loc.T("economy.trade.removed", new { name = name(), amount })
+					: Loc.T(village ? "economy.trade.offered_all" : "economy.trade.taken_all", new { name = name(), amount = panel.Offer.goods[good].offeredAmount });
+				Tts.Speak(result, interrupt: true);
 			};
 			node.WithValue(() => slot()?.good.amount.ToString())
 				.With(GraphNodes.TooltipPart(() => UnitPrice(slot(), model)))
@@ -158,7 +168,7 @@ namespace ATSAccessibility.Screens.Economy {
 		// A perk is bought with amber at once, by its own button. The game answers a price the
 		// village cannot pay with its failed sound only, so the reason is said here.
 		private static void Perk(GraphBuilder b, TradingRewardSlot slot) {
-			var node = b.Button(slot.button, () => slot.model.DisplayName)
+			var node = b.Button(slot.button, () => Spoken.Effect(slot.model))
 				.WithValue(() => slot.state.sold ? Loc.T("economy.trader.sold") : slot.price.text)
 				.WithValue(() => GraphBuilderControls.Shown(slot.discountText) ? Loc.T("economy.trader.discount", new { percent = slot.discountText.text }) : null)
 				.WithDetails(Details.Of(() => slot.model));
@@ -166,7 +176,7 @@ namespace ATSAccessibility.Screens.Economy {
 			node.OnActivate = () => {
 				bool refused = !slot.state.sold && !slot.CanAfford();
 				press();
-				if (refused) Tts.Speak(Loc.T("economy.trader.cant_afford"), interrupt: true);
+				if (refused) Tts.Speak(EconomyParts.NotEnough(MB.Settings.tradeCurrency.displayName.Text), interrupt: true);
 			};
 		}
 
@@ -198,8 +208,13 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Text(waiting.descText);
 			if (GraphBuilderControls.Shown(waiting.timeText))
 				b.Line("economy:trader:arrives", () => waiting.timeHeaderText.text + " " + waiting.timeText.text);
+			// Calling the trader costs Impatience (the game's tooltip says so; the button shows only
+			// the number). A refused press says the tooltip's reason; a press that went through,
+			// the new time of arrival.
+			Func<string> arrives = () => waiting.timeHeaderText.text + " " + waiting.timeText.text;
 			b.Button(waiting.forceButton, () => ControlLabels.Of(waiting.forceButton) ?? Loc.T("economy.trader.force"))
-				.WithValue(() => Loc.T("economy.trader.force_price", new { price = waiting.forcePriceText.text, currency = MB.Settings.tradeCurrency.displayName.Text }));
+				.WithValue(() => Loc.T("economy.trader.force_price", new { price = waiting.forcePriceText.text }))
+				.PressingOr(waiting.forceButton, () => GameData.Text(waiting.GetForceButtonTooltipTextKey()), arrives);
 			b.Text(waiting.noTraderText);
 			b.Move(panel.moveButton);
 			if (GraphBuilderControls.Shown(waiting.closeButton)) b.Close(waiting.closeButton);

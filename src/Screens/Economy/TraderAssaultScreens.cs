@@ -14,8 +14,9 @@ namespace ATSAccessibility.Screens.Economy {
 		public TraderAssaultResultScreen() : base(titleKey: "economy.assault.result", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, TraderAssaultResultPopup popup) {
-			// Content/VillagersKilledSlot/Counter/Text
-			Transform killed = popup.villagersKileldCounter.transform.parent.parent;
+			// The counter's row: the child of the content that holds it (VillagersKilledSlot).
+			Transform content = Content(popup), killed = popup.villagersKileldCounter.transform;
+			while (killed.parent != null && killed.parent != content) killed = killed.parent;
 			Reader(b, popup)
 				.Skip(popup.hideButton)
 				.At(killed, () => b.Line("economy:assault:killed", () => Loc.T("economy.assault.killed", new { count = popup.villagersKileldCounter.text })))

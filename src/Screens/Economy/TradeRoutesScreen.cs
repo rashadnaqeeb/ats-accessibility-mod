@@ -34,7 +34,7 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => "routes";
 
 		protected override void Build(GraphBuilder b, TradeRoutesPopup popup) {
-			b.Windows(popup);
+			b.Windows<TradeRoutesPopupButton>(popup);
 			b.BeginStop("routes");
 			b.Text(popup.activeRoutesHeader);
 			foreach (var slot in popup.activeSlots)
@@ -112,6 +112,10 @@ namespace ATSAccessibility.Screens.Economy {
 			}
 			if (previous != null) b.PopContext();
 			else b.Line("economy:routes:no_offers", () => Loc.T("economy.routes.no_offers"));
+			// The game's note on offers (the "?" under the list): its name as a line, its text on Space.
+			var help = popup.onlyAvailableToggle.transform.parent.parent.Find("TooltipTrigger");
+			if (help != null && GraphBuilderControls.Shown(help))
+				b.Line(help, () => Details.NameOfControl(help)).WithDetails(Details.OfControl(help));
 			b.PopContext();
 		}
 
@@ -201,7 +205,7 @@ namespace ATSAccessibility.Screens.Economy {
 				string good = slot.good.name;
 				var model = MB.Settings.GetGood(good);
 				b.AddItem(ControlId.Structural("economy:routes:storage:" + good), GraphNodes.Text(() => model.displayName.Text)
-					.WithValue(() => Stored(popup, good)).WithDetails(Details.Of(model)));
+					.WithValue(() => Stored(popup, good), live: false).WithDetails(Details.Of(model)));
 			}
 			if (!any) b.Line("economy:routes:storage:none", () => Loc.T("economy.trade.none"));
 			b.PopContext();

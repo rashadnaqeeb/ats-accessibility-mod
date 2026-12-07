@@ -37,7 +37,7 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => "goods";
 
 		protected override void Build(GraphBuilder b, TrendsPopup popup) {
-			b.Windows(popup);
+			b.Windows<Eremite.View.HUD.TrendsPopupButton>(popup);
 			Goods(b, popup);
 			if (!string.IsNullOrEmpty(popup.currentGood)) {
 				string good = MB.Settings.GetGood(popup.currentGood).displayName.Text;
@@ -61,7 +61,7 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("goods").PushContext(Loc.T("economy.trends.goods"), Loc.T("common.role.list"));
 			var field = popup.searchBar.inputField;
 			b.TextField(field, () => ControlLabels.Of(field) ?? Loc.T("economy.trends.search"));
-			if (!string.IsNullOrEmpty(field.text)) b.Button(popup.searchBar.clearButton, () => Loc.T("economy.trends.search_clear"));
+			if (!string.IsNullOrEmpty(field.text)) b.Button(popup.searchBar.clearButton, () => Loc.T("economy.search.clear"));
 			bool any = false;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -69,7 +69,7 @@ namespace ATSAccessibility.Screens.Economy {
 				var good = MB.Settings.GetGood(slot.good.name);
 				var id = ControlId.Structural("economy:trends:good:" + good.Name);
 				b.AddItem(id, ControlNodes.Choice(slot.button, () => popup.currentGood == good.Name, () => good.displayName.Text)
-					.WithValue(() => GameMB.StorageService.GetAmount(good.Name).ToString())
+					.WithValue(() => GameMB.StorageService.GetAmount(good.Name).ToString(), live: false)
 					.WithDetails(Details.Of(good)));
 				if (popup.currentGood == good.Name) b.SetStart(id);
 			}
@@ -227,17 +227,20 @@ namespace ATSAccessibility.Screens.Economy {
 			int age = popup.recentGraph.graph.points.Count - 1 - popup.recentGraph.lastPickedSegment;
 			b.BeginStop("period").PushContext(Loc.T("economy.trends.period", new { time = Ago(age * SampleSeconds) }), Loc.T("common.role.list"));
 			var changes = Changes(popup);
+			// The list is filled again with every sample. Its first line is always there, so focus
+			// on a source that is gone stays in this list.
+			b.Line("economy:trends:period:count", () => Loc.T("economy.trends.period_count", new { count = Changes(popup).Count })).LandGroup = "economy:trends:period";
 			foreach (var slot in changes) {
 				string source = SourceKey(slot.operation);
 				Func<StorageOperationSlot> live = () => Changes(popup).Find(s => SourceKey(s.operation) == source);
 				Func<string> name = () => live()?.displayName.text;
 				// Only a change that leads somewhere is a button.
 				var node = slot.button.interactable ? GraphNodes.Button(name, () => Show(live())) : GraphNodes.Text(name);
+				node.LandGroup = "economy:trends:period";
 				b.AddItem(ControlId.Structural("economy:trends:period:" + source), node
 					.WithValue(() => live()?.counter.text, live: false)
 					.WithDetails(new Action(() => Details.OpenControl(live()))));
 			}
-			if (changes.Count == 0) b.Line("economy:trends:period:none", () => Loc.T("economy.trends.no_changes"));
 			b.PopContext();
 		}
 
