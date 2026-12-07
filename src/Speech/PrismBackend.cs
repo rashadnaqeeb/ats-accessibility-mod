@@ -15,9 +15,6 @@ namespace ATSAccessibility.Speech {
 		/// <summary>The backend's own name (NVDA, JAWS, SAPI and so on); empty when none is held.</summary>
 		public string Name { get; private set; } = "";
 
-		/// <summary>Whether the held backend is a screen reader rather than a synthesizer.</summary>
-		public bool IsScreenReader => (_features & PrismNative.BackendFeatures.IsScreenReader) != 0;
-
 		/// <summary>The screen reader's user owns its voice, and a synthesizer Prism picks keeps its own settings.</summary>
 		public bool TakesVoiceSettings => false;
 
@@ -39,23 +36,6 @@ namespace ATSAccessibility.Speech {
 			}
 			Close();
 			return false;
-		}
-
-		/// <summary>Drop the held backend and ask Prism for the best one again, so a screen reader
-		/// started after the game is found. Keeps the old one if no backend can be had.</summary>
-		public bool Reacquire(out string reason) {
-			reason = null;
-			if (_ctx == IntPtr.Zero) { reason = "prism is not open"; return false; }
-			try {
-				var fresh = PrismNative.RegistryCreateBest(_ctx);
-				if (fresh == IntPtr.Zero) { reason = "prism found no usable backend; keeping " + Name; return false; }
-				ReleaseBackend();
-				Adopt(fresh);
-				return true;
-			} catch (Exception e) {
-				reason = "prism reacquire failed: " + e.Message;
-				return false;
-			}
 		}
 
 		private bool Acquire(out string reason) {

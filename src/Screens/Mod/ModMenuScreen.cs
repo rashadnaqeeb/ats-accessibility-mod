@@ -13,12 +13,18 @@ namespace ATSAccessibility.Screens.Mod {
 		// came from, not the menu.
 		private static List<KeyHelp.Section> _keys;
 
+		/// <summary>Under the loading screen nothing is shown: a menu opened there would pop up later by
+		/// itself.</summary>
+		internal static bool CanOpen => ScreenManager.Suspended == null || !ScreenManager.Suspended();
+
 		public static void Toggle() {
+			if (_open) {
+				Reset();
+			} else if (CanOpen) {
+				_open = true;
+				_keys = HelpScreen.Live ?? KeyHelp.Capture(); // over F12's help: the screen under that
+			}
 			HelpScreen.CloseHelp();
-			// Under the loading screen nothing is shown: the menu would pop up later by itself.
-			if (!_open && ScreenManager.Suspended != null && ScreenManager.Suspended()) return;
-			_open = !_open;
-			_keys = _open ? KeyHelp.Capture() : null;
 		}
 
 		internal static void Reset() {
@@ -31,6 +37,7 @@ namespace ATSAccessibility.Screens.Mod {
 		public override int Layer => Layers.Mod;
 		public override bool IsActive() => _open;
 		protected override void Close() => Reset();
+		public override void OnPop() => Reset(); // a loading screen took it down: it does not come back
 
 		public override void Build(GraphBuilder b) {
 			b.AddItem(ControlId.Structural("mod:settings"),

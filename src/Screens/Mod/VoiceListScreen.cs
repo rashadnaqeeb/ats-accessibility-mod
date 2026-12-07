@@ -55,7 +55,9 @@ namespace ATSAccessibility.Screens.Mod {
 				() => SpeechVoices.Label(voice, _config.InheritsFromDefault),
 				() => voice == _current,
 				() => {
-					_config.Tree.Get<StringSetting>("voice").Set(voice);
+					Tts.Stop(); // or the old voice talks on beside the new one
+					// Automatic is the default config's default, which is saved as nothing.
+					_config.Tree.Get<StringSetting>("voice").Set(voice == SpeechVoices.Auto && !_config.InheritsFromDefault ? "" : voice);
 					Close();
 				}));
 		}

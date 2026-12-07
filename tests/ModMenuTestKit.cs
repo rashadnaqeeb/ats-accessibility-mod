@@ -83,6 +83,10 @@ namespace ATSAccessibility.Screens.Mod {
 		protected void Close() => ScreenManager.Current.Child = null;
 	}
 
+	public static class KeyRebinding {
+		public static void TakeBack(IEnumerable<BindingSetting> reset) { }
+	}
+
 	public static class KeyBindingNodes {
 		public static NodeVtable Row(BindingSetting setting) => null;
 	}

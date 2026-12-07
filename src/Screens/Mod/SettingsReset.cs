@@ -49,6 +49,10 @@ namespace ATSAccessibility.Screens.Mod {
 			foreach (var child in SettingNodes.Ordered(category)) Collect(child, inside, names);
 		}
 
+		private static IEnumerable<BindingSetting> Bindings(Setting setting)
+			=> setting is BindingSetting b ? new[] { b }
+				: (setting as CategorySetting)?.Children.SelectMany(Bindings) ?? Enumerable.Empty<BindingSetting>();
+
 		private static string Join(string path, string name) => string.IsNullOrEmpty(path) ? name : path + ", " + name;
 
 		public override string Key => "mod.reset";
@@ -60,6 +64,7 @@ namespace ATSAccessibility.Screens.Mod {
 			b.AddItem(ControlId.Structural("reset:yes"), GraphNodes.Button(() => Loc.T("mod.reset.yes"), () => {
 				ModSettings.Batch(() => {
 					foreach (var root in _roots) root.ResetToDefault();
+					KeyRebinding.TakeBack(_roots.SelectMany(Bindings));
 				});
 				Close();
 				Tts.Speak(Loc.T("mod.reset.done", new { what = _what }), interrupt: true);

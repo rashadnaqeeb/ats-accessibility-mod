@@ -15,9 +15,6 @@ namespace ATSAccessibility.Speech {
 		/// <summary>Start. On failure everything is released and <paramref name="reason"/> says why.</summary>
 		bool Open(out string reason);
 
-		/// <summary>Look again for the best thing to speak through (F9).</summary>
-		bool Reacquire(out string reason);
-
 		/// <summary>Speak. <paramref name="rate"/> and <paramref name="volume"/> are 0 to 100. Null
 		/// when the line was accepted, else why not.</summary>
 		string Output(string text, bool interrupt, bool braille, int rate, int volume);
@@ -39,6 +36,7 @@ namespace ATSAccessibility.Speech {
 		private const int PurgeBeforeSpeak = 2;
 
 		private ComDispatch _voice;
+		private bool _settingsFailed; // logged once
 
 		public string Name => SpeechVoices.CategoryLabel(SpeechVoices.Sapi5Key, "SAPI 5");
 		public bool TakesVoiceSettings => true;
@@ -47,8 +45,14 @@ namespace ATSAccessibility.Speech {
 			reason = null;
 			try {
 				_voice = ComDispatch.Create("SAPI.SpVoice");
-				if (_voice != null) return true;
-				reason = "the SAPI.SpVoice object could not be created";
+				if (_voice == null) {
+					reason = "the SAPI.SpVoice object could not be created";
+					return false;
+				}
+				// With no voice installed (a bare Wine prefix) the object exists and says nothing.
+				using (var voices = _voice.Call("GetVoices") as ComDispatch)
+					if (voices != null && voices.Get("Count") is int count && count > 0) return true;
+				reason = "SAPI has no voices";
 			} catch (Exception e) {
 				reason = "SAPI failed: " + e.Message;
 			}
@@ -56,15 +60,16 @@ namespace ATSAccessibility.Speech {
 			return false;
 		}
 
-		public bool Reacquire(out string reason) {
-			Close();
-			return Open(out reason);
-		}
-
 		public string Output(string text, bool interrupt, bool braille, int rate, int volume) {
 			if (_voice == null) return "SAPI is not open";
-			_voice.Set("Rate", ToSapiRate(rate));
-			_voice.Set("Volume", volume);
+			// A voice that refuses a setting must still speak.
+			try {
+				_voice.Set("Rate", ToSapiRate(rate));
+				_voice.Set("Volume", volume);
+			} catch (Exception e) {
+				if (!_settingsFailed) Main.Log?.Warning("[speech] SAPI refused a voice setting: " + e.Message);
+				_settingsFailed = true;
+			}
 			_voice.Call("Speak", text, interrupt ? Async | PurgeBeforeSpeak : Async);
 			return null;
 		}
@@ -91,8 +96,6 @@ namespace ATSAccessibility.Speech {
 			reason = null;
 			return true;
 		}
-
-		public bool Reacquire(out string reason) => Open(out reason);
 
 		public string Output(string text, bool interrupt, bool braille, int rate, int volume) {
 			UnityEngine.GUIUtility.systemCopyBuffer = text;

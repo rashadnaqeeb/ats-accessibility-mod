@@ -36,7 +36,7 @@ namespace ATSAccessibility.Screens.Mod {
 					if (action.Category != category) continue;
 					if (category == InputCategory.UI && !MenuKeyWorks(action.Key, screen, node, tab)) continue;
 					var live = action.Bindings.Where(InputManager.IsLive).ToList();
-					if (live.Count > 0) section.Lines.Add(Line(action.DisplayLabel, Keys(live)));
+					if (live.Count > 0) section.Lines.Add(Line(action.DisplayLabel, Keys(action, live)));
 				}
 				if (category == InputCategory.UI && navigator != null && navigator.TypeaheadLive)
 					section.Lines.Add(Line(Loc.T("mod.help.search"), Loc.T("mod.help.letters")));
@@ -55,11 +55,11 @@ namespace ATSAccessibility.Screens.Mod {
 		public static string CategoryName(InputCategory category)
 			=> Loc.T("common.settings.input." + category.ToString().ToLowerInvariant());
 
-		/// <summary>An action's keys as a list. A key bound both bare and with Shift or Ctrl is said
-		/// once: those are the same command in larger steps or with the game's modifier.</summary>
-		public static string Keys(IReadOnlyList<InputBinding> bindings) {
+		/// <summary>An action's keys as a list. A key's Shift and Ctrl variants are not said:
+		/// those are the same command in larger steps or with the game's modifier.</summary>
+		public static string Keys(InputAction action, IReadOnlyList<InputBinding> bindings) {
 			if (bindings.Count == 0) return Loc.T("common.key.none");
-			return string.Join(", ", bindings.Where(b => !KeyRebinding.IsVariant(b, bindings)).Select(b => b.DisplayName));
+			return string.Join(", ", bindings.Where(b => !KeyRebinding.IsVariant(action, b, bindings)).Select(b => b.DisplayName));
 		}
 
 		private static string Line(string action, string keys) => Loc.T("mod.help.line", new { action, keys });

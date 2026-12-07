@@ -377,30 +377,21 @@ namespace ATSAccessibility.Speech {
 			Main.Log?.Log("[speech] reset to the automatic voice requested");
 			try {
 				switch (Active) {
-					case SpeechBackend.None:
-						CloseBackends();
-						_opened = false;
-						EnsureContext();
-						break;
 					case SpeechBackend.Loadstar:
 						Context.Refresh();
 						break;
 					default:
-						// Plain Prism may find a reader started since; a lower fallback may be able to
-						// give way to a better backend by now.
-						if (Active == SpeechBackend.Prism) {
-							if (!OpenFallback(Active, out _).Reacquire(out var reason)) Main.Log?.Warning("[speech] " + reason);
-						} else {
-							CloseBackends();
-							_opened = false;
-							EnsureContext();
-						}
+						// A fallback, or nothing: choose again from the top. A reader started since, or a
+						// better backend, is found now.
+						CloseBackends();
+						_opened = false;
+						EnsureContext();
 						break;
 				}
 			} catch (Exception e) {
 				Main.Log?.Error("[speech] reset failed: " + e.Message);
 			}
-			Default?.Tree?.Get<StringSetting>("voice")?.Set(SpeechVoices.Auto); // saved
+			Default?.Tree?.Get<StringSetting>("voice")?.Set(""); // automatic; saved
 			string name = "";
 			try { name = VoiceName(Default); } catch (Exception e) { Main.Log?.Warning("[speech] naming the voice failed: " + e.Message); }
 			if (string.IsNullOrEmpty(name)) name = Loc.T("speech.voice.none");

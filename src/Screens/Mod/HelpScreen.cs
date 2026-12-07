@@ -21,13 +21,20 @@ namespace ATSAccessibility.Screens.Mod {
 			_given = keys;
 		}
 
-		public static void Toggle() => _live = _live == null ? KeyHelp.Capture() : null;
+		/// <summary>What F12's help is showing; null while it is closed.</summary>
+		internal static List<KeyHelp.Section> Live => _live;
+
+		public static void Toggle() => _live = _live == null && ModMenuScreen.CanOpen ? KeyHelp.Capture() : null;
 		public static void CloseHelp() => _live = null;
 
 		public override string Key => "mod.help";
 		public override string ScreenName => Loc.T("mod.help.title");
 		public override int Layer => Layers.Mod + 10; // over the mod menu
-		public override bool IsActive() => _live != null;
+		public override bool IsActive() => _given == null && _live != null;
+
+		public override void OnPop() {
+			if (_given == null) CloseHelp(); // a loading screen took it down: it does not come back
+		}
 
 		protected override void Close() {
 			if (ParentScreen != null) base.Close();

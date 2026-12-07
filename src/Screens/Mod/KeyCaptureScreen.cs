@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Mod {
 		/// clear or reset. Space says so and lists every combination.</summary>
 		public static NodeVtable Row(BindingSetting setting) {
 			var action = setting.Action;
-			var row = GraphNodes.Dropdown(() => action.DisplayLabel, () => KeyHelp.Keys(action.Bindings),
+			var row = GraphNodes.Dropdown(() => action.DisplayLabel, () => KeyHelp.Keys(action, action.Bindings),
 				() => KeyCaptureScreen.Open(ScreenManager.Current, setting, add: false));
 			row.ControlType = ControlTypes.KeyBinding;
 			row.OnSecondary = () => Options(setting);
@@ -34,27 +34,14 @@ namespace ATSAccessibility.Screens.Mod {
 							if (KeyRebinding.Essential(action)) Tts.Speak(Loc.T("mod.rebind.needed", new { action = action.DisplayLabel }), interrupt: true);
 							else action.ClearBindings(); // the row is read again, with its new value
 							break;
-						case 2: Reset(setting); break;
+						case 2:
+							ModSettings.Batch(() => {
+								setting.ResetToDefault();
+								KeyRebinding.TakeBack(new[] { setting });
+							});
+							break;
 					}
 				});
-		}
-
-		// The default keys may have gone to another action meanwhile: they are taken back.
-		private static void Reset(BindingSetting setting) {
-			var action = setting.Action;
-			var owners = setting.Defaults.ToDictionary(key => key, key => KeyRebinding.Owners(action, key));
-			foreach (var pair in owners)
-				foreach (var owner in pair.Value)
-					if (KeyRebinding.IsLastKey(owner, pair.Key)) {
-						Tts.Speak(Loc.T("mod.rebind.last", new { key = pair.Key.DisplayName, other = owner.DisplayLabel }), interrupt: true);
-						return;
-					}
-			ModSettings.Batch(() => {
-				foreach (var pair in owners)
-					foreach (var owner in pair.Value)
-						foreach (var b in owner.Bindings.Where(b => b.Chord == pair.Key.Chord).ToList()) owner.RemoveBinding(b);
-				setting.ResetToDefault();
-			});
 		}
 	}
 
