@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using ATSAccessibility.Input;
 using ATSAccessibility.Screens;
-using ATSAccessibility.Settings;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Controller;
@@ -50,20 +49,6 @@ namespace ATSAccessibility.Map {
 		public static bool HasKeyboard
 			=> Screen != null && ReferenceEquals(ScreenManager.Current, Screen) && !UI.Navigation.HasFocus
 				&& !MB.PopupsService.AnyPopupActive();
-
-		// ---- settings ----
-
-		private static BoolSetting _coordinates;
-
-		/// <summary>Whether every tile readout ends with the tile's coordinates (Alt+K).</summary>
-		public static bool SpeakCoordinates => _coordinates != null && _coordinates.Value;
-
-		internal static void RegisterSettings() {
-			var category = new CategorySetting("map", "map.settings", localizationKey: "map.settings");
-			_coordinates = new BoolSetting("coordinates", "map.settings.coordinates", false, "map.settings.coordinates");
-			category.Add(_coordinates);
-			ModSettings.Root.Add(category);
-		}
 
 		// ---- Enter on a tile ----
 
@@ -161,7 +146,7 @@ namespace ATSAccessibility.Map {
 
 			Keys.Register(Actions.Coordinates, "map.bind.cursor.coordinates",
 				() => { if (Loaded) Speak(Cursor.CoordinatesOf(Cursor.Position)); }).AddBinding(Key.K);
-			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", ToggleCoordinates).AddBinding(Key.K, alt: true);
+			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
 			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
 
 			Keys.Register(Actions.Details, "map.bind.tile.details", () => TileDetails.Open(Cursor.Tile))
@@ -187,12 +172,6 @@ namespace ATSAccessibility.Map {
 			AddActivator(1000, PickObject);
 		}
 
-		private static void ToggleCoordinates() {
-			if (_coordinates == null) return;
-			_coordinates.Set(!_coordinates.Value);
-			Speak(Loc.T(_coordinates.Value ? "map.cursor.coordinates.on" : "map.cursor.coordinates.off"));
-		}
-
 		internal static void Speak(string text) => Tts.Speak(text, interrupt: true);
 
 		// Forget every registration and the state of the last load. The module can be loaded again
@@ -205,7 +184,7 @@ namespace ATSAccessibility.Map {
 			TileReadout.Clear();
 			_activators.Clear();
 			_placement = null;
-			_coordinates = null;
+			MapSettings.Reset();
 			Screen = null;
 		}
 	}
