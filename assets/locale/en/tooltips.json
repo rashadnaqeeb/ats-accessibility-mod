@@ -125,5 +125,9 @@
 	"_tooltips.glade.times": "A reward inside a glade that is there more than once. {text} is the game's sentence for it.",
 	"tooltips.glade.times": "{text} ({count} times)",
 	"_tooltips.glade.event_danger": "A dangerous glade event inside a glade. {danger} is the game's word: Dangerous or Forbidden.",
-	"tooltips.glade.event_danger": "{name}, {danger}"
+	"tooltips.glade.event_danger": "{name}, {danger}",
+	"tooltips.villager.needs_unmet": "Not met: {needs}",
+	"tooltips.worldfield.unexplored": "Unexplored",
+	"tooltips.worldfield.wants": "Wants: {goods}",
+	"tooltips.worldfield.seal_requires": "Requires {amount} {fragments}"
 }
