@@ -37,7 +37,7 @@ namespace ATSAccessibility.Events {
 
 		// Any other key of the player's, the mod's or the game's, ends their stepping through the
 		// history. A modifier alone does not: it is part of the next step, or silences the speech.
-		// After the keys have run, so the jump to an event still goes to the line stepped to.
+		// Nor does the jump to an event, so events can be visited one after another.
 		private static void EndStepping() {
 			var history = GameEvents.History;
 			if (history == null || !history.Stepping || _reviewFrame == Time.frameCount || Keyboard.current == null) return;
@@ -86,6 +86,7 @@ namespace ATSAccessibility.Events {
 		// Move the map cursor to where the history line under the buffer cursor happened. Through
 		// the scanner's jump, so its Backspace brings the cursor back.
 		private static void JumpToEvent() {
+			_reviewFrame = Time.frameCount; // part of stepping: the next step goes on from this line
 			var history = GameEvents.History;
 			if (history == null) return;
 			if (history.IsEmpty) {
