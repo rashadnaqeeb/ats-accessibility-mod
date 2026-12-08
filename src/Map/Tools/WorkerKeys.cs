@@ -385,11 +385,13 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		// The finished buildings that take workers now, in the current filter, by name, then place.
+		// An event only once the player has started it.
 		private static List<ProductionBuilding> Workplaces() {
 			var list = new List<ProductionBuilding>();
 			foreach (var building in GameMB.BuildingsService.ProductionBuildings) {
 				if (building == null || building.Destroyed || !building.IsFinished()) continue;
 				if (building.Workplaces.Length == 0 || !WorkersWanted(building)) continue;
+				if (building is Relic relic && !relic.IsInvestigationStarted()) continue;
 				if (_category != Category.All && CategoryOf(building) != _category) continue;
 				if (string.IsNullOrEmpty(building.DisplayName)) continue;
 				list.Add(building);

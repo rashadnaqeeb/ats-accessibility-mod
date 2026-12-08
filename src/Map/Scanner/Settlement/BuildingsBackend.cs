@@ -68,7 +68,8 @@ namespace ATSAccessibility.Map.Scanner {
 	/// Buildings that show one of the game's problem icons over them, one subcategory per problem:
 	/// what a sighted player sees at a glance across the settlement. Read from the building views'
 	/// own icon objects, so a listed problem is one the game is showing (blight has no such icon: its
-	/// active cysts are counted). A building with two problems is listed under each.
+	/// active cysts are counted). A glade event nobody has started is listed only while a threat of it
+	/// is counting down: a ruin or a cache can wait for ever. A building with two problems is listed under each.
 	/// </summary>
 	internal sealed class AttentionBackend: IScanBackend {
 		public const string NoWorkers = "no_workers";
@@ -114,6 +115,7 @@ namespace ATSAccessibility.Map.Scanner {
 		// Whether the game shows this problem over the building right now.
 		private static bool Has(Building building, string problem) {
 			if (problem == Blight) return building.HasBlight() && building.GetBuildingBlight().GetActiveCysts() > 0;
+			if (problem == NotStarted && !(building is Relic relic && relic.model.hasDynamicEffects && !relic.IsLastDynamicEffectReached())) return false;
 			return Shown(IconOf(building, problem));
 		}
 
@@ -138,11 +140,11 @@ namespace ATSAccessibility.Map.Scanner {
 			NotStarted, Unhappy, Full,
 		};
 
-		/// <summary>The problems the game shows over a building now, in words. Not the cysts, which the
-		/// tile readout counts.</summary>
+		/// <summary>The problems the game shows over a building now, in words, for the quick info. Not
+		/// the cysts, which the tile readout counts, nor missing workers, which W tells.</summary>
 		public static IEnumerable<string> ProblemsOf(Building building) {
 			foreach (string problem in Problems)
-				if (problem != Blight && Has(building, problem)) yield return ProblemText(building, problem);
+				if (problem != Blight && problem != NoWorkers && Has(building, problem)) yield return ProblemText(building, problem);
 		}
 
 		public IEnumerable<ScanEntry> Scan() {

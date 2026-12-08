@@ -212,7 +212,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (finished) doc.Line(Loc.T("tooltips.relic.finished"));
 			else if (started) doc.Line(Loc.T("tooltips.relic.started"));
 			else doc.Line(Loc.T("tooltips.relic.not_started"));
-			if (model.workplaces != null && model.workplaces.Length > 0)
+			if (!quick && model.workplaces != null && model.workplaces.Length > 0)
 				doc.Line(Loc.T("tooltips.relic.workers", new { count = relic.CountWorkers(), total = model.workplaces.Length }));
 			if (!quick) BuildingRenderer.Specializations(model, relic, doc);
 

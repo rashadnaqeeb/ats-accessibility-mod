@@ -99,7 +99,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 
 - Arrows: move the cursor one tile.
 - Ctrl+arrows: skip to the next different tile, and say how many tiles that was.
-- I: quick info on what is on the tile, such as construction progress, workers, or the charges left in a resource.
+- I: quick info on what is on the tile, such as construction progress, a building's problems, or the charges left in a resource.
 - Shift+I: its full details.
 - F2: what it looks like. On empty ground, what the land looks like in this season.
 - Enter: open what is on the tile. On a tree, start marking trees.
@@ -177,7 +177,7 @@ Choose a building in Build, or press C on one you already have. Then:
 - Right bracket and Left bracket: choose a species, and hear how many are free.
 - Shift+Right bracket: add a worker of that species.
 - Shift+Left bracket: remove a worker.
-- Period and Comma: go to the next and previous building that takes workers.
+- Period and Comma: go to the next and previous building that takes workers. Glade events are included once you have started them.
 - Shift+Period and Shift+Comma: choose which buildings those keys visit: all, gathering, production, service or events.
 
 ### Priority
@@ -237,7 +237,7 @@ Settlement categories:
 
 - Buildings, by build menu category.
 - Construction Sites.
-- Needs Attention: buildings with a problem, such as no workers, no fuel, missing goods or Blightrot, and glade events nobody has started.
+- Needs Attention: buildings with a problem, such as no workers, no fuel, missing goods or Blightrot, and glade events nobody has started while their timer runs.
 - Villagers, by species and profession.
 - Resources: trees and plants, small and large gathering nodes, ore and geysers, fertile soil.
 - Glades you have not opened, by danger, with how many trees deep they lie. Also places that effects have revealed.

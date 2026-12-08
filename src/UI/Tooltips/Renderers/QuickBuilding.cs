@@ -8,7 +8,7 @@ using UnityEngine;
 namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>
 	/// A building of the settlement at a glance, for the map's quick info key: how it is doing now,
-	/// the most pressing first, then what it is for. Its full page is <see cref="BuildingRenderer"/>.
+	/// the most pressing first, then what it is for. Its workers are the W key's. Its full page is <see cref="BuildingRenderer"/>.
 	/// </summary>
 	internal static class QuickBuilding {
 		public static void Write(Building building, DetailsDoc doc) {
@@ -17,8 +17,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				BuildingRenderer.Construction(building, doc);
 				return;
 			}
-			if (building is ProductionBuilding workplace && workplace.Workplaces != null && workplace.Workplaces.Length > 0 && workplace.AreWorkplacesActive)
-				doc.Line(Loc.T("tooltips.building.workers", new { count = workplace.CountWorkers(), places = workplace.Workplaces.Length }));
 			switch (building) {
 				case Hearth hearth: Fire(hearth, doc); break;
 				case House house:
