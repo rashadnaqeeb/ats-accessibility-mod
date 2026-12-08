@@ -56,12 +56,12 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 - The layout is one table, `HexMath.Steps`. Names and keys hang off it.
 - Keys: Q north-west, W north, E north-east, Z south-west, X south, C south-east. The numpad mirrors them: 7, 8, 9, 1, 2, 3, and 5 reads the current hex. The arrow keys do not move the hex cursor, so Ctrl+arrows and the arrows themselves are free for tools.
 - `HexGeometry.Distance(from, to)`: steps.
-- `HexGeometry.Path(from, to)`: the way there along the two directions that span it, "2n, 3ne". Empty for the same hex: say your own "here" (`map.hex.here`).
-- `HexGeometry.Bearing(from, to)`: distance and the nearest of eight compass points, "5e".
+- `HexGeometry.Path(from, to)`: the way there along the two directions that span it, "2 n, 3 ne". Empty for the same hex: say your own "here" (`map.hex.here`).
+- `HexGeometry.Bearing(from, to)`: distance and the nearest of eight compass points, "5 e".
 - `HexGeometry.Displacement(from, to)`: a `Vector2` of columns (right) and rows (up), raw grid units, for a beep's pan and pitch.
 - `HexGeometry.Coordinates(position)`: spoken coordinates relative to the capital, "1, 0.5".
 - `HexGeometry.Neighbour(position, direction)`, `Offset(direction)`, `DirectionText("ne")`.
-- Directions are short ("2ne") by default and long ("2 northeast") with the player's setting `MapSettings.LongDirections`. Always go through `HexGeometry` so the setting applies.
+- Directions are short ("2 ne") by default and long ("2 northeast") with the player's setting `MapSettings.LongDirections`. Always go through `HexGeometry` so the setting applies.
 - K speaks the coordinates on both maps, a setting for each map reads them with every tile (`MapSettings.Coordinates` and `HexCoordinates`), and Alt+H speaks the way home.
 
 ## Readout pieces

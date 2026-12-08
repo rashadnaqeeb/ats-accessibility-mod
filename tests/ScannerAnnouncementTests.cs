@@ -20,7 +20,7 @@ namespace ATSAccessibility.Tests
             };
             rig.Nav.CycleCategory(0);
             rig.Nav.CycleSubcategory(1);
-            Assert.Equal("Athens. 5e. 1 of 1", rig.Nav.CycleItem(1));
+            Assert.Equal("Athens. 5 e. 1 of 1", rig.Nav.CycleItem(1));
         }
 
         [Fact]
@@ -35,7 +35,7 @@ namespace ATSAccessibility.Tests
             };
             rig.Nav.CycleCategory(0);
             rig.Nav.CycleSubcategory(1);
-            Assert.Equal("Rome. 2e. 2 of 3", rig.Nav.CycleInstance(1));
+            Assert.Equal("Rome. 2 e. 2 of 3", rig.Nav.CycleInstance(1));
         }
 
         [Fact]
@@ -71,7 +71,7 @@ namespace ATSAccessibility.Tests
             rig.Nav.CycleSubcategory(1);
             string spoken = rig.Nav.CycleItem(1); // Athens, the cursor moved to (5, 0)
             Assert.NotEmpty(rig.Host.Moves); // auto-move moved the cursor (silently, in C#)
-            Assert.Contains("5e", spoken);
+            Assert.Contains("5 e", spoken);
             Assert.DoesNotContain("here", spoken);
         }
 
@@ -82,11 +82,11 @@ namespace ATSAccessibility.Tests
             rig.Entries = new List<ScanEntry> { rig.Entry("cities", "my", "Rome", 5, 0) };
             rig.Nav.CycleCategory(0);
             rig.Nav.CycleSubcategory(1);
-            Assert.Contains("5e", rig.Nav.CycleItem(1));
+            Assert.Contains("5 e", rig.Nav.CycleItem(1));
             rig.Host.Cursor = new ScanPos(3, 0); // the player walks two east; no rebuild from there
             string spoken = rig.Nav.CycleItem(1); // wraps back onto Rome
-            Assert.Contains("2e", spoken);
-            Assert.DoesNotContain("5e", spoken);
+            Assert.Contains("2 e", spoken);
+            Assert.DoesNotContain("5 e", spoken);
         }
 
         [Fact]
@@ -96,7 +96,7 @@ namespace ATSAccessibility.Tests
             rig.Entries = new List<ScanEntry> { rig.Entry("cities", "my", "Rome", 4, 0) };
             rig.Nav.CycleCategory(0);
             rig.Nav.CycleSubcategory(1);
-            Assert.Equal("4e", rig.Nav.DistanceFromCursor()); // no name, no "N of M"
+            Assert.Equal("4 e", rig.Nav.DistanceFromCursor()); // no name, no "N of M"
         }
 
         [Fact]

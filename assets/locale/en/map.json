@@ -79,7 +79,7 @@
 	"map.time.speed3": "2x",
 	"map.time.speed4": "3x",
 
-	"_dir": "Hex directions. Short forms are spoken glued to a count: 2ne. Long forms follow a count and a space: 2 northeast.",
+	"_dir": "Hex directions. They follow a count: 2 ne in the short form, 2 northeast in the long.",
 	"map.dir.n": "n",
 	"map.dir.ne": "ne",
 	"map.dir.e": "e",
@@ -96,7 +96,7 @@
 	"map.dir.long.sw": "southwest",
 	"map.dir.long.w": "west",
 	"map.dir.long.nw": "northwest",
-	"map.dir.step": "{count}{direction}",
+	"map.dir.step": "{count} {direction}",
 	"map.dir.step.long": "{count} {direction}",
 
 	"map.hex.unexplored": "Unexplored",

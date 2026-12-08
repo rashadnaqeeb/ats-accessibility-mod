@@ -61,7 +61,7 @@
 	"maptools.extent.east": "{count} east",
 	"maptools.extent.north": "{count} north",
 	"maptools.extent.one": "1 tile",
-	"_maptools.entrance": "{way} is a way between two tiles such as '1e, 2s'. {side} is north, east, south or west.",
+	"_maptools.entrance": "{way} is a way between two tiles such as '1 e, 2 s'. {side} is north, east, south or west.",
 	"maptools.entrance": "Entrance {way}, faces {side}",
 	"maptools.entrance.here": "At entrance, faces {side}",
 	"maptools.entrance.of": "At entrance of {name}",
@@ -127,7 +127,7 @@
 	"_maptools.relic": "After a glade under fog: a glade event the game points at there.",
 	"maptools.relic.highlighted": "location revealed: {name}",
 
-	"_maptools.range": "The range guide (D): what a building reaches, or which buildings reach the resource under the cursor. {way} is the way from the cursor to a tile, such as '3e, 5n'.",
+	"_maptools.range": "The range guide (D): what a building reaches, or which buildings reach the resource under the cursor. {way} is the way from the cursor to a tile, such as '3 e, 5 n'.",
 	"maptools.bind.range": "Range guide",
 	"_maptools.range.resource": "Resources in a gatherer's range, grouped by name: how many, and the way to the closest. Entries are joined with full stops.",
 	"maptools.range.resource": "{items}, closest {way}",

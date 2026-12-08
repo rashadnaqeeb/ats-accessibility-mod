@@ -39,7 +39,7 @@ namespace ATSAccessibility.Tests
             ["map.dir.long.sw"] = "southwest",
             ["map.dir.long.w"] = "west",
             ["map.dir.long.nw"] = "northwest",
-            ["map.dir.step"] = "{count}{direction}",
+            ["map.dir.step"] = "{count} {direction}",
             ["map.dir.step.long"] = "{count} {direction}",
         };
 

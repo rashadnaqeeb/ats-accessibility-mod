@@ -89,7 +89,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		/// <summary>Whether the hex can be embarked on, or why not; how far a caravan reaches, from
 		/// which town, and the way there: "Cannot Embark: Out of reach. Embarkation Range 3 from
-		/// Haven, 2se, 1s".</summary>
+		/// Haven, 2 se, 1 s".</summary>
 		public static string Embark(HexInfo hex) {
 			if (hex == null) return null;
 			var map = WorldMB.WorldMapService;

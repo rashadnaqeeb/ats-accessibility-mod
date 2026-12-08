@@ -11,7 +11,7 @@ Everything findable is in four levels:
 - Item: all things with one name, such as every Woodcutters' Camp.
 - Instance: one of them. Instances are in order of distance, nearest first.
 
-Each landing says the name, the distance and direction from the cursor, and which one of how many: "Woodcutters' Camp. 3e, 5n. 1 of 2". Changing category or subcategory says its name first. An empty list says "empty".
+Each landing says the name, the distance and direction from the cursor, and which one of how many: "Woodcutters' Camp. 3 e, 5 n. 1 of 2". Changing category or subcategory says its name first. An empty list says "empty".
 
 The scanner does not move the cursor unless asked. It looks at the game again on every key, and checks that a thing is still there each time it lands on one.
 
@@ -36,8 +36,8 @@ Two things to know about the order:
 
 ### Distance and direction
 
-- Settlement: steps east or west, then north or south: "3e, 5n". East is the way the Right arrow moves, north the way Up moves.
-- World map: steps along the two hex directions that span the way, clockwise from north: "2n, 3ne". The geometry is the map core's `HexGeometry`; the scanner has none of its own for hexes.
+- Settlement: steps east or west, then north or south: "3 e, 5 n". East is the way the Right arrow moves, north the way Up moves.
+- World map: steps along the two hex directions that span the way, clockwise from north: "2 n, 3 ne". The geometry is the map core's `HexGeometry`; the scanner has none of its own for hexes.
 - Distance is counted in cursor steps.
 
 ### Settlement categories
@@ -74,11 +74,11 @@ All off by default. Under "Scanner" in the mod settings:
 
 - Move the cursor to each scanner entry.
 - Scanner reads coordinates: adds the entry's coordinates before the count.
-- Scanner uses one compass direction: "8ne" in place of "3e, 5n". End always gives the steps.
+- Scanner uses one compass direction: "8 ne" in place of "3 e, 5 n". End always gives the steps.
 - Scanner plays a direction beep: a short tone on each landing. Left or right is the pan, higher or lower the pitch, further is quieter.
 - Distance at which the beep fades out.
 
-"Long compass directions" ("3 east" in place of "3e") is a map setting and applies here too.
+"Long compass directions" ("3 east" in place of "3 e") is a map setting and applies here too.
 
 ## For the code
 

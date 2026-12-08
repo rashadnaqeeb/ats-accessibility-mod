@@ -41,17 +41,17 @@ namespace ATSAccessibility.Tests
         [Fact]
         public void DirectionStringEachAxis()
         {
-            Assert.Equal("3e", _geometry.DirectionString(P(0, 0), P(3, 0)));
-            Assert.Equal("3w", _geometry.DirectionString(P(0, 0), P(-3, 0)));
-            Assert.Equal("2n", _geometry.DirectionString(P(0, 0), P(0, 2)));
-            Assert.Equal("2s", _geometry.DirectionString(P(0, 0), P(0, -2)));
+            Assert.Equal("3 e", _geometry.DirectionString(P(0, 0), P(3, 0)));
+            Assert.Equal("3 w", _geometry.DirectionString(P(0, 0), P(-3, 0)));
+            Assert.Equal("2 n", _geometry.DirectionString(P(0, 0), P(0, 2)));
+            Assert.Equal("2 s", _geometry.DirectionString(P(0, 0), P(0, -2)));
         }
 
         [Fact]
         public void DirectionStringBothAxesEastWestFirst()
         {
-            Assert.Equal("3e, 5n", _geometry.DirectionString(P(0, 0), P(3, 5)));
-            Assert.Equal("1w, 1s", _geometry.DirectionString(P(4, 4), P(3, 3)));
+            Assert.Equal("3 e, 5 n", _geometry.DirectionString(P(0, 0), P(3, 5)));
+            Assert.Equal("1 w, 1 s", _geometry.DirectionString(P(4, 4), P(3, 3)));
         }
 
         [Fact]
@@ -66,7 +66,7 @@ namespace ATSAccessibility.Tests
         public void DirectionStringShortFormIsTheDefault()
         {
             var geometry = new SquareGeometry(new ScanDirectionWords(new FakeScanText(), null));
-            Assert.Equal("1e", geometry.DirectionString(P(0, 0), P(1, 0)));
+            Assert.Equal("1 e", geometry.DirectionString(P(0, 0), P(1, 0)));
         }
 
         // ===== CompassString =====
@@ -81,14 +81,14 @@ namespace ATSAccessibility.Tests
         public void CompassStringEightPoints()
         {
             // One distance (cursor steps) and the nearest compass point.
-            Assert.Equal("3e", _geometry.CompassString(P(0, 0), P(3, 0)));
-            Assert.Equal("2ne", _geometry.CompassString(P(0, 0), P(1, 1)));
-            Assert.Equal("2n", _geometry.CompassString(P(0, 0), P(0, 2)));
-            Assert.Equal("2nw", _geometry.CompassString(P(0, 0), P(-1, 1)));
-            Assert.Equal("3w", _geometry.CompassString(P(0, 0), P(-3, 0)));
-            Assert.Equal("2sw", _geometry.CompassString(P(0, 0), P(-1, -1)));
-            Assert.Equal("2s", _geometry.CompassString(P(0, 0), P(0, -2)));
-            Assert.Equal("2se", _geometry.CompassString(P(0, 0), P(1, -1)));
+            Assert.Equal("3 e", _geometry.CompassString(P(0, 0), P(3, 0)));
+            Assert.Equal("2 ne", _geometry.CompassString(P(0, 0), P(1, 1)));
+            Assert.Equal("2 n", _geometry.CompassString(P(0, 0), P(0, 2)));
+            Assert.Equal("2 nw", _geometry.CompassString(P(0, 0), P(-1, 1)));
+            Assert.Equal("3 w", _geometry.CompassString(P(0, 0), P(-3, 0)));
+            Assert.Equal("2 sw", _geometry.CompassString(P(0, 0), P(-1, -1)));
+            Assert.Equal("2 s", _geometry.CompassString(P(0, 0), P(0, -2)));
+            Assert.Equal("2 se", _geometry.CompassString(P(0, 0), P(1, -1)));
         }
 
         [Fact]
@@ -96,13 +96,13 @@ namespace ATSAccessibility.Tests
         {
             // The bins change at 22.5 degrees from each axis: 2 east 1 north (26.6) is ne, 3 east 1
             // north (18.4) is e; 1 east 2 north (63.4) is ne, 1 east 3 north (71.6) is n.
-            Assert.Equal("3ne", _geometry.CompassString(P(0, 0), P(2, 1)));
-            Assert.Equal("4e", _geometry.CompassString(P(0, 0), P(3, 1)));
-            Assert.Equal("3ne", _geometry.CompassString(P(0, 0), P(1, 2)));
-            Assert.Equal("4n", _geometry.CompassString(P(0, 0), P(1, 3)));
+            Assert.Equal("3 ne", _geometry.CompassString(P(0, 0), P(2, 1)));
+            Assert.Equal("4 e", _geometry.CompassString(P(0, 0), P(3, 1)));
+            Assert.Equal("3 ne", _geometry.CompassString(P(0, 0), P(1, 2)));
+            Assert.Equal("4 n", _geometry.CompassString(P(0, 0), P(1, 3)));
             // Just south of east wraps to e, not to the last bin.
-            Assert.Equal("4e", _geometry.CompassString(P(0, 0), P(3, -1)));
-            Assert.Equal("3se", _geometry.CompassString(P(0, 0), P(2, -1)));
+            Assert.Equal("4 e", _geometry.CompassString(P(0, 0), P(3, -1)));
+            Assert.Equal("3 se", _geometry.CompassString(P(0, 0), P(2, -1)));
         }
 
         [Fact]

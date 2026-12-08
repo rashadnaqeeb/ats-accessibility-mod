@@ -58,7 +58,7 @@
 	"worldmap.embark.can": "Can embark",
 	"worldmap.embark.range": "@Label_Upgrade_EmbarkRange Embarkation Range",
 	"worldmap.embark.capital": "@WorldUI_Map_Capital Smoldering City",
-	"_worldmap.embark.from": "How many hexes a caravan can travel, from the last town, and the way to that town: Embarkation Range 3 from Haven, 2se, 1s. {range} is the game's own label.",
+	"_worldmap.embark.from": "How many hexes a caravan can travel, from the last town, and the way to that town: Embarkation Range 3 from Haven, 2 se, 1 s. {range} is the game's own label.",
 	"worldmap.embark.from": "{range} {count} from {name}, {way}",
 	"_worldmap.embark.from_here": "The same when the cursor is on that town.",
 	"worldmap.embark.from_here": "{range} {count} from here",

@@ -411,12 +411,12 @@ namespace ATSAccessibility.Tests
             int scans = rig.Backend.ScanCount;
 
             // The subcategories are "all", then the source categories in taxonomy order.
-            Assert.Equal("Cities. Iron Hill. 2e. 1 of 1", rig.Nav.CycleSubcategory(1));
+            Assert.Equal("Cities. Iron Hill. 2 e. 1 of 1", rig.Nav.CycleSubcategory(1));
             Assert.Equal("cities", rig.CurrentSub.Key);
-            Assert.Equal("Resources. Iron. 1e. 1 of 1", rig.Nav.CycleSubcategory(1));
+            Assert.Equal("Resources. Iron. 1 e. 1 of 1", rig.Nav.CycleSubcategory(1));
             Assert.Equal("resources", rig.CurrentSub.Key);
-            Assert.Equal("All. Iron. 1e. 1 of 1", rig.Nav.CycleSubcategory(1)); // wraps to "all"
-            Assert.Equal("Resources. Iron. 1e. 1 of 1", rig.Nav.CycleSubcategory(-1));
+            Assert.Equal("All. Iron. 1 e. 1 of 1", rig.Nav.CycleSubcategory(1)); // wraps to "all"
+            Assert.Equal("Resources. Iron. 1 e. 1 of 1", rig.Nav.CycleSubcategory(-1));
 
             Assert.True(rig.Nav.Snapshot.IsSearch);
             Assert.Same(search, rig.Nav.Snapshot);
@@ -502,18 +502,18 @@ namespace ATSAccessibility.Tests
                 rig.Entry("cities", "my", "Camp", 4, 0),
             };
             rig.Nav.CycleItem(1);
-            Assert.Equal("Camp. 2e. 2 of 4", rig.Nav.CycleInstance(1));
+            Assert.Equal("Camp. 2 e. 2 of 4", rig.Nav.CycleInstance(1));
             rig.Entries.RemoveAt(1);
             return rig;
         }
 
         [Fact]
         public void NextInstanceGoesOnFromAThingThatIsGone()
-            => Assert.Equal("Camp. 3e. 2 of 3", OnACampThatGoes().Nav.CycleInstance(1));
+            => Assert.Equal("Camp. 3 e. 2 of 3", OnACampThatGoes().Nav.CycleInstance(1));
 
         [Fact]
         public void PreviousInstanceGoesOnFromAThingThatIsGone()
-            => Assert.Equal("Camp. 1e. 1 of 3", OnACampThatGoes().Nav.CycleInstance(-1));
+            => Assert.Equal("Camp. 1 e. 1 of 3", OnACampThatGoes().Nav.CycleInstance(-1));
 
         [Fact]
         public void HomeAndEndSayTheThingIsGoneAndKeepItsPlace()
@@ -522,12 +522,12 @@ namespace ATSAccessibility.Tests
             Assert.Equal("no longer there", rig.Nav.JumpToEntry());
             Assert.Equal("no longer there", rig.Nav.DistanceFromCursor());
             Assert.Empty(rig.Host.Jumps);
-            Assert.Equal("Camp. 3e. 2 of 3", rig.Nav.CycleInstance(1));
+            Assert.Equal("Camp. 3 e. 2 of 3", rig.Nav.CycleInstance(1));
         }
 
         [Theory]
-        [InlineData(1, "C. 3e. 1 of 1")]
-        [InlineData(-1, "A. 1e. 1 of 1")]
+        [InlineData(1, "C. 3 e. 1 of 1")]
+        [InlineData(-1, "A. 1 e. 1 of 1")]
         public void NextItemGoesOnFromAnItemThatIsGone(int direction, string expected)
         {
             var rig = new ScanRig();
@@ -558,7 +558,7 @@ namespace ATSAccessibility.Tests
             };
             rig.Nav.CycleItem(1); // Farm
             rig.Entries[0] = rig.Entry("cities", "my", "Farm", 1, 0, key: "building:1");
-            Assert.Equal("Mine. 2e. 1 of 1", rig.Nav.CycleItem(1));
+            Assert.Equal("Mine. 2 e. 1 of 1", rig.Nav.CycleItem(1));
             Assert.Equal("improvements", rig.CurrentCategory.Key);
         }
 

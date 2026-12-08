@@ -231,7 +231,7 @@ The scanner finds things on the settlement map and on the world map. Things are 
 - Alt+F2: what it looks like.
 - Ctrl+F: search by name. Type, then press Enter. The results are a category of their own until you change category.
 
-"3e, 5n" means 3 tiles east and 5 north. A setting gives the words in full.
+"3 e, 5 n" means 3 tiles east and 5 north. A setting gives the words in full.
 
 Settlement categories:
 
