@@ -53,10 +53,16 @@ namespace ATSAccessibility.UI.Tooltips {
 				Tts.Speak(Loc.T("common.nav.no_details"), interrupt: true);
 				return;
 			}
-			OpenPage(doc => {
-				// A thing destroyed while its page is open writes nothing, and the page closes.
-				if (Present(thing)) Write(renderer, thing, doc);
-			});
+			OpenPage(Source(thing));
+		}
+
+		/// <summary>What writes the details of a thing. A thing destroyed while its page is open
+		/// writes nothing, and the page closes.</summary>
+		public static Action<DetailsDoc> Source(object thing) {
+			var renderer = DetailsRenderers.For(thing);
+			return doc => {
+				if (renderer != null && Present(thing)) Write(renderer, thing, doc);
+			};
 		}
 
 		/// <summary>Open the details of a live game control now (see <see cref="OfControl"/>). This
@@ -69,7 +75,7 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <see cref="Open(object)"/>.</summary>
 		public static void OpenPage(Action<DetailsDoc> source) {
 			bool failed = false;
-			var doc = DetailsScreen.Run(source, ref failed);
+			var doc = DetailsLines.Run(source, ref failed);
 			// Nothing, or nothing but the thing's own title (the name the player was already on):
 			// no details.
 			if (doc.Lines.Count == 0 || (doc.Lines.Count == 1 && doc.Lines[0].Heading)) {

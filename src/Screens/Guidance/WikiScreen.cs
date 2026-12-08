@@ -8,24 +8,27 @@ using Eremite.View.UI.Wiki;
 
 namespace ATSAccessibility.Screens.Guidance {
 	/// <summary>
-	/// The encyclopedia (the game's WikiPopup). Two Tab stops: the tree, with a group per category
-	/// and its entries inside, and Close.
+	/// The encyclopedia (the game's WikiPopup). Three Tab stops: the tree, with a group per category
+	/// and its entries inside; the article the game shows, as lines; and Close.
 	///
 	/// Typing a name finds an entry in any category, closed ones too, so the game's own search
 	/// fields are not here. The game fills a category's list only when it shows that category;
 	/// the screen has each list filled, one a frame, when the encyclopedia opens.
 	///
-	/// Enter on an entry shows it in the game and opens the article as a page of lines; Space opens
-	/// the page alone. A locked entry reads what the game shows in its place ("Locked", the level
-	/// that unlocks it) and refuses. Opened on a particular article, the tree starts on it.
+	/// Enter on an entry shows it in the game and moves to the article; Shift+Tab goes back to the
+	/// entry. Space reads the article as a page over the tree. A locked entry reads what the game
+	/// shows in its place ("Locked", the level that unlocks it) and refuses. Opened on a particular
+	/// article, the encyclopedia starts in it.
 	///
 	/// An article is not read from the game's preview views. An entry that is a thing (a building,
 	/// a glade event, a species, an effect, a trader) opens that thing's details page, the same
-	/// page it has everywhere else; a guide topic opens its header and text.
+	/// page it has everywhere else; a guide topic is its header and text.
 	/// </summary>
 	public sealed class WikiScreen: PopupScreen<WikiPopup> {
 		private readonly Queue<WikiCategoryPanel> _toFill = new Queue<WikiCategoryPanel>();
 		private bool _started; // the tree has been built once since the encyclopedia opened
+		private UnityEngine.Object _shown; // what the article lines are of
+		private DetailsLines _article;
 
 		public WikiScreen() : base(titleKey: "guidance.wiki.title", close: p => p.closeButton) { }
 
@@ -42,27 +45,44 @@ namespace ATSAccessibility.Screens.Guidance {
 			if (_toFill.Count > 0) Fill(_toFill.Dequeue());
 		}
 
+		public override object InitialFocusStop => View != null && OnArticle(View) ? "article" : "tree";
+
+		// Whether the encyclopedia was opened on an article, and not just at its first page.
+		private static bool OnArticle(WikiPopup popup) {
+			Slots(popup.current, out var slots, out var current);
+			return current != null && !(popup.current is WikiBasicPanel && ReferenceEquals(current, First(slots)));
+		}
+
 		protected override void Build(GraphBuilder b, WikiPopup popup) {
+			Slots(popup.current, out _, out var shown);
 			b.BeginStop("tree");
 			foreach (var category in popup.categoryButtons) {
 				if (!GraphBuilderControls.Shown(category)) continue;
 				var button = category;
 				var id = ControlNodes.Id(category.button);
-				Slots(category.Panel, out var slots, out var current);
-				// The encyclopedia opened on an article, and not just at its first page.
-				bool here = !_started && current != null && ReferenceEquals(category.Panel, popup.current)
-					&& !(category.Panel is WikiBasicPanel && ReferenceEquals(current, First(slots)));
-				if (here) b.Open(id);
+				Slots(category.Panel, out var slots, out _);
+				if (!_started && ReferenceEquals(category.Panel, popup.current) && OnArticle(popup)) b.Open(id);
 				b.BeginGroup(id, GraphNodes.Group(() => button.text.text, searchInside: true));
 				if (b.IsExpanded(id))
 					foreach (var slot in slots) {
 						if (Thing(slot) == null || !slot.gameObject.activeSelf) continue;
-						b.AddItem(EntryId(slot), Entry(popup, button, slot));
-						if (here && ReferenceEquals(slot, current)) b.SetStart(EntryId(slot));
+						var entry = slot;
+						b.AddItem(EntryId(slot), Entry(popup, button, slot).With(GraphNodes.SelectedPart(() => ReferenceEquals(entry, shown))));
 					}
 				b.EndGroup();
 			}
 			_started = true;
+
+			b.BeginStop("article");
+			var thing = shown != null ? Thing(shown) : null;
+			if (thing != null) {
+				if (!ReferenceEquals(thing, _shown) || _article == null) {
+					_shown = thing;
+					_article = new DetailsLines(Article(shown));
+				}
+				// With the thing's name, so that another article starts at its top.
+				_article.Build(b, "wiki:article:" + thing.name + ":");
+			}
 
 			b.BeginStop("buttons");
 			b.Close(popup.closeButton);
@@ -78,27 +98,30 @@ namespace ATSAccessibility.Screens.Guidance {
 					ControlNodes.Refuse();
 					return;
 				}
-				var article = Article(slot); // before the presses: showing a category fills its slots again
 				if (!ReferenceEquals(popup.current, category.Panel)) Press.Left(category.button);
-				Press.Left(slot.button);
-				article();
+				if (!Press.Left(slot.button)) {
+					ControlNodes.Refuse();
+					return;
+				}
+				Tts.Stop(); // the article's first line answers the key
+				Navigation.FocusStop("article");
 			}, () => slot.IsUnlocked(), pressWhenDisabled: true);
 			node.ExcludeFromSearch = !unlocked;
 			// A locked entry has no article; the game explains some locks in a tooltip on the slot.
-			node.OnDetails = unlocked ? Article(slot)
+			node.OnDetails = unlocked ? () => Details.OpenPage(Article(slot))
 				: Details.OfText(() => slot.textMesh.text, () => slot.tooltiTrigger.enabled ? slot.GetTooltipDesc() : null);
 			return node;
 		}
 
-		private static Action Article(WikiSlot slot) {
+		// What writes an entry's article.
+		private static Action<DetailsDoc> Article(WikiSlot slot) {
 			if (slot is WikiBasicSlot basic) {
 				// A guide topic is its header and its text. Some topics compose their text from the
 				// game's state (the key bindings), so it is read again on every render of the page.
 				var topic = basic.Topic;
-				return () => Details.OpenPage(doc => doc.Heading(topic.label.Text).Text(topic.Text));
+				return doc => doc.Heading(topic.label.Text).Text(topic.Text);
 			}
-			object thing = Thing(slot);
-			return () => Details.Open(thing);
+			return Details.Source(Thing(slot));
 		}
 
 		// An entry is known by the thing it shows, not by its slot: the game fills the same slot
