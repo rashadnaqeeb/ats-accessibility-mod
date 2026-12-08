@@ -179,6 +179,10 @@ namespace ATSAccessibility.UI {
 			_search.Search(_searchNodes.Count, i => SearchTextOf(_searchNodes[i]), SearchFocusNodeResult);
 		}
 
+		/// <summary>The game object behind the focused node, or null when it has none (a line the
+		/// screen composed, a mod menu).</summary>
+		internal UnityEngine.Component FocusedControl => FocusMode.Active ? _graph?.CurrentNode?.Id.Reference as UnityEngine.Component : null;
+
 		/// <summary>The live render and focused node id (dev inspection).</summary>
 		internal GraphRender CurrentRender => _graph?.Current;
 		internal ControlId FocusedNodeId => _graph?.CurrentNode?.Id;
@@ -522,6 +526,7 @@ namespace ATSAccessibility.UI {
 			if (land == null || !_graph.Focus(land.Id)) return true;
 
 			var node = _graph.CurrentNode;
+			Controls.FocusShow.Moved();
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
@@ -556,6 +561,7 @@ namespace ATSAccessibility.UI {
 		private void AnnounceMove(MoveResult result) {
 			var node = result.To;
 			if (node == null) return;
+			Controls.FocusShow.Moved();
 			Speak(ComposeMove(result.From, node, entry: false, transitionLabel: result.TransitionLabel), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
@@ -777,6 +783,7 @@ namespace ATSAccessibility.UI {
 			if (index < 0 || index >= _searchNodes.Count) return;
 			if (!_graph.FocusAtColumn(_searchNodes[index].Id, _searchColumn)) return;
 			var node = _graph.CurrentNode;
+			Controls.FocusShow.Moved();
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;

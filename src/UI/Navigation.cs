@@ -10,7 +10,10 @@ namespace ATSAccessibility.UI {
 		public static Navigator Active = new GraphNavigator();
 
 		/// <summary>Drop every screen's navigation state and start a fresh navigator (module Dispose).</summary>
-		public static void Reset() => Active = new GraphNavigator();
+		public static void Reset() {
+			Controls.FocusShow.Reset();
+			Active = new GraphNavigator();
+		}
 
 		public static void Attach(Screen screen) => Active?.Attach(screen);
 
@@ -26,7 +29,10 @@ namespace ATSAccessibility.UI {
 
 		/// <summary>Re-establish initial focus if the focused screen has focusable content but nothing is
 		/// focused yet (e.g. a screen that built its content lazily after attach). Ticked each frame.</summary>
-		public static void EnsureFocus() => Active?.EnsureFocus();
+		public static void EnsureFocus() {
+			Active?.EnsureFocus();
+			Controls.FocusShow.On((Active as GraphNavigator)?.FocusedControl);
+		}
 
 
 		/// <summary>Return to the unfocused state (the map has the keyboard); see <see cref="Navigator.Blur"/>.</summary>
