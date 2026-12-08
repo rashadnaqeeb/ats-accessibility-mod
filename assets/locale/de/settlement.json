@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Zu Waldgeheimnissen und Effekten",
   "settlement.bind.go.species": "Zu den Spezies",
   "settlement.bind.go.workers": "Zu Spezies und freien Arbeitern",
+  "settlement.bind.go.goods": "Zu den Waren",
   "settlement.bind.go.orders": "Aufträge öffnen",
   "settlement.bind.go.trends": "Trends öffnen",
   "settlement.build.name": "Bauen",
@@ -80,6 +81,11 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, Entschlossenheit {resolve}",
   "settlement.readout.species.target": "Zielwert {target}",
+  "settlement.time.hours": {
+    "one": "{count} Stunde",
+    "other": "{count} Stunden"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "one": "{count} Minute",
     "other": "{count} Minuten"

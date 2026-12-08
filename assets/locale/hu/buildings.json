@@ -29,6 +29,7 @@
   "buildings.recipe.limit.own": "Saját korlát",
   "buildings.recipe.limited": "korlát {limit}",
   "buildings.recipe.limited_shared": "globális korlát {limit}",
+  "buildings.recipe.lacking": "nincs elég: {goods}",
   "buildings.recipe.ingredient": "Összetevő: {goods}",
   "buildings.recipe.ingredient.none": "Nincs",
   "buildings.recipe.all": "Megjelenítés a receptek közt",

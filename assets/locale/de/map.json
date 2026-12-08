@@ -105,5 +105,7 @@
   "map.hex.refused": "Nicht verfügbar",
   "map.hex.refused.final_played": "Siegel bereits versucht",
   "map.hex.refused.fragments": "Siegelfragmente: {need} nötig, {have} vorhanden",
-  "map.hex.refused.storm": "Peststurm naht"
+  "map.hex.refused.storm": "Peststurm naht",
+  "map.hex.refused.city": "Bereits besiedelt",
+  "map.hex.refused.modifier": "Siedeln auf einem Modifikator nicht möglich"
 }

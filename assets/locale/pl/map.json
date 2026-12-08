@@ -108,5 +108,7 @@
   "map.hex.refused": "Niedostępne",
   "map.hex.refused.final_played": "Próba przekucia Pieczęci już wykorzystana",
   "map.hex.refused.fragments": "Potrzebne Fragmenty Pieczęci: {need}, masz {have}",
-  "map.hex.refused.storm": "Nadchodzi Nawałnica"
+  "map.hex.refused.storm": "Nadchodzi Nawałnica",
+  "map.hex.refused.city": "Już zasiedlone",
+  "map.hex.refused.modifier": "Nie można osiedlić się na modyfikatorze"
 }

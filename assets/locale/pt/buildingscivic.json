@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Materiais a coletar",
   "buildingscivic.relic.next": "Em {time}: {effect}",
   "buildingscivic.relic.while_working": "Durante o trabalho: {effect}",
+  "buildingscivic.relic.not_selected": "não selecionado",
   "buildingscivic.relic.accept": "Aceitar recompensas",
   "buildingscivic.relic.active": "ativo",
   "buildingscivic.relic.started": "Iniciado",

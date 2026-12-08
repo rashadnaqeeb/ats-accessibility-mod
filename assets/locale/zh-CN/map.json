@@ -102,5 +102,7 @@
   "map.hex.refused": "不可用",
   "map.hex.refused.final_played": "已尝试过该封印",
   "map.hex.refused.fragments": "需要 {need} 个封印碎片，现有 {have} 个",
-  "map.hex.refused.storm": "疫腐风暴逼近"
+  "map.hex.refused.storm": "疫腐风暴逼近",
+  "map.hex.refused.city": "已有定居点",
+  "map.hex.refused.modifier": "此处有修正，无法定居"
 }

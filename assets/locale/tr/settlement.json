@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Gizemlere ve etkilere git",
   "settlement.bind.go.species": "Türlere git",
   "settlement.bind.go.workers": "Türlere ve müsait işçilere git",
+  "settlement.bind.go.goods": "Ürünlere git",
   "settlement.bind.go.orders": "Görevleri aç",
   "settlement.bind.go.trends": "Trendleri aç",
   "settlement.build.name": "İnşa et",
@@ -80,6 +81,10 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, memnuniyet {resolve}",
   "settlement.readout.species.target": "gelecekte {target}",
+  "settlement.time.hours": {
+    "other": "{count} saat"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "other": "{count} dakika"
   },

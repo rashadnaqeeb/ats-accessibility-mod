@@ -103,5 +103,7 @@
   "map.hex.refused": "選択不可",
   "map.hex.refused.final_played": "この封印には挑戦済み",
   "map.hex.refused.fragments": "封印の欠片が{need}個必要、所持 {have}個",
-  "map.hex.refused.storm": "ブライトストームが接近中"
+  "map.hex.refused.storm": "ブライトストームが接近中",
+  "map.hex.refused.city": "入植済み",
+  "map.hex.refused.modifier": "修正器があるため入植不可"
 }

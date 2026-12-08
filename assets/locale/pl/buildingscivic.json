@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Towary do odebrania",
   "buildingscivic.relic.next": "Za {time}: {effect}",
   "buildingscivic.relic.while_working": "Podczas pracy: {effect}",
+  "buildingscivic.relic.not_selected": "nie wybrano",
   "buildingscivic.relic.accept": "Przyjmij nagrody",
   "buildingscivic.relic.active": "aktywne",
   "buildingscivic.relic.started": "Rozpoczęto",

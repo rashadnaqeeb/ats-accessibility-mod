@@ -23,10 +23,12 @@
   "mod.rebind.types": "{key} 用于菜单内搜索。请按其他键",
   "mod.help.title": "按键",
   "mod.help.line": "{action}：{keys}",
+  "mod.help.range": "{first} 到 {last}",
   "mod.help.search": "搜索",
   "mod.help.letters": "字母键",
   "mod.help.game": "游戏自带按键",
   "mod.help.game.cancel": "关闭，或打开游戏菜单",
+  "mod.help.close": "关闭此列表",
   "mod.update.available": "模组有可用更新。请运行安装程序。",
   "mod.update.current": "模组已是最新版本"
 }

@@ -23,10 +23,12 @@
   "mod.rebind.types": "{key} slouží v nabídkách k hledání. Stiskni jinou klávesu",
   "mod.help.title": "Klávesy",
   "mod.help.line": "{action}: {keys}",
+  "mod.help.range": "{first} až {last}",
   "mod.help.search": "Hledání",
   "mod.help.letters": "písmena",
   "mod.help.game": "Vlastní klávesy hry",
   "mod.help.game.cancel": "Zavřít, nebo otevřít herní nabídku",
+  "mod.help.close": "Zavřít tento seznam",
   "mod.update.available": "Je k dispozici aktualizace modu. Spusť prosím instalátor.",
   "mod.update.current": "Mod je aktuální"
 }

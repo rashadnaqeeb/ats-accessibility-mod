@@ -105,5 +105,7 @@
   "map.hex.refused": "Indisponível",
   "map.hex.refused.final_played": "Selo já tentado",
   "map.hex.refused.fragments": "Fragmentos de Selo: precisa de {need}, tem {have}",
-  "map.hex.refused.storm": "Tempespraga se aproximando"
+  "map.hex.refused.storm": "Tempespraga se aproximando",
+  "map.hex.refused.city": "Já existe uma colônia aqui",
+  "map.hex.refused.modifier": "Não dá para se estabelecer em um modificador"
 }

@@ -102,5 +102,7 @@
   "map.hex.refused": "이용 불가",
   "map.hex.refused.final_played": "이미 도전한 봉인",
   "map.hex.refused.fragments": "봉인 조각 {need}개 필요, 보유 {have}개",
-  "map.hex.refused.storm": "파멸폭풍 접근 중"
+  "map.hex.refused.storm": "파멸폭풍 접근 중",
+  "map.hex.refused.city": "이미 정착한 곳",
+  "map.hex.refused.modifier": "변경 요소 위에는 정착 불가"
 }

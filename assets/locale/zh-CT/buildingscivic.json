@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "待收集的貨物",
   "buildingscivic.relic.next": "{time} 後：{effect}",
   "buildingscivic.relic.while_working": "工作期間：{effect}",
+  "buildingscivic.relic.not_selected": "未選擇",
   "buildingscivic.relic.accept": "接受獎勵",
   "buildingscivic.relic.active": "生效中",
   "buildingscivic.relic.started": "已開始",

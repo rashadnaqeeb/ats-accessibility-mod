@@ -91,10 +91,12 @@
   "09b8e5c18235d4ac": "Blightrot Cyst on {building}",
   "09cf3fa73b1b5acf": "Seal: {name}",
   "09f04951af4cd503": "negative",
+  "09f46644f7468496": "It is almost upon us, so no caravans are allowed to embark. To finish the cycle, press {next} until {stop}, then {press} on {line}.",
   "0a03d3a2365da7c0": {
     "one": "{count} Ancient Shrine",
     "other": "{count} Ancient Shrines"
   },
+  "0a5f147c26dbd591": "Periodically, you'll be assigned new orders from the Citadel. Press {open} on the map to check the new objectives.",
   "0a95ea23844deef9": "{objective}, target {target}",
   "0ac2a1575bd99938": "Custom scanner categories, world map",
   "0b554f3006a389f6": "{altar}: a pick is waiting until the storm ends",
@@ -161,7 +163,9 @@
   },
   "12698ce1ea5cd4ab": "Skipped",
   "1332fb5ec2c9e1c2": "{objective}, {stored} in storage",
+  "1338d753bf3a2850": "Now, choose a new blueprint. Press {next} until {stop}, then {press} on Blueprints.",
   "13679bce9198282a": "Ready to collect",
+  "138dd5a775835cf9": "{relic}, in {time}: {effects}",
   "13a29a7012e12ff1": "Select the hex",
   "140bedbf9c3f6d56": "none",
   "1410d03efecb07cd": "ready to deliver",
@@ -191,6 +195,7 @@
     "one": "{count} Farm Field",
     "other": "{count} Farm Fields"
   },
+  "173a9d6ddf1605b3": "Press {map} on the map, or {anywhere} anywhere, to resume.",
   "1793e69f52d86ad0": "collecting goods",
   "17b760c41cd20933": "Owned",
   "17eb3c0168d0d7b2": "disabled",
@@ -220,6 +225,7 @@
   "196d27e4fc873e7f": "@GameUI_BuildingPanel_ConstructionHeader Construction",
   "19a7e4c87bfd104e": "No engines",
   "19c648db26501e47": "Time summary, from anywhere",
+  "19ce2b172f6a8c03": "Trader about to leave",
   "19dea85bd08a11e6": "discount {percent}",
   "1a40f6bb97dda23a": {
     "one": "{count} Wandering Merchant - Seer",
@@ -343,6 +349,7 @@
   "25a08b16911013ef": "Plowed",
   "25cb4c0cbfae44e6": "resolve {current}",
   "25ce59f98a1a8012": "No tree here",
+  "25dee6c83c6c8e02": "From time to time, the Queen will offer you powerful cornerstones. Press {next} until {stop}, then {press} on Cornerstones to pick.",
   "25f89895f250b8a4": "May be spent",
   "264705511825497c": "Yen",
   "268fb51ad5d47d82": "{amount} of {max}",
@@ -362,6 +369,7 @@
   "27e9e3224b810794": "{owned} of {total}",
   "285d69f0c5d1a00b": "Clipboard",
   "287f1418bc0174a3": "{name}, {way}",
+  "2897f0119b9d7cc8": "After this message, press {next} for {stop}, type the building's name and press {press}, then choose a place with {keys} and press {place}.",
   "28a2f3027a3f6f18": {
     "one": "{count} Medium Abandoned Cache",
     "other": "{count} Medium Abandoned Caches"
@@ -406,6 +414,7 @@
     "one": "{count} Reed Field (Small)",
     "other": "{count} Reed Fields (Small)"
   },
+  "2e48c76b40067bf9": "You can choose a new blueprint as a reward for earning Reputation Points. Press {next} until {stop}, then {press} on Blueprints.",
   "2e544a292f6979ed": "Shift",
   "2ec52763fe2a92f6": "Rectangle empty. Now in single select",
   "2ee2a7a7da62d752": "{what}: reset",
@@ -552,6 +561,7 @@
   },
   "3edc7b5cbb4a596d": "No free workers",
   "3f49dbbfe051cb20": "space",
+  "3f711dfa4260f86d": "Service goods used for Education. Unavailable in this tutorial. Press {press} on it in the glade event to change to another resource.",
   "3f79bb7b435b0532": "e",
   "3f7ff2a821a44330": "all keys",
   "3f8fee624f43b2a9": "mixed",
@@ -667,6 +677,7 @@
   },
   "494429d568a1252b": "{count} {direction}",
   "49516c7057d9f483": "{name} active",
+  "4962394136f78869": "Forest exploration is essential, and marking too many trees can slow you down. Press {mark} on a marked tree on the map to unmark it.",
   "49c266baaaa70981": "Search",
   "4a327bc325b81fd3": "Awaiting pickup: {good}",
   "4ab79140b4d93541": "nothing taken from the trader",
@@ -699,6 +710,7 @@
   "4ccaa2938df1c9c2": "Arrived: {list}",
   "4ceb7b836ae33408": "Reset {what}",
   "4cf2780ba56270f4": "Type amount",
+  "4d1c6104f6f0489b": "Go to goods",
   "4d215b5681d791fd": "Fulfilled in {building}",
   "4d2a6ffd899ea1fe": "Lowest priority for all of this kind",
   "4ddb3e96801a1ee2": "completed",
@@ -947,6 +959,7 @@
   "696f52e5d1794d1b": "Blueprint",
   "6973dddd3ef9cb6a": "blocked",
   "6a06fa3455f6f60e": "Cornerstone pick",
+  "6a21703e85cd18c0": "Press {next} until {stop}, then {press} on {line}.",
   "6a5a93e77789ca29": "Changes, {time}",
   "6ab44baaad38b3e8": {
     "one": "{count} Water Barrels",
@@ -1010,6 +1023,7 @@
   "71d4cf953e59506f": "Scanner",
   "71f2180393295917": "@GameUI_Stats_ForbiddenGladesDiscovered Forbidden Glades",
   "726aed34dce2d051": "Read the current hex",
+  "7293b7cff46f28d5": "not enough {goods}",
   "72a37ea2264d12cf": "{action}. Press the new key, or {escape} to cancel",
   "72ac68ec9bcdf7a8": "won",
   "72d2fbf5e2bbedae": {
@@ -1033,6 +1047,7 @@
     "other": "{count} Ancient Burial Sites"
   },
   "73e2ff38702b3fb1": "Glade",
+  "73e30af1a88be9f1": "To cut through the forest and reach glades faster, you can mark certain trees for felling. Press {mark} on a tree on the map.",
   "74499caf650999d3": {
     "one": "{count} Path",
     "other": "{count} Paths"
@@ -1152,7 +1167,6 @@
     "other": "{count} Weavers"
   },
   "84f41b6195d245b7": "{name} inactive",
-  "84f496ee81ff91e6": "With the keyboard: after this message, press {next} for {stop}, type the building's name and press {press}, then choose a place with {keys} and press {place}.",
   "852edc7584219b50": "These go back to default: {names}",
   "85808df2b0c41272": {
     "one": "{count} Press",
@@ -1216,6 +1230,7 @@
   "8b0405c22241573f": "Speed 1.5x",
   "8b4654b8e308b279": "Active effects",
   "8b47045eb7b8ca42": "cancelled",
+  "8b63228c7e708904": "{relic} grows worse in {time}",
   "8b9507f57685b278": "Name: {name}",
   "8b9e3413a5a500ac": "from needs {current}, max {max}",
   "8bace123c06218bc": "{header}, possible",
@@ -1324,6 +1339,7 @@
   "976f018e79957773": "Costs {value} {currency}",
   "97a5c6dcd86cdde1": "Search cleared",
   "97b0560280ed60a5": "current",
+  "98d1553d83bf185f": "Move over the map with {keys} and press {press} on a tile in range. {status} says whether the tile can be embarked on.",
   "993f17afaf1fa379": {
     "one": "{count} Workshop",
     "other": "{count} Workshops"
@@ -1423,7 +1439,6 @@
   "a1d963c513c860da": "{species} {population}, resolve {resolve}",
   "a24844a17f8d8aae": "@GameUI_BuildingPanel_Tab_Effects Effects",
   "a258209457908b7b": "Editing {label}, {value}",
-  "a27f041af226da83": "With the keyboard: move over the map with {keys} and press {press} on a tile in range. {status} says whether the tile can be embarked on.",
   "a2d46e5cee2a7ecf": "Num Lock",
   "a2e1b8ec5cf63fc7": "@Common_All All",
   "a330395cc0a53ad1": "list",
@@ -1579,6 +1594,7 @@
   },
   "b1b1bdb480c61d07": "link",
   "b1dda6b5c3e4528d": "Building placement",
+  "b1e966dd75453f69": "Close this list",
   "b26e43074a2a6ab2": "Cannot be attacked",
   "b2c9a2074f9b67b5": "Effect: {effect}",
   "b2e5773c04cd5024": "Buys: {goods}",
@@ -1588,7 +1604,6 @@
   "b33cc30a99fdc6fd": "Revealed Locations",
   "b353c86ecca83ccd": "leaving",
   "b3bf1f04fd746781": "Editing {label}, {value}. {escape} to finish",
-  "b3fad67504c765e7": "With the keyboard: press {next} until {stop}, then {press} on {line}.",
   "b42c61a7696c4b3c": {
     "one": "{count} Toolshop",
     "other": "{count} Toolshops"
@@ -1618,6 +1633,7 @@
   "b7caccf4297631f7": "Bait mode",
   "b7db43263060ba4a": "Total {value}",
   "b7ed8245ce214dcd": "Experience: {exp} of {target}",
+  "b81107532e7450da": "Glade event about to grow worse",
   "b86d11af79188e58": "Down",
   "b890387da0b93114": {
     "one": "{count} Scribe",
@@ -1649,6 +1665,7 @@
     "one": "{count} Petrified Gargoyle",
     "other": "{count} Petrified Gargoyles"
   },
+  "bcc5f1e95054eeda": "Cannot settle on a modifier",
   "bcd3db6212c79599": "Pick a caravan first",
   "bcdaa5c8c8a5f722": "Scanner: move cursor to entry",
   "bcf3b68e507478b9": "{glade}: {contents}",
@@ -1670,6 +1687,7 @@
     "other": "{count} Blight Bombs"
   },
   "bec1ca56d8e5c8e3": "All raw food",
+  "becfc2410ef235bb": "Already settled",
   "bf17edfa7ec1edc5": {
     "one": "{name}, {count} time",
     "other": "{name}, {count} times"
@@ -1834,6 +1852,7 @@
     "one": "{count} Strider Port",
     "other": "{count} Strider Ports"
   },
+  "d1b15c49bb1f7902": "Press {anywhere} to hear reputation and impatience.",
   "d1dd462d202cd592": "Current level from any world map menu",
   "d226d18891d62ec5": "Change picture",
   "d22eaba880a379c9": {
@@ -1995,6 +2014,7 @@
   },
   "e252a7ea45ff8e6f": "Can Embark",
   "e27e12826a508f3a": "Upgraded",
+  "e2c6740138e47426": "{trader} leaves in {time}",
   "e2d0a54968ead24e": "Delete",
   "e2ee2909fe279f5c": "Ctrl",
   "e2eeeccddfd88f57": {
@@ -2019,6 +2039,7 @@
     "one": "{count} Stamping Mill",
     "other": "{count} Stamping Mills"
   },
+  "e4e0ad89ee1039aa": "Let's try to install Rainpunk Engines in this Toolshop. Its panel is open. Press {next} until {stop}, then {press} on the button that connects the pipes.",
   "e574b8275c4b2532": {
     "one": "{count} Dark Gate",
     "other": "{count} Dark Gates"
@@ -2125,6 +2146,7 @@
     "other": "{count} Small Abandoned Caches"
   },
   "ef9c02194f4574c4": "Cycle ending",
+  "efa3c0c04a44eb4b": "Move the map cursor with {keys}.",
   "efcf5b41dfe2c40d": {
     "one": "Hearth range: {range} tile",
     "other": "Hearth range: {range} tiles"
@@ -2210,6 +2232,7 @@
   "f72ceae5655c1203": "Previous line of the review buffer",
   "f73a0253f1e9ee98": "{amount} of {capacity}",
   "f76358b66d706f99": "Superscript Two",
+  "f789088eac5ecda0": "High Hostility of the Forest during the storm will crush your people's Resolve. To lower Hostility, unassign woodcutters, sacrifice fuel in the Ancient Hearth, or build additional hearths. For the sources of Hostility, press {go} on the map, then {details} on Hostility.",
   "f794608137d1facd": "Accept rewards",
   "f7abbd2bb61d1c95": "{text}, no match",
   "f7b4a44b28141edd": "Cornerstones and perks",
@@ -2228,6 +2251,7 @@
   "f95fa31f37d94745": "{count} with {grade}",
   "f95fe4815b80f8a8": "rewards: {count}",
   "f96951b656832045": "Can be attacked",
+  "f98dc6b2abf96d96": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
   "f9a0ceda52dc64be": "{race}, {profession}",
   "f9a33d5112d609a8": "Scanner: previous subcategory",
   "fa0d6b7a0b75eea7": {
@@ -2270,6 +2294,7 @@
   },
   "fc891b508273ef82": "Time left",
   "fcec91509759ad99": "here",
+  "fceff56f17fae96e": "{first} to {last}",
   "fcf4f3f4d5f73ef8": "New profile",
   "fd1190c8fbf150fa": "Bookmark set",
   "fd3400d0aa05cc04": "Tracked deeds",

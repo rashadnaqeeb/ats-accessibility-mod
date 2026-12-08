@@ -105,5 +105,7 @@
   "map.hex.refused": "No disponible",
   "map.hex.refused.final_played": "Ya intentaste este sello",
   "map.hex.refused.fragments": "Necesitas {need} fragmentos de sello, tienes {have}",
-  "map.hex.refused.storm": "Se acerca la Tempestad"
+  "map.hex.refused.storm": "Se acerca la Tempestad",
+  "map.hex.refused.city": "Ya hay un asentamiento",
+  "map.hex.refused.modifier": "No puedes asentarte sobre un modificador"
 }

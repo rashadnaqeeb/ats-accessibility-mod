@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Zboží k vyzvednutí",
   "buildingscivic.relic.next": "Za {time}: {effect}",
   "buildingscivic.relic.while_working": "Během práce: {effect}",
+  "buildingscivic.relic.not_selected": "nevybráno",
   "buildingscivic.relic.accept": "Přijmout odměny",
   "buildingscivic.relic.active": "aktivní",
   "buildingscivic.relic.started": "Zahájeno",

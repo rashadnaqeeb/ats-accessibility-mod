@@ -105,5 +105,7 @@
   "map.hex.refused": "Non disponibile",
   "map.hex.refused.final_played": "Sigillo già tentato",
   "map.hex.refused.fragments": "Frammenti di sigillo richiesti: {need}, ne hai {have}",
-  "map.hex.refused.storm": "Piagatempesta in arrivo"
+  "map.hex.refused.storm": "Piagatempesta in arrivo",
+  "map.hex.refused.city": "Insediamento già presente",
+  "map.hex.refused.modifier": "Impossibile insediarsi su un modificatore"
 }

@@ -23,10 +23,12 @@
   "mod.rebind.types": "{key} 在選單中用於搜尋。請按其他按鍵",
   "mod.help.title": "按鍵",
   "mod.help.line": "{action}：{keys}",
+  "mod.help.range": "{first} 到 {last}",
   "mod.help.search": "搜尋",
   "mod.help.letters": "字母",
   "mod.help.game": "遊戲本身的按鍵",
   "mod.help.game.cancel": "關閉，或開啟遊戲選單",
+  "mod.help.close": "關閉此清單",
   "mod.update.available": "模組有可用更新。請執行安裝程式。",
   "mod.update.current": "模組已是最新版本"
 }

@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Přejít na tajemství a efekty",
   "settlement.bind.go.species": "Přejít na druhy",
   "settlement.bind.go.workers": "Přejít na druhy a volné dělníky",
+  "settlement.bind.go.goods": "Přejít na zboží",
   "settlement.bind.go.orders": "Otevřít zakázky",
   "settlement.bind.go.trends": "Otevřít trendy",
   "settlement.build.name": "Výstavba",
@@ -80,6 +81,12 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, odhodlání {resolve}",
   "settlement.readout.species.target": "míří na {target}",
+  "settlement.time.hours": {
+    "one": "{count} hodina",
+    "few": "{count} hodiny",
+    "other": "{count} hodin"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "one": "{count} minuta",
     "few": "{count} minuty",

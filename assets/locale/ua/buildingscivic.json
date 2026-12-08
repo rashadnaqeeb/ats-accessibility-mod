@@ -17,6 +17,7 @@
   "buildingscivic.relic.section.waiting": "Товари, які треба забрати",
   "buildingscivic.relic.next": "Через {time}: {effect}",
   "buildingscivic.relic.while_working": "Під час роботи: {effect}",
+  "buildingscivic.relic.not_selected": "не вибрано",
   "buildingscivic.relic.accept": "Прийняти нагороди",
   "buildingscivic.relic.active": "активно",
   "buildingscivic.relic.started": "Розпочато",

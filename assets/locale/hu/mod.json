@@ -24,10 +24,12 @@
   "mod.rebind.types": "{key} a menükben keresésre szolgál. Nyomj másikat",
   "mod.help.title": "Billentyűk",
   "mod.help.line": "{action}: {keys}",
+  "mod.help.range": "{first} és {last} között",
   "mod.help.search": "Keresés",
   "mod.help.letters": "betűk",
   "mod.help.game": "A játék saját billentyűi",
   "mod.help.game.cancel": "Bezárás, vagy a játékmenü megnyitása",
+  "mod.help.close": "A lista bezárása",
   "mod.update.available": "Frissítés érhető el a modhoz. Futtasd a telepítőt.",
   "mod.update.current": "A mod naprakész"
 }

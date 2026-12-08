@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "ไปที่ความลับของป่าและเอฟเฟกต์",
   "settlement.bind.go.species": "ไปที่เผ่าพันธุ์",
   "settlement.bind.go.workers": "ไปที่เผ่าพันธุ์และคนงานว่าง",
+  "settlement.bind.go.goods": "ไปที่สินค้า",
   "settlement.bind.go.orders": "เปิดคำสั่ง",
   "settlement.bind.go.trends": "เปิดแนวโน้ม",
   "settlement.build.name": "สร้าง",
@@ -78,6 +79,10 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population} คน, กำลังใจ {resolve}",
   "settlement.readout.species.target": "กำลังเปลี่ยนเป็น {target}",
+  "settlement.time.hours": {
+    "other": "{count} ชั่วโมง"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "other": "{count} นาที"
   },

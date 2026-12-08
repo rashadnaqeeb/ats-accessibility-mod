@@ -24,10 +24,12 @@
   "mod.rebind.types": "{key} служит для поиска в меню. Нажмите другую клавишу",
   "mod.help.title": "Клавиши",
   "mod.help.line": "{action}: {keys}",
+  "mod.help.range": "от {first} до {last}",
   "mod.help.search": "Поиск",
   "mod.help.letters": "буквы",
   "mod.help.game": "Клавиши самой игры",
   "mod.help.game.cancel": "Закрыть или открыть меню игры",
+  "mod.help.close": "Закрыть этот список",
   "mod.update.available": "Доступно обновление мода. Запустите установщик.",
   "mod.update.current": "Установлена последняя версия мода"
 }

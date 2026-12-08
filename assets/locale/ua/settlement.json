@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "До таємниць та ефектів",
   "settlement.bind.go.species": "До рас",
   "settlement.bind.go.workers": "До рас і вільних робітників",
+  "settlement.bind.go.goods": "До товарів",
   "settlement.bind.go.orders": "Відкрити накази",
   "settlement.bind.go.trends": "Відкрити тенденції",
   "settlement.build.name": "Будівництво",
@@ -82,6 +83,12 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, настрій {resolve}",
   "settlement.readout.species.target": "прямує до {target}",
+  "settlement.time.hours": {
+    "one": "{count} година",
+    "few": "{count} години",
+    "many": "{count} годин"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "one": "{count} хвилина",
     "few": "{count} хвилини",
