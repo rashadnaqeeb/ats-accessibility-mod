@@ -380,7 +380,7 @@ The mod says what happens in the game: seasons, orders, traders, villagers lost,
 Opening a glade tells you what is in it. The mod also warns you 30 seconds before a glade event's threat strikes, and before the trader leaves. That is game time, so it passes faster at higher speeds.
 
 - Alt+Up and Alt+Down: step through past events, from anywhere. Stepping starts at the newest one.
-- Alt+Home, on the settlement map: move the cursor to where the event you just heard happened, or else the newest event that has a place. Backspace returns.
+- Shift+Home, on the settlement map: move the cursor to where the event you just heard happened, or else the newest event that has a place. Backspace returns.
 
 Each event has its own switch in the mod menu, under Settings, Game events. The game's own alerts are chosen in the game's Options, under Alerts.
 
