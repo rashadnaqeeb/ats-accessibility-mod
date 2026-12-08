@@ -78,6 +78,10 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}명, 결의 {resolve}",
   "settlement.readout.species.target": "예상 {target}",
+  "settlement.time.hours": {
+    "other": "{count}시간"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "other": "{count}분"
   },

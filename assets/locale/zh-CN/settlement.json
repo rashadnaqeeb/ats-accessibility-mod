@@ -78,6 +78,10 @@
   "settlement.readout.orders.text": "{order}：{objectives}",
   "settlement.readout.species.unrewarded": "{species} {population} 名，满意度 {resolve}",
   "settlement.readout.species.target": "趋向 {target}",
+  "settlement.time.hours": {
+    "other": "{count} 小时"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "other": "{count} 分钟"
   },

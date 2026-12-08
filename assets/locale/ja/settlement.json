@@ -80,6 +80,10 @@
   "settlement.readout.orders.text": "{order}：{objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}人、士気 {resolve}",
   "settlement.readout.species.target": "到達予定 {target}",
+  "settlement.time.hours": {
+    "other": "{count}時間"
+  },
+  "settlement.time.with_hours": "{hours}{rest}",
   "settlement.time.minutes": {
     "other": "{count}分"
   },
