@@ -5,8 +5,8 @@ namespace ATSAccessibility.UI {
 	/// The control-type registry: each entry is a <see cref="ControlType"/> VALUE: its settings key, the
 	/// speak order of its announcement kinds, and the parts common to every control of the type (the
 	/// localized role word). A node factory just sets the type and gets the role word, the ordering and
-	/// the user's per-type announcement settings for free. The role word is off by default (terse
-	/// speech); the player can turn it on per type or for all.
+	/// the user's per-type announcement settings for free. The player can turn the role word off
+	/// per type or for all.
 	/// </summary>
 	public static class ControlTypes {
 		private static readonly string[] StandardOrder = {

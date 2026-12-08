@@ -31,7 +31,7 @@ Read `docs/rewrite-end-state.md` before any work. It is the target and it settle
 - Read the game's own view class before writing its screen.
 - Localize every string the mod speaks. No English in code. Each area has its own table under `assets/locale/en/`. Text that comes from the game is already localized: pass it through.
 - Say only words the game shows players, never the code's names. In the code a geyser is a `Spring`, the Fluffbeak a `Poro`, a pond a `Lake`, a resource node a `Deposit`, a glade event a `Relic`, a species a `Race`, a deed a `Goal`. Check a term against the game's own text, `~/ats-rig/game-texts/en.json`, and read the game's text key where one exists. Glossary in `docs/strings.md`.
-- Speech is terse: no role words and no positions by default.
+- Role words ("button") and positions ("3 of 10") are on by default, each a setting. The control type and the announcer add them: never write them into a label.
 - Only speech that answers a key the player just pressed may interrupt: moving focus, moving a cursor, the result of a command. Everything the game starts queues: events, alerts, values that change under the focus, a screen the game opens by itself. `Tts.Speak` queues by default; pass `interrupt: true` only in the first case. This is WOTR's model and the owner's rule.
 - Everything the module hooks must be undone in Dispose, or a hot reload doubles it.
 - A build never copies into a game folder. Deploying is a separate script.

@@ -383,7 +383,7 @@ Each event has its own switch in the mod menu, under Settings, Game events. The 
 Ctrl+M opens the mod menu from anywhere. Settings are saved at once, in `BepInEx\config\ATSAccessibility\settings.json`.
 
 - Speech: the voice. Automatic uses your screen reader. You can choose another voice, and its rate, pitch and volume where it has them.
-- Announcements and Controls: what is said about each control, such as its type ("button") or its position ("3 of 10"). Both are off at first.
+- Announcements and Controls: what is said about each control, such as its type ("button") or its position ("3 of 10").
 - Game events: a switch for each event.
 - Map: coordinates with every tile, and compass directions in full words.
 - Scanner: move the cursor along, coordinates, one compass direction, a direction beep, and your own categories.

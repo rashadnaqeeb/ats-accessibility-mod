@@ -23,23 +23,7 @@ namespace ATSAccessibility.Tests {
 		};
 
 		[Fact]
-		public void RoleAndPositionAreOffByDefault() {
-			Assert.False(AnnouncementKinds.DefaultEnabled(AnnouncementKinds.Role));
-			Assert.False(AnnouncementKinds.DefaultEnabled(AnnouncementKinds.Position));
-		}
-
-		[Fact]
-		public void OtherKindsAreOnByDefault() {
-			Assert.True(AnnouncementKinds.DefaultEnabled(AnnouncementKinds.Label));
-			Assert.True(AnnouncementKinds.DefaultEnabled(AnnouncementKinds.Value));
-			Assert.True(AnnouncementKinds.DefaultEnabled(AnnouncementKinds.Selected));
-			Assert.True(AnnouncementKinds.DefaultEnabled(AnnouncementKinds.Enabled));
-			Assert.True(AnnouncementKinds.DefaultEnabled(AnnouncementKinds.Tooltip));
-			Assert.True(AnnouncementKinds.DefaultEnabled(null));
-		}
-
-		[Fact]
-		public void DefaultFilterSpeaksNoRoleAndNoPosition() {
+		public void RoleAndPositionSpeakUnlessFilteredOut() {
 			var b = new GraphBuilder();
 			b.PushContext("Main menu", "list");
 			b.AddItem(Id("a"), ButtonVt("Continue"));
@@ -55,8 +39,8 @@ namespace ATSAccessibility.Tests {
 				// Without a filter everything speaks: the role and the auto position.
 				GraphAnnouncer.PartFilter = null;
 				Assert.Equal("Main menu, list, New game, button, 2 of 3", GraphAnnouncer.ComposeFull(render.Nodes[Id("b")]));
-				// The defaults the settings start from: terse.
-				GraphAnnouncer.PartFilter = (type, part) => AnnouncementKinds.DefaultEnabled(part.Kind);
+				// With both switched off in the settings.
+				GraphAnnouncer.PartFilter = (type, part) => part.Kind != AnnouncementKinds.Role && part.Kind != AnnouncementKinds.Position;
 				Assert.Equal("Main menu, New game", GraphAnnouncer.ComposeFull(render.Nodes[Id("b")]));
 			} finally {
 				GraphAnnouncer.PartFilter = prevFilter;

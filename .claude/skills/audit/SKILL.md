@@ -45,7 +45,7 @@ The central rule. A screen reads and presses the game's live controls; it does n
 - Every string the mod speaks comes from a table under `assets/locale/en/`, through `Loc.T` or `Message.Localized`. Scan for English literals reaching `Tts.Speak`, node labels, screen names and settings labels. Dev routes and log lines are exempt. Text from the game passes through untouched.
 - Keys are unique across tables and start with their table's name. Run `python3 tools/strings/loc.py check` and report its result: keys used in code but missing, and keys no longer used.
 - Flag a sentence glued from separate strings with `+` or interpolation: a translation cannot reorder it. A sentence is one string with {variables}. A plain list of facts is joined with commas (`Spoken.Join`).
-- Speech is terse: no role words and no positions unless the setting asks. Flag screens that add "button", "3 of 10" or similar by hand.
+- Role words and positions come from the control type and the announcer, so the settings govern them. Flag screens that add "button", "3 of 10" or similar by hand.
 - Moving focus interrupts; events queue. Flag `interrupt: true` outside focus moves and rapid adjustments.
 - All speech goes through `Tts`. Flag direct calls into the speech backends.
 

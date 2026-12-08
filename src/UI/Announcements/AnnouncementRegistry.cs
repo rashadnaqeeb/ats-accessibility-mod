@@ -14,9 +14,6 @@ namespace ATSAccessibility.UI.Announcements {
 	/// <see cref="ControlTypes.All"/>: per-type overrides at <c>ui.{type}.announcements.{kind}.enabled</c>,
 	/// a <see cref="NullableBoolSetting"/> that inherits the global toggle until the player overrides
 	/// it. <see cref="PartEnabled"/> resolves per-type override, then global, then on.
-	///
-	/// Speech is terse by default: the global toggle's default comes from
-	/// <see cref="AnnouncementKinds.DefaultEnabled"/>, which turns the role word and the position off.
 	/// </summary>
 	public static class AnnouncementRegistry {
 		public static void RegisterDefaults() {
@@ -77,7 +74,7 @@ namespace ATSAccessibility.UI.Announcements {
 				_lookup[key] = found;
 			}
 			if (found.Override != null && found.Override.IsOverridden) return found.Override.LocalValue.Value;
-			return found.Global != null ? found.Global.Get() : AnnouncementKinds.DefaultEnabled(kind);
+			return found.Global == null || found.Global.Get();
 		}
 
 		private sealed class PartSettings {
@@ -93,7 +90,7 @@ namespace ATSAccessibility.UI.Announcements {
 			var category = ModSettingsRegistry.EnsureCategory("announcements." + key, loc, loc);
 			if (category.GetByKey("enabled") == null) {
 				string enabledKey = Prefix + "ann.enabled";
-				category.Add(new BoolSetting("enabled", enabledKey, AnnouncementKinds.DefaultEnabled(key), enabledKey));
+				category.Add(new BoolSetting("enabled", enabledKey, true, enabledKey));
 			}
 			return category;
 		}

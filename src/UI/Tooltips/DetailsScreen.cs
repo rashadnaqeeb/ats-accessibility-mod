@@ -94,7 +94,7 @@ namespace ATSAccessibility.UI.Tooltips {
 		private static NodeVtable Node(DetailLine line) {
 			string spoken = line.Spoken;
 			var parts = new List<NodeAnnouncement> { GraphNodes.LabelPart(() => spoken) };
-			// Role words, off unless the player turns them on.
+			// Role words, which the player's settings govern.
 			if (line.Heading)
 				parts.Add(new NodeAnnouncement(() => Loc.T("common.role.heading"), kind: AnnouncementKinds.Role));
 			else if (line.Links.Count > 0)

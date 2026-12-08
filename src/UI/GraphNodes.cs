@@ -47,7 +47,7 @@ namespace ATSAccessibility.UI {
 			Announcements = new[] { LabelPart(text) },
 		};
 
-		/// <summary>A heading line ("text, heading"; the word "heading" is a role word, off by default).</summary>
+		/// <summary>A heading line ("text, heading"; the word "heading" is a role word).</summary>
 		public static NodeVtable Heading(Func<string> text) => new NodeVtable {
 			ControlType = ControlTypes.Text,
 			Announcements = new List<NodeAnnouncement> {

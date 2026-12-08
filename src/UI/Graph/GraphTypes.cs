@@ -27,14 +27,6 @@ namespace ATSAccessibility.UI.Graph
         public const string Enabled = "enabled";
         public const string Tooltip = "tooltip";
         public const string Position = "position";
-
-        /// <summary>The kinds that are OFF until the user turns them on: the role word ("button") and
-        /// the list position ("3 of 10"). Speech is terse by default; both stay per-kind and per-type
-        /// settings. The settings layer reads this when it creates each kind's global toggle.</summary>
-        private static readonly string[] OffByDefault = { Role, Position };
-
-        /// <summary>Whether a kind speaks before the user has changed any setting.</summary>
-        public static bool DefaultEnabled(string kind) => kind == null || Array.IndexOf(OffByDefault, kind) < 0;
     }
 
     /// <summary>

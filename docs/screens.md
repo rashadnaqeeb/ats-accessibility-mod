@@ -273,7 +273,7 @@ Letters typed on a screen search the focused Tab stop and land on the best match
 
 ## Speech
 
-- Terse: the name, then the value. No role words ("button") and no positions; the player can turn both on. Do not write them into labels.
+- Terse: the name, then the value. Role words ("button") and positions are added by the control type and the announcer, and are settings: do not write them into labels.
 - Pass the game's text through raw. The speech layer strips rich text and names icons. Never clean tags yourself.
 - Only speech that answers a key the player just pressed may interrupt (`Tts.Speak(text, interrupt: true)`): moving focus, the result of a command. Everything the game starts queues: a popup it opens by itself, a value changing under the focus, an event. `Tts.Speak` queues by default and the navigator follows this already; a screen rarely calls `Tts.Speak` at all.
 - State changes are spoken by the node: the value part is live, and an activation speaks the node's state line. Do not add your own "now on" speech.
