@@ -30,7 +30,6 @@ namespace ATSAccessibility.Screens.Common {
 			ScreenManager.Register(new GoodsMenuScreen());
 			ScreenManager.Register(new IngredientsMenuScreen());
 			ScreenManager.Register(new RadialMenuScreen());
-			ScreenManager.Register(new GoodSliderScreen());
 			ScreenManager.Register(new StorageGoodScreen());
 			ScreenManager.Register(new BuildingListScreen());
 

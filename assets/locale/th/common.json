@@ -177,7 +177,6 @@
   "common.pick.option": "ตัวเลือก {number}",
   "common.pick.remove": "นำคนงานออก",
   "common.amount.of": "{amount} จาก {max}",
-  "common.amount.type": "พิมพ์จำนวน",
   "common.pick.good": "{need} {name}, มีอยู่ {have}",
   "common.pick.priority_state": "ความสำคัญ {number}, {state}",
   "common.pick.picked": "เลือกแล้ว: {name}",

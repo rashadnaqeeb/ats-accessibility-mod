@@ -178,7 +178,6 @@
   "common.pick.none": "Yok",
   "common.pick.remove": "İşçiyi çıkar",
   "common.amount.of": "{max} üzerinden {amount}",
-  "common.amount.type": "Miktarı yaz",
   "common.pick.good": "{need} {name}, depoda {have}",
   "common.pick.priority_state": "öncelik {number}, {state}",
   "common.pick.picked": "Seçildi: {name}",

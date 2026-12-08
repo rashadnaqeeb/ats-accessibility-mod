@@ -179,7 +179,6 @@
   "common.pick.none": "Нет",
   "common.pick.remove": "Снять рабочего",
   "common.amount.of": "{amount} из {max}",
-  "common.amount.type": "Ввести количество",
   "common.pick.good": "{need} {name}, на складе {have}",
   "common.pick.priority_state": "приоритет {number}, {state}",
   "common.pick.picked": "Выбрано: {name}",

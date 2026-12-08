@@ -9,8 +9,8 @@ using Eremite.WorldMap.UI;
 
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
-	/// The daily expedition (the game's DailyChallengePopup). Tab stops: the strip of
-	/// windows and currencies, the challenge, where focus starts (its text,
+	/// The daily expedition (the game's DailyChallengePopup). Tab stops: the
+	/// currencies, the challenge, where focus starts (its text,
 	/// time left, biome, species), the difficulty with what it changes, the modifiers, what the
 	/// expedition starts with, the rewards, then Embark. Everything but the difficulty
 	/// is fixed for the day.
@@ -22,7 +22,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "challenge";
 
 		protected override void Build(GraphBuilder b, DailyChallengePopup popup) {
-			b.TopMenu<DailyChallengePopupButton>(popup);
+			MetaParts.Owned(b);
 			b.BeginStop("challenge");
 			b.Text(popup.descText);
 			b.Text(popup.timeLeft);

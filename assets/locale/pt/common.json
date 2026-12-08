@@ -177,7 +177,6 @@
   "common.pick.option": "Opção {number}",
   "common.pick.remove": "Remover trabalhador",
   "common.amount.of": "{amount} de {max}",
-  "common.amount.type": "Digitar quantia",
   "common.pick.good": "{need} {name}, {have} no Armazém",
   "common.pick.priority_state": "prioridade {number}, {state}",
   "common.pick.picked": "Escolhido: {name}",

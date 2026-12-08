@@ -177,7 +177,6 @@
   "common.pick.option": "Možnost {number}",
   "common.pick.remove": "Odebrat dělníka",
   "common.amount.of": "{amount} z {max}",
-  "common.amount.type": "Napsat množství",
   "common.pick.good": "{need} {name}, na skladě {have}",
   "common.pick.priority_state": "priorita {number}, {state}",
   "common.pick.picked": "Vybráno: {name}",

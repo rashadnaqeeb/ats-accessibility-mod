@@ -31,20 +31,6 @@ namespace ATSAccessibility.Screens.Meta {
 		public static string Currencies(IEnumerable<MetaCurrencySlot> slots)
 			=> Spoken.Join(slots.Where(GraphBuilderControls.Shown).Select(slot => WorldParts.Currency(slot.currency)));
 
-		/// <summary>The strip the game puts on top of the citadel's popups and of the daily and
-		/// training expeditions (the content's "World Map Top Menu" child, no field holds it): the
-		/// buttons that open each of those windows in place of this one, then the currencies.</summary>
-		/// <typeparam name="TOwn">The class of the strip's button for this window itself. It reads
-		/// "selected" and Enter on it does nothing: in the game a click there shows the window
-		/// again from scratch, which wipes a training expedition's settings.</typeparam>
-		public static void TopMenu<TOwn>(this GraphBuilder b, Popup popup) where TOwn : Component {
-			var menu = popup.content.Find("World Map Top Menu");
-			if (menu == null) return;
-			b.BeginStop("windows");
-			Windows(b, new ViewReader(b).On<TOwn>(own => b.Line(own).With(GraphNodes.SelectedPart(() => true)))).Read(menu);
-			Owned(b);
-		}
-
 		/// <summary>Teaches a reader the buttons that open the citadel's windows: each with the mark
 		/// the game hangs on it, and a locked one refusing with the reason in its tooltip. The
 		/// currency bar is left out: its slots show bare numbers.</summary>

@@ -8,7 +8,7 @@ using Eremite.WorldMap.UI.Goals;
 
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
-	/// The deeds (the game's GoalsPopup). Tab stops: the strip of windows and
+	/// The deeds (the game's GoalsPopup). Tab stops: the
 	/// currencies, the deeds (where focus starts), the categories, the order
 	/// of the list.
 	///
@@ -24,7 +24,7 @@ namespace ATSAccessibility.Screens.Meta {
 		public override object InitialFocusStop => "deeds";
 
 		protected override void Build(GraphBuilder b, GoalsPopup popup) {
-			b.TopMenu<CapitalGoalsButton>(popup);
+			MetaParts.Owned(b);
 			b.BeginStop("deeds");
 			foreach (var slot in popup.slots)
 				if (GraphBuilderControls.Shown(slot)) Deed(b, slot);

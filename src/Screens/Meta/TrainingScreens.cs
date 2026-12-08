@@ -12,7 +12,7 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// A training expedition (the game's CustomGamePopup): every setting of a settlement. After
-	/// the strip of windows and currencies, one Tab stop per panel of the popup, each under the
+	/// the currencies, one Tab stop per panel of the popup, each under the
 	/// panel's own title: difficulty, biome and seed, where focus starts; species; reputation;
 	/// season lengths; forest mysteries; blightrot; towns; goods; perks; modifiers; the saved
 	/// templates; then Embark.
@@ -39,7 +39,7 @@ namespace ATSAccessibility.Screens.Meta {
 		}
 
 		protected override void Build(GraphBuilder b, CustomGamePopup popup) {
-			b.TopMenu<CustomGamePopupButton>(popup);
+			MetaParts.Owned(b);
 
 			b.BeginStop("general");
 			// What a training expedition is.

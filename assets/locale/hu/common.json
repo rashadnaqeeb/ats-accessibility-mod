@@ -179,7 +179,6 @@
   "common.pick.remove": "Munkás eltávolítása",
   "common.amount.label": "Mennyiség",
   "common.amount.of": "{amount} per {max}",
-  "common.amount.type": "Mennyiség beírása",
   "common.pick.good": "{need} {name}, raktárban {have}",
   "common.pick.priority_state": "prioritás {number}, {state}",
   "common.pick.picked": "Kiválasztva: {name}",

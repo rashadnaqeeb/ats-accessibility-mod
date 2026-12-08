@@ -177,7 +177,6 @@
   "common.pick.option": "Option {number}",
   "common.pick.remove": "Retirer l'ouvrier",
   "common.amount.of": "{amount} sur {max}",
-  "common.amount.type": "Saisir la quantité",
   "common.pick.good": "{need} {name}, {have} en stock",
   "common.pick.priority_state": "priorité {number}, {state}",
   "common.pick.picked": "Choisi : {name}",

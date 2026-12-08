@@ -265,7 +265,6 @@
   "19c648db26501e47": "Time summary, from anywhere",
   "19ce2b172f6a8c03": "Trader about to leave",
   "19d9b1931abeabcf": "Next or previous building with workers",
-  "1a19c83aafe28248": "Your Goods",
   "1a40f6bb97dda23a": {
     "one": "{count} Wandering Merchant - Seer",
     "other": "{count} Wandering Merchants - Seer"
@@ -509,7 +508,6 @@
   "3319525d8044c7cd": "After {time}: {effect}",
   "331f81b5e5801a4b": "Skip to the next different tile",
   "339904e5a9ae55a8": "Seal Candidates",
-  "33a221f0a22591d2": "@GameUI_TraderPanel_TraderGoods Trader Goods",
   "33b93476cf597a33": "Time",
   "33fb9171095b9b43": "Blueprints, {count} remaining",
   "34ca0e76608842ff": "Group",
@@ -580,7 +578,6 @@
     "other": "{count} Haunted Fox Houses"
   },
   "3bdef712f3461f6c": "New cycle. {cycle}",
-  "3c0c6ddd729a231d": "@GameUI_TraderPanel_TraderOffer Trader Offer",
   "3c1c466b2b21a70e": "Renamed to {name}",
   "3c39518f0ddf27ba": "Picked: {name}. Next pick: {next}",
   "3c52ab6056928f1f": {
@@ -785,7 +782,6 @@
   },
   "4ccaa2938df1c9c2": "Arrived: {list}",
   "4ceb7b836ae33408": "Reset {what}",
-  "4cf2780ba56270f4": "Type amount",
   "4d1c6104f6f0489b": "Go to goods",
   "4d5aa65cc720e944": "Hint text",
   "4dc8d320816f5d2c": "{altar}: pick available until the storm ends",
@@ -810,7 +806,6 @@
   "4f2c15f586218bda": "Keep holding",
   "4f36c1eb8a71f7ab": "@GameUI_Stats_Category_Resources Resources",
   "4f7a31b66e38932b": "Ingredient {number}",
-  "4f8ffafd7af86be3": "Your Offer",
   "4fa1def37444500f": {
     "one": "{count} Mine",
     "other": "{count} Mines"
@@ -1086,7 +1081,6 @@
   "6960870cff5d9565": "Orders ready to deliver",
   "696f52e5d1794d1b": "Blueprint",
   "6973dddd3ef9cb6a": "blocked",
-  "69fb034e1d9b1055": "{name}, all {amount} selected",
   "6a5a93e77789ca29": "Changes, {time}",
   "6ab44baaad38b3e8": {
     "one": "{count} Water Barrels",
@@ -1491,7 +1485,6 @@
   "956f98ffe9cd7e73": "Tree marking: rectangle or single trees",
   "95df24542723e485": "Bought {good} on credit",
   "965ff611da30ef93": "Workers: {count} of {total}",
-  "968346db8bfab6dc": "{name}, {amount} removed",
   "96879611650f80a8": "active",
   "9696e9caaf75d014": {
     "one": "{count} River Kelpie",
@@ -2068,7 +2061,6 @@
   "cfcc5eb87ee9c7ae": "Placing {name}",
   "cfe08e7496187f02": "No entrance",
   "cff2749704c1269a": "uses reserve points",
-  "d0329347ea974d9c": "{name}, all {amount} offered",
   "d072748644304cd0": "At least {amount}: {met} of {total} villagers",
   "d08cf97d1bb1ff7b": "Numpad 8",
   "d0c3c7d638cf851f": "@WorldUI_ModifierPickPopup_Type_Negative Negative",

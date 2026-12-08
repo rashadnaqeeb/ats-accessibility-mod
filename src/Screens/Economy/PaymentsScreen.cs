@@ -13,8 +13,8 @@ using Eremite.View.Popups.Recipes;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The payments window: what the settlement owes. The stops: the game's row of windows (when
-	/// this popup has it), what the collector says, the payments. Focus starts in the
+	/// The payments window: what the settlement owes. The stops:
+	/// what the collector says, the payments. Focus starts in the
 	/// payments, on a line that says how many are due, or the game's own "no payments" text.
 	///
 	/// A payment is a tree group: what is owed, what it is and to whom, when it is due. Inside are
@@ -33,8 +33,6 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => "dialogue";
 
 		protected override void Build(GraphBuilder b, PaymentsPopup popup) {
-			b.Windows<PaymentsPopupButton>(popup);
-
 			b.BeginStop("dialogue");
 			b.Dialogue(popup, "Dialogue With Title");
 

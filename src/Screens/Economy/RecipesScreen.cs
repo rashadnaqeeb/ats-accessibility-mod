@@ -18,7 +18,7 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The recipes window: every good that can be made (or, listed by ingredient, every good
-	/// that is used), and which buildings do it. The stops: the game's row of windows, the goods
+	/// that is used), and which buildings do it. The stops: the goods
 	/// categories, the filter (by product or by ingredient, Show All), the goods, the goods
 	/// related to the picked recipe, the window's buttons. Focus starts in the goods.
 	///
@@ -80,7 +80,6 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
-			b.Windows<RecipesPopupButton>(popup);
 			Categories(b, popup);
 			Filter(b, popup);
 			Goods(b, popup);

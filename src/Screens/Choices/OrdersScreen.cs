@@ -20,9 +20,9 @@ namespace ATSAccessibility.Screens.Choices {
 	///
 	/// Space on any of them gives the order's page: objectives, rewards, time.
 	///
-	/// The first Tab stop is the row of buttons the game puts on top of this popup and of its
-	/// siblings (trading post, trade routes, recipes, consumption, trends, payments): each opens
-	/// that window in place of this one. Focus starts on the first running order, or with none running
+	/// The row of buttons the game puts on top of this popup and of its siblings (trading post, trade
+	/// routes, recipes, consumption, trends, payments) is left out, here and there: each window is
+	/// opened from the HUD. Focus starts on the first running order, or with none running
 	/// on the first order.
 	/// </summary>
 	public sealed class OrdersScreen: PopupScreen<OrdersPopup> {
@@ -33,8 +33,6 @@ namespace ATSAccessibility.Screens.Choices {
 		public OrdersScreen() : base(titleKey: "choices.orders.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
-			b.Windows<SimpleOrdersPopupButton>(popup);
-
 			b.BeginStop("orders");
 			OrderSlot start = null;
 			foreach (var slot in popup.slots) {

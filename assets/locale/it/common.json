@@ -178,7 +178,6 @@
   "common.pick.none": "Nessuna",
   "common.pick.remove": "Rimuovi lavoratore",
   "common.amount.of": "{amount} su {max}",
-  "common.amount.type": "Scrivi la quantità",
   "common.pick.good": "{need} {name}, in deposito {have}",
   "common.pick.priority_state": "priorità {number}, {state}",
   "common.pick.picked": "Scelta: {name}",

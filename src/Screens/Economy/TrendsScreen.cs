@@ -35,7 +35,6 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => "goods";
 
 		protected override void Build(GraphBuilder b, TrendsPopup popup) {
-			b.Windows<Eremite.View.HUD.TrendsPopupButton>(popup);
 			Goods(b, popup);
 			if (!string.IsNullOrEmpty(popup.currentGood)) {
 				string good = MB.Settings.GetGood(popup.currentGood).displayName.Text;

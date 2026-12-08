@@ -182,69 +182,6 @@ namespace ATSAccessibility.Screens.Common {
 	}
 
 	/// <summary>
-	/// The amount picker the trader's panel opens for a good. Its title is the good's name. The
-	/// amount is one node: Left and Right change it by one through the picker's own slider (Shift:
-	/// a tenth of what there is), and a text field takes a typed amount. The game's own step
-	/// buttons, Auto, Confirm and Cancel follow. Escape is Cancel, which puts the old amount back.
-	/// </summary>
-	public sealed class GoodSliderScreen: TooltipScreen<GoodSlider> {
-		// Unlike the other widgets it is not in the tooltips service: it is a child of the trader's
-		// window, held by that window's goods panels.
-		protected override GoodSlider Locate() {
-			var trader = Trader();
-			if (trader == null) return null;
-			var village = trader.villagePanel != null ? trader.villagePanel.goodSlider : null;
-			var theirs = trader.traderPanel != null ? trader.traderPanel.goodSlider : null;
-			return theirs != null && theirs.gameObject.activeInHierarchy ? theirs : village ?? theirs;
-		}
-
-		private static Eremite.Buildings.UI.Trade.TraderPanel Trader() {
-			foreach (var popup in PopupScreens.Shown)
-				if (popup is Eremite.Buildings.UI.Trade.TraderPanel trader) return trader;
-			return null;
-		}
-
-		// Two goods panels may each hold one: looked at afresh while the one in hand is not showing.
-		protected override GoodSlider Resolve() {
-			var current = base.Resolve();
-			return current != null && current.gameObject.activeInHierarchy ? current : Locate() ?? current;
-		}
-
-		protected override string Title(GoodSlider view) => view.nameText.text;
-		protected override Component CloseControl(GoodSlider view) => view.cancelButton;
-
-		protected override void Build(GraphBuilder b, GoodSlider view) {
-			System.Func<string> amountNow = () => Loc.T("common.amount.of", new { amount = view.currentAmount, max = Mathf.RoundToInt(view.slider.maxValue) });
-			b.Text(view.labelText);
-			b.Add(view.slider, () => {
-				var node = GraphNodes.Slider(() => ControlLabels.RowLabel(view.slider) ?? Loc.T("common.amount.label"),
-					amountNow,
-					(sign, large) => {
-						int step = large ? Mathf.Max(1, Mathf.RoundToInt(view.slider.maxValue / 10f)) : 1;
-						if (!Set.Slider(view.slider, view.currentAmount + sign * step)) ControlNodes.Refuse();
-					},
-					() => Press.CanPress(view.slider));
-				node.OnDetails = Details.Of(() => view.good);
-				return node;
-			});
-			b.TextField(view.inputField, () => Loc.T("common.amount.type"));
-			// The step buttons are pictures of their own number.
-			foreach (var step in view.amountButtons) {
-				int amount = step.amount;
-				// Pressing one says what the amount is now.
-				b.Button(step, () => amount > 0 ? "+" + amount : amount.ToString()).WithResult(amountNow);
-			}
-			b.Button(view.autoButton).WithResult(amountNow);
-			// What the new amount does to the deal, from the panel behind the picker.
-			b.Button(view.confirmButton).WithResult(() => {
-				var trader = Trader();
-				return trader != null ? Economy.TraderScreen.Balance(trader) : null;
-			});
-			b.Button(view.cancelButton, () => Loc.T("common.amount.cancel"));
-		}
-	}
-
-	/// <summary>
 	/// The small editor a good in the main storage's grid view opens on a right click: the amount
 	/// to keep back (a switch and a number), and whether the good is tracked on the HUD. Its title
 	/// is the good's name; the controls carry the game's own labels.

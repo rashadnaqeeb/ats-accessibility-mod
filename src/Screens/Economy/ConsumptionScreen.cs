@@ -25,8 +25,6 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => "raw";
 
 		protected override void Build(GraphBuilder b, ConsumptionPopup popup) {
-			b.Windows<Eremite.View.HUD.ConsumptionPopupButton>(popup);
-
 			b.BeginStop("raw");
 			b.Text(popup.lockedText);
 			b.PushContext(Loc.T("economy.consumption.raw"), Loc.T("common.role.list"));

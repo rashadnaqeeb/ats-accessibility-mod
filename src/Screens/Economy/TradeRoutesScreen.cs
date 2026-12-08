@@ -33,7 +33,6 @@ namespace ATSAccessibility.Screens.Economy {
 		public override object InitialFocusStop => "routes";
 
 		protected override void Build(GraphBuilder b, TradeRoutesPopup popup) {
-			b.Windows<TradeRoutesPopupButton>(popup);
 			b.BeginStop("routes");
 			b.Text(popup.activeRoutesHeader);
 			foreach (var slot in popup.activeSlots)

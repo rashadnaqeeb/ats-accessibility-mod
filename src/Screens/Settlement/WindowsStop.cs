@@ -82,12 +82,17 @@ namespace ATSAccessibility.Screens.Settlement {
 			var trade = GameMB.TradeService;
 			var visit = trade.GetCurrentMainVisit();
 			if (visit != null && trade.HasAnyTradePost() && !trade.IsMainTraderInTheVillage())
-				b.Line("settlement:coming:trader", () => trade.IsTradingBlocked()
+				b.AddItem(ControlId.Structural("settlement:coming:trader"), GraphNodes.Button(() => trade.IsTradingBlocked()
 						? Spoken.Join(Loc.T("settlement.coming.trader"), trade.GetTradeBlockDesc())
 						: Loc.T("settlement.coming.trader_in", new { name = Details.NameOf(visit), time = StatusStop.Duration(trade.GetTimeLeftTo(visit)
 							// On the road only once the storm is over.
-							+ (GameMB.CalendarService.Season == Season.Storm ? GameMB.CalendarService.GetTimeTillNextSeasonChange() : 0f)) }))
-					.WithThing(() => visit);
+							+ (GameMB.CalendarService.Season == Season.Storm ? GameMB.CalendarService.GetTimeTillNextSeasonChange() : 0f)) }),
+						// The game's own way here is the button for it on top of its other windows.
+						() => {
+							if (trade.IsTradingBlocked()) Tts.Speak(trade.GetTradeBlockDesc(), interrupt: true);
+							else Eremite.Buildings.UI.Trade.TraderPanel.Instance.Show(trade.GetCurrentMainVisit(), playShowAnim: true);
+						})
+					.WithThing(() => visit));
 
 			if (GameMB.EffectsService.IsAltarActive() && !GameMB.AltarService.HasActivePick()) {
 				int charge = StatusStop.NextAltarCharge();

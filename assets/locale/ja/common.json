@@ -178,7 +178,6 @@
   "common.pick.option": "選択肢 {number}",
   "common.pick.remove": "労働者を外す",
   "common.amount.of": "{amount}、最大 {max}",
-  "common.amount.type": "数量を入力",
   "common.pick.good": "{need} {name}、在庫 {have}",
   "common.pick.priority_state": "優先度 {number}、{state}",
   "common.pick.picked": "選択：{name}",

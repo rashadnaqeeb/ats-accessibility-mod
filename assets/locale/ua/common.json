@@ -178,7 +178,6 @@
   "common.pick.none": "Немає",
   "common.pick.remove": "Зняти робітника",
   "common.amount.of": "{amount} з {max}",
-  "common.amount.type": "Ввести кількість",
   "common.pick.good": "{need} {name}, у сховищі {have}",
   "common.pick.priority_state": "пріоритет {number}, {state}",
   "common.pick.picked": "Вибрано: {name}",

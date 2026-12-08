@@ -178,7 +178,6 @@
   "common.pick.none": "keiner",
   "common.pick.remove": "Arbeiter abziehen",
   "common.amount.of": "{amount} von {max}",
-  "common.amount.type": "Menge eingeben",
   "common.pick.good": "{need} {name}, {have} auf Lager",
   "common.pick.priority_state": "Priorität {number}, {state}",
   "common.pick.picked": "Gewählt: {name}",

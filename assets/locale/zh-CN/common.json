@@ -178,7 +178,6 @@
   "common.pick.option": "选项 {number}",
   "common.pick.remove": "移除工人",
   "common.amount.of": "{amount}，最多 {max}",
-  "common.amount.type": "输入数量",
   "common.pick.good": "{need} {name}，库存 {have}",
   "common.pick.priority_state": "优先级 {number}，{state}",
   "common.pick.picked": "已选择：{name}",

@@ -298,15 +298,19 @@ At the cornerstone limit, the game asks which one to give up: mark it with Enter
 
 ### Trader
 
-Tab through the trader, Your Goods, Trader Goods, Perks, and the deal. The first line of each list of goods is what is on offer from that side. Right opens it, to change or take back a good.
+One list: the trader, then Sell, Buy and Perks, how the deal stands, and Trade. Enter on Sell, Buy or Perks opens that part, and Escape goes back.
 
-- Enter on a good: choose an amount.
-- Backspace on a good: move all of it into the offer, or back out.
-- The deal says both totals and whether the trader accepts. Confirm makes the trade.
+In Sell and Buy, each good is the amount on offer out of all there is:
+
+- Left and Right: change it by one. Ctrl steps by five, Shift by ten.
+- Enter: type an amount. More than there is means all of it.
+- Backspace: the game's Auto, which picks the amount that evens out the deal.
+
+Each change says the new amount, both totals, and whether the trader accepts.
 
 You do not get full value for what you sell. Compare the totals, not the single prices.
 
-Open this window from a trading post, or from the first part of the orders window, which is a row of other windows. While a trader is in the village, it is also in Waiting. With no trader there, the window says who comes next and when.
+Open this window from a trading post, or from the trader's line in Game screens. While a trader is in the village, it is also in Waiting. With no trader there, the window says who comes next and when.
 
 ### Trade routes
 
