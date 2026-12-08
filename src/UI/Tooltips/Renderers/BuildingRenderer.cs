@@ -347,6 +347,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!(model is UpgradableBuildingModel upgradable) || upgradable.levels == null) return;
 			if (building != null ? !building.HasUpgrades : upgradable.hideUpgradesInWiki) return;
 			var upgraded = building as UpgradableBuilding;
+			// The encyclopedia's help on them: how many may be chosen, and that the choice is final.
+			if (upgradable.wikiUpgradesTooltipDesc != null && upgradable.wikiUpgradesTooltipDesc.HasText) doc.Text(upgradable.wikiUpgradesTooltipDesc.Text);
 			// Level 0 is the building as built: the game lists from 1.
 			for (int level = 1; level < upgradable.levels.Length; level++) {
 				var step = upgradable.levels[level];

@@ -161,6 +161,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				// The game fills the same slots again after a search: focus follows the modifier.
 				b.AddItem(ControlId.Referenced(model, "worldmap:modifier:" + model.Name),
 					ControlNodes.Choice(slot.button, () => popup.currentModel == model, () => slot.nameText.text)
+						.WithValue(() => MetaParts.Polarity(model.effect.IsPositive), live: false)
 						.WithDetails(Details.Of(model))
 						.WithResult(() => Loc.T(popup.currentModel == model ? "common.state.selected" : "choices.limit.unmarked"))
 						.WithRefusal(() => slot.CanBePicked() ? null : slot.GetBlockedTooltipDesc()));

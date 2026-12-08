@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using Eremite;
+using Eremite.Model.Orders;
 using Eremite.Buildings;
 using Eremite.Model;
 using Eremite.Model.Effects;
@@ -148,8 +149,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (GoodsSet set in RelicText.Sets(decision)) RelicText.Needs(doc, set);
 			RelicText.WorkingEffects(doc, decision);
 			if (model.hasOrder && model.orderModel != null)
-				doc.Fact(GameData.Text("GameUI_RelicPanel_Requirements_OrdersHeader"),
-					model.orderModel.displayName.Text, model.orderModel);
+				RelicText.Request(doc, model.orderModel, model.orderModel, 0, null);
 		}
 
 		private static void RewardTiers(RelicModel model, DetailsDoc doc) {
@@ -223,7 +223,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					GameData.MinSec(relic.GetExpectedWorkingTimeLeft())));
 			}
 
-			if (built) Threats(relic, doc);
+			if (built) {
+				Threats(relic, doc);
+				Blast.Write(relic, doc);
+			}
 
 			int chosen = relic.GetSafeDecisionIndex();
 			for (int i = 0; i < count; i++) {
@@ -237,6 +240,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					doc.Heading(state.decisionIndex == i ? Loc.T("tooltips.relic.chosen", new { decision = label }) : label);
 				else if (requirements && RelicText.HasRequirements(model, decision))
 					doc.Heading(GameData.Text("GameUI_RelicPanel_RequirementsHeader"));
+				// The tooltip of the decision's tag.
+				if (hasDecisions && decisions.Length > 1 && own && decision.decisionTag != null)
+					doc.Line(GameData.Text("DecisionTag_Generic_Desc", decision.decisionTag.displayName.Text));
 				if (requirements) Requirements(relic, decision, i, doc);
 				if (built && i < rewardSets && state.rewardsSets[i] != null) {
 					doc.Heading(RelicText.RewardsHeader(decision, count > 1));
@@ -310,8 +316,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			RelicText.WorkingEffects(doc, decision);
 			var model = relic.model;
 			if (model.hasOrder && model.orderModel != null)
-				doc.Fact(GameData.Text("GameUI_RelicPanel_Requirements_OrdersHeader"), model.orderModel.displayName.Text,
-					state.order != null ? (object)state.order : model.orderModel);
+				RelicText.Request(doc, model.orderModel, state.order != null ? (object)state.order : model.orderModel,
+					state.order != null ? state.order.setIndex : 0, state.order?.objectives);
 		}
 
 		private static int PickedIndex(RelicState state, int decisionIndex, int setIndex) {
@@ -467,6 +473,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
+		/// <summary>The order an event asks for, with its objectives as the event's card lists them.</summary>
+		internal static void Request(DetailsDoc doc, OrderModel order, object thing, int setIndex, ObjectiveState[] states) {
+			string header = GameData.Text("GameUI_RelicPanel_Requirements_OrdersHeader");
+			string name = order.displayName.Text;
+			if (GameData.IsMissing(TextUtil.StripRichText(name))) doc.Heading(header);
+			else doc.Fact(header, name, thing);
+			OrderRenderer.WriteObjectives(doc, OrderRenderer.Logics(order, setIndex), states);
+		}
+
 		/// <summary>A line that is an effect, linked to it.</summary>
 		internal static void Effect(DetailsDoc doc, EffectModel effect) {
 			if (effect == null) return;
@@ -488,13 +503,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				EffectLinks(effect));
 		}
 
-		/// <summary>What an effect is called on a line: its name, or for goods the amount and
-		/// the good, which is what the game's slot shows.</summary>
+		/// <summary>What an effect is called on a line: its name and the amount written on its icon,
+		/// or for goods the amount and the good, which is what the game's slot shows.</summary>
 		internal static string EffectName(EffectModel effect) {
 			if (effect is GoodsEffectModel goods && goods.good != null && goods.good.good != null)
 				return GameData.Amount(goods.GetAmountText(), goods.good.DisplayName);
 			string name = effect.DisplayName;
-			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? effect.Description : name;
+			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? effect.Description : OrderRenderer.RewardLine(effect);
 		}
 
 		// One link per line, to what the line says: the good where the line is "15 Amber", the

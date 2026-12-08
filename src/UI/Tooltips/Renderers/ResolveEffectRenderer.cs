@@ -102,6 +102,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>A text field of a model, or null when the game left it without a key.</summary>
 		public static string Of(LocaText text) => text != null && text.HasText ? text.Text : null;
 
+		/// <summary>True when villagers of this species will start leaving once resolve has fallen as
+		/// far as it is going.</summary>
+		public static bool WillLeave(string race) =>
+			GameMB.VillagersService.GetRaceAmount(race) > 0 && !GameMB.ResolveService.IsRaceLeaving(race) && GameMB.ResolveService.WillRaceLeave(race);
+
 		/// <summary>True when the species is one of this settlement's. Only then do the
 		/// settlement's services know it: their tables are keyed by the species in play.</summary>
 		public static bool Present(RaceModel race) =>

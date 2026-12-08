@@ -39,7 +39,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Line(GameData.Text(Level, Array.IndexOf(structure.upgrades, upgrade) + 1));
 			}
 
-			MetaRewards.Write(upgrade.rewards, doc);
+			MetaRewards.Write(upgrade.rewards, doc, full: true);
 
 			bool unlocked = MetaFacts.Ready && MB.MetaStateService.Capital.unlockedUpgrades.Contains(upgrade.Name);
 			var price = Price(upgrade, ironman);

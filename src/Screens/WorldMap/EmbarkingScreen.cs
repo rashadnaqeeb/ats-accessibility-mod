@@ -1,3 +1,4 @@
+using ATSAccessibility.Screens.Meta;
 using System;
 using System.Collections.Generic;
 using ATSAccessibility.Map;
@@ -159,8 +160,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.Line(panel.magnitudeText, () => Fact(GameData.Text("WorldUI_FieldTooltip_SeasonalConditionsHeader"), Mysteries(panel)));
 
 			b.PushContext(GameData.Text("WorldUI_FieldPanel_FieldEffects"));
-			foreach (var slot in panel.fieldEffects) b.Effect(slot);
-			foreach (var slot in panel.cycleEffects) b.CycleEffect(slot);
+			foreach (var slot in panel.fieldEffects) b.Effect(slot).WithValue(() => MetaParts.Polarity(slot.model.IsPositive), live: false);
+			foreach (var slot in panel.cycleEffects) b.CycleEffect(slot).WithValue(() => MetaParts.Polarity(slot.model.IsPositive), live: false);
 			foreach (var slot in panel.goalsSlots) {
 				if (slot == null || slot.goal == null) continue;
 				var deed = slot;
@@ -179,7 +180,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var difficulty = panel.difficulty;
 			if (difficulty == null) return null;
 			return Spoken.Join(
-				Loc.T("worldmap.embark.mysteries", new { positive = difficulty.positiveEffects, negative = difficulty.negativeEffects }),
+				Loc.T("worldmap.embark.mysteries", new {
+					positive = difficulty.positiveEffects, negative = difficulty.negativeEffects,
+					drizzle = Season.Drizzle.Localize(), storm = Season.Storm.Localize() }),
 				panel.magnitudeText.text);
 		}
 
@@ -241,6 +244,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.AddItem(ControlId.Referenced(it.State, "worldmap:embark:bonus:" + it.Kind + ":" + it.Name + ":" + it.Amount),
 					ControlNodes.Toggle(it.Button, it.Picked, it.Label)
 						.WithValue(() => Localization.Plurals.Text("worldmap.embark.cost", it.Cost, new { count = it.Cost }))
+						// The colour of the cost.
+						.WithValue(() => it.Picked() ? null : !pick.CanAfford(it.Cost) ? Loc.T("worldmap.embark.too_dear")
+							: it.Cost > pick.CalculateBasePointsLeft() ? Loc.T("worldmap.embark.uses_reserve") : null, live: false)
 						.WithDetails(it.Details)
 						.WithResult(() => Loc.T(it.Picked() ? "worldmap.embark.bonus_picked" : "worldmap.embark.bonus_removed",
 							new { points = Spoken.Join(BasePoints(pick), pick.bonusPointsCounter.text == "0" ? null : BonusPoints(pick)) }))

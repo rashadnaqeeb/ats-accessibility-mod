@@ -26,6 +26,18 @@ namespace ATSAccessibility.Screens.Meta {
 
 		public override object InitialFocusStop => "general";
 
+		// A neighbouring town, as its tooltip shows it: the biome, and the goods it wants (icons there).
+		private static void Town(CustomGameTradeTownSlot slot) {
+			var biome = slot.GetBiome();
+			Details.OpenPage(doc => {
+				doc.Heading(slot.label.text);
+				doc.Line(biome.displayName.Text);
+				if (MB.MetaPerksService.AreTradeRoutesEnabled())
+					doc.List(GameData.Text("GameUI_TraderPanel_TradeRoutesPanel"),
+						slot.town.faction.IsNone() ? biome.wantedGoods : MB.Settings.GetFaction(slot.town.faction).wantedGoods);
+			});
+		}
+
 		protected override void Build(GraphBuilder b, CustomGamePopup popup) {
 			b.TopMenu<CustomGamePopupButton>(popup);
 
@@ -67,7 +79,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			Begin(b, "towns", popup.tradeTownsPanel);
 			foreach (var slot in popup.tradeTownsPanel.slots)
-				b.Toggle(slot.toggle, () => slot.label.text).WithDetails(Details.OfControl(slot.trigger))
+				b.Toggle(slot.toggle, () => slot.label.text).WithDetails(() => Town(slot))
 					.WithRefusal(() => popup.tradeTownsPanel.picked.Count >= MB.Settings.customGameConfig.maxTradeTowns ? Loc.T("meta.training.max_towns") : null);
 			End(b, popup.tradeTownsPanel);
 

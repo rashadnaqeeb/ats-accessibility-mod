@@ -325,6 +325,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			node.StateText = () => result;
 			node.OnDetails = () => {
 				if (starts()) Details.OpenControl(panel.buttonTooltipTrigger);
+				else if (cancels()) Details.OfText(() => GameData.Text("GameUI_RelicPanel_CancelButtonTooltip_Header"),
+					() => GameData.Text("GameUI_RelicPanel_CancelButtonTooltip_Desc"))();
 				else Details.Open(relic);
 			};
 			b.AddItem(BuildingNodes.Id(panel, "action"), node.WithLiveName());

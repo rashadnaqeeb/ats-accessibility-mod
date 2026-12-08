@@ -63,7 +63,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (ghost != null) {
 				GamePointer.Sync();
 				FollowPointer();
-				MapToolsRegistration.Say(Loc.T("maptools.place.start", new { name, shape = Shape(ghost, withVerdict: true) }));
+				MapToolsRegistration.Say(Short(Loc.T("maptools.place.start", new { name, shape = Shape(ghost, withVerdict: true) })));
 			} else {
 				MapToolsRegistration.Say(Loc.T(request is FieldRequest ? "maptools.place.start.area" : "maptools.place.start.path", new { name, key = Input.InputManager.KeyOf(ModeKeys.Place) }));
 			}
@@ -136,8 +136,19 @@ namespace ATSAccessibility.Map.Tools {
 			_placed = true;
 			if (_model != null && !GameMB.ConstructionService.CanConstruct(_model))
 				line = line + ". " + Loc.T("maptools.place.maxReached", new { name = _model.displayName.Text });
+			else if (!_finish) line = Short(line);
 			MapToolsRegistration.Say(line);
 			GoOn();
+		}
+
+		// The goods the next one lacks, which the game draws in red beside the unplaced building. It
+		// can be placed all the same, and waits for them.
+		private string Short(string line) {
+			if (_model == null) return line;
+			var goods = new List<string>();
+			foreach (var good in GameMB.ConstructionService.GetConstructionCostFor(_model))
+				if (GameMB.StorageService.GetAmount(good.name) < good.amount) goods.Add(UI.Controls.Spoken.Good(good));
+			return goods.Count == 0 ? line : line + ". " + Loc.T("maptools.place.short", new { goods = string.Join(", ", goods) });
 		}
 
 		// After the game has dealt with a placement: leave when Enter asked for that, else keep

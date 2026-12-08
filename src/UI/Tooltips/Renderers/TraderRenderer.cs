@@ -113,8 +113,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (offered == null || string.IsNullOrEmpty(offered.effect)) continue;
 				var effect = GameMB.GameModelService.GetEffect(offered.effect);
 				if (effect == null) continue;
-				string name = effect.DisplayName;
-				string price = GameMB.TradeService.GetValueInCurrency(offered).RoundToInt().ToString();
+				string name = OrderRenderer.RewardLine(effect);
+				int cost = GameMB.TradeService.GetValueInCurrency(offered).RoundToInt();
+				string price = cost.ToString();
 				string line;
 				if (offered.sold)
 					line = Loc.T("tooltips.trader.perk_sold", new { name });
@@ -124,6 +125,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 						discount = MB.TextsService.GetPercentage(0f - offered.priceRatio, showPlus: false, showMinus: true) });
 				else
 					line = Loc.T("tooltips.trader.perk", new { name, price, currency });
+				// The colour of the price.
+				if (!offered.sold && !GameMB.StorageService.GetStorage().IsAvailable(new Good(GameData.Settings.tradeCurrency.Name, cost)))
+					line += ", " + Loc.T("economy.building.not_enough", new { what = currency });
 				doc.Line(line, effect);
 			}
 		}

@@ -210,6 +210,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				else doc.Line(paragraph, modifier);
 				linked = true;
 			}
+			doc.Line(EffectFacts.Polarity(effect.IsPositive));
 			if (!field.State.taken) Rewards(modifier.rewards, doc);
 
 			WorldModifierRenderer.Goal(modifier, doc);
@@ -272,7 +273,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (bool positive in new[] { false, true })
 				foreach (var line in lines)
 					if (line.Key.IsPositive == positive)
-						doc.Line(line.Key.DisplayName, new DetailLink(line.Value, line.Key.DisplayName));
+						doc.Line(OrderRenderer.RewardLine(line.Key) + ", " + EffectFacts.Polarity(positive), new DetailLink(line.Value, line.Key.DisplayName));
 			return negativeModifiers;
 		}
 

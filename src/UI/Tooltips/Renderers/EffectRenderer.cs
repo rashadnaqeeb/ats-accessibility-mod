@@ -69,7 +69,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		public override void Render(object thing, DetailsDoc doc) {
 			var model = Model(thing, out _);
-			if (model != null) EffectFacts.Write(model, doc);
+			if (model == null) return;
+			EffectFacts.Write(model, doc);
+			// In a settlement the game shows such a reward's building in the effect's place.
+			if (!GameData.InSettlement) return;
+			var building = model is BuildingEffectModel gives && gives.showBlueprintTooltip ? gives.building
+				: model is ReplaceBuildingEffectModel replaces && replaces.showBlueprintTooltip ? replaces.building : null;
+			if (building == null) return;
+			doc.Heading(building.displayName.Text);
+			DetailsRenderers.For(building)?.Render(building, doc);
 		}
 	}
 
@@ -86,6 +94,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Text(description);
 			afterDescription?.Invoke(doc);
 			doc.Line(Kind(model, withLabel));
+			if (model.isEthereal && OnOffer(model)) doc.Text(GameData.Text("GameUI_CornerstonesPopup_EtherealTooltip_Desc"));
 			// The good an effect gives or takes, as the tooltip's counter shows it.
 			if (GameData.InSettlement && model.HasStoredAmount)
 				doc.Fact(Loc.T("tooltips.stored"), Try(() => model.GetStoredAmount.ToString()));
@@ -93,6 +102,27 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			State(model, doc);
 			Links(model, description, doc);
 		}
+
+		// Whether the effect is one of the cornerstones to choose from now.
+		private static bool OnOffer(EffectModel model) {
+			if (!GameData.InSettlement) return false;
+			var pick = GameMB.CornerstonesService.GetCurrentPick();
+			return pick != null && pick.options != null && pick.options.Contains(model.Name);
+		}
+
+		/// <summary>"positive" or "negative" for an effect whose frame the game colours by it. Null for
+		/// one whose frame shows its rarity instead.</summary>
+		public static string Polarity(EffectModel model) {
+			bool byPolarity = model.frameColorByPositive;
+			if (!byPolarity && model.rarity == EffectRarity.None) {
+				var color = model.GetColor();
+				byPolarity = color == GameData.Settings.RewardColorCommonPositive || color == GameData.Settings.RewardColorCommonNegative;
+			}
+			return byPolarity ? Polarity(model.IsPositive) : null;
+		}
+
+		/// <summary>"positive" or "negative", which the game shows as a colour.</summary>
+		public static string Polarity(bool positive) => Screens.Meta.MetaParts.Polarity(positive);
 
 		/// <summary>"Name x3", as the perk tooltip writes stacks; the bare name for one.</summary>
 		public static string WithStacks(string name, int stacks) =>
@@ -116,6 +146,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (withLabel && model.label != null) parts.Add(model.label.displayName.Text);
 			if (model.rarity != EffectRarity.None) parts.Add(model.rarity.Localize());
 			if (model.isEthereal) parts.Add(Loc.T("tooltips.effect.ethereal"));
+			parts.Add(Polarity(model));
 			parts.RemoveAll(string.IsNullOrWhiteSpace);
 			return string.Join(", ", parts);
 		}
@@ -207,13 +238,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <see cref="CycleEffectModel"/> or the cycle's own <see cref="CyclePerkState"/>, which adds
 	/// the stacks and the games left. What the game's CyclePerkTooltip shows.</summary>
 	public sealed class CycleEffectRenderer: DetailsRenderer {
-		public override bool Handles(object thing) => thing is CycleEffectModel || thing is CyclePerkState;
+		public override bool Handles(object thing) => thing is CycleEffectModel || thing is CyclePerkState || thing is CycleAbilityState;
 
 		private static CycleEffectModel Model(object thing, out CyclePerkState state) {
 			state = thing as CyclePerkState;
-			if (state == null) return thing as CycleEffectModel;
+			string name = state != null ? state.model : (thing as CycleAbilityState)?.model;
+			if (name == null) return thing as CycleEffectModel;
 			var settings = GameData.Settings;
-			return settings != null && settings.ContainsCycleEffect(state.model) ? settings.GetCycleEffect(state.model) : null;
+			return settings != null && settings.ContainsCycleEffect(name) ? settings.GetCycleEffect(name) : null;
 		}
 
 		public override string Name(object thing) => Model(thing, out _)?.DisplayName;
@@ -229,6 +261,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (model == null) return;
 			doc.Text(EffectFacts.Try(() => model.Description));
 			if (model.label != null) doc.Line(model.label.displayName.Text);
+			doc.Line(EffectFacts.Polarity(model.IsPositive));
+			if (thing is CycleAbilityState ability) doc.Line(GameData.Text("WorldUI_CyclePerksHUD_ChargesLeft", ability.charges));
 			if (state != null && model.HasDuration)
 				doc.Line(GameData.Text("WorldUI_CyclePerksHUD_GamesLeftSufix", state.wonGamesLeft));
 			EffectFacts.Concerns(EffectLinks.Concerns(model), doc);

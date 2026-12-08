@@ -74,7 +74,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var need = Model(thing, out var race);
 			if (need == null || need.effect == null) return;
 
-			if (need.presentation != null) doc.Text(need.Description);
+			if (need.presentation != null) doc.Text(Availability.Say(need.Description));
 			else doc.Text(need.effect.description.Text);
 			if (need.category != null)
 				doc.Fact(Loc.T("tooltips.category"), need.category.displayName.Text);
@@ -84,8 +84,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (good != null)
 				doc.Line(Loc.T("tooltips.need.good", new { good = good.displayName.Text }), good);
 
+			// The game has two small hearths of one name: the first, the one that can be built, stands for both.
+			var named = new HashSet<string>();
 			foreach (var building in ServedIn(need))
-				doc.Line(Loc.T("tooltips.need.fulfilled_in", new { building = building.displayName.Text }), building);
+				if (named.Add(building.displayName.Text)) doc.Line(Loc.T("tooltips.need.fulfilled_in", new { building = Availability.Name(building) }), building);
 
 			if (SpeciesText.Present(race)) {
 				RenderFor(race, need, doc);

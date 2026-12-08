@@ -83,20 +83,24 @@ namespace ATSAccessibility.Screens.Settlement {
 		}
 
 		// Where the reputation so far came from, and the markers on the bar: the reputation that
-		// brings the next blueprint, and the next charge of the Forsaken Altar.
+		// brings each coming blueprint, and each charge of the Forsaken Altar.
 		private static string ReputationFacts() {
 			var lines = new List<string>();
 			From(lines, ReputationChangeSource.Order, "ReputationSource_Orders");
 			From(lines, ReputationChangeSource.Resolve, "ReputationSource_Resolve");
 			From(lines, ReputationChangeSource.Relics, "ReputationSource_Relics");
 			int win = GameMB.ReputationService.GetReputationToWin();
+			var blueprints = new List<int>();
 			for (int i = 1; i < win; i++)
-				if (i > GameMB.ReputationService.Reputation.Value && GameMB.ReputationRewardsService.HasRewardFor(i)) {
-					lines.Add(Loc.T("settlement.status.next_blueprint", new { reputation = i }));
-					break;
-				}
-			int altar = GameMB.EffectsService.IsAltarActive() ? NextAltarCharge() : 0;
-			if (altar > 0) lines.Add(Loc.T("settlement.status.next_altar", new { altar = GameData.Text("Building_Altar_Name"), reputation = altar }));
+				if (i > GameMB.ReputationService.Reputation.Value && GameMB.ReputationRewardsService.HasRewardFor(i)) blueprints.Add(i);
+			if (blueprints.Count > 0) lines.Add(Loc.T("settlement.status.next_blueprint", new { reputation = string.Join(", ", blueprints) }));
+			var altar = new List<int>();
+			// A charge reached and not yet used stays marked.
+			if (GameMB.EffectsService.IsAltarActive())
+				for (int i = GameMB.StateService.Altar.lastPickedCharge + 1; i < win; i++)
+					if (GameMB.AltarService.HasChargeFor(i)) altar.Add(i);
+			if (altar.Count > 0) lines.Add(Loc.T("settlement.status.next_altar", new { altar = GameData.Text("Building_Altar_Name"), reputation = string.Join(", ", altar) }));
+			if (GameMB.GameSealService.IsSealedBiome()) lines.Add(GameData.Text("GameUI_ReputationBar_SealedBiomeMarker_Tooltip_Desc"));
 			return string.Join("\n", lines);
 		}
 
@@ -382,7 +386,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				foreach (EffectModel effect in GameMB.EffectsService.GetAllConditions()) {
 					if (effect == null) continue;
 					// The name and the amount the effect's icon carries ("Settler's Luck: +3").
-					var node = GraphNodes.Text(() => Spoken.Effect(effect));
+					var node = GraphNodes.Text(() => Spoken.Effect(effect)).WithValue(() => EffectFacts.Polarity(effect.IsPositive), live: false);
 					node.OnDetails = Details.Of(effect);
 					b.AddItem(ControlId.Referenced(effect, "settlement:status:effect:" + effect.Name), node);
 				}
@@ -400,7 +404,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (b.IsExpanded(PerksId))
 				foreach (PerkState perk in perks) {
 					if (perk.hidden) continue;
-					var node = GraphNodes.Text(() => PerkName(perk));
+					var node = GraphNodes.Text(() => PerkName(perk)).WithValue(() => {
+						var effect = GameData.Effect(perk.name);
+						return effect != null ? EffectFacts.Polarity(effect) : null;
+					}, live: false);
 					node.OnDetails = Details.Of(perk);
 					b.AddItem(ControlId.Referenced(perk, "settlement:status:perk:" + perk.name), node);
 				}

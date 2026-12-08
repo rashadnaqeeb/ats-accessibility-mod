@@ -52,6 +52,11 @@ namespace ATSAccessibility.Screens.Settlement {
 				: marker.icon.sprite == marker.riseSprite ? Loc.T("settlement.goods.rising")
 				: marker.icon.sprite == marker.dropSprite ? Loc.T("settlement.goods.falling")
 				: null));
+			// The flame the HUD puts on the fuel category while the hearth burns a sacrifice.
+			var hud = HudViews.Get<GoodsHUD>();
+			var sacrifice = hud != null ? hud.heartSacrificeMarker : null;
+			if (sacrifice != null && slot.IsMatchingCategory(sacrifice.fuelCategory))
+				node.With(new NodeAnnouncement(() => sacrifice.content.activeSelf ? GameData.Text("GameUI_GoodsHUD_Sacrifice_TooltipDesc") : null));
 			node.OnDetails = Details.OfText(() => marker.GetDisplayName(), () => marker.GetTooltipDesc());
 			return node;
 		}

@@ -48,13 +48,16 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (var building in MB.StaticRecipesService.GetSourcesFor(model.Name)) named.Add(building);
 			foreach (var building in MB.StaticRecipesService.GetInstitutionsSinksFor(model.Name)) named.Add(building);
 			foreach (var race in MB.StaticRecipesService.GetRacesWithNeedFor(model.Name)) named.Add(race);
-			doc.Text(Screens.Guidance.OperatingTexts.Good(model), named);
+			doc.Text(Availability.Say(Screens.Guidance.OperatingTexts.Good(model)), named);
 			if (model.category != null)
 				doc.Fact(Loc.T("tooltips.category"), model.category.displayName.Text);
 
 			if (GameData.InSettlement) {
 				if (model.showStorageAmount)
 					doc.Fact(Loc.T("tooltips.stored"), GameMB.StorageService.GetAmount(model.Name).ToString());
+				// The trend marker beside a good on the goods HUD: its average over the marker's ten minutes.
+				if (model.showStorageAmount && GameMB.TrendsService.GetGoodAmount(model.Name) > 0)
+					doc.Fact(Loc.T("tooltips.good.average"), GameMB.TrendsService.GetGoodAverageAmount(model.Name, 600f).ToString());
 				string currency = GameData.Settings.tradeCurrency.displayName.Text;
 				doc.Line(Loc.T("tooltips.good.sell_value", new {
 					value = GameMB.TradeService.GetValueInCurrency(model).ToString("n2"), currency }));

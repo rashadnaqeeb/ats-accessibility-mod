@@ -48,12 +48,12 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 			// The base is the first line of the resolve sums below when those are shown.
 			if (!present)
-				doc.Fact(SpeciesText.Label(BaseResolveKey), race.initialResolve.ToString());
-			doc.Fact(SpeciesText.Label(BreakIntervalKey), GameData.MinSec(race.needsInterval));
-			doc.Fact(SpeciesText.Label(ResilienceKey), SpeciesText.Of(race.resilienceLabel));
-			doc.Fact(SpeciesText.Label(DemandingKey), race.resolveForReputationTreshold.x.ToString());
-			doc.Fact(SpeciesText.Label(DecadentKey), race.reputationTresholdIncreasePerReputation.RoundToInt().ToString());
-			doc.Fact(SpeciesText.Label(HungerToleranceKey), race.hungerTolerance.ToString());
+				Attribute(doc, BaseResolveKey, race.initialResolve.ToString(), "BaseResolve");
+			Attribute(doc, BreakIntervalKey, GameData.MinSec(race.needsInterval), "BreakTime");
+			Attribute(doc, ResilienceKey, SpeciesText.Of(race.resilienceLabel), "Resilient");
+			Attribute(doc, DemandingKey, race.resolveForReputationTreshold.x.ToString(), "Demanding");
+			Attribute(doc, DecadentKey, race.reputationTresholdIncreasePerReputation.RoundToInt().ToString(), "Decadent");
+			Attribute(doc, HungerToleranceKey, race.hungerTolerance.ToString(), "HungerStacksToDie");
 
 			RenderAbilities(race, doc);
 			RenderSpecializations(race, doc);
@@ -68,10 +68,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					if (!any) doc.Heading(SpeciesText.Label(NeedsKey));
 					any = true;
 					if (!present) doc.Link(need);
-					else doc.Link(new RaceNeed(race, need), Loc.T("tooltips.species.need_met", new {
-						need = need.DisplayName,
-						count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),
-						population = GameMB.VillagersService.GetRaceAmount(race.Name) }));
+					else doc.Link(new RaceNeed(race, need), NeedLine(race, need));
 				}
 			}
 
@@ -81,6 +78,28 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 
 			if (present) RenderResolve(race, doc);
+		}
+
+		// An attribute of the encyclopedia's page; its line opens the game's explanation of it.
+		private static void Attribute(DetailsDoc doc, string key, string value, string help) {
+			string label = SpeciesText.Label(key);
+			doc.Fact(label, value, new PlainDetails(label, GameData.Text("GameUI_WikiPopup_Races_Tooltip" + help + "_Desc")));
+		}
+
+		// What the species panel draws on a need's icon: the resolve it gives now, and how much there
+		// is of what meets it.
+		private static string NeedLine(RaceModel race, NeedModel need) {
+			string line = Loc.T("tooltips.species.need_met", new {
+				need = need.DisplayName,
+				count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),
+				population = GameMB.VillagersService.GetRaceAmount(race.Name) });
+			var resolve = GameMB.ResolveService;
+			int impact = need.fallbackEffect != null
+				? resolve.GetRoundedAverageResolveImpact(race.Name, need.effect, need.fallbackEffect)
+				: resolve.GetRoundedAverageResolveImpact(race.Name, need.effect);
+			line = Loc.T("tooltips.species.need_impact", new { need = line, impact = SpeciesText.Signed(impact) });
+			return need.presentation == null ? line
+				: Loc.T("tooltips.species.need_available", new { need = line, amount = need.presentation.GetAmountFor(race) });
 		}
 
 		// What the HUD's species tooltip and resolve bar tooltip show.
@@ -110,8 +129,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 						(resolve.GetDisplayableReputationChange(name) * 60f).ToString("0.00")));
 			} else {
 				doc.Line(GameData.Text(Texts.UI.RaceResolveBar.Tooltip_Header_Neutral, plural));
+				doc.Line(GameData.Text("GameUI_RaceResolveBarTooltip_Description_Neutral"));
 			}
 
+			// The bar's leaving icon also comes early, while resolve is still on its way down.
+			if (!leaving && SpeciesText.WillLeave(race.Name)) doc.Line(Loc.T("settlement.species.will_leave"));
 			doc.Fact(SpeciesText.Label(CurrentResolveKey), resolve.GetRoundedResolveFor(name).ToString());
 			doc.Fact(SpeciesText.Label(TargetResolveKey), resolve.GetTargetResolveFor(name).ToString());
 			// The game writes a dash while resolve gives no reputation.

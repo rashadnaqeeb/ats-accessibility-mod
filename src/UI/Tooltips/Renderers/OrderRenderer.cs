@@ -159,7 +159,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			WriteRewards(doc, model, possible);
 		}
 
-		private static OrderLogic[] Logics(OrderModel model, int setIndex) {
+		internal static OrderLogic[] Logics(OrderModel model, int setIndex) {
 			var sets = model.logicsSets;
 			return sets != null && setIndex >= 0 && setIndex < sets.Length && sets[setIndex] != null
 				? sets[setIndex].logics
@@ -167,12 +167,17 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		// One line per objective, as the HUD writes it, then its warning when it has one.
-		private static void WriteObjectives(DetailsDoc doc, OrderLogic[] logics, ObjectiveState[] states) {
+		internal static void WriteObjectives(DetailsDoc doc, OrderLogic[] logics, ObjectiveState[] states) {
 			if (logics == null) return;
 			for (int i = 0; i < logics.Length; i++) {
 				if (logics[i] == null) continue;
 				var objective = new OrderObjective(logics[i], states != null && i < states.Length ? states[i] : null);
 				doc.Line(OrderObjectiveRenderer.Summary(objective), objective);
+				// How long it must hold, or within what time it must happen, is only in the
+				// objective's tooltip.
+				var logic = logics[i];
+				if (logic.Timed || logic is GladeDiscoveryInTimeLogic || logic is RelicsResolvedInTimeLogic)
+					doc.Text(OrderObjectiveRenderer.Read(() => logic.Description));
 				doc.Line(OrderObjectiveRenderer.Warning(objective.Logic));
 			}
 		}

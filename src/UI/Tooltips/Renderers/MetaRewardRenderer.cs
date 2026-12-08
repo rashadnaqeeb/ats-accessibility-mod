@@ -1,3 +1,4 @@
+using ATSAccessibility.UI.Controls;
 using System.Collections.Generic;
 using Eremite;
 using Eremite.Controller;
@@ -42,8 +43,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
-		/// <summary>One line a reward, each a link to the reward's own page.</summary>
-		public static void Write(MetaRewardModel[] rewards, DetailsDoc doc, bool withHeading = false) {
+		/// <summary>One line a reward, each a link to the reward's own page. With <paramref name="full"/>
+		/// also the reward's label and description, as the citadel upgrade's card has them.</summary>
+		public static void Write(MetaRewardModel[] rewards, DetailsDoc doc, bool withHeading = false, bool full = false) {
 			if (rewards == null) return;
 			bool headed = !withHeading;
 			foreach (var reward in rewards) {
@@ -54,7 +56,12 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					doc.Heading(GameData.Text(RewardsHeader));
 					headed = true;
 				}
-				doc.Line(said, reward);
+				if (!full) {
+					doc.Line(said, reward);
+					continue;
+				}
+				doc.Line(reward.label != null ? Spoken.Join(said, reward.label.displayName.Text) : said, reward);
+				doc.Text(EffectFacts.Try(() => reward.Description));
 			}
 		}
 

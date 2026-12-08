@@ -58,6 +58,8 @@
 	"maptools.place.something": "something",
 	"maptools.place.refused": "Cannot place: {reason}",
 	"maptools.place.maxReached": "Maximum {name} reached",
+	"_maptools.place.short": "The goods the settlement lacks for the next building of the kind being placed, with the amounts it needs.",
+	"maptools.place.short": "Not enough: {goods}",
 	"maptools.place.placed": "{name} placed",
 	"maptools.place.placedMany": "{count} {name} placed",
 	"maptools.place.none": "Nothing placed",

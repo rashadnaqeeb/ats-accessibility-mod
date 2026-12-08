@@ -114,7 +114,7 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var slot in preview.rewardsSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				b.StartRow();
-				b.Line(slot, () => Spoken.Join(slot.nameText.text, slot.descText.text)).WithDetails(Details.Of(() => slot.model));
+				b.Line(slot, () => Spoken.Join(new[] { slot.nameText.text, slot.label != null ? slot.label.text : null, slot.descText.text })).WithDetails(Details.Of(() => slot.model));
 				b.Button(slot.interactButton, () => ControlLabels.Of(slot.interactButton) ?? Loc.T("meta.encyclopedia"));
 				b.EndRow();
 			}

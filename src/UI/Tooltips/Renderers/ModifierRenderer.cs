@@ -190,6 +190,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 						new { category, amount = condition.amount, species, met, total = Population(affectedRaces) })
 					: Loc.T("tooltips.modifier.condition", new { category, amount = condition.amount, species }),
 					race => race.displayName.Text);
+				// The tooltip has a bar for each step on the way: the villagers with at least one, two...
+				if (live)
+					for (int step = 1; step < condition.amount; step++) {
+						int some = 0;
+						foreach (Villager villager in GameMB.VillagersService.Villagers.Values)
+							if (affectedRaces.Contains(villager.raceModel) && villager.CountFulfilledNeeds(condition.category) >= step) some++;
+						doc.Line(Loc.T("tooltips.modifier.condition_step", new { amount = step, met = some, total = Population(affectedRaces) }));
+					}
 			}
 		}
 

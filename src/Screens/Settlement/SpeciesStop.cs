@@ -1,3 +1,4 @@
+using ATSAccessibility.UI.Tooltips.Renderers;
 using System;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
@@ -103,7 +104,8 @@ namespace ATSAccessibility.Screens.Settlement {
 			// Leaving and favoured are the two states the slot marks with a picture. Live: either
 			// starting while the player is on the row is spoken.
 			node.With(new NodeAnnouncement(() => GameMB.VillagersService.GetRaceAmount(name) > 0 && GameMB.ResolveService.IsRaceLeaving(name)
-				? Loc.T("settlement.species.leaving") : null, live: true));
+				? Loc.T("settlement.species.leaving")
+				: SpeciesText.WillLeave(name) ? Loc.T("settlement.species.will_leave") : null, live: true));
 			node.With(new NodeAnnouncement(() => GameMB.ResolveService.IsFavored(name) ? Loc.T("settlement.species.favored") : null, live: true));
 			node.OnDetails = Details.Of(race);
 			return node;

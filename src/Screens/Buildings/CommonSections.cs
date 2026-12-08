@@ -89,13 +89,13 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.Button(panel.nextButton, () => Loc.T("buildings.status.next")).WithResult(Hush);
 		}
 
-		// "Specialization bonus: Farming", for the tags the panel shows as icons now. Null for none.
+		// "Specialization bonus: Farming (Proficiency)", for the tags the panel shows as icons now. Null for none.
 		private static string Specializations() {
 			var building = BuildingPanel.currentBuilding;
 			if (building == null || building.BuildingModel.tags == null) return null;
 			var names = new List<string>();
 			foreach (var tag in building.BuildingModel.tags)
-				if (tag != null && tag.ShouldBeShown() && building.IsTagActive(tag)) names.Add(tag.displayName.Text);
+				if (tag != null && tag.ShouldBeShown() && building.IsTagActive(tag)) names.Add(tag.longTooltip.Text.Replace('\n', ' '));
 			string list = Spoken.Join(names);
 			return list == null ? null : GameData.Text("GameUI_BuildingPanel_SpecializationHeader") + " " + list;
 		}

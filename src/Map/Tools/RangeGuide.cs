@@ -49,7 +49,7 @@ namespace ATSAccessibility.Map.Tools {
 				case Institution _:
 				case Decoration _:
 					return HearthConnection(building);
-				case Relic _: return Loc.T("maptools.range.no_info"); // ruins and glade events
+				case Relic relic: return UI.Tooltips.Renderers.Blast.Of(relic) ?? Loc.T("maptools.range.no_info"); // ruins and glade events
 				case ProductionBuilding _: return SupplyText(building, preview: false);
 				default: return Loc.T("maptools.range.no_info");
 			}

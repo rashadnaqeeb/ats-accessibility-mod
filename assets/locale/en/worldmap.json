@@ -66,7 +66,10 @@
 	"worldmap.embark.way": "{name}: {way}",
 
 	"_worldmap.embark.mysteries": "The forest mysteries a difficulty brings, which the game does not name before the settlement starts.",
-	"worldmap.embark.mysteries": "{positive} positive, {negative} negative",
+	"worldmap.embark.mysteries": "{positive} positive in {drizzle}, {negative} negative in {storm}",
+	"_worldmap.embark.uses_reserve": "An embark bonus that can only be paid with some of the Reserve Embarkation Points.",
+	"worldmap.embark.uses_reserve": "uses reserve points",
+	"worldmap.embark.too_dear": "not enough points",
 	"_worldmap.embark.deed": "A deed that winning on this field counts towards.",
 	"worldmap.embark.deed": "Deed: {name}",
 	"worldmap.embark.caravan": "Caravan {number}",

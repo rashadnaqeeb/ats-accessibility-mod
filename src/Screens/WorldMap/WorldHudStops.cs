@@ -103,7 +103,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				var ability = slot;
 				b.Line(slot, () => Spoken.Join(Details.NameOf(ability.model),
 						GameData.Text("WorldUI_CyclePerksHUD_ChargesLeft", ability.state.charges)))
-					.WithDetails(Details.Of(() => ability.model));
+					.WithDetails(Details.Of(() => ability.state));
 			}
 			// The game folds a long list behind this button.
 			if (hud.expandButton != null)

@@ -117,7 +117,8 @@ namespace ATSAccessibility.Screens.Settlement {
 			int target = resolve.GetTargetResolveFor(name);
 			return Spoken.Join(line,
 				target != resolve.GetRoundedResolveFor(name) ? Loc.T("settlement.readout.species.target", new { target }) : null,
-				resolve.IsRaceLeaving(name) ? Loc.T("settlement.species.leaving") : null);
+				resolve.IsRaceLeaving(name) ? Loc.T("settlement.species.leaving")
+					: SpeciesText.WillLeave(name) ? Loc.T("settlement.species.will_leave") : null);
 		}
 
 		// ---- T ----

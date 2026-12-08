@@ -80,6 +80,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 						// The tooltip colors the dangerous ones; here the danger is said.
 						doc.Line(model.IsDangerous
 							? Loc.T("tooltips.glade.event_danger", new { name = item.Text, danger = GameData.Danger(model.dangerLevel) })
+							: model.IsNegative ? Loc.T("tooltips.glade.event_danger", new { name = item.Text, danger = Loc.T("tooltips.danger.threat") })
 							: item.Text, model);
 						break;
 					}
