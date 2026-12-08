@@ -7,6 +7,7 @@ namespace ATSAccessibility.Input {
 	/// </summary>
 	internal static class CoreInput {
 		public static void Register() {
+			KeyTaps.Listen();
 			// ---- Global: always live ----
 			InputManager.Register("speech.reset", "common.bind.speech.reset", InputCategory.Global, Speech.SpeechManager.ResetToAutomatic)
 				.AddBinding(Key.F9);

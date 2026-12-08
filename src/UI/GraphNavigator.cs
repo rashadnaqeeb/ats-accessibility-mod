@@ -653,7 +653,7 @@ namespace ATSAccessibility.UI {
 
 			bool shift = kb != null && kb.shiftKey.isPressed;
 			if (_search.IsSearchActive && !shift) {
-				if (kb != null && kb.escapeKey.wasPressedThisFrame) { ClearSearch(announce: true); return; }
+				if (kb != null && KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.Escape)) { ClearSearch(announce: true); return; }
 				if (_search.ResultCount > 0 && TickResultArrows(kb)) return;
 			} else {
 				_searchHeldDir = 0;
@@ -672,7 +672,16 @@ namespace ATSAccessibility.UI {
 		// Held Up/Down step through the search results with the OS key repeat.
 		private bool TickResultArrows(UnityEngine.InputSystem.Keyboard kb) {
 			int dir = kb == null ? 0 : kb.upArrowKey.isPressed ? -1 : kb.downArrowKey.isPressed ? 1 : 0;
-			if (dir == 0) { _searchHeldDir = 0; return false; }
+			if (dir == 0) {
+				_searchHeldDir = 0;
+				// Pressed and already up again: one step.
+				if (kb == null) return false;
+				if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.UpArrow)) dir = -1;
+				else if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.DownArrow)) dir = 1;
+				else return false;
+				SearchKeyNow(); _search.NavigateResults(dir);
+				return true;
+			}
 
 			if (dir != _searchHeldDir) {
 				_searchHeldDir = dir;
@@ -695,7 +704,7 @@ namespace ATSAccessibility.UI {
 		// key, so OnInputJustPressed handles it directly.
 		private static bool FiredFromSearchKey(InputAction action, bool arrows) {
 			foreach (var b in action.Bindings) {
-				if (!(b is KeyboardBinding kb) || kb.Ctrl || kb.Alt || !kb.Held()) continue;
+				if (!(b is KeyboardBinding kb) || kb.Ctrl || kb.Alt || !(kb.Held() || kb.JustPressed())) continue;
 				if (kb.Key >= UnityEngine.InputSystem.Key.A && kb.Key <= UnityEngine.InputSystem.Key.Z) return true;
 				if (kb.Shift) continue;
 				if (kb.Key == UnityEngine.InputSystem.Key.Space || kb.Key == UnityEngine.InputSystem.Key.Escape) return true;

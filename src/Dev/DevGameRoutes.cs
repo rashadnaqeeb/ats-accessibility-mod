@@ -20,6 +20,7 @@ namespace ATSAccessibility.Dev {
 	///                    the key physically down for the whole process: the mod's bindings poll it
 	///                    and the game's own hotkeys see it, so it is the route that proves a key
 	///                    reaches the mod and does NOT reach the game. Needs no window focus.
+	///                    <c>~Tab</c> is down and up within one frame, as a screen reader posts it.
 	///   POST /loadsave   from the main menu, press the game's Play button (it continues the saved
 	///                    settlement, or opens the world map when there is none). Answers
 	///                    "[not ready] ..." until the menu can take the press, so a script can poll.
@@ -31,6 +32,7 @@ namespace ATSAccessibility.Dev {
 		private sealed class KeyJob {
 			public readonly Queue<KeyboardState> Steps = new Queue<KeyboardState>();
 			public readonly Queue<char> Chars = new Queue<char>(); // one per step; '\0' = none
+			public readonly Queue<bool> Taps = new Queue<bool>(); // one per step; true = up again in the same frame
 			public int Wait;
 			public volatile bool Cancelled;
 			public readonly ManualResetEventSlim Done = new ManualResetEventSlim(false);
@@ -90,6 +92,7 @@ namespace ATSAccessibility.Dev {
 			// A real keyboard also sends the character a key types; the type-ahead listens for it.
 			char typed = job.Chars.Dequeue();
 			if (typed != '\0') InputSystem.QueueTextEvent(keyboard, typed);
+			if (job.Taps.Dequeue()) InputSystem.QueueStateEvent(keyboard, job.Steps.Count > 0 ? job.Steps.Peek() : new KeyboardState());
 			job.Wait = 1; // each state is held for a full frame before the next
 		}
 
@@ -104,7 +107,8 @@ namespace ATSAccessibility.Dev {
 			var pressed = new StringBuilder();
 			foreach (string chord in (body ?? "").Split(new[] { ' ', '\n', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries)) {
 				var keys = new List<Key>();
-				foreach (string name in chord.Split('+')) {
+				bool tap = chord.StartsWith("~", StringComparison.Ordinal);
+				foreach (string name in chord.TrimStart('~').Split('+')) {
 					Key key;
 					switch (name.ToLowerInvariant()) {
 						case "ctrl": key = UnityEngine.InputSystem.Key.LeftCtrl; break;
@@ -120,11 +124,13 @@ namespace ATSAccessibility.Dev {
 					keys.Add(key);
 				}
 				// Modifiers go down a frame before the key, as a hand would press them.
-				if (keys.Count > 1) { job.Steps.Enqueue(new KeyboardState(keys.GetRange(0, keys.Count - 1).ToArray())); job.Chars.Enqueue('\0'); }
+				if (keys.Count > 1) { job.Steps.Enqueue(new KeyboardState(keys.GetRange(0, keys.Count - 1).ToArray())); job.Chars.Enqueue('\0'); job.Taps.Enqueue(false); }
 				job.Steps.Enqueue(new KeyboardState(keys.ToArray()));
 				job.Chars.Enqueue(CharOf(keys));
+				job.Taps.Enqueue(tap);
 				job.Steps.Enqueue(new KeyboardState());
 				job.Chars.Enqueue('\0');
+				job.Taps.Enqueue(false);
 				pressed.Append(chord).Append(' ');
 			}
 			if (job.Steps.Count == 0) return "[empty] POST key names as the body, for example: DownArrow Enter\n";

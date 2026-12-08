@@ -42,7 +42,7 @@ namespace ATSAccessibility.Events {
 			var history = GameEvents.History;
 			if (history == null || !history.Stepping || _reviewFrame == Time.frameCount || Keyboard.current == null) return;
 			foreach (var key in Keyboard.current.allKeys)
-				if (key != null && key.wasPressedThisFrame && !IsModifier(key.keyCode)) {
+				if (key != null && !IsModifier(key.keyCode) && KeyTaps.Pressed(Keyboard.current, key.keyCode)) {
 					history.EndStepping();
 					return;
 				}

@@ -430,6 +430,7 @@ namespace ATSAccessibility.Input {
 			MapAnywhere = null;
 			SuppressInput = false;
 			TypedText.Shutdown();
+			KeyTaps.Shutdown();
 		}
 	}
 }

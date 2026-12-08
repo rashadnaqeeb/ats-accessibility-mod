@@ -31,7 +31,7 @@ namespace ATSAccessibility.Input {
 
 		public override bool JustPressed() {
 			var kb = Keyboard.current;
-			return kb != null && Valid && kb[Key].wasPressedThisFrame && ModifiersMatch(kb);
+			return kb != null && Valid && KeyTaps.Pressed(kb, Key, Ctrl, Shift, Alt);
 		}
 
 		public override bool Held() {

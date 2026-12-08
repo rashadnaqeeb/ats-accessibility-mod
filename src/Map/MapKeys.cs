@@ -59,7 +59,7 @@ namespace ATSAccessibility.Map {
 		private void PassDown(InputAction modeAction) {
 			InputBinding pressed = null;
 			foreach (var b in modeAction.Bindings)
-				if (b.Held()) { pressed = b; break; }
+				if (b.Held() || b.JustPressed()) { pressed = b; break; }
 			if (pressed == null && modeAction.Bindings.Count > 0) pressed = modeAction.Bindings[0];
 			if (pressed == null) return;
 			string chord = pressed.Chord;
