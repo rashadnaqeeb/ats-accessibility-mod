@@ -127,9 +127,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (offered.sold)
 					line = Loc.T("tooltips.trader.perk_sold", new { name });
 				else if (offered.discounted)
-					// The discount as the slot writes it.
 					line = Loc.T("tooltips.trader.perk_discounted", new { name, price, currency,
-						discount = MB.TextsService.GetPercentage(0f - offered.priceRatio, showPlus: false, showMinus: true) });
+						discount = Loc.T("economy.trader.discount", new { percent = MB.TextsService.GetPercentage(0f - offered.priceRatio) }) });
 				else
 					line = Loc.T("tooltips.trader.perk", new { name, price, currency });
 				// The colour of the price.

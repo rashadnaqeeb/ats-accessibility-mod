@@ -95,7 +95,16 @@
   "economy.recipes.none": "Nic se nenašlo",
   "economy.recipes.limited": "limit {amount}",
   "economy.recipes.reserved": "rezerva {amount}",
-  "economy.recipes.graded": "{grade}, počet {count}",
+  "economy.recipes.graded": {
+    "one": "{grade}, počet {count}",
+    "few": "{grade}, počet {count}",
+    "other": "{grade}, počet {count}"
+  },
+  "economy.recipes.grade": {
+    "one": "{count} hvězda",
+    "few": "{count} hvězdy",
+    "other": "{count} hvězd"
+  },
   "economy.recipes.unlimited": "bez limitu",
   "economy.recipes.own_limit": "Vlastní limit",
   "economy.recipes.output": "Vyrábí: {goods}, za {time}",

@@ -95,7 +95,16 @@
   "economy.recipes.none": "Нічого не знайдено",
   "economy.recipes.limited": "обмеження {amount}",
   "economy.recipes.reserved": "запас {amount}",
-  "economy.recipes.graded": "{grade}: {count}",
+  "economy.recipes.graded": {
+    "one": "{grade}: {count}",
+    "few": "{grade}: {count}",
+    "many": "{grade}: {count}"
+  },
+  "economy.recipes.grade": {
+    "one": "{count} зірка",
+    "few": "{count} зірки",
+    "many": "{count} зірок"
+  },
   "economy.recipes.unlimited": "без обмеження",
   "economy.recipes.own_limit": "Власне обмеження",
   "economy.recipes.output": "Виробляє: {goods}, за {time}",

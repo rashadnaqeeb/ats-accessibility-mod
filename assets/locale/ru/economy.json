@@ -96,7 +96,16 @@
   "economy.recipes.none": "Ничего не найдено",
   "economy.recipes.limited": "лимит {amount}",
   "economy.recipes.reserved": "запас {amount}",
-  "economy.recipes.graded": "{grade}: {count}",
+  "economy.recipes.graded": {
+    "one": "{grade}: {count}",
+    "few": "{grade}: {count}",
+    "many": "{grade}: {count}"
+  },
+  "economy.recipes.grade": {
+    "one": "{count} звезда",
+    "few": "{count} звезды",
+    "many": "{count} звёзд"
+  },
   "economy.recipes.unlimited": "без лимита",
   "economy.recipes.own_limit": "Свой лимит",
   "economy.recipes.output": "Производит: {goods} за {time}",

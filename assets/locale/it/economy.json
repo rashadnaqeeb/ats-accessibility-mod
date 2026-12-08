@@ -92,7 +92,14 @@
   "economy.recipes.none": "Nessun risultato",
   "economy.recipes.limited": "limite {amount}",
   "economy.recipes.reserved": "riserva {amount}",
-  "economy.recipes.graded": "{count} con {grade}",
+  "economy.recipes.graded": {
+    "one": "{count} con {grade}",
+    "other": "{count} con {grade}"
+  },
+  "economy.recipes.grade": {
+    "one": "{count} stella",
+    "other": "{count} stelle"
+  },
   "economy.recipes.unlimited": "nessuno",
   "economy.recipes.own_limit": "Limite proprio",
   "economy.recipes.output": "Produce {goods} in {time}",

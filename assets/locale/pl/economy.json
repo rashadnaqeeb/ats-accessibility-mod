@@ -96,7 +96,16 @@
   "economy.recipes.none": "Nic nie znaleziono",
   "economy.recipes.limited": "limit {amount}",
   "economy.recipes.reserved": "rezerwa {amount}",
-  "economy.recipes.graded": "{grade}: {count}",
+  "economy.recipes.graded": {
+    "one": "{grade}: {count}",
+    "few": "{grade}: {count}",
+    "many": "{grade}: {count}"
+  },
+  "economy.recipes.grade": {
+    "one": "{count} gwiazdka",
+    "few": "{count} gwiazdki",
+    "many": "{count} gwiazdek"
+  },
   "economy.recipes.unlimited": "bez limitu",
   "economy.recipes.own_limit": "Własny limit",
   "economy.recipes.output": "Produkuje: {goods}, czas {time}",

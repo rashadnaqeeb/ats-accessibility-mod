@@ -544,7 +544,7 @@ namespace ATSAccessibility.Events {
 			GameEvents.Settlement("reputation", "progress", "events.setting.reputation", e => {
 				e.On(GameMB.ReputationService.OnReputationChanged, change => {
 					if (change.amount < 0.1f) return;
-					e.Say(Loc.T("events.reputation.gained", new { amount = change.amount.ToString("F1") }));
+					e.Say(Loc.T("events.reputation.gained", new { amount = change.amount.ToString("0.#", System.Globalization.CultureInfo.CurrentCulture) }));
 				});
 				// The game is won or lost: the result popup opens and its screen says so. What led
 				// to it in the same moment (the last reputation, a pick it unlocked) is not said

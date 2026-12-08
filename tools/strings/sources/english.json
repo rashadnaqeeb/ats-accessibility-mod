@@ -52,7 +52,6 @@
     "other": "{count} Hungry Mistworms"
   },
   "0405257c83fd0f59": "wrong ground",
-  "040d4645676f6026": "Comfort",
   "043a718774c572bd": "s",
   "043cf6fbc51565c2": "fair interest",
   "04604aa892253505": "Selected: {good}, {stored} in storage",
@@ -101,6 +100,7 @@
     "one": "{count} Fishmen Outpost",
     "other": "{count} Fishmen Outposts"
   },
+  "09292bf05c2ba130": "{category}, at least {amount}: {species}, {met} of {total} villagers",
   "0960da3b0aed63a8": "{good}, last 30 minutes",
   "098f2c4099edd732": "Citadel level {level}, upgrades {upgrades}",
   "09b8e5c18235d4ac": "Blightrot Cyst on {building}",
@@ -132,7 +132,6 @@
   "0da7bcda04856a85": "{prompt} Press the new key, or {escape} to cancel",
   "0dc2f8ac353bfb90": "New cycle",
   "0dd0a5ceb7714c92": "@GameUI_NoWorkersIconTooltip_Header No workers",
-  "0e37c2f7b2919e31": "0 (default)",
   "0e3807e347fb74c9": "{points} of {next}",
   "0e66373f45dcf3dd": "Label",
   "0ea5045a924d9a48": "Game alerts",
@@ -159,7 +158,6 @@
     "other": "{count} Forsaken Crypts"
   },
   "10ab0e5fbd9431f2": "Numpad Equals",
-  "10b0e8c7d4252690": "{name}: {count}, closest {way}",
   "10b7b5ab747a0b58": "{name} (blueprint owned)",
   "10d9042acfdf1bcf": {
     "one": "{count} Snake Nest (Large)",
@@ -268,7 +266,6 @@
   "19c648db26501e47": "Time summary, from anywhere",
   "19ce2b172f6a8c03": "Trader about to leave",
   "19d9b1931abeabcf": "Next or previous building with workers",
-  "19dea85bd08a11e6": "discount {percent}",
   "1a40f6bb97dda23a": {
     "one": "{count} Wandering Merchant - Seer",
     "other": "{count} Wandering Merchants - Seer"
@@ -325,6 +322,7 @@
     "one": "{count} Black Treasure Stag",
     "other": "{count} Black Treasure Stags"
   },
+  "200bd2048ec4f0a2": "proficient in",
   "201dec8e428745a4": {
     "one": "{count} Part",
     "other": "{count} Parts"
@@ -531,10 +529,6 @@
   "35e93eb65d07f8e8": "3x",
   "3610c0dbab4c53ae": "The mod cannot take over the keyboard in this version of the game. Most of its keys will not work. Check for a mod update.",
   "361e48d0308f20e3": "end",
-  "3673cec4a1f637ae": {
-    "one": "{minutes} min {seconds} sec ago",
-    "other": "{minutes} min {seconds} sec ago"
-  },
   "367d0987e0d97785": "Forest mysteries: {positive} positive, {negative} negative",
   "36c073a27e13a398": "{need}, resolve {impact}",
   "36c79c5944604d98": "due {season}, year {year}, {time} left",
@@ -591,7 +585,6 @@
   "3bdef712f3461f6c": "New cycle. {cycle}",
   "3c0c6ddd729a231d": "@GameUI_TraderPanel_TraderOffer Trader Offer",
   "3c1c466b2b21a70e": "Renamed to {name}",
-  "3c2075bc8bffcf7e": "5 (highest)",
   "3c39518f0ddf27ba": "Picked: {name}. Next pick: {next}",
   "3c52ab6056928f1f": {
     "one": "{count} Slickshell Broodmother (Small)",
@@ -631,6 +624,7 @@
   "3f9457d0379fbf98": "Consumption forbidden",
   "3fa1cc5d89a0f6b2": "Anywhere in a settlement",
   "3fc07705c5f3b7df": "Trader present: {name}",
+  "40208a2dad99e514": "{kind} {specialty}",
   "40e1aea0fb8ba86c": "Apostrophe",
   "40f02b41418d7e1c": {
     "one": "{count} Granary",
@@ -748,6 +742,10 @@
     "other": "{count} Wormtongue Nests (Small)"
   },
   "4850b174b713d88c": "Required",
+  "48cd641acd4e8987": {
+    "one": "{minutes} minute {seconds} seconds ago",
+    "other": "{minutes} minutes {seconds} seconds ago"
+  },
   "48d2278d84eb667b": "northeast",
   "49201126feeececa": {
     "one": "{count} Haunted Small Farm",
@@ -758,7 +756,6 @@
   "4962394136f78869": "Forest exploration is essential, and marking too many trees can slow you down. Press {mark} on a marked tree on the map to unmark it.",
   "499263a78839f23d": "delivery forced",
   "49c266baaaa70981": "Search",
-  "49c3ba355c7edab7": "Seal fragments: {amount}",
   "4a2d9e07432fc8c1": {
     "one": "{count} Pickled Goods",
     "other": "{count} Pickled Goods"
@@ -775,7 +772,6 @@
   "4b263039d93c0628": "Last 10 seconds",
   "4b8010142aae442d": "Trade routes ready to collect, {count}",
   "4ba29a51611a6702": "Open encyclopedia",
-  "4bdbd1b392be53a4": "{specialty} {kind}",
   "4c0ce284ad7677eb": "@Common_Species Species",
   "4c4a436ae04b9bac": "In the settlement",
   "4c6e8da13cb1bc2a": {
@@ -906,6 +902,7 @@
   "553ffc9f4fe1c13e": "Numpad 1",
   "55490a4bf3a8e8cb": "Up",
   "55e0742c14913a6a": "{good}: {delivered} of {required} delivered, {stored} in storage",
+  "55fb2dcb77004477": "{category}, at least {amount}: {species}",
   "56779242abf3e51d": "Section Sign",
   "568102b94d4671e5": "Long compass directions",
   "568348631eee5124": "Decision {number}",
@@ -1016,6 +1013,10 @@
     "other": "{count} Haunted Herb Gardens"
   },
   "6202f9ec455f3a50": "@GameUI_NoFuelIconTooltip_Header Low fuel",
+  "628bfc47a9ee55ae": {
+    "one": "{minutes} minute ago",
+    "other": "{minutes} minutes ago"
+  },
   "62e2b82f9ee1d2e6": "Lower or raise priority of all of this type",
   "62fa4adcc9325cb5": "Nothing entered",
   "631668721f9e3317": "Rain Engines not installed",
@@ -1140,7 +1141,6 @@
   "6f85060d0643765e": "{amount} {good}",
   "6f9a3776a898c129": "waiting for workers",
   "7002ca8c2930bd55": "All {name} set to priority {value}",
-  "700871d61e07b554": "-5 (lowest)",
   "707eab0c23ecbf6e": "Button",
   "70970d26ffa8a76f": {
     "one": "{count} star",
@@ -1217,6 +1217,7 @@
   "76a796208b71779c": "west",
   "76d81a541040e198": "not reached",
   "76f75e6129fe3013": "lost",
+  "7738de1b511fd80e": "burns for {time}",
   "774b3dff4a0e941f": "Greater Than",
   "774d536e68b64543": "Workers: {count} of {places}",
   "775497239acbb83c": "Created {name}",
@@ -1290,6 +1291,7 @@
     "other": "{count} Thunderfish Ponds (Small)"
   },
   "7df497819a18b3c1": "Other difficulties",
+  "7ea2e7cb33194656": "{population} {species}, resolve {resolve}",
   "7ec19ffb2ab1b866": "+{amount} from {source}",
   "7ee40d075e140bdc": "new offer in {time}",
   "7efd1721663b6bc8": "{name}, under construction",
@@ -1307,7 +1309,6 @@
   },
   "80f2d0366b04000c": "Comma",
   "81c3ef68524c4edf": "Numpad 9",
-  "81cd94832b0f94f3": "Delivered: {delivered} of {good}",
   "821f983459b6cfc9": "collapsed",
   "8232068497c90adb": "Sacrifice stopped: out of {good}",
   "824d422d755b9c7b": "rising",
@@ -1336,12 +1337,7 @@
   },
   "858e4ba7a29fd38b": "Pause",
   "8596086dad365186": "{count}/{max}",
-  "859bb69edc8c551e": {
-    "one": "{minutes} min ago",
-    "other": "{minutes} min ago"
-  },
   "85a567982d2125a6": "Embark status and direction to the last town",
-  "85f40c1fa3585be2": "{specialty} {kind}: {species}",
   "866e06c0e4525ceb": "Delivered {name}",
   "869c25668a204c41": "{order}, delivered",
   "86b1c5829812568c": "Glade revealed",
@@ -1361,7 +1357,6 @@
   "88159cd8e6def1ab": "Last minute",
   "882f88ad7d13ab6f": "reserve set",
   "883361d5d682a157": "Right",
-  "889969817ea39d83": "{species} {population}, resolve {resolve} of {threshold}",
   "88b04dfd984f00ab": "{name} delivered. Reward: {reward}",
   "88b203dcc83ccd7a": {
     "one": "{count} Reed",
@@ -1399,8 +1394,10 @@
   },
   "8ae8862ffc193dab": "@GameUI_Stats_DangGladesDiscovered Dangerous Glades",
   "8b0405c22241573f": "Speed 1.5x",
+  "8b29f35506ce4577": "0, default",
   "8b4654b8e308b279": "Active effects",
   "8b47045eb7b8ca42": "cancelled",
+  "8b525a0501b4ed77": "{seconds} seconds ago",
   "8b9507f57685b278": "Name: {name}",
   "8b9e3413a5a500ac": "from needs {current}, max {max}",
   "8bace123c06218bc": "{header}, possible",
@@ -1506,11 +1503,11 @@
     "one": "{count} River Kelpie",
     "other": "{count} River Kelpies"
   },
-  "96c34a0719eb565c": "Invalid",
   "976f018e79957773": "Costs {value} {currency}",
   "97a5c6dcd86cdde1": "Search cleared",
   "97b0560280ed60a5": "current",
   "98d1553d83bf185f": "Move over the map with {keys} and press {press} on a tile in range. {status} says whether the tile can be embarked on.",
+  "98fe37050f9b520c": "5, highest",
   "993f17afaf1fa379": {
     "one": "{count} Workshop",
     "other": "{count} Workshops"
@@ -1562,7 +1559,6 @@
   "9c006b70dc607901": "{count} {race}",
   "9c1302b26341d804": "Show related goods",
   "9c1b398ec53e8aed": "No Blightrot Cysts",
-  "9c643ee5a3bc7bd8": "{category} x{amount}: {species}, {met} of {total} villagers",
   "9c9060a2cd33ca55": "@MenuUI_KeyBindings_Action_SleepBuilding Activate/Deactivate Building",
   "9c92721ec67ac82c": "Slash",
   "9c9863ee483cb3ea": "{goods} to reach {percent}",
@@ -1621,7 +1617,6 @@
     "other": "{count} Porridge"
   },
   "a1d9188021783121": "Scanner plays a direction beep",
-  "a1d963c513c860da": "{species} {population}, resolve {resolve}",
   "a23bf8ffac5db16f": {
     "one": "{count} Pottery",
     "other": "{count} Pottery"
@@ -1640,10 +1635,15 @@
   "a386f00945d807c4": "Add another key",
   "a388bf8c3b0ad371": "{name}: {goods}, {way}",
   "a3b433f5b2416c00": "Cannot remove trees",
+  "a3c58e79c88b66df": {
+    "one": "{count}-star",
+    "other": "{count}-star"
+  },
   "a412b0b361bc60e5": "on. {points}",
   "a424e33d90931d1e": "Locked",
   "a43fb2aaf98c4f31": "not enough points",
   "a4cdf288061e0def": "Loaded {name}",
+  "a4ef4b8cb542cc0e": "{delivered} of {good} delivered",
   "a546e8b46ba16a37": {
     "one": "{count} Fallen Bat Miners",
     "other": "{count} Fallen Bat Miners"
@@ -1837,6 +1837,7 @@
   "b595b214b5d4865e": "2x",
   "b59629af313134d1": "toggle",
   "b5c5f2f69bd399a9": "Need {need} seal fragments, have {have}",
+  "b5ffbb187a956917": "-5, lowest",
   "b605596c21a63623": "tracked",
   "b62d69060f6a090c": {
     "one": "{count} Herb Garden",
@@ -1965,12 +1966,14 @@
   "c2aaefab7732708e": "Owned upgrades",
   "c2e2dc33ffa68a0f": "Quick summary, from anywhere",
   "c2e98b2756bdec7c": "List available keys",
+  "c33120f31d40c981": "{amount} Seal Fragments",
   "c339bf736e4a210b": "Perks",
   "c352dcada2e34880": {
     "one": "{count} Dewberry Bush (Large)",
     "other": "{count} Dewberry Bushes (Large)"
   },
   "c39b0dec96d9552c": "Claimed, nothing found",
+  "c39e211b4f716b95": "comfortable with",
   "c3ba657ec9730f39": "Cannot destroy {name}",
   "c3c83f29807d713c": "Rectangle empty. Single select",
   "c3e2d78f3ff33572": "button",
@@ -2004,7 +2007,6 @@
   "c6cf7de52182949a": "{price} each",
   "c6db78f3c7f33c74": "{count} fertile soil",
   "c71694df8e2e8f87": "{ready}, {building} under construction",
-  "c72f0bf0e20c9ba0": "{category} x{amount}: {species}",
   "c736b01b722dc836": "{hearth} ignited",
   "c73b47260b7555b8": "Read coordinates on the settlement map",
   "c75c18418ddfda51": "Automatic payment",
@@ -2132,6 +2134,10 @@
   },
   "d3de13dc2e381aaa": "Stage {number} of {count}",
   "d3f9533d4d14486d": "Charges",
+  "d49fb297e7f8831c": {
+    "one": "{count} {grade} recipe",
+    "other": "{count} {grade} recipes"
+  },
   "d4c09fbc780729a5": "{count} selected. Single select",
   "d4f4bdb0db18863f": "No building here",
   "d4fca3bf3bd6bd4d": "No nearby suppliers",
@@ -2167,6 +2173,7 @@
   "d677190e0a9990e7": "Service",
   "d6e6a045c60033e1": "Requires {amount} {fragments}",
   "d740a9d9b377e424": "Woodcutters, {count} of {places}",
+  "d76e198967432d97": "{items}, closest {way}",
   "d78be5d87dea0237": "No offers",
   "d7ad34a4879629cc": "Game events",
   "d7c3564da392adc4": "Needs {goods}",
@@ -2350,6 +2357,8 @@
     "other": "{count} Haunted Rain Mills"
   },
   "e7dbf76fc9cdd05b": "Fire {percent}%, {time} left",
+  "e82dc38e94e14cff": "{kind} {specialty}: {species}",
+  "e84b69d877307589": "{percent} discount",
   "e854129da41c0cda": {
     "one": "{count} Fallen Frog Architects",
     "other": "{count} Fallen Frog Architects"
@@ -2367,6 +2376,7 @@
     "one": "{count} Swamp Wheat Field (Small)",
     "other": "{count} Swamp Wheat Fields (Small)"
   },
+  "ea7b4022020dd296": "{population} {species}, resolve {resolve} of {threshold}",
   "eaa090416bfb2baf": "Reputation gained: {amount}",
   "eaa364b514ecf52c": "Custom {number}",
   "eaa4f43ba37ffcb1": {
@@ -2444,7 +2454,6 @@
   "f12f059791572157": "Sells for {value} {currency}",
   "f144a3e6da53871b": "Backslash",
   "f144dcc35b208233": "{index} of {count}",
-  "f173db6fca22bfcb": "burns {time}",
   "f19badb6df2335de": "Rewards: {rewards}",
   "f19ec0808a95e2ee": "Next or previous part of the screen",
   "f21ada92aa118282": "Next activation at {reputation} reputation.",
@@ -2533,7 +2542,6 @@
   "f91e547f8dc1d5ac": "Event not started",
   "f939ae3d30c69e33": "Equals",
   "f950512b7c3982cf": "Speed 3x",
-  "f95fa31f37d94745": "{count} with {grade}",
   "f95fe4815b80f8a8": "rewards: {count}",
   "f96951b656832045": "Can be attacked",
   "f98dc6b2abf96d96": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
@@ -2563,10 +2571,8 @@
     "one": "{count} Water Strider Molt (Small)",
     "other": "{count} Water Strider Molts (Small)"
   },
-  "fb907481c9eb524a": "Proficiency",
   "fbb3f78ce5fd1204": "Not enough {name}, {amount} in storage",
   "fbb779d2526e1d26": "Open what is on the tile",
-  "fc056092328149dd": "{seconds} sec ago",
   "fc33f73246f48295": "City",
   "fc426c78a4ed9aee": {
     "one": "{count} farm field",

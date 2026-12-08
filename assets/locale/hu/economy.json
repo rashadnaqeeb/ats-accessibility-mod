@@ -94,7 +94,12 @@
   "economy.recipes.none": "Nincs találat",
   "economy.recipes.limited": "korlát {amount}",
   "economy.recipes.reserved": "tartalék {amount}",
-  "economy.recipes.graded": "{grade}: {count} recept",
+  "economy.recipes.graded": {
+    "other": "{grade}: {count} recept"
+  },
+  "economy.recipes.grade": {
+    "other": "{count} csillag"
+  },
   "economy.recipes.unlimited": "korlátlan",
   "economy.recipes.own_limit": "Saját korlát",
   "economy.recipes.output": "Termel: {goods}, idő: {time}",

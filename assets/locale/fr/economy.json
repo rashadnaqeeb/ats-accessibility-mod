@@ -93,7 +93,14 @@
   "economy.recipes.none": "Aucun résultat",
   "economy.recipes.limited": "limite {amount}",
   "economy.recipes.reserved": "réserve {amount}",
-  "economy.recipes.graded": "{count} avec {grade}",
+  "economy.recipes.graded": {
+    "one": "{count} avec {grade}",
+    "other": "{count} avec {grade}"
+  },
+  "economy.recipes.grade": {
+    "one": "{count} étoile",
+    "other": "{count} étoiles"
+  },
   "economy.recipes.unlimited": "illimitée",
   "economy.recipes.own_limit": "Limite locale",
   "economy.recipes.output": "Produit {goods} en {time}",

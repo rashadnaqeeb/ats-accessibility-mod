@@ -58,8 +58,8 @@ namespace ATSAccessibility.Map.Tools {
 		/// <summary>What a building being placed or moved would reach where its ghost stands.
 		/// <paramref name="ghost"/> is the game's live placement object, off the grid, with its
 		/// field, rotation and size already where the player's cursor is.</summary>
-		public static string ForPlacement(Building ghost, bool fits) {
-			if (!fits) return Loc.T("maptools.range.invalid");
+		public static string ForPlacement(Building ghost, Verdict verdict) {
+			if (!verdict.Fits) return Loc.T("maptools.place.refused", new { reason = Footprint.Reason(verdict) });
 			switch (ghost) {
 				case Camp camp: return CampText(camp);
 				case GathererHut hut: return DepositsText(hut);
@@ -104,7 +104,7 @@ namespace ATSAccessibility.Map.Tools {
 				foreach (var resource in list) {
 					if (resource == null || !GameMB.ResourcesService.InDistance(camp, resource)) continue;
 					float distance = Nearest(camp, resource.Field, resource.Size, out var nearest);
-					groups.Add(resource.Model.displayName.Text, distance, WayTo(nearest));
+					groups.Add(null, null, resource.Model.displayName.Text, distance, WayTo(nearest));
 				}
 			}
 			return groups.Count == 0 ? Loc.T("maptools.range.no_resources") : groups.Text();
@@ -120,7 +120,7 @@ namespace ATSAccessibility.Map.Tools {
 					if (deposit == null || !deposit.IsRecipeGoodEnough(recipe)) continue;
 					if (!GameMB.DepositsService.InDistance(hut, deposit)) continue;
 					float distance = Nearest(hut, deposit.Field, deposit.Size, out var nearest);
-					groups.Add(deposit.Model.displayName.Text, distance, WayTo(nearest));
+					groups.Add("deposit", deposit.Model.Name, deposit.Model.displayName.Text, distance, WayTo(nearest));
 				}
 			}
 			return groups.Count == 0 ? Loc.T("maptools.range.no_deposits") : groups.Text();
@@ -136,7 +136,7 @@ namespace ATSAccessibility.Map.Tools {
 					if (lake == null || !lake.IsRecipeGoodEnough(recipe)) continue;
 					if (!GameMB.LakesService.InDistance(hut, lake)) continue;
 					float distance = Nearest(hut, lake.Field, lake.Size, out var nearest);
-					groups.Add(lake.Model.displayName.Text, distance, WayTo(nearest));
+					groups.Add("lake", lake.Model.Name, lake.Model.displayName.Text, distance, WayTo(nearest));
 				}
 			}
 			return groups.Count == 0 ? Loc.T("maptools.range.no_lakes") : groups.Text();
@@ -438,16 +438,18 @@ namespace ATSAccessibility.Map.Tools {
 		// Resources in range grouped by name, in the order first met: count and the closest.
 		private sealed class Groups {
 			private readonly List<string> _names = new List<string>();
+			private readonly List<(string kind, string model)> _models = new List<(string, string)>();
 			private readonly List<int> _counts = new List<int>();
 			private readonly List<float> _closest = new List<float>();
 			private readonly List<string> _ways = new List<string>();
 
 			public int Count => _names.Count;
 
-			public void Add(string name, float distance, string way) {
+			public void Add(string kind, string model, string name, float distance, string way) {
 				int at = _names.IndexOf(name);
 				if (at < 0) {
 					_names.Add(name);
+					_models.Add((kind, model));
 					_counts.Add(1);
 					_closest.Add(distance);
 					_ways.Add(way);
@@ -463,8 +465,19 @@ namespace ATSAccessibility.Map.Tools {
 			public string Text() {
 				var parts = new List<string>(_names.Count);
 				for (int i = 0; i < _names.Count; i++)
-					parts.Add(Loc.T("maptools.range.resource", new { name = _names[i], count = _counts[i], way = _ways[i] }));
+					parts.Add(Loc.T("maptools.range.resource", new { items = Items(i), way = _ways[i] }));
 				return string.Join(". ", parts);
+			}
+
+			// "3 Clay Nodes (Large)". Trees have no plural in the tables.
+			private string Items(int i) {
+				string name = _names[i];
+				int count = _counts[i];
+				var (kind, model) = _models[i];
+				if (kind != null && Localization.Plurals.Has(kind, model))
+					return Localization.Plurals.Counted(kind, model, name, count, count.ToString());
+				if (Localization.LocalizationManager.Language != "en") return Loc.T("tooltips.fact", new { label = name, value = count });
+				return count + " " + name + (count != 1 && name.EndsWith(" Tree", System.StringComparison.Ordinal) ? "s" : "");
 			}
 		}
 

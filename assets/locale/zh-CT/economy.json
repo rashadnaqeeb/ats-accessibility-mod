@@ -90,7 +90,12 @@
   "economy.recipes.none": "找不到任何項目",
   "economy.recipes.limited": "限額 {amount}",
   "economy.recipes.reserved": "儲備 {amount}",
-  "economy.recipes.graded": "{grade}配方{count}個",
+  "economy.recipes.graded": {
+    "other": "{grade}配方{count}個"
+  },
+  "economy.recipes.grade": {
+    "other": "{count}星"
+  },
   "economy.recipes.unlimited": "無限制",
   "economy.recipes.own_limit": "個別限額",
   "economy.recipes.output": "產出：{goods}，需時 {time}",

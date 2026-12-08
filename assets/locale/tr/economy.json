@@ -91,7 +91,12 @@
   "economy.recipes.none": "Sonuç yok",
   "economy.recipes.limited": "limit {amount}",
   "economy.recipes.reserved": "asgari sınır {amount}",
-  "economy.recipes.graded": "{grade}: {count}",
+  "economy.recipes.graded": {
+    "other": "{grade}: {count}"
+  },
+  "economy.recipes.grade": {
+    "other": "{count} yıldız"
+  },
   "economy.recipes.unlimited": "sınırsız",
   "economy.recipes.own_limit": "Kendi limiti",
   "economy.recipes.output": "Üretilen: {goods}, süre {time}",

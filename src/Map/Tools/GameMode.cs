@@ -86,7 +86,7 @@ namespace ATSAccessibility.Map.Tools {
 					var ghost = Ghost;
 					if (ghost == null) return false;
 					FollowPointer();
-					MapToolsRegistration.Say(RangeGuide.ForPlacement(ghost, Footprint.Check(ghost).Fits));
+					MapToolsRegistration.Say(RangeGuide.ForPlacement(ghost, Footprint.Check(ghost)));
 					return true;
 				}
 				// One building at a time.

@@ -214,6 +214,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				case ReputationEffectModel _:
 					string points = EffectFacts.Sentence(EffectFacts.Try(() => effect.Description));
 					if (!GameData.IsMissing(points)) return points;
+					if (!string.IsNullOrWhiteSpace(amount)) return GameData.Amount(amount, name);
 					break;
 				case BuildingEffectModel _ when effect.label != null:
 				case ReplaceBuildingEffectModel _ when effect.label != null:

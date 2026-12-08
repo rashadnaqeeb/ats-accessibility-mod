@@ -198,8 +198,11 @@ namespace ATSAccessibility.Screens.Economy {
 				if (grade.isVisible && slot.CountRecipesWithGrade(grade) > 0) grades.Add(grade);
 			grades.Sort((x, y) => y.level.CompareTo(x.level));
 			var parts = new List<string>();
-			foreach (var grade in grades)
-				parts.Add(Loc.T("economy.recipes.graded", new { count = slot.CountRecipesWithGrade(grade), grade = Icons.Stars(grade.level) }));
+			foreach (var grade in grades) {
+				int count = slot.CountRecipesWithGrade(grade);
+				parts.Add(Localization.Plurals.Text("economy.recipes.graded", count,
+					new { count, grade = Localization.Plurals.Text("economy.recipes.grade", grade.level, new { count = grade.level }) }));
+			}
 			return string.Join(", ", parts);
 		}
 

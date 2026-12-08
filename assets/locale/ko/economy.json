@@ -90,7 +90,12 @@
   "economy.recipes.none": "찾은 항목 없음",
   "economy.recipes.limited": "한도 {amount}",
   "economy.recipes.reserved": "최소 보유량 {amount}",
-  "economy.recipes.graded": "{grade}짜리 {count}건",
+  "economy.recipes.graded": {
+    "other": "{grade}짜리 {count}건"
+  },
+  "economy.recipes.grade": {
+    "other": "별 {count}개"
+  },
   "economy.recipes.unlimited": "무제한",
   "economy.recipes.own_limit": "개별 한도",
   "economy.recipes.output": "생산: {goods}, 시간 {time}",

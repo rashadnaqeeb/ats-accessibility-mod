@@ -94,7 +94,14 @@
   "economy.recipes.none": "Nichts gefunden",
   "economy.recipes.limited": "Limit {amount}",
   "economy.recipes.reserved": "Reserve {amount}",
-  "economy.recipes.graded": "{grade}: {count}",
+  "economy.recipes.graded": {
+    "one": "{grade}: {count}",
+    "other": "{grade}: {count}"
+  },
+  "economy.recipes.grade": {
+    "one": "{count} Stern",
+    "other": "{count} Sterne"
+  },
   "economy.recipes.unlimited": "unbegrenzt",
   "economy.recipes.own_limit": "Eigenes Limit",
   "economy.recipes.output": "Produziert {goods} in {time}",
