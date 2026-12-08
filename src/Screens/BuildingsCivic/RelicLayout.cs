@@ -333,7 +333,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		// The start button's own text. While goods are missing for an event that asks for them up
 		// front it is the bare "No materials", so the line says what cannot be started.
 		private static string StartName(RelicPanel panel) {
-			if (!panel.AreForcedGoodsBlocking()) return panel.startButtonText.text;
+			// Told by the text itself: the game writes it a moment after the goods change.
+			if (panel.startButtonText.text != GameData.Text("GameUI_NoGoodsIconTooltip_Relic_Header")) return panel.startButtonText.text;
 			var model = panel.current.model;
 			return BuildingNodes.Fact(model.overridePanelButton ? model.panelButtonText.Text : GameData.Text("GameUI_RelicPanel_ButtonText_Default"),
 				panel.startButtonText.text);
