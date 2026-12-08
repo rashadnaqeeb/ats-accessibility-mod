@@ -213,7 +213,11 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("content");
 			b.Text(waiting.nameText);
 			b.Text(waiting.descText);
-			Func<string> arrives = () => waiting.timeHeaderText.text + " " + waiting.timeText.text;
+			// In a storm the game's header says that the trader waits it out, and the time has the
+			// storm's beside it.
+			Func<string> arrives = () => waiting.timeHeaderText.text == GameData.Text("GameUI_TraderPanel_ProgressBar_Header")
+				? Loc.T("economy.trader.arrives", new { time = waiting.timeText.text })
+				: waiting.timeHeaderText.text + ", " + waiting.timeText.text;
 			if (GraphBuilderControls.Shown(waiting.timeText)) b.Line("economy:trader:arrives", arrives);
 			// Calling the trader costs Impatience (the game's tooltip says so; the button shows only
 			// the number). A refused press says the tooltip's reason; a press that went through,

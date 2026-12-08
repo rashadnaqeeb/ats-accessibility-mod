@@ -28,6 +28,7 @@
   "economy.forge.picture": "Ikon cseréje",
   "economy.forge.forged": "Kikovácsolva: {name}",
   "economy.trader.title": "Kereskedő",
+  "economy.trader.arrives": "A kereskedő érkezéséig: {time}",
   "economy.trader.leaves": "{time} múlva távozik",
   "economy.trader.perks": "Előnyök",
   "economy.trader.sold": "elkelt",

@@ -28,6 +28,7 @@
   "economy.forge.picture": "Cambia icona",
   "economy.forge.forged": "Pietra forgiata: {name}",
   "economy.trader.title": "Mercante",
+  "economy.trader.arrives": "Il mercante arriverà tra {time}",
   "economy.trader.leaves": "Parte tra {time}",
   "economy.trader.perks": "Vantaggi",
   "economy.trader.sold": "venduto",

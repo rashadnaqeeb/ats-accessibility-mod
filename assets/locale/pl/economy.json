@@ -28,6 +28,7 @@
   "economy.forge.picture": "Zmień ikonę",
   "economy.forge.forged": "Wykuto: {name}",
   "economy.trader.title": "Kupiec",
+  "economy.trader.arrives": "Kupiec przybędzie za {time}",
   "economy.trader.leaves": "Odjeżdża za {time}",
   "economy.trader.perks": "Atuty",
   "economy.trader.sold": "sprzedane",

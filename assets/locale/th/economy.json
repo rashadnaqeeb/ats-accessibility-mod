@@ -28,6 +28,7 @@
   "economy.forge.picture": "เปลี่ยนไอคอน",
   "economy.forge.forged": "สร้าง {name} แล้ว",
   "economy.trader.title": "ผู้ค้า",
+  "economy.trader.arrives": "ผู้ค้าจะมาถึงใน {time}",
   "economy.trader.leaves": "จะไปในอีก {time}",
   "economy.trader.perks": "เพิร์ก",
   "economy.trader.sold": "ขายแล้ว",

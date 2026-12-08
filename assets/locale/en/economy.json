@@ -36,6 +36,7 @@
 	"economy.forge.picture": "Change icon",
 	"economy.forge.forged": "Forged {name}",
 	"economy.trader.title": "Trader",
+	"economy.trader.arrives": "The trader will arrive in {time}",
 	"economy.trader.leaves": "Leaves in {time}",
 	"economy.trader.assault": "@GameUI_TraderPanel_AssaultButton_Tooltip Attack the trader",
 	"economy.trader.perks": "Perks",

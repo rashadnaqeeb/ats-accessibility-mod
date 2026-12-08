@@ -28,6 +28,7 @@
   "economy.forge.picture": "Changer d'icône",
   "economy.forge.forged": "Forgé : {name}",
   "economy.trader.title": "Négociant",
+  "economy.trader.arrives": "Le négociant arrivera dans {time}",
   "economy.trader.leaves": "Part dans {time}",
   "economy.trader.perks": "Atouts",
   "economy.trader.sold": "vendu",

@@ -28,6 +28,7 @@
   "economy.forge.picture": "아이콘 변경",
   "economy.forge.forged": "제련 완료: {name}",
   "economy.trader.title": "상인",
+  "economy.trader.arrives": "상인 도착까지 {time}",
   "economy.trader.leaves": "떠나기까지 {time}",
   "economy.trader.perks": "특전",
   "economy.trader.sold": "판매됨",

@@ -28,6 +28,7 @@
   "economy.forge.picture": "Сменить значок",
   "economy.forge.forged": "Создано: {name}",
   "economy.trader.title": "Торговец",
+  "economy.trader.arrives": "Торговец прибудет через {time}",
   "economy.trader.leaves": "Уйдёт через {time}",
   "economy.trader.perks": "Особенности",
   "economy.trader.sold": "продано",

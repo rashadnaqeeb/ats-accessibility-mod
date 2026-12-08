@@ -28,6 +28,7 @@
   "economy.forge.picture": "Změnit ikonku",
   "economy.forge.forged": "Vytvořen milník: {name}",
   "economy.trader.title": "Obchodník",
+  "economy.trader.arrives": "Obchodník dorazí za {time}",
   "economy.trader.leaves": "Odjede za {time}",
   "economy.trader.perks": "Perky",
   "economy.trader.sold": "prodáno",

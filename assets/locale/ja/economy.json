@@ -28,6 +28,7 @@
   "economy.forge.picture": "アイコンを変更",
   "economy.forge.forged": "{name}を鍛造",
   "economy.trader.title": "交易商人",
+  "economy.trader.arrives": "交易商人の到着まで {time}",
   "economy.trader.leaves": "出発まで {time}",
   "economy.trader.perks": "特性",
   "economy.trader.sold": "売り切れ",

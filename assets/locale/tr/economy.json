@@ -28,6 +28,7 @@
   "economy.forge.picture": "Simgeyi değiştir",
   "economy.forge.forged": "{name} oluşturuldu",
   "economy.trader.title": "Tüccar",
+  "economy.trader.arrives": "Tüccarın gelmesine {time} var",
   "economy.trader.leaves": "{time} sonra ayrılıyor",
   "economy.trader.perks": "Yardımcı beceriler",
   "economy.trader.sold": "satıldı",

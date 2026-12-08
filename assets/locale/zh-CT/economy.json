@@ -28,6 +28,7 @@
   "economy.forge.picture": "更換圖示",
   "economy.forge.forged": "已打造：{name}",
   "economy.trader.title": "商人",
+  "economy.trader.arrives": "商人將在 {time} 後到達",
   "economy.trader.leaves": "{time} 後離開",
   "economy.trader.perks": "奇物",
   "economy.trader.sold": "已售出",
