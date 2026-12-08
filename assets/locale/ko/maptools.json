@@ -166,7 +166,6 @@
   "maptools.workers.count_with": "{max}명 중 {count}명: {workers}",
   "maptools.workers.species_count": "{species} {count}명",
   "maptools.workers.automatons": "{name} {count}대",
-  "maptools.workers.specialty": "{specialty} {kind} ({species})",
   "maptools.workers.specialty_own": "{specialty} {kind}",
   "maptools.workers.efficiency": "숙련",
   "maptools.workers.comfort": "편안",

@@ -172,7 +172,6 @@
   "maptools.workers.count_with": "{count} de {max}: {workers}",
   "maptools.workers.species_count": "{count} {species}",
   "maptools.workers.automatons": "{name}: {count}",
-  "maptools.workers.specialty": "{kind}: {specialty} ({species})",
   "maptools.workers.specialty_own": "{kind}: {specialty}",
   "maptools.workers.efficiency": "Proficiência",
   "maptools.workers.comfort": "Conforto",

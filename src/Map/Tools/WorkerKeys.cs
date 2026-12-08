@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Characters;
@@ -103,8 +104,8 @@ namespace ATSAccessibility.Map.Tools {
 
 		// ---- the summary ----
 
-		/// <summary>"3/3: 2 Humans (Farming Proficiency), 1 Harpy", then the specialists who live in
-		/// the settlement and do not work here, "Farming Proficiency (Foxes)"; or why the building
+		/// <summary>"3/3: 2 Humans, Farming Proficiency, 1 Harpy", then the specialists who live in
+		/// the settlement and do not work here, "Farming Proficiency: Foxes"; or why the building
 		/// takes no workers.</summary>
 		private static string SummaryOf(Building building) {
 			string refusal = Refusal(building);
@@ -118,10 +119,12 @@ namespace ATSAccessibility.Map.Tools {
 			parts.Add(workers == null
 				? Loc.T("maptools.workers.count", new { count, max })
 				: Loc.T("maptools.workers.count_with", new { count, max, workers }));
-			// Every species has an effect as a firekeeper: at a hearth only the one at work is said.
-			if (!(production is Hearth)) parts.AddRange(Specialties(production));
 			parts.AddRange(LooseAutomatons(production));
-			return string.Join(", ", parts);
+			string here = string.Join(", ", parts);
+			// Every species has an effect as a firekeeper: at a hearth only the one at work is said.
+			if (production is Hearth) return here;
+			// A sentence each, or they would sound like the workers'.
+			return string.Join(". ", new[] { here }.Concat(Specialties(production)));
 		}
 
 		// Why the building's workers cannot be managed, or null when they can.
@@ -172,8 +175,8 @@ namespace ATSAccessibility.Map.Tools {
 
 		// For each of the building's specializations (the active, shown tags, as the game's panel
 		// lists them in BuildingModel.GetTagsIconsText), the species of the settlement that are
-		// specialists in it and have nobody in the building: "Woodworking Proficiency (Beavers,
-		// Humans)". A characteristic whose perk is a resolve effect makes the work comfortable; any
+		// specialists in it and have nobody in the building: "Woodworking Proficiency: Beavers,
+		// Humans". A characteristic whose perk is a resolve effect makes the work comfortable; any
 		// other makes it proficient.
 		private static IEnumerable<string> Specialties(ProductionBuilding building) {
 			var villagers = GameMB.VillagersService;
@@ -194,7 +197,7 @@ namespace ATSAccessibility.Map.Tools {
 					species.Add(race.pluralName.Text);
 				}
 				if (first == null) continue;
-				yield return Loc.T("maptools.workers.specialty",
+				yield return Loc.T("maptools.workers.specialists",
 					new { specialty, kind = KindOf(first), species = string.Join(", ", species) });
 			}
 		}
@@ -458,7 +461,7 @@ namespace ATSAccessibility.Map.Tools {
 						case RaceModel race:
 							string workers = Loc.T("maptools.workers.species_count", new { count, species = race.GetDisplayNameFor(count) });
 							string specialty = SpecialtyOf(race, building);
-							yield return specialty == null ? workers : Loc.T("maptools.workers.species_skilled", new { workers, specialty });
+							yield return specialty == null ? workers : workers + ", " + specialty;
 							break;
 						case AutomatonModel automaton:
 							yield return Loc.T("maptools.workers.automatons",

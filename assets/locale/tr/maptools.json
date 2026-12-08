@@ -165,7 +165,6 @@
   "maptools.workers.count_with": "{count} işçi, {max} yer: {workers}",
   "maptools.workers.species_count": "{species} {count}",
   "maptools.workers.automatons": "{name} {count}",
-  "maptools.workers.specialty": "{specialty}, {kind}: {species}",
   "maptools.workers.specialty_own": "{specialty}, {kind}",
   "maptools.workers.efficiency": "Ustalık",
   "maptools.workers.comfort": "Konfor",

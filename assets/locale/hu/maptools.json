@@ -164,7 +164,6 @@
   "maptools.workers.count_with": "{count} per {max}: {workers}",
   "maptools.workers.species_count": "{species} {count}",
   "maptools.workers.automatons": "{name} {count}",
-  "maptools.workers.specialty": "{specialty} {kind} ({species})",
   "maptools.workers.specialty_own": "{specialty} {kind}",
   "maptools.workers.efficiency": "jártasság",
   "maptools.workers.comfort": "kényelem",

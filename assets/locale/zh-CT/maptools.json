@@ -165,7 +165,6 @@
   "maptools.workers.count_with": "工人 {count}，上限 {max}：{workers}",
   "maptools.workers.species_count": "{count}名{species}",
   "maptools.workers.automatons": "{count}台{name}",
-  "maptools.workers.specialty": "{specialty}，{kind}：{species}",
   "maptools.workers.specialty_own": "{specialty}，{kind}",
   "maptools.workers.efficiency": "專精",
   "maptools.workers.comfort": "舒適",

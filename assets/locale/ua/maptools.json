@@ -180,7 +180,6 @@
   "maptools.workers.count_with": "{count} з {max}: {workers}",
   "maptools.workers.species_count": "{species} {count}",
   "maptools.workers.automatons": "{name} {count}",
-  "maptools.workers.specialty": "{specialty} ({kind}): {species}",
   "maptools.workers.specialty_own": "{specialty} ({kind})",
   "maptools.workers.efficiency": "майстерність",
   "maptools.workers.comfort": "зручність",
