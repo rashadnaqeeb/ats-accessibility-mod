@@ -44,6 +44,11 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		protected override void Build(GraphBuilder b, BuildingPanel panel) => BuildingSections.Build(b, panel);
 
-		// Escape: the panel has no close button; the base sends it the game's own Back().
+		// Escape: the panel has no close button; the base sends it the game's own Back(). The game
+		// plays the panel's closing sound only for a right click, so Escape plays it here.
+		protected override void Close(BuildingPanel panel) {
+			base.Close(panel);
+			if (!IsShown(panel)) panel.PlayHideSound();
+		}
 	}
 }
