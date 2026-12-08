@@ -153,6 +153,8 @@
 	"common.settings.announcement.selected": "Selected",
 	"common.settings.announcement.enabled": "Enabled",
 	"common.settings.announcement.tooltip": "Description",
+	"_common.settings.announcement.hint": "The game's explanation of a section, spoken when the player enters it.",
+	"common.settings.announcement.hint": "Hint text",
 	"common.settings.announcement.position": "Position",
 	"common.mainmenu.title": "Main menu",
 	"common.mainmenu.news": "@MenuUI_News_Header News",

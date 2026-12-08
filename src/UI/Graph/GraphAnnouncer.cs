@@ -56,6 +56,14 @@ namespace ATSAccessibility.UI.Graph
                     }
                     parts.Add(text);
                 }
+                // What the entered levels are about comes last, after the control.
+                for (int j = i; j < toPath.Count; j++)
+                    foreach (var part in EffectiveAnnouncements(toPath[j]))
+                        if (part.Kind == AnnouncementKinds.Hint)
+                        {
+                            var hint = PartText(part);
+                            if (!string.IsNullOrEmpty(hint)) parts.Add(hint);
+                        }
             }
 
             if (parts.Count == 0) return null;
@@ -164,7 +172,8 @@ namespace ATSAccessibility.UI.Graph
             var sb = new StringBuilder();
             for (int i = 0; i < anns.Count; i++)
             {
-                if (withoutKind != null && anns[i] != null && anns[i].Kind == withoutKind) continue;
+                if (anns[i].Kind == AnnouncementKinds.Hint) continue; // Compose puts it last
+                if (withoutKind != null && anns[i].Kind == withoutKind) continue;
                 string t = PartText(anns[i]);
                 if (string.IsNullOrEmpty(t)) continue;
                 if (sb.Length > 0) sb.Append(", ");

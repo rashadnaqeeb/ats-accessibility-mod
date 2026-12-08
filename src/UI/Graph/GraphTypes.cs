@@ -27,6 +27,10 @@ namespace ATSAccessibility.UI.Graph
         public const string Enabled = "enabled";
         public const string Tooltip = "tooltip";
         public const string Position = "position";
+
+        /// <summary>What a section is about, in the game's words. Only on a context
+        /// (<see cref="GraphBuilder.PushContext"/>): spoken last when focus enters it.</summary>
+        public const string Hint = "hint";
     }
 
     /// <summary>

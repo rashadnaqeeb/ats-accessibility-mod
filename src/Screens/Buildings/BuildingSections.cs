@@ -127,6 +127,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			public int Order;
 			public string NameKey;
 			public Component Part;
+			public string HintKey;
 			public Action<GraphBuilder> Build;
 		}
 
@@ -141,8 +142,9 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// Pass as <paramref name="part"/> the game's sub-panel the section reads, when it has
 		/// one: most carry a header text of the game's own ("Produced Goods", "Fuel Reserves"),
 		/// already in the player's language, and that is then the spoken name instead of
-		/// <paramref name="nameKey"/>.</summary>
-		public SectionList Add(string key, int order, string nameKey, Action<GraphBuilder> build, Component part = null) {
+		/// <paramref name="nameKey"/>. <paramref name="hintKey"/> is a text of the game's that explains
+		/// the section, spoken after the control focus lands on.</summary>
+		public SectionList Add(string key, int order, string nameKey, Action<GraphBuilder> build, Component part = null, string hintKey = null) {
 			if (string.IsNullOrEmpty(key)) throw new ArgumentException("a section needs a key", nameof(key));
 			if (build == null) throw new ArgumentNullException(nameof(build));
 			var section = Find(key);
@@ -150,6 +152,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			section.Order = order;
 			section.NameKey = nameKey;
 			section.Part = part;
+			section.HintKey = hintKey;
 			section.Build = build;
 			return this;
 		}
@@ -193,7 +196,8 @@ namespace ATSAccessibility.Screens.Buildings {
 				b.BeginStop(BuildingSections.StopKey(section.Key));
 				string name = HeaderOf(section.Part) ?? (section.NameKey != null ? Loc.T(section.NameKey) : null);
 				bool named = !string.IsNullOrWhiteSpace(name);
-				if (named) b.PushContext(name, null, positions: false);
+				string hint = section.HintKey;
+				if (named) b.PushContext(name, null, positions: false, hint: hint != null ? () => UI.Tooltips.GameData.Text(hint) : (Func<string>)null);
 				try {
 					section.Build(b);
 				} catch (Exception e) {

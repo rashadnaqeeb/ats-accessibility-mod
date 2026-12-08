@@ -28,6 +28,11 @@ namespace ATSAccessibility.UI.Announcements {
 	}
 
 	[ShowInGlobalSettings]
+	public sealed class HintAnnouncement: Announcement {
+		public override string Key => "hint";
+	}
+
+	[ShowInGlobalSettings]
 	public sealed class PositionAnnouncement: Announcement {
 		public override string Key => "position";
 	}

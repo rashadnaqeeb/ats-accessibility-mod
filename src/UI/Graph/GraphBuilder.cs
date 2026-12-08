@@ -118,11 +118,13 @@ namespace ATSAccessibility.UI.Graph
         /// "list") onto nodes added from here — pure structure: never navigable, announced when focus
         /// enters from outside. The role word is a role-kind part, so the player's role setting
         /// governs it like any control's. Close with <see cref="PopContext"/>.</summary>
-        public GraphBuilder PushContext(string label, string role = null, bool positions = true)
+        /// <param name="hint">What the level is about: spoken after the control focus lands on.</param>
+        public GraphBuilder PushContext(string label, string role = null, bool positions = true, Func<string> hint = null)
         {
             var parent = CurrentParent;
             var anns = new List<NodeAnnouncement> { new NodeAnnouncement(() => label, kind: AnnouncementKinds.Label) };
             if (!string.IsNullOrEmpty(role)) anns.Add(new NodeAnnouncement(() => role, kind: AnnouncementKinds.Role));
+            if (hint != null) anns.Add(new NodeAnnouncement(hint, kind: AnnouncementKinds.Hint));
             var node = new GraphNode
             {
                 // Stable synthetic identity so cross-render chain diffs match up — SCOPED BY THE STOP:

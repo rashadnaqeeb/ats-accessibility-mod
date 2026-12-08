@@ -48,6 +48,18 @@ namespace ATSAccessibility.Tests {
 			}
 		}
 
+		[Fact]
+		public void HintComesAfterTheControlAndOnlyOnEntering() {
+			var b = new GraphBuilder();
+			b.PushContext("Threats", hint: () => "These will trigger");
+			b.AddItem(Id("a"), ButtonVt("Mitosis"));
+			b.AddItem(Id("b"), ButtonVt("Decay"));
+			b.PopContext();
+			var render = b.Build();
+			Assert.Equal("Threats, Mitosis, button, These will trigger", GraphAnnouncer.ComposeFull(render.Nodes[Id("a")]));
+			Assert.Equal("Decay, button", GraphAnnouncer.Compose(render.Nodes[Id("a")], render.Nodes[Id("b")]));
+		}
+
 		private static GraphNode NodeWith(System.Action<int, bool> adjust, int column) => new GraphNode {
 			Id = Id("n"),
 			Vtable = new NodeVtable {
