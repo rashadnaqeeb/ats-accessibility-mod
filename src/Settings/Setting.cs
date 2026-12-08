@@ -41,6 +41,10 @@ namespace ATSAccessibility.Settings
         /// can opt out so reorganizing the menu doesn't move saved keys.</summary>
         public virtual bool IncludeInPath => true;
 
+        /// <summary>The string key of a line that says what the setting does, spoken with it as its
+        /// description. Null for a setting whose name says enough.</summary>
+        public string DescriptionKey { get; set; }
+
         /// <summary>Order among its siblings in the settings menu: lower comes first, equal ones keep
         /// the order they were added in.</summary>
         public int SortPriority { get; set; }

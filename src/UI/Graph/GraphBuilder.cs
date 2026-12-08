@@ -112,6 +112,9 @@ namespace ATSAccessibility.UI.Graph
         public bool ForSearch;
         private readonly HashSet<ControlId> _searchOpen = new HashSet<ControlId>();
 
+        /// <summary>Build every group open, to see what is on a level of submenus.</summary>
+        public bool OpenAll;
+
         // ---- the parent stack: contexts + groups ----
 
         /// <summary>Push one NON-FOCUSABLE level of presentation hierarchy ("Difficulty settings",
@@ -167,7 +170,7 @@ namespace ATSAccessibility.UI.Graph
             GraphNode header = Suppressed ? null : MakeNode(id, vtable);
             var key = header?.Id ?? id;
             if (ForSearch && vtable.SearchInside) _searchOpen.Add(key);
-            bool isExpanded = _searchOpen.Contains(key) || (expanded ?? (_expansion != null ? _expansion.Contains(key) : defaultExpanded));
+            bool isExpanded = OpenAll || _searchOpen.Contains(key) || (expanded ?? (_expansion != null ? _expansion.Contains(key) : defaultExpanded));
 
             if (header != null)
             {
@@ -193,7 +196,7 @@ namespace ATSAccessibility.UI.Graph
         /// even BUILDING a collapsed group's children (a lazy hierarchy whose child VMs materialize on
         /// first access). Groups with an explicit expanded: argument manage their own state instead.</summary>
         public bool IsExpanded(ControlId id) 
-            => id != null && (_searchOpen.Contains(id) || (_expansion != null && _expansion.Contains(id)));
+            => id != null && (OpenAll || _searchOpen.Contains(id) || (_expansion != null && _expansion.Contains(id)));
 
         /// <summary>Expand a group as if the player had, for a screen that starts inside one. Call it
         /// before the group is declared, and only once: the player may close it again.</summary>

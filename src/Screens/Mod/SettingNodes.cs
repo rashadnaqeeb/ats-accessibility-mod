@@ -25,6 +25,7 @@ namespace ATSAccessibility.Screens.Mod {
 			string id = prefix + setting.Key;
 			if (!(setting is CategorySetting category)) {
 				var leaf = Leaf(setting, () => setting.Label);
+				if (leaf != null && setting.DescriptionKey != null) leaf.Announcements = leaf.Announcements.Append(GraphNodes.TooltipPart(() => Loc.T(setting.DescriptionKey))).ToList();
 				if (leaf != null) b.AddItem(ControlId.Structural(id), leaf);
 				return;
 			}

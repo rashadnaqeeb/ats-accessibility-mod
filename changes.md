@@ -9,6 +9,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - F2 describes what things look like: buildings, villagers, goods, traders, world events and more, in menus and on the maps. Alt+F2 does it for the scanner. These descriptions are in English only for now.
 - In a settlement, Tab from the map reaches the build menu, pending rewards, stats, species, goods and windows. This replaces F1, F2 and F3.
 - On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
+- Treeviews suck mode, in the settings under General, turns groups that open and close into submenus you move in and out of.
 - Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
 - While placing a building, each tile says what is in the way, if anything is.
 - Roads and farm fields can be laid in a line or area, by marking two points.

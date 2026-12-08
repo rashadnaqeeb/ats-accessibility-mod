@@ -30,7 +30,7 @@ namespace ATSAccessibility.UI.Graph
     /// remembered positions), tree operations over expandable groups, and the per-node activate,
     /// secondary, details and adjust behaviors.
     /// </summary>
-    public sealed class KeyGraph
+    public sealed partial class KeyGraph
     {
         private readonly Func<GraphRender> _renderCallback;
         private readonly GraphState _state;

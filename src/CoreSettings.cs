@@ -20,6 +20,14 @@ namespace ATSAccessibility {
 			GraphAnnouncer.PositionText = (index, count) => Loc.T("common.nav.position", new { index, count });
 		}
 
+		/// <summary>The player's choice of submenus in place of treeviews.</summary>
+		public static void RegisterSubmenus(CategorySetting general) {
+			const string key = "common.settings.submenus";
+			var setting = new BoolSetting("submenus", key, false, key) { DescriptionKey = "common.settings.submenus.description" };
+			setting.Changed += on => GraphAnnouncer.SubmenuText = on ? () => Loc.T("common.role.submenu") : (Func<string>)null;
+			general.Add(setting);
+		}
+
 		/// <summary>The key bindings tree: settings path <c>bindings.&lt;category&gt;.&lt;action key&gt;</c>.
 		/// Call after every area has registered its input.</summary>
 		public static void RegisterBindings() {
@@ -41,6 +49,7 @@ namespace ATSAccessibility {
 			GraphAnnouncer.PartFilter = null;
 			GraphAnnouncer.ExpandedStateText = null;
 			GraphAnnouncer.PositionText = null;
+			GraphAnnouncer.SubmenuText = null;
 		}
 	}
 }

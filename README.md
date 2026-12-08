@@ -396,7 +396,18 @@ Ctrl+M opens the mod menu from anywhere. Settings are saved at once, in `BepInEx
 - Game events: a switch for each event.
 - Map: coordinates with every tile, and compass directions in full words.
 - Scanner: move the cursor along, coordinates, one compass direction, a direction beep, and your own categories.
-- General: the check for updates when the game starts.
+- General: Treeviews suck mode (see below), and the check for updates when the game starts.
+
+### Treeviews suck mode
+
+For players who prefer nested menus to groups that open and close. It is off until you turn it on in the settings, under General. It changes every list with groups, such as the build menu, goods and the encyclopedia.
+
+- Right, or Enter on a line that does nothing else: go into the submenu.
+- Left: go back to the line you came in by. On a line where Left changes a number, move to another line first.
+- Up and Down: move on your level, from one submenu straight into the next, and round from the last line to the first.
+- Ctrl+Up and Ctrl+Down: the first line of the previous and next submenu.
+- Home and End: the first and last line of the submenu you are in.
+- Typing finds a line at any level.
 
 Key Bindings lists every key. Enter sets a new one, Backspace adds another, clears it or resets it.
 

@@ -97,7 +97,7 @@ namespace ATSAccessibility.UI {
 				_pendingStop = null;
 				_live.Rebaseline();
 			}
-			_graph = screen != null ? new KeyGraph(() => BuildRender(screen), _state) : null;
+			_graph = screen != null ? new KeyGraph(() => BuildRender(screen), _state) { RenderAll = () => BuildRender(screen, openAll: true) } : null;
 			// A screen whose focus is remembered (focus coming back to it from a popup or a child
 			// screen) must have its focused node at once: the next key reads it, and HasFocus is
 			// asked before the next idle render is due. So render now, and let the next EnsureFocus
@@ -206,8 +206,11 @@ namespace ATSAccessibility.UI {
 		private float _failingSince = -1f;
 		private bool BuildFailing => _failingSince >= 0f;
 
-		private GraphRender BuildRender(Screens.Screen screen, bool forSearch = false) {
-			var b = new GraphBuilder(_state.Expanded) { ForSearch = forSearch }; // groups consult the persistent expansion set
+		// Whether groups are submenus and not a tree (the player's setting).
+		private static bool Submenus => GraphAnnouncer.SubmenuText != null;
+
+		private GraphRender BuildRender(Screens.Screen screen, bool forSearch = false, bool openAll = false) {
+			var b = new GraphBuilder(_state.Expanded) { ForSearch = forSearch, OpenAll = openAll }; // groups consult the persistent expansion set
 			try {
 				screen.Build(b);
 				var render = b.Build();
@@ -409,6 +412,9 @@ namespace ATSAccessibility.UI {
 				case "ui.end": return JumpEdge(first: false);
 				// Region jumps consume only when the focused node is IN a region (a table); elsewhere
 				// Ctrl+arrows fall through to the screen's other categories.
+				// Inside a submenu they go from submenu to submenu.
+				case "ui.regionPrev" when InSubmenu: return StepSubmenu(-1);
+				case "ui.regionNext" when InSubmenu: return StepSubmenu(1);
 				case "ui.regionPrev": return _graph?.CurrentNode?.RegionKey != null && RegionJump(-1);
 				case "ui.regionNext": return _graph?.CurrentNode?.RegionKey != null && RegionJump(1);
 				case "ui.activate":
@@ -416,6 +422,10 @@ namespace ATSAccessibility.UI {
 					// has no activation of its own, Enter expands or collapses it.
 					if (_graph?.CurrentNode == null) return false;
 					if (!VtableActivate()) {
+						if (Submenus && _graph.CurrentNode.Expandable) {
+							Side(_graph.EnterSubmenu());
+							return true;
+						}
 						switch (_graph.ToggleExpanded().Kind) {
 							case KeyGraph.TreeMove.Expanded:
 							case KeyGraph.TreeMove.Collapsed:
@@ -491,6 +501,13 @@ namespace ATSAccessibility.UI {
 				if (VtableAdjust(dir == NavDirection.Right ? 1 : -1, large)) return true;
 			}
 
+			bool submenus = Submenus && _graph.HasSubmenus();
+			if (submenus && (dir == NavDirection.Up || dir == NavDirection.Down)) {
+				var step = _graph.StepOnLevel(dir == NavDirection.Down ? 1 : -1);
+				if (step.Moved) AnnounceMove(step);
+				return true;
+			}
+
 			// Edge-wired movement first (rows/grids/flattened tree rows all ride edges).
 			var move = _graph.Move(ToDir(dir));
 			if (move.Moved) { AnnounceMove(move); return true; }
@@ -498,27 +515,43 @@ namespace ATSAccessibility.UI {
 			// At an edge. Left/Right get tree semantics: expand/collapse a group, descend into an
 			// expanded one, ascend from a child — generic engine operations over Parent/Expandable.
 			if (dir == NavDirection.Left || dir == NavDirection.Right) {
-				var tr = dir == NavDirection.Right ? _graph.TreeRight() : _graph.TreeLeft();
-				switch (tr.Kind) {
-					case KeyGraph.TreeMove.Expanded:
-					case KeyGraph.TreeMove.Collapsed:
-						SpeakFocusedState();
-						return true;
-					case KeyGraph.TreeMove.EmptyGroup:
-						Speak(Loc.T("common.nav.no_details"), interrupt: true);
-						return true;
-					case KeyGraph.TreeMove.Descended:
-					case KeyGraph.TreeMove.Ascended:
-						AnnounceMove(tr.Move);
-						return true;
-					case KeyGraph.TreeMove.Leaf:
-						return true; // inside a tree; nothing that way — consume
-				}
+				bool right = dir == NavDirection.Right;
+				if (Side(submenus ? right ? _graph.EnterSubmenu() : _graph.LeaveSubmenu()
+					: right ? _graph.TreeRight() : _graph.TreeLeft())) return true;
 			}
 
 			// Nothing moved: consume edges inside trees; bubble from plain lists so an unfocused
 			// screen's arrows fall through to the map.
 			return KeyGraph.InTree(focusNode);
+		}
+
+		// Say what a step into or out of a group did. False when it did not apply here.
+		private bool Side(KeyGraph.TreeResult tr) {
+			switch (tr.Kind) {
+				case KeyGraph.TreeMove.Expanded:
+				case KeyGraph.TreeMove.Collapsed:
+					SpeakFocusedState();
+					return true;
+				case KeyGraph.TreeMove.EmptyGroup:
+					Speak(Loc.T("common.nav.no_details"), interrupt: true);
+					return true;
+				case KeyGraph.TreeMove.Descended:
+				case KeyGraph.TreeMove.Ascended:
+					AnnounceMove(tr.Move);
+					return true;
+				case KeyGraph.TreeMove.Leaf:
+					return true; // inside a tree; nothing that way — consume
+				default:
+					return false;
+			}
+		}
+
+		private bool InSubmenu => Submenus && KeyGraph.SubmenuOf(_graph?.CurrentNode) != null;
+
+		private bool StepSubmenu(int dir) {
+			var step = _graph.StepSubmenu(dir);
+			if (step.Moved) AnnounceMove(step);
+			return true;
 		}
 
 		// Speak the focused group's post-toggle state (its full readout includes expanded/collapsed) and
@@ -586,6 +619,12 @@ namespace ATSAccessibility.UI {
 		private bool JumpEdge(bool first) {
 			var focusNode = _graph?.CurrentNode;
 			if (focusNode == null) return false;
+
+			if (Submenus && _graph.HasSubmenus()) {
+				var edge = _graph.MoveToSubmenuEdge(first);
+				if (edge.Moved) AnnounceMove(edge);
+				return true;
+			}
 
 			// In a tree: first/last sibling at the current depth.
 			if (KeyGraph.InTree(focusNode)) {
@@ -839,6 +878,11 @@ namespace ATSAccessibility.UI {
 			var node = _graph?.CurrentNode;
 			if (node == null || _graph.Current == null) return;
 			var render = _graph.Current;
+			if (Submenus && _graph.HasSubmenus()) {
+				foreach (var n in _graph.EveryLevel(node.StopKey))
+					if (!n.Vtable.ExcludeFromSearch && n.Vtable.Column <= 0) _searchNodes.Add(n);
+				return;
+			}
 			foreach (var n in render.Order)
 				if (Equals(n.StopKey, node.StopKey) && n.Vtable.SearchInside && !n.Expanded) {
 					render = BuildRender(Screen, forSearch: true) ?? render;
@@ -855,14 +899,18 @@ namespace ATSAccessibility.UI {
 
 		private void SearchFocusNodeResult(int index) {
 			if (index < 0 || index >= _searchNodes.Count) return;
-			OpenFor(_searchNodes[index]);
-			if (!_graph.FocusAtColumn(_searchNodes[index].Id, _searchColumn)) return;
+			if (Submenus) {
+				if (!_graph.FocusInSubmenu(_searchNodes[index], _searchColumn)) return;
+			} else {
+				OpenFor(_searchNodes[index]);
+				if (!_graph.FocusAtColumn(_searchNodes[index].Id, _searchColumn)) return;
+			}
 			var node = _graph.CurrentNode;
 			Controls.FocusShow.Moved(FocusedControl);
 			// The group a result is in opens without a word: the player asked for the thing inside it.
 			var from = _lastSpokenNode;
 			for (var level = node.Parent; level != null; level = level.Parent)
-				if (level.Vtable.SearchInside) {
+				if (level.Vtable.SearchInside || (Submenus && level.Expandable)) {
 					from = level;
 					break;
 				}
