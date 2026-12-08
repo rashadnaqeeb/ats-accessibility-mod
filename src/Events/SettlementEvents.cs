@@ -484,9 +484,9 @@ namespace ATSAccessibility.Events {
 				}));
 			});
 
-			// Off by default: cysts come one by one all through a storm. The game's own blight
-			// alert says when they have become a danger. Cysts an effect spawns come with news of
-			// the game's own, in the same frame: then the news is the line.
+			// The game's own blight alert comes only once the cysts are enough to corrupt the hearth.
+			// Cysts an effect spawns come with news of the game's own, in the same frame: then the
+			// news is the line.
 			GameEvents.Settlement("blight_cyst", "threats", "events.setting.blight_cyst", e =>
 				e.On(GameMB.GameBlackboardService.OnBlightCystSpawned, cyst => {
 					var building = cyst.GetComponentInParent<Building>();
@@ -499,7 +499,7 @@ namespace ATSAccessibility.Events {
 						if (GameFeeds.NewsEnabled && GameFeeds.LastNewsFrame == frame) return;
 						e.Say(text, place);
 					});
-				}), on: false);
+				}));
 		}
 
 		private static bool AltarPickWaiting()
