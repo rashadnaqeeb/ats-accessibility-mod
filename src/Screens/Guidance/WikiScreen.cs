@@ -45,6 +45,15 @@ namespace ATSAccessibility.Screens.Guidance {
 			if (_toFill.Count > 0) Fill(_toFill.Dequeue());
 		}
 
+		// In the article, a line that names nothing with a look is about the article's own thing.
+		public override IEnumerable<object> LookThings {
+			get {
+				if (InArticle) yield return _shown;
+			}
+		}
+
+		private static bool InArticle => Equals((Navigation.Active as GraphNavigator)?.FocusedStop, "article");
+
 		public override object InitialFocusStop => View != null && OnArticle(View) ? "article" : "tree";
 
 		// Whether the encyclopedia was opened on an article, and not just at its first page.
@@ -87,7 +96,7 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		// Enter on an entry led into the article: Escape leads out of it.
 		protected override void Close(WikiPopup popup) {
-			if (Equals((Navigation.Active as GraphNavigator)?.FocusedStop, "article")) {
+			if (InArticle) {
 				Tts.Stop(); // the entry answers the key
 				Navigation.FocusStop("tree");
 			} else base.Close(popup);
@@ -119,6 +128,7 @@ namespace ATSAccessibility.Screens.Guidance {
 			// A locked entry has no article; the game explains some locks in a tooltip on the slot.
 			if (!unlocked) return node.WithText(() => slot.textMesh.text, () => slot.tooltiTrigger.enabled ? slot.GetTooltipDesc() : null);
 			node.OnDetails = () => Details.OpenPage(Article(slot));
+			node.Look = () => Thing(slot);
 			return node;
 		}
 
