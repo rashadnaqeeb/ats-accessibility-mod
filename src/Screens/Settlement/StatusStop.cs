@@ -176,13 +176,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		/// are read when asked for and never as a live value.</summary>
 		internal static string Duration(float seconds) {
 			int total = Mathf.Max(0, Mathf.CeilToInt(seconds));
-			int minutes = total / 60;
-			int rest = total % 60;
-			string minutesPart = Localization.Plurals.Text("settlement.time.minutes", minutes, new { count = minutes });
-			string secondsPart = Localization.Plurals.Text("settlement.time.seconds", rest, new { count = rest });
-			if (minutes == 0) return secondsPart;
-			if (rest == 0) return minutesPart;
-			return Loc.T("settlement.time.both", new { minutes = minutesPart, seconds = secondsPart });
+			return Localization.Durations.Words(0, total / 60, total % 60);
 		}
 
 		// ---- the smaller gauges ----

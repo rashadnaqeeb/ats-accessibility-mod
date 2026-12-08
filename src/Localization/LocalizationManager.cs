@@ -46,6 +46,10 @@ namespace ATSAccessibility.Localization {
 			new Dictionary<string, Dictionary<string, string>>();
 
 		private static string _language = Fallback;
+
+		/// <summary>The language the mod speaks now, as its folder name.</summary>
+		public static string Language => _language;
+
 		private static string _gameCode;
 
 #if DEBUG

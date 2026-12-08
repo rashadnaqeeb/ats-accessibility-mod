@@ -212,6 +212,7 @@ namespace ATSAccessibility.Speech {
 			if (string.IsNullOrEmpty(text)) return false;
 			text = TextUtil.StripRichText(text);
 			if (string.IsNullOrEmpty(text)) return false;
+			text = Localization.SpokenTimers.Rewrite(text, Localization.LocalizationManager.Language, Localization.Durations.Words);
 #if DEBUG
 			Dev.DevServer.Instance.TapSpeech(text);
 			LastRoute = DescribeRoute(config, interrupt);

@@ -13,6 +13,10 @@
     "other": "{count} Flax Fields (Large)"
   },
   "0106bc7acaa04a45": "Reset cursor to the Smoldering City",
+  "013c2ceaa9a73828": {
+    "one": "{count} hour",
+    "other": "{count} hours"
+  },
   "017bf74aab3bcb4b": "Raise priority of all of this kind",
   "01979d66db44b750": "Custom scanner categories, {map}",
   "019de79c76a9f25f": {
@@ -1148,6 +1152,7 @@
   "83b12c2216efb4fd": "Clear",
   "8412c07002430421": "Danger",
   "8420244115e30897": "Ore and Geysers",
+  "84aac93daa650ab9": "{hours} {rest}",
   "84c9c06f14654fae": {
     "one": "{count} Weaver",
     "other": "{count} Weavers"
