@@ -49,8 +49,7 @@ namespace ATSAccessibility.Map {
 			Announce();
 		}
 
-		/// <summary>K: where the cursor is. With coordinate reading on, the hex's coordinates;
-		/// otherwise the way from here to the capital ("3se, 1n"), or "here" on the capital.</summary>
+		/// <summary>K: the hex's coordinates from the capital.</summary>
 		public void AnnouncePosition() {
 			if (!HexMap.Loaded) return;
 			Speak(HexGeometry.Coordinates(Position));
