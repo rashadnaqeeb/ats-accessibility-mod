@@ -18,6 +18,7 @@
 	"events.setting.villager_lost": "Villager lost",
 	"events.setting.villagers_arrived": "Villagers arrived",
 	"events.setting.order_available": "Order available",
+	"events.setting.order_ready": "Order ready to deliver",
 	"events.setting.order_completed": "Order completed",
 	"events.setting.order_failed": "Order failed",
 	"events.setting.trader_arrived": "@MenuUI_Options_Alerts_TraderArrived Trader Arrived",
@@ -62,6 +63,7 @@
 
 	"events.year": "Year {year}",
 	"events.villagers.arrived": "Arrived: {list}",
+	"events.order.ready": "Order ready to deliver",
 	"events.order.completed": "Order completed",
 	"events.order.failed": "Order failed",
 	"_events.trader.leaving": "A warning shortly before. {time} is minutes and seconds, like 00:30.",

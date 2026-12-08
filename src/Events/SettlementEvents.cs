@@ -25,7 +25,7 @@ namespace ATSAccessibility.Events {
 	/// say that a pick has become available.</item>
 	/// <item>A building destroyed by an event, roads flooded, goods granted: the game publishes
 	/// news for those, in its own words (see <see cref="GameFeeds"/>).</item>
-	/// <item>Goods running low, low fire, no resources in range, orders ready: the game's alerts
+	/// <item>Goods running low, low fire, no resources in range: the game's alerts
 	/// (see <see cref="GameFeeds"/>).</item>
 	/// </list>
 	/// </summary>
@@ -127,6 +127,28 @@ namespace ATSAccessibility.Events {
 
 			GameEvents.Settlement("order_completed", "orders", "events.setting.order_completed", e =>
 				e.On(GameMB.OrdersService.OnOrderCompleted, order => e.Say(Named("events.order.completed", OrderName(order)))), priority: -2);
+
+			// The game's own alert for this stops after the player's first wins, comes late, and is one for
+			// all orders together. It is left out of the alerts.
+			GameEvents.Settlement("order_ready", "orders", "events.setting.order_ready", e => {
+				var ready = new HashSet<OrderState>();
+				var saidAt = new Dictionary<OrderState, double>();
+				e.Every(1, () => {
+					if (e.Quiet) return;
+					var orders = GameMB.OrdersService;
+					foreach (var order in orders.Orders) {
+						if (!orders.WasPicked(order) || !orders.CanComplete(order, MB.Settings.GetOrder(order.model))) {
+							ready.Remove(order);
+							continue;
+						}
+						if (!ready.Add(order)) continue;
+						// An order for stored goods is ready on and off while the goods are used up and made.
+						if (saidAt.TryGetValue(order, out double at) && e.Age - at < 60) continue;
+						saidAt[order] = e.Age;
+						e.Say(Named("events.order.ready", OrderName(order)));
+					}
+				});
+			});
 
 			GameEvents.Settlement("order_failed", "orders", "events.setting.order_failed", e =>
 				e.On(GameMB.OrdersService.OnOrderFailed, order => e.Say(Named("events.order.failed", OrderName(order)))));

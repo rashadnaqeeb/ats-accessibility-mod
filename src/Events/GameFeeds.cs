@@ -27,6 +27,7 @@ namespace ATSAccessibility.Events {
 	/// the same text the moment it happens, and the game's alert follows later. The alert is left
 	/// out when its event has spoken; when it has not (a save loaded with newcomers already
 	/// waiting), the alert is spoken under that event's switch;</item>
+	/// <item>the alerts for orders ready to deliver: their own event says each order;</item>
 	/// <item>the plague alert is spoken under the plague event;</item>
 	/// <item>news of a lost villager and of the main hearth going out: their own events;</item>
 	/// <item>news of a reward chase is taken by the reward chase event;</item>
@@ -119,6 +120,8 @@ namespace ATSAccessibility.Events {
 				live = alerts;
 				foreach (var alert in alerts) {
 					if (alert == null || alert.dismissed || string.IsNullOrEmpty(alert.text) || !seen.Add(alert)) continue;
+					// Their own event says each order.
+					if (MonitorOf(alert) is CompletedOrdersMonitor || MonitorOf(alert) is CompletedTimedOrdersMonitor) continue;
 					if (!summarized) standing.Add(alert);
 					else Announce(e, alert);
 				}
