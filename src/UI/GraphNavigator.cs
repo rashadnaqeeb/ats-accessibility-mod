@@ -532,6 +532,8 @@ namespace ATSAccessibility.UI {
 					if (!string.IsNullOrEmpty(Screen.ScreenName)) Speak(Screen.ScreenName, interrupt: true);
 					return true;
 				}
+				// Nowhere else to go: the only stop stays where it is, silently.
+				if (stops.Count == 1) return true;
 				ni = ((ni % stops.Count) + stops.Count) % stops.Count;
 			}
 			return LandOnStop(stops[ni]);
