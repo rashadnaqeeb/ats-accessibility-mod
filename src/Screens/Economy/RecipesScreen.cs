@@ -96,7 +96,7 @@ namespace ATSAccessibility.Screens.Economy {
 			Func<string> type = () => GameData.Text(bar.GetSearchType() == SearchType.Ingredient
 				? "GameUI_RecipesPopup_SearchType_Ingredient" : "GameUI_RecipesPopup_SearchType_Result");
 			b.Button(bar.typeToggle.button, () => Loc.T("economy.recipes.search_by")).WithValue(type, live: false)
-				.WithDetails(Details.OfControl(bar.GetSearchType() == SearchType.Ingredient ? bar.typeToggle.ingredientsIcon : bar.typeToggle.productsIcon))
+				.WithControlDetails(bar.GetSearchType() == SearchType.Ingredient ? bar.typeToggle.ingredientsIcon : bar.typeToggle.productsIcon)
 				.WithResult(() => Changed(popup, type()));
 			FiltersList(b.Toggle(bar.allToggle), popup);
 		}
@@ -213,7 +213,7 @@ namespace ATSAccessibility.Screens.Economy {
 			if (GraphBuilderControls.Shown(panel.inputField))
 				b.AddItem(ControlId.Structural(prefix + "reserve.amount"),
 					ControlNodes.TextField(panel.inputField, () => Loc.T("economy.recipes.reserve_amount", new { name = label() }))
-						.WithDetails(Details.OfControl(panel)));
+						.WithControlDetails(panel));
 		}
 
 		// ---- the recipes of a good ----
@@ -235,7 +235,7 @@ namespace ATSAccessibility.Screens.Economy {
 				if (GraphBuilderControls.Shown(limit.lockButton))
 					b.AddItem(ControlId.Structural(key + ":own"),
 						ControlNodes.Toggle(limit.lockButton, () => state.isLimitLocal, () => Loc.T("economy.recipes.own_limit"))
-							.WithDetails(Details.OfControl(limit.lockTooltipTrigger)));
+							.WithControlDetails(limit.lockTooltipTrigger));
 			} else if (slot.noLimitPanel.activeInHierarchy) {
 				// The blight post has no limit of its own; the game says so in this place.
 				var text = slot.noLimitPanel.GetComponentInChildren<TMP_Text>(false);

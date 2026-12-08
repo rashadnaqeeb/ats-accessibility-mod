@@ -37,7 +37,7 @@ namespace ATSAccessibility.Screens.Choices {
 			b.BeginStop("buttons");
 			b.Button(popup.rerollButton).WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup));
 			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
-				.WithDetails(Details.OfControl(popup.extendSlot))
+				.WithControlDetails(popup.extendSlot)
 				.WithResult(popup.extendSlot.button, () => Names(popup));
 			b.Button(popup.skipButton).WithPrice(popup.declineGoodSlot)
 				.WithResult(popup.skipButton, () => popup.IsShown() ? Loc.T("choices.next_pick", new { options = Names(popup) }) : null)

@@ -39,7 +39,7 @@ namespace ATSAccessibility.Screens.Choices {
 				.WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup));
 			// The extra option: its own header names it, and its page is the slot's explanation.
 			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
-				.WithDetails(Details.OfControl(popup.extendSlot))
+				.WithControlDetails(popup.extendSlot)
 				.WithResult(popup.extendSlot.button, () => Names(popup));
 			b.Poll(popup.pollPanel);
 			b.Close(popup.hideButton);

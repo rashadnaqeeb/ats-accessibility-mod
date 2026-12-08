@@ -150,7 +150,7 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable Dialogue(this GraphBuilder b, Component bubble, Popup popup = null) {
 			var node = b.Line(bubble);
 			var info = popup != null && popup.content != null ? popup.content.Find("Info") : null;
-			if (info != null) node.WithDetails(Details.OfControl(info));
+			if (info != null) node.WithControlDetails(info);
 			return node;
 		}
 

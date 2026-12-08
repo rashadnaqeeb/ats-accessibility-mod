@@ -87,7 +87,7 @@ namespace ATSAccessibility.Screens.Economy {
 			// tooltip on it (the goods' worth and the trader's margin).
 			if (offered)
 				b.Line(prefix + "total", () => Loc.T("economy.trade.total", new { value = panel.priceText.text }))
-					.WithDetails(Details.OfControl(panel.priceTextTrigger)).LandGroup = prefix;
+					.WithControlDetails(panel.priceTextTrigger).LandGroup = prefix;
 			int rows = 0;
 			foreach (var slot in slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;

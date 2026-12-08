@@ -39,7 +39,7 @@ namespace ATSAccessibility.Screens.Meta {
 			b.Text(view.levelText);
 			b.Text(view.expText);
 			// "Highest Reforged Seal", then its name.
-			if (seal != null) b.Line(seal).WithDetails(Details.OfControl(seal));
+			if (seal != null) b.Line(seal).WithControlDetails(seal);
 			MetaParts.Owned(b);
 
 			b.BeginStop("city").PushContext(Loc.T("meta.citadel.city"), Loc.T("common.role.list"));

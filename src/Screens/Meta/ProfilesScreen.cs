@@ -54,7 +54,7 @@ namespace ATSAccessibility.Screens.Meta {
 			node.With(GraphNodes.SelectedPart(() => slot.profile == MB.ProfilesService.Current));
 			if (slot is IronmanProfileSlot trial)
 				node.WithValue(() => Spoken.Join(trial.status.text, Loc.T("meta.profiles.losses", new { count = trial.losses.text })))
-					.WithDetails(Details.OfControl(trial.lossesTrigger));
+					.WithControlDetails(trial.lossesTrigger);
 			node.WithValue(() => slot.dateText.text);
 
 			b.BeginGroup(id, node);

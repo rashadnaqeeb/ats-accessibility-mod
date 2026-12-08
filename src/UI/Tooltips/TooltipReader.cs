@@ -24,7 +24,7 @@ namespace ATSAccessibility.UI.Tooltips {
 	///    those texts for the moment of showing, so they are read once and not again.
 	///
 	/// The objects tried: the control itself; if it has no tooltip, every trigger below it (a row
-	/// that holds several slots reads them all); if there is none, the nearest trigger above it,
+	/// that holds several slots reads them all); then the text that names it; then the nearest trigger above it,
 	/// since a control often sits inside the slot that owns the tooltip.
 	/// </summary>
 	public static class TooltipReader {
@@ -47,6 +47,11 @@ namespace ATSAccessibility.UI.Tooltips {
 				foreach (Transform child in target.transform) session.Below(child, parts);
 				if (parts.Count == 1) return parts[0];
 				if (parts.Count > 1) return Combine(parts);
+
+				// An option's explanation is on the text that names it, beside the control.
+				var label = Controls.ControlLabels.TextOf(control);
+				object named = label != null ? session.On(label.gameObject) : null;
+				if (named != null) return named;
 
 				Transform above = target.transform.parent;
 				for (int i = 0; i < MaxAncestors && above != null; i++, above = above.parent) {
@@ -79,6 +84,40 @@ namespace ATSAccessibility.UI.Tooltips {
 				Main.Log?.Error("[tooltip] naming " + control.name + " threw: " + e);
 				return null;
 			}
+		}
+
+		/// <summary>The tooltip of a control when it is one plain paragraph, read at rest like
+		/// <see cref="NameOf"/>: on the control itself, on the text that names it, on something
+		/// inside it, or on its row. Null for a longer one, for one about a thing with a page of its own, and for
+		/// one that only repeats <paramref name="name"/>.</summary>
+		public static string DescriptionOf(Component control, string name) {
+			if (control == null) return null;
+			object held = TooltipSources.AtRest(control.gameObject);
+			if (held == null) {
+				var label = Controls.ControlLabels.TextOf(control);
+				if (label != null) held = TooltipSources.AtRest(label.gameObject);
+			}
+			if (held == null)
+				foreach (var behaviour in control.GetComponentsInChildren<MonoBehaviour>(false)) {
+					held = TooltipSources.AtRest(behaviour);
+					if (held != null) break;
+				}
+			// Or on its row, when the row is this control's alone.
+			var row = control.transform.parent;
+			if (held == null && row != null && control is Selectable && row.GetComponentsInChildren<Selectable>(false).Length == 1)
+				held = TooltipSources.AtRest(row.gameObject);
+			if (!(held is PlainDetails text) || text.Lines.Count > 0) return null;
+			string only = null;
+			foreach (string paragraph in TextUtil.Paragraphs(text.Body)) {
+				if (only != null) return null;
+				only = TextUtil.StripRichText(paragraph);
+			}
+			if (GameData.IsMissing(only) || string.Equals(only, TextUtil.StripRichText(name), StringComparison.OrdinalIgnoreCase)) return null;
+			// A button's name with the game's own key for it ("Orders [T]").
+			if (only.EndsWith("]", StringComparison.Ordinal)) return null;
+			// The same key in front of the sentence ("[M] Can be moved for free.").
+			int key = only.StartsWith("[", StringComparison.Ordinal) ? only.IndexOf(']') : -1;
+			return InputHints.Rewrite(only.Substring(key + 1).TrimStart());
 		}
 
 		// Several triggers under one control: things with a page of their own become links, plain

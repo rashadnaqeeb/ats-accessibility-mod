@@ -97,7 +97,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 		/// <summary>The slot of both reward popups that stands for new upgrades to buy: a picture.</summary>
 		public static NodeVtable NewUpgrades(this GraphBuilder b, ProgressionSlot slot)
-			=> b.Line(slot, () => Loc.T("meta.rewards.upgrades")).WithDetails(Details.OfControl(slot));
+			=> b.Line(slot, () => Loc.T("meta.rewards.upgrades")).WithControlDetails(slot);
 
 		/// <summary>The names of an upgrade's rewards: what the upgrade is, since the game shows an
 		/// upgrade as an icon. Last first: the game begins each with the small bonus that every

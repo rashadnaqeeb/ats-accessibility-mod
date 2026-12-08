@@ -105,7 +105,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		// placing a new field.
 		private static void FarmFields(GraphBuilder b, FarmPanel panel) {
 			b.Text(panel.fieldsText);
-			b.Text(panel.plowedFieldsText).WithDetails(Details.OfControl(panel.plowedFieldsTooltipTrigger));
+			b.Text(panel.plowedFieldsText).WithControlDetails(panel.plowedFieldsTooltipTrigger);
 			var field = panel.slot;
 			if (field != null)
 				b.Button(field.button, () => Loc.T("buildings.farm.build", new { building = field.nameText.text }))

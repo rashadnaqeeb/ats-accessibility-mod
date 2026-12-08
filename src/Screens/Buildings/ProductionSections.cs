@@ -79,7 +79,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (!GraphBuilderControls.Shown(rainpunk)) return;
 			if (rainpunk.lockedContent.activeSelf) {
 				var unlock = b.Button(rainpunk.unlockButton, () => rainpunk.unlockCounter.text)
-					.WithDetails(Details.OfControl(rainpunk.unlockButtonTooltipTrigger));
+					.WithControlDetails(rainpunk.unlockButtonTooltipTrigger);
 				// Unlocking swaps the whole content: land on the first engine, not outside the section.
 				unlock.OnActivate = () => {
 					if (!Press.Left(rainpunk.unlockButton)) { ControlNodes.Refuse(); return; }
@@ -88,7 +88,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				foreach (var type in rainpunk.waterSlots) {
 					if (!GraphBuilderControls.Shown(type) || type.water == null) continue;
 					var shown = type;
-					b.Line(shown, "water", () => shown.water.displayName.Text).WithDetails(Details.OfControl(shown.waterTrigger));
+					b.Line(shown, "water", () => shown.water.displayName.Text).WithControlDetails(shown.waterTrigger);
 				}
 				return;
 			}
@@ -110,9 +110,9 @@ namespace ATSAccessibility.Screens.Buildings {
 				b.Line(water, "water", () => BuildingNodes.Fact(Spoken.GoodName(water.good),
 						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
 					.WithDetails(Details.Of(() => water.good));
-			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithDetails(Details.OfControl(rainpunk.tankBar));
+			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithControlDetails(rainpunk.tankBar);
 			b.Line(rainpunk.blightBar, "blight", () => Loc.T("buildings.rainpunk.blight", new { percent = Mathf.RoundToInt(rainpunk.GetBlightBar() * 100f) }))
-				.WithDetails(Details.OfControl(rainpunk.blightBarTrigger));
+				.WithControlDetails(rainpunk.blightBarTrigger);
 		}
 
 		private static void Engine(GraphBuilder b, EnginePanel engine, int number) {
@@ -193,8 +193,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.Line(amount, "water", () => Loc.T("buildings.recipe.output_timed", new {
 				goods = GameData.Amount(amount.text, water()?.displayName.Text),
 				time = time.text,
-			})).WithDetails(Details.OfControl(trigger));
-			if (tank != null) b.Text(tank.tankCounter).WithDetails(Details.OfControl(tank));
+			})).WithControlDetails(trigger);
+			if (tank != null) b.Text(tank.tankCounter).WithControlDetails(tank);
 		}
 	}
 }

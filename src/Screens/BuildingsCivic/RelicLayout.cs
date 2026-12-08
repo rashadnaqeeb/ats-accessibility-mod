@@ -323,6 +323,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				}
 			}, () => solved() || (Press.Usable(starts() ? (Component)start : cancel)));
 			node.StateText = () => result;
+			node.With(GraphNodes.TooltipPart(() => starts() ? panel.GetButtonTooltipDesc() : cancels() ? GameData.Text("GameUI_RelicPanel_CancelButtonTooltip_Desc") : null));
 			node.OnDetails = () => {
 				if (starts()) Details.OpenControl(panel.buttonTooltipTrigger);
 				else if (cancels()) Details.OfText(() => GameData.Text("GameUI_RelicPanel_CancelButtonTooltip_Header"),

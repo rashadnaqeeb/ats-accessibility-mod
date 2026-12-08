@@ -89,7 +89,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void Residents(GraphBuilder b, HousePanel panel) {
 			var first = panel.slots.FirstOrDefault(GraphBuilderControls.Shown);
 			if (first == null) return;
-			b.Text(panel.residentsText).WithDetails(Details.OfControl(first.mainButtonTrigger));
+			b.Text(panel.residentsText).WithControlDetails(first.mainButtonTrigger);
 			foreach (var place in panel.slots) {
 				if (!GraphBuilderControls.Shown(place)) continue;
 				var slot = place;
@@ -97,7 +97,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				var node = b.Button(slot.mainButton, () => Resident(slot)).WithLiveName()
 					.WithResult(() => Spoken.Join(Resident(slot), panel.residentsText.text));
 				if (slot.villager != null) node.WithDetails(Details.Of(() => slot.villager));
-				else node.WithDetails(Details.OfControl(slot.mainButtonTrigger));
+				else node.WithControlDetails(slot.mainButtonTrigger);
 				b.Button(slot.workplaceButton, () => BuildingNodes.Fact(Loc.T("buildingsservice.house.workplace"), Workplace(slot.villager)?.displayName.Text))
 					.WithDetails(Details.Of(() => Workplace(slot.villager)));
 				b.EndRow();
@@ -116,7 +116,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		// The tiers, each with its effects. An effect is a button the game makes the player hold.
 		private static void Abilities(GraphBuilder b, ShrinePanel panel) {
-			b.Text(panel.header).WithDetails(Details.OfControl(panel.tooltipTrigger));
+			b.Text(panel.header).WithControlDetails(panel.tooltipTrigger);
 			foreach (var slot in panel.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var tier = slot;

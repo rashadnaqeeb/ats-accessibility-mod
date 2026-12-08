@@ -116,10 +116,7 @@ namespace ATSAccessibility.UI.Controls {
 
 		private static Func<string> NameOf(Component control, Func<string> label) => label ?? (() => ControlLabels.Of(control));
 
-		private static NodeVtable Finish(NodeVtable node, Component control) {
-			node.OnDetails = Details.OfControl(control);
-			return node;
-		}
+		private static NodeVtable Finish(NodeVtable node, Component control) => node.WithControlDetails(control);
 
 		// ---- buttons ----
 
@@ -326,8 +323,10 @@ namespace ATSAccessibility.UI.Controls {
 			return node;
 		}
 
-		/// <summary>Add any other announcement part.</summary>
+		/// <summary>Add any other announcement part. A description takes the place of the one the game's
+		/// tooltip gave the node.</summary>
 		public static NodeVtable With(this NodeVtable node, NodeAnnouncement part) {
+			if (part.Kind == AnnouncementKinds.Tooltip) node.NoDescription();
 			node.Announcements = new List<NodeAnnouncement>(node.Announcements) { part };
 			return node;
 		}
@@ -335,6 +334,25 @@ namespace ATSAccessibility.UI.Controls {
 		/// <summary>Set what Space reads. Usually <c>Details.Of(model)</c> or <c>Details.OfText(...)</c>.</summary>
 		public static NodeVtable WithDetails(this NodeVtable node, Action details) {
 			node.OnDetails = details;
+			return node;
+		}
+
+		/// <summary>What the game's tooltip on an object says about a node. One paragraph, such as what a
+		/// button does, is the node's description: spoken with it, under the player's Description
+		/// setting. Space opens the whole tooltip, which is where a longer one is read.</summary>
+		public static NodeVtable WithControlDetails(this NodeVtable node, Component source) {
+			node.OnDetails = Details.OfControl(source);
+			var name = node.SearchText;
+			return node.With(GraphNodes.TooltipPart(() => TooltipReader.DescriptionOf(source, name?.Invoke())));
+		}
+
+		/// <summary>Leave out the description the game's tooltip gave the node: its line says the same in
+		/// the mod's words.</summary>
+		public static NodeVtable NoDescription(this NodeVtable node) {
+			var parts = new List<NodeAnnouncement>();
+			foreach (var part in node.Announcements)
+				if (part.Kind != AnnouncementKinds.Tooltip) parts.Add(part);
+			node.Announcements = parts;
 			return node;
 		}
 

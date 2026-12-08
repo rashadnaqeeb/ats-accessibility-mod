@@ -206,10 +206,10 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			if (!GraphBuilderControls.Shown(blight) || blight.hearth == null) return;
 			b.Line(blight, "corruption", () => BuildingNodes.Fact(GameData.Text("GameUI_HearthPanel_Blight_Tooltip_Header"), blight.barCounter.text))
 				.WithDetails(Help(blight));
-			b.Text(blight.text).WithDetails(Details.OfControl(blight.text));
+			b.Text(blight.text).WithControlDetails(blight.text);
 			var alert = blight.corruptionAlertTrigger;
 			if (GraphBuilderControls.Shown(alert))
-				b.Line(alert, "alert", blight.GetAlertTooltipName).WithDetails(Details.OfControl(alert));
+				b.Line(alert, "alert", blight.GetAlertTooltipName).WithControlDetails(alert);
 			var effect = blight.effect;
 			if (GraphBuilderControls.Shown(effect) && effect.model != null)
 				b.Line(effect, "effect", () => Loc.T("buildingscivic.hearth.corrupted", new { effect = effect.model.DisplayName }))
@@ -228,7 +228,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					if (!text.transform.IsChildOf(services.button.transform)) b.Text(text).WithDetails(Help(services));
 				var unlock = b.Button(services.button, () => services.buttonText.text)
 					.WithValue(() => services.CanUnlock() ? null : Loc.T("buildings.cost.lacking"))
-					.WithDetails(Details.OfControl(services.unlockButtonTooltipTrigger));
+					.WithControlDetails(services.unlockButtonTooltipTrigger);
 				// Unlocking swaps the whole content: land on the first service, not outside the section.
 				unlock.OnActivate = () => {
 					if (!Press.Left(services.button)) { ControlNodes.Refuse(); return; }
@@ -246,7 +246,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					.WithDetails(Details.Of(() => slot.model));
 				b.BeginGroup(BuildingNodes.Id(slot.model, "service"), head);
 				b.Button(slot.toggleButton, () => GameData.Text("MetaReward_ConsumptionControlActivation_Name"))
-					.WithDetails(Details.OfControl(slot.toggleTrigger));
+					.WithControlDetails(slot.toggleTrigger);
 				b.Button(slot.needSlot.button, () => Loc.T("buildings.recipe.all"))
 					.WithDetails(Details.Of(() => slot.model.servedNeed));
 				b.EndGroup();

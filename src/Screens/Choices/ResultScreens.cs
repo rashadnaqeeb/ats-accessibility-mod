@@ -109,7 +109,7 @@ namespace ATSAccessibility.Screens.Choices {
 			.On<MetaCurrencySlot>(slot => b.Line(slot, () => Currency(slot))
 				.WithDetails(Details.Of(() => MB.Settings.GetMetaCurrency(slot.currency.name).good)))
 			.On<SealFragmentsSlot>(slot => b.Line(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text }))
-				.WithDetails(Details.OfControl(slot)));
+				.WithControlDetails(slot));
 
 		private static string Currency(MetaCurrencySlot slot)
 			=> GameData.Amount(slot.currency.amount, MB.Settings.GetMetaCurrency(slot.currency.name).DisplayName);

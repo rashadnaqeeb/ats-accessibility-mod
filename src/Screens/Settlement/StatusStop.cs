@@ -189,7 +189,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			var difficulty = HudViews.Get<DifficultyHUD>();
 			if (difficulty != null)
 				b.Line(difficulty, () => Loc.T("settlement.status.difficulty", new { name = GameMB.BiomeService.Difficulty.GetDisplayName() }))
-					.WithDetails(Details.OfControl(difficulty.trigger));
+					.WithControlDetails(difficulty.trigger);
 
 			// Corruption: shown where blight is on. The game's click goes to a blight post, or to
 			// the build menu's category for one.

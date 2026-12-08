@@ -84,7 +84,7 @@ namespace ATSAccessibility.Screens.Economy {
 			});
 			node.WithValue(() => Finished(Find(popup, state)) ? Loc.T("economy.routes.finished") : null)
 				.WithValue(() => TradeRouteTexts.TownName(state.townName, state.hasStaticName), live: false)
-				.WithDetails(Details.OfControl(slot));
+				.WithControlDetails(slot);
 			node.LandGroup = "routes"; // after collecting one, focus goes to the next
 			if (Finished(slot))
 				node.PressingOr(() => Find(popup, state)?.collectButton, null,
@@ -181,7 +181,7 @@ namespace ATSAccessibility.Screens.Economy {
 					? GameData.Text("GameUI_TradeRoutesPopup_TownTooltip_Progress_Max")
 					: GameData.Text("GameUI_TradeRoutesPopup_TownTooltip_Progress_Text",
 						state.currentStandingValue, state.valueForLevelUp, MB.Settings.tradeCurrency.displayName.Text))
-				.WithDetails(Details.OfControl(slot));
+				.WithControlDetails(slot);
 			b.AddItem(ControlNodes.Id(slot), node);
 
 			var extend = slot.extendButton;
@@ -190,7 +190,7 @@ namespace ATSAccessibility.Screens.Economy {
 			Func<string> full = () => extend.ReachedMaxOffers() ? extend.GetTooltipDesc().TrimEnd('.') : null;
 			b.Button(extend.button, () => extend.GetTooltipHeader())
 				.WithValue(() => full() ?? GameData.Amount(price().amount, NameOf(price())))
-				.WithDetails(Details.OfControl(extend.tooltipTrigger))
+				.WithControlDetails(extend.tooltipTrigger)
 				.WithResult(() => Loc.T("economy.routes.extended"))
 				.WithRefusal(() => full() ?? (extend.CanAfford() ? null : EconomyParts.NotEnough(NameOf(price()))));
 		}

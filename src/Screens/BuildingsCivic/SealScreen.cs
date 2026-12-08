@@ -75,7 +75,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			})
 				.WithValue(() => slot.IsCompleted() ? Loc.T("buildingscivic.seal.completed")
 					: slot.IsCurrent() ? Loc.T("buildingscivic.seal.current") : null)
-				.WithDetails(Details.OfControl(slot.trigger));
+				.WithControlDetails(slot.trigger);
 		}
 
 		// ---- the parts of the current stage ----
@@ -104,7 +104,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				.WithValue(() => ChoiceParts.Objectives(slot.objectivesSlots), live: false)
 				// The button's own word: some parts are not "delivered".
 				.WithValue(() => Press.CanPress(button) ? Loc.T("buildingscivic.seal.ready", new { action = slot.completeButtonText.text }) : null)
-				.WithDetails(Details.OfControl(slot.iconTrigger))
+				.WithControlDetails(slot.iconTrigger)
 				.WithResult(button, () => Delivered(seal, kit, part));
 			var press = node.OnActivate;
 			node.OnActivate = () => {

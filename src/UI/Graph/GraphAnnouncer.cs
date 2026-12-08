@@ -176,6 +176,8 @@ namespace ATSAccessibility.UI.Graph
                 if (withoutKind != null && anns[i].Kind == withoutKind) continue;
                 string t = PartText(anns[i]);
                 if (string.IsNullOrEmpty(t)) continue;
+                // A description that only says what the line has said already.
+                if (anns[i].Kind == AnnouncementKinds.Tooltip && sb.ToString().IndexOf(t, StringComparison.OrdinalIgnoreCase) >= 0) continue;
                 if (sb.Length > 0) sb.Append(", ");
                 sb.Append(t);
             }

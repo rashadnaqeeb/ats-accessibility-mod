@@ -59,7 +59,7 @@ namespace ATSAccessibility.Screens.Common {
 				.Headings()
 				.Skip(popup.closeButton, popup.twitchCloseButton, popup.resetButton, popup.tutorialSkipButton, popup.maxFPSCounter)
 				// The graphics card row is a label and a value: one line.
-				.At(popup.gpuText.transform.parent, () => b.Line("options:gpu", () => Spoken.Texts(popup.gpuText.transform.parent)))
+				.At(popup.gpuText.transform.parent, () => b.Line("options:gpu", () => Spoken.Texts(popup.gpuText.transform.parent)).WithControlDetails(popup.gpuText.transform.parent))
 				// The frame rate limit shows its number in a counter beside the slider.
 				.Use(popup.maxFPSSlider, ControlNodes.Slider(popup.maxFPSSlider, null, () => popup.maxFPSCounter.text))
 				// A key: its action, then the key bound to it. Enter opens the game's prompt.

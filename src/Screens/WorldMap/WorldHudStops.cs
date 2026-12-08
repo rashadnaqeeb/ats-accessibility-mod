@@ -39,11 +39,11 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var calendar = WorldViews.Calendar;
 			if (calendar == null || !GraphBuilderControls.Shown(calendar)) return;
 			b.PushContext(Loc.T("worldmap.cycle.name"));
-			b.Line(calendar, WorldReadouts.Cycle).WithDetails(Details.OfControl(calendar.barTrigger));
+			b.Line(calendar, WorldReadouts.Cycle).WithControlDetails(calendar.barTrigger);
 			b.Text(calendar.finishHeader);
 			foreach (var slot in calendar.citiesSlots) City(b, slot);
 			City(b, calendar.finalGameSlot);
-			b.Button(calendar.finishButton, EndLabel).WithDetails(Details.OfControl(calendar.finishButtonTrigger));
+			b.Button(calendar.finishButton, EndLabel).WithControlDetails(calendar.finishButtonTrigger);
 			b.PopContext();
 		}
 
@@ -121,7 +121,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			if (seals == null || !GraphBuilderControls.Shown(seals.fragments)) return;
 			b.PushContext(Loc.T("worldmap.seals.name"));
 			b.Line(seals.fragments, () => WorldReadouts.Fragments(seals.fragments.counter.text))
-				.WithDetails(Details.OfControl(seals.fragments));
+				.WithControlDetails(seals.fragments);
 			b.PopContext();
 		}
 	}
@@ -161,7 +161,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					var tutorial = slot;
 					b.Button(slot.button, () => tutorial.label.text)
 						.WithValue(() => tutorial.completedMarker.activeSelf ? Loc.T("worldmap.tutorials.completed") : null)
-						.WithDetails(Details.OfControl(tutorial.trigger))
+						.WithControlDetails(tutorial.trigger)
 						.WithRefusal(() => tutorial.button.interactable ? null : tutorial.GetTooltipDesc());
 				}
 				Topics(b, hud.GetComponent<TopicsWorldHUD>());

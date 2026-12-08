@@ -111,7 +111,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			foreach (var decision in popup.buttons) {
 				if (!GraphBuilderControls.Shown(decision)) continue;
 				b.Button(decision.button, () => decision.text.text)
-					.WithDetails(Details.OfControl(decision.trigger))
+					.WithControlDetails(decision.trigger)
 					.WithRefusal(() => decision.model != null && !decision.model.CanExecute(decision.index)
 						? decision.model.GetExecutionBlockReason(decision.index)
 						: null);
@@ -279,7 +279,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 							? upgrade.model.ironmanDisplayName.Text
 							: upgrade.model.displayName.Text,
 						UpgradeLevel(upgrade.model)))
-					.WithDetails(Details.OfControl(upgrade));
+					.WithControlDetails(upgrade);
 			}
 			b.PopContext();
 		}
@@ -329,7 +329,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				foreach (var slot in panel.sealRewards) b.Currency(slot);
 			}
 			b.Line(panel.sealFragments, () => WorldReadouts.Fragments(panel.sealFragments.counter.text))
-				.WithDetails(Details.OfControl(panel.sealFragments));
+				.WithControlDetails(panel.sealFragments);
 			foreach (var slot in panel.fragmentsRewards) b.Currency(slot);
 			b.PopContext();
 		}

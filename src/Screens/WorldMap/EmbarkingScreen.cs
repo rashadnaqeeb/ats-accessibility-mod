@@ -89,7 +89,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.Choice(slot.button, () => ReferenceEquals(caravans.current, caravan),
 						() => Loc.T("worldmap.embark.caravan", new { number = index }))
 					.WithValue(() => CaravanContents(caravan))
-					.WithDetails(Details.OfControl(caravan));
+					.WithControlDetails(caravan);
 			}
 			foreach (var slot in caravans.lockedSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -135,10 +135,10 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.PushContext(GameData.Text("WorldUI_FieldPanel_Rewards"));
 			foreach (var slot in summary.metaCurrenciesSlots) b.Currency(slot);
 			b.Line(summary.fragmentsSlot, () => WorldReadouts.Fragments(summary.fragmentsSlot.counter.text))
-				.WithDetails(Details.OfControl(summary.fragmentsSlot));
+				.WithControlDetails(summary.fragmentsSlot);
 			var resupply = summary.negativeModifierRewardsSlot;
 			b.Line(resupply, () => Fact(Details.NameOfControl(resupply) ?? Loc.T("worldmap.resupply.title"), resupply.counter.text))
-				.WithDetails(Details.OfControl(resupply));
+				.WithControlDetails(resupply);
 			b.Text(summary.expCounter);
 			// A field of the sealed forest: the seal it stands by, and what closing it brings.
 			if (summary.sealIcon != null && GraphBuilderControls.Shown(summary.sealIcon))
@@ -198,7 +198,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				foreach (var slot in slots)
 					if (GraphBuilderControls.Shown(slot) && slot.good != null) names.Add(slot.good.displayName.Text);
 				return Fact(label, Spoken.Join(names));
-			}).WithDetails(Details.OfControl(first.transform.parent));
+			}).WithControlDetails(first.transform.parent);
 		}
 
 		// ---- embark bonuses ----
@@ -221,9 +221,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 			if (!GraphBuilderControls.Shown(pick.basePointsCounter)) return;
 			b.BeginStop("bonuses");
 			b.PushContext(GameData.Text("GameUI_BuildingsPickScreen_Title"), hint: SectionHints.Of(pick.transform.Find("Content/Picked")));
-			b.Line(pick.basePointsCounter, () => BasePoints(pick)).WithDetails(Details.OfControl(pick.basePointsTooltipTrigger));
+			b.Line(pick.basePointsCounter, () => BasePoints(pick)).WithControlDetails(pick.basePointsTooltipTrigger);
 			var bonus = pick.bonusPointsCounter.transform.parent;
-			b.Line(pick.bonusPointsCounter, () => BonusPoints(pick)).WithDetails(Details.OfControl(bonus));
+			b.Line(pick.bonusPointsCounter, () => BonusPoints(pick)).WithControlDetails(bonus);
 
 			var bonuses = new List<Bonus>();
 			Collect(bonuses, pick.goodsOfferSlots);
@@ -309,7 +309,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var name = view.namePanel;
 			b.BeginStop("setoff");
 			b.Dropdown(picker.dropdown, () => GameData.Text("WorldUI_FieldPanel_Difficulty"))
-				.WithDetails(Details.OfControl(picker.tooltipTrigger));
+				.WithControlDetails(picker.tooltipTrigger);
 			b.Text(picker.modifierText);
 			b.TextField(name.inputField, () => Loc.T("worldmap.embark.town_name"));
 			b.Button(name.randomButton, () => Loc.T("worldmap.embark.random_name"))

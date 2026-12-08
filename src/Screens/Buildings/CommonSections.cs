@@ -75,16 +75,16 @@ namespace ATSAccessibility.Screens.Buildings {
 			// The game writes the specializations as icons only: the line names them.
 			if (GraphBuilderControls.Shown(panel.specializationText))
 				b.Line(panel.specializationText, "specializations", Specializations)
-					.WithDetails(Details.OfControl(panel.specializationTextTrigger));
+					.WithControlDetails(panel.specializationTextTrigger).NoDescription();
 
 			var sleep = panel.sleepButton;
 			if (sleep != null)
 				b.Button(sleep.button, () => Loc.T(BuildingPanel.currentBuilding != null && BuildingPanel.currentBuilding.IsSleeping.Value
-						? "buildings.status.activate" : "buildings.status.deactivate")).WithDetails(Details.OfControl(sleep.trigger))
+						? "buildings.status.activate" : "buildings.status.deactivate")).WithControlDetails(sleep.trigger)
 					.WithResult(() => SleepState(BuildingPanel.currentBuilding));
 			var move = panel.moveButton;
 			if (move != null)
-				b.Button(move.button).WithDetails(Details.OfControl(move.trigger));
+				b.Button(move.button).WithControlDetails(move.trigger);
 			// The panel turns to another building: its first line answers the key.
 			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous")).WithResult(Hush);
 			b.Button(panel.nextButton, () => Loc.T("buildings.status.next")).WithResult(Hush);
@@ -161,7 +161,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					if (!Press.Right(worker.button) || none) ControlNodes.Refuse();
 				};
 				if (worker.actor is Villager) node.WithDetails(Details.Of(() => worker.actor));
-				else node.WithDetails(Details.OfControl(worker));
+				else node.WithControlDetails(worker);
 			}
 		}
 
@@ -298,7 +298,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				}
 				var value = child.GetComponent<LabelValueSlot>();
 				if (value != null)
-					b.Line(value, "stat", () => BuildingNodes.Fact(value.label.text, value.value.text)).WithDetails(Details.OfControl(value));
+					b.Line(value, "stat", () => BuildingNodes.Fact(value.label.text, value.value.text)).WithControlDetails(value);
 			}
 		}
 	}

@@ -45,7 +45,7 @@ namespace ATSAccessibility.Screens.Meta {
 			// What a training expedition is.
 			b.Line(popup.content.Find("Desc"));
 			var picker = popup.difficultyPicker;
-			b.Dropdown(picker.dropdown, () => Title(picker)).WithDetails(Details.OfControl(picker));
+			b.Dropdown(picker.dropdown, () => Title(picker)).WithControlDetails(picker);
 			b.Text(picker.modifierText);
 			b.Dropdown(popup.biomePanel.dropdown, () => Title(popup.biomePanel))
 				.WithDetails(Details.OfText(() => popup.biomePanel.GetBiome().displayName.Text, () => popup.biomePanel.GetBiome().description.Text));
