@@ -14,7 +14,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		public static void Write(Building building, DetailsDoc doc) {
 			foreach (string problem in Map.Scanner.AttentionBackend.ProblemsOf(building)) doc.Line(problem);
 			if (!building.BuildingState.finished) {
-				BuildingRenderer.Construction(building, doc);
+				BuildingRenderer.Construction(building, doc, missingOnly: true);
 				return;
 			}
 			switch (building) {

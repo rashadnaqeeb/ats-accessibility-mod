@@ -158,24 +158,32 @@ namespace ATSAccessibility.Screens.Settlement {
 				OrderLogic[] logics = model.GetLogics(order);
 				var objectives = new List<string>();
 				for (int i = 0; i < logics.Length; i++)
-					objectives.Add(OrderObjectiveRenderer.Text(logics[i], order.objectives[i]));
+					if (!logics[i].IsCompleted(order.objectives[i])) objectives.Add(OrderObjectiveRenderer.Text(logics[i], order.objectives[i]));
 				// The name as the HUD writes it (OrderHUDSlot.GetNameText).
 				string name = model.canBeFailed
 					? model.displayName.Text + " (" + MB.RichTextService.GetMinSecTimer(order.timeLeft) + ")"
 					: model.displayName.Text;
-				lines.Add(Loc.T("settlement.readout.orders.text", new { order = name, objectives = Spoken.Join(objectives) }));
+				lines.Add(Loc.T("settlement.readout.orders.text", new { order = name, objectives = Left(objectives) }));
 			}
 		}
+
+		// Only what is left to do is read.
+		private static string Left(List<string> objectives)
+			=> objectives.Count == 0 ? Loc.T("choices.orders.ready") : Spoken.Join(objectives);
 
 		private static void Tracked(List<OrderHUDSlot> slots, List<string> lines) {
 			foreach (OrderHUDSlot slot in slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var objectives = new List<string>();
-				foreach (OrderHUDObjectiveSlot objective in slot.objectiveSlots)
-					if (GraphBuilderControls.Shown(objective) && !string.IsNullOrWhiteSpace(objective.text.text))
-						objectives.Add(objective.lastLogic != null ? OrderObjectiveRenderer.Text(objective.lastLogic, objective.lastState) : objective.text.text);
-				lines.Add(objectives.Count == 0 ? slot.nameText.text
-					: Loc.T("settlement.readout.orders.text", new { order = slot.nameText.text, objectives = Spoken.Join(objectives) }));
+				bool any = false;
+				foreach (OrderHUDObjectiveSlot objective in slot.objectiveSlots) {
+					if (!GraphBuilderControls.Shown(objective) || string.IsNullOrWhiteSpace(objective.text.text)) continue;
+					any = true;
+					if (objective.lastLogic == null) objectives.Add(objective.text.text);
+					else if (!objective.lastLogic.IsCompleted(objective.lastState)) objectives.Add(OrderObjectiveRenderer.Text(objective.lastLogic, objective.lastState));
+				}
+				lines.Add(!any ? slot.nameText.text
+					: Loc.T("settlement.readout.orders.text", new { order = slot.nameText.text, objectives = Left(objectives) }));
 			}
 		}
 	}
