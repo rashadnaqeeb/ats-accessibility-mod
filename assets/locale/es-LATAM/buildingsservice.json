@@ -1,8 +1,22 @@
 {
-  "buildingsservice.section.bait": "Cebo",
+  "buildingsservice.section.bait": "Carnada",
+  "buildingsservice.section.view": "Vista",
+  "buildingsservice.house.empty": "Vacío",
   "buildingsservice.house.locked": "Bloqueado",
+  "buildingsservice.service.free": "No usa bienes",
+  "buildingsservice.service.no_species": "Nadie",
+  "buildingsservice.ponds.none": "Ninguno",
+  "buildingsservice.service.species": "Para: {species}",
   "buildingsservice.effect.active": "activo",
-  "buildingsservice.effect.workers": "requiere {workers} trabajadores",
+  "buildingsservice.effect.workers": "trabajadores necesarios: {workers}",
+  "buildingsservice.poro.effect": "desde {percent}",
+  "buildingsservice.poro.feed": "{goods} para llegar a {percent}",
+  "buildingsservice.poro.change": "Cambiar bien",
+  "buildingsservice.bait.mode": "Modo de carnada",
   "buildingsservice.goods.minimum_value": "reserva {amount}",
-  "buildingsservice.goods.tracked": "En seguimiento"
+  "buildingsservice.goods.keep": "Usar reserva",
+  "buildingsservice.goods.tracked": "en seguimiento",
+  "buildingsservice.view.clear": "Borrar búsqueda",
+  "buildingsservice.effect.inactive": "inactivo",
+  "buildingsservice.shrine.used": "usos totales: {count}"
 }

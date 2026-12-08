@@ -1,0 +1,19 @@
+{
+  "speech.settings": "語音輸出",
+  "speech.voice": "語音",
+  "speech.voice.auto": "自動（使用中的螢幕報讀軟體，或預設語音）",
+  "speech.voice.category_auto": "{category}：預設",
+  "speech.voice.not_running": "{voice}（未執行）",
+  "speech.voice.unknown": "未知語音",
+  "speech.voice.none": "沒有語音",
+  "speech.category.screen_readers": "螢幕報讀軟體",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "OneCore 語音",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "剪貼簿",
+  "speech.params": "語音設定",
+  "speech.params.rate": "語速",
+  "speech.params.pitch": "音調",
+  "speech.params.volume": "音量",
+  "speech.reset": "語音已重設為 {voice}"
+}

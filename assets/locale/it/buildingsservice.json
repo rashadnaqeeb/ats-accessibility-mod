@@ -1,0 +1,22 @@
+{
+  "buildingsservice.section.bait": "Esca",
+  "buildingsservice.section.view": "Visualizzazione",
+  "buildingsservice.house.empty": "Posto libero",
+  "buildingsservice.house.locked": "Bloccato",
+  "buildingsservice.service.free": "Non usa beni",
+  "buildingsservice.service.no_species": "nessuna specie",
+  "buildingsservice.ponds.none": "Nessuno",
+  "buildingsservice.service.species": "Richiesto da: {species}",
+  "buildingsservice.effect.active": "attivo",
+  "buildingsservice.effect.workers": "lavoratori richiesti: {workers}",
+  "buildingsservice.poro.effect": "a partire da {percent}",
+  "buildingsservice.poro.feed": "{goods} per arrivare a {percent}",
+  "buildingsservice.poro.change": "Cambia bene",
+  "buildingsservice.bait.mode": "Modalità esca",
+  "buildingsservice.goods.minimum_value": "riserva {amount}",
+  "buildingsservice.goods.keep": "Riserva attiva",
+  "buildingsservice.goods.tracked": "tracciato",
+  "buildingsservice.view.clear": "Cancella ricerca",
+  "buildingsservice.effect.inactive": "non attivo",
+  "buildingsservice.shrine.used": "utilizzi totali: {count}"
+}

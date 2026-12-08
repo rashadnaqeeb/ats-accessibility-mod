@@ -95,7 +95,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				if (slot == null || slot.state == null) continue;
 				var perk = slot;
 				b.Line(slot, () => Spoken.Join(WorldParts.CycleEffect(perk.model),
-						perk.state.stacks > 1 ? Loc.T("worldmap.effects.stacks", new { count = perk.state.stacks }) : null))
+						perk.state.stacks > 1 ? Localization.Plurals.Text("worldmap.effects.stacks", perk.state.stacks, new { count = perk.state.stacks }) : null))
 					.WithDetails(Details.Of(() => perk.state));
 			}
 			foreach (var slot in hud.abilitiesSlots) {

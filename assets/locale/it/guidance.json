@@ -1,0 +1,24 @@
+{
+  "guidance.wiki.search": "Ricerca in {category}",
+  "guidance.wiki.count": {
+    "one": "{count} voce",
+    "other": "{count} voci"
+  },
+  "guidance.wiki.filter": "Filtro",
+  "guidance.wiki.clear": "Cancella ricerca",
+  "guidance.wiki.empty": "Nessuna voce",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Aspetta, il tutorial non è pronto",
+  "guidance.tutorial.none": "Nessuna istruzione del tutorial",
+  "guidance.tutorial.hint.camera": "Con la tastiera: muovi il cursore della mappa con {keys}.",
+  "guidance.tutorial.hint.blueprint": "Con la tastiera: premi {next} fino alla sezione {stop}, poi {press} su Progetti.",
+  "guidance.tutorial.hint.time": "Con la tastiera: premi {anywhere}, oppure {map} sulla mappa.",
+  "guidance.tutorial.hint.reputation": "Con la tastiera: premi {map} sulla mappa, oppure {anywhere} ovunque, per sentire reputazione e impazienza.",
+  "guidance.tutorial.hint.build": "Con la tastiera: dopo questo messaggio premi {next} fino alla sezione {stop}, scrivi il nome dell'edificio e premi {press}, poi scegli il punto con {keys} e premi {place}.",
+  "guidance.tutorial.hint.engines": "Con la tastiera: il pannello dell'edificio è aperto. Premi {next} fino alla sezione {stop}, poi {press} sul pulsante che collega le tubature.",
+  "guidance.tutorial.hint.capital": "Con la tastiera: premi {next} fino alla sezione {stop}, poi {press} su {line}.",
+  "guidance.tutorial.hint.cycle": "Con la tastiera: premi {next} fino alla sezione {stop}, poi {press} su {line}.",
+  "guidance.tutorial.hint.embark": "Con la tastiera: muoviti sulla mappa con {keys} e premi {press} su un esagono a portata. {status} dice se puoi partire per quell'esagono.",
+  "guidance.intro.title": "Filmato introduttivo. Tieni premuto {key} per saltarlo.",
+  "guidance.bind.tutorial.repeat": "Ripeti l'istruzione del tutorial"
+}

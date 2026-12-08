@@ -1,0 +1,23 @@
+{
+  "guidance.wiki.search": "Keresés, {category}",
+  "guidance.wiki.count": {
+    "other": "{count} bejegyzés"
+  },
+  "guidance.wiki.filter": "Szűrő",
+  "guidance.wiki.clear": "Keresés törlése",
+  "guidance.wiki.empty": "Nincs bejegyzés",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Várj, az oktatójáték még nem folytatható",
+  "guidance.tutorial.none": "Nincs oktatójáték-utasítás",
+  "guidance.tutorial.hint.camera": "Billentyűzettel: a térképkurzort ezekkel mozgathatod: {keys}.",
+  "guidance.tutorial.hint.blueprint": "Billentyűzettel: {next}, amíg ezt nem hallod: {stop}, majd {press} a Tervrajzok soron.",
+  "guidance.tutorial.hint.time": "Billentyűzettel: {anywhere}, vagy a térképen {map}.",
+  "guidance.tutorial.hint.reputation": "Billentyűzettel: a Hírnevet és a Türelmetlenséget a térképen ezzel hallgathatod meg: {map}, bárhol máshol ezzel: {anywhere}.",
+  "guidance.tutorial.hint.build": "Billentyűzettel: ha ez az üzenet véget ért, {next}, amíg ezt nem hallod: {stop}. Írd be az épület nevét, majd {press}. Válassz helyet ezekkel: {keys}, végül a lerakás: {place}.",
+  "guidance.tutorial.hint.engines": "Billentyűzettel: a műhely panelje nyitva van. {next}, amíg ezt nem hallod: {stop}, majd {press} a csöveket csatlakoztató gombon.",
+  "guidance.tutorial.hint.capital": "Billentyűzettel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: {line}.",
+  "guidance.tutorial.hint.cycle": "Billentyűzettel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: {line}.",
+  "guidance.tutorial.hint.embark": "Billentyűzettel: mozogj a térképen ezekkel: {keys}, majd {press} egy hatótávon belüli mezőn. Hogy indulhatsz-e az adott mezőre, ezzel tudod meg: {status}.",
+  "guidance.intro.title": "Intró. Kihagyás: {key} lenyomva tartva.",
+  "guidance.bind.tutorial.repeat": "Oktatójáték utasításának megismétlése"
+}

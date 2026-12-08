@@ -1,8 +1,23 @@
 {
   "buildingsservice.section.bait": "Köder",
+  "buildingsservice.section.goods": "Waren",
+  "buildingsservice.section.view": "Ansicht",
+  "buildingsservice.house.empty": "Frei",
   "buildingsservice.house.locked": "Gesperrt",
+  "buildingsservice.service.free": "Verbraucht keine Waren",
+  "buildingsservice.service.no_species": "keiner",
+  "buildingsservice.ponds.none": "Keine",
+  "buildingsservice.service.species": "Gewünscht von: {species}",
   "buildingsservice.effect.active": "aktiv",
-  "buildingsservice.effect.workers": "benötigt {workers} Arbeiter",
+  "buildingsservice.effect.workers": "nötige Arbeiter: {workers}",
+  "buildingsservice.poro.effect": "ab {percent}",
+  "buildingsservice.poro.feed": "{goods} für {percent}",
+  "buildingsservice.poro.change": "Ware wechseln",
+  "buildingsservice.bait.mode": "Ködermodus",
   "buildingsservice.goods.minimum_value": "Reserve {amount}",
-  "buildingsservice.goods.tracked": "Verfolgt"
+  "buildingsservice.goods.keep": "Reserve einhalten",
+  "buildingsservice.goods.tracked": "verfolgt",
+  "buildingsservice.view.clear": "Suche leeren",
+  "buildingsservice.effect.inactive": "inaktiv",
+  "buildingsservice.shrine.used": "insgesamt genutzt: {count}"
 }

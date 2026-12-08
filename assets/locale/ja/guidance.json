@@ -1,0 +1,23 @@
+{
+  "guidance.wiki.search": "{category}を検索",
+  "guidance.wiki.count": {
+    "other": "{count}件"
+  },
+  "guidance.wiki.filter": "絞り込み",
+  "guidance.wiki.clear": "検索をクリア",
+  "guidance.wiki.empty": "該当項目なし",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "お待ちください、チュートリアルの準備中です",
+  "guidance.tutorial.none": "チュートリアルの指示なし",
+  "guidance.tutorial.hint.camera": "キーボード操作：{keys}でマップのカーソルを移動します。",
+  "guidance.tutorial.hint.blueprint": "キーボード操作：{next}を{stop}と読まれるまで押し、設計図で{press}を押します。",
+  "guidance.tutorial.hint.time": "キーボード操作：{anywhere}、またはマップ上で{map}を押します。",
+  "guidance.tutorial.hint.reputation": "キーボード操作：マップ上で{map}、または画面を問わず{anywhere}を押すと、名声と女王の怒りを読み上げます。",
+  "guidance.tutorial.hint.build": "キーボード操作：このメッセージの後、{next}で{stop}に移動し、建物を選んで{press}を押します。次に{keys}で場所を選び、{place}を押します。",
+  "guidance.tutorial.hint.engines": "キーボード操作：工房のパネルが開いています。{next}を{stop}と読まれるまで押し、パイプを接続するボタンで{press}を押します。",
+  "guidance.tutorial.hint.capital": "キーボード操作：{next}を{stop}と読まれるまで押し、{line}で{press}を押します。",
+  "guidance.tutorial.hint.cycle": "キーボード操作：{next}を{stop}と読まれるまで押し、{line}で{press}を押します。",
+  "guidance.tutorial.hint.embark": "キーボード操作：{keys}でマップ上を移動し、範囲内のタイルで{press}を押します。{status}で、そのタイルに入植できるか確認できます。",
+  "guidance.intro.title": "イントロ。{key}の長押しでスキップ。",
+  "guidance.bind.tutorial.repeat": "チュートリアルの指示をもう一度聞く"
+}

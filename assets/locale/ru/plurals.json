@@ -1,0 +1,2192 @@
+{
+  "plurals.times": {
+    "one": "{name}: {count}",
+    "few": "{name}: {count}",
+    "many": "{name}: {count}"
+  },
+  "plurals.grass.Grass": {
+    "one": "{count} клетка плодородной почвы",
+    "few": "{count} клетки плодородной почвы",
+    "many": "{count} клеток плодородной почвы"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "one": "{count} Мёртвый левиафан",
+    "few": "{count} Мёртвых левиафана",
+    "many": "{count} Мёртвых левиафанов"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "one": "{count} Исполинская первогрибница",
+    "few": "{count} Исполинские первогрибницы",
+    "many": "{count} Исполинских первогрибниц"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "one": "{count} Заросший источник камня (большой)",
+    "few": "{count} Заросших источника камня (больших)",
+    "many": "{count} Заросших источников камня (больших)"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "one": "{count} Заросший источник камня (малый)",
+    "few": "{count} Заросших источника камня (малых)",
+    "many": "{count} Заросших источников камня (малых)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "one": "{count} Тростниковое поле (большое)",
+    "few": "{count} Тростниковых поля (больших)",
+    "many": "{count} Тростниковых полей (больших)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "one": "{count} Тростниковое поле (малое)",
+    "few": "{count} Тростниковых поля (малых)",
+    "many": "{count} Тростниковых полей (малых)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "one": "{count} Источник глины (большой)",
+    "few": "{count} Источника глины (больших)",
+    "many": "{count} Источников глины (больших)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "one": "{count} Источник глины (малый)",
+    "few": "{count} Источника глины (малых)",
+    "many": "{count} Источников глины (малых)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "one": "{count} Источник морских ископаемых (большой)",
+    "few": "{count} Источника морских ископаемых (больших)",
+    "many": "{count} Источников морских ископаемых (больших)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "one": "{count} Источник морских ископаемых (малый)",
+    "few": "{count} Источника морских ископаемых (малых)",
+    "many": "{count} Источников морских ископаемых (малых)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "one": "{count} Источник камня (большой)",
+    "few": "{count} Источника камня (больших)",
+    "many": "{count} Источников камня (больших)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "one": "{count} Источник камня (малый)",
+    "few": "{count} Источника камня (малых)",
+    "many": "{count} Источников камня (малых)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "one": "{count} Источник камня (малый)",
+    "few": "{count} Источника камня (малых)",
+    "many": "{count} Источников камня (малых)"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "one": "{count} Поле льна (большое)",
+    "few": "{count} Поля льна (больших)",
+    "many": "{count} Полей льна (больших)"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "one": "{count} Поле льна (малое)",
+    "few": "{count} Поля льна (малых)",
+    "many": "{count} Полей льна (малых)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "one": "{count} Матка пиявок (большая)",
+    "few": "{count} Матки пиявок (большие)",
+    "many": "{count} Маток пиявок (больших)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "one": "{count} Матка пиявок (малая)",
+    "few": "{count} Матки пиявок (малые)",
+    "many": "{count} Маток пиявок (малых)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "one": "{count} Гнездо желтояза (большое)",
+    "few": "{count} Гнезда желтояза (больших)",
+    "many": "{count} Гнёзд желтояза (больших)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "one": "{count} Гнездо желтояза (малое)",
+    "few": "{count} Гнезда желтояза (малых)",
+    "many": "{count} Гнёзд желтояза (малых)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "one": "{count} Змеиное гнездо (большое)",
+    "few": "{count} Змеиных гнезда (больших)",
+    "many": "{count} Змеиных гнёзд (больших)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "one": "{count} Змеиное гнездо (малое)",
+    "few": "{count} Змеиных гнезда (малых)",
+    "many": "{count} Змеиных гнёзд (малых)"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "one": "{count} Источник трав (большой)",
+    "few": "{count} Источника трав (больших)",
+    "many": "{count} Источников трав (больших)"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "one": "{count} Источник трав (малый)",
+    "few": "{count} Источника трав (малых)",
+    "many": "{count} Источников трав (малых)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "one": "{count} Поле болотной пшеницы (большое)",
+    "few": "{count} Поля болотной пшеницы (больших)",
+    "many": "{count} Полей болотной пшеницы (больших)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "one": "{count} Поле болотной пшеницы (малое)",
+    "few": "{count} Поля болотной пшеницы (малых)",
+    "many": "{count} Полей болотной пшеницы (малых)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "one": "{count} Куст росаники (большой)",
+    "few": "{count} Куста росаники (больших)",
+    "many": "{count} Кустов росаники (больших)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "one": "{count} Куст росаники (малый)",
+    "few": "{count} Куста росаники (малых)",
+    "many": "{count} Кустов росаники (малых)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "one": "{count} Кровавый зубогриб (большой)",
+    "few": "{count} Кровавых зубогриба (больших)",
+    "many": "{count} Кровавых зубогрибов (больших)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "one": "{count} Кровавый зубогриб (малый)",
+    "few": "{count} Кровавых зубогриба (малых)",
+    "many": "{count} Кровавых зубогрибов (малых)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "one": "{count} Источник кореньев (большой)",
+    "few": "{count} Источника кореньев (больших)",
+    "many": "{count} Источников кореньев (больших)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "one": "{count} Источник кореньев (малый)",
+    "few": "{count} Источника кореньев (малых)",
+    "many": "{count} Источников кореньев (малых)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "one": "{count} Гнездо каплёнки (большое)",
+    "few": "{count} Гнезда каплёнки (больших)",
+    "many": "{count} Гнёзд каплёнки (больших)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "one": "{count} Гнездо каплёнки (маленькое)",
+    "few": "{count} Гнезда каплёнки (маленьких)",
+    "many": "{count} Гнёзд каплёнки (маленьких)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "one": "{count} Пласт мохоброкколи (большой)",
+    "few": "{count} Пласта мохоброкколи (больших)",
+    "many": "{count} Пластов мохоброкколи (больших)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "one": "{count} Пласт мохоброкколи (малый)",
+    "few": "{count} Пласта мохоброкколи (малых)",
+    "many": "{count} Пластов мохоброкколи (малых)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "one": "{count} Матка гладюк (большая)",
+    "few": "{count} Матки гладюк (большие)",
+    "many": "{count} Маток гладюк (больших)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "one": "{count} Матка гладюк (малая)",
+    "few": "{count} Матки гладюк (малые)",
+    "many": "{count} Маток гладюк (малых)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "one": "{count} Гнездо желтояза (большое)",
+    "few": "{count} Гнезда желтояза (больших)",
+    "many": "{count} Гнёзд желтояза (больших)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "one": "{count} Гнездо желтояза (малое)",
+    "few": "{count} Гнезда желтояза (малых)",
+    "many": "{count} Гнёзд желтояза (малых)"
+  },
+  "plurals.ore.Coal Ore": {
+    "one": "{count} Залежь угля",
+    "few": "{count} Залежи угля",
+    "many": "{count} Залежей угля"
+  },
+  "plurals.ore.Copper Ore": {
+    "one": "{count} Медная жила",
+    "few": "{count} Медные жилы",
+    "many": "{count} Медных жил"
+  },
+  "plurals.ore.Salt Ore": {
+    "one": "{count} Залежь соли",
+    "few": "{count} Залежи соли",
+    "many": "{count} Залежей соли"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "one": "{count} Гейзер с светильной водой",
+    "few": "{count} Гейзера с светильной водой",
+    "many": "{count} Гейзеров с светильной водой"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "one": "{count} Гейзер с капельной водой",
+    "few": "{count} Гейзера с капельной водой",
+    "many": "{count} Гейзеров с капельной водой"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "one": "{count} Гейзер с бурановой водой",
+    "few": "{count} Гейзера с бурановой водой",
+    "many": "{count} Гейзеров с бурановой водой"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "one": "{count} Пруд с водорослями (большой)",
+    "few": "{count} Пруда с водорослями (больших)",
+    "many": "{count} Прудов с водорослями (больших)"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "one": "{count} Пруд с водорослями (малый)",
+    "few": "{count} Пруда с водорослями (малых)",
+    "many": "{count} Прудов с водорослями (малых)"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "one": "{count} Пруд с молниевиками (большой)",
+    "few": "{count} Пруда с молниевиками (больших)",
+    "many": "{count} Прудов с молниевиками (больших)"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "one": "{count} Пруд с молниевиками (малый)",
+    "few": "{count} Пруда с молниевиками (малых)",
+    "many": "{count} Прудов с молниевиками (малых)"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "one": "{count} Пруд с меднянкой (большой)",
+    "few": "{count} Пруда с меднянкой (больших)",
+    "many": "{count} Прудов с меднянкой (больших)"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "one": "{count} Пруд с меднянкой (малый)",
+    "few": "{count} Пруда с меднянкой (малых)",
+    "many": "{count} Прудов с меднянкой (малых)"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "one": "{count} Глубокий пруд",
+    "few": "{count} Глубоких пруда",
+    "many": "{count} Глубоких прудов"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "one": "{count} Монолит с надписями",
+    "few": "{count} Монолита с надписями",
+    "many": "{count} Монолитов с надписями"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "one": "{count} Монолит с надписями",
+    "few": "{count} Монолита с надписями",
+    "many": "{count} Монолитов с надписями"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "one": "{count} Монолит с надписями",
+    "few": "{count} Монолита с надписями",
+    "many": "{count} Монолитов с надписями"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "one": "{count} Монолит с надписями",
+    "few": "{count} Монолита с надписями",
+    "many": "{count} Монолитов с надписями"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "one": "{count} Монолит с надписями",
+    "few": "{count} Монолита с надписями",
+    "many": "{count} Монолитов с надписями"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "one": "{count} Монолит с надписями",
+    "few": "{count} Монолита с надписями",
+    "many": "{count} Монолитов с надписями"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "one": "{count} Монолит с надписями",
+    "few": "{count} Монолита с надписями",
+    "many": "{count} Монолитов с надписями"
+  },
+  "plurals.building.Path": {
+    "one": "{count} Тропа",
+    "few": "{count} Тропы",
+    "many": "{count} Троп"
+  },
+  "plurals.building.Paved Road": {
+    "one": "{count} Мостовая",
+    "few": "{count} Мостовые",
+    "many": "{count} Мостовых"
+  },
+  "plurals.building.Farmfield": {
+    "one": "{count} Огород",
+    "few": "{count} Огорода",
+    "many": "{count} Огородов"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "one": "{count} Лагерь дровосеков",
+    "few": "{count} Лагеря дровосеков",
+    "many": "{count} Лагерей дровосеков"
+  },
+  "plurals.building.Rain Catcher": {
+    "one": "{count} Дождесборник",
+    "few": "{count} Дождесборника",
+    "many": "{count} Дождесборников"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "one": "{count} Улучшенный дождесборник",
+    "few": "{count} Улучшенных дождесборника",
+    "many": "{count} Улучшенных дождесборников"
+  },
+  "plurals.building.Fence": {
+    "one": "{count} Изгородь",
+    "few": "{count} Изгороди",
+    "many": "{count} Изгородей"
+  },
+  "plurals.building.Lamp": {
+    "one": "{count} Лампа",
+    "few": "{count} Лампы",
+    "many": "{count} Ламп"
+  },
+  "plurals.building.Road Sign": {
+    "one": "{count} Дорожный указатель",
+    "few": "{count} Дорожных указателя",
+    "many": "{count} Дорожных указателей"
+  },
+  "plurals.building.CornerFence": {
+    "one": "{count} Угловая изгородь",
+    "few": "{count} Угловые изгороди",
+    "many": "{count} Угловых изгородей"
+  },
+  "plurals.building.Alchemist Hut": {
+    "one": "{count} Хижина алхимика",
+    "few": "{count} Хижины алхимика",
+    "many": "{count} Хижин алхимика"
+  },
+  "plurals.building.Artisan": {
+    "one": "{count} Ремесленая",
+    "few": "{count} Ремесленые",
+    "many": "{count} Ремесленых"
+  },
+  "plurals.building.Brewery": {
+    "one": "{count} Пивоварня",
+    "few": "{count} Пивоварни",
+    "many": "{count} Пивоварен"
+  },
+  "plurals.building.Brick Oven": {
+    "one": "{count} Кирпичная печь",
+    "few": "{count} Кирпичные печи",
+    "many": "{count} Кирпичных печей"
+  },
+  "plurals.building.Brickyard": {
+    "one": "{count} Кирпичный завод",
+    "few": "{count} Кирпичных завода",
+    "many": "{count} Кирпичных заводов"
+  },
+  "plurals.building.Carpenter": {
+    "one": "{count} Плотницкая",
+    "few": "{count} Плотницкие",
+    "many": "{count} Плотницких"
+  },
+  "plurals.building.Clothier": {
+    "one": "{count} Швейная мастерская",
+    "few": "{count} Швейные мастерские",
+    "many": "{count} Швейных мастерских"
+  },
+  "plurals.building.Cobbler": {
+    "one": "{count} Сапожник",
+    "few": "{count} Сапожника",
+    "many": "{count} Сапожников"
+  },
+  "plurals.building.Cooperage": {
+    "one": "{count} Бондарня",
+    "few": "{count} Бондарни",
+    "many": "{count} Бондарен"
+  },
+  "plurals.building.Distillery": {
+    "one": "{count} Винокурня",
+    "few": "{count} Винокурни",
+    "many": "{count} Винокурен"
+  },
+  "plurals.building.Druid": {
+    "one": "{count} Хижина друида",
+    "few": "{count} Хижины друида",
+    "many": "{count} Хижин друида"
+  },
+  "plurals.building.Kiln": {
+    "one": "{count} Сушильня",
+    "few": "{count} Сушильни",
+    "many": "{count} Сушилен"
+  },
+  "plurals.building.Leatherworks": {
+    "one": "{count} Кожевенная мастерская",
+    "few": "{count} Кожевенные мастерские",
+    "many": "{count} Кожевенных мастерских"
+  },
+  "plurals.building.Lumbermill": {
+    "one": "{count} Лесопилка",
+    "few": "{count} Лесопилки",
+    "many": "{count} Лесопилок"
+  },
+  "plurals.building.Manufactory": {
+    "one": "{count} Мануфактура",
+    "few": "{count} Мануфактуры",
+    "many": "{count} Мануфактур"
+  },
+  "plurals.building.Press": {
+    "one": "{count} Пресс",
+    "few": "{count} Пресса",
+    "many": "{count} Прессов"
+  },
+  "plurals.building.Provisioner": {
+    "one": "{count} Кладовщик",
+    "few": "{count} Кладовщика",
+    "many": "{count} Кладовщиков"
+  },
+  "plurals.building.Scribe": {
+    "one": "{count} Мастерская писаря",
+    "few": "{count} Мастерские писаря",
+    "many": "{count} Мастерских писаря"
+  },
+  "plurals.building.Smelter": {
+    "one": "{count} Плавильня",
+    "few": "{count} Плавильни",
+    "many": "{count} Плавилен"
+  },
+  "plurals.building.Stamping Mill": {
+    "one": "{count} Штамповочная",
+    "few": "{count} Штамповочные",
+    "many": "{count} Штамповочных"
+  },
+  "plurals.building.Supplier": {
+    "one": "{count} Пункт снабжения",
+    "few": "{count} Пункта снабжения",
+    "many": "{count} Пунктов снабжения"
+  },
+  "plurals.building.Tea House": {
+    "one": "{count} Чайная",
+    "few": "{count} Чайные",
+    "many": "{count} Чайных"
+  },
+  "plurals.building.Tinctury": {
+    "one": "{count} Красильня",
+    "few": "{count} Красильни",
+    "many": "{count} Красилен"
+  },
+  "plurals.building.Tinkerer": {
+    "one": "{count} Мастерская",
+    "few": "{count} Мастерские",
+    "many": "{count} Мастерских"
+  },
+  "plurals.building.Toolshop": {
+    "one": "{count} Лавка инструментов",
+    "few": "{count} Лавки инструментов",
+    "many": "{count} Лавок инструментов"
+  },
+  "plurals.building.Weaver": {
+    "one": "{count} Ткацкая мастерская",
+    "few": "{count} Ткацкие мастерские",
+    "many": "{count} Ткацких мастерских"
+  },
+  "plurals.building.Workshop": {
+    "one": "{count} Цех",
+    "few": "{count} Цеха",
+    "many": "{count} Цехов"
+  },
+  "plurals.building.Harvester Camp": {
+    "one": "{count} Лагерь жнецов",
+    "few": "{count} Лагеря жнецов",
+    "many": "{count} Лагерей жнецов"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "one": "{count} Лагерь каменотесов",
+    "few": "{count} Лагеря каменотесов",
+    "many": "{count} Лагерей каменотесов"
+  },
+  "plurals.building.Blight Post": {
+    "one": "{count} Гнилоборческий пост",
+    "few": "{count} Гнилоборческих поста",
+    "many": "{count} Гнилоборческих постов"
+  },
+  "plurals.building.Crude Workstation": {
+    "one": "{count} Кустарная мастерская",
+    "few": "{count} Кустарные мастерские",
+    "many": "{count} Кустарных мастерских"
+  },
+  "plurals.building.Makeshift Post": {
+    "one": "{count} Временный пост",
+    "few": "{count} Временных поста",
+    "many": "{count} Временных постов"
+  },
+  "plurals.building.Apothecary": {
+    "one": "{count} Аптека",
+    "few": "{count} Аптеки",
+    "many": "{count} Аптек"
+  },
+  "plurals.building.Bakery": {
+    "one": "{count} Пекарня",
+    "few": "{count} Пекарни",
+    "many": "{count} Пекарен"
+  },
+  "plurals.building.Beanery": {
+    "one": "{count} Столовая",
+    "few": "{count} Столовые",
+    "many": "{count} Столовых"
+  },
+  "plurals.building.Butcher": {
+    "one": "{count} Мясницкая",
+    "few": "{count} Мясницкие",
+    "many": "{count} Мясницких"
+  },
+  "plurals.building.Cellar": {
+    "one": "{count} Погреб",
+    "few": "{count} Погреба",
+    "many": "{count} Погребов"
+  },
+  "plurals.building.Cookhouse": {
+    "one": "{count} Кухня",
+    "few": "{count} Кухни",
+    "many": "{count} Кухонь"
+  },
+  "plurals.building.Furnace": {
+    "one": "{count} Горн",
+    "few": "{count} Горна",
+    "many": "{count} Горнов"
+  },
+  "plurals.building.Granary": {
+    "one": "{count} Амбар",
+    "few": "{count} Амбара",
+    "many": "{count} Амбаров"
+  },
+  "plurals.building.Grill": {
+    "one": "{count} Мангальная зона",
+    "few": "{count} Мангальные зоны",
+    "many": "{count} Мангальных зон"
+  },
+  "plurals.building.Pantry": {
+    "one": "{count} Кладовая",
+    "few": "{count} Кладовые",
+    "many": "{count} Кладовых"
+  },
+  "plurals.building.Rain Mill": {
+    "one": "{count} Дождевая мельница",
+    "few": "{count} Дождевые мельницы",
+    "many": "{count} Дождевых мельниц"
+  },
+  "plurals.building.Ranch": {
+    "one": "{count} Ранчо",
+    "few": "{count} Ранчо",
+    "many": "{count} Ранчо"
+  },
+  "plurals.building.Smokehouse": {
+    "one": "{count} Коптильня",
+    "few": "{count} Коптильни",
+    "many": "{count} Коптилен"
+  },
+  "plurals.building.Cannery": {
+    "one": "{count} Консервная фабрика",
+    "few": "{count} Консервные фабрики",
+    "many": "{count} Консервных фабрик"
+  },
+  "plurals.building.Forager's Camp": {
+    "one": "{count} Лагерь собирателей",
+    "few": "{count} Лагеря собирателей",
+    "many": "{count} Лагерей собирателей"
+  },
+  "plurals.building.Trapper's Camp": {
+    "one": "{count} Лагерь охотников",
+    "few": "{count} Лагеря охотников",
+    "many": "{count} Лагерей охотников"
+  },
+  "plurals.building.Fishing Hut": {
+    "one": "{count} Рыбацкая хижина",
+    "few": "{count} Рыбацкие хижины",
+    "many": "{count} Рыбацких хижин"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "one": "{count} Лагерь травников",
+    "few": "{count} Лагеря травников",
+    "many": "{count} Лагерей травников"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "one": "{count} Малый лагерь собирателей",
+    "few": "{count} Малых лагеря собирателей",
+    "many": "{count} Малых лагерей собирателей"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "one": "{count} Малый лагерь охотников",
+    "few": "{count} Малых лагеря охотников",
+    "many": "{count} Малых лагерей охотников"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "one": "{count} Малый лагерь травников",
+    "few": "{count} Малых лагеря травников",
+    "many": "{count} Малых лагерей травников"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "one": "{count} Малая рыбацкая хижина",
+    "few": "{count} Малые рыбацкие хижины",
+    "many": "{count} Малых рыбацких хижин"
+  },
+  "plurals.building.Field Kitchen": {
+    "one": "{count} Полевая кухня",
+    "few": "{count} Полевые кухни",
+    "many": "{count} Полевых кухонь"
+  },
+  "plurals.building.Shelter": {
+    "one": "{count} Укрытие",
+    "few": "{count} Укрытия",
+    "many": "{count} Укрытий"
+  },
+  "plurals.building.Beaver House": {
+    "one": "{count} Бобровая хатка",
+    "few": "{count} Бобровые хатки",
+    "many": "{count} Бобровых хаток"
+  },
+  "plurals.building.Human House": {
+    "one": "{count} Дом людей",
+    "few": "{count} Дома людей",
+    "many": "{count} Домов людей"
+  },
+  "plurals.building.Lizard House": {
+    "one": "{count} Дом ящеров",
+    "few": "{count} Дома ящеров",
+    "many": "{count} Домов ящеров"
+  },
+  "plurals.building.Harpy House": {
+    "one": "{count} Дом гарпий",
+    "few": "{count} Дома гарпий",
+    "many": "{count} Домов гарпий"
+  },
+  "plurals.building.Fox House": {
+    "one": "{count} Лисье логово",
+    "few": "{count} Лисьих логова",
+    "many": "{count} Лисьих логов"
+  },
+  "plurals.building.Frog House": {
+    "one": "{count} Жабье жилище",
+    "few": "{count} Жабьих жилища",
+    "many": "{count} Жабьих жилищ"
+  },
+  "plurals.building.Bath House": {
+    "one": "{count} Баня",
+    "few": "{count} Бани",
+    "many": "{count} Бань"
+  },
+  "plurals.building.Clan Hall": {
+    "one": "{count} Зал клана",
+    "few": "{count} Зала клана",
+    "many": "{count} Залов клана"
+  },
+  "plurals.building.Academy": {
+    "one": "{count} Академия",
+    "few": "{count} Академии",
+    "many": "{count} Академий"
+  },
+  "plurals.building.Forum": {
+    "one": "{count} Форум",
+    "few": "{count} Форума",
+    "many": "{count} Форумов"
+  },
+  "plurals.building.Guild House": {
+    "one": "{count} Дом гильдии",
+    "few": "{count} Дома гильдии",
+    "many": "{count} Домов гильдии"
+  },
+  "plurals.building.Market": {
+    "one": "{count} Рынок",
+    "few": "{count} Рынка",
+    "many": "{count} Рынков"
+  },
+  "plurals.building.Monastery": {
+    "one": "{count} Монастырь",
+    "few": "{count} Монастыря",
+    "many": "{count} Монастырей"
+  },
+  "plurals.building.Tavern": {
+    "one": "{count} Таверна",
+    "few": "{count} Таверны",
+    "many": "{count} Таверн"
+  },
+  "plurals.building.Tea Doctor": {
+    "one": "{count} Врачай",
+    "few": "{count} Врачая",
+    "many": "{count} Врачаев"
+  },
+  "plurals.building.Temple": {
+    "one": "{count} Храм",
+    "few": "{count} Храма",
+    "many": "{count} Храмов"
+  },
+  "plurals.building.Altar": {
+    "one": "{count} Забытый алтарь",
+    "few": "{count} Забытых алтаря",
+    "many": "{count} Забытых алтарей"
+  },
+  "plurals.building.Trading Post": {
+    "one": "{count} Торговый пост",
+    "few": "{count} Торговых поста",
+    "many": "{count} Торговых постов"
+  },
+  "plurals.building.Seal": {
+    "one": "{count} Древняя печать",
+    "few": "{count} Древние печати",
+    "many": "{count} Древних печатей"
+  },
+  "plurals.building.Port": {
+    "one": "{count} Порт водомерок",
+    "few": "{count} Порта водомерок",
+    "many": "{count} Портов водомерок"
+  },
+  "plurals.building.Biome Poro": {
+    "one": "{count} Гигантский пухоклюв",
+    "few": "{count} Гигантских пухоклюва",
+    "many": "{count} Гигантских пухоклювов"
+  },
+  "plurals.building.Bat House": {
+    "one": "{count} Логово нетопырей",
+    "few": "{count} Логова нетопырей",
+    "many": "{count} Логов нетопырей"
+  },
+  "plurals.relic.Blight Bomb": {
+    "one": "{count} Гнилобомба",
+    "few": "{count} Гнилобомбы",
+    "many": "{count} Гнилобомб"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "one": "{count} Зал для пиршеств",
+    "few": "{count} Зала для пиршеств",
+    "many": "{count} Залов для пиршеств"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "one": "{count} Зал для пиршеств",
+    "few": "{count} Зала для пиршеств",
+    "many": "{count} Залов для пиршеств"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "one": "{count} Зал для пиршеств",
+    "few": "{count} Зала для пиршеств",
+    "many": "{count} Залов для пиршеств"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "one": "{count} Древнее захоронение",
+    "few": "{count} Древних захоронения",
+    "many": "{count} Древних захоронений"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "one": "{count} Древнее святилище",
+    "few": "{count} Древних святилища",
+    "many": "{count} Древних святилищ"
+  },
+  "plurals.relic.AncientTemple": {
+    "one": "{count} Забытый храм солнца",
+    "few": "{count} Забытых храма солнца",
+    "many": "{count} Забытых храмов солнца"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "one": "{count} Заброшенный склеп",
+    "few": "{count} Заброшенных склепа",
+    "many": "{count} Заброшенных склепов"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "one": "{count} Открытое убежище",
+    "few": "{count} Открытых убежища",
+    "many": "{count} Открытых убежищ"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "one": "{count} Древнее святилище",
+    "few": "{count} Древних святилища",
+    "many": "{count} Древних святилищ"
+  },
+  "plurals.relic.Scorpion 1": {
+    "one": "{count} Археологическая находка",
+    "few": "{count} Археологические находки",
+    "many": "{count} Археологических находок"
+  },
+  "plurals.relic.Scorpion 3": {
+    "one": "{count} Археологическая реконструкция",
+    "few": "{count} Археологические реконструкции",
+    "many": "{count} Археологических реконструкций"
+  },
+  "plurals.relic.Snake 1": {
+    "one": "{count} Археологическая находка",
+    "few": "{count} Археологические находки",
+    "many": "{count} Археологических находок"
+  },
+  "plurals.relic.Snake 3": {
+    "one": "{count} Археологическая реконструкция",
+    "few": "{count} Археологические реконструкции",
+    "many": "{count} Археологических реконструкций"
+  },
+  "plurals.relic.Spider 1": {
+    "one": "{count} Археологическая находка",
+    "few": "{count} Археологические находки",
+    "many": "{count} Археологических находок"
+  },
+  "plurals.relic.Spider 3": {
+    "one": "{count} Археологическая реконструкция",
+    "few": "{count} Археологические реконструкции",
+    "many": "{count} Археологических реконструкций"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "one": "{count} Багряный цветок (дубль)",
+    "few": "{count} Багряных цветка (дубля)",
+    "many": "{count} Багряных цветков (дублей)"
+  },
+  "plurals.relic.Blightrot": {
+    "one": "{count} Багряный цветок",
+    "few": "{count} Багряных цветка",
+    "many": "{count} Багряных цветков"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "one": "{count} Котёл гнили",
+    "few": "{count} Котла гнили",
+    "many": "{count} Котлов гнили"
+  },
+  "plurals.relic.Camp_T1": {
+    "one": "{count} Малый лагерь",
+    "few": "{count} Малых лагеря",
+    "many": "{count} Малых лагерей"
+  },
+  "plurals.relic.Camp_T2": {
+    "one": "{count} Большой лагерь",
+    "few": "{count} Больших лагеря",
+    "many": "{count} Больших лагерей"
+  },
+  "plurals.relic.Caravan_T1": {
+    "one": "{count} Малый уничтоженный караван",
+    "few": "{count} Малых уничтоженных каравана",
+    "many": "{count} Малых уничтоженных караванов"
+  },
+  "plurals.relic.Caravan_T2": {
+    "one": "{count} Большой уничтоженный караван",
+    "few": "{count} Больших уничтоженных каравана",
+    "many": "{count} Больших уничтоженных караванов"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "one": "{count} Скрытое кладбище торговцев",
+    "few": "{count} Скрытых кладбища торговцев",
+    "many": "{count} Скрытых кладбищ торговцев"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "one": "{count} Малый позабытый тайник",
+    "few": "{count} Малых позабытых тайника",
+    "many": "{count} Малых позабытых тайников"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "one": "{count} Средний позабытый тайник",
+    "few": "{count} Средних позабытых тайника",
+    "many": "{count} Средних позабытых тайников"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "one": "{count} Большой позабытый тайник",
+    "few": "{count} Больших позабытых тайника",
+    "many": "{count} Больших позабытых тайников"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "one": "{count} Сундук призрака",
+    "few": "{count} Сундука призрака",
+    "many": "{count} Сундуков призрака"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "one": "{count} Сундук призрака",
+    "few": "{count} Сундука призрака",
+    "many": "{count} Сундуков призрака"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "one": "{count} Осквернённый караван",
+    "few": "{count} Осквернённых каравана",
+    "many": "{count} Осквернённых караванов"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "one": "{count} Источник глины (большой)",
+    "few": "{count} Источника глины (больших)",
+    "many": "{count} Источников глины (больших)"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "one": "{count} Источник глины (малый)",
+    "few": "{count} Источника глины (малых)",
+    "many": "{count} Источников глины (малых)"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "one": "{count} Куст росаники (большой)",
+    "few": "{count} Куста росаники (больших)",
+    "many": "{count} Кустов росаники (больших)"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "one": "{count} Куст росаники (малый)",
+    "few": "{count} Куста росаники (малых)",
+    "many": "{count} Кустов росаники (малых)"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "one": "{count} Поле льна (большое)",
+    "few": "{count} Поля льна (больших)",
+    "many": "{count} Полей льна (больших)"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "one": "{count} Поле льна (малое)",
+    "few": "{count} Поля льна (малых)",
+    "many": "{count} Полей льна (малых)"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "one": "{count} Источник трав (большой)",
+    "few": "{count} Источника трав (больших)",
+    "many": "{count} Источников трав (больших)"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "one": "{count} Источник трав (малый)",
+    "few": "{count} Источника трав (малых)",
+    "many": "{count} Источников трав (малых)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "one": "{count} Матка пиявок (большая)",
+    "few": "{count} Матки пиявок (большие)",
+    "many": "{count} Маток пиявок (больших)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "one": "{count} Матка пиявок (малая)",
+    "few": "{count} Матки пиявок (малые)",
+    "many": "{count} Маток пиявок (малых)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "one": "{count} Мёртвый левиафан",
+    "few": "{count} Мёртвых левиафана",
+    "many": "{count} Мёртвых левиафанов"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "one": "{count} Исполинская первогрибница",
+    "few": "{count} Исполинские первогрибницы",
+    "many": "{count} Исполинских первогрибниц"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "one": "{count} Пласт мохоброкколи (большой)",
+    "few": "{count} Пласта мохоброкколи (больших)",
+    "many": "{count} Пластов мохоброкколи (больших)"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "one": "{count} Пласт мохоброкколи (малый)",
+    "few": "{count} Пласта мохоброкколи (малых)",
+    "many": "{count} Пластов мохоброкколи (малых)"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "one": "{count} Тростниковое поле (большое)",
+    "few": "{count} Тростниковых поля (больших)",
+    "many": "{count} Тростниковых полей (больших)"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "one": "{count} Тростниковое поле (малое)",
+    "few": "{count} Тростниковых поля (малых)",
+    "many": "{count} Тростниковых полей (малых)"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "one": "{count} Источник кореньев (большой)",
+    "few": "{count} Источника кореньев (больших)",
+    "many": "{count} Источников кореньев (больших)"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "one": "{count} Источник кореньев (малый)",
+    "few": "{count} Источника кореньев (малых)",
+    "many": "{count} Источников кореньев (малых)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "one": "{count} Источник морских ископаемых (большой)",
+    "few": "{count} Источника морских ископаемых (больших)",
+    "many": "{count} Источников морских ископаемых (больших)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "one": "{count} Источник морских ископаемых (малый)",
+    "few": "{count} Источника морских ископаемых (малых)",
+    "many": "{count} Источников морских ископаемых (малых)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "one": "{count} Матка гладюк (большая)",
+    "few": "{count} Матки гладюк (большие)",
+    "many": "{count} Маток гладюк (больших)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "one": "{count} Матка гладюк (малая)",
+    "few": "{count} Матки гладюк (малые)",
+    "many": "{count} Маток гладюк (малых)"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "one": "{count} Змеиное гнездо (большое)",
+    "few": "{count} Змеиных гнезда (больших)",
+    "many": "{count} Змеиных гнёзд (больших)"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "one": "{count} Змеиное гнездо (малое)",
+    "few": "{count} Змеиных гнезда (малых)",
+    "many": "{count} Змеиных гнёзд (малых)"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "one": "{count} Источник камня (большой)",
+    "few": "{count} Источника камня (больших)",
+    "many": "{count} Источников камня (больших)"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "one": "{count} Источник камня (малый)",
+    "few": "{count} Источника камня (малых)",
+    "many": "{count} Источников камня (малых)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "one": "{count} Гнездо каплёнки (большое)",
+    "few": "{count} Гнезда каплёнки (больших)",
+    "many": "{count} Гнёзд каплёнки (больших)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "one": "{count} Гнездо каплёнки (маленькое)",
+    "few": "{count} Гнезда каплёнки (маленьких)",
+    "many": "{count} Гнёзд каплёнки (маленьких)"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "one": "{count} Поле болотной пшеницы (большое)",
+    "few": "{count} Поля болотной пшеницы (больших)",
+    "many": "{count} Полей болотной пшеницы (больших)"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "one": "{count} Поле болотной пшеницы (малое)",
+    "few": "{count} Поля болотной пшеницы (малых)",
+    "many": "{count} Полей болотной пшеницы (малых)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "one": "{count} Гнездо желтояза (большое)",
+    "few": "{count} Гнезда желтояза (больших)",
+    "many": "{count} Гнёзд желтояза (больших)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "one": "{count} Гнездо желтояза (малое)",
+    "few": "{count} Гнезда желтояза (малых)",
+    "many": "{count} Гнёзд желтояза (малых)"
+  },
+  "plurals.relic.Decay Altar": {
+    "one": "{count} Алтарь осквернения",
+    "few": "{count} Алтаря осквернения",
+    "many": "{count} Алтарей осквернения"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "one": "{count} Пещера рыбников",
+    "few": "{count} Пещеры рыбников",
+    "many": "{count} Пещер рыбников"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "one": "{count} Маяк рыбников",
+    "few": "{count} Маяка рыбников",
+    "many": "{count} Маяков рыбников"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "one": "{count} Застава рыбников",
+    "few": "{count} Заставы рыбников",
+    "many": "{count} Застав рыбников"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "one": "{count} Рыбник-прорицатель",
+    "few": "{count} Рыбника-прорицателя",
+    "many": "{count} Рыбников-прорицателей"
+  },
+  "plurals.relic.Fishmen Totem": {
+    "one": "{count} Тотем рыбников",
+    "few": "{count} Тотема рыбников",
+    "many": "{count} Тотемов рыбников"
+  },
+  "plurals.relic.Rain Totem": {
+    "one": "{count} Тотем духа дождя",
+    "few": "{count} Тотема духа дождя",
+    "many": "{count} Тотемов духа дождя"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "one": "{count} Тотем отрицания",
+    "few": "{count} Тотема отрицания",
+    "many": "{count} Тотемов отрицания"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "one": "{count} Алтарь духа гармонии",
+    "few": "{count} Алтаря духа гармонии",
+    "many": "{count} Алтарей духа гармонии"
+  },
+  "plurals.relic.Infected Mole": {
+    "one": "{count} Заражённый сточный крот",
+    "few": "{count} Заражённых сточных крота",
+    "many": "{count} Заражённых сточных кротов"
+  },
+  "plurals.relic.Infected Tree": {
+    "one": "{count} Увядшее дерево",
+    "few": "{count} Увядших дерева",
+    "many": "{count} Увядших деревьев"
+  },
+  "plurals.relic.Kelpie": {
+    "one": "{count} Речной келпи",
+    "few": "{count} Речных келпи",
+    "many": "{count} Речных келпи"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "one": "{count} Крушение торгового судна",
+    "few": "{count} Крушения торгового судна",
+    "many": "{count} Крушений торгового судна"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "one": "{count} Голодный мглистый червь",
+    "few": "{count} Голодных мглистых червя",
+    "many": "{count} Голодных мглистых червей"
+  },
+  "plurals.relic.Mole": {
+    "one": "{count} Сточный крот",
+    "few": "{count} Сточных крота",
+    "many": "{count} Сточных кротов"
+  },
+  "plurals.relic.Monolith": {
+    "one": "{count} Обелиск",
+    "few": "{count} Обелиска",
+    "many": "{count} Обелисков"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "one": "{count} Осквернённый агрегат",
+    "few": "{count} Осквернённых агрегата",
+    "many": "{count} Осквернённых агрегатов"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "one": "{count} Каменное дерево",
+    "few": "{count} Каменных дерева",
+    "many": "{count} Каменных деревьев"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "one": "{count} Дырявый котёл",
+    "few": "{count} Дырявых котла",
+    "many": "{count} Дырявых котлов"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "one": "{count} Ловец молний",
+    "few": "{count} Ловца молний",
+    "many": "{count} Ловцов молний"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "one": "{count} Разрушенная ливнепанк-литейная",
+    "few": "{count} Разрушенные ливнепанк-литейные",
+    "many": "{count} Разрушенных ливнепанк-литейных"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "one": "{count} Ливнепанк-бур",
+    "few": "{count} Ливнепанк-бура",
+    "many": "{count} Ливнепанк-буров"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "one": "{count} Ливнепанк-бур",
+    "few": "{count} Ливнепанк-бура",
+    "many": "{count} Ливнепанк-буров"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "one": "{count} Ливнепанк-бур",
+    "few": "{count} Ливнепанк-бура",
+    "many": "{count} Ливнепанк-буров"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "one": "{count} Ливнепанк-бур",
+    "few": "{count} Ливнепанк-бура",
+    "many": "{count} Ливнепанк-буров"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "one": "{count} Проклятое логово нетопырей",
+    "few": "{count} Проклятых логова нетопырей",
+    "many": "{count} Проклятых логов нетопырей"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "one": "{count} Бобровая хатка с привидениями",
+    "few": "{count} Бобровые хатки с привидениями",
+    "many": "{count} Бобровых хаток с привидениями"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "one": "{count} Пивоварня с привидениями",
+    "few": "{count} Пивоварни с привидениями",
+    "many": "{count} Пивоварен с привидениями"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "one": "{count} Проклятый погреб",
+    "few": "{count} Проклятых погреба",
+    "many": "{count} Проклятых погребов"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "one": "{count} Проклятая бондарня",
+    "few": "{count} Проклятые бондарни",
+    "many": "{count} Проклятых бондарен"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "one": "{count} Проклятая хижина друида",
+    "few": "{count} Проклятые хижины друида",
+    "many": "{count} Проклятых хижин друида"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "one": "{count} Проклятое лисье логово",
+    "few": "{count} Проклятых лисьих логова",
+    "many": "{count} Проклятых лисьих логов"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "one": "{count} Проклятое жабье жилище",
+    "few": "{count} Проклятых жабьих жилища",
+    "many": "{count} Проклятых жабьих жилищ"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "one": "{count} Проклятый дом гильдии",
+    "few": "{count} Проклятых дома гильдии",
+    "many": "{count} Проклятых домов гильдии"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "one": "{count} Проклятый дом гарпий",
+    "few": "{count} Проклятых дома гарпий",
+    "many": "{count} Проклятых домов гарпий"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "one": "{count} Сад трав с привидениями",
+    "few": "{count} Сада трав с привидениями",
+    "many": "{count} Садов трав с привидениями"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "one": "{count} Дом людей с привидениями",
+    "few": "{count} Дома людей с привидениями",
+    "many": "{count} Домов людей с привидениями"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "one": "{count} Проклятая кожевенная мастерская",
+    "few": "{count} Проклятые кожевенные мастерские",
+    "many": "{count} Проклятых кожевенных мастерских"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "one": "{count} Проклятый дом ящеров",
+    "few": "{count} Проклятых дома ящеров",
+    "many": "{count} Проклятых домов ящеров"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "one": "{count} Рынок с привидениями",
+    "few": "{count} Рынка с привидениями",
+    "many": "{count} Рынков с привидениями"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "one": "{count} Мельница с привидениями",
+    "few": "{count} Мельницы с привидениями",
+    "many": "{count} Мельниц с привидениями"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "one": "{count} Маленькая ферма с привидениями",
+    "few": "{count} Маленькие фермы с привидениями",
+    "many": "{count} Маленьких ферм с привидениями"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "one": "{count} Проклятая плавильня",
+    "few": "{count} Проклятые плавильни",
+    "many": "{count} Проклятых плавилен"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "one": "{count} Храм с привидениями",
+    "few": "{count} Храма с привидениями",
+    "many": "{count} Храмов с привидениями"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "one": "{count} Академия",
+    "few": "{count} Академии",
+    "many": "{count} Академий"
+  },
+  "plurals.relic.Ruined Academy": {
+    "one": "{count} Академия",
+    "few": "{count} Академии",
+    "many": "{count} Академий"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "one": "{count} Улучшенный дождесборник",
+    "few": "{count} Улучшенных дождесборника",
+    "many": "{count} Улучшенных дождесборников"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "one": "{count} Улучшенный дождесборник",
+    "few": "{count} Улучшенных дождесборника",
+    "many": "{count} Улучшенных дождесборников"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "one": "{count} Хижина алхимика",
+    "few": "{count} Хижины алхимика",
+    "many": "{count} Хижин алхимика"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "one": "{count} Хижина алхимика",
+    "few": "{count} Хижины алхимика",
+    "many": "{count} Хижин алхимика"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "one": "{count} Аптека",
+    "few": "{count} Аптеки",
+    "many": "{count} Аптек"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "one": "{count} Аптека",
+    "few": "{count} Аптеки",
+    "many": "{count} Аптек"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "one": "{count} Ремесленая",
+    "few": "{count} Ремесленые",
+    "many": "{count} Ремесленых"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "one": "{count} Ремесленая",
+    "few": "{count} Ремесленые",
+    "many": "{count} Ремесленых"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "one": "{count} Пекарня",
+    "few": "{count} Пекарни",
+    "many": "{count} Пекарен"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "one": "{count} Пекарня",
+    "few": "{count} Пекарни",
+    "many": "{count} Пекарен"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "one": "{count} Логово нетопырей",
+    "few": "{count} Логова нетопырей",
+    "many": "{count} Логов нетопырей"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "one": "{count} Логово нетопырей",
+    "few": "{count} Логова нетопырей",
+    "many": "{count} Логов нетопырей"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "one": "{count} Баня",
+    "few": "{count} Бани",
+    "many": "{count} Бань"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "one": "{count} Баня",
+    "few": "{count} Бани",
+    "many": "{count} Бань"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "one": "{count} Столовая",
+    "few": "{count} Столовые",
+    "many": "{count} Столовых"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "one": "{count} Столовая",
+    "few": "{count} Столовые",
+    "many": "{count} Столовых"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "one": "{count} Бобровая хатка",
+    "few": "{count} Бобровые хатки",
+    "many": "{count} Бобровых хаток"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "one": "{count} Бобровая хатка",
+    "few": "{count} Бобровые хатки",
+    "many": "{count} Бобровых хаток"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "one": "{count} Большое укрытие",
+    "few": "{count} Больших укрытия",
+    "many": "{count} Больших укрытий"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "one": "{count} Большое укрытие",
+    "few": "{count} Больших укрытия",
+    "many": "{count} Больших укрытий"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "one": "{count} Пивоварня",
+    "few": "{count} Пивоварни",
+    "many": "{count} Пивоварен"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "one": "{count} Пивоварня",
+    "few": "{count} Пивоварни",
+    "many": "{count} Пивоварен"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "one": "{count} Кирпичная печь",
+    "few": "{count} Кирпичные печи",
+    "many": "{count} Кирпичных печей"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "one": "{count} Кирпичная печь",
+    "few": "{count} Кирпичные печи",
+    "many": "{count} Кирпичных печей"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "one": "{count} Кирпичный завод",
+    "few": "{count} Кирпичных завода",
+    "many": "{count} Кирпичных заводов"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "one": "{count} Кирпичный завод",
+    "few": "{count} Кирпичных завода",
+    "many": "{count} Кирпичных заводов"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "one": "{count} Соляное производство",
+    "few": "{count} Соляных производства",
+    "many": "{count} Соляных производств"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "one": "{count} Соляное производство",
+    "few": "{count} Соляных производства",
+    "many": "{count} Соляных производств"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "one": "{count} Мясницкая",
+    "few": "{count} Мясницкие",
+    "many": "{count} Мясницких"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "one": "{count} Мясницкая",
+    "few": "{count} Мясницкие",
+    "many": "{count} Мясницких"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "one": "{count} Консервная фабрика",
+    "few": "{count} Консервные фабрики",
+    "many": "{count} Консервных фабрик"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "one": "{count} Консервная фабрика",
+    "few": "{count} Консервные фабрики",
+    "many": "{count} Консервных фабрик"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "one": "{count} Плотницкая",
+    "few": "{count} Плотницкие",
+    "many": "{count} Плотницких"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "one": "{count} Плотницкая",
+    "few": "{count} Плотницкие",
+    "many": "{count} Плотницких"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "one": "{count} Погреб",
+    "few": "{count} Погреба",
+    "many": "{count} Погребов"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "one": "{count} Погреб",
+    "few": "{count} Погреба",
+    "many": "{count} Погребов"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "one": "{count} Зал клана",
+    "few": "{count} Зала клана",
+    "many": "{count} Залов клана"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "one": "{count} Зал клана",
+    "few": "{count} Зала клана",
+    "many": "{count} Залов клана"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "one": "{count} Глиняный карьер",
+    "few": "{count} Глиняных карьера",
+    "many": "{count} Глиняных карьеров"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "one": "{count} Глиняный карьер",
+    "few": "{count} Глиняных карьера",
+    "many": "{count} Глиняных карьеров"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "one": "{count} Сапожник",
+    "few": "{count} Сапожника",
+    "many": "{count} Сапожников"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "one": "{count} Сапожник",
+    "few": "{count} Сапожника",
+    "many": "{count} Сапожников"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "one": "{count} Кухня",
+    "few": "{count} Кухни",
+    "many": "{count} Кухонь"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "one": "{count} Кухня",
+    "few": "{count} Кухни",
+    "many": "{count} Кухонь"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "one": "{count} Бондарня",
+    "few": "{count} Бондарни",
+    "many": "{count} Бондарен"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "one": "{count} Бондарня",
+    "few": "{count} Бондарни",
+    "many": "{count} Бондарен"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "one": "{count} Кустарная мастерская",
+    "few": "{count} Кустарные мастерские",
+    "many": "{count} Кустарных мастерских"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "one": "{count} Винокурня",
+    "few": "{count} Винокурни",
+    "many": "{count} Винокурен"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "one": "{count} Винокурня",
+    "few": "{count} Винокурни",
+    "many": "{count} Винокурен"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "one": "{count} Хижина друида",
+    "few": "{count} Хижины друида",
+    "many": "{count} Хижин друида"
+  },
+  "plurals.relic.Ruined Druid": {
+    "one": "{count} Хижина друида",
+    "few": "{count} Хижины друида",
+    "many": "{count} Хижин друида"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "one": "{count} Усадьба",
+    "few": "{count} Усадьбы",
+    "many": "{count} Усадеб"
+  },
+  "plurals.relic.Ruined Farm": {
+    "one": "{count} Усадьба",
+    "few": "{count} Усадьбы",
+    "many": "{count} Усадеб"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "one": "{count} Монастырь",
+    "few": "{count} Монастыря",
+    "many": "{count} Монастырей"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "one": "{count} Полевая кухня",
+    "few": "{count} Полевые кухни",
+    "many": "{count} Полевых кухонь"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "one": "{count} Кузница",
+    "few": "{count} Кузницы",
+    "many": "{count} Кузниц"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "one": "{count} Кузница",
+    "few": "{count} Кузницы",
+    "many": "{count} Кузниц"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "one": "{count} Рыбацкая хижина",
+    "few": "{count} Рыбацкие хижины",
+    "many": "{count} Рыбацких хижин"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "one": "{count} Рыбацкая хижина",
+    "few": "{count} Рыбацкие хижины",
+    "many": "{count} Рыбацких хижин"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "one": "{count} Рыбацкая хижина",
+    "few": "{count} Рыбацкие хижины",
+    "many": "{count} Рыбацких хижин"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "one": "{count} Лагерь собирателей",
+    "few": "{count} Лагеря собирателей",
+    "many": "{count} Лагерей собирателей"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "one": "{count} Лагерь собирателей",
+    "few": "{count} Лагеря собирателей",
+    "many": "{count} Лагерей собирателей"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "one": "{count} Лагерь собирателей",
+    "few": "{count} Лагеря собирателей",
+    "many": "{count} Лагерей собирателей"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "one": "{count} Форум",
+    "few": "{count} Форума",
+    "many": "{count} Форумов"
+  },
+  "plurals.relic.Ruined Forum": {
+    "one": "{count} Форум",
+    "few": "{count} Форума",
+    "many": "{count} Форумов"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "one": "{count} Лисье логово",
+    "few": "{count} Лисьих логова",
+    "many": "{count} Лисьих логов"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "one": "{count} Лисье логово",
+    "few": "{count} Лисьих логова",
+    "many": "{count} Лисьих логов"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "one": "{count} Жабье жилище",
+    "few": "{count} Жабьих жилища",
+    "many": "{count} Жабьих жилищ"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "one": "{count} Горн",
+    "few": "{count} Горна",
+    "many": "{count} Горнов"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "one": "{count} Горн",
+    "few": "{count} Горна",
+    "many": "{count} Горнов"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "one": "{count} Амбар",
+    "few": "{count} Амбара",
+    "many": "{count} Амбаров"
+  },
+  "plurals.relic.Ruined Granary": {
+    "one": "{count} Амбар",
+    "few": "{count} Амбара",
+    "many": "{count} Амбаров"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "one": "{count} Теплица",
+    "few": "{count} Теплицы",
+    "many": "{count} Теплиц"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "one": "{count} Теплица",
+    "few": "{count} Теплицы",
+    "many": "{count} Теплиц"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "one": "{count} Мангальная зона",
+    "few": "{count} Мангальные зоны",
+    "many": "{count} Мангальных зон"
+  },
+  "plurals.relic.Ruined Grill": {
+    "one": "{count} Мангальная зона",
+    "few": "{count} Мангальные зоны",
+    "many": "{count} Мангальных зон"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "one": "{count} Хижина лесника",
+    "few": "{count} Хижины лесника",
+    "many": "{count} Хижин лесника"
+  },
+  "plurals.relic.Ruined Grove": {
+    "one": "{count} Хижина лесника",
+    "few": "{count} Хижины лесника",
+    "many": "{count} Хижин лесника"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "one": "{count} Дом гильдии",
+    "few": "{count} Дома гильдии",
+    "many": "{count} Домов гильдии"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "one": "{count} Дом гильдии",
+    "few": "{count} Дома гильдии",
+    "many": "{count} Домов гильдии"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "one": "{count} Дом гарпий",
+    "few": "{count} Дома гарпий",
+    "many": "{count} Домов гарпий"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "one": "{count} Дом гарпий",
+    "few": "{count} Дома гарпий",
+    "many": "{count} Домов гарпий"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "one": "{count} Лагерь жнецов",
+    "few": "{count} Лагеря жнецов",
+    "many": "{count} Лагерей жнецов"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "one": "{count} Лагерь жнецов",
+    "few": "{count} Лагеря жнецов",
+    "many": "{count} Лагерей жнецов"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "one": "{count} Сад трав",
+    "few": "{count} Сада трав",
+    "many": "{count} Садов трав"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "one": "{count} Сад трав",
+    "few": "{count} Сада трав",
+    "many": "{count} Садов трав"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "one": "{count} Лагерь травников",
+    "few": "{count} Лагеря травников",
+    "many": "{count} Лагерей травников"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "one": "{count} Лагерь травников",
+    "few": "{count} Лагеря травников",
+    "many": "{count} Лагерей травников"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "one": "{count} Лагерь травников",
+    "few": "{count} Лагеря травников",
+    "many": "{count} Лагерей травников"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "one": "{count} Дом людей",
+    "few": "{count} Дома людей",
+    "many": "{count} Домов людей"
+  },
+  "plurals.relic.Ruined Human House": {
+    "one": "{count} Дом людей",
+    "few": "{count} Дома людей",
+    "many": "{count} Домов людей"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "one": "{count} Сушильня",
+    "few": "{count} Сушильни",
+    "many": "{count} Сушилен"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "one": "{count} Сушильня",
+    "few": "{count} Сушильни",
+    "many": "{count} Сушилен"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "one": "{count} Кожевенная мастерская",
+    "few": "{count} Кожевенные мастерские",
+    "many": "{count} Кожевенных мастерских"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "one": "{count} Кожевенная мастерская",
+    "few": "{count} Кожевенные мастерские",
+    "many": "{count} Кожевенных мастерских"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "one": "{count} Дом ящеров",
+    "few": "{count} Дома ящеров",
+    "many": "{count} Домов ящеров"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "one": "{count} Дом ящеров",
+    "few": "{count} Дома ящеров",
+    "many": "{count} Домов ящеров"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "one": "{count} Лесопилка",
+    "few": "{count} Лесопилки",
+    "many": "{count} Лесопилок"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "one": "{count} Лесопилка",
+    "few": "{count} Лесопилки",
+    "many": "{count} Лесопилок"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "one": "{count} Временный пост",
+    "few": "{count} Временных поста",
+    "many": "{count} Временных постов"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "one": "{count} Мануфактура",
+    "few": "{count} Мануфактуры",
+    "many": "{count} Мануфактур"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "one": "{count} Мануфактура",
+    "few": "{count} Мануфактуры",
+    "many": "{count} Мануфактур"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "one": "{count} Рынок",
+    "few": "{count} Рынка",
+    "many": "{count} Рынков"
+  },
+  "plurals.relic.Ruined Market": {
+    "one": "{count} Рынок",
+    "few": "{count} Рынка",
+    "many": "{count} Рынков"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "one": "{count} Шахта",
+    "few": "{count} Шахты",
+    "many": "{count} Шахт"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "one": "{count} Монастырь",
+    "few": "{count} Монастыря",
+    "many": "{count} Монастырей"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "one": "{count} Монастырь",
+    "few": "{count} Монастыря",
+    "many": "{count} Монастырей"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "one": "{count} Кладовая",
+    "few": "{count} Кладовые",
+    "many": "{count} Кладовых"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "one": "{count} Кладовая",
+    "few": "{count} Кладовые",
+    "many": "{count} Кладовых"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "one": "{count} Плантация",
+    "few": "{count} Плантации",
+    "many": "{count} Плантаций"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "one": "{count} Плантация",
+    "few": "{count} Плантации",
+    "many": "{count} Плантаций"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "one": "{count} Пресс",
+    "few": "{count} Пресса",
+    "many": "{count} Прессов"
+  },
+  "plurals.relic.Ruined Press": {
+    "one": "{count} Пресс",
+    "few": "{count} Пресса",
+    "many": "{count} Прессов"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "one": "{count} Кладовщик",
+    "few": "{count} Кладовщика",
+    "many": "{count} Кладовщиков"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "one": "{count} Кладовщик",
+    "few": "{count} Кладовщика",
+    "many": "{count} Кладовщиков"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "one": "{count} Дождесборник",
+    "few": "{count} Дождесборника",
+    "many": "{count} Дождесборников"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "one": "{count} Дождевая мельница",
+    "few": "{count} Дождевые мельницы",
+    "many": "{count} Дождевых мельниц"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "one": "{count} Дождевая мельница",
+    "few": "{count} Дождевые мельницы",
+    "many": "{count} Дождевых мельниц"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "one": "{count} Ранчо",
+    "few": "{count} Ранчо",
+    "many": "{count} Ранчо"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "one": "{count} Ранчо",
+    "few": "{count} Ранчо",
+    "many": "{count} Ранчо"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "one": "{count} Мастерская писаря",
+    "few": "{count} Мастерские писаря",
+    "many": "{count} Мастерских писаря"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "one": "{count} Мастерская писаря",
+    "few": "{count} Мастерские писаря",
+    "many": "{count} Мастерских писаря"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "one": "{count} Швейная мастерская",
+    "few": "{count} Швейные мастерские",
+    "many": "{count} Швейных мастерских"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "one": "{count} Швейная мастерская",
+    "few": "{count} Швейные мастерские",
+    "many": "{count} Швейных мастерских"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "one": "{count} Укрытие",
+    "few": "{count} Укрытия",
+    "many": "{count} Укрытий"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "one": "{count} Укрытие",
+    "few": "{count} Укрытия",
+    "many": "{count} Укрытий"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "one": "{count} Маленькая ферма",
+    "few": "{count} Маленькие фермы",
+    "many": "{count} Маленьких ферм"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "one": "{count} Маленькая ферма",
+    "few": "{count} Маленькие фермы",
+    "many": "{count} Маленьких ферм"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "one": "{count} Плавильня",
+    "few": "{count} Плавильни",
+    "many": "{count} Плавилен"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "one": "{count} Плавильня",
+    "few": "{count} Плавильни",
+    "many": "{count} Плавилен"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "one": "{count} Коптильня",
+    "few": "{count} Коптильни",
+    "many": "{count} Коптилен"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "one": "{count} Коптильня",
+    "few": "{count} Коптильни",
+    "many": "{count} Коптилен"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "one": "{count} Штамповочная",
+    "few": "{count} Штамповочные",
+    "many": "{count} Штамповочных"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "one": "{count} Штамповочная",
+    "few": "{count} Штамповочные",
+    "many": "{count} Штамповочных"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "one": "{count} Лагерь каменотесов",
+    "few": "{count} Лагеря каменотесов",
+    "many": "{count} Лагерей каменотесов"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "one": "{count} Лагерь каменотесов",
+    "few": "{count} Лагеря каменотесов",
+    "many": "{count} Лагерей каменотесов"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "one": "{count} Малый склад",
+    "few": "{count} Малых склада",
+    "many": "{count} Малых складов"
+  },
+  "plurals.relic.Ruined Storage": {
+    "one": "{count} Малый склад",
+    "few": "{count} Малых склада",
+    "many": "{count} Малых складов"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "one": "{count} Пункт снабжения",
+    "few": "{count} Пункта снабжения",
+    "many": "{count} Пунктов снабжения"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "one": "{count} Пункт снабжения",
+    "few": "{count} Пункта снабжения",
+    "many": "{count} Пунктов снабжения"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "one": "{count} Таверна",
+    "few": "{count} Таверны",
+    "many": "{count} Таверн"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "one": "{count} Таверна",
+    "few": "{count} Таверны",
+    "many": "{count} Таверн"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "one": "{count} Врачай",
+    "few": "{count} Врачая",
+    "many": "{count} Врачаев"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "one": "{count} Врачай",
+    "few": "{count} Врачая",
+    "many": "{count} Врачаев"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "one": "{count} Чайная",
+    "few": "{count} Чайные",
+    "many": "{count} Чайных"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "one": "{count} Чайная",
+    "few": "{count} Чайные",
+    "many": "{count} Чайных"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "one": "{count} Храм",
+    "few": "{count} Храма",
+    "many": "{count} Храмов"
+  },
+  "plurals.relic.Ruined Temple": {
+    "one": "{count} Храм",
+    "few": "{count} Храма",
+    "many": "{count} Храмов"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "one": "{count} Полевая инженерная станция",
+    "few": "{count} Полевые инженерные станции",
+    "many": "{count} Полевых инженерных станций"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "one": "{count} Красильня",
+    "few": "{count} Красильни",
+    "many": "{count} Красилен"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "one": "{count} Красильня",
+    "few": "{count} Красильни",
+    "many": "{count} Красилен"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "one": "{count} Мастерская",
+    "few": "{count} Мастерские",
+    "many": "{count} Мастерских"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "one": "{count} Мастерская",
+    "few": "{count} Мастерские",
+    "many": "{count} Мастерских"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "one": "{count} Лавка инструментов",
+    "few": "{count} Лавки инструментов",
+    "many": "{count} Лавок инструментов"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "one": "{count} Лавка инструментов",
+    "few": "{count} Лавки инструментов",
+    "many": "{count} Лавок инструментов"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "one": "{count} Торговый пост",
+    "few": "{count} Торговых поста",
+    "many": "{count} Торговых постов"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "one": "{count} Лагерь охотников",
+    "few": "{count} Лагеря охотников",
+    "many": "{count} Лагерей охотников"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "one": "{count} Лагерь охотников",
+    "few": "{count} Лагеря охотников",
+    "many": "{count} Лагерей охотников"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "one": "{count} Лагерь охотников",
+    "few": "{count} Лагеря охотников",
+    "many": "{count} Лагерей охотников"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "one": "{count} Ткацкая мастерская",
+    "few": "{count} Ткацкие мастерские",
+    "many": "{count} Ткацких мастерских"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "one": "{count} Ткацкая мастерская",
+    "few": "{count} Ткацкие мастерские",
+    "many": "{count} Ткацких мастерских"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "one": "{count} Лагерь дровосеков",
+    "few": "{count} Лагеря дровосеков",
+    "many": "{count} Лагерей дровосеков"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "one": "{count} Лагерь дровосеков",
+    "few": "{count} Лагеря дровосеков",
+    "many": "{count} Лагерей дровосеков"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "one": "{count} Цех",
+    "few": "{count} Цеха",
+    "many": "{count} Цехов"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "one": "{count} Цех",
+    "few": "{count} Цеха",
+    "many": "{count} Цехов"
+  },
+  "plurals.relic.Black Stag": {
+    "one": "{count} Чёрный олень с сокровищем",
+    "few": "{count} Чёрных оленя с сокровищем",
+    "many": "{count} Чёрных оленей с сокровищем"
+  },
+  "plurals.relic.Gold Stag": {
+    "one": "{count} Золотой олень с сокровищем",
+    "few": "{count} Золотых оленя с сокровищем",
+    "many": "{count} Золотых оленей с сокровищем"
+  },
+  "plurals.relic.White Stag": {
+    "one": "{count} Королевский олень с сокровищем",
+    "few": "{count} Королевских оленя с сокровищем",
+    "many": "{count} Королевских оленей с сокровищем"
+  },
+  "plurals.relic.Gargoyle": {
+    "one": "{count} Окаменевшая горгулья",
+    "few": "{count} Окаменевшие горгульи",
+    "many": "{count} Окаменевших горгулий"
+  },
+  "plurals.relic.Giant Stormbird": {
+    "one": "{count} Огромное гнездо буревестника",
+    "few": "{count} Огромных гнезда буревестника",
+    "many": "{count} Огромных гнёзд буревестника"
+  },
+  "plurals.relic.Termite Burrow": {
+    "one": "{count} Нора камнезубых термитов",
+    "few": "{count} Норы камнезубых термитов",
+    "many": "{count} Нор камнезубых термитов"
+  },
+  "plurals.relic.Toxic Slug": {
+    "one": "{count} Скрытень",
+    "few": "{count} Скрытня",
+    "many": "{count} Скрытней"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "one": "{count} Бродячий торговец — отшельник",
+    "few": "{count} Бродячих торговца — отшельника",
+    "many": "{count} Бродячих торговцев — отшельников"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "one": "{count} Бродячий торговец — провидец",
+    "few": "{count} Бродячих торговца — провидца",
+    "many": "{count} Бродячих торговцев — провидцев"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "one": "{count} Бродячий торговец — шаман",
+    "few": "{count} Бродячих торговца — шамана",
+    "many": "{count} Бродячих торговцев — шаманов"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "one": "{count} Чёрный олень с сокровищем",
+    "few": "{count} Чёрных оленя с сокровищем",
+    "many": "{count} Чёрных оленей с сокровищем"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "one": "{count} Призрачный олень",
+    "few": "{count} Призрачных оленя",
+    "many": "{count} Призрачных оленей"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "one": "{count} Золотой олень с сокровищем",
+    "few": "{count} Золотых оленя с сокровищем",
+    "many": "{count} Золотых оленей с сокровищем"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "one": "{count} Королевский олень с сокровищем",
+    "few": "{count} Королевских оленя с сокровищем",
+    "many": "{count} Королевских оленей с сокровищем"
+  },
+  "plurals.relic.War Beast Cage": {
+    "one": "{count} Разрушенная клетка боевого зверя",
+    "few": "{count} Разрушенные клетки боевого зверя",
+    "many": "{count} Разрушенных клеток боевого зверя"
+  },
+  "plurals.relic.Wildfire": {
+    "one": "{count} Огневик",
+    "few": "{count} Огневика",
+    "many": "{count} Огневиков"
+  }
+}

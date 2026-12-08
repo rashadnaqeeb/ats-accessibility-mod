@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Речь",
+  "speech.voice": "Голос",
+  "speech.voice.auto": "Автоматически (ваш скринридер или голос по умолчанию)",
+  "speech.voice.category_auto": "{category}: по умолчанию",
+  "speech.voice.not_running": "{voice} (не запущено)",
+  "speech.voice.unknown": "Неизвестный голос",
+  "speech.voice.none": "нет голоса",
+  "speech.category.screen_readers": "Скринридеры",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "Голоса OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Буфер обмена",
+  "speech.params": "Параметры голоса",
+  "speech.params.rate": "Скорость",
+  "speech.params.pitch": "Высота",
+  "speech.params.volume": "Громкость",
+  "speech.reset": "Речь сброшена: {voice}"
+}

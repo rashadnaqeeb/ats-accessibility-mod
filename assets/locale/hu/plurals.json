@@ -1,0 +1,1370 @@
+{
+  "plurals.times": {
+    "other": "{name} {count} darab"
+  },
+  "plurals.grass.Grass": {
+    "other": "{count} mező Termőföld"
+  },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "other": "{count} Ősi előbúza"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "other": "{count} Halott leviatán"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "other": "{count} Óriási előgomba"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "other": "{count} Bozótos kőlelőhely (nagy)"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "other": "{count} Bozótos kőlelőhely (kicsi)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "other": "{count} Nádmező (nagy)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "other": "{count} Nádmező (kicsi)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "other": "{count} Agyaglelőhely (nagy)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "other": "{count} Agyaglelőhely (kicsi)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "other": "{count} Tengervelő-lelőhely (nagy)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "other": "{count} Tengervelő-lelőhely (kicsi)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "other": "{count} Kőlelőhely (nagy)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "other": "{count} Kőlelőhely (kicsi)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "other": "{count} Kőlelőhely (kicsi)"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "other": "{count} Lenmező (nagy)"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "other": "{count} Lenmező (kicsi)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "other": "{count} Pióca tenyészanya (nagy)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "other": "{count} Pióca tenyészanya (kicsi)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "other": "{count} Féregnyelvfészek (nagy)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "other": "{count} Féregnyelvfészek (kicsi)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "other": "{count} Gyepkalapos gomba (nagy)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "other": "{count} Gyepkalapos gomba (kicsi)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "other": "{count} Kígyófészek (nagy)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "other": "{count} Kígyófészek (kicsi)"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "other": "{count} Gyógyfűgóc (nagy)"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "other": "{count} Gyógyfűgóc (kicsi)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "other": "{count} Mocsári búzamező (nagy)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "other": "{count} Mocsári búzamező (kicsi)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "other": "{count} Harmatszem bokor (nagy)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "other": "{count} Harmatszem bokor (kicsi)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "other": "{count} Vérzőfog gomba (nagy)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "other": "{count} Vérzőfog gomba (kicsi)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "other": "{count} Gyökérlelőhely (nagy)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "other": "{count} Gyökérlelőhely (kicsi)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "other": "{count} Szemerkeszárny fészek (nagy)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "other": "{count} Szemerkeszárny fészek (kicsi)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "other": "{count} Brokkolimoha-csomó (nagy)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "other": "{count} Brokkolimoha-csomó (kicsi)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "other": "{count} Nyálkáshátú tenyészanya (nagy)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "other": "{count} Nyálkáshátú tenyészanya (kicsi)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "other": "{count} Féregnyelvfészek (nagy)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "other": "{count} Féregnyelvfészek (kicsi)"
+  },
+  "plurals.ore.Coal Ore": {
+    "other": "{count} Széntelér"
+  },
+  "plurals.ore.Copper Ore": {
+    "other": "{count} Réz telér"
+  },
+  "plurals.ore.Salt Ore": {
+    "other": "{count} Sótelér"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "other": "{count} Derült vízgejzír"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "other": "{count} Szemerkésvíz-gejzír"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "other": "{count} Viharos vízgejzír"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "other": "{count} Algató (nagy)"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "other": "{count} Algató (kicsi)"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "other": "{count} Mennydörgőhaltó (nagy)"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "other": "{count} Mennydörgőhaltó (kicsi)"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "other": "{count} Rézszárnyúpisztráng-tó (nagy)"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "other": "{count} Rézszárnyúpisztráng-tó (kicsi)"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "other": "{count} Mély tó"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "other": "{count} Vésetes monolit"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "other": "{count} Vésetes monolit"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "other": "{count} Vésetes monolit"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "other": "{count} Vésetes monolit"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "other": "{count} Vésetes monolit"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "other": "{count} Vésetes monolit"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "other": "{count} Vésetes monolit"
+  },
+  "plurals.building.Path": {
+    "other": "{count} Ösvény"
+  },
+  "plurals.building.Paved Road": {
+    "other": "{count} Kőút"
+  },
+  "plurals.building.Farmfield": {
+    "other": "{count} Szántóföld"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "other": "{count} Favágótábor"
+  },
+  "plurals.building.Rain Catcher": {
+    "other": "{count} Esőgyűjtő"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "other": "{count} Fejlett esőgyűjtő"
+  },
+  "plurals.building.Fence": {
+    "other": "{count} Kerítés"
+  },
+  "plurals.building.Barrels": {
+    "other": "{count} Hordó"
+  },
+  "plurals.building.Lamp": {
+    "other": "{count} Lámpás"
+  },
+  "plurals.building.Crates": {
+    "other": "{count} Láda"
+  },
+  "plurals.building.Road Sign": {
+    "other": "{count} Útjelző tábla"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "other": "{count} Esőműves hordó"
+  },
+  "plurals.building.Water Barrels": {
+    "other": "{count} Vizeshordó"
+  },
+  "plurals.building.CornerFence": {
+    "other": "{count} Kerítéssarok"
+  },
+  "plurals.building.Alchemist Hut": {
+    "other": "{count} Alkimistakunyhó"
+  },
+  "plurals.building.Artisan": {
+    "other": "{count} Kézműves"
+  },
+  "plurals.building.Brewery": {
+    "other": "{count} Főzde"
+  },
+  "plurals.building.Brick Oven": {
+    "other": "{count} Téglakemence"
+  },
+  "plurals.building.Brickyard": {
+    "other": "{count} Téglagyár"
+  },
+  "plurals.building.Carpenter": {
+    "other": "{count} Ács"
+  },
+  "plurals.building.Clothier": {
+    "other": "{count} Posztókereskedő"
+  },
+  "plurals.building.Cobbler": {
+    "other": "{count} Suszter"
+  },
+  "plurals.building.Cooperage": {
+    "other": "{count} Kádárműhely"
+  },
+  "plurals.building.Distillery": {
+    "other": "{count} Szeszfőzde"
+  },
+  "plurals.building.Druid": {
+    "other": "{count} Druidakunyhó"
+  },
+  "plurals.building.Kiln": {
+    "other": "{count} Kemence"
+  },
+  "plurals.building.Leatherworks": {
+    "other": "{count} Tímár"
+  },
+  "plurals.building.Lumbermill": {
+    "other": "{count} Fűrészmalom"
+  },
+  "plurals.building.Manufactory": {
+    "other": "{count} Manufaktúra"
+  },
+  "plurals.building.Press": {
+    "other": "{count} Présház"
+  },
+  "plurals.building.Provisioner": {
+    "other": "{count} Ellátó"
+  },
+  "plurals.building.Scribe": {
+    "other": "{count} Írnok"
+  },
+  "plurals.building.Smelter": {
+    "other": "{count} Olvasztár"
+  },
+  "plurals.building.Smithy": {
+    "other": "{count} Kovácsműhely"
+  },
+  "plurals.building.Stamping Mill": {
+    "other": "{count} Verőmalom"
+  },
+  "plurals.building.Supplier": {
+    "other": "{count} Szállító"
+  },
+  "plurals.building.Tea House": {
+    "other": "{count} Teaház"
+  },
+  "plurals.building.Tinctury": {
+    "other": "{count} Tinktúrakészítő"
+  },
+  "plurals.building.Tinkerer": {
+    "other": "{count} Barkácsműhely"
+  },
+  "plurals.building.Toolshop": {
+    "other": "{count} Szerszámkészítő"
+  },
+  "plurals.building.Weaver": {
+    "other": "{count} Takács"
+  },
+  "plurals.building.Workshop": {
+    "other": "{count} Műhely"
+  },
+  "plurals.building.Harvester Camp": {
+    "other": "{count} Betakarítótábor"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "other": "{count} Kőfaragótábor"
+  },
+  "plurals.building.Blight Post": {
+    "other": "{count} Üszögőrs"
+  },
+  "plurals.building.Crude Workstation": {
+    "other": "{count} Kezdetleges munkaállomás"
+  },
+  "plurals.building.Makeshift Post": {
+    "other": "{count} Szükségállomás"
+  },
+  "plurals.building.Apothecary": {
+    "other": "{count} Apotekárius"
+  },
+  "plurals.building.Bakery": {
+    "other": "{count} Pékség"
+  },
+  "plurals.building.Beanery": {
+    "other": "{count} Babfőzde"
+  },
+  "plurals.building.Butcher": {
+    "other": "{count} Mészáros"
+  },
+  "plurals.building.Cellar": {
+    "other": "{count} Pince"
+  },
+  "plurals.building.Cookhouse": {
+    "other": "{count} Kifőzde"
+  },
+  "plurals.building.Furnace": {
+    "other": "{count} Kohó"
+  },
+  "plurals.building.Granary": {
+    "other": "{count} Magtár"
+  },
+  "plurals.building.Grill": {
+    "other": "{count} Grill"
+  },
+  "plurals.building.Pantry": {
+    "other": "{count} Éléskamra"
+  },
+  "plurals.building.Rain Mill": {
+    "other": "{count} Esőmalom"
+  },
+  "plurals.building.Ranch": {
+    "other": "{count} Farm"
+  },
+  "plurals.building.Smokehouse": {
+    "other": "{count} Füstölőház"
+  },
+  "plurals.building.Cannery": {
+    "other": "{count} Konzervgyár"
+  },
+  "plurals.building.Forager's Camp": {
+    "other": "{count} Gyűjtögetőtábor"
+  },
+  "plurals.building.Trapper's Camp": {
+    "other": "{count} Csapdavetőtábor"
+  },
+  "plurals.building.Fishing Hut": {
+    "other": "{count} Halászkunyhó"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "other": "{count} Füvésztábor"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "other": "{count} Kis gyűjtögetőtábor"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "other": "{count} Kis csapdavetőtábor"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "other": "{count} Kis füvésztábor"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "other": "{count} Kis halászkunyhó"
+  },
+  "plurals.building.Field Kitchen": {
+    "other": "{count} Nyári konyha"
+  },
+  "plurals.building.Shelter": {
+    "other": "{count} Menedék"
+  },
+  "plurals.building.Beaver House": {
+    "other": "{count} Hódház"
+  },
+  "plurals.building.Human House": {
+    "other": "{count} Emberház"
+  },
+  "plurals.building.Lizard House": {
+    "other": "{count} Gyíkház"
+  },
+  "plurals.building.Harpy House": {
+    "other": "{count} Hárpiaház"
+  },
+  "plurals.building.Fox House": {
+    "other": "{count} Rókaház"
+  },
+  "plurals.building.Frog House": {
+    "other": "{count} Békaház"
+  },
+  "plurals.building.Bath House": {
+    "other": "{count} Fürdőház"
+  },
+  "plurals.building.Clan Hall": {
+    "other": "{count} Kláncsarnok"
+  },
+  "plurals.building.Academy": {
+    "other": "{count} Akadémia"
+  },
+  "plurals.building.Forum": {
+    "other": "{count} Fórum"
+  },
+  "plurals.building.Guild House": {
+    "other": "{count} Céhház"
+  },
+  "plurals.building.Market": {
+    "other": "{count} Piac"
+  },
+  "plurals.building.Monastery": {
+    "other": "{count} Kolostor"
+  },
+  "plurals.building.Tavern": {
+    "other": "{count} Kocsma"
+  },
+  "plurals.building.Tea Doctor": {
+    "other": "{count} Vajákos"
+  },
+  "plurals.building.Temple": {
+    "other": "{count} Templom"
+  },
+  "plurals.building.Altar": {
+    "other": "{count} Elfeledett oltár"
+  },
+  "plurals.building.Trading Post": {
+    "other": "{count} Kereskedőállomás"
+  },
+  "plurals.building.Seal": {
+    "other": "{count} Ősi pecsét"
+  },
+  "plurals.building.Port": {
+    "other": "{count} Kósza kikötő"
+  },
+  "plurals.building.Biome Poro": {
+    "other": "{count} Óriás bolyhoscsőr"
+  },
+  "plurals.building.Bat House": {
+    "other": "{count} Denevérlak"
+  },
+  "plurals.building.Biome Perk Crafter": {
+    "other": "{count} Sarokkőkohó"
+  },
+  "plurals.relic.Blight Bomb": {
+    "other": "{count} Üszögbomba"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "other": "{count} Ünnepi csarnok"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "other": "{count} Ünnepi csarnok"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "other": "{count} Ünnepi csarnok"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "other": "{count} Ősi temetkezési hely"
+  },
+  "plurals.relic.AncientGate": {
+    "other": "{count} Sötét kapu"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "other": "{count} Ősi szentély"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "other": "{count} Elfeledett kripta"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "other": "{count} Nyitott boltozat"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "other": "{count} Ősi szentély"
+  },
+  "plurals.relic.Scorpion 1": {
+    "other": "{count} Régészeti felfedezés"
+  },
+  "plurals.relic.Scorpion 2": {
+    "other": "{count} Régészeti ásatás"
+  },
+  "plurals.relic.Scorpion 3": {
+    "other": "{count} Régészeti rekonstrukció"
+  },
+  "plurals.relic.Snake 1": {
+    "other": "{count} Régészeti felfedezés"
+  },
+  "plurals.relic.Snake 2": {
+    "other": "{count} Régészeti ásatás"
+  },
+  "plurals.relic.Snake 3": {
+    "other": "{count} Régészeti rekonstrukció"
+  },
+  "plurals.relic.Spider 1": {
+    "other": "{count} Régészeti felfedezés"
+  },
+  "plurals.relic.Spider 2": {
+    "other": "{count} Régészeti ásatás"
+  },
+  "plurals.relic.Spider 3": {
+    "other": "{count} Régészeti rekonstrukció"
+  },
+  "plurals.relic.BatBattleground_T1": {
+    "other": "{count} csoport Leesett denevérbányász"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "other": "{count} csoport Bukott hód kereskedő"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "other": "{count} csoport Elesett róka felderítő"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "other": "{count} csoport Elesett béka építész"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "other": "{count} csoport Elesett hárpia tudós"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "other": "{count} csoport Elesett emberi felfedező"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "other": "{count} csoport Elesett gyíkvadász"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "other": "{count} Vérvirág (klón)"
+  },
+  "plurals.relic.Blightrot": {
+    "other": "{count} Vérvirág"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "other": "{count} Üszögkór üst"
+  },
+  "plurals.relic.Camp_T1": {
+    "other": "{count} Kis táborhely"
+  },
+  "plurals.relic.Camp_T2": {
+    "other": "{count} Nagy táborhely"
+  },
+  "plurals.relic.Caravan_T1": {
+    "other": "{count} Kis elpusztult karaván"
+  },
+  "plurals.relic.Caravan_T2": {
+    "other": "{count} Nagy elpusztult karaván"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "other": "{count} Kis elhagyott készlet"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "other": "{count} Közepes elhagyott készlet"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "other": "{count} Nagy elhagyott készlet"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "other": "{count} Kísértetláda"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "other": "{count} Kísértetláda"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "other": "{count} csoport Szökött elítélt"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "other": "{count} Megrontott karaván"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "other": "{count} Agyaglelőhely (nagy)"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "other": "{count} Agyaglelőhely (kicsi)"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "other": "{count} Harmatszem bokor (nagy)"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "other": "{count} Harmatszem bokor (kicsi)"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "other": "{count} Lenmező (nagy)"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "other": "{count} Lenmező (kicsi)"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "other": "{count} Gyógyfűgóc (nagy)"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "other": "{count} Gyógyfűgóc (kicsi)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "other": "{count} Pióca tenyészanya (nagy)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "other": "{count} Pióca tenyészanya (kicsi)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "other": "{count} Gyepkalapos gomba (nagy)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "other": "{count} Gyepkalapos gomba (kicsi)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "other": "{count} Ősi előbúza"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "other": "{count} Halott leviatán"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "other": "{count} Óriási előgomba"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "other": "{count} Brokkolimoha-csomó (nagy)"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "other": "{count} Brokkolimoha-csomó (kicsi)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "other": "{count} Gyepkalapos gomba (nagy)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "other": "{count} Gyepkalapos gomba (kicsi)"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "other": "{count} Nádmező (nagy)"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "other": "{count} Nádmező (kicsi)"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "other": "{count} Gyökérlelőhely (nagy)"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "other": "{count} Gyökérlelőhely (kicsi)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "other": "{count} Tengervelő-lelőhely (nagy)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "other": "{count} Tengervelő-lelőhely (kicsi)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "other": "{count} Nyálkáshátú tenyészanya (nagy)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "other": "{count} Nyálkáshátú tenyészanya (kicsi)"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "other": "{count} Kígyófészek (nagy)"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "other": "{count} Kígyófészek (kicsi)"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "other": "{count} Kőlelőhely (nagy)"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "other": "{count} Kőlelőhely (kicsi)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "other": "{count} Szemerkeszárny fészek (nagy)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "other": "{count} Szemerkeszárny fészek (kicsi)"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "other": "{count} Mocsári búzamező (nagy)"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "other": "{count} Mocsári búzamező (kicsi)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "other": "{count} Féregnyelvfészek (nagy)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "other": "{count} Féregnyelvfészek (kicsi)"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "other": "{count} Jövendőmondó halember"
+  },
+  "plurals.relic.Rain Totem": {
+    "other": "{count} Esőszellemtotem"
+  },
+  "plurals.relic.Infected Mole": {
+    "other": "{count} Fertőzött árokvakond"
+  },
+  "plurals.relic.Infected Tree": {
+    "other": "{count} Elsorvadt fa"
+  },
+  "plurals.relic.Kelpie": {
+    "other": "{count} Folyami kelpie"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "other": "{count} Hajótörött kereskedő"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "other": "{count} Éhes ködféreg"
+  },
+  "plurals.relic.Mole": {
+    "other": "{count} Árokvakond"
+  },
+  "plurals.relic.Monolith": {
+    "other": "{count} Obeliszk"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "other": "{count} Mérgező gépezet"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "other": "{count} Megkövült fa"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "other": "{count} Füstölgő gépezet"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "other": "{count} Szivárgó üst"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "other": "{count} Villámfogó"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "other": "{count} Elpusztult esőműves öntöde"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "other": "{count} Esőműves fúró"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "other": "{count} Esőműves fúró"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "other": "{count} Esőműves fúró"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "other": "{count} Esőműves fúró"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "other": "{count} Kísértetjárta denevérlak"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "other": "{count} Kísértett hódház"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "other": "{count} Kísértett főzde"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "other": "{count} Kísértetjárta pince"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "other": "{count} Kísértetjárta kádárműhely"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "other": "{count} Kísértetjárta druidakunyhó"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "other": "{count} Kísértetjárta rókaház"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "other": "{count} Kísértett békaház"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "other": "{count} Kísértett céhház"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "other": "{count} Kísértetjárta hárpiaház"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "other": "{count} Kísértett füvészkert"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "other": "{count} Kísértett emberház"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "other": "{count} Kísértetjárta tímárműhely"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "other": "{count} Kísértetjárta gyíkház"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "other": "{count} Kísértett piac"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "other": "{count} Kísértett esőmalom"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "other": "{count} Kísértett kis gazdaság"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "other": "{count} Kísértetjárta olvasztár"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "other": "{count} Kísértett templom"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "other": "{count} Akadémia"
+  },
+  "plurals.relic.Ruined Academy": {
+    "other": "{count} Akadémia"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "other": "{count} Fejlett esőgyűjtő"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "other": "{count} Fejlett esőgyűjtő"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "other": "{count} Alkimistakunyhó"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "other": "{count} Alkimistakunyhó"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "other": "{count} Apotekárius"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "other": "{count} Apotekárius"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "other": "{count} Kézműves"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "other": "{count} Kézműves"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "other": "{count} Pékség"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "other": "{count} Pékség"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "other": "{count} Denevérlak"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "other": "{count} Denevérlak"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "other": "{count} Fürdőház"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "other": "{count} Fürdőház"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "other": "{count} Babfőzde"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "other": "{count} Babfőzde"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "other": "{count} Hódház"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "other": "{count} Hódház"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "other": "{count} Nagy menedék"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "other": "{count} Nagy menedék"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "other": "{count} Főzde"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "other": "{count} Főzde"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "other": "{count} Téglakemence"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "other": "{count} Téglakemence"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "other": "{count} Téglagyár"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "other": "{count} Téglagyár"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "other": "{count} Sósvízmű"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "other": "{count} Sósvízmű"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "other": "{count} Mészáros"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "other": "{count} Mészáros"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "other": "{count} Konzervgyár"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "other": "{count} Konzervgyár"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "other": "{count} Ács"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "other": "{count} Ács"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "other": "{count} Pince"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "other": "{count} Pince"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "other": "{count} Kláncsarnok"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "other": "{count} Kláncsarnok"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "other": "{count} Agyagverem"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "other": "{count} Agyagverem"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "other": "{count} Suszter"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "other": "{count} Suszter"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "other": "{count} Kifőzde"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "other": "{count} Kifőzde"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "other": "{count} Kádárműhely"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "other": "{count} Kádárműhely"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "other": "{count} Kezdetleges munkaállomás"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "other": "{count} Szeszfőzde"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "other": "{count} Szeszfőzde"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "other": "{count} Druidakunyhó"
+  },
+  "plurals.relic.Ruined Druid": {
+    "other": "{count} Druidakunyhó"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "other": "{count} Tanya"
+  },
+  "plurals.relic.Ruined Farm": {
+    "other": "{count} Tanya"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "other": "{count} Kolostor"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "other": "{count} Nyári konyha"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "other": "{count} Finomműves"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "other": "{count} Finomműves"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "other": "{count} Halászkunyhó"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "other": "{count} Halászkunyhó"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "other": "{count} Halászkunyhó"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "other": "{count} Gyűjtögetőtábor"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "other": "{count} Gyűjtögetőtábor"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "other": "{count} Gyűjtögetőtábor"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "other": "{count} Fórum"
+  },
+  "plurals.relic.Ruined Forum": {
+    "other": "{count} Fórum"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "other": "{count} Rókaház"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "other": "{count} Rókaház"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "other": "{count} Békaház"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "other": "{count} Kohó"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "other": "{count} Kohó"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "other": "{count} Magtár"
+  },
+  "plurals.relic.Ruined Granary": {
+    "other": "{count} Magtár"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "other": "{count} Üvegház"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "other": "{count} Üvegház"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "other": "{count} Grill"
+  },
+  "plurals.relic.Ruined Grill": {
+    "other": "{count} Grill"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "other": "{count} Erdészkunyhó"
+  },
+  "plurals.relic.Ruined Grove": {
+    "other": "{count} Erdészkunyhó"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "other": "{count} Céhház"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "other": "{count} Céhház"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "other": "{count} Hárpiaház"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "other": "{count} Hárpiaház"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "other": "{count} Betakarítótábor"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "other": "{count} Betakarítótábor"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "other": "{count} Füvészkert"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "other": "{count} Füvészkert"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "other": "{count} Füvésztábor"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "other": "{count} Füvésztábor"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "other": "{count} Füvésztábor"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "other": "{count} Emberház"
+  },
+  "plurals.relic.Ruined Human House": {
+    "other": "{count} Emberház"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "other": "{count} Kemence"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "other": "{count} Kemence"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "other": "{count} Tímár"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "other": "{count} Tímár"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "other": "{count} Gyíkház"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "other": "{count} Gyíkház"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "other": "{count} Fűrészmalom"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "other": "{count} Fűrészmalom"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "other": "{count} Szükségállomás"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "other": "{count} Manufaktúra"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "other": "{count} Manufaktúra"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "other": "{count} Piac"
+  },
+  "plurals.relic.Ruined Market": {
+    "other": "{count} Piac"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "other": "{count} Bánya"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "other": "{count} Kolostor"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "other": "{count} Kolostor"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "other": "{count} Éléskamra"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "other": "{count} Éléskamra"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "other": "{count} Ültetvény"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "other": "{count} Ültetvény"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "other": "{count} Présház"
+  },
+  "plurals.relic.Ruined Press": {
+    "other": "{count} Présház"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "other": "{count} Ellátó"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "other": "{count} Ellátó"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "other": "{count} Esőgyűjtő"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "other": "{count} Esőmalom"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "other": "{count} Esőmalom"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "other": "{count} Farm"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "other": "{count} Farm"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "other": "{count} Írnok"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "other": "{count} Írnok"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "other": "{count} Posztókereskedő"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "other": "{count} Posztókereskedő"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "other": "{count} Menedék"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "other": "{count} Menedék"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "other": "{count} Kis gazdaság"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "other": "{count} Kis gazdaság"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "other": "{count} Olvasztár"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "other": "{count} Olvasztár"
+  },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "other": "{count} Kovácsműhely"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "other": "{count} Kovácsműhely"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "other": "{count} Füstölőház"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "other": "{count} Füstölőház"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "other": "{count} Verőmalom"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "other": "{count} Verőmalom"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "other": "{count} Kőfaragótábor"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "other": "{count} Kőfaragótábor"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "other": "{count} Kis raktár"
+  },
+  "plurals.relic.Ruined Storage": {
+    "other": "{count} Kis raktár"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "other": "{count} Szállító"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "other": "{count} Szállító"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "other": "{count} Kocsma"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "other": "{count} Kocsma"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "other": "{count} Vajákos"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "other": "{count} Vajákos"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "other": "{count} Teaház"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "other": "{count} Teaház"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "other": "{count} Templom"
+  },
+  "plurals.relic.Ruined Temple": {
+    "other": "{count} Templom"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "other": "{count} Mezőgépészeti állomás"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "other": "{count} Tinktúrakészítő"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "other": "{count} Tinktúrakészítő"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "other": "{count} Barkácsműhely"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "other": "{count} Barkácsműhely"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "other": "{count} Szerszámkészítő"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "other": "{count} Szerszámkészítő"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "other": "{count} Kereskedőállomás"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "other": "{count} Csapdavetőtábor"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "other": "{count} Csapdavetőtábor"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "other": "{count} Csapdavetőtábor"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "other": "{count} Takács"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "other": "{count} Takács"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "other": "{count} Favágótábor"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "other": "{count} Favágótábor"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "other": "{count} Műhely"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "other": "{count} Műhely"
+  },
+  "plurals.relic.Black Stag": {
+    "other": "{count} Fekete kincses szarvas"
+  },
+  "plurals.relic.Gold Stag": {
+    "other": "{count} Arany kincses szarvas"
+  },
+  "plurals.relic.White Stag": {
+    "other": "{count} Királyi kincses szarvas"
+  },
+  "plurals.relic.Gargoyle": {
+    "other": "{count} Megkövült vízköpő"
+  },
+  "plurals.relic.Stormforge": {
+    "other": "{count} Kis viharkohó"
+  },
+  "plurals.relic.Toxic Slug": {
+    "other": "{count} Ólálkodó"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "other": "{count} Vándorló kereskedő – Remete"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "other": "{count} Vándorló kereskedő – Látó"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "other": "{count} Vándorló kereskedő – Sámán"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "other": "{count} Fekete kincses szarvas"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "other": "{count} Szellemszarvas"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "other": "{count} Arany kincses szarvas"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "other": "{count} Királyi kincses szarvas"
+  },
+  "plurals.relic.Wildfire": {
+    "other": "{count} Futótűz"
+  }
+}

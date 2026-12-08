@@ -1,0 +1,69 @@
+{
+  "worldmap.fact": "{label}: {value}",
+  "worldmap.bind.readout.embark": "Indulási állapot és út az utolsó városhoz",
+  "worldmap.bind.readout.cycle": "Ciklus adatai",
+  "worldmap.bind.readout.cycleAnywhere": "Ciklus adatai a világtérkép bármely menüjéből",
+  "worldmap.bind.readout.seals": "Pecsétek adatai",
+  "worldmap.bind.readout.sealsAnywhere": "Pecsétek adatai a világtérkép bármely menüjéből",
+  "worldmap.bind.readout.currenciesAnywhere": "Fellegvár-nyersanyagok a világtérkép bármely menüjéből",
+  "worldmap.bind.readout.level": "Jelenlegi szint",
+  "worldmap.bind.readout.levelAnywhere": "Jelenlegi szint a világtérkép bármely menüjéből",
+  "worldmap.bind.cycle.end": "Ciklus befejezése",
+  "worldmap.bind.tutorials.open": "Oktatójátékok listája",
+  "worldmap.waiting.name": "Rád vár",
+  "worldmap.cycle.name": "Ciklus",
+  "worldmap.cycle.year": "{year}. év",
+  "worldmap.cycle.years_left": {
+    "other": "még {count} év a ciklusból"
+  },
+  "worldmap.cycle.storm": "Közeleg az üszögvihar",
+  "worldmap.cycle.games": "megnyert játékok: {won} per {played}",
+  "worldmap.cycle.city_won": "{name}, győzelem",
+  "worldmap.cycle.city_lost": "{name}, vereség",
+  "worldmap.cycle.end": "Ciklus befejezése",
+  "worldmap.goals.name": "Követett cselekedetek",
+  "worldmap.effects.name": "Ciklushatások",
+  "worldmap.effects.stacks": {
+    "other": "halmozódás: {count}"
+  },
+  "worldmap.seals.name": "Pecsétek",
+  "worldmap.seals.none": "Nincs újrakovácsolt pecsét",
+  "worldmap.seals.highest": "Legmagasabb újrakovácsolt pecsét: {name}",
+  "worldmap.currencies.none": "Nincs Fellegvár-nyersanyag",
+  "worldmap.level.summary": "{level}. szint, még {left} tapasztalat a következő szintig",
+  "worldmap.tutorials.list": "Oktatójátékok megjelenítése",
+  "worldmap.tutorials.completed": "teljesítve",
+  "worldmap.windows.name": "Ablakok",
+  "worldmap.embark.unexplored": "Felfedezetlen",
+  "worldmap.embark.can": "Indulhatsz ide",
+  "worldmap.embark.out_of_reach": "Túl messze",
+  "worldmap.embark.range": "Hatótáv: {count}",
+  "worldmap.embark.at": "Itt: {name}",
+  "worldmap.embark.way": "{name}: {way}",
+  "worldmap.embark.mysteries": "{positive} pozitív, {negative} negatív",
+  "worldmap.embark.deed": "Cselekedet: {name}",
+  "worldmap.embark.caravan": "{number}. karaván",
+  "worldmap.embark.caravan_locked": "Zárolt karaván",
+  "worldmap.embark.unknown_species": "{count} ismeretlen faj",
+  "worldmap.embark.bonus_limit": {
+    "other": "Legfeljebb {count} bónusz"
+  },
+  "worldmap.embark.cost": {
+    "other": "{count} pont"
+  },
+  "worldmap.embark.bonus_picked": "bekapcsolva. {points}",
+  "worldmap.embark.bonus_removed": "kikapcsolva. {points}",
+  "worldmap.embark.town_name": "Település neve",
+  "worldmap.embark.random_name": "Véletlenszerű név",
+  "worldmap.embark.no_caravan": "Előbb válassz karavánt",
+  "worldmap.embark.over_budget": {
+    "other": "{count} ponttal túllépve a keret"
+  },
+  "worldmap.cycleend.ending": "A ciklus véget ér",
+  "worldmap.cycleend.ending.text": "Az üszögvihar végigsöpör a világon",
+  "worldmap.cycleend.new": "Új ciklus. {cycle}",
+  "worldmap.cycleend.exp": "Tapasztalat: {exp} per {target}",
+  "worldmap.resupply.owed": "Választható jutalmak: {count}",
+  "worldmap.resupply.picked_more": "Kiválasztva: {name}. Még {count} választható",
+  "worldmap.modifierpick.kind": "Típus"
+}

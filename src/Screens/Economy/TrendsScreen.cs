@@ -212,8 +212,8 @@ namespace ATSAccessibility.Screens.Economy {
 			int minutes = total / 60, seconds = total % 60;
 			if (total == 0) return Loc.T("economy.trends.latest");
 			if (minutes == 0) return Loc.T("economy.trends.ago.seconds", new { seconds });
-			if (seconds == 0) return Loc.T("economy.trends.ago.minutes", new { minutes });
-			return Loc.T("economy.trends.ago.both", new { minutes, seconds });
+			if (seconds == 0) return Localization.Plurals.Text("economy.trends.ago.minutes", minutes, new { minutes });
+			return Localization.Plurals.Text("economy.trends.ago.both", minutes, new { minutes, seconds });
 		}
 
 		private static string Signed(int amount) => MB.RichTextService.GetFormatedCounter(amount);

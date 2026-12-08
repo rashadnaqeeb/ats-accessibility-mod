@@ -1,0 +1,19 @@
+{
+  "speech.settings": "음성 출력",
+  "speech.voice": "음성",
+  "speech.voice.auto": "자동(사용 중인 스크린 리더 또는 기본 음성)",
+  "speech.voice.category_auto": "{category}: 기본값",
+  "speech.voice.not_running": "{voice}(실행 중 아님)",
+  "speech.voice.unknown": "알 수 없는 음성",
+  "speech.voice.none": "음성 없음",
+  "speech.category.screen_readers": "스크린 리더",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "OneCore 음성",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "클립보드",
+  "speech.params": "음성 설정",
+  "speech.params.rate": "속도",
+  "speech.params.pitch": "높낮이",
+  "speech.params.volume": "음량",
+  "speech.reset": "음성 출력 초기화됨: {voice}"
+}

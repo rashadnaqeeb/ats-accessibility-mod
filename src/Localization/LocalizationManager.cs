@@ -112,6 +112,13 @@ namespace ATSAccessibility.Localization {
 			return fallback;
 		}
 
+		/// <summary>Whether a string stands for this text of the game's (its English value is
+		/// "@gameKey ...").</summary>
+		public static bool StandsFor(string key, string gameKey) {
+			string table = TableOf(key);
+			return table != null && _fallbackTables[table][key].StartsWith("@" + gameKey + " ", StringComparison.Ordinal);
+		}
+
 		private static string GameText(string reference) {
 			int space = reference.IndexOf(' ');
 			string text = null;

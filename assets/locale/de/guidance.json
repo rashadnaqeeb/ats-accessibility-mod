@@ -1,1 +1,24 @@
-{}
+{
+  "guidance.wiki.search": "{category} durchsuchen",
+  "guidance.wiki.count": {
+    "one": "{count} Eintrag",
+    "other": "{count} Einträge"
+  },
+  "guidance.wiki.filter": "Filter",
+  "guidance.wiki.clear": "Suche leeren",
+  "guidance.wiki.empty": "Keine Einträge",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Moment, das Tutorial ist noch nicht so weit",
+  "guidance.tutorial.none": "Keine Tutorial-Anweisung",
+  "guidance.tutorial.hint.camera": "Mit der Tastatur: Bewege den Kartencursor mit {keys}.",
+  "guidance.tutorial.hint.blueprint": "Mit der Tastatur: Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „Entwürfe“.",
+  "guidance.tutorial.hint.time": "Mit der Tastatur: Drücke {anywhere} oder auf der Karte {map}.",
+  "guidance.tutorial.hint.reputation": "Mit der Tastatur: Drücke {map} auf der Karte oder überall {anywhere}, um Reputation und Ungeduld zu hören.",
+  "guidance.tutorial.hint.build": "Mit der Tastatur: Drücke nach dieser Meldung {next} für „{stop}“, tippe den Namen des Gebäudes und drücke {press}. Wähle dann mit {keys} einen Platz und drücke {place}.",
+  "guidance.tutorial.hint.engines": "Mit der Tastatur: Das Fenster der Werkstatt ist offen. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf dem Schalter, der die Rohre verbindet.",
+  "guidance.tutorial.hint.capital": "Mit der Tastatur: Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „{line}“.",
+  "guidance.tutorial.hint.cycle": "Mit der Tastatur: Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „{line}“.",
+  "guidance.tutorial.hint.embark": "Mit der Tastatur: Bewege dich mit {keys} über die Karte und drücke {press} auf einem Feld in Reichweite. {status} sagt, ob du dorthin losziehen kannst.",
+  "guidance.intro.title": "Intro. {key} halten zum Überspringen.",
+  "guidance.bind.tutorial.repeat": "Tutorial-Anweisung wiederholen"
+}

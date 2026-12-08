@@ -77,7 +77,7 @@
 	"tooltips.recipe.harvest_time": "Harvest time",
 	"tooltips.recipe.extra": "Extra: {good}, {chance} chance",
 	"tooltips.recipe.in_building": "In {building}",
-	"tooltips.effect.stacks": "{name} x{stacks}",
+	"tooltips.effect.stacks": { "one": "{name} x{stacks}", "other": "{name} x{stacks}" },
 	"tooltips.effect.ethereal": "@GameUI_CornerstonesPopup_EtherealTooltip_Header Ephemeral",
 	"tooltips.effect.concerns": "Concerns",
 	"tooltips.effect.includes": "Includes",

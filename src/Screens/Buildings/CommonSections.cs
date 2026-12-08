@@ -70,14 +70,19 @@ namespace ATSAccessibility.Screens.Buildings {
 
 			var sleep = panel.sleepButton;
 			if (sleep != null)
-				b.Toggle(sleep.button, () => BuildingPanel.currentBuilding != null && BuildingPanel.currentBuilding.IsSleeping.Value,
-					() => Loc.T("buildings.status.pause")).WithDetails(Details.OfControl(sleep.trigger));
+				b.Button(sleep.button, () => Loc.T(BuildingPanel.currentBuilding != null && BuildingPanel.currentBuilding.IsSleeping.Value
+						? "buildings.status.activate" : "buildings.status.deactivate")).WithDetails(Details.OfControl(sleep.trigger))
+					.WithResult(() => SleepState(BuildingPanel.currentBuilding));
 			var move = panel.moveButton;
 			if (move != null)
 				b.Button(move.button).WithDetails(Details.OfControl(move.trigger));
 			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous"));
 			b.Button(panel.nextButton, () => Loc.T("buildings.status.next"));
 		}
+
+		/// <summary>"Cookhouse inactive": what came of switching a building on or off.</summary>
+		public static string SleepState(Building building) => building == null ? null
+			: Loc.T(building.IsSleeping.Value ? "maptools.sleep.paused" : "maptools.sleep.resumed", new { name = building.DisplayName });
 
 		// ---- construction ----
 
@@ -102,7 +107,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// does there.</summary>
 		public static void Priority(GraphBuilder b, BasePriorityPanel priority) {
 			if (!GraphBuilderControls.Shown(priority)) return;
-			b.Stepper(() => Loc.T("buildings.priority"), () => priority.input.text, priority.minusButton, priority.plusButton);
+			b.Stepper(() => Loc.T("buildings.priority"), () => GameData.Signed(priority.input.text), priority.minusButton, priority.plusButton);
 		}
 
 		// ---- workers ----
@@ -223,7 +228,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void Perk(GraphBuilder b, PerkSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			b.Line(slot, "perk", () => slot.state != null && slot.state.stacks > 1
-					? Loc.T("buildings.effect.stacks", new { name = slot.model.DisplayName, stacks = slot.state.stacks })
+					? Localization.Plurals.Text("buildings.effect.stacks", slot.state.stacks, new { name = slot.model.DisplayName, stacks = slot.state.stacks })
 					: slot.model.DisplayName)
 				.WithDetails(Details.Of<object>(() => new PerkDetails(slot.model, slot.state)));
 		}

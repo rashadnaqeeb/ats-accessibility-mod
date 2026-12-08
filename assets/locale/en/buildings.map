@@ -14,7 +14,6 @@ buildings.upgrade.level = nav.hearth.level_n level
 buildings.recipe.limit.none = nav.prod.recipe.limit_unlimited
 buildings.storage.requested = nav.prod.output.transport_queued_suffix
 buildings.storage.always = nav.prod.output.auto_deliver_on_suffix
-buildings.effect.stacks = panel.mysteries.name_with_stacks name stacks
 buildings.recipe.limited = nav.prod.recipe.limit_local_suffix limit
 buildings.recipe.limited_shared = nav.prod.recipe.limit_global_suffix limit
 buildings.upgrade.previous_first = nav.upgrades.complete_previous

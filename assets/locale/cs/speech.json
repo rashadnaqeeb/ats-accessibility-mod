@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Řeč",
+  "speech.voice": "Hlas",
+  "speech.voice.auto": "Automaticky (odečítač obrazovky, nebo výchozí hlas)",
+  "speech.voice.category_auto": "{category}: výchozí",
+  "speech.voice.not_running": "{voice} (neběží)",
+  "speech.voice.unknown": "Neznámý hlas",
+  "speech.voice.none": "žádný hlas",
+  "speech.category.screen_readers": "Odečítače obrazovky",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "Hlasy OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Schránka",
+  "speech.params": "Nastavení hlasu",
+  "speech.params.rate": "Rychlost",
+  "speech.params.pitch": "Výška",
+  "speech.params.volume": "Hlasitost",
+  "speech.reset": "Řeč vrácena na výchozí: {voice}"
+}

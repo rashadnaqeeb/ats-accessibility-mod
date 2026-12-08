@@ -45,7 +45,7 @@ namespace ATSAccessibility
         // "‑5" and "–5": the game's minus signs, only where a number follows.
         private static readonly Regex TypographicMinus = new Regex(@"[\u2011\u2013\u2212](?=\d)", RegexOptions.Compiled);
         private static readonly Regex Arrow = new Regex(@"\s*(?:->|\u2192)\s*", RegexOptions.Compiled);
-        private static readonly Regex EmptyBrackets = new Regex(@"\(\s*\)|\[\s*\]", RegexOptions.Compiled);
+        private static readonly Regex EmptyBrackets = new Regex(@"\(\s*\)|\[\s*\]|（\s*）", RegexOptions.Compiled);
         private static readonly Regex SpaceBeforePunctuation = new Regex(@"\s+(?=[,.;:!?)\]])", RegexOptions.Compiled);
         private static readonly Regex SpaceAfterOpening = new Regex(@"(?<=[(\[])\s+", RegexOptions.Compiled);
         private static readonly Regex LeadingBullet = new Regex(@"(^|\n)\s*[\u2022\u25CF\u25E6\u2023]\s*", RegexOptions.Compiled);

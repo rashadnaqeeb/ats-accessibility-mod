@@ -214,10 +214,7 @@
 	"maptools.workers.count_with": "{count}/{max}: {workers}",
 	"_maptools.workers.species_count": "The species name is already singular or plural, from the game.",
 	"maptools.workers.species_count": "{count} {species}",
-	"maptools.workers.automatons": {
-		"one": "{count} {name} automaton",
-		"other": "{count} {name} automatons"
-	},
+	"maptools.workers.automatons": "{count} {name}",
 	"_maptools.workers.specialty": "A building specialization, the kind of bonus, and the species that have it, as in: Woodworking Efficiency (Beavers, Humans).",
 	"maptools.workers.specialty": "{specialty} {kind} ({species})",
 	"_maptools.workers.specialty_own": "One species' own specialization in a building, beside its name: Woodworking Efficiency.",

@@ -1,1 +1,24 @@
-{}
+{
+  "guidance.wiki.search": "Buscar en {category}",
+  "guidance.wiki.count": {
+    "one": "{count} entrada",
+    "other": "{count} entradas"
+  },
+  "guidance.wiki.filter": "Filtro",
+  "guidance.wiki.clear": "Borrar búsqueda",
+  "guidance.wiki.empty": "Sin entradas",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Espera, el tutorial aún no está listo",
+  "guidance.tutorial.none": "No hay instrucción del tutorial",
+  "guidance.tutorial.hint.camera": "Con el teclado: mueve el cursor del mapa con {keys}.",
+  "guidance.tutorial.hint.blueprint": "Con el teclado: pulsa {next} hasta llegar a {stop}, y luego {press} en Planos.",
+  "guidance.tutorial.hint.time": "Con el teclado: pulsa {anywhere}, o {map} en el mapa.",
+  "guidance.tutorial.hint.reputation": "Con el teclado: pulsa {map} en el mapa, o {anywhere} en cualquier parte, para oír la Reputación y la Impaciencia.",
+  "guidance.tutorial.hint.build": "Con el teclado: después de este mensaje, pulsa {next} para ir a {stop}, escribe el nombre del edificio y pulsa {press}; luego elige un sitio con {keys} y pulsa {place}.",
+  "guidance.tutorial.hint.engines": "Con el teclado: el panel del taller está abierto. Pulsa {next} hasta llegar a {stop}, y luego {press} en el botón que conecta las tuberías.",
+  "guidance.tutorial.hint.capital": "Con el teclado: pulsa {next} hasta llegar a {stop}, y luego {press} en {line}.",
+  "guidance.tutorial.hint.cycle": "Con el teclado: pulsa {next} hasta llegar a {stop}, y luego {press} en {line}.",
+  "guidance.tutorial.hint.embark": "Con el teclado: recorre el mapa con {keys} y pulsa {press} en una casilla a tu alcance. {status} dice si se puede embarcar en la casilla.",
+  "guidance.intro.title": "Introducción. Mantén pulsado {key} para saltarla.",
+  "guidance.bind.tutorial.repeat": "Repetir la instrucción del tutorial"
+}

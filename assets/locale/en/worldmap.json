@@ -35,7 +35,7 @@
 
 	"worldmap.effects.name": "Cycle effects",
 	"_worldmap.effects.stacks": "How many times the player holds a cycle effect.",
-	"worldmap.effects.stacks": "times {count}",
+	"worldmap.effects.stacks": { "one": "times {count}", "other": "times {count}" },
 	"_worldmap.effects.all": "A switch: whether the HUD shows every cycle effect or only the first few.",
 	"worldmap.effects.all": "@GameUI_RecipesPopup_ShowAll Show All",
 
@@ -71,7 +71,7 @@
 	"worldmap.embark.deed": "Deed: {name}",
 	"worldmap.embark.caravan": "Caravan {number}",
 	"worldmap.embark.caravan_locked": "Locked caravan",
-	"_worldmap.embark.unknown_species": "Villagers of a caravan whose species the game does not show yet.",
+	"_worldmap.embark.unknown_species": "How many of a caravan's species are not shown yet. It counts species, not villagers.",
 	"worldmap.embark.unknown_species": "{count} unknown species",
 	"worldmap.embark.points": "@Label_MetaReward_PreparationPoint Embarkation Points",
 	"worldmap.embark.bonus_limit": { "one": "No more than {count} bonus", "other": "No more than {count} bonuses" },

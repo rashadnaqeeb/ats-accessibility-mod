@@ -1,1 +1,24 @@
-{}
+{
+  "guidance.wiki.search": "Recherche, {category}",
+  "guidance.wiki.count": {
+    "one": "{count} article",
+    "other": "{count} articles"
+  },
+  "guidance.wiki.filter": "Filtre",
+  "guidance.wiki.clear": "Effacer la recherche",
+  "guidance.wiki.empty": "Aucun article",
+  "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.wait": "Patientez, le tutoriel n'est pas prêt",
+  "guidance.tutorial.none": "Aucune consigne de tutoriel",
+  "guidance.tutorial.hint.camera": "Au clavier : déplacez le curseur de la carte avec {keys}.",
+  "guidance.tutorial.hint.blueprint": "Au clavier : appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne Plans.",
+  "guidance.tutorial.hint.time": "Au clavier : appuyez sur {anywhere}, ou sur {map} quand vous êtes sur la carte.",
+  "guidance.tutorial.hint.reputation": "Au clavier : appuyez sur {map} sur la carte, ou sur {anywhere} n'importe où, pour entendre la Réputation et l'Impatience.",
+  "guidance.tutorial.hint.build": "Au clavier : après ce message, appuyez sur {next} jusqu'à entendre {stop}, tapez le nom du bâtiment et appuyez sur {press}, puis choisissez un emplacement avec {keys} et appuyez sur {place}.",
+  "guidance.tutorial.hint.engines": "Au clavier : le panneau de l'atelier est ouvert. Appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} au bouton qui relie les tuyaux.",
+  "guidance.tutorial.hint.capital": "Au clavier : appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne {line}.",
+  "guidance.tutorial.hint.cycle": "Au clavier : appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne {line}.",
+  "guidance.tutorial.hint.embark": "Au clavier : parcourez la carte avec {keys} et appuyez sur {press} sur une case à portée. {status} indique si l'embarquement y est possible.",
+  "guidance.intro.title": "Introduction. Maintenir {key} pour passer.",
+  "guidance.bind.tutorial.repeat": "Répéter la consigne du tutoriel"
+}

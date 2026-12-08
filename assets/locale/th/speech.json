@@ -1,0 +1,19 @@
+{
+  "speech.settings": "เสียงพูด",
+  "speech.voice": "เสียง",
+  "speech.voice.auto": "อัตโนมัติ (โปรแกรมอ่านหน้าจอที่ใช้อยู่ หรือเสียงเริ่มต้น)",
+  "speech.voice.category_auto": "{category}: ค่าเริ่มต้น",
+  "speech.voice.not_running": "{voice} (ไม่ได้เปิดอยู่)",
+  "speech.voice.unknown": "เสียงที่ไม่รู้จัก",
+  "speech.voice.none": "ไม่มีเสียง",
+  "speech.category.screen_readers": "โปรแกรมอ่านหน้าจอ",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "เสียง OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "คลิปบอร์ด",
+  "speech.params": "การตั้งค่าเสียง",
+  "speech.params.rate": "ความเร็ว",
+  "speech.params.pitch": "เสียงสูงต่ำ",
+  "speech.params.volume": "ความดัง",
+  "speech.reset": "รีเซ็ตเสียงพูดเป็น {voice} แล้ว"
+}

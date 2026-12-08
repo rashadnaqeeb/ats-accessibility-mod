@@ -475,7 +475,7 @@ namespace ATSAccessibility.Map.Tools {
 								new { count, species = race.GetDisplayNameFor(count) });
 							break;
 						case AutomatonModel automaton:
-							yield return Localization.Plurals.Text("maptools.workers.automatons", count,
+							yield return Loc.T("maptools.workers.automatons",
 								new { count, name = automaton.displayName.Text });
 							break;
 					}

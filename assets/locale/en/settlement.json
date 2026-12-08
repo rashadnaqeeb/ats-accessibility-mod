@@ -50,6 +50,8 @@
 	"settlement.status.alerts": "@GameAlerts_HUD_Header Alerts",
 	"settlement.status.goal.done": "completed",
 	"settlement.status.soil": "Soil: {soil}",
+	"_settlement.status.soil.none": "In place of {soil}: the map has no fertile soil.",
+	"settlement.status.soil.none": "@Common_None_NoDash None",
 	"settlement.status.deposits": "Gathering nodes",
 	"settlement.status.trees": "Resources from trees",
 	"settlement.status.mysteries": "@WorldUI_ForestMysteries Forest Mysteries",

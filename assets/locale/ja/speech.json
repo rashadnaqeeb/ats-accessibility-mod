@@ -1,0 +1,19 @@
+{
+  "speech.settings": "読み上げ",
+  "speech.voice": "音声",
+  "speech.voice.auto": "自動（スクリーンリーダー、または既定の音声）",
+  "speech.voice.category_auto": "{category}：既定",
+  "speech.voice.not_running": "{voice}（未起動）",
+  "speech.voice.unknown": "不明な音声",
+  "speech.voice.none": "音声なし",
+  "speech.category.screen_readers": "スクリーンリーダー",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "OneCore音声",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "クリップボード",
+  "speech.params": "音声の設定",
+  "speech.params.rate": "速さ",
+  "speech.params.pitch": "高さ",
+  "speech.params.volume": "音量",
+  "speech.reset": "読み上げを{voice}に戻しました"
+}

@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Voce",
+  "speech.voice": "Voce da usare",
+  "speech.voice.auto": "Automatica (il tuo screen reader o la voce predefinita)",
+  "speech.voice.category_auto": "{category}: voce predefinita",
+  "speech.voice.not_running": "{voice} (non in esecuzione)",
+  "speech.voice.unknown": "Voce sconosciuta",
+  "speech.voice.none": "nessuna voce",
+  "speech.category.screen_readers": "Screen reader",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "Voci OneCore",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Appunti",
+  "speech.params": "Impostazioni della voce",
+  "speech.params.rate": "Velocità",
+  "speech.params.pitch": "Tono",
+  "speech.params.volume": "Volume",
+  "speech.reset": "Voce ripristinata: {voice}"
+}

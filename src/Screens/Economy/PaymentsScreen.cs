@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -120,6 +121,9 @@ namespace ATSAccessibility.Screens.Economy {
 				}, pressWhenDisabled: true).WithDetails(Details.Of(() => state.payment));
 		}
 
+		// An option's text. Some languages write "none" as a bare dash, which says nothing.
+		private static string Option(string text) => string.IsNullOrEmpty(text) || text.Any(char.IsLetterOrDigit) ? text : Loc.T("economy.payments.auto_none");
+
 		// The slot's dropdown. Its list stays open over the popup while payments come and go, so the
 		// slot that shows this payment is looked up again when the player picks.
 		private static NodeVtable Auto(PaymentsPopup popup, PaymentState state) {
@@ -132,13 +136,13 @@ namespace ATSAccessibility.Screens.Economy {
 			var node = GraphNodes.Dropdown(name,
 				() => {
 					var slot = Find(popup, state);
-					return slot != null ? ControlNodes.DropdownValue(slot.autoDropdown.dropdown) : null;
+					return slot != null ? Option(ControlNodes.DropdownValue(slot.autoDropdown.dropdown)) : null;
 				},
 				() => {
 					var slot = Find(popup, state);
 					if (slot == null) return;
 					var options = new List<string>();
-					foreach (var option in slot.autoDropdown.dropdown.options) options.Add(option.text);
+					foreach (var option in slot.autoDropdown.dropdown.options) options.Add(Option(option.text));
 					ChoiceSubmenuScreen.Open(name(), options, slot.autoDropdown.dropdown.value, index => {
 						var live = Find(popup, state);
 						if (live == null || !Set.Dropdown(live.autoDropdown.dropdown, index)) ControlNodes.Refuse();

@@ -67,7 +67,7 @@ namespace ATSAccessibility.Map.Tools {
 				case Hearth hearth:
 					// The game's own range, with the effects that widen it.
 					return Localization.Plurals.Text("maptools.range.hearth_range", Mathf.RoundToInt(hearth.GetRange()),
-						new { range = hearth.GetRange().ToString("0.#", CultureInfo.InvariantCulture) });
+						new { range = hearth.GetRange().ToString("0.#", CultureInfo.CurrentCulture) });
 				case Farm farm: return FarmText(farm);
 				case House _:
 				case Institution _:

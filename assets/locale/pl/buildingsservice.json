@@ -1,8 +1,23 @@
 {
-  "buildingsservice.section.bait": "Przynęta",
+  "buildingsservice.section.bait": "Zanęta",
+  "buildingsservice.section.goods": "Towary",
+  "buildingsservice.section.view": "Widok",
+  "buildingsservice.house.empty": "Wolne miejsce",
   "buildingsservice.house.locked": "Zablokowane",
+  "buildingsservice.service.free": "Nie zużywa towarów",
+  "buildingsservice.service.no_species": "nikt",
+  "buildingsservice.ponds.none": "Brak",
+  "buildingsservice.service.species": "Kto potrzebuje: {species}",
   "buildingsservice.effect.active": "aktywne",
-  "buildingsservice.effect.workers": "wymaga pracowników: {workers}",
+  "buildingsservice.effect.workers": "wymagani pracownicy: {workers}",
+  "buildingsservice.poro.effect": "od {percent}",
+  "buildingsservice.poro.feed": "{goods}, wzrost do {percent}",
+  "buildingsservice.poro.change": "Zmień towar",
+  "buildingsservice.bait.mode": "Tryb zanęty",
   "buildingsservice.goods.minimum_value": "rezerwa {amount}",
-  "buildingsservice.goods.tracked": "Śledzony"
+  "buildingsservice.goods.keep": "Stosuj rezerwę",
+  "buildingsservice.goods.tracked": "śledzone",
+  "buildingsservice.view.clear": "Wyczyść wyszukiwanie",
+  "buildingsservice.effect.inactive": "nieaktywne",
+  "buildingsservice.shrine.used": "łącznie użyć: {count}"
 }
