@@ -1,0 +1,2687 @@
+{
+  "plurals.times": {
+    "one": "{name}, {count} krát",
+    "few": "{name}, {count} krát",
+    "other": "{name}, {count} krát"
+  },
+  "plurals.grass.Grass": {
+    "one": "{count} políčko úrodné půdy",
+    "few": "{count} políčka úrodné půdy",
+    "other": "{count} políček úrodné půdy"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "one": "{count} Mrtvý leviatan",
+    "few": "{count} Mrtví leviatani",
+    "other": "{count} Mrtvých leviatanů"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "one": "{count} Obří proto houba",
+    "few": "{count} Obří proto houby",
+    "other": "{count} Obřích proto hub"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "one": "{count} Zarostlé naleziště kamene (velké)",
+    "few": "{count} Zarostlá naleziště kamene (velká)",
+    "other": "{count} Zarostlých nalezišť kamene (velkých)"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "one": "{count} Zarostlé naleziště kamene (malé)",
+    "few": "{count} Zarostlá naleziště kamene (malá)",
+    "other": "{count} Zarostlých nalezišť kamene (malých)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "one": "{count} Rákosové pole (velké)",
+    "few": "{count} Rákosová pole (velká)",
+    "other": "{count} Rákosových polí (velkých)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "one": "{count} Rákosové pole (malé)",
+    "few": "{count} Rákosová pole (malá)",
+    "other": "{count} Rákosových polí (malých)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "one": "{count} Naleziště jílu (velké)",
+    "few": "{count} Naleziště jílu (velká)",
+    "other": "{count} Nalezišť jílu (velkých)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "one": "{count} Naleziště jílu (malé)",
+    "few": "{count} Naleziště jílu (malá)",
+    "other": "{count} Nalezišť jílu (malých)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "one": "{count} Naleziště mořského morku (velké)",
+    "few": "{count} Naleziště mořského morku (velká)",
+    "other": "{count} Nalezišť mořského morku (velkých)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "one": "{count} Naleziště mořského morku (malé)",
+    "few": "{count} Naleziště mořského morku (malá)",
+    "other": "{count} Nalezišť mořského morku (malých)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "one": "{count} Naleziště kamene (velké)",
+    "few": "{count} Naleziště kamene (velká)",
+    "other": "{count} Nalezišť kamene (velkých)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "one": "{count} Naleziště kamene (malé)",
+    "few": "{count} Naleziště kamene (malá)",
+    "other": "{count} Nalezišť kamene (malých)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "one": "{count} Naleziště kamene (malé)",
+    "few": "{count} Naleziště kamene (malá)",
+    "other": "{count} Nalezišť kamene (malých)"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "one": "{count} Lněné pole (velké)",
+    "few": "{count} Lněná pole (velká)",
+    "other": "{count} Lněných polí (velkých)"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "one": "{count} Lněné pole (malé)",
+    "few": "{count} Lněná pole (malá)",
+    "other": "{count} Lněných polí (malých)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "one": "{count} Pijavnice (velká)",
+    "few": "{count} Pijavnice (velké)",
+    "other": "{count} Pijavnic (velkých)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "one": "{count} Pijavnice (malá)",
+    "few": "{count} Pijavnice (malé)",
+    "other": "{count} Pijavnic (malých)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "one": "{count} Hnízdo jazyčervů (velké)",
+    "few": "{count} Hnízda jazyčervů (velká)",
+    "other": "{count} Hnízd jazyčervů (velkých)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "one": "{count} Hnízdo jazyčervů (malé)",
+    "few": "{count} Hnízda jazyčervů (malá)",
+    "other": "{count} Hnízd jazyčervů (malých)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "one": "{count} Houba travnatka (velká)",
+    "few": "{count} Houby travnatky (velké)",
+    "other": "{count} Hub travnatek (velkých)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "one": "{count} Houba travnatka (malá)",
+    "few": "{count} Houby travnatky (malé)",
+    "other": "{count} Hub travnatek (malých)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "one": "{count} Hadí hnízdo (velké)",
+    "few": "{count} Hadí hnízda (velká)",
+    "other": "{count} Hadích hnízd (velkých)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "one": "{count} Hadí hnízdo (malé)",
+    "few": "{count} Hadí hnízda (malá)",
+    "other": "{count} Hadích hnízd (malých)"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "one": "{count} Bylinkový keř (velký)",
+    "few": "{count} Bylinkové keře (velké)",
+    "other": "{count} Bylinkových keřů (velkých)"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "one": "{count} Bylinkový keř (malý)",
+    "few": "{count} Bylinkové keře (malé)",
+    "other": "{count} Bylinkových keřů (malých)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "one": "{count} Pole bažinné pšenice (velké)",
+    "few": "{count} Pole bažinné pšenice (velká)",
+    "other": "{count} Polí bažinné pšenice (velkých)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "one": "{count} Pole bažinné pšenice (malé)",
+    "few": "{count} Pole bažinné pšenice (malá)",
+    "other": "{count} Polí bažinné pšenice (malých)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "one": "{count} Rosnicový keř (velký)",
+    "few": "{count} Rosnicové keře (velké)",
+    "other": "{count} Rosnicových keřů (velkých)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "one": "{count} Rosnicový keř (malý)",
+    "few": "{count} Rosnicové keře (malé)",
+    "other": "{count} Rosnicových keřů (malých)"
+  },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "one": "{count} Kůže vodního tuláka (velká)",
+    "few": "{count} Kůže vodního tuláka (velké)",
+    "other": "{count} Kůží vodního tuláka (velkých)"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "one": "{count} Kůže vodního tuláka (malá)",
+    "few": "{count} Kůže vodního tuláka (malé)",
+    "other": "{count} Kůží vodního tuláka (malých)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "one": "{count} Houba krvozubka (velká)",
+    "few": "{count} Houby krvozubky (velké)",
+    "other": "{count} Hub krvozubek (velkých)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "one": "{count} Houba krvozubka (malá)",
+    "few": "{count} Houby krvozubky (malé)",
+    "other": "{count} Hub krvozubek (malých)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "one": "{count} Naleziště kořínků (velké)",
+    "few": "{count} Naleziště kořínků (velká)",
+    "other": "{count} Nalezišť kořínků (velkých)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "one": "{count} Naleziště kořínků (malé)",
+    "few": "{count} Naleziště kořínků (malá)",
+    "other": "{count} Nalezišť kořínků (malých)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "one": "{count} Hnízdo ptáka mženliváka (velké)",
+    "few": "{count} Hnízda ptáka mženliváka (velká)",
+    "other": "{count} Hnízd ptáka mženliváka (velkých)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "one": "{count} Hnízdo ptáka mženliváka (malé)",
+    "few": "{count} Hnízda ptáka mženliváka (malá)",
+    "other": "{count} Hnízd ptáka mženliváka (malých)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "one": "{count} Záhon mecholice (velký)",
+    "few": "{count} Záhony mecholice (velké)",
+    "other": "{count} Záhonů mecholice (velkých)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "one": "{count} Záhon mecholice (malý)",
+    "few": "{count} Záhony mecholice (malé)",
+    "other": "{count} Záhonů mecholice (malých)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "one": "{count} Slizmušle (velká)",
+    "few": "{count} Slizmušle (velké)",
+    "other": "{count} Slizmušlí (velkých)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "one": "{count} Slizmušle (malá)",
+    "few": "{count} Slizmušle (malé)",
+    "other": "{count} Slizmušlí (malých)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "one": "{count} Hnízdo jazyčervů (velké)",
+    "few": "{count} Hnízda jazyčervů (velká)",
+    "other": "{count} Hnízd jazyčervů (velkých)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "one": "{count} Hnízdo jazyčervů (malé)",
+    "few": "{count} Hnízda jazyčervů (malá)",
+    "other": "{count} Hnízd jazyčervů (malých)"
+  },
+  "plurals.ore.Coal Ore": {
+    "one": "{count} Uhelná žíla",
+    "few": "{count} Uhelné žíly",
+    "other": "{count} Uhelných žil"
+  },
+  "plurals.ore.Copper Ore": {
+    "one": "{count} Měděná žíla",
+    "few": "{count} Měděné žíly",
+    "other": "{count} Měděných žil"
+  },
+  "plurals.ore.Salt Ore": {
+    "one": "{count} Solná žíla",
+    "few": "{count} Solné žíly",
+    "other": "{count} Solných žil"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "one": "{count} Gejzír projasněné vody",
+    "few": "{count} Gejzíry projasněné vody",
+    "other": "{count} Gejzírů projasněné vody"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "one": "{count} Gejzír mživé vody",
+    "few": "{count} Gejzíry mživé vody",
+    "other": "{count} Gejzírů mživé vody"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "one": "{count} Gejzír bouřné vody",
+    "few": "{count} Gejzíry bouřné vody",
+    "other": "{count} Gejzírů bouřné vody"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "one": "{count} Řasový rybníček (velký)",
+    "few": "{count} Řasové rybníčky (velké)",
+    "other": "{count} Řasových rybníčků (velkých)"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "one": "{count} Řasový rybníček (malý)",
+    "few": "{count} Řasové rybníčky (malé)",
+    "other": "{count} Řasových rybníčků (malých)"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "one": "{count} Rybníček hromoryb (velký)",
+    "few": "{count} Rybníčky hromoryb (velké)",
+    "other": "{count} Rybníčků hromoryb (velkých)"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "one": "{count} Rybníček hromoryb (malý)",
+    "few": "{count} Rybníčky hromoryb (malé)",
+    "other": "{count} Rybníčků hromoryb (malých)"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "one": "{count} Rybníček kovopstruhů (velký)",
+    "few": "{count} Rybníčky kovopstruhů (velké)",
+    "other": "{count} Rybníčků kovopstruhů (velkých)"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "one": "{count} Rybníček kovopstruhů (malý)",
+    "few": "{count} Rybníčky kovopstruhů (malé)",
+    "other": "{count} Rybníčků kovopstruhů (malých)"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "one": "{count} Hluboký rybník",
+    "few": "{count} Hluboké rybníky",
+    "other": "{count} Hlubokých rybníků"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "one": "{count} Vyrývaný monolit",
+    "few": "{count} Vyrývané monolity",
+    "other": "{count} Vyrývaných monolitů"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "one": "{count} Vyrývaný monolit",
+    "few": "{count} Vyrývané monolity",
+    "other": "{count} Vyrývaných monolitů"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "one": "{count} Vyrývaný monolit",
+    "few": "{count} Vyrývané monolity",
+    "other": "{count} Vyrývaných monolitů"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "one": "{count} Vyrývaný monolit",
+    "few": "{count} Vyrývané monolity",
+    "other": "{count} Vyrývaných monolitů"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "one": "{count} Vyrývaný monolit",
+    "few": "{count} Vyrývané monolity",
+    "other": "{count} Vyrývaných monolitů"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "one": "{count} Vyrývaný monolit",
+    "few": "{count} Vyrývané monolity",
+    "other": "{count} Vyrývaných monolitů"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "one": "{count} Vyrývaný monolit",
+    "few": "{count} Vyrývané monolity",
+    "other": "{count} Vyrývaných monolitů"
+  },
+  "plurals.building.Path": {
+    "one": "{count} Cesta",
+    "few": "{count} Cesty",
+    "other": "{count} Cest"
+  },
+  "plurals.building.Paved Road": {
+    "one": "{count} Dlážděná cesta",
+    "few": "{count} Dlážděné cesty",
+    "other": "{count} Dlážděných cest"
+  },
+  "plurals.building.Farmfield": {
+    "one": "{count} Zemědělské pole",
+    "few": "{count} Zemědělská pole",
+    "other": "{count} Zemědělských polí"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "one": "{count} Dřevorubecký tábor",
+    "few": "{count} Dřevorubecké tábory",
+    "other": "{count} Dřevorubeckých táborů"
+  },
+  "plurals.building.Rain Catcher": {
+    "one": "{count} Dešťojem",
+    "few": "{count} Dešťojemy",
+    "other": "{count} Dešťojemů"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "one": "{count} Pokročilý dešťojem",
+    "few": "{count} Pokročilé dešťojemy",
+    "other": "{count} Pokročilých dešťojemů"
+  },
+  "plurals.building.Fence": {
+    "one": "{count} Plot",
+    "few": "{count} Ploty",
+    "other": "{count} Plotů"
+  },
+  "plurals.building.Barrels": {
+    "one": "{count} ozdoba Sudy",
+    "few": "{count} ozdoby Sudy",
+    "other": "{count} ozdob Sudy"
+  },
+  "plurals.building.Lamp": {
+    "one": "{count} Lampa",
+    "few": "{count} Lampy",
+    "other": "{count} Lamp"
+  },
+  "plurals.building.Crates": {
+    "one": "{count} ozdoba Bedny",
+    "few": "{count} ozdoby Bedny",
+    "other": "{count} ozdob Bedny"
+  },
+  "plurals.building.Road Sign": {
+    "one": "{count} Ukazatel",
+    "few": "{count} Ukazatele",
+    "other": "{count} Ukazatelů"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "one": "{count} ozdoba Dešťopunkové sudy",
+    "few": "{count} ozdoby Dešťopunkové sudy",
+    "other": "{count} ozdob Dešťopunkové sudy"
+  },
+  "plurals.building.Water Barrels": {
+    "one": "{count} ozdoba Sudy na vodu",
+    "few": "{count} ozdoby Sudy na vodu",
+    "other": "{count} ozdob Sudy na vodu"
+  },
+  "plurals.building.CornerFence": {
+    "one": "{count} Rohový plot",
+    "few": "{count} Rohové ploty",
+    "other": "{count} Rohových plotů"
+  },
+  "plurals.building.Alchemist Hut": {
+    "one": "{count} Alchymistická chýše",
+    "few": "{count} Alchymistické chýše",
+    "other": "{count} Alchymistických chýší"
+  },
+  "plurals.building.Artisan": {
+    "one": "{count} Řemeslnictví",
+    "few": "{count} Řemeslnictví",
+    "other": "{count} Řemeslnictví"
+  },
+  "plurals.building.Brewery": {
+    "one": "{count} Pivovar",
+    "few": "{count} Pivovary",
+    "other": "{count} Pivovarů"
+  },
+  "plurals.building.Brick Oven": {
+    "one": "{count} Cihlová pec",
+    "few": "{count} Cihlové pece",
+    "other": "{count} Cihlových pecí"
+  },
+  "plurals.building.Brickyard": {
+    "one": "{count} Cihelna",
+    "few": "{count} Cihelny",
+    "other": "{count} Cihelen"
+  },
+  "plurals.building.Carpenter": {
+    "one": "{count} Tesařství",
+    "few": "{count} Tesařství",
+    "other": "{count} Tesařství"
+  },
+  "plurals.building.Clothier": {
+    "one": "{count} Oděvnictví",
+    "few": "{count} Oděvnictví",
+    "other": "{count} Oděvnictví"
+  },
+  "plurals.building.Cobbler": {
+    "one": "{count} Ševcovna",
+    "few": "{count} Ševcovny",
+    "other": "{count} Ševcoven"
+  },
+  "plurals.building.Cooperage": {
+    "one": "{count} Bednářství",
+    "few": "{count} Bednářství",
+    "other": "{count} Bednářství"
+  },
+  "plurals.building.Distillery": {
+    "one": "{count} Palírna",
+    "few": "{count} Palírny",
+    "other": "{count} Palíren"
+  },
+  "plurals.building.Druid": {
+    "one": "{count} Druidská chýše",
+    "few": "{count} Druidské chýše",
+    "other": "{count} Druidských chýší"
+  },
+  "plurals.building.Kiln": {
+    "one": "{count} Vypalovací pec",
+    "few": "{count} Vypalovací pece",
+    "other": "{count} Vypalovacích pecí"
+  },
+  "plurals.building.Leatherworks": {
+    "one": "{count} Koželužna",
+    "few": "{count} Koželužny",
+    "other": "{count} Koželužen"
+  },
+  "plurals.building.Lumbermill": {
+    "one": "{count} Pila",
+    "few": "{count} Pily",
+    "other": "{count} Pil"
+  },
+  "plurals.building.Manufactory": {
+    "one": "{count} Manufaktura",
+    "few": "{count} Manufaktury",
+    "other": "{count} Manufaktur"
+  },
+  "plurals.building.Press": {
+    "one": "{count} Lis",
+    "few": "{count} Lisy",
+    "other": "{count} Lisů"
+  },
+  "plurals.building.Provisioner": {
+    "one": "{count} Zásobárna",
+    "few": "{count} Zásobárny",
+    "other": "{count} Zásobáren"
+  },
+  "plurals.building.Scribe": {
+    "one": "{count} Písárna",
+    "few": "{count} Písárny",
+    "other": "{count} Písáren"
+  },
+  "plurals.building.Smelter": {
+    "one": "{count} Tavírna",
+    "few": "{count} Tavírny",
+    "other": "{count} Tavíren"
+  },
+  "plurals.building.Smithy": {
+    "one": "{count} Kovárna",
+    "few": "{count} Kovárny",
+    "other": "{count} Kováren"
+  },
+  "plurals.building.Stamping Mill": {
+    "one": "{count} Ražebna",
+    "few": "{count} Ražebny",
+    "other": "{count} Ražeben"
+  },
+  "plurals.building.Supplier": {
+    "one": "{count} budova Dodavatel",
+    "few": "{count} budovy Dodavatel",
+    "other": "{count} budov Dodavatel"
+  },
+  "plurals.building.Tea House": {
+    "one": "{count} Čajovna",
+    "few": "{count} Čajovny",
+    "other": "{count} Čajoven"
+  },
+  "plurals.building.Tinctury": {
+    "one": "{count} Lektvárna",
+    "few": "{count} Lektvárny",
+    "other": "{count} Lektváren"
+  },
+  "plurals.building.Tinkerer": {
+    "one": "{count} Drátenictví",
+    "few": "{count} Drátenictví",
+    "other": "{count} Drátenictví"
+  },
+  "plurals.building.Toolshop": {
+    "one": "{count} Nástrojárna",
+    "few": "{count} Nástrojárny",
+    "other": "{count} Nástrojáren"
+  },
+  "plurals.building.Weaver": {
+    "one": "{count} budova Tkadlec",
+    "few": "{count} budovy Tkadlec",
+    "other": "{count} budov Tkadlec"
+  },
+  "plurals.building.Workshop": {
+    "one": "{count} Dílna",
+    "few": "{count} Dílny",
+    "other": "{count} Dílen"
+  },
+  "plurals.building.Harvester Camp": {
+    "one": "{count} Sklízečský tábor",
+    "few": "{count} Sklízečské tábory",
+    "other": "{count} Sklízečských táborů"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "one": "{count} Kamenický tábor",
+    "few": "{count} Kamenické tábory",
+    "other": "{count} Kamenických táborů"
+  },
+  "plurals.building.Blight Post": {
+    "one": "{count} Hnilobná stanice",
+    "few": "{count} Hnilobné stanice",
+    "other": "{count} Hnilobných stanic"
+  },
+  "plurals.building.Crude Workstation": {
+    "one": "{count} Hrubá pracovní stanice",
+    "few": "{count} Hrubé pracovní stanice",
+    "other": "{count} Hrubých pracovních stanic"
+  },
+  "plurals.building.Makeshift Post": {
+    "one": "{count} Provizorní pošta",
+    "few": "{count} Provizorní pošty",
+    "other": "{count} Provizorních pošt"
+  },
+  "plurals.building.Apothecary": {
+    "one": "{count} Lékárna",
+    "few": "{count} Lékárny",
+    "other": "{count} Lékáren"
+  },
+  "plurals.building.Bakery": {
+    "one": "{count} Pekárna",
+    "few": "{count} Pekárny",
+    "other": "{count} Pekáren"
+  },
+  "plurals.building.Beanery": {
+    "one": "{count} Jídelna",
+    "few": "{count} Jídelny",
+    "other": "{count} Jídelen"
+  },
+  "plurals.building.Butcher": {
+    "one": "{count} Řeznictví",
+    "few": "{count} Řeznictví",
+    "other": "{count} Řeznictví"
+  },
+  "plurals.building.Cellar": {
+    "one": "{count} Sklípek",
+    "few": "{count} Sklípky",
+    "other": "{count} Sklípků"
+  },
+  "plurals.building.Cookhouse": {
+    "one": "{count} Kuchyně",
+    "few": "{count} Kuchyně",
+    "other": "{count} Kuchyní"
+  },
+  "plurals.building.Furnace": {
+    "one": "{count} Výheň",
+    "few": "{count} Výhně",
+    "other": "{count} Výhní"
+  },
+  "plurals.building.Granary": {
+    "one": "{count} Sýpka",
+    "few": "{count} Sýpky",
+    "other": "{count} Sýpek"
+  },
+  "plurals.building.Grill": {
+    "one": "{count} Gril",
+    "few": "{count} Grily",
+    "other": "{count} Grilů"
+  },
+  "plurals.building.Pantry": {
+    "one": "{count} Spižírna",
+    "few": "{count} Spižírny",
+    "other": "{count} Spižíren"
+  },
+  "plurals.building.Rain Mill": {
+    "one": "{count} Dešťový mlýn",
+    "few": "{count} Dešťové mlýny",
+    "other": "{count} Dešťových mlýnů"
+  },
+  "plurals.building.Ranch": {
+    "one": "{count} Ranč",
+    "few": "{count} Ranče",
+    "other": "{count} Rančů"
+  },
+  "plurals.building.Smokehouse": {
+    "one": "{count} Udírna",
+    "few": "{count} Udírny",
+    "other": "{count} Udíren"
+  },
+  "plurals.building.Cannery": {
+    "one": "{count} Konzervárna",
+    "few": "{count} Konzervárny",
+    "other": "{count} Konzerváren"
+  },
+  "plurals.building.Forager's Camp": {
+    "one": "{count} Pěstitelský tábor",
+    "few": "{count} Pěstitelské tábory",
+    "other": "{count} Pěstitelských táborů"
+  },
+  "plurals.building.Trapper's Camp": {
+    "one": "{count} Lovecký tábor",
+    "few": "{count} Lovecké tábory",
+    "other": "{count} Loveckých táborů"
+  },
+  "plurals.building.Fishing Hut": {
+    "one": "{count} Rybářská chýše",
+    "few": "{count} Rybářské chýše",
+    "other": "{count} Rybářských chýší"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "one": "{count} Bylinkářský tábor",
+    "few": "{count} Bylinkářské tábory",
+    "other": "{count} Bylinkářských táborů"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "one": "{count} Malý pěstitelský tábor",
+    "few": "{count} Malé pěstitelské tábory",
+    "other": "{count} Malých pěstitelských táborů"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "one": "{count} Malý lovecký tábor",
+    "few": "{count} Malé lovecké tábory",
+    "other": "{count} Malých loveckých táborů"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "one": "{count} Malý bylinkářský tábor",
+    "few": "{count} Malé bylinkářské tábory",
+    "other": "{count} Malých bylinkářských táborů"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "one": "{count} Malá rybářská chýše",
+    "few": "{count} Malé rybářské chýše",
+    "other": "{count} Malých rybářských chýší"
+  },
+  "plurals.building.Field Kitchen": {
+    "one": "{count} Polní kuchyně",
+    "few": "{count} Polní kuchyně",
+    "other": "{count} Polních kuchyní"
+  },
+  "plurals.building.Shelter": {
+    "one": "{count} Přístřešek",
+    "few": "{count} Přístřešky",
+    "other": "{count} Přístřešků"
+  },
+  "plurals.building.Beaver House": {
+    "one": "{count} Bobří dům",
+    "few": "{count} Bobří domy",
+    "other": "{count} Bobřích domů"
+  },
+  "plurals.building.Human House": {
+    "one": "{count} Lidský dům",
+    "few": "{count} Lidské domy",
+    "other": "{count} Lidských domů"
+  },
+  "plurals.building.Lizard House": {
+    "one": "{count} Ještěří dům",
+    "few": "{count} Ještěří domy",
+    "other": "{count} Ještěřích domů"
+  },
+  "plurals.building.Harpy House": {
+    "one": "{count} Harpyjí dům",
+    "few": "{count} Harpyjí domy",
+    "other": "{count} Harpyjích domů"
+  },
+  "plurals.building.Fox House": {
+    "one": "{count} Liščí dům",
+    "few": "{count} Liščí domy",
+    "other": "{count} Liščích domů"
+  },
+  "plurals.building.Frog House": {
+    "one": "{count} Žabí dům",
+    "few": "{count} Žabí domy",
+    "other": "{count} Žabích domů"
+  },
+  "plurals.building.Bath House": {
+    "one": "{count} budova Lázně",
+    "few": "{count} budovy Lázně",
+    "other": "{count} budov Lázně"
+  },
+  "plurals.building.Clan Hall": {
+    "one": "{count} Klanová síň",
+    "few": "{count} Klanové síně",
+    "other": "{count} Klanových síní"
+  },
+  "plurals.building.Academy": {
+    "one": "{count} Akademie",
+    "few": "{count} Akademie",
+    "other": "{count} Akademií"
+  },
+  "plurals.building.Forum": {
+    "one": "{count} Fórum",
+    "few": "{count} Fóra",
+    "other": "{count} Fór"
+  },
+  "plurals.building.Guild House": {
+    "one": "{count} Cechovní dům",
+    "few": "{count} Cechovní domy",
+    "other": "{count} Cechovních domů"
+  },
+  "plurals.building.Market": {
+    "one": "{count} Tržiště",
+    "few": "{count} Tržiště",
+    "other": "{count} Tržišť"
+  },
+  "plurals.building.Monastery": {
+    "one": "{count} Klášter",
+    "few": "{count} Kláštery",
+    "other": "{count} Klášterů"
+  },
+  "plurals.building.Tavern": {
+    "one": "{count} Krčma",
+    "few": "{count} Krčmy",
+    "other": "{count} Krčem"
+  },
+  "plurals.building.Tea Doctor": {
+    "one": "{count} budova Čajový léčitel",
+    "few": "{count} budovy Čajový léčitel",
+    "other": "{count} budov Čajový léčitel"
+  },
+  "plurals.building.Temple": {
+    "one": "{count} Chrám",
+    "few": "{count} Chrámy",
+    "other": "{count} Chrámů"
+  },
+  "plurals.building.Altar": {
+    "one": "{count} Opuštěný oltář",
+    "few": "{count} Opuštěné oltáře",
+    "other": "{count} Opuštěných oltářů"
+  },
+  "plurals.building.Trading Post": {
+    "one": "{count} Obchodní stanice",
+    "few": "{count} Obchodní stanice",
+    "other": "{count} Obchodních stanic"
+  },
+  "plurals.building.Seal": {
+    "one": "{count} Prastará pečeť",
+    "few": "{count} Prastaré pečetě",
+    "other": "{count} Prastarých pečetí"
+  },
+  "plurals.building.Port": {
+    "one": "{count} Tulácký přístav",
+    "few": "{count} Tulácké přístavy",
+    "other": "{count} Tuláckých přístavů"
+  },
+  "plurals.building.Biome Poro": {
+    "one": "{count} Obří zobochmýr",
+    "few": "{count} Obří zobochmýři",
+    "other": "{count} Obřích zobochmýrů"
+  },
+  "plurals.building.Bat House": {
+    "one": "{count} Netopýří dům",
+    "few": "{count} Netopýří domy",
+    "other": "{count} Netopýřích domů"
+  },
+  "plurals.building.Biome Perk Crafter": {
+    "one": "{count} Výheň milníků",
+    "few": "{count} Výhně milníků",
+    "other": "{count} Výhní milníků"
+  },
+  "plurals.relic.Blight Bomb": {
+    "one": "{count} Hnilobomba",
+    "few": "{count} Hnilobomby",
+    "other": "{count} Hnilobomb"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "one": "{count} Hodovní síň",
+    "few": "{count} Hodovní síně",
+    "other": "{count} Hodovních síní"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "one": "{count} Hodovní síň",
+    "few": "{count} Hodovní síně",
+    "other": "{count} Hodovních síní"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "one": "{count} Hodovní síň",
+    "few": "{count} Hodovní síně",
+    "other": "{count} Hodovních síní"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "one": "{count} Prastaré pohřebiště",
+    "few": "{count} Prastará pohřebiště",
+    "other": "{count} Prastarých pohřebišť"
+  },
+  "plurals.relic.AncientGate": {
+    "one": "{count} Temná brána",
+    "few": "{count} Temné brány",
+    "other": "{count} Temných bran"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "one": "{count} Starobylá svatyně",
+    "few": "{count} Starobylé svatyně",
+    "other": "{count} Starobylých svatyní"
+  },
+  "plurals.relic.AncientTemple": {
+    "one": "{count} Zapomenutý chrám slunce",
+    "few": "{count} Zapomenuté chrámy slunce",
+    "other": "{count} Zapomenutých chrámů slunce"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "one": "{count} Opuštěná hrobka",
+    "few": "{count} Opuštěné hrobky",
+    "other": "{count} Opuštěných hrobek"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "one": "{count} Otevřená krypta",
+    "few": "{count} Otevřené krypty",
+    "other": "{count} Otevřených krypt"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "one": "{count} Starobylá svatyně",
+    "few": "{count} Starobylé svatyně",
+    "other": "{count} Starobylých svatyní"
+  },
+  "plurals.relic.Scorpion 1": {
+    "one": "{count} Archeologický objev",
+    "few": "{count} Archeologické objevy",
+    "other": "{count} Archeologických objevů"
+  },
+  "plurals.relic.Scorpion 2": {
+    "one": "{count} Archeologická vykopávka",
+    "few": "{count} Archeologické vykopávky",
+    "other": "{count} Archeologických vykopávek"
+  },
+  "plurals.relic.Scorpion 3": {
+    "one": "{count} Archeologická rekonstrukce",
+    "few": "{count} Archeologické rekonstrukce",
+    "other": "{count} Archeologických rekonstrukcí"
+  },
+  "plurals.relic.Snake 1": {
+    "one": "{count} Archeologický objev",
+    "few": "{count} Archeologické objevy",
+    "other": "{count} Archeologických objevů"
+  },
+  "plurals.relic.Snake 2": {
+    "one": "{count} Archeologická vykopávka",
+    "few": "{count} Archeologické vykopávky",
+    "other": "{count} Archeologických vykopávek"
+  },
+  "plurals.relic.Snake 3": {
+    "one": "{count} Archeologická rekonstrukce",
+    "few": "{count} Archeologické rekonstrukce",
+    "other": "{count} Archeologických rekonstrukcí"
+  },
+  "plurals.relic.Spider 1": {
+    "one": "{count} Archeologický objev",
+    "few": "{count} Archeologické objevy",
+    "other": "{count} Archeologických objevů"
+  },
+  "plurals.relic.Spider 2": {
+    "one": "{count} Archeologická vykopávka",
+    "few": "{count} Archeologické vykopávky",
+    "other": "{count} Archeologických vykopávek"
+  },
+  "plurals.relic.Spider 3": {
+    "one": "{count} Archeologická rekonstrukce",
+    "few": "{count} Archeologické rekonstrukce",
+    "other": "{count} Archeologických rekonstrukcí"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "one": "{count} Krvavá květina (klon)",
+    "few": "{count} Krvavé květiny (klony)",
+    "other": "{count} Krvavých květin (klonů)"
+  },
+  "plurals.relic.Blightrot": {
+    "one": "{count} Krvavá květina",
+    "few": "{count} Krvavé květiny",
+    "other": "{count} Krvavých květin"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "one": "{count} Hnilobný kotel",
+    "few": "{count} Hnilobné kotle",
+    "other": "{count} Hnilobných kotlů"
+  },
+  "plurals.relic.Camp_T1": {
+    "one": "{count} Malé tábořiště",
+    "few": "{count} Malá tábořiště",
+    "other": "{count} Malých tábořišť"
+  },
+  "plurals.relic.Camp_T2": {
+    "one": "{count} Velké tábořiště",
+    "few": "{count} Velká tábořiště",
+    "other": "{count} Velkých tábořišť"
+  },
+  "plurals.relic.Caravan_T1": {
+    "one": "{count} Malá zničená karavana",
+    "few": "{count} Malé zničené karavany",
+    "other": "{count} Malých zničených karavan"
+  },
+  "plurals.relic.Caravan_T2": {
+    "one": "{count} Velká zničená karavana",
+    "few": "{count} Velké zničené karavany",
+    "other": "{count} Velkých zničených karavan"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "one": "{count} Tajný kupecký hřbitov",
+    "few": "{count} Tajné kupecké hřbitovy",
+    "other": "{count} Tajných kupeckých hřbitovů"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "one": "{count} Malá opuštěná bedna",
+    "few": "{count} Malé opuštěné bedny",
+    "other": "{count} Malých opuštěných beden"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "one": "{count} Střední opuštěná bedna",
+    "few": "{count} Střední opuštěné bedny",
+    "other": "{count} Středních opuštěných beden"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "one": "{count} Velká opuštěná bedna",
+    "few": "{count} Velké opuštěné bedny",
+    "other": "{count} Velkých opuštěných beden"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "one": "{count} Přízračná truhla",
+    "few": "{count} Přízračné truhly",
+    "other": "{count} Přízračných truhel"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "one": "{count} Přízračná truhla",
+    "few": "{count} Přízračné truhly",
+    "other": "{count} Přízračných truhel"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "one": "{count} Nakažená karavana",
+    "few": "{count} Nakažené karavany",
+    "other": "{count} Nakažených karavan"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "one": "{count} Naleziště jílu (velké)",
+    "few": "{count} Naleziště jílu (velká)",
+    "other": "{count} Nalezišť jílu (velkých)"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "one": "{count} Naleziště jílu (malé)",
+    "few": "{count} Naleziště jílu (malá)",
+    "other": "{count} Nalezišť jílu (malých)"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "one": "{count} Rosnicový keř (velký)",
+    "few": "{count} Rosnicové keře (velké)",
+    "other": "{count} Rosnicových keřů (velkých)"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "one": "{count} Rosnicový keř (malý)",
+    "few": "{count} Rosnicové keře (malé)",
+    "other": "{count} Rosnicových keřů (malých)"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "one": "{count} Lněné pole (velké)",
+    "few": "{count} Lněná pole (velká)",
+    "other": "{count} Lněných polí (velkých)"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "one": "{count} Lněné pole (malé)",
+    "few": "{count} Lněná pole (malá)",
+    "other": "{count} Lněných polí (malých)"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "one": "{count} Bylinkový keř (velký)",
+    "few": "{count} Bylinkové keře (velké)",
+    "other": "{count} Bylinkových keřů (velkých)"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "one": "{count} Bylinkový keř (malý)",
+    "few": "{count} Bylinkové keře (malé)",
+    "other": "{count} Bylinkových keřů (malých)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "one": "{count} Pijavnice (velká)",
+    "few": "{count} Pijavnice (velké)",
+    "other": "{count} Pijavnic (velkých)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "one": "{count} Pijavnice (malá)",
+    "few": "{count} Pijavnice (malé)",
+    "other": "{count} Pijavnic (malých)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "one": "{count} Houba travnatka (velká)",
+    "few": "{count} Houby travnatky (velké)",
+    "other": "{count} Hub travnatek (velkých)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "one": "{count} Houba travnatka (malá)",
+    "few": "{count} Houby travnatky (malé)",
+    "other": "{count} Hub travnatek (malých)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "one": "{count} Mrtvý leviatan",
+    "few": "{count} Mrtví leviatani",
+    "other": "{count} Mrtvých leviatanů"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "one": "{count} Obří proto houba",
+    "few": "{count} Obří proto houby",
+    "other": "{count} Obřích proto hub"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "one": "{count} Záhon mecholice (velký)",
+    "few": "{count} Záhony mecholice (velké)",
+    "other": "{count} Záhonů mecholice (velkých)"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "one": "{count} Záhon mecholice (malý)",
+    "few": "{count} Záhony mecholice (malé)",
+    "other": "{count} Záhonů mecholice (malých)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "one": "{count} Houba travnatka (velká)",
+    "few": "{count} Houby travnatky (velké)",
+    "other": "{count} Hub travnatek (velkých)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "one": "{count} Houba travnatka (malá)",
+    "few": "{count} Houby travnatky (malé)",
+    "other": "{count} Hub travnatek (malých)"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "one": "{count} Rákosové pole (velké)",
+    "few": "{count} Rákosová pole (velká)",
+    "other": "{count} Rákosových polí (velkých)"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "one": "{count} Rákosové pole (malé)",
+    "few": "{count} Rákosová pole (malá)",
+    "other": "{count} Rákosových polí (malých)"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "one": "{count} Naleziště kořínků (velké)",
+    "few": "{count} Naleziště kořínků (velká)",
+    "other": "{count} Nalezišť kořínků (velkých)"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "one": "{count} Naleziště kořínků (malé)",
+    "few": "{count} Naleziště kořínků (malá)",
+    "other": "{count} Nalezišť kořínků (malých)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "one": "{count} Naleziště mořského morku (velké)",
+    "few": "{count} Naleziště mořského morku (velká)",
+    "other": "{count} Nalezišť mořského morku (velkých)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "one": "{count} Naleziště mořského morku (malé)",
+    "few": "{count} Naleziště mořského morku (malá)",
+    "other": "{count} Nalezišť mořského morku (malých)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "one": "{count} Slizmušle (velká)",
+    "few": "{count} Slizmušle (velké)",
+    "other": "{count} Slizmušlí (velkých)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "one": "{count} Slizmušle (malá)",
+    "few": "{count} Slizmušle (malé)",
+    "other": "{count} Slizmušlí (malých)"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "one": "{count} Hadí hnízdo (velké)",
+    "few": "{count} Hadí hnízda (velká)",
+    "other": "{count} Hadích hnízd (velkých)"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "one": "{count} Hadí hnízdo (malé)",
+    "few": "{count} Hadí hnízda (malá)",
+    "other": "{count} Hadích hnízd (malých)"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "one": "{count} Naleziště kamene (velké)",
+    "few": "{count} Naleziště kamene (velká)",
+    "other": "{count} Nalezišť kamene (velkých)"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "one": "{count} Naleziště kamene (malé)",
+    "few": "{count} Naleziště kamene (malá)",
+    "other": "{count} Nalezišť kamene (malých)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "one": "{count} Hnízdo ptáka mženliváka (velké)",
+    "few": "{count} Hnízda ptáka mženliváka (velká)",
+    "other": "{count} Hnízd ptáka mženliváka (velkých)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "one": "{count} Hnízdo ptáka mženliváka (malé)",
+    "few": "{count} Hnízda ptáka mženliváka (malá)",
+    "other": "{count} Hnízd ptáka mženliváka (malých)"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "one": "{count} Pole bažinné pšenice (velké)",
+    "few": "{count} Pole bažinné pšenice (velká)",
+    "other": "{count} Polí bažinné pšenice (velkých)"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "one": "{count} Pole bažinné pšenice (malé)",
+    "few": "{count} Pole bažinné pšenice (malá)",
+    "other": "{count} Polí bažinné pšenice (malých)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "one": "{count} Hnízdo jazyčervů (velké)",
+    "few": "{count} Hnízda jazyčervů (velká)",
+    "other": "{count} Hnízd jazyčervů (velkých)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "one": "{count} Hnízdo jazyčervů (malé)",
+    "few": "{count} Hnízda jazyčervů (malá)",
+    "other": "{count} Hnízd jazyčervů (malých)"
+  },
+  "plurals.relic.Decay Altar": {
+    "one": "{count} Oltář rozkladu",
+    "few": "{count} Oltáře rozkladu",
+    "other": "{count} Oltářů rozkladu"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "one": "{count} Jeskyně rybolidí",
+    "few": "{count} Jeskyně rybolidí",
+    "other": "{count} Jeskyní rybolidí"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "one": "{count} Maják rybolidí",
+    "few": "{count} Majáky rybolidí",
+    "other": "{count} Majáků rybolidí"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "one": "{count} Základna rybolidí",
+    "few": "{count} Základny rybolidí",
+    "other": "{count} Základen rybolidí"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "one": "{count} Věštec rybolidí",
+    "few": "{count} Věštci rybolidí",
+    "other": "{count} Věštců rybolidí"
+  },
+  "plurals.relic.Fishmen Totem": {
+    "one": "{count} Totem rybolidí",
+    "few": "{count} Totemy rybolidí",
+    "other": "{count} Totemů rybolidí"
+  },
+  "plurals.relic.Rain Totem": {
+    "one": "{count} Totem ducha deště",
+    "few": "{count} Totemy ducha deště",
+    "other": "{count} Totemů ducha deště"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "one": "{count} Totem odepření",
+    "few": "{count} Totemy odepření",
+    "other": "{count} Totemů odepření"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "one": "{count} Oltář ducha harmonie",
+    "few": "{count} Oltáře ducha harmonie",
+    "other": "{count} Oltářů ducha harmonie"
+  },
+  "plurals.relic.Infected Mole": {
+    "one": "{count} Nakažený odvodňovací krtek",
+    "few": "{count} Nakažení odvodňovací krtci",
+    "other": "{count} Nakažených odvodňovacích krtků"
+  },
+  "plurals.relic.Infected Tree": {
+    "one": "{count} Uschlý strom",
+    "few": "{count} Uschlé stromy",
+    "other": "{count} Uschlých stromů"
+  },
+  "plurals.relic.Kelpie": {
+    "one": "{count} Vodní kelpie",
+    "few": "{count} Vodní kelpie",
+    "other": "{count} Vodních kelpií"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "one": "{count} Kupecký vrak",
+    "few": "{count} Kupecké vraky",
+    "other": "{count} Kupeckých vraků"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "one": "{count} Hladový mlhočerv",
+    "few": "{count} Hladoví mlhočervi",
+    "other": "{count} Hladových mlhočervů"
+  },
+  "plurals.relic.Mole": {
+    "one": "{count} Odvodňovací krtek",
+    "few": "{count} Odvodňovací krtci",
+    "other": "{count} Odvodňovacích krtků"
+  },
+  "plurals.relic.Monolith": {
+    "one": "{count} Obelisk",
+    "few": "{count} Obelisky",
+    "other": "{count} Obelisků"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "one": "{count} Otravné soustrojí",
+    "few": "{count} Otravná soustrojí",
+    "other": "{count} Otravných soustrojí"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "one": "{count} Zkamenělý strom",
+    "few": "{count} Zkamenělé stromy",
+    "other": "{count} Zkamenělých stromů"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "one": "{count} Kouřící stroj",
+    "few": "{count} Kouřící stroje",
+    "other": "{count} Kouřících strojů"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "one": "{count} Prosakující kotel",
+    "few": "{count} Prosakující kotle",
+    "other": "{count} Prosakujících kotlů"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "one": "{count} Lapač blesků",
+    "few": "{count} Lapače blesků",
+    "other": "{count} Lapačů blesků"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "one": "{count} Zničená dešťopunková slévárna",
+    "few": "{count} Zničené dešťopunkové slévárny",
+    "other": "{count} Zničených dešťopunkových sléváren"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "one": "{count} Dešťopunkový vrták",
+    "few": "{count} Dešťopunkové vrtáky",
+    "other": "{count} Dešťopunkových vrtáků"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "one": "{count} Dešťopunkový vrták",
+    "few": "{count} Dešťopunkové vrtáky",
+    "other": "{count} Dešťopunkových vrtáků"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "one": "{count} Dešťopunkový vrták",
+    "few": "{count} Dešťopunkové vrtáky",
+    "other": "{count} Dešťopunkových vrtáků"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "one": "{count} Dešťopunkový vrták",
+    "few": "{count} Dešťopunkové vrtáky",
+    "other": "{count} Dešťopunkových vrtáků"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "one": "{count} Strašidelný netopýří dům",
+    "few": "{count} Strašidelné netopýří domy",
+    "other": "{count} Strašidelných netopýřích domů"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "one": "{count} Strašidelný bobří dům",
+    "few": "{count} Strašidelné bobří domy",
+    "other": "{count} Strašidelných bobřích domů"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "one": "{count} Strašidelný pivovar",
+    "few": "{count} Strašidelné pivovary",
+    "other": "{count} Strašidelných pivovarů"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "one": "{count} Strašidelný sklípek",
+    "few": "{count} Strašidelné sklípky",
+    "other": "{count} Strašidelných sklípků"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "one": "{count} Strašidelné bednářství",
+    "few": "{count} Strašidelná bednářství",
+    "other": "{count} Strašidelných bednářství"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "one": "{count} Strašidelná druidova chýše",
+    "few": "{count} Strašidelné druidovy chýše",
+    "other": "{count} Strašidelných druidových chýší"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "one": "{count} Strašidelný liščí dům",
+    "few": "{count} Strašidelné liščí domy",
+    "other": "{count} Strašidelných liščích domů"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "one": "{count} Strašidelný žabí dům",
+    "few": "{count} Strašidelné žabí domy",
+    "other": "{count} Strašidelných žabích domů"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "one": "{count} Strašidelný cechovní dům",
+    "few": "{count} Strašidelné cechovní domy",
+    "other": "{count} Strašidelných cechovních domů"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "one": "{count} Strašidelný harpyjí dům",
+    "few": "{count} Strašidelné harpyjí domy",
+    "other": "{count} Strašidelných harpyjích domů"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "one": "{count} Strašidelná bylinková zahrada",
+    "few": "{count} Strašidelné bylinkové zahrady",
+    "other": "{count} Strašidelných bylinkových zahrad"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "one": "{count} Strašidelný lidský dům",
+    "few": "{count} Strašidelné lidské domy",
+    "other": "{count} Strašidelných lidských domů"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "one": "{count} Strašidelná koželužna",
+    "few": "{count} Strašidelné koželužny",
+    "other": "{count} Strašidelných koželužen"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "one": "{count} Strašidelný ještěří dům",
+    "few": "{count} Strašidelné ještěří domy",
+    "other": "{count} Strašidelných ještěřích domů"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "one": "{count} Strašidelné tržiště",
+    "few": "{count} Strašidelná tržiště",
+    "other": "{count} Strašidelných tržišť"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "one": "{count} Strašidelný dešťový mlýn",
+    "few": "{count} Strašidelné dešťové mlýny",
+    "other": "{count} Strašidelných dešťových mlýnů"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "one": "{count} Strašidelná malá farma",
+    "few": "{count} Strašidelné malé farmy",
+    "other": "{count} Strašidelných malých farem"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "one": "{count} Strašidelná tavírna",
+    "few": "{count} Strašidelné tavírny",
+    "other": "{count} Strašidelných tavíren"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "one": "{count} Strašidelný chrám",
+    "few": "{count} Strašidelné chrámy",
+    "other": "{count} Strašidelných chrámů"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "one": "{count} Akademie",
+    "few": "{count} Akademie",
+    "other": "{count} Akademií"
+  },
+  "plurals.relic.Ruined Academy": {
+    "one": "{count} Akademie",
+    "few": "{count} Akademie",
+    "other": "{count} Akademií"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "one": "{count} Pokročilý dešťojem",
+    "few": "{count} Pokročilé dešťojemy",
+    "other": "{count} Pokročilých dešťojemů"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "one": "{count} Pokročilý dešťojem",
+    "few": "{count} Pokročilé dešťojemy",
+    "other": "{count} Pokročilých dešťojemů"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "one": "{count} Alchymistická chýše",
+    "few": "{count} Alchymistické chýše",
+    "other": "{count} Alchymistických chýší"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "one": "{count} Alchymistická chýše",
+    "few": "{count} Alchymistické chýše",
+    "other": "{count} Alchymistických chýší"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "one": "{count} Lékárna",
+    "few": "{count} Lékárny",
+    "other": "{count} Lékáren"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "one": "{count} Lékárna",
+    "few": "{count} Lékárny",
+    "other": "{count} Lékáren"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "one": "{count} Řemeslnictví",
+    "few": "{count} Řemeslnictví",
+    "other": "{count} Řemeslnictví"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "one": "{count} Řemeslnictví",
+    "few": "{count} Řemeslnictví",
+    "other": "{count} Řemeslnictví"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "one": "{count} Pekárna",
+    "few": "{count} Pekárny",
+    "other": "{count} Pekáren"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "one": "{count} Pekárna",
+    "few": "{count} Pekárny",
+    "other": "{count} Pekáren"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "one": "{count} Netopýří dům",
+    "few": "{count} Netopýří domy",
+    "other": "{count} Netopýřích domů"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "one": "{count} Netopýří dům",
+    "few": "{count} Netopýří domy",
+    "other": "{count} Netopýřích domů"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "one": "{count} budova Lázně",
+    "few": "{count} budovy Lázně",
+    "other": "{count} budov Lázně"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "one": "{count} budova Lázně",
+    "few": "{count} budovy Lázně",
+    "other": "{count} budov Lázně"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "one": "{count} Jídelna",
+    "few": "{count} Jídelny",
+    "other": "{count} Jídelen"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "one": "{count} Jídelna",
+    "few": "{count} Jídelny",
+    "other": "{count} Jídelen"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "one": "{count} Bobří dům",
+    "few": "{count} Bobří domy",
+    "other": "{count} Bobřích domů"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "one": "{count} Bobří dům",
+    "few": "{count} Bobří domy",
+    "other": "{count} Bobřích domů"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "one": "{count} Velký přístřešek",
+    "few": "{count} Velké přístřešky",
+    "other": "{count} Velkých přístřešků"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "one": "{count} Velký přístřešek",
+    "few": "{count} Velké přístřešky",
+    "other": "{count} Velkých přístřešků"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "one": "{count} Pivovar",
+    "few": "{count} Pivovary",
+    "other": "{count} Pivovarů"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "one": "{count} Pivovar",
+    "few": "{count} Pivovary",
+    "other": "{count} Pivovarů"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "one": "{count} Cihlová pec",
+    "few": "{count} Cihlové pece",
+    "other": "{count} Cihlových pecí"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "one": "{count} Cihlová pec",
+    "few": "{count} Cihlové pece",
+    "other": "{count} Cihlových pecí"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "one": "{count} Cihelna",
+    "few": "{count} Cihelny",
+    "other": "{count} Cihelen"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "one": "{count} Cihelna",
+    "few": "{count} Cihelny",
+    "other": "{count} Cihelen"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "one": "{count} Solnice",
+    "few": "{count} Solnice",
+    "other": "{count} Solnic"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "one": "{count} Solnice",
+    "few": "{count} Solnice",
+    "other": "{count} Solnic"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "one": "{count} Řeznictví",
+    "few": "{count} Řeznictví",
+    "other": "{count} Řeznictví"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "one": "{count} Řeznictví",
+    "few": "{count} Řeznictví",
+    "other": "{count} Řeznictví"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "one": "{count} Konzervárna",
+    "few": "{count} Konzervárny",
+    "other": "{count} Konzerváren"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "one": "{count} Konzervárna",
+    "few": "{count} Konzervárny",
+    "other": "{count} Konzerváren"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "one": "{count} Tesařství",
+    "few": "{count} Tesařství",
+    "other": "{count} Tesařství"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "one": "{count} Tesařství",
+    "few": "{count} Tesařství",
+    "other": "{count} Tesařství"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "one": "{count} Sklípek",
+    "few": "{count} Sklípky",
+    "other": "{count} Sklípků"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "one": "{count} Sklípek",
+    "few": "{count} Sklípky",
+    "other": "{count} Sklípků"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "one": "{count} Klanová síň",
+    "few": "{count} Klanové síně",
+    "other": "{count} Klanových síní"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "one": "{count} Klanová síň",
+    "few": "{count} Klanové síně",
+    "other": "{count} Klanových síní"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "one": "{count} Jíloviště",
+    "few": "{count} Jíloviště",
+    "other": "{count} Jílovišť"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "one": "{count} Jíloviště",
+    "few": "{count} Jíloviště",
+    "other": "{count} Jílovišť"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "one": "{count} Ševcovna",
+    "few": "{count} Ševcovny",
+    "other": "{count} Ševcoven"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "one": "{count} Ševcovna",
+    "few": "{count} Ševcovny",
+    "other": "{count} Ševcoven"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "one": "{count} Kuchyně",
+    "few": "{count} Kuchyně",
+    "other": "{count} Kuchyní"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "one": "{count} Kuchyně",
+    "few": "{count} Kuchyně",
+    "other": "{count} Kuchyní"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "one": "{count} Bednářství",
+    "few": "{count} Bednářství",
+    "other": "{count} Bednářství"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "one": "{count} Bednářství",
+    "few": "{count} Bednářství",
+    "other": "{count} Bednářství"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "one": "{count} Hrubá pracovní stanice",
+    "few": "{count} Hrubé pracovní stanice",
+    "other": "{count} Hrubých pracovních stanic"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "one": "{count} Palírna",
+    "few": "{count} Palírny",
+    "other": "{count} Palíren"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "one": "{count} Palírna",
+    "few": "{count} Palírny",
+    "other": "{count} Palíren"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "one": "{count} Druidská chýše",
+    "few": "{count} Druidské chýše",
+    "other": "{count} Druidských chýší"
+  },
+  "plurals.relic.Ruined Druid": {
+    "one": "{count} Druidská chýše",
+    "few": "{count} Druidské chýše",
+    "other": "{count} Druidských chýší"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "one": "{count} Usedlost",
+    "few": "{count} Usedlosti",
+    "other": "{count} Usedlostí"
+  },
+  "plurals.relic.Ruined Farm": {
+    "one": "{count} Usedlost",
+    "few": "{count} Usedlosti",
+    "other": "{count} Usedlostí"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "one": "{count} Klášter",
+    "few": "{count} Kláštery",
+    "other": "{count} Klášterů"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "one": "{count} Polní kuchyně",
+    "few": "{count} Polní kuchyně",
+    "other": "{count} Polních kuchyní"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "one": "{count} Umělecké kovářství",
+    "few": "{count} Umělecká kovářství",
+    "other": "{count} Uměleckých kovářství"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "one": "{count} Umělecké kovářství",
+    "few": "{count} Umělecká kovářství",
+    "other": "{count} Uměleckých kovářství"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "one": "{count} Rybářská chýše",
+    "few": "{count} Rybářské chýše",
+    "other": "{count} Rybářských chýší"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "one": "{count} Rybářská chýše",
+    "few": "{count} Rybářské chýše",
+    "other": "{count} Rybářských chýší"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "one": "{count} Rybářská chýše",
+    "few": "{count} Rybářské chýše",
+    "other": "{count} Rybářských chýší"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "one": "{count} Pěstitelský tábor",
+    "few": "{count} Pěstitelské tábory",
+    "other": "{count} Pěstitelských táborů"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "one": "{count} Pěstitelský tábor",
+    "few": "{count} Pěstitelské tábory",
+    "other": "{count} Pěstitelských táborů"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "one": "{count} Pěstitelský tábor",
+    "few": "{count} Pěstitelské tábory",
+    "other": "{count} Pěstitelských táborů"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "one": "{count} Fórum",
+    "few": "{count} Fóra",
+    "other": "{count} Fór"
+  },
+  "plurals.relic.Ruined Forum": {
+    "one": "{count} Fórum",
+    "few": "{count} Fóra",
+    "other": "{count} Fór"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "one": "{count} Liščí dům",
+    "few": "{count} Liščí domy",
+    "other": "{count} Liščích domů"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "one": "{count} Liščí dům",
+    "few": "{count} Liščí domy",
+    "other": "{count} Liščích domů"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "one": "{count} Žabí dům",
+    "few": "{count} Žabí domy",
+    "other": "{count} Žabích domů"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "one": "{count} Výheň",
+    "few": "{count} Výhně",
+    "other": "{count} Výhní"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "one": "{count} Výheň",
+    "few": "{count} Výhně",
+    "other": "{count} Výhní"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "one": "{count} Sýpka",
+    "few": "{count} Sýpky",
+    "other": "{count} Sýpek"
+  },
+  "plurals.relic.Ruined Granary": {
+    "one": "{count} Sýpka",
+    "few": "{count} Sýpky",
+    "other": "{count} Sýpek"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "one": "{count} Skleník",
+    "few": "{count} Skleníky",
+    "other": "{count} Skleníků"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "one": "{count} Skleník",
+    "few": "{count} Skleníky",
+    "other": "{count} Skleníků"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "one": "{count} Gril",
+    "few": "{count} Grily",
+    "other": "{count} Grilů"
+  },
+  "plurals.relic.Ruined Grill": {
+    "one": "{count} Gril",
+    "few": "{count} Grily",
+    "other": "{count} Grilů"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "one": "{count} Lesnická chýše",
+    "few": "{count} Lesnické chýše",
+    "other": "{count} Lesnických chýší"
+  },
+  "plurals.relic.Ruined Grove": {
+    "one": "{count} Lesnická chýše",
+    "few": "{count} Lesnické chýše",
+    "other": "{count} Lesnických chýší"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "one": "{count} Cechovní dům",
+    "few": "{count} Cechovní domy",
+    "other": "{count} Cechovních domů"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "one": "{count} Cechovní dům",
+    "few": "{count} Cechovní domy",
+    "other": "{count} Cechovních domů"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "one": "{count} Harpyjí dům",
+    "few": "{count} Harpyjí domy",
+    "other": "{count} Harpyjích domů"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "one": "{count} Harpyjí dům",
+    "few": "{count} Harpyjí domy",
+    "other": "{count} Harpyjích domů"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "one": "{count} Sklízečský tábor",
+    "few": "{count} Sklízečské tábory",
+    "other": "{count} Sklízečských táborů"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "one": "{count} Sklízečský tábor",
+    "few": "{count} Sklízečské tábory",
+    "other": "{count} Sklízečských táborů"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "one": "{count} Bylinková zahrada",
+    "few": "{count} Bylinkové zahrady",
+    "other": "{count} Bylinkových zahrad"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "one": "{count} Bylinková zahrada",
+    "few": "{count} Bylinkové zahrady",
+    "other": "{count} Bylinkových zahrad"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "one": "{count} Bylinkářský tábor",
+    "few": "{count} Bylinkářské tábory",
+    "other": "{count} Bylinkářských táborů"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "one": "{count} Bylinkářský tábor",
+    "few": "{count} Bylinkářské tábory",
+    "other": "{count} Bylinkářských táborů"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "one": "{count} Bylinkářský tábor",
+    "few": "{count} Bylinkářské tábory",
+    "other": "{count} Bylinkářských táborů"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "one": "{count} Lidský dům",
+    "few": "{count} Lidské domy",
+    "other": "{count} Lidských domů"
+  },
+  "plurals.relic.Ruined Human House": {
+    "one": "{count} Lidský dům",
+    "few": "{count} Lidské domy",
+    "other": "{count} Lidských domů"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "one": "{count} Vypalovací pec",
+    "few": "{count} Vypalovací pece",
+    "other": "{count} Vypalovacích pecí"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "one": "{count} Vypalovací pec",
+    "few": "{count} Vypalovací pece",
+    "other": "{count} Vypalovacích pecí"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "one": "{count} Koželužna",
+    "few": "{count} Koželužny",
+    "other": "{count} Koželužen"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "one": "{count} Koželužna",
+    "few": "{count} Koželužny",
+    "other": "{count} Koželužen"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "one": "{count} Ještěří dům",
+    "few": "{count} Ještěří domy",
+    "other": "{count} Ještěřích domů"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "one": "{count} Ještěří dům",
+    "few": "{count} Ještěří domy",
+    "other": "{count} Ještěřích domů"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "one": "{count} Pila",
+    "few": "{count} Pily",
+    "other": "{count} Pil"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "one": "{count} Pila",
+    "few": "{count} Pily",
+    "other": "{count} Pil"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "one": "{count} Provizorní pošta",
+    "few": "{count} Provizorní pošty",
+    "other": "{count} Provizorních pošt"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "one": "{count} Manufaktura",
+    "few": "{count} Manufaktury",
+    "other": "{count} Manufaktur"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "one": "{count} Manufaktura",
+    "few": "{count} Manufaktury",
+    "other": "{count} Manufaktur"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "one": "{count} Tržiště",
+    "few": "{count} Tržiště",
+    "other": "{count} Tržišť"
+  },
+  "plurals.relic.Ruined Market": {
+    "one": "{count} Tržiště",
+    "few": "{count} Tržiště",
+    "other": "{count} Tržišť"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "one": "{count} Důl",
+    "few": "{count} Doly",
+    "other": "{count} Dolů"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "one": "{count} Klášter",
+    "few": "{count} Kláštery",
+    "other": "{count} Klášterů"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "one": "{count} Klášter",
+    "few": "{count} Kláštery",
+    "other": "{count} Klášterů"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "one": "{count} Spižírna",
+    "few": "{count} Spižírny",
+    "other": "{count} Spižíren"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "one": "{count} Spižírna",
+    "few": "{count} Spižírny",
+    "other": "{count} Spižíren"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "one": "{count} Plantáž",
+    "few": "{count} Plantáže",
+    "other": "{count} Plantáží"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "one": "{count} Plantáž",
+    "few": "{count} Plantáže",
+    "other": "{count} Plantáží"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "one": "{count} Lis",
+    "few": "{count} Lisy",
+    "other": "{count} Lisů"
+  },
+  "plurals.relic.Ruined Press": {
+    "one": "{count} Lis",
+    "few": "{count} Lisy",
+    "other": "{count} Lisů"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "one": "{count} Zásobárna",
+    "few": "{count} Zásobárny",
+    "other": "{count} Zásobáren"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "one": "{count} Zásobárna",
+    "few": "{count} Zásobárny",
+    "other": "{count} Zásobáren"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "one": "{count} Dešťojem",
+    "few": "{count} Dešťojemy",
+    "other": "{count} Dešťojemů"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "one": "{count} Dešťový mlýn",
+    "few": "{count} Dešťové mlýny",
+    "other": "{count} Dešťových mlýnů"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "one": "{count} Dešťový mlýn",
+    "few": "{count} Dešťové mlýny",
+    "other": "{count} Dešťových mlýnů"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "one": "{count} Ranč",
+    "few": "{count} Ranče",
+    "other": "{count} Rančů"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "one": "{count} Ranč",
+    "few": "{count} Ranče",
+    "other": "{count} Rančů"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "one": "{count} Písárna",
+    "few": "{count} Písárny",
+    "other": "{count} Písáren"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "one": "{count} Písárna",
+    "few": "{count} Písárny",
+    "other": "{count} Písáren"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "one": "{count} Oděvnictví",
+    "few": "{count} Oděvnictví",
+    "other": "{count} Oděvnictví"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "one": "{count} Oděvnictví",
+    "few": "{count} Oděvnictví",
+    "other": "{count} Oděvnictví"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "one": "{count} Přístřešek",
+    "few": "{count} Přístřešky",
+    "other": "{count} Přístřešků"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "one": "{count} Přístřešek",
+    "few": "{count} Přístřešky",
+    "other": "{count} Přístřešků"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "one": "{count} Malá farma",
+    "few": "{count} Malé farmy",
+    "other": "{count} Malých farem"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "one": "{count} Malá farma",
+    "few": "{count} Malé farmy",
+    "other": "{count} Malých farem"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "one": "{count} Tavírna",
+    "few": "{count} Tavírny",
+    "other": "{count} Tavíren"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "one": "{count} Tavírna",
+    "few": "{count} Tavírny",
+    "other": "{count} Tavíren"
+  },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "one": "{count} Kovárna",
+    "few": "{count} Kovárny",
+    "other": "{count} Kováren"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "one": "{count} Kovárna",
+    "few": "{count} Kovárny",
+    "other": "{count} Kováren"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "one": "{count} Udírna",
+    "few": "{count} Udírny",
+    "other": "{count} Udíren"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "one": "{count} Udírna",
+    "few": "{count} Udírny",
+    "other": "{count} Udíren"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "one": "{count} Ražebna",
+    "few": "{count} Ražebny",
+    "other": "{count} Ražeben"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "one": "{count} Ražebna",
+    "few": "{count} Ražebny",
+    "other": "{count} Ražeben"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "one": "{count} Kamenický tábor",
+    "few": "{count} Kamenické tábory",
+    "other": "{count} Kamenických táborů"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "one": "{count} Kamenický tábor",
+    "few": "{count} Kamenické tábory",
+    "other": "{count} Kamenických táborů"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "one": "{count} Malé skladiště",
+    "few": "{count} Malá skladiště",
+    "other": "{count} Malých skladišť"
+  },
+  "plurals.relic.Ruined Storage": {
+    "one": "{count} Malé skladiště",
+    "few": "{count} Malá skladiště",
+    "other": "{count} Malých skladišť"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "one": "{count} budova Dodavatel",
+    "few": "{count} budovy Dodavatel",
+    "other": "{count} budov Dodavatel"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "one": "{count} budova Dodavatel",
+    "few": "{count} budovy Dodavatel",
+    "other": "{count} budov Dodavatel"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "one": "{count} Krčma",
+    "few": "{count} Krčmy",
+    "other": "{count} Krčem"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "one": "{count} Krčma",
+    "few": "{count} Krčmy",
+    "other": "{count} Krčem"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "one": "{count} budova Čajový léčitel",
+    "few": "{count} budovy Čajový léčitel",
+    "other": "{count} budov Čajový léčitel"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "one": "{count} budova Čajový léčitel",
+    "few": "{count} budovy Čajový léčitel",
+    "other": "{count} budov Čajový léčitel"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "one": "{count} Čajovna",
+    "few": "{count} Čajovny",
+    "other": "{count} Čajoven"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "one": "{count} Čajovna",
+    "few": "{count} Čajovny",
+    "other": "{count} Čajoven"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "one": "{count} Chrám",
+    "few": "{count} Chrámy",
+    "other": "{count} Chrámů"
+  },
+  "plurals.relic.Ruined Temple": {
+    "one": "{count} Chrám",
+    "few": "{count} Chrámy",
+    "other": "{count} Chrámů"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "one": "{count} Polní technická stanice",
+    "few": "{count} Polní technické stanice",
+    "other": "{count} Polních technických stanic"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "one": "{count} Lektvárna",
+    "few": "{count} Lektvárny",
+    "other": "{count} Lektváren"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "one": "{count} Lektvárna",
+    "few": "{count} Lektvárny",
+    "other": "{count} Lektváren"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "one": "{count} Drátenictví",
+    "few": "{count} Drátenictví",
+    "other": "{count} Drátenictví"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "one": "{count} Drátenictví",
+    "few": "{count} Drátenictví",
+    "other": "{count} Drátenictví"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "one": "{count} Nástrojárna",
+    "few": "{count} Nástrojárny",
+    "other": "{count} Nástrojáren"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "one": "{count} Nástrojárna",
+    "few": "{count} Nástrojárny",
+    "other": "{count} Nástrojáren"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "one": "{count} Obchodní stanice",
+    "few": "{count} Obchodní stanice",
+    "other": "{count} Obchodních stanic"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "one": "{count} Lovecký tábor",
+    "few": "{count} Lovecké tábory",
+    "other": "{count} Loveckých táborů"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "one": "{count} Lovecký tábor",
+    "few": "{count} Lovecké tábory",
+    "other": "{count} Loveckých táborů"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "one": "{count} Lovecký tábor",
+    "few": "{count} Lovecké tábory",
+    "other": "{count} Loveckých táborů"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "one": "{count} budova Tkadlec",
+    "few": "{count} budovy Tkadlec",
+    "other": "{count} budov Tkadlec"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "one": "{count} budova Tkadlec",
+    "few": "{count} budovy Tkadlec",
+    "other": "{count} budov Tkadlec"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "one": "{count} Dřevorubecký tábor",
+    "few": "{count} Dřevorubecké tábory",
+    "other": "{count} Dřevorubeckých táborů"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "one": "{count} Dřevorubecký tábor",
+    "few": "{count} Dřevorubecké tábory",
+    "other": "{count} Dřevorubeckých táborů"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "one": "{count} Dílna",
+    "few": "{count} Dílny",
+    "other": "{count} Dílen"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "one": "{count} Dílna",
+    "few": "{count} Dílny",
+    "other": "{count} Dílen"
+  },
+  "plurals.relic.Black Stag": {
+    "one": "{count} Černý pokladový jelen",
+    "few": "{count} Černí pokladoví jeleni",
+    "other": "{count} Černých pokladových jelenů"
+  },
+  "plurals.relic.Gold Stag": {
+    "one": "{count} Zlatý pokladový jelen",
+    "few": "{count} Zlatí pokladoví jeleni",
+    "other": "{count} Zlatých pokladových jelenů"
+  },
+  "plurals.relic.White Stag": {
+    "one": "{count} Královský pokladový jelen",
+    "few": "{count} Královští pokladoví jeleni",
+    "other": "{count} Královských pokladových jelenů"
+  },
+  "plurals.relic.Gargoyle": {
+    "one": "{count} Zkamenělý chrlič",
+    "few": "{count} Zkamenělé chrliče",
+    "other": "{count} Zkamenělých chrličů"
+  },
+  "plurals.relic.Giant Stormbird": {
+    "one": "{count} Hnízdo obřího ptáka bouřliváka",
+    "few": "{count} Hnízda obřího ptáka bouřliváka",
+    "other": "{count} Hnízd obřího ptáka bouřliváka"
+  },
+  "plurals.relic.Stormforge": {
+    "one": "{count} Malá bouřná výheň",
+    "few": "{count} Malé bouřné výhně",
+    "other": "{count} Malých bouřných výhní"
+  },
+  "plurals.relic.Termite Burrow": {
+    "one": "{count} Hnízdo kamenozubých termitů",
+    "few": "{count} Hnízda kamenozubých termitů",
+    "other": "{count} Hnízd kamenozubých termitů"
+  },
+  "plurals.relic.Toxic Slug": {
+    "one": "{count} Číhal",
+    "few": "{count} Číhalové",
+    "other": "{count} Číhalů"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "one": "{count} Černý pokladový jelen",
+    "few": "{count} Černí pokladoví jeleni",
+    "other": "{count} Černých pokladových jelenů"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "one": "{count} Přízračný jelen",
+    "few": "{count} Přízrační jeleni",
+    "other": "{count} Přízračných jelenů"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "one": "{count} Zlatý pokladový jelen",
+    "few": "{count} Zlatí pokladoví jeleni",
+    "other": "{count} Zlatých pokladových jelenů"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "one": "{count} Královský pokladový jelen",
+    "few": "{count} Královští pokladoví jeleni",
+    "other": "{count} Královských pokladových jelenů"
+  },
+  "plurals.relic.War Beast Cage": {
+    "one": "{count} Zničená klec válečné šelmy",
+    "few": "{count} Zničené klece válečné šelmy",
+    "other": "{count} Zničených klecí válečné šelmy"
+  },
+  "plurals.relic.Wildfire": {
+    "one": "{count} Požár",
+    "few": "{count} Požáry",
+    "other": "{count} Požárů"
+  },
+  "plurals.building.Mine": {
+    "one": "{count} Důl",
+    "few": "{count} Doly",
+    "other": "{count} Dolů"
+  },
+  "plurals.building.Plantation": {
+    "one": "{count} Plantáž",
+    "few": "{count} Plantáže",
+    "other": "{count} Plantáží"
+  },
+  "plurals.building.SmallFarm": {
+    "one": "{count} Malá farma",
+    "few": "{count} Malé farmy",
+    "other": "{count} Malých farem"
+  },
+  "plurals.building.Herb Garden": {
+    "one": "{count} Bylinková zahrada",
+    "few": "{count} Bylinkové zahrady",
+    "other": "{count} Bylinkových zahrad"
+  },
+  "plurals.building.Water Extractor": {
+    "one": "{count} Gejzírové čerpadlo",
+    "few": "{count} Gejzírová čerpadla",
+    "other": "{count} Gejzírových čerpadel"
+  },
+  "plurals.building.Storage (buildable)": {
+    "one": "{count} Malé skladiště",
+    "few": "{count} Malá skladiště",
+    "other": "{count} Malých skladišť"
+  },
+  "plurals.good.[Needs] Boots": {
+    "one": "{count} Bota",
+    "few": "{count} Boty",
+    "other": "{count} Bot"
+  },
+  "plurals.good.[Needs] Coats": {
+    "one": "{count} Plášť",
+    "few": "{count} Pláště",
+    "other": "{count} Plášťů"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "one": "{count} Sud",
+    "few": "{count} Sudy",
+    "other": "{count} Sudů"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "one": "{count} Keramika",
+    "few": "{count} Keramiky",
+    "other": "{count} Keramiky"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "one": "{count} Měch",
+    "few": "{count} Měchy",
+    "other": "{count} Měchů"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "one": "{count} Pryskyřice",
+    "few": "{count} Pryskyřice",
+    "other": "{count} Pryskyřice"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "one": "{count} Kůže",
+    "few": "{count} Kůže",
+    "other": "{count} Kůží"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "one": "{count} Řasa",
+    "few": "{count} Řasy",
+    "other": "{count} Řas"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "one": "{count} Rostlinné vlákno",
+    "few": "{count} Rostlinná vlákna",
+    "other": "{count} Rostlinných vláken"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "one": "{count} Šupina",
+    "few": "{count} Šupiny",
+    "other": "{count} Šupin"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "one": "{count} Rákos",
+    "few": "{count} Rákosu",
+    "other": "{count} Rákosu"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "one": "{count} Bylinka",
+    "few": "{count} Bylinky",
+    "other": "{count} Bylinek"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "one": "{count} Mouka",
+    "few": "{count} Mouky",
+    "other": "{count} Mouky"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "one": "{count} Obilí",
+    "few": "{count} Obilí",
+    "other": "{count} Obilí"
+  },
+  "plurals.good.Blight Fuel": {
+    "one": "{count} Očistný oheň",
+    "few": "{count} Očistné ohně",
+    "other": "{count} Očistných ohňů"
+  },
+  "plurals.good.Hearth Parts": {
+    "one": "{count} Esence požáru",
+    "few": "{count} Esence požáru",
+    "other": "{count} Esencí požáru"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "one": "{count} Uhlí",
+    "few": "{count} Uhlí",
+    "other": "{count} Uhlí"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "one": "{count} Mořský morek",
+    "few": "{count} Mořského morku",
+    "other": "{count} Mořského morku"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "one": "{count} Bouřná voda",
+    "few": "{count} Bouřné vody",
+    "other": "{count} Bouřné vody"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "one": "{count} Projasněná voda",
+    "few": "{count} Projasněné vody",
+    "other": "{count} Projasněné vody"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "one": "{count} Mživá voda",
+    "few": "{count} Mživé vody",
+    "other": "{count} Mživé vody"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "one": "{count} Olej",
+    "few": "{count} Oleje",
+    "other": "{count} Oleje"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "one": "{count} Jíl",
+    "few": "{count} Jílu",
+    "other": "{count} Jílu"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "one": "{count} Kámen",
+    "few": "{count} Kamene",
+    "other": "{count} Kamene"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "one": "{count} Látka",
+    "few": "{count} Látky",
+    "other": "{count} Látek"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "one": "{count} Cihla",
+    "few": "{count} Cihly",
+    "other": "{count} Cihel"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "one": "{count} Balíček stavebních materiálů",
+    "few": "{count} Balíčky stavebních materiálů",
+    "other": "{count} Balíčků stavebních materiálů"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "one": "{count} Potrubí",
+    "few": "{count} Potrubí",
+    "other": "{count} Potrubí"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "one": "{count} Fošna",
+    "few": "{count} Fošny",
+    "other": "{count} Fošen"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "one": "{count} Hnojivo",
+    "few": "{count} Hnojiva",
+    "other": "{count} Hnojiva"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "one": "{count} Mletá návnada",
+    "few": "{count} Mleté návnady",
+    "other": "{count} Mleté návnady"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "one": "{count} Balíček plodin",
+    "few": "{count} Balíčky plodin",
+    "other": "{count} Balíčků plodin"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "one": "{count} Nástroj",
+    "few": "{count} Nástroje",
+    "other": "{count} Nástrojů"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "one": "{count} Součástka",
+    "few": "{count} Součástky",
+    "other": "{count} Součástek"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "one": "{count} Dřevo",
+    "few": "{count} Dřeva",
+    "other": "{count} Dřeva"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "one": "{count} Balíček luxusního zboží",
+    "few": "{count} Balíčky luxusního zboží",
+    "other": "{count} Balíčků luxusního zboží"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "one": "{count} Měděná cihla",
+    "few": "{count} Měděné cihly",
+    "other": "{count} Měděných cihel"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "one": "{count} Měděná ruda",
+    "few": "{count} Měděné rudy",
+    "other": "{count} Měděné rudy"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "one": "{count} Sůl",
+    "few": "{count} Soli",
+    "other": "{count} Soli"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "one": "{count} Balíček zásob",
+    "few": "{count} Balíčky zásob",
+    "other": "{count} Balíčků zásob"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "one": "{count} Houba",
+    "few": "{count} Houby",
+    "other": "{count} Hub"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "one": "{count} Jiskrosa",
+    "few": "{count} Jiskrosy",
+    "other": "{count} Jiskrosy"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "one": "{count} Palivová tyč",
+    "few": "{count} Palivové tyče",
+    "other": "{count} Palivových tyčí"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "one": "{count} Balíček obchodního zboží",
+    "few": "{count} Balíčky obchodního zboží",
+    "other": "{count} Balíčků obchodního zboží"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "one": "{count} Obohacené palivo",
+    "few": "{count} Obohaceného paliva",
+    "other": "{count} Obohaceného paliva"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "one": "{count} Svitek",
+    "few": "{count} Svitky",
+    "other": "{count} Svitků"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "one": "{count} Svitek",
+    "few": "{count} Svitky",
+    "other": "{count} Svitků"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "one": "{count} Kořínek",
+    "few": "{count} Kořínky",
+    "other": "{count} Kořínků"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "one": "{count} Zelenina",
+    "few": "{count} Zeleniny",
+    "other": "{count} Zeleniny"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "one": "{count} Ryba",
+    "few": "{count} Ryby",
+    "other": "{count} Ryb"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "one": "{count} Maso",
+    "few": "{count} Masa",
+    "other": "{count} Masa"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "one": "{count} Vejce",
+    "few": "{count} Vejce",
+    "other": "{count} Vajec"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "one": "{count} Hmyz",
+    "few": "{count} Hmyzu",
+    "other": "{count} Hmyzu"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "one": "{count} Bobule",
+    "few": "{count} Bobule",
+    "other": "{count} Bobulí"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "one": "{count} Sušené maso",
+    "few": "{count} Sušeného masa",
+    "other": "{count} Sušeného masa"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "one": "{count} Kaše",
+    "few": "{count} Kaše",
+    "other": "{count} Kaší"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "one": "{count} Špíz",
+    "few": "{count} Špízy",
+    "other": "{count} Špízů"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "one": "{count} Sušenka",
+    "few": "{count} Sušenky",
+    "other": "{count} Sušenek"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "one": "{count} Pasta",
+    "few": "{count} Pasty",
+    "other": "{count} Pasty"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "one": "{count} Koláč",
+    "few": "{count} Koláče",
+    "other": "{count} Koláčů"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "one": "{count} Nakládaná dobrota",
+    "few": "{count} Nakládané dobroty",
+    "other": "{count} Nakládaných dobrot"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "one": "{count} Jantar",
+    "few": "{count} Jantaru",
+    "other": "{count} Jantaru"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "one": "{count} Krystalizovaná rosa",
+    "few": "{count} Krystalizované rosy",
+    "other": "{count} Krystalizované rosy"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "one": "{count} Barvivo",
+    "few": "{count} Barviva",
+    "other": "{count} Barviva"
+  },
+  "plurals.good.[Needs] Ale": {
+    "one": "{count} Pivo",
+    "few": "{count} Piva",
+    "other": "{count} Piv"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "one": "{count} Starobylá tabulka",
+    "few": "{count} Starobylé tabulky",
+    "other": "{count} Starobylých tabulek"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "one": "{count} Zásoba potravin",
+    "few": "{count} Zásoby potravin",
+    "other": "{count} Zásob potravin"
+  },
+  "plurals.good._Meta Machinery": {
+    "one": "{count} Soustrojí",
+    "few": "{count} Soustrojí",
+    "other": "{count} Soustrojí"
+  },
+  "plurals.good._Meta Artifacts": {
+    "one": "{count} Artefakt",
+    "few": "{count} Artefakty",
+    "other": "{count} Artefaktů"
+  },
+  "plurals.good.[Needs] Tea": {
+    "one": "{count} Čaj",
+    "few": "{count} Čaje",
+    "other": "{count} Čajů"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "one": "{count} Cvičné vybavení",
+    "few": "{count} Cvičného vybavení",
+    "other": "{count} Cvičného vybavení"
+  },
+  "plurals.good.[Needs] Wine": {
+    "one": "{count} Víno",
+    "few": "{count} Vína",
+    "other": "{count} Vína"
+  },
+  "plurals.good.[Needs] Incense": {
+    "one": "{count} Kadidlo",
+    "few": "{count} Kadidla",
+    "other": "{count} Kadidla"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "one": "{count} Hromozhoubný úlomek",
+    "few": "{count} Hromozhoubné úlomky",
+    "other": "{count} Hromozhoubných úlomků"
+  }
+}

@@ -94,18 +94,6 @@
         {
           "from": "tutorial.html",
           "to": "${gameDir}/BepInEx/plugins/ATSAccessibility/tutorial.html"
-        },
-        {
-          "from": "LICENSE.txt",
-          "to": "${gameDir}/BepInEx/plugins/ATSAccessibility/licenses/LICENSE.txt"
-        },
-        {
-          "from": "LICENSE-BepInEx.txt",
-          "to": "${gameDir}/BepInEx/plugins/ATSAccessibility/licenses/LICENSE-BepInEx.txt"
-        },
-        {
-          "from": "LICENSE-Prism.txt",
-          "to": "${gameDir}/BepInEx/plugins/ATSAccessibility/licenses/LICENSE-Prism.txt"
         }
       ]
     },
@@ -126,6 +114,22 @@
             "th": "ไฟล์ที่ดาวน์โหลดไม่มีม็อด (ไม่มี BepInEx/plugins/ATSAccessibility/ATSAccessibility.dll)",
             "zh-Hans": "下载的文件中不包含模组（缺少 BepInEx/plugins/ATSAccessibility/ATSAccessibility.dll）。",
             "zh-Hant": "下載的檔案中不包含模組（缺少 BepInEx/plugins/ATSAccessibility/ATSAccessibility.dll）。"
+          }
+        },
+        {
+          "fileExists": "${gameDir}/BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll",
+          "message": {
+            "en": "The download didn't contain the mod (no BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll).",
+            "de": "Der Download enthielt den Mod nicht (keine BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll).",
+            "es": "La descarga no contenía el mod (falta BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll).",
+            "es-419": "La descarga no contenía el mod (falta BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll).",
+            "fr": "Le téléchargement ne contenait pas le mod (BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll absent).",
+            "pl": "Pobrany plik nie zawierał moda (brak BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll).",
+            "pt-BR": "O download não continha o mod (falta BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll).",
+            "ru": "В загруженном архиве нет мода (отсутствует BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll).",
+            "th": "ไฟล์ที่ดาวน์โหลดไม่มีม็อด (ไม่มี BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll)",
+            "zh-Hans": "下载的文件中不包含模组（缺少 BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll）。",
+            "zh-Hant": "下載的檔案中不包含模組（缺少 BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll）。"
           }
         }
       ]
@@ -209,6 +213,7 @@
     "${gameDir}/BepInEx/plugins/ATSAccessibility/SAAPI64.dll",
     "${gameDir}/BepInEx/plugins/ATSAccessibility/nvdaControllerClient64.dll",
     "${gameDir}/nvdaControllerClient64.dll",
+    "${gameDir}/BepInEx/config/com.accessibility.ats.cfg",
     "${gameDir}/README.md",
     "${gameDir}/tutorial.html",
     "${gameDir}/tutorial.md",
@@ -218,6 +223,6 @@
     "${gameDir}/LICENSE-Prism.txt"
   ],
   "userData": [
-    "${gameDir}/BepInEx/config/com.accessibility.ats.cfg"
+    "${gameDir}/BepInEx/config/ATSAccessibility"
   ]
 }

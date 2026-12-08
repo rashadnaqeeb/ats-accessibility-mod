@@ -1,0 +1,71 @@
+{
+  "worldmap.fact": "{label}: {value}",
+  "worldmap.bind.readout.embark": "착수 가능 여부와 마지막 마을 방향",
+  "worldmap.bind.readout.cycle": "주기 정보",
+  "worldmap.bind.readout.cycleAnywhere": "주기 정보, 세계 지도의 모든 메뉴에서",
+  "worldmap.bind.readout.seals": "봉인 정보",
+  "worldmap.bind.readout.sealsAnywhere": "봉인 정보, 세계 지도의 모든 메뉴에서",
+  "worldmap.bind.readout.currenciesAnywhere": "성채 자원, 세계 지도의 모든 메뉴에서",
+  "worldmap.bind.readout.level": "현재 레벨",
+  "worldmap.bind.readout.levelAnywhere": "현재 레벨, 세계 지도의 모든 메뉴에서",
+  "worldmap.bind.cycle.end": "주기 끝내기",
+  "worldmap.bind.tutorials.open": "튜토리얼 목록",
+  "worldmap.waiting.name": "대기 항목",
+  "worldmap.cycle.name": "주기",
+  "worldmap.cycle.year": "{year}년 차",
+  "worldmap.cycle.years_left": {
+    "other": "주기 {count}년 남음"
+  },
+  "worldmap.cycle.storm": "파멸폭풍 접근 중",
+  "worldmap.cycle.games": "{played}게임 중 {won}승",
+  "worldmap.cycle.city_won": "{name}, 승리",
+  "worldmap.cycle.city_lost": "{name}, 패배",
+  "worldmap.cycle.end": "주기 끝내기",
+  "worldmap.goals.name": "추적 중인 공적",
+  "worldmap.effects.name": "주기 효과",
+  "worldmap.effects.stacks": {
+    "other": "중첩 {count}"
+  },
+  "worldmap.seals.name": "봉인",
+  "worldmap.seals.none": "재련된 봉인 없음",
+  "worldmap.seals.highest": "최고 등급의 재련된 봉인: {name}",
+  "worldmap.currencies.none": "성채 자원 없음",
+  "worldmap.level.summary": "레벨 {level}, 다음 레벨까지 경험치 {left}",
+  "worldmap.tutorials.list": "튜토리얼 보기",
+  "worldmap.tutorials.completed": "완료됨",
+  "worldmap.windows.name": "화면 목록",
+  "worldmap.embark.unexplored": "미탐험",
+  "worldmap.embark.can": "착수 가능",
+  "worldmap.embark.out_of_reach": "범위 밖",
+  "worldmap.embark.range": "착수 범위: {count}",
+  "worldmap.embark.at": "현재 위치 {name}",
+  "worldmap.embark.way": "{name}: {way}",
+  "worldmap.embark.mysteries": "{drizzle}에 긍정적 {positive}개, {storm}에 부정적 {negative}개",
+  "worldmap.embark.uses_reserve": "보유 착수 포인트 사용",
+  "worldmap.embark.too_dear": "포인트 부족",
+  "worldmap.embark.deed": "공적: {name}",
+  "worldmap.embark.caravan": "대상단 {number}",
+  "worldmap.embark.caravan_locked": "잠긴 대상단",
+  "worldmap.embark.unknown_species": "알 수 없는 종족 {count}",
+  "worldmap.embark.bonus_limit": {
+    "other": "보너스 최대 {count}개"
+  },
+  "worldmap.embark.cost": {
+    "other": "{count}포인트"
+  },
+  "worldmap.embark.bonus_picked": "켜짐. {points}",
+  "worldmap.embark.bonus_removed": "꺼짐. {points}",
+  "worldmap.embark.town_name": "정착지 이름",
+  "worldmap.embark.random_name": "무작위 이름",
+  "worldmap.embark.no_caravan": "대상단을 먼저 선택하세요",
+  "worldmap.embark.over_budget": {
+    "other": "{count}포인트 초과"
+  },
+  "worldmap.cycleend.ending": "주기가 끝나는 중",
+  "worldmap.cycleend.ending.text": "파멸폭풍이 세계를 휩쓸고 지나갑니다",
+  "worldmap.cycleend.new": "새 주기. {cycle}",
+  "worldmap.cycleend.exp": "경험치: {exp}, 목표 {target}",
+  "worldmap.resupply.owed": "선택할 보상: {count}개",
+  "worldmap.resupply.picked_more": "선택: {name}. {count}개 더 선택 가능",
+  "worldmap.modifierpick.kind": "종류"
+}

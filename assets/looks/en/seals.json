@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"A jagged rune in bright lime green, with a soft green glow.",
+			"Its main part is a thick, angular ring, open at the lower right, with a small separate diamond in the gap and a curved, pointed hook rising from the upper right."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"An irregular, spiky rune in sky blue, with a blue glow.",
+			"Hooked points stick out on all sides, and there is a deep, round notch in its lower right side."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"A ring of deep cobalt blue with sharp corners, in a violet glow.",
+			"The ring does not quite close: at the right, its two long, pointed ends reach toward each other."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"A heavy, bright red rune shaped like a U, with thick, jagged, pointed arms.",
+			"Two small red dots float one above the other between the arms, and a separate curved splinter lies at the lower right."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"A tall, bright purple rune, with two long spikes pointing up at the top.",
+			"At the bottom it splits into two prongs, a long one on the left and a short one on the right, with a separate comma-shaped curl between them."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"An angular ring of pale silver, open at the top, in a deep pink glow.",
+			"It comes to a point at the bottom, and its two sharp ends lean in toward each other at the top."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"A thick golden rune shaped like an arch, with an orange glow.",
+			"The left side of the arch is thin and pointed, the right side is broad and curved, and a small separate piece lies at the upper left."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"An icy white rune with sharp points, in a cold blue glow.",
+			"Two long uprights narrow to points at the bottom, and the bar that joins them at the top dips in the middle and rises to a point at each end."
+		]
+	}
+}

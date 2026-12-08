@@ -1,0 +1,453 @@
+{
+ "goods/Blight Fuel": {
+  "text": [
+   "A jet of fire shooting from the end of a steel nozzle.",
+   "The flames are nearly white where they start, then spread out wide in yellow, orange and red, and bright blue bands with thin gold edges go around the nozzle."
+  ]
+ },
+ "goods/Hearth Parts": {
+  "text": [
+   "A round glass flask, sealed with a cork and bound in gold wire, full of swirling orange fire.",
+   "Among the flames inside is a single large, pale eye with a bright red iris."
+  ]
+ },
+ "goods/TEMP_Meta_Exp": {
+  "text": [
+   "A small red flag with white borders, rippling from a rough wooden pole.",
+   "Its far end folds over on itself and is cut into two sharp points.",
+   "Behind it the darkness has a faint red glow."
+  ]
+ },
+ "goods/[Crafting] Coal": {
+  "text": [
+   "A small pyramid of black lumps, burning from inside.",
+   "Yellow light shines through the cracks between them, and a red-orange glow surrounds the whole heap."
+  ]
+ },
+ "goods/[Crafting] Dye": {
+  "text": [
+   "Three steep heaps of colored powder, on creased sheets of cream-colored paper or cloth.",
+   "The heap in front is charcoal black, and behind it are a bright blue one and a deep red one."
+  ]
+ },
+ "goods/[Crafting] Flour": {
+  "text": [
+   "A full sack of golden-brown cloth, rolled open at the top to show a mound of soft white powder.",
+   "A dark brown circle is stamped on the front, with curving, leafy stems inside it."
+  ]
+ },
+ "goods/[Crafting] Oil": {
+  "text": [
+   "A glass bottle with a cork, tipped at an angle and nearly full of clear golden liquid.",
+   "Its wide cream label is edged with a thin red line and printed with a jagged, curling red emblem."
+  ]
+ },
+ "goods/[Crafting] Salt": {
+  "text": [
+   "Two rough chunks of blue rock, a small one resting against a much larger one.",
+   "They are pale blue where the light falls and deep blue on the shadowed sides."
+  ]
+ },
+ "goods/[Crafting] Sea Marrow": {
+  "text": [
+   "The skull of a heavy-jawed beast, in yellowish bone, with its mouth wide open.",
+   "The brow is smooth and domed over a small, slanted eye socket, and there are hooked fangs at the front of both jaws."
+  ]
+ },
+ "goods/[Food Processed] Biscuits": {
+  "text": [
+   "Three thick, round biscuits, baked orange-gold on top.",
+   "Their pale sides show many thin, flaky layers, and one biscuit leans against the other two."
+  ]
+ },
+ "goods/[Food Processed] Jerky": {
+  "text": [
+   "Two long, flat strips of dried meat, slightly curled.",
+   "They are brick red, with dark ridges slanting across them."
+  ]
+ },
+ "goods/[Food Processed] Paste": {
+  "text": [
+   "A plain gray-brown bowl of thick, shiny, tan-orange paste, heaped up in a soft peak.",
+   "Oil lies around its edges, and a sprig of bright green, pointed leaves is tucked in at one side."
+  ]
+ },
+ "goods/[Food Processed] Pickled Goods": {
+  "text": [
+   "A fat glass jar packed with long, curving, orange-red shreds that show through the side.",
+   "Bright blue cloth covers the lid, with a frilled edge, and is tied down with brown twine."
+  ]
+ },
+ "goods/[Food Processed] Pie": {
+  "text": [
+   "A thick wedge of golden pie, pulled away from the rest to show the inside.",
+   "The filling is dark red-brown and shiny, and the crust has slits on top and is sprinkled with chopped green herbs."
+  ]
+ },
+ "goods/[Food Processed] Porridge": {
+  "text": [
+   "A deep green bowl of creamy porridge with three toppings side by side: slices of bright pink fruit, a scattering of brown seeds and a small heap of orange shreds.",
+   "The blue-gray handle of a spoon sticks out of it."
+  ]
+ },
+ "goods/[Food Processed] Skewers": {
+  "text": [
+   "Two pointed wooden sticks packed with chunks of grilled orange food.",
+   "Dark grill marks cross the chunks, and between them are a few round mushroom caps, each with a pale star cut into the top."
+  ]
+ },
+ "goods/[Food Raw] Berries": {
+  "text": [
+   "One plump, shiny red berry, almost heart-shaped, hanging below two green leaves.",
+   "Its bright green stem is covered in thorns and curves around in a wide arc, and part of a second berry shows above."
+  ]
+ },
+ "goods/[Food Raw] Eggs": {
+  "text": [
+   "Two large eggs, side by side.",
+   "The nearer one stands upright, cream-colored with brown flecks and a solid brown base, and the one behind it is mostly covered in brown blotches."
+  ]
+ },
+ "goods/[Food Raw] Fish": {
+  "text": [
+   "The head of a big, bright blue fish, seen from the side.",
+   "It has a round, dark eye with an amber rim and thick turquoise lips, turned down at the corner, and overlapping scales begin behind the brow."
+  ]
+ },
+ "goods/[Food Raw] Grain": {
+  "text": [
+   "A bundle of ripe golden ears, tied tightly at the stalks and hanging heads down.",
+   "The plump kernels are packed closely along each ear, and dry, curling leaves stick out around the knot."
+  ]
+ },
+ "goods/[Food Raw] Herbs": {
+  "text": [
+   "Three kinds of fresh green herbs, bunched together.",
+   "At one side are long, soft leaves with pale edges, at the other a cluster of shiny, round leaves, and above them curves a sprig with short, thin needles."
+  ]
+ },
+ "goods/[Food Raw] Insects": {
+  "text": [
+   "A fat, shiny grub, curled nearly into a ring.",
+   "Its body is made of amber and orange segments and narrows to a thin tail, and its small, pale head ends in a pair of blunt pincers."
+  ]
+ },
+ "goods/[Food Raw] Meat": {
+  "text": [
+   "A thick slab of raw meat, bright red and streaked with white.",
+   "One side is cut in a smooth inward curve, and a band of creamy fat runs along the bottom edge, above dark, purplish skin."
+  ]
+ },
+ "goods/[Food Raw] Mushrooms": {
+  "text": [
+   "Four mushrooms of different sizes, growing close together, with smooth orange caps.",
+   "The undersides are finely lined with gills that run down into thick, cream-colored stems, each with ragged rings of skin around it."
+  ]
+ },
+ "goods/[Food Raw] Roots": {
+  "text": [
+   "One thick, orange-brown root, curved into a hook.",
+   "It is blunt at the top and narrows to a thin, curling tip, with fine dark creases that form a spiral on its side."
+  ]
+ },
+ "goods/[Food Raw] Vegetables": {
+  "text": [
+   "A thick green vegetable with a rounded, knobbly head, close to a cauliflower in shape.",
+   "The head is lime green and sits among large, dark leaves with ruffled edges, on a pale green stalk."
+  ]
+ },
+ "goods/[Mat Processed] Bricks": {
+  "text": [
+   "One corner of a thick tan brick, seen close up.",
+   "Round holes go down through its flat top, its edges are slightly worn, and the surface is mottled with darker brown."
+  ]
+ },
+ "goods/[Mat Processed] Fabric": {
+  "text": [
+   "Bright blue cloth, lying in broad, smooth folds.",
+   "The top of each fold is pale blue in the light, and the hollows between them are dark blue."
+  ]
+ },
+ "goods/[Mat Processed] Parts": {
+  "text": [
+   "A heavy steel gear, tilted to show its face.",
+   "Thick, widely spaced teeth stick out around the rim, and raised rings circle the hole through the middle, all in smooth gray metal."
+  ]
+ },
+ "goods/[Mat Processed] Pipe": {
+  "text": [
+   "A polished, orange-brown copper pipe with a sharp bend in it.",
+   "Its open end points to one side, with blue light inside, and glowing blue drops of water fall from the edge."
+  ]
+ },
+ "goods/[Mat Processed] Planks": {
+  "text": [
+   "Two thick boards of pale yellow wood, one resting on the other.",
+   "They are cut straight at the ends, but their long edges are covered in rough, dark bark."
+  ]
+ },
+ "goods/[Mat Raw] Algae": {
+  "text": [
+   "Slimy strands of bright green, swirled into a spiral.",
+   "The middle is the brightest part, and darker, ragged threads trail off at the edges."
+  ]
+ },
+ "goods/[Mat Raw] Clay": {
+  "text": [
+   "A rough-cut, golden-orange block with soft edges.",
+   "Its surface is uneven and slightly gouged, and the nearest corner is smooth, pale and shiny."
+  ]
+ },
+ "goods/[Mat Raw] Leather": {
+  "text": [
+   "A piece of soft, chestnut brown hide, with one part folded over the rest.",
+   "Pale creases and scuffs mark the surface, and the edges are thick and raggedly cut."
+  ]
+ },
+ "goods/[Mat Raw] Plant Fibre": {
+  "text": [
+   "A thick bunch of long, straw-colored fibers.",
+   "A pale gray-green band ties it tightly near the top, and below that it widens, with loose strands sticking out."
+  ]
+ },
+ "goods/[Mat Raw] Reeds": {
+  "text": [
+   "A tight bundle of bright green, jointed stalks, lying at a slant.",
+   "A strip of white cloth is knotted around them near the cut ends, and a few narrow leaves stick out along the sides."
+  ]
+ },
+ "goods/[Mat Raw] Resin": {
+  "text": [
+   "A shallow, round, cream-colored pot, full of dark, red-brown syrup.",
+   "Its domed lid is lifted to one side, and pale, sticky threads stretch between the lid and the rim."
+  ]
+ },
+ "goods/[Mat Raw] Scales": {
+  "text": [
+   "Large, blue-green scales, rounded at one end and pointed at the other, lying one over another.",
+   "Fine curved ridges cross them, and they shine from turquoise to bright blue, with touches of pink and gold near the edges."
+  ]
+ },
+ "goods/[Mat Raw] Sparkdew": {
+  "text": [
+   "A teardrop-shaped glass bottle of glowing blue liquid, with red cord wound and knotted around its neck.",
+   "Tiny bright specks float inside, and there is a faint curl of lighter blue in the darker liquid near the top."
+  ]
+ },
+ "goods/[Mat Raw] Stone": {
+  "text": [
+   "A big, blocky gray boulder with a flat top and a faint tinge of violet.",
+   "Cracks and ledges run down its sides, and smaller chunks of rock lie around the bottom."
+  ]
+ },
+ "goods/[Mat Raw] Wood": {
+  "text": [
+   "Freshly cut logs, piled on their sides with the ends facing out.",
+   "The sawn ends are pale yellow with clear growth rings, and the brown bark has come off in places to show light wood beneath."
+  ]
+ },
+ "goods/[Metal] Copper Bar": {
+  "text": [
+   "A thick, bright orange metal bar, shaped like a brick with rounded corners.",
+   "There is a deep rectangular hollow in the top, and the edges shine where the light falls."
+  ]
+ },
+ "goods/[Metal] Copper Ore": {
+  "text": [
+   "A jagged lump of bright orange ore, rising to a blunt point at one side.",
+   "Its rough, splintered faces are pale peach in the light and dark rust in the shadows."
+  ]
+ },
+ "goods/[Metal] Crystalized Dew": {
+  "text": [
+   "A smooth, bright blue metal bar with a flat top and sloping sides.",
+   "Wavy lines swirl through it, the edges shine icy white, and small blue sparkles are scattered over it."
+  ]
+ },
+ "goods/[Needs] Ale": {
+  "text": [
+   "A stout wooden tankard made of upright boards, with two dark metal hoops and a thick metal handle.",
+   "Creamy foam runs over the rim and down one side, and a little reddish drink shows in the middle."
+  ]
+ },
+ "goods/[Needs] Boots": {
+  "text": [
+   "A pair of sturdy brown leather ankle boots, one in the light and the other in shadow behind it.",
+   "The near boot has a smooth tan toe, crisscross lacing up its side and a wide, pale cuff folded down to a point."
+  ]
+ },
+ "goods/[Needs] Coats": {
+  "text": [
+   "The top of a bright green hooded coat, standing upright with no one in it.",
+   "The open hood is dark inside, yellow trim runs around it and down the front, and a broad yellow stripe crosses the chest."
+  ]
+ },
+ "goods/[Needs] Incense": {
+  "text": [
+   "A round golden-brown box full of bright blue crystals.",
+   "The lid is propped half open above them, and both box and lid are carved all around with spirals and curls."
+  ]
+ },
+ "goods/[Needs] Scrolls - tutorial": {
+  "text": [
+   "One long strip of yellowed parchment, rolled at the bottom and lying in loose folds.",
+   "Large, looping blue-black handwriting in an unreadable script covers it, and its edges are torn and ragged."
+  ]
+ },
+ "goods/[Needs] Scrolls": {
+  "text": [
+   "One long strip of yellowed parchment, rolled at the bottom and lying in loose folds.",
+   "Large, looping blue-black handwriting in an unreadable script covers it, and its edges are torn and ragged."
+  ]
+ },
+ "goods/[Needs] Tea": {
+  "text": [
+   "A blue-gray cup on a matching saucer, full of glowing green tea.",
+   "Threads of light form a net across its surface, green sparks drift up from it, and fresh leaves with jagged edges stand at the rim."
+  ]
+ },
+ "goods/[Needs] Training Gear": {
+  "text": [
+   "A practice sword made of bamboo strips.",
+   "White cloth wraps the long grip and binds the blade partway down, and red cord is tied below the round wooden guard, with its frayed end hanging loose."
+  ]
+ },
+ "goods/[Needs] Wine": {
+  "text": [
+   "A wide, round glass jug of bright purple wine, with its lower half in a woven wicker basket.",
+   "The wine swirls up toward the corked neck, and a wicker handle joins the neck to the basket."
+  ]
+ },
+ "goods/[Other] Fertilizer": {
+  "text": [
+   "A full, square sack of tan cloth, pulled out to a small point at each of its four corners.",
+   "A white ring with a leafy sprig inside is stamped on the front, and one side is closed with rough cross-stitches."
+  ]
+ },
+ "goods/[Other] Fishing Bait": {
+  "text": [
+   "A square, blue-gray tub heaped high with soft clumps of crumbly, orange-brown meal.",
+   "A wooden scoop is dug into one side of the heap, with its handle sticking up."
+  ]
+ },
+ "goods/[Other] Fuel Rod": {
+  "text": [
+   "A slim metal rod with a sharp, pale blue spike at its tip.",
+   "Dark, curling lines decorate the silvery shaft, the collar below the spike is shiny blue, and blue light glows all around it."
+  ]
+ },
+ "goods/[Packs] Pack of Building Materials": {
+  "text": [
+   "A sturdy, closed wooden crate with a flat top.",
+   "Scuffed gray metal strips cover every edge, and more of them run slantwise across the planks of the front and the top."
+  ]
+ },
+ "goods/[Packs] Pack of Crops": {
+  "text": [
+   "A full, cream-colored sack, packed into a round wooden basket.",
+   "The neck of the sack is tied shut with brown cord, with its ruffled top open above the knot, and the pale cloth shows through gaps between the slats of the basket."
+  ]
+ },
+ "goods/[Packs] Pack of Luxury Goods": {
+  "text": [
+   "The corner of a chest in polished, red-brown wood, framed in silvery metal.",
+   "A square lock plate with a T-shaped keyhole is set in the front, beside a diamond-shaped silver stud, and a white sparkle flashes at the top corner."
+  ]
+ },
+ "goods/[Packs] Pack of Provisions": {
+  "text": [
+   "A full backpack in bright red cloth, with a carrying loop on top.",
+   "Shaggy, cream-colored fleece trims the big flap, and a brown leather strap buckles it down in front."
+  ]
+ },
+ "goods/[Packs] Pack of Trade Goods": {
+  "text": [
+   "A closed purple chest with a rounded lid.",
+   "Thick silver-gray metal frames its edges, dark studs dot the purple panels, and there is a shield-shaped lock at the front."
+  ]
+ },
+ "goods/[Tools] Simple Tools": {
+  "text": [
+   "The hooked end of a steel crowbar, bent into the shape of a letter U, with a flat, notched tip.",
+   "The metal has a blue shine, and pale cloth is wrapped around the shaft."
+  ]
+ },
+ "goods/[Valuable] Amber": {
+  "text": [
+   "A thick, round piece of amber, cut with flat faces around the edge.",
+   "Its sides are dark orange and its flat front is golden, with a darker curl deep inside, and a white sparkle flashes on its rim."
+  ]
+ },
+ "goods/[Valuable] Ancient Tablet": {
+  "text": [
+   "A slab of pale green stone, chipped and broken at the edges.",
+   "Its face is covered with carved circles, large and small, with rows of tiny symbols inside them, and deep, straight grooves run across the stone between them."
+  ]
+ },
+ "goods/[Valuable] Thunderblight Shard": {
+  "text": [
+   "Large, sharp blades of crystal, bright blue and violet inside, slanting upward side by side.",
+   "Every edge glows pale blue, and jagged lightning runs through the dark blue air around them."
+  ]
+ },
+ "goods/[Vessel] Barrels": {
+  "text": [
+   "A fat wooden barrel, tipped at an angle to show its flat end.",
+   "It is made of golden-brown boards that bulge in the middle, held tight by two black metal hoops."
+  ]
+ },
+ "goods/[Vessel] Pottery": {
+  "text": [
+   "A round clay jar in plain, pale beige, unpainted and smooth.",
+   "It has a short neck, a thick rim and a looped handle on each side of the neck."
+  ]
+ },
+ "goods/[Vessel] Waterskin": {
+  "text": [
+   "A brown leather flask, curved upward at the end, with a cork in its narrow neck.",
+   "Thick, pale cord laces up the seam along the inner curve, and a long leather strap hangs from the neck."
+  ]
+ },
+ "goods/[WE] Fuel Core": {
+  "text": [
+   "A teardrop-shaped glass bottle of glowing blue liquid, with red cord wound and knotted around its neck.",
+   "Tiny bright specks float inside, and there is a faint curl of lighter blue in the darker liquid near the top."
+  ]
+ },
+ "goods/[Water] Clearance Water": {
+  "text": [
+   "A large wave of golden liquid, curling around a deep, dark hollow.",
+   "It flows in thick yellow and orange streaks and breaks into bright ripples and splashes at the bottom."
+  ]
+ },
+ "goods/[Water] Drizzle Water": {
+  "text": [
+   "A broad green leaf, wet with rain, with a second one in shadow behind it.",
+   "Round drops sit on its shiny surface, and water runs along the lower edge and falls in bright, green-tinged drops."
+  ]
+ },
+ "goods/[Water] Storm Water": {
+  "text": [
+   "A shining ball of blue water, hanging in the middle of a dark whirl of wind.",
+   "Dark violet streaks spiral around it, carrying small bright drops, and white light shines on its rippling surface."
+  ]
+ },
+ "goods/_Meta Artifacts": {
+  "text": [
+   "A smooth blue gem, pointed at top and bottom, set deep in a heavy diamond-shaped frame.",
+   "The frame has layers of gold and silver, with a short point at each side, and the gem goes from pale blue to black."
+  ]
+ },
+ "goods/_Meta Food Stockpiles": {
+  "text": [
+   "A bowl of round, golden-brown bread rolls, lined with red and white checked cloth.",
+   "Each roll has a deep cross cut into its crust, which has split open in baking to show the pale yellow inside."
+  ]
+ },
+ "goods/_Meta Machinery": {
+  "text": [
+   "Three heavy steel gears of different sizes, set close together.",
+   "They are solid and blue-gray, with thick, square teeth and a raised knob at each center, and there is a dark metal framework in the shadows behind them."
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "buildingsservice.section.services": "サービス",
+  "buildingsservice.section.bait": "餌",
+  "buildingsservice.section.view": "表示",
+  "buildingsservice.house.empty": "空き",
+  "buildingsservice.house.locked": "ロック中",
+  "buildingsservice.service.free": "物資の消費なし",
+  "buildingsservice.service.no_species": "なし",
+  "buildingsservice.ponds.none": "なし",
+  "buildingsservice.service.species": "求める種族：{species}",
+  "buildingsservice.effect.active": "有効",
+  "buildingsservice.effect.workers": "必要な労働者 {workers}人",
+  "buildingsservice.poro.effect": "{percent}以上で発動",
+  "buildingsservice.poro.feed": "{goods}で{percent}に上昇",
+  "buildingsservice.poro.change": "物資を変更",
+  "buildingsservice.bait.mode": "餌の設定",
+  "buildingsservice.goods.minimum_value": "最低備蓄 {amount}",
+  "buildingsservice.goods.keep": "最低備蓄量を適用",
+  "buildingsservice.goods.tracked": "追跡中",
+  "buildingsservice.view.clear": "検索をクリア",
+  "buildingsservice.effect.inactive": "無効",
+  "buildingsservice.shrine.used": "合計使用回数：{count}"
+}

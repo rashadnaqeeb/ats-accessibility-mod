@@ -1,0 +1,105 @@
+{
+	"Bay": {
+		"text": [
+			"Yellow-green lowland around a center of blue and teal hills.",
+			"Along the edges the ground is smooth and olive gold, and it rises gently toward the middle.",
+			"There it breaks up into sharp little ridges, deep blue in the hollows and paler along the tops.",
+			"In some places the blue hills form one solid group, and in others two rough patches with yellow ground between them.",
+			"Here and there the blue reaches right out to the edge."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Bare, dark gray stone from edge to edge.",
+			"The ground is split by black cracks and gullies, with rough blocks of paler, blue-gray rock standing between them.",
+			"The only other color is a little dull green or yellow on some of the rocks.",
+			"Some stretches are low and cracked, some are folded into long, dark ledges, and some rise to a steep ring of pale peaks."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"A tall, dark volcano with a pale stone fortress on a round terrace halfway up its side.",
+			"The crater at the top is filled with glowing orange-red lava, and streaks of the same red run down the slopes, between folds of black, gray and blue-green rock.",
+			"The terrace sticks out from the mountainside and has a low wall of pale stone around its edge.",
+			"Bright yellow-green ground lies just below it.",
+			"The Citadel stands in the middle of the terrace, with two tall, straight, narrow towers side by side.",
+			"Between the towers is a pointed gate, and above the gate is a red emblem of a branch with leaves.",
+			"Lower, square buildings stand on either side of the towers, and a paved road leads out from the gate and widens toward the wall.",
+			"Around the foot of the volcano are smaller hills of bare, creased rock, with green land at the edges."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Dark hills of purple and blue.",
+			"Low, bare ridges cover the middle of the land, gray-blue with paler edges.",
+			"Around them the ground slopes down smoothly, in soft patches of color that blend into one another.",
+			"Some places are mostly dull violet, some are mostly a strong, deep blue, and in others the two are evenly mixed.",
+			"The light is dim."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Dark blue mountains with rusty brown earth around them.",
+			"The high ground in the middle is a mass of low, sharp ridges, in a blue so deep that it is almost violet, with paler light along the tops.",
+			"Lower down, the blue gives way to brown in soft, uneven patches.",
+			"In some places the peaks form one tight group, and in others two loose ones.",
+			"Elsewhere a single long ridge runs through the middle, with swirls of blue and brown around it.",
+			"There is hardly any green, and the land is dark and gloomy."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Brick-red land with cold blue hills in the middle.",
+			"The red ground is smooth along the edges, then rises into folds and small, steep ridges.",
+			"At the top the rock is bare, in slate blue and grayish violet, with patches of dark teal in the gullies.",
+			"The hills may be one long range, one star-shaped group of peaks, or two smaller groups with red earth between them."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Dark green country, dotted with round patches of deeper green.",
+			"The open ground is mossy, with touches of olive and gold, and blue water runs through it.",
+			"Some of it is steep, with sharp, grassy peaks around a winding stream.",
+			"Some of it rises to a high, rough plateau of yellow-green crags, with a little water at the foot.",
+			"The rest is almost flat, crossed by a bright blue river with many branches."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Green slopes rising to low blue mountains in the middle.",
+			"The edges are smooth and grassy, in many greens from lime to emerald, and the ground rises gently from there.",
+			"In the middle the rock is bare, in low, creased peaks of blue-gray and teal, with a little violet where the light falls.",
+			"The peaks may stand in one group, lie in two scattered groups, or form one long ridge, with streaks of brown and blue in the green around it.",
+			"The land looks calm."
+		]
+	},
+	"Sealed Biome": {
+		"text": [
+			"Dark blue mountains with rusty brown earth around them.",
+			"The high ground in the middle is a mass of low, sharp ridges, in a blue so deep that it is almost violet, with paler light along the tops.",
+			"Lower down, the blue gives way to brown in soft, uneven patches.",
+			"In some places the peaks form one tight group, and in others two loose ones.",
+			"Elsewhere a single long ridge runs through the middle, with swirls of blue and brown around it.",
+			"There is hardly any green, and the land is dark and gloomy."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Cold, blue-green hills, dim and damp.",
+			"All the colors are close to one another, from dark slate to pale sea green, with a hint of lilac on the rocky tops.",
+			"Smooth slopes rise from the edges to creased ridges in the middle.",
+			"In many places the lower ground is full of round, dark holes, packed close together.",
+			"Elsewhere there are only bare folds of blue-gray rock."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Rust-colored land around a center of ash-gray rock.",
+			"The low ground is a patchwork of burnt orange, ocher and dark reddish brown.",
+			"Toward the middle it turns gray, and bare, jagged hills stand there.",
+			"Some stretches are mostly charcoal gray, with orange along one side.",
+			"Others are more broken up, with a green tinge to the stone.",
+			"In a few, a single pale ridge rises among swirls of orange, with bright blue pools beside it."
+		]
+	}
+}

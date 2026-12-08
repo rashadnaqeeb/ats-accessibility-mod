@@ -1,14 +1,27 @@
 # Changelog
 
-
-
 ## Changes since v1.8.0
 
-### New features
+The mod is rewritten, and most keys changed. The README has the new ones, and the question mark lists those that work at any moment. Old mod settings are not carried over.
 
-### Bug fixes
-
-### Internal
+- All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
+- Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.
+- F2 describes what things look like: buildings, villagers, goods, cornerstones, forest mysteries, traders, world events and more, in menus and on the maps. Alt+F2 does it for the scanner. These descriptions are in English only for now.
+- In a settlement, Tab from the map reaches the build menu, pending rewards, stats, species, goods and windows. This replaces F1, F2 and F3.
+- On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
+- Treeviews suck mode, in the settings under General, turns groups that open and close into submenus you move in and out of.
+- Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
+- While placing a building, each tile says what is in the way, if anything is.
+- On a building: C places another, Ctrl+D deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
+- A building's background sound keeps playing while the game is paused.
+- Opening a glade tells you what is in it.
+- You are told when an order is ready to deliver.
+- You are warned 30 seconds before a glade event's threat strikes and before the trader leaves.
+- The scanner has new categories for construction sites and buildings that need attention, and you can make your own.
+- Enter on a villager opens their panel.
+- Bookmarks are saved with your settlement, and the world map has bookmarks too.
+- New languages: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. If you don't play in English, the intro's subtitles are read in your language.
+- Fixed: the mod could get stuck after leveling up at the end of a settlement.
 
 ## v1.8.0
 

@@ -1,0 +1,2162 @@
+{
+  "plurals.times": {
+    "one": "{count} mal {name}",
+    "other": "{count} mal {name}"
+  },
+  "plurals.grass.Grass": {
+    "one": "{count} Feld Nährboden",
+    "other": "{count} Felder Nährboden"
+  },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "one": "{count} Uralter Proto-Weizen",
+    "other": "{count} mal Uralter Proto-Weizen"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "one": "{count} Toter Leviathan",
+    "other": "{count} Tote Leviathane"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "one": "{count} Riesiger Proto-Pilz",
+    "other": "{count} Riesige Proto-Pilze"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "one": "{count} Überwucherter-Stein-Knoten (groß)",
+    "other": "{count} Überwucherter-Stein-Knoten (groß)"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "one": "{count} Überwucherter-Stein-Knoten (klein)",
+    "other": "{count} Überwucherter-Stein-Knoten (klein)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "one": "{count} Schilffeld (groß)",
+    "other": "{count} Schilffelder (groß)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "one": "{count} Schilffeld (klein)",
+    "other": "{count} Schilffelder (klein)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "one": "{count} Lehmknoten (groß)",
+    "other": "{count} Lehmknoten (groß)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "one": "{count} Lehmknoten (klein)",
+    "other": "{count} Lehmknoten (klein)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "one": "{count} Seemark-Knoten (groß)",
+    "other": "{count} Seemark-Knoten (groß)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "one": "{count} Seemark-Knoten (klein)",
+    "other": "{count} Seemark-Knoten (klein)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "one": "{count} Steinknoten (groß)",
+    "other": "{count} Steinknoten (groß)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "one": "{count} Steinknoten (klein)",
+    "other": "{count} Steinknoten (klein)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "one": "{count} Steinknoten (klein)",
+    "other": "{count} Steinknoten (klein)"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "one": "{count} Flachsfeld (groß)",
+    "other": "{count} Flachsfelder (groß)"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "one": "{count} Flachsfeld (klein)",
+    "other": "{count} Flachsfelder (klein)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "one": "{count} Blutegelbrutmutter (groß)",
+    "other": "{count} Blutegelbrutmütter (groß)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "one": "{count} Blutegelbrutmutter (klein)",
+    "other": "{count} Blutegelbrutmütter (klein)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "one": "{count} Wurmzungennest (groß)",
+    "other": "{count} Wurmzungennester (groß)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "one": "{count} Wurmzungennest (klein)",
+    "other": "{count} Wurmzungennester (klein)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "one": "{count} Graskappenpilz-Knoten (groß)",
+    "other": "{count} Graskappenpilz-Knoten (groß)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "one": "{count} Graskappenpilz-Knoten (klein)",
+    "other": "{count} Graskappenpilz-Knoten (klein)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "one": "{count} Schlangennest (groß)",
+    "other": "{count} Schlangennester (groß)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "one": "{count} Schlangennest (klein)",
+    "other": "{count} Schlangennester (klein)"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "one": "{count} Kräuterknoten (groß)",
+    "other": "{count} Kräuterknoten (groß)"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "one": "{count} Kräuterknoten (klein)",
+    "other": "{count} Kräuterknoten (klein)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "one": "{count} Sumpfweizenfeld (groß)",
+    "other": "{count} Sumpfweizenfelder (groß)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "one": "{count} Sumpfweizenfeld (klein)",
+    "other": "{count} Sumpfweizenfelder (klein)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "one": "{count} Ackerbeerenbusch (groß)",
+    "other": "{count} Ackerbeerenbüsche (groß)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "one": "{count} Ackerbeerenbusch (klein)",
+    "other": "{count} Ackerbeerenbüsche (klein)"
+  },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "one": "{count} Wasserläuferhaut (groß)",
+    "other": "{count} Wasserläuferhäute (groß)"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "one": "{count} Wasserläuferhaut (klein)",
+    "other": "{count} Wasserläuferhäute (klein)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "one": "{count} Blutender Zahnpilz (groß)",
+    "other": "{count} Blutende Zahnpilze (groß)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "one": "{count} Blutender Zahnpilz (klein)",
+    "other": "{count} Blutende Zahnpilze (klein)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "one": "{count} Wurzelknoten (groß)",
+    "other": "{count} Wurzelknoten (groß)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "one": "{count} Wurzelknoten (klein)",
+    "other": "{count} Wurzelknoten (klein)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "one": "{count} Nieselflügel-Nest (groß)",
+    "other": "{count} Nieselflügel-Nester (groß)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "one": "{count} Nieselflügel-Nest (klein)",
+    "other": "{count} Nieselflügel-Nester (klein)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "one": "{count} Moos-Brokkoli-Beet (groß)",
+    "other": "{count} Moos-Brokkoli-Beete (groß)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "one": "{count} Moos-Brokkoli-Beet (klein)",
+    "other": "{count} Moos-Brokkoli-Beete (klein)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "one": "{count} Schlammmuschel-Brutmutter (groß)",
+    "other": "{count} Schlammmuschel-Brutmütter (groß)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "one": "{count} Schlammmuschel-Brutmutter (klein)",
+    "other": "{count} Schlammmuschel-Brutmütter (klein)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "one": "{count} Wurmzungennest (groß)",
+    "other": "{count} Wurmzungennester (groß)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "one": "{count} Wurmzungennest (klein)",
+    "other": "{count} Wurmzungennester (klein)"
+  },
+  "plurals.ore.Coal Ore": {
+    "one": "{count} Kohlevorkommen",
+    "other": "{count} Kohlevorkommen"
+  },
+  "plurals.ore.Copper Ore": {
+    "one": "{count} Kupferader",
+    "other": "{count} Kupferadern"
+  },
+  "plurals.ore.Salt Ore": {
+    "one": "{count} Salzader",
+    "other": "{count} Salzadern"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "one": "{count} Sommerwasser-Geysir",
+    "other": "{count} Sommerwasser-Geysire"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "one": "{count} Nieselregenwasser-Geysir",
+    "other": "{count} Nieselregenwasser-Geysire"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "one": "{count} Sturmwasser-Geysir",
+    "other": "{count} Sturmwasser-Geysire"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "one": "{count} Algenteich (groß)",
+    "other": "{count} Algenteiche (groß)"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "one": "{count} Algenteich (klein)",
+    "other": "{count} Algenteiche (klein)"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "one": "{count} Donnerfisch-Teich (groß)",
+    "other": "{count} Donnerfisch-Teiche (groß)"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "one": "{count} Donnerfisch-Teich (klein)",
+    "other": "{count} Donnerfisch-Teiche (klein)"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "one": "{count} Kupferfinnenkarpfen-Teich (groß)",
+    "other": "{count} Kupferfinnenkarpfen-Teiche (groß)"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "one": "{count} Kupferfinnenkarpfen-Teich (klein)",
+    "other": "{count} Kupferfinnenkarpfen-Teiche (klein)"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "one": "{count} Tiefteich",
+    "other": "{count} Tiefteiche"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "one": "{count} Gravierter Monolith",
+    "other": "{count} Gravierte Monolithen"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "one": "{count} Gravierter Monolith",
+    "other": "{count} Gravierte Monolithen"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "one": "{count} Gravierter Monolith",
+    "other": "{count} Gravierte Monolithen"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "one": "{count} Gravierter Monolith",
+    "other": "{count} Gravierte Monolithen"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "one": "{count} Gravierter Monolith",
+    "other": "{count} Gravierte Monolithen"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "one": "{count} Gravierter Monolith",
+    "other": "{count} Gravierte Monolithen"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "one": "{count} Gravierter Monolith",
+    "other": "{count} Gravierte Monolithen"
+  },
+  "plurals.building.Path": {
+    "one": "{count} Weg",
+    "other": "{count} Wege"
+  },
+  "plurals.building.Paved Road": {
+    "one": "{count} Gepflasterte Straße",
+    "other": "{count} Gepflasterte Straßen"
+  },
+  "plurals.building.Farmfield": {
+    "one": "{count} Acker",
+    "other": "{count} Äcker"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "one": "{count} Holzfällerlager",
+    "other": "{count} Holzfällerlager"
+  },
+  "plurals.building.Rain Catcher": {
+    "one": "{count} Regenkollektor",
+    "other": "{count} Regenkollektoren"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "one": "{count} Verbesserter Regenkollektor",
+    "other": "{count} Verbesserte Regenkollektoren"
+  },
+  "plurals.building.Fence": {
+    "one": "{count} Zaun",
+    "other": "{count} Zäune"
+  },
+  "plurals.building.Barrels": {
+    "one": "{count} Gruppe Fässer",
+    "other": "{count} Gruppen Fässer"
+  },
+  "plurals.building.Lamp": {
+    "one": "{count} Lampe",
+    "other": "{count} Lampen"
+  },
+  "plurals.building.Crates": {
+    "one": "{count} Gruppe Kisten",
+    "other": "{count} Gruppen Kisten"
+  },
+  "plurals.building.Road Sign": {
+    "one": "{count} Straßenschild",
+    "other": "{count} Straßenschilder"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "one": "{count} Gruppe Regenpunk-Fässer",
+    "other": "{count} Gruppen Regenpunk-Fässer"
+  },
+  "plurals.building.Water Barrels": {
+    "one": "{count} Gruppe Wasserfässer",
+    "other": "{count} Gruppen Wasserfässer"
+  },
+  "plurals.building.CornerFence": {
+    "one": "{count} Eckzaun",
+    "other": "{count} Eckzäune"
+  },
+  "plurals.building.Alchemist Hut": {
+    "one": "{count} Alchemistenhütte",
+    "other": "{count} Alchemistenhütten"
+  },
+  "plurals.building.Artisan": {
+    "one": "{count} Handwerker",
+    "other": "{count} Handwerker"
+  },
+  "plurals.building.Brewery": {
+    "one": "{count} Brauerei",
+    "other": "{count} Brauereien"
+  },
+  "plurals.building.Brick Oven": {
+    "one": "{count} Ziegelofen",
+    "other": "{count} Ziegelöfen"
+  },
+  "plurals.building.Brickyard": {
+    "one": "{count} Ziegelei",
+    "other": "{count} Ziegeleien"
+  },
+  "plurals.building.Carpenter": {
+    "one": "{count} Tischler",
+    "other": "{count} Tischler"
+  },
+  "plurals.building.Clothier": {
+    "one": "{count} Tuchmacher",
+    "other": "{count} Tuchmacher"
+  },
+  "plurals.building.Cobbler": {
+    "one": "{count} Schuster",
+    "other": "{count} Schuster"
+  },
+  "plurals.building.Cooperage": {
+    "one": "{count} Küferei",
+    "other": "{count} Küfereien"
+  },
+  "plurals.building.Distillery": {
+    "one": "{count} Brennerei",
+    "other": "{count} Brennereien"
+  },
+  "plurals.building.Druid": {
+    "one": "{count} Druidenhütte",
+    "other": "{count} Druidenhütten"
+  },
+  "plurals.building.Kiln": {
+    "one": "{count} Brennofen",
+    "other": "{count} Brennöfen"
+  },
+  "plurals.building.Leatherworks": {
+    "one": "{count} Lederarbeiter",
+    "other": "{count} Lederarbeiter"
+  },
+  "plurals.building.Lumbermill": {
+    "one": "{count} Sägewerk",
+    "other": "{count} Sägewerke"
+  },
+  "plurals.building.Manufactory": {
+    "one": "{count} Manufaktur",
+    "other": "{count} Manufakturen"
+  },
+  "plurals.building.Press": {
+    "one": "{count} Presse",
+    "other": "{count} Pressen"
+  },
+  "plurals.building.Provisioner": {
+    "one": "{count} Gemischtwarenladen",
+    "other": "{count} Gemischtwarenläden"
+  },
+  "plurals.building.Scribe": {
+    "one": "{count} Schreibhaus",
+    "other": "{count} Schreibhäuser"
+  },
+  "plurals.building.Smelter": {
+    "one": "{count} Schmelzerei",
+    "other": "{count} Schmelzereien"
+  },
+  "plurals.building.Smithy": {
+    "one": "{count} Schmiede",
+    "other": "{count} Schmieden"
+  },
+  "plurals.building.Stamping Mill": {
+    "one": "{count} Pochwerk",
+    "other": "{count} Pochwerke"
+  },
+  "plurals.building.Supplier": {
+    "one": "{count} Anbieter",
+    "other": "{count} Anbieter"
+  },
+  "plurals.building.Tea House": {
+    "one": "{count} Teehaus",
+    "other": "{count} Teehäuser"
+  },
+  "plurals.building.Tinctury": {
+    "one": "{count} Destillerie",
+    "other": "{count} Destillerien"
+  },
+  "plurals.building.Tinkerer": {
+    "one": "{count} Tüftler",
+    "other": "{count} Tüftler"
+  },
+  "plurals.building.Toolshop": {
+    "one": "{count} Werkzeugladen",
+    "other": "{count} Werkzeugläden"
+  },
+  "plurals.building.Weaver": {
+    "one": "{count} Weber",
+    "other": "{count} Weber"
+  },
+  "plurals.building.Workshop": {
+    "one": "{count} Werkstatt",
+    "other": "{count} Werkstätten"
+  },
+  "plurals.building.Harvester Camp": {
+    "one": "{count} Erntelager",
+    "other": "{count} Erntelager"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "one": "{count} Steinmetzlager",
+    "other": "{count} Steinmetzlager"
+  },
+  "plurals.building.Blight Post": {
+    "one": "{count} Pestfäuleposten",
+    "other": "{count} Pestfäuleposten"
+  },
+  "plurals.building.Crude Workstation": {
+    "one": "{count} Primitive Werkbank",
+    "other": "{count} Primitive Werkbänke"
+  },
+  "plurals.building.Makeshift Post": {
+    "one": "{count} Behelfsmäßiger Außenposten",
+    "other": "{count} Behelfsmäßige Außenposten"
+  },
+  "plurals.building.Apothecary": {
+    "one": "{count} Apotheker",
+    "other": "{count} Apotheker"
+  },
+  "plurals.building.Bakery": {
+    "one": "{count} Bäckerei",
+    "other": "{count} Bäckereien"
+  },
+  "plurals.building.Beanery": {
+    "one": "{count} Imbiss",
+    "other": "{count} Imbisse"
+  },
+  "plurals.building.Butcher": {
+    "one": "{count} Metzgerei",
+    "other": "{count} Metzgereien"
+  },
+  "plurals.building.Cellar": {
+    "one": "{count} Weinkeller",
+    "other": "{count} Weinkeller"
+  },
+  "plurals.building.Cookhouse": {
+    "one": "{count} Kochhaus",
+    "other": "{count} Kochhäuser"
+  },
+  "plurals.building.Furnace": {
+    "one": "{count} Ofen",
+    "other": "{count} Öfen"
+  },
+  "plurals.building.Granary": {
+    "one": "{count} Getreidespeicher",
+    "other": "{count} Getreidespeicher"
+  },
+  "plurals.building.Grill": {
+    "one": "{count} Grill",
+    "other": "{count} Grills"
+  },
+  "plurals.building.Pantry": {
+    "one": "{count} Vorratskammer",
+    "other": "{count} Vorratskammern"
+  },
+  "plurals.building.Rain Mill": {
+    "one": "{count} Regenmühle",
+    "other": "{count} Regenmühlen"
+  },
+  "plurals.building.Ranch": {
+    "one": "{count} Ranch",
+    "other": "{count} Ranches"
+  },
+  "plurals.building.Smokehouse": {
+    "one": "{count} Räucherei",
+    "other": "{count} Räuchereien"
+  },
+  "plurals.building.Cannery": {
+    "one": "{count} Konservenfabrik",
+    "other": "{count} Konservenfabriken"
+  },
+  "plurals.building.Forager's Camp": {
+    "one": "{count} Nahrungssammlerlager",
+    "other": "{count} Nahrungssammlerlager"
+  },
+  "plurals.building.Trapper's Camp": {
+    "one": "{count} Trapperlager",
+    "other": "{count} Trapperlager"
+  },
+  "plurals.building.Fishing Hut": {
+    "one": "{count} Fischerhütte",
+    "other": "{count} Fischerhütten"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "one": "{count} Kräutersammlerlager",
+    "other": "{count} Kräutersammlerlager"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "one": "{count} Kleines Nahrungssammlerlager",
+    "other": "{count} Kleine Nahrungssammlerlager"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "one": "{count} Kleines Trapperlager",
+    "other": "{count} Kleine Trapperlager"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "one": "{count} Kleines Kräutersammlerlager",
+    "other": "{count} Kleine Kräutersammlerlager"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "one": "{count} Kleine Fischerhütte",
+    "other": "{count} Kleine Fischerhütten"
+  },
+  "plurals.building.Field Kitchen": {
+    "one": "{count} Feldküche",
+    "other": "{count} Feldküchen"
+  },
+  "plurals.building.Shelter": {
+    "one": "{count} Unterkunft",
+    "other": "{count} Unterkünfte"
+  },
+  "plurals.building.Beaver House": {
+    "one": "{count} Biberhaus",
+    "other": "{count} Biberhäuser"
+  },
+  "plurals.building.Human House": {
+    "one": "{count} Menschenhaus",
+    "other": "{count} Menschenhäuser"
+  },
+  "plurals.building.Lizard House": {
+    "one": "{count} Echsenhaus",
+    "other": "{count} Echsenhäuser"
+  },
+  "plurals.building.Harpy House": {
+    "one": "{count} Harpyienhaus",
+    "other": "{count} Harpyienhäuser"
+  },
+  "plurals.building.Fox House": {
+    "one": "{count} Fuchshaus",
+    "other": "{count} Fuchshäuser"
+  },
+  "plurals.building.Frog House": {
+    "one": "{count} Froschhaus",
+    "other": "{count} Froschhäuser"
+  },
+  "plurals.building.Bath House": {
+    "one": "{count} Badehaus",
+    "other": "{count} Badehäuser"
+  },
+  "plurals.building.Clan Hall": {
+    "one": "{count} Clanhalle",
+    "other": "{count} Clanhallen"
+  },
+  "plurals.building.Academy": {
+    "one": "{count} Akademie",
+    "other": "{count} Akademien"
+  },
+  "plurals.building.Forum": {
+    "one": "{count} Forum",
+    "other": "{count} Foren"
+  },
+  "plurals.building.Guild House": {
+    "one": "{count} Gildenhaus",
+    "other": "{count} Gildenhäuser"
+  },
+  "plurals.building.Market": {
+    "one": "{count} Markt",
+    "other": "{count} Märkte"
+  },
+  "plurals.building.Monastery": {
+    "one": "{count} Kloster",
+    "other": "{count} Klöster"
+  },
+  "plurals.building.Tavern": {
+    "one": "{count} Schänke",
+    "other": "{count} Schänken"
+  },
+  "plurals.building.Tea Doctor": {
+    "one": "{count} Teedoktor",
+    "other": "{count} Teedoktoren"
+  },
+  "plurals.building.Temple": {
+    "one": "{count} Tempel",
+    "other": "{count} Tempel"
+  },
+  "plurals.building.Altar": {
+    "one": "{count} Altar der Verlassenen",
+    "other": "{count} Altäre der Verlassenen"
+  },
+  "plurals.building.Trading Post": {
+    "one": "{count} Handelsposten",
+    "other": "{count} Handelsposten"
+  },
+  "plurals.building.Seal": {
+    "one": "{count} Uraltes Siegel",
+    "other": "{count} Uralte Siegel"
+  },
+  "plurals.building.Port": {
+    "one": "{count} Läuferhafen",
+    "other": "{count} Läuferhäfen"
+  },
+  "plurals.building.Biome Poro": {
+    "one": "{count} Riesen-Fluffschnabel",
+    "other": "{count} Riesen-Fluffschnäbel"
+  },
+  "plurals.building.Bat House": {
+    "one": "{count} Fledermaushaus",
+    "other": "{count} Fledermaushäuser"
+  },
+  "plurals.building.Biome Perk Crafter": {
+    "one": "{count} Grundsteinschmiede",
+    "other": "{count} Grundsteinschmieden"
+  },
+  "plurals.relic.Blight Bomb": {
+    "one": "{count} Pestbombe",
+    "other": "{count} Pestbomben"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "one": "{count} Festsaal",
+    "other": "{count} Festsäle"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "one": "{count} Festsaal",
+    "other": "{count} Festsäle"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "one": "{count} Festsaal",
+    "other": "{count} Festsäle"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "one": "{count} Alte Grabstätte",
+    "other": "{count} Alte Grabstätten"
+  },
+  "plurals.relic.AncientGate": {
+    "one": "{count} Tor der Finsternis",
+    "other": "{count} Tore der Finsternis"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "one": "{count} Uralter Schrein",
+    "other": "{count} Uralte Schreine"
+  },
+  "plurals.relic.AncientTemple": {
+    "one": "{count} Vergessener Sonnentempel",
+    "other": "{count} Vergessene Sonnentempel"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "one": "{count} Verlassene Gruft",
+    "other": "{count} Verlassene Grüfte"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "one": "{count} Offenes Gewölbe",
+    "other": "{count} Offene Gewölbe"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "one": "{count} Uralter Schrein",
+    "other": "{count} Uralte Schreine"
+  },
+  "plurals.relic.Scorpion 1": {
+    "one": "{count} Archäologische Entdeckung",
+    "other": "{count} Archäologische Entdeckungen"
+  },
+  "plurals.relic.Scorpion 2": {
+    "one": "{count} Archäologische Ausgrabung",
+    "other": "{count} Archäologische Ausgrabungen"
+  },
+  "plurals.relic.Scorpion 3": {
+    "one": "{count} Archäologische Rekonstruktion",
+    "other": "{count} Archäologische Rekonstruktionen"
+  },
+  "plurals.relic.Snake 1": {
+    "one": "{count} Archäologische Entdeckung",
+    "other": "{count} Archäologische Entdeckungen"
+  },
+  "plurals.relic.Snake 2": {
+    "one": "{count} Archäologische Ausgrabung",
+    "other": "{count} Archäologische Ausgrabungen"
+  },
+  "plurals.relic.Snake 3": {
+    "one": "{count} Archäologische Rekonstruktion",
+    "other": "{count} Archäologische Rekonstruktionen"
+  },
+  "plurals.relic.Spider 1": {
+    "one": "{count} Archäologische Entdeckung",
+    "other": "{count} Archäologische Entdeckungen"
+  },
+  "plurals.relic.Spider 2": {
+    "one": "{count} Archäologische Ausgrabung",
+    "other": "{count} Archäologische Ausgrabungen"
+  },
+  "plurals.relic.Spider 3": {
+    "one": "{count} Archäologische Rekonstruktion",
+    "other": "{count} Archäologische Rekonstruktionen"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} Gruppe gefallener Menschen-Erkunder",
+    "other": "{count} Gruppen gefallener Menschen-Erkunder"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "one": "{count} Blutblume (Klon)",
+    "other": "{count} Blutblumen (Klon)"
+  },
+  "plurals.relic.Blightrot": {
+    "one": "{count} Blutblume",
+    "other": "{count} Blutblumen"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "one": "{count} Pestfäulekessel",
+    "other": "{count} Pestfäulekessel"
+  },
+  "plurals.relic.Camp_T1": {
+    "one": "{count} Kleiner Lagerplatz",
+    "other": "{count} Kleine Lagerplätze"
+  },
+  "plurals.relic.Camp_T2": {
+    "one": "{count} Großer Lagerplatz",
+    "other": "{count} Große Lagerplätze"
+  },
+  "plurals.relic.Caravan_T1": {
+    "one": "{count} Kleine zerstörte Karawane",
+    "other": "{count} Kleine zerstörte Karawanen"
+  },
+  "plurals.relic.Caravan_T2": {
+    "one": "{count} Große zerstörte Karawane",
+    "other": "{count} Große zerstörte Karawanen"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "one": "{count} Geheimer Händlerfriedhof",
+    "other": "{count} Geheime Händlerfriedhöfe"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "one": "{count} Kleines aufgegebenes Versteck",
+    "other": "{count} Kleine aufgegebene Verstecke"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "one": "{count} Mittleres aufgegebenes Versteck",
+    "other": "{count} Mittlere aufgegebene Verstecke"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "one": "{count} Großes aufgegebenes Versteck",
+    "other": "{count} Große aufgegebene Verstecke"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "one": "{count} Geistertruhe",
+    "other": "{count} Geistertruhen"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "one": "{count} Geistertruhe",
+    "other": "{count} Geistertruhen"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "one": "{count} Verseuchte Karawane",
+    "other": "{count} Verseuchte Karawanen"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "one": "{count} Lehmknoten (groß)",
+    "other": "{count} Lehmknoten (groß)"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "one": "{count} Lehmknoten (klein)",
+    "other": "{count} Lehmknoten (klein)"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "one": "{count} Ackerbeerenbusch (groß)",
+    "other": "{count} Ackerbeerenbüsche (groß)"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "one": "{count} Ackerbeerenbusch (klein)",
+    "other": "{count} Ackerbeerenbüsche (klein)"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "one": "{count} Flachsfeld (groß)",
+    "other": "{count} Flachsfelder (groß)"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "one": "{count} Flachsfeld (klein)",
+    "other": "{count} Flachsfelder (klein)"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "one": "{count} Kräuterknoten (groß)",
+    "other": "{count} Kräuterknoten (groß)"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "one": "{count} Kräuterknoten (klein)",
+    "other": "{count} Kräuterknoten (klein)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "one": "{count} Blutegelbrutmutter (groß)",
+    "other": "{count} Blutegelbrutmütter (groß)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "one": "{count} Blutegelbrutmutter (klein)",
+    "other": "{count} Blutegelbrutmütter (klein)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "one": "{count} Graskappenpilz-Knoten (groß)",
+    "other": "{count} Graskappenpilz-Knoten (groß)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "one": "{count} Graskappenpilz-Knoten (klein)",
+    "other": "{count} Graskappenpilz-Knoten (klein)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "one": "{count} Uralter Proto-Weizen",
+    "other": "{count} mal Uralter Proto-Weizen"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "one": "{count} Toter Leviathan",
+    "other": "{count} Tote Leviathane"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "one": "{count} Riesiger Proto-Pilz",
+    "other": "{count} Riesige Proto-Pilze"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "one": "{count} Moos-Brokkoli-Beet (groß)",
+    "other": "{count} Moos-Brokkoli-Beete (groß)"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "one": "{count} Moos-Brokkoli-Beet (klein)",
+    "other": "{count} Moos-Brokkoli-Beete (klein)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "one": "{count} Graskappenpilz-Knoten (groß)",
+    "other": "{count} Graskappenpilz-Knoten (groß)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "one": "{count} Graskappenpilz-Knoten (klein)",
+    "other": "{count} Graskappenpilz-Knoten (klein)"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "one": "{count} Schilffeld (groß)",
+    "other": "{count} Schilffelder (groß)"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "one": "{count} Schilffeld (klein)",
+    "other": "{count} Schilffelder (klein)"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "one": "{count} Wurzelknoten (groß)",
+    "other": "{count} Wurzelknoten (groß)"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "one": "{count} Wurzelknoten (klein)",
+    "other": "{count} Wurzelknoten (klein)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "one": "{count} Seemark-Knoten (groß)",
+    "other": "{count} Seemark-Knoten (groß)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "one": "{count} Seemark-Knoten (klein)",
+    "other": "{count} Seemark-Knoten (klein)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "one": "{count} Schlammmuschel-Brutmutter (groß)",
+    "other": "{count} Schlammmuschel-Brutmütter (groß)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "one": "{count} Schlammmuschel-Brutmutter (klein)",
+    "other": "{count} Schlammmuschel-Brutmütter (klein)"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "one": "{count} Schlangennest (groß)",
+    "other": "{count} Schlangennester (groß)"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "one": "{count} Schlangennest (klein)",
+    "other": "{count} Schlangennester (klein)"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "one": "{count} Steinknoten (groß)",
+    "other": "{count} Steinknoten (groß)"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "one": "{count} Steinknoten (klein)",
+    "other": "{count} Steinknoten (klein)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "one": "{count} Nieselflügel-Nest (groß)",
+    "other": "{count} Nieselflügel-Nester (groß)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "one": "{count} Nieselflügel-Nest (klein)",
+    "other": "{count} Nieselflügel-Nester (klein)"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "one": "{count} Sumpfweizenfeld (groß)",
+    "other": "{count} Sumpfweizenfelder (groß)"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "one": "{count} Sumpfweizenfeld (klein)",
+    "other": "{count} Sumpfweizenfelder (klein)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "one": "{count} Wurmzungennest (groß)",
+    "other": "{count} Wurmzungennester (groß)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "one": "{count} Wurmzungennest (klein)",
+    "other": "{count} Wurmzungennester (klein)"
+  },
+  "plurals.relic.Decay Altar": {
+    "one": "{count} Altar des Verfalls",
+    "other": "{count} Altäre des Verfalls"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "one": "{count} Fischmenschenhöhle",
+    "other": "{count} Fischmenschenhöhlen"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "one": "{count} Fischmenschenleuchtturm",
+    "other": "{count} Fischmenschenleuchttürme"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "one": "{count} Fischmenschen-Außenposten",
+    "other": "{count} Fischmenschen-Außenposten"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "one": "{count} Fischmenschen-Hellseher",
+    "other": "{count} Fischmenschen-Hellseher"
+  },
+  "plurals.relic.Fishmen Totem": {
+    "one": "{count} Fischmenschentotem",
+    "other": "{count} Fischmenschentotems"
+  },
+  "plurals.relic.Rain Totem": {
+    "one": "{count} Regengeist-Totem",
+    "other": "{count} Regengeist-Totems"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "one": "{count} Totem der Leugnung",
+    "other": "{count} Totems der Leugnung"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "one": "{count} Harmoniegeist-Altar",
+    "other": "{count} Harmoniegeist-Altäre"
+  },
+  "plurals.relic.Infected Mole": {
+    "one": "{count} Infizierter Abflussmaulwurf",
+    "other": "{count} Infizierte Abflussmaulwürfe"
+  },
+  "plurals.relic.Infected Tree": {
+    "one": "{count} Verwelkter Baum",
+    "other": "{count} Verwelkte Bäume"
+  },
+  "plurals.relic.Kelpie": {
+    "one": "{count} Flussgeist",
+    "other": "{count} Flussgeister"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "one": "{count} Handelsschiffswrack",
+    "other": "{count} Handelsschiffswracks"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "one": "{count} Hungriger Nebelwurm",
+    "other": "{count} Hungrige Nebelwürmer"
+  },
+  "plurals.relic.Mole": {
+    "one": "{count} Abflussmaulwurf",
+    "other": "{count} Abflussmaulwürfe"
+  },
+  "plurals.relic.Monolith": {
+    "one": "{count} Obelisk",
+    "other": "{count} Obelisken"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "one": "{count} Schädliche Maschine",
+    "other": "{count} Schädliche Maschinen"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "one": "{count} Versteinerter Baum",
+    "other": "{count} Versteinerte Bäume"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "one": "{count} Dampfende Maschine",
+    "other": "{count} Dampfende Maschinen"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "one": "{count} Undichter Kessel",
+    "other": "{count} Undichte Kessel"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "one": "{count} Blitzfänger",
+    "other": "{count} Blitzfänger"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "one": "{count} Zerstörte Regenpunk-Gießerei",
+    "other": "{count} Zerstörte Regenpunk-Gießereien"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "one": "{count} Regenpunk-Bohrer",
+    "other": "{count} Regenpunk-Bohrer"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "one": "{count} Regenpunk-Bohrer",
+    "other": "{count} Regenpunk-Bohrer"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "one": "{count} Regenpunk-Bohrer",
+    "other": "{count} Regenpunk-Bohrer"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "one": "{count} Regenpunk-Bohrer",
+    "other": "{count} Regenpunk-Bohrer"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "one": "{count} Gespenstisches Fledermaushaus",
+    "other": "{count} Gespenstische Fledermaushäuser"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "one": "{count} Gespenstisches Biberhaus",
+    "other": "{count} Gespenstische Biberhäuser"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "one": "{count} Gespenstische Brauerei",
+    "other": "{count} Gespenstische Brauereien"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "one": "{count} Gespenstischer Weinkeller",
+    "other": "{count} Gespenstische Weinkeller"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "one": "{count} Gespenstische Küferei",
+    "other": "{count} Gespenstische Küfereien"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "one": "{count} Gespenstische Druidenhütte",
+    "other": "{count} Gespenstische Druidenhütten"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "one": "{count} Gespenstisches Fuchshaus",
+    "other": "{count} Gespenstische Fuchshäuser"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "one": "{count} Gespenstisches Froschhaus",
+    "other": "{count} Gespenstische Froschhäuser"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "one": "{count} Gespenstisches Gildenhaus",
+    "other": "{count} Gespenstische Gildenhäuser"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "one": "{count} Gespenstisches Harpyienhaus",
+    "other": "{count} Gespenstische Harpyienhäuser"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "one": "{count} Gespenstischer Kräutergarten",
+    "other": "{count} Gespenstische Kräutergärten"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "one": "{count} Gespenstisches Menschenhaus",
+    "other": "{count} Gespenstische Menschenhäuser"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "one": "{count} Gespenstischer Lederarbeiter",
+    "other": "{count} Gespenstische Lederarbeiter"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "one": "{count} Gespenstisches Echsenhaus",
+    "other": "{count} Gespenstische Echsenhäuser"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "one": "{count} Gespenstischer Markt",
+    "other": "{count} Gespenstische Märkte"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "one": "{count} Gespenstische Regenmühle",
+    "other": "{count} Gespenstische Regenmühlen"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "one": "{count} Gespenstische Kleinfarm",
+    "other": "{count} Gespenstische Kleinfarmen"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "one": "{count} Gespenstische Schmelzerei",
+    "other": "{count} Gespenstische Schmelzereien"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "one": "{count} Gespenstischer Tempel",
+    "other": "{count} Gespenstische Tempel"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "one": "{count} Akademie",
+    "other": "{count} Akademien"
+  },
+  "plurals.relic.Ruined Academy": {
+    "one": "{count} Akademie",
+    "other": "{count} Akademien"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "one": "{count} Verbesserter Regenkollektor",
+    "other": "{count} Verbesserte Regenkollektoren"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "one": "{count} Verbesserter Regenkollektor",
+    "other": "{count} Verbesserte Regenkollektoren"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "one": "{count} Alchemistenhütte",
+    "other": "{count} Alchemistenhütten"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "one": "{count} Alchemistenhütte",
+    "other": "{count} Alchemistenhütten"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "one": "{count} Apotheker",
+    "other": "{count} Apotheker"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "one": "{count} Apotheker",
+    "other": "{count} Apotheker"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "one": "{count} Handwerker",
+    "other": "{count} Handwerker"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "one": "{count} Handwerker",
+    "other": "{count} Handwerker"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "one": "{count} Bäckerei",
+    "other": "{count} Bäckereien"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "one": "{count} Bäckerei",
+    "other": "{count} Bäckereien"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "one": "{count} Fledermaushaus",
+    "other": "{count} Fledermaushäuser"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "one": "{count} Fledermaushaus",
+    "other": "{count} Fledermaushäuser"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "one": "{count} Badehaus",
+    "other": "{count} Badehäuser"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "one": "{count} Badehaus",
+    "other": "{count} Badehäuser"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "one": "{count} Imbiss",
+    "other": "{count} Imbisse"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "one": "{count} Imbiss",
+    "other": "{count} Imbisse"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "one": "{count} Biberhaus",
+    "other": "{count} Biberhäuser"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "one": "{count} Biberhaus",
+    "other": "{count} Biberhäuser"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "one": "{count} Große Unterkunft",
+    "other": "{count} Große Unterkünfte"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "one": "{count} Große Unterkunft",
+    "other": "{count} Große Unterkünfte"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "one": "{count} Brauerei",
+    "other": "{count} Brauereien"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "one": "{count} Brauerei",
+    "other": "{count} Brauereien"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "one": "{count} Ziegelofen",
+    "other": "{count} Ziegelöfen"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "one": "{count} Ziegelofen",
+    "other": "{count} Ziegelöfen"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "one": "{count} Ziegelei",
+    "other": "{count} Ziegeleien"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "one": "{count} Ziegelei",
+    "other": "{count} Ziegeleien"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "one": "{count} Salzwerk",
+    "other": "{count} Salzwerke"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "one": "{count} Salzwerk",
+    "other": "{count} Salzwerke"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "one": "{count} Metzgerei",
+    "other": "{count} Metzgereien"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "one": "{count} Metzgerei",
+    "other": "{count} Metzgereien"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "one": "{count} Konservenfabrik",
+    "other": "{count} Konservenfabriken"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "one": "{count} Konservenfabrik",
+    "other": "{count} Konservenfabriken"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "one": "{count} Tischler",
+    "other": "{count} Tischler"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "one": "{count} Tischler",
+    "other": "{count} Tischler"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "one": "{count} Weinkeller",
+    "other": "{count} Weinkeller"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "one": "{count} Weinkeller",
+    "other": "{count} Weinkeller"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "one": "{count} Clanhalle",
+    "other": "{count} Clanhallen"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "one": "{count} Clanhalle",
+    "other": "{count} Clanhallen"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "one": "{count} Lehmgrube",
+    "other": "{count} Lehmgruben"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "one": "{count} Lehmgrube",
+    "other": "{count} Lehmgruben"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "one": "{count} Schuster",
+    "other": "{count} Schuster"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "one": "{count} Schuster",
+    "other": "{count} Schuster"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "one": "{count} Kochhaus",
+    "other": "{count} Kochhäuser"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "one": "{count} Kochhaus",
+    "other": "{count} Kochhäuser"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "one": "{count} Küferei",
+    "other": "{count} Küfereien"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "one": "{count} Küferei",
+    "other": "{count} Küfereien"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "one": "{count} Primitive Werkbank",
+    "other": "{count} Primitive Werkbänke"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "one": "{count} Brennerei",
+    "other": "{count} Brennereien"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "one": "{count} Brennerei",
+    "other": "{count} Brennereien"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "one": "{count} Druidenhütte",
+    "other": "{count} Druidenhütten"
+  },
+  "plurals.relic.Ruined Druid": {
+    "one": "{count} Druidenhütte",
+    "other": "{count} Druidenhütten"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "one": "{count} Gehöft",
+    "other": "{count} Gehöfte"
+  },
+  "plurals.relic.Ruined Farm": {
+    "one": "{count} Gehöft",
+    "other": "{count} Gehöfte"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "one": "{count} Kloster",
+    "other": "{count} Klöster"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "one": "{count} Feldküche",
+    "other": "{count} Feldküchen"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "one": "{count} Kunstschmied",
+    "other": "{count} Kunstschmiede"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "one": "{count} Kunstschmied",
+    "other": "{count} Kunstschmiede"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "one": "{count} Fischerhütte",
+    "other": "{count} Fischerhütten"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "one": "{count} Fischerhütte",
+    "other": "{count} Fischerhütten"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "one": "{count} Fischerhütte",
+    "other": "{count} Fischerhütten"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "one": "{count} Nahrungssammlerlager",
+    "other": "{count} Nahrungssammlerlager"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "one": "{count} Nahrungssammlerlager",
+    "other": "{count} Nahrungssammlerlager"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "one": "{count} Nahrungssammlerlager",
+    "other": "{count} Nahrungssammlerlager"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "one": "{count} Forum",
+    "other": "{count} Foren"
+  },
+  "plurals.relic.Ruined Forum": {
+    "one": "{count} Forum",
+    "other": "{count} Foren"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "one": "{count} Fuchshaus",
+    "other": "{count} Fuchshäuser"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "one": "{count} Fuchshaus",
+    "other": "{count} Fuchshäuser"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "one": "{count} Froschhaus",
+    "other": "{count} Froschhäuser"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "one": "{count} Ofen",
+    "other": "{count} Öfen"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "one": "{count} Ofen",
+    "other": "{count} Öfen"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "one": "{count} Getreidespeicher",
+    "other": "{count} Getreidespeicher"
+  },
+  "plurals.relic.Ruined Granary": {
+    "one": "{count} Getreidespeicher",
+    "other": "{count} Getreidespeicher"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "one": "{count} Gewächshaus",
+    "other": "{count} Gewächshäuser"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "one": "{count} Gewächshaus",
+    "other": "{count} Gewächshäuser"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "one": "{count} Grill",
+    "other": "{count} Grills"
+  },
+  "plurals.relic.Ruined Grill": {
+    "one": "{count} Grill",
+    "other": "{count} Grills"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "one": "{count} Waldarbeiterhütte",
+    "other": "{count} Waldarbeiterhütten"
+  },
+  "plurals.relic.Ruined Grove": {
+    "one": "{count} Waldarbeiterhütte",
+    "other": "{count} Waldarbeiterhütten"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "one": "{count} Gildenhaus",
+    "other": "{count} Gildenhäuser"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "one": "{count} Gildenhaus",
+    "other": "{count} Gildenhäuser"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "one": "{count} Harpyienhaus",
+    "other": "{count} Harpyienhäuser"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "one": "{count} Harpyienhaus",
+    "other": "{count} Harpyienhäuser"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "one": "{count} Erntelager",
+    "other": "{count} Erntelager"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "one": "{count} Erntelager",
+    "other": "{count} Erntelager"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "one": "{count} Kräutergarten",
+    "other": "{count} Kräutergärten"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "one": "{count} Kräutergarten",
+    "other": "{count} Kräutergärten"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "one": "{count} Kräutersammlerlager",
+    "other": "{count} Kräutersammlerlager"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "one": "{count} Kräutersammlerlager",
+    "other": "{count} Kräutersammlerlager"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "one": "{count} Kräutersammlerlager",
+    "other": "{count} Kräutersammlerlager"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "one": "{count} Menschenhaus",
+    "other": "{count} Menschenhäuser"
+  },
+  "plurals.relic.Ruined Human House": {
+    "one": "{count} Menschenhaus",
+    "other": "{count} Menschenhäuser"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "one": "{count} Brennofen",
+    "other": "{count} Brennöfen"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "one": "{count} Brennofen",
+    "other": "{count} Brennöfen"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "one": "{count} Lederarbeiter",
+    "other": "{count} Lederarbeiter"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "one": "{count} Lederarbeiter",
+    "other": "{count} Lederarbeiter"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "one": "{count} Echsenhaus",
+    "other": "{count} Echsenhäuser"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "one": "{count} Echsenhaus",
+    "other": "{count} Echsenhäuser"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "one": "{count} Sägewerk",
+    "other": "{count} Sägewerke"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "one": "{count} Sägewerk",
+    "other": "{count} Sägewerke"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "one": "{count} Behelfsmäßiger Außenposten",
+    "other": "{count} Behelfsmäßige Außenposten"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "one": "{count} Manufaktur",
+    "other": "{count} Manufakturen"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "one": "{count} Manufaktur",
+    "other": "{count} Manufakturen"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "one": "{count} Markt",
+    "other": "{count} Märkte"
+  },
+  "plurals.relic.Ruined Market": {
+    "one": "{count} Markt",
+    "other": "{count} Märkte"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "one": "{count} Mine",
+    "other": "{count} Minen"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "one": "{count} Kloster",
+    "other": "{count} Klöster"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "one": "{count} Kloster",
+    "other": "{count} Klöster"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "one": "{count} Vorratskammer",
+    "other": "{count} Vorratskammern"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "one": "{count} Vorratskammer",
+    "other": "{count} Vorratskammern"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "one": "{count} Plantage",
+    "other": "{count} Plantagen"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "one": "{count} Plantage",
+    "other": "{count} Plantagen"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "one": "{count} Presse",
+    "other": "{count} Pressen"
+  },
+  "plurals.relic.Ruined Press": {
+    "one": "{count} Presse",
+    "other": "{count} Pressen"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "one": "{count} Gemischtwarenladen",
+    "other": "{count} Gemischtwarenläden"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "one": "{count} Gemischtwarenladen",
+    "other": "{count} Gemischtwarenläden"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "one": "{count} Regenkollektor",
+    "other": "{count} Regenkollektoren"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "one": "{count} Regenmühle",
+    "other": "{count} Regenmühlen"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "one": "{count} Regenmühle",
+    "other": "{count} Regenmühlen"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "one": "{count} Ranch",
+    "other": "{count} Ranches"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "one": "{count} Ranch",
+    "other": "{count} Ranches"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "one": "{count} Schreibhaus",
+    "other": "{count} Schreibhäuser"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "one": "{count} Schreibhaus",
+    "other": "{count} Schreibhäuser"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "one": "{count} Tuchmacher",
+    "other": "{count} Tuchmacher"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "one": "{count} Tuchmacher",
+    "other": "{count} Tuchmacher"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "one": "{count} Unterkunft",
+    "other": "{count} Unterkünfte"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "one": "{count} Unterkunft",
+    "other": "{count} Unterkünfte"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "one": "{count} Kleinfarm",
+    "other": "{count} Kleinfarmen"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "one": "{count} Kleinfarm",
+    "other": "{count} Kleinfarmen"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "one": "{count} Schmelzerei",
+    "other": "{count} Schmelzereien"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "one": "{count} Schmelzerei",
+    "other": "{count} Schmelzereien"
+  },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "one": "{count} Schmiede",
+    "other": "{count} Schmieden"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "one": "{count} Schmiede",
+    "other": "{count} Schmieden"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "one": "{count} Räucherei",
+    "other": "{count} Räuchereien"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "one": "{count} Räucherei",
+    "other": "{count} Räuchereien"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "one": "{count} Pochwerk",
+    "other": "{count} Pochwerke"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "one": "{count} Pochwerk",
+    "other": "{count} Pochwerke"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "one": "{count} Steinmetzlager",
+    "other": "{count} Steinmetzlager"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "one": "{count} Steinmetzlager",
+    "other": "{count} Steinmetzlager"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "one": "{count} Kleines Lagerhaus",
+    "other": "{count} Kleine Lagerhäuser"
+  },
+  "plurals.relic.Ruined Storage": {
+    "one": "{count} Kleines Lagerhaus",
+    "other": "{count} Kleine Lagerhäuser"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "one": "{count} Anbieter",
+    "other": "{count} Anbieter"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "one": "{count} Anbieter",
+    "other": "{count} Anbieter"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "one": "{count} Schänke",
+    "other": "{count} Schänken"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "one": "{count} Schänke",
+    "other": "{count} Schänken"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "one": "{count} Teedoktor",
+    "other": "{count} Teedoktoren"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "one": "{count} Teedoktor",
+    "other": "{count} Teedoktoren"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "one": "{count} Teehaus",
+    "other": "{count} Teehäuser"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "one": "{count} Teehaus",
+    "other": "{count} Teehäuser"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "one": "{count} Tempel",
+    "other": "{count} Tempel"
+  },
+  "plurals.relic.Ruined Temple": {
+    "one": "{count} Tempel",
+    "other": "{count} Tempel"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "one": "{count} Technische Feldeinheit",
+    "other": "{count} Technische Feldeinheiten"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "one": "{count} Destillerie",
+    "other": "{count} Destillerien"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "one": "{count} Destillerie",
+    "other": "{count} Destillerien"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "one": "{count} Tüftler",
+    "other": "{count} Tüftler"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "one": "{count} Tüftler",
+    "other": "{count} Tüftler"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "one": "{count} Werkzeugladen",
+    "other": "{count} Werkzeugläden"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "one": "{count} Werkzeugladen",
+    "other": "{count} Werkzeugläden"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "one": "{count} Handelsposten",
+    "other": "{count} Handelsposten"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "one": "{count} Trapperlager",
+    "other": "{count} Trapperlager"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "one": "{count} Trapperlager",
+    "other": "{count} Trapperlager"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "one": "{count} Trapperlager",
+    "other": "{count} Trapperlager"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "one": "{count} Weber",
+    "other": "{count} Weber"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "one": "{count} Weber",
+    "other": "{count} Weber"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "one": "{count} Holzfällerlager",
+    "other": "{count} Holzfällerlager"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "one": "{count} Holzfällerlager",
+    "other": "{count} Holzfällerlager"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "one": "{count} Werkstatt",
+    "other": "{count} Werkstätten"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "one": "{count} Werkstatt",
+    "other": "{count} Werkstätten"
+  },
+  "plurals.relic.Black Stag": {
+    "one": "{count} Schwarzer Schatzhirsch",
+    "other": "{count} Schwarze Schatzhirsche"
+  },
+  "plurals.relic.Gold Stag": {
+    "one": "{count} Goldener Schatzhirsch",
+    "other": "{count} Goldene Schatzhirsche"
+  },
+  "plurals.relic.White Stag": {
+    "one": "{count} Königlicher Schatzhirsch",
+    "other": "{count} Königliche Schatzhirsche"
+  },
+  "plurals.relic.Gargoyle": {
+    "one": "{count} Versteinerter Gargoyle",
+    "other": "{count} Versteinerte Gargoyles"
+  },
+  "plurals.relic.Giant Stormbird": {
+    "one": "{count} Riesensturmvogelnest",
+    "other": "{count} Riesensturmvogelnester"
+  },
+  "plurals.relic.Stormforge": {
+    "one": "{count} Kleine Sturmschmiede",
+    "other": "{count} Kleine Sturmschmieden"
+  },
+  "plurals.relic.Termite Burrow": {
+    "one": "{count} Steinzahn-Termitenbau",
+    "other": "{count} Steinzahn-Termitenbaue"
+  },
+  "plurals.relic.Toxic Slug": {
+    "one": "{count} Wasserlauerer",
+    "other": "{count} Wasserlauerer"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "one": "{count} Schwarzer Schatzhirsch",
+    "other": "{count} Schwarze Schatzhirsche"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "one": "{count} Geisterhirsch",
+    "other": "{count} Geisterhirsche"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "one": "{count} Goldener Schatzhirsch",
+    "other": "{count} Goldene Schatzhirsche"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "one": "{count} Königlicher Schatzhirsch",
+    "other": "{count} Königliche Schatzhirsche"
+  },
+  "plurals.relic.War Beast Cage": {
+    "one": "{count} Zerstörter Käfig der Kriegsbestie",
+    "other": "{count} Zerstörte Käfige der Kriegsbestie"
+  },
+  "plurals.relic.Wildfire": {
+    "one": "{count} Wildfeuer",
+    "other": "{count} Wildfeuer"
+  },
+  "plurals.building.Mine": {
+    "one": "{count} Mine",
+    "other": "{count} Minen"
+  },
+  "plurals.building.Plantation": {
+    "one": "{count} Plantage",
+    "other": "{count} Plantagen"
+  },
+  "plurals.building.SmallFarm": {
+    "one": "{count} Kleinfarm",
+    "other": "{count} Kleinfarmen"
+  },
+  "plurals.building.Herb Garden": {
+    "one": "{count} Kräutergarten",
+    "other": "{count} Kräutergärten"
+  },
+  "plurals.building.Water Extractor": {
+    "one": "{count} Geysirpumpe",
+    "other": "{count} Geysirpumpen"
+  },
+  "plurals.building.Storage (buildable)": {
+    "one": "{count} Kleines Lagerhaus",
+    "other": "{count} Kleine Lagerhäuser"
+  },
+  "plurals.good.[Needs] Boots": {
+    "one": "{count} Stiefel",
+    "other": "{count} Stiefel"
+  },
+  "plurals.good.[Needs] Coats": {
+    "one": "{count} Mantel",
+    "other": "{count} Mäntel"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "one": "{count} Fass",
+    "other": "{count} Fässer"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "one": "{count} Keramik",
+    "other": "{count} Keramik"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "one": "{count} Trinkschlauch",
+    "other": "{count} Trinkschläuche"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "one": "{count} Harz",
+    "other": "{count} Harz"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "one": "{count} Leder",
+    "other": "{count} Leder"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "one": "{count} Alge",
+    "other": "{count} Algen"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "one": "{count} Pflanzenfaser",
+    "other": "{count} Pflanzenfasern"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "one": "{count} Schuppe",
+    "other": "{count} Schuppen"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "one": "{count} Schilf",
+    "other": "{count} Schilf"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "one": "{count} Kraut",
+    "other": "{count} Kräuter"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "one": "{count} Mehl",
+    "other": "{count} Mehl"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "one": "{count} Getreide",
+    "other": "{count} Getreide"
+  },
+  "plurals.good.Blight Fuel": {
+    "one": "{count} Läuterndes Feuer",
+    "other": "{count} Läuternde Feuer"
+  },
+  "plurals.good.Hearth Parts": {
+    "one": "{count} Wildfeuer-Essenz",
+    "other": "{count} Wildfeuer-Essenzen"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "one": "{count} Kohle",
+    "other": "{count} Kohle"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "one": "{count} Seemark",
+    "other": "{count} Seemark"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "one": "{count} Sturmwasser",
+    "other": "{count} Sturmwasser"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "one": "{count} Sommerwasser",
+    "other": "{count} Sommerwasser"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "one": "{count} Nieselregenwasser",
+    "other": "{count} Nieselregenwasser"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "one": "{count} Öl",
+    "other": "{count} Öl"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "one": "{count} Lehm",
+    "other": "{count} Lehm"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "one": "{count} Stein",
+    "other": "{count} Steine"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "one": "{count} Stoff",
+    "other": "{count} Stoff"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "one": "{count} Ziegel",
+    "other": "{count} Ziegel"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "one": "{count} Baumaterialien-Paket",
+    "other": "{count} Baumaterialien-Pakete"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "one": "{count} Rohr",
+    "other": "{count} Rohre"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "one": "{count} Brett",
+    "other": "{count} Bretter"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "one": "{count} Dünger",
+    "other": "{count} Dünger"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "one": "{count} Grundköder",
+    "other": "{count} Grundköder"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "one": "{count} Feldfruchtpaket",
+    "other": "{count} Feldfruchtpakete"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "one": "{count} Werkzeug",
+    "other": "{count} Werkzeuge"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "one": "{count} Teil",
+    "other": "{count} Teile"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "one": "{count} Holz",
+    "other": "{count} Holz"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "one": "{count} Luxusgüterpaket",
+    "other": "{count} Luxusgüterpakete"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "one": "{count} Kupferbarren",
+    "other": "{count} Kupferbarren"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "one": "{count} Kupfererz",
+    "other": "{count} Kupfererz"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "one": "{count} Salz",
+    "other": "{count} Salz"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "one": "{count} Proviantpaket",
+    "other": "{count} Proviantpakete"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "one": "{count} Pilz",
+    "other": "{count} Pilze"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "one": "{count} Funkentau",
+    "other": "{count} Funkentau"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "one": "{count} Brennstab",
+    "other": "{count} Brennstäbe"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "one": "{count} Handelswarenpaket",
+    "other": "{count} Handelswarenpakete"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "one": "{count} Angereicherter Brennstoff",
+    "other": "{count} Angereicherter Brennstoff"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "one": "{count} Schriftrolle",
+    "other": "{count} Schriftrollen"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "one": "{count} Schriftrolle",
+    "other": "{count} Schriftrollen"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "one": "{count} Wurzel",
+    "other": "{count} Wurzeln"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "one": "{count} Gemüse",
+    "other": "{count} Gemüse"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "one": "{count} Fisch",
+    "other": "{count} Fische"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "one": "{count} Fleisch",
+    "other": "{count} Fleisch"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "one": "{count} Ei",
+    "other": "{count} Eier"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "one": "{count} Insekt",
+    "other": "{count} Insekten"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "one": "{count} Beere",
+    "other": "{count} Beeren"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "one": "{count} Dörrfleisch",
+    "other": "{count} Dörrfleisch"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "one": "{count} Haferbrei",
+    "other": "{count} Haferbrei"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "one": "{count} Fleischspieß",
+    "other": "{count} Fleischspieße"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "one": "{count} Keks",
+    "other": "{count} Kekse"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "one": "{count} Paste",
+    "other": "{count} Paste"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "one": "{count} Pastete",
+    "other": "{count} Pasteten"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "one": "{count} Eingelegte Nahrung",
+    "other": "{count} Eingelegte Nahrung"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "one": "{count} Bernstein",
+    "other": "{count} Bernstein"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "one": "{count} Kristallisierter Tau",
+    "other": "{count} Kristallisierter Tau"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "one": "{count} Färbemittel",
+    "other": "{count} Färbemittel"
+  },
+  "plurals.good.[Needs] Ale": {
+    "one": "{count} Bier",
+    "other": "{count} Bier"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "one": "{count} Uralte Tafel",
+    "other": "{count} Uralte Tafeln"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "one": "{count} Nahrungsvorrat",
+    "other": "{count} Nahrungsvorräte"
+  },
+  "plurals.good._Meta Machinery": {
+    "one": "{count} Maschine",
+    "other": "{count} Maschinen"
+  },
+  "plurals.good._Meta Artifacts": {
+    "one": "{count} Artefakt",
+    "other": "{count} Artefakte"
+  },
+  "plurals.good.[Needs] Tea": {
+    "one": "{count} Tee",
+    "other": "{count} Tee"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "one": "{count} Trainingsausrüstung",
+    "other": "{count} Trainingsausrüstung"
+  },
+  "plurals.good.[Needs] Wine": {
+    "one": "{count} Wein",
+    "other": "{count} Wein"
+  },
+  "plurals.good.[Needs] Incense": {
+    "one": "{count} Weihrauch",
+    "other": "{count} Weihrauch"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "one": "{count} Donnerfäulesplitter",
+    "other": "{count} Donnerfäulesplitter"
+  }
+}

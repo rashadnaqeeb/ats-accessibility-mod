@@ -1,0 +1,19 @@
+{
+  "speech.settings": "语音",
+  "speech.voice": "语音",
+  "speech.voice.auto": "自动（屏幕阅读器或默认语音）",
+  "speech.voice.category_auto": "{category}：默认",
+  "speech.voice.not_running": "{voice}（未运行）",
+  "speech.voice.unknown": "未知语音",
+  "speech.voice.none": "无语音",
+  "speech.category.screen_readers": "屏幕阅读器",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "OneCore 语音",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "剪贴板",
+  "speech.params": "语音参数",
+  "speech.params.rate": "语速",
+  "speech.params.pitch": "音调",
+  "speech.params.volume": "音量",
+  "speech.reset": "语音已重置为 {voice}"
+}

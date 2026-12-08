@@ -1,0 +1,1652 @@
+{
+  "plurals.times": {
+    "other": "{name} {count}個"
+  },
+  "plurals.grass.Grass": {
+    "other": "{count}格沃土"
+  },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "other": "{count}株遠古原始小麥"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "other": "{count}具死去的海怪"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "other": "{count}個巨大的原始真菌"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "other": "{count}個雜草叢生的石頭節點（大）"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "other": "{count}個雜草叢生的石頭節點（小）"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "other": "{count}片蘆葦地（大）"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "other": "{count}片蘆葦地（小）"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "other": "{count}個黏土節點（大）"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "other": "{count}個黏土節點（小）"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "other": "{count}個海洋精華節點（大）"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "other": "{count}個海洋精華節點（小）"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "other": "{count}個石頭節點（大）"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "other": "{count}個石頭節點（小）"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "other": "{count}個石頭節點（小）"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "other": "{count}片亞麻田（大）"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "other": "{count}片亞麻田（小）"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "other": "{count}隻水蛭育母（大）"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "other": "{count}隻水蛭育母（小）"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "other": "{count}個蟲舌巢穴（大）"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "other": "{count}個蟲舌巢穴（小）"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "other": "{count}簇草帽蘑菇（大）"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "other": "{count}簇草帽蘑菇（小）"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "other": "{count}個蛇窩（大）"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "other": "{count}個蛇窩（小）"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "other": "{count}個藥草節點（大）"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "other": "{count}個藥草節點（小）"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "other": "{count}片沼澤麥田（大）"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "other": "{count}片沼澤麥田（小）"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "other": "{count}個露莓叢（大）"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "other": "{count}個露莓叢（小）"
+  },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "other": "{count}張巨水黽皮（大）"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "other": "{count}張巨水黽皮（小）"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "other": "{count}簇血齒菇（大）"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "other": "{count}簇血齒菇（小）"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "other": "{count}個根莖節點（大）"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "other": "{count}個根莖節點（小）"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "other": "{count}個暴風鳥巢（大）"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "other": "{count}個暴風鳥巢（小）"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "other": "{count}片苔蘚花椰菜園地（大）"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "other": "{count}片苔蘚花椰菜園地（小）"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "other": "{count}隻滑殼蝸牛育母（大）"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "other": "{count}隻滑殼蝸牛育母（小）"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "other": "{count}個蟲舌巢穴（大）"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "other": "{count}個蟲舌巢穴（小）"
+  },
+  "plurals.ore.Coal Ore": {
+    "other": "{count}條煤礦脈"
+  },
+  "plurals.ore.Copper Ore": {
+    "other": "{count}條銅礦脈"
+  },
+  "plurals.ore.Salt Ore": {
+    "other": "{count}條鹽礦脈"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "other": "{count}座晴朗季雨水間歇泉"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "other": "{count}座細雨季雨水間歇泉"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "other": "{count}座風暴季雨水間歇泉"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "other": "{count}個水藻池塘（大）"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "other": "{count}個水藻池塘（小）"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "other": "{count}個雷魚塘（大）"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "other": "{count}個雷魚塘（小）"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "other": "{count}個銅鰭鱒魚塘（大）"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "other": "{count}個銅鰭鱒魚塘（小）"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "other": "{count}個深潭"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "other": "{count}塊遠古石碑"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "other": "{count}塊遠古石碑"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "other": "{count}塊遠古石碑"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "other": "{count}塊遠古石碑"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "other": "{count}塊遠古石碑"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "other": "{count}塊遠古石碑"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "other": "{count}塊遠古石碑"
+  },
+  "plurals.building.Path": {
+    "other": "{count}段小徑"
+  },
+  "plurals.building.Paved Road": {
+    "other": "{count}段石子路"
+  },
+  "plurals.building.Farmfield": {
+    "other": "{count}塊農田"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "other": "{count}座伐木營地"
+  },
+  "plurals.building.Rain Catcher": {
+    "other": "{count}座集雨坊"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "other": "{count}座高級集雨坊"
+  },
+  "plurals.building.Fence": {
+    "other": "{count}段柵欄"
+  },
+  "plurals.building.Barrels": {
+    "other": "{count}個木桶"
+  },
+  "plurals.building.Lamp": {
+    "other": "{count}盞燈"
+  },
+  "plurals.building.Crates": {
+    "other": "{count}個木箱"
+  },
+  "plurals.building.Road Sign": {
+    "other": "{count}個路標"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "other": "{count}個雨水龐克木桶"
+  },
+  "plurals.building.Water Barrels": {
+    "other": "{count}個水桶"
+  },
+  "plurals.building.CornerFence": {
+    "other": "{count}個柵欄角"
+  },
+  "plurals.building.Alchemist Hut": {
+    "other": "{count}間煉金術士小屋"
+  },
+  "plurals.building.Artisan": {
+    "other": "{count}間工匠坊"
+  },
+  "plurals.building.Brewery": {
+    "other": "{count}間酒廠"
+  },
+  "plurals.building.Brick Oven": {
+    "other": "{count}座灶爐"
+  },
+  "plurals.building.Brickyard": {
+    "other": "{count}間磚廠"
+  },
+  "plurals.building.Carpenter": {
+    "other": "{count}間木匠坊"
+  },
+  "plurals.building.Clothier": {
+    "other": "{count}間裁縫坊"
+  },
+  "plurals.building.Cobbler": {
+    "other": "{count}間皮匠"
+  },
+  "plurals.building.Cooperage": {
+    "other": "{count}間箍桶工坊"
+  },
+  "plurals.building.Distillery": {
+    "other": "{count}間蒸餾廠"
+  },
+  "plurals.building.Druid": {
+    "other": "{count}間德魯伊小屋"
+  },
+  "plurals.building.Kiln": {
+    "other": "{count}座窯"
+  },
+  "plurals.building.Leatherworks": {
+    "other": "{count}間製革坊"
+  },
+  "plurals.building.Lumbermill": {
+    "other": "{count}間鋸木場"
+  },
+  "plurals.building.Manufactory": {
+    "other": "{count}間工廠"
+  },
+  "plurals.building.Press": {
+    "other": "{count}間壓榨坊"
+  },
+  "plurals.building.Provisioner": {
+    "other": "{count}間物資商"
+  },
+  "plurals.building.Scribe": {
+    "other": "{count}間書卷坊"
+  },
+  "plurals.building.Smelter": {
+    "other": "{count}間冶煉廠"
+  },
+  "plurals.building.Smithy": {
+    "other": "{count}間鐵匠鋪"
+  },
+  "plurals.building.Stamping Mill": {
+    "other": "{count}間搗碎坊"
+  },
+  "plurals.building.Supplier": {
+    "other": "{count}間補給站"
+  },
+  "plurals.building.Tea House": {
+    "other": "{count}間茶室"
+  },
+  "plurals.building.Tinctury": {
+    "other": "{count}間煉金工坊"
+  },
+  "plurals.building.Tinkerer": {
+    "other": "{count}間修補坊"
+  },
+  "plurals.building.Toolshop": {
+    "other": "{count}間工具坊"
+  },
+  "plurals.building.Weaver": {
+    "other": "{count}間編織坊"
+  },
+  "plurals.building.Workshop": {
+    "other": "{count}間工坊"
+  },
+  "plurals.building.Harvester Camp": {
+    "other": "{count}座採集者營地"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "other": "{count}座石匠營地"
+  },
+  "plurals.building.Blight Post": {
+    "other": "{count}座防疫站"
+  },
+  "plurals.building.Crude Workstation": {
+    "other": "{count}座初級加工站"
+  },
+  "plurals.building.Makeshift Post": {
+    "other": "{count}座臨時工作站"
+  },
+  "plurals.building.Apothecary": {
+    "other": "{count}間藥劑室"
+  },
+  "plurals.building.Bakery": {
+    "other": "{count}間麵包店"
+  },
+  "plurals.building.Beanery": {
+    "other": "{count}間廉價餐館"
+  },
+  "plurals.building.Butcher": {
+    "other": "{count}間肉鋪"
+  },
+  "plurals.building.Cellar": {
+    "other": "{count}間地窖"
+  },
+  "plurals.building.Cookhouse": {
+    "other": "{count}間烹飪屋"
+  },
+  "plurals.building.Furnace": {
+    "other": "{count}座熔爐"
+  },
+  "plurals.building.Granary": {
+    "other": "{count}座穀倉"
+  },
+  "plurals.building.Grill": {
+    "other": "{count}座烤架"
+  },
+  "plurals.building.Pantry": {
+    "other": "{count}間食品儲藏室"
+  },
+  "plurals.building.Rain Mill": {
+    "other": "{count}間雨水磨坊"
+  },
+  "plurals.building.Ranch": {
+    "other": "{count}座牧場"
+  },
+  "plurals.building.Smokehouse": {
+    "other": "{count}間燻製房"
+  },
+  "plurals.building.Cannery": {
+    "other": "{count}間罐頭廠"
+  },
+  "plurals.building.Forager's Camp": {
+    "other": "{count}座覓食者營地"
+  },
+  "plurals.building.Trapper's Camp": {
+    "other": "{count}座設阱捕獸者營地"
+  },
+  "plurals.building.Fishing Hut": {
+    "other": "{count}間捕魚屋"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "other": "{count}座藥草商營地"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "other": "{count}座小型覓食者營地"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "other": "{count}座小型設阱捕獸者營地"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "other": "{count}座小型藥草商營地"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "other": "{count}間小捕魚屋"
+  },
+  "plurals.building.Field Kitchen": {
+    "other": "{count}間野外廚房"
+  },
+  "plurals.building.Shelter": {
+    "other": "{count}座庇護所"
+  },
+  "plurals.building.Beaver House": {
+    "other": "{count}棟狸人住宅"
+  },
+  "plurals.building.Human House": {
+    "other": "{count}棟人類住宅"
+  },
+  "plurals.building.Lizard House": {
+    "other": "{count}棟蜥蜴人住宅"
+  },
+  "plurals.building.Harpy House": {
+    "other": "{count}棟鳥身女妖住宅"
+  },
+  "plurals.building.Fox House": {
+    "other": "{count}棟狐人房屋"
+  },
+  "plurals.building.Frog House": {
+    "other": "{count}棟蛙族住宅"
+  },
+  "plurals.building.Bath House": {
+    "other": "{count}間澡堂"
+  },
+  "plurals.building.Clan Hall": {
+    "other": "{count}間氏族大廳"
+  },
+  "plurals.building.Academy": {
+    "other": "{count}間學院"
+  },
+  "plurals.building.Forum": {
+    "other": "{count}間集會所"
+  },
+  "plurals.building.Guild House": {
+    "other": "{count}間公會屋"
+  },
+  "plurals.building.Market": {
+    "other": "{count}座市場"
+  },
+  "plurals.building.Monastery": {
+    "other": "{count}座修道院"
+  },
+  "plurals.building.Tavern": {
+    "other": "{count}間酒館"
+  },
+  "plurals.building.Tea Doctor": {
+    "other": "{count}間茶坊"
+  },
+  "plurals.building.Temple": {
+    "other": "{count}座神殿"
+  },
+  "plurals.building.Altar": {
+    "other": "{count}座遭棄祭壇"
+  },
+  "plurals.building.Trading Post": {
+    "other": "{count}座貿易站"
+  },
+  "plurals.building.Seal": {
+    "other": "{count}座遠古封印"
+  },
+  "plurals.building.Port": {
+    "other": "{count}座巨水黽港口"
+  },
+  "plurals.building.Biome Poro": {
+    "other": "{count}隻巨型絨喙獸"
+  },
+  "plurals.building.Bat House": {
+    "other": "{count}棟蝙蝠人住宅"
+  },
+  "plurals.building.Biome Perk Crafter": {
+    "other": "{count}座基石鍛爐"
+  },
+  "plurals.relic.Blight Bomb": {
+    "other": "{count}顆枯腐炸彈"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "other": "{count}座宴會廳"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "other": "{count}座宴會廳"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "other": "{count}座宴會廳"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "other": "{count}處遠古墓地"
+  },
+  "plurals.relic.AncientGate": {
+    "other": "{count}座黑暗之門"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "other": "{count}座遠古祭壇"
+  },
+  "plurals.relic.AncientTemple": {
+    "other": "{count}座被遺忘的太陽神殿"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "other": "{count}座遭棄墓穴"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "other": "{count}座開啟的地窟"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "other": "{count}座遠古祭壇"
+  },
+  "plurals.relic.Scorpion 1": {
+    "other": "{count}處考古探索"
+  },
+  "plurals.relic.Scorpion 2": {
+    "other": "{count}處考古挖掘"
+  },
+  "plurals.relic.Scorpion 3": {
+    "other": "{count}處考古重建"
+  },
+  "plurals.relic.Snake 1": {
+    "other": "{count}處考古探索"
+  },
+  "plurals.relic.Snake 2": {
+    "other": "{count}處考古挖掘"
+  },
+  "plurals.relic.Snake 3": {
+    "other": "{count}處考古重建"
+  },
+  "plurals.relic.Spider 1": {
+    "other": "{count}處考古探索"
+  },
+  "plurals.relic.Spider 2": {
+    "other": "{count}處考古挖掘"
+  },
+  "plurals.relic.Spider 3": {
+    "other": "{count}處考古重建"
+  },
+  "plurals.relic.BatBattleground_T1": {
+    "other": "{count}處死去的蝙蝠人礦工"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "other": "{count}處死去的狸人商隊"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "other": "{count}處死去的狐人斥候"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "other": "{count}處死去的蛙族建築師"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "other": "{count}處死去的鳥身女妖科學家"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "other": "{count}處死去的人類探險者"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "other": "{count}處死去的蜥蜴人獵人"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "other": "{count}朵鮮血之花（複製體）"
+  },
+  "plurals.relic.Blightrot": {
+    "other": "{count}朵鮮血之花"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "other": "{count}口枯腐黴大鍋"
+  },
+  "plurals.relic.Camp_T1": {
+    "other": "{count}處小型營區"
+  },
+  "plurals.relic.Camp_T2": {
+    "other": "{count}處大型營區"
+  },
+  "plurals.relic.Caravan_T1": {
+    "other": "{count}處被摧毀的小型商隊"
+  },
+  "plurals.relic.Caravan_T2": {
+    "other": "{count}處被摧毀的大型商隊"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "other": "{count}處隱匿商人墓地"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "other": "{count}個遺棄的小型貯藏處"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "other": "{count}個遺棄的中型貯藏處"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "other": "{count}個遺棄的大型貯藏處"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "other": "{count}個幽靈寶箱"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "other": "{count}個幽靈寶箱"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "other": "{count}處囚犯逃脫"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "other": "{count}處腐敗的商隊"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "other": "{count}個黏土節點（大）"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "other": "{count}個黏土節點（小）"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "other": "{count}個露莓叢（大）"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "other": "{count}個露莓叢（小）"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "other": "{count}片亞麻田（大）"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "other": "{count}片亞麻田（小）"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "other": "{count}個藥草節點（大）"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "other": "{count}個藥草節點（小）"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "other": "{count}隻水蛭育母（大）"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "other": "{count}隻水蛭育母（小）"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "other": "{count}簇草帽蘑菇（大）"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "other": "{count}簇草帽蘑菇（小）"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "other": "{count}株遠古原始小麥"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "other": "{count}具死去的海怪"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "other": "{count}個巨大的原始真菌"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "other": "{count}片苔蘚花椰菜園地（大）"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "other": "{count}片苔蘚花椰菜園地（小）"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "other": "{count}簇草帽蘑菇（大）"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "other": "{count}簇草帽蘑菇（小）"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "other": "{count}片蘆葦地（大）"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "other": "{count}片蘆葦地（小）"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "other": "{count}個根莖節點（大）"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "other": "{count}個根莖節點（小）"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "other": "{count}個海洋精華節點（大）"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "other": "{count}個海洋精華節點（小）"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "other": "{count}隻滑殼蝸牛育母（大）"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "other": "{count}隻滑殼蝸牛育母（小）"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "other": "{count}個蛇窩（大）"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "other": "{count}個蛇窩（小）"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "other": "{count}個石頭節點（大）"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "other": "{count}個石頭節點（小）"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "other": "{count}個暴風鳥巢（大）"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "other": "{count}個暴風鳥巢（小）"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "other": "{count}片沼澤麥田（大）"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "other": "{count}片沼澤麥田（小）"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "other": "{count}個蟲舌巢穴（大）"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "other": "{count}個蟲舌巢穴（小）"
+  },
+  "plurals.relic.Decay Altar": {
+    "other": "{count}座腐敗祭壇"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "other": "{count}座魚人洞窟"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "other": "{count}座魚人燈塔"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "other": "{count}座魚人哨站"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "other": "{count}名魚人占卜師"
+  },
+  "plurals.relic.Fishmen Totem": {
+    "other": "{count}座魚人圖騰"
+  },
+  "plurals.relic.Rain Totem": {
+    "other": "{count}座雨靈圖騰"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "other": "{count}座剝奪圖騰"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "other": "{count}座和諧之靈祭壇"
+  },
+  "plurals.relic.Infected Mole": {
+    "other": "{count}隻受感染的水渠鼴"
+  },
+  "plurals.relic.Infected Tree": {
+    "other": "{count}棵枯萎樹木"
+  },
+  "plurals.relic.Kelpie": {
+    "other": "{count}隻水妖"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "other": "{count}艘商船殘骸"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "other": "{count}隻飢餓的霧蟲"
+  },
+  "plurals.relic.Mole": {
+    "other": "{count}隻水渠鼴"
+  },
+  "plurals.relic.Monolith": {
+    "other": "{count}座方尖碑"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "other": "{count}台帶毒機器"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "other": "{count}棵石化木"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "other": "{count}台冒煙的機器"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "other": "{count}口洩漏的大鍋"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "other": "{count}台閃電擷取器"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "other": "{count}座毀壞的雨水龐克鑄造廠"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "other": "{count}台雨水龐克鑽頭"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "other": "{count}台雨水龐克鑽頭"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "other": "{count}台雨水龐克鑽頭"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "other": "{count}台雨水龐克鑽頭"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "other": "{count}棟鬧鬼的蝙蝠人住宅"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "other": "{count}棟鬧鬼的狸人住宅"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "other": "{count}間鬧鬼的酒廠"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "other": "{count}間鬧鬼的地窖"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "other": "{count}間鬧鬼的箍桶工坊"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "other": "{count}間鬧鬼的德魯伊小屋"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "other": "{count}棟鬧鬼的狐人住宅"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "other": "{count}棟鬧鬼的蛙族住宅"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "other": "{count}間鬧鬼公會屋"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "other": "{count}棟鬧鬼的鳥身女妖住宅"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "other": "{count}座鬧鬼的藥草園"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "other": "{count}棟鬧鬼的人類住宅"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "other": "{count}間鬧鬼的製革坊"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "other": "{count}棟鬧鬼的蜥蜴人住宅"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "other": "{count}座鬧鬼的市場"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "other": "{count}間鬧鬼的雨水磨坊"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "other": "{count}座鬧鬼的小農場"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "other": "{count}間鬧鬼的冶煉廠"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "other": "{count}座鬧鬼的神殿"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "other": "{count}間學院"
+  },
+  "plurals.relic.Ruined Academy": {
+    "other": "{count}間學院"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "other": "{count}座高級集雨坊"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "other": "{count}座高級集雨坊"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "other": "{count}間煉金術士小屋"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "other": "{count}間煉金術士小屋"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "other": "{count}間藥劑室"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "other": "{count}間藥劑室"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "other": "{count}間工匠坊"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "other": "{count}間工匠坊"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "other": "{count}間麵包店"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "other": "{count}間麵包店"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "other": "{count}棟蝙蝠人住宅"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "other": "{count}棟蝙蝠人住宅"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "other": "{count}間澡堂"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "other": "{count}間澡堂"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "other": "{count}間廉價餐館"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "other": "{count}間廉價餐館"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "other": "{count}棟狸人住宅"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "other": "{count}棟狸人住宅"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "other": "{count}座大庇護所"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "other": "{count}座大庇護所"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "other": "{count}間酒廠"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "other": "{count}間酒廠"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "other": "{count}座灶爐"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "other": "{count}座灶爐"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "other": "{count}間磚廠"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "other": "{count}間磚廠"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "other": "{count}座鹽田"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "other": "{count}座鹽田"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "other": "{count}間肉鋪"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "other": "{count}間肉鋪"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "other": "{count}間罐頭廠"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "other": "{count}間罐頭廠"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "other": "{count}間木匠坊"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "other": "{count}間木匠坊"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "other": "{count}間地窖"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "other": "{count}間地窖"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "other": "{count}間氏族大廳"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "other": "{count}間氏族大廳"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "other": "{count}座黏土坑"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "other": "{count}座黏土坑"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "other": "{count}間皮匠"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "other": "{count}間皮匠"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "other": "{count}間烹飪屋"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "other": "{count}間烹飪屋"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "other": "{count}間箍桶工坊"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "other": "{count}間箍桶工坊"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "other": "{count}座初級加工站"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "other": "{count}間蒸餾廠"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "other": "{count}間蒸餾廠"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "other": "{count}間德魯伊小屋"
+  },
+  "plurals.relic.Ruined Druid": {
+    "other": "{count}間德魯伊小屋"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "other": "{count}座農莊"
+  },
+  "plurals.relic.Ruined Farm": {
+    "other": "{count}座農莊"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "other": "{count}座修道院"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "other": "{count}間野外廚房"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "other": "{count}間金工坊"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "other": "{count}間金工坊"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "other": "{count}間捕魚屋"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "other": "{count}間捕魚屋"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "other": "{count}間捕魚屋"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "other": "{count}座覓食者營地"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "other": "{count}座覓食者營地"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "other": "{count}座覓食者營地"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "other": "{count}間集會所"
+  },
+  "plurals.relic.Ruined Forum": {
+    "other": "{count}間集會所"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "other": "{count}棟狐人房屋"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "other": "{count}棟狐人房屋"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "other": "{count}棟蛙族住宅"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "other": "{count}座熔爐"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "other": "{count}座熔爐"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "other": "{count}座穀倉"
+  },
+  "plurals.relic.Ruined Granary": {
+    "other": "{count}座穀倉"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "other": "{count}座溫室"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "other": "{count}座溫室"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "other": "{count}座烤架"
+  },
+  "plurals.relic.Ruined Grill": {
+    "other": "{count}座烤架"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "other": "{count}間護林人小屋"
+  },
+  "plurals.relic.Ruined Grove": {
+    "other": "{count}間護林人小屋"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "other": "{count}間公會屋"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "other": "{count}間公會屋"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "other": "{count}棟鳥身女妖住宅"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "other": "{count}棟鳥身女妖住宅"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "other": "{count}座採集者營地"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "other": "{count}座採集者營地"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "other": "{count}座藥草園"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "other": "{count}座藥草園"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "other": "{count}座藥草商營地"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "other": "{count}座藥草商營地"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "other": "{count}座藥草商營地"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "other": "{count}棟人類住宅"
+  },
+  "plurals.relic.Ruined Human House": {
+    "other": "{count}棟人類住宅"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "other": "{count}座窯"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "other": "{count}座窯"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "other": "{count}間製革坊"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "other": "{count}間製革坊"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "other": "{count}棟蜥蜴人住宅"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "other": "{count}棟蜥蜴人住宅"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "other": "{count}間鋸木場"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "other": "{count}間鋸木場"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "other": "{count}座臨時工作站"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "other": "{count}間工廠"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "other": "{count}間工廠"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "other": "{count}座市場"
+  },
+  "plurals.relic.Ruined Market": {
+    "other": "{count}座市場"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "other": "{count}座礦井"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "other": "{count}座修道院"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "other": "{count}座修道院"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "other": "{count}間食品儲藏室"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "other": "{count}間食品儲藏室"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "other": "{count}座農園"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "other": "{count}座農園"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "other": "{count}間壓榨坊"
+  },
+  "plurals.relic.Ruined Press": {
+    "other": "{count}間壓榨坊"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "other": "{count}間物資商"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "other": "{count}間物資商"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "other": "{count}座集雨坊"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "other": "{count}間雨水磨坊"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "other": "{count}間雨水磨坊"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "other": "{count}座牧場"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "other": "{count}座牧場"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "other": "{count}間書卷坊"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "other": "{count}間書卷坊"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "other": "{count}間裁縫坊"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "other": "{count}間裁縫坊"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "other": "{count}座庇護所"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "other": "{count}座庇護所"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "other": "{count}座小農場"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "other": "{count}座小農場"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "other": "{count}間冶煉廠"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "other": "{count}間冶煉廠"
+  },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "other": "{count}間鐵匠鋪"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "other": "{count}間鐵匠鋪"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "other": "{count}間燻製房"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "other": "{count}間燻製房"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "other": "{count}間搗碎坊"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "other": "{count}間搗碎坊"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "other": "{count}座石匠營地"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "other": "{count}座石匠營地"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "other": "{count}座小型倉庫"
+  },
+  "plurals.relic.Ruined Storage": {
+    "other": "{count}座小型倉庫"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "other": "{count}間補給站"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "other": "{count}間補給站"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "other": "{count}間酒館"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "other": "{count}間酒館"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "other": "{count}間茶坊"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "other": "{count}間茶坊"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "other": "{count}間茶室"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "other": "{count}間茶室"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "other": "{count}座神殿"
+  },
+  "plurals.relic.Ruined Temple": {
+    "other": "{count}座神殿"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "other": "{count}座現場工程站"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "other": "{count}間煉金工坊"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "other": "{count}間煉金工坊"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "other": "{count}間修補坊"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "other": "{count}間修補坊"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "other": "{count}間工具坊"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "other": "{count}間工具坊"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "other": "{count}座貿易站"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "other": "{count}座設阱捕獸者營地"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "other": "{count}座設阱捕獸者營地"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "other": "{count}座設阱捕獸者營地"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "other": "{count}間編織坊"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "other": "{count}間編織坊"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "other": "{count}座伐木營地"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "other": "{count}座伐木營地"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "other": "{count}間工坊"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "other": "{count}間工坊"
+  },
+  "plurals.relic.Black Stag": {
+    "other": "{count}頭黑色寶藏雄鹿"
+  },
+  "plurals.relic.Gold Stag": {
+    "other": "{count}頭黃金寶藏雄鹿"
+  },
+  "plurals.relic.White Stag": {
+    "other": "{count}頭皇家寶藏雄鹿"
+  },
+  "plurals.relic.Gargoyle": {
+    "other": "{count}座石化石像鬼"
+  },
+  "plurals.relic.Giant Stormbird": {
+    "other": "{count}個巨大暴風鳥的巢穴"
+  },
+  "plurals.relic.Stormforge": {
+    "other": "{count}座小型雷鑄鍛爐"
+  },
+  "plurals.relic.Termite Burrow": {
+    "other": "{count}個石牙白蟻洞穴"
+  },
+  "plurals.relic.Toxic Slug": {
+    "other": "{count}隻伏擊魔"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "other": "{count}名流浪商人（隱士）"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "other": "{count}名流浪商人（先知）"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "other": "{count}名流浪商人（薩滿）"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "other": "{count}頭黑色寶藏雄鹿"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "other": "{count}頭幽靈雄鹿"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "other": "{count}頭黃金寶藏雄鹿"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "other": "{count}頭皇家寶藏雄鹿"
+  },
+  "plurals.relic.War Beast Cage": {
+    "other": "{count}個被摧毀的戰爭巨獸籠子"
+  },
+  "plurals.relic.Wildfire": {
+    "other": "{count}處野火"
+  },
+  "plurals.building.Mine": {
+    "other": "{count}座礦井"
+  },
+  "plurals.building.Plantation": {
+    "other": "{count}座農園"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "{count}座小農場"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "{count}座藥草園"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "{count}座間歇泉泵浦"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "{count}座小型倉庫"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "{count} 靴子"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "{count} 外衣"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "{count} 木桶"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "{count} 陶器"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "{count}個革製水袋"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "{count} 樹脂"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "{count} 皮革"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "{count} 水藻"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "{count} 植物纖維"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "{count}片鱗片"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "{count} 蘆葦"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "{count} 藥草"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "{count} 麵粉"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "{count} 穀物"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "{count} 淨化之火"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "{count} 野火精華"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "{count}塊煤"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "{count} 海洋精華"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "{count} 風暴季雨水"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "{count} 晴朗季雨水"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "{count} 細雨季雨水"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "{count} 燃油"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "{count} 黏土"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "{count}塊石頭"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "{count} 織物"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "{count}塊磚"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "{count}包建築材料"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "{count} 管線"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "{count} 木板"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "{count} 肥料"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "{count}份散餌"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "{count}包農作物"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "{count} 工具"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "{count}個零件"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "{count} 木材"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "{count}包奢侈品"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "{count} 銅條"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "{count} 銅礦石"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "{count}份鹽"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "{count}包物資"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "{count} 蘑菇"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "{count} 閃光露"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "{count} 燃料棒"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "{count}包貿易貨物"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "{count} 濃縮燃料"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "{count} 卷軸"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "{count} 卷軸"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "{count}份根莖"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "{count} 蔬菜"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "{count}條魚"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "{count} 肉品"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "{count}顆蛋"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "{count} 昆蟲"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "{count} 漿果"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "{count} 肉乾"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "{count}份粥"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "{count} 烤肉串"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "{count} 餅乾"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "{count} 麵糰"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "{count} 餡餅"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "{count} 醃製品"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "{count} 琥珀"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "{count} 晶化露"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "{count} 染料"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "{count} 麥酒"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "{count} 遠古石板"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "{count} 糧食儲備"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "{count} 機械"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "{count} 工藝品"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "{count}份茶"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "{count} 訓練裝備"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "{count}份酒"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "{count}份焚香"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "{count} 雷電災厄碎片"
+  }
+}

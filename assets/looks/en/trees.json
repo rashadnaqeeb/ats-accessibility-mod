@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"A shiny, blue-black sea monster, rooted to the ground in place of a tree.",
+			"Every one stands on a ring of thick, pointed roots, spread out in a star. What rises from the middle of the ring takes several forms.",
+			"Some are a pair of huge, long jaws, pointing straight up and wide open, with long, thin spines for teeth.",
+			"Some are tall, pointed cones with a jagged lower edge. On one side of the cone is either a slit full of teeth, or a fish's face with bulging eyes and a wide, wailing mouth.",
+			"Others are broad, hooded heads on thick necks, with a wide, fanged mouth in front and a cluster of shiny, bulging eyes behind.",
+			"A few are thick, scaly stalks that open at the top into a red flower, its petals edged with teeth."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"A tree with pale, ash white bark, most often under a pointed crown of large, overlapping leaves.",
+			"The leaves are dull yellow or dark olive green on top, and dark blue-green around the bottom of the crown.",
+			"Some crowns are so wide and low that they almost hide the trunk. Others sit high on a bare trunk with a few short white branches, and some have a second, smaller point beside the first.",
+			"A few of these trees have no crown at all, and are only broken stumps, hollow and splintered at the top.",
+			"Jagged cracks that glow red and orange run down the stumps and some of the trunks.",
+			"Ragged, leathery green plants grow around the roots."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"A strange tree, half bare gray wood and half blue rock, most often with a big boulder on top in place of leaves.",
+			"The boulder is bright blue and lumpy, with one or more sharp peaks and yellow-green moss in the cracks.",
+			"Some of these trees have a thick, twisted trunk under the boulder, with long roots hanging down around it.",
+			"Others have no trunk at all, and the boulder is held up in the air by several thin, crooked roots.",
+			"In a few, the boulder sits on the ground, and bare gray branches grow straight up out of it.",
+			"Smooth blue stones are piled around the bottom."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"A thorny tree with blue-green bark, and broad leaves arranged in the shape of large flowers.",
+			"Most have a thick, twisted trunk that bends along the ground and then turns upward, with big thorns all over it.",
+			"The leaves are broad and pointed, and grow in layered circles at the ends of the branches. They are either bright red with violet tips, or grayish lilac with pale yellow edges.",
+			"Others have a straight, stiff trunk with jagged rings all the way up, and a single large ball of overlapping, gray-purple leaves on top.",
+			"Around the bottom are bare, knotted roots, often with thin stalks of rust-colored leaves, or ferns in red or bright blue."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"A huge pink coral on top of a thick green trunk, shaped like a cupped hand with the fingers pointing up.",
+			"The coral is a ragged bowl, open at the top, with tall, blunt points rising from its rim, longest on one side.",
+			"It is dark pink and red, turning violet underneath, and the inside is streaked with pale lilac.",
+			"A smaller bowl of the same coral sticks out from one side.",
+			"The trunk is short and smooth, wide at the bottom, and dark sea green, turning purple where it meets the coral.",
+			"Upright stalks of dark green seaweed with ruffled leaves stand around it."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"A dead-looking, blue-gray tree with no leaves, only bare wood and sharp points.",
+			"Some have a single thin trunk that narrows to a point at the top, with two or three short, thorny branches and a patch of golden yellow on the bark low down.",
+			"Others have a thick, deeply grooved trunk that leans to one side and splits into a few short, hooked branches.",
+			"Spiky ferns grow around the bottom, dark violet with bright blue tips, among a tangle of pale, knotted roots."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"A sea plant as big as a tree, growing from a wide ring of long, dark blue leaves that lie on the ground.",
+			"Kelpwood comes in two quite different kinds.",
+			"Some plants are tall clumps of kelp, with long, wavy green leaves around a central stem. The leaves may be loose and narrow, short and spiky with a few golden yellow ones, or thick and drooping.",
+			"Others are pitcher plants, shaped like a fat jug.",
+			"The jug is open at the top, with a thick, ribbed lip of brown or bright red and turquoise liquid inside, and a single leaf arches over the opening.",
+			"Its skin is bright green, or orange-brown with blue-gray spots."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"A deep green forest tree, most often a tall, sharply pointed fir.",
+			"The branches of the firs hang down in ragged layers, lighter green at the top and darker below.",
+			"Some firs are straight and full, with branches that reach almost to the ground. Others have only a small, pointed crown on a long, bare trunk, which may lean or curve from side to side, with short, sharp, broken branches.",
+			"Their bark is dark brown, turning orange at the roots and knots.",
+			"A few of the trees are not firs, but massive old trees with a wide, domed crown of leaves and a thick, gray, deeply folded trunk.",
+			"Broad-leaved green plants and small, bare saplings grow around the bottom."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Most often a blue mushroom the size of a tree, spotted with dark holes.",
+			"Nearly all stand in a ring of flat, rounded, blue-green lobes that lie on the ground and have the same dark spots.",
+			"Some have a drooping cap with a ragged edge, on a thick gray stalk with a ruffled collar around it. On many of these a giant blue-gray bug with veined orange wings lies on top of the cap.",
+			"Some have a very broad, flat cap on a thin stalk.",
+			"Others open upward into a wide, ribbed bowl, with small, bright blue mushrooms growing out of it on long, curved stems.",
+			"And some are not mushrooms at all, but huge pale blue snail shells, with tall, thin spikes rising from the top."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"A giant seashell growing on top of a short, thick tree trunk.",
+			"The trunk is sea green and grooved, and widens at the bottom. Dark green seaweed often hangs around the top of it.",
+			"The shell is made of two rounded halves, open at one edge. It is far wider than the trunk, and dark purple inside.",
+			"Some shells are striped in curved bands of green, blue and dusty pink, and others are pale green with a spiral on each half.",
+			"Some are open only a little. The others are open wider, with smooth lilac coral growing out of them, branched like antlers.",
+			"Often a smaller shell, sometimes bright blue, grows on the trunk or on the back of the big one."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"A pale, fleshy monster, rooted to the ground in place of a tree by a ring of thick, pointed, dark blue roots.",
+			"Its skin is bluish white, and it comes in two kinds.",
+			"One is a pair of giant jaws like a crocodile's, pointing straight up and wide open, with a wrinkled, swollen throat below. The inside is dark red and lined with black hooks, and long, dark thorns stick out from between the jaws.",
+			"The other is a thick stalk covered in white scales, each outlined in black. At the top it opens into a large flower with dark red, white-edged petals that end in long threads, around a black hole full of thin, spiky twigs."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"A tree-sized plant with huge round leaves on tall, bent stalks.",
+			"Each stalk is dark blue and smooth, and bends over at the top, so the leaf slopes down to one side.",
+			"The leaves have wavy edges and dark veins. Some are bright green, and others are patterned in violet, blue-green and green.",
+			"One kind has a single stalk with a single purple and green leaf, and upright stalks of dark green seaweed around the bottom.",
+			"The other kind is a bunch of stalks, with leaves at every height and a few small orange ones near the bottom."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"A thick clump of bamboo, with its upper half hidden under long, hanging green leaves.",
+			"Several thick, ringed canes stand close together in the middle, green, blue-gray or yellowish.",
+			"The leaves are narrow and hang down in many overlapping layers. They come to a point at the top and spread wider lower down, so the whole plant is cone-shaped.",
+			"Some are bright green at the top and others dark green, and many turn dark blue toward the lower edge.",
+			"Shorter, pointed shoots with a few loose leaves stand around the outside, and wide fans of light green leaves cover the ground underneath."
+		]
+	}
+}

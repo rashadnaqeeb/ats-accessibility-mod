@@ -1,0 +1,30 @@
+Third-party software in ATS Accessibility
+
+ATS Accessibility itself is under the MIT license (LICENSE.txt). The release also contains the software below. Each part keeps its own license. The license texts are in this folder.
+
+BepInEx 5 (BepInEx/core). https://github.com/BepInEx/BepInEx
+LGPL-2.1: LICENSE-BepInEx.txt. Unmodified; the source is at that address.
+
+Unity Doorstop (winhttp.dll). https://github.com/NeighTools/UnityDoorstop
+LGPL-2.1, the same text: LICENSE-BepInEx.txt. Unmodified; the source is at that address.
+
+Harmony and HarmonyX (0Harmony.dll, 0Harmony20.dll, HarmonyXInterop.dll). https://github.com/BepInEx/HarmonyX
+MIT: LICENSE-Harmony.txt and LICENSE-HarmonyX.txt.
+
+MonoMod (MonoMod.RuntimeDetour.dll, MonoMod.Utils.dll). https://github.com/MonoMod/MonoMod
+MIT: LICENSE-MonoMod.txt.
+
+Mono.Cecil (the Mono.Cecil files). https://github.com/jbevain/cecil
+MIT: LICENSE-Mono.Cecil.txt.
+
+Prism 0.18.4 (prism.dll). https://github.com/ethindp/prism
+MPL-2.0: prism/prism/mpl-2.0.txt. Unmodified; the source is at that address. prism/NOTICE lists the software inside Prism, and the other folders under prism hold its licenses.
+
+Loadstar (loadstar.dll). https://github.com/bradjrenshaw/loadstar
+MIT: LICENSE-Loadstar.txt. It contains:
+- miniaudio, public domain or MIT No Attribution: LICENSE-miniaudio.txt.
+- libloading, ISC: LICENSE-libloading.txt.
+- windows-rs, rtrb and the Rust standard library, used under Apache-2.0: prism/simdutf/apache-2.0.txt.
+
+WrathAccess, also known as Darkvision (parts of the mod's own code: menus, settings, input, speech).
+zlib: LICENSE-WrathAccess.txt. The parts were changed for this game.

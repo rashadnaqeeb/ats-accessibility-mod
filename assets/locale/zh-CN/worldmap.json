@@ -1,0 +1,71 @@
+{
+  "worldmap.fact": "{label}：{value}",
+  "worldmap.bind.readout.embark": "能否出发，以及最近建立的城镇的方向",
+  "worldmap.bind.readout.cycle": "循环信息",
+  "worldmap.bind.readout.cycleAnywhere": "循环信息，世界地图任何菜单",
+  "worldmap.bind.readout.seals": "封印信息",
+  "worldmap.bind.readout.sealsAnywhere": "封印信息，世界地图任何菜单",
+  "worldmap.bind.readout.currenciesAnywhere": "城堡资源，世界地图任何菜单",
+  "worldmap.bind.readout.level": "当前等级",
+  "worldmap.bind.readout.levelAnywhere": "当前等级，世界地图任何菜单",
+  "worldmap.bind.cycle.end": "结束循环",
+  "worldmap.bind.tutorials.open": "教程列表",
+  "worldmap.waiting.name": "待处理",
+  "worldmap.cycle.name": "循环",
+  "worldmap.cycle.year": "第 {year} 年",
+  "worldmap.cycle.years_left": {
+    "other": "循环剩余 {count} 年"
+  },
+  "worldmap.cycle.storm": "疫腐风暴逼近",
+  "worldmap.cycle.games": "已玩 {played} 局，胜 {won} 局",
+  "worldmap.cycle.city_won": "{name}，胜利",
+  "worldmap.cycle.city_lost": "{name}，失败",
+  "worldmap.cycle.end": "结束循环",
+  "worldmap.goals.name": "追踪中的功绩",
+  "worldmap.effects.name": "循环效果",
+  "worldmap.effects.stacks": {
+    "other": "{count} 层"
+  },
+  "worldmap.seals.name": "封印",
+  "worldmap.seals.none": "尚未重铸封印",
+  "worldmap.seals.highest": "最高重铸封印：{name}",
+  "worldmap.currencies.none": "无城堡资源",
+  "worldmap.level.summary": "等级 {level}，距下一级还需 {left} 经验值",
+  "worldmap.tutorials.list": "显示教程",
+  "worldmap.tutorials.completed": "已完成",
+  "worldmap.windows.name": "游戏界面",
+  "worldmap.embark.unexplored": "未探索",
+  "worldmap.embark.can": "可出发",
+  "worldmap.embark.out_of_reach": "超出范围",
+  "worldmap.embark.range": "范围：{count}",
+  "worldmap.embark.at": "位于 {name}",
+  "worldmap.embark.way": "{name}：{way}",
+  "worldmap.embark.mysteries": "{drizzle} {positive} 项正面，{storm} {negative} 项负面",
+  "worldmap.embark.uses_reserve": "使用储备点数",
+  "worldmap.embark.too_dear": "点数不足",
+  "worldmap.embark.deed": "功绩：{name}",
+  "worldmap.embark.caravan": "商队 {number}",
+  "worldmap.embark.caravan_locked": "未解锁的商队",
+  "worldmap.embark.unknown_species": "{count} 个未知物种",
+  "worldmap.embark.bonus_limit": {
+    "other": "最多 {count} 项奖励"
+  },
+  "worldmap.embark.cost": {
+    "other": "{count} 点"
+  },
+  "worldmap.embark.bonus_picked": "开。{points}",
+  "worldmap.embark.bonus_removed": "关。{points}",
+  "worldmap.embark.town_name": "定居点名称",
+  "worldmap.embark.random_name": "随机名称",
+  "worldmap.embark.no_caravan": "请先选择商队",
+  "worldmap.embark.over_budget": {
+    "other": "超支 {count} 点"
+  },
+  "worldmap.cycleend.ending": "循环结束中",
+  "worldmap.cycleend.ending.text": "疫腐风暴席卷世界",
+  "worldmap.cycleend.new": "新循环。{cycle}",
+  "worldmap.cycleend.exp": "经验值：{exp}，升级需 {target}",
+  "worldmap.resupply.owed": "待选奖励：{count}",
+  "worldmap.resupply.picked_more": "已选择：{name}。还可选 {count} 项",
+  "worldmap.modifierpick.kind": "类型"
+}

@@ -1,0 +1,674 @@
+{
+ "buildings/Reinforced Road": {
+  "text": [
+   "A small round patch of paving, set flat in the ground.",
+   "One round, blue-green stone lies in the middle, with two rings of curved, close-fitting slabs around it and a few rougher, grayer pieces along the outside.",
+   "Streaks of bright orange copper run across the slabs and along their edges."
+  ]
+ },
+ "buildings/Seal High Diff": {
+  "text": [
+   "A huge round pit with a giant red eye inside it, looking up.",
+   "A wall of stone pillars and curved gray claws surrounds the pit, and four tall hooded statues stand outside the wall.",
+   "The eye fills the pit from side to side, dark red and wet, with a glowing orange iris and a black pupil that is round at both ends and narrow in the middle.",
+   "Two bronze hoops line the rim of the pit, with short, wavy spikes that point in over the eye.",
+   "On the rim lie the broken pieces of a round lid, black with gold zigzags and red gems, with bright turquoise along the broken edges.",
+   "The pillars around them are six-sided, blue-gray and of uneven height, and the claws rise between them, taller than the pillars.",
+   "The statues all face the pit, in long robes that are dark at the bottom and pale gold at the shoulders.",
+   "Their hoods are black and empty inside.",
+   "Behind each head is a large golden hoop, open at the top, with long golden feathers around its outer edge."
+  ]
+ },
+ "buildings/Bats Shrine": {
+  "text": [
+   "A small, narrow castle of dark blue-gray stone, with a square ground floor and two square towers on top, one much taller than the other.",
+   "The tall tower stands at the back corner, and the short one at the front corner, diagonally across from it.",
+   "Each tower has a steep, pointed roof of blue scales, with a long copper spike at the tip and another at every corner.",
+   "The tall tower has a long, pointed window of dark red glass in each of its two outer walls, and the short one has smaller, bright red windows, all framed in copper.",
+   "On either side of the short tower, a small blue roof slopes down to a copper spire covered in thorns.",
+   "Below these roofs, the two front walls of the ground floor are open, each with a row of low stone arches.",
+   "Under the short tower, a stone gargoyle with horns and bat wings leans out from the corner.",
+   "Narrow red banners hang beneath the gargoyle and under the two thorny spires."
+  ]
+ },
+ "buildings/Flame Altar": {
+  "text": [
+   "A round, open temple of pale, greenish stone, with a large fire burning in the middle.",
+   "Its base is a set of wide circular steps, with a ring of thick, plain columns standing on it.",
+   "A heavy stone ring, stepped in the same way, rests on top of the columns.",
+   "The columns are gray-green, streaked with purple.",
+   "In the middle of the floor between them is a shallow round pit with golden sides and a dark bottom, patterned with curved copper lines.",
+   "A round stone basin sits in the pit, and tall yellow and orange flames rise out of it, with sparks and a little black smoke.",
+   "There is no roof over the fire, only a wide round opening in the stone ring, lined with dull gold and with a low stone railing around its edge.",
+   "Orange light from the fire shines out between the columns."
+  ]
+ },
+ "buildings/Sealed Biome Shrine": {
+  "text": [
+   "A thick, round tower with a wide blue roof around it near the top, and a large fire burning above the roof inside a ring of wooden beams.",
+   "The beams curve up and outward and cross one another, with gaps between them.",
+   "Orange and yellow flames rise high above their tips, from a floor of pale green stone.",
+   "The roof slopes down and outward on all sides, covered in mossy blue slates, with curved planks running down it that turn up at the ends.",
+   "Under the roof is a band of brown boards and brackets, with a broad wooden ledge below it.",
+   "From the ledge down, the walls are white stone, framed by dark timber posts, hoops and slanting braces, on a thick gray stone base.",
+   "At the front, stone steps with smooth, curved sides lead up to a low red door with a thick arched beam over it.",
+   "On the other sides, just above the base, are small pointed windows with bright orange light shining out of them."
+  ]
+ },
+ "buildings/Main Storage (not-buildable)": {
+  "text": [
+   "A large, long wooden warehouse with a rounded roof, raised off the ground on short, thick posts.",
+   "The roof is made of planks, red along the top and gray-white lower down, with iron straps across them.",
+   "A small room with its own rounded red roof sits on top, in the middle.",
+   "At the front, a wide ramp leads up to an open deck.",
+   "On each side of the ramp is a porch with a small rounded roof and a low railing.",
+   "A striped awning of cream, yellow and green cloth hangs over the deck, between the two porches.",
+   "Crates, barrels, sacks, green clay pots and blocks of gray stone are stacked on the deck and in the porches.",
+   "The end walls are yellow boards, each with a dark spoked wheel mounted on it, and the back wall is yellow boards with green panels along the bottom."
+  ]
+ },
+ "buildings/Storage (buildable)": {
+  "text": [
+   "A small, open-sided wooden shed with a large rounded roof, raised off the ground on four short, thick posts.",
+   "The roof makes up about half the height of the shed.",
+   "It is made of planks, bright red along the top, then gray-white, then dark brown at the bottom, with black iron straps across them.",
+   "Thick, pale beams follow the curve of the roof at both ends, and the space under the curve is filled in with yellow boards.",
+   "Below the roof there are no walls, only a post at each corner and a few rails around the plank floor.",
+   "Barrels, crates, tall green pots, sacks, a heap of gray rock, square blue-gray stones and an open box of rocks stand on the floor.",
+   "At the front, a short plank ramp leads down to the ground."
+  ]
+ },
+ "buildings/Trading Post": {
+  "text": [
+   "A small roadside market, with a painted wagon and a wooden stall side by side.",
+   "The wagon is a round-topped cabin on four big spoked wheels, with three steps up to an arched wooden door at the front end.",
+   "Its roof is red, and its dark blue sides are painted with looping white ribbons.",
+   "A green cloth with a turquoise middle lies across the top of the wagon and hangs down on both sides.",
+   "The stall is a small hut of yellow boards with a rounded roof, green along the top and gray-white lower down.",
+   "The side facing the wagon is open above a counter, with sacks and a crate on it.",
+   "A thick post sticks up through the roof of the stall, with a wooden arm that holds a shield-shaped sign out over the counter.",
+   "A low rail fence runs out from both ends of the stall, with barrels, crates and green pots along it.",
+   "At the front end of the fence is a crooked signpost, with a pointed metal arrow at the top and a lantern glowing orange below it."
+  ]
+ },
+ "buildings/Alchemist Hut": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A low, rectangular white building with a purple roof, and a very thick blue pipe that runs from the top of the roof down to a metal tank on the right.",
+   "The roof slopes up gently from all four sides to a small flat top, with a shiny brass dome on it.",
+   {
+    "working=yes": "White steam shoots out beside the base of the dome."
+   },
+   "The pipe comes out next to the dome, runs sideways past a red valve wheel, and bends straight down into the tank.",
+   "The tank is a round barrel of dull blue metal lying on its side, decorated with brass frog faces that have bright blue eyes and wide mouths.",
+   {
+    "working=yes": "White steam shoots from a bent pipe at the front end of the tank."
+   },
+   "Dark blue tubes joined with brass run all around the edge of the roof.",
+   "The walls have a pale teal pattern along the top, and brass ribs at the corners that curve outward at the bottom.",
+   "The front door is a narrow pointed arch, with two glass cylinders of bright blue water on the wall beside it.",
+   "At the back are two narrow, dark windows framed in brass."
+  ]
+ },
+ "buildings/Apothecary": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A white building with rounded ends and a purple roof, and a very thick blue pipe that comes out of the top and bends down to the ground at the front.",
+   "The roof rises in soft, rounded layers, each smaller than the one below, to a small flat top.",
+   "Around the bottom of the roof is a wide rim of brass and pale turquoise, with pieces of dark blue tube lying in it.",
+   "On the flat top, a brass dome sits on a round blue base.",
+   {
+    "working=yes": "Gray smoke rises from the top of the dome."
+   },
+   "The pipe comes out beside the dome and curves over the rim, with a red valve wheel on the part that runs down past the wall.",
+   "Brass ribs stand against the white walls and curve outward at the bottom.",
+   "The doorway at the front is a narrow pointed arch, with deep purple cloth draped above it and a wooden sign beside it.",
+   "Around the doorway stand a barrel of glowing blue water, round blue jars, and a crate with a basket of pale mushrooms on top.",
+   "On the back wall, two brass-capped blue cylinders lie one above the other, with a round blue gem below them.",
+   {
+    "working=yes": "A jet of white steam shoots out beside the gem on the back wall."
+   }
+  ]
+ },
+ "buildings/Artisan": {
+  "states": {
+   "storm": [
+    "no",
+    "yes"
+   ],
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A workshop with white walls and a rounded roof made mostly of stained glass.",
+   "The glass curves down at the back and both ends, in bulging panes patterned in blue, violet and lime green, held in a grid of brass.",
+   "At the front, the roof ends in a flat white wall with a small panel of blue glass in the middle.",
+   "The very top is flat and dark, and on it stand a brass dome and a taller glass cylinder full of bright blue water, with a pointed brass cap.",
+   {
+    "working=yes": "Gray smoke rises from the dome, and white steam puffs out at the base of the glass cylinder."
+   },
+   "Blue tubes run around the lower edge of the roof, and brass ribs along the walls curve outward at the bottom.",
+   {
+    "storm=no": "Over the pointed front doorway, a purple awning is folded up on its jointed brass arms, with stacked crates and a barrel of glowing blue water below it.",
+    "storm=yes": "Over the pointed front doorway, a purple awning stretches far out on jointed brass arms, covering some stacked crates and a barrel of water."
+   },
+   "At the right end of the front wall, a pipe comes down from the roof into a thick, upright blue boiler with a round blue gem on it.",
+   {
+    "working=yes": "White steam shoots out beside the boiler."
+   }
+  ]
+ },
+ "buildings/Bakery": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A white stone cottage in three parts: a plank terrace on the left, a flat-topped room in the middle, and a taller part with a steep blue roof on the right.",
+   "On the terrace stands a domed bread oven of blue-gray brick, with red-hot embers in its opening and a short stone chimney capped in orange clay.",
+   "Beside the oven, a red door leads into the middle room.",
+   "A short flight of stone steps leads up to the front of the terrace, and a shield-shaped wooden sign hangs next to them on a long bracket.",
+   "The flat top of the middle room is piled with sacks, crates and split logs, and a thick blue metal chimney stands among them.",
+   {
+    "working=yes": "Gray smoke rises from the metal chimney and from the chimney of the oven."
+   },
+   "The steep roof is covered in mossy slates and curves outward at the bottom, with thick curved beams along both edges.",
+   {
+    "working=no": "The white stone walls have pointed windows with amber glass and dark, branching bars.",
+    "working=yes": "Orange light shines out of the pointed windows in the white stone walls."
+   },
+   "The whole cottage stands on low arches of dark stone."
+  ]
+ },
+ "buildings/Beanery": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small wooden house with a rounded green roof, and an open deck on the right with two big cauldrons on it.",
+   "A wide strip of pale green stone runs along the top of the roof, carved with fine circles and diamonds.",
+   "Below it, the roof is covered in bright green, leaf-shaped shingles, and a fringe of the same shingles hangs out over the walls.",
+   "In the middle of the front slope, there is a web of twisted brown roots with shining blue ovals set in it.",
+   "At the left end, a blue metal chimney with a pointed cap rises from the back of the roof.",
+   {
+    "working=yes": "Gray smoke rises from the chimney."
+   },
+   "The walls are gray-blue wood between crooked tree trunks, and the front trunks have blue glass balls on them.",
+   {
+    "working=no": "The small, pointed windows have patterned blue glass with a little orange in it.",
+    "working=yes": "Bright turquoise light shines out of the small, pointed windows."
+   },
+   "The front door is a small pointed arch with pale bars, in a little porch of its own.",
+   "The cauldrons on the deck are dark metal with lids, and their lower halves glow dull red.",
+   "House and deck share a stone base carved with interlaced vines."
+  ]
+ },
+ "buildings/Brewery": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small white stone house with a steep blue roof, and a huge cauldron standing on the left, with its rim nearly level with the tops of the walls.",
+   "The cauldron is dark metal, glowing dull red at the bottom, and full of bright blue, bubbling liquid.",
+   {
+    "working=yes": "Thin steam rises from the liquid in the cauldron."
+   },
+   "Under the cauldron is a round iron furnace, with red light showing through its grates and a blue pipe running from the back of it into the ground.",
+   {
+    "working=yes": "White steam shoots from the pipe behind the furnace."
+   },
+   "A thicker blue pipe comes out of the back of the roof and bends over to the back of the cauldron, with a red valve wheel near its end.",
+   "The roof is covered in mossy slates and curves outward at the bottom, with thick curved beams along both edges.",
+   "Above the top of the roof lies a huge hollowed-out log, low at the cauldron end and curving up at the other, where a wooden post holds it up.",
+   "At the front, stone steps with smooth, curved sides lead up to a red door, and three barrels and a green pot stand on the left of them.",
+   {
+    "working=no": "In the back and right walls are pointed windows with amber glass.",
+    "working=yes": "Orange light shines out of the pointed windows in the back and right walls."
+   }
+  ]
+ },
+ "buildings/Brick Oven": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A low, rectangular stone cottage with a flat plank roof, and a short tower joined to the back of it, with a big domed brick oven on top.",
+   "The oven is built of blue-gray bricks, and a tall stone chimney with a thick cap of orange clay rises from the top of the dome.",
+   {
+    "working=yes": "Thin gray smoke rises from the clay cap."
+   },
+   "The tower under the oven is white stone and timber, with many flat sides and a red valve wheel on the back.",
+   "A thick blue pipe comes out of the front of the oven, lies across the roof of the cottage and bends down through the planks, with another red valve wheel on top of it.",
+   "The cottage has white stone walls and thick timber posts.",
+   "At the front is a red door, under a small cloth awning of cream, yellow and green.",
+   {
+    "working=no": "The front and the back each have a tall, pointed window with amber glass and curved dark bars.",
+    "working=yes": "Orange light shines out of a tall, pointed window at the front and another at the back."
+   }
+  ]
+ },
+ "buildings/Brickyard": {
+  "text": [
+   "A square stone courtyard with a low stone railing around it, a gateway at the front, and a small hut with a steep roof in the back right corner.",
+   "The gateway is two pillars, painted blue at the bottom, holding up a long stone trough full of bright blue water.",
+   "The hut has dark stone walls and an open archway facing the gate.",
+   "Above the archway, a frog's head carved in pale green stone looks out from the front of the roof, with heavy eyelids and its wide mouth open.",
+   "Behind the frog, the roof is covered in deep blue shingles with yellow-green moss growing over them, and a narrow channel of blue water runs along the very top.",
+   "An awning of orange and sky-blue cloth, patterned with swirls, stretches out over the yard from the left side of the hut.",
+   "On the greenish paving stones of the yard are a huge block of gray stone with a pickaxe lying on top, and some dark, smooth lumps on wooden boards."
+  ]
+ },
+ "buildings/Butcher": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "An L-shaped timber hall with steep red roofs, decorated with carved serpent heads and tusks.",
+   "One wing runs from front to back on the right, and the other goes off to the left of it.",
+   "Both roofs are covered in pointed scales of red and ashy gray, with yellow-green showing between them.",
+   "At each end of the right wing's roof, carved boards cross at the peak and end in two serpent heads with open jaws.",
+   "Along the top of the left wing's roof stand two wooden beams that curve up at their outer ends.",
+   "Long, pale tusks stick out from under the roof along the right side and the back.",
+   "The corner posts are carved all over and lined with small white spikes, and the walls between them are brown boards and patches of white plaster.",
+   "A wide plank ramp leads up into the open front end of the right wing, under a black, curved arch.",
+   "The left wing has a low red door, with a wooden sign hanging near it.",
+   {
+    "working=no": "A thick blue metal chimney rises at the back.",
+    "working=yes": "A thick blue metal chimney rises at the back, with thin gray smoke coming out of it."
+   }
+  ]
+ },
+ "buildings/Cannery": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A long, low stone building with a blue roof, and a tower at the left end with a giant carved frog's head on it, above a small rooftop pool.",
+   "The frog is pale stone, set under a round arch at the top of the tower, with heavy, half-shut eyes and its broad mouth open.",
+   "Two huge curved stone horns rise from the arch, one to each side.",
+   "Below the head, dark green moss hangs down to the pool, which is clear and bright blue, with a low stone railing around it.",
+   "The long roof beside the tower is covered in rounded, bright blue shingles, with yellow-green moss along the lower edges.",
+   "A band of square, deep blue tiles runs around the whole building under the roof and the pool.",
+   "Below the band, the front is open between square stone pillars, with orange curtains hanging inside.",
+   "Barrels, crates, flasks and big stone urns stand on the pale paved floor.",
+   {
+    "working=no": "At the right end, a stone basin of deep blue water stands beneath a dry spout.",
+    "working=yes": "At the right end, a sheet of blue water falls from a spout into a stone basin."
+   },
+   {
+    "working=no": "At the back, a blue pipe with a red valve wheel bends down out of an arched niche.",
+    "working=yes": "At the back, a blue pipe with a red valve wheel bends down out of an arched niche, with a faint cloud of steam beside it."
+   }
+  ]
+ },
+ "buildings/Carpenter": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A log house with a tall, rounded roof, and a second, lower roof that slopes out from its right side over a plank deck.",
+   "The house stands on four whole tree trunks, one at each corner, with short, pointed stubs of branches and roots spread out over the ground.",
+   "Huge orange-brown logs lie across the tops of the trunks, with their pale ends cut to points.",
+   "The main roof sits on these logs, covered in layers of rough wooden shingles, rusty orange on top and pale below, with curved straps of dark metal over them.",
+   {
+    "working=no": "At the very top is a square hole, where a big wheel with blue metal paddles and sharp wooden spikes sticks out, motionless.",
+    "working=yes": "At the very top is a square hole, where a big wheel with blue metal paddles and sharp wooden spikes sticks out, turning steadily, with pale blue water running over it."
+   },
+   "At the front, between two of the trunks, is a small, round green door in a thick wooden ring.",
+   "The side roof is a smooth, hollow curve of tan shingles, and a thick blue pipe with a red valve wheel comes up out of it and goes back in.",
+   {
+    "working=yes": "White steam puffs from the pipe next to the valve wheel."
+   },
+   {
+    "working=no": "Under the side roof, blue metal wheels with wooden slats lie flat above the deck, motionless.",
+    "working=yes": "Under the side roof, blue metal wheels with wooden slats lie flat above the deck, spinning."
+   },
+   "Dark, mossy boulders and ferns are heaped at the far end of the deck."
+  ]
+ },
+ "buildings/Cellar": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small, low wooden house under one rounded roof that curves all the way down to the ground at the front and back.",
+   "The roof is made of thick, rough-edged slabs of wood, orange-brown in the middle and pale toward the ends.",
+   "Two broad bands of gray-green metal run over the middle of it.",
+   "In the middle of the front, a small porch sticks out through the roof, framed by an arch of rough, cream-colored blocks.",
+   "Inside the porch is a round door of green planks, with moss along the bottom and a thick ring of brown wood around it.",
+   "The left and right ends of the house are flat walls of yellow boards, each with a small, round, barred window.",
+   "Near the right end of the roof stands a thick blue metal chimney with a dark, pointed cap.",
+   {
+    "working=yes": "Pale gray smoke drifts out from under the chimney's cap."
+   },
+   "Across the back, a thick blue pipe comes out of the roof and goes straight back in, with a red valve wheel in the middle.",
+   {
+    "working=yes": "A jet of white steam shoots out at one end of the pipe."
+   }
+  ]
+ },
+ "buildings/Clay Pit Workshop": {
+  "text": [
+   "A small stone hut with a tall, steep blue roof, and on its left an open pit of wet, red-brown clay with a low stone railing around it.",
+   "Hut and railing stand on short pillars, with the same red clay underneath.",
+   "The roof is taller than the room below it, and at each end two thick stone beams lean together to form a point.",
+   "Its shingles are bright blue at the top, with more and more yellow-green moss over them toward the bottom, and a narrow strip of blue water runs along the peak.",
+   "The room has gray stone walls, with wide archways at the front and back.",
+   "On its pale green stone floor are barrels full of blue water, big green pots and stacked crates.",
+   "A stone walkway with square-capped posts runs along the front of the hut and the pit.",
+   "Over the pit, a strip of cream, yellow and green cloth hangs between bent wooden rods that stick out from the side of the hut."
+  ]
+ },
+ "buildings/Clothier": {
+  "states": {
+   "storm": [
+    "no",
+    "yes"
+   ],
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small house in purple, white and gold, with a steep roof, a rounded front, and bright cloth hanging outside on the left.",
+   "The roof is purple, and along its top lies a thick brass cylinder, crossed by a shorter one, with blue gems set in the ends.",
+   "The middle of the front wall curves outward in a half circle, with a narrow pointed doorway in it and a dome of blue, violet and lime green stained glass on top.",
+   "The walls are white with a band of pale teal, and dark blue tubes run around them just under the roof.",
+   {
+    "storm=no": "At the left side, a purple awning is folded up close to the wall on curved brass arms, above a stack of sacks, crates and a barrel, with a roll of violet cloth on top.",
+    "storm=yes": "At the left side, a purple awning reaches far out on jointed brass arms, above a stack of sacks, crates and a barrel, with a roll of violet cloth on top."
+   },
+   "Around the stack, lengths of purple and blue cloth hang from ropes tied between wooden posts.",
+   "At the back are two narrow, dark windows, and a tall blue metal chimney with a pointed cap rises from the back of the roof.",
+   {
+    "working=yes": "Pale gray smoke rises from the chimney."
+   }
+  ]
+ },
+ "buildings/Cobbler": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A wooden cottage with a rounded green roof and a frame of twisted branches, with a long main wing and a shorter wing that sticks out at the front.",
+   "A broad strip of pale green stone, carved with circles and diamonds, runs along the top of each wing's roof, and bright green, leaf-shaped shingles cover the sides.",
+   "On top, where the two wings meet, sits a large, pointed, teardrop-shaped blue crystal.",
+   "Knotted branches run along every edge of the roofs and curl up at the corners, and the two tallest, at either end of the main wing, hold shining blue balls.",
+   "A thin blue metal chimney with a black, pointed cap rises from the back of the roof.",
+   {
+    "working=yes": "Pale gray smoke drifts out from under the chimney's cap."
+   },
+   "The walls are pale gray-green wood between twisted trunks, on a stone base carved with winding vines.",
+   {
+    "working=no": "The sides and back have pointed windows of patterned blue glass.",
+    "working=yes": "Bright turquoise light shines out of pointed windows along the sides and back."
+   },
+   "The front door is a small pointed arch with pale bars, in the end of the shorter wing, with a long green pennant on each side.",
+   "In the corner between the wings is a small plank deck with a bright green cloth stretched over it, where orange cloth hangs above sacks, crates and jars."
+  ]
+ },
+ "buildings/Cookhouse": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A long, low house of white stone and timber, the left half under a steep blue roof and the right half flat on top.",
+   "The steep roof is covered in mossy slates and curves outward at the bottom, with thick curved beams along both edges.",
+   "At its left end stands a tall blue metal chimney with a dark, pointed cap.",
+   "The flat half is topped with planks and has a raised wooden edge, with sacks and crates piled around a second, wide-topped chimney.",
+   {
+    "working=yes": "Gray smoke rises from both chimneys."
+   },
+   "At the front, under the steep roof, stone steps with smooth, curved sides lead up to a red door.",
+   "To the left of the steps are a barrel of bright blue water and a blue pot full of dry, straw-colored stalks, under a hanging wooden sign.",
+   {
+    "working=no": "The pointed windows in the walls have amber glass and dark, branching bars.",
+    "working=yes": "Orange light shines out of the pointed windows in the walls."
+   },
+   "Against the right end wall, a small roof of bright green boards covers more barrels, jars and sacks, behind a simple rail fence.",
+   "The whole house stands on low arches of dark stone."
+  ]
+ },
+ "buildings/Cooperage": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A white workshop with a steep purple roof down the middle and a lower, curved band of stained glass along each side of it.",
+   "Along the very top lies a long brass cylinder, with a round blue gem at each end.",
+   "The purple slopes drop steeply from the cylinder, and below them the two bands of glass bulge outward, in blue, violet and lime green.",
+   "Blue tubes run all around the lower edge of the roof.",
+   "The white plaster on the walls has worn away to the bricks in places, and the corners have pillars of purple and gold.",
+   "The front door is a narrow pointed arch, and narrow, dark windows framed in brass are set in the back and left walls.",
+   "On the left side, a tall blue metal chimney with a pointed cap rises from the edge of the roof.",
+   {
+    "working=yes": "Pale gray smoke drifts out from under the chimney's cap."
+   },
+   {
+    "working=no": "Against the right wall is a group of big blue metal wheels with wooden teeth, some upright and one lying flat, all motionless, next to a bent blue pipe.",
+    "working=yes": "Against the right wall is a group of big blue metal wheels with wooden teeth, some upright and one lying flat, all turning, next to a bent blue pipe."
+   }
+  ]
+ },
+ "buildings/Crude Workstation": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A low, roughly built wooden shed with a flat plank roof and an open front.",
+   "Two thick, dark beams, slightly curved, run along the front and back edges of the roof.",
+   {
+    "working=no": "At the right end of the roof is a gap, where the top half of a big wooden wheel with broad slats sticks out, motionless.",
+    "working=yes": "At the right end of the roof is a gap, where the top half of a big wooden wheel with broad slats sticks out, turning steadily, with pale blue water splashing over it."
+   },
+   "The walls are yellow boards with green panels near the ground, and thick corner posts stand on blocks of gray stone.",
+   "Over the open front hangs a cloth awning of cream and yellow, with a bright green stripe down the middle.",
+   "In front of the awning stands a thick-topped wooden table with a mallet and a small tub on it.",
+   "Round green pots with a blue band stand under the awning and around the right corner, next to stacked crates and two big barrels."
+  ]
+ },
+ "buildings/Distillery": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A wooden hall with rounded green roofs and two wings: a main wing with walls, running from front to back, and a side wing on the right that stands open on posts above big metal tanks.",
+   "A strip of pale green stone, carved with circles and leaves, runs along the top of each roof, above green, leaf-shaped shingles.",
+   "A shiny brass dome sits where the two roofs meet, and crooked branches curl up from the corners of the roofs.",
+   "A blue metal chimney with a black, pointed cap rises from the left side of the main roof.",
+   {
+    "working=yes": "Gray smoke rises from the chimney."
+   },
+   "The walls of the main wing are pale wood with a swirling grain, between gnarled tree trunks.",
+   {
+    "working=no": "The small pointed windows have patterned blue and violet glass.",
+    "working=yes": "Bright turquoise light shines out of the small pointed windows."
+   },
+   "Crooked stalks with bright blue buds stand on either side of the narrow, pointed front door.",
+   "High on the back wall is a large panel of violet and blue glass, with dark bars that branch out toward the top.",
+   "At the end of the side wing, a carved fox's head looks out from under the roof, with a sharp nose and long ears.",
+   "Under this wing is a metal tank lying on its side, decorated with blue-eyed brass frog faces, and next to it stands a thick, upright blue boiler with a red valve wheel.",
+   {
+    "working=yes": "White steam shoots from a bent pipe at the back end of the tank."
+   }
+  ]
+ },
+ "buildings/Druid": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small wooden house with a rounded green roof, and a large curved beam rising from each end of the roof.",
+   "The two beams curve outward and up, then back in toward each other at the tips.",
+   "A strip of pale carved stone runs along the top of the roof, above bright green, leaf-shaped shingles.",
+   "At each end of the house, the wall under the roof is a dark web of roots with glossy blue ovals set in it, one large and the rest small.",
+   "Clusters of thin, sky-blue petals hang below these webs.",
+   "The lower walls are pale wood between twisted tree trunks, and a crooked stalk with a curled blue bud leans against each front corner.",
+   {
+    "working=no": "Pointed windows of blue and violet glass are set in the front and back walls.",
+    "working=yes": "Bright turquoise light shines out of pointed windows in the front and back walls."
+   },
+   "Above the front window, on the left, a small pointed gable sticks out of the roof, filled with another web of blue ovals.",
+   "To the right of that window, stone steps with smooth, curved sides lead up under the roof to a dark, carved door, with a basket of pale mushrooms beside them."
+  ]
+ },
+ "buildings/Field Kitchen": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small wooden shack with a green roof and an open front, with a big cauldron on the right and a tall chimney at the back left corner.",
+   "The roof is flat, made of bright green planks with black iron straps along the front and back edges.",
+   "The front is framed by two thick, curved posts that lean outward at the bottom, with dark green cloth draped between them.",
+   "On the plank floor inside are a rough bench made from a split log and some metal cooking pots.",
+   "The other walls are yellow boards with green panels near the ground.",
+   "The cauldron is dark metal with a lid, glowing dull red at the bottom, and it stands on a round iron furnace with red light showing through the grates.",
+   "The chimney is a blue metal column, much taller than the shack, with a dark, pointed cap.",
+   {
+    "working=yes": "Pale gray smoke drifts out from under the chimney's cap."
+   },
+   "A blue pipe with a red valve wheel runs along the ground behind the shack to the bottom of the chimney."
+  ]
+ },
+ "buildings/Finesmith": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A stone workshop on several levels, with a tall room on the left under a curved roof, a low deck at the front right, and a higher terrace behind the deck.",
+   "Stone steps lead up to the deck, where a few crates stand near a red door.",
+   "The door leads into the ground floor, which has white stone walls framed in thick timber, and the terrace is its flat roof.",
+   "On the terrace are a domed brick oven full of red-hot embers and two tubs of blue water.",
+   {
+    "working=no": "A heavy hammer with a square metal head hangs motionless over a black anvil on the terrace, on an arm joined to a big round flywheel.",
+    "working=yes": "A heavy hammer with a square metal head pounds up and down over a black anvil on the terrace, driven by a big round flywheel."
+   },
+   "The flywheel is mounted on the side of the tall room, which has a roof that is red in the middle and gray-white at the edges, with a short chimney on top.",
+   {
+    "working=yes": "Thin gray smoke rises from the oven's chimney and from the short chimney on the tall room."
+   },
+   {
+    "working=no": "Big blue wheels with short wooden paddles stand motionless in front of the tall room, behind it and under the edge of the terrace.",
+    "working=yes": "Big blue wheels with short wooden paddles turn in front of the tall room, behind it and under the edge of the terrace."
+   },
+   {
+    "working=no": "Near the ground, a thick blue pipe with a red valve wheel comes out of the front wall and bends back in.",
+    "working=yes": "Near the ground, a thick blue pipe with a red valve wheel comes out of the front wall and bends back in, puffing white steam."
+   },
+   "Pointed windows with amber glass are set in the sides and back."
+  ]
+ },
+ "buildings/Flawless Brewery": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small white stone house with a steep blue roof, and a huge cauldron standing on the left, with its rim nearly level with the tops of the walls.",
+   "The cauldron is dark metal, glowing dull red at the bottom, and full of bright blue, bubbling liquid.",
+   {
+    "working=yes": "Thin steam rises from the liquid in the cauldron."
+   },
+   "Under the cauldron is a round iron furnace, with red light showing through its grates and a blue pipe running from the back of it into the ground.",
+   {
+    "working=yes": "White steam shoots from the pipe behind the furnace."
+   },
+   "A thicker blue pipe comes out of the back of the roof and bends over to the back of the cauldron, with a red valve wheel near its end.",
+   "The roof is covered in mossy slates and curves outward at the bottom, with thick curved beams along both edges.",
+   "Above the top of the roof lies a huge hollowed-out log, low at the cauldron end and curving up at the other, where a wooden post holds it up.",
+   "At the front, stone steps with smooth, curved sides lead up to a red door, and three barrels and a green pot stand on the left of them.",
+   {
+    "working=no": "In the back and right walls are pointed windows with amber glass.",
+    "working=yes": "Orange light shines out of the pointed windows in the back and right walls."
+   },
+   "Thin, faint streaks of blue light rise in the air around the house, and tiny blue sparks drift between them."
+  ]
+ },
+ "buildings/Flawless Cellar": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small, low wooden house under one rounded roof that curves all the way down to the ground at the front and back.",
+   "The roof is made of thick, rough-edged slabs of wood, orange-brown in the middle and pale toward the ends.",
+   "Two broad bands of gray-green metal run over the middle of it.",
+   "In the middle of the front, a small porch sticks out through the roof, framed by an arch of rough, cream-colored blocks.",
+   "Inside the porch is a round door of green planks, with moss along the bottom and a thick ring of brown wood around it.",
+   "The left and right ends of the house are flat walls of yellow boards, each with a small, round, barred window.",
+   "Near the right end of the roof stands a thick blue metal chimney with a dark, pointed cap.",
+   {
+    "working=yes": "Pale gray smoke drifts out from under the chimney's cap."
+   },
+   "Across the back, a thick blue pipe comes out of the roof and goes straight back in, with a red valve wheel in the middle.",
+   {
+    "working=yes": "A jet of white steam shoots out at one end of the pipe."
+   },
+   "Tall, faint streaks of blue light rise in the air around the house, and bright blue sparks drift between them."
+  ]
+ }
+}

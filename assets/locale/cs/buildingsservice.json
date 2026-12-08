@@ -1,0 +1,22 @@
+{
+  "buildingsservice.section.bait": "Návnada",
+  "buildingsservice.section.view": "Zobrazení",
+  "buildingsservice.house.empty": "Volné místo",
+  "buildingsservice.house.locked": "Zamčeno",
+  "buildingsservice.service.free": "Nespotřebovává zboží",
+  "buildingsservice.service.no_species": "žádný druh",
+  "buildingsservice.ponds.none": "Žádné",
+  "buildingsservice.service.species": "Zájem mají: {species}",
+  "buildingsservice.effect.active": "aktivní",
+  "buildingsservice.effect.workers": "potřeba dělníků: {workers}",
+  "buildingsservice.poro.effect": "od {percent}",
+  "buildingsservice.poro.feed": "{goods}, po doplnění {percent}",
+  "buildingsservice.poro.change": "Změnit zboží",
+  "buildingsservice.bait.mode": "Režim návnad",
+  "buildingsservice.goods.minimum_value": "rezerva {amount}",
+  "buildingsservice.goods.keep": "Používat rezervu",
+  "buildingsservice.goods.tracked": "sledováno",
+  "buildingsservice.view.clear": "Vymazat hledání",
+  "buildingsservice.effect.inactive": "neaktivní",
+  "buildingsservice.shrine.used": "celkem použito: {count}"
+}

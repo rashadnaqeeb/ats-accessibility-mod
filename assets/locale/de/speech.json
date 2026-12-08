@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Sprachausgabe",
+  "speech.voice": "Stimme",
+  "speech.voice.auto": "Automatisch (Screenreader oder Standardstimme)",
+  "speech.voice.category_auto": "{category}: Standard",
+  "speech.voice.not_running": "{voice} (läuft nicht)",
+  "speech.voice.unknown": "Unbekannte Stimme",
+  "speech.voice.none": "keine Stimme",
+  "speech.category.screen_readers": "Screenreader",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "OneCore-Stimmen",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Zwischenablage",
+  "speech.params": "Stimmeinstellungen",
+  "speech.params.rate": "Geschwindigkeit",
+  "speech.params.pitch": "Höhe",
+  "speech.params.volume": "Lautstärke",
+  "speech.reset": "Sprachausgabe zurückgesetzt auf {voice}"
+}

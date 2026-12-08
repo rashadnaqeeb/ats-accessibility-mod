@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>ATSAccessibility.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <!-- The graph navigation core uses only the base class library, so the tests compile those
+       sources directly, with no game and no net472 assembly. Anything added under src/UI/Graph
+       must stay free of Unity and game references or this project stops building. That is the
+       point: it enforces the boundary. -->
+  <ItemGroup>
+    <Compile Include="../src/UI/Graph/**/*.cs" LinkBase="GraphSources" />
+  </ItemGroup>
+
+  <!-- The type-ahead matcher and the text cleaner are BCL-only as well. -->
+  <ItemGroup>
+    <Compile Include="../src/UI/TypeAheadSearch.cs" LinkBase="UISources" />
+    <Compile Include="../src/TextUtil.cs" LinkBase="UISources" />
+    <Compile Include="../src/Looks/LookText.cs" LinkBase="LooksSources" />
+  </ItemGroup>
+
+  <!-- The scanner's core (snapshot, search, navigation, the player's own categories, the square
+       grid's geometry) is BCL-only too. The backends beside it are not and stay out. -->
+  <ItemGroup>
+    <Compile Include="../src/Map/Scanner/Core/**/*.cs" LinkBase="ScannerSources" />
+  </ItemGroup>
+
+  <!-- The world map's hex arithmetic: numbers only. -->
+  <ItemGroup>
+    <Compile Include="../src/Map/HexMath.cs" LinkBase="MapSources" />
+  </ItemGroup>
+
+  <!-- The settings tree, its file and the menu that renders it. The few classes they reach outside
+       the base library (logging, strings, the screens they open) are stand-ins in ModMenuTestKit.cs. -->
+  <ItemGroup>
+    <Compile Include="../src/Settings/*.cs" Exclude="../src/Settings/BindingSetting.cs" LinkBase="SettingsSources" />
+    <Compile Include="../src/UI/GraphNodes.cs;../src/UI/ControlTypes.cs" LinkBase="UISources" />
+    <Compile Include="../src/Screens/Mod/SettingNodes.cs;../src/Screens/Mod/SettingsReset.cs;../src/Screens/Mod/ReleaseVersion.cs" LinkBase="ModSources" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <!-- Which actions may share a key. -->
+  <ItemGroup>
+    <Compile Include="../src/Input/InputCategory.cs;../src/Input/KeyClashes.cs" LinkBase="InputSources" />
+  </ItemGroup>
+
+  <!-- The event pipeline (batching, collapsing, order, repeats), the history buffer and the
+       events' settings: no Unity and no game types. The hooks beside them stay out. -->
+  <ItemGroup>
+    <Compile Include="../src/Events/Core/**/*.cs" LinkBase="EventsSources" />
+    <Compile Include="../src/Events/EventHistoryBuffer.cs;../src/Events/EventSettings.cs" LinkBase="EventsSources" />
+    <Compile Include="../src/Buffers/*.cs" LinkBase="BuffersSources" />
+    <Compile Include="../src/Localization/PluralRules.cs;../src/Localization/EnglishCounts.cs;../src/Localization/SpokenTimers.cs" LinkBase="LocalizationSources" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="xunit" Version="2.6.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.4" />
+  </ItemGroup>
+
+</Project>

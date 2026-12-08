@@ -1,0 +1,71 @@
+{
+  "worldmap.fact": "{label}：{value}",
+  "worldmap.bind.readout.embark": "入植の可否と最後の街への方角",
+  "worldmap.bind.readout.cycle": "周期の情報",
+  "worldmap.bind.readout.cycleAnywhere": "周期の情報、ワールドマップのどのメニューからでも",
+  "worldmap.bind.readout.seals": "封印の情報",
+  "worldmap.bind.readout.sealsAnywhere": "封印の情報、ワールドマップのどのメニューからでも",
+  "worldmap.bind.readout.currenciesAnywhere": "城塞資源、ワールドマップのどのメニューからでも",
+  "worldmap.bind.readout.level": "現在のレベル",
+  "worldmap.bind.readout.levelAnywhere": "現在のレベル、ワールドマップのどのメニューからでも",
+  "worldmap.bind.cycle.end": "周期を終了",
+  "worldmap.bind.tutorials.open": "チュートリアルの一覧",
+  "worldmap.waiting.name": "対応待ち",
+  "worldmap.cycle.name": "周期",
+  "worldmap.cycle.year": "{year}年目",
+  "worldmap.cycle.years_left": {
+    "other": "周期の残り {count}年"
+  },
+  "worldmap.cycle.storm": "ブライトストームが接近中",
+  "worldmap.cycle.games": "{played}回中{won}回勝利",
+  "worldmap.cycle.city_won": "{name}、勝利",
+  "worldmap.cycle.city_lost": "{name}、敗北",
+  "worldmap.cycle.end": "周期を終了",
+  "worldmap.goals.name": "追跡中の業績",
+  "worldmap.effects.name": "周期の効果",
+  "worldmap.effects.stacks": {
+    "other": "スタック {count}"
+  },
+  "worldmap.seals.name": "封印",
+  "worldmap.seals.none": "再強化した封印なし",
+  "worldmap.seals.highest": "再強化した最高の封印：{name}",
+  "worldmap.currencies.none": "城塞資源なし",
+  "worldmap.level.summary": "レベル {level}、次のレベルまで経験値 {left}",
+  "worldmap.tutorials.list": "チュートリアルを表示",
+  "worldmap.tutorials.completed": "完了",
+  "worldmap.windows.name": "画面一覧",
+  "worldmap.embark.unexplored": "未探索",
+  "worldmap.embark.can": "入植可能",
+  "worldmap.embark.out_of_reach": "範囲外",
+  "worldmap.embark.range": "入植範囲：{count}",
+  "worldmap.embark.at": "現在地 {name}",
+  "worldmap.embark.way": "{name}：{way}",
+  "worldmap.embark.mysteries": "{drizzle}に有益 {positive}件、{storm}に有害 {negative}件",
+  "worldmap.embark.uses_reserve": "追加入植ポイントを使用",
+  "worldmap.embark.too_dear": "ポイント不足",
+  "worldmap.embark.deed": "業績：{name}",
+  "worldmap.embark.caravan": "キャラバン {number}",
+  "worldmap.embark.caravan_locked": "ロック中のキャラバン",
+  "worldmap.embark.unknown_species": "不明な種族 {count}種類",
+  "worldmap.embark.bonus_limit": {
+    "other": "ボーナスは{count}個まで"
+  },
+  "worldmap.embark.cost": {
+    "other": "{count}ポイント"
+  },
+  "worldmap.embark.bonus_picked": "オン。{points}",
+  "worldmap.embark.bonus_removed": "オフ。{points}",
+  "worldmap.embark.town_name": "入植地の名前",
+  "worldmap.embark.random_name": "ランダムな名前",
+  "worldmap.embark.no_caravan": "先にキャラバンを選択してください",
+  "worldmap.embark.over_budget": {
+    "other": "{count}ポイント超過"
+  },
+  "worldmap.cycleend.ending": "周期の終わり",
+  "worldmap.cycleend.ending.text": "ブライトストームが世界を通り過ぎていきます",
+  "worldmap.cycleend.new": "新たな周期。{cycle}",
+  "worldmap.cycleend.exp": "経験値：{exp}、次のレベルは {target}",
+  "worldmap.resupply.owed": "選択できる報酬：{count}個",
+  "worldmap.resupply.picked_more": "選択：{name}。あと {count}個選択可能",
+  "worldmap.modifierpick.kind": "種類"
+}

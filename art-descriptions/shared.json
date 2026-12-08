@@ -1,0 +1,17 @@
+{
+ "@cysts": [
+  {
+   "cysts=one&storm=no": "A closed gray-blue bud, set in a ring of bright green leaves, is growing on the building.",
+   "cysts=many&storm=no": "Closed gray-blue buds, each set in a ring of bright green leaves, are growing on the building.",
+   "cysts=one&storm=yes": "A huge open flower is growing on the building, with pale violet petals that are dark blue at the tips and marked with red and turquoise spots.",
+   "cysts=many&storm=yes": "Huge open flowers are growing on the building, with pale violet petals that are dark blue at the tips and marked with red and turquoise spots."
+  }
+ ],
+ "@construction": [
+  {
+   "site=early": "A bare wooden scaffold of plank decks on posts, fastened with metal joints, with dust puffing around it.",
+   "site=middle": "A tall wooden scaffold of plank decks on posts, fastened with metal joints, with a half-buried building rising out of the ground inside it.",
+   "site=late": "Low wooden scaffolding stands around the walls."
+  }
+ ]
+}

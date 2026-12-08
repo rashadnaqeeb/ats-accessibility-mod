@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="ATSAccessibility/ATSAccessibility.csproj" />
+  <Project Path="host/ATSAccessibility.csproj" />
+  <Project Path="module/ATSAccessibility.Module.csproj" />
+  <Project Path="tests/ATSAccessibility.Tests.csproj" />
 </Solution>

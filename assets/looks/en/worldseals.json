@@ -1,0 +1,88 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"A huge, bright green rune, floating upright above a black, six-sided frame that lies on the ground.",
+			"The left half of the rune is a thick crescent with jagged edges, open to the right.",
+			"The crescent has a blunt point at the top, and its lower end narrows toward the right.",
+			"From the upper part of the crescent, an arm reaches out to the right and dips a little on the way.",
+			"At its end the arm turns up into a thin, curved hook.",
+			"A small, separate diamond floats below the arm, to the right of the crescent's lower end.",
+			"Green light glows around the rune.",
+			"A magic circle of thin green lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"A huge, bright cyan rune, floating upright above a black, six-sided frame that lies on the ground.",
+			"The rune is a broad, uneven shape with hooked points around its edge.",
+			"On the left side, a large hook curves down at the top, a smaller one sticks out below it, and a wide point sticks out at the bottom.",
+			"At the right, a thick arm ends in two points that turn down.",
+			"A large, round notch is cut into the lower right side.",
+			"Below the notch, the rune ends in a sharp corner at the bottom and a long point to the right.",
+			"The glow around it is deep blue.",
+			"A magic circle of thin blue lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"A huge, bright blue rune in the shape of a thick, broken ring, floating upright above a black, six-sided frame that lies on the ground.",
+			"The outside of the ring has five corners, and most of them stick out in sharp points.",
+			"The ring is open at the right, where its two ends narrow to thin points and almost touch.",
+			"The space in the middle has an uneven edge and is filled with violet light.",
+			"The rune is cyan at the top and turns toward violet at the lowest point, and the glow around it is purple.",
+			"A magic circle of thin blue lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"A huge, bright red rune in the shape of a cup with two raised arms, floating upright above a black, six-sided frame that lies on the ground.",
+			"The cup is wide and heavy, with sharp points along the outside.",
+			"The left arm ends in a curved horn, and the right arm in a broad, pointed blade.",
+			"Three small dots float in the space between the arms, and a separate, pointed piece lies at the lower right of the cup.",
+			"The horn and the blade are solid red, while the cup is see-through, with bright red outlines.",
+			"A dim red haze surrounds the rune.",
+			"A magic circle of thin red lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"A huge, bright magenta rune in the shape of a thick arch with two horns, floating upright above a black, six-sided frame that lies on the ground.",
+			"The horns are sharp and point straight up, one from each side of the arch, and the left one is taller.",
+			"The left leg of the arch is long, with a wide, pointed foot. The right leg is short and narrows to a point.",
+			"In the space under the arch floats a separate curl, thin at the top and thick and round at the bottom.",
+			"Along its edges the rune has a second, fainter outline, and the glow around it is deep blue-violet.",
+			"A magic circle of thin purple lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"A huge, silvery white rune in the shape of a rough heart, floating upright above a black, six-sided frame that lies on the ground.",
+			"The heart is a thick band, pointed at the bottom and open at the top.",
+			"Its two upper corners stick out in sharp points, and the right one is higher than the left.",
+			"From these corners the ends of the band turn inward, narrow to long, thin points and lean toward each other, with a small gap between them.",
+			"The glow around the rune is a strong crimson pink, and it is brightest inside the heart.",
+			"A magic circle of thin pale pink lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"A huge, bright yellow rune in the shape of a thick arch, floating upright above a black, six-sided frame that lies on the ground.",
+			"Large, sharp points stick out along the top and the right side of the arch.",
+			"The left leg is thin and jagged, and ends in a point.",
+			"The right leg is wide and rounded, and curves to a sharp tip at the bottom right.",
+			"A small, separate piece with three corners floats at the upper left.",
+			"The air around the rune glows orange and dark red.",
+			"A magic circle of thin gold lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"A huge, bright white rune in the shape of a gateway, floating upright above a black, six-sided frame that lies on the ground.",
+			"It has two long legs, each narrowing to a sharp point at the bottom.",
+			"A thick beam joins them at the top and sags a little in the middle.",
+			"The ends of the beam reach out past the legs and turn up into horns, and the right one is higher and thicker than the left.",
+			"The rune has pale blue edges, and a blue-green glow surrounds it.",
+			"A magic circle of thin gray-white lines stands behind the rune, and white and violet lightning flickers around the frame."
+		]
+	}
+}

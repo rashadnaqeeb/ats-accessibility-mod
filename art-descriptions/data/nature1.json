@@ -1,0 +1,336 @@
+{
+ "creatures/Blight Fighter Automaton": {
+  "text": [
+   "A tall, thin metal man in battered blue-green armor, with a short cannon sticking straight out of the middle of its chest.",
+   "On its head is an open metal funnel, wide at the top and full of bright turquoise water.",
+   "The face below it is a narrow iron mask with two round, glowing green eyes.",
+   "Broken planks are fixed on both sides of the neck, and a jagged metal plate stands up from each shoulder.",
+   "The arms are thin, with more planks strapped around the forearms, and they end in thick, jointed metal fingers.",
+   "The legs are thin down to the knee, with wide, riveted guards over the shins.",
+   "On its back is a big round boiler of blue and copper metal, with hooked pipes sticking out all around it."
+  ]
+ },
+ "creatures/Hauler Cart": {
+  "text": [
+   "A small, deep cart on four wheels, open at the top and the front, with four thin metal arms reaching out of the front.",
+   "Its frame is dented blue-gray metal, with a thick rim around the top and a sturdy post at each corner.",
+   "The sides are uneven orange-brown planks with ragged ends and a gap between them, and neat upright boards close the back.",
+   "The inside is dark, and two curved metal bands run across the top of the open front.",
+   "Each arm has several joints and ends in a single long, curved claw. One arm reaches up past the rim, and the other three hang low in front.",
+   "The wheels are thick and eight-sided, and stand well out from the body."
+  ]
+ },
+ "creatures/Large Woodcutter Automaton": {
+  "text": [
+   "A tall, thin metal man in scuffed blue-green armor, with a huge circular saw in place of its left hand.",
+   "On its head is an open metal funnel, wide at the top and full of turquoise water.",
+   "The face below it is a narrow iron mask with two round, glowing green eyes.",
+   "The chest is a round iron pot with a row of upright slots across it, and a jagged metal plate stands up from each shoulder.",
+   "The saw hangs almost to the ground, a bright steel disc with long, hooked teeth and a heavy, rounded guard over its upper half.",
+   "The right arm ends in thick metal fingers, and its wrist is wrapped in splintered planks.",
+   "The legs are thin, with riveted guards over the shins.",
+   "On its back is a big round boiler of blue and copper metal, with short, pointed pipes sticking out all around it."
+  ]
+ },
+ "creatures/Cat": {
+  "text": [
+   "Half kitten, half shark: a sturdy, furless animal on four thick legs, with a shark's fin on its back and a shark's tail.",
+   "Its smooth skin is golden orange with darker rust-colored patches, and the chin, throat and belly are white.",
+   "The head is wide, with two small ears shaped like fins, and big pale blue eyes with dark lines around them.",
+   "Brown freckles dot the cheeks, with a row of curved gill slits behind each one, and the broad mouth turns up in a smile.",
+   "The fin stands up between the shoulders, tall and sharp.",
+   "The legs turn dark brown toward the bottom and end in big round paws.",
+   "The thick tail swings out behind and ends in two pointed lobes."
+  ]
+ },
+ "lakes/Lake - Algae - Big 1": {
+  "text": [
+   "A pool of bright green water inside a ring of gray boulders.",
+   "The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+   "Paler green swirls of light move across the water and tint the rocks around it.",
+   "Three clumps of cattails grow at the water's edge, with thick brown heads, blue-green stalks and yellowing leaves.",
+   "Low, leafy green plants grow along the outside of the rocks."
+  ]
+ },
+ "lakes/Lake - Algae - Small 1": {
+  "text": [
+   "A small pool of bright green water inside a low ring of rough gray rocks.",
+   "The ring is lowest at the front and rises to one broad, lumpy boulder at the back.",
+   "Paler green swirls of light move across the water, and the stones next to it have a green tint.",
+   "Two spiky tufts of dark green leaves, with some blue and orange in them, grow at the water's edge."
+  ]
+ },
+ "lakes/Lake - Fish - Big 1": {
+  "text": [
+   "A pool of bright blue water inside a ring of gray boulders.",
+   "The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+   "Pale blue swirls of light move across the water and tint the rocks around it.",
+   "Three clumps of cattails grow at the water's edge, with thick brown heads, blue-green stalks and yellowing leaves.",
+   "Low, leafy green plants grow along the outside of the rocks."
+  ]
+ },
+ "lakes/Lake - Fish - Small 1": {
+  "text": [
+   "A small pool of bright blue water inside a low ring of gray-brown boulders.",
+   "The ring is lowest at the front and rises to one broad, lumpy boulder at the back.",
+   "Paler blue swirls of light move across the water, and the stones next to it have a blue tint.",
+   "No plants grow in the pool or around it."
+  ]
+ },
+ "lakes/Lake - Scales - Big 1": {
+  "text": [
+   "A pool of glowing orange and gold water inside a ring of gray boulders.",
+   "The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+   "Bright yellow swirls move across the water, and the rocks around it are streaked with gold and rust.",
+   "Tiny orange sparks float up from the surface.",
+   "Three clumps of cattails grow at the water's edge, with thick golden-brown heads and blue-green stalks, and low, leafy green plants grow along the outside of the rocks."
+  ]
+ },
+ "lakes/Lake - Scales - Small 1": {
+  "text": [
+   "A small pool of glowing orange and gold water inside a low ring of gray rocks.",
+   "The ring is lowest at the front and rises to one broad, lumpy boulder at the back.",
+   "Bright yellow swirls move across the water, and the stones next to it are stained gold and orange.",
+   "Tiny orange sparks float up from the surface.",
+   "No plants grow in the pool or around it."
+  ]
+ },
+ "lakes/Lake - Toxic Slug - Big 1": {
+  "text": [
+   "A pool of bright blue water inside a ring of gray boulders.",
+   "The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+   "Pale blue swirls of light move across the water and tint the rocks around it.",
+   "Three clumps of cattails grow at the water's edge, with thick brown heads, blue-green stalks and yellowing leaves.",
+   "Low, leafy green plants grow along the outside of the rocks."
+  ]
+ },
+ "ores/Coal Ore": {
+  "text": [
+   "A low heap of dark boulders, some nearly black and some a dull gray-green.",
+   "The black ones are the coal. They are glossy and rippled, and shine dark blue where the light catches them.",
+   "The gray-green ones are plain rock, rounded, with darker lines running through them.",
+   "A few narrow, pointed stones of both kinds stand upright in the heap."
+  ]
+ },
+ "ores/Copper Ore": {
+  "text": [
+   "A low heap of boulders, part dark blue stone and part bright orange copper.",
+   "Copper covers the tops of the biggest boulders, rippled and shiny, with bands of dark stone showing lower down.",
+   "Between them stand thick, pointed crystals of solid copper, some of them streaked with green tarnish.",
+   "Smaller, plain blue stones fill the gaps and lie around the edge."
+  ]
+ },
+ "ores/Salt Ore": {
+  "text": [
+   "A low heap of boulders, part dark blue stone and part white salt.",
+   "Salt covers the tops of the biggest boulders, chalky white with gray shadows and faint yellow veins, and dark blue bands of stone show lower down.",
+   "Between them stand thick, smooth, pointed crystals of white salt.",
+   "Smaller, plain blue stones fill the gaps and lie around the edge."
+  ]
+ },
+ "deposits/Marsh Node Big Reptile Nest - Big 1": {
+  "text": [
+   "A huge, fat leech with flippers like a seal's, lying dead on its belly.",
+   "Its skin is blue-green and shiny, with deep wrinkles running around the body and brown patches on the swollen back.",
+   "The two broad flippers lie spread at its sides, and the rear end splits into a pair of pointed tail fins.",
+   "At the front is a thick, wrinkled neck, bent to one side, which turns raw red toward the end.",
+   "The neck has no head or face on it. It ends in a round, open mouth lined with small white fangs."
+  ]
+ },
+ "deposits/Marsh Node Big Reptile Nest - Small 1": {
+  "text": [
+   "A large, fat leech with flippers like a seal's, lying dead with its long neck stretched out along the ground.",
+   "The body is a smooth blue-green hump covered in fine wrinkles, brownish toward the tail and marked with a few dark spots.",
+   "The two broad flippers lie at its sides, and the tail is a pair of pointed fins.",
+   "The neck is thick and deeply folded all the way along, and turns raw red toward the end.",
+   "There is no face on it, only a round, open mouth with a ring of sharp little teeth inside."
+  ]
+ },
+ "deposits/Marsh Node Insect Nest - Big 1": {
+  "text": [
+   "A giant pod on top of a mound of brown mud, split open at the top into three thick, pointed shells.",
+   "The shells stand upright in a ring, with deep gaps between them.",
+   "On the outside they are striped in orange, cream and purple, with small dark holes and round, pale bumps. On the inside they are dark red and fleshy.",
+   "Plump, shiny yellow grubs fill the bottom of the pod, and more lie in rows on the ground around the foot of the mound.",
+   "Long, straight, pale green thorns stick out of the mud."
+  ]
+ },
+ "deposits/Marsh Node Insect Nest - Small 1": {
+  "text": [
+   "A large pod set in a lump of brown mud, split open at the top into three thick, pointed shells.",
+   "The shells stand upright in a ring, with deep gaps between them.",
+   "On the outside they are striped in orange, cream and purple, with small dark holes and round, pale bumps. On the inside they are dark red and fleshy.",
+   "A small pile of plump, shiny yellow grubs lies at the bottom of the pod."
+  ]
+ },
+ "deposits/Marsh Node Mushroom Deposit - Big 1": {
+  "text": [
+   "A wide patch of about twenty orange-capped mushrooms, big and small, growing close together.",
+   "The caps are glossy, with wavy rings of bright orange and dark red-brown, and each one has a ragged white edge.",
+   "Some caps are broad, low domes, and others rise to a bent point.",
+   "The stalks are thick, grooved and gray-white, with green stains, and many of them lean outward."
+  ]
+ },
+ "deposits/Marsh Node Mushroom Deposit - Small 1": {
+  "text": [
+   "A group of about ten thick mushrooms with glossy orange caps.",
+   "Wavy rings of dark red-brown run around the caps, which are plain orange at the very top and have a ragged white edge.",
+   "Some caps are broad, low domes. The others are tall and pointed, and tilt in different directions.",
+   "The stalks are grooved and pale gray with green stains, and they widen at the bottom."
+  ]
+ },
+ "deposits/Marsh Node Small Reptile Nest - Big 1": {
+  "text": [
+   "A low, round nest of dark mud, filled with dozens of small eggs.",
+   "The eggs stand on end, packed tightly together, in soft shades of pink, cream and blue-gray.",
+   "A lumpy rim of brown earth runs around them.",
+   "Outside the rim, the mud spreads out flat, with pebbles in it and a ragged edge.",
+   "There is no snake here."
+  ]
+ },
+ "deposits/Marsh Node Small Reptile Nest - Small 1": {
+  "text": [
+   "A low, round nest of dark mud, with a pile of about a dozen large eggs in the middle.",
+   "The eggs are smooth and oval, pale pink and blue-gray, and the biggest stands upright above the others.",
+   "A lumpy rim of brown earth runs around them.",
+   "Outside the rim, the mud spreads out flat, with gray pebbles in it and a ragged edge.",
+   "There is no snake here."
+  ]
+ },
+ "deposits/Moor Node Herbs - Big 1": {
+  "text": [
+   "A thick patch of giant bluebells, with their large flowers all hanging down.",
+   "Each flower is a deep violet-blue bell, paler around the top, with pointed petals that turn outward at the bottom and a little green collar where it joins the stem.",
+   "The stems are very thick, dark green at the bottom and bright green where they curve over at the top, and some fork to carry two flowers.",
+   "Broad, pointed green leaves grow from the stems and fill the space below the flowers."
+  ]
+ },
+ "deposits/Moor Node Herbs - Small 1": {
+  "text": [
+   "A few giant bluebells on thick green stems, with their large flowers hanging down.",
+   "The stems rise straight up, some fork in two, and each one curves over at the top in a smooth hook.",
+   "From every hook hangs one big, bell-shaped flower, dark blue and violet, with a green collar at the top and long petal tips that turn outward.",
+   "A few wide, veined leaves grow from each stem, some pointed and some nearly round."
+  ]
+ },
+ "deposits/Moor Node Swamp Wheat - Big 1": {
+  "text": [
+   "A dense, untidy patch of straw-colored plants with broad, jagged leaves.",
+   "They grow in thick tufts, side by side, and the tallest tufts are in the middle.",
+   "In each tuft, long leaves with saw-toothed edges spread out from the root and curve over.",
+   "The leaves are dark brown at the bottom and pale gold at the tips.",
+   "Thin, stiff golden spikes stick up between them in all directions."
+  ]
+ },
+ "deposits/Moor Node Swamp Wheat - Small 1": {
+  "text": [
+   "A few thick tufts of wild grain, the color of dry straw.",
+   "Long, wide leaves with saw-toothed edges grow up from the ground and bend outward.",
+   "They are dark brown low down and pale gold toward the tips.",
+   "Thin, stiff golden spikes stick out between them at all angles."
+  ]
+ },
+ "deposits/Universal Node Dewberries - Big 1": {
+  "text": [
+   "Five round, leafy bushes growing close together, covered in red berries.",
+   "Each bush is a thick green dome of leaves in overlapping layers, light green on top and dark blue-green in the shade.",
+   "The berries are bright red, shiny and very large, and they hang all over the bushes in bunches of three or four.",
+   "A few bare gray twigs stick out between the leaves, with more berries on them."
+  ]
+ },
+ "deposits/Universal Node Dewberries - Small 1": {
+  "text": [
+   "A single round, leafy bush, covered in shiny red berries.",
+   "Its leaves hang in three ragged layers, light green at the top and dark blue-green toward the bottom.",
+   "The berries are very large and perfectly round, and grow in bunches of two, three or four.",
+   "A few bent gray twigs stick out at the sides, and a short piece of trunk shows at the bottom."
+  ]
+ },
+ "deposits/Universal Node Leather - Big 1": {
+  "text": [
+   "The empty skin of a huge insect, standing on six long, thin legs.",
+   "The body is a humped, hollow shell, held up off the ground, and covered in bone-colored plates with dark brown lines between them.",
+   "At the rear it is split open into two stiff flaps, spread wide apart, and the inside is black.",
+   "At the front the small head hangs down, with a thin snout between two long, hooked feelers.",
+   "The legs are green and brown. They bend sharply just below the body, then go down to long, thin feet that lie flat on the ground."
+  ]
+ },
+ "deposits/Universal Node Leather - Big 2": {
+  "text": [
+   "The empty skin of a huge insect, rearing up on six long, thin legs.",
+   "The body tilts steeply, with the head at the top and the tail end hanging low.",
+   "Two long, hooked feelers stand up from the head.",
+   "The back is covered in bone-colored plates, tinted blue-green, with dark brown lines between them.",
+   "At the low end the shell is split into two long flaps, and the inside is black.",
+   "The legs are green and knobbly, with long, thin feet stretched out along the ground."
+  ]
+ },
+ "deposits/Universal Node Leather - Big 3": {
+  "text": [
+   "The empty skin of a huge insect, crouching on six long, bent legs.",
+   "The legs are thin and greenish brown. The knees are level with the back, and higher on one side than the other.",
+   "The body hangs between them, a hollow shell covered in bone-colored plates with dark brown lines between them.",
+   "At the rear it is split open into two thick, curved flaps, and the inside is black.",
+   "At the front the small head is bowed toward the ground, with a thin snout and two pale, hooked feelers hanging from it."
+  ]
+ },
+ "deposits/Universal Node Leather - Small 1": {
+  "text": [
+   "The empty skin of a large insect, crouching on six long, bent legs.",
+   "The legs are thin and greenish brown. The knees are level with the back, and higher on one side than the other.",
+   "The body hangs between them, a hollow shell covered in bone-colored plates with dark brown lines between them.",
+   "At the rear it is split open into two thick, curved flaps, and the inside is black.",
+   "At the front the small head is bowed toward the ground, with a thin snout and two pale, hooked feelers hanging from it."
+  ]
+ },
+ "deposits/Universal Node Leather - Small 2": {
+  "text": [
+   "The empty skin of a large insect, standing on six long, thin legs.",
+   "The body is a humped, hollow shell, held up off the ground, and covered in bone-colored plates with dark brown lines between them.",
+   "At the rear it is split open into two stiff flaps, spread wide apart, and the inside is black.",
+   "At the front the small head hangs down, with a thin snout between two long, hooked feelers.",
+   "The legs are green and brown. They bend sharply just below the body, then go down to long, thin feet that lie flat on the ground."
+  ]
+ },
+ "deposits/Universal Node Mushroom Deposit - Big 1": {
+  "text": [
+   "A large group of white mushrooms, with shiny black spots all over their caps.",
+   "The spots are round and look wet, and thin lines of rusty orange run between them.",
+   "They are thickest near the top of each cap, around a small white star, and the rims are streaked with gray.",
+   "Some caps are smooth domes and others are pointed.",
+   "The stalks are thick, grooved and gray, with green stains, and stand close together."
+  ]
+ },
+ "deposits/Universal Node Mushroom Deposit - Small 1": {
+  "text": [
+   "A small group of white mushrooms, with shiny black spots on the top of every cap.",
+   "Rusty orange lines run between the spots, and the white turns to dark gray streaks at the rim.",
+   "One broad, round-topped mushroom stands in the middle. The ones around it are mostly smaller, and many of them are pointed and tilt away from it.",
+   "The stalks are grooved and gray, thick at the bottom and stained with green."
+  ]
+ },
+ "deposits/Universal Node Root Deposit - Big 1": {
+  "text": [
+   "A large tangle of thick, pale roots, rising out of the ground in loops.",
+   "The largest root, which is very thick, arches up in the middle, and smaller ones twist around it.",
+   "Many thin, curling shoots grow from them, each narrowing to a sharp point.",
+   "The skin is smooth and creamy tan, with brown streaks and bright green stains near the soil, and a few of the root ends are dark green or rusty red."
+  ]
+ },
+ "deposits/Universal Node Root Deposit - Small 1": {
+  "text": [
+   "A compact tangle of thick, yellowish roots on the ground.",
+   "One large root arches up in the middle, and the others curl around it in tight loops.",
+   "Thin shoots grow from them all over, curved and sharply pointed.",
+   "The roots are sandy brown with patches of bright green, and their ends are dark green or reddish brown."
+  ]
+ },
+ "deposits/Universal Node Stormbird Nest - Big 1": {
+  "text": [
+   "A wide, deep, round nest, tightly woven from olive-green twigs and full of eggs.",
+   "There are about a dozen eggs, big ones standing upright and small ones tucked in between.",
+   "They are blue, blue-green and soft green, with darker and lighter patches.",
+   "Thick, crooked sticks stick out of the sides and over the rim, and bare gray branches lie flat on the ground underneath. There is no bird here."
+  ]
+ }
+}

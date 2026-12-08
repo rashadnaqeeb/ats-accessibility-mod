@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"A large blue metal teapot on jointed metal legs, standing in the middle of a square, fenced flower bed.",
+			"The fence is made of brown wooden pickets, with thick posts set in blue stone blocks.",
+			"Inside it grow broad green leaves and stalks of round white flowers.",
+			"The teapot's legs are dark blue and spread wide through the plants, with small brown paddle wheels attached to them.",
+			"They meet under the pot in one thick stem.",
+			"The pot is round, wide and dented, and it tilts toward its curved spout.",
+			"Pale blue vapor drifts around the spout.",
+			"The pot has no lid, and it is full of bright green liquid, with a brass rim around the opening.",
+			"A bar lies across the opening and holds a small brass planter with spiky green leaves.",
+			"Thick, bright yellow smoke rises from the planter, high into the air."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"A round blue water tank with a thick pipe at each side, and the top half of a large wheel standing in front of it.",
+			"The tank has three brass hoops around it and a domed, blue-green top.",
+			"The pipes come out of its sides and bend down into brass rings on the ground.",
+			"Each pipe has a red valve wheel at the bend, and a third red wheel is on the back of the tank.",
+			"The half wheel stands on a dark metal slab, and has green metal paddles between two engraved brass rims."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"A thick, upright slab of golden sandstone with a rounded top, standing in a heap of jagged blue rocks.",
+			"A border of carved hooks and spirals follows the curve of the top.",
+			"In the middle of the slab, a black sun with wavy rays is cut deep into the stone, and a small orange-yellow light glows at its center.",
+			"A straight black groove runs from the sun down to the rocks, and the stone on both sides of the groove is stained rusty orange.",
+			"Both faces of the slab are carved the same way."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"A heavy blacksmith's anvil of blue-black iron.",
+			"It has a long, flat top, and a short horn at one end that narrows to a blunt tip.",
+			"Below the top the anvil is narrow, and it widens into a broad base with uneven edges.",
+			"The edges are worn to a pale blue shine, and there are patches of red rust on the top and sides."
+		]
+	},
+	"Arch": {
+		"text": [
+			"A tall stone arch, standing by itself on two thick, square pillars.",
+			"The top is a half circle of cracked blue-green blocks, turning brown near the pillars, and a raised band of golden stone runs over it from one side to the other.",
+			"The pillars are built of the same blue-green blocks, with strips of golden stone down their sides and a little yellow-green moss.",
+			"Narrow ledges of gold and rusty red stone go around each pillar at the top and the bottom."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"The skeleton of a huge scorpion, posed to attack, on top of a raised, round platform.",
+			"The bones are pale ivory.",
+			"At the front is a small, narrow head with spikes on top and black and gold slits for eyes.",
+			"An arm reaches out on each side of the head, and ends in a long skull full of fangs where a pincer would be.",
+			"One of these skulls is raised, and the other is held low.",
+			"At the back, the tail is a chain of spiny bones that arches high over the body and ends in a heavy, hooked stinger.",
+			"Golden light shines up from the middle of the platform, between the bones.",
+			"The platform is a big cogwheel of dark blue metal, lying flat on a thick, round pillar, with orange lanterns hanging from its teeth.",
+			"On the ground beside the pillar, steam rises from a smaller cogwheel, set upright in a trough."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"The skeleton of a giant snake, rearing up from its coiled tail on top of a raised, round platform.",
+			"The tail lies in a flat spiral of pale ivory bones, with a row of thin, upright spines along it, and a bright golden light glows in the middle of the spiral.",
+			"From there the body rises in an S shape, with thin ribs set close together at first, and wider, more open ones higher up.",
+			"The neck curves over at the top, with hooked spines along the back of it, and the long, fanged skull looks down.",
+			"The platform is a big cogwheel of dark blue metal, lying flat on a thick, round pillar, with orange lanterns hanging from its teeth.",
+			"On the ground beside the pillar, steam rises from a smaller cogwheel, set upright in a trough."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"The skeleton of a huge spider, crouching on top of a raised, round platform.",
+			"The bones are pale ivory.",
+			"Its body is a wide, rounded cage of ribs, with a row of tall, curved spines along the back.",
+			"At the front hangs a narrow, pointed skull with several round eye holes.",
+			"The long legs arch up high on both sides, with thorns at the joints, and end in long, curved claws.",
+			"Bright golden light shines up from the platform behind the bones.",
+			"The platform is a big cogwheel of dark blue metal, lying flat on a thick, round pillar, with orange lanterns hanging from its teeth.",
+			"On the ground beside the pillar, steam rises from a smaller cogwheel, set upright in a trough."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"A small, square house of pale stone and brown timber, with a large animal skull over the front door and a covered deck on the right side.",
+			"The back half of the house has a flat plank roof, with a round blue chimney on the right and a big, dark box with a curved lid on the left.",
+			"The front half is lower, and its roof of mossy blue slates slopes down toward the front in a deep curve, between thick wooden beams.",
+			"The skull is mounted in a metal ring at the front edge of the slates, and it has a beak, which hangs open.",
+			"Below it, wide plank steps lead up to a red door.",
+			"To the left of the steps, a lantern glows orange on the corner of the house, and to the right lies a pile of pale blue rocks.",
+			"The deck has a patterned cloth awning in tan, green and yellow.",
+			"Under the awning are sacks, green pots, more skulls, and a round shield painted with a grinning face with purple eyes.",
+			"The windows, in the left and back walls, are small and pointed at the top, with amber glass."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"A tall clump of bamboo in a small, square bed, with bare stems below and a thick cone of leaves above.",
+			"The leaves hang down in dense, overlapping layers.",
+			"They are bright green at the tip and darken on the way down, to deep blue at the ragged lower edge.",
+			"The stems are thick and blue-green, with dark rings around them, and a few thinner stems lean outward at the sides.",
+			"The bed is bare brown earth in a frame of blue-gray metal, with a square block at each corner."
+		]
+	},
+	"Bank": {
+		"text": [
+			"A plain bench with no back, made from one thick slab of golden-brown wood on two thick, dark supports.",
+			"The grain on top forms two big oval swirls, one on each half of the seat.",
+			"The edges of the slab are darker, cracked and rough."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Three wooden barrels standing close together, with two green clay pots beside them.",
+			"The barrels are dark reddish brown, each with two thick blue hoops around it, and their lids are golden wood, set a little below the rim.",
+			"The pots are about half as tall as the barrels.",
+			"They are empty and slightly cracked, with wide rims and a band of teal squares around the middle."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"A short piece of heavy stone fence: two dark pillars with a low wall between them, and a big golden crescent standing on the wall.",
+			"The pillars are rough blue-black blocks, each on a wide base and topped with a thick, square cap of mottled copper.",
+			"The wall is the same dark stone, with a copper ledge.",
+			"The crescent has its points upward, one against each pillar, and its inside edge is cut into small steps."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"A corner of heavy stone fence: three dark pillars set in an L shape, joined by two low walls.",
+			"The pillars are rough blue-black blocks, each on a wide base and topped with a thick, square cap of mottled copper.",
+			"The walls are the same dark stone, with a copper ledge.",
+			"On each wall stands a big golden crescent with its points upward, which fills the space between two pillars.",
+			"The inside edge of each crescent is cut into small steps."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"A campfire in a ring of stones, with a big iron cauldron hanging over it.",
+			"The stones are rough and blue-gray, and inside the ring small yellow flames burn on charred logs, over a bed of glowing orange embers.",
+			"Above the fire is a thick, pale wooden pole, held up at each end by two crossed posts.",
+			"The cauldron is round and blue-black, with its lid on, and hangs from the middle of the pole on a heavy hook.",
+			"A small bucket of water hangs on either side of it.",
+			"A frying pan with a long handle leans against one of the posts."
+		]
+	},
+	"Bush": {
+		"text": [
+			"A low, leafy bush in a square garden bed.",
+			"Its leaves are broad, pointed and dark green with lighter stripes, and they spread outward in a circle.",
+			"A bare, pale brown branch stands up in the middle and forks in two.",
+			"Around the bush, tufts of thin olive-green weeds grow in reddish-brown soil.",
+			"The bed has a frame of rough wooden beams, with a block of blue-gray metal at each corner."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Four empty cages of dark blue iron, standing close together on the ground.",
+			"Two are square, one large and one small, with thick frames and solid tops that are sunk in the middle.",
+			"The other two are round and narrower, with low, pointed lids.",
+			"All four have thick, upright bars set close together, and none has a door.",
+			"The metal is stained and cloudy, and a pale blue-green along the edges."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"A bare, black-brown tree growing out of the top of a blue boulder, in a small, square garden bed.",
+			"The tree has one thick, crooked trunk, with thinner, leafless branches curving up around it to about half its height.",
+			"The boulder is lumpy, with two blunt points of rock at the top and yellow-green moss in the cracks.",
+			"Gray, thorny stems lie in tangles around the bottom of the boulder.",
+			"The bed is brown earth in a frame of rusty blue-gray metal."
+		]
+	},
+	"Chest": {
+		"text": [
+			"A wooden treasure chest with a high, rounded lid, closed and locked.",
+			"It is made of brown planks and bound in thick bands of teal-blue metal.",
+			"Large six-sided bolts stick out of the bands, at the corners of the chest and along both ends of the lid.",
+			"A big lock with a large, dark keyhole sits in the middle of the front, and a round metal ring hangs at each end for carrying."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"A massive treasure chest of wood and metal, with a high, rounded lid and a big metal face on the front.",
+			"The base is a low box of red-brown wood in a heavy blue-gray metal frame, with two big locks on the front and two more at the back.",
+			"The lid is the same red-brown wood, inlaid with dark, angular hooks, and two broad metal straps run over it.",
+			"A thick metal arch covers each end of the lid.",
+			"The face is set in a round gray disc in the middle of the front.",
+			"It is a scowling old man with a heavy brow, a long mustache, a thick beard and glowing orange eyes."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"A thick, vase-shaped plant with a wide, open mouth at the top, growing in a low, square bed.",
+			"A single leaf covers part of the mouth, held up by a curved stalk at the back.",
+			"The leaf is yellow-green with jagged edges, and bright red-orange down the middle.",
+			"The lip of the mouth is thick, ribbed and reddish brown, and the inside is smooth and teal.",
+			"Below the mouth the plant bulges out, green at the sides and back, and creamy white and wrinkled in front.",
+			"A ring of long, deep blue leaves spreads out around the bottom, and some of them reach over the blue-gray metal frame of the bed."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"A square flower garden, thickly planted, with a picket fence around it.",
+			"Clusters of bright violet flowers grow in the middle, and tall stalks of round white flowers rise among them and lean out over the sides.",
+			"Broad green leaves cover nearly all of the soil.",
+			"The fence is brown wood, with pickets of uneven height between thick posts.",
+			"The posts have pointed caps and are set in dark blue stone blocks."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"A plant with twisted blue stems and wide, flat, rounded leaves, growing in a square bed.",
+			"The stems rise from the soil in one thick bundle, then lean outward and bend sharply at the top.",
+			"Each one ends in a single leaf with a frilled edge and dark, branching veins.",
+			"The largest leaves are at the top, one above another, some bright green and some turquoise with purple patches.",
+			"A few small orange leaves grow close to the ground.",
+			"The bed is bare brown earth in a frame of rusty blue-gray metal."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"A corner of wooden picket fence, with three thick posts and two short rows of pickets that meet at a right angle.",
+			"The posts are rough brown wood, slightly narrower in the middle, with pointed, four-sided caps and bases of dark blue stone.",
+			"The pickets are pointed and uneven in height, and a wooden rail runs along each side of them.",
+			"They stand on a low beam of blue metal, stained with rust."
+		]
+	},
+	"Crates": {
+		"text": [
+			"A pile of four big crates, three on the ground at different angles and one on top of them.",
+			"They are all alike: cubes of orange-brown planks in thick frames of dark blue-green metal.",
+			"The planks have dark stains, and the frames are nicked and worn pale along the edges."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"A tall statue of a hooded figure in blue-green stone, standing behind a bowl of fire on a round, stepped base.",
+			"Inside the deep hood there is only blackness and two thin, pink eyes.",
+			"The robe is open at the chest, over folds of flesh tinged with purple.",
+			"Thick tentacles grow from the statue's back and curl out in all directions, with dark suckers at their tips.",
+			"The bowl is held up by a stone stem that splits into more tentacles, and stone fangs stand around its rim.",
+			"It glows pink and orange inside, and yellow flames rise from it to the statue's chest.",
+			"One thin red streak of fire goes up past the hood.",
+			"The steps of the base are carved with small spirals."
+		]
+	},
+	"Fence": {
+		"text": [
+			"A short piece of wooden picket fence between two thick posts.",
+			"The posts are rough brown wood, slightly narrower in the middle, with pointed, four-sided caps and bases of dark blue stone.",
+			"Between them stand four pointed pickets, one taller than the rest, and a wooden rail runs along each side of them.",
+			"The pickets stand on a low beam of blue metal, stained with rust."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"A large open fire inside a low, square stone enclosure.",
+			"At each corner stands a thick, pale gray stone pillar, wider at the bottom, with a flat top that is almost white.",
+			"Between the pillars are low walls of rough stone blocks, with a heavy beam of dark, rusty iron along the top of each.",
+			"On two opposite sides, an old wooden wagon wheel hangs on the outside of the beam.",
+			"Bright yellow fire fills the space inside, and orange flames rise high above the pillars, with sparks and dark smoke."
+		]
+	},
+	"Fish": {
+		"text": [
+			"A huge orange fish, hanging by its mouth from a thick wooden post.",
+			"The fish is nearly as long as the post is tall, and hangs head up, with its belly toward the post.",
+			"A small metal hook holds it by its open, pale jaw.",
+			"It has a shark's shape, with a broad head, orange and red scales and a creamy white belly.",
+			"Curved spines stick out along its back, and a large fin sticks out on each side.",
+			"The post is gray wood with a square collar of dark blue metal near the top, and it stands on a heavy blue stone base."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"A tall, narrow, round tower of brown planks and pale tusks, with a fire burning at the top under a pointed roof.",
+			"The roof is made of orange, scaly skin, stretched between long tusks that curve outward at the bottom.",
+			"Under it the fire burns in a wide teal bowl, open to the air on all sides, and lights up the skin.",
+			"Three metal collars with short spikes go around the tower, one under the bowl, one halfway down and one near the bottom.",
+			"A ring of big, curved tusks points upward from each collar, and the top ring stands around the fire.",
+			"Between the collars, strings of white bones are looped around the planks.",
+			"The tower stands on a mound of dark boulders, and around them wooden stakes with bone tips stick out of the ground at all angles."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Five big purple-pink flowers growing in a low, square planter.",
+			"Their petals are broad and rounded, and darken toward a small green center.",
+			"Bright lime-green leaves stick out beneath them, and some reach over the edge.",
+			"The planter is a frame of heavy blue-gray metal bars, dented and speckled with rust, with a square block at each corner and reddish-brown soil inside."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"A fountain of dark blue-gray stone, with a small basin raised on a thick stem above a wide pool, and four pale stone seahorses at the top.",
+			"The seahorses stand upright around the rim of the basin, facing one another, with their tails curled under them.",
+			"Bright turquoise water pours from their long snouts into the middle of the basin.",
+			"From there it runs over the edge in long, smooth streams, down into the pool.",
+			"Huge stone leaves, carved with veins, lie on the ground around the pool, all curving the same way."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"A low arch of two bent branches, with big turquoise leaves hanging under it.",
+			"The branches are thick, rough and brown, and they lean together, cross at the top, and end in long, curved points, one higher than the other.",
+			"The leaves are broad and fan-shaped, with dark veins, brown streaks near the stem and a pale, wavy edge.",
+			"They hang in ragged layers and stop well above the ground."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Two low arches of bent branches, set at a right angle to form a corner, with big turquoise leaves hanging under them.",
+			"The arches share a thick post where they meet, made of two trunks pressed together.",
+			"Each arch is a pair of rough brown branches that cross at the top and end in sharp, curved points.",
+			"The leaves are broad and fan-shaped, with dark veins, brown streaks near the stem and a pale, wavy edge.",
+			"They hang in ragged layers and stop well above the ground."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"A tall, slim evergreen shrub in a small stone pot.",
+			"The shrub is smooth and dense, widest a little above the pot, and narrows from there to a sharp point.",
+			"Its leaves are bright green at the tip and a darker blue-green lower down.",
+			"The pot is low and round, made of cracked gray stone with a wide, pale rim."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"A tall, slender statue of a bat demon in blue-gray stone, with its folded wings forming a long, wide skirt.",
+			"It has two large, rounded ears that stand straight up, and a blunt face with no eyes and an open, fanged mouth.",
+			"The shoulders are broad and the waist is very narrow.",
+			"The arms are bent, with the hands at the waist, and from there extremely long fingers reach down almost to the ground.",
+			"The wings are stretched between these fingers and make the two sides of the skirt, with claws curling outward along the bottom.",
+			"More stone folds hang down behind and trail on the ground.",
+			"The edges of the wings and the hollows of the body are stained dark red.",
+			"The statue stands on a low slab of rock, with lit candles of different heights along the front and sides."
+		]
+	},
+	"Gate": {
+		"text": [
+			"A stone gatehouse: two thick, square towers, joined by a short piece of wall with a narrow, open archway through it.",
+			"The stone is gray-green, in big, cracked blocks, and the towers are wider at the bottom than at the top.",
+			"One long roof of blue slate covers the towers and the wall, framed in thick brown beams, and its slopes curve outward at the bottom.",
+			"Over the front and back of each tower the roof has a small peak, edged with two curved beams.",
+			"Dark, curved braces on the towers hold up the edges of the roof.",
+			"An iron railing with pointed bars runs along the top of the roof from end to end, and a shorter railing crosses it above each tower."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"A low plant with very large, pale gold leaves, growing in a square planter.",
+			"The leaves spread from the center in all directions and arch outward, and their tips hang over the sides of the planter.",
+			"Each one is long, with a ragged edge of points and hooks.",
+			"A few thin, bare twigs stand up in the middle of the plant, some black and some rust red, and more grow from the brown soil around it.",
+			"The planter is made of battered blue-gray metal, with a square block at each corner."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"A stone statue of a stag, sitting on a round, stepped base with a bowl of fire between its forelegs.",
+			"Its body is smooth, blue-green stone, and its small head is bowed toward the flames.",
+			"The antlers are huge and golden, and curve up and outward to barbed tips.",
+			"The stag has a pointed gold band across its brow and a wide gold collar.",
+			"Four stone fangs stand around the rim of the bowl.",
+			"The fire in it is yellow and orange, and one thin red flame rises past the stag's nose and up between the antlers.",
+			"On the stag's back is a dark painting of a tree, with branches and roots that curl into spirals.",
+			"The steps of the base are carved with swirls and spotted with moss."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"A thick, round brick tower with a narrow smokestack on top, shaped like a wine bottle.",
+			"The smokestack is deep red, darkening to black at the bottom, with a brass rim and a ring of brass scales just below its open top.",
+			"Around the bottom of the smokestack, the top of the tower is rounded and covered in overlapping plates of dark iron.",
+			"Bands of brass go around the tower just below the plates.",
+			"From the bands, tall, narrow slots in brass frames run almost to the ground on all sides, glowing yellow and orange.",
+			"The bricks between them are dark red at the top and blue-gray lower down."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"A thick, curved wooden lamppost, with one lantern hanging from a short metal arm.",
+			"The post is a single piece of gray-brown wood, and its sawn top sticks out through a dark blue metal collar.",
+			"The blue-green arm comes out of one side of the collar.",
+			"The lantern is wider at the bottom than at the top, with orange glass in a dark metal frame.",
+			"The bottom of the post is set in a heavy block of chipped blue metal."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"A massive wooden post, almost entirely covered in dark stone, with two long red banners hanging near the top.",
+			"The stone is blue-black and cracked, and comes in three main pieces: a square cap at the top, a long block that widens as it goes down, and a thick, rounded base.",
+			"Just under the cap a short stretch of the wood is bare, and from it a curved wooden crossbar sticks out on two opposite sides.",
+			"A banner hangs from each crossbar.",
+			"The banners are narrow, with forked ends, and are covered in sharp, curved white markings."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"A thick, upright slab of golden sandstone with a rounded top, standing in a heap of jagged blue rocks.",
+			"A border of carved hooks and spirals follows the curve of the top.",
+			"In the middle of the slab, a black sun with wavy rays is cut deep into the stone, and a small orange-yellow light glows at its center.",
+			"A straight black groove runs from the sun down to the rocks, and the stone on both sides of the groove is stained rusty orange.",
+			"Both faces of the slab are carved the same way."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"A thick, four-sided pillar of turquoise stone with a pointed top, a little wider at the bottom.",
+			"In each side is a tall, sunken panel with a glowing blue symbol, made of linked circles and pointed loops.",
+			"Under each symbol is a row of small, dark carved squiggles.",
+			"Around the bottom of the pillar the brown earth and paving are pushed up in steep folds, and broken slabs lie on the ground.",
+			"Turquoise light glows around the pillar, with small bright specks floating in it, and long, thin streams of the same light rise past the tip into the sky."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"A statue of a very fat golden toad, sitting on a square marble pedestal.",
+			"Its mouth is wide, flat and shut, above a swollen throat that bulges out between the front feet.",
+			"Two pale eyes with slit pupils look out from under thick brows, and give it a sulky look.",
+			"The gold is covered in a net of fine lines, bright on the brow and knees and darker underneath, with patches of blue-green tarnish.",
+			"The pedestal is two slabs of gray-green marble with a narrower golden band between them, and the toad nearly fills the top of it."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"A wide, bowl-shaped turquoise mushroom in a square planter, with a cluster of small blue mushrooms growing up out of the middle of it.",
+			"The small mushrooms have speckled, bright blue caps, some pointed and some rounded.",
+			"They stand at different heights on long, thin, curving stalks, which fade from blue at the top through white to brown.",
+			"The inside of the bowl is ribbed, and colored olive and dark brown.",
+			"Under the bowl, flat turquoise caps spotted with black spread out over the brown soil.",
+			"The planter is made of rusty blue-gray metal, with a square block at each corner."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"A spiky, dark blue fern in a low, square planter, with one tall frond standing nearly upright in the middle.",
+			"Other fronds spread out around it, and the lowest lie almost flat and reach past the edges of the planter.",
+			"Each frond is long and stiff, with hooked teeth down both sides, and goes from dark violet at the bottom to light blue at the tip.",
+			"Pale gray, thorny stems curl over the orange-brown soil.",
+			"The planter is a frame of dented blue-gray metal, with a square block at each corner."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"A thick, square column of green stone trimmed with gold, standing by itself with nothing on top.",
+			"It ends in a broad, flat slab of pale marble flecked with blue, with a narrow golden band and a marble ledge just beneath it.",
+			"The middle of the column is dark blue-green, with patches of bright moss green.",
+			"Near the bottom, a wider golden band slopes outward between two ledges of gray marble.",
+			"The column stands on a square platform of big, pale green blocks."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"A short, straight, very thick metal pipe, held off the ground by two logs.",
+			"The metal is blue and blotched with rust, with a pointed plate riveted on near each end.",
+			"Each end has a wide brass collar, covered in ridges and interlocking plates, with a ring of pale, scuffed steel around a round black opening.",
+			"The two rough logs form a V, close together at the bottom, and the pipe rests between them."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Four short, thick metal pipes joined in a cross, lying level and held off the ground by logs.",
+			"The pipes are smooth blue metal, a little dented.",
+			"Each one ends in a wide, riveted brass collar, with a ring of scuffed blue steel around a round black opening.",
+			"Four rough logs hold up the cross, one in each corner between the pipes.",
+			"The logs stand close together at the bottom and lean outward."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"A short, thick metal pipe that bends around a corner, held off the ground by two logs.",
+			"The metal is deep blue and stained with rust, with a riveted plate near each end.",
+			"Each end has a wide brass collar, covered in ridges and interlocking plates, with a ring of pale blue steel around a dark, round opening.",
+			"The two rough logs form a V, close together at the bottom, and the pipe rests between them."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"A short, thick metal pipe that comes straight up out of the ground and bends forward, with its open end facing front.",
+			"It rises from a broad, thick brass ring that lies flat on the ground, covered in rivets and interlocking plates.",
+			"The pipe is deep blue, with two riveted plates down the back and a little rust.",
+			"A second brass collar, slightly smaller than the ring on the ground, goes around the open end, with a rim of scratched, pale blue steel inside it."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"Three short, thick metal pipes joined in a T, lying level and held off the ground by logs.",
+			"The pipes are blue-green and slightly dented, and the straight part has riveted plates edged with rust.",
+			"Each of the three ends has a wide brass collar, with a ring of worn blue steel around a round black opening.",
+			"Three rough logs hold up the pipes, close together at the bottom and leaning outward."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"A short, thick blue pipe with a big red valve wheel on top, held off the ground by two logs.",
+			"The wheel lies flat, and is dark red, with thick spokes and a shiny, bright red knob in the middle.",
+			"Below it the pipe bulges out, and its metal is creased and flecked with rust.",
+			"Each end has a wide, riveted brass collar, with a ring of pale blue steel around a round black opening.",
+			"The two rough logs form a V, close together at the bottom, and the pipe rests between them."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"A crude figure of a four-legged beast, built from bones and wooden poles, with a small fire at each foot.",
+			"The legs are brown poles, two on each side.",
+			"Each pair leans together and crosses at the top, where metal bands hold it, and long, sharp spikes of bone are fixed to the ends.",
+			"The head is between the two pairs of legs, a long, narrow skull with empty eye sockets and a thin, hanging jaw, set in a thick metal ring.",
+			"Behind the ring, a backbone of big vertebrae curves down toward the ground, with thin spines along it.",
+			"The fires burn in dark bowls, each on a small, square pedestal of pale gray brick."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Three wooden barrels lying on their sides in a stack, two below and one on top, all facing the same way.",
+			"They are reddish brown, with knots and swirls in the grain, and each has two thick hoops of blue metal around it.",
+			"The front end of each barrel has a rough rim of pale wood, with a glossy, bulging dark blue disc set inside it.",
+			"The back ends are plain, dark wood."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"A crooked signpost with two arrow-shaped boards, pointing at right angles to each other.",
+			"The boards are gray-brown wood in frames of bright teal metal, with sharp points, and each has a line of dark, curling letters in an unknown script.",
+			"They are fixed to a dark blue metal collar near the top of the post.",
+			"The post is one thick piece of gray-brown wood with a slight S-shaped bend, and the bottom of it is set in a heavy block of chipped blue metal."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"A large skull mounted on two crossed wooden poles, with four small fires around it.",
+			"The skull is round and has a turtle's beak, with deep eye sockets and a thin lower jaw that hangs wide open.",
+			"It is set in a heavy ring of dark metal.",
+			"Wooden spikes tipped with pale bone stick out of the ring, two to the left and two to the right.",
+			"Below the ring the brown poles cross in an X, and their bone tips are stuck in the ground.",
+			"A backbone of broad vertebrae hangs down behind.",
+			"The fires burn tall and orange, in dark bowls on square pedestals of pale gray brick, one at each corner."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"A spiky plant in a low, square planter, with tall gray reeds in the middle and a ring of red-tipped leaves around them.",
+			"The reeds are stiff and pointed, some upright and some leaning.",
+			"Narrow leaves with toothed edges stick out from them, gray with patches of orange.",
+			"The leaves in the ring below are thick and ragged, gray-blue down the middle and bright red toward the tips, which curl down.",
+			"Thorny blue-gray stems twist over the brown soil and out across the edge of the planter, which is made of thick, rusty metal bars."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"A tall stone figure in a hood and a long robe, with a large ring standing upright behind its shoulders and wings spreading from the ring.",
+			"Under the pointed hood there is no face, only blackness and two slanting, bright green eyes.",
+			"The figure has carved shoulder plates, and a large teardrop-shaped brooch with a silvery stone on its chest.",
+			"The robe hangs straight to the ground, pale greenish gold at the top and dull blue lower down, with a black panel down the front.",
+			"The ring is the same pale gold, and open at the top, where its two ends turn up into thin spikes.",
+			"On each side of it are three small wings, with long, curved blades for feathers.",
+			"A swirl of bright blue light floats over the hood, inside the ring, and a long blue ray points out of it in one direction."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"A thick, curved wooden post with a small, blank sign hanging from a short metal arm.",
+			"The sign is flat across the top and pointed at the bottom, with a panel of plain, golden-brown wood in a thick frame of green-blue metal.",
+			"The arm sticks out of a dark blue metal collar near the top of the post.",
+			"The post is gray-brown, and the bottom of it is set in a heavy block of scuffed blue metal."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"A short, straight piece of low stone railing between two square pillars.",
+			"The pillars have stepped bases and wide, flat tops of pale stone flecked with blue.",
+			"Between them runs a thick handrail, resting on two plain, square posts with open space between them.",
+			"The posts stand on a low row of blocks with a yellow tint.",
+			"The rest of the stone is a mix of gray and sea green, chipped and stained."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"A corner of low stone railing, with two short, straight pieces that meet at a right angle.",
+			"A square pillar stands at the corner and another at each end, with stepped bases and wide, flat tops of pale stone flecked with blue.",
+			"Between the pillars run thick handrails, each resting on two plain, square posts with open space between them.",
+			"The posts stand on a low row of blocks with a yellow tint.",
+			"The rest of the stone is a mix of gray and sea green, chipped and stained."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"A large blue bird with wings like a bat's, crouching over its eggs in a nest on top of a boulder.",
+			"The nest is wide, shallow and made of brown twigs, and the boulder under it is gray-green and mossy, with smaller rocks around it.",
+			"The bird's body is covered in ragged, deep blue feathers, and a long, tufted tail sticks out behind.",
+			"Its head is stretched forward and low, with bright blue eyes and a hooked, pale gray beak, open to show a red mouth.",
+			"The wings are pale blue skin with violet edges, and they arch out on both sides and hang down past the rim of the nest.",
+			"Three speckled, pale blue eggs lie at its clawed feet."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"A tall, rough cone of brown earth, full of round black holes, with a thick blue pipe coming out of it.",
+			"The sides of the cone are deeply grooved, and it narrows to several ragged peaks.",
+			"A ring of blue metal lies around the bottom, with four heavy brackets on it, marked with dark, curling signs.",
+			"The pipe comes out low on one side and bends down into the ground, with brass collars around it and a bright red valve wheel on top.",
+			"The ground all around the cone is dark mud."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"A small, square tomb of dark stone with a tall, pointed blue roof and copper spires.",
+			"The roof is covered in large, rounded scales, and a long copper spire stands at the top of it.",
+			"Four shorter spires, ringed with thorns, stand around the roof on the corners of the walls.",
+			"Between the front two, a gray stone beast with horns, a pointed snout and spread bat wings crouches on top of the wall.",
+			"In the middle of each wall is a closed stone door, in a pointed, copper-brown arch.",
+			"Long, bright red banners hang on both sides of the front and back doors.",
+			"Square steps of dark stone lead down to the ground on all sides."
+		]
+	},
+	"Tower": {
+		"text": [
+			"A short, thick, square tower of gray-green stone, the same on all four sides, with a blue slate roof.",
+			"The walls are big, cracked blocks with no doors or windows, and they lean inward toward the top.",
+			"The roof has two ridges that cross in the middle, so there is a small peak over each wall.",
+			"Thick brown beams edge every peak, and curve down and outward to the corners, where dark, curved braces hold them up.",
+			"Iron railings with pointed bars stand along both ridges and cross in the middle."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"A wide wooden notice board raised on two thick posts, with a row of red spikes along the top and red banners on each side.",
+			"The board is brown planks in a dark metal frame, and tattered papers are pinned to it, some covered in scribbled lines and a small one with a rough black ink drawing.",
+			"The spikes are five triangles of red wood edged in dark metal, with the tallest in the middle.",
+			"The banners hang from two wooden poles, which slant up and outward from the sides of the board and have steel spearheads on the ends.",
+			"Below the papers is a thick wooden ledge, and the posts stand under that.",
+			"The back looks the same, papers included."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"A giant mechanical umbrella of purple cloth and brass, standing upright in a thick blue metal stand.",
+			{
+				"storm=no": "The umbrella is closed, and forms a tall, narrow cone.",
+				"storm=yes": "The umbrella is wide open, and forms a broad purple dome, much wider than the stand."
+			},
+			{
+				"storm=no": "Heavy, jointed brass ribs are folded down around the outside of the cloth, which puffs out in purple pleats at the bottom.",
+				"storm=yes": "Heavy, jointed brass ribs run down the outside of the cloth from the top, and their thin, hooked tips reach past the pointed edge."
+			},
+			"Under the cloth, a short brass pole goes down into the stand, a smooth cylinder of deep blue with a brass collar at the top and a brass rim at the bottom."
+		]
+	},
+	"Wall": {
+		"text": [
+			"A short piece of thick, high stone wall, with its own narrow roof along the top.",
+			"The wall is built of big, cracked, gray-green blocks, with a thicker pillar at each end that widens toward the ground.",
+			"The roof is blue slate framed in heavy brown beams, and slopes down on both sides, curving outward past the wall at the bottom.",
+			"Dark, curved braces on the pillars hold up the edges of the roof.",
+			"An iron railing with pointed bars runs along the top of the roof."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"A corner of thick, high stone wall, with a narrow roof along the top that turns with it.",
+			"The wall is built of big, cracked, gray-green blocks, and is wider at the bottom than at the top.",
+			"On the outside of the corner, the middle part of the wall is set back a little.",
+			"The roof is blue slate framed in heavy brown beams, and its slopes curve outward past the wall at the bottom.",
+			"Dark, curved braces on the wall hold up the edges of the roof.",
+			"An iron railing with pointed bars runs along the top of the roof and bends at a right angle."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Three wooden barrels standing close together, open at the top and nearly full of water.",
+			"The water is bright turquoise, with small rings all over the surface.",
+			"The barrels are dark brown, with knots and swirls in the grain, and their thick rims are pale and splintered.",
+			"Each has two heavy hoops of dented blue metal around it."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"A round, open temple of pale, mossy stone, with one bright blue pool on its roof and another on the floor beneath it.",
+			"The pool on the roof has a low stone railing around it, and outside the railing the roof goes down in broad, circular steps.",
+			"White light swirls through the water.",
+			"A circle of columns holds the roof up, bare gray stone at the top and painted deep blue at the bottom.",
+			"There are no walls between the columns.",
+			"The lower pool fills the middle of the floor, and shines the same light blue.",
+			"More circular steps, green with moss, lead down to the ground."
+		]
+	},
+	"Well": {
+		"text": [
+			"A round stone well under a steep red roof, with plants growing around it.",
+			"Two thick, crooked tree trunks, one on each side of the well, hold up the roof.",
+			"The roof has thick, uneven red shingles, streaked with yellow-green moss, and a long beam along the top that curves up to a point at both ends.",
+			"A lantern with glowing orange glass hangs from a short beam at one end of the roof.",
+			"Between the trunks is a wooden roller with a four-armed handle, and a rope hangs from it into the well.",
+			"The well is built of blue stone, with two wooden hoops around it.",
+			"Leafy creepers hang over its rim and ferns grow around the bottom, on a round floor of blue paving stones."
+		]
+	}
+}

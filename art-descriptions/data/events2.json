@@ -1,0 +1,413 @@
+{
+ "events/Feast Hall - Funeral Event 1": {
+  "text": [
+   "A long, low hall with rounded corners, white walls and a purple roof, with a large canopy of purple cloth spread above it.",
+   "The canopy is a half circle, held up by a thick post at the back of the roof. Five long brass and blue poles spread out from the top of the post, with the cloth sagging between them.",
+   "Under the canopy, the middle of the roof is open to the sky.",
+   "Along the front and back of the opening runs a row of rounded stained-glass windows, in blue, violet, turquoise and green.",
+   "At both ends, the roof slopes down in purple steps, with blue and brass pipes along the edge.",
+   "The front wall is a row of narrow arched doorways between curved golden posts, shaded by a strip of light purple cloth. A pointed evergreen in a white pot stands at each front corner."
+  ]
+ },
+ "events/Fishmen Cave": {
+  "text": [
+   "A mound of gray-blue rock with a small wooden door in the front, a fish's skull above the door and spikes on both sides of it.",
+   "The rock is wrinkled and folded, and it rises to a blunt peak, with patches of green moss down the back.",
+   "The door is plain, dark brown planks, set deep between two bulges of rock.",
+   "The skull hangs over it in a round metal rim, so big that it covers the top of the doorway. It is pale, with round black eye sockets and a thin lower jaw that hangs open.",
+   "The spikes stick out of the ground in an uneven bunch on each side of the door, leaning outward. Each one is a wooden shaft bound in gray metal, with a long, sharp bone for a tip.",
+   "Around the side, at the bottom of the rock, lie a round skull and a loose bone."
+  ]
+ },
+ "events/Fishmen Lighthouse": {
+  "text": [
+   "A tall, slender wooden tower covered in bones and tusks, standing on a heap of dark boulders, with a green light shining near the top.",
+   "The roof is a pointed cap of scaly, golden-brown skin, cut into ragged points along the bottom.",
+   "Eight long, pale tusks hold the skin down. They are joined at the peak by a metal collar, and from there they curve down over the cap and out to sharp tips.",
+   "Just below the cap the tower is open all around, and a bright green light and green sparks come out of the gap.",
+   "The shaft under it is brown wood with three studded iron rings around it. Long, thin bones are tied across the wood, and three rows of huge, curved fangs stand up around it, one row above another.",
+   "On the ground around the boulders, bunches of wooden stakes tipped with bone lean outward."
+  ]
+ },
+ "events/Fishmen Outpost": {
+  "text": [
+   "A small, crowded war camp with two tents inside a fence of tall stakes, with a gateway at each end.",
+   "The stakes are thick wood, banded with gray metal and tipped with long, cracked spikes of pale bone.",
+   "Each gateway is two high posts and a crossbar. Spikes of bone point up from the posts and outward from the ends of the bar.",
+   "In the middle of each crossbar is a large fish skull in a round metal rim, facing outward, with its thin jaw hanging open.",
+   "The tents inside are sloping sheets of hide over wooden frames. The hide is brick red at the bottom, then straw yellow with a row of painted points, then bright green along the top.",
+   "Beside one gate are a heap of white sacks and two green jars. Beside the other, a short post of stacked bones holds up a round shield."
+  ]
+ },
+ "events/Fishmen Soothsayer": {
+  "states": {
+   "working": [
+    "no",
+    "Blue",
+    "Red"
+   ]
+  },
+  "text": [
+   "A large, hunchbacked creature, half man and half eel, with shiny blue skin and a huge tail.",
+   "His head is long and blunt and juts forward on a thick neck, with small amber eyes and a wide mouth full of crooked fangs.",
+   "His lower jaw and the sides of his throat are bright red.",
+   "A tall red fin runs from the back of his head down his arched spine.",
+   "He has a man's broad, muscular chest, with a pale belly, red forearms and clawed red hands. His feet are webbed, with magenta between the toes.",
+   "His tail is thicker than his legs and longer than he is tall. It curves around behind him, with a red fin all along it.",
+   {
+    "working=no": "The soothsayer stoops low, with his hands held close in front of him.",
+    "working=Blue": "Thin sheets of blue light swirl around the soothsayer's body and tail, and his hands reach out in front of him.",
+    "working=Red": "The soothsayer's hands are raised and glow with red light. Thin sheets of red light swirl around his body, and ragged, dark red shapes rise through the air above him."
+   }
+  ]
+ },
+ "events/Fishmen Totem": {
+  "text": [
+   "A short post made of bones, with a big fish skull at the front and one large spike on top.",
+   "The spike is a long cone of cracked, ivory-colored bone, set in a jagged wooden collar and pointing straight up.",
+   "Just below it is a round metal shield, and the skull sticks out from the middle of the shield.",
+   "The skull is smooth and domed, with deep, dark eye sockets, a small, blunt snout and a thin jaw that hangs open.",
+   "Under the shield, the post is covered by three thick, knobbed pieces of backbone, one above another. Each has a thick, short bone curving up on both sides, and a thin, curved spine sticking out of the back.",
+   "The bottom of the post is a plain metal sleeve."
+  ]
+ },
+ "events/Rain Totem": {
+  "text": [
+   "A four-legged beast built out of wooden poles and bones, with a long skull at the front and a tail of backbone behind.",
+   "The skull is narrow and pale, with slanting, hollow eyes and a thin lower jaw hanging open. It points forward and down from the middle of a round, gray metal shield.",
+   "The shield is fixed to the middle of a wooden crossbar, with a sharp spike of bone at each end.",
+   "The legs are poles, two at each end of the bar, crossed near the top and spread apart at the bottom.",
+   "The poles end at the top in tall, cracked spikes of bone, which stand up on both sides of the skull.",
+   "The backbone starts behind the shield, arches over and curls down toward the ground. Its bones hang one after another with gaps between them, and a thin, curved spine sticks out of each one."
+  ]
+ },
+ "events/Sacrifice Totem": {
+  "text": [
+   "A huge fish skull mounted on two crossed wooden poles, with sharp spikes of bone sticking out on all sides.",
+   "The skull is domed and ivory yellow, with round black eye sockets and a thin jaw hanging wide open. A ring of chipped gray metal surrounds it.",
+   "The poles cross below the chin, where bands of metal hold them together.",
+   "Every end of them is tipped with bone. Two spikes rest on the ground, and two more point up on either side of the skull.",
+   "A crossbar behind the skull ends in another spike to the left and to the right.",
+   "At the back, a heavy column of fish backbone hangs from the metal ring down to the ground. Each piece of it has a thick, short bone on both sides and a thin, curved spine sticking out behind."
+  ]
+ },
+ "events/Harmony Spirit Altar": {
+  "text": [
+   "A stone statue of a stag with large golden antlers, bowing its head over an empty fire bowl, on a low, round platform.",
+   "The antlers are nearly as tall as the rest of the statue. They are broad and twisted, and they curve up and outward to hooked tips.",
+   "The head is small, with a pointed golden ornament on the brow, and there is a stepped golden collar around the neck.",
+   "Below the collar there is no animal's body, only a hollow cloak of smooth blue-green stone, open at the front. Its two edges curve forward and down on either side of the bowl.",
+   "The bowl is wide and round, with pointed, curved stones standing up around its rim.",
+   "The platform rises in steps, carved with spirals and circles and spotted with yellow-green moss.",
+   "On the back of the cloak is painted a black tree, with branches and roots that curl into spirals."
+  ]
+ },
+ "events/Infected Mole": {
+  "text": [
+   "A giant, diseased mole with the front half of its body out of a hole in the ground and its back split open down the middle.",
+   "Two powerful arms rest on either side of the hole, ending in bony white hands with very long claws.",
+   "The hide is wrinkled and blue and violet, and a bright red crust covers the hump of the back.",
+   "The wound runs along the spine from the shoulders to the neck. Inside it, two rows of pale ribs meet in the middle, with raw red flesh around them.",
+   "The head hangs low. It is pointed and blotched with red, with a group of shiny black eyes of different sizes and crooked teeth along the jaw.",
+   "In place of a nose it has a bunch of fleshy pink tentacles.",
+   "The rest of the body is out of sight in the dark hole, and a ragged ring of broken earth lies around it."
+  ]
+ },
+ "events/Infected Tree": {
+  "text": [
+   "The thick, swollen blue stump of a tree, split wide open at the top.",
+   "Two tall, curling flaps of bark stand up on either side of the opening, one taller than the other. Their insides are pink, wet-looking flesh with jagged edges.",
+   "Between them the trunk is hollow and black, and thin, dead branches stick up out of the hole.",
+   "More bare, dark twigs stick out to both sides, just below the flaps.",
+   "The trunk is short, with bright blue bark, wrinkled and twisted, and there is a deep oval hole in the back of it.",
+   "At the bottom, in place of ordinary roots, a few fat, dull blue tentacles lie coiled on the ground, with curled tips."
+  ]
+ },
+ "events/Kelpie": {
+  "text": [
+   "A sleek, strong green horse with a fin in place of a mane and the long tail of a fish.",
+   "It is dark teal along the back, bright green on the legs, yellow-green on the chest and cream under the belly.",
+   "The face is long and narrow, with pale eyes under heavy lids. A hard yellow ridge runs from the brow to the nose, where it ends in a beak.",
+   "A tall, dark fin with a wavy edge stands along the arched neck, and black stripes cross the sides of the neck below it.",
+   "The body and hooves are those of a horse, but a ragged fin hangs behind each hind leg.",
+   "The tail is thick and spiny, and nearly as long as the rest of the animal. It curves around to one side and ends in a blue fin with two points."
+  ]
+ },
+ "events/Merchant Ship Wreck": {
+  "text": [
+   "The front half of a small wooden ship, lying on top of a boulder with its bow tilted up in the air.",
+   "The hull is brown planks with heavy, dark rails, and loops of chain hang along its sides.",
+   "A long pole points up from the tip of the bow. At the other, lower end the hull stops in a row of broken boards.",
+   "The mast stands at that broken end, leaning backward, with a crossbar near the top and a torn sail hanging from it.",
+   "The sail is bright orange-red and ripped into long strips at the sides. On it is painted an angry golden mask, with slit eyes, horns and sharp cheeks.",
+   "On the ground under the raised bow lies another broken piece of hull, tipped on its side so that its hollow inside shows, with planks missing.",
+   "Gray rocks lie around the boulder, and one sharp stone sticks up through the deck."
+  ]
+ },
+ "events/Mistworm_T1": {
+  "text": [
+   "A thick, short white worm with a huge mouth full of teeth, sticking straight up out of the ground.",
+   "Only the head and a little of the neck are showing. The head is blunt, and the skin is loose and wrinkled and spreads out in folds at the bottom.",
+   "There are no eyes and no nose.",
+   "The head is tipped back, with one wide mouth across the top. Above is a row of long, ivory teeth in a broad band of wet red gum, and below is a heavy lip that turns down at the corners.",
+   "From behind, the worm is a smooth, pale, rounded hump.",
+   "All around it is a raised ring of brown earth and broken stones, with jagged edges."
+  ]
+ },
+ "events/Mole": {
+  "text": [
+   "A giant blue mole with the front half of its body out of a hole in the ground.",
+   "Two large arms rest on either side of the hole, blue at the shoulder and pale from the elbow down.",
+   "The hands are white and bony, with very long, curved claws spread out on the ground.",
+   "Between the arms is a humped back, covered in thick hide with deep, wrinkled ridges that run around the body.",
+   "The head is small for its size and hangs low. It narrows to a long, bare, pinkish-tan snout with a dark, wet nose, and the red mouth underneath is open. No eyes can be made out.",
+   "The rest of the body is out of sight in the dark hole, and a ragged ring of brown earth and stones lies around it."
+  ]
+ },
+ "events/Monolith": {
+  "text": [
+   "A thick, four-sided pillar of turquoise stone with a sharp point, standing in a mound of brown rock.",
+   "The point is a tall, smooth, pale pyramid.",
+   "Below it, each side of the pillar has a tall, sunken panel with a pointed top.",
+   "In every panel the same sign glows bright blue: two linked rings above a leaf shape that points down.",
+   "A row of small dark marks runs beneath the sign.",
+   "The pillar widens slightly toward the bottom, where the brown rock lies around it in heavy, folded layers, with some green in the hollows.",
+   "A few broken slabs lie around the bottom."
+  ]
+ },
+ "events/Noxious Machinery": {
+  "text": [
+   "A group of old machines, a tall tank and a fat boiler joined by a pipe, with three huge flowers growing on top of them.",
+   "The tank stands upright, blue metal with brass hoops, and one of the flowers grows on top of it.",
+   "The boiler lies on its side on short metal supports, and the other two flowers grow on top of it, one at each end.",
+   "The middle of the boiler is covered in gold, shaped on each side into a grinning frog's face with bright turquoise eyes.",
+   "The flowers are almost as big as the tank. Their drooping petals are pale violet, dark blue at the tips, with round red and turquoise spots.",
+   "In the middle of each flower are wide-open jaws with crooked yellow fangs, and long, thin feelers curl out beside the jaws, ending in flat, glowing turquoise tips.",
+   "In front of the tank, the top halves of two toothed wheels stick up from metal bases. Behind the machines are a barrel of bright blue water, two round flasks and some crates."
+  ]
+ },
+ "events/PetrifiedTree_T1": {
+  "text": [
+   "A thick, bare tree that leans far over to one side, amber and red-brown below, with white branches.",
+   "The trunk is smooth, bright amber on one side and deep red-brown on the other, with a wavy grain.",
+   "It curves as it rises, and at the bend a second, smaller limb grows out the other way, so the tree is shaped like a lopsided Y.",
+   "Partway along each limb the wood turns to white stone. From there on the branches are short, sharp and forked, without a single leaf.",
+   "The white runs down into the amber in ragged streaks.",
+   "At the bottom, thick, pointed roots spread out on all sides, and three thin, dead gray twigs stand in the ground around them."
+  ]
+ },
+ "events/Rainpunk Drill - Coal": {
+  "text": [
+   "A giant drill, tipped forward with its point in the dirt and its back end resting on a low wooden frame.",
+   "The front of the drill is a large cone of blue-gray steel. Sharp ridges run up its sides from the point and curve outward at the wide end. The metal is scratched and spotted with rust.",
+   "Behind the cone is the machinery that turns it: a fat drum with steel hoops, a ring of brass-edged teeth around the middle and a dark iron cap at the end.",
+   "The frame is two thick, square posts joined by one heavy crossbeam, all of golden wood. The posts have thick iron collars, and a round pattern is carved into the ends of the wood.",
+   "Dark rocks lie around the bottom of the posts, and a pickaxe lies on the ground behind them."
+  ]
+ },
+ "events/Fuming Machinery": {
+  "text": [
+   "A large metal tank, standing upright, with bent pipes coming out of it and clouds of white steam on both sides.",
+   "The tank is round and thick, dusty blue, with three heavy brass hoops and a smooth domed lid.",
+   "From each side a fat pipe bends down to the ground, with a small red valve wheel partway down. A strong jet of white steam shoots outward beside each wheel and spreads into a thick cloud.",
+   "A third pipe curves down from the front of the tank into the top of a low, round burner, and more steam rises where they meet.",
+   "The burner is blue metal above and dark, scorched boards below, on a ragged sheet of brass, with a dull red glow around its top.",
+   "Short spouts stick out all around it, and they glow orange inside."
+  ]
+ },
+ "events/Leaking Cauldron": {
+  "text": [
+   "A fat blue cauldron standing on four long mechanical legs, full of bubbling green liquid.",
+   "The pot is dented and pitted all over, with a thick, rough rim.",
+   "The liquid comes nearly to the top. It is murky and bright green with streaks of orange, and shiny green bubbles rise off it.",
+   "A bright, glowing green mist spreads from the pot over everything nearby, with drops of green light floating in it.",
+   "The legs reach out low from under the pot, rise to a knee and come down to narrow points. They are covered in overlapping blue metal plates with bronze edges, with large, pale bolts through the joints.",
+   "Between the pot and the knee, every leg has a pair of small, pale water wheels, and green liquid splashes and drips from some of them."
+  ]
+ },
+ "events/Lightning Catcher": {
+  "text": [
+   "A tall, slim metal tower in three parts: a round iron base, a domed golden cage on top of that, and a thin column ending in a spike.",
+   "The spike is a plain, dark cone.",
+   "Under it, the column is blue-gray metal, with three thick collars around it, the widest at the bottom. Each collar is a pair of steel discs with a ring of brass teeth between them.",
+   "The lowest collar rests on the cage. A broad golden band runs around the top of the cage, cut with square patterns, and curved golden ribs go down from the band to the base. There is machinery in the dark space between them.",
+   "The base is a heavy ring of black iron around the bottom of the ribs.",
+   "Four thick iron beams stick out from it in a cross, and their tops are marked with jagged, rusty red lines."
+  ]
+ },
+ "events/RainpunkFactory": {
+  "text": [
+   "A tall, square wooden workshop with no roof, with fire rising out of the top and a big boiler lying on the ground beside it.",
+   "Three large wheels stand upright in a row inside the open top and stick up above the walls. They have brass teeth and spokes.",
+   "A tall column of orange flame rises from between them, with golden sparks and a thin trail of gray smoke.",
+   "The walls are yellow planks with a strip of green along the bottom, inside a heavy frame of dark iron, and the whole building stands on short, thick posts.",
+   "At the front, a red door with black bands opens onto a tilted wooden porch, and a small ladder leans crookedly against the edge of the porch.",
+   "The boiler lies on its side. It has a rounded blue front with glowing slots in it, and a grinning golden frog's face on each side.",
+   "One pipe runs from the top of the boiler into the workshop wall, and a broken piece of another lies on the ground in front."
+  ]
+ },
+ "events/Black Stag": {
+  "text": [
+   "A dark blue-gray stag with glowing red antlers and a face of bare bone, standing with its head held high.",
+   "The antlers are dark where they leave the head, then turn bright red. They curve far out to the sides and branch upward into sharp points.",
+   "Between them hangs a four-pointed star of golden light, with a red glow around it.",
+   "The face is a pale, cracked skull, with a dark nose and large, bright red eyes ringed in shadow.",
+   "A thick, shaggy blue-gray mane covers the neck and chest.",
+   "The body is strong and smooth, and the legs darken to near black at the hooves.",
+   "Yellow light glows on the ground under the stag, and gold and orange sparks drift up. Broad, curved streaks of yellow light circle around the whole animal."
+  ]
+ },
+ "events/Gold Stag": {
+  "text": [
+   "A golden stag with glowing antlers, standing with its head held high.",
+   "The antlers are pale, bright yellow. They curve far out to the sides and branch upward into long, sharp points.",
+   "A star with four long points shines between them, with a bright golden glow around it.",
+   "The stag's face is dark and smooth, a smoky blue with fine cracks, with brown markings around the brow and narrow, bright blue eyes.",
+   "A thick, curly white mane covers the neck and chest.",
+   "The coat is warm gold over a strong, broad body and turns brown down the legs, and the tail is short and fluffy.",
+   "Golden light glows on the ground under the stag, and tiny yellow lights float around it. Broad, curved streaks of yellow light circle through the air on either side."
+  ]
+ },
+ "events/White Stag": {
+  "text": [
+   "A white stag with glowing green antlers, standing calmly with its head held high.",
+   "The antlers curve far out to the sides and then split into slender upright points. They are pale green near the head and bright green toward the tips.",
+   "A cloud of green light surrounds them, with a golden, four-pointed star shining in the middle.",
+   "The stag's face is long, narrow and silver, and its eyes are bright green, without pupils.",
+   "The fur on its neck and chest is thick and curly, with blue-gray shadows in it.",
+   "The body is sturdy and pure white, with a small tuft of a tail, and the legs turn gray from the knee down.",
+   "Amber light glows on the ground under the stag, and small golden sparks rise through the air. A curved streak of yellow light circles around it."
+  ]
+ },
+ "events/Ghost Treasure Stag": {
+  "text": [
+   "The ghost of a stag, made of bright blue light, standing calmly with its head up.",
+   "The glow is strongest along its outline, and the inside of the body is softer and darker.",
+   "The antlers curve out to the sides and fork up into thin, sharp points, and they turn red toward the tips.",
+   "A golden star shines between them, in a round, warm glow.",
+   "The stag's face is long and bony and cracked all over, with dark eye sockets and a faint red gleam in them.",
+   "Shaggy fur can be made out down the neck and chest.",
+   "Its legs turn white at the bottom, where golden light glows on the ground. All around it, thin streaks of pale blue light rise into the air, with tiny points of gold and blue drifting among them."
+  ]
+ },
+ "events/Gargoyle": {
+  "text": [
+   "A tall stone statue of a lady in a long, wide gown, with the head of a bat and wings for hands.",
+   "Her ears are very large and stand straight up. Below them her face is all snout and mouth, wrinkled and without visible eyes, and her jaws are open to show sharp fangs.",
+   "She stands very upright, with a narrow waist, rounded, puffed-up shoulders and a close-fitting top cut to a deep V.",
+   "Her arms come down at the front of her skirt, and there her hands turn into wings. Long, bony fingers reach almost to the ground, with stone skin between them that covers both sides of the skirt.",
+   "Behind her the skirt hangs in layers of long, pointed panels, down to a low, round, uneven base.",
+   "The stone is blue-gray and finely cracked. There is dark red in the hollows and along the edges of the wings, and a large bright red stain between her shoulders."
+  ]
+ },
+ "events/Giant Stormbird": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A huge blue bird standing over her eggs, in a wide nest on top of a pale boulder.",
+   "She is part raven and part dragon, with ragged, dark blue feathers, a spiky crest and a heavy, hooked silver beak.",
+   {
+    "working=no": "The bird's head is raised and her beak is closed, and her small, bright blue eyes watch the land around her.",
+    "working=yes": "The bird crouches low over the nest with her neck stretched out and her beak wide open in an angry scream, and her small eyes shine bright blue."
+   },
+   "Her wings are bare, leathery skin, violet along the arm and pale blue-gray beneath. They curve out on both sides and hang down past the edge of the nest.",
+   "A long tail of pointed feathers sticks out behind her.",
+   "In front of her dark, clawed feet lie three speckled, pale turquoise eggs.",
+   "The nest is a shallow bowl of packed brown twigs, with crooked roots sticking out around its edge.",
+   "The boulder beneath it is narrower than the nest. It is whitish rock stained with yellow and green, with smaller stones around the bottom."
+  ]
+ },
+ "events/Stormforge": {
+  "text": [
+   "A small, dark forge of black stone and gold, in two parts: a low building with a rounded roof, and a tower with a tall chimney joined to its side.",
+   "The roof of the building is covered in overlapping, pointed black plates. Set into the front of it is an iron grille with five slots, and bright orange fire shows through them.",
+   "Below the grille, in the front wall, a heavy golden arch frames a short flight of stone steps, which lead up to a second glowing grille.",
+   "The tower has tall, thin strips of glowing orange running down it. Its chimney is deep red, narrows toward the top and ends in a wide golden rim.",
+   "A fat black pipe comes out of the tower, runs along the top of the rounded roof and bends down at the far end.",
+   "An iron anvil stands on the ground by the tower.",
+   "Pale blue, ghostly light drifts around the forge. It rises in streaks behind the roof and beside the anvil, and hangs as a blue mist in the archway."
+  ]
+ },
+ "events/Termite Burrow": {
+  "text": [
+   "A tall, steep cone of brown earth, full of round holes.",
+   "Its sides are deeply grooved from top to bottom.",
+   "The top ends in a group of small, jagged peaks, and lower down, narrower peaks stand against the sides at different heights.",
+   "The holes are black and go all the way around, small near the top and wider toward the bottom.",
+   "Around the bottom lies a ring of dug-up, reddish-brown soil and stones, with a ragged edge. No insects are in sight."
+  ]
+ },
+ "events/Toxic Slug": {
+  "text": [
+   "A fat, warty green monster, half slug and half toad, rising out of a small pool of glowing slime with a ring of gray boulders around it.",
+   "The monster's skin hangs in thick, wet folds, olive green on the sides and cream on the throat and belly.",
+   "Its mouth is wide open, with small fangs above and a lower jaw full of long, dark blue spikes that stick outward.",
+   "Two long, dark feelers with round knobs at the ends wave above its bulging eyes.",
+   "A ragged, spiny, bright blue fin runs down its back.",
+   "The pool is bright yellow-green, and its light and fumes drift up over the monster and the rocks.",
+   "One of the boulders is a tall, pointed slab that stands high behind the monster, and leafy green plants grow along the outside of the ring."
+  ]
+ },
+ "events/Glade Trader - The Hermit": {
+  "text": [
+   "A lean, horned fox in fine teal armor, standing beside a heavy wooden cart.",
+   "His face is bright orange, with a white jaw and bright blue eyes, and two long teal horns curve up and back from his head.",
+   "He wears a fitted breastplate and broad shoulder guards of shiny teal, edged in curling copper, with leaf-shaped plates hanging from the shoulders.",
+   "Below a brown belt, his baggy teal trousers are patched with leather and gathered at the knee, with a swirling black and gold emblem on each thigh.",
+   "His arms are covered in white fur, with long black hands, and his feet are black and bare.",
+   "The cart beside him is open at the top, with four big wheels strapped with iron, thick, square corner posts and curved wooden sides. A plank ramp leads down from one end.",
+   "It is full of crates, pots and sacks, with a pickaxe, a shovel and a roll of blue cloth.",
+   "Next to the cart is a rough log bench with a metal pot on it."
+  ]
+ },
+ "events/Glade Trader - The Seer": {
+  "text": [
+   "A slender, horned fox woman, standing beside an open wagon full of pots and sacks.",
+   "She has a narrow orange and white face, a dark nose and bright blue eyes, and two long blue-gray horns curve back from her brow.",
+   "Her orange hair hangs down behind her in overlapping, pointed tufts.",
+   "She wears a light green top with a leafy shoulder guard, a red-brown waistband and tight green leggings with a pattern of dark leaf veins.",
+   "Her arms are white, with pointed tufts at the elbows and long black hands, and behind her is a thick tail striped in orange and white.",
+   "The wagon is a low, open box of golden wood on four spoked wheels with iron rims, and deep green cloth hangs along each side.",
+   "Inside it are big silvery pots, crates, patched sacks and a roll of blue cloth.",
+   "At the front, two thick beams stick out with a spiky iron chain hanging between them, and at the back is a tilted tailgate of old planks."
+  ]
+ },
+ "events/Glade Trader - The Shaman": {
+  "text": [
+   "A stooping lizard in a wide straw hat, holding out a glowing lantern beside a covered wagon.",
+   "The hat is round, with a metal point in the middle, and only the tip of his long, hooked brown snout and his pale lower jaw show beneath it.",
+   "He wears a dark purple tunic crossed over at the chest, with ragged points at the shoulders, and a shaggy, rust-colored pelt across his back. His trousers are baggy, and his boots are tall and dark.",
+   "His arms and hands are wrapped in gray bandages, and so is the long tail that sticks out behind him.",
+   "The lantern gives off warm orange light.",
+   "His wagon is tall and open-sided, on four solid wooden wheels with blue-green metal rims. Bright purple cloth is stretched over the curved ribs of its roof.",
+   "Crates, pots and sacks are packed inside, and a plank ramp leads up at one end.",
+   "Next to it is a small log bench with a clay jar on it."
+  ]
+ },
+ "events/War Beast Cage": {
+  "text": [
+   "A large iron cage with one side torn open, and two bodies and heaps of bones lying around it.",
+   "The cage is a box a little longer than it is wide, big enough for a bear, built of thick blue-gray beams with a blunt spike on every corner. The long beams are bent out of shape.",
+   "One whole long side is open, and the gate lies flat on the ground in front of it, a heavy grid of bars with pointed tips.",
+   "The bodies lie on either side of the gate, face down with their arms stretched out.",
+   "One is dressed in a hooded yellow coat and boots, and an axe lies near one hand.",
+   "The other is a lizard in dark clothes, with a shaggy, rust-colored pelt across the shoulders, a wide, round straw hat over the head and a long, bandaged tail.",
+   "Near the lizard's head, among the big, pale bones, are a skull, a round wooden shield and a sword stuck upright in the ground."
+  ]
+ },
+ "events/Wildfire": {
+  "text": [
+   "A huge monster's skull, floating in the air in the middle of a large fire, with its lower jaw hanging separately beneath it.",
+   "The bone is blue and violet, wrinkled and pitted, with glowing orange edges.",
+   "The top of the skull is a long, smooth dome that curves back and widens toward the rear.",
+   "Low on the face are two small, slanting, glowing orange eyes, close together in an angry scowl.",
+   "On either side of them a heavy cheekbone curves back to a hooked end.",
+   "The lower jaw is not joined to the rest at all. It is shaped like a V, with two tall fangs at the front and a few shorter teeth behind them.",
+   "Fire comes through every hollow in the bone and rises high behind the skull. It is bright yellow in the middle, then orange, then ragged red at the edges, and it lights up the ground below."
+  ]
+ }
+}

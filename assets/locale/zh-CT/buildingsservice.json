@@ -1,0 +1,22 @@
+{
+  "buildingsservice.section.bait": "魚餌",
+  "buildingsservice.section.view": "檢視",
+  "buildingsservice.house.empty": "空位",
+  "buildingsservice.house.locked": "已鎖定",
+  "buildingsservice.service.free": "不消耗貨物",
+  "buildingsservice.service.no_species": "無",
+  "buildingsservice.ponds.none": "無",
+  "buildingsservice.service.species": "有需求的種族：{species}",
+  "buildingsservice.effect.active": "生效中",
+  "buildingsservice.effect.workers": "所需工人：{workers}",
+  "buildingsservice.poro.effect": "{percent} 起",
+  "buildingsservice.poro.feed": "{goods}，可達 {percent}",
+  "buildingsservice.poro.change": "更換貨物",
+  "buildingsservice.bait.mode": "魚餌模式",
+  "buildingsservice.goods.minimum_value": "儲備 {amount}",
+  "buildingsservice.goods.keep": "啟用儲備",
+  "buildingsservice.goods.tracked": "已追蹤",
+  "buildingsservice.view.clear": "清除搜尋",
+  "buildingsservice.effect.inactive": "未生效",
+  "buildingsservice.shrine.used": "總使用次數：{count}"
+}

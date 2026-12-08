@@ -1,0 +1,23 @@
+{
+  "buildingsservice.section.bait": "Csali",
+  "buildingsservice.section.goods": "Áruk",
+  "buildingsservice.section.view": "Nézet",
+  "buildingsservice.house.empty": "Üres hely",
+  "buildingsservice.house.locked": "Zárolt",
+  "buildingsservice.service.free": "Nem fogyaszt árut",
+  "buildingsservice.service.no_species": "egyik faj sem",
+  "buildingsservice.ponds.none": "Nincs",
+  "buildingsservice.service.species": "Igénylik: {species}",
+  "buildingsservice.effect.active": "aktív",
+  "buildingsservice.effect.workers": "szükséges munkások: {workers}",
+  "buildingsservice.poro.effect": "ettől: {percent}",
+  "buildingsservice.poro.feed": "{goods}, utána {percent}",
+  "buildingsservice.poro.change": "Áru cseréje",
+  "buildingsservice.bait.mode": "Csali mód",
+  "buildingsservice.goods.minimum_value": "tartalék {amount}",
+  "buildingsservice.goods.keep": "Tartalék érvényben",
+  "buildingsservice.goods.tracked": "követett",
+  "buildingsservice.view.clear": "Keresés törlése",
+  "buildingsservice.effect.inactive": "nem aktív",
+  "buildingsservice.shrine.used": "eddigi használat: {count}"
+}

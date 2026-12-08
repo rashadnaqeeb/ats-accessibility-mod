@@ -1,0 +1,1628 @@
+{
+  "plurals.times": {
+    "other": "{name} {count}곳"
+  },
+  "plurals.grass.Grass": {
+    "other": "비옥토 {count}칸"
+  },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "other": "고대 원생 밀 {count}곳"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "other": "죽은 바다괴수 {count}마리"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "other": "거대 원생 곰팡이 {count}개"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "other": "무성한 돌 노드(대형) {count}곳"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "other": "무성한 돌 노드(소형) {count}곳"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "other": "갈대밭(대형) {count}곳"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "other": "갈대밭(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "other": "진흙 노드(대형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "other": "진흙 노드(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "other": "바다 골수 노드(대형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "other": "바다 골수 노드(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "other": "돌 노드(대형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "other": "돌 노드(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "other": "돌 노드(소형) {count}곳"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "other": "아마밭(대형) {count}곳"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "other": "아마밭(소형) {count}곳"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "other": "거머리 무리어미(대형) {count}마리"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "other": "거머리 무리어미(소형) {count}마리"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "other": "혀벌레 소굴(대형) {count}곳"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "other": "혀벌레 소굴(소형) {count}곳"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "other": "풀뚜껑 버섯(대형) {count}곳"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "other": "풀뚜껑 버섯(소형) {count}곳"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "other": "뱀 소굴(대형) {count}곳"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "other": "뱀 소굴(소형) {count}곳"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "other": "약초 노드(대형) {count}곳"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "other": "약초 노드(소형) {count}곳"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "other": "늪지 밀밭(대형) {count}곳"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "other": "늪지 밀밭(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "other": "이슬딸기 덤불(대형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "other": "이슬딸기 덤불(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "other": "소금쟁이 껍질(대형) {count}개"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "other": "소금쟁이 껍질(소형) {count}개"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "other": "피 흘리는 이빨 버섯(대형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "other": "피 흘리는 이빨 버섯(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "other": "뿌리채소 노드(대형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "other": "뿌리채소 노드(소형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "other": "소우새 둥지(대형) {count}곳"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "other": "소우새 둥지(소형) {count}곳"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "other": "이끼 브로콜리밭(대형) {count}곳"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "other": "이끼 브로콜리밭(소형) {count}곳"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "other": "미끈껍데기 무리어미(대형) {count}마리"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "other": "미끈껍데기 무리어미(소형) {count}마리"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "other": "혀벌레 소굴(대형) {count}곳"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "other": "혀벌레 소굴(소형) {count}곳"
+  },
+  "plurals.ore.Coal Ore": {
+    "other": "탄맥 {count}곳"
+  },
+  "plurals.ore.Copper Ore": {
+    "other": "구리 광맥 {count}곳"
+  },
+  "plurals.ore.Salt Ore": {
+    "other": "소금 광맥 {count}곳"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "other": "청명기 물 간헐천 {count}곳"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "other": "소우기 물 간헐천 {count}곳"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "other": "폭풍기 물 간헐천 {count}곳"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "other": "조류 연못(대형) {count}곳"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "other": "조류 연못(소형) {count}곳"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "other": "선더피시 연못(대형) {count}곳"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "other": "선더피시 연못(소형) {count}곳"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "other": "코퍼핀 송어 연못(대형) {count}곳"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "other": "코퍼핀 송어 연못(소형) {count}곳"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "other": "깊은 연못 {count}곳"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "other": "각인된 돌기둥 {count}기"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "other": "각인된 돌기둥 {count}기"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "other": "각인된 돌기둥 {count}기"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "other": "각인된 돌기둥 {count}기"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "other": "각인된 돌기둥 {count}기"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "other": "각인된 돌기둥 {count}기"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "other": "각인된 돌기둥 {count}기"
+  },
+  "plurals.building.Path": {
+    "other": "오솔길 {count}칸"
+  },
+  "plurals.building.Paved Road": {
+    "other": "포장도로 {count}칸"
+  },
+  "plurals.building.Farmfield": {
+    "other": "경작지 {count}칸"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "other": "나무꾼 야영지 {count}곳"
+  },
+  "plurals.building.Rain Catcher": {
+    "other": "빗물 저장소 {count}곳"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "other": "고급 빗물 저장소 {count}곳"
+  },
+  "plurals.building.Fence": {
+    "other": "울타리 {count}개"
+  },
+  "plurals.building.Barrels": {
+    "other": "나무통 {count}개"
+  },
+  "plurals.building.Lamp": {
+    "other": "램프 {count}개"
+  },
+  "plurals.building.Crates": {
+    "other": "궤짝 {count}개"
+  },
+  "plurals.building.Road Sign": {
+    "other": "표지판 {count}개"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "other": "빗물공학 나무통 {count}개"
+  },
+  "plurals.building.Water Barrels": {
+    "other": "저수통 {count}개"
+  },
+  "plurals.building.CornerFence": {
+    "other": "울타리 모서리 {count}개"
+  },
+  "plurals.building.Alchemist Hut": {
+    "other": "연금술사 오두막 {count}채"
+  },
+  "plurals.building.Artisan": {
+    "other": "공방 {count}곳"
+  },
+  "plurals.building.Brewery": {
+    "other": "양조장 {count}곳"
+  },
+  "plurals.building.Brick Oven": {
+    "other": "벽돌 화덕 {count}개"
+  },
+  "plurals.building.Brickyard": {
+    "other": "벽돌 공장 {count}곳"
+  },
+  "plurals.building.Carpenter": {
+    "other": "목공소 {count}곳"
+  },
+  "plurals.building.Clothier": {
+    "other": "재봉실 {count}곳"
+  },
+  "plurals.building.Cobbler": {
+    "other": "구두 수선공 {count}곳"
+  },
+  "plurals.building.Cooperage": {
+    "other": "통 제조장 {count}곳"
+  },
+  "plurals.building.Distillery": {
+    "other": "증류소 {count}곳"
+  },
+  "plurals.building.Druid": {
+    "other": "드루이드 오두막 {count}채"
+  },
+  "plurals.building.Kiln": {
+    "other": "가마 {count}개"
+  },
+  "plurals.building.Leatherworks": {
+    "other": "가죽공방 {count}곳"
+  },
+  "plurals.building.Lumbermill": {
+    "other": "제재소 {count}곳"
+  },
+  "plurals.building.Manufactory": {
+    "other": "제조소 {count}곳"
+  },
+  "plurals.building.Press": {
+    "other": "압착기 {count}대"
+  },
+  "plurals.building.Provisioner": {
+    "other": "식량 공급소 {count}곳"
+  },
+  "plurals.building.Scribe": {
+    "other": "필경소 {count}곳"
+  },
+  "plurals.building.Smelter": {
+    "other": "제련소 {count}곳"
+  },
+  "plurals.building.Smithy": {
+    "other": "대장간 {count}곳"
+  },
+  "plurals.building.Stamping Mill": {
+    "other": "도광기 {count}대"
+  },
+  "plurals.building.Supplier": {
+    "other": "보급업자 {count}곳"
+  },
+  "plurals.building.Tea House": {
+    "other": "찻집 {count}곳"
+  },
+  "plurals.building.Tinctury": {
+    "other": "배합소 {count}곳"
+  },
+  "plurals.building.Tinkerer": {
+    "other": "용접소 {count}곳"
+  },
+  "plurals.building.Toolshop": {
+    "other": "공구점 {count}곳"
+  },
+  "plurals.building.Weaver": {
+    "other": "방직소 {count}곳"
+  },
+  "plurals.building.Workshop": {
+    "other": "작업장 {count}곳"
+  },
+  "plurals.building.Harvester Camp": {
+    "other": "수확꾼 야영지 {count}곳"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "other": "석공 야영지 {count}곳"
+  },
+  "plurals.building.Blight Post": {
+    "other": "파멸 초소 {count}곳"
+  },
+  "plurals.building.Crude Workstation": {
+    "other": "조잡한 작업대 {count}개"
+  },
+  "plurals.building.Makeshift Post": {
+    "other": "간이 우체국 {count}곳"
+  },
+  "plurals.building.Apothecary": {
+    "other": "약방 {count}곳"
+  },
+  "plurals.building.Bakery": {
+    "other": "빵집 {count}곳"
+  },
+  "plurals.building.Beanery": {
+    "other": "음식점 {count}곳"
+  },
+  "plurals.building.Butcher": {
+    "other": "도축장 {count}곳"
+  },
+  "plurals.building.Cellar": {
+    "other": "저장고 {count}곳"
+  },
+  "plurals.building.Cookhouse": {
+    "other": "취사장 {count}곳"
+  },
+  "plurals.building.Furnace": {
+    "other": "용광로 {count}개"
+  },
+  "plurals.building.Granary": {
+    "other": "곡창 {count}곳"
+  },
+  "plurals.building.Grill": {
+    "other": "석쇠집 {count}곳"
+  },
+  "plurals.building.Pantry": {
+    "other": "식품 저장실 {count}곳"
+  },
+  "plurals.building.Rain Mill": {
+    "other": "빗물 제분소 {count}곳"
+  },
+  "plurals.building.Ranch": {
+    "other": "목장 {count}곳"
+  },
+  "plurals.building.Smokehouse": {
+    "other": "훈제장 {count}곳"
+  },
+  "plurals.building.Cannery": {
+    "other": "통조림 공장 {count}곳"
+  },
+  "plurals.building.Forager's Camp": {
+    "other": "채취꾼 야영지 {count}곳"
+  },
+  "plurals.building.Trapper's Camp": {
+    "other": "덫사냥꾼 야영지 {count}곳"
+  },
+  "plurals.building.Fishing Hut": {
+    "other": "낚시 오두막 {count}채"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "other": "약초꾼 야영지 {count}곳"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "other": "소형 채취꾼 야영지 {count}곳"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "other": "소형 덫사냥꾼 야영지 {count}곳"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "other": "소형 약초꾼 야영지 {count}곳"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "other": "소형 낚시 오두막 {count}채"
+  },
+  "plurals.building.Field Kitchen": {
+    "other": "야외 조리대 {count}개"
+  },
+  "plurals.building.Shelter": {
+    "other": "쉼터 {count}채"
+  },
+  "plurals.building.Beaver House": {
+    "other": "비버의 집 {count}채"
+  },
+  "plurals.building.Human House": {
+    "other": "인간의 집 {count}채"
+  },
+  "plurals.building.Lizard House": {
+    "other": "도마뱀의 집 {count}채"
+  },
+  "plurals.building.Harpy House": {
+    "other": "하피의 집 {count}채"
+  },
+  "plurals.building.Fox House": {
+    "other": "여우의 집 {count}채"
+  },
+  "plurals.building.Frog House": {
+    "other": "개구리의 집 {count}채"
+  },
+  "plurals.building.Bath House": {
+    "other": "목욕탕 {count}곳"
+  },
+  "plurals.building.Clan Hall": {
+    "other": "일족 전당 {count}곳"
+  },
+  "plurals.building.Academy": {
+    "other": "학술원 {count}곳"
+  },
+  "plurals.building.Forum": {
+    "other": "회관 {count}곳"
+  },
+  "plurals.building.Guild House": {
+    "other": "길드 회당 {count}곳"
+  },
+  "plurals.building.Market": {
+    "other": "시장 {count}곳"
+  },
+  "plurals.building.Monastery": {
+    "other": "수도원 {count}곳"
+  },
+  "plurals.building.Tavern": {
+    "other": "선술집 {count}곳"
+  },
+  "plurals.building.Tea Doctor": {
+    "other": "약차의원 {count}곳"
+  },
+  "plurals.building.Temple": {
+    "other": "사원 {count}곳"
+  },
+  "plurals.building.Altar": {
+    "other": "버림받은 제단 {count}개"
+  },
+  "plurals.building.Trading Post": {
+    "other": "교역소 {count}곳"
+  },
+  "plurals.building.Seal": {
+    "other": "고대 봉인 {count}개"
+  },
+  "plurals.building.Port": {
+    "other": "소금쟁이 항구 {count}곳"
+  },
+  "plurals.building.Biome Poro": {
+    "other": "거대 솜털부리 {count}마리"
+  },
+  "plurals.building.Bat House": {
+    "other": "박쥐의 집 {count}채"
+  },
+  "plurals.building.Biome Perk Crafter": {
+    "other": "주춧돌 가열로 {count}개"
+  },
+  "plurals.relic.Blight Bomb": {
+    "other": "파멸 폭탄 {count}개"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "other": "연회장 {count}곳"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "other": "연회장 {count}곳"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "other": "연회장 {count}곳"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "other": "고대 매장지 {count}곳"
+  },
+  "plurals.relic.AncientGate": {
+    "other": "어둠의 관문 {count}개"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "other": "고대 성소 {count}곳"
+  },
+  "plurals.relic.AncientTemple": {
+    "other": "잊힌 태양 사원 {count}곳"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "other": "버림받은 지하묘실 {count}곳"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "other": "열린 금고실 {count}곳"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "other": "고대 성소 {count}곳"
+  },
+  "plurals.relic.Scorpion 1": {
+    "other": "고고학 발견 {count}곳"
+  },
+  "plurals.relic.Scorpion 2": {
+    "other": "고고학 발굴 {count}곳"
+  },
+  "plurals.relic.Scorpion 3": {
+    "other": "고고학 복원 {count}곳"
+  },
+  "plurals.relic.Snake 1": {
+    "other": "고고학 발견 {count}곳"
+  },
+  "plurals.relic.Snake 2": {
+    "other": "고고학 발굴 {count}곳"
+  },
+  "plurals.relic.Snake 3": {
+    "other": "고고학 복원 {count}곳"
+  },
+  "plurals.relic.Spider 1": {
+    "other": "고고학 발견 {count}곳"
+  },
+  "plurals.relic.Spider 2": {
+    "other": "고고학 발굴 {count}곳"
+  },
+  "plurals.relic.Spider 3": {
+    "other": "고고학 복원 {count}곳"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "other": "혈화(복제) {count}송이"
+  },
+  "plurals.relic.Blightrot": {
+    "other": "혈화 {count}송이"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "other": "파멸거름 가마솥 {count}개"
+  },
+  "plurals.relic.Camp_T1": {
+    "other": "소형 야영장 {count}곳"
+  },
+  "plurals.relic.Camp_T2": {
+    "other": "대형 야영장 {count}곳"
+  },
+  "plurals.relic.Caravan_T1": {
+    "other": "파괴된 소규모 대상단 {count}곳"
+  },
+  "plurals.relic.Caravan_T2": {
+    "other": "파괴된 대규모 대상단 {count}곳"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "other": "상인의 비밀 묘지 {count}곳"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "other": "버려진 소형 상자 {count}개"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "other": "버려진 중형 상자 {count}개"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "other": "버려진 대형 상자 {count}개"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "other": "유령 보관함 {count}개"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "other": "유령 보관함 {count}개"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "other": "변질된 대상단 {count}곳"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "other": "진흙 노드(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "other": "진흙 노드(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "other": "이슬딸기 덤불(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "other": "이슬딸기 덤불(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "other": "아마밭(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "other": "아마밭(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "other": "약초 노드(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "other": "약초 노드(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "other": "거머리 무리어미(대형) {count}마리"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "other": "거머리 무리어미(소형) {count}마리"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "other": "풀뚜껑 버섯(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "other": "풀뚜껑 버섯(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "other": "고대 원생 밀 {count}곳"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "other": "죽은 바다괴수 {count}마리"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "other": "거대 원생 곰팡이 {count}개"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "other": "이끼 브로콜리밭(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "other": "이끼 브로콜리밭(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "other": "풀뚜껑 버섯(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "other": "풀뚜껑 버섯(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "other": "갈대밭(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "other": "갈대밭(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "other": "뿌리채소 노드(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "other": "뿌리채소 노드(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "other": "바다 골수 노드(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "other": "바다 골수 노드(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "other": "미끈껍데기 무리어미(대형) {count}마리"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "other": "미끈껍데기 무리어미(소형) {count}마리"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "other": "뱀 소굴(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "other": "뱀 소굴(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "other": "돌 노드(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "other": "돌 노드(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "other": "소우새 둥지(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "other": "소우새 둥지(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "other": "늪지 밀밭(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "other": "늪지 밀밭(소형) {count}곳"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "other": "혀벌레 소굴(대형) {count}곳"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "other": "혀벌레 소굴(소형) {count}곳"
+  },
+  "plurals.relic.Decay Altar": {
+    "other": "부패의 제단 {count}개"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "other": "어인의 동굴 {count}곳"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "other": "어인의 등대 {count}곳"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "other": "어인 전초기지 {count}곳"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "other": "어인 점쟁이 {count}명"
+  },
+  "plurals.relic.Fishmen Totem": {
+    "other": "어인의 토템 {count}개"
+  },
+  "plurals.relic.Rain Totem": {
+    "other": "비의 혼령 토템 {count}개"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "other": "거부의 토템 {count}개"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "other": "조화의 혼령 제단 {count}개"
+  },
+  "plurals.relic.Infected Mole": {
+    "other": "감염된 배수 두더지 {count}마리"
+  },
+  "plurals.relic.Infected Tree": {
+    "other": "메마른 나무 {count}그루"
+  },
+  "plurals.relic.Kelpie": {
+    "other": "강 켈피 {count}마리"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "other": "상선의 난파 {count}곳"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "other": "배고픈 안개벌레 {count}마리"
+  },
+  "plurals.relic.Mole": {
+    "other": "배수 두더지 {count}마리"
+  },
+  "plurals.relic.Monolith": {
+    "other": "첨탑 {count}기"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "other": "유해 기계 {count}대"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "other": "석화한 나무 {count}그루"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "other": "연기를 뿜는 기계 {count}대"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "other": "새는 가마솥 {count}개"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "other": "번개 포획기 {count}대"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "other": "파괴된 빗물공학 주조소 {count}곳"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "other": "빗물공학 드릴 {count}대"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "other": "빗물공학 드릴 {count}대"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "other": "빗물공학 드릴 {count}대"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "other": "빗물공학 드릴 {count}대"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "other": "귀신 들린 박쥐의 집 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "other": "귀신 들린 비버의 집 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "other": "귀신 들린 양조장 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "other": "귀신 들린 저장고 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "other": "귀신 들린 통 제조장 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "other": "귀신 들린 드루이드 오두막 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "other": "귀신 들린 여우의 집 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "other": "귀신 들린 개구리의 집 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "other": "귀신 들린 길드 회당 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "other": "귀신 들린 하피의 집 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "other": "귀신 들린 약초 농원 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "other": "귀신 들린 인간의 집 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "other": "귀신 들린 가죽공방 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "other": "귀신 들린 도마뱀의 집 {count}채"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "other": "귀신 들린 시장 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "other": "귀신 들린 빗물 제분소 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "other": "귀신 들린 소농장 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "other": "귀신 들린 제련소 {count}곳"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "other": "귀신 들린 사원 {count}곳"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "other": "학술원 {count}곳"
+  },
+  "plurals.relic.Ruined Academy": {
+    "other": "학술원 {count}곳"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "other": "고급 빗물 저장소 {count}곳"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "other": "고급 빗물 저장소 {count}곳"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "other": "연금술사 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "other": "연금술사 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "other": "약방 {count}곳"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "other": "약방 {count}곳"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "other": "공방 {count}곳"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "other": "공방 {count}곳"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "other": "빵집 {count}곳"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "other": "빵집 {count}곳"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "other": "박쥐의 집 {count}채"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "other": "박쥐의 집 {count}채"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "other": "목욕탕 {count}곳"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "other": "목욕탕 {count}곳"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "other": "음식점 {count}곳"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "other": "음식점 {count}곳"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "other": "비버의 집 {count}채"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "other": "비버의 집 {count}채"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "other": "대형 쉼터 {count}채"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "other": "대형 쉼터 {count}채"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "other": "양조장 {count}곳"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "other": "양조장 {count}곳"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "other": "벽돌 화덕 {count}개"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "other": "벽돌 화덕 {count}개"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "other": "벽돌 공장 {count}곳"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "other": "벽돌 공장 {count}곳"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "other": "염수 가공소 {count}곳"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "other": "염수 가공소 {count}곳"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "other": "도축장 {count}곳"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "other": "도축장 {count}곳"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "other": "통조림 공장 {count}곳"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "other": "통조림 공장 {count}곳"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "other": "목공소 {count}곳"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "other": "목공소 {count}곳"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "other": "저장고 {count}곳"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "other": "저장고 {count}곳"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "other": "일족 전당 {count}곳"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "other": "일족 전당 {count}곳"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "other": "진흙 구덩이 {count}곳"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "other": "진흙 구덩이 {count}곳"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "other": "구두 수선공 {count}곳"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "other": "구두 수선공 {count}곳"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "other": "취사장 {count}곳"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "other": "취사장 {count}곳"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "other": "통 제조장 {count}곳"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "other": "통 제조장 {count}곳"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "other": "조잡한 작업대 {count}개"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "other": "증류소 {count}곳"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "other": "증류소 {count}곳"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "other": "드루이드 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Druid": {
+    "other": "드루이드 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "other": "농가 {count}채"
+  },
+  "plurals.relic.Ruined Farm": {
+    "other": "농가 {count}채"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "other": "수도원 {count}곳"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "other": "야외 조리대 {count}개"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "other": "금속공방 {count}곳"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "other": "금속공방 {count}곳"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "other": "낚시 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "other": "낚시 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "other": "낚시 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "other": "채취꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "other": "채취꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "other": "채취꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "other": "회관 {count}곳"
+  },
+  "plurals.relic.Ruined Forum": {
+    "other": "회관 {count}곳"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "other": "여우의 집 {count}채"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "other": "여우의 집 {count}채"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "other": "개구리의 집 {count}채"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "other": "용광로 {count}개"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "other": "용광로 {count}개"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "other": "곡창 {count}곳"
+  },
+  "plurals.relic.Ruined Granary": {
+    "other": "곡창 {count}곳"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "other": "온실 {count}곳"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "other": "온실 {count}곳"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "other": "석쇠집 {count}곳"
+  },
+  "plurals.relic.Ruined Grill": {
+    "other": "석쇠집 {count}곳"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "other": "숲지기 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Grove": {
+    "other": "숲지기 오두막 {count}채"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "other": "길드 회당 {count}곳"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "other": "길드 회당 {count}곳"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "other": "하피의 집 {count}채"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "other": "하피의 집 {count}채"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "other": "수확꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "other": "수확꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "other": "약초 농원 {count}곳"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "other": "약초 농원 {count}곳"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "other": "약초꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "other": "약초꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "other": "약초꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "other": "인간의 집 {count}채"
+  },
+  "plurals.relic.Ruined Human House": {
+    "other": "인간의 집 {count}채"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "other": "가마 {count}개"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "other": "가마 {count}개"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "other": "가죽공방 {count}곳"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "other": "가죽공방 {count}곳"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "other": "도마뱀의 집 {count}채"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "other": "도마뱀의 집 {count}채"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "other": "제재소 {count}곳"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "other": "제재소 {count}곳"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "other": "간이 우체국 {count}곳"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "other": "제조소 {count}곳"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "other": "제조소 {count}곳"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "other": "시장 {count}곳"
+  },
+  "plurals.relic.Ruined Market": {
+    "other": "시장 {count}곳"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "other": "광산 {count}곳"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "other": "수도원 {count}곳"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "other": "수도원 {count}곳"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "other": "식품 저장실 {count}곳"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "other": "식품 저장실 {count}곳"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "other": "대농원 {count}곳"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "other": "대농원 {count}곳"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "other": "압착기 {count}대"
+  },
+  "plurals.relic.Ruined Press": {
+    "other": "압착기 {count}대"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "other": "식량 공급소 {count}곳"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "other": "식량 공급소 {count}곳"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "other": "빗물 저장소 {count}곳"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "other": "빗물 제분소 {count}곳"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "other": "빗물 제분소 {count}곳"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "other": "목장 {count}곳"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "other": "목장 {count}곳"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "other": "필경소 {count}곳"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "other": "필경소 {count}곳"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "other": "재봉실 {count}곳"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "other": "재봉실 {count}곳"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "other": "쉼터 {count}채"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "other": "쉼터 {count}채"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "other": "소농장 {count}곳"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "other": "소농장 {count}곳"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "other": "제련소 {count}곳"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "other": "제련소 {count}곳"
+  },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "other": "대장간 {count}곳"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "other": "대장간 {count}곳"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "other": "훈제장 {count}곳"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "other": "훈제장 {count}곳"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "other": "도광기 {count}대"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "other": "도광기 {count}대"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "other": "석공 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "other": "석공 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "other": "소형 저장소 {count}곳"
+  },
+  "plurals.relic.Ruined Storage": {
+    "other": "소형 저장소 {count}곳"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "other": "보급업자 {count}곳"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "other": "보급업자 {count}곳"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "other": "선술집 {count}곳"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "other": "선술집 {count}곳"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "other": "약차의원 {count}곳"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "other": "약차의원 {count}곳"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "other": "찻집 {count}곳"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "other": "찻집 {count}곳"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "other": "사원 {count}곳"
+  },
+  "plurals.relic.Ruined Temple": {
+    "other": "사원 {count}곳"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "other": "현장 공학 작업소 {count}곳"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "other": "배합소 {count}곳"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "other": "배합소 {count}곳"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "other": "용접소 {count}곳"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "other": "용접소 {count}곳"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "other": "공구점 {count}곳"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "other": "공구점 {count}곳"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "other": "교역소 {count}곳"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "other": "덫사냥꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "other": "덫사냥꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "other": "덫사냥꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "other": "방직소 {count}곳"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "other": "방직소 {count}곳"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "other": "나무꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "other": "나무꾼 야영지 {count}곳"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "other": "작업장 {count}곳"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "other": "작업장 {count}곳"
+  },
+  "plurals.relic.Black Stag": {
+    "other": "검은 보물 사슴 {count}마리"
+  },
+  "plurals.relic.Gold Stag": {
+    "other": "황금 보물 사슴 {count}마리"
+  },
+  "plurals.relic.White Stag": {
+    "other": "왕실 보물 사슴 {count}마리"
+  },
+  "plurals.relic.Gargoyle": {
+    "other": "석화한 가고일 {count}개"
+  },
+  "plurals.relic.Giant Stormbird": {
+    "other": "거대 폭풍새 둥지 {count}곳"
+  },
+  "plurals.relic.Stormforge": {
+    "other": "소형 폭풍벼림 {count}개"
+  },
+  "plurals.relic.Termite Burrow": {
+    "other": "돌니 흰개미굴 {count}곳"
+  },
+  "plurals.relic.Toxic Slug": {
+    "other": "럴커 {count}마리"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "other": "떠돌이 상인 - 은둔자 {count}명"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "other": "떠돌이 상인 - 현자 {count}명"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "other": "떠돌이 상인 - 주술사 {count}명"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "other": "검은 보물 사슴 {count}마리"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "other": "유령 사슴 {count}마리"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "other": "황금 보물 사슴 {count}마리"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "other": "왕실 보물 사슴 {count}마리"
+  },
+  "plurals.relic.War Beast Cage": {
+    "other": "파괴된 전쟁 야수의 우리 {count}개"
+  },
+  "plurals.relic.Wildfire": {
+    "other": "들불 {count}곳"
+  },
+  "plurals.building.Mine": {
+    "other": "광산 {count}곳"
+  },
+  "plurals.building.Plantation": {
+    "other": "대농원 {count}곳"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "소농장 {count}곳"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "약초 농원 {count}곳"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "간헐천 펌프 {count}대"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "소형 저장소 {count}곳"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "부츠 {count}개"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "외투 {count}개"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "나무통 {count}개"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "도자기 {count}개"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "물 부대 {count}개"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "수지 {count}개"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "가죽 {count}개"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "조류 {count}개"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "식물 섬유 {count}개"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "비늘 {count}개"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "갈대 {count}개"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "약초 {count}개"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "밀가루 {count}개"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "곡물 {count}개"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "정화의 불 {count}개"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "들불의 정수 {count}개"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "석탄 {count}개"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "바다 골수 {count}개"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "폭풍기 물 {count}개"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "청명기 물 {count}개"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "소우기 물 {count}개"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "기름 {count}개"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "진흙 {count}개"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "돌 {count}개"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "천 {count}개"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "벽돌 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "건축 자재 꾸러미 {count}개"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "파이프 {count}개"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "판자 {count}개"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "비료 {count}개"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "밑밥 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "작물 꾸러미 {count}개"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "도구 {count}개"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "부품 {count}개"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "목재 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "호화품 꾸러미 {count}개"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "구리 주괴 {count}개"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "구리 광석 {count}개"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "소금 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "공급품 꾸러미 {count}개"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "버섯 {count}개"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "불꽃이슬 {count}개"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "연료봉 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "교역 물품 꾸러미 {count}개"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "농축된 연료 {count}개"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "두루마리 {count}개"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "두루마리 {count}개"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "뿌리채소 {count}개"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "채소 {count}개"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "물고기 {count}개"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "고기 {count}개"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "알 {count}개"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "벌레 {count}개"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "나무딸기 {count}개"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "육포 {count}개"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "죽 {count}개"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "꼬치 {count}개"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "비스킷 {count}개"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "반죽 {count}개"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "파이 {count}개"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "절임 식품 {count}개"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "호박석 {count}개"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "이슬 결정 {count}개"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "염료 {count}개"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "에일 {count}개"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "고대 석판 {count}개"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "식량 비축량 {count}개"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "기계 {count}개"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "가공품 {count}개"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "차 {count}개"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "훈련 장비 {count}개"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "포도주 {count}개"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "향 {count}개"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "번개저주 조각 {count}개"
+  }
+}

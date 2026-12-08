@@ -1,0 +1,19 @@
+{
+	"speech.settings": "Speech",
+	"speech.voice": "Voice",
+	"speech.voice.auto": "Automatic (your screen reader, or the default voice)",
+	"speech.voice.category_auto": "{category}: Default",
+	"speech.voice.not_running": "{voice} (not running)",
+	"speech.voice.unknown": "Unknown voice",
+	"speech.voice.none": "no voice",
+	"speech.category.screen_readers": "Screen readers",
+	"speech.category.sapi5": "SAPI 5",
+	"speech.category.onecore": "OneCore voices",
+	"speech.category.sapi4": "SAPI 4",
+	"speech.category.clipboard": "Clipboard",
+	"speech.params": "Voice settings",
+	"speech.params.rate": "Rate",
+	"speech.params.pitch": "Pitch",
+	"speech.params.volume": "Volume",
+	"speech.reset": "Speech reset to {voice}"
+}

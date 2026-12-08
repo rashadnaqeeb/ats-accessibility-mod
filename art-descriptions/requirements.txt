@@ -1,0 +1,5 @@
+UnityPy==1.25.4
+TypeTreeGeneratorAPI==0.0.10
+moderngl==5.13.0
+numpy==2.5.5
+pillow==13.0.0

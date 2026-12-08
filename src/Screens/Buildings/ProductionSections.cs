@@ -1,0 +1,200 @@
+using System;
+using System.Collections.Generic;
+using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
+using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
+using Eremite.Buildings.UI;
+using Eremite.Buildings.UI.Rainpunk;
+using Eremite.Model;
+using Eremite.View.HUD;
+using Eremite.View.UI;
+using TMPro;
+using UnityEngine;
+
+namespace ATSAccessibility.Screens.Buildings {
+	/// <summary>
+	/// The parts production panels share, each declared from the game's own sub-panel: the goods
+	/// waiting in the building, the ingredients brought to it, rainpunk engines, fuel rods, the
+	/// blight fuel bar and the water readout. A layout calls the ones its panel has.
+	/// </summary>
+	public static class ProductionSections {
+		// ---- produced goods ----
+
+		/// <summary>The goods the building holds until a hauler takes them. Enter asks for a good
+		/// to be collected now (the slot's click); Backspace, or Shift and Enter, asks for it to be
+		/// collected always.</summary>
+		public static void Storage(GraphBuilder b, BuildingStoragePanel storage) {
+			if (!GraphBuilderControls.Shown(storage)) return;
+			bool any = false;
+			foreach (var slot in storage.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				any = true;
+				var held = slot;
+				// Keyed by the good: the game deals the slots out again as goods come and go.
+				Func<string> asked = () => held.constantDeliveryMarker.activeSelf ? Loc.T("buildings.storage.always")
+					: held.deliveryMarker.activeSelf ? Loc.T("buildings.storage.requested") : null;
+				// After a press: what is asked for now, "off" when nothing is. The parts are read
+				// on arrival only, so a press is not answered twice.
+				Func<string> now = () => asked() ?? Loc.T("common.value.off");
+				var node = ControlNodes.Button(held.multiButton, () => Spoken.GoodName(held.good))
+					.WithValue(() => held.good.amount.ToString(), live: false)
+					.WithValue(asked, live: false)
+					.WithResult(held.multiButton, now)
+					.WithModifiedClick(held.multiButton, ClickModifier.More, now)
+					.WithThing(() => held.good);
+				b.AddItem(BuildingNodes.Id(storage, "good:" + held.good.name), node);
+			}
+			if (!any) b.Line(storage, "empty", () => Loc.T("buildings.empty"));
+		}
+
+		// ---- ingredients ----
+
+		/// <summary>The ingredients already carried into the building. Enter on one sends it back
+		/// to the warehouse (the slot's own button).</summary>
+		public static void IngredientsStorage(GraphBuilder b, Component panel, IList<IngredientsStorageSlot> slots) {
+			if (!GraphBuilderControls.Shown(panel)) return;
+			bool any = false;
+			foreach (var slot in slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				any = true;
+				var held = slot;
+				// Keyed by the good: a slot passes to the next good when one runs out.
+				b.AddItem(BuildingNodes.Id(panel, "good:" + held.good.name),
+					ControlNodes.Button(held.removeButton, () => Loc.T("buildings.ingredients.return", new { goods = Spoken.Good(held.good) }))
+						.WithThing(() => held.good));
+			}
+			if (!any) b.Line(panel, "empty", () => Loc.T("buildings.empty"));
+		}
+
+		// ---- rainpunk ----
+
+		/// <summary>A workshop's rainpunk: the unlock button while it is locked; otherwise one
+		/// line per engine (Left and Right lower and raise the pressure asked for, as right and
+		/// left click on the gauge do) with the perk of each level under it, the stop button, the
+		/// water left and the blightrot the water use is building up.</summary>
+		public static void Rainpunk(GraphBuilder b, BuildingRainpunkPanel rainpunk) {
+			if (!GraphBuilderControls.Shown(rainpunk)) return;
+			if (rainpunk.lockedContent.activeSelf) {
+				var unlock = b.Button(rainpunk.unlockButton, () => rainpunk.unlockCounter.text)
+					.WithControlDetails(rainpunk.unlockButtonTooltipTrigger);
+				// Unlocking swaps the whole content: land on the first engine, not outside the section.
+				unlock.OnActivate = () => {
+					if (!Press.Left(rainpunk.unlockButton)) { ControlNodes.Refuse(); return; }
+					if (!rainpunk.lockedContent.activeSelf) Navigation.FocusStop(BuildingSections.StopKey(BuildingSections.Rainpunk));
+				};
+				foreach (var type in rainpunk.waterSlots) {
+					if (!GraphBuilderControls.Shown(type) || type.water == null) continue;
+					var shown = type;
+					b.Line(shown, "water", () => shown.water.displayName.Text).WithControlDetails(shown.waterTrigger);
+				}
+				return;
+			}
+			int number = 0;
+			foreach (var engine in rainpunk.engineSlots) {
+				if (!GraphBuilderControls.Shown(engine)) continue;
+				Engine(b, engine, ++number);
+			}
+			var stop = b.Button(rainpunk.stopButton);
+			stop.OnActivate = () => {
+				// With no level asked for the game only plays its failed sound.
+				bool running = rainpunk.GetRequestedPressure() > 0;
+				if (!Press.Left(rainpunk.stopButton) || !running) ControlNodes.Refuse();
+			};
+			stop.WithResult(() => Loc.T("buildings.rainpunk.stopped"));
+			var water = rainpunk.waterSlot;
+			// The water bar: how much of the water this workshop has drawn is left.
+			if (water != null)
+				b.Line(water, "water", () => BuildingNodes.Fact(Spoken.GoodName(water.good),
+						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
+					.WithThing(() => water.good);
+			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithControlDetails(rainpunk.tankBar);
+			b.Line(rainpunk.blightBar, "blight", () => Loc.T("buildings.rainpunk.blight", new { percent = Mathf.RoundToInt(rainpunk.GetBlightBar() * 100f) }))
+				.WithControlDetails(rainpunk.blightBarTrigger);
+		}
+
+		private static void Engine(GraphBuilder b, EnginePanel engine, int number) {
+			var gauge = engine.pressureButton;
+			// The game's own label carries the engine's name and the level it runs at, "Engine I
+			// (1/3)". The value is the level asked for, which is what the gauge sets.
+			Func<string> name = () => engine.labelText != null && !string.IsNullOrWhiteSpace(engine.labelText.text)
+				? engine.labelText.text
+				: Loc.T("buildings.rainpunk.engine", new { number });
+			Func<string> value = () => Loc.T("buildings.rainpunk.asked", new { level = Mathf.RoundToInt(engine.RequestedLevel) });
+			// At either end the game takes the click and only plays its failed sound.
+			Action raise = () => {
+				bool full = engine.RequestedLevel >= engine.MaxLevel;
+				if (!Press.Left(gauge) || full) ControlNodes.Refuse();
+			};
+			Action lower = () => {
+				bool off = engine.RequestedLevel <= 0f;
+				if (!Press.Right(gauge) || off) ControlNodes.Refuse();
+			};
+			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(); else lower(); }, () => Press.Usable(gauge));
+			node.StateText = ControlNodes.Unrefused(value);
+			node.OnActivate = raise;
+			node.OnSecondary = lower;
+			if (engine.usageTooltipTrigger != null) node.WithControlDetails(engine.usageTooltipTrigger);
+			b.AddItem(ControlNodes.Id(gauge), node);
+
+			int level = 0;
+			foreach (var perk in engine.perksSlots) {
+				if (!GraphBuilderControls.Shown(perk)) continue;
+				int at = ++level;
+				var slot = perk;
+				b.Line(slot, "perk", () => Loc.T("buildings.rainpunk.perk", new { level = at, name = PerkOf(slot)?.DisplayName }))
+					.WithThing<object>(() => new BuildingPerkDetails(PerkOf(slot), slot.workshop));
+			}
+		}
+
+		// The perk an engine level gives in this workshop, asked the way the slot itself asks.
+		private static BuildingPerkModel PerkOf(RainpunkPerkSlot slot)
+			=> slot.workshop != null ? GameMB.RainpunkService.GetPerkFor(slot.workshop, slot.engineIndex, slot.level) : null;
+
+		/// <summary>The fuel rod of a rainpunk workshop: the button that inserts one, its charge,
+		/// its price, and the two effects a rod brings.</summary>
+		public static void FuelRods(GraphBuilder b, FuelRodsPanel rods) {
+			if (!GraphBuilderControls.Shown(rods)) return;
+			b.Line(rods.counter, "charge", () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text));
+			b.Button(rods.button)
+				.WithResult(rods.button, () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text))
+				.WithValue(() => Spoken.Good(rods.rodSlot.good))
+				.WithThing(() => rods.rodSlot.good);
+			var gain = rods.positiveSlot;
+			if (GraphBuilderControls.Shown(gain) && gain.model != null)
+				b.Line(gain, "perk", () => gain.model.DisplayName)
+					.WithThing<object>(() => new BuildingPerkDetails(gain.model, gain.building));
+			CommonSections.Effect(b, rods.negativeSlot);
+		}
+
+		// ---- blight ----
+
+		/// <summary>The blight fuel bar of a blight post or a hydrant: the fuel in the warehouse
+		/// against the cysts waiting to be burned.</summary>
+		public static void BlightFuel(GraphBuilder b, BlightFuelPanel fuel) {
+			if (!GraphBuilderControls.Shown(fuel)) return;
+			// The cysts are counted as the panel counts them for its bar.
+			b.Line(fuel, "fuel", () => {
+				int count = GameMB.BlightService.CountGlobalFreeCysts();
+				return Loc.T("buildings.blight.fuel", new {
+					goods = Spoken.Good(fuel.slot.good), cysts = Localization.Plurals.Text("map.tile.cysts", count, new { count }),
+				});
+			}).WithThing(() => fuel.slot.good);
+		}
+
+		// ---- water ----
+
+		/// <summary>What a rain collector or a geyser pump shows: the water it gives, how much per
+		/// run and how long a run takes, and how full that water's tanks are.</summary>
+		public static void Water(GraphBuilder b, Func<WaterModel> water, TMP_Text amount, TMP_Text time, WaterTankBar tank, SimpleTooltipRemoteTrigger trigger) {
+			if (!GraphBuilderControls.Shown(amount)) return;
+			b.Line(amount, "water", () => Loc.T("buildings.recipe.output_timed", new {
+				goods = GameData.Amount(amount.text, water()?.displayName.Text),
+				time = time.text,
+			})).WithControlDetails(trigger);
+			if (tank != null) b.Text(tank.tankCounter).WithControlDetails(tank);
+		}
+	}
+}

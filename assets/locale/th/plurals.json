@@ -1,0 +1,1652 @@
+{
+  "plurals.times": {
+    "other": "{name} จำนวน {count}"
+  },
+  "plurals.grass.Grass": {
+    "other": "ดินอุดมสมบูรณ์ {count} ช่อง"
+  },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "other": "ข้าวสาลีต้นตระกูลโบราณ {count} แปลง"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "other": "ซากเลไวอาธัน {count} ซาก"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "other": "เห็ดราต้นตระกูลยักษ์ {count} ดอก"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "other": "โหนดหินรกชัฏ (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "other": "โหนดหินรกชัฏ (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "other": "ทุ่งต้นกก (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "other": "ทุ่งต้นกก (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "other": "โหนดดินเหนียว (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "other": "โหนดดินเหนียว (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "other": "โหนดไขกระดูกทะเล (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "other": "โหนดไขกระดูกทะเล (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "other": "โหนดก้อนหิน (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "other": "โหนดก้อนหิน (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "other": "โหนดก้อนหิน (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "other": "ทุ่งปอ (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "other": "ทุ่งปอ (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "other": "นางพญาทาก (ใหญ่) {count} ตัว"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "other": "นางพญาทาก (เล็ก) {count} ตัว"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "other": "รังเวิร์มทัง (ใหญ่) {count} รัง"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "other": "รังเวิร์มทัง (เล็ก) {count} รัง"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "other": "เห็ดกราสแคป (ใหญ่) {count} กอ"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "other": "เห็ดกราสแคป (เล็ก) {count} กอ"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "other": "รังงู (ใหญ่) {count} รัง"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "other": "รังงู (เล็ก) {count} รัง"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "other": "โหนดสมุนไพร (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "other": "โหนดสมุนไพร (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "other": "ทุ่งข้าวสาลีลุ่มน้ำ (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "other": "ทุ่งข้าวสาลีลุ่มน้ำ (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "other": "พุ่มดิวเบอร์รี (ใหญ่) {count} พุ่ม"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "other": "พุ่มดิวเบอร์รี (เล็ก) {count} พุ่ม"
+  },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "other": "คราบจิงโจ้น้ำ (ใหญ่) {count} คราบ"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "other": "คราบจิงโจ้น้ำ (เล็ก) {count} คราบ"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "other": "เห็ดบลีดดิงทูธ (ใหญ่) {count} กอ"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "other": "เห็ดบลีดดิงทูธ (เล็ก) {count} กอ"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "other": "โหนดรากไม้ (ใหญ่) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "other": "โหนดรากไม้ (เล็ก) {count} แห่ง"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "other": "รังดริซเซิลวิง (ใหญ่) {count} รัง"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "other": "รังดริซเซิลวิง (เล็ก) {count} รัง"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "other": "แปลงมอสบรอกโคลี (ใหญ่) {count} แปลง"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "other": "แปลงมอสบรอกโคลี (เล็ก) {count} แปลง"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "other": "นางพญาสลิกเชล (ใหญ่) {count} ตัว"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "other": "นางพญาสลิกเชล (เล็ก) {count} ตัว"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "other": "รังเวิร์มทัง (ใหญ่) {count} รัง"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "other": "รังเวิร์มทัง (เล็ก) {count} รัง"
+  },
+  "plurals.ore.Coal Ore": {
+    "other": "สายแร่ถ่านหิน {count} แห่ง"
+  },
+  "plurals.ore.Copper Ore": {
+    "other": "สายแร่ทองแดง {count} แห่ง"
+  },
+  "plurals.ore.Salt Ore": {
+    "other": "สายแร่เกลือ {count} แห่ง"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "other": "น้ำพุร้อนฟ้าโปร่ง {count} แห่ง"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "other": "น้ำพุร้อนฝนโปรย {count} แห่ง"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "other": "น้ำพุร้อนพายุ {count} แห่ง"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "other": "บ่อสาหร่าย (ใหญ่) {count} บ่อ"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "other": "บ่อสาหร่าย (เล็ก) {count} บ่อ"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "other": "บ่อปลาสายฟ้า (ใหญ่) {count} บ่อ"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "other": "บ่อปลาสายฟ้า (เล็ก) {count} บ่อ"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "other": "บ่อปลาเทราต์ครีบทองแดง (ใหญ่) {count} บ่อ"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "other": "บ่อปลาเทราต์ครีบทองแดง (เล็ก) {count} บ่อ"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "other": "บ่อลึก {count} บ่อ"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "other": "แท่งหินจารึก {count} แท่ง"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "other": "แท่งหินจารึก {count} แท่ง"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "other": "แท่งหินจารึก {count} แท่ง"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "other": "แท่งหินจารึก {count} แท่ง"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "other": "แท่งหินจารึก {count} แท่ง"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "other": "แท่งหินจารึก {count} แท่ง"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "other": "แท่งหินจารึก {count} แท่ง"
+  },
+  "plurals.building.Path": {
+    "other": "เส้นทาง {count} ช่อง"
+  },
+  "plurals.building.Paved Road": {
+    "other": "ถนนปูหิน {count} ช่อง"
+  },
+  "plurals.building.Farmfield": {
+    "other": "แปลงไร่ {count} แปลง"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "other": "แคมป์คนตัดไม้ {count} แห่ง"
+  },
+  "plurals.building.Rain Catcher": {
+    "other": "เครื่องเก็บน้ำฝน {count} เครื่อง"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "other": "เครื่องเก็บน้ำฝนขั้นสูง {count} เครื่อง"
+  },
+  "plurals.building.Fence": {
+    "other": "รั้ว {count} ชิ้น"
+  },
+  "plurals.building.Barrels": {
+    "other": "ถัง {count} ชุด"
+  },
+  "plurals.building.Lamp": {
+    "other": "โคมไฟ {count} ดวง"
+  },
+  "plurals.building.Crates": {
+    "other": "ลัง {count} ชุด"
+  },
+  "plurals.building.Road Sign": {
+    "other": "ป้ายจราจร {count} ป้าย"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "other": "ถังเรนพังก์ {count} ชุด"
+  },
+  "plurals.building.Water Barrels": {
+    "other": "ถังน้ำ {count} ชุด"
+  },
+  "plurals.building.CornerFence": {
+    "other": "มุมรั้ว {count} ชิ้น"
+  },
+  "plurals.building.Alchemist Hut": {
+    "other": "กระท่อมนักแปรธาตุ {count} หลัง"
+  },
+  "plurals.building.Artisan": {
+    "other": "โรงช่างศิลป์ {count} แห่ง"
+  },
+  "plurals.building.Brewery": {
+    "other": "โรงบ่ม {count} แห่ง"
+  },
+  "plurals.building.Brick Oven": {
+    "other": "เตาอบอิฐ {count} เตา"
+  },
+  "plurals.building.Brickyard": {
+    "other": "โรงอิฐ {count} แห่ง"
+  },
+  "plurals.building.Carpenter": {
+    "other": "โรงงานไม้ {count} แห่ง"
+  },
+  "plurals.building.Clothier": {
+    "other": "โรงตัดเย็บ {count} แห่ง"
+  },
+  "plurals.building.Cobbler": {
+    "other": "ช่างซ่อมรองเท้า {count} แห่ง"
+  },
+  "plurals.building.Cooperage": {
+    "other": "โรงประกอบไม้ {count} แห่ง"
+  },
+  "plurals.building.Distillery": {
+    "other": "โรงกลั่นสุรา {count} แห่ง"
+  },
+  "plurals.building.Druid": {
+    "other": "กระท่อมดรูอิด {count} หลัง"
+  },
+  "plurals.building.Kiln": {
+    "other": "เตาเผา {count} เตา"
+  },
+  "plurals.building.Leatherworks": {
+    "other": "โรงแปรรูปหนัง {count} แห่ง"
+  },
+  "plurals.building.Lumbermill": {
+    "other": "โรงเลื่อย {count} แห่ง"
+  },
+  "plurals.building.Manufactory": {
+    "other": "โรงผลิต {count} แห่ง"
+  },
+  "plurals.building.Press": {
+    "other": "โรงโม่ {count} แห่ง"
+  },
+  "plurals.building.Provisioner": {
+    "other": "ร้านขายของชำ {count} แห่ง"
+  },
+  "plurals.building.Scribe": {
+    "other": "อาลักษณ์ {count} แห่ง"
+  },
+  "plurals.building.Smelter": {
+    "other": "โรงถลุงแร่ {count} แห่ง"
+  },
+  "plurals.building.Smithy": {
+    "other": "โรงตีเหล็ก {count} แห่ง"
+  },
+  "plurals.building.Stamping Mill": {
+    "other": "โรงขึ้นรูป {count} แห่ง"
+  },
+  "plurals.building.Supplier": {
+    "other": "โรงเสบียง {count} แห่ง"
+  },
+  "plurals.building.Tea House": {
+    "other": "โรงน้ำชา {count} แห่ง"
+  },
+  "plurals.building.Tinctury": {
+    "other": "โรงผสมยา {count} แห่ง"
+  },
+  "plurals.building.Tinkerer": {
+    "other": "โรงบัดกรี {count} แห่ง"
+  },
+  "plurals.building.Toolshop": {
+    "other": "ร้านเครื่องมือ {count} แห่ง"
+  },
+  "plurals.building.Weaver": {
+    "other": "โรงทอผ้า {count} แห่ง"
+  },
+  "plurals.building.Workshop": {
+    "other": "โรงงาน {count} แห่ง"
+  },
+  "plurals.building.Harvester Camp": {
+    "other": "แคมป์นักเก็บเกี่ยว {count} แห่ง"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "other": "แคมป์ช่างตัดหิน {count} แห่ง"
+  },
+  "plurals.building.Blight Post": {
+    "other": "ฐานต่อต้านไบลต์ {count} แห่ง"
+  },
+  "plurals.building.Crude Workstation": {
+    "other": "โรงงานซอมซ่อ {count} แห่ง"
+  },
+  "plurals.building.Makeshift Post": {
+    "other": "ค่ายชั่วคราว {count} แห่ง"
+  },
+  "plurals.building.Apothecary": {
+    "other": "โรงหมอยา {count} แห่ง"
+  },
+  "plurals.building.Bakery": {
+    "other": "ร้านขนมปัง {count} แห่ง"
+  },
+  "plurals.building.Beanery": {
+    "other": "ร้านอาหาร {count} แห่ง"
+  },
+  "plurals.building.Butcher": {
+    "other": "ร้านขายเนื้อ {count} แห่ง"
+  },
+  "plurals.building.Cellar": {
+    "other": "ห้องใต้ดิน {count} แห่ง"
+  },
+  "plurals.building.Cookhouse": {
+    "other": "โรงครัว {count} แห่ง"
+  },
+  "plurals.building.Furnace": {
+    "other": "เตาหลอม {count} เตา"
+  },
+  "plurals.building.Granary": {
+    "other": "ยุ้งฉาง {count} แห่ง"
+  },
+  "plurals.building.Grill": {
+    "other": "โรงย่าง {count} แห่ง"
+  },
+  "plurals.building.Pantry": {
+    "other": "โรงอาหาร {count} แห่ง"
+  },
+  "plurals.building.Rain Mill": {
+    "other": "โรงสีพลังน้ำ {count} แห่ง"
+  },
+  "plurals.building.Ranch": {
+    "other": "ฟาร์มปศุสัตว์ {count} แห่ง"
+  },
+  "plurals.building.Smokehouse": {
+    "other": "โรงอบควัน {count} แห่ง"
+  },
+  "plurals.building.Cannery": {
+    "other": "โรงงานกระป๋อง {count} แห่ง"
+  },
+  "plurals.building.Forager's Camp": {
+    "other": "แคมป์นักเก็บของป่า {count} แห่ง"
+  },
+  "plurals.building.Trapper's Camp": {
+    "other": "แคมป์พรานดักสัตว์ {count} แห่ง"
+  },
+  "plurals.building.Fishing Hut": {
+    "other": "กระท่อมตกปลา {count} หลัง"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "other": "แคมป์นักสมุนไพร {count} แห่ง"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "other": "แคมป์นักเก็บของป่าเล็ก {count} แห่ง"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "other": "แคมป์พรานดักสัตว์เล็ก {count} แห่ง"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "other": "แคมป์นักสมุนไพรเล็ก {count} แห่ง"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "other": "กระท่อมตกปลาเล็ก {count} หลัง"
+  },
+  "plurals.building.Field Kitchen": {
+    "other": "ครัวกลางแจ้ง {count} แห่ง"
+  },
+  "plurals.building.Shelter": {
+    "other": "ที่พักพิง {count} หลัง"
+  },
+  "plurals.building.Beaver House": {
+    "other": "บ้านบีเวอร์ {count} หลัง"
+  },
+  "plurals.building.Human House": {
+    "other": "บ้านมนุษย์ {count} หลัง"
+  },
+  "plurals.building.Lizard House": {
+    "other": "บ้านกิ้งก่า {count} หลัง"
+  },
+  "plurals.building.Harpy House": {
+    "other": "บ้านฮาร์ปี {count} หลัง"
+  },
+  "plurals.building.Fox House": {
+    "other": "บ้านจิ้งจอก {count} หลัง"
+  },
+  "plurals.building.Frog House": {
+    "other": "บ้านกบ {count} หลัง"
+  },
+  "plurals.building.Bath House": {
+    "other": "โรงอาบน้ำ {count} แห่ง"
+  },
+  "plurals.building.Clan Hall": {
+    "other": "หอประชุมเผ่า {count} แห่ง"
+  },
+  "plurals.building.Academy": {
+    "other": "สถาบัน {count} แห่ง"
+  },
+  "plurals.building.Forum": {
+    "other": "ศาลากลาง {count} แห่ง"
+  },
+  "plurals.building.Guild House": {
+    "other": "บ้านกิลด์ {count} หลัง"
+  },
+  "plurals.building.Market": {
+    "other": "ตลาด {count} แห่ง"
+  },
+  "plurals.building.Monastery": {
+    "other": "อาราม {count} แห่ง"
+  },
+  "plurals.building.Tavern": {
+    "other": "โรงเตี๊ยม {count} แห่ง"
+  },
+  "plurals.building.Tea Doctor": {
+    "other": "โรงหมอชา {count} แห่ง"
+  },
+  "plurals.building.Temple": {
+    "other": "วิหาร {count} แห่ง"
+  },
+  "plurals.building.Altar": {
+    "other": "แท่นบูชาที่ถูกทอดทิ้ง {count} แท่น"
+  },
+  "plurals.building.Trading Post": {
+    "other": "สถานีซื้อขาย {count} แห่ง"
+  },
+  "plurals.building.Seal": {
+    "other": "ผนึกโบราณ {count} แห่ง"
+  },
+  "plurals.building.Port": {
+    "other": "ท่าเรือจิงโจ้น้ำ {count} แห่ง"
+  },
+  "plurals.building.Biome Poro": {
+    "other": "ฟลัฟบีกยักษ์ {count} ตัว"
+  },
+  "plurals.building.Bat House": {
+    "other": "บ้านค้างคาว {count} หลัง"
+  },
+  "plurals.building.Biome Perk Crafter": {
+    "other": "สร้างศิลาฤกษ์ {count} แห่ง"
+  },
+  "plurals.relic.Blight Bomb": {
+    "other": "ระเบิดไบลต์ {count} ลูก"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "other": "ห้องโถงใหญ่ {count} แห่ง"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "other": "ห้องโถงใหญ่ {count} แห่ง"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "other": "ห้องโถงใหญ่ {count} แห่ง"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "other": "สุสานโบราณ {count} แห่ง"
+  },
+  "plurals.relic.AncientGate": {
+    "other": "ประตูมืด {count} แห่ง"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "other": "ศาลโบราณ {count} แห่ง"
+  },
+  "plurals.relic.AncientTemple": {
+    "other": "วิหารแห่งตะวันที่ถูกลืม {count} แห่ง"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "other": "สุสานร้าง {count} แห่ง"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "other": "คลังสมบัติเปิด {count} แห่ง"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "other": "ศาลโบราณ {count} แห่ง"
+  },
+  "plurals.relic.Scorpion 1": {
+    "other": "การค้นพบทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Scorpion 2": {
+    "other": "การขุดค้นทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Scorpion 3": {
+    "other": "การคืนสภาพทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Snake 1": {
+    "other": "การค้นพบทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Snake 2": {
+    "other": "การขุดค้นทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Snake 3": {
+    "other": "การคืนสภาพทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Spider 1": {
+    "other": "การค้นพบทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Spider 2": {
+    "other": "การขุดค้นทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.Spider 3": {
+    "other": "การคืนสภาพทางโบราณคดี {count} แห่ง"
+  },
+  "plurals.relic.BatBattleground_T1": {
+    "other": "คนงานเหมืองค้างคาวเสียชีวิต {count} กลุ่ม"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "other": "กลุ่มบีเวอร์ผู้ค้าเสียชีวิต {count} กลุ่ม"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "other": "กลุ่มจิ้งจอกหน่วยลาดตระเวนเสียชีวิต {count} กลุ่ม"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "other": "สถาปนิกกบเสียชีวิต {count} กลุ่ม"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "other": "กลุ่มฮาร์ปีนักวิทยาศาสตร์เสียชีวิต {count} กลุ่ม"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "other": "กลุ่มมนุษย์นักสำรวจเสียชีวิต {count} กลุ่ม"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "other": "กลุ่มกิ้งก่านักล่าเสียชีวิต {count} กลุ่ม"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "other": "ดอกไม้เลือด (โคลน) {count} ดอก"
+  },
+  "plurals.relic.Blightrot": {
+    "other": "ดอกไม้เลือด {count} ดอก"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "other": "หม้อไบลต์รอต {count} ใบ"
+  },
+  "plurals.relic.Camp_T1": {
+    "other": "ค่ายเล็ก {count} แห่ง"
+  },
+  "plurals.relic.Camp_T2": {
+    "other": "ค่ายใหญ่ {count} แห่ง"
+  },
+  "plurals.relic.Caravan_T1": {
+    "other": "ซากคาราวานเล็ก {count} แห่ง"
+  },
+  "plurals.relic.Caravan_T2": {
+    "other": "ซากคาราวานใหญ่ {count} แห่ง"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "other": "สุสานลับฝังผู้ค้า {count} แห่ง"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "other": "กล่องถูกทิ้งเล็ก {count} ใบ"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "other": "กล่องถูกทิ้งขนาดกลาง {count} ใบ"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "other": "กล่องถูกทิ้งขนาดใหญ่ {count} ใบ"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "other": "หีบวิญญาณ {count} ใบ"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "other": "หีบวิญญาณ {count} ใบ"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "other": "นักโทษหลบหนี {count} กลุ่ม"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "other": "คาราวานวิบัติ {count} ขบวน"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "other": "โหนดดินเหนียว (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "other": "โหนดดินเหนียว (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "other": "พุ่มดิวเบอร์รี (ใหญ่) {count} พุ่ม"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "other": "พุ่มดิวเบอร์รี (เล็ก) {count} พุ่ม"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "other": "ทุ่งปอ (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "other": "ทุ่งปอ (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "other": "โหนดสมุนไพร (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "other": "โหนดสมุนไพร (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "other": "นางพญาทาก (ใหญ่) {count} ตัว"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "other": "นางพญาทาก (เล็ก) {count} ตัว"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "other": "เห็ดกราสแคป (ใหญ่) {count} กอ"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "other": "เห็ดกราสแคป (เล็ก) {count} กอ"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "other": "ข้าวสาลีต้นตระกูลโบราณ {count} แปลง"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "other": "ซากเลไวอาธัน {count} ซาก"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "other": "เห็ดราต้นตระกูลยักษ์ {count} ดอก"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "other": "แปลงมอสบรอกโคลี (ใหญ่) {count} แปลง"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "other": "แปลงมอสบรอกโคลี (เล็ก) {count} แปลง"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "other": "เห็ดกราสแคป (ใหญ่) {count} กอ"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "other": "เห็ดกราสแคป (เล็ก) {count} กอ"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "other": "ทุ่งต้นกก (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "other": "ทุ่งต้นกก (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "other": "โหนดรากไม้ (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "other": "โหนดรากไม้ (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "other": "โหนดไขกระดูกทะเล (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "other": "โหนดไขกระดูกทะเล (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "other": "นางพญาสลิกเชล (ใหญ่) {count} ตัว"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "other": "นางพญาสลิกเชล (เล็ก) {count} ตัว"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "other": "รังงู (ใหญ่) {count} รัง"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "other": "รังงู (เล็ก) {count} รัง"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "other": "โหนดก้อนหิน (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "other": "โหนดก้อนหิน (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "other": "รังดริซเซิลวิง (ใหญ่) {count} รัง"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "other": "รังดริซเซิลวิง (เล็ก) {count} รัง"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "other": "ทุ่งข้าวสาลีลุ่มน้ำ (ใหญ่) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "other": "ทุ่งข้าวสาลีลุ่มน้ำ (เล็ก) {count} แห่ง"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "other": "รังเวิร์มทัง (ใหญ่) {count} รัง"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "other": "รังเวิร์มทัง (เล็ก) {count} รัง"
+  },
+  "plurals.relic.Decay Altar": {
+    "other": "แท่นบูชาเน่าเปื่อย {count} แท่น"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "other": "ถ้ำมนุษย์ปลา {count} แห่ง"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "other": "ประภาคารมนุษย์ปลา {count} แห่ง"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "other": "ค่ายมนุษย์ปลา {count} แห่ง"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "other": "มนุษย์ปลาพยากรณ์ {count} ตน"
+  },
+  "plurals.relic.Fishmen Totem": {
+    "other": "โทเท็มมนุษย์ปลา {count} อัน"
+  },
+  "plurals.relic.Rain Totem": {
+    "other": "โทเท็มจิตวิญญาณฝน {count} อัน"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "other": "โทเท็มปฏิเสธ {count} อัน"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "other": "แท่นบูชาจิตวิญญาณสามัคคี {count} แท่น"
+  },
+  "plurals.relic.Infected Mole": {
+    "other": "ตุ่นรูระบายน้ำติดโรค {count} ตัว"
+  },
+  "plurals.relic.Infected Tree": {
+    "other": "ต้นไม้เหี่ยวแห้ง {count} ต้น"
+  },
+  "plurals.relic.Kelpie": {
+    "other": "เคลปีแม่น้ำ {count} ตัว"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "other": "เรือสินค้าอับปาง {count} ลำ"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "other": "มิสต์เวิร์มหิวโหย {count} ตัว"
+  },
+  "plurals.relic.Mole": {
+    "other": "ตุ่นรูระบายน้ำ {count} ตัว"
+  },
+  "plurals.relic.Monolith": {
+    "other": "เสาโอเบลิสก์ {count} ต้น"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "other": "เครื่องจักรควันพิษ {count} เครื่อง"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "other": "ต้นไม้กลายเป็นหิน {count} ต้น"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "other": "เครื่องจักรพ่นไอ {count} เครื่อง"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "other": "หม้อรั่ว {count} ใบ"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "other": "เครื่องจับสายฟ้า {count} เครื่อง"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "other": "ซากโรงหล่อเรนพังก์ {count} แห่ง"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "other": "สว่านเรนพังก์ {count} เครื่อง"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "other": "สว่านเรนพังก์ {count} เครื่อง"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "other": "สว่านเรนพังก์ {count} เครื่อง"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "other": "สว่านเรนพังก์ {count} เครื่อง"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "other": "บ้านค้างคาวผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "other": "บ้านบีเวอร์ผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "other": "โรงบ่มผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "other": "ห้องใต้ดินผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "other": "โรงประกอบไม้ผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "other": "กระท่อมดรูอิดผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "other": "บ้านจิ้งจอกผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "other": "บ้านกบผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "other": "บ้านกิลด์ผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "other": "บ้านฮาร์ปีผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "other": "สวนสมุนไพรผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "other": "บ้านมนุษย์ผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "other": "โรงแปรรูปหนังผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "other": "บ้านกิ้งก่าผีสิง {count} หลัง"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "other": "ตลาดผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "other": "โรงสีพลังน้ำผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "other": "โรงนาเล็กผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "other": "โรงถลุงแร่ผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "other": "วิหารผีสิง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "other": "สถาบัน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Academy": {
+    "other": "สถาบัน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "other": "เครื่องเก็บน้ำฝนขั้นสูง {count} เครื่อง"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "other": "เครื่องเก็บน้ำฝนขั้นสูง {count} เครื่อง"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "other": "กระท่อมนักแปรธาตุ {count} หลัง"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "other": "กระท่อมนักแปรธาตุ {count} หลัง"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "other": "โรงหมอยา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "other": "โรงหมอยา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "other": "โรงช่างศิลป์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "other": "โรงช่างศิลป์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "other": "ร้านขนมปัง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "other": "ร้านขนมปัง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "other": "บ้านค้างคาว {count} หลัง"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "other": "บ้านค้างคาว {count} หลัง"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "other": "โรงอาบน้ำ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "other": "โรงอาบน้ำ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "other": "ร้านอาหาร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "other": "ร้านอาหาร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "other": "บ้านบีเวอร์ {count} หลัง"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "other": "บ้านบีเวอร์ {count} หลัง"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "other": "ที่พักพิงขนาดใหญ่ {count} หลัง"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "other": "ที่พักพิงขนาดใหญ่ {count} หลัง"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "other": "โรงบ่ม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "other": "โรงบ่ม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "other": "เตาอบอิฐ {count} เตา"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "other": "เตาอบอิฐ {count} เตา"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "other": "โรงอิฐ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "other": "โรงอิฐ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "other": "โรงน้ำเกลือ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "other": "โรงน้ำเกลือ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "other": "ร้านขายเนื้อ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "other": "ร้านขายเนื้อ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "other": "โรงงานกระป๋อง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "other": "โรงงานกระป๋อง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "other": "โรงงานไม้ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "other": "โรงงานไม้ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "other": "ห้องใต้ดิน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "other": "ห้องใต้ดิน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "other": "หอประชุมเผ่า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "other": "หอประชุมเผ่า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "other": "บ่อดิน {count} บ่อ"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "other": "บ่อดิน {count} บ่อ"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "other": "ช่างซ่อมรองเท้า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "other": "ช่างซ่อมรองเท้า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "other": "โรงครัว {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "other": "โรงครัว {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "other": "โรงประกอบไม้ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "other": "โรงประกอบไม้ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "other": "โรงงานซอมซ่อ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "other": "โรงกลั่นสุรา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "other": "โรงกลั่นสุรา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "other": "กระท่อมดรูอิด {count} หลัง"
+  },
+  "plurals.relic.Ruined Druid": {
+    "other": "กระท่อมดรูอิด {count} หลัง"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "other": "บ้านไร่ {count} หลัง"
+  },
+  "plurals.relic.Ruined Farm": {
+    "other": "บ้านไร่ {count} หลัง"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "other": "อาราม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "other": "ครัวกลางแจ้ง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "other": "โรงโลหะประณีต {count} แห่ง"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "other": "โรงโลหะประณีต {count} แห่ง"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "other": "กระท่อมตกปลา {count} หลัง"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "other": "กระท่อมตกปลา {count} หลัง"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "other": "กระท่อมตกปลา {count} หลัง"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "other": "แคมป์นักเก็บของป่า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "other": "แคมป์นักเก็บของป่า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "other": "แคมป์นักเก็บของป่า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "other": "ศาลากลาง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Forum": {
+    "other": "ศาลากลาง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "other": "บ้านจิ้งจอก {count} หลัง"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "other": "บ้านจิ้งจอก {count} หลัง"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "other": "บ้านกบ {count} หลัง"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "other": "เตาหลอม {count} เตา"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "other": "เตาหลอม {count} เตา"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "other": "ยุ้งฉาง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Granary": {
+    "other": "ยุ้งฉาง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "other": "เรือนกระจก {count} หลัง"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "other": "เรือนกระจก {count} หลัง"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "other": "โรงย่าง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Grill": {
+    "other": "โรงย่าง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "other": "กระท่อมคนงานป่าไม้ {count} หลัง"
+  },
+  "plurals.relic.Ruined Grove": {
+    "other": "กระท่อมคนงานป่าไม้ {count} หลัง"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "other": "บ้านกิลด์ {count} หลัง"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "other": "บ้านกิลด์ {count} หลัง"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "other": "บ้านฮาร์ปี {count} หลัง"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "other": "บ้านฮาร์ปี {count} หลัง"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "other": "แคมป์นักเก็บเกี่ยว {count} แห่ง"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "other": "แคมป์นักเก็บเกี่ยว {count} แห่ง"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "other": "สวนสมุนไพร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "other": "สวนสมุนไพร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "other": "แคมป์นักสมุนไพร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "other": "แคมป์นักสมุนไพร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "other": "แคมป์นักสมุนไพร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "other": "บ้านมนุษย์ {count} หลัง"
+  },
+  "plurals.relic.Ruined Human House": {
+    "other": "บ้านมนุษย์ {count} หลัง"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "other": "เตาเผา {count} เตา"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "other": "เตาเผา {count} เตา"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "other": "โรงแปรรูปหนัง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "other": "โรงแปรรูปหนัง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "other": "บ้านกิ้งก่า {count} หลัง"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "other": "บ้านกิ้งก่า {count} หลัง"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "other": "โรงเลื่อย {count} แห่ง"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "other": "โรงเลื่อย {count} แห่ง"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "other": "ค่ายชั่วคราว {count} แห่ง"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "other": "โรงผลิต {count} แห่ง"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "other": "โรงผลิต {count} แห่ง"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "other": "ตลาด {count} แห่ง"
+  },
+  "plurals.relic.Ruined Market": {
+    "other": "ตลาด {count} แห่ง"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "other": "เหมือง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "other": "อาราม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "other": "อาราม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "other": "โรงอาหาร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "other": "โรงอาหาร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "other": "พื้นที่เพาะปลูก {count} แห่ง"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "other": "พื้นที่เพาะปลูก {count} แห่ง"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "other": "โรงโม่ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Press": {
+    "other": "โรงโม่ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "other": "ร้านขายของชำ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "other": "ร้านขายของชำ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "other": "เครื่องเก็บน้ำฝน {count} เครื่อง"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "other": "โรงสีพลังน้ำ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "other": "โรงสีพลังน้ำ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "other": "ฟาร์มปศุสัตว์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "other": "ฟาร์มปศุสัตว์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "other": "อาลักษณ์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "other": "อาลักษณ์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "other": "โรงตัดเย็บ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "other": "โรงตัดเย็บ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "other": "ที่พักพิง {count} หลัง"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "other": "ที่พักพิง {count} หลัง"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "other": "โรงนาเล็ก {count} แห่ง"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "other": "โรงนาเล็ก {count} แห่ง"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "other": "โรงถลุงแร่ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "other": "โรงถลุงแร่ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "other": "โรงตีเหล็ก {count} แห่ง"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "other": "โรงตีเหล็ก {count} แห่ง"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "other": "โรงอบควัน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "other": "โรงอบควัน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "other": "โรงขึ้นรูป {count} แห่ง"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "other": "โรงขึ้นรูป {count} แห่ง"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "other": "แคมป์ช่างตัดหิน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "other": "แคมป์ช่างตัดหิน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "other": "โกดังขนาดเล็ก {count} แห่ง"
+  },
+  "plurals.relic.Ruined Storage": {
+    "other": "โกดังขนาดเล็ก {count} แห่ง"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "other": "โรงเสบียง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "other": "โรงเสบียง {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "other": "โรงเตี๊ยม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "other": "โรงเตี๊ยม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "other": "โรงหมอชา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "other": "โรงหมอชา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "other": "โรงน้ำชา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "other": "โรงน้ำชา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "other": "วิหาร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Temple": {
+    "other": "วิหาร {count} แห่ง"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "other": "สถานีวิศวกรรมภาคสนาม {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "other": "โรงผสมยา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "other": "โรงผสมยา {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "other": "โรงบัดกรี {count} แห่ง"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "other": "โรงบัดกรี {count} แห่ง"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "other": "ร้านเครื่องมือ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "other": "ร้านเครื่องมือ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "other": "สถานีซื้อขาย {count} แห่ง"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "other": "แคมป์พรานดักสัตว์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "other": "แคมป์พรานดักสัตว์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "other": "แคมป์พรานดักสัตว์ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "other": "โรงทอผ้า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "other": "โรงทอผ้า {count} แห่ง"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "other": "แคมป์คนตัดไม้ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "other": "แคมป์คนตัดไม้ {count} แห่ง"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "other": "โรงงาน {count} แห่ง"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "other": "โรงงาน {count} แห่ง"
+  },
+  "plurals.relic.Black Stag": {
+    "other": "กวางสมบัติสีดำ {count} ตัว"
+  },
+  "plurals.relic.Gold Stag": {
+    "other": "กวางสมบัติสีทอง {count} ตัว"
+  },
+  "plurals.relic.White Stag": {
+    "other": "กวางสมบัติราชสำนัก {count} ตัว"
+  },
+  "plurals.relic.Gargoyle": {
+    "other": "การ์กอยล์หิน {count} ตัว"
+  },
+  "plurals.relic.Giant Stormbird": {
+    "other": "รังสตอร์มเบิร์ดยักษ์ {count} รัง"
+  },
+  "plurals.relic.Stormforge": {
+    "other": "สตอร์มฟอร์จเล็ก {count} แห่ง"
+  },
+  "plurals.relic.Termite Burrow": {
+    "other": "จอมปลวกสโตนทูธ {count} แห่ง"
+  },
+  "plurals.relic.Toxic Slug": {
+    "other": "นักซุ่ม {count} ตัว"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "other": "ผู้ค้าพเนจร - ผู้สันโดษ {count} คน"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "other": "ผู้ค้าพเนจร - ผู้หยั่งรู้ {count} คน"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "other": "ผู้ค้าพเนจร - คนทรง {count} คน"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "other": "กวางสมบัติสีดำ {count} ตัว"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "other": "กวางวิญญาณ {count} ตัว"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "other": "กวางสมบัติสีทอง {count} ตัว"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "other": "กวางสมบัติราชสำนัก {count} ตัว"
+  },
+  "plurals.relic.War Beast Cage": {
+    "other": "ซากกรงสัตว์สงคราม {count} แห่ง"
+  },
+  "plurals.relic.Wildfire": {
+    "other": "ไฟป่า {count} จุด"
+  },
+  "plurals.building.Mine": {
+    "other": "เหมือง {count} แห่ง"
+  },
+  "plurals.building.Plantation": {
+    "other": "พื้นที่เพาะปลูก {count} แห่ง"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "โรงนาเล็ก {count} แห่ง"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "สวนสมุนไพร {count} แห่ง"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "ปั๊มน้ำพุร้อน {count} เครื่อง"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "โกดังขนาดเล็ก {count} แห่ง"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "รองเท้าบูท {count} คู่"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "เสื้อโค้ท {count} ชิ้น"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "ถัง {count} ใบ"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "เครื่องดินเผา {count} ชิ้น"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "ถุงหนังใส่น้ำ {count} ใบ"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "ยางไม้ {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "หนัง {count} ผืน"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "สาหร่าย {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "เส้นใยพืช {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "เกล็ด {count} ชิ้น"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "ต้นกก {count} ต้น"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "สมุนไพร {count} หน่วย"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "แป้ง {count} หน่วย"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "ธัญพืช {count} หน่วย"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "ไฟชำระล้าง {count} หน่วย"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "อณูไฟป่า {count} หน่วย"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "ถ่านหิน {count} ก้อน"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "ไขกระดูกทะเล {count} หน่วย"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "น้ำฤดูพายุ {count} หน่วย"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "น้ำฤดูฟ้าโปร่ง {count} หน่วย"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "น้ำฤดูฝนปรอย {count} หน่วย"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "น้ำมัน {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "ดิน {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "หิน {count} ก้อน"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "ผ้า {count} ผืน"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "อิฐ {count} ก้อน"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "หีบห่อวัสดุก่อสร้าง {count} ห่อ"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "ท่อ {count} อัน"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "ไม้กระดาน {count} แผ่น"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "ปุ๋ย {count} หน่วย"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "เหยื่อดิน {count} หน่วย"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "หีบห่อพืชผล {count} ห่อ"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "เครื่องมือ {count} ชิ้น"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "ชิ้นส่วน {count} ชิ้น"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "ไม้ {count} ท่อน"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "หีบห่อของฟุ่มเฟือย {count} ห่อ"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "แท่งทองแดง {count} แท่ง"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "แร่ทองแดง {count} ก้อน"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "เกลือ {count} หน่วย"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "หีบห่อเสบียง {count} ห่อ"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "เห็ด {count} ดอก"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "หยาดประจุ {count} หน่วย"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "แท่งเชื้อเพลิง {count} แท่ง"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "หีบห่อสินค้าซื้อขาย {count} ห่อ"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "เชื้อเพลิงวิศวกรรม {count} หน่วย"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "ม้วนกระดาษ {count} ม้วน"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "ม้วนกระดาษ {count} ม้วน"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "รากไม้ {count} ราก"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "ผัก {count} หน่วย"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "ปลา {count} ตัว"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "เนื้อ {count} ชิ้น"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "ไข่ {count} ฟอง"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "แมลง {count} ตัว"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "เบอร์รี {count} ลูก"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "เนื้ออบแห้ง {count} ชิ้น"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "ข้าวต้ม {count} ชาม"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "อาหารเสียบไม้ {count} ไม้"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "บิสกิต {count} ชิ้น"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "อาหารบด {count} หน่วย"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "พาย {count} ชิ้น"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "ของหมักดอง {count} หน่วย"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "{count} อำพัน"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "ผลึกน้ำค้าง {count} ก้อน"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "สีย้อม {count} หน่วย"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "เบียร์ {count} หน่วย"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "แผ่นหินโบราณ {count} แผ่น"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "เสบียงอาหาร {count} หน่วย"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "เครื่องจักร {count} เครื่อง"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "วัตถุลึกลับ {count} ชิ้น"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "น้ำชา {count} หน่วย"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "อุปกรณ์ฝึก {count} ชิ้น"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "ไวน์ {count} หน่วย"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "กำยาน {count} หน่วย"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "เศษเสี้ยวธันเดอร์ไบลต์ {count} ชิ้น"
+  }
+}

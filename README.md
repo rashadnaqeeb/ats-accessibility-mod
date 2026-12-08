@@ -1,380 +1,435 @@
-# ATS Accessibility Mod
+# ATS Accessibility
 
-A BepInEx mod adding screen reader support to Against the Storm via Prism.
+A screen reader mod for Against the Storm. It speaks the whole game and lets you play it with the keyboard.
 
-**The game and its DLCs are fully playable with this mod.** All core gameplay mechanics are accessible.
+**The game and its DLCs are fully playable with this mod.**
 
-If this is your first time playing, there is another file included with this mod named tutorial.HTML. It will guide you in detail through the first tutorial mission. I highly recommend you read it as it will explain what keyboard commands you need as you need them. The remainder of this Read me is meant as a quick reference list in case you forget a hotkey. You can also press f12 at any time from within the game to get a list of hotkeys you can use at any given moment.
+New to the game? Read `tutorial.html`, which comes with the mod. It walks you through the first tutorial mission and teaches each key when you need it.
 
-## Installation
+Lost in the game? Press the question mark. It lists the keys that work at that moment.
 
-The easiest way to install is [Loadstone](https://github.com/bradjrenshaw/loadstone), an accessible mod manager for screen-reader accessibility mods:
+## Installing
 
-1. Download `Loadstone.exe` from [Loadstone's latest release](https://github.com/bradjrenshaw/loadstone/releases/latest) and run it.
-2. Choose ATS Accessibility in the list of mods and press Install. Loadstone finds your Steam copy of the game on its own; for GOG, Epic or a demo, browse to the game folder.
+### With Loadstone
+
+[Loadstone](https://github.com/bradjrenshaw/loadstone) is an accessible mod manager, and the easiest way to install.
+
+1. Download `Loadstone.exe` from [its latest release](https://github.com/bradjrenshaw/loadstone/releases/latest) and run it.
+2. Choose ATS Accessibility in the list of mods and press Install. Loadstone finds a Steam copy of the game by itself. For GOG, Epic or a demo, browse to the game folder.
 3. Press Launch in Loadstone, or start the game the way you usually do.
 
-To update, open Loadstone and press Update on the mod's page. The same page uninstalls the mod.
+To update, open Loadstone and press Update on the mod's page. This also works if you installed the mod by hand. The same page uninstalls the mod.
 
-### Installing by hand
+### By hand
 
-1. Locate your Against the Storm installation folder:
-   - Steam: Right-click the game > Manage > Browse local files
-   - Default: `C:\Program Files (x86)\Steam\steamapps\common\Against the Storm`
+1. Quit the game.
+2. Find the game folder. In Steam, open the game's menu and choose Manage, then Browse local files. It is usually `C:\Program Files (x86)\Steam\steamapps\common\Against the Storm`.
+3. If you have an older version of the mod, delete the folder `BepInEx\plugins\ATSAccessibility`. If the game folder holds `tutorial.md` or `nvdaControllerClient64.dll`, delete those too.
+4. Extract the release zip straight into the game folder.
+5. Start the game.
 
-2. Extract the contents of the release zip directly into the game folder.
-3. Launch the game. That's it!
+To uninstall, delete the `BepInEx` folder, `winhttp.dll`, `doorstop_config.ini` and `.doorstop_version` from the game folder. If you use other BepInEx mods, delete only `BepInEx\plugins\ATSAccessibility`.
 
-### Requirements
+### What you need
 
-- Against the Storm (Any version, including demos).
-- windows.
+- Windows, or a Mac with CrossOver (next section).
+- Against the Storm from Steam. GOG, Epic and demo copies should work but are not tested.
+- A screen reader. Without one, the mod uses a Windows voice.
 
-### Uninstallation
+### On a Mac, with CrossOver
 
-If you installed with Loadstone, press Uninstall on the mod's page. If you installed by hand, delete the BepInEx folder, winhttp.dll, and doorstop_config.ini from your game folder.
+The Windows game runs on an Apple Silicon Mac and speaks through your Mac's screen reader. You need the paid version of CrossOver, [NotProton](https://github.com/NotProtonNot/NotProton), and [Sommelier](https://github.com/rashadnaqeeb/sommelier), whose page explains how to install them.
 
----
+1. In Steam, set Against the Storm to run with NotProton, and start it once.
+2. Install this mod by hand, as above. The game folder is the one Steam opens with Browse local files.
+3. In Sommelier, select the game, choose Details, then Set Up.
 
-## Navigation Model
+Set the game up in Sommelier again after each update of the mod.
 
-All menus use arrow key navigation. Up/Down moves through items, Right/Enter drills into submenus, Left/Escape backs out. Most lists support type-ahead search: start typing a name to jump to the first match, arrow to scroll through results. You can type single letters back to back for first letter navigation. Backspace removes the last character, and the buffer auto-clears on arrow key navigation.
-There are only two exceptions to this: the options menu and the encyclopedia. Both require you to press Enter on section headers to switch to them. This is a limitation of the game's UI.
+## Keys in every menu
 
-- Space performs the contextual action (toggle recipe, check checkbox, etc.)
-- +/- adjusts values (limits, levels, sliders). Shift+/- for larger increments.
+These work the same in every menu, window and panel.
 
----
+- Tab and Shift+Tab: next and previous part of the screen.
+- Up and Down: move through a list. Past the end you go round to the other end, with a sound. A setting turns that off.
+- Right and Left: open and close a group, or move along the columns of a table.
+- Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can. On a priority for building or gathering, Shift changes every one of that kind instead.
+- Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down. In a window with only one thing to press, Enter works from any line. With nothing to press, it closes the window.
+- Backspace: the game's right click, where it has one. For example, it takes a worker out of a slot.
+- Space: read the details of what you are on.
+- F2: hear what it looks like.
+- Home and End: first and last item.
+- Ctrl+Up and Ctrl+Down: jump between the headings of a list, such as Video and Sound in the options.
+- Escape: back, or close.
 
-## Settlement Map
+### Details
 
-### Basics
+Space opens the details as a list of lines. Many lines name another thing, such as a good in a recipe or a building in an effect. Press Space on such a line to read that thing too. Escape goes back one step.
 
-- Arrows: Move cursor one tile
-- Ctrl+Arrows: Skip to next different tile in direction, announcing tile count
-- K: Announce cursor coordinates, with the main hearth as 0, 0.
-- Alt+K: Toggle coordinate reading.
-- I: Get more info about object at tile.
-- Space: Pause/Resume
-- 1-4: Set speed
+This works for goods, buildings, recipes, effects, species, orders, glade events, traders and more, wherever they appear.
 
-### Quick Stats
+### Descriptions
 
-- S: Settlement summary (reputation, resources, resolve)
-- V: Species resolve breakdown, press multiple times to cycle.
-- T: Time summary (year, season, time remaining)
-- O: Announce tracked order objectives
-Alt+S, Alt+V, and Alt+O also work from inside building panels and game menus, to accomplish the same result without interfering with menu search.
+F2 describes what something looks like, such as a building, villager, good, cornerstone, forest mystery, trader or world event. In the main menu it describes the background. It works in every menu and on both maps. A standing building is described as it looks at that moment: upgraded, at work, in the storm or half built. On a line with no look of its own, F2 describes what the window is about, or the character shown in it. The descriptions are only in English so far.
 
-### Building Interaction
+### Finding by typing
 
-- Enter: Open building panel. On a lake, retrieves stored fish with confirmation.
-- M: Pick up and move building at cursor.
-- R/Shift+R: Rotate building clockwise/counterclockwise
-- Shift+Space: Destroy building or remove resource node at cursor (with confirmation)
-- Alt+Space: Toggle pause from inside building panels and menus
-- E: Announce focused building entrance location. Where workers will enter and exit from.
-- W: Announce status of worker slots at focused building.
+Type a name to jump to it, within the part of the screen you are in. You can type the starts of words: "wo ca" finds Woodcutters' Camp. Pressing one letter again goes to the next match.
 
-Quickly change worker slots without opening building settings:
-- +/-: Cycle between worker races.
-- Shift+/-: Add/remove worker at building
+Right after typing, Up and Down move through the matches, Backspace removes a letter, Space adds a space, and Escape ends the search. Two seconds later the search is over and these keys do their usual work.
 
-Cycle between buildings with worker slots:
-- Comma/Period: Jump to previous/next worker building
-- Shift+Comma/Shift+Period: Change worker category filter (All, Gathering, Production, Service, Events)
+### Text fields
 
-#### Marking Trees
+Enter starts typing. Enter again keeps the text, Escape restores the old text. In a field with several lines, Escape finishes and keeps the text.
 
-To mark trees for harvesting:
+## Keys that work everywhere
 
-1. Move your cursor to any tree and press Enter to enter tree marking mode.
-2. **Rectangle mode (default)**: Press Space on one tree to set the first corner, move to another tree and press Space to set the opposite corner. This selects all trees in the rectangle. Press Enter to confirm the selection.
-3. **Single select mode**: Press Tab while in tree marking mode to switch to single select. Move to individual trees and press Space to toggle each one. Press Enter when finished.
+- Question mark: list the keys that work right now. Again, or Escape, closes the list.
+- Ctrl+M: the mod menu, with settings, key bindings and help.
+- F9: go back to your screen reader, at full volume, if you chose a voice you cannot hear.
+- Shift+F1: repeat the tutorial's current instruction.
+- Alt+Up and Alt+Down: previous and next event in the history.
+- Alt+Left and Alt+Right: switch to another history. Events is the only one so far.
 
-To unmark trees, press Enter on an already-marked tree. This enters unmarking mode, which works the same way—use rectangle or single select to choose which trees to unmark.
+## Settlement
 
-You can also press Backspace on any tree to quickly toggle its mark without entering marking mode.
+The map has the keyboard at first. Tab leaves the map for the parts of the screen around it, called the HUD here. Escape, or Tab past the last part, returns to the map. Escape on the map opens the game menu.
 
-#### Priority Adjustment on Map
+### Moving around the map
 
-For buildings under construction, resource deposits, and lakes, you can adjust priority directly from the map cursor without opening any panel:
+- Arrows: move the cursor one tile.
+- Ctrl+arrows: skip to the next different tile, and say how many tiles that was.
+- I: quick info on what is on the tile, such as construction progress, a building's problems, or the charges left in a resource.
+- Shift+I: its full details.
+- F2: what it looks like. On empty ground, what the land looks like in this season.
+- Enter: open what is on the tile. On a tree, start marking trees.
+- K: your coordinates. The Ancient Hearth is 0, 0. To hear them with every tile, turn that on in the mod menu, under Settings, Map.
+- H: go to the Ancient Hearth. Alt+H: hear the way to it.
 
-- +/-: Adjust priority (-5 to +5)
-- Shift+/-: Adjust global priority (applies to all of that type)
-- I: Announce current priority
+### Time
+
+- Space: pause or resume.
+- 1, 2, 3 and 4, also on the numpad: normal speed, 1.5 times, 2 times, 3 times.
+- Alt+Space: pause or resume from inside any menu.
+
+### Quick readouts
+
+- S: reputation, impatience and hostility.
+- V: a species' population and resolve. Press again for the next species.
+- T: season, time left in it, and year.
+- O: the orders you track, with progress.
+
+Hold Alt with S, V, T or O to hear the same inside a menu.
+
+### The HUD
+
+Press Tab to go through its parts. A part with nothing in it is skipped.
+
+1. Waiting: blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect, a trader in the village, a pick at the Forsaken Altar.
+2. Build: the buildings you can build, with their cost. Right opens a category, or type a building's name from anywhere in Build. Enter places it.
+3. Status: reputation, impatience, hostility, season, difficulty, corruption, rainwater, woodcutters and alerts. Then lists that Right opens: forest mysteries, the biome's land, effects, and cornerstones and perks.
+4. Species: a table of resolve, population, free workers, homeless villagers and free housing. Below it you choose a species to favor.
+5. Goods: what is in storage, by category, and whether it is rising or falling. Type a good's name to find it. Enter on a good opens its recipes.
+6. Game screens: orders, recipes, trade routes, consumption, payments and trends. Then when the next blueprints, cornerstones, newcomers, trader and altar charge come. Each moves to Waiting once it needs you.
+
+On an alert, Enter goes to what it is about, and Backspace dismisses it.
+
+Be careful with Woodcutters in Status: Enter removes every woodcutter, Backspace adds one.
+
+Shortcuts, from the map and from anywhere in the HUD:
+
+- Shift+S: Status.
+- Shift+V: Species.
+- Shift+G: Goods.
+- Shift+O: the orders window.
+- Shift+T: the trends window.
+- Shift+C: the consumption window.
+
+### Placing a building
+
+Choose a building in Build, or press C on one you already have. Then:
+
+- Arrows: move. Each tile starts with what is in the way, if anything is. You hold the building by its south-west corner, so it extends east and north of the cursor.
+- R and Shift+R: rotate clockwise and counter-clockwise.
+- F: mirror.
+- D: what the building would reach from here.
+- Space: place it, and keep placing more.
+- Enter: place it and finish.
+- Escape: stop placing.
+
+### The building under the cursor
+
+- Enter: open its panel.
+- M: move it. Arrows choose the place, Space or Enter puts it down, Escape cancels. If moving costs goods, press twice to confirm.
+- R, Shift+R and F: rotate and mirror it where it stands.
+- C: place another one, turned the same way.
+- Ctrl+D: deactivate or activate it.
+- Shift+Space: destroy it. The game asks first. This also removes gathering nodes, fishing ponds and geysers.
+- E: where its entrance is.
+- D: what it reaches. Gathering camps name the resources in range, production buildings their suppliers and the nearest warehouse, houses their hearth. On a tree, node, pond or fertile soil, D says which of your buildings reach it.
+- B: Blightrot Cysts here, or the way to the nearest ones, with the total and the predicted corruption.
+- P: Rain Engines here, or the way to the nearest running ones.
+- Ctrl+P: stop the engines here.
+
+### Workers
+
+- W: who works in the building under the cursor, and which species are good at it.
+- Right bracket and Left bracket: choose a species, and hear how many are free and what they are good at here.
+- Shift+Right bracket: add a worker of that species.
+- Shift+Left bracket: remove a worker.
+- Period and Comma: go to the next and previous building that takes workers. Glade events are included once you have started them.
+- Shift+Period and Shift+Comma: choose which buildings those keys visit: all, gathering, production, service or events.
+
+### Priority
+
+On a construction site, a gathering node or a fishing pond:
+
+- Equals and Minus: raise and lower its priority, from -5 to 5. The numpad's plus and minus do the same.
+- With Ctrl: straight to the highest or lowest.
+- With Shift: change every one of that kind.
+- With Ctrl and Shift: every one of that kind, to the highest or lowest.
+
+On keyboards where Shift+Minus types a question mark, such as German ones, that key opens the key list instead. Use Shift with the numpad's minus.
+
+### Marking trees
+
+Woodcutters cut marked trees first.
+
+- X: mark or unmark the tree under the cursor.
+- Enter on a tree: choose several. Starting on a marked tree unmarks instead.
+
+While choosing:
+
+- Space: the first time, the corner of a rectangle. The second time, the opposite corner. After that, Space adds or removes single trees.
+- Tab: switch between rectangle and single trees.
+- C: when unmarking, select every marked tree.
+- Enter: apply. With only the first corner set, it uses the cursor as the opposite corner. If that would open a glade, the mod warns you, and Enter again confirms.
+- Escape: cancel.
+
+A woodcutters' camp also has a part called Trees to cut. There you choose whether it avoids glades or cuts only marked trees.
 
 ### Bookmarks
-The mod gives you access to 11 bookmarks. A quick-use one, and 10 others controlled through the number row.
 
-- Shift+B: Set quick bookmark at cursor position
-- B: Jump to bookmark
-- Alt+B: Announce direction and distance to bookmark
+Bookmarks work on both maps, and each map has its own ten. The settlement map's are cleared when you start a new settlement. The world map's stay until the cycle ends and the map changes.
 
-Numbered bookmarks (slots 0-9):
-- Ctrl+0-9: Set numbered bookmark at cursor position
-- Shift+0-9: Jump to numbered bookmark
-- Alt+0-9: Announce direction to numbered bookmark
+- Ctrl with 0 to 9: set a bookmark.
+- Shift with 0 to 9: go to it.
+- Alt with 0 to 9: hear the way to it.
 
-### Helpers
+## The scanner
 
-- D: Building range guide. Press with cursor on a building or while in build/move mode: contextually announces what current building connects to. For resource gatherers, shows you what resources will be in range. For producers, shows you the nearest warehouse and other suppliers. You can also press it on a resource patch for the reverse effect.
-- Alt+D: Blight helper: directs you to the nearest Blight Cyst. If on a building with Blight Cysts, tells you how many. Also reports total cyst count and corruption percentage.
-- Alt+H: Reset cursor to hearth
-- Shift+N: Jump to latest event location
-- P: Rainpunk helper: directs you to the nearest Rainpunk engine that's running. If on a building with running engines, Shift+P quickly turns them off without needing to open the panel.
+The scanner finds things on the settlement map and on the world map. Things are sorted into categories, subcategories, items and instances. An item is everything with one name, such as all Clay nodes. An instance is one of them, nearest first.
 
-### Settlement Scanner
+- Ctrl+Page Down and Ctrl+Page Up: category.
+- Shift+Page Down and Shift+Page Up: subcategory.
+- Page Down and Page Up: item.
+- Alt+Page Down and Alt+Page Up: instance.
+- Home: move the cursor there.
+- Backspace: put the cursor back where it was. This also works after H, a bookmark or an event jump.
+- End: distance and direction.
+- Alt+I: quick info, without moving. Alt+Shift+I: full details.
+- Alt+F2: what it looks like.
+- Ctrl+F: search by name. Type, then press Enter. The results are a category of their own until you change category.
 
-The settlement scanner finds things on the map organized into a three-level hierarchy: categories, subcategories/groups, and individual items. Items are sorted by distance from cursor.
+"3e, 5n" means 3 tiles east and 5 north. A setting gives the words in full.
 
-- Ctrl+PageUp/Down: Change category (Glades, Resources, Buildings)
-- Shift+PageUp/Down: Change subcategory
-- PageUp/Down: Change group within subcategory
-- Alt+PageUp/Down: Cycle through individual items in group
-- Home: Move cursor to current item
-- End: Announce distance and direction to current item
-- Alt+I: Read detailed info about current scanner item
-- Alt+Home: Toggle auto-move cursor mode
+Settlement categories:
 
-Glades category - Groups by danger level (Small, Dangerous, Forbidden). If glade info modifiers are active, contents are shown. Only unrevealed glades are listed. Also includes revealed tiles inside glades (for example the nearest patch of fertile soil revealed by the unlockable human starting ability). On a sealed forest map, it will also show you candidate glades for the location of the seal as you uncover guidance stones.
+- Buildings, by build menu category.
+- Construction Sites.
+- Needs Attention: buildings with a problem, such as no workers, no fuel, missing goods or Blightrot, and glade events nobody has started while their timer runs.
+- Resources: trees and plants, small and large gathering nodes, ore and geysers, fertile soil.
+- Glades you have not opened, by danger, with how many trees deep they lie. Also places that effects have revealed.
+- Glade Events and Ruins.
 
-Resources category - Five subcategories:
-- All: All resource types combined
-- Natural Resources: trees, plants, fertile soil
-- Extracted Resources: e.g., copper, iron, coal, geysers
-- Nodes Small: e.g., clay, stone, bird nests, fish ponds.
-- Nodes Large: same as above, but bigger.
+You can make your own categories in the mod menu, under Settings, Scanner.
 
-Buildings category - Eleven subcategories: All, Essential, Gathering, Production, Trade, Housing and Services, Special Buildings, Blight Fighting, Decorations, Ruins, Roads. The "All" subcategory combines everything except Decorations and Roads.
+## Building panels
 
-Scanner search - Press Ctrl+F, type what you're looking for, and press Enter. This searches across all categories and creates a temporary Search Results category. Navigate results with the same keys as the regular scanner (PageUp/Down for groups, Alt+PageUp/Down for instances). Results are cleared if you switch categories with Ctrl+PageUp/Down or start a new search with Ctrl+F.
+Enter on a building opens its panel. Each section is one Tab stop, and only the sections the building has are there.
 
-### Menus
+- The first part: name, description, the Deactivate or Activate button, Move, and Previous and Next building.
+- Construction: progress, materials and priority, until it is built.
+- Workers: Enter on an empty slot lets you pick a species, and Shift+Enter on the species fills every slot. Backspace takes a worker out, and Shift+Backspace empties every slot.
+- Tabs: production buildings split their panel into tabs. The sections after this one belong to the tab you pick.
+- Recipes: each says whether it is on, and what it lacks. Enter turns it on or off. Right opens it: what it makes, its priority, its limit and its ingredients.
+- Ingredients and Produced Goods: send ingredients back to the warehouse, or have goods collected.
+- Rain Engine, Upgrades, Effects and Statistics, where the building has them.
 
-- F1: Info panels (Resources, Villagers, Workers, Stats, Modifiers, Announcements)
-- F2: Menu hub (Recipes, Orders, Trade Routes, Payments, Consumption, Trends, Trader)
-- F3: Pending rewards
-- Tab: Building menu (construction). Buildings organised into categories or can type building name directly. In build mode, press Space to place building, Shift+Space to remove. Enter places and exits, Escape exits without placing.
-- Alt+N: Announcement history. Enter on an entry jumps to the event location on the map. Shift+N jumps to location of most recent event.
+On a recipe's limit, Left and Right change it by one, with Ctrl by five and with Shift by ten. Enter types a number.
 
-Direct panel shortcuts:
-- Shift+S: Stats
-- Shift+V: Villagers
-- Shift+W: Workers
-- Shift+M: Modifiers
-- Shift+O: Orders
-
-In the Resources panel, Alt+I reads the description of the focused resource.
-
-### Trends
-
-Opened via Menu Hub (F2 > Trends). Shows storage operations (gains and losses) for each good.
-
-- Left/Right: Navigate goods
-- Up/Down: Navigate operations (gains listed first, then losses)
-- 1: Last 10 seconds
-- 2: Last minute
-- 3: Last 5 minutes
-
----
-
-## World Map
-
-The world map is a hexagonal grid. If you don't care about exact position, just use the arrow keys; they abstract the hexes away. Use Q/E/D/C/Z/A when you want precise control over the six hex directions.
-
-- Arrows: Move hex cursor
-- Q/E/D/C/Z/A: Move hex cursor by direction (NW, NE, E, SE, SW, W)
-- Alt+H: Jump cursor to the capital
-- I: Read hex tooltip
-- F1: Open tutorial hub
-- H: Embark status and distance from embark point
-- M: Descriptions of modifiers at tile.
-- L: Current level
-- R: Meta resources
-- S: Seal info
-- T: Cycle info
-- Ctrl+E: End cycle.
-Alt+L, Alt+R, Alt+S, and Alt+T also work from inside world map popups and menus.
-- Enter: Select tile / embark
-
-### World Map Scanner
-
-Same as settlement map, just with no categories.
-- PageUp/Down: Change type
-- Alt+PageUp/Down: Cycle items within type
-- Home: Jump to scanner item
-- End: Direction to scanner item
-
----
-
-## Menus with Special Keys
-
-### Orders Overlay (via F2 > Orders)
-
-- T: Toggle tracking on the current order. Tracked orders can be checked from the map with O.
-
-### Order Pick Overlay
-
-When picking which order to fulfill, this overlay shows the available options with their objectives and rewards.
-
-- S: Announce how much of each required good you currently have in storage.
-
-### Recipes Overlay (via F2 > Recipes)
-
-Used to look up recipes and set global production limits.
-
-- Ctrl+T: Toggle showing all recipes vs. only recipes you've unlocked.
-
-### Recipe Priority
-
-In building recipe settings, navigate to a recipe and use +/- to adjust its priority (0-3). Higher priority recipes are processed first.
-
-When a recipe has multiple ingredient options, drill into an individual ingredient and use +/- to adjust its priority (0-3) as well. This also works for fuel types in the hearth's Fire section.
-
-### Trader Overlay (via F2 > Trader)
-
-When no trader is present, announces the time until next arrival. When a trader is visiting, provides a three-option menu: Goods Trade, Perks, and Assault (if unlocked via meta progression).
-
-Goods Trade has two tabs: Sell and Buy. Navigate between tabs with Left/Right. Each tab lists available goods with current stock and prices.
-
-- +/-: Adjust quantity to sell or buy. Shift for 10x increments.
-- Alt+B: Announce current trade balance (how much you'll gain or spend).
-- Alt+A: Accept and finalize the trade.
-Note: trading is unfair. Just because something says it's worth 2.5 Amber does not mean you will get 2.5 Amber for it.
-The Perks section lists purchasable perks from the trader, which you can only buy with Amber directly. The Assault option lets you attack the trader for their goods if you have the meta upgrade. This is likely to get villagers killed.
-
-### Trade Routes Overlay (via F2 > Trade Routes)
-
-Requires Trade Routes meta unlock. The main menu has four options: Active Routes, Towns, Auto-Collect toggle, and Show Affordable toggle.
-
-Active Routes shows completed trade routes ready for collection. Navigate to a route and press Enter to collect the goods.
-
-Towns lists available trading partners. Each town offers goods at varying prices. Enter a town to see its available offers.
-
-- +/-: Adjust offer multiplier (buy more or fewer goods).
-- Enter: Accept the current offer.
-- Extend Offers: Pay to get more offer options.
-
-Auto-Collect automatically collects completed routes. Show Affordable filters to only display offers you can currently afford.
-
-### Cornerstone Limit Overlay
-
-When you've hit your perk limit and must remove one to accept a new cornerstone:
-
-- Space: Select/deselect a perk for removal
-- Enter: Confirm removal of the selected perk
-
-### Reputation Reward Overlay
-
-When you earn a reputation milestone, this overlay lets you pick a new building blueprint.
-
-- Alt+M: Read construction material costs for the focused building, including "not enough" if you lack materials.
-- Shift+W: Open the encyclopedia entry for the focused building.
+An ingredient with alternatives says how many there are. Enter opens the choice. There, Enter allows or forbids a good, and Right and Left change its priority.
 
 ### Hearth
 
-Open a hearth building (Ancient Hearth or Small Hearth) with Enter. Sections:
+The panel has the fire and how long it lasts, the fuels it may burn, sacrifices, the hearth's level with what the next one needs, and, on tabs of their own, corruption and the Commons services.
 
-- **Fire**: Fuel level, time remaining, and fuel types. Drill into Fuel Types to toggle individual fuels with Space and adjust fuel priority (0-3) with +/-.
-- **Sacrifice**: Lists goods you can sacrifice for bonuses. Each sacrifice has a level that determines consumption rate and effect strength. +/- to adjust level. Level 0 is off.
-- **Services** (main hearth only, requires meta unlock): The Commons. Lists needs the hearth can fulfill. Press Enter to unlock when available.
-- **Upgrades**: Shows hearth upgrade tiers and their requirements (housed population, institutions, decorations). Upgrades unlock sequentially as you progress — you start with only the first tier available.
-- **Blight** (main hearth only, when blight is active): Shows corruption percentage.
+On a fuel, Enter allows or forbids it, and Left and Right change its priority. On a sacrifice, Left and Right set its level.
 
----
+### Glade events
 
-## Glade Events (Relics)
+1. Threats: what the event does now, and what comes next and when.
+2. Decision: when there are several ways to solve it, each says "not selected" until you pick one with Enter. Right opens it: goods needed, effects while working, and rewards. With only one way, this part is called Requirements.
+3. Enter on a needed good with alternatives lets you choose another.
+4. Rewards, when they are a part of their own. If there are rewards to choose from, or an Accept rewards line, press Enter on one before you start.
+5. Workers. The event needs at least one before it can start.
+6. The start button. If something is missing, it says what.
 
-Glade events are multi-phase interactions found when opening glades. Opening a relic building from the map presents a section-based navigator whose sections change as you progress.
+Once started, the panel shows progress, and Cancel, which you hold. When it is solved, workers carry the rewards to the warehouse.
 
-### Phase A: Before Investigation
+### Strider Port
 
-Sections available:
-- Decisions: If multiple options exist, navigate between them with Up/Down and select with Enter. The selected decision determines what goods are required and what effects/rewards apply, and will change the remaining options in the menu. You can pick, check requirements and rewards, then come back to this submenu.
-- Requirements: Goods needed for the selected decision. Each requirement is a goods set that may have alternatives. Right arrow shows the alternatives; Enter picks one.
-- Effects: Working effects (apply during investigation), active effects (apply now), and permanent effects.
-- Rewards: What you receive on completion.
-- Start Investigation: Enter begins the investigation.
+Set the expedition's level with Left and Right, choose the goods for the strider and the crew, pick a blueprint category if one is asked for, and press the start button. Then assign workers to bring the goods. When the strider is back, the rewards are listed before you claim them.
 
-### Phase B: During Investigation
+### Warehouse
 
-Sections change to:
-- Status: Progress percentage, time remaining. Enter on the cancel option stops the investigation.
-- Workers: Assign workers to perform the chosen decision.
-- Requirements: Current delivery progress of the goods required.
-- Effects: Active effects.
+Goods, the town's statistics and effects, and in the main warehouse the haulers' priorities and the abilities you brought from the world map. Enter on a good tracks it. Right opens the amount to keep in reserve. In the grid view, that is Backspace.
 
-### Phase C: Investigation Complete
+## Windows
 
-- Status: Shows goods left for pickup, if any.
-- Workers: Allows you to assign workers to come remove the goods.
+### Orders
 
-Most glade events disappear once all goods have been removed from them.
+Each order reads its objectives and progress. Enter delivers an order that is ready, or picks one for an open slot. Right opens its Tracked switch. Space reads its rewards.
 
----
+### Blueprints and cornerstones
 
-## Strider Port
+Enter picks. Space on a blueprint reads its recipes, and whether each is new, better or worse than what you have. Reroll and the other buttons are after Tab.
 
-Similar to glade events, with minor differences.
+At the cornerstone limit, the game asks which one to give up: mark it with Enter, then press Confirm.
 
-### Phase 1: Planning
+### Trader
 
-- Level: Adjust expedition level with +/- (affects duration, cost, and reward quality). Shows current and max level.
-- Strider/Crew Goods: Each goods set has a picked alternative. Right arrow expands to show all alternatives; Enter selects one.
-- Blueprint Category: Select a building category for blueprint rewards (if applicable). You can get a maximum of 8 blueprints per run, one on every other expedition.
-- Rewards Preview: Expected reward chances by rarity.
-- Confirm: Locks in selections and begins goods collection.
+Tab through the trader, My Goods, My Offer, Trader Goods, Trader Offer, Perks, and the deal.
 
-### Phase 2: Delivery
+- Enter on a good: choose an amount.
+- Backspace on a good: move all of it into the offer, or back out.
+- The deal says both totals and whether the trader accepts. Confirm makes the trade.
 
-Assign workers to deliver the goods. You can check the progress of delivery under the goods section, and cancel at any time.
+You do not get full value for what you sell. Compare the totals, not the single prices.
 
-### Phase 3: In Progress
+Open this window from a trading post, or from the first part of the orders window, which is a row of other windows. While a trader is in the village, it is also in Waiting. With no trader there, the window says who comes next and when.
 
-Strider departs, worker slots are automatically cleared, menu switches to Read-only status showing progress percentage and time remaining.
+### Trade routes
 
-### Phase 4: Rewards
+Active routes, offers by town, then the towns. Enter on a finished route collects it. Enter on an offer accepts it, and Right opens its amount.
 
-- Rewards: Blueprint and perk rewards received.
-- Accept: Claims rewards and completes the expedition.
+### Recipes
 
-Note that you cannot see the blueprint in the rewards acceptance popup. You must check what it is before accepting the rewards.
+Every good, and the buildings that make it. Right opens a good: its limits, then each recipe. You can search by product or by ingredient, and Show All includes buildings you do not have.
 
----
+### Consumption
 
-## Automatic Announcements
+Switches for what villagers may eat and use: raw food, each good for everyone, and each species on its own.
 
-The mod announces game events as they occur. These can be individually toggled in F1 > Announcements.
-Some announcements are handled by the game's settings. These can be toggled in the game's Options > Alerts menu.
+### Trends
 
----
+Pick a good, then Tab: gains and losses over the last 10 seconds, minute and 5 minutes, and how the stored amount changed over time.
 
-## Training Expeditions
+## World map
 
-Access from the main menu. A hierarchical menu for configuring custom game settings.
+The world map is made of hexes. The arrow keys do not move on it.
 
-- Up/Down: Navigate options
-- Enter/Right: Enter submenu or activate option
-- Left/Escape: Exit submenu
-- Space: Toggle options (blight on/off, seasonal effects random/manual) or randomize seed
-- +/-: Adjust sliders and embark good quantities. Shift for larger increments.
-- Tab: Cycle modifier categories (when in Modifiers section)
-- Type-ahead search works in Modifiers section
+- Q, W and E: north-west, north, north-east.
+- Z, X and C: south-west, south, south-east.
+- Numpad 7, 8, 9, 1, 2 and 3: the same directions. Numpad 5 reads the hex you are on.
+- Enter: choose the hex, to embark or to open what is there. If you cannot settle there, the mod says why.
+- I: read what the hex offers. Shift+I: the same as a page of details.
+- F2: what the hex looks like.
+- D: whether you can embark here, how far a caravan can go, and the way to your last town.
+- K: your coordinates. The Smoldering City is 0, 0. One hex north is 0, 1, and one hex northeast is 1, 0.5.
+- H: go to the Smoldering City. Alt+H: hear the way to it.
+- T: the cycle.
+- S: seals.
+- R: Citadel resources.
+- L: your level.
+- Shift+E: the cycle's summary, where you can end the cycle.
+- F1: the tutorials.
 
-### Sections
+Hold Alt with T, S, R or L to hear the same inside a menu.
 
-- Difficulty: Select preset difficulty
-- Seed: Space randomizes, Enter allows manual text entry
-- Biome: Select map biome
-- Races: Toggle which species are available
-- Reputation/Seasons/Blight: Adjust sliders for game parameters
-- Seasonal Effects: Random mode shows counts; manual mode lists individual effects to toggle
-- Modifiers: Browse by category (World Map, Daily, Difficulty, All) with search
-- Trade Towns: Toggle available trading partners
-- Embark Goods: Adjust starting resource quantities
-- Embark Effects: Toggle starting perks
-- Embark: Start the game
-# starting cutscene.
-Below you will find a transcript of the starting cut scene, if you are a non-English player wishing to translate it. I am unable to get the localised subtitles to read.
-The world is plagued by the Blightstorm, a vile cycle of destruction ravaging everything in its path. The only safe haven is the smoldering city, where the mysterious Scorched queen reins. You are one of her viceroys, a pioneer sent into the wilds, tasked with scouting new settlements and acquiring resources for the crown. Your goal is to help rebuild the smoldering city and secure the future for the queens subjects.
+The scanner works here too, with settlements, biomes, world events, modifiers, seals and unknown places.
+
+Tab enters the HUD: Royal Resupply when it waits, the cycle, tracked deeds, the cycle's effects, seals, Citadel resources, the tutorials, and Game screens with the Smoldering City, the daily expedition and the training expedition.
+
+### Embarking
+
+Enter on a hex in range opens the embark screen. Tab through it:
+
+1. The tabs Caravans, Summary and Conditions.
+2. The page of that tab. On Caravans, Enter picks a caravan.
+3. Embark bonuses: the points you have left, then each bonus as a switch.
+4. Difficulty, the settlement's name, and Embark.
+
+### The Smoldering City
+
+Upgrades, deeds, your home and the rest are in its first part. In your home, Tab goes from the conversation to the room and its decorations. In Upgrades, Right opens a structure. Enter on an upgrade picks it and moves to Buy, and Enter there buys it.
+
+### Training expedition
+
+One Tab stop per group of settings: difficulty, biome and seed, species, reputation, seasons, forest mysteries, Blightrot, towns, goods, perks, modifiers and saved templates. Embark is last.
+
+## Events
+
+The mod says what happens in the game: seasons, orders, traders, villagers lost, glades opened, buildings finished and more. Events wait their turn and never cut off what is being said.
+
+Opening a glade tells you what is in it. The mod also warns you 30 seconds before a glade event's threat strikes, and before the trader leaves. That is game time, so it passes faster at higher speeds.
+
+- Alt+Up and Alt+Down: step through past events, from anywhere. Stepping starts at the newest one.
+- Shift+Home, on the settlement map: move the cursor to where the event you just heard happened, or else the newest event that has a place. Backspace returns.
+
+Each event has its own switch in the mod menu, under Settings, Game events. The game's own alerts are chosen in the game's Options, under Alerts.
+
+## Settings
+
+Ctrl+M opens the mod menu from anywhere. Settings are saved at once, in `BepInEx\config\ATSAccessibility\settings.json`.
+
+- Speech: the voice. Automatic uses your screen reader. You can choose another voice, and its rate, pitch and volume where it has them.
+- Announcements and Controls: what is said about each control, such as its type ("button") or its position ("3 of 10"). Hint text is the game's explanation of a section, spoken when you enter it.
+- Game events: a switch for each event.
+- Map: coordinates with every tile, separately for the settlement map and the world map, and compass directions in full words.
+- Scanner: move the cursor along, coordinates, one compass direction, a direction beep, and your own categories.
+- General: menu wrap, Treeviews suck mode (see below), and the check for updates when the game starts.
+
+### Treeviews suck mode
+
+For players who prefer nested menus to groups that open and close. It is off until you turn it on in the settings, under General. It changes every list with groups, such as the build menu, goods and the encyclopedia.
+
+- Right, or Enter on a line that does nothing else: go into the submenu.
+- Left: go back to the line you came in by. On a line where Left changes a number, move to another line first.
+- Up and Down: move on your level, from one submenu straight into the next. You go round after the last line of them all.
+- Ctrl+Up and Ctrl+Down: the first line of the previous and next submenu.
+- Home and End: the first and last line of the submenu you are in.
+- Typing finds a line at any level.
+
+Key Bindings lists the keys you can change. Enter sets a new one, Backspace adds another, clears it or resets it. The menu keys, the arrows, the scanner's Page keys, the numbered bookmarks and the review keys are fixed.
+
+## Languages
+
+The mod uses the language you choose in the game. It has all 18: English, Brazilian Portuguese, Czech, French, German, Hungarian, Italian, Japanese, Korean, Latin American Spanish, Polish, Russian, Simplified Chinese, Spanish, Thai, Traditional Chinese, Turkish and Ukrainian.
+
+## Troubleshooting
+
+### The mod says nothing
+
+1. Press F9. It goes back to your screen reader.
+2. Make sure your screen reader was running before the game, and restart the game.
+3. Check that `winhttp.dll` and the `BepInEx` folder are in the folder that holds `Against the Storm.exe`.
+4. Check that `BepInEx\plugins\ATSAccessibility` holds `ATSAccessibility.dll`, `prism.dll`, `loadstar.dll`, and the folders `module` and `assets`.
+5. Some antivirus programs remove `winhttp.dll`. If it is gone, restore it or install again.
+6. On a Mac, run Set Up in Sommelier again.
+
+### The mod says it cannot take over the keyboard
+
+A game update changed something the mod needs. Look for a mod update.
+
+### Settings are broken
+
+Quit the game and delete `BepInEx\config\ATSAccessibility\settings.json`. Every setting goes back to its default.
+
+### Reporting a problem
+
+Open an issue at https://github.com/rashadnaqeeb/ats-accessibility-mod/issues. Say what you did, what you heard, and what you expected. Attach `BepInEx\LogOutput.log` from the game folder, copied before you start the game again.
+
+## License
+
+MIT. The licenses of the software inside the mod are in `BepInEx\plugins\ATSAccessibility\licenses`.

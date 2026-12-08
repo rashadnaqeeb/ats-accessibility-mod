@@ -1,0 +1,3 @@
+# The game's own art: never commit it. No slash, so that a link to the folder is ignored too.
+out
+__pycache__/

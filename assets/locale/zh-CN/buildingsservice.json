@@ -1,0 +1,22 @@
+{
+  "buildingsservice.section.bait": "鱼饵",
+  "buildingsservice.section.view": "视图",
+  "buildingsservice.house.empty": "空位",
+  "buildingsservice.house.locked": "已锁定",
+  "buildingsservice.service.free": "不消耗物品",
+  "buildingsservice.service.no_species": "无",
+  "buildingsservice.ponds.none": "无",
+  "buildingsservice.service.species": "需求物种：{species}",
+  "buildingsservice.effect.active": "生效中",
+  "buildingsservice.effect.workers": "所需工人：{workers}",
+  "buildingsservice.poro.effect": "{percent} 起生效",
+  "buildingsservice.poro.feed": "{goods}，可提升到 {percent}",
+  "buildingsservice.poro.change": "更换物品",
+  "buildingsservice.bait.mode": "鱼饵模式",
+  "buildingsservice.goods.minimum_value": "储备下限 {amount}",
+  "buildingsservice.goods.keep": "启用储备下限",
+  "buildingsservice.goods.tracked": "追踪中",
+  "buildingsservice.view.clear": "清除搜索",
+  "buildingsservice.effect.inactive": "未生效",
+  "buildingsservice.shrine.used": "累计使用：{count}"
+}

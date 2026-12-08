@@ -1,0 +1,112 @@
+{
+	"_worldmap": "The world map: its HUD stops, one-key readouts, the embark screen and the world map's popups.",
+	"_worldmap.fact": "A label and its value, both from the game: \"Soil: Fertile\".",
+	"worldmap.fact": "{label}: {value}",
+
+	"worldmap.bind.readout.embark": "Embark status and direction to the last town",
+	"worldmap.bind.readout.cycle": "Cycle info",
+	"worldmap.bind.readout.cycleAnywhere": "Cycle info from any world map menu",
+	"worldmap.bind.readout.seals": "Seal info",
+	"worldmap.bind.readout.sealsAnywhere": "Seal info from any world map menu",
+	"worldmap.bind.readout.currencies": "@Label_Reward_MetaGoods Citadel Resources",
+	"worldmap.bind.readout.currenciesAnywhere": "Citadel resources from any world map menu",
+	"worldmap.bind.readout.level": "Current level",
+	"worldmap.bind.readout.levelAnywhere": "Current level from any world map menu",
+	"worldmap.bind.cycle.end": "Open cycle summary",
+	"worldmap.bind.tutorials.open": "Tutorials list",
+
+	"worldmap.waiting.name": "Waiting",
+
+	"worldmap.cycle.name": "Cycle",
+	"_worldmap.cycle.year": "The parts of the cycle line, spoken in this order with commas between: the year, what is left, the games. The first year of a cycle is 1.",
+	"worldmap.cycle.year": "Year {year}",
+	"worldmap.cycle.years_left": {
+		"one": "{count} year left in cycle",
+		"other": "{count} years left in cycle"
+	},
+	"worldmap.cycle.storm": "Blightstorm approaching",
+	"worldmap.cycle.games": "{won} of {played} games won",
+	"_worldmap.cycle.city_won": "A settlement of this cycle, as the calendar marks it.",
+	"worldmap.cycle.city_won": "{name}, won",
+	"worldmap.cycle.city_lost": "{name}, lost",
+	"worldmap.cycle.end": "End cycle",
+
+	"worldmap.goals.name": "Tracked deeds",
+
+	"worldmap.effects.name": "Cycle effects",
+	"_worldmap.effects.stacks": "How many times the player holds a cycle effect.",
+	"worldmap.effects.stacks": { "one": "x{count}", "other": "x{count}" },
+	"_worldmap.effects.all": "A switch: whether the HUD shows every cycle effect or only the first few.",
+	"worldmap.effects.all": "@GameUI_RecipesPopup_ShowAll Show All",
+
+	"worldmap.seals.name": "Seals",
+	"worldmap.seals.none": "No seals reforged",
+	"worldmap.seals.highest": "Highest seal reforged: {name}",
+
+	"worldmap.currencies.name": "@Label_Reward_MetaGoods Citadel Resources",
+	"worldmap.currencies.none": "No citadel resources",
+
+	"worldmap.level.summary": "Level {level}, {left} experience to next level",
+
+	"_worldmap.tutorials.list": "A switch: whether the list of tutorials is unfolded on the HUD.",
+	"worldmap.tutorials.list": "Show tutorials",
+	"worldmap.tutorials.completed": "completed",
+
+	"worldmap.windows.name": "Game screens",
+
+	"worldmap.embark.unexplored": "Unexplored",
+	"worldmap.embark.can": "Can embark",
+	"worldmap.embark.out_of_reach": "Out of reach",
+	"_worldmap.embark.range": "How many hexes a caravan can travel from the last town.",
+	"worldmap.embark.range": "Range: {count}",
+	"worldmap.embark.capital": "@WorldUI_Map_Capital Smoldering City",
+	"_worldmap.embark.at": "The cursor is on the town caravans leave from.",
+	"worldmap.embark.at": "At {name}",
+	"_worldmap.embark.way": "{way} is steps and directions, such as \"2n, 3ne\".",
+	"worldmap.embark.way": "{name}: {way}",
+
+	"_worldmap.embark.mysteries": "The forest mysteries a difficulty brings, which the game does not name before the settlement starts.",
+	"worldmap.embark.mysteries": "{positive} positive in {drizzle}, {negative} negative in {storm}",
+	"_worldmap.embark.uses_reserve": "An embark bonus that can only be paid with some of the Reserve Embarkation Points.",
+	"worldmap.embark.uses_reserve": "uses reserve points",
+	"worldmap.embark.too_dear": "not enough points",
+	"_worldmap.embark.deed": "A deed that winning on this field counts towards.",
+	"worldmap.embark.deed": "Deed: {name}",
+	"worldmap.embark.caravan": "Caravan {number}",
+	"worldmap.embark.caravan_locked": "Locked caravan",
+	"_worldmap.embark.unknown_species": "How many of a caravan's species are not shown yet. It counts species, not villagers.",
+	"worldmap.embark.unknown_species": "{count} unknown species",
+	"worldmap.embark.points": "@Label_MetaReward_PreparationPoint Embarkation Points",
+	"worldmap.embark.bonus_limit": { "one": "Maximum {count} bonus", "other": "Maximum {count} bonuses" },
+	"worldmap.embark.bonus_points": "@GameUI_BuildingsPickScreen_BonusPoints_Tooltip_Header Reserve Embarkation Points",
+	"worldmap.embark.cost": {
+		"one": "{count} point",
+		"other": "{count} points"
+	},
+	"_worldmap.embark.bonus_picked": "Spoken when an embark bonus is switched on. {points} is the line of points left.",
+	"worldmap.embark.bonus_picked": "on. {points}",
+	"worldmap.embark.bonus_removed": "off. {points}",
+	"worldmap.embark.town_name": "Settlement name",
+	"worldmap.embark.random_name": "Random name",
+	"worldmap.embark.no_caravan": "Pick a caravan first",
+	"worldmap.embark.over_budget": {
+		"one": "Over budget by {count} point",
+		"other": "Over budget by {count} points"
+	},
+
+	"_worldmap.cycleend.ending": "The name of the stretch after the player ends a cycle, while the storm passes and the game makes a new world.",
+	"worldmap.cycleend.ending": "Cycle ending",
+	"worldmap.cycleend.ending.text": "The Blightstorm passes over the world",
+	"_worldmap.cycleend.new": "Spoken when the new cycle is ready. {cycle} is the cycle line: \"Year 1, 6 years left in cycle\".",
+	"worldmap.cycleend.new": "New cycle. {cycle}",
+	"_worldmap.cycleend.exp": "Experience towards the next citadel level, in the cycle summary.",
+	"worldmap.cycleend.exp": "Experience: {exp} of {target}",
+
+	"worldmap.resupply.title": "@WorldUI_ModifierRewardsPopup_Header Royal Resupply",
+	"_worldmap.resupply.owed": "How many Royal Resupply rewards the player may still pick.",
+	"worldmap.resupply.owed": "Rewards remaining: {count}",
+	"worldmap.resupply.picked_more": "Picked: {name}. {count} remaining",
+
+	"_worldmap.modifierpick.kind": "A dropdown: all modifiers, the positive or the negative ones.",
+	"worldmap.modifierpick.kind": "Type"
+}

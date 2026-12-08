@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"A small, square graveyard in ruins, open to the sky, with a low, broken wall around it and four gravestones inside.",
+			"A short, thick pillar stands at each corner of the wall, with a flat, orange copper cap in the shape of a jagged star.",
+			"In the middle of each side is an archway, taller than the pillars, built of pale blue-green stone with a gold rim. Two of the arches are whole. The other two are broken off partway, so that only one curving half is left.",
+			"The gravestones stand on cracked paving, each in a small heap of rocks. They are pale cream stone, rounded at the top, and each is carved with a spiky black sun above a long black line.",
+			"Two thick brown roots come up out of the ground. One bends over a broken arch, and the other lies across the wall at a corner."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"A large stone archway, filled with bright light, standing in the middle of a ring of smaller arches.",
+			"The large arch stands by itself on two heavy pillars. It is built of blue-green and red-brown blocks, with a band of gold around the top.",
+			"The light fills the opening from side to side, turquoise in the middle and deep violet-blue at the edges.",
+			"The smaller arches are made of the same stone and gold. They stand side by side, each sharing its pillars with the next, and the ring is open at the front to leave a way in.",
+			"The floor inside the ring is a wide disc of pale green stone, with rings of curling copper lines set into it.",
+			"Behind the ring, a huge brown root rises out of broken paving, and its tip bends over the arches."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Three large stone arches, one behind another, left over from a short passage that has lost most of its curved roof.",
+			"The first and last arches are whole. They are thick half circles of blue-green and red-brown blocks, edged in worn gold, and they stand on square pillars with rusty red bands.",
+			"The middle arch is broken off near the top, and the end of its gold rim sticks out into the air.",
+			"On one side, a curved piece of the roof is left between the middle arch and the last one. Its pale blocks are spotted with yellow-green moss.",
+			"The walls that join the pillars along the sides are mostly crumbled, low and jagged.",
+			"On the floor of the passage is a small round plate with copper rings set into it, and sharp pieces of blue stone stand upright on and around it."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"The ruins of a roughly square temple, open to the sky, with broken arches along its sides.",
+			"The way in is through two round arches, side by side.",
+			"Straight across from them, in the middle of the back wall, stands a larger arch, closed by a huge upright slab of cream and orange rock.",
+			"A black sun with wavy rays is cut into the slab. A spot of orange fire glows in the middle of the sun, and a long black slit runs down from it. The back of the slab has the same sun on it.",
+			"Along both sides, the arches are broken off partway, and patches of curved, mossy roof are left between them.",
+			"All the arches are blue-green and red-brown stone with gold rims.",
+			"The floor in the middle is a broad, pale disc with copper rings set into it, and on each side of it a thick brown root bends over the wall."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"A large treasure chest with a high, rounded lid and the face of a lion on the front.",
+			"The face is carved in silvery stone, on a round plate that reaches from the lid almost to the ground.",
+			"It looks angry, with a heavy brow, a broad, flat nose and narrow orange eyes, and the mouth hangs open under thick whiskers.",
+			"The lid is red-brown wood with dark, angular, hooked lines set into it.",
+			"Thick hoops of blue-gray metal go over it from front to back, two around the middle and more close together at each end.",
+			"The box under the lid is low, made of red planks in a heavy metal base. Square locks with keyholes hold the outer hoops down to it, front and back."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"Two dead bats, the size of people, lying on their backs with their feet together and their wings spread on the ground.",
+			"Their wings have long, bony white fingers with bright red skin stretched between them. Their faces have long snouts and are dark with white markings.",
+			"One bat wears a short red cape and hood trimmed with gold, and brown trousers. Its head rests against a gray boulder.",
+			"The other is dressed in dark purple from hood to boots.",
+			"Strapped to each bat's chest is a brass machine with a round, glowing red lens. It has two jointed metal arms ending in claws, which lie at the bat's sides.",
+			"A pickaxe with a long steel head lies between the two bodies, a short-handled shovel lies beside the boulder, and bare, forked twigs stick up out of the ground all around."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Two stout, dead beavers in pale green hooded coats, lying on the ground with their axes beside them.",
+			"One lies on his back with his arms and legs spread wide. Inside his open hood are orange fur, a dark nose and a long, pale beard that covers his chest.",
+			"The other lies face down, with a brown leather belt around the coat and big brown gloves. A flat, round gray tail sticks out from under the hem.",
+			"Both axes have dark blue steel heads and thick, red-brown handles.",
+			"A few pale, leafless twigs stick up out of the ground around the bodies."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"A dark blue-gray stag with glowing red antlers and a face of bare bone, standing with its head held high.",
+			"The antlers are dark where they leave the head, then turn bright red. They curve far out to the sides and branch upward into sharp points.",
+			"Between them hangs a four-pointed star of golden light, with a red glow around it.",
+			"The face is a pale, cracked skull, with a dark nose and large, bright red eyes ringed in shadow.",
+			"A thick, shaggy blue-gray mane covers the neck and chest.",
+			"The body is strong and smooth, and the legs darken to near black at the hooves.",
+			"Yellow light glows on the ground under the stag, and gold and orange sparks drift up. Broad, curved streaks of yellow light circle around the whole animal."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"A huge barrel lying on its side, inside a small square roped off with four short wooden posts.",
+			"The barrel is heavy, golden-brown wood with two broad hoops of blue-gray metal, and it rests on a rough metal slab held down by big bolts.",
+			"In the middle of one end is a brass collar with a bright red valve wheel on it.",
+			"The other end has a smooth, dull yellow cap that bulges outward.",
+			"The rope between the posts is dark and slack, and a small, blank wooden sign stands in front of the wheel."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"A large red flower on a short, thick stalk, with long petals that hang down all around it, almost to the ground.",
+			"At the very top is a shiny black and red knob, with a ring of glossy red beads around it.",
+			"Broad, bright red petals spread out from under the knob and curve down on every side. They have dark veins and fade to black at the tips.",
+			"Between them hang longer, thinner petals that bend partway down and end in sharp points.",
+			"The stalk is dark, twisted wood, and at the bottom it splits into several thick roots that stand on the ground."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"A fat iron cauldron standing on four long mechanical legs, with five tentacles growing out of the top.",
+			"The legs reach out wide from under the pot, rise to a knee and bend sharply down to pointed feet. They are covered in blue metal plates edged with dull gold, with big round bolts at the joints.",
+			"The pot is blue-gray, scratched, dented and stained with rust, with a thick, rounded rim.",
+			"Something bright magenta glows inside it, and the tentacles grow up out of the glow.",
+			"They are dull purple and cracked on top, with pale, ribbed undersides, and they narrow to dark, curling tips. One rises straight up, and the others curve out over the rim and hang down toward the ground.",
+			"A thick magenta fog rises in tall, flickering streaks and spreads over the ground on every side, with glowing pink specks drifting through it."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"A small, simple camp, with a ring of stones in the middle, one low tent behind it and a few villagers standing around.",
+			"The ring is made of gray-blue rocks and holds a neat cone of firewood. There are no flames, but a long trail of gray smoke rises from it into the sky.",
+			"The villagers are of different species, and they stand close to the smoking wood.",
+			"The tent is a sheet of cloth hung over a rough wooden frame, open at both ends and sagging in the middle. The cloth is cream and mustard yellow, with a bright green and turquoise stripe.",
+			"On one side of the stones is a corner of post-and-rail fence, with a plank bench inside it and a wooden bucket on the bench.",
+			"On the other side lies a small stack of logs."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"A simple camp with a fire in the middle, two low tents on one side of it and two benches on the other.",
+			"The fire burns yellow and orange in a ring of gray-blue rocks. Sparks fly up from it, and a trail of pale gray smoke rises high above. A few villagers of different species stand around the flames.",
+			"The benches are plain planks, set close to the fire.",
+			"The tents are sagging sheets of cloth over wooden frames, open at both ends. The cloth is cream and mustard yellow, with bright green and turquoise stripes, and a wooden bucket stands behind one of the tents.",
+			"Next to that tent is a stack of logs, and beside the logs is a big tree stump with an axe stuck in the top.",
+			"Thick wooden fences stand around two opposite corners of the camp, one behind the tents and one behind the benches."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"A covered wagon with a rounded roof, tilted down at one corner where a wheel has come off.",
+			"The roof is bright red boards with blue metal edges.",
+			"Over the middle of each side hangs a pointed green and gold pennant, and the dark blue walls behind it are painted with white bands that cross each other.",
+			"A low fence of yellow planks runs around the bottom of the wagon, on a heavy blue frame.",
+			"Three of the wheels are in place, big and spoked, with blue rims. The fourth leans against the corner it came off.",
+			"Cargo lies on the ground on both sides of the wagon: small crates with metal edges, a barrel on its side and open sacks. An axe leans on one of the crates, and a pickaxe lies in the dirt."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Two covered wagons with rounded roofs, standing one behind the other, with the second turned at an angle.",
+			"The roofs are bright red boards with blue metal edges.",
+			"Over the middle of each side hangs a pointed green and gold pennant, and the dark blue walls behind it are painted with white bands that cross each other.",
+			"A low fence of yellow planks runs around the bottom of each wagon.",
+			"Both wagons sit flat on the ground on their heavy blue frames, without wheels under them.",
+			"The big spoked wheels are close by, some sunk halfway into the earth and others lying flat.",
+			"A small arched wooden door leans against the end of one wagon.",
+			"Cargo lies along both sides: barrels, small crates with metal edges, brown sacks and round green jars. There is a pickaxe on the ground, and an axe lies across one of the flat wheels."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Two wrecked wagons close together, with a huge flower growing on the roof of each and a third flower on the crates behind them.",
+			"The flowers are nearly as wide as the wagons. Their drooping petals are pale violet, dark blue at the tips, with round red and turquoise spots.",
+			"In the middle of each flower are dark, open jaws with crooked yellowish teeth, and long, thin feelers that curl up to glowing turquoise tips.",
+			"The wagons are open frames of yellow-brown wood with blue metal joints.",
+			"One stands upright, with torn orange cloth over its rounded top, patterned with blue zigzags.",
+			"The other is tipped forward, with torn red cloth on its roof, and one of its solid wheels lies flat on the ground beside it.",
+			"On the ground next to the wagons, a bearded beaver in a green coat lies dead on his back beside an axe. A person in yellow lies face down on the far side."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"A tall stone statue of a hooded figure, standing over a bowl of bright pink light, with stone tentacles growing out of its back.",
+			"Everything is carved from blue-green stone, on a round, stepped base with small spirals cut into it.",
+			"Inside the deep hood is only blackness, with two thin pink slits for eyes.",
+			"The robe is open below the hood, and the chest inside is covered in curved, fleshy purple ridges.",
+			"In front of the figure, a thick stem rises from the base and splits into curling tentacles that hold the bowl from all sides. Sharp stone spikes stand up around the rim.",
+			"In the bowl burns a ball of light, white in the middle and bright pink around it, with thin violet and blue flames rising from it.",
+			"The tentacles on the figure's back are thick and curl in every direction, and their blunt tips are dotted with dark suckers."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"A small camp around a fire, with two tall iron cages standing empty behind it and two low tents in front.",
+			"The cages are big enough for a person to stand in, made of thick blue-black bars, with a spike on each top corner. The door of one is partly open, and the front of the other is wide open.",
+			"Escaped prisoners of different species stand near the fire. It burns yellow and orange in a ring of rocks, with sparks and a column of gray smoke rising from it.",
+			"The tents are sagging sheets of cream and mustard yellow cloth with green and turquoise stripes, open at both ends.",
+			"On one side of the cages is a heap of crates and barrels, and on the other stand a shield and a sword.",
+			"At every corner of the camp is a row of thick wooden stakes, bent around the corner. They are sharpened to pale points, and each has a spiked iron collar."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"A long, low hall with rounded corners, white walls and a purple roof, with a large canopy of purple cloth spread above it.",
+			"The canopy is a half circle, held up by a thick post at the back of the roof. Five long brass and blue poles spread out from the top of the post, with the cloth sagging between them.",
+			"Under the canopy, the middle of the roof is open to the sky.",
+			"Along the front and back of the opening runs a row of rounded stained-glass windows, in blue, violet, turquoise and green.",
+			"At both ends, the roof slopes down in purple steps, with blue and brass pipes along the edge.",
+			"The front wall is a row of narrow arched doorways between curved golden posts, shaded by a strip of light purple cloth. A pointed evergreen in a white pot stands at each front corner."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"A mound of gray-blue rock with a small wooden door in the front, a fish's skull above the door and spikes on both sides of it.",
+			"The rock is wrinkled and folded, and it rises to a blunt peak, with patches of green moss down the back.",
+			"The door is plain, dark brown planks, set deep between two bulges of rock.",
+			"The skull hangs over it in a round metal rim, so big that it covers the top of the doorway. It is pale, with round black eye sockets and a thin lower jaw that hangs open.",
+			"The spikes stick out of the ground in an uneven bunch on each side of the door, leaning outward. Each one is a wooden shaft bound in gray metal, with a long, sharp bone for a tip.",
+			"Around the side, at the bottom of the rock, lie a round skull and a loose bone."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"A tall, slender wooden tower covered in bones and tusks, standing on a heap of dark boulders, with a green light shining near the top.",
+			"The roof is a pointed cap of scaly, golden-brown skin, cut into ragged points along the bottom.",
+			"Eight long, pale tusks hold the skin down. They are joined at the peak by a metal collar, and from there they curve down over the cap and out to sharp tips.",
+			"Just below the cap the tower is open all around, and a bright green light and green sparks come out of the gap.",
+			"The shaft under it is brown wood with three studded iron rings around it. Long, thin bones are tied across the wood, and three rows of huge, curved fangs stand up around it, one row above another.",
+			"On the ground around the boulders, bunches of wooden stakes tipped with bone lean outward."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"A small, crowded war camp with two tents inside a fence of tall stakes, with a gateway at each end.",
+			"The stakes are thick wood, banded with gray metal and tipped with long, cracked spikes of pale bone.",
+			"Each gateway is two high posts and a crossbar. Spikes of bone point up from the posts and outward from the ends of the bar.",
+			"In the middle of each crossbar is a large fish skull in a round metal rim, facing outward, with its thin jaw hanging open.",
+			"The tents inside are sloping sheets of hide over wooden frames. The hide is brick red at the bottom, then straw yellow with a row of painted points, then bright green along the top.",
+			"Beside one gate are a heap of white sacks and two green jars. Beside the other, a short post of stacked bones holds up a round shield."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"A large, hunchbacked creature, half man and half eel, with shiny blue skin and a huge tail.",
+			"His head is long and blunt and juts forward on a thick neck, with small amber eyes and a wide mouth full of crooked fangs.",
+			"His lower jaw and the sides of his throat are bright red.",
+			"A tall red fin runs from the back of his head down his arched spine.",
+			"He has a man's broad, muscular chest, with a pale belly, red forearms and clawed red hands. His feet are webbed, with magenta between the toes.",
+			"His tail is thicker than his legs and longer than he is tall. It curves around behind him, with a red fin all along it.",
+			{
+				"working=no": "The soothsayer stoops low, with his hands held close in front of him.",
+				"working=Blue": "Thin sheets of blue light swirl around the soothsayer's body and tail, and his hands reach out in front of him.",
+				"working=Red": "The soothsayer's hands are raised and glow with red light. Thin sheets of red light swirl around his body, and ragged, dark red shapes rise through the air above him."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"A short post made of bones, with a big fish skull at the front and one large spike on top.",
+			"The spike is a long cone of cracked, ivory-colored bone, set in a jagged wooden collar and pointing straight up.",
+			"Just below it is a round metal shield, and the skull sticks out from the middle of the shield.",
+			"The skull is smooth and domed, with deep, dark eye sockets, a small, blunt snout and a thin jaw that hangs open.",
+			"Under the shield, the post is covered by three thick, knobbed pieces of backbone, one above another. Each has a thick, short bone curving up on both sides, and a thin, curved spine sticking out of the back.",
+			"The bottom of the post is a plain metal sleeve."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"A large stone bust on a pedestal, standing in front of a solid wall with a rounded top.",
+			"The bust is taller than its pedestal and carved from smooth gray stone. It shows a figure in a deep hood, with a cloak gathered into heavy folds below.",
+			"Under the hood there is no face, only blackness and two small, slanting orange eyes.",
+			"The wall behind is built of blue-green and red-brown blocks, with a gold rim around its curved top.",
+			"High in the middle of the wall is a large gold disc with rivets around its edge. On it is the face of a monster, with four narrow purple eyes and a wide grin full of long, pointed teeth. The back of the wall has the same face.",
+			"Only stumps remain of the walls on either side, and jagged pieces of pale blue stone stand around the bare ground in front."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"Two dead foxes, slim and long-limbed, lying a few steps apart with traps and weapons around them.",
+			"One lies on her back with her black hands up past her head. She is dressed in leaf green with a red-brown belt, and she has a bright orange mane and blue ears.",
+			"The other lies face down in a teal tunic with a leaf pattern. Dark, pointed spikes stand up around its head, and its narrow orange and white muzzle is turned to the side.",
+			"Both have long, thick tails streaked with orange and gray and tipped with white.",
+			"Right by the second fox's muzzle is an open steel trap, a ring of pointed teeth, and behind the trap stand three thick, sharpened stakes.",
+			"Near the foxes' hands lie a round wooden shield with a broad steel rim and a short-handled sickle. Dry, forked twigs stick up out of the ground here and there."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"Two dead frogs, the size of people, lying close together among building stones and dropped tools.",
+			"One is very fat, with a bare, pale green body in heavy folds. It wears a white and maroon kilt and laced leather cuffs.",
+			"A red eye is open on the side of its broad head, and one arm reaches out toward a big wooden mallet.",
+			"The other frog is slimmer, with a pointed red crest and red markings around the eyes. It is dressed in a white tunic with a wide gold collar and gold armbands, and its arms are stretched straight out to the sides.",
+			"Both have blue hands and long, flat blue feet.",
+			"On one side of the bodies are two neatly cut gray blocks, one on top of the other, with a shovel beside them. On the other side, a third block stands next to a thick, cracked plank."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"A large metal tank, standing upright, with bent pipes coming out of it and clouds of white steam on both sides.",
+			"The tank is round and thick, dusty blue, with three heavy brass hoops and a smooth domed lid.",
+			"From each side a fat pipe bends down to the ground, with a small red valve wheel partway down. A strong jet of white steam shoots outward beside each wheel and spreads into a thick cloud.",
+			"A third pipe curves down from the front of the tank into the top of a low, round burner, and more steam rises where they meet.",
+			"The burner is blue metal above and dark, scorched boards below, on a ragged sheet of brass, with a dull red glow around its top.",
+			"Short spouts stick out all around it, and they glow orange inside."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"A tall stone statue of a lady in a long, wide gown, with the head of a bat and wings for hands.",
+			"Her ears are very large and stand straight up. Below them her face is all snout and mouth, wrinkled and without visible eyes, and her jaws are open to show sharp fangs.",
+			"She stands very upright, with a narrow waist, rounded, puffed-up shoulders and a close-fitting top cut to a deep V.",
+			"Her arms come down at the front of her skirt, and there her hands turn into wings. Long, bony fingers reach almost to the ground, with stone skin between them that covers both sides of the skirt.",
+			"Behind her the skirt hangs in layers of long, pointed panels, down to a low, round, uneven base.",
+			"The stone is blue-gray and finely cracked. There is dark red in the hollows and along the edges of the wings, and a large bright red stain between her shoulders."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"The ghost of a stag, made of bright blue light, standing calmly with its head up.",
+			"The glow is strongest along its outline, and the inside of the body is softer and darker.",
+			"The antlers curve out to the sides and fork up into thin, sharp points, and they turn red toward the tips.",
+			"A golden star shines between them, in a round, warm glow.",
+			"The stag's face is long and bony and cracked all over, with dark eye sockets and a faint red gleam in them.",
+			"Shaggy fur can be made out down the neck and chest.",
+			"Its legs turn white at the bottom, where golden light glows on the ground. All around it, thin streaks of pale blue light rise into the air, with tiny points of gold and blue drifting among them."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"A huge blue bird standing over her eggs, in a wide nest on top of a pale boulder.",
+			"She is part raven and part dragon, with ragged, dark blue feathers, a spiky crest and a heavy, hooked silver beak.",
+			{
+				"working=no": "The bird's head is raised and her beak is closed, and her small, bright blue eyes watch the land around her.",
+				"working=yes": "The bird crouches low over the nest with her neck stretched out and her beak wide open in an angry scream, and her small eyes shine bright blue."
+			},
+			"Her wings are bare, leathery skin, violet along the arm and pale blue-gray beneath. They curve out on both sides and hang down past the edge of the nest.",
+			"A long tail of pointed feathers sticks out behind her.",
+			"In front of her dark, clawed feet lie three speckled, pale turquoise eggs.",
+			"The nest is a shallow bowl of packed brown twigs, with crooked roots sticking out around its edge.",
+			"The boulder beneath it is narrower than the nest. It is whitish rock stained with yellow and green, with smaller stones around the bottom."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"A lean, horned fox in fine teal armor, standing beside a heavy wooden cart.",
+			"His face is bright orange, with a white jaw and bright blue eyes, and two long teal horns curve up and back from his head.",
+			"He wears a fitted breastplate and broad shoulder guards of shiny teal, edged in curling copper, with leaf-shaped plates hanging from the shoulders.",
+			"Below a brown belt, his baggy teal trousers are patched with leather and gathered at the knee, with a swirling black and gold emblem on each thigh.",
+			"His arms are covered in white fur, with long black hands, and his feet are black and bare.",
+			"The cart beside him is open at the top, with four big wheels strapped with iron, thick, square corner posts and curved wooden sides. A plank ramp leads down from one end.",
+			"It is full of crates, pots and sacks, with a pickaxe, a shovel and a roll of blue cloth.",
+			"Next to the cart is a rough log bench with a metal pot on it."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"A slender, horned fox woman, standing beside an open wagon full of pots and sacks.",
+			"She has a narrow orange and white face, a dark nose and bright blue eyes, and two long blue-gray horns curve back from her brow.",
+			"Her orange hair hangs down behind her in overlapping, pointed tufts.",
+			"She wears a light green top with a leafy shoulder guard, a red-brown waistband and tight green leggings with a pattern of dark leaf veins.",
+			"Her arms are white, with pointed tufts at the elbows and long black hands, and behind her is a thick tail striped in orange and white.",
+			"The wagon is a low, open box of golden wood on four spoked wheels with iron rims, and deep green cloth hangs along each side.",
+			"Inside it are big silvery pots, crates, patched sacks and a roll of blue cloth.",
+			"At the front, two thick beams stick out with a spiky iron chain hanging between them, and at the back is a tilted tailgate of old planks."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"A stooping lizard in a wide straw hat, holding out a glowing lantern beside a covered wagon.",
+			"The hat is round, with a metal point in the middle, and only the tip of his long, hooked brown snout and his pale lower jaw show beneath it.",
+			"He wears a dark purple tunic crossed over at the chest, with ragged points at the shoulders, and a shaggy, rust-colored pelt across his back. His trousers are baggy, and his boots are tall and dark.",
+			"His arms and hands are wrapped in gray bandages, and so is the long tail that sticks out behind him.",
+			"The lantern gives off warm orange light.",
+			"His wagon is tall and open-sided, on four solid wooden wheels with blue-green metal rims. Bright purple cloth is stretched over the curved ribs of its roof.",
+			"Crates, pots and sacks are packed inside, and a plank ramp leads up at one end.",
+			"Next to it is a small log bench with a clay jar on it."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"A golden stag with glowing antlers, standing with its head held high.",
+			"The antlers are pale, bright yellow. They curve far out to the sides and branch upward into long, sharp points.",
+			"A star with four long points shines between them, with a bright golden glow around it.",
+			"The stag's face is dark and smooth, a smoky blue with fine cracks, with brown markings around the brow and narrow, bright blue eyes.",
+			"A thick, curly white mane covers the neck and chest.",
+			"The coat is warm gold over a strong, broad body and turns brown down the legs, and the tail is short and fluffy.",
+			"Golden light glows on the ground under the stag, and tiny yellow lights float around it. Broad, curved streaks of yellow light circle through the air on either side."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"A stone statue of a stag with large golden antlers, bowing its head over an empty fire bowl, on a low, round platform.",
+			"The antlers are nearly as tall as the rest of the statue. They are broad and twisted, and they curve up and outward to hooked tips.",
+			"The head is small, with a pointed golden ornament on the brow, and there is a stepped golden collar around the neck.",
+			"Below the collar there is no animal's body, only a hollow cloak of smooth blue-green stone, open at the front. Its two edges curve forward and down on either side of the bowl.",
+			"The bowl is wide and round, with pointed, curved stones standing up around its rim.",
+			"The platform rises in steps, carved with spirals and circles and spotted with yellow-green moss.",
+			"On the back of the cloak is painted a black tree, with branches and roots that curl into spirals."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Two dead harpies, lying on their backs, foot to foot, with their white wings spread on the ground.",
+			"They are tall and very thin, half person and half bird. In place of arms they have wings, white at the shoulder and blue at the tips, and their long black bird legs end in clawed blue-gray feet.",
+			"Each wears a deep white hood shaped like a bird's beak, and the faces inside are pale blue.",
+			"Their clothes are close-fitting purple suits edged with gold, under pale, open coats, and one has a bright red band across the chest.",
+			"On one side of them stands a wooden crate with a steel frame, and on the other a big barrel lies on its side.",
+			"Bare twigs stick up out of the ground around them."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Two dead people in bright yellow coats, lying face down with their hoods up.",
+			"The larger is a broad man with his arms stretched out to both sides and his hands bare. His long coat has a brown leather belt and spreads out around his legs, over dark trousers and heavy brown boots.",
+			"The smaller person lies a few steps away with both arms bent, in a dark gray tunic over the yellow, with black gloves and boots.",
+			"Neither face can be seen.",
+			"A pickaxe with a dark steel head lies beyond the man's hood, and an empty wooden bucket with a blue band stands by his feet. Dry, pale twigs stick up out of the ground around the bodies."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"A giant, diseased mole with the front half of its body out of a hole in the ground and its back split open down the middle.",
+			"Two powerful arms rest on either side of the hole, ending in bony white hands with very long claws.",
+			"The hide is wrinkled and blue and violet, and a bright red crust covers the hump of the back.",
+			"The wound runs along the spine from the shoulders to the neck. Inside it, two rows of pale ribs meet in the middle, with raw red flesh around them.",
+			"The head hangs low. It is pointed and blotched with red, with a group of shiny black eyes of different sizes and crooked teeth along the jaw.",
+			"In place of a nose it has a bunch of fleshy pink tentacles.",
+			"The rest of the body is out of sight in the dark hole, and a ragged ring of broken earth lies around it."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"The thick, swollen blue stump of a tree, split wide open at the top.",
+			"Two tall, curling flaps of bark stand up on either side of the opening, one taller than the other. Their insides are pink, wet-looking flesh with jagged edges.",
+			"Between them the trunk is hollow and black, and thin, dead branches stick up out of the hole.",
+			"More bare, dark twigs stick out to both sides, just below the flaps.",
+			"The trunk is short, with bright blue bark, wrinkled and twisted, and there is a deep oval hole in the back of it.",
+			"At the bottom, in place of ordinary roots, a few fat, dull blue tentacles lie coiled on the ground, with curled tips."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"A sleek, strong green horse with a fin in place of a mane and the long tail of a fish.",
+			"It is dark teal along the back, bright green on the legs, yellow-green on the chest and cream under the belly.",
+			"The face is long and narrow, with pale eyes under heavy lids. A hard yellow ridge runs from the brow to the nose, where it ends in a beak.",
+			"A tall, dark fin with a wavy edge stands along the arched neck, and black stripes cross the sides of the neck below it.",
+			"The body and hooves are those of a horse, but a ragged fin hangs behind each hind leg.",
+			"The tail is thick and spiny, and nearly as long as the rest of the animal. It curves around to one side and ends in a blue fin with two points."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"A fat blue cauldron standing on four long mechanical legs, full of bubbling green liquid.",
+			"The pot is dented and pitted all over, with a thick, rough rim.",
+			"The liquid comes nearly to the top. It is murky and bright green with streaks of orange, and shiny green bubbles rise off it.",
+			"A bright, glowing green mist spreads from the pot over everything nearby, with drops of green light floating in it.",
+			"The legs reach out low from under the pot, rise to a knee and come down to narrow points. They are covered in overlapping blue metal plates with bronze edges, with large, pale bolts through the joints.",
+			"Between the pot and the knee, every leg has a pair of small, pale water wheels, and green liquid splashes and drips from some of them."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"A tall, slim metal tower in three parts: a round iron base, a domed golden cage on top of that, and a thin column ending in a spike.",
+			"The spike is a plain, dark cone.",
+			"Under it, the column is blue-gray metal, with three thick collars around it, the widest at the bottom. Each collar is a pair of steel discs with a ring of brass teeth between them.",
+			"The lowest collar rests on the cage. A broad golden band runs around the top of the cage, cut with square patterns, and curved golden ribs go down from the band to the base. There is machinery in the dark space between them.",
+			"The base is a heavy ring of black iron around the bottom of the ribs.",
+			"Four thick iron beams stick out from it in a cross, and their tops are marked with jagged, rusty red lines."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Two dead lizards in dark clothes, lying near a tall red banner.",
+			"The banner hangs from a thick wooden post, on a crossbar that curves up at the ends, and sharp white markings run down its length.",
+			"One lizard lies face down in front of it, with a red-brown pelt across the shoulders. A wide, round hat with a steel point hides its head.",
+			"Its thick tail lies between its legs, and the tail and arms are wrapped in gray cloth.",
+			"The other lizard lies on its back with its arms spread, dressed in dark purple. Its bony, golden-brown snout points up at the sky, and its hat is tipped back on the ground behind its head.",
+			"A third hat lies by itself with an axe across it, and a second axe lies near the banner. Pale, forked twigs stick up out of the ground around them."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"The front half of a small wooden ship, lying on top of a boulder with its bow tilted up in the air.",
+			"The hull is brown planks with heavy, dark rails, and loops of chain hang along its sides.",
+			"A long pole points up from the tip of the bow. At the other, lower end the hull stops in a row of broken boards.",
+			"The mast stands at that broken end, leaning backward, with a crossbar near the top and a torn sail hanging from it.",
+			"The sail is bright orange-red and ripped into long strips at the sides. On it is painted an angry golden mask, with slit eyes, horns and sharp cheeks.",
+			"On the ground under the raised bow lies another broken piece of hull, tipped on its side so that its hollow inside shows, with planks missing.",
+			"Gray rocks lie around the boulder, and one sharp stone sticks up through the deck."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"A thick, short white worm with a huge mouth full of teeth, sticking straight up out of the ground.",
+			"Only the head and a little of the neck are showing. The head is blunt, and the skin is loose and wrinkled and spreads out in folds at the bottom.",
+			"There are no eyes and no nose.",
+			"The head is tipped back, with one wide mouth across the top. Above is a row of long, ivory teeth in a broad band of wet red gum, and below is a heavy lip that turns down at the corners.",
+			"From behind, the worm is a smooth, pale, rounded hump.",
+			"All around it is a raised ring of brown earth and broken stones, with jagged edges."
+		]
+	},
+	"Mole": {
+		"text": [
+			"A giant blue mole with the front half of its body out of a hole in the ground.",
+			"Two large arms rest on either side of the hole, blue at the shoulder and pale from the elbow down.",
+			"The hands are white and bony, with very long, curved claws spread out on the ground.",
+			"Between the arms is a humped back, covered in thick hide with deep, wrinkled ridges that run around the body.",
+			"The head is small for its size and hangs low. It narrows to a long, bare, pinkish-tan snout with a dark, wet nose, and the red mouth underneath is open. No eyes can be made out.",
+			"The rest of the body is out of sight in the dark hole, and a ragged ring of brown earth and stones lies around it."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"A thick, four-sided pillar of turquoise stone with a sharp point, standing in a mound of brown rock.",
+			"The point is a tall, smooth, pale pyramid.",
+			"Below it, each side of the pillar has a tall, sunken panel with a pointed top.",
+			"In every panel the same sign glows bright blue: two linked rings above a leaf shape that points down.",
+			"A row of small dark marks runs beneath the sign.",
+			"The pillar widens slightly toward the bottom, where the brown rock lies around it in heavy, folded layers, with some green in the hollows.",
+			"A few broken slabs lie around the bottom."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"A group of old machines, a tall tank and a fat boiler joined by a pipe, with three huge flowers growing on top of them.",
+			"The tank stands upright, blue metal with brass hoops, and one of the flowers grows on top of it.",
+			"The boiler lies on its side on short metal supports, and the other two flowers grow on top of it, one at each end.",
+			"The middle of the boiler is covered in gold, shaped on each side into a grinning frog's face with bright turquoise eyes.",
+			"The flowers are almost as big as the tank. Their drooping petals are pale violet, dark blue at the tips, with round red and turquoise spots.",
+			"In the middle of each flower are wide-open jaws with crooked yellow fangs, and long, thin feelers curl out beside the jaws, ending in flat, glowing turquoise tips.",
+			"In front of the tank, the top halves of two toothed wheels stick up from metal bases. Behind the machines are a barrel of bright blue water, two round flasks and some crates."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"A thick, bare tree that leans far over to one side, amber and red-brown below, with white branches.",
+			"The trunk is smooth, bright amber on one side and deep red-brown on the other, with a wavy grain.",
+			"It curves as it rises, and at the bend a second, smaller limb grows out the other way, so the tree is shaped like a lopsided Y.",
+			"Partway along each limb the wood turns to white stone. From there on the branches are short, sharp and forked, without a single leaf.",
+			"The white runs down into the amber in ragged streaks.",
+			"At the bottom, thick, pointed roots spread out on all sides, and three thin, dead gray twigs stand in the ground around them."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"A four-legged beast built out of wooden poles and bones, with a long skull at the front and a tail of backbone behind.",
+			"The skull is narrow and pale, with slanting, hollow eyes and a thin lower jaw hanging open. It points forward and down from the middle of a round, gray metal shield.",
+			"The shield is fixed to the middle of a wooden crossbar, with a sharp spike of bone at each end.",
+			"The legs are poles, two at each end of the bar, crossed near the top and spread apart at the bottom.",
+			"The poles end at the top in tall, cracked spikes of bone, which stand up on both sides of the skull.",
+			"The backbone starts behind the shield, arches over and curls down toward the ground. Its bones hang one after another with gaps between them, and a thin, curved spine sticks out of each one."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"A giant drill, tipped forward with its point in the dirt and its back end resting on a low wooden frame.",
+			"The front of the drill is a large cone of blue-gray steel. Sharp ridges run up its sides from the point and curve outward at the wide end. The metal is scratched and spotted with rust.",
+			"Behind the cone is the machinery that turns it: a fat drum with steel hoops, a ring of brass-edged teeth around the middle and a dark iron cap at the end.",
+			"The frame is two thick, square posts joined by one heavy crossbeam, all of golden wood. The posts have thick iron collars, and a round pattern is carved into the ends of the wood.",
+			"Dark rocks lie around the bottom of the posts, and a pickaxe lies on the ground behind them."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"A tall, square wooden workshop with no roof, with fire rising out of the top and a big boiler lying on the ground beside it.",
+			"Three large wheels stand upright in a row inside the open top and stick up above the walls. They have brass teeth and spokes.",
+			"A tall column of orange flame rises from between them, with golden sparks and a thin trail of gray smoke.",
+			"The walls are yellow planks with a strip of green along the bottom, inside a heavy frame of dark iron, and the whole building stands on short, thick posts.",
+			"At the front, a red door with black bands opens onto a tilted wooden porch, and a small ladder leans crookedly against the edge of the porch.",
+			"The boiler lies on its side. It has a rounded blue front with glowing slots in it, and a grinning golden frog's face on each side.",
+			"One pipe runs from the top of the boiler into the workshop wall, and a broken piece of another lies on the ground in front."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"One large wooden crate, tilted on the ground, with two jars close beside it.",
+			"The crate is a cube of orange-brown planks in a thick frame of chipped blue-gray metal.",
+			"Both jars are short and round, olive green with a band of turquoise around the middle, and their wide mouths are open.",
+			"One stands upright, and the other leans toward the crate."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"A neat heap of cargo around three big crates, two on the ground and one on top of them.",
+			"The crates are orange-brown planks in thick frames of chipped blue-gray metal, and a wooden mallet lies on one of the lower two.",
+			"In front stand an open brown sack and a round green jar with a turquoise band, and another jar of the same kind stands behind.",
+			"To the side are a thick barrel with two dark blue hoops and a small pile of flat white sacks, sewn shut with coarse brown stitches and patched with yellow."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"A large, untidy heap of cargo: crates, barrels, jars and sacks.",
+			"In the middle, big crates are piled two high. They are orange-brown planks in thick frames of chipped blue-gray metal, and a wooden mallet lies on one of them.",
+			"In front of the pile, two smaller crates lie tipped on their edges.",
+			"An empty wooden box with no lid stands a little way off to the side.",
+			"Around the pile are two thick barrels with dark blue hoops, round green jars with turquoise bands, an open brown sack and a small wooden tub. There is a heap of flat white sacks as well, sewn shut with coarse stitches and patched with yellow."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"A huge fish skull mounted on two crossed wooden poles, with sharp spikes of bone sticking out on all sides.",
+			"The skull is domed and ivory yellow, with round black eye sockets and a thin jaw hanging wide open. A ring of chipped gray metal surrounds it.",
+			"The poles cross below the chin, where bands of metal hold them together.",
+			"Every end of them is tipped with bone. Two spikes rest on the ground, and two more point up on either side of the skull.",
+			"A crossbar behind the skull ends in another spike to the left and to the right.",
+			"At the back, a heavy column of fish backbone hangs from the metal ring down to the ground. Each piece of it has a thick, short bone on both sides and a thin, curved spine sticking out behind."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"A broad heap of gray-brown boulders, with one huge slab of rock rising out of it and a ring of stone spikes around the edge.",
+			"The slab leans to one side and ends in a sharp point.",
+			"Rounded boulders are packed around the bottom of it.",
+			"The spikes around the edge are of all heights, from short stubs to a few that are tall and slender.",
+			"Between the boulders, the rock underneath is wrinkled and folded, and a few thin cracks in it glow red-orange.",
+			"No bones are showing anywhere."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"A wide, shallow hollow of dark rock with bones scattered across it, and a ring of jagged stone spikes around the edge.",
+			"The tallest spikes stand at the corners, and the rest are short, blunt and uneven.",
+			"The rock inside the ring is gray-brown and deeply wrinkled, with short cracks that glow red-orange.",
+			"On one slope of the hollow lies a big, pale skull, with a heavy brow, deep eye sockets and a snout full of long, curved fangs.",
+			"Loose leg bones lie around it. Some have knobbed ends, and some narrow to hooked points."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"The skeleton of a giant scorpion, lying on its belly in a wide hollow of dark rock.",
+			"A thick backbone lies across the middle of the hollow.",
+			"At one end it runs on into a long tail that hangs down over the edge, with a curved white spike on every joint.",
+			"At the other end there is no whole skull, only a hollow, curved piece of bone with big fangs around it.",
+			"Jointed legs spread out on both sides of the backbone, and some of them end in large, curved blades of bone that point outward.",
+			"The rock under the bones is gray-brown and wrinkled, with cracks that glow red-orange. A ring of stone spikes stands around the hollow, with the tallest at the corners."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"A round pit in the floor of a small ruined building, with its huge lid pushed half aside.",
+			"The pit has a thick rim of pale stone blocks, with a step of worn gold around it.",
+			"The lid is a heavy gold disc with rivets around its edge. On it is the face of a monster, with four slanting purple eyes and a huge grin full of jagged teeth.",
+			"In the gap beside the lid, the pit is full of tangled strands of bright purple and magenta.",
+			"Part of a round wall stands around the pit, with copper-capped pillars and pointed windows framed in copper.",
+			"Mossy pieces of a broken dome rise from the top of the wall and curve inward.",
+			"The front is wide open, with broken blocks lying on the ground, and at the back a thick brown root bends in over the wall."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"A broad heap of gray-brown boulders, with one huge slab of rock rising out of it and a ring of stone spikes around the edge.",
+			"The slab leans to one side and ends in a sharp point.",
+			"Rounded boulders are packed around the bottom of it.",
+			"The spikes around the edge are of all heights, from short stubs to a few that are tall and slender.",
+			"Between the boulders, the rock underneath is wrinkled and folded, and a few thin cracks in it glow red-orange.",
+			"No bones are showing anywhere."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"A wide, shallow hollow of dark rock with bones scattered across it, and a ring of jagged stone spikes around the edge.",
+			"The tallest spikes stand at the corners, and the rest are short, blunt and uneven.",
+			"The rock inside the ring is gray-brown and deeply wrinkled, with short cracks that glow red-orange.",
+			"On one slope of the hollow lies a big, pale skull, with a heavy brow, deep eye sockets and a snout full of long, curved fangs.",
+			"Loose leg bones lie around it. Some have knobbed ends, and some narrow to hooked points."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"The skeleton of a giant snake, lying partly buried in a wide hollow of dark rock, so that only the head, a piece of the neck and the tail end show.",
+			"The skull lies at one side of the hollow, tipped back with the jaws wide open. It has long, curved fangs, a deep, round eye socket, and a crest of bony spines at the back.",
+			"Next to the skull, a short piece of neck with curved ribs comes up out of the rock and goes back in.",
+			"Across the hollow, the rest of the body rises in one high arch of backbone, with a tall, blunt spine on every bone.",
+			"The bones get smaller toward the end, and the tip of the tail curls in under the arch.",
+			"The rock around the bones is gray-brown and wrinkled, with cracks that glow red-orange, and a ring of jagged stone spikes stands around the edge."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"A broad heap of gray-brown boulders, with one huge slab of rock rising out of it and a ring of stone spikes around the edge.",
+			"The slab leans to one side and ends in a sharp point.",
+			"Rounded boulders are packed around the bottom of it.",
+			"The spikes around the edge are of all heights, from short stubs to a few that are tall and slender.",
+			"Between the boulders, the rock underneath is wrinkled and folded, and a few thin cracks in it glow red-orange.",
+			"No bones are showing anywhere."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"A wide, shallow hollow of dark rock with bones scattered across it, and a ring of jagged stone spikes around the edge.",
+			"The tallest spikes stand at the corners, and the rest are short, blunt and uneven.",
+			"The rock inside the ring is gray-brown and deeply wrinkled, with short cracks that glow red-orange.",
+			"On one slope of the hollow lies a big, pale skull, with a heavy brow, deep eye sockets and a snout full of long, curved fangs.",
+			"Loose leg bones lie around it. Some have knobbed ends, and some narrow to hooked points."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"The skeleton of a giant spider, lying on its back with its legs in the air, in a wide hollow of dark rock.",
+			"At one end, the belly is a long, open rib cage, with the pale ribs curving upward and a row of blunt spines underneath.",
+			"Four long, jointed legs rise from the middle of the body. They bend at the knees and end in heavy, hooked claws that hang down over the ribs.",
+			"At the other end is a small, narrow head, with thin spines on it and a long pair of pointed jaws.",
+			"The rock around the bones is gray-brown and wrinkled, with short cracks that glow red-orange. A ring of jagged stone spikes stands around the hollow, with the tallest at the corners."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"A small, dark forge of black stone and gold, in two parts: a low building with a rounded roof, and a tower with a tall chimney joined to its side.",
+			"The roof of the building is covered in overlapping, pointed black plates. Set into the front of it is an iron grille with five slots, and bright orange fire shows through them.",
+			"Below the grille, in the front wall, a heavy golden arch frames a short flight of stone steps, which lead up to a second glowing grille.",
+			"The tower has tall, thin strips of glowing orange running down it. Its chimney is deep red, narrows toward the top and ends in a wide golden rim.",
+			"A fat black pipe comes out of the tower, runs along the top of the rounded roof and bends down at the far end.",
+			"An iron anvil stands on the ground by the tower.",
+			"Pale blue, ghostly light drifts around the forge. It rises in streaks behind the roof and beside the anvil, and hangs as a blue mist in the archway."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"A tall, steep cone of brown earth, full of round holes.",
+			"Its sides are deeply grooved from top to bottom.",
+			"The top ends in a group of small, jagged peaks, and lower down, narrower peaks stand against the sides at different heights.",
+			"The holes are black and go all the way around, small near the top and wider toward the bottom.",
+			"Around the bottom lies a ring of dug-up, reddish-brown soil and stones, with a ragged edge. No insects are in sight."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"A fat, warty green monster, half slug and half toad, rising out of a small pool of glowing slime with a ring of gray boulders around it.",
+			"The monster's skin hangs in thick, wet folds, olive green on the sides and cream on the throat and belly.",
+			"Its mouth is wide open, with small fangs above and a lower jaw full of long, dark blue spikes that stick outward.",
+			"Two long, dark feelers with round knobs at the ends wave above its bulging eyes.",
+			"A ragged, spiny, bright blue fin runs down its back.",
+			"The pool is bright yellow-green, and its light and fumes drift up over the monster and the rocks.",
+			"One of the boulders is a tall, pointed slab that stands high behind the monster, and leafy green plants grow along the outside of the ring."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Six graves close together, in two rows of three, on patches of mossy, broken paving.",
+			"Each is covered by a long white slab, cracked across into strips, with a headstone at one end.",
+			"Five of the headstones are low and rounded at the top, made of blue-green stone, with a dark, blank, sunken panel in the front. One of these is tilted over.",
+			"The sixth, in the middle of the back row, is much taller. It has the shape of a narrow doorway with a small pointed roof, and two green jars stand beside it.",
+			"A bunch of blue flowers lies on one of the slabs, and a round wooden shield with a metal rim leans against another.",
+			"At a third grave, a sword is stuck in the ground next to a huge, yellowish skull."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"A large iron cage with one side torn open, and two bodies and heaps of bones lying around it.",
+			"The cage is a box a little longer than it is wide, big enough for a bear, built of thick blue-gray beams with a blunt spike on every corner. The long beams are bent out of shape.",
+			"One whole long side is open, and the gate lies flat on the ground in front of it, a heavy grid of bars with pointed tips.",
+			"The bodies lie on either side of the gate, face down with their arms stretched out.",
+			"One is dressed in a hooded yellow coat and boots, and an axe lies near one hand.",
+			"The other is a lizard in dark clothes, with a shaggy, rust-colored pelt across the shoulders, a wide, round straw hat over the head and a long, bandaged tail.",
+			"Near the lizard's head, among the big, pale bones, are a skull, a round wooden shield and a sword stuck upright in the ground."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"A white stag with glowing green antlers, standing calmly with its head held high.",
+			"The antlers curve far out to the sides and then split into slender upright points. They are pale green near the head and bright green toward the tips.",
+			"A cloud of green light surrounds them, with a golden, four-pointed star shining in the middle.",
+			"The stag's face is long, narrow and silver, and its eyes are bright green, without pupils.",
+			"The fur on its neck and chest is thick and curly, with blue-gray shadows in it.",
+			"The body is sturdy and pure white, with a small tuft of a tail, and the legs turn gray from the knee down.",
+			"Amber light glows on the ground under the stag, and small golden sparks rise through the air. A curved streak of yellow light circles around it."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"A huge monster's skull, floating in the air in the middle of a large fire, with its lower jaw hanging separately beneath it.",
+			"The bone is blue and violet, wrinkled and pitted, with glowing orange edges.",
+			"The top of the skull is a long, smooth dome that curves back and widens toward the rear.",
+			"Low on the face are two small, slanting, glowing orange eyes, close together in an angry scowl.",
+			"On either side of them a heavy cheekbone curves back to a hooked end.",
+			"The lower jaw is not joined to the rest at all. It is shaped like a V, with two tall fangs at the front and a few shorter teeth behind them.",
+			"Fire comes through every hollow in the bone and rises high behind the skull. It is bright yellow in the middle, then orange, then ragged red at the edges, and it lights up the ground below."
+		]
+	}
+}

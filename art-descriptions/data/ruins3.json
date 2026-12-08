@@ -1,0 +1,375 @@
+{
+ "ruins/Ruined Ranch": {
+  "text": [
+   "A wrecked animal pen, a square of low wooden fence, with a small open shelter in the right back corner.",
+   "The shelter is little more than a steep roof, tipped sharply to one side.",
+   "Its shingles are pointed, red and grayish purple, and its brown beams end in carved serpent heads at both ends of the ridge.",
+   "Three short blue-black posts hold it up at odd angles, and a fourth lies on the ground in front.",
+   "The fence is in pieces: the whole front side lies flat, rails on the left and right hang down with one end on the ground, and a single post leans at the right front corner.",
+   "In the left back corner, an empty wooden trough sits crooked."
+  ]
+ },
+ "ruins/Ruined Scribe": {
+  "text": [
+   "A small log cabin with a steep roof, and whole tree trunks with spreading roots for corner posts.",
+   "The front slope of the roof is small tan shingles with green moss between them, and the back slope is bare planks.",
+   "A thick red-brown log runs down each side edge of the roof, and at the front these logs end in pale carved beaver heads, with big round noses, long front teeth and stern eyes.",
+   "Below the heads is a low, round, blue-green door, and a small canopy of bundled logs hangs crooked over it.",
+   "Against the right side of the cabin is a collapsed shelter of wooden poles.",
+   "A scrap of orange cloth sags from two of the poles, and others slant across a closed chest, a pillow and a crate."
+  ]
+ },
+ "ruins/Ruined Sewer": {
+  "text": [
+   "A small building with white walls, a steep purple roof and a rounded front, whole except for its missing door.",
+   "A thick brass pipe lies along the ridge of the roof, and a shorter one crosses it, with blue glass set in their ends.",
+   "In the middle of the front, the wall curves out in a half circle, under a low dome of blue and green stained glass.",
+   "Below the dome is a narrow, pointed brass doorway with no door in it.",
+   "At the back, a tall blue window hangs tilted in the wall.",
+   "In the yard on the left are leaning poles with slack rope strung between them, stacked crates, a tipped barrel and a sack.",
+   "Among them stand curved brass hooks, with a strip of purple cloth caught in them."
+  ]
+ },
+ "ruins/Ruined Shelter": {
+  "text": [
+   "A tall, crooked timber house shaped like an L, with two short wings joined to a square block at the corner.",
+   "The block has a flat top, a square of old boards framed by thick, sagging beams.",
+   "From there a steep roof slopes down over each wing and curves outward at the bottom.",
+   "The wooden shingles are ragged, blue-green with the paint worn to bare tan at the edges, and a small window with bright yellow panes sticks out of each slope.",
+   "The walls are gray-brown planks, split and scarred all over.",
+   "The front wing has a red door with dark iron bands across it.",
+   "The side wing has no end wall, and it stands open between two corner posts on stone blocks."
+  ]
+ },
+ "ruins/Ruined SmallFarm": {
+  "text": [
+   "A small wooden barn with a high, rounded roof and an open doorway at the front, with farm goods lying along its left side.",
+   "The roof is bright green boards, chipped at the edges, and down each side below them is a band of pale wood with dark iron straps.",
+   "A gray beam sticks out crookedly above the doorway.",
+   "Inside, a barrel lies on its side next to a clay pot.",
+   "Along the left wall, an awning of patterned tan and green cloth slopes down to the ground.",
+   "Around its lower edge are two wooden posts with a fallen rail, white sacks, a barrel, a tipped jar and a small tub."
+  ]
+ },
+ "ruins/Ruined Smelter": {
+  "text": [
+   "A tall, narrow hall of dark stone with a steep blue roof, and a huge copper chimney standing at its right front corner.",
+   "The roof is covered in deep blue shingles, between copper beams with jagged, hooked edges.",
+   "High on the front, under the point of the roof, the round end of a barrel-shaped brass tank sticks out of the wall.",
+   "Below the tank, a small ragged blue roof covers a narrow, dark red door.",
+   "The chimney is made of riveted copper, wider at the bottom, with a square rim at the top, and it leans a little.",
+   "Behind it is a low wing with a flat slate roof, where a long copper spike lies on its side.",
+   "At the back, two broken blue pipes, one huge and one small, stick out of the stone wall."
+  ]
+ },
+ "ruins/Ruined Smithy": {
+  "text": [
+   "A dark stone hall with a steep blue roof, an open porch at the front, and an open-sided shed against its right wall.",
+   "The roofs are covered in deep blue shingles, between copper beams with jagged, hooked edges, and black iron spikes run along the highest ridge.",
+   "A short, thick chimney with a pointed cap leans out of the left slope.",
+   "Broad steps lead up to the porch, which has a paved floor and a small, steep roof of its own.",
+   "On the porch, an anvil lies tipped over among wooden crates.",
+   "The shed has a low, sloping roof on stone pillars, and big toothed wheels lie on its plank floor.",
+   "Between the shed and the porch, a massive blue metal hammer lies on the ground, with a row of red slots in its head."
+  ]
+ },
+ "ruins/Ruined Smokehouse": {
+  "text": [
+   "A small timber house with a steep red roof, whole except for its broken pipes and fallen chimney.",
+   "The shingles are pointed, red and grayish purple, and carved serpent heads rise at both ends of the sagging ridge.",
+   "A blue-black chimney with a pointed cap lies flat across the back slope.",
+   "On the front slope, a thick blue pipe sticks out of the roof, bends down and ends in the air.",
+   "Below it, a low, round iron stove sits on the ground, with red showing behind its grilles.",
+   "To the left of the stove, pale stone steps lead up to a red door.",
+   "Around the corner, along the left wall, are a broken fence, a loose piece of pipe, a tipped barrel, and a patterned green and tan awning that hangs crooked."
+  ]
+ },
+ "ruins/Ruined Stamping Mill": {
+  "text": [
+   "A narrow stone tower on the right side of a paved platform, with the broken parts of a big machine lying on the left.",
+   "The tower has a small, rounded roof of bright blue shingles with patches of moss, and a gutter of bright blue water around the bottom of the roof.",
+   "Below the gutter, part of the upper story is open, with bare paving between the corner columns.",
+   "At the bottom, short stairs lead up to an arched doorway with dark green moss hanging in it.",
+   "Next to the tower, a big wooden water wheel lies tilted on a block of broken stonework.",
+   "In front of the wheel, a huge blue metal hammer rests head down on the floor, and a toothed wheel of brass and blue metal leans against the stairs."
+  ]
+ },
+ "ruins/Ruined Stonecutter Camp": {
+  "text": [
+   "A wooden wagon with a rounded roof, most of its canvas gone, leaving arched ribs and a few bright blue scraps.",
+   "The ribs are joined with blue-black iron, under a long beam that runs along the top.",
+   "On the near side, one scrap of canvas hangs down in a torn point, and another stretches out over a crossbar to make a small awning, between two thick poles.",
+   "Both wheels are off on this side.",
+   "They are solid wood rimmed with iron, and one leans against the wagon while the other lies flat on the ground.",
+   "On the far side, the two wheels are in place.",
+   "Dark gray boulders lie on the wagon floor and around the poles, among crates, loose planks and a pickaxe."
+  ]
+ },
+ "ruins/Ruined Storage": {
+  "text": [
+   "An open storage shed with a plank floor, raised on short, thick iron posts, under a big rounded roof that sits crooked.",
+   "The roof has cracked red boards on top and a band of worn white boards below, with dark iron straps across them.",
+   "Gray posts hold it up at the corners, with no walls between them.",
+   "On the floor lie crates, a barrel on its side, sacks, jars, a log and a fallen rail.",
+   "At the front, the edge of the floor is broken, and a ramp of splintered boards lies on the ground below the gap, with a log and a lump of gray rock on it."
+  ]
+ },
+ "ruins/Ruined Supplier": {
+  "text": [
+   "A two-story storehouse, with stone walls below and a mostly open floor above, and a wooden deck on two levels at its right side.",
+   "The upper floor is bare planks, and only its back half is covered, by a steep, bright red roof on gray posts.",
+   "A few panels of yellow and green boards stand under that roof, and a smaller piece of red roof hangs at a slant over one of them.",
+   "The lower floor has pale stone walls, pointed amber windows and a red door at the front.",
+   "Both levels of the deck have broken railings, and barrels, green jars and sacks lie around on them.",
+   "In front of the door lie cracked steps, a fallen wooden ramp, a tilted crate and an iron lantern on its side, glowing bright orange."
+  ]
+ },
+ "ruins/Ruined Tavern": {
+  "text": [
+   "A tall, narrow house of white stone and dark timber, with a low side roof that slopes down and out from its right wall.",
+   "The main roof is steep, with blue slates and a little moss, between thick, curved beams, and a blue chimney with a pointed cap rises from the back of it.",
+   "A loose curved rail lies across the front slope, with its short wooden pegs sticking out.",
+   "Both floors have pointed windows of amber glass, and stone steps lead up to a red front door.",
+   "The side roof is blue too, held up by two outer posts, and under it is a second red door.",
+   "A loose brace slants beneath that roof, and on the ground lie a fallen signboard, a crate, some logs and a few jars."
+  ]
+ },
+ "ruins/Ruined Tea Doctor": {
+  "text": [
+   "A dark hall with two wings that meet in an L, and a big, round stone cauldron tilted on top of the roof.",
+   "Inside the cauldron's open mouth is a bright magenta swirl.",
+   "Around it, the rounded roofs have pale, cracked stone along the top and green, leaf-shaped shingles below.",
+   "The walls are blue-gray panels with knotted carving and small violet windows, between posts made of tree trunks.",
+   "The wing on the left comes forward, and on the front of it hangs the carved head of a fox with two long horns, tilted to one side.",
+   "In the corner between the wings, a canopy of see-through blue petals hangs over an iron stove and an overturned pot.",
+   "To the right of the stove is a black, pointed doorway with thick upright bars, and it leans to one side."
+  ]
+ },
+ "ruins/Ruined Tea House": {
+  "text": [
+   "A small, square pavilion with a domed green roof.",
+   "The roof is covered in large, leaf-shaped green shingles between four curved brown ribs, and it widens at the bottom into a ragged fringe all the way around.",
+   "Beneath the fringe, crooked wooden posts frame blue-gray walls, with a violet window hanging crooked in the front one.",
+   "To the right of the window is a narrow, pointed doorway with thick upright bars, black inside.",
+   "Beside the doorway are two rough poles with blue lanterns, one leaning and one flat on the ground.",
+   "Around the corner to the right, a big blue metal tank with a red valve wheel leans against a low stone platform, and above it is a thick, broken blue pipe."
+  ]
+ },
+ "ruins/Ruined Temple": {
+  "text": [
+   "A small church of white stone and dark timber, with a round steeple leaning to one side in the middle of its long, steep roof.",
+   "The roof is blue-gray, and the steeple has a pointed blue cap, gaps in its planks and small amber windows.",
+   "Along both side walls are tall, pointed windows of amber glass.",
+   "The front wall has a wide opening in the middle and no doors, with bare beams running across the gap.",
+   "Inside is an empty plank floor, with a torn red banner on it.",
+   "The front steps are crooked, and a piece of their white stone rail lies in the middle of them.",
+   "At the back, there is one pointed window, and the wall below it is missing."
+  ]
+ },
+ "ruins/Ruined Tinctury": {
+  "text": [
+   "A low, wide hut with a rounded roof, raised on short, thick iron posts, with fat blue pipes sticking out of it in several directions.",
+   "The roof is cracked red boards on top and dirty white ones down the sides, with a few iron straps bent loose.",
+   "The front is a flat wall of yellow planks, with a dark red door in the middle and a small plank step in front of it.",
+   "On the left, one pipe curves from the roof down to the front wall, and another comes out low and points straight forward along the ground.",
+   "On the right, a third pipe comes out of the roof, bends away from the hut and ends in the air.",
+   "A short wooden ladder lies broken in front of the step, near a crate, tipped barrels, a green jar, and one upright barrel full of bright blue water."
+  ]
+ },
+ "ruins/Ruined Tinkerer": {
+  "text": [
+   "A small house of dark stone with a steep blue roof, and heavy machinery piled against its right end.",
+   "Large, rounded blue shingles cover the roof, and three curved copper ribs cross it from front to back, the middle one slanting.",
+   "A row of short copper spikes runs along the bottom edge of the roof, and a blue-black chimney with a pointed cap leans out of the back slope.",
+   "In the front wall is a narrow, dark red door, and a toothed wheel of brass and blue metal leans against the wall beside it.",
+   "Against the right end of the house, two big brass-rimmed wheels stand on a stone block.",
+   "In front of the block, a massive metal hammer with a row of red slots in its head lies on top of a fallen anvil."
+  ]
+ },
+ "ruins/Ruined Toolshop": {
+  "text": [
+   "A dark stone workshop, its left half under a steep blue roof and its right half a flat terrace on thick pillars, with a big copper chimney rising through the terrace.",
+   "The roof has large, rounded blue shingles with a ragged lower edge, between hooked copper beams at the ends, and black iron spikes run along the ridge.",
+   "Beneath it are pointed red windows and a narrow, dark red door, with an anvil lying tipped over in front.",
+   "The terrace is paved with slate, and a crate, a barrel and a broken iron rail lie on it.",
+   "The space under the terrace is open, and a round copper furnace stands there on the paved floor, with orange slots in its sides.",
+   "The chimney stands above that furnace, but it is broken off and leans to one side."
+  ]
+ },
+ "ruins/Ruined Trappers Camp": {
+  "text": [
+   "A wagon built as a cage on wheels, with large holes in its roof.",
+   "The frame is thick golden timber joined with blue iron, and curved iron bars run over the top and down the sides, with wide gaps between them.",
+   "Tattered strips of red hide hang over what is left of the roof, and one is stretched out on crooked poles at the left side as a small awning.",
+   "Under the awning lie two small iron cages, and next to them a round trap with jagged teeth.",
+   "The wheels are blue iron, with long spikes all around their rims.",
+   "On the plank floor inside are crates, a tub and a big pale bone, and a long axe lies on the ground across the front."
+  ]
+ },
+ "ruins/Ruined Weaver": {
+  "text": [
+   "A two-story timber house with walls only around its back half, the front half being bare posts and beams.",
+   "The back half is whole, with yellow and green plank walls, a bright red roof, and small amber windows, one of them hanging crooked.",
+   "The front half has floors but no walls and no roof, only two beams that meet in a point, with a loose one hanging from them.",
+   "On its upper floor, a dull brown cloth hangs next to a red door into the back half.",
+   "On the lower floor are a stack of white sacks, a green jar on its side and a crate.",
+   "Against the left side of the house, a low red roof stands tilted on short posts, and a signboard lies on the ground in front of it."
+  ]
+ },
+ "ruins/Ruined Woodcutters Camp": {
+  "text": [
+   "A timber wagon with a rounded roof, leaning to one side, with one wheel missing and half its roof gone.",
+   "The roof is a row of arched blue iron hoops with only a few patches of red boards between them, and thick logs are piled inside.",
+   "Whole birch trunks, cut to rough points, are strapped along both sides.",
+   "The front end is an open arch with a plank ramp.",
+   "A huge axe lies slanted across the top of the arch, and a bundle of split wood hangs crooked beside it.",
+   "On the ground to the left of the wagon are a tree stump with an ordinary axe leaning against it, a couple of dark logs and a broken piece of fence."
+  ]
+ },
+ "ruins/Ruined Workshop": {
+  "text": [
+   "A big log building shaped like an L, under thick, rounded bark roofs that have large square openings at the top.",
+   "The roofs are made of wavy layers of bark, orange and mossy above and pale below, and a blue iron frame edges each opening.",
+   "In the front opening, a huge drum of wood and blue metal lies at an angle.",
+   "Its rim is set with big wooden spikes, and its round end is carved as the face of a stern old man with a big nose and a long beard.",
+   "Below the roofs, whole tree trunks stand at the corners of the log walls, and the front door is round, blue-green and very small.",
+   "The right end of the building is open underneath, and a toothed metal wheel and a huge circular saw with jagged, curved teeth lie there."
+  ]
+ },
+ "ruins/Ruined Crude Workstation (no reward)": {
+  "text": [
+   "A low wooden stall without a roof, with three plank walls inside a heavy frame of beams, and open at the front.",
+   "The beams form an empty square at the top, cracked and slightly bent, and they rest on short, thick posts with stone blocks under them.",
+   "The walls are orange planks with a strip of green at the bottom.",
+   "In the middle of the stall, a big wooden spoked wheel leans among loose boards.",
+   "An awning lies slanted across the front, a piece of cream cloth on wooden rods, painted with yellow zigzags and bands of green and blue.",
+   "Around it are a mallet and a small tub, and at the right side of the stall are a crate, a green jar and a barrel on its side."
+  ]
+ },
+ "ruins/Ruined Feast Hall (no reward)": {
+  "text": [
+   "A long, low hall with white walls and rounded corners, with a large opening in the middle of its roof.",
+   "What is left of the roof is purple boards at the two ends, and rounded strips of stained glass, blue, violet and green, along the front and back.",
+   "At the back of the opening stands a thick blue and brass column with the frame of a huge umbrella on top.",
+   "Its long, jointed brass arms spread out over the hall and past the walls, and two sheets of purple cloth hang between them.",
+   "In the front wall is a row of narrow, pointed brass doorways, all without doors.",
+   "On the ground at the left front corner, a small, pointed cypress tree lies on its side in a white pot."
+  ]
+ },
+ "ruins/Ruined Field Kitchen (no reward)": {
+  "text": [
+   "A very small, open-fronted cooking hut, with its chimney and stove lying outside.",
+   "It has a flat, slightly tilted roof of bright green boards, scratched and strapped with iron, on four thick brown posts.",
+   "The floor is bare planks, with some pale wood and a crate on it, and the only wall is orange boards across the back.",
+   "Against the outside of that wall leans a gray metal chimney with a bent, pointed black cap.",
+   "Near the bottom of the chimney lie a broken piece of blue pipe with a red valve wheel, a round iron pot lid, and the stove, tipped on its side.",
+   "In front of the hut, a barrel and a metal pot lie on the ground."
+  ]
+ },
+ "ruins/Ruined Fishing Hut Primitive (no reward)": {
+  "text": [
+   "A wooden wagon with a rounded roof, tipped down at one end, with most of its covering gone and fish lying around it.",
+   "Arched ribs of golden wood, clamped with dark iron, hold up a long beam along the top.",
+   "Between some of the ribs hang patches of roofing made of big, round, glossy turquoise fish scales.",
+   "Below them, the plank sides of the wagon are low, with a wavy top edge, and the spoked wheels lean at odd angles.",
+   "Two plump fish, yellow and turquoise with red eyes, hang from a line along one side.",
+   "More fish lie on the ground, along with a barbed harpoon, a small anchor, a curved iron hook on a wooden handle and a crate."
+  ]
+ },
+ "ruins/Ruined Foragers Camp Primitive (no reward)": {
+  "text": [
+   "A wooden wagon with a rounded roof, most of its cloth gone, so that the arched ribs are bare.",
+   "The ribs are golden timber clamped with dark iron, under a long beam along the top.",
+   "A few short panels of bright green cloth hang from the beam, each painted with a yellow diamond.",
+   "The plank sides are low, with a wavy top edge, and a barrel and some crates stand inside.",
+   "One of the spoked wheels lies flat on the ground beside the wagon.",
+   "At one end, a ramp of worn boards slopes down to the ground.",
+   "Near it lie a sickle, a sack, a tilted crate and a round metal pot.",
+   "A low wooden fence runs along the far side of the wagon."
+  ]
+ },
+ "ruins/Ruined Frog House (no reward)": {
+  "text": [
+   "A square, two-story stone house, with a flat, open top and a small roofed room standing on one corner of it.",
+   "That room has a steep roof on short pillars, with deep blue shingles half covered in yellow-green moss, and a square stone block at each end of the ridge.",
+   "The rest of the top is an open terrace paved in bright blue.",
+   "A pale stone border runs around the terrace, and outside it is a narrow channel of bright turquoise water.",
+   "Below that, a band of blue squares runs around the house.",
+   "The ground floor has thick pillars and an arched doorway with ragged green moss hanging in it.",
+   "To the right of the doorway, one corner of the ground floor has no walls at all, only bare paving and a single crooked pillar."
+  ]
+ },
+ "ruins/Ruined Herbalist Camp primitive (no reward)": {
+  "text": [
+   "A broken wagon of golden wood with a rounded roof, one end sunk to the ground and most of its purple cloth gone.",
+   "Arched ribs stand along the wagon, clamped with dark iron, and a few panels of bright purple cloth are left at the top of them.",
+   "On each side, a long roll of the same cloth is tied up below the panels.",
+   "The wheels at the high end lean at odd angles.",
+   "At the low end, a plank ramp slopes down to the ground, and a loose wheel lies beside it with part of its rim broken off.",
+   "Around the wagon lie a sickle, a round metal pot, a crate and a patched sack."
+  ]
+ },
+ "ruins/Ruined Makeshift Post (no reward)": {
+  "text": [
+   "A simple shed with a gently curved roof, open on three sides and leaning on its posts.",
+   "The roof has scratched red boards on top, worn white ones along the edges, and dark iron straps across them.",
+   "Slanting, cracked posts hold it up at the front, and at the back is a single wall of orange planks.",
+   "Between the front posts, a big pale wooden panel with a swirling grain lies at a slant.",
+   "At the right end, a loose piece of red board is propped up.",
+   "All around are crates, a green jar, a small tub, a barrel and broken bits of timber."
+  ]
+ },
+ "ruins/Ruined Mine (no reward)": {
+  "text": [
+   "A wide wooden platform edged in dark iron, flat on the ground, with a small shed at the back and huge gears at the front.",
+   "The shed has a gently curved roof of scratched red and white boards strapped with iron, and a back wall of stacked logs.",
+   "Under its roof, a round, dark metal hatch covered in swirling patterns is set into the planks.",
+   "Fat blue pipes with brass collars bend out of the roof, the side of the shed and the platform floor, some with red valve wheels.",
+   "To the left of the platform, two massive brass-plated wheels stand side by side, joined by a thick, dark drum.",
+   "The gears in front are brass and blue metal.",
+   "One lies flat on the boards, and the other leans on the ground at the left corner."
+  ]
+ },
+ "ruins/Ruined Rain Catcher (no reward)": {
+  "text": [
+   "A wooden stand in the form of a big, tall table, with a metal tank behind it that has a smiling frog's face.",
+   "The stand is a thick, pale frame around a plank top, on four heavy posts, two of them slanting and cracked.",
+   "A fat blue pipe with brass collars rises through the top, bends over the edge and ends in the air.",
+   "The tank is a big cylinder lying on its side on iron supports, blue-gray and rusty.",
+   "The frog's face is brass and fills the middle of the tank, with shining blue eyes and a huge open smile.",
+   "Under and around the stand are loose bends of pipe, two green jars, and barrels, one full of bright blue water."
+  ]
+ },
+ "ruins/Ruined Temporary Engineering Station (no reward)": {
+  "text": [
+   "A raised plank deck on short, thick iron posts, half under a curved roof and half open, with a brick furnace glowing in the open half.",
+   "The roof has scratched red boards in the middle and worn white ones at the edges, strapped with dark iron.",
+   "It sits a little crooked on its posts, over a wall of yellow and green boards.",
+   "The furnace is a blue-gray brick dome with a tall, narrow chimney on top, and red-hot light shines from the grate at the bottom.",
+   "The railing beside it hangs down at one end.",
+   "A few crates stand on the deck, and at the front the broken wooden steps lie in a heap below the edge."
+  ]
+ },
+ "ruins/Ruined Trading Post (no reward)": {
+  "text": [
+   "A small, wrecked market camp: a merchant's wagon with its wheels off, a small empty shelter behind it, and a crooked signpost to the right.",
+   "The wagon sits flat on the ground, and its body is shaped like a barrel on its side, with red boards on top and dark blue sides painted with twisting white ribbons.",
+   "Wooden steps lead up to a round-topped door in its front end, with one big spoked wheel leaning to the left of them and another lying to the right.",
+   "The shelter has a rounded green roof strapped with iron, and a broken beam hangs from a post on top of it.",
+   "The signpost has a blue metal arrow sticking out at the top, and a wooden arm that hangs down to the ground.",
+   "Barrels, sacks and crates lie between the three."
+  ]
+ },
+ "ruins/Ruined Trappers Camp Primitive (no reward)": {
+  "text": [
+   "A wooden wagon built as a cage, wide open at one end, with most of its roof gone.",
+   "The frame is thick, golden timber, joined at the corners with dark iron, and a heavy beam runs along the top.",
+   "Over the middle of the beam is a rounded section of curved iron bars.",
+   "Tattered strips of red cloth or hide hang from the beam down both sides.",
+   "Inside the open end are a plank floor, two crates and a pale bone.",
+   "Upright iron bars close off the other end, and those along one side are bent out of shape.",
+   "The wheels are thick and blue-gray, and they lean outward at odd angles.",
+   "On the ground beside them lie two small iron cages, an axe with a broad, shining blade and an empty round tub."
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "speech.settings": "Beszéd",
+  "speech.voice": "Hang",
+  "speech.voice.auto": "Automatikus (a képernyőolvasó vagy az alapértelmezett hang)",
+  "speech.voice.category_auto": "{category}: alapértelmezett",
+  "speech.voice.not_running": "{voice} (nem fut)",
+  "speech.voice.unknown": "Ismeretlen hang",
+  "speech.voice.none": "nincs hang",
+  "speech.category.screen_readers": "Képernyőolvasók",
+  "speech.category.sapi5": "SAPI 5",
+  "speech.category.onecore": "OneCore hangok",
+  "speech.category.sapi4": "SAPI 4",
+  "speech.category.clipboard": "Vágólap",
+  "speech.params": "Hangbeállítások",
+  "speech.params.rate": "Sebesség",
+  "speech.params.pitch": "Hangmagasság",
+  "speech.params.volume": "Hangerő",
+  "speech.reset": "Beszéd visszaállítva: {voice}"
+}

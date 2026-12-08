@@ -1,0 +1,1628 @@
+{
+  "plurals.times": {
+    "other": "{name} {count} adet"
+  },
+  "plurals.grass.Grass": {
+    "other": "{count} kare Verimli Toprak"
+  },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "other": "{count} Antik Ata Buğday"
+  },
+  "plurals.deposit.Marsh Infinite Node Meat": {
+    "other": "{count} Ölü Deniz Canavarı"
+  },
+  "plurals.deposit.Marsh Infinite Node Mushrooms": {
+    "other": "{count} Antik Ata Mantar"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Big": {
+    "other": "{count} Doğaya Karışmış Taş Noktası (Büyük)"
+  },
+  "plurals.deposit.Marsh Node Stone Deposit - Small": {
+    "other": "{count} Doğaya Karışmış Taş Noktası (Küçük)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Big": {
+    "other": "{count} Sazlık (Büyük)"
+  },
+  "plurals.deposit.Moor Node Reed Deposit - Small": {
+    "other": "{count} Sazlık (Küçük)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Big": {
+    "other": "{count} Kil Noktası (Büyük)"
+  },
+  "plurals.deposit.Universal Node Clay Deposit - Small": {
+    "other": "{count} Kil Noktası (Küçük)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Big": {
+    "other": "{count} Deniz Fosili Noktası (Büyük)"
+  },
+  "plurals.deposit.Universal Node Sea Marrow Deposit - Small": {
+    "other": "{count} Deniz Fosili Noktası (Küçük)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Big": {
+    "other": "{count} Taş Noktası (Büyük)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small - Petrified Necropolis": {
+    "other": "{count} Taş Noktası (Küçük)"
+  },
+  "plurals.deposit.Universal Node Stone Deposit - Small": {
+    "other": "{count} Taş Noktası (Küçük)"
+  },
+  "plurals.deposit.Wood Node Flax - Big": {
+    "other": "{count} Keten Tarlası (Büyük)"
+  },
+  "plurals.deposit.Wood Node Flax - Small": {
+    "other": "{count} Keten Tarlası (Küçük)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Big": {
+    "other": "{count} Sülük Kuluçka Annesi (Büyük)"
+  },
+  "plurals.deposit.Marsh Node Big Reptile Nest - Small": {
+    "other": "{count} Sülük Kuluçka Annesi (Küçük)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Big": {
+    "other": "{count} Solucan Dili Yuvası (Büyük)"
+  },
+  "plurals.deposit.Marsh Node Insect Nest - Small": {
+    "other": "{count} Solucan Dili Yuvası (Küçük)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "other": "{count} Çimbaşlı Mantar (Büyük)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "other": "{count} Çimbaşlı Mantar (Küçük)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
+    "other": "{count} Yılan Yuvası (Büyük)"
+  },
+  "plurals.deposit.Marsh Node Small Reptile Nest - Small": {
+    "other": "{count} Yılan Yuvası (Küçük)"
+  },
+  "plurals.deposit.Moor Node Herbs - Big": {
+    "other": "{count} Bitki Noktası (Büyük)"
+  },
+  "plurals.deposit.Moor Node Herbs - Small": {
+    "other": "{count} Bitki Noktası (Küçük)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Big": {
+    "other": "{count} Bataklık Buğdayı Tarlası (Büyük)"
+  },
+  "plurals.deposit.Moor Node Swamp Wheat - Small": {
+    "other": "{count} Bataklık Buğdayı Tarlası (Küçük)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Big": {
+    "other": "{count} Böğürtlen Çalısı (Büyük)"
+  },
+  "plurals.deposit.Universal Node Dewberries - Small": {
+    "other": "{count} Böğürtlen Çalısı (Küçük)"
+  },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "other": "{count} Sugezer Derisi (Büyük)"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "other": "{count} Sugezer Derisi (Küçük)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Big": {
+    "other": "{count} Kanayan Diş Mantarı (Büyük)"
+  },
+  "plurals.deposit.Universal Node Mushroom Deposit - Small": {
+    "other": "{count} Kanayan Diş Mantarı (Küçük)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Big": {
+    "other": "{count} Kök Noktası (Büyük)"
+  },
+  "plurals.deposit.Universal Node Root Deposit - Small": {
+    "other": "{count} Kök Noktası (Küçük)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Big": {
+    "other": "{count} Çisem Kuşu Yuvası (Büyük)"
+  },
+  "plurals.deposit.Universal Node Stormbird Nest - Small": {
+    "other": "{count} Çisem Kuşu Yuvası (Küçük)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Big": {
+    "other": "{count} Yosunlu Brokoli Toprağı (Büyük)"
+  },
+  "plurals.deposit.Wood Node Moss Broccoli - Small": {
+    "other": "{count} Yosunlu Brokoli Toprağı (Küçük)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Big": {
+    "other": "{count} Salyangoz Kuluçka Annesi (Büyük)"
+  },
+  "plurals.deposit.Wood Node Snail Broodmother - Small": {
+    "other": "{count} Salyangoz Kuluçka Annesi (Küçük)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Big": {
+    "other": "{count} Solucan Dili Yuvası (Büyük)"
+  },
+  "plurals.deposit.Wood Node Wormtongue Nest - Small": {
+    "other": "{count} Solucan Dili Yuvası (Küçük)"
+  },
+  "plurals.ore.Coal Ore": {
+    "other": "{count} Kömür Damarı"
+  },
+  "plurals.ore.Copper Ore": {
+    "other": "{count} Bakır Damarı"
+  },
+  "plurals.ore.Salt Ore": {
+    "other": "{count} Tuz Damarı"
+  },
+  "plurals.spring.Small Spring Clearance": {
+    "other": "{count} Açık Hava Suyu Gayzeri"
+  },
+  "plurals.spring.Small Spring Drizzle": {
+    "other": "{count} Çiseleme Suyu Gayzeri"
+  },
+  "plurals.spring.Small Spring Storm": {
+    "other": "{count} Fırtına Suyu Gayzeri"
+  },
+  "plurals.lake.Lake - Algae - Big": {
+    "other": "{count} Yosun Göleti (Büyük)"
+  },
+  "plurals.lake.Lake - Algae - Small": {
+    "other": "{count} Yosun Göleti (Küçük)"
+  },
+  "plurals.lake.Lake - Fish - Big": {
+    "other": "{count} Balçıkyiyen Göleti (Büyük)"
+  },
+  "plurals.lake.Lake - Fish - Small": {
+    "other": "{count} Balçıkyiyen Göleti (Küçük)"
+  },
+  "plurals.lake.Lake - Scales - Big": {
+    "other": "{count} Bakır Yüzgeçli Alabalık Göleti (Büyük)"
+  },
+  "plurals.lake.Lake - Scales - Small": {
+    "other": "{count} Bakır Yüzgeçli Alabalık Göleti (Küçük)"
+  },
+  "plurals.lake.Lake - Toxic Slug - Big": {
+    "other": "{count} Derin Gölet"
+  },
+  "plurals.building.Lore Tablet 1": {
+    "other": "{count} Yazılı Anıt"
+  },
+  "plurals.building.Lore Tablet 2": {
+    "other": "{count} Yazılı Anıt"
+  },
+  "plurals.building.Lore Tablet 3": {
+    "other": "{count} Yazılı Anıt"
+  },
+  "plurals.building.Lore Tablet 4": {
+    "other": "{count} Yazılı Anıt"
+  },
+  "plurals.building.Lore Tablet 5": {
+    "other": "{count} Yazılı Anıt"
+  },
+  "plurals.building.Lore Tablet 6": {
+    "other": "{count} Yazılı Anıt"
+  },
+  "plurals.building.Lore Tablet 7": {
+    "other": "{count} Yazılı Anıt"
+  },
+  "plurals.building.Path": {
+    "other": "{count} Patika Yol"
+  },
+  "plurals.building.Paved Road": {
+    "other": "{count} Döşeli Yol"
+  },
+  "plurals.building.Farmfield": {
+    "other": "{count} Tarım Arazisi"
+  },
+  "plurals.building.Woodcutters Camp": {
+    "other": "{count} Oduncu Kampı"
+  },
+  "plurals.building.Rain Catcher": {
+    "other": "{count} Yağmur Toplayıcı"
+  },
+  "plurals.building.Advanced Rain Catcher": {
+    "other": "{count} Gelişmiş Yağmur Toplayıcı"
+  },
+  "plurals.building.Fence": {
+    "other": "{count} Çit"
+  },
+  "plurals.building.Barrels": {
+    "other": "{count} Fıçı"
+  },
+  "plurals.building.Lamp": {
+    "other": "{count} Lamba"
+  },
+  "plurals.building.Crates": {
+    "other": "{count} Kasa"
+  },
+  "plurals.building.Road Sign": {
+    "other": "{count} Yol İşareti"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "other": "{count} Yağmur Suyu Fıçısı"
+  },
+  "plurals.building.Water Barrels": {
+    "other": "{count} Su Fıçısı"
+  },
+  "plurals.building.CornerFence": {
+    "other": "{count} Çit Köşesi"
+  },
+  "plurals.building.Alchemist Hut": {
+    "other": "{count} Simyacı Kulübesi"
+  },
+  "plurals.building.Artisan": {
+    "other": "{count} Esnaf"
+  },
+  "plurals.building.Brewery": {
+    "other": "{count} Bira Fabrikası"
+  },
+  "plurals.building.Brick Oven": {
+    "other": "{count} Tuğla Fırın"
+  },
+  "plurals.building.Brickyard": {
+    "other": "{count} Tuğla Fabrikası"
+  },
+  "plurals.building.Carpenter": {
+    "other": "{count} Marangozhane"
+  },
+  "plurals.building.Clothier": {
+    "other": "{count} Terzi"
+  },
+  "plurals.building.Cobbler": {
+    "other": "{count} Tamirhane"
+  },
+  "plurals.building.Cooperage": {
+    "other": "{count} Fıçı Fabrikası"
+  },
+  "plurals.building.Distillery": {
+    "other": "{count} İçki Fabrikası"
+  },
+  "plurals.building.Druid": {
+    "other": "{count} Druid Kulübesi"
+  },
+  "plurals.building.Kiln": {
+    "other": "{count} Pişirme Fırını"
+  },
+  "plurals.building.Leatherworks": {
+    "other": "{count} Tabakhane"
+  },
+  "plurals.building.Lumbermill": {
+    "other": "{count} Kereste Fabrikası"
+  },
+  "plurals.building.Manufactory": {
+    "other": "{count} Büyük Fabrika"
+  },
+  "plurals.building.Press": {
+    "other": "{count} Pres Atölyesi"
+  },
+  "plurals.building.Provisioner": {
+    "other": "{count} Bakkal"
+  },
+  "plurals.building.Scribe": {
+    "other": "{count} Kâtip"
+  },
+  "plurals.building.Smelter": {
+    "other": "{count} İzabe Fırını"
+  },
+  "plurals.building.Smithy": {
+    "other": "{count} Demirci"
+  },
+  "plurals.building.Stamping Mill": {
+    "other": "{count} Damgalama Değirmeni"
+  },
+  "plurals.building.Supplier": {
+    "other": "{count} Tedarikçi"
+  },
+  "plurals.building.Tea House": {
+    "other": "{count} Çayevi"
+  },
+  "plurals.building.Tinctury": {
+    "other": "{count} Simya Evi"
+  },
+  "plurals.building.Tinkerer": {
+    "other": "{count} Tamirci"
+  },
+  "plurals.building.Toolshop": {
+    "other": "{count} Alet Dükkânı"
+  },
+  "plurals.building.Weaver": {
+    "other": "{count} Dokumacı"
+  },
+  "plurals.building.Workshop": {
+    "other": "{count} Atölye"
+  },
+  "plurals.building.Harvester Camp": {
+    "other": "{count} Hasatçı Kampı"
+  },
+  "plurals.building.Stonecutter's Camp": {
+    "other": "{count} Taş Ustası Kampı"
+  },
+  "plurals.building.Blight Post": {
+    "other": "{count} Çürüme Önleme Karakolu"
+  },
+  "plurals.building.Crude Workstation": {
+    "other": "{count} Hammadde İstasyonu"
+  },
+  "plurals.building.Makeshift Post": {
+    "other": "{count} Geçici İstasyon"
+  },
+  "plurals.building.Apothecary": {
+    "other": "{count} Eczane"
+  },
+  "plurals.building.Bakery": {
+    "other": "{count} Fırın"
+  },
+  "plurals.building.Beanery": {
+    "other": "{count} Ucuz Yemekhane"
+  },
+  "plurals.building.Butcher": {
+    "other": "{count} Kasap Dükkânı"
+  },
+  "plurals.building.Cellar": {
+    "other": "{count} Mahzen"
+  },
+  "plurals.building.Cookhouse": {
+    "other": "{count} Yemekhane"
+  },
+  "plurals.building.Furnace": {
+    "other": "{count} Büyük Fırın"
+  },
+  "plurals.building.Granary": {
+    "other": "{count} Ambar"
+  },
+  "plurals.building.Grill": {
+    "other": "{count} Izgara"
+  },
+  "plurals.building.Pantry": {
+    "other": "{count} Kiler"
+  },
+  "plurals.building.Rain Mill": {
+    "other": "{count} Yağmur Değirmeni"
+  },
+  "plurals.building.Ranch": {
+    "other": "{count} Hayvan Çiftliği"
+  },
+  "plurals.building.Smokehouse": {
+    "other": "{count} Tütsühane"
+  },
+  "plurals.building.Cannery": {
+    "other": "{count} Konserve Fabrikası"
+  },
+  "plurals.building.Forager's Camp": {
+    "other": "{count} Toplayıcı Kampı"
+  },
+  "plurals.building.Trapper's Camp": {
+    "other": "{count} Tuzakçı Kampı"
+  },
+  "plurals.building.Fishing Hut": {
+    "other": "{count} Balıkçı Kulübesi"
+  },
+  "plurals.building.Herbalist's Camp": {
+    "other": "{count} Aktar Kampı"
+  },
+  "plurals.building.Primitive Forager's Camp": {
+    "other": "{count} Küçük Toplayıcı Kampı"
+  },
+  "plurals.building.Primitive Trapper's Camp": {
+    "other": "{count} Küçük Tuzakçı Kampı"
+  },
+  "plurals.building.Primitive Herbalist's Camp": {
+    "other": "{count} Küçük Aktar Kampı"
+  },
+  "plurals.building.Primitive Fishing Hut": {
+    "other": "{count} Küçük Balıkçı Kulübesi"
+  },
+  "plurals.building.Field Kitchen": {
+    "other": "{count} Tarla Mutfağı"
+  },
+  "plurals.building.Shelter": {
+    "other": "{count} Barınak"
+  },
+  "plurals.building.Beaver House": {
+    "other": "{count} Kunduz Evi"
+  },
+  "plurals.building.Human House": {
+    "other": "{count} İnsan Evi"
+  },
+  "plurals.building.Lizard House": {
+    "other": "{count} Kertenkele Evi"
+  },
+  "plurals.building.Harpy House": {
+    "other": "{count} Harpia Evi"
+  },
+  "plurals.building.Fox House": {
+    "other": "{count} Tilki Evi"
+  },
+  "plurals.building.Frog House": {
+    "other": "{count} Kurbağa Evi"
+  },
+  "plurals.building.Bath House": {
+    "other": "{count} Hamam"
+  },
+  "plurals.building.Clan Hall": {
+    "other": "{count} Klan Salonu"
+  },
+  "plurals.building.Academy": {
+    "other": "{count} Akademi"
+  },
+  "plurals.building.Forum": {
+    "other": "{count} Forum"
+  },
+  "plurals.building.Guild House": {
+    "other": "{count} Lonca Evi"
+  },
+  "plurals.building.Market": {
+    "other": "{count} Pazar"
+  },
+  "plurals.building.Monastery": {
+    "other": "{count} Manastır"
+  },
+  "plurals.building.Tavern": {
+    "other": "{count} Taverna"
+  },
+  "plurals.building.Tea Doctor": {
+    "other": "{count} Çay Ustası"
+  },
+  "plurals.building.Temple": {
+    "other": "{count} Tapınak"
+  },
+  "plurals.building.Altar": {
+    "other": "{count} Unutulmuş Sunak"
+  },
+  "plurals.building.Trading Post": {
+    "other": "{count} Ticaret Merkezi"
+  },
+  "plurals.building.Seal": {
+    "other": "{count} Kadim Mühür"
+  },
+  "plurals.building.Port": {
+    "other": "{count} Sugezer Limanı"
+  },
+  "plurals.building.Biome Poro": {
+    "other": "{count} Dev Yumuşak Gaga"
+  },
+  "plurals.building.Bat House": {
+    "other": "{count} Yarasa Evi"
+  },
+  "plurals.building.Biome Perk Crafter": {
+    "other": "{count} Mihenk Taşı Ocağı"
+  },
+  "plurals.relic.Blight Bomb": {
+    "other": "{count} Çürüme Bombası"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 1": {
+    "other": "{count} Şölen Salonu"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 2": {
+    "other": "{count} Şölen Salonu"
+  },
+  "plurals.relic.Feast Hall - Funeral Event 3": {
+    "other": "{count} Şölen Salonu"
+  },
+  "plurals.relic.AncientBurrialGrounds": {
+    "other": "{count} Antik Mezarlık"
+  },
+  "plurals.relic.AncientGate": {
+    "other": "{count} Karanlık Kapı"
+  },
+  "plurals.relic.AncientShrine_T1": {
+    "other": "{count} Antik Mabet"
+  },
+  "plurals.relic.AncientTemple": {
+    "other": "{count} Unutulmuş Güneş Tapınağı"
+  },
+  "plurals.relic.ForsakenCrypt": {
+    "other": "{count} Unutulmuş Mezar Odası"
+  },
+  "plurals.relic.SealedTomb_T1": {
+    "other": "{count} Açık Yer Altı Mahzeni"
+  },
+  "plurals.relic.TI AncientShrine_T1": {
+    "other": "{count} Antik Mabet"
+  },
+  "plurals.relic.Scorpion 1": {
+    "other": "{count} Arkeolojik Keşif"
+  },
+  "plurals.relic.Scorpion 2": {
+    "other": "{count} Arkeolojik Kazı"
+  },
+  "plurals.relic.Scorpion 3": {
+    "other": "{count} Arkeolojik Yeniden İnşa"
+  },
+  "plurals.relic.Snake 1": {
+    "other": "{count} Arkeolojik Keşif"
+  },
+  "plurals.relic.Snake 2": {
+    "other": "{count} Arkeolojik Kazı"
+  },
+  "plurals.relic.Snake 3": {
+    "other": "{count} Arkeolojik Yeniden İnşa"
+  },
+  "plurals.relic.Spider 1": {
+    "other": "{count} Arkeolojik Keşif"
+  },
+  "plurals.relic.Spider 2": {
+    "other": "{count} Arkeolojik Kazı"
+  },
+  "plurals.relic.Spider 3": {
+    "other": "{count} Arkeolojik Yeniden İnşa"
+  },
+  "plurals.relic.Blightrot - Clone": {
+    "other": "{count} Kan Çiçeği (Klon)"
+  },
+  "plurals.relic.Blightrot": {
+    "other": "{count} Kan Çiçeği"
+  },
+  "plurals.relic.Blightrot Cauldron": {
+    "other": "{count} Çürüme Hastalığı Kazanı"
+  },
+  "plurals.relic.Camp_T1": {
+    "other": "{count} Küçük Kamp"
+  },
+  "plurals.relic.Camp_T2": {
+    "other": "{count} Büyük Kamp"
+  },
+  "plurals.relic.Caravan_T1": {
+    "other": "{count} Yok Edilmiş Küçük Kervan"
+  },
+  "plurals.relic.Caravan_T2": {
+    "other": "{count} Yok Edilmiş Büyük Kervan"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "other": "{count} Gizli Tüccar Mezarlığı"
+  },
+  "plurals.relic.RewardChest_T1": {
+    "other": "{count} Küçük Terk Edilmiş Zula"
+  },
+  "plurals.relic.RewardChest_T2": {
+    "other": "{count} Orta Terk Edilmiş Zula"
+  },
+  "plurals.relic.RewardChest_T3": {
+    "other": "{count} Büyük Terk Edilmiş Zula"
+  },
+  "plurals.relic.AngryGhostChest_T1": {
+    "other": "{count} Hayalet Sandığı"
+  },
+  "plurals.relic.CalmGhostChest_T1": {
+    "other": "{count} Hayalet Sandığı"
+  },
+  "plurals.relic.Corrupted Caravan": {
+    "other": "{count} Çürümüş Kervan"
+  },
+  "plurals.relic.DebugNode_ClayBig": {
+    "other": "{count} Kil Noktası (Büyük)"
+  },
+  "plurals.relic.DebugNode_ClaySmall": {
+    "other": "{count} Kil Noktası (Küçük)"
+  },
+  "plurals.relic.DebugNode_DewberryBushBig": {
+    "other": "{count} Böğürtlen Çalısı (Büyük)"
+  },
+  "plurals.relic.DebugNode_DewberryBushSmall": {
+    "other": "{count} Böğürtlen Çalısı (Küçük)"
+  },
+  "plurals.relic.DebugNode_FlaxBig": {
+    "other": "{count} Keten Tarlası (Büyük)"
+  },
+  "plurals.relic.DebugNode_FlaxSmall": {
+    "other": "{count} Keten Tarlası (Küçük)"
+  },
+  "plurals.relic.DebugNode_HerbsBig": {
+    "other": "{count} Bitki Noktası (Büyük)"
+  },
+  "plurals.relic.DebugNode_HerbsSmall": {
+    "other": "{count} Bitki Noktası (Küçük)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherBig": {
+    "other": "{count} Sülük Kuluçka Annesi (Büyük)"
+  },
+  "plurals.relic.DebugNode_LeechBroodmotherSmall": {
+    "other": "{count} Sülük Kuluçka Annesi (Küçük)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "other": "{count} Çimbaşlı Mantar (Büyük)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "other": "{count} Çimbaşlı Mantar (Küçük)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "other": "{count} Antik Ata Buğday"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
+    "other": "{count} Ölü Deniz Canavarı"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteMushroom": {
+    "other": "{count} Antik Ata Mantar"
+  },
+  "plurals.relic.DebugNode_MossBroccoliBig": {
+    "other": "{count} Yosunlu Brokoli Toprağı (Büyük)"
+  },
+  "plurals.relic.DebugNode_MossBroccoliSmall": {
+    "other": "{count} Yosunlu Brokoli Toprağı (Küçük)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "other": "{count} Çimbaşlı Mantar (Büyük)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "other": "{count} Çimbaşlı Mantar (Küçük)"
+  },
+  "plurals.relic.DebugNode_ReedBig": {
+    "other": "{count} Sazlık (Büyük)"
+  },
+  "plurals.relic.DebugNode_ReedSmall": {
+    "other": "{count} Sazlık (Küçük)"
+  },
+  "plurals.relic.DebugNode_RootsBig": {
+    "other": "{count} Kök Noktası (Büyük)"
+  },
+  "plurals.relic.DebugNode_RootsSmall": {
+    "other": "{count} Kök Noktası (Küçük)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowBig": {
+    "other": "{count} Deniz Fosili Noktası (Büyük)"
+  },
+  "plurals.relic.DebugNode_SeaMarrowSmall": {
+    "other": "{count} Deniz Fosili Noktası (Küçük)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherBig": {
+    "other": "{count} Salyangoz Kuluçka Annesi (Büyük)"
+  },
+  "plurals.relic.DebugNode_SnailBroodmotherSmall": {
+    "other": "{count} Salyangoz Kuluçka Annesi (Küçük)"
+  },
+  "plurals.relic.DebugNode_SnakeNestBig": {
+    "other": "{count} Yılan Yuvası (Büyük)"
+  },
+  "plurals.relic.DebugNode_SnakeNestSmall": {
+    "other": "{count} Yılan Yuvası (Küçük)"
+  },
+  "plurals.relic.DebugNode_StoneBig": {
+    "other": "{count} Taş Noktası (Büyük)"
+  },
+  "plurals.relic.DebugNode_StoneSmall": {
+    "other": "{count} Taş Noktası (Küçük)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestBig": {
+    "other": "{count} Çisem Kuşu Yuvası (Büyük)"
+  },
+  "plurals.relic.DebugNode_StormbirdNestSmall": {
+    "other": "{count} Çisem Kuşu Yuvası (Küçük)"
+  },
+  "plurals.relic.DebugNode_SwampWheatBig": {
+    "other": "{count} Bataklık Buğdayı Tarlası (Büyük)"
+  },
+  "plurals.relic.DebugNode_SwampWheatSmall": {
+    "other": "{count} Bataklık Buğdayı Tarlası (Küçük)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestBig": {
+    "other": "{count} Solucan Dili Yuvası (Büyük)"
+  },
+  "plurals.relic.DebugNode_WormtongueNestSmall": {
+    "other": "{count} Solucan Dili Yuvası (Küçük)"
+  },
+  "plurals.relic.Decay Altar": {
+    "other": "{count} Çürüme Sunağı"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "other": "{count} Balık Adam Mağarası"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "other": "{count} Balık Adam Feneri"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "other": "{count} Balık Adam Karakolu"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "other": "{count} Falcı Balık Adam"
+  },
+  "plurals.relic.Fishmen Totem": {
+    "other": "{count} Balık Adam Totemi"
+  },
+  "plurals.relic.Rain Totem": {
+    "other": "{count} Yağmur Ruhu Totemi"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "other": "{count} İnkâr Totemi"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "other": "{count} Uyum Ruhu Sunağı"
+  },
+  "plurals.relic.Infected Mole": {
+    "other": "{count} Enfekte Drenaj Köstebeği"
+  },
+  "plurals.relic.Infected Tree": {
+    "other": "{count} Solmuş Ağaç"
+  },
+  "plurals.relic.Kelpie": {
+    "other": "{count} Nehir Perisi"
+  },
+  "plurals.relic.Merchant Ship Wreck": {
+    "other": "{count} Tüccar Gemisi Enkazı"
+  },
+  "plurals.relic.Mistworm_T1": {
+    "other": "{count} Aç Sis Solucanı"
+  },
+  "plurals.relic.Mole": {
+    "other": "{count} Drenaj Köstebeği"
+  },
+  "plurals.relic.Monolith": {
+    "other": "{count} Dikilitaş"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "other": "{count} Zehirli Makine"
+  },
+  "plurals.relic.PetrifiedTree_T1": {
+    "other": "{count} Taşlaşmış Ağaç"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "other": "{count} Tüten Makine"
+  },
+  "plurals.relic.Leaking Cauldron": {
+    "other": "{count} Çatlak Kazan"
+  },
+  "plurals.relic.Lightning Catcher": {
+    "other": "{count} Yıldırım Yakalayıcı"
+  },
+  "plurals.relic.RainpunkFactory": {
+    "other": "{count} Yıkılmış Yağmur Suyu Dökümhanesi"
+  },
+  "plurals.relic.Rainpunk Drill - Coal": {
+    "other": "{count} Yağmur Suyu Matkabı"
+  },
+  "plurals.relic.Rainpunk Drill - Copper": {
+    "other": "{count} Yağmur Suyu Matkabı"
+  },
+  "plurals.relic.Rainpunk Drill - Salt": {
+    "other": "{count} Yağmur Suyu Matkabı"
+  },
+  "plurals.relic.Rainpunk Drill - Universal": {
+    "other": "{count} Yağmur Suyu Matkabı"
+  },
+  "plurals.relic.Haunted Ruined Bat House": {
+    "other": "{count} Lanetli Yarasa Evi"
+  },
+  "plurals.relic.Haunted Ruined Beaver House": {
+    "other": "{count} Lanetli Kunduz Evi"
+  },
+  "plurals.relic.Haunted Ruined Brewery": {
+    "other": "{count} Lanetli Bira Fabrikası"
+  },
+  "plurals.relic.Haunted Ruined Cellar": {
+    "other": "{count} Lanetli Mahzen"
+  },
+  "plurals.relic.Haunted Ruined Cooperage": {
+    "other": "{count} Lanetli Fıçı Fabrikası"
+  },
+  "plurals.relic.Haunted Ruined Druid": {
+    "other": "{count} Lanetli Druid Kulübesi"
+  },
+  "plurals.relic.Haunted Ruined Fox House": {
+    "other": "{count} Lanetli Tilki Evi"
+  },
+  "plurals.relic.Haunted Ruined Frog House": {
+    "other": "{count} Lanetli Kurbağa Evi"
+  },
+  "plurals.relic.Haunted Ruined Guild House": {
+    "other": "{count} Lanetli Lonca Evi"
+  },
+  "plurals.relic.Haunted Ruined Harpy House": {
+    "other": "{count} Lanetli Harpia Evi"
+  },
+  "plurals.relic.Haunted Ruined Herb Garden": {
+    "other": "{count} Lanetli Bitki Bahçesi"
+  },
+  "plurals.relic.Haunted Ruined Human House": {
+    "other": "{count} Lanetli İnsan Evi"
+  },
+  "plurals.relic.Haunted Ruined Leatherworks": {
+    "other": "{count} Lanetli Tabakhane"
+  },
+  "plurals.relic.Haunted Ruined Lizard House": {
+    "other": "{count} Lanetli Kertenkele Evi"
+  },
+  "plurals.relic.Haunted Ruined Market": {
+    "other": "{count} Lanetli Pazar"
+  },
+  "plurals.relic.Haunted Ruined Rainmill": {
+    "other": "{count} Lanetli Yağmur Değirmeni"
+  },
+  "plurals.relic.Haunted Ruined SmallFarm": {
+    "other": "{count} Lanetli Küçük Çiftlik"
+  },
+  "plurals.relic.Haunted Ruined Smelter": {
+    "other": "{count} Lanetli İzabe Fırını"
+  },
+  "plurals.relic.Haunted Ruined Temple": {
+    "other": "{count} Lanetli Tapınak"
+  },
+  "plurals.relic.Ruined Academy (no reward)": {
+    "other": "{count} Akademi"
+  },
+  "plurals.relic.Ruined Academy": {
+    "other": "{count} Akademi"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher (no reward)": {
+    "other": "{count} Gelişmiş Yağmur Toplayıcı"
+  },
+  "plurals.relic.Ruined Advanced Rain Catcher": {
+    "other": "{count} Gelişmiş Yağmur Toplayıcı"
+  },
+  "plurals.relic.Ruined Alchemist (no reward)": {
+    "other": "{count} Simyacı Kulübesi"
+  },
+  "plurals.relic.Ruined Alchemist": {
+    "other": "{count} Simyacı Kulübesi"
+  },
+  "plurals.relic.Ruined Apothecary (no reward)": {
+    "other": "{count} Eczane"
+  },
+  "plurals.relic.Ruined Apothecary": {
+    "other": "{count} Eczane"
+  },
+  "plurals.relic.Ruined Artisan (no reward)": {
+    "other": "{count} Esnaf"
+  },
+  "plurals.relic.Ruined Artisan": {
+    "other": "{count} Esnaf"
+  },
+  "plurals.relic.Ruined Bakery (no reward)": {
+    "other": "{count} Fırın"
+  },
+  "plurals.relic.Ruined Bakery": {
+    "other": "{count} Fırın"
+  },
+  "plurals.relic.Ruined Bat House (no reward)": {
+    "other": "{count} Yarasa Evi"
+  },
+  "plurals.relic.Ruined Bat House": {
+    "other": "{count} Yarasa Evi"
+  },
+  "plurals.relic.Ruined Bath House (no reward)": {
+    "other": "{count} Hamam"
+  },
+  "plurals.relic.Ruined Bath House": {
+    "other": "{count} Hamam"
+  },
+  "plurals.relic.Ruined Beanery (no reward)": {
+    "other": "{count} Ucuz Yemekhane"
+  },
+  "plurals.relic.Ruined Beanery": {
+    "other": "{count} Ucuz Yemekhane"
+  },
+  "plurals.relic.Ruined Beaver House (no reward)": {
+    "other": "{count} Kunduz Evi"
+  },
+  "plurals.relic.Ruined Beaver House": {
+    "other": "{count} Kunduz Evi"
+  },
+  "plurals.relic.Ruined Big Shelter (no reward)": {
+    "other": "{count} Büyük Barınak"
+  },
+  "plurals.relic.Ruined Big Shelter": {
+    "other": "{count} Büyük Barınak"
+  },
+  "plurals.relic.Ruined Brewery (no reward)": {
+    "other": "{count} Bira Fabrikası"
+  },
+  "plurals.relic.Ruined Brewery": {
+    "other": "{count} Bira Fabrikası"
+  },
+  "plurals.relic.Ruined Brick Oven (no reward)": {
+    "other": "{count} Tuğla Fırın"
+  },
+  "plurals.relic.Ruined Brick Oven": {
+    "other": "{count} Tuğla Fırın"
+  },
+  "plurals.relic.Ruined Brickyard (no reward)": {
+    "other": "{count} Tuğla Fabrikası"
+  },
+  "plurals.relic.Ruined Brickyard": {
+    "other": "{count} Tuğla Fabrikası"
+  },
+  "plurals.relic.Ruined Brineworks (no reward)": {
+    "other": "{count} Tuzlu su çiftliği"
+  },
+  "plurals.relic.Ruined Brineworks": {
+    "other": "{count} Tuzlu su çiftliği"
+  },
+  "plurals.relic.Ruined Butcher (no reward)": {
+    "other": "{count} Kasap Dükkânı"
+  },
+  "plurals.relic.Ruined Butcher": {
+    "other": "{count} Kasap Dükkânı"
+  },
+  "plurals.relic.Ruined Cannery (no reward)": {
+    "other": "{count} Konserve Fabrikası"
+  },
+  "plurals.relic.Ruined Cannery": {
+    "other": "{count} Konserve Fabrikası"
+  },
+  "plurals.relic.Ruined Carpenter (no reward)": {
+    "other": "{count} Marangozhane"
+  },
+  "plurals.relic.Ruined Carpenter": {
+    "other": "{count} Marangozhane"
+  },
+  "plurals.relic.Ruined Cellar (no reward)": {
+    "other": "{count} Mahzen"
+  },
+  "plurals.relic.Ruined Cellar": {
+    "other": "{count} Mahzen"
+  },
+  "plurals.relic.Ruined Clan Hall (no reward)": {
+    "other": "{count} Klan Salonu"
+  },
+  "plurals.relic.Ruined Clan Hall": {
+    "other": "{count} Klan Salonu"
+  },
+  "plurals.relic.Ruined Clay Pit (no reward)": {
+    "other": "{count} Kil Ocağı"
+  },
+  "plurals.relic.Ruined Clay Pit": {
+    "other": "{count} Kil Ocağı"
+  },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "other": "{count} Tamirhane"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "other": "{count} Tamirhane"
+  },
+  "plurals.relic.Ruined Cookhouse (no reward)": {
+    "other": "{count} Yemekhane"
+  },
+  "plurals.relic.Ruined Cookhouse": {
+    "other": "{count} Yemekhane"
+  },
+  "plurals.relic.Ruined Cooperage (no reward)": {
+    "other": "{count} Fıçı Fabrikası"
+  },
+  "plurals.relic.Ruined Cooperage": {
+    "other": "{count} Fıçı Fabrikası"
+  },
+  "plurals.relic.Ruined Crude Workstation (no reward)": {
+    "other": "{count} Hammadde İstasyonu"
+  },
+  "plurals.relic.Ruined Distillery (no reward)": {
+    "other": "{count} İçki Fabrikası"
+  },
+  "plurals.relic.Ruined Distillery": {
+    "other": "{count} İçki Fabrikası"
+  },
+  "plurals.relic.Ruined Druid (no reward)": {
+    "other": "{count} Druid Kulübesi"
+  },
+  "plurals.relic.Ruined Druid": {
+    "other": "{count} Druid Kulübesi"
+  },
+  "plurals.relic.Ruined Farm (no reward)": {
+    "other": "{count} Çiftlik Evi"
+  },
+  "plurals.relic.Ruined Farm": {
+    "other": "{count} Çiftlik Evi"
+  },
+  "plurals.relic.Ruined Feast Hall (no reward)": {
+    "other": "{count} Manastır"
+  },
+  "plurals.relic.Ruined Field Kitchen (no reward)": {
+    "other": "{count} Tarla Mutfağı"
+  },
+  "plurals.relic.Ruined Finesmith (no reward)": {
+    "other": "{count} Değerli Maden Atölyesi"
+  },
+  "plurals.relic.Ruined Finesmith": {
+    "other": "{count} Değerli Maden Atölyesi"
+  },
+  "plurals.relic.Ruined Fishing Hut (no reward)": {
+    "other": "{count} Balıkçı Kulübesi"
+  },
+  "plurals.relic.Ruined Fishing Hut Primitive (no reward)": {
+    "other": "{count} Balıkçı Kulübesi"
+  },
+  "plurals.relic.Ruined Fishing Hut": {
+    "other": "{count} Balıkçı Kulübesi"
+  },
+  "plurals.relic.Ruined Foragers Camp (no reward)": {
+    "other": "{count} Toplayıcı Kampı"
+  },
+  "plurals.relic.Ruined Foragers Camp Primitive (no reward)": {
+    "other": "{count} Toplayıcı Kampı"
+  },
+  "plurals.relic.Ruined Foragers Camp": {
+    "other": "{count} Toplayıcı Kampı"
+  },
+  "plurals.relic.Ruined Forum (no reward)": {
+    "other": "{count} Forum"
+  },
+  "plurals.relic.Ruined Forum": {
+    "other": "{count} Forum"
+  },
+  "plurals.relic.Ruined Fox House (no reward)": {
+    "other": "{count} Tilki Evi"
+  },
+  "plurals.relic.Ruined Fox House": {
+    "other": "{count} Tilki Evi"
+  },
+  "plurals.relic.Ruined Frog House (no reward)": {
+    "other": "{count} Kurbağa Evi"
+  },
+  "plurals.relic.Ruined Furnace (no reward)": {
+    "other": "{count} Büyük Fırın"
+  },
+  "plurals.relic.Ruined Furnace": {
+    "other": "{count} Büyük Fırın"
+  },
+  "plurals.relic.Ruined Granary (no reward)": {
+    "other": "{count} Ambar"
+  },
+  "plurals.relic.Ruined Granary": {
+    "other": "{count} Ambar"
+  },
+  "plurals.relic.Ruined Greenhouse (no reward)": {
+    "other": "{count} Sera"
+  },
+  "plurals.relic.Ruined Greenhouse": {
+    "other": "{count} Sera"
+  },
+  "plurals.relic.Ruined Grill (no reward)": {
+    "other": "{count} Izgara"
+  },
+  "plurals.relic.Ruined Grill": {
+    "other": "{count} Izgara"
+  },
+  "plurals.relic.Ruined Grove (no reward)": {
+    "other": "{count} Ormancı Kulübesi"
+  },
+  "plurals.relic.Ruined Grove": {
+    "other": "{count} Ormancı Kulübesi"
+  },
+  "plurals.relic.Ruined Guild House (no reward)": {
+    "other": "{count} Lonca Evi"
+  },
+  "plurals.relic.Ruined Guild House": {
+    "other": "{count} Lonca Evi"
+  },
+  "plurals.relic.Ruined Harpy House (no reward)": {
+    "other": "{count} Harpia Evi"
+  },
+  "plurals.relic.Ruined Harpy House": {
+    "other": "{count} Harpia Evi"
+  },
+  "plurals.relic.Ruined Harvester Camp (no reward)": {
+    "other": "{count} Hasatçı Kampı"
+  },
+  "plurals.relic.Ruined Harvester Camp": {
+    "other": "{count} Hasatçı Kampı"
+  },
+  "plurals.relic.Ruined Herb Garden (no reward)": {
+    "other": "{count} Bitki Bahçesi"
+  },
+  "plurals.relic.Ruined Herb Garden": {
+    "other": "{count} Bitki Bahçesi"
+  },
+  "plurals.relic.Ruined Herbalist Camp (no reward)": {
+    "other": "{count} Aktar Kampı"
+  },
+  "plurals.relic.Ruined Herbalist Camp primitive (no reward)": {
+    "other": "{count} Aktar Kampı"
+  },
+  "plurals.relic.Ruined Herbalist Camp": {
+    "other": "{count} Aktar Kampı"
+  },
+  "plurals.relic.Ruined Human House (no reward)": {
+    "other": "{count} İnsan Evi"
+  },
+  "plurals.relic.Ruined Human House": {
+    "other": "{count} İnsan Evi"
+  },
+  "plurals.relic.Ruined Kiln (no reward)": {
+    "other": "{count} Pişirme Fırını"
+  },
+  "plurals.relic.Ruined Kiln": {
+    "other": "{count} Pişirme Fırını"
+  },
+  "plurals.relic.Ruined Leatherworks (no reward)": {
+    "other": "{count} Tabakhane"
+  },
+  "plurals.relic.Ruined Leatherworks": {
+    "other": "{count} Tabakhane"
+  },
+  "plurals.relic.Ruined Lizard House (no reward)": {
+    "other": "{count} Kertenkele Evi"
+  },
+  "plurals.relic.Ruined Lizard House": {
+    "other": "{count} Kertenkele Evi"
+  },
+  "plurals.relic.Ruined Lumbermill (no reward)": {
+    "other": "{count} Kereste Fabrikası"
+  },
+  "plurals.relic.Ruined Lumbermill": {
+    "other": "{count} Kereste Fabrikası"
+  },
+  "plurals.relic.Ruined Makeshift Post (no reward)": {
+    "other": "{count} Geçici İstasyon"
+  },
+  "plurals.relic.Ruined Manufatory (no reward)": {
+    "other": "{count} Büyük Fabrika"
+  },
+  "plurals.relic.Ruined Manufatory": {
+    "other": "{count} Büyük Fabrika"
+  },
+  "plurals.relic.Ruined Market (no reward)": {
+    "other": "{count} Pazar"
+  },
+  "plurals.relic.Ruined Market": {
+    "other": "{count} Pazar"
+  },
+  "plurals.relic.Ruined Mine (no reward)": {
+    "other": "{count} Maden"
+  },
+  "plurals.relic.Ruined Monastery (no reward)": {
+    "other": "{count} Manastır"
+  },
+  "plurals.relic.Ruined Monastery": {
+    "other": "{count} Manastır"
+  },
+  "plurals.relic.Ruined Pantry (no reward)": {
+    "other": "{count} Kiler"
+  },
+  "plurals.relic.Ruined Pantry": {
+    "other": "{count} Kiler"
+  },
+  "plurals.relic.Ruined Plantation (no reward)": {
+    "other": "{count} Tarla"
+  },
+  "plurals.relic.Ruined Plantation": {
+    "other": "{count} Tarla"
+  },
+  "plurals.relic.Ruined Press (no reward)": {
+    "other": "{count} Pres Atölyesi"
+  },
+  "plurals.relic.Ruined Press": {
+    "other": "{count} Pres Atölyesi"
+  },
+  "plurals.relic.Ruined Provisioner (no reward)": {
+    "other": "{count} Bakkal"
+  },
+  "plurals.relic.Ruined Provisioner": {
+    "other": "{count} Bakkal"
+  },
+  "plurals.relic.Ruined Rain Catcher (no reward)": {
+    "other": "{count} Yağmur Toplayıcı"
+  },
+  "plurals.relic.Ruined Rainmill (no reward)": {
+    "other": "{count} Yağmur Değirmeni"
+  },
+  "plurals.relic.Ruined Rainmill": {
+    "other": "{count} Yağmur Değirmeni"
+  },
+  "plurals.relic.Ruined Ranch (no reward)": {
+    "other": "{count} Hayvan Çiftliği"
+  },
+  "plurals.relic.Ruined Ranch": {
+    "other": "{count} Hayvan Çiftliği"
+  },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "other": "{count} Kâtip"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "other": "{count} Kâtip"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "other": "{count} Terzi"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "other": "{count} Terzi"
+  },
+  "plurals.relic.Ruined Shelter (no reward)": {
+    "other": "{count} Barınak"
+  },
+  "plurals.relic.Ruined Shelter": {
+    "other": "{count} Barınak"
+  },
+  "plurals.relic.Ruined SmallFarm (no reward)": {
+    "other": "{count} Küçük Çiftlik"
+  },
+  "plurals.relic.Ruined SmallFarm": {
+    "other": "{count} Küçük Çiftlik"
+  },
+  "plurals.relic.Ruined Smelter (no reward)": {
+    "other": "{count} İzabe Fırını"
+  },
+  "plurals.relic.Ruined Smelter": {
+    "other": "{count} İzabe Fırını"
+  },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "other": "{count} Demirci"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "other": "{count} Demirci"
+  },
+  "plurals.relic.Ruined Smokehouse (no reward)": {
+    "other": "{count} Tütsühane"
+  },
+  "plurals.relic.Ruined Smokehouse": {
+    "other": "{count} Tütsühane"
+  },
+  "plurals.relic.Ruined Stamping Mill (no reward)": {
+    "other": "{count} Damgalama Değirmeni"
+  },
+  "plurals.relic.Ruined Stamping Mill": {
+    "other": "{count} Damgalama Değirmeni"
+  },
+  "plurals.relic.Ruined Stonecutter Camp (no reward)": {
+    "other": "{count} Taş Ustası Kampı"
+  },
+  "plurals.relic.Ruined Stonecutter Camp": {
+    "other": "{count} Taş Ustası Kampı"
+  },
+  "plurals.relic.Ruined Storage (no reward)": {
+    "other": "{count} Küçük Depo"
+  },
+  "plurals.relic.Ruined Storage": {
+    "other": "{count} Küçük Depo"
+  },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "other": "{count} Tedarikçi"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "other": "{count} Tedarikçi"
+  },
+  "plurals.relic.Ruined Tavern (no reward)": {
+    "other": "{count} Taverna"
+  },
+  "plurals.relic.Ruined Tavern": {
+    "other": "{count} Taverna"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "other": "{count} Çay Ustası"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "other": "{count} Çay Ustası"
+  },
+  "plurals.relic.Ruined Tea House (no reward)": {
+    "other": "{count} Çayevi"
+  },
+  "plurals.relic.Ruined Tea House": {
+    "other": "{count} Çayevi"
+  },
+  "plurals.relic.Ruined Temple (no reward)": {
+    "other": "{count} Tapınak"
+  },
+  "plurals.relic.Ruined Temple": {
+    "other": "{count} Tapınak"
+  },
+  "plurals.relic.Ruined Temporary Engineering Station (no reward)": {
+    "other": "{count} Sahra Mühendislik İstasyonu"
+  },
+  "plurals.relic.Ruined Tinctury (no reward)": {
+    "other": "{count} Simya Evi"
+  },
+  "plurals.relic.Ruined Tinctury": {
+    "other": "{count} Simya Evi"
+  },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "other": "{count} Tamirci"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "other": "{count} Tamirci"
+  },
+  "plurals.relic.Ruined Toolshop (no reward)": {
+    "other": "{count} Alet Dükkânı"
+  },
+  "plurals.relic.Ruined Toolshop": {
+    "other": "{count} Alet Dükkânı"
+  },
+  "plurals.relic.Ruined Trading Post (no reward)": {
+    "other": "{count} Ticaret Merkezi"
+  },
+  "plurals.relic.Ruined Trappers Camp (no reward)": {
+    "other": "{count} Tuzakçı Kampı"
+  },
+  "plurals.relic.Ruined Trappers Camp Primitive (no reward)": {
+    "other": "{count} Tuzakçı Kampı"
+  },
+  "plurals.relic.Ruined Trappers Camp": {
+    "other": "{count} Tuzakçı Kampı"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "other": "{count} Dokumacı"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "other": "{count} Dokumacı"
+  },
+  "plurals.relic.Ruined Woodcutters Camp (no reward)": {
+    "other": "{count} Oduncu Kampı"
+  },
+  "plurals.relic.Ruined Woodcutters Camp": {
+    "other": "{count} Oduncu Kampı"
+  },
+  "plurals.relic.Ruined Workshop (no reward)": {
+    "other": "{count} Atölye"
+  },
+  "plurals.relic.Ruined Workshop": {
+    "other": "{count} Atölye"
+  },
+  "plurals.relic.Black Stag": {
+    "other": "{count} Kara Hazine Geyiği"
+  },
+  "plurals.relic.Gold Stag": {
+    "other": "{count} Altın Hazine Geyiği"
+  },
+  "plurals.relic.White Stag": {
+    "other": "{count} Kraliyet Hazinesi Geyiği"
+  },
+  "plurals.relic.Gargoyle": {
+    "other": "{count} Taşlaşmış Gargoyle"
+  },
+  "plurals.relic.Giant Stormbird": {
+    "other": "{count} Dev Fırtına Kuşu'nun Yuvası"
+  },
+  "plurals.relic.Stormforge": {
+    "other": "{count} Küçük Fırtınaocağı"
+  },
+  "plurals.relic.Termite Burrow": {
+    "other": "{count} Taşdişli Termit Yuvası"
+  },
+  "plurals.relic.Toxic Slug": {
+    "other": "{count} Pusucu"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "other": "{count} Gezgin Tüccar - Keşiş"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "other": "{count} Gezgin Tüccar - Kâhin"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "other": "{count} Gezgin Tüccar - Şaman"
+  },
+  "plurals.relic.Black Treasure Stag": {
+    "other": "{count} Kara Hazine Geyiği"
+  },
+  "plurals.relic.Ghost Treasure Stag": {
+    "other": "{count} Hayalet Geyik"
+  },
+  "plurals.relic.Gold Treasure Stag": {
+    "other": "{count} Altın Hazine Geyiği"
+  },
+  "plurals.relic.White Treasure Stag": {
+    "other": "{count} Kraliyet Hazinesi Geyiği"
+  },
+  "plurals.relic.War Beast Cage": {
+    "other": "{count} Savaşcanavarı'nın Parçalanmış Kafesi"
+  },
+  "plurals.relic.Wildfire": {
+    "other": "{count} Ateş Ruhu"
+  },
+  "plurals.building.Mine": {
+    "other": "{count} Maden"
+  },
+  "plurals.building.Plantation": {
+    "other": "{count} Tarla"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "{count} Küçük Çiftlik"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "{count} Bitki Bahçesi"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "{count} Gayzer Pompası"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "{count} Küçük Depo"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "{count} Bot"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "{count} Kaban"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "{count} Fıçı"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "{count} Çömlek"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "{count} Kırba"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "{count} Reçine"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "{count} Deri"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "{count} Yosun"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "{count} Bitki Lifi"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "{count} Pul"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "{count} Saz"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "{count} Ot"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "{count} Un"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "{count} Tahıl"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "{count} Arıtma Ateşi"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "{count} Ateş Ruhu Özü"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "{count} Kömür"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "{count} Deniz Fosili"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "{count} Fırtına Suyu"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "{count} Açık Hava Suyu"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "{count} Çiseleme Suyu"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "{count} Yağ"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "{count} Kil"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "{count} Taş"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "{count} Kumaş"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "{count} Tuğla"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "{count} İnşaat Malzemesi Paketi"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "{count} Boru"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "{count} Kalas"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "{count} Gübre"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "{count} Oltasız Yem"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "{count} Mahsul Paketi"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "{count} Alet"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "{count} Parça"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "{count} Odun"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "{count} Lüks Ürün Paketi"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "{count} Bakır Külçe"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "{count} Bakır Cevheri"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "{count} Tuz"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "{count} Erzak Paketi"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "{count} Mantar"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "{count} Işıldayan Çiy"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "{count} Yakıt Çubuğu"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "{count} Ticari Ürün Paketi"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "{count} Zenginleştirilmiş Yakıt"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "{count} Parşömen"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "{count} Parşömen"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "{count} Kök"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "{count} Sebze"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "{count} Balık"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "{count} Et"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "{count} Yumurta"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "{count} Böcek"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "{count} Yemiş"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "{count} Kurutulmuş Et"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "{count} Yulaf Lapası"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "{count} Çöp Şiş"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "{count} Çörek"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "{count} Püre"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "{count} Pasta"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "{count} Salumara Ürünü"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "{count} Kehribar"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "{count} Kristalize Çiy"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "{count} Boya"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "{count} Bira"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "{count} Antik Tablet"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "{count} Yiyecek Stoku"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "{count} Makine"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "{count} Eser"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "{count} Çay"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "{count} Eğitim Teçhizatı"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "{count} Şarap"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "{count} Tütsü"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "{count} Yıldırımçürüğü Parçacığı"
+  }
+}

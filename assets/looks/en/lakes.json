@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"A pool of bright green water inside a ring of gray boulders.",
+			"The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+			"Paler green swirls of light move across the water and tint the rocks around it.",
+			"Three clumps of cattails grow at the water's edge, with thick brown heads, blue-green stalks and yellowing leaves.",
+			"Low, leafy green plants grow along the outside of the rocks."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"A small pool of bright green water inside a low ring of rough gray rocks.",
+			"The ring is lowest at the front and rises to one broad, lumpy boulder at the back.",
+			"Paler green swirls of light move across the water, and the stones next to it have a green tint.",
+			"Two spiky tufts of dark green leaves, with some blue and orange in them, grow at the water's edge."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"A pool of bright blue water inside a ring of gray boulders.",
+			"The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+			"Pale blue swirls of light move across the water and tint the rocks around it.",
+			"Three clumps of cattails grow at the water's edge, with thick brown heads, blue-green stalks and yellowing leaves.",
+			"Low, leafy green plants grow along the outside of the rocks."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"A small pool of bright blue water inside a low ring of gray-brown boulders.",
+			"The ring is lowest at the front and rises to one broad, lumpy boulder at the back.",
+			"Paler blue swirls of light move across the water, and the stones next to it have a blue tint.",
+			"No plants grow in the pool or around it."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"A pool of glowing orange and gold water inside a ring of gray boulders.",
+			"The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+			"Bright yellow swirls move across the water, and the rocks around it are streaked with gold and rust.",
+			"Tiny orange sparks float up from the surface.",
+			"Three clumps of cattails grow at the water's edge, with thick golden-brown heads and blue-green stalks, and low, leafy green plants grow along the outside of the rocks."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"A small pool of glowing orange and gold water inside a low ring of gray rocks.",
+			"The ring is lowest at the front and rises to one broad, lumpy boulder at the back.",
+			"Bright yellow swirls move across the water, and the stones next to it are stained gold and orange.",
+			"Tiny orange sparks float up from the surface.",
+			"No plants grow in the pool or around it."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"A pool of bright blue water inside a ring of gray boulders.",
+			"The rocks are uneven in height, and on one side a jagged, pointed one rises to about twice the height of the others.",
+			"Pale blue swirls of light move across the water and tint the rocks around it.",
+			"Three clumps of cattails grow at the water's edge, with thick brown heads, blue-green stalks and yellowing leaves.",
+			"Low, leafy green plants grow along the outside of the rocks."
+		]
+	}
+}
