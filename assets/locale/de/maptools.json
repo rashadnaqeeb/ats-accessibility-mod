@@ -38,7 +38,7 @@
   "maptools.place.fits": "passt",
   "maptools.place.no.offmap": "außerhalb der Karte",
   "maptools.place.no.blocked": "blockiert",
-  "maptools.place.no.blockedBy": "blockiert: {name}",
+  "maptools.place.no.blockedBy": "blockiert durch {name}",
   "maptools.place.no.fog": "blockiert: unentdeckte Lichtung",
   "maptools.place.no.ground": "falscher Boden",
   "maptools.place.no.ore": "braucht Erz",

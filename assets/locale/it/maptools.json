@@ -37,7 +37,7 @@
   "maptools.place.fits": "ci sta",
   "maptools.place.no.offmap": "fuori dalla mappa",
   "maptools.place.no.blocked": "occupato",
-  "maptools.place.no.blockedBy": "occupato da: {name}",
+  "maptools.place.no.blockedBy": "occupato da {name}",
   "maptools.place.no.fog": "radura inesplorata",
   "maptools.place.no.ground": "terreno non adatto",
   "maptools.place.no.ore": "serve un minerale",

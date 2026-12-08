@@ -37,7 +37,7 @@
   "maptools.place.fits": "mieści się",
   "maptools.place.no.offmap": "poza mapą",
   "maptools.place.no.blocked": "zablokowane",
-  "maptools.place.no.blockedBy": "blokuje: {name}",
+  "maptools.place.no.blockedBy": "blokuje {name}",
   "maptools.place.no.fog": "blokuje nieodkryta polana",
   "maptools.place.no.ground": "zły teren",
   "maptools.place.no.ore": "wymaga złoża",

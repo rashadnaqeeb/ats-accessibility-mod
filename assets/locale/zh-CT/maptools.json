@@ -38,7 +38,7 @@
   "maptools.place.fits": "可放置",
   "maptools.place.no.offmap": "超出地圖",
   "maptools.place.no.blocked": "受阻",
-  "maptools.place.no.blockedBy": "受阻：{name}",
+  "maptools.place.no.blockedBy": "受{name}阻擋",
   "maptools.place.no.fog": "受阻：未探索的林間空地",
   "maptools.place.no.ground": "地面不符",
   "maptools.place.no.ore": "需要礦脈",

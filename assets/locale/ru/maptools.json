@@ -37,7 +37,7 @@
   "maptools.place.fits": "помещается",
   "maptools.place.no.offmap": "за краем карты",
   "maptools.place.no.blocked": "занято",
-  "maptools.place.no.blockedBy": "мешает: {name}",
+  "maptools.place.no.blockedBy": "мешает {name}",
   "maptools.place.no.fog": "мешает неоткрытая поляна",
   "maptools.place.no.ground": "неподходящая земля",
   "maptools.place.no.ore": "нужны залежи",

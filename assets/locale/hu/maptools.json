@@ -37,7 +37,7 @@
   "maptools.place.fits": "elfér",
   "maptools.place.no.offmap": "térképen kívül",
   "maptools.place.no.blocked": "akadály",
-  "maptools.place.no.blockedBy": "akadály: {name}",
+  "maptools.place.no.blockedBy": "útban van {name}",
   "maptools.place.no.fog": "akadály: felfedezetlen tisztás",
   "maptools.place.no.ground": "rossz talaj",
   "maptools.place.no.ore": "érc kell",
