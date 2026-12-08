@@ -40,7 +40,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 			// The build tooltip shows the reason in place of the description; a page has room for both.
 			if (!live && settled && !model.CanConstruct()) doc.Text(model.GetConstructionBlockDesc());
+			// A few buildings have another text in the build tooltip than in the encyclopedia.
+			if (!live && model.hasTooltipDesription) doc.Text(model.tooltipDescription.Text);
 			doc.Text(model.Description);
+			// The mark on a blueprint an order rewards or asks for.
+			if (!live && settled && GameMB.ReputationRewardsService.IsAnyOrderReward(model)) doc.Line(Loc.T("choices.blueprints.wanted"));
 
 			if (underConstruction) Construction(building, doc);
 			else if (live && settled) Standing(building, doc);
@@ -180,21 +184,29 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return GameData.Text("GameUI_BuildingPreview_MovableCostDesc", model.movingCost.ToIconString());
 		}
 
-		// The game's "Specialization:" header with the tags it draws as icons: for a model the
-		// fixed ones, for a live building the ones active now.
+		// The game's "Specialization:" header with the tags it draws as icons, a line each: for a
+		// model the fixed ones, for a live building the ones active now. Each says what the bonus
+		// is, as the icon's tooltip does, and which species have it: those living here, or outside
+		// a settlement all of them.
 		internal static void Specializations(BuildingModel model, Building building, DetailsDoc doc) {
 			if (model.tags == null) return;
-			var names = new List<string>();
 			foreach (BuildingTagModel tag in model.tags) {
 				if (tag == null || !tag.ShouldBeShown()) continue;
 				if (building != null ? !building.IsTagActive(tag) : tag.IsDynamic) continue;
-				names.Add(tag.displayName.Text);
+				var words = new List<string> { tag.longTooltip.Text.Replace('\n', ' ') };
+				var species = new List<object>();
+				foreach (RaceModel race in GameData.Settings.Races) {
+					if (race == null || !race.HasAccessTo() || Map.Tools.WorkerKeys.CharacteristicFor(race, tag) == null) continue;
+					if (GameData.InSettlement && GameMB.VillagersService.GetAliveRaceAmount(race.Name) <= 0) continue;
+					words.Add(race.pluralName.Text);
+					species.Add(race);
+				}
+				doc.Line(GameData.Text("GameUI_BuildingPanel_SpecializationHeader") + " " + string.Join(", ", words), species.ToArray());
 			}
-			if (names.Count == 0) return;
-			doc.Line(GameData.Text("GameUI_BuildingPanel_SpecializationHeader") + " " + string.Join(", ", names));
 		}
 
-		// One line per recipe, each a link to the recipe. In a settlement a workshop's or an
+		// One line per recipe, each a link to the recipe, with its ingredients and time as the
+		// encyclopedia's page for the building draws them. In a settlement a workshop's or an
 		// institution's recipe says how it compares with the best the player already has, as
 		// the markers of the build tooltip do.
 		private static void RecipeLines(BuildingModel model, Building building, DetailsDoc doc) {
@@ -213,6 +225,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (owned != null) name = Compared(recipe, name, owned);
 				if (goods != null && recipe is WorkshopRecipeModel made && !Producible.Can(made, goods))
 					name = Loc.T("tooltips.building.cannot_produce", new { recipe = name });
+				string from = Recipes.Ingredients(recipe);
+				if (from != null) name = Loc.T("tooltips.building.recipe_from", new { recipe = name, goods = from });
+				float time = Recipes.Time(recipe, building);
+				if (time > 0f) name += ", " + GameData.MinSec(time);
 				doc.Line(name, recipe);
 			}
 		}

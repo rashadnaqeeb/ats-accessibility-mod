@@ -123,21 +123,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					GameData.MinSec(live != null ? farm.harvestTime / live.GetHarvestingRate() : farm.harvestTime));
 				return;
 			}
-			float time;
-			switch (thing) {
-				case WorkshopRecipeModel recipe: time = recipe.productionTime; break;
-				case CampRecipeModel recipe: time = recipe.productionTime; break;
-				case GathererHutRecipeModel recipe: time = recipe.productionTime; break;
-				case FishingHutRecipeModel recipe: time = recipe.productionTime; break;
-				case CollectorRecipeModel recipe: time = recipe.productionTime; break;
-				case MineRecipeModel recipe: time = recipe.productionTime; break;
-				case RainCatcherRecipeModel recipe: time = recipe.productionTime; break;
-				default: return;
-			}
-			// In a building the time is the one its recipe slot shows, with the building's bonuses.
-			if (building != null && thing is RecipeModel model)
-				time = GameMB.EffectsService.GetBuildingProductionTime(building, model, time);
-			doc.Fact(Loc.T("tooltips.recipe.time"), GameData.MinSec(time));
+			float time = Recipes.Time(thing, building);
+			if (time >= 0f) doc.Fact(Loc.T("tooltips.recipe.time"), GameData.MinSec(time));
 		}
 
 		// What the game shows on hovering a recipe's grade. A hut's recipe has its own text and
@@ -228,6 +215,39 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		private static GoodModel Of(GoodRef good, out int amount) {
 			amount = good != null ? good.amount : 0;
 			return good?.good;
+		}
+
+		/// <summary>How long one round of a recipe takes, in seconds: in a live building the time its
+		/// recipe slot shows, with the building's bonuses. Negative for a recipe with no such time
+		/// (a service; a farm, which has two).</summary>
+		public static float Time(object thing, Building building) {
+			float time;
+			switch (thing) {
+				case WorkshopRecipeModel recipe: time = recipe.productionTime; break;
+				case CampRecipeModel recipe: time = recipe.productionTime; break;
+				case GathererHutRecipeModel recipe: time = recipe.productionTime; break;
+				case FishingHutRecipeModel recipe: time = recipe.productionTime; break;
+				case CollectorRecipeModel recipe: time = recipe.productionTime; break;
+				case MineRecipeModel recipe: time = recipe.productionTime; break;
+				case RainCatcherRecipeModel recipe: time = recipe.productionTime; break;
+				default: return -1f;
+			}
+			return building != null && GameData.InSettlement && thing is RecipeModel model
+				? GameMB.EffectsService.GetBuildingProductionTime(building, model, time) : time;
+		}
+
+		/// <summary>A recipe's ingredients with every alternative: "3 Wood or 2 Reed, 1 Parts". Null
+		/// when it takes none.</summary>
+		public static string Ingredients(object recipe) {
+			var slots = new List<string>();
+			if (recipe is WorkshopRecipeModel workshop && workshop.requiredGoods != null)
+				foreach (GoodsSet set in workshop.requiredGoods) slots.Add(GoodsSetRenderer.NameOf(set));
+			else if (recipe is InstitutionRecipeModel institution && institution.isGoodConsumed)
+				slots.Add(GoodsSetRenderer.NameOf(institution.requiredGoods));
+			else if (recipe is HearthNeedRecipeModel hearth && hearth.isGoodConsumed && hearth.requiredGood?.good != null)
+				slots.Add(Details.NameOf(hearth.requiredGood));
+			slots.RemoveAll(string.IsNullOrEmpty);
+			return slots.Count == 0 ? null : string.Join(", ", slots);
 		}
 
 		/// <summary>The need a service recipe serves, or null for one that makes a good.</summary>

@@ -17,7 +17,9 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// and the tutorial goes on when the player presses the bubble's button or does what the text
 	/// asks.
 	///
-	/// - Each text is spoken when it appears, after whatever is being said (the game started it).
+	/// - Each text is spoken when it appears, after whatever is being said (the game started it): a
+	///   text with a button by the bubble's screen, whose focus lands on it, any other from here.
+	///   Every text also goes into the event history.
 	/// - A text that explains the mouse, a place on screen or a key the mod replaces ("select the
 	///   crown icon below") is never spoken: the mod's own text takes its place, with what it
 	///   teaches and the mod's way to do it.
@@ -239,6 +241,12 @@ namespace ATSAccessibility.Screens.Guidance {
 			}
 		}
 
+		/// <summary>A number that goes up with each text the game shows.</summary>
+		public static int Page { get; private set; }
+
+		// The text shown last, for the repeat key once the game has taken its bubble away.
+		private static string _last;
+
 		/// <summary>Once a frame: speak a text the bubble did not show a moment ago.</summary>
 		public static void Poll() {
 			// Nothing is read under the loading screen, as for every screen: the tutorial holds it
@@ -283,14 +291,24 @@ namespace ATSAccessibility.Screens.Guidance {
 			_buttonSeen = false;
 			_answered = false;
 			_left = null;
-			Tts.Speak(Instruction(tip)); // the game started it: it waits its turn
+			Page++;
+			_last = Instruction(tip);
+			Events.GameEvents.History?.Append(TextUtil.StripRichText(_last), null);
+			if (AwaitsAnyKey || !Waiting(tip)) Tts.Speak(_last); // the game started it: it waits its turn
 		}
 
-		/// <summary>The repeat key: the current instruction again, at once.</summary>
+		/// <summary>The repeat key: the current instruction again, at once, or the last one when the
+		/// game has closed its bubble.</summary>
 		public static void Repeat() {
 			var tip = Tip;
-			_left = null; // a bubble the player stepped away from has the keyboard again
-			Tts.Speak(Shown(tip) ? Instruction(tip) : Loc.T("guidance.tutorial.none"), interrupt: true);
+			if (_left != null && Shown(tip)) {
+				// A bubble the player stepped away from has the keyboard again, and its screen reads it.
+				_left = null;
+				Tts.Stop();
+				return;
+			}
+			_left = null;
+			Tts.Speak(Shown(tip) ? Instruction(tip) : _last ?? Loc.T("guidance.tutorial.none"), interrupt: true);
 		}
 
 		/// <summary>The first tutorial's first step asks the player to move the camera and waits
@@ -315,7 +333,7 @@ namespace ATSAccessibility.Screens.Guidance {
 		/// <summary>At module load, which can run again on this same assembly (a rolled back
 		/// reload): start with nothing spoken and no game objects held.</summary>
 		public static void Register() {
-			_spoken = _left = null;
+			_spoken = _left = _last = null;
 			_spokenBy = null;
 			_buttonSeen = _answered = false;
 			_answeredAt = _phaseAt = _popupAt = float.MinValue;

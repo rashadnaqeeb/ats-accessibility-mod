@@ -54,6 +54,8 @@
 	"tooltips.building.recipe_new": "{recipe}, new",
 	"tooltips.building.recipe_better": "{recipe}, better, you have {owned}",
 	"tooltips.building.recipe_worse": "{recipe}, worse, you have {owned}",
+	"_tooltips.building.recipe_from": "A recipe on a building's page with its ingredients, as in: 10 Planks, 2 stars, from 8 Wood.",
+	"tooltips.building.recipe_from": "{recipe}, from {goods}",
 	"_tooltips.building.cannot_produce": "The settlement has no way to get one of the recipe's ingredients.",
 	"tooltips.building.cannot_produce": "{recipe}, cannot produce",
 	"_tooltips.building.new_products": "Goods a blueprint would let the settlement make for the first time.",

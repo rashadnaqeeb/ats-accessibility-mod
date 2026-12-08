@@ -243,7 +243,7 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		// RaceModel.GetCharacteristicsFor asserts the race has one; this answers null instead.
-		private static RaceCharacteristicModel CharacteristicFor(RaceModel race, BuildingTagModel tag) {
+		internal static RaceCharacteristicModel CharacteristicFor(RaceModel race, BuildingTagModel tag) {
 			if (race == null || race.characteristics == null) return null;
 			foreach (var c in race.characteristics)
 				if (c != null && c.tag == tag) return c;

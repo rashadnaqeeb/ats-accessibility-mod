@@ -7,22 +7,21 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// <summary>
 	/// The tutorial bubble while its page waits for its button. The game holds the tutorial there
 	/// until the button is pressed (its own Space and Enter press it, even while it has every
-	/// other key locked), so the bubble has the keyboard: the text as a line, and the bubble's
-	/// button, where focus lands. A page that asks for something done elsewhere has no button;
+	/// other key locked), so the bubble has the keyboard: the text as a line, where focus lands,
+	/// and the bubble's button. A page that asks for something done elsewhere has no button;
 	/// then this screen is not there, and <see cref="TutorialGuide"/> alone speaks the text.
 	///
 	/// The game reveals a page letter by letter and shows the button only at the end, seconds
 	/// after the page was spoken. The screen is up for all of that time, so that an early Enter
-	/// does not land on the map; the button's line reads "Wait" until the button is there and then
-	/// says "Continue", which is the cue that the tutorial can go on. Enter on the text presses the
-	/// button too, as on any screen with one thing to press.
+	/// does not land on the map. The button's line reads "Wait" until the button is there; then
+	/// "Continue" is said, wherever focus is, which is the cue that the tutorial can go on. Enter on
+	/// the text presses the button too, as on any screen with one thing to press.
 	///
 	/// The screen also stays up over the second or two between one such text and the next, so
 	/// the keyboard does not go back to the map, and the map does not announce itself, between
 	/// every two texts of a row.
 	///
-	/// The text is not this screen's to announce (it was spoken when it appeared), and the screen
-	/// has no name for the same reason: what is heard is the text and then "Continue".
+	/// The screen has no name: what is heard is the text and then "Continue".
 	///
 	/// Escape steps away from the bubble and leaves it waiting, to look at what it describes;
 	/// the repeat key reads it again and brings this screen back.
@@ -50,14 +49,40 @@ namespace ATSAccessibility.Screens.Guidance {
 			=> !(TutorialGuide.AwaitsAnyKey && TutorialGuide.Shown(tip)) && (TutorialGuide.Waiting(tip) || TutorialGuide.Upcoming(tip));
 
 		protected override void Build(GraphBuilder b, TutorialTooltip tip) {
-			// No text line in the gap before the next text shows.
-			b.Line("tutorial:text", () => TutorialGuide.Shown(tip) ? TutorialGuide.Instruction(tip) : null);
-			// Always declared, so focus has a place to wait. Its name is spoken when it can be pressed;
-			// "Wait" is only read on arriving, not each time a text is answered.
-			b.AddItem(ContinueId, GraphNodes.Button(() => Pressable(tip) ? ButtonName(tip) : null, () => Continue(tip)).WithLiveName()
+			// No text line in the gap before the next text shows; the button's line holds the focus
+			// there and says nothing.
+			bool shown = TutorialGuide.Shown(tip);
+			if (shown) b.AddItem(TextId, GraphNodes.Text(() => TutorialGuide.Instruction(tip)));
+			b.AddItem(ContinueId, GraphNodes.Button(() => Pressable(tip) ? ButtonName(tip) : null, () => Continue(tip))
 				.With(new NodeAnnouncement(() => Pressable(tip) ? Loc.T("common.role.button") : null, kind: AnnouncementKinds.Role))
-				.With(new NodeAnnouncement(() => Pressable(tip) ? null : Loc.T("guidance.tutorial.not_yet"))));
-			b.SetStart(ContinueId);
+				.With(new NodeAnnouncement(() => shown && !Pressable(tip) ? Loc.T("guidance.tutorial.not_yet") : null)));
+		}
+
+		// Each text is a line of its own, so that landing on the next one reads it.
+		private static ControlId TextId => ControlId.Structural("guidance:tutorial:text:" + TutorialGuide.Page);
+
+		private int _page = -1;
+		private bool _ready;
+
+		public override void OnPush() {
+			base.OnPush();
+			_ready = false;
+		}
+
+		public override void OnUpdate() {
+			var tip = View;
+			if (tip == null || !TutorialGuide.Shown(tip)) {
+				_ready = false;
+				return;
+			}
+			if (_page != TutorialGuide.Page) {
+				_page = TutorialGuide.Page;
+				_ready = false;
+				Navigation.FocusNode(TextId);
+			}
+			bool ready = Pressable(tip);
+			if (ready && !_ready) Tts.Speak(ButtonName(tip));
+			_ready = ready;
 		}
 
 		private static string ButtonName(TutorialTooltip tip) {
