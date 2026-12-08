@@ -97,7 +97,7 @@
 	"scanner.settlement.glades.dangerous": "@GameUI_Stats_DangGladesDiscovered Dangerous Glades",
 	"scanner.settlement.glades.forbidden": "@GameUI_Stats_ForbiddenGladesDiscovered Forbidden Glades",
 	"scanner.settlement.glades.markers": "Markers",
-	"scanner.settlement.glade.small": "Small glade",
+	"scanner.settlement.glade.small": "Small Glade",
 	"scanner.settlement.glade.dangerous": "@GameUI_DangerIcon_Tooltip_Header Dangerous Glade",
 	"scanner.settlement.glade.forbidden": "@GameUI_ForbiddenIcon_Tooltip_Header Forbidden Glade",
 	"scanner.settlement.glade.unknown": "Unknown glade",

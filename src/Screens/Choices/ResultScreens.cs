@@ -53,6 +53,27 @@ namespace ATSAccessibility.Screens.Choices {
 
 		protected override Component CloseControl(GameResultPopup popup) => null;
 
+		// The game opens the level-up popups over this one, one after the other. A player still on the
+		// verdict when one comes has heard it: coming back, focus moves on to the level, and the
+		// verdict is not read again after each.
+		private bool _heardVerdict;
+
+		public override void OnUnfocus() {
+			base.OnUnfocus();
+			_heardVerdict = View != null && PopupScreens.Top is MetaLevelUpPopup
+				&& TextId(View.descText).Equals((UI.Navigation.Active as UI.GraphNavigator)?.FocusedNodeId);
+		}
+
+		public override void OnUpdate() {
+			base.OnUpdate();
+			if (!_heardVerdict || View == null) return;
+			_heardVerdict = false;
+			UI.Navigation.FocusNode(TextId(View.progressionPanel.levelText));
+		}
+
+		// The identity GraphBuilderControls.Text gives a text's line.
+		private static UI.Graph.ControlId TextId(TMPro.TMP_Text text) => UI.Graph.ControlId.Referenced(text, "text:" + text.GetInstanceID());
+
 		protected override void Build(GraphBuilder b, GameResultPopup popup) {
 			b.BeginStop("result");
 			Slots(b, popup).Read(popup.progressionPanel.transform);

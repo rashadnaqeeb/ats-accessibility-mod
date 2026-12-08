@@ -57,10 +57,6 @@
     "other": "{count} cisti di Piagamarcia"
   },
   "map.tile.villagers": "{count} {race}",
-  "map.glade.unknown": "radura ignota",
-  "map.glade.small": "radura piccola",
-  "map.glade.dangerous": "radura pericolosa",
-  "map.glade.forbidden": "radura proibita",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "indicatore di terreno fertile",
   "map.glade.marker.spring": "indicatore di geyser",

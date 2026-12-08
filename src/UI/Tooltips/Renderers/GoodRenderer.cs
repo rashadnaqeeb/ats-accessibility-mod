@@ -48,7 +48,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (var building in MB.StaticRecipesService.GetSourcesFor(model.Name)) named.Add(building);
 			foreach (var building in MB.StaticRecipesService.GetInstitutionsSinksFor(model.Name)) named.Add(building);
 			foreach (var race in MB.StaticRecipesService.GetRacesWithNeedFor(model.Name)) named.Add(race);
-			doc.Text(model.Description, named);
+			doc.Text(Screens.Guidance.OperatingTexts.Good(model), named);
 			if (model.category != null)
 				doc.Fact(Loc.T("tooltips.category"), model.category.displayName.Text);
 

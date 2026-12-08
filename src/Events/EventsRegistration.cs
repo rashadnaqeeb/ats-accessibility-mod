@@ -27,7 +27,37 @@ namespace ATSAccessibility.Events {
 		}
 
 		private static Input.InputAction Review(string key, string labelKey, Action handler)
-			=> InputManager.Register(key, labelKey, InputCategory.Global, () => { if (FocusMode.Active) handler(); });
+			=> InputManager.Register(key, labelKey, InputCategory.Global, () => {
+				_reviewFrame = Time.frameCount;
+				if (FocusMode.Active) handler();
+			});
+
+		// The frame a review key last ran.
+		private static int _reviewFrame = -1;
+
+		// Any other key of the player's, the mod's or the game's, ends their stepping through the
+		// history. A modifier alone does not: it is part of the next step, or silences the speech.
+		// After the keys have run, so the jump to an event still goes to the line stepped to.
+		private static void EndStepping() {
+			var history = GameEvents.History;
+			if (history == null || !history.Stepping || _reviewFrame == Time.frameCount || Keyboard.current == null) return;
+			foreach (var key in Keyboard.current.allKeys)
+				if (key != null && key.wasPressedThisFrame && !IsModifier(key.keyCode)) {
+					history.EndStepping();
+					return;
+				}
+		}
+
+		private static bool IsModifier(Key key) {
+			switch (key) {
+				case Key.LeftShift: case Key.RightShift: case Key.LeftCtrl: case Key.RightCtrl:
+				case Key.LeftAlt: case Key.RightAlt: case Key.LeftMeta: case Key.RightMeta:
+				case Key.CapsLock: case Key.Insert: // the screen readers' own modifiers
+					return true;
+				default:
+					return false;
+			}
+		}
 
 		/// <summary>Every event and its switch. Before the saved settings load.</summary>
 		public static void RegisterSettings() {
@@ -43,7 +73,10 @@ namespace ATSAccessibility.Events {
 			BufferManager.Instance.EnableBuffer(EventHistoryBuffer.BufferKey, true);
 		}
 
-		public static void Tick() => GameEvents.Tick();
+		public static void Tick() {
+			EndStepping();
+			GameEvents.Tick();
+		}
 
 		public static void Dispose() {
 			GameEvents.Dispose();

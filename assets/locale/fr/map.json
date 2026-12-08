@@ -57,10 +57,6 @@
     "other": "{count} kystes de calamitite"
   },
   "map.tile.villagers": "{count} {race}",
-  "map.glade.unknown": "clairière inconnue",
-  "map.glade.small": "petite clairière",
-  "map.glade.dangerous": "clairière dangereuse",
-  "map.glade.forbidden": "clairière interdite",
   "map.glade.with_contents": "{glade} : {contents}",
   "map.glade.marker.grass": "repère de sol fertile",
   "map.glade.marker.spring": "repère de geyser",

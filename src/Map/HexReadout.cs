@@ -132,6 +132,19 @@ namespace ATSAccessibility.Map {
 			return text;
 		}
 
+		/// <summary>Why the game will not let the player settle on a hex with no event on it: the
+		/// conditions of <c>WorldMapService.CanBePicked</c>, in the order a player can tell them.</summary>
+		public static string WhyNotSettle(HexInfo hex) {
+			var map = WorldMB.WorldMapService;
+			if (!hex.Revealed) return Describe(hex);
+			if (map.IsCity(hex.Position)) return Loc.T("map.hex.refused.city");
+			if (hex.HasModifier) return Loc.T("map.hex.refused.modifier");
+			if (!map.HasAnyPathTo(hex.Field)) return Loc.T("map.hex.out_of_reach");
+			// The last ring before the fog can be read but not settled.
+			if (!map.IsRevealed(hex.Position)) return Loc.T("map.hex.unexplored");
+			return RefusalText(hex);
+		}
+
 		/// <summary>Why the game will not let the player embark on a hex that is in reach
 		/// (the conditions of <c>WorldMapService.IsRightTimeToPlay</c>).</summary>
 		public static string RefusalText(HexInfo hex) {

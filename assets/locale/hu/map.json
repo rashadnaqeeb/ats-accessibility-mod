@@ -55,10 +55,6 @@
     "other": "{count} üszögkórfekély"
   },
   "map.tile.villagers": "{race} {count}",
-  "map.glade.unknown": "ismeretlen tisztás",
-  "map.glade.small": "kis tisztás",
-  "map.glade.dangerous": "veszélyes tisztás",
-  "map.glade.forbidden": "tiltott tisztás",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "termőföldjelző",
   "map.glade.marker.spring": "gejzírjelző",

@@ -79,6 +79,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (limit != null)
 				head.WithValue(() => !GraphBuilderControls.Shown(limit) || limit.Limit <= 0 ? null
 					: Loc.T(limit.IsLimitLocal ? "buildings.recipe.limited" : "buildings.recipe.limited_shared", new { limit = limit.Limit }), live: false);
+			var ingredients = (slot as WorkshopRecipeSlot)?.ingredientsSlots ?? (slot as BlightPostRecipeSlot)?.ingredientsSlots;
+			if (ingredients != null) head.WithValue(() => Missing(ingredients), live: false);
 			if (slot is MineRecipeSlot mine)
 				head.WithValue(() => BuildingNodes.Fact(Loc.T("buildings.recipe.charges"), mine.progressText.text), live: false);
 			b.BeginGroup(BuildingNodes.Id(slot.recipeState, "recipe"), head);
@@ -163,9 +165,33 @@ namespace ATSAccessibility.Screens.Buildings {
 				Action details = Details.Of(() => ingredient.GetGood());
 				var node = ingredient.button.enabled ? ControlNodes.Button(ingredient.button, label) : GraphNodes.Text(label);
 				// Keyed by the recipe's own ingredient list, so it moves with the recipe.
-				b.AddItem(BuildingNodes.Id(ingredient.state, "ingredient"), node.WithValue(lacking).WithDetails(details));
+				b.AddItem(BuildingNodes.Id(ingredient.state, "ingredient"), node.WithValue(lacking)
+					.WithValue(() => Choices(ingredient), live: false).WithDetails(details));
 			}
 		}
+
+		/// <summary>What keeps a recipe from running, for its own line: the goods of every ingredient
+		/// the game marks as short ("not enough Dye"), or that an ingredient has every good switched
+		/// off. Null when nothing is missing.</summary>
+		internal static string Missing(IEnumerable<IngredientSlot> slots) {
+			var goods = new List<string>();
+			bool off = false;
+			foreach (var slot in slots) {
+				if (!GraphBuilderControls.Shown(slot) || slot.state == null || !Lacking(slot.highlight)) continue;
+				int before = goods.Count;
+				foreach (var option in slot.state)
+					if (option.allowed) goods.Add(Spoken.GoodName(option.good));
+				off |= goods.Count == before;
+			}
+			return Spoken.Join(new[] {
+				goods.Count == 0 ? null : Loc.T("buildings.recipe.lacking", new { goods = string.Join(", ", goods) }),
+				off ? Loc.T("buildings.recipe.ingredient", new { goods = Loc.T("buildings.recipe.ingredient.none") }) : null,
+			});
+		}
+
+		/// <summary>"3 to choose from", for an ingredient with alternatives.</summary>
+		internal static string Choices(IngredientSlot slot)
+			=> slot.state != null && slot.state.Length > 1 ? Loc.T("buildingscivic.goods.choices", new { count = slot.state.Length }) : null;
 
 		/// <summary>Whether the game marks a slot's good as short.</summary>
 		internal static bool Lacking(GoodsSetSlotHighlight highlight)

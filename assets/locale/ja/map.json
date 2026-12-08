@@ -56,10 +56,6 @@
     "other": "ブライトロットの嚢胞 {count}個"
   },
   "map.tile.villagers": "{race} {count}人",
-  "map.glade.unknown": "未知の空き地",
-  "map.glade.small": "小さな空き地",
-  "map.glade.dangerous": "危険な空き地",
-  "map.glade.forbidden": "禁断の空き地",
   "map.glade.with_contents": "{glade}：{contents}",
   "map.glade.marker.grass": "肥沃な土壌の目印",
   "map.glade.marker.spring": "噴出孔の目印",

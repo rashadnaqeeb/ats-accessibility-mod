@@ -66,7 +66,10 @@ namespace ATSAccessibility.Screens.Buildings {
 			// Some buildings carry their own name as the label too.
 			if (panel.label != null && panel.label.text != panel.nameText.text) b.Text(panel.label);
 			b.Text(panel.descText);
-			b.Text(panel.specializationText).WithDetails(Details.OfControl(panel.specializationTextTrigger));
+			// The game writes the specializations as icons only: the line names them.
+			if (GraphBuilderControls.Shown(panel.specializationText))
+				b.Line(panel.specializationText, "specializations", Specializations)
+					.WithDetails(Details.OfControl(panel.specializationTextTrigger));
 
 			var sleep = panel.sleepButton;
 			if (sleep != null)
@@ -78,6 +81,17 @@ namespace ATSAccessibility.Screens.Buildings {
 				b.Button(move.button).WithDetails(Details.OfControl(move.trigger));
 			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous"));
 			b.Button(panel.nextButton, () => Loc.T("buildings.status.next"));
+		}
+
+		// "Specialization bonus: Farming", for the tags the panel shows as icons now. Null for none.
+		private static string Specializations() {
+			var building = BuildingPanel.currentBuilding;
+			if (building == null || building.BuildingModel.tags == null) return null;
+			var names = new List<string>();
+			foreach (var tag in building.BuildingModel.tags)
+				if (tag != null && tag.ShouldBeShown() && building.IsTagActive(tag)) names.Add(tag.displayName.Text);
+			string list = Spoken.Join(names);
+			return list == null ? null : GameData.Text("GameUI_BuildingPanel_SpecializationHeader") + " " + list;
 		}
 
 		/// <summary>"Cookhouse inactive": what came of switching a building on or off.</summary>

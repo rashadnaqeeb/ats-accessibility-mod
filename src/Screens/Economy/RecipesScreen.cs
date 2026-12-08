@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using ATSAccessibility.Screens.Buildings;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -226,6 +227,7 @@ namespace ATSAccessibility.Screens.Economy {
 			string key = prefix + slot.workshop.Base.Id + ":" + state.model;
 			var head = ControlNodes.Toggle(view.toggleButton, () => state.active, () => slot.buildingNameText.text);
 			Describe(head, owner, recipe, slot.workshop.Base);
+			head.WithValue(() => RecipeSections.Missing(view.ingredientsSlots), live: false);
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.goodSlot.good, view.timeText);
 			if (GraphBuilderControls.Shown(view.limitPanel)) {
@@ -301,6 +303,7 @@ namespace ATSAccessibility.Screens.Economy {
 			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
 			b.AddItem(ControlId.Structural(key), node
 				.WithValue(() => Lacking(slot.highlight) ? Loc.T("economy.recipes.lacking") : null)
+				.WithValue(() => RecipeSections.Choices(slot), live: false)
 				.WithDetails(Details.Of(() => slot.GetGood())));
 		}
 

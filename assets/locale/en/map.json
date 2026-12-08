@@ -64,10 +64,6 @@
 	},
 	"map.tile.villagers": "{count} {race}",
 
-	"map.glade.unknown": "glade-unknown",
-	"map.glade.small": "glade-small",
-	"map.glade.dangerous": "glade-dangerous",
-	"map.glade.forbidden": "glade-forbidden",
 	"map.glade.with_contents": "{glade}: {contents}",
 	"map.glade.marker.grass": "fertile soil marker",
 	"map.glade.marker.spring": "geyser marker",
@@ -122,5 +118,8 @@
 	"map.hex.refused": "Unavailable",
 	"map.hex.refused.final_played": "Seal already attempted",
 	"map.hex.refused.fragments": "Need {need} seal fragments, have {have}",
-	"map.hex.refused.storm": "Blightstorm approaching"
+	"map.hex.refused.storm": "Blightstorm approaching",
+	"_map.hex.refused.city": "Why one cannot settle on a world map hex: there is a town of the player's already; the hex itself holds a modifier (one settles beside it).",
+	"map.hex.refused.city": "Already settled",
+	"map.hex.refused.modifier": "Cannot settle on a modifier"
 }

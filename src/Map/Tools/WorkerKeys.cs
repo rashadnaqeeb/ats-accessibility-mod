@@ -18,7 +18,7 @@ namespace ATSAccessibility.Map.Tools {
 	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one.
 	/// The brackets act only on a building that takes workers. Priorities are
 	/// <see cref="MapPriority"/>'s keys.
-	/// - Period and Comma: jump to the next and previous building with worker slots.
+	/// - Period and Comma: jump to the next and previous building that takes workers now.
 	/// - Shift+Period and Shift+Comma: which kind of building Period and Comma visit.
 	///
 	/// Adding and removing make the calls the game's own worker slot makes
@@ -384,12 +384,12 @@ namespace ATSAccessibility.Map.Tools {
 			}
 		}
 
-		// The finished buildings with worker slots in the current filter, by name, then place.
+		// The finished buildings that take workers now, in the current filter, by name, then place.
 		private static List<ProductionBuilding> Workplaces() {
 			var list = new List<ProductionBuilding>();
 			foreach (var building in GameMB.BuildingsService.ProductionBuildings) {
 				if (building == null || building.Destroyed || !building.IsFinished()) continue;
-				if (building.Workplaces.Length == 0) continue;
+				if (building.Workplaces.Length == 0 || !WorkersWanted(building)) continue;
 				if (_category != Category.All && CategoryOf(building) != _category) continue;
 				if (string.IsNullOrEmpty(building.DisplayName)) continue;
 				list.Add(building);

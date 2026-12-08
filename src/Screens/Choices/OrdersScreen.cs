@@ -1,3 +1,4 @@
+using System.Linq;
 using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
@@ -21,7 +22,8 @@ namespace ATSAccessibility.Screens.Choices {
 	///
 	/// The first Tab stop is the row of buttons the game puts on top of this popup and of its
 	/// siblings (trading post, trade routes, recipes, consumption, trends, payments): each opens
-	/// that window in place of this one. Focus starts in the orders.
+	/// that window in place of this one. Focus starts on the first running order, or with none running
+	/// on the first order.
 	/// </summary>
 	public sealed class OrdersScreen: PopupScreen<OrdersPopup> {
 		// The game's own words for the two states it shows without a text the slot holds.
@@ -32,14 +34,17 @@ namespace ATSAccessibility.Screens.Choices {
 
 		public override bool IsPlayerWindow => true;
 
-		public override object InitialFocusStop => "orders";
-
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
 			b.Windows<SimpleOrdersPopupButton>(popup);
 
 			b.BeginStop("orders");
-			foreach (var slot in popup.slots)
-				if (GraphBuilderControls.Shown(slot)) Order(b, slot);
+			OrderSlot start = null;
+			foreach (var slot in popup.slots) {
+				if (!GraphBuilderControls.Shown(slot)) continue;
+				if (start == null || (!GraphBuilderControls.Shown(start.active) && GraphBuilderControls.Shown(slot.active))) start = slot;
+				Order(b, slot);
+			}
+			if (start != null) b.SetStart(ControlNodes.Id(start));
 
 			b.BeginStop("buttons");
 			b.Close(popup.hideButton);
@@ -53,8 +58,12 @@ namespace ATSAccessibility.Screens.Choices {
 
 			if (GraphBuilderControls.Shown(slot.active)) {
 				var active = slot.active;
+				// No "disabled" while it cannot be delivered yet: the objectives say what is left, and
+				// "ready to deliver" when it can.
+				var deliver = ControlNodes.Button(active.completeButton, () => active.nameText.text);
+				deliver.Announcements = deliver.Announcements.Where(part => part.Kind != AnnouncementKinds.Enabled).ToList();
 				b.StartRow();
-				b.AddItem(id, ControlNodes.Button(active.completeButton, () => active.nameText.text)
+				b.AddItem(id, deliver
 					// Not live: the line carries what is in storage, which changes all the time.
 					.WithValue(() => ChoiceParts.Objectives(active.objectives), live: false)
 					// The game writes a timed order's time left on its Deliver button. Not live: it ticks.

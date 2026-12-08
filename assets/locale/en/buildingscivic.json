@@ -31,6 +31,8 @@
 	"_buildingscivic.relic.while_working": "An effect that holds only while villagers work on the event.",
 	"buildingscivic.relic.while_working": "While working: {effect}",
 	"_buildingscivic.relic.accept": "The name of an event's only reward set, which the player must tick before starting.",
+	"_buildingscivic.relic.not_selected": "After each way to solve a glade event, or each set of rewards, while none has been chosen yet.",
+	"buildingscivic.relic.not_selected": "not selected",
 	"buildingscivic.relic.accept": "Accept rewards",
 	"_buildingscivic.relic.active": "Spoken after a while-working effect that is in force now.",
 	"buildingscivic.relic.active": "active",

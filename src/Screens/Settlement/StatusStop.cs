@@ -271,7 +271,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				b.PushContext(Loc.T("settlement.status.alerts"), Loc.T("common.role.list"));
 				open = true;
 			}
-			var node = ControlNodes.Button(slot.button, () => slot.contentText.text).WithDetails(Details.OfText(() => slot.GetDescription()));
+			var node = ControlNodes.Button(slot.button, () => slot.contentText.text).WithDetails(Details.OfText(() => shown is Eremite.Services.Monitors.MonitorAlert alert ? Guidance.OperatingTexts.Alert(alert) : slot.GetDescription()));
 			// The game ignores the right click on an alert that has to stay: say so.
 			Action dismiss = node.OnSecondary;
 			if (dismiss != null)

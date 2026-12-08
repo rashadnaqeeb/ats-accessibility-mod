@@ -59,10 +59,6 @@
     "other": "{count} hnilobných cyst"
   },
   "map.tile.villagers": "{race} {count}",
-  "map.glade.unknown": "neznámý háj",
-  "map.glade.small": "malý háj",
-  "map.glade.dangerous": "nebezpečný háj",
-  "map.glade.forbidden": "zapovězený háj",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "značka úrodné půdy",
   "map.glade.marker.spring": "značka gejzíru",

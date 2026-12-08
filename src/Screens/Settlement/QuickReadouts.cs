@@ -8,6 +8,7 @@ using ATSAccessibility.UI.Tooltips;
 using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
+using Eremite.Model.Orders;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Orders;
 using UnityEngine;
@@ -132,15 +133,36 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// The orders the HUD tracks, in its own words: each order's name line (with the time left
 		// when it can fail) and the lines of its objectives. The ancient seal's orders are listed
-		// by the HUD the same way.
+		// by the HUD the same way. The HUD leaves out an order until the Orders window has been
+		// opened once since it came, whatever its tracking says: those are added from the game's
+		// order list, and with nothing tracked at all every running order is said.
 		private static IEnumerable<string> Orders() {
 			var lines = new List<string>();
 			var seal = HudViews.Get<SealsOrdersHUD>();
 			if (seal != null && GraphBuilderControls.Shown(seal)) Tracked(seal.slots, lines);
 			var orders = HudViews.Get<OrdersHUD>();
 			if (orders != null && GraphBuilderControls.Shown(orders)) Tracked(orders.slots, lines);
+			if (!GameMB.OrdersService.AreOrdersLocked()) Running(lines);
 			if (lines.Count == 0) lines.Add(Loc.T("settlement.readout.orders.none"));
 			return lines;
+		}
+
+		private static void Running(List<string> lines) {
+			bool noneTracked = lines.Count == 0;
+			foreach (OrderState order in GameMB.OrdersService.Orders) {
+				if (!order.started || !order.picked || order.completed) continue;
+				if (!noneTracked && (order.seen || !order.tracked)) continue;
+				OrderModel model = MB.Settings.GetOrder(order.model);
+				OrderLogic[] logics = model.GetLogics(order);
+				var objectives = new List<string>();
+				for (int i = 0; i < logics.Length; i++)
+					objectives.Add(OrderObjectiveRenderer.Qualified(logics[i].GetObjectiveText(order.objectives[i]), logics[i], order.objectives[i]));
+				// The name as the HUD writes it (OrderHUDSlot.GetNameText).
+				string name = model.canBeFailed
+					? model.displayName.Text + " (" + MB.RichTextService.GetMinSecTimer(order.timeLeft) + ")"
+					: model.displayName.Text;
+				lines.Add(Loc.T("settlement.readout.orders.text", new { order = name, objectives = Spoken.Join(objectives) }));
+			}
 		}
 
 		private static void Tracked(List<OrderHUDSlot> slots, List<string> lines) {

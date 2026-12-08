@@ -7,28 +7,29 @@ namespace ATSAccessibility.Events {
 	/// The history of spoken events, as a review buffer: one line per event, oldest first, each
 	/// with the place it happened at when it has one. It keeps the last <see cref="Capacity"/>.
 	///
-	/// The cursor follows the newest line until the player steps back. After new events, the first
-	/// step back reads the newest of them, the next one the event before it. A player reading older
-	/// lines is not moved when new ones arrive; stepping forward to the end follows again.
+	/// The player always starts at the newest line: the first step, either way, reads it, the next
+	/// step back the event before it. While they keep stepping the cursor stays on their line,
+	/// whatever arrives. Any other key of theirs ends that (<see cref="EndStepping"/>).
 	/// </summary>
 	internal sealed class EventHistoryBuffer: Buffer {
 		public const string BufferKey = "events";
 		public const int Capacity = 200;
 
 		private readonly List<EventPlace?> _places = new List<EventPlace?>();
-		// The cursor is on the newest line and has not read it yet.
-		private bool _unread;
-		private bool _following = true;
+
+		/// <summary>The player is stepping through the lines now. Otherwise the cursor is on the
+		/// newest line, which the first step reads.</summary>
+		public bool Stepping { get; private set; }
 
 		public EventHistoryBuffer() : base(BufferKey, "events.history") {
 			FollowLatest = true;
 		}
 
-		/// <summary>Where a jump goes. Before the player has read anything of the newest events,
-		/// the newest line that has a place; on a line the player chose, that line's place.</summary>
+		/// <summary>Where a jump goes. While the player is stepping, the place of their line;
+		/// otherwise the newest line that has a place.</summary>
 		public EventPlace? JumpPlace {
 			get {
-				if (!_unread) return CurrentPlace;
+				if (Stepping) return CurrentPlace;
 				for (int i = _places.Count - 1; i >= 0; i--)
 					if (_places[i] != null) return _places[i];
 				return null;
@@ -46,45 +47,37 @@ namespace ATSAccessibility.Events {
 				RemoveFirst();
 				_places.RemoveAt(0);
 			}
-			if (_following) {
-				MoveToPosition(Count - 1);
-				_unread = true;
-			}
+			if (!Stepping) base.MoveToPosition(Count - 1);
+		}
+
+		/// <summary>The player pressed some other key: the next step starts from the newest line.</summary>
+		public void EndStepping() {
+			Stepping = false;
+			base.MoveToPosition(Count - 1);
 		}
 
 		public void Reset() {
 			Clear();
 			_places.Clear();
-			_unread = false;
-			_following = true;
+			Stepping = false;
 		}
 
-		// Switching to this buffer lands on the newest line and reads it: from there the cursor
-		// follows again, and that line counts as read.
+		// Switching to this buffer lands on the newest line and reads it, so that is a step.
 		public override bool MoveToPosition(int position) {
 			bool moved = base.MoveToPosition(position);
-			if (moved) {
-				_unread = false;
-				_following = Position >= Count - 1;
-			}
+			if (moved) Stepping = true;
 			return moved;
 		}
 
-		public override bool MoveToPrevious() {
-			if (_unread) {
-				_unread = false; // the cursor is already on the newest line: read that one
-				return true;
-			}
-			bool moved = base.MoveToPrevious();
-			_following = Position >= Count - 1;
-			return moved;
-		}
+		public override bool MoveToPrevious() => Begin() || base.MoveToPrevious();
 
-		public override bool MoveToNext() {
-			_unread = false;
-			bool moved = base.MoveToNext();
-			_following = Position >= Count - 1;
-			return moved;
+		public override bool MoveToNext() => Begin() || base.MoveToNext();
+
+		// The first step: the cursor is already on the newest line, which is read.
+		private bool Begin() {
+			if (Stepping || IsEmpty) return false;
+			Stepping = true;
+			return true;
 		}
 	}
 }

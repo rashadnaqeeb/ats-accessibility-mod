@@ -55,10 +55,6 @@
     "other": "ไบลต์รอตซีสต์ {count} ก้อน"
   },
   "map.tile.villagers": "{race} {count} คน",
-  "map.glade.unknown": "ลานป่าที่ไม่รู้จัก",
-  "map.glade.small": "ลานป่าเล็ก",
-  "map.glade.dangerous": "ลานป่าอันตราย",
-  "map.glade.forbidden": "ลานป่าต้องห้าม",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "จุดดินอุดมสมบูรณ์",
   "map.glade.marker.spring": "จุดน้ำพุร้อน",

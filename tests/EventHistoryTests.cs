@@ -23,35 +23,39 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
-		public void New_events_after_reading_the_newest_are_read_first_again() {
+		public void After_another_key_the_first_step_either_way_reads_the_newest_event() {
 			_history.Append("one", null);
-			_history.MoveToPrevious();
-			Assert.Equal("one", _history.CurrentItem);
 			_history.Append("two", null);
+			_history.MoveToPrevious();
+			_history.MoveToPrevious();
 			_history.Append("three", null);
+			_history.EndStepping();
+			_history.MoveToNext();
+			Assert.Equal("three", _history.CurrentItem);
+			_history.EndStepping();
+			_history.Append("four", null);
+			_history.MoveToPrevious();
+			Assert.Equal("four", _history.CurrentItem);
 			_history.MoveToPrevious();
 			Assert.Equal("three", _history.CurrentItem);
-			_history.MoveToPrevious();
-			Assert.Equal("two", _history.CurrentItem);
 		}
 
 		[Fact]
-		public void A_player_reading_older_lines_is_not_moved_by_new_events() {
-			_history.Append("one", null);
-			_history.Append("two", null);
-			_history.Append("three", null);
+		public void While_stepping_new_events_do_not_move_the_player() {
+			_history.Append("one", new EventPlace(1, 1));
+			_history.Append("two", new EventPlace(2, 2));
 			_history.MoveToPrevious();
-			_history.MoveToPrevious();
-			_history.Append("four", null);
+			_history.Append("three", new EventPlace(3, 3));
 			Assert.Equal("two", _history.CurrentItem);
+			Assert.Equal(new EventPlace(2, 2), _history.JumpPlace);
+			_history.MoveToPrevious();
+			Assert.Equal("one", _history.CurrentItem);
+			_history.MoveToNext();
 			_history.MoveToNext();
 			Assert.Equal("three", _history.CurrentItem);
-			_history.MoveToNext();
-			Assert.Equal("four", _history.CurrentItem);
-			// At the end again: the cursor follows.
-			_history.Append("five", null);
 			_history.MoveToPrevious();
-			Assert.Equal("five", _history.CurrentItem);
+			_history.EndStepping();
+			Assert.Equal(new EventPlace(3, 3), _history.JumpPlace);
 		}
 
 		[Fact]
@@ -110,7 +114,7 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
-		public void Switching_to_the_history_reads_the_newest_line_and_the_cursor_follows_from_there() {
+		public void Switching_to_the_history_reads_the_newest_line_and_stepping_goes_on_from_there() {
 			var buffers = BufferManager.Instance;
 			buffers.Reset();
 			Tts.Spoken.Clear();
@@ -120,14 +124,15 @@ namespace ATSAccessibility.Tests {
 				_history.Append("one", null);
 				_history.Append("two", null);
 				BufferControls.PrevItem();
-				BufferControls.PrevItem(); // reading "one": no longer following
+				BufferControls.PrevItem(); // reading "one"
 				_history.Append("three", null);
 				BufferControls.NextBuffer(); // the only buffer: lands on its newest line
 				_history.Append("four", null);
-				BufferControls.PrevItem(); // following again: the newest
-				BufferControls.PrevItem();
+				BufferControls.PrevItem(); // from "three", the line read
+				BufferControls.NextItem();
+				BufferControls.NextItem();
 				Assert.Equal(new[] {
-					"! two", "! one", "! common.buffers.current(events.history three)", "! four", "! three",
+					"! two", "! one", "! common.buffers.current(events.history three)", "! two", "! three", "! four",
 				}, Tts.Spoken);
 			} finally {
 				buffers.Reset();
@@ -155,7 +160,7 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
-		public void Reset_empties_it_and_follows_again() {
+		public void Reset_empties_it_and_starts_over() {
 			_history.Append("one", new EventPlace(1, 1));
 			_history.MoveToPrevious();
 			_history.Reset();

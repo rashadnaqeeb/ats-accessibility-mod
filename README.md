@@ -137,6 +137,7 @@ Shortcuts from the map:
 - Shift+S: Status.
 - Shift+M: forest mysteries and effects.
 - Shift+V or Shift+W: Species.
+- Shift+G: Goods.
 - Shift+O: the orders window.
 - Shift+T: the trends window.
 
@@ -174,7 +175,7 @@ Roads and farm fields are laid between two points. Space marks the start, Space 
 - Right bracket and Left bracket: choose a species, and hear how many are free.
 - Shift+Right bracket: add a worker of that species.
 - Shift+Left bracket: remove a worker.
-- Period and Comma: go to the next and previous building with worker slots.
+- Period and Comma: go to the next and previous building that takes workers.
 - Shift+Period and Shift+Comma: choose which buildings those keys visit: all, gathering, production, service or events.
 
 ### Priority
@@ -206,6 +207,8 @@ While choosing:
 A woodcutters' camp also has a part called Trees to cut. There you choose whether it avoids glades or cuts only marked trees.
 
 ### Bookmarks
+
+Bookmarks are saved with the settlement. Starting a new settlement clears them.
 
 - Shift+B: set the quick bookmark.
 - B: go to it.
@@ -372,7 +375,7 @@ The mod says what happens in the game: seasons, orders, traders, villagers lost,
 
 Opening a glade tells you what is in it.
 
-- Alt+Up and Alt+Down: step through past events, from anywhere.
+- Alt+Up and Alt+Down: step through past events, from anywhere. Stepping starts at the newest one.
 - Alt+Home: move the map cursor to where the event happened. Backspace returns.
 
 Each event has its own switch in the mod menu, under Settings, Game events. The game's own alerts are chosen in the game's Options, under Alerts.

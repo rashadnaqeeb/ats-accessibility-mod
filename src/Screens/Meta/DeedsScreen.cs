@@ -57,7 +57,9 @@ namespace ATSAccessibility.Screens.Meta {
 				.WithValue(() => slot.descText.gameObject.activeSelf ? slot.descText.text : null)
 				.WithValue(() => slot.achivMarker.activeSelf ? Loc.T("meta.deeds.achievement") : null)
 				.WithDetails(Details.Of(() => slot.model)));
-			b.Toggle(slot.trackToggle, () => Loc.T("meta.deeds.track"));
+			// With the deed's name: Up and Down in this column go from switch to switch. Not searched,
+			// or every deed would be found twice.
+			b.Toggle(slot.trackToggle, () => Spoken.Join(slot.nameText.text, Loc.T("meta.deeds.track"))).ExcludeFromSearch = true;
 			foreach (var reward in slot.rewardsSlots.Where(GraphBuilderControls.Shown)) {
 				var simple = reward.slot;
 				string Name() => MetaParts.Reward(simple.model);

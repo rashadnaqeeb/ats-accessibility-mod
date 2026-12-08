@@ -100,14 +100,14 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 - `BeginPlacement` blurs the HUD, so the map has the keyboard. It returns false and says nothing when the building is locked or at its limit: the caller speaks the refusal (the game's reason is `model.GetConstructionBlockDesc()`).
 - While such a mode is active the tile cursor is the game's pointer (`GamePointer`, a Harmony patch): `GameInputService.Pointer*Position` is the cursor's tile, and the game's own map hover and click-to-open are off.
 - A screen over a panel that the game leaves open during its construction or moving mode must stand aside (`IsShown` false) while that mode is on, as `BuildingScreen` does. Otherwise the map never gets the keyboard and the building cannot be put down.
-- Coming back to the map into a mode that started while the map was covered (the game entered its moving mode from a panel), the map does not say "Map": the mode's own line has just said where the player is. Coming back into a mode that was already on, it does.
+- Coming back to the map from a screen that covered it (help, search, a panel) does not say "Map" while a mode is active: the player is still in the mode.
 
 ## What the map tools registered
 
 - Mode keys, shared by all modes: Space `settlement.mode.place`, Enter `settlement.mode.finish`, Tab `settlement.mode.toggle`, C `settlement.mode.all`. Reuse them in a new mode; do not register a second key on those chords.
 - Map keys: M, R, Shift+R, F, C (copy the building), Ctrl+P (pause it), P and Shift+P (rain engines), Alt+D (blight), X, E, D, W, B (plain, Shift, Alt), Ctrl / Shift / Alt with 0 to 9 (numbered bookmarks), Comma and Period (plain, Shift), Shift+Space.
 - Worker keys and priority keys never share a key. Left and Right bracket (plain, Shift) are the worker keys only: the species, and with Shift add or remove a worker; anywhere without worker slots they say why and do nothing. Minus and Equals, and the numpad's minus and plus, are the priority keys only, on a construction site, deposit or lake: one step; Shift for every one of that kind; Ctrl to the lowest or highest; Ctrl+Shift that for every one of that kind. Elsewhere they say "No priority here".
-- Into the HUD, in `src/Screens/Settlement/HudShortcuts.cs`: Shift with S (status), M (mysteries and effects), V and W (species), O (orders window), T (trends window).
+- Into the HUD, in `src/Screens/Settlement/HudShortcuts.cs`: Shift with S (status), M (mysteries and effects), V and W (species), G (goods), O (orders window), T (trends window).
 - Readout pieces at `Order.Prefix`: `maptools.placement` (whether the building fits, under fog too) and `maptools.treemark` ("selected", "first corner"). At `Order.Glade + 50`, under fog: `maptools.highlightedRelic`.
 - Enter handlers: 100, a tree starts tree marking; 900, a tile where nothing can be opened but a villager or an automaton stands opens their panel (what a click on them does).
 - `Way.Between(from, to)`: the way between two settlement tiles in the scanner's words, honouring the long directions setting. `Way.Side("s")`: "south".

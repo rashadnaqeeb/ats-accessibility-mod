@@ -57,10 +57,6 @@
     "other": "{count} quistes putrefactos"
   },
   "map.tile.villagers": "{count} {race}",
-  "map.glade.unknown": "claro desconocido",
-  "map.glade.small": "claro pequeño",
-  "map.glade.dangerous": "claro peligroso",
-  "map.glade.forbidden": "claro prohibido",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "indicador de suelo fértil",
   "map.glade.marker.spring": "indicador de géiser",

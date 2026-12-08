@@ -125,6 +125,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(label.text))) return label.text;
 				return lone ?? Loc.T("common.pick.option", new { number = index + 1 });
 			});
+			// While none is chosen, each says so: the event cannot start before one is.
+			node.WithValue(() => relic.state.decisionIndex < 0 ? Loc.T("buildingscivic.relic.not_selected") : null, live: false);
 			node.OnDetails = () => {
 				if (tag != null && tag.enabled) Details.OpenControl(tag);
 				else Details.Open(relic);
@@ -303,7 +305,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				return text != null ? text.text : null;
 			};
 			Func<string> name = () => solved() ? Loc.T("buildingscivic.relic.finished")
-				: starts() ? panel.startButtonText.text
+				: starts() ? StartName(panel)
 				: cancels() ? cancelName()
 				: Loc.T("buildingscivic.relic.started");
 			string result = null;
@@ -326,6 +328,16 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				else Details.Open(relic);
 			};
 			b.AddItem(BuildingNodes.Id(panel, "action"), node.WithLiveName());
+		}
+
+		// The start button's own text. While goods are missing for an event that asks for them up
+		// front it is the bare "No materials", so the line says what cannot be started.
+		private static string StartName(RelicPanel panel) {
+			// Told by the text itself: the game writes it a moment after the goods change.
+			if (panel.startButtonText.text != GameData.Text("GameUI_NoGoodsIconTooltip_Relic_Header")) return panel.startButtonText.text;
+			var model = panel.current.model;
+			return BuildingNodes.Fact(model.overridePanelButton ? model.panelButtonText.Text : GameData.Text("GameUI_RelicPanel_ButtonText_Default"),
+				panel.startButtonText.text);
 		}
 
 		// Whether a started event has nothing left to wait for: the game resolves it on its next

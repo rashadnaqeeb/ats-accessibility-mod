@@ -107,13 +107,13 @@ namespace ATSAccessibility.Map.Tools {
 
 		private void Select() {
 			var cursor = SettlementMap.Cursor.Position;
-			if (_selected.Remove(cursor)) {
-				_corner = null;
-				MapToolsRegistration.Say(Loc.T("maptools.trees.deselected"));
-				return;
-			}
+			// The second corner may be any tile, a selected tree too.
 			if (_rectangle && _corner != null) {
 				SelectRectangle(_corner.Value, cursor);
+				return;
+			}
+			if (_selected.Remove(cursor)) {
+				MapToolsRegistration.Say(Loc.T("maptools.trees.deselected"));
 				return;
 			}
 			var tree = TreeMarking.TreeAt(cursor);
