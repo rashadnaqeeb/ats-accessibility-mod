@@ -81,7 +81,7 @@
   "074b06362fac969c": "Direction to numbered bookmark",
   "0757be2f06bdbf09": "impassable",
   "075c4271224a1f6e": "trader accepts",
-  "075eef08b31ffdc5": "Range: {count}",
+  "075db25907640249": "{range} {count} from {name}, {way}",
   "078d987061445426": "Acute",
   "07b568af3e93eb8e": "No free {species} workers",
   "08351dfff41ee36f": "{count} {species}",
@@ -537,7 +537,6 @@
     "one": "{count} Incense",
     "other": "{count} Incense"
   },
-  "373d82ea3981296a": "At {name}",
   "37629809b3aff6d3": "Next or previous species",
   "37c44de05e73ab31": "@MenuUI_DiscordButton DISCORD",
   "37ff1eac1b74abbd": "Previous building with workers",
@@ -1478,6 +1477,7 @@
   },
   "93534e3e8a8dccfd": "Menus",
   "93c91c851e7acc17": "Price",
+  "9407f4327cabce5f": "{range} {count} from here",
   "9409ed0d1200a01e": {
     "one": "{count} Tavern",
     "other": "{count} Taverns"

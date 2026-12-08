@@ -87,29 +87,34 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		// ---- embarking from the cursor's hex ----
 
-		/// <summary>Whether the hex can be embarked on, how far a caravan reaches, and the way to
-		/// the town it would set out from.</summary>
+		/// <summary>Whether the hex can be embarked on, or why not; how far a caravan reaches, from
+		/// which town, and the way there: "Cannot Embark: Out of reach. Embarkation Range 3 from
+		/// Haven, 2se, 1s".</summary>
 		public static string Embark(HexInfo hex) {
 			if (hex == null) return null;
 			var map = WorldMB.WorldMapService;
-			string status;
-			if (!hex.Revealed) status = Loc.T("worldmap.embark.unexplored");
-			// The capital, a town, a modifier or an event: never a place to settle. Say what it is.
-			else if (!map.IsPlayable(hex.Field)) status = HexReadout.KindText(hex) ?? HexReadout.RefusalText(hex);
-			else if (map.CanBePicked(hex.Field)) status = Loc.T("worldmap.embark.can");
-			else if (!map.HasAnyPathTo(hex.Field)) status = Loc.T("worldmap.embark.out_of_reach");
-			else status = HexReadout.RefusalText(hex);
+			string status = hex.Revealed && map.IsPlayable(hex.Field) && map.CanBePicked(hex.Field)
+				? Loc.T("worldmap.embark.can")
+				: Loc.T("worldmap.fact", new { label = Loc.T("scanner.world.biomes.unavailable"), value = WhyNot(hex) });
 
 			// The game takes the latest town, or the capital, as the start, and lets a caravan go
 			// a path one field shorter than its range figure (WorldPathfindingService.InRange).
 			var town = map.FindLastTown();
-			string range = Loc.T("worldmap.embark.range", new { count = Mathf.Max(0, map.GetDistanceToStartTown(town.field) - 1) });
+			int count = Mathf.Max(0, map.GetDistanceToStartTown(town.field) - 1);
+			string range = Loc.T("worldmap.embark.range");
 			string name = map.IsCapital(town.field) ? Loc.T("worldmap.embark.capital") : MB.WorldStateService.GetDisplayNameFor(town.field);
 			string way = HexGeometry.Path(hex.Position, town.field);
-			string from = string.IsNullOrEmpty(way)
-				? Loc.T("worldmap.embark.at", new { name })
-				: Loc.T("worldmap.embark.way", new { name, way });
-			return Spoken.Join(status, range, from);
+			return status + ". " + (string.IsNullOrEmpty(way)
+				? Loc.T("worldmap.embark.from_here", new { range, count })
+				: Loc.T("worldmap.embark.from", new { range, count, name, way }));
+		}
+
+		private static string WhyNot(HexInfo hex) {
+			if (!hex.Revealed) return Loc.T("worldmap.embark.unexplored");
+			if (hex.IsCapital) return HexReadout.KindText(hex);
+			// With the storm near, no other land can be embarked on either: that is the reason to give.
+			if (!hex.Field.IsSealedBiome() && WorldMB.WorldCalendarService.IsStormAboutToCome()) return HexReadout.RefusalText(hex);
+			return hex.HasEvent ? HexReadout.KindText(hex) : HexReadout.WhyNotSettle(hex);
 		}
 	}
 }
