@@ -127,7 +127,7 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Home, "map.bind.hex.home", Cursor.GoHome).AddBinding(Key.H);
 			Keys.Register(Actions.HomeWay, "map.bind.hex.homeWay", Cursor.AnnounceHome).AddBinding(Key.H, alt: true);
 			Keys.Register(Actions.Coordinates, "map.bind.hex.coordinates", Cursor.AnnouncePosition).AddBinding(Key.K);
-			Keys.Register(Actions.ToggleCoordinates, "map.bind.hex.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
+			Keys.Register(Actions.ToggleCoordinates, "map.bind.hex.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, ctrl: true);
 			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I, shift: true);
 			Keys.Register(Actions.Info, "map.bind.hex.info", () => SayInfo(Cursor.Hex)).AddBinding(Key.I);
 			Keys.Register(Actions.Look, "common.bind.look", () => SayLook(Cursor.Hex)).AddBinding(Key.F2);

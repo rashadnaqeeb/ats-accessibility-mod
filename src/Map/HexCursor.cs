@@ -53,8 +53,7 @@ namespace ATSAccessibility.Map {
 		/// otherwise the way from here to the capital ("3se, 1n"), or "here" on the capital.</summary>
 		public void AnnouncePosition() {
 			if (!HexMap.Loaded) return;
-			if (MapSettings.Coordinates) { Speak(HexGeometry.Coordinates(Position)); return; }
-			AnnounceHome();
+			Speak(HexGeometry.Coordinates(Position));
 		}
 
 		/// <summary>The way to the Smoldering City.</summary>

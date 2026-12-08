@@ -166,7 +166,7 @@ namespace ATSAccessibility.Map {
 
 			Keys.Register(Actions.Coordinates, "map.bind.cursor.coordinates",
 				() => { if (Loaded) Speak(Cursor.CoordinatesOf(Cursor.Position)); }).AddBinding(Key.K);
-			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
+			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, ctrl: true);
 			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H);
 			Keys.Register(Actions.HomeWay, "map.bind.cursor.homeWay", () => {
 				if (Loaded) Speak(Tools.Way.Between(Cursor.Position, TileCursor.Home()));
