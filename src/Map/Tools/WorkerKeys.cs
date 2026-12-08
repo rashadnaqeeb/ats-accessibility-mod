@@ -95,7 +95,7 @@ namespace ATSAccessibility.Map.Tools {
 				return;
 			}
 			if (!shift) {
-				CycleSpecies(direction);
+				CycleSpecies(direction, building);
 				return;
 			}
 			MapToolsRegistration.Say(direction > 0 ? AddWorker(building) : RemoveWorker(building));
@@ -103,7 +103,8 @@ namespace ATSAccessibility.Map.Tools {
 
 		// ---- the summary ----
 
-		/// <summary>"3/3: 2 Beavers, 1 Harpy, Woodworking Efficiency (Beavers)", or why the building
+		/// <summary>"3/3: 2 Humans (Farming Proficiency), 1 Harpy", then the specialists who live in
+		/// the settlement and do not work here, "Farming Proficiency (Foxes)"; or why the building
 		/// takes no workers.</summary>
 		private static string SummaryOf(Building building) {
 			string refusal = Refusal(building);
@@ -117,13 +118,8 @@ namespace ATSAccessibility.Map.Tools {
 			parts.Add(workers == null
 				? Loc.T("maptools.workers.count", new { count, max })
 				: Loc.T("maptools.workers.count_with", new { count, max, workers }));
-			if (production is Hearth) {
-				// The firekeeper's effect, as the hearth's worker slot shows it on hover.
-				string effect = FirekeeperEffect(production);
-				if (!string.IsNullOrEmpty(effect)) parts.Add(effect);
-			} else {
-				parts.AddRange(Specialties(production));
-			}
+			// Every species has an effect as a firekeeper: at a hearth only the one at work is said.
+			if (!(production is Hearth)) parts.AddRange(Specialties(production));
 			parts.AddRange(LooseAutomatons(production));
 			return string.Join(", ", parts);
 		}
@@ -162,7 +158,7 @@ namespace ATSAccessibility.Map.Tools {
 				if (actor is Villager villager) tally.Add(villager.raceModel);
 				else if (actor is Automaton automaton) tally.Add(automaton.model);
 			}
-			return tally.Count == 0 ? null : string.Join(", ", tally.Phrases());
+			return tally.Count == 0 ? null : string.Join(", ", tally.Phrases(building));
 		}
 
 		// Automatons that belong to the building without taking a slot (a storage's haulers).
@@ -175,11 +171,15 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		// For each of the building's specializations (the active, shown tags, as the game's panel
-		// lists them in BuildingModel.GetTagsIconsText), the species living here that are
-		// specialists in it: "Woodworking Efficiency (Beavers, Humans)". A characteristic whose
-		// perk is a resolve effect makes the work comfortable; any other makes it efficient.
+		// lists them in BuildingModel.GetTagsIconsText), the species of the settlement that are
+		// specialists in it and have nobody in the building: "Woodworking Proficiency (Beavers,
+		// Humans)". A characteristic whose perk is a resolve effect makes the work comfortable; any
+		// other makes it proficient.
 		private static IEnumerable<string> Specialties(ProductionBuilding building) {
 			var villagers = GameMB.VillagersService;
+			var working = new HashSet<RaceModel>();
+			foreach (int id in building.Workers)
+				if (ActorOf(id) is Villager villager) working.Add(villager.raceModel);
 			foreach (var tag in building.Tags) {
 				if (tag == null || !building.IsTagActive(tag) || !tag.ShouldBeShown()) continue;
 				string specialty = tag.displayName.Text;
@@ -187,7 +187,7 @@ namespace ATSAccessibility.Map.Tools {
 				RaceCharacteristicModel first = null;
 				var species = new List<string>();
 				foreach (var race in MB.Settings.Races) {
-					if (race == null || villagers.GetAliveRaceAmount(race.Name) <= 0) continue;
+					if (race == null || working.Contains(race) || villagers.GetAliveRaceAmount(race.Name) <= 0) continue;
 					var characteristic = CharacteristicFor(race, tag);
 					if (characteristic == null) continue;
 					if (first == null) first = characteristic;
@@ -222,26 +222,6 @@ namespace ATSAccessibility.Map.Tools {
 			return parts.Count == 0 ? null : string.Join(", ", parts);
 		}
 
-		// The hearth's worker effect: the characteristic of the first villager at the hearth for
-		// the hearth's active tags, named as BuildingWorkerSlot.GetCharacteristicTexts does in the
-		// slot's tooltip.
-		private static string FirekeeperEffect(ProductionBuilding hearth) {
-			foreach (int id in hearth.Workers) {
-				if (!(ActorOf(id) is Villager villager)) continue;
-				foreach (var tag in hearth.Tags) {
-					if (tag == null || !hearth.IsTagActive(tag)) continue;
-					var c = CharacteristicFor(villager.raceModel, tag);
-					if (c == null) continue;
-					// The name alone: this is a summary, and the effect's text runs to sentences.
-					if (c.globalEffect != null) return c.globalEffect.DisplayName;
-					if (c.buildingPerk != null) return c.buildingPerk.DisplayName;
-					if (c.effect != null) return c.effect.displayName.Text;
-				}
-				return null;
-			}
-			return null;
-		}
-
 		// RaceModel.GetCharacteristicsFor asserts the race has one; this answers null instead.
 		internal static RaceCharacteristicModel CharacteristicFor(RaceModel race, BuildingTagModel tag) {
 			if (race == null || race.characteristics == null) return null;
@@ -274,7 +254,7 @@ namespace ATSAccessibility.Map.Tools {
 			return species.Contains(_species) ? _species : species[0];
 		}
 
-		private static void CycleSpecies(int direction) {
+		private static void CycleSpecies(int direction, Building building) {
 			var species = Species();
 			if (species.Count == 0) {
 				MapToolsRegistration.Say(Loc.T("maptools.workers.no_free"));
@@ -283,7 +263,9 @@ namespace ATSAccessibility.Map.Tools {
 			int at = species.IndexOf(ChosenSpecies());
 			_species = species[(at + direction + species.Count) % species.Count];
 			int count = FreeOf(_species);
-			MapToolsRegistration.Say(Loc.T("maptools.workers.species_free", new { species = _species.displayName.Text, count }));
+			string line = Loc.T("maptools.workers.species_free", new { species = _species.displayName.Text, count });
+			string specialty = SpecialtyOf(_species, building);
+			MapToolsRegistration.Say(specialty == null ? line : line + ", " + specialty);
 		}
 
 		// RacesMenu.CanBePicked and BuildingWorkerSlot.AnyVillagerAvailableFrom.
@@ -468,13 +450,15 @@ namespace ATSAccessibility.Map.Tools {
 				if (at < 0) { _kinds.Add(kind); _counts.Add(1); } else _counts[at]++;
 			}
 
-			public IEnumerable<string> Phrases() {
+			/// <summary>With a building, each species also says what it is good at there.</summary>
+			public IEnumerable<string> Phrases(Building building = null) {
 				for (int i = 0; i < _kinds.Count; i++) {
 					int count = _counts[i];
 					switch (_kinds[i]) {
 						case RaceModel race:
-							yield return Loc.T("maptools.workers.species_count",
-								new { count, species = race.GetDisplayNameFor(count) });
+							string workers = Loc.T("maptools.workers.species_count", new { count, species = race.GetDisplayNameFor(count) });
+							string specialty = SpecialtyOf(race, building);
+							yield return specialty == null ? workers : Loc.T("maptools.workers.species_skilled", new { workers, specialty });
 							break;
 						case AutomatonModel automaton:
 							yield return Loc.T("maptools.workers.automatons",

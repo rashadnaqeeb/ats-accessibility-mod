@@ -174,7 +174,7 @@ Choose a building in Build, or press C on one you already have. Then:
 ### Workers
 
 - W: who works in the building under the cursor, and which species are good at it.
-- Right bracket and Left bracket: choose a species, and hear how many are free.
+- Right bracket and Left bracket: choose a species, and hear how many are free and what they are good at here.
 - Shift+Right bracket: add a worker of that species.
 - Shift+Left bracket: remove a worker.
 - Period and Comma: go to the next and previous building that takes workers. Glade events are included once you have started them.
