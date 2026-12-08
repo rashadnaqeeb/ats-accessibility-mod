@@ -176,8 +176,8 @@ namespace ATSAccessibility.Screens.Meta {
 				var node = ControlNodes.Dropdown(picker.dropdown, label,
 					about: index => !Open(index) ? null : At(index).modifiers.Length == 0
 						? GameData.Text("WorldUI_FieldPanel_Difficulty_NoModifiers") : At(index).modifiers.Last().shortDesc.Text,
-					details: index => { if (Open(index)) Details.Open(At(index)); });
-				node.WithControlDetails(picker.tooltipTrigger);
+					details: index => { if (Open(index)) Details.Open(UI.Tooltips.Renderers.DifficultyDetails.In(picker, At(index))); });
+				node.WithDetails(Details.Of(() => UI.Tooltips.Renderers.DifficultyDetails.In(picker, picker.difficulty)));
 				return node.With(GraphNodes.TooltipPart(() => picker.modifierText.text));
 			});
 		}

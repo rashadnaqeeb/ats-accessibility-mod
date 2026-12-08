@@ -127,8 +127,7 @@ namespace ATSAccessibility.UI.Tooltips {
 
 			// The difficulty: the picker of the embark, custom game and daily expedition panels
 			// with the biome it was set up for, and the settlement's indicator.
-			Rest<DifficultyPicker>(p => p.difficulty == null || p.biome == null
-				? null : new DifficultyDetails(p.difficulty, p.biome, p.ShouldShowSeasonalEffectsOnTooltip()));
+			Rest<DifficultyPicker>(p => DifficultyDetails.In(p, p.difficulty));
 			Rest<DifficultyHUD>(h => GameData.InSettlement ? new DifficultyDetails(GameMB.BiomeService.Difficulty, GameMB.Biome) : null);
 			// The tooltip keeps the biome's two configs, and hides the lines about forest
 			// mysteries where the panel sets those itself.
