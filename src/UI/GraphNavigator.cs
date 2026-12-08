@@ -136,7 +136,7 @@ namespace ATSAccessibility.UI {
 		// the player would hear it in front of the screen they asked for.
 		private ControlId _acted;
 		private float _actedAt;
-		private const float ScreenWait = 0.4f;
+		private const float ScreenWait = 0.1f;
 
 		private void Acted(ControlId id) {
 			_acted = id;
@@ -331,7 +331,11 @@ namespace ATSAccessibility.UI {
 			}
 
 			var node = _graph.CurrentNode;
-			if (node == null || !asked && AwaitingScreen) return;
+			if (node == null) return;
+			if (!asked && AwaitingScreen) {
+				_renderDue = true; // look again next frame, not at the idle pace
+				return;
+			}
 
 			// On a map, a Tab stop that emptied under the focus (the last order handed in) gives the
 			// keyboard back to the map. Focus never drifts into another stop by itself.
