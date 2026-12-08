@@ -64,9 +64,6 @@ namespace ATSAccessibility.Screens.Economy {
 			foreach (var slot in popup.racesSlots)
 				if (GraphBuilderControls.Shown(slot)) Species(b, popup, slot);
 			b.PopContext();
-
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 
 		// A species revealed while the window is open shifts the slots, so the lines are known by

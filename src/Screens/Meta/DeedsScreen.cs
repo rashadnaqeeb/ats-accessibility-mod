@@ -10,7 +10,7 @@ namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// The deeds (the game's GoalsPopup). Tab stops: the strip of windows and
 	/// currencies, the deeds (where focus starts), the categories, the order
-	/// of the list, Close.
+	/// of the list.
 	///
 	/// A deed reads its name, its progress and what it asks. Enter claims a finished one, in the
 	/// citadel. Right of it: whether it is tracked, then its rewards.
@@ -36,9 +36,6 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("sort");
 			b.Dropdown(popup.searchBar.typeDropdown, () => Loc.T("meta.sort"));
-
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 
 		private static void Deed(GraphBuilder b, GoalSlot slot) {

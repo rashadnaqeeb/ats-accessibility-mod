@@ -8,7 +8,7 @@ using Eremite.View.HUD;
 namespace ATSAccessibility.Screens.Choices {
 	/// <summary>
 	/// The blueprint pick (the game's ReputationRewardsPopup). Two Tab stops: the blueprints on
-	/// offer, then Reroll, the extra option, the Twitch poll and Close.
+	/// offer, then Reroll, the extra option and the Twitch poll.
 	///
 	/// A blueprint reads as its name, whether an order asks for it, and what it gives
 	/// (<see cref="BuildingRenderer.Blueprint"/>). Space gives the building's page, with its cost and
@@ -41,7 +41,6 @@ namespace ATSAccessibility.Screens.Choices {
 				.WithControlDetails(popup.extendSlot)
 				.WithResult(popup.extendSlot.button, () => Names(popup));
 			b.Poll(popup.pollPanel);
-			b.Close(popup.hideButton);
 		}
 
 		// The marker of a building an order asks for, and what the blueprint gives.

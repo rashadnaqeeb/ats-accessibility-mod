@@ -11,7 +11,7 @@ namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The cornerstone forge. While it can still forge, three Tab stops: the parts (condition,
 	/// effect, penalty, and what the penalty improves); the cornerstone they make, with its name
-	/// and picture; and the price, the Forge button and Close. (The forge has no move button.)
+	/// and picture; and the price and the Forge button. (The forge has no move button.)
 	///
 	/// Enter on a part opens the game's ring of choices, which has its own screen
 	/// (<c>RadialMenuScreen</c>). After forging, the window starts afresh on the next cornerstone.
@@ -37,7 +37,6 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Dialogue(popup, "Dialogue With Title");
 			if (!Active(popup)) {
 				Forged(b, popup);
-				b.Close(popup.hideButton);
 				return;
 			}
 			b.PushContext("", hint: SectionHints.Of(popup.resultSlot));
@@ -56,7 +55,6 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Button(popup.craftButton, () => GameData.Text("GameUI_PerkCrafterPanel_Button"))
 				.WithResult(() => popup.perkCrafter.GetCurrentResult().DisplayName, name => Loc.T("economy.forge.forged", new { name }))
 				.WithRefusal(() => EconomyParts.NotEnough(popup.priceSlot.good));
-			b.Close(popup.hideButton);
 		}
 
 		// ---- the parts ----

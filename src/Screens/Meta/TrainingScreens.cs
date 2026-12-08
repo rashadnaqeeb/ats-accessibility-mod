@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Meta {
 	/// the strip of windows and currencies, one Tab stop per panel of the popup, each under the
 	/// panel's own title: difficulty, biome and seed, where focus starts; species; reputation;
 	/// season lengths; forest mysteries; blightrot; towns; goods; perks; modifiers; the saved
-	/// templates; then Embark and Close.
+	/// templates; then Embark.
 	///
 	/// Left and Right change a number. On a good, Shift changes it by ten and Enter types it.
 	/// </summary>
@@ -102,7 +102,6 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("buttons");
 			b.Button(popup.embarkButton);
-			b.Close(popup.closeButton);
 		}
 
 		// Every panel of the popup carries its name as a child called "Title", which no field holds.
@@ -200,7 +199,6 @@ namespace ATSAccessibility.Screens.Meta {
 				b.TextField(slot.nameInput, () => Loc.T("meta.name"));
 				b.EndRow();
 			}
-			b.Close(popup.closeButton);
 		}
 	}
 }

@@ -11,8 +11,8 @@ using Eremite.View.Popups.CornerstonesLimitPick;
 namespace ATSAccessibility.Screens.Choices {
 	/// <summary>
 	/// The cornerstone pick (the game's RewardPickPopup). Two Tab stops: the cornerstones on
-	/// offer, then Reroll, the extra option, Skip with what skipping pays, the Twitch poll and
-	/// Close.
+	/// offer, then Reroll, the extra option, Skip with what skipping pays, and the Twitch
+	/// poll.
 	///
 	/// A cornerstone reads as its name, its rarity and the card's own description; Space gives the effect's
 	/// page. Picking one at the cornerstone limit opens the game's popup for removing one first
@@ -45,7 +45,6 @@ namespace ATSAccessibility.Screens.Choices {
 				.WithResult(popup.skipButton, () => popup.IsShown() ? Loc.T("choices.next_pick", new { options = Names(popup) }) : null)
 				.ThenFocus(() => popup.IsShown() ? First(popup) : null);
 			b.Poll(popup.pollPanel);
-			b.Close(popup.closeButton);
 		}
 
 		// The colour of the card's frame.

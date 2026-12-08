@@ -9,7 +9,7 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// A new citadel level at the end of a settlement (the game's MetaLevelUpPopup): the level is
-	/// the screen's name, then what it unlocked, then Close. One popup object serves each level in
+	/// the screen's name, then what it unlocked. One popup object serves each level in
 	/// turn, so the screen starts afresh with each.
 	///
 	/// The game opens the popup empty, adds the rewards one by one, half a second apart, and shows
@@ -28,14 +28,13 @@ namespace ATSAccessibility.Screens.Meta {
 			b.NewUpgrades(popup.upgradesSlot)
 				.WithValue(() => popup.closeButton.gameObject.activeSelf ? MetaParts.Count(popup.rewardsSlots) : null);
 			foreach (var slot in popup.rewardsSlots) b.Reward(slot);
-			b.Close(popup.closeButton);
 		}
 	}
 
 	/// <summary>
 	/// Experience and rewards granted on the world map and in the city, for deeds mostly (the
 	/// game's MetaRewardsPopup): the experience gained, the level and its progress, what was
-	/// unlocked, then Close.
+	/// unlocked.
 	///
 	/// The game opens it by itself the moment anything is due, also right after loading and also
 	/// while it is already up, when it fills it again from the start: the screen then starts
@@ -57,7 +56,6 @@ namespace ATSAccessibility.Screens.Meta {
 				GraphBuilderControls.Shown(popup.expText) ? popup.expText.text : null));
 			b.NewUpgrades(popup.upgradesSlot);
 			foreach (var slot in popup.rewardsSlots) b.Reward(slot);
-			b.Close(popup.closeButton);
 		}
 
 		// Whether the game has finished filling the popup: Close is there, and the copy has caught

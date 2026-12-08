@@ -12,7 +12,7 @@ namespace ATSAccessibility.Screens.Meta {
 	/// The daily expedition (the game's DailyChallengePopup). Tab stops: the strip of
 	/// windows and currencies, the challenge, where focus starts (its text,
 	/// time left, biome, species), the difficulty with what it changes, the modifiers, what the
-	/// expedition starts with, the rewards, then Embark and Close. Everything but the difficulty
+	/// expedition starts with, the rewards, then Embark. Everything but the difficulty
 	/// is fixed for the day.
 	/// </summary>
 	public sealed class DailyScreen: PopupScreen<DailyChallengePopup> {
@@ -65,7 +65,6 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("buttons");
 			b.Button(popup.embarkButton);
-			b.Close(popup.closeButton);
 		}
 	}
 }

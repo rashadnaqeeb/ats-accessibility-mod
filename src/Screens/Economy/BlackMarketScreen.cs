@@ -13,8 +13,8 @@ using UnityEngine;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The black market. Two Tab stops: the offers, then the amber spent here, Reroll, moving the
-	/// building and Close.
+	/// The black market. Two Tab stops: the offers, then the amber spent here, Reroll and moving the
+	/// building.
 	///
 	/// An offer is one line with everything on its card: the good, both prices with their rating,
 	/// the time left. Right expands it into its two buttons, Buy and Buy on credit. A bought offer
@@ -49,7 +49,6 @@ namespace ATSAccessibility.Screens.Economy {
 					.WithThing(() => popup.amberSpentSlot.good);
 			Reroll(b, popup);
 			b.Move(popup.moveButton);
-			b.Close(popup.closeButton);
 		}
 
 		// ---- the offers ----

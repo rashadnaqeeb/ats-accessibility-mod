@@ -9,7 +9,7 @@ using Eremite.Voting;
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// The profiles (the game's ProfilesPopup). Tab stops: the two tabs (normal profiles and the
-	/// Queen's Hand trials), the shown tab's slots, Close.
+	/// Queen's Hand trials), the shown tab's slots.
 	///
 	/// A profile reads its name, "selected" on the one in play, a trial's status and losses, and
 	/// when it was made. Enter switches to it. Right opens what else can be done with it: rename,
@@ -29,9 +29,6 @@ namespace ATSAccessibility.Screens.Meta {
 			b.BeginStop("profiles");
 			Slots(b, popup.slots);
 			Slots(b, popup.ironmanSlots);
-
-			b.BeginStop("buttons");
-			b.Close(popup.closeButton);
 		}
 
 		private static void Slots<T>(GraphBuilder b, List<T> slots) where T : ProfileSlot {

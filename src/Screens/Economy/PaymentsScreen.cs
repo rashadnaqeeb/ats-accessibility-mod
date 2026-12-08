@@ -14,7 +14,7 @@ using Eremite.View.Popups.Recipes;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The payments window: what the settlement owes. The stops: the game's row of windows (when
-	/// this popup has it), what the collector says, the payments, Close. Focus starts in the
+	/// this popup has it), what the collector says, the payments. Focus starts in the
 	/// payments, on a line that says how many are due, or the game's own "no payments" text.
 	///
 	/// A payment is a tree group: what is owed, what it is and to whom, when it is due. Inside are
@@ -45,9 +45,6 @@ namespace ATSAccessibility.Screens.Economy {
 				: Loc.T("economy.payments.count", new { count = Count(popup) }));
 			foreach (var slot in popup.slots)
 				if (GraphBuilderControls.Shown(slot)) Payment(b, popup, slot);
-
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 
 		private static int Count(PaymentsPopup popup) {

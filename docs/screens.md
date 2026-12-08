@@ -33,7 +33,7 @@ It reads the popup's shown texts as lines and its shown controls as nodes, in th
 - `content`: the object to read, when the popup's content object also holds things that are not the popup's own.
 - `keepPlace: true`: reopen on the control the player was on. For a popup the game hides and shows again around another one.
 
-A close cross that nothing names is read last, as "Close". Good slots and effect slots are read as lines ("10 Planks", "Box of Tools: 6") with their details on Space.
+A close cross, or a button that only says Close, is left out: Escape does the same. Good slots and effect slots are read as lines ("10 Planks", "Box of Tools: 6") with their details on Space.
 
 Use this only when what it reads is what a sighted player understands from the popup. Look at the `/graph` dump: if a slot reads as a bare number, or an icon's meaning is lost, write a subclass.
 
@@ -110,7 +110,7 @@ Each of these skips a control that is null or that the game is not showing (inac
 - `b.Line(slot, () => text)`: the same for a line that stands for a game object which is not a control (a slot, a row): it takes that object's identity, so focus follows the object. Without the text it is every shown text under the object, joined.
 - `b.Good(goodSlot)`, `b.Effect(effectSlot)`: the game's two commonest slots as lines, "10 Planks" and the effect's name and amount, with details on Space.
 - `b.Dialogue(bubbleObject, popup)` or `b.Dialogue(popup, "Dialogue")`: the speech bubble a popup opens with, as one line.
-- `b.Close(popup.closeButton)`: a close button; a cross with no name reads "Close". End a popup screen's `Build` with it.
+- No close button: Escape presses the popup's own.
 
 The second argument of most is `label`: a closure giving the name. Leave it out and the control is named as on screen: the text inside it; for a toggle, slider, dropdown or text field with none, the text beside it in its row; else a text field's placeholder; else its tooltip's name. Pass it when that is wrong or when the name should say more: `b.Button(slot.button, () => slot.nameText.text)`. A picture button with no tooltip has no name at all and would be a silent node: always pass a label for those.
 

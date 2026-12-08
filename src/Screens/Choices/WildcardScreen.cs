@@ -13,7 +13,7 @@ namespace ATSAccessibility.Screens.Choices {
 	/// - its buildings, each a switch (Enter marks or unmarks it; Space gives
 	///   the building's page; Right is the card's encyclopedia button). Typing a name jumps to it;
 	/// - Confirm, which the game enables once the marked count is the count asked for, with the
-	///   popup's own "picked n of m" text, and Close.
+	///   popup's own "picked n of m" text.
 	/// </summary>
 	public sealed class WildcardScreen: PopupScreen<WildcardPopup> {
 		public WildcardScreen() : base(titleKey: "choices.wildcard.title", close: p => p.hideButton) { }
@@ -47,7 +47,6 @@ namespace ATSAccessibility.Screens.Choices {
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text)
 				.WithResult(popup.confirmButton, () => Loc.T("choices.wildcard.done"));
-			b.Close(popup.hideButton);
 		}
 	}
 }

@@ -77,7 +77,6 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Line("economy:trade:balance", () => Balance(panel));
 			b.Add(panel.confirmButton, () => Confirm(panel));
 			b.Move(panel.moveButton);
-			b.Close(CloseControl(panel));
 		}
 
 		// ---- the goods lists ----
@@ -225,8 +224,6 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithRefusal(() => GameData.Text(waiting.GetForceButtonTooltipTextKey()));
 			b.Text(waiting.noTraderText);
 			b.Move(panel.moveButton);
-			if (GraphBuilderControls.Shown(waiting.closeButton)) b.Close(waiting.closeButton);
-			else b.Close(CloseControl(panel));
 		}
 	}
 }

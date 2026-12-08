@@ -97,22 +97,22 @@ namespace ATSAccessibility.Screens {
 			return Press.CanPress(popup.blendButton) ? popup.blendButton : null;
 		}
 
+		protected override bool ClosesApart(T popup, Component close) => !ReferenceEquals(close, popup.blendButton);
+
 		protected override void Build(GraphBuilder b, T popup) {
 			var content = _content != null ? _content(popup) : null;
-			var cross = Cross(popup);
-			Reader(b, popup).Skip(cross).Read(content != null ? content.transform : Content(popup));
-			if (cross != null) b.Close(cross);
+			Reader(b, popup).Skip(Cross(popup)).Read(content != null ? content.transform : Content(popup));
 		}
 
 		/// <summary>The popup's close cross: its close control when that is a button nothing names
-		/// (no text, no tooltip). The plain reader would leave such a button out, so it is added
-		/// last, as "Close". A subclass that declares its own content ends with
-		/// <c>b.Close(popup.closeButton)</c> instead. Null when the close control has a name of its
-		/// own (it is then read in its place) or is the click catcher behind the popup.</summary>
+		/// (no text, no tooltip) or that only says Close. It is left out, here and in every screen that declares its own
+		/// content: Escape does the same. Null when the close control has a name of its own (it is
+		/// then read in its place) or is the click catcher behind the popup.</summary>
 		protected Component Cross(T popup) {
 			var close = CloseControl(popup);
 			if (close == null || ReferenceEquals(close, popup.blendButton)) return null;
-			return string.IsNullOrWhiteSpace(ControlLabels.Of(close)) ? close : null;
+			string name = ControlLabels.Of(close);
+			return string.IsNullOrWhiteSpace(name) || name == UI.Tooltips.GameData.Text("Common_Close") ? close : null;
 		}
 
 		/// <summary>A reader set up for this popup: it leaves out the click catcher behind it.</summary>

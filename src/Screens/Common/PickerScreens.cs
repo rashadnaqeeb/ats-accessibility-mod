@@ -262,7 +262,6 @@ namespace ATSAccessibility.Screens.Common {
 			b.Toggle(view.limitToggle.button, () => GameMB.StoragePrefsService.IsLimitActive(view.good.name), () => ControlLabels.RowLabel(view.limitToggle));
 			b.TextField(view.inputField, () => ControlLabels.RowLabel(view.inputField));
 			b.Toggle(view.trackedToggle);
-			b.Button(view.cancelButton, () => Loc.T("common.action.close"));
 		}
 	}
 

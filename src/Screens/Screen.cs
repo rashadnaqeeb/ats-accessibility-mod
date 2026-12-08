@@ -122,6 +122,10 @@ namespace ATSAccessibility.Screens {
 		/// presses the only control, or with none goes back.</summary>
 		public virtual bool EnterDoesOnlyOption => true;
 
+		/// <summary>Whether the screen can be closed by something other than this control, its only
+		/// one: then the control is a choice, and Enter on a plain line must not make it.</summary>
+		public virtual bool HasCloseBeside(ATSAccessibility.UI.Graph.ControlId only) => false;
+
 		/// <summary>On a map screen: the Tab stop focus was in has emptied, and nothing is focused now.</summary>
 		public virtual void OnStopGone() { }
 

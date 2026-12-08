@@ -137,11 +137,6 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable Effect(this GraphBuilder b, EffectSlot slot)
 			=> b.Line(slot, () => Spoken.Effect(slot.model)).WithThing(() => slot.model);
 
-		/// <summary>A view's close button. Most are a cross with no text and no tooltip, which
-		/// nothing would name: those read "Close".</summary>
-		public static NodeVtable Close(this GraphBuilder b, Component button)
-			=> b.Button(button, () => ControlLabels.Of(button) ?? Loc.T("common.action.close"));
-
 		/// <summary>The speech bubble many popups open with (who speaks, their title, what they
 		/// say) as one line. <paramref name="bubble"/> is the object that holds those texts. Some
 		/// popups carry an "Info" icon beside it whose tooltip explains the popup; it is no field

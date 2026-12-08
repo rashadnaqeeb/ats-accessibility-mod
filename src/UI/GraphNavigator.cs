@@ -723,7 +723,7 @@ namespace ATSAccessibility.UI {
 				only = n;
 			}
 			if (only == null) Screen.InvokeAction(ActionIds.Back);
-			else if (only.Vtable.OnActivate != null) {
+			else if (only.Vtable.OnActivate != null && !Screen.HasCloseBeside(only.Id)) {
 				_live.Activated(only.Id, UnityEngine.Time.unscaledTime);
 				_pressedHere = only.Id;
 				only.Vtable.OnActivate();

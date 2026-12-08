@@ -17,7 +17,6 @@ namespace ATSAccessibility.Screens.Meta {
 	///   many can be bought now; Right opens its upgrades, lowest level first. An upgrade reads its
 	///   level, what it gives, and its state: owned, its price, what it still needs.
 	/// - the preview, while an upgrade is picked: its rewards in full, and Buy.
-	/// - Close.
 	///
 	/// Enter on an upgrade picks it and lands on Buy; Enter there buys it and lands back on the
 	/// upgrade.
@@ -48,8 +47,6 @@ namespace ATSAccessibility.Screens.Meta {
 			}
 
 			MetaParts.Preview(b, preview, upgrade => (Slot(popup, upgrade), true));
-			b.BeginStop("buttons");
-			b.Close(popup.closeButton);
 		}
 
 		private static string Level(CapitalUpgradeSlot slot)
@@ -114,9 +111,6 @@ namespace ATSAccessibility.Screens.Meta {
 					.WithThing(() => slot.model)
 					.Previewing(slot.button, preview);
 			b.PopContext();
-
-			b.BeginStop("buttons");
-			b.Close(popup.closeButton);
 		}
 
 		private static void Upgrade(GraphBuilder b, IronmanUpgradeSlot slot, CapitalUpgradePreview preview)

@@ -14,7 +14,7 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The trade routes window, one Tab stop per block: the routes in progress, the offers grouped
-	/// by town, the towns, Close, and the goods in storage.
+	/// by town, the towns, and the goods in storage.
 	///
 	/// A route is one line; once it is finished Enter presses its Collect button. An offer is one
 	/// line that Enter accepts with its own button; Right expands it to its amount, which the
@@ -48,7 +48,6 @@ namespace ATSAccessibility.Screens.Economy {
 			b.PopContext();
 
 			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 
 			Storage(b, popup);
 		}

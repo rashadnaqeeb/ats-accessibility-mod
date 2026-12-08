@@ -35,9 +35,6 @@ namespace ATSAccessibility.Screens.Meta {
 
 			Panel(b, popup.GetComponentInChildren<GoalsStatsPanel>(false));
 			Panel(b, popup.GetComponentInChildren<MetaPerksSummaryPanel>(false));
-
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 
 		// The two panels beside the cards, the player's statistics and what the citadel's upgrades

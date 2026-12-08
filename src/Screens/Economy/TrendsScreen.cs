@@ -48,8 +48,6 @@ namespace ATSAccessibility.Screens.Economy {
 				Period(b, popup);
 				History(b, popup, good);
 			}
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 
 		// ---- the goods ----

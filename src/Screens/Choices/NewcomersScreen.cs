@@ -6,7 +6,7 @@ using Eremite.View.HUD;
 namespace ATSAccessibility.Screens.Choices {
 	/// <summary>
 	/// The newcomers pick (the game's NewcomersPopup): the groups waiting at the gate, then the
-	/// Twitch poll and Close. A group reads as its villagers by species and the goods it brings.
+	/// Twitch poll. A group reads as its villagers by species and the goods it brings.
 	/// Enter presses the group's own button.
 	/// </summary>
 	public sealed class NewcomersScreen: PopupScreen<NewcomersPopup> {
@@ -25,7 +25,6 @@ namespace ATSAccessibility.Screens.Choices {
 
 			b.BeginStop("buttons");
 			b.Poll(popup.pollPanel);
-			b.Close(popup.hideButton);
 		}
 
 		private static string Goods(NewcomersGroupSlot slot) {

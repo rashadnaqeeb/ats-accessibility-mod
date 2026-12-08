@@ -97,7 +97,6 @@ namespace ATSAccessibility.Screens.Economy {
 			// The button's own text names the game's key for it, which the mod's type-ahead takes.
 			b.Button(popup.resetButton, () => Loc.T("economy.recipes.reset"))
 				.WithResult(() => Changed(popup, Spoken.Join(popup.GetCurrentCategoryText(), popup.GetCurrentTypeText())));
-			b.Close(popup.hideButton);
 		}
 
 		// ---- what is listed ----

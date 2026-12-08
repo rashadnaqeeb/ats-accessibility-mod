@@ -21,7 +21,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 	///   how much of that is there. Enter presses its deliver button, Space reads its description,
 	///   Right opens its objectives and its tracking switch;
 	/// - the reward for this stage, then the threat that is in force or comes with the next storm;
-	/// - Close.
 	///
 	/// A delivered part turns the popup to the next stage, and focus goes to that stage's first
 	/// part. Delivering the last one closes the popup and wins the game.
@@ -51,9 +50,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					// Not live: it ticks.
 					.WithValue(() => GraphBuilderControls.Shown(threat.timerText)
 						? threat.timerText.text : null, live: false);
-
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 
 		// A heading of the popup that no field holds, by its place under the content object. The

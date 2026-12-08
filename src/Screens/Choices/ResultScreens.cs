@@ -31,7 +31,6 @@ namespace ATSAccessibility.Screens.Choices {
 				b.EndRow();
 			}
 			b.PopContext();
-			b.Close(popup.hideButton);
 		}
 	}
 

@@ -27,8 +27,6 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Line("economy:assault:killed", () => Loc.T("economy.assault.killed", new { count = popup.villagersKileldCounter.text }));
 			foreach (var slot in popup.effectsRewardSlots) b.Effect(slot);
 			b.PopContext();
-
-			b.Close(popup.hideButton);
 		}
 
 		// The block's heading is a plain child of the content, in no field of the popup.

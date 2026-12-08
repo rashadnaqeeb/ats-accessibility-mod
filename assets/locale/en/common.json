@@ -1,5 +1,4 @@
 {
-	"common.action.close": "@Common_Close Close",
 	"_common.keys.unsupported": "A warning when the mod starts and cannot take the keyboard from the game, most likely after a game update. Only a few of the mod's keys work then.",
 	"common.keys.unsupported": "The mod cannot take over the keyboard in this version of the game. Most of its keys will not work. Check for a mod update.",
 	"common.bind.speech.reset": "Reset speech to the screen reader",

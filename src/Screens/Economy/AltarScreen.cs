@@ -13,7 +13,7 @@ namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The Forsaken Altar. With a pick to make during the storm it has four Tab stops: the
 	/// cornerstones on offer; the citadel resources that may be spent; the villagers that may be
-	/// spent; and Skip, moving the building and Close.
+	/// spent; and Skip and moving the building.
 	///
 	/// A cornerstone costs an amount of citadel resources, and villagers too while "Pay with Blood"
 	/// is on (they die). The resource and species lines are switches: the game takes the payment
@@ -52,7 +52,6 @@ namespace ATSAccessibility.Screens.Economy {
 					});
 			}
 			b.Move(panel.moveButton);
-			b.Close(panel.hideButton);
 		}
 
 		// ---- the cornerstones ----

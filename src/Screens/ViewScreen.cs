@@ -82,6 +82,14 @@ namespace ATSAccessibility.Screens {
 		/// Escape for this view, when it has one.</summary>
 		protected virtual Component CloseControl(T view) => BackButtonOf(view);
 
+		public override bool HasCloseBeside(ControlId only) {
+			var close = View != null ? CloseControl(View) : null;
+			return close != null && GraphBuilderControls.Shown(close) && !ReferenceEquals(only.Reference, close) && ClosesApart(View, close);
+		}
+
+		/// <summary>Whether the close control is a button the game shows, not a place to click.</summary>
+		protected virtual bool ClosesApart(T view, Component close) => true;
+
 		/// <summary>Escape. The default presses <see cref="CloseControl"/>. A view with no such
 		/// control that takes the game's Escape itself (it implements the game's IBackable: building
 		/// panels, the pick rings) is sent exactly that, its own <c>Back()</c>.</summary>

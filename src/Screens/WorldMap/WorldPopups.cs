@@ -86,8 +86,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 						? Loc.T("worldmap.resupply.picked_more", new { name, count = Owed })
 						: Loc.T("common.pick.picked", new { name }));
 			}
-			b.BeginStop("buttons");
-			b.Close(popup.closeButton);
 		}
 	}
 
@@ -112,8 +110,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 						? decision.model.GetExecutionBlockReason(decision.index)
 						: null);
 			}
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 	}
 
@@ -138,7 +134,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 	/// <summary>
 	/// Choosing the modifier a world event puts on a field (ModifierPickPopup). Three Tab stops:
-	/// the kind of modifier to list, the modifiers (where focus starts), then Confirm and Close. Enter on a
+	/// the kind of modifier to list, the modifiers (where focus starts), then Confirm. Enter on a
 	/// modifier marks it, Enter again unmarks it; Confirm takes the marked one. A modifier the
 	/// field cannot have says the game's reason.
 	/// </summary>
@@ -167,14 +163,13 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton)
 				.WithValue(() => popup.currentModel != null ? popup.currentModel.effect.DisplayName : null);
-			b.Close(popup.hideButton);
 		}
 	}
 
 	/// <summary>
 	/// Choosing a custom game's forest mysteries (SeasonalEffectsPickPopup, opened from the
 	/// training expedition's window). The mysteries as switches, then the pick
-	/// button with the count, and Close, which keeps the mysteries as they were.
+	/// button with the count. Escape keeps the mysteries as they were.
 	/// </summary>
 	public sealed class SeasonalEffectsPickScreen: PopupScreen<SeasonalEffectsPickPopup> {
 		public SeasonalEffectsPickScreen() : base(close: p => p.hideButton) { }
@@ -193,7 +188,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text);
-			b.Close(popup.hideButton);
 		}
 	}
 
@@ -222,7 +216,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 			Rewards(b, content.GetComponentInChildren<CycleRewardsPanel>(false));
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton);
-			b.Close(popup.closeButton);
 		}
 
 		// The header a block of the summary carries, as the block's name.

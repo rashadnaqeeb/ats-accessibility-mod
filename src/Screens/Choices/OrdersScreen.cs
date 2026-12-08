@@ -43,9 +43,6 @@ namespace ATSAccessibility.Screens.Choices {
 				Order(b, slot);
 			}
 			if (start != null) b.SetStart(ControlNodes.Id(start));
-
-			b.BeginStop("buttons");
-			b.Close(popup.hideButton);
 		}
 
 		// Every state's node carries the slot's identity, so focus stays on the order when the
@@ -100,7 +97,7 @@ namespace ATSAccessibility.Screens.Choices {
 
 	/// <summary>
 	/// The order pick (the game's OrderPickPopup): the orders offered for one slot, then the
-	/// Twitch poll and Close. An option reads as its name, its objectives with what is in storage
+	/// Twitch poll. An option reads as its name, its objectives with what is in storage
 	/// for each, its rewards, and its time limit when it has one. Space gives the order's page.
 	/// A timed offer that ran out stays in the list, saying so, and cannot be picked.
 	/// </summary>
@@ -128,7 +125,6 @@ namespace ATSAccessibility.Screens.Choices {
 
 			b.BeginStop("buttons");
 			b.Poll(popup.pollPanel);
-			b.Close(popup.hideButton);
 		}
 
 		private static string Value(OrderPickSlot slot) {

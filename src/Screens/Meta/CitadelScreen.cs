@@ -50,9 +50,6 @@ namespace ATSAccessibility.Screens.Meta {
 				b.Line("structure:" + structure.Name, () => Spoken.Join(structure.displayName.Text,
 						GameData.Text("WorldUI_CapitalStructure_Level", WorldMB.CapitalService.GetStructureLevel(structure)))).WithLook(() => structure);
 			b.PopContext();
-
-			b.BeginStop("buttons");
-			b.Close(view.closeButton);
 		}
 	}
 }
