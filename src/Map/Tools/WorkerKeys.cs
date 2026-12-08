@@ -207,7 +207,7 @@ namespace ATSAccessibility.Map.Tools {
 			return Loc.T(comfort ? "maptools.workers.comfort" : "maptools.workers.efficiency");
 		}
 
-		/// <summary>What a species is good at in this building: "proficient in Woodworking", or the
+		/// <summary>What a species is good at in this building: "Woodworking Proficiency", or the
 		/// effect it has as a firekeeper, "Beacon: Impatience grows 25%
 		/// slower. Human firekeepers create a special link with the Citadel". The game's ring of species shows the first as icons on
 		/// the species and the second as its tooltip. Null when it is no specialist here.</summary>

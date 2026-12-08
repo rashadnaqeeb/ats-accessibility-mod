@@ -59,7 +59,7 @@ namespace ATSAccessibility.Map.Tools {
 		/// <paramref name="ghost"/> is the game's live placement object, off the grid, with its
 		/// field, rotation and size already where the player's cursor is.</summary>
 		public static string ForPlacement(Building ghost, Verdict verdict) {
-			if (!verdict.Fits) return Loc.T("maptools.place.refused", new { reason = Footprint.Reason(verdict) });
+			if (!verdict.Fits) return Footprint.Reason(verdict);
 			switch (ghost) {
 				case Camp camp: return CampText(camp);
 				case GathererHut hut: return DepositsText(hut);

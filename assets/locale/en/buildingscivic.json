@@ -14,7 +14,7 @@
 	"buildingscivic.hearth.fire.low": "low",
 	"buildingscivic.hearth.fire.out": "out",
 	"buildingscivic.hearth.burning": "Burning {good}",
-	"buildingscivic.hearth.burns": "burns for {time}",
+	"buildingscivic.hearth.burns": "burns {time}",
 	"buildingscivic.hearth.sacrifice.level": "{level} of {max}, {amount} per minute",
 	"buildingscivic.hearth.level.reached": "reached",
 	"buildingscivic.hearth.level.ahead": "not reached",
