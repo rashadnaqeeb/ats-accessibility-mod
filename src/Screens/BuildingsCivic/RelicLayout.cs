@@ -48,17 +48,14 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		public static void Register() {
 			BuildingSections.For<RelicPanel>((sections, panel) => {
 				if (panel.current == null) return;
-				sections.Add("relic.threats", First, "buildingscivic.relic.section.threats", b => Threats(b, panel.effects), panel.effects, Hint("ActiveEffects"));
-				sections.Add("relic.decision", First + 10, "buildingscivic.relic.section.decision", b => Decision(b, panel), hintKey: Hint("Decision"));
-				sections.Add("relic.requirements", First + 20, "buildingscivic.relic.section.requirements", b => Requirements(b, panel), panel.progress, Hint("Requirements"));
-				sections.Add("relic.rewards", First + 30, "buildingscivic.relic.section.rewards", b => Rewards(b, panel), panel.rewards, Hint("Rewards"));
+				sections.Add("relic.threats", First, "buildingscivic.relic.section.threats", b => Threats(b, panel.effects), panel.effects);
+				sections.Add("relic.decision", First + 10, "buildingscivic.relic.section.decision", b => Decision(b, panel), hintPart: panel.decision);
+				sections.Add("relic.requirements", First + 20, "buildingscivic.relic.section.requirements", b => Requirements(b, panel), panel.progress);
+				sections.Add("relic.rewards", First + 30, "buildingscivic.relic.section.rewards", b => Rewards(b, panel), panel.rewards);
 				sections.Add("relic.start", Last, null, b => Buttons(b, panel));
 				sections.Add("relic.waiting", Last + 10, "buildingscivic.relic.section.waiting", b => Waiting(b, panel.storagePanel), panel.storagePanel);
 			});
 		}
-
-		// The game's explanation of one of the panel's boxes (the question mark on it).
-		private static string Hint(string box) => "GameUI_RelicPanel_" + box + "_Tooltip_Desc";
 
 		// ---- effects while unsolved ----
 

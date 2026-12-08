@@ -72,8 +72,9 @@ namespace ATSAccessibility.Map.Tools {
 			if (!GraphBuilderControls.Shown(part)) return;
 			b.BeginStop(key);
 			string name = HeaderOf(part.transform);
-			bool named = !string.IsNullOrWhiteSpace(name);
-			if (named) b.PushContext(name, null, positions: false);
+			var hint = SectionHints.Of(part);
+			bool named = !string.IsNullOrWhiteSpace(name) || hint != null;
+			if (named) b.PushContext(name ?? "", null, positions: false, hint: hint);
 			build();
 			if (named) b.PopContext();
 		}

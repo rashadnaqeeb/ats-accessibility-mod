@@ -128,6 +128,20 @@ namespace ATSAccessibility.UI.Tooltips {
 			return false;
 		}
 
+		/// <summary>Every fixed tooltip text in the loaded scenes: the text's key and the path of the
+		/// object that carries it.</summary>
+		public static string FixedTips() {
+			var lines = new System.Collections.Generic.SortedSet<string>();
+			foreach (var tip in UnityEngine.Resources.FindObjectsOfTypeAll<Eremite.View.HUD.SimpleTooltipTrigger>()) {
+				if (tip.gameObject.scene.name == null || string.IsNullOrEmpty(tip.descKey)) continue;
+				string path = tip.name;
+				var parent = tip.transform.parent;
+				for (int i = 0; i < 5 && parent != null; i++, parent = parent.parent) path = parent.name + "/" + path;
+				lines.Add(tip.descKey + " | " + path);
+			}
+			return string.Join("\n", lines);
+		}
+
 		/// <summary>A game string as it would be spoken.</summary>
 		public static string Clean(string raw) => TextUtil.StripRichText(raw);
 	}

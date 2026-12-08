@@ -58,7 +58,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes",
 					b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add("bait", BuildingSections.Order.Recipes + 40, "buildingsservice.section.bait", b => Bait(b, panel.baitPanel), panel.baitPanel);
-				sections.Add("lakes", BuildingSections.Order.Recipes + 20, null, b => Lakes(b, panel.nearbyLakesPanel));
+				sections.Add("lakes", BuildingSections.Order.Recipes + 20, null, b => Lakes(b, panel.nearbyLakesPanel), hintPart: panel.nearbyLakesPanel);
 			});
 		}
 

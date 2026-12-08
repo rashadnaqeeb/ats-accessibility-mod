@@ -220,7 +220,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 		private static void Bonuses(GraphBuilder b, BuildingsPickScreen pick) {
 			if (!GraphBuilderControls.Shown(pick.basePointsCounter)) return;
 			b.BeginStop("bonuses");
-			b.PushContext(GameData.Text("GameUI_BuildingsPickScreen_Title"));
+			b.PushContext(GameData.Text("GameUI_BuildingsPickScreen_Title"), hint: SectionHints.Of(pick.transform.Find("Content/Picked")));
 			b.Line(pick.basePointsCounter, () => BasePoints(pick)).WithDetails(Details.OfControl(pick.basePointsTooltipTrigger));
 			var bonus = pick.bonusPointsCounter.transform.parent;
 			b.Line(pick.bonusPointsCounter, () => BonusPoints(pick)).WithDetails(Details.OfControl(bonus));

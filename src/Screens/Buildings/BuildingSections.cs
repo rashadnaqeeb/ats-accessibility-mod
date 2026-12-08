@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using Eremite.Buildings.UI;
 using TMPro;
@@ -127,7 +128,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			public int Order;
 			public string NameKey;
 			public Component Part;
-			public string HintKey;
+			public Component HintPart;
 			public Action<GraphBuilder> Build;
 		}
 
@@ -142,9 +143,9 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// Pass as <paramref name="part"/> the game's sub-panel the section reads, when it has
 		/// one: most carry a header text of the game's own ("Produced Goods", "Fuel Reserves"),
 		/// already in the player's language, and that is then the spoken name instead of
-		/// <paramref name="nameKey"/>. <paramref name="hintKey"/> is a text of the game's that explains
-		/// the section, spoken after the control focus lands on.</summary>
-		public SectionList Add(string key, int order, string nameKey, Action<GraphBuilder> build, Component part = null, string hintKey = null) {
+		/// <paramref name="nameKey"/>. The game's explanation of the sub-panel is the section's hint
+		/// (<see cref="SectionHints"/>); pass <paramref name="hintPart"/> when that is on another object.</summary>
+		public SectionList Add(string key, int order, string nameKey, Action<GraphBuilder> build, Component part = null, Component hintPart = null) {
 			if (string.IsNullOrEmpty(key)) throw new ArgumentException("a section needs a key", nameof(key));
 			if (build == null) throw new ArgumentNullException(nameof(build));
 			var section = Find(key);
@@ -152,7 +153,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			section.Order = order;
 			section.NameKey = nameKey;
 			section.Part = part;
-			section.HintKey = hintKey;
+			section.HintPart = hintPart ?? part;
 			section.Build = build;
 			return this;
 		}
@@ -196,8 +197,10 @@ namespace ATSAccessibility.Screens.Buildings {
 				b.BeginStop(BuildingSections.StopKey(section.Key));
 				string name = HeaderOf(section.Part) ?? (section.NameKey != null ? Loc.T(section.NameKey) : null);
 				bool named = !string.IsNullOrWhiteSpace(name);
-				string hint = section.HintKey;
-				if (named) b.PushContext(name, null, positions: false, hint: hint != null ? () => UI.Tooltips.GameData.Text(hint) : (Func<string>)null);
+				var hint = SectionHints.Of(section.HintPart);
+				// A section with a hint and no name is a level of its own all the same.
+				if (hint != null) named = true;
+				if (named) b.PushContext(name ?? "", null, positions: false, hint: hint);
 				try {
 					section.Build(b);
 				} catch (Exception e) {

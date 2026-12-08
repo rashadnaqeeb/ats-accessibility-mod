@@ -27,7 +27,7 @@ namespace ATSAccessibility.Screens.Choices {
 			b.TextField(search.inputField, () => Loc.T("choices.wildcard.search"));
 			b.Button(search.clearButton, () => Loc.T("choices.wildcard.clear"));
 
-			b.BeginStop("buildings");
+			b.BeginStop("buildings").PushContext("", hint: SectionHints.Of(popup.content));
 			b.Dialogue(popup, "Dialogue");
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -39,6 +39,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}
+			b.PopContext();
 
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text)

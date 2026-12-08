@@ -100,7 +100,8 @@ namespace ATSAccessibility.Screens.Economy {
 		// ---- offers ----
 
 		private static void Offers(GraphBuilder b, TradeRoutesPopup popup) {
-			b.BeginStop("offers").PushContext(GameData.Text("GameUI_TradeRoutesPopup_RoutesHeader"), Loc.T("common.role.list"));
+			b.BeginStop("offers").PushContext(GameData.Text("GameUI_TradeRoutesPopup_RoutesHeader"), Loc.T("common.role.list"),
+				hint: SectionHints.Of(popup.onlyAvailableToggle.transform.parent.parent));
 			// First, so focus has a line to fall back to when the filter empties the list.
 			b.Toggle(popup.onlyAvailableToggle);
 			TownOfferState previous = null;
@@ -117,10 +118,6 @@ namespace ATSAccessibility.Screens.Economy {
 			}
 			if (previous != null) b.PopContext();
 			else b.Line("economy:routes:no_offers", () => Loc.T("economy.routes.no_offers"));
-			// The game's note on offers (the "?" under the list): its name as a line, its text on Space.
-			var help = popup.onlyAvailableToggle.transform.parent.parent.Find("TooltipTrigger");
-			if (help != null && GraphBuilderControls.Shown(help))
-				b.Line(help, () => Details.NameOfControl(help)).WithDetails(Details.OfControl(help));
 			b.PopContext();
 		}
 

@@ -40,7 +40,9 @@ namespace ATSAccessibility.Screens.Economy {
 				b.Close(popup.hideButton);
 				return;
 			}
+			b.PushContext("", hint: SectionHints.Of(popup.resultSlot));
 			Parts(b, popup);
+			b.PopContext();
 
 			b.BeginStop("result");
 			Result(b, popup);

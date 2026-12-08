@@ -19,7 +19,7 @@ namespace ATSAccessibility.Screens.Choices {
 		public BlueprintsScreen() : base(titleKey: "choices.blueprints.title", close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, ReputationRewardsPopup popup) {
-			b.BeginStop("options");
+			b.BeginStop("options").PushContext("", hint: SectionHints.Of(popup.content));
 			b.Dialogue(popup.textTyper.transform.parent, popup);
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -32,6 +32,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}
+			b.PopContext();
 
 			b.BeginStop("buttons");
 			b.Button(popup.rerollButton).WithPrice(popup.rerollPrice)

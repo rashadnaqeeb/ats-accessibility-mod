@@ -56,7 +56,7 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var slot in popup.racesPanel.slots)
 				b.Toggle(slot.toggle, () => slot.model.displayName.Text).WithDetails(Details.Of(() => slot.model))
 					.WithRefusal(() => popup.racesPanel.picked.Count >= popup.racesPanel.GetMaxRacesAmount() ? Loc.T("meta.training.max_species") : null);
-			End(b, popup.racesPanel);
+			b.PopContext();
 
 			b.BeginStop("reputation");
 			Option(b, popup.reputationPanel.reputation);
@@ -68,7 +68,7 @@ namespace ATSAccessibility.Screens.Meta {
 			Option(b, popup.seasonsPanel.drizzle);
 			Option(b, popup.seasonsPanel.clearance);
 			Option(b, popup.seasonsPanel.storm);
-			End(b, seasons);
+			b.PopContext();
 
 			Mysteries(b, popup.seasonalEffectsPanel);
 
@@ -81,16 +81,16 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var slot in popup.tradeTownsPanel.slots)
 				b.Toggle(slot.toggle, () => slot.label.text).WithDetails(() => Town(slot))
 					.WithRefusal(() => popup.tradeTownsPanel.picked.Count >= MB.Settings.customGameConfig.maxTradeTowns ? Loc.T("meta.training.max_towns") : null);
-			End(b, popup.tradeTownsPanel);
+			b.PopContext();
 
 			Begin(b, "goods", popup.goodsPanel);
 			foreach (var slot in popup.goodsPanel.slots) Good(b, slot);
-			End(b, popup.goodsPanel);
+			b.PopContext();
 
 			Begin(b, "bonuses", popup.effectsPanel);
 			foreach (var slot in popup.effectsPanel.slots)
 				b.Toggle(slot.button, () => slot.isPicked, () => Spoken.Effect(slot.model)).WithDetails(Details.Of(() => slot.model));
-			End(b, popup.effectsPanel);
+			b.PopContext();
 
 			Modifiers(b, popup.modifiersPanel);
 
@@ -98,7 +98,7 @@ namespace ATSAccessibility.Screens.Meta {
 			Begin(b, "templates", templates);
 			b.Button(popup.saveButton);
 			b.Button(popup.loadButton);
-			End(b, templates);
+			b.PopContext();
 
 			b.BeginStop("buttons");
 			b.Button(popup.embarkButton);
@@ -112,14 +112,7 @@ namespace ATSAccessibility.Screens.Meta {
 		}
 
 		private static void Begin(GraphBuilder b, string stop, Component panel)
-			=> b.BeginStop(stop).PushContext(Title(panel), Loc.T("common.role.list"));
-
-		// Some panels have an icon whose tooltip explains them: the panel's last line.
-		private static void End(GraphBuilder b, Component panel) {
-			foreach (var info in panel.GetComponentsInChildren<SimpleTooltipTrigger>(false))
-				if (info.name == "TooltipTrigger") b.Line(info, info.GetDesc);
-			b.PopContext();
-		}
+			=> b.BeginStop(stop).PushContext(Title(panel), Loc.T("common.role.list"), hint: SectionHints.Of(panel));
 
 		// One of the popup's sliders with a fixed set of values. A slider in a panel of its own has
 		// the panel's title ("Impatience") and shows only a value; the others write their name and
@@ -143,7 +136,7 @@ namespace ATSAccessibility.Screens.Meta {
 						.WithValue(() => MetaParts.Polarity(slot.slot.model.IsPositive))
 						.WithDetails(Details.Of(() => slot.slot.model));
 			}
-			End(b, panel);
+			b.PopContext();
 		}
 
 		// A good's amount: a text field that Left and Right also step. Built over the field and not
@@ -184,7 +177,7 @@ namespace ATSAccessibility.Screens.Meta {
 							.WithDetails(Details.Of(() => slot.GetEffect()));
 				b.EndGroup();
 			}
-			End(b, panel);
+			b.PopContext();
 		}
 	}
 

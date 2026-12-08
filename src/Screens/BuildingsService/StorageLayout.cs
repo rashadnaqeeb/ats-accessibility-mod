@@ -27,15 +27,15 @@ namespace ATSAccessibility.Screens.BuildingsService {
 	internal static class StorageLayout {
 		public static void Register() => BuildingSections.For<StoragePanel>((sections, panel) => {
 			sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
-			sections.Add("goods", BuildingSections.Order.Recipes, "buildingsservice.section.goods", b => Goods(b, panel));
+			sections.Add("goods", BuildingSections.Order.Recipes, "buildingsservice.section.goods", b => Goods(b, panel), hintPart: panel.transform.Find("Content/Storage"));
 			sections.Add("view", BuildingSections.Order.Recipes + 20, "buildingsservice.section.view", b => View(b, panel));
 			// The haulers' header sits under the panel's "BG" object, which no field holds.
 			sections.Add("haulers", BuildingSections.Order.Recipes + 40, "buildingsservice.section.haulers", b => Haulers(b, panel.haulersPrioPanel),
-				panel.haulersPrioPanel.transform.Find("BG"));
+				panel.haulersPrioPanel.transform.Find("BG"), panel.haulersPrioPanel);
 			// The panel holds no field for the parts of the tabs below.
 			var town = Shown<TownStatsPanel>(panel);
 			sections.Add("town", BuildingSections.Order.Recipes + 80, "buildings.section.statistics", b => Town(b, town), town);
-			sections.Add("abilities", BuildingSections.Order.Recipes + 60, null, b => Abilities(b, panel));
+			sections.Add("abilities", BuildingSections.Order.Recipes + 60, null, b => Abilities(b, panel), hintPart: Shown<CycleAbilitiesPanel>(panel));
 		});
 
 		private static T Shown<T>(StoragePanel panel) where T : Component => panel.GetComponentInChildren<T>(false);
