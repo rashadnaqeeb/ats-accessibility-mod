@@ -18,8 +18,8 @@ namespace ATSAccessibility.Map {
 
 		internal static void Register() {
 			var category = new CategorySetting("map", "map.settings", localizationKey: "map.settings");
-			_coordinates = new BoolSetting("coordinates", "map.settings.coordinates", false, "map.settings.coordinates");
-			_hexCoordinates = new BoolSetting("hexCoordinates", "map.settings.hexCoordinates", false, "map.settings.hexCoordinates");
+			_coordinates = new BoolSetting("coordinates", "map.settings.coordinates", true, "map.settings.coordinates");
+			_hexCoordinates = new BoolSetting("hexCoordinates", "map.settings.hexCoordinates", true, "map.settings.hexCoordinates");
 			_longDirections = new BoolSetting("longDirections", "map.settings.longDirections", false, "map.settings.longDirections");
 			category.Add(_coordinates);
 			category.Add(_hexCoordinates);

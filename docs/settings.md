@@ -9,7 +9,7 @@ Do it in your area's `RegisterSettings`, which runs before the saved file is rea
 1. Make a category under your area's name, with a label from your string table:
    `var category = new CategorySetting("map", "map.settings", localizationKey: "map.settings");`
 2. Add settings to it. The second argument is only a fallback; pass the string key there as well.
-   `category.Add(new BoolSetting("coordinates", "map.settings.coordinates", false, "map.settings.coordinates"));`
+   `category.Add(new BoolSetting("coordinates", "map.settings.coordinates", true, "map.settings.coordinates"));`
 3. Put it in the tree: `ModSettings.Root.Add(category);`
 4. Keep the setting in a static field and read `.Value` when you need it. Set the field to null when the module unloads.
 

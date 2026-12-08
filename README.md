@@ -102,7 +102,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 - Shift+I: its full details.
 - F2: what it looks like. On empty ground, what the land looks like in this season.
 - Enter: open what is on the tile. On a tree, start marking trees.
-- K: your coordinates. The Ancient Hearth is 0, 0. To hear them with every tile, turn that on in the mod menu, under Settings, Map.
+- K: your coordinates. The Ancient Hearth is 0, 0. You hear them with every tile too, which you can turn off in the mod menu, under Settings, Map.
 - H: go to the Ancient Hearth. Alt+H: hear the way to it.
 
 ### Time
