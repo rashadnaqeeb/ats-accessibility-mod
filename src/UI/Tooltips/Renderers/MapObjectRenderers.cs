@@ -203,7 +203,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Line(GameData.Text("GameUI_ResourceTooltip_Charges_Unlimited"));
 			if (!quick) doc.Text(model.description.Text);
 			if (model.water != null)
-				doc.Line(Loc.T("tooltips.mapobject.produces", new { good = model.water.displayName.Text }), model.water.good);
+				doc.Fact(Loc.T("tooltips.recipe.makes"), model.water.displayName.Text, model.water.good);
 		}
 	}
 
@@ -252,7 +252,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>The main product with its amount, linked to the good.</summary>
 		internal static void Produces(DetailsDoc doc, GoodRef production) {
 			if (production == null || production.good == null) return;
-			doc.Line(Loc.T("tooltips.mapobject.produces", new { good = Details.NameOf(production) }), production);
+			doc.Fact(Loc.T("tooltips.recipe.makes"), Details.NameOf(production), production);
 		}
 
 		/// <summary>Each extra product with its chance, as the tooltip's chance slots show.</summary>

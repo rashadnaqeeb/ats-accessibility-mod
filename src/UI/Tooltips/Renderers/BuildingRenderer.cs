@@ -56,7 +56,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (live && building.BuildingState.isSleeping) doc.Line(Loc.T("tooltips.building.paused"));
 
 			if (model.category != null)
-				doc.Fact(Loc.T("tooltips.category"), model.category.displayName.Text);
+				doc.Line(model.category.displayName.Text);
 
 			if (!live) {
 				if (settled) {
@@ -298,9 +298,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!owned.TryGetValue(made, out int best))
 				return Loc.T("tooltips.building.recipe_new", new { recipe = name });
 			if (best < grade.level)
-				return Loc.T("tooltips.building.recipe_better", new { recipe = name, owned = Icons.Stars(best) });
+				return Loc.T("tooltips.building.recipe_better", new { recipe = name, best = GameData.Text("GameUI_BuildingSlotTooltip_RecipesHeader"), owned = Icons.Stars(best) });
 			if (best > grade.level)
-				return Loc.T("tooltips.building.recipe_worse", new { recipe = name, owned = Icons.Stars(best) });
+				return Loc.T("tooltips.building.recipe_worse", new { recipe = name, best = GameData.Text("GameUI_BuildingSlotTooltip_RecipesHeader"), owned = Icons.Stars(best) });
 			return name;
 		}
 
@@ -344,7 +344,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!best.TryGetValue(name, out int known) || level > known) best[name] = level;
 		}
 
-		// A house: its places, with the bonuses of this game in a settlement, who lives in it and
+		// A house: its residents out of its places, with the bonuses of this game in a settlement, who lives in it and
 		// the needs it serves.
 		private static void Housing(BuildingModel model, Building building, DetailsDoc doc) {
 			if (!(model is HouseModel house)) return;
@@ -353,7 +353,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				places = building is House lived
 					? GameMB.EffectsService.GetHouseCapacity(lived)
 					: GameMB.EffectsService.GetHouseCapacity(house);
-			doc.Fact(Loc.T("tooltips.building.places"), places.ToString());
+			doc.Line(GameData.Text("GameUI_HousePanel_ResidentsCounter", building is House home ? home.state.residents.Count : 0, places));
 			doc.List(Loc.T("tooltips.building.species"), house.housingRaces, race => race.displayName.Text);
 			doc.List(Loc.T("tooltips.building.needs"), house.servedNeeds, need => need.DisplayName);
 		}
@@ -374,7 +374,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (model is DecorationModel decoration && decoration.activeEffects != null)
 				foreach (EffectModel effect in decoration.activeEffects)
 					if (effect != null)
-						doc.Line(Loc.T("tooltips.building.effect", new { effect = OrderRenderer.FullLine(effect) }), effect);
+						doc.Line(OrderRenderer.FullLine(effect), effect);
 		}
 
 		// The upgrade levels with their cost and perks: for a model where the encyclopedia shows

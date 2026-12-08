@@ -50,7 +50,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (var race in MB.StaticRecipesService.GetRacesWithNeedFor(model.Name)) named.Add(race);
 			doc.Text(Availability.Say(Screens.Guidance.OperatingTexts.Good(model)), named);
 			if (model.category != null)
-				doc.Fact(Loc.T("tooltips.category"), model.category.displayName.Text);
+				doc.Line(model.category.displayName.Text);
 
 			if (GameData.InSettlement) {
 				if (model.showStorageAmount)

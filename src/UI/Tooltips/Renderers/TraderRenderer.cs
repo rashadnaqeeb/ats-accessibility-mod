@@ -142,10 +142,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			// Some traders can only be attacked once an effect allows it; outside a settlement
 			// only the trader's own setting is known.
 			bool can = GameData.InSettlement ? GameMB.EffectsService.CanAttackTrader(model) : model.canAssault;
-			if (can) {
-				doc.Line(Loc.T("tooltips.trader.can_assault"));
-				return;
-			}
+			if (can) return;
 			string reason = SpeciesText.Of(model.assaultLockedTooltipText);
 			if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(reason))) doc.Line(Loc.T("tooltips.trader.cannot_assault"));
 			else doc.Text(reason);

@@ -117,8 +117,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Fact(SpeciesText.Label(HomelessKey), villagers.GetHomelessAmount(name).ToString());
 			if (!race.canBeFavored)
 				doc.Line(GameData.Text(Texts.UI.FavoringButtonTexts.TooltipCantBeFavored_Desc));
-			else
-				doc.Line(Loc.T(resolve.IsFavored(name) ? "tooltips.species.favored" : "tooltips.species.not_favored"));
+			else if (resolve.IsFavored(name))
+				doc.Line(Loc.T("tooltips.species.favored"));
 		}
 
 		// What the game's resolve bar tooltip shows.

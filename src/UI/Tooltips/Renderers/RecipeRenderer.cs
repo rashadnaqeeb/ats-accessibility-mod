@@ -53,17 +53,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var product = Recipes.Product(thing, out int amount);
 			if (product != null) {
 				amount = Recipes.Produced(thing, building, product, amount);
-				doc.Line(Loc.T("tooltips.recipe.makes", new { good = Recipes.Amount(product, amount) }), product);
+				doc.Fact(Loc.T("tooltips.recipe.makes"), Recipes.Amount(product, amount), product);
 			}
 
 			var need = Recipes.Need(thing);
-			if (need != null) {
-				// The game's own words for a service that takes no goods, as an institution's
-				// description writes them after the need's name.
-				string name = need.DisplayName;
-				if (!Recipes.ConsumesGoods(thing)) name += GameData.Text("Building_Institutions_FreeRecipeDescriptionSuffix");
-				doc.Line(Loc.T("tooltips.recipe.serves", new { need = name }), need);
-			}
+			// The game's own words for a service that takes no goods, as an institution's description
+			// writes them after the need's name.
+			if (need != null && !Recipes.ConsumesGoods(thing))
+				doc.Line(need.DisplayName + " " + GameData.Text("Building_Institutions_FreeRecipeDescriptionSuffix").Trim(), need);
 
 			Times(thing, building, doc);
 
@@ -90,6 +87,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (makers.Count == 0) return;
 			// The game's words, from the descriptions of its goods.
 			string where = string.Join(", ", names);
+			if (need != null) makers.Insert(0, need);
 			doc.Line(need != null ? Loc.T("tooltips.recipe.used_at", new {
 					need = Localization.LocalizationManager.Language == "en" ? need.DisplayName.ToLowerInvariant() : need.DisplayName, buildings = where })
 				: thing is WorkshopRecipeModel ? Loc.T("tooltips.recipe.produced_in", new { buildings = where })
@@ -108,7 +106,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					return;
 				case HearthNeedRecipeModel hearth:
 					if (hearth.isGoodConsumed && hearth.requiredGood != null && hearth.requiredGood.good != null)
-						doc.Line(Loc.T("tooltips.recipe.uses", new { goods = Details.NameOf(hearth.requiredGood) }),
+						doc.Fact(Loc.T("tooltips.recipe.uses"), Details.NameOf(hearth.requiredGood),
 							hearth.requiredGood);
 					return;
 			}
@@ -120,7 +118,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var links = new List<object>();
 			foreach (GoodRef alternative in set.goods)
 				if (alternative != null && alternative.good != null) links.Add(alternative);
-			doc.Line(Loc.T("tooltips.recipe.uses", new { goods }), links.ToArray());
+			doc.Fact(Loc.T("tooltips.recipe.uses"), goods, links.ToArray());
 		}
 
 		private static void Times(object thing, Building building, DetailsDoc doc) {

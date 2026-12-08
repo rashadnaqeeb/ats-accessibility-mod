@@ -470,13 +470,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				|| (model.hasOrder && model.orderModel != null);
 		}
 
-		/// <summary>One goods slot: the good it takes, or the goods it takes one of.</summary>
+		/// <summary>One goods slot: "20 Wood or 10 Planks".</summary>
 		internal static void Needs(DetailsDoc doc, GoodsSet set) {
 			if (set == null || set.goods == null) return;
-			int count = 0;
+			var links = new List<object>();
 			foreach (GoodRef good in set.goods)
-				if (good != null && good.good != null) count++;
-			doc.List(set.goods, goods => Loc.T(count > 1 ? "tooltips.relic.needs_one_of" : "tooltips.relic.needs", new { goods }));
+				if (good != null && good.good != null) links.Add(good);
+			if (links.Count > 0) doc.Line(GoodsSetRenderer.NameOf(set), links.ToArray());
 		}
 
 		internal static void WorkingEffects(DetailsDoc doc, RelicDecision decision) {

@@ -17,7 +17,7 @@ After changing, renaming or removing an English string, run `python3 tools/strin
 
 ## The game's words
 
-The player hears only words the game shows players, never the names the code uses. On the owner's Mac, the game's whole English text is in `~/ats-rig/game-texts/en.json`, with one file per language beside it. Elsewhere, look in the game itself. Look a term up there before writing it, and when translating, use the word the game uses in that language.
+The player hears only words the game shows players, never the names the code uses. Wording of the mod's own is almost always worse than the game's: write some only when the game has no words for the thing, keep it terse, and never restate in it what a game text beside it says. On the owner's Mac, the game's whole English text is in `~/ats-rig/game-texts/en.json`, with one file per language beside it. Elsewhere, look in the game itself. Look a term up there before writing it, and when translating, use the word the game uses in that language.
 
 Where the game has a text for exactly the same thing, do not write a string: name the game's text. The value is `@`, the game's key, a space, and the English words:
 

@@ -74,20 +74,22 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var need = Model(thing, out var race);
 			if (need == null || need.effect == null) return;
 
-			if (need.presentation != null) doc.Text(Availability.Say(need.Description));
-			else doc.Text(need.effect.description.Text);
-			if (need.category != null)
-				doc.Fact(Loc.T("tooltips.category"), need.category.displayName.Text);
-
+			// The game's description says what the need takes and where it is fulfilled: those words
+			// are the links.
 			var good = need.referenceGood;
 			if (good == null && need.presentation is GoodPresentationModel shown) good = shown.good;
-			if (good != null)
-				doc.Line(Loc.T("tooltips.need.good", new { good = good.displayName.Text }), good);
-
-			// The game has two small hearths of one name: the first, the one that can be built, stands for both.
-			var named = new HashSet<string>();
-			foreach (var building in ServedIn(need))
-				if (named.Add(building.displayName.Text)) doc.Line(Loc.T("tooltips.need.fulfilled_in", new { building = Availability.Name(building) }), building);
+			var served = ServedIn(need);
+			var named = new List<object>(served);
+			if (good != null) named.Add(good);
+			doc.Text(need.presentation != null ? Availability.Say(need.Description) : need.effect.description.Text, named);
+			var linked = new HashSet<object>();
+			foreach (var line in doc.Lines)
+				foreach (var link in line.Links) linked.Add(link.Thing);
+			// Houses, which the description names in the plural, and buildings it leaves out.
+			doc.List(served.FindAll(building => !(building is HearthModel) && !linked.Contains(building)),
+				buildings => buildings, building => Availability.Name(building));
+			if (need.category != null)
+				doc.Line(need.category.displayName.Text);
 
 			if (SpeciesText.Present(race)) {
 				RenderFor(race, need, doc);

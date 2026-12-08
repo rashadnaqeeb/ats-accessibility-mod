@@ -46,7 +46,6 @@
     "one": "{count} Wildfire Essence",
     "other": "{count} Wildfire Essence"
   },
-  "03f66b39fd228111": "Not favored",
   "03fa67e7fe21d67b": {
     "one": "{count} Hungry Mistworm",
     "other": "{count} Hungry Mistworms"
@@ -73,7 +72,6 @@
   "0535eef47c7b4e95": "Event: {name}",
   "05a0016b16c98685": "Maximum species selected",
   "05cf4b808fc55395": "Move cursor north-west",
-  "0684fe2020eb54d9": "Produces {good}",
   "069a044f0b4b32ee": {
     "one": "{count} Feast Hall",
     "other": "{count} Feast Halls"
@@ -84,7 +82,6 @@
   "0757be2f06bdbf09": "impassable",
   "075c4271224a1f6e": "trader accepts",
   "075eef08b31ffdc5": "Range: {count}",
-  "07892edc8629046f": "Seeded with {crop}",
   "078d987061445426": "Acute",
   "07b568af3e93eb8e": "No free {species} workers",
   "08351dfff41ee36f": "{count} {species}",
@@ -93,6 +90,7 @@
     "one": "{count} Bleeding Tooth Mushroom (Large)",
     "other": "{count} Bleeding Tooth Mushrooms (Large)"
   },
+  "08bb05798adbd49e": "{effect}, workers needed: {workers}",
   "08d5ff9c09d67717": {
     "one": "Unmarked {count} tree",
     "other": "Unmarked {count} trees"
@@ -175,6 +173,7 @@
     "other": "{count} Stone Nodes (Large)"
   },
   "11cfa62adc084c53": "@GameUI_MainStoragePanel_Header_Good Goods",
+  "11e6a12c56aad74a": "{recipe}, better, {best} {owned}",
   "123a9ac079c43e8d": "Year changed",
   "123d9f1140057a48": "Deliver {order}",
   "123f5a03887ceb8e": {
@@ -203,7 +202,6 @@
   "154d586ebbfe548d": "Complete previous level first",
   "15514ae906f77c10": "Show in recipes",
   "15553c64a9a3b0ed": "All species",
-  "1564fdcf9d41815a": "Needs one of: {goods}",
   "156ba46a7986816e": "Place building, or select",
   "15c8179985846c45": {
     "one": "{count} Herbalists' Camp",
@@ -446,7 +444,6 @@
   "2c0c7097e949cf8f": "Small Gathering Nodes",
   "2c6c68eb3c058872": "Pause/unpause from any menu",
   "2cabe4ae9b3d9638": "{amount} {good} for {price} {currency}",
-  "2d0f3ae8198c0300": "10-minute average",
   "2d3a636956eead15": "None marked",
   "2d68188a02a9d19e": "Scanner: distance and direction to entry",
   "2da7b7c3e8db64cc": {
@@ -553,7 +550,6 @@
     "one": "{count} Herb Node (Large)",
     "other": "{count} Herb Nodes (Large)"
   },
-  "38e691736b90ca91": "Choosing a penalty raises this condition's rating",
   "38f2b2942ef6568b": {
     "one": "{count} Algae Pond (Small)",
     "other": "{count} Algae Ponds (Small)"
@@ -679,7 +675,6 @@
     "one": "{count} Algae Pond (Large)",
     "other": "{count} Algae Ponds (Large)"
   },
-  "4505af92e2834d73": "Not active",
   "4537a30f30526db1": "first corner",
   "45571a4cf4b417ce": "set to {level}",
   "455e3bbfebc15fc3": {
@@ -700,7 +695,6 @@
   },
   "4610cad515389634": "Text field",
   "4637d3572e1bb749": "Citadel resources from any world map menu",
-  "4642dc6b4c871061": "Needs served",
   "464ee6cc13713f10": "ATS Accessibility {version}",
   "4657912180d34c7f": "Needed by: {species}",
   "4659cc046ab88b65": {
@@ -792,7 +786,6 @@
   "4ceb7b836ae33408": "Reset {what}",
   "4cf2780ba56270f4": "Type amount",
   "4d1c6104f6f0489b": "Go to goods",
-  "4d215b5681d791fd": "Fulfilled in {building}",
   "4d5aa65cc720e944": "Hint text",
   "4dc8d320816f5d2c": "{altar}: pick available until the storm ends",
   "4ddb3e96801a1ee2": "completed",
@@ -848,6 +841,7 @@
     "other": "{count} Haunted Lizard Houses"
   },
   "518653530449cca8": "Cycle",
+  "51d634e66deeb8ee": "Level {level}, cost {goods}",
   "51e31500c971c0bd": {
     "one": "{count} Clearance Water",
     "other": "{count} Clearance Water"
@@ -903,6 +897,7 @@
   "553ffc9f4fe1c13e": "Numpad 1",
   "55490a4bf3a8e8cb": "Up",
   "55e0742c14913a6a": "{good}: {delivered} of {required} delivered, {stored} in storage",
+  "5669bede062d4b5b": "Sown with {crop}",
   "56779242abf3e51d": "Section Sign",
   "568102b94d4671e5": "Long compass directions",
   "568348631eee5124": "Decision {number}",
@@ -1068,7 +1063,6 @@
     "other": "{count} Deep Ponds"
   },
   "6777265368910530": "Placing {name}, {shape}",
-  "67a24fe5804356b1": "{recipe}, worse, you have {owned}",
   "67b687697bd8bcb1": "Custom scanner categories, settlement",
   "67e6ab950d61ea25": {
     "one": "{count} Thunderfish Pond (Large)",
@@ -1087,7 +1081,6 @@
   },
   "691661b386fd34d0": "expanded",
   "692f3a32232aad99": "No farms in range",
-  "694c63cb3d30d4b7": "Upgrade {level}",
   "6960870cff5d9565": "Orders ready to deliver",
   "696f52e5d1794d1b": "Blueprint",
   "6973dddd3ef9cb6a": "blocked",
@@ -1275,6 +1268,7 @@
     "one": "{count} Rain Spirit Totem",
     "other": "{count} Rain Spirit Totems"
   },
+  "7d6f1824652e6ebc": "{good}, {stored} in storage",
   "7d718b868b465506": "{decision}, chosen",
   "7db7781a1b9947cb": {
     "one": "{count} Homestead",
@@ -1341,7 +1335,6 @@
   "869c25668a204c41": "{order}, delivered",
   "86b1c5829812568c": "Glade revealed",
   "8730d3c2022abf1f": "Latest",
-  "875ade167afe0c2c": "Makes {good}",
   "8775d14f4ae137fd": {
     "one": "{count} Lamp",
     "other": "{count} Lamps"
@@ -1701,7 +1694,6 @@
     "one": "{count} Overgrown Stone Node (Large)",
     "other": "{count} Overgrown Stone Nodes (Large)"
   },
-  "aa1741ac7d66ad26": "Uses {goods}",
   "aa1a88fb4b9e388e": "Cannot pause now",
   "aa1f08df42f99c2d": "Go to status",
   "aa44d756f7272023": "{need}, {count} of {population}",
@@ -1717,7 +1709,6 @@
   "ab0a330376a8011b": "{won} of {played} games won",
   "ab1504322a1aec98": "All engines stopped",
   "ab224c7b597973d4": "Highest {max}, lowest {min}",
-  "ab51b620485cc0da": "Harvest time",
   "ab54b2cef7677810": "{count} due",
   "ab715e58bd40bb7c": {
     "one": "{count} Guild House",
@@ -1731,6 +1722,7 @@
   },
   "ac310d9bf2976b2e": "Pause/unpause",
   "ac549c250b476176": "Under construction",
+  "ac7c949f1211b781": "Inactive",
   "ac86ef8a4531ca9a": "Plague ended",
   "ac8eb50e1a816e8a": {
     "one": "{count} Fallen Human Explorers",
@@ -1752,8 +1744,6 @@
     "other": "{count} Overgrown Stone Nodes (Small)"
   },
   "ad6173859d5ebf8c": "Removed {name}",
-  "ad6b2b0c467c5f2e": "Upgrade {level}, costs {goods}",
-  "ad72de79a5e77ad3": "Wants: {goods}",
   "ad9a67fefa847de8": "se",
   "adaf59ee39cdfcc7": {
     "one": "{count} Haunted Brewery",
@@ -1810,13 +1800,12 @@
   },
   "b26e43074a2a6ab2": "Cannot be attacked",
   "b280033d0dc85ae2": "{need} {name}, {have} in storage",
-  "b2c9a2074f9b67b5": "Effect: {effect}",
   "b2df6e47cf625731": "adding one more raises hostility",
   "b2e5773c04cd5024": "Buys: {goods}",
   "b329ff7877fe5dfa": "needs a geyser",
-  "b336ab6f7d14464f": "Planting time",
   "b33cc30a99fdc6fd": "Revealed Locations",
   "b353c86ecca83ccd": "leaving",
+  "b38ae2c5b84529e8": "Average",
   "b3bf1f04fd746781": "Editing {label}, {value}. {escape} to finish",
   "b42c61a7696c4b3c": {
     "one": "{count} Toolshop",
@@ -1926,7 +1915,6 @@
   "c001caa85382fbec": "Now, you will have to build a Woodcutters' Camp. Press {next} until {stop}, type the building's name and press {press}. Then choose a place with the arrow keys and press {place}. The read me has more building instructions. The rest of this tutorial involves completing orders, which you can open with {orders}. This is the last tooltip.",
   "c014ee37d0d80ca2": "ready in {time}",
   "c05c69fe7e2b84c8": "{ore}, {charges} of {max} charges",
-  "c0750c7a0129aa78": "Effect: {effect}, workers needed: {workers}",
   "c08431714df238ca": "Remove worker",
   "c0866595ce473e6e": "Favored",
   "c0d7282c155c245d": "{number}, {reason}, {offer}",
@@ -2027,7 +2015,6 @@
   "c9a2fabf7184e253": "Locked, requires {order}",
   "c9c66fa6819a243a": "@GameUI_BuildingPanel_SleepButton_Label_Sleep Deactivate",
   "c9cd78ce85fb31da": "@GameUI_BuildingPanel_Tabs_Main_Institution Services",
-  "c9d78a7138769d6c": "Needs {good}, {stored} in storage",
   "ca184496974204a0": "Unavailable",
   "ca3de5f46286d8a8": {
     "one": "{count} Corrupted Caravan",
@@ -2103,7 +2090,6 @@
     "other": "{count} Copper Veins"
   },
   "d248676ace66ae29": "May sell: {goods}",
-  "d258c612c1364afa": "{recipe}, better, you have {owned}",
   "d26231330f42b91d": {
     "one": "{count} alternative",
     "other": "{count} alternatives"
@@ -2112,7 +2098,6 @@
     "one": "{count} minute",
     "other": "{count} minutes"
   },
-  "d2c5ddd1306e8e74": "Serves {need}",
   "d2d75f424d37a2e4": {
     "one": "{count} Ale",
     "other": "{count} Ale"
@@ -2177,7 +2162,6 @@
   "d76e198967432d97": "{items}, closest {way}",
   "d78be5d87dea0237": "No offers",
   "d7ad34a4879629cc": "Game events",
-  "d7c3564da392adc4": "Needs {goods}",
   "d7cbbb688b2e506c": "selected",
   "d836bc3932a416d3": {
     "one": "{count} Small Fishing Hut",
@@ -2260,6 +2244,7 @@
   },
   "e0d98dc324387a54": "slider",
   "e0e1aa3357221c0f": "Produce {good}",
+  "e138da8a27c68fbc": "{recipe}, worse, {best} {owned}",
   "e159b06187d369a0": "Paused",
   "e199582fcf4e1ec9": {
     "one": "{count} Enriched Fuel",
@@ -2393,10 +2378,8 @@
     "other": "{count} Brickyards"
   },
   "eb3f1c6f3aba8be7": "Unknown voice",
-  "eb5cfb73677d98eb": "Places",
   "eb6a258a811edacf": "Consumption allowed",
   "eb770ccdbade8a3a": "rising to {target}",
-  "eb7e2499897346fa": "Fulfilled with {good}",
   "eba4a6e1a4b77030": "Move cursor north",
   "ebc7b9932d894c8e": {
     "one": "{count} Fishmen Totem",
@@ -2469,7 +2452,6 @@
     "one": "{count} second",
     "other": "{count} seconds"
   },
-  "f2b06dceaabceea3": "Completed, reward not collected",
   "f2c472a2980c0561": "Not enough: {goods}",
   "f34ba9fc922c5020": "Random name",
   "f34f5880a691d3be": {
@@ -2544,7 +2526,6 @@
   "f939ae3d30c69e33": "Equals",
   "f950512b7c3982cf": "Speed 3x",
   "f95fe4815b80f8a8": "rewards: {count}",
-  "f96951b656832045": "Can be attacked",
   "f98dc6b2abf96d96": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
   "f9f4bf89d678ccdd": "Open cycle summary",
   "fa074c82253431bb": {

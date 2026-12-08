@@ -180,7 +180,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Line(field.Biome.displayName.Text);
 			var wanted = field.Biome.wantedGoods;
 			if (wanted == null || wanted.Length == 0 || !MB.MetaPerksService.AreTradeRoutesEnabled()) return;
-			doc.List(wanted, goods => Loc.T("tooltips.worldfield.wants", new { goods }));
+			doc.List(Loc.T("tooltips.worldfield.wants"), wanted);
 		}
 
 		// WorldFieldSealTooltip, or the shorter WorldFieldIronmanSealTooltip in the Queen's Hand
