@@ -94,7 +94,7 @@ namespace ATSAccessibility.Map {
 			if (tile != null && !UI.Tooltips.Details.SayQuick(DetailsThing(tile))) Speak(Loc.T("maptools.range.nothing"));
 		}
 
-		/// <summary>Shift+I or F1 on a tile: speak a one-line detail, or open the details reader over the map.</summary>
+		/// <summary>Shift+I on a tile: speak a one-line detail, or open the details reader over the map.</summary>
 		public static void OpenDetails(TileInfo tile) {
 			if (tile != null) UI.Tooltips.Details.Open(DetailsThing(tile));
 		}
@@ -169,7 +169,7 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
 
 			Keys.Register(Actions.Details, "map.bind.tile.details", () => OpenDetails(Cursor.Tile))
-				.AddBinding(Key.I, shift: true).AddBinding(Key.F1);
+				.AddBinding(Key.I, shift: true);
 			Keys.Register(Actions.Info, "map.bind.tile.info", () => SayInfo(Cursor.Tile)).AddBinding(Key.I);
 			Keys.Register(Actions.Look, "common.bind.look", () => SayLook(Cursor.Tile)).AddBinding(Key.F2);
 			Keys.Register(Actions.Activate, "map.bind.tile.activate", Activate)

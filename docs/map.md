@@ -81,7 +81,7 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 
 ## Details
 
-- I on a tile or hex (also F1 in the settlement) calls `SettlementMap.OpenDetails(tile)` or `HexMap.OpenDetails(hex)`, which hand the game's live object to `Details.Open` (`src/UI/Tooltips`). One plain line is spoken; anything longer opens the details reader over the map, and Escape returns.
+- I on a tile or hex calls `SettlementMap.OpenDetails(tile)` or `HexMap.OpenDetails(hex)`, which hand the game's live object to `Details.Open` (`src/UI/Tooltips`). One plain line is spoken; anything longer opens the details reader over the map, and Escape returns.
 - The object for a tile is `SettlementMap.DetailsThing(tile)`: the glade state under fog, else what stands on the tile, else the ground. For a hex it is the `WorldField`.
 - The map writes no details text. A kind that reads wrong is fixed in its renderer.
 

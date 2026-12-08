@@ -11,7 +11,7 @@ namespace ATSAccessibility.UI {
 	/// it, and reads labels and values live. The factories for the game's own controls live in
 	/// <c>src/UI/Controls</c> and build on these.
 	///
-	/// Details (Space, F1) are not a factory parameter: set <see cref="NodeVtable.OnDetails"/> on the
+	/// Details (Space) are not a factory parameter: set <see cref="NodeVtable.OnDetails"/> on the
 	/// returned vtable.
 	/// </summary>
 	public static class GraphNodes {

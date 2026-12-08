@@ -5,7 +5,7 @@ using ATSAccessibility.UI.Graph;
 
 namespace ATSAccessibility.UI.Tooltips {
 	/// <summary>
-	/// The details reader: one page of lines to arrow through, opened with Space or F1 on a
+	/// The details reader: one page of lines to arrow through, opened with Space on a
 	/// focused thing. A page is a child screen of whatever was focused, so opening a line's own
 	/// details pushes another page on top and Escape goes back one, to the line it was opened
 	/// from.

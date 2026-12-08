@@ -48,7 +48,7 @@ Not copied from WOTR: sonar, wall tones, room maps, positional audio, party and 
 - Tab and Shift+Tab: next and previous part of the screen.
 - Enter: press (the left click). Also flips toggles.
 - Backspace: the right click, where the game has one.
-- Space or F1: read the details (tooltip).
+- Space: read the details (tooltip).
 - Home and End: first and last. Letters: type-ahead. Escape: back.
 
 Focus follows the thing, not its position. If the game changes a list under you, you stay on the same item, or land on its neighbour and hear it. A value that changes while you are on it is spoken.

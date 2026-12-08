@@ -12,7 +12,7 @@ namespace ATSAccessibility.UI {
 	///
 	/// The keys every menu shares: arrows move (Left and Right also expand, collapse and move in and
 	/// out of trees), Tab and Shift+Tab move between stops, Enter presses (and flips a toggle),
-	/// Backspace is the right click, Space or F1 reads the details, Left and Right adjust (with Shift a
+	/// Backspace is the right click, Space reads the details, Left and Right adjust (with Shift a
 	/// large step), Home and End jump, letters run the type-ahead, Escape goes back. Left and Right
 	/// adjust any node that has an adjust behaviour, before any navigation, so screens keep such a
 	/// node out of tables.

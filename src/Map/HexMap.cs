@@ -126,7 +126,6 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Home, "map.bind.hex.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
 			Keys.Register(Actions.Coordinates, "map.bind.hex.coordinates", Cursor.AnnouncePosition).AddBinding(Key.K);
 			Keys.Register(Actions.ToggleCoordinates, "map.bind.hex.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
-			// F1 stays free here: on the world map it is the tutorials list.
 			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I, shift: true);
 			Keys.Register(Actions.Info, "map.bind.hex.info", () => SayInfo(Cursor.Hex)).AddBinding(Key.I);
 			Keys.Register(Actions.Look, "common.bind.look", () => SayLook(Cursor.Hex)).AddBinding(Key.F2);

@@ -56,7 +56,7 @@ These work the same in every menu, window and panel.
 - Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can. On a priority for building or gathering, Shift changes every one of that kind instead.
 - Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down. In a window with only one thing to press, Enter works from any line. With nothing to press, it closes the window.
 - Backspace: the game's right click, where it has one. For example, it takes a worker out of a slot.
-- Space or F1: read the details of what you are on.
+- Space: read the details of what you are on.
 - F2: hear what it looks like.
 - Home and End: first and last item.
 - Ctrl+Up and Ctrl+Down: jump between the headings of a list, such as Video and Sound in the options.
@@ -100,7 +100,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 - Arrows: move the cursor one tile.
 - Ctrl+arrows: skip to the next different tile, and say how many tiles that was.
 - I: quick info on what is on the tile, such as construction progress, workers, or the charges left in a resource.
-- Shift+I or F1: its full details.
+- Shift+I: its full details.
 - F2: what it looks like. On empty ground, what the land looks like in this season.
 - Enter: open what is on the tile. On a tree, start marking trees.
 - K: your coordinates. The Ancient Hearth is 0, 0.

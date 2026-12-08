@@ -238,11 +238,11 @@ For another widget of this kind (a `Tooltip` subclass the game keeps in its tool
 
 To test without a keyboard: Enter on the node, set the field's `text` by eval (the change is echoed), then call `DeactivateInputField()` on it.
 
-## Details (Space and F1)
+## Details (Space)
 
 This section is K2's, who owns `src/UI/Tooltips`.
 
-Space or F1 on a node runs its `NodeVtable.OnDetails`. A screen never writes tooltip text and never speaks details itself. It sets the slot from `ATSAccessibility.UI.Tooltips.Details`, usually with `.WithDetails(...)` on the node:
+Space on a node runs its `NodeVtable.OnDetails`. A screen never writes tooltip text and never speaks details itself. It sets the slot from `ATSAccessibility.UI.Tooltips.Details`, usually with `.WithDetails(...)` on the node:
 
 - `Details.Of(model)`: the node shows a thing the game has an object for. Pass the game's own object as is: `GoodModel`, `Good`, `GoodRef`, `GoodsSet`, `BuildingModel`, a live `Building`, `RecipeModel`, `EffectModel`, `RaceModel`, `NeedModel`, `OrderModel`, `OrderState`, `OrderPickState`, `TraderModel`, `TraderVisitState`, `RelicModel`, a live `Relic`, `ModifierModel`, a seasonal effect model, a map object, a villager.
 - `Details.Of(() => slot.model)`: the same when the object under the node can be replaced: it is looked up when the key is pressed.

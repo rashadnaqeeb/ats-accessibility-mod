@@ -125,7 +125,7 @@ namespace ATSAccessibility.UI.Graph
         /// player types into), so holding it keeps deleting.</summary>
         public bool SecondaryRepeats;
 
-        /// <summary>Optional. Read / open the control's details (Space, F1). The action owns the whole
+        /// <summary>Optional. Read / open the control's details (Space). The action owns the whole
         /// behavior (speak, or open the drill-in details reader), so the core stays game-agnostic.</summary>
         public Action OnDetails;
 

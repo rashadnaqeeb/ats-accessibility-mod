@@ -1,6 +1,6 @@
 # Details and tooltips
 
-What the player hears on Space or F1.
+What the player hears on Space.
 
 ## The parts
 

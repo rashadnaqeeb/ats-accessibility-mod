@@ -18,7 +18,7 @@ namespace ATSAccessibility.Screens {
 		private readonly List<string> _options;
 		private readonly int _current;
 		private readonly Action<int> _onSelect;
-		private readonly Action<int> _details; // optional: Space/F1 on option i (owns the whole behavior)
+		private readonly Action<int> _details; // optional: Space on option i (owns the whole behavior)
 
 		public ChoiceSubmenuScreen(string title, List<string> options, int current, Action<int> onSelect,
 			Action<int> details = null) {
@@ -32,7 +32,7 @@ namespace ATSAccessibility.Screens {
 		/// <summary>Open the list as a child of the focused screen. <paramref name="current"/> is the
 		/// index focus starts on (-1 for none); <paramref name="onSelect"/> gets the picked index (the
 		/// caller sets the live control); <paramref name="details"/>, when given, is an option's
-		/// Space/F1.</summary>
+		/// Space.</summary>
 		public static void Open(string title, List<string> options, int current, Action<int> onSelect,
 			Action<int> details = null) {
 			ScreenManager.Current?.PushChild(new ChoiceSubmenuScreen(title, options, current, onSelect, details));
