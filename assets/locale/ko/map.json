@@ -94,6 +94,7 @@
   },
   "map.hex.event": "이벤트: {name}",
   "map.hex.out_of_reach": "범위 밖",
+  "map.hex.fogged": "안개 속",
   "map.hex.refused": "이용 불가",
   "map.hex.refused.final_played": "이미 도전한 봉인",
   "map.hex.refused.fragments": "봉인 조각 {need}개 필요, 보유 {have}개",

@@ -117,7 +117,7 @@ namespace ATSAccessibility.Map {
 				var model = MB.Settings.GetWorldEvent(state.GetRevealedEvent(hex.Position).model);
 				return Loc.T("map.hex.event", new { name = model.displayName.Text });
 			}
-			if (!map.IsRevealed(hex.Position)) return Loc.T("map.hex.unexplored");
+			if (!map.IsRevealed(hex.Position)) return Loc.T("map.hex.fogged");
 			if (!map.HasAnyPathTo(hex.Field)) return Loc.T("map.hex.out_of_reach");
 			if (map.CanBePicked(hex.Field)) return null;
 			return RefusalText(hex);
@@ -142,7 +142,7 @@ namespace ATSAccessibility.Map {
 			if (hex.HasModifier) return Loc.T("map.hex.refused.modifier");
 			// The last ring before the fog can be read but not settled, however far a caravan goes: the
 			// game finds no path to it.
-			if (!map.IsRevealed(hex.Position)) return Loc.T("map.hex.unexplored");
+			if (!map.IsRevealed(hex.Position)) return Loc.T("map.hex.fogged");
 			if (!map.HasAnyPathTo(hex.Field)) return Loc.T("map.hex.out_of_reach");
 			return RefusalText(hex);
 		}

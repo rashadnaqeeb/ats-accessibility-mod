@@ -94,6 +94,7 @@
   },
   "map.hex.event": "事件：{name}",
   "map.hex.out_of_reach": "超出范围",
+  "map.hex.fogged": "迷雾中",
   "map.hex.refused": "不可用",
   "map.hex.refused.final_played": "已尝试过该封印",
   "map.hex.refused.fragments": "需要 {need} 个封印碎片，现有 {have} 个",

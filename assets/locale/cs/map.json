@@ -100,6 +100,7 @@
   },
   "map.hex.event": "Událost: {name}",
   "map.hex.out_of_reach": "Mimo dosah",
+  "map.hex.fogged": "V mlze",
   "map.hex.refused": "Nedostupné",
   "map.hex.refused.final_played": "Pokus o pečeť už proběhl",
   "map.hex.refused.fragments": "Potřebné úlomky pečetě: {need}, máš {have}",

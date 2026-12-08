@@ -97,6 +97,7 @@
   },
   "map.hex.event": "Événement : {name}",
   "map.hex.out_of_reach": "Hors de portée",
+  "map.hex.fogged": "Dans le brouillard",
   "map.hex.refused": "Indisponible",
   "map.hex.refused.final_played": "Sceau déjà tenté",
   "map.hex.refused.fragments": "Fragments de sceau : {need} requis, vous en avez {have}",

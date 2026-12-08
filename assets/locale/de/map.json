@@ -97,6 +97,7 @@
   },
   "map.hex.event": "Ereignis: {name}",
   "map.hex.out_of_reach": "Außer Reichweite",
+  "map.hex.fogged": "Im Nebel",
   "map.hex.refused": "Nicht verfügbar",
   "map.hex.refused.final_played": "Siegel bereits versucht",
   "map.hex.refused.fragments": "Siegelfragmente: {need} nötig, {have} vorhanden",

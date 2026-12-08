@@ -100,6 +100,7 @@
   },
   "map.hex.event": "Подія: {name}",
   "map.hex.out_of_reach": "Поза досяжністю",
+  "map.hex.fogged": "У тумані",
   "map.hex.refused": "Недоступно",
   "map.hex.refused.final_played": "Спробу відновити печатку вже використано",
   "map.hex.refused.fragments": "Потрібно фрагментів печатки: {need}, є {have}",

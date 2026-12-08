@@ -94,6 +94,7 @@
   },
   "map.hex.event": "Hadise: {name}",
   "map.hex.out_of_reach": "Menzil dışında",
+  "map.hex.fogged": "Sis içinde",
   "map.hex.refused": "Kullanılamıyor",
   "map.hex.refused.final_played": "Bu mühür zaten denendi",
   "map.hex.refused.fragments": "Gereken Mühür Parçası {need}, mevcut {have}",

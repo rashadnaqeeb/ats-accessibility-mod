@@ -97,6 +97,7 @@
   },
   "map.hex.event": "Evento: {name}",
   "map.hex.out_of_reach": "Fuera de alcance",
+  "map.hex.fogged": "En la niebla",
   "map.hex.refused": "No disponible",
   "map.hex.refused.final_played": "Ya has intentado este sello",
   "map.hex.refused.fragments": "Fragmentos de sello: hacen falta {need}, tienes {have}",

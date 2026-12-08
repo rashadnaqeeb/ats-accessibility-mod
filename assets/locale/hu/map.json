@@ -94,6 +94,7 @@
   },
   "map.hex.event": "Esemény: {name}",
   "map.hex.out_of_reach": "Túl messze",
+  "map.hex.fogged": "Ködben",
   "map.hex.refused": "Nem elérhető",
   "map.hex.refused.final_played": "Ezt a pecsétet már megpróbáltad",
   "map.hex.refused.fragments": "Szükséges pecséttöredék: {need}, megvan: {have}",

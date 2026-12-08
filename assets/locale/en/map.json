@@ -110,6 +110,8 @@
 	},
 	"map.hex.event": "Event: {name}",
 	"map.hex.out_of_reach": "Out of reach",
+	"_map.hex.fogged": "A world map hex at the edge of the fog: its land can be read, but no one can settle there yet.",
+	"map.hex.fogged": "Fogged",
 	"map.hex.refused": "Unavailable",
 	"map.hex.refused.final_played": "Seal already attempted",
 	"map.hex.refused.fragments": "Need {need} seal fragments, have {have}",
