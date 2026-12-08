@@ -528,10 +528,6 @@
   "35e93eb65d07f8e8": "3x",
   "3610c0dbab4c53ae": "The mod cannot take over the keyboard in this version of the game. Most of its keys will not work. Check for a mod update.",
   "361e48d0308f20e3": "end",
-  "3673cec4a1f637ae": {
-    "one": "{minutes} min {seconds} sec ago",
-    "other": "{minutes} min {seconds} sec ago"
-  },
   "367d0987e0d97785": "Forest mysteries: {positive} positive, {negative} negative",
   "36c073a27e13a398": "{need}, resolve {impact}",
   "36c79c5944604d98": "due {season}, year {year}, {time} left",
@@ -744,6 +740,10 @@
     "other": "{count} Wormtongue Nests (Small)"
   },
   "4850b174b713d88c": "Required",
+  "48cd641acd4e8987": {
+    "one": "{minutes} minute {seconds} seconds ago",
+    "other": "{minutes} minutes {seconds} seconds ago"
+  },
   "48d2278d84eb667b": "northeast",
   "49201126feeececa": {
     "one": "{count} Haunted Small Farm",
@@ -1011,6 +1011,10 @@
     "other": "{count} Haunted Herb Gardens"
   },
   "6202f9ec455f3a50": "@GameUI_NoFuelIconTooltip_Header Low fuel",
+  "628bfc47a9ee55ae": {
+    "one": "{minutes} minute ago",
+    "other": "{minutes} minutes ago"
+  },
   "62e2b82f9ee1d2e6": "Lower or raise priority of all of this type",
   "62fa4adcc9325cb5": "Nothing entered",
   "631668721f9e3317": "Rain Engines not installed",
@@ -1330,10 +1334,6 @@
   },
   "858e4ba7a29fd38b": "Pause",
   "8596086dad365186": "{count}/{max}",
-  "859bb69edc8c551e": {
-    "one": "{minutes} min ago",
-    "other": "{minutes} min ago"
-  },
   "85a567982d2125a6": "Embark status and direction to the last town",
   "85f40c1fa3585be2": "{specialty} {kind}: {species}",
   "866e06c0e4525ceb": "Delivered {name}",
@@ -1395,6 +1395,7 @@
   "8b29f35506ce4577": "0, default",
   "8b4654b8e308b279": "Active effects",
   "8b47045eb7b8ca42": "cancelled",
+  "8b525a0501b4ed77": "{seconds} seconds ago",
   "8b9507f57685b278": "Name: {name}",
   "8b9e3413a5a500ac": "from needs {current}, max {max}",
   "8bace123c06218bc": "{header}, possible",
@@ -2572,7 +2573,6 @@
   "fb907481c9eb524a": "Proficiency",
   "fbb3f78ce5fd1204": "Not enough {name}, {amount} in storage",
   "fbb779d2526e1d26": "Open what is on the tile",
-  "fc056092328149dd": "{seconds} sec ago",
   "fc33f73246f48295": "City",
   "fc426c78a4ed9aee": {
     "one": "{count} farm field",

@@ -96,7 +96,7 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithResult(() => Loc.T("economy.recipes.loaded"));
 			// The button's own text names the game's key for it, which the mod's type-ahead takes.
 			b.Button(popup.resetButton, () => Loc.T("economy.recipes.reset"))
-				.WithResult(() => Changed(popup, popup.currentCategoryText.text));
+				.WithResult(() => Changed(popup, Spoken.Join(popup.GetCurrentCategoryText(), popup.GetCurrentTypeText())));
 			b.Close(popup.hideButton);
 		}
 
@@ -143,8 +143,8 @@ namespace ATSAccessibility.Screens.Economy {
 		private static ControlId GoodId(string good) => ControlId.Structural("economy:recipes:good:" + good);
 
 		private static void Goods(GraphBuilder b, RecipesPopup popup) {
-			// The game's heading: the category and what is listed by, "All (Product)".
-			b.BeginStop(GoodsStop).PushContext(popup.currentCategoryText.text, Loc.T("common.role.list"));
+			// The game's heading, "All (Product)": the category and what is listed by.
+			b.BeginStop(GoodsStop).PushContext(Spoken.Join(popup.GetCurrentCategoryText(), popup.GetCurrentTypeText()), Loc.T("common.role.list"));
 			bool any = false;
 			foreach (var slot in popup.globalSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
