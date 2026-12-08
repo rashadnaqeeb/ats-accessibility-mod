@@ -81,11 +81,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.Dialogue(popup, "Dialogue");
 			b.Text(WorldParts.TextAt(popup.content, "Footnote"));
 			b.Line("worldmap:resupply:owed", () => Loc.T("worldmap.resupply.owed", new { count = Owed }));
-			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.button));
-				first = false;
 				var option = slot;
 				b.Button(slot.button, () => option.nameText.text)
 					// The card's own description.

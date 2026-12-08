@@ -60,11 +60,8 @@ namespace ATSAccessibility.Screens.Economy {
 		private void Effects(GraphBuilder b, AltarPanel panel) {
 			b.BeginStop("effects");
 			b.Dialogue(panel.activeContent.transform.Find("Dialogue With Title"), panel);
-			bool first = true;
 			foreach (var slot in panel.effectsSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.button));
-				first = false;
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => slot.priceText.text)
 					// The button reads "Upgrade" when the pick replaces a cornerstone the player has.

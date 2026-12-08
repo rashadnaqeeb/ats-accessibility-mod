@@ -21,11 +21,8 @@ namespace ATSAccessibility.Screens.Choices {
 		protected override void Build(GraphBuilder b, ReputationRewardsPopup popup) {
 			b.BeginStop("options");
 			b.Dialogue(popup.textTyper.transform.parent, popup);
-			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.button));
-				first = false;
 				b.StartRow();
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))

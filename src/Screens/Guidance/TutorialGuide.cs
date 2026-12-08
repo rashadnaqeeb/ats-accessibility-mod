@@ -192,20 +192,30 @@ namespace ATSAccessibility.Screens.Guidance {
 			return hint == null ? text : Loc.T("guidance.tutorial.with_hint", new { text, hint });
 		}
 
-		// The phases whose text of the game's explains the mouse, points at the screen or names the
-		// game's own keys. Each is one page.
+		// The first tutorial's texts are the mod author's: they introduce a new player to the mod as
+		// the tutorial goes. The other phases here are those whose text of the game's explains the
+		// mouse, points at the screen or names the game's own keys. Each is one page.
 		private static string Replacement(TutorialPhase phase) {
 			string next = OperatingTexts.Next, press = OperatingTexts.Press;
 			switch (phase) {
-				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.text.camera", new { keys = CursorKeys() });
-				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.text.blueprint", new { next, press, stop = OperatingTexts.Waiting });
+				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.text.camera", new { press });
+				case TutorialPhase.Impatience: return Loc.T("guidance.tutorial.text.impatience");
+				case TutorialPhase.Reputation:
+					return Loc.T("guidance.tutorial.text.reputation", new {
+						next, stop = Loc.T("settlement.status.name"), map = InputManager.KeyOf("settlement.readout.summary"),
+						anywhere = InputManager.KeyOf("settlement.readout.summaryAnywhere"),
+					});
+				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.text.blueprint", new { next, stop = OperatingTexts.Waiting });
 				case TutorialPhase.TimeControl:
 					return Loc.T("guidance.tutorial.text.time", new {
 						anywhere = InputManager.KeyOf(SettlementMap.Actions.PauseAnywhere), map = InputManager.KeyOf(SettlementMap.Actions.Pause),
 					});
+				case TutorialPhase.Wood:
+					return Loc.T("guidance.tutorial.text.wood", new {
+						next, press, stop = Loc.T("settlement.build.name"), place = InputManager.KeyOf(ModeKeys.Finish), orders = InputManager.KeyOf("settlement.go.orders"),
+					});
 				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.text.engines", new { next, press, stop = Loc.T("buildings.section.rainpunk") });
-				case TutorialPhase.CyclePreFinish:
-					return Loc.T("guidance.tutorial.text.cycle", new { next, press, stop = Loc.T("worldmap.cycle.name"), line = Loc.T("worldmap.cycle.end") });
+				case TutorialPhase.CyclePreFinish: return Loc.T("guidance.tutorial.text.cycle", new { end = InputManager.KeyOf("worldmap.cycle.end") });
 				default: return null;
 			}
 		}
@@ -215,13 +225,6 @@ namespace ATSAccessibility.Screens.Guidance {
 		private static string Hint(TutorialPhase phase) {
 			string next = OperatingTexts.Next, press = OperatingTexts.Press;
 			switch (phase) {
-				case TutorialPhase.Wood:
-					return Loc.T("guidance.tutorial.hint.build", new {
-						next, press, stop = Loc.T("settlement.build.name"), keys = CursorKeys(), place = InputManager.KeyOf(ModeKeys.Finish),
-					});
-				// The bubble has the keyboard: only the key that works anywhere.
-				case TutorialPhase.Reputation:
-					return Loc.T("guidance.tutorial.hint.reputation", new { anywhere = InputManager.KeyOf("settlement.readout.summaryAnywhere") });
 				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital", new {
 						next, press, stop = Loc.T("worldmap.windows.name"), line = Loc.T("meta.citadel.title"),
 					});
@@ -235,9 +238,6 @@ namespace ATSAccessibility.Screens.Guidance {
 				default: return null;
 			}
 		}
-
-		private static string CursorKeys() => InputManager.KeysOf(SettlementMap.Actions.Up, SettlementMap.Actions.Down,
-			SettlementMap.Actions.Left, SettlementMap.Actions.Right);
 
 		/// <summary>Once a frame: speak a text the bubble did not show a moment ago.</summary>
 		public static void Poll() {

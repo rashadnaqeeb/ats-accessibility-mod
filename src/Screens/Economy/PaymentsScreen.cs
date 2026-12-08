@@ -32,7 +32,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public override bool IsPlayerWindow => true;
 
-		public override object InitialFocusStop => PaymentsStop;
+		public override object InitialFocusStop => "dialogue";
 
 		protected override void Build(GraphBuilder b, PaymentsPopup popup) {
 			b.Windows<PaymentsPopupButton>(popup);

@@ -22,11 +22,8 @@ namespace ATSAccessibility.Screens.Choices {
 		protected override void Build(GraphBuilder b, RewardPickPopup popup) {
 			b.BeginStop("options");
 			b.Dialogue(popup.nameText.transform.parent);
-			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.button));
-				first = false;
 				var node = b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
 					.WithDetails(Details.Of(() => slot.model));
@@ -93,11 +90,8 @@ namespace ATSAccessibility.Screens.Choices {
 		protected override void Build(GraphBuilder b, CornerstonesLimitPickPopup popup) {
 			b.BeginStop("cornerstones");
 			b.Dialogue(popup, "Dialogue With Title");
-			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.button));
-				first = false;
 				b.Choice(slot.button, () => popup.currentPerk == slot.state, () => Details.NameOf(slot.state))
 					// The amount written on the cornerstone's icon ("+50%"), where it has one.
 					.WithValue(() => slot.slot.model != null ? slot.slot.model.GetAmountText() : null)

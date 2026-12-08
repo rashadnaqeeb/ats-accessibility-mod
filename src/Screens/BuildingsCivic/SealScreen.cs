@@ -29,8 +29,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 	public sealed class SealScreen: PopupScreen<SealPanel> {
 		public SealScreen() : base(close: p => p.hideButton) { }
 
-		public override object InitialFocusStop => "parts";
-
 		protected override void Build(GraphBuilder b, SealPanel popup) {
 			b.BeginStop("dialogue");
 			b.Dialogue(popup.dialoguePanel);

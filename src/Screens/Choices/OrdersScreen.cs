@@ -112,11 +112,8 @@ namespace ATSAccessibility.Screens.Choices {
 		protected override void Build(GraphBuilder b, OrderPickPopup popup) {
 			b.BeginStop("options");
 			b.Dialogue(popup.dialogueRect);
-			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.pickButton));
-				first = false;
 				if (slot.failedContent.activeSelf) {
 					// The game hides the button and the name of an offer that ran out. The line keeps
 					// the button's identity, so focus stays on the offer when it runs out.

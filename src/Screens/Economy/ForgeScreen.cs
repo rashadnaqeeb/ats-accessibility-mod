@@ -60,7 +60,6 @@ namespace ATSAccessibility.Screens.Economy {
 		// ---- the parts ----
 
 		private static void Parts(GraphBuilder b, PerkCrafterPopup popup) {
-			b.SetStart(ControlNodes.Id(popup.hookButton.button));
 			// Space on the count reads the game's help on forging (the "?" beside the result).
 			var help = popup.resultSlot.transform.Find("TooltipTrigger");
 			var charges = b.Text(popup.chargesText);

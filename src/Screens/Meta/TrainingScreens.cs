@@ -32,6 +32,8 @@ namespace ATSAccessibility.Screens.Meta {
 			b.TopMenu<CustomGamePopupButton>(popup);
 
 			b.BeginStop("general");
+			// What a training expedition is.
+			b.Line(popup.content.Find("Desc"));
 			var picker = popup.difficultyPicker;
 			b.Dropdown(picker.dropdown, () => Title(picker)).WithDetails(Details.OfControl(picker));
 			b.Text(picker.modifierText);
@@ -39,8 +41,6 @@ namespace ATSAccessibility.Screens.Meta {
 				.WithDetails(Details.OfText(() => popup.biomePanel.GetBiome().displayName.Text, () => popup.biomePanel.GetBiome().description.Text));
 			b.TextField(popup.seedPanel.input, () => Title(popup.seedPanel));
 			b.Button(popup.seedPanel.button, () => Loc.T("meta.training.random_seed")).WithResult(() => popup.seedPanel.input.text);
-			// What a training expedition is.
-			b.Line(popup.content.Find("Desc"));
 
 			Begin(b, "species", popup.racesPanel);
 			foreach (var slot in popup.racesPanel.slots)

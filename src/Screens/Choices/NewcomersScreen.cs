@@ -15,11 +15,8 @@ namespace ATSAccessibility.Screens.Choices {
 		protected override void Build(GraphBuilder b, NewcomersPopup popup) {
 			b.BeginStop("groups");
 			b.Dialogue(popup.dialogueRect);
-			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.button));
-				first = false;
 				b.Button(slot.button, () => Details.NameOf(slot.group))
 					.WithValue(() => Goods(slot))
 					.WithDetails(Details.Of(() => slot.group))

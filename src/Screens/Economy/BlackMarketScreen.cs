@@ -33,14 +33,11 @@ namespace ATSAccessibility.Screens.Economy {
 		protected override void Build(GraphBuilder b, BlackMarketPopup popup) {
 			b.BeginStop("offers");
 			b.Dialogue(popup, "Dialogue With Title");
-			bool first = true;
 			for (int i = 0; i < popup.slots.Count; i++) {
 				var slot = popup.slots[i];
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				string key = "economy:blackmarket:offer:" + i + ":" + slot.offer.startTime;
 				var id = ControlId.Referenced(slot.offer, key);
-				if (first) b.SetStart(id);
-				first = false;
 				if (slot.offer.bought) b.AddItem(id, Bought(popup, slot));
 				else Offer(b, popup, slot, id, key);
 			}

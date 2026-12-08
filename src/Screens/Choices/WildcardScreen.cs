@@ -29,11 +29,8 @@ namespace ATSAccessibility.Screens.Choices {
 
 			b.BeginStop("buildings");
 			b.Dialogue(popup, "Dialogue");
-			bool first = true;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				if (first) b.SetStart(ControlNodes.Id(slot.button));
-				first = false;
 				b.StartRow();
 				b.Toggle(slot.button, () => popup.picks.Contains(slot.model), () => slot.nameText.text)
 					.WithValue(() => slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null)
