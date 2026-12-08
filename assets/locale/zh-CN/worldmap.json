@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "城堡资源，世界地图任何菜单",
   "worldmap.bind.readout.level": "当前等级",
   "worldmap.bind.readout.levelAnywhere": "当前等级，世界地图任何菜单",
-  "worldmap.bind.cycle.end": "结束循环",
+  "worldmap.bind.cycle.end": "打开循环摘要",
   "worldmap.bind.tutorials.open": "教程列表",
   "worldmap.waiting.name": "待处理",
   "worldmap.cycle.name": "循环",
@@ -65,7 +65,7 @@
   "worldmap.cycleend.ending.text": "疫腐风暴席卷世界",
   "worldmap.cycleend.new": "新循环。{cycle}",
   "worldmap.cycleend.exp": "经验值：{exp}，升级需 {target}",
-  "worldmap.resupply.owed": "待选奖励：{count}",
-  "worldmap.resupply.picked_more": "已选择：{name}。还可选 {count} 项",
+  "worldmap.resupply.owed": "剩余奖励：{count}",
+  "worldmap.resupply.picked_more": "已选择：{name}。剩余 {count} 项",
   "worldmap.modifierpick.kind": "类型"
 }

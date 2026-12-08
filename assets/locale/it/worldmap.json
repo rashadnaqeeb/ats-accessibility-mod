@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Risorse della Cittadella da ogni menu della mappa del mondo",
   "worldmap.bind.readout.level": "Livello attuale",
   "worldmap.bind.readout.levelAnywhere": "Livello attuale da ogni menu della mappa del mondo",
-  "worldmap.bind.cycle.end": "Termina il ciclo",
+  "worldmap.bind.cycle.end": "Apri il sommario del ciclo",
   "worldmap.bind.tutorials.open": "Elenco dei tutorial",
   "worldmap.waiting.name": "In attesa",
   "worldmap.cycle.name": "Ciclo",
@@ -70,7 +70,7 @@
   "worldmap.cycleend.ending.text": "La Piagatempesta attraversa il mondo",
   "worldmap.cycleend.new": "Nuovo ciclo. {cycle}",
   "worldmap.cycleend.exp": "Esperienza: {exp} su {target}",
-  "worldmap.resupply.owed": "Ricompense da scegliere: {count}",
-  "worldmap.resupply.picked_more": "Scelta: {name}. Ancora da scegliere: {count}",
+  "worldmap.resupply.owed": "Ricompense rimanenti: {count}",
+  "worldmap.resupply.picked_more": "Scelta: {name}. Rimanenti: {count}",
   "worldmap.modifierpick.kind": "Tipo"
 }

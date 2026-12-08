@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "Időnként új parancsokat kapsz a Fellegvárból. Az új feladataid megtekintése: {open} a térképen.",
   "guidance.alert.no_builders": "Csak azok a falusiak építkezhetnek, akik nincsenek kirendelve egy épülethez. Ha építőt szeretnél egy munkásból: {remove} a munkáson az épületpanelen.",
   "guidance.alert.blueprint": "Ha Hírnévpontokat szerzel, egy új tervrajzot választhatsz jutalmul. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: Tervrajzok.",
-  "guidance.alert.cornerstone": "A Királynő időnként erős sarokköveket kínál neked. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: Választható sarokkövek.",
+  "guidance.alert.cornerstone": "A Királynő időnként erős sarokköveket kínál neked. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: Sarokkövek.",
   "guidance.alert.hostility": "Az erdő hatalmas Fenyegetése a vihar során lemorzsolja a nép Eltökéltségét. A Fenyegetés csökkentéséhez hívj vissza favágókat, áldozz tüzelőt az Ősi Tűzhelyben, vagy építs további Tűzhelyeket. A Fenyegetés forrásai: {go} a térképen, majd {details} ezen a soron: Az erdő Fenyegetése.",
   "guidance.good.scrolls": "Oktatáshoz használt szolgáltatási cikkek. Nem elérhető ebben az oktatóanyagban. Átváltás egy másik nyersanyagra: {press} ezen az árun a tisztáseseménynél.",
   "guidance.intro.title": "Intró",

@@ -719,9 +719,33 @@
     "one": "{count} Archäologische Rekonstruktion",
     "other": "{count} Archäologische Rekonstruktionen"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} Gruppe gefallener Fledermaus-Bergarbeiter",
+    "other": "{count} Gruppen gefallener Fledermaus-Bergarbeiter"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} Gruppe gefallener Biberhändler",
+    "other": "{count} Gruppen gefallener Biberhändler"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} Gruppe gefallener Fuchsspäher",
+    "other": "{count} Gruppen gefallener Fuchsspäher"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} Gruppe gefallener Froscharchitekten",
+    "other": "{count} Gruppen gefallener Froscharchitekten"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} Gruppe gefallener Harpyien-Wissenschaftler",
+    "other": "{count} Gruppen gefallener Harpyien-Wissenschaftler"
+  },
   "plurals.relic.HumanBattleground_T1": {
     "one": "{count} Gruppe gefallener Menschen-Erkunder",
     "other": "{count} Gruppen gefallener Menschen-Erkunder"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} Gruppe gefallener Echsenjäger",
+    "other": "{count} Gruppen gefallener Echsenjäger"
   },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Blutblume (Klon)",
@@ -774,6 +798,10 @@
   "plurals.relic.CalmGhostChest_T1": {
     "one": "{count} Geistertruhe",
     "other": "{count} Geistertruhen"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} Gruppe entflohener Sträflinge",
+    "other": "{count} Gruppen entflohener Sträflinge"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Verseuchte Karawane",
@@ -1814,6 +1842,18 @@
   "plurals.relic.Toxic Slug": {
     "one": "{count} Wasserlauerer",
     "other": "{count} Wasserlauerer"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "one": "{count} Fahrender Händler: Einsiedler",
+    "other": "{count} Fahrende Händler: Einsiedler"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "one": "{count} Fahrender Händler: Seherin",
+    "other": "{count} Fahrende Händler: Seherin"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "one": "{count} Fahrender Händler: Schamane",
+    "other": "{count} Fahrende Händler: Schamane"
   },
   "plurals.relic.Black Treasure Stag": {
     "one": "{count} Schwarzer Schatzhirsch",

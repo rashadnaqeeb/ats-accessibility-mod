@@ -75,7 +75,7 @@
     "few": "{name}, {stacks} раза",
     "many": "{name}, {stacks} раз"
   },
-  "tooltips.effect.concerns": "Касается",
+  "tooltips.effect.concerns": "Связанное",
   "tooltips.effect.includes": "Включает",
   "tooltips.modifier.reward": "Награда",
   "tooltips.modifier.goal_completed": "Акт завершён",

@@ -76,7 +76,7 @@
     "few": "{name}, {stacks} razy",
     "many": "{name}, {stacks} razy"
   },
-  "tooltips.effect.concerns": "Dotyczy",
+  "tooltips.effect.concerns": "Powiązane",
   "tooltips.effect.includes": "Zawiera",
   "tooltips.modifier.goal_completed": "Czyn ukończony",
   "tooltips.modifier.active": "Aktywna",

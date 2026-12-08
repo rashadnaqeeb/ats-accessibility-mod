@@ -1,4 +1,7 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "other": "{count} alternatif"
+  },
   "buildingscivic.goods.stored": "depoda {amount}",
   "buildingscivic.hearth.fire": "Ateş %{percent}, kalan {time}",
   "buildingscivic.hearth.fire.none": "Ateş",

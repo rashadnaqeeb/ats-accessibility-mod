@@ -500,6 +500,9 @@
   "plurals.relic.AncientShrine_T1": {
     "other": "{count} Ősi szentély"
   },
+  "plurals.relic.AncientTemple": {
+    "other": "A Nap {count} elfeledett temploma"
+  },
   "plurals.relic.ForsakenCrypt": {
     "other": "{count} Elfeledett kripta"
   },
@@ -577,6 +580,9 @@
   },
   "plurals.relic.Caravan_T2": {
     "other": "{count} Nagy elpusztult karaván"
+  },
+  "plurals.relic.Traders Cemetery": {
+    "other": "Kereskedők {count} rejtett temetője"
   },
   "plurals.relic.RewardChest_T1": {
     "other": "{count} Kis elhagyott készlet"
@@ -710,11 +716,32 @@
   "plurals.relic.DebugNode_WormtongueNestSmall": {
     "other": "{count} Féregnyelvfészek (kicsi)"
   },
+  "plurals.relic.Decay Altar": {
+    "other": "Romlás {count} oltára"
+  },
+  "plurals.relic.Fishmen Cave": {
+    "other": "Halnép {count} barlangja"
+  },
+  "plurals.relic.Fishmen Lighthouse": {
+    "other": "Halnép {count} világítótornya"
+  },
+  "plurals.relic.Fishmen Outpost": {
+    "other": "Halnép {count} helyőrsége"
+  },
   "plurals.relic.Fishmen Soothsayer": {
     "other": "{count} Jövendőmondó halember"
   },
+  "plurals.relic.Fishmen Totem": {
+    "other": "Halnép {count} toteme"
+  },
   "plurals.relic.Rain Totem": {
     "other": "{count} Esőszellemtotem"
+  },
+  "plurals.relic.Sacrifice Totem": {
+    "other": "A tagadás {count} totemje"
+  },
+  "plurals.relic.Harmony Spirit Altar": {
+    "other": "Harmónia szellemének {count} oltára"
   },
   "plurals.relic.Infected Mole": {
     "other": "{count} Fertőzött árokvakond"
@@ -1343,8 +1370,14 @@
   "plurals.relic.Gargoyle": {
     "other": "{count} Megkövült vízköpő"
   },
+  "plurals.relic.Giant Stormbird": {
+    "other": "Óriás viharmadár {count} fészke"
+  },
   "plurals.relic.Stormforge": {
     "other": "{count} Kis viharkohó"
+  },
+  "plurals.relic.Termite Burrow": {
+    "other": "Kőfog termeszek {count} odúja"
   },
   "plurals.relic.Toxic Slug": {
     "other": "{count} Ólálkodó"
@@ -1369,6 +1402,9 @@
   },
   "plurals.relic.White Treasure Stag": {
     "other": "{count} Királyi kincses szarvas"
+  },
+  "plurals.relic.War Beast Cage": {
+    "other": "Harci fenevad {count} elpusztított ketrece"
   },
   "plurals.relic.Wildfire": {
     "other": "{count} Futótűz"

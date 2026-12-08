@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "Von der Zitadelle werden dir regelmäßig neue Aufträge zugewiesen. Drücke auf der Karte {open}, um deine neuen Missionsziele zu überprüfen.",
   "guidance.alert.no_builders": "Nur Dorfbewohner, die keinem Gebäude zugewiesen sind, können bauen. Drücke im Gebäudefenster {remove} auf einem Arbeiter, um einen Bauarbeiter aus ihm zu machen.",
   "guidance.alert.blueprint": "Als Belohnung für Reputationspunkte kannst du dir neue Entwürfe aussuchen. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „Entwürfe“.",
-  "guidance.alert.cornerstone": "Von Zeit zu Zeit bietet dir die Königin mächtige Grundsteine an. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „Grundsteine zur Auswahl“.",
+  "guidance.alert.cornerstone": "Von Zeit zu Zeit bietet dir die Königin mächtige Grundsteine an. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „Grundsteine“.",
   "guidance.alert.hostility": "Wenn der Wald während des Sturms eine hohe Feindseligkeit aufweist, zerstört das die Entschlossenheit deiner Dorfbewohner. Um die Feindseligkeit zu verringern, rufe Holzfäller zurück, opfere in der Ur-Feuerstelle Brennstoff oder baue zusätzliche Feuerstellen. Um mehr über Quellen von Feindseligkeit zu erfahren, drücke {go} auf der Karte, dann {details} auf „Feindseligkeit des Waldes“.",
   "guidance.good.scrolls": "Dienstwaren, die für die Bildung eingesetzt werden. In diesem Tutorial nicht verfügbar. Drücke im Lichtungsereignis {press} darauf, um zu einer anderen Ressource zu wechseln.",
   "guidance.intro.title": "Intro",

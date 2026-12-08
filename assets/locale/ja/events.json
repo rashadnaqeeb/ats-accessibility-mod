@@ -10,6 +10,7 @@
   "events.setting.villager_lost": "住民を失った",
   "events.setting.villagers_arrived": "住民の到着",
   "events.setting.order_available": "新たな指令",
+  "events.setting.order_ready": "指令の報告が可能",
   "events.setting.order_completed": "指令の達成",
   "events.setting.order_failed": "指令の失敗",
   "events.setting.trader_leaving": "交易商人の出発予告",
@@ -49,6 +50,7 @@
   "events.list_after": "{text}、{list}",
   "events.year": "{year}年目",
   "events.villagers.arrived": "到着：{list}",
+  "events.order.ready": "指令の報告が可能",
   "events.order.completed": "指令を達成",
   "events.order.failed": "指令に失敗",
   "events.trader.leaving": "{trader}があと{time}で出発",
@@ -98,5 +100,7 @@
   "events.alerts.standing": "報告：{list}",
   "events.history": "出来事",
   "events.history.no_place": "場所なし",
+  "events.bind.buffer": "前または次のレビューバッファ",
+  "events.bind.line": "レビューバッファの前または次の行",
   "events.bind.jump": "出来事の場所へカーソルを移動"
 }

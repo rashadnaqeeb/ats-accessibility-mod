@@ -824,6 +824,11 @@
     "few": "{count} Древних захоронения",
     "many": "{count} Древних захоронений"
   },
+  "plurals.relic.AncientGate": {
+    "one": "Тёмные врата: {count}",
+    "few": "Тёмные врата: {count}",
+    "many": "Тёмные врата: {count}"
+  },
   "plurals.relic.AncientShrine_T1": {
     "one": "{count} Древнее святилище",
     "few": "{count} Древних святилища",
@@ -854,6 +859,11 @@
     "few": "{count} Археологические находки",
     "many": "{count} Археологических находок"
   },
+  "plurals.relic.Scorpion 2": {
+    "one": "Археологические раскопки: {count}",
+    "few": "Археологические раскопки: {count}",
+    "many": "Археологические раскопки: {count}"
+  },
   "plurals.relic.Scorpion 3": {
     "one": "{count} Археологическая реконструкция",
     "few": "{count} Археологические реконструкции",
@@ -863,6 +873,11 @@
     "one": "{count} Археологическая находка",
     "few": "{count} Археологические находки",
     "many": "{count} Археологических находок"
+  },
+  "plurals.relic.Snake 2": {
+    "one": "Археологические раскопки: {count}",
+    "few": "Археологические раскопки: {count}",
+    "many": "Археологические раскопки: {count}"
   },
   "plurals.relic.Snake 3": {
     "one": "{count} Археологическая реконструкция",
@@ -874,10 +889,50 @@
     "few": "{count} Археологические находки",
     "many": "{count} Археологических находок"
   },
+  "plurals.relic.Spider 2": {
+    "one": "Археологические раскопки: {count}",
+    "few": "Археологические раскопки: {count}",
+    "many": "Археологические раскопки: {count}"
+  },
   "plurals.relic.Spider 3": {
     "one": "{count} Археологическая реконструкция",
     "few": "{count} Археологические реконструкции",
     "many": "{count} Археологических реконструкций"
+  },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} группа Павших нетопырей-шахтёров",
+    "few": "{count} группы Павших нетопырей-шахтёров",
+    "many": "{count} групп Павших нетопырей-шахтёров"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} группа Погибших бобров-дровосеков",
+    "few": "{count} группы Погибших бобров-дровосеков",
+    "many": "{count} групп Погибших бобров-дровосеков"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} группа Павших лис-разведчиков",
+    "few": "{count} группы Павших лис-разведчиков",
+    "many": "{count} групп Павших лис-разведчиков"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} группа Павших жаб-архитекторов",
+    "few": "{count} группы Павших жаб-архитекторов",
+    "many": "{count} групп Павших жаб-архитекторов"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} группа Павших гарпий-учёных",
+    "few": "{count} группы Павших гарпий-учёных",
+    "many": "{count} групп Павших гарпий-учёных"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} группа Погибших людей-исследователей",
+    "few": "{count} группы Погибших людей-исследователей",
+    "many": "{count} групп Погибших людей-исследователей"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} группа Погибших ящеров-охотников",
+    "few": "{count} группы Погибших ящеров-охотников",
+    "many": "{count} групп Погибших ящеров-охотников"
   },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Багряный цветок (дубль)",
@@ -943,6 +998,11 @@
     "one": "{count} Сундук призрака",
     "few": "{count} Сундука призрака",
     "many": "{count} Сундуков призрака"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} группа Беглых каторжников",
+    "few": "{count} группы Беглых каторжников",
+    "many": "{count} групп Беглых каторжников"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Осквернённый караван",
@@ -1223,6 +1283,11 @@
     "one": "{count} Каменное дерево",
     "few": "{count} Каменных дерева",
     "many": "{count} Каменных деревьев"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "one": "Паровое оборудование: {count}",
+    "few": "Паровое оборудование: {count}",
+    "many": "Паровое оборудование: {count}"
   },
   "plurals.relic.Leaking Cauldron": {
     "one": "{count} Дырявый котёл",

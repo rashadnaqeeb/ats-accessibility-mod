@@ -1,4 +1,7 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "other": "代替品 {count}種"
+  },
   "buildingscivic.goods.stored": "在庫 {amount}",
   "buildingscivic.hearth.fire": "火力 {percent}%、残り {time}",
   "buildingscivic.hearth.fire.none": "火力",

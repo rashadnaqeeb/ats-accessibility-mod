@@ -1,4 +1,7 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "other": "ตัวเลือกอื่น {count} อย่าง"
+  },
   "buildingscivic.goods.stored": "มีอยู่ {amount}",
   "buildingscivic.hearth.fire": "ไฟ {percent}%, เหลือ {time}",
   "buildingscivic.hearth.fire.none": "ไฟ",

@@ -11,7 +11,7 @@
   "choices.newcomers.goods": "นำ {goods} มาด้วย",
   "choices.orders.to_pick": "เลือกคำสั่ง",
   "choices.orders.ready": "พร้อมส่งมอบ",
-  "choices.orders.delivered": "ส่งมอบแล้ว, {name}",
+  "choices.orders.delivered": "ส่งมอบแล้ว: {name}",
   "choices.orders.track": "ติดตาม",
   "choices.orders.rewards": "รางวัล: {rewards}",
   "choices.orders.time_limit": "จำกัดเวลา {time}",
@@ -21,5 +21,5 @@
   "choices.wildcard.search": "ค้นหา",
   "choices.wildcard.clear": "ล้างการค้นหา",
   "choices.wildcard.done": "ปลดล็อกพิมพ์เขียวแล้ว",
-  "choices.result.seal_fragments": "ชิ้นส่วนผนึก, {amount}"
+  "choices.result.seal_fragments": "ชิ้นส่วนผนึก: {amount}"
 }

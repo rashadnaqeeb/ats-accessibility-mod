@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "主城資源，在任何世界地圖選單",
   "worldmap.bind.readout.level": "目前等級",
   "worldmap.bind.readout.levelAnywhere": "目前等級，在任何世界地圖選單",
-  "worldmap.bind.cycle.end": "終止循環",
+  "worldmap.bind.cycle.end": "開啟循環摘要",
   "worldmap.bind.tutorials.open": "教學課程清單",
   "worldmap.waiting.name": "待處理",
   "worldmap.cycle.name": "循環",
@@ -65,7 +65,7 @@
   "worldmap.cycleend.ending.text": "滅世風暴席捲世界",
   "worldmap.cycleend.new": "新循環。{cycle}",
   "worldmap.cycleend.exp": "經驗值：{exp}，目標 {target}",
-  "worldmap.resupply.owed": "可選獎勵：{count}",
-  "worldmap.resupply.picked_more": "已選擇：{name}。可再選{count}項",
+  "worldmap.resupply.owed": "剩餘獎勵：{count}",
+  "worldmap.resupply.picked_more": "已選擇：{name}。剩餘{count}項",
   "worldmap.modifierpick.kind": "類型"
 }

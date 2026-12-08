@@ -9,6 +9,11 @@
     "few": "{count} políčka úrodné půdy",
     "other": "{count} políček úrodné půdy"
   },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "one": "{count} Prastará proto pšenice",
+    "few": "{count} Prastaré proto pšenice",
+    "other": "{count} Prastarých proto pšenic"
+  },
   "plurals.deposit.Marsh Infinite Node Meat": {
     "one": "{count} Mrtvý leviatan",
     "few": "{count} Mrtví leviatani",
@@ -894,6 +899,41 @@
     "few": "{count} Archeologické rekonstrukce",
     "other": "{count} Archeologických rekonstrukcí"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} skupina Padlých netopýřích horníků",
+    "few": "{count} skupiny Padlých netopýřích horníků",
+    "other": "{count} skupin Padlých netopýřích horníků"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} skupina Padlých bobřích obchodníků",
+    "few": "{count} skupiny Padlých bobřích obchodníků",
+    "other": "{count} skupin Padlých bobřích obchodníků"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} skupina Padlých liščích zvědů",
+    "few": "{count} skupiny Padlých liščích zvědů",
+    "other": "{count} skupin Padlých liščích zvědů"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} skupina Padlých žabích zvědů",
+    "few": "{count} skupiny Padlých žabích zvědů",
+    "other": "{count} skupin Padlých žabích zvědů"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} skupina Padlých harpyjích vědců",
+    "few": "{count} skupiny Padlých harpyjích vědců",
+    "other": "{count} skupin Padlých harpyjích vědců"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} skupina Padlých lidských průzkumníků",
+    "few": "{count} skupiny Padlých lidských průzkumníků",
+    "other": "{count} skupin Padlých lidských průzkumníků"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} skupina Padlých ještěřích lovců",
+    "few": "{count} skupiny Padlých ještěřích lovců",
+    "other": "{count} skupin Padlých ještěřích lovců"
+  },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Krvavá květina (klon)",
     "few": "{count} Krvavé květiny (klony)",
@@ -959,6 +999,11 @@
     "few": "{count} Přízračné truhly",
     "other": "{count} Přízračných truhel"
   },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} skupina Uprchlých trestanců",
+    "few": "{count} skupiny Uprchlých trestanců",
+    "other": "{count} skupin Uprchlých trestanců"
+  },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Nakažená karavana",
     "few": "{count} Nakažené karavany",
@@ -1023,6 +1068,11 @@
     "one": "{count} Houba travnatka (malá)",
     "few": "{count} Houby travnatky (malé)",
     "other": "{count} Hub travnatek (malých)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "one": "{count} Prastará proto pšenice",
+    "few": "{count} Prastaré proto pšenice",
+    "other": "{count} Prastarých proto pšenic"
   },
   "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
     "one": "{count} Mrtvý leviatan",
@@ -2253,6 +2303,21 @@
     "one": "{count} Číhal",
     "few": "{count} Číhalové",
     "other": "{count} Číhalů"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "one": "{count} Potulný obchodník – Poustevník",
+    "few": "{count} Potulní obchodníci – Poustevníci",
+    "other": "{count} Potulných obchodníků – Poustevníků"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "one": "{count} Potulný obchodník – Věštkyně",
+    "few": "{count} Potulní obchodníci – Věštkyně",
+    "other": "{count} Potulných obchodníků – Věštkyň"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "one": "{count} Potulný obchodník – Šaman",
+    "few": "{count} Potulní obchodníci – Šamani",
+    "other": "{count} Potulných obchodníků – Šamanů"
   },
   "plurals.relic.Black Treasure Stag": {
     "one": "{count} Černý pokladový jelen",

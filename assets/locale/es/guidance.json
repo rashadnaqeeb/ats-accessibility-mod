@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "Se asignarán nuevas Órdenes desde la Ciudadela con regularidad. Pulsa {open} en el mapa para revisar los nuevos objetivos.",
   "guidance.alert.no_builders": "Solo pueden construir estructuras los pobladores que no hayan sido asignados a ningún edificio. Pulsa {remove} en un trabajador en el panel del edificio para convertirlo en constructor.",
   "guidance.alert.blueprint": "Puedes elegir un plano nuevo como recompensa al ganar puntos de Reputación. Pulsa {next} hasta llegar a {stop}, y luego {press} en Planos.",
-  "guidance.alert.cornerstone": "Cada cierto tiempo, la Reina te ofrecerá poderosos elementos claves. Pulsa {next} hasta llegar a {stop}, y luego {press} en Elementos claves por elegir.",
+  "guidance.alert.cornerstone": "Cada cierto tiempo, la Reina te ofrecerá poderosos elementos claves. Pulsa {next} hasta llegar a {stop}, y luego {press} en Elementos claves.",
   "guidance.alert.hostility": "Una Hostilidad del bosque alta durante la tormenta aplastará la Determinación de tu pueblo. Para reducir la Hostilidad, desasigna taladores, sacrifica combustible en el hogar ancestral o construye hogares adicionales. Para conocer las fuentes de Hostilidad, pulsa {go} en el mapa, y luego {details} en Hostilidad del bosque.",
   "guidance.good.scrolls": "Bienes de servicio que se usan para formación. No está disponible en este tutorial. Pulsa {press} en este bien, dentro del evento en claro, para cambiar de recurso.",
   "guidance.intro.title": "Introducción",

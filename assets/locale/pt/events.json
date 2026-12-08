@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Perda de aldeão",
   "events.setting.villagers_arrived": "Chegada de aldeões",
   "events.setting.order_available": "Ordem disponível",
+  "events.setting.order_ready": "Ordem pronta",
   "events.setting.order_completed": "Ordem concluída",
   "events.setting.order_failed": "Ordem fracassada",
   "events.setting.trader_leaving": "Partida iminente do comerciante",
@@ -49,6 +50,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Ano {year}",
   "events.villagers.arrived": "Chegada: {list}",
+  "events.order.ready": "Ordem pronta",
   "events.order.completed": "Ordem concluída",
   "events.order.failed": "Ordem fracassada",
   "events.trader.leaving": "{trader} vai embora em {time}",
@@ -101,5 +103,7 @@
   "events.alerts.standing": "Alertas: {list}",
   "events.history": "Eventos",
   "events.history.no_place": "Sem local",
+  "events.bind.buffer": "Buffer de revisão anterior ou seguinte",
+  "events.bind.line": "Linha anterior ou seguinte do buffer de revisão",
   "events.bind.jump": "Mover o cursor até o local do evento"
 }

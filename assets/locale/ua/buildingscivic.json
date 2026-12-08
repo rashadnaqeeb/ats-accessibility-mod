@@ -1,4 +1,9 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "one": "{count} альтернатива",
+    "few": "{count} альтернативи",
+    "many": "{count} альтернатив"
+  },
   "buildingscivic.goods.stored": "у сховищі {amount}",
   "buildingscivic.hearth.section.sacrifices": "Жертвування",
   "buildingscivic.hearth.fire": "Вогонь {percent}%, залишилось {time}",

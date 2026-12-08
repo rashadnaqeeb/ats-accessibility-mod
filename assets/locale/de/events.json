@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Dorfbewohner verloren",
   "events.setting.villagers_arrived": "Dorfbewohner angekommen",
   "events.setting.order_available": "Auftrag verfügbar",
+  "events.setting.order_ready": "Auftrag lieferbereit",
   "events.setting.order_completed": "Auftrag abgeschlossen",
   "events.setting.order_failed": "Auftrag fehlgeschlagen",
   "events.setting.trader_leaving": "Händler reist bald ab",
@@ -49,6 +50,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Jahr {year}",
   "events.villagers.arrived": "Angekommen: {list}",
+  "events.order.ready": "Auftrag lieferbereit",
   "events.order.completed": "Auftrag abgeschlossen",
   "events.order.failed": "Auftrag fehlgeschlagen",
   "events.trader.leaving": "{trader} reist in {time} ab",
@@ -101,5 +103,7 @@
   "events.alerts.standing": "Benachrichtigungen: {list}",
   "events.history": "Ereignisse",
   "events.history.no_place": "Kein Ort",
+  "events.bind.buffer": "Vorheriger oder nächster Meldungspuffer",
+  "events.bind.line": "Vorherige oder nächste Zeile im Meldungspuffer",
   "events.bind.jump": "Cursor zum Ort des Ereignisses bewegen"
 }

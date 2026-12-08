@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "ทรัพยากรป้อมปราการจากเมนูใดก็ได้ในแผนที่โลก",
   "worldmap.bind.readout.level": "เลเวลปัจจุบัน",
   "worldmap.bind.readout.levelAnywhere": "เลเวลปัจจุบันจากเมนูใดก็ได้ในแผนที่โลก",
-  "worldmap.bind.cycle.end": "จบวัฏจักร",
+  "worldmap.bind.cycle.end": "เปิดข้อมูลสรุปวัฏจักร",
   "worldmap.bind.tutorials.open": "รายการบทสอนเล่น",
   "worldmap.waiting.name": "รอจัดการ",
   "worldmap.cycle.name": "วัฏจักร",
@@ -65,7 +65,7 @@
   "worldmap.cycleend.ending.text": "ไบลต์สตอร์มพัดผ่านโลก",
   "worldmap.cycleend.new": "วัฏจักรใหม่, {cycle}",
   "worldmap.cycleend.exp": "ประสบการณ์: {exp} จาก {target}",
-  "worldmap.resupply.owed": "รางวัลที่เลือกได้: {count}",
-  "worldmap.resupply.picked_more": "เลือกแล้ว: {name}, เลือกได้อีก {count}",
-  "worldmap.modifierpick.kind": "ชนิด"
+  "worldmap.resupply.owed": "รางวัลที่เหลือ: {count}",
+  "worldmap.resupply.picked_more": "เลือกแล้ว: {name}, เหลืออีก {count}",
+  "worldmap.modifierpick.kind": "ประเภท"
 }

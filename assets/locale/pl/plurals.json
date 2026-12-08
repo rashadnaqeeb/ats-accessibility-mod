@@ -9,6 +9,11 @@
     "few": "{count} pola żyznej gleby",
     "many": "{count} pól żyznej gleby"
   },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "one": "{count} Starożytna Proto-pszenica",
+    "few": "{count} Starożytne Proto-pszenice",
+    "many": "{count} Starożytnych Proto-pszenic"
+  },
   "plurals.deposit.Marsh Infinite Node Meat": {
     "one": "{count} Martwy Lewiatan",
     "few": "{count} Martwe Lewiatany",
@@ -819,6 +824,11 @@
     "few": "{count} Starożytne Cmentarzyska",
     "many": "{count} Starożytnych Cmentarzysk"
   },
+  "plurals.relic.AncientGate": {
+    "one": "Mroczne Wrota: {count}",
+    "few": "Mroczne Wrota: {count}",
+    "many": "Mroczne Wrota: {count}"
+  },
   "plurals.relic.AncientShrine_T1": {
     "one": "{count} Starożytna Kapliczka",
     "few": "{count} Starożytne Kapliczki",
@@ -849,6 +859,11 @@
     "few": "{count} Odkrycia Archeologiczne",
     "many": "{count} Odkryć Archeologicznych"
   },
+  "plurals.relic.Scorpion 2": {
+    "one": "Wykopaliska Archeologiczne: {count}",
+    "few": "Wykopaliska Archeologiczne: {count}",
+    "many": "Wykopaliska Archeologiczne: {count}"
+  },
   "plurals.relic.Scorpion 3": {
     "one": "{count} Rekonstrukcja Archeologiczna",
     "few": "{count} Rekonstrukcje Archeologiczne",
@@ -858,6 +873,11 @@
     "one": "{count} Odkrycie Archeologiczne",
     "few": "{count} Odkrycia Archeologiczne",
     "many": "{count} Odkryć Archeologicznych"
+  },
+  "plurals.relic.Snake 2": {
+    "one": "Wykopaliska Archeologiczne: {count}",
+    "few": "Wykopaliska Archeologiczne: {count}",
+    "many": "Wykopaliska Archeologiczne: {count}"
   },
   "plurals.relic.Snake 3": {
     "one": "{count} Rekonstrukcja Archeologiczna",
@@ -869,10 +889,50 @@
     "few": "{count} Odkrycia Archeologiczne",
     "many": "{count} Odkryć Archeologicznych"
   },
+  "plurals.relic.Spider 2": {
+    "one": "Wykopaliska Archeologiczne: {count}",
+    "few": "Wykopaliska Archeologiczne: {count}",
+    "many": "Wykopaliska Archeologiczne: {count}"
+  },
   "plurals.relic.Spider 3": {
     "one": "{count} Rekonstrukcja Archeologiczna",
     "few": "{count} Rekonstrukcje Archeologiczne",
     "many": "{count} Rekonstrukcji Archeologicznych"
+  },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} grupa Upadłych Górników Nietoperzy",
+    "few": "{count} grupy Upadłych Górników Nietoperzy",
+    "many": "{count} grup Upadłych Górników Nietoperzy"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} grupa Poległych bobrzych kupców",
+    "few": "{count} grupy Poległych bobrzych kupców",
+    "many": "{count} grup Poległych bobrzych kupców"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} grupa Poległych Lisich Zwiadowców",
+    "few": "{count} grupy Poległych Lisich Zwiadowców",
+    "many": "{count} grup Poległych Lisich Zwiadowców"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} grupa Poległych Żabich Architektów",
+    "few": "{count} grupy Poległych Żabich Architektów",
+    "many": "{count} grup Poległych Żabich Architektów"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} grupa Upadłych naukowców Harpii",
+    "few": "{count} grupy Upadłych naukowców Harpii",
+    "many": "{count} grup Upadłych naukowców Harpii"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} grupa Poległych ludzkich odkrywców",
+    "few": "{count} grupy Poległych ludzkich odkrywców",
+    "many": "{count} grup Poległych ludzkich odkrywców"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} grupa Poległych jaszczurzych łowców",
+    "few": "{count} grupy Poległych jaszczurzych łowców",
+    "many": "{count} grup Poległych jaszczurzych łowców"
   },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Krwawy Kwiat (klon)",
@@ -939,6 +999,11 @@
     "few": "{count} Eteryczne Skrzynie",
     "many": "{count} Eterycznych Skrzyń"
   },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} grupa Zbiegłych Skazańców",
+    "few": "{count} grupy Zbiegłych Skazańców",
+    "many": "{count} grup Zbiegłych Skazańców"
+  },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Skażona Karawana",
     "few": "{count} Skażone Karawany",
@@ -1003,6 +1068,11 @@
     "one": "{count} Grzyb Trawiasty (mały)",
     "few": "{count} Grzyby Trawiaste (małe)",
     "many": "{count} Grzybów Trawiastych (małych)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "one": "{count} Starożytna Proto-pszenica",
+    "few": "{count} Starożytne Proto-pszenice",
+    "many": "{count} Starożytnych Proto-pszenic"
   },
   "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
     "one": "{count} Martwy Lewiatan",
@@ -1143,6 +1213,11 @@
     "one": "{count} Obóz Ryboludzi",
     "few": "{count} Obozy Ryboludzi",
     "many": "{count} Obozów Ryboludzi"
+  },
+  "plurals.relic.Fishmen Soothsayer": {
+    "one": "{count} Wieszcz Ryboludzi",
+    "few": "{count} Wieszczów Ryboludzi",
+    "many": "{count} Wieszczów Ryboludzi"
   },
   "plurals.relic.Fishmen Totem": {
     "one": "{count} Totem Ryboludzi",
@@ -2228,6 +2303,21 @@
     "one": "{count} Czyhacz",
     "few": "{count} Czyhacze",
     "many": "{count} Czyhaczy"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "one": "{count} Wędrowny Kupiec - Pustelnik",
+    "few": "{count} Wędrownych Kupców - Pustelników",
+    "many": "{count} Wędrownych Kupców - Pustelników"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "one": "{count} Wędrowny Kupiec - Widząca",
+    "few": "{count} Wędrownych Kupców - Widzących",
+    "many": "{count} Wędrownych Kupców - Widzących"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "one": "{count} Wędrowny Kupiec - Szaman",
+    "few": "{count} Wędrownych Kupców - Szamanów",
+    "many": "{count} Wędrownych Kupców - Szamanów"
   },
   "plurals.relic.Black Treasure Stag": {
     "one": "{count} Jeleń Czarnego Skarbu",

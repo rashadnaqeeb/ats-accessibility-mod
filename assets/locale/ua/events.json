@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Загублено поселенця",
   "events.setting.villagers_arrived": "Прибули поселенці",
   "events.setting.order_available": "Доступний новий наказ",
+  "events.setting.order_ready": "Наказ можна доставити",
   "events.setting.order_completed": "Наказ виконано",
   "events.setting.order_failed": "Наказ провалено",
   "events.setting.trader_leaving": "Торговець скоро відбуде",
@@ -50,6 +51,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Рік {year}",
   "events.villagers.arrived": "Прибули: {list}",
+  "events.order.ready": "Наказ можна доставити",
   "events.order.completed": "Наказ виконано",
   "events.order.failed": "Наказ провалено",
   "events.trader.leaving": "{trader} відбуває через {time}",
@@ -105,5 +107,7 @@
   "events.alerts.standing": "Повідомлення: {list}",
   "events.history": "Події",
   "events.history.no_place": "Без місця на мапі",
+  "events.bind.buffer": "Попередній або наступний буфер огляду",
+  "events.bind.line": "Попередній або наступний рядок буфера огляду",
   "events.bind.jump": "Перемістити курсор до місця події"
 }

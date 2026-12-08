@@ -1,4 +1,9 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "one": "{count} alternativa",
+    "few": "{count} alternativy",
+    "other": "{count} alternativ"
+  },
   "buildingscivic.goods.stored": "na skladě {amount}",
   "buildingscivic.hearth.fire": "Oheň {percent} %, zbývá {time}",
   "buildingscivic.hearth.fire.none": "Oheň",

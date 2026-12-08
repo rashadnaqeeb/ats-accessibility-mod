@@ -719,6 +719,34 @@
     "one": "{count} Reconstruction archéologique",
     "other": "{count} Reconstructions archéologiques"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} groupe de mineuses noctuliennes",
+    "other": "{count} groupes de mineuses noctuliennes"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} groupe de négociants castoriens morts",
+    "other": "{count} groupes de négociants castoriens morts"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} groupe d’éclaireurs renardins morts",
+    "other": "{count} groupes d’éclaireurs renardins morts"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} groupe d’architectes grenouilloises mortes",
+    "other": "{count} groupes d’architectes grenouilloises mortes"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} groupe de scientifiques harpiesques mortes",
+    "other": "{count} groupes de scientifiques harpiesques mortes"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} groupe d’explorateurs humains morts",
+    "other": "{count} groupes d’explorateurs humains morts"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} groupe de chasseurs lézardiens morts",
+    "other": "{count} groupes de chasseurs lézardiens morts"
+  },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Fleur de sang (clone)",
     "other": "{count} Fleurs de sang (clones)"
@@ -770,6 +798,10 @@
   "plurals.relic.CalmGhostChest_T1": {
     "one": "{count} Coffre fantôme",
     "other": "{count} Coffres fantômes"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} groupe de prisonniers évadés",
+    "other": "{count} groupes de prisonniers évadés"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Caravane corrompue",
@@ -1810,6 +1842,18 @@
   "plurals.relic.Toxic Slug": {
     "one": "{count} Rôdeur",
     "other": "{count} Rôdeurs"
+  },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "one": "{count} Négociant itinérant : ermite",
+    "other": "{count} Négociants itinérants : ermites"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "one": "{count} Négociante itinérante : prophétesse",
+    "other": "{count} Négociantes itinérantes : prophétesses"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "one": "{count} Négociant itinérant : chaman",
+    "other": "{count} Négociants itinérants : chamans"
   },
   "plurals.relic.Black Treasure Stag": {
     "one": "{count} Cerf trésorier noir",

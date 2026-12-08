@@ -11,7 +11,7 @@
   "choices.newcomers.goods": "getirdikleri: {goods}",
   "choices.orders.to_pick": "Görev seç",
   "choices.orders.ready": "teslime hazır",
-  "choices.orders.delivered": "Teslim edildi, {name}",
+  "choices.orders.delivered": "Teslim edildi: {name}",
   "choices.orders.track": "Takip",
   "choices.orders.rewards": "Ödüller: {rewards}",
   "choices.orders.time_limit": "süre sınırı {time}",
@@ -21,5 +21,5 @@
   "choices.wildcard.search": "Ara",
   "choices.wildcard.clear": "Aramayı temizle",
   "choices.wildcard.done": "Planların kilidi açıldı",
-  "choices.result.seal_fragments": "Mühür Parçaları, {amount}"
+  "choices.result.seal_fragments": "Mühür Parçaları: {amount}"
 }

@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Abitante perso",
   "events.setting.villagers_arrived": "Abitanti arrivati",
   "events.setting.order_available": "Ordine disponibile",
+  "events.setting.order_ready": "Ordine pronto",
   "events.setting.order_completed": "Ordine completato",
   "events.setting.order_failed": "Ordine fallito",
   "events.setting.trader_leaving": "Mercante in partenza",
@@ -49,6 +50,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Anno {year}",
   "events.villagers.arrived": "Nuovi abitanti: {list}",
+  "events.order.ready": "Ordine pronto",
   "events.order.completed": "Ordine completato",
   "events.order.failed": "Ordine fallito",
   "events.trader.leaving": "{trader} parte tra {time}",
@@ -101,5 +103,7 @@
   "events.alerts.standing": "Avvisi: {list}",
   "events.history": "Eventi",
   "events.history.no_place": "Nessun luogo",
+  "events.bind.buffer": "Buffer precedente o successivo",
+  "events.bind.line": "Riga precedente o successiva del buffer",
   "events.bind.jump": "Porta il cursore sul luogo dell'evento"
 }

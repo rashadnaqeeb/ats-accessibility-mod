@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Recursos da Cidadela, de qualquer menu do Mapa do Mundo",
   "worldmap.bind.readout.level": "Nível atual",
   "worldmap.bind.readout.levelAnywhere": "Nível atual, de qualquer menu do Mapa do Mundo",
-  "worldmap.bind.cycle.end": "Terminar o Ciclo",
+  "worldmap.bind.cycle.end": "Abrir o Resumo do Ciclo",
   "worldmap.bind.tutorials.open": "Lista de tutoriais",
   "worldmap.waiting.name": "Pendências",
   "worldmap.cycle.name": "Ciclo",
@@ -70,7 +70,7 @@
   "worldmap.cycleend.ending.text": "A Tempespraga passa pelo mundo",
   "worldmap.cycleend.new": "Novo Ciclo. {cycle}",
   "worldmap.cycleend.exp": "Experiência: {exp} de {target}",
-  "worldmap.resupply.owed": "Recompensas a escolher: {count}",
-  "worldmap.resupply.picked_more": "Escolhido: {name}. Ainda a escolher: {count}",
+  "worldmap.resupply.owed": "Recompensas restantes: {count}",
+  "worldmap.resupply.picked_more": "Escolhido: {name}. Restantes: {count}",
   "worldmap.modifierpick.kind": "Tipo"
 }

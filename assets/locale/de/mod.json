@@ -19,6 +19,7 @@
   "mod.rebind.cancelled": "Abgebrochen",
   "mod.rebind.taken": "{key} ist schon belegt: {other}. Noch einmal drücken, um die Taste neu zuzuweisen, oder eine andere Taste drücken",
   "mod.rebind.last": "{key} ist die einzige Taste für: {other}. Andere Taste drücken",
+  "mod.rebind.fixed": "{key} ist reserviert. Andere Taste drücken",
   "mod.rebind.needed": "{action}: Taste erforderlich",
   "mod.rebind.types": "{key} dient in Menüs zur Suche. Andere Taste drücken",
   "mod.help.title": "Tasten",

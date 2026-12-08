@@ -719,6 +719,34 @@
     "one": "{count} Reconstrução Arqueológica",
     "other": "{count} Reconstruções Arqueológicas"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} grupo de Morcegos Mineradores Abatidos",
+    "other": "{count} grupos de Morcegos Mineradores Abatidos"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} grupo de Castores Comerciantes Mortos",
+    "other": "{count} grupos de Castores Comerciantes Mortos"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} grupo de Raposas batedoras abatidas",
+    "other": "{count} grupos de Raposas batedoras abatidas"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} grupo de Sapos Arquitetos Mortos",
+    "other": "{count} grupos de Sapos Arquitetos Mortos"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} grupo de Cientistas Harpias Falecidas",
+    "other": "{count} grupos de Cientistas Harpias Falecidas"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} grupo de Exploradores Humanos Mortos",
+    "other": "{count} grupos de Exploradores Humanos Mortos"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} grupo de Lagartos Caçadores Mortos",
+    "other": "{count} grupos de Lagartos Caçadores Mortos"
+  },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Flor de Sangue (Clone)",
     "other": "{count} Flores de Sangue (Clones)"
@@ -770,6 +798,10 @@
   "plurals.relic.CalmGhostChest_T1": {
     "one": "{count} Baú Fantasma",
     "other": "{count} Baús Fantasma"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} grupo de Condenados em Fuga",
+    "other": "{count} grupos de Condenados em Fuga"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Caravana Corrompida",
@@ -986,6 +1018,10 @@
   "plurals.relic.Monolith": {
     "one": "{count} Obelisco",
     "other": "{count} Obeliscos"
+  },
+  "plurals.relic.Noxious Machinery": {
+    "one": "{count} Máquina Nociva",
+    "other": "{count} Máquinas Nocivas"
   },
   "plurals.relic.PetrifiedTree_T1": {
     "one": "{count} Árvore Petrificada",

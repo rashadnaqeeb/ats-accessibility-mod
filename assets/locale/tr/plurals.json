@@ -539,6 +539,27 @@
   "plurals.relic.Spider 3": {
     "other": "{count} Arkeolojik Yeniden İnşa"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "other": "{count} grup Ölü Yarasa Madencisi"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "other": "{count} grup Katledilmiş Kunduz Tüccar"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "other": "{count} grup Ölü Tilki Keşif Eri"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "other": "{count} grup Katledilmiş Kurbağa Mimar"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "other": "{count} grup Katledilmiş Harpia Bilim Adamı"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "other": "{count} grup Katledilmiş İnsan Kâşif"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "other": "{count} grup Katledilmiş Kertenkele Avcısı"
+  },
   "plurals.relic.Blightrot - Clone": {
     "other": "{count} Kan Çiçeği (Klon)"
   },
@@ -577,6 +598,9 @@
   },
   "plurals.relic.CalmGhostChest_T1": {
     "other": "{count} Hayalet Sandığı"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "other": "{count} grup Kaçak Suçlu"
   },
   "plurals.relic.Corrupted Caravan": {
     "other": "{count} Çürümüş Kervan"

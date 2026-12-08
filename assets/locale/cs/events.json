@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Ztráta vesničana",
   "events.setting.villagers_arrived": "Příchod vesničanů",
   "events.setting.order_available": "Nová zakázka k dispozici",
+  "events.setting.order_ready": "Připravená zakázka",
   "events.setting.order_completed": "Dokončení zakázky",
   "events.setting.order_failed": "Nesplnění zakázky",
   "events.setting.trader_leaving": "Blížící se odjezd obchodníka",
@@ -50,6 +51,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Rok {year}",
   "events.villagers.arrived": "Dorazili vesničané: {list}",
+  "events.order.ready": "Zakázka připravena",
   "events.order.completed": "Zakázka dokončena",
   "events.order.failed": "Zakázka nesplněna",
   "events.trader.leaving": "{trader} odjede za {time}",
@@ -105,5 +107,7 @@
   "events.alerts.standing": "Oznámení: {list}",
   "events.history": "Události",
   "events.history.no_place": "Bez místa na mapě",
+  "events.bind.buffer": "Předchozí nebo další přehled",
+  "events.bind.line": "Předchozí nebo další řádek přehledu",
   "events.bind.jump": "Přesunout kurzor na místo události"
 }

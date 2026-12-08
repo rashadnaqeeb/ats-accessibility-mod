@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "La Citadelle vous attribuera régulièrement de nouvelles missions. Depuis la carte, appuyez sur {open} pour consulter vos nouveaux objectifs.",
   "guidance.alert.no_builders": "Seuls les villageois qui ne sont pas affectés à un bâtiment peuvent construire des structures. Dans l'interface d'un bâtiment, placez-vous sur un villageois affecté et appuyez sur {remove} pour en faire un bâtisseur.",
   "guidance.alert.blueprint": "L'obtention de points de Réputation vous permet de choisir un nouveau plan en guise de récompense. Appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne Plans.",
-  "guidance.alert.cornerstone": "De temps à autre, Sa Majesté la reine vous offrira de puissants piliers. Appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne Piliers à choisir.",
+  "guidance.alert.cornerstone": "De temps à autre, Sa Majesté la reine vous offrira de puissants piliers. Appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne Piliers.",
   "guidance.alert.hostility": "Une Hostilité de la forêt forte pendant la Tempête réduit considérablement la Résolution du peuple. Pour faire baisser l'Hostilité, désaffectez des bûcherons, sacrifiez des combustibles à l'ancien foyer ou construisez d'autres foyers. Pour en savoir plus sur les sources d'Hostilité, appuyez sur {go} depuis la carte, puis sur {details} à la ligne Hostilité de la forêt.",
   "guidance.good.scrolls": "Des marchandises de service qui servent à l'Éducation. Inaccessibles pendant ce tutoriel. Dans l'événement de clairière, appuyez sur {press} à cette ligne pour basculer sur une autre ressource.",
   "guidance.intro.title": "Introduction",

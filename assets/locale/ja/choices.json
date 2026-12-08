@@ -11,7 +11,7 @@
   "choices.newcomers.goods": "持参 {goods}",
   "choices.orders.to_pick": "指令を選択",
   "choices.orders.ready": "配達可能",
-  "choices.orders.delivered": "配達完了、{name}",
+  "choices.orders.delivered": "配達完了：{name}",
   "choices.orders.track": "追跡",
   "choices.orders.rewards": "報酬：{rewards}",
   "choices.orders.time_limit": "制限時間 {time}",
@@ -21,5 +21,5 @@
   "choices.wildcard.search": "検索",
   "choices.wildcard.clear": "検索をクリア",
   "choices.wildcard.done": "設計図をアンロック",
-  "choices.result.seal_fragments": "封印の欠片、{amount}"
+  "choices.result.seal_fragments": "封印の欠片：{amount}"
 }

@@ -719,6 +719,34 @@
     "one": "{count} Reconstrucción arqueológica",
     "other": "{count} Reconstrucciones arqueológicas"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} grupo de mineros murciélagos caídos",
+    "other": "{count} grupos de mineros murciélagos caídos"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} grupo de comerciantes castores muertos",
+    "other": "{count} grupos de comerciantes castores muertos"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} grupo de rastreadores zorros muertos",
+    "other": "{count} grupos de rastreadores zorros muertos"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} grupo de arquitectos rana muertos",
+    "other": "{count} grupos de arquitectos rana muertos"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} grupo de científicas arpías caídas",
+    "other": "{count} grupos de científicas arpías caídas"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} grupo de exploradores humanos caídos",
+    "other": "{count} grupos de exploradores humanos caídos"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} grupo de cazadores lagartos caídos",
+    "other": "{count} grupos de cazadores lagartos caídos"
+  },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Flor sangrienta (duplicado)",
     "other": "{count} Flores sangrientas (duplicado)"
@@ -770,6 +798,10 @@
   "plurals.relic.CalmGhostChest_T1": {
     "one": "{count} Cofre fantasma",
     "other": "{count} Cofres fantasma"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} grupo de prófugos",
+    "other": "{count} grupos de prófugos"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Caravana corrompida",

@@ -21,5 +21,5 @@
   "choices.wildcard.search": "Hledat",
   "choices.wildcard.clear": "Vymazat hledání",
   "choices.wildcard.done": "Nákresy odemčeny",
-  "choices.result.seal_fragments": "Úlomky pečetě, {amount}"
+  "choices.result.seal_fragments": "Úlomky pečetě: {amount}"
 }

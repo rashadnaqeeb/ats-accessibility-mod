@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "성채 자원, 세계 지도의 모든 메뉴에서",
   "worldmap.bind.readout.level": "현재 레벨",
   "worldmap.bind.readout.levelAnywhere": "현재 레벨, 세계 지도의 모든 메뉴에서",
-  "worldmap.bind.cycle.end": "주기 끝내기",
+  "worldmap.bind.cycle.end": "주기 요약 열기",
   "worldmap.bind.tutorials.open": "튜토리얼 목록",
   "worldmap.waiting.name": "대기 항목",
   "worldmap.cycle.name": "주기",
@@ -65,7 +65,7 @@
   "worldmap.cycleend.ending.text": "파멸폭풍이 세계를 휩쓸고 지나갑니다",
   "worldmap.cycleend.new": "새 주기. {cycle}",
   "worldmap.cycleend.exp": "경험치: {exp}, 목표 {target}",
-  "worldmap.resupply.owed": "선택할 보상: {count}개",
-  "worldmap.resupply.picked_more": "선택: {name}. {count}개 더 선택 가능",
+  "worldmap.resupply.owed": "남은 보상: {count}개",
+  "worldmap.resupply.picked_more": "선택: {name}. {count}개 남음",
   "worldmap.modifierpick.kind": "종류"
 }

@@ -22,5 +22,5 @@
   "choices.wildcard.search": "Buscar",
   "choices.wildcard.clear": "Borrar búsqueda",
   "choices.wildcard.done": "Planos desbloqueados",
-  "choices.result.seal_fragments": "Fragmentos de sello, {amount}"
+  "choices.result.seal_fragments": "Fragmentos de sello: {amount}"
 }

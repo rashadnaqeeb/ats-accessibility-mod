@@ -75,7 +75,7 @@
     "few": "{name}, {stacks} рази",
     "many": "{name}, {stacks} разів"
   },
-  "tooltips.effect.concerns": "Стосується",
+  "tooltips.effect.concerns": "Пов'язане",
   "tooltips.effect.includes": "Містить",
   "tooltips.modifier.reward": "Нагорода",
   "tooltips.modifier.goal_completed": "Діяння завершено",

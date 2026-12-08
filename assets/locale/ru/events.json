@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Потеря поселенца",
   "events.setting.villagers_arrived": "Прибытие поселенцев",
   "events.setting.order_available": "Доступен указ",
+  "events.setting.order_ready": "Указ можно доставить",
   "events.setting.order_completed": "Указ выполнен",
   "events.setting.order_failed": "Указ провален",
   "events.setting.trader_leaving": "Торговец скоро уйдёт",
@@ -50,6 +51,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Год {year}",
   "events.villagers.arrived": "Прибыли: {list}",
+  "events.order.ready": "Указ можно доставить",
   "events.order.completed": "Указ выполнен",
   "events.order.failed": "Указ провален",
   "events.trader.leaving": "{trader} уходит через {time}",
@@ -105,5 +107,7 @@
   "events.alerts.standing": "Уведомления: {list}",
   "events.history": "События",
   "events.history.no_place": "Нет местоположения",
+  "events.bind.buffer": "Предыдущий или следующий буфер просмотра",
+  "events.bind.line": "Предыдущая или следующая строка буфера просмотра",
   "events.bind.jump": "Курсор к месту события"
 }

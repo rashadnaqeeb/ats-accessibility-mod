@@ -859,6 +859,11 @@
     "few": "{count} Археологічні знахідки",
     "many": "{count} Археологічних знахідок"
   },
+  "plurals.relic.Scorpion 2": {
+    "one": "Археологічні розкопки: {count}",
+    "few": "Археологічні розкопки: {count}",
+    "many": "Археологічні розкопки: {count}"
+  },
   "plurals.relic.Scorpion 3": {
     "one": "{count} Археологічна реконструкція",
     "few": "{count} Археологічні реконструкції",
@@ -868,6 +873,11 @@
     "one": "{count} Археологічна знахідка",
     "few": "{count} Археологічні знахідки",
     "many": "{count} Археологічних знахідок"
+  },
+  "plurals.relic.Snake 2": {
+    "one": "Археологічні розкопки: {count}",
+    "few": "Археологічні розкопки: {count}",
+    "many": "Археологічні розкопки: {count}"
   },
   "plurals.relic.Snake 3": {
     "one": "{count} Археологічна реконструкція",
@@ -879,10 +889,50 @@
     "few": "{count} Археологічні знахідки",
     "many": "{count} Археологічних знахідок"
   },
+  "plurals.relic.Spider 2": {
+    "one": "Археологічні розкопки: {count}",
+    "few": "Археологічні розкопки: {count}",
+    "many": "Археологічні розкопки: {count}"
+  },
   "plurals.relic.Spider 3": {
     "one": "{count} Археологічна реконструкція",
     "few": "{count} Археологічні реконструкції",
     "many": "{count} Археологічних реконструкцій"
+  },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} група Загиблих шахтарів-кажанів",
+    "few": "{count} групи Загиблих шахтарів-кажанів",
+    "many": "{count} груп Загиблих шахтарів-кажанів"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} група Загиблих бобрів-торговців",
+    "few": "{count} групи Загиблих бобрів-торговців",
+    "many": "{count} груп Загиблих бобрів-торговців"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} група Загиблих лисиць-розвідників",
+    "few": "{count} групи Загиблих лисиць-розвідників",
+    "many": "{count} груп Загиблих лисиць-розвідників"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} група Загиблих жаб-архітекторів",
+    "few": "{count} групи Загиблих жаб-архітекторів",
+    "many": "{count} груп Загиблих жаб-архітекторів"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} група Загиблих вчених-гарпій",
+    "few": "{count} групи Загиблих вчених-гарпій",
+    "many": "{count} груп Загиблих вчених-гарпій"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} група Загиблих дослідників-людей",
+    "few": "{count} групи Загиблих дослідників-людей",
+    "many": "{count} груп Загиблих дослідників-людей"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} група Загиблих мисливців-ящерів",
+    "few": "{count} групи Загиблих мисливців-ящерів",
+    "many": "{count} груп Загиблих мисливців-ящерів"
   },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Кривава квітка (клон)",
@@ -948,6 +998,11 @@
     "one": "{count} Скриня примари",
     "few": "{count} Скрині примари",
     "many": "{count} Скринь примари"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} група Збіглих каторжників",
+    "few": "{count} групи Збіглих каторжників",
+    "many": "{count} груп Збіглих каторжників"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Зіпсований караван",
@@ -1219,10 +1274,20 @@
     "few": "{count} Обеліски",
     "many": "{count} Обелісків"
   },
+  "plurals.relic.Noxious Machinery": {
+    "one": "Згубне обладнання: {count}",
+    "few": "Згубне обладнання: {count}",
+    "many": "Згубне обладнання: {count}"
+  },
   "plurals.relic.PetrifiedTree_T1": {
     "one": "{count} Скам'яніле дерево",
     "few": "{count} Скам'янілі дерева",
     "many": "{count} Скам'янілих дерев"
+  },
+  "plurals.relic.Fuming Machinery": {
+    "one": "Парове обладнання: {count}",
+    "few": "Парове обладнання: {count}",
+    "many": "Парове обладнання: {count}"
   },
   "plurals.relic.Leaking Cauldron": {
     "one": "{count} Дірявий котел",
@@ -2239,6 +2304,21 @@
     "few": "{count} Кікімори",
     "many": "{count} Кікімор"
   },
+  "plurals.relic.Glade Trader - The Hermit": {
+    "one": "{count} Мандрівний торговець – Відлюдник",
+    "few": "{count} Мандрівні торговці – Відлюдники",
+    "many": "{count} Мандрівних торговців – Відлюдників"
+  },
+  "plurals.relic.Glade Trader - The Seer": {
+    "one": "{count} Мандрівний торговець – Провидець",
+    "few": "{count} Мандрівні торговці – Провидці",
+    "many": "{count} Мандрівних торговців – Провидців"
+  },
+  "plurals.relic.Glade Trader - The Shaman": {
+    "one": "{count} Мандрівний торговець – Шаман",
+    "few": "{count} Мандрівні торговці – Шамани",
+    "many": "{count} Мандрівних торговців – Шаманів"
+  },
   "plurals.relic.Black Treasure Stag": {
     "one": "{count} Чорний олень-скарб",
     "few": "{count} Чорні олені-скарби",
@@ -2263,6 +2343,11 @@
     "one": "{count} Зруйнована клітка бойового звіра",
     "few": "{count} Зруйновані клітки бойового звіра",
     "many": "{count} Зруйнованих кліток бойового звіра"
+  },
+  "plurals.relic.Wildfire": {
+    "one": "Дике полум'я: {count}",
+    "few": "Дике полум'я: {count}",
+    "many": "Дике полум'я: {count}"
   },
   "plurals.building.Mine": {
     "one": "{count} Шахта",

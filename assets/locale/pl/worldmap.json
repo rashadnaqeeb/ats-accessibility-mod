@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Zasoby Cytadeli z dowolnego menu mapy świata",
   "worldmap.bind.readout.level": "Bieżący poziom",
   "worldmap.bind.readout.levelAnywhere": "Bieżący poziom z dowolnego menu mapy świata",
-  "worldmap.bind.cycle.end": "Zakończ Cykl",
+  "worldmap.bind.cycle.end": "Otwórz podsumowanie Cyklu",
   "worldmap.bind.tutorials.open": "Lista samouczków",
   "worldmap.waiting.name": "Oczekujące",
   "worldmap.cycle.name": "Cykl",
@@ -75,7 +75,7 @@
   "worldmap.cycleend.ending.text": "Nawałnica przechodzi nad światem",
   "worldmap.cycleend.new": "Nowy Cykl. {cycle}",
   "worldmap.cycleend.exp": "Doświadczenie: {exp} z {target}",
-  "worldmap.resupply.owed": "Nagrody do wyboru: {count}",
-  "worldmap.resupply.picked_more": "Wybrano: {name}. Do wyboru jeszcze {count}",
+  "worldmap.resupply.owed": "Pozostałe nagrody: {count}",
+  "worldmap.resupply.picked_more": "Wybrano: {name}. Pozostało: {count}",
   "worldmap.modifierpick.kind": "Rodzaj"
 }

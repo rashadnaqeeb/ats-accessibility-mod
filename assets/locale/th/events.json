@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "สูญเสียชาวบ้าน",
   "events.setting.villagers_arrived": "ชาวบ้านมาถึง",
   "events.setting.order_available": "มีคำสั่งใหม่",
+  "events.setting.order_ready": "คำสั่งพร้อมส่งมอบ",
   "events.setting.order_completed": "คำสั่งสำเร็จ",
   "events.setting.order_failed": "คำสั่งล้มเหลว",
   "events.setting.trader_leaving": "ผู้ค้าใกล้จากไป",
@@ -48,6 +49,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "ปีที่ {year}",
   "events.villagers.arrived": "มาถึงแล้ว: {list}",
+  "events.order.ready": "คำสั่งพร้อมส่งมอบ",
   "events.order.completed": "คำสั่งสำเร็จ",
   "events.order.failed": "คำสั่งล้มเหลว",
   "events.trader.leaving": "{trader} จะจากไปในอีก {time}",
@@ -97,5 +99,7 @@
   "events.alerts.standing": "แจ้งเตือน: {list}",
   "events.history": "เหตุการณ์",
   "events.history.no_place": "ไม่มีตำแหน่ง",
+  "events.bind.buffer": "บัฟเฟอร์ทบทวนก่อนหน้าหรือถัดไป",
+  "events.bind.line": "บรรทัดก่อนหน้าหรือถัดไปของบัฟเฟอร์ทบทวน",
   "events.bind.jump": "เลื่อนเคอร์เซอร์ไปที่เกิดเหตุการณ์"
 }

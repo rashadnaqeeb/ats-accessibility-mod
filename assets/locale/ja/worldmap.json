@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "城塞資源、ワールドマップのどのメニューからでも",
   "worldmap.bind.readout.level": "現在のレベル",
   "worldmap.bind.readout.levelAnywhere": "現在のレベル、ワールドマップのどのメニューからでも",
-  "worldmap.bind.cycle.end": "周期を終了",
+  "worldmap.bind.cycle.end": "周期の概要を開く",
   "worldmap.bind.tutorials.open": "チュートリアルの一覧",
   "worldmap.waiting.name": "対応待ち",
   "worldmap.cycle.name": "周期",
@@ -65,7 +65,7 @@
   "worldmap.cycleend.ending.text": "ブライトストームが世界を通り過ぎていきます",
   "worldmap.cycleend.new": "新たな周期。{cycle}",
   "worldmap.cycleend.exp": "経験値：{exp}、次のレベルは {target}",
-  "worldmap.resupply.owed": "選択できる報酬：{count}個",
-  "worldmap.resupply.picked_more": "選択：{name}。あと {count}個選択可能",
+  "worldmap.resupply.owed": "残りの報酬：{count}個",
+  "worldmap.resupply.picked_more": "選択：{name}。残り {count}個",
   "worldmap.modifierpick.kind": "種類"
 }

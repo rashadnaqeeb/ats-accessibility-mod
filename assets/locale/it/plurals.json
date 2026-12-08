@@ -719,6 +719,34 @@
     "one": "{count} Ricostruzione archeologica",
     "other": "{count} Ricostruzioni archeologiche"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} gruppo di minatori pipistrelli caduti",
+    "other": "{count} gruppi di minatori pipistrelli caduti"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} gruppo di mercanti castoro deceduti",
+    "other": "{count} gruppi di mercanti castoro deceduti"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} gruppo di esploratori volpe deceduti",
+    "other": "{count} gruppi di esploratori volpe deceduti"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} gruppo di architetti rana deceduti",
+    "other": "{count} gruppi di architetti rana deceduti"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} gruppo di scienziati arpia deceduti",
+    "other": "{count} gruppi di scienziati arpia deceduti"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} gruppo di ricognitori umani deceduti",
+    "other": "{count} gruppi di ricognitori umani deceduti"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} gruppo di cacciatori lucertola deceduti",
+    "other": "{count} gruppi di cacciatori lucertola deceduti"
+  },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Fiore sanguigno (clone)",
     "other": "{count} Fiori sanguigni (cloni)"
@@ -770,6 +798,10 @@
   "plurals.relic.CalmGhostChest_T1": {
     "one": "{count} Forziere del fantasma",
     "other": "{count} Forzieri del fantasma"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} gruppo di detenuti scappati",
+    "other": "{count} gruppi di detenuti scappati"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Carovana corrotta",

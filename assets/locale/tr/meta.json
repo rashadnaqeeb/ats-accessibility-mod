@@ -35,7 +35,7 @@
   "meta.history.more": "Devamı gösterilmiyor",
   "meta.profiles.new": "Yeni profil",
   "meta.profiles.created": "{name} oluşturuldu",
-  "meta.profiles.losses": "yenilgi {count}",
+  "meta.profiles.losses": "yenilgi: {count}",
   "meta.profiles.delete": "Sil",
   "meta.daily.completed": "Bugün tamamlandı",
   "meta.daily.unknown_species": "Bilinmeyen türler: {count}",

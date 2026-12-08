@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "Co jakiś czas otrzymasz nowe Rozkazy z Cytadeli. Naciśnij {open} na mapie, aby sprawdzić nowe cele.",
   "guidance.alert.no_builders": "Tylko osadnicy nieprzypisani do żadnego budynku będą wznosić budowle. Naciśnij {remove} na pracowniku w panelu budynku, aby uczynić go budowniczym.",
   "guidance.alert.blueprint": "Możesz wybrać nowy plan jako nagrodę za niektóre zdobyte Punkty Reputacji. Naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji Plany budynków.",
-  "guidance.alert.cornerstone": "Od czasu do czasu Królowa zaoferuje ci potężne Kamienie Węgielne. Naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji Kamienie Węgielne do wyboru.",
+  "guidance.alert.cornerstone": "Od czasu do czasu Królowa zaoferuje ci potężne Kamienie Węgielne. Naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji Kamienie Węgielne.",
   "guidance.alert.hostility": "Wysoka Wrogość Lasu podczas burzy złamie Determinację twoich osadników. Aby obniżyć Wrogość, odpisz drwali, poświęcaj paliwo w Starożytnym Palenisku lub wybuduj dodatkowe paleniska. Aby poznać źródła Wrogości, naciśnij {go} na mapie, a potem {details} na pozycji Wrogość Lasu.",
   "guidance.good.scrolls": "Dobro usługowe używane w Edukacji. Niedostępne w tym samouczku. Naciśnij na nim {press} w Wydarzeniu na Polanie, aby zmienić je na inny zasób.",
   "guidance.intro.title": "Intro",

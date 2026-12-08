@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "주기적으로 성채에서 새 지령이 할당됩니다. 지도에서 {open} 키를 눌러 새로운 목표를 확인하세요.",
   "guidance.alert.no_builders": "건물에 배정되지 않은 주민만 구조물을 건설할 수 있습니다. 건물 패널의 일꾼 항목에서 {remove} 키를 누르면 그 일꾼을 건설자로 지정할 수 있습니다.",
   "guidance.alert.blueprint": "평판 포인트를 획득한 보상으로 새 설계도를 선택할 수 있습니다. {stop} 영역이 나올 때까지 {next} 키를 누른 다음, 설계도 항목에서 {press} 키를 누르세요.",
-  "guidance.alert.cornerstone": "가끔 여왕은 강력한 주춧돌을 하사합니다. {stop} 영역이 나올 때까지 {next} 키를 누른 다음, 선택할 주춧돌 항목에서 {press} 키를 누르세요.",
+  "guidance.alert.cornerstone": "가끔 여왕은 강력한 주춧돌을 하사합니다. {stop} 영역이 나올 때까지 {next} 키를 누른 다음, 주춧돌 항목에서 {press} 키를 누르세요.",
   "guidance.alert.hostility": "폭풍 진행 중 숲의 적의가 높으면 사람들의 결의가 무너집니다. 적의를 낮추려면 나무꾼의 배정을 해제하거나, 고대 돌난로에서 연료를 제물로 바치거나, 추가적인 돌난로를 만드세요. 적의의 원인을 확인하려면 지도에서 {go} 키를 누른 다음, 숲의 적의 항목에서 {details} 키를 누르세요.",
   "guidance.good.scrolls": "교육에 사용하는 서비스 물품입니다. 본 튜토리얼에서는 이용할 수 없습니다. 빈터 이벤트의 이 물품 항목에서 {press} 키를 누르면 다른 자원으로 변경할 수 있습니다.",
   "guidance.intro.title": "인트로",

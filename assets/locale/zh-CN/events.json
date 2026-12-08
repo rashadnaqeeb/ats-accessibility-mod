@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "损失村民",
   "events.setting.villagers_arrived": "村民到达",
   "events.setting.order_available": "有可用指令",
+  "events.setting.order_ready": "指令就绪",
   "events.setting.order_completed": "指令完成",
   "events.setting.order_failed": "指令失败",
   "events.setting.trader_leaving": "商人即将离开",
@@ -48,6 +49,7 @@
   "events.list_after": "{text}，{list}",
   "events.year": "第 {year} 年",
   "events.villagers.arrived": "已到达：{list}",
+  "events.order.ready": "指令就绪",
   "events.order.completed": "指令已完成",
   "events.order.failed": "指令失败",
   "events.trader.leaving": "{trader} 将在 {time} 后离开",
@@ -97,5 +99,7 @@
   "events.alerts.standing": "警报：{list}",
   "events.history": "事件",
   "events.history.no_place": "无位置",
+  "events.bind.buffer": "上一个或下一个审阅缓冲区",
+  "events.bind.line": "审阅缓冲区的上一行或下一行",
   "events.bind.jump": "光标移到事件位置"
 }

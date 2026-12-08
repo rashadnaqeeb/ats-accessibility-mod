@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Ресурси фортеці з будь-якого меню мапи світу",
   "worldmap.bind.readout.level": "Поточний рівень",
   "worldmap.bind.readout.levelAnywhere": "Поточний рівень з будь-якого меню мапи світу",
-  "worldmap.bind.cycle.end": "Закінчити цикл",
+  "worldmap.bind.cycle.end": "Відкрити підсумки циклу",
   "worldmap.bind.tutorials.open": "Список навчання",
   "worldmap.waiting.name": "В очікуванні",
   "worldmap.cycle.name": "Цикл",
@@ -75,7 +75,7 @@
   "worldmap.cycleend.ending.text": "Світом проноситься Гнила буря",
   "worldmap.cycleend.new": "Новий цикл. {cycle}",
   "worldmap.cycleend.exp": "Досвід: {exp} з {target}",
-  "worldmap.resupply.owed": "Нагород на вибір: {count}",
-  "worldmap.resupply.picked_more": "Вибрано: {name}. Ще вибрати: {count}",
+  "worldmap.resupply.owed": "Залишилось нагород: {count}",
+  "worldmap.resupply.picked_more": "Вибрано: {name}. Залишилось: {count}",
   "worldmap.modifierpick.kind": "Тип"
 }

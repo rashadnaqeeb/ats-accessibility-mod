@@ -21,5 +21,5 @@
   "choices.wildcard.search": "Поиск",
   "choices.wildcard.clear": "Очистить поиск",
   "choices.wildcard.done": "Чертежи открыты",
-  "choices.result.seal_fragments": "Фрагменты печати, {amount}"
+  "choices.result.seal_fragments": "Фрагменты печати: {amount}"
 }

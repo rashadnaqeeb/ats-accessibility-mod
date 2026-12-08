@@ -11,7 +11,7 @@
   "choices.newcomers.goods": "bringen mit: {goods}",
   "choices.orders.to_pick": "Auftrag wählen",
   "choices.orders.ready": "lieferbereit",
-  "choices.orders.delivered": "Geliefert, {name}",
+  "choices.orders.delivered": "Geliefert: {name}",
   "choices.orders.track": "Verfolgt",
   "choices.orders.rewards": "Belohnungen: {rewards}",
   "choices.orders.time_limit": "Zeitlimit {time}",
@@ -21,5 +21,5 @@
   "choices.wildcard.search": "Suche",
   "choices.wildcard.clear": "Suche leeren",
   "choices.wildcard.done": "Entwürfe freigeschaltet",
-  "choices.result.seal_fragments": "Siegelfragmente, {amount}"
+  "choices.result.seal_fragments": "Siegelfragmente: {amount}"
 }

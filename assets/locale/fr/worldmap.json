@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Ressources de la Citadelle depuis n'importe quel menu de la carte du monde",
   "worldmap.bind.readout.level": "Niveau actuel",
   "worldmap.bind.readout.levelAnywhere": "Niveau actuel depuis n'importe quel menu de la carte du monde",
-  "worldmap.bind.cycle.end": "Terminer le cycle",
+  "worldmap.bind.cycle.end": "Ouvrir le résumé du cycle",
   "worldmap.bind.tutorials.open": "Liste des tutoriels",
   "worldmap.waiting.name": "En attente",
   "worldmap.cycle.name": "Cycle",
@@ -50,8 +50,8 @@
   "worldmap.embark.caravan_locked": "Caravane verrouillée",
   "worldmap.embark.unknown_species": "espèces inconnues : {count}",
   "worldmap.embark.bonus_limit": {
-    "one": "Pas plus de {count} bonus",
-    "other": "Pas plus de {count} bonus"
+    "one": "Maximum {count} bonus",
+    "other": "Maximum {count} bonus"
   },
   "worldmap.embark.cost": {
     "one": "{count} point",
@@ -70,7 +70,7 @@
   "worldmap.cycleend.ending.text": "La Calamité s'abat sur le monde",
   "worldmap.cycleend.new": "Nouveau cycle. {cycle}",
   "worldmap.cycleend.exp": "Expérience : {exp} sur {target}",
-  "worldmap.resupply.owed": "Récompenses à choisir : {count}",
-  "worldmap.resupply.picked_more": "Choisi : {name}. Encore {count} à choisir",
+  "worldmap.resupply.owed": "Récompenses restantes : {count}",
+  "worldmap.resupply.picked_more": "Choisi : {name}. Reste {count}",
   "worldmap.modifierpick.kind": "Type"
 }

@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Recursos de la Ciudadela desde cualquier menú del mapamundi",
   "worldmap.bind.readout.level": "Nivel actual",
   "worldmap.bind.readout.levelAnywhere": "Nivel actual desde cualquier menú del mapamundi",
-  "worldmap.bind.cycle.end": "Terminar ciclo",
+  "worldmap.bind.cycle.end": "Abrir el resumen del ciclo",
   "worldmap.bind.tutorials.open": "Lista de tutoriales",
   "worldmap.waiting.name": "Pendiente",
   "worldmap.cycle.name": "Ciclo",
@@ -50,8 +50,8 @@
   "worldmap.embark.caravan_locked": "Caravana bloqueada",
   "worldmap.embark.unknown_species": "especies desconocidas: {count}",
   "worldmap.embark.bonus_limit": {
-    "one": "No más de {count} bonificación",
-    "other": "No más de {count} bonificaciones"
+    "one": "Máximo {count} bonificación",
+    "other": "Máximo {count} bonificaciones"
   },
   "worldmap.embark.cost": {
     "one": "{count} punto",
@@ -70,7 +70,7 @@
   "worldmap.cycleend.ending.text": "La Tempestad pasa sobre el mundo",
   "worldmap.cycleend.new": "Nuevo ciclo. {cycle}",
   "worldmap.cycleend.exp": "Experiencia: {exp} de {target}",
-  "worldmap.resupply.owed": "Recompensas por elegir: {count}",
-  "worldmap.resupply.picked_more": "Elegido: {name}. Por elegir: {count}",
+  "worldmap.resupply.owed": "Recompensas restantes: {count}",
+  "worldmap.resupply.picked_more": "Elegido: {name}. Restantes: {count}",
   "worldmap.modifierpick.kind": "Tipo"
 }

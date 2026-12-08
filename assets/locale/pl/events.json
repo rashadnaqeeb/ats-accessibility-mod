@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Utrata mieszkańca",
   "events.setting.villagers_arrived": "Przybycie mieszkańców",
   "events.setting.order_available": "Dostępny Rozkaz",
+  "events.setting.order_ready": "Rozkaz gotowy",
   "events.setting.order_completed": "Rozkaz wykonany",
   "events.setting.order_failed": "Rozkaz niewykonany",
   "events.setting.trader_leaving": "Zbliżający się odjazd kupca",
@@ -50,6 +51,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Rok {year}",
   "events.villagers.arrived": "Przybyli: {list}",
+  "events.order.ready": "Rozkaz gotowy",
   "events.order.completed": "Rozkaz wykonany",
   "events.order.failed": "Rozkaz niewykonany",
   "events.trader.leaving": "{trader} odjeżdża za {time}",
@@ -105,5 +107,7 @@
   "events.alerts.standing": "Powiadomienia: {list}",
   "events.history": "Wydarzenia",
   "events.history.no_place": "Brak położenia na mapie",
+  "events.bind.buffer": "Poprzedni lub następny bufor przeglądu",
+  "events.bind.line": "Poprzedni lub następny wiersz bufora przeglądu",
   "events.bind.jump": "Przenieś kursor na miejsce wydarzenia"
 }

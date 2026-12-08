@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Herhangi bir dünya haritası menüsünden Hisar Kaynakları",
   "worldmap.bind.readout.level": "Şu anki seviye",
   "worldmap.bind.readout.levelAnywhere": "Herhangi bir dünya haritası menüsünden şu anki seviye",
-  "worldmap.bind.cycle.end": "Döngüyü bitir",
+  "worldmap.bind.cycle.end": "Döngü Özeti'ni aç",
   "worldmap.bind.tutorials.open": "Öğretici listesi",
   "worldmap.waiting.name": "Bekleyenler",
   "worldmap.cycle.name": "Döngü",
@@ -65,7 +65,7 @@
   "worldmap.cycleend.ending.text": "Çürüme Fırtınası dünyanın üzerinden geçiyor",
   "worldmap.cycleend.new": "Yeni döngü. {cycle}",
   "worldmap.cycleend.exp": "Tecrübe: {target} üzerinden {exp}",
-  "worldmap.resupply.owed": "Seçilecek ödül: {count}",
-  "worldmap.resupply.picked_more": "Seçildi: {name}. Seçilecek {count} ödül daha var",
-  "worldmap.modifierpick.kind": "Çeşit"
+  "worldmap.resupply.owed": "Kalan ödül: {count}",
+  "worldmap.resupply.picked_more": "Seçildi: {name}. Kalan {count}",
+  "worldmap.modifierpick.kind": "Tür"
 }

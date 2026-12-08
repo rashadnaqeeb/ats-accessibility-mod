@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "Z citadely budeš pravidelně dostávat nové zakázky. Stiskni {open} na mapě a podívej se na nové úkoly.",
   "guidance.alert.no_builders": "Budovy mohou stavět pouze vesničané, kteří nejsou přiřazení k žádné budově. Z dělníka uděláš stavitele tak, že na něm v panelu budovy stiskneš {remove}.",
   "guidance.alert.blueprint": "Jako odměnu za získané body reputace si můžeš vybrat nový nákres. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce Nákresy.",
-  "guidance.alert.cornerstone": "Jednou za čas ti královna nabídne významné milníky. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce Milníky k výběru.",
+  "guidance.alert.cornerstone": "Jednou za čas ti královna nabídne významné milníky. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce Milníky.",
   "guidance.alert.hostility": "Vysoká nevraživost lesa během bouře bude mít tvrdý dopad na odhodlání tvých vesničanů. Nevraživost snížíš tak, že odvoláš dřevorubce, obětuješ palivo v prastarém krbu nebo postavíš dodatečné krby. Zdroje nevraživosti zjistíš, když stiskneš {go} na mapě a potom {details} na položce Nevraživost lesa.",
   "guidance.good.scrolls": "Zboží služeb, které se používá ke vzdělání. V této výuce není dostupné. V události háje na něm stiskni {press} a přepni na jinou surovinu.",
   "guidance.intro.title": "Úvod",

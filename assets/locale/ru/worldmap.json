@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Ресурсы крепости из любого меню карты мира",
   "worldmap.bind.readout.level": "Текущий уровень",
   "worldmap.bind.readout.levelAnywhere": "Текущий уровень из любого меню карты мира",
-  "worldmap.bind.cycle.end": "Завершить цикл",
+  "worldmap.bind.cycle.end": "Открыть итоги цикла",
   "worldmap.bind.tutorials.open": "Список обучения",
   "worldmap.waiting.name": "Ожидает решения",
   "worldmap.cycle.name": "Цикл",
@@ -76,7 +76,7 @@
   "worldmap.cycleend.ending.text": "Гнилая буря проносится по миру",
   "worldmap.cycleend.new": "Новый цикл. {cycle}",
   "worldmap.cycleend.exp": "Опыт: {exp} из {target}",
-  "worldmap.resupply.owed": "Можно выбрать наград: {count}",
-  "worldmap.resupply.picked_more": "Выбрано: {name}. Осталось выбрать: {count}",
-  "worldmap.modifierpick.kind": "Вид"
+  "worldmap.resupply.owed": "Осталось наград: {count}",
+  "worldmap.resupply.picked_more": "Выбрано: {name}. Осталось: {count}",
+  "worldmap.modifierpick.kind": "Тип"
 }

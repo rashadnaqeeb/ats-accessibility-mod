@@ -539,6 +539,27 @@
   "plurals.relic.Spider 3": {
     "other": "고고학 복원 {count}곳"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "other": "죽은 박쥐 광부 {count}곳"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "other": "죽은 비버 상인들 {count}곳"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "other": "죽은 여우 정찰병 {count}곳"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "other": "죽은 개구리 건축가 {count}곳"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "other": "죽은 하피 과학자들 {count}곳"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "other": "죽은 인간 탐험가들 {count}곳"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "other": "죽은 도마뱀 사냥꾼들 {count}곳"
+  },
   "plurals.relic.Blightrot - Clone": {
     "other": "혈화(복제) {count}송이"
   },
@@ -577,6 +598,9 @@
   },
   "plurals.relic.CalmGhostChest_T1": {
     "other": "유령 보관함 {count}개"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "other": "탈출한 죄수 {count}무리"
   },
   "plurals.relic.Corrupted Caravan": {
     "other": "변질된 대상단 {count}곳"

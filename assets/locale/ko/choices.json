@@ -11,7 +11,7 @@
   "choices.newcomers.goods": "가져오는 물품: {goods}",
   "choices.orders.to_pick": "지령 선택",
   "choices.orders.ready": "배달 가능",
-  "choices.orders.delivered": "배달 완료, {name}",
+  "choices.orders.delivered": "배달 완료: {name}",
   "choices.orders.track": "추적",
   "choices.orders.rewards": "보상: {rewards}",
   "choices.orders.time_limit": "제한 시간 {time}",
@@ -21,5 +21,5 @@
   "choices.wildcard.search": "검색",
   "choices.wildcard.clear": "검색 지우기",
   "choices.wildcard.done": "설계도 해제됨",
-  "choices.result.seal_fragments": "봉인 조각, {amount}"
+  "choices.result.seal_fragments": "봉인 조각: {amount}"
 }

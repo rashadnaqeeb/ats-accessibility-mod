@@ -35,7 +35,7 @@
   "meta.history.more": "其餘未顯示",
   "meta.profiles.new": "新增個人資料",
   "meta.profiles.created": "已建立：{name}",
-  "meta.profiles.losses": "失敗次數 {count}",
+  "meta.profiles.losses": "失敗次數：{count}",
   "meta.profiles.delete": "刪除",
   "meta.daily.completed": "今日已完成",
   "meta.daily.unknown_species": "未知種族：{count}",

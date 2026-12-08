@@ -19,6 +19,7 @@
   "mod.rebind.cancelled": "Annulé",
   "mod.rebind.taken": "{key} est déjà utilisé pour : {other}. Appuyez encore pour le réattribuer, ou choisissez une autre touche",
   "mod.rebind.last": "{key} est la seule touche pour : {other}. Appuyez sur une autre touche",
+  "mod.rebind.fixed": "{key} est une touche réservée. Appuyez sur une autre touche",
   "mod.rebind.needed": "{action} : une touche est nécessaire",
   "mod.rebind.types": "{key} sert à la recherche dans les menus. Appuyez sur une autre touche",
   "mod.help.title": "Touches",

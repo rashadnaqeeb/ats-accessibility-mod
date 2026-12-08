@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "你会定期收到来自城堡的新指令。在地图上按 {open}，查看新的目标。",
   "guidance.alert.no_builders": "只有未被分配到建筑的村民才能建造。在建筑面板中移到一名工人，按 {remove} 使其成为建筑工。",
   "guidance.alert.blueprint": "你可以选择一幅新蓝图，作为赢得声望点数的奖励。按 {next} 移到 {stop}，再到蓝图一项按 {press}。",
-  "guidance.alert.cornerstone": "女王不时会提供威力强大的基石。按 {next} 移到 {stop}，再到待选基石一项按 {press}。",
+  "guidance.alert.cornerstone": "女王不时会提供威力强大的基石。按 {next} 移到 {stop}，再到基石一项按 {press}。",
   "guidance.alert.hostility": "在风暴季期间，森林的高度敌意会让人民的满意度跌至谷底。要降低敌意，可取消指派伐木工人，向古老火塘献祭燃料，或者建造额外的火塘。要了解敌意来源，请在地图上按 {go}，再到森林的敌意一项按 {details}。",
   "guidance.good.scrolls": "用于教育的服务用品。本教程中不可用。在森林空地事件中移到该物品，按 {press} 即可切换到另一种资源。",
   "guidance.intro.title": "开场动画",

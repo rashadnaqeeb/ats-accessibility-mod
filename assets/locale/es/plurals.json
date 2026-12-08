@@ -719,6 +719,34 @@
     "one": "{count} Reconstrucción arqueológica",
     "other": "{count} Reconstrucciones arqueológicas"
   },
+  "plurals.relic.BatBattleground_T1": {
+    "one": "{count} grupo de murciélagos mineros caídos",
+    "other": "{count} grupos de murciélagos mineros caídos"
+  },
+  "plurals.relic.BeaverBattleground_T1": {
+    "one": "{count} grupo de castores comerciantes caídos",
+    "other": "{count} grupos de castores comerciantes caídos"
+  },
+  "plurals.relic.FoxBattleground_T1": {
+    "one": "{count} grupo de batidores zorros caídos",
+    "other": "{count} grupos de batidores zorros caídos"
+  },
+  "plurals.relic.FrogBattleground_T1": {
+    "one": "{count} grupo de ranas arquitectas caídas",
+    "other": "{count} grupos de ranas arquitectas caídas"
+  },
+  "plurals.relic.HarpyBattleground_T1": {
+    "one": "{count} grupo de harpías científicas caídas",
+    "other": "{count} grupos de harpías científicas caídas"
+  },
+  "plurals.relic.HumanBattleground_T1": {
+    "one": "{count} grupo de humanos exploradores caídos",
+    "other": "{count} grupos de humanos exploradores caídos"
+  },
+  "plurals.relic.LizardBattleground_T1": {
+    "one": "{count} grupo de lagartos cazadores caídos",
+    "other": "{count} grupos de lagartos cazadores caídos"
+  },
   "plurals.relic.Blightrot - Clone": {
     "one": "{count} Flor de sangre (clon)",
     "other": "{count} Flores de sangre (clones)"
@@ -770,6 +798,10 @@
   "plurals.relic.CalmGhostChest_T1": {
     "one": "{count} Cofre fantasma",
     "other": "{count} Cofres fantasma"
+  },
+  "plurals.relic.Escaped Convicts": {
+    "one": "{count} grupo de convictos fugitivos",
+    "other": "{count} grupos de convictos fugitivos"
   },
   "plurals.relic.Corrupted Caravan": {
     "one": "{count} Caravana pútrida",

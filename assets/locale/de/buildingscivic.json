@@ -1,4 +1,8 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "one": "{count} Alternative",
+    "other": "{count} Alternativen"
+  },
   "buildingscivic.goods.stored": "{amount} auf Lager",
   "buildingscivic.hearth.fire": "Feuer {percent} %, noch {time}",
   "buildingscivic.hearth.fire.none": "Feuer",

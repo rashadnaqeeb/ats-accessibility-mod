@@ -10,7 +10,7 @@
   "buildingsservice.service.species": "Потрібно расам: {species}",
   "buildingsservice.effect.active": "активно",
   "buildingsservice.effect.workers": "потрібно робітників: {workers}",
-  "buildingsservice.poro.effect": "від {percent}",
+  "buildingsservice.poro.effect": "за {percent} і вище",
   "buildingsservice.poro.feed": "{goods}, щоб стало {percent}",
   "buildingsservice.poro.change": "Змінити товар",
   "buildingsservice.bait.mode": "Режим приманки",

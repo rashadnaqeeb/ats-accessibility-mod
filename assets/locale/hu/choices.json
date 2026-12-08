@@ -11,7 +11,7 @@
   "choices.newcomers.goods": "hozott áruk: {goods}",
   "choices.orders.to_pick": "Parancs választása",
   "choices.orders.ready": "teljesíthető",
-  "choices.orders.delivered": "Teljesítve, {name}",
+  "choices.orders.delivered": "Teljesítve: {name}",
   "choices.orders.track": "Követés",
   "choices.orders.rewards": "Jutalmak: {rewards}",
   "choices.orders.time_limit": "időkorlát {time}",
@@ -21,5 +21,5 @@
   "choices.wildcard.search": "Keresés",
   "choices.wildcard.clear": "Keresés törlése",
   "choices.wildcard.done": "Tervrajzok feloldva",
-  "choices.result.seal_fragments": "Pecséttöredék, {amount}"
+  "choices.result.seal_fragments": "Pecséttöredék: {amount}"
 }

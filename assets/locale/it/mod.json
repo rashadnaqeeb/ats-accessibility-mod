@@ -19,6 +19,7 @@
   "mod.rebind.cancelled": "Annullato",
   "mod.rebind.taken": "{key} è già usato per: {other}. Premilo ancora per assegnarlo qui, o premi un altro tasto",
   "mod.rebind.last": "{key} è l'unico tasto per: {other}. Premi un altro tasto",
+  "mod.rebind.fixed": "{key} è riservato. Premi un altro tasto",
   "mod.rebind.needed": "Serve un tasto per: {action}",
   "mod.rebind.types": "{key} serve per la ricerca nei menu. Premi un altro tasto",
   "mod.help.title": "Tasti",

@@ -72,7 +72,7 @@
   "tooltips.effect.stacks": {
     "other": "{name}, halmozódás: {stacks}"
   },
-  "tooltips.effect.concerns": "Érintettek",
+  "tooltips.effect.concerns": "Kapcsolódik ehhez",
   "tooltips.effect.includes": "Tartalma",
   "tooltips.modifier.reward": "Jutalom",
   "tooltips.modifier.goal_completed": "Cselekedet teljesítve",

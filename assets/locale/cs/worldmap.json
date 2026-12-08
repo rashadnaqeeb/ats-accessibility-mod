@@ -8,7 +8,7 @@
   "worldmap.bind.readout.currenciesAnywhere": "Suroviny pro citadelu z jakékoli nabídky mapy světa",
   "worldmap.bind.readout.level": "Aktuální úroveň",
   "worldmap.bind.readout.levelAnywhere": "Aktuální úroveň z jakékoli nabídky mapy světa",
-  "worldmap.bind.cycle.end": "Ukončit cyklus",
+  "worldmap.bind.cycle.end": "Otevřít souhrn cyklu",
   "worldmap.bind.tutorials.open": "Seznam výuky",
   "worldmap.waiting.name": "K vyřízení",
   "worldmap.cycle.name": "Cyklus",
@@ -75,7 +75,7 @@
   "worldmap.cycleend.ending.text": "Světem se žene morbouře",
   "worldmap.cycleend.new": "Nový cyklus. {cycle}",
   "worldmap.cycleend.exp": "Zkušenosti: {exp} z {target}",
-  "worldmap.resupply.owed": "Odměny k výběru: {count}",
-  "worldmap.resupply.picked_more": "Vybráno: {name}. Zbývá vybrat: {count}",
+  "worldmap.resupply.owed": "Zbývající odměny: {count}",
+  "worldmap.resupply.picked_more": "Vybráno: {name}. Zbývá: {count}",
   "worldmap.modifierpick.kind": "Typ"
 }

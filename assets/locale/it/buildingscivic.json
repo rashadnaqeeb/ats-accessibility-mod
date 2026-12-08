@@ -1,4 +1,8 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "one": "{count} alternativa",
+    "other": "{count} alternative"
+  },
   "buildingscivic.goods.stored": "in deposito {amount}",
   "buildingscivic.hearth.fire": "Fuoco {percent}%, ancora {time}",
   "buildingscivic.hearth.fire.none": "Fuoco",

@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "你會定期收到主城指派的新詔令。在地圖上按 {open} 可查看新的目標。",
   "guidance.alert.no_builders": "只有未指派到任何建築物的村民才能執行建造工作。在建築面板中的工人上按 {remove}，即可使他們成為建築工。",
   "guidance.alert.blueprint": "只要取得一定的聲望點數，就能選擇一張新藍圖作為獎勵。按 {next} 直到「{stop}」，然後在「藍圖」上按 {press}。",
-  "guidance.alert.cornerstone": "女王不時會提供威力強大的基石給你。按 {next} 直到「{stop}」，然後在「待選基石」上按 {press}。",
+  "guidance.alert.cornerstone": "女王不時會提供威力強大的基石給你。按 {next} 直到「{stop}」，然後在「基石」上按 {press}。",
   "guidance.alert.hostility": "風暴期間森林的高度敵意會摧毀你人民的信念。如需降低敵意，請取消指派伐木工、在遠古爐床獻祭燃料，或是建造額外的爐床。如需了解敵意來源，請在地圖上按 {go}，然後在「森林的敵意」上按 {details}。",
   "guidance.good.scrolls": "用於教育的服務貨物。無法在教學課程中使用。在林間空地事件中移到這項貨物，再按 {press} 即可更換為其他資源。",
   "guidance.intro.title": "開場動畫",

@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Perte de villageois",
   "events.setting.villagers_arrived": "Arrivée de villageois",
   "events.setting.order_available": "Mission disponible",
+  "events.setting.order_ready": "Mission prête",
   "events.setting.order_completed": "Mission accomplie",
   "events.setting.order_failed": "Mission échouée",
   "events.setting.trader_leaving": "Départ imminent du négociant",
@@ -49,6 +50,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "Année {year}",
   "events.villagers.arrived": "Arrivée : {list}",
+  "events.order.ready": "Mission prête",
   "events.order.completed": "Mission accomplie",
   "events.order.failed": "Mission échouée",
   "events.trader.leaving": "{trader} part dans {time}",
@@ -101,5 +103,7 @@
   "events.alerts.standing": "Alertes : {list}",
   "events.history": "Événements",
   "events.history.no_place": "Aucun emplacement",
+  "events.bind.buffer": "Historique précédent ou suivant",
+  "events.bind.line": "Ligne précédente ou suivante de l'historique",
   "events.bind.jump": "Placer le curseur sur le lieu de l'événement"
 }

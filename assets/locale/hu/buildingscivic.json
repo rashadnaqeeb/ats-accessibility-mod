@@ -1,4 +1,7 @@
 {
+  "buildingscivic.goods.alternatives": {
+    "other": "{count} alternatíva"
+  },
   "buildingscivic.goods.stored": "raktárban {amount}",
   "buildingscivic.hearth.fire": "Tűz {percent}%, még {time}",
   "buildingscivic.hearth.fire.none": "Tűz",

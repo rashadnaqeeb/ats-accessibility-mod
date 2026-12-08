@@ -75,7 +75,7 @@
     "few": "{name}, {stacks} krát",
     "other": "{name}, {stacks} krát"
   },
-  "tooltips.effect.concerns": "Týká se",
+  "tooltips.effect.concerns": "Související",
   "tooltips.effect.includes": "Zahrnuje",
   "tooltips.modifier.reward": "Odměna",
   "tooltips.modifier.goal_completed": "Skutek dokončen",

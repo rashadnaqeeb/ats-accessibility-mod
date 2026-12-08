@@ -9,6 +9,7 @@
   "events.setting.villager_lost": "Falusi elvesztése",
   "events.setting.villagers_arrived": "Falusiak érkezése",
   "events.setting.order_available": "Elérhető parancs",
+  "events.setting.order_ready": "Teljesíthető parancs",
   "events.setting.order_completed": "Parancs teljesítve",
   "events.setting.order_failed": "Parancs sikertelen",
   "events.setting.trader_leaving": "Kereskedő hamarosan távozik",
@@ -48,6 +49,7 @@
   "events.list_after": "{text}, {list}",
   "events.year": "{year}. év",
   "events.villagers.arrived": "Érkezett: {list}",
+  "events.order.ready": "Teljesíthető parancs",
   "events.order.completed": "Parancs teljesítve",
   "events.order.failed": "Parancs sikertelen",
   "events.trader.leaving": "{trader} {time} múlva távozik",
@@ -97,5 +99,7 @@
   "events.alerts.standing": "Figyelmeztetések: {list}",
   "events.history": "Események",
   "events.history.no_place": "Nincs hozzá hely",
+  "events.bind.buffer": "Előző vagy következő áttekintő lista",
+  "events.bind.line": "Áttekintő lista előző vagy következő sora",
   "events.bind.jump": "Kurzor az esemény helyére"
 }

@@ -18,7 +18,7 @@
   "guidance.alert.new_orders": "Periyodik olarak, Hisar'dan yeni görevler alacaksın. Yeni hedeflere göz atmak için haritada {open} tuşuna bas.",
   "guidance.alert.no_builders": "Yalnızca herhangi bir binaya atanmamış köylüler bina inşa edebilir. Bir işçiyi inşaatçı yapmak için bina panelinde o işçinin üzerinde {remove} tuşuna bas.",
   "guidance.alert.blueprint": "İtibar Puanı kazanma karşılığında ödül olarak yeni bir plan seçebilirsin. {stop} bölümüne gelene kadar {next} tuşuna, sonra Planlar üzerinde {press} tuşuna bas.",
-  "guidance.alert.cornerstone": "Zaman zaman Kraliçe sana güçlü mihenk taşları sunacak. {stop} bölümüne gelene kadar {next} tuşuna, sonra Seçilecek Mihenk Taşları üzerinde {press} tuşuna bas.",
+  "guidance.alert.cornerstone": "Zaman zaman Kraliçe sana güçlü mihenk taşları sunacak. {stop} bölümüne gelene kadar {next} tuşuna, sonra Mihenk Taşları üzerinde {press} tuşuna bas.",
   "guidance.alert.hostility": "Fırtına mevsimi boyunca Ormanın sahip olduğu Yüksek Düşmanlık seviyesi, halkının Memnuniyet seviyesini dibe çeker. Düşmanlık seviyesini azaltmak için ormana atadığın oduncularını geri çek, Kadim Ocak'ta adaklık ürün kullan veya ilave ocaklar inşa et. Düşmanlık kaynaklarını öğrenmek için haritada {go} tuşuna, sonra Ormanın Düşmanlığı üzerinde {details} tuşuna bas.",
   "guidance.good.scrolls": "Eğitimde kullanılan hizmet ürünleri, bu öğreticide kullanılamaz. Başka bir kaynağa geçmek için kayran hadisesinde bu ürünün üzerinde {press} tuşuna bas.",
   "guidance.intro.title": "İntro",
