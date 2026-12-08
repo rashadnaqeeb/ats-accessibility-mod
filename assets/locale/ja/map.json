@@ -14,7 +14,6 @@
   "map.bind.cursor.skipLeft": "左の異なるタイルまで飛ぶ",
   "map.bind.cursor.skipRight": "右の異なるタイルまで飛ぶ",
   "map.bind.cursor.coordinates": "現在位置を読む",
-  "map.bind.cursor.toggleCoordinates": "座標の読み上げを切り替え",
   "map.bind.cursor.home": "カーソルを焚火に戻す",
   "map.bind.tile.info": "タイルの簡易情報",
   "map.bind.tile.details": "タイルの詳細",
@@ -33,15 +32,12 @@
   "map.bind.hex.southEast": "カーソルを南東へ移動",
   "map.bind.hex.here": "現在のタイルを読む",
   "map.bind.hex.coordinates": "現在位置を読む",
-  "map.bind.hex.toggleCoordinates": "座標の読み上げを切り替え",
   "map.bind.hex.home": "カーソルをスモルダリング・シティに戻す",
   "map.bind.hex.info": "タイルの簡易情報",
   "map.bind.hex.details": "タイルの詳細",
   "map.bind.hex.activate": "タイルを選択",
   "map.cursor.edge": "マップの端",
   "map.cursor.coordinates": "{x}, {y}",
-  "map.cursor.coordinates.on": "座標オン",
-  "map.cursor.coordinates.off": "座標オフ",
   "map.cursor.skip.none": "マップの端まで変化なし",
   "map.cursor.skip.tiles": {
     "other": "{count}タイル、{tile}"

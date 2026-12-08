@@ -29,7 +29,7 @@ Key commands for navigation:
 
 * Arrow keys: Move cursor one tile
 * Ctrl+Arrow keys: Skip to the next different tile in that direction
-* K: Announce your current coordinates (the hearth is 0, 0). You can press Ctrl+K if you'd like to hear coordinates every time you move your cursor.
+* K: Announce your current coordinates (the hearth is 0, 0). If you'd like to hear coordinates every time you move your cursor, press Ctrl+M for the mod menu and turn them on under Settings, Map.
 * I: Get quick information about the object at your cursor. Shift+I opens all its details
 * F2: Hear what the object at your cursor looks like
 

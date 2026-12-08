@@ -13,7 +13,6 @@
   "map.bind.cursor.skipLeft": "向左跳到下一個不同的地塊",
   "map.bind.cursor.skipRight": "向右跳到下一個不同的地塊",
   "map.bind.cursor.coordinates": "報讀目前位置",
-  "map.bind.cursor.toggleCoordinates": "切換座標報讀",
   "map.bind.cursor.home": "游標回到爐床",
   "map.bind.tile.info": "地塊簡要資訊",
   "map.bind.tile.details": "地塊詳細資訊",
@@ -32,15 +31,12 @@
   "map.bind.hex.southEast": "游標往東南移動",
   "map.bind.hex.here": "報讀目前地塊",
   "map.bind.hex.coordinates": "報讀目前位置",
-  "map.bind.hex.toggleCoordinates": "切換座標報讀",
   "map.bind.hex.home": "游標回到燻火城",
   "map.bind.hex.info": "地塊簡要資訊",
   "map.bind.hex.details": "地塊詳細資訊",
   "map.bind.hex.activate": "選擇地塊",
   "map.cursor.edge": "地圖邊緣",
   "map.cursor.coordinates": "{x}，{y}",
-  "map.cursor.coordinates.on": "座標報讀已開啟",
-  "map.cursor.coordinates.off": "座標報讀已關閉",
   "map.cursor.skip.none": "到地圖邊緣都沒有變化",
   "map.cursor.skip.tiles": {
     "other": "{count}格，{tile}"

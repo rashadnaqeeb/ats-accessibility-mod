@@ -324,7 +324,6 @@
     "one": "{count} Black Treasure Stag",
     "other": "{count} Black Treasure Stags"
   },
-  "1fe4796ee52d0eb4": "Coordinates on",
   "201dec8e428745a4": {
     "one": "{count} Part",
     "other": "{count} Parts"
@@ -385,7 +384,6 @@
     "other": "{count} Reed Fields (Large)"
   },
   "241836220f5e3097": "{count} {name}",
-  "243ecbe8691acd93": "Toggle coordinates",
   "245d269457332b9c": "Move cursor right",
   "24601bcaae6e170b": "Intro",
   "24757738bf622dc5": {
@@ -1388,7 +1386,6 @@
     "one": "{count} Flax Field (Small)",
     "other": "{count} Flax Fields (Small)"
   },
-  "8a059a49eedd918e": "Coordinates off",
   "8a281644cd37dfeb": {
     "one": "{count} Fox House",
     "other": "{count} Fox Houses"

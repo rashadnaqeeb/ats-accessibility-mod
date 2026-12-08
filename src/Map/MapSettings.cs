@@ -21,13 +21,6 @@ namespace ATSAccessibility.Map {
 			ModSettings.Root.Add(category);
 		}
 
-		/// <summary>Alt+K on either map: flip coordinate reading and say which way.</summary>
-		public static void ToggleCoordinates() {
-			if (_coordinates == null) return;
-			_coordinates.Set(!_coordinates.Value);
-			Tts.Speak(Loc.T(_coordinates.Value ? "map.cursor.coordinates.on" : "map.cursor.coordinates.off"), interrupt: true);
-		}
-
 		internal static void Reset() {
 			_coordinates = null;
 			_longDirections = null;

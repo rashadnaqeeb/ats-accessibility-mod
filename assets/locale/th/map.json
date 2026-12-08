@@ -13,7 +13,6 @@
   "map.bind.cursor.skipLeft": "ข้ามไปทางซ้ายถึงช่องที่ต่างออกไป",
   "map.bind.cursor.skipRight": "ข้ามไปทางขวาถึงช่องที่ต่างออกไป",
   "map.bind.cursor.coordinates": "บอกตำแหน่ง",
-  "map.bind.cursor.toggleCoordinates": "เปิดหรือปิดพิกัด",
   "map.bind.cursor.home": "กลับไปที่หลุมไฟ",
   "map.bind.tile.info": "ข้อมูลย่อของช่อง",
   "map.bind.tile.details": "รายละเอียดของช่อง",
@@ -32,15 +31,12 @@
   "map.bind.hex.southEast": "เลื่อนเคอร์เซอร์ไปทางตะวันออกเฉียงใต้",
   "map.bind.hex.here": "อ่านช่องปัจจุบัน",
   "map.bind.hex.coordinates": "บอกตำแหน่ง",
-  "map.bind.hex.toggleCoordinates": "เปิดหรือปิดพิกัด",
   "map.bind.hex.home": "กลับไปที่เมืองคุกรุ่น",
   "map.bind.hex.info": "ข้อมูลย่อของช่อง",
   "map.bind.hex.details": "รายละเอียดของช่อง",
   "map.bind.hex.activate": "เลือกช่อง",
   "map.cursor.edge": "ขอบแผนที่",
   "map.cursor.coordinates": "{x}, {y}",
-  "map.cursor.coordinates.on": "เปิดพิกัดแล้ว",
-  "map.cursor.coordinates.off": "ปิดพิกัดแล้ว",
   "map.cursor.skip.none": "เหมือนกันจนถึงขอบแผนที่",
   "map.cursor.skip.tiles": {
     "other": "{count} ช่อง, {tile}"

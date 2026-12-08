@@ -62,7 +62,7 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 - `HexGeometry.Coordinates(position)`: spoken coordinates relative to the capital, "1, 0.5".
 - `HexGeometry.Neighbour(position, direction)`, `Offset(direction)`, `DirectionText("ne")`.
 - Directions are short ("2ne") by default and long ("2 northeast") with the player's setting `MapSettings.LongDirections`. Always go through `HexGeometry` so the setting applies.
-- K speaks the coordinates on both maps, Ctrl+K switches reading them with every tile (`MapSettings.Coordinates`), and Alt+H speaks the way home.
+- K speaks the coordinates on both maps, a setting reads them with every tile (`MapSettings.Coordinates`), and Alt+H speaks the way home.
 
 ## Readout pieces
 

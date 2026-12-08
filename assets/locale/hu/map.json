@@ -13,7 +13,6 @@
   "map.bind.cursor.skipLeft": "Ugrás balra a következő eltérő mezőre",
   "map.bind.cursor.skipRight": "Ugrás jobbra a következő eltérő mezőre",
   "map.bind.cursor.coordinates": "Pozíció bemondása",
-  "map.bind.cursor.toggleCoordinates": "Koordináták be vagy ki",
   "map.bind.cursor.home": "Kurzor vissza a Tűzhelyhez",
   "map.bind.tile.info": "Gyors információ a mezőről",
   "map.bind.tile.details": "Mező részletei",
@@ -32,15 +31,12 @@
   "map.bind.hex.southEast": "Kurzor délkeletre",
   "map.bind.hex.here": "Aktuális mező felolvasása",
   "map.bind.hex.coordinates": "Pozíció bemondása",
-  "map.bind.hex.toggleCoordinates": "Koordináták be vagy ki",
   "map.bind.hex.home": "Kurzor vissza a Parázsvárhoz",
   "map.bind.hex.info": "Gyors információ a mezőről",
   "map.bind.hex.details": "Mező részletei",
   "map.bind.hex.activate": "Mező kiválasztása",
   "map.cursor.edge": "térkép széle",
   "map.cursor.coordinates": "{x}, {y}",
-  "map.cursor.coordinates.on": "Koordináták bekapcsolva",
-  "map.cursor.coordinates.off": "Koordináták kikapcsolva",
   "map.cursor.skip.none": "a térkép széléig nincs változás",
   "map.cursor.skip.tiles": {
     "other": "{count} mező, {tile}"

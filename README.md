@@ -103,8 +103,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 - Shift+I: its full details.
 - F2: what it looks like. On empty ground, what the land looks like in this season.
 - Enter: open what is on the tile. On a tree, start marking trees.
-- K: your coordinates. The Ancient Hearth is 0, 0.
-- Ctrl+K: read coordinates with every tile, or stop.
+- K: your coordinates. The Ancient Hearth is 0, 0. To hear them with every tile, turn that on in the mod menu, under Settings, Map.
 - H: go to the Ancient Hearth. Alt+H: hear the way to it.
 
 ### Time
@@ -341,7 +340,6 @@ The world map is made of hexes. The arrow keys do not move on it.
 - F2: what the hex looks like.
 - D: whether you can embark here, how far a caravan can go, and the way to your last town.
 - K: your coordinates. The Smoldering City is 0, 0. One hex north is 0, 1, and one hex northeast is 1, 0.5.
-- Ctrl+K: read coordinates with every hex, or stop.
 - H: go to the Smoldering City. Alt+H: hear the way to it.
 - T: the cycle.
 - S: seals.
