@@ -13,7 +13,7 @@
 	},
 	"Domesticated Sea Tiger": {
 		"text": [
-			"A sea tiger lies fast asleep on the floor in front of the fire, so big that it fills the space between the tables.",
+			"A sea tiger lies fast asleep in front of the fire, so big that it fills the space between the tables.",
 			"Its shaggy fur is a pale sea green with dark blue stripes, its chin rests beside one great black-clawed paw, and its body tapers into a thick tail with a forked fin, like a fish's."
 		]
 	},
@@ -25,15 +25,14 @@
 	},
 	"Empty room": {
 		"text": [
-			"A snug, sunny room built of great old timbers, as solid as the inside of a wooden ship.",
-			"Thick beams run across the low ceiling, resting on carved wooden brackets, and the corner posts are whole trunks, shaped into heavy curves.",
-			"The walls between them are cream plaster, a little stained with age.",
-			"At the left, a small arched window stands with its shutter open on a pale blue sky.",
-			"Green plants trail over its sill, and the sun pours in and lays a pool of gold on the floorboards.",
-			"In the middle of the back wall is a grand fireplace of dark gray stone, its chimney narrowing as it climbs to the ceiling.",
-			"A pair of stern, slanted eyes with sweeping feathered brows is carved above the hearth.",
-			"Under its round arch the fire burns fiercely, staining the stones red and orange, and split logs are stacked beside it.",
-			"To the right of the fireplace stands a sturdy honey-colored cabinet, open at the front, with two columns of shelves.",
+			"A snug, sunny room built of thick old timbers, with a stone fireplace in the middle of the back wall, a window at the left, and two big tables in the foreground.",
+			"Heavy beams run along the low ceiling from front to back and rest on carved wooden brackets at the top of the back wall.",
+			"The walls are cream plaster, between curving wooden posts as stout as tree trunks.",
+			"In the left-hand wall, a small arched window stands open on a pale blue sky, with green plants trailing over its sill, and the sun lays a pool of gold on the floorboards.",
+			"The fireplace is dark gray stone, and its chimney narrows as it climbs to the ceiling.",
+			"Under a round arch the fire burns fiercely, staining the stones red and orange, and split logs are stacked at its left side.",
+			"A pair of stern, slanted eyes with sweeping feathered brows is carved into the stone above the arch.",
+			"To the right of the fireplace stands a sturdy, honey-colored cabinet, open at the front, with two columns of shelves.",
 			"Nearest of all, two heavy tables of dark, polished planks reach in from the left and the right, with a broad path between them to the fire."
 		]
 	},
@@ -45,8 +44,8 @@
 	},
 	"Ibex Rug": {
 		"text": [
-			"A great round rug covers the floor between the tables and the hearth, in warm red and gold.",
-			"A dark sun with wavy rays blazes at its center among scattered little stars, and a wide band of bold, angular patterns runs around the edge."
+			"A great round rug in warm red and gold lies between the two tables, in front of the hearth.",
+			"At its center is a small, dark sun with wavy golden rays and lines of little stars, and a wide band of bold, angular patterns runs around the edge."
 		]
 	},
 	"Inscribed Slab": {
@@ -76,7 +75,7 @@
 	"Painting of the Ancient Hearth": {
 		"text": [
 			"Close to the left side of the chimney hangs a small, upright painting in a golden frame, showing an ancient hearth.",
-			"A lone figure in a dark hooded robe lifts a hand toward a colossal stone dragon, horned and tusked, crouching under its own great arched shell in a misty blue and green valley."
+			"A lone figure in a dark hooded robe stands with an open book before a colossal stone dragon, horned and tusked, that crouches under its own great arched shell in a misty blue and green valley."
 		]
 	},
 	"Plate of Food": {
@@ -112,7 +111,7 @@
 	"The Sparkcaster": {
 		"text": [
 			"The Sparkcaster lies across the top of the cabinet, a hefty, outlandish gun of blue steel, brass and polished wood.",
-			"Three barrels are bundled together at the front, a fat round drum hangs beneath them, and a thick ribbed hose loops from the drum back to the stock."
+			"Three barrels are bundled together at the front, a fat round drum sits under the middle, and a thick ribbed hose loops from the drum back to the wooden stock."
 		]
 	},
 	"Trade Contract": {
@@ -142,47 +141,47 @@
 		"text": [
 			"A uniform stands on a wooden display base at the right, behind the table: a long, belted yellow coat with wide bronze-trimmed lapels.",
 			"A pale, sharp-nosed mask with dark eye slits looks out from under the hood, and a short blue mantle edged in silver covers the shoulders.",
-			"Over the left shoulder sits a veteran's guard of two curved, overlapping blue plates, engraved with rings and rimmed in silver."
+			"Over the mantle, one shoulder wears a veteran's guard of two curved, overlapping blue plates, engraved with rings and rimmed in silver."
 		]
 	},
 	"Uniform 4 - Viceroy's Cape": {
 		"text": [
 			"Behind the right-hand table, a uniform is proudly displayed: a long, hooded yellow coat with bronze trim and a dark belt, and a blank white mask in the shadow of its hood.",
-			"A blue mantle edged in silver covers the shoulders, with heavy blue armor on the left one.",
-			"Down the right side hangs the Viceroy's cape, deep blue and falling in thick folds almost to the hem of the coat."
+			"A short blue mantle edged in silver covers the shoulders, with heavy blue armor over one of them.",
+			"From the other hangs the Viceroy's cape, deep blue and falling in thick folds almost to the hem of the coat."
 		]
 	},
 	"Uniform 5 - Decorated Belt": {
 		"text": [
 			"At the right, beyond the table, a splendid uniform stands on display: a long yellow coat with a pointed hood, and a blank, pale mask in the shadows beneath it.",
-			"A blue mantle edged in silver covers the shoulders, with layered blue armor on the left one and a long blue cape hanging down the right side.",
+			"A short blue mantle edged in silver covers the shoulders, with layered blue armor over one of them and a long blue cape hanging from the other.",
 			"A broad, decorated blue belt runs slantwise across the chest, fastened with a large silver disc."
 		]
 	},
 	"Uniform 6 - Royal Visage": {
 		"text": [
-			"A uniform fit for a court stands on display at the right, behind the table: a long yellow coat under a blue mantle and cape, with layered blue armor on one shoulder and a blue belt with a silver disc across the chest.",
-			"The white mask under the hood is a royal visage, its eyes outlined in gold, with a red and gold crest like spread wings between them and more red and gold curling along the cheek."
+			"A uniform fit for a court stands on display at the right, behind the table: a long, hooded yellow coat under a blue mantle, with blue armor on one shoulder, a long blue cape hanging from the other, and a blue belt with a silver disc across the chest.",
+			"The white mask under the hood is a royal visage, its eyes outlined in gold, with a red and gold star between them and more red and gold curling along the cheek."
 		]
 	},
 	"Uniform 7 - Stornshorud Attire": {
 		"text": [
 			"Displayed behind the right-hand table is the stormshroud attire, a long, belted coat and pointed hood of cool silver-gray, edged with bright gold.",
 			"A white mask marked with a red and gold star looks out from the hood.",
-			"Over the coat go a blue mantle, a long blue cape down the right side, layered blue armor on the left shoulder, and a slanting blue belt with a big silver disc."
+			"Over the coat go a blue mantle, layered blue armor on one shoulder, a long blue cape hanging from the other, and a slanting blue belt with a big silver disc."
 		]
 	},
 	"Uniform 8 - Crimson Cloak": {
 		"text": [
 			"On a wooden stand behind the right-hand table is a magnificent uniform: a long silver-gray coat and hood trimmed in gold, with a white mask that wears a red and gold star between its eyes.",
-			"Blue armor rimmed in silver covers the left shoulder, and a blue belt with a silver disc crosses the chest.",
-			"From under the blue mantle a crimson cloak falls down the right side, embroidered in faded gold with a large crest and curling, leafy sprigs."
+			"A blue mantle covers the shoulders, and a blue belt with a silver disc crosses the chest.",
+			"One shoulder is armored in blue plates rimmed with silver, and from the other falls a crimson cloak, embroidered in faded gold with a large crest and curling, leafy sprigs."
 		]
 	},
 	"Uniform 9 - Queen's Hand Pauldron": {
 		"text": [
 			"At the right, behind the table, stands a uniform of fearsome grandeur: a long silver-gray coat and hood trimmed in gold, and a white mask with a red and gold star between its eyes.",
-			"On its right shoulder is a Queen's Hand pauldron, a dark steel skull with hollow eyes and hooked jaws, below a burst of red and orange feathers like a leaping fire.",
+			"One shoulder carries a Queen's Hand pauldron, a dark steel skull with hollow eyes and hooked jaws, below a burst of red and orange feathers like a leaping fire.",
 			"A gold-embroidered crimson cloak hangs beneath the skull, a blue belt with a silver disc crosses the chest, and layered blue armor covers the other shoulder."
 		]
 	}

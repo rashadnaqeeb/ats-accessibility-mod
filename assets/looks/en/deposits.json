@@ -15,14 +15,14 @@
 			"The whole front of the blunt head is taken up by a single great eye, clouded white and bloodshot, staring out from under a thick lid.",
 			"Below it, the jaw hangs open on a row of short, sharp, yellowed teeth.",
 			"A small flipper droops behind the mouth, and the body bends around to a broad, dark tail fin, flopped on the ground.",
-			"Pale, stringy ooze webs the belly and back and spreads out over the mud in a tattered sheet, and thin growths like bare twigs sprout through it."
+			"Pale, stringy ooze webs the belly and back and spreads out around the monster in a tattered sheet, and thin growths like bare twigs sprout through it."
 		]
 	},
 	"Marsh Infinite Node Mushrooms 1": {
 		"text": [
-			"A towering gray mushroom with a whirlpool of blue light on top of its cap.",
-			"The cap is a wide, heavy dome of layered gray flesh, like folded stone, and at its crown bright blue bands spiral around a glowing center, like a galaxy or a great blind eye.",
-			"The stalk below is as thick as an old tree at the foot. It climbs, doubles back on itself in a sharp bend, and only then rises to meet the cap, like a snake's neck.",
+			"A towering gray mushroom on a crooked stalk, with a whirlpool of blue light on top of its cap.",
+			"The cap is a wide, heavy dome of layered gray flesh, like folded stone, and at its crown bright blue bands spiral around a glowing center, like a galaxy.",
+			"The stalk below is bent in a zigzag. From a foot as thick as an old tree it leans one way, doubles back, and then turns up to meet the cap.",
 			"Clusters of tiny blue mushrooms, each with a soft halo, sprout from its sides on curling stems.",
 			"Around the base lies a ring of fat turquoise lobes, flecked with light and set like the petals of a flower."
 		]
@@ -38,10 +38,10 @@
 	},
 	"Marsh Node Big Reptile Nest - Small 1": {
 		"text": [
-			"A fat sea-green leech with the flippers of a seal, lying dead with its long neck flat on the ground.",
+			"A fat sea-green leech with the flippers of a seal, sprawled with its long neck flat on the ground.",
 			"The body is a smooth hump covered in fine, rib-like wrinkles, brownish toward the tail and marked with a few dark spots.",
 			"Two spiky fins form the tail.",
-			"The outstretched neck is all folds, like a concertina, and reddens toward the tip until it looks skinned.",
+			"The outstretched neck is all folds, like an accordion, and reddens toward the tip until it looks skinned.",
 			"It ends in an open, circular mouth with a ring of sharp little teeth inside."
 		]
 	},
@@ -55,15 +55,16 @@
 	},
 	"Marsh Node Insect Nest - Small 1": {
 		"text": [
-			"Three thick, pointed husks rising from a lump of brown mud, like the beak of some buried bird opened wide to the sky.",
+			"A large pod in a lump of brown mud, split open at the top into three thick, pointed husks.",
+			"The husks stand upright in a ring, with deep gaps between them.",
 			"Streaks of orange, cream and dusky purple run down their outer sides, along with small dark holes and round, pale bumps that look like staring eyes.",
-			"The inner walls are deep red and fleshy.",
-			"Down at the bottom of the hollow lies a small pile of plump, shiny yellow grubs."
+			"Their inner walls are deep red and fleshy.",
+			"Down between them, at the bottom of the pod, lies a small pile of plump, shiny yellow grubs."
 		]
 	},
 	"Marsh Node Mushroom Deposit - Big 1": {
 		"text": [
-			"A bustling crowd of orange-capped mushrooms, big and small, like a crush of people in hats.",
+			"A wide patch of some twenty orange-capped mushrooms, big and small, packed together like a crowd of people in hats.",
 			"Their caps are glossy and marbled, with rings of bright orange and dark russet that look like polished wood grain, and each one is edged with a ragged white frill.",
 			"Some caps are broad, flat domes, and others rise to a bent point like a gnome's cap.",
 			"The stalks are thick, grooved and gray-white, smudged with green, and many of them lean outward for room."
@@ -98,7 +99,7 @@
 		"text": [
 			"A craggy huddle of dark gray rocks, half hidden under greenery.",
 			"The biggest is a lumpy, round-topped boulder with a carpet of vivid moss and leaves running over its crown and down one side.",
-			"Around it stand several tall, pointed stones like blunt spearheads, higher than the boulder itself.",
+			"Around it stand several pointed stones like blunt spearheads, the tallest of them higher than the boulder itself.",
 			"A flatter rock beside them has its own mop of bushy blue-green leaves, and smooth, smaller stones lie scattered at the foot."
 		]
 	},
@@ -153,15 +154,15 @@
 	"Moor Node Swamp Wheat - Small 1": {
 		"text": [
 			"A few shaggy clumps of wild grain the color of dry straw.",
-			"Long, wide leaves with toothed edges, like feathers or the blades of a saw, spring up from the ground and bend outward.",
+			"Long, wide leaves with toothed edges spring up from the ground and bend outward, like big, stiff feathers.",
 			"They are shadowy brown low down and pale gold where they catch the light.",
 			"Slender, stiff spikes shoot out between them at all angles, so the whole clump looks windblown and prickly."
 		]
 	},
 	"Universal Node Clay Deposit - Big 1": {
 		"text": [
-			"A cluster of big, warm orange humps, crowded together like sleeping animals.",
-			"They are smooth, heavy mounds of clay, creased and folded as if pressed by giant hands, with a soft gleam of yellow on the ridges.",
+			"Four big humps of warm orange clay, crowded together like sleeping animals.",
+			"They are smooth and heavy, three of them tall and one low, creased and folded as if pressed by giant hands, with a soft gleam of yellow on the ridges.",
 			"The color deepens to brown on their sides and turns a cold, dark gray where they meet the ground.",
 			"Small slate blue stones are wedged in around the edges."
 		]
@@ -184,28 +185,29 @@
 	},
 	"Universal Node Dewberries - Small 1": {
 		"text": [
-			"A single fat, rounded bush, decked with shiny red berries like a Christmas tree.",
+			"A single fat, rounded bush, hung all over with shiny red berries.",
 			"Its leaves hang in three shaggy layers, light green at the crown and dark, bluish green around the skirts.",
-			"The berries are large and perfectly round, bunched in little groups all over it.",
+			"The berries are large and perfectly round, and grow in bunches of two, three or four.",
 			"A few bent gray twigs stick out at the sides like thin arms, and a stub of trunk shows at the bottom."
 		]
 	},
 	"Universal Node Leather - Big 1": {
 		"text": [
-			"The empty skin of a giant insect, standing as if the creature had only just stepped out.",
-			"The body is a hunched shell the color of old bone, crazed with brown cracks and tinged with blue-green.",
-			"Its back has burst open into two stiff flaps, spread wide, with ragged blackness between them.",
-			"The small head hangs down at the front, with a thin, drooping snout between two long, hooked feelers.",
-			"Six spindly green legs fold sharply at the joints, their tips flat on the ground."
+			"The empty skin of a giant insect, standing on six long, thin legs as if the creature had only just stepped out.",
+			"The body is a hunched, hollow shell, held up high, the color of old bone with brown cracks.",
+			"At the rear it has burst open into two stiff flaps, spread wide, with ragged blackness between them.",
+			"At the front the small head hangs down, with a thin, drooping snout between two long, hooked feelers.",
+			"The green legs bend sharply just below the body, drop down, and end in long feet flat on the ground."
 		]
 	},
 	"Universal Node Leather - Big 2": {
 		"text": [
 			"A huge, hollow insect husk, rearing up on six stilt-like legs.",
-			"The body tilts steeply, head high, and two curved, barbed feelers stand up from the brow like horns.",
+			"The body tilts steeply, with the head at the top and the tail end hanging low.",
+			"Two curved, barbed feelers stand up from the head like horns.",
 			"Bone-colored plates cover the back, outlined in dark brown and washed with blue-green.",
-			"Lower down, the shell is split into two long flaps, like the tails of a coat, black and empty between them.",
-			"The bony green legs drop almost straight down before their tips slide out along the ground."
+			"At the low end the shell splits into two long flaps, like the tails of a coat, black and empty between them.",
+			"The legs are green and bony, with long, thin feet stretched out along the ground."
 		]
 	},
 	"Universal Node Leather - Big 3": {
@@ -214,42 +216,41 @@
 			"The knees rise as high as the body, and higher on one side, so the whole husk sits askew like a broken umbrella.",
 			"The plates of its back are ivory and tan, veined with dark brown.",
 			"At the rear, two thick, curling flaps stand apart around a jagged black hollow.",
-			"The little head is bowed to the ground, trailing a thin snout and two pale, hooked feelers."
+			"At the front the little head is bowed toward the ground, trailing a thin snout and two pale, hooked feelers."
 		]
 	},
 	"Universal Node Leather - Small 1": {
 		"text": [
-			"The dry, cracked hide of a long-legged insect, left standing like a piece of abandoned scaffolding.",
-			"Its six thin, knobbly legs are greenish brown and bent at uneven heights, with the knees up level with the back.",
+			"The dry, hollow skin of an insect, its body slung between six long, bent legs.",
+			"The legs are thin, knobbly and greenish brown, and bend at uneven heights, with the knees up level with the back.",
 			"The body is a pouch of pale, tan plates with dark seams.",
 			"It gapes open at the rear, where two stiff flaps flare apart and show a ragged black inside.",
-			"Two hooked feelers and a narrow snout dangle from the drooping head."
+			"At the front the head droops, with two hooked feelers and a narrow snout dangling from it."
 		]
 	},
 	"Universal Node Leather - Small 2": {
 		"text": [
-			"A shed insect skin, spidery and stiff, with nothing inside it.",
+			"A shed insect skin, stiff and empty, propped up on six skinny legs.",
 			"The humped body is covered in cream and tan plates, with brown lines between them like cracks in dry mud.",
 			"The back half is split in two and curls outward, like a seed pod that has popped, and shows a torn black lining.",
-			"Six skinny green-brown legs hold it up, folded at sharp angles.",
+			"The legs are green-brown and folded at sharp angles, with long feet flat on the ground.",
 			"In front, the empty head droops low between two long feelers tipped with hooks."
 		]
 	},
 	"Universal Node Mushroom Deposit - Big 1": {
 		"text": [
-			"A crowd of ghostly pale mushrooms, covered in glistening black spots.",
-			"The spots are round and wet-looking, like beads of tar or a cluster of spider's eyes, and a web of rusty orange runs between them.",
+			"A crowd of ghostly pale mushrooms, their caps covered in glistening black spots.",
+			"The spots are round and wet-looking, like beads of tar, and a web of rusty orange runs between them.",
 			"They are thickest near the top of each cap, around a small white star, and the rims are streaked with gray.",
 			"Some caps are smooth domes and others are pointed hoods.",
-			"They stand close together on fat, grooved gray stalks."
+			"The stalks below are fat, grooved and gray, and stand close together."
 		]
 	},
 	"Universal Node Mushroom Deposit - Small 1": {
 		"text": [
-			"A small, sinister huddle of mushrooms with caps like spotted hides.",
-			"Shiny black blotches crowd the top of every cap, ringed with burnt orange as if something were seeping up from inside.",
-			"Between them the skin is bone white, darkening to sooty streaks at the rim.",
-			"One broad, round-topped mushroom dominates the middle, with crooked, pointed ones tilting away from it on all sides.",
+			"A small huddle of bone white mushrooms, with shiny black blotches crowding the top of every cap.",
+			"Burnt orange rings the blotches, as if something were seeping up from inside, and the white darkens to sooty streaks at the rim.",
+			"One broad, round-topped mushroom dominates the middle, with smaller ones around it, many of them crooked and pointed and tilting away.",
 			"Their stalks are ribbed and gray, thick at the foot and stained with green."
 		]
 	},
@@ -264,7 +265,7 @@
 	"Universal Node Root Deposit - Small 1": {
 		"text": [
 			"A tangle of swollen, yellowish roots, curled in on itself like a sleeping octopus.",
-			"One stout root bulges up in the middle, its smooth skin creased like the inside of an elbow, and others wrap around it in tight loops.",
+			"One stout root bulges up in the middle, and others wrap around it in tight loops.",
 			"Slim tendrils curl up from them all over, as pointed as claws.",
 			"The roots are sandy brown with patches of emerald green, and where they taper off, the ends are green-black or reddish."
 		]
@@ -273,8 +274,8 @@
 		"text": [
 			"Three teal boulders with the skeletons of spiny fish draped over them.",
 			"The rocks are streaked in bands of blue-green, charcoal and ocher, like layers of old seabed.",
-			"Over the two largest lies a knobbly gray backbone with stubby ribs and a row of long, upright spines, ending in a smooth skull with hollow eyes and gaping, beak-like jaws.",
-			"The smallest rock has only a scrap of spine on it, and more bones and a loose skull lie scattered between them."
+			"Along the top of each of the two largest lies a knobbly gray backbone with stubby ribs and a row of long, upright spines. It ends in a smooth skull with hollow eyes and gaping, beak-like jaws.",
+			"The smallest rock has only a scrap of spine on it, and more bones and a loose skull lie on the ground between the rocks."
 		]
 	},
 	"Universal Node Sea Marrow Deposit - Small 1": {
@@ -353,9 +354,9 @@
 		"text": [
 			"A colossal snail shell with no head in sight, sitting on a star of fleshy blue spikes.",
 			"The shell is tall and domed, banded in cream, sage green and dull yellow, with a spiral coiled on each side.",
-			"Its top and back are dotted with square, hooded openings, like little chimneys or dormer windows, all black inside.",
-			"The creature's wrinkled, wet-looking body spreads out below in thick turquoise points with blood red tips.",
-			"Long, pale thorns stab up around the edge."
+			"Short, square openings stick out of its top and back like stubby chimneys, black inside.",
+			"The star beneath is the creature's own body, wrinkled and wet-looking, spread out in thick turquoise points with blood red tips.",
+			"Long, pale thorns stab up out of this flesh all around the shell."
 		]
 	},
 	"Wood Node Snail Broodmother - Small 1": {

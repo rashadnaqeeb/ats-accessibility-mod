@@ -1,21 +1,24 @@
 {
 	"Modifier_2Races": {
 		"text": [
-			"A colossal skull of pale, blue-gray rock, half sunk into the ground, with its mouth gaping like the entrance to a cave.",
-			"The brow is wrinkled in long folds like weathered stone, and behind it the head swells into a rough, rounded hill.",
-			"Two deep, round eye sockets stare out over a collapsed, dark-stained nose and a short row of upper teeth.",
-			"There is no lower jaw. Two thick slabs of rock prop the skull up on either side, leaving a black hollow between them just right for hiding in.",
+			"A colossal skull of pale, blue-gray rock, as big as a hill, with a dark cave under its upper teeth.",
+			"The back of the head rests on the ground like a rough, rounded mound, and the face is lifted at the front.",
+			"There is no lower jaw. A thick slab of rock slopes down from each cheek to the ground, and the cave opens between the two slabs.",
+			"Above the short row of teeth are a collapsed nose, stained dark red, and two deep, round eye sockets.",
+			"The brow over them is wrinkled in long folds, like weathered stone.",
 			"Streaks of yellow-green moss and rusty red run down the cheeks.",
-			"The skull rests on a low, six-sided stone platform that rises in broad steps, pale and cracked at the top."
+			"The skull sits on a low, six-sided platform of pale, cracked stone that rises in broad steps."
 		]
 	},
 	"Modifier_3Orders": {
 		"text": [
-			"A lone castle tower rising out of the corner of a small, roofless fort.",
-			"The tower is dark blue-gray brick, short and stout, with a flared foot, narrow pointed windows and a wide, flat top with a chunky battlement at each corner, like a rook from a chess set.",
-			"Around it runs a six-sided ring of dark, cracked stone wall, capped with pale green slabs and held up at the corners by leaning posts.",
-			"Pointed archways open through the walls, with no doors in them, so you could walk straight into the bare yard from almost any direction.",
-			"The fort stands on a stepped platform of worn blue-green stone, six-sided like the wall itself."
+			"A small, roofless fort: a six-sided ring of stone wall around a bare yard, with a square tower standing at one corner.",
+			"The tower is short and stout, but it rises well above the wall.",
+			"It is dark blue-gray brick, with narrow pointed windows.",
+			"Its wide, flat top has a chunky block of stone at each corner, like a rook from a chess set.",
+			"The wall is dark, cracked stone, capped with pale green slabs and held up at its corners by thick, leaning posts.",
+			"Pointed archways without doors open through its sides, so you could walk into the yard from almost any direction.",
+			"The fort stands on a stepped, six-sided platform of worn blue-green stone."
 		]
 	},
 	"Modifier_4Races": {
@@ -30,24 +33,23 @@
 	},
 	"Modifier_AbandonedSettlement": {
 		"text": [
-			"Three tiny houses huddled among dark boulders, crooked and lifeless.",
+			"Three tiny, crooked houses standing in a loose triangle, with dark boulders lying between them.",
 			"Each has gray-white plaster walls between pale posts, and a steep roof of deep blue with thick raised edges.",
-			"One is a little larger than the others, with a second gable jutting from its side.",
+			"One house is a little larger than the others, with a short wing jutting from its side.",
 			"All of them tilt at odd angles, as if the ground had slipped under them, and one is sunk so deep that its walls barely clear the earth.",
 			"They have no doors and no lit windows, only a few small black holes in the plaster.",
-			"Sharp, blue-black rocks lie between them, blocking whatever street there once was.",
+			"The boulders are sharp-edged and blue-black, and some are as long as a house.",
 			"The whole forlorn little village fits on a six-sided platform of blue-green stone, stained with yellowish moss."
 		]
 	},
 	"Modifier_BanditCamp": {
 		"text": [
-			"A single ragged tent with a black banner on a pole beside it.",
-			"The tent is a low ridge of grimy, patched canvas, pale at the sides, with a splash of blood red running down from the ridge in jagged drips.",
-			"Its ridge sags between two thick wooden poles, the closed ends are dark red, and short ropes tie it down to pegs all around.",
+			"A single ragged tent with a black banner on a post beside it.",
+			"The tent is long and low, shaped like a wedge, and its ridge sags between two thick wooden poles, one at each end.",
+			"Its sloping sides are pale, grimy, patched canvas, with a splash of blood red running down from the ridge in jagged drips, and the two ends are dark red.",
+			"Short ropes tie the sides down to a row of pegs.",
 			"The banner hangs from a crossbar on a stout post, taller than the tent: a plain black cloth cut to a point at the bottom.",
-			"Blue bands are wound around the tops of the poles.",
-			"Nobody is about.",
-			"The camp is pitched on a six-sided platform of cracked blue-green stone, with nothing else on it."
+			"Nobody is about, and there is nothing else on the six-sided platform of cracked blue-green stone."
 		]
 	},
 	"Modifier_BarrenGrounds": {
@@ -63,13 +65,13 @@
 	},
 	"Modifier_CornerstoneLimit": {
 		"text": [
-			"A monstrous clam, gaping wide open around a pearl as big as a boulder.",
-			"The upper shell towers over the pearl like a hood, its edge curling forward into blunt hooks.",
-			"The lower shell lies flat, with a rim of thorny spikes splayed outward like the petals of a cruel flower.",
-			"On the outside the shell is the color of old ivory, duller and greener at the back, where it is ribbed like a fan.",
-			"Inside it is a rich, burning orange, so the pearl sits as if in the light of a fire.",
-			"The pearl is creamy white, with a gleam on it so bright that it dazzles, and it looks a little like an eye watching from inside a mouth.",
-			"The clam rests on a six-sided, stepped platform of blue stone."
+			"A monstrous clam, gaping wide open, with a pearl as big as a boulder inside.",
+			"The lower shell lies flat, and its rim sticks out all around in thorny spikes.",
+			"The upper shell stands up behind the pearl and curves forward over it like a hood, its edge drawn out into blunt hooks.",
+			"Inside, both shells are a rich, burning orange, so the pearl sits as if in the light of a fire.",
+			"The pearl is creamy white, with a gleam on it so bright that it dazzles.",
+			"On the outside the clam is the color of old ivory, duller and greener at the back, where long ribs spread upward like a fan.",
+			"It rests on a six-sided, stepped platform of blue stone."
 		]
 	},
 	"Modifier_DangerousLands": {
@@ -84,18 +86,18 @@
 	},
 	"Modifier_ForbiddenLands": {
 		"text": [
-			"A rough barricade of sharpened stakes, with a blank signboard beside it.",
-			"The stakes are thick wooden poles cut to points like giant pencils, crossed in pairs and lashed to a single beam with blue bands.",
-			"Half of them lean one way and half the other, and the taller ones reach well above the crossing, ready to spear anything that tries to climb over.",
-			"The sign is a plain plank nailed to a post, with nothing written on it, but next to all those spikes it hardly needs words.",
-			"Dark, angular boulders lie at the feet of the stakes and around the post.",
-			"Beyond that, the six-sided platform of mossy blue-green stone is bare."
+			"A rough barricade of sharpened stakes, with a blank signboard on a post beside it.",
+			"The barricade is one long beam, held off the ground by three pairs of crossed stakes.",
+			"Each stake is a thick wooden pole cut to a point like a giant pencil, with a blue band below the tip.",
+			"In every pair, the taller stake reaches well above the beam, ready to spear anything that tries to climb over.",
+			"The sign is a plain plank fixed to its post, with nothing written on it, but next to all those spikes it hardly needs words.",
+			"Dark, angular boulders lie at the feet of the stakes and around the post, on a six-sided platform of mossy blue-green stone."
 		]
 	},
 	"Modifier_FretileMeadows": {
 		"text": [
-			"One enormous golden plant, bursting upward like a frozen blaze.",
-			"Its leaves are broad, stiff and deeply toothed, something like giant holly or thistle leaves, and each tip curls over into a hook.",
+			"One enormous golden plant, a clump of huge leaves bursting up and out from a single spot.",
+			"The leaves are broad, stiff and deeply toothed, something like giant holly or thistle leaves, and each tip curls over into a hook.",
 			"The tallest stand upright in the middle, and the rest spill outward in layers, down to small crumpled ones around the foot.",
 			"They are a pale, warm gold, almost apricot in the light, deepening to orange-brown inside the clump.",
 			"The plant springs straight from the middle of a low platform of blue-green stone, six-sided and built in steps, and the cold color of the stone makes the leaves look all the brighter."
@@ -124,12 +126,12 @@
 	},
 	"Modifier_HostilityPeople": {
 		"text": [
-			"A hump of bare, lilac-gray rock with a low, dark cave mouth in one end.",
-			"The rock rises to a blunt shoulder over the entrance, then slopes away behind like a whale's back, creased and folded, with green and yellowish moss in the hollows.",
-			"In front of the cave, two thick wooden posts hold up a short deck of bowed brown planks, like the last scrap of a jetty.",
-			"The far end of the planks is wedged right into the opening.",
+			"A hump of bare, lilac-gray rock with a low, dark cave in one end and a short wooden deck sticking out of it.",
+			"The rock is highest over the cave mouth and slopes away behind like a whale's back, creased and folded, with green and yellowish moss in the hollows.",
+			"The deck is a few bowed brown planks, like the last scrap of a jetty.",
+			"Its inner end is wedged into the cave, and its outer end rests on two thick wooden posts.",
 			"Blue bands are wrapped around the tops of the posts.",
-			"Smaller boulders lean against the sides, and under it all is a six-sided platform of blue-green stone."
+			"Smaller boulders lean against the sides of the rock, and under it all is a six-sided platform of blue-green stone."
 		]
 	},
 	"Modifier_InitialHostility": {
@@ -153,11 +155,12 @@
 	},
 	"Modifier_LandOfGreed": {
 		"text": [
-			"Huge, fat and golden, a toad squatting with an air of deep satisfaction.",
-			"Most of the toad is mouth: a swollen chin bulges out in front like a full sack, under wide lips pressed shut and turned down at the corners.",
-			"Above them are two round, pale eyes with dark slits for pupils, half covered by heavy lids.",
-			"The back slopes down smoothly behind, and the folded legs are plain rounded lumps.",
-			"Its gold is a deep, glossy amber, gleaming along the lips and brow, with brown shadows in the folds and a bluish tarnish in patches. A web of brighter gold lines covers the chin like the joints between cobblestones.",
+			"A huge, fat, golden toad, squatting with an air of deep satisfaction.",
+			"Its swollen chin bulges out in front like a full sack and takes up nearly half of its body.",
+			"Above the chin runs a wide mouth, the lips pressed shut and turned down at the corners.",
+			"Above that are two round, pale eyes with dark slits for pupils, half covered by heavy lids.",
+			"The back slopes down smoothly behind, and the folded legs are plain rounded lumps at its sides.",
+			"The gold is a deep, glossy amber, with brown shadows in the folds and a bluish tarnish in patches, and a web of brighter lines covers the chin like the joints between cobblestones.",
 			"Like an idol in a shrine, the toad sits in the middle of a stepped, six-sided platform of blue stone."
 		]
 	},
@@ -173,54 +176,55 @@
 	},
 	"Modifier_NoControl": {
 		"text": [
-			"A small, sturdy monastery perched on a mound of boulders, like a mountain refuge.",
-			"It has two stories, each with its own steep gabled roof of deep blue, the upper one smaller and set on top of the lower like a lantern.",
-			"The walls are smooth, pale gray-lilac plaster, braced at the corners by thick posts that widen toward the ground.",
+			"A small, sturdy monastery, two stories high, with big boulders heaped around its walls.",
+			"Each story has its own steep roof of deep blue, with a pointed wall at either end.",
+			"The upper story is like a smaller copy of the lower one, sitting on top of its roof.",
+			"The walls are smooth, pale gray-lilac plaster, and downstairs the corners are braced by thick posts that widen toward the ground.",
 			"There are no doors to be seen, and no windows except a few tiny dark holes, so the place feels shut off from the world.",
-			"Big, rounded rocks of dark gray and blue-green are piled against the walls on every side.",
-			"The mound stands on a platform of blue-green stone with six sides and shallow steps."
+			"The boulders are dark gray and blue-green, and hide the foot of the walls.",
+			"Under them is a platform of blue-green stone with six sides and shallow steps."
 		]
 	},
 	"Modifier_NoGeysers": {
 		"text": [
-			"Bigger than any bird should be, a giant vulture with its wings half spread.",
+			"A giant vulture, standing upright with its wings half spread.",
 			"Its bald head is bright scarlet with small black eyes, and the beak is thick and hooked, blue-black with a pale shine.",
 			"The long bare neck is a wrinkled, fleshy red.",
 			"Below it the feathers lie over the chest like scales, pale blue with a violet sheen, darkening to black toward the tail.",
-			"The wings are raised at the elbows and swept back, ragged along the trailing edge like torn cloth.",
+			"The wings are held out from the shoulders and swept back, black and blue, rounded at the tips and ragged along the rear edge like torn cloth.",
 			"The vulture stands firmly on two pink, clawed feet and stares straight ahead, as if waiting for something to die.",
 			"Beneath it is nothing but a dry, six-sided stone platform, pale green and cracked."
 		]
 	},
 	"Modifier_NoGladeInfo": {
 		"text": [
-			"A crowded little graveyard of four tombstones, leaning together in the gloom.",
-			"At the back stands the grandest, a tall, tapering monument with a triangular gable like the front of a tiny temple.",
-			"The other three are lower and round-topped, thick slabs on heavy footings, each tilted its own way as if something below had shoved it.",
-			"All are dark blue-green stone, chipped at the edges, and each frames a deep, shadowy panel like a closed door.",
+			"Four dark tombstones, crowded together into a gloomy little graveyard.",
+			"The grandest stands at the back, much taller than the rest, and has a triangular top like the front of a tiny temple.",
+			"The three in front of it are thick, round-topped slabs on heavy footings, each tilted its own way as if something below had shoved it.",
+			"All are blue-green stone, chipped at the edges, and the face of each is a deep, shadowy panel like a closed door.",
 			"There are no names on them, only faint stains of rusty red.",
-			"Jagged gray boulders lie between the graves, and the platform beneath, six-sided and stepped, is the same cold, mossy stone.",
-			"No tree grows here."
+			"Jagged gray boulders lie between the graves, and the platform beneath, six-sided and stepped, is the same cold, mossy stone."
 		]
 	},
 	"Modifier_NoGoodsRefund": {
 		"text": [
-			"A pale whirlwind, spinning over a bare and desolate floor of stone.",
-			"It turns in rings inside rings, like water circling a drain, wide on the outside and tightening toward an empty eye in the middle.",
-			"The wind itself is milky and half transparent, the color of dust in sunlight, streaked with fine, bright threads, and pale flecks whip around its edge.",
-			"A few boulders lie under it, blue-gray with almost black hollows, with a smooth, swirling grain on their faces like polished wood.",
-			"Their edges are sharp, and they are strewn far apart, as if they had been flung there.",
-			"Nothing else is left on the six-sided platform beneath, only a worn hollow in the stone with patches of sickly yellow."
+			"A pale whirlwind, spinning over a bare stone platform and wide enough to cover most of it.",
+			"The wind is milky and half transparent, the color of dust in sunlight.",
+			"From above it is a set of rings inside rings, like water circling a drain, tightening toward an empty eye in the middle.",
+			"Fine, bright threads streak through the rings, and pale flecks whip around the outer edge.",
+			"Under the wind, a few sharp-edged boulders of blue-gray and black lie far apart near the rim of the platform, as if they had been flung there.",
+			"The platform is six-sided and stepped, and in the middle of it is only a worn hollow with patches of sickly yellow."
 		]
 	},
 	"Modifier_NoHostility": {
 		"text": [
-			"A stout stone watchtower with a bright blue roof, neat and well kept.",
-			"The roof is a four-sided pyramid of slates, held up on short wooden posts so that a lookout beneath it can see in every direction.",
-			"Below that the tower flares out into a wide platform with a square block of battlement at each corner.",
-			"The walls are dark gray brick, strengthened by thick buttresses that step outward toward the ground, and between them each side has one slim, pointed window, black inside.",
+			"A stout, square stone watchtower, with a bright blue roof raised over an open lookout at the top.",
+			"The walls are dark gray brick, and at each corner a thick brace of the same brick steps outward toward the ground.",
+			"Between the braces, each side has one slim, pointed window, black inside.",
+			"At the top the walls flare out to hold the floor of the lookout, which has a square block of stone at each corner.",
+			"A short wooden post rises from each block, and the four posts carry the roof, a neat pyramid of blue slates.",
 			"The lookout is empty.",
-			"A few angular boulders rest against the foot of the tower, and around them spreads a stepped, six-sided platform of blue-green stone."
+			"A few angular boulders rest against the foot of the tower, on a stepped, six-sided platform of blue-green stone."
 		]
 	},
 	"Modifier_NoLeaving": {
@@ -237,7 +241,7 @@
 		"text": [
 			"A ring of rough standing stones, capped with great slabs, very like a small Stonehenge.",
 			"The uprights are short, thick pillars of dark blue-gray rock, cracked and roughly squared.",
-			"Heavy lintels of silvery gray lie across their tops from stone to stone, with worn, rounded ends that almost meet.",
+			"The slabs are silvery gray, with worn, rounded ends, and each lies across the tops of two pillars like a beam over a doorway.",
 			"The circle is nearly whole, but it has gaps, where you could step through without passing under anything.",
 			"Inside there is no altar, only loose dark boulders on bare ground stained with yellow moss.",
 			"The circle stands on a low platform of cold, sea-green stone, six-sided, with steps on every side."
@@ -245,22 +249,22 @@
 	},
 	"Modifier_OminousPresence": {
 		"text": [
-			"Huge tentacles in a writhing knot, bursting up through the stone and groping at the air.",
-			"The thickest rise in the middle, rearing up and bending over at the tip like cobras about to strike.",
-			"They are so dark a blue that they are nearly black at the root, brightening to glossy teal at the top, with a pattern of arrowheads running up their backs and a flush of vivid magenta beneath the tips.",
-			"Around them curl thinner ones, smooth and jointed like worms, their ends dotted with black holes like suckers.",
-			"All of them rise out of a pool of darkness, a black, faintly violet murk that smokes over the stone and swallows their roots, so no body shows, only the arms.",
+			"Huge tentacles, rising out of a pool of darkness and groping at the air.",
+			"The thickest stand in the middle, as tall as towers, and bend over at the tip like cobras about to strike.",
+			"They are nearly black at the root and brighten to glossy teal at the top, with a pattern of arrowheads running up their backs and a flush of vivid magenta beneath the tips.",
+			"Around them curl thinner, plainer ones, with black holes like suckers near their ends.",
+			"The darkness at their roots is a black, faintly violet murk that smokes over the stone, so no body shows, only the arms.",
 			"Arms and darkness fill most of a pale, six-sided platform, whose cracked steps look too frail to hold down whatever is below."
 		]
 	},
 	"Modifier_OneInitialVillagerPerRace": {
 		"text": [
-			"A giant, iron-bound treasure chest beneath a tall orange banner.",
-			"The chest is red-brown wood with a high, rounded lid, strapped with thick bands of silvery steel and locked with two heavy clasps.",
-			"On its front is a round metal boss in the shape of a stern, bearded face, with small, glaring orange eyes, like a guard who never sleeps.",
-			"Dark scrolled ironwork curls across the lid.",
-			"Behind one corner, the banner leans on a black iron pole topped with a spearhead.",
-			"Its cloth is a deep burnt orange, plain, hanging in soft folds and cut into two long points at the bottom.",
+			"A giant, iron-bound treasure chest with a tall orange banner leaning behind it.",
+			"The chest is red-brown wood with a high, rounded lid, strapped with thick bands of silvery steel.",
+			"On the front of the lid is a round metal plate with a stern, bearded face on it and small, glaring orange eyes.",
+			"Below the face, two heavy clasps lock the lid to the chest.",
+			"The banner rises from behind one corner, on a black iron pole topped with a spearhead.",
+			"Its cloth is a plain, deep burnt orange, hanging from a crossbar in soft folds and cut into two long points at the bottom.",
 			"Both stand on a six-sided platform of blue-green stone with low steps."
 		]
 	},
@@ -276,11 +280,11 @@
 	},
 	"Modifier_OvergrownLibrary": {
 		"text": [
-			"A small stone building like an ancient temple, long and narrow, with a triangular gable at each end.",
-			"The roof is steep and covered in thick, uneven slates of dark teal, with specks of yellow-green moss between them.",
-			"The walls are gray blocks, weathered pale at the top and dark near the ground, and between the corner pillars they are open or deeply recessed.",
-			"Broad steps climb to the front between two sloping buttresses.",
-			"At the top waits the door, a slim blue-gray frame with its own little gable and dark, ribbed panels, like a second temple inside the first.",
+			"A small stone building like an ancient temple: a long, steep roof on four corner pillars, with a closed room set back beneath it.",
+			"The roof is covered in thick, uneven slates of dark teal, with specks of yellow-green moss between them.",
+			"The pillars stand on a solid base of gray blocks, and between them you can see through to the walls of the room.",
+			"At the front, broad steps climb the base between two sloping walls.",
+			"They lead up to the door of the room, dark and ribbed, in a slim blue-gray frame with its own little pointed top.",
 			"The building fills the middle of a stepped, six-sided platform, where more moss stains the pale stone."
 		]
 	},
@@ -296,28 +300,29 @@
 	},
 	"Modifier_PetrifiedNecropolis": {
 		"text": [
-			"Gold and turquoise, a towering shield shaped like a coffin, hanging tilted in the air with its tip just clear of the ground.",
-			"The frame is thick, worn gold, notched at the shoulders and narrowing to a point at the bottom.",
+			"A towering shield of gold and turquoise, shaped like a coffin, hanging in the air above a bare platform.",
+			"It stands on end, tilted, and narrows at the bottom to a point that floats just clear of the ground.",
+			"The frame is thick, worn gold, notched at the shoulders.",
 			"Inside it, the face of the shield is a brilliant turquoise, veined with dark, curling cracks.",
-			"A monstrous golden head juts out of the middle: a long skull with heavy, scowling brows, bright blue eyes and a narrow snout that stretches down like a beak or a bundle of tusks.",
+			"A monstrous golden head juts out of the middle, with heavy, scowling brows, bright blue eyes and a long, narrow snout that points straight down like a beak.",
 			"An identical head looks out from the other side.",
-			"It is a regal, deathly thing, like the lid of a pharaoh's coffin, and it hovers alone over a bare, six-sided platform of blue-gray stone."
+			"It is a regal, deathly thing, like the lid of a pharaoh's coffin, and nothing else stands on the six-sided platform of blue-gray stone."
 		]
 	},
 	"Modifier_RandomizeSeasonsDuration": {
 		"text": [
-			"A slender, sinister tower of cold, steel-blue stone, crowned with spikes.",
-			"At the top, four tall, thin blades stand up around a flat roof like the claws of a ring with no jewel, their edges stained rusty red.",
-			"The roof between them is carved with a sharp, star-like sign.",
-			"The shaft below is round, belted with heavy rings, and covered in swirling grooves like flowing water or fingerprints.",
-			"Narrow slits of window burn bright red in its sides, like eyes.",
-			"At its foot, a ring of jagged stone points opens outward around the tower like the petals of a steel flower.",
-			"The spire rises from a six-sided platform of pale green stone, built in steps."
+			"A slender tower of cold, steel-blue stone, with four tall spikes on its top and a ring of shorter ones around its foot.",
+			"The shaft is round, belted with heavy bands, and covered in swirling grooves like fingerprints.",
+			"Halfway up, narrow slits of window burn bright red, like eyes.",
+			"The top widens into a flat roof, carved with a sharp, star-like sign.",
+			"The four spikes stand up around the edge of this roof, thin and jagged as broken blades and stained rusty red.",
+			"At the foot, the ring of stone points leans outward like the petals of an opening flower, with the tower rising from the middle.",
+			"It all stands on a six-sided platform of pale green stone, built in steps."
 		]
 	},
 	"Modifier_Ruins": {
 		"text": [
-			"All that is left of a stone house: one standing corner, with a red flag flying above it.",
+			"The ruin of a stone house, with only one corner left standing and a red flag flying above it.",
 			"Two walls of big, dark blue blocks meet in the corner, tallest there and crumbling down in steps to either side.",
 			"On top of the corner, a thin pole carries a long red pennant, split at the end like a swallow's tail.",
 			"Within the walls, crooked orange-brown beams lean against the stone, and a short run of bent wooden stairs goes nowhere.",
@@ -327,31 +332,32 @@
 	},
 	"Modifier_SmallMap": {
 		"text": [
-			"A giant brass surveying instrument, a telescope mounted above a compass.",
-			"The telescope is a thick golden tube with a dark, glassy lens at the wide end, tilted as if aimed at something far off, and a slimmer tube is fixed along the top of it.",
-			"Below it hangs a curved brass arc for measuring angles.",
-			"Two pairs of long, slightly bent legs hold the telescope up by a crossbar.",
-			"Between the legs, set in a round brass drum, is the compass: a white dial ringed with a thin dark circle, and on it a fat, diamond-shaped needle of bright red.",
-			"The metal is a rich golden yellow, worn brown in places, and it gleams against the stepped, six-sided platform of blue stone below."
+			"A giant brass surveying instrument: a telescope held up on long legs, with a compass lying beneath it.",
+			"The legs stand on a broad brass base, a pair on each side, joined at the top by a crossbar.",
+			"The telescope rests on the middle of the crossbar, tilted as if aimed at something far off.",
+			"It is a thick golden tube with a dark, glassy lens at the front end, and a slimmer tube is fixed along the top of it.",
+			"Beside the telescope, a curved brass arc for measuring angles hangs from the crossbar.",
+			"The compass sits on the base between the legs, a round white dial with a fat, diamond-shaped needle of bright red.",
+			"The metal is a rich golden yellow, and it gleams against the stepped, six-sided platform of blue stone below."
 		]
 	},
 	"Modifier_TraderAttack": {
 		"text": [
-			"A compact, square fort, like a toy castle, with battlements all around.",
-			"The main block is low and wide, and a smaller square keep rises from one end of its roof, with battlements of its own and a floor of brown planks on top.",
-			"The walls are pale blue-gray stone, spotted with small dark holes and stained with green and yellow mold toward the ground.",
-			"Thick, sloping blocks of dark stone brace the corners, and tall pointed arches are traced on the end walls.",
-			"A plain wooden door in the long side is shut tight.",
+			"A compact stone fort, like a toy castle, with a small square keep on the roof of a wider, lower block.",
+			"Battlements, a row of square stone teeth, run around the top of both.",
+			"The keep sits toward one end of the roof and has a floor of brown planks on top.",
+			"The walls are pale blue-gray, spotted with small dark holes and stained with green and yellow mold toward the ground.",
+			"A thick, sloping block of dark stone braces each corner of the lower block, and a plain wooden door in one of its long sides is shut tight.",
 			"No weapons, flags or guards are in sight.",
 			"Sharp, dark boulders lie about the walls on a six-sided platform of mossy, blue-green stone."
 		]
 	},
 	"Modifier_UntamedWilds": {
 		"text": [
-			"A monstrous green root, heaving itself out of the ground like a sea serpent.",
-			"The main stem is as thick as an ancient tree. It rears up, bends right over at the top and reaches out sideways, thinning to a sharp, curved tip.",
+			"A monstrous green root, rearing out of the ground like a sea serpent, with a ring of smaller roots around its foot.",
+			"The big one is as thick as an ancient tree. It climbs, bends right over at the top and reaches out sideways, thinning to a sharp, curved tip.",
 			"Its skin is a glossy olive green, ridged and knotted like twisted wood, and it fades to bright teal toward the point.",
-			"Around its foot spreads a ring of smaller shoots, some creeping flat along the stone, others coiled at the end like fern fronds or an octopus's arms.",
+			"Some of the smaller roots creep outward along the stone, and others lift their ends and curl them up like fern fronds.",
 			"All of them spring from one spot in the middle of a low, six-sided platform, whose pale blue steps are the only tidy thing about the place."
 		]
 	}

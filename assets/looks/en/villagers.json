@@ -1,76 +1,82 @@
 {
 	"Bat female": {
 		"text": [
-			"A tall, slender bat on two legs, sleek and sinister in midnight blue.",
-			"Short pointed ears stand up from her close hood, which is rimmed in pale blue, with a blade of silver over the brow.",
-			"Two red eyes burn in the hood's shadow, and a gray metal mask with breathing holes and two long fangs covers her nose and mouth.",
-			"A studded, sleeveless vest leaves her pale, muscular shoulders bare.",
-			"From them spread her arms, which are wings of knobbly gray bone and deep red skin, with hooked claws.",
-			"A brass plate strapped over her ribs carries a glowing red lens and two jointed brass arms, with heavy cuffs and pincer hands.",
+			"A tall, slender bat on two legs, dressed in midnight blue, with wings for arms and a second pair of arms made of brass.",
+			"Short pointed ears stand up from her close hood, which is rimmed in pale blue.",
+			"In its shadow, two red eyes burn under a blade of silver on the brow, and a gray metal mask with two long fangs covers her nose and mouth.",
+			"A sleeveless vest leaves her pale shoulders bare.",
+			"From them her wings spread wide, long arms as gray as bone, with hooked claws and deep red skin between the fingers.",
+			"A brass plate is strapped around her waist, with a glowing red lens at its center.",
+			"The brass arms are jointed to its sides, and end in heavy cuffs and pincer hands.",
 			"Her snug trousers are blue, and tall black boots run down to sharp, clawed toes."
 		]
 	},
 	"Bat male": {
 		"text": [
-			"A lean, hooded bat who stands upright like a man, grim as an executioner.",
-			"Two tall, narrow gray ears jut up through his scarlet hood, which is edged in dull gold and widens into a short cape.",
+			"A lean, hooded bat who stands upright and has four arms: two great wings, and below them two arms of brass.",
+			"Two tall, narrow gray ears jut up through his scarlet hood, which widens into a short cape edged in dull gold.",
 			"Deep in the hood, pale eyes glint above a gray metal mask with breathing holes and a long white fang down each side.",
-			"His real arms are great raised wings, pale gray darkening to slate blue at the claws, with blood-red skin stretched between the long fingers.",
-			"A second pair of arms, made of brass, hangs from a plate on his chest, where a red lens shines like an eye, and ends in bulky cuffs and curved pincers.",
-			"His trousers are dark brown, his boots nearly black, and his long toes end in claws."
+			"His wings reach out from under the cape, raised high.",
+			"They are long, pale gray arms with slate-blue claws, and blood-red skin stretches between the fingers.",
+			"Below the cape a brass plate covers his body, with a red lens shining in the middle like an eye.",
+			"The brass arms hang from its sides, with bulky cuffs and curved pincers for hands.",
+			"His trousers are brown, his boots nearly black, and his toes end in claws."
 		]
 	},
 	"Beaver female": {
 		"text": [
-			"Stout and sturdy, a beaver with a round, soft-furred face, wrapped in a bright green hooded cloak.",
+			"A stout, sturdy beaver standing on two legs, with a round, soft-furred face inside a bright green hood.",
 			"Her cheeks are golden orange, with white around the eyes and muzzle and a narrow blue-gray nose.",
-			"Dark lashes frame her brown eyes, and her small gray mouth turns down, so she looks serious and a little unimpressed.",
-			"A frayed green cape covers her shoulders, above green sleeves and long brown gloves.",
-			"She wears a quilted blue top with a snug collar, a brown leather corset laced up the front, and a very wide belt with a big silver buckle.",
-			"Below are brown leather trousers and muddy gray boots.",
-			"The cloak hangs almost to the ground behind her, and from under its hem pokes a broad, flat gray tail marked with scales."
+			"Dark lashes frame her brown eyes, and her small mouth turns down, so she looks a little unimpressed.",
+			"The hood spreads into a short, frayed cape over her shoulders, above green sleeves and long brown gloves.",
+			"She wears a quilted blue top, and below it a brown leather corset laced up the front.",
+			"A very wide belt with a big silver buckle sits on her hips, above brown leather trousers and muddy gray boots.",
+			"From the back of the belt hangs a long green skirt, open in front, and under its hem pokes a broad, flat gray tail marked with scales."
 		]
 	},
 	"Beaver male": {
 		"text": [
-			"A short, enormously broad old beaver, built like a storybook dwarf.",
-			"He frowns out from a deep, moss-green hood, chin lifted.",
+			"A short, enormously broad old beaver in a long green coat, standing on two legs and built like a storybook dwarf.",
+			"He frowns out of its deep hood, chin lifted.",
 			"His face is orange-brown fur, creased under the small eyes, with a shiny blue-gray nose.",
-			"A thick white mustache droops over his mouth, and a magnificent cream beard tapers down past his chest, one small tuft hanging in the middle of it.",
-			"His long green coat, mended with big cross stitches, is belted in brown leather and hangs open over a dark brown shirt.",
-			"Heavy stitched gauntlets cover his hands and forearms, and his stubby legs, in black trousers, end in great round-toed brown boots.",
-			"Behind him, the flat gray paddle of his tail sticks out from under the coat, just above the ground."
+			"A thick white mustache droops over his mouth, and a magnificent cream beard tapers down past his chest.",
+			"Behind the beard, the coat hangs open over a dark brown shirt, and a brown leather belt closes it at the waist.",
+			"Its sleeves are mended with big cross stitches, and heavy leather gauntlets cover his hands and forearms.",
+			"Below the belt the coat parts around stubby legs in black trousers and great round-toed brown boots.",
+			"Behind him, the flat gray paddle of his tail sticks out from under the hem."
 		]
 	},
 	"Foxes female": {
 		"text": [
-			"A slim, long-limbed fox on two legs, fierce and graceful, dressed like a spirit of the woods.",
-			"Slanted eyes glow pale blue in her orange face, above blue, star-shaped patches on her white cheeks.",
-			"Long teal ears sweep back like the horns of an antelope.",
-			"Her hair falls between her shoulders in layers of big orange leaves, tipped with white.",
+			"A slim, long-limbed fox on two legs, dressed in leafy green, with long green thorns curving up from her forearms and calves.",
+			"Her face is orange above and white below, with slanted eyes that glow pale blue and a pointed blue patch under each one.",
+			"Long teal ears sweep back from her head like the horns of an antelope.",
+			"Between them her hair falls to her shoulder blades in layers of big orange leaves, tipped with white.",
 			"A cropped green bodice, carved with leaves and edged in copper, leaves her russet waist bare, and a single green and copper plate guards her right shoulder.",
-			"She has patterned brown hip guards and tight green leggings.",
-			"Her pale, shaggy arms darken to black hands, her feet are black, and curved green thorns sprout from her forearms and calves.",
-			"Her heavy, white-tipped orange tail has green arrowheads down the middle."
+			"Below her belt are patterned brown hip guards and tight green leggings.",
+			"Her pale, shaggy arms darken to black hands, and her feet are black.",
+			"Her heavy orange tail has a white tip and green arrowheads down the middle."
 		]
 	},
 	"Foxes male": {
 		"text": [
-			"A proud, unearthly fox warrior who walks upright, half grown over by the forest.",
+			"A proud fox warrior who walks upright, dressed in teal and copper, with long thorns curving up from his forearms and calves.",
 			"His head is flame orange above and white below, with a blue-black nose and slanted eyes that glow icy blue with no pupils.",
-			"Long, narrow teal ears sweep back like horns, and real horns, gray and upcurved, sprout from his neck.",
-			"Wide, pointed shoulder plates of teal and copper flare over a tunic patterned with leaves, and a tuft of teal feathers trails from his right arm.",
-			"His teal and brown breeches balloon out to the knee.",
-			"His white-furred arms darken to black hands, his rust-red shins to black feet, and thorny shoots grow from his forearms and calves.",
-			"A glowing blue growth covers his nape, and his long, white-tipped tail is striped with teal arrowheads."
+			"Long, narrow teal ears sweep back from it as stiffly as horns.",
+			"Below them, a pair of real horns, gray and upcurved, grows from the back of his neck.",
+			"Wide, pointed shoulder plates flare over a tunic patterned with leaves, and a tuft of teal feathers hangs from under the right one.",
+			"Below his brown belt, teal and brown breeches balloon out to the knee.",
+			"His bare arms are white-furred, darkening to black hands, and his rust-red shins darken to black feet.",
+			"His long orange tail has a stripe of teal arrowheads and a white tip."
 		]
 	},
 	"Frog female": {
 		"text": [
-			"Upright and broad-hipped, a horned frog with the bearing of a queen, dressed as if for an ancient Roman court.",
-			"Two sharp scarlet horns flare out from her brow like the ear tufts of an owl, dark underneath, above heavy-lidded red eyes ringed in black.",
-			"Her wide, pale-lipped mouth turns down slightly, yellow freckles dot her cheeks, and scarlet stripes curl down the back of her smooth green head.",
-			"She wears a short, sleeveless dress of pale sea-blue cloth, with a broad gold collar pointed at the front and a gold belt clasped with a lily pad.",
+			"A broad-hipped, horned frog who stands upright with the bearing of a queen, in a short dress like something from ancient Rome.",
+			"Her smooth green head has a wide, pale-lipped mouth, turned down slightly, and heavy-lidded red eyes ringed in black.",
+			"From above the eyes two sharp scarlet horns flare up and outward, like the ear tufts of an owl.",
+			"Yellow freckles dot her cheeks, and scarlet stripes curl down the back of her head.",
+			"The dress is sleeveless, of pale sea-blue cloth, with a broad gold collar that comes to a point in front and a gold belt clasped with a lily pad.",
 			"Gold and brown bands circle her upper arms, wrists and ankles.",
 			"Her forearms swell out thick and strong above big blue hands, and her muscular, dusky green legs end in long, flat, bare feet."
 		]
@@ -87,42 +93,47 @@
 	},
 	"Harpy female": {
 		"text": [
-			"Half woman and half bird, a tall, willowy figure poised like a wading crane.",
-			"Her skin is blue, and her fine-boned human face has dark, arched brows, amber eyes lined in black and a small, dark mouth.",
-			"White hair frames it inside a blue-crested white hood that juts over her forehead like a long beak.",
-			"Below the hood's gold lining she wears a tight violet bodice with gold trim, dark violet leggings banded in gold, and a white coat, puffed at the shoulders, that flares out behind her.",
-			"Her arms are clothed in white feathers that lengthen into folded wings, slate blue at the tips and reaching below her knees, with slim blue hands showing at the wrists.",
-			"Her shins are black and thin as reeds, above big, splayed, gray-blue bird's feet."
+			"A tall, willowy woman with feathered arms and the long, thin legs of a wading bird, hooded and dressed in white and violet.",
+			"Her white hood juts over her forehead like a long beak, with a blue crest on top and a gold lining.",
+			"Inside it, white hair frames a fine-boned human face with blue skin, dark, arched brows, amber eyes and a small, dark mouth.",
+			"She wears a tight violet bodice with gold trim and dark violet leggings banded in gold.",
+			"Over them is a white coat, open in front, that flares out behind her like a bell.",
+			"White feathers clothe her arms down to slim blue hands, then lengthen into folded wings that hang below her knees, slate blue at the tips.",
+			"Under the leggings her shins are black and thin as reeds, above big, splayed, gray-blue bird's feet."
 		]
 	},
 	"Harpy male": {
 		"text": [
-			"A tall, thin figure, half man and half bird, elegant and severe, like a nobleman in a feathered cloak.",
-			"His white hood juts forward over the forehead in a long point, like a beak, and has a blue crest on top.",
+			"A tall, thin man with feathered arms and the legs of a bird, elegant and severe in a white hood and tailcoat.",
+			"The hood juts forward over his forehead in a long point, like a beak, and has a blue crest on top.",
 			"Inside it is a gaunt, blue-skinned human face with dark brows, sunken red-brown eyes and a thin, unsmiling mouth, framed by two long strands of white hair.",
-			"He wears a pale tailcoat with gold-trimmed dark lapels over a scarlet vest, and blue-violet breeches gathered below the knee.",
-			"White feathers cover his arms like puffed sleeves, and long wing feathers, white then slate blue, trail down past his knees, beside slender red-brown hands.",
-			"His shins are as thin and dark as a heron's, and he stands on large, spreading blue-gray bird's feet."
+			"His pale tailcoat has dark lapels trimmed with gold, and is open over a scarlet vest.",
+			"White feathers cover his arms like puffed sleeves, with slender red-brown hands at the ends.",
+			"Behind the hands, long wing feathers trail down past his knees, white turning to slate blue.",
+			"His blue-violet breeches are gathered below the knee, and from there down his legs are as thin and dark as a heron's.",
+			"He stands on large, spreading, blue-gray bird's feet."
 		]
 	},
 	"Human female": {
 		"text": [
-			"A keen-eyed young woman with a wooden shell on her back, like a tortoise that has stood up.",
-			"The shell is egg-shaped and pointed at the top, built of weathered planks and crisscrossed slats.",
-			"Its peak juts out over her head and its sides curl around her, so from behind only her hem and boots show.",
-			"Within it she wears a yellow hood, and dark bangs fall over a pale, narrow face with large brown eyes, a pointed chin and a tiny mole beneath one eye.",
-			"Her long yellow coat, splashed with mud at the hem, is strengthened with dark leather: a studded vest, a corset with steel clasps, a thick brown belt and panels down the skirt.",
-			"Her cuffs are wide and yellow, and her gloves and sturdy boots are black."
+			"A keen-eyed young woman in a long yellow coat, carrying a wooden shell on her back that is nearly as tall as she is.",
+			"The shell is like half of a hollow egg, pointed at the top, and built of weathered planks and crisscrossed slats.",
+			"She stands inside its curve, with the peak jutting out over her head, so from behind only her hem and boots show.",
+			"Under her yellow hood, dark bangs fall over a pale, narrow face with large brown eyes, a pointed chin and a tiny mole beneath one eye.",
+			"Dark leather covers much of the coat: a studded vest on her chest, a corset with steel clasps, a thick brown belt, and panels down the sides of the skirt.",
+			"The sleeves end in wide yellow cuffs, and the hem is splashed with mud.",
+			"Her gloves and sturdy boots are black."
 		]
 	},
 	"Human male": {
 		"text": [
-			"A solid, weary-looking man in a yellow raincoat, carrying his own roof on his back.",
-			"That roof is a huge wooden shell, shaped like half an almond: it comes to a point above his head like a second hood, curves around him on both sides, and reaches almost to his boots.",
-			"It is built of weathered planks and woven strips, crossed by raised ribs, so from behind he looks like a walking nut.",
-			"Broad dark straps hold it to his shoulders.",
-			"Under the yellow hood is a pale, lean, hollow-cheeked face with knitted brown brows, gray stubble and a downturned mouth.",
-			"The long coat has a buttoned shoulder cape, coarse stitching on the sleeves and a wide red-brown belt, and mud stains its hem.",
+			"A solid, weary-looking man in a yellow raincoat, with a huge wooden shell strapped to his back.",
+			"The shell is shaped like half an almond, with the point at the top and the hollow side toward him.",
+			"It juts out over his head like a second hood, curves around him on both sides, and reaches almost to his boots.",
+			"Its outside is built of weathered planks and woven strips, crossed by raised ribs, so from behind he looks like a walking nut.",
+			"Under his yellow hood is a pale, lean, hollow-cheeked face with knitted brown brows, gray stubble and a downturned mouth.",
+			"The broad dark straps of the shell run over the coat's short, buttoned cape.",
+			"Below that, the long coat has coarse stitching on the sleeves, a wide red-brown belt, and mud on its hem.",
 			"He wears brown gloves and heavy gray rubber boots."
 		]
 	},
@@ -136,13 +147,14 @@
 	},
 	"Lizard male": {
 		"text": [
-			"A stocky, hunched lizard in a straw hat, with the air of a wandering swordsman.",
+			"A stocky lizard in a straw hat, standing on two legs with his back hunched and his knees bent, like a wandering swordsman.",
 			"The hat is a wide, shallow cone, tipped with steel, and sits so low that it hides his eyes.",
 			"From under it pushes a heavy, blunt snout, orange-brown above and cream below, with a long, wavy mouth set in a hard line.",
-			"He wears a dark blue-violet wrap tunic, crossed at the chest and jagged at the shoulders, over tan sleeves and belted in brown.",
 			"A shaggy russet pelt stands up around his thick neck like a collar and hangs down his back to a ragged point.",
-			"Gray bandages wrap his forearms, his hands and the whole of his long, thick tail.",
-			"His baggy trousers are tucked into tall black boots, and his knees are bent."
+			"He wears a dark blue-violet tunic, wrapped across the chest and belted in brown, with jagged shoulders and short tan sleeves.",
+			"Gray bandages wrap his forearms and hands.",
+			"His baggy trousers are tucked into tall black boots.",
+			"Behind him hangs a long, thick tail, bandaged in gray from end to end."
 		]
 	}
 }

@@ -18,12 +18,13 @@
 	},
 	"Citadel": {
 		"text": [
-			"A dark, ragged volcano with a white fortress perched on its side, rising over the green land around it.",
-			"The crater at the top is a round pool of glowing orange-red lava, and streaks of the same fiery red run down the slopes between folds of black, gray and blue-green rock.",
-			"Just below the crater, a broad circular terrace juts from the mountainside over bright, mossy green ground, ringed by a low wall of pale stone like the rim of a dish.",
-			"The Citadel stands in the middle of the terrace: two tall, slim towers side by side, as straight as the prongs of a tuning fork, with a red emblem like a sprig of leaves between them.",
-			"Lower, blocky wings step down on either side, and a wide road curves out from the gate and parts in two.",
-			"Smaller hills of bare, wrinkled stone crowd the volcano's foot and fade into grass at the edges."
+			"A dark, ragged volcano with a pale stone fortress on a round terrace halfway up its side.",
+			"The crater at the top is a pool of glowing orange-red lava, and streaks of the same fiery red run down the slopes between folds of black, gray and blue-green rock.",
+			"The terrace juts out from the mountainside like a great dish, with a low wall of pale stone for a rim and bright, mossy green ground beneath it.",
+			"The Citadel stands in the middle: two tall, slim towers side by side, as straight as the prongs of a tuning fork.",
+			"Between the towers are a pointed gate and, above it, a red emblem like a sprig of leaves.",
+			"Lower, blocky wings step down on either side, and a paved road runs out from the gate, spreading wide toward the rim.",
+			"Smaller hills of bare, wrinkled stone crowd the volcano's foot and fade into green land at the edges."
 		]
 	},
 	"Coral Forest": {
@@ -38,8 +39,8 @@
 	"Cursed Royal Woodlands": {
 		"text": [
 			"Night-blue mountains ringed with rusty brown earth, dark and brooding.",
-			"The heights in the middle are a deep, inky blue, so strong that it is almost violet, with cold, pale light along the crests.",
-			"Below them the land fades to the brown of dead leaves and old blood.",
+			"The heights in the middle are a tangle of low, sharp ridges in a deep, inky blue, so strong that it is almost violet, with cold, pale light along the crests.",
+			"Below them the blue gives way in smoky patches to the brown of dead leaves.",
 			"In some places the peaks form one tight knot or straggle across in two groups, and in others a single long ridge runs through the middle while blue and brown swirl around it like smoke.",
 			"No green shows anywhere."
 		]
@@ -74,11 +75,11 @@
 	},
 	"Sealed Biome": {
 		"text": [
-			"Deep indigo mountains in a rim of dark brown earth, like a bruise on the map.",
-			"The middle is a tangle of low, sharp ridges, blue-black in the folds, with only a thin gleam of gray on the highest edges.",
-			"Farther out the blue gives way in smoky patches to dull, reddish brown.",
-			"The ridges can bunch together in one mass, spread out in two rough groups, or rise to one long crest with streaks of brown and blue curling away from it.",
-			"The whole country feels shadowy and secretive."
+			"Night-blue mountains ringed with rusty brown earth, dark and brooding.",
+			"The heights in the middle are a tangle of low, sharp ridges in a deep, inky blue, so strong that it is almost violet, with cold, pale light along the crests.",
+			"Below them the blue gives way in smoky patches to the brown of dead leaves.",
+			"In some places the peaks form one tight knot or straggle across in two groups, and in others a single long ridge runs through the middle while blue and brown swirl around it like smoke.",
+			"No green shows anywhere."
 		]
 	},
 	"The Marshlands": {

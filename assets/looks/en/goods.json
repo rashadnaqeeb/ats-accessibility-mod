@@ -61,7 +61,7 @@
 	},
 	"[Food Processed] Paste": {
 		"text": [
-			"Something thick, glossy and tan-orange, heaped in a soft peak in a plain gray-brown bowl.",
+			"A thick, glossy, tan-orange paste, heaped in a soft peak in a plain gray-brown bowl.",
 			"Oil pools at its edges, and a sprig of bright green, pointed leaves is tucked in at one side."
 		]
 	},
@@ -91,7 +91,7 @@
 	},
 	"[Food Raw] Berries": {
 		"text": [
-			"One plump, glossy berry, crimson and almost heart-shaped, hanging between two green leaves.",
+			"One plump, glossy berry, crimson and almost heart-shaped, hanging below two green leaves.",
 			"Its bright green stem is covered in thorns and loops around in a wide arc, and part of a second berry shows above."
 		]
 	},
@@ -331,8 +331,8 @@
 	},
 	"[Packs] Pack of Building Materials": {
 		"text": [
-			"A sturdy, open-topped wooden crate, with nothing to be seen inside.",
-			"Scuffed gray metal strips cover every edge, and another runs slantwise across the upright planks of the front as a brace."
+			"A sturdy wooden crate with a flat top, shut tight.",
+			"Scuffed gray metal strips cover every edge, and more of them run slantwise across the planks of the front and the top as braces."
 		]
 	},
 	"[Packs] Pack of Crops": {
@@ -403,8 +403,8 @@
 	},
 	"[WE] Fuel Core": {
 		"text": [
-			"A glass flask, narrow at the neck and swelling to a round base, filled with brilliant blue liquid.",
-			"It is brightest at the bottom, where tiny sparks swarm, and dark red cord is lashed around the stopper, one end hanging loose."
+			"A teardrop-shaped glass bottle of luminous blue liquid, with red cord wound and knotted around its neck.",
+			"Tiny bright specks float inside, and a faint wisp curls in the darker blue above the glow."
 		]
 	},
 	"[Water] Clearance Water": {

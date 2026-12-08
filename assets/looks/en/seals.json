@@ -2,12 +2,12 @@
 	"0 Normal Seal": {
 		"text": [
 			"A jagged rune in bright lime green, with a soft green glow.",
-			"A thick, broken ring curls open at the right, a hooked blade juts out at the top corner, and a small loose diamond floats in the gap."
+			"Its main stroke is a thick, angular ring, broken open at the lower right, with a small loose diamond floating in the gap and a hooked blade sticking out above it."
 		]
 	},
 	"1 Hard Seal": {
 		"text": [
-			"Sky blue and glowing, a spiky rune shaped a little like a leaping beast, all hooks and curved points.",
+			"A spiky, glowing rune in sky blue, all hooks and curved points, a little like a beast leaping to the right.",
 			"A deep, round bite is taken out of its lower right side."
 		]
 	},
@@ -19,7 +19,7 @@
 	},
 	"18 Ascension XV Seal": {
 		"text": [
-			"Blood red and menacing, a heavy rune like a pair of ragged horns rising from one base.",
+			"A heavy, blood red rune, like a pair of ragged horns rising from one base.",
 			"Two small red dots float one above the other between the horns, and a curved splinter hangs apart at the lower right."
 		]
 	},

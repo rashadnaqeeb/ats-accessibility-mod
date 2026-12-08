@@ -11,9 +11,9 @@
 	},
 	"Trader - Glade 02": {
 		"text": [
-			"Weary and stooped, an old, reptilian creature with a huge, rounded snout.",
-			"Straight white hair, parted in the middle, hangs down on both sides of the face like a pair of curtains.",
-			"The skin is leathery, sandy yellow on the snout and blue-gray around the eyes, and an angular, maze-like symbol is painted on the side of the nose in pale blue.",
+			"An old, stooped, reptilian creature with a huge, rounded snout and long white hair.",
+			"The hair is straight and parted in the middle, and hangs down on both sides of the face like a pair of curtains.",
+			"The skin is leathery, sandy yellow on the snout and blue-gray around the eyes, and an angular, maze-like symbol is painted on the side of the snout in pale blue.",
 			"One small, reddish eye is visible, heavy-lidded and sad.",
 			"The mouth hangs slightly open, showing a few blunt teeth, and a scruffy fringe grows along the lower jaw.",
 			"Everything behind is dark blue shadow, and the face has the tired, gentle look of someone who has seen a great deal."
@@ -21,12 +21,12 @@
 	},
 	"Trader - Glade 03": {
 		"text": [
-			"A fierce fox with a mane like a heap of burning autumn leaves.",
-			"Large, jagged scales overlap down the forehead and along the top of the muzzle, veined like leaves, dark red and orange at the crown and golden yellow near the nose.",
-			"Two piercing blue eyes glow beneath spiky white brows.",
+			"The head of a fierce fox, covered from crown to nose in scales like fiery autumn leaves.",
+			"The scales are large, jagged and veined, and they overlap down the forehead and along the top of the muzzle, from dark red and orange at the crown to golden yellow near the nose.",
+			"Two piercing blue eyes glow on either side of them, beneath spiky white brows.",
 			"The cheeks are red and white, and below them the long white tufts of the jaw curl into smooth, pointed hooks like horns.",
-			"Gray, cracked skin shows along the jaw and neck, and the tips of sharp teeth poke out from the closed mouth.",
-			"The head is lowered and turned to the side against a dim, olive-gray background, with the steady, sidelong look of a hunter."
+			"Gray, cracked skin shows on the neck.",
+			"The head is lowered and turned partly to the side against a dim, olive-gray background, with the steady, sidelong look of a hunter."
 		]
 	},
 	"Trader 0 - General": {
@@ -61,11 +61,11 @@
 	},
 	"Trader 3 - Ancient": {
 		"text": [
-			"No open eyes, only a head like a golden boulder, wrapped in long white hair.",
-			"The face is one great dome of lumpy yellow-orange skin, shiny on top, with a wrinkled swirl at one side that could be a fossil shell or an eye screwed shut.",
+			"A heavy, eyeless creature with a head like a golden boulder, framed in long white hair.",
+			"The upper face is one great dome of lumpy yellow-orange skin, shiny on top, with a wrinkled swirl at one side that could be an eye screwed shut.",
 			"Under the dome, a single wide, closed mouth runs across the whole head, its upper lip puckered into a row of thick folds.",
-			"The shaggy hair frames the head and flows down over the shoulders, where it darkens to gray and brown like the coat of an old goat.",
-			"The background is plain, deep blue, and the figure sits before it heavy, calm and unreadable, like a stone idol with a beard."
+			"The shaggy hair flows down from the top of the head over the shoulders, where it darkens to gray and brown like the coat of an old goat.",
+			"The background is plain, deep blue, and the figure sits before it as calm and unreadable as a stone idol."
 		]
 	},
 	"Trader 4 - Vanguard of the Stolen Keys": {
@@ -80,13 +80,13 @@
 	},
 	"Trader 5 - Royal Trading Company": {
 		"text": [
-			"A bird-headed knight in a steel helmet, against a background of fiery orange.",
-			"The helmet is smooth and blue-gray, molded like the head of a parrot or a hawk, with a raised crest over the crown and a sharp, hooked metal beak at the front.",
+			"A bird-headed knight in a steel helmet, seen from the side against a background of fiery orange.",
+			"The helmet is smooth and blue-gray, molded like the head of a parrot, with a raised crest over the crown and a sharp, hooked metal beak at the front.",
 			"Through a large, slanted eyehole, a single yellow eye glares out of wrinkled dark skin.",
-			"A curved gap at the side of the beak shows the wearer's own, blue-black beak inside, slightly open.",
+			"Below it, a curved gap at the side of the metal beak shows the wearer's own blue-black beak inside, slightly open.",
 			"Fine, swirling lines are engraved along the jaw.",
 			"A thick ruff of crimson feathers spills out from under the helmet, beside a heavy, rounded shoulder plate.",
-			"The head is bowed forward, proud and stern, like a warhorse about to charge."
+			"The head is bowed forward, proud and stern."
 		]
 	},
 	"Trader 6 - Wandering Merchant": {
@@ -111,12 +111,12 @@
 	},
 	"Trader 8 - Syndicate": {
 		"text": [
-			"Peering out from under a hood, a sinister, insect-like creature with its head tilted to one side.",
-			"The face is hard and gray-white, cracked like an old porcelain mask, with a hollow of darkness where the forehead should be.",
+			"The head of an insect-like creature, tilted to one side and peering out from under a hood.",
+			"The hood is dark blue-gray cloth with a broad, angular border of tarnished gold.",
+			"The face inside it is hard and gray-white, cracked like an old porcelain mask, with a hollow of darkness where the forehead should be.",
 			"One eye shows, narrow and glowing red with a slit pupil, while the other side is lost in the shadow of the hood.",
 			"In place of a jaw, two pairs of curved fangs close around a black mouth, one pair inside the other, red as heated iron.",
-			"The hood is dark blue-gray cloth with a broad, angular border of tarnished gold.",
-			"Pale, ringed folds of a grub-like body show at the lower left, and the background is a murky green."
+			"Pale, ringed folds of a grub-like body show below the hood at the left, and the background is a murky green."
 		]
 	}
 }

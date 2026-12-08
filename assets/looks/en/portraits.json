@@ -21,12 +21,12 @@
 	},
 	"Bat widePortrait": {
 		"text": [
-			"Against a stormy red sky streaked with rain, a hooded bat throws its wings wide and gives a cool sideways glance.",
-			"The face is nearly human, with mauve-gray skin and one fierce red eye, but a pointed metal mask with two long fangs hides the nose and mouth.",
+			"A hooded, masked bat, at the left of a stormy red sky, spreads its long arms wide and gives a cool sideways glance.",
+			"The face is nearly human, with mauve-gray skin and one fierce red eye, above a pointed metal mask with two long fangs.",
 			"A blue hood edged in gold frames it, with a curved gold beak over the brow.",
-			"Large ears, gray and crimson, rise beside the hood, and locks of blue hair stream out in the wind.",
-			"Bare, pale gray arms stretch away to both sides, dark red wing skin hanging below one of them.",
-			"Golden armor on the chest holds a glowing orange-red orb."
+			"Large ears, gray and crimson, rise beside the hood, and locks of blue hair stream out of it in the wind.",
+			"Below, golden armor on the chest holds a glowing orange-red orb.",
+			"The arms are bare and pale gray, and dark red wing skin hangs from the one that reaches up to the right."
 		]
 	},
 	"Beaver": {
@@ -50,10 +50,11 @@
 	},
 	"Fain_Portrait": {
 		"text": [
-			"A huge insect face, hard as a carved mask, stares straight out with bright red eyes.",
-			"The face is one broad, tan, polished shell, shaded with brown and violet, that sweeps up on each side into a tall point like a cat's ear.",
+			"The face of a huge insect, hard as a carved mask, stares straight out with bright red eyes.",
+			"It is one broad, polished tan shell that narrows to a blunt snout at the bottom.",
+			"At the top, each side sweeps up into a tall point like a cat's ear.",
 			"Between the points dips a deep notch, filled with dark red, spotted flesh.",
-			"The eyes are slit like a cat's and slanted inward, so the creature looks permanently angry.",
+			"The eyes have slits for pupils and slant down toward the snout, so the creature looks permanently angry.",
 			"Under the cheeks hang two great black pincers, glossy and curved like sickles, which cross at the tips below the chin.",
 			"A thick, ridged brown body looms in the shadows behind."
 		]
@@ -62,28 +63,31 @@
 		"text": [
 			"A fox with blazing, pupilless blue eyes stares straight ahead, its face so close that it fills the view.",
 			"The fur is as bright as fire, yellow-gold down the middle and deep orange at the cheeks, and on the forehead it lies in tufts shaped like autumn leaves.",
-			"Something has crept into the animal: dark, wrinkled, bark-like flesh sags beneath one eye, and a gray root runs up across the brow above it.",
+			"Around the eye on the right the fox is turning to wood: the flesh sags beneath it, dark and wrinkled like bark, and a gray root runs up across the brow above it.",
 			"The wet, dark teal nose glows blue inside the nostrils.",
-			"Gray, thorny hooks curl out from the jaw and ears, and small teeth show at the edges of the grim, downturned mouth."
+			"Below it the mouth is grim and downturned, with small teeth showing at the edges.",
+			"Gray, thorny hooks curl out from the jaw and ears."
 		]
 	},
 	"Foxes widePortrait": {
 		"text": [
-			"Out of a dark blue forest looms a fox's head, perfectly level, its eyes glowing like blue lamps.",
-			"Orange and gold fur flares around the face like flames, with leaf-shaped tufts over the brows and a pale ruff at the throat.",
+			"Out of a dark blue forest looms a fox's head, facing straight ahead, its eyes glowing like blue lamps.",
+			"Orange and gold fur flares around the face like flames, with leaf-shaped tufts over the brows.",
 			"Black, bark-like flesh has spread under one eye, and a twisted root climbs the forehead above it.",
-			"Blue light shines in the nostrils, and the mouth is set in a grim, downturned line.",
-			"Dark hooks and tendrils curl from the cheeks, and on each shoulder a great ridged gray horn sweeps outward to a point.",
-			"Behind, crooked trunks fade into the blue mist, as if the forest itself had grown this creature."
+			"Blue light shines in the nostrils, and the mouth below is set in a grim, downturned line.",
+			"Dark hooks and tendrils curl from the cheeks.",
+			"Under the chin is a pale ruff, and on each shoulder a great ridged gray horn sweeps outward to a point.",
+			"On both sides, crooked trunks fade into the blue mist."
 		]
 	},
 	"Frog": {
 		"text": [
-			"Serene and enormously pleased with itself, a great green frog looks off to the right against a plain cream background.",
-			"Its skin is bright lime on the cheeks and shoulder, dappled with darker spots.",
+			"A great green frog, seen close and from the side, looks off to the right, serene and enormously pleased with itself.",
+			"Its eye is a glowing orange-red with a dark pupil, set deep in blue-black folds.",
 			"From above the eye a thick horn sweeps straight back, turning from green to yellow to orange, and the red tip of a second horn shows behind it.",
-			"The eye is a glowing orange-red with a dark pupil, set deep in blue-black folds.",
-			"Its long mouth curves in a sly half smile, open just enough to show red inside, and beneath it a vast pale throat hangs in fold upon heavy fold."
+			"Its long mouth curves in a sly half smile, open just enough to show red inside.",
+			"Beneath the mouth a vast pale throat hangs in fold upon heavy fold, down to a bright lime shoulder dappled with darker spots.",
+			"The background is plain cream."
 		]
 	},
 	"Frog widePortrait": {
@@ -118,10 +122,11 @@
 	"Human": {
 		"text": [
 			"Sheltering in a yellow rain hood, a pale young woman looks out sidelong, tired but unafraid.",
-			"The face is close, strong and real, with heavy eyelids, a long nose that is pink as if from the cold, and soft shadows under her dark brown eyes.",
-			"One thick black brow is a little raised, and her small, rosy mouth is closed, as if she has heard this story before.",
+			"Her face is close, with heavy eyelids, soft shadows under her dark brown eyes, and a long nose that is pink as if from the cold.",
+			"One thick black brow is a little raised, and her small, rosy mouth is closed.",
 			"Damp black hair hangs in wavy strands down both sides of her face.",
-			"The hood is worn and creased, patched together with coarse stitches, and behind it curves the dark, red-brown inside of a wooden shell."
+			"The hood around it is worn and creased, patched together with coarse stitches.",
+			"Behind the hood curves the dark, red-brown inside of a great wooden shell."
 		]
 	},
 	"Human widePortrait": {
@@ -136,12 +141,13 @@
 	},
 	"Lizard": {
 		"text": [
-			"Slanting rain falls past a lizard's head in profile, jaws parted, as lean and fierce as a dinosaur's.",
-			"Its long upper snout is wrinkled brown hide, capped at the tip with a smooth yellow plate like the bill of a bird.",
-			"Rows of small, sharp teeth line the open mouth, and the lower jaw is pale and fleshy, with a bulging muscle at the cheek.",
+			"A lizard's head in profile under a wide, dark brown hat, jaws parted, as lean and fierce as a dinosaur's.",
 			"A small, pale eye glares from under a heavy, angry brow.",
-			"A wispy black beard hangs from the chin in a dripping point.",
-			"The neck is long and corded, and the wide brim of a dark brown hat shelters the whole head, against a slate-gray sky."
+			"The long upper snout is wrinkled brown hide, capped at the tip with a smooth yellow plate like the bill of a bird.",
+			"Rows of small, sharp teeth line the open mouth.",
+			"The lower jaw is pale and fleshy, with a bulging muscle at the cheek, and a wispy black beard hangs from the chin in a dripping point.",
+			"The neck is long and corded.",
+			"Slanting rain falls across it all, against a slate-gray sky."
 		]
 	},
 	"Lizard widePortrait": {
@@ -156,12 +162,12 @@
 	},
 	"Newcomers_Portrait": {
 		"text": [
-			"An ancient figure glowers sideways, its long dark hair hanging like a cloak around a wrinkled face with the bill of a platypus.",
+			"An ancient, long-haired figure with a wrinkled, almost human face and the bill of a platypus glowers off to the right.",
 			"The bill is broad, flat and square at the end, blue-gray like slate, and carved all over with curling spirals.",
 			"Above it, loose pinkish skin gathers in deep folds across the forehead and around the one eye in view.",
 			"That eye glows bright turquoise under a ragged black brow.",
-			"Gray-brown streaks run through the hair, and a thick, shaggy gray beard spills from under the bill.",
-			"The background is a plain, misty gray, and the mood is solemn and old beyond counting."
+			"Dark hair streaked with gray-brown hangs around the face like a cloak, and a thick, shaggy gray beard spills from under the bill.",
+			"The background is a plain, misty gray, and the mood is solemn."
 		]
 	},
 	"Portrait Kontai 256x256": {
@@ -169,9 +175,9 @@
 			"A great bald, eyeless head, round as a boulder, grins from a nest of red fur.",
 			"Its skin is tan and leathery, cracked and pebbled like an old elephant's, with bluish shadows.",
 			"Where an eye should be, the flesh is raised in a large coiled spiral, like a fossil snail shell.",
-			"The mouth is enormous, a crooked slit that runs from one side of the head to the other and curls up at the corner.",
+			"Below that is an enormous mouth, a crooked slit that runs from one side of the head to the other and curls up at the corner.",
 			"Inside it, uneven yellow teeth crowd together like gravel, above a thick, blue-gray lower lip.",
-			"The head tilts forward, sly and cheerful, and the effect is as friendly as it is horrible."
+			"The head tilts forward, sly and cheerful."
 		]
 	},
 	"Portrait Malzor Stonespine 256x256": {
@@ -194,10 +200,11 @@
 	},
 	"Portrait Zhera Mossback": {
 		"text": [
-			"Prim and bookish, a bright green frog looks off to the side with a hint of disapproval.",
-			"Small, round glasses with milky lenses, joined by a leather strap, perch low on its snout.",
-			"One lens is cracked, and beside it a large red eye with an upright black pupil and a thick dark lid looks straight past the glass.",
-			"Two tall, pointed horns rise from its brow like the ears of a lynx, edged with ragged scarlet, and one shows a deep blue inner side.",
+			"A prim, bright green frog in small, round glasses looks off to the right with a hint of disapproval.",
+			"The glasses have slipped low on its snout, and a leather strap runs up from them between the eyes.",
+			"Their lenses are milky, and one is cracked.",
+			"Just behind the cracked lens, clear of the glass, is a large red eye with an upright black pupil and a thick dark lid.",
+			"Two tall, pointed horns rise above the eyes like the ears of a lynx, edged with ragged scarlet, and one shows a deep blue inner side.",
 			"The wide mouth is pressed shut, with a brick-red lower lip and throat, above a neat white collar.",
 			"The background is deep green."
 		]
@@ -214,11 +221,11 @@
 	},
 	"Raven_Portrait": {
 		"text": [
-			"Shadow-dark and watchful, a raven with one burning orange eye is seen from the side.",
-			"Its face is partly like armor: smooth, blue-black plates fit around the eye and run down the throat like the ribs of a shell.",
-			"Over the brow, silvery feathers sweep back like engraved flames.",
+			"A raven's head seen from the side, facing right, blue-black and watchful, with one burning orange eye.",
 			"The beak is long and heavy and curves down to a sharp point.",
-			"Strangest of all is the ear, long, pointed and violet-gray, like an elf's, sticking out from a mane of black feathers.",
+			"Over the eye, silvery feathers sweep back like engraved flames.",
+			"Around and below it the face is like armor, with smooth, blue-black plates that run down the throat like the ribs of a shell.",
+			"Strangest of all is the ear behind the eye, long, pointed and violet-gray like an elf's, sticking out from a mane of black feathers.",
 			"The body melts into blackness, and behind it pale gray-blue light falls in streaks, like rain down a window."
 		]
 	}
