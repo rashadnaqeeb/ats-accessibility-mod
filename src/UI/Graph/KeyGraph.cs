@@ -11,6 +11,7 @@ namespace ATSAccessibility.UI.Graph
         public GraphNode From;          // node before the operation (null on first landing)
         public GraphNode To;            // node after (== From when at an edge; null when the graph is empty)
         public string TransitionLabel;  // the crossed edge's spoken line, when it had one
+        public bool Wrapped;            // the move went round from one end to the other
     }
 
     /// <summary>
@@ -345,6 +346,35 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
+        /// <summary>From the end of a list or a table row round to its other end: what a step in
+        /// <paramref name="dir"/> does where there is no further node. A table goes round sideways, from
+        /// its last column to its first, and not from its last row.</summary>
+        public MoveResult Wrap(GraphDir dir)
+        {
+            var result = default(MoveResult);
+            if (!Rerender()) return result;
+            var node = CurrentNode;
+            result.From = result.To = node;
+            bool sideways = dir == GraphDir.Left || dir == GraphDir.Right;
+            if (node?.Vtable == null || (node.Vtable.Column >= 0) != sideways) return result;
+
+            var back = dir == GraphDir.Down ? GraphDir.Up : dir == GraphDir.Up ? GraphDir.Down : dir == GraphDir.Left ? GraphDir.Right : GraphDir.Left;
+            var cur = node;
+            Transition t;
+            while (cur.Transitions.TryGetValue(back, out t) && t != null)
+            {
+                var next = _current.NodeAt(t.Destination);
+                if (next == null || next == cur) break;
+                cur = next;
+                result.TransitionLabel = t.Label;
+            }
+            if (cur == node) return result;
+            SetCurrent(cur);
+            result.To = cur;
+            result.Moved = result.Wrapped = true;
+            return result;
+        }
+
         /// <summary>As far as possible in <paramref name="dir"/> (Home/End within a row or column).</summary>
         public MoveResult MoveToEdge(GraphDir dir)
         {
@@ -406,8 +436,8 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
-        /// <summary>Jump to the next/previous region within the current stop (declaration order), landing
-        /// on the region's first node.</summary>
+        /// <summary>Jump to the next/previous region within the current stop (declaration order, going
+        /// round at the ends), landing on the region's first node.</summary>
         public MoveResult MoveRegion(int dir)
         {
             var result = default(MoveResult);
@@ -424,8 +454,9 @@ namespace ATSAccessibility.UI.Graph
                     regions.Add(n.RegionKey);
 
             int idx = regions.IndexOf(node.RegionKey);
-            int ni = idx + dir;
-            if (idx < 0 || ni < 0 || ni >= regions.Count) return result;
+            if (idx < 0 || regions.Count < 2) return result;
+            int ni = (idx + dir + regions.Count) % regions.Count;
+            result.Wrapped = ni != idx + dir;
 
             foreach (var n in _current.Order)
                 if (Equals(n.StopKey, node.StopKey) && Equals(n.RegionKey, regions[ni]))

@@ -510,6 +510,7 @@ namespace ATSAccessibility.UI {
 
 			// Edge-wired movement first (rows/grids/flattened tree rows all ride edges).
 			var move = _graph.Move(ToDir(dir));
+			if (!move.Moved) move = _graph.Wrap(ToDir(dir));
 			if (move.Moved) { AnnounceMove(move); return true; }
 
 			// At an edge. Left/Right get tree semantics: expand/collapse a group, descend into an
@@ -650,7 +651,8 @@ namespace ATSAccessibility.UI {
 		private void AnnounceMove(MoveResult result) {
 			var node = result.To;
 			if (node == null) return;
-			Controls.FocusShow.Moved(FocusedControl);
+			if (result.Wrapped) Controls.FocusShow.Wrapped();
+			else Controls.FocusShow.Moved(FocusedControl);
 			Speak(ComposeMove(result.From, node, entry: false, transitionLabel: result.TransitionLabel), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;

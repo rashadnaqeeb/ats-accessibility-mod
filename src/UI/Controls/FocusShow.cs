@@ -28,6 +28,16 @@ namespace ATSAccessibility.UI.Controls {
 			}
 		}
 
+		/// <summary>The click in place of the hover sound: the move went round from one end of a list to
+		/// the other.</summary>
+		public static void Wrapped() {
+			try {
+				Eremite.MB.SoundsManager?.PlayButtonSound();
+			} catch (Exception e) {
+				Graph.GraphErrors.Report("wrap sound threw: " + e.Message);
+			}
+		}
+
 		/// <summary>The game object focus is on now, or null for none. Called every frame.</summary>
 		public static void On(Component control) {
 			if (ReferenceEquals(control, _shown)) return;

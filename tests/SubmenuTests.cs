@@ -55,7 +55,10 @@ namespace ATSAccessibility.Tests
         [Fact]
         public void TheTopLevelIsItsOwnLinesAndGoesRound()
         {
-            Assert.Equal("food fuel empty late total", Walk(() => _graph.StepOnLevel(1), 5));
+            Assert.Equal("food fuel empty late", Walk(() => _graph.StepOnLevel(1), 4));
+            var round = _graph.StepOnLevel(1);
+            Assert.True(round.Wrapped);
+            Assert.Equal("total", At);
             Assert.Equal("late empty fuel", Walk(() => _graph.StepOnLevel(-1), 3));
         }
 

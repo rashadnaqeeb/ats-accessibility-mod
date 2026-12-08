@@ -146,6 +146,7 @@ namespace ATSAccessibility.UI.Graph
                 Land(to);
                 result.To = CurrentNode;
                 result.Moved = true;
+                result.Wrapped = dir > 0 ? k < from : k > from;
                 return result;
             }
             return result;

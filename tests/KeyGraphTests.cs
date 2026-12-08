@@ -403,10 +403,11 @@ namespace ATSAccessibility.Tests
             Assert.Equal(Id("i1"), r.To.Id);
             r = g.MoveRegion(+1);
             Assert.Equal(Id("z1"), r.To.Id);
-            r = g.MoveRegion(+1); // at the last region
-            Assert.False(r.Moved);
+            r = g.MoveRegion(+1); // from the last region round to the first
+            Assert.True(r.Wrapped);
+            Assert.Equal(Id("f1"), r.To.Id);
             r = g.MoveRegion(-1);
-            Assert.Equal(Id("i1"), r.To.Id);
+            Assert.Equal(Id("z1"), r.To.Id);
         }
 
         [Fact]

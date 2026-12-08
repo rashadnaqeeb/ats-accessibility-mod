@@ -51,7 +51,7 @@ Set the game up in Sommelier again after each update of the mod.
 These work the same in every menu, window and panel.
 
 - Tab and Shift+Tab: next and previous part of the screen.
-- Up and Down: move through a list.
+- Up and Down: move through a list. Past the end you go round to the other end, with a click.
 - Right and Left: open and close a group, or move along the columns of a table.
 - Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can. On a priority for building or gathering, Shift changes every one of that kind instead.
 - Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down. In a window with only one thing to press, Enter works from any line. With nothing to press, it closes the window.
@@ -404,7 +404,7 @@ For players who prefer nested menus to groups that open and close. It is off unt
 
 - Right, or Enter on a line that does nothing else: go into the submenu.
 - Left: go back to the line you came in by. On a line where Left changes a number, move to another line first.
-- Up and Down: move on your level, from one submenu straight into the next, and round from the last line to the first.
+- Up and Down: move on your level, from one submenu straight into the next. You go round after the last line of them all.
 - Ctrl+Up and Ctrl+Down: the first line of the previous and next submenu.
 - Home and End: the first and last line of the submenu you are in.
 - Typing finds a line at any level.
