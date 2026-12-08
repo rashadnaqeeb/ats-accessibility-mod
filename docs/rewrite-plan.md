@@ -356,4 +356,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Owner: role words and positions on by default. The walkthrough (tutorial.md) is the owner's original again, with only keys and menu names changed.
 - The watchdog task is deleted (owner, 2026-12-08): no workers are running.
 - Tooltip audit, 2026-12-08: every game tooltip, card and encyclopedia preview compared with the details pages; 28 of 29 gaps closed. Left out: the general help texts on the Threats, Requirements and Rewards boxes of a glade event panel.
-- Hint text (owner, 2026-12-08): the game's question-mark texts on a box are the section's hint (`SectionHints`), spoken last on entering, with a switch under Announcements. The tooltip of a single control stays on Space.
+- Hint text (owner, 2026-12-08): the game's question-mark texts on a box are the section's hint (`SectionHints`), spoken last on entering, with a switch under Announcements. A one-paragraph tooltip of a control is its description (the Description setting), spoken everywhere; Space is for longer details.
