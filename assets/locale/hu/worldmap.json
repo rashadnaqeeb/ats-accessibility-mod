@@ -61,8 +61,6 @@
   "worldmap.embark.over_budget": {
     "other": "{count} ponttal túllépve a keret"
   },
-  "worldmap.cycleend.ending": "A ciklus véget ér",
-  "worldmap.cycleend.ending.text": "Az üszögvihar végigsöpör a világon",
   "worldmap.cycleend.new": "Új ciklus. {cycle}",
   "worldmap.cycleend.exp": "Tapasztalat: {exp} per {target}",
   "worldmap.resupply.owed": "Hátralévő jutalmak: {count}",

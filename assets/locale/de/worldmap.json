@@ -66,8 +66,6 @@
     "one": "{count} Punkt zu viel",
     "other": "{count} Punkte zu viel"
   },
-  "worldmap.cycleend.ending": "Zyklus endet",
-  "worldmap.cycleend.ending.text": "Der Peststurm zieht über die Welt",
   "worldmap.cycleend.new": "Neuer Zyklus. {cycle}",
   "worldmap.cycleend.exp": "Erfahrung: {exp} von {target}",
   "worldmap.resupply.owed": "Verbleibende Belohnungen: {count}",

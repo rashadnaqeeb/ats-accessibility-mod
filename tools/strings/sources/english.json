@@ -1238,7 +1238,6 @@
   "796efc9a6ddb7dd4": "Ready to deliver",
   "799c269135742a36": "Controls",
   "79f8c39229601e65": "{name}, {grade}",
-  "79f93dfff4e19198": "The Blightstorm passes over the world",
   "7a1ec9fe6c3b483f": "Workers",
   "7a7418f0412f850d": "Planting",
   "7aa8bf4d3bccf954": {
@@ -2420,7 +2419,6 @@
     "one": "{count} Small Abandoned Cache",
     "other": "{count} Small Abandoned Caches"
   },
-  "ef9c02194f4574c4": "Cycle ending",
   "efcf5b41dfe2c40d": {
     "one": "Hearth range: {range} tile",
     "other": "Hearth range: {range} tiles"

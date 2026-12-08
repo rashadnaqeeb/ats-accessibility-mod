@@ -61,8 +61,6 @@
   "worldmap.embark.over_budget": {
     "other": "เกินงบ {count} แต้ม"
   },
-  "worldmap.cycleend.ending": "วัฏจักรกำลังจบ",
-  "worldmap.cycleend.ending.text": "ไบลต์สตอร์มพัดผ่านโลก",
   "worldmap.cycleend.new": "วัฏจักรใหม่, {cycle}",
   "worldmap.cycleend.exp": "ประสบการณ์: {exp} จาก {target}",
   "worldmap.resupply.owed": "รางวัลที่เหลือ: {count}",

@@ -71,8 +71,6 @@
     "few": "Rozpočet překročen o {count} body",
     "other": "Rozpočet překročen o {count} bodů"
   },
-  "worldmap.cycleend.ending": "Cyklus končí",
-  "worldmap.cycleend.ending.text": "Světem se žene morbouře",
   "worldmap.cycleend.new": "Nový cyklus. {cycle}",
   "worldmap.cycleend.exp": "Zkušenosti: {exp} z {target}",
   "worldmap.resupply.owed": "Zbývající odměny: {count}",

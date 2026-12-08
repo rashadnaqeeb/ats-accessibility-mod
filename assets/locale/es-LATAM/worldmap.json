@@ -66,8 +66,6 @@
     "one": "Te excedes por {count} punto",
     "other": "Te excedes por {count} puntos"
   },
-  "worldmap.cycleend.ending": "Fin del ciclo",
-  "worldmap.cycleend.ending.text": "La Tempestad azota el mundo",
   "worldmap.cycleend.new": "Nuevo ciclo. {cycle}",
   "worldmap.cycleend.exp": "Experiencia: {exp} de {target}",
   "worldmap.resupply.owed": "Recompensas restantes: {count}",

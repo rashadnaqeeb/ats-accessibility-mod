@@ -61,8 +61,6 @@
   "worldmap.embark.over_budget": {
     "other": "超支 {count} 点"
   },
-  "worldmap.cycleend.ending": "循环结束中",
-  "worldmap.cycleend.ending.text": "疫腐风暴席卷世界",
   "worldmap.cycleend.new": "新循环。{cycle}",
   "worldmap.cycleend.exp": "经验值：{exp}，升级需 {target}",
   "worldmap.resupply.owed": "剩余奖励：{count}",

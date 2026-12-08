@@ -71,8 +71,6 @@
     "few": "Przekroczono budżet o {count} punkty",
     "many": "Przekroczono budżet o {count} punktów"
   },
-  "worldmap.cycleend.ending": "Koniec Cyklu",
-  "worldmap.cycleend.ending.text": "Nawałnica przechodzi nad światem",
   "worldmap.cycleend.new": "Nowy Cykl. {cycle}",
   "worldmap.cycleend.exp": "Doświadczenie: {exp} z {target}",
   "worldmap.resupply.owed": "Pozostałe nagrody: {count}",

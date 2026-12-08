@@ -66,8 +66,6 @@
     "one": "Budget dépassé de {count} point",
     "other": "Budget dépassé de {count} points"
   },
-  "worldmap.cycleend.ending": "Fin du cycle",
-  "worldmap.cycleend.ending.text": "La Calamité s'abat sur le monde",
   "worldmap.cycleend.new": "Nouveau cycle. {cycle}",
   "worldmap.cycleend.exp": "Expérience : {exp} sur {target}",
   "worldmap.resupply.owed": "Récompenses restantes : {count}",

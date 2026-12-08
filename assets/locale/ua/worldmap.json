@@ -71,8 +71,6 @@
     "few": "Бракує {count} балів",
     "many": "Бракує {count} балів"
   },
-  "worldmap.cycleend.ending": "Кінець циклу",
-  "worldmap.cycleend.ending.text": "Світом проноситься Гнила буря",
   "worldmap.cycleend.new": "Новий цикл. {cycle}",
   "worldmap.cycleend.exp": "Досвід: {exp} з {target}",
   "worldmap.resupply.owed": "Залишилось нагород: {count}",

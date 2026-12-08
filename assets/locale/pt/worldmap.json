@@ -66,8 +66,6 @@
     "one": "{count} ponto acima do limite",
     "other": "{count} pontos acima do limite"
   },
-  "worldmap.cycleend.ending": "Fim do Ciclo",
-  "worldmap.cycleend.ending.text": "A Tempespraga passa pelo mundo",
   "worldmap.cycleend.new": "Novo Ciclo. {cycle}",
   "worldmap.cycleend.exp": "Experiência: {exp} de {target}",
   "worldmap.resupply.owed": "Recompensas restantes: {count}",

@@ -66,8 +66,6 @@
     "one": "{count} punto di troppo",
     "other": "{count} punti di troppo"
   },
-  "worldmap.cycleend.ending": "Fine del ciclo",
-  "worldmap.cycleend.ending.text": "La Piagatempesta attraversa il mondo",
   "worldmap.cycleend.new": "Nuovo ciclo. {cycle}",
   "worldmap.cycleend.exp": "Esperienza: {exp} su {target}",
   "worldmap.resupply.owed": "Ricompense rimanenti: {count}",

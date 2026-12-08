@@ -61,8 +61,6 @@
   "worldmap.embark.over_budget": {
     "other": "{count}ポイント超過"
   },
-  "worldmap.cycleend.ending": "周期の終わり",
-  "worldmap.cycleend.ending.text": "ブライトストームが世界を通り過ぎていきます",
   "worldmap.cycleend.new": "新たな周期。{cycle}",
   "worldmap.cycleend.exp": "経験値：{exp}、次のレベルは {target}",
   "worldmap.resupply.owed": "残りの報酬：{count}個",

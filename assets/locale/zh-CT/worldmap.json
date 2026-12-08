@@ -61,8 +61,6 @@
   "worldmap.embark.over_budget": {
     "other": "超出預算{count}點"
   },
-  "worldmap.cycleend.ending": "循環結束中",
-  "worldmap.cycleend.ending.text": "滅世風暴席捲世界",
   "worldmap.cycleend.new": "新循環。{cycle}",
   "worldmap.cycleend.exp": "經驗值：{exp}，目標 {target}",
   "worldmap.resupply.owed": "剩餘獎勵：{count}",

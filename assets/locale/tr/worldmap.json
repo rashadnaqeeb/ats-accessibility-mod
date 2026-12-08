@@ -61,8 +61,6 @@
   "worldmap.embark.over_budget": {
     "other": "Bütçe {count} puan aşıldı"
   },
-  "worldmap.cycleend.ending": "Döngü bitiyor",
-  "worldmap.cycleend.ending.text": "Çürüme Fırtınası dünyanın üzerinden geçiyor",
   "worldmap.cycleend.new": "Yeni döngü. {cycle}",
   "worldmap.cycleend.exp": "Tecrübe: {target} üzerinden {exp}",
   "worldmap.resupply.owed": "Kalan ödül: {count}",

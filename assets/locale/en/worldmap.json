@@ -94,9 +94,8 @@
 		"other": "Over budget by {count} points"
 	},
 
-	"_worldmap.cycleend.ending": "The name of the stretch after the player ends a cycle, while the storm passes and the game makes a new world.",
-	"worldmap.cycleend.ending": "Cycle ending",
-	"worldmap.cycleend.ending.text": "The Blightstorm passes over the world",
+	"_worldmap.cycleend.animation": "What the twelve-second animation at the end of a cycle shows, spoken as it starts.",
+	"worldmap.cycleend.animation": "An orange beam rises from the Smoldering City, on the side of a volcano. Lightning flashes over the map, then everything goes dark. Blue storm clouds cover the whole map and circle the city, and a dome of orange fire keeps them out. Wings of fire spread from the city, and the picture goes black.",
 	"_worldmap.cycleend.new": "Spoken when the new cycle is ready. {cycle} is the cycle line: \"Year 1, 6 years left in cycle\".",
 	"worldmap.cycleend.new": "New cycle. {cycle}",
 	"_worldmap.cycleend.exp": "Experience towards the next citadel level, in the cycle summary.",

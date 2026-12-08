@@ -72,8 +72,6 @@
     "few": "Перерасход: {count} очка",
     "many": "Перерасход: {count} очков"
   },
-  "worldmap.cycleend.ending": "Конец цикла",
-  "worldmap.cycleend.ending.text": "Гнилая буря проносится по миру",
   "worldmap.cycleend.new": "Новый цикл. {cycle}",
   "worldmap.cycleend.exp": "Опыт: {exp} из {target}",
   "worldmap.resupply.owed": "Осталось наград: {count}",
