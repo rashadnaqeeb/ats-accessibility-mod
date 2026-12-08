@@ -95,16 +95,17 @@ namespace ATSAccessibility
 
         private static readonly Regex SentenceEnd = new Regex(@"\. (?![\p{Ll}\d])|\u3002", RegexOptions.Compiled);
 
-        /// <summary>A cleaned text without its first sentence, its last full stop and brackets around
-        /// all that is left: what an effect does, where the game's description starts with a
-        /// sentence of flavour. The whole text when it is one sentence.</summary>
-        public static string AfterFirstSentence(string text)
+        /// <summary>A cleaned text with its first sentence moved to the end, without the last full
+        /// stop: for a description that starts with flavour, so that what the thing does comes first.
+        /// Brackets around all the rest are dropped.</summary>
+        public static string FirstSentenceLast(string text)
         {
-            if (string.IsNullOrEmpty(text)) return null;
-            var end = SentenceEnd.Match(text);
+            string first = FirstSentence(text);
+            var end = SentenceEnd.Match(text ?? "");
             string rest = end.Success ? text.Substring(end.Index + end.Length).TrimEnd('.', '\u3002', ' ') : "";
-            if (rest.Length == 0) return text.TrimEnd('.', '\u3002', ' ');
-            return rest[0] == '(' && rest.IndexOf(')') == rest.Length - 1 ? rest.Substring(1, rest.Length - 2) : rest;
+            if (rest.Length == 0) return first;
+            if (rest[0] == '(' && rest.IndexOf(')') == rest.Length - 1) rest = rest.Substring(1, rest.Length - 2);
+            return rest + end.Value + first;
         }
 
         /// <summary>A multi-line game string as its paragraphs, markup intact, blank lines
