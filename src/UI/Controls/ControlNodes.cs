@@ -41,7 +41,8 @@ namespace ATSAccessibility.UI.Controls {
 
 		private static int _refusedFrame = -1;
 
-		/// <summary>Say that the control could not be used. Also keeps the node's state line quiet
+		/// <summary>Say that the control could not be used (see <see cref="Step"/> for Left and
+		/// Right). Also keeps the node's state line quiet
 		/// for this press, so the refusal is what the player hears.</summary>
 		public static void Refuse() {
 			_refusedFrame = Time.frameCount;
@@ -51,7 +52,24 @@ namespace ATSAccessibility.UI.Controls {
 			} catch (Exception e) {
 				Main.Log?.Error("[controls] refusal reason threw: " + e.Message);
 			}
-			Tts.Speak(string.IsNullOrWhiteSpace(why) ? Loc.T("common.press.unavailable") : why, interrupt: true);
+			if (string.IsNullOrWhiteSpace(why)) {
+				if (_stepping) return;
+				why = Loc.T("common.press.unavailable");
+			}
+			Tts.Speak(why, interrupt: true);
+		}
+
+		private static bool _stepping;
+
+		/// <summary>Run a Left or Right on a value. One that is refused without a reason stays
+		/// silent: the value is at its end, and "Unavailable" would sound like the control is.</summary>
+		internal static void Step(Action adjust) {
+			_stepping = true;
+			try {
+				adjust();
+			} finally {
+				_stepping = false;
+			}
 		}
 
 		// The reason the node being pressed gives for a refusal (see WithRefusal), for the length of

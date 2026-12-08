@@ -705,7 +705,7 @@ namespace ATSAccessibility.UI {
 		private bool VtableAdjust(int sign, bool large) {
 			var node = _graph.CurrentNode;
 			if (node?.Vtable.OnAdjust == null) return false;
-			_graph.TryAdjust(sign, large);
+			Controls.ControlNodes.Step(() => _graph.TryAdjust(sign, large));
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
 			if (st != null) {

@@ -317,7 +317,7 @@ Check every time:
 
 - A popup the game opens by itself is announced without cutting off speech.
 - Escape closes it, and focus returns where it was.
-- A disabled control says "disabled", and refuses with "Unavailable".
+- A disabled control says "disabled", and refuses with "Unavailable". Left and Right on a value that is at its end stay silent.
 - Nothing is read twice.
 
 ## Changing the shared code
