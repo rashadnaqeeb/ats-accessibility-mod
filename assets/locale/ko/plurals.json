@@ -1384,5 +1384,245 @@
   },
   "plurals.relic.Wildfire": {
     "other": "들불 {count}곳"
+  },
+  "plurals.building.Mine": {
+    "other": "광산 {count}곳"
+  },
+  "plurals.building.Plantation": {
+    "other": "대농원 {count}곳"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "소농장 {count}곳"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "약초 농원 {count}곳"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "간헐천 펌프 {count}대"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "소형 저장소 {count}곳"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "부츠 {count}개"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "외투 {count}개"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "나무통 {count}개"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "도자기 {count}개"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "물 부대 {count}개"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "수지 {count}개"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "가죽 {count}개"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "조류 {count}개"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "식물 섬유 {count}개"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "비늘 {count}개"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "갈대 {count}개"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "약초 {count}개"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "밀가루 {count}개"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "곡물 {count}개"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "정화의 불 {count}개"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "들불의 정수 {count}개"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "석탄 {count}개"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "바다 골수 {count}개"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "폭풍기 물 {count}개"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "청명기 물 {count}개"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "소우기 물 {count}개"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "기름 {count}개"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "진흙 {count}개"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "돌 {count}개"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "천 {count}개"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "벽돌 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "건축 자재 꾸러미 {count}개"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "파이프 {count}개"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "판자 {count}개"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "비료 {count}개"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "밑밥 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "작물 꾸러미 {count}개"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "도구 {count}개"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "부품 {count}개"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "목재 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "호화품 꾸러미 {count}개"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "구리 주괴 {count}개"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "구리 광석 {count}개"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "소금 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "공급품 꾸러미 {count}개"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "버섯 {count}개"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "불꽃이슬 {count}개"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "연료봉 {count}개"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "교역 물품 꾸러미 {count}개"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "농축된 연료 {count}개"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "두루마리 {count}개"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "두루마리 {count}개"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "뿌리채소 {count}개"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "채소 {count}개"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "물고기 {count}개"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "고기 {count}개"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "알 {count}개"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "벌레 {count}개"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "나무딸기 {count}개"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "육포 {count}개"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "죽 {count}개"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "꼬치 {count}개"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "비스킷 {count}개"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "반죽 {count}개"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "파이 {count}개"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "절임 식품 {count}개"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "호박석 {count}개"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "이슬 결정 {count}개"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "염료 {count}개"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "에일 {count}개"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "고대 석판 {count}개"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "식량 비축량 {count}개"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "기계 {count}개"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "가공품 {count}개"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "차 {count}개"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "훈련 장비 {count}개"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "포도주 {count}개"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "향 {count}개"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "번개저주 조각 {count}개"
   }
 }

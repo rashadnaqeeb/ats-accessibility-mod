@@ -20,7 +20,7 @@
   "mod.rebind.taken": "{key} şu komutta kullanılıyor: {other}. Yine de atamak için tekrar bas veya başka bir tuşa bas",
   "mod.rebind.last": "{key} şu komutun tek tuşu: {other}. Başka bir tuşa bas",
   "mod.rebind.needed": "{action}: en az bir tuş gerekli",
-  "mod.rebind.types": "{key} menülerde arama yapar. Başka bir tuşa bas",
+  "mod.rebind.types": "{key} menülerde arama için kullanılıyor. Başka bir tuşa bas",
   "mod.help.title": "Tuşlar",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first} ile {last} arası",

@@ -44,6 +44,7 @@
   "scanner.bind.distance": "Tarayıcı: sonucun uzaklığı ve yönü",
   "scanner.bind.return": "Tarayıcı: imleci atlamadan önceki yerine döndür",
   "scanner.bind.search": "Tarayıcı: ada göre ara",
+  "scanner.bind.info": "Tarayıcı: sonuç hakkında kısa bilgi",
   "scanner.bind.details": "Tarayıcı: sonucun ayrıntıları",
   "scanner.settlement.construction": "İnşaat Alanları",
   "scanner.settlement.attention": "İlgi Bekleyenler",

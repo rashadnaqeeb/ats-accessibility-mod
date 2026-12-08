@@ -32,7 +32,7 @@
   "meta.history.won": "victoria",
   "meta.history.lost": "derrota",
   "meta.history.level": "Ciudadela nivel {level}, mejoras {upgrades}",
-  "meta.history.more": "Hay más, no se muestra",
+  "meta.history.more": "Hay más entradas que no se muestran",
   "meta.profiles.new": "Nuevo perfil",
   "meta.profiles.created": "Perfil creado: {name}",
   "meta.profiles.losses": "derrotas {count}",

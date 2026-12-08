@@ -18,7 +18,7 @@
   "mod.keys.reset": "Alapértelmezett visszaállítása",
   "mod.rebind.prompt": "{action}. Nyomd meg az új billentyűt. Elvetés: {escape}",
   "mod.rebind.cancelled": "Elvetve",
-  "mod.rebind.taken": "{key} már foglalt: {other}. Nyomd meg újra, ha mégis ezt szeretnéd, vagy nyomj másikat",
+  "mod.rebind.taken": "{key} már foglalt: {other}. Nyomd meg újra, ha ehhez a művelethez akarod rendelni, vagy nyomj másikat",
   "mod.rebind.last": "{key} ennek az egyetlen billentyűje: {other}. Nyomj másikat",
   "mod.rebind.needed": "Billentyű nélkül nem maradhat: {action}",
   "mod.rebind.types": "{key} a menükben keresésre szolgál. Nyomj másikat",

@@ -17,7 +17,7 @@
   "mod.keys.reset": "恢复默认",
   "mod.rebind.prompt": "{action}。请按新按键，或按 {escape} 取消",
   "mod.rebind.cancelled": "已取消",
-  "mod.rebind.taken": "{key} 已用于 {other}。再按一次即可占用，或按其他键",
+  "mod.rebind.taken": "{key} 已用于 {other}。再按一次即可改用于此，或按其他键",
   "mod.rebind.last": "{key} 是 {other} 唯一的按键。请按其他键",
   "mod.rebind.needed": "{action} 必须有一个按键",
   "mod.rebind.types": "{key} 用于菜单内搜索。请按其他键",

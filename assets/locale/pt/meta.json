@@ -31,7 +31,7 @@
   "meta.history.won": "vitória",
   "meta.history.lost": "derrota",
   "meta.history.level": "Nível da Cidadela {level}, melhorias {upgrades}",
-  "meta.history.more": "Há mais itens, não exibidos",
+  "meta.history.more": "Outros itens não exibidos",
   "meta.profiles.new": "Novo perfil",
   "meta.profiles.created": "Perfil criado: {name}",
   "meta.profiles.losses": "derrotas {count}",

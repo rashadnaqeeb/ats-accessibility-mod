@@ -70,7 +70,7 @@
   "events.relic.warning": "{relic}, {time} 후: {effects}",
   "events.relic.warning.bare": "{relic}, {time} 후 악화",
   "events.relic.threat": "{relic}: {effects}",
-  "events.relic.threat.bare": "{relic} 악화",
+  "events.relic.threat.bare": "{relic} 악화됨",
   "events.chase.started": "보물 사슴이 빈터에 숨어 있습니다",
   "events.chase.ended": "보물 사슴 수색이 끝났습니다",
   "events.marker.soil": "비옥토 위치 파악됨",

@@ -46,6 +46,7 @@
   "maptools.place.something": "valami",
   "maptools.place.refused": "Nem rakható le: {reason}",
   "maptools.place.maxReached": "Nem építhető több: {name}",
+  "maptools.place.short": "Nincs elég: {goods}",
   "maptools.place.placed": "{name} lerakva",
   "maptools.place.placedMany": "{count} {name} lerakva",
   "maptools.place.none": "Semmi sincs lerakva",

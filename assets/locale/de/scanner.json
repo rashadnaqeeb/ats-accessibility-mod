@@ -44,6 +44,7 @@
   "scanner.bind.distance": "Scanner: Entfernung und Richtung zum Eintrag",
   "scanner.bind.return": "Scanner: Cursor zurück zur Stelle vor dem Sprung",
   "scanner.bind.search": "Scanner: nach Namen suchen",
+  "scanner.bind.info": "Scanner: Kurzinfo zum Eintrag",
   "scanner.bind.details": "Scanner: Details zum Eintrag",
   "scanner.settlement.construction": "Baustellen",
   "scanner.settlement.attention": "Braucht Aufmerksamkeit",

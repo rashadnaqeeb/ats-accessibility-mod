@@ -9,6 +9,11 @@
     "few": "{count} клетки плодородной почвы",
     "many": "{count} клеток плодородной почвы"
   },
+  "plurals.deposit.Marsh Infinite Node Grain": {
+    "one": "{count} Древняя первопшеница",
+    "few": "{count} Древние первопшеницы",
+    "many": "{count} Древних первопшениц"
+  },
   "plurals.deposit.Marsh Infinite Node Meat": {
     "one": "{count} Мёртвый левиафан",
     "few": "{count} Мёртвых левиафана",
@@ -104,6 +109,16 @@
     "few": "{count} Гнезда желтояза (малых)",
     "many": "{count} Гнёзд желтояза (малых)"
   },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "one": "{count} скопление грибов-зелёнок (большое)",
+    "few": "{count} скопления грибов-зелёнок (больших)",
+    "many": "{count} скоплений грибов-зелёнок (больших)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "one": "{count} скопление грибов-зелёнок (малое)",
+    "few": "{count} скопления грибов-зелёнок (малых)",
+    "many": "{count} скоплений грибов-зелёнок (малых)"
+  },
   "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
     "one": "{count} Змеиное гнездо (большое)",
     "few": "{count} Змеиных гнезда (больших)",
@@ -143,6 +158,16 @@
     "one": "{count} Куст росаники (малый)",
     "few": "{count} Куста росаники (малых)",
     "many": "{count} Кустов росаники (малых)"
+  },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "one": "{count} скопление хитина водомерки (большое)",
+    "few": "{count} скопления хитина водомерки (больших)",
+    "many": "{count} скоплений хитина водомерки (больших)"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "one": "{count} скопление хитина водомерки (малое)",
+    "few": "{count} скопления хитина водомерки (малых)",
+    "many": "{count} скоплений хитина водомерки (малых)"
   },
   "plurals.deposit.Universal Node Mushroom Deposit - Big": {
     "one": "{count} Кровавый зубогриб (большой)",
@@ -339,15 +364,35 @@
     "few": "{count} Изгороди",
     "many": "{count} Изгородей"
   },
+  "plurals.building.Barrels": {
+    "one": "{count} Бочка",
+    "few": "{count} Бочки",
+    "many": "{count} Бочек"
+  },
   "plurals.building.Lamp": {
     "one": "{count} Лампа",
     "few": "{count} Лампы",
     "many": "{count} Ламп"
   },
+  "plurals.building.Crates": {
+    "one": "{count} Ящик",
+    "few": "{count} Ящика",
+    "many": "{count} Ящиков"
+  },
   "plurals.building.Road Sign": {
     "one": "{count} Дорожный указатель",
     "few": "{count} Дорожных указателя",
     "many": "{count} Дорожных указателей"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "one": "{count} Ливнепанковая бочка",
+    "few": "{count} Ливнепанковые бочки",
+    "many": "{count} Ливнепанковых бочек"
+  },
+  "plurals.building.Water Barrels": {
+    "one": "{count} Бочка с водой",
+    "few": "{count} Бочки с водой",
+    "many": "{count} Бочек с водой"
   },
   "plurals.building.CornerFence": {
     "one": "{count} Угловая изгородь",
@@ -449,6 +494,11 @@
     "few": "{count} Плавильни",
     "many": "{count} Плавилен"
   },
+  "plurals.building.Smithy": {
+    "one": "{count} Кузня",
+    "few": "{count} Кузни",
+    "many": "{count} зданий «Кузня»"
+  },
   "plurals.building.Stamping Mill": {
     "one": "{count} Штамповочная",
     "few": "{count} Штамповочные",
@@ -495,9 +545,9 @@
     "many": "{count} Лагерей жнецов"
   },
   "plurals.building.Stonecutter's Camp": {
-    "one": "{count} Лагерь каменотесов",
-    "few": "{count} Лагеря каменотесов",
-    "many": "{count} Лагерей каменотесов"
+    "one": "{count} Лагерь каменотёсов",
+    "few": "{count} Лагеря каменотёсов",
+    "many": "{count} Лагерей каменотёсов"
   },
   "plurals.building.Blight Post": {
     "one": "{count} Гнилоборческий пост",
@@ -744,6 +794,11 @@
     "few": "{count} Логова нетопырей",
     "many": "{count} Логов нетопырей"
   },
+  "plurals.building.Biome Perk Crafter": {
+    "one": "{count} Кузня краевых камней",
+    "few": "{count} Кузни краевых камней",
+    "many": "{count} зданий «Кузня краевых камней»"
+  },
   "plurals.relic.Blight Bomb": {
     "one": "{count} Гнилобомба",
     "few": "{count} Гнилобомбы",
@@ -944,6 +999,21 @@
     "few": "{count} Матки пиявок (малые)",
     "many": "{count} Маток пиявок (малых)"
   },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "one": "{count} скопление грибов-зелёнок (большое)",
+    "few": "{count} скопления грибов-зелёнок (больших)",
+    "many": "{count} скоплений грибов-зелёнок (больших)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "one": "{count} скопление грибов-зелёнок (малое)",
+    "few": "{count} скопления грибов-зелёнок (малых)",
+    "many": "{count} скоплений грибов-зелёнок (малых)"
+  },
+  "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
+    "one": "{count} Древняя первопшеница",
+    "few": "{count} Древние первопшеницы",
+    "many": "{count} Древних первопшениц"
+  },
   "plurals.relic.DebugNode_Marshlands_InfiniteMeat": {
     "one": "{count} Мёртвый левиафан",
     "few": "{count} Мёртвых левиафана",
@@ -963,6 +1033,16 @@
     "one": "{count} Пласт мохоброкколи (малый)",
     "few": "{count} Пласта мохоброкколи (малых)",
     "many": "{count} Пластов мохоброкколи (малых)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "one": "{count} скопление грибов-зелёнок (большое)",
+    "few": "{count} скопления грибов-зелёнок (больших)",
+    "many": "{count} скоплений грибов-зелёнок (больших)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "one": "{count} скопление грибов-зелёнок (малое)",
+    "few": "{count} скопления грибов-зелёнок (малых)",
+    "many": "{count} скоплений грибов-зелёнок (малых)"
   },
   "plurals.relic.DebugNode_ReedBig": {
     "one": "{count} Тростниковое поле (большое)",
@@ -1934,6 +2014,16 @@
     "few": "{count} Плавильни",
     "many": "{count} Плавилен"
   },
+  "plurals.relic.Ruined Smithy (no reward)": {
+    "one": "{count} Кузня",
+    "few": "{count} Кузни",
+    "many": "{count} зданий «Кузня»"
+  },
+  "plurals.relic.Ruined Smithy": {
+    "one": "{count} Кузня",
+    "few": "{count} Кузни",
+    "many": "{count} зданий «Кузня»"
+  },
   "plurals.relic.Ruined Smokehouse (no reward)": {
     "one": "{count} Коптильня",
     "few": "{count} Коптильни",
@@ -1955,14 +2045,14 @@
     "many": "{count} Штамповочных"
   },
   "plurals.relic.Ruined Stonecutter Camp (no reward)": {
-    "one": "{count} Лагерь каменотесов",
-    "few": "{count} Лагеря каменотесов",
-    "many": "{count} Лагерей каменотесов"
+    "one": "{count} Лагерь каменотёсов",
+    "few": "{count} Лагеря каменотёсов",
+    "many": "{count} Лагерей каменотёсов"
   },
   "plurals.relic.Ruined Stonecutter Camp": {
-    "one": "{count} Лагерь каменотесов",
-    "few": "{count} Лагеря каменотесов",
-    "many": "{count} Лагерей каменотесов"
+    "one": "{count} Лагерь каменотёсов",
+    "few": "{count} Лагеря каменотёсов",
+    "many": "{count} Лагерей каменотёсов"
   },
   "plurals.relic.Ruined Storage (no reward)": {
     "one": "{count} Малый склад",
@@ -2134,6 +2224,11 @@
     "few": "{count} Огромных гнезда буревестника",
     "many": "{count} Огромных гнёзд буревестника"
   },
+  "plurals.relic.Stormforge": {
+    "one": "{count} Малая буревая кузня",
+    "few": "{count} Малые буревые кузни",
+    "many": "{count} событий «Малая буревая кузня»"
+  },
   "plurals.relic.Termite Burrow": {
     "one": "{count} Нора камнезубых термитов",
     "few": "{count} Норы камнезубых термитов",
@@ -2188,5 +2283,405 @@
     "one": "{count} Огневик",
     "few": "{count} Огневика",
     "many": "{count} Огневиков"
+  },
+  "plurals.building.Mine": {
+    "one": "{count} Шахта",
+    "few": "{count} Шахты",
+    "many": "{count} Шахт"
+  },
+  "plurals.building.Plantation": {
+    "one": "{count} Плантация",
+    "few": "{count} Плантации",
+    "many": "{count} Плантаций"
+  },
+  "plurals.building.SmallFarm": {
+    "one": "{count} Маленькая ферма",
+    "few": "{count} Маленькие фермы",
+    "many": "{count} Маленьких ферм"
+  },
+  "plurals.building.Herb Garden": {
+    "one": "{count} Сад трав",
+    "few": "{count} Сада трав",
+    "many": "{count} Садов трав"
+  },
+  "plurals.building.Water Extractor": {
+    "one": "{count} Гейзерный насос",
+    "few": "{count} Гейзерных насоса",
+    "many": "{count} Гейзерных насосов"
+  },
+  "plurals.building.Storage (buildable)": {
+    "one": "{count} Малый склад",
+    "few": "{count} Малых склада",
+    "many": "{count} Малых складов"
+  },
+  "plurals.good.[Needs] Boots": {
+    "one": "{count} пара Сапог",
+    "few": "{count} пары Сапог",
+    "many": "{count} пар Сапог"
+  },
+  "plurals.good.[Needs] Coats": {
+    "one": "{count} Плащ",
+    "few": "{count} Плаща",
+    "many": "{count} Плащей"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "one": "{count} Бочка",
+    "few": "{count} Бочки",
+    "many": "{count} Бочек"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "one": "{count} Керамика",
+    "few": "{count} Керамики",
+    "many": "{count} Керамики"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "one": "{count} Бурдюк",
+    "few": "{count} Бурдюка",
+    "many": "{count} Бурдюков"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "one": "{count} Смола",
+    "few": "{count} Смолы",
+    "many": "{count} Смолы"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "one": "{count} Кожа",
+    "few": "{count} Кожи",
+    "many": "{count} Кожи"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "one": "{count} Водоросль",
+    "few": "{count} Водоросли",
+    "many": "{count} Водорослей"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "one": "{count} Растительное волокно",
+    "few": "{count} Растительных волокна",
+    "many": "{count} Растительных волокон"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "one": "{count} Чешуя",
+    "few": "{count} Чешуи",
+    "many": "{count} Чешуи"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "one": "{count} Тростник",
+    "few": "{count} Тростника",
+    "many": "{count} Тростника"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "one": "{count} Трава",
+    "few": "{count} Травы",
+    "many": "{count} Трав"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "one": "{count} Мука",
+    "few": "{count} Муки",
+    "many": "{count} Муки"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "one": "{count} Зерно",
+    "few": "{count} Зерна",
+    "many": "{count} Зерна"
+  },
+  "plurals.good.Blight Fuel": {
+    "one": "{count} Очищающий огонь",
+    "few": "{count} Очищающего огня",
+    "many": "{count} Очищающего огня"
+  },
+  "plurals.good.Hearth Parts": {
+    "one": "{count} Эссенция дикого пламени",
+    "few": "{count} Эссенции дикого пламени",
+    "many": "{count} Эссенций дикого пламени"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "one": "{count} Уголь",
+    "few": "{count} Угля",
+    "many": "{count} Угля"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "one": "{count} Морское ископаемое",
+    "few": "{count} Морских ископаемых",
+    "many": "{count} Морских ископаемых"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "one": "{count} Бурановая вода",
+    "few": "{count} Бурановой воды",
+    "many": "{count} Бурановой воды"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "one": "{count} Светильная вода",
+    "few": "{count} Светильной воды",
+    "many": "{count} Светильной воды"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "one": "{count} Капельная вода",
+    "few": "{count} Капельной воды",
+    "many": "{count} Капельной воды"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "one": "{count} Масло",
+    "few": "{count} Масла",
+    "many": "{count} Масла"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "one": "{count} Глина",
+    "few": "{count} Глины",
+    "many": "{count} Глины"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "one": "{count} Камень",
+    "few": "{count} Камня",
+    "many": "{count} Камня"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "one": "{count} Ткань",
+    "few": "{count} Ткани",
+    "many": "{count} Ткани"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "one": "{count} Кирпич",
+    "few": "{count} Кирпича",
+    "many": "{count} Кирпичей"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "one": "{count} Набор стройматериалов",
+    "few": "{count} Набора стройматериалов",
+    "many": "{count} Наборов стройматериалов"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "one": "{count} Труба",
+    "few": "{count} Трубы",
+    "many": "{count} Труб"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "one": "{count} Доска",
+    "few": "{count} Доски",
+    "many": "{count} Досок"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "one": "{count} Удобрение",
+    "few": "{count} Удобрения",
+    "many": "{count} Удобрений"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "one": "{count} Донная приманка",
+    "few": "{count} Донные приманки",
+    "many": "{count} Донных приманок"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "one": "{count} Набор злаков",
+    "few": "{count} Набора злаков",
+    "many": "{count} Наборов злаков"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "one": "{count} Инструмент",
+    "few": "{count} Инструмента",
+    "many": "{count} Инструментов"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "one": "{count} Часть",
+    "few": "{count} Части",
+    "many": "{count} Частей"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "one": "{count} Древесина",
+    "few": "{count} Древесины",
+    "many": "{count} Древесины"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "one": "{count} Набор предметов роскоши",
+    "few": "{count} Набора предметов роскоши",
+    "many": "{count} Наборов предметов роскоши"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "one": "{count} Слиток меди",
+    "few": "{count} Слитка меди",
+    "many": "{count} Слитков меди"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "one": "{count} Медная руда",
+    "few": "{count} Медной руды",
+    "many": "{count} Медной руды"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "one": "{count} Соль",
+    "few": "{count} Соли",
+    "many": "{count} Соли"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "one": "{count} Набор пайков",
+    "few": "{count} Набора пайков",
+    "many": "{count} Наборов пайков"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "one": "{count} Гриб",
+    "few": "{count} Гриба",
+    "many": "{count} Грибов"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "one": "{count} Искроса",
+    "few": "{count} Искросы",
+    "many": "{count} Искросы"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "one": "{count} Топливный стержень",
+    "few": "{count} Топливных стержня",
+    "many": "{count} Топливных стержней"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "one": "{count} Набор товаров",
+    "few": "{count} Набора товаров",
+    "many": "{count} Наборов товаров"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "one": "{count} Обогащённое топливо",
+    "few": "{count} Обогащённого топлива",
+    "many": "{count} Обогащённого топлива"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "one": "{count} Свиток",
+    "few": "{count} Свитка",
+    "many": "{count} Свитков"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "one": "{count} Свиток",
+    "few": "{count} Свитка",
+    "many": "{count} Свитков"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "one": "{count} Корень",
+    "few": "{count} Корня",
+    "many": "{count} Кореньев"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "one": "{count} Овощ",
+    "few": "{count} Овоща",
+    "many": "{count} Овощей"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "one": "{count} Рыба",
+    "few": "{count} Рыбы",
+    "many": "{count} Рыб"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "one": "{count} Мясо",
+    "few": "{count} Мяса",
+    "many": "{count} Мяса"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "one": "{count} Яйцо",
+    "few": "{count} Яйца",
+    "many": "{count} Яиц"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "one": "{count} Насекомое",
+    "few": "{count} Насекомых",
+    "many": "{count} Насекомых"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "one": "{count} Ягода",
+    "few": "{count} Ягоды",
+    "many": "{count} Ягод"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "one": "{count} Копчёность",
+    "few": "{count} Копчёности",
+    "many": "{count} Копчёностей"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "one": "{count} Каша",
+    "few": "{count} Каши",
+    "many": "{count} Каши"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "one": "{count} Шашлык",
+    "few": "{count} Шашлыка",
+    "many": "{count} Шашлыков"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "one": "{count} Печенье",
+    "few": "{count} Печенья",
+    "many": "{count} Печений"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "one": "{count} Паштет",
+    "few": "{count} Паштета",
+    "many": "{count} Паштетов"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "one": "{count} Пирог",
+    "few": "{count} Пирога",
+    "many": "{count} Пирогов"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "one": "{count} Соленье",
+    "few": "{count} Соленья",
+    "many": "{count} Солений"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "one": "{count} Янтарь",
+    "few": "{count} Янтаря",
+    "many": "{count} Янтаря"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "one": "{count} Хрустальная роса",
+    "few": "{count} Хрустальной росы",
+    "many": "{count} Хрустальной росы"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "one": "{count} Краситель",
+    "few": "{count} Красителя",
+    "many": "{count} Красителей"
+  },
+  "plurals.good.[Needs] Ale": {
+    "one": "{count} Эль",
+    "few": "{count} Эля",
+    "many": "{count} Эля"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "one": "{count} Древняя скрижаль",
+    "few": "{count} Древние скрижали",
+    "many": "{count} Древних скрижалей"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "one": "{count} Запас пищи",
+    "few": "{count} Запаса пищи",
+    "many": "{count} Запасов пищи"
+  },
+  "plurals.good._Meta Machinery": {
+    "one": "{count} Оборудование",
+    "few": "{count} Оборудования",
+    "many": "{count} Оборудования"
+  },
+  "plurals.good._Meta Artifacts": {
+    "one": "{count} Артефакт",
+    "few": "{count} Артефакта",
+    "many": "{count} Артефактов"
+  },
+  "plurals.good.[Needs] Tea": {
+    "one": "{count} Чай",
+    "few": "{count} Чая",
+    "many": "{count} Чая"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "one": "{count} Тренировочное снаряжение",
+    "few": "{count} Тренировочного снаряжения",
+    "many": "{count} Тренировочного снаряжения"
+  },
+  "plurals.good.[Needs] Wine": {
+    "one": "{count} Вино",
+    "few": "{count} Вина",
+    "many": "{count} Вина"
+  },
+  "plurals.good.[Needs] Incense": {
+    "one": "{count} Благовоние",
+    "few": "{count} Благовония",
+    "many": "{count} Благовоний"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "one": "{count} Осколок грозосвета",
+    "few": "{count} Осколка грозосвета",
+    "many": "{count} Осколков грозосвета"
   }
 }

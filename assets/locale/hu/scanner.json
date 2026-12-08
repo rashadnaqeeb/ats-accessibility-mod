@@ -44,6 +44,7 @@
   "scanner.bind.distance": "Pásztázó: elem távolsága és iránya",
   "scanner.bind.return": "Pásztázó: kurzor vissza az ugrás előtti helyre",
   "scanner.bind.search": "Pásztázó: keresés név szerint",
+  "scanner.bind.info": "Pásztázó: gyors információ az elemről",
   "scanner.bind.details": "Pásztázó: elem részletei",
   "scanner.settlement.construction": "Építési területek",
   "scanner.settlement.attention": "Figyelmet igényel",

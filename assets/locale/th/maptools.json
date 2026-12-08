@@ -47,6 +47,7 @@
   "maptools.place.something": "บางอย่าง",
   "maptools.place.refused": "วางไม่ได้: {reason}",
   "maptools.place.maxReached": "{name} ครบจำนวนสูงสุดแล้ว",
+  "maptools.place.short": "มีไม่พอ: {goods}",
   "maptools.place.placed": "วาง {name} แล้ว",
   "maptools.place.placedMany": "วาง {name} แล้ว, จำนวน {count}",
   "maptools.place.none": "ไม่ได้วางอะไร",

@@ -13,7 +13,7 @@
   "economy.blackmarket.bought_credit": "後払いで購入：{good}",
   "economy.blackmarket.reroll_wait": "あと {time}で可能",
   "economy.blackmarket.rerolled": "再抽選：{offers}",
-  "economy.altar.spend": "支払いに使うもの",
+  "economy.altar.spend": "支払いに使用可能な資源",
   "economy.altar.next": "次の使用許可は名声 {reputation}。",
   "economy.altar.none": "この入植ではこれ以上使用許可を得られません。",
   "economy.altar.unknown_species": "不明な種族",

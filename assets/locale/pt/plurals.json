@@ -292,28 +292,28 @@
     "other": "{count} Cercas"
   },
   "plurals.building.Barrels": {
-    "one": "{count} Barris",
-    "other": "{count} Barris"
+    "one": "{count} conjunto de Barris",
+    "other": "{count} conjuntos de Barris"
   },
   "plurals.building.Lamp": {
     "one": "{count} Poste de Luz",
     "other": "{count} Postes de Luz"
   },
   "plurals.building.Crates": {
-    "one": "{count} Caixotes",
-    "other": "{count} Caixotes"
+    "one": "{count} conjunto de Caixotes",
+    "other": "{count} conjuntos de Caixotes"
   },
   "plurals.building.Road Sign": {
     "one": "{count} Placa de Estrada",
     "other": "{count} Placas de Estrada"
   },
   "plurals.building.Rainpunk Barrels": {
-    "one": "{count} Barris Rainpunk",
-    "other": "{count} Barris Rainpunk"
+    "one": "{count} conjunto de Barris Rainpunk",
+    "other": "{count} conjuntos de Barris Rainpunk"
   },
   "plurals.building.Water Barrels": {
-    "one": "{count} Barris de Água",
-    "other": "{count} Barris de Água"
+    "one": "{count} conjunto de Barris de Água",
+    "other": "{count} conjuntos de Barris de Água"
   },
   "plurals.building.CornerFence": {
     "one": "{count} Canto de Traficante",
@@ -1842,5 +1842,325 @@
   "plurals.relic.Wildfire": {
     "one": "{count} Fogo Selvagem",
     "other": "{count} Fogos Selvagens"
+  },
+  "plurals.building.Mine": {
+    "one": "{count} Mina",
+    "other": "{count} Minas"
+  },
+  "plurals.building.Plantation": {
+    "one": "{count} Plantação",
+    "other": "{count} Plantações"
+  },
+  "plurals.building.SmallFarm": {
+    "one": "{count} Fazenda Pequena",
+    "other": "{count} Fazendas Pequenas"
+  },
+  "plurals.building.Herb Garden": {
+    "one": "{count} Jardim de Ervas",
+    "other": "{count} Jardins de Ervas"
+  },
+  "plurals.building.Water Extractor": {
+    "one": "{count} Bomba Gêiser",
+    "other": "{count} Bombas Gêiser"
+  },
+  "plurals.building.Storage (buildable)": {
+    "one": "{count} Armazém Pequeno",
+    "other": "{count} Armazéns Pequenos"
+  },
+  "plurals.good.[Needs] Boots": {
+    "one": "{count} Bota",
+    "other": "{count} Botas"
+  },
+  "plurals.good.[Needs] Coats": {
+    "one": "{count} Casaco",
+    "other": "{count} Casacos"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "one": "{count} Barril",
+    "other": "{count} Barris"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "one": "{count} Cerâmica",
+    "other": "{count} Cerâmicas"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "one": "{count} Odre",
+    "other": "{count} Odres"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "one": "{count} de Resina",
+    "other": "{count} de Resina"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "one": "{count} de Couro",
+    "other": "{count} de Couro"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "one": "{count} Alga",
+    "other": "{count} Algas"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "one": "{count} de Fibra Vegetal",
+    "other": "{count} de Fibra Vegetal"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "one": "{count} Escama",
+    "other": "{count} Escamas"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "one": "{count} Junco",
+    "other": "{count} Juncos"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "one": "{count} Erva",
+    "other": "{count} Ervas"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "one": "{count} de Farinha",
+    "other": "{count} de Farinha"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "one": "{count} Grão",
+    "other": "{count} Grãos"
+  },
+  "plurals.good.Blight Fuel": {
+    "one": "{count} de Fogo Expurgante",
+    "other": "{count} de Fogo Expurgante"
+  },
+  "plurals.good.Hearth Parts": {
+    "one": "{count} Essência de Fogo Selvagem",
+    "other": "{count} Essências de Fogo Selvagem"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "one": "{count} de Carvão",
+    "other": "{count} de Carvão"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "one": "{count} de Essência Marinha",
+    "other": "{count} de Essência Marinha"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "one": "{count} de Água da Tempestade",
+    "other": "{count} de Água da Tempestade"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "one": "{count} de Água da Garoa",
+    "other": "{count} de Água da Garoa"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "one": "{count} de Água do Chuvisco",
+    "other": "{count} de Água do Chuvisco"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "one": "{count} de Óleo",
+    "other": "{count} de Óleo"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "one": "{count} de Argila",
+    "other": "{count} de Argila"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "one": "{count} Pedra",
+    "other": "{count} Pedras"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "one": "{count} de Tecido",
+    "other": "{count} de Tecido"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "one": "{count} Tijolo",
+    "other": "{count} Tijolos"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "one": "{count} Pacote de Materiais de Construção",
+    "other": "{count} Pacotes de Materiais de Construção"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "one": "{count} Cano",
+    "other": "{count} Canos"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "one": "{count} Tábua",
+    "other": "{count} Tábuas"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "one": "{count} de Fertilizante",
+    "other": "{count} de Fertilizante"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "one": "{count} de Engodo para Pesca",
+    "other": "{count} de Engodo para Pesca"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "one": "{count} Pacote de Colheita",
+    "other": "{count} Pacotes de Colheita"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "one": "{count} Ferramenta",
+    "other": "{count} Ferramentas"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "one": "{count} Peça",
+    "other": "{count} Peças"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "one": "{count} de Madeira",
+    "other": "{count} de Madeira"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "one": "{count} Pacote de Itens de Luxo",
+    "other": "{count} Pacotes de Itens de Luxo"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "one": "{count} Barra de Cobre",
+    "other": "{count} Barras de Cobre"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "one": "{count} de Minério de Cobre",
+    "other": "{count} de Minério de Cobre"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "one": "{count} de Sal",
+    "other": "{count} de Sal"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "one": "{count} Pacote de Suprimentos",
+    "other": "{count} Pacotes de Suprimentos"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "one": "{count} Cogumelo",
+    "other": "{count} Cogumelos"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "one": "{count} de Orvalho-faísca",
+    "other": "{count} de Orvalho-faísca"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "one": "{count} Haste de Combustível",
+    "other": "{count} Hastes de Combustível"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "one": "{count} Pacote de Materiais Comerciáveis",
+    "other": "{count} Pacotes de Materiais Comerciáveis"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "one": "{count} de Combustível Enriquecido",
+    "other": "{count} de Combustível Enriquecido"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "one": "{count} Pergaminho",
+    "other": "{count} Pergaminhos"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "one": "{count} Pergaminho",
+    "other": "{count} Pergaminhos"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "one": "{count} Raiz",
+    "other": "{count} Raízes"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "one": "{count} Legume",
+    "other": "{count} Legumes"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "one": "{count} Peixe",
+    "other": "{count} Peixes"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "one": "{count} de Carne",
+    "other": "{count} de Carne"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "one": "{count} Ovo",
+    "other": "{count} Ovos"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "one": "{count} Inseto",
+    "other": "{count} Insetos"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "one": "{count} Fruto",
+    "other": "{count} Frutos"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "one": "{count} de Carne Seca",
+    "other": "{count} de Carne Seca"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "one": "{count} de Mingau",
+    "other": "{count} de Mingau"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "one": "{count} Espetinho",
+    "other": "{count} Espetinhos"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "one": "{count} Biscoito",
+    "other": "{count} Biscoitos"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "one": "{count} de Pasta",
+    "other": "{count} de Pasta"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "one": "{count} Torta",
+    "other": "{count} Tortas"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "one": "{count} Produto em Conserva",
+    "other": "{count} Produtos em Conserva"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "one": "{count} Âmbar",
+    "other": "{count} Âmbar"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "one": "{count} de Orvalho Cristalizado",
+    "other": "{count} de Orvalho Cristalizado"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "one": "{count} de Tintura",
+    "other": "{count} de Tintura"
+  },
+  "plurals.good.[Needs] Ale": {
+    "one": "{count} Cerveja",
+    "other": "{count} Cervejas"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "one": "{count} Inscrição Antiga",
+    "other": "{count} Inscrições Antigas"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "one": "{count} Estoque de Comida",
+    "other": "{count} Estoques de Comida"
+  },
+  "plurals.good._Meta Machinery": {
+    "one": "{count} Maquinário",
+    "other": "{count} Maquinários"
+  },
+  "plurals.good._Meta Artifacts": {
+    "one": "{count} Artefato",
+    "other": "{count} Artefatos"
+  },
+  "plurals.good.[Needs] Tea": {
+    "one": "{count} de Chá",
+    "other": "{count} de Chá"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "one": "{count} Equipamento de Treino",
+    "other": "{count} Equipamentos de Treino"
+  },
+  "plurals.good.[Needs] Wine": {
+    "one": "{count} de Vinho",
+    "other": "{count} de Vinho"
+  },
+  "plurals.good.[Needs] Incense": {
+    "one": "{count} de Incenso",
+    "other": "{count} de Incenso"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "one": "{count} Fragmento de Praga do Trovão",
+    "other": "{count} Fragmentos de Praga do Trovão"
   }
 }

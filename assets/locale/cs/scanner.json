@@ -45,6 +45,7 @@
   "scanner.bind.distance": "Skener: vzdálenost a směr k položce",
   "scanner.bind.return": "Skener: vrátit kurzor tam, kde byl před skokem",
   "scanner.bind.search": "Skener: hledat podle názvu",
+  "scanner.bind.info": "Skener: rychlé informace o položce",
   "scanner.bind.details": "Skener: podrobnosti položky",
   "scanner.settlement.construction": "Staveniště",
   "scanner.settlement.attention": "Vyžaduje pozornost",

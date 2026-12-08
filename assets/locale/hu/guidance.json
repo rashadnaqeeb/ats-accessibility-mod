@@ -1,9 +1,16 @@
 {
   "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.not_yet": "Várj",
   "guidance.tutorial.wait": "Várj, az oktatójáték még nem folytatható",
   "guidance.tutorial.none": "Nincs oktatójáték-utasítás",
-  "guidance.tutorial.text.time": "Folytatás: {map} a térképen, vagy {anywhere} bárhol.",
+  "guidance.tutorial.text.camera": "Üdv az Against the Storm világában! Most az oktatójátékban vagy. Ezeket az üzeneteket a Folytatás gombbal zárhatod be, de előbb meg kell várnod az animációk végét. Most fedezd fel az új településedet a nyílbillentyűkkel.",
+  "guidance.tutorial.text.impatience": "A falu elhanyagolása növelni fogja a Királynő Türelmetlenségét, és magadra vonod a haragját. Ha a Türelmetlenség sávja betelik, elveszíted a játékot.",
+  "guidance.tutorial.text.reputation": "A kötelességeid teljesítése növeli a városod Hírnevét, új épületeket tesz elérhetővé és idővel győzelemre segít. Mindkét értéket bármikor meghallgathatod: ezeken az üzeneteken kívül {map}, az üzenetekben {anywhere}. További részletekért lépkedj a térképen ezzel: {next}, amíg ezt nem hallod: {stop}.",
+  "guidance.tutorial.text.blueprint": "A megszerzett Hírnévpontokért jutalmul tervrajzokat kapsz: új épületeket, amelyek győzelemre segítenek. Egy már választható. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}. Itt vannak a jutalmak. Válaszd ezt a sort: Tervrajzok.",
+  "guidance.tutorial.text.time": "Most a játék folytatásához nyomd meg ezt: {map}, vagy ha menüben vagy, ezt: {anywhere}. Az idő múlásának sebességét az 1, 2, 3 és 4 számbillentyűkkel szabályozhatod.",
+  "guidance.tutorial.text.wood": "Most favágótábort kell építened. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd írd be az épület nevét, és nyomd meg ezt: {press}. Ezután válassz helyet a nyílbillentyűkkel, és nyomd meg ezt: {place}. Az építésről bővebben a mod leírásában olvashatsz. Az oktatójáték hátralévő részében parancsokat kell teljesítened. A parancsok megnyitása: {orders}. Ez az utolsó üzenet.",
   "guidance.tutorial.text.engines": "Próbálj meg esőhajtású motorokat telepíteni ebbe a Szerszámkészítő műhelybe. A panelje nyitva van. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} a csöveket csatlakoztató gombon.",
+  "guidance.tutorial.text.cycle": "Már majdnem itt az ideje, ezért egyetlen karaván sem indulhat útnak. A ciklus befejezéséhez nyomd meg ezt: {end}.",
   "guidance.tutorial.hint.capital": "Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: {line}.",
   "guidance.tutorial.hint.embark": "Mozogj a térképen ezekkel: {keys}, majd {press} egy hatótávon belüli mezőn. Hogy indulhatsz-e az adott mezőre, ezzel tudod meg: {status}.",
   "guidance.alert.no_trees_marked": "Az erdőn átvágás és a tisztások gyorsabb elérése érdekében megjelölhetsz egyes fákat kivágásra. Megjelölés: {mark} egy fán a térképen.",
@@ -14,5 +21,6 @@
   "guidance.alert.cornerstone": "A Királynő időnként erős sarokköveket kínál neked. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: Választható sarokkövek.",
   "guidance.alert.hostility": "Az erdő hatalmas Fenyegetése a vihar során lemorzsolja a nép Eltökéltségét. A Fenyegetés csökkentéséhez hívj vissza favágókat, áldozz tüzelőt az Ősi Tűzhelyben, vagy építs további Tűzhelyeket. A Fenyegetés forrásai: {go} a térképen, majd {details} ezen a soron: Az erdő Fenyegetése.",
   "guidance.good.scrolls": "Oktatáshoz használt szolgáltatási cikkek. Nem elérhető ebben az oktatóanyagban. Átváltás egy másik nyersanyagra: {press} ezen az árun a tisztáseseménynél.",
+  "guidance.intro.title": "Intró",
   "guidance.bind.tutorial.repeat": "Oktatójáték utasításának megismétlése"
 }

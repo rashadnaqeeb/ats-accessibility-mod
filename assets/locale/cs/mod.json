@@ -17,7 +17,7 @@
   "mod.keys.reset": "Vrátit výchozí",
   "mod.rebind.prompt": "{action}. Stiskni novou klávesu, nebo {escape} pro zrušení",
   "mod.rebind.cancelled": "Zrušeno",
-  "mod.rebind.taken": "{key} už má přiřazeno: {other}. Dalším stiskem klávesu převezmeš, nebo stiskni jinou",
+  "mod.rebind.taken": "{key} už má přiřazeno: {other}. Dalším stiskem klávesu přeřadíš, nebo stiskni jinou",
   "mod.rebind.last": "{key} je jediná klávesa pro: {other}. Stiskni jinou klávesu",
   "mod.rebind.needed": "{action}: klávesa je povinná",
   "mod.rebind.types": "{key} slouží v nabídkách k hledání. Stiskni jinou klávesu",

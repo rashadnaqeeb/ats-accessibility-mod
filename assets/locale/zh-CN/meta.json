@@ -32,7 +32,7 @@
   "meta.history.won": "胜利",
   "meta.history.lost": "失败",
   "meta.history.level": "城堡等级 {level}，升级 {upgrades}",
-  "meta.history.more": "还有更多，未显示",
+  "meta.history.more": "其余条目未显示",
   "meta.profiles.new": "新建个人资料",
   "meta.profiles.created": "已创建 {name}",
   "meta.profiles.losses": "失败 {count}",

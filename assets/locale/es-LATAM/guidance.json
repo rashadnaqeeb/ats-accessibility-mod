@@ -1,9 +1,16 @@
 {
   "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.not_yet": "Espera",
   "guidance.tutorial.wait": "Espera, el tutorial aún no está listo",
   "guidance.tutorial.none": "Sin instrucción del tutorial",
-  "guidance.tutorial.text.time": "Presiona {map} en el mapa, o {anywhere} en cualquier parte, para continuar.",
+  "guidance.tutorial.text.camera": "¡Te damos la bienvenida a Against the Storm! Estás en el modo tutorial. Puedes presionar Continuar para cerrar estos cuadros del tutorial, aunque tendrás que esperar a que terminen las animaciones. Ahora, explora tu nuevo asentamiento con las flechas.",
+  "guidance.tutorial.text.impatience": "Descuidar tu asentamiento aumentará la impaciencia de la reina y su ira recaerá sobre ti. Si la barra de impaciencia se llena, perderás la partida.",
+  "guidance.tutorial.text.reputation": "Cumple con tus deberes para aumentar la reputación del pueblo, desbloquear nuevas edificaciones y, con el tiempo, lograr la victoria. Puedes consultar la reputación y la impaciencia en cualquier momento: presiona {map} fuera de estos cuadros, o {anywhere} dentro de ellos. Para más detalles, presiona {next} en el mapa hasta escuchar {stop}.",
+  "guidance.tutorial.text.blueprint": "Como recompensa por obtener puntos de reputación, desbloqueas planos: nuevas edificaciones que puedes usar para ganar la partida. Ya hay uno disponible. Presiona {next} hasta escuchar {stop}, el menú de recompensas, y elige Planos por elegir.",
+  "guidance.tutorial.text.time": "Ahora puedes presionar {map} para reanudar el juego, o {anywhere} desde un menú. Con los números del 1 al 4 controlas la velocidad a la que pasa el tiempo.",
+  "guidance.tutorial.text.wood": "Ahora tienes que construir una base de taladores. Presiona {next} hasta escuchar {stop}, escribe el nombre de la edificación y presiona {press}. Luego elige un lugar con las flechas y presiona {place}. El archivo léeme del mod contiene más instrucciones de construcción. El resto de este tutorial consiste en completar órdenes, que puedes abrir con {orders}. Este es el último cuadro del tutorial.",
   "guidance.tutorial.text.engines": "Intentemos instalar unos cuantos motores lluviapunk en esta tienda de herramientas. Su panel está abierto. Presiona {next} hasta {stop} y luego {press} en el botón para conectar las tuberías.",
+  "guidance.tutorial.text.cycle": "Está sobre nosotros, así que no se permite la partida de ninguna caravana. Presiona {end} para terminar el ciclo.",
   "guidance.tutorial.hint.capital": "Presiona {next} hasta {stop} y luego {press} en {line}.",
   "guidance.tutorial.hint.embark": "Recorre el mapa con {keys} y presiona {press} en un hexágono a tu alcance. {status} dice si puedes embarcar ahí.",
   "guidance.alert.no_trees_marked": "Para avanzar por el bosque y encontrar claros más rápido, marca árboles para talarlos. Presiona {mark} en un árbol del mapa.",
@@ -14,5 +21,6 @@
   "guidance.alert.cornerstone": "Cada tanto, la reina te ofrecerá poderosos elementos clave. Presiona {next} hasta {stop} y luego {press} en Elementos clave por elegir.",
   "guidance.alert.hostility": "La gran hostilidad del bosque durante la tormenta aplastará la determinación de tu pueblo. Si quieres reducirla, desasigna taladores, sacrifica combustible en el hogar ancestral o construye más hogares. Para conocer las fuentes de hostilidad, presiona {go} en el mapa y luego {details} en Hostilidad del bosque.",
   "guidance.good.scrolls": "Bienes de servicio que sirven para la educación. No disponibles en este tutorial. Presiona {press} en este bien, dentro del evento en claro, para cambiar a otro recurso.",
+  "guidance.intro.title": "Introducción",
   "guidance.bind.tutorial.repeat": "Repetir la instrucción del tutorial"
 }

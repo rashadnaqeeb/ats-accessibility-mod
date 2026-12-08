@@ -44,6 +44,7 @@
   "scanner.bind.distance": "扫描器：该项的距离和方向",
   "scanner.bind.return": "扫描器：光标回到跳转前的位置",
   "scanner.bind.search": "扫描器：按名称搜索",
+  "scanner.bind.info": "扫描器：该项的简要信息",
   "scanner.bind.details": "扫描器：该项的详情",
   "scanner.settlement.construction": "建筑工地",
   "scanner.settlement.attention": "需要关注",

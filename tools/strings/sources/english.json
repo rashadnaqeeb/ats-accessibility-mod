@@ -1,11 +1,14 @@
 {
-  "0014375492c7a7b8": "Placing {name}. {key} marks the start, {key} again lays to the cursor",
   "002c8eff6c55eff0": "Goods worth {value}, trader's margin {margin}, price {total} {currency}",
   "002fcb51721b00e0": {
     "one": "{count} Ghost Chest",
     "other": "{count} Ghost Chests"
   },
   "00343b8d8e2bad5b": "Cycle effects",
+  "0039079149be4690": {
+    "one": "{count} Herb",
+    "other": "{count} Herbs"
+  },
   "00403e782ffb829a": "Not marked",
   "00461f73b3a55a0d": "Trees and Plants",
   "00fb08fb99a4c391": {
@@ -28,12 +31,21 @@
     "other": "{count} Fishing Huts"
   },
   "021b4612706a9b34": "Numpad 6",
+  "021e1e7660c767e1": {
+    "one": "{count} Paste",
+    "other": "{count} Paste"
+  },
   "0226c9e3f1a513da": "Seal already attempted",
   "02588cb4a2a3bda8": "Always sells: {goods}",
   "029cc4564f2fbb7f": "Hold {key} for two seconds to leave",
   "032b5a60d38e3fc0": "Soil",
   "036dcf6a806a962b": "Rating raised by the penalty",
   "037c968467aa3fd7": "Escape",
+  "0384a2a8c8d50c3b": "You offer {offer}, you receive {asked}, {state}",
+  "0398e791e6ec5ef3": {
+    "one": "{count} Wildfire Essence",
+    "other": "{count} Wildfire Essence"
+  },
   "03f66b39fd228111": "Not favored",
   "03fa67e7fe21d67b": {
     "one": "{count} Hungry Mistworm",
@@ -49,6 +61,10 @@
     "other": "{count} Giant Fluffbeaks"
   },
   "04c74d41a72961ab": "{name} delivered. Seal completed",
+  "04f74f1ed02c9f0d": {
+    "one": "{count} Clay",
+    "other": "{count} Clay"
+  },
   "04f79ec5fb355f49": "{name}, sold",
   "051010359ba0b289": "{biome}, {reason}",
   "05343e9845302eb7": "finished",
@@ -95,16 +111,21 @@
   },
   "0a5f147c26dbd591": "Periodically, you'll be assigned new orders from the Citadel. Press {open} on the map to check the new objectives.",
   "0ac2a1575bd99938": "Custom scanner categories, world map",
-  "0b554f3006a389f6": "{altar}: a pick is waiting until the storm ends",
   "0c15009f2440d1f2": {
     "one": "{count} Royal Treasure Stag",
     "other": "{count} Royal Treasure Stags"
   },
+  "0ccab61f677d1994": "traveling",
+  "0d43944b7f1c28fc": "Upgrade {building} to level {level}",
   "0d43a95a41c551d9": "Previous species",
   "0d4fc4a78d3706ed": "table",
   "0d8e9b10fc1d6a65": {
     "one": "{count} Small Trappers' Camp",
     "other": "{count} Small Trappers' Camps"
+  },
+  "0d9ea095e77c43ec": {
+    "one": "{count} Leather",
+    "other": "{count} Leather"
   },
   "0da7bcda04856a85": "{prompt} Press the new key, or {escape} to cancel",
   "0dc2f8ac353bfb90": "New cycle",
@@ -113,6 +134,10 @@
   "0e3807e347fb74c9": "{points} of {next}",
   "0e66373f45dcf3dd": "Label",
   "0ea5045a924d9a48": "Game alerts",
+  "0eea6ecc5822d907": {
+    "one": "{count} Fuel Rod",
+    "other": "{count} Fuel Rods"
+  },
   "0f122d4c078cb99b": "Numpad 2",
   "0f87572bea4f18d4": {
     "one": "{name} x{stacks}",
@@ -134,11 +159,17 @@
   },
   "10ab0e5fbd9431f2": "Numpad Equals",
   "10b0e8c7d4252690": "{name}: {count}, closest {way}",
+  "10b7b5ab747a0b58": "{name} (blueprint owned)",
   "10d9042acfdf1bcf": {
     "one": "{count} Snake Nest (Large)",
     "other": "{count} Snake Nests (Large)"
   },
+  "10ec243f10f37933": {
+    "one": "{count} Pack of Crops",
+    "other": "{count} Packs of Crops"
+  },
   "11030d0c7ed3f3d6": "can't afford",
+  "110e4bd0e5a19de3": "{name} (built, no blueprint)",
   "11507a0e2f5e69d5": "new",
   "1153acbe2221e22c": "Extra: {good}, {chance} chance",
   "116680fb97995353": {
@@ -158,7 +189,9 @@
     "other": "No more than {count} bonuses"
   },
   "12698ce1ea5cd4ab": "Skipped",
+  "128f24e1a99d5a64": "{recipe}, from {goods}",
   "1332fb5ec2c9e1c2": "{objective}, {stored} in storage",
+  "134332e26b0337d9": "{relic} worsens in {time}",
   "13679bce9198282a": "Ready to collect",
   "138dd5a775835cf9": "{relic}, in {time}: {effects}",
   "13a29a7012e12ff1": "Select the hex",
@@ -190,9 +223,12 @@
     "one": "{count} Farm Field",
     "other": "{count} Farm Fields"
   },
-  "173a9d6ddf1605b3": "Press {map} on the map, or {anywhere} anywhere, to resume.",
   "1793e69f52d86ad0": "collecting goods",
   "17b760c41cd20933": "Owned",
+  "17bce363de8eb4cc": {
+    "one": "{count} Geyser Pump",
+    "other": "{count} Geyser Pumps"
+  },
   "17eb3c0168d0d7b2": "disabled",
   "180b65d42e65cbc4": {
     "one": "{count} Open Vault",
@@ -202,7 +238,6 @@
     "one": "{count} Coal Vein",
     "other": "{count} Coal Veins"
   },
-  "185b75d4c39ba17b": "More, not shown",
   "18baa42b38ac0d92": "Ingredients in the building",
   "18ec78704c819392": "Pointing {degrees} degrees",
   "18f2a0947f9d6523": "Blocked",
@@ -210,15 +245,26 @@
     "one": "{count} Kiln",
     "other": "{count} Kilns"
   },
-  "1916d5ad3db8f4f6": "Tile info",
   "1917913444e89442": "{category}: Default",
   "193039a4d2b9e832": {
     "one": "{count} Alchemist's Hut",
     "other": "{count} Alchemist's Huts"
   },
   "193b9ee9a97d5db7": "Goods to collect",
+  "195a0c82a435750c": {
+    "one": "{count} Artifact",
+    "other": "{count} Artifacts"
+  },
+  "195fa631d2a242f8": {
+    "one": "{count} Coal",
+    "other": "{count} Coal"
+  },
   "196d27e4fc873e7f": "@GameUI_BuildingPanel_ConstructionHeader Construction",
   "19a7e4c87bfd104e": "No engines",
+  "19b6bd0cb1677950": {
+    "one": "{count} Grain",
+    "other": "{count} Grain"
+  },
   "19c648db26501e47": "Time summary, from anywhere",
   "19ce2b172f6a8c03": "Trader about to leave",
   "19dea85bd08a11e6": "discount {percent}",
@@ -238,6 +284,8 @@
     "other": "{count} Clay Nodes (Small)"
   },
   "1b90b65d4d53e9aa": "Collected {amount} {currency}",
+  "1bdea0e8626a892f": "nothing selected from the trader",
+  "1c9d6fc71a627c52": "Tile details",
   "1d1a0fca9635864b": {
     "one": "{count} Trappers' Camp",
     "other": "{count} Trappers' Camps"
@@ -278,7 +326,11 @@
     "other": "{count} Black Treasure Stags"
   },
   "1fe4796ee52d0eb4": "Coordinates on",
-  "2022c16c69840f1e": "Blueprints, next at {reputation} reputation",
+  "201dec8e428745a4": {
+    "one": "{count} Part",
+    "other": "{count} Parts"
+  },
+  "201fa7223de880bf": "Quick info on the tile",
   "20370a09cd2466ca": {
     "one": "{count} Temple",
     "other": "{count} Temples"
@@ -288,6 +340,10 @@
   "20adf5a088ad40fc": "{good}, not enough",
   "20b054f7e9037dd0": "Limits loaded",
   "20eac5aae274985f": "Space",
+  "21078c5fd42a3c84": {
+    "one": "{count} Mushroom",
+    "other": "{count} Mushrooms"
+  },
   "215e6e6fb67b683d": {
     "one": "{count} Small Foragers' Camp",
     "other": "{count} Small Foragers' Camps"
@@ -313,6 +369,7 @@
     "one": "{count} Dewberry Bush (Small)",
     "other": "{count} Dewberry Bushes (Small)"
   },
+  "2353f1fbc2b60212": "Quick info on the hex",
   "236bd94d293d0894": "{count} built",
   "237e964be7b87dcf": "Save limits",
   "2381c6d6ae0250f0": "blocked by unexplored glade",
@@ -331,6 +388,7 @@
   "241836220f5e3097": "{count} {name}",
   "243ecbe8691acd93": "Toggle coordinates",
   "245d269457332b9c": "Move cursor right",
+  "24601bcaae6e170b": "Intro",
   "24757738bf622dc5": {
     "one": "{count} Small Farm",
     "other": "{count} Small Farms"
@@ -345,14 +403,13 @@
   "25cb4c0cbfae44e6": "resolve {current}",
   "25ce59f98a1a8012": "No tree here",
   "25dee6c83c6c8e02": "From time to time, the Queen will offer you powerful cornerstones. Press {next} until {stop}, then {press} on Cornerstones to pick.",
-  "25f89895f250b8a4": "May be spent",
   "264705511825497c": "Yen",
   "268fb51ad5d47d82": "{amount} of {max}",
+  "26b83994dca8b4b4": "Wait",
   "26c164899bbbc9c3": "not built",
   "26dbbf66c90acea7": "In {time}: {effect}",
   "26e23983d292de89": "Radio button",
   "270e1c43e0ef1ef5": "Resources from trees",
-  "272ab68214139f09": "one more raises hostility",
   "272e4ef53d4c1888": {
     "one": "{count} Cookhouse",
     "other": "{count} Cookhouses"
@@ -378,6 +435,10 @@
     "one": "{count} Paved Road",
     "other": "{count} Paved Roads"
   },
+  "2983b979eb50b949": {
+    "one": "{count} Purging Fire",
+    "other": "{count} Purging Fire"
+  },
   "2a0c1f141ca1a4bb": "{press} removes all woodcutters, {secondary} assigns one",
   "2a8fbbf2cfcb3df6": "{ready}, and {building} under construction",
   "2aa2ad7b7507a891": "If unpaid: {effect}",
@@ -395,6 +456,7 @@
   "2c0781d826c1f329": "No location",
   "2c0c7097e949cf8f": "Small Gathering Nodes",
   "2c6c68eb3c058872": "Pause/unpause from any menu",
+  "2d0f3ae8198c0300": "10-minute average",
   "2d3a636956eead15": "None marked",
   "2d68188a02a9d19e": "Scanner: distance and direction to entry",
   "2da7b7c3e8db64cc": {
@@ -436,6 +498,7 @@
     "other": "Marked {count} trees"
   },
   "313fe4fa47dd7c68": "Produces {goods}",
+  "314af798bcbff5f5": "Hearth ignited or extinguished",
   "3162e5da25ac3f9b": "No bookmark",
   "3172429f47edbb99": "Check for updates when the game starts",
   "318504c6283811cb": "Assault result",
@@ -458,6 +521,7 @@
   "33fb9171095b9b43": "Blueprints, {count} remaining",
   "34ca0e76608842ff": "Group",
   "34e47349c14007e7": "{minutes} {seconds}",
+  "350f8cbf7387ce3d": "Fulfilling your duties will increase the town's Reputation, unlock new buildings and eventually bring you to victory. You can check both of these stats on the fly by pressing {map} at any time outside these popups, or {anywhere} inside them. For more details, press {next} on the map until you hear {stop}.",
   "3551dbb28d9412ab": "Skip down to the next different tile",
   "3565fcc6c17d4558": "Speech",
   "3567f2fdabcf5ef3": {
@@ -477,11 +541,16 @@
     "other": "{minutes} min {seconds} sec ago"
   },
   "367d0987e0d97785": "Forest mysteries: {positive} positive, {negative} negative",
+  "36c073a27e13a398": "{need}, resolve {impact}",
   "36c79c5944604d98": "due {season}, year {year}, {time} left",
   "36dde745cd4db015": "Forbidden glade revealed",
   "372df3a21e2e81ed": {
     "one": "{count} Blood Flower",
     "other": "{count} Blood Flowers"
+  },
+  "373532d08e31f808": {
+    "one": "{count} Incense",
+    "other": "{count} Incense"
   },
   "373d82ea3981296a": "At {name}",
   "37c44de05e73ab31": "@MenuUI_DiscordButton DISCORD",
@@ -538,6 +607,10 @@
   },
   "3d03a1dea561d0db": "Toggle",
   "3d3482db1579c7f2": "Previous part of the screen",
+  "3d3b71c5b5a1372a": {
+    "one": "{count} Algae",
+    "other": "{count} Algae"
+  },
   "3d57ca3050476362": "Next line of the review buffer",
   "3d5f5bdeed4221bf": {
     "one": "{count} house",
@@ -545,7 +618,6 @@
   },
   "3db6cdd303b68f98": "Cannot mirror",
   "3dffb66796d6bbd6": "Unpaused",
-  "3e7a4315c41c6b9c": "no change till edge",
   "3e87c2c2d11203db": "Right Bracket",
   "3e91b6413a5c25d9": "Open mod menu",
   "3e943835dcfc5f7b": "Set numbered bookmark",
@@ -555,6 +627,7 @@
   },
   "3edc7b5cbb4a596d": "No free workers",
   "3f49dbbfe051cb20": "space",
+  "3f4e720f1ce1f833": "{key} is used for searching in menus. Press another key",
   "3f711dfa4260f86d": "Service goods used for Education. Unavailable in this tutorial. Press {press} on it in the glade event to change to another resource.",
   "3f79bb7b435b0532": "e",
   "3f7ff2a821a44330": "all keys",
@@ -562,7 +635,6 @@
   "3f9457d0379fbf98": "Consumption forbidden",
   "3fa1cc5d89a0f6b2": "Anywhere in a settlement",
   "3fc9b689459d738f": "something",
-  "400d36dcd634e994": "{name}, all {amount} taken",
   "401b04e4bd303f78": "Set bookmark",
   "40e1aea0fb8ba86c": "Apostrophe",
   "40f02b41418d7e1c": {
@@ -573,13 +645,26 @@
     "one": "{count} point",
     "other": "{count} points"
   },
+  "4110ff8850045e7c": {
+    "one": "{count} Oil",
+    "other": "{count} Oil"
+  },
   "412e867e4b73f3a9": "{name} {number} key",
+  "41354356adaca20a": {
+    "one": "{count} Pie",
+    "other": "{count} Pies"
+  },
   "4151023ab15fa1ff": {
     "one": "{count} Ranch",
     "other": "{count} Ranches"
   },
+  "4155ba4a8bcd9e6c": {
+    "one": "{count} Flour",
+    "other": "{count} Flour"
+  },
   "41701ac048d53e69": "Close, or open the game menu",
   "41c06b57476067eb": "Skip left to the next different tile",
+  "41de0c3003d94a82": "Available to spend",
   "420b1c381c708681": "Double Quote",
   "427261729f994321": {
     "one": "{count} dangerous",
@@ -588,6 +673,7 @@
   "428d515bef53dcf4": "transport queued",
   "42b32a3e0351305c": "Maximum neighboring towns selected",
   "42ba1e3037167eb6": "Lowest priority",
+  "42ba2b151818b415": "will start leaving",
   "42d5d0c1c488872d": {
     "one": "{count} Large Encampment",
     "other": "{count} Large Encampments"
@@ -595,6 +681,10 @@
   "42f605c65f6945d9": "Unexplored, {seal}",
   "430494a5e1520a4c": "Delivered, {name}",
   "444893f42fe6c3af": "Difficulty {name}",
+  "4486fa3af0ba5380": {
+    "one": "{count} Sparkdew",
+    "other": "{count} Sparkdew"
+  },
   "44874eb870e71d9f": "Quick summary",
   "44b858fbcc6dc1e9": {
     "one": "{count} Fishmen Cave",
@@ -639,6 +729,10 @@
     "other": "{count} Sea Marrow Nodes (Small)"
   },
   "469393edfeaee86b": "Scanner reads coordinates",
+  "46ad029d6602c407": {
+    "one": "{count} Storm Water",
+    "other": "{count} Storm Water"
+  },
   "46e7f1ba9c509a48": "{total} total, {percent}% Corruption",
   "47349b663c5761cd": "Placement cancelled",
   "47484ca332bb3fc8": {
@@ -672,8 +766,12 @@
   "49516c7057d9f483": "{name} active",
   "4962394136f78869": "Forest exploration is essential, and marking too many trees can slow you down. Press {mark} on a marked tree on the map to unmark it.",
   "49c266baaaa70981": "Search",
+  "4a2d9e07432fc8c1": {
+    "one": "{count} Pickled Goods",
+    "other": "{count} Pickled Goods"
+  },
   "4a327bc325b81fd3": "Awaiting pickup: {good}",
-  "4ab79140b4d93541": "nothing taken from the trader",
+  "4a8afb25ca40c971": "Additional entries not shown",
   "4aeb9af6a2487352": "Jump to numbered bookmark",
   "4af106b35871b643": "Unexplored, {name}",
   "4b230344aef87d36": {
@@ -706,6 +804,8 @@
   "4d1c6104f6f0489b": "Go to goods",
   "4d215b5681d791fd": "Fulfilled in {building}",
   "4d2a6ffd899ea1fe": "Lowest priority for all of this kind",
+  "4d5aa65cc720e944": "Hint text",
+  "4dc8d320816f5d2c": "{altar}: pick available until the storm ends",
   "4ddb3e96801a1ee2": "completed",
   "4defedfcb87e6be5": {
     "one": "{count} Copperfin Trout Pond (Small)",
@@ -714,6 +814,10 @@
   "4e5b6556eda12ada": "Return {goods}",
   "4e8d1a7260782cb2": "Markers",
   "4ea402a4d7838116": "Cycle calendar changed",
+  "4ea40f0b95a9fa91": {
+    "one": "{count} Plank",
+    "other": "{count} Planks"
+  },
   "4eabbb3622acb3c6": {
     "one": "{count} Ancient Proto Wheat",
     "other": "{count} Ancient Proto Wheat"
@@ -733,6 +837,10 @@
     "one": "{count} Haunted Frog House",
     "other": "{count} Haunted Frog Houses"
   },
+  "508a2823baaffbf9": {
+    "one": "{count} Biscuit",
+    "other": "{count} Biscuits"
+  },
   "50dbde6ea784d808": "Numpad Divide",
   "50df3e1c710f885f": "Order failed",
   "50e721e49c013f00": "w",
@@ -751,9 +859,13 @@
   },
   "518653530449cca8": "Cycle",
   "51b2a33547c6a8ca": "Seal fragments, {amount}",
+  "51e31500c971c0bd": {
+    "one": "{count} Clearance Water",
+    "other": "{count} Clearance Water"
+  },
   "522346dd585b6705": "{value}%",
-  "523278bd3fc628b1": "Previous table region",
   "5242ce0a513a997a": "Stacks",
+  "524ecb55d2808683": "Announce full glade contents",
   "5254595a2539f269": "Key binding",
   "526e0087cc3f254d": "Description",
   "52774637822c236d": "reached",
@@ -769,8 +881,15 @@
   "53ab6d9fe0779bc2": "{sale}, {time} left",
   "53d993c7a1658763": "@GameUI_Stats_NormalGladesDiscovered Small Glades",
   "540b680b23c2e05e": "{name}, {charges}",
-  "54137e3119f0a318": "List the keys live now",
+  "541baf3ef12ae243": {
+    "one": "{count} Drizzle Water",
+    "other": "{count} Drizzle Water"
+  },
   "54356c8ca7f100af": "Engine {number}",
+  "544020472a3a181a": {
+    "one": "{count} Machinery",
+    "other": "{count} Machinery"
+  },
   "544de2f2e35bddc3": {
     "one": "{count} Withered Tree",
     "other": "{count} Withered Trees"
@@ -796,7 +915,6 @@
   "55e0742c14913a6a": "{good}: {delivered} of {required} delivered, {stored} in storage",
   "55fb940579b62f2c": "{count} to choose from",
   "560bebb5ec8d655b": "losses {count}",
-  "566ac3a5d3534d1e": "Tooltip info",
   "56779242abf3e51d": "Section Sign",
   "568102b94d4671e5": "Long compass directions",
   "568348631eee5124": "Decision {number}",
@@ -811,10 +929,19 @@
   "57e400c2c77c3ecc": "resolve {current} to {target}",
   "57fae5308822b51b": "@GameUI_PoroFullTooltip_Header Dirty",
   "57fd7a0cf33f2666": "Selected",
+  "57fed3be9057f9e4": {
+    "one": "{count} Fabric",
+    "other": "{count} Fabric"
+  },
   "58cae5e4942c129e": "Alerts: {list}",
   "58eb9032e3bb83f0": "Left",
   "58edd73d84a5fe31": "Scanner: details of entry",
+  "58f5e6fbc5cb399e": "no change until map edge",
   "5918a52c57299daa": "Current level",
+  "5a00cbb49a5a24f8": {
+    "one": "{count} Pack of Provisions",
+    "other": "{count} Packs of Provisions"
+  },
   "5a34eb932c795d45": "Cannot unpause now",
   "5a3e09902ee33d82": "Unknown glade",
   "5a3f7b15b38b4486": "Wildcard blueprints",
@@ -824,12 +951,17 @@
     "other": "{count} glades revealed"
   },
   "5aaedf21285d8ff1": "No buffer selected",
+  "5aaef8963297f285": {
+    "one": "{count} Root",
+    "other": "{count} Roots"
+  },
   "5ad0f897690ef8d0": "not selected",
   "5b1b04711272fc0e": "rating {rating} of {max}",
   "5b2d39864ca9759e": {
     "one": "{count} Haunted Harpy House",
     "other": "{count} Haunted Harpy Houses"
   },
+  "5bb70cf6ebaaf2d4": "As a reward for gaining Reputation Points, you unlock blueprints: new buildings for you to use to win the game. One is ready to collect now. Press {next} until you hear {stop}, the rewards menu. Pick Blueprints.",
   "5bff48dbc7c524be": {
     "one": "{count} Lurker",
     "other": "{count} Lurkers"
@@ -848,8 +980,20 @@
     "one": "{count} Monastery",
     "other": "{count} Monasteries"
   },
+  "5c94098bc9ae6770": {
+    "one": "{count} Barrel",
+    "other": "{count} Barrels"
+  },
+  "5cf87a3fa58f7be7": {
+    "one": "{count} villager",
+    "other": "{count} villagers"
+  },
   "5d022110068a9a22": "{name}, {danger}",
   "5d045630bc5c7b4b": "{count} {name} placed",
+  "5d1293bfd446087a": {
+    "one": "{count} Skewer",
+    "other": "{count} Skewers"
+  },
   "5d611b94a359b078": "priority {number}",
   "5d699024835167a6": "Connected to {hearths}",
   "5d713d6f8d6d09ee": "SAPI 4",
@@ -859,10 +1003,13 @@
   "5e471f457826d174": "Seal info from any world map menu",
   "5e60ff5ac0ec0f50": "heading",
   "5eb52ff1f52fd208": "{hearth} corrupted by Blightrot",
-  "5eef4936b4e45441": "{key} searches in menus. Press another key",
   "5efcdc8cd93d182d": "Harvesting",
   "5eff871a41f1fc15": "{hearth} fire went out",
   "5f0011d0fee7572c": "Uses no goods",
+  "5f1cde5690d80773": {
+    "one": "{count} Wood",
+    "other": "{count} Wood"
+  },
   "5f336169b06c3483": "Rectangle select",
   "5fa84b435b5b6771": "Navigate up",
   "5fbc75ddd56cff63": "Production time",
@@ -906,8 +1053,13 @@
   "6543430b792e0030": "Stop Rain Engines",
   "654dec30f8c3afc5": "off the map",
   "65a845155482f4a4": "selected, changes: {count}",
+  "65dcb5ecd796d644": "In blast radius: {targets}",
   "66042131f7b533a3": "Tilde",
   "661d882f1495ec87": "key binding",
+  "6635096d5cbca237": {
+    "one": "{count} Coat",
+    "other": "{count} Coats"
+  },
   "6637b88f6e6818d9": {
     "one": "{count} Fallen Harpy Scientists",
     "other": "{count} Fallen Harpy Scientists"
@@ -935,6 +1087,10 @@
   },
   "68752bf62253f655": "returned",
   "68ba98155e798306": "time limit {time}",
+  "68e96b866dc07702": {
+    "one": "{count} Crystalized Dew",
+    "other": "{count} Crystalized Dew"
+  },
   "68f500b57458b182": {
     "one": "{count} Provisioner",
     "other": "{count} Provisioners"
@@ -945,6 +1101,7 @@
   "6960870cff5d9565": "Orders ready to deliver",
   "696f52e5d1794d1b": "Blueprint",
   "6973dddd3ef9cb6a": "blocked",
+  "69fb034e1d9b1055": "{name}, all {amount} selected",
   "6a06fa3455f6f60e": "Cornerstone pick",
   "6a21703e85cd18c0": "Press {next} until {stop}, then {press} on {line}.",
   "6a5a93e77789ca29": "Changes, {time}",
@@ -975,7 +1132,7 @@
     "other": "{count} Harvesters' Camps"
   },
   "6d7f565aac015500": "@GameUI_FarmPanel_FieldsHeader Fields",
-  "6e3f8bb8e5317e98": "needs the previous upgrade",
+  "6e293a8c009e0011": "Waiting",
   "6e795d4d3cc21c5c": "Period",
   "6e86d6c582d6a0f1": "World map menu",
   "6e94fc2106584b2d": "@GameUI_IdleBuildingIconTooltip_Header Idle Building",
@@ -986,6 +1143,10 @@
   "6ed4666b3bdab4ba": "Destroy building or remove resource",
   "6ef6519f9abec3aa": "Building idle",
   "6ef9a0a052850a1f": "{sale}, travel cost {amount} {fuel}, {time}",
+  "6f196c8740117bc9": {
+    "one": "{count} Thunderblight Shard",
+    "other": "{count} Thunderblight Shards"
+  },
   "6f4d957d9dd5bd8d": "Engines stopped",
   "6f9a3776a898c129": "waiting for workers",
   "7002ca8c2930bd55": "All {name} set to priority {value}",
@@ -1048,6 +1209,10 @@
   "74da314917de9767": "No gathering nodes in range",
   "7508386a20565f5c": "tab",
   "755bbc3baea79102": "Keyword removed",
+  "7581918d94b3cf17": {
+    "one": "{count} Amber",
+    "other": "{count} Amber"
+  },
   "75838be85c3c248f": "Speed 2x",
   "75c87d7cc491b367": "Cannot open building",
   "75ef3c04aebef1b2": "{good}, last 5 minutes",
@@ -1064,9 +1229,18 @@
   "774d536e68b64543": "Workers: {count} of {places}",
   "775497239acbb83c": "Created {name}",
   "777b37aaed281179": "{name}, {problem}",
+  "77d7d10ad52041d3": {
+    "one": "{count} Meat",
+    "other": "{count} Meat"
+  },
   "77f52a269eccd1e6": "World Events",
   "7804f7a79a9eee32": "Finished",
+  "78470abde5f3b554": "requires the previous upgrade",
   "7865b7e6b9d241d7": "sw",
+  "7871b480bcded1e5": {
+    "one": "{count} Training Gear",
+    "other": "{count} Training Gear"
+  },
   "78817aa291c95b7e": {
     "one": "{count} Small Encampment",
     "other": "{count} Small Encampments"
@@ -1084,6 +1258,10 @@
   "79f93dfff4e19198": "The Blightstorm passes over the world",
   "7a1ec9fe6c3b483f": "Workers",
   "7a7418f0412f850d": "Planting",
+  "7aa8bf4d3bccf954": {
+    "one": "{count} Pack of Building Materials",
+    "other": "{count} Packs of Building Materials"
+  },
   "7ad8dbe5dbed0dcd": "letters",
   "7af4dbedf2fa4ffb": "@WorldUI_ModifierPickPopup_Type_Positive Positive",
   "7af5e948aab802ca": "Placement ended",
@@ -1129,9 +1307,16 @@
   "7f09fbda00239c1f": "workers required: {workers}",
   "7f692bc6ed459316": "southwest",
   "7f9b14bb981bf08b": "Toggle tree mark",
+  "8042496ee2597c1e": {
+    "one": "{count} Resin",
+    "other": "{count} Resin"
+  },
+  "80cbce7128bd313f": {
+    "one": "{count} Brick",
+    "other": "{count} Bricks"
+  },
   "80f2d0366b04000c": "Comma",
   "80ff0c0642276f66": "{name} is off",
-  "8116f24b1ebd9a12": "Embark status and the way to the last town",
   "81c3ef68524c4edf": "Numpad 9",
   "81cd94832b0f94f3": "Delivered: {delivered} of {good}",
   "821f983459b6cfc9": "collapsed",
@@ -1154,7 +1339,7 @@
     "other": "{count} Weavers"
   },
   "84f41b6195d245b7": "{name} inactive",
-  "852edc7584219b50": "These go back to default: {names}",
+  "851a7bb15bc823f3": "Scanner: quick info on entry",
   "85808df2b0c41272": {
     "one": "{count} Press",
     "other": "{count} Presses"
@@ -1165,6 +1350,7 @@
     "one": "{minutes} min ago",
     "other": "{minutes} min ago"
   },
+  "85a567982d2125a6": "Embark status and direction to the last town",
   "869c25668a204c41": "{order}, delivered",
   "86b1c5829812568c": "Glade revealed",
   "86d4b67bc1cd7697": "Direction to bookmark",
@@ -1178,6 +1364,7 @@
   "87a18dab35f19d50": "Highest priority for all of this kind",
   "87bf2bc08589f0bd": "Voice",
   "87ca528b4462ef03": "Construction Sites",
+  "87da603b7b7bb813": "Previous heading",
   "87e42002709cfb5a": {
     "one": "{count} Totem of Denial",
     "other": "{count} Totems of Denial"
@@ -1187,12 +1374,15 @@
   "883361d5d682a157": "Right",
   "889969817ea39d83": "{species} {population}, resolve {resolve} of {threshold}",
   "88b04dfd984f00ab": "{name} delivered. Reward: {reward}",
+  "88b203dcc83ccd7a": {
+    "one": "{count} Reed",
+    "other": "{count} Reed"
+  },
   "894db13e7220e389": "{ability}, {locked}",
   "8964bcbe82ecf903": {
     "one": "{count} Blight Post",
     "other": "{count} Blight Posts"
   },
-  "89adab4c62d19df8": "Impatience grows",
   "89b6aaf5c5bafb81": "{good} for {price}, {cost_label} {cost}, {time_label} {time}",
   "89cf64c452e45be3": {
     "one": "{count} Haunted Cooperage",
@@ -1209,21 +1399,24 @@
   },
   "8a5e6355730ac925": "Blueprint available",
   "8a7843789f8d740a": "Plus",
-  "8a8ae8d4681434b9": "{key} is used by {other}. Press it again to take it, or press another key",
   "8a91c3ae834fb990": "Random seed",
   "8aa318eb7eaa233a": "Insert",
   "8abbb4bc7c751c40": "Move the cursor to each scanner entry",
+  "8ad2b37e76e734cb": {
+    "one": "{count} Boots",
+    "other": "{count} Boots"
+  },
   "8ae8862ffc193dab": "@GameUI_Stats_DangGladesDiscovered Dangerous Glades",
   "8b0405c22241573f": "Speed 1.5x",
   "8b4654b8e308b279": "Active effects",
   "8b47045eb7b8ca42": "cancelled",
-  "8b63228c7e708904": "{relic} grows worse in {time}",
   "8b9507f57685b278": "Name: {name}",
   "8b9e3413a5a500ac": "from needs {current}, max {max}",
   "8bace123c06218bc": "{header}, possible",
   "8bdc11405e7ea1df": "No blueprint this expedition",
   "8bec262fd9b1ea10": "Removed: {name}",
   "8bfdb93cafaa9147": "Keywords",
+  "8c0d2b6f0d574eb9": "{altar}, charges at {reputation} reputation",
   "8c190a3c07e06cdd": "In storage",
   "8c35e2b5f59de734": "No running engines",
   "8c3b1e3c9ff66910": {
@@ -1253,10 +1446,6 @@
   "8e37953d23daca5f": "Value",
   "8e4e13bece7e15ae": "Wanted by: {species}",
   "8e5ea509893e6dfd": "Tabs",
-  "8ea2ef5a43ed8925": {
-    "one": "times {count}",
-    "other": "times {count}"
-  },
   "8ec3092cc381b9f9": "{x}, {y}",
   "8eddda868fa5acb0": "Seal candidate",
   "8eddde9b019c14cd": "Seal info",
@@ -1288,6 +1477,10 @@
   "92340695899bd2d8": "Active",
   "923b13b59420a08e": "Biomes",
   "923dd231dfa50127": "Construction complete",
+  "92458ca46003d61f": {
+    "one": "{count} Wine",
+    "other": "{count} Wine"
+  },
   "926047678efc5299": "Keys: {keys}. {press} sets a new key, {secondary} adds, clears or resets",
   "9272377b595132a0": "Previous review buffer",
   "9294e05a6da46177": {
@@ -1362,9 +1555,19 @@
   "9ad9719831ddfbb2": "Next species",
   "9af03bb306575930": "Workers not needed",
   "9afb3c792757d751": "ready: {action}",
+  "9b2a9df6914642e0": "You can now press {map} to resume the game, or {anywhere} from inside a menu. If you press the numbers 1 through 4, you control the speed at which time flows.",
   "9bbca064441fc60e": "{count}{direction}",
   "9bc8ae402fc2e198": "{buffer}: empty",
+  "9bd2b2872e3ec679": {
+    "one": "{count} Scroll",
+    "other": "{count} Scrolls"
+  },
+  "9be7ab384fb8e9f5": "{relic} worsened",
   "9befa3c6323990ca": "Minus",
+  "9bf2a17972239cb2": {
+    "one": "{count} Insect",
+    "other": "{count} Insects"
+  },
   "9c006b70dc607901": "{count} {race}",
   "9c1302b26341d804": "Show related goods",
   "9c1b398ec53e8aed": "No Blightrot Cysts",
@@ -1396,7 +1599,6 @@
   "9f377c66c7f2ca12": "Ruins",
   "9f5cac3cf2edba63": "Nothing found",
   "9f6cadd57edfe0cd": "No settlements yet",
-  "9f760ab207394414": "Waiting for you",
   "9f816513e5302c9f": {
     "one": "{count} Cellar",
     "other": "{count} Cellars"
@@ -1404,6 +1606,7 @@
   "9ff31dcac89f11fc": "@Label_Relic_Reward REWARD",
   "9ff89eb345663007": "1.5x",
   "a048e640908046be": "1x",
+  "a06a1a1b7903b694": "falling to {target}",
   "a08f29e9c59c0e44": "Move cursor south-east",
   "a09d068afdf42c0c": "Next part of the screen",
   "a0b6d61e7591e080": {
@@ -1414,6 +1617,7 @@
     "one": "{count} Large Abandoned Cache",
     "other": "{count} Large Abandoned Caches"
   },
+  "a0bd1339aa6bcb13": "It is almost upon us, so no caravans are allowed to embark. Press {end} to finish the cycle.",
   "a10d1b819c4df0c3": "Season changed",
   "a1472bc1ea04bb5e": "@GameUI_SleepingIconTooltip_Header Inactive",
   "a14cd82d509059b3": {
@@ -1421,8 +1625,16 @@
     "other": "{count} Forgotten Temples of the Sun"
   },
   "a18745121bb8af6d": "Version {version}",
+  "a18ecac95d7ec8f4": {
+    "one": "{count} Porridge",
+    "other": "{count} Porridge"
+  },
   "a1d9188021783121": "Scanner plays a direction beep",
   "a1d963c513c860da": "{species} {population}, resolve {resolve}",
+  "a23bf8ffac5db16f": {
+    "one": "{count} Pottery",
+    "other": "{count} Pottery"
+  },
   "a24844a17f8d8aae": "@GameUI_BuildingPanel_Tab_Effects Effects",
   "a258209457908b7b": "Editing {label}, {value}",
   "a2d46e5cee2a7ecf": "Num Lock",
@@ -1438,15 +1650,25 @@
   "a3b433f5b2416c00": "Cannot remove trees",
   "a412b0b361bc60e5": "on. {points}",
   "a424e33d90931d1e": "Locked",
+  "a43fb2aaf98c4f31": "not enough points",
   "a4cdf288061e0def": "Loaded {name}",
   "a546e8b46ba16a37": {
     "one": "{count} Fallen Bat Miners",
     "other": "{count} Fallen Bat Miners"
   },
+  "a569b9b2250fe323": "threat",
   "a595e165e94aa2ad": "Villagers killed: {count}",
   "a5e3133c5fbfa53e": "Right Parenthesis",
   "a60986e5b9542285": "Mark mode, rectangle",
   "a656107e99c71dea": "Statistics",
+  "a69071b8cbb01289": {
+    "one": "{count} Waterskin",
+    "other": "{count} Waterskins"
+  },
+  "a6bad82a3569bb8b": {
+    "one": "{count} Ground Bait",
+    "other": "{count} Ground Bait"
+  },
   "a6d2fc5bec915669": {
     "one": "{count} Market",
     "other": "{count} Markets"
@@ -1475,6 +1697,11 @@
   "a91069147f9bd924": "Hash",
   "a91d00879a3d42df": "Delete category",
   "a95ef0c91be9154a": "Keyword added",
+  "a994ef248bf69929": "{positive} positive in {drizzle}, {negative} negative in {storm}",
+  "a9f851385067ce56": {
+    "one": "{count} Berry",
+    "other": "{count} Berries"
+  },
   "aa079270e0782a9c": {
     "one": "{count} Supplier",
     "other": "{count} Suppliers"
@@ -1494,6 +1721,7 @@
     "one": "{count} Forum",
     "other": "{count} Forums"
   },
+  "aab542ddcc214137": "Nothing in blast radius",
   "aac8e4504b43a1a7": "Danger unknown",
   "aafdf428fd0256ea": "Add category",
   "aaff401758a6b8c4": "Start cleared",
@@ -1526,6 +1754,10 @@
   },
   "ad07a99b29ef3cba": "{text} {hint}",
   "ad408badec7a0dcd": "net {amount}",
+  "ad560d6b9d7e0231": {
+    "one": "{count} Tea",
+    "other": "{count} Tea"
+  },
   "ad5f59343e097c3f": {
     "one": "{count} Overgrown Stone Node (Small)",
     "other": "{count} Overgrown Stone Nodes (Small)"
@@ -1581,8 +1813,13 @@
   "b1b1bdb480c61d07": "link",
   "b1dda6b5c3e4528d": "Building placement",
   "b1e966dd75453f69": "Close this list",
+  "b207e525c24fae63": {
+    "one": "{count} Stone",
+    "other": "{count} Stone"
+  },
   "b26e43074a2a6ab2": "Cannot be attacked",
   "b2c9a2074f9b67b5": "Effect: {effect}",
+  "b2df6e47cf625731": "adding one more raises hostility",
   "b2e5773c04cd5024": "Buys: {goods}",
   "b329ff7877fe5dfa": "needs a geyser",
   "b336ab6f7d14464f": "Planting time",
@@ -1594,13 +1831,19 @@
     "one": "{count} Toolshop",
     "other": "{count} Toolshops"
   },
+  "b46c9ad501389a41": "{name} (living here)",
   "b4aade112a87878d": "Navigate right, or increase",
   "b4ae108b3a460796": "No tracked orders",
   "b4b2a07c3cf41b32": {
     "one": "{count} Leech Broodmother (Large)",
     "other": "{count} Leech Broodmothers (Large)"
   },
+  "b4bd13e7d136b3b1": "Impatience increased",
   "b4dc66dde806261b": "off",
+  "b515b0f1c9e3d1d3": {
+    "one": "{count} Plant Fiber",
+    "other": "{count} Plant Fiber"
+  },
   "b53557b24e111e0f": "no limit",
   "b595b214b5d4865e": "2x",
   "b59629af313134d1": "toggle",
@@ -1610,6 +1853,10 @@
     "one": "{count} Herb Garden",
     "other": "{count} Herb Gardens"
   },
+  "b68f641166938f4e": {
+    "one": "{count} Egg",
+    "other": "{count} Eggs"
+  },
   "b6d9589aaf33d3f4": "Engines already stopped",
   "b7b350de7a72a859": {
     "one": "{count} Stone Node (Small)",
@@ -1618,7 +1865,6 @@
   "b7caccf4297631f7": "Bait mode",
   "b7db43263060ba4a": "Total {value}",
   "b7ed8245ce214dcd": "Experience: {exp} of {target}",
-  "b81107532e7450da": "Glade event about to grow worse",
   "b86d11af79188e58": "Down",
   "b890387da0b93114": {
     "one": "{count} Scribe",
@@ -1626,8 +1872,11 @@
   },
   "b8bd0f35de83388b": "{need}, {species}",
   "b8d31e852725afb1": "on",
-  "b8d98dc47e4a6530": "{altar}, next at {reputation} reputation",
   "b90583e5435b925c": "{name} cannot be moved",
+  "b93e90796387c34b": {
+    "one": "{count} Pack of Luxury Goods",
+    "other": "{count} Packs of Luxury Goods"
+  },
   "b9857dd41850d6c8": "not allowed here",
   "b9ccedc66316799a": "no longer there",
   "b9d46693ef68949b": "Navigate down",
@@ -1656,7 +1905,10 @@
   "bcf3b68e507478b9": "{glade}: {contents}",
   "bd422d509b125078": "{name} removed",
   "bd60a620676604bc": "{text}. {news}",
-  "bd7893be9eed7e4a": "Say everything the glade holds",
+  "bd6d407a1ea48c1d": {
+    "one": "{count} Copper Ore",
+    "other": "{count} Copper Ore"
+  },
   "bda9bbc2cb205e0b": "Free housing",
   "bdbfc729c8b204ac": "No fishing ponds in range",
   "bdd254b65baac169": "Build",
@@ -1673,17 +1925,15 @@
   },
   "bec1ca56d8e5c8e3": "All raw food",
   "becfc2410ef235bb": "Already settled",
-  "bf17edfa7ec1edc5": {
-    "one": "{name}, {count} time",
-    "other": "{name}, {count} times"
-  },
   "bf98116896a845a3": "Open orders",
+  "c001caa85382fbec": "Now, you will have to build a Woodcutters' Camp. Press {next} until {stop}, type the building's name and press {press}. Then choose a place with the arrow keys and press {place}. The read me has more building instructions. The rest of this tutorial involves completing orders, which you can open with {orders}. This is the last tooltip.",
   "c014ee37d0d80ca2": "ready in {time}",
   "c05c69fe7e2b84c8": "{ore}, {charges} of {max} charges",
   "c0750c7a0129aa78": "Effect: {effect}, workers needed: {workers}",
   "c08431714df238ca": "Remove worker",
   "c0866595ce473e6e": "Favored",
   "c0d7282c155c245d": "{number}, {reason}, {offer}",
+  "c0e9350dc1677f23": "Placing {name}. {key} sets one corner, {key} again fills the area up to the cursor",
   "c0feb1903003f748": {
     "one": "{count} Grasscap Mushrooms (Small)",
     "other": "{count} Grasscap Mushrooms (Small)"
@@ -1719,6 +1969,7 @@
   "c273ea40b157fd8a": "Tracked",
   "c2aaefab7732708e": "Owned upgrades",
   "c2e2dc33ffa68a0f": "Quick summary, from anywhere",
+  "c2e98b2756bdec7c": "List available keys",
   "c33587e62b14a6c0": "Resolve for reputation",
   "c339bf736e4a210b": "Perks",
   "c352dcada2e34880": {
@@ -1740,6 +1991,10 @@
   "c4a6a950dd2d74b0": {
     "one": "{count} Lizard House",
     "other": "{count} Lizard Houses"
+  },
+  "c4e74eba7cc93699": {
+    "one": "{count} Scale",
+    "other": "{count} Scales"
   },
   "c4f2663a1ad39ee6": "Small Glade",
   "c5103b8a6be56d7f": "nw",
@@ -1772,7 +2027,6 @@
   "c8fa282cb8a40f16": "Mod is up to date",
   "c9129025bd3ff652": "Sort by",
   "c91da2e0203bbe90": "Alt",
-  "c92063f7721e5eb8": "You offer {offer}, you take {asked}, {state}",
   "c985d5648f5f8978": "{building} (no blueprint)",
   "c9a2fabf7184e253": "Locked, requires {order}",
   "c9c66fa6819a243a": "@GameUI_BuildingPanel_SleepButton_Label_Sleep Deactivate",
@@ -1814,14 +2068,23 @@
     "one": "{count} Clay Node (Large)",
     "other": "{count} Clay Nodes (Large)"
   },
+  "ce67343afbd3a8c9": "Glade event threat triggered",
   "ce68e223b5fc3a47": "{count}/{max}: {workers}",
+  "ce7749054ad867a6": {
+    "one": "{count} Vegetable",
+    "other": "{count} Vegetables"
+  },
+  "ce8eb095ab0fd99e": "Game screens",
+  "cedd489e2344a808": "Will be reset to default: {names}",
   "cefc9eb18de588ea": "Not met: {needs}",
   "cf0de7ae141eb580": {
     "one": "{count} Dead Leviathan",
     "other": "{count} Dead Leviathans"
   },
   "cfe08e7496187f02": "No entrance",
+  "cff2749704c1269a": "uses reserve points",
   "d0329347ea974d9c": "{name}, all {amount} offered",
+  "d072748644304cd0": "At least {amount}: {met} of {total} villagers",
   "d08cf97d1bb1ff7b": "Numpad 8",
   "d0c3c7d638cf851f": "@WorldUI_ModifierPickPopup_Type_Negative Negative",
   "d1022618b99a974b": "inactive",
@@ -1844,12 +2107,17 @@
   },
   "d248676ace66ae29": "May sell: {goods}",
   "d258c612c1364afa": "{recipe}, better, you have {owned}",
+  "d264d1d9cbc1c6b4": "Next heading",
   "d2771b845701b6c4": "Go to species and free workers",
   "d2b436fa3d80c9ea": {
     "one": "{count} minute",
     "other": "{count} minutes"
   },
   "d2c5ddd1306e8e74": "Serves {need}",
+  "d2d75f424d37a2e4": {
+    "one": "{count} Ale",
+    "other": "{count} Ale"
+  },
   "d2e6fb5e42c95dcb": "@GameUI_TraderPanel_PickedAmount Amount",
   "d31a82f683cb1adf": "Species resolve, from anywhere",
   "d31eada855b36e2d": {
@@ -1862,6 +2130,10 @@
     "other": "{count} Fallen Lizard Hunters"
   },
   "d37028741b2f610d": "Go to species",
+  "d3a96c9ffb093d0e": {
+    "one": "{count} Food Stockpile",
+    "other": "{count} Food Stockpiles"
+  },
   "d3de13dc2e381aaa": "Stage {number} of {count}",
   "d3f9533d4d14486d": "Charges",
   "d4f4bdb0db18863f": "No building here",
@@ -1875,11 +2147,11 @@
   "d539eee8e2b07b9e": "Read coordinates with every tile",
   "d57a182f4f4258c3": "@MenuUI_Options_GeneralTab General",
   "d5880be7992466d7": "new dialogue",
+  "d58a606f2f1d2da5": "Blueprints at {reputation} reputation",
   "d590f21640cabdce": {
     "one": "{count} Cornerstone Forge",
     "other": "{count} Cornerstone Forges"
   },
-  "d598026a9cbc6050": "Windows",
   "d59fed5994bc08ff": "{text}, {list}",
   "d5d445b27c826bed": {
     "one": "{count} Beanery",
@@ -1889,6 +2161,8 @@
     "one": "{count} Smelter",
     "other": "{count} Smelters"
   },
+  "d62bd9bf51d60b43": "{key} is used by {other}. Press it again to reassign it, or press another key",
+  "d642c4c733b168ec": "Neglecting your village will increase the Queen's Impatience and bring her wrath upon you. You will lose the game if the impatience bar fills.",
   "d64fc1fac6e30ead": {
     "one": "{count} Moss Broccoli Patch (Large)",
     "other": "{count} Moss Broccoli Patches (Large)"
@@ -1913,6 +2187,7 @@
   "d892d4a078358c95": "No buildings with worker slots",
   "d895f2fe7fb59b98": "Sacrifice stopped",
   "d897dc5535bb6bbb": "Enter the Citadel",
+  "d924d711d4671db1": "Placing {name}. {key} sets the start, {key} again places up to the cursor",
   "d927bffe1e72e1d8": "Open trends",
   "da219ffb639c62f0": {
     "one": "{count} Shelter",
@@ -1932,6 +2207,10 @@
     "other": "{count} Moss Broccoli Patches (Small)"
   },
   "db515c630ab1d80f": "Move cursor left",
+  "dbe70d913747137a": {
+    "one": "{count} Tool",
+    "other": "{count} Tools"
+  },
   "dc29c7c0eefb4499": "no voice",
   "dc365e79d41cfae1": "north",
   "dc4956b8d4159009": "Time summary",
@@ -1945,11 +2224,14 @@
   "dcc10bfd55acda92": "Everywhere",
   "dcc839a4015c4b7d": "View",
   "dcd1d5223f73b3a9": "Name",
+  "dcedbead168a7121": {
+    "one": "{count} Salt",
+    "other": "{count} Salt"
+  },
   "dd11607d505a07db": "Blightrot: {percent}%",
   "dd3ae19575a80e15": "{name}: {way}",
   "ddbd1f4a8b2bf3ac": "Scanner: return cursor to where it was before the jump",
   "dde5f71d6c936233": "Marked {name}",
-  "de02e744461324b2": "{relic} grows worse",
   "de8d113c83f33569": {
     "one": "{count} Manufactory",
     "other": "{count} Manufactories"
@@ -1963,9 +2245,13 @@
   "df1359d0185c7bbb": "Unknown Places",
   "df31d1ce73744c9e": "Hostility decreased to level {level}",
   "df498282bede20a9": "Includes",
+  "dfbb0c8007d1698f": {
+    "one": "{count} Pack of Trade Goods",
+    "other": "{count} Packs of Trade Goods"
+  },
   "dfecea6c2c2ba0a4": "The last threat repeats",
+  "e016c29879395fd3": "Hex details",
   "e030799df30efbdb": "No worker slots",
-  "e0385836ec39cd9f": "Move cursor to the event's place",
   "e03fcae454dfee38": "{name} moved",
   "e09fe5fc21622232": "@GameUI_TopicsHUD_Header Read More",
   "e0bc56b6dedeb9ee": {
@@ -1973,10 +2259,14 @@
     "other": "{count} Giant Stormbird's Nests"
   },
   "e0ce748a26454410": "No range info",
-  "e0d30da6ff012c65": "Placing {name}. {key} marks one corner, {key} again fills to the cursor",
   "e0d98dc324387a54": "slider",
+  "e0e1aa3357221c0f": "Produce {good}",
   "e14845bc7fa666a1": "Jump to first item",
   "e159b06187d369a0": "Paused",
+  "e199582fcf4e1ec9": {
+    "one": "{count} Enriched Fuel",
+    "other": "{count} Enriched Fuel"
+  },
   "e1c8294c3a39e84e": "Rain Engine info",
   "e1e4b5b4254abeeb": {
     "one": "{count} Woodcutters' Camp",
@@ -2009,8 +2299,16 @@
     "other": "{count} Greenhouses"
   },
   "e3ab394408d990a3": "Order completed",
+  "e3b7d1a4df82c1d7": {
+    "one": "{count} Jerky",
+    "other": "{count} Jerky"
+  },
   "e3e2ba553ebe7ec4": "{season}, {time} remaining, Year {year}",
   "e3f938dcee8be9c7": "{building} idle",
+  "e4980fe47c538e15": {
+    "one": "{count} Sea Marrow",
+    "other": "{count} Sea Marrow"
+  },
   "e49b6458becd0c3e": "entrance {side}",
   "e4bb9f1ece9af926": "Start",
   "e4becc89701492a5": {
@@ -2022,6 +2320,7 @@
     "other": "{count} Stamping Mills"
   },
   "e4e0ad89ee1039aa": "Let's try to install Rainpunk Engines in this Toolshop. Its panel is open. Press {next} until {stop}, then {press} on the button that connects the pipes.",
+  "e4f0cd03c7e5f807": "{need}, {amount} available",
   "e574b8275c4b2532": {
     "one": "{count} Dark Gate",
     "other": "{count} Dark Gates"
@@ -2043,9 +2342,14 @@
   "e6704dddcf10b96a": "Penalty improves: {part}",
   "e67463370e8fcb5d": "no match for {query}",
   "e67ab71482f104c5": "fertile soil marker",
+  "e68403e1e0e173a2": "Welcome to Against the Storm! You are now in tutorial mode. You can press Continue to dismiss these tutorial boxes, though you will have to wait for the animations to finish. Now, explore your new settlement with the arrow keys.",
   "e6f7a57919de9fb2": "Cycle info",
   "e6fa3678b748a8fe": "Stage {number}",
   "e72dc84977292198": "Bait",
+  "e735cebe2fb78300": {
+    "one": "{count} Ancient Tablet",
+    "other": "{count} Ancient Tablets"
+  },
   "e7534aa1236e4646": "Trader departed",
   "e7940cf6babedf18": "geyser marker",
   "e7aa07381c77ec70": {
@@ -2059,6 +2363,7 @@
   },
   "e88ac42603f6e6b4": "can afford an upgrade",
   "e890d070811be020": "@GameAlerts_HUD_Header Alerts",
+  "e898bd0633e1f0de": "Glade event threat warning",
   "e8a2150fe22d9d31": "Worker summary",
   "e8e15da8d17ae6c7": "While working: {effect}",
   "e978b00de465a271": "Search results",
@@ -2076,6 +2381,10 @@
     "one": "{count} Druid's Hut",
     "other": "{count} Druid's Huts"
   },
+  "eaee487d5d971260": {
+    "one": "{count} Dye",
+    "other": "{count} Dye"
+  },
   "eb33327fd7bc0efd": {
     "one": "{count} Brickyard",
     "other": "{count} Brickyards"
@@ -2084,6 +2393,7 @@
   "eb52a3c2d6b4a7e8": "Own limit",
   "eb5cfb73677d98eb": "Places",
   "eb6a258a811edacf": "Consumption allowed",
+  "eb770ccdbade8a3a": "rising to {target}",
   "eb7e2499897346fa": "Fulfilled with {good}",
   "eba4a6e1a4b77030": "Move cursor north",
   "ebbb3d497625e068": "Skip up to the next different tile",
@@ -2094,7 +2404,6 @@
   "ebe5c2b712e11bd8": "{action}: {keys}",
   "ec2c09e5a94db658": "{relic}, {time} left",
   "ec3625e75e39ca86": "Queen's Hand trial complete",
-  "ec8b0c8e1efe7a56": "Glade event grows worse",
   "ec9fbb9cd9ba961b": "Cutscene",
   "ecaaf6cc3790d5ce": {
     "one": "{count} Spectral Stag",
@@ -2114,7 +2423,6 @@
     "other": "{name} x{count}"
   },
   "edc843e36ef77eca": "Distance at which the beep fades out",
-  "edce70cca8ad4701": "under way",
   "ede76a47060bf7df": "combo box",
   "ee1ae22b445cf1cc": "Underscore",
   "ee3e53653f5be750": "{buffer}: {item}",
@@ -2149,15 +2457,19 @@
   "f19badb6df2335de": "Rewards: {rewards}",
   "f2076485bdfd48e2": "Jump to last item",
   "f21ada92aa118282": "Next activation at {reputation} reputation.",
+  "f25f9131c3c33642": {
+    "one": "x{count}",
+    "other": "x{count}"
+  },
   "f2647154b36fd533": "Voice settings",
   "f27b2c21b82b123e": "@GameUI_RecipesPopup_SearchType_Result Product",
   "f27d83882a4e8db8": "{amount} built",
-  "f28714aa4b510b09": "Next table region",
   "f2a0f498f53cabd5": {
     "one": "{count} second",
     "other": "{count} seconds"
   },
   "f2b06dceaabceea3": "Completed, reward not collected",
+  "f2c472a2980c0561": "Not enough: {goods}",
   "f34ba9fc922c5020": "Random name",
   "f34f5880a691d3be": {
     "one": "{count} Road Sign",
@@ -2168,6 +2480,10 @@
     "other": "{count} Brick Ovens"
   },
   "f3b7e4cc9906d553": "limit {limit}",
+  "f3cbcef9f56b524d": {
+    "one": "{count} Pipe",
+    "other": "{count} Pipes"
+  },
   "f3dd1f876dde80cb": "{voice} (not running)",
   "f3e7731b5b325b7e": {
     "one": "{count} Archaeological Excavation",
@@ -2235,6 +2551,10 @@
   "f98dc6b2abf96d96": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
   "f9a0ceda52dc64be": "{race}, {profession}",
   "f9a33d5112d609a8": "Scanner: previous subcategory",
+  "fa074c82253431bb": {
+    "one": "{count} Copper Bar",
+    "other": "{count} Copper Bars"
+  },
   "fa0d6b7a0b75eea7": {
     "one": "{count} Archaeological Reconstruction",
     "other": "{count} Archaeological Reconstructions"
@@ -2280,7 +2600,6 @@
   "fd1190c8fbf150fa": "Bookmark set",
   "fd3400d0aa05cc04": "Tracked deeds",
   "fd3e1e68f152b84c": "low interest",
-  "fd45091096f62ace": "Hearth ignited or gone out",
   "fd9d6f1776fe21d8": "Expedition departed",
   "fe02680f247961a1": "Announcements",
   "fe27a0074660ecc8": "Burning {good}",
@@ -2289,6 +2608,11 @@
     "other": "{count} Leech Broodmothers (Small)"
   },
   "fea4e95b43860c07": "in {season}",
+  "fec7d6a050c30127": "Move cursor to the event's location",
+  "feca4c4c6d4b8c51": {
+    "one": "{count} Fish",
+    "other": "{count} Fish"
+  },
   "fedfa7cb70fa518c": {
     "one": "{count} Blood Flower (Clone)",
     "other": "{count} Blood Flowers (Clone)"
@@ -2320,5 +2644,9 @@
     "other": "{count} Foragers' Camps"
   },
   "ffc63b4735104e67": "Marked, glade edge",
-  "ffc6432c6740c88b": "No longer there"
+  "ffc6432c6740c88b": "No longer there",
+  "fff9cecb0dbd0722": {
+    "one": "{count} Fertilizer",
+    "other": "{count} Fertilizer"
+  }
 }

@@ -95,6 +95,12 @@
   "plurals.deposit.Universal Node Dewberries - Small": {
     "other": "{count} Harmatszem bokor (kicsi)"
   },
+  "plurals.deposit.Universal Node Leather - Big": {
+    "other": "{count} Vízi kósza bőre (nagy)"
+  },
+  "plurals.deposit.Universal Node Leather - Small": {
+    "other": "{count} Vízi kósza bőre (kicsi)"
+  },
   "plurals.deposit.Universal Node Mushroom Deposit - Big": {
     "other": "{count} Vérzőfog gomba (nagy)"
   },
@@ -1366,5 +1372,245 @@
   },
   "plurals.relic.Wildfire": {
     "other": "{count} Futótűz"
+  },
+  "plurals.building.Mine": {
+    "other": "{count} Bánya"
+  },
+  "plurals.building.Plantation": {
+    "other": "{count} Ültetvény"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "{count} Kis gazdaság"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "{count} Füvészkert"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "{count} Gejzírszivattyú"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "{count} Kis raktár"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "{count} Csizma"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "{count} Kabát"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "{count} Hordó"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "{count} Agyagedény"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "{count} Vizestömlő"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "{count} Gyanta"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "{count} Bőr"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "{count} Alga"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "{count} Növényi rost"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "{count} Pikkely"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "{count} Nád"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "{count} Gyógynövény"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "{count} Liszt"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "{count} Gabona"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "{count} Tisztítótűz"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "{count} Futótűz-esszencia"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "{count} Szén"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "{count} Tengervelő"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "{count} Viharos víz"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "{count} Derült víz"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "{count} Szemerkésvíz"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "{count} Olaj"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "{count} Agyag"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "{count} Kő"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "{count} Szövet"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "{count} Tégla"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "{count} csomag építőanyag"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "{count} Cső"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "{count} Deszka"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "{count} Műtrágya"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "{count} Porított csali"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "{count} csomag termény"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "{count} Szerszám"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "{count} Alkatrész"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "{count} Fa"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "{count} csomag luxuscikk"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "{count} Rézrúd"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "{count} Rézérc"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "{count} Só"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "{count} Élelemcsomag"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "{count} Gomba"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "{count} Szikraharmat"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "{count} Tüzelőrúd"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "{count} csomag kereskedelmi áru"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "{count} Dúsított tüzelő"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "{count} Tekercs"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "{count} Tekercs"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "{count} Gyökér"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "{count} Zöldség"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "{count} Hal"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "{count} Hús"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "{count} Tojás"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "{count} Rovar"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "{count} Bogyó"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "{count} Szárított hús"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "{count} Zabkása"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "{count} Rablóhús"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "{count} Péksütemény"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "{count} Paszta"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "{count} Pite"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "{count} Savanyúság"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "{count} Borostyán"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "{count} Kristályos harmat"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "{count} Festék"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "{count} Sör"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "{count} Ősi tábla"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "{count} Élelemkészlet"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "{count} Gépezet"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "{count} Ereklye"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "{count} Tea"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "{count} Kiképző felszerelés"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "{count} Bor"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "{count} Tömjén"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "{count} Ménkűüszögszilánk"
   }
 }

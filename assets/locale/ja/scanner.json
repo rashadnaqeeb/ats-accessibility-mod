@@ -44,6 +44,7 @@
   "scanner.bind.distance": "スキャナー：項目までの距離と方角",
   "scanner.bind.return": "スキャナー：カーソルを移動前の場所に戻す",
   "scanner.bind.search": "スキャナー：名前で検索",
+  "scanner.bind.info": "スキャナー：項目の簡易情報",
   "scanner.bind.details": "スキャナー：項目の詳細",
   "scanner.settlement.construction": "建設現場",
   "scanner.settlement.attention": "要対応",

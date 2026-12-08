@@ -1,9 +1,16 @@
 {
   "guidance.tutorial.with_hint": "{text} {hint}",
+  "guidance.tutorial.not_yet": "Bekle",
   "guidance.tutorial.wait": "Bekle, öğretici hazır değil",
   "guidance.tutorial.none": "Öğretici yönergesi yok",
-  "guidance.tutorial.text.time": "Devam etmek için haritada {map} tuşuna veya herhangi bir yerde {anywhere} tuşuna bas.",
+  "guidance.tutorial.text.camera": "Against the Storm'a hoş geldin! Şu anda öğretici modundasın. Öğretici kutularını kapatmak için Devam et düğmesine basabilirsin ancak animasyonların bitmesini beklemen gerekir. Şimdi ok tuşlarıyla yeni yerleşimini keşfet.",
+  "guidance.tutorial.text.impatience": "Köyünü ihmal etmek, Kraliçe'nin Sabırsızlığını artırır ve Kraliçe'yi öfkelendirir. Sabırsızlık çubuğu dolarsa oyunu kaybedersin.",
+  "guidance.tutorial.text.reputation": "Sorumluluklarını yerine getirmek, kasabanın İtibar seviyesini artırır, yeni binaların kilidini açar ve sonunda seni zafere götürür. Bu iki değeri istediğin an öğrenmek için öğretici kutularının dışındayken {map} tuşuna, içindeyken {anywhere} tuşuna bas. Daha fazla ayrıntı için haritada {stop} bölümünü duyana kadar {next} tuşuna bas.",
+  "guidance.tutorial.text.blueprint": "İtibar Puanı kazanma karşılığında ödül olarak planların, yani oyunu kazanmak için kullanabileceğin yeni binaların kilidini açarsın. Şu anda alabileceğin bir plan var. Ödül menüsü olan {stop} bölümünü duyana kadar {next} tuşuna bas. Planlar satırını seç.",
+  "guidance.tutorial.text.time": "Artık oyunu devam ettirmek için {map} tuşuna, bir menünün içindeyken {anywhere} tuşuna basabilirsin. 1 ile 4 arasındaki sayı tuşları zamanın akış hızını belirler.",
+  "guidance.tutorial.text.wood": "Şimdi bir Oduncu Kampı inşa etmen gerekiyor. {stop} bölümüne gelene kadar {next} tuşuna bas, binanın adını yaz ve {press} tuşuna bas. Sonra ok tuşlarıyla bir yer seç ve {place} tuşuna bas. Modun beni oku dosyasında inşa etmeyle ilgili daha fazla bilgi var. Öğreticinin geri kalanında görevleri tamamlayacaksın. Görevleri {orders} tuşuyla açabilirsin. Bu, son öğretici kutusu.",
   "guidance.tutorial.text.engines": "Hadi bu Alet Dükkânı'na Yağmur Suyu Motorları kurmayı deneyelim. Binanın paneli açık. {stop} bölümüne gelene kadar {next} tuşuna, sonra boruları bağlama düğmesi üzerinde {press} tuşuna bas.",
+  "guidance.tutorial.text.cycle": "Çürüme gelmek üzere, bu yüzden hiçbir kervanın yola çıkmasına izin verilmiyor. Döngüyü bitirmek için {end} tuşuna bas.",
   "guidance.tutorial.hint.capital": "{stop} bölümüne gelene kadar {next} tuşuna, sonra {line} üzerinde {press} tuşuna bas.",
   "guidance.tutorial.hint.embark": "Haritada şu tuşlarla gez: {keys}. Menzildeki bir alanda {press} tuşuna bas. {status} tuşu, o alana yola çıkılıp çıkılamayacağını söyler.",
   "guidance.alert.no_trees_marked": "Ormanda seyahat etmek ve kayranlara daha hızlı ulaşmak için kesilmek üzere bazı ağaçları işaretle. Haritada bir ağacın üzerinde {mark} tuşuna bas.",
@@ -14,5 +21,6 @@
   "guidance.alert.cornerstone": "Zaman zaman Kraliçe sana güçlü mihenk taşları sunacak. {stop} bölümüne gelene kadar {next} tuşuna, sonra Seçilecek Mihenk Taşları üzerinde {press} tuşuna bas.",
   "guidance.alert.hostility": "Fırtına mevsimi boyunca Ormanın sahip olduğu Yüksek Düşmanlık seviyesi, halkının Memnuniyet seviyesini dibe çeker. Düşmanlık seviyesini azaltmak için ormana atadığın oduncularını geri çek, Kadim Ocak'ta adaklık ürün kullan veya ilave ocaklar inşa et. Düşmanlık kaynaklarını öğrenmek için haritada {go} tuşuna, sonra Ormanın Düşmanlığı üzerinde {details} tuşuna bas.",
   "guidance.good.scrolls": "Eğitimde kullanılan hizmet ürünleri, bu öğreticide kullanılamaz. Başka bir kaynağa geçmek için kayran hadisesinde bu ürünün üzerinde {press} tuşuna bas.",
+  "guidance.intro.title": "İntro",
   "guidance.bind.tutorial.repeat": "Öğreticinin yönergesini tekrarla"
 }

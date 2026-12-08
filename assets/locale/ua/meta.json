@@ -31,7 +31,7 @@
   "meta.history.won": "перемога",
   "meta.history.lost": "поразка",
   "meta.history.level": "Рівень фортеці {level}, покращень {upgrades}",
-  "meta.history.more": "Є ще, не показано",
+  "meta.history.more": "Інші записи не показано",
   "meta.profiles.new": "Новий профіль",
   "meta.profiles.created": "Створено: {name}",
   "meta.profiles.losses": "поразок {count}",

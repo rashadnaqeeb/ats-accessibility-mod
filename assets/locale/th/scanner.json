@@ -44,6 +44,7 @@
   "scanner.bind.distance": "ตัวสแกน: ระยะและทิศไปรายการ",
   "scanner.bind.return": "ตัวสแกน: กลับไปจุดก่อนกระโดด",
   "scanner.bind.search": "ตัวสแกน: ค้นหาตามชื่อ",
+  "scanner.bind.info": "ตัวสแกน: ข้อมูลย่อของรายการ",
   "scanner.bind.details": "ตัวสแกน: รายละเอียดของรายการ",
   "scanner.settlement.construction": "ที่ก่อสร้าง",
   "scanner.settlement.attention": "ต้องดูแล",

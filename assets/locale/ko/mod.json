@@ -17,7 +17,7 @@
   "mod.keys.reset": "기본값으로 초기화",
   "mod.rebind.prompt": "{action}. 새 키를 누르세요. 취소하려면 {escape} 키를 누르세요",
   "mod.rebind.cancelled": "취소됨",
-  "mod.rebind.taken": "{key} 키를 이미 쓰는 기능: {other}. 이 키를 가져오려면 다시 누르고, 아니면 다른 키를 누르세요",
+  "mod.rebind.taken": "{key} 키를 이미 쓰는 기능: {other}. 이 키를 새로 지정하려면 다시 누르고, 아니면 다른 키를 누르세요",
   "mod.rebind.last": "{other}: {key} 키 하나만 남았습니다. 다른 키를 누르세요",
   "mod.rebind.needed": "{action}: 키가 하나는 필요합니다",
   "mod.rebind.types": "{key} 키는 메뉴에서 검색에 쓰입니다. 다른 키를 누르세요",

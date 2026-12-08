@@ -31,7 +31,7 @@
   "meta.history.won": "gewonnen",
   "meta.history.lost": "verloren",
   "meta.history.level": "Zitadellenstufe {level}, Upgrades {upgrades}",
-  "meta.history.more": "Weitere nicht angezeigt",
+  "meta.history.more": "Weitere Einträge nicht angezeigt",
   "meta.profiles.new": "Neues Profil",
   "meta.profiles.created": "{name} erstellt",
   "meta.profiles.losses": "Niederlagen {count}",

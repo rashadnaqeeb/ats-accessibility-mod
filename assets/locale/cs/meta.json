@@ -31,7 +31,7 @@
   "meta.history.won": "výhra",
   "meta.history.lost": "prohra",
   "meta.history.level": "Úroveň citadely {level}, vylepšení {upgrades}",
-  "meta.history.more": "Další se nezobrazují",
+  "meta.history.more": "Další záznamy se nezobrazují",
   "meta.profiles.new": "Nový profil",
   "meta.profiles.created": "Vytvořeno: {name}",
   "meta.profiles.losses": "prohry {count}",

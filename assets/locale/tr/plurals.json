@@ -1384,5 +1384,245 @@
   },
   "plurals.relic.Wildfire": {
     "other": "{count} Ateş Ruhu"
+  },
+  "plurals.building.Mine": {
+    "other": "{count} Maden"
+  },
+  "plurals.building.Plantation": {
+    "other": "{count} Tarla"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "{count} Küçük Çiftlik"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "{count} Bitki Bahçesi"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "{count} Gayzer Pompası"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "{count} Küçük Depo"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "{count} Bot"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "{count} Kaban"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "{count} Fıçı"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "{count} Çömlek"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "{count} Kırba"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "{count} Reçine"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "{count} Deri"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "{count} Yosun"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "{count} Bitki Lifi"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "{count} Pul"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "{count} Saz"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "{count} Ot"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "{count} Un"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "{count} Tahıl"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "{count} Arıtma Ateşi"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "{count} Ateş Ruhu Özü"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "{count} Kömür"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "{count} Deniz Fosili"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "{count} Fırtına Suyu"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "{count} Açık Hava Suyu"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "{count} Çiseleme Suyu"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "{count} Yağ"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "{count} Kil"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "{count} Taş"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "{count} Kumaş"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "{count} Tuğla"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "{count} İnşaat Malzemesi Paketi"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "{count} Boru"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "{count} Kalas"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "{count} Gübre"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "{count} Oltasız Yem"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "{count} Mahsul Paketi"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "{count} Alet"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "{count} Parça"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "{count} Odun"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "{count} Lüks Ürün Paketi"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "{count} Bakır Külçe"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "{count} Bakır Cevheri"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "{count} Tuz"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "{count} Erzak Paketi"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "{count} Mantar"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "{count} Işıldayan Çiy"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "{count} Yakıt Çubuğu"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "{count} Ticari Ürün Paketi"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "{count} Zenginleştirilmiş Yakıt"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "{count} Parşömen"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "{count} Parşömen"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "{count} Kök"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "{count} Sebze"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "{count} Balık"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "{count} Et"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "{count} Yumurta"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "{count} Böcek"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "{count} Yemiş"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "{count} Kurutulmuş Et"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "{count} Yulaf Lapası"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "{count} Çöp Şiş"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "{count} Çörek"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "{count} Püre"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "{count} Pasta"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "{count} Salumara Ürünü"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "{count} Kehribar"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "{count} Kristalize Çiy"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "{count} Boya"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "{count} Bira"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "{count} Antik Tablet"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "{count} Yiyecek Stoku"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "{count} Makine"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "{count} Eser"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "{count} Çay"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "{count} Eğitim Teçhizatı"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "{count} Şarap"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "{count} Tütsü"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "{count} Yıldırımçürüğü Parçacığı"
   }
 }

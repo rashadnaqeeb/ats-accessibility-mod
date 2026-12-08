@@ -32,7 +32,7 @@
   "meta.history.won": "победа",
   "meta.history.lost": "поражение",
   "meta.history.level": "Уровень крепости {level}, улучшения: {upgrades}",
-  "meta.history.more": "Остальное не показано",
+  "meta.history.more": "Остальные записи не показаны",
   "meta.profiles.new": "Новый профиль",
   "meta.profiles.created": "Создано: {name}",
   "meta.profiles.losses": "поражений: {count}",

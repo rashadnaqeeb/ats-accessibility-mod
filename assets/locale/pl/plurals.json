@@ -359,15 +359,35 @@
     "few": "{count} Płoty",
     "many": "{count} Płotów"
   },
+  "plurals.building.Barrels": {
+    "one": "{count} dekoracja Beczki",
+    "few": "{count} dekoracje Beczki",
+    "many": "{count} dekoracji Beczki"
+  },
   "plurals.building.Lamp": {
     "one": "{count} Lampa",
     "few": "{count} Lampy",
     "many": "{count} Lamp"
   },
+  "plurals.building.Crates": {
+    "one": "{count} dekoracja Skrzynie",
+    "few": "{count} dekoracje Skrzynie",
+    "many": "{count} dekoracji Skrzynie"
+  },
   "plurals.building.Road Sign": {
     "one": "{count} Znak drogowy",
     "few": "{count} Znaki drogowe",
     "many": "{count} Znaków drogowych"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "one": "{count} dekoracja Rainpunkowe beczki",
+    "few": "{count} dekoracje Rainpunkowe beczki",
+    "many": "{count} dekoracji Rainpunkowe beczki"
+  },
+  "plurals.building.Water Barrels": {
+    "one": "{count} dekoracja Beczki na wodę",
+    "few": "{count} dekoracje Beczki na wodę",
+    "many": "{count} dekoracji Beczki na wodę"
   },
   "plurals.building.CornerFence": {
     "one": "{count} Narożnik płotu",
@@ -403,6 +423,16 @@
     "one": "{count} Stolarnia",
     "few": "{count} Stolarnie",
     "many": "{count} Stolarni"
+  },
+  "plurals.building.Clothier": {
+    "one": "{count} budynek Krawiec",
+    "few": "{count} budynki Krawiec",
+    "many": "{count} budynków Krawiec"
+  },
+  "plurals.building.Cobbler": {
+    "one": "{count} budynek Szewc",
+    "few": "{count} budynki Szewc",
+    "many": "{count} budynków Szewc"
   },
   "plurals.building.Cooperage": {
     "one": "{count} Warsztat bednarski",
@@ -449,6 +479,11 @@
     "few": "{count} Zakłady zaopatrzeniowe",
     "many": "{count} Zakładów zaopatrzeniowych"
   },
+  "plurals.building.Scribe": {
+    "one": "{count} budynek Skryba",
+    "few": "{count} budynki Skryba",
+    "many": "{count} budynków Skryba"
+  },
   "plurals.building.Smelter": {
     "one": "{count} Huta",
     "few": "{count} Huty",
@@ -464,6 +499,11 @@
     "few": "{count} Tłocznie",
     "many": "{count} Tłoczni"
   },
+  "plurals.building.Supplier": {
+    "one": "{count} budynek Dostawca",
+    "few": "{count} budynki Dostawca",
+    "many": "{count} budynków Dostawca"
+  },
   "plurals.building.Tea House": {
     "one": "{count} Herbaciarnia",
     "few": "{count} Herbaciarnie",
@@ -474,10 +514,20 @@
     "few": "{count} Rozlewnie",
     "many": "{count} Rozlewni"
   },
+  "plurals.building.Tinkerer": {
+    "one": "{count} budynek Majsterkowicz",
+    "few": "{count} budynki Majsterkowicz",
+    "many": "{count} budynków Majsterkowicz"
+  },
   "plurals.building.Toolshop": {
     "one": "{count} Narzędziownia",
     "few": "{count} Narzędziownie",
     "many": "{count} Narzędziowni"
+  },
+  "plurals.building.Weaver": {
+    "one": "{count} budynek Tkacz",
+    "few": "{count} budynki Tkacz",
+    "many": "{count} budynków Tkacz"
   },
   "plurals.building.Workshop": {
     "one": "{count} Warsztat",
@@ -698,6 +748,11 @@
     "one": "{count} Tawerna",
     "few": "{count} Tawerny",
     "many": "{count} Tawern"
+  },
+  "plurals.building.Tea Doctor": {
+    "one": "{count} budynek Herbaciany znachor",
+    "few": "{count} budynki Herbaciany znachor",
+    "many": "{count} budynków Herbaciany znachor"
   },
   "plurals.building.Temple": {
     "one": "{count} Świątynia",
@@ -1499,6 +1554,16 @@
     "few": "{count} Glinianki",
     "many": "{count} Glinianek"
   },
+  "plurals.relic.Ruined Cobbler (no reward)": {
+    "one": "{count} budynek Szewc",
+    "few": "{count} budynki Szewc",
+    "many": "{count} budynków Szewc"
+  },
+  "plurals.relic.Ruined Cobbler": {
+    "one": "{count} budynek Szewc",
+    "few": "{count} budynki Szewc",
+    "many": "{count} budynków Szewc"
+  },
   "plurals.relic.Ruined Cookhouse (no reward)": {
     "one": "{count} Jadłodajnia",
     "few": "{count} Jadłodajnie",
@@ -1889,6 +1954,26 @@
     "few": "{count} Zagrody",
     "many": "{count} Zagród"
   },
+  "plurals.relic.Ruined Scribe (no reward)": {
+    "one": "{count} budynek Skryba",
+    "few": "{count} budynki Skryba",
+    "many": "{count} budynków Skryba"
+  },
+  "plurals.relic.Ruined Scribe": {
+    "one": "{count} budynek Skryba",
+    "few": "{count} budynki Skryba",
+    "many": "{count} budynków Skryba"
+  },
+  "plurals.relic.Ruined Sewer (no reward)": {
+    "one": "{count} budynek Krawiec",
+    "few": "{count} budynki Krawiec",
+    "many": "{count} budynków Krawiec"
+  },
+  "plurals.relic.Ruined Sewer": {
+    "one": "{count} budynek Krawiec",
+    "few": "{count} budynki Krawiec",
+    "many": "{count} budynków Krawiec"
+  },
   "plurals.relic.Ruined Shelter (no reward)": {
     "one": "{count} Chata",
     "few": "{count} Chaty",
@@ -1969,6 +2054,16 @@
     "few": "{count} Małe magazyny",
     "many": "{count} Małych magazynów"
   },
+  "plurals.relic.Ruined Supplier (no reward)": {
+    "one": "{count} budynek Dostawca",
+    "few": "{count} budynki Dostawca",
+    "many": "{count} budynków Dostawca"
+  },
+  "plurals.relic.Ruined Supplier": {
+    "one": "{count} budynek Dostawca",
+    "few": "{count} budynki Dostawca",
+    "many": "{count} budynków Dostawca"
+  },
   "plurals.relic.Ruined Tavern (no reward)": {
     "one": "{count} Tawerna",
     "few": "{count} Tawerny",
@@ -1978,6 +2073,16 @@
     "one": "{count} Tawerna",
     "few": "{count} Tawerny",
     "many": "{count} Tawern"
+  },
+  "plurals.relic.Ruined Tea Doctor (no reward)": {
+    "one": "{count} budynek Herbaciany znachor",
+    "few": "{count} budynki Herbaciany znachor",
+    "many": "{count} budynków Herbaciany znachor"
+  },
+  "plurals.relic.Ruined Tea Doctor": {
+    "one": "{count} budynek Herbaciany znachor",
+    "few": "{count} budynki Herbaciany znachor",
+    "many": "{count} budynków Herbaciany znachor"
   },
   "plurals.relic.Ruined Tea House (no reward)": {
     "one": "{count} Herbaciarnia",
@@ -2014,6 +2119,16 @@
     "few": "{count} Rozlewnie",
     "many": "{count} Rozlewni"
   },
+  "plurals.relic.Ruined Tinkerer (no reward)": {
+    "one": "{count} budynek Majsterkowicz",
+    "few": "{count} budynki Majsterkowicz",
+    "many": "{count} budynków Majsterkowicz"
+  },
+  "plurals.relic.Ruined Tinkerer": {
+    "one": "{count} budynek Majsterkowicz",
+    "few": "{count} budynki Majsterkowicz",
+    "many": "{count} budynków Majsterkowicz"
+  },
   "plurals.relic.Ruined Toolshop (no reward)": {
     "one": "{count} Narzędziownia",
     "few": "{count} Narzędziownie",
@@ -2043,6 +2158,16 @@
     "one": "{count} Obóz łowców",
     "few": "{count} Obozy łowców",
     "many": "{count} Obozów łowców"
+  },
+  "plurals.relic.Ruined Weaver (no reward)": {
+    "one": "{count} budynek Tkacz",
+    "few": "{count} budynki Tkacz",
+    "many": "{count} budynków Tkacz"
+  },
+  "plurals.relic.Ruined Weaver": {
+    "one": "{count} budynek Tkacz",
+    "few": "{count} budynki Tkacz",
+    "many": "{count} budynków Tkacz"
   },
   "plurals.relic.Ruined Woodcutters Camp (no reward)": {
     "one": "{count} Obóz drwali",
@@ -2133,5 +2258,405 @@
     "one": "{count} Dziki Ognik",
     "few": "{count} Dzikie Ogniki",
     "many": "{count} Dzikich Ogników"
+  },
+  "plurals.building.Mine": {
+    "one": "{count} Kopalnia",
+    "few": "{count} Kopalnie",
+    "many": "{count} Kopalni"
+  },
+  "plurals.building.Plantation": {
+    "one": "{count} Plantacja",
+    "few": "{count} Plantacje",
+    "many": "{count} Plantacji"
+  },
+  "plurals.building.SmallFarm": {
+    "one": "{count} Mała farma",
+    "few": "{count} Małe farmy",
+    "many": "{count} Małych farm"
+  },
+  "plurals.building.Herb Garden": {
+    "one": "{count} Ogród ziołowy",
+    "few": "{count} Ogrody ziołowe",
+    "many": "{count} Ogrodów ziołowych"
+  },
+  "plurals.building.Water Extractor": {
+    "one": "{count} Pompa gejzerowa",
+    "few": "{count} Pompy gejzerowe",
+    "many": "{count} Pomp gejzerowych"
+  },
+  "plurals.building.Storage (buildable)": {
+    "one": "{count} Mały magazyn",
+    "few": "{count} Małe magazyny",
+    "many": "{count} Małych magazynów"
+  },
+  "plurals.good.[Needs] Boots": {
+    "one": "{count} But",
+    "few": "{count} Buty",
+    "many": "{count} Butów"
+  },
+  "plurals.good.[Needs] Coats": {
+    "one": "{count} Płaszcz",
+    "few": "{count} Płaszcze",
+    "many": "{count} Płaszczy"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "one": "{count} Beczka",
+    "few": "{count} Beczki",
+    "many": "{count} Beczek"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "one": "{count} Gliniane naczynie",
+    "few": "{count} Gliniane naczynia",
+    "many": "{count} Glinianych naczyń"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "one": "{count} Bukłak",
+    "few": "{count} Bukłaki",
+    "many": "{count} Bukłaków"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "one": "{count} Żywica",
+    "few": "{count} Żywicy",
+    "many": "{count} Żywicy"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "one": "{count} Skóra",
+    "few": "{count} Skóry",
+    "many": "{count} Skór"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "one": "{count} Glon",
+    "few": "{count} Glony",
+    "many": "{count} Glonów"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "one": "{count} Włókno Roślinne",
+    "few": "{count} Włókna Roślinne",
+    "many": "{count} Włókien Roślinnych"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "one": "{count} Łuska",
+    "few": "{count} Łuski",
+    "many": "{count} Łusek"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "one": "{count} Trzcina",
+    "few": "{count} Trzciny",
+    "many": "{count} Trzciny"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "one": "{count} Zioło",
+    "few": "{count} Zioła",
+    "many": "{count} Ziół"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "one": "{count} Mąka",
+    "few": "{count} Mąki",
+    "many": "{count} Mąki"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "one": "{count} Zboże",
+    "few": "{count} Zboża",
+    "many": "{count} Zboża"
+  },
+  "plurals.good.Blight Fuel": {
+    "one": "{count} Oczyszczający Ogień",
+    "few": "{count} Oczyszczającego Ognia",
+    "many": "{count} Oczyszczającego Ognia"
+  },
+  "plurals.good.Hearth Parts": {
+    "one": "{count} Ognista Esencja",
+    "few": "{count} Ogniste Esencje",
+    "many": "{count} Ognistych Esencji"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "one": "{count} Węgiel",
+    "few": "{count} Węgla",
+    "many": "{count} Węgla"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "one": "{count} Szpik Morski",
+    "few": "{count} Szpiku Morskiego",
+    "many": "{count} Szpiku Morskiego"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "one": "{count} Woda Burzowa",
+    "few": "{count} Wody Burzowej",
+    "many": "{count} Wody Burzowej"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "one": "{count} Woda Prześwitu",
+    "few": "{count} Wody Prześwitu",
+    "many": "{count} Wody Prześwitu"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "one": "{count} Woda Mżawki",
+    "few": "{count} Wody Mżawki",
+    "many": "{count} Wody Mżawki"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "one": "{count} Olej",
+    "few": "{count} Oleju",
+    "many": "{count} Oleju"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "one": "{count} Glina",
+    "few": "{count} Gliny",
+    "many": "{count} Gliny"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "one": "{count} Kamień",
+    "few": "{count} Kamienia",
+    "many": "{count} Kamienia"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "one": "{count} Tkanina",
+    "few": "{count} Tkaniny",
+    "many": "{count} Tkanin"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "one": "{count} Cegła",
+    "few": "{count} Cegły",
+    "many": "{count} Cegieł"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "one": "{count} Paczka Materiałów Budowlanych",
+    "few": "{count} Paczki Materiałów Budowlanych",
+    "many": "{count} Paczek Materiałów Budowlanych"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "one": "{count} Rura",
+    "few": "{count} Rury",
+    "many": "{count} Rur"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "one": "{count} Deska",
+    "few": "{count} Deski",
+    "many": "{count} Desek"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "one": "{count} Nawóz",
+    "few": "{count} Nawozu",
+    "many": "{count} Nawozu"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "one": "{count} Zanęta",
+    "few": "{count} Zanęty",
+    "many": "{count} Zanęty"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "one": "{count} Paczka Plonów",
+    "few": "{count} Paczki Plonów",
+    "many": "{count} Paczek Plonów"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "one": "{count} Narzędzie",
+    "few": "{count} Narzędzia",
+    "many": "{count} Narzędzi"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "one": "{count} Część",
+    "few": "{count} Części",
+    "many": "{count} Części"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "one": "{count} Drewno",
+    "few": "{count} Drewna",
+    "many": "{count} Drewna"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "one": "{count} Paczka Towarów Luksusowych",
+    "few": "{count} Paczki Towarów Luksusowych",
+    "many": "{count} Paczek Towarów Luksusowych"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "one": "{count} Sztabka Miedzi",
+    "few": "{count} Sztabki Miedzi",
+    "many": "{count} Sztabek Miedzi"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "one": "{count} Ruda Miedzi",
+    "few": "{count} Rudy Miedzi",
+    "many": "{count} Rudy Miedzi"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "one": "{count} Sól",
+    "few": "{count} Soli",
+    "many": "{count} Soli"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "one": "{count} Paczka Prowiantu",
+    "few": "{count} Paczki Prowiantu",
+    "many": "{count} Paczek Prowiantu"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "one": "{count} Grzyb",
+    "few": "{count} Grzyby",
+    "many": "{count} Grzybów"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "one": "{count} Skrząca Rosa",
+    "few": "{count} Skrzącej Rosy",
+    "many": "{count} Skrzącej Rosy"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "one": "{count} Rdzeń Paliwowy",
+    "few": "{count} Rdzenie Paliwowe",
+    "many": "{count} Rdzeni Paliwowych"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "one": "{count} Paczka Towarów Handlowych",
+    "few": "{count} Paczki Towarów Handlowych",
+    "many": "{count} Paczek Towarów Handlowych"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "one": "{count} Wzbogacone Paliwo",
+    "few": "{count} Wzbogaconego Paliwa",
+    "many": "{count} Wzbogaconego Paliwa"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "one": "{count} Zwój",
+    "few": "{count} Zwoje",
+    "many": "{count} Zwojów"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "one": "{count} Zwój",
+    "few": "{count} Zwoje",
+    "many": "{count} Zwojów"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "one": "{count} Korzeń",
+    "few": "{count} Korzenie",
+    "many": "{count} Korzeni"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "one": "{count} Warzywo",
+    "few": "{count} Warzywa",
+    "many": "{count} Warzyw"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "one": "{count} Ryba",
+    "few": "{count} Ryby",
+    "many": "{count} Ryb"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "one": "{count} Mięso",
+    "few": "{count} Mięsa",
+    "many": "{count} Mięsa"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "one": "{count} Jajko",
+    "few": "{count} Jajka",
+    "many": "{count} Jajek"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "one": "{count} Owad",
+    "few": "{count} Owady",
+    "many": "{count} Owadów"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "one": "{count} Jagoda",
+    "few": "{count} Jagody",
+    "many": "{count} Jagód"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "one": "{count} Suszone Mięso",
+    "few": "{count} Suszonego Mięsa",
+    "many": "{count} Suszonego Mięsa"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "one": "{count} Owsianka",
+    "few": "{count} Owsianki",
+    "many": "{count} Owsianki"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "one": "{count} Szaszłyk",
+    "few": "{count} Szaszłyki",
+    "many": "{count} Szaszłyków"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "one": "{count} Ciastko",
+    "few": "{count} Ciastka",
+    "many": "{count} Ciastek"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "one": "{count} Pasta",
+    "few": "{count} Pasty",
+    "many": "{count} Pasty"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "one": "{count} Placek",
+    "few": "{count} Placki",
+    "many": "{count} Placków"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "one": "{count} Przetwór",
+    "few": "{count} Przetwory",
+    "many": "{count} Przetworów"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "one": "{count} Bursztyn",
+    "few": "{count} Bursztyny",
+    "many": "{count} Bursztynów"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "one": "{count} Krystaliczna Rosa",
+    "few": "{count} Krystalicznej Rosy",
+    "many": "{count} Krystalicznej Rosy"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "one": "{count} Barwnik",
+    "few": "{count} Barwnika",
+    "many": "{count} Barwnika"
+  },
+  "plurals.good.[Needs] Ale": {
+    "one": "{count} Piwo",
+    "few": "{count} Piwa",
+    "many": "{count} Piwa"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "one": "{count} Starożytna Tablica",
+    "few": "{count} Starożytne Tablice",
+    "many": "{count} Starożytnych Tablic"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "one": "{count} Zapas Żywności",
+    "few": "{count} Zapasy Żywności",
+    "many": "{count} Zapasów Żywności"
+  },
+  "plurals.good._Meta Machinery": {
+    "one": "{count} Maszyneria",
+    "few": "{count} Maszynerii",
+    "many": "{count} Maszynerii"
+  },
+  "plurals.good._Meta Artifacts": {
+    "one": "{count} Artefakt",
+    "few": "{count} Artefakty",
+    "many": "{count} Artefaktów"
+  },
+  "plurals.good.[Needs] Tea": {
+    "one": "{count} Herbata",
+    "few": "{count} Herbaty",
+    "many": "{count} Herbaty"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "one": "{count} Sprzęt Treningowy",
+    "few": "{count} Sprzętu Treningowego",
+    "many": "{count} Sprzętu Treningowego"
+  },
+  "plurals.good.[Needs] Wine": {
+    "one": "{count} Wino",
+    "few": "{count} Wina",
+    "many": "{count} Wina"
+  },
+  "plurals.good.[Needs] Incense": {
+    "one": "{count} Kadzidło",
+    "few": "{count} Kadzidła",
+    "many": "{count} Kadzideł"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "one": "{count} Odłamek Gromu",
+    "few": "{count} Odłamki Gromu",
+    "many": "{count} Odłamków Gromu"
   }
 }

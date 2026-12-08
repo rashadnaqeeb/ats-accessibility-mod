@@ -31,7 +31,7 @@
   "meta.history.won": "vittoria",
   "meta.history.lost": "sconfitta",
   "meta.history.level": "Livello della Cittadella {level}, miglioramenti {upgrades}",
-  "meta.history.more": "Ce ne sono altri, non mostrati",
+  "meta.history.more": "Altre voci non mostrate",
   "meta.profiles.new": "Nuovo profilo",
   "meta.profiles.created": "Profilo creato: {name}",
   "meta.profiles.losses": "sconfitte {count}",

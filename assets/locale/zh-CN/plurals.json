@@ -1408,5 +1408,245 @@
   },
   "plurals.relic.Wildfire": {
     "other": "{count} 处野火"
+  },
+  "plurals.building.Mine": {
+    "other": "{count} 座矿井"
+  },
+  "plurals.building.Plantation": {
+    "other": "{count} 座种植园"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "{count} 座小农场"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "{count} 座香草园"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "{count} 座间歇泉泵"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "{count} 座小型仓库"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "{count} 靴子"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "{count} 外衣"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "{count} 木桶"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "{count} 陶器"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "{count} 个革制水袋"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "{count} 树脂"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "{count} 皮革"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "{count} 水藻"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "{count} 植物纤维"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "{count} 片鳞片"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "{count} 芦苇"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "{count} 香草"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "{count} 面粉"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "{count} 谷物"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "{count} 净化之火"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "{count} 野火精华"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "{count} 煤炭"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "{count} 海洋精华"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "{count} 风暴季雨水"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "{count} 晴朗季雨水"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "{count} 细雨季雨水"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "{count} 份油"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "{count} 粘土"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "{count} 块石头"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "{count} 织物"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "{count} 砖块"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "{count} 包建筑材料"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "{count} 管道"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "{count} 木板"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "{count} 肥料"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "{count} 鱼饵"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "{count} 包庄稼"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "{count} 工具"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "{count} 个零部件"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "{count} 木材"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "{count} 包奢侈品"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "{count} 铜条"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "{count} 铜矿石"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "{count} 份盐"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "{count} 包供给品"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "{count} 蘑菇"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "{count} 火花露"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "{count} 燃料棒"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "{count} 包贸易商品"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "{count} 浓缩燃料"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "{count} 卷轴"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "{count} 卷轴"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "{count} 份根茎"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "{count} 蔬菜"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "{count} 条鱼"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "{count} 份肉"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "{count} 个蛋"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "{count} 昆虫"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "{count} 浆果"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "{count} 肉干"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "{count} 份粥"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "{count} 烤肉串"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "{count} 饼干"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "{count} 糊糊"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "{count} 馅饼"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "{count} 腌制食品"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "{count} 琥珀"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "{count} 晶露"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "{count} 染料"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "{count} 麦芽酒"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "{count} 古碑"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "{count} 份食物储备"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "{count} 机器"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "{count} 文物"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "{count} 份茶"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "{count} 训练装备"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "{count} 葡萄酒"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "{count} 份焚香"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "{count} 雷疫碎片"
   }
 }

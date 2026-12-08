@@ -45,6 +45,7 @@
   "scanner.bind.distance": "Scanner : distance et direction de l'élément",
   "scanner.bind.return": "Scanner : ramener le curseur où il était avant le saut",
   "scanner.bind.search": "Scanner : rechercher par nom",
+  "scanner.bind.info": "Scanner : infos rapides sur l'élément",
   "scanner.bind.details": "Scanner : détails de l'élément",
   "scanner.settlement.construction": "Sites de construction",
   "scanner.settlement.attention": "À surveiller",

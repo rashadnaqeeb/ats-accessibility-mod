@@ -87,6 +87,14 @@
     "one": "{count} Wurmzungennest (klein)",
     "other": "{count} Wurmzungennester (klein)"
   },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Big": {
+    "one": "{count} Graskappenpilz-Knoten (groß)",
+    "other": "{count} Graskappenpilz-Knoten (groß)"
+  },
+  "plurals.deposit.Marsh Node Mushroom Deposit - Small": {
+    "one": "{count} Graskappenpilz-Knoten (klein)",
+    "other": "{count} Graskappenpilz-Knoten (klein)"
+  },
   "plurals.deposit.Marsh Node Small Reptile Nest - Big": {
     "one": "{count} Schlangennest (groß)",
     "other": "{count} Schlangennester (groß)"
@@ -283,13 +291,29 @@
     "one": "{count} Zaun",
     "other": "{count} Zäune"
   },
+  "plurals.building.Barrels": {
+    "one": "{count} Gruppe Fässer",
+    "other": "{count} Gruppen Fässer"
+  },
   "plurals.building.Lamp": {
     "one": "{count} Lampe",
     "other": "{count} Lampen"
   },
+  "plurals.building.Crates": {
+    "one": "{count} Gruppe Kisten",
+    "other": "{count} Gruppen Kisten"
+  },
   "plurals.building.Road Sign": {
     "one": "{count} Straßenschild",
     "other": "{count} Straßenschilder"
+  },
+  "plurals.building.Rainpunk Barrels": {
+    "one": "{count} Gruppe Regenpunk-Fässer",
+    "other": "{count} Gruppen Regenpunk-Fässer"
+  },
+  "plurals.building.Water Barrels": {
+    "one": "{count} Gruppe Wasserfässer",
+    "other": "{count} Gruppen Wasserfässer"
   },
   "plurals.building.CornerFence": {
     "one": "{count} Eckzaun",
@@ -795,6 +819,14 @@
     "one": "{count} Blutegelbrutmutter (klein)",
     "other": "{count} Blutegelbrutmütter (klein)"
   },
+  "plurals.relic.DebugNode_MarshlandsMushroomBig": {
+    "one": "{count} Graskappenpilz-Knoten (groß)",
+    "other": "{count} Graskappenpilz-Knoten (groß)"
+  },
+  "plurals.relic.DebugNode_MarshlandsMushroomSmall": {
+    "one": "{count} Graskappenpilz-Knoten (klein)",
+    "other": "{count} Graskappenpilz-Knoten (klein)"
+  },
   "plurals.relic.DebugNode_Marshlands_InfiniteGrain": {
     "one": "{count} Uralter Proto-Weizen",
     "other": "{count} mal Uralter Proto-Weizen"
@@ -814,6 +846,14 @@
   "plurals.relic.DebugNode_MossBroccoliSmall": {
     "one": "{count} Moos-Brokkoli-Beet (klein)",
     "other": "{count} Moos-Brokkoli-Beete (klein)"
+  },
+  "plurals.relic.DebugNode_MushroomBig": {
+    "one": "{count} Graskappenpilz-Knoten (groß)",
+    "other": "{count} Graskappenpilz-Knoten (groß)"
+  },
+  "plurals.relic.DebugNode_MushroomSmall": {
+    "one": "{count} Graskappenpilz-Knoten (klein)",
+    "other": "{count} Graskappenpilz-Knoten (klein)"
   },
   "plurals.relic.DebugNode_ReedBig": {
     "one": "{count} Schilffeld (groß)",
@@ -1798,5 +1838,325 @@
   "plurals.relic.Wildfire": {
     "one": "{count} Wildfeuer",
     "other": "{count} Wildfeuer"
+  },
+  "plurals.building.Mine": {
+    "one": "{count} Mine",
+    "other": "{count} Minen"
+  },
+  "plurals.building.Plantation": {
+    "one": "{count} Plantage",
+    "other": "{count} Plantagen"
+  },
+  "plurals.building.SmallFarm": {
+    "one": "{count} Kleinfarm",
+    "other": "{count} Kleinfarmen"
+  },
+  "plurals.building.Herb Garden": {
+    "one": "{count} Kräutergarten",
+    "other": "{count} Kräutergärten"
+  },
+  "plurals.building.Water Extractor": {
+    "one": "{count} Geysirpumpe",
+    "other": "{count} Geysirpumpen"
+  },
+  "plurals.building.Storage (buildable)": {
+    "one": "{count} Kleines Lagerhaus",
+    "other": "{count} Kleine Lagerhäuser"
+  },
+  "plurals.good.[Needs] Boots": {
+    "one": "{count} Stiefel",
+    "other": "{count} Stiefel"
+  },
+  "plurals.good.[Needs] Coats": {
+    "one": "{count} Mantel",
+    "other": "{count} Mäntel"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "one": "{count} Fass",
+    "other": "{count} Fässer"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "one": "{count} Keramik",
+    "other": "{count} Keramik"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "one": "{count} Trinkschlauch",
+    "other": "{count} Trinkschläuche"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "one": "{count} Harz",
+    "other": "{count} Harz"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "one": "{count} Leder",
+    "other": "{count} Leder"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "one": "{count} Alge",
+    "other": "{count} Algen"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "one": "{count} Pflanzenfaser",
+    "other": "{count} Pflanzenfasern"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "one": "{count} Schuppe",
+    "other": "{count} Schuppen"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "one": "{count} Schilf",
+    "other": "{count} Schilf"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "one": "{count} Kraut",
+    "other": "{count} Kräuter"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "one": "{count} Mehl",
+    "other": "{count} Mehl"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "one": "{count} Getreide",
+    "other": "{count} Getreide"
+  },
+  "plurals.good.Blight Fuel": {
+    "one": "{count} Läuterndes Feuer",
+    "other": "{count} Läuternde Feuer"
+  },
+  "plurals.good.Hearth Parts": {
+    "one": "{count} Wildfeuer-Essenz",
+    "other": "{count} Wildfeuer-Essenzen"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "one": "{count} Kohle",
+    "other": "{count} Kohle"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "one": "{count} Seemark",
+    "other": "{count} Seemark"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "one": "{count} Sturmwasser",
+    "other": "{count} Sturmwasser"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "one": "{count} Sommerwasser",
+    "other": "{count} Sommerwasser"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "one": "{count} Nieselregenwasser",
+    "other": "{count} Nieselregenwasser"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "one": "{count} Öl",
+    "other": "{count} Öl"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "one": "{count} Lehm",
+    "other": "{count} Lehm"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "one": "{count} Stein",
+    "other": "{count} Steine"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "one": "{count} Stoff",
+    "other": "{count} Stoff"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "one": "{count} Ziegel",
+    "other": "{count} Ziegel"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "one": "{count} Baumaterialien-Paket",
+    "other": "{count} Baumaterialien-Pakete"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "one": "{count} Rohr",
+    "other": "{count} Rohre"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "one": "{count} Brett",
+    "other": "{count} Bretter"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "one": "{count} Dünger",
+    "other": "{count} Dünger"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "one": "{count} Grundköder",
+    "other": "{count} Grundköder"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "one": "{count} Feldfruchtpaket",
+    "other": "{count} Feldfruchtpakete"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "one": "{count} Werkzeug",
+    "other": "{count} Werkzeuge"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "one": "{count} Teil",
+    "other": "{count} Teile"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "one": "{count} Holz",
+    "other": "{count} Holz"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "one": "{count} Luxusgüterpaket",
+    "other": "{count} Luxusgüterpakete"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "one": "{count} Kupferbarren",
+    "other": "{count} Kupferbarren"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "one": "{count} Kupfererz",
+    "other": "{count} Kupfererz"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "one": "{count} Salz",
+    "other": "{count} Salz"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "one": "{count} Proviantpaket",
+    "other": "{count} Proviantpakete"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "one": "{count} Pilz",
+    "other": "{count} Pilze"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "one": "{count} Funkentau",
+    "other": "{count} Funkentau"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "one": "{count} Brennstab",
+    "other": "{count} Brennstäbe"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "one": "{count} Handelswarenpaket",
+    "other": "{count} Handelswarenpakete"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "one": "{count} Angereicherter Brennstoff",
+    "other": "{count} Angereicherter Brennstoff"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "one": "{count} Schriftrolle",
+    "other": "{count} Schriftrollen"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "one": "{count} Schriftrolle",
+    "other": "{count} Schriftrollen"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "one": "{count} Wurzel",
+    "other": "{count} Wurzeln"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "one": "{count} Gemüse",
+    "other": "{count} Gemüse"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "one": "{count} Fisch",
+    "other": "{count} Fische"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "one": "{count} Fleisch",
+    "other": "{count} Fleisch"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "one": "{count} Ei",
+    "other": "{count} Eier"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "one": "{count} Insekt",
+    "other": "{count} Insekten"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "one": "{count} Beere",
+    "other": "{count} Beeren"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "one": "{count} Dörrfleisch",
+    "other": "{count} Dörrfleisch"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "one": "{count} Haferbrei",
+    "other": "{count} Haferbrei"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "one": "{count} Fleischspieß",
+    "other": "{count} Fleischspieße"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "one": "{count} Keks",
+    "other": "{count} Kekse"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "one": "{count} Paste",
+    "other": "{count} Paste"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "one": "{count} Pastete",
+    "other": "{count} Pasteten"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "one": "{count} Eingelegte Nahrung",
+    "other": "{count} Eingelegte Nahrung"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "one": "{count} Bernstein",
+    "other": "{count} Bernstein"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "one": "{count} Kristallisierter Tau",
+    "other": "{count} Kristallisierter Tau"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "one": "{count} Färbemittel",
+    "other": "{count} Färbemittel"
+  },
+  "plurals.good.[Needs] Ale": {
+    "one": "{count} Bier",
+    "other": "{count} Bier"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "one": "{count} Uralte Tafel",
+    "other": "{count} Uralte Tafeln"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "one": "{count} Nahrungsvorrat",
+    "other": "{count} Nahrungsvorräte"
+  },
+  "plurals.good._Meta Machinery": {
+    "one": "{count} Maschine",
+    "other": "{count} Maschinen"
+  },
+  "plurals.good._Meta Artifacts": {
+    "one": "{count} Artefakt",
+    "other": "{count} Artefakte"
+  },
+  "plurals.good.[Needs] Tea": {
+    "one": "{count} Tee",
+    "other": "{count} Tee"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "one": "{count} Trainingsausrüstung",
+    "other": "{count} Trainingsausrüstung"
+  },
+  "plurals.good.[Needs] Wine": {
+    "one": "{count} Wein",
+    "other": "{count} Wein"
+  },
+  "plurals.good.[Needs] Incense": {
+    "one": "{count} Weihrauch",
+    "other": "{count} Weihrauch"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "one": "{count} Donnerfäulesplitter",
+    "other": "{count} Donnerfäulesplitter"
   }
 }

@@ -1408,5 +1408,245 @@
   },
   "plurals.relic.Wildfire": {
     "other": "野火 {count}か所"
+  },
+  "plurals.building.Mine": {
+    "other": "鉱山 {count}か所"
+  },
+  "plurals.building.Plantation": {
+    "other": "プランテーション {count}か所"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "小さな農園 {count}か所"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "ハーブ園 {count}か所"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "噴出孔ポンプ {count}基"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "小さな倉庫 {count}軒"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "ブーツ {count}個"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "コート {count}個"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "樽 {count}個"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "陶器 {count}個"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "水袋 {count}個"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "樹脂 {count}個"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "皮革 {count}個"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "海藻 {count}個"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "植物繊維 {count}個"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "鱗片 {count}個"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "葦 {count}個"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "薬草 {count}個"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "穀粉 {count}個"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "穀物 {count}個"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "浄化の炎 {count}個"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "野火のエッセンス {count}個"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "石炭 {count}個"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "海の真髄 {count}個"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "嵐の間の水 {count}個"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "乾季の水 {count}個"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "雨季の水 {count}個"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "油 {count}個"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "粘土 {count}個"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "石 {count}個"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "生地 {count}個"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "煉瓦 {count}個"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "梱包された建設素材 {count}個"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "パイプ {count}個"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "板材 {count}個"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "肥料 {count}個"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "撒き餌 {count}個"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "梱包された作物 {count}個"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "道具類 {count}個"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "部品 {count}個"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "木材 {count}個"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "梱包された贅沢品 {count}個"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "銅のインゴット {count}個"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "銅鉱石 {count}個"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "塩 {count}個"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "梱包された補給物資 {count}個"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "マッシュルーム {count}個"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "スパークデュー {count}個"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "燃料棒 {count}個"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "梱包された交易品 {count}個"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "濃縮燃料 {count}個"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "巻物 {count}個"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "巻物 {count}個"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "根菜 {count}個"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "野菜 {count}個"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "魚 {count}個"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "肉 {count}個"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "卵 {count}個"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "昆虫 {count}個"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "木苺 {count}個"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "干し肉 {count}個"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "粥 {count}個"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "串焼き {count}個"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "ビスケット {count}個"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "ペースト {count}個"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "パイ {count}個"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "漬物 {count}個"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "琥珀 {count}個"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "結晶化した露 {count}個"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "染料 {count}個"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "エール {count}個"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "古の石板 {count}個"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "食料の詰め合わせ {count}個"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "機械 {count}個"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "遺物 {count}個"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "茶 {count}個"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "訓練用装備 {count}個"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "ワイン {count}個"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "香料 {count}個"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "サンダーブライトの欠片 {count}個"
   }
 }

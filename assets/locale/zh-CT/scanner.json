@@ -44,6 +44,7 @@
   "scanner.bind.distance": "掃描器：項目的距離和方向",
   "scanner.bind.return": "掃描器：游標回到跳轉前的位置",
   "scanner.bind.search": "掃描器：依名稱搜尋",
+  "scanner.bind.info": "掃描器：項目簡要資訊",
   "scanner.bind.details": "掃描器：項目詳細資訊",
   "scanner.settlement.construction": "建築工地",
   "scanner.settlement.attention": "需要注意",

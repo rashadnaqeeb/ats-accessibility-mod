@@ -1408,5 +1408,245 @@
   },
   "plurals.relic.Wildfire": {
     "other": "ไฟป่า {count} จุด"
+  },
+  "plurals.building.Mine": {
+    "other": "เหมือง {count} แห่ง"
+  },
+  "plurals.building.Plantation": {
+    "other": "พื้นที่เพาะปลูก {count} แห่ง"
+  },
+  "plurals.building.SmallFarm": {
+    "other": "โรงนาเล็ก {count} แห่ง"
+  },
+  "plurals.building.Herb Garden": {
+    "other": "สวนสมุนไพร {count} แห่ง"
+  },
+  "plurals.building.Water Extractor": {
+    "other": "ปั๊มน้ำพุร้อน {count} เครื่อง"
+  },
+  "plurals.building.Storage (buildable)": {
+    "other": "โกดังขนาดเล็ก {count} แห่ง"
+  },
+  "plurals.good.[Needs] Boots": {
+    "other": "รองเท้าบูท {count} คู่"
+  },
+  "plurals.good.[Needs] Coats": {
+    "other": "เสื้อโค้ท {count} ชิ้น"
+  },
+  "plurals.good.[Vessel] Barrels": {
+    "other": "ถัง {count} ใบ"
+  },
+  "plurals.good.[Vessel] Pottery": {
+    "other": "เครื่องดินเผา {count} ชิ้น"
+  },
+  "plurals.good.[Vessel] Waterskin": {
+    "other": "ถุงหนังใส่น้ำ {count} ใบ"
+  },
+  "plurals.good.[Mat Raw] Resin": {
+    "other": "ยางไม้ {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Leather": {
+    "other": "หนัง {count} ผืน"
+  },
+  "plurals.good.[Mat Raw] Algae": {
+    "other": "สาหร่าย {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Plant Fibre": {
+    "other": "เส้นใยพืช {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Scales": {
+    "other": "เกล็ด {count} ชิ้น"
+  },
+  "plurals.good.[Mat Raw] Reeds": {
+    "other": "ต้นกก {count} ต้น"
+  },
+  "plurals.good.[Food Raw] Herbs": {
+    "other": "สมุนไพร {count} หน่วย"
+  },
+  "plurals.good.[Crafting] Flour": {
+    "other": "แป้ง {count} หน่วย"
+  },
+  "plurals.good.[Food Raw] Grain": {
+    "other": "ธัญพืช {count} หน่วย"
+  },
+  "plurals.good.Blight Fuel": {
+    "other": "ไฟชำระล้าง {count} หน่วย"
+  },
+  "plurals.good.Hearth Parts": {
+    "other": "อณูไฟป่า {count} หน่วย"
+  },
+  "plurals.good.[Crafting] Coal": {
+    "other": "ถ่านหิน {count} ก้อน"
+  },
+  "plurals.good.[Crafting] Sea Marrow": {
+    "other": "ไขกระดูกทะเล {count} หน่วย"
+  },
+  "plurals.good.[Water] Storm Water": {
+    "other": "น้ำฤดูพายุ {count} หน่วย"
+  },
+  "plurals.good.[Water] Clearance Water": {
+    "other": "น้ำฤดูฟ้าโปร่ง {count} หน่วย"
+  },
+  "plurals.good.[Water] Drizzle Water": {
+    "other": "น้ำฤดูฝนปรอย {count} หน่วย"
+  },
+  "plurals.good.[Crafting] Oil": {
+    "other": "น้ำมัน {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Clay": {
+    "other": "ดิน {count} หน่วย"
+  },
+  "plurals.good.[Mat Raw] Stone": {
+    "other": "หิน {count} ก้อน"
+  },
+  "plurals.good.[Mat Processed] Fabric": {
+    "other": "ผ้า {count} ผืน"
+  },
+  "plurals.good.[Mat Processed] Bricks": {
+    "other": "อิฐ {count} ก้อน"
+  },
+  "plurals.good.[Packs] Pack of Building Materials": {
+    "other": "หีบห่อวัสดุก่อสร้าง {count} ห่อ"
+  },
+  "plurals.good.[Mat Processed] Pipe": {
+    "other": "ท่อ {count} อัน"
+  },
+  "plurals.good.[Mat Processed] Planks": {
+    "other": "ไม้กระดาน {count} แผ่น"
+  },
+  "plurals.good.[Other] Fertilizer": {
+    "other": "ปุ๋ย {count} หน่วย"
+  },
+  "plurals.good.[Other] Fishing Bait": {
+    "other": "เหยื่อดิน {count} หน่วย"
+  },
+  "plurals.good.[Packs] Pack of Crops": {
+    "other": "หีบห่อพืชผล {count} ห่อ"
+  },
+  "plurals.good.[Tools] Simple Tools": {
+    "other": "เครื่องมือ {count} ชิ้น"
+  },
+  "plurals.good.[Mat Processed] Parts": {
+    "other": "ชิ้นส่วน {count} ชิ้น"
+  },
+  "plurals.good.[Mat Raw] Wood": {
+    "other": "ไม้ {count} ท่อน"
+  },
+  "plurals.good.[Packs] Pack of Luxury Goods": {
+    "other": "หีบห่อของฟุ่มเฟือย {count} ห่อ"
+  },
+  "plurals.good.[Metal] Copper Bar": {
+    "other": "แท่งทองแดง {count} แท่ง"
+  },
+  "plurals.good.[Metal] Copper Ore": {
+    "other": "แร่ทองแดง {count} ก้อน"
+  },
+  "plurals.good.[Crafting] Salt": {
+    "other": "เกลือ {count} หน่วย"
+  },
+  "plurals.good.[Packs] Pack of Provisions": {
+    "other": "หีบห่อเสบียง {count} ห่อ"
+  },
+  "plurals.good.[Food Raw] Mushrooms": {
+    "other": "เห็ด {count} ดอก"
+  },
+  "plurals.good.[Mat Raw] Sparkdew": {
+    "other": "หยาดประจุ {count} หน่วย"
+  },
+  "plurals.good.[Other] Fuel Rod": {
+    "other": "แท่งเชื้อเพลิง {count} แท่ง"
+  },
+  "plurals.good.[Packs] Pack of Trade Goods": {
+    "other": "หีบห่อสินค้าซื้อขาย {count} ห่อ"
+  },
+  "plurals.good.[WE] Fuel Core": {
+    "other": "เชื้อเพลิงวิศวกรรม {count} หน่วย"
+  },
+  "plurals.good.[Needs] Scrolls - tutorial": {
+    "other": "ม้วนกระดาษ {count} ม้วน"
+  },
+  "plurals.good.[Needs] Scrolls": {
+    "other": "ม้วนกระดาษ {count} ม้วน"
+  },
+  "plurals.good.[Food Raw] Roots": {
+    "other": "รากไม้ {count} ราก"
+  },
+  "plurals.good.[Food Raw] Vegetables": {
+    "other": "ผัก {count} หน่วย"
+  },
+  "plurals.good.[Food Raw] Fish": {
+    "other": "ปลา {count} ตัว"
+  },
+  "plurals.good.[Food Raw] Meat": {
+    "other": "เนื้อ {count} ชิ้น"
+  },
+  "plurals.good.[Food Raw] Eggs": {
+    "other": "ไข่ {count} ฟอง"
+  },
+  "plurals.good.[Food Raw] Insects": {
+    "other": "แมลง {count} ตัว"
+  },
+  "plurals.good.[Food Raw] Berries": {
+    "other": "เบอร์รี {count} ลูก"
+  },
+  "plurals.good.[Food Processed] Jerky": {
+    "other": "เนื้ออบแห้ง {count} ชิ้น"
+  },
+  "plurals.good.[Food Processed] Porridge": {
+    "other": "ข้าวต้ม {count} ชาม"
+  },
+  "plurals.good.[Food Processed] Skewers": {
+    "other": "อาหารเสียบไม้ {count} ไม้"
+  },
+  "plurals.good.[Food Processed] Biscuits": {
+    "other": "บิสกิต {count} ชิ้น"
+  },
+  "plurals.good.[Food Processed] Paste": {
+    "other": "อาหารบด {count} หน่วย"
+  },
+  "plurals.good.[Food Processed] Pie": {
+    "other": "พาย {count} ชิ้น"
+  },
+  "plurals.good.[Food Processed] Pickled Goods": {
+    "other": "ของหมักดอง {count} หน่วย"
+  },
+  "plurals.good.[Valuable] Amber": {
+    "other": "{count} อำพัน"
+  },
+  "plurals.good.[Metal] Crystalized Dew": {
+    "other": "ผลึกน้ำค้าง {count} ก้อน"
+  },
+  "plurals.good.[Crafting] Dye": {
+    "other": "สีย้อม {count} หน่วย"
+  },
+  "plurals.good.[Needs] Ale": {
+    "other": "เบียร์ {count} หน่วย"
+  },
+  "plurals.good.[Valuable] Ancient Tablet": {
+    "other": "แผ่นหินโบราณ {count} แผ่น"
+  },
+  "plurals.good._Meta Food Stockpiles": {
+    "other": "เสบียงอาหาร {count} หน่วย"
+  },
+  "plurals.good._Meta Machinery": {
+    "other": "เครื่องจักร {count} เครื่อง"
+  },
+  "plurals.good._Meta Artifacts": {
+    "other": "วัตถุลึกลับ {count} ชิ้น"
+  },
+  "plurals.good.[Needs] Tea": {
+    "other": "น้ำชา {count} หน่วย"
+  },
+  "plurals.good.[Needs] Training Gear": {
+    "other": "อุปกรณ์ฝึก {count} ชิ้น"
+  },
+  "plurals.good.[Needs] Wine": {
+    "other": "ไวน์ {count} หน่วย"
+  },
+  "plurals.good.[Needs] Incense": {
+    "other": "กำยาน {count} หน่วย"
+  },
+  "plurals.good.[Valuable] Thunderblight Shard": {
+    "other": "เศษเสี้ยวธันเดอร์ไบลต์ {count} ชิ้น"
   }
 }

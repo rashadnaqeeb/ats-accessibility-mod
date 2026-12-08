@@ -31,7 +31,7 @@
   "meta.history.won": "wygrana",
   "meta.history.lost": "przegrana",
   "meta.history.level": "Poziom Cytadeli {level}, ulepszenia {upgrades}",
-  "meta.history.more": "Jest więcej, gra tego nie pokazuje",
+  "meta.history.more": "Dalsze wpisy nie są wyświetlane",
   "meta.profiles.new": "Nowy profil",
   "meta.profiles.created": "Utworzono: {name}",
   "meta.profiles.losses": "porażki: {count}",
