@@ -32,7 +32,7 @@ Settlement, by settings group:
 - Trade: trader arrived (extra traders too); trader about to leave (30 seconds of game time before, once per visit); trader departed; port expedition departed.
 - Glades: glade revealed, one line for the glades a tree or an effect opens together: the danger, then what came into view in the game's names, grouped with counts, "3 Clay Deposits" (glade events worst first, buildings (not a ruin's roads, farm fields and decorations, which only the details page lists), then deposits, ore, springs, ponds, fertile soil, and what the glade granted in the game's own news of it). A second setting under it gives the short line: the danger and the glade events only; glade event resolved; glade event about to grow worse (30 seconds of game time before each strike, once; a threat that returns every minute or sooner only the first time); glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
 - Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; a pick waiting at the Forsaken Altar during the storm; sacrifice stopped for lack of the good; production building idle.
-- Threats: hostility level; impatience (each whole point); Sealed Forest plague; blight cyst spawned (off).
+- Threats: hostility level; impatience (each whole point); Sealed Forest plague; blight cyst spawned.
 - Progress: reputation; blueprint available; cornerstone available.
 - The game's alerts and news: the two lists on the game's HUD, passed through.
 
