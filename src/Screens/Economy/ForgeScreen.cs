@@ -62,10 +62,11 @@ namespace ATSAccessibility.Screens.Economy {
 		// ---- the parts ----
 
 		private static void Parts(GraphBuilder b, PerkCrafterPopup popup) {
-			// Space on the count reads the game's help on forging (the "?" beside the result).
+			// Space on the count reads the game's help on forging (the "?" beside the result). It is
+			// the section's hint too, so it is not repeated as a description.
 			var help = popup.resultSlot.transform.Find("TooltipTrigger");
 			var charges = b.Text(popup.chargesText);
-			if (help != null) charges.WithControlDetails(help);
+			if (help != null) charges.WithControlDetails(help).NoDescription();
 			b.Button(popup.hookButton.button, Condition)
 				.WithValue(() => popup.hookButton.desc.text)
 				.WithValue(() => Rating(popup, popup.hookButton.tierIcon, popup.CraftingState.GetPickedHook()))

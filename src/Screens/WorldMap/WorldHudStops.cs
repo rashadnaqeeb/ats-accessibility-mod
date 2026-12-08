@@ -39,7 +39,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var calendar = WorldViews.Calendar;
 			if (calendar == null || !GraphBuilderControls.Shown(calendar)) return;
 			b.PushContext(Loc.T("worldmap.cycle.name"));
-			b.Line(calendar, WorldReadouts.Cycle).WithControlDetails(calendar.barTrigger);
+			b.Line(calendar, WorldReadouts.Cycle).WithControlDetails(calendar.barTrigger).NoDescription(); // it only repeats the years left
 			b.Text(calendar.finishHeader);
 			foreach (var slot in calendar.citiesSlots) City(b, slot);
 			City(b, calendar.finalGameSlot);

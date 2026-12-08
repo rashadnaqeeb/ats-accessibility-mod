@@ -62,7 +62,8 @@ namespace ATSAccessibility.UI.Graph
                         if (part.Kind == AnnouncementKinds.Hint)
                         {
                             var hint = PartText(part);
-                            if (!string.IsNullOrEmpty(hint)) parts.Add(hint);
+                            // Not when the control's own description has just said it.
+                            if (!string.IsNullOrEmpty(hint) && !parts.Exists(p => p.IndexOf(hint, StringComparison.OrdinalIgnoreCase) >= 0)) parts.Add(hint);
                         }
             }
 
