@@ -975,7 +975,6 @@
     "other": "{count} villagers"
   },
   "5d022110068a9a22": "{name}, {danger}",
-  "5d045630bc5c7b4b": "{count} {name} placed",
   "5d1293bfd446087a": {
     "one": "{count} Skewer",
     "other": "{count} Skewers"
@@ -1667,7 +1666,6 @@
   "a811eec0cfb75a75": "Level {level}",
   "a83c1996106fccf6": "Offer added",
   "a866d252bd562289": "Year {year}",
-  "a8a204a519dd1271": "Nothing placed",
   "a8e49a9d173a71c4": "radio button",
   "a8f47c1fbaeb0699": "Cannot build another {name}",
   "a9041da4472125cd": "Moving {name}, {shape}",
@@ -1700,7 +1698,6 @@
   "aab542ddcc214137": "Nothing in blast radius",
   "aac8e4504b43a1a7": "Danger unknown",
   "aafdf428fd0256ea": "Add category",
-  "aaff401758a6b8c4": "Start cleared",
   "ab0a330376a8011b": "{won} of {played} games won",
   "ab1504322a1aec98": "All engines stopped",
   "ab224c7b597973d4": "Highest {max}, lowest {min}",
@@ -1906,7 +1903,6 @@
   "c08431714df238ca": "Remove worker",
   "c0866595ce473e6e": "Favored",
   "c0d7282c155c245d": "{number}, {reason}, {offer}",
-  "c0e9350dc1677f23": "Placing {name}. {key} sets one corner, {key} again fills the area up to the cursor",
   "c0feb1903003f748": {
     "one": "{count} Grasscap Mushrooms (Small)",
     "other": "{count} Grasscap Mushrooms (Small)"
@@ -2029,7 +2025,6 @@
     "other": "{count} Merchant Shipwrecks"
   },
   "cbc79505c2e98605": "Under construction, {progress}",
-  "cced28c6dc3f99c2": "start",
   "cd13fab102e268ae": "offer too low",
   "cd52c9abfdbc876b": "Scanner uses one compass direction",
   "cdb0fbc2d071a63c": {
@@ -2278,7 +2273,6 @@
     "other": "{count} Sea Marrow"
   },
   "e49b6458becd0c3e": "entrance {side}",
-  "e4bb9f1ece9af926": "Start",
   "e4becc89701492a5": {
     "one": "{count} Inscribed Monolith",
     "other": "{count} Inscribed Monoliths"

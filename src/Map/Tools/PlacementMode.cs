@@ -17,12 +17,9 @@ namespace ATSAccessibility.Map.Tools {
 	/// game's mode this mode asks for the same building again, exactly as the game's own repeat
 	/// does.
 	///
-	/// A road: the game has no ghost and drags a path from one tile to another. Here it goes down
-	/// tile by tile like a building, through the game's own request, which sees to the upgrade of
-	/// an older road and the sound.
-	///
-	/// A farm field: the game drags out a rectangle. Space marks one corner, Space again fills the
-	/// area up to the cursor, through the game's own planner and request.
+	/// A road or a farm field: the game has no ghost and drags out a path or a rectangle. Here they
+	/// go down tile by tile like a building, through the game's own request, which sees to the
+	/// upgrade of an older road and the sound.
 	/// </summary>
 	internal sealed class PlacementMode: GameMode {
 		private BuildingModel _model;   // what the mode last said it was placing
@@ -30,8 +27,6 @@ namespace ATSAccessibility.Map.Tools {
 		private bool _finish;           // leave once the pending placement is done
 		private bool _placed;           // something was placed since the mode began
 		private bool _expected;         // the game's mode is about to end by this mode's doing
-
-		private Vector2Int? _anchor;    // the first corner of a field in progress
 
 		public override bool GameOn => GameMB.ModeService.BuildingConstructionMode.Value;
 
@@ -52,7 +47,6 @@ namespace ATSAccessibility.Map.Tools {
 		private void Introduce() {
 			var request = Request;
 			_model = request?.Model;
-			_anchor = null;
 			_pending = null;
 			if (_model == null) return;
 			string name = _model.displayName.Text;
@@ -61,10 +55,8 @@ namespace ATSAccessibility.Map.Tools {
 				GamePointer.Sync();
 				FollowPointer();
 				MapToolsRegistration.Say(Short(Loc.T("maptools.place.start", new { name, shape = Shape(ghost, withVerdict: true) })));
-			} else if (request is FieldRequest) {
-				MapToolsRegistration.Say(Loc.T("maptools.place.start.area", new { name, key = Input.InputManager.KeyOf(ModeKeys.Place) }));
 			} else {
-				MapToolsRegistration.Say(Short(Loc.T("maptools.place.start.road", new { name })));
+				MapToolsRegistration.Say(Short(Loc.T("maptools.place.start.single", new { name })));
 			}
 		}
 
@@ -73,7 +65,6 @@ namespace ATSAccessibility.Map.Tools {
 			if (ghost != null) return Footprint.Short(Footprint.CheckAt(ghost, tile.Position), tile.Position);
 			var group = Group;
 			if (group == null) return null;
-			if (_anchor == tile.Position) return Loc.T("maptools.place.anchor");
 			return CanTake(group, tile.Position) ? null : Loc.T("maptools.place.no.blocked");
 		}
 
@@ -90,8 +81,7 @@ namespace ATSAccessibility.Map.Tools {
 		protected override void Place(bool finish) {
 			var ghost = Ghost;
 			if (ghost != null) PlaceBuilding(ghost, finish);
-			else if (Group is FieldRequest field && field.planner is FieldsPlanner planner) PlaceField(field, planner, finish);
-			else if (Group != null) PlaceRoad(Group, finish);
+			else if (Group != null) PlaceTile(Group, finish);
 		}
 
 		// ---- a building ----
@@ -164,64 +154,18 @@ namespace ATSAccessibility.Map.Tools {
 				_expected = true;
 		}
 
-		// ---- a road ----
+		// ---- a road or a field ----
 
-		private void PlaceRoad(GroupRequest road, bool finish) {
+		private void PlaceTile(GroupRequest group, bool finish) {
 			var cursor = SettlementMap.Cursor.Position;
-			if (!CanTake(road, cursor)) {
+			if (!CanTake(group, cursor)) {
 				Eremite.MB.SoundsManager.PlayFailedSound();
 				MapToolsRegistration.Say(Loc.T("maptools.place.refused", new { reason = Loc.T("maptools.place.no.blocked") }));
 				return;
 			}
 			_finish = finish;
-			road.Construct(new List<Vector2Int> { cursor });
-			Done(Loc.T("maptools.place.placed", new { name = road.Model.displayName.Text }));
-		}
-
-		// ---- a field ----
-
-		private void PlaceField(FieldRequest group, FieldsPlanner planner, bool finish) {
-			GamePointer.Sync();
-			if (_anchor == null) {
-				// What GroupRequest.Update does when the mouse button goes down.
-				group.started = true;
-				planner.SetUp();
-				_anchor = SettlementMap.Cursor.Position;
-				if (!finish) {
-					MapToolsRegistration.Say(Loc.T("maptools.place.anchor.set"));
-					return;
-				}
-			}
-			// What it does when the button comes up.
-			_finish = finish;
-			_anchor = null;
-			planner.UpdateSelection();
-			var tiles = planner.GetPositions();
-			int count = tiles.Count;
-			string name = group.Model.displayName.Text;
-			group.Construct(tiles);
-			planner.Cancel();
-			if (count == 0) {
-				_finish = false;
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.place.none"));
-				GoOn(); // the game counts an empty drag as done too
-				return;
-			}
-			Done(Loc.T(count == 1 ? "maptools.place.placed" : "maptools.place.placedMany", new { name, count }));
-		}
-
-		// Escape with a start marked steps back to no start; otherwise it leaves.
-		public override bool OnCancel() {
-			if (_anchor == null) return false;
-			var group = Group;
-			if (group != null) {
-				group.planner.Cancel();
-				group.started = false;
-			}
-			_anchor = null;
-			MapToolsRegistration.Say(Loc.T("maptools.place.anchor.cleared"));
-			return true;
+			group.Construct(new List<Vector2Int> { cursor });
+			Done(Loc.T("maptools.place.placed", new { name = group.Model.displayName.Text }));
 		}
 
 		protected override void Left(MapModeEnd end) {

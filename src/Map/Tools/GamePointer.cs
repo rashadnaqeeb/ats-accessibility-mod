@@ -7,7 +7,7 @@ using UnityEngine;
 namespace ATSAccessibility.Map.Tools {
 	/// <summary>
 	/// Stands the tile cursor in for the mouse while the keyboard drives one of the game's own
-	/// map tools: placing a building, moving one, dragging out a road or a field.
+	/// map tools: placing a building, moving one.
 	///
 	/// The game runs those tools itself. A building being placed follows
 	/// <c>GameInputService.PointerRoundedPosition</c> every frame and is put down when
