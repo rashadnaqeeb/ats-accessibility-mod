@@ -65,7 +65,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (at < win) b.Line("settlement:coming:blueprints", () => Loc.T("settlement.coming.blueprints", new { reputation = at }));
 			}
 
-			if (HudViews.Control<SeasonRewardsButton>() == null) {
+			var cornerstones = HudViews.Control<SeasonRewardsButton>();
+			if (cornerstones == null || !GraphBuilderControls.Shown(cornerstones)) {
 				var next = StatusStop.NextCornerstones();
 				if (next != null)
 					b.Line("settlement:coming:cornerstones", () => Loc.T("settlement.coming.cornerstones", new {
