@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 
 namespace ATSAccessibility.Screens {
@@ -20,24 +21,27 @@ namespace ATSAccessibility.Screens {
 		private readonly Action<int> _onSelect;
 		private readonly Action<int> _details; // optional: Space on option i (owns the whole behavior)
 		private readonly Func<int, object> _look; // optional: what F2 describes on option i
+		private readonly Func<int, string> _about; // optional: option i's description
 
 		public ChoiceSubmenuScreen(string title, List<string> options, int current, Action<int> onSelect,
-			Action<int> details = null, Func<int, object> look = null) {
+			Action<int> details = null, Func<int, object> look = null, Func<int, string> about = null) {
 			_title = title;
 			_options = options ?? new List<string>();
 			_current = current;
 			_onSelect = onSelect;
 			_details = details;
 			_look = look;
+			_about = about;
 		}
 
 		/// <summary>Open the list as a child of the focused screen. <paramref name="current"/> is the
 		/// index focus starts on (-1 for none); <paramref name="onSelect"/> gets the picked index (the
 		/// caller sets the live control); <paramref name="details"/>, when given, is an option's
-		/// Space, and <paramref name="look"/> the thing its F2 describes.</summary>
+		/// Space, <paramref name="look"/> the thing its F2 describes, and <paramref name="about"/> its
+		/// description, spoken with it.</summary>
 		public static void Open(string title, List<string> options, int current, Action<int> onSelect,
-			Action<int> details = null, Func<int, object> look = null) {
-			ScreenManager.Current?.PushChild(new ChoiceSubmenuScreen(title, options, current, onSelect, details, look));
+			Action<int> details = null, Func<int, object> look = null, Func<int, string> about = null) {
+			ScreenManager.Current?.PushChild(new ChoiceSubmenuScreen(title, options, current, onSelect, details, look, about));
 		}
 
 		public override string Key => "overlay.choicesubmenu";
@@ -60,6 +64,7 @@ namespace ATSAccessibility.Screens {
 				var vt = GraphNodes.ChoiceOption(
 					() => label, () => idx == _current,
 					() => { _onSelect?.Invoke(idx); Close(); });
+				if (_about != null) vt.With(GraphNodes.TooltipPart(() => _about(idx)));
 				if (_details != null) vt.OnDetails = () => _details(idx);
 				if (_look != null) vt.Look = () => _look(idx);
 				b.AddItem(ControlId.Structural("choice:" + i), vt);

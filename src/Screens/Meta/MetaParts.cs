@@ -165,6 +165,23 @@ namespace ATSAccessibility.Screens.Meta {
 			if (control != null) UI.Navigation.FocusNode(ControlNodes.Id(control), quiet);
 		}
 
+		/// <summary>A difficulty picker. What a difficulty adds, which the game writes under the
+		/// picker for the one picked, is its description, here and in the list of options; Space on
+		/// an option gives the difficulty's page.</summary>
+		public static NodeVtable Difficulty(this GraphBuilder b, Eremite.WorldMap.UI.DifficultyPicker picker, Func<string> label) {
+			DifficultyModel At(int index) => picker.GetDifficulties()[index];
+			// A locked one shows only that it is.
+			bool Open(int index) => picker.GetDisplayNameFor(At(index)) == At(index).GetDisplayName();
+			return b.Add(picker.dropdown, () => {
+				var node = ControlNodes.Dropdown(picker.dropdown, label,
+					about: index => !Open(index) ? null : At(index).modifiers.Length == 0
+						? GameData.Text("WorldUI_FieldPanel_Difficulty_NoModifiers") : At(index).modifiers.Last().shortDesc.Text,
+					details: index => { if (Open(index)) Details.Open(At(index)); });
+				node.WithControlDetails(picker.tooltipTrigger);
+				return node.With(GraphNodes.TooltipPart(() => picker.modifierText.text));
+			});
+		}
+
 		/// <summary>"positive" or "negative", which the game shows as the colour of a frame.</summary>
 		public static string Polarity(bool positive) => Loc.T(positive ? "meta.positive" : "meta.negative");
 	}

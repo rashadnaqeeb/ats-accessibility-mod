@@ -259,8 +259,10 @@ namespace ATSAccessibility.UI.Controls {
 
 		/// <summary>A dropdown. Enter opens its options as a list, starting on the current one;
 		/// Enter there picks, Escape leaves it unchanged. <paramref name="look"/>: the thing F2
-		/// describes for an option, when the options are things.</summary>
-		public static NodeVtable Dropdown(TMP_Dropdown dropdown, Func<string> label = null, Func<int, object> look = null) {
+		/// describes for an option, when the options are things. <paramref name="about"/> and
+		/// <paramref name="details"/>: an option's description and its Space.</summary>
+		public static NodeVtable Dropdown(TMP_Dropdown dropdown, Func<string> label = null, Func<int, object> look = null,
+			Func<int, string> about = null, Action<int> details = null) {
 			Func<string> name = NameOf(dropdown, label);
 			var node = GraphNodes.Dropdown(name, () => DropdownValue(dropdown), null, Usable(dropdown));
 			node.OnActivate = () => {
@@ -269,7 +271,7 @@ namespace ATSAccessibility.UI.Controls {
 				foreach (var option in dropdown.options) options.Add(option.text);
 				ChoiceSubmenuScreen.Open(name(), options, dropdown.value, index => {
 					if (!Set.Dropdown(dropdown, index)) Refuse();
-				}, look: look);
+				}, details, look, about);
 			};
 			if (look != null) node.Look = () => look(dropdown.value);
 			return Finish(node, dropdown);

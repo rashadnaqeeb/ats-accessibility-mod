@@ -321,9 +321,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			var pick = view.pickScreen;
 			var name = view.namePanel;
 			b.BeginStop("setoff");
-			b.Dropdown(picker.dropdown, () => GameData.Text("WorldUI_FieldPanel_Difficulty"))
-				.WithControlDetails(picker.tooltipTrigger);
-			b.Text(picker.modifierText);
+			b.Difficulty(picker, () => GameData.Text("WorldUI_FieldPanel_Difficulty"));
 			b.TextField(name.inputField, () => Loc.T("worldmap.embark.town_name"));
 			b.Button(name.randomButton, () => Loc.T("worldmap.embark.random_name"))
 				.WithResult(() => name.inputField.text);

@@ -41,8 +41,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			b.BeginStop("difficulty");
 			var picker = popup.difficultyPicker;
-			b.Dropdown(picker.dropdown, () => Loc.T("meta.difficulty")).WithControlDetails(picker);
-			b.Text(picker.modifierText);
+			b.Difficulty(picker, () => Loc.T("meta.difficulty"));
 			b.Line("daily:mysteries", () => Loc.T("meta.mysteries_count", new {
 				positive = popup.difficulty.positiveEffects,
 				negative = popup.difficulty.negativeEffects,
