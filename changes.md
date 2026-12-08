@@ -2,7 +2,7 @@
 
 ## Changes since v1.8.0
 
-The mod is rewritten, and most keys changed. "What moved since version 1" in the README lists them. Old mod settings are not carried over.
+The mod is rewritten, and most keys changed. The README has the new ones, and the question mark lists those that work at any moment. Old mod settings are not carried over.
 
 - All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
 - Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.

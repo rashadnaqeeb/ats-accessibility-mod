@@ -8,8 +8,6 @@ New to the game? Read `tutorial.html`, which comes with the mod. It walks you th
 
 Lost in the game? Press the question mark. It lists the keys that work at that moment.
 
-Coming from version 1? See "What moved since version 1" below.
-
 ## Installing
 
 ### With Loadstone
@@ -20,13 +18,13 @@ Coming from version 1? See "What moved since version 1" below.
 2. Choose ATS Accessibility in the list of mods and press Install. Loadstone finds a Steam copy of the game by itself. For GOG, Epic or a demo, browse to the game folder.
 3. Press Launch in Loadstone, or start the game the way you usually do.
 
-To update, open Loadstone and press Update on the mod's page. This also works over version 1, however you installed it. The same page uninstalls the mod.
+To update, open Loadstone and press Update on the mod's page. This also works if you installed the mod by hand. The same page uninstalls the mod.
 
 ### By hand
 
 1. Quit the game.
 2. Find the game folder. In Steam, open the game's menu and choose Manage, then Browse local files. It is usually `C:\Program Files (x86)\Steam\steamapps\common\Against the Storm`.
-3. If you have an older version of the mod, delete the folder `BepInEx\plugins\ATSAccessibility`. If the game folder holds `tutorial.md` or `nvdaControllerClient64.dll`, delete those too. They are from version 1.
+3. If you have an older version of the mod, delete the folder `BepInEx\plugins\ATSAccessibility`. If the game folder holds `tutorial.md` or `nvdaControllerClient64.dll`, delete those too.
 4. Extract the release zip straight into the game folder.
 5. Start the game.
 
@@ -396,28 +394,6 @@ Key Bindings lists every key. Enter sets a new one, Backspace adds another, clea
 ## Languages
 
 The mod uses the language you choose in the game. It has all 18: English, Brazilian Portuguese, Czech, French, German, Hungarian, Italian, Japanese, Korean, Latin American Spanish, Polish, Russian, Simplified Chinese, Spanish, Thai, Traditional Chinese, Turkish and Ukrainian.
-
-## What moved since version 1
-
-Version 2 is a new mod. Your old settings are not carried over.
-
-- F12 for help: now the question mark.
-- F1, F2 and F3 in a settlement: now parts of the HUD. Press Tab to reach them.
-- Plus and Minus on values: now Right and Left.
-- Plus and Minus for workers: now the brackets, with Shift to add or remove.
-- Plus and Minus for priority on the map: now Equals and Minus, without Shift. Shift is for all of a kind.
-- Space to toggle in menus: now Enter. Space reads details.
-- Sections of a building or window: now Tab, not Up and Down.
-- Backspace to mark a tree: now X. Backspace on the map undoes a scanner jump.
-- Alt+N for past events: now Alt+Up and Alt+Down. Shift+N is Alt+Home.
-- Alt+Home to make the cursor follow the scanner: now a setting.
-- Alt+M on a blueprint, S on an order pick, Alt+I in menus: now Space.
-- Shift+W on a blueprint, for the encyclopedia: now Right, then Enter.
-- T in the orders window: now Right, then Enter on Tracked.
-- Alt+A and Alt+B at the trader: now Confirm and the totals, in the deal part.
-- Ctrl+T in Recipes: now the Show All switch in the window.
-- Arrows on the world map: gone. The six keys are now Q, W, E, Z, X and C.
-- M on the world map: now I.
 
 ## Troubleshooting
 
