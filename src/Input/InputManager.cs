@@ -159,6 +159,31 @@ namespace ATSAccessibility.Input {
 					}
 				}
 			}
+			AddJumpKeys();
+		}
+
+		// The focused screen's jump keys (Screen.JumpKeys): the Shift-and-letter keys of one more
+		// category, live where no live key holds the chord.
+		private static void AddJumpKeys() {
+			if (!FocusMode.Active) return;
+			InputCategory? jump = null;
+			try {
+				jump = ATSAccessibility.Screens.ScreenManager.Current?.JumpKeys;
+			} catch (Exception e) {
+				Main.Log?.Error("[input] JumpKeys threw: " + e.Message);
+			}
+			if (jump == null || _activeCats.Contains(jump.Value)) return;
+			int rank = _activeCats.Count;
+			foreach (var a in _actions) {
+				if (a.Category != jump.Value) continue;
+				foreach (var b in a.Bindings) {
+					if (!(b is KeyboardBinding kb) || !kb.Shift || kb.Ctrl || kb.Alt) continue;
+					if (kb.Key < UnityEngine.InputSystem.Key.A || kb.Key > UnityEngine.InputSystem.Key.Z) continue;
+					if (_chordRank.ContainsKey(b.Chord)) continue;
+					_chordRank[b.Chord] = rank;
+					_live.Add(b);
+				}
+			}
 		}
 
 		/// <summary>True while the mod is not reading keys: the player is typing in a game text field, a

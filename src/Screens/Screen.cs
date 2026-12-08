@@ -97,6 +97,11 @@ namespace ATSAccessibility.Screens {
 		/// categories pass through.</summary>
 		public virtual bool Exclusive => false;
 
+		/// <summary>A category whose Shift-and-letter keys stay live while this screen is focused,
+		/// though the category itself is not (the map's jumps into its HUD, Shift+O for orders, while
+		/// a HUD list has the focus). Plain letters still go to the type-ahead. Null for none.</summary>
+		public virtual ATSAccessibility.Input.InputCategory? JumpKeys => null;
+
 		/// <summary>Whether a game input action (by the game's own action name) still reaches the game
 		/// while this screen has the keyboard. Focus mode blocks the game's keys; a screen lists the few
 		/// it wants the game to keep handling. Default: none.</summary>
