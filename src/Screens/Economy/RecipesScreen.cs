@@ -232,10 +232,11 @@ namespace ATSAccessibility.Screens.Economy {
 				var limit = view.limitPanel;
 				Limit(b, key + ":limit", () => Loc.T("economy.recipes.limit"), () => state.limit, limit.input, limit.minusButton, limit.plusButton);
 				// Its own limit, or the one set above for every workshop.
-				if (GraphBuilderControls.Shown(limit.lockButton))
-					b.AddItem(ControlId.Structural(key + ":own"),
-						ControlNodes.Toggle(limit.lockButton, () => state.isLimitLocal, () => Loc.T("economy.recipes.own_limit"))
-							.WithControlDetails(limit.lockTooltipTrigger));
+				if (GraphBuilderControls.Shown(limit.lockButton)) {
+					var own = ControlNodes.Toggle(limit.lockButton, () => state.isLimitLocal, () => Loc.T("economy.recipes.own_limit")).NoDescription();
+					own.OnDetails = null; // the tooltip only repeats this line
+					b.AddItem(ControlId.Structural(key + ":own"), own);
+				}
 			} else if (slot.noLimitPanel.activeInHierarchy) {
 				// The blight post has no limit of its own; the game says so in this place.
 				var text = slot.noLimitPanel.GetComponentInChildren<TMP_Text>(false);

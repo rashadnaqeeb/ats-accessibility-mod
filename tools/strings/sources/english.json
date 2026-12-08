@@ -2000,6 +2000,7 @@
     "one": "{count} Bat House",
     "other": "{count} Bat Houses"
   },
+  "c6243bb359f432bd": "Override global limit",
   "c62da13cab2a70a5": "Saved {name}",
   "c69e84f8d3cf1101": "Choose cornerstone to remove",
   "c6be733cf66b78eb": "@Common_DangerLevel_Dangerous Dangerous",
@@ -2389,7 +2390,6 @@
     "other": "{count} Brickyards"
   },
   "eb3f1c6f3aba8be7": "Unknown voice",
-  "eb52a3c2d6b4a7e8": "Own limit",
   "eb5cfb73677d98eb": "Places",
   "eb6a258a811edacf": "Consumption allowed",
   "eb770ccdbade8a3a": "rising to {target}",

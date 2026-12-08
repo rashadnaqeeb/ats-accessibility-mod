@@ -113,7 +113,7 @@
 	"economy.recipes.graded": "{count} with {grade}",
 	"economy.recipes.unlimited": "unlimited",
 	"economy.recipes.limit": "@GameUI_BuildingPanel_RecipesPanel_LimitHeader Limit",
-	"economy.recipes.own_limit": "Own limit",
+	"economy.recipes.own_limit": "Override global limit",
 	"economy.recipes.output": "Produces {goods} in {time}",
 	"economy.recipes.ingredient": "Ingredient: {goods}",
 	"economy.recipes.ingredient_none": "@Common_None_NoDash None",

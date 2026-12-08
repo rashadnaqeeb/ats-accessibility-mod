@@ -38,7 +38,7 @@
 	"buildings.recipe.charges": "Charges",
 	"buildings.recipe.limit": "@GameUI_BuildingPanel_RecipesPanel_LimitHeader Limit",
 	"buildings.recipe.limit.none": "unlimited",
-	"buildings.recipe.limit.own": "Own limit",
+	"buildings.recipe.limit.own": "Override global limit",
 	"_buildings.recipe.limited": "The production limit of a recipe, on the recipe's own line. \"Shared\" is the limit all buildings share.",
 	"buildings.recipe.limited": "limit {limit}",
 	"buildings.recipe.limited_shared": "global limit {limit}",
