@@ -112,8 +112,9 @@ namespace ATSAccessibility.Screens.Meta {
 
 		/// <summary>The preview panel: the picked upgrade's name, its rewards with their
 		/// descriptions, its price and the Buy button. Present only while an upgrade is picked.
-		/// After buying, focus goes to what <paramref name="after"/> gives for the bought upgrade.</summary>
-		public static void Preview(GraphBuilder b, CapitalUpgradePreview preview, Func<CapitalUpgradeModel, Component> after) {
+		/// After buying, focus goes to what <paramref name="after"/> gives for the bought upgrade:
+		/// its own button, which the player has heard and is not read again, or another one.</summary>
+		public static void Preview(GraphBuilder b, CapitalUpgradePreview preview, Func<CapitalUpgradeModel, (Component button, bool same)> after) {
 			if (preview == null || !GraphBuilderControls.Shown(preview.mainContent.transform)) return;
 			b.BeginStop("preview");
 			b.Text(preview.nameText);
@@ -126,8 +127,11 @@ namespace ATSAccessibility.Screens.Meta {
 			}
 			b.Button(preview.unlockButton, () => preview.unlockButtonText.text)
 				.WithValue(() => Currencies(preview.priceSlots))
-				.Pressing(preview.unlockButton, () => Focus(after(preview.model)))
-				.WithResult(() => Rewards(preview.model), name => Loc.T("meta.upgrades.bought", new { name }))
+				.Pressing(preview.unlockButton, () => {
+					var (button, same) = after(preview.model);
+					Focus(button, quiet: same);
+				})
+				.WithResult(() => preview.nameText.text, name => Loc.T("meta.upgrades.bought", new { name }))
 				.WithRefusal(() => Refusal(preview));
 		}
 
@@ -157,8 +161,8 @@ namespace ATSAccessibility.Screens.Meta {
 		}
 
 		/// <summary>Move focus to the node over this control, or leave it when there is none.</summary>
-		public static void Focus(Component control) {
-			if (control != null) UI.Navigation.FocusNode(ControlNodes.Id(control));
+		public static void Focus(Component control, bool quiet = false) {
+			if (control != null) UI.Navigation.FocusNode(ControlNodes.Id(control), quiet);
 		}
 
 		/// <summary>"positive" or "negative", which the game shows as the colour of a frame.</summary>

@@ -45,7 +45,7 @@ namespace ATSAccessibility.UI {
 		/// <summary>Move focus to a graph node by id. <see cref="EnsureFocus"/> applies the request at
 		/// the next render that has content, so a node an action has just added can be focused; when
 		/// the node is not in that render, the request is dropped.</summary>
-		public virtual void FocusNode(Graph.ControlId id) { }
+		public virtual void FocusNode(Graph.ControlId id, bool quiet = false) { }
 
 		/// <summary>Move focus into a Tab-stop, on its remembered node, else its selected one, else its
 		/// first (a wizard landing on the new page's content after Next; a screen seating a section

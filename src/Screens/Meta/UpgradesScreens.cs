@@ -47,7 +47,7 @@ namespace ATSAccessibility.Screens.Meta {
 				b.EndGroup();
 			}
 
-			MetaParts.Preview(b, preview, upgrade => Slot(popup, upgrade));
+			MetaParts.Preview(b, preview, upgrade => (Slot(popup, upgrade), true));
 			b.BeginStop("buttons");
 			b.Close(popup.closeButton);
 		}
@@ -102,9 +102,10 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var slot in popup.coreSlots) Upgrade(b, slot, preview);
 			b.PopContext();
 
-			MetaParts.Preview(b, preview, upgrade =>
-				popup.coreSlots.FirstOrDefault(s => s.ActiveSelf && s.model == upgrade)?.button
-				?? popup.pickSlots.FirstOrDefault(s => s.ActiveSelf)?.button);
+			MetaParts.Preview(b, preview, upgrade => {
+				var core = popup.coreSlots.FirstOrDefault(s => s.ActiveSelf && s.model == upgrade)?.button;
+				return core != null ? (core, true) : (popup.pickSlots.FirstOrDefault(s => s.ActiveSelf)?.button, false);
+			});
 
 			b.BeginStop("unlocked").PushContext(Loc.T("meta.ironman.unlocked"), Loc.T("common.role.list"));
 			foreach (var slot in popup.unlockedSlots)

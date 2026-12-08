@@ -35,6 +35,9 @@ namespace ATSAccessibility.UI {
 		// when its node is not in that render.
 		private ControlId _pendingFocus;
 
+		// The node of a quiet FocusNode request: the next landing, when it is there, is not spoken.
+		private ControlId _quietLanding;
+
 		public GraphNavigator() {
 			_search.OnNoMatch = text => Speak(Loc.T("common.search.no_match", new { text }), interrupt: true);
 			// The graph core reports the failures it contains (a throwing label, a duplicate id) here.
@@ -131,9 +134,10 @@ namespace ATSAccessibility.UI {
 		private const int ReturnHoldFrames = 3;
 		private int _returnHoldUntil = -1;
 
-		public override void FocusNode(ControlId id) {
+		public override void FocusNode(ControlId id, bool quiet = false) {
 			if (id == null) return;
 			_pendingFocus = id;
+			_quietLanding = quiet ? id : null;
 		}
 
 		// Idle-rebuild throttle (see EnsureFocus): full immediate-mode rebuilds only every Nth frame.
@@ -341,7 +345,9 @@ namespace ATSAccessibility.UI {
 					}
 				}
 				_returnHoldUntil = -1;
-				if (FocusMode.Active) Speak(returned
+				bool quiet = _quietLanding != null && _quietLanding.Equals(node.Id);
+				_quietLanding = null;
+				if (FocusMode.Active && !quiet) Speak(returned
 					? GraphAnnouncer.LeafText(node, pressedIt ? AnnouncementKinds.Enabled : null)
 					: ComposeMove(_lastSpokenNode, node, entry: _lastSpokenNode == null));
 				if (pressedIt) {

@@ -41,8 +41,9 @@ namespace ATSAccessibility.UI {
 		/// <summary>Notify that a screen closed (its per-screen nav state is dropped).</summary>
 		public static void ScreenClosed(Screens.Screen screen) => Active?.ScreenClosed(screen);
 
-		/// <summary>Move focus to a graph node by id (see <see cref="Navigator.FocusNode"/>).</summary>
-		public static void FocusNode(UI.Graph.ControlId id) => Active?.FocusNode(id);
+		/// <summary>Move focus to a graph node by id (see <see cref="Navigator.FocusNode"/>).
+		/// <paramref name="quiet"/>: the node is not read, for one the player has just heard.</summary>
+		public static void FocusNode(UI.Graph.ControlId id, bool quiet = false) => Active?.FocusNode(id, quiet);
 
 		/// <summary>Move focus into a Tab-stop (see <see cref="Navigator.FocusStop"/>).</summary>
 		public static void FocusStop(object stopKey) => Active?.FocusStop(stopKey);
