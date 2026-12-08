@@ -187,7 +187,9 @@ namespace ATSAccessibility.Screens.Common {
 			Reader(b, popup)
 				.Use(popup.prevButton, Arrow(popup, popup.prevButton, "common.updates.previous"))
 				.Use(popup.nextButton, Arrow(popup, popup.nextButton, "common.updates.next"))
+				.Skip(popup.closeButton)
 				.Read(Content(popup));
+			b.Close(popup.closeButton);
 		}
 
 		private static NodeVtable Arrow(UpdatesPopup popup, UnityEngine.UI.Button button, string labelKey)
