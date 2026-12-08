@@ -30,8 +30,8 @@ namespace ATSAccessibility.Map.Tools {
 			_refused = false;
 			var keys = SettlementMap.Keys;
 			keys.Register(Move, "maptools.bind.move", MoveHere).AddBinding(Key.M);
-			keys.Register(Rotate, "maptools.bind.rotate", () => RotateHere(clockwise: true)).AddBinding(Key.R);
-			keys.Register(RotateBack, "maptools.bind.rotateBack", () => RotateHere(clockwise: false)).AddBinding(Key.R, shift: true);
+			keys.Register(Rotate, "maptools.bind.rotate", () => RotateHere(clockwise: true)).HelpAs("maptools.bind.rotateEither").AddBinding(Key.R);
+			keys.Register(RotateBack, "maptools.bind.rotateBack", () => RotateHere(clockwise: false)).HelpAs("maptools.bind.rotateEither").AddBinding(Key.R, shift: true);
 			keys.Register(Mirror, "maptools.bind.mirror", MirrorHere).AddBinding(Key.F);
 			keys.Register(Destroy, "maptools.bind.destroy", DestroyHere).AddBinding(Key.Space, shift: true);
 			keys.Register("settlement.tools.copy", "maptools.bind.copy", CopyHere).AddBinding(Key.C);

@@ -154,14 +154,14 @@ namespace ATSAccessibility.Map {
 		internal static void RegisterInput() {
 			Reset(); // the first of the map's registrations in a load
 
-			Keys.Register(Actions.Up, "map.bind.cursor.up", () => Cursor.Step(Vector2Int.up)).AddBinding(Key.UpArrow).Repeating();
-			Keys.Register(Actions.Down, "map.bind.cursor.down", () => Cursor.Step(Vector2Int.down)).AddBinding(Key.DownArrow).Repeating();
-			Keys.Register(Actions.Left, "map.bind.cursor.left", () => Cursor.Step(Vector2Int.left)).AddBinding(Key.LeftArrow).Repeating();
-			Keys.Register(Actions.Right, "map.bind.cursor.right", () => Cursor.Step(Vector2Int.right)).AddBinding(Key.RightArrow).Repeating();
-			Keys.Register(Actions.SkipUp, "map.bind.cursor.skipUp", () => Cursor.Skip(Vector2Int.up)).AddBinding(Key.UpArrow, ctrl: true);
-			Keys.Register(Actions.SkipDown, "map.bind.cursor.skipDown", () => Cursor.Skip(Vector2Int.down)).AddBinding(Key.DownArrow, ctrl: true);
-			Keys.Register(Actions.SkipLeft, "map.bind.cursor.skipLeft", () => Cursor.Skip(Vector2Int.left)).AddBinding(Key.LeftArrow, ctrl: true);
-			Keys.Register(Actions.SkipRight, "map.bind.cursor.skipRight", () => Cursor.Skip(Vector2Int.right)).AddBinding(Key.RightArrow, ctrl: true);
+			Keys.Register(Actions.Up, "map.bind.cursor.move", () => Cursor.Step(Vector2Int.up)).Fixed().AddBinding(Key.UpArrow).Repeating();
+			Keys.Register(Actions.Down, "map.bind.cursor.move", () => Cursor.Step(Vector2Int.down)).Fixed().AddBinding(Key.DownArrow).Repeating();
+			Keys.Register(Actions.Left, "map.bind.cursor.move", () => Cursor.Step(Vector2Int.left)).Fixed().AddBinding(Key.LeftArrow).Repeating();
+			Keys.Register(Actions.Right, "map.bind.cursor.move", () => Cursor.Step(Vector2Int.right)).Fixed().AddBinding(Key.RightArrow).Repeating();
+			Keys.Register(Actions.SkipUp, "map.bind.cursor.skip", () => Cursor.Skip(Vector2Int.up)).Fixed().AddBinding(Key.UpArrow, ctrl: true);
+			Keys.Register(Actions.SkipDown, "map.bind.cursor.skip", () => Cursor.Skip(Vector2Int.down)).Fixed().AddBinding(Key.DownArrow, ctrl: true);
+			Keys.Register(Actions.SkipLeft, "map.bind.cursor.skip", () => Cursor.Skip(Vector2Int.left)).Fixed().AddBinding(Key.LeftArrow, ctrl: true);
+			Keys.Register(Actions.SkipRight, "map.bind.cursor.skip", () => Cursor.Skip(Vector2Int.right)).Fixed().AddBinding(Key.RightArrow, ctrl: true);
 
 			Keys.Register(Actions.Coordinates, "map.bind.cursor.coordinates",
 				() => { if (Loaded) Speak(Cursor.CoordinatesOf(Cursor.Position)); }).AddBinding(Key.K);
@@ -176,10 +176,10 @@ namespace ATSAccessibility.Map {
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
 
 			Keys.Register(Actions.Pause, "map.bind.time.pause", GameClock.TogglePause).AddBinding(Key.Space);
-			Keys.Register(Actions.Speed1, "map.bind.time.speed1", () => GameClock.SetSpeed(1)).AddBinding(Key.Digit1).AddBinding(Key.Numpad1);
-			Keys.Register(Actions.Speed2, "map.bind.time.speed2", () => GameClock.SetSpeed(2)).AddBinding(Key.Digit2).AddBinding(Key.Numpad2);
-			Keys.Register(Actions.Speed3, "map.bind.time.speed3", () => GameClock.SetSpeed(3)).AddBinding(Key.Digit3).AddBinding(Key.Numpad3);
-			Keys.Register(Actions.Speed4, "map.bind.time.speed4", () => GameClock.SetSpeed(4)).AddBinding(Key.Digit4).AddBinding(Key.Numpad4);
+			Keys.Register(Actions.Speed1, "map.bind.time.speed1", () => GameClock.SetSpeed(1)).HelpAs("map.bind.time.speed").AddBinding(Key.Digit1).AddBinding(Key.Numpad1);
+			Keys.Register(Actions.Speed2, "map.bind.time.speed2", () => GameClock.SetSpeed(2)).HelpAs("map.bind.time.speed").AddBinding(Key.Digit2).AddBinding(Key.Numpad2);
+			Keys.Register(Actions.Speed3, "map.bind.time.speed3", () => GameClock.SetSpeed(3)).HelpAs("map.bind.time.speed").AddBinding(Key.Digit3).AddBinding(Key.Numpad3);
+			Keys.Register(Actions.Speed4, "map.bind.time.speed4", () => GameClock.SetSpeed(4)).HelpAs("map.bind.time.speed").AddBinding(Key.Digit4).AddBinding(Key.Numpad4);
 
 			// Pause from inside panels and menus, where Space reads details and the settlement's own
 			// keys are off.

@@ -98,9 +98,5 @@
   "events.alerts.standing": "報告：{list}",
   "events.history": "出来事",
   "events.history.no_place": "場所なし",
-  "events.bind.buffer.prev": "前の履歴バッファー",
-  "events.bind.buffer.next": "次の履歴バッファー",
-  "events.bind.line.prev": "履歴バッファーの前の行",
-  "events.bind.line.next": "履歴バッファーの次の行",
   "events.bind.jump": "出来事の場所へカーソルを移動"
 }

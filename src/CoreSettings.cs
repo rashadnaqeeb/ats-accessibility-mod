@@ -45,7 +45,7 @@ namespace ATSAccessibility {
 				string id = cat.ToString().ToLowerInvariant();
 				string catKey = "common.settings.input." + id;
 				var group = new CategorySetting(id, catKey, localizationKey: catKey);
-				foreach (var a in InputManager.Actions.Where(a => a.Category == cat))
+				foreach (var a in InputManager.Actions.Where(a => a.Category == cat && !a.IsFixed))
 					group.Add(new BindingSetting(a));
 				if (group.Children.Count > 0) bindings.Add(group);
 			}

@@ -16,10 +16,10 @@ namespace ATSAccessibility.Events {
 		public static void RegisterInput() {
 			// The review buffers. Everywhere, so the history can be read under a popup too; the
 			// handlers do nothing while the mod's keys are off.
-			Review("buffer.prev", "events.bind.buffer.prev", BufferControls.PrevBuffer).AddBinding(Key.LeftArrow, alt: true);
-			Review("buffer.next", "events.bind.buffer.next", BufferControls.NextBuffer).AddBinding(Key.RightArrow, alt: true);
-			Review("buffer.line.prev", "events.bind.line.prev", BufferControls.PrevItem).AddBinding(Key.UpArrow, alt: true).Repeating();
-			Review("buffer.line.next", "events.bind.line.next", BufferControls.NextItem).AddBinding(Key.DownArrow, alt: true).Repeating();
+			Review("buffer.prev", "events.bind.buffer", BufferControls.PrevBuffer).Fixed().AddBinding(Key.LeftArrow, alt: true);
+			Review("buffer.next", "events.bind.buffer", BufferControls.NextBuffer).Fixed().AddBinding(Key.RightArrow, alt: true);
+			Review("buffer.line.prev", "events.bind.line", BufferControls.PrevItem).Fixed().AddBinding(Key.UpArrow, alt: true).Repeating();
+			Review("buffer.line.next", "events.bind.line", BufferControls.NextItem).Fixed().AddBinding(Key.DownArrow, alt: true).Repeating();
 
 			// A map key: it moves the map cursor, so it is live while the map has the keyboard.
 			SettlementMap.Keys.Register("settlement.events.jump", "events.bind.jump", JumpToEvent)

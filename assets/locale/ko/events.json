@@ -97,9 +97,5 @@
   "events.alerts.standing": "경고: {list}",
   "events.history": "이벤트",
   "events.history.no_place": "위치 없음",
-  "events.bind.buffer.prev": "이전 기록 버퍼",
-  "events.bind.buffer.next": "다음 기록 버퍼",
-  "events.bind.line.prev": "기록 버퍼의 이전 줄",
-  "events.bind.line.next": "기록 버퍼의 다음 줄",
   "events.bind.jump": "이벤트 위치로 커서 이동"
 }

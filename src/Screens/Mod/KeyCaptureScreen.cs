@@ -11,7 +11,7 @@ using Time = UnityEngine.Time;
 namespace ATSAccessibility.Screens.Mod {
 	/// <summary>The row of one action in the key list.</summary>
 	internal static class KeyBindingNodes {
-		/// <summary>"Navigate up, Up": Enter asks for a new key, Backspace offers to add a second key,
+		/// <summary>"Range guide, D": Enter asks for a new key, Backspace offers to add a second key,
 		/// clear or reset. Space says so and lists every combination.</summary>
 		public static NodeVtable Row(BindingSetting setting) {
 			var action = setting.Action;
@@ -107,6 +107,10 @@ namespace ATSAccessibility.Screens.Mod {
 				return;
 			}
 			var owners = KeyRebinding.Owners(action, key);
+			if (owners.Any(o => o.IsFixed)) {
+				Say(Loc.T("mod.rebind.fixed", new { key = key.DisplayName }));
+				return;
+			}
 			foreach (var owner in owners)
 				if (KeyRebinding.IsLastKey(owner, key)) {
 					Say(Loc.T("mod.rebind.last", new { key = key.DisplayName, other = owner.DisplayLabel }));

@@ -101,9 +101,5 @@
   "events.alerts.standing": "Alertas: {list}",
   "events.history": "Eventos",
   "events.history.no_place": "Sin ubicación",
-  "events.bind.buffer.prev": "Lista de revisión anterior",
-  "events.bind.buffer.next": "Siguiente lista de revisión",
-  "events.bind.line.prev": "Línea anterior de la lista de revisión",
-  "events.bind.line.next": "Siguiente línea de la lista de revisión",
   "events.bind.jump": "Llevar el cursor al lugar del evento"
 }

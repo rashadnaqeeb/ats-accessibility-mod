@@ -101,9 +101,5 @@
   "events.alerts.standing": "Avvisi: {list}",
   "events.history": "Eventi",
   "events.history.no_place": "Nessun luogo",
-  "events.bind.buffer.prev": "Buffer precedente",
-  "events.bind.buffer.next": "Buffer successivo",
-  "events.bind.line.prev": "Riga precedente del buffer",
-  "events.bind.line.next": "Riga successiva del buffer",
   "events.bind.jump": "Porta il cursore sul luogo dell'evento"
 }

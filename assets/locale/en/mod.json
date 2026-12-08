@@ -26,6 +26,7 @@
 	"mod.rebind.taken": "{key} is used by {other}. Press it again to reassign it, or press another key",
 	"_mod.rebind.last": "Refused: the other command would be left with no key at all.",
 	"mod.rebind.last": "{key} is the only key of {other}. Press another key",
+	"mod.rebind.fixed": "{key} is reserved. Press another key",
 	"mod.rebind.needed": "{action} needs a key",
 	"mod.rebind.types": "{key} is used for searching in menus. Press another key",
 	"mod.help.title": "Keys",

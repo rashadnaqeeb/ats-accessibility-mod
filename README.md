@@ -404,7 +404,7 @@ For players who prefer nested menus to groups that open and close. It is off unt
 - Home and End: the first and last line of the submenu you are in.
 - Typing finds a line at any level.
 
-Key Bindings lists every key. Enter sets a new one, Backspace adds another, clears it or resets it.
+Key Bindings lists the keys you can change. Enter sets a new one, Backspace adds another, clears it or resets it. The menu keys, the arrows, the scanner's Page keys, the numbered bookmarks and the review keys are fixed.
 
 ## Languages
 

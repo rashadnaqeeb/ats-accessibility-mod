@@ -134,7 +134,7 @@ namespace ATSAccessibility.Map {
 		}
 
 		private static void Direction(int direction, string key, string labelKey, Key letter, Key numpad)
-			=> Keys.Register(key, labelKey, () => Cursor.Step(direction)).AddBinding(letter).AddBinding(numpad).Repeating();
+			=> Keys.Register(key, labelKey, () => Cursor.Step(direction)).HelpAs("map.bind.cursor.move").AddBinding(letter).AddBinding(numpad).Repeating();
 
 		internal static void RegisterScreens() {
 			HexReadout.RegisterCorePieces();

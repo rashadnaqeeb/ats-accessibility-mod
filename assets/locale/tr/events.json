@@ -98,9 +98,5 @@
   "events.alerts.standing": "Uyarılar: {list}",
   "events.history": "Olaylar",
   "events.history.no_place": "Konum yok",
-  "events.bind.buffer.prev": "Önceki inceleme listesi",
-  "events.bind.buffer.next": "Sonraki inceleme listesi",
-  "events.bind.line.prev": "İnceleme listesinde önceki satır",
-  "events.bind.line.next": "İnceleme listesinde sonraki satır",
   "events.bind.jump": "İmleci olayın yerine götür"
 }

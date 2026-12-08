@@ -37,7 +37,7 @@ namespace ATSAccessibility.Map.Tools {
 				var tile = SettlementMap.Cursor.Tile;
 				if (tile != null && !TryAdjust(tile, direction, all, extreme))
 					MapToolsRegistration.Say(Loc.T("maptools.priority.none"));
-			}).AddBinding(key, ctrl: extreme, shift: all).AddBinding(numpad, ctrl: extreme, shift: all);
+			}).HelpAs("maptools.bind.priority." + (extreme ? "limit" : "step") + (all ? "All" : "")).AddBinding(key, ctrl: extreme, shift: all).AddBinding(numpad, ctrl: extreme, shift: all);
 		}
 
 		/// <summary>Change the priority of what is on the tile one step in <paramref name="delta"/>'s

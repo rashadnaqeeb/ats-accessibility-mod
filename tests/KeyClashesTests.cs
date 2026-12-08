@@ -56,6 +56,13 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
+		public void AFixedActionKeepsEveryKey() {
+			var press = Keys("press", InputCategory.UI, false, false, "Enter", "NumpadEnter");
+			press.Fixed = true;
+			Assert.Equal(new[] { "mine Enter" }, GiveWay(press, Keys("mine", InputCategory.Global, true, false, "Enter")));
+		}
+
+		[Fact]
 		public void AnEssentialActionKeepsItsLastKey() {
 			Assert.Equal(new[] { "mine Escape" }, GiveWay(
 				Keys("back", InputCategory.UI, false, true, "Escape"),

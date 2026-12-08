@@ -216,14 +216,14 @@ namespace ATSAccessibility.Map.Scanner {
 
 		internal void RegisterInput() {
 			// The four levels, outermost first: Ctrl category, Shift subcategory, plain item, Alt instance.
-			Bind("category.next", "scanner.bind.category.next", () => Run(n => n.CycleCategory(1))).AddBinding(Key.PageDown, ctrl: true).Repeating();
-			Bind("category.prev", "scanner.bind.category.prev", () => Run(n => n.CycleCategory(-1))).AddBinding(Key.PageUp, ctrl: true).Repeating();
-			Bind("subcategory.next", "scanner.bind.subcategory.next", () => Run(n => n.CycleSubcategory(1))).AddBinding(Key.PageDown, shift: true).Repeating();
-			Bind("subcategory.prev", "scanner.bind.subcategory.prev", () => Run(n => n.CycleSubcategory(-1))).AddBinding(Key.PageUp, shift: true).Repeating();
-			Bind("item.next", "scanner.bind.item.next", () => Run(n => n.CycleItem(1))).AddBinding(Key.PageDown).Repeating();
-			Bind("item.prev", "scanner.bind.item.prev", () => Run(n => n.CycleItem(-1))).AddBinding(Key.PageUp).Repeating();
-			Bind("instance.next", "scanner.bind.instance.next", () => Run(n => n.CycleInstance(1))).AddBinding(Key.PageDown, alt: true).Repeating();
-			Bind("instance.prev", "scanner.bind.instance.prev", () => Run(n => n.CycleInstance(-1))).AddBinding(Key.PageUp, alt: true).Repeating();
+			Bind("category.next", "scanner.bind.category", () => Run(n => n.CycleCategory(1))).Fixed().AddBinding(Key.PageDown, ctrl: true).Repeating();
+			Bind("category.prev", "scanner.bind.category", () => Run(n => n.CycleCategory(-1))).Fixed().AddBinding(Key.PageUp, ctrl: true).Repeating();
+			Bind("subcategory.next", "scanner.bind.subcategory", () => Run(n => n.CycleSubcategory(1))).Fixed().AddBinding(Key.PageDown, shift: true).Repeating();
+			Bind("subcategory.prev", "scanner.bind.subcategory", () => Run(n => n.CycleSubcategory(-1))).Fixed().AddBinding(Key.PageUp, shift: true).Repeating();
+			Bind("item.next", "scanner.bind.item", () => Run(n => n.CycleItem(1))).Fixed().AddBinding(Key.PageDown).Repeating();
+			Bind("item.prev", "scanner.bind.item", () => Run(n => n.CycleItem(-1))).Fixed().AddBinding(Key.PageUp).Repeating();
+			Bind("instance.next", "scanner.bind.instance", () => Run(n => n.CycleInstance(1))).Fixed().AddBinding(Key.PageDown, alt: true).Repeating();
+			Bind("instance.prev", "scanner.bind.instance", () => Run(n => n.CycleInstance(-1))).Fixed().AddBinding(Key.PageUp, alt: true).Repeating();
 
 			Bind("jump", "scanner.bind.jump", () => Run(n => n.JumpToEntry())).AddBinding(Key.Home);
 			Bind("distance", "scanner.bind.distance", () => Run(n => n.DistanceFromCursor())).AddBinding(Key.End);

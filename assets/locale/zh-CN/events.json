@@ -97,9 +97,5 @@
   "events.alerts.standing": "警报：{list}",
   "events.history": "事件",
   "events.history.no_place": "无位置",
-  "events.bind.buffer.prev": "上一个回顾缓冲区",
-  "events.bind.buffer.next": "下一个回顾缓冲区",
-  "events.bind.line.prev": "回顾缓冲区上一行",
-  "events.bind.line.next": "回顾缓冲区下一行",
   "events.bind.jump": "光标移到事件位置"
 }

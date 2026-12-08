@@ -97,9 +97,5 @@
   "events.alerts.standing": "แจ้งเตือน: {list}",
   "events.history": "เหตุการณ์",
   "events.history.no_place": "ไม่มีตำแหน่ง",
-  "events.bind.buffer.prev": "บัฟเฟอร์ทบทวนก่อนหน้า",
-  "events.bind.buffer.next": "บัฟเฟอร์ทบทวนถัดไป",
-  "events.bind.line.prev": "บรรทัดก่อนหน้าของบัฟเฟอร์ทบทวน",
-  "events.bind.line.next": "บรรทัดถัดไปของบัฟเฟอร์ทบทวน",
   "events.bind.jump": "เลื่อนเคอร์เซอร์ไปที่เกิดเหตุการณ์"
 }

@@ -97,9 +97,5 @@
   "events.alerts.standing": "警報：{list}",
   "events.history": "事件",
   "events.history.no_place": "沒有位置",
-  "events.bind.buffer.prev": "上一類回顧紀錄",
-  "events.bind.buffer.next": "下一類回顧紀錄",
-  "events.bind.line.prev": "回顧紀錄的上一則",
-  "events.bind.line.next": "回顧紀錄的下一則",
   "events.bind.jump": "將游標移到事件位置"
 }

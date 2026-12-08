@@ -105,9 +105,5 @@
   "events.alerts.standing": "Powiadomienia: {list}",
   "events.history": "Wydarzenia",
   "events.history.no_place": "Brak położenia na mapie",
-  "events.bind.buffer.prev": "Poprzedni bufor przeglądu",
-  "events.bind.buffer.next": "Następny bufor przeglądu",
-  "events.bind.line.prev": "Poprzedni wiersz bufora przeglądu",
-  "events.bind.line.next": "Następny wiersz bufora przeglądu",
   "events.bind.jump": "Przenieś kursor na miejsce wydarzenia"
 }

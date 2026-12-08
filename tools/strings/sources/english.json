@@ -145,7 +145,6 @@
   },
   "0f9aae1b4463b3a3": "needed for an order",
   "0fdb1e283e115dfe": "Trade routes to collect, {count}",
-  "0fe98778838710c1": "Navigate left, or decrease",
   "0fe99b61b2fb8d1b": {
     "one": "{count} Escaped Convicts",
     "other": "{count} Escaped Convicts"
@@ -275,7 +274,6 @@
   "1a68548f90da2bfc": "Semicolon",
   "1add8801662727be": "Scanner: search by name",
   "1b16b1df538ba12d": "n",
-  "1b60a01808525d1a": "Next review buffer",
   "1b6303794163663c": "Speed 1x",
   "1b68642840467354": "Scroll Lock",
   "1b82bc2ac586b05a": {
@@ -384,7 +382,6 @@
     "other": "{count} Reed Fields (Large)"
   },
   "241836220f5e3097": "{count} {name}",
-  "245d269457332b9c": "Move cursor right",
   "24601bcaae6e170b": "Intro",
   "24757738bf622dc5": {
     "one": "{count} Small Farm",
@@ -394,7 +391,6 @@
   "24b1084102a4693c": "Rotated",
   "252c0de4541bb999": "good deal",
   "2562bbf04427b4ef": "Forged {name}",
-  "2586d658b7d99cf7": "Move cursor up",
   "25a05c30174fe724": "No seals reforged",
   "25a08b16911013ef": "Plowed",
   "25cb4c0cbfae44e6": "resolve {current}",
@@ -518,7 +514,6 @@
   "34ca0e76608842ff": "Group",
   "34e47349c14007e7": "{minutes} {seconds}",
   "350f8cbf7387ce3d": "Fulfilling your duties will increase the town's Reputation, unlock new buildings and eventually bring you to victory. You can check both of these stats on the fly by pressing {map} at any time outside these popups, or {anywhere} inside them. For more details, press {next} on the map until you hear {stop}.",
-  "3551dbb28d9412ab": "Skip down to the next different tile",
   "3565fcc6c17d4558": "Speech",
   "3567f2fdabcf5ef3": {
     "one": "{count} Sea Marrow Node (Large)",
@@ -602,12 +597,10 @@
     "other": "{count} Snake Nests (Small)"
   },
   "3d03a1dea561d0db": "Toggle",
-  "3d3482db1579c7f2": "Previous part of the screen",
   "3d3b71c5b5a1372a": {
     "one": "{count} Algae",
     "other": "{count} Algae"
   },
-  "3d57ca3050476362": "Next line of the review buffer",
   "3d5f5bdeed4221bf": {
     "one": "{count} house",
     "other": "{count} houses"
@@ -658,7 +651,6 @@
     "other": "{count} Flour"
   },
   "41701ac048d53e69": "Close, or open the game menu",
-  "41c06b57476067eb": "Skip left to the next different tile",
   "41de0c3003d94a82": "Available to spend",
   "420b1c381c708681": "Double Quote",
   "427261729f994321": {
@@ -965,7 +957,6 @@
   "5c17050165a26b5d": "{count} east",
   "5c1df39b8c00c0a8": "Purchased {name}",
   "5c2a98182c42f2ed": "No glade events with workers",
-  "5c459c57394113ed": "Scanner: previous category",
   "5c5b89d2fddf274c": {
     "one": "{count} Frog House",
     "other": "{count} Frog Houses"
@@ -1006,7 +997,6 @@
     "other": "{count} Wood"
   },
   "5f336169b06c3483": "Rectangle select",
-  "5fa84b435b5b6771": "Navigate up",
   "5fbc75ddd56cff63": "Production time",
   "5fd4003fe6f415c7": "Related goods",
   "5fd6e03e76122079": "Nothing to remove",
@@ -1040,7 +1030,6 @@
     "one": "{count} Human House",
     "other": "{count} Human Houses"
   },
-  "64bc94cd1b98745e": "Scanner: previous instance of the item",
   "64e605d8ba678918": "southeast",
   "6504589ac6619174": "Ingredient: {goods}",
   "65123ca4f9fa43ff": "{goods} in storage, {cysts}",
@@ -1358,7 +1347,6 @@
   "87a18dab35f19d50": "Highest priority for all of this kind",
   "87bf2bc08589f0bd": "Voice",
   "87ca528b4462ef03": "Construction Sites",
-  "87da603b7b7bb813": "Previous heading",
   "87e42002709cfb5a": {
     "one": "{count} Totem of Denial",
     "other": "{count} Totems of Denial"
@@ -1429,7 +1417,6 @@
     "other": "{count} Obelisks"
   },
   "8d7d3a1328cf57a5": "Entrance {way}, faces {side}",
-  "8d927ad30498bfa3": "Scanner: next subcategory",
   "8dc2b50f0b25137d": "Variant {number}",
   "8dc9b4121f1ad1e1": {
     "one": "{glade}, {count} tree deep",
@@ -1475,7 +1462,6 @@
     "other": "{count} Wine"
   },
   "926047678efc5299": "Keys: {keys}. {press} sets a new key, {secondary} adds, clears or resets",
-  "9272377b595132a0": "Previous review buffer",
   "9294e05a6da46177": {
     "one": "{count} Cooperage",
     "other": "{count} Cooperages"
@@ -1533,7 +1519,6 @@
     "other": "{text} ({count} times)"
   },
   "99af6606ff9d6cd5": "Menu",
-  "99c2e311e57951fe": "Scanner: previous item",
   "9a2e1f2d2519b988": "Marked",
   "9a2f8b6b5a238780": {
     "one": "{count} Rainpunk Drill",
@@ -1601,7 +1586,6 @@
   "a048e640908046be": "1x",
   "a06a1a1b7903b694": "falling to {target}",
   "a08f29e9c59c0e44": "Move cursor south-east",
-  "a09d068afdf42c0c": "Next part of the screen",
   "a0b6d61e7591e080": {
     "one": "{count} Copperfin Trout Pond (Large)",
     "other": "{count} Copperfin Trout Ponds (Large)"
@@ -1703,7 +1687,6 @@
     "one": "{count} Overgrown Stone Node (Large)",
     "other": "{count} Overgrown Stone Nodes (Large)"
   },
-  "aa083b7ac5d8dd1f": "Skip right to the next different tile",
   "aa1741ac7d66ad26": "Uses {goods}",
   "aa1a88fb4b9e388e": "Cannot pause now",
   "aa1f08df42f99c2d": "Go to status",
@@ -1816,7 +1799,6 @@
   "b2e5773c04cd5024": "Buys: {goods}",
   "b329ff7877fe5dfa": "needs a geyser",
   "b336ab6f7d14464f": "Planting time",
-  "b33ae354c87430f2": "Scanner: next category",
   "b33cc30a99fdc6fd": "Revealed Locations",
   "b353c86ecca83ccd": "leaving",
   "b3bf1f04fd746781": "Editing {label}, {value}. {escape} to finish",
@@ -1825,7 +1807,6 @@
     "other": "{count} Toolshops"
   },
   "b46c9ad501389a41": "{name} (living here)",
-  "b4aade112a87878d": "Navigate right, or increase",
   "b4ae108b3a460796": "No tracked orders",
   "b4b2a07c3cf41b32": {
     "one": "{count} Leech Broodmother (Large)",
@@ -1872,7 +1853,6 @@
   },
   "b9857dd41850d6c8": "not allowed here",
   "b9ccedc66316799a": "no longer there",
-  "b9d46693ef68949b": "Navigate down",
   "b9dd8784370a16ab": "{relic} resolved",
   "ba10a413f00fb84e": {
     "one": "{count} Bath House",
@@ -2100,7 +2080,6 @@
   },
   "d248676ace66ae29": "May sell: {goods}",
   "d258c612c1364afa": "{recipe}, better, you have {owned}",
-  "d264d1d9cbc1c6b4": "Next heading",
   "d2b436fa3d80c9ea": {
     "one": "{count} minute",
     "other": "{count} minutes"
@@ -2198,7 +2177,6 @@
     "one": "{count} Moss Broccoli Patch (Small)",
     "other": "{count} Moss Broccoli Patches (Small)"
   },
-  "db515c630ab1d80f": "Move cursor left",
   "dbe70d913747137a": {
     "one": "{count} Tool",
     "other": "{count} Tools"
@@ -2253,7 +2231,6 @@
   "e0ce748a26454410": "No range info",
   "e0d98dc324387a54": "slider",
   "e0e1aa3357221c0f": "Produce {good}",
-  "e14845bc7fa666a1": "Jump to first item",
   "e159b06187d369a0": "Paused",
   "e199582fcf4e1ec9": {
     "one": "{count} Enriched Fuel",
@@ -2317,7 +2294,6 @@
     "one": "{count} Dark Gate",
     "other": "{count} Dark Gates"
   },
-  "e595f4bfb27e0df0": "Scanner: next instance of the item",
   "e5a22e83dd570584": {
     "one": "{count} Harpy House",
     "other": "{count} Harpy Houses"
@@ -2388,7 +2364,6 @@
   "eb770ccdbade8a3a": "rising to {target}",
   "eb7e2499897346fa": "Fulfilled with {good}",
   "eba4a6e1a4b77030": "Move cursor north",
-  "ebbb3d497625e068": "Skip up to the next different tile",
   "ebc7b9932d894c8e": {
     "one": "{count} Fishmen Totem",
     "other": "{count} Fishmen Totems"
@@ -2447,7 +2422,6 @@
   "f144dcc35b208233": "{index} of {count}",
   "f173db6fca22bfcb": "burns {time}",
   "f19badb6df2335de": "Rewards: {rewards}",
-  "f2076485bdfd48e2": "Jump to last item",
   "f21ada92aa118282": "Next activation at {reputation} reputation.",
   "f25f9131c3c33642": {
     "one": "x{count}",
@@ -2517,7 +2491,6 @@
     "one": "{count} decoration",
     "other": "{count} decorations"
   },
-  "f72ceae5655c1203": "Previous line of the review buffer",
   "f73a0253f1e9ee98": "{amount} of {capacity}",
   "f76358b66d706f99": "Superscript Two",
   "f789088eac5ecda0": "High Hostility of the Forest during the storm will crush your people's Resolve. To lower Hostility, unassign woodcutters, sacrifice fuel in the Ancient Hearth, or build additional hearths. For the sources of Hostility, press {go} on the map, then {details} on Hostility.",
@@ -2541,7 +2514,6 @@
   "f96951b656832045": "Can be attacked",
   "f98dc6b2abf96d96": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
   "f9a0ceda52dc64be": "{race}, {profession}",
-  "f9a33d5112d609a8": "Scanner: previous subcategory",
   "fa074c82253431bb": {
     "one": "{count} Copper Bar",
     "other": "{count} Copper Bars"
@@ -2571,7 +2543,6 @@
   "fbb779d2526e1d26": "Open what is on the tile",
   "fc056092328149dd": "{seconds} sec ago",
   "fc33f73246f48295": "City",
-  "fc35abec7c978427": "Scanner: next item",
   "fc426c78a4ed9aee": {
     "one": "{count} farm field",
     "other": "{count} farm fields"
@@ -2611,7 +2582,6 @@
     "one": "{count} Smithy",
     "other": "{count} Smithies"
   },
-  "ff078f63bb829908": "Move cursor down",
   "ff13c76d0b988cf8": "No species present",
   "ff14af55671022f1": {
     "one": "{count} Leatherworker",

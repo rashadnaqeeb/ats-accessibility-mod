@@ -28,6 +28,8 @@ namespace ATSAccessibility.Input {
 			public bool Changed;
 			/// <summary>The action may not be left without a key.</summary>
 			public bool Essential;
+			/// <summary>The action's keys cannot change.</summary>
+			public bool Fixed;
 			public List<string> Chords = new List<string>();
 		}
 
@@ -53,6 +55,6 @@ namespace ATSAccessibility.Input {
 			return losses;
 		}
 
-		private static bool CanLose(ActionKeys keys) => !keys.Essential || keys.Chords.Count > 1;
+		private static bool CanLose(ActionKeys keys) => !keys.Fixed && (!keys.Essential || keys.Chords.Count > 1);
 	}
 }

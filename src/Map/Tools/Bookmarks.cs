@@ -46,13 +46,13 @@ namespace ATSAccessibility.Map.Tools {
 				int slot = i;
 				var digit = i == 0 ? Key.Digit0 : Key.Digit1 + (i - 1);
 				keys.Register(prefix + ".bookmark" + i + ".set", "maptools.bind.bookmark.setNumbered", () => Set(map(), marks(), slot))
-					.AddBinding(digit, ctrl: true);
+					.Fixed().AddBinding(digit, ctrl: true);
 				keys.Register(prefix + ".bookmark" + i + ".jump", "maptools.bind.bookmark.jumpNumbered", () => {
 					if (Have(marks(), slot, out var position)) map().JumpCursor(position);
-				}).AddBinding(digit, shift: true);
+				}).Fixed().AddBinding(digit, shift: true);
 				keys.Register(prefix + ".bookmark" + i + ".way", "maptools.bind.bookmark.wayNumbered", () => {
 					if (Have(marks(), slot, out var position)) map().SayWay(position);
-				}).AddBinding(digit, alt: true);
+				}).Fixed().AddBinding(digit, alt: true);
 			}
 		}
 

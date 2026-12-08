@@ -16,6 +16,23 @@ namespace ATSAccessibility.Input {
 		/// the table of the area that registers the action.</summary>
 		public string LabelKey { get; }
 
+		/// <summary>The string-table key of the line this action shares with others in the key help
+		/// ("Rotate clockwise or counter-clockwise: R, Shift+R"). Actions with the same label share a
+		/// line by themselves.</summary>
+		public string HelpKey => _helpKey ?? LabelKey;
+		private string _helpKey;
+
+		/// <summary>Share one line of the key help with the other actions given this key. The keys
+		/// are listed in the order the actions are registered.</summary>
+		public InputAction HelpAs(string helpKey) { _helpKey = helpKey; return this; }
+
+		/// <summary>The player cannot change its keys: the menu keys and what else moves the player
+		/// about with arrows, Tab, Home, End and the Page keys. It is not in the key bindings list,
+		/// and no other action can take its keys.</summary>
+		public bool IsFixed { get; private set; }
+
+		public InputAction Fixed() { IsFixed = true; return this; }
+
 		/// <summary>The action's name in the player's language. Use for anything spoken or shown.</summary>
 		public string DisplayLabel => Loc.T(LabelKey);
 

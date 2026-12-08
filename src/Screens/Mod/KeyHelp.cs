@@ -32,21 +32,14 @@ namespace ATSAccessibility.Screens.Mod {
 
 			foreach (var category in InputManager.ActiveCategories) {
 				var section = new Section { Title = CategoryName(category) };
-				var said = new HashSet<string>(); // labels already given as one line for a numbered set
+				var said = new HashSet<string>(); // the lines already given
 				foreach (var action in InputManager.Actions) {
 					if (action.Category != category) continue;
 					if (category == InputCategory.UI && !MenuKeyWorks(action.Key, screen, node, tab)) continue;
-					// Several actions under one name (the ten numbered bookmarks, one per digit): one
-					// line for all of them, their keys in ranges.
-					var siblings = InputManager.Actions.Where(a => a.Category == category && a.LabelKey == action.LabelKey).ToList();
-					if (siblings.Count > 1) {
-						if (!said.Add(action.LabelKey)) continue;
-						var keys = siblings.SelectMany(a => a.Bindings.Where(InputManager.IsLive)).ToList();
-						if (keys.Count > 0) section.Lines.Add(Line(action.DisplayLabel, Ranges(keys)));
-						continue;
-					}
-					var live = action.Bindings.Where(InputManager.IsLive).ToList();
-					if (live.Count > 0) section.Lines.Add(Line(action.DisplayLabel, Keys(action, live)));
+					// Actions that belong together (the four arrows, the ten numbered bookmarks) are one line.
+					if (!said.Add(action.HelpKey)) continue;
+					var keys = Together(InputManager.Actions.Where(a => a.Category == category && a.HelpKey == action.HelpKey));
+					if (keys.Count > 0) section.Lines.Add(Line(Loc.T(action.HelpKey), Short(keys)));
 				}
 				if (category == InputCategory.UI && navigator != null && navigator.TypeaheadLive)
 					section.Lines.Add(Line(Loc.T("mod.help.search"), Loc.T("mod.help.letters")));
@@ -69,22 +62,35 @@ namespace ATSAccessibility.Screens.Mod {
 		/// those are the same command in larger steps or with the game's modifier.</summary>
 		public static string Keys(InputAction action, IReadOnlyList<InputBinding> bindings) {
 			if (bindings.Count == 0) return Loc.T("common.key.none");
-			return string.Join(", ", bindings.Where(b => !KeyRebinding.IsVariant(action, b, bindings)).Select(b => b.DisplayName));
+			return string.Join(", ", Main(action, bindings).Select(b => b.DisplayName));
 		}
+
+		private static IEnumerable<InputBinding> Main(InputAction action, IReadOnlyList<InputBinding> bindings)
+			=> bindings.Where(b => !KeyRebinding.IsVariant(action, b, bindings));
+
+		// The live keys of actions that share a line: the first key of each, then the second of each
+		// (the numpad's).
+		private static List<InputBinding> Together(IEnumerable<InputAction> actions)
+			=> actions.SelectMany(a => Main(a, a.Bindings.Where(InputManager.IsLive).ToList()).Select((key, place) => (key, place)))
+				.OrderBy(k => k.place).Select(k => k.key).ToList();
 
 		private static string Line(string action, string keys) => Loc.T("mod.help.line", new { action, keys });
 
-		// The keys of a numbered set as they really are: digits with the same modifiers in runs
-		// ("Ctrl+0 to 9", or "Ctrl+0 to 4, Ctrl+6 to 9" when the player moved one), anything else
-		// one by one.
-		private static string Ranges(List<InputBinding> keys) {
+		// The keys of one line. All four arrows with the same modifiers are "Ctrl+arrow keys", digits
+		// with the same modifiers are runs ("Ctrl+0 to 9", or "Ctrl+0 to 4, Ctrl+6 to 9"), anything
+		// else is named one by one.
+		private static string Short(List<InputBinding> keys) {
 			var parts = new List<string>();
 			var digits = new List<KeyboardBinding>();
+			var arrows = keys.OfType<KeyboardBinding>().Where(IsArrow).GroupBy(k => (k.Ctrl, k.Shift, k.Alt))
+				.Where(g => g.Select(k => k.Key).Distinct().Count() == 4).Select(g => g.ToList()).ToList();
+			foreach (var four in arrows) parts.Add(four[0].Named(Loc.T("common.key.arrows")));
 			foreach (var key in keys) {
+				if (arrows.Any(four => four.Contains(key))) continue;
 				if (key is KeyboardBinding kb && DigitOf(kb.Key) >= 0) digits.Add(kb);
 				else parts.Add(key.DisplayName);
 			}
-			foreach (var group in digits.GroupBy(d => (d.Ctrl, d.Shift, d.Alt))) {
+			foreach (var group in digits.GroupBy(d => (d.Ctrl, d.Shift, d.Alt, IsNumpad(d.Key)))) {
 				var sorted = group.OrderBy(d => DigitOf(d.Key)).ToList();
 				int start = 0;
 				for (int i = 1; i <= sorted.Count; i++) {
@@ -100,10 +106,18 @@ namespace ATSAccessibility.Screens.Mod {
 			return string.Join(", ", parts);
 		}
 
-		// 0 to 9 for a digit key of the main row, else -1.
+		private static bool IsArrow(KeyboardBinding key)
+			=> key.Key == UnityEngine.InputSystem.Key.UpArrow || key.Key == UnityEngine.InputSystem.Key.DownArrow
+				|| key.Key == UnityEngine.InputSystem.Key.LeftArrow || key.Key == UnityEngine.InputSystem.Key.RightArrow;
+
+		private static bool IsNumpad(UnityEngine.InputSystem.Key key)
+			=> key >= UnityEngine.InputSystem.Key.Numpad0 && key <= UnityEngine.InputSystem.Key.Numpad9;
+
+		// 0 to 9 for a digit key of the main row or the numpad, else -1.
 		private static int DigitOf(UnityEngine.InputSystem.Key key) {
 			if (key == UnityEngine.InputSystem.Key.Digit0) return 0;
 			if (key >= UnityEngine.InputSystem.Key.Digit1 && key <= UnityEngine.InputSystem.Key.Digit9) return key - UnityEngine.InputSystem.Key.Digit1 + 1;
+			if (IsNumpad(key)) return key - UnityEngine.InputSystem.Key.Numpad0;
 			return -1;
 		}
 

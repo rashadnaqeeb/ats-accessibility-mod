@@ -41,15 +41,16 @@ namespace ATSAccessibility.Input {
 
 		/// <summary>The combo as spoken: localized modifier names, then the key's name in the player's
 		/// keyboard layout when the Input System knows it, else the enum name.</summary>
-		public override string DisplayName {
-			get {
-				var parts = new List<string>(4);
-				if (Ctrl) parts.Add(Loc.T("common.key.ctrl"));
-				if (Shift) parts.Add(Loc.T("common.key.shift"));
-				if (Alt) parts.Add(Loc.T("common.key.alt"));
-				parts.Add(KeyName(Key));
-				return string.Join("+", parts);
-			}
+		public override string DisplayName => Named(KeyName(Key));
+
+		/// <summary>This combo's modifiers with another name in the key's place ("Ctrl+arrow keys").</summary>
+		public string Named(string key) {
+			var parts = new List<string>(4);
+			if (Ctrl) parts.Add(Loc.T("common.key.ctrl"));
+			if (Shift) parts.Add(Loc.T("common.key.shift"));
+			if (Alt) parts.Add(Loc.T("common.key.alt"));
+			parts.Add(key);
+			return string.Join("+", parts);
 		}
 
 		/// <summary>The name of one key: from the string table when it has one, else by what it types

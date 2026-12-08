@@ -105,9 +105,5 @@
   "events.alerts.standing": "Уведомления: {list}",
   "events.history": "События",
   "events.history.no_place": "Нет местоположения",
-  "events.bind.buffer.prev": "Предыдущий буфер просмотра",
-  "events.bind.buffer.next": "Следующий буфер просмотра",
-  "events.bind.line.prev": "Предыдущая строка буфера",
-  "events.bind.line.next": "Следующая строка буфера",
   "events.bind.jump": "Курсор к месту события"
 }

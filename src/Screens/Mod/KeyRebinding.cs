@@ -13,8 +13,8 @@ namespace ATSAccessibility.Screens.Mod {
 	///   their own map, and may share a key with the other map's. Between other categories a shared
 	///   key is meant: the focused screen decides.
 	/// - Taking a key from its owner takes its Shift and Ctrl variants too.
-	/// - The menu keys and the key that opens the mod menu always keep one key, or the player could
-	///   not get back here to repair them.
+	/// - A fixed action (<see cref="InputAction.IsFixed"/>) keeps its keys.
+	/// - The mod menu always keeps one key, or the player could not get back here to repair it.
 	/// - Menu keys and "everywhere" keys cannot be letters or digits, which search in menus.
 	/// </summary>
 	internal static class KeyRebinding {
@@ -26,19 +26,15 @@ namespace ATSAccessibility.Screens.Mod {
 				&& Has(a, key)).ToList();
 
 		/// <summary>Whether this action must keep at least one key.</summary>
-		public static bool Essential(InputAction action) => action.Category == InputCategory.UI || action.Key == "mod.menu";
+		public static bool Essential(InputAction action) => action.Key == "mod.menu";
 
 		/// <summary>Whether taking <paramref name="key"/> would leave an essential action with none.</summary>
 		public static bool IsLastKey(InputAction owner, InputBinding key)
 			=> Essential(owner) && owner.Bindings.All(b => SameCommand(owner, b, key));
 
-		/// <summary>Whether this key cannot be this action's because it types a search in menus. Space
-		/// can be a menu key: it only continues a search.</summary>
-		public static bool TypesSearch(InputAction action, InputBinding key) {
-			if (!InputManager.TypesCharacter(key)) return false;
-			return KeyClashes.Covers(action.Category, InputCategory.UI) && action.Category != InputCategory.UI
-				|| action.Category == InputCategory.UI && ((KeyboardBinding)key).Key != UnityEngine.InputSystem.Key.Space;
-		}
+		/// <summary>Whether this key cannot be this action's because it types a search in menus.</summary>
+		public static bool TypesSearch(InputAction action, InputBinding key)
+			=> InputManager.TypesCharacter(key) && (action.Category == InputCategory.UI || KeyClashes.Covers(action.Category, InputCategory.UI));
 
 		/// <summary>Give the action this key, in place of its keys or beside them, taking it from any
 		/// other owner. A bare key brings the Shift and Ctrl variants the action has by default
@@ -83,7 +79,7 @@ namespace ATSAccessibility.Screens.Mod {
 		/// pair, so it only comes with a new version's new default.</summary>
 		public static void GiveWay() {
 			var all = InputManager.Actions.Select(a => new KeyClashes.ActionKeys {
-				Action = a.Key, Category = a.Category, Essential = Essential(a),
+				Action = a.Key, Category = a.Category, Essential = Essential(a), Fixed = a.IsFixed,
 				Changed = SettingOf(a)?.IsDefault == false,
 				Chords = a.Bindings.Select(b => b.Chord).ToList(),
 			}).ToList();
@@ -111,7 +107,7 @@ namespace ATSAccessibility.Screens.Mod {
 
 		// One default binding per modifier combination that goes with a bare default key.
 		private static List<KeyboardBinding> Variants(InputAction action) {
-			var defaults = SettingOf(action)?.Defaults.OfType<KeyboardBinding>().ToList() ?? new List<KeyboardBinding>();
+			var defaults = (SettingOf(action)?.Defaults ?? action.Bindings).OfType<KeyboardBinding>().ToList(); // a fixed action has no setting
 			return defaults.Where(b => IsModifiedForm(b, defaults)).GroupBy(b => (b.Ctrl, b.Shift, b.Alt)).Select(g => g.First()).ToList();
 		}
 

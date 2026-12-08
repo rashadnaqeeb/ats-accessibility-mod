@@ -43,21 +43,21 @@ namespace ATSAccessibility.Map.Tools {
 			keys.Register("settlement.tools.workerSummary", "maptools.bind.workerSummary", Summary)
 				.AddBinding(Key.W);
 			keys.Register("settlement.tools.workerNext", "maptools.bind.workerNext", () => Bracket(+1, false))
-				.AddBinding(Key.RightBracket);
+				.HelpAs("maptools.bind.workerEither").AddBinding(Key.RightBracket);
 			keys.Register("settlement.tools.workerPrevious", "maptools.bind.workerPrevious", () => Bracket(-1, false))
-				.AddBinding(Key.LeftBracket);
+				.HelpAs("maptools.bind.workerEither").AddBinding(Key.LeftBracket);
 			keys.Register("settlement.tools.workerAdd", "maptools.bind.workerAdd", () => Bracket(+1, true))
-				.AddBinding(Key.RightBracket, shift: true);
+				.HelpAs("maptools.bind.workerChange").AddBinding(Key.RightBracket, shift: true);
 			keys.Register("settlement.tools.workerRemove", "maptools.bind.workerRemove", () => Bracket(-1, true))
-				.AddBinding(Key.LeftBracket, shift: true);
+				.HelpAs("maptools.bind.workerChange").AddBinding(Key.LeftBracket, shift: true);
 			keys.Register("settlement.tools.workplaceNext", "maptools.bind.workplaceNext", () => CycleBuilding(+1))
-				.AddBinding(Key.Period);
+				.HelpAs("maptools.bind.workplaceEither").AddBinding(Key.Period);
 			keys.Register("settlement.tools.workplacePrevious", "maptools.bind.workplacePrevious", () => CycleBuilding(-1))
-				.AddBinding(Key.Comma);
+				.HelpAs("maptools.bind.workplaceEither").AddBinding(Key.Comma);
 			keys.Register("settlement.tools.workplaceFilterNext", "maptools.bind.workplaceFilterNext", () => CycleCategory(+1))
-				.AddBinding(Key.Period, shift: true);
+				.HelpAs("maptools.bind.workplaceFilterEither").AddBinding(Key.Period, shift: true);
 			keys.Register("settlement.tools.workplaceFilterPrevious", "maptools.bind.workplaceFilterPrevious", () => CycleCategory(-1))
-				.AddBinding(Key.Comma, shift: true);
+				.HelpAs("maptools.bind.workplaceFilterEither").AddBinding(Key.Comma, shift: true);
 		}
 
 		/// <summary>Forget the player's choices: the module is unloading or loading again.</summary>

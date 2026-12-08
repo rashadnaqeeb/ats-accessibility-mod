@@ -61,7 +61,8 @@ That is all. The action is then listed under "Key bindings" in its category, can
 - A default key added in a later version may be one a player has given to another action. At load the new default then gives way to the player's key.
 - A Ctrl or Shift version of the same key on the same action is a variant (Shift+Left is Left in large steps). It is not listed on its own, and it moves along when the player picks a new key.
 - The menu keys and "everywhere" keys cannot be plain letters, digits or punctuation, which search in menus. The question mark is the exception.
-- The menu keys and Ctrl+M can be changed but never left with no key.
+- `.Fixed()` makes an action's keys unchangeable: it is not in the key list, and no other action can take its keys. The menu keys, the arrow and Page keys and the numbered bookmarks are fixed. Letters and punctuation stay changeable, because their place differs between keyboards.
+- Ctrl+M can be changed but never left with no key.
 
 ## Key help
 
@@ -69,6 +70,7 @@ The question mark opens and closes it, anywhere except in a text field, in the s
 
 The help reads the registered actions, the live bindings the dispatcher uses, and the focused control:
 
+- actions that belong together share a line ("Move cursor: arrow keys"): give fixed ones the same label, and others `.HelpAs("area.bind.both")`;
 - one Tab stop per live category, with the focused screen's own first;
 - a key that another category has taken at that moment is left out;
 - Backspace, Space, Enter and the table keys are listed only when the focused control answers them, Escape only when the screen closes on it.
