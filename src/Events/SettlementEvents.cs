@@ -266,24 +266,27 @@ namespace ATSAccessibility.Events {
 			});
 
 			// Once before each strike. A threat that comes back every minute or sooner is warned of
-			// the first time only.
+			// the first time only, and one that strikes sooner than the warning after its glade opens
+			// is not warned of: the reveal has only just been said.
 			GameEvents.Settlement("relic_warning", "glades", "events.setting.relic_warning", e => {
-				var warned = new Dictionary<int, float>(); // by relic, the strike warned of
+				var ahead = new HashSet<int>();  // relics whose next strike has not been warned of
+				var warned = new HashSet<int>(); // relics warned of at least once
+				bool first = true;               // a strike already close when the save loads is warned of
 				e.Every(0.25, () => {
 					if (e.Starting) return;
 					foreach (var relic in GameMB.BuildingsService.Relics.Values) {
 						if (!relic.model.hasDynamicEffects || relic.state.investigationFinished || relic.IsLastDynamicEffectReached()) continue;
-						float strike = relic.state.nextDynamicEffectChange, left = strike - GameMB.GameTime;
-						if (left <= 0f || left > WarnBefore) continue;
-						bool before = warned.TryGetValue(relic.Id, out float last);
-						if (before && (last == strike || relic.GetNextDynamicEffectsInterval() <= 2 * WarnBefore)) continue;
-						warned[relic.Id] = strike;
+						float left = relic.state.nextDynamicEffectChange - GameMB.GameTime;
+						if (first || left > WarnBefore) ahead.Add(relic.Id);
+						if (left <= 0f || left > WarnBefore || !ahead.Remove(relic.Id)) continue;
+						if (!warned.Add(relic.Id) && relic.GetNextDynamicEffectsInterval() <= 2 * WarnBefore) continue;
 						string effects = EffectsOf(relic, relic.state.currentDynamicEffect + 1);
 						string time = MB.RichTextService.GetMinSecTimer(left);
 						e.Say(effects.Length > 0
 							? Loc.T("events.relic.warning", new { relic = relic.DisplayName, time, effects })
 							: Loc.T("events.relic.warning.bare", new { relic = relic.DisplayName, time }), relic.Field);
 					}
+					first = false;
 				});
 			}, priority: -5);
 
