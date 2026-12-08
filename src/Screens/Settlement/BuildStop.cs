@@ -12,7 +12,7 @@ using Eremite.View.HUD.Construction;
 
 namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
-	/// The HUD's first stop: the game's construction menu, as a tree. A group per category (the
+	/// The HUD's construction stop: the game's menu, as a tree. A group per category (the
 	/// menu's own shown category buttons), and under it the buildings the game lists there, in the
 	/// game's order. Typing a name finds a building in any category, closed ones too.
 	///

@@ -119,12 +119,12 @@ Hold Alt with S, V, T or O to hear the same inside a menu.
 
 Press Tab to go through its parts. A part with nothing in it is skipped.
 
-1. Build: the buildings you can build, with their cost. Right opens a category, or type a building's name from anywhere in Build. Enter places it.
-2. Waiting for you: blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect, a trader in the village, a pick at the Forsaken Altar.
+1. Waiting for you: blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect, a trader in the village, a pick at the Forsaken Altar.
+2. Build: the buildings you can build, with their cost. Right opens a category, or type a building's name from anywhere in Build. Enter places it.
 3. Status: reputation, impatience, hostility, season, difficulty, corruption, rainwater, woodcutters and alerts. Then lists that Right opens: forest mysteries, the biome's land, effects, and cornerstones and perks.
 4. Species: a table of resolve, population, free workers, homeless villagers and free housing. Below it you choose a species to favor.
 5. Goods: what is in storage, by category, and whether it is rising or falling. Type a good's name to find it. Enter on a good opens its recipes.
-6. Windows: orders, recipes, trade routes, consumption, payments, trends and the game menu.
+6. Game screens: orders, recipes, trade routes, consumption, payments and trends.
 
 On an alert, Enter goes to what it is about, and Backspace dismisses it.
 
@@ -348,7 +348,7 @@ Hold Alt with T, S, R or L to hear the same inside a menu.
 
 The scanner works here too, with settlements, biomes, world events, modifiers, seals and unknown places.
 
-Tab enters the HUD: Royal Resupply when it waits, the cycle, tracked deeds, the cycle's effects, seals, Citadel resources, the tutorials, and Windows with the Smoldering City, the daily expedition and the training expedition.
+Tab enters the HUD: Royal Resupply when it waits, the cycle, tracked deeds, the cycle's effects, seals, Citadel resources, the tutorials, and Game screens with the Smoldering City, the daily expedition and the training expedition.
 
 ### Embarking
 

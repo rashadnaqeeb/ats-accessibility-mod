@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// The HUD's last stop: the game's row of buttons that open its windows (ControlHUD), in the
 	/// game's order, each present while the game shows it: orders, recipes, trade routes,
-	/// consumption, payments, trends, the game menu. Enter clicks the button. A button the game
+	/// consumption, payments, trends. The game menu is Escape on the map. Enter clicks the button. A button the game
 	/// has greyed out says "disabled", and Space reads its tooltip, which says why.
 	///
 	/// The buttons that only appear when something waits (cornerstones, newcomers) are in the
@@ -79,8 +79,8 @@ namespace ATSAccessibility.Screens.Settlement {
 					.WithValue(() => GameMB.StateService.Effects.payments.Count.ToString(), live: false);
 			else if (element.TryGetComponent(out TrendsPopupButton trends))
 				b.Button(trends.button, () => Loc.T("settlement.windows.trends"));
-			else if (element.TryGetComponent(out GameMenuButton menu))
-				b.Button(menu.button, () => Loc.T("settlement.windows.menu"));
+			else if (element.TryGetComponent(out GameMenuButton _))
+				return; // Escape on the map
 			else if (element.TryGetComponent(out SeasonRewardsButton _) || element.TryGetComponent(out NewcomersPopupButton _))
 				return; // in the "waiting" stop
 			else {

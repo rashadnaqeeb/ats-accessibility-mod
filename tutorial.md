@@ -36,12 +36,12 @@ Key commands for navigation:
 
 The keyboard starts on the map. Press Tab to go through the other parts of the screen:
 
-1. Build: the building menu.
-2. Waiting for you: pending rewards and other choices. It is only there when something waits.
+1. Waiting for you: pending rewards and other choices. It is only there when something waits.
+2. Build: the building menu.
 3. Status: reputation, impatience, season and more.
 4. Species: your villagers.
 5. Goods: what you have in storage.
-6. Windows: orders, recipes and others.
+6. Game screens: orders, recipes and others.
 
 Some of these are hidden during the tutorial. Press Escape to return to the map. Map keys, such as S and the scanner, only work there.
 
@@ -110,7 +110,7 @@ Your objectives are:
 
 #### Placing the Camp
 
-Press Tab to reach Build, the building menu. You can navigate categories with Up/Down and open one with Right, or type a building name directly. Type "wood" and the Woodcutters' Camp should appear. Press Enter to select it.
+Press Tab until Build, the building menu. You can navigate categories with Up/Down and open one with Right, or type a building name directly. Type "wood" and the Woodcutters' Camp should appear. Press Enter to select it.
 
 You're now in build mode. Use arrow keys to move your cursor to where you want to place the building. Each tile tells you if something is in the way. Press D to hear what resources would be in range of the camp at this location—for the Woodcutters' Camp, this tells you which trees the workers can reach.
 
@@ -164,7 +164,7 @@ Tip: all stat keys, S, V, T, and O, can be accessed from inside menus (simply pr
 
 ### Building the Second Camp and Gathering Wood
 
-Press Tab, type "wood," select Woodcutters' Camp, and place a second one. Assign workers to both camps.
+Press Tab until Build, type "wood," select Woodcutters' Camp, and place a second one. Assign workers to both camps.
 
 Press O periodically to check your Order progress. When both objectives show as complete, the Order is ready to deliver. The mod will announce this, but there is a delay (this is a game design).
 
@@ -256,7 +256,7 @@ Press Ctrl+PageUp/Down to switch to the Resources category. Use Shift+PageUp/Dow
 
 #### Placing the Foragers' Camp
 
-Press Tab, type "forag," and select Small Foragers' Camp. Move to a location near the Vegetables deposit. Press D to confirm the deposit is in range—the mod will announce which resources this camp can reach.
+Press Tab until Build, type "forag," and select Small Foragers' Camp. Move to a location near the Vegetables deposit. Press D to confirm the deposit is in range—the mod will announce which resources this camp can reach.
 
 Press Enter to place, then assign workers. Humans have the Farming specialization, making them ideal for this camp.
 
@@ -270,7 +270,7 @@ Similar process:
 
 1. Go to "Waiting for you" to get the Stonecutters' Camp Blueprint
 2. Use the scanner (Resources category, Small Gathering Nodes subcategory) to find a Clay Node
-3. Press Tab, type "stone," place a Stonecutters' Camp in range of Clay
+3. Press Tab until Build, type "stone," place a Stonecutters' Camp in range of Clay
 4. Assign workers (the Stonecutters' Camp has no specialization, so any species works equally)
 5. Gather 5 Clay and deliver the Order
 
@@ -313,7 +313,7 @@ Go to "Waiting for you" to collect the Crude Workstation Blueprint. This is your
 
 #### Placing the Crude Workstation
 
-Press Tab, type "crude," and place the Crude Workstation. Unlike camps, production buildings don't have gathering range. Instead, workers fetch ingredients from nearby buildings or the Main Warehouse. For example, if a Woodcutters' Camp is in range, workers would fetch wood for Planks directly from the Woodcutters' Camp rather than first taking the wood to the warehouse then to the workstation. You can check what suppliers are in range with D.
+Press Tab until Build, type "crude," and place the Crude Workstation. Unlike camps, production buildings don't have gathering range. Instead, workers fetch ingredients from nearby buildings or the Main Warehouse. For example, if a Woodcutters' Camp is in range, workers would fetch wood for Planks directly from the Woodcutters' Camp rather than first taking the wood to the warehouse then to the workstation. You can check what suppliers are in range with D.
 
 #### Understanding Recipes
 
