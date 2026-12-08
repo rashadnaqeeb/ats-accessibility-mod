@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Ir para mistérios e efeitos",
   "settlement.bind.go.species": "Ir para Espécies",
   "settlement.bind.go.workers": "Ir para espécies e trabalhadores livres",
+  "settlement.bind.go.goods": "Ir para Materiais",
   "settlement.bind.go.orders": "Abrir Ordens",
   "settlement.bind.go.trends": "Abrir Tendências",
   "settlement.build.name": "Construir",
@@ -80,6 +81,11 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, Determinação {resolve}",
   "settlement.readout.species.target": "rumo a {target}",
+  "settlement.time.hours": {
+    "one": "{count} hora",
+    "other": "{count} horas"
+  },
+  "settlement.time.with_hours": "{hours}, {rest}",
   "settlement.time.minutes": {
     "one": "{count} minuto",
     "other": "{count} minutos"

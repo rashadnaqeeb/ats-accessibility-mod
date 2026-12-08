@@ -102,5 +102,7 @@
   "map.hex.refused": "Nem elérhető",
   "map.hex.refused.final_played": "Ezt a pecsétet már megpróbáltad",
   "map.hex.refused.fragments": "Szükséges pecséttöredék: {need}, megvan: {have}",
-  "map.hex.refused.storm": "Közeleg az üszögvihar"
+  "map.hex.refused.storm": "Közeleg az üszögvihar",
+  "map.hex.refused.city": "Itt már van városod",
+  "map.hex.refused.modifier": "Módosítón nem lehet letelepedni"
 }

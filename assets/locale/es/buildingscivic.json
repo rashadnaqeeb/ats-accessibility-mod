@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Bienes por recoger",
   "buildingscivic.relic.next": "En {time}: {effect}",
   "buildingscivic.relic.while_working": "Durante el trabajo: {effect}",
+  "buildingscivic.relic.not_selected": "sin seleccionar",
   "buildingscivic.relic.accept": "Aceptar recompensas",
   "buildingscivic.relic.active": "activo",
   "buildingscivic.relic.started": "Iniciado",

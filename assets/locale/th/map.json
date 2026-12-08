@@ -102,5 +102,7 @@
   "map.hex.refused": "ไม่พร้อมใช้งาน",
   "map.hex.refused.final_played": "เคยลองสร้างผนึกนี้ไปแล้ว",
   "map.hex.refused.fragments": "ต้องใช้ชิ้นส่วนผนึก {need} ชิ้น, มี {have}",
-  "map.hex.refused.storm": "ไบลต์สตอร์มใกล้มาถึง"
+  "map.hex.refused.storm": "ไบลต์สตอร์มใกล้มาถึง",
+  "map.hex.refused.city": "มีชุมชนของคุณอยู่แล้ว",
+  "map.hex.refused.modifier": "ตั้งรกรากบนตัวปรับเปลี่ยนไม่ได้"
 }

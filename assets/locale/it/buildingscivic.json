@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Beni da ritirare",
   "buildingscivic.relic.next": "Tra {time}: {effect}",
   "buildingscivic.relic.while_working": "Durante il lavoro: {effect}",
+  "buildingscivic.relic.not_selected": "non selezionato",
   "buildingscivic.relic.accept": "Accetta le ricompense",
   "buildingscivic.relic.active": "attivo",
   "buildingscivic.relic.started": "Avviato",

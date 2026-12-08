@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "สินค้ารอเก็บ",
   "buildingscivic.relic.next": "ในอีก {time}: {effect}",
   "buildingscivic.relic.while_working": "ระหว่างทำงาน: {effect}",
+  "buildingscivic.relic.not_selected": "ยังไม่ได้เลือก",
   "buildingscivic.relic.accept": "ยอมรับรางวัล",
   "buildingscivic.relic.active": "ทำงานอยู่",
   "buildingscivic.relic.started": "เริ่มแล้ว",

@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Aller aux mystères et aux effets",
   "settlement.bind.go.species": "Aller aux espèces",
   "settlement.bind.go.workers": "Aller aux espèces et aux ouvriers libres",
+  "settlement.bind.go.goods": "Aller aux marchandises",
   "settlement.bind.go.orders": "Ouvrir les missions",
   "settlement.bind.go.trends": "Ouvrir les tendances",
   "settlement.build.name": "Construire",
@@ -80,6 +81,11 @@
   "settlement.readout.orders.text": "{order} : {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, résolution {resolve}",
   "settlement.readout.species.target": "tend vers {target}",
+  "settlement.time.hours": {
+    "one": "{count} heure",
+    "other": "{count} heures"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "one": "{count} minute",
     "other": "{count} minutes"

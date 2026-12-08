@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Begyűjthető áruk",
   "buildingscivic.relic.next": "{time} múlva: {effect}",
   "buildingscivic.relic.while_working": "Munka közben: {effect}",
+  "buildingscivic.relic.not_selected": "nincs kiválasztva",
   "buildingscivic.relic.accept": "Jutalmak elfogadása",
   "buildingscivic.relic.active": "aktív",
   "buildingscivic.relic.started": "Elindítva",

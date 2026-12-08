@@ -102,5 +102,7 @@
   "map.hex.refused": "不可用",
   "map.hex.refused.final_played": "封印已嘗試過",
   "map.hex.refused.fragments": "需要{need}個封印碎片，現有{have}個",
-  "map.hex.refused.storm": "滅世風暴逼近"
+  "map.hex.refused.storm": "滅世風暴逼近",
+  "map.hex.refused.city": "已有聚落",
+  "map.hex.refused.modifier": "此處有變數，無法定居"
 }

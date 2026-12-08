@@ -17,6 +17,7 @@
   "buildingscivic.relic.section.waiting": "Можно забрать",
   "buildingscivic.relic.next": "Через {time}: {effect}",
   "buildingscivic.relic.while_working": "Во время работы: {effect}",
+  "buildingscivic.relic.not_selected": "не выбрано",
   "buildingscivic.relic.accept": "Принять награды",
   "buildingscivic.relic.active": "активно",
   "buildingscivic.relic.started": "Начато",

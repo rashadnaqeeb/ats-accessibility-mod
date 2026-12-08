@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Vai a misteri ed effetti",
   "settlement.bind.go.species": "Vai alle specie",
   "settlement.bind.go.workers": "Vai a specie e lavoratori liberi",
+  "settlement.bind.go.goods": "Vai ai beni",
   "settlement.bind.go.orders": "Apri ordini",
   "settlement.bind.go.trends": "Apri tendenze",
   "settlement.build.name": "Costruisci",
@@ -79,6 +80,11 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, determinazione {resolve}",
   "settlement.readout.species.target": "tende a {target}",
+  "settlement.time.hours": {
+    "one": "{count} ora",
+    "other": "{count} ore"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "one": "{count} minuto",
     "other": "{count} minuti"

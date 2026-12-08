@@ -23,10 +23,12 @@
   "mod.rebind.types": "{key}はメニューの検索に使われます。別のキーを押してください",
   "mod.help.title": "キー",
   "mod.help.line": "{action}：{keys}",
+  "mod.help.range": "{first}から{last}",
   "mod.help.search": "検索",
   "mod.help.letters": "文字キー",
   "mod.help.game": "ゲーム本体のキー",
   "mod.help.game.cancel": "閉じる、またはゲームメニューを開く",
+  "mod.help.close": "この一覧を閉じる",
   "mod.update.available": "モッドの更新があります。インストーラーを実行してください。",
   "mod.update.current": "モッドは最新です"
 }

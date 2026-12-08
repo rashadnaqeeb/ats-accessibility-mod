@@ -23,10 +23,12 @@
   "mod.rebind.types": "{key} у меню слугує для пошуку. Натисніть іншу клавішу",
   "mod.help.title": "Клавіші",
   "mod.help.line": "{action}: {keys}",
+  "mod.help.range": "від {first} до {last}",
   "mod.help.search": "Пошук",
   "mod.help.letters": "літери",
   "mod.help.game": "Власні клавіші гри",
   "mod.help.game.cancel": "Закрити або відкрити меню гри",
+  "mod.help.close": "Закрити цей список",
   "mod.update.available": "Доступне оновлення мода. Запустіть інсталятор.",
   "mod.update.current": "Встановлено останню версію мода"
 }

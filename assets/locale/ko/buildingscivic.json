@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "수거할 물품",
   "buildingscivic.relic.next": "남은 시간 {time}: {effect}",
   "buildingscivic.relic.while_working": "작업하는 동안: {effect}",
+  "buildingscivic.relic.not_selected": "선택 안 됨",
   "buildingscivic.relic.accept": "보상 수락",
   "buildingscivic.relic.active": "적용 중",
   "buildingscivic.relic.started": "시작됨",

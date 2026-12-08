@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Ugrás a rejtélyekhez és hatásokhoz",
   "settlement.bind.go.species": "Ugrás a fajokhoz",
   "settlement.bind.go.workers": "Ugrás a fajokhoz és szabad munkásokhoz",
+  "settlement.bind.go.goods": "Ugrás az árukhoz",
   "settlement.bind.go.orders": "Parancsok megnyitása",
   "settlement.bind.go.trends": "Trendek megnyitása",
   "settlement.build.name": "Építés",
@@ -81,6 +82,10 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, Eltökéltség {resolve}",
   "settlement.readout.species.target": "várható {target}",
+  "settlement.time.hours": {
+    "other": "{count} óra"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "other": "{count} perc"
   },

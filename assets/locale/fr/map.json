@@ -105,5 +105,7 @@
   "map.hex.refused": "Indisponible",
   "map.hex.refused.final_played": "Sceau déjà tenté",
   "map.hex.refused.fragments": "Fragments de sceau : {need} requis, vous en avez {have}",
-  "map.hex.refused.storm": "La Calamité approche"
+  "map.hex.refused.storm": "La Calamité approche",
+  "map.hex.refused.city": "Colonie déjà établie",
+  "map.hex.refused.modifier": "Impossible de s'installer sur une altération"
 }

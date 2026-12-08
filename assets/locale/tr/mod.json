@@ -23,10 +23,12 @@
   "mod.rebind.types": "{key} menülerde arama yapar. Başka bir tuşa bas",
   "mod.help.title": "Tuşlar",
   "mod.help.line": "{action}: {keys}",
+  "mod.help.range": "{first} ile {last} arası",
   "mod.help.search": "Ara",
   "mod.help.letters": "harfler",
   "mod.help.game": "Oyunun kendi tuşları",
   "mod.help.game.cancel": "Kapat veya oyun menüsünü aç",
+  "mod.help.close": "Bu listeyi kapat",
   "mod.update.available": "Mod güncellemesi var. Lütfen yükleyiciyi çalıştır.",
   "mod.update.current": "Mod güncel"
 }

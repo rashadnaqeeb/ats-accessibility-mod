@@ -30,6 +30,7 @@
   "buildings.recipe.limit.own": "Eigenes Limit",
   "buildings.recipe.limited": "Limit {limit}",
   "buildings.recipe.limited_shared": "allgemeines Limit {limit}",
+  "buildings.recipe.lacking": "nicht genug {goods}",
   "buildings.recipe.ingredient": "Zutat: {goods}",
   "buildings.recipe.ingredient.none": "keine",
   "buildings.recipe.all": "In Rezepten zeigen",

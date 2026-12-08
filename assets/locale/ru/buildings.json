@@ -33,6 +33,7 @@
   "buildings.recipe.limit.own": "Свой лимит",
   "buildings.recipe.limited": "лимит {limit}",
   "buildings.recipe.limited_shared": "общий лимит {limit}",
+  "buildings.recipe.lacking": "не хватает: {goods}",
   "buildings.recipe.ingredient": "Ингредиент: {goods}",
   "buildings.recipe.ingredient.none": "нет",
   "buildings.recipe.all": "Показать в рецептурах",

@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Toplanacak ürünler",
   "buildingscivic.relic.next": "{time} sonra: {effect}",
   "buildingscivic.relic.while_working": "Çalışma sırasında: {effect}",
+  "buildingscivic.relic.not_selected": "seçili değil",
   "buildingscivic.relic.accept": "Ödülleri kabul et",
   "buildingscivic.relic.active": "etkin",
   "buildingscivic.relic.started": "Başladı",

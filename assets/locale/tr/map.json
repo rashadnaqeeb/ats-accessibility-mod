@@ -102,5 +102,7 @@
   "map.hex.refused": "Kullanılamıyor",
   "map.hex.refused.final_played": "Bu mühür zaten denendi",
   "map.hex.refused.fragments": "Gereken Mühür Parçası {need}, mevcut {have}",
-  "map.hex.refused.storm": "Çürüme Fırtınası yaklaşıyor"
+  "map.hex.refused.storm": "Çürüme Fırtınası yaklaşıyor",
+  "map.hex.refused.city": "Burada zaten yerleşimin var",
+  "map.hex.refused.modifier": "Değiştirici üzerine yerleşilemez"
 }

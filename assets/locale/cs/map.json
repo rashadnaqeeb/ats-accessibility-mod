@@ -108,5 +108,7 @@
   "map.hex.refused": "Nedostupné",
   "map.hex.refused.final_played": "Pokus o pečeť už proběhl",
   "map.hex.refused.fragments": "Potřebné úlomky pečetě: {need}, máš {have}",
-  "map.hex.refused.storm": "Blíží se morbouře"
+  "map.hex.refused.storm": "Blíží se morbouře",
+  "map.hex.refused.city": "Už osídleno",
+  "map.hex.refused.modifier": "Na modifikátoru se nelze usadit"
 }

@@ -23,10 +23,12 @@
   "mod.rebind.types": "{key} avvia la ricerca nei menu. Premi un altro tasto",
   "mod.help.title": "Tasti",
   "mod.help.line": "{action}: {keys}",
+  "mod.help.range": "da {first} a {last}",
   "mod.help.search": "Ricerca",
   "mod.help.letters": "lettere",
   "mod.help.game": "Tasti del gioco",
   "mod.help.game.cancel": "Chiudi, o apri il menu di gioco",
+  "mod.help.close": "Chiudi questo elenco",
   "mod.update.available": "È disponibile un aggiornamento della mod. Avvia il programma di installazione.",
   "mod.update.current": "La mod è aggiornata"
 }

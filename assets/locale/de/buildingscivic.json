@@ -16,6 +16,7 @@
   "buildingscivic.relic.section.waiting": "Abzuholende Waren",
   "buildingscivic.relic.next": "In {time}: {effect}",
   "buildingscivic.relic.while_working": "Während der Arbeit: {effect}",
+  "buildingscivic.relic.not_selected": "nicht ausgewählt",
   "buildingscivic.relic.accept": "Belohnungen annehmen",
   "buildingscivic.relic.active": "aktiv",
   "buildingscivic.relic.started": "Begonnen",

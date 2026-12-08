@@ -11,6 +11,7 @@
   "settlement.bind.go.modifiers": "Перейти к тайнам и эффектам",
   "settlement.bind.go.species": "Перейти к расам",
   "settlement.bind.go.workers": "Перейти к расам и свободным рабочим",
+  "settlement.bind.go.goods": "Перейти к товарам",
   "settlement.bind.go.orders": "Открыть указы",
   "settlement.bind.go.trends": "Открыть окно «Курс»",
   "settlement.build.name": "Строительство",
@@ -81,6 +82,12 @@
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, настрой {resolve}",
   "settlement.readout.species.target": "станет {target}",
+  "settlement.time.hours": {
+    "one": "{count} час",
+    "few": "{count} часа",
+    "many": "{count} часов"
+  },
+  "settlement.time.with_hours": "{hours} {rest}",
   "settlement.time.minutes": {
     "one": "{count} минута",
     "few": "{count} минуты",

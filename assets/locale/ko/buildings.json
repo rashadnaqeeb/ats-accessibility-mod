@@ -29,6 +29,7 @@
   "buildings.recipe.limit.own": "개별 한도",
   "buildings.recipe.limited": "한도 {limit}",
   "buildings.recipe.limited_shared": "전역 한도 {limit}",
+  "buildings.recipe.lacking": "부족: {goods}",
   "buildings.recipe.ingredient": "재료: {goods}",
   "buildings.recipe.all": "제조법에서 보기",
   "buildings.storage.requested": "배달 대기 중",

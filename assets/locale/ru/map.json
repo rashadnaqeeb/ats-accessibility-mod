@@ -108,5 +108,7 @@
   "map.hex.refused": "Недоступно",
   "map.hex.refused.final_played": "Попытка восстановить печать уже была",
   "map.hex.refused.fragments": "Нужно фрагментов печати: {need}, есть: {have}",
-  "map.hex.refused.storm": "Приближается Гнилая буря"
+  "map.hex.refused.storm": "Приближается Гнилая буря",
+  "map.hex.refused.city": "Здесь уже есть поселение",
+  "map.hex.refused.modifier": "Нельзя поселиться на модификаторе"
 }

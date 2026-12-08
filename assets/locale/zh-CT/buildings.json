@@ -31,6 +31,7 @@
   "buildings.recipe.limit.own": "個別限額",
   "buildings.recipe.limited": "限額 {limit}",
   "buildings.recipe.limited_shared": "總體限額 {limit}",
+  "buildings.recipe.lacking": "不足：{goods}",
   "buildings.recipe.ingredient": "材料：{goods}",
   "buildings.recipe.all": "在製造配方中顯示",
   "buildings.storage.requested": "已要求運送",
