@@ -95,6 +95,8 @@ namespace ATSAccessibility {
 			Screens.Guidance.GuidanceRegistration.RegisterScreens();
 			Screens.Mod.ModRegistration.RegisterScreens();
 			Events.EventsRegistration.Start();
+			// The mod works without it: a game update that moves the method only loses the sound.
+			try { Audio.PanelSounds.Install(); } catch (Exception e) { Main.Log.Error("[audio] the game's pause of panel sounds could not be patched: " + e); }
 			Main.Log.Log("ScreenManager: " + ScreenManager.Registered.Count + " screens, "
 				+ InputManager.Actions.Count + " input actions registered.");
 
@@ -160,6 +162,7 @@ namespace ATSAccessibility {
 			Step("dev game routes", Dev.DevGameRoutes.Unregister);
 			Step("probe", Dev.Probe.Dispose);
 #endif
+			Step("panel sounds", Audio.PanelSounds.Dispose);
 			Step("map tools", Map.Tools.MapToolsRegistration.Dispose);
 			Step("events", Events.EventsRegistration.Dispose);
 			Step("mod menu", Screens.Mod.ModRegistration.Dispose);

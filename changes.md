@@ -12,6 +12,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - While placing a building, each tile says what is in the way, if anything is.
 - Roads and farm fields can be laid in a line or area, by marking two points.
 - On a building: C places another, Ctrl+P deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
+- A building's background sound keeps playing while the game is paused.
 - Opening a glade tells you what is in it.
 - You are warned 30 seconds before a glade event's threat strikes and before the trader leaves.
 - The scanner has new categories for villagers, construction sites and buildings that need attention, and you can make your own.
