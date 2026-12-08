@@ -32,8 +32,9 @@ namespace ATSAccessibility.UI {
 		private struct CellRef { public int Col; public ControlId Id; }
 
 		private string[] _columns; // headers for cells 1..N (null = a plain list region)
-		private sealed class Table { public int Rows; }
-		private Table _table = new Table(); // the current region's rows so far
+		// The key is the same in every render, the object is not.
+		private sealed class Table { public string Key; public int Rows; }
+		private Table _table = new Table { Key = "" }; // the current region's rows so far
 		private int _row = -1;
 		private List<CellRef> _prevRowIds;
 		private List<CellRef> _rowIds;
@@ -61,7 +62,7 @@ namespace ATSAccessibility.UI {
 				_contextOpen = true;
 			}
 			_columns = columns;
-			_table = new Table();
+			_table = new Table { Key = _key + _regionIndex };
 			return this;
 		}
 
@@ -85,7 +86,7 @@ namespace ATSAccessibility.UI {
 					if (v == null) continue; // sparse: an empty logical column isn't landable
 					EmitCell(new NodeVtable {
 						ControlType = ControlTypes.Text,
-						Announcements = new[] { new NodeAnnouncement(() => Blank(v?.Invoke())) },
+						Announcements = new[] { GraphNodes.LabelPart(() => Blank(v?.Invoke())) },
 						SearchText = _rowName, // type-ahead matches the row's name from any cell
 					}, i + 1);
 				}
@@ -139,11 +140,10 @@ namespace ATSAccessibility.UI {
 				if (vt.OnSecondary == null) vt.OnSecondary = _rowSecondary;
 			}
 			if (_columns != null && _columns.Length > 0) {
-				// The table's row count is known once it is built: read when spoken.
-				var table = _table;
-				int row = table.Rows, columns = _columns.Length + 1;
+				var cell = new Cell { Table = _table, Row = _table.Rows, Column = col + 1 };
+				vt.Cell = cell;
 				vt.Announcements = new List<NodeAnnouncement>(vt.Announcements ?? new NodeAnnouncement[0]) {
-					new NodeAnnouncement(() => Loc.T("common.nav.cell", new { row, rows = table.Rows, column = col + 1, columns }), kind: AnnouncementKinds.Position),
+					new NodeAnnouncement(() => Place(cell), kind: AnnouncementKinds.Position),
 				};
 			}
 			vt.Column = col; // tabular position — the engine preserves it across row-vanish/type-ahead jumps
@@ -169,6 +169,24 @@ namespace ATSAccessibility.UI {
 				_b.Connect(left.Id, GraphDir.Right, id, Header(col));
 			}
 			_rowIds.Add(new CellRef { Col = col, Id = id });
+		}
+
+		private sealed class Cell {
+			public Table Table;
+			public int Row, Column;
+		}
+
+		/// <summary>The node a move being announced came from (the navigator sets it), or null.</summary>
+		internal static GraphNode From;
+
+		// Where the cell is: only what the move changed, the row going down and the column going
+		// across. Both on arriving from elsewhere.
+		private static string Place(Cell cell) {
+			var from = From?.Vtable.Cell as Cell;
+			bool here = from != null && from.Table.Key == cell.Table.Key;
+			string row = here && from.Row == cell.Row ? null : Loc.T("common.nav.row", new { number = cell.Row });
+			string column = here && from.Column == cell.Column ? null : Loc.T("common.nav.column", new { number = cell.Column });
+			return row == null ? column : column == null ? row : row + ", " + column;
 		}
 
 		// Vertical edges between the completed row and the previous one: the same LOGICAL column where

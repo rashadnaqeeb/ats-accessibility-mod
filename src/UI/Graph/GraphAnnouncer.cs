@@ -160,6 +160,8 @@ namespace ATSAccessibility.UI.Graph
         // the declaration-index tie-break above keeping their relative order).
         private static int OrderIndex(string[] order, string kind)
         {
+            // A position is never in front of what it is the position of.
+            if (kind == AnnouncementKinds.Position) return order.Length + 1;
             if (kind != null)
                 for (int i = 0; i < order.Length; i++)
                     if (order[i] == kind) return i;

@@ -426,7 +426,6 @@
     "one": "{count} Paved Road",
     "other": "{count} Paved Roads"
   },
-  "2971cc65df6e5d6d": "row {row} of {rows}, column {column} of {columns}",
   "2983b979eb50b949": {
     "one": "{count} Purging Fire",
     "other": "{count} Purging Fire"
@@ -1005,6 +1004,7 @@
   },
   "61ac977efb38a6b8": "Think of {center} as your center key.",
   "6202f9ec455f3a50": "@GameUI_NoFuelIconTooltip_Header Low fuel",
+  "62592ea3f562ff9e": "column {number}",
   "628bfc47a9ee55ae": {
     "one": "{minutes} minute ago",
     "other": "{minutes} minutes ago"
@@ -1484,6 +1484,7 @@
   "950eac76bc626a08": "Cornerstone available",
   "956f98ffe9cd7e73": "Tree marking: rectangle or single trees",
   "95df24542723e485": "Bought {good} on credit",
+  "965c7f6ce4f494df": "row {number}",
   "965ff611da30ef93": "Workers: {count} of {total}",
   "96879611650f80a8": "active",
   "9696e9caaf75d014": {

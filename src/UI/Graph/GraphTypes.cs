@@ -170,6 +170,9 @@ namespace ATSAccessibility.UI.Graph
         /// non-directionally — the reconcile fallback after a row vanishes, and type-ahead landings —
         /// by sliding along the destination row's Left/Right edges to the same column.</summary>
         public int Column = -1;
+
+        /// <summary>The cell's place in its table, kept by GraphSheet for what a move says.</summary>
+        public object Cell;
     }
 
     /// <summary>A directed edge to another node, with an optional spoken transition line (a "lane

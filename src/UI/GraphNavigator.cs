@@ -752,7 +752,12 @@ namespace ATSAccessibility.UI {
 		// ---- composition (GraphAnnouncer: the path diff, plus the crossed edge's line) ----
 
 		private string ComposeMove(GraphNode from, GraphNode to, bool entry, string transitionLabel = null) {
-			return GraphAnnouncer.Compose(entry ? null : from, to, transitionLabel);
+			GraphSheet.From = entry ? null : from;
+			try {
+				return GraphAnnouncer.Compose(entry ? null : from, to, transitionLabel);
+			} finally {
+				GraphSheet.From = null;
+			}
 		}
 
 
