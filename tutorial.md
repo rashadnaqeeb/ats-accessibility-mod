@@ -8,7 +8,7 @@ Before you begin, familiarize yourself with the basic navigation model: Tab move
 
 ## Starting the Tutorial
 
-From the main menu, navigate to Play and press Enter. After loading, an intro sequence plays explaining the game's premise: the world is plagued by the Blightstorm, and you are a viceroy sent to establish settlements for the Scorched Queen. To skip it, hold Escape for two seconds.
+From the main menu, navigate to Play and press Enter. After loading, an intro sequence plays explaining the game's premise: the world is plagued by the Blightstorm, and you are a viceroy sent to establish settlements for the Scorched Queen.
 
 Once in the tutorial, the game will begin displaying tooltips. With many of these, a limitation of the game is that you cannot press Enter to continue unless the animation is finished (the handwriting sound). The mod says "Continue" when you can. If you want to look around first, press Escape, and press Shift+F1 to bring the tooltip back. Fortunately, there are only 6 or so tooltips in the entire tutorial.
 

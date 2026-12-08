@@ -44,8 +44,8 @@
 	"guidance.alert.hostility": "High Hostility of the Forest during the storm will crush your people's Resolve. To lower Hostility, unassign woodcutters, sacrifice fuel in the Ancient Hearth, or build additional hearths. For the sources of Hostility, press {go} on the map, then {details} on Hostility.",
 	"guidance.good.scrolls": "Service goods used for Education. Unavailable in this tutorial. Press {press} on it in the glade event to change to another resource.",
 
-	"_guidance.intro.title": "Spoken when the intro cutscene starts. Holding the game's cancel key is how the game skips it.",
-	"guidance.intro.title": "Intro. Hold {key} to skip.",
+	"_guidance.intro.title": "Spoken when the intro cutscene starts.",
+	"guidance.intro.title": "Intro",
 
 	"guidance.bind.tutorial.repeat": "Repeat the tutorial's instruction"
 }

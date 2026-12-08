@@ -12,11 +12,11 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// <summary>
 	/// The intro cutscene, played once for a new profile before the first tutorial. It is a
 	/// timeline about half a minute long with three sentences of text and no controls. The screen
-	/// says that the intro is playing and how to skip it, and speaks each sentence when the
+	/// says that the intro is playing, and speaks each sentence when the
 	/// timeline shows it, except in English: the game's narrator speaks English.
 	///
-	/// Skipping is the game's own: hold its Cancel key (Escape unless changed) for two seconds (its SkipCutscenePanel). The
-	/// keyboard is left to the game for the whole scene, so that hold arrives.
+	/// The keyboard is left to the game for the whole scene. The game has a way to skip (hold its
+	/// Cancel key, SkipCutscenePanel), but it did not work for the owner, so the mod does not name it.
 	/// </summary>
 	public sealed class IntroScreen: ViewScreen<IntroController> {
 		// The sentences of the scene (the texts whose string keys start with "Intro_"), in order,
@@ -27,7 +27,7 @@ namespace ATSAccessibility.Screens.Guidance {
 		public override string Key => "guidance.intro";
 		public override bool CapturesRawInput => true;
 
-		protected override string Title(IntroController intro) => Loc.T("guidance.intro.title", new { key = Eremite.MB.InputService.GetBindingsName(Eremite.MB.InputConfig.Cancel) });
+		protected override string Title(IntroController intro) => Loc.T("guidance.intro.title");
 
 		// Nothing holds the controller, so the scene is searched, and only the intro scene.
 		protected override IntroController Locate()
