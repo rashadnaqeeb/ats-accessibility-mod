@@ -129,6 +129,22 @@ namespace ATSAccessibility.UI {
 		// pressed to open something over the screen, which the game greyed out meanwhile, is read on
 		// return without "disabled": that is the press's own doing.
 		private ControlId _pressedHere;
+
+		// The control last pressed with Enter or Backspace, and when. One that goes away with the
+		// press has often opened a screen that is a moment in coming (a tutorial topic and the
+		// encyclopedia): what the focus falls to is not read until that screen had time to show, or
+		// the player would hear it in front of the screen they asked for.
+		private ControlId _acted;
+		private float _actedAt;
+		private const float ScreenWait = 0.4f;
+
+		private void Acted(ControlId id) {
+			_acted = id;
+			_actedAt = UnityEngine.Time.unscaledTime;
+		}
+
+		private bool AwaitingScreen => _acted != null && _acted.Equals(_lastSpokenKey) && UnityEngine.Time.unscaledTime - _actedAt < ScreenWait
+			&& !_graph.Current.Nodes.ContainsKey(_acted);
 		private readonly Dictionary<Screens.Screen, ControlId> _pressedOn = new Dictionary<Screens.Screen, ControlId>();
 		private ControlId _returnPressed;
 		private const int ReturnHoldFrames = 3;
@@ -315,7 +331,7 @@ namespace ATSAccessibility.UI {
 			}
 
 			var node = _graph.CurrentNode;
-			if (node == null) return;
+			if (node == null || !asked && AwaitingScreen) return;
 
 			// On a map, a Tab stop that emptied under the focus (the last order handed in) gives the
 			// keyboard back to the map. Focus never drifts into another stop by itself.
@@ -452,6 +468,7 @@ namespace ATSAccessibility.UI {
 				case "ui.secondary":
 					if (_graph?.CurrentNode == null) return false;
 					if (_graph.CurrentNode.Vtable.OnSecondary != null) {
+						Acted(_graph.CurrentNode.Id);
 						_live.Activated(_graph.CurrentNode.Id, UnityEngine.Time.unscaledTime);
 						_graph.Secondary();
 						// The same immediate feedback as after Enter: the node's line for this action,
@@ -681,6 +698,7 @@ namespace ATSAccessibility.UI {
 			if (node?.Vtable.OnActivate == null) return false;
 			_live.Activated(node.Id, UnityEngine.Time.unscaledTime); // a button disabling itself stays silent
 			_pressedHere = node.Id;
+			Acted(node.Id);
 			_graph.Activate();
 			node = _graph.CurrentNode;
 			var st = node?.Vtable.StateText;
