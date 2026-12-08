@@ -9,7 +9,6 @@
   "worldmap.bind.readout.level": "เลเวลปัจจุบัน",
   "worldmap.bind.readout.levelAnywhere": "เลเวลปัจจุบันจากเมนูใดก็ได้ในแผนที่โลก",
   "worldmap.bind.cycle.end": "เปิดข้อมูลสรุปวัฏจักร",
-  "worldmap.bind.tutorials.open": "รายการบทสอนเล่น",
   "worldmap.waiting.name": "รอจัดการ",
   "worldmap.cycle.name": "วัฏจักร",
   "worldmap.cycle.year": "ปีที่ {year}",

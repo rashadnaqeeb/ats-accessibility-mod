@@ -9,7 +9,6 @@
   "worldmap.bind.readout.level": "Текущий уровень",
   "worldmap.bind.readout.levelAnywhere": "Текущий уровень из любого меню карты мира",
   "worldmap.bind.cycle.end": "Открыть итоги цикла",
-  "worldmap.bind.tutorials.open": "Список обучения",
   "worldmap.waiting.name": "Ожидает решения",
   "worldmap.cycle.name": "Цикл",
   "worldmap.cycle.year": "Год {year}",

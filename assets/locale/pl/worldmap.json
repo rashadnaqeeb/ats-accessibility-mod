@@ -9,7 +9,6 @@
   "worldmap.bind.readout.level": "Bieżący poziom",
   "worldmap.bind.readout.levelAnywhere": "Bieżący poziom z dowolnego menu mapy świata",
   "worldmap.bind.cycle.end": "Otwórz podsumowanie Cyklu",
-  "worldmap.bind.tutorials.open": "Lista samouczków",
   "worldmap.waiting.name": "Oczekujące",
   "worldmap.cycle.name": "Cykl",
   "worldmap.cycle.year": "Rok {year}",

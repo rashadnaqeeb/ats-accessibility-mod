@@ -9,7 +9,6 @@
   "worldmap.bind.readout.level": "Nivel actual",
   "worldmap.bind.readout.levelAnywhere": "Nivel actual desde cualquier menú del mapamundi",
   "worldmap.bind.cycle.end": "Abrir el resumen del ciclo",
-  "worldmap.bind.tutorials.open": "Lista de tutoriales",
   "worldmap.waiting.name": "Pendiente",
   "worldmap.cycle.name": "Ciclo",
   "worldmap.cycle.year": "Año {year}",

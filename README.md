@@ -87,7 +87,7 @@ Enter starts typing. Enter again keeps the text, Escape restores the old text. I
 - Question mark: list the keys that work right now. Again, or Escape, closes the list.
 - Ctrl+M: the mod menu, with settings, key bindings and help.
 - F9: go back to your screen reader, at full volume, if you chose a voice you cannot hear.
-- Shift+F1: repeat the tutorial's current instruction.
+- F1: repeat the tutorial's current instruction.
 - Alt+Up and Alt+Down: previous and next event in the history.
 - Alt+Left and Alt+Right: switch to another history. Events is the only one so far.
 
@@ -343,7 +343,6 @@ The world map is made of hexes. The arrow keys do not move on it.
 - R: Citadel resources.
 - L: your level.
 - Shift+E: the cycle's summary, where you can end the cycle.
-- F1: the tutorials.
 
 Hold Alt with T, S, R or L to hear the same inside a menu.
 

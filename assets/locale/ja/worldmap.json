@@ -9,7 +9,6 @@
   "worldmap.bind.readout.level": "現在のレベル",
   "worldmap.bind.readout.levelAnywhere": "現在のレベル、ワールドマップのどのメニューからでも",
   "worldmap.bind.cycle.end": "周期の概要を開く",
-  "worldmap.bind.tutorials.open": "チュートリアルの一覧",
   "worldmap.waiting.name": "対応待ち",
   "worldmap.cycle.name": "周期",
   "worldmap.cycle.year": "{year}年目",

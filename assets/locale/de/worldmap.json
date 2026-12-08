@@ -9,7 +9,6 @@
   "worldmap.bind.readout.level": "Aktuelle Stufe",
   "worldmap.bind.readout.levelAnywhere": "Aktuelle Stufe, aus jedem Weltkartenmenü",
   "worldmap.bind.cycle.end": "Zykluszusammenfassung öffnen",
-  "worldmap.bind.tutorials.open": "Tutorial-Liste",
   "worldmap.waiting.name": "Ausstehend",
   "worldmap.cycle.name": "Zyklus",
   "worldmap.cycle.year": "Jahr {year}",

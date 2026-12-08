@@ -13,7 +13,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 	/// The world map's one-key tools, live while the hex cursor has the keyboard:
 	/// D whether the cursor's hex can be embarked on and the way to the town a caravan leaves
 	/// from, T the cycle, S the seals, R the citadel resources, L the citadel level, Shift+E the
-	/// game's own end-of-cycle button, F1 the tutorials list in the HUD.
+	/// game's own end-of-cycle button.
 	///
 	/// T, S, R and L also work with Alt everywhere on the world map, under the embark screen and
 	/// every window, where the plain letters belong to the type-ahead.
@@ -30,7 +30,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 			Readout("level", "worldmap.bind.readout.level", "worldmap.bind.readout.levelAnywhere", Key.L, () => One(WorldReadouts.Level()));
 
 			HexMap.Keys.Register("worldmap.cycle.end", "worldmap.bind.cycle.end", EndCycle).AddBinding(Key.E, shift: true);
-			HexMap.Keys.Register("worldmap.tutorials.open", "worldmap.bind.tutorials.open", OpenTutorials).AddBinding(Key.F1);
 		}
 
 		// One readout on two keys: the plain letter on the map, and Alt with it everywhere on the
@@ -61,22 +60,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 		private static void EndCycle() {
 			var calendar = WorldViews.Calendar;
 			if (calendar == null || !Press.Left(calendar.finishButton)) ControlNodes.Refuse();
-		}
-
-		// F1: into the HUD's tutorials stop. The game keeps the list folded away behind a button;
-		// when it is folded, that button is pressed first.
-		private static void OpenTutorials() {
-			var hud = WorldViews.Get<WorldTutorialsHUD>();
-			if (hud == null || MB.IronmanService.IsIronmanMode || !GraphBuilderControls.Shown(hud.button)) {
-				ControlNodes.Refuse();
-				return;
-			}
-			if (!hud.IsShown && !Press.Left(hud.button)) {
-				ControlNodes.Refuse();
-				return;
-			}
-			// The top of the stop, wherever focus was in it last.
-			Navigation.FocusNode(ControlNodes.Id(hud.button));
 		}
 	}
 }

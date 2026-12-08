@@ -16,7 +16,7 @@ namespace ATSAccessibility.Screens.Guidance {
 			// Global: the instruction must be repeatable from the map, the HUD, a panel or a popup,
 			// wherever the tutorial has sent the player.
 			InputManager.Register("guidance.tutorial.repeat", "guidance.bind.tutorial.repeat", InputCategory.Global, TutorialGuide.Repeat)
-				.AddBinding(Key.F1, shift: true);
+				.AddBinding(Key.F1);
 		}
 
 		public static void RegisterSettings() { }

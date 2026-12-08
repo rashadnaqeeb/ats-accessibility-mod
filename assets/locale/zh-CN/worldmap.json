@@ -9,7 +9,6 @@
   "worldmap.bind.readout.level": "当前等级",
   "worldmap.bind.readout.levelAnywhere": "当前等级，世界地图任何菜单",
   "worldmap.bind.cycle.end": "打开循环摘要",
-  "worldmap.bind.tutorials.open": "教程列表",
   "worldmap.waiting.name": "待处理",
   "worldmap.cycle.name": "循环",
   "worldmap.cycle.year": "第 {year} 年",
