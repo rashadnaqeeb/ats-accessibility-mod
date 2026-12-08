@@ -118,10 +118,19 @@ namespace ATSAccessibility.Screens.Economy {
 				if (GraphBuilderControls.Shown(slot)) Perk(b, slot);
 		}
 
-		// "Chum Bucket", not "Chum Bucket: +1", when the description has the number.
-		private static string Name(Eremite.Model.EffectModel model) {
+		// What a perk gives comes after its price, so the name is said without the amount on its
+		// picture ("Chum Bucket: +1"). One with no amount keeps its kind: "Building Blueprint: Bakery".
+		private static string Name(Eremite.Model.EffectModel model) => Amount(model) == null ? Spoken.Effect(model) : model.DisplayName;
+
+		private static string Amount(Eremite.Model.EffectModel model) {
 			string amount = TextUtil.StripRichText(model.GetAmountText());
-			return !string.IsNullOrWhiteSpace(amount) && (model.Description ?? "").Contains(amount.Trim().TrimStart('+', '-', '–')) ? model.DisplayName : Spoken.Effect(model);
+			return string.IsNullOrWhiteSpace(amount) ? null : amount.Trim();
+		}
+
+		// The amount, unless the description says it.
+		private static string Unsaid(Eremite.Model.EffectModel model) {
+			string amount = Amount(model);
+			return amount == null || (model.Description ?? "").Contains(amount.TrimStart('+', '-', '–')) ? null : amount;
 		}
 
 		// The game answers a price the village cannot pay with its failed sound only, so the reason
@@ -133,6 +142,7 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithValue(() => slot.state.sold ? Loc.T("economy.trader.sold") : TextUtil.StripRichText(slot.price.text))
 				.WithValue(() => !slot.state.sold && !slot.CanAfford() ? Loc.T("buildings.cost.lacking") : null, live: false)
 				.WithValue(() => GraphBuilderControls.Shown(slot.discountText) ? Loc.T("economy.trader.discount", new { percent = slot.discountText.text.TrimStart('-', '–') }) : null)
+				.WithValue(() => Unsaid(slot.model), live: false)
 				.With(GraphNodes.TooltipPart(() => slot.model.Description))
 				.WithThing(() => slot.model);
 			var press = node.OnActivate;
