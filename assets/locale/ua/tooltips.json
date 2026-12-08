@@ -69,7 +69,9 @@
   "tooltips.recipe.planting_time": "Час саджання",
   "tooltips.recipe.harvest_time": "Час збору врожаю",
   "tooltips.recipe.extra": "Додатково: {good}, шанс {chance}",
-  "tooltips.recipe.in_building": "Будівля: {building}",
+  "tooltips.recipe.produced_in": "Виробляють: {buildings}",
+  "tooltips.recipe.obtained_in": "Виробляють: {buildings}",
+  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} раз",
     "few": "{name}, {stacks} рази",

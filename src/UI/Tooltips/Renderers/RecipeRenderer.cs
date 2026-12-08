@@ -79,11 +79,21 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 			var buildings = GameData.Settings?.Buildings;
 			if (buildings == null) return;
+			var makers = new List<object>();
+			var names = new List<string>();
 			foreach (BuildingModel maker in buildings) {
 				if (maker == null || !maker.isActive || maker is RelicModel || !maker.HasAccessTo()) continue;
 				if (!Recipes.Has(maker, thing)) continue;
-				doc.Line(Loc.T("tooltips.recipe.in_building", new { building = maker.displayName.Text }), maker);
+				makers.Add(maker);
+				names.Add(maker.displayName.Text);
 			}
+			if (makers.Count == 0) return;
+			// The game's words, from the descriptions of its goods.
+			string where = string.Join(", ", names);
+			doc.Line(need != null ? Loc.T("tooltips.recipe.used_at", new {
+					need = Localization.LocalizationManager.Language == "en" ? need.DisplayName.ToLowerInvariant() : need.DisplayName, buildings = where })
+				: thing is WorkshopRecipeModel ? Loc.T("tooltips.recipe.produced_in", new { buildings = where })
+				: Loc.T("tooltips.recipe.obtained_in", new { buildings = where }), makers.ToArray());
 		}
 
 		// One line per ingredient slot, every alternative a link.

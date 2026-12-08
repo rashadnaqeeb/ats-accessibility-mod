@@ -68,7 +68,9 @@
   "tooltips.recipe.planting_time": "Ültetési idő",
   "tooltips.recipe.harvest_time": "Betakarítási idő",
   "tooltips.recipe.extra": "Plusz: {good}, {chance} esély",
-  "tooltips.recipe.in_building": "Itt: {building}",
+  "tooltips.recipe.produced_in": "Termeli: {buildings}",
+  "tooltips.recipe.obtained_in": "Gyűjti: {buildings}",
+  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}, halmozódás: {stacks}"
   },

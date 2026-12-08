@@ -68,7 +68,9 @@
   "tooltips.recipe.planting_time": "種蒔き時間",
   "tooltips.recipe.harvest_time": "収穫時間",
   "tooltips.recipe.extra": "追加：{good}、確率 {chance}",
-  "tooltips.recipe.in_building": "生産場所：{building}",
+  "tooltips.recipe.produced_in": "生産施設：{buildings}",
+  "tooltips.recipe.obtained_in": "採集施設：{buildings}",
+  "tooltips.recipe.used_at": "{need}：{buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}、スタック {stacks}"
   },

@@ -67,7 +67,9 @@
   "tooltips.recipe.planting_time": "Ekim süresi",
   "tooltips.recipe.harvest_time": "Hasat süresi",
   "tooltips.recipe.extra": "Ekstra: {good}, ihtimal {chance}",
-  "tooltips.recipe.in_building": "Bina: {building}",
+  "tooltips.recipe.produced_in": "Üretim binası: {buildings}",
+  "tooltips.recipe.obtained_in": "Elde edildiği bina: {buildings}",
+  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}, {stacks} kez"
   },

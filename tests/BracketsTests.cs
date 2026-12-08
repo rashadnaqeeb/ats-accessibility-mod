@@ -14,6 +14,7 @@ namespace ATSAccessibility.Tests {
 		[InlineData("Specialization bonus: Warmth (Comfortable), Meat production (Proficiency)", "Specialization bonus: Warmth Comfortable, Meat production Proficiency")]
 		[InlineData("Can produce: Jerky (3 stars), Pottery (1 star), Incense (1 star).", "Can produce: Jerky 3 stars, Pottery 1 star, Incense 1 star.")]
 		[InlineData("Planks (made out of wood), bricks (made out of clay)", "Planks (made out of wood), bricks (made out of clay)")]
+		[InlineData("at: Tavern (blueprint owned), Forum, Guild House", "at: Tavern blueprint owned, Forum, Guild House")]
 		// Remarks
 		[InlineData("or a Warehouse (depending on whichever is closer).", "or a Warehouse, depending on whichever is closer.")]
 		[InlineData("less pollution (Blightrot) is generated", "less pollution, Blightrot, is generated")]

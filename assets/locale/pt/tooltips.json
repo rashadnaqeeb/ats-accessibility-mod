@@ -68,7 +68,9 @@
   "tooltips.recipe.planting_time": "Tempo de plantio",
   "tooltips.recipe.harvest_time": "Tempo de colheita",
   "tooltips.recipe.extra": "Extra: {good}, {chance} de chance",
-  "tooltips.recipe.in_building": "Em: {building}",
+  "tooltips.recipe.produced_in": "Produzido por: {buildings}",
+  "tooltips.recipe.obtained_in": "Obtido em: {buildings}",
+  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} vez",
     "other": "{name}, {stacks} vezes"

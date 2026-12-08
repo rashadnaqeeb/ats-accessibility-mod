@@ -833,6 +833,7 @@
   "50dbde6ea784d808": "Numpad Divide",
   "50df3e1c710f885f": "Order failed",
   "50e721e49c013f00": "w",
+  "5108ffe14a864aa5": "Obtained in: {buildings}",
   "5111a81320b8d81e": {
     "one": "{count} Rain Mill",
     "other": "{count} Rain Mills"
@@ -869,6 +870,7 @@
   "53ab6d9fe0779bc2": "{sale}, {time} left",
   "53d993c7a1658763": "@GameUI_Stats_NormalGladesDiscovered Small Glades",
   "540b680b23c2e05e": "{name}, {charges}",
+  "5417bea106f4683c": "Produced in: {buildings}",
   "541baf3ef12ae243": {
     "one": "{count} Drizzle Water",
     "other": "{count} Drizzle Water"
@@ -1067,7 +1069,6 @@
   },
   "6777265368910530": "Placing {name}, {shape}",
   "67a24fe5804356b1": "{recipe}, worse, you have {owned}",
-  "67b20c62bec2208c": "In {building}",
   "67b687697bd8bcb1": "Custom scanner categories, settlement",
   "67e6ab950d61ea25": {
     "one": "{count} Thunderfish Pond (Large)",
@@ -1740,6 +1741,7 @@
     "other": "{count} Clan Halls"
   },
   "ad07a99b29ef3cba": "{text} {hint}",
+  "ad13a20c339950bc": "Used for {need} at: {buildings}",
   "ad408badec7a0dcd": "net {amount}",
   "ad560d6b9d7e0231": {
     "one": "{count} Tea",

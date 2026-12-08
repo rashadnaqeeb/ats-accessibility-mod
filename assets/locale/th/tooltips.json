@@ -67,7 +67,9 @@
   "tooltips.recipe.planting_time": "เวลาเพาะปลูก",
   "tooltips.recipe.harvest_time": "เวลาเก็บเกี่ยว",
   "tooltips.recipe.extra": "ของเพิ่ม: {good}, โอกาส {chance}",
-  "tooltips.recipe.in_building": "ที่ {building}",
+  "tooltips.recipe.produced_in": "ผลิตใน: {buildings}",
+  "tooltips.recipe.obtained_in": "ได้รับจาก: {buildings}",
+  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}, สแตก {stacks}"
   },

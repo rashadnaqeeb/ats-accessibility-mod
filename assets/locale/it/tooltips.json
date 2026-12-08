@@ -69,7 +69,9 @@
   "tooltips.recipe.planting_time": "Tempo di semina",
   "tooltips.recipe.harvest_time": "Tempo di raccolta",
   "tooltips.recipe.extra": "Extra: {good}, probabilità {chance}",
-  "tooltips.recipe.in_building": "Edificio: {building}",
+  "tooltips.recipe.produced_in": "Si produce tramite: {buildings}",
+  "tooltips.recipe.obtained_in": "Si ottiene tramite: {buildings}",
+  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} volta",
     "other": "{name}, {stacks} volte"

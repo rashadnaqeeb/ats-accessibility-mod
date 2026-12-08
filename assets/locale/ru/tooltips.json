@@ -69,7 +69,9 @@
   "tooltips.recipe.planting_time": "Время посева",
   "tooltips.recipe.harvest_time": "Время сбора урожая",
   "tooltips.recipe.extra": "Дополнительно: {good}, шанс {chance}",
-  "tooltips.recipe.in_building": "Здание: {building}",
+  "tooltips.recipe.produced_in": "Производится в: {buildings}",
+  "tooltips.recipe.obtained_in": "Добывается в: {buildings}",
+  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} раз",
     "few": "{name}, {stacks} раза",

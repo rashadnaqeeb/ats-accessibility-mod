@@ -52,7 +52,8 @@ namespace ATSAccessibility.Localization {
 
 			if (inside.Length == 0 || opens) {
 				spoken.Append(inside);
-			} else if (listed) {
+			} else if (listed || label && char.IsLower(inside[0]) && end < text.Length && text[end] == ',') {
+				// Also "Tavern (blueprint owned), Forum".
 				if (label) spoken.Append(inside);
 				else spoken.Append(text, start, end - start);
 			} else if (!label && inside.IndexOf(',') >= 0) {

@@ -67,7 +67,9 @@
   "tooltips.recipe.planting_time": "种植时间",
   "tooltips.recipe.harvest_time": "收获时间",
   "tooltips.recipe.extra": "额外：{good}，几率 {chance}",
-  "tooltips.recipe.in_building": "建筑：{building}",
+  "tooltips.recipe.produced_in": "生产于：{buildings}",
+  "tooltips.recipe.obtained_in": "获取自：{buildings}",
+  "tooltips.recipe.used_at": "{need}：{buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}，{stacks} 层"
   },
