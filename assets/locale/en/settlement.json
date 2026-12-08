@@ -13,6 +13,7 @@
 	"settlement.bind.go.goods": "Go to goods",
 	"settlement.bind.go.orders": "Open orders",
 	"settlement.bind.go.trends": "Open trends",
+	"settlement.bind.go.consumption": "Open consumption",
 	"settlement.build.name": "Build",
 	"settlement.build.built": "{amount} built",
 	"_settlement.build.new": "A building unlocked since the player last looked at it.",

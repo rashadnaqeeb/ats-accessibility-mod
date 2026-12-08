@@ -14,7 +14,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// Shift+S the status stop, Shift+M its lists of what is in force (forest mysteries, the land,
 	/// effects, cornerstones and perks), Shift+V the species (resolve, free workers),
 	/// Shift+G the goods in storage.
-	/// Shift+O and Shift+T press the HUD's own Orders and Trends buttons.
+	/// Shift+O, Shift+T and Shift+C press the HUD's own Orders, Trends and Consumption buttons.
 	/// </summary>
 	internal static class HudShortcuts {
 		public static void RegisterInput() {
@@ -32,6 +32,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("orders", "settlement.bind.go.orders", Key.O, () => {
 				var window = HudViews.Control<OrdersPopupButton>();
+				Open(window != null ? window.button : null);
+			});
+			Register("consumption", "settlement.bind.go.consumption", Key.C, () => {
+				var window = HudViews.Control<ConsumptionPopupButton>();
 				Open(window != null ? window.button : null);
 			});
 			Register("trends", "settlement.bind.go.trends", Key.T, () => {

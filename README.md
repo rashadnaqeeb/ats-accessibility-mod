@@ -145,6 +145,7 @@ Shortcuts, from the map and from anywhere in the HUD:
 - Shift+G: Goods.
 - Shift+O: the orders window.
 - Shift+T: the trends window.
+- Shift+C: the consumption window.
 
 ### Placing a building
 
