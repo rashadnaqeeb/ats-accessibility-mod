@@ -59,6 +59,7 @@
   "worldmap.embark.over_budget": {
     "other": "Bütçe {count} puan aşıldı"
   },
+  "worldmap.cycleend.animation": "Bir yanardağın yamacındaki Yanan Şehir'den turuncu bir ışın yükselir. Haritanın üzerinde şimşekler çakar, sonra her şey kararır. Mavi fırtına bulutları bütün haritayı kaplar ve şehrin çevresinde döner, turuncu ateşten bir kubbe onları dışarıda tutar. Şehirden ateşten kanatlar açılır ve görüntü siyaha döner.",
   "worldmap.cycleend.new": "Yeni döngü. {cycle}",
   "worldmap.cycleend.exp": "Tecrübe: {target} üzerinden {exp}",
   "worldmap.resupply.owed": "Kalan ödül: {count}",

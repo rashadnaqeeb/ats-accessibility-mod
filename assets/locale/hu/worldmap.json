@@ -59,6 +59,7 @@
   "worldmap.embark.over_budget": {
     "other": "{count} ponttal túllépve a keret"
   },
+  "worldmap.cycleend.animation": "Narancssárga fénysugár emelkedik Parázsvárból, egy vulkán oldaláról. Villámok villannak a térkép fölött, majd minden elsötétül. Kék viharfelhők borítják be az egész térképet, és a város körül örvénylenek, de egy narancssárga tűzből álló kupola távol tartja őket. Tűzszárnyak tárulnak ki a városból, és a kép elfeketül.",
   "worldmap.cycleend.new": "Új ciklus. {cycle}",
   "worldmap.cycleend.exp": "Tapasztalat: {exp} per {target}",
   "worldmap.resupply.owed": "Hátralévő jutalmak: {count}",

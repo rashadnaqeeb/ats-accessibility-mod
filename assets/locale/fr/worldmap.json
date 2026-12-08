@@ -64,6 +64,7 @@
     "one": "Budget dépassé de {count} point",
     "other": "Budget dépassé de {count} points"
   },
+  "worldmap.cycleend.animation": "Un rayon orange s'élève de la Cité incandescente, sur le flanc d'un volcan. Des éclairs illuminent la carte, puis tout devient sombre. Des nuages d'orage bleus couvrent toute la carte et tournent autour de la cité, et un dôme de feu orange les tient à l'écart. Des ailes de feu se déploient depuis la cité, puis l'image devient noire.",
   "worldmap.cycleend.new": "Nouveau cycle. {cycle}",
   "worldmap.cycleend.exp": "Expérience : {exp} sur {target}",
   "worldmap.resupply.owed": "Récompenses restantes : {count}",

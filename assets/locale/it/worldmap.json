@@ -64,6 +64,7 @@
     "one": "{count} punto di troppo",
     "other": "{count} punti di troppo"
   },
+  "worldmap.cycleend.animation": "Un raggio arancione si alza dalla Città ardente, sul fianco di un vulcano. I lampi illuminano la mappa, poi tutto diventa buio. Nubi di tempesta blu coprono l'intera mappa e girano intorno alla città, e una cupola di fuoco arancione le tiene fuori. Ali di fuoco si aprono dalla città e l'immagine diventa nera.",
   "worldmap.cycleend.new": "Nuovo ciclo. {cycle}",
   "worldmap.cycleend.exp": "Esperienza: {exp} su {target}",
   "worldmap.resupply.owed": "Ricompense rimanenti: {count}",

@@ -69,6 +69,7 @@
     "few": "Rozpočet překročen o {count} body",
     "other": "Rozpočet překročen o {count} bodů"
   },
+  "worldmap.cycleend.animation": "Z Doutnajícího města na úbočí sopky stoupá oranžový paprsek. Nad mapou se blýská, pak se vše ponoří do tmy. Modrá bouřková mračna pokryjí celou mapu a krouží kolem města, ale kupole z oranžového ohně je nepustí dovnitř. Z města se rozepnou ohnivá křídla a obraz zčerná.",
   "worldmap.cycleend.new": "Nový cyklus. {cycle}",
   "worldmap.cycleend.exp": "Zkušenosti: {exp} z {target}",
   "worldmap.resupply.owed": "Zbývající odměny: {count}",

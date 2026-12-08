@@ -69,6 +69,7 @@
     "few": "Przekroczono budżet o {count} punkty",
     "many": "Przekroczono budżet o {count} punktów"
   },
+  "worldmap.cycleend.animation": "Z Gorejącego Miasta na zboczu wulkanu wznosi się pomarańczowy promień. Nad mapą błyskają pioruny, potem wszystko ciemnieje. Niebieskie chmury burzowe zakrywają całą mapę i krążą wokół miasta, a kopuła z pomarańczowego ognia nie wpuszcza ich do środka. Z miasta rozpościerają się skrzydła z ognia i obraz staje się czarny.",
   "worldmap.cycleend.new": "Nowy Cykl. {cycle}",
   "worldmap.cycleend.exp": "Doświadczenie: {exp} z {target}",
   "worldmap.resupply.owed": "Pozostałe nagrody: {count}",

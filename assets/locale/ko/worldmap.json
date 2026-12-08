@@ -59,6 +59,7 @@
   "worldmap.embark.over_budget": {
     "other": "{count}포인트 초과"
   },
+  "worldmap.cycleend.animation": "화산 중턱에 있는 그을음 도시에서 주황색 빛줄기가 솟아오릅니다. 지도 위로 번개가 치고, 이내 모든 것이 어두워집니다. 푸른 폭풍 구름이 지도 전체를 뒤덮고 도시 주위를 맴돌지만, 주황색 불꽃의 돔이 구름을 막아 냅니다. 도시에서 불의 날개가 펼쳐지고 화면이 검게 변합니다.",
   "worldmap.cycleend.new": "새 주기. {cycle}",
   "worldmap.cycleend.exp": "경험치: {exp}, 목표 {target}",
   "worldmap.resupply.owed": "남은 보상: {count}개",

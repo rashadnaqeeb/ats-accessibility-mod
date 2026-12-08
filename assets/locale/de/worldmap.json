@@ -64,6 +64,7 @@
     "one": "{count} Punkt zu viel",
     "other": "{count} Punkte zu viel"
   },
+  "worldmap.cycleend.animation": "Ein orangefarbener Strahl steigt aus der Schwelenden Stadt auf, die an der Seite eines Vulkans liegt. Blitze zucken über der Karte, dann wird alles dunkel. Blaue Sturmwolken bedecken die ganze Karte und kreisen um die Stadt, und eine Kuppel aus orangefarbenem Feuer hält sie fern. Flügel aus Feuer breiten sich von der Stadt aus, und das Bild wird schwarz.",
   "worldmap.cycleend.new": "Neuer Zyklus. {cycle}",
   "worldmap.cycleend.exp": "Erfahrung: {exp} von {target}",
   "worldmap.resupply.owed": "Verbleibende Belohnungen: {count}",

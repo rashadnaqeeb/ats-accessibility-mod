@@ -59,6 +59,7 @@
   "worldmap.embark.over_budget": {
     "other": "超支 {count} 点"
   },
+  "worldmap.cycleend.animation": "一道橙色光束从火山山腰的火山城升起。闪电划过地图上空，随后一切陷入黑暗。蓝色的风暴云覆盖整张地图，绕着城市旋转，一个橙色火焰穹顶将它们挡在外面。火焰之翼从城市展开，画面变黑。",
   "worldmap.cycleend.new": "新循环。{cycle}",
   "worldmap.cycleend.exp": "经验值：{exp}，升级需 {target}",
   "worldmap.resupply.owed": "剩余奖励：{count}",

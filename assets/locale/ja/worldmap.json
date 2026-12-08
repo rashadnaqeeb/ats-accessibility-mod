@@ -59,6 +59,7 @@
   "worldmap.embark.over_budget": {
     "other": "{count}ポイント超過"
   },
+  "worldmap.cycleend.animation": "火山の中腹にあるスモルダリング・シティから、オレンジ色の光の柱が立ちのぼる。マップの上で稲妻が光り、すべてが暗くなる。青い嵐の雲がマップ全体を覆って都市のまわりを渦巻き、オレンジ色の炎のドームがそれを防いでいる。都市から炎の翼が広がり、画面が真っ暗になる。",
   "worldmap.cycleend.new": "新たな周期。{cycle}",
   "worldmap.cycleend.exp": "経験値：{exp}、次のレベルは {target}",
   "worldmap.resupply.owed": "残りの報酬：{count}個",

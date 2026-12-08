@@ -64,6 +64,7 @@
     "one": "{count} ponto acima do limite",
     "other": "{count} pontos acima do limite"
   },
+  "worldmap.cycleend.animation": "Um raio laranja sobe da Cidade Escaldante, na encosta de um vulcão. Relâmpagos iluminam o mapa e depois tudo fica escuro. Nuvens de tempestade azuis cobrem o mapa inteiro e giram em torno da cidade, e uma cúpula de fogo laranja as mantém do lado de fora. Asas de fogo se abrem a partir da cidade e a imagem fica preta.",
   "worldmap.cycleend.new": "Novo Ciclo. {cycle}",
   "worldmap.cycleend.exp": "Experiência: {exp} de {target}",
   "worldmap.resupply.owed": "Recompensas restantes: {count}",

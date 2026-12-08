@@ -59,6 +59,7 @@
   "worldmap.embark.over_budget": {
     "other": "超出預算{count}點"
   },
+  "worldmap.cycleend.animation": "一道橙色光束從火山山腰的燻火城升起。閃電劃過地圖上空，隨後一切陷入黑暗。藍色的風暴雲覆蓋整張地圖，繞著城市旋轉，一個橙色火焰穹頂將它們擋在外面。火焰之翼從城市展開，畫面變黑。",
   "worldmap.cycleend.new": "新循環。{cycle}",
   "worldmap.cycleend.exp": "經驗值：{exp}，目標 {target}",
   "worldmap.resupply.owed": "剩餘獎勵：{count}",

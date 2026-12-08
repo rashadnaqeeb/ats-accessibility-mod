@@ -64,6 +64,7 @@
     "one": "{count} punto de más",
     "other": "{count} puntos de más"
   },
+  "worldmap.cycleend.animation": "Un rayo naranja se eleva desde la Ciudad Ardiente, en la ladera de un volcán. Los relámpagos iluminan el mapa y luego todo queda a oscuras. Nubes de tormenta azules cubren todo el mapa y giran alrededor de la ciudad, y una cúpula de fuego naranja las mantiene fuera. Unas alas de fuego se extienden desde la ciudad y la imagen se vuelve negra.",
   "worldmap.cycleend.new": "Nuevo ciclo. {cycle}",
   "worldmap.cycleend.exp": "Experiencia: {exp} de {target}",
   "worldmap.resupply.owed": "Recompensas restantes: {count}",
