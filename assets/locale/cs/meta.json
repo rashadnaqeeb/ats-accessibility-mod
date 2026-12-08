@@ -35,7 +35,6 @@
   "meta.profiles.new": "Nový profil",
   "meta.profiles.created": "Vytvořeno: {name}",
   "meta.profiles.losses": "prohry: {count}",
-  "meta.profiles.delete": "Smazat",
   "meta.daily.completed": "Dnes dokončeno",
   "meta.daily.unknown_species": "Neznámé druhy: {count}",
   "meta.layouts.unnamed": "Šablona {number}",

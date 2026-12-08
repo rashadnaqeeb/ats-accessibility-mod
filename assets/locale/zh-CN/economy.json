@@ -111,7 +111,6 @@
   "economy.payments.cant_pay": "{name} 不足，库存 {amount}",
   "economy.payments.auto_none": "无",
   "economy.payments.auto": "自动支付",
-  "economy.payments.penalty": "若未支付：{effect}",
   "economy.trade.taken_all": "{name}，已全部选择，{amount}",
   "economy.trade.removed": "{name}，已撤回 {amount}",
   "economy.stored": "库存 {amount}",

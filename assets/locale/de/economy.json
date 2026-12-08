@@ -115,7 +115,6 @@
   "economy.payments.cant_pay": "Nicht genug {name}, {amount} auf Lager",
   "economy.payments.auto_none": "Keine",
   "economy.payments.auto": "Automatische Zahlung",
-  "economy.payments.penalty": "Bei Nichtzahlung: {effect}",
   "economy.trade.taken_all": "{name}, alle {amount} ausgewählt",
   "economy.trade.removed": "{name}, {amount} entfernt",
   "economy.stored": "{amount} auf Lager",

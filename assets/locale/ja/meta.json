@@ -36,7 +36,6 @@
   "meta.profiles.new": "新規プロファイル",
   "meta.profiles.created": "{name}を作成",
   "meta.profiles.losses": "敗北 {count}回",
-  "meta.profiles.delete": "削除",
   "meta.daily.completed": "本日達成済み",
   "meta.daily.unknown_species": "不明な種族：{count}種類",
   "meta.layouts.unnamed": "テンプレート {number}",

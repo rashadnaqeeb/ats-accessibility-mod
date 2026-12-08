@@ -36,7 +36,6 @@
   "buildingscivic.port.category": "Kategoria planu budynku",
   "buildingscivic.port.no_blueprint": "Brak planu budynku w tej ekspedycji",
   "buildingscivic.port.blueprint": "Plan budynku",
-  "buildingscivic.port.pick_category": "Najpierw wybierz kategorię planu budynku",
   "buildingscivic.port.cancelled": "Ekspedycja przerwana",
   "buildingscivic.port.claimed": "Odebrano: {rewards}",
   "buildingscivic.port.claimed_nothing": "Odebrano, nic nie znaleziono",

@@ -110,7 +110,6 @@
   "economy.payments.cant_pay": "{name} ไม่พอ, มีอยู่ {amount}",
   "economy.payments.auto_none": "ไม่มี",
   "economy.payments.auto": "การชำระอัตโนมัติ",
-  "economy.payments.penalty": "หากไม่จ่าย: {effect}",
   "economy.trade.taken_all": "{name}, เลือกทั้งหมด {amount}",
   "economy.trade.removed": "{name}, นำออก {amount}",
   "economy.stored": "มีอยู่ {amount}",

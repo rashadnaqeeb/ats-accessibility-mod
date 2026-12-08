@@ -35,7 +35,6 @@
   "buildingscivic.port.category": "Categoria de Projeto",
   "buildingscivic.port.no_blueprint": "Nenhum Projeto nesta expedição",
   "buildingscivic.port.blueprint": "Projeto",
-  "buildingscivic.port.pick_category": "Escolha uma categoria de Projeto primeiro",
   "buildingscivic.port.cancelled": "Expedição cancelada",
   "buildingscivic.port.claimed": "Resgatado: {rewards}",
   "buildingscivic.port.claimed_nothing": "Expedição encerrada, nada encontrado",

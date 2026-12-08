@@ -37,7 +37,6 @@
   "buildingscivic.port.category": "Категория чертежа",
   "buildingscivic.port.no_blueprint": "В этой экспедиции чертежа нет",
   "buildingscivic.port.blueprint": "Чертёж",
-  "buildingscivic.port.pick_category": "Сначала выберите категорию чертежа",
   "buildingscivic.port.cancelled": "Экспедиция отменена",
   "buildingscivic.port.claimed": "Получено: {rewards}",
   "buildingscivic.port.claimed_nothing": "Экспедиция ничего не нашла",

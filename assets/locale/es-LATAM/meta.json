@@ -36,7 +36,6 @@
   "meta.profiles.new": "Nuevo perfil",
   "meta.profiles.created": "Perfil creado: {name}",
   "meta.profiles.losses": "derrotas: {count}",
-  "meta.profiles.delete": "Eliminar",
   "meta.daily.completed": "Completada hoy",
   "meta.daily.unknown_species": "Especies desconocidas: {count}",
   "meta.layouts.unnamed": "Plantilla {number}",

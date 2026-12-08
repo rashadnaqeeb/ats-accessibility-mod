@@ -35,7 +35,6 @@
   "meta.profiles.new": "Új profil",
   "meta.profiles.created": "Létrehozva: {name}",
   "meta.profiles.losses": "vereségek: {count}",
-  "meta.profiles.delete": "Törlés",
   "meta.daily.completed": "Ma már teljesítve",
   "meta.daily.unknown_species": "Ismeretlen fajok: {count}",
   "meta.layouts.unnamed": "{number}. sablon",

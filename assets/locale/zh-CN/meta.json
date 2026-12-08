@@ -36,7 +36,6 @@
   "meta.profiles.new": "新建个人资料",
   "meta.profiles.created": "已创建 {name}",
   "meta.profiles.losses": "失败次数：{count}",
-  "meta.profiles.delete": "删除",
   "meta.daily.completed": "今日已完成",
   "meta.daily.unknown_species": "未知物种：{count}",
   "meta.layouts.unnamed": "模板 {number}",

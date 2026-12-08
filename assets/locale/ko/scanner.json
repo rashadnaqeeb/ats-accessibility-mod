@@ -74,5 +74,5 @@
   "scanner.world.biome.unavailable": "{biome}, {reason}",
   "scanner.world.events": "세계 이벤트",
   "scanner.world.seals": "봉인",
-  "scanner.world.unknown": "미확인 장소"
+  "scanner.world.unknown": "관심 지점"
 }

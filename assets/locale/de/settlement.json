@@ -56,7 +56,6 @@
     "other": "{name}, {count} Mal"
   },
   "settlement.species.all": "Alle Spezies",
-  "settlement.species.col.threshold": "Entschlossenheit für Reputation",
   "settlement.species.col.housing": "Freier Wohnraum",
   "settlement.species.row": "Entschlossenheit {resolve}, {population} Dorfbewohner, {free} frei",
   "settlement.species.row.homeless": "{homeless} obdachlos",

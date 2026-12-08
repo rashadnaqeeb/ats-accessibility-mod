@@ -113,7 +113,6 @@
   "economy.payments.cant_pay": "Quantité insuffisante : {name}, {amount} en stock",
   "economy.payments.auto_none": "Aucun",
   "economy.payments.auto": "Paiement automatique",
-  "economy.payments.penalty": "En cas de non-paiement : {effect}",
   "economy.trade.taken_all": "{name}, tout sélectionné, {amount}",
   "economy.trade.removed": "{name}, {amount} retirés",
   "economy.stored": "{amount} en stock",

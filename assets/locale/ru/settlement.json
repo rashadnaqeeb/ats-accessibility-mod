@@ -57,7 +57,6 @@
     "many": "{name}, {count} раз"
   },
   "settlement.species.all": "Все расы",
-  "settlement.species.col.threshold": "Настрой для репутации",
   "settlement.species.col.housing": "Свободное жильё",
   "settlement.species.row": "настрой {resolve}, поселенцев {population}, свободных {free}",
   "settlement.species.row.homeless": "бездомных {homeless}",

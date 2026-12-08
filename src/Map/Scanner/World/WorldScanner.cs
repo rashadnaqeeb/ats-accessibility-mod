@@ -15,7 +15,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// - World events.
 	/// - Modifiers, positive and negative.
 	/// - Seals (the game shows these through the fog).
-	/// - Unknown places: the markers under the fog, which may be an event or a modifier.
+	/// - Points of interest: the markers under the fog, which may be an event or a modifier.
 	///
 	/// A hex is a <see cref="ScanPos"/> of the x and z of the game's cube coordinates.
 	/// </summary>

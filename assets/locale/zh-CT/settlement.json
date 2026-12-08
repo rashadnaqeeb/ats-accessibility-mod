@@ -55,7 +55,6 @@
     "other": "{name}，{count}層"
   },
   "settlement.species.all": "所有種族",
-  "settlement.species.col.threshold": "產生聲望所需信念",
   "settlement.species.col.housing": "住宅空位",
   "settlement.species.row": "信念 {resolve}，{population}名村民，{free}名可用",
   "settlement.species.row.homeless": "{homeless}名無家可歸",

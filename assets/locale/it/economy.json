@@ -113,7 +113,6 @@
   "economy.payments.cant_pay": "Non basta: {name}, in deposito {amount}",
   "economy.payments.auto_none": "Nessuno",
   "economy.payments.auto": "Pagamento automatico",
-  "economy.payments.penalty": "Se non paghi: {effect}",
   "economy.trade.taken_all": "{name}, tutto scelto: {amount}",
   "economy.trade.removed": "{name}, tolto {amount}",
   "economy.stored": "in deposito {amount}",

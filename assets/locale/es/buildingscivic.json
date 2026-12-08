@@ -35,7 +35,6 @@
   "buildingscivic.port.category": "Categoría de planos",
   "buildingscivic.port.no_blueprint": "Sin plano en esta expedición",
   "buildingscivic.port.blueprint": "Plano",
-  "buildingscivic.port.pick_category": "Elige primero una categoría de planos",
   "buildingscivic.port.cancelled": "Expedición cancelada",
   "buildingscivic.port.claimed": "Recogido: {rewards}",
   "buildingscivic.port.claimed_nothing": "Recogido, no había nada",

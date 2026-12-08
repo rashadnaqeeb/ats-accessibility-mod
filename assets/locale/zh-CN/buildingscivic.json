@@ -34,7 +34,6 @@
   "buildingscivic.port.category": "蓝图类别",
   "buildingscivic.port.no_blueprint": "本次探险无蓝图",
   "buildingscivic.port.blueprint": "蓝图",
-  "buildingscivic.port.pick_category": "请先选择蓝图类别",
   "buildingscivic.port.cancelled": "探险已取消",
   "buildingscivic.port.claimed": "已领取 {rewards}",
   "buildingscivic.port.claimed_nothing": "已领取，一无所获",

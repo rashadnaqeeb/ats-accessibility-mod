@@ -55,7 +55,7 @@
 	"buildingscivic.port.category": "Blueprint category",
 	"buildingscivic.port.no_blueprint": "No blueprint this expedition",
 	"buildingscivic.port.blueprint": "Blueprint",
-	"buildingscivic.port.pick_category": "Pick a blueprint category first",
+	"buildingscivic.port.pick_category": "@GameUI_PortPanel_ButtonTooltip_PickCategory Select Blueprint",
 	"buildingscivic.port.cancelled": "Expedition cancelled",
 	"buildingscivic.port.claimed": "Claimed {rewards}",
 	"buildingscivic.port.claimed_nothing": "Claimed, nothing found",

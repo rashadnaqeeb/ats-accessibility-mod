@@ -36,7 +36,6 @@
   "buildingscivic.port.category": "Kategorie nákresu",
   "buildingscivic.port.no_blueprint": "Výprava bez nákresu",
   "buildingscivic.port.blueprint": "Nákres",
-  "buildingscivic.port.pick_category": "Nejdřív vyber kategorii nákresu",
   "buildingscivic.port.cancelled": "Výprava zrušena",
   "buildingscivic.port.claimed": "Vyzvednuto: {rewards}",
   "buildingscivic.port.claimed_nothing": "Vyzvednuto, nic se nenašlo",

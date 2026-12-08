@@ -117,7 +117,6 @@
   "economy.payments.cant_pay": "Не хватает: {name}, на складе {amount}",
   "economy.payments.auto_none": "Нет",
   "economy.payments.auto": "Автоплатёж",
-  "economy.payments.penalty": "Если не оплатить: {effect}",
   "economy.trade.taken_all": "{name}, выбрано всё: {amount}",
   "economy.trade.removed": "{name}, убрано: {amount}",
   "economy.stored": "на складе {amount}",

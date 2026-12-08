@@ -111,7 +111,8 @@ namespace ATSAccessibility.Screens.Buildings {
 						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
 					.WithThing(() => water.good);
 			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithControlDetails(rainpunk.tankBar);
-			b.Line(rainpunk.blightBar, "blight", () => Loc.T("buildings.rainpunk.blight", new { percent = Mathf.RoundToInt(rainpunk.GetBlightBar() * 100f) }))
+			b.Line(rainpunk.blightBar, "blight", () => BuildingNodes.Fact(Loc.T("buildings.rainpunk.blight"),
+					Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.GetBlightBar() * 100f) })))
 				.WithControlDetails(rainpunk.blightBarTrigger);
 		}
 

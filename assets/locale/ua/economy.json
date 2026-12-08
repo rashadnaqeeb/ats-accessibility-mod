@@ -116,7 +116,6 @@
   "economy.payments.cant_pay": "Недостатньо: {name}, у сховищі {amount}",
   "economy.payments.auto_none": "Немає",
   "economy.payments.auto": "Автоплатіж",
-  "economy.payments.penalty": "Якщо не сплатити: {effect}",
   "economy.trade.taken_all": "{name}, вибрано все: {amount}",
   "economy.trade.removed": "{name}, прибрано {amount}",
   "economy.stored": "у сховищі {amount}",

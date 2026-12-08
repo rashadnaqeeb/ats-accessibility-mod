@@ -35,7 +35,6 @@
   "meta.profiles.new": "Новий профіль",
   "meta.profiles.created": "Створено: {name}",
   "meta.profiles.losses": "поразок: {count}",
-  "meta.profiles.delete": "Видалити",
   "meta.daily.completed": "Сьогодні завершено",
   "meta.daily.unknown_species": "Невідомих рас: {count}",
   "meta.layouts.unnamed": "Шаблон {number}",

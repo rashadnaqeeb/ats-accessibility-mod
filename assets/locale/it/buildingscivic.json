@@ -35,7 +35,6 @@
   "buildingscivic.port.category": "Categoria del progetto",
   "buildingscivic.port.no_blueprint": "Nessun progetto in questa spedizione",
   "buildingscivic.port.blueprint": "Progetto",
-  "buildingscivic.port.pick_category": "Scegli prima una categoria di progetti",
   "buildingscivic.port.cancelled": "Spedizione annullata",
   "buildingscivic.port.claimed": "Ricompense riscattate: {rewards}",
   "buildingscivic.port.claimed_nothing": "Spedizione chiusa, non è stato trovato nulla",

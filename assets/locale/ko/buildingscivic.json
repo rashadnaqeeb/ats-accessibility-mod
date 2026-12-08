@@ -34,7 +34,6 @@
   "buildingscivic.port.category": "설계도 범주",
   "buildingscivic.port.no_blueprint": "이번 원정은 설계도 없음",
   "buildingscivic.port.blueprint": "설계도",
-  "buildingscivic.port.pick_category": "설계도 범주를 먼저 선택하세요",
   "buildingscivic.port.cancelled": "원정 취소됨",
   "buildingscivic.port.claimed": "획득: {rewards}",
   "buildingscivic.port.claimed_nothing": "수령 완료, 찾은 것 없음",

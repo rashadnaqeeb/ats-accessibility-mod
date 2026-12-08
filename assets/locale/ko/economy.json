@@ -111,7 +111,6 @@
   "economy.payments.cant_pay": "{name} 부족, 재고 {amount}",
   "economy.payments.auto_none": "없음",
   "economy.payments.auto": "자동 지불",
-  "economy.payments.penalty": "납부하지 않으면: {effect}",
   "economy.trade.taken_all": "{name}, {amount}개 모두 선택",
   "economy.trade.removed": "{name}, {amount}개 뺌",
   "economy.stored": "재고 {amount}",

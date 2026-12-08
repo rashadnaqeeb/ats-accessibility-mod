@@ -34,7 +34,6 @@
   "buildingscivic.port.category": "Plan kategorisi",
   "buildingscivic.port.no_blueprint": "Bu keşif seferinde plan yok",
   "buildingscivic.port.blueprint": "Plan",
-  "buildingscivic.port.pick_category": "Önce bir plan kategorisi seç",
   "buildingscivic.port.cancelled": "Keşif seferi iptal edildi",
   "buildingscivic.port.claimed": "Alındı: {rewards}",
   "buildingscivic.port.claimed_nothing": "Alındı, hiçbir şey bulunamadı",

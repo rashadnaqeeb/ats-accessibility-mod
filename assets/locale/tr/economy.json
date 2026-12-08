@@ -112,7 +112,6 @@
   "economy.payments.cant_pay": "{name} yetersiz, depoda {amount}",
   "economy.payments.auto_none": "Yok",
   "economy.payments.auto": "Otomatik ödeme",
-  "economy.payments.penalty": "Ödenmezse: {effect}",
   "economy.trade.taken_all": "{name}, tamamı seçildi: {amount}",
   "economy.trade.removed": "{name}, {amount} çıkarıldı",
   "economy.stored": "depoda {amount}",

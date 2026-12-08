@@ -115,7 +115,6 @@
   "economy.payments.cant_pay": "Nedostatek: {name}, na skladě {amount}",
   "economy.payments.auto_none": "Vypnuto",
   "economy.payments.auto": "Automatická platba",
-  "economy.payments.penalty": "Při nezaplacení: {effect}",
   "economy.trade.taken_all": "{name}, vybráno vše, {amount}",
   "economy.trade.removed": "{name}, odebráno {amount}",
   "economy.stored": "na skladě {amount}",

@@ -36,7 +36,6 @@
   "meta.profiles.new": "โปรไฟล์ใหม่",
   "meta.profiles.created": "สร้าง {name} แล้ว",
   "meta.profiles.losses": "แพ้: {count}",
-  "meta.profiles.delete": "ลบ",
   "meta.daily.completed": "วันนี้สำเร็จแล้ว",
   "meta.daily.unknown_species": "เผ่าพันธุ์ที่ไม่รู้จัก: {count}",
   "meta.layouts.unnamed": "เทมเพลต {number}",

@@ -116,7 +116,6 @@
   "economy.payments.cant_pay": "Za mało: {name}, w magazynie {amount}",
   "economy.payments.auto_none": "Brak",
   "economy.payments.auto": "Automatyczna Płatność",
-  "economy.payments.penalty": "W razie braku zapłaty: {effect}",
   "economy.trade.taken_all": "{name}, wybrano wszystko: {amount}",
   "economy.trade.removed": "{name}, usunięto {amount}",
   "economy.stored": "w magazynie {amount}",

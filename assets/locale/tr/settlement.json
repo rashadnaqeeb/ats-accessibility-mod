@@ -55,7 +55,6 @@
     "other": "{name}, {count} kez"
   },
   "settlement.species.all": "Tüm türler",
-  "settlement.species.col.threshold": "İtibar eşiği",
   "settlement.species.col.housing": "Boş barınma yeri",
   "settlement.species.row": "memnuniyet {resolve}, {population} köylü, {free} müsait",
   "settlement.species.row.homeless": "{homeless} evsiz",

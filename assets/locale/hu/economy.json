@@ -115,7 +115,6 @@
   "economy.payments.cant_pay": "Nincs elég: {name}, raktárban {amount}",
   "economy.payments.auto_none": "Nincs",
   "economy.payments.auto": "Automatikus fizetés",
-  "economy.payments.penalty": "Ha nem fizetsz: {effect}",
   "economy.trade.taken_all": "{name}, mind kiválasztva, {amount}",
   "economy.trade.removed": "{name}, visszavonva {amount}",
   "economy.stored": "raktárban {amount}",

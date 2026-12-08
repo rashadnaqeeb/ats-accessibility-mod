@@ -34,7 +34,6 @@
   "buildingscivic.port.category": "設計図のカテゴリ",
   "buildingscivic.port.no_blueprint": "今回の探索は設計図なし",
   "buildingscivic.port.blueprint": "設計図",
-  "buildingscivic.port.pick_category": "先に設計図のカテゴリを選択してください",
   "buildingscivic.port.cancelled": "探索を中止",
   "buildingscivic.port.claimed": "獲得：{rewards}",
   "buildingscivic.port.claimed_nothing": "受け取り完了、発見物なし",

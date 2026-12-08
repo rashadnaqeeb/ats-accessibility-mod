@@ -56,7 +56,6 @@
     "other": "{name}, {count} volte"
   },
   "settlement.species.all": "Tutte le specie",
-  "settlement.species.col.threshold": "Determinazione per la reputazione",
   "settlement.species.col.housing": "Alloggi liberi",
   "settlement.species.row": "determinazione {resolve}, abitanti {population}, liberi {free}",
   "settlement.species.row.homeless": "senza casa {homeless}",

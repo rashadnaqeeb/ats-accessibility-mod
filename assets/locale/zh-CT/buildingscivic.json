@@ -34,7 +34,6 @@
   "buildingscivic.port.category": "藍圖類別",
   "buildingscivic.port.no_blueprint": "本次遠征沒有藍圖",
   "buildingscivic.port.blueprint": "藍圖",
-  "buildingscivic.port.pick_category": "請先選擇藍圖類別",
   "buildingscivic.port.cancelled": "遠征已取消",
   "buildingscivic.port.claimed": "已領取：{rewards}",
   "buildingscivic.port.claimed_nothing": "已領取，一無所獲",

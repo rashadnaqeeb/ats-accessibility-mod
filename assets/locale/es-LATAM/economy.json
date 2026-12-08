@@ -112,7 +112,6 @@
   "economy.payments.cant_pay": "No alcanza: {name}, {amount} en almacén",
   "economy.payments.auto_none": "No",
   "economy.payments.auto": "Pago automático",
-  "economy.payments.penalty": "Si no se paga: {effect}",
   "economy.trade.taken_all": "{name}, eliges todo: {amount}",
   "economy.trade.removed": "{name}, quitas {amount}",
   "economy.stored": "{amount} en almacén",

@@ -56,7 +56,7 @@ Two things to know about the order:
 - World Events.
 - Modifiers: positive and negative.
 - Seals. The game shows these through the fog, so the scanner does too.
-- Unknown Places: the markers under the fog. The game does not say whether one is an event or a modifier, and neither does the scanner.
+- Points of Interest: the markers under the fog. The game does not say whether one is an event or a modifier, and neither does the scanner.
 
 ### Custom categories
 

@@ -111,7 +111,6 @@
   "economy.payments.cant_pay": "{name}が不足、在庫 {amount}",
   "economy.payments.auto_none": "なし",
   "economy.payments.auto": "自動支払い",
-  "economy.payments.penalty": "未払いの場合：{effect}",
   "economy.trade.taken_all": "{name}、{amount}個すべて受け取りに追加",
   "economy.trade.removed": "{name}、{amount}個取り消し",
   "economy.stored": "在庫 {amount}",

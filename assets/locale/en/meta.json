@@ -62,7 +62,7 @@
 	"meta.profiles.new": "New profile",
 	"meta.profiles.created": "Created {name}",
 	"meta.profiles.losses": "losses: {count}",
-	"meta.profiles.delete": "Delete",
+	"meta.profiles.delete": "@MenuUI_ProfilesPopup_RemoveButton_Tooltip Remove Profile",
 	"meta.daily.title": "@WorldUI_DailyChallenge_Header Daily Expedition",
 	"meta.daily.completed": "Completed today",
 	"meta.daily.unknown_species": "Unknown species: {count}",

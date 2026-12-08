@@ -35,7 +35,6 @@
   "meta.profiles.new": "Novo perfil",
   "meta.profiles.created": "Perfil criado: {name}",
   "meta.profiles.losses": "derrotas: {count}",
-  "meta.profiles.delete": "Excluir",
   "meta.daily.completed": "Concluída hoje",
   "meta.daily.unknown_species": "Espécies desconhecidas: {count}",
   "meta.layouts.unnamed": "Modelo {number}",

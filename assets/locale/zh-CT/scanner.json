@@ -74,5 +74,5 @@
   "scanner.world.biome.unavailable": "{biome}，{reason}",
   "scanner.world.events": "世界事件",
   "scanner.world.seals": "封印",
-  "scanner.world.unknown": "未知地點"
+  "scanner.world.unknown": "事件點"
 }

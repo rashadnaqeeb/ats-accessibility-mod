@@ -56,7 +56,6 @@
     "other": "{name}, {count} vezes"
   },
   "settlement.species.all": "Todas as espécies",
-  "settlement.species.col.threshold": "Determinação para Reputação",
   "settlement.species.col.housing": "Moradia livre",
   "settlement.species.row": "Determinação {resolve}, aldeões {population}, livres {free}",
   "settlement.species.row.homeless": "sem teto {homeless}",

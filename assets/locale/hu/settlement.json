@@ -57,7 +57,6 @@
   },
   "settlement.species.name": "Fajok",
   "settlement.species.all": "Minden faj",
-  "settlement.species.col.threshold": "Eltökéltség a Hírnévhez",
   "settlement.species.col.housing": "Szabad szállás",
   "settlement.species.row": "Eltökéltség {resolve}, {population} falusi, {free} szabad",
   "settlement.species.row.homeless": "{homeless} hajléktalan",

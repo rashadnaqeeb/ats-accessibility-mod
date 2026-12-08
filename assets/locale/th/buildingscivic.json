@@ -34,7 +34,6 @@
   "buildingscivic.port.category": "หมวดหมู่พิมพ์เขียว",
   "buildingscivic.port.no_blueprint": "การสำรวจนี้ไม่มีพิมพ์เขียว",
   "buildingscivic.port.blueprint": "พิมพ์เขียว",
-  "buildingscivic.port.pick_category": "เลือกหมวดหมู่พิมพ์เขียวก่อน",
   "buildingscivic.port.cancelled": "ยกเลิกการสำรวจแล้ว",
   "buildingscivic.port.claimed": "ได้รับ {rewards}",
   "buildingscivic.port.claimed_nothing": "รับแล้ว ไม่พบอะไร",

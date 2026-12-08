@@ -206,7 +206,7 @@ While choosing:
 - Enter: apply. With only the first corner set, it uses the cursor as the opposite corner. If that would open a glade, the mod warns you, and Enter again confirms.
 - Escape: cancel.
 
-A woodcutters' camp also has a part called Trees to cut. There you choose whether it avoids glades or cuts only marked trees.
+A woodcutters' camp also has a part called Mode. There you choose whether it avoids glades or cuts only marked trees.
 
 ### Bookmarks
 
@@ -347,7 +347,7 @@ The world map is made of hexes. The arrow keys do not move on it.
 
 Hold Alt with T, S, R or L to hear the same inside a menu.
 
-The scanner works here too, with settlements, biomes, world events, modifiers, seals and unknown places.
+The scanner works here too, with settlements, biomes, world events, modifiers, seals and points of interest.
 
 Tab enters the HUD: Royal Resupply when it waits, the cycle, tracked deeds, the cycle's effects, seals, Citadel resources, the tutorials, and Game screens with the Smoldering City, the daily expedition and the training expedition.
 

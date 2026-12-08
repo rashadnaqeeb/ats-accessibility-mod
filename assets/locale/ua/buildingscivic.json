@@ -37,7 +37,6 @@
   "buildingscivic.port.category": "Категорія креслення",
   "buildingscivic.port.no_blueprint": "У цій експедиції немає креслення",
   "buildingscivic.port.blueprint": "Креслення",
-  "buildingscivic.port.pick_category": "Спершу виберіть категорію креслення",
   "buildingscivic.port.cancelled": "Експедицію скасовано",
   "buildingscivic.port.claimed": "Отримано: {rewards}",
   "buildingscivic.port.claimed_nothing": "Забрано, нічого не знайдено",

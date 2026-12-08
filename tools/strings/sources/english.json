@@ -193,6 +193,7 @@
   "138dd5a775835cf9": "{relic}, in {time}: {effects}",
   "13a22671e857eed6": "Newcomers, arriving in {time}",
   "13a29a7012e12ff1": "Select the hex",
+  "13f51af29a271446": "constant delivery",
   "140bedbf9c3f6d56": "none",
   "1410d03efecb07cd": "ready to deliver",
   "14493f5f5470ed48": "locked",
@@ -434,7 +435,6 @@
     "other": "{count} Purging Fire"
   },
   "2a0c1f141ca1a4bb": "{press} removes all woodcutters, {secondary} assigns one",
-  "2aa2ad7b7507a891": "If unpaid: {effect}",
   "2aacc49a726ce4d9": "Move cursor north-east",
   "2ab52f923e088d0b": "Announce",
   "2ae2d4056e8df2a8": "Next update",
@@ -621,6 +621,7 @@
     "one": "{count} Haunted Market",
     "other": "{count} Haunted Markets"
   },
+  "3ec47e51dc4bd2b6": "Points of Interest",
   "3edc7b5cbb4a596d": "No free workers",
   "3f49dbbfe051cb20": "space",
   "3f4e720f1ce1f833": "{key} is used for searching in menus. Press another key",
@@ -664,7 +665,6 @@
     "one": "{count} dangerous",
     "other": "{count} dangerous"
   },
-  "428d515bef53dcf4": "transport queued",
   "42b32a3e0351305c": "Maximum neighboring towns selected",
   "42ba1e3037167eb6": "Lowest priority",
   "42ba2b151818b415": "will start leaving",
@@ -749,7 +749,6 @@
     "other": "{count} Wormtongue Nests (Small)"
   },
   "4850b174b713d88c": "Required",
-  "485aca0825a4ec77": "auto-deliver on",
   "48d2278d84eb667b": "northeast",
   "49201126feeececa": {
     "one": "{count} Haunted Small Farm",
@@ -758,6 +757,7 @@
   "494429d568a1252b": "{count} {direction}",
   "49516c7057d9f483": "{name} active",
   "4962394136f78869": "Forest exploration is essential, and marking too many trees can slow you down. Press {mark} on a marked tree on the map to unmark it.",
+  "499263a78839f23d": "delivery forced",
   "49c266baaaa70981": "Search",
   "49c3ba355c7edab7": "Seal fragments: {amount}",
   "4a2d9e07432fc8c1": {
@@ -1093,7 +1093,6 @@
   "696f52e5d1794d1b": "Blueprint",
   "6973dddd3ef9cb6a": "blocked",
   "69fb034e1d9b1055": "{name}, all {amount} selected",
-  "6a06fa3455f6f60e": "Cornerstone pick",
   "6a21703e85cd18c0": "Press {next} until {stop}, then {press} on {line}.",
   "6a5a93e77789ca29": "Changes, {time}",
   "6ab44baaad38b3e8": {
@@ -1148,7 +1147,6 @@
     "one": "{count} star",
     "other": "{count} stars"
   },
-  "70aad6762ceed8b2": "Pick order",
   "70ec6c6fcb600294": "{price} on credit",
   "710083bce246f90d": "Previous building",
   "710e24a679ff21c7": "{name}, {price} {currency}, {discount}",
@@ -1246,7 +1244,6 @@
   "78cbc872d873c8d4": "Numpad 0",
   "78f72b9326259029": "not enough",
   "790f5dfff0cec7ee": "{index} of {total}",
-  "796baaa691de04c4": "Pick a blueprint category first",
   "796efc9a6ddb7dd4": "Ready to deliver",
   "799c269135742a36": "Controls",
   "79f8c39229601e65": "{name}, {grade}",
@@ -1861,6 +1858,7 @@
   "b7db43263060ba4a": "Total {value}",
   "b7ed8245ce214dcd": "Experience: {exp} of {target}",
   "b86d11af79188e58": "Down",
+  "b87b4be21c42e5b2": "Choose a cornerstone",
   "b890387da0b93114": {
     "one": "{count} Scribe",
     "other": "{count} Scribes"
@@ -1968,7 +1966,6 @@
   "c2aaefab7732708e": "Owned upgrades",
   "c2e2dc33ffa68a0f": "Quick summary, from anywhere",
   "c2e98b2756bdec7c": "List available keys",
-  "c33587e62b14a6c0": "Resolve for reputation",
   "c339bf736e4a210b": "Perks",
   "c352dcada2e34880": {
     "one": "{count} Dewberry Bush (Large)",
@@ -2226,7 +2223,6 @@
     "one": "{count} Salt",
     "other": "{count} Salt"
   },
-  "dd11607d505a07db": "Blightrot: {percent}%",
   "dd3ae19575a80e15": "{name}: {way}",
   "ddbd1f4a8b2bf3ac": "Scanner: return cursor to where it was before the jump",
   "ddd1bb4f5284b0ab": "Game speed 1x, 1.5x, 2x, 3x",
@@ -2240,7 +2236,6 @@
     "one": "{count} Distillery",
     "other": "{count} Distilleries"
   },
-  "df1359d0185c7bbb": "Unknown Places",
   "df31d1ce73744c9e": "Hostility decreased to level {level}",
   "df498282bede20a9": "Includes",
   "dfbb0c8007d1698f": {
@@ -2343,7 +2338,6 @@
   "e68403e1e0e173a2": "Welcome to Against the Storm! You are now in tutorial mode. You can press Continue to dismiss these tutorial boxes, though you will have to wait for the animations to finish. Now, explore your new settlement with the arrow keys.",
   "e6f7a57919de9fb2": "Cycle info",
   "e6fa3678b748a8fe": "Stage {number}",
-  "e72dc84977292198": "Bait",
   "e735cebe2fb78300": {
     "one": "{count} Ancient Tablet",
     "other": "{count} Ancient Tablets"
@@ -2448,7 +2442,6 @@
     "other": "{count} service buildings"
   },
   "f121a28fa9c6f0e9": "Next building",
-  "f12cdcb395a7af14": "Trees to cut",
   "f12f059791572157": "Sells for {value} {currency}",
   "f144a3e6da53871b": "Backslash",
   "f144dcc35b208233": "{index} of {count}",

@@ -35,7 +35,6 @@
   "buildingscivic.port.category": "Entwurfskategorie",
   "buildingscivic.port.no_blueprint": "Kein Entwurf bei dieser Expedition",
   "buildingscivic.port.blueprint": "Entwurf",
-  "buildingscivic.port.pick_category": "Erst eine Entwurfskategorie wählen",
   "buildingscivic.port.cancelled": "Expedition abgebrochen",
   "buildingscivic.port.claimed": "Erhalten: {rewards}",
   "buildingscivic.port.claimed_nothing": "Eingefordert, nichts gefunden",

@@ -73,5 +73,5 @@
   "scanner.world.biome.unavailable": "{biome}, {reason}",
   "scanner.world.events": "อีเวนต์โลก",
   "scanner.world.seals": "ผนึก",
-  "scanner.world.unknown": "สถานที่ที่ไม่รู้จัก"
+  "scanner.world.unknown": "จุดสนใจ"
 }

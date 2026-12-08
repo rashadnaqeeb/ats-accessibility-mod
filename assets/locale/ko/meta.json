@@ -36,7 +36,6 @@
   "meta.profiles.new": "새 프로필",
   "meta.profiles.created": "생성됨: {name}",
   "meta.profiles.losses": "패배 {count}회",
-  "meta.profiles.delete": "삭제",
   "meta.daily.completed": "오늘 완료함",
   "meta.daily.unknown_species": "알 수 없는 종족: {count}",
   "meta.layouts.unnamed": "템플릿 {number}",

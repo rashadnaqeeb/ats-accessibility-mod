@@ -57,7 +57,6 @@
     "other": "{name}, {count} krát"
   },
   "settlement.species.all": "Všechny druhy",
-  "settlement.species.col.threshold": "Práh reputace",
   "settlement.species.col.housing": "Volné bydlení",
   "settlement.species.row": "odhodlání {resolve}, vesničané {population}, volní {free}",
   "settlement.species.row.homeless": "bez domova {homeless}",

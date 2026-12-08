@@ -121,5 +121,5 @@
 	"scanner.world.modifiers.positive": "@WorldUI_ModifierPickPopup_Type_Positive Positive",
 	"scanner.world.modifiers.negative": "@WorldUI_ModifierPickPopup_Type_Negative Negative",
 	"scanner.world.seals": "Seals",
-	"scanner.world.unknown": "Unknown Places"
+	"scanner.world.unknown": "Points of Interest"
 }

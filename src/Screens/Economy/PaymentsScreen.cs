@@ -83,7 +83,7 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginGroup(Id(state, "payment"), Land(head));
 			b.AddItem(Id(state, "pay"), Land(Pay(popup, state, owed)));
 			b.AddItem(Id(state, "auto"), Land(Auto(popup, state)));
-			var penalty = GraphNodes.Text(() => Loc.T("economy.payments.penalty", new { effect = OrderRenderer.RewardLine(slot.penalty.model) }))
+			var penalty = GraphNodes.Text(() => Buildings.BuildingNodes.Fact(Loc.T("economy.payments.penalty"), OrderRenderer.RewardLine(slot.penalty.model)))
 				.With(GraphNodes.TooltipPart(() => slot.penalty.model.Description))
 				.WithThing(() => slot.penalty.model);
 			b.AddItem(Id(state, "penalty"), Land(penalty));

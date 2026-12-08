@@ -70,7 +70,7 @@
 	"settlement.species.all": "All species",
 	"settlement.species.col.resolve": "@GameUI_RaceResolveBarTooltip_MainHeader Resolve",
 	"settlement.species.col.target": "@GameUI_RaceResolveBarTooltip_TargetResolve Future Resolve",
-	"settlement.species.col.threshold": "Resolve for reputation",
+	"settlement.species.col.threshold": "@GameUI_RaceResolveBarTooltip_ReputationThreshold Reputation Threshold",
 	"settlement.species.col.population": "@GameUI_RaceSlotTooltip_Population Population",
 	"settlement.species.col.free": "@GameUI_RaceSlotTooltip_FreeWorkers Free workers",
 	"settlement.species.col.homeless": "@GameUI_RaceSlot_HomelessCounterTooltip_Desc Homeless",
