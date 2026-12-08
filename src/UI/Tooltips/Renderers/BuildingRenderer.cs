@@ -244,25 +244,48 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
-		/// <summary>What a blueprint would let the settlement make or serve that nothing it has
-		/// does, for the pick's own line: "new: Pipes, Parts, cannot produce". Null when nothing.</summary>
-		public static string NewProducts(BuildingModel model) {
-			if (model == null || !GameData.InSettlement) return null;
-			var owned = model is WorkshopModel ? OwnedWorkshopGrades() : model is InstitutionModel ? OwnedInstitutionGrades() : null;
-			if (owned == null) return null;
-			HashSet<string> goods = null;
-			var names = new List<string>();
+		/// <summary>A blueprint for the lists it is picked from. A workshop is its recipes, each against
+		/// the best the settlement has: "Barrels, 3 stars, new. Coats, 2 stars, better, you have 1 star,
+		/// cannot produce. Rain engine: Clearance Water". Anything else is its card's description, and
+		/// for a service building the needs nothing else serves.</summary>
+		public static string Blueprint(BuildingModel model) {
+			if (model == null) return null;
+			string card = model.ListDescription;
+			if (!GameData.InSettlement) return Plain(card);
+			if (!(model is WorkshopModel workshop)) return Controls.Spoken.Join(Plain(card), NewServices(model as InstitutionModel));
+			var owned = OwnedWorkshopGrades();
+			var goods = Producible.With(workshop);
+			var lines = new List<string>();
 			foreach (object recipe in Recipes.Of(model)) {
 				var good = Recipes.Product(recipe, out _);
+				var grade = Recipes.Grade(recipe);
+				if (good == null) continue;
+				string name = good.displayName.Text;
+				if (grade != null) name = Loc.T("tooltips.recipe.name_grade", new { name, grade = Icons.Stars(grade.level) });
+				name = Compared(recipe, name, owned);
+				if (recipe is WorkshopRecipeModel made && !Producible.Can(made, goods)) name = Loc.T("tooltips.building.cannot_produce", new { recipe = name });
+				lines.Add(name);
+			}
+			if (lines.Count == 0) return Plain(card);
+			// The card ends with its engine's water.
+			if (workshop.rainpunk != null) {
+				string last = null;
+				foreach (string paragraph in TextUtil.Paragraphs(card)) last = TextUtil.StripRichText(paragraph);
+				if (last != null && last.Contains(TextUtil.StripRichText(workshop.rainpunk.water.displayName.Text))) lines.Add(last.TrimEnd('.', ' '));
+			}
+			return string.Join(". ", lines);
+		}
+
+		// Sentences, with more after them: without the last full stop.
+		private static string Plain(string card) => EffectFacts.OneLine(card)?.TrimEnd().TrimEnd('.');
+
+		private static string NewServices(InstitutionModel model) {
+			if (model == null) return null;
+			var owned = OwnedInstitutionGrades();
+			var names = new List<string>();
+			foreach (object recipe in Recipes.Of(model)) {
 				var need = Recipes.Need(recipe);
-				string made = good?.Name ?? need?.Name;
-				if (made == null || owned.ContainsKey(made)) continue;
-				string name = good != null ? good.displayName.Text : need.DisplayName;
-				if (recipe is WorkshopRecipeModel workshop) {
-					if (goods == null) goods = Producible.With((WorkshopModel)model);
-					if (!Producible.Can(workshop, goods)) name = Loc.T("tooltips.building.cannot_produce", new { recipe = name });
-				}
-				if (!names.Contains(name)) names.Add(name);
+				if (need != null && !owned.ContainsKey(need.Name) && !names.Contains(need.DisplayName)) names.Add(need.DisplayName);
 			}
 			return names.Count == 0 ? null : Loc.T("tooltips.building.new_products", new { products = string.Join(", ", names) });
 		}

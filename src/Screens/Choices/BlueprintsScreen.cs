@@ -10,9 +10,9 @@ namespace ATSAccessibility.Screens.Choices {
 	/// The blueprint pick (the game's ReputationRewardsPopup). Two Tab stops: the blueprints on
 	/// offer, then Reroll, the extra option, the Twitch poll and Close.
 	///
-	/// A blueprint reads as its name and the card's own description (for a workshop, what it
-	/// makes), and says when an order asks for it. Space gives the building's page, where each
-	/// recipe says whether it is new or better than what the player has. Right of a blueprint is
+	/// A blueprint reads as its name, whether an order asks for it, and what it gives
+	/// (<see cref="BuildingRenderer.Blueprint"/>). Space gives the building's page, with its cost and
+	/// the recipes' ingredients. Right of a blueprint is
 	/// the card's button for its encyclopedia page, where the card has one.
 	/// </summary>
 	public sealed class BlueprintsScreen: PopupScreen<ReputationRewardsPopup> {
@@ -25,8 +25,7 @@ namespace ATSAccessibility.Screens.Choices {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				b.StartRow();
 				b.Button(slot.button, () => slot.nameText.text)
-					.WithValue(() => Value(slot))
-					.WithValue(() => BuildingRenderer.NewProducts(slot.model), live: false)
+					.WithValue(() => Value(slot), live: false)
 					.WithThing(() => slot.model)
 					.WithPick(slot.button, slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup));
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
@@ -45,14 +44,13 @@ namespace ATSAccessibility.Screens.Choices {
 			b.Close(popup.hideButton);
 		}
 
-		// What the card says under the name, and the marker of a building an order asks for.
+		// The marker of a building an order asks for, and what the blueprint gives.
 		private static string Value(ReputationRewardSlot slot) => Spoken.Join(new[] {
-			// Sentences, with more after them: without the last full stop.
-			TextUtil.StripRichText(slot.descText.text)?.TrimEnd().TrimEnd('.'),
 			slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null,
+			BuildingRenderer.Blueprint(slot.model),
 		});
 
-		private static string Line(ReputationRewardSlot slot) => Spoken.Join(new[] { slot.nameText.text, Value(slot), BuildingRenderer.NewProducts(slot.model) });
+		private static string Line(ReputationRewardSlot slot) => Spoken.Join(new[] { slot.nameText.text, Value(slot) });
 
 		private static UnityEngine.Component First(ReputationRewardsPopup popup) {
 			foreach (var slot in popup.slots)

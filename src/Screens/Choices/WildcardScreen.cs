@@ -32,10 +32,16 @@ namespace ATSAccessibility.Screens.Choices {
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				b.StartRow();
-				b.Toggle(slot.button, () => popup.picks.Contains(slot.model), () => slot.nameText.text)
+				var node = b.Toggle(slot.button, () => popup.picks.Contains(slot.model), () => slot.nameText.text)
 					.WithValue(() => slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null)
-					.WithValue(() => BuildingRenderer.NewProducts(slot.model), live: false)
+					.WithValue(() => BuildingRenderer.Blueprint(slot.model), live: false)
 					.WithThing(() => slot.model);
+				// How many are marked now, after each one.
+				var state = node.StateText;
+				node.StateText = () => {
+					string now = state?.Invoke();
+					return string.IsNullOrEmpty(now) ? now : Spoken.Join(now, popup.picksText.text);
+				};
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}
