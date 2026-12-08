@@ -41,7 +41,6 @@ namespace ATSAccessibility.Map {
 		private object _map;           // the loaded map this screen last stood on
 		private bool _arriving;        // the next focus is the first on a newly loaded map
 		private bool _returning;       // focus just came back from a covering screen: "Map" may be owed
-		private MapMode _modeWhenCovered; // the mode that was active when the map lost the focus
 		private int _hudEmptyFrames;   // frames in a row the HUD has held the focus with nothing in it
 		private float _mapOwedAt = -1; // when "Map" is due after an emptied HUD let go; -1 for none
 
@@ -182,19 +181,14 @@ namespace ATSAccessibility.Map {
 		public override void OnUnfocus() {
 			_returning = false;
 			_mapOwedAt = -1;
-			_modeWhenCovered = _modes.Current;
 		}
 
 		public override void OnUpdate() {
 			if (_returning) {
 				_returning = false;
-				// Not into a mode that started while the map was covered either (the game entered
-				// its moving mode from a panel): the mode's own line ("Moving Crude Workstation") has
-				// just said where the player is. A mode that was already on before says nothing on
-				// the way back, so "Map" is still owed.
-				bool modeJustStarted = _modes.Active && !ReferenceEquals(_modes.Current, _modeWhenCovered);
-				if (!HudFocused && !modeJustStarted) OweMap(MapOwedAfterReturn, dropOnLock: false);
-				_modeWhenCovered = null;
+				// Not into a mode (placing, moving, marking trees): the player is still in it, and
+				// "Map" would say it had ended.
+				if (!HudFocused && !_modes.Active) OweMap(MapOwedAfterReturn, dropOnLock: false);
 			}
 			ReleaseEmptyHud();
 			SayOwedMap();
