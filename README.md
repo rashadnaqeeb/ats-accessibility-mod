@@ -166,13 +166,13 @@ Roads and farm fields are laid between two points. Space marks the start, Space 
 - M: move it. Arrows choose the place, Space or Enter puts it down, Escape cancels. If moving costs goods, press twice to confirm.
 - R, Shift+R and F: rotate and mirror it where it stands.
 - C: place another one, turned the same way.
-- Ctrl+P: deactivate or activate it.
+- Ctrl+D: deactivate or activate it.
 - Shift+Space: destroy it. The game asks first. This also removes gathering nodes, fishing ponds and geysers.
 - E: where its entrance is.
 - D: what it reaches. Gathering camps name the resources in range, production buildings their suppliers and the nearest warehouse, houses their hearth. On a tree, node, pond or fertile soil, D says which of your buildings reach it.
-- Alt+D: Blightrot Cysts here, or the way to the nearest ones, with the total and the predicted corruption.
-- P: Rain Engines here, or the way to the nearest running ones.
-- Shift+P: stop the engines here.
+- B: Blightrot Cysts here, or the way to the nearest ones, with the total and the predicted corruption.
+- Alt+P: Rain Engines here, or the way to the nearest running ones.
+- Ctrl+P: stop the engines here.
 
 ### Workers
 

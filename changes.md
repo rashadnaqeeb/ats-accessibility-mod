@@ -13,7 +13,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
 - While placing a building, each tile says what is in the way, if anything is.
 - Roads and farm fields can be laid in a line or area, by marking two points.
-- On a building: C places another, Ctrl+P deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
+- On a building: C places another, Ctrl+D deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
 - A building's background sound keeps playing while the game is paused.
 - Opening a glade tells you what is in it.
 - You are told when an order is ready to deliver.

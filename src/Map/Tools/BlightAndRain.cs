@@ -10,19 +10,19 @@ namespace ATSAccessibility.Map.Tools {
 	/// Blight and rain engines from the map, where a sighted player has the game's highlight
 	/// overlays:
 	///
-	/// - Alt+D: the blight cysts of the building under the cursor, or else the nearest building
+	/// - B: the blight cysts of the building under the cursor, or else the nearest building
 	///   that has any and the way to it, with the settlement's total and the predicted corruption.
-	/// - P: the rain engines of the workshop under the cursor, or else the nearest workshop whose
+	/// - Alt+P: the rain engines of the workshop under the cursor, or else the nearest workshop whose
 	///   engines run and the way to it.
-	/// - Shift+P: stop the engines of the workshop under the cursor. A map shortcut with no panel
+	/// - Ctrl+P: stop the engines of the workshop under the cursor. A map shortcut with no panel
 	///   open: what the panel's Stop button does (<c>BuildingRainpunkPanel.OnStopClicked</c>).
 	/// </summary>
 	internal static class BlightAndRain {
 		public static void RegisterInput() {
 			var keys = SettlementMap.Keys;
-			keys.Register("settlement.tools.blight", "maptools.bind.blight", () => Say(Blight)).AddBinding(Key.D, alt: true);
-			keys.Register("settlement.tools.engines", "maptools.bind.engines", () => Say(Engines)).AddBinding(Key.P);
-			keys.Register("settlement.tools.enginesStop", "maptools.bind.enginesStop", () => Say(Stop)).AddBinding(Key.P, shift: true);
+			keys.Register("settlement.tools.blight", "maptools.bind.blight", () => Say(Blight)).AddBinding(Key.B);
+			keys.Register("settlement.tools.engines", "maptools.bind.engines", () => Say(Engines)).AddBinding(Key.P, alt: true);
+			keys.Register("settlement.tools.enginesStop", "maptools.bind.enginesStop", () => Say(Stop)).AddBinding(Key.P, ctrl: true);
 		}
 
 		private static void Say(System.Func<TileInfo, string> read) {

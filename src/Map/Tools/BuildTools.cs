@@ -35,7 +35,7 @@ namespace ATSAccessibility.Map.Tools {
 			keys.Register(Mirror, "maptools.bind.mirror", MirrorHere).AddBinding(Key.F);
 			keys.Register(Destroy, "maptools.bind.destroy", DestroyHere).AddBinding(Key.Space, shift: true);
 			keys.Register("settlement.tools.copy", "maptools.bind.copy", CopyHere).AddBinding(Key.C);
-			keys.Register("settlement.tools.sleep", "maptools.bind.sleep", SleepHere).AddBinding(Key.P, ctrl: true);
+			keys.Register("settlement.tools.sleep", "maptools.bind.sleep", SleepHere).AddBinding(Key.D, ctrl: true);
 			keys.Register(Entrance, "maptools.bind.entrance", EntranceHere).AddBinding(Key.E);
 		}
 
@@ -271,7 +271,7 @@ namespace ATSAccessibility.Map.Tools {
 			MapToolsRegistration.Say(string.IsNullOrEmpty(reason) ? Loc.T("maptools.copy.cannot", new { name = building.DisplayName }) : reason);
 		}
 
-		// Ctrl+P. BuildingsInputController.TryToSleep; the building plays its own sound.
+		// Ctrl+D. BuildingsInputController.TryToSleep; the building plays its own sound.
 		private static void SleepHere() {
 			if (Busy()) return;
 			var building = BuildingHere();
