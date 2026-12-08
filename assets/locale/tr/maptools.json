@@ -26,9 +26,6 @@
   "maptools.engines.already_stopped": "Motorlar zaten durdurulmuş",
   "maptools.engines.stopped": "Tüm motorlar durduruldu",
   "maptools.bind.treemark": "Ağacı işaretle veya işareti kaldır",
-  "maptools.bind.bookmark.set": "Yer imi koy",
-  "maptools.bind.bookmark.jump": "Yer imine git",
-  "maptools.bind.bookmark.way": "Yer iminin yönü",
   "maptools.bind.bookmark.setNumbered": "Numaralı yer imi koy",
   "maptools.bind.bookmark.jumpNumbered": "Numaralı yer imine git",
   "maptools.bind.bookmark.wayNumbered": "Numaralı yer iminin yönü",
@@ -110,9 +107,7 @@
   "maptools.trees.unmarked.count": {
     "other": "{count} ağacın işareti kaldırıldı"
   },
-  "maptools.bookmark.set": "Yer imi kondu",
   "maptools.bookmark.setNumbered": "Yer imi {slot} kondu",
-  "maptools.bookmark.none": "Yer imi yok",
   "maptools.bookmark.noneNumbered": "Yer imi {slot} yok",
   "maptools.relic.highlighted": "yeri gösterildi: {name}",
   "maptools.bind.range": "Menzil rehberi",

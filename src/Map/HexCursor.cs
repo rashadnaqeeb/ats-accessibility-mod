@@ -54,6 +54,12 @@ namespace ATSAccessibility.Map {
 		public void AnnouncePosition() {
 			if (!HexMap.Loaded) return;
 			if (MapSettings.Coordinates) { Speak(HexGeometry.Coordinates(Position)); return; }
+			AnnounceHome();
+		}
+
+		/// <summary>The way to the Smoldering City.</summary>
+		public void AnnounceHome() {
+			if (!HexMap.Loaded) return;
 			string home = HexGeometry.Path(Position, Vector3Int.zero);
 			Speak(string.IsNullOrEmpty(home) ? Loc.T("map.hex.here") : home);
 		}

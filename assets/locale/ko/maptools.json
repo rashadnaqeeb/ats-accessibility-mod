@@ -26,9 +26,6 @@
   "maptools.engines.already_stopped": "엔진이 이미 정지됨",
   "maptools.engines.stopped": "모든 엔진 정지됨",
   "maptools.bind.treemark": "나무 표시 또는 해제",
-  "maptools.bind.bookmark.set": "책갈피 설정",
-  "maptools.bind.bookmark.jump": "책갈피로 이동",
-  "maptools.bind.bookmark.way": "책갈피 방향",
   "maptools.bind.bookmark.setNumbered": "번호 책갈피 설정",
   "maptools.bind.bookmark.jumpNumbered": "번호 책갈피로 이동",
   "maptools.bind.bookmark.wayNumbered": "번호 책갈피 방향",
@@ -110,9 +107,7 @@
   "maptools.trees.unmarked.count": {
     "other": "나무 {count}그루 표시 해제됨"
   },
-  "maptools.bookmark.set": "책갈피 설정됨",
   "maptools.bookmark.setNumbered": "책갈피 {slot} 설정됨",
-  "maptools.bookmark.none": "책갈피 없음",
   "maptools.bookmark.noneNumbered": "책갈피 {slot} 없음",
   "maptools.relic.highlighted": "위치 파악됨: {name}",
   "maptools.bind.range": "범위 안내",

@@ -138,6 +138,7 @@ namespace ATSAccessibility.Map {
 			public const string Coordinates = "settlement.cursor.coordinates";
 			public const string ToggleCoordinates = "settlement.cursor.toggleCoordinates";
 			public const string Home = "settlement.cursor.home";
+			public const string HomeWay = "settlement.cursor.homeWay";
 			public const string Details = "settlement.tile.details";
 			public const string Look = "settlement.tile.look";
 			public const string Info = "settlement.tile.info";
@@ -166,7 +167,10 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Coordinates, "map.bind.cursor.coordinates",
 				() => { if (Loaded) Speak(Cursor.CoordinatesOf(Cursor.Position)); }).AddBinding(Key.K);
 			Keys.Register(Actions.ToggleCoordinates, "map.bind.cursor.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
-			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
+			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H);
+			Keys.Register(Actions.HomeWay, "map.bind.cursor.homeWay", () => {
+				if (Loaded) Speak(Tools.Way.Between(Cursor.Position, TileCursor.Home()));
+			}).AddBinding(Key.H, alt: true);
 
 			Keys.Register(Actions.Details, "map.bind.tile.details", () => OpenDetails(Cursor.Tile))
 				.AddBinding(Key.I, shift: true);

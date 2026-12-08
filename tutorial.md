@@ -437,7 +437,7 @@ Press Tab until the buttons at the end, and press Enter to continue to the secon
 
 One objective was never explicitly explained: keeping the fire going at the Ancient Hearth. A worker at the Hearth delivers fuel to keep the fire lit. If the fire goes out, all villagers suffer massive Resolve penalties.
 
-Use the scanner (Buildings category) to find the Ancient Hearth. Ensure it always has a worker assigned. You can also press Alt+H to jump back to the hearth from anywhere in the settlement.
+Use the scanner (Buildings category) to find the Ancient Hearth. Ensure it always has a worker assigned. You can also press H to jump back to the hearth from anywhere in the settlement.
 
 ## Key Concepts Recap
 

@@ -26,9 +26,6 @@
   "maptools.engines.already_stopped": "エンジンは停止済み",
   "maptools.engines.stopped": "全てのエンジンを停止",
   "maptools.bind.treemark": "伐採指定の切り替え",
-  "maptools.bind.bookmark.set": "ブックマークを設定",
-  "maptools.bind.bookmark.jump": "ブックマークへ移動",
-  "maptools.bind.bookmark.way": "ブックマークへの方角",
   "maptools.bind.bookmark.setNumbered": "番号付きブックマークを設定",
   "maptools.bind.bookmark.jumpNumbered": "番号付きブックマークへ移動",
   "maptools.bind.bookmark.wayNumbered": "番号付きブックマークへの方角",
@@ -110,9 +107,7 @@
   "maptools.trees.unmarked.count": {
     "other": "{count}本を指定解除"
   },
-  "maptools.bookmark.set": "ブックマークを設定",
   "maptools.bookmark.setNumbered": "ブックマーク {slot}を設定",
-  "maptools.bookmark.none": "ブックマークなし",
   "maptools.bookmark.noneNumbered": "ブックマーク {slot}は未設定",
   "maptools.relic.highlighted": "場所が判明：{name}",
   "maptools.bind.range": "範囲ガイド",

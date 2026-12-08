@@ -25,9 +25,6 @@
   "maptools.engines.already_stopped": "发动机早已停止",
   "maptools.engines.stopped": "所有发动机已停止",
   "maptools.bind.treemark": "标记树木或取消标记",
-  "maptools.bind.bookmark.set": "设置书签",
-  "maptools.bind.bookmark.jump": "跳到书签",
-  "maptools.bind.bookmark.way": "书签的方向",
   "maptools.bind.bookmark.setNumbered": "设置编号书签",
   "maptools.bind.bookmark.jumpNumbered": "跳到编号书签",
   "maptools.bind.bookmark.wayNumbered": "编号书签的方向",
@@ -109,9 +106,7 @@
   "maptools.trees.unmarked.count": {
     "other": "已取消标记 {count} 棵树"
   },
-  "maptools.bookmark.set": "书签已设置",
   "maptools.bookmark.setNumbered": "书签 {slot} 已设置",
-  "maptools.bookmark.none": "无书签",
   "maptools.bookmark.noneNumbered": "无书签 {slot}",
   "maptools.relic.highlighted": "位置已显示：{name}",
   "maptools.bind.range": "范围信息",

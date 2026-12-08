@@ -25,9 +25,6 @@
   "maptools.engines.already_stopped": "A motorok már állnak",
   "maptools.engines.stopped": "Minden motor leállítva",
   "maptools.bind.treemark": "Fa megjelölése vagy a jelölés törlése",
-  "maptools.bind.bookmark.set": "Könyvjelző elhelyezése",
-  "maptools.bind.bookmark.jump": "Ugrás a könyvjelzőhöz",
-  "maptools.bind.bookmark.way": "Könyvjelző iránya",
   "maptools.bind.bookmark.setNumbered": "Számozott könyvjelző elhelyezése",
   "maptools.bind.bookmark.jumpNumbered": "Ugrás a számozott könyvjelzőhöz",
   "maptools.bind.bookmark.wayNumbered": "Számozott könyvjelző iránya",
@@ -109,9 +106,7 @@
   "maptools.trees.unmarked.count": {
     "other": "{count} fa jelölése törölve"
   },
-  "maptools.bookmark.set": "Könyvjelző elhelyezve",
   "maptools.bookmark.setNumbered": "{slot}. könyvjelző elhelyezve",
-  "maptools.bookmark.none": "Nincs könyvjelző",
   "maptools.bookmark.noneNumbered": "Nincs {slot}. könyvjelző",
   "maptools.relic.highlighted": "feltárt hely: {name}",
   "maptools.bind.range": "Hatótáv-segéd",

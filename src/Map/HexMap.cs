@@ -100,6 +100,7 @@ namespace ATSAccessibility.Map {
 			public const string SouthEast = "worldmap.cursor.southEast";
 			public const string Here = "worldmap.cursor.here";
 			public const string Home = "worldmap.cursor.home";
+			public const string HomeWay = "worldmap.cursor.homeWay";
 			public const string Coordinates = "worldmap.cursor.coordinates";
 			public const string ToggleCoordinates = "worldmap.cursor.toggleCoordinates";
 			public const string Details = "worldmap.hex.details";
@@ -123,7 +124,8 @@ namespace ATSAccessibility.Map {
 
 			// The middle of the numpad cluster reads the hex the cursor is on.
 			Keys.Register(Actions.Here, "map.bind.hex.here", Cursor.Announce).AddBinding(Key.Numpad5);
-			Keys.Register(Actions.Home, "map.bind.hex.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
+			Keys.Register(Actions.Home, "map.bind.hex.home", Cursor.GoHome).AddBinding(Key.H);
+			Keys.Register(Actions.HomeWay, "map.bind.hex.homeWay", Cursor.AnnounceHome).AddBinding(Key.H, alt: true);
 			Keys.Register(Actions.Coordinates, "map.bind.hex.coordinates", Cursor.AnnouncePosition).AddBinding(Key.K);
 			Keys.Register(Actions.ToggleCoordinates, "map.bind.hex.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
 			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I, shift: true);

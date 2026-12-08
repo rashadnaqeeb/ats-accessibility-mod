@@ -10,8 +10,7 @@ using UnityEngine.InputSystem;
 
 namespace ATSAccessibility.Map.Tools {
 	/// <summary>
-	/// Places the player marks on the settlement map to come back to: a quick one on B, and ten
-	/// numbered ones, 0 to 9. They are the player's own notes.
+	/// Places the player marks on the settlement map to come back to: ten, numbered 0 to 9. They are the player's own notes.
 	///
 	/// They are kept for the settlement in progress, one per profile as the game has it, in
 	/// <c>bookmarks.json</c> beside the settings (not in them: resetting the settings must not
@@ -37,9 +36,6 @@ namespace ATSAccessibility.Map.Tools {
 		public static void RegisterInput() {
 			Reset();
 			var keys = SettlementMap.Keys;
-			keys.Register("settlement.tools.bookmark.set", "maptools.bind.bookmark.set", () => Set(Quick)).AddBinding(Key.B, shift: true);
-			keys.Register("settlement.tools.bookmark.jump", "maptools.bind.bookmark.jump", () => Jump(Quick)).AddBinding(Key.B);
-			keys.Register("settlement.tools.bookmark.way", "maptools.bind.bookmark.way", () => SayWay(Quick)).AddBinding(Key.B, alt: true);
 			for (int i = 0; i < Slots; i++) {
 				int slot = i;
 				var digit = i == 0 ? Key.Digit0 : Key.Digit1 + (i - 1);
@@ -98,22 +94,19 @@ namespace ATSAccessibility.Map.Tools {
 			}
 		}
 
-		// The quick bookmark's slot number, apart from the numbered ones, 0 to 9.
-		private const int Quick = -1;
-
 		private static void Set(int slot) {
 			if (!Ready()) return;
 			var position = SettlementMap.Cursor.Position;
 			_marks.marks[slot] = new[] { position.x, position.y };
 			Save();
-			MapToolsRegistration.Say(slot == Quick ? Loc.T("maptools.bookmark.set") : Loc.T("maptools.bookmark.setNumbered", new { slot }));
+			MapToolsRegistration.Say(Loc.T("maptools.bookmark.setNumbered", new { slot }));
 		}
 
 		private static bool Have(int slot, out Vector2Int position) {
 			position = default(Vector2Int);
 			if (!Ready()) return false;
 			if (!_marks.marks.TryGetValue(slot, out int[] mark) || mark == null || mark.Length != 2) {
-				MapToolsRegistration.Say(slot == Quick ? Loc.T("maptools.bookmark.none") : Loc.T("maptools.bookmark.noneNumbered", new { slot }));
+				MapToolsRegistration.Say(Loc.T("maptools.bookmark.noneNumbered", new { slot }));
 				return false;
 			}
 			position = new Vector2Int(mark[0], mark[1]);

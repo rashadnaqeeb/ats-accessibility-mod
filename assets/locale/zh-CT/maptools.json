@@ -26,9 +26,6 @@
   "maptools.engines.already_stopped": "引擎原本就已停止",
   "maptools.engines.stopped": "所有引擎已停止",
   "maptools.bind.treemark": "切換樹木標記",
-  "maptools.bind.bookmark.set": "設定書籤",
-  "maptools.bind.bookmark.jump": "跳到書籤",
-  "maptools.bind.bookmark.way": "到書籤的方向",
   "maptools.bind.bookmark.setNumbered": "設定編號書籤",
   "maptools.bind.bookmark.jumpNumbered": "跳到編號書籤",
   "maptools.bind.bookmark.wayNumbered": "到編號書籤的方向",
@@ -110,9 +107,7 @@
   "maptools.trees.unmarked.count": {
     "other": "已取消標記{count}棵樹"
   },
-  "maptools.bookmark.set": "書籤已設定",
   "maptools.bookmark.setNumbered": "書籤 {slot} 已設定",
-  "maptools.bookmark.none": "沒有書籤",
   "maptools.bookmark.noneNumbered": "沒有書籤 {slot}",
   "maptools.relic.highlighted": "位置已揭露：{name}",
   "maptools.bind.range": "範圍資訊",

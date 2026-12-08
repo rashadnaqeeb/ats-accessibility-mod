@@ -11,7 +11,7 @@ using UnityEngine.InputSystem;
 namespace ATSAccessibility.Screens.WorldMap {
 	/// <summary>
 	/// The world map's one-key tools, live while the hex cursor has the keyboard:
-	/// H whether the cursor's hex can be embarked on and the way to the town a caravan leaves
+	/// D whether the cursor's hex can be embarked on and the way to the town a caravan leaves
 	/// from, T the cycle, S the seals, R the citadel resources, L the citadel level, Ctrl+E the
 	/// game's own end-of-cycle button, F1 the tutorials list in the HUD.
 	///
@@ -23,7 +23,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 	internal static class WorldMapKeys {
 		public static void RegisterInput() {
 			HexMap.Keys.Register("worldmap.readout.embark", "worldmap.bind.readout.embark",
-				() => Say(One(WorldReadouts.Embark(HexMap.Cursor.Hex)))).AddBinding(Key.H);
+				() => Say(One(WorldReadouts.Embark(HexMap.Cursor.Hex)))).AddBinding(Key.D);
 			Readout("cycle", "worldmap.bind.readout.cycle", "worldmap.bind.readout.cycleAnywhere", Key.T, () => One(WorldReadouts.Cycle()));
 			Readout("seals", "worldmap.bind.readout.seals", "worldmap.bind.readout.sealsAnywhere", Key.S, WorldReadouts.Seals);
 			Readout("currencies", "worldmap.bind.readout.currencies", "worldmap.bind.readout.currenciesAnywhere", Key.R, WorldReadouts.Currencies);

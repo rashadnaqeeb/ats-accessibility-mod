@@ -26,9 +26,6 @@
   "maptools.engines.already_stopped": "เครื่องยนต์หยุดอยู่แล้ว",
   "maptools.engines.stopped": "หยุดเครื่องยนต์ทั้งหมดแล้ว",
   "maptools.bind.treemark": "ทำหรือลบเครื่องหมายต้นไม้",
-  "maptools.bind.bookmark.set": "ตั้งบุ๊กมาร์ก",
-  "maptools.bind.bookmark.jump": "ไปที่บุ๊กมาร์ก",
-  "maptools.bind.bookmark.way": "ทิศทางไปบุ๊กมาร์ก",
   "maptools.bind.bookmark.setNumbered": "ตั้งบุ๊กมาร์กหมายเลข",
   "maptools.bind.bookmark.jumpNumbered": "ไปที่บุ๊กมาร์กหมายเลข",
   "maptools.bind.bookmark.wayNumbered": "ทิศทางไปบุ๊กมาร์กหมายเลข",
@@ -110,9 +107,7 @@
   "maptools.trees.unmarked.count": {
     "other": "ลบเครื่องหมายต้นไม้ {count} ต้น"
   },
-  "maptools.bookmark.set": "ตั้งบุ๊กมาร์กแล้ว",
   "maptools.bookmark.setNumbered": "ตั้งบุ๊กมาร์ก {slot} แล้ว",
-  "maptools.bookmark.none": "ไม่มีบุ๊กมาร์ก",
   "maptools.bookmark.noneNumbered": "ไม่มีบุ๊กมาร์ก {slot}",
   "maptools.relic.highlighted": "เผยตำแหน่ง: {name}",
   "maptools.bind.range": "ข้อมูลระยะ",
