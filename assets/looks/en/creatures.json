@@ -8,71 +8,72 @@
 		},
 		"text": [
 			{
-				"storm=no": "A fat, round flower bud, gray-blue and tightly closed, with a little crown of dark points on top and a star of green leaves beneath it.",
-				"storm=yes": "A great flower like a lily, wide open, with a fanged mouth where its center should be."
+				"storm=no": "A fat, round flower bud, gray-blue and tightly closed, with a ring of dark blue points on top and five green leaves spread out beneath it.",
+				"storm=yes": "A huge blue and violet flower, wide open, with a fanged mouth in its center."
 			},
 			{
-				"storm=no": "The bud is wrapped in overlapping petals, with fine seams between them and rows of pale, raised ridges that look like fish bones.",
-				"storm=yes": "The petals are long and pointed, and their deep blue tips curl outward like tentacles."
+				"storm=no": "The bud is wrapped in overlapping petals, covered in rows of pale, raised, V-shaped ridges.",
+				"storm=yes": "The petals are long and pointed, and their dark blue tips curl outward."
 			},
 			{
-				"storm=no": "The points of the crown are the tips of the petals, dark blue and curling outward like stubby horns.",
-				"storm=yes": "On the outside the petals are a silvery gray-violet, with rows of pale, raised ridges that look like fish bones."
+				"storm=no": "The dark points on top are the tips of the petals, curling outward.",
+				"storm=yes": "On the outside the petals are gray-violet, with rows of pale, raised, V-shaped ridges."
 			},
 			{
-				"storm=no": "Between the horns is a small gap, and something red and turquoise glints inside.",
-				"storm=yes": "Inside, the petals are soft violet, and each one is marked with a cluster of turquoise spots ringed in blood red, like staring eyes."
+				"storm=no": "Between the points is a small gap, with a little red and turquoise showing inside.",
+				"storm=yes": "On the inside the petals are violet, and each one has a cluster of turquoise spots ringed in red."
 			},
 			{
-				"storm=yes": "In the middle, thick violet lips part around a dark throat, with curved ivory fangs sticking out at all angles and something glossy and blue coiled between them like a tongue."
+				"storm=yes": "The mouth has thick violet lips around a dark throat, with curved ivory fangs sticking out at all angles and something shiny and blue coiled between them."
 			},
 			{
-				"storm=no": "The five leaves underneath are broad and pointed, green in the middle and edged in sickly yellow.",
-				"storm=yes": "Only the tip of a green leaf shows beneath the great bloom."
+				"storm=no": "The leaves are broad and pointed, green in the middle and yellow at the edges.",
+				"storm=yes": "Only the tip of a green leaf shows beneath the flower."
 			}
 		]
 	},
 	"Blight Fighter Automaton": {
 		"text": [
-			"A tall, lanky metal man in battered blue-green armor, with a stubby cannon sticking straight out of its chest.",
-			"On its head sits an open funnel, flared like a top hat and brimming with bright turquoise water.",
-			"The face below the brim is a narrow iron mask, like a knight's visor, with two round, glowing green eyes.",
-			"Broken planks are wedged in on both sides of the neck, and a jagged metal plate rises from each shoulder.",
-			"The arms are thin, with more planks strapped around the forearms, and they end in thick jointed fingers.",
-			"The thin legs widen below the knee into riveted shin guards.",
-			"On its back is a big round boiler of blue and copper metal, with hooked pipes curling around it like claws."
+			"A tall, thin metal man in battered blue-green armor, with a short cannon sticking straight out of the middle of its chest.",
+			"On its head is an open metal funnel, wide at the top and full of bright turquoise water.",
+			"The face below it is a narrow iron mask with two round, glowing green eyes.",
+			"Broken planks are fixed on both sides of the neck, and a jagged metal plate stands up from each shoulder.",
+			"The arms are thin, with more planks strapped around the forearms, and they end in thick, jointed metal fingers.",
+			"The legs are thin down to the knee, with wide, riveted guards over the shins.",
+			"On its back is a big round boiler of blue and copper metal, with hooked pipes sticking out all around it."
 		]
 	},
 	"Cat": {
 		"text": [
-			"A sturdy kitten with the fin and tail of a shark, standing on four thick legs and looking thoroughly pleased with itself.",
-			"The smooth, furless body is golden orange with darker rust-colored smudges, and the chin, throat and belly are white.",
-			"On its wide head are two small ears shaped like fins, and big pale blue eyes with dark, winged corners, as if lined with makeup.",
-			"Brown freckles dot the cheeks, a row of gill slits curves behind each one, and the broad mouth turns up in a sly little smile.",
-			"A tall, sharp shark fin stands up between the shoulders.",
-			"The legs darken to chocolate brown at the bottom, like socks, and end in big round paws.",
-			"The thick tail swings out behind and spreads into the two pointed lobes of a shark's tail."
+			"Half kitten, half shark: a sturdy, furless animal on four thick legs, with a shark's fin on its back and a shark's tail.",
+			"Its smooth skin is golden orange with darker rust-colored patches, and the chin, throat and belly are white.",
+			"The head is wide, with two small ears shaped like fins, and big pale blue eyes with dark lines around them.",
+			"Brown freckles dot the cheeks, with a row of curved gill slits behind each one, and the broad mouth turns up in a smile.",
+			"The fin stands up between the shoulders, tall and sharp.",
+			"The legs turn dark brown toward the bottom and end in big round paws.",
+			"The thick tail swings out behind and ends in two pointed lobes."
 		]
 	},
 	"Hauler Cart": {
 		"text": [
-			"A squat mine cart on four small wheels, open at the top and the front, with four thin metal arms reaching out of it.",
-			"A thick rim of dented blue-gray metal runs around the top, on four sturdy corner posts.",
-			"Uneven orange-brown planks are nailed across the sides, leaving a ragged gap between them, and neat upright boards close the back.",
-			"The open front is dark inside, like a mouth, with two curved metal bands across the top for lips.",
-			"All four arms come out of this mouth, jointed like a crab's legs, and each ends in a single long, curved claw. One reaches up past the rim, and three dangle low in front.",
-			"The wheels are chunky and eight-sided, and stand well out from the body."
+			"A small, deep cart on four wheels, open at the top and the front, with four thin metal arms reaching out of the front.",
+			"Its frame is dented blue-gray metal, with a thick rim around the top and a sturdy post at each corner.",
+			"The sides are uneven orange-brown planks with ragged ends and a gap between them, and neat upright boards close the back.",
+			"The inside is dark, and two curved metal bands run across the top of the open front.",
+			"Each arm has several joints and ends in a single long, curved claw. One arm reaches up past the rim, and the other three hang low in front.",
+			"The wheels are thick and eight-sided, and stand well out from the body."
 		]
 	},
 	"Large Woodcutter Automaton": {
 		"text": [
-			"A tall, lanky metal man in scuffed blue-green armor, with a huge circular saw in place of its left hand.",
-			"On its head is a flared funnel of turquoise water, worn like a top hat, and round green eyes glow under the brim in a narrow iron mask.",
-			"The chest is a round iron pot with a row of slots across it, like the grille of a helmet.",
-			"The saw hangs almost to the ground, a bright steel disc with long, hooked teeth, its upper half covered by a heavy rounded guard.",
-			"The right arm ends in thick metal fingers, its wrist wrapped in splintered planks.",
-			"The legs are skinny, with riveted guards over the shins.",
-			"A round boiler of blue and copper metal rides on its back, bristling with spiky pipes."
+			"A tall, thin metal man in scuffed blue-green armor, with a huge circular saw in place of its left hand.",
+			"On its head is an open metal funnel, wide at the top and full of turquoise water.",
+			"The face below it is a narrow iron mask with two round, glowing green eyes.",
+			"The chest is a round iron pot with a row of upright slots across it, and a jagged metal plate stands up from each shoulder.",
+			"The saw hangs almost to the ground, a bright steel disc with long, hooked teeth and a heavy, rounded guard over its upper half.",
+			"The right arm ends in thick metal fingers, and its wrist is wrapped in splintered planks.",
+			"The legs are thin, with riveted guards over the shins.",
+			"On its back is a big round boiler of blue and copper metal, with short, pointed pipes sticking out all around it."
 		]
 	}
 }

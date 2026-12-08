@@ -1,17 +1,17 @@
 {
 	"ST_HEAD_ANGRY 1": {
 		"text": [
-			"Her head is turned slightly away, and she gives a cold sidelong glare, brow furrowed and lips pressed tight."
+			"Her head is turned slightly away, and she gives a cold sidelong glare, with her brow furrowed and her lips pressed tight."
 		]
 	},
 	"ST_HEAD_ANGRY 2": {
 		"text": [
-			"She scowls straight ahead, her brow drawn down hard over a pale blue left eye and her lips parted on a sharp word."
+			"She scowls straight ahead, her brow drawn down hard over her pale blue left eye and her lips parted in sharp speech."
 		]
 	},
 	"ST_HEAD_ANGRY 3": {
 		"text": [
-			"She is shouting, her mouth wide open and her left eye blazing under a fierce frown."
+			"She is shouting angrily, her mouth wide open and her left eye glaring under a deep frown."
 		]
 	},
 	"ST_HEAD_ANGRY 4": {
@@ -26,12 +26,12 @@
 	},
 	"ST_HEAD_NEUTRAL 1": {
 		"text": [
-			"Her pale blue left eye looks at you calmly, and she wears a small, knowing, closed-lipped smile."
+			"Her pale blue left eye looks at you calmly, and she has a small, knowing, closed-lipped smile."
 		]
 	},
 	"ST_HEAD_NEUTRAL 2": {
 		"text": [
-			"She smiles easily, her lips a little parted, as if chatting with a friend."
+			"She smiles in a relaxed, friendly way, with her lips a little parted."
 		]
 	},
 	"ST_HEAD_NEUTRAL 3": {
@@ -41,7 +41,7 @@
 	},
 	"ST_HEAD_NEUTRAL 4": {
 		"text": [
-			"She tilts her head and smiles warmly, her left eye soft and a little narrowed."
+			"She tilts her head and smiles warmly, her left eye a little narrowed."
 		]
 	},
 	"ST_HEAD_PROUD 1": {
@@ -51,7 +51,7 @@
 	},
 	"ST_HEAD_PROUD 2": {
 		"text": [
-			"She beams with pride, her left eye closed too and her smile wide, while little gold stars twinkle around her head."
+			"She beams with pride, her left eye closed too and her smile wide, and little gold stars twinkle around her head."
 		]
 	},
 	"ST_HEAD_SAD 1": {
@@ -61,7 +61,7 @@
 	},
 	"ST_HEAD_SAD 2": {
 		"text": [
-			"She looks pained, her brow pinched upward and her lips parted as if searching for something kind to say."
+			"She looks pained and sorry, her brow pinched upward and her lips parted."
 		]
 	},
 	"ST_HEAD_SHOCK": {
@@ -76,26 +76,26 @@
 	},
 	"ST_HEAD_THINKING": {
 		"text": [
-			"Her head is turned and slightly bowed, and she gazes down at nothing, serious and deep in thought."
+			"Her head is turned and slightly bowed, and she looks down, serious and deep in thought."
 		]
 	},
 	"ST_HEAD_THINKING 2": {
 		"text": [
-			"Her head is turned and slightly bowed, and her left eye is closed too, as if she were remembering something."
+			"Her head is turned and slightly bowed, and her left eye is closed too, while she thinks quietly."
 		]
 	},
 	"ST_HEAD_THINKING 3": {
 		"text": [
-			"Her head is turned and slightly bowed, but she looks up from under a raised eyebrow, thoughtful and a little wistful."
+			"Her head is turned and slightly bowed, but she looks up from under a raised eyebrow, thoughtful and a little sad."
 		]
 	},
 	"body": {
 		"text": [
-			"A striking woman with the bearing of a seasoned warrior, in a crimson cloak, with the skull of a beast for armor on one shoulder.",
-			"Her long, wavy hair is blue-green, like weathered copper, and it tumbles past her shoulders and falls across part of her face.",
-			"Under it, a rough red scar like scales or an old burn surrounds her right eye, which is closed.",
-			"The skull on her right shoulder is huge and steel blue, with round black eye sockets and a pointed snout.",
-			"Between it and her neck bristles a thick collar of feathers, dark red at the tips and blazing orange at her throat.",
+			"A woman in a bright red cloak, strong and upright, with the skull of a beast as armor on her right shoulder.",
+			"Her long, wavy hair is blue-green, and it hangs past her shoulders and across part of her face.",
+			"Under it, rough, red, scaly scars surround her right eye, which is closed.",
+			"The skull on her shoulder is huge and steel blue, with round black eye sockets and a pointed snout.",
+			"Between it and her neck is a thick collar of feathers, dark red at the tips and bright orange at her throat.",
 			"The cloak hangs from under the skull to below her waist and hides that arm.",
 			"On her left side she wears a fitted dark blue tunic, brown leather edged with gold, and a long brown glove, and that hand is raised beside her, palm up."
 		]

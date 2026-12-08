@@ -1,223 +1,229 @@
 {
  "ruins/Ruined Cellar": {
   "text": [
-   "A squat wooden hut shaped like half a fat log, lying flat side down, with a small arched porch in the middle of one long side.",
-   "The curved shell is thick, ragged timber that comes right down to the ground, orange-brown in the middle and pale toward the ends.",
+   "A low wooden hut with a rounded roof that curves right down to the ground, and a small arched porch in the middle of one long side.",
+   "The roof is made of thick, ragged pieces of timber, orange-brown in the middle and pale toward the ends.",
    "Two wide blue-green metal straps run over it from front to back.",
-   "The flat ends are walled with yellow planks.",
+   "The two ends of the hut are flat walls of yellow planks.",
    "The porch is edged with cream-colored blocks, and its round green door is shut, with moss along the bottom.",
-   "At the back, two stumps of thick blue pipe stick out of the wood, bent toward each other with a gap between them. One sags almost to the ground and ends in a red valve wheel."
+   "At the back, two broken blue pipes stick out of the wood, bent toward each other with a gap between them.",
+   "One of them reaches down to the ground and has a red valve wheel at its end."
   ]
  },
  "ruins/Ruined Clan Hall": {
   "text": [
-   "A boxy wooden hall with a flat roof, a smaller house sitting on top of it, and a wrecked gateway at one end.",
-   "The walls are red boards and white plaster between blue-black timbers, and little white spikes line the corner posts.",
+   "A boxy wooden hall with a flat roof, a smaller house standing on top of it, and a broken gateway at one end.",
+   "The walls are red-brown boards and white plaster between blue-black timbers, and small white spikes line the corner posts.",
    "The flat roof is a plank terrace with a broken railing, and the small house fills half of it.",
-   "That house has a steep roof of red and ashy purple scales, with carved serpent heads at the ends of the ridge.",
-   "At the gateway end, in front of the hall's red door, two thick black posts lean at odd angles, and the arched red panel that joined them has slipped down sideways.",
-   "One long red banner hangs from its post, and the other lies on the ground."
+   "That house has a steep roof with red and grayish purple shingles, and carved serpent heads at both ends of the ridge.",
+   "At the gateway end, a short plank walkway leads to the hall's red door.",
+   "In front of it, two thick black posts lean at different angles, and a curved red panel hangs down sideways between them.",
+   "A long red banner hangs from one post, and another lies on the ground."
   ]
  },
  "ruins/Ruined Clay Pit": {
   "text": [
    "A small, square stone pavilion with a tall, steep roof, standing beside a shallow pit of red mud.",
-   "The roof is bright blue shingles, overgrown along the bottom with yellow-green moss, and at each end thick stone beams lean together like the letter A.",
+   "The roof has bright blue shingles, with yellow-green moss along the bottom, and a triangle of thick stone beams at each end.",
    "Below it, pillars and wide gray arches surround a floor of pale green flagstones.",
-   "A crate stands on the floor, next to a big green pot that has keeled over.",
+   "A crate stands on the floor, next to a big green pot lying on its side.",
    "The pit has a low stone rail around it.",
-   "Another crate has tumbled into the mud and sits tilted on one corner, near a second green pot.",
+   "In the mud, another crate sits tilted on one corner, near a second green pot.",
    "Above them, a strip of cream, yellow and green cloth slants out from the pavilion on crooked wooden rods."
   ]
  },
  "ruins/Ruined Cobbler": {
   "text": [
-   "A cottage of branches and leaves, with two short wings that meet in an L, and hardly a thing out of place.",
-   "Both roofs are rounded, with pale carved stone along the top and bright green shingles shaped like leaves down the sides.",
-   "A blue crystal shaped like a flame stands where they meet.",
-   "Knotted branches edge the roofs and curl up at the corners, and one of them holds a shining blue orb.",
-   "Below, gnarled tree trunks frame gray-green walls, and the pointed windows have all their blue glass.",
-   "The narrow front door is barred like a cage, and a long green pennant hangs on one side of it only.",
-   "In the nook between the wings, a metal jar lies tipped over next to a crate and a sack."
+   "A cottage with gray-green walls, rounded green roofs and tree trunks for corner posts, made of two short wings that meet in an L.",
+   "It has very little damage.",
+   "Both roofs have pale carved stone along the top and bright green, leaf-shaped shingles down the sides.",
+   "A pointed blue crystal stands where they meet.",
+   "Knotted branches edge the roofs and curl up at the corners, and one of them holds a shiny blue ball.",
+   "The windows are pointed at the top, with blue glass in all of them.",
+   "The front door is narrow and pointed, with thick upright bars, and a long green pennant hangs to the right of it.",
+   "In the corner between the wings, a metal jar lies on its side next to a crate and a sack."
   ]
  },
  "ruins/Ruined Cookhouse": {
   "text": [
    "A long, low house of white stone and timber, with a steep roof over the left two thirds and a flat plank terrace on top of the rest.",
-   "The roof is mossy blue slate, and the curved wooden rails along its edges have come loose and slid across it.",
-   "On the back slope, a tall blue chimney with a pointed cap lies flat where it fell.",
-   "A second chimney lies in pieces on the terrace, among crates.",
-   "In the middle of the front wall, stone steps lead up to a red door, with a fallen sign at their foot.",
+   "The roof is blue slate with a little moss, and the curved wooden rails along its right edge hang loose across the slates.",
+   "On the back slope, a tall blue chimney with a pointed cap lies flat.",
+   "Pieces of a second chimney lie on the terrace, among crates.",
+   "In the middle of the front wall, white stone steps lead up to a red door, with a fallen sign on the ground in front of them.",
    "A barrel lies on its side under the window to the left.",
-   "Against the right end of the house, a small lean-to roof of green boards tilts over toppled jars."
+   "Against the right end of the house, a small roof of green boards slopes down on posts, over two green jars and a sack."
   ]
  },
  "ruins/Ruined Cooperage": {
   "text": [
-   "A square workshop with white walls, a tall purple roof in the middle, and a band of stained glass curving down on either side of it.",
-   "The purple roof is bell-shaped, scuffed but whole, and the glass is blue, violet and lime green.",
+   "A square workshop with white walls, a tall, steep purple roof down the middle, and a rounded strip of stained glass on each side of it.",
+   "The purple roof is scuffed but whole, with brass edges, and the glass is blue, violet and lime green.",
    "Blue pipes run all the way around the top of the walls in a brass gutter.",
    "Above the gutter, at a back corner, is the stump of a blue metal chimney.",
-   "There is no door in the pointed front doorway, and the brass hood over it hangs askew.",
-   "At the back, half of the wall is gone, leaving a wide hole that shows a bare plank floor.",
-   "Outside one side wall, big toothed wheels lie in a heap with a tipped crate, under a blue pipe that ends in midair."
+   "The pointed front doorway has no door, and the brass hood over it hangs crooked.",
+   "At the back, half of the wall is missing, and a bare plank floor shows through the wide hole.",
+   "Outside the right wall, big toothed wheels lie in a heap with a tipped crate, under a broken blue pipe."
   ]
  },
  "ruins/Ruined Distillery": {
   "text": [
-   "A forest hall with two rounded roofs that meet in an L, one over a walled house and the other just a shelter on posts.",
-   "Both roofs are pale carved stone along the top and green leaf-shaped shingles below, with a small brass dome where they meet.",
-   "The house has gray-green walls, and its narrow front door is barred like a cage.",
-   "A stalk with a bright blue bud has fallen across the doorway.",
-   "In the angle between the house and the shelter stands a fat blue boiler with a red valve wheel.",
-   "Behind it, under the shelter, lies a metal tank with a brass frog's face on it, staring out of blue eyes.",
-   "By the frog, a carved wooden fox's head sits on the ground, its sharp nose pointing at the sky."
+   "A building with two rounded green roofs that meet in an L, one over a walled house and the other over an open shelter on posts.",
+   "Both roofs have pale carved stone along the top and leaf-shaped green shingles below, and a small brass dome stands where they meet.",
+   "The house has gray-green walls, with tree trunks for corner posts.",
+   "Its front door is narrow and pointed, with thick upright bars, and a long stalk with a bright blue bud lies on the ground in front of it.",
+   "In the angle between the house and the shelter stands a big round blue boiler with a red valve wheel.",
+   "Behind the boiler, under the shelter, a metal tank lies on its side, with a brass frog's face on the end, smiling, with blue eyes.",
+   "Next to the frog's face, a carved wooden fox's head lies on the ground with its sharp nose pointing up."
   ]
  },
  "ruins/Ruined Druid": {
   "text": [
-   "A little woodland house with a rounded roof, and a huge wooden horn curling up from each end of the ridge.",
-   "The roof is pale carved stone along the top and bright green leaf-shaped shingles below.",
-   "At each end, the space under the arch of the roof is a web of dark roots, set with glossy blue ovals like a cluster of eyes.",
+   "A small house with a rounded roof, and a large, curved wooden horn rising from each end of the ridge.",
+   "The roof has pale carved stone along the top and bright green, leaf-shaped shingles below.",
+   "Under the curve of the roof, the top of each end wall is a web of dark roots, with smooth blue ovals set between them.",
+   "Big, see-through blue leaves hang below that.",
    "Twisted tree trunks hold up the edge of the roof.",
-   "The right half of the front is an open porch, where white stone steps to a dark door have lurched apart and the corner trunk leans outward.",
+   "The right half of the front is an open porch, with a dark door at the back of it.",
+   "The white stone steps to the door are broken apart, and the tree trunk at the porch corner leans outward.",
    "At the foot of the steps lie an empty basket and a long, crooked stalk with a blue bud.",
-   "At the back, one of two blue glass windows hangs at a slant."
+   "At the back are two pointed windows of blue glass, one of them hanging at a slant."
   ]
  },
  "ruins/Ruined Farm": {
   "text": [
-   "A tall, narrow house like a tower, of white stone and brown timber, with a huge wooden wheel crashed into its side.",
-   "The wheel is a broad drum of slats and spokes, like the wheel of a water mill, and it lies tilted on a low side roof that has collapsed under it.",
-   "At the top of the tower, a steep roof of mossy blue slate sweeps outward between curved beams.",
-   "A long wooden gutter has come loose from its ridge and dangles off the end of the roof, high above the wheel.",
-   "At the foot of the tower, a second slate roof slopes down over an open front porch.",
+   "A tall, narrow house of white stone and brown timber, with a huge wooden wheel lying tilted against its right side.",
+   "The wheel is a mill's water wheel, a broad drum of slats with spokes at the ends, and it rests on the broken beams of a low side roof.",
+   "The top roof of the house is steep blue slate with a little moss, curving outward at the bottom between thick, curved beams.",
+   "A long, curved wooden gutter hangs off the right end of that roof, high above the wheel.",
+   "Lower down, a second slate roof slopes forward over an open front porch.",
    "The plank steps to the porch lie crooked, among sacks and a tipped blue pot."
   ]
  },
  "ruins/Ruined Finesmith": {
   "text": [
-   "A low, wide workshop of white stone with a plank terrace for a roof, and one small room standing up at its left end.",
-   "The room has a curved roof like the lid of a chest, red in the middle and weathered white at the edges.",
-   "On the terrace beside it, a black anvil and a great blue hammer lie knocked over.",
-   "Below, the front of the workshop is an open porch, where a big blue wheel edged with paddles has landed flat in front of a red door.",
-   "To the left of the porch is a stone bay with no roof, with a second wheel jammed into it.",
-   "On the ground outside lie a length of thick blue pipe with a red valve wheel and the smashed splinters of the porch steps."
+   "A low, wide workshop of white stone with a flat plank terrace on top, and one small room standing up at the left end of the terrace.",
+   "The room has a gently curved roof, bright red in the middle and weathered white at the edges.",
+   "On the terrace beside it, a black anvil and a big blue hammer lie on their sides.",
+   "Below, the front of the workshop is an open porch with a red door at the back of it, and a big blue wheel edged with paddles lies flat in front of the door.",
+   "To the left of the porch is a small stone bay with no roof, and a second wheel lies tilted inside it.",
+   "On the ground in front of the porch lie a piece of thick blue pipe with a red valve wheel and the broken white pieces of the steps."
   ]
  },
  "ruins/Ruined Fishing Hut": {
   "text": [
-   "A covered wagon with a roof of blue and turquoise fish scales, so torn that it looks like a half-eaten fish.",
-   "Ragged patches of scales cling between its arched wooden ribs, and everywhere else the frame is bare.",
-   "The whole wagon tips down toward one end, where a wheel has come loose.",
-   "At the high end, a small iron anchor hangs from a hook.",
+   "A wooden wagon with a rounded roof, most of its covering gone, so that the arched ribs are bare.",
+   "The patches that are left between the ribs are made of big, round blue and turquoise fish scales.",
+   "The whole wagon tips down toward one end, where the wheels lean outward.",
+   "At the high end, an iron hook sticks out from the top, with a heavy, dark iron weight hanging from it.",
    "Along one side of the wagon stand two tall, leaning poles with a sagging rope between them.",
-   "Two fish hang from the rope, yellow-bellied and red-eyed, and a third lies by itself on the ground.",
-   "Around the feet of the poles are a crate, a tipped pot, a shovel, a small overturned bench, and a big hook with a wooden handle."
+   "Two fish hang from the rope, turquoise with yellow bellies, and a third lies by itself on the ground.",
+   "Around the bottom of the poles are a crate, a tipped pot, a shovel, a harpoon, a small overturned bench, and a big hook with a wooden handle."
   ]
  },
  "ruins/Ruined Foragers Camp": {
   "text": [
-   "A wagon with a roof of arched wooden ribs, shaken half to pieces, with a few panels of bright green cloth left across the top.",
-   "A yellow diamond is painted on each panel.",
-   "The thick beam along the ridge sticks far out at one end, with a little green canopy beside it, and below it a plank ramp leans against the wagon.",
-   "At the other end, a wheel has come off and lies flat on the ground.",
-   "Above that wheel, a strip of cloth stretches out from the roof to a tall pole, like an awning.",
-   "A second pole has nothing to hold up and slants against the wagon's side.",
+   "A wooden wagon with a rounded roof, most of its cloth gone, so that the arched ribs are bare.",
+   "A few panels of bright green cloth are left across the top, each painted with a yellow diamond.",
+   "The thick beam along the top of the roof sticks far out at one end, with a small green canopy beside it, and below it a plank ramp leans against the wagon.",
+   "At the other end, a wheel lies flat on the ground.",
+   "Above that wheel, a strip of cloth stretches out from the roof to a tall pole and makes an awning.",
+   "A second pole holds nothing and slants against the wagon's side.",
    "Around the poles lie an empty box, a bench, a big blue pot, a sickle and a shovel."
   ]
  },
  "ruins/Ruined Forum": {
   "text": [
-   "A stately stone building curved like a horseshoe, with a tall, round fountain in its courtyard.",
+   "A stone building in the shape of a horseshoe, with a tall, round fountain in its courtyard.",
    "The roof is deep blue and rises in steps, streaked with yellow-green moss, and a channel of bright blue water runs around its edge.",
-   "Along the top stands a curving row of pale stone arches, like a miniature aqueduct.",
-   "At each end of the horseshoe, short stairs lead to an archway curtained with thick green moss.",
-   "In the courtyard, a ring of pillars, painted blue halfway up, lifts the fountain's basin as high as the roof.",
-   "The basin is dry, and so is the pool at the foot of the pillars.",
-   "In front of them a slim, pointed cypress has toppled over, pot and all, and another stands in its pot behind the building."
+   "Along the top of the roof stands a row of small, pale stone arches that follows the same curve.",
+   "At each end of the horseshoe, short stairs lead up to an archway filled with thick green moss.",
+   "In the courtyard, a ring of pillars, their lower halves painted blue, holds the fountain's round stone basin as high as the roof.",
+   "The basin is dry, with a deep blue floor, and so is the pool at the foot of the pillars.",
+   "In front of the fountain, a slim, pointed cypress tree lies on the ground in its pot, and another stands in its pot behind the building."
   ]
  },
  "ruins/Ruined Fox House": {
   "text": [
-   "A small, nearly square cottage with a high, rounded roof, undamaged except for its door and a few trimmings.",
-   "The top of the roof is pale carved stone, and giant green leaves overlap like scales down its sides, between copper-brown beams like bent branches.",
+   "A small, nearly square cottage with two high, rounded roofs that meet at a right angle.",
+   "It has very little damage.",
+   "Both roofs have pale carved stone along the top and large, leaf-shaped green shingles down the sides, between curved copper-brown beams.",
    "The walls are teal, with a twisted tree trunk at each corner.",
-   "The narrow, violet-gray door has come loose and leans against the middle of the front wall.",
-   "At the back, the space under the arch of the roof is filled with blue and violet stained glass in a pattern like a flower.",
-   "On one side, a cluster of huge, pale blue petals has slipped from the edge of the roof and droops over the wall, half hiding a window that glows bright turquoise."
+   "The narrow, violet-gray door is out of its frame and leans against the middle of the front wall.",
+   "On the left side and at the back, the rounded end of a roof holds blue and violet stained glass in the pattern of a flower.",
+   "On the right side, a cluster of huge, pale blue petals hangs down from the edge of the roof and half hides a window that glows bright turquoise."
   ]
  },
  "ruins/Ruined Furnace": {
   "text": [
-   "A compact house with a steep, scaly red roof, and broken blue pipes sticking out of it.",
-   "The ends of the ridge curl up into carved serpent heads.",
-   "On the front slope, a roof beam has slid crooked, next to a stump of pipe with a red valve wheel.",
-   "On the back slope, a blue chimney with a pointed cap has fallen flat.",
+   "A small house with a steep red roof, and broken blue pipes sticking out of it.",
+   "The shingles are pointed, red and grayish pink, and carved serpent heads rise at both ends of the ridge.",
+   "On the front slope, a carved beam hangs crooked next to a stump of pipe with a red valve wheel.",
+   "On the back slope, a blue chimney with a pointed cap lies flat.",
    "The front wall is white plaster and brown beams, with a low red door, between thick corner posts of blue-black stone.",
-   "On the left side, a fat blue vessel bulges from the wall under a bent stump of pipe, and the missing length lies on the ground.",
-   "On the right side, a low roof of red scales slopes down to two short posts, over spilled logs and a crate."
+   "On the left side, a round blue tank is built into the wall, with a bent stump of pipe above it, and the missing piece of pipe lies on the ground.",
+   "On the right side, a low roof with the same red shingles slopes down to two short posts, over a pile of logs and a crate."
   ]
  },
  "ruins/Ruined Granary": {
   "text": [
-   "A wooden barn on a stone base, with a roof over its left half and nothing but bare beams over its right.",
-   "The roof is mossy blue-gray slate, and it sweeps down like a ski slope between massive curved beams.",
-   "On the right, the same great beams stand bare against the sky.",
+   "A wooden barn on a stone base, with a roof over its left half and only bare beams over its right half.",
+   "The roof is blue-gray slate with a little moss, steep at the top and curving outward at the bottom, between massive curved beams.",
+   "On the right, the same kind of beams stand with nothing between them.",
    "Under the roof, the barn is open at the front and back, and a barrel and some patched sacks lie on the plank floor.",
    "The right half has walls of golden-brown boards with green panels near the floor, but its end wall is missing.",
-   "At the front, the white stone steps are broken to pieces, and a crate and a big green jar have rolled out beside them."
+   "At the front, the white stone steps are broken to pieces, with a tilted crate and a big green jar beside them."
   ]
  },
  "ruins/Ruined Greenhouse": {
   "text": [
-   "A long glasshouse with a rounded roof like the lid of a treasure chest, most of its glass gone and its brass ribs bare.",
+   "A long glasshouse with a rounded roof, most of its glass gone and its ribs bare.",
    "Two thick blue pipes run along the top of the roof, with a strip of purple boards between them.",
-   "On the curved sides below the pipes, a few panes of stained glass hold on, blue, violet and lime green.",
-   "The front wall stands, white and teal, with three pointed brass doorways and no doors.",
+   "On the curved sides below the pipes, a few panes of stained glass are left, blue, violet and lime green.",
+   "The front wall is white and teal, with three pointed brass doorways and no doors.",
    "The side walls are little more than rows of posts.",
-   "The back is wide open, except for a fan of colored glass high under the roof.",
-   "One whole panel of the roof lies on the ground inside, unbroken and shining."
+   "The back is wide open, except for a fan-shaped window of colored glass high under the roof.",
+   "One whole panel of the glass roof lies on the ground inside, unbroken."
   ]
  },
  "ruins/Ruined Grill": {
   "text": [
-   "A dark stone building like a little gothic chapel, made of a walled room with a tall roof and a lower, open porch at one end.",
-   "Both roofs are steep and covered in deep blue scales, with jagged copper edges.",
-   "A black iron fence of spearheads runs along the tall ridge, and the low one is bare.",
-   "Two copper stovepipes, sharp as pencils, have broken loose. One lies on the front slope of the tall roof, and the other juts crookedly from the back.",
-   "In the front wall of the room is a narrow crimson door in a wavy copper frame, beside a pointed window of blazing red.",
-   "In the porch, between stone pillars, a fat copper stove has crashed over on its side, with orange slots in its belly."
+   "A small, dark stone building in two parts: a closed room on the left, and a lower, open-sided room on the right.",
+   "Both parts have steep roofs with blue shingles, between copper beams with jagged, hooked edges.",
+   "A black iron fence with pointed rails runs along the top of the higher roof.",
+   "Two copper stovepipes with pointed caps are broken: one lies on the front slope of the higher roof, and the other sticks out crookedly from the back.",
+   "In the front wall of the closed room are a narrow, dark red door in a wavy copper frame and a bright red window, both pointed at the top.",
+   "In the open room, between stone pillars, a big round copper stove lies on its side, with orange showing through the slots in it."
   ]
  },
  "ruins/Ruined Grove": {
   "text": [
-   "A round-topped hut shaped like a giant acorn cap, resting on four thick tree stumps.",
-   "The dome is made of ragged layers of bark, pale at the bottom and rusty orange above, and a bush of green leaves sprouts from its mossy top.",
-   "Under its rim lies a square of huge reddish logs, with more plants growing at the corners.",
-   "The stumps hold up those corners, with snapped-off branches like thorns and roots that spread over the ground.",
+   "A small, domed hut of wood and bark, standing on four thick tree stumps, one at each corner.",
+   "The dome is made of ragged layers of bark, pale at the bottom and rusty orange above, with moss and a bush of green leaves on top.",
+   "It rests on a square frame of huge reddish logs, with more plants growing at the corners.",
+   "The stumps under the frame have short, pointed stubs of branches, and their roots spread over the ground.",
    "Low plank walls stand between them, with wide gaps.",
-   "Inside, a barrel has rolled onto its side by a green pot, and white sacks lie scattered on the bare ground."
+   "Inside, a barrel lies on its side by a green pot, and white sacks lie on the bare ground."
   ]
  },
  "ruins/Ruined Guild House": {
   "text": [
-   "A big, two-story lodge of logs and bark, with a shaggy roof and a plank terrace at one side.",
-   "The roof bulges out in rusty orange and tan layers of bark, and its flat top is overgrown with grass and mossy boulders.",
-   "Hollow, jagged tree stumps stand up there too, and a tiny turret with a pointed cap rises from the tallest.",
-   "Between the two floors, huge reddish logs run all around the house, and their ends are carved into scowling beaver heads.",
-   "The terrace sits at the height of those logs, with a broken railing and a bench tipped on end.",
-   "Under the terrace, a striped awning has slumped across a round blue-green door, above a barrel of bright blue water and a tumbled crate."
+   "A big, two-story lodge of logs and bark, with a thick, rounded roof and a plank terrace at its left side.",
+   "The roof is made of ragged layers of bark, rusty orange and tan, and its flat top is covered with grass and mossy boulders.",
+   "Hollow tree stumps with jagged rims stand among them, and a tiny round tower with a pointed cap rises from the tallest one.",
+   "Between the two floors, huge reddish logs run all around the house, and their ends are carved into frowning beaver heads.",
+   "The terrace is level with those logs, and it has a broken railing and a bench tipped on end.",
+   "Under the terrace, a striped awning hangs down across a round blue-green door, behind a barrel of bright blue water and two crates."
   ]
  },
  "ruins/Ruined Harpy House": {
   "text": [
-   "An elegant little house with white walls and a tall purple roof, square at one end and rounded at the other.",
-   "The roof is scuffed purple boards, edged in brass.",
-   "At the rounded end, a half dome of stained glass bulges out below it, unbroken, in blue, violet and lime green.",
-   "A wide brass gutter runs all the way around the top of the walls, partly filled with blue pipes, and it has cracked apart at a front corner.",
+   "A small house with white walls and a tall purple roof, square at the left end and rounded at the right.",
+   "The roof is made of scuffed purple boards, edged in brass.",
+   "It stops short of the rounded end, which is covered by a lower half dome of stained glass, unbroken, in blue, violet and lime green.",
+   "A wide brass gutter runs all the way around the top of the walls, with blue pipes lying in parts of it, and it is cracked apart at the left front corner.",
    "The walls below are streaked with rust.",
-   "In the middle of the front is a pointed brass doorway with no door, and to the right of it a purple awning hangs crumpled between twisted brass arms.",
+   "In the middle of the front is a pointed brass doorway with no door, and to the right of it a purple awning hangs crumpled between bent brass arms.",
    "Another of those arms lies on the ground in front, next to a short, curved piece of blue pipe."
   ]
  },
@@ -225,171 +231,171 @@
   "text": [
    "A flat, open wagon with a tall wooden arch at each end, under the remains of a bright orange canopy.",
    "Four tall poles lean around the wagon, two on each side, and bent rods reach across the top from one side to the other.",
-   "On the left, two strips of orange cloth are in place over the rods, with yellow swirls and jagged sky-blue borders.",
-   "On the right the rods are bare, except for one torn scrap that points like a pennant.",
+   "On the left, two strips of orange cloth lie over the rods, with yellow swirls and jagged sky-blue borders.",
+   "On the right the rods are bare, except for one torn, pointed scrap of cloth.",
    "Below that scrap, the front wheel lies flat on the ground, and the big wheel behind it leans away from the wagon.",
    "The plank ramp under the front arch is twisted to one side.",
-   "Crates, sacks and a green jar have slid about on the wagon floor."
+   "Crates, sacks and a green jar lie scattered on the wagon floor."
   ]
  },
  "ruins/Ruined Herb Garden": {
   "text": [
-   "A broad, rustic shed with a heavy pitched roof on thick wooden posts, half its walls missing and its front wide open.",
-   "A gigantic log with scaly orange bark forms the ridge, and the slopes on either side are tan shingles with moss creeping through the gaps.",
-   "Under the front end of the log, a carved wolf's head hangs tilted, scowling sideways, with ears like long spikes.",
-   "To the left of the head, a bright green awning with a yellow diamond has lost its supports and droops almost to the ground, over a small bench knocked askew.",
-   "In front lies one of its poles, with a sickle across it.",
+   "A broad wooden shed with a heavy, sloping roof on thick posts, open at the front and missing half its walls.",
+   "A gigantic log with orange bark runs along the top of the roof, and the slopes on either side are tan shingles with moss in the gaps.",
+   "Under the front end of the log hangs the carved head of a fox with two long, pointed horns, tilted to one side and frowning.",
+   "To the left of the head, a bright green awning with a yellow diamond on it hangs almost to the ground, over a small overturned bench.",
+   "In front lies a wooden pole, with a sickle across it.",
    "Inside the shed are an empty blue pot, a barrel and some white sacks."
   ]
  },
  "ruins/Ruined Herbalist Camp": {
   "text": [
-   "A covered wagon with most of its cover gone, leaving arched wooden ribs and a few pieces of rich purple cloth.",
-   "Over the middle lies a strip of violet-blue, with a pale lily bud outlined on each side.",
-   "On the near side, the end of that strip sags out to a crooked rod between two tall, leaning poles, like an awning.",
-   "A plank ramp sticks up crookedly at each end of the wagon.",
+   "A wooden wagon with a rounded roof, most of its cloth gone, leaving arched ribs and a few pieces of bright purple cloth.",
+   "Over the middle lies a strip of violet-blue, with the pale outline of a flower bud on each side.",
+   "On the near side, the end of that strip is tied to a crooked rod between two tall, leaning poles and makes an awning.",
+   "A plank ramp stands half raised at each end of the wagon.",
    "On the ground by the poles, an empty wooden box lies on its side, among a small blue pot, a clay vase, a shovel, a sickle and an overturned bench.",
-   "On the far side of the wagon are two small planting boxes, both empty, one hanging at a slant."
+   "On the far side of the wagon are two shallow, empty wooden boxes, one hanging at a slant."
   ]
  },
  "ruins/Ruined Human House": {
   "text": [
-   "A small, sturdy cottage of pale stone and brown timber, under a great roof that sweeps outward like a pair of ski slopes.",
-   "The mossy blue-gray slates are all in place.",
-   "Thick beams edge the roof, but the curved wooden rails on top of them are working loose, and one has fallen to the ground at the front.",
-   "It leans beside the red front door, taller than the door itself.",
-   "The stone steps up to the door are cracked and lopsided.",
-   "To the left of the door, a cloth awning in tan, green and blue has dropped at one end and slants across an amber window.",
-   "Below it are a crate and a green jar, and around the corner a wooden bench is jammed up against the wall."
+   "A small cottage of pale stone and brown timber, with a steep roof that curves outward at the bottom.",
+   "The roof is covered in blue-gray slates with a little moss, and none are missing.",
+   "Thick, curved beams edge the roof at the front and back, and loose wooden rails lie crooked on top of them.",
+   "One of these rails leans against the front of the house, to the right of the red door, and it is taller than the door.",
+   "The stone steps up to the door are cracked and uneven.",
+   "To the left of the door, a cloth awning in tan, green and blue hangs at a slant across an amber window.",
+   "Below it are a crate and a green jar, and around the corner a wooden bench leans against the wall."
   ]
  },
  "ruins/Ruined Kiln": {
   "text": [
-   "A small house with a steep, scaly red roof, walled on the left half and open on the right.",
-   "The roof sags along the top, and beams curl up at both ends into carved serpent heads.",
-   "On its front slope, two stumps of blue pipe bend toward each other with a gap between them.",
-   "On the back slope, a fat blue chimney leans over to one side, its open mouth showing above the ridge.",
-   "Under the left half are walls of white plaster and red boards, with a low red door in a thick wooden frame.",
-   "The right half is held up by posts in jagged sleeves of dark stone.",
-   "On the ground between them lie another length of chimney, a fallen beam, and a low, round iron stove with prongs on top."
+   "A small house with a steep red roof, walled on the left half and open on the right.",
+   "The shingles are pointed, red and grayish pink, the ridge sags in the middle, and carved serpent heads rise at both ends of it.",
+   "On the front slope, two stumps of blue pipe bend toward each other with a gap between them.",
+   "On the back slope, a thick blue chimney leans to one side, with its open end showing above the ridge.",
+   "Under the left half are walls of white plaster and red-brown boards, with a low red door in a thick wooden frame.",
+   "The right half of the roof stands on thick posts of dark stone.",
+   "On the ground between them lie another piece of chimney, a fallen beam, and a low, round iron stove with prongs on top."
   ]
  },
  "ruins/Ruined Leatherworks": {
   "text": [
-   "A timber lodge with a steep, scaly red roof, walled on the left and stripped to bare beams on the right.",
-   "The scales are bright red and grayish pink, with mossy green in the cracks, and carved serpent heads curl up at both ends of the ridge.",
-   "Over the right end there are no scales at all, and the ridge and rafters frame the sky.",
-   "On the left, a smaller roof juts forward over the entrance, and the thick beam along its top has snapped in the middle.",
-   "Beneath it are walls of red boards and white plaster, and a low red door wrenched crooked, frame and all.",
-   "On the right, under the open rafters, ropes sag between thin poles with nothing hanging from them, and two crates lie among fallen rails."
+   "A timber lodge with a steep red roof, with walls on the left and only bare beams on the right.",
+   "The shingles are pointed, bright red and grayish pink, with mossy green between them, and carved serpent heads rise at both ends of the ridge.",
+   "Over the right end there are no shingles at all, only the ridge and the rafters.",
+   "On the left, a smaller roof comes forward over the entrance, and the thick beam along its top is broken in the middle.",
+   "Below it are walls of red boards and white plaster, and a low red door that hangs crooked in its frame.",
+   "On the right, under the bare rafters, ropes sag between thin poles with nothing hanging from them, and two crates lie among fallen rails."
   ]
  },
  "ruins/Ruined Lizard House": {
   "text": [
-   "A small, square wooden hall with a steep roof, the whole thing leaning as if a giant had shouldered it.",
-   "The roof is red and ashy purple scales, and it has slid to one side, so that a corner post sticks up past its edge.",
-   "The ridge is cracked in the middle, but the pairs of carved serpent heads at both ends are unharmed, jaws open, looking outward.",
-   "Just below the roof, long, curved ivory tusks jut out from all four walls.",
-   "The walls are pale plaster and flaking red boards on dark stone, skewed between heavy corner posts lined with little white spikes.",
-   "In each end wall, two black teardrop windows look out like narrowed eyes.",
-   "There is no door anywhere, only wall all the way around."
+   "A small, square wooden hall with a steep roof, the whole building leaning to one side.",
+   "The roof has red and grayish purple shingles, and it sits off center, so that one corner post stands higher than its edge.",
+   "The ridge is cracked in the middle, and at each end of it is a pair of carved serpent heads with open jaws, looking outward.",
+   "Just below the roof, long, curved ivory tusks stick out from all four walls.",
+   "The walls are pale plaster and flaking red boards on dark stone, between heavy corner posts lined with small white spikes.",
+   "Each end wall has two black windows shaped like teardrops, side by side.",
+   "There is no door in any of the walls."
   ]
  },
  "ruins/Ruined Lumbermill": {
   "text": [
-   "A small sawmill shaped like a short tunnel, with a big water wheel that has collapsed into the gap in its roof.",
+   "A small sawmill shaped like a short tunnel, with a big water wheel lying tilted in a gap in its roof.",
    "The long sides are walls of stacked logs, and both ends are open, each under a thick, round wooden arch.",
-   "The wheel lies tilted between the arches, with blue metal paddles and long wooden spikes along its rims.",
-   "Its axle, a carved log, sticks up steeply on one side like the mast of a sinking ship.",
-   "Outside each wall, the pale, forked tree trunk that held the axle stands empty.",
+   "The wheel lies between the arches, with blue metal paddles and long wooden spikes along its rims.",
+   "Its axle, a thick carved log, sticks up steeply out of the roof on the left.",
+   "Outside each wall stands a pale, forked tree trunk with nothing resting in the fork.",
    "In the front arch, a huge circular saw with jagged steel teeth lies on the ground, behind a log and two dark ramps.",
-   "The corner posts are tree stumps, each topped with the carved head of a frowning beaver."
+   "The corner posts are tree stumps, and at the top of each is the carved head of a frowning beaver."
   ]
  },
  "ruins/Ruined Manufatory": {
   "text": [
-   "An elegant two-story workshop with white walls, purple roofs, and brass and blue pipework along every edge.",
+   "A two-story workshop with white walls, purple roofs, and brass and blue pipes along every edge.",
    "The upper roof is low, with a long, empty slot in the middle of its purple boards.",
-   "The large toothed wheel that stood in the slot has jumped out and landed at the left front corner of the roof, like a hat about to blow off.",
-   "Below it, on the left side, a curved stained-glass window of blue and green bulges out, unbroken.",
+   "A large toothed wheel lies tilted on the left front corner of that roof.",
+   "Below the wheel, along the left side, is a low, rounded roof of blue and green stained glass, unbroken.",
    "At the front, a smaller purple roof slopes down over a pointed doorway with no door, and its gutter sags at one end.",
-   "A crate is tipped over by the doorway, and two barrels and another crate have rolled into the corner to the left."
+   "A tipped crate lies by the doorway, and two barrels and another crate lie in the corner to the left."
   ]
  },
  "ruins/Ruined Market": {
   "text": [
-   "Four small wrecked stalls around a littered yard, like a village fair after a stampede.",
-   "The biggest is a wooden booth with a rounded scarlet roof, open at one end, with a red flap hanging crooked over its counter.",
-   "Across the yard from it stands a smaller booth of yellow boards and green panels, with no roof at all, just two bare arches.",
+   "Four small wrecked stalls around a littered yard.",
+   "The biggest is a wooden booth with a rounded red roof, open at one end, with a red flap hanging crooked over its counter.",
+   "Across the yard from it stands a smaller booth of yellow boards and green panels, with no roof, only two bare arches.",
    "The other two stalls face each other between the booths, and they are only cloths in cream, gold and green, sagging between poles.",
-   "One cloth shelters a table, and the other's table is flipped on its side.",
-   "At the way into the yard, a thick, dark plank slumps between two crooked posts.",
-   "Barrels, crates and green jars lie about, and a shield-shaped sign has fallen in the middle."
+   "Under one cloth a table stands upright, and under the other the table lies on its side.",
+   "At the way into the yard, a thick, dark plank lies at a slant across two crooked posts.",
+   "Barrels, crates and green jars lie around the yard, and a shield-shaped sign lies in the middle."
   ]
  },
  "ruins/Ruined Monastery": {
   "text": [
-   "A tall, two-story house of timber and pale stone, with a round tower at one side whose pointed roof has slipped crooked.",
-   "The tower is as high as the walls of the house, and its roof is a cone of blue-gray slate, tipped away from the house like a hat.",
-   "The big roof of the house is steep, mossy and whole, sweeping outward at the bottom.",
-   "Curved wooden rails have come loose from its edges and lie at odd angles.",
-   "Narrow, pointed windows of amber glass look out from the upper floor, all unbroken.",
-   "Below them, in the middle of the front, the wide red door is shut.",
-   "At the foot of the tower, an overturned bench lies on top of a fallen red banner with jagged white signs."
+   "A tall, two-story house of timber and pale stone, with a round tower at its right side.",
+   "The tower is as high as the walls of the house, and its cone-shaped roof of blue-gray slate is tipped away from the house.",
+   "The big roof of the house is steep, curving outward at the bottom, with a little moss and no holes.",
+   "The curved wooden rails along its edges are loose and lie at odd angles.",
+   "In the upper floor are narrow, pointed windows of amber glass, all unbroken.",
+   "Below them, in the middle of the front, a wide red door is shut.",
+   "At the foot of the tower, an overturned bench lies on top of a red banner with jagged white signs."
   ]
  },
  "ruins/Ruined Pantry": {
   "text": [
-   "A two-story villa of gray-green stone, overgrown with moss, with a balcony at one front corner that is about to give way.",
-   "The thick pillar under that corner has snapped and shifted, so the balcony hangs over an open porch.",
+   "A two-story house of gray-green stone, overgrown with moss, with a sagging balcony at the right front corner.",
+   "The balcony hangs over an open porch, and the thick pillar under it is broken and out of line.",
    "On the balcony, a barrel lies on its side behind a red-brown railing, and on the porch below are a patched sack and a tilted crate.",
-   "Next to the porch, ragged moss curtains a dark archway.",
+   "To the left of the porch is a dark archway with ragged moss hanging in it.",
    "A stone gutter full of bright blue water runs all the way around the house between the two floors.",
-   "The windows above it are black holes.",
-   "The steep roof is brilliant blue, with yellow-green moss creeping up from its edge, and a blue chimney with a pointed hat leans out of it at the back."
+   "The windows above it are black and empty.",
+   "The steep roof is bright blue, with yellow-green moss along its lower edge, and a blue chimney with a pointed cap leans out of it at the back."
   ]
  },
  "ruins/Ruined Plantation": {
   "text": [
-   "A little farm shed with a curved red roof like the lid of a treasure chest, leaning on its posts and open at both ends.",
+   "A small farm shed with a rounded red roof, open at both ends and leaning a little on its posts.",
    "The red paint is flaking.",
    "The side walls are yellow-brown planks above a strip of green panels.",
    "From the left wall, a cloth awning in cream, yellow and green stretches out to two poles, with its plain brown edge hanging down almost to the ground.",
-   "Everything that was stored here has spilled: white sacks, an open brown bag, green pots and a tilted crate lie inside the shed, in front of it and under the cloth.",
+   "White sacks, an open brown bag, green pots and a tilted crate lie inside the shed, in front of it and under the cloth.",
    "Among them is a thick, black, curved beam.",
-   "At the right front corner, a scrap of wooden fence hangs on to one crooked post."
+   "At the right front corner, a short piece of broken fence hangs on one crooked post."
   ]
  },
  "ruins/Ruined Press": {
   "text": [
-   "A low stone building, a bit like a small temple, with a steep roof over the left part and a flat top over the right.",
-   "The steep roof is vivid blue, half overgrown with yellow-green moss, and it sits crooked, like a badly fitted lid.",
-   "At its foot, a channel of bright blue water runs around the whole building.",
-   "Two great blue tanks stand at the right end, in plain view between the pillars.",
-   "Their round brass lids show in the flat top, and a brass dome has toppled over between them.",
-   "On the front wall next to the tanks hangs a stack of fat blue and brass cylinders, the lowest slipping loose.",
+   "A low stone building with a steep roof over the left part and a flat top over the right.",
+   "The steep roof is bright blue, half overgrown with yellow-green moss, and it sits crooked on the walls.",
+   "Below it, a channel of bright blue water runs around the top of the whole building.",
+   "Two big blue tanks stand at the right end, visible between the pillars.",
+   "Their round brass lids show in the flat top, and a brass dome lies on its side between them.",
+   "On the front wall next to the tanks hang three thick blue and brass cylinders, one above the other, the lowest hanging crooked.",
    "The left front corner is an open porch, where a clay jar and a blue flask lie near orange curtains."
   ]
  },
  "ruins/Ruined Provisioner": {
   "text": [
-   "A wooden workshop in three parts: a low one on the left, a taller one in the middle, and on the right a bare frame.",
-   "The left and middle parts have curved roofs of bright red and weathered white boards, and a blue chimney with a pointed hat rises from the middle one.",
-   "Right under the middle roof is an open loft, where two barrels have rolled over.",
-   "The frame on the right is thick gray timbers, and one of its curved ribs has broken off halfway.",
+   "A wooden workshop in three parts: a low one on the left, a taller one in the middle, and a bare frame on the right.",
+   "The left and middle parts have curved roofs of bright red and weathered white boards, and a blue chimney with a pointed cap rises from the middle one.",
+   "Right under the middle roof is an open loft, where two barrels lie on their sides.",
+   "The frame on the right is made of thick gray timbers, and one of its curved ribs is broken off halfway.",
    "On the plank floor inside it, a huge iron anvil lies on its side among crates, a green jar and a big toothed wheel.",
-   "At the left end of the front, a cloth awning in yellow, green and blue has dropped across the red door."
+   "At the left end of the front, a cloth awning in yellow, green and blue hangs down at a slant across the red door."
   ]
  },
  "ruins/Ruined Rainmill": {
   "text": [
-   "A slim, square tower of white stone and brown timber, with a low, flat-roofed wing on its left and a huge water wheel high on its right.",
-   "The wheel is a drum of wooden slats, and it clings to the tower slightly askew.",
-   "A smaller one has fallen to the ground below it and lies wedged between two leaning posts.",
+   "A slim, square tower of white stone and brown timber, with a low, flat-roofed wing on its left and a huge wooden water wheel high on its right.",
+   "The wheel is a drum of wooden slats with spokes at the ends, and it hangs slightly crooked.",
+   "A smaller one lies on the ground below it, wedged between two leaning posts.",
    "The top of the tower is flat and bare.",
-   "A long, curved wooden gutter has dropped from it and leans like a slide, with its foot on the roof of the wing.",
-   "Under the gutter, a cloth awning in yellow, green and blue is crushed against the tower.",
-   "A second awning has fallen in front of the wing, among crates, beside the stone steps to the tower's red door."
+   "A long, curved wooden gutter leans against the left side of the tower, with its lower end on the roof of the wing.",
+   "Under the gutter, a cloth awning in yellow, green and blue lies crushed against the tower.",
+   "A second awning lies on the ground in front of the wing, among crates, beside the stone steps to the tower's red door."
   ]
  }
 }

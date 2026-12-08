@@ -10,6 +10,8 @@ BANNED = re.compile(r"\b(now|still|already|yet|again|anymore|no longer|used to|h
 	r"models?|textures?|sprites?|tiles?et|renders?|assets?|seems?|appears?|image|picture shows|we see|relics?|prefabs?)\b|—", re.I)
 STYLE = re.compile(r"\b(harp(y|ies)|human|beaver|fox|lizard|frog|bat)(s|s'|'s|es'|es)?'? (style|fashion|architecture|design)|\b(typical|the usual|as usual|like the other|same as the)\b", re.I)
 
+FIGURE = re.compile(r"\b(like|as if|as though|crossed with|wearing the|fit for|something out of|as \w+ as|cheerful|cozy|snug|jolly|proud|menacing|sinister|fierce|brooding|dignified|stately|serene|squats?|huddled?|pokes?|poking|swoops?|swooping|sweeps?|sweeping|hugs?|climbs?|spills?|tumbles?|bristl\w+|blazing|blood[- ]red|monstrous|crammed|sprout\w*)\b", re.I)
+
 def matches(cond, state):
     return all(state[k] in v.split(",") for k, v in (c.split("=") for c in cond.split("&")))
 
@@ -23,7 +25,7 @@ def build(entry, state):
     return out
 
 def check(data, batch):
-    bad = 0
+    bad = 0; figures = []
     def say(*a):
         nonlocal bad; bad += 1; print(*a)
     for name, d in data.items():
@@ -37,6 +39,7 @@ def check(data, batch):
         for s in seen:
             if not re.match(r"^[A-Z\"'].*[.!?]$", s): say(name, "- not a sentence:", s)
             for m in BANNED.finditer(s): say(name, "- banned word", repr(m.group()), "in:", s)
+            for m in FIGURE.finditer(s): figures.append((name, m.group(), s))
             if STYLE.search(s): say(name, "- leans on knowledge of a style:", s)
             if s not in fixed and re.match(r"^(It|They|He|She|This|These|Them|Its|Their)\b", s): say(name, "- slot leans on its neighbour:", s)
         if re.match(r"^(The |An? )?[\w' ]{0,40}\b(is|are) ", str(next(iter(seen), ""))): print("look at the opening of", name, "-", next(iter(seen))[:80])
@@ -45,7 +48,8 @@ def check(data, batch):
         want = {i["key"] for i in json.load(open(batch))}
         for k in sorted(want - set(data)): say("missing", k)
         for k in sorted(set(data) - want): say("not in the batch", k)
-    print(len(data), "descriptions,", bad, "problems")
+    for n, w, s in figures: print("figure of speech?", n, "-", repr(w), "in:", s)
+    print(len(data), "descriptions,", bad, "problems,", len(figures), "possible figures of speech (each must be literal, or meet rule 2 or 4 of Say it plainly)")
 
 if __name__ == "__main__":
     data = json.load(open(sys.argv[1])); rest = sys.argv[2:]

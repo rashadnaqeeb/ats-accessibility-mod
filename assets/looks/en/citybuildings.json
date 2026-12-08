@@ -1,44 +1,44 @@
 {
 	"0_Square": {
 		"text": [
-			"Crooked houses with bright orange roofs and timbered walls, huddled together under a blue sky.",
-			"Behind them looms the foot of an immense gray stone tower, so large that only its base fits in view."
+			"Crooked timbered houses with bright orange roofs, crowded together under a blue sky.",
+			"Behind them stands a huge gray stone tower, so large that only its base fits in view."
 		]
 	},
 	"1_Forge": {
 		"text": [
-			"A thick, square tower of white brick, banded in dark metal and wrapped in brass pipes.",
-			"Next to it stands a timbered house with a deep blue roof, and black smoke billows across the sky behind it."
+			"A thick, square tower of white brick, with bands of dark metal around it and brass pipes along its sides.",
+			"Next to it stands a timbered house with a deep blue roof, and black smoke drifts across the sky behind it."
 		]
 	},
 	"2_Pionieer": {
 		"text": [
 			"The side of a tall timber-framed building, white between its brown beams, with a wooden balcony under a blue roof.",
-			"Lower blue roofs stretch away to the right, in front of a misty green forest and a gray sky."
+			"Lower blue roofs lie to the right, in front of a misty green forest and a gray sky."
 		]
 	},
 	"3_Archives": {
 		"text": [
-			"A grand gray stone entrance, topped by two curling, gold-edged roof peaks, one above the other.",
-			"Broad steps lead up to a red arched door with a glowing amber window on each side, and green plants spill over the ledges."
+			"A large gray stone entrance, topped by two curved, gold-edged roof peaks, one above the other.",
+			"Broad steps lead up to a red arched door with a glowing amber window on each side, and green plants hang over the ledges."
 		]
 	},
 	"4_Temple": {
 		"text": [
-			"A white stone church like a small fortress, with square towers under steep, pale blue roofs.",
-			"Warm orange light fills its arched doorway and pointed windows, against a heavy gray sky."
+			"A white stone church with thick, square towers and steep, pale blue roofs.",
+			"Orange light fills its arched doorway and pointed windows, and the sky behind it is a heavy gray."
 		]
 	},
 	"5_FirstDawn": {
 		"text": [
 			"A large timber-framed hall on a grassy rise, with a blue roof and two round wooden turrets.",
-			"Great wooden wheels, like the wheels of a water mill, are mounted on its side."
+			"Three wooden wheels, the biggest half the height of the hall, are mounted on its side."
 		]
 	},
 	"6_ResearchTower": {
 		"text": [
-			"A slim black tower on a bare rock, crackling with power.",
-			"Blue light glows in its slits, and bolts of blue lightning leap from a crown of claws at the top, while orange lava runs down a dark mountain behind."
+			"A thin black tower on a bare rock, with blue lightning shooting from the top.",
+			"Blue light glows in its narrow windows and between the curved claws at its top, and orange lava runs down a dark mountain behind."
 		]
 	}
 }

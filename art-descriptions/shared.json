@@ -1,10 +1,10 @@
 {
  "@cysts": [
   {
-   "cysts=one&storm=no": "A gray-blue bud clings to the building, on a star of bright green leaves.",
-   "cysts=many&storm=no": "Gray-blue buds cling to the building, each on a star of bright green leaves.",
-   "cysts=one&storm=yes": "A monstrous flower sprouts from the building, with pale violet petals tipped in dark blue and marked with red and turquoise spots like eyes.",
-   "cysts=many&storm=yes": "Monstrous flowers sprout from the building, with pale violet petals tipped in dark blue and marked with red and turquoise spots like eyes."
+   "cysts=one&storm=no": "A closed gray-blue bud, set in a ring of bright green leaves, is growing on the building.",
+   "cysts=many&storm=no": "Closed gray-blue buds, each set in a ring of bright green leaves, are growing on the building.",
+   "cysts=one&storm=yes": "A huge open flower is growing on the building, with pale violet petals that are dark blue at the tips and marked with red and turquoise spots.",
+   "cysts=many&storm=yes": "Huge open flowers are growing on the building, with pale violet petals that are dark blue at the tips and marked with red and turquoise spots."
   }
  ],
  "@construction": [

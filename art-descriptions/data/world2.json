@@ -1,223 +1,223 @@
 {
  "modifiers/Modifier_SmallMap": {
   "text": [
-   "A giant brass surveying instrument: a telescope held up on long legs, with a compass lying beneath it.",
-   "The legs stand on a broad brass base, a pair on each side, joined at the top by a crossbar.",
-   "The telescope rests on the middle of the crossbar, tilted as if aimed at something far off.",
-   "It is a thick golden tube with a dark, glassy lens at the front end, and a slimmer tube is fixed along the top of it.",
-   "Beside the telescope, a curved brass arc for measuring angles hangs from the crossbar.",
-   "The compass sits on the base between the legs, a round white dial with a fat, diamond-shaped needle of bright red.",
-   "The metal is a rich golden yellow, and it gleams against the stepped, six-sided platform of blue stone below."
+   "A giant brass surveying instrument: a telescope held up on four long legs, with a compass lying beneath it.",
+   "The legs stand on a broad brass base, two on each side, and a crossbar joins them at the top.",
+   "The telescope rests across this bar.",
+   "It is a thick golden tube with a dark glass lens at the front end, and a slimmer tube is fixed along the top of it.",
+   "Beside the telescope, a curved brass arc for measuring angles hangs from the bar.",
+   "The compass sits on the base between the legs. It has a round white dial and a thick, diamond-shaped red needle.",
+   "The base stands on a stepped, six-sided platform of blue-green stone."
   ]
  },
  "modifiers/Modifier_TraderAttack": {
   "text": [
-   "A compact stone fort, like a toy castle, with a small square keep on the roof of a wider, lower block.",
-   "Battlements, a row of square stone teeth, run around the top of both.",
-   "The keep sits toward one end of the roof and has a floor of brown planks on top.",
-   "The walls are pale blue-gray, spotted with small dark holes and stained with green and yellow mold toward the ground.",
-   "A thick, sloping block of dark stone braces each corner of the lower block, and a plain wooden door in one of its long sides is shut tight.",
-   "No weapons, flags or guards are in sight.",
-   "Sharp, dark boulders lie about the walls on a six-sided platform of mossy, blue-green stone."
+   "A small stone fort in two parts: a wide, low block, and a smaller square tower on its roof.",
+   "Battlements of square stone blocks run around the top of both parts.",
+   "The tower stands toward one end of the roof and has a floor of brown planks on top.",
+   "The walls are pale blue-gray with small dark holes in them, stained green and yellow near the ground.",
+   "A thick block of dark stone with sloping sides supports each corner of the lower part.",
+   "A plain wooden door in one of its long walls is shut.",
+   "Large, sharp-edged boulders lie against the walls, on a six-sided, stepped platform of blue-green stone."
   ]
  },
  "modifiers/Modifier_UntamedWilds": {
   "text": [
-   "A monstrous green root, rearing out of the ground like a sea serpent, with a ring of smaller roots around its foot.",
-   "The big one is as thick as an ancient tree. It climbs, bends right over at the top and reaches out sideways, thinning to a sharp, curved tip.",
-   "Its skin is a glossy olive green, ridged and knotted like twisted wood, and it fades to bright teal toward the point.",
-   "Some of the smaller roots creep outward along the stone, and others lift their ends and curl them up like fern fronds.",
-   "All of them spring from one spot in the middle of a low, six-sided platform, whose pale blue steps are the only tidy thing about the place."
+   "One huge green root growing up out of the ground, with a ring of smaller roots around its foot.",
+   "The big root is as thick as a tree trunk at the bottom.",
+   "It rises, bends right over at the top and reaches out sideways, narrowing to a sharp, curved tip.",
+   "It is olive green with deep ridges and knots, and turns bright teal toward the tip.",
+   "Some of the smaller roots lie along the stone, and others lift their ends and curl them into spirals.",
+   "All of them grow from one spot in the middle of a six-sided, stepped platform of pale blue-green stone."
   ]
  },
  "worldseals/0 Normal Seal": {
   "text": [
-   "A huge rune of acid-green light, standing upright in the air above a six-sided frame that lies flat on the land.",
-   "The left half of the rune is a thick, jagged crescent, open to the right, with a blunt horn at its top.",
-   "From the top of the crescent an arm reaches to the right, dips, and flicks up at the end into a thin claw.",
-   "A small, loose diamond floats in the open side of the crescent.",
-   "Behind the rune hangs a wide magic circle drawn in thin green strokes, with rings, spirals and crossed triangles, and round sparks drift through a poisonous green glow.",
-   "The frame below is black with two thin rims of bronze.",
-   "All around it, white and violet lightning crackles over the ground like a net of live wires."
+   "A huge, bright green rune, floating upright above a black, six-sided frame that lies on the ground.",
+   "The left half of the rune is a thick crescent with jagged edges, open to the right.",
+   "The crescent has a blunt point at the top, and its lower end narrows toward the right.",
+   "From the upper part of the crescent, an arm reaches out to the right and dips a little on the way.",
+   "At its end the arm turns up into a thin, curved hook.",
+   "A small, separate diamond floats below the arm, to the right of the crescent's lower end.",
+   "Green light glows around the rune.",
+   "A magic circle of thin green lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "worldseals/1 Hard Seal": {
   "text": [
-   "A great rune of bright cyan light, hanging upright in a deep blue glow over a six-sided frame on the ground.",
-   "The rune is a broad, ragged blot with claws, like a splash of water caught in midair.",
-   "Hooked tips curl off it at the top, down the left side and at the right.",
-   "A large round bite is missing from its lower right side, and beneath the bite the rune ends in a sharp point.",
-   "A magic circle of fine blue lines stands behind it, rings within rings, with spirals and crossed triangles, and round blue sparks float past.",
-   "The frame beneath is black between two thin rims of bronze.",
-   "Veins of white and violet lightning flicker across the ground on every side of it."
+   "A huge, bright cyan rune, floating upright above a black, six-sided frame that lies on the ground.",
+   "The rune is a broad, uneven shape with hooked points around its edge.",
+   "On the left side, a large hook curves down at the top, a smaller one sticks out below it, and a wide point sticks out at the bottom.",
+   "At the right, a thick arm ends in two points that turn down.",
+   "A large, round notch is cut into the lower right side.",
+   "Below the notch, the rune ends in a sharp corner at the bottom and a long point to the right.",
+   "The glow around it is deep blue.",
+   "A magic circle of thin blue lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "worldseals/2 Very Hard Seal": {
   "text": [
-   "A blazing magenta rune in the shape of a thick arch with two horns, standing in the air over a six-sided frame on the ground.",
-   "The horns are sharp and point straight up, one from each shoulder.",
-   "The left leg is long and ends in a barbed foot, and the right leg is short and pointed.",
-   "In the space under the arch floats a separate curl, thin at the top and fat and round at the bottom.",
-   "A ghostly second outline shimmers at the edges of the rune.",
-   "Around it spreads a glow of deep blue-violet with drifting sparks, and behind it hangs a magic circle of thin purple lines, with rings, spirals and triangles.",
-   "The frame underneath is black with slim bronze rims, and white and violet lightning lashes over the land around it."
+   "A huge, bright magenta rune in the shape of a thick arch with two horns, floating upright above a black, six-sided frame that lies on the ground.",
+   "The horns are sharp and point straight up, one from each side of the arch, and the left one is taller.",
+   "The left leg of the arch is long, with a wide, pointed foot. The right leg is short and narrows to a point.",
+   "In the space under the arch floats a separate curl, thin at the top and thick and round at the bottom.",
+   "Along its edges the rune has a second, fainter outline, and the glow around it is deep blue-violet.",
+   "A magic circle of thin purple lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "worldseals/3 Impossible Seal": {
   "text": [
-   "A rune of blazing yellow light, hanging upright above a six-sided frame on the ground, and as hard to look at as the sun.",
-   "Its main part is a thick arch with thorns all along the outside.",
-   "The left leg of the arch is thin and jagged. The right leg is fat, and swells out before it curves to a tip like a tusk.",
-   "A three-cornered splinter floats loose at the upper left.",
-   "The air around the rune smolders orange and dusky red, and round orange sparks drift through it.",
-   "Behind it a magic circle is drawn in lines of gold, with rings, spirals and crossed triangles.",
-   "The frame beneath is black with thin rims of bronze, and over the land around it crackles a web of white and violet lightning."
+   "A huge, bright yellow rune in the shape of a thick arch, floating upright above a black, six-sided frame that lies on the ground.",
+   "Large, sharp points stick out along the top and the right side of the arch.",
+   "The left leg is thin and jagged, and ends in a point.",
+   "The right leg is wide and rounded, and curves to a sharp tip at the bottom right.",
+   "A small, separate piece with three corners floats at the upper left.",
+   "The air around the rune glows orange and dark red.",
+   "A magic circle of thin gold lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "worldseals/8 Ascension V Seal": {
   "text": [
-   "A rune of pure white light, shaped like a ghostly gateway and standing in the air over a six-sided frame on the ground.",
-   "It has two long legs that taper to points as sharp as fangs.",
-   "A sagging beam joins them at the top, and its ends turn up into horns, the right one higher and heavier than the left.",
-   "An icy blue halo surrounds the gateway, and pale blue sparks float around it like snow.",
-   "Thin, gray-white strokes trace a magic circle behind it, with rings, spirals and crossed triangles.",
-   "The frame below is black with bronze edges.",
-   "Outside the frame, white and violet lightning branches across the ground."
+   "A huge, bright white rune in the shape of a gateway, floating upright above a black, six-sided frame that lies on the ground.",
+   "It has two long legs, each narrowing to a sharp point at the bottom.",
+   "A thick beam joins them at the top and sags a little in the middle.",
+   "The ends of the beam reach out past the legs and turn up into horns, and the right one is higher and thicker than the left.",
+   "The rune has pale blue edges, and a blue-green glow surrounds it.",
+   "A magic circle of thin gray-white lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "worldseals/13 Ascension X Seal": {
   "text": [
-   "A great rune of electric blue, floating upright in a purple glow above a six-sided frame on the ground.",
-   "The rune is a thick ring with five corners, and the corners stick out like thorns.",
-   "The ring is open at the right, where its two ends narrow to needle points and almost touch.",
-   "The hollow in the middle has a rough, bitten edge and is filled with violet light.",
-   "The blue is bright as neon at the top and softens toward violet at the lowest point.",
-   "A magic circle of the same neon blue shines around the rune, with rings, spirals, crescents and crossed triangles, and purple sparks drift through the haze.",
-   "The frame below is black with thin bronze rims, and white and violet lightning crackles over the land around it."
+   "A huge, bright blue rune in the shape of a thick, broken ring, floating upright above a black, six-sided frame that lies on the ground.",
+   "The outside of the ring has five corners, and most of them stick out in sharp points.",
+   "The ring is open at the right, where its two ends narrow to thin points and almost touch.",
+   "The space in the middle has an uneven edge and is filled with violet light.",
+   "The rune is cyan at the top and turns toward violet at the lowest point, and the glow around it is purple.",
+   "A magic circle of thin blue lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "worldseals/18 Ascension XV Seal": {
   "text": [
-   "A burning, blood-red rune like an open, fanged maw, hanging upright in a red haze over a six-sided frame on the ground.",
-   "Its body is a heavy cup with thorns along the outside.",
-   "Two jagged arms reach up from the cup, the left one ending in a curved horn and the right one in a broad blade.",
-   "Small round dots float in the gap between the arms, and a sharp splinter hangs apart at the lower right.",
-   "The horn and the blade blaze solid red, while the cup is a see-through, shimmering red with glowing edges, as if it were fading into smoke.",
-   "Faint red lines behind the rune form a magic circle of rings, spirals and triangles, among sparks like embers.",
-   "The frame below is black with bronze rims, and white and violet lightning flickers over the land around it."
+   "A huge, bright red rune in the shape of a cup with two raised arms, floating upright above a black, six-sided frame that lies on the ground.",
+   "The cup is wide and heavy, with sharp points along the outside.",
+   "The left arm ends in a curved horn, and the right arm in a broad, pointed blade.",
+   "Three small dots float in the space between the arms, and a separate, pointed piece lies at the lower right of the cup.",
+   "The horn and the blade are solid red, while the cup is see-through, with bright red outlines.",
+   "A dim red haze surrounds the rune.",
+   "A magic circle of thin red lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "worldseals/23 Ascension XX Seal": {
   "text": [
-   "A rune of cold, silvery white, standing upright in a cloud of fierce crimson pink above a six-sided frame on the ground.",
-   "The rune is a thick band bent into a rough heart, pointed at the bottom and open at the top.",
-   "Its two shoulders stick out like thorns, the right one higher than the left.",
-   "From the shoulders the band narrows to a pair of long needles that lean together and nearly meet.",
-   "The pink glow burns strongest in the hollow of the heart.",
-   "Around the rune, strokes of pearly light draw a magic circle of rings, spirals and crossed triangles, and pink sparks float by.",
-   "The frame underneath is black with thin bronze rims, and white and violet lightning forks across the land beyond."
+   "A huge, silvery white rune in the shape of a rough heart, floating upright above a black, six-sided frame that lies on the ground.",
+   "The heart is a thick band, pointed at the bottom and open at the top.",
+   "Its two upper corners stick out in sharp points, and the right one is higher than the left.",
+   "From these corners the ends of the band turn inward, narrow to long, thin points and lean toward each other, with a small gap between them.",
+   "The glow around the rune is a strong crimson pink, and it is brightest inside the heart.",
+   "A magic circle of thin pale pink lines stands behind the rune, and white and violet lightning flickers around the frame."
   ]
  },
  "hexes/Coastal Grove": {
   "text": [
-   "Murky yellow-green lowland around a core of blue and teal hills.",
-   "Along all six sides the ground is smooth and olive gold, like a shore covered in seaweed, and it climbs gently toward the middle.",
-   "There the land crumples into sharp little ridges, deep sea blue in the hollows and paler on the crests.",
-   "Sometimes the blue lies in one solid knot of peaks, sometimes in two rough patches with yellow ground between them, and here and there it stains the land right out to the edge."
+   "Yellow-green lowland around a center of blue and teal hills.",
+   "Along the edges the ground is smooth and olive gold, and it rises gently toward the middle.",
+   "There it breaks up into sharp little ridges, deep blue in the hollows and paler along the tops.",
+   "In some places the blue hills form one solid group, and in others two rough patches with yellow ground between them.",
+   "Here and there the blue reaches right out to the edge."
   ]
  },
  "hexes/Citadel": {
   "text": [
-   "A dark, ragged volcano with a pale stone fortress on a round terrace halfway up its side.",
-   "The crater at the top is a pool of glowing orange-red lava, and streaks of the same fiery red run down the slopes between folds of black, gray and blue-green rock.",
-   "The terrace juts out from the mountainside like a great dish, with a low wall of pale stone for a rim and bright, mossy green ground beneath it.",
-   "The Citadel stands in the middle: two tall, slim towers side by side, as straight as the prongs of a tuning fork.",
-   "Between the towers are a pointed gate and, above it, a red emblem like a sprig of leaves.",
-   "Lower, blocky wings step down on either side, and a paved road runs out from the gate, spreading wide toward the rim.",
-   "Smaller hills of bare, wrinkled stone crowd the volcano's foot and fade into green land at the edges."
+   "A tall, dark volcano with a pale stone fortress on a round terrace halfway up its side.",
+   "The crater at the top is filled with glowing orange-red lava, and streaks of the same red run down the slopes, between folds of black, gray and blue-green rock.",
+   "The terrace sticks out from the mountainside and has a low wall of pale stone around its edge.",
+   "Bright yellow-green ground lies just below it.",
+   "The Citadel stands in the middle of the terrace, with two tall, straight, narrow towers side by side.",
+   "Between the towers is a pointed gate, and above the gate is a red emblem of a branch with leaves.",
+   "Lower, square buildings stand on either side of the towers, and a paved road leads out from the gate and widens toward the wall.",
+   "Around the foot of the volcano are smaller hills of bare, creased rock, with green land at the edges."
   ]
  },
  "hexes/Rocky Ravine": {
   "text": [
-   "Bare, dark stone from edge to edge, the color of slate and storm clouds.",
-   "The ground is split by black cracks and gullies, with rough blocks of paler, blue-gray rock standing up between them like broken teeth.",
-   "A trace of dull green or a streak of yellow shows on some of the rocks, the only color here.",
-   "One stretch is low and cracked like a dried-up riverbed, another is folded into long, dark ledges, and another is heaped into a steep crown of pale peaks.",
-   "It is a hard, forbidding country."
+   "Bare, dark gray stone from edge to edge.",
+   "The ground is split by black cracks and gullies, with rough blocks of paler, blue-gray rock standing between them.",
+   "The only other color is a little dull green or yellow on some of the rocks.",
+   "Some stretches are low and cracked, some are folded into long, dark ledges, and some rise to a steep ring of pale peaks."
   ]
  },
  "hexes/Coral Forest": {
   "text": [
-   "Dusky hills of purple and deep blue, like a sea floor left dry.",
-   "Low ridges wrinkle the middle of the land, gray-blue and bare, with light catching their sharp edges.",
-   "Around them the ground slopes down smoothly in soft, cloudy patches of color that melt into one another.",
-   "In some places dull violet covers almost everything. In others a strong ocean blue washes around the hills like water, or the two are blended evenly.",
-   "Everything is dim and dreamlike."
+   "Dark hills of purple and blue.",
+   "Low, bare ridges cover the middle of the land, gray-blue with paler edges.",
+   "Around them the ground slopes down smoothly, in soft patches of color that blend into one another.",
+   "Some places are mostly dull violet, some are mostly a strong, deep blue, and in others the two are evenly mixed.",
+   "The light is dim."
   ]
  },
  "hexes/Cursed Royal Woodlands": {
   "text": [
-   "Night-blue mountains ringed with rusty brown earth, dark and brooding.",
-   "The heights in the middle are a tangle of low, sharp ridges in a deep, inky blue, so strong that it is almost violet, with cold, pale light along the crests.",
-   "Below them the blue gives way in smoky patches to the brown of dead leaves.",
-   "In some places the peaks form one tight knot or straggle across in two groups, and in others a single long ridge runs through the middle while blue and brown swirl around it like smoke.",
-   "No green shows anywhere."
+   "Dark blue mountains with rusty brown earth around them.",
+   "The high ground in the middle is a mass of low, sharp ridges, in a blue so deep that it is almost violet, with paler light along the tops.",
+   "Lower down, the blue gives way to brown in soft, uneven patches.",
+   "In some places the peaks form one tight group, and in others two loose ones.",
+   "Elsewhere a single long ridge runs through the middle, with swirls of blue and brown around it.",
+   "There is hardly any green, and the land is dark and gloomy."
   ]
  },
  "hexes/Scarlet Orchard": {
   "text": [
-   "Brick-red land, as if the ground itself were stained, with cold blue hills in the middle.",
-   "The red lies smooth and even along the edges, then rises into folds and small, steep ridges.",
-   "At the top the rock breaks through in slate blue and smoky violet, with patches of dark teal running down the gullies.",
-   "The hills are sometimes a long, rumpled range, sometimes one star-shaped cluster of peaks, and sometimes two smaller groups with red earth between them.",
-   "Warm ground and cold stone clash, beautiful and a little sinister."
+   "Brick-red land with cold blue hills in the middle.",
+   "The red ground is smooth along the edges, then rises into folds and small, steep ridges.",
+   "At the top the rock is bare, in slate blue and grayish violet, with patches of dark teal in the gullies.",
+   "The hills may be one long range, one star-shaped group of peaks, or two smaller groups with red earth between them."
   ]
  },
  "hexes/Bamboo Flats": {
   "text": [
-   "Lush, dark green country, dappled with blots of deeper green like the crowns of trees.",
-   "The open ground is mossy, with warm touches of olive and gold, and blue water threads through it.",
-   "Its shape varies greatly.",
-   "Some of it is steep, with sharp, grassy peaks standing around a winding stream.",
-   "Some of it climbs to a high, rugged plateau of yellow-green crags, with a little water at its foot.",
-   "And some is almost flat, crossed by a bright blue river that branches like the veins of a leaf."
+   "Dark green country, dotted with round patches of deeper green.",
+   "The open ground is mossy, with touches of olive and gold, and blue water runs through it.",
+   "Some of it is steep, with sharp, grassy peaks around a winding stream.",
+   "Some of it rises to a high, rough plateau of yellow-green crags, with a little water at the foot.",
+   "The rest is almost flat, crossed by a bright blue river with many branches."
   ]
  },
  "hexes/Royal Woodlands": {
   "text": [
-   "Fresh green slopes rising to a heart of misty blue mountains.",
-   "The edges are soft and grassy, painted in every green from lime to deep emerald, and they swell gently toward the middle.",
-   "There the rock comes through in low, crinkled peaks of blue-gray and teal, touched with violet where the light falls.",
-   "The peaks may huddle in a single cluster, lie in two scattered groups, or form one long ridge with streaks of brown and blue swirling through the green around it.",
-   "It is a calm and inviting landscape."
+   "Green slopes rising to low blue mountains in the middle.",
+   "The edges are smooth and grassy, in many greens from lime to emerald, and the ground rises gently from there.",
+   "In the middle the rock is bare, in low, creased peaks of blue-gray and teal, with a little violet where the light falls.",
+   "The peaks may stand in one group, lie in two scattered groups, or form one long ridge, with streaks of brown and blue in the green around it.",
+   "The land looks calm."
   ]
  },
  "hexes/Sealed Forest": {
   "text": [
-   "Night-blue mountains ringed with rusty brown earth, dark and brooding.",
-   "The heights in the middle are a tangle of low, sharp ridges in a deep, inky blue, so strong that it is almost violet, with cold, pale light along the crests.",
-   "Below them the blue gives way in smoky patches to the brown of dead leaves.",
-   "In some places the peaks form one tight knot or straggle across in two groups, and in others a single long ridge runs through the middle while blue and brown swirl around it like smoke.",
-   "No green shows anywhere."
+   "Dark blue mountains with rusty brown earth around them.",
+   "The high ground in the middle is a mass of low, sharp ridges, in a blue so deep that it is almost violet, with paler light along the tops.",
+   "Lower down, the blue gives way to brown in soft, uneven patches.",
+   "In some places the peaks form one tight group, and in others two loose ones.",
+   "Elsewhere a single long ridge runs through the middle, with swirls of blue and brown around it.",
+   "There is hardly any green, and the land is dark and gloomy."
   ]
  },
  "hexes/Marshlands": {
   "text": [
-   "Cold, blue-green highland, as dim and drowned-looking as the bottom of a pond.",
-   "Everything is one family of color, from dark slate to pale sea green, with a hint of lilac on the rocky crests.",
-   "Smooth, damp slopes climb from the edges to crumpled ridges in the middle.",
-   "In many places the ground around them is pocked with round, dark holes packed close together like a honeycomb or a sponge.",
-   "Elsewhere there are only bare folds of misty blue rock.",
-   "The feeling is bleak, silent and wet."
+   "Cold, blue-green hills, dim and damp.",
+   "All the colors are close to one another, from dark slate to pale sea green, with a hint of lilac on the rocky tops.",
+   "Smooth slopes rise from the edges to creased ridges in the middle.",
+   "In many places the lower ground is full of round, dark holes, packed close together.",
+   "Elsewhere there are only bare folds of blue-gray rock."
   ]
  },
  "hexes/Ashen Thicket": {
   "text": [
-   "Scorched, rust-colored land around a crest of ash-gray rock.",
-   "The low ground is blotched with burnt orange, ocher and dark reddish brown, like old iron.",
-   "Gray spreads over it from the middle, where bare, jagged hills stand up the color of cinders.",
-   "Some stretches are mostly charcoal, with a glow of orange along one side.",
-   "Others are more broken, with a greenish tinge to the stone, and in a few a single pale ridge rises among swirls of orange, with pools of startling bright blue beside it."
+   "Rust-colored land around a center of ash-gray rock.",
+   "The low ground is a patchwork of burnt orange, ocher and dark reddish brown.",
+   "Toward the middle it turns gray, and bare, jagged hills stand there.",
+   "Some stretches are mostly charcoal gray, with orange along one side.",
+   "Others are more broken up, with a green tinge to the stone.",
+   "In a few, a single pale ridge rises among swirls of orange, with bright blue pools beside it."
   ]
  },
  "biomes/Bay": {
@@ -229,18 +229,18 @@
    ]
   },
   "text": [
-   "A sea floor without its sea, thick with giant seaweed and fat, gaping plants that look ready to bite.",
-   "Part of the forest is kelp: broad, rippling ribbons of dark green that stream up and sideways as if a current were pulling at them, so dense that the woods look like one tangled mass.",
-   "Among the kelp, and in crowds of their own, squat bulging plants like painted pots, as big as trees, spotted and striped in gold, green and turquoise.",
-   "Each has thick red lips around an open mouth, under a leaf like a drooping lid.",
-   "Spiky blue leaves spread like starfish around the foot of every tree.",
-   "In the clearings, the ground is a carpet of golden yellow weed and blue-green moss, broken by smooth banks of orange sand, rippled like a beach.",
+   "A forest of giant seaweed and giant pitcher plants, on ground that looks like a sea floor without the water.",
+   "The seaweed is dark green and as tall as trees, with long, broad, rippled leaves, and it grows so thickly that it forms one tangled mass.",
+   "The pitcher plants grow among the seaweed and in large groups of their own.",
+   "Each is a fat, hollow pouch, green or orange-brown, with thick red lips around a wide open mouth.",
+   "A long leaf curves over the mouth as a lid, and many of these leaves are striped in gold, orange and turquoise.",
+   "Pointed blue leaves spread out in a star around the foot of each plant.",
+   "The clearings are covered in golden yellow weed and blue-green moss, with smooth banks of orange sand, shaped into wavy ridges.",
    {
-    "season=Drizzle": "Light rain falls through a soft, grayish light that deepens the greens and dulls the gold.",
-    "season=Clearance": "The air is bright and warm, and the gold and green of the ground shine as if the tide had just gone out.",
-    "season=Storm": "Heavy rain lashes down, the kelp sinks into blue-black shadow, and the red lips of the plants stand out in the gloom."
-   },
-   "It is a gaudy, wet, slightly comical place, with an unpleasant feeling of being watched by hungry mouths."
+    "season=Drizzle": "Light rain falls, and the light is soft and grayish, with deeper greens and a duller gold.",
+    "season=Clearance": "The air is clear, and warm light brightens the gold and green of the ground.",
+    "season=Storm": "Heavy rain falls, the seaweed is almost black, and the red lips of the pitcher plants stand out in the dark."
+   }
   ]
  },
  "biomes/Cave": {
@@ -252,18 +252,18 @@
    ]
   },
   "text": [
-   "A forest of stone, where the trees carry boulders for crowns.",
-   "Twisted, gray-brown trunks and bare roots clutch great lumps of blue-gray rock and hold them up off the ground. Many of the rocks rise to a sharp peak, so from a distance the woods look like a sea of small, jagged mountains.",
-   "Other trunks grow right through the stone and stab upward in long, leafless spikes.",
-   "There is no foliage at all, only smears of acid yellow-green moss in the cracks between the stones.",
-   "Underfoot, sheets of dark slate break through brown earth in overlapping plates.",
-   "Thin, mossy grass covers the rest, olive and rust colored, with a few patches of livelier green.",
+   "A forest of bare trees that hold up large boulders where their leaves should be.",
+   "The trunks and roots are twisted and gray-brown, and they grip the blue-gray rocks and hold them off the ground.",
+   "Many of the rocks rise to a sharp point, so from a distance the woods look like rows of small, jagged mountains.",
+   "Other trunks grow up between the stones in long, leafless spikes.",
+   "There are no leaves at all, only bright yellow-green moss in the cracks of the rocks.",
+   "In the clearings, flat, overlapping sheets of dark slate show through brown earth.",
+   "Thin, mossy grass covers the rest, in olive and rust, with a few patches of brighter green.",
    {
     "season=Drizzle": "Light rain falls, and in the dull gray light the woods are nearly black, with a wet shine along the edges of the rocks.",
-    "season=Clearance": "Clear, warm light picks out every edge of the stone, and the trunks and bare ground take on a rosy brown.",
-    "season=Storm": "Heavy rain pours down, and everything drowns in a dark, cold blue, the stone crowns like a crowd of hooded figures."
-   },
-   "The whole land feels hard, ancient and half underground, as if the roof had been lifted off a cavern."
+    "season=Clearance": "Clear, warm light shows every edge of the stone, and the trunks and bare ground are a rosy brown.",
+    "season=Storm": "Heavy rain falls, and everything is a dark, cold blue."
+   }
   ]
  },
  "biomes/Coral Forest": {
@@ -275,19 +275,19 @@
    ]
   },
   "text": [
-   "A coral reef grown up on dry land, in colors almost too bright to believe.",
+   "A forest of brightly colored coral, seashells and huge leaves, growing on dry land.",
    "Three kinds of tree grow here, each in groves of its own.",
-   "The first are hot pink corals like frozen fire, each with a thick teal stem that bursts into a crown of upright, pointed branches.",
-   "The second are made of seashells, huge striped clams and coiled snail shells stacked one on another, in gray, violet and blue. Some of the shells gape to show a deep purple inside, and pale lilac antlers of coral grow out of them.",
-   "The third hold up enormous, drooping leaves on curved blue stalks, vivid green splashed with violet.",
-   "Dark teal fronds of seaweed stand around the roots.",
-   "The open ground is a marbled swirl of brown mud, blue-green moss and shallow turquoise puddles full of round yellow-green leaves.",
+   "The first are hot pink corals, each with a thick teal stem and a crown of upright, pointed branches.",
+   "The second are stacks of giant seashells, striped clams and coiled snail shells, in gray, violet and blue.",
+   "Some of these shells are open and deep purple inside, and pale lilac coral with forked branches grows out of them.",
+   "The third have very large, drooping leaves on curved blue stalks, bright green with patches of violet.",
+   "Dark teal seaweed grows around the foot of the trees.",
+   "The open ground is a swirl of brown mud and blue-green moss, with shallow turquoise puddles full of round, yellow-green leaves.",
    {
-    "season=Drizzle": "Light rain falls, and a soft, dim light settles over the reef, cooling the pinks to raspberry.",
-    "season=Clearance": "The light is bright and clear, and the whole reef blazes in pink, violet and lime.",
-    "season=Storm": "Heavy rain drums down in blue darkness, but the corals keep a smoldering magenta, as if seen at the bottom of the sea."
-   },
-   "It is a dreamlike place, beautiful and utterly strange, where it would be no surprise to see fish swim by."
+    "season=Drizzle": "Light rain falls, and in the soft, dim light the pink of the corals is a little darker.",
+    "season=Clearance": "The light is bright and clear, and the pink, violet and green are at their strongest.",
+    "season=Storm": "Heavy rain falls in a blue darkness, and the corals are a deep magenta."
+   }
   ]
  },
  "biomes/Cursed Royal Woodlands": {
@@ -299,18 +299,19 @@
    ]
   },
   "text": [
-   "A dead forest, blue-gray and twisted, without a leaf on any tree.",
-   "Some of the trees are thick and contorted, bending over with bare limbs that end in points like horns and claws. Others are single tall spikes, curved like tusks, and massed together they bristle along the horizon like a wall of spears.",
-   "Here and there a trunk carries a patch of sickly yellow, the one warm color in the woods.",
-   "Pale, thorny brambles coil around the roots, and between them grow ferns of an eerie, frosty blue.",
-   "The open ground is dark blue-green turf and gray mud, scattered with small, pale blue leaves like fallen petals.",
-   "In places the remains of an old cobbled pavement show through in sweeping curves.",
+   "A dead, blue-gray forest of twisted trees without a single leaf.",
+   "Some of the trees are thick and crooked, bending over, with bare limbs that end in sharp, curved points.",
+   "Others are single tall spikes, slightly curved, and they stand so close together that they form a solid wall along the horizon.",
+   "A few trunks have a patch of dull yellow on them, the only warm color in the woods.",
+   "Pale, thorny brambles grow around the roots, and between them are ferns of a frosty blue.",
+   "The open ground is dark blue-green turf and gray mud, scattered with small, pale blue leaves.",
+   "In places the cobbles of an old pavement show through, laid in curved rows.",
    {
-    "season=Drizzle": "Light rain falls, and the light is gray and lifeless, with darkness gathering thick under the trees.",
-    "season=Clearance": "Clear light reaches the ground, but even in this mild season it is a cold, ghostly teal, like moonlight under water.",
-    "season=Storm": "Heavy rain beats down, and everything sinks into a deep midnight blue in which the bare branches gleam like bone."
+    "season=Drizzle": "Light rain falls, and the light is gray, with deep shadow under the trees.",
+    "season=Clearance": "The light is clear, but it is a cold blue-green even in this mild season.",
+    "season=Storm": "Heavy rain falls, and everything is a deep midnight blue, with a pale shine on the bare branches."
    },
-   "Everything about the land is mournful and hostile."
+   "The land looks mournful and hostile."
   ]
  },
  "biomes/Moorlands": {
@@ -322,18 +323,18 @@
    ]
   },
   "text": [
-   "Gigantic flowers, blood red and ghostly gray, massed into a forest over earth the color of rust.",
-   "The blossoms are big enough to lie down in, and they grow so close together that from above they hide the woods beneath.",
-   "Whole stretches are crimson, with pointed petals shading to purple. Others are a pale, ashen lilac, every petal edged in cream, like roses made of old paper.",
-   "What holds them up is far less pretty: thick, gray, thorny stems that writhe along the ground like snakes, and straight trunks ringed like a stack of cups.",
+   "A forest of gigantic flowers, dark red and pale gray, over rust-colored earth.",
+   "Each flower is the size of a treetop, and they grow so close together that from above they hide everything beneath them.",
+   "Whole stretches are red, with pointed petals that turn purple toward the middle.",
+   "Others are a pale, grayish lilac, and every petal has a cream-colored edge.",
+   "The flowers grow on thick, gray, thorny stems that twist along the ground, and on straight trunks with raised rings all the way up.",
    "Around the roots are brambles, dark blue ferns and thin, dry plants with burnt-orange leaves.",
-   "The ground is bare, cracked clay in brick red, orange and dusty pink, with small stains of blue-gray like dried-up puddles.",
+   "The open ground is bare, cracked clay in brick red, orange and dusty pink, with small patches of blue-gray.",
    {
-    "season=Drizzle": "Light rain falls, and in the muted gray light the pale flowers look like ash and the red ones like velvet.",
-    "season=Clearance": "Warm, golden light brightens the land, the red flowers glow, and the pale ones turn creamy.",
-    "season=Storm": "Heavy rain falls in a dark, violet-blue gloom, the pale flowers turn the color of slate, and the reds deepen to wine."
-   },
-   "It is a lavish, beautiful place with something of a wound about it."
+    "season=Drizzle": "Light rain falls, and the muted light dulls both the red flowers and the pale ones.",
+    "season=Clearance": "Warm, golden light brightens the land, the red flowers are vivid, and the pale ones look creamy.",
+    "season=Storm": "Heavy rain falls in a dark, violet-blue gloom, the pale flowers are slate blue, and the red ones are the color of wine."
+   }
   ]
  },
  "biomes/Poro Biome": {
@@ -345,17 +346,17 @@
    ]
   },
   "text": [
-   "A bamboo forest as far as the eye can see, like an ocean of soft, shaggy green.",
-   "The trees all have the same gentle shape: a tall, drooping mop of long, narrow leaves, rounded at the top, bright green above and darkening to deep blue-green at the hem.",
-   "Below the leaves, each stands on a cluster of thick, jointed canes in green, blue and yellowish tones.",
-   "Fans of fresh green fronds spread around the foot, as wide as the tree itself, and thin young shoots lean out between them.",
-   "The trees grow shoulder to shoulder, and the spaces in between are dark blue with shadow.",
-   "Open ground is cushioned with blue-green moss, swirled like thick paint, with streaks of orange-brown earth and slabs of blue-gray stone breaking through.",
-   "It is a lush, quiet, sheltering place, a forest you could imagine falling asleep in.",
+   "A thick green bamboo forest that reaches as far as the eye can see.",
+   "The trees all have the same shape: a tall, rounded crown of long, narrow, drooping leaves, bright green at the top and deep blue-green at the bottom.",
+   "Below the leaves, each tree stands on a cluster of thick, jointed canes, in green, blue and yellowish tones.",
+   "Bright green fronds spread out around the foot, as wide as the tree itself, and thin young shoots lean out between them.",
+   "The trees grow close together, and the spaces between them are in dark blue shadow.",
+   "The open ground is soft blue-green moss, with streaks of orange-brown earth and slabs of blue-gray stone.",
+   "The forest looks quiet and sheltered.",
    {
-    "season=Drizzle": "Light rain falls, and in the soft light the leaves look cool, wet and silky.",
-    "season=Clearance": "The air is clear, and a warm light touches the treetops with yellow-green, above shadows of deep blue.",
-    "season=Storm": "Heavy rain hammers down, the edges of the forest vanish into blackness, and only the nearest leaves catch a cold, blue-green gleam."
+    "season=Drizzle": "Light rain falls, and in the soft light the leaves look cool and wet.",
+    "season=Clearance": "The air is clear, and warm light gives the treetops a touch of yellow, above deep blue shadows.",
+    "season=Storm": "Heavy rain falls, the edges of the forest are black, and only the nearest leaves catch a cold, blue-green light."
    }
   ]
  },
@@ -368,17 +369,17 @@
    ]
   },
   "text": [
-   "A deep green storybook forest, where great round-topped trees and pointed firs grow side by side.",
-   "The round ones rise on stout, gray, gnarled trunks with knotholes like eyes, and their crowns are so full and smooth that from above they look like a crowd of mossy boulders.",
-   "The firs between them wear ragged, layered skirts, some sweeping the ground, others high on bare, reddish trunks with broken branches.",
-   "Broad-leaved plants and bare little saplings fill the gloom around the roots.",
-   "The woods are dense and dark, and they close in tightly around every clearing.",
-   "The open ground is friendly, with short, rich grass, worn patches of brown earth, and drifts of small blue flowers.",
-   "Here and there, the cobbles of an old road surface through the turf, mossy and uneven, then disappear under the trees.",
+   "A dense, dark green forest, where large, round-topped trees and pointed firs grow side by side.",
+   "The round trees have thick, gray, knotted trunks, and their crowns are full and smooth, almost perfect domes.",
+   "The firs between them have ragged layers of branches. Some reach down to the ground, and others start high up on a bare, reddish trunk.",
+   "Broad-leaved plants and bare little saplings grow in the shade around the roots.",
+   "The woods stand close around every clearing.",
+   "The open ground has short, rich grass, worn patches of brown earth, and patches of small blue flowers.",
+   "Here and there the cobbles of an old road show through the grass, mossy and uneven, and disappear under the trees.",
    {
-    "season=Drizzle": "Light rain falls, and a soft, gray light lies over the grass while the edges of the forest fade into shadow.",
-    "season=Clearance": "Mild, golden light warms the treetops and brings out the fresh green of the grass.",
-    "season=Storm": "Heavy rain beats down, the trees turn to blue-black shapes, and the clearings lie in a cold, dim blue."
+    "season=Drizzle": "Light rain falls, and the light is soft and gray, with the edges of the forest in shadow.",
+    "season=Clearance": "Mild, golden light warms the treetops and brightens the green of the grass.",
+    "season=Storm": "Heavy rain falls, the trees are blue-black shapes, and the clearings lie in a cold, dim blue light."
    }
   ]
  },
@@ -391,19 +392,18 @@
    ]
   },
   "text": [
-   "A living nightmare of a forest, where the trees have eyes and teeth.",
-   "Almost all of them are blue-black and slick, and stand on thick, clawed roots spread like the arms of a starfish.",
-   "Some are shaped like pointed hoods, and under many of the hoods is a face, with huge, glassy eyes and a mouth hanging open in horror, or a pit of fangs.",
-   "Others are hunched humps covered in clusters of shiny black eyes, like a spider's.",
-   "And some are upright jaws, split open at the top and bristling with long needles.",
-   "In places a whole grove is corpse white, with raw red insides, and spiny flowers of blood red break out among the dark trees.",
-   "The ground between is bruised purple and gray, veined with thin, pale roots, with rusty leaves, blue ferns and feathery tufts of icy white.",
+   "A nightmarish forest of blue-black trees that have eyes and teeth.",
+   "Most of the trees are slick and wet-looking, and stand on thick, pointed roots that spread out in a star.",
+   "Some are tall, pointed hoods, and many of these have a face under the hood, with large, glassy eyes and a mouth hanging open in horror, or a hole full of fangs.",
+   "Others are bent humps, covered in clusters of shiny black eyes.",
+   "A third kind are thick, upright jaws, split open at the top and full of long, thin spikes.",
+   "In places a whole grove is white with red insides, and spiny red flowers grow among the dark trees.",
+   "The ground in the clearings is dull purple and gray, crossed by thin, pale roots, with rust-colored leaves, blue ferns and feathery white tufts.",
    {
-    "season=Drizzle": "Light rain falls, and a cold, watery blue light slides over the wet skins of the trees.",
-    "season=Clearance": "The light is clear, with a faint, rosy warmth, which only makes the black shapes of the trees easier to see.",
-    "season=Storm": "Heavy rain falls, and the forest is swallowed by darkness, leaving the clearings as small islands of cold blue light."
-   },
-   "With so many eyes in it, the whole land feels as if it were watching."
+    "season=Drizzle": "Light rain falls, and a cold blue light shines on the wet surface of the trees.",
+    "season=Clearance": "The light is clear and faintly rosy, and the black shapes of the trees are easy to see.",
+    "season=Storm": "Heavy rain falls, and the forest is almost completely black, with a cold blue light in the clearings."
+   }
   ]
  },
  "biomes/The Marshlands": {
@@ -415,19 +415,19 @@
    ]
   },
   "text": [
-   "Giant mushrooms on cold, pale ground, a whole forest of them, in every shade of blue.",
-   "They are as big as trees, and pitted with black holes like old cheese.",
-   "Some have broad, ragged caps, some are flat as tables, and some open upward into funnels with bright blue, round-headed little fungi sprouting from inside.",
-   "Huge, pale beetles cling to many of the caps, their amber wings raised like autumn leaves, and those wings are the one warm note in the woods.",
-   "Here and there, clusters of thin gray spikes stab upward between the mushrooms.",
-   "The ground is hard and rocky, streaked in white, gray and turquoise like marble, or like a frozen marsh.",
-   "Crusts of golden-orange lichen spread across it, with small stains of green and blue.",
+   "A forest of giant blue mushrooms on cold, pale ground.",
+   "The mushrooms are as big as trees and full of round, black holes.",
+   "Some have broad, ragged caps, some are flat on top, and some open upward into funnels, with small, bright blue, round-headed mushrooms growing inside.",
+   "Huge, pale beetles sit on many of the caps with their long amber wings raised.",
+   "Here and there, between the mushrooms, stand big gray snail shells with tall, thin spikes on top.",
+   "The ground is hard and smooth, streaked in white, gray and turquoise.",
+   "Patches of golden-orange lichen grow on it, with small spots of green and blue.",
    {
-    "season=Drizzle": "Light rain falls through a dim, blue-green light, and everything shines as if it had just been lifted out of water.",
+    "season=Drizzle": "Light rain falls through a dim, blue-green light, and everything looks wet.",
     "season=Clearance": "Clear, mild light brightens the open ground to a creamy, pale turquoise and the lichen to gold.",
-    "season=Storm": "Heavy rain lashes down, the mushrooms sink into midnight blue, and the bare ground gleams like ice."
+    "season=Storm": "Heavy rain falls, the mushrooms are midnight blue, and the bare ground has a cold, pale shine."
    },
-   "The land feels chilly, damp and utterly foreign, but quietly beautiful."
+   "The land looks chilly, damp and strange."
   ]
  },
  "biomes/Wasteland": {
@@ -439,18 +439,19 @@
    ]
   },
   "text": [
-   "A half-ruined forest the color of old straw and ash, where shaggy living trees stand among huge, broken stumps.",
-   "The living trees are cones of long, drooping leaves, like rough thatched roofs on thick, ash-white trunks. The leaves are mustard and olive at the tip and darker underneath.",
-   "The stumps are pale and hollow, snapped off in a crown of splinters and gaping at the sky like broken chimneys.",
-   "Dark rocks lie around their roots, and in the cracks something glows a fierce red-orange, like embers that will not go out.",
-   "Ragged, yellow-edged weeds grow about the trunks.",
-   "The clearings are tired ground, with thin, yellowish grass and dull green moss, trails of rusty mud, and stretches of bare gray earth scraped into long streaks.",
+   "A half-ruined forest, where olive-yellow trees stand among huge, broken stumps.",
+   "The living trees are cones of long, drooping leaves in layers, on thick, ash-white trunks.",
+   "The leaves are mustard and olive at the top and darker underneath.",
+   "The stumps are pale gray and hollow, broken off at the top into a ring of long splinters.",
+   "In cracks around the foot of the stumps, something glows a bright red-orange.",
+   "Ragged, yellow-edged weeds grow around the trunks.",
+   "The clearings have thin, yellowish grass and dull green moss, trails of rusty mud, and stretches of bare gray earth with long streaks in it.",
    {
-    "season=Drizzle": "Light rain falls in a flat, dusky light, and the woods fade to dull brown and charcoal.",
-    "season=Clearance": "The air is clear and warm, and the leaves turn a rich old gold, like a late autumn afternoon.",
-    "season=Storm": "Heavy rain pours down, the leaves go almost black, the dead wood turns violet-gray, and the embers burn bright in the dark."
+    "season=Drizzle": "Light rain falls in a flat, dim light, and the woods are dull brown and charcoal.",
+    "season=Clearance": "The air is clear and warm, and the leaves are a rich, dark gold.",
+    "season=Storm": "Heavy rain falls, the leaves are almost black, the dead wood is violet-gray, and the red-orange glow stands out in the dark."
    },
-   "It is a scarred and melancholy land, with a fire smoldering somewhere beneath it."
+   "The land looks burnt and melancholy."
   ]
  }
 }

@@ -1,17 +1,15 @@
-# Reviewing the descriptions
+# The plain-language pass
 
-The descriptions are accurate but many are hard to picture. The owner, who is blind, felt it at once in the Lumber Mill. Your job is to make every description in your files one that a listener can build in their head.
+The owner, who is blind, finds the descriptions full of metaphor where it does not belong. They approved the style in samples.json ("much better"). Your job: bring every description in your files to that style.
 
-1. Read GUIDE.md fully, above all "Can the listener build it?", and samples.json.
-2. Take your entries one at a time. First read only the text, in its first state (python3 assemble.py data/FILE.json "KEY"), as someone who has never seen the thing. After each sentence ask: what am I picturing, and where does this part go? Note every place where you have to guess, go back, or swap one picture for another.
-3. Then look at the pictures: the paths are in out/batches/FILE.json under the same key, and newer in-game pictures with effects, where there are any, in out/batches_live.json; world map landmarks are in "out/game/world NAME.png". Check that the frame in the opening is true: shape, size, main parts, how they sit together.
-4. If the text passes the test, leave it. Expect that many do not. Rewrite those: usually a new opening that gives the frame, a new order, each part attached to a named part, fights between comparisons removed, some details dropped. Keep what is vivid and right. Keep roughly the length; shorter is fine, longer is not.
-5. Correct anything the pictures show to be wrong. Add nothing you cannot see.
-6. Keep every state and its condition working. A slot's sentence must be true in all the states it covers and make sense whatever its neighbors say. Entries with the same look (and the same text) keep the same text.
-7. Do not turn the set into one mold: the order changes, the wording stays varied and warm. The opening still starts straight with the thing, never "X is".
-8. Entries in samples.json are approved: leave them, except where one plainly fails the test; then fix it in your data file and say so.
-9. When done: python3 assemble.py data/FILE.json out/batches/FILE.json, fix what it reports, and read your rewritten entries once more in several states, text only, as in step 2.
+1. Read GUIDE.md fully, above all "Say it plainly", and samples.json. For the kind of change wanted, compare "buildings/Grill" in out/before/buildings4.json with the same key in samples.json.
+2. Take your entries one at a time. Read the text, look at its pictures (paths in out/batches/FILE.json under the same key; newer in-game pictures with effects in out/batches_live.json; world map landmarks in "out/game/world NAME.png"), and rewrite it plainly. A metaphor often hides a shape: look at the picture and write the shape, do not just delete the words. Nearly every entry needs work; leave one alone only if it already reads like samples.json.
+3. Keep the order that works: what it is, its overall shape and main parts first, then each part attached to one already named. Keep the true details. Correct anything the pictures show to be wrong. Add nothing you cannot see.
+4. Keep every state and condition working. A slot's sentence must be true in all the states it covers, name its thing, and make sense whatever its neighbors say. Entries with the same look and the same text keep the same text.
+5. Never start with "X is" or the thing's name. No "now", "still", "no longer". No em dashes.
+6. Check: python3 assemble.py data/FILE.json out/batches/FILE.json. Fix every problem, and look at every "figure of speech?" line: change it unless it is literal ("wheels turn like..." is not; "a frog carved in stone" is) or allowed by rule 2 or 4. The list is a net, not the limit: figures it misses go too.
+7. Then read your texts through once, as the player hears them. They should sound like a person calmly telling a friend what they see: not a list of parts, not a poem.
 
-Change only the data files you were given. Keep the JSON valid at every save, and save often. Scratch files go in a new subfolder of your scratchpad. Start no subagents. Do not launch the game.
+Entries in samples.json stay as they are. Change only the data files you were given. Keep the JSON valid at every save, and save often. Scratch files go in a new folder of your own under /tmp. Start no subagents. Do not launch the game. Do not run git.
 
-Reply with: how many entries you read and how many you rewrote, factual errors you corrected, and doubts. Nothing else.
+Reply with: how many entries you read and rewrote, errors corrected, how many comparisons you kept and why, and doubts. Keep it short.
