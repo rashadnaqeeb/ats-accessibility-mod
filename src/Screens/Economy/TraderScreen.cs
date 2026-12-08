@@ -13,8 +13,9 @@ namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The trader's window. With a trader in the village it is the game's own layout, one Tab stop
 	/// per block: the trader (who it is, when it leaves, the assault button), the village's goods,
-	/// the village's offer, the trader's goods, what is taken from the trader, the trader's perks,
-	/// and the deal (both totals, whether the trader accepts, Confirm, Cancel).
+	/// the trader's goods, the trader's perks, and the deal (both totals, whether the trader
+	/// accepts, Confirm). What is on offer from either side is the line on top of its goods, which
+	/// Right opens into the goods offered.
 	///
 	/// A good is its slot in the panel. Enter is the slot's left click, which opens the game's
 	/// amount picker (its own screen, <c>GoodSliderScreen</c>); Backspace is the slot's right
@@ -67,10 +68,8 @@ namespace ATSAccessibility.Screens.Economy {
 				b.Line("economy:trader:leaves", () => Loc.T("economy.trader.leaves", new { time = panel.timeLeftText.text }));
 			b.Button(panel.assaultButton, () => ControlLabels.Of(panel.assaultButton) ?? Loc.T("economy.trader.assault"));
 
-			Goods(b, panel.villagePanel, village: true, offered: false, "economy.trade.village.stock");
-			Goods(b, panel.villagePanel, village: true, offered: true, "economy.trade.village.offer");
-			Goods(b, panel.traderPanel, village: false, offered: false, "economy.trade.trader.stock");
-			Goods(b, panel.traderPanel, village: false, offered: true, "economy.trade.trader.offer");
+			Goods(b, panel.villagePanel, village: true, "economy.trade.village.stock", "economy.trade.village.offer");
+			Goods(b, panel.traderPanel, village: false, "economy.trade.trader.stock", "economy.trade.trader.offer");
 			Perks(b, panel.traderPanel);
 
 			b.BeginStop("deal");
@@ -81,20 +80,38 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// ---- the goods lists ----
 
-		private static void Goods(GraphBuilder b, TradingGoodsPanel panel, bool village, bool offered, string titleKey) {
-			var slots = offered ? panel.offerSlots : panel.storageSlots;
-			string prefix = "economy:trade:" + (village ? "village" : "trader") + (offered ? ":offer:" : ":stock:");
-			// The game heads each list itself ("My Goods", "Trader Offer").
-			var header = panel.transform.Find(offered ? "OfferedGoods/Header" : "StoredGoods/Header");
-			var heading = header != null ? header.GetComponent<TMPro.TMP_Text>() : null;
-			b.BeginStop(prefix).PushContext(heading != null && !string.IsNullOrWhiteSpace(heading.text) ? heading.text : Loc.T(titleKey), Loc.T("common.role.list"));
-			// A row that leaves its list hands the focus to a neighbour in the same list (LandGroup),
-			// never to another list or the assault button.
-			// The panel's one total is the value of what is on the offer; Space reads the game's
-			// tooltip on it (the goods' worth and the trader's margin).
-			if (offered)
-				b.Line(prefix + "total", () => Loc.T("economy.trade.total", new { value = panel.priceText.text }))
-					.WithControlDetails(panel.priceTextTrigger).LandGroup = prefix;
+		private static void Goods(GraphBuilder b, TradingGoodsPanel panel, bool village, string titleKey, string offerKey) {
+			string prefix = "economy:trade:" + (village ? "village:" : "trader:");
+			b.BeginStop(prefix).PushContext(Loc.T(titleKey), Loc.T("common.role.list"));
+			Offer(b, panel, village, prefix + "offer:", Loc.T(offerKey));
+			if (Rows(b, panel, panel.storageSlots, village, offered: false, prefix + "stock:") == 0)
+				b.Line(prefix + "none", () => Loc.T("economy.trade.none")).LandGroup = prefix + "stock:";
+			b.PopContext();
+		}
+
+		// "Your Offer, 10 Meat, 5 Planks, 3.50 Amber". The panel's one total is the value of what is
+		// on the offer; Space reads the game's tooltip on it (the goods' worth and the trader's margin).
+		private static void Offer(GraphBuilder b, TradingGoodsPanel panel, bool village, string prefix, string name) {
+			var goods = new List<string>();
+			foreach (var slot in panel.offerSlots)
+				if (GraphBuilderControls.Shown(slot)) goods.Add(Spoken.Good(slot.good));
+			var id = ControlId.Structural(prefix + "total");
+			var head = (goods.Count == 0 ? GraphNodes.Text(() => name) : GraphNodes.Group(() => name))
+				.WithValue(() => goods.Count == 0 ? Loc.T("economy.trade.none") : Spoken.Join(Spoken.Join(goods), panel.priceText.text), live: false)
+				.WithControlDetails(panel.priceTextTrigger).NoDescription();
+			head.LandGroup = prefix;
+			if (goods.Count == 0) {
+				b.AddItem(id, head);
+				return;
+			}
+			b.BeginGroup(id, head);
+			if (b.IsExpanded(id)) Rows(b, panel, panel.offerSlots, village, offered: true, prefix);
+			b.EndGroup();
+		}
+
+		// A row that leaves its list hands the focus to a neighbour in the same list (LandGroup),
+		// never to another list or the assault button.
+		private static int Rows(GraphBuilder b, TradingGoodsPanel panel, List<TradingGoodSlot> slots, bool village, bool offered, string prefix) {
 			int rows = 0;
 			foreach (var slot in slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -104,8 +121,7 @@ namespace ATSAccessibility.Screens.Economy {
 				node.LandGroup = prefix;
 				b.AddItem(ControlId.Structural(prefix + good), node);
 			}
-			if (rows == 0 && !offered) b.Line(prefix + "none", () => Loc.T("economy.trade.none")).LandGroup = prefix;
-			b.PopContext();
+			return rows;
 		}
 
 		private static TradingGoodSlot Find(List<TradingGoodSlot> slots, string good) {

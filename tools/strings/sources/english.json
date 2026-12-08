@@ -265,6 +265,7 @@
   "19c648db26501e47": "Time summary, from anywhere",
   "19ce2b172f6a8c03": "Trader about to leave",
   "19d9b1931abeabcf": "Next or previous building with workers",
+  "1a19c83aafe28248": "Your Goods",
   "1a40f6bb97dda23a": {
     "one": "{count} Wandering Merchant - Seer",
     "other": "{count} Wandering Merchants - Seer"
@@ -718,7 +719,6 @@
     "one": "{count} Clay Pit",
     "other": "{count} Clay Pits"
   },
-  "4777252afd2746df": "@GameUI_TraderPanel_MyGoods My Goods",
   "478029fed77625d0": "A Treasure Stag is hiding in a glade",
   "47ad5bbed660a30b": "Trade completed",
   "47d007a1ae453349": "Cannot place: {reason}",
@@ -810,6 +810,7 @@
   "4f2c15f586218bda": "Keep holding",
   "4f36c1eb8a71f7ab": "@GameUI_Stats_Category_Resources Resources",
   "4f7a31b66e38932b": "Ingredient {number}",
+  "4f8ffafd7af86be3": "Your Offer",
   "4fa1def37444500f": {
     "one": "{count} Mine",
     "other": "{count} Mines"
@@ -1846,7 +1847,6 @@
     "other": "{count} Stone Nodes (Small)"
   },
   "b7caccf4297631f7": "Bait mode",
-  "b7db43263060ba4a": "Total {value}",
   "b7ed8245ce214dcd": "Experience: {exp} of {target}",
   "b86d11af79188e58": "Down",
   "b87b4be21c42e5b2": "Choose a cornerstone",

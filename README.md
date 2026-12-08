@@ -298,7 +298,7 @@ At the cornerstone limit, the game asks which one to give up: mark it with Enter
 
 ### Trader
 
-Tab through the trader, My Goods, My Offer, Trader Goods, Trader Offer, Perks, and the deal.
+Tab through the trader, Your Goods, Trader Goods, Perks, and the deal. The first line of each list of goods is what is on offer from that side. Right opens it, to change or take back a good.
 
 - Enter on a good: choose an amount.
 - Backspace on a good: move all of it into the offer, or back out.
