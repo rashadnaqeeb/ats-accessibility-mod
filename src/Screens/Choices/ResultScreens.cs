@@ -21,7 +21,7 @@ namespace ATSAccessibility.Screens.Choices {
 
 		protected override void Build(GraphBuilder b, RewardsPackPopup popup) {
 			b.Text(popup.desc);
-			b.Text(popup.rewardsHeader);
+			b.PushContext(GraphBuilderControls.Shown(popup.rewardsHeader) ? popup.rewardsHeader.text : null);
 			foreach (var slot in popup.goodsSlots) b.Good(slot);
 			foreach (var slot in popup.effectsSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -30,6 +30,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.interactionButton, () => ControlLabels.Of(slot.interactionButton) ?? Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}
+			b.PopContext();
 			b.Close(popup.hideButton);
 		}
 	}
@@ -38,8 +39,8 @@ namespace ATSAccessibility.Screens.Choices {
 	/// The end of a settlement (the game's GameResultPopup): won or lost. The header is the
 	/// screen's name. Tab stops, in the popup's own order:
 	///
-	/// - the verdict, the level and experience gained, the rewards and the deeds completed, which
-	///   the game adds one by one over a few seconds;
+	/// - the verdict, then under a heading each the level and experience gained, the rewards and
+	///   the deeds completed, which the game adds one by one over a few seconds;
 	/// - the tabs of the right-hand panel (score, statistics, the world event), where the game
 	///   shows it, and after them the shown tab's page;
 	/// - the buttons: the way back to the world map and, where the game allows playing on,
@@ -68,7 +69,7 @@ namespace ATSAccessibility.Screens.Choices {
 			base.OnUpdate();
 			if (!_heardVerdict || View == null) return;
 			_heardVerdict = false;
-			UI.Navigation.FocusNode(TextId(View.progressionPanel.levelText));
+			UI.Navigation.FocusNode(TextId(View.progressionPanel.expText)); // the first line under the level
 		}
 
 		// The identity GraphBuilderControls.Text gives a text's line.
@@ -76,7 +77,7 @@ namespace ATSAccessibility.Screens.Choices {
 
 		protected override void Build(GraphBuilder b, GameResultPopup popup) {
 			b.BeginStop("result");
-			Slots(b, popup).Read(popup.progressionPanel.transform);
+			Slots(b, popup).Headings("Title").Read(popup.progressionPanel.transform);
 
 			// Absent in a tutorial settlement.
 			var right = popup.GetComponentInChildren<GameResultTabsPanel>(false);
@@ -86,7 +87,16 @@ namespace ATSAccessibility.Screens.Choices {
 				foreach (var tab in tabs.tabs) b.Tab(tab, tabs);
 				// The pages are siblings of the tabs; the game keeps only the picked one active.
 				b.BeginStop("page");
-				Slots(b, popup).Skip(tabs).Read(right.transform);
+				bool group = false;
+				Slots(b, popup).Skip(tabs)
+					// A group of the statistics page: the lines after it are under its heading.
+					.On<LabelCategory>(category => {
+						if (group) b.PopContext();
+						b.PushContext(category.text.text);
+						group = true;
+					})
+					.Read(right.transform);
+				if (group) b.PopContext();
 			}
 
 			b.BeginStop("buttons");
@@ -99,13 +109,11 @@ namespace ATSAccessibility.Screens.Choices {
 			// A score line: what was counted and the points it gave; its page says how.
 			.On<ScoreSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.score.text }))
 				.WithText(() => slot.label.text, () => slot.data?.tooltip))
-			// A group header of the statistics page.
-			.On<LabelCategory>(category => b.Line(category, () => category.text.text))
 			.On<LabelValueSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.value.text })))
 			.On<GoalProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
 				.WithText(() => slot.model.displayName.Text, () => slot.model.Description))
 			.On<MetaRewardProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
-				.WithText(() => slot.model.DisplayName, () => slot.model.Description))
+				.WithText(() => slot.model.DisplayName, () => slot.model.Description).WithLook(() => slot.model))
 			.On<MetaCurrencySlot>(slot => b.Line(slot, () => Currency(slot))
 				.WithThing(() => MB.Settings.GetMetaCurrency(slot.currency.name).good))
 			.On<SealFragmentsSlot>(slot => b.Line(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text }))
