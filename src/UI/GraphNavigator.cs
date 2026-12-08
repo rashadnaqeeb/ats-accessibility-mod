@@ -203,8 +203,8 @@ namespace ATSAccessibility.UI {
 		private float _failingSince = -1f;
 		private bool BuildFailing => _failingSince >= 0f;
 
-		private GraphRender BuildRender(Screens.Screen screen) {
-			var b = new GraphBuilder(_state.Expanded); // groups consult the persistent expansion set
+		private GraphRender BuildRender(Screens.Screen screen, bool forSearch = false) {
+			var b = new GraphBuilder(_state.Expanded) { ForSearch = forSearch }; // groups consult the persistent expansion set
 			try {
 				screen.Build(b);
 				var render = b.Build();
@@ -786,7 +786,13 @@ namespace ATSAccessibility.UI {
 			// appeared once per column and result-arrows stepped through cells, not rows).
 			var node = _graph?.CurrentNode;
 			if (node == null || _graph.Current == null) return;
-			foreach (var n in _graph.Current.Order)
+			var render = _graph.Current;
+			foreach (var n in render.Order)
+				if (Equals(n.StopKey, node.StopKey) && n.Vtable.SearchInside && !n.Expanded) {
+					render = BuildRender(Screen, forSearch: true) ?? render;
+					break;
+				}
+			foreach (var n in render.Order)
 				if (Equals(n.StopKey, node.StopKey) && !n.Vtable.ExcludeFromSearch && n.Vtable.Column <= 0)
 					_searchNodes.Add(n);
 		}
@@ -797,6 +803,7 @@ namespace ATSAccessibility.UI {
 
 		private void SearchFocusNodeResult(int index) {
 			if (index < 0 || index >= _searchNodes.Count) return;
+			OpenFor(_searchNodes[index]);
 			if (!_graph.FocusAtColumn(_searchNodes[index].Id, _searchColumn)) return;
 			var node = _graph.CurrentNode;
 			Controls.FocusShow.Moved(FocusedControl);
@@ -806,6 +813,19 @@ namespace ATSAccessibility.UI {
 			_searchFocusId = node.Id; // the staleness check clears results if focus moves off this
 		}
 
+		// The groups a search opened to land inside them. The next result elsewhere closes them again,
+		// so stepping through results leaves only the last one's groups open.
+		private readonly List<ControlId> _searchOpened = new List<ControlId>();
+
+		private void OpenFor(GraphNode result) {
+			var around = new HashSet<ControlId>();
+			for (var level = result.Parent; level != null; level = level.Parent)
+				if (level.Vtable.SearchInside) around.Add(level.Id);
+			_searchOpened.RemoveAll(group => !around.Contains(group) && _state.Expanded.Remove(group));
+			foreach (var group in around)
+				if (_state.Expanded.Add(group)) _searchOpened.Add(group);
+		}
+
 		private void ClearSearch(bool announce) {
 			bool had = _search.IsSearchActive || _search.HasBuffer;
 			_search.Clear();
@@ -813,6 +833,7 @@ namespace ATSAccessibility.UI {
 			_searchFocusId = null;
 			_searchHeldDir = 0;
 			_searchColumn = -1;
+			_searchOpened.Clear();
 			if (announce && had) Speak(Loc.T("common.search.cleared"), interrupt: true);
 		}
 	}

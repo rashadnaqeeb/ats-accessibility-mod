@@ -12,11 +12,9 @@ using Eremite.View.HUD.Construction;
 
 namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
-	/// The HUD's first stop: the game's construction menu. One list of every building the menu
-	/// offers, under its category, in the game's order. The categories are the menu's own shown
-	/// category buttons and the buildings are what the game lists under each. They are all in the
-	/// stop at once so that typing a name finds a building in any category; Ctrl+Up and Ctrl+Down
-	/// jump from category to category.
+	/// The HUD's first stop: the game's construction menu, as a tree. A group per category (the
+	/// menu's own shown category buttons), and under it the buildings the game lists there, in the
+	/// game's order. Typing a name finds a building in any category, closed ones too.
 	///
 	/// A building reads its name, what it costs and how many stand already; one the game will not
 	/// let the player build says "disabled" and why. Space reads its details.
@@ -46,15 +44,14 @@ namespace ATSAccessibility.Screens.Settlement {
 					// What the game's own list shows for the category (BuildingsSmallListTooltip.ShouldShow).
 					if (model.category != category || !construction.ShouldShowInShop(model)) continue;
 					if (!open) {
-						b.SetRegion("build:" + category.Name);
-						b.PushContext(category.displayName.Text, Loc.T("common.role.list"));
+						b.BeginGroup(ControlId.Referenced(category, "settlement:build:category:" + category.Name),
+							GraphNodes.Group(() => category.displayName.Text, searchInside: true));
 						open = true;
 					}
 					b.AddItem(ControlId.Referenced(model, "settlement:build:" + model.Name), Node(model, slot));
 				}
-				if (open) b.PopContext();
+				if (open) b.EndGroup();
 			}
-			b.SetRegion(null);
 			b.PopContext();
 		}
 

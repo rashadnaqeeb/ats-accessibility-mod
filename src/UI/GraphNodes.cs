@@ -182,11 +182,13 @@ namespace ATSAccessibility.UI {
 		}
 
 		/// <summary>An expandable group header (a tree section): label only; the announcer appends the
-		/// expanded or collapsed state word. Use with <see cref="GraphBuilder.BeginGroup"/>.</summary>
-		public static NodeVtable Group(Func<string> label) => new NodeVtable {
+		/// expanded or collapsed state word. Use with <see cref="GraphBuilder.BeginGroup"/>. See
+		/// <see cref="NodeVtable.SearchInside"/> for <paramref name="searchInside"/>.</summary>
+		public static NodeVtable Group(Func<string> label, bool searchInside = false) => new NodeVtable {
 			ControlType = ControlTypes.Group,
 			Announcements = new[] { LabelPart(label) },
 			SearchText = label,
+			SearchInside = searchInside,
 		};
 	}
 }

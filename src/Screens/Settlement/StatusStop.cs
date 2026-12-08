@@ -288,7 +288,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static void Mysteries(GraphBuilder b) {
 			if (!AnyMystery()) return;
 			var hud = HudViews.Get<SeasonEffectsHUD>();
-			b.BeginGroup(MysteriesId, GraphNodes.Group(() => Loc.T("settlement.status.mysteries")));
+			b.BeginGroup(MysteriesId, GraphNodes.Group(() => Loc.T("settlement.status.mysteries"), searchInside: true));
 			if (b.IsExpanded(MysteriesId)) {
 				foreach (SeasonSimpleEffectSlot slot in hud.simpleSlots) Mystery(b, slot);
 				foreach (SeasonConditionalEffectSlot slot in hud.conditionalSlots) Mystery(b, slot);
@@ -347,7 +347,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		// give and the goods its trees give.
 		private static void Land(GraphBuilder b) {
 			if (MB.TutorialService.IsAnyTutorial(GameMB.Biome)) return;
-			b.BeginGroup(LandId, GraphNodes.Group(() => GameMB.Biome.displayName.Text)
+			b.BeginGroup(LandId, GraphNodes.Group(() => GameMB.Biome.displayName.Text, searchInside: true)
 				.WithDetails(Details.OfText(() => GameMB.Biome.displayName.Text, () => GameMB.Biome.description.Text)));
 			if (b.IsExpanded(LandId)) {
 				b.Line("settlement:status:soil", () => Loc.T("settlement.status.soil", new {
@@ -377,7 +377,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static void Effects(GraphBuilder b) {
 			// The game's own list of them (ConditionsHUD) stays hidden in the tutorials.
 			if (MB.TutorialService.IsAnyTutorial(GameMB.Biome)) return;
-			b.BeginGroup(EffectsId, GraphNodes.Group(() => Loc.T("settlement.status.effects")));
+			b.BeginGroup(EffectsId, GraphNodes.Group(() => Loc.T("settlement.status.effects"), searchInside: true));
 			if (b.IsExpanded(EffectsId))
 				foreach (EffectModel effect in GameMB.EffectsService.GetAllConditions()) {
 					if (effect == null) continue;
@@ -396,7 +396,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (!AnyPerk()) return;
 			List<PerkState> perks = GameMB.PerksService.SortedPerks;
 
-			b.BeginGroup(PerksId, GraphNodes.Group(() => Loc.T("settlement.status.perks")));
+			b.BeginGroup(PerksId, GraphNodes.Group(() => Loc.T("settlement.status.perks"), searchInside: true));
 			if (b.IsExpanded(PerksId))
 				foreach (PerkState perk in perks) {
 					if (perk.hidden) continue;

@@ -107,6 +107,11 @@ namespace ATSAccessibility.UI.Graph
             return this;
         }
 
+        /// <summary>Build what type-ahead searches: the groups marked <see cref="NodeVtable.SearchInside"/>
+        /// count as expanded.</summary>
+        public bool ForSearch;
+        private readonly HashSet<ControlId> _searchOpen = new HashSet<ControlId>();
+
         // ---- the parent stack: contexts + groups ----
 
         /// <summary>Push one NON-FOCUSABLE level of presentation hierarchy ("Difficulty settings",
@@ -159,7 +164,8 @@ namespace ATSAccessibility.UI.Graph
             // is consulted with (the engine expands and collapses by the header's id).
             GraphNode header = Suppressed ? null : MakeNode(id, vtable);
             var key = header?.Id ?? id;
-            bool isExpanded = expanded ?? (_expansion != null ? _expansion.Contains(key) : defaultExpanded);
+            if (ForSearch && vtable.SearchInside) _searchOpen.Add(key);
+            bool isExpanded = _searchOpen.Contains(key) || (expanded ?? (_expansion != null ? _expansion.Contains(key) : defaultExpanded));
 
             if (header != null)
             {
@@ -184,7 +190,8 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>Whether a group id is expanded in the persistent set — for screens that must avoid
         /// even BUILDING a collapsed group's children (a lazy hierarchy whose child VMs materialize on
         /// first access). Groups with an explicit expanded: argument manage their own state instead.</summary>
-        public bool IsExpanded(ControlId id) => _expansion != null && id != null && _expansion.Contains(id);
+        public bool IsExpanded(ControlId id) 
+            => id != null && (_searchOpen.Contains(id) || (_expansion != null && _expansion.Contains(id)));
 
         /// <summary>Focus starts here when the graph has no prior position (defaults to the first node).</summary>
         public GraphBuilder SetStart(ControlId id)

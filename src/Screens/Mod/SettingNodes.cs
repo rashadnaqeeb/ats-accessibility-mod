@@ -34,7 +34,7 @@ namespace ATSAccessibility.Screens.Mod {
 				b.AddItem(ControlId.Structural(id), Leaf(only, () => category.Label));
 				return;
 			}
-			if (!category.Inline) b.BeginGroup(ControlId.Structural(id), GraphNodes.Group(() => category.Label));
+			if (!category.Inline) b.BeginGroup(ControlId.Structural(id), GraphNodes.Group(() => category.Label, searchInside: true));
 			foreach (var child in Ordered(category)) Emit(b, child, id + ".");
 			inGroup?.Invoke();
 			if (!category.Inline) b.EndGroup();

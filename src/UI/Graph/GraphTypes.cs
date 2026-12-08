@@ -142,6 +142,10 @@ namespace ATSAccessibility.UI.Graph
         /// <summary>If true, type-ahead never matches this control.</summary>
         public bool ExcludeFromSearch;
 
+        /// <summary>On a group: type-ahead also finds its children while it is collapsed, and landing on
+        /// one expands it. For a tree whose leaves are what the player looks for by name.</summary>
+        public bool SearchInside;
+
         /// <summary>Optional (Expandable groups): override HOW expansion state changes. When null the
         /// engine mutates the persistent expansion set (<see cref="GraphState.Expanded"/>); a screen
         /// whose expansion lives elsewhere (the game's own view, the screen's own set) sets these, and

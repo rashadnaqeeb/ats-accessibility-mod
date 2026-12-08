@@ -12,7 +12,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// The HUD's fifth stop: what is in storage. A tree with one group for each category button
 	/// the goods HUD shows (the tracked goods first, as there), reading the category's total and
 	/// its trend. Right opens a group into the goods the game lists under the category, each with
-	/// its amount and trend.
+	/// its amount and trend. Typing a name finds a good in any category, closed ones too.
 	///
 	/// A trend is the game's own: the arrow its marker shows for a category, and for a good the
 	/// same sum the good's marker does (the amount now against the average of the last minutes).
@@ -45,7 +45,7 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static NodeVtable Category(GoodsCategoryHUDSlot slot) {
 			GoodsCategoryTrendMarker marker = slot.trendMarker;
-			var node = GraphNodes.Group(() => marker.GetDisplayName());
+			var node = GraphNodes.Group(() => marker.GetDisplayName(), searchInside: true);
 			node.WithValue(() => slot.SumTrackedGoods().ToString(), live: false);
 			// The arrow the marker shows now.
 			node.With(new NodeAnnouncement(() => !marker.icon.enabled ? null
