@@ -55,13 +55,6 @@ namespace ATSAccessibility.Map {
 			Speak(HexGeometry.Coordinates(Position));
 		}
 
-		/// <summary>The way to the Smoldering City.</summary>
-		public void AnnounceHome() {
-			if (!HexMap.Loaded) return;
-			string home = HexGeometry.Path(Position, Vector3Int.zero);
-			Speak(string.IsNullOrEmpty(home) ? Loc.T("map.hex.here") : home);
-		}
-
 		/// <summary>Put the cursor on a hex (a tool). The camera follows. With
 		/// <paramref name="announce"/> the hex is read as on any move. False outside the map.</summary>
 		public bool JumpTo(Vector3Int position, bool announce = true) {
@@ -70,9 +63,6 @@ namespace ATSAccessibility.Map {
 			if (announce) Announce();
 			return true;
 		}
-
-		/// <summary>Put the cursor on the capital and read it.</summary>
-		public void GoHome() => JumpTo(Vector3Int.zero);
 
 		private void Place(Vector3Int position) {
 			Ensure();

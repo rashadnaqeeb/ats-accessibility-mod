@@ -165,10 +165,8 @@ namespace ATSAccessibility.Map {
 
 			Keys.Register(Actions.Coordinates, "map.bind.cursor.coordinates",
 				() => { if (Loaded) Speak(Cursor.CoordinatesOf(Cursor.Position)); }).AddBinding(Key.K);
-			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H);
-			Keys.Register(Actions.HomeWay, "map.bind.cursor.homeWay", () => {
-				if (Loaded) Speak(Tools.Way.Between(Cursor.Position, TileCursor.Home()));
-			}).AddBinding(Key.H, alt: true);
+			Keys.Register(Actions.Home, "map.bind.cursor.home", () => Scanner.Scanners.Settlement.JumpCursor(Scanner.SettlementScan.Pos(TileCursor.Home()))).AddBinding(Key.H);
+			Keys.Register(Actions.HomeWay, "map.bind.cursor.homeWay", () => Scanner.Scanners.Settlement.SayWay(Scanner.SettlementScan.Pos(TileCursor.Home()))).AddBinding(Key.H, alt: true);
 
 			Keys.Register(Actions.Details, "map.bind.tile.details", () => OpenDetails(Cursor.Tile))
 				.AddBinding(Key.I, shift: true);

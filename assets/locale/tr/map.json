@@ -87,7 +87,6 @@
   "map.dir.long.nw": "kuzeybatı",
   "map.dir.step": "{count} {direction}",
   "map.dir.step.long": "{count} {direction}",
-  "map.hex.here": "burada",
   "map.hex.unexplored": "Keşfedilmemiş",
   "map.hex.unexplored.seal": "Keşfedilmemiş, {seal}",
   "map.hex.unexplored.object": "Keşfedilmemiş, {name}",

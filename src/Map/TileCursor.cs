@@ -109,12 +109,6 @@ namespace ATSAccessibility.Map {
 			return true;
 		}
 
-		/// <summary>Put the cursor back on the main hearth and read it.</summary>
-		public void GoHome() {
-			if (!SettlementMap.Loaded) return;
-			JumpTo(Home());
-		}
-
 		private void Place(Vector2Int position) {
 			Ensure();
 			bool moved = position != _position;

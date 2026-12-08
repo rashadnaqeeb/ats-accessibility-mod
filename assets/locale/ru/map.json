@@ -91,7 +91,6 @@
   "map.dir.long.nw": "северо-запад",
   "map.dir.step": "{count} {direction}",
   "map.dir.step.long": "{count} на {direction}",
-  "map.hex.here": "здесь",
   "map.hex.unexplored": "Не исследовано",
   "map.hex.unexplored.seal": "Не исследовано, {seal}",
   "map.hex.unexplored.object": "Не исследовано, {name}",

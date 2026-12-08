@@ -89,7 +89,6 @@
   "map.dir.long.nw": "Nordwesten",
   "map.dir.step": "{count} {direction}",
   "map.dir.step.long": "{count} nach {direction}",
-  "map.hex.here": "hier",
   "map.hex.unexplored": "Unerforscht",
   "map.hex.unexplored.seal": "Unerforscht, {seal}",
   "map.hex.unexplored.object": "Unerforscht, {name}",

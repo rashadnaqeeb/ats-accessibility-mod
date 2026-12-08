@@ -91,7 +91,6 @@
   "map.dir.long.nw": "severozápad",
   "map.dir.step": "{count} {direction}",
   "map.dir.step.long": "{count} na {direction}",
-  "map.hex.here": "zde",
   "map.hex.unexplored": "Neprozkoumáno",
   "map.hex.unexplored.seal": "Neprozkoumáno, {seal}",
   "map.hex.unexplored.object": "Neprozkoumáno, {name}",

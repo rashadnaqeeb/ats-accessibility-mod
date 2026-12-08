@@ -123,8 +123,8 @@ namespace ATSAccessibility.Map {
 
 			// The middle of the numpad cluster reads the hex the cursor is on.
 			Keys.Register(Actions.Here, "map.bind.hex.here", Cursor.Announce).AddBinding(Key.Numpad5);
-			Keys.Register(Actions.Home, "map.bind.hex.home", Cursor.GoHome).AddBinding(Key.H);
-			Keys.Register(Actions.HomeWay, "map.bind.hex.homeWay", Cursor.AnnounceHome).AddBinding(Key.H, alt: true);
+			Keys.Register(Actions.Home, "map.bind.hex.home", () => Scanner.Scanners.World.JumpCursor(new Scanner.ScanPos(0, 0))).AddBinding(Key.H);
+			Keys.Register(Actions.HomeWay, "map.bind.hex.homeWay", () => Scanner.Scanners.World.SayWay(new Scanner.ScanPos(0, 0))).AddBinding(Key.H, alt: true);
 			Keys.Register(Actions.Coordinates, "map.bind.hex.coordinates", Cursor.AnnouncePosition).AddBinding(Key.K);
 			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I, shift: true);
 			Keys.Register(Actions.Info, "map.bind.hex.info", () => SayInfo(Cursor.Hex)).AddBinding(Key.I);

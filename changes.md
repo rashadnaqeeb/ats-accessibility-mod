@@ -20,7 +20,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - You are warned 30 seconds before a glade event's threat strikes and before the trader leaves.
 - The scanner has new categories for villagers, construction sites and buildings that need attention, and you can make your own.
 - Enter on a villager opens their panel.
-- Bookmarks are saved with your settlement.
+- Bookmarks are saved with your settlement, and the world map has bookmarks too.
 - New languages: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. If you don't play in English, the intro's subtitles are read in your language.
 - Fixed: the mod could get stuck after leveling up at the end of a settlement.
 

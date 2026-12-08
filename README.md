@@ -212,7 +212,7 @@ A woodcutters' camp also has a part called Trees to cut. There you choose whethe
 
 ### Bookmarks
 
-Bookmarks are saved with the settlement. Starting a new settlement clears them.
+Bookmarks work on both maps, and each map has its own ten. The settlement map's are cleared when you start a new settlement. The world map's stay until the cycle ends and the map changes.
 
 - Ctrl with 0 to 9: set a bookmark.
 - Shift with 0 to 9: go to it.
@@ -227,7 +227,7 @@ The scanner finds things on the settlement map and on the world map. Things are 
 - Page Down and Page Up: item.
 - Alt+Page Down and Alt+Page Up: instance.
 - Home: move the cursor there.
-- Backspace: put the cursor back where it was. This also works after a bookmark or an event jump.
+- Backspace: put the cursor back where it was. This also works after H, a bookmark or an event jump.
 - End: distance and direction.
 - Alt+I: quick info, without moving. Alt+Shift+I: full details.
 - Alt+F2: what it looks like.

@@ -87,7 +87,6 @@
   "map.dir.long.nw": "északnyugat",
   "map.dir.step": "{count} {direction}",
   "map.dir.step.long": "{count} {direction}",
-  "map.hex.here": "itt",
   "map.hex.unexplored": "Felfedezetlen",
   "map.hex.unexplored.seal": "Felfedezetlen, {seal}",
   "map.hex.unexplored.object": "Felfedezetlen, {name}",

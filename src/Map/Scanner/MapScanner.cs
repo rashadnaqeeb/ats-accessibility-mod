@@ -157,6 +157,10 @@ namespace ATSAccessibility.Map.Scanner {
 		/// Backspace. For other tools that jump (bookmarks, an event's place).</summary>
 		public void JumpCursor(ScanPos position) => Run(nav => nav.JumpCursorTo(position));
 
+		/// <summary>Say the way from the cursor to a place.</summary>
+		public void SayWay(ScanPos position) => Run(nav => Cursor == null ? null
+			: Cursor.Value == position ? Loc.T("scanner.here") : nav.Geometry.DirectionString(Cursor.Value, position));
+
 		private void Search() {
 			if (!Loaded) return;
 			ScanPromptScreen.Open(Loc.T("scanner.search.prompt"), "", query => {

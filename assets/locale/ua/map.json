@@ -91,7 +91,6 @@
   "map.dir.long.nw": "північний захід",
   "map.dir.step": "{count} {direction}",
   "map.dir.step.long": "{count} на {direction}",
-  "map.hex.here": "тут",
   "map.hex.unexplored": "Не досліджено",
   "map.hex.unexplored.seal": "Не досліджено, {seal}",
   "map.hex.unexplored.object": "Не досліджено, {name}",

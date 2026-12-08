@@ -87,7 +87,6 @@
   "map.dir.long.nw": "북서쪽",
   "map.dir.step": "{direction} {count}",
   "map.dir.step.long": "{direction} {count}칸",
-  "map.hex.here": "여기",
   "map.hex.unexplored": "미탐험",
   "map.hex.unexplored.seal": "미탐험, {seal}",
   "map.hex.unexplored.object": "미탐험, {name}",

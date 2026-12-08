@@ -41,4 +41,3 @@ map.dir.long.sw = common.southwest_lower
 map.dir.long.w = common.west_lower
 map.dir.long.nw = common.northwest_lower
 map.bind.hex.coordinates = handler.settlement_key.help.announce_position
-map.hex.here = common.here_lower

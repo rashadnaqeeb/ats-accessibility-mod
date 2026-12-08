@@ -103,7 +103,6 @@
 	"map.dir.long.nw": "northwest",
 	"map.dir.step": "{count}{direction}",
 	"map.dir.step.long": "{count} {direction}",
-	"map.hex.here": "here",
 
 	"map.hex.unexplored": "Unexplored",
 	"map.hex.unexplored.seal": "Unexplored, {seal}",

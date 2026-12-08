@@ -87,7 +87,6 @@
   "map.dir.long.nw": "ตะวันตกเฉียงเหนือ",
   "map.dir.step": "{direction} {count}",
   "map.dir.step.long": "{direction} {count}",
-  "map.hex.here": "ที่นี่",
   "map.hex.unexplored": "ยังไม่สำรวจ",
   "map.hex.unexplored.seal": "ยังไม่สำรวจ, {seal}",
   "map.hex.unexplored.object": "ยังไม่สำรวจ, {name}",

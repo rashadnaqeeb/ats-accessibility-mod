@@ -88,7 +88,6 @@
   "map.dir.long.nw": "北西",
   "map.dir.step": "{direction}へ{count}",
   "map.dir.step.long": "{direction}へ{count}タイル",
-  "map.hex.here": "ここ",
   "map.hex.unexplored": "未探索",
   "map.hex.unexplored.seal": "未探索、{seal}",
   "map.hex.unexplored.object": "未探索、{name}",

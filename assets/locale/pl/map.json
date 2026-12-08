@@ -91,7 +91,6 @@
   "map.dir.long.nw": "północny zachód",
   "map.dir.step": "{count} {direction}",
   "map.dir.step.long": "{count} na {direction}",
-  "map.hex.here": "tutaj",
   "map.hex.unexplored": "Nieodkryte",
   "map.hex.unexplored.seal": "Nieodkryte, {seal}",
   "map.hex.unexplored.object": "Nieodkryte, {name}",
