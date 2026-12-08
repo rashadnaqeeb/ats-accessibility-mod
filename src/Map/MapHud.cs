@@ -9,7 +9,7 @@ namespace ATSAccessibility.Map {
 	/// that part). A stop is registered here once, at load, and declares its controls fresh from
 	/// the live game on every render, like any screen's Build.
 	///
-	/// A stop that declares no controls this render is simply absent, so "Waiting for you" can
+	/// A stop that declares no controls this render is simply absent, so "Waiting" can
 	/// vanish while it is empty.
 	/// </summary>
 	public sealed class MapHud {

@@ -36,7 +36,7 @@ Key commands for navigation:
 
 The keyboard starts on the map. Press Tab to go through the other parts of the screen:
 
-1. Waiting for you: pending rewards and other choices. It is only there when something waits.
+1. Waiting: pending rewards and other choices. It is only there when something waits.
 2. Build: the building menu.
 3. Status: reputation, impatience, season and more.
 4. Species: your villagers.
@@ -63,13 +63,13 @@ Important: Gaining a full point of Reputation also reduces Impatience by one poi
 
 A Blueprint unlocks your ability to construct a specific building. Most buildings require you to earn their Blueprint before you can build them.
 
-When you earn a Blueprint choice, press Tab until you hear "Waiting for you", the pending rewards menu, and press Enter on Blueprints. Navigate the options with Up/Down arrows. The tutorial will tell you which Blueprint to pick; in regular missions, you choose from random options.
+When you earn a Blueprint choice, press Tab until you hear "Waiting", the pending rewards menu, and press Enter on Blueprints. Navigate the options with Up/Down arrows. The tutorial will tell you which Blueprint to pick; in regular missions, you choose from random options.
 
 Blueprint choice is a core mechanic. You cannot get every building in a mission—you must adapt to the Blueprints you're offered.
 
 ### Choosing Your First Blueprint
 
-Press Tab until "Waiting for you" and press Enter on Blueprints. Navigate to the Woodcutters' Camp and press Enter to select it. This Blueprint is now available in your building menu. Press Escape to return to the map.
+Press Tab until "Waiting" and press Enter on Blueprints. Navigate to the Woodcutters' Camp and press Enter to select it. This Blueprint is now available in your building menu. Press Escape to return to the map.
 
 Note: After the tutorial, every settlement starts with the Woodcutters' Camp Blueprint automatically.
 
@@ -170,7 +170,7 @@ Press O periodically to check your Order progress. When both objectives show as 
 
 ### Delivering Your First Order
 
-Press Shift+O, find your completable Order, and press Enter to deliver it. You can also deliver it from "Waiting for you".
+Press Shift+O, find your completable Order, and press Enter to deliver it. You can also deliver it from "Waiting".
 
 You receive:
 
@@ -178,7 +178,7 @@ You receive:
 * The woodcutting perk
 * 1 Reputation point (which also reduces Impatience by 1)
 
-Since you gained Reputation, check "Waiting for you" for a new Blueprint reward.
+Since you gained Reputation, check "Waiting" for a new Blueprint reward.
 
 ## Exploring the Forest
 
@@ -248,7 +248,7 @@ Once you've opened 2 Glades and have 5 Beavers assigned, deliver the Order via S
 
 Your new Order requires building a Small Foragers' Camp and gathering 5 Vegetables.
 
-Go to "Waiting for you" to pick your new Blueprints. Select the Small Foragers' Camp (and the Shelter if offered).
+Go to "Waiting" to pick your new Blueprints. Select the Small Foragers' Camp (and the Shelter if offered).
 
 #### Finding Vegetable Deposits
 
@@ -268,7 +268,7 @@ Wait for your foragers to gather 5 Vegetables. Press O to check progress, then d
 
 Similar process:
 
-1. Go to "Waiting for you" to get the Stonecutters' Camp Blueprint
+1. Go to "Waiting" to get the Stonecutters' Camp Blueprint
 2. Use the scanner (Resources category, Small Gathering Nodes subcategory) to find a Clay Node
 3. Press Tab until Build, type "stone," place a Stonecutters' Camp in range of Clay
 4. Assign workers (the Stonecutters' Camp has no specialization, so any species works equally)
@@ -292,7 +292,7 @@ If Resolve drops to zero, villagers start leaving, causing Impatience penalties.
 
 ### Your First Cornerstone
 
-At the start of Year 2 (beginning of Drizzle), you earn a Cornerstone. Go to "Waiting for you" to see your options.
+At the start of Year 2 (beginning of Drizzle), you earn a Cornerstone. Go to "Waiting" to see your options.
 
 Cornerstones are permanent bonuses for your settlement chosen from random options. Examples include production bonuses, Resolve improvements, or Impatience reduction.
 
@@ -305,11 +305,11 @@ Navigate with Up/Down and press Enter to select one.
 
 ### Fifth Order: Gathering Plant Fiber
 
-Go to "Waiting for you" to collect the Harvesters' Camp Blueprint. Plant Fiber comes from a Flax Field. Use the scanner to find one, place a Harvesters' Camp in range, assign workers, gather 5 Plant Fiber, and deliver.
+Go to "Waiting" to collect the Harvesters' Camp Blueprint. Plant Fiber comes from a Flax Field. Use the scanner to find one, place a Harvesters' Camp in range, assign workers, gather 5 Plant Fiber, and deliver.
 
 ### Sixth Order: Producing Building Materials
 
-Go to "Waiting for you" to collect the Crude Workstation Blueprint. This is your first production building—it transforms raw materials into building materials.
+Go to "Waiting" to collect the Crude Workstation Blueprint. This is your first production building—it transforms raw materials into building materials.
 
 #### Placing the Crude Workstation
 
@@ -444,11 +444,11 @@ You learned:
 
 * **Navigation**: Arrow keys move the cursor, scanner finds things quickly, Tab reaches everything around the map
 * **Win/Lose**: Fill Reputation before Impatience fills
-* **Blueprints**: Unlocked from "Waiting for you", limited choices per mission
+* **Blueprints**: Unlocked from "Waiting", limited choices per mission
 * **Orders**: Accessed via Shift+O, provide Reputation when delivered
 * **Building**: Tab reaches the build menu, D checks range, Space places, workers assigned via the brackets or building panel
 * **Camps vs Production**: Camps gather from range, production buildings use ingredients from storage
 * **Recipes**: Can have swappable ingredients, have efficiency ratings
 * **Seasons**: Storm reduces Resolve, prepare accordingly
-* **Cornerstones**: Yearly perks from "Waiting for you", adapt to options given
+* **Cornerstones**: Yearly perks from "Waiting", adapt to options given
 * **Glade Events**: Multi-phase interactions with threats, requirements, and rewards

@@ -15,7 +15,7 @@
 	"worldmap.bind.cycle.end": "End cycle",
 	"worldmap.bind.tutorials.open": "Tutorials list",
 
-	"worldmap.waiting.name": "Waiting for you",
+	"worldmap.waiting.name": "Waiting",
 
 	"worldmap.cycle.name": "Cycle",
 	"_worldmap.cycle.year": "The parts of the cycle line, spoken in this order with commas between: the year, what is left, the games. The first year of a cycle is 1.",

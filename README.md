@@ -119,7 +119,7 @@ Hold Alt with S, V, T or O to hear the same inside a menu.
 
 Press Tab to go through its parts. A part with nothing in it is skipped.
 
-1. Waiting for you: blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect, a trader in the village, a pick at the Forsaken Altar.
+1. Waiting: blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect, a trader in the village, a pick at the Forsaken Altar.
 2. Build: the buildings you can build, with their cost. Right opens a category, or type a building's name from anywhere in Build. Enter places it.
 3. Status: reputation, impatience, hostility, season, difficulty, corruption, rainwater, woodcutters and alerts. Then lists that Right opens: forest mysteries, the biome's land, effects, and cornerstones and perks.
 4. Species: a table of resolve, population, free workers, homeless villagers and free housing. Below it you choose a species to favor.
@@ -306,7 +306,7 @@ Tab through the trader, My Goods, My Offer, Trader Goods, Trader Offer, Perks, a
 
 You do not get full value for what you sell. Compare the totals, not the single prices.
 
-Open this window from a trading post, or from the first part of the orders window, which is a row of other windows. While a trader is in the village, it is also in Waiting for you. With no trader there, the window says who comes next and when.
+Open this window from a trading post, or from the first part of the orders window, which is a row of other windows. While a trader is in the village, it is also in Waiting. With no trader there, the window says who comes next and when.
 
 ### Trade routes
 

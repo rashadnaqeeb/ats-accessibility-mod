@@ -20,7 +20,7 @@
 	"settlement.build.new": "new",
 	"_settlement.build.short": "A good in a building's cost of which the storage has too little: 5 Planks, not enough.",
 	"settlement.build.short": "{good}, not enough",
-	"settlement.waiting.name": "Waiting for you",
+	"settlement.waiting.name": "Waiting",
 	"settlement.waiting.blueprints": "Blueprints, {count} remaining",
 	"settlement.waiting.cornerstones": "Cornerstones to pick, {count}",
 	"settlement.waiting.newcomers": "@GameUI_NewcomersPopup_Header Newcomers",
