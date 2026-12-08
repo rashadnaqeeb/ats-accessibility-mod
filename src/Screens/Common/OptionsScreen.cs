@@ -3,9 +3,12 @@ using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using Eremite;
 using Eremite.Buildings.UI;
+using Eremite.MenuGenerator;
 using Eremite.Narration.UI;
+using Eremite.Services;
 using Eremite.View.Popups.GameMenu;
 using Eremite.View.UI;
+using UnityEngine;
 
 namespace ATSAccessibility.Screens.Common {
 	/// <summary>
@@ -62,6 +65,7 @@ namespace ATSAccessibility.Screens.Common {
 				.At(popup.gpuText.transform.parent, () => b.Line("options:gpu", () => Spoken.Texts(popup.gpuText.transform.parent)).WithControlDetails(popup.gpuText.transform.parent))
 				// The frame rate limit shows its number in a counter beside the slider.
 				.Use(popup.maxFPSSlider, ControlNodes.Slider(popup.maxFPSSlider, null, () => popup.maxFPSCounter.text))
+				.Use(popup.menuSkinDropdown, ControlNodes.Dropdown(popup.menuSkinDropdown, look: index => Background(popup, index)))
 				// A key: its action, then the key bound to it. Enter opens the game's prompt.
 				.On<KeyBindingSlot>(slot => b.Button(slot.button, () => slot.label.text).WithValue(() => slot.current.text))
 				.On<MouseBindingSlot>(slot => b.Dropdown(slot.dropdown, () => slot.label.text))
@@ -78,6 +82,14 @@ namespace ATSAccessibility.Screens.Common {
 				.On<OptionsGenderPicker>(picker => {
 					foreach (var slot in picker.slots) Gender(b, slot);
 				});
+		}
+
+		// The main menu's background behind an option: Automatic, Random, then the unlocked ones.
+		// What Random gives is known only while it is on show.
+		private static object Background(OptionsPopup popup, int index) {
+			if (index == 0) return ((MenuService)MB.MenuService).GetAutomaticSkin();
+			if (index == 1) return popup.menuSkinDropdown.value == 1 ? Object.FindObjectOfType<MenuMapGenerator>() : null;
+			return popup.unlockedMenuSkins[index - 2];
 		}
 
 		// The narrator addresses the player by one of the genders picked here. The buttons are

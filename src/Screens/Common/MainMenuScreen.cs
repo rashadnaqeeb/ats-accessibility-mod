@@ -1,7 +1,9 @@
+using System.Collections.Generic;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using Eremite.Controller;
+using Eremite.MenuGenerator;
 using Eremite.View.GameNews;
 using Eremite.View.HUD;
 using Eremite.View.Menu;
@@ -39,6 +41,9 @@ namespace ATSAccessibility.Screens.Common {
 			if (_anchor == null) _anchor = Object.FindObjectOfType<LoadGameButton>();
 			return _anchor != null && _anchor.gameObject.activeInHierarchy;
 		}
+
+		// The scene drawn behind the menu.
+		public override IEnumerable<object> LookThings { get { yield return Object.FindObjectOfType<MenuMapGenerator>(); } }
 
 		public override void Build(GraphBuilder b) {
 			if (_anchor == null) return;

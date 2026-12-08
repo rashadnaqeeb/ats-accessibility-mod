@@ -9,7 +9,9 @@ using Eremite.Characters.Automatons;
 using Eremite.Characters.Npcs;
 using Eremite.Characters.Villagers;
 using Eremite.MapObjects;
+using Eremite.MenuGenerator;
 using Eremite.Model;
+using Eremite.Model.Configs;
 using Eremite.Model.Effects;
 using Eremite.Model.Meta;
 using Eremite.Model.State;
@@ -102,6 +104,9 @@ namespace ATSAccessibility.Looks {
 
 				case CapitalStructureModel structure: return OfStructure(structure);
 				case CapitalHomeDecorationModel decoration: return Said("home/" + decoration.Name);
+				case MenuSkin background: return Said("menuskins/" + background.Name);
+				case MenuSkinMetaRewardModel reward: return Of(reward.menuSkin);
+				case MenuMapGenerator menu: return Of(menu.skin);
 				case LookKey key: return Said(key.Key);
 				case NPCPanel speaker: return OfSpeaker(speaker);
 				case Image picture: return OfSeal(picture.sprite);

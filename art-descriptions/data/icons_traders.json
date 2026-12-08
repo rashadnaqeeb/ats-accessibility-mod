@@ -131,7 +131,7 @@
  },
  "icons/ScrollsAndBooks_10": {
   "text": [
-   "A pale pink card with a torn lower edge.",
+   "A pale pink card with a small tear in its lower edge.",
    "A triangle pointing down is drawn in the middle, with a dot inside it and four dots above it.",
    "Curling lines decorate the corners.",
    "A bright pink glow surrounds the card."
@@ -141,7 +141,7 @@
   "text": [
    "A thick stack of cream-colored papers, with one corner pointing toward the viewer.",
    "Dark handwriting covers the top sheet.",
-   "A round, orange-red wax seal and a short ribbon hold the front corner."
+   "A round, orange-red wax seal is on the top sheet, near the front corner, and a short ribbon hangs from it over the edge."
   ]
  },
  "icons/ScrollsAndBooks_60": {
@@ -160,7 +160,7 @@
  },
  "icons/ScrollsAndBooks_88": {
   "text": [
-   "A rolled-up bundle of brown paper, pinched together in the middle by a bright red ribbon.",
+   "A rolled-up bundle of light brown paper, pinched together in the middle by a bright red ribbon.",
    "A round, golden-yellow seal is fixed above the ribbon, and the ribbon's two ends hang down.",
    "The background is dark gray."
   ]
@@ -192,7 +192,7 @@
  "icons/TradingIcons_139_b": {
   "text": [
    "A thick coil of smooth, light yellow rope, lying flat.",
-   "One loose end hangs down at the right and curves toward the front.",
+   "One loose end comes off the right side and curves around in front of the coil.",
    "The background is black."
   ]
  },
@@ -222,7 +222,7 @@
   "text": [
    "A carved wooden mask with two glowing blue eyes.",
    "It is made of rough brown boards, narrow at the chin and wide at the top.",
-   "One strap of gray metal goes over its forehead, and another, shaped like an upside-down V, crosses the face below the eyes.",
+   "One gray strap goes over its forehead, and another, shaped like an upside-down V, crosses the face below the eyes.",
    "Blue feathers or leaves stick out below it."
   ]
  },
@@ -237,7 +237,7 @@
  "icons/en_craft_55": {
   "text": [
    "A short, round, dark gray metal tin, closed with a lid.",
-   "A light brown square of paper is stuck on the lid.",
+   "An oblong piece of light brown paper is stuck on the lid.",
    "The rim is pale and chipped, and there are small holes in the side.",
    "The background is black."
   ]
@@ -274,7 +274,7 @@
  "icons/ff_03_b": {
   "text": [
    "A brown leather strap running diagonally, with a heavy gray metal buckle on it.",
-   "The buckle has a notch in its top and a round rivet in the middle.",
+   "The buckle is a solid plate, pointed at the bottom, with a deep notch in its top and a round rivet below the notch.",
    "Above it, a light brown leather piece is riveted to the strap."
   ]
  },
@@ -295,7 +295,7 @@
  },
  "icons/flask_b_01": {
   "text": [
-   "An orange-red flask made from a gourd, round at the bottom and narrow in the middle.",
+   "An orange-red flask shaped like a gourd, round at the bottom and narrow in the middle.",
    "A cork closes its bent neck.",
    "Brown cord is tied around the narrow part and hangs down the right side.",
    "The background is dark pink and brown."
@@ -364,9 +364,9 @@
  },
  "icons/staff_04_b": {
   "text": [
-   "A long-handled tool with a short, hooked blade.",
+   "A tool with a large, hooked blade that ends wide and blunt, seen close up.",
    "The blade is black, with curling patterns and a border in pale gold.",
-   "The handle is dark red.",
+   "The handle is dark red, and only its top end shows.",
    "The background is dark gray."
   ]
  },

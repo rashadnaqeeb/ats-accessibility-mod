@@ -19,23 +19,25 @@ namespace ATSAccessibility.Screens {
 		private readonly int _current;
 		private readonly Action<int> _onSelect;
 		private readonly Action<int> _details; // optional: Space on option i (owns the whole behavior)
+		private readonly Func<int, object> _look; // optional: what F2 describes on option i
 
 		public ChoiceSubmenuScreen(string title, List<string> options, int current, Action<int> onSelect,
-			Action<int> details = null) {
+			Action<int> details = null, Func<int, object> look = null) {
 			_title = title;
 			_options = options ?? new List<string>();
 			_current = current;
 			_onSelect = onSelect;
 			_details = details;
+			_look = look;
 		}
 
 		/// <summary>Open the list as a child of the focused screen. <paramref name="current"/> is the
 		/// index focus starts on (-1 for none); <paramref name="onSelect"/> gets the picked index (the
 		/// caller sets the live control); <paramref name="details"/>, when given, is an option's
-		/// Space.</summary>
+		/// Space, and <paramref name="look"/> the thing its F2 describes.</summary>
 		public static void Open(string title, List<string> options, int current, Action<int> onSelect,
-			Action<int> details = null) {
-			ScreenManager.Current?.PushChild(new ChoiceSubmenuScreen(title, options, current, onSelect, details));
+			Action<int> details = null, Func<int, object> look = null) {
+			ScreenManager.Current?.PushChild(new ChoiceSubmenuScreen(title, options, current, onSelect, details, look));
 		}
 
 		public override string Key => "overlay.choicesubmenu";
@@ -59,6 +61,7 @@ namespace ATSAccessibility.Screens {
 					() => label, () => idx == _current,
 					() => { _onSelect?.Invoke(idx); Close(); });
 				if (_details != null) vt.OnDetails = () => _details(idx);
+				if (_look != null) vt.Look = () => _look(idx);
 				b.AddItem(ControlId.Structural("choice:" + i), vt);
 			}
 			if (_current >= 0 && _current < _options.Count)
