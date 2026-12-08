@@ -133,8 +133,11 @@ namespace ATSAccessibility.Events {
 			GameEvents.Settlement("order_ready", "orders", "events.setting.order_ready", e => {
 				var ready = new HashSet<OrderState>();
 				var saidAt = new Dictionary<OrderState, double>();
+				bool known = false;
 				e.Every(1, () => {
 					if (e.Quiet) return;
+					bool old = e.Resumed && !known;
+					known = true;
 					var orders = GameMB.OrdersService;
 					foreach (var order in orders.Orders) {
 						if (!orders.WasPicked(order) || !orders.CanComplete(order, MB.Settings.GetOrder(order.model))) {
@@ -145,7 +148,7 @@ namespace ATSAccessibility.Events {
 						// An order for stored goods is ready on and off while the goods are used up and made.
 						if (saidAt.TryGetValue(order, out double at) && e.Age - at < 60) continue;
 						saidAt[order] = e.Age;
-						e.Say(Named("events.order.ready", OrderName(order)));
+						if (!old) e.Say(Named("events.order.ready", OrderName(order)));
 					}
 				});
 			});

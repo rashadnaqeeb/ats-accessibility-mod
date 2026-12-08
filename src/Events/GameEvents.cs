@@ -77,12 +77,17 @@ namespace ATSAccessibility.Events {
 			};
 		}
 
+		private static bool _ticked;
+
 		/// <summary>Every frame: follow the game in and out of settlements and the world map, run
 		/// the hooks' polls, speak what is due.</summary>
 		public static void Tick() {
 			if (_pipeline == null) return;
 			double now = Time.unscaledTimeAsDouble;
+			bool first = !_ticked;
+			_ticked = true;
 			Follow(ref _settlement, SettlementMap.Loaded ? GameController.Instance.GameServices : null, settlement: true, now);
+			if (first && _settlement != null) _settlement.Resumed = true;
 			Follow(ref _world, HexMap.Loaded ? WorldController.Instance.WorldServices : null, settlement: false, now);
 			_settlement?.Run(now);
 			_world?.Run(now);
@@ -137,6 +142,7 @@ namespace ATSAccessibility.Events {
 			_switches.Clear();
 			EventSession.Forget();
 			_pipeline = null;
+			_ticked = false;
 			_hushedUntil = 0;
 			History = null;
 		}
@@ -161,6 +167,10 @@ namespace ATSAccessibility.Events {
 		public bool Settlement { get; }
 		public double StartedAt { get; }
 		public bool Disposed { get; private set; }
+
+		/// <summary>The mod was loaded anew while the player was in this settlement: what was already so
+		/// has been said.</summary>
+		public bool Resumed { get; set; }
 
 		public EventSession(object owner, bool settlement, double now) {
 			Owner = owner;
@@ -236,6 +246,9 @@ namespace ATSAccessibility.Events {
 		/// <summary>True while nothing may be announced at all: the game is building an adopted
 		/// town under its loading screen.</summary>
 		public bool Quiet => _session.Settlement && SettlementQuiet();
+
+		/// <summary>See <see cref="EventSession.Resumed"/>. Known from the first poll on.</summary>
+		public bool Resumed => _session.Resumed;
 
 		/// <summary>Seconds since the visit started.</summary>
 		public double Age => Time.unscaledTimeAsDouble - _session.StartedAt;

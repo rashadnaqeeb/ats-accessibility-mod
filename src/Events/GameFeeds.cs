@@ -130,6 +130,7 @@ namespace ATSAccessibility.Events {
 			e.Every(0.5, () => {
 				if (summarized || e.Age < StandingSeconds || e.Quiet) return;
 				summarized = true;
+				if (e.Resumed) return;
 				var still = standing.Where(alert => live != null && live.Contains(alert) && !alert.dismissed).ToList();
 				standing.Clear();
 				if (still.Count == 1) {
