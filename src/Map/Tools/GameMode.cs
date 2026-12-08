@@ -124,7 +124,7 @@ namespace ATSAccessibility.Map.Tools {
 			MapToolsRegistration.Say(Shape(ghost, withVerdict: true));
 		}
 
-		/// <summary>"entrance south, extends 1 east, 2 north, fits".</summary>
+		/// <summary>"entrance south, extends 1 east, 2 north, blocked".</summary>
 		protected static string Shape(Building ghost, bool withVerdict) {
 			var parts = new System.Collections.Generic.List<string>(3);
 			string side = Footprint.EntranceSide(ghost);

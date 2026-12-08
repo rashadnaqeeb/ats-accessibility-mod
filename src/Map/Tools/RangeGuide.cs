@@ -423,7 +423,10 @@ namespace ATSAccessibility.Map.Tools {
 			return new Vector2Int(Mathf.FloorToInt(centre.x), Mathf.FloorToInt(centre.z));
 		}
 
+		// The tile E names as the building's entrance, or the one the game measures to for a
+		// building that shows none.
 		private static Vector2Int EntranceTile(Building building) {
+			if (Footprint.Approach(building, out var tile, out _)) return tile;
 			var entrance = building.EntranceCenter;
 			return new Vector2Int(Mathf.FloorToInt(entrance.x), Mathf.FloorToInt(entrance.y));
 		}

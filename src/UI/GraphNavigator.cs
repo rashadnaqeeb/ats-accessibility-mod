@@ -828,7 +828,14 @@ namespace ATSAccessibility.UI {
 			if (!_graph.FocusAtColumn(_searchNodes[index].Id, _searchColumn)) return;
 			var node = _graph.CurrentNode;
 			Controls.FocusShow.Moved(FocusedControl);
-			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
+			// The group a result is in opens without a word: the player asked for the thing inside it.
+			var from = _lastSpokenNode;
+			for (var level = node.Parent; level != null; level = level.Parent)
+				if (level.Vtable.SearchInside) {
+					from = level;
+					break;
+				}
+			Speak(ComposeMove(from, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
 			_searchFocusId = node.Id; // the staleness check clears results if focus moves off this
