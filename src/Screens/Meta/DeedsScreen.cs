@@ -54,7 +54,8 @@ namespace ATSAccessibility.Screens.Meta {
 				.WithValue(() => slot.counter.gameObject.activeSelf ? slot.counter.text : slot.lockedText.text)
 				.WithValue(() => slot.descText.gameObject.activeSelf ? slot.descText.text : null)
 				.WithValue(() => slot.achivMarker.activeSelf ? Loc.T("meta.deeds.achievement") : null)
-				.WithThing(() => slot.model));
+				// Not WithThing, which says the objective: the game hides a locked deed's.
+				.WithDetails(Details.Of(() => slot.model)));
 			// With the deed's name: Up and Down in this column go from switch to switch. Not searched,
 			// or every deed would be found twice.
 			b.Toggle(slot.trackToggle, () => Spoken.Join(slot.nameText.text, Loc.T("meta.deeds.track"))).ExcludeFromSearch = true;

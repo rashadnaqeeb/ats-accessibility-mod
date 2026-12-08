@@ -112,8 +112,8 @@ namespace ATSAccessibility.Screens.Guidance {
 			}, () => slot.IsUnlocked(), pressWhenDisabled: true);
 			node.ExcludeFromSearch = !unlocked;
 			// A locked entry has no article; the game explains some locks in a tooltip on the slot.
-			node.OnDetails = unlocked ? () => Details.OpenPage(Article(slot))
-				: Details.OfText(() => slot.textMesh.text, () => slot.tooltiTrigger.enabled ? slot.GetTooltipDesc() : null);
+			if (!unlocked) return node.WithText(() => slot.textMesh.text, () => slot.tooltiTrigger.enabled ? slot.GetTooltipDesc() : null);
+			node.OnDetails = () => Details.OpenPage(Article(slot));
 			return node;
 		}
 

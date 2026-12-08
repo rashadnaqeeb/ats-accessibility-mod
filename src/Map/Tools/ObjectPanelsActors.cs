@@ -86,7 +86,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (!GraphBuilderControls.Shown(slot) || slot.effect == null) return;
 			b.Line(slot, () => slot.effect.displayName.Text)
 				.WithValue(() => string.IsNullOrWhiteSpace(slot.counter.text) ? Loc.T("maptools.panel.unmet") : slot.counter.text)
-				.WithDetails(Details.Of(() => slot.effect));
+				.WithThing(() => slot.effect);
 		}
 
 		// A perk of the villager's, with the count the panel shows beside it ("x2").
@@ -94,7 +94,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			b.Line(slot, () => slot.model.displayName.Text)
 				.WithValue(() => GraphBuilderControls.Shown(slot.counter) ? slot.counter.text : null, live: false)
-				.WithDetails(Details.Of(() => slot.model));
+				.WithThing(() => slot.model);
 		}
 	}
 

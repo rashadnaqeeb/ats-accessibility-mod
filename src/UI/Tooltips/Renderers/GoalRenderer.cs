@@ -18,6 +18,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		private const string LockedInDemo = "WorldUI_CapitalPanel_LockedText";
 
 		protected override string Name(GoalModel goal) => goal.displayName.Text;
+		public override string Does(object thing) => EffectFacts.OneLine(EffectFacts.Try(() => ((GoalModel)thing).Description));
 
 		protected override void Render(GoalModel goal, DetailsDoc doc) {
 			if (goal.label != null) doc.Line(goal.label.displayName.Text);

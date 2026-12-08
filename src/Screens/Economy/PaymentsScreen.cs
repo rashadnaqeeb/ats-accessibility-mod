@@ -150,11 +150,7 @@ namespace ATSAccessibility.Screens.Economy {
 					var slot = Find(popup, state);
 					return slot == null || Press.Usable(slot.autoDropdown.dropdown);
 				});
-			node.OnDetails = () => {
-				var slot = Find(popup, state);
-				if (slot != null) Details.OpenControl(slot.autoDropdown.dropdown);
-			};
-			return node;
+			return node.WithControlDetails(() => Find(popup, state)?.autoDropdown.dropdown);
 		}
 	}
 }

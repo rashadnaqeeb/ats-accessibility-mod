@@ -159,7 +159,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			}
 
 			string chests = GameData.Text("GameUI_PortPanel_ExtraRewards_Tooltip_Header");
-			b.PushContext(GameData.IsMissing(chests) ? null : chests, null, positions: false);
+			b.PushContext(GameData.IsMissing(chests) ? null : chests, null, positions: false, hint: SectionHints.Of(box.slotsParent));
 			foreach (var slot in box.slots) {
 				// A chance of zero is a bar of no width.
 				if (!GraphBuilderControls.Shown(slot) || slot.chance == null || slot.chance.chance <= 0) continue;

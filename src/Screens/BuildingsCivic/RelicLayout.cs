@@ -131,6 +131,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				if (tag != null && tag.enabled) Details.OpenControl(tag);
 				else Details.Open(relic);
 			};
+			node.With(GraphNodes.TooltipPart(() => tag != null && tag.enabled ? TooltipReader.DescriptionOf(tag, label.text) : null));
 			return node;
 		}
 

@@ -143,7 +143,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			// The blight post's limit is always the shared one: its lock is shown but dead.
 			if (Press.CanPress(limit.lockButton)) {
 				var own = ControlNodes.Toggle(limit.lockButton, () => limit.IsLimitLocal, () => Loc.T("buildings.recipe.limit.own"));
-				own.OnDetails = Details.OfControl(limit.lockTooltipTrigger);
+				own.WithControlDetails(limit.lockTooltipTrigger);
 				b.AddItem(BuildingNodes.Id(recipe, "limit.own"), own);
 			}
 		}

@@ -57,8 +57,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			var sacrifice = hud != null ? hud.heartSacrificeMarker : null;
 			if (sacrifice != null && slot.IsMatchingCategory(sacrifice.fuelCategory))
 				node.With(new NodeAnnouncement(() => sacrifice.content.activeSelf ? GameData.Text("GameUI_GoodsHUD_Sacrifice_TooltipDesc") : null));
-			node.OnDetails = Details.OfText(() => marker.GetDisplayName(), () => marker.GetTooltipDesc());
-			return node;
+			return node.WithText(() => marker.GetDisplayName(), () => marker.GetTooltipDesc());
 		}
 
 		private static NodeVtable Good(GoodsHUD hud, GoodsCategoryHUDSlot category, GoodModel good) {

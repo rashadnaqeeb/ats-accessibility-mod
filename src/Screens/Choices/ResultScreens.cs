@@ -98,14 +98,14 @@ namespace ATSAccessibility.Screens.Choices {
 		private ViewReader Slots(GraphBuilder b, GameResultPopup popup) => Reader(b, popup)
 			// A score line: what was counted and the points it gave; its page says how.
 			.On<ScoreSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.score.text }))
-				.WithDetails(Details.OfText(() => slot.label.text, () => slot.data?.tooltip)))
+				.WithText(() => slot.label.text, () => slot.data?.tooltip))
 			// A group header of the statistics page.
 			.On<LabelCategory>(category => b.Line(category, () => category.text.text))
 			.On<LabelValueSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.value.text })))
 			.On<GoalProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
-				.WithDetails(Details.OfText(() => slot.model.displayName.Text, () => slot.model.Description)))
+				.WithText(() => slot.model.displayName.Text, () => slot.model.Description))
 			.On<MetaRewardProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
-				.WithDetails(Details.OfText(() => slot.model.DisplayName, () => slot.model.Description)))
+				.WithText(() => slot.model.DisplayName, () => slot.model.Description))
 			.On<MetaCurrencySlot>(slot => b.Line(slot, () => Currency(slot))
 				.WithThing(() => MB.Settings.GetMetaCurrency(slot.currency.name).good))
 			.On<SealFragmentsSlot>(slot => b.Line(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text }))

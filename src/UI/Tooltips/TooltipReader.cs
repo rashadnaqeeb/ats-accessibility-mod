@@ -107,17 +107,23 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (held == null && row != null && control is Selectable && row.GetComponentsInChildren<Selectable>(false).Length == 1)
 				held = TooltipSources.AtRest(row.gameObject);
 			if (!(held is PlainDetails text) || text.Lines.Count > 0) return null;
-			string only = null;
-			foreach (string paragraph in TextUtil.Paragraphs(text.Body)) {
-				if (only != null) return null;
-				only = TextUtil.StripRichText(paragraph);
-			}
-			if (GameData.IsMissing(only) || string.Equals(only, TextUtil.StripRichText(name), StringComparison.OrdinalIgnoreCase)) return null;
+			string only = OneParagraph(text.Body);
+			if (only == null || string.Equals(only, TextUtil.StripRichText(name), StringComparison.OrdinalIgnoreCase)) return null;
 			// A button's name with the game's own key for it ("Orders [T]").
 			if (only.EndsWith("]", StringComparison.Ordinal)) return null;
 			// The same key in front of the sentence ("[M] Can be moved for free.").
 			int key = only.StartsWith("[", StringComparison.Ordinal) ? only.IndexOf(']') : -1;
 			return InputHints.Rewrite(only.Substring(key + 1).TrimStart());
+		}
+
+		/// <summary>A text that is one paragraph, cleaned. Null for a longer one, and for none.</summary>
+		public static string OneParagraph(string body) {
+			string only = null;
+			foreach (string paragraph in TextUtil.Paragraphs(body)) {
+				if (only != null) return null;
+				only = TextUtil.StripRichText(paragraph);
+			}
+			return GameData.IsMissing(only) ? null : only;
 		}
 
 		// Several triggers under one control: things with a page of their own become links, plain

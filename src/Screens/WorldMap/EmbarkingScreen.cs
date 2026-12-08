@@ -128,9 +128,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.Line(summary.sizeText, () => Fact(GameData.Text("WorldUI_FieldPanel_MapSize"), summary.sizeText.text));
 			// What a win takes: the game names both numbers in their tooltips.
 			b.Line(summary.reputationTooltipTrigger, () => Fact(summary.GetReputationTooltipHeader(), summary.reputationPoints.text))
-				.WithDetails(Details.OfText(summary.GetReputationTooltipHeader, summary.GetReputationTooltipDesc));
+				.WithText(summary.GetReputationTooltipHeader, summary.GetReputationTooltipDesc);
 			b.Line(summary.reputationPenaltyTooltipTrigger, () => Fact(summary.GetReputationPenaltyTooltipHeader(), summary.reputationPenaltyPoints.text))
-				.WithDetails(Details.OfText(summary.GetReputationPenaltyTooltipHeader, summary.GetReputationPenaltyTooltipDesc));
+				.WithText(summary.GetReputationPenaltyTooltipHeader, summary.GetReputationPenaltyTooltipDesc);
 			b.Line(summary.soilText, () => Fact(GameData.Text("WorldUI_FieldPanel_Soil"), summary.soilText.text));
 
 			// What a win pays.
@@ -145,7 +145,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			// A field of the sealed forest: the seal it stands by, and what closing it brings.
 			if (summary.sealIcon != null && GraphBuilderControls.Shown(summary.sealIcon))
 				b.Line(summary.sealTooltipTrigger, () => SealName(summary))
-					.WithDetails(Details.OfText(() => SealName(summary), summary.GetSealDesc))
+					.WithText(() => SealName(summary), summary.GetSealDesc)
 					.WithLook(() => summary.sealIcon);
 			b.PopContext();
 		}
@@ -168,8 +168,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			foreach (var slot in panel.goalsSlots) {
 				if (slot == null || slot.goal == null) continue;
 				var deed = slot;
-				b.Line(slot, () => Loc.T("worldmap.embark.deed", new { name = deed.goal.displayName.Text }))
-					.WithDetails(Details.Knows(deed.goal) ? Details.Of(() => deed.goal) : Details.OfControl(deed.trigger));
+				b.Line(slot, () => Loc.T("worldmap.embark.deed", new { name = deed.goal.displayName.Text })).WithThing(() => deed.goal);
 			}
 			b.PopContext();
 

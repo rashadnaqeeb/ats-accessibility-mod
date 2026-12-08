@@ -136,7 +136,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			node.StateText = ControlNodes.Unrefused(value);
 			node.OnActivate = raise;
 			node.OnSecondary = lower;
-			node.OnDetails = engine.usageTooltipTrigger != null ? Details.OfControl(engine.usageTooltipTrigger) : null;
+			if (engine.usageTooltipTrigger != null) node.WithControlDetails(engine.usageTooltipTrigger);
 			b.AddItem(ControlNodes.Id(gauge), node);
 
 			int level = 0;

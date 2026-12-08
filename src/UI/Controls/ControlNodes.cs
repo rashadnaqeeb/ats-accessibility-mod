@@ -338,6 +338,20 @@ namespace ATSAccessibility.UI.Controls {
 			return node;
 		}
 
+		/// <summary>Details that are a plain text with a header. One paragraph is the node's
+		/// description as well: spoken with it, under the player's Description setting.</summary>
+		public static NodeVtable WithText(this NodeVtable node, Func<string> header, Func<string> body) {
+			node.OnDetails = Details.OfText(header, body);
+			return node.With(GraphNodes.TooltipPart(() => TooltipReader.OneParagraph(body())));
+		}
+
+		/// <summary>The same for a control the game may replace under the node.</summary>
+		public static NodeVtable WithControlDetails(this NodeVtable node, Func<Component> source) {
+			node.OnDetails = () => Details.OpenControl(source());
+			var name = node.SearchText;
+			return node.With(GraphNodes.TooltipPart(() => TooltipReader.DescriptionOf(source(), name?.Invoke())));
+		}
+
 		/// <summary>What the look key (F2) describes on a node whose details are not about a thing.</summary>
 		public static NodeVtable WithLook(this NodeVtable node, Func<object> thing) {
 			node.Look = thing;

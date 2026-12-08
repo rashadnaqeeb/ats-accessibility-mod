@@ -73,10 +73,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			foreach (var slot in hud.slots) {
 				if (slot == null || slot.model == null) continue;
 				var goal = slot;
-				b.Line(slot, () => goal.objectiveText.text)
-					.WithDetails(Details.Knows(goal.model)
-						? Details.Of(() => goal.model)
-						: Details.OfText(() => goal.model.displayName.Text, () => goal.model.Description));
+				b.Line(slot, () => goal.objectiveText.text).WithThing(() => goal.model);
 			}
 			b.PopContext();
 		}
@@ -153,7 +150,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.PushContext(GameData.Text("WorldUI_WorldTutorialsHUD_Header"));
 			var about = WorldParts.TextAt(hud.transform, "Content/MainPanel/Desc");
 			var node = b.Toggle(hud.button, () => hud.IsShown, () => Loc.T("worldmap.tutorials.list"));
-			if (about != null) node.WithDetails(Details.OfText(() => about.text));
+			if (about != null) node.WithText(null, () => about.text);
 			// The button only slides the panel off the screen: its objects stay active.
 			if (hud.IsShown) {
 				foreach (var slot in hud.slots) {

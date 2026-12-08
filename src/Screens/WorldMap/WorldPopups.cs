@@ -261,7 +261,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					continue;
 				}
 				b.Toggle(slot.toggle, () => seal.label.text)
-					.WithDetails(Details.OfText(() => seal.label.text, seal.GetTooltipDesc))
+					.WithText(() => seal.label.text, seal.GetTooltipDesc)
 					.WithLook(() => seal.model)
 					.WithRefusal(() => seal.IsInteractable() ? null : seal.GetTooltipDesc());
 			}
@@ -330,7 +330,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			Begin(b, "rewards", panel);
 			if (panel.sealRewardsContent.activeInHierarchy) {
 				b.Line(panel.sealTooltipTrigger, panel.GetSealTooltipHeader)
-					.WithDetails(Details.OfText(panel.GetSealTooltipHeader, panel.GetSealTooltipDesc))
+					.WithText(panel.GetSealTooltipHeader, panel.GetSealTooltipDesc)
 					.WithLook(() => panel.sealIcon);
 				foreach (var slot in panel.sealRewards) b.Currency(slot);
 			}

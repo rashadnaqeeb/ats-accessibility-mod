@@ -133,7 +133,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				() => favoring.ShouldBeInteractable(),
 				announceOnActivate: false);
 			node.OnActivate = () => Favor(slot, favoring); // also when disabled, to say "Unavailable"
-			node.OnDetails = Details.OfText(() => favoring.GetTooltipHeader(), () => favoring.GetTooltipDesc());
+			node.WithText(() => favoring.GetTooltipHeader(), () => favoring.GetTooltipDesc());
 			sheet.Row(node, favoring);
 		}
 

@@ -91,7 +91,7 @@ namespace ATSAccessibility.Screens.Economy {
 					int amount = source.Amount;
 					b.AddItem(ControlId.Structural(key + (amount > 0 ? ":gain:" : ":loss:") + name), GraphNodes.Text(() => name)
 						.WithValue(() => Signed(amount), live: false)
-						.WithDetails(Details.OfText(() => name, () => GameMB.StorageOperationsService.GetDescription(sample))));
+						.WithText(() => name, () => GameMB.StorageOperationsService.GetDescription(sample)));
 				}
 				if (sources.Count == 0) b.Line(key + ":none", () => Loc.T("economy.trends.no_changes"));
 			}
@@ -237,7 +237,7 @@ namespace ATSAccessibility.Screens.Economy {
 				node.LandGroup = "economy:trends:period";
 				b.AddItem(ControlId.Structural("economy:trends:period:" + source), node
 					.WithValue(() => live()?.counter.text, live: false)
-					.WithDetails(new Action(() => Details.OpenControl(live()))));
+					.WithControlDetails(() => live()));
 			}
 			b.PopContext();
 		}

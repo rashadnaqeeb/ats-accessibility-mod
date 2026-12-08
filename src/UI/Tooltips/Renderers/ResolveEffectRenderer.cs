@@ -51,6 +51,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return effect != null ? effect.displayName.Text : null;
 		}
 
+		public override string Does(object thing) => EffectFacts.OneLine(Model(thing, out _)?.description.Text);
+
 		public override string Title(object thing) {
 			var effect = Model(thing, out var race);
 			if (effect == null) return null;
