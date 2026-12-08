@@ -2440,26 +2440,26 @@
 			]
 		},
 		"text": [
-			"A half circle of standing stones with a great carved dome on top, like a small Stonehenge wearing a turtle shell, sheltering a round hearthstone.",
-			"The stones are blue-green, rough and rounded, with heavier stones lying across their tops.",
-			"The dome rests on those, open at the front like a seashell.",
-			"Two dragon heads are carved on the back of the dome, facing away from each other with bared teeth, on either side of a column of loops and diamond-shaped eyes.",
+			"A small stone shelter with a domed roof, open at the front, built around a fire.",
+			"The roof stands on thick, rough posts of blue-green stone, set in a half circle around the back and sides of the fire, with gaps between them.",
+			"Long, heavy stones lie across the tops of the posts, and the dome rests on those.",
+			"Two dragon heads are carved into the back of the dome, facing away from each other, with their jaws open and their teeth bared.",
 			{
-				"hub=0": "Under the dome, the hearthstone is a low, round slab with curved lines and flecks of orange, lying on the bare earth.",
-				"hub=1,2,3": "Under the dome, the hearthstone lies at the center of a wide stone floor, patterned with blue and orange curves, with a broad gold ring around it."
+				"hub=0": "In the middle of the shelter, a low, round hearthstone carved with curved lines lies on the bare earth.",
+				"hub=1,2,3": "In the middle of the shelter, a low, round hearthstone carved with curved lines is set in a wide stone floor of blue and orange, with a broad gold ring around it."
 			},
 			{
-				"fire=lit": "Orange flames leap up from the middle of the hearthstone.",
+				"fire=lit": "Orange flames leap up from the hearthstone.",
 				"fire=out": "No fire burns on the hearthstone, which is cold and blue-gray."
 			},
 			{
-				"hub=1,2,3": "Four slender blue pillars stand across the open front, the outer two tall and the inner two short, and each is topped with a gold crescent like a pair of horns."
+				"hub=1,2,3": "Four slender blue pillars stand across the open front, the outer two tall and the inner two short, each topped with a gold crescent."
 			},
 			{
-				"hub=2,3": "Leafy green bushes spill over the stones at both sides, with big red flowers like starfish among them, and a row of ferns grows along the back."
+				"hub=2,3": "Leafy green bushes with big red flowers spill over the posts on both sides, and a row of ferns grows along the back."
 			},
 			{
-				"hub=3": "Behind the dome stand two stout, vase-shaped pedestals carved with spirals, each holding a wide gold dish with three small gold bowls in it, and small carved stones sit around the floor."
+				"hub=3": "Behind the shelter stand two stout pedestals carved with spirals, each holding a wide gold dish with three small gold bowls in it, and small carved stones sit around the floor."
 			}
 		]
 	},
