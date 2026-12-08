@@ -4,7 +4,8 @@
 	"map.settlement.name": "Settlement",
 	"map.world.name": "@WorldUI_CustomGames_Modifiers_WorldMap World Map",
 	"map.settings": "Map",
-	"map.settings.coordinates": "Read coordinates with every tile",
+	"map.settings.coordinates": "Read coordinates on the settlement map",
+	"map.settings.hexCoordinates": "Read coordinates on the world map",
 	"map.settings.longDirections": "Long compass directions",
 
 	"map.bind.cursor.up": "Move cursor up",

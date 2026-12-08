@@ -89,7 +89,7 @@ namespace ATSAccessibility.Map {
 			Add("biome", Order.Biome, h => h.Field.Biome.displayName.Text);
 			Add("kind", Order.Kind, KindText);
 			Add("coordinates", Order.Coordinates,
-				h => MapSettings.Coordinates ? HexGeometry.Coordinates(h.Position) : null,
+				h => MapSettings.HexCoordinates ? HexGeometry.Coordinates(h.Position) : null,
 				PieceVisibility.Both, transient: true);
 		}
 

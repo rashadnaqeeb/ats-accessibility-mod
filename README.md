@@ -389,7 +389,7 @@ Ctrl+M opens the mod menu from anywhere. Settings are saved at once, in `BepInEx
 - Speech: the voice. Automatic uses your screen reader. You can choose another voice, and its rate, pitch and volume where it has them.
 - Announcements and Controls: what is said about each control, such as its type ("button") or its position ("3 of 10"). Hint text is the game's explanation of a section, spoken when you enter it.
 - Game events: a switch for each event.
-- Map: coordinates with every tile, and compass directions in full words.
+- Map: coordinates with every tile, separately for the settlement map and the world map, and compass directions in full words.
 - Scanner: move the cursor along, coordinates, one compass direction, a direction beep, and your own categories.
 - General: Treeviews suck mode (see below), and the check for updates when the game starts.
 
