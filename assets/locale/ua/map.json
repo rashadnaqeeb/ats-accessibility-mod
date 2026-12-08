@@ -59,10 +59,6 @@
     "many": "{count} наростів гнилі"
   },
   "map.tile.villagers": "{race} {count}",
-  "map.glade.unknown": "невідома галявина",
-  "map.glade.small": "мала галявина",
-  "map.glade.dangerous": "небезпечна галявина",
-  "map.glade.forbidden": "заборонена галявина",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "позначка родючого ґрунту",
   "map.glade.marker.spring": "позначка гейзера",

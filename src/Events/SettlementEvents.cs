@@ -164,9 +164,26 @@ namespace ATSAccessibility.Events {
 			GameEvents.Settlement("trader_departed", "trade", "events.setting.trader_departed", e =>
 				e.On(GameMB.TradeService.OnTraderDepartured, visit => e.Say(Named("events.trader.departed", TraderName(visit)))));
 
+			// Once for each visit. The time is the one the trader's panel counts down.
+			GameEvents.Settlement("trader_leaving", "trade", "events.setting.trader_leaving", e => {
+				TraderVisitState warned = null;
+				e.Every(0.25, () => {
+					var trade = GameMB.TradeService;
+					var visit = trade.GetCurrentMainVisit();
+					if (e.Starting || visit == warned || !trade.IsMainTraderInTheVillage()) return;
+					float left = trade.GetStayingTimeLeft(visit);
+					if (left <= 0f || left > WarnBefore) return;
+					warned = visit;
+					e.Say(Loc.T("events.trader.leaving", new { trader = TraderName(visit), time = MB.RichTextService.GetMinSecTimer(left) }), TradingPost());
+				});
+			});
+
 			GameEvents.Settlement("expedition", "trade", "events.setting.expedition", e =>
 				e.On(GameMB.GameBlackboardService.OnPortExpeditionStarted, port => e.Say(Loc.T("events.expedition.departed"), port.Field)));
 		}
+
+		// How long before it happens a warning is given, in the game's seconds.
+		private const float WarnBefore = 30f;
 
 		private static string TraderName(TraderVisitState visit)
 			=> visit == null ? null : GameMB.TradeService.GetTrader(visit)?.displayName.Text;
@@ -236,10 +253,7 @@ namespace ATSAccessibility.Events {
 						// index back and counts the tick.
 						int tier = state.Value > before.Value ? state.Key + 1 : state.Key > before.Key ? state.Key : -1;
 						if (tier < 0 || tier >= relic.model.effectsTiers.Length) continue;
-						// An effect is often named after the event itself: only the other names add anything.
-						string effects = string.Join(", ", relic.model.effectsTiers[tier].effect
-							.Select(effect => effect.DisplayName)
-							.Where(name => !string.IsNullOrEmpty(name) && name != relic.DisplayName).Distinct());
+						string effects = EffectsOf(relic, tier);
 						string text = effects.Length > 0
 							? Loc.T("events.relic.threat", new { relic = relic.DisplayName, effects })
 							: Loc.T("events.relic.threat.bare", new { relic = relic.DisplayName });
@@ -250,6 +264,28 @@ namespace ATSAccessibility.Events {
 					foreach (int gone in known.Keys.Where(id => !live.Contains(id)).ToList()) known.Remove(gone);
 				});
 			});
+
+			// Once before each strike. A threat that comes back every minute or sooner is warned of
+			// the first time only.
+			GameEvents.Settlement("relic_warning", "glades", "events.setting.relic_warning", e => {
+				var warned = new Dictionary<int, float>(); // by relic, the strike warned of
+				e.Every(0.25, () => {
+					if (e.Starting) return;
+					foreach (var relic in GameMB.BuildingsService.Relics.Values) {
+						if (!relic.model.hasDynamicEffects || relic.state.investigationFinished || relic.IsLastDynamicEffectReached()) continue;
+						float strike = relic.state.nextDynamicEffectChange, left = strike - GameMB.GameTime;
+						if (left <= 0f || left > WarnBefore) continue;
+						bool before = warned.TryGetValue(relic.Id, out float last);
+						if (before && (last == strike || relic.GetNextDynamicEffectsInterval() <= 2 * WarnBefore)) continue;
+						warned[relic.Id] = strike;
+						string effects = EffectsOf(relic, relic.state.currentDynamicEffect + 1);
+						string time = MB.RichTextService.GetMinSecTimer(left);
+						e.Say(effects.Length > 0
+							? Loc.T("events.relic.warning", new { relic = relic.DisplayName, time, effects })
+							: Loc.T("events.relic.warning.bare", new { relic = relic.DisplayName, time }), relic.Field);
+					}
+				});
+			}, priority: -5);
 
 			// The start is said in the game's words when it has published news of the chase, which
 			// it does just before raising this event, in the same call. That news item then
@@ -282,6 +318,13 @@ namespace ATSAccessibility.Events {
 				});
 			});
 		}
+
+		// The effects of one step of a glade event's threat. An effect is often named after the event
+		// itself: only the other names add anything.
+		private static string EffectsOf(Relic relic, int tier)
+			=> string.Join(", ", relic.model.effectsTiers[tier].effect
+				.Select(effect => effect.DisplayName)
+				.Where(name => !string.IsNullOrEmpty(name) && name != relic.DisplayName).Distinct());
 
 		private static void Watch(EventScope e, List<Vector2Int> places, string textKey) {
 			int known = places.Count;

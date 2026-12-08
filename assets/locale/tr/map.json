@@ -55,10 +55,6 @@
     "other": "{count} Çürüme Kisti"
   },
   "map.tile.villagers": "{race} {count}",
-  "map.glade.unknown": "bilinmeyen kayran",
-  "map.glade.small": "küçük kayran",
-  "map.glade.dangerous": "tehlikeli kayran",
-  "map.glade.forbidden": "yasak kayran",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "verimli toprak işareti",
   "map.glade.marker.spring": "gayzer işareti",

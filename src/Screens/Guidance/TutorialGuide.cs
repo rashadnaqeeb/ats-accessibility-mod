@@ -18,8 +18,11 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// asks.
 	///
 	/// - Each text is spoken when it appears, after whatever is being said (the game started it).
-	/// - A text that points at something on screen ("select the crown icon below") is followed by
-	///   one sentence of the mod's saying where that is for a keyboard player.
+	/// - A text that explains the mouse, a place on screen or a key the mod replaces ("select the
+	///   crown icon below") is never spoken: the mod's own text takes its place, with what it
+	///   teaches and the mod's way to do it.
+	/// - A text that names a goal and not the way is the game's own, followed where the way is not
+	///   plain by a sentence of the mod's.
 	/// - A key repeats the current instruction.
 	///
 	/// Nothing of the game's is kept but the last text spoken, to know a new one.
@@ -177,43 +180,51 @@ namespace ATSAccessibility.Screens.Guidance {
 			}
 		}
 
-		/// <summary>The bubble's page and, where the page points at something, the mod's sentence
-		/// about where that is.</summary>
+		/// <summary>What the player hears for the bubble's page: the game's text, with the mod's
+		/// sentence after it where there is one, or the mod's text in its place.</summary>
 		public static string Instruction(TutorialTooltip tip) {
-			string text = Text(tip);
 			// The phase the shown text belongs to: the tutorial's own phase runs ahead of the bubble
 			// by the few seconds the next text waits before it shows.
-			string hint = tip.trigger != null ? Hint(tip.trigger.showOn) : null;
+			var phase = tip.trigger != null ? tip.trigger.showOn : TutorialPhase.None;
+			string own = Replacement(phase);
+			if (own != null) return own;
+			string text = Text(tip), hint = Hint(phase);
 			return hint == null ? text : Loc.T("guidance.tutorial.with_hint", new { text, hint });
 		}
 
-		// What the mod adds to a phase whose text asks for something done with the mouse or names a
-		// place on screen, or names a key that is the mod's only in one place ("Press Space to
-		// resume": Space on the map, details in a menu). The other phases explain and ask for
-		// nothing but the button.
-		private static string Hint(TutorialPhase phase) {
-			string next = InputManager.KeyOf("ui.next"), press = InputManager.KeyOf("ui.activate");
+		// The phases whose text of the game's explains the mouse, points at the screen or names the
+		// game's own keys. Each is one page.
+		private static string Replacement(TutorialPhase phase) {
+			string next = OperatingTexts.Next, press = OperatingTexts.Press;
 			switch (phase) {
-				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.hint.camera", new { keys = CursorKeys() });
-				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.hint.blueprint", new { next, press, stop = Loc.T("settlement.waiting.name") });
+				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.text.camera", new { keys = CursorKeys() });
+				case TutorialPhase.ReputationPick: return Loc.T("guidance.tutorial.text.blueprint", new { next, press, stop = OperatingTexts.Waiting });
 				case TutorialPhase.TimeControl:
-					return Loc.T("guidance.tutorial.hint.time", new {
+					return Loc.T("guidance.tutorial.text.time", new {
 						anywhere = InputManager.KeyOf(SettlementMap.Actions.PauseAnywhere), map = InputManager.KeyOf(SettlementMap.Actions.Pause),
 					});
+				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.text.engines", new { next, press, stop = Loc.T("buildings.section.rainpunk") });
+				case TutorialPhase.CyclePreFinish:
+					return Loc.T("guidance.tutorial.text.cycle", new { next, press, stop = Loc.T("worldmap.cycle.name"), line = Loc.T("worldmap.cycle.end") });
+				default: return null;
+			}
+		}
+
+		// What the mod adds to a phase whose text names a goal and not the way to it. The other
+		// phases explain and ask for nothing but the button.
+		private static string Hint(TutorialPhase phase) {
+			string next = OperatingTexts.Next, press = OperatingTexts.Press;
+			switch (phase) {
 				case TutorialPhase.Wood:
 					return Loc.T("guidance.tutorial.hint.build", new {
 						next, press, stop = Loc.T("settlement.build.name"), keys = CursorKeys(), place = InputManager.KeyOf(ModeKeys.Finish),
 					});
+				// The bubble has the keyboard: only the key that works anywhere.
 				case TutorialPhase.Reputation:
-					return Loc.T("guidance.tutorial.hint.reputation", new {
-						map = InputManager.KeyOf("settlement.readout.summary"), anywhere = InputManager.KeyOf("settlement.readout.summaryAnywhere"),
-					});
-				case TutorialPhase.InstallingEngines: return Loc.T("guidance.tutorial.hint.engines", new { next, press, stop = Loc.T("buildings.section.rainpunk") });
+					return Loc.T("guidance.tutorial.hint.reputation", new { anywhere = InputManager.KeyOf("settlement.readout.summaryAnywhere") });
 				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital", new {
 						next, press, stop = Loc.T("worldmap.windows.name"), line = Loc.T("meta.citadel.title"),
 					});
-				case TutorialPhase.CyclePreFinish:
-					return Loc.T("guidance.tutorial.hint.cycle", new { next, press, stop = Loc.T("worldmap.cycle.name"), line = Loc.T("worldmap.cycle.end") });
 				case TutorialPhase.EmbarkIntro:
 					return Loc.T("guidance.tutorial.hint.embark", new {
 						keys = InputManager.KeysOf(HexMap.Actions.NorthWest, HexMap.Actions.North, HexMap.Actions.NorthEast,

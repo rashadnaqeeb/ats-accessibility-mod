@@ -57,10 +57,6 @@
     "other": "{count} Cistos de Podripraga"
   },
   "map.tile.villagers": "{count} {race}",
-  "map.glade.unknown": "Clareira desconhecida",
-  "map.glade.small": "Clareira pequena",
-  "map.glade.dangerous": "Clareira perigosa",
-  "map.glade.forbidden": "Clareira proibida",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "marca de Solo Fértil",
   "map.glade.marker.spring": "marca de Gêiser",

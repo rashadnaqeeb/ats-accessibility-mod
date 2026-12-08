@@ -125,6 +125,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(label.text))) return label.text;
 				return lone ?? Loc.T("common.pick.option", new { number = index + 1 });
 			});
+			// While none is chosen, each says so: the event cannot start before one is.
+			node.WithValue(() => relic.state.decisionIndex < 0 ? Loc.T("buildingscivic.relic.not_selected") : null, live: false);
 			node.OnDetails = () => {
 				if (tag != null && tag.enabled) Details.OpenControl(tag);
 				else Details.Open(relic);

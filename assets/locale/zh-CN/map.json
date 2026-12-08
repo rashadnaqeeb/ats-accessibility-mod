@@ -55,10 +55,6 @@
     "other": "{count} 个疫腐病囊肿"
   },
   "map.tile.villagers": "{count} 名{race}",
-  "map.glade.unknown": "未知森林空地",
-  "map.glade.small": "小型森林空地",
-  "map.glade.dangerous": "危险森林空地",
-  "map.glade.forbidden": "受禁森林空地",
   "map.glade.with_contents": "{glade}：{contents}",
   "map.glade.marker.grass": "沃土标记",
   "map.glade.marker.spring": "间歇泉标记",

@@ -164,7 +164,6 @@
   "14493f5f5470ed48": "locked",
   "14736a2eb9f4159f": "Role",
   "14adc4dff5334252": "Go to mysteries and effects",
-  "14da4b0e5a7566e7": "glade-dangerous",
   "14df2febaed839aa": "Add worker",
   "14f34284b05437cd": "Slider",
   "1512cbb5a5f7cc83": "{points} of {next} points to the next level",
@@ -224,7 +223,6 @@
   },
   "1a41465aa3d10812": "Orders to pick, {count}",
   "1a68548f90da2bfc": "Semicolon",
-  "1a77cb8de21b0515": "glade-small",
   "1add8801662727be": "Scanner: search by name",
   "1b16b1df538ba12d": "n",
   "1b60a01808525d1a": "Next review buffer",
@@ -627,7 +625,6 @@
     "one": "{count} Fallen Fox Scouts",
     "other": "{count} Fallen Fox Scouts"
   },
-  "4663d2c05b004d6e": "glade-unknown",
   "4664827f8e890192": "Progress",
   "467b8feee6c8fc7d": {
     "one": "{count} Sea Marrow Node (Small)",
@@ -700,7 +697,6 @@
   "4cf2780ba56270f4": "Type amount",
   "4d215b5681d791fd": "Fulfilled in {building}",
   "4d2a6ffd899ea1fe": "Lowest priority for all of this kind",
-  "4dae70e8de8d302d": "Small glade",
   "4ddb3e96801a1ee2": "completed",
   "4defedfcb87e6be5": {
     "one": "{count} Copperfin Trout Pond (Small)",
@@ -946,7 +942,6 @@
   "6960870cff5d9565": "Orders ready to deliver",
   "696f52e5d1794d1b": "Blueprint",
   "6973dddd3ef9cb6a": "blocked",
-  "697732aa91c24020": "With the keyboard: press {anywhere}, or {map} on the map.",
   "6a06fa3455f6f60e": "Cornerstone pick",
   "6a5a93e77789ca29": "Changes, {time}",
   "6ab44baaad38b3e8": {
@@ -1052,7 +1047,6 @@
   "75ef3c04aebef1b2": "{good}, last 5 minutes",
   "75fea5ad015d5ac9": "{level} of {max}, {amount} per minute",
   "760b4b2d2bf0128e": "Produces {goods} in {time}",
-  "761d86b6ca06d614": "With the keyboard: press {map} on the map, or {anywhere} anywhere, to hear reputation and impatience.",
   "762069bc07a6e1b5": "out",
   "7681c896a0d5acfb": "new: {products}",
   "7682d94229a7ec78": "@WorldUI_CustomGames_Modifiers_WorldMap World Map",
@@ -1569,7 +1563,6 @@
   "b0fe0af9ef943e9d": "engine {number}, {level} of {max}",
   "b10fb966d72063f5": "Volume",
   "b11d177818027e03": "Caravan {number}",
-  "b171578485371997": "With the keyboard: move the map cursor with {keys}.",
   "b182cf45472b4cbb": {
     "one": "{count} Archaeological Discovery",
     "other": "{count} Archaeological Discoveries"
@@ -1589,7 +1582,6 @@
   "b33ae354c87430f2": "Scanner: next category",
   "b33cc30a99fdc6fd": "Revealed Locations",
   "b353c86ecca83ccd": "leaving",
-  "b3bcce7048186b84": "With the keyboard: press {next} until {stop}, then {press} on Blueprints.",
   "b3bf1f04fd746781": "Editing {label}, {value}. {escape} to finish",
   "b3fad67504c765e7": "With the keyboard: press {next} until {stop}, then {press} on {line}.",
   "b42c61a7696c4b3c": {
@@ -1741,6 +1733,7 @@
     "one": "{count} Lizard House",
     "other": "{count} Lizard Houses"
   },
+  "c4f2663a1ad39ee6": "Small Glade",
   "c5103b8a6be56d7f": "nw",
   "c535329ad58fcc87": "Show tutorials",
   "c553afaec3e5fb4f": "needs ore",
@@ -1785,7 +1778,6 @@
   "ca67f63266ca49de": "{name} cannot be deactivated",
   "ca6a7a4c781e3310": "Last 5 minutes",
   "ca8fb2cd359646bc": "No Blightrot",
-  "cabc9e8bd35b6b28": "glade-forbidden",
   "cb02b30213d4dd50": "Highest seal reforged: {name}",
   "cb427478dac0a5ba": "@Common_None_NoDash None",
   "cb58e4600bf0142c": "ne",
@@ -2134,7 +2126,6 @@
   },
   "f07d5fcf8b43aff4": "First corner",
   "f0d66a79c138e951": "Keys",
-  "f0eecf28297c38f1": "With the keyboard: the workshop's panel is open. Press {next} until {stop}, then {press} on the button that connects the pipes.",
   "f0feb580305eca94": "Location revealed: {relic}",
   "f0ffff85fdc7257e": "Reputation changed",
   "f109c9e6dea18565": {

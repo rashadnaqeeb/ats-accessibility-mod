@@ -33,11 +33,11 @@ A section is named by the header text the game shows on that part of the panel (
 
 ## Recipes
 
-- A list, one line per recipe: its name and on or off. Enter turns it on or off with the slot's own toggle button.
+- A list, one line per recipe: its name, on or off, and what it lacks to run ("not enough Dye"). Enter turns it on or off with the slot's own toggle button.
 - Right expands a recipe into lines of its own: what it produces and in what time, its priority, its limit, the switch between the building's own limit and the shared one, each ingredient, and "Show in recipes".
 - On Priority and Limit, Left and Right press the slot's minus and plus buttons. On a limit Shift is the game's Shift and click (ten) and Ctrl its Ctrl and click (five). A recipe's priority only steps by one.
 - Enter on Limit types a number into the game's own field.
-- An ingredient with alternatives is a button: Enter opens the game's ring of ingredients, which has its own screen (`PickerScreens.cs`).
+- An ingredient with alternatives says how many ("3 to choose from") and is a button: Enter opens the game's ring of ingredients, which has its own screen (`PickerScreens.cs`).
 - Every line of a recipe is identified by the recipe's state object, not by the slot. The game hands out the slots again when a priority changes; focus follows the recipe.
 
 ## Keys with Shift

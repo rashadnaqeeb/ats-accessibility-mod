@@ -55,10 +55,6 @@
     "other": "파멸거름 포낭 {count}개"
   },
   "map.tile.villagers": "{race} {count}명",
-  "map.glade.unknown": "미확인 빈터",
-  "map.glade.small": "작은 빈터",
-  "map.glade.dangerous": "위험한 빈터",
-  "map.glade.forbidden": "금지된 빈터",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "비옥토 표식",
   "map.glade.marker.spring": "간헐천 표식",

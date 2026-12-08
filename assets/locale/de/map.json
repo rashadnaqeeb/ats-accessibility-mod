@@ -57,10 +57,6 @@
     "other": "{count} Pestfäulezysten"
   },
   "map.tile.villagers": "{count} {race}",
-  "map.glade.unknown": "unbekannte Lichtung",
-  "map.glade.small": "kleine Lichtung",
-  "map.glade.dangerous": "gefährliche Lichtung",
-  "map.glade.forbidden": "verbotene Lichtung",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "Markierung Nährboden",
   "map.glade.marker.spring": "Markierung Geysir",

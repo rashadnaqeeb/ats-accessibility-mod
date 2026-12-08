@@ -55,10 +55,6 @@
     "other": "{count}個枯腐黴囊腫"
   },
   "map.tile.villagers": "{count}名{race}",
-  "map.glade.unknown": "未知空地",
-  "map.glade.small": "小型空地",
-  "map.glade.dangerous": "危險空地",
-  "map.glade.forbidden": "森林禁地",
   "map.glade.with_contents": "{glade}：{contents}",
   "map.glade.marker.grass": "沃土標記",
   "map.glade.marker.spring": "間歇泉標記",

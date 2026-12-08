@@ -59,10 +59,6 @@
     "many": "{count} наростов гнили"
   },
   "map.tile.villagers": "{race} {count}",
-  "map.glade.unknown": "неизвестная поляна",
-  "map.glade.small": "небольшая поляна",
-  "map.glade.dangerous": "опасная поляна",
-  "map.glade.forbidden": "запретная поляна",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "метка плодородной почвы",
   "map.glade.marker.spring": "метка гейзера",

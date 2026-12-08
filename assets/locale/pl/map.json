@@ -59,10 +59,6 @@
     "many": "{count} Cyst Zgnilizny"
   },
   "map.tile.villagers": "{race} {count}",
-  "map.glade.unknown": "nieznana polana",
-  "map.glade.small": "mała polana",
-  "map.glade.dangerous": "niebezpieczna polana",
-  "map.glade.forbidden": "zakazana polana",
   "map.glade.with_contents": "{glade}: {contents}",
   "map.glade.marker.grass": "znacznik żyznej gleby",
   "map.glade.marker.spring": "znacznik gejzeru",

@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using ATSAccessibility.Events.Core;
+using ATSAccessibility.Screens.Guidance;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Characters.Villagers;
@@ -16,7 +17,8 @@ namespace ATSAccessibility.Events {
 	/// camp with nothing in range, orders ready) and news (things that happened: a building
 	/// destroyed by an event, roads flooded, goods granted). Both are passed through in the game's
 	/// own words, each with the place the game would focus on a click. An item's longer
-	/// description is kept in the history and not spoken.
+	/// description is kept in the history and not spoken; one that explains the mouse is replaced
+	/// (<see cref="OperatingTexts"/>).
 	///
 	/// An alert or a news item that another event says is not said twice, and each topic has one
 	/// switch:
@@ -128,11 +130,11 @@ namespace ATSAccessibility.Events {
 				var still = standing.Where(alert => live != null && live.Contains(alert) && !alert.dismissed).ToList();
 				standing.Clear();
 				if (still.Count == 1) {
-					e.Say(still[0].text, PlaceOf(still[0]), still[0].description);
+					e.Say(still[0].text, PlaceOf(still[0]), OperatingTexts.Alert(still[0]));
 					return;
 				}
 				if (still.Count == 0) return;
-				foreach (var alert in still) e.Keep(alert.text, PlaceOf(alert), alert.description);
+				foreach (var alert in still) e.Keep(alert.text, PlaceOf(alert), OperatingTexts.Alert(alert));
 				e.SayUnkept(Loc.T("events.alerts.standing", new { list = string.Join(", ", still.Select(alert => alert.text)) }));
 			});
 		}
@@ -141,7 +143,7 @@ namespace ATSAccessibility.Events {
 			var monitor = MonitorOf(alert);
 			var owner = OwnerOf(monitor);
 			if (owner != null) {
-				if (!TakeSaid(owner)) e.SayAs(owner, alert.text, PlaceOf(alert), alert.description);
+				if (!TakeSaid(owner)) e.SayAs(owner, alert.text, PlaceOf(alert), OperatingTexts.Alert(alert));
 				return;
 			}
 			if (monitor is SealPlaguesMonitor) {
@@ -152,7 +154,7 @@ namespace ATSAccessibility.Events {
 				e.SayAs(SettlementEvents.Plague, text, PlaceOf(alert));
 				return;
 			}
-			e.Say(alert.text, PlaceOf(alert), alert.description);
+			e.Say(alert.text, PlaceOf(alert), OperatingTexts.Alert(alert));
 		}
 
 		// The event that says what this monitor's alert says, if there is one.

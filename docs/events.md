@@ -15,10 +15,10 @@ What the game does by itself is announced by one dispatcher, with a switch per e
 
 Every spoken event is kept, the last 200, each with the place it happened at when it has one. The history starts over with each settlement.
 
-- Alt+Up: the previous event. After new events the first press reads the newest.
-- Alt+Down: the next event.
+- Alt+Up: the previous event. Alt+Down: the next event.
+- Stepping always starts at the newest line: the first Alt+Up or Alt+Down after any other key of the player's reads it. While they keep stepping, the history keeps their place, whatever arrives. A modifier pressed alone is not another key.
 - Alt+Left and Alt+Right: the previous and next review buffer. The event history is the only one so far; switching to it says "Events" and its newest line.
-- Alt+Home, on the settlement map: move the map cursor to the place of the event the history is on. Before the player has stepped back to the newest events, it goes to the newest event that has a place. The scanner's Backspace brings the cursor back. An event with no place says "No location".
+- Alt+Home, on the settlement map: straight after stepping, move the map cursor to the place of the line stepped to; otherwise to the newest event that has a place. The scanner's Backspace brings the cursor back. An event with no place says "No location".
 
 The Alt+arrow keys work everywhere, under popups too. A news item or an alert with a longer description has it after the line in the history; it is not spoken when the event happens.
 
@@ -29,8 +29,8 @@ Settlement, by settings group:
 - Time: year changed; season changed (storm included).
 - Villagers: newcomers waiting; villager lost (died, left, exiled, with the game's reason); villagers arrived (off).
 - Orders: order available; completed; failed.
-- Trade: trader arrived (extra traders too); trader departed; port expedition departed.
-- Glades: glade revealed, one line for the glades a tree or an effect opens together: the danger, then what came into view in the game's names, grouped with counts, "3 Clay Deposits" (glade events worst first, buildings (not a ruin's roads, farm fields and decorations, which only the details page lists), then deposits, ore, springs, ponds, fertile soil, and what the glade granted in the game's own news of it). A second setting under it gives the short line: the danger and the glade events only; glade event resolved; glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
+- Trade: trader arrived (extra traders too); trader about to leave (30 seconds of game time before, once per visit); trader departed; port expedition departed.
+- Glades: glade revealed, one line for the glades a tree or an effect opens together: the danger, then what came into view in the game's names, grouped with counts, "3 Clay Deposits" (glade events worst first, buildings (not a ruin's roads, farm fields and decorations, which only the details page lists), then deposits, ore, springs, ponds, fertile soil, and what the glade granted in the game's own news of it). A second setting under it gives the short line: the danger and the glade events only; glade event resolved; glade event about to grow worse (30 seconds of game time before each strike, once; a threat that returns every minute or sooner only the first time); glade event grows worse (its timer ran out and the next effects apply); reward chase started and ended; places that effects reveal (fertile soil, springs, relics).
 - Buildings: construction complete (not roads); hearth ignited or gone out; hearth level; hearth corrupted; a pick waiting at the Forsaken Altar during the storm; sacrifice stopped for lack of the good; production building idle.
 - Threats: hostility level; impatience (each whole point); Sealed Forest plague; blight cyst spawned (off).
 - Progress: reputation; blueprint available; cornerstone available.
