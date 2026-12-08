@@ -62,7 +62,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		public override string TilePrefix(TileInfo tile) {
 			var ghost = Ghost;
-			if (ghost != null) return Footprint.Short(Footprint.CheckAt(ghost, tile.Position), tile.Position);
+			if (ghost != null) return Footprint.Reason(Footprint.CheckAt(ghost, tile.Position));
 			var group = Group;
 			if (group == null) return null;
 			return CanTake(group, tile.Position) ? null : Loc.T("maptools.place.no.blocked");

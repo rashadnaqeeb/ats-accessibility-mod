@@ -24,10 +24,6 @@ namespace ATSAccessibility.Map.Tools {
 	internal struct Verdict {
 		public bool Fits;
 		public Refusal Why;
-		/// <summary>The first thing in the way, when the reason is <see cref="Refusal.Occupied"/>.</summary>
-		public IMapObject Blocker;
-		/// <summary>The first tile the game refuses.</summary>
-		public Vector2Int Tile;
 	}
 
 	/// <summary>
@@ -44,25 +40,23 @@ namespace ATSAccessibility.Map.Tools {
 		public static Verdict Check(Building ghost) {
 			var origin = ghost.Field;
 			if (!GameMB.ConstructionService.InBounds(ghost, origin))
-				return new Verdict { Why = Refusal.OffMap, Tile = origin };
+				return new Verdict { Why = Refusal.OffMap };
 			if (ghost.CanBePlaced()) return new Verdict { Fits = true };
 
 			var map = GameMB.MapService;
 			var size = ghost.Size;
 			IMapObject shape = ghost;
-			var found = new Verdict { Why = Refusal.Other, Tile = origin };
+			var found = new Verdict { Why = Refusal.Other };
 			int rank = int.MaxValue;
 			for (int i = 0; i < size.x; i++) {
 				for (int j = 0; j < size.y; j++) {
 					if (!shape.BlocksField(i, j, ghost.Rotation, ghost.IsMirrored)) continue;
 					var field = map.GetField(origin.x + i, origin.y + j);
 					Refusal why;
-					IMapObject blocker = null;
 					if (GameMB.GladesService.IsGlade(field.Pos)) {
 						why = Refusal.Fog;
 					} else if (!map.IsFieldEmpty(field.Pos)) {
 						why = Refusal.Occupied;
-						blocker = map.GetObjectOn(field.Pos);
 					} else if (!ghost.CanBePlacedOn(field)) {
 						why = SelfRefusal(ghost, field);
 					} else continue;
@@ -70,7 +64,7 @@ namespace ATSAccessibility.Map.Tools {
 					int r = why == Refusal.Occupied ? 0 : why == Refusal.Fog ? 1 : 2;
 					if (r >= rank) continue;
 					rank = r;
-					found = new Verdict { Why = why, Blocker = blocker, Tile = field.Pos };
+					found = new Verdict { Why = why };
 				}
 			}
 			return found;
@@ -82,7 +76,7 @@ namespace ATSAccessibility.Map.Tools {
 		public static Verdict CheckAt(Building ghost, Vector2Int tile) {
 			if (ghost.Field == tile) return Check(ghost);
 			if (!GameMB.ConstructionService.InBounds(ghost, tile))
-				return new Verdict { Why = Refusal.OffMap, Tile = tile };
+				return new Verdict { Why = Refusal.OffMap };
 			var back = ghost.BuildingState.position;
 			ghost.SetPosition(tile.ToWorld());
 			try {
@@ -104,39 +98,19 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		/// <summary>The verdict as the word spoken before a tile's readout while the cursor moves:
-		/// null when the building fits, since only what is in the way is worth a word.
-		/// What stands on the cursor's own tile is left to the readout that follows.</summary>
-		public static string Short(Verdict verdict, Vector2Int cursor) {
+		/// null when the building fits. What is in the way is not named.</summary>
+		public static string Reason(Verdict verdict) {
 			if (verdict.Fits) return null;
 			switch (verdict.Why) {
 				case Refusal.OffMap: return Loc.T("maptools.place.no.offmap");
 				case Refusal.Occupied:
-					if (verdict.Tile == cursor || verdict.Blocker == null) return Loc.T("maptools.place.no.blocked");
-					return Loc.T("maptools.place.no.blockedBy", new { name = NameAt(verdict.Tile) });
-				case Refusal.Fog:
-					return Loc.T(verdict.Tile == cursor ? "maptools.place.no.blocked" : "maptools.place.no.fog");
+				case Refusal.Fog: return Loc.T("maptools.place.no.blocked");
 				case Refusal.Ground: return Loc.T("maptools.place.no.ground");
 				case Refusal.NeedsOre: return Loc.T("maptools.place.no.ore");
 				case Refusal.NeedsSpring: return Loc.T("maptools.place.no.spring");
 				case Refusal.NearHearth: return Loc.T("maptools.place.no.hearth");
 				default: return Loc.T("maptools.place.no.other");
 			}
-		}
-
-		/// <summary>The verdict in full, for the answer to Space on a spot the game refuses.</summary>
-		public static string Long(Verdict verdict) {
-			switch (verdict.Why) {
-				case Refusal.Occupied:
-					return verdict.Blocker == null ? Loc.T("maptools.place.no.blocked")
-						: Loc.T("maptools.place.no.blockedBy", new { name = NameAt(verdict.Tile) });
-				case Refusal.Fog: return Loc.T("maptools.place.no.fog");
-				default: return Short(verdict, verdict.Tile);
-			}
-		}
-
-		private static string NameAt(Vector2Int tile) {
-			string name = TileReadout.ObjectText(TileInfo.At(tile));
-			return string.IsNullOrEmpty(name) ? Loc.T("maptools.place.something") : name;
 		}
 
 		/// <summary>How far the building reaches from the cursor's tile, which is its south-west

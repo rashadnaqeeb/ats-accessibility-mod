@@ -62,7 +62,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		public override string TilePrefix(TileInfo tile) {
 			var ghost = Ghost;
-			return ghost == null ? null : Footprint.Short(Footprint.CheckAt(ghost, tile.Position), tile.Position);
+			return ghost == null ? null : Footprint.Reason(Footprint.CheckAt(ghost, tile.Position));
 		}
 
 		// Nothing is removed while a building is in the air. (While placing, Shift+Space still

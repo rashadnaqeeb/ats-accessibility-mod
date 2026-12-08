@@ -368,7 +368,6 @@
   "2353f1fbc2b60212": "Quick info on the hex",
   "236bd94d293d0894": "{count} built",
   "237e964be7b87dcf": "Save limits",
-  "2381c6d6ae0250f0": "blocked by unexplored glade",
   "23942a9495c7c8ef": "{name}, {count}",
   "239abf4110f0c338": "global limit {limit}",
   "23aff3e3d6cf9c54": {
@@ -505,7 +504,6 @@
   "3260ee8e57277a17": "Next pick: {options}",
   "3297714bd370b694": "At entrance, faces {side}",
   "32d96e0d4b4e71b4": "Leaves in {time}",
-  "32e030ee657d1517": "blocked by {name}",
   "3319525d8044c7cd": "After {time}: {effect}",
   "339904e5a9ae55a8": "Seal Candidates",
   "33a221f0a22591d2": "@GameUI_TraderPanel_TraderGoods Trader Goods",
@@ -623,7 +621,6 @@
   "3f8fee624f43b2a9": "mixed",
   "3f9457d0379fbf98": "Consumption forbidden",
   "3fa1cc5d89a0f6b2": "Anywhere in a settlement",
-  "3fc9b689459d738f": "something",
   "40e1aea0fb8ba86c": "Apostrophe",
   "40f02b41418d7e1c": {
     "one": "{count} Granary",

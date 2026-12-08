@@ -138,7 +138,7 @@ namespace ATSAccessibility.Map.Tools {
 		/// <summary>The verdict for the ghost on the cursor's tile, as the short word.</summary>
 		protected static string VerdictHere(Building ghost) {
 			var cursor = SettlementMap.Cursor.Position;
-			return Footprint.Short(Footprint.CheckAt(ghost, cursor), cursor);
+			return Footprint.Reason(Footprint.CheckAt(ghost, cursor));
 		}
 
 		/// <summary>Space on the ghost: true when the game will accept it on the cursor's tile.
@@ -148,10 +148,10 @@ namespace ATSAccessibility.Map.Tools {
 			GamePointer.Sync();
 			if (!ghost.IsRemoved.Value) ghost.SetPointerPosition();
 			var verdict = ghost.Field == cursor ? Footprint.Check(ghost)
-				: new Verdict { Why = Refusal.OffMap, Tile = cursor }; // the game left it where it last fitted the map
+				: new Verdict { Why = Refusal.OffMap }; // the game left it where it last fitted the map
 			if (verdict.Fits) return true;
 			Eremite.MB.SoundsManager.PlayFailedSound();
-			MapToolsRegistration.Say(Loc.T("maptools.place.refused", new { reason = Footprint.Long(verdict) }));
+			MapToolsRegistration.Say(Loc.T("maptools.place.refused", new { reason = Footprint.Reason(verdict) }));
 			return false;
 		}
 
