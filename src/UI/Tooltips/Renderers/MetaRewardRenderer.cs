@@ -36,8 +36,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			switch (reward) {
 				case CurrencyMetaRewardModel paid when paid.currency != null:
 					return GameData.Amount(paid.currency.amount, name);
-				case ExpMetaRewardModel exp:
-					return Loc.T("tooltips.fact", new { label = name, value = exp.amount });
+				// "50 Exp. Points": its name, Honor Badge, does not say what it is.
+				case ExpMetaRewardModel _ when !GameData.IsMissing(reward.Description):
+					return TextUtil.StripRichText(reward.Description);
 				default:
 					return name;
 			}

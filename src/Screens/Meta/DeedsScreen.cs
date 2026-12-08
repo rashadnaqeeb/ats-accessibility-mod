@@ -12,7 +12,7 @@ namespace ATSAccessibility.Screens.Meta {
 	/// currencies, the deeds (where focus starts), the categories, the order
 	/// of the list.
 	///
-	/// A deed reads its name, its progress and what it asks. Enter claims a finished one, in the
+	/// A deed reads its name, its progress, what it asks and its rewards. Enter claims a finished one, in the
 	/// citadel. Right of it: whether it is tracked, then its rewards.
 	///
 	/// A claimed deed goes to the end of the list. Focus stays in its place, so the next deed
@@ -48,6 +48,10 @@ namespace ATSAccessibility.Screens.Meta {
 			b.AddItem(ControlNodes.Id(slot), node
 				.WithValue(() => slot.counter.gameObject.activeSelf ? slot.counter.text : slot.lockedText.text)
 				.WithValue(() => slot.descText.gameObject.activeSelf ? slot.descText.text : null)
+				.WithValue(() => {
+					string rewards = Spoken.Join(slot.rewardsSlots.Where(GraphBuilderControls.Shown).Select(reward => MetaParts.Reward(reward.slot.model)));
+					return string.IsNullOrEmpty(rewards) ? null : Loc.T("choices.orders.rewards", new { rewards });
+				}, live: false)
 				.WithValue(() => slot.achivMarker.activeSelf ? Loc.T("meta.deeds.achievement") : null)
 				// Not WithThing, which says the objective: the game hides a locked deed's.
 				.WithDetails(Details.Of(() => slot.model)));
