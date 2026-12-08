@@ -32,6 +32,8 @@
 	"mod.help.menu": "@GameUI_WikiPopup_Help Help",
 	"_mod.help.line": "One line of the key help: what the key does, then the key.",
 	"mod.help.line": "{action}: {keys}",
+	"_mod.help.range": "A run of keys in the key list: {first} is the first key with its modifiers, {last} the last digit.",
+	"mod.help.range": "{first} to {last}",
 	"mod.help.search": "Search",
 	"mod.help.letters": "letters",
 	"mod.help.game": "The game's own keys",

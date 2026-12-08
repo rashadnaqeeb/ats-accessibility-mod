@@ -196,6 +196,17 @@ namespace ATSAccessibility.Input {
 			}
 		}
 
+		/// <summary>Whether a live binding claims Shift with this letter: the character it types is
+		/// then not a search letter.</summary>
+		public static bool ShiftLetterBound(char letter) {
+			char upper = char.ToUpperInvariant(letter);
+			if (upper < 'A' || upper > 'Z') return false;
+			var key = UnityEngine.InputSystem.Key.A + (upper - 'A');
+			foreach (var binding in _live)
+				if (binding is KeyboardBinding kb && kb.Key == key && kb.Shift && !kb.Ctrl && !kb.Alt) return true;
+			return false;
+		}
+
 		/// <summary>Whether a binding is a key that types a character (a letter, a digit, Space, or a
 		/// punctuation key of the main block, including the layout-specific OEM keys), bare or with
 		/// Shift alone. Such a binding in a category below UI stands aside while the type-ahead is
@@ -203,6 +214,10 @@ namespace ATSAccessibility.Input {
 		public static bool TypesCharacter(InputBinding binding) {
 			if (!(binding is KeyboardBinding kb) || kb.Ctrl || kb.Alt) return false;
 			var k = kb.Key;
+			// Shift with a letter is a jump key of the mod's own where one is bound (the map's
+			// Shift+O for orders, live over the settlement's HUD too); the type-ahead takes only
+			// the Shift letters that have none (see ShiftLetterBound).
+			if (kb.Shift && k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z) return false;
 			return k == UnityEngine.InputSystem.Key.Space
 				|| (k >= UnityEngine.InputSystem.Key.Backquote && k <= UnityEngine.InputSystem.Key.Equals)
 				|| (k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z)

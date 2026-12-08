@@ -662,6 +662,8 @@ namespace ATSAccessibility.UI {
 			if (string.IsNullOrEmpty(typed)) return;
 
 			foreach (var ch in typed) {
+				// Shift with a letter that is one of the mod's jump keys fired that key instead.
+				if (shift && InputManager.ShiftLetterBound(ch)) continue;
 				if (char.IsLetter(ch)) TypeChar(ch);
 				else if (ch == ' ' && _search.HasBuffer) TypeChar(ch);
 			}
