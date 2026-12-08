@@ -12,7 +12,7 @@ namespace ATSAccessibility.Map.Tools {
 	///
 	/// - B: the blight cysts of the building under the cursor, or else the nearest building
 	///   that has any and the way to it, with the settlement's total and the predicted corruption.
-	/// - Alt+P: the rain engines of the workshop under the cursor, or else the nearest workshop whose
+	/// - P: the rain engines of the workshop under the cursor, or else the nearest workshop whose
 	///   engines run and the way to it.
 	/// - Ctrl+P: stop the engines of the workshop under the cursor. A map shortcut with no panel
 	///   open: what the panel's Stop button does (<c>BuildingRainpunkPanel.OnStopClicked</c>).
@@ -21,7 +21,7 @@ namespace ATSAccessibility.Map.Tools {
 		public static void RegisterInput() {
 			var keys = SettlementMap.Keys;
 			keys.Register("settlement.tools.blight", "maptools.bind.blight", () => Say(Blight)).AddBinding(Key.B);
-			keys.Register("settlement.tools.engines", "maptools.bind.engines", () => Say(Engines)).AddBinding(Key.P, alt: true);
+			keys.Register("settlement.tools.engines", "maptools.bind.engines", () => Say(Engines)).AddBinding(Key.P);
 			keys.Register("settlement.tools.enginesStop", "maptools.bind.enginesStop", () => Say(Stop)).AddBinding(Key.P, ctrl: true);
 		}
 

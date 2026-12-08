@@ -171,7 +171,7 @@ Roads and farm fields are laid between two points. Space marks the start, Space 
 - E: where its entrance is.
 - D: what it reaches. Gathering camps name the resources in range, production buildings their suppliers and the nearest warehouse, houses their hearth. On a tree, node, pond or fertile soil, D says which of your buildings reach it.
 - B: Blightrot Cysts here, or the way to the nearest ones, with the total and the predicted corruption.
-- Alt+P: Rain Engines here, or the way to the nearest running ones.
+- P: Rain Engines here, or the way to the nearest running ones.
 - Ctrl+P: stop the engines here.
 
 ### Workers
