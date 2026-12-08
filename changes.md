@@ -17,7 +17,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - The scanner has new categories for villagers, construction sites and buildings that need attention, and you can make your own.
 - Enter on a villager opens their panel.
 - Bookmarks are saved with your settlement.
-- New languages: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. The intro is read in your language.
+- New languages: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. If you don't play in English, the intro's subtitles are read in your language.
 - Fixed: the mod could get stuck after leveling up at the end of a settlement.
 
 ## v1.8.0

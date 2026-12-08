@@ -23,7 +23,7 @@ Two more to remember:
 
 In the main menu, press Enter on Play.
 
-A short intro plays, and the mod reads its text. The world is plagued by the Blightstorm. You are a viceroy, sent out by the Scorched Queen to build settlements. To skip the intro, hold Escape for two seconds.
+A short intro plays. The world is plagued by the Blightstorm. You are a viceroy, sent out by the Scorched Queen to build settlements. To skip the intro, hold Escape for two seconds.
 
 Then the tutorial begins. The game shows its instructions one after another, and the mod reads each one. When the mod says "Continue", press Enter to go on. Before that, the game is still writing the text and will not react. If Enter does nothing, press Down, then Enter.
 

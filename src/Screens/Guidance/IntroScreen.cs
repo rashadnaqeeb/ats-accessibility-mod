@@ -13,7 +13,7 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// The intro cutscene, played once for a new profile before the first tutorial. It is a
 	/// timeline about half a minute long with three sentences of text and no controls. The screen
 	/// says that the intro is playing and how to skip it, and speaks each sentence when the
-	/// timeline shows it.
+	/// timeline shows it, except in English: the game's narrator speaks English.
 	///
 	/// Skipping is the game's own: hold its Cancel key (Escape unless changed) for two seconds (its SkipCutscenePanel). The
 	/// keyboard is left to the game for the whole scene, so that hold arrives.
@@ -58,7 +58,7 @@ namespace ATSAccessibility.Screens.Guidance {
 		}
 
 		public override void OnUpdate() {
-			if (_lines == null) return;
+			if (_lines == null || Localization.LocalizationManager.Language == "en") return;
 			for (int i = 0; i < _lines.Length; i++) {
 				if (_said[i] || !Visible(_lines[i])) continue;
 				_said[i] = true;
