@@ -285,7 +285,7 @@ The game cycles through three seasons each year:
 * Clearance: 4 minutes, neutral
 * Storm: 2 minutes, negative effects
 
-If you would like to see what these effects are, you can press Shift+M, which goes to the Forest Mysteries in Status. They are not shown in this first tutorial.
+If you would like to see what these effects are, you can press Shift+S for Status and go down to Forest Mysteries. They are not shown in this first tutorial.
 
 During the Storm, all villagers lose Resolve due to the Looming Darkness effect. Press V to hear species Resolve values—press it multiple times to cycle through species.
 

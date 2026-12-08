@@ -140,7 +140,6 @@ Be careful with Woodcutters in Status: Enter removes every woodcutter, Backspace
 Shortcuts, from the map and from anywhere in the HUD:
 
 - Shift+S: Status.
-- Shift+M: forest mysteries and effects.
 - Shift+V: Species.
 - Shift+G: Goods.
 - Shift+O: the orders window.
@@ -348,8 +347,9 @@ The world map is made of hexes. The arrow keys do not move on it.
 - S: seals.
 - R: Citadel resources.
 - L: your level.
-- Ctrl+E: the cycle's summary, where you can end the cycle.
-- F1: the tutorials.
+- Shift+E: the cycle's summary, where you can end the cycle.
+- Shift+T: the tutorials.
+- Shift+C: the Smoldering City.
 
 Hold Alt with T, S, R or L to hear the same inside a menu.
 

@@ -8,7 +8,6 @@
   "settlement.bind.readout.timeAnywhere": "시간 요약, 어디서나",
   "settlement.bind.readout.ordersAnywhere": "추적 중인 지령, 어디서나",
   "settlement.bind.go.status": "상태로 이동",
-  "settlement.bind.go.modifiers": "수수께끼와 효과로 이동",
   "settlement.bind.go.species": "종족으로 이동",
   "settlement.bind.go.goods": "물품으로 이동",
   "settlement.bind.go.orders": "지령 열기",

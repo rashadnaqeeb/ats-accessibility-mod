@@ -40,14 +40,6 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static readonly ControlId EffectsId = ControlId.Structural("settlement:status:effects");
 		private static readonly ControlId PerksId = ControlId.Structural("settlement:status:perks");
 
-		/// <summary>The first of the stop's collapsed lists the game has now, for the key that goes
-		/// there. Null when it has none (early in the tutorials).</summary>
-		public static ControlId FirstList() {
-			if (AnyMystery()) return MysteriesId;
-			if (!MB.TutorialService.IsAnyTutorial(GameMB.Biome)) return LandId;
-			return AnyPerk() ? PerksId : null;
-		}
-
 		public static void Build(GraphBuilder b) {
 			b.PushContext(Loc.T("settlement.status.name"));
 			Reputation(b);

@@ -11,19 +11,13 @@ using UnityEngine.InputSystem;
 namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// Straight from the map into a part of the HUD, the old mod's Shift and letter keys:
-	/// Shift+S the status stop, Shift+M its lists of what is in force (forest mysteries, the land,
-	/// effects, cornerstones and perks), Shift+V the species (resolve, free workers),
+	/// Shift+S the status stop, Shift+V the species (resolve, free workers),
 	/// Shift+G the goods in storage.
 	/// Shift+O, Shift+T and Shift+C press the HUD's own Orders, Trends and Consumption buttons.
 	/// </summary>
 	internal static class HudShortcuts {
 		public static void RegisterInput() {
 			Register("status", "settlement.bind.go.status", Key.S, () => Navigation.FocusStop(StatusStop.Key));
-			Register("modifiers", "settlement.bind.go.modifiers", Key.M, () => {
-				var first = StatusStop.FirstList();
-				if (first == null) ControlNodes.Refuse();
-				else Navigation.FocusNode(first);
-			});
 			Register("species", "settlement.bind.go.species", Key.V, Species);
 			Register("goods", "settlement.bind.go.goods", Key.G, () => {
 				var hud = HudViews.Get<GoodsHUD>();

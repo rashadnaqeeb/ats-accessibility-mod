@@ -12,8 +12,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 	/// <summary>
 	/// The world map's one-key tools, live while the hex cursor has the keyboard:
 	/// D whether the cursor's hex can be embarked on and the way to the town a caravan leaves
-	/// from, T the cycle, S the seals, R the citadel resources, L the citadel level, Ctrl+E the
-	/// game's own end-of-cycle button, F1 the tutorials list in the HUD.
+	/// from, T the cycle, S the seals, R the citadel resources, L the citadel level, Shift+E the
+	/// game's own end-of-cycle button, Shift+T the tutorials list in the HUD, Shift+C the citadel.
 	///
 	/// T, S, R and L also work with Alt everywhere on the world map, under the embark screen and
 	/// every window, where the plain letters belong to the type-ahead.
@@ -29,8 +29,13 @@ namespace ATSAccessibility.Screens.WorldMap {
 			Readout("currencies", "worldmap.bind.readout.currencies", "worldmap.bind.readout.currenciesAnywhere", Key.R, WorldReadouts.Currencies);
 			Readout("level", "worldmap.bind.readout.level", "worldmap.bind.readout.levelAnywhere", Key.L, () => One(WorldReadouts.Level()));
 
-			HexMap.Keys.Register("worldmap.cycle.end", "worldmap.bind.cycle.end", EndCycle).AddBinding(Key.E, ctrl: true);
-			HexMap.Keys.Register("worldmap.tutorials.open", "worldmap.bind.tutorials.open", OpenTutorials).AddBinding(Key.F1);
+			HexMap.Keys.Register("worldmap.cycle.end", "worldmap.bind.cycle.end", EndCycle).AddBinding(Key.E, shift: true);
+			HexMap.Keys.Register("worldmap.tutorials.open", "worldmap.bind.tutorials.open", OpenTutorials).AddBinding(Key.T, shift: true);
+			HexMap.Keys.Register("worldmap.citadel.open", "worldmap.bind.citadel.open", () => {
+				foreach (var view in WorldViews.All<EnterCitadelButton>())
+					if (GraphBuilderControls.Shown(view) && Press.Left(view.button)) return;
+				ControlNodes.Refuse();
+			}).AddBinding(Key.C, shift: true);
 		}
 
 		// One readout on two keys: the plain letter on the map, and Alt with it everywhere on the
@@ -56,14 +61,14 @@ namespace ATSAccessibility.Screens.WorldMap {
 			yield return line;
 		}
 
-		// Ctrl+E: the calendar's own finish button, which opens the cycle summary (or, in the
+		// Shift+E: the calendar's own finish button, which opens the cycle summary (or, in the
 		// Queen's Hand trial, the game's question about giving the trial up).
 		private static void EndCycle() {
 			var calendar = WorldViews.Calendar;
 			if (calendar == null || !Press.Left(calendar.finishButton)) ControlNodes.Refuse();
 		}
 
-		// F1: into the HUD's tutorials stop. The game keeps the list folded away behind a button;
+		// Shift+T: into the HUD's tutorials stop. The game keeps the list folded away behind a button;
 		// when it is folded, that button is pressed first.
 		private static void OpenTutorials() {
 			var hud = WorldViews.Get<WorldTutorialsHUD>();
