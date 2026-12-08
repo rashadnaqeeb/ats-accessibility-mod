@@ -16,6 +16,18 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		public override string Key => "settlement.map";
 		protected override string ArrivalName => Loc.T("map.settlement.name");
+
+		// The town's name. A daily or training expedition has none: the game makes one up for its
+		// history when the game is over.
+		public override string ScreenName {
+			get {
+				if (!SettlementMap.Loaded || GameMB.ConditionsService.IsNotRegularGame()) return base.ScreenName;
+				var town = GameMB.StateService.Conditions.worldMapField;
+				string name = MB.WorldStateService.Fields.ContainsKey(town) ? MB.WorldStateService.GetDisplayNameFor(town) : null;
+				return UI.Tooltips.GameData.IsMissing(name) ? base.ScreenName : name;
+			}
+		}
+
 		protected override CameraFollow Camera => SettlementMap.Camera;
 
 		public override bool IsActive() => SettlementMap.Loaded;
