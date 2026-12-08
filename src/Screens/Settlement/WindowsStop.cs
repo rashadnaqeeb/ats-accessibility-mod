@@ -4,7 +4,10 @@ using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
+using Eremite.Buildings;
+using Eremite.Buildings.View;
 using Eremite.Model;
+using Eremite.Model.State;
 using Eremite.View;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Monitors;
@@ -21,9 +24,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// has greyed out says "disabled", and Space reads its tooltip, which says why.
 	///
 	/// After them, when the next blueprints, cornerstones, newcomers, trader and altar charge come. Each
-	/// moves to the "waiting" stop once it is there. The HUD has no button for the trader: the trader's
-	/// window opens from the trading post, from the marker of a trader in the village (also in
-	/// "waiting") and from the top menu of every window opened here.
+	/// moves to the "waiting" stop once it is there. A trader or an altar pick whose marker the player
+	/// has dismissed there comes back here, where Enter opens it as the marker did.
 	///
 	/// Under the buttons is the HUD's "Read more" list, when the game shows one: encyclopedia
 	/// topics it suggests. Enter opens the topic, Backspace dismisses it.
@@ -94,11 +96,35 @@ namespace ATSAccessibility.Screens.Settlement {
 						})
 					.WithThing(() => visit));
 
+			if (visit != null && trade.HasAnyTradePost() && trade.IsMainTraderInTheVillage()) Dismissed(b, visit);
+			foreach (var extra in GameMB.StateService.Trade.extraVisits) Dismissed(b, extra);
+
+			var altar = HudViews.Get<AltarIndicator>();
+			if (altar != null && !altar.IsShown() && GameMB.AltarService.HasActivePick())
+				b.AddItem(ControlId.Structural("settlement:dismissed:altar"), GraphNodes.Button(() => Loc.T("settlement.waiting.altar", new {
+					altar = GameData.Text("Building_Altar_Name"), time = StatusStop.Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()) }),
+					altar.OnLeftClicked));
+
 			if (GameMB.EffectsService.IsAltarActive() && !GameMB.AltarService.HasActivePick()) {
 				int charge = StatusStop.NextAltarCharge();
 				if (charge > 0)
 					b.Line("settlement:coming:altar", () => Loc.T("settlement.coming.altar", new { altar = GameData.Text("Building_Altar_Name"), reputation = charge }));
 			}
+		}
+
+		// A trader in the village whose marker was dismissed. Enter picks the building the trader is
+		// at, as the marker's click does (TraderIndicator.OnLeftClicked).
+		private static void Dismissed(GraphBuilder b, TraderVisitState visit) {
+			if (!visit.indicatorDismissed) return;
+			b.AddItem(ControlId.Structural("settlement:dismissed:trader:" + visit.trader + visit.sourceId),
+				GraphNodes.Button(() => Loc.T("settlement.waiting.trader", new { name = Details.NameOf(visit) }), () => {
+					Building at = null;
+					if (visit.isExtra) at = GameMB.BuildingsService.GetBuilding(visit.sourceId);
+					else
+						foreach (var post in GameMB.BuildingsService.TradingPosts.Values)
+							if (at == null && post.IsFinished()) at = post;
+					if (at != null) GameMB.GameInputService.Pick(at);
+				}).WithThing(() => visit));
 		}
 
 		// The list's own title ("Read More:").
