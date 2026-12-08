@@ -107,12 +107,13 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		// ---- construction ----
 
-		/// <summary>A building that is not finished: progress, the materials delivered out of
-		/// those needed, and the construction priority.</summary>
+		/// <summary>A building that is not finished: progress, the materials still missing
+		/// (delivered out of needed), and the construction priority.</summary>
 		public static void Construction(GraphBuilder b, BuildingConstructionPanel site) {
 			if (!GraphBuilderControls.Shown(site)) return;
 			b.Line(site.progressText, "progress", () => BuildingNodes.Fact(Loc.T("buildings.construction.progress"), site.progressText.text));
-			foreach (var slot in site.ingredientsSlots) Material(b, slot);
+			foreach (var slot in site.ingredientsSlots)
+				if (slot.good.amount < slot.range) Material(b, slot);
 			Priority(b, site.priorityPanel);
 		}
 

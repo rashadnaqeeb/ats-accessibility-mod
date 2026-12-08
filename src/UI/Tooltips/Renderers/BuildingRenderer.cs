@@ -107,8 +107,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Line(Loc.T("tooltips.building.under_construction", new { progress = MB.TextsService.GetPercentage(percent) }));
 			if (!GameData.InSettlement || state.deliveredGoods == null) return;
 			foreach (Good good in GameMB.ConstructionService.GetConstructionCostFor(building.BuildingModel))
-				doc.Line(Loc.T("tooltips.building.delivered", new {
-					delivered = state.deliveredGoods.GetAmount(good.name), good = Details.NameOf(good) }), good);
+				// Only what is still missing.
+				if (state.deliveredGoods.GetAmount(good.name) < good.amount)
+					doc.Line(Loc.T("tooltips.building.delivered", new {
+						delivered = state.deliveredGoods.GetAmount(good.name), good = Details.NameOf(good) }), good);
 			MapObjectText.Priority(doc, state.constructionPriority);
 		}
 
