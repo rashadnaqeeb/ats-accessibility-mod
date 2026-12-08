@@ -100,7 +100,6 @@
   "events.alerts.standing": "報告：{list}",
   "events.history": "出来事",
   "events.history.no_place": "場所なし",
-  "events.bind.buffer": "前または次のレビューバッファ",
-  "events.bind.line": "レビューバッファの前または次の行",
+  "events.bind.line": "前または次の出来事",
   "events.bind.jump": "出来事の場所へカーソルを移動"
 }

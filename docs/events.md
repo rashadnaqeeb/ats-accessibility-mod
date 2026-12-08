@@ -16,11 +16,10 @@ What the game does by itself is announced by one dispatcher, with a switch per e
 Every spoken event is kept, the last 200, each with the place it happened at when it has one. The history starts over with each settlement.
 
 - Alt+Up: the previous event. Alt+Down: the next event.
-- Stepping always starts at the newest line: the first Alt+Up or Alt+Down after any other key of the player's reads it. While they keep stepping, the history keeps their place, whatever arrives. A modifier pressed alone is not another key.
-- Alt+Left and Alt+Right: the previous and next review buffer. The event history is the only one so far; switching to it says "Events" and its newest line.
-- Shift+Home, on the settlement map: straight after stepping, move the map cursor to the place of the line stepped to; otherwise to the newest event that has a place. The scanner's Backspace brings the cursor back. An event with no place says "No location".
+- The first step reads the newest line. The line stepped to stays the player's, whatever keys they press, until a new event comes, which puts them back at the newest.
+- Shift+Home, on the settlement map: move the map cursor to the place of the line stepped to; otherwise to the newest event that has a place. The scanner's Backspace brings the cursor back. An event with no place says "No location".
 
-The Alt+arrow keys work everywhere, under popups too. A news item or an alert with a longer description has it after the line in the history; it is not spoken when the event happens.
+Alt+Up and Alt+Down work everywhere, under popups too. A news item or an alert with a longer description has it after the line in the history; it is not spoken when the event happens.
 
 ## The events
 
@@ -92,6 +91,6 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 - `GameEvents`: the registrations and the tick. It follows the game's services object: a new one is a new visit, which disposes the old visit's subscriptions and runs every hook again.
 - `Core/EventPipeline`: no Unity and no game types. Lines wait a quarter of a second from the first one, then identical lines of one event collapse, lines are ordered by priority, repeats inside an event's repeat time are dropped, and each line goes to speech and to the history.
 - `EventSettings`: the "Game events" part of the settings tree.
-- `EventHistoryBuffer`: the history, a `Buffer` of the buffers layer (`src/Buffers`). Other areas can add buffers of their own to `BufferManager.Instance`; the Alt+arrow keys step through all of them.
+- `EventHistory`: the history.
 - `SettlementEvents`, `GameFeeds`, `WorldEvents`: the registrations.
 - `EventsRegistration`: what `ModuleMain` calls.

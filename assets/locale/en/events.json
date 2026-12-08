@@ -116,7 +116,6 @@
 
 	"events.history": "Events",
 	"events.history.no_place": "No location",
-	"events.bind.buffer": "Previous or next review buffer",
-	"events.bind.line": "Previous or next line of the review buffer",
+	"events.bind.line": "Previous or next event",
 	"events.bind.jump": "Move cursor to the event's location"
 }

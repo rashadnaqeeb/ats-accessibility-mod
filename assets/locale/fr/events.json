@@ -103,7 +103,6 @@
   "events.alerts.standing": "Alertes : {list}",
   "events.history": "Événements",
   "events.history.no_place": "Aucun emplacement",
-  "events.bind.buffer": "Historique précédent ou suivant",
-  "events.bind.line": "Ligne précédente ou suivante de l'historique",
+  "events.bind.line": "Événement précédent ou suivant",
   "events.bind.jump": "Placer le curseur sur le lieu de l'événement"
 }

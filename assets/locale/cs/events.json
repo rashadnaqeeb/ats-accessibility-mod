@@ -107,7 +107,6 @@
   "events.alerts.standing": "Oznámení: {list}",
   "events.history": "Události",
   "events.history.no_place": "Bez místa na mapě",
-  "events.bind.buffer": "Předchozí nebo další přehled",
-  "events.bind.line": "Předchozí nebo další řádek přehledu",
+  "events.bind.line": "Předchozí nebo další událost",
   "events.bind.jump": "Přesunout kurzor na místo události"
 }

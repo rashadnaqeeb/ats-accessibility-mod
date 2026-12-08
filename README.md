@@ -89,7 +89,6 @@ Enter starts typing. Enter again keeps the text, Escape restores the old text. I
 - F9: go back to your screen reader, at full volume, if you chose a voice you cannot hear.
 - F1: repeat the tutorial's current instruction.
 - Alt+Up and Alt+Down: previous and next event in the history.
-- Alt+Left and Alt+Right: switch to another history. Events is the only one so far.
 
 ## Settlement
 
@@ -374,7 +373,7 @@ The mod says what happens in the game: seasons, orders, traders, villagers lost,
 Opening a glade tells you what is in it. The mod also warns you 30 seconds before a glade event's threat strikes, and before the trader leaves. That is game time, so it passes faster at higher speeds.
 
 - Alt+Up and Alt+Down: step through past events, from anywhere. Stepping starts at the newest one.
-- Shift+Home, on the settlement map: move the cursor to where the event you just heard happened, or else the newest event that has a place. Backspace returns.
+- Shift+Home, on the settlement map: move the cursor to where the newest event happened, or the one you chose with Alt+Up and Alt+Down. A new event puts you back at the newest. Backspace returns.
 
 Each event has its own switch in the mod menu, under Settings, Game events. The game's own alerts are chosen in the game's Options, under Alerts.
 

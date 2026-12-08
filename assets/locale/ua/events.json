@@ -107,7 +107,6 @@
   "events.alerts.standing": "Повідомлення: {list}",
   "events.history": "Події",
   "events.history.no_place": "Без місця на мапі",
-  "events.bind.buffer": "Попередній або наступний буфер огляду",
-  "events.bind.line": "Попередній або наступний рядок буфера огляду",
+  "events.bind.line": "Попередня або наступна подія",
   "events.bind.jump": "Перемістити курсор до місця події"
 }

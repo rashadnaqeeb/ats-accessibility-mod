@@ -100,7 +100,6 @@
   "events.alerts.standing": "Uyarılar: {list}",
   "events.history": "Olaylar",
   "events.history.no_place": "Konum yok",
-  "events.bind.buffer": "Önceki veya sonraki inceleme listesi",
-  "events.bind.line": "İnceleme listesinde önceki veya sonraki satır",
+  "events.bind.line": "Önceki veya sonraki olay",
   "events.bind.jump": "İmleci olayın yerine götür"
 }

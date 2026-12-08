@@ -171,7 +171,6 @@ namespace ATSAccessibility {
 			Step("screens", ScreenManager.Reset);
 			Step("navigation", UI.Navigation.Reset);
 			Step("input", InputManager.Reset);
-			Step("buffers", Buffers.BufferManager.Instance.Reset);
 			Step("settings", Settings.ModSettings.Reset);
 			Step("announcer", CoreSettings.Reset);
 			Step("speech", Speech.SpeechManager.Shutdown);

@@ -1,174 +1,78 @@
 using System;
-using ATSAccessibility.Buffers;
 using ATSAccessibility.Events;
 using ATSAccessibility.Events.Core;
 using ATSAccessibility.Settings;
 using Xunit;
 
 namespace ATSAccessibility.Tests {
-	/// <summary>The history buffer: where the cursor is as events arrive and as the player steps,
-	/// the places it keeps, and its cap.</summary>
+	/// <summary>The history: where the player is as events arrive and as they step, the places it
+	/// keeps, and its cap.</summary>
 	public class EventHistoryTests {
-		private readonly EventHistoryBuffer _history = new EventHistoryBuffer();
+		private readonly EventHistory _history = new EventHistory();
+
+		private string Back() { _history.Step(-1); return _history.Current; }
+		private string On() { _history.Step(1); return _history.Current; }
 
 		[Fact]
-		public void The_first_step_back_reads_the_newest_event_and_the_next_the_one_before() {
+		public void The_first_step_either_way_reads_the_newest_event() {
 			_history.Append("one", null);
 			_history.Append("two", null);
+			Assert.Equal("two", Back());
+			Assert.Equal("one", Back());
 			_history.Append("three", null);
-			_history.MoveToPrevious();
-			Assert.Equal("three", _history.CurrentItem);
-			_history.MoveToPrevious();
-			Assert.Equal("two", _history.CurrentItem);
-		}
-
-		[Fact]
-		public void After_another_key_the_first_step_either_way_reads_the_newest_event() {
-			_history.Append("one", null);
-			_history.Append("two", null);
-			_history.MoveToPrevious();
-			_history.MoveToPrevious();
-			_history.Append("three", null);
-			_history.EndStepping();
-			_history.MoveToNext();
-			Assert.Equal("three", _history.CurrentItem);
-			_history.EndStepping();
-			_history.Append("four", null);
-			_history.MoveToPrevious();
-			Assert.Equal("four", _history.CurrentItem);
-			_history.MoveToPrevious();
-			Assert.Equal("three", _history.CurrentItem);
-		}
-
-		[Fact]
-		public void While_stepping_new_events_do_not_move_the_player() {
-			_history.Append("one", new EventPlace(1, 1));
-			_history.Append("two", new EventPlace(2, 2));
-			_history.MoveToPrevious();
-			_history.Append("three", new EventPlace(3, 3));
-			Assert.Equal("two", _history.CurrentItem);
-			Assert.Equal(new EventPlace(2, 2), _history.JumpPlace);
-			_history.MoveToPrevious();
-			Assert.Equal("one", _history.CurrentItem);
-			_history.MoveToNext();
-			_history.MoveToNext();
-			Assert.Equal("three", _history.CurrentItem);
-			_history.MoveToPrevious();
-			_history.EndStepping();
-			Assert.Equal(new EventPlace(3, 3), _history.JumpPlace);
+			Assert.Equal("three", On());
+			Assert.Equal("two", Back());
 		}
 
 		[Fact]
 		public void Stepping_past_either_end_stays_on_the_last_line_that_way() {
 			_history.Append("one", null);
 			_history.Append("two", null);
-			_history.MoveToPrevious();
-			Assert.False(_history.MoveToNext());
-			Assert.Equal("two", _history.CurrentItem);
-			_history.MoveToPrevious();
-			Assert.False(_history.MoveToPrevious());
-			Assert.Equal("one", _history.CurrentItem);
+			Assert.Equal("two", Back());
+			Assert.Equal("two", On());
+			Assert.Equal("one", Back());
+			Assert.Equal("one", Back());
 		}
 
 		[Fact]
-		public void Each_line_keeps_its_own_place() {
-			_history.Append("here", new EventPlace(3, 4));
-			_history.Append("nowhere", null);
-			_history.MoveToPrevious();
-			Assert.Null(_history.CurrentPlace);
-			_history.MoveToPrevious();
-			Assert.Equal(new EventPlace(3, 4), _history.CurrentPlace);
-		}
-
-		[Fact]
-		public void Before_reading_the_jump_goes_to_the_newest_event_with_a_place_then_to_the_chosen_line() {
+		public void The_jump_goes_to_the_line_stepped_to_until_a_new_event_comes() {
 			_history.Append("glade", new EventPlace(5, 5));
+			_history.Append("fire", new EventPlace(2, 2));
 			_history.Append("season", null);
+			Assert.Equal(new EventPlace(2, 2), _history.JumpPlace); // the newest with a place
+			Back();
+			Assert.Null(_history.JumpPlace); // "season"
+			Back();
+			Back();
 			Assert.Equal(new EventPlace(5, 5), _history.JumpPlace);
-			_history.MoveToPrevious(); // reads "season": the player's own line now
-			Assert.Null(_history.JumpPlace);
-			_history.MoveToPrevious();
 			Assert.Equal(new EventPlace(5, 5), _history.JumpPlace);
+			_history.Append("idle", new EventPlace(7, 7));
+			Assert.Equal(new EventPlace(7, 7), _history.JumpPlace);
 		}
 
 		[Fact]
 		public void An_empty_history_has_no_line_and_no_place() {
-			Assert.True(_history.IsEmpty);
-			Assert.Null(_history.CurrentItem);
-			Assert.Null(_history.CurrentPlace);
-			Assert.False(_history.MoveToPrevious());
+			Assert.Null(Back());
+			Assert.Null(_history.JumpPlace);
 		}
 
 		[Fact]
-		public void Only_the_newest_lines_are_kept_and_a_reader_stays_on_their_line() {
-			for (int i = 0; i < EventHistoryBuffer.Capacity; i++) _history.Append("line " + i, new EventPlace(i, 0));
-			_history.MoveToPrevious();
-			_history.MoveToPrevious(); // on "line 198"
-			_history.Append("extra", new EventPlace(-1, -1));
-			Assert.Equal(EventHistoryBuffer.Capacity, _history.Count);
-			Assert.Equal("line " + (EventHistoryBuffer.Capacity - 2), _history.CurrentItem);
-			Assert.Equal(new EventPlace(EventHistoryBuffer.Capacity - 2, 0), _history.CurrentPlace);
-			_history.MoveToPosition(0);
-			Assert.Equal("line 1", _history.CurrentItem);
-			Assert.Equal(new EventPlace(1, 0), _history.CurrentPlace);
-		}
-
-		[Fact]
-		public void Switching_to_the_history_reads_the_newest_line_and_stepping_goes_on_from_there() {
-			var buffers = BufferManager.Instance;
-			buffers.Reset();
-			Tts.Spoken.Clear();
-			try {
-				buffers.Add(_history);
-				buffers.EnableBuffer(EventHistoryBuffer.BufferKey, true);
-				_history.Append("one", null);
-				_history.Append("two", null);
-				BufferControls.PrevItem();
-				BufferControls.PrevItem(); // reading "one"
-				_history.Append("three", null);
-				BufferControls.NextBuffer(); // the only buffer: lands on its newest line
-				_history.Append("four", null);
-				BufferControls.PrevItem(); // from "three", the line read
-				BufferControls.NextItem();
-				BufferControls.NextItem();
-				Assert.Equal(new[] {
-					"! two", "! one", "! common.buffers.current(events.history three)", "! two", "! three", "! four",
-				}, Tts.Spoken);
-			} finally {
-				buffers.Reset();
-				Tts.Spoken.Clear();
-			}
-		}
-
-		[Fact]
-		public void The_line_read_on_switching_is_not_read_again_by_the_first_step_back() {
-			var buffers = BufferManager.Instance;
-			buffers.Reset();
-			Tts.Spoken.Clear();
-			try {
-				buffers.Add(_history);
-				buffers.EnableBuffer(EventHistoryBuffer.BufferKey, true);
-				_history.Append("one", null);
-				_history.Append("two", null);
-				BufferControls.NextBuffer();
-				BufferControls.PrevItem();
-				Assert.Equal(new[] { "! common.buffers.current(events.history two)", "! one" }, Tts.Spoken);
-			} finally {
-				buffers.Reset();
-				Tts.Spoken.Clear();
-			}
+		public void Only_the_newest_lines_are_kept() {
+			for (int i = 0; i <= EventHistory.Capacity; i++) _history.Append("line " + i, new EventPlace(i, 0));
+			Assert.Equal(EventHistory.Capacity, _history.Count);
+			for (int i = 0; i < EventHistory.Capacity + 5; i++) Back();
+			Assert.Equal("line 1", _history.Current);
+			Assert.Equal(new EventPlace(1, 0), _history.JumpPlace);
 		}
 
 		[Fact]
 		public void Reset_empties_it_and_starts_over() {
 			_history.Append("one", new EventPlace(1, 1));
-			_history.MoveToPrevious();
+			Back();
 			_history.Reset();
-			Assert.True(_history.IsEmpty);
+			Assert.Null(_history.JumpPlace);
 			_history.Append("two", null);
-			_history.MoveToPrevious();
-			Assert.Equal("two", _history.CurrentItem);
-			Assert.Null(_history.CurrentPlace);
+			Assert.Equal("two", Back());
 		}
 	}
 

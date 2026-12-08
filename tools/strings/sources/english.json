@@ -935,7 +935,6 @@
     "one": "{count} glade revealed",
     "other": "{count} glades revealed"
   },
-  "5aaedf21285d8ff1": "No buffer selected",
   "5aaef8963297f285": {
     "one": "{count} Root",
     "other": "{count} Roots"
@@ -2007,7 +2006,6 @@
     "one": "{count} Artisan",
     "other": "{count} Artisans"
   },
-  "c85aa15fcb9afdd0": "No buffers",
   "c896786188f7efa3": "Place and leave, or apply selection",
   "c8fa282cb8a40f16": "Mod is up to date",
   "c9129025bd3ff652": "Sort by",
@@ -2335,7 +2333,6 @@
     "one": "{count} Ancient Tablet",
     "other": "{count} Ancient Tablets"
   },
-  "e73ddf10430f03d5": "Previous or next line of the review buffer",
   "e7534aa1236e4646": "Trader departed",
   "e7940cf6babedf18": "geyser marker",
   "e7a0aacf61246db5": "Picked: {name}. {count} remaining",
@@ -2411,7 +2408,6 @@
   "edc843e36ef77eca": "Distance at which the beep fades out",
   "ede76a47060bf7df": "combo box",
   "ee1ae22b445cf1cc": "Underscore",
-  "ee3e53653f5be750": "{buffer}: {item}",
   "ef41b24fb569d658": {
     "one": "{count} Butcher",
     "other": "{count} Butchers"
@@ -2425,6 +2421,7 @@
     "one": "Hearth range: {range} tile",
     "other": "Hearth range: {range} tiles"
   },
+  "f019cdba54647fb9": "Previous or next event",
   "f07d5fcf8b43aff4": "First corner",
   "f0d66a79c138e951": "Keys",
   "f0feb580305eca94": "Location revealed: {relic}",
@@ -2570,7 +2567,6 @@
     "other": "{count} Haunted Guild Houses"
   },
   "fc891b508273ef82": "Time left",
-  "fca86ca7960f03d8": "Previous or next review buffer",
   "fcec91509759ad99": "here",
   "fceff56f17fae96e": "{first} to {last}",
   "fcf4f3f4d5f73ef8": "New profile",

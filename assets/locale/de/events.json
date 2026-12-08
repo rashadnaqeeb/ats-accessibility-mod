@@ -103,7 +103,6 @@
   "events.alerts.standing": "Benachrichtigungen: {list}",
   "events.history": "Ereignisse",
   "events.history.no_place": "Kein Ort",
-  "events.bind.buffer": "Vorheriger oder nächster Meldungspuffer",
-  "events.bind.line": "Vorherige oder nächste Zeile im Meldungspuffer",
+  "events.bind.line": "Vorheriges oder nächstes Ereignis",
   "events.bind.jump": "Cursor zum Ort des Ereignisses bewegen"
 }

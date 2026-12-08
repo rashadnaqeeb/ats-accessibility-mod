@@ -39,7 +39,7 @@ namespace ATSAccessibility.Events {
 		private static double _hushedUntil;
 
 		/// <summary>The history of spoken events. Null until <see cref="Start"/>.</summary>
-		public static EventHistoryBuffer History { get; private set; }
+		public static EventHistory History { get; private set; }
 
 		/// <summary>Register an event of the settlement. Call from an area's RegisterSettings.
 		/// <paramref name="hook"/> runs every time a settlement has loaded.</summary>
@@ -68,7 +68,7 @@ namespace ATSAccessibility.Events {
 
 		/// <summary>After the settings have loaded: the pipeline and the history.</summary>
 		public static void Start() {
-			History = new EventHistoryBuffer();
+			History = new EventHistory();
 			_pipeline = new EventPipeline {
 				Enabled = Enabled,
 				Repeated = (text, count) => Localization.Plurals.Text("events.repeated", count, new { text, count }),

@@ -52,8 +52,7 @@
        events' settings: no Unity and no game types. The hooks beside them stay out. -->
   <ItemGroup>
     <Compile Include="../src/Events/Core/**/*.cs" LinkBase="EventsSources" />
-    <Compile Include="../src/Events/EventHistoryBuffer.cs;../src/Events/EventSettings.cs" LinkBase="EventsSources" />
-    <Compile Include="../src/Buffers/*.cs" LinkBase="BuffersSources" />
+    <Compile Include="../src/Events/EventHistory.cs;../src/Events/EventSettings.cs" LinkBase="EventsSources" />
     <Compile Include="../src/Localization/PluralRules.cs;../src/Localization/EnglishCounts.cs;../src/Localization/SpokenTimers.cs" LinkBase="LocalizationSources" />
   </ItemGroup>
 

@@ -99,7 +99,6 @@
   "events.alerts.standing": "Figyelmeztetések: {list}",
   "events.history": "Események",
   "events.history.no_place": "Nincs hozzá hely",
-  "events.bind.buffer": "Előző vagy következő áttekintő lista",
-  "events.bind.line": "Áttekintő lista előző vagy következő sora",
+  "events.bind.line": "Előző vagy következő esemény",
   "events.bind.jump": "Kurzor az esemény helyére"
 }

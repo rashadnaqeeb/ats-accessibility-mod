@@ -103,7 +103,6 @@
   "events.alerts.standing": "Alertas: {list}",
   "events.history": "Eventos",
   "events.history.no_place": "Sem local",
-  "events.bind.buffer": "Buffer de revisão anterior ou seguinte",
-  "events.bind.line": "Linha anterior ou seguinte do buffer de revisão",
+  "events.bind.line": "Evento anterior ou seguinte",
   "events.bind.jump": "Mover o cursor até o local do evento"
 }

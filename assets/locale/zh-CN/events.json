@@ -99,7 +99,6 @@
   "events.alerts.standing": "警报：{list}",
   "events.history": "事件",
   "events.history.no_place": "无位置",
-  "events.bind.buffer": "上一个或下一个审阅缓冲区",
-  "events.bind.line": "审阅缓冲区的上一行或下一行",
+  "events.bind.line": "上一个或下一个事件",
   "events.bind.jump": "光标移到事件位置"
 }
