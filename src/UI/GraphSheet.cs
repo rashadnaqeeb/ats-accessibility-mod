@@ -32,6 +32,8 @@ namespace ATSAccessibility.UI {
 		private struct CellRef { public int Col; public ControlId Id; }
 
 		private string[] _columns; // headers for cells 1..N (null = a plain list region)
+		private sealed class Table { public int Rows; }
+		private Table _table = new Table(); // the current region's rows so far
 		private int _row = -1;
 		private List<CellRef> _prevRowIds;
 		private List<CellRef> _rowIds;
@@ -59,6 +61,7 @@ namespace ATSAccessibility.UI {
 				_contextOpen = true;
 			}
 			_columns = columns;
+			_table = new Table();
 			return this;
 		}
 
@@ -93,6 +96,7 @@ namespace ATSAccessibility.UI {
 		private void BeginRow(NodeVtable primary, object rowRef) {
 			_rowRef = rowRef;
 			_row++;
+			_table.Rows++;
 			_prevRowIds = _rowIds;
 			_prevRowName = _rowName;
 			_rowIds = new List<CellRef>();
@@ -133,6 +137,14 @@ namespace ATSAccessibility.UI {
 			if (col > 0) {
 				if (vt.OnActivate == null) vt.OnActivate = _rowActivate;
 				if (vt.OnSecondary == null) vt.OnSecondary = _rowSecondary;
+			}
+			if (_columns != null && _columns.Length > 0) {
+				// The table's row count is known once it is built: read when spoken.
+				var table = _table;
+				int row = table.Rows, columns = _columns.Length + 1;
+				vt.Announcements = new List<NodeAnnouncement>(vt.Announcements ?? new NodeAnnouncement[0]) {
+					new NodeAnnouncement(() => Loc.T("common.nav.cell", new { row, rows = table.Rows, column = col + 1, columns }), kind: AnnouncementKinds.Position),
+				};
 			}
 			vt.Column = col; // tabular position — the engine preserves it across row-vanish/type-ahead jumps
 			// DATA rows join this sheet's landing group (the general row-vanish rule: land on a

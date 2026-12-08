@@ -8,15 +8,15 @@ using Eremite.View.UI.Wiki;
 
 namespace ATSAccessibility.Screens.Guidance {
 	/// <summary>
-	/// The encyclopedia (the game's WikiPopup). Three Tab stops: the tree, with a group per category
-	/// and its entries inside; the article the game shows, as lines; and Close.
+	/// The encyclopedia (the game's WikiPopup). Two Tab stops: the tree, with a group per category
+	/// and its entries inside, and the article the game shows, as lines.
 	///
 	/// Typing a name finds an entry in any category, closed ones too, so the game's own search
 	/// fields are not here. The game fills a category's list only when it shows that category;
 	/// the screen has each list filled, one a frame, when the encyclopedia opens.
 	///
-	/// Enter on an entry shows it in the game and moves to the article; Shift+Tab goes back to the
-	/// entry. Space reads the article as a page over the tree. A locked entry reads what the game
+	/// Enter on an entry shows it in the game and moves to the article; Escape goes back to the
+	/// entry, and from the tree it closes the encyclopedia. Space reads the article as a page over the tree. A locked entry reads what the game
 	/// shows in its place ("Locked", the level that unlocks it) and refuses. Opened on a particular
 	/// article, the encyclopedia starts in it.
 	///
@@ -83,9 +83,14 @@ namespace ATSAccessibility.Screens.Guidance {
 				// With the thing's name, so that another article starts at its top.
 				_article.Build(b, "wiki:article:" + thing.name + ":");
 			}
+		}
 
-			b.BeginStop("buttons");
-			b.Close(popup.closeButton);
+		// Enter on an entry led into the article: Escape leads out of it.
+		protected override void Close(WikiPopup popup) {
+			if (Equals((Navigation.Active as GraphNavigator)?.FocusedStop, "article")) {
+				Tts.Stop(); // the entry answers the key
+				Navigation.FocusStop("tree");
+			} else base.Close(popup);
 		}
 
 		// An entry: the slot's own text, which is the name or what the game shows for a locked one.

@@ -187,6 +187,9 @@ namespace ATSAccessibility.UI {
 		internal GraphRender CurrentRender => _graph?.Current;
 		internal ControlId FocusedNodeId => _graph?.CurrentNode?.Id;
 
+		/// <summary>The Tab stop focus is in, or null.</summary>
+		internal object FocusedStop => _graph?.CurrentNode?.StopKey;
+
 		/// <summary>The focused screen's graph built fresh, without reconciling focus or touching any
 		/// navigation state: the dev server's /graph dump. Null with no screen.</summary>
 		internal GraphRender PeekRender() => Screen != null ? BuildRender(Screen) : null;

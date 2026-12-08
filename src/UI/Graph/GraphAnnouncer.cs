@@ -41,8 +41,12 @@ namespace ATSAccessibility.UI.Graph
             }
             else
             {
+                // Coming from another stop onto a line inside an open group: the line alone. The
+                // player opened that group, and did not step onto it now.
+                bool otherStop = from != null && !Equals(from.StopKey, to.StopKey);
                 for (int j = i; j < toPath.Count; j++)
                 {
+                    if (otherStop && j + 1 < toPath.Count && toPath[j].Expandable) continue;
                     var text = LeafText(toPath[j]);
                     if (string.IsNullOrEmpty(text)) continue;
                     // Dedupe: a level whose label just duplicates the next level down (or the control
