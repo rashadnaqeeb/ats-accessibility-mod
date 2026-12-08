@@ -4,9 +4,11 @@ using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
+using Eremite.Model;
 using Eremite.View;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Monitors;
+using Eremite.View.HUD.Reputation;
 using Eremite.View.Popups.Recipes;
 using TMPro;
 using UnityEngine;
@@ -18,8 +20,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// consumption, payments, trends. The game menu is Escape on the map. Enter clicks the button. A button the game
 	/// has greyed out says "disabled", and Space reads its tooltip, which says why.
 	///
-	/// The buttons that only appear when something waits (cornerstones, newcomers) are in the
-	/// "waiting" stop and not repeated here. The HUD has no button for the trader: the trader's
+	/// After them, when the next blueprints, cornerstones, newcomers, trader and altar charge come. Each
+	/// moves to the "waiting" stop once it is there. The HUD has no button for the trader: the trader's
 	/// window opens from the trading post, from the marker of a trader in the village (also in
 	/// "waiting") and from the top menu of every window opened here.
 	///
@@ -35,6 +37,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (row != null && GraphBuilderControls.Shown(row))
 				foreach (SimpleLayoutsElement element in row.buttons)
 					if (GraphBuilderControls.Shown(element)) Window(b, element);
+			Coming(b);
 			b.PopContext();
 
 			var topics = HudViews.Get<TopicsHUD>();
@@ -49,6 +52,46 @@ namespace ATSAccessibility.Screens.Settlement {
 					b.AddItem(HudViews.Shown("settlement:windows:topic", slot.topic), ControlNodes.Button(slot.button, () => slot.contentText.text));
 				}
 				if (open) b.PopContext();
+			}
+		}
+
+		// What the player will next have to see to, and when. Once it is there, it is a button in the
+		// "waiting" stop and not here. The clocks tick every second: read when asked for, never live.
+		private static void Coming(GraphBuilder b) {
+			var blueprints = HudViews.Get<ReputationRewardButton>();
+			if (blueprints == null || !blueprints.content.activeInHierarchy) {
+				int at = (int)GameMB.ReputationService.Reputation.Value + 1, win = GameMB.ReputationService.GetReputationToWin();
+				while (at < win && !GameMB.ReputationRewardsService.HasRewardFor(at)) at++;
+				if (at < win) b.Line("settlement:coming:blueprints", () => Loc.T("settlement.coming.blueprints", new { reputation = at }));
+			}
+
+			if (HudViews.Control<SeasonRewardsButton>() == null) {
+				var next = StatusStop.NextCornerstones();
+				if (next != null)
+					b.Line("settlement:coming:cornerstones", () => Loc.T("settlement.coming.cornerstones", new {
+						time = StatusStop.Duration(GameMB.CalendarService.GetSecondsLeftTo(next.Date)), season = next.season.Localize(), year = next.year }));
+			}
+
+			// The game keeps its button on the HUD between visits, greyed out.
+			var newcomers = HudViews.Control<NewcomersPopupButton>();
+			if (newcomers != null && GraphBuilderControls.Shown(newcomers) && !GameMB.NewcomersService.AreNewcomersWaitning())
+				b.Line("settlement:coming:newcomers", () => Loc.T("settlement.coming.newcomers", new { time = StatusStop.Duration(GameMB.NewcomersService.GetTimeToNextVisit()) }));
+
+			// The game shows who is on the way at a trading post.
+			var trade = GameMB.TradeService;
+			var visit = trade.GetCurrentMainVisit();
+			if (visit != null && trade.HasAnyTradePost() && !trade.IsMainTraderInTheVillage())
+				b.Line("settlement:coming:trader", () => trade.IsTradingBlocked()
+						? Spoken.Join(Loc.T("settlement.coming.trader"), trade.GetTradeBlockDesc())
+						: Loc.T("settlement.coming.trader_in", new { name = Details.NameOf(visit), time = StatusStop.Duration(trade.GetTimeLeftTo(visit)
+							// On the road only once the storm is over.
+							+ (GameMB.CalendarService.Season == Season.Storm ? GameMB.CalendarService.GetTimeTillNextSeasonChange() : 0f)) }))
+					.WithThing(() => visit);
+
+			if (GameMB.EffectsService.IsAltarActive() && !GameMB.AltarService.HasActivePick()) {
+				int charge = StatusStop.NextAltarCharge();
+				if (charge > 0)
+					b.Line("settlement:coming:altar", () => Loc.T("settlement.coming.altar", new { altar = GameData.Text("Building_Altar_Name"), reputation = charge }));
 			}
 		}
 

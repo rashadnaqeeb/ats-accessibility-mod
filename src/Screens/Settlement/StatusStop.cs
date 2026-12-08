@@ -147,20 +147,19 @@ namespace ATSAccessibility.Screens.Settlement {
 				// The calendar's tooltip ends in "... starts in:" and shows the time beside it.
 				.WithDetails(Details.OfText(() => calendar.GetTooltipText() + " " + Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()),
 					() => Spoken.Join(SeasonLocked(calendar) ? calendar.GetLockTooltipDesc() : null, NextCornerstone())));
-
-			// Between visits the newcomers' button stays on the HUD, greyed out, and its tooltip
-			// says when the next group comes. While a group waits it is in the "waiting" stop.
-			var newcomers = HudViews.Control<NewcomersPopupButton>();
-			if (newcomers != null && GraphBuilderControls.Shown(newcomers) && !GameMB.NewcomersService.AreNewcomersWaitning())
-				b.AddItem(ControlId.Referenced(newcomers, "settlement:status:newcomers"), GraphNodes.Text(newcomers.GetTooltipDesc));
 		}
 
 		// The date of the next cornerstone pick: the first the biome has after today.
-		private static string NextCornerstone() {
+		internal static SeasonRewardModel NextCornerstones() {
 			GameDate today = GameMB.CalendarService.GameDate;
 			SeasonRewardModel next = null;
 			foreach (SeasonRewardModel reward in GameMB.Biome.seasons.SeasonRewards)
 				if (reward.Date > today && (next == null || reward.Date < next.Date)) next = reward;
+			return next;
+		}
+
+		private static string NextCornerstone() {
+			var next = NextCornerstones();
 			return next == null ? null : Loc.T("settlement.status.next_cornerstone", new { season = next.season.Localize(), year = next.year });
 		}
 

@@ -42,7 +42,7 @@ The keyboard starts on the map. Press Tab to go through the other parts of the s
 3. Status: reputation, impatience, season and more.
 4. Species: your villagers.
 5. Goods: what you have in storage.
-6. Game screens: orders, recipes and others.
+6. Game screens: orders, recipes and others, and when the next rewards and newcomers come.
 
 Some of these are hidden during the tutorial. Press Escape to return to the map. Map keys, such as S and the scanner, only work there.
 

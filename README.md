@@ -131,7 +131,7 @@ Press Tab to go through its parts. A part with nothing in it is skipped.
 3. Status: reputation, impatience, hostility, season, difficulty, corruption, rainwater, woodcutters and alerts. Then lists that Right opens: forest mysteries, the biome's land, effects, and cornerstones and perks.
 4. Species: a table of resolve, population, free workers, homeless villagers and free housing. Below it you choose a species to favor.
 5. Goods: what is in storage, by category, and whether it is rising or falling. Type a good's name to find it. Enter on a good opens its recipes.
-6. Game screens: orders, recipes, trade routes, consumption, payments and trends.
+6. Game screens: orders, recipes, trade routes, consumption, payments and trends. Then when the next blueprints, cornerstones, newcomers, trader and altar charge come. Each moves to Waiting once it needs you.
 
 On an alert, Enter goes to what it is about, and Backspace dismisses it.
 
