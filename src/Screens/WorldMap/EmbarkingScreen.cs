@@ -91,7 +91,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.Choice(slot.button, () => ReferenceEquals(caravans.current, caravan),
 						() => Loc.T("worldmap.embark.caravan", new { number = index }))
 					.WithValue(() => CaravanContents(caravan))
-					.WithControlDetails(caravan);
+					.WithDetails((System.Action)(() => Details.OpenPage(doc => CaravanPage(doc, caravan))));
 			}
 			foreach (var slot in caravans.lockedSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
@@ -99,6 +99,17 @@ namespace ATSAccessibility.Screens.WorldMap {
 			}
 			b.Poll(caravans.pollPanel);
 			b.PopContext();
+		}
+
+		// Each thing on the card, then the goods every caravan brings, which the card has in a tooltip.
+		private static void CaravanPage(DetailsDoc doc, CaravanPickSlot slot) {
+			foreach (var race in slot.raceSlots)
+				if (GraphBuilderControls.Shown(race) && race.race != null) doc.Link(race.race, GameData.Villagers(race.counter.text, race.race));
+			foreach (var good in slot.state.bonusEmbarkGoods) doc.Link(good);
+			foreach (var effect in slot.effectsSlots)
+				if (GraphBuilderControls.Shown(effect)) doc.Link(effect.model, Spoken.Effect(effect.model));
+			doc.Heading(GameData.Text("WorldUI_CaravansPanel_BaseGoodsTooltip_Header"));
+			foreach (var good in slot.state.embarkGoods) doc.Link(good);
 		}
 
 		// A caravan as its card shows it: the villagers by species, with the ones not yet known

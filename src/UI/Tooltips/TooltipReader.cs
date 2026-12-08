@@ -99,8 +99,12 @@ namespace ATSAccessibility.UI.Tooltips {
 			}
 			if (held == null)
 				foreach (var behaviour in control.GetComponentsInChildren<MonoBehaviour>(false)) {
-					held = TooltipSources.AtRest(behaviour);
-					if (held != null) break;
+					object inside = TooltipSources.AtRest(behaviour);
+					if (inside == null) continue;
+					// Several slots inside (the species of a caravan): each is about its own slot, and
+					// none about the control.
+					if (held != null && Details.NameOf(inside) != Details.NameOf(held)) return null;
+					held = held ?? inside;
 				}
 			// Or on its row, when the row is this control's alone.
 			var row = control.transform.parent;

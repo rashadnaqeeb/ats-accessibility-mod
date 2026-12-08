@@ -211,6 +211,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					return GameData.Amount(amount, goods.good.DisplayName);
 				case NewVillagersEffectModel villagers when villagers.race != null && !string.IsNullOrEmpty(amount):
 					return GameData.Villagers(amount, villagers.race);
+				case NewRandomVillagersEffectModel _ when !string.IsNullOrEmpty(amount):
+					return GameData.Amount(amount, name); // "2 Villagers", of any species
 				case ReputationEffectModel _:
 					string points = EffectFacts.Sentence(EffectFacts.Try(() => effect.Description));
 					if (!GameData.IsMissing(points)) return points;
