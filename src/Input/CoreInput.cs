@@ -50,6 +50,7 @@ namespace ATSAccessibility.Input {
 			InputManager.Register("ui.details", "common.bind.ui.details", InputCategory.UI)
 				.AddBinding(Key.Space).AddBinding(Key.F1);
 			// Home and End: first and last item (a tree's current depth; a live search's first and last hit).
+			InputManager.Register("ui.look", "common.bind.look", InputCategory.UI).AddBinding(Key.F2);
 			InputManager.Register("ui.home", "common.bind.ui.home", InputCategory.UI).AddBinding(Key.Home);
 			InputManager.Register("ui.end", "common.bind.ui.end", InputCategory.UI).AddBinding(Key.End);
 			InputManager.Register("ui.back", "common.bind.ui.back", InputCategory.UI).AddBinding(Key.Escape);

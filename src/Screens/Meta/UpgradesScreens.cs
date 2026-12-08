@@ -36,7 +36,7 @@ namespace ATSAccessibility.Screens.Meta {
 				if (!GraphBuilderControls.Shown(structure)) continue;
 				var id = ControlNodes.Id(structure);
 				b.BeginGroup(id, GraphNodes.Group(() => structure.structure.displayName.Text)
-					.WithValue(() => Count(structure)));
+					.WithValue(() => Count(structure)).WithLook(() => structure.structure));
 				if (b.IsExpanded(id))
 					foreach (var slot in structure.slots)
 						b.Button(slot.button, () => Level(slot))

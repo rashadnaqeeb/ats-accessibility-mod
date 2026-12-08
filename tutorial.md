@@ -31,6 +31,7 @@ Key commands for navigation:
 * Ctrl+Arrow keys: Skip to the next different tile in that direction
 * K: Announce your current coordinates (the hearth is 0, 0). You can press Alt+K if you'd like to hear coordinates every time you move your cursor.
 * I: Get quick information about the object at your cursor. Shift+I opens all its details
+* F2: Hear what the object at your cursor looks like
 
 ### The Parts Around the Map
 

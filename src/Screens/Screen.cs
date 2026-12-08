@@ -49,6 +49,10 @@ namespace ATSAccessibility.Screens {
 		/// attach that follows OnPush.</summary>
 		public virtual object InitialFocusStop => null;
 
+		/// <summary>What the look key (F2) describes on a line that is about nothing with a look: what
+		/// the screen shows, the most fitting first.</summary>
+		public virtual IEnumerable<object> LookThings { get { yield break; } }
+
 		/// <summary>Spoken when the screen gains focus. Null/empty = silent.</summary>
 		public virtual string ScreenName => null;
 

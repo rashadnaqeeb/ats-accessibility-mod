@@ -83,6 +83,11 @@ namespace ATSAccessibility.Map {
 			if (hex != null) UI.Tooltips.Details.Open(hex.Field);
 		}
 
+		/// <summary>F2 on a hex: how what stands there and the land look.</summary>
+		public static void SayLook(HexInfo hex) {
+			if (hex != null) Looks.Look.Say(new object[] { hex.Field });
+		}
+
 		// ---- the cursor's own keys ----
 
 		/// <summary>The action keys of the cursor's own map keys.</summary>
@@ -98,6 +103,7 @@ namespace ATSAccessibility.Map {
 			public const string Coordinates = "worldmap.cursor.coordinates";
 			public const string ToggleCoordinates = "worldmap.cursor.toggleCoordinates";
 			public const string Details = "worldmap.hex.details";
+			public const string Look = "worldmap.hex.look";
 			public const string Info = "worldmap.hex.info";
 			public const string Activate = "worldmap.hex.activate";
 		}
@@ -123,6 +129,7 @@ namespace ATSAccessibility.Map {
 			// F1 stays free here: on the world map it is the tutorials list.
 			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I, shift: true);
 			Keys.Register(Actions.Info, "map.bind.hex.info", () => SayInfo(Cursor.Hex)).AddBinding(Key.I);
+			Keys.Register(Actions.Look, "common.bind.look", () => SayLook(Cursor.Hex)).AddBinding(Key.F2);
 			Keys.Register(Actions.Activate, "map.bind.hex.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
 		}

@@ -1,0 +1,72 @@
+{
+	"BrassForge": {
+		"text": [
+			"The Brass Forge squats on a low mound of rock to the right of the Citadel.",
+			"It is a massive square tower of pale brick, belted with stone ledges and gripped by fat blue pipes with brass collars, with two stout brass-capped chimneys on the roof.",
+			"A small timbered hall leans against its side, and a row of giant cogwheels rises behind the hall's blue roof."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"The Monastery of the Vigilant Flame stands high on the rocky height at the right, a white stone church with two square towers and tall, needle-sharp spires of pale blue.",
+			"Golden light shines from the arched door and the pair of pointed windows between the towers, and the long, dark hall behind them disappears into blue mist."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"The Citadel rises in broad white tiers, from slanting buttresses at the bottom through row upon row of tall, narrow arches.",
+			"Dark iron scrollwork curls above its great arched gate.",
+			"High up, a glowing orange emblem like a sprig of leaves shines on a dark panel between its twin towers, whose inner edges glow like hot iron."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"The First Dawn Headquarters perches on the very top of the leaning crag at the left, dizzyingly high above the plain.",
+			"It is a tall, timber-framed hall with white brick walls, a curving blue roof and two round wooden turrets with pointed blue caps, and three big spoked wheels, like mill wheels, are fixed to its side."
+		]
+	},
+	"Home": {
+		"text": [
+			"Your home is a little wooden house on the grass in the foreground, just left of center.",
+			"Its blue shingled roof, furry with moss, sweeps from a tall, sharp peak down to the ground on both sides like a tent, and its warm orange-brown front has two small pointed doorways and one slim window.",
+			"Next to it sits a boulder carved into the head of a frowning old man with a long mustache and beard."
+		]
+	},
+	"Market": {
+		"text": [
+			"The town around the Dim Square fills the plain at the foot of the Citadel, hundreds of close-packed houses and stubby round towers with bright orange-red roofs.",
+			"Tiny windows glow yellow in its timbered walls, and blue mist seeps through the streets."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"The Obsidian Archive sits on the grass at the bottom of the left-hand hillside, a stately gray stone building with several wings.",
+			"Its blue roofs are patched with moss and edged with curling golden gables, amber light glows in the pointed windows, the arched doors are red, and a thick mass of green ivy swallows one end."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"The Pioneers' Gate stands at the edge of the forest in the right foreground, a tall timber-framed house with white walls and steep, mossy blue roofs that flare out at the bottom.",
+			"A long open shed stretches from its side, sheltering covered wagons, and another wagon with a bright red cover waits by the front steps."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"The Vanguard Spire stands far off to the left of the Citadel, on the tip of a crooked horn of rock.",
+			"It is a thin, forbidding tower the color of slate, ribbed like a cage and ringed with small hooks, and at the top a crown of great curved claws closes around empty air."
+		]
+	},
+	"whole view": {
+		"text": [
+			"A vast, brooding landscape under a volcano, half in pale daylight and half swallowed by storm.",
+			"On the left the sky is soft blue and cream, its clouds touched with gold, and toward the right it thickens into the blue-black of midnight.",
+			"The volcano fills the background right of center, its enormous gray-green slopes veined with glowing orange lava and its summit lost in the dark.",
+			"At its foot, in the very middle, stands the Citadel, a colossal tower of white stone, cleft in two at the top.",
+			"A spark as bright as a star burns in the cleft, and from it a beam of orange fire shoots straight up into the clouds.",
+			"To the left of the tower, low blue hills fade into haze behind a crooked horn of dark rock.",
+			"In the left foreground, a green hillside strewn with boulders climbs to a towering crag, its flat top leaning out over a sheer drop, with a pale path winding up to it.",
+			"On the right, leafy forest spreads beneath a second rocky height, and black firs crowd the front.",
+			"Mist pools between the trees and rolls off the rocks like smoke, as if the whole land were smoldering."
+		]
+	}
+}

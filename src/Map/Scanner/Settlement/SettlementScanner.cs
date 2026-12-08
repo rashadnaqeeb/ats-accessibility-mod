@@ -47,6 +47,8 @@ namespace ATSAccessibility.Map.Scanner {
 
 		protected override string Describe(ScanPos position) => TileReadout.Describe(new Vector2Int(position.X, position.Y));
 
+		protected override void PlaceLook(ScanPos position) => SettlementMap.SayLook(TileInfo.At(new Vector2Int(position.X, position.Y)));
+
 		protected override void PlaceDetails(ScanPos position, bool quick) {
 			var tile = TileInfo.At(new Vector2Int(position.X, position.Y));
 			if (quick) SettlementMap.SayInfo(tile);

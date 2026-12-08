@@ -1,0 +1,237 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"A sea floor without its sea, thick with giant seaweed and fat, gaping plants that look ready to bite.",
+			"Part of the forest is kelp: broad, rippling ribbons of dark green that stream up and sideways as if a current were pulling at them, so dense that the woods look like one tangled mass.",
+			"Among the kelp, and in crowds of their own, squat bulging plants like painted pots, as big as trees, spotted and striped in gold, green and turquoise.",
+			"Each has thick red lips around an open mouth, under a leaf like a drooping lid.",
+			"Spiky blue leaves spread like starfish around the foot of every tree.",
+			"In the clearings, the ground is a carpet of golden yellow weed and blue-green moss, broken by smooth banks of orange sand, rippled like a beach.",
+			{
+				"season=Drizzle": "Light rain falls through a soft, grayish light that deepens the greens and dulls the gold.",
+				"season=Clearance": "The air is bright and warm, and the gold and green of the ground shine as if the tide had just gone out.",
+				"season=Storm": "Heavy rain lashes down, the kelp sinks into blue-black shadow, and the red lips of the plants stand out in the gloom."
+			},
+			"It is a gaudy, wet, slightly comical place, with an unpleasant feeling of being watched by hungry mouths."
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"A forest of stone, where the trees carry boulders for crowns.",
+			"Twisted, gray-brown trunks and bare roots clutch great lumps of blue-gray rock and hold them up off the ground. Many of the rocks rise to a sharp peak, so from a distance the woods look like a sea of small, jagged mountains.",
+			"Other trunks grow right through the stone and stab upward in long, leafless spikes.",
+			"There is no foliage at all, only smears of acid yellow-green moss in the cracks between the stones.",
+			"Underfoot, sheets of dark slate break through brown earth in overlapping plates.",
+			"Thin, mossy grass covers the rest, olive and rust colored, with a few patches of livelier green.",
+			{
+				"season=Drizzle": "Light rain falls, and in the dull gray light the woods are nearly black, with a wet shine along the edges of the rocks.",
+				"season=Clearance": "Clear, warm light picks out every edge of the stone, and the trunks and bare ground take on a rosy brown.",
+				"season=Storm": "Heavy rain pours down, and everything drowns in a dark, cold blue, the stone crowns like a crowd of hooded figures."
+			},
+			"The whole land feels hard, ancient and half underground, as if the roof had been lifted off a cavern."
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"A coral reef grown up on dry land, in colors almost too bright to believe.",
+			"Groves of hot pink coral stand like frozen fire, each tree a thick teal stem that bursts into a crown of upright, pointed branches.",
+			"Beside them are trees made of seashells: huge, striped clams and coiled snail shells stacked one on another, in gray, violet and blue, some gaping to show a deep purple inside, with pale lilac antlers of coral growing out of them.",
+			"A third kind holds up enormous, drooping leaves on curved blue stalks, vivid green splashed with violet, like water lilies on stilts.",
+			"Dark teal fronds of seaweed stand around the roots.",
+			"The open ground is a marbled swirl of brown mud, blue-green moss and shallow turquoise puddles, full of round yellow-green leaves.",
+			{
+				"season=Drizzle": "Light rain falls, and a soft, dim light settles over the reef, cooling the pinks to raspberry.",
+				"season=Clearance": "The light is bright and clear, and the whole reef blazes in pink, violet and lime.",
+				"season=Storm": "Heavy rain drums down in blue darkness, but the corals keep a smoldering magenta, as if seen at the bottom of the sea."
+			},
+			"It is a dreamlike place, beautiful and utterly strange, where it would be no surprise to see fish swim by."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Dead trees, blue-gray and twisted, as if every one of them had died in agony.",
+			"There is not a leaf on them.",
+			"Some are thick and contorted, bending over with bare limbs that end in points like horns and claws. Others are single tall spikes, curved like tusks, and massed together they bristle along the horizon like a wall of spears.",
+			"Here and there a trunk carries a patch of sickly yellow, the one warm color in the woods.",
+			"Pale, thorny brambles coil around the roots, and between them grow ferns of an eerie, frosty blue.",
+			"The open ground is dark blue-green turf and gray mud, scattered with small, pale blue leaves like fallen petals.",
+			"In places the remains of an old cobbled pavement show through in sweeping curves, proof that somebody once lived here.",
+			{
+				"season=Drizzle": "Light rain falls, and the light is gray and lifeless, with darkness gathering thick under the trees.",
+				"season=Clearance": "Clear light reaches the ground, but even in this mild season it is a cold, ghostly teal, like moonlight under water.",
+				"season=Storm": "Heavy rain beats down, and everything sinks into a deep midnight blue in which the bare branches gleam like bone."
+			},
+			"Everything about the land is mournful and hostile."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Gigantic flowers, blood red and ghostly gray, massed into a forest over earth the color of rust.",
+			"The blossoms are big enough to lie down in, and they grow so close together that from above they hide the woods beneath.",
+			"Whole stretches are crimson, with pointed petals shading to purple. Others are a pale, ashen lilac, every petal edged in cream, like roses made of old paper.",
+			"What holds them up is far less pretty: thick, gray, thorny stems that writhe along the ground like snakes, and straight trunks ringed like a stack of cups.",
+			"Around the roots are brambles, dark blue ferns and thin, dry plants with burnt-orange leaves.",
+			"The ground is bare, cracked clay in brick red, orange and dusty pink, with small stains of blue-gray like dried-up puddles.",
+			{
+				"season=Drizzle": "Light rain falls, and in the muted gray light the pale flowers look like ash and the red ones like velvet.",
+				"season=Clearance": "Warm, golden light brightens the land, the red flowers glow, and the pale ones turn creamy.",
+				"season=Storm": "Heavy rain falls in a dark, violet-blue gloom, the pale flowers turn the color of slate, and the reds deepen to wine."
+			},
+			"It is a lavish, beautiful place with something of a wound about it."
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"An ocean of soft, shaggy green, bamboo forest as far as the eye can see.",
+			"The trees all have the same gentle shape: a tall, drooping mop of long, narrow leaves, rounded at the top like a hooded cloak or a haystack, bright green above and darkening to deep blue-green at the hem.",
+			"Below the leaves, each stands on a cluster of thick, jointed canes in green, blue and yellowish tones.",
+			"Fans of fresh green fronds spread around the foot, as wide as the tree itself, and thin young shoots lean out between them.",
+			"The trees grow shoulder to shoulder, and the spaces in between are dark blue with shadow.",
+			"Open ground is cushioned with blue-green moss, swirled like thick paint, with streaks of orange-brown earth and slabs of blue-gray stone breaking through.",
+			"It is a lush, quiet, sheltering place, a forest you could imagine falling asleep in.",
+			{
+				"season=Drizzle": "Light rain falls, and in the soft light the leaves look cool, wet and silky.",
+				"season=Clearance": "The air is clear, and a warm light touches the treetops with yellow-green, above shadows of deep blue.",
+				"season=Storm": "Heavy rain hammers down, the edges of the forest vanish into blackness, and only the nearest leaves catch a cold, blue-green gleam."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"A deep, green, storybook forest, the kind where old tales begin.",
+			"Great round-headed trees rise on stout, gray, gnarled trunks with knotholes like eyes, their crowns so full and smooth that from above they look like a crowd of mossy boulders.",
+			"Pointed firs stand between them in ragged, layered skirts, some sweeping the ground, others high on bare, reddish trunks with broken branches.",
+			"Broad-leaved plants and bare little saplings fill the gloom around the roots.",
+			"The canopy is dense and dark, and the woods close in tightly around every clearing.",
+			"The open ground is inviting, with short, rich grass, worn patches of brown earth, and drifts of small blue flowers.",
+			"Here and there, the cobbles of an old road surface through the turf, mossy and uneven, then disappear under the trees.",
+			"It is a friendly land, though nobody could say what is standing just inside the tree line.",
+			{
+				"season=Drizzle": "Light rain falls, and a soft, gray light lies over the grass while the edges of the forest fade into shadow.",
+				"season=Clearance": "Mild, golden light warms the treetops and brings out the fresh green of the grass.",
+				"season=Storm": "Heavy rain beats down, the trees turn to blue-black shapes, and the clearings lie in a cold, dim blue."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"A living nightmare of a forest, where the trees have eyes and teeth.",
+			"Almost everything is blue-black and slick, rooted on thick, clawed feet like the arms of a starfish.",
+			"Some trees are pointed hoods, speckled like a night sky, and under many of the hoods is a face: huge, glassy eyes and a mouth hanging open in horror, or a pit of fangs.",
+			"Others are hunched humps covered in clusters of shiny black eyes, like a spider's.",
+			"And there are upright jaws, split open at the top and bristling with long needles.",
+			"In places whole groves of these jaws are corpse white, with raw red insides, and spiny flowers of blood red break out among the dark.",
+			"The ground is bruised purple and gray, veined with thin, pale roots, with rusty leaves, blue ferns and feathery tufts of icy white.",
+			{
+				"season=Drizzle": "Light rain falls, and a cold, watery blue light slides over the wet skins of the trees.",
+				"season=Clearance": "The light is clear, with a faint, rosy warmth, which only makes the black shapes of the trees easier to see.",
+				"season=Storm": "Heavy rain falls, and the forest is swallowed by darkness, leaving the clearings as small islands of cold blue light."
+			},
+			"The whole land watches, and hates what it sees."
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Giant mushrooms on cold, pale ground, a whole forest of them, in every shade of blue.",
+			"They are as big as trees, and pitted with black holes like old cheese.",
+			"Some have broad, ragged caps, some are flat as tables, and some open upward into funnels with bright blue, round-headed little fungi sprouting from inside.",
+			"Huge, pale beetles cling to many of the caps, their amber wings raised like autumn leaves, and those wings are the one warm note in the woods.",
+			"Here and there, clusters of thin gray spikes stab upward between the mushrooms.",
+			"The ground is hard and rocky, streaked in white, gray and turquoise like marble, or like a frozen marsh.",
+			"Crusts of golden-orange lichen spread across it, with small stains of green and blue.",
+			{
+				"season=Drizzle": "Light rain falls through a dim, blue-green light, and everything shines as if it had just been lifted out of water.",
+				"season=Clearance": "Clear, mild light brightens the open ground to a creamy, pale turquoise and the lichen to gold.",
+				"season=Storm": "Heavy rain lashes down, the mushrooms sink into midnight blue, and the bare ground gleams like ice."
+			},
+			"The land feels chilly, damp and utterly foreign, but quietly beautiful."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Weary and half ruined, a forest the color of old straw and ash.",
+			"The living trees are shaggy cones of long, drooping leaves, mustard and olive at the tip and darker underneath, like rough thatched roofs on thick, ash-white trunks.",
+			"All through them stand the dead ones: enormous, pale, hollow stumps, snapped off in a crown of splinters and gaping at the sky like broken chimneys.",
+			"Dark rocks lie around their roots, and in the cracks something glows a fierce red-orange, like embers that will not go out.",
+			"Ragged, yellow-edged weeds grow about the trunks.",
+			"The clearings are tired ground, with thin, yellowish grass and dull green moss, trails of rusty mud, and stretches of bare gray earth scraped into long streaks.",
+			"Tiny red sparks of color glint in the gray.",
+			{
+				"season=Drizzle": "Light rain falls in a flat, dusky light, and the woods fade to dull brown and charcoal.",
+				"season=Clearance": "The air is clear and warm, and the leaves turn a rich old gold, like a late autumn afternoon.",
+				"season=Storm": "Heavy rain pours down, the leaves go almost black, the dead wood turns violet-gray, and the embers burn bright in the dark."
+			},
+			"It is a scarred and melancholy land, worn out by use, with a fire smoldering somewhere beneath it."
+		]
+	}
+}

@@ -20,6 +20,7 @@
   <ItemGroup>
     <Compile Include="../src/UI/TypeAheadSearch.cs" LinkBase="UISources" />
     <Compile Include="../src/TextUtil.cs" LinkBase="UISources" />
+    <Compile Include="../src/Looks/LookText.cs" LinkBase="LooksSources" />
   </ItemGroup>
 
   <!-- The scanner's core (snapshot, search, navigation, the player's own categories, the square

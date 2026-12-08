@@ -181,7 +181,7 @@ namespace ATSAccessibility.Screens.Economy {
 					? GameData.Text("GameUI_TradeRoutesPopup_TownTooltip_Progress_Max")
 					: GameData.Text("GameUI_TradeRoutesPopup_TownTooltip_Progress_Text",
 						state.currentStandingValue, state.valueForLevelUp, MB.Settings.tradeCurrency.displayName.Text))
-				.WithControlDetails(slot);
+				.WithControlDetails(slot).WithLook(() => state);
 			b.AddItem(ControlNodes.Id(slot), node);
 
 			var extend = slot.extendButton;

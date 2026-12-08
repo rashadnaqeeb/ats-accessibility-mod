@@ -43,6 +43,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		protected override string Title(EmbarkScreen view) => view.biomName.text;
 
+		public override IEnumerable<object> LookThings { get { yield return View?.fieldPanel?.field?.Biome; } }
+
 		// Escape is left to the default: the cancel button while the game itself takes Escape there
 		// (its BackableButton), and nothing during the tutorial, when the game switches that off.
 
@@ -143,7 +145,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 			// A field of the sealed forest: the seal it stands by, and what closing it brings.
 			if (summary.sealIcon != null && GraphBuilderControls.Shown(summary.sealIcon))
 				b.Line(summary.sealTooltipTrigger, () => SealName(summary))
-					.WithDetails(Details.OfText(() => SealName(summary), summary.GetSealDesc));
+					.WithDetails(Details.OfText(() => SealName(summary), summary.GetSealDesc))
+					.WithLook(() => summary.sealIcon);
 			b.PopContext();
 		}
 

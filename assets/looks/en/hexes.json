@@ -1,0 +1,103 @@
+{
+	"Bay": {
+		"text": [
+			"Murky yellow-green lowland around a core of blue and teal hills.",
+			"Along all six sides the ground is smooth and olive gold, like a shore covered in seaweed, and it climbs gently toward the middle.",
+			"There the land crumples into sharp little ridges, deep sea blue in the hollows and paler on the crests.",
+			"Sometimes the blue lies in one solid knot of peaks, sometimes in two rough patches with yellow ground between them, and here and there it stains the land right out to the edge."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Bare, dark stone from edge to edge, the color of slate and storm clouds.",
+			"The ground is split by black cracks and gullies, with rough blocks of paler, blue-gray rock standing up between them like broken teeth.",
+			"A trace of dull green or a streak of yellow shows on some of the rocks, the only color here.",
+			"One stretch is low and cracked like a dried-up riverbed, another is folded into long, dark ledges, and another is heaped into a steep crown of pale peaks.",
+			"It is a hard, forbidding country."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"A dark, ragged volcano with a white fortress perched on its side, rising over the green land around it.",
+			"The crater at the top is a round pool of glowing orange-red lava, and streaks of the same fiery red run down the slopes between folds of black, gray and blue-green rock.",
+			"Just below the crater, a broad circular terrace juts from the mountainside over bright, mossy green ground, ringed by a low wall of pale stone like the rim of a dish.",
+			"The Citadel stands in the middle of the terrace: two tall, slim towers side by side, as straight as the prongs of a tuning fork, with a red emblem like a sprig of leaves between them.",
+			"Lower, blocky wings step down on either side, and a wide road curves out from the gate and parts in two.",
+			"Smaller hills of bare, wrinkled stone crowd the volcano's foot and fade into grass at the edges."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Dusky hills of purple and deep blue, like a sea floor left dry.",
+			"Low ridges wrinkle the middle of the land, gray-blue and bare, with light catching their sharp edges.",
+			"Around them the ground slopes down smoothly in soft, cloudy patches of color that melt into one another.",
+			"In some places dull violet covers almost everything. In others a strong ocean blue washes around the hills like water, or the two are blended evenly.",
+			"Everything is dim and dreamlike."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Night-blue mountains ringed with rusty brown earth, dark and brooding.",
+			"The heights in the middle are a deep, inky blue, so strong that it is almost violet, with cold, pale light along the crests.",
+			"Below them the land fades to the brown of dead leaves and old blood.",
+			"In some places the peaks form one tight knot or straggle across in two groups, and in others a single long ridge runs through the middle while blue and brown swirl around it like smoke.",
+			"No green shows anywhere."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Brick-red land, as if the ground itself were stained, with cold blue hills in the middle.",
+			"The red lies smooth and even along the edges, then rises into folds and small, steep ridges.",
+			"At the top the rock breaks through in slate blue and smoky violet, with patches of dark teal running down the gullies.",
+			"The hills are sometimes a long, rumpled range, sometimes one star-shaped cluster of peaks, and sometimes two smaller groups with red earth between them.",
+			"Warm ground and cold stone clash, beautiful and a little sinister."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Lush, dark green country, dappled with blots of deeper green like the crowns of trees.",
+			"The open ground is mossy, with warm touches of olive and gold, and blue water threads through it.",
+			"Its shape varies greatly.",
+			"Some of it is steep, with sharp, grassy peaks standing around a winding stream.",
+			"Some of it climbs to a high, rugged plateau of yellow-green crags, with a little water at its foot.",
+			"And some is almost flat, crossed by a bright blue river that branches like the veins of a leaf."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Fresh green slopes rising to a heart of misty blue mountains.",
+			"The edges are soft and grassy, painted in every green from lime to deep emerald, and they swell gently toward the middle.",
+			"There the rock comes through in low, crinkled peaks of blue-gray and teal, touched with violet where the light falls.",
+			"The peaks may huddle in a single cluster, lie in two scattered groups, or form one long ridge with streaks of brown and blue swirling through the green around it.",
+			"It is a calm and inviting landscape."
+		]
+	},
+	"Sealed Biome": {
+		"text": [
+			"Deep indigo mountains in a rim of dark brown earth, like a bruise on the map.",
+			"The middle is a tangle of low, sharp ridges, blue-black in the folds, with only a thin gleam of gray on the highest edges.",
+			"Farther out the blue gives way in smoky patches to dull, reddish brown.",
+			"The ridges can bunch together in one mass, spread out in two rough groups, or rise to one long crest with streaks of brown and blue curling away from it.",
+			"The whole country feels shadowy and secretive."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Cold, blue-green highland, as dim and drowned-looking as the bottom of a pond.",
+			"Everything is one family of color, from dark slate to pale sea green, with a hint of lilac on the rocky crests.",
+			"Smooth, damp slopes climb from the edges to crumpled ridges in the middle.",
+			"In many places the ground around them is pocked with round, dark holes packed close together like a honeycomb or a sponge.",
+			"Elsewhere there are only bare folds of misty blue rock.",
+			"The feeling is bleak, silent and wet."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Scorched, rust-colored land around a crest of ash-gray rock.",
+			"The low ground is blotched with burnt orange, ocher and dark reddish brown, like old iron.",
+			"Gray spreads over it from the middle, where bare, jagged hills stand up the color of cinders.",
+			"Some stretches are mostly charcoal, with a glow of orange along one side.",
+			"Others are more broken, with a greenish tinge to the stone, and in a few a single pale ridge rises among swirls of orange, with pools of startling bright blue beside it."
+		]
+	}
+}

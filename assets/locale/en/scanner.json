@@ -57,6 +57,7 @@
 	"scanner.bind.search": "Scanner: search by name",
 	"scanner.bind.info": "Scanner: quick info on entry",
 	"scanner.bind.details": "Scanner: details of entry",
+	"scanner.bind.look": "Scanner: describe what entry looks like",
 
 	"scanner.settlement.buildings": "@GameUI_WikiPopup_Buildings Buildings",
 	"scanner.settlement.construction": "Construction Sites",

@@ -48,7 +48,8 @@ namespace ATSAccessibility.Screens.Meta {
 			b.Dropdown(picker.dropdown, () => Title(picker)).WithControlDetails(picker);
 			b.Text(picker.modifierText);
 			b.Dropdown(popup.biomePanel.dropdown, () => Title(popup.biomePanel))
-				.WithDetails(Details.OfText(() => popup.biomePanel.GetBiome().displayName.Text, () => popup.biomePanel.GetBiome().description.Text));
+				.WithDetails(Details.OfText(() => popup.biomePanel.GetBiome().displayName.Text, () => popup.biomePanel.GetBiome().description.Text))
+				.WithLook(popup.biomePanel.GetBiome);
 			b.TextField(popup.seedPanel.input, () => Title(popup.seedPanel));
 			b.Button(popup.seedPanel.button, () => Loc.T("meta.training.random_seed")).WithResult(() => popup.seedPanel.input.text);
 

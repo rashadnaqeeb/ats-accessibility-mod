@@ -64,6 +64,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			node.With(new NodeAnnouncement(() => GameMB.GameContentService.NewBuildings.Contains(model) ? Loc.T("settlement.build.new") : null));
 			// Why the game will not build it (its limit is reached), after "disabled".
 			node.With(new NodeAnnouncement(() => model.CanConstruct() ? null : model.GetConstructionBlockDesc()));
+			node.Look = () => model;
 			var details = Details.Of(model);
 			node.OnDetails = () => {
 				GameMB.GameContentService.NewBuildings.Remove(model); // as the pointer over the slot does

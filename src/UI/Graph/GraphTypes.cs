@@ -129,6 +129,10 @@ namespace ATSAccessibility.UI.Graph
         /// behavior (speak, or open the drill-in details reader), so the core stays game-agnostic.</summary>
         public Action OnDetails;
 
+        /// <summary>Optional. The thing the look key (F2) describes here. Null = the one
+        /// <see cref="OnDetails"/> is about.</summary>
+        public Func<object> Look;
+
         /// <summary>Optional. Value adjust (a slider, a number): sign is -1 (decrease) / +1 (increase),
         /// large requests a coarse step. Left and Right call it (Shift for large), with priority over any
         /// navigation, so a node that adjusts never sits in a table row.</summary>

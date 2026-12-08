@@ -1,0 +1,102 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Her head is turned slightly away, and she gives a cold sidelong glare, brow furrowed and lips pressed tight."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"She scowls straight ahead, her brow drawn down hard and her lips parted on a sharp word."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"She is shouting, her mouth wide open and her eye blazing under a fierce frown."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"She looks sidelong with her teeth clenched and bared, her whole face tight with anger."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"She is laughing out loud, her eye squeezed shut and her mouth open in a broad, delighted grin."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"She looks at you calmly, with a small, knowing, closed-lipped smile."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"She smiles easily, her lips a little parted, as if chatting with a friend."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Her head is turned to the side, and she glances across with a faint, quiet smile and a raised eyebrow."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"She tilts her head and smiles warmly, her eye soft and a little narrowed."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"She looks at you from under a lowered eyelid with a confident, satisfied smile."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"She beams with pride, her eye closed and her smile wide, while little gold stars twinkle around her head."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Her brow is creased with worry, her eyelid droops, and the corners of her mouth turn down."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"She looks pained, her brow pinched upward and her lips parted as if searching for something kind to say."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Her eye is wide open and her eyebrow high, and she smiles in happy surprise."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"She stares in alarm, her eye wide, her eyebrow raised and her lips parted."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Her head is turned and slightly bowed, and she gazes down at nothing, serious and deep in thought."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Her head is turned and slightly bowed, and her eye is closed, as if she were remembering something."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Her head is turned and slightly bowed, but she looks up from under a raised eyebrow, thoughtful and a little wistful."
+		]
+	},
+	"body": {
+		"text": [
+			"A striking woman with the bearing of a seasoned warrior.",
+			"Her long, wavy hair is blue-green, like weathered copper, and it tumbles past her shoulders and falls across part of her face.",
+			"Under it, a rough red scar like scales or an old burn covers the skin around her right eye, which is closed, while her left eye is a clear, pale blue.",
+			"A huge armored plate guards her right shoulder, made from the steel-blue skull of some beast, with round black eye sockets and a pointed snout.",
+			"Above the skull bristles a thick collar of feathers, dark red at the tips and blazing orange at her throat.",
+			"A heavy crimson cloak hangs from that shoulder to below her waist, and beneath it she wears a fitted dark blue tunic, brown leather edged with gold, and long brown gloves."
+		]
+	}
+}

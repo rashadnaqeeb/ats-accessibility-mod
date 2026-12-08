@@ -338,6 +338,12 @@ namespace ATSAccessibility.UI.Controls {
 			return node;
 		}
 
+		/// <summary>What the look key (F2) describes on a node whose details are not about a thing.</summary>
+		public static NodeVtable WithLook(this NodeVtable node, Func<object> thing) {
+			node.Look = thing;
+			return node;
+		}
+
 		/// <summary>What the game's tooltip on an object says about a node. One paragraph, such as what a
 		/// button does, is the node's description: spoken with it, under the player's Description
 		/// setting. Space opens the whole tooltip, which is where a longer one is read.</summary>

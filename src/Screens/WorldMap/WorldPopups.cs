@@ -105,6 +105,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 	public sealed class WorldEventScreen: PopupScreen<WorldEventPopup> {
 		public WorldEventScreen() : base(title: p => p.nameText, close: p => p.hideButton) { }
 
+		public override IEnumerable<object> LookThings { get { yield return View?.worldEvent?.model; } }
+
 		protected override void Build(GraphBuilder b, WorldEventPopup popup) {
 			b.BeginStop("event");
 			b.Text(popup.description);
@@ -125,6 +127,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 	/// cycle effects it gives. OK, or Escape, closes it and takes them.</summary>
 	public sealed class WorldEventRewardsScreen: PopupScreen<WorldEventRewardsPopup> {
 		public WorldEventRewardsScreen() : base(title: p => p.header, close: p => p.hideButton) { }
+
+		public override IEnumerable<object> LookThings { get { yield return View?.model; } }
 
 		protected override void Build(GraphBuilder b, WorldEventRewardsPopup popup) {
 			b.BeginStop("result");
@@ -258,6 +262,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				}
 				b.Toggle(slot.toggle, () => seal.label.text)
 					.WithDetails(Details.OfText(() => seal.label.text, seal.GetTooltipDesc))
+					.WithLook(() => seal.model)
 					.WithRefusal(() => seal.IsInteractable() ? null : seal.GetTooltipDesc());
 			}
 			b.PopContext();
@@ -325,7 +330,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 			Begin(b, "rewards", panel);
 			if (panel.sealRewardsContent.activeInHierarchy) {
 				b.Line(panel.sealTooltipTrigger, panel.GetSealTooltipHeader)
-					.WithDetails(Details.OfText(panel.GetSealTooltipHeader, panel.GetSealTooltipDesc));
+					.WithDetails(Details.OfText(panel.GetSealTooltipHeader, panel.GetSealTooltipDesc))
+					.WithLook(() => panel.sealIcon);
 				foreach (var slot in panel.sealRewards) b.Currency(slot);
 			}
 			b.Line(panel.sealFragments, () => WorldReadouts.Fragments(panel.sealFragments.counter.text))

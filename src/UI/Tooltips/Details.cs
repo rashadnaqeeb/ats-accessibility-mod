@@ -47,13 +47,42 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>Open the details of a thing now: speak a single plain line, or open the reader
 		/// on the focused screen.</summary>
 		public static void Open(object thing) {
+			if (_seeking) {
+				if (_behind == null) _behind = thing;
+				return;
+			}
 			var renderer = DetailsRenderers.For(thing);
 			if (renderer == null) {
 				if (Present(thing)) Main.Log?.Log("[details] no renderer for " + thing.GetType().FullName);
 				Tts.Speak(Loc.T("common.nav.no_details"), interrupt: true);
 				return;
 			}
-			OpenPage(Source(thing));
+			OpenPage(Source(thing), thing);
+		}
+
+		/// <summary>What the node whose details are being opened looks like, where it says so itself
+		/// (<see cref="NodeVtable.Look"/>): its page is about the same thing.</summary>
+		internal static object OpenedFrom;
+
+		private static bool _seeking;
+		private static object _behind;
+
+		/// <summary>The thing whose details an action would open, without opening them: what a node is
+		/// about, for the key that says how it looks (<see cref="Looks.Look"/>). Null when the action
+		/// opens no thing's details.</summary>
+		public static object Behind(Action details) {
+			_seeking = true;
+			_behind = null;
+			try {
+				details?.Invoke();
+				return _behind;
+			} catch (Exception e) {
+				Main.Log?.Error("[details] looking behind a details action threw: " + e);
+				return null;
+			} finally {
+				_seeking = false;
+				_behind = null;
+			}
 		}
 
 		/// <summary>What writes the details of a thing. A thing destroyed while its page is open
@@ -73,7 +102,10 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>Open a page of lines written by <paramref name="source"/>, which runs again
 		/// twice a second while the page is open. For the rare screen whose details are not one thing; prefer
 		/// <see cref="Open(object)"/>.</summary>
-		public static void OpenPage(Action<DetailsDoc> source) {
+		public static void OpenPage(Action<DetailsDoc> source) => OpenPage(source, null);
+
+		private static void OpenPage(Action<DetailsDoc> source, object thing) {
+			if (_seeking) return;
 			bool failed = false;
 			var doc = DetailsLines.Run(source, ref failed);
 			// Nothing, or nothing but the thing's own title (the name the player was already on):
@@ -95,7 +127,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			// Opening answers a key: the page's first line is not kept waiting behind whatever was
 			// being read.
 			Tts.Stop();
-			host.PushChild(new DetailsScreen(source, doc));
+			host.PushChild(new DetailsScreen(source, doc, OpenedFrom ?? thing));
 		}
 
 		/// <summary>Speak a thing's quick info at once (<see cref="DetailsRenderer.Quick"/>), with no page

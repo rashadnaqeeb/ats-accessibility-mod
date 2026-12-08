@@ -33,6 +33,14 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public override object InitialFocusStop => "content";
 
+		public override IEnumerable<object> LookThings {
+			get {
+				if (View == null) yield break;
+				if (Trading(View)) yield return View.visit;
+				else yield return View;
+			}
+		}
+
 		private static bool Trading(TraderPanel panel) => panel.tradeContent.activeInHierarchy;
 
 		protected override string Title(TraderPanel panel)

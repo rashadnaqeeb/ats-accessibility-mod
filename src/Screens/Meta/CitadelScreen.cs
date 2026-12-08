@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
@@ -25,6 +26,8 @@ namespace ATSAccessibility.Screens.Meta {
 		// Once Close is pressed the game greys it and fades out for a second.
 		protected override bool IsShown(CapitalHUD view) => view.gameObject.activeInHierarchy && view.closeButton.interactable;
 
+		public override IEnumerable<object> LookThings { get { yield return new Looks.LookKey("city/whole view"); } }
+
 		protected override string Title(CapitalHUD view) => Loc.T("meta.citadel.title");
 		protected override Component CloseControl(CapitalHUD view) => view.closeButton;
 
@@ -45,7 +48,7 @@ namespace ATSAccessibility.Screens.Meta {
 			b.BeginStop("city").PushContext(Loc.T("meta.citadel.city"), Loc.T("common.role.list"));
 			foreach (var structure in MB.Settings.capitalStructures)
 				b.Line("structure:" + structure.Name, () => Spoken.Join(structure.displayName.Text,
-						GameData.Text("WorldUI_CapitalStructure_Level", WorldMB.CapitalService.GetStructureLevel(structure))));
+						GameData.Text("WorldUI_CapitalStructure_Level", WorldMB.CapitalService.GetStructureLevel(structure)))).WithLook(() => structure);
 			b.PopContext();
 
 			b.BeginStop("buttons");

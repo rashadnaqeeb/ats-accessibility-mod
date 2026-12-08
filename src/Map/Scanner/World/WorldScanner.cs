@@ -45,6 +45,8 @@ namespace ATSAccessibility.Map.Scanner {
 
 		protected override void MoveCursor(ScanPos position) => HexMap.Cursor.JumpTo(Cube(position), announce: false);
 		protected override string Describe(ScanPos position) => HexReadout.Describe(Cube(position));
+		protected override void PlaceLook(ScanPos position) => HexMap.SayLook(HexInfo.At(Cube(position)));
+
 		protected override void PlaceDetails(ScanPos position, bool quick) {
 			var hex = HexInfo.At(Cube(position));
 			if (quick) HexMap.SayInfo(hex);

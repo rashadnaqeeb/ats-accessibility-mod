@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"A jagged rune in bright lime green, with a soft green glow.",
+			"A thick, broken ring curls open at the right, a hooked blade juts out at the top corner, and a small loose diamond floats in the gap."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Sky blue and glowing, a spiky rune shaped a little like a leaping beast, all hooks and curved points.",
+			"A deep, round bite is taken out of its lower right side."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"A sharp-cornered ring of deep cobalt blue, in a violet glow.",
+			"The ring does not quite close: at the upper right, two long points reach toward each other like pincers."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Blood red and menacing, a heavy rune like a pair of ragged horns rising from one base.",
+			"Two small red dots float one above the other between the horns, and a curved splinter hangs apart at the lower right."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"A tall, vivid purple rune, with two long spikes at the top like upright ears.",
+			"Below them it splits into two legs, one long and one short, and a separate curl like a comma nestles between them."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"An angular, open claw of pale silver, coming to a point at the bottom, in a deep pink glow.",
+			"Its two sharp tips lean in toward each other at the top, almost closing the ring."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"A bold golden rune with a fiery orange glow.",
+			"It stands like an arch on two legs, the left one thin and pointed and the right one broad and curved like an axe blade, with a small loose shard at the upper left."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"An icy white rune in a cold blue glow, like a gateway built of blades.",
+			"Two long legs taper to needle points, and the crossbar above them sags in the middle and sweeps up at both ends like horns."
+		]
+	}
+}

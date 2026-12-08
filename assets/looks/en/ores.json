@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"A heap of dark, heavy boulders, some nearly black and some a dull gray-green.",
+			"The black ones are the coal, glossy and rippled, with a midnight blue sheen wherever the light catches them.",
+			"Plain gray-green rocks, rounded and veined with darker lines, are jumbled in among them.",
+			"A few narrow, pointed stones of both kinds stand upright in the pile like blunt teeth."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"A cluster of slate blue boulders bursting with bright orange metal.",
+			"Thick, pointed crystals of copper push up between the rocks like a crop of orange flames, streaked here and there with green tarnish.",
+			"The biggest boulders are coated in the same warm copper, rippled and gleaming on top and fading to dark stone in bands near the ground.",
+			"Smaller plain blue stones are scattered around the edge."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Big pale boulders and stubby white crystals, crowded together among dark blue stones.",
+			"The salt is a soft, chalky white with gray shadows and faint yellow veins, like marble.",
+			"It covers the tops of the largest rocks as snow would, and gives way to dark blue bands lower down.",
+			"Smooth, pointed crystals as thick as tree stumps stand between them, and small blue rocks fill the gaps."
+		]
+	}
+}

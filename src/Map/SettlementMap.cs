@@ -99,6 +99,12 @@ namespace ATSAccessibility.Map {
 			if (tile != null) UI.Tooltips.Details.Open(DetailsThing(tile));
 		}
 
+		/// <summary>F2 on a tile: how what stands there looks, else the land around it. Under fog that
+		/// is the land too.</summary>
+		public static void SayLook(TileInfo tile) {
+			if (tile != null) Looks.Look.Say(new[] { DetailsThing(tile), GameMB.Biome });
+		}
+
 		// ---- placement: the build menu's way into the map ----
 
 		private static Func<BuildingModel, bool> _placement;
@@ -133,6 +139,7 @@ namespace ATSAccessibility.Map {
 			public const string ToggleCoordinates = "settlement.cursor.toggleCoordinates";
 			public const string Home = "settlement.cursor.home";
 			public const string Details = "settlement.tile.details";
+			public const string Look = "settlement.tile.look";
 			public const string Info = "settlement.tile.info";
 			public const string Activate = "settlement.tile.activate";
 			public const string Pause = "settlement.time.pause";
@@ -164,6 +171,7 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Details, "map.bind.tile.details", () => OpenDetails(Cursor.Tile))
 				.AddBinding(Key.I, shift: true).AddBinding(Key.F1);
 			Keys.Register(Actions.Info, "map.bind.tile.info", () => SayInfo(Cursor.Tile)).AddBinding(Key.I);
+			Keys.Register(Actions.Look, "common.bind.look", () => SayLook(Cursor.Tile)).AddBinding(Key.F2);
 			Keys.Register(Actions.Activate, "map.bind.tile.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
 

@@ -57,6 +57,7 @@ These work the same in every menu, window and panel.
 - Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down. In a window with only one thing to press, Enter works from any line. With nothing to press, it closes the window.
 - Backspace: the game's right click, where it has one. For example, it takes a worker out of a slot.
 - Space or F1: read the details of what you are on.
+- F2: hear what it looks like.
 - Home and End: first and last item.
 - Ctrl+Up and Ctrl+Down: jump between the headings of a list, such as Video and Sound in the options.
 - Escape: back, or close.
@@ -66,6 +67,10 @@ These work the same in every menu, window and panel.
 Space opens the details as a list of lines. Many lines name another thing, such as a good in a recipe or a building in an effect. Press Space on such a line to read that thing too. Escape goes back one step.
 
 This works for goods, buildings, recipes, effects, species, orders, glade events, traders and more, wherever they appear.
+
+### Descriptions
+
+F2 describes what something looks like, such as a building, villager, good, trader or world event. It works in every menu and on both maps. A standing building is described as it looks at that moment: upgraded, at work, in the storm or half built. On a line with no look of its own, F2 describes what the window is about, or the character shown in it. The descriptions are only in English so far.
 
 ### Finding by typing
 
@@ -96,6 +101,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 - Ctrl+arrows: skip to the next different tile, and say how many tiles that was.
 - I: quick info on what is on the tile, such as construction progress, workers, or the charges left in a resource.
 - Shift+I or F1: its full details.
+- F2: what it looks like. On empty ground, what the land looks like in this season.
 - Enter: open what is on the tile. On a tree, start marking trees.
 - K: your coordinates. The Ancient Hearth is 0, 0.
 - Alt+K: read coordinates with every tile, or stop.
@@ -228,6 +234,7 @@ The scanner finds things on the settlement map and on the world map. Things are 
 - Backspace: put the cursor back where it was. This also works after a bookmark or an event jump.
 - End: distance and direction.
 - Alt+I: quick info, without moving. Alt+Shift+I: full details.
+- Alt+F2: what it looks like.
 - Ctrl+F: search by name. Type, then press Enter. The results are a category of their own until you change category.
 
 "3e, 5n" means 3 tiles east and 5 north. A setting gives the words in full.
@@ -334,6 +341,7 @@ The world map is made of hexes. The arrow keys do not move on it.
 - Numpad 7, 8, 9, 1, 2 and 3: the same directions. Numpad 5 reads the hex you are on.
 - Enter: choose the hex, to embark or to open what is there. If you cannot settle there, the mod says why.
 - I: read what the hex offers. Shift+I: the same as a page of details.
+- F2: what the hex looks like.
 - H: whether you can embark here, and the way to your last town.
 - K: the way to the Smoldering City, or your coordinates if you have them read.
 - Alt+K: read coordinates with every hex, or stop.
@@ -362,7 +370,7 @@ Enter on a hex in range opens the embark screen. Tab through it:
 
 ### The Smoldering City
 
-Upgrades, deeds, your home and the rest are in its first part. In Upgrades, Right opens a structure. Enter on an upgrade picks it and moves to Buy, and Enter there buys it.
+Upgrades, deeds, your home and the rest are in its first part. In your home, Tab goes from the conversation to the room and its decorations. In Upgrades, Right opens a structure. Enter on an upgrade picks it and moves to Buy, and Enter there buys it.
 
 ### Training expedition
 

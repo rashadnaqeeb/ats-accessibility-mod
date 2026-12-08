@@ -17,9 +17,15 @@ namespace ATSAccessibility.UI.Tooltips {
 
 		/// <param name="written">The lines the source has just written, when the caller already
 		/// ran it to see what there is to open.</param>
-		public DetailsScreen(Action<DetailsDoc> source, DetailsDoc written = null) {
+		/// <param name="thing">What the page is about, when it is one thing.</param>
+		public DetailsScreen(Action<DetailsDoc> source, DetailsDoc written = null, object thing = null) {
 			_lines = new DetailsLines(source, written);
+			_thing = thing;
 		}
+
+		private readonly object _thing;
+
+		public override IEnumerable<object> LookThings { get { yield return _thing; } }
 
 		public override string Key => "overlay.details";
 		// No screen name: opening lands on the first line, which is the thing's name.
@@ -153,6 +159,8 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (line.Links.Count > 0) {
 				node.OnDetails = () => Follow(line);
 				node.OnActivate = node.OnDetails;
+				// Of several things a line names, the first with a look.
+				node.Look = () => line.Links.Find(link => Looks.Look.Of(link.Thing) != null)?.Thing;
 			}
 			return node;
 		}

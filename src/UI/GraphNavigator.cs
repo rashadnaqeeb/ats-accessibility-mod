@@ -430,14 +430,27 @@ namespace ATSAccessibility.UI {
 					return true;
 				case "ui.back":
 					return Screen != null && Screen.InvokeAction(ActionIds.Back);
+				case "ui.look":
+					if (_graph?.CurrentNode == null) return false;
+					Looks.Look.Say(LookThings(_graph.CurrentNode.Vtable));
+					return true;
 				case "ui.details":
 					if (_graph?.CurrentNode == null) return false;
-					if (_graph.CurrentNode.Vtable.OnDetails != null) _graph.Details();
-					else Speak(Loc.T("common.nav.no_details"), interrupt: true);
+					if (_graph.CurrentNode.Vtable.OnDetails != null) {
+						Tooltips.Details.OpenedFrom = _graph.CurrentNode.Vtable.Look?.Invoke();
+						try { _graph.Details(); } finally { Tooltips.Details.OpenedFrom = null; }
+					} else Speak(Loc.T("common.nav.no_details"), interrupt: true);
 					return true;
 				default:
 					return false;
 			}
+		}
+
+		// What the focused line is about, then what its screen is, then the screen that one is over.
+		private IEnumerable<object> LookThings(NodeVtable node) {
+			yield return node.Look != null ? node.Look() : Tooltips.Details.Behind(node.OnDetails);
+			for (var screen = Screen; screen != null; screen = screen.ParentScreen)
+				foreach (object thing in screen.LookThings) yield return thing;
 		}
 
 		private static GraphDir ToDir(NavDirection dir) {

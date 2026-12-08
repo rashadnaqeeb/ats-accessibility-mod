@@ -27,7 +27,8 @@ namespace ATSAccessibility.Screens.Meta {
 			b.Text(popup.descText);
 			b.Text(popup.timeLeft);
 			b.Line(popup.biomeText, () => Loc.T("meta.biome_is", new { name = popup.biomeText.text }))
-				.WithDetails(Details.OfText(() => popup.GetBiome().displayName.Text, () => popup.GetBiome().description.Text));
+				.WithDetails(Details.OfText(() => popup.GetBiome().displayName.Text, () => popup.GetBiome().description.Text))
+				.WithLook(popup.GetBiome);
 			// The slots hold only a picture, so the species come from the challenge they were filled from.
 			// A challenge may name fewer than a settlement has; the game shows question marks for the rest.
 			var species = popup.challange.initialVillagers.Distinct().ToList();

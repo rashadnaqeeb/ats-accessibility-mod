@@ -352,7 +352,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static void Land(GraphBuilder b) {
 			if (MB.TutorialService.IsAnyTutorial(GameMB.Biome)) return;
 			b.BeginGroup(LandId, GraphNodes.Group(() => GameMB.Biome.displayName.Text, searchInside: true)
-				.WithDetails(Details.OfText(() => GameMB.Biome.displayName.Text, () => GameMB.Biome.description.Text)));
+				.WithDetails(Details.OfText(() => GameMB.Biome.displayName.Text, () => GameMB.Biome.description.Text)).WithLook(() => GameMB.Biome));
 			if (b.IsExpanded(LandId)) {
 				b.Line("settlement:status:soil", () => Loc.T("settlement.status.soil", new {
 					soil = GameMB.FitnessService.NoGrassOnMap() ? Loc.T("settlement.status.soil.none") : GameMB.Biome.soilGrade.Text }));

@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"A flame carved from pale, veined stone, on a vivid blue ground.",
+			"Its lower edge is sliced off along a jagged line, and zigzags like lightning bolts run beneath it and down the side."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"A flame carved from pale, veined stone, on a bright green ground.",
+			"Its middle is hollowed out in the shape of a spiky plant, and curved thorns and tendrils curl around it."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"A flame carved from pale, veined stone, on a burnt orange ground.",
+			"Three sharp spikes cut up into it from below, the middle one by far the tallest, and the tip of a stone pyramid stands underneath."
+		]
+	}
+}

@@ -1,10 +1,13 @@
+using System.Collections.Generic;
 using System.Linq;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
 using Eremite.Controller;
 using Eremite.Intro;
 using Eremite.Narration.UI;
+using Eremite.WorldMap;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -13,7 +16,8 @@ namespace ATSAccessibility.Screens.Meta {
 	/// The player's home in the citadel (the game's HomePopup): a conversation. The first line is
 	/// what is being said; Enter on it goes on, where there is more. When the game asks for an
 	/// answer, the answers follow it and focus lands on the first. The conversation is left by an
-	/// answer, as in the game, which refuses Escape here.
+	/// answer, as in the game, which refuses Escape here. Tab goes to the room: the decorations the
+	/// player has won, which the game shows around the one who speaks.
 	/// </summary>
 	public sealed class HomeScreen: PopupScreen<HomePopup> {
 		public HomeScreen() : base(titleKey: "meta.home.title") { }
@@ -34,10 +38,36 @@ namespace ATSAccessibility.Screens.Meta {
 			else b.AddItem(speech, GraphNodes.Text(() => Speech(npc)).WithLiveName());
 			b.PopContext();
 
-			if (!GraphBuilderControls.Shown(npc.branchPanel)) return;
-			foreach (var slot in npc.branchPanel.slots)
-				// The answer goes away with its list: back to what is said next.
-				b.Button(slot.button, () => slot.text.text).Pressing(slot.button, () => MetaParts.Focus(npc.button));
+			if (GraphBuilderControls.Shown(npc.branchPanel))
+				foreach (var slot in npc.branchPanel.slots)
+					// The answer goes away with its list: back to what is said next.
+					b.Button(slot.button, () => slot.text.text).Pressing(slot.button, () => MetaParts.Focus(npc.button));
+
+			b.BeginStop("room");
+			b.Line("home:room", () => Loc.T("meta.home.title")).WithLook(() => Room);
+			foreach (var decoration in Decorations(popup))
+				b.Line("home:" + decoration.Name, () => decoration.displayName.Text)
+					.WithDetails(Details.OfText(() => decoration.displayName.Text, () => decoration.description.Text))
+					.WithLook(() => decoration);
+		}
+
+		public override IEnumerable<object> LookThings {
+			get {
+				yield return View?.npcPanel;
+				yield return Room;
+			}
+		}
+
+		private static readonly Looks.LookKey Room = new Looks.LookKey("home/Empty room");
+
+		// The ones the game shows. Of a set, such as the uniforms, that is the best one won.
+		private static IEnumerable<CapitalHomeDecorationModel> Decorations(HomePopup popup) {
+			foreach (var decoration in popup.decorations) {
+				if (decoration is HomeDecoration one && one.gameObject.activeSelf) yield return one.model;
+				if (decoration is HomeDecorationSet set)
+					foreach (var element in set.elements)
+						if (element.gameObject.activeSelf) yield return element.model;
+			}
 		}
 
 		private static string Shown(TMPro.TMP_Text text) => GraphBuilderControls.Shown(text) ? text.text : null;

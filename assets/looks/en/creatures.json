@@ -1,0 +1,77 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "A fat, round bud, gray-blue and faintly sinister, like a giant blueberry or poppy head.",
+				"storm=yes": "A monstrous flower, wide open, beautiful from behind and horrible from the front, with a fanged mouth at its heart."
+			},
+			{
+				"storm=no": "The shell is made of tightly closed petals, with fine seams between them and rows of pale, raised chevrons that look like veins or fish bones.",
+				"storm=yes": "The petals are long and pointed, like a lily's, and their deep blue tips curl outward like tentacles."
+			},
+			{
+				"storm=no": "At the top, the dark blue petal tips curl outward into a little crown of stubby horns.",
+				"storm=yes": "On the outside the petals are a silvery gray-violet, with rows of pale, raised chevrons that look like veins or fish bones."
+			},
+			{
+				"storm=no": "Between the horns is a small gap, and something red and turquoise glints inside.",
+				"storm=yes": "Inside, the petals are soft violet, and each one is marked with a cluster of turquoise spots ringed in blood red, so that the flower stares back like a many-eyed beast."
+			},
+			{
+				"storm=yes": "In the middle, thick violet lips part around a dark throat, with curved ivory fangs sticking out at all angles and something glossy and blue coiled between them like a tongue."
+			},
+			{
+				"storm=no": "Beneath the bud, five broad, pointed leaves spread out in a star, green in the middle and edged in sickly yellow.",
+				"storm=yes": "Only the tip of a green leaf shows beneath the great bloom."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"A lanky metal giant in battered blue-green armor, with a cannon where its chest should be.",
+			"Its flared top hat is really an open funnel, brimming with bright turquoise water.",
+			"Below its brim is a narrow mask, like a knight's visor drawn down to a point, with two round, glowing green eyes.",
+			"The stubby cannon barrel juts straight out from the body.",
+			"Broken planks are wedged around the neck and strapped to the forearms, and a jagged metal plate rises from each shoulder.",
+			"The arms end in thick jointed fingers, and the thin legs widen into riveted shin guards.",
+			"On its back is a big round boiler of blue and copper metal, with hooked pipes curling around it like claws."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Half kitten, half shark, and thoroughly pleased with itself.",
+			"The smooth, furless body is golden orange with darker rust-colored smudges, and the chin, throat and belly are white.",
+			"A wide head carries two small ears shaped like fins, and big pale blue eyes with dark, winged corners, as if lined with makeup.",
+			"Brown freckles dot the cheeks, a row of gill slits curves behind each one, and the broad mouth turns up in a sly little smile.",
+			"A tall, sharp shark fin stands up between the shoulders.",
+			"Four sturdy legs darken to chocolate brown at the bottom, like socks, and end in big round paws.",
+			"The thick tail swings out behind and spreads into the two pointed lobes of a shark's tail."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"A squat, open-topped wagon with spidery metal limbs, like a mine cart crossed with a crab.",
+			"A thick rim of dented blue-gray metal runs around the top, on four sturdy corner posts.",
+			"Uneven orange-brown planks are nailed across the sides, leaving a ragged gap between them, and neat upright boards close the back.",
+			"The front is open and dark like a mouth, with two curved metal bands across the top for lips.",
+			"Out of it come four thin, jointed arms, each ending in a single long, curved claw. One reaches up past the rim, and three dangle low in front.",
+			"The cart rides on four small, chunky, eight-sided wheels, set well out from the body."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"A tall walking machine of scuffed blue-green metal, with a huge circular saw in place of its left hand.",
+			"The saw hangs almost to the ground, a bright steel disc with long, hooked teeth, half covered by a heavy rounded guard.",
+			"The other arm ends in thick metal fingers, its wrist wrapped in splintered planks.",
+			"A tall, flared funnel of turquoise water sits on its head like a top hat, and round green eyes glow below the brim in a pointed iron mask.",
+			"The chest is a round iron pot with a row of slots, like the grille of a helmet.",
+			"A round boiler of blue and copper metal rides on its back, bristling with spiky pipes, and the skinny legs wear riveted shin guards."
+		]
+	}
+}

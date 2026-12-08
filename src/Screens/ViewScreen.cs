@@ -69,6 +69,15 @@ namespace ATSAccessibility.Screens {
 		/// such subject.</summary>
 		protected virtual object Subject(T view) => null;
 
+		// The building or creature a panel shows, else the figure drawn in the window.
+		public override IEnumerable<object> LookThings {
+			get {
+				if (View == null) yield break;
+				yield return Subject(View);
+				yield return View;
+			}
+		}
+
 		/// <summary>The control Escape presses. The default is the button the game presses on
 		/// Escape for this view, when it has one.</summary>
 		protected virtual Component CloseControl(T view) => BackButtonOf(view);

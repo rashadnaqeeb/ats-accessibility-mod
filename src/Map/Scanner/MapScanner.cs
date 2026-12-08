@@ -52,6 +52,9 @@ namespace ATSAccessibility.Map.Scanner {
 		/// details key gives there.</summary>
 		protected abstract void PlaceDetails(ScanPos position, bool quick);
 
+		/// <summary>Say how the place an entry is at looks, as the map's own key does there.</summary>
+		protected abstract void PlaceLook(ScanPos position);
+
 		/// <summary>The beep's scale on this map: steps to the side for full pan, steps up per semitone.</summary>
 		protected abstract void BeepScale(out double panSteps, out double stepsPerSemitone);
 
@@ -163,7 +166,20 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		/// <summary>Details of the entry the scanner is on, without moving the cursor.</summary>
-		private void Details(bool quick) {
+		private void Details(bool quick) => WithEntry(entry => {
+			// A backend whose things are not what stands on a tile gives its own details.
+			if (entry.Backend is IScanDetails own && own.Details(entry, quick)) return;
+			PlaceDetails(entry.Position, quick);
+		});
+
+		/// <summary>How the entry the scanner is on looks, without moving the cursor.</summary>
+		private void SayLook() => WithEntry(entry => {
+			object thing = entry.Backend is IScanDetails own ? UI.Tooltips.Details.Behind(() => own.Details(entry, quick: false)) : null;
+			if (thing != null) Looks.Look.Say(new[] { thing });
+			else PlaceLook(entry.Position);
+		});
+
+		private void WithEntry(Action<ScanEntry> action) {
 			if (!Loaded) return;
 			var entry = Nav.CurrentEntry;
 			if (entry == null) {
@@ -176,9 +192,7 @@ namespace ATSAccessibility.Map.Scanner {
 					Tts.Speak(Loc.T("scanner.gone"), interrupt: true);
 					return;
 				}
-				// A backend whose things are not what stands on a tile gives its own details.
-				if (entry.Backend is IScanDetails own && own.Details(entry, quick)) return;
-				PlaceDetails(entry.Position, quick);
+				action(entry);
 			} catch (Exception e) {
 				Main.Log?.Error("[scanner] " + Id + " details: " + e);
 			}
@@ -213,6 +227,7 @@ namespace ATSAccessibility.Map.Scanner {
 			Bind("search", "scanner.bind.search", Search).AddBinding(Key.F, ctrl: true);
 			Bind("info", "scanner.bind.info", () => Details(quick: true)).AddBinding(Key.I, alt: true);
 			Bind("details", "scanner.bind.details", () => Details(quick: false)).AddBinding(Key.I, shift: true, alt: true);
+			Bind("look", "scanner.bind.look", SayLook).AddBinding(Key.F2, alt: true);
 		}
 	}
 

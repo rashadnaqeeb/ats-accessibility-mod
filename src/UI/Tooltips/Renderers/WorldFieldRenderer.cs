@@ -84,6 +84,22 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return model.IsNone() ? null : GameData.Settings.GetWorldEvent(model);
 		}
 
+		/// <summary>What the player sees on a field: what stands on it, then the land. Nothing the fog
+		/// hides.</summary>
+		public static IEnumerable<object> Seen(WorldField field) {
+			var kind = KindOf(field);
+			if (kind == Kind.None || kind == Kind.Unexplored || kind == Kind.HiddenObject) yield break;
+			if (field.IsCapitalField()) {
+				yield return new Looks.LookKey("hexes/Citadel");
+				yield break;
+			}
+			var pos = field.CubicPos;
+			if (kind == Kind.Seal) yield return NearbySeal(pos);
+			if (kind == Kind.Modifier) yield return ModifierOn(pos);
+			if (kind == Kind.Event) yield return EventOn(pos);
+			if (WorldMB.WorldMapService.IsRevealed(pos, 1)) yield return field.Biome;
+		}
+
 		// WorldStateService.GetNearbySeal, which throws where there is none.
 		private static WorldSealModel NearbySeal(Vector3Int pos) {
 			var world = MB.WorldStateService;
