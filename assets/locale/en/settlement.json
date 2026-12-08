@@ -107,6 +107,10 @@
 	"settlement.readout.orders.text": "{order}: {objectives}",
 	"settlement.readout.species.unrewarded": "{species} {population}, resolve {resolve}",
 	"settlement.readout.species.target": "heading to {target}",
+	"_settlement.time.hours": "Lengths of time in words. Hours are said only where voices read 02:30 as a time of day (Japanese, Chinese).",
+	"settlement.time.hours": { "one": "{count} hour", "other": "{count} hours" },
+	"_settlement.time.with_hours": "{hours} is settlement.time.hours, {rest} the minutes and seconds.",
+	"settlement.time.with_hours": "{hours} {rest}",
 	"settlement.time.minutes": {
 		"one": "{count} minute",
 		"other": "{count} minutes"
