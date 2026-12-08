@@ -103,6 +103,10 @@ namespace ATSAccessibility.Screens.Guidance {
 					ControlNodes.Refuse();
 					return;
 				}
+				// A slot the game has shown for the first time in this very press does not listen to its
+				// button until its next frame: pick it as the button would.
+				Slots(category.Panel, out _, out var picked);
+				if (!ReferenceEquals(picked, slot)) slot.Pick();
 				Tts.Stop(); // the article's first line answers the key
 				Navigation.FocusStop("article");
 			}, () => slot.IsUnlocked(), pressWhenDisabled: true);

@@ -51,12 +51,16 @@ namespace ATSAccessibility.Screens.Guidance {
 		protected override void Build(GraphBuilder b, TutorialTooltip tip) {
 			// No text line in the gap before the next text shows; the button's line holds the focus
 			// there and says nothing.
-			bool shown = TutorialGuide.Shown(tip);
+			bool shown = Mine(tip);
 			if (shown) b.AddItem(TextId, GraphNodes.Text(() => TutorialGuide.Instruction(tip)));
 			b.AddItem(ContinueId, GraphNodes.Button(() => Pressable(tip) ? ButtonName(tip) : null, () => Continue(tip))
 				.With(new NodeAnnouncement(() => Pressable(tip) ? Loc.T("common.role.button") : null, kind: AnnouncementKinds.Role))
 				.With(new NodeAnnouncement(() => shown && !Pressable(tip) ? Loc.T("guidance.tutorial.not_yet") : null)));
 		}
+
+		// A text without a button is not this screen's: the screen may still be up for a moment when
+		// one follows a text just answered, and the guide speaks it.
+		private static bool Mine(TutorialTooltip tip) => TutorialGuide.Shown(tip) && TutorialGuide.Waiting(tip);
 
 		// Each text is a line of its own, so that landing on the next one reads it.
 		private static ControlId TextId => ControlId.Structural("guidance:tutorial:text:" + TutorialGuide.Page);
@@ -71,7 +75,7 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		public override void OnUpdate() {
 			var tip = View;
-			if (tip == null || !TutorialGuide.Shown(tip)) {
+			if (tip == null || !Mine(tip)) {
 				_ready = false;
 				return;
 			}

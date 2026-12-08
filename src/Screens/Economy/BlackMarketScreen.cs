@@ -36,7 +36,7 @@ namespace ATSAccessibility.Screens.Economy {
 			for (int i = 0; i < popup.slots.Count; i++) {
 				var slot = popup.slots[i];
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				string key = Key(i, slot);
+				string key = OfferKey(i, slot);
 				var id = ControlId.Referenced(slot.offer, key);
 				if (slot.offer.bought) b.AddItem(id, Bought(popup, slot));
 				else Offer(b, popup, slot, id, key);
@@ -126,11 +126,11 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithRefusal(() => cooldown() ?? EconomyParts.NotEnough(popup.rerollPrice.good));
 		}
 
-		private static string Key(int index, BlackMarketOfferSlot slot) => "economy:blackmarket:offer:" + index + ":" + slot.offer.startTime;
+		private static string OfferKey(int index, BlackMarketOfferSlot slot) => "economy:blackmarket:offer:" + index + ":" + slot.offer.startTime;
 
 		private static ControlId First(BlackMarketPopup popup) {
 			for (int i = 0; i < popup.slots.Count; i++)
-				if (GraphBuilderControls.Shown(popup.slots[i])) return ControlId.Structural(Key(i, popup.slots[i]));
+				if (GraphBuilderControls.Shown(popup.slots[i])) return ControlId.Structural(OfferKey(i, popup.slots[i]));
 			return null;
 		}
 
