@@ -19,14 +19,20 @@ Settlement:
 - Tab goes from the map through building, waiting choices, status, species, goods and windows.
 - A new scanner. It finds construction sites, buildings that need attention and villagers too, says how deep a glade lies, and can have your own categories.
 - While you place a building, every tile says whether it fits, or what is in the way.
-- Opening a glade tells you everything it holds.
-- New map keys: F mirrors a building, C places another one like it, Ctrl+P deactivates or activates it.
+- Opening a glade tells you what is in it.
+- A warning 30 seconds before a glade event's threat strikes, and before the trader leaves.
+- A recipe says which goods it lacks.
+- New map keys: F mirrors a building, C places another one like it, Ctrl+P deactivates or activates it, Shift+G goes to your goods.
+- Comma and Period skip buildings that need no workers.
+- Bookmarks are saved with the settlement you are playing.
 - A longer event history, from anywhere, with Alt+Up and Alt+Down.
+- The tutorial explains the mod's keys, not the mouse.
 
 World map:
 
 - Six keys for the six directions of a hex: Q, W, E, Z, X and C. The arrows no longer move there.
 - The scanner also finds biomes, and says where you can embark.
+- Enter on a hex says why you cannot settle there.
 
 Mod menu, on Ctrl+M:
 
@@ -36,8 +42,9 @@ Mod menu, on Ctrl+M:
 
 Languages:
 
-- All 18 languages of the game. New: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian.
+- All 18 languages of the game. New: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. No native speaker has checked the translations yet, so corrections are welcome.
 - The intro is read in your language.
+- Times are spoken in words in Japanese and Chinese.
 
 ### Bug fixes
 

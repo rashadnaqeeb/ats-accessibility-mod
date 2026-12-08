@@ -29,7 +29,7 @@ Then the tutorial begins. The game shows its instructions one after another, and
 
 The last message goes away by itself after a few seconds. Alt+Up reads past announcements again.
 
-When an instruction needs the mouse, the mod adds how to do it with the keyboard.
+The instructions name the mod's keys, not the mouse.
 
 If you want to look around before you continue, press Escape. Shift+F1 brings the instruction back.
 
@@ -37,7 +37,7 @@ If you want to look around before you continue, press Escape. Shift+F1 brings th
 
 ### Moving Around
 
-You move a cursor over the settlement map, tile by tile. The mod says what is on each tile. The tutorial's first task is to move the camera: just move the cursor.
+You move a cursor over the settlement map, tile by tile. The mod says what is on each tile. Moving it is the tutorial's first task.
 
 - Arrows: move one tile.
 - Ctrl+arrows: skip to the next different tile.
@@ -141,11 +141,9 @@ You can also do this in the camp's panel. Press Enter on the camp, Tab to Worker
 
 ## Your First Orders
 
-Orders are tasks from the Queen. The mod says when a new one arrives. Press Shift+O on the map to open the orders window, and Escape to close it.
+Orders are tasks from the Queen. The mod says when a new one arrives. Press Shift+O to open the orders window, and Escape to close it.
 
-An order reads "disabled" until you can deliver it.
-
-Do this for every new order. The game only tracks an order once you have looked at it.
+Read every new order there. You can then deliver it straight from "Waiting for you".
 
 In the tutorial, orders are given to you. Later, you usually choose each one from two or three.
 
@@ -162,7 +160,7 @@ Space on an order reads its rewards:
 - A perk that speeds up woodcutting.
 - 1 Reputation.
 
-Press O on the map to hear the progress of your tracked orders. To stop tracking one, press Right on the order, then Enter on Tracked. In later games you can have up to twelve orders, so track only the ones you are working on.
+Press O on the map to hear the progress of your orders. To stop tracking one, press Right on the order, then Enter on Tracked. In later games you can have up to twelve orders, so track only the ones you are working on.
 
 S, V, T and O also work inside menus, with Alt.
 
@@ -172,7 +170,7 @@ Build the second camp the same way as the first, and fill both with workers.
 
 When the order is complete, press Tab until "Waiting for you" and press Enter on the line that says Deliver. You can also press Enter on the order in the orders window.
 
-You gained Reputation, so "Waiting for you" may have new blueprints. Look there after every order. Then press Escape, and Shift+O to read the next order.
+You gained Reputation, so "Waiting for you" may have new blueprints. Look there after every order. Then press Shift+O to read the next one.
 
 ## Exploring the Forest
 
@@ -301,9 +299,10 @@ Press Enter on the Crude Workstation and Tab to Recipes. It can make:
 
 On a recipe:
 
+- The line says whether it is on, and which goods it lacks.
 - Enter turns it on or off.
 - Right opens it. Inside are what it makes, its priority and its ingredients. After the tutorial, you can also set a limit there.
-- Enter on an ingredient with alternatives opens the choice. There, Enter allows or forbids each good. Escape goes back.
+- Enter on an ingredient that says "to choose from" opens the choice. There, Enter allows or forbids each good. Escape goes back.
 
 You can allow several ingredients at once. Workers use whichever is in storage. Make sure Planks, Fabric and Bricks are on, with ingredients you have.
 
@@ -333,7 +332,7 @@ Go there with the scanner, in the category Glade Events and Ruins. Press Enter t
 
 The threat's timer starts when the glade opens, not when you find the event. Here, three villagers die when it runs out. The tutorial gives you no time to prevent it. It wants to show you how threats work.
 
-Then the timer starts again, so hurry.
+Then the timer starts again, so hurry. The mod warns you 30 seconds before a threat strikes.
 
 ### Solving It
 

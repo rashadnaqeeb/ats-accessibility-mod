@@ -132,7 +132,7 @@ On an alert, Enter goes to what it is about, and Backspace dismisses it.
 
 Be careful with Woodcutters in Status: Enter removes every woodcutter, Backspace adds one.
 
-Shortcuts from the map:
+Shortcuts, from the map and from anywhere in the HUD:
 
 - Shift+S: Status.
 - Shift+M: forest mysteries and effects.
@@ -249,17 +249,17 @@ You can make your own categories in the mod menu, under Settings, Scanner.
 
 Enter on a building opens its panel. Each section is one Tab stop, and only the sections the building has are there.
 
-- The first part: name, description, the Inactive switch, Move, and Previous and Next building.
+- The first part: name, description, the Deactivate or Activate button, Move, and Previous and Next building.
 - Construction: progress, materials and priority, until it is built.
 - Workers: Enter on an empty slot lets you pick a species, and Shift+Enter on the species fills every slot. Backspace takes a worker out, and Shift+Backspace empties every slot.
 - Tabs: production buildings split their panel into tabs. The sections after this one belong to the tab you pick.
-- Recipes: Enter turns a recipe on or off. Right opens it: what it makes, its priority, its limit and its ingredients.
+- Recipes: each says whether it is on, and what it lacks. Enter turns it on or off. Right opens it: what it makes, its priority, its limit and its ingredients.
 - Ingredients and Produced Goods: send ingredients back to the warehouse, or have goods collected.
 - Rain Engine, Upgrades, Effects and Statistics, where the building has them.
 
 On a recipe's limit, Left and Right change it by one, with Ctrl by five and with Shift by ten. Enter types a number.
 
-On an ingredient with alternatives, Enter opens the choice. There, Enter allows or forbids a good, and Right and Left change its priority.
+An ingredient with alternatives says how many there are to choose from. Enter opens the choice. There, Enter allows or forbids a good, and Right and Left change its priority.
 
 ### Hearth
 
@@ -270,7 +270,7 @@ On a fuel, Enter allows or forbids it, and Left and Right change its priority. O
 ### Glade events
 
 1. Threats: what the event does now, and what comes next and when.
-2. Decision: when there are several ways to solve it, Enter picks one. Right opens it: goods needed, effects while working, and rewards. With only one way, this part is called Requirements.
+2. Decision: when there are several ways to solve it, each says "not selected" until you pick one with Enter. Right opens it: goods needed, effects while working, and rewards. With only one way, this part is called Requirements.
 3. Enter on a needed good with alternatives lets you choose another.
 4. Rewards, when they are a part of their own. If there are rewards to choose from, or an Accept rewards line, press Enter on one before you start.
 5. Workers. The event needs at least one before it can start.
@@ -333,7 +333,7 @@ The world map is made of hexes. The arrow keys do not move on it.
 - Q, W and E: north-west, north, north-east.
 - Z, X and C: south-west, south, south-east.
 - Numpad 7, 8, 9, 1, 2 and 3: the same directions. Numpad 5 reads the hex you are on.
-- Enter: choose the hex, to embark or to open what is there.
+- Enter: choose the hex, to embark or to open what is there. If you cannot settle there, the mod says why.
 - I: details of the hex.
 - H: whether you can embark here, and the way to your last town.
 - K: the way to the Smoldering City, or your coordinates if you have them read.
@@ -373,10 +373,10 @@ One Tab stop per group of settings: difficulty, biome and seed, species, reputat
 
 The mod says what happens in the game: seasons, orders, traders, villagers lost, glades opened, buildings finished and more. Events wait their turn and never cut off what is being said.
 
-Opening a glade tells you what is in it.
+Opening a glade tells you what is in it. The mod also warns you 30 seconds before a glade event's threat strikes, and before the trader leaves. That is game time, so it passes faster at higher speeds.
 
 - Alt+Up and Alt+Down: step through past events, from anywhere. Stepping starts at the newest one.
-- Alt+Home: move the map cursor to where the event happened. Backspace returns.
+- Alt+Home, on the settlement map: move the cursor to where the event you just heard happened, or else the newest event that has a place. Backspace returns.
 
 Each event has its own switch in the mod menu, under Settings, Game events. The game's own alerts are chosen in the game's Options, under Alerts.
 
