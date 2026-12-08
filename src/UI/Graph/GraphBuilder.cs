@@ -193,6 +193,10 @@ namespace ATSAccessibility.UI.Graph
         public bool IsExpanded(ControlId id) 
             => id != null && (_searchOpen.Contains(id) || (_expansion != null && _expansion.Contains(id)));
 
+        /// <summary>Expand a group as if the player had, for a screen that starts inside one. Call it
+        /// before the group is declared, and only once: the player may close it again.</summary>
+        public void Open(ControlId id) => _expansion?.Add(id);
+
         /// <summary>Focus starts here when the graph has no prior position (defaults to the first node).</summary>
         public GraphBuilder SetStart(ControlId id)
         {

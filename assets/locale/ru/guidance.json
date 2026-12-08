@@ -1,13 +1,4 @@
 {
-  "guidance.wiki.search": "Поиск: {category}",
-  "guidance.wiki.count": {
-    "one": "{count} запись",
-    "few": "{count} записи",
-    "many": "{count} записей"
-  },
-  "guidance.wiki.filter": "Фильтр",
-  "guidance.wiki.clear": "Очистить поиск",
-  "guidance.wiki.empty": "Нет записей",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Подождите, обучение ещё не готово",
   "guidance.tutorial.none": "Сейчас нет указаний обучения",

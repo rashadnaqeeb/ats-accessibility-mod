@@ -1,13 +1,4 @@
 {
-  "guidance.wiki.search": "Пошук: {category}",
-  "guidance.wiki.count": {
-    "one": "{count} стаття",
-    "few": "{count} статті",
-    "many": "{count} статей"
-  },
-  "guidance.wiki.filter": "Фільтр",
-  "guidance.wiki.clear": "Очистити пошук",
-  "guidance.wiki.empty": "Немає статей",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Зачекайте, навчання ще не готове",
   "guidance.tutorial.none": "Немає вказівки навчання",

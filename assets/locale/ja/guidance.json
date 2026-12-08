@@ -1,11 +1,4 @@
 {
-  "guidance.wiki.search": "{category}を検索",
-  "guidance.wiki.count": {
-    "other": "{count}件"
-  },
-  "guidance.wiki.filter": "絞り込み",
-  "guidance.wiki.clear": "検索をクリア",
-  "guidance.wiki.empty": "該当項目なし",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "お待ちください、チュートリアルの準備中です",
   "guidance.tutorial.none": "チュートリアルの指示なし",

@@ -1,11 +1,4 @@
 {
-  "guidance.wiki.search": "ค้นหาใน{category}",
-  "guidance.wiki.count": {
-    "other": "{count} รายการ"
-  },
-  "guidance.wiki.filter": "ตัวกรอง",
-  "guidance.wiki.clear": "ล้างการค้นหา",
-  "guidance.wiki.empty": "ไม่มีรายการ",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "รอก่อน บทสอนเล่นยังไม่พร้อม",
   "guidance.tutorial.none": "ไม่มีคำแนะนำจากบทสอนเล่น",

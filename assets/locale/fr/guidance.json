@@ -1,12 +1,4 @@
 {
-  "guidance.wiki.search": "Recherche, {category}",
-  "guidance.wiki.count": {
-    "one": "{count} article",
-    "other": "{count} articles"
-  },
-  "guidance.wiki.filter": "Filtre",
-  "guidance.wiki.clear": "Effacer la recherche",
-  "guidance.wiki.empty": "Aucun article",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Patientez, le tutoriel n'est pas prêt",
   "guidance.tutorial.none": "Aucune consigne de tutoriel",

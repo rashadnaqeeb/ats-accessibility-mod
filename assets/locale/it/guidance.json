@@ -1,12 +1,4 @@
 {
-  "guidance.wiki.search": "Ricerca in {category}",
-  "guidance.wiki.count": {
-    "one": "{count} voce",
-    "other": "{count} voci"
-  },
-  "guidance.wiki.filter": "Filtro",
-  "guidance.wiki.clear": "Cancella ricerca",
-  "guidance.wiki.empty": "Nessuna voce",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Aspetta, il tutorial non è pronto",
   "guidance.tutorial.none": "Nessuna istruzione del tutorial",

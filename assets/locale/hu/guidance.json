@@ -1,11 +1,4 @@
 {
-  "guidance.wiki.search": "Keresés, {category}",
-  "guidance.wiki.count": {
-    "other": "{count} bejegyzés"
-  },
-  "guidance.wiki.filter": "Szűrő",
-  "guidance.wiki.clear": "Keresés törlése",
-  "guidance.wiki.empty": "Nincs bejegyzés",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Várj, az oktatójáték még nem folytatható",
   "guidance.tutorial.none": "Nincs oktatójáték-utasítás",

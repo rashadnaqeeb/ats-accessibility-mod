@@ -1,11 +1,4 @@
 {
-  "guidance.wiki.search": "搜尋{category}",
-  "guidance.wiki.count": {
-    "other": "{count}個條目"
-  },
-  "guidance.wiki.filter": "篩選",
-  "guidance.wiki.clear": "清除搜尋",
-  "guidance.wiki.empty": "沒有條目",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "請稍候，教學尚未就緒",
   "guidance.tutorial.none": "沒有教學指示",

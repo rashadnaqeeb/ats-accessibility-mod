@@ -1,17 +1,5 @@
 {
 	"guidance.wiki.title": "@GameUI_WikiPopup_Header Encyclopedia",
-	"_guidance.wiki.search": "The name of the encyclopedia's search field. {category} is the category being searched, such as \"Buildings\".",
-	"guidance.wiki.search": "Search {category}",
-	"_guidance.wiki.count": "How many entries the encyclopedia's open category lists, spoken after a search.",
-	"guidance.wiki.count": {
-		"one": "{count} entry",
-		"other": "{count} entries"
-	},
-	"_guidance.wiki.filter": "The name of the dropdown that narrows the encyclopedia's entries (by building category, rarity or danger).",
-	"guidance.wiki.filter": "Filter",
-	"guidance.wiki.clear": "Clear search",
-	"_guidance.wiki.empty": "Read in place of the entries when a search or filter leaves the encyclopedia's category with none.",
-	"guidance.wiki.empty": "No entries",
 
 	"_guidance.tutorial.with_hint": "A tutorial text of the game's ({text}, a full sentence or more) followed by the mod's own sentence saying how to do it ({hint}).",
 	"guidance.tutorial.with_hint": "{text} {hint}",

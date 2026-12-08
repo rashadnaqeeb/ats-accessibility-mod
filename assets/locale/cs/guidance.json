@@ -1,13 +1,4 @@
 {
-  "guidance.wiki.search": "Hledat, {category}",
-  "guidance.wiki.count": {
-    "one": "{count} položka",
-    "few": "{count} položky",
-    "other": "{count} položek"
-  },
-  "guidance.wiki.filter": "Filtr",
-  "guidance.wiki.clear": "Vymazat hledání",
-  "guidance.wiki.empty": "Žádné položky",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Počkej, výuka ještě není připravená",
   "guidance.tutorial.none": "Žádný pokyn výuky",

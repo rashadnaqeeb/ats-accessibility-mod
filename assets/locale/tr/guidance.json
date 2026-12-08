@@ -1,11 +1,4 @@
 {
-  "guidance.wiki.search": "{category} içinde ara",
-  "guidance.wiki.count": {
-    "other": "{count} madde"
-  },
-  "guidance.wiki.filter": "Filtre",
-  "guidance.wiki.clear": "Aramayı temizle",
-  "guidance.wiki.empty": "Madde yok",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Bekle, öğretici hazır değil",
   "guidance.tutorial.none": "Öğretici yönergesi yok",

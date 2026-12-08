@@ -1,13 +1,4 @@
 {
-  "guidance.wiki.search": "Szukaj: {category}",
-  "guidance.wiki.count": {
-    "one": "{count} hasło",
-    "few": "{count} hasła",
-    "many": "{count} haseł"
-  },
-  "guidance.wiki.filter": "Filtr",
-  "guidance.wiki.clear": "Wyczyść wyszukiwanie",
-  "guidance.wiki.empty": "Brak haseł",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Zaczekaj, samouczek nie jest jeszcze gotowy",
   "guidance.tutorial.none": "Brak polecenia samouczka",

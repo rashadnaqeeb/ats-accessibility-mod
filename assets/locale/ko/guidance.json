@@ -1,11 +1,4 @@
 {
-  "guidance.wiki.search": "{category} 검색",
-  "guidance.wiki.count": {
-    "other": "항목 {count}개"
-  },
-  "guidance.wiki.filter": "필터",
-  "guidance.wiki.clear": "검색 지우기",
-  "guidance.wiki.empty": "항목 없음",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "잠시만요, 튜토리얼이 준비 중입니다",
   "guidance.tutorial.none": "튜토리얼 안내 없음",

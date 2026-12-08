@@ -1,11 +1,4 @@
 {
-  "guidance.wiki.search": "搜索 {category}",
-  "guidance.wiki.count": {
-    "other": "{count} 个条目"
-  },
-  "guidance.wiki.filter": "筛选",
-  "guidance.wiki.clear": "清除搜索",
-  "guidance.wiki.empty": "无条目",
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "请稍候，教程尚未就绪",
   "guidance.tutorial.none": "当前没有教程指示",
