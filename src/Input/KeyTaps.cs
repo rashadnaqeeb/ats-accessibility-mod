@@ -52,18 +52,31 @@ namespace ATSAccessibility.Input {
 			return Pressed(kb, key) && c == ctrl && s == shift && a == alt;
 		}
 
-		/// <summary>The modifiers that belong to a key's press this frame: those down now, or for a
-		/// key polling did not see, those down when it was tapped.</summary>
+		/// <summary>The modifiers that belong to a key's press this frame. For a key that is still down
+		/// they are those down now, and any that were down when the key went down: a modifier may come
+		/// up again in the same frame (WineKeys with Ctrl+Page Down does this on a Mac). For a tap,
+		/// those down when it was tapped.</summary>
 		public static void Modifiers(Keyboard kb, Key key, out bool ctrl, out bool shift, out bool alt) {
-			if (!kb[key].wasPressedThisFrame && Find(key, out Tap tap)) {
+			bool polled = kb[key].wasPressedThisFrame;
+			ctrl = shift = alt = false;
+			if (polled ? Last(key, out Tap tap) : Find(key, out tap)) {
 				ctrl = tap.Ctrl;
 				shift = tap.Shift;
 				alt = tap.Alt;
-				return;
+				if (!polled) return;
 			}
-			ctrl = kb.ctrlKey.isPressed;
-			shift = kb.shiftKey.isPressed;
-			alt = kb.altKey.isPressed;
+			ctrl |= kb.ctrlKey.isPressed;
+			shift |= kb.shiftKey.isPressed;
+			alt |= kb.altKey.isPressed;
+		}
+
+		// The key's last press of this frame, whatever else was pressed in it.
+		private static bool Last(Key key, out Tap found) {
+			if (_frame == Time.frameCount)
+				for (int i = _taps.Count - 1; i >= 0; i--)
+					if (_taps[i].Key == key) { found = _taps[i]; return true; }
+			found = default;
+			return false;
 		}
 
 		private static bool Find(Key key, out Tap found) {
@@ -83,6 +96,9 @@ namespace ATSAccessibility.Input {
 				_taps.Clear();
 				_frame = Time.frameCount;
 			}
+#if DEBUG
+			if (Trace) TraceEvent(e, kb);
+#endif
 			var keys = kb.allKeys;
 			for (int i = 0; i < keys.Count; i++) {
 				var control = keys[i];
@@ -95,6 +111,18 @@ namespace ATSAccessibility.Input {
 				});
 			}
 		}
+
+#if DEBUG
+		/// <summary>Dev: log every keyboard event with the keys it says are down.</summary>
+		public static bool Trace;
+
+		private static void TraceEvent(InputEventPtr e, Keyboard kb) {
+			var down = new System.Text.StringBuilder();
+			foreach (var key in kb.allKeys)
+				if (key != null && DownIn(e, key)) down.Append(' ').Append(key.keyCode);
+			Main.Log.Log("[keys] frame " + Time.frameCount + " at " + e.time.ToString("F3") + (down.Length == 0 ? " none" : down.ToString()));
+		}
+#endif
 
 		private static bool IsModifier(Key key) => key >= Key.LeftShift && key <= Key.RightMeta;
 
