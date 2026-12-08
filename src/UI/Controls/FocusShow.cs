@@ -33,7 +33,10 @@ namespace ATSAccessibility.UI.Controls {
 		public static void Wrapped() {
 			try {
 				var sounds = Eremite.MB.SoundsManager as SoundsManager;
-				if (sounds != null) sounds.PlaySimpleEffect(sounds.buttonAudioSource, Eremite.MB.Sounds.ObjectMark);
+				if (sounds == null) return;
+				sounds.PlaySimpleEffect(sounds.buttonAudioSource, Eremite.MB.Sounds.ObjectMark);
+				// The game has it far louder than its other menu sounds. Each sound sets its own volume.
+				sounds.buttonAudioSource.volume *= 0.5f;
 			} catch (Exception e) {
 				Graph.GraphErrors.Report("wrap sound threw: " + e.Message);
 			}
