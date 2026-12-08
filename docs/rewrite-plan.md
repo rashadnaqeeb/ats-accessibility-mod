@@ -345,3 +345,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - P1 merged at 484ba05 (the owner's extras and the bugs, run by T1). Decided here: Alt+Home belongs to stepping, so the next Alt+Up goes on from there; four tutorial texts keep the game's goal sentence with our key sentence after it. The 30-second warnings count game time. After K1's last merge: L1 for 24 new and 3 changed strings, smoke test, the owner's copy, D1.
 - K1's last merge at 65aaf0d (Shift+letter jumps inside the HUD). Sent: smoke test of 65aaf0d to T1, the last strings to L1, documents and release notes to D1. Then: the owner's copy, release notes for approval, VM pass (ask).
 - D1 7337db7 merged. At the very end merge 375af7b (conflicts in the plan, `.map` and `tools/strings/state`: delete). The 2.0.0 notes go to the owner with the refreshed copy.
+- L1 2e7d42a merged: every string translated except counted names left out on purpose. L1 settled.
