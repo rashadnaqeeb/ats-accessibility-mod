@@ -66,7 +66,7 @@ namespace ATSAccessibility.Map {
 		private static string ClickRefusal(HexInfo hex) {
 			var map = WorldMB.WorldMapService;
 			if (hex.IsCapital) return null;
-			if (!hex.HasEvent) return map.CanBePicked(hex.Field) ? null : HexReadout.Describe(hex);
+			if (!hex.HasEvent) return map.CanBePicked(hex.Field) ? null : HexReadout.WhyNotSettle(hex);
 			if (!hex.Revealed) return HexReadout.Describe(hex);
 			if (!map.CanReachEvent(hex.Field)) return Loc.T("map.hex.out_of_reach");
 			return WorldMB.WorldCalendarService.IsStormAboutToCome() ? Loc.T("map.hex.refused.storm") : null;

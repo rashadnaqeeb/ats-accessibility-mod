@@ -29,8 +29,12 @@ namespace ATSAccessibility.Map.Tools {
 			ObjectPanels.RegisterScreens();
 		}
 
-		/// <summary>Every frame: notice the game starting or dropping a placement or a move.</summary>
-		public static void Tick() => BuildTools.Tick();
+		/// <summary>Every frame: notice the game starting or dropping a placement or a move, and
+		/// another settlement.</summary>
+		public static void Tick() {
+			BuildTools.Tick();
+			Bookmarks.Tick();
+		}
 
 		public static void Dispose() {
 			BuildTools.Dispose();

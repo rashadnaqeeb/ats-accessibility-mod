@@ -5,7 +5,6 @@ map.cursor.skip.none = handler.mapnav.no_change_till_edge
 map.tile.ground.sand = handler.mapnav.terrain_sand
 map.tile.ground.water = handler.mapnav.terrain_water
 map.tile.impassable = handler.mapnav.impassable
-map.glade.unknown = handler.mapnav.glade_unknown
 map.activate.nothing = common.no_building_here
 map.time.unpaused = common.unpaused
 map.time.speed1 = handler.settlekey.speed_1

@@ -12,7 +12,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// Straight from the map into a part of the HUD, the old mod's Shift and letter keys:
 	/// Shift+S the status stop, Shift+M its lists of what is in force (forest mysteries, the land,
-	/// effects, cornerstones and perks), Shift+V and Shift+W the species (resolve, free workers).
+	/// effects, cornerstones and perks), Shift+V and Shift+W the species (resolve, free workers),
+	/// Shift+G the goods in storage.
 	/// Shift+O and Shift+T press the HUD's own Orders and Trends buttons.
 	/// </summary>
 	internal static class HudShortcuts {
@@ -25,6 +26,11 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("species", "settlement.bind.go.species", Key.V, Species);
 			Register("workers", "settlement.bind.go.workers", Key.W, Species);
+			Register("goods", "settlement.bind.go.goods", Key.G, () => {
+				var hud = HudViews.Get<GoodsHUD>();
+				if (hud == null || !GraphBuilderControls.Shown(hud)) ControlNodes.Refuse();
+				else Navigation.FocusStop(GoodsStop.Key);
+			});
 			Register("orders", "settlement.bind.go.orders", Key.O, () => {
 				var window = HudViews.Control<OrdersPopupButton>();
 				Open(window != null ? window.button : null);

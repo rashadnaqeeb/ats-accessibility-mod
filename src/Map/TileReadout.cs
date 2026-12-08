@@ -182,15 +182,7 @@ namespace ATSAccessibility.Map {
 		// the player has glade information, and the location markers some effects reveal.
 		private static string GladeText(TileInfo tile) {
 			var glade = tile.HiddenGlade;
-			string text;
-			if (!GameMB.EffectsService.DangerousGladeInfo.Value) {
-				text = Loc.T("map.glade.unknown");
-			} else {
-				var level = GameMB.GladesService.GetDangerLevel(glade);
-				text = Loc.T(level >= Eremite.Model.DangerLevel.Forbidden ? "map.glade.forbidden"
-					: level >= Eremite.Model.DangerLevel.Dangerous ? "map.glade.dangerous"
-					: "map.glade.small");
-			}
+			string text = GladeName(glade);
 			if (GladeContentsKnown)
 				text = Loc.T("map.glade.with_contents", new { glade = text, contents = GladeContents(glade) });
 
@@ -201,6 +193,16 @@ namespace ATSAccessibility.Map {
 				: null;
 			if (marker != null) text = text + ", " + Loc.T(marker);
 			return text;
+		}
+
+		/// <summary>An unrevealed glade by its danger, in the game's words ("Dangerous Glade"), as its
+		/// marker shows it. The cursor and the scanner both say this.</summary>
+		public static string GladeName(GladeState glade) {
+			if (!GameMB.EffectsService.DangerousGladeInfo.Value) return Loc.T("scanner.settlement.glade.unknown");
+			var level = GameMB.GladesService.GetDangerLevel(glade);
+			return Loc.T(level >= Eremite.Model.DangerLevel.Forbidden ? "scanner.settlement.glade.forbidden"
+				: level >= Eremite.Model.DangerLevel.Dangerous ? "scanner.settlement.glade.dangerous"
+				: "scanner.settlement.glade.small");
 		}
 
 		/// <summary>What an unrevealed glade holds, each thing by the game's own name with how

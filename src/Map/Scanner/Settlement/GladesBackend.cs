@@ -51,15 +51,6 @@ namespace ATSAccessibility.Map.Scanner {
 			return level >= DangerLevel.Forbidden ? Forbidden : level >= DangerLevel.Dangerous ? Dangerous : Small;
 		}
 
-		private static string LevelName(string sub) {
-			switch (sub) {
-				case Small: return Loc.T("scanner.settlement.glade.small");
-				case Dangerous: return Loc.T("scanner.settlement.glade.dangerous");
-				case Forbidden: return Loc.T("scanner.settlement.glade.forbidden");
-				default: return Loc.T("scanner.settlement.glade.unknown");
-			}
-		}
-
 		private static string RelicName(GladeObjectState relic) => MB.Settings.GetRelic(relic.name).displayName.Text;
 
 		// What a highlighted relic, a chased relic and a seal candidate carry as Data. A glade by
@@ -80,7 +71,7 @@ namespace ATSAccessibility.Map.Scanner {
 					NearestTo = SettlementScan.NearestOf(glade.fields),
 					Category = SettlementScanner.Glades,
 					Subcategory = sub,
-					ItemName = LevelName(sub),
+					ItemName = TileReadout.GladeName(glade),
 					Key = "glade:" + first.x + ":" + first.y,
 				};
 			}
@@ -194,7 +185,7 @@ namespace ATSAccessibility.Map.Scanner {
 				return Loc.T("scanner.settlement.glade.chase", new { relic = RelicName(chase.Relic), time = MB.RichTextService.GetMinSecTimer(left) });
 			}
 			if (!(entry.Data is GladeState glade)) return entry.ItemName;
-			string name = LevelName(entry.Subcategory);
+			string name = TileReadout.GladeName(glade);
 			if (TileReadout.GladeContentsKnown)
 				name = Loc.T("map.glade.with_contents", new { glade = name, contents = TileReadout.GladeContents(glade) });
 			int depth = Depth(glade);
