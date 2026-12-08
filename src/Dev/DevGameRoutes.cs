@@ -47,8 +47,10 @@ namespace ATSAccessibility.Dev {
 
 			// Wine tells Unity the window lost focus whenever the owner's Mac activates it and then
 			// leaves. The Input System's default then disables the keyboard device and drops queued
-			// events. The rig is driven without focus, so keep devices alive in the background.
-			try {
+			// events. The rig is driven without focus, so keep devices alive in the background. Only
+			// the rig (muted): where the owner plays, the default is what releases the keys that were
+			// down when they switched to another window.
+			if (Main.SpeechMuted) try {
 				_savedBackground = InputSystem.settings.backgroundBehavior;
 				InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
 			} catch (Exception e) { Main.Log.Warning("[dev] background input: " + e.Message); }
