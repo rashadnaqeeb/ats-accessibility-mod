@@ -1,0 +1,364 @@
+{
+ "events/AncientBurrialGrounds": {
+  "text": [
+   "A small, square graveyard in ruins, open to the sky, with a low, broken wall around it and four gravestones inside.",
+   "A short, thick pillar stands at each corner of the wall, with a flat copper-orange cap cut like a jagged star.",
+   "In the middle of each side is an archway, taller than the pillars, built of pale blue-green stone with a rim of gold. Two of the arches are whole. The other two are snapped off partway, so that only one curving half is left.",
+   "The gravestones stand on cracked paving, round-topped and pale cream, each in a little heap of rocks.",
+   "Every one of them is carved with a spiky black sun on a long black stem, a little like a thistle.",
+   "Two thick brown roots, as supple as tentacles, burst up through the ground. One bends over a broken arch, and the other sprawls across the wall at a corner."
+  ]
+ },
+ "events/AncientGate": {
+  "text": [
+   "One large stone archway, filled with shimmering light, standing in the middle of a ring of smaller arches.",
+   "The great arch is built of blue-green blocks trimmed with a band of gold, and it stands by itself on two heavy pillars.",
+   "The light fills it from side to side like a curtain, turquoise in the middle and deep violet-blue at the edges, like a doorway into another world.",
+   "The smaller arches are made of the same stone and gold. They stand side by side around it, each pair sharing a pillar, and the ring is open at the front to leave a way in.",
+   "The whole floor inside the ring is a wide disc of pale green stone, circled by bands of copper tracery that twine like vines, and the light spills onto it in a pale violet glow.",
+   "Behind the ring, one huge brown root rises out of broken paving, twisting like a tentacle, and hooks its tip over the arches."
+  ]
+ },
+ "events/AncientShrine_T1": {
+  "text": [
+   "Three great stone arches, one behind another, the skeleton of a short passage whose vaulted roof is almost gone.",
+   "The first and last arches are whole, thick half circles of blue-green and russet blocks edged in worn gold, and they stand on square pillars banded with rusty red.",
+   "The middle arch is broken off near the top, its gold rim poking out into empty air.",
+   "On one side, a curved scrap of the old roof clings on between the middle arch and the last, its pale blocks splashed with yellow-green moss.",
+   "The walls that joined the pillars along the sides are mostly crumbled, low and jagged.",
+   "On the floor of the passage is a small round plate inlaid with copper rings, and splinters of blue stone stand upright around it like ice."
+  ]
+ },
+ "events/AncientTemple": {
+  "text": [
+   "The ruins of a roughly square temple, open to the sky, its sides lined with broken arches.",
+   "The way in is through a pair of round arches, side by side.",
+   "Straight across from them, in the middle of the back wall, stands a greater arch, closed by a huge upright slab of cream and orange rock.",
+   "A black sun is cut into the slab, with wavy rays like tentacles and an ember of orange fire at its heart, and a long black slit runs down from it. The same sun looks out of the back of the slab.",
+   "Along both sides, the arches are broken off partway, and patches of curved, mossy roof hang between them.",
+   "All the arches are blue-green and russet stone with golden rims.",
+   "The floor in the middle is a broad pale disc inlaid with rings of copper, and on each side of it a thick brown root like a tentacle drapes itself over the wall."
+  ]
+ },
+ "events/ForsakenCrypt": {
+  "text": [
+   "A large stone bust on a pedestal, standing in front of a solid, round-topped wall.",
+   "The bust is taller than its pedestal and carved from smooth gray stone. It is a figure in a deep hood, the cloak below gathered into heavy folds like the petals of a closed flower.",
+   "Under the hood there is no face, only blackness and two small, slanting orange eyes.",
+   "The wall behind is built of blue-green and russet blocks, with a golden rim around its curved top.",
+   "High in the middle of it is a great riveted gold disc, with a monstrous face that has four narrow purple eyes and a grin full of long pointed teeth. The same face leers from the back of the wall.",
+   "Only stumps remain of the walls on either side, and jagged splinters of pale blue stone stand around the bare ground."
+  ]
+ },
+ "events/SealedTomb_T1": {
+  "text": [
+   "A round pit in the floor of a small ruined building, with its giant lid pushed half aside.",
+   "The pit has a thick rim of pale stone blocks, with a step of worn gold around it.",
+   "The lid is a heavy gold disc, studded with rivets around the edge, and it bears a monstrous face, with four slanting purple eyes and a huge grin crammed with jagged teeth.",
+   "In the gap beside the lid, the pit is full of tangled, veiny strands of bright purple and magenta.",
+   "Around it curves what is left of a round wall, with copper-capped pillars and pointed windows framed in copper.",
+   "Mossy pieces of a dome rise from the top of the wall and lean inward like a cracked eggshell.",
+   "The front is wide open, strewn with broken blocks, and at the back a thick brown root reaches in over the wall like a tentacle."
+  ]
+ },
+ "events/Scorpion 1": {
+  "text": [
+   "A broad heap of gray-brown boulders, with one great slab of rock rising out of it and a ring of stone spikes around the edge.",
+   "The slab leans at a slant and ends in a sharp peak, like a shark's fin.",
+   "Rounded boulders are crammed in around its foot.",
+   "The spikes that fence the heap are of all heights, from short stubs to a few as tall and slender as horns.",
+   "Between the boulders, the rock underneath is wrinkled and folded, as if it had once flowed, and here and there a thin crack glows red-orange like an ember.",
+   "No bones are showing anywhere."
+  ]
+ },
+ "events/Scorpion 2": {
+  "text": [
+   "A wide, shallow hollow of dark rock with bones scattered across it, fenced by a ring of jagged stone spikes.",
+   "The tallest spikes stand at the corners like great horns, and the rest are as blunt and uneven as broken teeth.",
+   "The rock inside the ring is gray-brown and deeply wrinkled, like cooled lava, with short cracks that glow red-orange.",
+   "On one slope of the hollow lies a big pale skull, with a heavy brow, deep eye sockets and a snout full of long, curved fangs.",
+   "Loose leg bones are strewn around it, some with knobbed ends and some tapering to hooked points."
+  ]
+ },
+ "events/Snake 1": {
+  "text": [
+   "A broad heap of gray-brown boulders, with one great slab of rock rising out of it and a ring of stone spikes around the edge.",
+   "The slab leans at a slant and ends in a sharp peak, like a shark's fin.",
+   "Rounded boulders are crammed in around its foot.",
+   "The spikes that fence the heap are of all heights, from short stubs to a few as tall and slender as horns.",
+   "Between the boulders, the rock underneath is wrinkled and folded, as if it had once flowed, and here and there a thin crack glows red-orange like an ember.",
+   "No bones are showing anywhere."
+  ]
+ },
+ "events/Snake 2": {
+  "text": [
+   "A wide, shallow hollow of dark rock with bones scattered across it, fenced by a ring of jagged stone spikes.",
+   "The tallest spikes stand at the corners like great horns, and the rest are as blunt and uneven as broken teeth.",
+   "The rock inside the ring is gray-brown and deeply wrinkled, like cooled lava, with short cracks that glow red-orange.",
+   "On one slope of the hollow lies a big pale skull, with a heavy brow, deep eye sockets and a snout full of long, curved fangs.",
+   "Loose leg bones are strewn around it, some with knobbed ends and some tapering to hooked points."
+  ]
+ },
+ "events/Spider 1": {
+  "text": [
+   "A broad heap of gray-brown boulders, with one great slab of rock rising out of it and a ring of stone spikes around the edge.",
+   "The slab leans at a slant and ends in a sharp peak, like a shark's fin.",
+   "Rounded boulders are crammed in around its foot.",
+   "The spikes that fence the heap are of all heights, from short stubs to a few as tall and slender as horns.",
+   "Between the boulders, the rock underneath is wrinkled and folded, as if it had once flowed, and here and there a thin crack glows red-orange like an ember.",
+   "No bones are showing anywhere."
+  ]
+ },
+ "events/Spider 2": {
+  "text": [
+   "A wide, shallow hollow of dark rock with bones scattered across it, fenced by a ring of jagged stone spikes.",
+   "The tallest spikes stand at the corners like great horns, and the rest are as blunt and uneven as broken teeth.",
+   "The rock inside the ring is gray-brown and deeply wrinkled, like cooled lava, with short cracks that glow red-orange.",
+   "On one slope of the hollow lies a big pale skull, with a heavy brow, deep eye sockets and a snout full of long, curved fangs.",
+   "Loose leg bones are strewn around it, some with knobbed ends and some tapering to hooked points."
+  ]
+ },
+ "events/Scorpion 3": {
+  "text": [
+   "The skeleton of a giant creature like a scorpion, stretched out on its belly in a wide hollow of dark rock.",
+   "A thick, knobbly backbone lies across the middle of the hollow.",
+   "At one end it carries on into a long tail that hangs down over the edge, every joint of it armed with a curved white spike.",
+   "At the other end there is no whole skull, only a hollow hood of bone with big fangs around it.",
+   "Jointed legs splay out on both sides of the backbone, and some of them end in great bony blades, curved like scythes and pointing outward.",
+   "The rock under the bones is gray-brown and wrinkled, with cracks that glow red-orange, and a ring of stone spikes fences the hollow, the tallest at the corners like horns."
+  ]
+ },
+ "events/Snake 3": {
+  "text": [
+   "The skeleton of a giant serpent, looping in and out of a hollow of dark rock like a sea monster among waves.",
+   "Its skull lies at one side of the hollow, tipped back with the jaws wide open, showing long, curved fangs and a deep round eye socket, with a crest of bony spines behind the head.",
+   "Next to the skull a short stretch of neck curls up out of the rock, all knuckles and curved ribs, and sinks back in.",
+   "Across the hollow the rest of the body rises as one high arch of backbone, with a tall, blunt spine on every link, like a huge comb bent into a hoop.",
+   "The links shrink toward the end, and the tip of the tail curls in under the arch.",
+   "The rock around the bones is gray-brown and wrinkled, with cracks that glow red-orange, and jagged stone spikes fence the edge."
+  ]
+ },
+ "events/Spider 3": {
+  "text": [
+   "The skeleton of a giant creature like a spider, lying on its back with its legs in the air, in a wide hollow of dark rock.",
+   "At one end, the belly is an open cage of pale ribs, shaped like the frame of a boat, with a row of blunt spines underneath.",
+   "Four long, jointed legs rise from the middle of the body, bend at the knees, and end in heavy hooked claws that hang over it like the fingers of a half-closed hand.",
+   "At the other end is a surprisingly small, narrow head, with thin spines like bristles and a long pair of pointed, pincer-like jaws.",
+   "The rock around the bones is gray-brown and wrinkled, with short cracks that glow red-orange, and a fence of jagged stone spikes surrounds the hollow, the tallest standing at the corners like horns."
+  ]
+ },
+ "events/BatBattleground_T1": {
+  "text": [
+   "Two dead bats, as big as people, lying on their backs with their feet tangled together and their wings spread on the ground.",
+   "The wings have long, bony white fingers, with blood-red skin stretched between them, and the snouted faces are dark with white markings.",
+   "One bat wears a short red cape and hood trimmed with gold, with brown trousers, and the head rests against a gray boulder.",
+   "The other is in dark purple from hood to boots.",
+   "Strapped to each chest is a brass machine with a round lens that glows red like an eye. It has two jointed metal arms ending in claws, which hang limp at the bat's sides.",
+   "A pickaxe with a long steel head lies between the two bodies, a short-handled shovel has dropped beside the boulder, and bare, forked twigs stick up all around."
+  ]
+ },
+ "events/BeaverBattleground_T1": {
+  "text": [
+   "Two stout, dead beavers in pale green hooded coats, sprawled on the ground with their axes beside them.",
+   "One lies on his back with his arms thrown wide and his legs splayed, and the open hood shows orange fur, a dark nose and a long, pale beard spread over his chest.",
+   "The other lies face down, a rounded green heap belted in brown leather, with big brown gloves and a flat, gray paddle of a tail sticking out from under the hem.",
+   "Both axes have dark blue steel heads on thick, red-brown handles, and neither is in anyone's grip.",
+   "A few pale, leafless twigs stand up out of the earth around the bodies."
+  ]
+ },
+ "events/FoxBattleground_T1": {
+  "text": [
+   "Two dead foxes, slim and long-limbed, lying a few steps apart with traps and weapons around them.",
+   "One lies on her back with her black hands thrown up past her head. She is dressed in leaf green with a russet belt, and she has a bright orange mane and blue ears.",
+   "The other has fallen face down in a teal tunic patterned like leaves, with dark, thorny spikes around the head and a narrow orange and white muzzle turned to the side.",
+   "Both have long, thick tails streaked with orange and gray and tipped with white.",
+   "Right by the second fox's muzzle, a steel trap gapes open, a ring of pointed teeth, and behind the trap stand three thick, sharpened stakes.",
+   "On the ground near the foxes' hands lie a round wooden shield with a broad steel rim and a short-handled blade curved like a sickle, and dry, forked twigs poke up here and there."
+  ]
+ },
+ "events/FrogBattleground_T1": {
+  "text": [
+   "Two dead frogs, as big as people, sprawled close together among building stones and dropped tools.",
+   "One is enormous, a bare mound of pale green flesh in heavy folds, wearing a white and maroon kilt and laced leather cuffs.",
+   "A red eye stares from the side of its broad head, and one arm reaches out toward a fat wooden mallet.",
+   "The other is slimmer, with a pointed red crest and red markings around the eyes. It is dressed in a white tunic with a wide gold collar and gold armbands, and its arms are flung straight out to the sides.",
+   "Both have blue hands and long blue feet like flippers.",
+   "On one side of the bodies, two neatly cut gray blocks are stacked up with a shovel beside them. On the other, a third block stands against a thick, cracked plank."
+  ]
+ },
+ "events/HarpyBattleground_T1": {
+  "text": [
+   "Two dead harpies on their backs, foot to foot, with their white wings spread on the ground.",
+   "They are tall and painfully thin, half person and half bird. In place of arms they have wings, snow white at the shoulder and slate blue at the tips, and their long black bird legs end in clawed blue-gray feet.",
+   "Their deep white hoods are shaped like the beak of a great bird, and the faces inside are pale blue.",
+   "Each wears a close-fitting purple suit piped with gold, under a pale, open coat, and one has a bright red panel across the waist.",
+   "On one side of them stands a wooden crate with a steel frame, and on the other a fat barrel lies tipped over.",
+   "Bare twigs jut from the ground around them."
+  ]
+ },
+ "events/HumanBattleground_T1": {
+  "text": [
+   "Two dead people in bright yellow coats, lying face down with their hoods up.",
+   "The larger is a broad man with his bare hands flung out to either side, his long coat belted in brown leather and flared around his legs, over dark trousers and heavy brown boots.",
+   "The smaller figure lies a few steps away with both arms bent, as if trying to push up from the ground, in a slate-gray tunic over the yellow, with black gloves and boots.",
+   "Neither face can be seen.",
+   "A pickaxe with a dark steel head lies beyond the man's hood, an empty wooden bucket with a blue band stands upright by his feet, and dry, pale twigs poke out of the earth around the bodies."
+  ]
+ },
+ "events/LizardBattleground_T1": {
+  "text": [
+   "Two dead lizards, wrapped in dark cloth, fallen near a tall red banner.",
+   "The banner hangs from a thick wooden post with a crossbar that curves up at the ends like horns, and sharp white markings run down its length.",
+   "One lizard lies face down at the foot of it, a pelt of russet fur across the shoulders and a wide, round hat with a steel point hiding the head.",
+   "The thick tail trails out between the legs, bound in gray wrappings like the arms.",
+   "The other is on its back with arms spread, draped in dusky purple, its bony, golden-brown snout pointing at the sky and its hat tipped back on the ground behind it.",
+   "A third hat lies by itself with an axe dropped across it, a second axe has fallen near the banner, and bleached, forked twigs rise around them like little antlers."
+  ]
+ },
+ "events/Blightrot Cauldron": {
+  "text": [
+   "A fat iron cauldron standing on four mechanical legs, like a giant metal spider with a pot for a body, and five tentacles bursting out of the top.",
+   "The legs reach out wide from under the pot, rise to a knee and bend sharply down to spikes for feet. They are armored in blue plates edged with tarnished gold, with big round bolts at the joints.",
+   "The pot is blue-gray, scratched, dented and stained with rust, under a thick, rolled rim.",
+   "It brims with something bright magenta that glows from within, and the tentacles grow up out of the glow.",
+   "They are dusky purple and cracked like old bark, with pale, ribbed undersides. One rears straight up, and the rest arch out over the rim and droop toward the ground, tapering to dark, curling points.",
+   "A thick magenta fog pours out around them, climbing in tall, flickering veils and rolling over the ground on every side, with glowing pink specks drifting through it."
+  ]
+ },
+ "events/Blightrot - Clone": {
+  "text": [
+   "A monstrous red flower on a short, thick stalk, its long petals drooping all around it like the arms of a jellyfish, almost to the ground.",
+   "At the very top is a shiny black and crimson knob, ringed with glossy red beads that look like the eyes of a spider.",
+   "Broad, blood-red petals spread out from under the knob and curve down on every side, branched with dark veins like leaves and fading to black at the tips.",
+   "Between them hang longer, thinner petals, jointed like insect legs and ending in needle points, so that they close the stalk in like a cage.",
+   "The stalk is dark, twisted wood, and it splits at the bottom into a knot of thick roots that stand on the ground like toes."
+  ]
+ },
+ "events/Camp_T1": {
+  "text": [
+   "A makeshift little camp, with a ring of stones in the middle, one low tent behind it and a few villagers standing around.",
+   "The ring is made of gray-blue rocks and holds a neat cone of firewood. There are no flames, but a long ribbon of gray smoke winds up from it into the sky.",
+   "The villagers are of different species, and they stand by the smoking wood as if waiting for something.",
+   "The tent is only a sheet of cloth slung over a rough wooden frame, open at both ends and sagging in the middle, cream and mustard with a bright green and turquoise stripe.",
+   "To one side of the stones, a corner of post-and-rail fence shelters a plank bench with a wooden bucket on it.",
+   "On the other side lies a small stack of logs."
+  ]
+ },
+ "events/Camp_T2": {
+  "text": [
+   "A rough, homely camp, with a crackling fire in the middle, two low tents on one side of it and two benches on the other.",
+   "The fire burns small and golden in a ring of gray-blue rocks, throwing sparks into the air, and a pale gray trail of smoke curls high above it. A few villagers of different species stand around the flames.",
+   "The benches are plain planks, drawn up close to the warmth.",
+   "The tents are sagging sheets of cloth over wooden frames, open at both ends, cream and mustard with bright green and turquoise stripes, and a wooden bucket is tucked in behind one of them.",
+   "Next to that tent is a stack of logs, and beside the logs stands a big tree stump with an axe sunk in the top.",
+   "Stout wooden fences close in two opposite corners of the camp, one behind the tents and one behind the benches."
+  ]
+ },
+ "events/Caravan_T1": {
+  "text": [
+   "A covered wagon shaped like a big treasure chest on wheels, sunk down at one corner where a wheel has come off.",
+   "Its rounded roof is bright red boards bound with blue metal.",
+   "Over each side of the roof hangs a green and gold pennant shaped like a shield, and the dark blue walls behind it are painted with white bands that cross and knot.",
+   "The bottom of the wagon is boxed in by a low fence of yellowish planks, on a heavy blue frame.",
+   "Three of the wheels are in place, big and spoked, with blue rims. The fourth leans against the corner it fell from.",
+   "The cargo is spilled on both sides of the wagon: small crates with metal edges, a barrel on its side and open sacks, with an axe dropped against one of the crates and a pickaxe lying in the dirt."
+  ]
+ },
+ "events/Caravan_T2": {
+  "text": [
+   "Two covered wagons shaped like giant treasure chests, stranded one behind the other, with the second skewed at an angle.",
+   "Their rounded roofs are bright red boards bound with blue metal.",
+   "Over each side of the roofs hangs a green and gold pennant shaped like a shield, and the dark blue walls behind it are painted with white bands that cross and knot.",
+   "Both wagons sit flat on the ground on their heavy blue frames, without wheels under them.",
+   "The big spoked wheels are close by, some sunk halfway into the earth and others lying flat.",
+   "A little arched wooden door leans against the end of one wagon.",
+   "The cargo is strewn along both sides: barrels, small crates with metal edges, brown sacks and squat green jars, with a pickaxe on the ground and an axe lying across a fallen wheel."
+  ]
+ },
+ "events/Corrupted Caravan": {
+  "text": [
+   "Two wrecked wagons crowded close together, with a monstrous flower growing on the roof of each and a third flower on the crates behind them.",
+   "The flowers are nearly as wide as the wagons, with drooping, pale violet petals tipped in dark blue and marked with red and turquoise spots like eyes.",
+   "From the middle of each rise dark, fleshy jaws with crooked yellowish teeth, and long feelers that curl up to glowing turquoise tips.",
+   "The wagons are open frames of honey-colored timber with blue metal joints.",
+   "One stands upright, with torn orange cloth, patterned with blue chevrons, over its rounded top.",
+   "The other has pitched forward, with tattered red cloth on its roof and one solid wheel lying flat beside it.",
+   "On the ground next to them, a bearded beaver in a green coat lies dead on his back beside an axe, and a person in yellow lies face down on the far side."
+  ]
+ },
+ "events/Traders Cemetery": {
+  "text": [
+   "Six graves laid out close together, in two rows of three, on patches of mossy, broken paving.",
+   "Each is covered by a long white slab, cracked across into strips like planks, with a headstone at one end.",
+   "Five of the headstones are low and round-topped, made of blue-green stone, with a dark, hollow, blank panel where a name would be. One of these has tilted over.",
+   "The sixth, in the middle of the back row, is a much taller and grander monument, shaped like a narrow doorway with a small pointed roof, and two green jars stand beside it.",
+   "A few of the other graves have something left at them.",
+   "A bunch of blue flowers lies on one slab, a round wooden shield rimmed with metal leans by another, and at a third a sword is driven into the ground next to a huge, yellowed skull."
+  ]
+ },
+ "events/AngryGhostChest_T1": {
+  "text": [
+   "A massive treasure chest with a rounded lid like a fat barrel lying on its side, and the face of a lion on the front.",
+   "The face is carved in silvery stone, on a round plate that reaches from the lid almost to the ground.",
+   "It has a heavy brow, a broad flat nose and narrow orange eyes that glare straight out, and the mouth hangs open under thick whiskers.",
+   "The lid is red-brown wood inlaid with dark, angular, hooked lines.",
+   "Thick hoops of blue-gray metal arch over it from front to back, two around the middle and more crowded together at each end.",
+   "The box under the lid is low, made of red planks in a heavy metal base, and square locks with keyholes clamp the outer hoops down to it, front and back."
+  ]
+ },
+ "events/RewardChest_T1": {
+  "text": [
+   "One sturdy wooden crate, tilted on the ground as if it had been dropped, with two jars huddled against it.",
+   "The crate is a cube of orange-brown planks in a thick frame of chipped blue-gray metal.",
+   "Both jars are squat and round-shouldered, glazed olive green with a band of turquoise around the belly, and their wide mouths are open.",
+   "One stands upright, and the other leans toward the crate."
+  ]
+ },
+ "events/RewardChest_T2": {
+  "text": [
+   "A tidy heap of cargo, built around three big crates stacked in a pyramid.",
+   "The crates are orange-brown planks in thick frames of chipped blue-gray metal, and a wooden mallet lies on top of one of the lower two.",
+   "In front stand an open brown sack and a squat green jar with a turquoise band, and another jar like it is tucked in behind.",
+   "To the side are a stout barrel with two dark blue hoops and a little pile of plump white sacks, sewn shut with coarse brown stitches and patched with yellow."
+  ]
+ },
+ "events/RewardChest_T3": {
+  "text": [
+   "A great jumble of abandoned cargo, as if a whole wagon had been emptied onto the ground.",
+   "In the middle, large crates are piled two high, orange-brown planks in thick frames of chipped blue-gray metal, with a wooden mallet resting on one of them.",
+   "Two smaller crates have tumbled off the front and lie tipped on their edges.",
+   "An empty wooden box with no lid stands a little apart.",
+   "Around the pile are a pair of stout barrels with dark blue hoops, squat green jars with turquoise bands, an open brown sack, a small wooden tub, and a heap of plump white sacks, sewn shut with coarse stitches and patched with yellow."
+  ]
+ },
+ "events/Escaped Convicts": {
+  "text": [
+   "A small camp around a fire, with two tall iron cages standing empty behind it and two low tents in front.",
+   "The cages are big enough for a person to stand in, made of thick blue-black bars, with a spike on each top corner. The door of one is ajar, and the front of the other is wide open.",
+   "Escaped prisoners of different species are gathered near the fire, which burns small and golden in a ring of rocks and sends up sparks and a wavering column of gray smoke.",
+   "The tents are sagging sheets of cream and mustard cloth with green and turquoise stripes, open at both ends.",
+   "On one side of the cages is a heap of crates and barrels, and on the other a shield and a sword are propped up.",
+   "Every corner of the camp is guarded by a cluster of fat wooden stakes, sharpened to pale points like giant pencils and collared with iron spikes."
+  ]
+ },
+ "events/Decay Altar": {
+  "text": [
+   "A looming statue of a hooded figure, standing over a bowl of blazing pink light, with stone tentacles bursting out of its back.",
+   "Everything is carved from blue-green stone, on a round, stepped base cut with little spirals.",
+   "Inside the deep hood is only blackness, with two thin pink slits for eyes.",
+   "The robe falls open below the hood, and between its folds the chest is a knot of fleshy purple ridges, more like a sea creature than a person.",
+   "In front of the figure, a stem like a tree trunk rises from the base and splits into curling tentacles that grip the bowl from all sides. Stone spikes as sharp as teeth stand up around the rim.",
+   "In the bowl burns a ball of light, white-hot in the middle and vivid pink around it, and thin flames of violet and blue flicker up from it.",
+   "The tentacles on the figure's back are a whole nest, thick and writhing in every direction, their blunt tips dotted with dark suckers."
+  ]
+ },
+ "events/Blight Bomb": {
+  "text": [
+   "An enormous barrel lying on its side, inside a small square roped off with four short wooden posts.",
+   "The barrel is heavy, golden-brown timber with two broad hoops of blue-gray metal, and it rests on a rough metal slab held down by big bolts.",
+   "In the middle of one end is a brass collar with a bright crimson wheel on it, spoked like the handle of a valve.",
+   "The other end has a smooth, dull yellow cap that bulges outward.",
+   "The rope between the posts is dark and slack, and a small wooden sign, quite blank, is planted in front of the wheel."
+  ]
+ }
+}

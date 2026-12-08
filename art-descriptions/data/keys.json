@@ -1,0 +1,867 @@
+{
+ "deposits": [
+  {
+   "model": "Marsh Node Big Reptile Nest - Big",
+   "prefab": "Leech Brootmother 2x2 Big",
+   "key": "deposits/Marsh Node Big Reptile Nest - Big 1"
+  },
+  {
+   "model": "Marsh Node Big Reptile Nest - Small",
+   "prefab": "Leech Broodmother 1x1 Small",
+   "key": "deposits/Marsh Node Big Reptile Nest - Small 1"
+  },
+  {
+   "model": "Marsh Node Insect Nest - Big",
+   "prefab": "Wormtongue Nest 2x2 Big",
+   "key": "deposits/Marsh Node Insect Nest - Big 1"
+  },
+  {
+   "model": "Marsh Node Insect Nest - Small",
+   "prefab": "Wormtongue Nest 1x1 Small",
+   "key": "deposits/Marsh Node Insect Nest - Small 1"
+  },
+  {
+   "model": "Marsh Node Mushroom Deposit - Big",
+   "prefab": "Marshlands Mushroom Deposit 2x2 Big",
+   "key": "deposits/Marsh Node Mushroom Deposit - Big 1"
+  },
+  {
+   "model": "Marsh Node Mushroom Deposit - Small",
+   "prefab": "Marshlands Mushroom Deposit 1x1 Small",
+   "key": "deposits/Marsh Node Mushroom Deposit - Small 1"
+  },
+  {
+   "model": "Marsh Node Small Reptile Nest - Big",
+   "prefab": "Snake Nest 2x2 Big",
+   "key": "deposits/Marsh Node Small Reptile Nest - Big 1"
+  },
+  {
+   "model": "Marsh Node Small Reptile Nest - Small",
+   "prefab": "Snake Nest 1x1 Small",
+   "key": "deposits/Marsh Node Small Reptile Nest - Small 1"
+  },
+  {
+   "model": "Moor Node Herbs - Big",
+   "prefab": "Herbs 2x2 Big",
+   "key": "deposits/Moor Node Herbs - Big 1"
+  },
+  {
+   "model": "Moor Node Herbs - Small",
+   "prefab": "Herbs 1x1 Small",
+   "key": "deposits/Moor Node Herbs - Small 1"
+  },
+  {
+   "model": "Moor Node Swamp Wheat - Big",
+   "prefab": "SwampWheat 2x2 Big",
+   "key": "deposits/Moor Node Swamp Wheat - Big 1"
+  },
+  {
+   "model": "Moor Node Swamp Wheat - Small",
+   "prefab": "SwampWheat 1x1 Small",
+   "key": "deposits/Moor Node Swamp Wheat - Small 1"
+  },
+  {
+   "model": "Universal Node Dewberries - Big",
+   "prefab": "DewberryBush 2x2 Big",
+   "key": "deposits/Universal Node Dewberries - Big 1"
+  },
+  {
+   "model": "Universal Node Dewberries - Small",
+   "prefab": "DewberryBush 1x1 Small",
+   "key": "deposits/Universal Node Dewberries - Small 1"
+  },
+  {
+   "model": "Universal Node Leather - Big",
+   "prefab": "Water Strider 2x2 Big",
+   "key": "deposits/Universal Node Leather - Big 1"
+  },
+  {
+   "model": "Universal Node Leather - Big",
+   "prefab": "Water Strider 2x2 Big 3",
+   "key": "deposits/Universal Node Leather - Big 2"
+  },
+  {
+   "model": "Universal Node Leather - Big",
+   "prefab": "Water Strider 2x2 Big 2",
+   "key": "deposits/Universal Node Leather - Big 3"
+  },
+  {
+   "model": "Universal Node Leather - Small",
+   "prefab": "Water Strider 1x1 Small 2",
+   "key": "deposits/Universal Node Leather - Small 1"
+  },
+  {
+   "model": "Universal Node Leather - Small",
+   "prefab": "Water Strider 1x1 Small",
+   "key": "deposits/Universal Node Leather - Small 2"
+  },
+  {
+   "model": "Universal Node Mushroom Deposit - Big",
+   "prefab": "Mushroom Deposit 2x2 Big",
+   "key": "deposits/Universal Node Mushroom Deposit - Big 1"
+  },
+  {
+   "model": "Universal Node Mushroom Deposit - Small",
+   "prefab": "Mushroom Deposit 1x1 Small",
+   "key": "deposits/Universal Node Mushroom Deposit - Small 1"
+  },
+  {
+   "model": "Universal Node Root Deposit - Big",
+   "prefab": "Root Deposit 2x2 Big",
+   "key": "deposits/Universal Node Root Deposit - Big 1"
+  },
+  {
+   "model": "Universal Node Root Deposit - Small",
+   "prefab": "Root Deposit 1x1 Small",
+   "key": "deposits/Universal Node Root Deposit - Small 1"
+  },
+  {
+   "model": "Universal Node Stormbird Nest - Big",
+   "prefab": "Stormbird Nest 2x2 Big",
+   "key": "deposits/Universal Node Stormbird Nest - Big 1"
+  },
+  {
+   "model": "Universal Node Stormbird Nest - Small",
+   "prefab": "Stormbird Nest 1x1 Small",
+   "key": "deposits/Universal Node Stormbird Nest - Small 1"
+  },
+  {
+   "model": "Wood Node Moss Broccoli - Big",
+   "prefab": "MossBroccoli 2x2 Big",
+   "key": "deposits/Wood Node Moss Broccoli - Big 1"
+  },
+  {
+   "model": "Wood Node Moss Broccoli - Small",
+   "prefab": "MossBroccoli 1x1 Small",
+   "key": "deposits/Wood Node Moss Broccoli - Small 1"
+  },
+  {
+   "model": "Wood Node Snail Broodmother - Big",
+   "prefab": "Snail Brootmother 2x2 Big",
+   "key": "deposits/Wood Node Snail Broodmother - Big 1"
+  },
+  {
+   "model": "Wood Node Snail Broodmother - Small",
+   "prefab": "Snail Broodmother 1x1 Small",
+   "key": "deposits/Wood Node Snail Broodmother - Small 1"
+  },
+  {
+   "model": "Wood Node Wormtongue Nest - Big",
+   "prefab": "Wormtongue Nest 2x2 Big",
+   "key": "deposits/Marsh Node Insect Nest - Big 1"
+  },
+  {
+   "model": "Wood Node Wormtongue Nest - Small",
+   "prefab": "Wormtongue Nest 1x1 Small",
+   "key": "deposits/Marsh Node Insect Nest - Small 1"
+  },
+  {
+   "model": "Marsh Infinite Node Grain",
+   "prefab": "Marshlands Infinite Grain 3x3",
+   "key": "deposits/Marsh Infinite Node Grain 1"
+  },
+  {
+   "model": "Marsh Infinite Node Meat",
+   "prefab": "Marshlands Infinite Meat 5x5",
+   "key": "deposits/Marsh Infinite Node Meat 1"
+  },
+  {
+   "model": "Marsh Infinite Node Mushrooms",
+   "prefab": "Marshlands Infinite Mushroom 3x3",
+   "key": "deposits/Marsh Infinite Node Mushrooms 1"
+  },
+  {
+   "model": "Marsh Node Stone Deposit - Big",
+   "prefab": "Mossy Stone Deposit 2x2 Big",
+   "key": "deposits/Marsh Node Stone Deposit - Big 1"
+  },
+  {
+   "model": "Marsh Node Stone Deposit - Small",
+   "prefab": "Mossy Stone Deposit 1x1 Small",
+   "key": "deposits/Marsh Node Stone Deposit - Small 1"
+  },
+  {
+   "model": "Moor Node Reed Deposit - Big",
+   "prefab": "Reed Deposit 2x2 Big",
+   "key": "deposits/Moor Node Reed Deposit - Big 1"
+  },
+  {
+   "model": "Moor Node Reed Deposit - Small",
+   "prefab": "Reed Deposit 1x1 Small",
+   "key": "deposits/Moor Node Reed Deposit - Small 1"
+  },
+  {
+   "model": "Universal Node Clay Deposit - Big",
+   "prefab": "Clay Deposit 2x2 Big",
+   "key": "deposits/Universal Node Clay Deposit - Big 1"
+  },
+  {
+   "model": "Universal Node Clay Deposit - Small",
+   "prefab": "Clay Deposit 1x1 Small",
+   "key": "deposits/Universal Node Clay Deposit - Small 1"
+  },
+  {
+   "model": "Universal Node Sea Marrow Deposit - Big",
+   "prefab": "Sea Marrow Deposit 2x2 Big",
+   "key": "deposits/Universal Node Sea Marrow Deposit - Big 1"
+  },
+  {
+   "model": "Universal Node Sea Marrow Deposit - Small",
+   "prefab": "Sea Marrow Deposit 1x1 Small",
+   "key": "deposits/Universal Node Sea Marrow Deposit - Small 1"
+  },
+  {
+   "model": "Universal Node Stone Deposit - Big",
+   "prefab": "Stone Deposit 2x2 Big",
+   "key": "deposits/Universal Node Stone Deposit - Big 1"
+  },
+  {
+   "model": "Universal Node Stone Deposit - Small - Petrified Necropolis",
+   "prefab": "Stone Deposit 1x1 Small",
+   "key": "deposits/Universal Node Stone Deposit - Small - Petrified Necropolis 1"
+  },
+  {
+   "model": "Universal Node Stone Deposit - Small",
+   "prefab": "Stone Deposit 1x1 Small",
+   "key": "deposits/Universal Node Stone Deposit - Small - Petrified Necropolis 1"
+  },
+  {
+   "model": "Wood Node Flax - Big",
+   "prefab": "Flax 2x2 Big",
+   "key": "deposits/Wood Node Flax - Big 1"
+  },
+  {
+   "model": "Wood Node Flax - Small",
+   "prefab": "Flax 1x1 Small",
+   "key": "deposits/Wood Node Flax - Small 1"
+  }
+ ],
+ "trees": [
+  {
+   "model": "Bay Tree 1",
+   "prefab": "Bay Tree 1",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 1",
+   "prefab": "Bay Tree 1",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 1",
+   "prefab": "Bay Tree 2",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 1",
+   "prefab": "Bay Tree 3",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 1",
+   "prefab": "Bay Tree 3",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 1",
+   "prefab": "Bay Tree 6",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 2",
+   "prefab": "Bay Tree 4",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 2",
+   "prefab": "Bay Tree 5",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 2",
+   "prefab": "Bay Tree 6",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Bay Tree 2",
+   "prefab": "Bay Tree 3",
+   "key": "trees/Kelpwood"
+  },
+  {
+   "model": "Cave Tree 1",
+   "prefab": "Cave Tree 1",
+   "key": "trees/Basalt Tree"
+  },
+  {
+   "model": "Cave Tree 1",
+   "prefab": "Cave Tree 2",
+   "key": "trees/Basalt Tree"
+  },
+  {
+   "model": "Cave Tree 1",
+   "prefab": "Cave Tree 5",
+   "key": "trees/Basalt Tree"
+  },
+  {
+   "model": "Cave Tree 2",
+   "prefab": "Cave Tree 3",
+   "key": "trees/Basalt Tree"
+  },
+  {
+   "model": "Cave Tree 2",
+   "prefab": "Cave Tree 4",
+   "key": "trees/Basalt Tree"
+  },
+  {
+   "model": "Cave Tree 2",
+   "prefab": "Cave Tree 5",
+   "key": "trees/Basalt Tree"
+  },
+  {
+   "model": "CoralForest_Crimsonreach",
+   "prefab": "Coral Forest Tree 3",
+   "key": "trees/Crimsonreach Tree"
+  },
+  {
+   "model": "CoralForest_Musselsprout",
+   "prefab": "Coral Forest Tree A1",
+   "key": "trees/Musselsprout Tree"
+  },
+  {
+   "model": "CoralForest_Musselsprout",
+   "prefab": "Coral Forest Tree A2",
+   "key": "trees/Musselsprout Tree"
+  },
+  {
+   "model": "CoralForest_Musselsprout",
+   "prefab": "Coral Forest Tree A3",
+   "key": "trees/Musselsprout Tree"
+  },
+  {
+   "model": "CoralForest_Musselsprout",
+   "prefab": "Coral Forest Tree A4",
+   "key": "trees/Musselsprout Tree"
+  },
+  {
+   "model": "CoralForest_Musselsprout",
+   "prefab": "Coral Forest Tree A5",
+   "key": "trees/Musselsprout Tree"
+  },
+  {
+   "model": "CoralForest_Plateleaf",
+   "prefab": "Coral Forest Tree 4",
+   "key": "trees/Plateleaf Tree"
+  },
+  {
+   "model": "CoralForest_Plateleaf",
+   "prefab": "Coral Forest Tree 5",
+   "key": "trees/Plateleaf Tree"
+  },
+  {
+   "model": "CoralForest_Plateleaf",
+   "prefab": "Coral Forest Tree 5",
+   "key": "trees/Plateleaf Tree"
+  },
+  {
+   "model": "Cursed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Cursed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Cursed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Cursed Tree",
+   "prefab": "Cursed Tree 6",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Cursed Tree",
+   "prefab": "Cursed Tree 6",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Cursed Tree",
+   "prefab": "Cursed Tree 6",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Cursed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Last Biome 1",
+   "prefab": "Last Biome Tree 1",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 1",
+   "prefab": "Last Biome Tree 4",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 1",
+   "prefab": "Last Biome Tree 1",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 1",
+   "prefab": "Last Biome Tree 4",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 1",
+   "prefab": "Last Biome Tree 2",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 2",
+   "prefab": "Last Biome Tree 2",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 2",
+   "prefab": "Last Biome Tree 1",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 2",
+   "prefab": "Last Biome Tree 2",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 2",
+   "prefab": "Last Biome Tree 2",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 2",
+   "prefab": "Last Biome Tree 3",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 3",
+   "prefab": "Last Biome Tree 5",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 3",
+   "prefab": "Last Biome Tree 5",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 3",
+   "prefab": "Last Biome Tree 2",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 3",
+   "prefab": "Last Biome Tree 5",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 3",
+   "prefab": "Last Biome Tree 2",
+   "key": "trees/Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 4",
+   "prefab": "Last Biome Tree 6",
+   "key": "trees/Overgrown Abyssal Tree"
+  },
+  {
+   "model": "Last Biome 4",
+   "prefab": "Last Biome Tree 7",
+   "key": "trees/Overgrown Abyssal Tree"
+  },
+  {
+   "model": "Moorlands Tree 2",
+   "prefab": "Moorlands Tree 4",
+   "key": "trees/Coppervein Tree"
+  },
+  {
+   "model": "Moorlands Tree 2",
+   "prefab": "Moorlands Tree 5",
+   "key": "trees/Coppervein Tree"
+  },
+  {
+   "model": "Moorlands Tree 2",
+   "prefab": "Moorlands Tree 6",
+   "key": "trees/Coppervein Tree"
+  },
+  {
+   "model": "Moorlands Tree",
+   "prefab": "Moorlands Tree 1",
+   "key": "trees/Coppervein Tree"
+  },
+  {
+   "model": "Moorlands Tree",
+   "prefab": "Moorlands Tree 2",
+   "key": "trees/Coppervein Tree"
+  },
+  {
+   "model": "Moorlands Tree",
+   "prefab": "Moorlands Tree 3",
+   "key": "trees/Coppervein Tree"
+  },
+  {
+   "model": "Mushroom Tree Bugs",
+   "prefab": "Marshlands_Tree_01",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Bugs",
+   "prefab": "Marshlands_Tree_07",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Bugs",
+   "prefab": "Marshlands_Tree_04",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Bugs",
+   "prefab": "Marshlands_Tree_05",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Bugs",
+   "prefab": "Marshlands_Tree_06",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Classic",
+   "prefab": "Marshlands_Tree_02",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Classic",
+   "prefab": "Marshlands_Tree_03",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Classic",
+   "prefab": "Marshlands_Tree_05",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Classic",
+   "prefab": "Marshlands_Tree_06",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Classic",
+   "prefab": "Marshlands_Tree_01",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Classic",
+   "prefab": "Marshlands_Tree_07",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Mushroom Tree Classic",
+   "prefab": "Marshlands_Tree_05",
+   "key": "trees/Mushwood"
+  },
+  {
+   "model": "Poro Biome Tree 1",
+   "prefab": "Poro Biome Tree 1",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 1",
+   "prefab": "Poro Biome Tree 2",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 1",
+   "prefab": "Poro Biome Tree 1",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 1",
+   "prefab": "Poro Biome Tree 2",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 1",
+   "prefab": "Poro Biome Tree 3",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 2",
+   "prefab": "Poro Biome Tree 3",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 2",
+   "prefab": "Poro Biome Tree 3",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 2",
+   "prefab": "Poro Biome Tree 2",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Poro Biome Tree 2",
+   "prefab": "Poro Biome Tree 1",
+   "key": "trees/Tearsap Bamboo"
+  },
+  {
+   "model": "Sealed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Sealed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Sealed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Sealed Tree",
+   "prefab": "Cursed Tree 6",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Sealed Tree",
+   "prefab": "Cursed Tree 6",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Sealed Tree",
+   "prefab": "Cursed Tree 6",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Sealed Tree",
+   "prefab": "Cursed Tree 3",
+   "key": "trees/Dying Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 1",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 2",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 3",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 4",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 5",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 6",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 7",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 8",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 9",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 10",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 11",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 12",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 6",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 1",
+   "prefab": "Wasteland Tree 7",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 2",
+   "prefab": "Wasteland Tree 1",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 2",
+   "prefab": "Wasteland Tree 2",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 2",
+   "prefab": "Wasteland Tree 3",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 2",
+   "prefab": "Wasteland Tree 4",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 2",
+   "prefab": "Wasteland Tree 5",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 2",
+   "prefab": "Wasteland Tree 6",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Wasteland Tree 2",
+   "prefab": "Wasteland Tree 7",
+   "key": "trees/Ashen Tree"
+  },
+  {
+   "model": "Woodlands Tree",
+   "prefab": "Tree 1",
+   "key": "trees/Lush Tree"
+  },
+  {
+   "model": "Woodlands Tree",
+   "prefab": "Tree 2",
+   "key": "trees/Lush Tree"
+  },
+  {
+   "model": "Woodlands Tree",
+   "prefab": "Tree 3",
+   "key": "trees/Lush Tree"
+  },
+  {
+   "model": "Woodlands Tree",
+   "prefab": "Tree 4",
+   "key": "trees/Lush Tree"
+  },
+  {
+   "model": "Woodlands Tree",
+   "prefab": "Tree 5",
+   "key": "trees/Lush Tree"
+  },
+  {
+   "model": "Woodlands Tree",
+   "prefab": "Tree 6",
+   "key": "trees/Lush Tree"
+  },
+  {
+   "model": "Woodlands Tree",
+   "prefab": "Tree 7",
+   "key": "trees/Lush Tree"
+  }
+ ],
+ "lakes": [
+  {
+   "model": "Lake - Algae - Big",
+   "prefab": "Algae Lake 3x3 Big",
+   "key": "lakes/Lake - Algae - Big 1"
+  },
+  {
+   "model": "Lake - Algae - Small",
+   "prefab": "Algae Lake 2x2 Small",
+   "key": "lakes/Lake - Algae - Small 1"
+  },
+  {
+   "model": "Lake - Fish - Big",
+   "prefab": "Fish Lake 3x3 Big",
+   "key": "lakes/Lake - Fish - Big 1"
+  },
+  {
+   "model": "Lake - Fish - Small",
+   "prefab": "Fish Lake 2x2 Small",
+   "key": "lakes/Lake - Fish - Small 1"
+  },
+  {
+   "model": "Lake - Scales - Big",
+   "prefab": "Scales Lake 3x3 Big",
+   "key": "lakes/Lake - Scales - Big 1"
+  },
+  {
+   "model": "Lake - Scales - Small",
+   "prefab": "Scales Lake 2x2 Small",
+   "key": "lakes/Lake - Scales - Small 1"
+  },
+  {
+   "model": "Lake - Toxic Slug - Big",
+   "prefab": "Fish Lake 4x4 Big",
+   "key": "lakes/Lake - Toxic Slug - Big 1"
+  }
+ ],
+ "ores": [
+  {
+   "model": "Coal Ore",
+   "prefab": "Coal",
+   "key": "ores/Coal Ore"
+  },
+  {
+   "model": "Copper Ore",
+   "prefab": "Copper",
+   "key": "ores/Copper Ore"
+  },
+  {
+   "model": "Salt Ore",
+   "prefab": "Salt",
+   "key": "ores/Salt Ore"
+  }
+ ],
+ "springs": [
+  {
+   "model": "Small Spring Clearance",
+   "prefab": "Small Spring Clearance",
+   "key": "springs/Small Spring Clearance 1"
+  },
+  {
+   "model": "Small Spring Drizzle",
+   "prefab": "Small Spring Drizzle",
+   "key": "springs/Small Spring Drizzle 1"
+  },
+  {
+   "model": "Small Spring Storm",
+   "prefab": "Small Spring Storm",
+   "key": "springs/Small Spring Storm 1"
+  }
+ ]
+}

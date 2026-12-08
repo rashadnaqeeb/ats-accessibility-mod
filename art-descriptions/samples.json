@@ -1,0 +1,177 @@
+{
+ "buildings/Lizard House": {
+  "states": {
+   "level": [
+    "0",
+    "1",
+    "2"
+   ]
+  },
+  "text": [
+   "A small wooden house, nearly square and taller than it is wide, under a very steep roof with carved serpent heads at both ends.",
+   "The ridge of the roof dips in the middle and sweeps up toward the front and back, where the edge boards cross and rise into a pair of heads each, jaws open, looking outward.",
+   "The roof tiles overlap like scales, brick red fading to ashy purple, with yellow-green showing between them.",
+   {
+    "level=0": "Plain, straight beams divide the slopes of the roof.",
+    "level=1,2": "The beams that divide the slopes of the roof curl up at the ends like horns."
+   },
+   {
+    "level=1,2": "Long, curved ivory tusks jut from under the eaves, six to a side, so the whole house bristles."
+   },
+   "Heavy blue-black timbers frame the walls, which are pale plaster above, red boards below and dark stone at the foot, and the carved corner posts are lined with small white spikes.",
+   {
+    "level=2": "Red banners with sharp white markings hang at the corners, and red cloth is draped across the side walls."
+   },
+   {
+    "level=0,1": "At the front, a low red door banded in black sits under one thick plank.",
+    "level=2": "At the front, a low red door banded in black sits under a red awning."
+   },
+   "Above the door, two teardrop windows look like a pair of narrowed eyes.",
+   {
+    "level=0,1": "Above the windows, the triangle of wall under the roof is bare plaster, split by a single timber.",
+    "level=2": "Above the windows, a huge, pale green skull hangs on the triangle of wall under the roof, snout down and teeth bared."
+   },
+   {
+    "level=0": "The back wall has two more teardrop windows and no door, with bare plaster above them.",
+    "level=1,2": "The back wall has two more teardrop windows and no door, with a third, larger one above them."
+   }
+  ]
+ },
+ "buildings/Small Hearth": {
+  "states": {
+   "hub": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "fire": [
+    "lit",
+    "out",
+    "corrupted"
+   ],
+   "sacrifice": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A colossal stone beast, half tortoise and half dragon, crouching over a round hearthstone as if to guard it.",
+   "It is made of blue-green rock and stands several times the height of a villager.",
+   "Its domed shell rises like a hood, covered in deeply carved knots and spirals, with a ring like a staring eye on each side.",
+   "A horned dragon's head leans out from under the front rim of the shell, over the hearthstone, with upturned tusks and small orange eyes, and smoke curls around its face.",
+   "On each side of the head, a thick foreleg like a flipper, painted with faded orange swirls, rests on a ring of rough standing stones, which curves around the hearthstone and leaves the front open.",
+   {
+    "hub=0": "Beneath the beast, the hearthstone lies on bare earth.",
+    "hub=1,2,3": "Beneath the beast, the hearthstone is set in a round stone floor inlaid with blue and orange, with a broad gold ring around it."
+   },
+   {
+    "fire=lit": "The stone glows white-gold, orange flames leap from it toward the dragon's chin, and sparks drift across the ground.",
+    "fire=out": "No fire burns on the stone, which is cold and blue-gray, its carved rings plain to see.",
+    "fire=corrupted": "The fire burns a cold, brilliant blue, and black tentacles curl up out of the dark smoke that pools around it."
+   },
+   {
+    "hub=1,2,3": "Four blue pillars line the front, two tall and two short, each topped with a gold crescent."
+   },
+   {
+    "hub=2,3": "Thick ivy spills over the standing stones on both sides, dotted with large red star-shaped flowers, and ferns grow around the back of the shell."
+   },
+   {
+    "hub=3": "Two stout, carved pedestals stand behind the shell, each holding a wide gold dish with three small gold bowls in it, and small carved stones ring the floor."
+   },
+   {
+    "sacrifice=yes": "A great, thin ring of orange fire hangs in the air around the beast."
+   }
+  ]
+ },
+ "buildings/Manufactory": {
+  "states": {
+   "storm": [
+    "no",
+    "yes"
+   ],
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "An elegant two-story workshop with white walls, purple roofs, and brass and blue pipework along every edge.",
+   "The ground floor is wide, and the upper story is a smaller block at the back of it, under a low purple dome strapped with brass.",
+   {
+    "working=no": "Half of a large toothed wheel rises through a slot in the top of the dome, motionless.",
+    "working=yes": "Half of a large toothed wheel rises through a slot in the top of the dome, turning slowly in a spray of pale blue water."
+   },
+   "In front of the upper story, another purple roof reaches forward over the front door, with a fat brass cylinder along its ridge that glows blue at the end.",
+   "Beside the upper story, a long, curved strip of blue and green stained glass roofs one side of the ground floor, and the windows in the walls are narrow pointed arches framed in brass.",
+   {
+    "storm=no": "At the front corner, barrels are stacked on a small wooden deck, beside a purple canopy folded like a closed fan.",
+    "storm=yes": "At the front corner, barrels are stacked on a small wooden deck, sheltered from the rain by a wide purple canopy."
+   }
+  ]
+ },
+ "buildings/Farmfield": {
+  "states": {
+   "crop": [
+    "none",
+    "planted",
+    "ready"
+   ],
+   "plowed": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small square of rich red-brown earth in rough furrows, with crumbled edges and a few pale pebbles.",
+   {
+    "crop=none": "Nothing is growing in the field.",
+    "crop=planted": "Four low seedlings grow in the field, with jagged leaves of pale straw yellow.",
+    "crop=ready": "Thick tufts of tall, saw-edged brown leaves fill the field, with thin golden spikes poking out above them."
+   },
+   {
+    "plowed=yes": "Little gold four-pointed stars twinkle above the soil."
+   }
+  ]
+ },
+ "ghosts/Calm Ghost 29": {
+  "text": [
+   "A tall, thin figure, half man and half bird, made entirely of glowing blue light that is brightest at the edges.",
+   "He wears a hood drawn to a point like a beak, a long split coat, and trousers gathered above bare bird legs.",
+   "He is weeping, his clawed hands raised to his face, and the long feathers of his arms hang down on either side."
+  ]
+ },
+ "villagers/Lizard female": {
+  "text": [
+   "A sturdy, upright lizard with a smooth tan snout, a pale lower jaw and calm golden eyes.",
+   "Long, straight red hair falls down her back from under a wide, shallow straw hat.",
+   "She wears a short black jacket trimmed with white fur over a bright red top, laced at the waist, and her leggings are red in front and dark at the sides, edged in the same fur.",
+   "Her hands are dark, her feet have pale claws, and a thick tan tail curves down almost to the ground."
+  ]
+ },
+ "buildings/Lumbermill": {
+  "states": {
+   "working": [
+    "no",
+    "yes"
+   ]
+  },
+  "text": [
+   "A small sawmill shaped like a short tunnel, with a big water wheel sticking up through its roof.",
+   "The two long sides are walls of stacked logs, and both ends are open, each under a thick, round wooden arch.",
+   "There is no roof between the arches, and the top half of the wheel rises through that gap.",
+   {
+    "working=no": "The wheel has blue metal paddles, with a row of long wooden spikes along each rim, and it is not turning.",
+    "working=yes": "The wheel has blue metal paddles, with a row of long wooden spikes along each rim, and it turns slowly, with pale blue water streaming over it."
+   },
+   "Its axle is a carved log that reaches right across the building and rests on a tall, forked tree trunk outside each wall.",
+   {
+    "working=no": "A circular saw nearly fills the front arch, with long, jagged steel teeth, and it hangs motionless above two dark ramps.",
+    "working=yes": "A circular saw nearly fills the front arch, with long, jagged steel teeth, and it spins as a log slides up a dark ramp toward it."
+   },
+   "On the ground in front lie three fat logs on one side and a few cut planks on the other.",
+   "A beam runs along the top of each wall and pokes out at both ends, and each of the four tips is carved into the head of a frowning beaver with two long front teeth.",
+   "The corner posts under the heads are rough tree stumps, with their roots spreading over the ground."
+  ]
+ }
+}

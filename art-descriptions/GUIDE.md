@@ -1,0 +1,58 @@
+# Writing the descriptions
+
+The reader is a blind player of Against the Storm. They press a key on a thing in the game and hear what it looks like. They cannot check you, so accuracy comes first: write only what you can see in the images. Leave out what you cannot make out. Never fill in from knowledge of the game or from the thing's name.
+
+## Form
+
+1. Start straight with the description, never with "X is" or the thing's name: "A small, steep-roofed wooden hall, fierce and dragon-like, a little like a Viking longhouse." That opening may be a phrase. Everything after it is full sentences.
+2. The finished text is one flowing paragraph, correct in grammar in every state. Order it as an eye would travel: overall shape, size and mood first, then top to bottom or front to back.
+3. Present tense, this moment only. The player has no earlier state in mind. Banned: now, still, already, yet, again, no longer, has become, has been added, new, also, instead, upgraded, extra.
+4. Every description stands alone. The player may hear only this one, in any order. Never refer to another description, and never name a style the player would have to know: not "in the harpies' style", "typical human windows", "the usual blue roof", "like the Cookhouse". Describe the thing itself: "white walls, purple roofs, and brass and blue pipework along every edge".
+5. Comparisons are welcome when they rest on a shape or look that is really there, and compare with something from the real world. Say what the likeness is.
+6. Colour is welcome. So are mood words that the picture earns.
+7. Length: 80 to 150 words for a building, creature, monument or painting. 40 to 90 for a small or simple thing. 20 to 45 for a good or an icon. Detail is wanted; padding is not. No counting for its own sake.
+8. Words the game shows players only: geyser (not spring), pond (not lake), glade event (not relic), species (not race), Blightrot. Never "model", "texture", "sprite", "tile", "render", "asset". Do not explain what the thing does in play.
+9. Plain, warm, precise English. No "seems to", "appears to be", "the image shows", "we see". No em dashes. British or American spelling: American.
+10. Two versions of nearly the same thing (small and large, plain and purified) each get a full description of their own.
+
+## Can the listener build it?
+
+This is the test that matters most. The listener has no picture. They build the thing in their head, in the order you say it. Every sentence must give them something they can place.
+
+1. The first one or two sentences give the frame: what the thing is, its overall shape and rough size, and its main parts and how they sit together. Not a mood, not a riddle, not a striking detail. "A small sawmill shaped like a short tunnel, with a big water wheel sticking up through its roof."
+2. Every later part is attached to a part already named: on top of, outside each wall, inside the front arch, between the towers. Nothing floats. If you cannot say where a detail is, or it needs a long explanation, drop it.
+3. Finish one part before starting the next, and go in an order a hand could follow. Do not jump from roof to ground and back.
+4. One comparison for the overall shape if it truly helps, and few after that. A comparison must make a shape clearer. If it adds a second picture that fights the first (a tunnel, then horns, then a tortoise), cut it and describe the shape plainly.
+5. Mood words are seasoning: one or two in a description, earned by something named. "Fierce", "monstrous", "menacing" and "sinister" say nothing by themselves.
+6. One or two facts to a sentence. Do not pack a thing's material, color, number, position and a likeness in front of its noun.
+7. Use the plainest name for a part that the listener can be sure of. A gable, a lintel, a buttress or a finial needs a few words of where and what, or a plainer word.
+8. No cleverness that has to be solved, and nothing said for effect that is not there to be seen.
+
+Before: "A fierce, open-ended sawmill, like a log tunnel with a monstrous machine stuffed inside it. A great spiked wheel, its blue metal paddles studded along the rims with pointed wooden teeth, rises through the open roof and stands motionless. Its axle is a whole carved tree trunk, resting on two tall, pale forked trunks like horns. At the front and back are thick wooden arches that look like a tortoise's shell."
+After: buildings/Lumbermill in samples.json.
+
+For a person or creature: what it is, its build and stance first, then head, body, limbs, tail. For a painting: what the scene is and who or what is in it first, then where things are, then light and mood. For land: what covers the ground, what grows, how it is laid out, then color and mood.
+
+## Reading the images
+
+- Pictures on plain grey are clean studio views: usually two three-quarter views, then front and back. Glow and fire are missing there.
+- Pictures with ground around the thing come from the running game, with real light and effects. Ignore the small orange puff of fire at the lower left of every such picture, the mist at the edges, the orange or pale light beams in the sky, and anything standing nearby: buildings, villagers, grass, rocks with glowing jets, trees. They are not part of the thing. If something appears only in the game picture and not in the studio picture, and it is not light, fire, smoke or water, it is not part of the thing.
+- Some studio pictures show a flat square of dirt under the thing. Mention it only if it is clearly part of it.
+- The studio shows a building at rest. Its window panes are painted amber or orange even then, so do not call them dark: at rest describe the painted glass, and when it works or is lived in, light spills out of the windows. If working changes only smoke or sparks you cannot see in the pictures, leave the working state out.
+- In the studio, ghosts and villagers may stand with their arms out. Take the pose from the game picture.
+
+## File format
+
+JSON, one object, keyed exactly as in your batch list:
+
+{"buildings/Cookhouse": {"states": {"working": ["no", "yes"]}, "text": ["Opening phrase.", "A sentence.", {"working=no": "The windows are dark.", "working=yes": "Orange light glows in the windows."}, "A sentence."]}}
+
+- No states: leave "states" out, and "text" holds one or more strings.
+- A slot (an object) goes where its sentence belongs in the paragraph. Its keys are conditions: "level=0,1" means either; "storm=yes&working=no" needs both. At most one may match in any state. If none matches, the slot says nothing.
+- A state swaps a sentence. If an upgrade puts a skull where bare plaster was, one slot holds both sentences.
+- Every string in a slot must make sense whatever its neighbours say: name the thing, do not open with It, They, He, She, This or These.
+- Use only the states given in your batch list, and only if you can see a difference. If a state looks the same, leave it out.
+- The assembler adds scaffolding and Blightrot cysts to buildings by itself. Do not write those.
+
+samples.json holds approved examples. Check your file with: python3 assemble.py data/YOURFILE.json
+Read whole paragraphs as they will be spoken with: python3 assemble.py data/YOURFILE.json "buildings/Cookhouse" working=yes

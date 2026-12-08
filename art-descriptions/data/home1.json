@@ -1,0 +1,256 @@
+{
+ "seals/0 Normal Seal": {
+  "text": [
+   "A jagged rune in bright lime green, with a soft green glow.",
+   "Its main stroke is a thick, angular ring, broken open at the lower right, with a small loose diamond floating in the gap and a hooked blade sticking out above it."
+  ]
+ },
+ "seals/1 Hard Seal": {
+  "text": [
+   "A spiky, glowing rune in sky blue, all hooks and curved points, a little like a beast leaping to the right.",
+   "A deep, round bite is taken out of its lower right side."
+  ]
+ },
+ "seals/13 Ascension X Seal": {
+  "text": [
+   "A sharp-cornered ring of deep cobalt blue, in a violet glow.",
+   "The ring does not quite close: at the upper right, two long points reach toward each other like pincers."
+  ]
+ },
+ "seals/18 Ascension XV Seal": {
+  "text": [
+   "A heavy, blood red rune, like a pair of ragged horns rising from one base.",
+   "Two small red dots float one above the other between the horns, and a curved splinter hangs apart at the lower right."
+  ]
+ },
+ "seals/2 Very Hard Seal": {
+  "text": [
+   "A tall, vivid purple rune, with two long spikes at the top like upright ears.",
+   "Below them it splits into two legs, one long and one short, and a separate curl like a comma nestles between them."
+  ]
+ },
+ "seals/23 Ascension XX Seal": {
+  "text": [
+   "An angular, open claw of pale silver, coming to a point at the bottom, in a deep pink glow.",
+   "Its two sharp tips lean in toward each other at the top, almost closing the ring."
+  ]
+ },
+ "seals/3 Impossible Seal": {
+  "text": [
+   "A bold golden rune with a fiery orange glow.",
+   "It stands like an arch on two legs, the left one thin and pointed and the right one broad and curved like an axe blade, with a small loose shard at the upper left."
+  ]
+ },
+ "seals/8 Ascension V Seal": {
+  "text": [
+   "An icy white rune in a cold blue glow, like a gateway built of blades.",
+   "Two long legs taper to needle points, and the crossbar above them sags in the middle and sweeps up at both ends like horns."
+  ]
+ },
+ "citybuildings/0_Square": {
+  "text": [
+   "Crooked houses with bright orange roofs and timbered walls, huddled together under a blue sky.",
+   "Behind them looms the foot of an immense gray stone tower, so large that only its base fits in view."
+  ]
+ },
+ "citybuildings/1_Forge": {
+  "text": [
+   "A thick, square tower of white brick, banded in dark metal and wrapped in brass pipes.",
+   "Next to it stands a timbered house with a deep blue roof, and black smoke billows across the sky behind it."
+  ]
+ },
+ "citybuildings/2_Pionieer": {
+  "text": [
+   "The side of a tall timber-framed building, white between its brown beams, with a wooden balcony under a blue roof.",
+   "Lower blue roofs stretch away to the right, in front of a misty green forest and a gray sky."
+  ]
+ },
+ "citybuildings/3_Archives": {
+  "text": [
+   "A grand gray stone entrance, topped by two curling, gold-edged roof peaks, one above the other.",
+   "Broad steps lead up to a red arched door with a glowing amber window on each side, and green plants spill over the ledges."
+  ]
+ },
+ "citybuildings/4_Temple": {
+  "text": [
+   "A white stone church like a small fortress, with square towers under steep, pale blue roofs.",
+   "Warm orange light fills its arched doorway and pointed windows, against a heavy gray sky."
+  ]
+ },
+ "citybuildings/5_FirstDawn": {
+  "text": [
+   "A large timber-framed hall on a grassy rise, with a blue roof and two round wooden turrets.",
+   "Great wooden wheels, like the wheels of a water mill, are mounted on its side."
+  ]
+ },
+ "citybuildings/6_ResearchTower": {
+  "text": [
+   "A slim black tower on a bare rock, crackling with power.",
+   "Blue light glows in its slits, and bolts of blue lightning leap from a crown of claws at the top, while orange lava runs down a dark mountain behind."
+  ]
+ },
+ "factions/Forest": {
+  "text": [
+   "Two slanted red eyes, glowing in pitch darkness.",
+   "They glare out through a ragged gap in thick green leaves, as if something huge and angry were watching from the undergrowth."
+  ]
+ },
+ "factions/Town": {
+  "text": [
+   "A human eye, very close, under a dark, lowered brow and loose strands of black hair.",
+   "A fire blazes in it: the whole iris is filled with yellow, orange and red flames, edged with deep blue."
+  ]
+ },
+ "factions/BlueFaction": {
+  "text": [
+   "A flame carved from pale, veined stone, on a vivid blue ground.",
+   "Its lower edge is sliced off along a jagged line, and zigzags like lightning bolts run beneath it and down the side."
+  ]
+ },
+ "factions/GreenFaction": {
+  "text": [
+   "A flame carved from pale, veined stone, on a bright green ground.",
+   "Its middle is hollowed out in the shape of a spiky plant, and curved thorns and tendrils curl around it."
+  ]
+ },
+ "factions/OrangeFaction": {
+  "text": [
+   "A flame carved from pale, veined stone, on a burnt orange ground.",
+   "Three sharp spikes cut up into it from below, the middle one by far the tallest, and the tip of a stone pyramid stands underneath."
+  ]
+ },
+ "home/Empty room": {
+  "text": [
+   "A snug, sunny room built of thick old timbers, with a stone fireplace in the middle of the back wall, a window at the left, and two big tables in the foreground.",
+   "Heavy beams run along the low ceiling from front to back and rest on carved wooden brackets at the top of the back wall.",
+   "The walls are cream plaster, between curving wooden posts as stout as tree trunks.",
+   "In the left-hand wall, a small arched window stands open on a pale blue sky, with green plants trailing over its sill, and the sun lays a pool of gold on the floorboards.",
+   "The fireplace is dark gray stone, and its chimney narrows as it climbs to the ceiling.",
+   "Under a round arch the fire burns fiercely, staining the stones red and orange, and split logs are stacked at its left side.",
+   "A pair of stern, slanted eyes with sweeping feathered brows is carved into the stone above the arch.",
+   "To the right of the fireplace stands a sturdy, honey-colored cabinet, open at the front, with two columns of shelves.",
+   "Nearest of all, two heavy tables of dark, polished planks reach in from the left and the right, with a broad path between them to the fire."
+  ]
+ },
+ "home/Rosevine": {
+  "text": [
+   "Rosevine hangs from the ceiling beams at the right, in thick garlands of green and blue leaves.",
+   "Three huge scarlet flowers droop from them, with petals as pointed as flames and dark throats flecked with pale gold."
+  ]
+ },
+ "home/Board Game": {
+  "text": [
+   "A carved board game piece, blue-gray like weathered stone, stands near the inner end of the right-hand table.",
+   "It is a stout, scowling man in a hood, with an enormous drooping mustache and a beard down to his chest, gripping a pickaxe across his body."
+  ]
+ },
+ "home/Domesticated Sea Tiger": {
+  "text": [
+   "A sea tiger lies fast asleep in front of the fire, so big that it fills the space between the tables.",
+   "Its shaggy fur is a pale sea green with dark blue stripes, its chin rests beside one great black-clawed paw, and its body tapers into a thick tail with a forked fin, like a fish's."
+  ]
+ },
+ "home/Sparkdew Crystal": {
+  "text": [
+   "On the bottom left shelf of the cabinet sits a sparkdew crystal, a rough lump of dark blue stone.",
+   "One side is cut open to a smooth, brilliant turquoise face that gleams as though lit from within."
+  ]
+ },
+ "home/Mole Trophy": {
+  "text": [
+   "A mole's head is mounted on the chimney, in a wooden frame shaped like a teardrop, and it looks more like a monster than a mole.",
+   "Plates of bright blue hide cover its brow, its small red eyes glare, and its jaws gape wide around a ribbed red mouth full of white fangs."
+  ]
+ },
+ "home/Trade Contract": {
+  "text": [
+   "A trade contract lies near the front edge of the right-hand table: a few folded sheets of yellowed parchment, the top one closed with a round seal of bright red wax."
+  ]
+ },
+ "home/Marshglow Fungite": {
+  "text": [
+   "Marshglow fungite grows under the ceiling beams just right of the chimney, a splash of brilliant, unearthly blue.",
+   "Shaggy tufts hang down like ragged feathers, one of them dark green and the others electric blue, with curling tips and little blue mushrooms sprouting around them."
+  ]
+ },
+ "home/Landscape Painting": {
+  "text": [
+   "A wide landscape painting in a golden wooden frame hangs on the back wall, on the side toward the window.",
+   "Under a black, brooding sky, a pale stream tumbles past boulders into a green pool, with dark forest on the far bank and a twisted old tree leaning in at the right."
+  ]
+ },
+ "home/Ancient Artifact": {
+  "text": [
+   "An ancient artifact rests on the inner corner of the right-hand table, shaped like a half-closed eye.",
+   "It is a thick, pointed oval of tarnished gold, and set in the middle is a long, polished gem of the deepest blue."
+  ]
+ },
+ "home/Inscribed Slab": {
+  "text": [
+   "A broken slab of blue-gray stone lies on the right-hand table, near the front.",
+   "Its edges are chipped and notched like a piece from a puzzle, and the top is crowded with carved circles, each ringed or filled with tiny, unreadable signs."
+  ]
+ },
+ "home/Painting of the Ancient Hearth": {
+  "text": [
+   "Close to the left side of the chimney hangs a small, upright painting in a golden frame, showing an ancient hearth.",
+   "A lone figure in a dark hooded robe stands with an open book before a colossal stone dragon, horned and tusked, that crouches under its own great arched shell in a misty blue and green valley."
+  ]
+ },
+ "home/The Sparkcaster": {
+  "text": [
+   "The Sparkcaster lies across the top of the cabinet, a hefty, outlandish gun of blue steel, brass and polished wood.",
+   "Three barrels are bundled together at the front, a fat round drum sits under the middle, and a thick ribbed hose loops from the drum back to the wooden stock."
+  ]
+ },
+ "home/Ibex Rug": {
+  "text": [
+   "A great round rug in warm red and gold lies between the two tables, in front of the hearth.",
+   "At its center is a small, dark sun with wavy golden rays and lines of little stars, and a wide band of bold, angular patterns runs around the edge."
+  ]
+ },
+ "home/Dueling Umbrella": {
+  "text": [
+   "A dueling umbrella hangs point down on the right-hand wall, displayed on a wooden plaque like a prized sword.",
+   "It has a hooked gold handle, a broad gold crossguard set with a blue gem, and a tightly furled blue canopy, held by a round gold clasp and ending in a steel spike."
+  ]
+ },
+ "home/Reefbloom": {
+  "text": [
+   "Reefbloom hangs from the ceiling near the window, a huge, shaggy bundle of dark green leaves that turn lime green where the sun catches them.",
+   "Fleshy pink branches push out from among the leaves, forked like coral and tipped with orange, and two smaller, darker bunches hang behind, dotted with purple."
+  ]
+ },
+ "home/Storm Orb": {
+  "text": [
+   "At the outer end of the right-hand table stands a storm orb, a big glass globe full of shimmering blue light.",
+   "Threads of white lightning flicker around a dark blue feather floating inside, and the golden stand is shaped like a bird with a long swept-back crest, its wing wrapped around the glass."
+  ]
+ },
+ "home/Fishman Skull": {
+  "text": [
+   "A fishman skull grins from the bottom right shelf of the cabinet.",
+   "It is smooth, domed and bone white, with a round, staring eye socket and a wide jaw bristling with crooked fangs."
+  ]
+ },
+ "home/Plate of Food": {
+  "text": [
+   "A wide teal bowl of food sits in the middle of the right-hand table, heaped and gleaming.",
+   "Plump orange and red fruit topped with bright green leaves is piled up behind green and dark red grapes, next to a round golden loaf with a cross cut into its crust."
+  ]
+ },
+ "home/Uniform 5 - Decorated Belt": {
+  "text": [
+   "At the right, beyond the table, a splendid uniform stands on display: a long yellow coat with a pointed hood, and a blank, pale mask in the shadows beneath it.",
+   "A short blue mantle edged in silver covers the shoulders, with layered blue armor over one of them and a long blue cape hanging from the other.",
+   "A broad, decorated blue belt runs slantwise across the chest, fastened with a large silver disc."
+  ]
+ },
+ "home/Uniform 3 - Veteran's Shoulder Guard": {
+  "text": [
+   "A uniform stands on a wooden display base at the right, behind the table: a long, belted yellow coat with wide bronze-trimmed lapels.",
+   "A pale, sharp-nosed mask with dark eye slits looks out from under the hood, and a short blue mantle edged in silver covers the shoulders.",
+   "Over the mantle, one shoulder wears a veteran's guard of two curved, overlapping blue plates, engraved with rings and rimmed in silver."
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "home/Uniform 2 - Pioneer's Mantle": {
+  "text": [
+   "Behind the table at the right, a uniform is displayed on a wooden stand: a long, belted yellow coat with bronze trim, and a pale, sharp-nosed mask staring out from under its hood.",
+   "A pioneer's mantle lies over the shoulders, a short cape of rich blue cloth with a stiff collar and a patterned silver border."
+  ]
+ },
+ "home/Uniform 1 - Settler's Mask": {
+  "text": [
+   "A uniform stands on display at the right, behind the table: a long yellow raincoat with a pointed hood, a dark belt, and bronze trim on its wide lapels.",
+   "A settler's mask fills the hood, plain white and expressionless, with a sharp ridge for a nose, no mouth, and two dark slits for eyes."
+  ]
+ },
+ "home/Uniform 8 - Crimson Cloak": {
+  "text": [
+   "On a wooden stand behind the right-hand table is a magnificent uniform: a long silver-gray coat and hood trimmed in gold, with a white mask that wears a red and gold star between its eyes.",
+   "A blue mantle covers the shoulders, and a blue belt with a silver disc crosses the chest.",
+   "One shoulder is armored in blue plates rimmed with silver, and from the other falls a crimson cloak, embroidered in faded gold with a large crest and curling, leafy sprigs."
+  ]
+ },
+ "home/Uniform 6 - Royal Visage": {
+  "text": [
+   "A uniform fit for a court stands on display at the right, behind the table: a long, hooded yellow coat under a blue mantle, with blue armor on one shoulder, a long blue cape hanging from the other, and a blue belt with a silver disc across the chest.",
+   "The white mask under the hood is a royal visage, its eyes outlined in gold, with a red and gold star between them and more red and gold curling along the cheek."
+  ]
+ },
+ "home/Uniform 7 - Stornshorud Attire": {
+  "text": [
+   "Displayed behind the right-hand table is the stormshroud attire, a long, belted coat and pointed hood of cool silver-gray, edged with bright gold.",
+   "A white mask marked with a red and gold star looks out from the hood.",
+   "Over the coat go a blue mantle, layered blue armor on one shoulder, a long blue cape hanging from the other, and a slanting blue belt with a big silver disc."
+  ]
+ },
+ "home/Uniform 9 - Queen's Hand Pauldron": {
+  "text": [
+   "At the right, behind the table, stands a uniform of fearsome grandeur: a long silver-gray coat and hood trimmed in gold, and a white mask with a red and gold star between its eyes.",
+   "One shoulder carries a Queen's Hand pauldron, a dark steel skull with hollow eyes and hooked jaws, below a burst of red and orange feathers like a leaping fire.",
+   "A gold-embroidered crimson cloak hangs beneath the skull, a blue belt with a silver disc crosses the chest, and layered blue armor covers the other shoulder."
+  ]
+ },
+ "home/Uniform 0 - Standard Uniform": {
+  "text": [
+   "A uniform stands on a wooden display base at the right, behind the table: a long raincoat of mustard yellow, with bronze trim on its wide lapels, big turned-back cuffs and a plain dark belt.",
+   "The pointed hood is raised, and there is only black shadow inside it, as if an invisible person were wearing the coat."
+  ]
+ },
+ "home/Uniform 4 - Viceroy's Cape": {
+  "text": [
+   "Behind the right-hand table, a uniform is proudly displayed: a long, hooded yellow coat with bronze trim and a dark belt, and a blank white mask in the shadow of its hood.",
+   "A short blue mantle edged in silver covers the shoulders, with heavy blue armor over one of them.",
+   "From the other hangs the Viceroy's cape, deep blue and falling in thick folds almost to the hem of the coat."
+  ]
+ },
+ "home/Fully decorated room": {
+  "text": [
+   "A warm, timbered room crammed with treasures, with a dark stone fireplace blazing in the middle of the back wall and a big wooden table in each front corner.",
+   "Between the tables, on a round red and gold rug, a giant sea-green tiger with blue stripes and a fish's tail lies asleep before the fire.",
+   "The snarling blue head of a monstrous mole glares from the chimney.",
+   "To the left of it hang two golden-framed paintings, a gloomy stream and a misty valley with a stone dragon, and farther left sunlight slants in through an arched window.",
+   "To the right of the hearth, a three-barreled gun lies on top of a cabinet, whose shelves hold a turquoise crystal and a fanged skull.",
+   "Next to the cabinet stands a masked, silver-gray uniform with a crimson cloak and a steel skull on one shoulder, and a jeweled blue umbrella hangs like a sword on the wall at the far right.",
+   "Shaggy bunches of leaves hang from the ceiling beams, with pink coral branches near the window, and electric blue tufts and huge scarlet flowers at the right.",
+   "The right-hand table is crowded with a gold artifact like an eye, a carved miner, an inscribed stone slab, a bowl of fruit and bread, a sealed letter, and a glowing blue orb held by a golden bird."
+  ]
+ },
+ "city/whole view": {
+  "text": [
+   "A wide, misty valley seen from above, with a colossal white tower in the middle and a vast volcano behind it.",
+   "On the left the sky is soft blue and cream, its clouds touched with gold, and toward the right it thickens into a storm as dark as midnight.",
+   "The volcano fills the background right of center, its gray-green slopes veined with glowing orange lava and its summit lost in the storm.",
+   "The white tower at its foot is the Citadel, split in two at the top.",
+   "A spark as bright as a star burns in the split, and from it a beam of orange fire shoots straight up into the clouds.",
+   "To the left of the Citadel, a crooked horn of dark rock juts up in front of low, hazy hills, and to the right lies a low mound of bare rock.",
+   "A flat plain spreads out before the tower, and nearer to us a belt of dark forest crosses the valley, with mist pooling between the trees.",
+   "In the left foreground, a green hillside strewn with boulders climbs to a towering crag, its flat top leaning out over a sheer drop, with a pale path winding up to it.",
+   "On the right, a second rocky height rises out of the forest, and mist rolls off it like smoke."
+  ]
+ },
+ "city/left": {
+  "text": [
+   "The left side of the valley, under a pale sky of blue and cream clouds touched with gold.",
+   "A path zigzags up a green, boulder-strewn hillside to the flat top of a great leaning crag, and beyond it a smaller horn of dark rock juts up in front of misty blue hills."
+  ]
+ },
+ "city/centre": {
+  "text": [
+   "The middle of the valley, where the white tower of the Citadel sends a beam of orange fire up into the clouds.",
+   "The lava-streaked flank of the volcano rises steeply behind it, and mist drifts over the forest in front."
+  ]
+ },
+ "city/right": {
+  "text": [
+   "The right side of the valley, where the volcano's glowing slopes vanish into a wall of midnight blue storm cloud.",
+   "In front of them stands a rocky height, with pale blue mist spilling off it like a waterfall and down over the forest."
+  ]
+ },
+ "city/Citadel": {
+  "text": [
+   "The Citadel's foot is broad and white, with thick, slanting walls around a great arched gate, and dark iron scrollwork curls above the gate.",
+   "From there the tower narrows in steps, lined with rows of tall arches, to the two slim halves at the top.",
+   "Their inner edges glow like hot iron, and on a dark panel between them shines an orange emblem like a sprig of leaves."
+  ]
+ },
+ "city/Market": {
+  "text": [
+   "The town around the Dim Square fills the plain at the foot of the Citadel, hundreds of close-packed timbered houses and stubby round towers with bright orange-red roofs.",
+   "Tiny windows glow yellow in the walls, and blue mist seeps through the streets."
+  ]
+ },
+ "city/BrassForge": {
+  "text": [
+   "The Brass Forge squats on the low mound of rock to the right of the Citadel.",
+   "It is a massive square tower of pale brick, belted with stone ledges and gripped by fat blue pipes with brass collars, with two stout brass-capped chimneys on the roof.",
+   "A small timbered hall leans against its left side, and a row of giant cogwheels rises behind the hall's blue roof."
+  ]
+ },
+ "city/Vanguard Spire": {
+  "text": [
+   "The Vanguard Spire stands far off to the left of the Citadel, on the tip of the crooked horn of rock.",
+   "It is a thin, round tower the color of slate, ribbed like a cage and ringed with small hooks, and at the top a crown of great curved claws closes around empty air."
+  ]
+ },
+ "city/Cathedral": {
+  "text": [
+   "The Monastery of the Vigilant Flame stands high on the rocky height at the right, a white stone church with two square towers and tall, needle-sharp spires of pale blue.",
+   "Golden light shines from the arched door and the pair of pointed windows between the towers, and the long, dark hall behind them disappears into blue mist."
+  ]
+ },
+ "city/PioneersGate": {
+  "text": [
+   "The Pioneers' Gate stands at the edge of the forest in the right foreground, a tall timber-framed house with white walls and steep, mossy blue roofs that flare out at the bottom.",
+   "A long open shed stretches from its side, sheltering covered wagons, and another wagon with a bright red cover waits by the front steps."
+  ]
+ },
+ "city/First Dawn Headquaters": {
+  "text": [
+   "The First Dawn Headquarters perches on the very top of the leaning crag at the left, dizzyingly high above the plain.",
+   "It is a tall, timber-framed hall with white brick walls, a curving blue roof and two round wooden turrets with pointed blue caps, and three big spoked wheels, like mill wheels, are fixed to its side."
+  ]
+ },
+ "city/Obsidian Archives": {
+  "text": [
+   "The Obsidian Archive sits on the grass at the bottom of the left-hand hillside, a stately gray stone building with several wings.",
+   "Its mossy blue roofs end in curling, gold-edged peaks, and below them amber light glows in rows of pointed windows.",
+   "The arched doors are red, and a thick mass of green ivy swallows the right end of the building."
+  ]
+ },
+ "city/Home": {
+  "text": [
+   "Your home is a little wooden house on the grass in the foreground, just left of center.",
+   "Its blue shingled roof, furry with moss, sweeps from a tall, sharp peak down to the ground on both sides like a tent, and its warm orange-brown front has two small pointed doorways and one slim window.",
+   "Next to it sits a boulder carved into the head of a frowning old man with a long mustache and beard."
+  ]
+ },
+ "homecharacter/body": {
+  "text": [
+   "A striking woman with the bearing of a seasoned warrior, in a crimson cloak, with the skull of a beast for armor on one shoulder.",
+   "Her long, wavy hair is blue-green, like weathered copper, and it tumbles past her shoulders and falls across part of her face.",
+   "Under it, a rough red scar like scales or an old burn surrounds her right eye, which is closed.",
+   "The skull on her right shoulder is huge and steel blue, with round black eye sockets and a pointed snout.",
+   "Between it and her neck bristles a thick collar of feathers, dark red at the tips and blazing orange at her throat.",
+   "The cloak hangs from under the skull to below her waist and hides that arm.",
+   "On her left side she wears a fitted dark blue tunic, brown leather edged with gold, and a long brown glove, and that hand is raised beside her, palm up."
+  ]
+ },
+ "homecharacter/ST_HEAD_ANGRY 1": {
+  "text": [
+   "Her head is turned slightly away, and she gives a cold sidelong glare, brow furrowed and lips pressed tight."
+  ]
+ },
+ "homecharacter/ST_HEAD_ANGRY 2": {
+  "text": [
+   "She scowls straight ahead, her brow drawn down hard over a pale blue left eye and her lips parted on a sharp word."
+  ]
+ },
+ "homecharacter/ST_HEAD_ANGRY 3": {
+  "text": [
+   "She is shouting, her mouth wide open and her left eye blazing under a fierce frown."
+  ]
+ },
+ "homecharacter/ST_HEAD_ANGRY 4": {
+  "text": [
+   "She looks sidelong with her teeth clenched and bared, her whole face tight with anger."
+  ]
+ },
+ "homecharacter/ST_HEAD_HAPPY": {
+  "text": [
+   "She is laughing out loud, her left eye squeezed shut too and her mouth open in a broad, delighted grin."
+  ]
+ },
+ "homecharacter/ST_HEAD_NEUTRAL 1": {
+  "text": [
+   "Her pale blue left eye looks at you calmly, and she wears a small, knowing, closed-lipped smile."
+  ]
+ },
+ "homecharacter/ST_HEAD_NEUTRAL 2": {
+  "text": [
+   "She smiles easily, her lips a little parted, as if chatting with a friend."
+  ]
+ },
+ "homecharacter/ST_HEAD_NEUTRAL 3": {
+  "text": [
+   "Her head is turned to the side, and she glances across with a faint, quiet smile and a raised eyebrow."
+  ]
+ },
+ "homecharacter/ST_HEAD_NEUTRAL 4": {
+  "text": [
+   "She tilts her head and smiles warmly, her left eye soft and a little narrowed."
+  ]
+ },
+ "homecharacter/ST_HEAD_PROUD 1": {
+  "text": [
+   "She looks at you from under a lowered left eyelid with a confident, satisfied smile."
+  ]
+ },
+ "homecharacter/ST_HEAD_PROUD 2": {
+  "text": [
+   "She beams with pride, her left eye closed too and her smile wide, while little gold stars twinkle around her head."
+  ]
+ },
+ "homecharacter/ST_HEAD_SAD 1": {
+  "text": [
+   "Her brow is creased with worry, her left eyelid droops, and the corners of her mouth turn down."
+  ]
+ },
+ "homecharacter/ST_HEAD_SAD 2": {
+  "text": [
+   "She looks pained, her brow pinched upward and her lips parted as if searching for something kind to say."
+  ]
+ },
+ "homecharacter/ST_HEAD_SHOCK": {
+  "text": [
+   "Her left eye is wide open under a high eyebrow, and she smiles in happy surprise."
+  ]
+ },
+ "homecharacter/ST_HEAD_SHOCK 2": {
+  "text": [
+   "She stares in alarm, her left eye wide, her eyebrow raised and her lips parted."
+  ]
+ },
+ "homecharacter/ST_HEAD_THINKING": {
+  "text": [
+   "Her head is turned and slightly bowed, and she gazes down at nothing, serious and deep in thought."
+  ]
+ },
+ "homecharacter/ST_HEAD_THINKING 2": {
+  "text": [
+   "Her head is turned and slightly bowed, and her left eye is closed too, as if she were remembering something."
+  ]
+ },
+ "homecharacter/ST_HEAD_THINKING 3": {
+  "text": [
+   "Her head is turned and slightly bowed, but she looks up from under a raised eyebrow, thoughtful and a little wistful."
+  ]
+ }
+}

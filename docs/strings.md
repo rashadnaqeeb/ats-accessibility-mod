@@ -58,7 +58,7 @@ What the code calls things, and what the game calls them:
 
 ## Descriptions of how things look
 
-What F2 says is not in the string tables. It is in `assets/looks/en`, one file per kind of thing, and `loc.py` does not check it. `assets/looks/keys.json` says which things share a description. `tools/looks/import.py` writes both from the writers' folder, so a change to the English is made there, or it is lost at the next import. A translation is a folder beside `en` with the same files and keys. Any description it lacks is spoken in English.
+What F2 says is not in the string tables. It is in `assets/looks/en`, one file per kind of thing, and `loc.py` does not check it. `assets/looks/keys.json` says which things share a description. `tools/looks/import.py` writes both from the writers' folder, `art-descriptions` (run `python3 tools/looks/import.py art-descriptions`), so a change to the English is made there, or it is lost at the next import. A translation is a folder beside `en` with the same files and keys. Any description it lacks is spoken in English.
 
 ## Plural forms
 
