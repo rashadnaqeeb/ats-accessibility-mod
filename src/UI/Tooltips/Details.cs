@@ -70,7 +70,9 @@ namespace ATSAccessibility.UI.Tooltips {
 		public static void OpenPage(Action<DetailsDoc> source) {
 			bool failed = false;
 			var doc = DetailsScreen.Run(source, ref failed);
-			if (doc.Lines.Count == 0) {
+			// Nothing, or nothing but the thing's own title (the name the player was already on):
+			// no details.
+			if (doc.Lines.Count == 0 || (doc.Lines.Count == 1 && doc.Lines[0].Heading)) {
 				Tts.Speak(Loc.T("common.nav.no_details"), interrupt: true);
 				return;
 			}

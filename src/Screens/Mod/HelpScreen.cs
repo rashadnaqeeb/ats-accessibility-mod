@@ -52,6 +52,13 @@ namespace ATSAccessibility.Screens.Mod {
 				}
 				b.PopContext();
 			}
+			// The list itself closes with Escape, which none of the lines above says.
+			var back = Input.InputManager.Find("ui.back");
+			if (back != null) {
+				b.BeginStop("help:close");
+				b.AddItem(ControlId.Structural("help:close"),
+					GraphNodes.Text(() => Loc.T("mod.help.line", new { action = Loc.T("mod.help.close"), keys = back.BindingsDisplay })));
+			}
 		}
 	}
 }
