@@ -102,7 +102,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 						have = GameMB.StorageService.GetStorage().GetAmount(good().name),
 					});
 					node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
-					if (slot.button.enabled && side.Set[set].goods.Length > 1) choices = () => Loc.T("buildingscivic.goods.choices", new { count = side.Set[set].goods.Length });
+					if (slot.button.enabled) choices = () => Spoken.Alternatives(side.Set[set].goods.Length - 1);
 				}
 				node.SearchText = () => Spoken.GoodName(good());
 				// One identity in every phase, so focus stays when the decision is made or undone.

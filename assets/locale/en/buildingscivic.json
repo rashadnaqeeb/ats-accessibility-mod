@@ -1,7 +1,7 @@
 {
 	"_goods": "Required goods, in the port and in glade events",
-	"_buildingscivic.goods.choices": "Spoken after a good that can be swapped for another. {count} includes the one picked now, so it is two or more.",
-	"buildingscivic.goods.choices": "{count} alternatives",
+	"_buildingscivic.goods.alternatives": "Spoken after a good, or several, that can be swapped for another. {count} is how many others there are.",
+	"buildingscivic.goods.alternatives": { "one": "{count} alternative", "other": "{count} alternatives" },
 	"buildingscivic.goods.stored": "{amount} in storage",
 	"_hearth": "The hearth's building panel",
 	"buildingscivic.hearth.section.fuels": "@GameUI_HearthPanel_Fuel Allowed Fuel",
@@ -26,7 +26,7 @@
 	"buildingscivic.relic.section.requirements": "@GameUI_RelicPanel_RequirementsHeader Requirements",
 	"buildingscivic.relic.section.rewards": "@GameUI_RelicPanel_RewardsHeader Rewards",
 	"buildingscivic.relic.section.waiting": "Goods to collect",
-	"_buildingscivic.relic.next": "An effect or reward that replaces the current one when a timer ends. {time} is like 02:30.",
+	"_buildingscivic.relic.next": "An effect or reward that replaces the current one when a timer ends. {time} is a length of time, spoken like '2 minutes 30 seconds'.",
 	"buildingscivic.relic.next": "In {time}: {effect}",
 	"_buildingscivic.relic.while_working": "An effect that holds only while villagers work on the event.",
 	"buildingscivic.relic.while_working": "While working: {effect}",

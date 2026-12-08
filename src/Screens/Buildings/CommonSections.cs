@@ -234,7 +234,9 @@ namespace ATSAccessibility.Screens.Buildings {
 			// One identity either way: the game switches the slot's button on and off as the
 			// picked perk changes.
 			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
-			b.AddItem(BuildingNodes.Id(slot, "cost"), node.WithValue(lacking).WithThing(() => slot.current));
+			b.AddItem(BuildingNodes.Id(slot, "cost"), node.WithValue(lacking)
+				.WithValue(() => slot.button.enabled && slot.set != null ? Spoken.Alternatives(slot.set.goods.Length - 1) : null, live: false)
+				.WithThing(() => slot.current));
 		}
 
 		// ---- effects ----

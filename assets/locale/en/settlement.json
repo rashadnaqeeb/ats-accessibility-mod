@@ -115,7 +115,7 @@
 	"settlement.readout.species.unrewarded": "{species} {population}, resolve {resolve}",
 	"settlement.readout.species.rising": "rising to {target}",
 	"settlement.readout.species.falling": "falling to {target}",
-	"_settlement.time.hours": "Lengths of time in words. Hours are said only where voices read 02:30 as a time of day (Japanese, Chinese).",
+	"_settlement.time.hours": "Lengths of time in words. Every 02:30 in a line, the game's own too, is spoken as 2 minutes 30 seconds.",
 	"settlement.time.hours": { "one": "{count} hour", "other": "{count} hours" },
 	"_settlement.time.with_hours": "{hours} is settlement.time.hours, {rest} the minutes and seconds.",
 	"settlement.time.with_hours": "{hours} {rest}",

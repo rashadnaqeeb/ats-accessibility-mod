@@ -179,8 +179,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				? Loc.T("common.pick.good", new { name = Spoken.GoodName(slot.current), need = slot.current.amount, have = stored() })
 				: BuildingNodes.Fact(Spoken.GoodName(slot.current), slot.counter.text);
 			Func<string> inStorage = () => slot.set != null ? null : Loc.T("buildingscivic.goods.stored", new { amount = stored() });
-			Func<string> choices = () => slot.set != null && slot.set.goods.Length > 1
-				? Loc.T("buildingscivic.goods.choices", new { count = slot.set.goods.Length }) : null;
+			Func<string> choices = () => slot.set != null ? Spoken.Alternatives(slot.set.goods.Length - 1) : null;
 			// One identity either way: the game switches the slot's button off at the start.
 			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
 			node.SearchText = () => Spoken.GoodName(slot.current);

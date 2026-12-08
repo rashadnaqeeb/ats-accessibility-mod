@@ -45,6 +45,11 @@ namespace ATSAccessibility.UI.Controls {
 			return GameData.Amount(good.amount, MB.Settings.GetGood(good.name).displayName.Text);
 		}
 
+		/// <summary>"2 alternatives": how many goods a slot offers besides those its line names. Null
+		/// for none.</summary>
+		public static string Alternatives(int others)
+			=> others > 0 ? Localization.Plurals.Text("buildingscivic.goods.alternatives", others, new { count = others }) : null;
+
 		/// <summary>A good's own name, without an amount. (<c>Details.NameOf(good)</c> includes the
 		/// amount.) Null for no good, or one the game has no name for.</summary>
 		public static string GoodName(Good good) {

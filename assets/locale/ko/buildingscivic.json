@@ -1,5 +1,4 @@
 {
-  "buildingscivic.goods.choices": "{count}가지 중 선택 가능",
   "buildingscivic.goods.stored": "재고 {amount}",
   "buildingscivic.hearth.fire": "불 {percent}%, 남은 시간 {time}",
   "buildingscivic.hearth.fire.none": "불",

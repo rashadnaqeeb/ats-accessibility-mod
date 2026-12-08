@@ -1,5 +1,4 @@
 {
-  "buildingscivic.goods.choices": "választható: {count}",
   "buildingscivic.goods.stored": "raktárban {amount}",
   "buildingscivic.hearth.fire": "Tűz {percent}%, még {time}",
   "buildingscivic.hearth.fire.none": "Tűz",

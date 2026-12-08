@@ -1,5 +1,4 @@
 {
-  "buildingscivic.goods.choices": "{count} opciones",
   "buildingscivic.goods.stored": "{amount} en almacén",
   "buildingscivic.hearth.fire": "Fuego {percent}%, tiempo restante {time}",
   "buildingscivic.hearth.fire.none": "Fuego",

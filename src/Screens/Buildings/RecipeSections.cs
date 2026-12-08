@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -189,9 +190,10 @@ namespace ATSAccessibility.Screens.Buildings {
 			});
 		}
 
-		/// <summary>"3 alternatives", for an ingredient with alternatives.</summary>
+		/// <summary>"1 alternative": the goods of an ingredient that are switched off. Those allowed
+		/// are in its line.</summary>
 		internal static string Choices(IngredientSlot slot)
-			=> slot.state != null && slot.state.Length > 1 ? Loc.T("buildingscivic.goods.choices", new { count = slot.state.Length }) : null;
+			=> slot.state != null && slot.state.Length > 1 ? Spoken.Alternatives(slot.state.Count(option => !option.allowed)) : null;
 
 		/// <summary>Whether the game marks a slot's good as short.</summary>
 		internal static bool Lacking(GoodsSetSlotHighlight highlight)

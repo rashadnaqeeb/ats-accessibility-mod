@@ -1,5 +1,4 @@
 {
-  "buildingscivic.goods.choices": "варіантів на вибір: {count}",
   "buildingscivic.goods.stored": "у сховищі {amount}",
   "buildingscivic.hearth.section.sacrifices": "Жертвування",
   "buildingscivic.hearth.fire": "Вогонь {percent}%, залишилось {time}",

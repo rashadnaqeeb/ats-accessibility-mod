@@ -1,5 +1,4 @@
 {
-  "buildingscivic.goods.choices": "{count} seçenek",
   "buildingscivic.goods.stored": "depoda {amount}",
   "buildingscivic.hearth.fire": "Ateş %{percent}, kalan {time}",
   "buildingscivic.hearth.fire.none": "Ateş",

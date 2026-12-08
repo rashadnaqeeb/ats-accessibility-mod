@@ -214,7 +214,7 @@ namespace ATSAccessibility.Speech {
 			if (string.IsNullOrEmpty(text)) return false;
 			text = Localization.CountedGoods.Rewrite(text);
 			if (Localization.LocalizationManager.Language == "en") text = Localization.EnglishCounts.Fix(text);
-			text = Localization.SpokenTimers.Rewrite(text, Localization.LocalizationManager.Language, Localization.Durations.Words);
+			text = Localization.SpokenTimers.Rewrite(text, Localization.Durations.Words);
 #if DEBUG
 			Dev.DevServer.Instance.TapSpeech(text);
 			LastRoute = DescribeRoute(config, interrupt);
