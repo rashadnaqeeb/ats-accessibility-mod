@@ -183,7 +183,7 @@ namespace ATSAccessibility.Screens.Common {
 
 	/// <summary>The "what's new" popup: one game update at a time, with two arrow buttons that page
 	/// through older and newer updates. The arrows are pictures, so they are named here, and
-	/// pressing one speaks the name of the update it turned to.</summary>
+	/// pressing one goes to the top of the update it turned to.</summary>
 	public sealed class UpdatesScreen: PopupScreen<UpdatesPopup> {
 		public UpdatesScreen() : base(title: p => PopupScreens.Header(p, "Title")) { }
 
@@ -198,6 +198,6 @@ namespace ATSAccessibility.Screens.Common {
 
 		private static NodeVtable Arrow(UpdatesPopup popup, UnityEngine.UI.Button button, string labelKey)
 			=> ControlNodes.Button(button, () => Loc.T(labelKey))
-				.WithResult(() => popup.nameText.text, was => popup.nameText.text == was ? null : popup.nameText.text);
+				.ThenFocusId(() => GraphBuilderControls.TextId(popup.nameText));
 	}
 }

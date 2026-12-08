@@ -163,11 +163,14 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable Choice(this GraphBuilder b, Component button, Func<bool> selected, Func<string> label = null)
 			=> b.Add(button, () => ControlNodes.Choice(button, selected, label));
 
+		/// <summary>The identity of a line over one of the game's texts.</summary>
+		public static ControlId TextId(TMP_Text text) => ControlId.Referenced(text, "text:" + text.GetInstanceID());
+
 		/// <summary>A line of the game's own text, read live. Skipped while hidden or empty.</summary>
 		public static NodeVtable Text(this GraphBuilder b, TMP_Text text) {
 			if (!Shown(text) || string.IsNullOrWhiteSpace(text.text)) return Detached();
 			var node = ControlNodes.Text(text);
-			b.AddItem(ControlId.Referenced(text, "text:" + text.GetInstanceID()), node);
+			b.AddItem(TextId(text), node);
 			return node;
 		}
 

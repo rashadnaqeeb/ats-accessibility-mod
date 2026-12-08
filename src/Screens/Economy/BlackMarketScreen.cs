@@ -36,7 +36,7 @@ namespace ATSAccessibility.Screens.Economy {
 			for (int i = 0; i < popup.slots.Count; i++) {
 				var slot = popup.slots[i];
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				string key = "economy:blackmarket:offer:" + i + ":" + slot.offer.startTime;
+				string key = Key(i, slot);
 				var id = ControlId.Referenced(slot.offer, key);
 				if (slot.offer.bought) b.AddItem(id, Bought(popup, slot));
 				else Offer(b, popup, slot, id, key);
@@ -122,7 +122,16 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithValue(() => Spoken.Good(popup.rerollPrice.good))
 				.WithValue(cooldown, live: false)
 				.WithResult(() => Loc.T("economy.blackmarket.rerolled", new { offers = Offers(popup) }))
+				.ThenFocusId(() => First(popup))
 				.WithRefusal(() => cooldown() ?? EconomyParts.NotEnough(popup.rerollPrice.good));
+		}
+
+		private static string Key(int index, BlackMarketOfferSlot slot) => "economy:blackmarket:offer:" + index + ":" + slot.offer.startTime;
+
+		private static ControlId First(BlackMarketPopup popup) {
+			for (int i = 0; i < popup.slots.Count; i++)
+				if (GraphBuilderControls.Shown(popup.slots[i])) return ControlId.Structural(Key(i, popup.slots[i]));
+			return null;
 		}
 
 		// The goods now on offer: what the reroll brought.

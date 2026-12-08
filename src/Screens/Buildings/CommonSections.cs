@@ -40,6 +40,11 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		// ---- status ----
 
+		private static string Hush() {
+			Tts.Stop();
+			return null;
+		}
+
 		/// <summary>The building's name with its state: "Lumber Mill, paused". The first line of the
 		/// panel and what is spoken when the panel turns to another building.</summary>
 		public static string Heading(BuildingPanel panel) {
@@ -79,8 +84,9 @@ namespace ATSAccessibility.Screens.Buildings {
 			var move = panel.moveButton;
 			if (move != null)
 				b.Button(move.button).WithDetails(Details.OfControl(move.trigger));
-			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous"));
-			b.Button(panel.nextButton, () => Loc.T("buildings.status.next"));
+			// The panel turns to another building: its first line answers the key.
+			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous")).WithResult(Hush);
+			b.Button(panel.nextButton, () => Loc.T("buildings.status.next")).WithResult(Hush);
 		}
 
 		// "Specialization bonus: Farming", for the tags the panel shows as icons now. Null for none.

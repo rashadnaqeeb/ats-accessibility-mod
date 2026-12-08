@@ -387,10 +387,8 @@ namespace ATSAccessibility.UI.Controls {
 
 		/// <summary>
 		/// For an option of a pick popup: say what was picked. After the pick the game either
-		/// closes the popup or fills the same slots with the next pick. The slots are the same
-		/// objects, so focus has not moved and nothing would be spoken by itself; in that case the
-		/// option now under the focus is read after the result, unless the next pick has fewer
-		/// options and this slot is gone. Nothing is said when the press changed nothing.
+		/// closes the popup or fills the same slots with the next pick. Then focus goes to the first
+		/// option, which is read after the result. Nothing is said when the press changed nothing.
 		/// </summary>
 		/// <param name="button">The option's pick button, which Enter clicks.</param>
 		/// <param name="slot">The option's slot, which the game hides when it is not used.</param>
@@ -400,9 +398,8 @@ namespace ATSAccessibility.UI.Controls {
 		/// it.) Null for a popup that always closes on a pick.</param>
 		/// <param name="name">The option's name.</param>
 		/// <param name="line">The option as it is read on arrival.</param>
-		/// <param name="first">The control of the first option now shown, for the popups whose
-		/// next pick can have fewer options: when this slot is gone focus moves there, and it is
-		/// read after the result.</param>
+		/// <param name="first">The control of the first option now shown, for a popup that can bring
+		/// another pick.</param>
 		public static NodeVtable WithPick(this NodeVtable node, Component button, Component slot, Func<bool> shown, Func<string> offer,
 			Func<string> name, Func<string> line, Func<Component> first = null)
 			=> node.Pressing(button).WithPick(slot, shown, offer, name, line, first);
@@ -414,22 +411,47 @@ namespace ATSAccessibility.UI.Controls {
 			bool pressed = false;
 			string was = null;
 			string picked = null;
+			bool stays = true; // focus is on the first option already, so nothing reads it by itself
 			node.OnActivate = () => {
 				was = Safely(offer);
 				picked = Safely(name);
 				_refusedFrame = -1;
 				press?.Invoke();
 				pressed = press != null && !Refused;
-				if (pressed && first != null && shown() && !GraphBuilderControls.Shown(slot)) {
+				stays = true;
+				if (pressed && first != null && shown() && (!GraphBuilderControls.Shown(slot) || offer != null && offer() != was)) {
 					var next = first();
-					if (next != null) Navigation.FocusNode(Id(next));
+					stays = next == null || next.transform.IsChildOf(slot.transform);
+					if (!stays) Navigation.FocusNode(Id(next));
 				}
 			};
 			node.StateText = () => {
 				if (!pressed) return null;
-				if (!shown() || !GraphBuilderControls.Shown(slot)) return Loc.T("common.pick.picked", new { name = picked });
+				if (!shown() || !stays || !GraphBuilderControls.Shown(slot)) return Loc.T("common.pick.picked", new { name = picked });
 				if (offer == null || offer() == was) return null;
 				return Loc.T("common.pick.picked_next", new { name = picked, next = line() });
+			};
+			return node;
+		}
+
+		/// <summary>For a button that fills the screen with something else (a reroll, the next page):
+		/// after a press the control took, focus goes to <paramref name="target"/>, the top of what is
+		/// new, and reads it. Put it after <see cref="WithResult(NodeVtable, Func{string})"/>.</summary>
+		public static NodeVtable ThenFocus(this NodeVtable node, Func<Component> target) => node.ThenFocusId(() => {
+			var control = target();
+			return control != null ? Id(control) : null;
+		});
+
+		public static NodeVtable ThenFocusId(this NodeVtable node, Func<ControlId> target) {
+			var press = node.OnActivate;
+			node.OnActivate = () => {
+				_refusedFrame = -1;
+				press?.Invoke();
+				if (press == null || Refused) return;
+				var id = target();
+				if (id == null) return;
+				Tts.Stop(); // what focus lands on answers the key
+				Navigation.FocusNode(id);
 			};
 			return node;
 		}

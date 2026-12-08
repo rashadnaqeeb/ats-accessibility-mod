@@ -15,12 +15,10 @@ namespace ATSAccessibility.Screens.Buildings {
 	///
 	/// The first line is the building's name with its state, so the screen has no separate title:
 	/// opening a panel speaks that line once. When the game puts another building into the panel
-	/// that is already up (the panel's own previous and next buttons), the line is spoken again.
+	/// that is already up (the panel's own previous and next buttons), the screen starts afresh on
+	/// that line.
 	/// </summary>
 	public sealed class BuildingScreen: ViewScreen<BuildingPanel> {
-		// The building the panel was last heard showing: only to notice that it changed.
-		private Building _heard;
-
 		public override string Key => "view.buildingpanel";
 
 		/// <summary>Opened from the map: closing it lands on the map.</summary>
@@ -42,26 +40,10 @@ namespace ATSAccessibility.Screens.Buildings {
 			return !modes.BuildingMovingMode.Value && !modes.BuildingConstructionMode.Value;
 		}
 
+		protected override object Subject(BuildingPanel panel) => BuildingPanel.currentBuilding;
+
 		protected override void Build(GraphBuilder b, BuildingPanel panel) => BuildingSections.Build(b, panel);
 
 		// Escape: the panel has no close button; the base sends it the game's own Back().
-
-		public override void OnPush() {
-			_heard = BuildingPanel.currentBuilding;
-		}
-
-		public override void OnPop() {
-			_heard = null;
-		}
-
-		public override void OnUpdate() {
-			var building = BuildingPanel.currentBuilding;
-			if (View == null || building == null || ReferenceEquals(building, _heard)) return;
-			_heard = building;
-			// The panel turns to another building only when its previous or next button is
-			// pressed, so this answers the player's key: it interrupts, and a quick run of
-			// presses leaves no trail of old names.
-			Tts.Speak(CommonSections.Heading(View), interrupt: true);
-		}
 	}
 }
