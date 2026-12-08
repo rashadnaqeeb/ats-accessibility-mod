@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "Jetzt musst du ein Holzfällerlager bauen. Drücke {next}, bis du „{stop}“ hörst, tippe den Namen des Gebäudes ein und drücke {press}. Wähle dann mit den Pfeiltasten einen Platz und drücke {place}. Weitere Anleitungen zum Bauen stehen in der Readme-Datei. Im weiteren Verlauf dieses Tutorials erfüllst du Aufträge. Du öffnest sie mit {orders}. Das ist der letzte dieser Texte.",
   "guidance.tutorial.text.engines": "Versuchen wir nun, Regenpunk-Maschinen in diesem Werkzeugladen zu installieren. Sein Fenster ist geöffnet. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf der Schaltfläche, die die Rohre verbindet.",
   "guidance.tutorial.text.cycle": "Der Sturm steht vor der Tür, es dürfen daher im Augenblick keine Karawanen aufbrechen. Drücke {end}, um den Zyklus abzuschließen.",
-  "guidance.tutorial.hint.capital": "Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „{line}“.",
+  "guidance.tutorial.hint.capital": "Drücke {home}, um zur Stadt zu gehen, dann {press}.",
   "guidance.tutorial.hint.embark": "Bewege dich mit {keys} über die Karte und drücke {press} auf einem Feld in Reichweite. {status} sagt, ob du dorthin losziehen kannst.",
   "guidance.alert.no_trees_marked": "Um einen Weg durch den Wald zu bahnen und Lichtungen schneller zu erreichen, kannst du bestimmte Bäume markieren und sie so fällen lassen. Drücke dazu auf der Karte {mark} auf einem Baum.",
   "guidance.alert.too_many_trees_marked": "Die Walderkundung ist unerlässlich. Das Markieren von zu vielen Bäumen kann sie verlangsamen. Drücke auf der Karte {mark} auf einem markierten Baum, um die Markierung aufzuheben.",

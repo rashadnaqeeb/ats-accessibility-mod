@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "Teď musíš postavit dřevorubecký tábor. Tiskni {next}, dokud neuslyšíš {stop}, napiš název budovy a stiskni {press}. Potom pomocí šipek vyber místo a stiskni {place}. Další pokyny ke stavbě najdeš v souboru readme. Zbytek výuky spočívá v plnění zakázek, které otevřeš stiskem {orders}. Toto je poslední okno výuky.",
   "guidance.tutorial.text.engines": "Pojďme zkusit nainstalovat dešťopunkové motory do této nástrojárny. Její panel je otevřený. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na tlačítku, které připojí potrubí.",
   "guidance.tutorial.text.cycle": "Už je skoro tady, takže žádné karavany nesmějí vyrazit ven. Stiskem {end} dokonči cyklus.",
-  "guidance.tutorial.hint.capital": "Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce {line}.",
+  "guidance.tutorial.hint.capital": "Stiskni {home}, přesuneš se na město, potom {press}.",
   "guidance.tutorial.hint.embark": "Po mapě se pohybuj klávesami {keys} a na poli v dosahu stiskni {press}. {status} řekne, zda tam lze vyrazit.",
   "guidance.alert.no_trees_marked": "Pokud se chceš prosekat lesem a dostat se k hájům rychleji, můžeš označit určité stromy k pokácení. Na mapě stiskni {mark} na stromě.",
   "guidance.alert.too_many_trees_marked": "Průzkum lesa je klíčový, ale když označíš příliš mnoho stromů, může tě to zpomalit. Označení zrušíš, když na mapě stiskneš {mark} na označeném stromě.",

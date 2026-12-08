@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "Teraz musisz zbudować Obóz drwali. Naciskaj {next}, aż usłyszysz: {stop}, wpisz nazwę budynku i naciśnij {press}. Potem wybierz miejsce klawiszami strzałek i naciśnij {place}. Więcej informacji o budowaniu znajdziesz w pliku readme. Dalsza część samouczka polega na wypełnianiu Rozkazów. Aby je otworzyć, naciśnij {orders}. To ostatnie okienko samouczka.",
   "guidance.tutorial.text.engines": "Spróbujmy zainstalować Silniki Deszczowe w tej Narzędziowni. Jej panel jest otwarty. Naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na przycisku, który podłącza rury.",
   "guidance.tutorial.text.cycle": "Nawałnica jest blisko, więc żadnej karawanie nie wolno już wyruszyć. Naciśnij {end}, aby zakończyć cykl.",
-  "guidance.tutorial.hint.capital": "Naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji {line}.",
+  "guidance.tutorial.hint.capital": "Naciśnij {home}, aby przejść do miasta, a potem {press}.",
   "guidance.tutorial.hint.embark": "Poruszaj się po mapie klawiszami {keys} i naciśnij {press} na polu w zasięgu. {status} mówi, czy na to pole można wyruszyć.",
   "guidance.alert.no_trees_marked": "Aby szybciej przebić się przez las i dotrzeć do Polan, oznacz drzewa do wycinki. Na mapie naciśnij {mark} na drzewie.",
   "guidance.alert.too_many_trees_marked": "Eksploracja lasu jest niezbędna, ale zaznaczanie zbyt wielu drzew może cię spowolnić. Na mapie naciśnij {mark} na zaznaczonym drzewie, aby je odznaczyć.",

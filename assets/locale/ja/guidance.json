@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "次は木こりのキャンプを設置しましょう。{stop}と読まれるまで{next}を押し、資源獲得の項目を{press}で開き、一覧から木こりのキャンプを選んで{press}を押してください。続いて矢印キーで場所を選び、{place}を押します。建設の詳しい説明はモッドのREADMEにあります。このチュートリアルの残りの目標は、指令の達成です。指令は{orders}で開けます。チュートリアルの説明はこれで最後です。",
   "guidance.tutorial.text.engines": "試しにこの道具屋に雨水エンジンを設置してみましょう。道具屋の情報画面は開いています。{stop}と読まれるまで{next}を押し、パイプと接続するボタンで{press}を押してください。",
   "guidance.tutorial.text.cycle": "それが間近に迫っている時は、キャラバンを入植地の開拓に送れません。{end}を押して周期を終了させましょう。",
-  "guidance.tutorial.hint.capital": "{stop}と読まれるまで{next}を押し、{line}の項目で{press}を押します。",
+  "guidance.tutorial.hint.capital": "{home}を押して都市へ移動し、{press}を押します。",
   "guidance.tutorial.hint.embark": "{keys}でマップ上を移動し、範囲内のタイルで{press}を押します。{status}で、そのタイルに入植できるか確認できます。",
   "guidance.alert.no_trees_marked": "新たな空き地を迅速に発見するために伐採する木を指定しましょう。マップの木の上で{mark}を押してください。",
   "guidance.alert.too_many_trees_marked": "森の探索は必須ですが、あまりに多くの木を伐採指定するとそれがかえって遅くなる恐れがあります。マップで伐採指定済みの木の上に移動し、{mark}を押して指定を解除してください。",

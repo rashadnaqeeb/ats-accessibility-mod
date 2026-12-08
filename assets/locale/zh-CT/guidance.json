@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "現在，你需要建造一個伐木營地。重複按 {next}，直到聽到「{stop}」，在清單中找到伐木營地，再按 {press}。接著用方向鍵選擇位置，然後按 {place}。讀我檔案中有更多建造說明。本教學課程的其餘部分是完成詔令，按 {orders} 可以開啟詔令。這是最後一則教學提示。",
   "guidance.tutorial.text.engines": "我們試試在這座工具坊安裝雨水龐克引擎。工具坊的面板已經開啟。按 {next} 直到「{stop}」，然後在連接管線的按鈕上按 {press}。",
   "guidance.tutorial.text.cycle": "它就要來了，所以所有商隊都不許出發。按 {end} 結束循環。",
-  "guidance.tutorial.hint.capital": "按 {next} 直到「{stop}」，然後在「{line}」上按 {press}。",
+  "guidance.tutorial.hint.capital": "按 {home} 移到城市，再按 {press}。",
   "guidance.tutorial.hint.embark": "以 {keys} 在地圖上移動，並在範圍內的地塊上按 {press}。按 {status} 可得知該地塊能否啟程。",
   "guidance.alert.no_trees_marked": "標記要砍伐的樹木，以便更快速地在森林中開闢道路並到達林間空地。在地圖上移到樹木，再按 {mark}。",
   "guidance.alert.too_many_trees_marked": "探勘森林至關重要，標記太多要砍伐的樹木會減慢探勘速度。在地圖上移到已標記的樹木，再按 {mark} 取消標記。",

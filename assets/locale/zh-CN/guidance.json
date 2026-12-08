@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "现在，你需要建造一个伐木工营地。反复按 {next}，直到听到“{stop}”，在列表中找到伐木工营地，按 {press}。然后用方向键选择位置，按 {place}。自述文件中有更多建造说明。本教程的其余部分是完成指令，按 {orders} 可以打开指令。这是最后一条教程提示。",
   "guidance.tutorial.text.engines": "试试把雨朋克发动机安装到这个工具车间吧。它的面板已经打开。按 {next} 移到 {stop}，再到连接管道的按钮上按 {press}。",
   "guidance.tutorial.text.cycle": "它就要来了，因此所有商队都不许出发。按 {end} 来结束循环。",
-  "guidance.tutorial.hint.capital": "按 {next} 移到 {stop}，再到 {line} 一项按 {press}。",
+  "guidance.tutorial.hint.capital": "按 {home} 移到城市，再按 {press}。",
   "guidance.tutorial.hint.embark": "用 {keys} 在地图上移动，到范围内的地块上按 {press}。按 {status} 可听取能否前往该地块。",
   "guidance.alert.no_trees_marked": "标记要砍伐的树木，以更快地穿越森林并到达森林空地。在地图上移到树木处，按 {mark} 标记。",
   "guidance.alert.too_many_trees_marked": "森林探索至关重要，标记太多要砍伐的树木会减慢你的速度。在地图上移到已标记的树木处，按 {mark} 取消标记。",

@@ -225,10 +225,10 @@ namespace ATSAccessibility.Screens.Guidance {
 		// What the mod adds to a phase whose text names a goal and not the way to it. The other
 		// phases explain and ask for nothing but the button.
 		private static string Hint(TutorialPhase phase) {
-			string next = OperatingTexts.Next, press = OperatingTexts.Press;
 			switch (phase) {
-				case TutorialPhase.CapitalUpgrade: return Loc.T("guidance.tutorial.hint.capital", new {
-						next, press, stop = Loc.T("worldmap.windows.name"), line = Loc.T("meta.citadel.title"),
+				case TutorialPhase.CapitalUpgrade:
+					return Loc.T("guidance.tutorial.hint.capital", new {
+						home = InputManager.KeyOf(HexMap.Actions.Home), press = InputManager.KeyOf(HexMap.Actions.Activate),
 					});
 				case TutorialPhase.EmbarkIntro:
 					return Loc.T("guidance.tutorial.hint.embark", new {

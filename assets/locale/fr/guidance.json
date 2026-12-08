@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "À présent, vous devez construire un camp de bûcheronnage. Appuyez sur {next} jusqu'à entendre {stop}, saisissez le nom du bâtiment et appuyez sur {press}. Choisissez ensuite un emplacement avec les touches fléchées et appuyez sur {place}. Le fichier Lisez-moi contient d'autres instructions de construction. La suite de ce tutoriel consiste à accomplir des missions, que vous pouvez ouvrir avec {orders}. Ce message est le dernier.",
   "guidance.tutorial.text.engines": "Essayons d'installer des moteurs technopluviaux dans cette outillerie. Son interface est ouverte. Appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} au bouton qui relie les tuyaux.",
   "guidance.tutorial.text.cycle": "La Tempête approche. Par conséquent, aucune caravane n'est autorisée à embarquer. Appuyez sur {end} pour terminer le cycle.",
-  "guidance.tutorial.hint.capital": "Appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne {line}.",
+  "guidance.tutorial.hint.capital": "Appuyez sur {home} pour aller à la ville, puis sur {press}.",
   "guidance.tutorial.hint.embark": "Parcourez la carte avec {keys} et appuyez sur {press} sur une case à portée. {status} indique si l'embarquement y est possible.",
   "guidance.alert.no_trees_marked": "Pour vous frayer un chemin au travers de la forêt et rejoindre plus rapidement les clairières, vous pouvez marquer certains arbres pour l'abattage. Sur la carte, placez-vous sur un arbre et appuyez sur {mark}.",
   "guidance.alert.too_many_trees_marked": "L'exploration de la forêt joue un rôle essentiel, et marquer un trop grand nombre d'arbres peut vous ralentir. Sur la carte, placez-vous sur un arbre marqué et appuyez sur {mark} pour le démarquer.",

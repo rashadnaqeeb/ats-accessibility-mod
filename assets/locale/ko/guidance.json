@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "이제 나무꾼 야영지를 건설해야 합니다. {stop} 영역이 나올 때까지 {next} 키를 누르고, 자원 획득 항목을 {press} 키로 펼친 다음, 목록에서 나무꾼 야영지를 골라 {press} 키를 누르세요. 그런 다음 화살표 키로 위치를 고르고 {place} 키를 누르세요. 더 자세한 건설 방법은 모드의 README에 있습니다. 튜토리얼의 나머지는 지령을 완료하는 것이며, 지령은 {orders} 키로 열 수 있습니다. 이것이 마지막 안내입니다.",
   "guidance.tutorial.text.engines": "이 공구점에 빗물공학 엔진을 설치해 봅시다. 공구점 패널이 열려 있습니다. {stop} 영역이 나올 때까지 {next} 키를 누른 다음, 파이프 연결 버튼에서 {press} 키를 누르세요.",
   "guidance.tutorial.text.cycle": "그것이 거의 코앞까지 닥쳐왔기에, 대상단은 착수할 수 없습니다. {end} 키를 누르면 주기를 끝낼 수 있습니다.",
-  "guidance.tutorial.hint.capital": "{stop} 영역이 나올 때까지 {next} 키를 누른 다음, {line} 항목에서 {press} 키를 누르세요.",
+  "guidance.tutorial.hint.capital": "{home} 키를 눌러 도시로 이동한 다음 {press} 키를 누르세요.",
   "guidance.tutorial.hint.embark": "{keys} 키로 지도에서 이동하고, 범위 안의 타일에서 {press} 키를 누르세요. {status} 키를 누르면 그 타일에 착수할 수 있는지 알려 줍니다.",
   "guidance.alert.no_trees_marked": "수풀을 베어 길을 내고 빈터에 더 빨리 도달하려면, 베어 낼 나무를 표시하세요. 지도의 나무 위에서 {mark} 키를 누르면 됩니다.",
   "guidance.alert.too_many_trees_marked": "숲 탐험은 필수적으로 해야 하는 일이며, 너무 많은 나무에 표시를 남기면 속도가 느려질 수 있습니다. 지도에서 표시한 나무 위에서 {mark} 키를 누르면 표시를 취소할 수 있습니다.",

@@ -21,7 +21,7 @@
 	"guidance.tutorial.text.engines": "Let's try to install Rainpunk Engines in this Toolshop. Its panel is open. Press {next} until {stop}, then {press} on the button that connects the pipes.",
 	"guidance.tutorial.text.cycle": "It is almost upon us, so no caravans are allowed to embark. Press {end} to finish the cycle.",
 	"_guidance.tutorial.hint": "These follow a tutorial text of the game's that names a goal, and say how to do it. The variables are as above.",
-	"guidance.tutorial.hint.capital": "Press {next} until {stop}, then {press} on {line}.",
+	"guidance.tutorial.hint.capital": "Press {home} to go to the city, then {press}.",
 	"guidance.tutorial.hint.embark": "Move over the map with {keys} and press {press} on a tile in range. {status} says whether the tile can be embarked on.",
 
 	"_guidance.alert": "These take the place of the game's descriptions of its alerts, for the same reason. The game's texts are GameAlerts_NoTreesMarked_Description, TooManyTreesMarked, NewOrders, NoBuilders, ReputationRewards, SeasonRewards and DeadlyHostility, and Good_ScrollsTutorial_Desc for the last.",

@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "Ahora tienes que construir una base de taladores. Pulsa {next} hasta oír {stop}, escribe el nombre del edificio y pulsa {press}. Luego elige un lugar con las flechas y pulsa {place}. El archivo léeme del mod contiene más instrucciones de construcción. El resto de este tutorial consiste en completar órdenes, que puedes abrir con {orders}. Este es el último cuadro del tutorial.",
   "guidance.tutorial.text.engines": "Vamos a instalar motores de lluviapunk en esta tienda de herramientas. Su panel está abierto. Pulsa {next} hasta llegar a {stop}, y luego {press} en el botón para conectar las tuberías.",
   "guidance.tutorial.text.cycle": "Se cierne sobre nosotros y ahora no está permitido que las caravanas embarquen. Pulsa {end} para finalizar el ciclo.",
-  "guidance.tutorial.hint.capital": "Pulsa {next} hasta llegar a {stop}, y luego {press} en {line}.",
+  "guidance.tutorial.hint.capital": "Pulsa {home} para ir a la ciudad y luego {press}.",
   "guidance.tutorial.hint.embark": "Recorre el mapa con {keys} y pulsa {press} en una casilla a tu alcance. {status} dice si se puede embarcar en la casilla.",
   "guidance.alert.no_trees_marked": "Para avanzar por el bosque y encontrar claros más rápido, marca árboles para ser talados. Pulsa {mark} en un árbol del mapa.",
   "guidance.alert.too_many_trees_marked": "La exploración del bosque es esencial y marcar demasiados árboles puede retrasarla. Pulsa {mark} en un árbol marcado del mapa para desmarcarlo.",

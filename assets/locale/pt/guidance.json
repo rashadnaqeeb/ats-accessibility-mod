@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "Agora, você precisa construir um Acampamento de Lenhadores. Pressione {next} até {stop}, digite o nome da construção e pressione {press}. Depois, escolha um lugar com as setas do teclado e pressione {place}. O arquivo README traz mais instruções sobre construção. O resto deste tutorial consiste em cumprir ordens, que você pode abrir com {orders}. Esta é a última mensagem.",
   "guidance.tutorial.text.engines": "Vamos tentar instalar Motores Rainpunk nesta Ferramentaria. O painel dela está aberto. Pressione {next} até {stop}, depois {press} no botão para conectar os tubos.",
   "guidance.tutorial.text.cycle": "Ela está quase chegando, por isso nenhuma caravana pode embarcar. Pressione {end} para finalizar o ciclo.",
-  "guidance.tutorial.hint.capital": "Pressione {next} até {stop}, depois {press} em {line}.",
+  "guidance.tutorial.hint.capital": "Pressione {home} para ir à cidade, depois {press}.",
   "guidance.tutorial.hint.embark": "Percorra o mapa com {keys} e pressione {press} em um bloco dentro do alcance. {status} diz se dá para embarcar nesse bloco.",
   "guidance.alert.no_trees_marked": "Para abrir caminho pela floresta e chegar em clareiras mais depressa, você pode marcar certas árvores para serem derrubadas. Pressione {mark} em uma árvore no mapa.",
   "guidance.alert.too_many_trees_marked": "A exploração da floresta é essencial e marcar árvores demais pode fazer você perder tempo. Pressione {mark} em uma árvore marcada no mapa para desmarcá-la.",

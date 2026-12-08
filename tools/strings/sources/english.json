@@ -1085,7 +1085,6 @@
   "696f52e5d1794d1b": "Blueprint",
   "6973dddd3ef9cb6a": "blocked",
   "69fb034e1d9b1055": "{name}, all {amount} selected",
-  "6a21703e85cd18c0": "Press {next} until {stop}, then {press} on {line}.",
   "6a5a93e77789ca29": "Changes, {time}",
   "6ab44baaad38b3e8": {
     "one": "{count} Water Barrels",
@@ -1744,6 +1743,7 @@
   },
   "ad6173859d5ebf8c": "Removed {name}",
   "ad9a67fefa847de8": "se",
+  "ada1d10b7356278d": "Press {home} to go to the city, then {press}.",
   "adaf59ee39cdfcc7": {
     "one": "{count} Haunted Brewery",
     "other": "{count} Haunted Breweries"

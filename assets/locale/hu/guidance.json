@@ -11,7 +11,7 @@
   "guidance.tutorial.text.wood": "Most favágótábort kell építened. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd írd be az épület nevét, és nyomd meg ezt: {press}. Ezután válassz helyet a nyílbillentyűkkel, és nyomd meg ezt: {place}. Az építésről bővebben a mod leírásában olvashatsz. Az oktatójáték hátralévő részében parancsokat kell teljesítened. A parancsok megnyitása: {orders}. Ez az utolsó üzenet.",
   "guidance.tutorial.text.engines": "Próbálj meg esőhajtású motorokat telepíteni ebbe a Szerszámkészítő műhelybe. A panelje nyitva van. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} a csöveket csatlakoztató gombon.",
   "guidance.tutorial.text.cycle": "Már majdnem itt az ideje, ezért egyetlen karaván sem indulhat útnak. A ciklus befejezéséhez nyomd meg ezt: {end}.",
-  "guidance.tutorial.hint.capital": "Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: {line}.",
+  "guidance.tutorial.hint.capital": "A városhoz ugráshoz nyomd meg ezt: {home}, majd ezt: {press}.",
   "guidance.tutorial.hint.embark": "Mozogj a térképen ezekkel: {keys}, majd {press} egy hatótávon belüli mezőn. Hogy indulhatsz-e az adott mezőre, ezzel tudod meg: {status}.",
   "guidance.alert.no_trees_marked": "Az erdőn átvágás és a tisztások gyorsabb elérése érdekében megjelölhetsz egyes fákat kivágásra. Megjelölés: {mark} egy fán a térképen.",
   "guidance.alert.too_many_trees_marked": "Az erdő feltárása fontos dolog, és lassíthatja, ha túl sok fát jelölsz meg. A jelölés törlése: {mark} egy megjelölt fán a térképen.",
