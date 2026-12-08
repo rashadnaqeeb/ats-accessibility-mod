@@ -157,7 +157,7 @@ Choose a building in Build, or press C on one you already have. Then:
 - Enter: place it and finish.
 - Escape: stop placing.
 
-Roads and farm fields are laid between two points. Space marks the start, Space again lays to the cursor. Escape clears the start.
+Farm fields fill an area. Space marks one corner, Space again fills up to the cursor. Escape clears the corner.
 
 ### The building under the cursor
 

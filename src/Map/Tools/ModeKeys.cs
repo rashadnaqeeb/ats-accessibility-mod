@@ -6,7 +6,7 @@ namespace ATSAccessibility.Map.Tools {
 	/// mode that has no use for one lets it fall through to the map key on the same chord.
 	/// </summary>
 	internal static class ModeKeys {
-		/// <summary>Space: put the building down, lay the road, select the tree.</summary>
+		/// <summary>Space: put the building or road down, select the tree.</summary>
 		public const string Place = "settlement.mode.place";
 		/// <summary>Enter: the same and leave the mode; in tree marking, apply the selection.</summary>
 		public const string Finish = "settlement.mode.finish";

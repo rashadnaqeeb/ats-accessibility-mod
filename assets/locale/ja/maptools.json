@@ -30,7 +30,6 @@
   "maptools.bind.bookmark.jumpNumbered": "番号付きブックマークへ移動",
   "maptools.bind.bookmark.wayNumbered": "番号付きブックマークへの方角",
   "maptools.place.start": "{name}を配置中、{shape}",
-  "maptools.place.start.path": "{name}を配置中。{key}で始点を設定、もう一度{key}でカーソルまで敷設",
   "maptools.place.start.area": "{name}を配置中。{key}で始点を設定、もう一度{key}でカーソルまでの範囲に配置",
   "maptools.place.no.offmap": "マップ外",
   "maptools.place.no.blocked": "配置不可",

@@ -30,7 +30,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Numaralı yer imine git",
   "maptools.bind.bookmark.wayNumbered": "Numaralı yer iminin yönü",
   "maptools.place.start": "Yerleştiriliyor: {name}, {shape}",
-  "maptools.place.start.path": "Yerleştiriliyor: {name}. {key} başlangıcı belirler, tekrar {key} imlece kadar yerleştirir",
   "maptools.place.start.area": "Yerleştiriliyor: {name}. {key} bir köşeyi belirler, tekrar {key} imlece kadar olan alanı doldurur",
   "maptools.place.no.offmap": "harita dışında",
   "maptools.place.no.blocked": "engel var",

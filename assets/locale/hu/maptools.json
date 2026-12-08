@@ -29,7 +29,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Ugrás a számozott könyvjelzőhöz",
   "maptools.bind.bookmark.wayNumbered": "Számozott könyvjelző iránya",
   "maptools.place.start": "Lerakás: {name}, {shape}",
-  "maptools.place.start.path": "Lerakás: {name}. {key}: kezdőpont, újra {key}: lerakás a kurzorig",
   "maptools.place.start.area": "Lerakás: {name}. {key}: első sarok, újra {key}: kitöltés a kurzorig",
   "maptools.place.no.offmap": "térképen kívül",
   "maptools.place.no.blocked": "akadály",

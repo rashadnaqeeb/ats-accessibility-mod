@@ -29,7 +29,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Перейти к закладке с номером",
   "maptools.bind.bookmark.wayNumbered": "Направление к закладке с номером",
   "maptools.place.start": "Размещение: {name}, {shape}",
-  "maptools.place.start.path": "Размещение: {name}. {key} отмечает начало, ещё раз {key} прокладывает до курсора",
   "maptools.place.start.area": "Размещение: {name}. {key} отмечает угол, ещё раз {key} заполняет область до курсора",
   "maptools.place.no.offmap": "за краем карты",
   "maptools.place.no.blocked": "занято",

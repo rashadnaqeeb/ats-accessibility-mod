@@ -12,7 +12,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - Treeviews suck mode, in the settings under General, turns groups that open and close into submenus you move in and out of.
 - Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
 - While placing a building, each tile says what is in the way, if anything is.
-- Roads and farm fields can be laid in a line or area, by marking two points.
+- Farm fields can fill an area, by marking two corners.
 - On a building: C places another, Ctrl+D deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
 - A building's background sound keeps playing while the game is paused.
 - Opening a glade tells you what is in it.

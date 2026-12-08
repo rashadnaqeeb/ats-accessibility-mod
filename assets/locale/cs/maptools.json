@@ -30,7 +30,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Skočit na číslovanou záložku",
   "maptools.bind.bookmark.wayNumbered": "Směr k číslované záložce",
   "maptools.place.start": "Umísťování: {name}, {shape}",
-  "maptools.place.start.path": "Umísťování: {name}. {key} označí začátek, {key} znovu vyplní trasu až ke kurzoru",
   "maptools.place.start.area": "Umísťování: {name}. {key} označí roh, {key} znovu vyplní plochu až ke kurzoru",
   "maptools.place.no.offmap": "mimo mapu",
   "maptools.place.no.blocked": "blokováno",

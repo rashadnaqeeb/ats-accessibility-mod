@@ -30,7 +30,6 @@
   "maptools.bind.bookmark.jumpNumbered": "번호 책갈피로 이동",
   "maptools.bind.bookmark.wayNumbered": "번호 책갈피 방향",
   "maptools.place.start": "{name} 배치 중, {shape}",
-  "maptools.place.start.path": "{name} 배치 중. {key} 키로 시작점 지정, 다시 {key} 키로 커서까지 놓기",
   "maptools.place.start.area": "{name} 배치 중. {key} 키로 한쪽 모서리 지정, 다시 {key} 키로 커서까지 영역 채우기",
   "maptools.place.no.offmap": "지도 밖",
   "maptools.place.no.blocked": "막힘",

@@ -29,7 +29,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Vai al segnalibro numerato",
   "maptools.bind.bookmark.wayNumbered": "Direzione del segnalibro numerato",
   "maptools.place.start": "Posiziona {name}, {shape}",
-  "maptools.place.start.path": "Posiziona {name}. {key} segna l'inizio, di nuovo {key} costruisce fino al cursore",
   "maptools.place.start.area": "Posiziona {name}. {key} segna un angolo, di nuovo {key} riempie l'area fino al cursore",
   "maptools.place.no.offmap": "fuori dalla mappa",
   "maptools.place.no.blocked": "occupato",

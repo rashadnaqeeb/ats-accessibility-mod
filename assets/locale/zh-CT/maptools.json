@@ -30,7 +30,6 @@
   "maptools.bind.bookmark.jumpNumbered": "跳到編號書籤",
   "maptools.bind.bookmark.wayNumbered": "到編號書籤的方向",
   "maptools.place.start": "放置{name}，{shape}",
-  "maptools.place.start.path": "放置{name}。按 {key} 設定起點，再按 {key} 放置到游標處",
   "maptools.place.start.area": "放置{name}。按 {key} 設定一角，再按 {key} 填滿到游標處的區域",
   "maptools.place.no.offmap": "超出地圖",
   "maptools.place.no.blocked": "受阻",

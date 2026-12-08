@@ -29,7 +29,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Ir al marcador numerado",
   "maptools.bind.bookmark.wayNumbered": "Dirección al marcador numerado",
   "maptools.place.start": "Colocando: {name}, {shape}",
-  "maptools.place.start.path": "Colocando: {name}. {key} marca el inicio, {key} otra vez coloca hasta el cursor",
   "maptools.place.start.area": "Colocando: {name}. {key} marca una esquina, {key} otra vez rellena el área hasta el cursor",
   "maptools.place.no.offmap": "fuera del mapa",
   "maptools.place.no.blocked": "bloqueado",

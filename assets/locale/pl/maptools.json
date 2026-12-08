@@ -29,7 +29,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Skocz do ponumerowanej zakładki",
   "maptools.bind.bookmark.wayNumbered": "Kierunek do ponumerowanej zakładki",
   "maptools.place.start": "Stawianie: {name}, {shape}",
-  "maptools.place.start.path": "Stawianie: {name}. {key} ustawia początek, ponownie {key} stawia odcinek do kursora",
   "maptools.place.start.area": "Stawianie: {name}. {key} ustawia jeden róg, ponownie {key} wypełnia obszar do kursora",
   "maptools.place.no.offmap": "poza mapą",
   "maptools.place.no.blocked": "zablokowane",

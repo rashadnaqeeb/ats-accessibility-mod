@@ -17,10 +17,12 @@ namespace ATSAccessibility.Map.Tools {
 	/// game's mode this mode asks for the same building again, exactly as the game's own repeat
 	/// does.
 	///
-	/// A road or a farm field: the game has no ghost, it drags from one tile to another (a path
-	/// for roads, a rectangle for fields). Space marks the start, Space again lays to the cursor.
-	/// The two ends are given to the game's own planner and request, which decide the tiles, the
-	/// upgrade of an older road and the sound.
+	/// A road: the game has no ghost and drags a path from one tile to another. Here it goes down
+	/// tile by tile like a building, through the game's own request, which sees to the upgrade of
+	/// an older road and the sound.
+	///
+	/// A farm field: the game drags out a rectangle. Space marks one corner, Space again fills the
+	/// area up to the cursor, through the game's own planner and request.
 	/// </summary>
 	internal sealed class PlacementMode: GameMode {
 		private BuildingModel _model;   // what the mode last said it was placing
@@ -29,11 +31,7 @@ namespace ATSAccessibility.Map.Tools {
 		private bool _placed;           // something was placed since the mode began
 		private bool _expected;         // the game's mode is about to end by this mode's doing
 
-		// A road or a field in progress.
-		private Vector2Int? _anchor;
-		private int _layFrame = -1;     // the frame Space asked to lay to the cursor, while the path settles
-		private int _movedFrame;
-		private List<Vector2Int> _lastPath;
+		private Vector2Int? _anchor;    // the first corner of a field in progress
 
 		public override bool GameOn => GameMB.ModeService.BuildingConstructionMode.Value;
 
@@ -55,7 +53,6 @@ namespace ATSAccessibility.Map.Tools {
 			var request = Request;
 			_model = request?.Model;
 			_anchor = null;
-			_layFrame = -1;
 			_pending = null;
 			if (_model == null) return;
 			string name = _model.displayName.Text;
@@ -64,14 +61,11 @@ namespace ATSAccessibility.Map.Tools {
 				GamePointer.Sync();
 				FollowPointer();
 				MapToolsRegistration.Say(Short(Loc.T("maptools.place.start", new { name, shape = Shape(ghost, withVerdict: true) })));
+			} else if (request is FieldRequest) {
+				MapToolsRegistration.Say(Loc.T("maptools.place.start.area", new { name, key = Input.InputManager.KeyOf(ModeKeys.Place) }));
 			} else {
-				MapToolsRegistration.Say(Loc.T(request is FieldRequest ? "maptools.place.start.area" : "maptools.place.start.path", new { name, key = Input.InputManager.KeyOf(ModeKeys.Place) }));
+				MapToolsRegistration.Say(Short(Loc.T("maptools.place.start.road", new { name })));
 			}
-		}
-
-		public override void CursorMoved(Vector2Int tile) {
-			base.CursorMoved(tile);
-			_movedFrame = Time.frameCount;
 		}
 
 		public override string TilePrefix(TileInfo tile) {
@@ -96,7 +90,8 @@ namespace ATSAccessibility.Map.Tools {
 		protected override void Place(bool finish) {
 			var ghost = Ghost;
 			if (ghost != null) PlaceBuilding(ghost, finish);
-			else if (Group != null) PlaceGroup(Group, finish);
+			else if (Group is FieldRequest field && field.planner is FieldsPlanner planner) PlaceField(field, planner, finish);
+			else if (Group != null) PlaceRoad(Group, finish);
 		}
 
 		// ---- a building ----
@@ -113,7 +108,6 @@ namespace ATSAccessibility.Map.Tools {
 			var request = Request;
 			if (request != null && request.Model != _model) Introduce();
 			WatchClick();
-			WatchLay();
 		}
 
 		private void WatchClick() {
@@ -170,59 +164,41 @@ namespace ATSAccessibility.Map.Tools {
 				_expected = true;
 		}
 
-		// ---- a road or a field ----
+		// ---- a road ----
 
-		private void PlaceGroup(GroupRequest group, bool finish) {
-			if (_layFrame >= 0) return;
+		private void PlaceRoad(GroupRequest road, bool finish) {
 			var cursor = SettlementMap.Cursor.Position;
+			if (!CanTake(road, cursor)) {
+				Eremite.MB.SoundsManager.PlayFailedSound();
+				MapToolsRegistration.Say(Loc.T("maptools.place.refused", new { reason = Loc.T("maptools.place.no.blocked") }));
+				return;
+			}
+			_finish = finish;
+			road.Construct(new List<Vector2Int> { cursor });
+			Done(Loc.T("maptools.place.placed", new { name = road.Model.displayName.Text }));
+		}
+
+		// ---- a field ----
+
+		private void PlaceField(FieldRequest group, FieldsPlanner planner, bool finish) {
 			GamePointer.Sync();
 			if (_anchor == null) {
 				// What GroupRequest.Update does when the mouse button goes down.
 				group.started = true;
-				group.planner.SetUp();
-				_anchor = cursor;
-				_lastPath = null;
+				planner.SetUp();
+				_anchor = SettlementMap.Cursor.Position;
 				if (!finish) {
 					MapToolsRegistration.Say(Loc.T("maptools.place.anchor.set"));
 					return;
 				}
 			}
+			// What it does when the button comes up.
 			_finish = finish;
-			_layFrame = Time.frameCount;
-		}
-
-		// What GroupRequest.Update does when the mouse button comes up, once the planner has caught
-		// up with the cursor: a road's path is found on another thread and arrives a frame or two
-		// after the pointer last moved.
-		private void WatchLay() {
-			if (_layFrame < 0) return;
-			var group = Group;
-			if (group == null || _anchor == null) { _layFrame = -1; _anchor = null; return; }
-			List<Vector2Int> tiles;
-			if (group.planner is FieldsPlanner fields) {
-				fields.UpdateSelection();
-				tiles = fields.GetPositions();
-			} else {
-				tiles = group.planner.GetPositions();
-				int frame = Time.frameCount;
-				var cursor = SettlementMap.Cursor.Position;
-				var anchor = _anchor.Value;
-				// The planner keeps its last path until the next one arrives, so the path must be
-				// the one asked for: from the start to the cursor. A start or an end that cannot be
-				// walked gives a path to the nearest tile that can; that one is taken after a wait.
-				bool exact = anchor == cursor
-					|| (tiles.Count > 0 && tiles[0] == anchor && tiles[tiles.Count - 1] == cursor);
-				int since = frame - Mathf.Max(_movedFrame, _layFrame);
-				bool settled = frame > _layFrame && Same(tiles, _lastPath) && (exact ? since >= 1 : since >= 30);
-				_lastPath = tiles;
-				if (!settled && frame < _layFrame + 120) return;
-			}
-			int count = 0;
-			foreach (var tile in tiles) if (CanTake(group, tile)) count++;
-			string name = group.Model.displayName.Text;
-			_layFrame = -1;
 			_anchor = null;
-			var planner = group.planner;
+			planner.UpdateSelection();
+			var tiles = planner.GetPositions();
+			int count = tiles.Count;
+			string name = group.Model.displayName.Text;
 			group.Construct(tiles);
 			planner.Cancel();
 			if (count == 0) {
@@ -235,12 +211,6 @@ namespace ATSAccessibility.Map.Tools {
 			Done(Loc.T(count == 1 ? "maptools.place.placed" : "maptools.place.placedMany", new { name, count }));
 		}
 
-		private static bool Same(List<Vector2Int> a, List<Vector2Int> b) {
-			if (a == null || b == null || a.Count != b.Count) return false;
-			for (int i = 0; i < a.Count; i++) if (a[i] != b[i]) return false;
-			return true;
-		}
-
 		// Escape with a start marked steps back to no start; otherwise it leaves.
 		public override bool OnCancel() {
 			if (_anchor == null) return false;
@@ -250,7 +220,6 @@ namespace ATSAccessibility.Map.Tools {
 				group.started = false;
 			}
 			_anchor = null;
-			_layFrame = -1;
 			MapToolsRegistration.Say(Loc.T("maptools.place.anchor.cleared"));
 			return true;
 		}

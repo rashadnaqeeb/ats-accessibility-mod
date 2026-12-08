@@ -41,7 +41,7 @@
 
 	"_maptools.place": "Placing a building. {shape} is the entrance side, the extent and what is in the way if anything is, joined with commas. The words under 'no' are spoken before a tile's readout while the cursor moves, so they are short.",
 	"maptools.place.start": "Placing {name}, {shape}",
-	"maptools.place.start.path": "Placing {name}. {key} sets the start, {key} again places up to the cursor",
+	"maptools.place.start.road": "Placing {name}",
 	"maptools.place.start.area": "Placing {name}. {key} sets one corner, {key} again fills the area up to the cursor",
 	"maptools.place.no.offmap": "off the map",
 	"maptools.place.no.blocked": "blocked",

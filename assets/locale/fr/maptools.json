@@ -31,7 +31,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Aller au signet numéroté",
   "maptools.bind.bookmark.wayNumbered": "Direction du signet numéroté",
   "maptools.place.start": "Placement : {name}, {shape}",
-  "maptools.place.start.path": "Placement : {name}. {key} marque le début, encore {key} trace jusqu'au curseur",
   "maptools.place.start.area": "Placement : {name}. {key} marque un coin, encore {key} remplit la zone jusqu'au curseur",
   "maptools.place.no.offmap": "hors de la carte",
   "maptools.place.no.blocked": "bloqué",

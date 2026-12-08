@@ -30,7 +30,6 @@
   "maptools.bind.bookmark.jumpNumbered": "Zum nummerierten Lesezeichen springen",
   "maptools.bind.bookmark.wayNumbered": "Richtung zum nummerierten Lesezeichen",
   "maptools.place.start": "Platzieren: {name}, {shape}",
-  "maptools.place.start.path": "Platzieren: {name}. {key} setzt den Anfang, noch einmal {key} baut bis zum Cursor",
   "maptools.place.start.area": "Platzieren: {name}. {key} setzt eine Ecke, noch einmal {key} füllt die Fläche bis zum Cursor",
   "maptools.place.no.offmap": "außerhalb der Karte",
   "maptools.place.no.blocked": "blockiert",
