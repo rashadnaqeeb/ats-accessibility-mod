@@ -135,7 +135,7 @@ namespace ATSAccessibility.Events {
 				var saidAt = new Dictionary<OrderState, double>();
 				bool known = false;
 				e.Every(1, () => {
-					if (e.Quiet) return;
+					if (e.Quiet || e.Starting) return;
 					bool old = e.Resumed && !known;
 					known = true;
 					var orders = GameMB.OrdersService;
