@@ -51,7 +51,7 @@ Set the game up in Sommelier again after each update of the mod.
 These work the same in every menu, window and panel.
 
 - Tab and Shift+Tab: next and previous part of the screen.
-- Up and Down: move through a list. Past the end you go round to the other end, with a sound.
+- Up and Down: move through a list. Past the end you go round to the other end, with a sound. A setting turns that off.
 - Right and Left: open and close a group, or move along the columns of a table.
 - Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can. On a priority for building or gathering, Shift changes every one of that kind instead.
 - Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down. In a window with only one thing to press, Enter works from any line. With nothing to press, it closes the window.
@@ -391,7 +391,7 @@ Ctrl+M opens the mod menu from anywhere. Settings are saved at once, in `BepInEx
 - Game events: a switch for each event.
 - Map: coordinates with every tile, separately for the settlement map and the world map, and compass directions in full words.
 - Scanner: move the cursor along, coordinates, one compass direction, a direction beep, and your own categories.
-- General: Treeviews suck mode (see below), and the check for updates when the game starts.
+- General: menu wrap, Treeviews suck mode (see below), and the check for updates when the game starts.
 
 ### Treeviews suck mode
 

@@ -20,6 +20,7 @@ namespace ATSAccessibility.Screens.Mod {
 		/// their place: speech first, the per-control details last, the rest as registered.</summary>
 		public static void RegisterSettings() {
 			var general = new CategorySetting("mod", "mod.settings.general", localizationKey: "mod.settings.general") { SortPriority = 50 };
+			CoreSettings.RegisterMenuWrap(general);
 			CoreSettings.RegisterSubmenus(general);
 			UpdateCheck.RegisterSettings(general);
 			ModSettings.Root.Add(general);

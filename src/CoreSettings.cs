@@ -20,6 +20,14 @@ namespace ATSAccessibility {
 			GraphAnnouncer.PositionText = (index, count) => Loc.T("common.nav.position", new { index, count });
 		}
 
+		private static BoolSetting _wrap;
+
+		/// <summary>Whether a menu goes round from its last line to its first.</summary>
+		public static bool MenuWrap => _wrap == null || _wrap.Value;
+
+		public static void RegisterMenuWrap(CategorySetting general)
+			=> general.Add(_wrap = new BoolSetting("menu_wrap", "common.settings.menu_wrap", true, "common.settings.menu_wrap"));
+
 		/// <summary>The player's choice of submenus in place of treeviews.</summary>
 		public static void RegisterSubmenus(CategorySetting general) {
 			const string key = "common.settings.submenus";
@@ -50,6 +58,7 @@ namespace ATSAccessibility {
 			GraphAnnouncer.ExpandedStateText = null;
 			GraphAnnouncer.PositionText = null;
 			GraphAnnouncer.SubmenuText = null;
+			_wrap = null;
 		}
 	}
 }

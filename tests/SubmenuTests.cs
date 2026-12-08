@@ -73,6 +73,14 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void WithoutWrappingTheLevelEnds()
+        {
+            _graph.Wraps = () => false;
+            Assert.False(_graph.StepOnLevel(-1).Moved);
+            Assert.Equal("food fuel empty late late", Walk(() => _graph.StepOnLevel(1), 5));
+        }
+
+        [Fact]
         public void LeftLeadsOutOfTheSubmenuFocusRanOnInto()
         {
             _graph.Focus(Id("food"));

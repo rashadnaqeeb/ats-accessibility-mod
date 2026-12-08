@@ -97,7 +97,10 @@ namespace ATSAccessibility.UI {
 				_pendingStop = null;
 				_live.Rebaseline();
 			}
-			_graph = screen != null ? new KeyGraph(() => BuildRender(screen), _state) { RenderAll = () => BuildRender(screen, openAll: true) } : null;
+			_graph = screen != null ? new KeyGraph(() => BuildRender(screen), _state) {
+				RenderAll = () => BuildRender(screen, openAll: true),
+				Wraps = () => CoreSettings.MenuWrap,
+			} : null;
 			// A screen whose focus is remembered (focus coming back to it from a popup or a child
 			// screen) must have its focused node at once: the next key reads it, and HasFocus is
 			// asked before the next idle render is due. So render now, and let the next EnsureFocus

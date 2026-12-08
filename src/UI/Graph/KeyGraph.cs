@@ -346,6 +346,12 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
+        /// <summary>Whether a step past the end goes round to the other end (the player's setting). Null
+        /// = it does.</summary>
+        public Func<bool> Wraps;
+
+        private bool GoesRound => Wraps == null || Wraps();
+
         /// <summary>From the end of a list or a table row round to its other end: what a step in
         /// <paramref name="dir"/> does where there is no further node. A table goes round sideways, from
         /// its last column to its first, and not from its last row.</summary>
@@ -356,7 +362,7 @@ namespace ATSAccessibility.UI.Graph
             var node = CurrentNode;
             result.From = result.To = node;
             bool sideways = dir == GraphDir.Left || dir == GraphDir.Right;
-            if (node?.Vtable == null || (node.Vtable.Column >= 0) != sideways) return result;
+            if (!GoesRound || node?.Vtable == null || (node.Vtable.Column >= 0) != sideways) return result;
 
             var back = dir == GraphDir.Down ? GraphDir.Up : dir == GraphDir.Up ? GraphDir.Down : dir == GraphDir.Left ? GraphDir.Right : GraphDir.Left;
             var cur = node;
@@ -456,6 +462,7 @@ namespace ATSAccessibility.UI.Graph
             int idx = regions.IndexOf(node.RegionKey);
             if (idx < 0 || regions.Count < 2) return result;
             int ni = (idx + dir + regions.Count) % regions.Count;
+            if (ni != idx + dir && !GoesRound) return result;
             result.Wrapped = ni != idx + dir;
 
             foreach (var n in _current.Order)

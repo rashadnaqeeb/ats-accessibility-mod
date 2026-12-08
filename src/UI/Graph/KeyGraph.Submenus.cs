@@ -133,7 +133,7 @@ namespace ATSAccessibility.UI.Graph
             for (int i = 1; i <= stops.Count; i++)
             {
                 int k = (((from + dir * i) % stops.Count) + stops.Count) % stops.Count;
-                if (k == from) break;
+                if (k == from || (!GoesRound && (dir > 0 ? k < from : k > from))) break;
                 var stop = stops[k];
                 if (bySubmenu)
                 {

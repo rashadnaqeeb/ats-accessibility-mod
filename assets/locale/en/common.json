@@ -141,6 +141,8 @@
 	"common.settings.input.placement": "Building placement",
 	"common.settings.input.settlementanywhere": "Anywhere in a settlement",
 	"common.settings.input.worldmapanywhere": "Anywhere on the world map",
+	"_common.settings.menu_wrap": "Down on the last line of a menu goes to the first, and Up on the first to the last.",
+	"common.settings.menu_wrap": "Menu wrap",
 	"_common.settings.submenus": "A joke name by a player who hates treeviews. Keep it blunt, not rude.",
 	"common.settings.submenus": "Treeviews suck mode",
 	"common.settings.submenus.description": "Groups become submenus. Right goes in, Left goes back, and Up and Down continue from one submenu into the next.",
