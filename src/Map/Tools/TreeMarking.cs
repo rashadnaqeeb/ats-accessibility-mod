@@ -58,7 +58,8 @@ namespace ATSAccessibility.Map.Tools {
 	/// <summary>
 	/// Choosing trees to mark or to unmark. Rectangle first: Space on one tree, Space on another,
 	/// and every tree between them that the mode applies to is selected. Then, or after Tab, tree
-	/// by tree with Space. Enter applies the selection. Nothing in the game changes before Enter.
+	/// by tree with Space. Enter applies the selection; with one corner set, the cursor is the other.
+	/// Nothing in the game changes before Enter.
 	/// </summary>
 	internal sealed class TreeMarkMode: MapMode {
 		private readonly bool _unmark;
@@ -135,22 +136,27 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		private void SelectRectangle(Vector2Int a, Vector2Int b) {
-			int minX = Mathf.Min(a.x, b.x), maxX = Mathf.Max(a.x, b.x);
-			int minY = Mathf.Min(a.y, b.y), maxY = Mathf.Max(a.y, b.y);
 			int count = 0;
-			for (int x = minX; x <= maxX; x++) {
-				for (int y = minY; y <= maxY; y++) {
-					var position = new Vector2Int(x, y);
-					var tree = TreeMarking.TreeAt(position);
-					if (tree == null || !Wanted(tree)) continue;
-					if (_selected.Add(position)) count++;
-				}
-			}
+			foreach (var position in Between(a, b))
+				if (_selected.Add(position)) count++;
 			_corner = null;
 			_rectangle = false; // after a rectangle, single trees
 			MapToolsRegistration.Say(count > 0
 				? Loc.T("maptools.trees.rectangle.selected", new { count })
 				: Loc.T("maptools.trees.rectangle.empty"));
+		}
+
+		// The trees of a rectangle that the mode applies to.
+		private IEnumerable<Vector2Int> Between(Vector2Int a, Vector2Int b) {
+			int minX = Mathf.Min(a.x, b.x), maxX = Mathf.Max(a.x, b.x);
+			int minY = Mathf.Min(a.y, b.y), maxY = Mathf.Max(a.y, b.y);
+			for (int x = minX; x <= maxX; x++) {
+				for (int y = minY; y <= maxY; y++) {
+					var position = new Vector2Int(x, y);
+					var tree = TreeMarking.TreeAt(position);
+					if (tree != null && Wanted(tree)) yield return position;
+				}
+			}
 		}
 
 		private void SwitchKind() {
@@ -173,14 +179,18 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		private void Apply() {
-			if (_selected.Count == 0) {
+			// A rectangle still open ends at the cursor. It stays open behind the question about the
+			// glade edge, so another corner can be chosen instead.
+			var chosen = new HashSet<Vector2Int>(_selected);
+			if (_corner != null) chosen.UnionWith(Between(_corner.Value, SettlementMap.Cursor.Position));
+			if (chosen.Count == 0) {
 				MapToolsRegistration.Say(Loc.T("maptools.trees.nothing"));
 				return;
 			}
 			// Cutting a tree on a glade's edge opens the glade: ask once before marking any.
 			if (!_unmark && !_edgeAsked) {
 				int edge = 0;
-				foreach (var position in _selected) {
+				foreach (var position in chosen) {
 					var tree = TreeMarking.TreeAt(position);
 					if (tree != null && tree.State.isGladeEdge) edge++;
 				}
@@ -191,7 +201,7 @@ namespace ATSAccessibility.Map.Tools {
 				}
 			}
 			int count = 0;
-			foreach (var position in _selected) {
+			foreach (var position in chosen) {
 				var tree = TreeMarking.TreeAt(position);
 				if (tree == null || !Wanted(tree)) continue; // cut or changed since it was selected
 				if (_unmark) tree.Unmark(); else tree.Mark();

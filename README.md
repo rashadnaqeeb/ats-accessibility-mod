@@ -203,7 +203,7 @@ While choosing:
 - Space: the first time, the corner of a rectangle. The second time, the opposite corner. After that, Space adds or removes single trees.
 - Tab: switch between rectangle and single trees.
 - C: when unmarking, select every marked tree.
-- Enter: apply. If that would open a glade, the mod warns you, and Enter again confirms.
+- Enter: apply. With only the first corner set, it uses the cursor as the opposite corner. If that would open a glade, the mod warns you, and Enter again confirms.
 - Escape: cancel.
 
 A woodcutters' camp also has a part called Trees to cut. There you choose whether it avoids glades or cuts only marked trees.
