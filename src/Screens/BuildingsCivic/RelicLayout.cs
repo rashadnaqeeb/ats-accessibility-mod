@@ -87,7 +87,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var node = GraphBuilderControls.Shown(slot.interactionButton) ? ControlNodes.Button(slot.interactionButton, text) : GraphNodes.Text(text);
 			node.SearchText = name;
 			if (value != null) node.WithValue(value);
-			b.AddItem(BuildingNodes.Id(slot, part), node.WithDetails(Details.Of(() => slot.model)));
+			b.AddItem(BuildingNodes.Id(slot, part), node.WithEffect(() => slot.model));
 		}
 
 		// ---- the decision ----
@@ -248,7 +248,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			Func<string> name = () => Spoken.Effect(model);
 			var node = GraphNodes.Text(name);
 			node.SearchText = name;
-			node.OnDetails = Details.Of(model);
+			node.WithEffect(() => model);
 			if (slot.button.enabled)
 				Reorder(node, slot.button, () => {
 					int index = 0, count = 0;

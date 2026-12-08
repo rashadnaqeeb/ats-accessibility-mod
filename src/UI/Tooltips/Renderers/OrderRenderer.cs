@@ -1,8 +1,10 @@
+using ATSAccessibility.UI.Controls;
 using System;
 using System.Collections.Generic;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Model;
+using Eremite.Model.Effects;
 using Eremite.Model.Orders;
 
 namespace ATSAccessibility.UI.Tooltips.Renderers {
@@ -174,11 +176,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (logics[i] == null) continue;
 				var objective = new OrderObjective(logics[i], states != null && i < states.Length ? states[i] : null);
 				doc.Line(OrderObjectiveRenderer.Summary(objective), objective);
-				// How long it must hold, or within what time it must happen, is only in the
-				// objective's tooltip.
-				var logic = logics[i];
-				if (logic.Timed || logic is GladeDiscoveryInTimeLogic || logic is RelicsResolvedInTimeLogic)
-					doc.Text(OrderObjectiveRenderer.Read(() => logic.Description));
 				doc.Line(OrderObjectiveRenderer.Warning(objective.Logic));
 			}
 		}
@@ -197,20 +194,43 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (effect == null) continue;
 				if (!headed) doc.Heading(GameData.Text(Rewards));
 				headed = true;
-				doc.Line(RewardLine(effect), effect);
+				doc.Line(FullLine(effect), effect);
 			}
 		}
 
-		/// <summary>An effect as a reward, on one line: the reward slot's own two texts, the
-		/// effect's name and the amount written on its icon ("Box of Tools: 6"), or the name
-		/// alone. Screens that speak a reward use this, so their line and the page agree.</summary>
+		/// <summary>An effect in a few words, as its slot shows it: goods and villagers as what they
+		/// are ("6 Tools", "2 Beavers"), a building with what it comes as ("Building Blueprint:
+		/// Cobbler"), reputation as the points, anything else by its name and the amount written on
+		/// its icon ("Reinforced Axes: +35%"), or the name alone.</summary>
 		public static string RewardLine(EffectModel effect) {
 			if (effect == null) return null;
 			string name = effect.DisplayName;
-			string amount = OrderObjectiveRenderer.Read(() => effect.GetAmountText());
-			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(amount))
-				? name
-				: Loc.T("tooltips.fact", new { label = name, value = amount });
+			string amount = TextUtil.StripRichText(OrderObjectiveRenderer.Read(() => effect.GetAmountText()));
+			switch (effect) {
+				case GoodsEffectModel goods when goods.good != null && goods.good.good != null && !string.IsNullOrEmpty(amount):
+					return GameData.Amount(amount, goods.good.DisplayName);
+				case NewVillagersEffectModel villagers when villagers.race != null && !string.IsNullOrEmpty(amount):
+					return GameData.Villagers(amount, villagers.race);
+				case ReputationEffectModel _:
+					string points = EffectFacts.Sentence(EffectFacts.Try(() => effect.Description));
+					if (!GameData.IsMissing(points)) return points;
+					break;
+				case BuildingEffectModel _ when effect.label != null:
+				case ReplaceBuildingEffectModel _ when effect.label != null:
+					return Loc.T("tooltips.fact", new { label = effect.label.displayName.Text, value = name });
+			}
+			return string.IsNullOrWhiteSpace(amount) ? name : Loc.T("tooltips.fact", new { label = name, value = amount });
+		}
+
+		/// <summary>An effect as one line that says what it does: "Reinforced Axes, Woodcutters' Camp
+		/// production is 35% quicker." The amount is left out where the description has it.</summary>
+		public static string FullLine(EffectModel effect) {
+			string does = EffectFacts.Does(effect);
+			if (does == null) return RewardLine(effect);
+			string name = TextUtil.StripRichText(effect.DisplayName);
+			if (GameData.IsMissing(name)) return does;
+			string number = System.Text.RegularExpressions.Regex.Match(TextUtil.StripRichText(OrderObjectiveRenderer.Read(() => effect.GetAmountText())) ?? "", @"\d+").Value;
+			return Spoken.Join(does.Contains(number) ? name : RewardLine(effect), does);
 		}
 	}
 
@@ -237,49 +257,65 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (logic == null) return;
 
 			doc.Text(Read(() => logic.Description));
-			if (objective.State != null) doc.Line(Qualified(Read(() => logic.GetObjectiveText(objective.State)), logic, objective.State));
+			if (objective.State != null) doc.Fact(Loc.T("tooltips.relic.progress"), Progress(logic, objective.State));
 			else doc.Fact(Loc.T("tooltips.order.required"), Read(() => logic.GetAmountText()));
 			doc.Fact(Loc.T("tooltips.stored"), Stored(logic));
 			doc.Line(Warning(logic));
 			WriteConcerns(logic, doc);
 		}
 
-		/// <summary>The objective as one line of its order's page: the HUD's own line for a
-		/// running order ("3/10 Planks"), the name and the amount asked otherwise, then what is
-		/// in storage when the objective is about something stored.</summary>
+		/// <summary>The objective as one line: what to do, how far it is for a running order, and
+		/// what is in storage when it is about something stored. "Assign 5 Beavers as Woodcutters:
+		/// 3/5".</summary>
 		public static string Summary(OrderObjective objective) {
-			var logic = objective.Logic;
-			string text = objective.State != null
-				? Read(() => logic.GetObjectiveText(objective.State))
-				: Unstarted(logic);
-			text = Qualified(text, logic, objective.State);
-			string stored = Stored(logic);
+			string text = Text(objective.Logic, objective.State);
+			string stored = Stored(objective.Logic);
 			return stored == null || string.IsNullOrEmpty(text)
 				? text
 				: Loc.T("tooltips.order.objective_stored", new { objective = text, stored });
 		}
 
-		/// <summary>An objective's line with what the game's leaves out. A reputation objective
-		/// says which reputation counts (orders, resolve, glade events), which is otherwise only in
-		/// its icon. One that must hold for a time says its target again once it holds: the game
-		/// then writes the clock, or "Done", in the number's place.</summary>
-		public static string Qualified(string text, OrderLogic logic, ObjectiveState state) {
-			if (logic == null || string.IsNullOrEmpty(text)) return text;
-			if (logic is ReputationGainedFromSourceLogic reputation)
-				return Loc.T("tooltips.order.objective_from", new { objective = text, source = Read(reputation.GetSourceText) });
-			if (state == null || !logic.Timed || !(state.completed || state.complyTime > 0f)) return text;
-			string target = Read(() => logic.GetAmountText());
-			return string.IsNullOrEmpty(target) ? text : Loc.T("tooltips.order.objective_target", new { objective = text, target });
+		/// <summary>The same without what is in storage. The game's own short line ("3/5 Beavers -
+		/// Woodcutter") leans on its icon, so this is the first sentence of the objective's
+		/// tooltip.</summary>
+		public static string Text(OrderLogic logic, ObjectiveState state) {
+			if (logic == null) return null;
+			string amount = TextUtil.StripRichText(Read(() => logic.GetAmountText()));
+			string text = Todo(logic, amount);
+			string value = state != null ? Progress(logic, state)
+				// Nothing started yet: the number, where the sentence does not have it.
+				: amount == "1" || Says(text, amount) ? null : amount;
+			return string.IsNullOrEmpty(value) || string.IsNullOrEmpty(text) ? text : Loc.T("tooltips.fact", new { label = text, value });
 		}
 
-		private static string Unstarted(OrderLogic logic) {
-			string name = Read(() => logic.DisplayName);
-			// A delivery's name already says how much ("Deliver 10 Planks").
-			if (logic is GoodLogic) return name;
-			string amount = Read(() => logic.GetAmountText());
-			return string.IsNullOrEmpty(amount) || string.IsNullOrEmpty(name)
-				? name
-				: Loc.T("tooltips.fact", new { label = name, value = amount });
+		private static bool Says(string text, string number) =>
+			text == null || string.IsNullOrEmpty(number)
+			|| System.Text.RegularExpressions.Regex.IsMatch(text, @"(?<!\d)" + System.Text.RegularExpressions.Regex.Escape(number) + @"(?!\d)");
+
+		private static string Todo(OrderLogic logic, string amount) {
+			int.TryParse(amount, out int count);
+			string Of(BuildingModel building) => Localization.Plurals.Counted("building", building.Name, building.displayName.Text, count, amount);
+			switch (logic) {
+				case GoodLogic _: return Read(() => logic.DisplayName); // "Deliver 10 Planks"
+				// The tooltip of these describes the building.
+				case BuildingOwningLogic l when l.building != null: return Loc.T("tooltips.order.build", new { building = Of(l.building) });
+				case BuildingConstructionLogic l when l.building != null: return Loc.T("tooltips.order.build", new { building = Of(l.building) });
+				case UpgradedBuildingOwnedLogic l when l.building != null:
+					return Loc.T("tooltips.order.upgrade", new { building = Of(l.building), level = l.minLevel });
+				// The tooltip of this one has no amount.
+				case GoodProducedLogic l when l.good != null: return Loc.T("tooltips.order.produce", new { good = GameData.Amount(amount, l.good.DisplayName) });
+			}
+			string text = EffectFacts.Sentence(Read(() => logic.Description));
+			return GameData.IsMissing(text) ? Read(() => logic.DisplayName) : text;
+		}
+
+		// "3/5", or "Done". While an objective that must hold for a time holds, the game writes the
+		// clock in the number's place; one that must happen again in time has both.
+		private static string Progress(OrderLogic logic, ObjectiveState state) {
+			string shown = TextUtil.StripRichText(Read(() => logic.GetAmountText(state)));
+			if (state.completed || state.complyTime <= 0f || !(logic.Timed || logic.IsInTimeLogic)) return shown;
+			string left = Loc.T("tooltips.order.time_left", new { time = shown });
+			return logic.IsInTimeLogic ? Spoken.Join(state.amount + "/" + TextUtil.StripRichText(Read(() => logic.GetAmountText())), left) : left;
 		}
 
 		// The game shows the stored amount only inside a settlement, where the storage is.

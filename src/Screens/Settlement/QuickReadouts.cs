@@ -157,7 +157,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				OrderLogic[] logics = model.GetLogics(order);
 				var objectives = new List<string>();
 				for (int i = 0; i < logics.Length; i++)
-					objectives.Add(OrderObjectiveRenderer.Qualified(logics[i].GetObjectiveText(order.objectives[i]), logics[i], order.objectives[i]));
+					objectives.Add(OrderObjectiveRenderer.Text(logics[i], order.objectives[i]));
 				// The name as the HUD writes it (OrderHUDSlot.GetNameText).
 				string name = model.canBeFailed
 					? model.displayName.Text + " (" + MB.RichTextService.GetMinSecTimer(order.timeLeft) + ")"
@@ -172,7 +172,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				var objectives = new List<string>();
 				foreach (OrderHUDObjectiveSlot objective in slot.objectiveSlots)
 					if (GraphBuilderControls.Shown(objective) && !string.IsNullOrWhiteSpace(objective.text.text))
-						objectives.Add(OrderObjectiveRenderer.Qualified(objective.text.text, objective.lastLogic, objective.lastState));
+						objectives.Add(objective.lastLogic != null ? OrderObjectiveRenderer.Text(objective.lastLogic, objective.lastState) : objective.text.text);
 				lines.Add(objectives.Count == 0 ? slot.nameText.text
 					: Loc.T("settlement.readout.orders.text", new { order = slot.nameText.text, objectives = Spoken.Join(objectives) }));
 			}

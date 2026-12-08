@@ -1,7 +1,9 @@
 using System.Collections.Generic;
+using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite.Model;
 using Eremite.View.HUD;
 using Eremite.View.Popups.CornerstonesLimitPick;
@@ -97,6 +99,7 @@ namespace ATSAccessibility.Screens.Choices {
 					// The amount written on the cornerstone's icon ("+50%"), where it has one.
 					.WithValue(() => slot.slot.model != null ? slot.slot.model.GetAmountText() : null)
 					.WithValue(() => CornerstonesScreen.Rarity(slot.slot.model))
+					.With(GraphNodes.TooltipPart(() => EffectFacts.Does(slot.slot.model)))
 					.WithDetails(Details.Of(() => slot.state))
 					// Unmarking speaks too, which the shared node leaves silent.
 					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));

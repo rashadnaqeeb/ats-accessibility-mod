@@ -114,7 +114,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (offered == null || string.IsNullOrEmpty(offered.effect)) continue;
 				var effect = GameMB.GameModelService.GetEffect(offered.effect);
 				if (effect == null) continue;
-				string name = OrderRenderer.RewardLine(effect);
+				string name = OrderRenderer.FullLine(effect);
 				int cost = GameMB.TradeService.GetValueInCurrency(offered).RoundToInt();
 				string price = cost.ToString();
 				string line;

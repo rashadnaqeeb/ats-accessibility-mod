@@ -148,6 +148,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				GraphNodes.ValuePart(() => Spoken.Join(EffectLinks.Concerns(effect.model).OfType<RaceModel>().Select(race => race.pluralName.Text)), live: false),
 				GraphNodes.ValuePart(charges),
 				GraphNodes.DisabledPart(() => usable() && Press.Usable(button)),
+				GraphNodes.TooltipPart(() => EffectFacts.Does(effect.model)),
 			};
 		}
 
@@ -205,7 +206,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				.WithValue(() => Loc.T("buildingsservice.effect.workers", new { workers = slot.model.minWorkers }), live: false)
 				.WithValue(() => Loc.T(slot.institution != null && slot.institution.CountWorkers() >= slot.model.minWorkers
 					? "buildingsservice.effect.active" : "buildingsservice.effect.inactive"))
-				.WithDetails(Details.Of(() => slot.model.effect));
+				.WithEffect(() => slot.model.effect);
 		}
 
 		// ---- poro ----
@@ -221,7 +222,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				b.Line(slot, "effect", () => Spoken.Effect(slot.effect.effect))
 					.WithValue(() => Loc.T("buildingsservice.poro.effect", new { percent = Percent(slot.effect.minHappines) }), live: false)
 					.WithValue(() => slot.poro.IsEffectActive(slot.effect) ? Loc.T("buildingsservice.effect.active") : null)
-					.WithDetails(Details.Of(() => slot.effect.effect));
+					.WithEffect(() => slot.effect.effect);
 			}
 		}
 

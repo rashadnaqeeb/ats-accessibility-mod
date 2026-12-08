@@ -264,7 +264,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			node.SearchText = name;
 			b.AddItem(BuildingNodes.Id(slot, "effect"), node
 				.WithValue(() => slot.amountText != null && slot.amountText.textMesh != null ? slot.amountText.textMesh.text : null)
-				.WithDetails(Details.Of(() => slot.model)));
+				.WithEffect(() => slot.model));
 		}
 
 		// ---- objectives ----

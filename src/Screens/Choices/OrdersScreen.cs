@@ -12,8 +12,8 @@ namespace ATSAccessibility.Screens.Choices {
 	/// The orders list (the game's OrdersPopup). One line per order slot, whatever state the game
 	/// shows it in:
 	///
-	/// - running: its name, each objective with its progress, and for a timed order the time
-	///   left. Enter presses Deliver. Right of it is the slot's tracking switch.
+	/// - running: its name, each objective with its progress, for a timed order the time left, and
+	///   the rewards. Enter presses Deliver. Right of it is the slot's tracking switch.
 	/// - waiting for a pick: Enter presses the slot's own button, which opens the pick
 	///   (<see cref="OrderPickScreen"/>).
 	/// - locked, completed, failed: a line saying so.
@@ -66,6 +66,7 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithValue(() => ChoiceParts.Objectives(active.objectives), live: false)
 					// The game writes a timed order's time left on its Deliver button. Not live: it ticks.
 					.WithValue(() => active.model != null && active.model.canBeFailed ? active.buttonText.text : null, live: false)
+					.WithValue(() => ChoiceParts.Rewards(active.rewards, active.reputationReward), live: false)
 					.WithValue(() => active.readyToCompleteContent.activeSelf ? Loc.T("choices.orders.ready") : null)
 					.WithDetails(details)
 					.WithResult(active.completeButton, () => Loc.T("choices.orders.delivered", new { name = Details.NameOf(slot.state) })));
@@ -132,13 +133,9 @@ namespace ATSAccessibility.Screens.Choices {
 		}
 
 		private static string Value(OrderPickSlot slot) {
-			string rewards = Spoken.Join(new[] {
-				Spoken.Effects(slot.rewards),
-				GraphBuilderControls.Shown(slot.reputationReward) ? Spoken.Effect(slot.reputationReward.model) : null,
-			});
 			return Spoken.Join(new[] {
 				ChoiceParts.Objectives(slot.objectives),
-				rewards == null ? null : Loc.T("choices.orders.rewards", new { rewards }),
+				ChoiceParts.Rewards(slot.rewards, slot.reputationReward),
 				GraphBuilderControls.Shown(slot.timeLeftText) ? Loc.T("choices.orders.time_limit", new { time = slot.timeLeftText.text }) : null,
 			});
 		}

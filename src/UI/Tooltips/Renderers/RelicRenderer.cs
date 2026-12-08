@@ -506,10 +506,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>What an effect is called on a line: its name and the amount written on its icon,
 		/// or for goods the amount and the good, which is what the game's slot shows.</summary>
 		internal static string EffectName(EffectModel effect) {
-			if (effect is GoodsEffectModel goods && goods.good != null && goods.good.good != null)
-				return GameData.Amount(goods.GetAmountText(), goods.good.DisplayName);
 			string name = effect.DisplayName;
-			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? effect.Description : OrderRenderer.RewardLine(effect);
+			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? effect.Description : OrderRenderer.FullLine(effect);
 		}
 
 		// One link per line, to what the line says: the good where the line is "15 Amber", the

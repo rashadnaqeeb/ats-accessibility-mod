@@ -340,12 +340,12 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				foreach (InstitutionEffectModel active in institution.activeEffects) {
 					if (active == null || active.effect == null) continue;
 					doc.Line(Loc.T("tooltips.building.effect_workers", new {
-						effect = active.effect.DisplayName, workers = active.minWorkers }), active.effect);
+						effect = OrderRenderer.FullLine(active.effect), workers = active.minWorkers }), active.effect);
 				}
 			if (model is DecorationModel decoration && decoration.activeEffects != null)
 				foreach (EffectModel effect in decoration.activeEffects)
 					if (effect != null)
-						doc.Line(Loc.T("tooltips.building.effect", new { effect = effect.DisplayName }), effect);
+						doc.Line(Loc.T("tooltips.building.effect", new { effect = OrderRenderer.FullLine(effect) }), effect);
 		}
 
 		// The upgrade levels with their cost and perks: for a model where the encyclopedia shows

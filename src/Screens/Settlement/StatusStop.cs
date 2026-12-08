@@ -320,6 +320,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			b.AddItem(HudViews.Shown("settlement:status:mystery", slot.model), ControlNodes.Button(slot.button, () => slot.model.DisplayName)
 				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
 				.With(Kind(() => slot.model))
+				.With(GraphNodes.TooltipPart(() => SeasonalEffectRenderer.Does(slot.model)))
 				.WithDetails(Details.Of(() => slot.model)));
 		}
 
@@ -328,6 +329,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			b.AddItem(HudViews.Shown("settlement:status:mystery", slot.model), ControlNodes.Button(slot.button, () => slot.model.DisplayName)
 				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
 				.With(Kind(() => slot.model))
+				.With(GraphNodes.TooltipPart(() => SeasonalEffectRenderer.Does(slot.model)))
 				.WithDetails(Details.Of(() => slot.model)));
 		}
 
@@ -387,7 +389,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					if (effect == null) continue;
 					// The name and the amount the effect's icon carries ("Settler's Luck: +3").
 					var node = GraphNodes.Text(() => Spoken.Effect(effect)).WithValue(() => EffectFacts.Polarity(effect.IsPositive), live: false);
-					node.OnDetails = Details.Of(effect);
+					node.WithEffect(() => effect);
 					b.AddItem(ControlId.Referenced(effect, "settlement:status:effect:" + effect.Name), node);
 				}
 			b.EndGroup();
@@ -407,7 +409,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					var node = GraphNodes.Text(() => PerkName(perk)).WithValue(() => {
 						var effect = GameData.Effect(perk.name);
 						return effect != null ? EffectFacts.Polarity(effect) : null;
-					}, live: false);
+					}, live: false).With(GraphNodes.TooltipPart(() => EffectFacts.Does(GameData.Effect(perk.name))));
 					node.OnDetails = Details.Of(perk);
 					b.AddItem(ControlId.Referenced(perk, "settlement:status:perk:" + perk.name), node);
 				}

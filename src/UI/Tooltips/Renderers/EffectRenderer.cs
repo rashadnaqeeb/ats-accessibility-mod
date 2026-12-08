@@ -128,6 +128,37 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		public static string WithStacks(string name, int stacks) =>
 			stacks > 1 ? Localization.Plurals.Text("tooltips.effect.stacks", stacks, new { name, stacks }) : name;
 
+		/// <summary>What an effect does, on one line, for a list that names it. Null where its short
+		/// name says it all (<see cref="OrderRenderer.RewardLine"/>): goods, villagers, reputation, a
+		/// building.</summary>
+		public static string Does(EffectModel model) {
+			switch (model) {
+				case null:
+				case GoodsEffectModel _:
+				case NewVillagersEffectModel _:
+				case NewRandomVillagersEffectModel _:
+				case ReputationEffectModel _:
+				case BuildingEffectModel _:
+				case ReplaceBuildingEffectModel _:
+					return null;
+			}
+			string text = OneLine(Try(() => model.Description));
+			return GameData.IsMissing(text) ? null : text;
+		}
+
+		/// <summary>A text's paragraphs as one line.</summary>
+		public static string OneLine(string raw) => TextUtil.StripRichText(string.Join(" ", TextUtil.Paragraphs(raw)));
+
+		/// <summary>A text's first sentence, without its full stop.</summary>
+		public static string Sentence(string raw) {
+			string text = OneLine(raw);
+			if (string.IsNullOrEmpty(text)) return null;
+			int end = text.IndexOf(". ", StringComparison.Ordinal);
+			int wide = text.IndexOf('\u3002');
+			if (wide >= 0 && (end < 0 || wide < end)) end = wide;
+			return (end < 0 ? text : text.Substring(0, end)).TrimEnd('.', '\u3002', ' ');
+		}
+
 		/// <summary>Reads a text of the game's that may fail. Some effects ask the settlement's
 		/// services for the numbers in their texts and throw outside one: that line is then left
 		/// out and the rest of the page still stands.</summary>
@@ -189,7 +220,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				// name or none.
 				if (GameData.IsMissing(name) || name == own || said.Contains(name)) continue;
 				said.Add(name);
-				doc.Fact(Loc.T("tooltips.effect.includes"), name, nested);
+				doc.Fact(Loc.T("tooltips.effect.includes"), OrderRenderer.FullLine(nested), nested);
 			}
 		}
 

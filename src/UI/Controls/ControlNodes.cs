@@ -346,6 +346,12 @@ namespace ATSAccessibility.UI.Controls {
 			return node.With(GraphNodes.TooltipPart(() => TooltipReader.DescriptionOf(source, name?.Invoke())));
 		}
 
+		/// <summary>The node is an effect the game names: what it does is its description, and Space
+		/// opens its page.</summary>
+		public static NodeVtable WithEffect(this NodeVtable node, Func<Eremite.Model.EffectModel> model) => node
+			.With(GraphNodes.TooltipPart(() => Tooltips.Renderers.EffectFacts.Does(model())))
+			.WithDetails(Details.Of(model));
+
 		/// <summary>Leave out the description the game's tooltip gave the node: its line says the same in
 		/// the mod's words.</summary>
 		public static NodeVtable NoDescription(this NodeVtable node) {

@@ -7,7 +7,7 @@ from tables import ENGLISH
 
 DEFAULT = Path.home() / "ats-rig" / "game-texts"
 # Where the things in plurals.json get their names. A "Carpenter" is also a profession.
-NAMES = ("Building_", "Relic_", "Deposit_", "Lake_", "Ore_", "Spring_", "Resource_")
+NAMES = ("Building_", "Relic_", "Deposit_", "Lake_", "Ore_", "Spring_", "Resource_", "Good_")
 
 
 class GameTexts:

@@ -32,6 +32,16 @@ namespace ATSAccessibility.Screens.Choices {
 			return Spoken.Join(parts);
 		}
 
+		/// <summary>An order's rewards, each with what it does.</summary>
+		public static string Rewards(IEnumerable<EffectSlot> slots, EffectSlot reputation) {
+			var parts = new List<string>();
+			foreach (var slot in slots)
+				if (GraphBuilderControls.Shown(slot)) parts.Add(OrderRenderer.FullLine(slot.model));
+			if (GraphBuilderControls.Shown(reputation)) parts.Add(OrderRenderer.FullLine(reputation.model));
+			string rewards = Spoken.Join(parts);
+			return rewards == null ? null : Loc.T("choices.orders.rewards", new { rewards });
+		}
+
 		/// <summary>The Twitch poll panel of a pick popup: its start button and its status. Shown
 		/// only with the game's Twitch integration on.</summary>
 		public static void Poll(this GraphBuilder b, BasePollPanel panel) {

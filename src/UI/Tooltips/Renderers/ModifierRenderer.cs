@@ -145,6 +145,16 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Line(Loc.T(active ? "tooltips.modifier.active" : "tooltips.modifier.inactive"));
 		}
 
+		/// <summary>What a mystery does, on one line: its effect, or what it does to villagers and
+		/// the needs that keep it off.</summary>
+		internal static string Does(ISeasonalEffectModel mystery) {
+			if (mystery is SimpleSeasonalEffectModel simple) return EffectFacts.Does(simple.effect);
+			if (!(mystery is ConditionalSeasonalEffectModel model)) return null;
+			var conditions = model.conditions ?? new NeedCategoryCondition[0];
+			return EffectFacts.OneLine(EffectFacts.Try(() => model.villagerEffect?.Description) + "\n"
+				+ (conditions.Length > 0 ? EffectFacts.Try(() => GameData.Text(model.statusText.key, StatusSuffix(conditions))) : null));
+		}
+
 		private static void Conditional(ConditionalSeasonalEffectModel model, DetailsDoc doc) {
 			var conditions = model.conditions ?? new NeedCategoryCondition[0];
 			if (conditions.Length > 0)

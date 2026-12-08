@@ -1,3 +1,4 @@
+using ATSAccessibility.UI.Controls;
 using System.Collections.Generic;
 using Eremite;
 using Eremite.Controller;
@@ -274,7 +275,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (bool positive in new[] { false, true })
 				foreach (var line in lines)
 					if (line.Key.IsPositive == positive)
-						doc.Line(OrderRenderer.RewardLine(line.Key) + ", " + EffectFacts.Polarity(positive), new DetailLink(line.Value, line.Key.DisplayName));
+						doc.Line(Spoken.Join(EffectFacts.Polarity(positive), OrderRenderer.FullLine(line.Key)), new DetailLink(line.Value, line.Key.DisplayName));
 			return negativeModifiers;
 		}
 

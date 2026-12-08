@@ -1881,5 +1881,326 @@
 	"plurals.relic.Wildfire": {
 		"one": "{count} Wildfire",
 		"other": "{count} Wildfires"
+	},
+	"plurals.building.Mine": {
+		"one": "{count} Mine",
+		"other": "{count} Mines"
+	},
+	"plurals.building.Plantation": {
+		"one": "{count} Plantation",
+		"other": "{count} Plantations"
+	},
+	"plurals.building.SmallFarm": {
+		"one": "{count} Small Farm",
+		"other": "{count} Small Farms"
+	},
+	"plurals.building.Herb Garden": {
+		"one": "{count} Herb Garden",
+		"other": "{count} Herb Gardens"
+	},
+	"plurals.building.Water Extractor": {
+		"one": "{count} Geyser Pump",
+		"other": "{count} Geyser Pumps"
+	},
+	"plurals.building.Storage (buildable)": {
+		"one": "{count} Small Warehouse",
+		"other": "{count} Small Warehouses"
+	},
+	"_plurals.good": "A number of a good. The game has one name for every number; these are the forms that follow a number.",
+	"plurals.good.[Needs] Boots": {
+		"one": "{count} Boots",
+		"other": "{count} Boots"
+	},
+	"plurals.good.[Needs] Coats": {
+		"one": "{count} Coat",
+		"other": "{count} Coats"
+	},
+	"plurals.good.[Vessel] Barrels": {
+		"one": "{count} Barrel",
+		"other": "{count} Barrels"
+	},
+	"plurals.good.[Vessel] Pottery": {
+		"one": "{count} Pottery",
+		"other": "{count} Pottery"
+	},
+	"plurals.good.[Vessel] Waterskin": {
+		"one": "{count} Waterskin",
+		"other": "{count} Waterskins"
+	},
+	"plurals.good.[Mat Raw] Resin": {
+		"one": "{count} Resin",
+		"other": "{count} Resin"
+	},
+	"plurals.good.[Mat Raw] Leather": {
+		"one": "{count} Leather",
+		"other": "{count} Leather"
+	},
+	"plurals.good.[Mat Raw] Algae": {
+		"one": "{count} Algae",
+		"other": "{count} Algae"
+	},
+	"plurals.good.[Mat Raw] Plant Fibre": {
+		"one": "{count} Plant Fiber",
+		"other": "{count} Plant Fiber"
+	},
+	"plurals.good.[Mat Raw] Scales": {
+		"one": "{count} Scale",
+		"other": "{count} Scales"
+	},
+	"plurals.good.[Mat Raw] Reeds": {
+		"one": "{count} Reed",
+		"other": "{count} Reed"
+	},
+	"plurals.good.[Food Raw] Herbs": {
+		"one": "{count} Herb",
+		"other": "{count} Herbs"
+	},
+	"plurals.good.[Crafting] Flour": {
+		"one": "{count} Flour",
+		"other": "{count} Flour"
+	},
+	"plurals.good.[Food Raw] Grain": {
+		"one": "{count} Grain",
+		"other": "{count} Grain"
+	},
+	"plurals.good.Blight Fuel": {
+		"one": "{count} Purging Fire",
+		"other": "{count} Purging Fire"
+	},
+	"plurals.good.Hearth Parts": {
+		"one": "{count} Wildfire Essence",
+		"other": "{count} Wildfire Essence"
+	},
+	"plurals.good.[Crafting] Coal": {
+		"one": "{count} Coal",
+		"other": "{count} Coal"
+	},
+	"plurals.good.[Crafting] Sea Marrow": {
+		"one": "{count} Sea Marrow",
+		"other": "{count} Sea Marrow"
+	},
+	"plurals.good.[Water] Storm Water": {
+		"one": "{count} Storm Water",
+		"other": "{count} Storm Water"
+	},
+	"plurals.good.[Water] Clearance Water": {
+		"one": "{count} Clearance Water",
+		"other": "{count} Clearance Water"
+	},
+	"plurals.good.[Water] Drizzle Water": {
+		"one": "{count} Drizzle Water",
+		"other": "{count} Drizzle Water"
+	},
+	"plurals.good.[Crafting] Oil": {
+		"one": "{count} Oil",
+		"other": "{count} Oil"
+	},
+	"plurals.good.[Mat Raw] Clay": {
+		"one": "{count} Clay",
+		"other": "{count} Clay"
+	},
+	"plurals.good.[Mat Raw] Stone": {
+		"one": "{count} Stone",
+		"other": "{count} Stone"
+	},
+	"plurals.good.[Mat Processed] Fabric": {
+		"one": "{count} Fabric",
+		"other": "{count} Fabric"
+	},
+	"plurals.good.[Mat Processed] Bricks": {
+		"one": "{count} Brick",
+		"other": "{count} Bricks"
+	},
+	"plurals.good.[Packs] Pack of Building Materials": {
+		"one": "{count} Pack of Building Materials",
+		"other": "{count} Packs of Building Materials"
+	},
+	"plurals.good.[Mat Processed] Pipe": {
+		"one": "{count} Pipe",
+		"other": "{count} Pipes"
+	},
+	"plurals.good.[Mat Processed] Planks": {
+		"one": "{count} Plank",
+		"other": "{count} Planks"
+	},
+	"plurals.good.[Other] Fertilizer": {
+		"one": "{count} Fertilizer",
+		"other": "{count} Fertilizer"
+	},
+	"plurals.good.[Other] Fishing Bait": {
+		"one": "{count} Ground Bait",
+		"other": "{count} Ground Bait"
+	},
+	"plurals.good.[Packs] Pack of Crops": {
+		"one": "{count} Pack of Crops",
+		"other": "{count} Packs of Crops"
+	},
+	"plurals.good.[Tools] Simple Tools": {
+		"one": "{count} Tool",
+		"other": "{count} Tools"
+	},
+	"plurals.good.[Mat Processed] Parts": {
+		"one": "{count} Part",
+		"other": "{count} Parts"
+	},
+	"plurals.good.[Mat Raw] Wood": {
+		"one": "{count} Wood",
+		"other": "{count} Wood"
+	},
+	"plurals.good.[Packs] Pack of Luxury Goods": {
+		"one": "{count} Pack of Luxury Goods",
+		"other": "{count} Packs of Luxury Goods"
+	},
+	"plurals.good.[Metal] Copper Bar": {
+		"one": "{count} Copper Bar",
+		"other": "{count} Copper Bars"
+	},
+	"plurals.good.[Metal] Copper Ore": {
+		"one": "{count} Copper Ore",
+		"other": "{count} Copper Ore"
+	},
+	"plurals.good.[Crafting] Salt": {
+		"one": "{count} Salt",
+		"other": "{count} Salt"
+	},
+	"plurals.good.[Packs] Pack of Provisions": {
+		"one": "{count} Pack of Provisions",
+		"other": "{count} Packs of Provisions"
+	},
+	"plurals.good.[Food Raw] Mushrooms": {
+		"one": "{count} Mushroom",
+		"other": "{count} Mushrooms"
+	},
+	"plurals.good.[Mat Raw] Sparkdew": {
+		"one": "{count} Sparkdew",
+		"other": "{count} Sparkdew"
+	},
+	"plurals.good.[Other] Fuel Rod": {
+		"one": "{count} Fuel Rod",
+		"other": "{count} Fuel Rods"
+	},
+	"plurals.good.[Packs] Pack of Trade Goods": {
+		"one": "{count} Pack of Trade Goods",
+		"other": "{count} Packs of Trade Goods"
+	},
+	"plurals.good.[WE] Fuel Core": {
+		"one": "{count} Enriched Fuel",
+		"other": "{count} Enriched Fuel"
+	},
+	"plurals.good.[Needs] Scrolls - tutorial": {
+		"one": "{count} Scroll",
+		"other": "{count} Scrolls"
+	},
+	"plurals.good.[Needs] Scrolls": {
+		"one": "{count} Scroll",
+		"other": "{count} Scrolls"
+	},
+	"plurals.good.[Food Raw] Roots": {
+		"one": "{count} Root",
+		"other": "{count} Roots"
+	},
+	"plurals.good.[Food Raw] Vegetables": {
+		"one": "{count} Vegetable",
+		"other": "{count} Vegetables"
+	},
+	"plurals.good.[Food Raw] Fish": {
+		"one": "{count} Fish",
+		"other": "{count} Fish"
+	},
+	"plurals.good.[Food Raw] Meat": {
+		"one": "{count} Meat",
+		"other": "{count} Meat"
+	},
+	"plurals.good.[Food Raw] Eggs": {
+		"one": "{count} Egg",
+		"other": "{count} Eggs"
+	},
+	"plurals.good.[Food Raw] Insects": {
+		"one": "{count} Insect",
+		"other": "{count} Insects"
+	},
+	"plurals.good.[Food Raw] Berries": {
+		"one": "{count} Berry",
+		"other": "{count} Berries"
+	},
+	"plurals.good.[Food Processed] Jerky": {
+		"one": "{count} Jerky",
+		"other": "{count} Jerky"
+	},
+	"plurals.good.[Food Processed] Porridge": {
+		"one": "{count} Porridge",
+		"other": "{count} Porridge"
+	},
+	"plurals.good.[Food Processed] Skewers": {
+		"one": "{count} Skewer",
+		"other": "{count} Skewers"
+	},
+	"plurals.good.[Food Processed] Biscuits": {
+		"one": "{count} Biscuit",
+		"other": "{count} Biscuits"
+	},
+	"plurals.good.[Food Processed] Paste": {
+		"one": "{count} Paste",
+		"other": "{count} Paste"
+	},
+	"plurals.good.[Food Processed] Pie": {
+		"one": "{count} Pie",
+		"other": "{count} Pies"
+	},
+	"plurals.good.[Food Processed] Pickled Goods": {
+		"one": "{count} Pickled Goods",
+		"other": "{count} Pickled Goods"
+	},
+	"plurals.good.[Valuable] Amber": {
+		"one": "{count} Amber",
+		"other": "{count} Amber"
+	},
+	"plurals.good.[Metal] Crystalized Dew": {
+		"one": "{count} Crystalized Dew",
+		"other": "{count} Crystalized Dew"
+	},
+	"plurals.good.[Crafting] Dye": {
+		"one": "{count} Dye",
+		"other": "{count} Dye"
+	},
+	"plurals.good.[Needs] Ale": {
+		"one": "{count} Ale",
+		"other": "{count} Ale"
+	},
+	"plurals.good.[Valuable] Ancient Tablet": {
+		"one": "{count} Ancient Tablet",
+		"other": "{count} Ancient Tablets"
+	},
+	"plurals.good._Meta Food Stockpiles": {
+		"one": "{count} Food Stockpile",
+		"other": "{count} Food Stockpiles"
+	},
+	"plurals.good._Meta Machinery": {
+		"one": "{count} Machinery",
+		"other": "{count} Machinery"
+	},
+	"plurals.good._Meta Artifacts": {
+		"one": "{count} Artifact",
+		"other": "{count} Artifacts"
+	},
+	"plurals.good.[Needs] Tea": {
+		"one": "{count} Tea",
+		"other": "{count} Tea"
+	},
+	"plurals.good.[Needs] Training Gear": {
+		"one": "{count} Training Gear",
+		"other": "{count} Training Gear"
+	},
+	"plurals.good.[Needs] Wine": {
+		"one": "{count} Wine",
+		"other": "{count} Wine"
+	},
+	"plurals.good.[Needs] Incense": {
+		"one": "{count} Incense",
+		"other": "{count} Incense"
+	},
+	"plurals.good.[Valuable] Thunderblight Shard": {
+		"one": "{count} Thunderblight Shard",
+		"other": "{count} Thunderblight Shards"
 	}
 }

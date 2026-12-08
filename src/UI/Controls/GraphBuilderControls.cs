@@ -135,7 +135,7 @@ namespace ATSAccessibility.UI.Controls {
 
 		/// <summary>An effect slot as a line: its name and amount, with the effect's details.</summary>
 		public static NodeVtable Effect(this GraphBuilder b, EffectSlot slot)
-			=> b.Line(slot, () => Spoken.Effect(slot.model)).WithDetails(Details.Of(() => slot.model));
+			=> b.Line(slot, () => Spoken.Effect(slot.model)).WithEffect(() => slot.model);
 
 		/// <summary>A view's close button. Most are a cross with no text and no tooltip, which
 		/// nothing would name: those read "Close".</summary>

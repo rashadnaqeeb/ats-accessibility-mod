@@ -89,7 +89,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			Begin(b, "bonuses", popup.effectsPanel);
 			foreach (var slot in popup.effectsPanel.slots)
-				b.Toggle(slot.button, () => slot.isPicked, () => Spoken.Effect(slot.model)).WithDetails(Details.Of(() => slot.model));
+				b.Toggle(slot.button, () => slot.isPicked, () => Spoken.Effect(slot.model)).WithEffect(() => slot.model);
 			b.PopContext();
 
 			Modifiers(b, popup.modifiersPanel);

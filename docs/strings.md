@@ -78,6 +78,8 @@ The categories each language needs, exactly these and no others:
 
 The table `plurals.json` holds the plural names of things the game names only in the singular. Its keys are `plurals.<kind>.<model name>`, such as `"plurals.deposit.Clay Deposit": { "one": "{count} Clay Deposit", "other": "{count} Clay Deposits" }`. Its keys are built at run time, so the code declares them with `// loc-used: plurals.*`.
 
+Goods are there too (`plurals.good.*`), every one of them, because some languages change the name after any number. The speech layer puts them into every line that has a number and a good's name (`CountedGoods`). `EnglishCounts` does the same for the nouns the game's English counts badly ("1 trade routes").
+
 A thing with no entry, or with an entry not translated into the player's language, is said as "Clay Deposit x3". The mod never uses an English plural in another language.
 
 How the tools treat them:

@@ -1,3 +1,4 @@
+using ATSAccessibility.UI.Controls;
 using System;
 using System.Collections.Generic;
 using Eremite;
@@ -121,7 +122,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (model == null || model.isPositive != perksPositive.Value || model is VillagerResolveEffectPerkModel) continue;
 				Head(doc, header, ref headed);
 				string perkName = model.displayName.Text;
-				doc.Line(perk.Value > 1 ? GameData.Amount(perk.Value, perkName) : perkName, model);
+				doc.Line(Spoken.Join(perk.Value > 1 ? GameData.Amount(perk.Value, perkName) : perkName, EffectFacts.OneLine(EffectFacts.Try(() => model.Description))), model);
 			}
 		}
 
