@@ -263,14 +263,16 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		}
 
 		// Left and Right as the game's two modified clicks on a slot that can be moved in its
-		// list; the place it has afterwards is spoken.
+		// list, which is the order the goods are brought in; the place it has afterwards is spoken
+		// under the game's name for it: "Delivery Priority: 2 of 3".
 		private static void Reorder(NodeVtable node, Button button, Func<string> place) {
 			node.OnAdjust = (sign, large) => {
-				if (!Press.Left(button, sign < 0 ? ClickModifier.More : ClickModifier.Control)) {
+				string before = place();
+				if (!Press.Left(button, sign < 0 ? ClickModifier.More : ClickModifier.Control) || place() == before) {
 					ControlNodes.Refuse();
 					return;
 				}
-				Tts.Speak(place(), interrupt: true);
+				Tts.Speak(BuildingNodes.Fact(GameData.Text("GameUI_RelicPanel_Rewards_PrioTooltip_Header"), place()), interrupt: true);
 			};
 		}
 
