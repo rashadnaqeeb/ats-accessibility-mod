@@ -16,8 +16,11 @@ namespace ATSAccessibility.UI.Controls {
 	public static class FocusShow {
 		private static Component _shown;
 
-		/// <summary>The game's sound for the mouse coming over a button. For a move the player made.</summary>
-		public static void Moved() {
+		/// <summary>The game's sound for the mouse coming over a button. For a move the player made,
+		/// to this control (null for a line with no game object).</summary>
+		public static void Moved(Component to) {
+			// A hold button plays a hover sound of its own when the pointer comes over it (Point).
+			if (to is Eremite.ChargedButton hold && hold.mouseoverSound != null && !ReferenceEquals(to, _shown)) return;
 			try {
 				Eremite.MB.SoundsManager?.PlayButtonMouseoverSound();
 			} catch (Exception e) {

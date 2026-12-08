@@ -526,7 +526,7 @@ namespace ATSAccessibility.UI {
 			if (land == null || !_graph.Focus(land.Id)) return true;
 
 			var node = _graph.CurrentNode;
-			Controls.FocusShow.Moved();
+			Controls.FocusShow.Moved(FocusedControl);
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
@@ -561,7 +561,7 @@ namespace ATSAccessibility.UI {
 		private void AnnounceMove(MoveResult result) {
 			var node = result.To;
 			if (node == null) return;
-			Controls.FocusShow.Moved();
+			Controls.FocusShow.Moved(FocusedControl);
 			Speak(ComposeMove(result.From, node, entry: false, transitionLabel: result.TransitionLabel), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
@@ -783,7 +783,7 @@ namespace ATSAccessibility.UI {
 			if (index < 0 || index >= _searchNodes.Count) return;
 			if (!_graph.FocusAtColumn(_searchNodes[index].Id, _searchColumn)) return;
 			var node = _graph.CurrentNode;
-			Controls.FocusShow.Moved();
+			Controls.FocusShow.Moved(FocusedControl);
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
