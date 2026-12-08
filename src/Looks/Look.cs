@@ -196,8 +196,14 @@ namespace ATSAccessibility.Looks {
 
 		// The season shows only where the player is.
 		private static string OfBiome(BiomeModel biome) =>
-			LookBook.Get("biomes/" + biome.Name)?.Say(state =>
+			BiomeLook(biome)?.Say(state =>
 				state == "season" && GameData.InSettlement && GameMB.Biome == biome ? GameMB.CalendarService.Season.ToString() : null);
+
+		// The tutorials' maps are biomes of their own, drawn with the graphics of the Royal Woodlands.
+		private static LookText BiomeLook(BiomeModel biome) =>
+			LookBook.Get("biomes/" + biome.Name) ?? GameData.Settings.biomes
+				.Where(other => other.graphics?.AssetGUID == biome.graphics?.AssetGUID)
+				.Select(other => LookBook.Get("biomes/" + other.Name)).FirstOrDefault(look => look != null);
 
 		// ---- the world map and the Smoldering City ----
 
