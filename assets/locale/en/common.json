@@ -192,6 +192,7 @@
 	"common.pick.option": "Option {number}",
 	"common.pick.none": "@Common_None_NoDash None",
 	"common.pick.remove": "Remove worker",
+	"common.action.close": "@Common_Close Close",
 	"common.amount.label": "@GameUI_TraderPanel_PickedAmount Amount",
 	"common.amount.of": "{amount} of {max}",
 	"common.pick.good": "{need} {name}, {have} in storage",

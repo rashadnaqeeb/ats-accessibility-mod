@@ -28,6 +28,7 @@ namespace ATSAccessibility.Screens.Meta {
 			b.NewUpgrades(popup.upgradesSlot)
 				.WithValue(() => popup.closeButton.gameObject.activeSelf ? MetaParts.Count(popup.rewardsSlots) : null);
 			foreach (var slot in popup.rewardsSlots) b.Reward(slot);
+			b.Close(popup.closeButton);
 		}
 	}
 
@@ -56,6 +57,7 @@ namespace ATSAccessibility.Screens.Meta {
 				GraphBuilderControls.Shown(popup.expText) ? popup.expText.text : null));
 			b.NewUpgrades(popup.upgradesSlot);
 			foreach (var slot in popup.rewardsSlots) b.Reward(slot);
+			b.Close(popup.closeButton);
 		}
 
 		// Whether the game has finished filling the popup: Close is there, and the copy has caught
