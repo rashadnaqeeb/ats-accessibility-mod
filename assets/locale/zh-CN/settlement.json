@@ -77,10 +77,10 @@
   "settlement.windows.routes.start": "{count} 条可开始",
   "settlement.readout.summary.text": "声望 {reputation}，目标 {reputationMax}，急躁值 {impatience}，上限 {impatienceMax}，敌意等级 {level}，{points} 点，下一级 {next} 点",
   "settlement.readout.species.none": "没有物种",
-  "settlement.readout.species.text": "{species} {population} 名，满意度 {resolve}，阈值 {threshold}",
+  "settlement.readout.species.text": "{species} {population} 名，{free} 名可用，满意度 {resolve}，阈值 {threshold}",
   "settlement.readout.orders.none": "没有追踪中的指令",
   "settlement.readout.orders.text": "{order}：{objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population} 名，满意度 {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population} 名，{free} 名可用，满意度 {resolve}",
   "settlement.readout.species.rising": "满意度将升至 {target}",
   "settlement.readout.species.falling": "满意度将降至 {target}",
   "settlement.time.hours": {

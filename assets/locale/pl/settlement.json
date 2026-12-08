@@ -82,10 +82,10 @@
   "settlement.windows.routes.start": "dostępne: {count}",
   "settlement.readout.summary.text": "Reputacja {reputation} z {reputationMax}, Zniecierpliwienie {impatience} z {impatienceMax}, poziom Wrogości {level}, {points} z {next}",
   "settlement.readout.species.none": "Brak gatunków",
-  "settlement.readout.species.text": "{species} {population}, Determinacja {resolve} z {threshold}",
+  "settlement.readout.species.text": "{species} {population}, wolni {free}, Determinacja {resolve} z {threshold}",
   "settlement.readout.orders.none": "Brak śledzonych Rozkazów",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, Determinacja {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, wolni {free}, Determinacja {resolve}",
   "settlement.readout.species.rising": "rośnie do {target}",
   "settlement.readout.species.falling": "spada do {target}",
   "settlement.time.hours": {

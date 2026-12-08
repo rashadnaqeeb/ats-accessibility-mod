@@ -81,10 +81,10 @@
   "settlement.windows.routes.start": "доступно: {count}",
   "settlement.readout.summary.text": "Репутація {reputation} з {reputationMax}, нетерпіння {impatience} з {impatienceMax}, рівень ворожості {level}, {points} з {next}",
   "settlement.readout.species.none": "Рас немає",
-  "settlement.readout.species.text": "{species} {population}, настрій {resolve} з {threshold}",
+  "settlement.readout.species.text": "{species} {population}, вільних {free}, настрій {resolve} з {threshold}",
   "settlement.readout.orders.none": "Немає відстежуваних наказів",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, настрій {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, вільних {free}, настрій {resolve}",
   "settlement.readout.species.rising": "зростає до {target}",
   "settlement.readout.species.falling": "знижується до {target}",
   "settlement.time.hours": {

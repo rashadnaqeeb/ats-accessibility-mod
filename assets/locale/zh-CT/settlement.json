@@ -77,10 +77,10 @@
   "settlement.windows.routes.start": "{count}條可開始",
   "settlement.readout.summary.text": "聲望 {reputation}，目標 {reputationMax}，厭煩值 {impatience}，上限 {impatienceMax}，敵意等級 {level}，點數 {points}，下一級 {next}",
   "settlement.readout.species.none": "沒有種族",
-  "settlement.readout.species.text": "{species}{population}名，信念 {resolve}，門檻 {threshold}",
+  "settlement.readout.species.text": "{species}{population}名，{free}名可用，信念 {resolve}，門檻 {threshold}",
   "settlement.readout.orders.none": "沒有追蹤中的詔令",
   "settlement.readout.orders.text": "{order}：{objectives}",
-  "settlement.readout.species.unrewarded": "{species}{population}名，信念 {resolve}",
+  "settlement.readout.species.unrewarded": "{species}{population}名，{free}名可用，信念 {resolve}",
   "settlement.readout.species.rising": "信念將升至 {target}",
   "settlement.readout.species.falling": "信念將降至 {target}",
   "settlement.time.hours": {

@@ -79,10 +79,10 @@
   "settlement.windows.topics": "Daha fazla bilgi",
   "settlement.readout.summary.text": "İtibar {reputationMax} üzerinden {reputation}, Sabırsızlık {impatienceMax} üzerinden {impatience}, Düşmanlık seviyesi {level}, puan {next} üzerinden {points}",
   "settlement.readout.species.none": "Tür yok",
-  "settlement.readout.species.text": "{species} {population}, memnuniyet {resolve}, eşik {threshold}",
+  "settlement.readout.species.text": "{species} {population}, {free} müsait, memnuniyet {resolve}, eşik {threshold}",
   "settlement.readout.orders.none": "Takip edilen görev yok",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, memnuniyet {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, {free} müsait, memnuniyet {resolve}",
   "settlement.readout.species.rising": "memnuniyet {target} değerine yükseliyor",
   "settlement.readout.species.falling": "memnuniyet {target} değerine düşüyor",
   "settlement.time.hours": {

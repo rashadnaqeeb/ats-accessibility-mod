@@ -104,13 +104,15 @@ namespace ATSAccessibility.Screens.Settlement {
 			string name = next.Name;
 			var resolve = GameMB.ResolveService;
 			int population = GameMB.VillagersService.GetRaceAmount(name);
+			int free = GameMB.VillagersService.GetDefaultProfessionAmount(name);
 			// The resolve that starts giving reputation is left out while an effect stops resolve
 			// from giving any.
 			string line = GameMB.EffectsService.IsReputationFromResolveBlocked()
-				? Loc.T("settlement.readout.species.unrewarded", new { species = next.GetDisplayNameFor(population), population, resolve = resolve.GetRoundedResolveFor(name) })
+				? Loc.T("settlement.readout.species.unrewarded", new { species = next.GetDisplayNameFor(population), population, free, resolve = resolve.GetRoundedResolveFor(name) })
 				: Loc.T("settlement.readout.species.text", new {
 					species = next.GetDisplayNameFor(population),
 					population,
+					free,
 					resolve = resolve.GetRoundedResolveFor(name),
 					threshold = resolve.GetMinResolveForReputation(name),
 				});

@@ -77,10 +77,10 @@
   "settlement.windows.routes.start": "เริ่มได้ {count}",
   "settlement.readout.summary.text": "ชื่อเสียง {reputation} จาก {reputationMax}, ความร้อนรน {impatience} จาก {impatienceMax}, ความเป็นศัตรูเลเวล {level}, {points} จาก {next}",
   "settlement.readout.species.none": "ไม่มีเผ่าพันธุ์อยู่",
-  "settlement.readout.species.text": "{species} {population} คน, กำลังใจ {resolve} จาก {threshold}",
+  "settlement.readout.species.text": "{species} {population} คน, ว่าง {free} คน, กำลังใจ {resolve} จาก {threshold}",
   "settlement.readout.orders.none": "ไม่มีคำสั่งที่ติดตาม",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population} คน, กำลังใจ {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population} คน, ว่าง {free} คน, กำลังใจ {resolve}",
   "settlement.readout.species.rising": "กำลังเพิ่มเป็น {target}",
   "settlement.readout.species.falling": "กำลังลดเหลือ {target}",
   "settlement.time.hours": {

@@ -80,10 +80,10 @@
   "settlement.windows.routes.start": "доступно: {count}",
   "settlement.readout.summary.text": "Репутация {reputation} из {reputationMax}, нетерпение {impatience} из {impatienceMax}, уровень враждебности {level}, {points} из {next}",
   "settlement.readout.species.none": "Рас пока нет",
-  "settlement.readout.species.text": "{species} {population}, настрой {resolve} из {threshold}",
+  "settlement.readout.species.text": "{species} {population}, свободных {free}, настрой {resolve} из {threshold}",
   "settlement.readout.orders.none": "Нет отслеживаемых указов",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, настрой {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, свободных {free}, настрой {resolve}",
   "settlement.readout.species.rising": "растёт до {target}",
   "settlement.readout.species.falling": "снижается до {target}",
   "settlement.time.hours": {

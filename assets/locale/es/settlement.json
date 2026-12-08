@@ -79,10 +79,10 @@
   "settlement.windows.routes.start": "disponibles: {count}",
   "settlement.readout.summary.text": "Reputación {reputation} de {reputationMax}, Impaciencia {impatience} de {impatienceMax}, nivel de Hostilidad {level}, {points} de {next} puntos",
   "settlement.readout.species.none": "No hay especies",
-  "settlement.readout.species.text": "{species} {population}, determinación {resolve} de {threshold}",
+  "settlement.readout.species.text": "{species} {population}, libres {free}, determinación {resolve} de {threshold}",
   "settlement.readout.orders.none": "No hay órdenes rastreadas",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, determinación {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, libres {free}, determinación {resolve}",
   "settlement.readout.species.rising": "sube a {target}",
   "settlement.readout.species.falling": "baja a {target}",
   "settlement.time.hours": {

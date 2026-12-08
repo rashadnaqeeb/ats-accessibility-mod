@@ -114,7 +114,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 ### Quick readouts
 
 - S: reputation, impatience and hostility.
-- V: a species' population and resolve. Press again for the next species.
+- V: a species' population, free workers and resolve. Press again for the next species.
 - T: season, time left in it, and year.
 - O: the orders you track, with progress.
 

@@ -80,10 +80,10 @@
   "settlement.windows.routes.start": "{count} indítható",
   "settlement.readout.summary.text": "Hírnév {reputation} per {reputationMax}, Türelmetlenség {impatience} per {impatienceMax}, Fenyegetés {level}. szint, {points} per {next}",
   "settlement.readout.species.none": "Nincs jelen faj",
-  "settlement.readout.species.text": "{species} {population}, Eltökéltség {resolve} per {threshold}",
+  "settlement.readout.species.text": "{species} {population}, {free} szabad, Eltökéltség {resolve} per {threshold}",
   "settlement.readout.orders.none": "Nincs követett parancs",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, Eltökéltség {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, {free} szabad, Eltökéltség {resolve}",
   "settlement.readout.species.rising": "növekszik ennyire: {target}",
   "settlement.readout.species.falling": "csökken ennyire: {target}",
   "settlement.time.hours": {

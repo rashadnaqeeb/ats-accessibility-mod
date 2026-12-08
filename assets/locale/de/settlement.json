@@ -79,10 +79,10 @@
   "settlement.windows.routes.start": "{count} verfügbar",
   "settlement.readout.summary.text": "Reputation {reputation} von {reputationMax}, Ungeduld {impatience} von {impatienceMax}, Feindseligkeitsstufe {level}, {points} von {next}",
   "settlement.readout.species.none": "Keine Spezies anwesend",
-  "settlement.readout.species.text": "{species} {population}, Entschlossenheit {resolve} von {threshold}",
+  "settlement.readout.species.text": "{species} {population}, {free} frei, Entschlossenheit {resolve} von {threshold}",
   "settlement.readout.orders.none": "Keine verfolgten Aufträge",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, Entschlossenheit {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, {free} frei, Entschlossenheit {resolve}",
   "settlement.readout.species.rising": "steigt auf {target}",
   "settlement.readout.species.falling": "sinkt auf {target}",
   "settlement.time.hours": {

@@ -79,10 +79,10 @@
   "settlement.windows.routes.start": "k dispozici: {count}",
   "settlement.readout.summary.text": "Reputace {reputation} z {reputationMax}, netrpělivost {impatience} z {impatienceMax}, úroveň nevraživosti {level}, {points} z {next}",
   "settlement.readout.species.none": "Žádné druhy v osadě",
-  "settlement.readout.species.text": "{species} {population}, odhodlání {resolve} z {threshold}",
+  "settlement.readout.species.text": "{species} {population}, volní {free}, odhodlání {resolve} z {threshold}",
   "settlement.readout.orders.none": "Žádné sledované zakázky",
   "settlement.readout.orders.text": "{order}: {objectives}",
-  "settlement.readout.species.unrewarded": "{species} {population}, odhodlání {resolve}",
+  "settlement.readout.species.unrewarded": "{species} {population}, volní {free}, odhodlání {resolve}",
   "settlement.readout.species.rising": "stoupá na {target}",
   "settlement.readout.species.falling": "klesá na {target}",
   "settlement.time.hours": {

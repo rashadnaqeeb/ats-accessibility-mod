@@ -1277,7 +1277,6 @@
     "other": "{count} Thunderfish Ponds (Small)"
   },
   "7df497819a18b3c1": "Other difficulties",
-  "7ea2e7cb33194656": "{population} {species}, resolve {resolve}",
   "7ec19ffb2ab1b866": "+{amount} from {source}",
   "7ee40d075e140bdc": "new offer in {time}",
   "7efd1721663b6bc8": "{name}, under construction",
@@ -1667,6 +1666,7 @@
   "a7ca631b3db4bfcb": "under construction",
   "a7e3f0f5964ea6bb": "@GameUI_BuildingsPickScreen_BonusPoints_Tooltip_Header Reserve Embarkation Points",
   "a80390cb496911cb": "Page Down",
+  "a80a9fac23363c35": "{population} {species}, {free} free, resolve {resolve}",
   "a811eec0cfb75a75": "Level {level}",
   "a83c1996106fccf6": "Offer added",
   "a866d252bd562289": "Year {year}",
@@ -2323,6 +2323,7 @@
   "e68403e1e0e173a2": "Welcome to Against the Storm! You are now in tutorial mode. You can press Continue to dismiss these tutorial boxes, though you will have to wait for the animations to finish. Now, explore your new settlement with the arrow keys.",
   "e6f7a57919de9fb2": "Cycle info",
   "e6fa3678b748a8fe": "Stage {number}",
+  "e6ff0be2097089a5": "{population} {species}, {free} free, resolve {resolve} of {threshold}",
   "e735cebe2fb78300": {
     "one": "{count} Ancient Tablet",
     "other": "{count} Ancient Tablets"
@@ -2353,7 +2354,6 @@
     "one": "{count} Swamp Wheat Field (Small)",
     "other": "{count} Swamp Wheat Fields (Small)"
   },
-  "ea7b4022020dd296": "{population} {species}, resolve {resolve} of {threshold}",
   "eaa090416bfb2baf": "Reputation gained: {amount}",
   "eaa364b514ecf52c": "Custom {number}",
   "eaa4f43ba37ffcb1": {
