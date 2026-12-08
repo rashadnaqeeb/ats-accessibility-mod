@@ -38,7 +38,6 @@
 	"meta.ironman.ending": "the Queen awaits you",
 	"meta.home.title": "@WorldUI_HomePopupButton Home",
 	"meta.cutscene.title": "Cutscene",
-	"meta.cutscene.skip": "Hold {key} to skip",
 	"meta.rewards.title": "@GameUI_MetaRewardsPopup_Header Rewards",
 	"meta.rewards.count": "rewards: {count}",
 	"meta.rewards.upgrades": "@GameUI_GameResult_UnlocksDesc New Citadel Upgrades",

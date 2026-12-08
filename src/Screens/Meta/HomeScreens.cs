@@ -48,9 +48,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 	/// <summary>
 	/// The film at the end of a won Queen's Hand trial, a scene of its own. It plays by itself for
-	/// about half a minute; the game skips it when its Cancel key (Escape unless the player changed
-	/// it) is held for two seconds, and listens to the key itself. The screen says so when it
-	/// opens, and again on a tap of Escape.
+	/// about half a minute, and there is nothing to press.
 	/// </summary>
 	public sealed class IronmanCutsceneScreen: ViewScreen<IronmanEndCutsceneController> {
 		public override int Layer => Layers.Base;
@@ -62,10 +60,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 		protected override bool IsShown(IronmanEndCutsceneController view) => view.gameObject.activeInHierarchy && !view.isFinished;
 		protected override string Title(IronmanEndCutsceneController view) => Loc.T("meta.cutscene.title");
-		protected override void Close(IronmanEndCutsceneController view) => Tts.Speak(Skip(), interrupt: true);
-		protected override void Build(GraphBuilder b, IronmanEndCutsceneController view) => b.Line("cutscene:skip", Skip);
-
-		private static string Skip()
-			=> Loc.T("meta.cutscene.skip", new { key = Eremite.MB.InputService.GetBindingsName(Eremite.MB.InputConfig.Cancel) });
+		protected override void Close(IronmanEndCutsceneController view) { }
+		protected override void Build(GraphBuilder b, IronmanEndCutsceneController view) { }
 	}
 }
