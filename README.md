@@ -348,8 +348,7 @@ The world map is made of hexes. The arrow keys do not move on it.
 - R: Citadel resources.
 - L: your level.
 - Shift+E: the cycle's summary, where you can end the cycle.
-- Shift+T: the tutorials.
-- Shift+C: the Smoldering City.
+- F1: the tutorials.
 
 Hold Alt with T, S, R or L to hear the same inside a menu.
 

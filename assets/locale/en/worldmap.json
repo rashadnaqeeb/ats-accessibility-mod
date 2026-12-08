@@ -13,7 +13,6 @@
 	"worldmap.bind.readout.level": "Current level",
 	"worldmap.bind.readout.levelAnywhere": "Current level from any world map menu",
 	"worldmap.bind.cycle.end": "Open cycle summary",
-	"worldmap.bind.citadel.open": "Open the Smoldering City",
 	"worldmap.bind.tutorials.open": "Tutorials list",
 
 	"worldmap.waiting.name": "Waiting",
