@@ -12,7 +12,7 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The trader's window. With a trader in the village it is one list: who it is and when it
-	/// leaves; Sell, Buy and Perks, each opening a list of its own (<see cref="TradeGoodsScreen"/>,
+	/// leaves; Buy, Sell and Perks, each opening a list of its own (<see cref="TradeGoodsScreen"/>,
 	/// <see cref="TradePerksScreen"/>), with what is on offer from that side; how the deal stands,
 	/// Trade, the assault button and moving the building.
 	///
@@ -56,8 +56,8 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Text(panel.dialogueText);
 			if (GraphBuilderControls.Shown(panel.timeLeftText))
 				b.Line("economy:trader:leaves", () => Loc.T("economy.trader.leaves", new { time = panel.timeLeftText.text }));
-			Offers(b, panel, panel.villagePanel, "economy.trade.sell", () => new TradeGoodsScreen(panel, selling: true));
 			Offers(b, panel, panel.traderPanel, "economy.trade.buy", () => new TradeGoodsScreen(panel, selling: false));
+			Offers(b, panel, panel.villagePanel, "economy.trade.sell", () => new TradeGoodsScreen(panel, selling: true));
 			if (panel.traderPanel.effectsSlots.Exists(GraphBuilderControls.Shown))
 				b.AddItem(ControlId.Structural("economy:trade:perks"),
 					GraphNodes.Button(() => Loc.T("economy.trader.perks"), () => ScreenManager.Current?.PushChild(new TradePerksScreen(panel))));

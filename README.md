@@ -298,9 +298,9 @@ At the cornerstone limit, the game asks which one to give up: mark it with Enter
 
 ### Trader
 
-One list: the trader, then Sell, Buy and Perks, how the deal stands, and Trade. Enter on Sell, Buy or Perks opens that part, and Escape goes back.
+One list: the trader, then Buy, Sell and Perks, how the deal stands, and Trade. Enter on Buy, Sell or Perks opens that part, and Escape goes back.
 
-In Sell and Buy, each good is the amount on offer out of all there is:
+In Buy and Sell, each good is the amount on offer out of all there is:
 
 - Left and Right: change it by one. Ctrl steps by five, Shift by ten.
 - Enter: type an amount. More than there is means all of it.
