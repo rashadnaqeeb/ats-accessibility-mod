@@ -18,12 +18,14 @@ namespace ATSAccessibility.Screens.Settlement {
 		protected override string ArrivalName => Loc.T("map.settlement.name");
 
 		// The town's name. A daily or training expedition has none: the game makes one up for its
-		// history when the game is over.
+		// history when the game is over. The tutorials' towns have only a label, "Tutorial I Town".
 		public override string ScreenName {
 			get {
 				if (!SettlementMap.Loaded || GameMB.ConditionsService.IsNotRegularGame()) return base.ScreenName;
-				var town = GameMB.StateService.Conditions.worldMapField;
-				string name = MB.WorldStateService.Fields.ContainsKey(town) ? MB.WorldStateService.GetDisplayNameFor(town) : null;
+				var place = GameMB.StateService.Conditions.worldMapField;
+				if (!MB.WorldStateService.Fields.TryGetValue(place, out var town)
+					|| (town.hasStaticName && town.name != null && town.name.StartsWith("Tutorial_"))) return base.ScreenName;
+				string name = MB.WorldStateService.GetDisplayNameFor(place);
 				return UI.Tooltips.GameData.IsMissing(name) ? base.ScreenName : name;
 			}
 		}
