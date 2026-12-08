@@ -55,9 +55,10 @@ namespace ATSAccessibility.Map.Scanner {
 		public string FormatName(ScanEntry entry) => NameOf((Villager)entry.Data);
 
 		// The villager's own details, not those of the tile it happens to stand on.
-		public bool OpenDetails(ScanEntry entry) {
+		public bool Details(ScanEntry entry, bool quick) {
 			var villager = (Villager)entry.Data;
 			if (!Present(villager) || !UI.Tooltips.Details.Knows(villager)) return false;
+			if (quick) return UI.Tooltips.Details.SayQuick(villager);
 			UI.Tooltips.Details.Open(villager);
 			return true;
 		}

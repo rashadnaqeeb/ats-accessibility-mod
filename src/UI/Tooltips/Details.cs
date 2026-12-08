@@ -98,6 +98,24 @@ namespace ATSAccessibility.UI.Tooltips {
 			host.PushChild(new DetailsScreen(source, doc));
 		}
 
+		/// <summary>Speak a thing's quick info at once (<see cref="DetailsRenderer.Quick"/>), with no page
+		/// to open. False when there is nothing to say.</summary>
+		public static bool SayQuick(object thing) {
+			var renderer = Present(thing) ? DetailsRenderers.For(thing) : null;
+			if (renderer == null) return false;
+			bool failed = false;
+			var doc = DetailsLines.Run(written => renderer.Quick(thing, written), ref failed);
+			var text = new System.Text.StringBuilder();
+			foreach (var line in doc.Lines) {
+				if (text.Length > 0) text.Append(".!?:,\u3002".IndexOf(text[text.Length - 1]) >= 0 ? " " : ", ");
+				text.Append(line.Spoken);
+				if (line.Heading) text.Append(':');
+			}
+			if (text.Length == 0) return false;
+			Tts.Speak(text.ToString(), interrupt: true);
+			return true;
+		}
+
 		/// <summary>Whether a thing has details.</summary>
 		public static bool Knows(object thing) => DetailsRenderers.For(thing) != null;
 

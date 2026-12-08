@@ -19,6 +19,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return villager.externalName.IsNone() ? villager.state.name : villager.externalName;
 		}
 
+		public override void Quick(object thing, DetailsDoc doc) {
+			var villager = (Villager)thing;
+			if (!GameData.InSettlement || villager.state == null || villager.raceModel == null) return;
+			if (villager.professionModel != null) doc.Line(villager.professionModel.displayName.Text);
+			Task(villager, doc);
+			Resolve(villager, doc);
+			Needs(villager, doc);
+		}
+
 		protected override void Render(Villager villager, DetailsDoc doc) {
 			if (!GameData.InSettlement || villager.state == null || villager.raceModel == null) return;
 			var state = villager.state;

@@ -74,6 +74,11 @@ namespace ATSAccessibility.Map {
 
 		/// <summary>I on a hex: the details of the game's field object, read by its renderer
 		/// (src/UI/Tooltips), which follows the game's own hex tooltip.</summary>
+		public static void SayInfo(HexInfo hex) {
+			if (hex != null && !UI.Tooltips.Details.SayQuick(hex.Field)) Tts.Speak(Loc.T("common.nav.no_details"), interrupt: true);
+		}
+
+		/// <summary>Shift+I on a hex: its details page.</summary>
 		public static void OpenDetails(HexInfo hex) {
 			if (hex != null) UI.Tooltips.Details.Open(hex.Field);
 		}
@@ -93,6 +98,7 @@ namespace ATSAccessibility.Map {
 			public const string Coordinates = "worldmap.cursor.coordinates";
 			public const string ToggleCoordinates = "worldmap.cursor.toggleCoordinates";
 			public const string Details = "worldmap.hex.details";
+			public const string Info = "worldmap.hex.info";
 			public const string Activate = "worldmap.hex.activate";
 		}
 
@@ -115,7 +121,8 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Coordinates, "map.bind.hex.coordinates", Cursor.AnnouncePosition).AddBinding(Key.K);
 			Keys.Register(Actions.ToggleCoordinates, "map.bind.hex.toggleCoordinates", MapSettings.ToggleCoordinates).AddBinding(Key.K, alt: true);
 			// F1 stays free here: on the world map it is the tutorials list.
-			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I);
+			Keys.Register(Actions.Details, "map.bind.hex.details", () => OpenDetails(Cursor.Hex)).AddBinding(Key.I, shift: true);
+			Keys.Register(Actions.Info, "map.bind.hex.info", () => SayInfo(Cursor.Hex)).AddBinding(Key.I);
 			Keys.Register(Actions.Activate, "map.bind.hex.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
 		}

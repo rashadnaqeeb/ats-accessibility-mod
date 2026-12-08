@@ -23,6 +23,10 @@ namespace ATSAccessibility.UI.Tooltips {
 
 		/// <summary>The lines after the title.</summary>
 		public abstract void Render(object thing, DetailsDoc doc);
+
+		/// <summary>What the map's quick info key says of the thing, all of it at once and without
+		/// the name: what changes first, what it is for last. The whole page, unless a renderer picks.</summary>
+		public virtual void Quick(object thing, DetailsDoc doc) => Render(thing, doc);
 	}
 
 	/// <summary>Typed base: a renderer for every thing of type <typeparamref name="T"/>.</summary>

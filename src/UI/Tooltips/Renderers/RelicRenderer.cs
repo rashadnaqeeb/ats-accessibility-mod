@@ -181,15 +181,28 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	public sealed class RelicRenderer: DetailsRenderer<Relic> {
 		protected override string Name(Relic relic) => relic.model != null ? relic.model.displayName.Text : null;
 
-		protected override void Render(Relic relic, DetailsDoc doc) {
+		protected override void Render(Relic relic, DetailsDoc doc) => Write(relic, doc, quick: false);
+
+		// Where the event stands and what it threatens. The decisions are for the page and the panel.
+		public override void Quick(object thing, DetailsDoc doc) {
+			var relic = (Relic)thing;
+			if (!GameData.InSettlement) {
+				Render(relic, doc);
+				return;
+			}
+			Write(relic, doc, quick: true);
+			if (relic.model != null) doc.EndSection().Text(relic.model.Description);
+		}
+
+		private static void Write(Relic relic, DetailsDoc doc, bool quick) {
 			var model = relic.model;
 			var state = relic.state;
 			if (model == null || state == null) return;
-			RelicText.Identity(model, doc);
+			if (!quick) RelicText.Identity(model, doc);
 			if (!GameData.InSettlement) return;
 
 			var difficulty = relic.Difficulty ?? RelicText.DifficultyFor(model, GameMB.BiomeService.DifficultyIndex);
-			RelicText.DifficultyLine(model, difficulty, doc);
+			if (!quick) RelicText.DifficultyLine(model, difficulty, doc);
 			var decisions = difficulty?.decisions;
 			bool hasDecisions = decisions != null && decisions.Length > 0;
 			bool started = state.investigationStarted;
@@ -201,7 +214,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			else doc.Line(Loc.T("tooltips.relic.not_started"));
 			if (model.workplaces != null && model.workplaces.Length > 0)
 				doc.Line(Loc.T("tooltips.relic.workers", new { count = relic.CountWorkers(), total = model.workplaces.Length }));
-			BuildingRenderer.Specializations(model, relic, doc);
+			if (!quick) BuildingRenderer.Specializations(model, relic, doc);
 
 			int rewardSets = !model.hasDynamicRewards && state.rewardsSets != null ? state.rewardsSets.Length : 0;
 			int count = Mathf.Max(hasDecisions ? decisions.Length : 0, rewardSets);
@@ -227,6 +240,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				Threats(relic, doc);
 				Blast.Write(relic, doc);
 			}
+			if (quick) return;
 
 			int chosen = relic.GetSafeDecisionIndex();
 			for (int i = 0; i < count; i++) {

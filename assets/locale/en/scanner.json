@@ -55,6 +55,7 @@
 	"scanner.bind.distance": "Scanner: distance and direction to entry",
 	"scanner.bind.return": "Scanner: return cursor to where it was before the jump",
 	"scanner.bind.search": "Scanner: search by name",
+	"scanner.bind.info": "Scanner: quick info on entry",
 	"scanner.bind.details": "Scanner: details of entry",
 
 	"scanner.settlement.buildings": "@GameUI_WikiPopup_Buildings Buildings",

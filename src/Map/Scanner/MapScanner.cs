@@ -50,7 +50,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		/// <summary>Open the details of the place an entry is at: the same details the map's own
 		/// details key gives there.</summary>
-		protected abstract void OpenPlaceDetails(ScanPos position);
+		protected abstract void PlaceDetails(ScanPos position, bool quick);
 
 		/// <summary>The beep's scale on this map: steps to the side for full pan, steps up per semitone.</summary>
 		protected abstract void BeepScale(out double panSteps, out double stepsPerSemitone);
@@ -163,7 +163,7 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		/// <summary>Details of the entry the scanner is on, without moving the cursor.</summary>
-		private void Details() {
+		private void Details(bool quick) {
 			if (!Loaded) return;
 			var entry = Nav.CurrentEntry;
 			if (entry == null) {
@@ -177,8 +177,8 @@ namespace ATSAccessibility.Map.Scanner {
 					return;
 				}
 				// A backend whose things are not what stands on a tile gives its own details.
-				if (entry.Backend is IScanDetails own && own.OpenDetails(entry)) return;
-				OpenPlaceDetails(entry.Position);
+				if (entry.Backend is IScanDetails own && own.Details(entry, quick)) return;
+				PlaceDetails(entry.Position, quick);
 			} catch (Exception e) {
 				Main.Log?.Error("[scanner] " + Id + " details: " + e);
 			}
@@ -211,15 +211,17 @@ namespace ATSAccessibility.Map.Scanner {
 			Bind("distance", "scanner.bind.distance", () => Run(n => n.DistanceFromCursor())).AddBinding(Key.End);
 			Bind("return", "scanner.bind.return", () => Run(n => n.ReturnToPreJump())).AddBinding(Key.Backspace);
 			Bind("search", "scanner.bind.search", Search).AddBinding(Key.F, ctrl: true);
-			Bind("details", "scanner.bind.details", Details).AddBinding(Key.I, alt: true);
+			Bind("info", "scanner.bind.info", () => Details(quick: true)).AddBinding(Key.I, alt: true);
+			Bind("details", "scanner.bind.details", () => Details(quick: false)).AddBinding(Key.I, shift: true, alt: true);
 		}
 	}
 
 	/// <summary>A backend whose things have details of their own (a villager, not the tile it
 	/// stands on).</summary>
 	public interface IScanDetails {
-		/// <summary>Open the entry's details. False to fall back to the details of its place.</summary>
-		bool OpenDetails(ScanEntry entry);
+		/// <summary>Speak the entry's quick info, or open its details. False to fall back to those of
+		/// its place.</summary>
+		bool Details(ScanEntry entry, bool quick);
 	}
 
 	/// <summary>The two scanners.</summary>

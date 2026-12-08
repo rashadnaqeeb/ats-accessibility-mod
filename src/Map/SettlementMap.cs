@@ -89,7 +89,12 @@ namespace ATSAccessibility.Map {
 		public static object DetailsThing(TileInfo tile)
 			=> tile == null ? null : tile.Hidden ? tile.HiddenGlade : (object)tile.Object ?? tile.Field;
 
-		/// <summary>I or F1 on a tile: speak a one-line detail, or open the details reader over the map.</summary>
+		/// <summary>I on a tile: how what stands there is doing, spoken at once.</summary>
+		public static void SayInfo(TileInfo tile) {
+			if (tile != null && !UI.Tooltips.Details.SayQuick(DetailsThing(tile))) Speak(Loc.T("maptools.range.nothing"));
+		}
+
+		/// <summary>Shift+I or F1 on a tile: speak a one-line detail, or open the details reader over the map.</summary>
 		public static void OpenDetails(TileInfo tile) {
 			if (tile != null) UI.Tooltips.Details.Open(DetailsThing(tile));
 		}
@@ -128,6 +133,7 @@ namespace ATSAccessibility.Map {
 			public const string ToggleCoordinates = "settlement.cursor.toggleCoordinates";
 			public const string Home = "settlement.cursor.home";
 			public const string Details = "settlement.tile.details";
+			public const string Info = "settlement.tile.info";
 			public const string Activate = "settlement.tile.activate";
 			public const string Pause = "settlement.time.pause";
 			public const string Speed1 = "settlement.time.speed1";
@@ -156,7 +162,8 @@ namespace ATSAccessibility.Map {
 			Keys.Register(Actions.Home, "map.bind.cursor.home", Cursor.GoHome).AddBinding(Key.H, alt: true);
 
 			Keys.Register(Actions.Details, "map.bind.tile.details", () => OpenDetails(Cursor.Tile))
-				.AddBinding(Key.I).AddBinding(Key.F1);
+				.AddBinding(Key.I, shift: true).AddBinding(Key.F1);
+			Keys.Register(Actions.Info, "map.bind.tile.info", () => SayInfo(Cursor.Tile)).AddBinding(Key.I);
 			Keys.Register(Actions.Activate, "map.bind.tile.activate", Activate)
 				.AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
 

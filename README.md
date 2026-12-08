@@ -94,7 +94,8 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 
 - Arrows: move the cursor one tile.
 - Ctrl+arrows: skip to the next different tile, and say how many tiles that was.
-- I or F1: details of what is on the tile.
+- I: quick info on what is on the tile, such as construction progress, workers, or the charges left in a resource.
+- Shift+I or F1: its full details.
 - Enter: open what is on the tile. On a tree, start marking trees.
 - K: your coordinates. The Ancient Hearth is 0, 0.
 - Alt+K: read coordinates with every tile, or stop.
@@ -226,7 +227,7 @@ The scanner finds things on the settlement map and on the world map. Things are 
 - Home: move the cursor there.
 - Backspace: put the cursor back where it was. This also works after a bookmark or an event jump.
 - End: distance and direction.
-- Alt+I: details, without moving.
+- Alt+I: quick info, without moving. Alt+Shift+I: full details.
 - Ctrl+F: search by name. Type, then press Enter. The results are a category of their own until you change category.
 
 "3e, 5n" means 3 tiles east and 5 north. A setting gives the words in full.
@@ -332,7 +333,7 @@ The world map is made of hexes. The arrow keys do not move on it.
 - Z, X and C: south-west, south, south-east.
 - Numpad 7, 8, 9, 1, 2 and 3: the same directions. Numpad 5 reads the hex you are on.
 - Enter: choose the hex, to embark or to open what is there. If you cannot settle there, the mod says why.
-- I: details of the hex.
+- I: read what the hex offers. Shift+I: the same as a page of details.
 - H: whether you can embark here, and the way to your last town.
 - K: the way to the Smoldering City, or your coordinates if you have them read.
 - Alt+K: read coordinates with every hex, or stop.

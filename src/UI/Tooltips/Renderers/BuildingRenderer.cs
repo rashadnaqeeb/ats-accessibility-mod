@@ -31,6 +31,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return model != null ? model.displayName.Text : null;
 		}
 
+		public override void Quick(object thing, DetailsDoc doc) {
+			if (thing is Building building && GameData.InSettlement) QuickBuilding.Write(building, doc);
+			else Render(thing, doc);
+		}
+
 		public override void Render(object thing, DetailsDoc doc) {
 			var model = Model(thing, out Building building);
 			if (model == null) return;
@@ -96,7 +101,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		// What the building panel shows of a construction site: progress and the goods delivered.
-		private static void Construction(Building building, DetailsDoc doc) {
+		internal static void Construction(Building building, DetailsDoc doc) {
 			var state = building.BuildingState;
 			int percent = Mathf.Clamp(Mathf.FloorToInt(state.buildingProgress * 100f), 0, 100);
 			doc.Line(Loc.T("tooltips.building.under_construction", new { progress = MB.TextsService.GetPercentage(percent) }));
@@ -110,7 +115,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// What a sighted player sees on the map of a building that has no text for it: the way a
 		// guidepost points, the crop on a field. And the ore a mine stands on with the charges it
 		// can reach, which its panel shows recipe by recipe.
-		private static void Standing(Building building, DetailsDoc doc) {
+		internal static void Standing(Building building, DetailsDoc doc) {
 			switch (building) {
 				case Decoration post when post.view is SealGuidepostView view && GameMB.GameSealService.IsSealedBiome():
 					// As the view turns the post, clockwise from north.

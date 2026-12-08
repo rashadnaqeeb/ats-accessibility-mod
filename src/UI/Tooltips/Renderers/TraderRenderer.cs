@@ -64,6 +64,12 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			WriteAssault(model, doc);
 		}
 
+		/// <summary>Who the trader is, and when they come or leave.</summary>
+		internal static void Quick(TraderVisitState visit, DetailsDoc doc) {
+			doc.Line(Details.NameOf(visit));
+			WriteTimes(visit, Arrived(visit), doc);
+		}
+
 		// Whether the game still holds the visit: it drops one when the trader leaves.
 		private static bool IsCurrent(TraderVisitState visit) =>
 			visit.isExtra

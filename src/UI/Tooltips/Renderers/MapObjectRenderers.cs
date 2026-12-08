@@ -23,12 +23,20 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return model != null ? model.displayName.Text : null;
 		}
 
-		public override void Render(object thing, DetailsDoc doc) {
+		public override void Render(object thing, DetailsDoc doc) => Write(thing, doc, quick: false);
+
+		public override void Quick(object thing, DetailsDoc doc) {
+			Write(thing, doc, quick: true);
+			var model = Model(thing);
+			if (model != null) doc.Text(model.description.Text);
+		}
+
+		private static void Write(object thing, DetailsDoc doc, bool quick) {
 			var model = Model(thing);
 			if (model == null) return;
 			var live = thing as NaturalResource;
 			MapObjectText.Charges(doc, live != null && live.State != null ? live.State.chargesLeft : model.charges, model.charges);
-			doc.Text(model.description.Text);
+			if (!quick) doc.Text(model.description.Text);
 			MapObjectText.Produces(doc, model.production);
 			MapObjectText.Extras(doc, model.extraProduction);
 			if (GameData.InSettlement && model.refGood != null
@@ -60,7 +68,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return model != null ? model.displayName.Text : null;
 		}
 
-		public override void Render(object thing, DetailsDoc doc) {
+		public override void Render(object thing, DetailsDoc doc) => Write(thing, doc, quick: false);
+
+		public override void Quick(object thing, DetailsDoc doc) {
+			Write(thing, doc, quick: true);
+			var model = Model(thing);
+			if (model != null) doc.Text(model.Description);
+		}
+
+		private static void Write(object thing, DetailsDoc doc, bool quick) {
 			var model = Model(thing);
 			if (model == null) return;
 
@@ -79,7 +95,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				MapObjectText.Priority(doc, lake.State.prio);
 				Net(doc, lake.State.goods);
 			}
-			doc.Text(model.Description);
+			if (!quick) doc.Text(model.Description);
 			MapObjectText.Produces(doc, model.production);
 			MapObjectText.Extras(doc, model.extraProduction);
 
@@ -119,11 +135,19 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return model != null ? model.displayName.Text : null;
 		}
 
-		public override void Render(object thing, DetailsDoc doc) {
+		public override void Render(object thing, DetailsDoc doc) => Write(thing, doc, quick: false);
+
+		public override void Quick(object thing, DetailsDoc doc) {
+			Write(thing, doc, quick: true);
+			var model = Model(thing);
+			if (model != null) doc.Text(model.description.Text);
+		}
+
+		private static void Write(object thing, DetailsDoc doc, bool quick) {
 			var model = Model(thing);
 			if (model == null) return;
 			Charges(doc, thing as Ore, model);
-			doc.Text(model.description.Text);
+			if (!quick) doc.Text(model.description.Text);
 			MapObjectText.Produces(doc, model.displayProduct);
 			MapObjectText.Extras(doc, model.displayExtraProducts);
 			if (GameData.InSettlement && model.refGood != null && model.refGood.good != null
@@ -165,11 +189,19 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return model != null ? model.displayName.Text : null;
 		}
 
-		public override void Render(object thing, DetailsDoc doc) {
+		public override void Render(object thing, DetailsDoc doc) => Write(thing, doc, quick: false);
+
+		public override void Quick(object thing, DetailsDoc doc) {
+			Write(thing, doc, quick: true);
+			var model = Model(thing);
+			if (model != null) doc.Text(model.description.Text);
+		}
+
+		private static void Write(object thing, DetailsDoc doc, bool quick) {
 			var model = Model(thing);
 			if (model == null) return;
 			doc.Line(GameData.Text("GameUI_ResourceTooltip_Charges_Unlimited"));
-			doc.Text(model.description.Text);
+			if (!quick) doc.Text(model.description.Text);
 			if (model.water != null)
 				doc.Line(Loc.T("tooltips.mapobject.produces", new { good = model.water.displayName.Text }), model.water.good);
 		}

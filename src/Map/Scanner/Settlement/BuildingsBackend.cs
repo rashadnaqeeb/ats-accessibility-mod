@@ -138,6 +138,13 @@ namespace ATSAccessibility.Map.Scanner {
 			NotStarted, Unhappy, Full,
 		};
 
+		/// <summary>The problems the game shows over a building now, in words. Not the cysts, which the
+		/// tile readout counts.</summary>
+		public static IEnumerable<string> ProblemsOf(Building building) {
+			foreach (string problem in Problems)
+				if (problem != Blight && Has(building, problem)) yield return ProblemText(building, problem);
+		}
+
 		public IEnumerable<ScanEntry> Scan() {
 			foreach (var building in GameMB.BuildingsService.Buildings.Values) {
 				if (!BuildingsBackend.Present(building)) continue;
