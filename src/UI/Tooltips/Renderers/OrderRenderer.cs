@@ -285,7 +285,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			string value = state != null ? Progress(logic, state)
 				// Nothing started yet: the number, where the sentence does not have it.
 				: amount == "1" || Says(text, amount) ? null : amount;
-			return string.IsNullOrEmpty(value) || string.IsNullOrEmpty(text) ? text : Loc.T("tooltips.fact", new { label = text, value });
+			if (string.IsNullOrEmpty(value) || string.IsNullOrEmpty(text)) return text;
+			// "Have at least 1 Hearth upgraded to level: Encampment" has its colon already.
+			return text.IndexOfAny(new[] { ':', '\uFF1A' }) >= 0 ? Spoken.Join(text, value) : Loc.T("tooltips.fact", new { label = text, value });
 		}
 
 		private static bool Says(string text, string number) =>

@@ -131,7 +131,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				if (model == null || model.isPositive != perksPositive.Value || model is VillagerResolveEffectPerkModel) continue;
 				Head(doc, header, ref headed);
 				string perkName = model.displayName.Text;
-				doc.Line(Spoken.Join(perk.Value > 1 ? GameData.Amount(perk.Value, perkName) : perkName, EffectFacts.OneLine(EffectFacts.Try(() => model.Description))), model);
+				doc.Line(Spoken.Join(perk.Value > 1 ? Localization.Plurals.Text("settlement.status.stacks", perk.Value, new { name = perkName, count = perk.Value }) : perkName, EffectFacts.OneLine(EffectFacts.Try(() => model.Description))), model);
 			}
 		}
 

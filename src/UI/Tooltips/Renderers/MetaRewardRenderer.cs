@@ -37,7 +37,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				case CurrencyMetaRewardModel paid when paid.currency != null:
 					return GameData.Amount(paid.currency.amount, name);
 				case ExpMetaRewardModel exp:
-					return GameData.Amount(exp.amount, name);
+					return Loc.T("tooltips.fact", new { label = name, value = exp.amount });
 				default:
 					return name;
 			}

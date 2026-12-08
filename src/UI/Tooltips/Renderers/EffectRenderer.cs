@@ -152,14 +152,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		public static string OneLine(string raw) => TextUtil.StripRichText(string.Join(" ", TextUtil.Paragraphs(raw)));
 
 		/// <summary>A text's first sentence, without its full stop.</summary>
-		public static string Sentence(string raw) {
-			string text = OneLine(raw);
-			if (string.IsNullOrEmpty(text)) return null;
-			int end = text.IndexOf(". ", StringComparison.Ordinal);
-			int wide = text.IndexOf('\u3002');
-			if (wide >= 0 && (end < 0 || wide < end)) end = wide;
-			return (end < 0 ? text : text.Substring(0, end)).TrimEnd('.', '\u3002', ' ');
-		}
+		public static string Sentence(string raw) => TextUtil.FirstSentence(OneLine(raw));
 
 		/// <summary>Reads a text of the game's that may fail. Some effects ask the settlement's
 		/// services for the numbers in their texts and throw outside one: that line is then left

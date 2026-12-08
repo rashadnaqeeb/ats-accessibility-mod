@@ -18,9 +18,15 @@ namespace ATSAccessibility.Localization {
 
 		public static string Rewrite(string text) {
 			if (string.IsNullOrEmpty(text) || !text.Any(char.IsDigit) || !Ready()) return text;
-			return _pairs.Replace(text, m => int.TryParse(m.Groups["n"].Value, out int count)
-				? Plurals.Counted("good", _models[m.Groups["name"].Value], m.Groups["name"].Value, count, m.Groups["n"].Value)
-				: m.Value);
+			return _pairs.Replace(text, m => {
+				string number = m.Groups["n"].Value, name = m.Groups["name"].Value;
+				if (!int.TryParse(number, out int count)) return m.Value;
+				string counted = Plurals.Counted("good", _models[name], name, count, number);
+				// "3/10 Amber" and "+10 Amber": the number cannot leave its place, as it does in
+				// the languages that put it after the name.
+				bool bound = m.Index > 0 && "/+-".IndexOf(text[m.Index - 1]) >= 0;
+				return bound && !counted.StartsWith(number, StringComparison.Ordinal) ? m.Value : counted;
+			});
 		}
 
 		private static bool Ready() {
@@ -36,7 +42,7 @@ namespace ATSAccessibility.Localization {
 			_models = models;
 			// The longest first, so that a name is not taken for a shorter one it starts with.
 			_pairs = models.Count == 0 ? null : new Regex(@"(?<![\d.,])(?<n>\d+) (?<name>"
-				+ string.Join("|", models.Keys.OrderByDescending(name => name.Length).Select(Regex.Escape)) + @")(?!\w)");
+				+ string.Join("|", models.Keys.OrderByDescending(name => name.Length).Select(Regex.Escape)) + @")(?![\w-])");
 			return _pairs != null;
 		}
 	}

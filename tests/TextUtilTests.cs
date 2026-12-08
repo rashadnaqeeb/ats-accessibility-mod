@@ -151,6 +151,13 @@ namespace ATSAccessibility.Tests {
 		}
 
         [Theory]
+        [InlineData("Sell 5 goods. Any trader will do.", "Sell 5 goods")]
+        [InlineData("Заработать 5 оч. репутации. Любым путём.", "Заработать 5 оч. репутации")]
+        [InlineData("Dosáhni 2. úrovně ohniště.", "Dosáhni 2. úrovně ohniště")]
+        [InlineData("木材を5個売る。どの商人でもよい。", "木材を5個売る")]
+        public void AShortFormDoesNotEndTheFirstSentence(string text, string first) => Assert.Equal(first, TextUtil.FirstSentence(text));
+
+        [Theory]
         [InlineData("<u><b>Condition:</b></u>", true)]
         [InlineData("<b>HUD Shortcuts</b>:", true)]
         [InlineData("<b>Wood</b> is needed", false)]

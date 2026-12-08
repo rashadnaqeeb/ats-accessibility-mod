@@ -84,6 +84,15 @@ namespace ATSAccessibility
             return s.Trim();
         }
 
+        /// <summary>A cleaned text's first sentence, without its full stop. The stop of a short form
+        /// or an ordinal ("5 оч. репутации", "2. úroveň") does not end it.</summary>
+        public static string FirstSentence(string text)
+        {
+            if (string.IsNullOrEmpty(text)) return null;
+            var end = Regex.Match(text, @"\. (?![\p{Ll}\d])|\u3002");
+            return (end.Success ? text.Substring(0, end.Index) : text).TrimEnd('.', '\u3002', ' ');
+        }
+
         /// <summary>A multi-line game string as its paragraphs, markup intact, blank lines
         /// dropped. Each is cleaned when it is spoken.</summary>
         public static IEnumerable<string> Paragraphs(string s)
