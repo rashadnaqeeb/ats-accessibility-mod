@@ -17,10 +17,14 @@ using UnityEngine;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The recipes window: every good that can be made (or, searching by ingredient, every good
+	/// The recipes window: every good that can be made (or, listed by ingredient, every good
 	/// that is used), and which buildings do it. The stops: the game's row of windows, the goods
-	/// categories, the search (text, by product or by ingredient, Show All), the goods, the goods
+	/// categories, the filter (by product or by ingredient, Show All), the goods, the goods
 	/// related to the picked recipe, the window's buttons. Focus starts in the goods.
+	///
+	/// The game's search box is left out: typing finds a good. Where the game fills the box itself
+	/// (the window opened for one good, a related good pressed), the box is emptied again and focus
+	/// lands on that good, open, in the whole list (<see cref="Unfilter"/>).
 	///
 	/// A good is a tree group, and its expansion is the game's own: Right, Left or Enter press the
 	/// slot's expand button, and the group is open while the slot is. Expanding picks the first
@@ -38,13 +42,49 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public RecipesScreen() : base(titleKey: "economy.recipes.title", close: p => p.hideButton) { }
 
-		public override object InitialFocusStop => GoodsStop;
+		// The good the window was opened for: focus starts on it.
+		private string _opened;
+
+		public override object InitialFocusStop => _opened == null ? GoodsStop : null;
+
+		// What the game was asked to show and does not list, said after the window's name.
+		private string _missing;
+
+		public override void OnPush() {
+			_opened = _missing = null;
+			string asked = View.searchBar.inputField.text;
+			if (string.IsNullOrEmpty(View.searchBar.query)) return;
+			_opened = Unfilter(View);
+			if (_opened != null) return;
+			foreach (var good in MB.Settings.Goods)
+				if (good.displayName.Text == asked) _missing = Spoken.Join(asked, Loc.T("economy.recipes.none"));
+		}
+
+		public override void OnFocus() {
+			base.OnFocus();
+			if (_missing != null) Tts.Speak(_missing);
+			_missing = null;
+		}
+
+		// Empty the game's search box. The good it named is opened in the whole list, as the game
+		// opens a single result. Returns that good, or null when the game did not list it.
+		private static string Unfilter(RecipesPopup popup) {
+			var bar = popup.searchBar;
+			string asked = bar.inputField.text, found = null;
+			foreach (var slot in popup.globalSlots)
+				if (slot.gameObject.activeSelf && MB.Settings.GetGood(slot.good).displayName.Text == asked) found = slot.good;
+			bar.SearchGood("", bar.GetSearchType());
+			foreach (var slot in popup.globalSlots)
+				if (slot.gameObject.activeSelf && slot.good == found && !slot.isExpanded) slot.Expand();
+			return found;
+		}
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
 			b.Windows<RecipesPopupButton>(popup);
 			Categories(b, popup);
-			Search(b, popup);
+			Filter(b, popup);
 			Goods(b, popup);
+			if (_opened != null) b.SetStart(GoodId(_opened));
 			Related(b, popup);
 
 			b.BeginStop("buttons");
@@ -87,15 +127,12 @@ namespace ATSAccessibility.Screens.Economy {
 			b.PopContext();
 		}
 
-		private static void Search(GraphBuilder b, RecipesPopup popup) {
+		private static void Filter(GraphBuilder b, RecipesPopup popup) {
 			var bar = popup.searchBar;
-			b.BeginStop("search");
-			// The game searches when the edit ends; the count is live, so the result is then heard.
-			b.TextField(bar.inputField).WithValue(() => Found(popup));
-			b.Button(bar.clearButton, () => Loc.T("economy.search.clear")).WithResult(() => Found(popup));
+			b.BeginStop("filter");
 			Func<string> type = () => GameData.Text(bar.GetSearchType() == SearchType.Ingredient
 				? "GameUI_RecipesPopup_SearchType_Ingredient" : "GameUI_RecipesPopup_SearchType_Result");
-			b.Button(bar.typeToggle.button, () => Loc.T("economy.recipes.search_by")).WithValue(type, live: false)
+			b.Button(bar.typeToggle.button, () => Loc.T("economy.recipes.list_by")).WithValue(type, live: false)
 				.WithControlDetails(bar.GetSearchType() == SearchType.Ingredient ? bar.typeToggle.ingredientsIcon : bar.typeToggle.productsIcon)
 				.WithResult(() => Changed(popup, type()));
 			FiltersList(b.Toggle(bar.allToggle), popup);
@@ -106,7 +143,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static ControlId GoodId(string good) => ControlId.Structural("economy:recipes:good:" + good);
 
 		private static void Goods(GraphBuilder b, RecipesPopup popup) {
-			// The game's heading: the category and what is searched by, "All (Product)".
+			// The game's heading: the category and what is listed by, "All (Product)".
 			b.BeginStop(GoodsStop).PushContext(popup.currentCategoryText.text, Loc.T("common.role.list"));
 			bool any = false;
 			foreach (var slot in popup.globalSlots) {
@@ -248,7 +285,7 @@ namespace ATSAccessibility.Screens.Economy {
 			if (view.finalProductButton != null && Press.CanPress(view.finalProductButton)) {
 				string product = recipe.producedGood.Name;
 				var node = ControlNodes.Button(view.finalProductButton, () => Loc.T("economy.recipes.recipes_for", new { name = recipe.producedGood.DisplayName }));
-				Follow(node, popup, product);
+				Follow(node, popup, product, SearchType.Result);
 				b.AddItem(ControlId.Structural(key + ":product"), node.WithDetails(Details.Of(recipe.producedGood)));
 			}
 			ShowRelated(b, key, slot.button, slot.highlight);
@@ -282,7 +319,7 @@ namespace ATSAccessibility.Screens.Economy {
 			b.EndGroup();
 		}
 
-		// What a recipe's line says after the building: searching by ingredient, what it makes; its grade.
+		// What a recipe's line says after the building: listed by ingredient, what it makes; its grade.
 		// Its page is the recipe as that workshop runs it (its own time and yield) when the building
 		// stands, else the bare recipe.
 		private static void Describe(NodeVtable head, GlobalRecipeSlot owner, WorkshopRecipeModel recipe, Building building = null) {
@@ -360,30 +397,45 @@ namespace ATSAccessibility.Screens.Economy {
 			b.PopContext();
 		}
 
-		// Enter searches: an ingredient for what makes it, the product for what it is used in.
+		// Enter goes to an ingredient among the goods made, and to the product among the goods used.
 		private static void RelatedGood(GraphBuilder b, RecipesPopup popup, GoodSlotButton slot, string place) {
 			string good = slot.good.name;
 			var model = MB.Settings.GetGood(good);
 			var node = ControlNodes.Button(slot.button, () => model.displayName.Text)
 				.WithValue(() => Loc.T("economy.stored", new { amount = GameMB.StorageService.Main.GetAmount(good) }), live: false)
 				.WithDetails(Details.Of(model));
-			Follow(node, popup, good);
+			Follow(node, popup, good, ReferenceEquals(slot, popup.relatedProductSlot) ? SearchType.Ingredient : SearchType.Result);
 			b.AddItem(ControlId.Structural("economy:recipes:related:" + place + ":" + good), node);
 		}
 
-		// A press that searches for a good replaces the list, and what was focused with it: focus goes
-		// to that good in the new list, or to the list when the search did not find it.
-		private static void Follow(NodeVtable node, RecipesPopup popup, string good) {
+		// The game answers these presses by searching for the good: focus goes to it, in the whole
+		// list. A good the game would not list is said to be missing, and the list stays as it is.
+		private static void Follow(NodeVtable node, RecipesPopup popup, string good, SearchType type) {
 			var press = node.OnActivate;
 			node.OnActivate = () => {
+				if (!Lists(popup.searchBar, good, type)) {
+					Tts.Speak(Loc.T("economy.recipes.none"), interrupt: true);
+					return;
+				}
 				press();
-				foreach (var slot in popup.globalSlots)
-					if (GraphBuilderControls.Shown(slot) && slot.good == good) {
-						Navigation.FocusNode(GoodId(good));
-						return;
-					}
-				Navigation.FocusStop(GoodsStop);
+				// The game searches only the category on show. The first one is all goods.
+				popup.OnCategoryClicked(popup.categoriesSlots[0]);
+				if (Unfilter(popup) != null) Navigation.FocusNode(GoodId(good));
 			};
+		}
+
+		// Whether the game has a recipe to list for a good, in any category.
+		private static bool Lists(RecipesSearchBar bar, string good, SearchType type) {
+			string query = bar.query;
+			var category = bar.currentCategory;
+			bar.query = null;
+			bar.currentCategory = null;
+			try {
+				return (type == SearchType.Ingredient ? bar.GetIngredientsQuery() : bar.GetResultQuery()).ContainsKey(good);
+			} finally {
+				bar.query = query;
+				bar.currentCategory = category;
+			}
 		}
 	}
 }

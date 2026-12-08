@@ -62,7 +62,6 @@
   "economy.consumption.impact": "odhodlání {current}, maximum {max}",
   "economy.consumption.not_needed": "nepatří k potřebám",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "Hledat",
   "economy.trends.changes": "{good}, přírůstky a úbytky",
   "economy.trends.window.ten_seconds": "Posledních 10 sekund",
   "economy.trends.window.minute": "Poslední minuta",
@@ -90,7 +89,7 @@
   "economy.recipes.saved": "Limity uloženy",
   "economy.recipes.load": "Načíst limity",
   "economy.recipes.loaded": "Limity načteny",
-  "economy.recipes.search_by": "Hledat podle",
+  "economy.recipes.list_by": "Zobrazit podle",
   "economy.recipes.found": "nalezeno: {count}",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Nic se nenašlo",
@@ -118,7 +117,6 @@
   "economy.trade.taken_all": "{name}, vybráno vše, {amount}",
   "economy.trade.removed": "{name}, odebráno {amount}",
   "economy.stored": "na skladě {amount}",
-  "economy.search.clear": "Vymazat hledání",
   "economy.trends.period_count": "Počet změn: {count}",
   "economy.recipes.reserve_amount": "{name}, množství"
 }

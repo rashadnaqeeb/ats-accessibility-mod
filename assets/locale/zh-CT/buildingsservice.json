@@ -15,7 +15,6 @@
   "buildingsservice.goods.minimum_value": "儲備 {amount}",
   "buildingsservice.goods.keep": "啟用儲備",
   "buildingsservice.goods.tracked": "已追蹤",
-  "buildingsservice.view.clear": "清除搜尋",
   "buildingsservice.effect.inactive": "未生效",
   "buildingsservice.shrine.used": "總使用次數：{count}"
 }

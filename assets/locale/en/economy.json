@@ -80,7 +80,6 @@
 	"economy.consumption.not_needed": "not needed",
 	"economy.consumption.switched": "{state}, {impact}",
 	"economy.trends.title": "@GameUI_TrendsPopup_Header Trends",
-	"economy.trends.search": "Search",
 	"economy.trends.goods": "@GameUI_MainStoragePanel_Header_Good Goods",
 	"economy.trends.changes": "{good}, gains and losses",
 	"economy.trends.window.ten_seconds": "Last 10 seconds",
@@ -104,7 +103,7 @@
 	"economy.recipes.loaded": "Limits loaded",
 	"economy.recipes.reset": "@MenuUI_Options_Reset Reset",
 	"economy.recipes.categories": "@WorldUI_GoalsPopup_Categories Categories",
-	"economy.recipes.search_by": "Search by",
+	"economy.recipes.list_by": "List by",
 	"economy.recipes.found": "{count} found",
 	"economy.recipes.changed": "{state}, {found}",
 	"economy.recipes.none": "Nothing found",
@@ -140,7 +139,6 @@
 	"economy.trade.taken_all": "{name}, all {amount} selected",
 	"economy.trade.removed": "{name}, {amount} removed",
 	"economy.stored": "{amount} in storage",
-	"economy.search.clear": "Clear search",
 	"economy.trends.period_count": "Total: {count}",
 	"economy.recipes.reserve_amount": "{name} amount"
 }

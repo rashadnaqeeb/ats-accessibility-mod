@@ -202,7 +202,8 @@ Facts about the game's controls that decide what works:
 
 - `ButtonAdv` does not fire `Button.onClick` and ignores `interactable`: it asks its own `CanInteract`. A refusing one is still clicked, so its failed-click sound plays.
 - Some views lock a button by disabling the `Button` component, not `interactable`. `Press.CanPress` covers both.
-- A search box acts when its edit ends, not per letter. An amount field acts per letter.
+- The game's search boxes and their clear buttons are left out: typing finds things better. Where the game fills one itself (the recipes window opened for one good), empty it and land on the result in the whole list.
+- A name field acts when its edit ends, not per letter. An amount field acts per letter.
 - A dropdown may refuse a pick and put the old value back (a locked difficulty). The live value says what happened.
 
 ### Clicks with Shift or Ctrl

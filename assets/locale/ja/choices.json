@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "制限時間 {time}",
   "choices.wildcard.title": "ワイルドカードの設計図",
   "choices.wildcard.category": "カテゴリ",
-  "choices.wildcard.search": "検索",
-  "choices.wildcard.clear": "検索をクリア",
   "choices.wildcard.done": "設計図をアンロック",
   "choices.result.seal_fragments": "封印の欠片：{amount}"
 }

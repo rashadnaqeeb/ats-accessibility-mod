@@ -61,7 +61,6 @@
   "economy.consumption.impact": "résolution {current}, maximum {max}",
   "economy.consumption.not_needed": "pas un besoin",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "Recherche",
   "economy.trends.goods": "Marchandises",
   "economy.trends.changes": "{good}, gains et pertes",
   "economy.trends.window.ten_seconds": "10 dernières secondes",
@@ -88,7 +87,7 @@
   "economy.recipes.saved": "Limites enregistrées",
   "economy.recipes.load": "Charger les limites",
   "economy.recipes.loaded": "Limites chargées",
-  "economy.recipes.search_by": "Rechercher par",
+  "economy.recipes.list_by": "Lister par",
   "economy.recipes.found": "Résultats : {count}",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Aucun résultat",
@@ -116,7 +115,6 @@
   "economy.trade.taken_all": "{name}, tout sélectionné, {amount}",
   "economy.trade.removed": "{name}, {amount} retirés",
   "economy.stored": "{amount} en stock",
-  "economy.search.clear": "Effacer la recherche",
   "economy.trends.period_count": "Total : {count}",
   "economy.recipes.reserve_amount": "{name}, quantité"
 }

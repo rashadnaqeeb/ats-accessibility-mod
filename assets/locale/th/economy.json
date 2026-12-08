@@ -61,7 +61,6 @@
   "economy.consumption.impact": "กำลังใจ {current}, สูงสุด {max}",
   "economy.consumption.not_needed": "ไม่ต้องการ",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "ค้นหา",
   "economy.trends.changes": "{good}, รายรับรายจ่าย",
   "economy.trends.window.ten_seconds": "10 วินาทีล่าสุด",
   "economy.trends.window.minute": "1 นาทีล่าสุด",
@@ -85,7 +84,7 @@
   "economy.recipes.saved": "บันทึกขีดจำกัดแล้ว",
   "economy.recipes.load": "โหลดขีดจำกัด",
   "economy.recipes.loaded": "โหลดขีดจำกัดแล้ว",
-  "economy.recipes.search_by": "ค้นหาตาม",
+  "economy.recipes.list_by": "แสดงตาม",
   "economy.recipes.found": "พบ {count} รายการ",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "ไม่พบอะไร",
@@ -113,7 +112,6 @@
   "economy.trade.taken_all": "{name}, เลือกทั้งหมด {amount}",
   "economy.trade.removed": "{name}, นำออก {amount}",
   "economy.stored": "มีอยู่ {amount}",
-  "economy.search.clear": "ล้างการค้นหา",
   "economy.trends.period_count": "ทั้งหมด: {count}",
   "economy.recipes.reserve_amount": "จำนวน {name}"
 }

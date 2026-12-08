@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "제한 시간 {time}",
   "choices.wildcard.title": "와일드카드 설계도",
   "choices.wildcard.category": "범주",
-  "choices.wildcard.search": "검색",
-  "choices.wildcard.clear": "검색 지우기",
   "choices.wildcard.done": "설계도 해제됨",
   "choices.result.seal_fragments": "봉인 조각: {amount}"
 }

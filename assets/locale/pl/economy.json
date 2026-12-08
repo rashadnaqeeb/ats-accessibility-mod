@@ -62,7 +62,6 @@
   "economy.consumption.impact": "Determinacja {current}, maksimum {max}",
   "economy.consumption.not_needed": "brak takiej potrzeby",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "Szukaj",
   "economy.trends.goods": "Towary",
   "economy.trends.changes": "{good}, zyski i straty",
   "economy.trends.window.ten_seconds": "Ostatnie 10 sekund",
@@ -91,7 +90,7 @@
   "economy.recipes.saved": "Limity zapisane",
   "economy.recipes.load": "Wczytaj limity",
   "economy.recipes.loaded": "Limity wczytane",
-  "economy.recipes.search_by": "Szukaj według",
+  "economy.recipes.list_by": "Pokaż według",
   "economy.recipes.found": "znaleziono: {count}",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Nic nie znaleziono",
@@ -119,7 +118,6 @@
   "economy.trade.taken_all": "{name}, wybrano wszystko: {amount}",
   "economy.trade.removed": "{name}, usunięto {amount}",
   "economy.stored": "w magazynie {amount}",
-  "economy.search.clear": "Wyczyść wyszukiwanie",
   "economy.trends.period_count": "Razem: {count}",
   "economy.recipes.reserve_amount": "{name}, ilość"
 }

@@ -16,7 +16,6 @@
   "buildingsservice.goods.minimum_value": "asgari sınır {amount}",
   "buildingsservice.goods.keep": "Asgari sınırı kullan",
   "buildingsservice.goods.tracked": "takip ediliyor",
-  "buildingsservice.view.clear": "Aramayı temizle",
   "buildingsservice.effect.inactive": "etkin değil",
   "buildingsservice.shrine.used": "toplam kullanım: {count}"
 }

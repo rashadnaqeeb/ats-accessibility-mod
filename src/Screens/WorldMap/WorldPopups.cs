@@ -50,12 +50,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 			return model != null ? model.good : null;
 		}
 
-		/// <summary>The words a search field shows while empty ("Search..."): its name.</summary>
-		public static string Placeholder(TMP_InputField field) {
-			var text = field.placeholder as TMP_Text;
-			return text != null ? text.text : null;
-		}
-
 		/// <summary>A citadel resource slot as a line, with the good's details on Space.</summary>
 		public static NodeVtable Currency(this GraphBuilder b, MetaCurrencySlot slot)
 			=> b.Line(slot, () => Currency(slot.currency)).WithThing(() => CurrencyGood(slot.currency));
@@ -144,25 +138,24 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 	/// <summary>
 	/// Choosing the modifier a world event puts on a field (ModifierPickPopup). Three Tab stops:
-	/// the search (a name to type and a kind), the modifiers, then Confirm and Close. Enter on a
+	/// the kind of modifier to list, the modifiers (where focus starts), then Confirm and Close. Enter on a
 	/// modifier marks it, Enter again unmarks it; Confirm takes the marked one. A modifier the
 	/// field cannot have says the game's reason.
 	/// </summary>
 	public sealed class ModifierPickScreen: PopupScreen<ModifierPickPopup> {
 		public ModifierPickScreen() : base(close: p => p.hideButton) { }
 
+		public override object InitialFocusStop => "modifiers";
+
 		protected override void Build(GraphBuilder b, ModifierPickPopup popup) {
-			var search = popup.searchBar;
-			b.BeginStop("search");
-			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
-			b.Button(search.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("common.search.cleared"));
-			b.Dropdown(search.typeDropdown, () => Loc.T("worldmap.modifierpick.kind"));
+			b.BeginStop("filter");
+			b.Dropdown(popup.searchBar.typeDropdown, () => Loc.T("worldmap.modifierpick.kind"));
 
 			b.BeginStop("modifiers");
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.model == null) continue;
 				var model = slot.model;
-				// The game fills the same slots again after a search: focus follows the modifier.
+				// The game fills the same slots again for another kind: focus follows the modifier.
 				b.AddItem(ControlId.Referenced(model, "worldmap:modifier:" + model.Name),
 					ControlNodes.Choice(slot.button, () => popup.currentModel == model, () => slot.nameText.text)
 						.WithValue(() => MetaParts.Polarity(model.effect.IsPositive), live: false)
@@ -180,18 +173,13 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 	/// <summary>
 	/// Choosing a custom game's forest mysteries (SeasonalEffectsPickPopup, opened from the
-	/// training expedition's window). The search, then the mysteries as switches, then the pick
+	/// training expedition's window). The mysteries as switches, then the pick
 	/// button with the count, and Close, which keeps the mysteries as they were.
 	/// </summary>
 	public sealed class SeasonalEffectsPickScreen: PopupScreen<SeasonalEffectsPickPopup> {
 		public SeasonalEffectsPickScreen() : base(close: p => p.hideButton) { }
 
 		protected override void Build(GraphBuilder b, SeasonalEffectsPickPopup popup) {
-			var search = popup.searchBar;
-			b.BeginStop("search");
-			b.TextField(search.inputField, () => WorldParts.Placeholder(search.inputField));
-			b.Button(search.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("common.search.cleared"));
-
 			b.BeginStop("effects");
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.effect == null) continue;

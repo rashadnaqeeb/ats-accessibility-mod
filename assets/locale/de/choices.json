@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "Zeitlimit {time}",
   "choices.wildcard.title": "Wildcard-Entwürfe",
   "choices.wildcard.category": "Kategorie",
-  "choices.wildcard.search": "Suche",
-  "choices.wildcard.clear": "Suche leeren",
   "choices.wildcard.done": "Entwürfe freigeschaltet",
   "choices.result.seal_fragments": "Siegelfragmente: {amount}"
 }

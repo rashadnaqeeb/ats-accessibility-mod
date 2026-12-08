@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "süre sınırı {time}",
   "choices.wildcard.title": "Joker Kartı planları",
   "choices.wildcard.category": "Kategori",
-  "choices.wildcard.search": "Ara",
-  "choices.wildcard.clear": "Aramayı temizle",
   "choices.wildcard.done": "Planların kilidi açıldı",
   "choices.result.seal_fragments": "Mühür Parçaları: {amount}"
 }

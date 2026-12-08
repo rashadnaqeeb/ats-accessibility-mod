@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "時限 {time}",
   "choices.wildcard.title": "萬用卡藍圖",
   "choices.wildcard.category": "類別",
-  "choices.wildcard.search": "搜尋",
-  "choices.wildcard.clear": "清除搜尋",
   "choices.wildcard.done": "藍圖已解鎖",
   "choices.result.seal_fragments": "封印碎片：{amount}"
 }

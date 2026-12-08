@@ -61,7 +61,6 @@
   "economy.consumption.impact": "настрій {current}, максимум {max}",
   "economy.consumption.not_needed": "немає такої потреби",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "Пошук",
   "economy.trends.goods": "Товари",
   "economy.trends.changes": "{good}, надходження та витрати",
   "economy.trends.window.ten_seconds": "Останні 10 секунд",
@@ -90,7 +89,7 @@
   "economy.recipes.saved": "Обмеження збережено",
   "economy.recipes.load": "Завантажити обмеження",
   "economy.recipes.loaded": "Обмеження завантажено",
-  "economy.recipes.search_by": "Тип пошуку",
+  "economy.recipes.list_by": "Показувати за",
   "economy.recipes.found": "знайдено: {count}",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Нічого не знайдено",
@@ -119,7 +118,6 @@
   "economy.trade.taken_all": "{name}, вибрано все: {amount}",
   "economy.trade.removed": "{name}, прибрано {amount}",
   "economy.stored": "у сховищі {amount}",
-  "economy.search.clear": "Очистити пошук",
   "economy.trends.period_count": "Усього: {count}",
   "economy.recipes.reserve_amount": "{name}, кількість"
 }

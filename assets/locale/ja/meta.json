@@ -2,8 +2,6 @@
   "meta.owned": "所持",
   "meta.encyclopedia": "百科事典を開く",
   "meta.name": "名前",
-  "meta.search": "検索",
-  "meta.search.clear": "検索をクリア",
   "meta.sort": "並べ替え",
   "meta.biome_is": "バイオーム：{name}",
   "meta.positive": "有益",

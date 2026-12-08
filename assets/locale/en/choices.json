@@ -25,8 +25,6 @@
 	"choices.orderpick.title": "@GameUI_Orders_PickHeader Choose an order",
 	"choices.wildcard.title": "Wildcard blueprints",
 	"choices.wildcard.category": "Category",
-	"choices.wildcard.search": "Search",
-	"choices.wildcard.clear": "Clear search",
 	"choices.wildcard.done": "Blueprints unlocked",
 	"_choices.result.seal_fragments": "A reward line of the end of a settlement.",
 	"choices.result.seal_fragments": "Seal fragments: {amount}"

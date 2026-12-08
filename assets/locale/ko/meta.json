@@ -2,8 +2,6 @@
   "meta.owned": "보유 자원",
   "meta.encyclopedia": "백과사전 열기",
   "meta.name": "이름",
-  "meta.search": "검색",
-  "meta.search.clear": "검색 지우기",
   "meta.sort": "정렬 기준",
   "meta.biome_is": "생물군계: {name}",
   "meta.positive": "긍정적",

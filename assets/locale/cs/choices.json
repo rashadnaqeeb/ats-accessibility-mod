@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "časový limit {time}",
   "choices.wildcard.title": "Nákresy divoké karty",
   "choices.wildcard.category": "Kategorie",
-  "choices.wildcard.search": "Hledat",
-  "choices.wildcard.clear": "Vymazat hledání",
   "choices.wildcard.done": "Nákresy odemčeny",
   "choices.result.seal_fragments": "Úlomky pečetě: {amount}"
 }

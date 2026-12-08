@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "limite de tempo {time}",
   "choices.wildcard.title": "Projetos curinga",
   "choices.wildcard.category": "Categoria",
-  "choices.wildcard.search": "Buscar",
-  "choices.wildcard.clear": "Limpar busca",
   "choices.wildcard.done": "Projetos desbloqueados",
   "choices.result.seal_fragments": "Fragmentos de Selo: {amount}"
 }

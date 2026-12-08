@@ -15,7 +15,6 @@
   "buildingsservice.goods.minimum_value": "สำรอง {amount}",
   "buildingsservice.goods.keep": "ใช้เกณฑ์สำรอง",
   "buildingsservice.goods.tracked": "ติดตามอยู่",
-  "buildingsservice.view.clear": "ล้างการค้นหา",
   "buildingsservice.effect.inactive": "ไม่ทำงาน",
   "buildingsservice.shrine.used": "ใช้ไปทั้งหมด: {count} ครั้ง"
 }

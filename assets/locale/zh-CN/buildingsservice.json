@@ -15,7 +15,6 @@
   "buildingsservice.goods.minimum_value": "储备下限 {amount}",
   "buildingsservice.goods.keep": "启用储备下限",
   "buildingsservice.goods.tracked": "追踪中",
-  "buildingsservice.view.clear": "清除搜索",
   "buildingsservice.effect.inactive": "未生效",
   "buildingsservice.shrine.used": "累计使用：{count}"
 }

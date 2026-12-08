@@ -2,8 +2,6 @@
 	"meta.owned": "Owned",
 	"meta.encyclopedia": "Open encyclopedia",
 	"meta.name": "Name",
-	"meta.search": "Search",
-	"meta.search.clear": "Clear search",
 	"meta.sort": "Sort by",
 	"meta.categories": "@WorldUI_GoalsPopup_Categories Categories",
 	"meta.difficulty": "@WorldUI_FieldPanel_Difficulty Difficulty",

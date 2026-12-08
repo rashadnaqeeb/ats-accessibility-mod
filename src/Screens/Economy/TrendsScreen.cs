@@ -12,7 +12,7 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The trends window: how the stored amount of one good went, and what added to it and took
-	/// from it. Tab stops: the goods (with the game's search field), the good's gains and losses
+	/// from it. Tab stops: the goods, the good's gains and losses
 	/// summed by source over three spans, the recent graph, the changes of the period picked on it,
 	/// and the history graph.
 	///
@@ -54,12 +54,9 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// ---- the goods ----
 
-		// The search gives the slots other goods, so a line is known by its good.
+		// The game deals the slots out again, so a line is known by its good.
 		private static void Goods(GraphBuilder b, TrendsPopup popup) {
 			b.BeginStop("goods").PushContext(Loc.T("economy.trends.goods"), Loc.T("common.role.list"));
-			var field = popup.searchBar.inputField;
-			b.TextField(field, () => ControlLabels.Of(field) ?? Loc.T("economy.trends.search"));
-			if (!string.IsNullOrEmpty(field.text)) b.Button(popup.searchBar.clearButton, () => Loc.T("economy.search.clear"));
 			bool any = false;
 			foreach (var slot in popup.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;

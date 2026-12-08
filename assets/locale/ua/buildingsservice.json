@@ -16,7 +16,6 @@
   "buildingsservice.goods.minimum_value": "запас {amount}",
   "buildingsservice.goods.keep": "Зберігати запас",
   "buildingsservice.goods.tracked": "відстежується",
-  "buildingsservice.view.clear": "Очистити пошук",
   "buildingsservice.effect.inactive": "неактивно",
   "buildingsservice.shrine.used": "усього використань: {count}"
 }

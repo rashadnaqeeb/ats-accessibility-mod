@@ -2,8 +2,6 @@
   "meta.owned": "已擁有",
   "meta.encyclopedia": "開啟百科全書",
   "meta.name": "名稱",
-  "meta.search": "搜尋",
-  "meta.search.clear": "清除搜尋",
   "meta.sort": "排序依據",
   "meta.biome_is": "主題區域：{name}",
   "meta.positive": "正面",

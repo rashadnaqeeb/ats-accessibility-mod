@@ -26,7 +26,6 @@
 	"buildingsservice.goods.minimum_value": "reserve {amount}",
 	"buildingsservice.goods.keep": "Enable reserve",
 	"buildingsservice.goods.tracked": "tracked",
-	"buildingsservice.view.clear": "Clear search",
 	"buildingsservice.effect.inactive": "inactive",
 	"buildingsservice.shrine.used": "total uses: {count}"
 }

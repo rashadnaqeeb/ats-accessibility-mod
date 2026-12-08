@@ -9,8 +9,8 @@ namespace ATSAccessibility.Screens.Choices {
 	/// The wildcard blueprint pick (the game's WildcardPopup): any blueprints of the player's
 	/// choice, as many as the popup says. Three Tab stops:
 	///
-	/// - the filter: the category dropdown, the search field and its clear button;
-	/// - the buildings the filter leaves, each a switch (Enter marks or unmarks it; Space gives
+	/// - the category dropdown;
+	/// - its buildings, each a switch (Enter marks or unmarks it; Space gives
 	///   the building's page; Right is the card's encyclopedia button). Typing a name jumps to it;
 	/// - Confirm, which the game enables once the marked count is the count asked for, with the
 	///   popup's own "picked n of m" text, and Close.
@@ -21,11 +21,8 @@ namespace ATSAccessibility.Screens.Choices {
 		public override object InitialFocusStop => "buildings";
 
 		protected override void Build(GraphBuilder b, WildcardPopup popup) {
-			var search = popup.searchBar;
 			b.BeginStop("filter");
-			b.Dropdown(search.dropdown, () => Loc.T("choices.wildcard.category"));
-			b.TextField(search.inputField, () => Loc.T("choices.wildcard.search"));
-			b.Button(search.clearButton, () => Loc.T("choices.wildcard.clear"));
+			b.Dropdown(popup.searchBar.dropdown, () => Loc.T("choices.wildcard.category"));
 
 			b.BeginStop("buildings").PushContext("", hint: SectionHints.Of(popup.content));
 			b.Dialogue(popup, "Dialogue");

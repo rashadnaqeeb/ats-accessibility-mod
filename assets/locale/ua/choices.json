@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "обмеження часу {time}",
   "choices.wildcard.title": "Креслення шаленої карти",
   "choices.wildcard.category": "Категорія",
-  "choices.wildcard.search": "Пошук",
-  "choices.wildcard.clear": "Очистити пошук",
   "choices.wildcard.done": "Креслення відкрито",
   "choices.result.seal_fragments": "Фрагменти печатки: {amount}"
 }

@@ -64,7 +64,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			=> slot is StorageGoodSlot listed ? listed.good : ((SimpleStorageGoodSlot)slot).good;
 
 		// A good with its amount, its minimum and whether it is tracked. The slots are dealt out
-		// again by the search, so a good is known by its name.
+		// again by the game, so a good is known by its name.
 		private static NodeVtable Describe(NodeVtable node, Func<Good> good) {
 			node.Announcements = new List<NodeAnnouncement> {
 				GraphNodes.LabelPart(() => Spoken.GoodName(good())),
@@ -104,7 +104,6 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void View(GraphBuilder b, StoragePanel panel) {
 			ViewButton(b, panel.listButton, () => !GameMB.StoragePrefsService.IsUsingGrid());
 			ViewButton(b, panel.gridButton, () => GameMB.StoragePrefsService.IsUsingGrid());
-			Search(b, panel.searchBar.inputField, panel.searchBar.clearButton, panel.searchBar.transform.parent);
 		}
 
 		// The game greys out the button of the view in use. That is "selected", not "disabled", and
@@ -116,17 +115,10 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			node.OnActivate = () => { if (!picked()) press(); };
 		}
 
-		// Space on the search box reads the game's explanation of the part it searches.
-		private static void Search(GraphBuilder b, TMP_InputField field, Component clear, Component part) {
-			// Named by its placeholder, which the field hides once there is text in it.
-			b.TextField(field, () => (field.placeholder as TMP_Text)?.text).WithDetails(ServiceLayouts.Help(part));
-			b.Button(clear, () => Loc.T("buildingsservice.view.clear")).WithResult(() => Loc.T("common.search.cleared"));
-		}
-
 		// ---- town statistics and global effects ----
 
 		// Both tabs are the same list: values under category headings, which are siblings in the
-		// order the game shows them, then a search box.
+		// order the game shows them.
 		private static void Town(GraphBuilder b, TownStatsPanel town) {
 			if (!GraphBuilderControls.Shown(town)) return;
 			bool open = false;
@@ -144,7 +136,6 @@ namespace ATSAccessibility.Screens.BuildingsService {
 					if (value != null) b.Line(value, () => BuildingNodes.Fact(value.label.text, value.value.text));
 				}
 			if (open) b.PopContext();
-			Search(b, town.searchBar.inputField, town.searchBar.clearButton, town);
 		}
 
 		// ---- haulers ----

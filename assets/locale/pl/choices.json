@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "limit czasu {time}",
   "choices.wildcard.title": "Dzika Karta, plany budynków",
   "choices.wildcard.category": "Kategoria",
-  "choices.wildcard.search": "Szukaj",
-  "choices.wildcard.clear": "Wyczyść wyszukiwanie",
   "choices.wildcard.done": "Plany budynków odblokowane",
   "choices.result.seal_fragments": "Fragmenty Pieczęci: {amount}"
 }

@@ -64,7 +64,6 @@
   "economy.consumption.impact": "Eltökéltség {current}, legfeljebb {max}",
   "economy.consumption.not_needed": "nincs rá szükségük",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "Keresés",
   "economy.trends.goods": "Áruk",
   "economy.trends.changes": "{good}, bevétel és kiadás",
   "economy.trends.window.ten_seconds": "Utolsó 10 másodperc",
@@ -89,7 +88,7 @@
   "economy.recipes.saved": "Korlátok mentve",
   "economy.recipes.load": "Korlátok betöltése",
   "economy.recipes.loaded": "Korlátok betöltve",
-  "economy.recipes.search_by": "Keresés eszerint",
+  "economy.recipes.list_by": "Listázás eszerint",
   "economy.recipes.found": "{count} találat",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Nincs találat",
@@ -118,7 +117,6 @@
   "economy.trade.taken_all": "{name}, mind kiválasztva, {amount}",
   "economy.trade.removed": "{name}, visszavonva {amount}",
   "economy.stored": "raktárban {amount}",
-  "economy.search.clear": "Keresés törlése",
   "economy.trends.period_count": "Összesen: {count}",
   "economy.recipes.reserve_amount": "{name}, mennyiség"
 }

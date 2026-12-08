@@ -2,8 +2,6 @@
   "meta.owned": "En possession",
   "meta.encyclopedia": "Ouvrir l'encyclopédie",
   "meta.name": "Nom",
-  "meta.search": "Recherche",
-  "meta.search.clear": "Effacer la recherche",
   "meta.sort": "Trier par",
   "meta.biome_is": "Biome : {name}",
   "meta.positive": "positif",

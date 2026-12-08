@@ -2,8 +2,6 @@
   "meta.owned": "В наличии",
   "meta.encyclopedia": "Открыть энциклопедию",
   "meta.name": "Название",
-  "meta.search": "Поиск",
-  "meta.search.clear": "Очистить поиск",
   "meta.sort": "Сортировка",
   "meta.biome_is": "Биом: {name}",
   "meta.positive": "положительный эффект",

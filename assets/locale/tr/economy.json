@@ -61,7 +61,6 @@
   "economy.consumption.impact": "memnuniyet {current}, en fazla {max}",
   "economy.consumption.not_needed": "ihtiyaç duymuyor",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "Ara",
   "economy.trends.goods": "Ürünler",
   "economy.trends.changes": "{good}, kazanç ve kayıplar",
   "economy.trends.window.ten_seconds": "Son 10 saniye",
@@ -86,7 +85,7 @@
   "economy.recipes.saved": "Limitler kaydedildi",
   "economy.recipes.load": "Limitleri yükle",
   "economy.recipes.loaded": "Limitler yüklendi",
-  "economy.recipes.search_by": "Arama ölçütü",
+  "economy.recipes.list_by": "Listeleme ölçütü",
   "economy.recipes.found": "{count} sonuç",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Sonuç yok",
@@ -115,7 +114,6 @@
   "economy.trade.taken_all": "{name}, tamamı seçildi: {amount}",
   "economy.trade.removed": "{name}, {amount} çıkarıldı",
   "economy.stored": "depoda {amount}",
-  "economy.search.clear": "Aramayı temizle",
   "economy.trends.period_count": "Toplam: {count}",
   "economy.recipes.reserve_amount": "{name} miktarı"
 }

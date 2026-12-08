@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "tempo limite {time}",
   "choices.wildcard.title": "Progetti jolly",
   "choices.wildcard.category": "Categoria",
-  "choices.wildcard.search": "Ricerca",
-  "choices.wildcard.clear": "Cancella ricerca",
   "choices.wildcard.done": "Progetti sbloccati",
   "choices.result.seal_fragments": "Frammenti di sigillo: {amount}"
 }

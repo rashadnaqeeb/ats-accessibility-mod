@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "délai {time}",
   "choices.wildcard.title": "Plans joker",
   "choices.wildcard.category": "Catégorie",
-  "choices.wildcard.search": "Recherche",
-  "choices.wildcard.clear": "Effacer la recherche",
   "choices.wildcard.done": "Plans débloqués",
   "choices.result.seal_fragments": "Fragments de sceau : {amount}"
 }

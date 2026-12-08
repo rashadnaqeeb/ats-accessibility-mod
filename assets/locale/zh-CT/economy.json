@@ -61,7 +61,6 @@
   "economy.consumption.impact": "信念 {current}，最高 {max}",
   "economy.consumption.not_needed": "沒有此需求",
   "economy.consumption.switched": "{state}，{impact}",
-  "economy.trends.search": "搜尋",
   "economy.trends.changes": "{good}，增減",
   "economy.trends.window.ten_seconds": "最近10秒",
   "economy.trends.window.minute": "最近1分鐘",
@@ -85,7 +84,7 @@
   "economy.recipes.saved": "限額已儲存",
   "economy.recipes.load": "載入限額",
   "economy.recipes.loaded": "限額已載入",
-  "economy.recipes.search_by": "搜尋依據",
+  "economy.recipes.list_by": "列出依據",
   "economy.recipes.found": "找到{count}項",
   "economy.recipes.changed": "{state}，{found}",
   "economy.recipes.none": "找不到任何項目",
@@ -113,7 +112,6 @@
   "economy.trade.taken_all": "{name}，已選取全部 {amount}",
   "economy.trade.removed": "{name}，已移除 {amount}",
   "economy.stored": "庫存 {amount}",
-  "economy.search.clear": "清除搜尋",
   "economy.trends.period_count": "總計：{count}",
   "economy.recipes.reserve_amount": "{name}數量"
 }

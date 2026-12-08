@@ -61,7 +61,6 @@
   "economy.consumption.impact": "士気 {current}、最大 {max}",
   "economy.consumption.not_needed": "欲求の対象外",
   "economy.consumption.switched": "{state}、{impact}",
-  "economy.trends.search": "検索",
   "economy.trends.changes": "{good}、増減",
   "economy.trends.window.ten_seconds": "直近10秒",
   "economy.trends.window.minute": "直近1分",
@@ -85,7 +84,7 @@
   "economy.recipes.saved": "上限を保存しました",
   "economy.recipes.load": "上限を読込",
   "economy.recipes.loaded": "上限を読み込みました",
-  "economy.recipes.search_by": "検索対象",
+  "economy.recipes.list_by": "表示基準",
   "economy.recipes.found": "{count}件",
   "economy.recipes.changed": "{state}、{found}",
   "economy.recipes.none": "該当なし",
@@ -114,7 +113,6 @@
   "economy.trade.taken_all": "{name}、{amount}個すべて受け取りに追加",
   "economy.trade.removed": "{name}、{amount}個取り消し",
   "economy.stored": "在庫 {amount}",
-  "economy.search.clear": "検索をクリア",
   "economy.trends.period_count": "合計 {count}件",
   "economy.recipes.reserve_amount": "{name}の数量"
 }

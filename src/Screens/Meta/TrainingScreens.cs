@@ -164,8 +164,6 @@ namespace ATSAccessibility.Screens.Meta {
 		// The game's three foldable lists. Its fold buttons are the groups' own opening and closing.
 		private static void Modifiers(GraphBuilder b, CustomGameModifiersPanel panel) {
 			Begin(b, "modifiers", panel);
-			b.TextField(panel.searchBar.inputField, () => Loc.T("meta.search"));
-			b.Button(panel.searchBar.clearButton, () => Loc.T("meta.search.clear")).WithResult(() => Loc.T("common.search.cleared"));
 			foreach (var category in panel.categorySlots) {
 				if (!GraphBuilderControls.Shown(category)) continue;
 				var header = GraphNodes.Group(() => category.label.text);

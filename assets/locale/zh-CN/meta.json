@@ -2,8 +2,6 @@
   "meta.owned": "已有资源",
   "meta.encyclopedia": "打开百科全书",
   "meta.name": "名称",
-  "meta.search": "搜索",
-  "meta.search.clear": "清除搜索",
   "meta.sort": "排序方式",
   "meta.biome_is": "生物群落：{name}",
   "meta.positive": "正面",

@@ -2,8 +2,6 @@
   "meta.owned": "Készlet",
   "meta.encyclopedia": "Enciklopédia megnyitása",
   "meta.name": "Név",
-  "meta.search": "Keresés",
-  "meta.search.clear": "Keresés törlése",
   "meta.sort": "Rendezés",
   "meta.biome_is": "Biom: {name}",
   "meta.positive": "pozitív",

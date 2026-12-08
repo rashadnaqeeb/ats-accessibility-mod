@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "时限 {time}",
   "choices.wildcard.title": "万能牌蓝图",
   "choices.wildcard.category": "类别",
-  "choices.wildcard.search": "搜索",
-  "choices.wildcard.clear": "清除搜索",
   "choices.wildcard.done": "蓝图已解锁",
   "choices.result.seal_fragments": "封印碎片：{amount}"
 }

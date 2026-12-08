@@ -61,7 +61,6 @@
   "economy.consumption.impact": "결의 {current}, 최대 {max}",
   "economy.consumption.not_needed": "필요 없음",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.search": "검색",
   "economy.trends.changes": "{good}, 증감",
   "economy.trends.window.ten_seconds": "최근 10초",
   "economy.trends.window.minute": "최근 1분",
@@ -85,7 +84,7 @@
   "economy.recipes.saved": "한도 저장됨",
   "economy.recipes.load": "한도 불러오기",
   "economy.recipes.loaded": "한도 불러옴",
-  "economy.recipes.search_by": "검색 기준",
+  "economy.recipes.list_by": "표시 기준",
   "economy.recipes.found": "{count}개 찾음",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "찾은 항목 없음",
@@ -114,7 +113,6 @@
   "economy.trade.taken_all": "{name}, {amount}개 모두 선택",
   "economy.trade.removed": "{name}, {amount}개 뺌",
   "economy.stored": "재고 {amount}",
-  "economy.search.clear": "검색 지우기",
   "economy.trends.period_count": "총 {count}건",
   "economy.recipes.reserve_amount": "{name} 수량"
 }

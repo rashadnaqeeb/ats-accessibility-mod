@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "срок {time}",
   "choices.wildcard.title": "Чертежи по шальной карте",
   "choices.wildcard.category": "Категория",
-  "choices.wildcard.search": "Поиск",
-  "choices.wildcard.clear": "Очистить поиск",
   "choices.wildcard.done": "Чертежи открыты",
   "choices.result.seal_fragments": "Фрагменты печати: {amount}"
 }

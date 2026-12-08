@@ -16,7 +16,6 @@
   "buildingsservice.goods.minimum_value": "rezerwa {amount}",
   "buildingsservice.goods.keep": "Włącz rezerwę",
   "buildingsservice.goods.tracked": "śledzone",
-  "buildingsservice.view.clear": "Wyczyść wyszukiwanie",
   "buildingsservice.effect.inactive": "nieaktywne",
   "buildingsservice.shrine.used": "łącznie użyć: {count}"
 }

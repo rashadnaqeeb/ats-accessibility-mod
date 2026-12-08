@@ -16,8 +16,6 @@
   "choices.orders.time_limit": "จำกัดเวลา {time}",
   "choices.wildcard.title": "พิมพ์เขียวไวลด์การ์ด",
   "choices.wildcard.category": "หมวดหมู่",
-  "choices.wildcard.search": "ค้นหา",
-  "choices.wildcard.clear": "ล้างการค้นหา",
   "choices.wildcard.done": "ปลดล็อกพิมพ์เขียวแล้ว",
   "choices.result.seal_fragments": "ชิ้นส่วนผนึก: {amount}"
 }

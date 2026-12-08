@@ -2,8 +2,6 @@
   "meta.owned": "ทรัพยากรที่มี",
   "meta.encyclopedia": "เปิดสารานุกรม",
   "meta.name": "ชื่อ",
-  "meta.search": "ค้นหา",
-  "meta.search.clear": "ล้างการค้นหา",
   "meta.sort": "เรียงตาม",
   "meta.biome_is": "ระบบนิเวศ: {name}",
   "meta.positive": "เชิงบวก",

@@ -15,7 +15,6 @@
   "buildingsservice.goods.minimum_value": "rezerva {amount}",
   "buildingsservice.goods.keep": "Zapnout rezervu",
   "buildingsservice.goods.tracked": "sledováno",
-  "buildingsservice.view.clear": "Vymazat hledání",
   "buildingsservice.effect.inactive": "neaktivní",
   "buildingsservice.shrine.used": "celkem použito: {count}"
 }

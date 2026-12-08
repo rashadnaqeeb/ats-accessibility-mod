@@ -16,7 +16,6 @@
   "buildingsservice.goods.minimum_value": "最低備蓄 {amount}",
   "buildingsservice.goods.keep": "最低備蓄量を適用",
   "buildingsservice.goods.tracked": "追跡中",
-  "buildingsservice.view.clear": "検索をクリア",
   "buildingsservice.effect.inactive": "無効",
   "buildingsservice.shrine.used": "合計使用回数：{count}"
 }
