@@ -81,11 +81,9 @@ namespace ATSAccessibility.Looks {
 				case NeedModel need: return Of(need.referenceGood);
 				case RaceNeed need: return Of(need.Need);
 
-				// Something given, whose picture is the thing's own.
-				case GoodsEffectModel effect: return Of(effect.good);
-				case BuildingEffectModel effect: return Of(effect.building);
-				case ReplaceBuildingEffectModel effect: return Of(effect.building);
-				case NewVillagersEffectModel effect: return Of(effect.race);
+				case EffectModel effect: return OfEffect(effect);
+				case PerkState perk: return Of(GameData.Effect(perk.name));
+				case PerkDetails perk: return Of(perk.Effect);
 				case BuildingMetaRewardModel reward: return Of(reward.building);
 				case EssentialBuildingMetaRewardModel reward: return Of(reward.building);
 				case RaceMetaRewardModel reward: return Of(reward.race);
@@ -106,6 +104,21 @@ namespace ATSAccessibility.Looks {
 				case Image picture: return OfSeal(picture.sprite);
 				// A window: the figure drawn beside its text.
 				case Component view: return OfWindow(view);
+				default: return null;
+			}
+		}
+
+		// The picture on a cornerstone, by the name of its sprite. Without one, something given looks
+		// as the thing itself does.
+		private static string OfEffect(EffectModel effect) {
+			var icon = effect.GetIcon();
+			string picture = icon != null ? Said("icons/" + icon.name) : null;
+			if (picture != null) return picture;
+			switch (effect) {
+				case GoodsEffectModel goods: return Of(goods.good);
+				case BuildingEffectModel building: return Of(building.building);
+				case ReplaceBuildingEffectModel building: return Of(building.building);
+				case NewVillagersEffectModel villagers: return Of(villagers.race);
 				default: return null;
 			}
 		}

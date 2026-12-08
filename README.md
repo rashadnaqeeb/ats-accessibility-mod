@@ -70,7 +70,7 @@ This works for goods, buildings, recipes, effects, species, orders, glade events
 
 ### Descriptions
 
-F2 describes what something looks like, such as a building, villager, good, trader or world event. It works in every menu and on both maps. A standing building is described as it looks at that moment: upgraded, at work, in the storm or half built. On a line with no look of its own, F2 describes what the window is about, or the character shown in it. The descriptions are only in English so far.
+F2 describes what something looks like, such as a building, villager, good, cornerstone, trader or world event. It works in every menu and on both maps. A standing building is described as it looks at that moment: upgraded, at work, in the storm or half built. On a line with no look of its own, F2 describes what the window is about, or the character shown in it. The descriptions are only in English so far.
 
 ### Finding by typing
 
