@@ -28,11 +28,12 @@ namespace ATSAccessibility.UI.Controls {
 			}
 		}
 
-		/// <summary>The click in place of the hover sound: the move went round from one end of a list to
+		/// <summary>The game's marking sound in place of the hover sound: the move went round from one end of a list to
 		/// the other.</summary>
 		public static void Wrapped() {
 			try {
-				Eremite.MB.SoundsManager?.PlayButtonSound();
+				var sounds = Eremite.MB.SoundsManager as SoundsManager;
+				if (sounds != null) sounds.PlaySimpleEffect(sounds.buttonAudioSource, Eremite.MB.Sounds.ObjectMark);
 			} catch (Exception e) {
 				Graph.GraphErrors.Report("wrap sound threw: " + e.Message);
 			}
