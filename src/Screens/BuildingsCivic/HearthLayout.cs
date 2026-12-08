@@ -193,7 +193,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		private static void Requirement(GraphBuilder b, HubTier tier, string part, Func<string> name, Func<int> have, int need, Func<string> description) {
 			// Not b.Line, which reads its text on every render: the count walks the settlement's buildings.
 			Func<string> text = () => BuildingNodes.Fact(name(), Loc.T("common.amount.of", new { amount = have(), max = need }));
-			var node = GraphNodes.Text(text).WithDetails(Details.OfText(name, description));
+			var node = GraphNodes.Text(text).With(GraphNodes.TooltipPart(description)).WithDetails(Details.OfText(name, description));
 			node.SearchText = name;
 			b.AddItem(BuildingNodes.Id(tier, part), node);
 		}
