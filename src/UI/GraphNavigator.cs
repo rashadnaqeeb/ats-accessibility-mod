@@ -623,7 +623,9 @@ namespace ATSAccessibility.UI {
 			&& FocusMode.Active && _graph?.CurrentNode != null;
 
 		/// <summary>A type-ahead search is under way: the next typed character belongs to it.</summary>
-		public bool Searching => _search.IsSearchActive || _search.HasBuffer;
+		// A search left alone for a while is over, even before the next key clears it: the keys it
+		// held back (the question mark for help) are free again.
+		public bool Searching => (_search.IsSearchActive || _search.HasBuffer) && SearchFresh;
 
 		public override void TickTypeahead() {
 			// The keys belong to someone else (a game text field, a mod text entry, a raw-capture
