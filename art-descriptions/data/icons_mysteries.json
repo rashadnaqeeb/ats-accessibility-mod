@@ -1,0 +1,677 @@
+{
+ "icons/07_b": {
+  "text": [
+   "A hollow piece of a branch or small log, with its open end toward the viewer at the upper right.",
+   "The wall of the log is thin and cracked in several places, and the inside is dark.",
+   "Rough, rounded patches of orange-brown bark cover the outside."
+  ]
+ },
+ "icons/Barbarian_icons_67_b": {
+  "text": [
+   "Thick, pointed tufts of brown fur, seen close up.",
+   "They lie over each other in layers, light brown at the upper right and darker toward the lower left, with dark red-brown tufts showing behind the edges.",
+   "The background is black."
+  ]
+ },
+ "icons/BlueLootBox_32_b": {
+  "text": [
+   "A large, full, pink cloth sack.",
+   "A pale gray cord ties its neck shut in a loose bow, and the loose end of the cloth folds over to the right."
+  ]
+ },
+ "icons/ForestIcons_46_b": {
+  "text": [
+   "Three clusters of shiny orange berries, hanging from thin green stems.",
+   "Long, narrow green leaves grow above them.",
+   "Behind them is a dim golden glow."
+  ]
+ },
+ "icons/MiningIcons_112_b": {
+  "text": [
+   "A group of long, thick crystals pointing to the upper right.",
+   "They are white where the light hits them and bright pink in the shade.",
+   "Small pink specks float in the dark purple background."
+  ]
+ },
+ "icons/NecromancerIcons_79_b": {
+  "text": [
+   "A bright red, shiny human heart, taken out of the body.",
+   "Pale veins branch across its front, and cut tubes stick out at the top and the left side.",
+   "The background is black."
+  ]
+ },
+ "icons/SGI_02": {
+  "text": [
+   "Two people shaking hands, with only their hands and wrists showing.",
+   "Both hands have light skin.",
+   "The person on the left has a pink sleeve, and the one on the right has a green sleeve with a yellow border.",
+   "The background is dark green and brown."
+  ]
+ },
+ "icons/SGI_127_modified": {
+  "text": [
+   "A chess knight carved from pale, cream-colored wood or ivory, facing right.",
+   "It is the head and neck of a horse on a round base.",
+   "It stands on a gray surface in front of a dark background."
+  ]
+ },
+ "icons/SGI_129": {
+  "text": [
+   "A closed wooden chest standing on sandy ground.",
+   "Its lid and left side are light brown.",
+   "The front is dark red, with a heavy metal lock."
+  ]
+ },
+ "icons/SGI_134_modified": {
+  "text": [
+   "A bright purple and white comet falling through a blue-green night sky.",
+   "It comes down from the upper right, with a long, glowing tail.",
+   "Dark fir trees cover the hills below it."
+  ]
+ },
+ "icons/SGI_165": {
+  "text": [
+   "A large stone face of an old man, seen from the front.",
+   "It has empty black eye holes, heavy brows, a long nose and deep wrinkles.",
+   "The mouth is slightly open under a long mustache that hangs down on both sides.",
+   "The stone is yellowish brown."
+  ]
+ },
+ "icons/SGI_48_modified": {
+  "text": [
+   "A family of four standing on a hill, seen as black outlines.",
+   "A man in the middle holds the hand of a child on the left.",
+   "On the right, a woman in a long skirt carries a small child.",
+   "Behind them, a pale sun is low in a blue-green sky."
+  ]
+ },
+ "icons/SGI_93": {
+  "text": [
+   "A dark castle at night, with bright green light in its windows.",
+   "A tall, pointed tower with a cross on top stands on the right, and lower roofs with jagged railings stand to its left.",
+   "Green light glows around the bottom of the walls, and gray clouds fill the sky."
+  ]
+ },
+ "icons/SGI_95": {
+  "text": [
+   "A tall, pale stone tower under a light blue, cloudy sky.",
+   "The tower is wide at the bottom and gets narrower in steps toward the top.",
+   "It stands on a block of rough rock, and a wall with two large arches runs from it to the left."
+  ]
+ },
+ "icons/SpellBook01_07": {
+  "text": [
+   "A bright blue and white comet in a dark blue night sky.",
+   "Its glowing head is at the upper left, and its long tail curves down to the lower right.",
+   "Black fir trees stand below it."
+  ]
+ },
+ "icons/SpellBook01_101": {
+  "text": [
+   "Many large, pointed leaves spreading out in a fan.",
+   "Most are yellow-brown, and one near the middle is bright orange-red.",
+   "In front of them is a black, twisted shape with sharp points."
+  ]
+ },
+ "icons/SpellBook01_47": {
+  "text": [
+   "A dark, shadowy person with pointed ears and white, glowing eyes, shown from the waist up.",
+   "They lean to the left with their arms held out from their sides.",
+   "A second, fainter figure stands behind them.",
+   "The background is dusty pink and purple."
+  ]
+ },
+ "icons/SpellBook01_50": {
+  "text": [
+   "The skull of a bird with a long, sharp, curved beak, facing left.",
+   "It is pale blue-gray, with a large, empty eye socket.",
+   "The bones of the neck continue to the right.",
+   "Below the skull are more long, curved bones, and the background is black."
+  ]
+ },
+ "icons/SpellBook01_55": {
+  "text": [
+   "The skull of an animal with its jaws wide open, facing left.",
+   "White-blue light shines inside its mouth and its eye socket.",
+   "The bone is yellowish brown.",
+   "Blue and white light streams upward around it."
+  ]
+ },
+ "icons/SpellBook01_62": {
+  "text": [
+   "A huge bat flying in front of a full moon, with its wings spread wide.",
+   "The bat's body is nearly black, and its wings are dark red and purple.",
+   "It has pointed ears and narrow, pale eyes.",
+   "The moon is large and cream-colored, and the sky around it is purple.",
+   "Dark, jagged treetops stick up at the bottom."
+  ]
+ },
+ "icons/SpellBook01_98": {
+  "text": [
+   "Two wide, curving streams of light blue light, flowing through the dark.",
+   "They bend to the left and join at the bottom, where the light is brightest.",
+   "Small blue drops fly off to the right."
+  ]
+ },
+ "icons/SpellBook06_03": {
+  "text": [
+   "Dark, twisted roots or tentacles rising in front of a glowing green background.",
+   "The largest one bends into a hook at the top, with a curled, pointed tip.",
+   "Thinner, paler ones stand behind it."
+  ]
+ },
+ "icons/SpellBook06_06": {
+  "text": [
+   "Three shiny blue balls of different sizes, falling through a dark blue sky.",
+   "The largest is in the middle, with a white glow around it, and the others are small and farther away.",
+   "Rays of white light spread out from the upper right corner."
+  ]
+ },
+ "icons/SpellBook06_114": {
+  "text": [
+   "A heap of glowing green rocks or crystals.",
+   "The ones along the top stand upright and shine brightest, and the ones below are rounder and paler.",
+   "Gray-green mist drifts above them in the dark."
+  ]
+ },
+ "icons/SpellBookPage09_106": {
+  "text": [
+   "A glowing yellow ball of light with a white center, flying to the lower left.",
+   "A wide trail of yellow light streams out behind it and splits into many thin, curving strands.",
+   "The background is black."
+  ]
+ },
+ "icons/SpellBookPage09_14": {
+  "text": [
+   "A leafy green twig with three small clusters of round, white berries.",
+   "The leaves are long and pointed, some light green and others dark green.",
+   "The background is black."
+  ]
+ },
+ "icons/SpellBookPage09_16_modified": {
+  "text": [
+   "Blue-green light coming down from above and spreading out toward the bottom.",
+   "Wavy, black streaks cut across it and hide parts of it."
+  ]
+ },
+ "icons/SpellBookPage09_22": {
+  "text": [
+   "Three glowing blue drops falling to the lower right, one large and two small.",
+   "Each one is bright blue, with a pattern of round cells inside, and trails thin strands behind it.",
+   "The background is dark blue."
+  ]
+ },
+ "icons/SpellBookPage09_29": {
+  "text": [
+   "A heavy, pale brown stone hitting a pool of bright red liquid.",
+   "The stone is rough, wide at the top and narrow at the bottom.",
+   "The red liquid splashes outward in all directions from under it."
+  ]
+ },
+ "icons/SpellBookPage09_35": {
+  "text": [
+   "A glowing, bright pink ball with a long tail that goes out to the right, bends up, and curls back to the left at the top.",
+   "The ball is nearly white in the middle.",
+   "Darker red-purple smoke surrounds it, and round drops fall away from it at the lower right."
+  ]
+ },
+ "icons/SpellBookPage09_62": {
+  "text": [
+   "A ghostly, blue-green glowing deer, standing in a dark green field.",
+   "It has tall, curved antlers and white eyes.",
+   "Its body points to the left, and its head is turned to face the viewer.",
+   "Its back legs fade away.",
+   "Two fainter deer stand far behind it on the right, and small lights float in the air."
+  ]
+ },
+ "icons/SpellBookPage09_64": {
+  "text": [
+   "The dark skeleton of a fish in glowing blue-green water.",
+   "Its head is at the lower left, with a bright, pale eye.",
+   "Its bare ribs and tail point to the upper right.",
+   "Pale bubbles float around it."
+  ]
+ },
+ "icons/SpellBookPage09_70": {
+  "text": [
+   "A round lump of pale green, glowing rocks, falling straight down.",
+   "Streams of green light rise from its top.",
+   "Dark bits of rock fly up on both sides of it."
+  ]
+ },
+ "icons/SpellBookPage09_71": {
+  "text": [
+   "A bright blue ball of light falling to the lower right, with a wide tail of blue strands streaming out behind it.",
+   "Dark, rounded gaps show inside the ball, between lines of white-blue light.",
+   "The background is dark blue, with small blue dots."
+  ]
+ },
+ "icons/SpellBookPage09_81_modified": {
+  "text": [
+   "Golden steam rising from a gap between rocks.",
+   "The gap glows nearly white, and the steam twists upward in thick, curling strands.",
+   "The rocks and the background are the same golden brown, and small sparks float in the air."
+  ]
+ },
+ "icons/SpellBookPage09_84": {
+  "text": [
+   "A pale green ghost with a long, screaming face.",
+   "It has two black, oval eyes and a very long, slanted black mouth.",
+   "Its glowing body trails away to the right in ragged strands.",
+   "The background is dark green."
+  ]
+ },
+ "icons/SpellBookPage09_93": {
+  "text": [
+   "A round ball of bright pink and purple swirls in a thick golden ring.",
+   "The colors turn in a spiral toward the middle.",
+   "The ring stands on short golden legs, and the background is dark blue."
+  ]
+ },
+ "icons/SpellBookPage09_add_001": {
+  "text": [
+   "A glowing, golden-yellow stone with a wicked, grinning face.",
+   "It has slanted, angry eyes and a wide mouth with jagged teeth.",
+   "The stone is pointed at the top and the bottom.",
+   "Three small pieces of stone float around it."
+  ]
+ },
+ "icons/TrophyIcons_47_b": {
+  "text": [
+   "A golden crown lying at an angle, with a large, round red gem at the front.",
+   "Curved, sharp points stand up around its rim.",
+   "The tallest is right above the gem."
+  ]
+ },
+ "icons/addon_10": {
+  "text": [
+   "Orange and yellow light spreading out from the lower right corner.",
+   "The corner is nearly white.",
+   "Curved, flame-shaped streaks reach toward the upper left and fade to dark orange, and small sparks float among them.",
+   "The background is black."
+  ]
+ },
+ "icons/addon_14": {
+  "text": [
+   "Many thin, branching lines of pale purple light.",
+   "They start from a bright white spot in the lower left corner and spread out upward and to the right.",
+   "The background is darker purple."
+  ]
+ },
+ "icons/addon_20": {
+  "text": [
+   "A bright purple monster with a huge, open mouth.",
+   "Uneven, rounded, pale pink and brown teeth line the mouth, and the inside is black.",
+   "Above it are two round white eyes that stick out.",
+   "The creature's skin is covered in soft, finger-shaped bumps."
+  ]
+ },
+ "icons/addon_33": {
+  "text": [
+   "Thick, twisting streams of bright yellow light in the dark.",
+   "They start from the lower left, bend back and forth, and reach toward the upper right.",
+   "Small, round yellow drops float around them."
+  ]
+ },
+ "icons/addon_39": {
+  "text": [
+   "A large, shiny, bright blue bubble of water.",
+   "Lighter blue waves curl inside it, and white light reflects at its upper left.",
+   "Thick blue strands hang down to it from above, and blue drops surround it."
+  ]
+ },
+ "icons/b_03_modified": {
+  "text": [
+   "Seven stars joined by straight pink lines to form a constellation.",
+   "Four of them make a lopsided box on the right, and the other three make a bent line that runs down to the lower left.",
+   "Behind them is a night sky with clouds of brown, pink and golden light."
+  ]
+ },
+ "icons/b_10": {
+  "text": [
+   "A beam of bright blue light hitting the edge of a large, dark ball.",
+   "The beam comes from the upper left, and more blue rays spread out around it.",
+   "The ball is at the lower right, with a glowing blue edge and dark, round pits inside.",
+   "The background is black."
+  ]
+ },
+ "icons/b_13": {
+  "text": [
+   "Hundreds of small, blurry blue dots of light.",
+   "They are bright and crowded in the upper right corner, where they run together into white.",
+   "Toward the lower left they become fewer and darker, against black."
+  ]
+ },
+ "icons/b_16": {
+  "text": [
+   "Tall, glowing blue flames rising from a small heap of bright blue bubbles.",
+   "Thin, twisting strands of light show inside the flames.",
+   "Their dark blue outer parts are ragged, with holes in them.",
+   "The background is black."
+  ]
+ },
+ "icons/b_22": {
+  "text": [
+   "A black creature with three round, glowing blue eyes, seen against dark blue.",
+   "Its head is at the lower left, and its body narrows to a long, pointed tail at the upper right.",
+   "Its outline glows blue and has ragged, spiky edges."
+  ]
+ },
+ "icons/b_25": {
+  "text": [
+   "A cluster of shiny, round orange berries in the middle of a bush.",
+   "Bright green, pointed leaves spread out around the berries.",
+   "The background is dark orange-brown."
+  ]
+ },
+ "icons/bag_08_b": {
+  "text": [
+   "A brown leather backpack, leaning slightly to the right.",
+   "A wide, light brown flap covers the top, and a strap with holes in it runs down the middle of the flap.",
+   "The front pocket is darker, with pale stitches along its edges and a round metal button."
+  ]
+ },
+ "icons/blue_01": {
+  "text": [
+   "A round symbol made of glowing, pale blue-green shapes on a black background.",
+   "Three curved, claw-shaped hooks turn around a small ring in the middle.",
+   "Between them are three more small rings, and a fainter gray ring shows behind."
+  ]
+ },
+ "icons/blue_06": {
+  "text": [
+   "Bands of light blue wind, curving around from the upper left to the lower left in a wide bend.",
+   "The middle band is the widest and is nearly white.",
+   "Small blue dots float around it, and a white glow shines in the lower left corner."
+  ]
+ },
+ "icons/blue_06_modified": {
+  "text": [
+   "Bands of golden-yellow wind, curving around from the upper left to the lower left in a wide bend.",
+   "The middle band is the widest and is pale cream.",
+   "Small golden dots float around it, and a white glow shines in the lower left corner."
+  ]
+ },
+ "icons/blue_15": {
+  "text": [
+   "A deep gap between two walls of light blue ice.",
+   "White light fills the gap, which is wide at the top and narrows to a point at the bottom.",
+   "The ice is jagged and gets darker toward the bottom corners."
+  ]
+ },
+ "icons/blue_17": {
+  "text": [
+   "A large spiral of dark blue and pale purple bands, turning in toward a small, dark center.",
+   "It fills the whole picture, with black in the corners."
+  ]
+ },
+ "icons/blue_33": {
+  "text": [
+   "A rocky, dark blue hill under a bright blue sky.",
+   "A line of white light runs along the top of the hill.",
+   "Large, rounded boulders cover the slope, with patches of red-brown earth between them."
+  ]
+ },
+ "icons/blue_35": {
+  "text": [
+   "A round, see-through blue bubble with a bright blue edge.",
+   "White light reflects at its upper left.",
+   "Gray and blue-green mist surrounds it, on a black background."
+  ]
+ },
+ "icons/blue_36": {
+  "text": [
+   "A clawed hand reaching down from the upper right.",
+   "The fingers are orange, scaly and pointed.",
+   "The wrist and arm are made of gray rock, and pieces of it are breaking off into the air.",
+   "Behind it are a blue sky and dark green hills."
+  ]
+ },
+ "icons/blue_38": {
+  "text": [
+   "A thick, bright blue wave of water, curling around in a circle.",
+   "Its rounded tip is at the left, with a white shine on it.",
+   "In the dark blue space inside the curl, a few round drops float."
+  ]
+ },
+ "icons/ember_b_01": {
+  "text": [
+   "A glowing, orange and yellow lump of amber with a dark insect trapped inside.",
+   "The insect has long, narrow wings and thin, trailing legs.",
+   "The amber is red along its edges, and the background is dark brown."
+  ]
+ },
+ "icons/emerald_10": {
+  "text": [
+   "A black circle with a glowing, blue-green ring around it.",
+   "The ring is uneven, and it trails off in curved points at the left and the bottom.",
+   "A web of thin, blue-green lines spreads out from it into the dark."
+  ]
+ },
+ "icons/emerald_12": {
+  "text": [
+   "A pool of dark blue water surrounded by ice and snow.",
+   "Blocks of white ice lie along the near edge, and a wall of ice rises at the far side.",
+   "Pale bubbles show in the middle of the water."
+  ]
+ },
+ "icons/essence_02_b": {
+  "text": [
+   "A wide, round bowl of yellowish-brown stone, with a cracked and chipped rim.",
+   "It is full of bright purple, glowing powder.",
+   "Purple smoke rises from the powder, and golden specks float in the dark."
+  ]
+ },
+ "icons/f_05": {
+  "text": [
+   "A cluster of thin, glowing, light blue tentacles growing from the end of a rocky stalk.",
+   "They bend outward in all directions.",
+   "The stalk is made of gray and brown lumps and rises from the lower right.",
+   "The background is dark blue-green."
+  ]
+ },
+ "icons/fishing_03_b": {
+  "text": [
+   "A whole, golden-brown fish with a deep, rounded body, pointing to the upper left.",
+   "It has a small mouth, a round yellow eye, and faint dark stripes on its side.",
+   "A long, spiny fin runs along its back.",
+   "Pale blue light outlines it against a dark background."
+  ]
+ },
+ "icons/g_05": {
+  "text": [
+   "A bunch of golden ears of grain, leaning to the right.",
+   "The ears are thick and lumpy, on thin yellow stems.",
+   "Long, yellow-green leaves bend over at the bottom.",
+   "The background is black."
+  ]
+ },
+ "icons/g_10": {
+  "text": [
+   "Many wavy, green strands, fanning out from a bright spot in the lower right corner.",
+   "They are light green near the corner and fade into black toward the top.",
+   "Glowing green dots float among them."
+  ]
+ },
+ "icons/green_25": {
+  "text": [
+   "A glowing, yellow-green symbol shaped like a seed.",
+   "It is pointed at the bottom, and a curled stem grows from its top.",
+   "Inside are rings around a bright dot.",
+   "Three small dots lie beside it, and the background is darker green."
+  ]
+ },
+ "icons/green_30_modified": {
+  "text": [
+   "Large, smooth drops of dark blue liquid, moving to the left.",
+   "The biggest is in the middle, with a thick tail behind it.",
+   "Two more show at the right, partly out of view.",
+   "Each has a small, pale shine on it."
+  ]
+ },
+ "icons/green_32": {
+  "text": [
+   "Thick, golden-yellow roots or branches, crossing over each other to form a net.",
+   "Thin, bright green lines run along them.",
+   "The gaps between them are dark green."
+  ]
+ },
+ "icons/m_03": {
+  "text": [
+   "A group of orange-red mushrooms with wide, thin caps and deep ridges underneath.",
+   "The tallest stands at the back, leaning left.",
+   "Others in front have caps turned up into shallow bowls.",
+   "The background is golden brown."
+  ]
+ },
+ "icons/orb_04_b": {
+  "text": [
+   "A clear glass ball with blue-green light swirling inside it.",
+   "The light forms curved bands that turn around a point above the middle.",
+   "Faint blue-green mist and a few sparks surround the ball in the dark."
+  ]
+ },
+ "icons/p_01": {
+  "text": [
+   "A glowing pink light in the middle of a ring of dark, pointed shapes.",
+   "The shapes are curved and narrow, and they point inward at the light from every side.",
+   "The light fades from pink to dark purple toward the edges."
+  ]
+ },
+ "icons/p_07": {
+  "text": [
+   "Four bright pink streaks of light, falling from the upper right corner.",
+   "Each one has a rounded, glowing, nearly white tip and a long tail.",
+   "The largest is in the middle.",
+   "The sky behind them is deep purple."
+  ]
+ },
+ "icons/p_17": {
+  "text": [
+   "A small, glowing pink person running through a beam of pale light in the dark.",
+   "The beam comes from a large, glowing pink and purple disc at the upper right.",
+   "Pink specks float around both."
+  ]
+ },
+ "icons/p_22": {
+  "text": [
+   "A single large, bright pink drop of liquid, pointed at the top and round at the bottom.",
+   "It has a pale shine on the front and a thin line of blue light down its right side.",
+   "The background is dark purple."
+  ]
+ },
+ "icons/p_24": {
+  "text": [
+   "A thick, glowing, pink and purple stream flowing down from the top of the picture.",
+   "It splits into several strands that spread out at the bottom.",
+   "The background is dark purple with faint round spots."
+  ]
+ },
+ "icons/r_12": {
+  "text": [
+   "A mound of black, cracked rock with glowing orange lava in the cracks.",
+   "At its top, the lava shines yellow, and a cloud of orange and red sparks rises into the dark."
+  ]
+ },
+ "icons/r_33": {
+  "text": [
+   "Many thin, curving golden threads, flowing across the picture from left to right.",
+   "They are bright yellow at the lower right and fade to dark brown toward the top.",
+   "Small golden specks float above them."
+  ]
+ },
+ "icons/r_46": {
+  "text": [
+   "Ground covered in flat, smooth, blue stones.",
+   "The stones are different sizes, with dark gaps between them.",
+   "The large one at the top has a short crack in its edge and a faint spiral on its surface."
+  ]
+ },
+ "icons/red_31": {
+  "text": [
+   "The inside of a huge, open mouth, seen from the front.",
+   "Long, curved, yellowish fangs grow from red gums at the top and the bottom.",
+   "Behind them is a thick, dark red, shiny tongue, and the rest is black."
+  ]
+ },
+ "icons/sffi_02": {
+  "text": [
+   "Bright blue, glowing smoke or lightning shooting out of the end of a gray metal pipe.",
+   "The pipe is at the lower left, with a cracked, open end.",
+   "The blue light spreads to the upper right and splits into branching strands.",
+   "The background is dark blue and black."
+  ]
+ },
+ "icons/spawn_b_01": {
+  "text": [
+   "A heap of shiny, round, golden-brown bulbs of different sizes.",
+   "The largest is at the upper left, with cracks near its bottom.",
+   "Tiny ones and broken pieces lie below it.",
+   "Yellow-green light shines at the lower right."
+  ]
+ },
+ "icons/storm": {
+  "text": [
+   "White lightning flashing down from a glowing white cloud.",
+   "The bolts zigzag and split as they come down.",
+   "Blue-green light surrounds them, and the corners of the picture are black."
+  ]
+ },
+ "icons/violet_07": {
+  "text": [
+   "A beam of white and purple light hitting the ground from the upper right.",
+   "The ground at the lower left breaks apart into black pieces, with white light in the cracks.",
+   "Some of the pieces fly into the air."
+  ]
+ },
+ "icons/violet_24": {
+  "text": [
+   "A thick stream of pale blue water, pouring straight down the middle of the picture.",
+   "It widens where it hits the bottom.",
+   "Large drops fall on both sides of it, and the background is dark."
+  ]
+ },
+ "icons/violet_24_modified": {
+  "text": [
+   "A thick stream of orange-gold liquid, pouring straight down the middle of the picture.",
+   "It widens where it hits the bottom.",
+   "Large drops fall on both sides of it, and the background is dark."
+  ]
+ },
+ "icons/violet_25": {
+  "text": [
+   "A large, curved, purple claw or fang, pointing down to the left.",
+   "Its surface is cracked.",
+   "Thick blue slime drips from its lower edge in long drops.",
+   "The background is black."
+  ]
+ },
+ "icons/violet_27": {
+  "text": [
+   "A ball of bright pink light with a nearly white center, inside a round net of purple strands.",
+   "The strands are broken and uneven.",
+   "Dark purple bands swirl around it all."
+  ]
+ },
+ "icons/violet_29": {
+  "text": [
+   "A glowing, open hand reaching out from the lower left, with its fingers spread wide.",
+   "The fingertips are long, rounded and nearly white, and the arm is bright pink.",
+   "The background is dark purple."
+  ]
+ },
+ "icons/yellow_09": {
+  "text": [
+   "A bright yellow streak of light, winding in rounded bends from the upper right to the lower left.",
+   "Thick clouds surround it, yellow near the light and dark orange-brown farther away."
+  ]
+ },
+ "icons/yellow_47": {
+  "text": [
+   "The skull of a huge, meat-eating dinosaur, facing right with its jaws wide open.",
+   "Rows of sharp, curved teeth line both jaws.",
+   "The bone is cream-colored, with large holes behind the snout.",
+   "More bones show in the dark behind it, with red-brown light below."
+  ]
+ }
+}

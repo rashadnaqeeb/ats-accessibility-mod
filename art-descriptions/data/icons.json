@@ -16,9 +16,9 @@
  },
  "icons/176_b": {
   "text": [
-   "A tilted, dark brown wooden bowl of thick, cream-colored porridge.",
-   "A wooden spoon stands in it.",
-   "The bowl's rim is chipped, and porridge drips over the front edge into puddles beside the bowl."
+   "A tilted, dark brown wooden bowl of thick, cream-colored liquid.",
+   "A wooden handle sticks up out of it.",
+   "The bowl's rim is chipped, and the liquid drips over the front edge into puddles beside the bowl."
   ]
  },
  "icons/194_b": {
@@ -71,8 +71,8 @@
  },
  "icons/BagsAndBoxes_60": {
   "text": [
-   "An old, orange-brown leather backpack with a large hole torn in its side.",
-   "The hole shows that the bag is empty.",
+   "An old, orange-brown leather backpack, seen from the side.",
+   "A wide shoulder strap hangs at the left, next to a large, dark hollow in the bag.",
    "The flap on top is ripped along its edge, and a short piece of cream-colored cord hangs at the front.",
    "The background is dark blue."
   ]
@@ -147,7 +147,7 @@
   "text": [
    "A round wooden disc with a picture of a tree on it.",
    "The tree has a wide, rounded, bright green crown, a thick brown trunk, and roots that spread out at the bottom.",
-   "The wood behind it is orange-brown, with a lighter rim."
+   "The wood behind it is orange-brown, with a pale band around it and a darker brown rim."
   ]
  },
  "icons/ForestIcons_35_b": {
@@ -159,17 +159,18 @@
  },
  "icons/Grove_icon": {
   "text": [
-   "A round building of reddish-brown wood with a domed roof.",
-   "Bands of pale cloth and blue metal go around and over the dome, and green plants grow on its top.",
-   "The building stands on thick posts made from tree trunks, with their bark on and their pale ends cut to points.",
-   "Between the posts it is open and dark."
+   "A small wooden building with a high domed roof.",
+   "The dome is made of ragged layers of shingles, pale at the bottom and rusty orange above, with blue metal bands over it and green plants on top.",
+   "It rests on heavy, reddish logs with pale, pointed ends that stick out at the corners.",
+   "Thick tree stumps hold up the corners, with their roots spread over the ground."
   ]
  },
  "icons/Herb Garden_icon": {
   "text": [
-   "An open shelter with a wide, peaked roof and no walls.",
+   "A low wooden shelter with a wide, peaked roof and an open front.",
    "The roof is covered in pale brown shingles, with thick, red-brown logs along its ridge and edges and blue metal caps on the corners.",
-   "Dark posts hold it up.",
+   "A pale, carved animal head hangs under the front end of the top log.",
+   "Dark posts stand at the front corners.",
    "In front, a patterned green cloth hangs over a small wooden frame."
   ]
  },
@@ -196,7 +197,8 @@
  },
  "icons/Icon_Cornerstone_BloodPriceContract": {
   "text": [
-   "A torn piece of cream-colored parchment on a bright red background.",
+   "A torn piece of cream-colored parchment on a dark red background.",
+   "Streaks of bright red run down from its torn edges.",
    "Its top edge curls over, showing brown lines drawn in curves and triangles.",
    "Below the curl, a line of strange, angular letters is written in dark red."
   ]
@@ -236,8 +238,8 @@
   "text": [
    "A fat, green frog-like person shown from the belly up, looking to the right.",
    "They have a wide, closed mouth, a dark eye with red skin around it, and a large, pale green belly.",
-   "A blue-green cap covers the top of their head.",
-   "One hand holds a brown wooden stick."
+   "One blue-green hand, with thick, round-tipped fingers, is held flat against their forehead, above the eyes.",
+   "The other hand holds a thick wooden stick."
   ]
  },
  "icons/Icon_Cornerstone_CrystalCathode": {
@@ -301,7 +303,7 @@
   "text": [
    "A wooden cart on small metal wheels, standing on a dirt road.",
    "It has a blue-gray metal frame, and it is piled high with full, cream-colored sacks.",
-   "At the front is a machine with pointed metal legs that pulls the cart.",
+   "Metal machinery fills the front of the frame, with a long, pointed metal leg reaching down to the road.",
    "A misty green forest stands behind."
   ]
  },
@@ -330,8 +332,9 @@
  "icons/Icon_Cornerstone_MistPiercers": {
   "text": [
    "A person with dark blue skin and long, white hair, shown from the shoulders up.",
-   "A wide, pointed green hood hides the top of their face.",
-   "Under its edge is a large, round goggle with a golden rim over one eye.",
+   "A wide green hat hides the top of their face.",
+   "Raised ribs run down the hat, and each ends in a point at its edge.",
+   "Under the hat is a large, round goggle with a golden rim over one eye.",
    "A dark blue scarf is wrapped around their neck, and pale blue mist fills the background."
   ]
  },
@@ -339,6 +342,7 @@
   "text": [
    "A green-skinned hand carving a block of gray stone.",
    "The hand grips a metal chisel, and white chips fly from its point.",
+   "A wooden mallet is just above the chisel, at the top of the picture.",
    "The top of the block has a carved border, and angular letters are cut into its side.",
    "The arm has a dark blue-green sleeve with a gold edge."
   ]
@@ -446,7 +450,7 @@
    "A small open shelter with a curved roof, shaped like half a barrel lying on its side.",
    "The roof is made of bright red boards with dark bands across them, and it stands on short wooden posts.",
    "On its left, a patterned, cream and green cloth is stretched over a wooden frame.",
-   "A green bucket stands on the ground beside it."
+   "A round green pot stands on the ground under the front of the roof."
   ]
  },
  "icons/PrehistoricIcon_102_b": {
@@ -538,7 +542,7 @@
  },
  "icons/SGI_65": {
   "text": [
-   "A large, square block of pale gray stone with two smaller blocks beside it.",
+   "A large, square block of pale gray stone with one smaller block beside it on the left.",
    "A metal chisel leans against the front of the large block.",
    "A heavy hammer with a wooden handle and a stone head lies on the ground next to it."
   ]
@@ -546,7 +550,7 @@
  "icons/SGI_82": {
   "text": [
    "Three armed riders on a hillside at sunset, seen as dark outlines.",
-   "The nearest one is the largest, in a pointed helmet, with a shield on their back and an axe raised above their head.",
+   "The nearest one is the largest, in a pointed helmet, with an axe raised above their head.",
    "A second rider is on the left, and a third, with a horned helmet, is far behind on the right.",
    "The sky is dark orange, with yellow light near the ground."
   ]
@@ -611,7 +615,7 @@
  "icons/ScrollsAndBooks_98": {
   "text": [
    "An unrolled parchment scroll with curled ends and ragged edges.",
-   "A triangle with circles inside it is drawn in the middle in faint red-brown lines, with rows of tiny writing below.",
+   "A triangle with curved lines inside it is drawn in the middle in faint red-brown lines, with rows of tiny writing below.",
    "A purple glow surrounds the scroll."
   ]
  },
@@ -633,7 +637,8 @@
   "text": [
    "A small wooden shed with a rounded roof of green shingles and a wide, open, arched front.",
    "Tools and barrels stand inside and around it.",
-   "On its left, a patterned, cream and green cloth hangs between the shed and a wooden rail, with sacks on the ground underneath."
+   "On its left, a patterned, cream and green cloth awning sticks out from the side wall, with sacks on the ground underneath.",
+   "A low wooden rail stands past it."
   ]
  },
  "icons/SpellBookPage09_07": {
@@ -647,7 +652,7 @@
   "text": [
    "A fat orange sack covered in rough stitches and patches, leaning to the left.",
    "Yellow cord ties its neck shut.",
-   "Beside it on the ground lie two gray stone rings and a small gray rock."
+   "Beside it on the ground lie a gray stone ring, a flat, round gray stone and a small gray rock."
   ]
  },
  "icons/SpellBookPage09_98": {
@@ -659,7 +664,7 @@
  },
  "icons/TradingIcons_02": {
   "text": [
-   "A small, open sack of light brown cloth, full of brown spice.",
+   "A small, open sack of light brown cloth, with dark brown grains showing inside.",
    "The top edge is rolled down and stitched.",
    "A thick white rope is tied around the sack and knotted in front.",
    "A dark blue-green glow surrounds it."
@@ -669,7 +674,7 @@
   "text": [
    "Stacks of gold coins.",
    "The tallest stack is at the back, with a shorter one in front of it.",
-   "On the left are two more coins stacked together and a few lying loose.",
+   "On the left is a low stack of three coins, with a few lying loose behind it.",
    "The background is dark gray and purple."
   ]
  },
@@ -711,8 +716,8 @@
  },
  "icons/TrophyIcons_75_b": {
   "text": [
-   "A single gold coin standing on its edge, with nothing stamped on it.",
-   "Its face is smooth and glows bright yellow, and its raised rim is a little chipped.",
+   "A single gold coin tilted to show its face, with nothing stamped on it.",
+   "The metal is smooth and glows bright yellow, and its raised rim is a little chipped.",
    "The background is brown."
   ]
  },
@@ -808,7 +813,7 @@
   "text": [
    "A dark red leather book with gold edges.",
    "A purple gem is set in its cover, inside a gold ring with three curling points.",
-   "Gold clasps curve around the open side.",
+   "Short gold bands curve around the spine.",
    "A bright purple glow surrounds the book."
   ]
  },

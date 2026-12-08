@@ -84,6 +84,9 @@ namespace ATSAccessibility.Looks {
 				case EffectModel effect: return OfEffect(effect);
 				case PerkState perk: return Of(GameData.Effect(perk.name));
 				case PerkDetails perk: return Of(perk.Effect);
+				case ISeasonalEffectModel _:
+				case SeasonalEffectState _:
+				case SeasonalEffect _: return OfIcon(SeasonalEffectRenderer.Model(thing)?.Icon);
 				case BuildingMetaRewardModel reward: return Of(reward.building);
 				case EssentialBuildingMetaRewardModel reward: return Of(reward.building);
 				case RaceMetaRewardModel reward: return Of(reward.race);
@@ -108,11 +111,12 @@ namespace ATSAccessibility.Looks {
 			}
 		}
 
-		// The picture on a cornerstone, by the name of its sprite. Without one, something given looks
-		// as the thing itself does.
+		// The picture on a cornerstone, perk or forest mystery, by the name of its sprite.
+		private static string OfIcon(Sprite icon) => icon != null ? Said("icons/" + icon.name) : null;
+
+		// An effect whose picture is not described, but gives a thing, looks as the thing does.
 		private static string OfEffect(EffectModel effect) {
-			var icon = effect.GetIcon();
-			string picture = icon != null ? Said("icons/" + icon.name) : null;
+			string picture = OfIcon(effect.GetIcon());
 			if (picture != null) return picture;
 			switch (effect) {
 				case GoodsEffectModel goods: return Of(goods.good);

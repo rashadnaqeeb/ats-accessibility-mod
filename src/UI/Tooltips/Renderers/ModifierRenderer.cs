@@ -88,7 +88,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		// The model behind any of them: a settlement's state and a world map field's entry
 		// (name and type) both name their model.
-		private static ISeasonalEffectModel Model(object thing) {
+		internal static ISeasonalEffectModel Model(object thing) {
 			string name;
 			switch (thing) {
 				case SeasonalEffectState state: name = state.model; break;

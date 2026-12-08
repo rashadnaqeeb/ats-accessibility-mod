@@ -1,0 +1,397 @@
+{
+ "icons/200_b": {
+  "text": [
+   "A steep heap of reddish-brown powder on a square, yellowish sheet of paper or cloth.",
+   "A small metal spoon lies in front of it.",
+   "The background is black."
+  ]
+ },
+ "icons/8108_b": {
+  "text": [
+   "A barrel of orange-brown wood, standing upright.",
+   "Three wide bands of pale gray metal go around it, at the top, the middle and the bottom.",
+   "The wooden lid lies a little below the rim."
+  ]
+ },
+ "icons/8225_b": {
+  "text": [
+   "A fat, blue-green cloth sack, tied at the neck with a strip of brown cloth.",
+   "A row of brown stitches runs up its right side.",
+   "Above the knot the loose cloth spreads out.",
+   "The background is black."
+  ]
+ },
+ "icons/BagsAndBoxes_10": {
+  "text": [
+   "A small brown pouch on a wide brown leather belt that runs diagonally behind it.",
+   "The pouch has a wide flap with slanted sides, a straight lower edge and a light brown border, closed with a round metal button."
+  ]
+ },
+ "icons/BagsAndBoxes_100": {
+  "text": [
+   "A closed wooden chest with a rounded lid.",
+   "The boards are golden brown, and pale metal strips cover every edge and go over the lid.",
+   "A square metal plate with a keyhole is on the front."
+  ]
+ },
+ "icons/BagsAndBoxes_19": {
+  "text": [
+   "A small, gray-green shoulder bag, tilted to the left.",
+   "Its wide front flap closes with a round white button, and a strap hangs in a loop on the left.",
+   "The background is black and dark blue."
+  ]
+ },
+ "icons/BagsAndBoxes_22": {
+  "text": [
+   "A square, orange-brown leather pouch.",
+   "Its pointed front flap has a wide yellow border and a round yellow button.",
+   "A few dark stitches mend the lower right side."
+  ]
+ },
+ "icons/BagsAndBoxes_66": {
+  "text": [
+   "A wide brown leather bag with a large, rounded flap over the front.",
+   "A dark strap runs over the flap and fastens with a square metal buckle.",
+   "A few stitches mend the flap's lower edge."
+  ]
+ },
+ "icons/BagsAndBoxes_75": {
+  "text": [
+   "A closed, bright green wooden chest, seen from the front.",
+   "A heavy frame of pale gray-green metal covers its corners and runs across the middle.",
+   "A large, pointed metal stud sticks out on each side, and a six-sided lock with a keyhole hangs in the center."
+  ]
+ },
+ "icons/BagsAndBoxes_76": {
+  "text": [
+   "A closed chest with a bright pink wooden lid and a dark purple front.",
+   "A heavy frame of light blue metal covers its corners and runs across the middle.",
+   "The frame has a large spiral on each side.",
+   "In the center is a keyhole plate shaped like pointed leaves."
+  ]
+ },
+ "icons/BagsAndBoxes_77": {
+  "text": [
+   "A closed brown wooden chest, seen from the front.",
+   "A heavy frame of blue-gray metal covers its corners and runs across the middle.",
+   "A round metal stud sits on each side, and a large, plain lock with a keyhole is in the center."
+  ]
+ },
+ "icons/BagsAndBoxes_98": {
+  "text": [
+   "A low, square box of pinkish-red boards, with white metal along its edges.",
+   "A square white handle stands up from the middle of the lid.",
+   "The background is dark purple."
+  ]
+ },
+ "icons/BlueLootBox_17_b": {
+  "text": [
+   "A small knife with a narrow, sharp steel blade pointing to the upper right.",
+   "Reddish-brown leather is wrapped around its thick handle, which ends in a round metal cap.",
+   "The background is dark green."
+  ]
+ },
+ "icons/Explorers Lodge_icon": {
+  "text": [
+   "A dark wooden house with a steep, uneven roof of red and brown shingles.",
+   "Rough logs lie across the roof, and several of them cross at one point near the middle.",
+   "Long, pale, curved spikes stick out from the ridge and both ends of the house.",
+   "Short wooden steps lead up to the front."
+  ]
+ },
+ "icons/MiningIcons_38_b": {
+  "text": [
+   "Three heavy bars of pale, gray-green metal or stone, with two side by side and the third on top.",
+   "They have slanted sides and smooth, flat tops.",
+   "The background is dark green."
+  ]
+ },
+ "icons/NecromancerIcons_17_b": {
+  "text": [
+   "A large, curved animal tooth or horn, with its sharp tip pointing to the lower left.",
+   "Zigzag lines and a group of small dots are carved into it.",
+   "Orange-brown leather cord is wrapped around its thick end, with two loose ends hanging down."
+  ]
+ },
+ "icons/Order_Generic 2": {
+  "text": [
+   "A rolled-up parchment scroll lying on a table, sealed with red wax.",
+   "Under it is an open sheet covered in writing.",
+   "A green ink bottle with a white feather pen stands at the lower right, and a few gold coins lie at the lower left."
+  ]
+ },
+ "icons/SGI_113": {
+  "text": [
+   "A brass sextant, an instrument for measuring angles, standing upright.",
+   "Its lower edge is a wide curve with marks along it.",
+   "A long arm goes up from the curve to a round mirror at the top.",
+   "A small, dark red telescope is fixed across the arm.",
+   "The background is black."
+  ]
+ },
+ "icons/ScrollsAndBooks_10": {
+  "text": [
+   "A pale pink card with a torn lower edge.",
+   "A triangle pointing down is drawn in the middle, with a dot inside it and four dots above it.",
+   "Curling lines decorate the corners.",
+   "A bright pink glow surrounds the card."
+  ]
+ },
+ "icons/ScrollsAndBooks_23": {
+  "text": [
+   "A thick stack of cream-colored papers, with one corner pointing toward the viewer.",
+   "Dark handwriting covers the top sheet.",
+   "A round, orange-red wax seal and a short ribbon hold the front corner."
+  ]
+ },
+ "icons/ScrollsAndBooks_60": {
+  "text": [
+   "The lower left corner of a sheet of cream-colored paper, seen close up.",
+   "The corner curls up.",
+   "A border of large, thin spirals is drawn along the bottom, with a few dark, scribbled words above it."
+  ]
+ },
+ "icons/ScrollsAndBooks_68": {
+  "text": [
+   "A rolled-up, cream-colored scroll lying diagonally.",
+   "Dark brown cord is wrapped around its middle, and bright blue-green leaves stick out from behind it.",
+   "The background is dark blue-green."
+  ]
+ },
+ "icons/ScrollsAndBooks_88": {
+  "text": [
+   "A rolled-up bundle of brown paper, pinched together in the middle by a bright red ribbon.",
+   "A round, golden-yellow seal is fixed above the ribbon, and the ribbon's two ends hang down.",
+   "The background is dark gray."
+  ]
+ },
+ "icons/ScrollsAndBooks_94": {
+  "text": [
+   "A worn, blue-gray book with a golden axe on its cover.",
+   "The axe has two blades and stands upright.",
+   "The cover's edges are cracked, and a loose page sticks out at the side.",
+   "The background is dark purple."
+  ]
+ },
+ "icons/ScrollsAndBooks_add_008_b": {
+  "text": [
+   "A thick, bright blue book with a dark bird with spread wings on its cover.",
+   "Fine, pale cracks run through the cover around the bird.",
+   "Cream-colored pieces protect two corners.",
+   "A pink ribbon hangs out from between the pages."
+  ]
+ },
+ "icons/SpellBookPage09_66": {
+  "text": [
+   "Glowing, blue-green smoke pouring out of a heap of brown, rounded lumps at the lower right.",
+   "The smoke streams to the upper left in wide, wavy strands.",
+   "Dark bits fly out with it.",
+   "The background is dull blue, with a patch of yellow-green ground at the bottom."
+  ]
+ },
+ "icons/TradingIcons_139_b": {
+  "text": [
+   "A thick coil of smooth, light yellow rope, lying flat.",
+   "One loose end hangs down at the right and curves toward the front.",
+   "The background is black."
+  ]
+ },
+ "icons/TrophyIcons_111_b": {
+  "text": [
+   "A round, orange-brown badge with a golden dagger across it.",
+   "The dagger's blade is short, wide and nicked, and it points to the lower left.",
+   "The badge has a pale ring just inside its edge."
+  ]
+ },
+ "icons/TrophyIcons_add_007_b": {
+  "text": [
+   "A flat, golden metal lightning bolt, pointing to the lower left.",
+   "It is orange at the top and bright yellow toward the tip.",
+   "The background is dark red."
+  ]
+ },
+ "icons/WitchCraftIcons_106_b": {
+  "text": [
+   "A round stone charm with a large, bright blue eye in the middle.",
+   "Spirals and ridges are carved around the eye, and curved spikes of different sizes stick out from the edge.",
+   "A ring at the top is for hanging it up.",
+   "The background is dark blue-green."
+  ]
+ },
+ "icons/artifact_07_b": {
+  "text": [
+   "A carved wooden mask with two glowing blue eyes.",
+   "It is made of rough brown boards, narrow at the chin and wide at the top.",
+   "One strap of gray metal goes over its forehead, and another, shaped like an upside-down V, crosses the face below the eyes.",
+   "Blue feathers or leaves stick out below it."
+  ]
+ },
+ "icons/axe_b_04": {
+  "text": [
+   "A heavy axe with a wide, pale, curved blade pointing to the right.",
+   "The back of its dark gray head is shaped like a square hammer.",
+   "The handle is orange-brown wood with a metal band around it.",
+   "The background is dark red."
+  ]
+ },
+ "icons/en_craft_55": {
+  "text": [
+   "A short, round, dark gray metal tin, closed with a lid.",
+   "A light brown square of paper is stuck on the lid.",
+   "The rim is pale and chipped, and there are small holes in the side.",
+   "The background is black."
+  ]
+ },
+ "icons/en_craft_73": {
+  "text": [
+   "A joint between two thick wooden beams, seen close up.",
+   "One beam lies flat, and the other goes straight down from it.",
+   "A gray metal bracket with two round bolts covers the place where they meet."
+  ]
+ },
+ "icons/en_craft_79": {
+  "text": [
+   "The torn corner of a bright blue sheet of paper covered in thin white lines.",
+   "The lines form boxes with scribbled notes, and part of a drawing.",
+   "A second, darker sheet lies underneath.",
+   "The background is black."
+  ]
+ },
+ "icons/engeniring_57_b": {
+  "text": [
+   "The corner of a thick, pale wooden frame with thin wooden bars across its opening.",
+   "The gaps between the bars are black."
+  ]
+ },
+ "icons/engeniring_59_b": {
+  "text": [
+   "A set of small metal tools held in loops on a pink leather case.",
+   "There are three blades of different shapes, one with a ring at its end and one with a yellow handle.",
+   "Two smaller metal tools are at the lower right.",
+   "The background is black."
+  ]
+ },
+ "icons/ff_03_b": {
+  "text": [
+   "A brown leather strap running diagonally, with a heavy gray metal buckle on it.",
+   "The buckle has a notch in its top and a round rivet in the middle.",
+   "Above it, a light brown leather piece is riveted to the strap."
+  ]
+ },
+ "icons/fishing_17_b": {
+  "text": [
+   "A net of thin, pale brown cords, crossing in diamond shapes.",
+   "Small, rounded knots hold the cords together where they cross.",
+   "The background is dark blue-green."
+  ]
+ },
+ "icons/fishing_47_b": {
+  "text": [
+   "The skeleton of a strange, small creature, curled around with its head at the lower right.",
+   "The skull is large, with a pointed snout, a round eye hole and a sharp horn on top.",
+   "Behind it are curved ribs and a long, thin tail of bones that ends at the top.",
+   "The background is dark purple."
+  ]
+ },
+ "icons/flask_b_01": {
+  "text": [
+   "An orange-red flask made from a gourd, round at the bottom and narrow in the middle.",
+   "A cork closes its bent neck.",
+   "Brown cord is tied around the narrow part and hangs down the right side.",
+   "The background is dark pink and brown."
+  ]
+ },
+ "icons/folder_b": {
+  "text": [
+   "A flat, dark brown leather folder with gold strips along its top and bottom.",
+   "A large golden clasp reaches over it from the right side.",
+   "The clasp has curved, hooked points, and a ring with a pointed, diamond-shaped stud in it.",
+   "The background is dark blue."
+  ]
+ },
+ "icons/ice_stone_b": {
+  "text": [
+   "A large, bright blue gem with flat, cut sides, wide at the top and pointed at the bottom.",
+   "It is dark blue near the top and light blue near the tip.",
+   "Paler patches show in the middle.",
+   "The background is black and dark blue."
+  ]
+ },
+ "icons/ni_b_05": {
+  "text": [
+   "A shovel pointing to the upper right.",
+   "It has a wide, rounded, light gray metal blade and an orange-brown wooden handle.",
+   "The background is dark green."
+  ]
+ },
+ "icons/pirates_04": {
+  "text": [
+   "An old treasure map with torn edges, with a compass lying on its corner.",
+   "Green patches of land are drawn on the yellowed paper, and one is marked with a large, dark red X.",
+   "The compass is round and silver, with a red and blue needle."
+  ]
+ },
+ "icons/pirates_16": {
+  "text": [
+   "A heavy metal tool head on a yellow-brown wooden handle.",
+   "Two long, curved spikes stick out from the head in opposite directions, with a shorter one between them.",
+   "A blunt, round point is in the middle.",
+   "The background is dark green."
+  ]
+ },
+ "icons/scroll_09_b": {
+  "text": [
+   "A rolled-up, cream-colored scroll in a dark brown leather sleeve.",
+   "The sleeve covers its middle and is laced shut with pale cord.",
+   "The ends of the paper are ragged.",
+   "Small golden specks float in the dark brown background."
+  ]
+ },
+ "icons/scroll_11_b": {
+  "text": [
+   "A long page of old, cream-colored paper, filled with two columns of small black handwriting.",
+   "A signature and a dark red wax seal are at the lower right.",
+   "The edges of the page are cracked, and there is an ink blot at the top left."
+  ]
+ },
+ "icons/sickle_b_01": {
+  "text": [
+   "A sickle with a thin, pale blue steel blade, curved in a large half circle.",
+   "The blade narrows to a sharp point.",
+   "The short, rounded handle is orange-brown wood.",
+   "The background is black."
+  ]
+ },
+ "icons/staff_04_b": {
+  "text": [
+   "A long-handled tool with a short, hooked blade.",
+   "The blade is black, with curling patterns and a border in pale gold.",
+   "The handle is dark red.",
+   "The background is dark gray."
+  ]
+ },
+ "icons/teeth_b_01": {
+  "text": [
+   "A necklace of large, curved, yellowish animal teeth on a brown cord.",
+   "The teeth are different sizes, and most hang with their points down.",
+   "One thick tooth is bent into a U, with its point up, and is tied on with knots at both ends.",
+   "A second string of smaller teeth shows behind it."
+  ]
+ },
+ "icons/tin_tube_b": {
+  "text": [
+   "A gray metal funnel with a pipe coming out of its bottom.",
+   "The funnel has a thick, dented rim.",
+   "The pipe is made of straight pieces joined at sharp angles, and it goes to the right and then up.",
+   "The background is black."
+  ]
+ },
+ "icons/tongs_b_01": {
+  "text": [
+   "A pair of heavy metal tongs, seen close up.",
+   "The wide, curved jaws close together into a ring.",
+   "A round bolt joins them at the upper right, where the two handles begin.",
+   "The metal is pale and worn, and the background is black and dark purple."
+  ]
+ }
+}

@@ -6,7 +6,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 
 - All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
 - Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.
-- F2 describes what things look like: buildings, villagers, goods, cornerstones, traders, world events and more, in menus and on the maps. Alt+F2 does it for the scanner. These descriptions are in English only for now.
+- F2 describes what things look like: buildings, villagers, goods, cornerstones, forest mysteries, traders, world events and more, in menus and on the maps. Alt+F2 does it for the scanner. These descriptions are in English only for now.
 - In a settlement, Tab from the map reaches the build menu, pending rewards, stats, species, goods and windows. This replaces F1, F2 and F3.
 - On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
 - Treeviews suck mode, in the settings under General, turns groups that open and close into submenus you move in and out of.

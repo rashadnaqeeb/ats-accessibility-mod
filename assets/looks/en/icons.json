@@ -1,4 +1,11 @@
 {
+	"07_b": {
+		"text": [
+			"A hollow piece of a branch or small log, with its open end toward the viewer at the upper right.",
+			"The wall of the log is thin and cracked in several places, and the inside is dark.",
+			"Rough, rounded patches of orange-brown bark cover the outside."
+		]
+	},
 	"121_b": {
 		"text": [
 			"A wide-brimmed brown felt hat, tilted to one side.",
@@ -16,15 +23,22 @@
 	},
 	"176_b": {
 		"text": [
-			"A tilted, dark brown wooden bowl of thick, cream-colored porridge.",
-			"A wooden spoon stands in it.",
-			"The bowl's rim is chipped, and porridge drips over the front edge into puddles beside the bowl."
+			"A tilted, dark brown wooden bowl of thick, cream-colored liquid.",
+			"A wooden handle sticks up out of it.",
+			"The bowl's rim is chipped, and the liquid drips over the front edge into puddles beside the bowl."
 		]
 	},
 	"194_b": {
 		"text": [
 			"A small bundle of dry, straw-colored leaves, tied together with pale string.",
 			"The broad, pointed leaves hang down to the left, and the cut stalks stick out above the knot."
+		]
+	},
+	"200_b": {
+		"text": [
+			"A steep heap of reddish-brown powder on a square, yellowish sheet of paper or cloth.",
+			"A small metal spoon lies in front of it.",
+			"The background is black."
 		]
 	},
 	"8098_b": {
@@ -34,6 +48,21 @@
 			"The round end of the barrel is on the right, and the left end is out of view."
 		]
 	},
+	"8108_b": {
+		"text": [
+			"A barrel of orange-brown wood, standing upright.",
+			"Three wide bands of pale gray metal go around it, at the top, the middle and the bottom.",
+			"The wooden lid lies a little below the rim."
+		]
+	},
+	"8225_b": {
+		"text": [
+			"A fat, blue-green cloth sack, tied at the neck with a strip of brown cloth.",
+			"A row of brown stitches runs up its right side.",
+			"Above the knot the loose cloth spreads out.",
+			"The background is black."
+		]
+	},
 	"84_b": {
 		"text": [
 			"A fat orange grub, with its head at the lower left and its body narrowing to a point at the upper right.",
@@ -41,10 +70,37 @@
 			"It has a large, round, pale orange eye, and two thick, curved pincers at its mouth."
 		]
 	},
+	"BagsAndBoxes_10": {
+		"text": [
+			"A small brown pouch on a wide brown leather belt that runs diagonally behind it.",
+			"The pouch has a wide flap with slanted sides, a straight lower edge and a light brown border, closed with a round metal button."
+		]
+	},
+	"BagsAndBoxes_100": {
+		"text": [
+			"A closed wooden chest with a rounded lid.",
+			"The boards are golden brown, and pale metal strips cover every edge and go over the lid.",
+			"A square metal plate with a keyhole is on the front."
+		]
+	},
 	"BagsAndBoxes_108": {
 		"text": [
 			"The upper part of a full, grayish-white cloth sack.",
 			"Several turns of cream-colored cord tie its neck shut, and the loose cloth above the cord fans out."
+		]
+	},
+	"BagsAndBoxes_19": {
+		"text": [
+			"A small, gray-green shoulder bag, tilted to the left.",
+			"Its wide front flap closes with a round white button, and a strap hangs in a loop on the left.",
+			"The background is black and dark blue."
+		]
+	},
+	"BagsAndBoxes_22": {
+		"text": [
+			"A square, orange-brown leather pouch.",
+			"Its pointed front flap has a wide yellow border and a round yellow button.",
+			"A few dark stitches mend the lower right side."
 		]
 	},
 	"BagsAndBoxes_26": {
@@ -71,10 +127,53 @@
 	},
 	"BagsAndBoxes_60": {
 		"text": [
-			"An old, orange-brown leather backpack with a large hole torn in its side.",
-			"The hole shows that the bag is empty.",
+			"An old, orange-brown leather backpack, seen from the side.",
+			"A wide shoulder strap hangs at the left, next to a large, dark hollow in the bag.",
 			"The flap on top is ripped along its edge, and a short piece of cream-colored cord hangs at the front.",
 			"The background is dark blue."
+		]
+	},
+	"BagsAndBoxes_66": {
+		"text": [
+			"A wide brown leather bag with a large, rounded flap over the front.",
+			"A dark strap runs over the flap and fastens with a square metal buckle.",
+			"A few stitches mend the flap's lower edge."
+		]
+	},
+	"BagsAndBoxes_75": {
+		"text": [
+			"A closed, bright green wooden chest, seen from the front.",
+			"A heavy frame of pale gray-green metal covers its corners and runs across the middle.",
+			"A large, pointed metal stud sticks out on each side, and a six-sided lock with a keyhole hangs in the center."
+		]
+	},
+	"BagsAndBoxes_76": {
+		"text": [
+			"A closed chest with a bright pink wooden lid and a dark purple front.",
+			"A heavy frame of light blue metal covers its corners and runs across the middle.",
+			"The frame has a large spiral on each side.",
+			"In the center is a keyhole plate shaped like pointed leaves."
+		]
+	},
+	"BagsAndBoxes_77": {
+		"text": [
+			"A closed brown wooden chest, seen from the front.",
+			"A heavy frame of blue-gray metal covers its corners and runs across the middle.",
+			"A round metal stud sits on each side, and a large, plain lock with a keyhole is in the center."
+		]
+	},
+	"BagsAndBoxes_98": {
+		"text": [
+			"A low, square box of pinkish-red boards, with white metal along its edges.",
+			"A square white handle stands up from the middle of the lid.",
+			"The background is dark purple."
+		]
+	},
+	"Barbarian_icons_67_b": {
+		"text": [
+			"Thick, pointed tufts of brown fur, seen close up.",
+			"They lie over each other in layers, light brown at the upper right and darker toward the lower left, with dark red-brown tufts showing behind the edges.",
+			"The background is black."
 		]
 	},
 	"Blackberry_01_b": {
@@ -82,6 +181,19 @@
 			"Two thick clusters of round, shiny berries, side by side.",
 			"The berries are blue and purple at the top and bright pink at the bottom.",
 			"Bright green leaves stick out behind them."
+		]
+	},
+	"BlueLootBox_17_b": {
+		"text": [
+			"A small knife with a narrow, sharp steel blade pointing to the upper right.",
+			"Reddish-brown leather is wrapped around its thick handle, which ends in a round metal cap.",
+			"The background is dark green."
+		]
+	},
+	"BlueLootBox_32_b": {
+		"text": [
+			"A large, full, pink cloth sack.",
+			"A pale gray cord ties its neck shut in a loose bow, and the loose end of the cloth folds over to the right."
 		]
 	},
 	"BlueLootBox_34_b": {
@@ -120,6 +232,14 @@
 			"Thick blue pipes run from the tank up to the roof, and small barrels stand on the ground in front."
 		]
 	},
+	"Explorers Lodge_icon": {
+		"text": [
+			"A dark wooden house with a steep, uneven roof of red and brown shingles.",
+			"Rough logs lie across the roof, and several of them cross at one point near the middle.",
+			"Long, pale, curved spikes stick out from the ridge and both ends of the house.",
+			"Short wooden steps lead up to the front."
+		]
+	},
 	"ForestIcons_100_b": {
 		"text": [
 			"A lumpy, light brown growth made of several rounded swellings joined together.",
@@ -147,7 +267,7 @@
 		"text": [
 			"A round wooden disc with a picture of a tree on it.",
 			"The tree has a wide, rounded, bright green crown, a thick brown trunk, and roots that spread out at the bottom.",
-			"The wood behind it is orange-brown, with a lighter rim."
+			"The wood behind it is orange-brown, with a pale band around it and a darker brown rim."
 		]
 	},
 	"ForestIcons_35_b": {
@@ -157,19 +277,27 @@
 			"The upper right corner of the sheet is folded, and a thin brown line runs around the edge."
 		]
 	},
+	"ForestIcons_46_b": {
+		"text": [
+			"Three clusters of shiny orange berries, hanging from thin green stems.",
+			"Long, narrow green leaves grow above them.",
+			"Behind them is a dim golden glow."
+		]
+	},
 	"Grove_icon": {
 		"text": [
-			"A round building of reddish-brown wood with a domed roof.",
-			"Bands of pale cloth and blue metal go around and over the dome, and green plants grow on its top.",
-			"The building stands on thick posts made from tree trunks, with their bark on and their pale ends cut to points.",
-			"Between the posts it is open and dark."
+			"A small wooden building with a high domed roof.",
+			"The dome is made of ragged layers of shingles, pale at the bottom and rusty orange above, with blue metal bands over it and green plants on top.",
+			"It rests on heavy, reddish logs with pale, pointed ends that stick out at the corners.",
+			"Thick tree stumps hold up the corners, with their roots spread over the ground."
 		]
 	},
 	"Herb Garden_icon": {
 		"text": [
-			"An open shelter with a wide, peaked roof and no walls.",
+			"A low wooden shelter with a wide, peaked roof and an open front.",
 			"The roof is covered in pale brown shingles, with thick, red-brown logs along its ridge and edges and blue metal caps on the corners.",
-			"Dark posts hold it up.",
+			"A pale, carved animal head hangs under the front end of the top log.",
+			"Dark posts stand at the front corners.",
 			"In front, a patterned green cloth hangs over a small wooden frame."
 		]
 	},
@@ -196,7 +324,8 @@
 	},
 	"Icon_Cornerstone_BloodPriceContract": {
 		"text": [
-			"A torn piece of cream-colored parchment on a bright red background.",
+			"A torn piece of cream-colored parchment on a dark red background.",
+			"Streaks of bright red run down from its torn edges.",
 			"Its top edge curls over, showing brown lines drawn in curves and triangles.",
 			"Below the curl, a line of strange, angular letters is written in dark red."
 		]
@@ -236,8 +365,8 @@
 		"text": [
 			"A fat, green frog-like person shown from the belly up, looking to the right.",
 			"They have a wide, closed mouth, a dark eye with red skin around it, and a large, pale green belly.",
-			"A blue-green cap covers the top of their head.",
-			"One hand holds a brown wooden stick."
+			"One blue-green hand, with thick, round-tipped fingers, is held flat against their forehead, above the eyes.",
+			"The other hand holds a thick wooden stick."
 		]
 	},
 	"Icon_Cornerstone_CrystalCathode": {
@@ -301,7 +430,7 @@
 		"text": [
 			"A wooden cart on small metal wheels, standing on a dirt road.",
 			"It has a blue-gray metal frame, and it is piled high with full, cream-colored sacks.",
-			"At the front is a machine with pointed metal legs that pulls the cart.",
+			"Metal machinery fills the front of the frame, with a long, pointed metal leg reaching down to the road.",
 			"A misty green forest stands behind."
 		]
 	},
@@ -330,8 +459,9 @@
 	"Icon_Cornerstone_MistPiercers": {
 		"text": [
 			"A person with dark blue skin and long, white hair, shown from the shoulders up.",
-			"A wide, pointed green hood hides the top of their face.",
-			"Under its edge is a large, round goggle with a golden rim over one eye.",
+			"A wide green hat hides the top of their face.",
+			"Raised ribs run down the hat, and each ends in a point at its edge.",
+			"Under the hat is a large, round goggle with a golden rim over one eye.",
 			"A dark blue scarf is wrapped around their neck, and pale blue mist fills the background."
 		]
 	},
@@ -339,6 +469,7 @@
 		"text": [
 			"A green-skinned hand carving a block of gray stone.",
 			"The hand grips a metal chisel, and white chips fly from its point.",
+			"A wooden mallet is just above the chisel, at the top of the picture.",
 			"The top of the block has a carved border, and angular letters are cut into its side.",
 			"The arm has a dark blue-green sleeve with a gold edge."
 		]
@@ -426,6 +557,27 @@
 			"The smoke drifts to the right and fills half the picture, and glowing blue sparks float in a dark purple sky."
 		]
 	},
+	"MiningIcons_112_b": {
+		"text": [
+			"A group of long, thick crystals pointing to the upper right.",
+			"They are white where the light hits them and bright pink in the shade.",
+			"Small pink specks float in the dark purple background."
+		]
+	},
+	"MiningIcons_38_b": {
+		"text": [
+			"Three heavy bars of pale, gray-green metal or stone, with two side by side and the third on top.",
+			"They have slanted sides and smooth, flat tops.",
+			"The background is dark green."
+		]
+	},
+	"NecromancerIcons_17_b": {
+		"text": [
+			"A large, curved animal tooth or horn, with its sharp tip pointing to the lower left.",
+			"Zigzag lines and a group of small dots are carved into it.",
+			"Orange-brown leather cord is wrapped around its thick end, with two loose ends hanging down."
+		]
+	},
 	"NecromancerIcons_18_b": {
 		"text": [
 			"A rough lump of see-through, orange-gold stone with angular sides.",
@@ -441,12 +593,26 @@
 			"A small yellow ring fastens the cape, and below it the cloak hangs open over a dark lining."
 		]
 	},
+	"NecromancerIcons_79_b": {
+		"text": [
+			"A bright red, shiny human heart, taken out of the body.",
+			"Pale veins branch across its front, and cut tubes stick out at the top and the left side.",
+			"The background is black."
+		]
+	},
+	"Order_Generic 2": {
+		"text": [
+			"A rolled-up parchment scroll lying on a table, sealed with red wax.",
+			"Under it is an open sheet covered in writing.",
+			"A green ink bottle with a white feather pen stands at the lower right, and a few gold coins lie at the lower left."
+		]
+	},
 	"Plantation_icon": {
 		"text": [
 			"A small open shelter with a curved roof, shaped like half a barrel lying on its side.",
 			"The roof is made of bright red boards with dark bands across them, and it stands on short wooden posts.",
 			"On its left, a patterned, cream and green cloth is stretched over a wooden frame.",
-			"A green bucket stands on the ground beside it."
+			"A round green pot stands on the ground under the front of the roof."
 		]
 	},
 	"PrehistoricIcon_102_b": {
@@ -460,6 +626,14 @@
 			"A large green egg, tilted to the right.",
 			"It is bright yellow-green at the top, with pale spots, and darker at the bottom, with dark green spots.",
 			"A blue glow surrounds it."
+		]
+	},
+	"SGI_02": {
+		"text": [
+			"Two people shaking hands, with only their hands and wrists showing.",
+			"Both hands have light skin.",
+			"The person on the left has a pink sleeve, and the one on the right has a green sleeve with a yellow border.",
+			"The background is dark green and brown."
 		]
 	},
 	"SGI_100": {
@@ -477,11 +651,41 @@
 			"Torn green cloth lies underneath."
 		]
 	},
+	"SGI_113": {
+		"text": [
+			"A brass sextant, an instrument for measuring angles, standing upright.",
+			"Its lower edge is a wide curve with marks along it.",
+			"A long arm goes up from the curve to a round mirror at the top.",
+			"A small, dark red telescope is fixed across the arm.",
+			"The background is black."
+		]
+	},
 	"SGI_114": {
 		"text": [
 			"A person standing alone in the street at night, outside a wide open doorway.",
 			"Bright yellow light from the doorway falls across the ground.",
 			"The person is a dark outline facing the light, with a long shadow stretching out behind."
+		]
+	},
+	"SGI_127_modified": {
+		"text": [
+			"A chess knight carved from pale, cream-colored wood or ivory, facing right.",
+			"It is the head and neck of a horse on a round base.",
+			"It stands on a gray surface in front of a dark background."
+		]
+	},
+	"SGI_129": {
+		"text": [
+			"A closed wooden chest standing on sandy ground.",
+			"Its lid and left side are light brown.",
+			"The front is dark red, with a heavy metal lock."
+		]
+	},
+	"SGI_134_modified": {
+		"text": [
+			"A bright purple and white comet falling through a blue-green night sky.",
+			"It comes down from the upper right, with a long, glowing tail.",
+			"Dark fir trees cover the hills below it."
 		]
 	},
 	"SGI_145": {
@@ -507,6 +711,14 @@
 			"A pale cord ties it shut, and the loose end of the cloth hangs over to the right."
 		]
 	},
+	"SGI_165": {
+		"text": [
+			"A large stone face of an old man, seen from the front.",
+			"It has empty black eye holes, heavy brows, a long nose and deep wrinkles.",
+			"The mouth is slightly open under a long mustache that hangs down on both sides.",
+			"The stone is yellowish brown."
+		]
+	},
 	"SGI_25": {
 		"text": [
 			"A large white building with three domes, under a bright blue sky.",
@@ -519,6 +731,14 @@
 			"A closed wooden chest standing on cracked, dusty ground.",
 			"It has a rounded lid, light brown boards, and thick gray metal along every edge.",
 			"A square metal lock with a keyhole is on the front."
+		]
+	},
+	"SGI_48_modified": {
+		"text": [
+			"A family of four standing on a hill, seen as black outlines.",
+			"A man in the middle holds the hand of a child on the left.",
+			"On the right, a woman in a long skirt carries a small child.",
+			"Behind them, a pale sun is low in a blue-green sky."
 		]
 	},
 	"SGI_56": {
@@ -538,7 +758,7 @@
 	},
 	"SGI_65": {
 		"text": [
-			"A large, square block of pale gray stone with two smaller blocks beside it.",
+			"A large, square block of pale gray stone with one smaller block beside it on the left.",
 			"A metal chisel leans against the front of the large block.",
 			"A heavy hammer with a wooden handle and a stone head lies on the ground next to it."
 		]
@@ -546,7 +766,7 @@
 	"SGI_82": {
 		"text": [
 			"Three armed riders on a hillside at sunset, seen as dark outlines.",
-			"The nearest one is the largest, in a pointed helmet, with a shield on their back and an axe raised above their head.",
+			"The nearest one is the largest, in a pointed helmet, with an axe raised above their head.",
 			"A second rider is on the left, and a third, with a horned helmet, is far behind on the right.",
 			"The sky is dark orange, with yellow light near the ground."
 		]
@@ -556,6 +776,20 @@
 			"An old, yellowed map lying on a table, seen from above.",
 			"Brown patches of land are drawn on it, under a grid of thin lines.",
 			"A metal pair of dividers with two sharp points lies open on the left, and a wooden ruler lies on the right."
+		]
+	},
+	"SGI_93": {
+		"text": [
+			"A dark castle at night, with bright green light in its windows.",
+			"A tall, pointed tower with a cross on top stands on the right, and lower roofs with jagged railings stand to its left.",
+			"Green light glows around the bottom of the walls, and gray clouds fill the sky."
+		]
+	},
+	"SGI_95": {
+		"text": [
+			"A tall, pale stone tower under a light blue, cloudy sky.",
+			"The tower is wide at the bottom and gets narrower in steps toward the top.",
+			"It stands on a block of rough rock, and a wall with two large arches runs from it to the left."
 		]
 	},
 	"SGI_addons_182": {
@@ -571,6 +805,21 @@
 			"A thick, bright purple book with a silver triangle on its cover.",
 			"Metal pieces protect its corners, and the torn tip of a page sticks out at the bottom.",
 			"The background is black."
+		]
+	},
+	"ScrollsAndBooks_10": {
+		"text": [
+			"A pale pink card with a torn lower edge.",
+			"A triangle pointing down is drawn in the middle, with a dot inside it and four dots above it.",
+			"Curling lines decorate the corners.",
+			"A bright pink glow surrounds the card."
+		]
+	},
+	"ScrollsAndBooks_23": {
+		"text": [
+			"A thick stack of cream-colored papers, with one corner pointing toward the viewer.",
+			"Dark handwriting covers the top sheet.",
+			"A round, orange-red wax seal and a short ribbon hold the front corner."
 		]
 	},
 	"ScrollsAndBooks_26": {
@@ -608,10 +857,39 @@
 			"The pages are white, and the background is dark gray."
 		]
 	},
+	"ScrollsAndBooks_60": {
+		"text": [
+			"The lower left corner of a sheet of cream-colored paper, seen close up.",
+			"The corner curls up.",
+			"A border of large, thin spirals is drawn along the bottom, with a few dark, scribbled words above it."
+		]
+	},
+	"ScrollsAndBooks_68": {
+		"text": [
+			"A rolled-up, cream-colored scroll lying diagonally.",
+			"Dark brown cord is wrapped around its middle, and bright blue-green leaves stick out from behind it.",
+			"The background is dark blue-green."
+		]
+	},
+	"ScrollsAndBooks_88": {
+		"text": [
+			"A rolled-up bundle of brown paper, pinched together in the middle by a bright red ribbon.",
+			"A round, golden-yellow seal is fixed above the ribbon, and the ribbon's two ends hang down.",
+			"The background is dark gray."
+		]
+	},
+	"ScrollsAndBooks_94": {
+		"text": [
+			"A worn, blue-gray book with a golden axe on its cover.",
+			"The axe has two blades and stands upright.",
+			"The cover's edges are cracked, and a loose page sticks out at the side.",
+			"The background is dark purple."
+		]
+	},
 	"ScrollsAndBooks_98": {
 		"text": [
 			"An unrolled parchment scroll with curled ends and ragged edges.",
-			"A triangle with circles inside it is drawn in the middle in faint red-brown lines, with rows of tiny writing below.",
+			"A triangle with curved lines inside it is drawn in the middle in faint red-brown lines, with rows of tiny writing below.",
 			"A purple glow surrounds the scroll."
 		]
 	},
@@ -620,6 +898,14 @@
 			"A thick, bright blue book with an uneven, worn cover.",
 			"Two raised bands go across the cover, each with five round silver studs.",
 			"The pages are cream-colored, and a light blue bookmark sticks out at the bottom."
+		]
+	},
+	"ScrollsAndBooks_add_008_b": {
+		"text": [
+			"A thick, bright blue book with a dark bird with spread wings on its cover.",
+			"Fine, pale cracks run through the cover around the bird.",
+			"Cream-colored pieces protect two corners.",
+			"A pink ribbon hangs out from between the pages."
 		]
 	},
 	"ScrollsAndBooks_add_009_b": {
@@ -633,7 +919,83 @@
 		"text": [
 			"A small wooden shed with a rounded roof of green shingles and a wide, open, arched front.",
 			"Tools and barrels stand inside and around it.",
-			"On its left, a patterned, cream and green cloth hangs between the shed and a wooden rail, with sacks on the ground underneath."
+			"On its left, a patterned, cream and green cloth awning sticks out from the side wall, with sacks on the ground underneath.",
+			"A low wooden rail stands past it."
+		]
+	},
+	"SpellBook01_07": {
+		"text": [
+			"A bright blue and white comet in a dark blue night sky.",
+			"Its glowing head is at the upper left, and its long tail curves down to the lower right.",
+			"Black fir trees stand below it."
+		]
+	},
+	"SpellBook01_101": {
+		"text": [
+			"Many large, pointed leaves spreading out in a fan.",
+			"Most are yellow-brown, and one near the middle is bright orange-red.",
+			"In front of them is a black, twisted shape with sharp points."
+		]
+	},
+	"SpellBook01_47": {
+		"text": [
+			"A dark, shadowy person with pointed ears and white, glowing eyes, shown from the waist up.",
+			"They lean to the left with their arms held out from their sides.",
+			"A second, fainter figure stands behind them.",
+			"The background is dusty pink and purple."
+		]
+	},
+	"SpellBook01_50": {
+		"text": [
+			"The skull of a bird with a long, sharp, curved beak, facing left.",
+			"It is pale blue-gray, with a large, empty eye socket.",
+			"The bones of the neck continue to the right.",
+			"Below the skull are more long, curved bones, and the background is black."
+		]
+	},
+	"SpellBook01_55": {
+		"text": [
+			"The skull of an animal with its jaws wide open, facing left.",
+			"White-blue light shines inside its mouth and its eye socket.",
+			"The bone is yellowish brown.",
+			"Blue and white light streams upward around it."
+		]
+	},
+	"SpellBook01_62": {
+		"text": [
+			"A huge bat flying in front of a full moon, with its wings spread wide.",
+			"The bat's body is nearly black, and its wings are dark red and purple.",
+			"It has pointed ears and narrow, pale eyes.",
+			"The moon is large and cream-colored, and the sky around it is purple.",
+			"Dark, jagged treetops stick up at the bottom."
+		]
+	},
+	"SpellBook01_98": {
+		"text": [
+			"Two wide, curving streams of light blue light, flowing through the dark.",
+			"They bend to the left and join at the bottom, where the light is brightest.",
+			"Small blue drops fly off to the right."
+		]
+	},
+	"SpellBook06_03": {
+		"text": [
+			"Dark, twisted roots or tentacles rising in front of a glowing green background.",
+			"The largest one bends into a hook at the top, with a curled, pointed tip.",
+			"Thinner, paler ones stand behind it."
+		]
+	},
+	"SpellBook06_06": {
+		"text": [
+			"Three shiny blue balls of different sizes, falling through a dark blue sky.",
+			"The largest is in the middle, with a white glow around it, and the others are small and farther away.",
+			"Rays of white light spread out from the upper right corner."
+		]
+	},
+	"SpellBook06_114": {
+		"text": [
+			"A heap of glowing green rocks or crystals.",
+			"The ones along the top stand upright and shine brightest, and the ones below are rounder and paler.",
+			"Gray-green mist drifts above them in the dark."
 		]
 	},
 	"SpellBookPage09_07": {
@@ -643,11 +1005,113 @@
 			"Smaller leaves show behind it, and glowing specks float in the dark."
 		]
 	},
+	"SpellBookPage09_106": {
+		"text": [
+			"A glowing yellow ball of light with a white center, flying to the lower left.",
+			"A wide trail of yellow light streams out behind it and splits into many thin, curving strands.",
+			"The background is black."
+		]
+	},
+	"SpellBookPage09_14": {
+		"text": [
+			"A leafy green twig with three small clusters of round, white berries.",
+			"The leaves are long and pointed, some light green and others dark green.",
+			"The background is black."
+		]
+	},
+	"SpellBookPage09_16_modified": {
+		"text": [
+			"Blue-green light coming down from above and spreading out toward the bottom.",
+			"Wavy, black streaks cut across it and hide parts of it."
+		]
+	},
+	"SpellBookPage09_22": {
+		"text": [
+			"Three glowing blue drops falling to the lower right, one large and two small.",
+			"Each one is bright blue, with a pattern of round cells inside, and trails thin strands behind it.",
+			"The background is dark blue."
+		]
+	},
+	"SpellBookPage09_29": {
+		"text": [
+			"A heavy, pale brown stone hitting a pool of bright red liquid.",
+			"The stone is rough, wide at the top and narrow at the bottom.",
+			"The red liquid splashes outward in all directions from under it."
+		]
+	},
+	"SpellBookPage09_35": {
+		"text": [
+			"A glowing, bright pink ball with a long tail that goes out to the right, bends up, and curls back to the left at the top.",
+			"The ball is nearly white in the middle.",
+			"Darker red-purple smoke surrounds it, and round drops fall away from it at the lower right."
+		]
+	},
+	"SpellBookPage09_62": {
+		"text": [
+			"A ghostly, blue-green glowing deer, standing in a dark green field.",
+			"It has tall, curved antlers and white eyes.",
+			"Its body points to the left, and its head is turned to face the viewer.",
+			"Its back legs fade away.",
+			"Two fainter deer stand far behind it on the right, and small lights float in the air."
+		]
+	},
+	"SpellBookPage09_64": {
+		"text": [
+			"The dark skeleton of a fish in glowing blue-green water.",
+			"Its head is at the lower left, with a bright, pale eye.",
+			"Its bare ribs and tail point to the upper right.",
+			"Pale bubbles float around it."
+		]
+	},
+	"SpellBookPage09_66": {
+		"text": [
+			"Glowing, blue-green smoke pouring out of a heap of brown, rounded lumps at the lower right.",
+			"The smoke streams to the upper left in wide, wavy strands.",
+			"Dark bits fly out with it.",
+			"The background is dull blue, with a patch of yellow-green ground at the bottom."
+		]
+	},
+	"SpellBookPage09_70": {
+		"text": [
+			"A round lump of pale green, glowing rocks, falling straight down.",
+			"Streams of green light rise from its top.",
+			"Dark bits of rock fly up on both sides of it."
+		]
+	},
+	"SpellBookPage09_71": {
+		"text": [
+			"A bright blue ball of light falling to the lower right, with a wide tail of blue strands streaming out behind it.",
+			"Dark, rounded gaps show inside the ball, between lines of white-blue light.",
+			"The background is dark blue, with small blue dots."
+		]
+	},
+	"SpellBookPage09_81_modified": {
+		"text": [
+			"Golden steam rising from a gap between rocks.",
+			"The gap glows nearly white, and the steam twists upward in thick, curling strands.",
+			"The rocks and the background are the same golden brown, and small sparks float in the air."
+		]
+	},
+	"SpellBookPage09_84": {
+		"text": [
+			"A pale green ghost with a long, screaming face.",
+			"It has two black, oval eyes and a very long, slanted black mouth.",
+			"Its glowing body trails away to the right in ragged strands.",
+			"The background is dark green."
+		]
+	},
+	"SpellBookPage09_93": {
+		"text": [
+			"A round ball of bright pink and purple swirls in a thick golden ring.",
+			"The colors turn in a spiral toward the middle.",
+			"The ring stands on short golden legs, and the background is dark blue."
+		]
+	},
 	"SpellBookPage09_97": {
 		"text": [
 			"A fat orange sack covered in rough stitches and patches, leaning to the left.",
 			"Yellow cord ties its neck shut.",
-			"Beside it on the ground lie two gray stone rings and a small gray rock."
+			"Beside it on the ground lie a gray stone ring, a flat, round gray stone and a small gray rock."
 		]
 	},
 	"SpellBookPage09_98": {
@@ -657,9 +1121,17 @@
 			"Thick brown cord ties the head to a reddish-brown wooden handle."
 		]
 	},
+	"SpellBookPage09_add_001": {
+		"text": [
+			"A glowing, golden-yellow stone with a wicked, grinning face.",
+			"It has slanted, angry eyes and a wide mouth with jagged teeth.",
+			"The stone is pointed at the top and the bottom.",
+			"Three small pieces of stone float around it."
+		]
+	},
 	"TradingIcons_02": {
 		"text": [
-			"A small, open sack of light brown cloth, full of brown spice.",
+			"A small, open sack of light brown cloth, with dark brown grains showing inside.",
 			"The top edge is rolled down and stitched.",
 			"A thick white rope is tied around the sack and knotted in front.",
 			"A dark blue-green glow surrounds it."
@@ -669,7 +1141,7 @@
 		"text": [
 			"Stacks of gold coins.",
 			"The tallest stack is at the back, with a shorter one in front of it.",
-			"On the left are two more coins stacked together and a few lying loose.",
+			"On the left is a low stack of three coins, with a few lying loose behind it.",
 			"The background is dark gray and purple."
 		]
 	},
@@ -678,6 +1150,13 @@
 			"A silver fork with four prongs, pointing to the upper right.",
 			"Its handle is dark red with a metal end.",
 			"The background is dark blue-gray."
+		]
+	},
+	"TradingIcons_139_b": {
+		"text": [
+			"A thick coil of smooth, light yellow rope, lying flat.",
+			"One loose end hangs down at the right and curves toward the front.",
+			"The background is black."
 		]
 	},
 	"TradingIcons_52": {
@@ -709,11 +1188,77 @@
 			"The large lens at the wide end is dark blue, with a bright white reflection."
 		]
 	},
+	"TrophyIcons_111_b": {
+		"text": [
+			"A round, orange-brown badge with a golden dagger across it.",
+			"The dagger's blade is short, wide and nicked, and it points to the lower left.",
+			"The badge has a pale ring just inside its edge."
+		]
+	},
+	"TrophyIcons_47_b": {
+		"text": [
+			"A golden crown lying at an angle, with a large, round red gem at the front.",
+			"Curved, sharp points stand up around its rim.",
+			"The tallest is right above the gem."
+		]
+	},
 	"TrophyIcons_75_b": {
 		"text": [
-			"A single gold coin standing on its edge, with nothing stamped on it.",
-			"Its face is smooth and glows bright yellow, and its raised rim is a little chipped.",
+			"A single gold coin tilted to show its face, with nothing stamped on it.",
+			"The metal is smooth and glows bright yellow, and its raised rim is a little chipped.",
 			"The background is brown."
+		]
+	},
+	"TrophyIcons_add_007_b": {
+		"text": [
+			"A flat, golden metal lightning bolt, pointing to the lower left.",
+			"It is orange at the top and bright yellow toward the tip.",
+			"The background is dark red."
+		]
+	},
+	"WitchCraftIcons_106_b": {
+		"text": [
+			"A round stone charm with a large, bright blue eye in the middle.",
+			"Spirals and ridges are carved around the eye, and curved spikes of different sizes stick out from the edge.",
+			"A ring at the top is for hanging it up.",
+			"The background is dark blue-green."
+		]
+	},
+	"addon_10": {
+		"text": [
+			"Orange and yellow light spreading out from the lower right corner.",
+			"The corner is nearly white.",
+			"Curved, flame-shaped streaks reach toward the upper left and fade to dark orange, and small sparks float among them.",
+			"The background is black."
+		]
+	},
+	"addon_14": {
+		"text": [
+			"Many thin, branching lines of pale purple light.",
+			"They start from a bright white spot in the lower left corner and spread out upward and to the right.",
+			"The background is darker purple."
+		]
+	},
+	"addon_20": {
+		"text": [
+			"A bright purple monster with a huge, open mouth.",
+			"Uneven, rounded, pale pink and brown teeth line the mouth, and the inside is black.",
+			"Above it are two round white eyes that stick out.",
+			"The creature's skin is covered in soft, finger-shaped bumps."
+		]
+	},
+	"addon_33": {
+		"text": [
+			"Thick, twisting streams of bright yellow light in the dark.",
+			"They start from the lower left, bend back and forth, and reach toward the upper right.",
+			"Small, round yellow drops float around them."
+		]
+	},
+	"addon_39": {
+		"text": [
+			"A large, shiny, bright blue bubble of water.",
+			"Lighter blue waves curl inside it, and white light reflects at its upper left.",
+			"Thick blue strands hang down to it from above, and blue drops surround it."
 		]
 	},
 	"addons_25_b": {
@@ -745,6 +1290,14 @@
 			"The background is black."
 		]
 	},
+	"artifact_07_b": {
+		"text": [
+			"A carved wooden mask with two glowing blue eyes.",
+			"It is made of rough brown boards, narrow at the chin and wide at the top.",
+			"One strap of gray metal goes over its forehead, and another, shaped like an upside-down V, crosses the face below the eyes.",
+			"Blue feathers or leaves stick out below it."
+		]
+	},
 	"artifact_11_b": {
 		"text": [
 			"A pointed piece of pale brown stone with a smooth purple ball set in its middle.",
@@ -759,11 +1312,70 @@
 			"A round mark is stamped into the side of the head."
 		]
 	},
+	"axe_b_04": {
+		"text": [
+			"A heavy axe with a wide, pale, curved blade pointing to the right.",
+			"The back of its dark gray head is shaped like a square hammer.",
+			"The handle is orange-brown wood with a metal band around it.",
+			"The background is dark red."
+		]
+	},
+	"b_03_modified": {
+		"text": [
+			"Seven stars joined by straight pink lines to form a constellation.",
+			"Four of them make a lopsided box on the right, and the other three make a bent line that runs down to the lower left.",
+			"Behind them is a night sky with clouds of brown, pink and golden light."
+		]
+	},
+	"b_10": {
+		"text": [
+			"A beam of bright blue light hitting the edge of a large, dark ball.",
+			"The beam comes from the upper left, and more blue rays spread out around it.",
+			"The ball is at the lower right, with a glowing blue edge and dark, round pits inside.",
+			"The background is black."
+		]
+	},
+	"b_13": {
+		"text": [
+			"Hundreds of small, blurry blue dots of light.",
+			"They are bright and crowded in the upper right corner, where they run together into white.",
+			"Toward the lower left they become fewer and darker, against black."
+		]
+	},
+	"b_16": {
+		"text": [
+			"Tall, glowing blue flames rising from a small heap of bright blue bubbles.",
+			"Thin, twisting strands of light show inside the flames.",
+			"Their dark blue outer parts are ragged, with holes in them.",
+			"The background is black."
+		]
+	},
+	"b_22": {
+		"text": [
+			"A black creature with three round, glowing blue eyes, seen against dark blue.",
+			"Its head is at the lower left, and its body narrows to a long, pointed tail at the upper right.",
+			"Its outline glows blue and has ragged, spiky edges."
+		]
+	},
+	"b_25": {
+		"text": [
+			"A cluster of shiny, round orange berries in the middle of a bush.",
+			"Bright green, pointed leaves spread out around the berries.",
+			"The background is dark orange-brown."
+		]
+	},
 	"b_63": {
 		"text": [
 			"Part of a round, white metal machine, seen from the side.",
 			"Its left end is a round opening, and bright blue-green light and drops of mist shoot out of it.",
 			"The side is made of smooth, curved plates around a dark, round knob."
+		]
+	},
+	"bag_08_b": {
+		"text": [
+			"A brown leather backpack, leaning slightly to the right.",
+			"A wide, light brown flap covers the top, and a strap with holes in it runs down the middle of the flap.",
+			"The front pocket is darker, with pale stitches along its edges and a round metal button."
 		]
 	},
 	"beer": {
@@ -773,12 +1385,75 @@
 			"Gray metal bands go around its top and bottom, and it has a heavy wooden handle."
 		]
 	},
+	"blue_01": {
+		"text": [
+			"A round symbol made of glowing, pale blue-green shapes on a black background.",
+			"Three curved, claw-shaped hooks turn around a small ring in the middle.",
+			"Between them are three more small rings, and a fainter gray ring shows behind."
+		]
+	},
+	"blue_06": {
+		"text": [
+			"Bands of light blue wind, curving around from the upper left to the lower left in a wide bend.",
+			"The middle band is the widest and is nearly white.",
+			"Small blue dots float around it, and a white glow shines in the lower left corner."
+		]
+	},
+	"blue_06_modified": {
+		"text": [
+			"Bands of golden-yellow wind, curving around from the upper left to the lower left in a wide bend.",
+			"The middle band is the widest and is pale cream.",
+			"Small golden dots float around it, and a white glow shines in the lower left corner."
+		]
+	},
 	"blue_07": {
 		"text": [
 			"Two large, bright blue crystals in the dark, pointing toward each other.",
 			"One fills the upper left and the other is at the bottom right.",
 			"Their edges are lighter blue and full of small holes.",
 			"A small ball of white-blue light shines in the gap between their tips."
+		]
+	},
+	"blue_15": {
+		"text": [
+			"A deep gap between two walls of light blue ice.",
+			"White light fills the gap, which is wide at the top and narrows to a point at the bottom.",
+			"The ice is jagged and gets darker toward the bottom corners."
+		]
+	},
+	"blue_17": {
+		"text": [
+			"A large spiral of dark blue and pale purple bands, turning in toward a small, dark center.",
+			"It fills the whole picture, with black in the corners."
+		]
+	},
+	"blue_33": {
+		"text": [
+			"A rocky, dark blue hill under a bright blue sky.",
+			"A line of white light runs along the top of the hill.",
+			"Large, rounded boulders cover the slope, with patches of red-brown earth between them."
+		]
+	},
+	"blue_35": {
+		"text": [
+			"A round, see-through blue bubble with a bright blue edge.",
+			"White light reflects at its upper left.",
+			"Gray and blue-green mist surrounds it, on a black background."
+		]
+	},
+	"blue_36": {
+		"text": [
+			"A clawed hand reaching down from the upper right.",
+			"The fingers are orange, scaly and pointed.",
+			"The wrist and arm are made of gray rock, and pieces of it are breaking off into the air.",
+			"Behind it are a blue sky and dark green hills."
+		]
+	},
+	"blue_38": {
+		"text": [
+			"A thick, bright blue wave of water, curling around in a circle.",
+			"Its rounded tip is at the left, with a white shine on it.",
+			"In the dark blue space inside the curl, a few round drops float."
 		]
 	},
 	"book_03_b": {
@@ -808,7 +1483,7 @@
 		"text": [
 			"A dark red leather book with gold edges.",
 			"A purple gem is set in its cover, inside a gold ring with three curling points.",
-			"Gold clasps curve around the open side.",
+			"Short gold bands curve around the spine.",
 			"A bright purple glow surrounds the book."
 		]
 	},
@@ -827,6 +1502,27 @@
 			"The background is green and purple."
 		]
 	},
+	"ember_b_01": {
+		"text": [
+			"A glowing, orange and yellow lump of amber with a dark insect trapped inside.",
+			"The insect has long, narrow wings and thin, trailing legs.",
+			"The amber is red along its edges, and the background is dark brown."
+		]
+	},
+	"emerald_10": {
+		"text": [
+			"A black circle with a glowing, blue-green ring around it.",
+			"The ring is uneven, and it trails off in curved points at the left and the bottom.",
+			"A web of thin, blue-green lines spreads out from it into the dark."
+		]
+	},
+	"emerald_12": {
+		"text": [
+			"A pool of dark blue water surrounded by ice and snow.",
+			"Blocks of white ice lie along the near edge, and a wall of ice rises at the far side.",
+			"Pale bubbles show in the middle of the water."
+		]
+	},
 	"en_craft_22": {
 		"text": [
 			"A glass tube with a brown metal cap at each end, tilted to the right.",
@@ -839,6 +1535,14 @@
 			"A mechanical claw made of gray metal.",
 			"It has three thick, hooked fingers that close toward each other, joined at a large, round hinge.",
 			"Blue and yellow wires run along the arm behind it.",
+			"The background is black."
+		]
+	},
+	"en_craft_55": {
+		"text": [
+			"A short, round, dark gray metal tin, closed with a lid.",
+			"A light brown square of paper is stuck on the lid.",
+			"The rim is pale and chipped, and there are small holes in the side.",
 			"The background is black."
 		]
 	},
@@ -856,6 +1560,21 @@
 			"A small dial with a needle and a short metal chimney stand on top."
 		]
 	},
+	"en_craft_73": {
+		"text": [
+			"A joint between two thick wooden beams, seen close up.",
+			"One beam lies flat, and the other goes straight down from it.",
+			"A gray metal bracket with two round bolts covers the place where they meet."
+		]
+	},
+	"en_craft_79": {
+		"text": [
+			"The torn corner of a bright blue sheet of paper covered in thin white lines.",
+			"The lines form boxes with scribbled notes, and part of a drawing.",
+			"A second, darker sheet lies underneath.",
+			"The background is black."
+		]
+	},
 	"en_craft_86": {
 		"text": [
 			"Part of a heavy metal press, seen close up.",
@@ -870,6 +1589,96 @@
 			"They are made of short sections joined by collars, with round bolts along them.",
 			"Jagged, pointed pieces of metal hang from every section.",
 			"Everything is gray and purple."
+		]
+	},
+	"engeniring_57_b": {
+		"text": [
+			"The corner of a thick, pale wooden frame with thin wooden bars across its opening.",
+			"The gaps between the bars are black."
+		]
+	},
+	"engeniring_59_b": {
+		"text": [
+			"A set of small metal tools held in loops on a pink leather case.",
+			"There are three blades of different shapes, one with a ring at its end and one with a yellow handle.",
+			"Two smaller metal tools are at the lower right.",
+			"The background is black."
+		]
+	},
+	"essence_02_b": {
+		"text": [
+			"A wide, round bowl of yellowish-brown stone, with a cracked and chipped rim.",
+			"It is full of bright purple, glowing powder.",
+			"Purple smoke rises from the powder, and golden specks float in the dark."
+		]
+	},
+	"f_05": {
+		"text": [
+			"A cluster of thin, glowing, light blue tentacles growing from the end of a rocky stalk.",
+			"They bend outward in all directions.",
+			"The stalk is made of gray and brown lumps and rises from the lower right.",
+			"The background is dark blue-green."
+		]
+	},
+	"ff_03_b": {
+		"text": [
+			"A brown leather strap running diagonally, with a heavy gray metal buckle on it.",
+			"The buckle has a notch in its top and a round rivet in the middle.",
+			"Above it, a light brown leather piece is riveted to the strap."
+		]
+	},
+	"fishing_03_b": {
+		"text": [
+			"A whole, golden-brown fish with a deep, rounded body, pointing to the upper left.",
+			"It has a small mouth, a round yellow eye, and faint dark stripes on its side.",
+			"A long, spiny fin runs along its back.",
+			"Pale blue light outlines it against a dark background."
+		]
+	},
+	"fishing_17_b": {
+		"text": [
+			"A net of thin, pale brown cords, crossing in diamond shapes.",
+			"Small, rounded knots hold the cords together where they cross.",
+			"The background is dark blue-green."
+		]
+	},
+	"fishing_47_b": {
+		"text": [
+			"The skeleton of a strange, small creature, curled around with its head at the lower right.",
+			"The skull is large, with a pointed snout, a round eye hole and a sharp horn on top.",
+			"Behind it are curved ribs and a long, thin tail of bones that ends at the top.",
+			"The background is dark purple."
+		]
+	},
+	"flask_b_01": {
+		"text": [
+			"An orange-red flask made from a gourd, round at the bottom and narrow in the middle.",
+			"A cork closes its bent neck.",
+			"Brown cord is tied around the narrow part and hangs down the right side.",
+			"The background is dark pink and brown."
+		]
+	},
+	"folder_b": {
+		"text": [
+			"A flat, dark brown leather folder with gold strips along its top and bottom.",
+			"A large golden clasp reaches over it from the right side.",
+			"The clasp has curved, hooked points, and a ring with a pointed, diamond-shaped stud in it.",
+			"The background is dark blue."
+		]
+	},
+	"g_05": {
+		"text": [
+			"A bunch of golden ears of grain, leaning to the right.",
+			"The ears are thick and lumpy, on thin yellow stems.",
+			"Long, yellow-green leaves bend over at the bottom.",
+			"The background is black."
+		]
+	},
+	"g_10": {
+		"text": [
+			"Many wavy, green strands, fanning out from a bright spot in the lower right corner.",
+			"They are light green near the corner and fade into black toward the top.",
+			"Glowing green dots float among them."
 		]
 	},
 	"gr_04": {
@@ -901,12 +1710,35 @@
 			"The light surrounds their head and arms."
 		]
 	},
+	"green_25": {
+		"text": [
+			"A glowing, yellow-green symbol shaped like a seed.",
+			"It is pointed at the bottom, and a curled stem grows from its top.",
+			"Inside are rings around a bright dot.",
+			"Three small dots lie beside it, and the background is darker green."
+		]
+	},
 	"green_29": {
 		"text": [
 			"A glowing, bright green mushroom or pod, held up by many thin, stringy roots.",
 			"It has a blunt, rounded top covered in round, bubble-shaped bumps.",
 			"The roots trail down to the right and tangle together.",
 			"More of them show faintly in the dark green background."
+		]
+	},
+	"green_30_modified": {
+		"text": [
+			"Large, smooth drops of dark blue liquid, moving to the left.",
+			"The biggest is in the middle, with a thick tail behind it.",
+			"Two more show at the right, partly out of view.",
+			"Each has a small, pale shine on it."
+		]
+	},
+	"green_32": {
+		"text": [
+			"Thick, golden-yellow roots or branches, crossing over each other to form a net.",
+			"Thin, bright green lines run along them.",
+			"The gaps between them are dark green."
 		]
 	},
 	"helmets_13": {
@@ -925,12 +1757,93 @@
 			"Square metal plates protect the neck."
 		]
 	},
+	"ice_stone_b": {
+		"text": [
+			"A large, bright blue gem with flat, cut sides, wide at the top and pointed at the bottom.",
+			"It is dark blue near the top and light blue near the tip.",
+			"Paler patches show in the middle.",
+			"The background is black and dark blue."
+		]
+	},
+	"m_03": {
+		"text": [
+			"A group of orange-red mushrooms with wide, thin caps and deep ridges underneath.",
+			"The tallest stands at the back, leaning left.",
+			"Others in front have caps turned up into shallow bowls.",
+			"The background is golden brown."
+		]
+	},
+	"ni_b_05": {
+		"text": [
+			"A shovel pointing to the upper right.",
+			"It has a wide, rounded, light gray metal blade and an orange-brown wooden handle.",
+			"The background is dark green."
+		]
+	},
+	"orb_04_b": {
+		"text": [
+			"A clear glass ball with blue-green light swirling inside it.",
+			"The light forms curved bands that turn around a point above the middle.",
+			"Faint blue-green mist and a few sparks surround the ball in the dark."
+		]
+	},
+	"p_01": {
+		"text": [
+			"A glowing pink light in the middle of a ring of dark, pointed shapes.",
+			"The shapes are curved and narrow, and they point inward at the light from every side.",
+			"The light fades from pink to dark purple toward the edges."
+		]
+	},
+	"p_07": {
+		"text": [
+			"Four bright pink streaks of light, falling from the upper right corner.",
+			"Each one has a rounded, glowing, nearly white tip and a long tail.",
+			"The largest is in the middle.",
+			"The sky behind them is deep purple."
+		]
+	},
+	"p_17": {
+		"text": [
+			"A small, glowing pink person running through a beam of pale light in the dark.",
+			"The beam comes from a large, glowing pink and purple disc at the upper right.",
+			"Pink specks float around both."
+		]
+	},
+	"p_22": {
+		"text": [
+			"A single large, bright pink drop of liquid, pointed at the top and round at the bottom.",
+			"It has a pale shine on the front and a thin line of blue light down its right side.",
+			"The background is dark purple."
+		]
+	},
+	"p_24": {
+		"text": [
+			"A thick, glowing, pink and purple stream flowing down from the top of the picture.",
+			"It splits into several strands that spread out at the bottom.",
+			"The background is dark purple with faint round spots."
+		]
+	},
 	"pick_b_01": {
 		"text": [
 			"A pickaxe with a curved, gray metal head that is pointed at both ends.",
 			"The metal is rough and dented.",
 			"The handle is a piece of rough, splintered wood, and its end sticks out through the top of the head.",
 			"The background is dark purple."
+		]
+	},
+	"pirates_04": {
+		"text": [
+			"An old treasure map with torn edges, with a compass lying on its corner.",
+			"Green patches of land are drawn on the yellowed paper, and one is marked with a large, dark red X.",
+			"The compass is round and silver, with a red and blue needle."
+		]
+	},
+	"pirates_16": {
+		"text": [
+			"A heavy metal tool head on a yellow-brown wooden handle.",
+			"Two long, curved spikes stick out from the head in opposite directions, with a shorter one between them.",
+			"A blunt, round point is in the middle.",
+			"The background is dark green."
 		]
 	},
 	"pt_b_07": {
@@ -947,6 +1860,26 @@
 			"A smaller, yellow-brown one is behind it at the upper left."
 		]
 	},
+	"r_12": {
+		"text": [
+			"A mound of black, cracked rock with glowing orange lava in the cracks.",
+			"At its top, the lava shines yellow, and a cloud of orange and red sparks rises into the dark."
+		]
+	},
+	"r_33": {
+		"text": [
+			"Many thin, curving golden threads, flowing across the picture from left to right.",
+			"They are bright yellow at the lower right and fade to dark brown toward the top.",
+			"Small golden specks float above them."
+		]
+	},
+	"r_46": {
+		"text": [
+			"Ground covered in flat, smooth, blue stones.",
+			"The stones are different sizes, with dark gaps between them.",
+			"The large one at the top has a short crack in its edge and a faint spiral on its surface."
+		]
+	},
 	"rc_b_01": {
 		"text": [
 			"A bundle of old letters, tied with cord that crosses in the middle.",
@@ -959,6 +1892,13 @@
 			"A person in a horned helmet with both fists raised, seen as a dark red shape.",
 			"They have very thick arms and a wide chest, and their face is hidden in shadow.",
 			"Rays of golden light spread out behind them."
+		]
+	},
+	"red_31": {
+		"text": [
+			"The inside of a huge, open mouth, seen from the front.",
+			"Long, curved, yellowish fangs grow from red gums at the top and the bottom.",
+			"Behind them is a thick, dark red, shiny tongue, and the rest is black."
 		]
 	},
 	"runestone_b_05": {
@@ -975,16 +1915,137 @@
 			"The block stands on a brown surface."
 		]
 	},
+	"scroll_09_b": {
+		"text": [
+			"A rolled-up, cream-colored scroll in a dark brown leather sleeve.",
+			"The sleeve covers its middle and is laced shut with pale cord.",
+			"The ends of the paper are ragged.",
+			"Small golden specks float in the dark brown background."
+		]
+	},
+	"scroll_11_b": {
+		"text": [
+			"A long page of old, cream-colored paper, filled with two columns of small black handwriting.",
+			"A signature and a dark red wax seal are at the lower right.",
+			"The edges of the page are cracked, and there is an ink blot at the top left."
+		]
+	},
+	"sffi_02": {
+		"text": [
+			"Bright blue, glowing smoke or lightning shooting out of the end of a gray metal pipe.",
+			"The pipe is at the lower left, with a cracked, open end.",
+			"The blue light spreads to the upper right and splits into branching strands.",
+			"The background is dark blue and black."
+		]
+	},
 	"sffi_04": {
 		"text": [
 			"A large, shiny, dark ball with a bright pink glow at its upper left.",
 			"A net of glowing pink and purple strands surrounds it on all sides and fills the background."
 		]
 	},
+	"sickle_b_01": {
+		"text": [
+			"A sickle with a thin, pale blue steel blade, curved in a large half circle.",
+			"The blade narrows to a sharp point.",
+			"The short, rounded handle is orange-brown wood.",
+			"The background is black."
+		]
+	},
+	"spawn_b_01": {
+		"text": [
+			"A heap of shiny, round, golden-brown bulbs of different sizes.",
+			"The largest is at the upper left, with cracks near its bottom.",
+			"Tiny ones and broken pieces lie below it.",
+			"Yellow-green light shines at the lower right."
+		]
+	},
+	"staff_04_b": {
+		"text": [
+			"A long-handled tool with a short, hooked blade.",
+			"The blade is black, with curling patterns and a border in pale gold.",
+			"The handle is dark red.",
+			"The background is dark gray."
+		]
+	},
+	"storm": {
+		"text": [
+			"White lightning flashing down from a glowing white cloud.",
+			"The bolts zigzag and split as they come down.",
+			"Blue-green light surrounds them, and the corners of the picture are black."
+		]
+	},
+	"teeth_b_01": {
+		"text": [
+			"A necklace of large, curved, yellowish animal teeth on a brown cord.",
+			"The teeth are different sizes, and most hang with their points down.",
+			"One thick tooth is bent into a U, with its point up, and is tied on with knots at both ends.",
+			"A second string of smaller teeth shows behind it."
+		]
+	},
+	"tin_tube_b": {
+		"text": [
+			"A gray metal funnel with a pipe coming out of its bottom.",
+			"The funnel has a thick, dented rim.",
+			"The pipe is made of straight pieces joined at sharp angles, and it goes to the right and then up.",
+			"The background is black."
+		]
+	},
+	"tongs_b_01": {
+		"text": [
+			"A pair of heavy metal tongs, seen close up.",
+			"The wide, curved jaws close together into a ring.",
+			"A round bolt joins them at the upper right, where the two handles begin.",
+			"The metal is pale and worn, and the background is black and dark purple."
+		]
+	},
 	"tool_b_n_01": {
 		"text": [
 			"A wood chisel lying diagonally on a dark blue surface.",
 			"It has a wide, flat steel blade with a slanted edge, and a short, rounded handle of yellow wood."
+		]
+	},
+	"violet_07": {
+		"text": [
+			"A beam of white and purple light hitting the ground from the upper right.",
+			"The ground at the lower left breaks apart into black pieces, with white light in the cracks.",
+			"Some of the pieces fly into the air."
+		]
+	},
+	"violet_24": {
+		"text": [
+			"A thick stream of pale blue water, pouring straight down the middle of the picture.",
+			"It widens where it hits the bottom.",
+			"Large drops fall on both sides of it, and the background is dark."
+		]
+	},
+	"violet_24_modified": {
+		"text": [
+			"A thick stream of orange-gold liquid, pouring straight down the middle of the picture.",
+			"It widens where it hits the bottom.",
+			"Large drops fall on both sides of it, and the background is dark."
+		]
+	},
+	"violet_25": {
+		"text": [
+			"A large, curved, purple claw or fang, pointing down to the left.",
+			"Its surface is cracked.",
+			"Thick blue slime drips from its lower edge in long drops.",
+			"The background is black."
+		]
+	},
+	"violet_27": {
+		"text": [
+			"A ball of bright pink light with a nearly white center, inside a round net of purple strands.",
+			"The strands are broken and uneven.",
+			"Dark purple bands swirl around it all."
+		]
+	},
+	"violet_29": {
+		"text": [
+			"A glowing, open hand reaching out from the lower left, with its fingers spread wide.",
+			"The fingertips are long, rounded and nearly white, and the arm is bright pink.",
+			"The background is dark purple."
 		]
 	},
 	"wd_b_02": {
@@ -1002,12 +2063,26 @@
 			"The lid is light brown and cracked along its edge."
 		]
 	},
+	"yellow_09": {
+		"text": [
+			"A bright yellow streak of light, winding in rounded bends from the upper right to the lower left.",
+			"Thick clouds surround it, yellow near the light and dark orange-brown farther away."
+		]
+	},
 	"yellow_29": {
 		"text": [
 			"A battle axe with a large, curved, gray metal blade and a short spike on the back of its head.",
 			"The blade's edge has several nicks in it.",
 			"The handle is dark brown wood, and two thin cords hang from it.",
 			"Golden light glows around the axe."
+		]
+	},
+	"yellow_47": {
+		"text": [
+			"The skull of a huge, meat-eating dinosaur, facing right with its jaws wide open.",
+			"Rows of sharp, curved teeth line both jaws.",
+			"The bone is cream-colored, with large holes behind the snout.",
+			"More bones show in the dark behind it, with red-brown light below."
 		]
 	}
 }
