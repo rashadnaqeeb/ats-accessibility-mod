@@ -42,7 +42,6 @@
   "worldmap.embark.range": "Alcance: {count}",
   "worldmap.embark.at": "En {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "{positive} positivos, {negative} negativos",
   "worldmap.embark.deed": "Hazaña: {name}",
   "worldmap.embark.caravan": "Caravana {number}",
   "worldmap.embark.caravan_locked": "Caravana bloqueada",

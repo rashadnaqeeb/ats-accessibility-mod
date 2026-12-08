@@ -56,7 +56,6 @@
     "other": "{name}，{count} 层"
   },
   "settlement.species.all": "所有物种",
-  "settlement.species.col.target": "趋向",
   "settlement.species.col.threshold": "声望阈值",
   "settlement.species.col.housing": "空余住所",
   "settlement.species.row": "满意度 {resolve}，{population} 名村民，{free} 名可用",
@@ -71,14 +70,12 @@
   "settlement.windows.name": "窗口",
   "settlement.windows.routes.collect": "{count} 条待收集",
   "settlement.windows.routes.start": "{count} 条可开始",
-  "settlement.windows.menu": "游戏菜单",
   "settlement.readout.summary.text": "声望 {reputation}，目标 {reputationMax}，急躁值 {impatience}，上限 {impatienceMax}，敌意等级 {level}，{points} 点，下一级 {next} 点",
   "settlement.readout.species.none": "没有物种",
   "settlement.readout.species.text": "{species} {population} 名，满意度 {resolve}，阈值 {threshold}",
   "settlement.readout.orders.none": "没有追踪中的指令",
   "settlement.readout.orders.text": "{order}：{objectives}",
   "settlement.readout.species.unrewarded": "{species} {population} 名，满意度 {resolve}",
-  "settlement.readout.species.target": "趋向 {target}",
   "settlement.time.hours": {
     "other": "{count} 小时"
   },

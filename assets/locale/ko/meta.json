@@ -25,7 +25,6 @@
   "meta.ironman.enter": "성채로 들어가기",
   "meta.ironman.ending": "여왕이 기다립니다",
   "meta.cutscene.title": "컷신",
-  "meta.cutscene.skip": "건너뛰려면 {key} 키를 길게 누르세요",
   "meta.rewards.count": "보상: {count}개",
   "meta.deeds.claimed": "보상 받음: {name}",
   "meta.deeds.track": "추적",

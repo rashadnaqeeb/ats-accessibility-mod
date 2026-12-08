@@ -35,7 +35,6 @@
   "maptools.place.start": "กำลังวาง {name}, {shape}",
   "maptools.place.start.path": "กำลังวาง {name}, กด {key} กำหนดจุดเริ่ม, กด {key} อีกครั้งวางไปจนถึงเคอร์เซอร์",
   "maptools.place.start.area": "กำลังวาง {name}, กด {key} กำหนดมุมแรก, กด {key} อีกครั้งวางเต็มพื้นที่จนถึงเคอร์เซอร์",
-  "maptools.place.fits": "วางได้",
   "maptools.place.no.offmap": "นอกแผนที่",
   "maptools.place.no.blocked": "มีสิ่งกีดขวาง",
   "maptools.place.no.blockedBy": "ติด {name}",

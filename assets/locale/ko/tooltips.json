@@ -75,8 +75,6 @@
   "tooltips.order.variant": "변형 {number}",
   "tooltips.order.required": "필요량",
   "tooltips.order.objective_stored": "{objective}, 재고 {stored}",
-  "tooltips.order.objective_from": "{source}에서 {objective}",
-  "tooltips.order.objective_target": "{objective}, 목표 {target}",
   "tooltips.order.waits_for": "잠김, 필요한 지령 {order}",
   "tooltips.trader.arrived": "정착지에 있음",
   "tooltips.trader.buys": "사는 물품: {goods}",

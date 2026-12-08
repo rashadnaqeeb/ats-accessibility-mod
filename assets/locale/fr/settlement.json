@@ -57,7 +57,6 @@
     "other": "{name}, {count} fois"
   },
   "settlement.species.all": "Toutes les espèces",
-  "settlement.species.col.target": "Tend vers",
   "settlement.species.col.threshold": "Résolution pour la Réputation",
   "settlement.species.col.housing": "Logements libres",
   "settlement.species.row": "résolution {resolve}, {population} villageois, {free} libres",
@@ -73,14 +72,12 @@
   "settlement.windows.name": "Fenêtres",
   "settlement.windows.routes.collect": "{count} à récupérer",
   "settlement.windows.routes.start": "{count} à lancer",
-  "settlement.windows.menu": "Menu du jeu",
   "settlement.readout.summary.text": "Réputation {reputation} sur {reputationMax}, Impatience {impatience} sur {impatienceMax}, Hostilité niveau {level}, {points} sur {next}",
   "settlement.readout.species.none": "Aucune espèce présente",
   "settlement.readout.species.text": "{species} {population}, résolution {resolve} sur {threshold}",
   "settlement.readout.orders.none": "Aucune mission suivie",
   "settlement.readout.orders.text": "{order} : {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, résolution {resolve}",
-  "settlement.readout.species.target": "tend vers {target}",
   "settlement.time.hours": {
     "one": "{count} heure",
     "other": "{count} heures"

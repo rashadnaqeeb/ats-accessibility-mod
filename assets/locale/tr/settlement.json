@@ -56,7 +56,6 @@
     "other": "{name}, {count} kez"
   },
   "settlement.species.all": "Tüm türler",
-  "settlement.species.col.target": "Gelecekteki memnuniyet",
   "settlement.species.col.threshold": "İtibar eşiği",
   "settlement.species.col.housing": "Boş barınma yeri",
   "settlement.species.row": "memnuniyet {resolve}, {population} köylü, {free} müsait",
@@ -72,7 +71,6 @@
   "settlement.windows.name": "Pencereler",
   "settlement.windows.routes.collect": "{count} toplanacak",
   "settlement.windows.routes.start": "{count} başlatılabilir",
-  "settlement.windows.menu": "Oyun menüsü",
   "settlement.windows.topics": "Daha fazla bilgi",
   "settlement.readout.summary.text": "İtibar {reputationMax} üzerinden {reputation}, Sabırsızlık {impatienceMax} üzerinden {impatience}, Düşmanlık seviyesi {level}, puan {next} üzerinden {points}",
   "settlement.readout.species.none": "Tür yok",
@@ -80,7 +78,6 @@
   "settlement.readout.orders.none": "Takip edilen görev yok",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, memnuniyet {resolve}",
-  "settlement.readout.species.target": "gelecekte {target}",
   "settlement.time.hours": {
     "other": "{count} saat"
   },

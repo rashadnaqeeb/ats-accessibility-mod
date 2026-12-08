@@ -75,8 +75,6 @@
   "tooltips.order.variant": "แบบที่ {number}",
   "tooltips.order.required": "ต้องการ",
   "tooltips.order.objective_stored": "{objective}, มีอยู่ {stored}",
-  "tooltips.order.objective_from": "{objective} จาก {source}",
-  "tooltips.order.objective_target": "{objective}, เป้าหมาย {target}",
   "tooltips.order.waits_for": "ล็อก, ต้องทำ {order} ก่อน",
   "tooltips.trader.arrived": "อยู่ในชุมชน",
   "tooltips.trader.buys": "รับซื้อ: {goods}",

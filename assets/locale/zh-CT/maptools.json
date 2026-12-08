@@ -35,7 +35,6 @@
   "maptools.place.start": "放置{name}，{shape}",
   "maptools.place.start.path": "放置{name}。按 {key} 標記起點，再按 {key} 鋪設到游標處",
   "maptools.place.start.area": "放置{name}。按 {key} 標記一角，再按 {key} 填滿到游標處",
-  "maptools.place.fits": "可放置",
   "maptools.place.no.offmap": "超出地圖",
   "maptools.place.no.blocked": "受阻",
   "maptools.place.no.blockedBy": "受{name}阻擋",

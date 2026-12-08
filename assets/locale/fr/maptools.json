@@ -36,7 +36,6 @@
   "maptools.place.start": "Placement : {name}, {shape}",
   "maptools.place.start.path": "Placement : {name}. {key} marque le début, encore {key} trace jusqu'au curseur",
   "maptools.place.start.area": "Placement : {name}. {key} marque un coin, encore {key} remplit jusqu'au curseur",
-  "maptools.place.fits": "libre",
   "maptools.place.no.offmap": "hors de la carte",
   "maptools.place.no.blocked": "bloqué",
   "maptools.place.no.blockedBy": "bloqué, {name}",

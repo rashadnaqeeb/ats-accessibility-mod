@@ -40,7 +40,6 @@
   "worldmap.embark.range": "ระยะ: {count}",
   "worldmap.embark.at": "อยู่ที่ {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "เชิงบวก {positive}, เชิงลบ {negative}",
   "worldmap.embark.deed": "วีรกรรม: {name}",
   "worldmap.embark.caravan": "คาราวาน {number}",
   "worldmap.embark.caravan_locked": "คาราวานที่ล็อก",

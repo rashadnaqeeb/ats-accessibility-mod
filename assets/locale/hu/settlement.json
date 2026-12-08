@@ -58,7 +58,6 @@
   },
   "settlement.species.name": "Fajok",
   "settlement.species.all": "Minden faj",
-  "settlement.species.col.target": "Várható",
   "settlement.species.col.threshold": "Eltökéltség a Hírnévhez",
   "settlement.species.col.housing": "Szabad szállás",
   "settlement.species.row": "Eltökéltség {resolve}, {population} falusi, {free} szabad",
@@ -74,14 +73,12 @@
   "settlement.windows.name": "Ablakok",
   "settlement.windows.routes.collect": "{count} begyűjthető",
   "settlement.windows.routes.start": "{count} indítható",
-  "settlement.windows.menu": "Játékmenü",
   "settlement.readout.summary.text": "Hírnév {reputation} per {reputationMax}, Türelmetlenség {impatience} per {impatienceMax}, Fenyegetés {level}. szint, {points} per {next}",
   "settlement.readout.species.none": "Nincs jelen faj",
   "settlement.readout.species.text": "{species} {population}, Eltökéltség {resolve} per {threshold}",
   "settlement.readout.orders.none": "Nincs követett parancs",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, Eltökéltség {resolve}",
-  "settlement.readout.species.target": "várható {target}",
   "settlement.time.hours": {
     "other": "{count} óra"
   },

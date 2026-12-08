@@ -2,13 +2,8 @@
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "请稍候，教程尚未就绪",
   "guidance.tutorial.none": "当前没有教程指示",
-  "guidance.tutorial.text.camera": "用 {keys} 移动地图光标。",
-  "guidance.tutorial.text.blueprint": "现在，选择一张新蓝图。按 {next} 移到 {stop}，再到蓝图一项按 {press}。",
   "guidance.tutorial.text.time": "在地图上按 {map}，或在任何位置按 {anywhere}，即可恢复。",
   "guidance.tutorial.text.engines": "试试把雨朋克发动机安装到这个工具车间吧。它的面板已经打开。按 {next} 移到 {stop}，再到连接管道的按钮上按 {press}。",
-  "guidance.tutorial.text.cycle": "它就要来了，因此所有商队都不许出发。要结束循环，请按 {next} 移到 {stop}，再到 {line} 一项按 {press}。",
-  "guidance.tutorial.hint.reputation": "按 {anywhere} 可听取声望和急躁值。",
-  "guidance.tutorial.hint.build": "此消息结束后，按 {next} 移到 {stop}，找到该建筑并按 {press}，再用 {keys} 选择位置，按 {place} 放置。",
   "guidance.tutorial.hint.capital": "按 {next} 移到 {stop}，再到 {line} 一项按 {press}。",
   "guidance.tutorial.hint.embark": "用 {keys} 在地图上移动，到范围内的地块上按 {press}。按 {status} 可听取能否前往该地块。",
   "guidance.alert.no_trees_marked": "标记要砍伐的树木，以更快地穿越森林并到达森林空地。在地图上移到树木处，按 {mark} 标记。",
@@ -19,6 +14,5 @@
   "guidance.alert.cornerstone": "女王不时会提供威力强大的基石。按 {next} 移到 {stop}，再到待选基石一项按 {press}。",
   "guidance.alert.hostility": "在风暴季期间，森林的高度敌意会让人民的满意度跌至谷底。要降低敌意，可取消指派伐木工人，向古老火塘献祭燃料，或者建造额外的火塘。要了解敌意来源，请在地图上按 {go}，再到森林的敌意一项按 {details}。",
   "guidance.good.scrolls": "用于教育的服务用品。本教程中不可用。在森林空地事件中移到该物品，按 {press} 即可切换到另一种资源。",
-  "guidance.intro.title": "开场动画。按住 {key} 跳过。",
   "guidance.bind.tutorial.repeat": "重复教程指示"
 }

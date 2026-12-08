@@ -78,8 +78,6 @@
   "tooltips.order.variant": "Variante {number}",
   "tooltips.order.required": "Necessário",
   "tooltips.order.objective_stored": "{objective}, {stored} no Armazém",
-  "tooltips.order.objective_from": "{objective} por {source}",
-  "tooltips.order.objective_target": "{objective}, meta {target}",
   "tooltips.order.waits_for": "Bloqueada, requer {order}",
   "tooltips.trader.arrived": "Na colônia",
   "tooltips.trader.buys": "Compra: {goods}",

@@ -40,7 +40,6 @@
   "worldmap.embark.range": "范围：{count}",
   "worldmap.embark.at": "位于 {name}",
   "worldmap.embark.way": "{name}：{way}",
-  "worldmap.embark.mysteries": "正面 {positive}，负面 {negative}",
   "worldmap.embark.deed": "功绩：{name}",
   "worldmap.embark.caravan": "商队 {number}",
   "worldmap.embark.caravan_locked": "未解锁的商队",

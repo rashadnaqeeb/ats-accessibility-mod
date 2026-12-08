@@ -40,7 +40,6 @@
   "worldmap.embark.range": "Menzil: {count}",
   "worldmap.embark.at": "Buradasın: {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "{positive} olumlu, {negative} olumsuz",
   "worldmap.embark.deed": "Özel Görev: {name}",
   "worldmap.embark.caravan": "Kervan {number}",
   "worldmap.embark.caravan_locked": "Kilitli kervan",

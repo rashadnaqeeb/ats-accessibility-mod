@@ -78,8 +78,6 @@
   "tooltips.order.variant": "Variante {number}",
   "tooltips.order.required": "Requis",
   "tooltips.order.objective_stored": "{objective}, {stored} en stock",
-  "tooltips.order.objective_from": "{objective}, source : {source}",
-  "tooltips.order.objective_target": "{objective}, objectif {target}",
   "tooltips.order.waits_for": "Verrouillée, nécessite : {order}",
   "tooltips.trader.arrived": "Dans la colonie",
   "tooltips.trader.buys": "Achète : {goods}",

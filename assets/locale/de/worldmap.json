@@ -42,7 +42,6 @@
   "worldmap.embark.range": "Reichweite: {count}",
   "worldmap.embark.at": "Hier: {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "{positive} positiv, {negative} negativ",
   "worldmap.embark.deed": "Tat: {name}",
   "worldmap.embark.caravan": "Karawane {number}",
   "worldmap.embark.caravan_locked": "Gesperrte Karawane",

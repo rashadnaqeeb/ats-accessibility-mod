@@ -75,8 +75,6 @@
   "tooltips.order.variant": "方案 {number}",
   "tooltips.order.required": "所需",
   "tooltips.order.objective_stored": "{objective}，库存 {stored}",
-  "tooltips.order.objective_from": "{objective}，来自 {source}",
-  "tooltips.order.objective_target": "{objective}，目标 {target}",
   "tooltips.order.waits_for": "已锁定，需先完成 {order}",
   "tooltips.trader.arrived": "在定居点内",
   "tooltips.trader.buys": "收购：{goods}",

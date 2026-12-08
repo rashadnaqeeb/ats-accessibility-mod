@@ -34,7 +34,6 @@
   "maptools.place.start": "Stawianie: {name}, {shape}",
   "maptools.place.start.path": "Stawianie: {name}. {key} ustawia początek, ponownie {key} układa do kursora",
   "maptools.place.start.area": "Stawianie: {name}. {key} ustawia jeden róg, ponownie {key} wypełnia do kursora",
-  "maptools.place.fits": "mieści się",
   "maptools.place.no.offmap": "poza mapą",
   "maptools.place.no.blocked": "zablokowane",
   "maptools.place.no.blockedBy": "blokuje {name}",

@@ -35,7 +35,6 @@
   "maptools.place.start": "Umísťování: {name}, {shape}",
   "maptools.place.start.path": "Umísťování: {name}. {key} označí začátek, {key} znovu položí cestu až ke kurzoru",
   "maptools.place.start.area": "Umísťování: {name}. {key} označí roh, {key} znovu vyplní plochu až ke kurzoru",
-  "maptools.place.fits": "vejde se",
   "maptools.place.no.offmap": "mimo mapu",
   "maptools.place.no.blocked": "blokováno",
   "maptools.place.no.blockedBy": "překáží {name}",

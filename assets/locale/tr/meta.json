@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Hisar'a gir",
   "meta.ironman.ending": "Kraliçe seni bekliyor",
   "meta.cutscene.title": "Ara sahne",
-  "meta.cutscene.skip": "Atlamak için {key} tuşunu basılı tut",
   "meta.rewards.count": "ödüller: {count}",
   "meta.deeds.claimed": "Ödül alındı: {name}",
   "meta.deeds.track": "Takip",

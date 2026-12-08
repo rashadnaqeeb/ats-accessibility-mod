@@ -58,7 +58,6 @@
     "other": "{name}, {count} krát"
   },
   "settlement.species.all": "Všechny druhy",
-  "settlement.species.col.target": "Míří na",
   "settlement.species.col.threshold": "Práh reputace",
   "settlement.species.col.housing": "Volné bydlení",
   "settlement.species.row": "odhodlání {resolve}, vesničané {population}, volní {free}",
@@ -73,14 +72,12 @@
   "settlement.windows.name": "Okna",
   "settlement.windows.routes.collect": "k vyzvednutí: {count}",
   "settlement.windows.routes.start": "lze zahájit: {count}",
-  "settlement.windows.menu": "Herní nabídka",
   "settlement.readout.summary.text": "Reputace {reputation} z {reputationMax}, netrpělivost {impatience} z {impatienceMax}, úroveň nevraživosti {level}, {points} z {next}",
   "settlement.readout.species.none": "Žádné druhy v osadě",
   "settlement.readout.species.text": "{species} {population}, odhodlání {resolve} z {threshold}",
   "settlement.readout.orders.none": "Žádné sledované zakázky",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, odhodlání {resolve}",
-  "settlement.readout.species.target": "míří na {target}",
   "settlement.time.hours": {
     "one": "{count} hodina",
     "few": "{count} hodiny",

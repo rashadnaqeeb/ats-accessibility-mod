@@ -25,7 +25,6 @@
   "meta.ironman.enter": "进入城堡",
   "meta.ironman.ending": "女王正在等你",
   "meta.cutscene.title": "过场动画",
-  "meta.cutscene.skip": "按住 {key} 跳过",
   "meta.rewards.count": "奖励：{count}",
   "meta.deeds.claimed": "已领取 {name}",
   "meta.deeds.track": "追踪",

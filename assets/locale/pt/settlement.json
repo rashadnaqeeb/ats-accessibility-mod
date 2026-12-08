@@ -57,7 +57,6 @@
     "other": "{name}, {count} vezes"
   },
   "settlement.species.all": "Todas as espécies",
-  "settlement.species.col.target": "Rumo a",
   "settlement.species.col.threshold": "Determinação para Reputação",
   "settlement.species.col.housing": "Moradia livre",
   "settlement.species.row": "Determinação {resolve}, aldeões {population}, livres {free}",
@@ -73,14 +72,12 @@
   "settlement.windows.name": "Janelas",
   "settlement.windows.routes.collect": "{count} a coletar",
   "settlement.windows.routes.start": "{count} a iniciar",
-  "settlement.windows.menu": "Menu do jogo",
   "settlement.readout.summary.text": "Reputação {reputation} de {reputationMax}, Impaciência {impatience} de {impatienceMax}, Hostilidade nível {level}, {points} de {next}",
   "settlement.readout.species.none": "Nenhuma espécie presente",
   "settlement.readout.species.text": "{species} {population}, Determinação {resolve} de {threshold}",
   "settlement.readout.orders.none": "Nenhuma Ordem rastreada",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, Determinação {resolve}",
-  "settlement.readout.species.target": "rumo a {target}",
   "settlement.time.hours": {
     "one": "{count} hora",
     "other": "{count} horas"

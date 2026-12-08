@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Zitadelle betreten",
   "meta.ironman.ending": "die Königin erwartet dich",
   "meta.cutscene.title": "Zwischensequenz",
-  "meta.cutscene.skip": "{key} halten zum Überspringen",
   "meta.rewards.count": "Belohnungen: {count}",
   "meta.deeds.claimed": "Eingefordert: {name}",
   "meta.history.none": "Noch keine Siedlungen",

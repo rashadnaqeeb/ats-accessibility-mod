@@ -35,7 +35,6 @@
   "maptools.place.start": "{name}を配置中、{shape}",
   "maptools.place.start.path": "{name}を配置中。{key}で始点を設定、もう一度{key}でカーソルまで敷設",
   "maptools.place.start.area": "{name}を配置中。{key}で始点を設定、もう一度{key}でカーソルまで配置",
-  "maptools.place.fits": "配置可能",
   "maptools.place.no.offmap": "マップ外",
   "maptools.place.no.blocked": "配置不可",
   "maptools.place.no.blockedBy": "{name}が障害",

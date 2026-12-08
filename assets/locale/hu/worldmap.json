@@ -40,7 +40,6 @@
   "worldmap.embark.range": "Hatótáv: {count}",
   "worldmap.embark.at": "Itt: {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "{positive} pozitív, {negative} negatív",
   "worldmap.embark.deed": "Cselekedet: {name}",
   "worldmap.embark.caravan": "{number}. karaván",
   "worldmap.embark.caravan_locked": "Zárolt karaván",

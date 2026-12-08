@@ -56,7 +56,6 @@
     "other": "{name}, สแตก {count}"
   },
   "settlement.species.all": "ทุกเผ่าพันธุ์",
-  "settlement.species.col.target": "กำลังเปลี่ยนเป็น",
   "settlement.species.col.threshold": "กำลังใจที่ให้ชื่อเสียง",
   "settlement.species.col.housing": "ที่อยู่อาศัยว่าง",
   "settlement.species.row": "กำลังใจ {resolve}, ชาวบ้าน {population} คน, ว่าง {free} คน",
@@ -71,14 +70,12 @@
   "settlement.windows.name": "หน้าต่าง",
   "settlement.windows.routes.collect": "รอเก็บ {count}",
   "settlement.windows.routes.start": "เริ่มได้ {count}",
-  "settlement.windows.menu": "เมนูเกม",
   "settlement.readout.summary.text": "ชื่อเสียง {reputation} จาก {reputationMax}, ความร้อนรน {impatience} จาก {impatienceMax}, ความเป็นศัตรูเลเวล {level}, {points} จาก {next}",
   "settlement.readout.species.none": "ไม่มีเผ่าพันธุ์อยู่",
   "settlement.readout.species.text": "{species} {population} คน, กำลังใจ {resolve} จาก {threshold}",
   "settlement.readout.orders.none": "ไม่มีคำสั่งที่ติดตาม",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population} คน, กำลังใจ {resolve}",
-  "settlement.readout.species.target": "กำลังเปลี่ยนเป็น {target}",
   "settlement.time.hours": {
     "other": "{count} ชั่วโมง"
   },

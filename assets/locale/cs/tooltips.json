@@ -80,8 +80,6 @@
   "tooltips.order.variant": "Varianta {number}",
   "tooltips.order.required": "Požadováno",
   "tooltips.order.objective_stored": "{objective}, na skladě {stored}",
-  "tooltips.order.objective_from": "{objective}, zdroj: {source}",
-  "tooltips.order.objective_target": "{objective}, cíl {target}",
   "tooltips.order.waits_for": "Zamčeno, vyžaduje: {order}",
   "tooltips.trader.arrived": "V osadě",
   "tooltips.trader.buys": "Kupuje: {goods}",

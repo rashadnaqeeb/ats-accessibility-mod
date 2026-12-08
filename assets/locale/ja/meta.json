@@ -25,7 +25,6 @@
   "meta.ironman.enter": "城塞に入る",
   "meta.ironman.ending": "女王がお待ちです",
   "meta.cutscene.title": "カットシーン",
-  "meta.cutscene.skip": "{key}の長押しでスキップ",
   "meta.rewards.count": "報酬：{count}件",
   "meta.deeds.claimed": "{name}の報酬を獲得",
   "meta.deeds.track": "追跡",

@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Entra nella Cittadella",
   "meta.ironman.ending": "la Regina ti aspetta",
   "meta.cutscene.title": "Filmato",
-  "meta.cutscene.skip": "Tieni premuto {key} per saltare",
   "meta.rewards.count": "ricompense: {count}",
   "meta.deeds.claimed": "Ricompensa riscattata: {name}",
   "meta.history.none": "Ancora nessun insediamento",

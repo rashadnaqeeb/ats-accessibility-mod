@@ -2,13 +2,8 @@
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "請稍候，教學尚未就緒",
   "guidance.tutorial.none": "沒有教學指示",
-  "guidance.tutorial.text.camera": "以 {keys} 移動地圖游標。",
-  "guidance.tutorial.text.blueprint": "現在，選擇一張新藍圖。按 {next} 直到「{stop}」，然後在「藍圖」上按 {press}。",
   "guidance.tutorial.text.time": "在地圖上按 {map}，或在任何畫面按 {anywhere}，即可繼續。",
   "guidance.tutorial.text.engines": "我們試試在這座工具坊安裝雨水龐克引擎。工具坊的面板已經開啟。按 {next} 直到「{stop}」，然後在連接管線的按鈕上按 {press}。",
-  "guidance.tutorial.text.cycle": "它就要來了，所以所有商隊都不許出發。若要結束循環，請按 {next} 直到「{stop}」，然後在「{line}」上按 {press}。",
-  "guidance.tutorial.hint.reputation": "按 {anywhere} 可聽取聲望和厭煩值。",
-  "guidance.tutorial.hint.build": "在這則訊息之後，按 {next} 到「{stop}」，找到建築後按 {press}，再以 {keys} 選擇位置並按 {place}。",
   "guidance.tutorial.hint.capital": "按 {next} 直到「{stop}」，然後在「{line}」上按 {press}。",
   "guidance.tutorial.hint.embark": "以 {keys} 在地圖上移動，並在範圍內的地塊上按 {press}。按 {status} 可得知該地塊能否啟程。",
   "guidance.alert.no_trees_marked": "標記要砍伐的樹木，以便更快速地在森林中開闢道路並到達林間空地。在地圖上移到樹木，再按 {mark}。",
@@ -19,6 +14,5 @@
   "guidance.alert.cornerstone": "女王不時會提供威力強大的基石給你。按 {next} 直到「{stop}」，然後在「待選基石」上按 {press}。",
   "guidance.alert.hostility": "風暴期間森林的高度敵意會摧毀你人民的信念。如需降低敵意，請取消指派伐木工、在遠古爐床獻祭燃料，或是建造額外的爐床。如需了解敵意來源，請在地圖上按 {go}，然後在「森林的敵意」上按 {details}。",
   "guidance.good.scrolls": "用於教育的服務貨物。無法在教學課程中使用。在林間空地事件中移到這項貨物，再按 {press} 即可更換為其他資源。",
-  "guidance.intro.title": "開場動畫。按住 {key} 跳過。",
   "guidance.bind.tutorial.repeat": "重複教學指示"
 }

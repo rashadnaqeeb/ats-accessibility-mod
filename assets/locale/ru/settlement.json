@@ -58,7 +58,6 @@
     "many": "{name}, {count} раз"
   },
   "settlement.species.all": "Все расы",
-  "settlement.species.col.target": "Будущий настрой",
   "settlement.species.col.threshold": "Настрой для репутации",
   "settlement.species.col.housing": "Свободное жильё",
   "settlement.species.row": "настрой {resolve}, поселенцев {population}, свободных {free}",
@@ -74,14 +73,12 @@
   "settlement.windows.name": "Окна",
   "settlement.windows.routes.collect": "можно собрать: {count}",
   "settlement.windows.routes.start": "можно начать: {count}",
-  "settlement.windows.menu": "Меню игры",
   "settlement.readout.summary.text": "Репутация {reputation} из {reputationMax}, нетерпение {impatience} из {impatienceMax}, уровень враждебности {level}, {points} из {next}",
   "settlement.readout.species.none": "Рас пока нет",
   "settlement.readout.species.text": "{species} {population}, настрой {resolve} из {threshold}",
   "settlement.readout.orders.none": "Нет отслеживаемых указов",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, настрой {resolve}",
-  "settlement.readout.species.target": "станет {target}",
   "settlement.time.hours": {
     "one": "{count} час",
     "few": "{count} часа",

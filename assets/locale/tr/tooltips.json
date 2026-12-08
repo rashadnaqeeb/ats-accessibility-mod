@@ -75,8 +75,6 @@
   "tooltips.order.variant": "Seçenek {number}",
   "tooltips.order.required": "Gereken",
   "tooltips.order.objective_stored": "{objective}, depoda {stored}",
-  "tooltips.order.objective_from": "{objective}, kaynak: {source}",
-  "tooltips.order.objective_target": "{objective}, hedef {target}",
   "tooltips.order.waits_for": "Kilitli, önce gereken: {order}",
   "tooltips.trader.arrived": "Yerleşimde",
   "tooltips.trader.buys": "Satın aldıkları: {goods}",

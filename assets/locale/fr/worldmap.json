@@ -42,7 +42,6 @@
   "worldmap.embark.range": "Portée : {count}",
   "worldmap.embark.at": "Ici : {name}",
   "worldmap.embark.way": "{name} : {way}",
-  "worldmap.embark.mysteries": "{positive} positifs, {negative} négatifs",
   "worldmap.embark.deed": "Haut fait : {name}",
   "worldmap.embark.caravan": "Caravane {number}",
   "worldmap.embark.caravan_locked": "Caravane verrouillée",

@@ -58,7 +58,6 @@
     "other": "{name}, {count} veces"
   },
   "settlement.species.all": "Todas las especies",
-  "settlement.species.col.target": "Tiende a",
   "settlement.species.col.threshold": "Umbral de Reputación",
   "settlement.species.col.housing": "Plazas libres",
   "settlement.species.row": "determinación {resolve}, pobladores {population}, libres {free}",
@@ -73,14 +72,12 @@
   "settlement.windows.name": "Ventanas",
   "settlement.windows.routes.collect": "por recoger: {count}",
   "settlement.windows.routes.start": "se pueden iniciar: {count}",
-  "settlement.windows.menu": "Menú del juego",
   "settlement.readout.summary.text": "Reputación {reputation} de {reputationMax}, Impaciencia {impatience} de {impatienceMax}, nivel de Hostilidad {level}, {points} de {next} puntos",
   "settlement.readout.species.none": "No hay especies",
   "settlement.readout.species.text": "{species} {population}, determinación {resolve} de {threshold}",
   "settlement.readout.orders.none": "No hay órdenes rastreadas",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, determinación {resolve}",
-  "settlement.readout.species.target": "tiende a {target}",
   "settlement.time.hours": {
     "one": "{count} hora",
     "other": "{count} horas"

@@ -57,7 +57,6 @@
     "other": "{name}, {count} volte"
   },
   "settlement.species.all": "Tutte le specie",
-  "settlement.species.col.target": "Tende a",
   "settlement.species.col.threshold": "Determinazione per la reputazione",
   "settlement.species.col.housing": "Alloggi liberi",
   "settlement.species.row": "determinazione {resolve}, abitanti {population}, liberi {free}",
@@ -72,14 +71,12 @@
   "settlement.windows.name": "Finestre",
   "settlement.windows.routes.collect": "da raccogliere {count}",
   "settlement.windows.routes.start": "avviabili {count}",
-  "settlement.windows.menu": "Menu di gioco",
   "settlement.readout.summary.text": "Reputazione {reputation} su {reputationMax}, impazienza {impatience} su {impatienceMax}, livello di ostilità {level}, {points} su {next}",
   "settlement.readout.species.none": "Nessuna specie presente",
   "settlement.readout.species.text": "{species} {population}, determinazione {resolve} su {threshold}",
   "settlement.readout.orders.none": "Nessun ordine tracciato",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, determinazione {resolve}",
-  "settlement.readout.species.target": "tende a {target}",
   "settlement.time.hours": {
     "one": "{count} ora",
     "other": "{count} ore"

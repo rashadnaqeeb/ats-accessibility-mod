@@ -18,5 +18,4 @@ tooltips.building.seeded = nav.farmfield.seeded_with crop
 tooltips.building.plowed = common.plowed
 tooltips.building.empty_field = common.empty
 tooltips.building.mine_ore = util.tile_info.mine_ore ore charges max
-tooltips.order.objective_from = reflection.orders.objective_from objective source
 tooltips.order.waits_for = overlay.orders.locked.requires order

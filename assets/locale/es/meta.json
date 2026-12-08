@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Entrar en la Ciudadela",
   "meta.ironman.ending": "la Reina te espera",
   "meta.cutscene.title": "Escena",
-  "meta.cutscene.skip": "Mantén pulsado {key} para saltarla",
   "meta.rewards.count": "recompensas: {count}",
   "meta.deeds.claimed": "Reclamada: {name}",
   "meta.deeds.track": "Rastreada",

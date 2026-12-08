@@ -2,13 +2,8 @@
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Moment, das Tutorial ist noch nicht so weit",
   "guidance.tutorial.none": "Keine Tutorial-Anweisung",
-  "guidance.tutorial.text.camera": "Bewege den Cursor auf der Karte mit {keys}.",
-  "guidance.tutorial.text.blueprint": "Entscheide dich jetzt für einen neuen Entwurf. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „Entwürfe“.",
   "guidance.tutorial.text.time": "Drücke zum Fortsetzen {map} auf der Karte oder {anywhere} an beliebiger Stelle.",
   "guidance.tutorial.text.engines": "Versuchen wir nun, Regenpunk-Maschinen in diesem Werkzeugladen zu installieren. Sein Fenster ist geöffnet. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf der Schaltfläche, die die Rohre verbindet.",
-  "guidance.tutorial.text.cycle": "Der Sturm steht vor der Tür, es dürfen daher im Augenblick keine Karawanen aufbrechen. Um den Zyklus abzuschließen, drücke {next}, bis du „{stop}“ hörst, dann {press} auf „{line}“.",
-  "guidance.tutorial.hint.reputation": "Drücke {anywhere}, um Reputation und Ungeduld zu hören.",
-  "guidance.tutorial.hint.build": "Drücke nach dieser Meldung {next} für „{stop}“, tippe den Namen des Gebäudes und drücke {press}. Wähle dann mit {keys} einen Platz und drücke {place}.",
   "guidance.tutorial.hint.capital": "Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „{line}“.",
   "guidance.tutorial.hint.embark": "Bewege dich mit {keys} über die Karte und drücke {press} auf einem Feld in Reichweite. {status} sagt, ob du dorthin losziehen kannst.",
   "guidance.alert.no_trees_marked": "Um einen Weg durch den Wald zu bahnen und Lichtungen schneller zu erreichen, kannst du bestimmte Bäume markieren und sie so fällen lassen. Drücke dazu auf der Karte {mark} auf einem Baum.",
@@ -19,6 +14,5 @@
   "guidance.alert.cornerstone": "Von Zeit zu Zeit bietet dir die Königin mächtige Grundsteine an. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „Grundsteine zur Auswahl“.",
   "guidance.alert.hostility": "Wenn der Wald während des Sturms eine hohe Feindseligkeit aufweist, zerstört das die Entschlossenheit deiner Dorfbewohner. Um die Feindseligkeit zu verringern, rufe Holzfäller zurück, opfere in der Ur-Feuerstelle Brennstoff oder baue zusätzliche Feuerstellen. Um mehr über Quellen von Feindseligkeit zu erfahren, drücke {go} auf der Karte, dann {details} auf „Feindseligkeit des Waldes“.",
   "guidance.good.scrolls": "Dienstwaren, die für die Bildung eingesetzt werden. In diesem Tutorial nicht verfügbar. Drücke im Lichtungsereignis {press} darauf, um zu einer anderen Ressource zu wechseln.",
-  "guidance.intro.title": "Intro. {key} halten zum Überspringen.",
   "guidance.bind.tutorial.repeat": "Tutorial-Anweisung wiederholen"
 }

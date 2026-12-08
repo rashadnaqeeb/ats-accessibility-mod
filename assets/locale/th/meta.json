@@ -25,7 +25,6 @@
   "meta.ironman.enter": "เข้าสู่ป้อมปราการ",
   "meta.ironman.ending": "ราชินีรออยู่",
   "meta.cutscene.title": "คัตซีน",
-  "meta.cutscene.skip": "กด {key} ค้างไว้เพื่อข้าม",
   "meta.rewards.count": "รางวัล: {count}",
   "meta.deeds.claimed": "รับรางวัลแล้ว: {name}",
   "meta.deeds.track": "ติดตาม",

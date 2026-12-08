@@ -34,7 +34,6 @@
   "maptools.place.start": "正在放置 {name}，{shape}",
   "maptools.place.start.path": "正在放置 {name}。按 {key} 标记起点，再按 {key} 铺设到光标处",
   "maptools.place.start.area": "正在放置 {name}。按 {key} 标记一角，再按 {key} 填满到光标处",
-  "maptools.place.fits": "可放置",
   "maptools.place.no.offmap": "超出地图",
   "maptools.place.no.blocked": "被阻挡",
   "maptools.place.no.blockedBy": "被 {name} 阻挡",

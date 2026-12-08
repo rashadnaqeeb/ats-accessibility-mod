@@ -77,8 +77,6 @@
   "tooltips.order.variant": "Variante {number}",
   "tooltips.order.required": "Benötigt",
   "tooltips.order.objective_stored": "{objective}, {stored} auf Lager",
-  "tooltips.order.objective_from": "{objective} durch {source}",
-  "tooltips.order.objective_target": "{objective}, Ziel {target}",
   "tooltips.order.waits_for": "Gesperrt, benötigt: {order}",
   "tooltips.trader.arrived": "In der Siedlung",
   "tooltips.trader.buys": "Kauft: {goods}",

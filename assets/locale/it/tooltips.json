@@ -79,8 +79,6 @@
   "tooltips.order.variant": "Variante {number}",
   "tooltips.order.required": "Quantità richiesta",
   "tooltips.order.objective_stored": "{objective}, in deposito {stored}",
-  "tooltips.order.objective_from": "{objective}, da {source}",
-  "tooltips.order.objective_target": "{objective}, obiettivo {target}",
   "tooltips.order.waits_for": "Bloccato, richiede {order}",
   "tooltips.trader.arrived": "Nell'insediamento",
   "tooltips.trader.buys": "Compra: {goods}",

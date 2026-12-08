@@ -35,7 +35,6 @@
   "maptools.place.start": "Platzieren: {name}, {shape}",
   "maptools.place.start.path": "Platzieren: {name}. {key} setzt den Anfang, noch einmal {key} baut bis zum Cursor",
   "maptools.place.start.area": "Platzieren: {name}. {key} setzt eine Ecke, noch einmal {key} füllt bis zum Cursor",
-  "maptools.place.fits": "passt",
   "maptools.place.no.offmap": "außerhalb der Karte",
   "maptools.place.no.blocked": "blockiert",
   "maptools.place.no.blockedBy": "blockiert durch {name}",

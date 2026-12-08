@@ -40,7 +40,6 @@
   "worldmap.embark.range": "入植範囲：{count}",
   "worldmap.embark.at": "現在地 {name}",
   "worldmap.embark.way": "{name}：{way}",
-  "worldmap.embark.mysteries": "有益 {positive}、有害 {negative}",
   "worldmap.embark.deed": "業績：{name}",
   "worldmap.embark.caravan": "キャラバン {number}",
   "worldmap.embark.caravan_locked": "ロック中のキャラバン",

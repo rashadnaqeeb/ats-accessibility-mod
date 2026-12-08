@@ -7,7 +7,8 @@ from tables import ENGLISH
 
 DEFAULT = Path.home() / "ats-rig" / "game-texts"
 # Where the things in plurals.json get their names. A "Carpenter" is also a profession.
-NAMES = ("Building_", "Relic_", "Deposit_", "Lake_", "Ore_", "Spring_", "Resource_", "Good_")
+NAMES = ("Building_", "Relic_", "Deposit_", "Lake_", "Ore_", "Spring_", "Resource_")
+GOODS = ("Good_", "Water_")
 
 
 class GameTexts:
@@ -62,11 +63,12 @@ def run_search(text, language, folder, limit, report):
 
 
 def english_names(project):
-    """English name of one -> the plural keys of the things so named."""
+    """English name of one, as "good: Plank" for a good -> the plural keys of the things so named."""
     names = {}
     for key, value in tables.read(project.table_path(ENGLISH, "plurals")).items():
         if tables.is_plural(value) and value["one"].startswith("{count} "):
-            names.setdefault(value["one"][len("{count} "):], []).append(key)
+            good = "good: " if key.startswith("plurals.good.") else ""
+            names.setdefault(good + value["one"][len("{count} "):], []).append(key)
     return names
 
 
@@ -79,13 +81,14 @@ def run_names(project, language, sheet, folder, report):
         game, by_name = GameTexts(folder), {}
         for key, text in game.of(ENGLISH).items():
             by_name.setdefault(text.strip().casefold(), []).append(key)
-        result = {}
-        there = {}
+        english, result, there = tables.read(project.table_path(ENGLISH, "plurals")), {}, {}
         if project.table_path(language, "plurals").exists():
             there = tables.read(project.table_path(language, "plurals"))
         for name, keys in names.items():
-            found = by_name.get(name.casefold(), [])
-            found = [k for k in found if k.startswith(NAMES)] or found
+            # The game names most goods in the plural.
+            found = [k for text in (name.removeprefix("good: "), english[keys[0]]["other"].removeprefix("{count} "))
+                     for k in by_name.get(text.casefold(), [])]
+            found = [k for k in found if k.startswith(GOODS if name.startswith("good: ") else NAMES)] or found
             entry = {"game": " / ".join(dict.fromkeys(game.of(language).get(k, "") for k in found))}
             entry.update((c, there.get(keys[0], {}).get(c, "")) for c in wanted)
             result[name] = entry

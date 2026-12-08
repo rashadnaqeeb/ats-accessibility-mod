@@ -34,7 +34,6 @@
   "maptools.place.start": "Lerakás: {name}, {shape}",
   "maptools.place.start.path": "Lerakás: {name}. {key}: kezdőpont, újra {key}: lerakás a kurzorig",
   "maptools.place.start.area": "Lerakás: {name}. {key}: első sarok, újra {key}: kitöltés a kurzorig",
-  "maptools.place.fits": "elfér",
   "maptools.place.no.offmap": "térképen kívül",
   "maptools.place.no.blocked": "akadály",
   "maptools.place.no.blockedBy": "útban van {name}",

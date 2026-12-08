@@ -76,8 +76,6 @@
   "tooltips.order.variant": "パターン {number}",
   "tooltips.order.required": "必要",
   "tooltips.order.objective_stored": "{objective}、在庫 {stored}",
-  "tooltips.order.objective_from": "{objective}、{source}から",
-  "tooltips.order.objective_target": "{objective}、目標 {target}",
   "tooltips.order.waits_for": "ロック中、必要な指令 {order}",
   "tooltips.trader.arrived": "入植地に滞在中",
   "tooltips.trader.buys": "買い取る品：{goods}",

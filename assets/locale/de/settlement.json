@@ -57,7 +57,6 @@
     "other": "{name}, {count} Mal"
   },
   "settlement.species.all": "Alle Spezies",
-  "settlement.species.col.target": "Zielwert",
   "settlement.species.col.threshold": "Entschlossenheit für Reputation",
   "settlement.species.col.housing": "Freier Wohnraum",
   "settlement.species.row": "Entschlossenheit {resolve}, {population} Dorfbewohner, {free} frei",
@@ -73,14 +72,12 @@
   "settlement.windows.name": "Fenster",
   "settlement.windows.routes.collect": "{count} zum Einsammeln",
   "settlement.windows.routes.start": "{count} startbereit",
-  "settlement.windows.menu": "Spielmenü",
   "settlement.readout.summary.text": "Reputation {reputation} von {reputationMax}, Ungeduld {impatience} von {impatienceMax}, Feindseligkeitsstufe {level}, {points} von {next}",
   "settlement.readout.species.none": "Keine Spezies anwesend",
   "settlement.readout.species.text": "{species} {population}, Entschlossenheit {resolve} von {threshold}",
   "settlement.readout.orders.none": "Keine verfolgten Aufträge",
   "settlement.readout.orders.text": "{order}: {objectives}",
   "settlement.readout.species.unrewarded": "{species} {population}, Entschlossenheit {resolve}",
-  "settlement.readout.species.target": "Zielwert {target}",
   "settlement.time.hours": {
     "one": "{count} Stunde",
     "other": "{count} Stunden"

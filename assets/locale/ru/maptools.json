@@ -34,7 +34,6 @@
   "maptools.place.start": "Размещение: {name}, {shape}",
   "maptools.place.start.path": "Размещение: {name}. {key} отмечает начало, ещё раз {key} прокладывает до курсора",
   "maptools.place.start.area": "Размещение: {name}. {key} отмечает угол, ещё раз {key} заполняет до курсора",
-  "maptools.place.fits": "помещается",
   "maptools.place.no.offmap": "за краем карты",
   "maptools.place.no.blocked": "занято",
   "maptools.place.no.blockedBy": "мешает {name}",

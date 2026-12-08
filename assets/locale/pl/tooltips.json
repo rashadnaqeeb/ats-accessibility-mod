@@ -80,8 +80,6 @@
   "tooltips.order.variant": "Wariant {number}",
   "tooltips.order.required": "Wymagane",
   "tooltips.order.objective_stored": "{objective}, w magazynie {stored}",
-  "tooltips.order.objective_from": "{objective}, źródło: {source}",
-  "tooltips.order.objective_target": "{objective}, cel {target}",
   "tooltips.order.waits_for": "Zablokowane, wymaga: {order}",
   "tooltips.trader.arrived": "W osadzie",
   "tooltips.trader.buys": "Kupuje: {goods}",

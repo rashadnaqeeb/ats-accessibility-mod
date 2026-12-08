@@ -2,13 +2,8 @@
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Počkej, výuka ještě není připravená",
   "guidance.tutorial.none": "Žádný pokyn výuky",
-  "guidance.tutorial.text.camera": "Kurzorem po mapě pohybuj klávesami {keys}.",
-  "guidance.tutorial.text.blueprint": "Teď si vyber nový nákres. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce Nákresy.",
   "guidance.tutorial.text.time": "Stiskni {map} na mapě nebo {anywhere} kdekoli a hra bude pokračovat.",
   "guidance.tutorial.text.engines": "Pojďme zkusit nainstalovat dešťopunkové motory do této nástrojárny. Její panel je otevřený. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na tlačítku, které připojí potrubí.",
-  "guidance.tutorial.text.cycle": "Už je skoro tady, takže žádné karavany nesmějí vyrazit ven. Cyklus dokončíš takto: tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce {line}.",
-  "guidance.tutorial.hint.reputation": "Stiskni {anywhere} a uslyšíš stav reputace a netrpělivosti.",
-  "guidance.tutorial.hint.build": "Po této zprávě přejdi klávesou {next} do části {stop}, napiš název budovy a stiskni {press}, potom vyber místo klávesami {keys} a stiskni {place}.",
   "guidance.tutorial.hint.capital": "Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce {line}.",
   "guidance.tutorial.hint.embark": "Po mapě se pohybuj klávesami {keys} a na poli v dosahu stiskni {press}. {status} řekne, zda tam lze vyrazit.",
   "guidance.alert.no_trees_marked": "Pokud se chceš prosekat lesem a dostat se k hájům rychleji, můžeš označit určité stromy k pokácení. Na mapě stiskni {mark} na stromě.",
@@ -19,6 +14,5 @@
   "guidance.alert.cornerstone": "Jednou za čas ti královna nabídne významné milníky. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce Milníky k výběru.",
   "guidance.alert.hostility": "Vysoká nevraživost lesa během bouře bude mít tvrdý dopad na odhodlání tvých vesničanů. Nevraživost snížíš tak, že odvoláš dřevorubce, obětuješ palivo v prastarém krbu nebo postavíš dodatečné krby. Zdroje nevraživosti zjistíš, když stiskneš {go} na mapě a potom {details} na položce Nevraživost lesa.",
   "guidance.good.scrolls": "Zboží služeb, které se používá ke vzdělání. V této výuce není dostupné. V události háje na něm stiskni {press} a přepni na jinou surovinu.",
-  "guidance.intro.title": "Úvod. Podrž {key} pro přeskočení.",
   "guidance.bind.tutorial.repeat": "Zopakovat pokyn výuky"
 }

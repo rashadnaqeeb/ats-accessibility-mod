@@ -80,8 +80,6 @@
   "tooltips.order.variant": "Варіант {number}",
   "tooltips.order.required": "Обов'язково",
   "tooltips.order.objective_stored": "{objective}, у сховищі {stored}",
-  "tooltips.order.objective_from": "{objective}, джерело: {source}",
-  "tooltips.order.objective_target": "{objective}, ціль {target}",
   "tooltips.order.waits_for": "Заблоковано, спершу потрібно: {order}",
   "tooltips.trader.arrived": "У поселенні",
   "tooltips.trader.buys": "Купує: {goods}",

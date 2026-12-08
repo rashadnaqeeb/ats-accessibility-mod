@@ -2,13 +2,8 @@
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Espera, el tutorial aún no está listo",
   "guidance.tutorial.none": "Sin instrucción del tutorial",
-  "guidance.tutorial.text.camera": "Usa {keys} para mover el cursor del mapa.",
-  "guidance.tutorial.text.blueprint": "Ahora, elige un plano nuevo. Presiona {next} hasta {stop} y luego {press} en Planos por elegir.",
   "guidance.tutorial.text.time": "Presiona {map} en el mapa, o {anywhere} en cualquier parte, para continuar.",
   "guidance.tutorial.text.engines": "Intentemos instalar unos cuantos motores lluviapunk en esta tienda de herramientas. Su panel está abierto. Presiona {next} hasta {stop} y luego {press} en el botón para conectar las tuberías.",
-  "guidance.tutorial.text.cycle": "Está sobre nosotros, así que no se permite la partida de ninguna caravana. Para terminar el ciclo, presiona {next} hasta {stop} y luego {press} en {line}.",
-  "guidance.tutorial.hint.reputation": "Presiona {anywhere} para escuchar la reputación y la impaciencia.",
-  "guidance.tutorial.hint.build": "Después de este mensaje, presiona {next} hasta {stop}, escribe el nombre de la edificación y presiona {press}; luego elige un lugar con {keys} y presiona {place}.",
   "guidance.tutorial.hint.capital": "Presiona {next} hasta {stop} y luego {press} en {line}.",
   "guidance.tutorial.hint.embark": "Recorre el mapa con {keys} y presiona {press} en un hexágono a tu alcance. {status} dice si puedes embarcar ahí.",
   "guidance.alert.no_trees_marked": "Para avanzar por el bosque y encontrar claros más rápido, marca árboles para talarlos. Presiona {mark} en un árbol del mapa.",
@@ -19,6 +14,5 @@
   "guidance.alert.cornerstone": "Cada tanto, la reina te ofrecerá poderosos elementos clave. Presiona {next} hasta {stop} y luego {press} en Elementos clave por elegir.",
   "guidance.alert.hostility": "La gran hostilidad del bosque durante la tormenta aplastará la determinación de tu pueblo. Si quieres reducirla, desasigna taladores, sacrifica combustible en el hogar ancestral o construye más hogares. Para conocer las fuentes de hostilidad, presiona {go} en el mapa y luego {details} en Hostilidad del bosque.",
   "guidance.good.scrolls": "Bienes de servicio que sirven para la educación. No disponibles en este tutorial. Presiona {press} en este bien, dentro del evento en claro, para cambiar a otro recurso.",
-  "guidance.intro.title": "Introducción. Mantén {key} para omitirla.",
   "guidance.bind.tutorial.repeat": "Repetir la instrucción del tutorial"
 }

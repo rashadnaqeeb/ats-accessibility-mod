@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Vstoupit do citadely",
   "meta.ironman.ending": "čeká na tebe královna",
   "meta.cutscene.title": "Animace",
-  "meta.cutscene.skip": "Podrž {key} pro přeskočení",
   "meta.rewards.count": "odměny: {count}",
   "meta.deeds.claimed": "Vyzvednuto: {name}",
   "meta.history.none": "Zatím žádné osady",

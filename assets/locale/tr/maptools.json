@@ -35,7 +35,6 @@
   "maptools.place.start": "Yerleştiriliyor: {name}, {shape}",
   "maptools.place.start.path": "Yerleştiriliyor: {name}. {key} başlangıcı işaretler, tekrar {key} imlece kadar döşer",
   "maptools.place.start.area": "Yerleştiriliyor: {name}. {key} bir köşeyi işaretler, tekrar {key} imlece kadar doldurur",
-  "maptools.place.fits": "uygun",
   "maptools.place.no.offmap": "harita dışında",
   "maptools.place.no.blocked": "engel var",
   "maptools.place.no.blockedBy": "{name} engelliyor",

@@ -30,9 +30,7 @@
   "021b4612706a9b34": "Numpad 6",
   "0226c9e3f1a513da": "Seal already attempted",
   "02588cb4a2a3bda8": "Always sells: {goods}",
-  "029bb5ba73576ada": "heading to {target}",
   "029cc4564f2fbb7f": "Hold {key} for two seconds to leave",
-  "02ee725b145eb11e": "No entries",
   "032b5a60d38e3fc0": "Soil",
   "036dcf6a806a962b": "Rating raised by the penalty",
   "037c968467aa3fd7": "Escape",
@@ -91,13 +89,11 @@
   "09b8e5c18235d4ac": "Blightrot Cyst on {building}",
   "09cf3fa73b1b5acf": "Seal: {name}",
   "09f04951af4cd503": "negative",
-  "09f46644f7468496": "It is almost upon us, so no caravans are allowed to embark. To finish the cycle, press {next} until {stop}, then {press} on {line}.",
   "0a03d3a2365da7c0": {
     "one": "{count} Ancient Shrine",
     "other": "{count} Ancient Shrines"
   },
   "0a5f147c26dbd591": "Periodically, you'll be assigned new orders from the Citadel. Press {open} on the map to check the new objectives.",
-  "0a95ea23844deef9": "{objective}, target {target}",
   "0ac2a1575bd99938": "Custom scanner categories, world map",
   "0b554f3006a389f6": "{altar}: a pick is waiting until the storm ends",
   "0c15009f2440d1f2": {
@@ -163,7 +159,6 @@
   },
   "12698ce1ea5cd4ab": "Skipped",
   "1332fb5ec2c9e1c2": "{objective}, {stored} in storage",
-  "1338d753bf3a2850": "Now, choose a new blueprint. Press {next} until {stop}, then {press} on Blueprints.",
   "13679bce9198282a": "Ready to collect",
   "138dd5a775835cf9": "{relic}, in {time}: {effects}",
   "13a29a7012e12ff1": "Select the hex",
@@ -369,7 +364,6 @@
   "27e9e3224b810794": "{owned} of {total}",
   "285d69f0c5d1a00b": "Clipboard",
   "287f1418bc0174a3": "{name}, {way}",
-  "2897f0119b9d7cc8": "After this message, press {next} for {stop}, type the building's name and press {press}, then choose a place with {keys} and press {place}.",
   "28a2f3027a3f6f18": {
     "one": "{count} Medium Abandoned Cache",
     "other": "{count} Medium Abandoned Caches"
@@ -644,7 +638,6 @@
     "one": "{count} Sea Marrow Node (Small)",
     "other": "{count} Sea Marrow Nodes (Small)"
   },
-  "468690c457dbf7f8": "Heading to",
   "469393edfeaee86b": "Scanner reads coordinates",
   "46e7f1ba9c509a48": "{total} total, {percent}% Corruption",
   "47349b663c5761cd": "Placement cancelled",
@@ -876,10 +869,6 @@
   "5fd4003fe6f415c7": "Related goods",
   "5fd6e03e76122079": "Nothing to remove",
   "602105be12865d02": "Out of reach",
-  "6030292444f16e6a": {
-    "one": "{count} entry",
-    "other": "{count} entries"
-  },
   "6034059d16896cd0": "Option {number}",
   "6037fad00044b967": "Species resolve",
   "603f6bf914a831ae": "Assignment failed",
@@ -895,7 +884,6 @@
   "631668721f9e3317": "Rain Engines not installed",
   "633f4d93a148e46c": "{price} Impatience",
   "6354f629dbb8a7f4": "Tracked orders",
-  "638e249f4a15ebb8": "Filter",
   "6397d62c92f5203c": "Dollar",
   "63a3c4ea3523fb77": {
     "one": "{count} Advanced Rain Collector",
@@ -917,7 +905,6 @@
   "652a13d69ab62ceb": "Game menu",
   "6543430b792e0030": "Stop Rain Engines",
   "654dec30f8c3afc5": "off the map",
-  "658ace74701b4d47": "fits",
   "65a845155482f4a4": "selected, changes: {count}",
   "66042131f7b533a3": "Tilde",
   "661d882f1495ec87": "key binding",
@@ -1427,7 +1414,6 @@
     "one": "{count} Large Abandoned Cache",
     "other": "{count} Large Abandoned Caches"
   },
-  "a0f4d53bac24b7f3": "Intro. Hold {key} to skip.",
   "a10d1b819c4df0c3": "Season changed",
   "a1472bc1ea04bb5e": "@GameUI_SleepingIconTooltip_Header Inactive",
   "a14cd82d509059b3": {
@@ -1608,7 +1594,6 @@
     "one": "{count} Toolshop",
     "other": "{count} Toolshops"
   },
-  "b48ec87eb30cc4f0": "Hold {key} to skip",
   "b4aade112a87878d": "Navigate right, or increase",
   "b4ae108b3a460796": "No tracked orders",
   "b4b2a07c3cf41b32": {
@@ -1835,7 +1820,6 @@
     "one": "{count} Dead Leviathan",
     "other": "{count} Dead Leviathans"
   },
-  "cf7b4ff62742456a": "{objective} from {source}",
   "cfe08e7496187f02": "No entrance",
   "d0329347ea974d9c": "{name}, all {amount} offered",
   "d08cf97d1bb1ff7b": "Numpad 8",
@@ -1852,7 +1836,6 @@
     "one": "{count} Strider Port",
     "other": "{count} Strider Ports"
   },
-  "d1b15c49bb1f7902": "Press {anywhere} to hear reputation and impatience.",
   "d1dd462d202cd592": "Current level from any world map menu",
   "d226d18891d62ec5": "Change picture",
   "d22eaba880a379c9": {
@@ -1913,7 +1896,6 @@
   "d677190e0a9990e7": "Service",
   "d6e6a045c60033e1": "Requires {amount} {fragments}",
   "d740a9d9b377e424": "Woodcutters, {count} of {places}",
-  "d7665656eb731c90": "{positive} positive, {negative} negative",
   "d78be5d87dea0237": "No offers",
   "d7ad34a4879629cc": "Game events",
   "d7c3564da392adc4": "Needs {goods}",
@@ -2146,7 +2128,6 @@
     "other": "{count} Small Abandoned Caches"
   },
   "ef9c02194f4574c4": "Cycle ending",
-  "efa3c0c04a44eb4b": "Move the map cursor with {keys}.",
   "efcf5b41dfe2c40d": {
     "one": "Hearth range: {range} tile",
     "other": "Hearth range: {range} tiles"
@@ -2302,7 +2283,6 @@
   "fd45091096f62ace": "Hearth ignited or gone out",
   "fd9d6f1776fe21d8": "Expedition departed",
   "fe02680f247961a1": "Announcements",
-  "fe2392ace792d699": "Search {category}",
   "fe27a0074660ecc8": "Burning {good}",
   "fe98ef07f47d3254": {
     "one": "{count} Leech Broodmother (Small)",

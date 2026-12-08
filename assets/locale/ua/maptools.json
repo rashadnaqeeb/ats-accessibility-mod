@@ -34,7 +34,6 @@
   "maptools.place.start": "Розміщення: {name}, {shape}",
   "maptools.place.start.path": "Розміщення: {name}. {key} позначає початок, ще раз {key} прокладає до курсора",
   "maptools.place.start.area": "Розміщення: {name}. {key} позначає один кут, ще раз {key} заповнює до курсора",
-  "maptools.place.fits": "підходить",
   "maptools.place.no.offmap": "за межами мапи",
   "maptools.place.no.blocked": "заблоковано",
   "maptools.place.no.blockedBy": "заважає {name}",

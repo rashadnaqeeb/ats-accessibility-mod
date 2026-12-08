@@ -44,7 +44,6 @@
   "worldmap.embark.range": "Dosah: {count}",
   "worldmap.embark.at": "Zde je {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "pozitivní {positive}, negativní {negative}",
   "worldmap.embark.deed": "Skutek: {name}",
   "worldmap.embark.caravan": "Karavana {number}",
   "worldmap.embark.caravan_locked": "Zamčená karavana",

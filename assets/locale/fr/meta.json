@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Entrer dans la Citadelle",
   "meta.ironman.ending": "la reine vous attend",
   "meta.cutscene.title": "Cinématique",
-  "meta.cutscene.skip": "Maintenir {key} pour passer",
   "meta.rewards.count": "récompenses : {count}",
   "meta.deeds.claimed": "Récompense récupérée : {name}",
   "meta.deeds.track": "Suivi",

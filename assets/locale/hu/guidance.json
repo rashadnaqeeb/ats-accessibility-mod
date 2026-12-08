@@ -2,13 +2,8 @@
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Várj, az oktatójáték még nem folytatható",
   "guidance.tutorial.none": "Nincs oktatójáték-utasítás",
-  "guidance.tutorial.text.camera": "Mozgasd a kurzort a térképen ezekkel: {keys}.",
-  "guidance.tutorial.text.blueprint": "Most válassz egy új tervrajzot. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: Tervrajzok.",
   "guidance.tutorial.text.time": "Folytatás: {map} a térképen, vagy {anywhere} bárhol.",
   "guidance.tutorial.text.engines": "Próbálj meg esőhajtású motorokat telepíteni ebbe a Szerszámkészítő műhelybe. A panelje nyitva van. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} a csöveket csatlakoztató gombon.",
-  "guidance.tutorial.text.cycle": "Már majdnem itt az ideje, ezért egyetlen karaván sem indulhat útnak. A ciklus befejezéséhez lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: {line}.",
-  "guidance.tutorial.hint.reputation": "A Hírnév és a Türelmetlenség bemondása: {anywhere}.",
-  "guidance.tutorial.hint.build": "Ha ez az üzenet véget ért, lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}. Írd be az épület nevét, majd {press}. Válassz helyet ezekkel: {keys}, végül a lerakás: {place}.",
   "guidance.tutorial.hint.capital": "Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: {line}.",
   "guidance.tutorial.hint.embark": "Mozogj a térképen ezekkel: {keys}, majd {press} egy hatótávon belüli mezőn. Hogy indulhatsz-e az adott mezőre, ezzel tudod meg: {status}.",
   "guidance.alert.no_trees_marked": "Az erdőn átvágás és a tisztások gyorsabb elérése érdekében megjelölhetsz egyes fákat kivágásra. Megjelölés: {mark} egy fán a térképen.",
@@ -19,6 +14,5 @@
   "guidance.alert.cornerstone": "A Királynő időnként erős sarokköveket kínál neked. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: Választható sarokkövek.",
   "guidance.alert.hostility": "Az erdő hatalmas Fenyegetése a vihar során lemorzsolja a nép Eltökéltségét. A Fenyegetés csökkentéséhez hívj vissza favágókat, áldozz tüzelőt az Ősi Tűzhelyben, vagy építs további Tűzhelyeket. A Fenyegetés forrásai: {go} a térképen, majd {details} ezen a soron: Az erdő Fenyegetése.",
   "guidance.good.scrolls": "Oktatáshoz használt szolgáltatási cikkek. Nem elérhető ebben az oktatóanyagban. Átváltás egy másik nyersanyagra: {press} ezen az árun a tisztáseseménynél.",
-  "guidance.intro.title": "Intró. Kihagyás: {key} lenyomva tartva.",
   "guidance.bind.tutorial.repeat": "Oktatójáték utasításának megismétlése"
 }

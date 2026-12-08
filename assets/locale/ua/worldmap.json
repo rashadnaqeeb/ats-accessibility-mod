@@ -44,7 +44,6 @@
   "worldmap.embark.range": "Дальність: {count}",
   "worldmap.embark.at": "Ви тут: {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "позитивних {positive}, негативних {negative}",
   "worldmap.embark.deed": "Діяння: {name}",
   "worldmap.embark.caravan": "Караван {number}",
   "worldmap.embark.caravan_locked": "Заблокований караван",

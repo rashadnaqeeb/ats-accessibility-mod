@@ -564,6 +564,14 @@ class Game(Case):
         self.put("sheet.json", {"Vein": {"one": "Ader", "other": "{count} Adern"}})
         self.run_game("names", str(sheet), fails=True)
 
+    def test_names_of_goods(self):
+        self.english({"plurals.good.P": {"one": "{count} Plank", "other": "{count} Planks"}}, area="plurals")
+        self.put("game/en.json", {"Good_Planks_Name": "Planks", "Building_Planks_Name": "Planks"})
+        self.put("game/de.json", {"Good_Planks_Name": "Bretter", "Building_Planks_Name": "Falsch"})
+        sheet = self.root / "sheet.json"
+        self.run_game("names", str(sheet))
+        self.assertEqual(json.loads(sheet.read_text()), {"good: Plank": {"game": "Bretter", "one": "", "other": ""}})
+
     def translate_times(self):
         self.put("assets/locale/de/plurals.json", {"plurals.times": {"one": "{name} x{count}", "other": "{name} x{count}"}})
 

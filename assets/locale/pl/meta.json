@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Wejdź do Cytadeli",
   "meta.ironman.ending": "Królowa na ciebie czeka",
   "meta.cutscene.title": "Przerywnik filmowy",
-  "meta.cutscene.skip": "Przytrzymaj {key}, aby pominąć",
   "meta.rewards.count": "nagrody: {count}",
   "meta.deeds.claimed": "Odebrano: {name}",
   "meta.history.none": "Nie ma jeszcze żadnych osad",

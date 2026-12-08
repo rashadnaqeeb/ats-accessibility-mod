@@ -2,13 +2,8 @@
   "guidance.tutorial.with_hint": "{text} {hint}",
   "guidance.tutorial.wait": "Aguarde, o tutorial ainda não está pronto",
   "guidance.tutorial.none": "Nenhuma instrução do tutorial",
-  "guidance.tutorial.text.camera": "Use {keys} para mover o cursor do mapa.",
-  "guidance.tutorial.text.blueprint": "Agora, escolha um novo projeto. Pressione {next} até {stop}, depois {press} em Projetos a escolher.",
   "guidance.tutorial.text.time": "Pressione {map} no mapa, ou {anywhere} em qualquer lugar, para continuar.",
   "guidance.tutorial.text.engines": "Vamos tentar instalar Motores Rainpunk nesta Ferramentaria. O painel dela está aberto. Pressione {next} até {stop}, depois {press} no botão para conectar os tubos.",
-  "guidance.tutorial.text.cycle": "Ela está quase chegando, por isso nenhuma caravana pode embarcar. Para finalizar o ciclo, pressione {next} até {stop}, depois {press} em {line}.",
-  "guidance.tutorial.hint.reputation": "Pressione {anywhere} para ouvir a Reputação e a Impaciência.",
-  "guidance.tutorial.hint.build": "Depois desta mensagem, pressione {next} até {stop}, digite o nome da construção e pressione {press}. Depois escolha um lugar com {keys} e pressione {place}.",
   "guidance.tutorial.hint.capital": "Pressione {next} até {stop}, depois {press} em {line}.",
   "guidance.tutorial.hint.embark": "Percorra o mapa com {keys} e pressione {press} em um bloco dentro do alcance. {status} diz se dá para embarcar nesse bloco.",
   "guidance.alert.no_trees_marked": "Para abrir caminho pela floresta e chegar em clareiras mais depressa, você pode marcar certas árvores para serem derrubadas. Pressione {mark} em uma árvore no mapa.",
@@ -19,6 +14,5 @@
   "guidance.alert.cornerstone": "De tempos em tempos, a Rainha oferecerá poderosos pilares. Pressione {next} até {stop}, depois {press} em Pilares a escolher.",
   "guidance.alert.hostility": "A alta hostilidade da floresta durante a tempestade vai acabar com a Determinação do seu povo. Para reduzir a Hostilidade, remova lenhadores, sacrifique combustível na Lareira Antiga ou construa mais lareiras. Para saber as fontes de Hostilidade, pressione {go} no mapa, depois {details} em Hostilidade da Floresta.",
   "guidance.good.scrolls": "Materiais de serviço usados para Educação. Indisponível neste tutorial. Pressione {press} neste material, no Evento de Clareira, para trocar para outro recurso.",
-  "guidance.intro.title": "Introdução. Segure {key} para pular.",
   "guidance.bind.tutorial.repeat": "Repetir a instrução do tutorial"
 }

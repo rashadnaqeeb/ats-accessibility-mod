@@ -77,8 +77,6 @@
   "tooltips.order.variant": "{number}. változat",
   "tooltips.order.required": "Szükséges",
   "tooltips.order.objective_stored": "{objective}, raktárban {stored}",
-  "tooltips.order.objective_from": "{objective}, forrás: {source}",
-  "tooltips.order.objective_target": "{objective}, cél: {target}",
   "tooltips.order.waits_for": "Zárolt, szükséges hozzá: {order}",
   "tooltips.trader.arrived": "A településen",
   "tooltips.trader.buys": "Megveszi: {goods}",

@@ -40,7 +40,6 @@
   "worldmap.embark.range": "착수 범위: {count}",
   "worldmap.embark.at": "현재 위치 {name}",
   "worldmap.embark.way": "{name}: {way}",
-  "worldmap.embark.mysteries": "긍정적 {positive}, 부정적 {negative}",
   "worldmap.embark.deed": "공적: {name}",
   "worldmap.embark.caravan": "대상단 {number}",
   "worldmap.embark.caravan_locked": "잠긴 대상단",

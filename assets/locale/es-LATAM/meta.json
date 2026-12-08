@@ -25,7 +25,6 @@
   "meta.ironman.enter": "Entrar a la Ciudadela",
   "meta.ironman.ending": "la reina te espera",
   "meta.cutscene.title": "Cinemática",
-  "meta.cutscene.skip": "Mantén {key} para omitir",
   "meta.rewards.count": "recompensas: {count}",
   "meta.deeds.claimed": "Recompensa reclamada: {name}",
   "meta.deeds.track": "En seguimiento",

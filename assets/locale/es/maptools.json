@@ -34,7 +34,6 @@
   "maptools.place.start": "Colocando: {name}, {shape}",
   "maptools.place.start.path": "Colocando: {name}. {key} marca el inicio, {key} otra vez lo tiende hasta el cursor",
   "maptools.place.start.area": "Colocando: {name}. {key} marca una esquina, {key} otra vez rellena hasta el cursor",
-  "maptools.place.fits": "cabe",
   "maptools.place.no.offmap": "fuera del mapa",
   "maptools.place.no.blocked": "bloqueado",
   "maptools.place.no.blockedBy": "bloqueado por {name}",

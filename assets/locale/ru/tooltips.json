@@ -80,8 +80,6 @@
   "tooltips.order.variant": "Вариант {number}",
   "tooltips.order.required": "Требуется",
   "tooltips.order.objective_stored": "{objective}, на складе {stored}",
-  "tooltips.order.objective_from": "{objective}, источник: {source}",
-  "tooltips.order.objective_target": "{objective}, цель {target}",
   "tooltips.order.waits_for": "Заблокировано, нужен указ: {order}",
   "tooltips.trader.arrived": "В поселении",
   "tooltips.trader.buys": "Покупает: {goods}",
