@@ -114,6 +114,10 @@ namespace ATSAccessibility.Screens {
 
 		public virtual void OnPush() { }
 
+		/// <summary>Whether Enter on a plain line does the one thing there is to do on this screen: it
+		/// presses the only control, or with none goes back.</summary>
+		public virtual bool EnterDoesOnlyOption => true;
+
 		/// <summary>On a map screen: the Tab stop focus was in has emptied, and nothing is focused now.</summary>
 		public virtual void OnStopGone() { }
 

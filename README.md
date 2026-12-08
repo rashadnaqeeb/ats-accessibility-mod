@@ -54,7 +54,7 @@ These work the same in every menu, window and panel.
 - Up and Down: move through a list.
 - Right and Left: open and close a group, or move along the columns of a table.
 - Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can. On a priority for building or gathering, Shift changes every one of that kind instead.
-- Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down.
+- Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down. In a window with only one thing to press, Enter works from any line. With nothing to press, it closes the window.
 - Backspace: the game's right click, where it has one. For example, it takes a worker out of a slot.
 - Space or F1: read the details of what you are on.
 - Home and End: first and last item.

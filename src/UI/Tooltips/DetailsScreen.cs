@@ -41,6 +41,9 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (!_lines.Build(b, "details:")) _gone = true;
 		}
 
+		// A link is not the page's one option: Enter beside it does nothing.
+		public override bool EnterDoesOnlyOption => !_lines.HasLinks;
+
 		private bool _gone;
 
 		public override void OnUpdate() {
@@ -86,6 +89,9 @@ namespace ATSAccessibility.UI.Tooltips {
 			}
 			return doc;
 		}
+
+		/// <summary>Whether any line opens something.</summary>
+		public bool HasLinks => _doc != null && _doc.Lines.Exists(line => line.Links.Count > 0);
 
 		/// <summary>Declare the lines, under ids that start with <paramref name="prefix"/>. False when
 		/// there are none.</summary>

@@ -13,8 +13,9 @@ namespace ATSAccessibility.Screens.Guidance {
 	///
 	/// The game reveals a page letter by letter and shows the button only at the end, seconds
 	/// after the page was spoken. The screen is up for all of that time, so that an early Enter
-	/// does not land on the map; the button's line is silent until the button is there and then
-	/// says "Continue", which is the cue that the tutorial can go on.
+	/// does not land on the map; the button's line reads "Wait" until the button is there and then
+	/// says "Continue", which is the cue that the tutorial can go on. Enter on the text presses the
+	/// button too, as on any screen with one thing to press.
 	///
 	/// The screen also stays up over the second or two between one such text and the next, so
 	/// the keyboard does not go back to the map, and the map does not announce itself, between
@@ -51,8 +52,11 @@ namespace ATSAccessibility.Screens.Guidance {
 		protected override void Build(GraphBuilder b, TutorialTooltip tip) {
 			// No text line in the gap before the next text shows.
 			b.Line("tutorial:text", () => TutorialGuide.Shown(tip) ? TutorialGuide.Instruction(tip) : null);
-			// Always declared, so focus has a place to wait; named only once it can be pressed.
-			b.AddItem(ContinueId, GraphNodes.Button(() => Pressable(tip) ? ButtonName(tip) : null, () => Continue(tip)).WithLiveName());
+			// Always declared, so focus has a place to wait. Its name is spoken when it can be pressed;
+			// "Wait" is only read on arriving, not each time a text is answered.
+			b.AddItem(ContinueId, GraphNodes.Button(() => Pressable(tip) ? ButtonName(tip) : null, () => Continue(tip)).WithLiveName()
+				.With(new NodeAnnouncement(() => Pressable(tip) ? Loc.T("common.role.button") : null, kind: AnnouncementKinds.Role))
+				.With(new NodeAnnouncement(() => Pressable(tip) ? null : Loc.T("guidance.tutorial.not_yet"))));
 			b.SetStart(ContinueId);
 		}
 

@@ -408,6 +408,9 @@ namespace ATSAccessibility.UI {
 							case KeyGraph.TreeMove.EmptyGroup:
 								Speak(Loc.T("common.nav.no_details"), interrupt: true);
 								break;
+							default:
+								OnlyOption();
+								break;
 						}
 					}
 					return true;
@@ -604,6 +607,24 @@ namespace ATSAccessibility.UI {
 				Answered(node, st());
 			}
 			return true;
+		}
+
+		// Enter on a line with nothing of its own to press: on a screen with one thing to press, press
+		// it; on one with nothing to press at all, go back.
+		private void OnlyOption() {
+			if (Screen == null || Screen.StartUnfocused || !Screen.EnterDoesOnlyOption || _graph.Current == null) return;
+			GraphNode only = null;
+			foreach (var n in _graph.Current.Order) {
+				if (n.Vtable.OnActivate == null && n.Vtable.OnAdjust == null && n.Vtable.OnSecondary == null && !n.Expandable) continue;
+				if (only != null) return;
+				only = n;
+			}
+			if (only == null) Screen.InvokeAction(ActionIds.Back);
+			else if (only.Vtable.OnActivate != null) {
+				_live.Activated(only.Id, UnityEngine.Time.unscaledTime);
+				_pressedHere = only.Id;
+				only.Vtable.OnActivate();
+			}
 		}
 
 		private bool VtableAdjust(int sign, bool large) {
