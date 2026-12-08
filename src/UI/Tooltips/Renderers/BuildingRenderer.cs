@@ -210,6 +210,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// institution's recipe says how it compares with the best the player already has, as
 		// the markers of the build tooltip do.
 		private static void RecipeLines(BuildingModel model, Building building, DetailsDoc doc) {
+			// A hearth's "recipes" are the needs villagers meet while resting there and the services
+			// the Commons could offer. The game lists neither as something the hearth makes.
+			if (model is HearthModel) return;
 			var recipes = Recipes.Of(model);
 			if (recipes.Count == 0) return;
 			Dictionary<string, int> owned = null;
