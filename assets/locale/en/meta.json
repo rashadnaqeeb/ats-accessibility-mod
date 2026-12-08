@@ -64,6 +64,7 @@
 	"meta.profiles.created": "Created {name}",
 	"meta.profiles.losses": "losses {count}",
 	"meta.profiles.delete": "Delete",
+	"meta.daily.title": "@WorldUI_DailyChallenge_Header Daily Expedition",
 	"meta.daily.completed": "Completed today",
 	"meta.daily.unknown_species": "Unknown species: {count}",
 	"_meta.layouts.unnamed": "A saved training expedition the player has not named.",
