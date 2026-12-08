@@ -8,10 +8,10 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.
 - In a settlement, Tab from the map reaches the build menu, pending rewards, stats, species, goods and windows. This replaces F1, F2 and F3.
 - On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
-- Every key can be changed, in the new mod menu on Ctrl+M. You can also choose the mod's voice there.
+- Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
 - While placing a building, each tile says whether it fits or what is in the way.
 - Roads and farm fields can be laid in a line or area, by marking two points.
-- On a building: F mirrors it, C places another, Ctrl+P deactivates or activates it.
+- On a building: C places another, Ctrl+P deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
 - Opening a glade tells you what is in it.
 - You are warned 30 seconds before a glade event's threat strikes and before the trader leaves.
 - The scanner has new categories for villagers, construction sites and buildings that need attention, and you can make your own.

@@ -349,3 +349,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - Smoke pass 65aaf0d, T1 settled. The owner's real copy refreshed from 9c46a30 (same code, final translations). With the owner: the 2.0.0 notes, their own play. Then the VM pass (ask).
 - Owner, 2026-12-08: release notes "as short as humanly possible", no fluff, no per-screen detail. Then: too far; each line must clearly tell a player what is new, and nothing that did not visibly change for them is listed. Second version with the owner. The VM pass comes after the owner has played; ask again then.
 - Owner: the README is not a history file. Its "What moved since version 1" section is gone; do not bring it back.
+- The owner approved the 2.0.0 notes, 2026-12-08. Next: their own play, then the VM pass (ask).
