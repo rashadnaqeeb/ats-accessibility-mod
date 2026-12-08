@@ -2,13 +2,23 @@
 
 ## Changes since v1.8.0
 
-Full rewrite. Most keys changed: see the README. Old mod settings are not carried over.
+The mod is rewritten, and most keys changed. "What moved since version 1" in the README lists them. Old mod settings are not carried over.
 
-- Every window is accessible, with the same keys in all menus.
-- New scanner.
-- The world map moves with Q, W, E, Z, X and C.
-- Ctrl+M: settings, key changes, voice. Question mark: list of keys.
-- All 18 of the game's languages.
+- All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
+- Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.
+- In a settlement, Tab from the map reaches the build menu, pending rewards, stats, species, goods and windows. This replaces F1, F2 and F3.
+- On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
+- Every key can be changed, in the new mod menu on Ctrl+M. You can also choose the mod's voice there.
+- While placing a building, each tile says whether it fits or what is in the way.
+- Roads and farm fields can be laid in a line or area, by marking two points.
+- On a building: F mirrors it, C places another, Ctrl+P deactivates or activates it.
+- Opening a glade tells you what is in it.
+- You are warned 30 seconds before a glade event's threat strikes and before the trader leaves.
+- The scanner has new categories for villagers, construction sites and buildings that need attention, and you can make your own.
+- Enter on a villager opens their panel.
+- Bookmarks are saved with your settlement.
+- New languages: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. The intro is read in your language.
+- Fixed: the mod could get stuck after leveling up at the end of a settlement.
 
 ## v1.8.0
 
