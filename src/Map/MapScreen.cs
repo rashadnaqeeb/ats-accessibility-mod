@@ -108,6 +108,9 @@ namespace ATSAccessibility.Map {
 		// could not click through it either.
 		private static bool GamePopupOpen => Eremite.MB.PopupsService.AnyPopupActive();
 
+		// The map's Shift-and-letter jumps work from the HUD too.
+		public override InputCategory? JumpKeys => HudFocused ? _mapKeys[0] : (InputCategory?)null;
+
 		public override IReadOnlyList<InputCategory> InputCategories
 			=> !IsCurrent || GamePopupOpen ? Covered
 			: HudFocused ? HudKeys

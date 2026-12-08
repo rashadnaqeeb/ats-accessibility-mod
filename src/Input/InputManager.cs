@@ -159,6 +159,31 @@ namespace ATSAccessibility.Input {
 					}
 				}
 			}
+			AddJumpKeys();
+		}
+
+		// The focused screen's jump keys (Screen.JumpKeys): the Shift-and-letter keys of one more
+		// category, live where no live key holds the chord.
+		private static void AddJumpKeys() {
+			if (!FocusMode.Active) return;
+			InputCategory? jump = null;
+			try {
+				jump = ATSAccessibility.Screens.ScreenManager.Current?.JumpKeys;
+			} catch (Exception e) {
+				Main.Log?.Error("[input] JumpKeys threw: " + e.Message);
+			}
+			if (jump == null || _activeCats.Contains(jump.Value)) return;
+			int rank = _activeCats.Count;
+			foreach (var a in _actions) {
+				if (a.Category != jump.Value) continue;
+				foreach (var b in a.Bindings) {
+					if (!(b is KeyboardBinding kb) || !kb.Shift || kb.Ctrl || kb.Alt) continue;
+					if (kb.Key < UnityEngine.InputSystem.Key.A || kb.Key > UnityEngine.InputSystem.Key.Z) continue;
+					if (_chordRank.ContainsKey(b.Chord)) continue;
+					_chordRank[b.Chord] = rank;
+					_live.Add(b);
+				}
+			}
 		}
 
 		/// <summary>True while the mod is not reading keys: the player is typing in a game text field, a
@@ -196,6 +221,17 @@ namespace ATSAccessibility.Input {
 			}
 		}
 
+		/// <summary>Whether a live binding claims Shift with this letter: the character it types is
+		/// then not a search letter.</summary>
+		public static bool ShiftLetterBound(char letter) {
+			char upper = char.ToUpperInvariant(letter);
+			if (upper < 'A' || upper > 'Z') return false;
+			var key = UnityEngine.InputSystem.Key.A + (upper - 'A');
+			foreach (var binding in _live)
+				if (binding is KeyboardBinding kb && kb.Key == key && kb.Shift && !kb.Ctrl && !kb.Alt) return true;
+			return false;
+		}
+
 		/// <summary>Whether a binding is a key that types a character (a letter, a digit, Space, or a
 		/// punctuation key of the main block, including the layout-specific OEM keys), bare or with
 		/// Shift alone. Such a binding in a category below UI stands aside while the type-ahead is
@@ -203,6 +239,10 @@ namespace ATSAccessibility.Input {
 		public static bool TypesCharacter(InputBinding binding) {
 			if (!(binding is KeyboardBinding kb) || kb.Ctrl || kb.Alt) return false;
 			var k = kb.Key;
+			// Shift with a letter is a jump key of the mod's own where one is bound (the map's
+			// Shift+O for orders, live over the settlement's HUD too); the type-ahead takes only
+			// the Shift letters that have none (see ShiftLetterBound).
+			if (kb.Shift && k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z) return false;
 			return k == UnityEngine.InputSystem.Key.Space
 				|| (k >= UnityEngine.InputSystem.Key.Backquote && k <= UnityEngine.InputSystem.Key.Equals)
 				|| (k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z)

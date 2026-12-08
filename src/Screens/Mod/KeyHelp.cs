@@ -32,9 +32,19 @@ namespace ATSAccessibility.Screens.Mod {
 
 			foreach (var category in InputManager.ActiveCategories) {
 				var section = new Section { Title = CategoryName(category) };
+				var said = new HashSet<string>(); // labels already given as one line for a numbered set
 				foreach (var action in InputManager.Actions) {
 					if (action.Category != category) continue;
 					if (category == InputCategory.UI && !MenuKeyWorks(action.Key, screen, node, tab)) continue;
+					// Several actions under one name (the ten numbered bookmarks, one per digit): one
+					// line for all of them, their keys in ranges.
+					var siblings = InputManager.Actions.Where(a => a.Category == category && a.LabelKey == action.LabelKey).ToList();
+					if (siblings.Count > 1) {
+						if (!said.Add(action.LabelKey)) continue;
+						var keys = siblings.SelectMany(a => a.Bindings.Where(InputManager.IsLive)).ToList();
+						if (keys.Count > 0) section.Lines.Add(Line(action.DisplayLabel, Ranges(keys)));
+						continue;
+					}
 					var live = action.Bindings.Where(InputManager.IsLive).ToList();
 					if (live.Count > 0) section.Lines.Add(Line(action.DisplayLabel, Keys(action, live)));
 				}
@@ -63,6 +73,39 @@ namespace ATSAccessibility.Screens.Mod {
 		}
 
 		private static string Line(string action, string keys) => Loc.T("mod.help.line", new { action, keys });
+
+		// The keys of a numbered set as they really are: digits with the same modifiers in runs
+		// ("Ctrl+0 to 9", or "Ctrl+0 to 4, Ctrl+6 to 9" when the player moved one), anything else
+		// one by one.
+		private static string Ranges(List<InputBinding> keys) {
+			var parts = new List<string>();
+			var digits = new List<KeyboardBinding>();
+			foreach (var key in keys) {
+				if (key is KeyboardBinding kb && DigitOf(kb.Key) >= 0) digits.Add(kb);
+				else parts.Add(key.DisplayName);
+			}
+			foreach (var group in digits.GroupBy(d => (d.Ctrl, d.Shift, d.Alt))) {
+				var sorted = group.OrderBy(d => DigitOf(d.Key)).ToList();
+				int start = 0;
+				for (int i = 1; i <= sorted.Count; i++) {
+					if (i < sorted.Count && DigitOf(sorted[i].Key) == DigitOf(sorted[i - 1].Key) + 1) continue;
+					var first = sorted[start];
+					var last = sorted[i - 1];
+					parts.Add(i - 1 - start >= 2
+						? Loc.T("mod.help.range", new { first = first.DisplayName, last = KeyboardBinding.KeyName(last.Key) })
+						: string.Join(", ", sorted.GetRange(start, i - start).Select(d => d.DisplayName)));
+					start = i;
+				}
+			}
+			return string.Join(", ", parts);
+		}
+
+		// 0 to 9 for a digit key of the main row, else -1.
+		private static int DigitOf(UnityEngine.InputSystem.Key key) {
+			if (key == UnityEngine.InputSystem.Key.Digit0) return 0;
+			if (key >= UnityEngine.InputSystem.Key.Digit1 && key <= UnityEngine.InputSystem.Key.Digit9) return key - UnityEngine.InputSystem.Key.Digit1 + 1;
+			return -1;
+		}
 
 		// The shared menu keys are registered everywhere; what they would do depends on the control.
 		private static bool MenuKeyWorks(string key, Screen screen, GraphNode node, bool tab) {
