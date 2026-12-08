@@ -170,6 +170,8 @@ namespace ATSAccessibility.Screens.Common {
 	/// <summary>The roadmap: a list of planned features, each with a checkmark once it is in the
 	/// game. The checkmark is a picture, so each feature is one line that says when it is done.</summary>
 	public sealed class RoadmapScreen: PopupScreen<RoadmapPopup> {
+		public RoadmapScreen() : base(title: p => PopupScreens.Header(p, "Title")) { }
+
 		protected override void Build(GraphBuilder b, RoadmapPopup popup) {
 			Reader(b, popup)
 				.On<RoadmapSlot>(slot => b.Line("roadmap:" + slot.GetInstanceID(), () => slot.checkmark != null && slot.checkmark.activeSelf
@@ -183,6 +185,8 @@ namespace ATSAccessibility.Screens.Common {
 	/// through older and newer updates. The arrows are pictures, so they are named here, and
 	/// pressing one speaks the name of the update it turned to.</summary>
 	public sealed class UpdatesScreen: PopupScreen<UpdatesPopup> {
+		public UpdatesScreen() : base(title: p => PopupScreens.Header(p, "Title")) { }
+
 		protected override void Build(GraphBuilder b, UpdatesPopup popup) {
 			Reader(b, popup)
 				.Use(popup.prevButton, Arrow(popup, popup.prevButton, "common.updates.previous"))
