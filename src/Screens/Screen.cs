@@ -114,6 +114,9 @@ namespace ATSAccessibility.Screens {
 
 		public virtual void OnPush() { }
 
+		/// <summary>On a map screen: the Tab stop focus was in has emptied, and nothing is focused now.</summary>
+		public virtual void OnStopGone() { }
+
 		public virtual void OnFocus() {
 			// Screen-change announcement, queued after whatever was speaking. The navigator separately
 			// announces the focused element within the screen.

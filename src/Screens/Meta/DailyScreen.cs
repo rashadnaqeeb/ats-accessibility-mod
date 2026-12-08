@@ -19,8 +19,6 @@ namespace ATSAccessibility.Screens.Meta {
 		// Not the popup's own header text: the game leaves that one in English in other languages.
 		public DailyScreen() : base(titleKey: "meta.daily.title", close: p => p.closeButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "challenge";
 
 		protected override void Build(GraphBuilder b, DailyChallengePopup popup) {

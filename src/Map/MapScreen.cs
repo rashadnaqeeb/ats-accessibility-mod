@@ -214,6 +214,9 @@ namespace ATSAccessibility.Map {
 			OweMap(MapOwedAfterEmptyHud, dropOnLock: true);
 		}
 
+		/// <summary>The stop the player was in has emptied, and the map has the keyboard again.</summary>
+		public override void OnStopGone() => OweMap(MapOwedAfterReturn, dropOnLock: true);
+
 		// An emptied HUD with the game's input locked is the game on its way to a view of its own
 		// (the zoom into the capital): that line is dropped. A return to the map is the answer to
 		// the player's Escape: the game locking its input then (the camera flying back from the

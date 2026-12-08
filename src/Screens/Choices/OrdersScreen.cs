@@ -32,8 +32,6 @@ namespace ATSAccessibility.Screens.Choices {
 
 		public OrdersScreen() : base(titleKey: "choices.orders.title", close: p => p.hideButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		protected override void Build(GraphBuilder b, OrdersPopup popup) {
 			b.Windows<SimpleOrdersPopupButton>(popup);
 

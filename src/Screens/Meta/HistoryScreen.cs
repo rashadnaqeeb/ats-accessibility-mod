@@ -20,8 +20,6 @@ namespace ATSAccessibility.Screens.Meta {
 	public sealed class HistoryScreen: PopupScreen<GamesHistoryPopup> {
 		public HistoryScreen() : base(titleKey: "meta.history.title", close: p => p.hideButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "games";
 
 		protected override void Build(GraphBuilder b, GamesHistoryPopup popup) {

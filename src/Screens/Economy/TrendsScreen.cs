@@ -32,8 +32,6 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public TrendsScreen() : base(titleKey: "economy.trends.title", close: p => p.hideButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "goods";
 
 		protected override void Build(GraphBuilder b, TrendsPopup popup) {

@@ -73,6 +73,10 @@ namespace ATSAccessibility.Screens {
 
 		public override int Layer => View != null ? Layers.Popup + PopupScreens.Depth(View) : Layers.Popup;
 
+		// Every popup closes onto the map. Not the game's yes or no question, which is asked about the
+		// control the player just pressed, nor the encyclopedia, looked up from a line of a list.
+		public override bool IsPlayerWindow => typeof(T) != typeof(Eremite.View.DecisionPopup) && typeof(T) != typeof(Eremite.View.UI.Wiki.WikiPopup);
+
 		public bool Claims(Popup popup) => popup is T;
 
 		// The game's popup list is the place to look, and cheap: it is asked every frame.

@@ -22,8 +22,6 @@ namespace ATSAccessibility.Screens.Economy {
 	public sealed class ConsumptionScreen: PopupScreen<ConsumptionPopup> {
 		public ConsumptionScreen() : base(titleKey: "economy.consumption.title", close: p => p.hideButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "raw";
 
 		protected override void Build(GraphBuilder b, ConsumptionPopup popup) {

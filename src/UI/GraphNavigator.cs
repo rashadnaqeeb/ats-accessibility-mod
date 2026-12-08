@@ -245,6 +245,7 @@ namespace ATSAccessibility.UI {
 			// garbage-collector churn on big tables. On throttled frames
 			// still watch the focused node's live parts against the cached render (closures read live
 			// game state, so value flips are caught at full rate; only structure lags ~100ms).
+			bool asked = _pendingFocus != null || _pendingStop != null;
 			bool mustRender = _renderDue || (!BuildFailing && (_state.CurKey == null || _pendingFocus != null || _pendingStop != null));
 			_renderDue = false;
 			if (!mustRender && UnityEngine.Time.frameCount - _lastIdleRender < IdleRenderEvery) {
@@ -290,6 +291,15 @@ namespace ATSAccessibility.UI {
 			var node = _graph.CurrentNode;
 			if (node == null) return;
 
+			// On a map, a Tab stop that emptied under the focus (the last order handed in) gives the
+			// keyboard back to the map. Focus never drifts into another stop by itself.
+			if (Screen.StartUnfocused && !asked && _lastSpokenNode != null && !_lastSpokenKey.Equals(node.Id)
+				&& !Equals(_lastSpokenNode.StopKey, node.StopKey) && !HasStop(_lastSpokenNode.StopKey)) {
+				Blur();
+				Screen.OnStopGone();
+				return;
+			}
+
 			if (_lastSpokenKey == null || !_lastSpokenKey.Equals(node.Id)) {
 				// Queued (not interrupting): landings follow the screen name / preceding feedback.
 				// Focus back on the control it left (a child screen or a popup over this screen
@@ -322,6 +332,12 @@ namespace ATSAccessibility.UI {
 			}
 
 			WatchLive(node);
+		}
+
+		private bool HasStop(object stopKey) {
+			foreach (var n in _graph.Current.Order)
+				if (Equals(n.StopKey, stopKey)) return true;
+			return false;
 		}
 
 		// ---- live announcements: watch the FOCUSED node's Live parts and speak a part when its value

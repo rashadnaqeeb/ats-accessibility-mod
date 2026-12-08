@@ -31,8 +31,6 @@ namespace ATSAccessibility.Screens.Economy {
 	public sealed class TraderScreen: PopupScreen<TraderPanel> {
 		public TraderScreen() : base(titleKey: "economy.trader.title") { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "content";
 
 		private static bool Trading(TraderPanel panel) => panel.tradeContent.activeInHierarchy;

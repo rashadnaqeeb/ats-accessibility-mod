@@ -30,8 +30,6 @@ namespace ATSAccessibility.Screens.Economy {
 
 		protected override string Title(TradeRoutesPopup popup) => GameData.Text("GameUI_TraderPanel_TradeRoutesPanel");
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "routes";
 
 		protected override void Build(GraphBuilder b, TradeRoutesPopup popup) {

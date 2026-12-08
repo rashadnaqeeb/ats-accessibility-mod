@@ -30,8 +30,6 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public PaymentsScreen() : base(titleKey: "economy.payments.title", close: p => p.hideButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "dialogue";
 
 		protected override void Build(GraphBuilder b, PaymentsPopup popup) {

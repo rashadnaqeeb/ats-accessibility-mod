@@ -21,8 +21,6 @@ namespace ATSAccessibility.Screens.Meta {
 	public sealed class DeedsScreen: PopupScreen<GoalsPopup> {
 		public DeedsScreen() : base(titleKey: "meta.deeds.title", close: p => p.hideButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "deeds";
 
 		protected override void Build(GraphBuilder b, GoalsPopup popup) {

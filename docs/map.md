@@ -35,7 +35,7 @@ The two map screens and the seams the HUD, the scanner and the map tools build o
 - A stop whose build throws loses one render and then sits out for two seconds, so the other stops keep working. It is logged.
 - Type-ahead is on in the HUD. Letters are map keys only while the map has the keyboard.
 - To send the player back to the map from a stop: `Navigation.Blur()`.
-- What closing a screen opened from a stop lands on is that screen's choice. A window the player opens to work in (orders, trade, recipes) sets `IsPlayerWindow => true` and closes onto the map. A pick popup (blueprints, cornerstones, newcomers) leaves it false and returns to its HUD line, so the next pending item is at hand; the map then does not say "Map".
+- A popup closes onto the map, whether the player picked something or pressed Escape (`IsPlayerWindow`, on for every `PopupScreen` but the game's yes or no question and the encyclopedia). When the stop the player is in empties (the last order handed in), the map gets the keyboard too: focus never drifts into another stop.
 
 ## Map keys and tools
 

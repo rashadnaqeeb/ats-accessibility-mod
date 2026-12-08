@@ -24,8 +24,6 @@ namespace ATSAccessibility.Screens.Meta {
 
 		public TrainingScreen() : base(titleKey: "meta.training.title", close: p => p.closeButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => "general";
 
 		protected override void Build(GraphBuilder b, CustomGamePopup popup) {

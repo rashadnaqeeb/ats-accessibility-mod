@@ -38,8 +38,6 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public RecipesScreen() : base(titleKey: "economy.recipes.title", close: p => p.hideButton) { }
 
-		public override bool IsPlayerWindow => true;
-
 		public override object InitialFocusStop => GoodsStop;
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
