@@ -772,7 +772,7 @@ namespace ATSAccessibility.UI {
 
 		/// <summary>Whether typed characters go to the type-ahead now: focus mode is on and the navigator
 		/// has a focused node on a screen that allows the search and does not capture raw input. The
-		/// input layer reads this too: while it holds, keys that type a character belong to the search
+		/// input layer reads this too: while it holds, bare letters and Space belong to the search
 		/// and no category below UI fires on them (<see cref="InputManager.TypesCharacter"/>).</summary>
 		public bool TypeaheadLive => Screen != null && !Screen.CapturesRawInput && Screen.AllowsTypeahead
 			&& FocusMode.Active && _graph?.CurrentNode != null;
@@ -817,8 +817,9 @@ namespace ATSAccessibility.UI {
 			if (string.IsNullOrEmpty(typed)) return;
 
 			foreach (var ch in typed) {
-				// Shift with a letter that is one of the mod's jump keys fired that key instead.
-				if (shift && InputManager.ShiftLetterBound(ch)) continue;
+				// A letter with Shift is a command key, never a search. Where Shift types another
+				// letter altogether (Thai), it is typing.
+				if (shift && char.ToUpperInvariant(ch) != char.ToLowerInvariant(ch)) continue;
 				if (char.IsLetter(ch)) TypeChar(ch);
 				else if (ch == ' ' && _search.HasBuffer) TypeChar(ch);
 			}
@@ -859,9 +860,8 @@ namespace ATSAccessibility.UI {
 		// key, so OnInputJustPressed handles it directly.
 		private static bool FiredFromSearchKey(InputAction action, bool arrows) {
 			foreach (var b in action.Bindings) {
-				if (!(b is KeyboardBinding kb) || kb.Ctrl || kb.Alt || !(kb.Held() || kb.JustPressed())) continue;
+				if (!(b is KeyboardBinding kb) || kb.Ctrl || kb.Alt || kb.Shift || !(kb.Held() || kb.JustPressed())) continue;
 				if (kb.Key >= UnityEngine.InputSystem.Key.A && kb.Key <= UnityEngine.InputSystem.Key.Z) return true;
-				if (kb.Shift) continue;
 				if (kb.Key == UnityEngine.InputSystem.Key.Space || kb.Key == UnityEngine.InputSystem.Key.Escape) return true;
 				if (arrows && (kb.Key == UnityEngine.InputSystem.Key.UpArrow
 					|| kb.Key == UnityEngine.InputSystem.Key.DownArrow)) return true;

@@ -124,6 +124,7 @@
   "common.settings.input.ui": "Menüs",
   "common.settings.input.settlement": "Siedlung",
   "common.settings.input.worldmap": "Weltkarte",
+  "common.settings.input.buildingpanel": "Gebäudefenster",
   "common.settings.input.placement": "Gebäude platzieren",
   "common.settings.input.settlementanywhere": "Überall in einer Siedlung",
   "common.settings.input.worldmapanywhere": "Überall auf der Weltkarte",

@@ -1,3 +1,6 @@
+using System.Collections.Generic;
+using ATSAccessibility.Input;
+using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using Eremite;
 using Eremite.Buildings;
@@ -23,6 +26,29 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		/// <summary>Opened from the map: closing it lands on the map.</summary>
 		public override bool IsPlayerWindow => true;
+
+		private static readonly InputCategory[] PanelKeys = { InputCategory.UI, InputCategory.BuildingPanel };
+		private static readonly InputCategory[] MenuKeys = { InputCategory.UI };
+
+		// The panel's own keys stop while another screen is over it.
+		public override IReadOnlyList<InputCategory> InputCategories => ScreenManager.Current == this ? PanelKeys : MenuKeys;
+
+		/// <summary>Period and Comma press the panel's next and previous building buttons, as they go
+		/// from building to building on the map.</summary>
+		public static void RegisterKeys() {
+			InputManager.Register("buildings.next", "buildings.status.next", InputCategory.BuildingPanel, () => Turn(true))
+				.AddBinding(UnityEngine.InputSystem.Key.Period);
+			InputManager.Register("buildings.previous", "buildings.status.previous", InputCategory.BuildingPanel, () => Turn(false))
+				.AddBinding(UnityEngine.InputSystem.Key.Comma);
+		}
+
+		private static void Turn(bool next) {
+			var panel = PreviewPanel.currentPreview as BuildingPanel;
+			if (panel == null) return;
+			// The new building's first line answers the key.
+			if (Press.Left(next ? panel.nextButton : panel.prevButton)) Tts.Stop();
+			else ControlNodes.Refuse();
+		}
 
 		// The game holds the panel that is up in a static; reading it costs nothing, and it is a
 		// different object for each kind of building, so it is asked every frame.

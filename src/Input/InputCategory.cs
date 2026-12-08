@@ -20,6 +20,9 @@ namespace ATSAccessibility.Input {
 		Settlement,
 		/// <summary>The world map's hex cursor and its shortcuts.</summary>
 		WorldMap,
+		/// <summary>The building panel's own keys, live with <see cref="UI"/> while the panel has the
+		/// keyboard.</summary>
+		BuildingPanel,
 		/// <summary>Building placement mode: moving, rotating, placing and cancelling a building.</summary>
 		Placement,
 		/// <summary>Live all through a settlement, under panels and popups too, while focus mode is on:

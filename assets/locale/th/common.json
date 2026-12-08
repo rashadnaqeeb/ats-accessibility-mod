@@ -124,6 +124,7 @@
   "common.settings.input.ui": "เมนู",
   "common.settings.input.settlement": "ชุมชน",
   "common.settings.input.worldmap": "แผนที่โลก",
+  "common.settings.input.buildingpanel": "แผงสิ่งปลูกสร้าง",
   "common.settings.input.placement": "การวางสิ่งปลูกสร้าง",
   "common.settings.input.settlementanywhere": "ทุกที่ในชุมชน",
   "common.settings.input.worldmapanywhere": "ทุกที่ในแผนที่โลก",

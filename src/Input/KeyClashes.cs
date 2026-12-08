@@ -14,6 +14,7 @@ namespace ATSAccessibility.Input {
 		public static bool Covers(InputCategory always, InputCategory other) {
 			switch (always) {
 				case InputCategory.Global: return true;
+				case InputCategory.UI: return other == InputCategory.BuildingPanel;
 				case InputCategory.SettlementAnywhere: return other != InputCategory.WorldMap && other != InputCategory.WorldMapAnywhere;
 				case InputCategory.WorldMapAnywhere: return other == InputCategory.UI || other == InputCategory.WorldMap || other == InputCategory.Global;
 				default: return false;

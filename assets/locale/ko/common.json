@@ -124,6 +124,7 @@
   "common.settings.input.ui": "메뉴",
   "common.settings.input.settlement": "정착지",
   "common.settings.input.worldmap": "세계 지도",
+  "common.settings.input.buildingpanel": "건물 패널",
   "common.settings.input.placement": "건물 배치",
   "common.settings.input.settlementanywhere": "정착지 어디서나",
   "common.settings.input.worldmapanywhere": "세계 지도 어디서나",

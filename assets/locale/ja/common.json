@@ -124,6 +124,7 @@
   "common.settings.input.ui": "メニュー",
   "common.settings.input.settlement": "入植地",
   "common.settings.input.worldmap": "ワールドマップ",
+  "common.settings.input.buildingpanel": "建物パネル",
   "common.settings.input.placement": "建物の配置",
   "common.settings.input.settlementanywhere": "入植地のどこでも",
   "common.settings.input.worldmapanywhere": "ワールドマップのどこでも",

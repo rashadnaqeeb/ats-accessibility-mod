@@ -247,7 +247,7 @@ You can make your own categories in the mod menu, under Settings, Scanner.
 
 Enter on a building opens its panel. Each section is one Tab stop, and only the sections the building has are there.
 
-- The first part: name, description, the Deactivate or Activate button, Move, and Previous and Next building.
+- The first part: name, description, the Deactivate or Activate button, Move, and Previous and Next building. Comma and Period do the same as those two from anywhere in the panel.
 - Construction: progress, materials and priority, until it is built.
 - Workers: Enter on an empty slot lets you pick a species, and Shift+Enter on the species fills every slot. Backspace takes a worker out, and Shift+Backspace empties every slot.
 - Tabs: production buildings split their panel into tabs. The sections after this one belong to the tab you pick.

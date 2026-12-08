@@ -131,6 +131,7 @@
 	"common.settings.input.ui": "Menus",
 	"common.settings.input.settlement": "Settlement",
 	"common.settings.input.worldmap": "World map",
+	"common.settings.input.buildingpanel": "Building panel",
 	"common.settings.input.placement": "Building placement",
 	"common.settings.input.settlementanywhere": "Anywhere in a settlement",
 	"common.settings.input.worldmapanywhere": "Anywhere on the world map",

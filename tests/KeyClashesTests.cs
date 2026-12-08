@@ -17,6 +17,8 @@ namespace ATSAccessibility.Tests {
 		[InlineData(InputCategory.UI, InputCategory.UI, true)]
 		[InlineData(InputCategory.UI, InputCategory.Settlement, false)]
 		[InlineData(InputCategory.Settlement, InputCategory.Placement, false)]
+		[InlineData(InputCategory.BuildingPanel, InputCategory.UI, true)]
+		[InlineData(InputCategory.BuildingPanel, InputCategory.Settlement, false)]
 		[InlineData(InputCategory.Global, InputCategory.WorldMap, true)]
 		[InlineData(InputCategory.SettlementAnywhere, InputCategory.Settlement, true)]
 		[InlineData(InputCategory.SettlementAnywhere, InputCategory.Placement, true)]

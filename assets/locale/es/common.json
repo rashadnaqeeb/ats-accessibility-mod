@@ -124,6 +124,7 @@
   "common.settings.input.ui": "Menús",
   "common.settings.input.settlement": "Asentamiento",
   "common.settings.input.worldmap": "Mapamundi",
+  "common.settings.input.buildingpanel": "Panel del edificio",
   "common.settings.input.placement": "Colocación de edificios",
   "common.settings.input.settlementanywhere": "En cualquier parte de un asentamiento",
   "common.settings.input.worldmapanywhere": "En cualquier parte del mapamundi",

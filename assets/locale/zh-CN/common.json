@@ -124,6 +124,7 @@
   "common.settings.input.ui": "菜单",
   "common.settings.input.settlement": "定居点",
   "common.settings.input.worldmap": "世界地图",
+  "common.settings.input.buildingpanel": "建筑面板",
   "common.settings.input.placement": "放置建筑",
   "common.settings.input.settlementanywhere": "定居点内任何位置",
   "common.settings.input.worldmapanywhere": "世界地图内任何位置",

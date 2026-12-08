@@ -124,6 +124,7 @@
   "common.settings.input.ui": "Меню",
   "common.settings.input.settlement": "Поселение",
   "common.settings.input.worldmap": "Карта мира",
+  "common.settings.input.buildingpanel": "Панель здания",
   "common.settings.input.placement": "Размещение зданий",
   "common.settings.input.settlementanywhere": "Поселение, из любого места",
   "common.settings.input.worldmapanywhere": "Карта мира, из любого места",

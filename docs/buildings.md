@@ -15,7 +15,7 @@ How the game's building panel is read, and how to add a building. Code: `src/Scr
 
 In Tab order. Orders are the constants in `BuildingSections.Order`.
 
-- Status (100), every panel: name and state (Space: the building's page), label, description, specializations, then the header buttons: Paused (a switch over the game's sleep button), Move, Previous building, Next building.
+- Status (100), every panel: name and state (Space: the building's page), label, description, specializations, then the header buttons: Paused (a switch over the game's sleep button), Move, Previous building, Next building (also Comma and Period anywhere in the panel, `InputCategory.BuildingPanel`).
 - Construction (200), while the building is not finished: progress, each material as delivered of needed, the construction priority.
 - Workers (300): one line per worker slot, with the worker's name, species, task and the good in hand, or "Empty". Enter opens the game's ring of species; Backspace takes the worker out.
 - Tabs (400), production panels: the panel's own tabs (Main, Storage, Rainpunk, Upgrades, Effects, Stats, as the building has them). The game shows one tab's parts at a time, so the sections after this one belong to the picked tab.

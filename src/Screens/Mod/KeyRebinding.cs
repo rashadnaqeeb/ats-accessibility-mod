@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Mod {
 	/// - Taking a key from its owner takes its Shift and Ctrl variants too.
 	/// - A fixed action (<see cref="InputAction.IsFixed"/>) keeps its keys.
 	/// - The mod menu always keeps one key, or the player could not get back here to repair it.
-	/// - Menu keys and "everywhere" keys cannot be letters or digits, which search in menus.
+	/// - Menu keys, building panel keys and "everywhere" keys cannot be bare letters, which search in menus.
 	/// </summary>
 	internal static class KeyRebinding {
 		/// <summary>The other actions that use this key and would clash with it on
@@ -34,7 +34,7 @@ namespace ATSAccessibility.Screens.Mod {
 
 		/// <summary>Whether this key cannot be this action's because it types a search in menus.</summary>
 		public static bool TypesSearch(InputAction action, InputBinding key)
-			=> InputManager.TypesCharacter(key) && (action.Category == InputCategory.UI || KeyClashes.Covers(action.Category, InputCategory.UI));
+			=> InputManager.TypesCharacter(key) && KeyClashes.Clash(action.Category, InputCategory.UI);
 
 		/// <summary>Give the action this key, in place of its keys or beside them, taking it from any
 		/// other owner. A bare key brings the Shift and Ctrl variants the action has by default

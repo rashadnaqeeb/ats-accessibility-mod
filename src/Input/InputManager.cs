@@ -13,8 +13,8 @@ namespace ATSAccessibility.Input {
 	/// every other press fires its handler directly. With focus mode off only Global is live, so the
 	/// game keeps its own keys.
 	///
-	/// Type-ahead letters shadow too: while the navigator's type-ahead is live, a key that types a
-	/// character belongs to the search, so a lower category's binding on that key stands aside (see
+	/// Type-ahead letters shadow too: while the navigator's type-ahead is live, a letter or Space
+	/// belongs to the search, so a lower category's binding on that key stands aside (see
 	/// <see cref="TypesCharacter"/>).
 	///
 	/// In debug builds the dev server drives the same dispatch point with Inject: the game window
@@ -114,10 +114,10 @@ namespace ATSAccessibility.Input {
 		// duplicates are both live (the rebind capture prevents them; first wins).
 		//
 		// The type-ahead rule: while the type-ahead is live (the navigator has focus on a screen that
-		// allows it), every category ranked below UI loses its bindings on keys that type a character,
-		// bare or with Shift alone, exactly as if UI had bound them: typing S searches and does not
+		// allows it), every category ranked below UI loses its bindings on bare letters and Space,
+		// exactly as if UI had bound them: typing S searches and does not
 		// also fire a map shortcut on S. Global ranks last unless a screen lists it, so the rule
-		// covers it too. Ctrl and Alt chords and non-printing keys (F-keys, arrows, Enter) are untouched.
+		// covers it too. Everything else (punctuation, digits, any key with a modifier) is untouched.
 		private static void RebuildLive() {
 			_activeCats.Clear();
 			if (FocusMode.Active) {
@@ -221,33 +221,26 @@ namespace ATSAccessibility.Input {
 			}
 		}
 
-		/// <summary>Whether a live binding claims Shift with this letter: the character it types is
-		/// then not a search letter.</summary>
-		public static bool ShiftLetterBound(char letter) {
-			char upper = char.ToUpperInvariant(letter);
-			if (upper < 'A' || upper > 'Z') return false;
-			var key = UnityEngine.InputSystem.Key.A + (upper - 'A');
-			foreach (var binding in _live)
-				if (binding is KeyboardBinding kb && kb.Key == key && kb.Shift && !kb.Ctrl && !kb.Alt) return true;
-			return false;
+		/// <summary>Whether a binding is a key the type-ahead reads: a letter or Space, with no modifier.
+		/// Such a binding in a category below UI stands aside while the type-ahead is live. Punctuation
+		/// and digits are free, except where the keyboard layout has a letter on that key (the Comma
+		/// key on a Russian one).</summary>
+		public static bool TypesCharacter(InputBinding binding) {
+			if (!(binding is KeyboardBinding kb) || kb.Ctrl || kb.Alt || kb.Shift) return false;
+			var k = kb.Key;
+			return k == UnityEngine.InputSystem.Key.Space
+				|| (k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z)
+				|| (PrintsOnMainBlock(k) && LayoutHasLetter(k));
 		}
 
-		/// <summary>Whether a binding is a key that types a character (a letter, a digit, Space, or a
-		/// punctuation key of the main block, including the layout-specific OEM keys), bare or with
-		/// Shift alone. Such a binding in a category below UI stands aside while the type-ahead is
-		/// live. The numpad is left out: it doubles as a navigation pad.</summary>
-		public static bool TypesCharacter(InputBinding binding) {
-			if (!(binding is KeyboardBinding kb) || kb.Ctrl || kb.Alt) return false;
-			var k = kb.Key;
-			// Shift with a letter is a jump key of the mod's own where one is bound (the map's
-			// Shift+O for orders, live over the settlement's HUD too); the type-ahead takes only
-			// the Shift letters that have none (see ShiftLetterBound).
-			if (kb.Shift && k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z) return false;
-			return k == UnityEngine.InputSystem.Key.Space
-				|| (k >= UnityEngine.InputSystem.Key.Backquote && k <= UnityEngine.InputSystem.Key.Equals)
-				|| (k >= UnityEngine.InputSystem.Key.A && k <= UnityEngine.InputSystem.Key.Z)
+		private static bool PrintsOnMainBlock(UnityEngine.InputSystem.Key k)
+			=> (k >= UnityEngine.InputSystem.Key.Backquote && k <= UnityEngine.InputSystem.Key.Equals)
 				|| (k >= UnityEngine.InputSystem.Key.Digit1 && k <= UnityEngine.InputSystem.Key.Digit0)
 				|| (k >= UnityEngine.InputSystem.Key.OEM1 && k <= UnityEngine.InputSystem.Key.OEM5);
+
+		private static bool LayoutHasLetter(UnityEngine.InputSystem.Key k) {
+			string name = UnityEngine.InputSystem.Keyboard.current?[k].displayName;
+			return name != null && name.Length == 1 && char.IsLetter(name[0]);
 		}
 
 		// Why the mod is not reading keys this frame, or null when it is.

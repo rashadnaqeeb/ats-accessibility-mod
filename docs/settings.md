@@ -60,7 +60,7 @@ That is all. The action is then listed under "Key bindings" in its category, can
 - An "everywhere" (Global) key must not be used in any other category, since it is always live. The same goes for the keys that work anywhere in a settlement (`SettlementAnywhere`) or on the world map (`WorldMapAnywhere`), except that these two may share a key with each other.
 - A default key added in a later version may be one a player has given to another action. At load the new default then gives way to the player's key.
 - A Ctrl or Shift version of the same key on the same action is a variant (Shift+Left is Left in large steps). It is not listed on its own, and it moves along when the player picks a new key.
-- The menu keys and "everywhere" keys cannot be plain letters, digits or punctuation, which search in menus. The question mark is the exception.
+- The menu keys, building panel keys and "everywhere" keys cannot be plain letters, which search in menus. Punctuation, digits and keys with a modifier are free.
 - `.Fixed()` makes an action's keys unchangeable: it is not in the key list, and no other action can take its keys. The menu keys, the arrow and Page keys and the numbered bookmarks are fixed. Letters and punctuation stay changeable, because their place differs between keyboards.
 - Ctrl+M can be changed but never left with no key.
 

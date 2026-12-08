@@ -7,7 +7,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			PanelLayouts.Register();
 		}
 
-		public static void RegisterInput() { }
+		public static void RegisterInput() => BuildingScreen.RegisterKeys();
 		public static void RegisterSettings() { }
 	}
 }
