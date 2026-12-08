@@ -38,7 +38,6 @@
     "other": "{count} Hungry Mistworms"
   },
   "0405257c83fd0f59": "wrong ground",
-  "040d4645676f6026": "Comfort",
   "043a718774c572bd": "s",
   "043cf6fbc51565c2": "fair interest",
   "04604aa892253505": "Selected: {good}, {stored} in storage",
@@ -612,6 +611,7 @@
     "one": "{count} Haunted Druid's Hut",
     "other": "{count} Haunted Druid's Huts"
   },
+  "459a23a5980fd5c6": "Comfortable",
   "45b63ffd01af7b9c": "Rate",
   "45bdf89fb9e2b9f5": "Next filter for buildings with workers",
   "45c892de4963e29c": "Main menu",
