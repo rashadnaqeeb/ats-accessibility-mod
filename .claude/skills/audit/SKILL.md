@@ -1,6 +1,6 @@
 ---
 name: audit
-description: Audit the whole ATS Accessibility codebase (not a diff) against the rewrite's rules - press the game's buttons, read live, typed access, localized speech, reload safety - plus abstraction quality, duplication and complexity. Use when asked to audit, review the codebase's health, or check the rules across all screens.
+description: Audit the whole ATS Accessibility codebase (not a diff) against the project's rules - press the game's buttons, read live, typed access, localized speech, reload safety - plus abstraction quality, duplication and complexity. Use when asked to audit, review the codebase's health, or check the rules across all screens.
 ---
 
 # Audit the codebase
@@ -9,7 +9,7 @@ A full audit of the mod, not a review of a change. The subject is architectural 
 
 ## Before you start
 
-1. Read `CLAUDE.md` and `docs/rewrite-end-state.md`. They are the rules; this skill only says how to check them.
+1. Read `CLAUDE.md` and `docs/design.md`. They are the rules; this skill only says how to check them.
 2. Scan every `.cs` file under `src/` and the English string tables under `assets/locale/en/`.
 3. The decompiled game is at `~/ats-rig/game-source`. Open the game's own view class whenever a finding depends on what a control really does.
 4. Report findings only. Do not fix anything unless asked.
@@ -22,7 +22,7 @@ The central rule. A screen reads and presses the game's live controls; it does n
 
 - Activation goes through `UI/Controls` (the click helper and the node factories built on it): a real pointer click on the live `Button`, `ButtonAdv` or `MultiButton`. Flag every place a screen calls a game service, a view's private handler, or a model method that a visible button would have called. Search for calls on `MB.` and `GameMB.` services inside `src/Screens` and judge each one: reading state is fine, changing state is a finding.
 - Toggles, sliders, dropdowns and text fields are set through the Unity control (`isOn`, `value`, the field's text), so the game's own listeners fire. Flag direct writes to the model behind a control.
-- The allowed exceptions are the ones the end state lists, where the player has no button to press: building placement, moving, roads, tree marking, the map cursor, and map shortcuts that work with no panel open. Anything else that calls a service needs a comment saying why no control exists, and the audit lists it.
+- The allowed exceptions are the ones `docs/design.md` lists, where the player has no button to press: building placement, moving, roads, tree marking, the map cursor, and map shortcuts that work with no panel open. Anything else that calls a service needs a comment saying why no control exists, and the audit lists it.
 - A refusal must be speakable: check that activation tests `interactable` or `CanInteract` first, and that the game's failed-click sound is not skipped.
 - Flag any own-built state machine that mirrors a game panel (own offer objects, own selection lists, own confirm logic).
 - Flag `Eremite.Tools.Runtime` debug commands used outside `src/Dev`.
@@ -60,7 +60,7 @@ The central rule. A screen reads and presses the game's live controls; it does n
 - Every user-facing key is a registered, rebindable action in a category (Global, UI, Settlement, WorldMap, Placement). Flag direct `Keyboard.current` polling outside the binding layer, key capture and the typed-text source.
 - `UnityEngine.Input` throws in this game. Any use is a bug.
 - While a mod screen has the keyboard the game's own hotkeys must not fire: check that new game keys a screen lets through are named in its allow list and nowhere else.
-- The same keys in every menu, as the end state lists them. Flag a screen that gives Enter, Space, Backspace, Plus, Minus, Tab or Escape a meaning of its own.
+- The same keys in every menu, as `src/Input/CoreInput.cs` lists them. Flag a screen that gives Enter, Space, Backspace, Plus, Minus, Tab or Escape a meaning of its own.
 
 ### 7. Structure
 
@@ -78,7 +78,7 @@ The central rule. A screen reads and presses the game's live controls; it does n
 
 ### 9. Coverage and debt
 
-- List the game's popups and panels (the `Popup` subclasses and HUD views in the decompile) and say which have their own screen, which fall to the fallback screen, and which are missing.
+- List the game's popups and panels (the `Popup` subclasses and HUD views in the decompile) and say which have a screen and which are missing.
 - Per-frame cost: scene scans (`FindObjectsOfType`) or allocations in `Tick`, `OnUpdate` or `Build` paths that run every frame.
 - `dotnet build` must give no warnings from the mod's own code, with nothing suppressed by pragma. `dotnet test` must pass.
 - TODO comments, commented-out code, leftover temporary logging.

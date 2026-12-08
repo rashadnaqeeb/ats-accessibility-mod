@@ -1,4 +1,0 @@
-mod.settings.title = nav.prod.section.settings
-mod.help.search = handler.settlekey.search
-mod.update.available = util.update_checker.update_available
-mod.update.current = util.update_checker.up_to_date

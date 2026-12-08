@@ -47,7 +47,7 @@ In `BepInEx/plugins/ATSAccessibility`:
 
 - `ATSAccessibility.dll`: the host.
 - `module`: the module, and its symbols, which give line numbers in players' logs.
-- `assets/locale`: the strings of all 18 languages, without the `.map` files.
+- `assets/locale`: the strings of all 18 languages.
 - `prism.dll` and `loadstar.dll`: speech.
 - `licenses`: every license that must come along. `THIRD-PARTY.txt` says which belongs to what.
 

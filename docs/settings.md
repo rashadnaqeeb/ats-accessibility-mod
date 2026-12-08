@@ -75,7 +75,7 @@ The help reads the registered actions, the live bindings the dispatcher uses, an
 - a key that another category has taken at that moment is left out;
 - Backspace, Space, Enter and the table keys are listed only when the focused control answers them, Escape only when the screen closes on it.
 
-A `UI` category action of your own is listed on every menu. If it belongs to one screen only, give that screen an input category of its own or ask the orchestrator.
+A `UI` category action of your own is listed on every menu. If it belongs to one screen only, give that screen an input category of its own.
 
 In the mod menu, "Help" shows the same list for the screen the menu was opened from.
 

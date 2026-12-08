@@ -97,7 +97,8 @@ The full list is in `src/Host/Dev` and `src/Dev`.
 
 Guides in `docs`:
 
-- `screens.md`: writing a screen. Start here.
+- `design.md`: why the mod is the way it is. Start here.
+- `screens.md`: writing a screen.
 - `buildings.md`: building panels.
 - `map.md`: the maps and their tools.
 - `scanner.md`: the scanner.
@@ -123,6 +124,8 @@ Strings are in `assets/locale`, one folder per language, one file per area. You 
 - Keep the names in braces, such as `{count}`, exactly as they are.
 - Use the game's own words in your language.
 - Keep it short. It is heard, not read.
+
+What F2 says, how things look, is in `assets/looks` and so far only in English. `docs/strings.md` says how to translate it, under "Translating the descriptions".
 
 `docs/strings.md` has the rest: plural forms, what is untranslated, and the checks.
 

@@ -34,10 +34,9 @@ mkdir -p "$dest/module"
 cp -f "$stage/module/ATSAccessibility.Module.dll" "$dest/module/"
 if [ -f "$stage/module/ATSAccessibility.Module.pdb" ]; then cp -f "$stage/module/ATSAccessibility.Module.pdb" "$dest/module/"; fi
 
-# Assets: string tables and the like. The .map files beside the tables are for the string
-# tools only and are not shipped.
+# Assets: the string tables.
 if [ -d "$repo/assets" ]; then
-  rsync -a --delete --exclude '*.map' "$repo/assets/" "$dest/assets/"
+  rsync -a --delete "$repo/assets/" "$dest/assets/"
 fi
 
 if [ "$module_only" = 0 ]; then

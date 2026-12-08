@@ -1,9 +1,7 @@
-"""Checks the string tables against the code, the translations against English, and the mapping files."""
+"""Checks the string tables against the code, and the translations against English."""
 import re
 
-import convert
 import csharp
-import legacy
 import sources
 import tables
 from tables import BadTable, ENGLISH
@@ -35,7 +33,6 @@ class Check:
     def run(self):
         self.load()
         self.check_translations()
-        self.check_maps()
         if self.project.source.is_dir():
             self.check_code()
         else:
@@ -124,29 +121,6 @@ class Check:
                 self.error(name, f"{label(key, form)} {', '.join(parts)}. Text: {text}")
             elif not text.strip() and (tables.translatable(english) or tables.is_game_text(english)):
                 self.error(name, f"{label(key, form)} is blank")
-
-    def check_maps(self):
-        maps = [a for a in self.project.maps() if self.wanted(a)]
-        if not maps:
-            return
-        path = self.project.legacy / f"{ENGLISH}.properties"
-        if not path.exists():
-            self.error(self.project.show(path), "mapping files exist but the old strings do not")
-            return
-        old = legacy.parse(path.read_text(encoding="utf-8-sig"))
-        for area in maps:
-            path = self.project.map_path(area)
-            name = self.project.show(path)
-            if not self.project.table_path(ENGLISH, area).exists():
-                self.error(name, f"there is no English table {area}.json next to it")
-                continue
-            if area not in self.english:
-                continue
-            entries, problems = tables.read_map(path)
-            problems += [(e.line, p) for e in entries.values()
-                         for p in [convert.entry_problem(e, self.english[area], old)] if p]
-            for line, text in sorted(problems):
-                self.error(f"{name}:{line}", text)
 
     def check_code(self):
         project, english = self.project, self.english
@@ -274,7 +248,7 @@ def complete(english, translation, language):
 
 
 def run(project, areas, report):
-    unknown = set(areas) - set(project.areas()) - set(project.maps())
+    unknown = set(areas) - set(project.areas())
     if unknown:
         report(f"error: no English table for {', '.join(sorted(unknown))}")
         return 1
