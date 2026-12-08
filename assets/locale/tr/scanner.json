@@ -45,7 +45,6 @@
   "scanner.settlement.attention.not_started": "Hadise başlatılmadı",
   "scanner.settlement.attention.full": "Kirli",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Ağaçlar ve Bitkiler",
   "scanner.settlement.resources.small": "Küçük Toplama Noktaları",
   "scanner.settlement.resources.large": "Büyük Toplama Noktaları",

@@ -43,7 +43,6 @@
   "scanner.settlement.attention.no_goods": "Hiányzó áruk",
   "scanner.settlement.attention.not_started": "Meg nem kezdett esemény",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources": "Nyersanyagok",
   "scanner.settlement.resources.natural": "Fák és növények",
   "scanner.settlement.resources.small": "Kis gyűjtőhelyek",

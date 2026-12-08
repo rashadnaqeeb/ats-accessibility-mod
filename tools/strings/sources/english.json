@@ -2501,7 +2501,6 @@
   "f95fe4815b80f8a8": "rewards: {count}",
   "f96951b656832045": "Can be attacked",
   "f98dc6b2abf96d96": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
-  "f9a0ceda52dc64be": "{race}, {profession}",
   "fa074c82253431bb": {
     "one": "{count} Copper Bar",
     "other": "{count} Copper Bars"

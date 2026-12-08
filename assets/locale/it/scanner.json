@@ -44,7 +44,6 @@
   "scanner.settlement.attention.no_goods": "Mancanza di materiali",
   "scanner.settlement.attention.not_started": "Evento non avviato",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Alberi e piante",
   "scanner.settlement.resources.small": "Nodi di raccolta piccoli",
   "scanner.settlement.resources.large": "Nodi di raccolta grandi",

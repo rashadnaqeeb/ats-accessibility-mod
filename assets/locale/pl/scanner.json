@@ -43,7 +43,6 @@
   "scanner.settlement.attention.no_goods": "Brak towarów",
   "scanner.settlement.attention.not_started": "Nierozpoczęte wydarzenie",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Drzewa i rośliny",
   "scanner.settlement.resources.small": "Małe węzły zbierackie",
   "scanner.settlement.resources.large": "Duże węzły zbierackie",

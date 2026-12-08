@@ -44,7 +44,6 @@
   "scanner.settlement.attention.no_goods": "物資不足",
   "scanner.settlement.attention.not_started": "未開始のイベント",
   "scanner.settlement.attention.entry": "{name}、{problem}",
-  "scanner.settlement.villager": "{race}、{profession}",
   "scanner.settlement.resources.natural": "木と植物",
   "scanner.settlement.resources.small": "小規模な採集ノード",
   "scanner.settlement.resources.large": "大規模な採集ノード",

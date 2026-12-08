@@ -13,7 +13,6 @@ namespace ATSAccessibility.Map.Scanner {
 	/// - Buildings: every finished building, by the game's own build menu categories.
 	/// - Construction sites.
 	/// - Needs attention: buildings showing one of the game's problem icons, by problem.
-	/// - Villagers, by species; items are professions.
 	/// - Resources: trees and plants, small and large deposits, ore and springs, fertile soil.
 	/// - Glades: the unrevealed ones, by danger, the markers revealed inside them, highlighted relics,
 	///   reward chases and seal candidates.
@@ -23,7 +22,6 @@ namespace ATSAccessibility.Map.Scanner {
 		public const string Buildings = "buildings";
 		public const string Construction = "construction";
 		public const string Attention = "attention";
-		public const string Villagers = "villagers";
 		public const string Resources = "resources";
 		public const string Glades = "glades";
 		public const string Relics = "relics";
@@ -88,14 +86,6 @@ namespace ATSAccessibility.Map.Scanner {
 				.Sub(AttentionBackend.Unhappy, ScanLabel.Key("scanner.settlement.attention.unhappy"))
 				.Sub(AttentionBackend.Full, ScanLabel.Key("scanner.settlement.attention.full"));
 
-			// Villagers: a subcategory per species of the game.
-			var villagers = taxonomy.Add(new ScanCategoryDef(Villagers, ScanLabel.Key("scanner.settlement.villagers")));
-			foreach (var race in MB.Settings.Races) {
-				if (race == null || !race.isActive) continue;
-				var model = race;
-				villagers.Sub(race.Name, ScanLabel.Live(() => model.pluralName.Text));
-			}
-
 			taxonomy.Add(new ScanCategoryDef(Resources, ScanLabel.Key("scanner.settlement.resources")))
 				.Sub(ResourcesBackend.Natural, ScanLabel.Key("scanner.settlement.resources.natural"))
 				.Sub(ResourcesBackend.Small, ScanLabel.Key("scanner.settlement.resources.small"))
@@ -129,7 +119,6 @@ namespace ATSAccessibility.Map.Scanner {
 		protected override IEnumerable<IScanBackend> CreateBackends() {
 			yield return new BuildingsBackend(this);
 			yield return new AttentionBackend();
-			yield return new VillagersBackend(this);
 			yield return new ResourcesBackend();
 			yield return new GladesBackend();
 		}

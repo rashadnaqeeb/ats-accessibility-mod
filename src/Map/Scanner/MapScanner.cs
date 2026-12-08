@@ -170,18 +170,10 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		/// <summary>Details of the entry the scanner is on, without moving the cursor.</summary>
-		private void Details(bool quick) => WithEntry(entry => {
-			// A backend whose things are not what stands on a tile gives its own details.
-			if (entry.Backend is IScanDetails own && own.Details(entry, quick)) return;
-			PlaceDetails(entry.Position, quick);
-		});
+		private void Details(bool quick) => WithEntry(entry => PlaceDetails(entry.Position, quick));
 
 		/// <summary>How the entry the scanner is on looks, without moving the cursor.</summary>
-		private void SayLook() => WithEntry(entry => {
-			object thing = entry.Backend is IScanDetails own ? UI.Tooltips.Details.Behind(() => own.Details(entry, quick: false)) : null;
-			if (thing != null) Looks.Look.Say(new[] { thing });
-			else PlaceLook(entry.Position);
-		});
+		private void SayLook() => WithEntry(entry => PlaceLook(entry.Position));
 
 		private void WithEntry(Action<ScanEntry> action) {
 			if (!Loaded) return;
@@ -233,14 +225,6 @@ namespace ATSAccessibility.Map.Scanner {
 			Bind("details", "scanner.bind.details", () => Details(quick: false)).AddBinding(Key.I, shift: true, alt: true);
 			Bind("look", "scanner.bind.look", SayLook).AddBinding(Key.F2, alt: true);
 		}
-	}
-
-	/// <summary>A backend whose things have details of their own (a villager, not the tile it
-	/// stands on).</summary>
-	public interface IScanDetails {
-		/// <summary>Speak the entry's quick info, or open its details. False to fall back to those of
-		/// its place.</summary>
-		bool Details(ScanEntry entry, bool quick);
 	}
 
 	/// <summary>The two scanners.</summary>

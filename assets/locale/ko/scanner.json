@@ -44,7 +44,6 @@
   "scanner.settlement.attention.no_goods": "물품 부족",
   "scanner.settlement.attention.not_started": "시작 안 한 이벤트",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "나무와 식물",
   "scanner.settlement.resources.small": "소형 채집 노드",
   "scanner.settlement.resources.large": "대형 채집 노드",

@@ -45,7 +45,6 @@
   "scanner.settlement.attention.no_goods": "Chybí zboží",
   "scanner.settlement.attention.not_started": "Nezahájená událost",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Stromy a rostliny",
   "scanner.settlement.resources.small": "Malé uzly surovin",
   "scanner.settlement.resources.large": "Velké uzly surovin",

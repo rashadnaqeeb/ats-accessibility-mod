@@ -45,7 +45,6 @@ Two things to know about the order:
 - Buildings: every finished building. Subcategories are the game's own build menu categories. A road or a field is one item with many instances.
 - Construction Sites.
 - Needs Attention: buildings that show a problem icon. Subcategories: no workers, idle, paused, no fuel, missing goods, no builders, no hearth in range, no farm fields, low rainwater, blight, event not started (only while a threat of it counts down), and the Giant Fluffbeak unhappy or full. An entry is the building and its problem, in the words of the icon's own tooltip where it has one ("Stonecutters' Camp, No gathering nodes").
-- Villagers: subcategories are the species; items are species and profession. A villager is where it stands at that moment.
 - Resources: trees and plants, small deposits, large deposits, ore and springs, fertile soil. Fertile soil is listed as patches with their size, not tile by tile.
 - Glades: the glades still under fog, by danger (small, dangerous, forbidden), and what effects reveal or point at inside them. A glade's name is followed by its contents (with glade information) and by how many trees deep it lies. Further subcategories: the markers effects reveal, relics the game highlights, reward chases, and on a sealed forest, until the seal is found, the glades the guideposts point at. No building or resource under fog is ever listed.
 - Glade Events and Ruins: by the game's own kinds.
@@ -97,7 +96,7 @@ A backend is a class that finds one kind of thing.
 
 1. Implement `IScanBackend`:
    - `Scan()` returns a fresh `ScanEntry` for each thing, read from the live game. It runs on every scanner key, so keep it cheap and keep nothing between calls. A string put together with `Loc.T` and values is not cheap: when many things share one, make it once per scan.
-   - `Validate(entry, cursor)` says whether the thing is still there. It may update `entry.Position` (a villager has walked on).
+   - `Validate(entry, cursor)` says whether the thing is still there. It may update `entry.Position`.
    - `FormatName(entry)` is the name as spoken now.
 2. Fill each entry:
    - `Position`: `SettlementScan.Pos(field)` or `WorldScanner.Pos(cube)`.
@@ -108,7 +107,7 @@ A backend is a class that finds one kind of thing.
    - `Data`: your own handle, such as the game object.
 3. Add it to `CreateBackends` of `SettlementScanner` or `WorldScanner`.
 4. Skip what the player cannot see. On the settlement that is every tile in `SettlementScan.Fog`.
-5. Details: Alt+I opens the details of the entry's tile or hex. If the thing is not what stands there, implement `IScanDetails` on the backend and open `Details.Open(thing)` yourself.
+5. Details: Alt+I opens the details of the entry's tile or hex.
 
 ### Add a category
 

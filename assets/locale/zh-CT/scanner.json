@@ -44,7 +44,6 @@
   "scanner.settlement.attention.no_goods": "缺少貨物",
   "scanner.settlement.attention.not_started": "事件未開始",
   "scanner.settlement.attention.entry": "{name}，{problem}",
-  "scanner.settlement.villager": "{race}，{profession}",
   "scanner.settlement.resources.natural": "樹木與植物",
   "scanner.settlement.resources.small": "小型採集節點",
   "scanner.settlement.resources.large": "大型採集節點",

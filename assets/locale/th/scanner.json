@@ -43,7 +43,6 @@
   "scanner.settlement.attention.no_goods": "ขาดสินค้า",
   "scanner.settlement.attention.not_started": "ยังไม่เริ่มอีเวนต์",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "ต้นไม้และพืช",
   "scanner.settlement.resources.small": "โหนดทรัพยากรเล็ก",
   "scanner.settlement.resources.large": "โหนดทรัพยากรใหญ่",

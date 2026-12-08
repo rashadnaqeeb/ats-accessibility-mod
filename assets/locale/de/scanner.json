@@ -43,7 +43,6 @@
   "scanner.settlement.attention.no_goods": "Fehlende Waren",
   "scanner.settlement.attention.not_started": "Ereignis nicht begonnen",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Bäume und Pflanzen",
   "scanner.settlement.resources.small": "Kleine Sammelknoten",
   "scanner.settlement.resources.large": "Große Sammelknoten",

@@ -45,7 +45,6 @@
   "scanner.settlement.attention.no_goods": "Marchandises manquantes",
   "scanner.settlement.attention.not_started": "Événement non commencé",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Arbres et plantes",
   "scanner.settlement.resources.small": "Petits dépôts de collecte",
   "scanner.settlement.resources.large": "Grands dépôts de collecte",

@@ -43,7 +43,6 @@
   "scanner.settlement.attention.no_goods": "Не хватает товаров",
   "scanner.settlement.attention.not_started": "Событие не начато",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Деревья и растения",
   "scanner.settlement.resources.small": "Малые источники ресурсов",
   "scanner.settlement.resources.large": "Большие источники ресурсов",

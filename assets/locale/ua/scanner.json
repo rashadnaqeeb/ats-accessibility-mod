@@ -43,7 +43,6 @@
   "scanner.settlement.attention.no_goods": "Бракує товарів",
   "scanner.settlement.attention.not_started": "Подію не розпочато",
   "scanner.settlement.attention.entry": "{name}, {problem}",
-  "scanner.settlement.villager": "{race}, {profession}",
   "scanner.settlement.resources.natural": "Дерева та рослини",
   "scanner.settlement.resources.small": "Малі джерела збору",
   "scanner.settlement.resources.large": "Великі джерела збору",
