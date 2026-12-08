@@ -1006,6 +1006,7 @@
     "one": "{count} Haunted Herb Garden",
     "other": "{count} Haunted Herb Gardens"
   },
+  "61ac977efb38a6b8": "Think of {center} as your center key.",
   "6202f9ec455f3a50": "@GameUI_NoFuelIconTooltip_Header Low fuel",
   "628bfc47a9ee55ae": {
     "one": "{minutes} minute ago",
@@ -1352,6 +1353,7 @@
     "other": "{count} Reed"
   },
   "88b21004e5e394e2": "Lowest priority for all of this type",
+  "88ed105eaaceaa0b": "The map is made of hexagonal tiles, so you move in six directions, and never straight east or west.",
   "890c6612266eefc3": "upgrade available",
   "8932fd7192e24e4b": "at {percent} or higher",
   "894db13e7220e389": "{ability}, {locked}",
@@ -1496,7 +1498,6 @@
   "976f018e79957773": "Costs {value} {currency}",
   "97a5c6dcd86cdde1": "Search cleared",
   "97b0560280ed60a5": "current",
-  "98d1553d83bf185f": "Move over the map with {keys} and press {press} on a tile in range. {status} says whether the tile can be embarked on.",
   "98fe37050f9b520c": "5, highest",
   "993f17afaf1fa379": {
     "one": "{count} Workshop",
@@ -1696,6 +1697,7 @@
   "aa1f08df42f99c2d": "Go to status",
   "aa44d756f7272023": "{need}, {count} of {population}",
   "aa79eb2ae3b5c15e": "A mod update is available. Please run the installer.",
+  "aa995fff491ee100": "{n} is north, {ne} northeast, {se} southeast, {s} south, {sw} southwest and {nw} northwest. Press {press} on a tile in range. {status} says whether you can embark on a tile, or why not. It also gives your embarkation range, the number of tiles your caravan can travel, and the way to the town it leaves from.",
   "aaaff45ee0b50d87": "{text}: {detail}",
   "aab2e863c0c09a44": {
     "one": "{count} Forum",

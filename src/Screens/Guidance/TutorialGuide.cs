@@ -231,11 +231,13 @@ namespace ATSAccessibility.Screens.Guidance {
 						home = InputManager.KeyOf(HexMap.Actions.Home), press = InputManager.KeyOf(HexMap.Actions.Activate),
 					});
 				case TutorialPhase.EmbarkIntro:
-					return Loc.T("guidance.tutorial.hint.embark", new {
-						keys = InputManager.KeysOf(HexMap.Actions.NorthWest, HexMap.Actions.North, HexMap.Actions.NorthEast,
-							HexMap.Actions.SouthWest, HexMap.Actions.South, HexMap.Actions.SouthEast),
-						press = InputManager.KeyOf(HexMap.Actions.Activate),
-						status = InputManager.KeyOf("worldmap.readout.embark"),
+					string Key(string action) => InputManager.KeyOf(action);
+					string n = Key(HexMap.Actions.North), ne = Key(HexMap.Actions.NorthEast), se = Key(HexMap.Actions.SouthEast),
+						s = Key(HexMap.Actions.South), sw = Key(HexMap.Actions.SouthWest), nw = Key(HexMap.Actions.NorthWest);
+					// The six keys stand around S, unless the player has moved them.
+					string center = nw + n + ne + sw + s + se == "QWEZXC" ? Loc.T("guidance.tutorial.hint.embark.center", new { center = "S" }) + " " : "";
+					return Loc.T("guidance.tutorial.hint.embark.hexes") + " " + center + Loc.T("guidance.tutorial.hint.embark.keys", new {
+						n, ne, se, s, sw, nw, press = Key(HexMap.Actions.Activate), status = Key("worldmap.readout.embark"),
 					});
 				default: return null;
 			}
