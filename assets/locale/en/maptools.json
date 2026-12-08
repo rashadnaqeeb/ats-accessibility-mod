@@ -219,7 +219,7 @@
 	"_maptools.workers.specialty_own": "One species' own specialization in a building, beside its name: Woodworking Efficiency.",
 	"maptools.workers.specialty_own": "{specialty} {kind}",
 	"maptools.workers.efficiency": "Proficiency",
-	"maptools.workers.comfort": "Comfortable",
+	"maptools.workers.comfort": "Comfort",
 	"maptools.workers.no_free": "No free workers",
 	"maptools.workers.species_free": "{species}, {count} free",
 	"maptools.workers.no_free_species": "No free {species} workers",

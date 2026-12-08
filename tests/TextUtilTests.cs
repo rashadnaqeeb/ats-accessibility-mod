@@ -158,6 +158,13 @@ namespace ATSAccessibility.Tests {
         public void AShortFormDoesNotEndTheFirstSentence(string text, string first) => Assert.Equal(first, TextUtil.FirstSentence(text));
 
         [Theory]
+        [InlineData("Human firekeepers create a link. Impatience grows 25% slower.", "Impatience grows 25% slower")]
+        [InlineData("Lizard firekeepers are adept. (+1 to Global Resolve)", "+1 to Global Resolve")]
+        [InlineData("\u4eba\u985e\u3002\u6e1b\u5c11 25%\u3002", "\u6e1b\u5c11 25%")]
+        [InlineData("Only one sentence.", "Only one sentence")]
+        public void WhatAnEffectDoesFollowsTheFlavour(string text, string rest) => Assert.Equal(rest, TextUtil.AfterFirstSentence(text));
+
+        [Theory]
         [InlineData("<u><b>Condition:</b></u>", true)]
         [InlineData("<b>HUD Shortcuts</b>:", true)]
         [InlineData("<b>Wood</b> is needed", false)]

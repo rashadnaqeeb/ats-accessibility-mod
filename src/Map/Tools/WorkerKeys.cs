@@ -207,8 +207,8 @@ namespace ATSAccessibility.Map.Tools {
 			return Loc.T(comfort ? "maptools.workers.comfort" : "maptools.workers.efficiency");
 		}
 
-		/// <summary>What a species is good at in this building: "Woodworking Efficiency", or the
-		/// effect it has as a firekeeper. The game's ring of species shows the first as icons on
+		/// <summary>What a species is good at in this building: "Woodworking Proficiency", or the
+		/// effect it has as a firekeeper, "Beacon: Impatience grows 25% slower". The game's ring of species shows the first as icons on
 		/// the species and the second as its tooltip. Null when it is no specialist here.</summary>
 		public static string SpecialtyOf(RaceModel race, Building building) {
 			if (building == null || building.BuildingModel.tags == null) return null;
@@ -218,7 +218,10 @@ namespace ATSAccessibility.Map.Tools {
 				var characteristic = CharacteristicFor(race, tag);
 				if (characteristic == null) continue;
 				if (tag.showTooltip && characteristic.globalEffect != null)
-					parts.Add(TextUtil.StripRichText(characteristic.globalEffect.DisplayName));
+					parts.Add(Loc.T("tooltips.fact", new {
+						label = TextUtil.StripRichText(characteristic.globalEffect.DisplayName),
+						value = TextUtil.AfterFirstSentence(TextUtil.StripRichText(characteristic.globalEffect.Description)),
+					}));
 				else if (tag.ShouldBeShown())
 					parts.Add(Loc.T("maptools.workers.specialty_own", new { specialty = tag.displayName.Text, kind = KindOf(characteristic) }));
 			}

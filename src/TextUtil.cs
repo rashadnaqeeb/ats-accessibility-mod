@@ -89,8 +89,22 @@ namespace ATSAccessibility
         public static string FirstSentence(string text)
         {
             if (string.IsNullOrEmpty(text)) return null;
-            var end = Regex.Match(text, @"\. (?![\p{Ll}\d])|\u3002");
+            var end = SentenceEnd.Match(text);
             return (end.Success ? text.Substring(0, end.Index) : text).TrimEnd('.', '\u3002', ' ');
+        }
+
+        private static readonly Regex SentenceEnd = new Regex(@"\. (?![\p{Ll}\d])|\u3002", RegexOptions.Compiled);
+
+        /// <summary>A cleaned text without its first sentence, its last full stop and brackets around
+        /// all that is left: what an effect does, where the game's description starts with a
+        /// sentence of flavour. The whole text when it is one sentence.</summary>
+        public static string AfterFirstSentence(string text)
+        {
+            if (string.IsNullOrEmpty(text)) return null;
+            var end = SentenceEnd.Match(text);
+            string rest = end.Success ? text.Substring(end.Index + end.Length).TrimEnd('.', '\u3002', ' ') : "";
+            if (rest.Length == 0) return text.TrimEnd('.', '\u3002', ' ');
+            return rest[0] == '(' && rest.IndexOf(')') == rest.Length - 1 ? rest.Substring(1, rest.Length - 2) : rest;
         }
 
         /// <summary>A multi-line game string as its paragraphs, markup intact, blank lines
