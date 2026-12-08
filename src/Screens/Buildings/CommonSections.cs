@@ -70,8 +70,8 @@ namespace ATSAccessibility.Screens.Buildings {
 
 			var sleep = panel.sleepButton;
 			if (sleep != null)
-				// The game's label says what the button does now: "Deactivate" or "Activate".
-				b.Button(sleep.button, () => sleep.label.text).WithDetails(Details.OfControl(sleep.trigger))
+				b.Button(sleep.button, () => Loc.T(BuildingPanel.currentBuilding != null && BuildingPanel.currentBuilding.IsSleeping.Value
+						? "buildings.status.activate" : "buildings.status.deactivate")).WithDetails(Details.OfControl(sleep.trigger))
 					.WithResult(() => SleepState(BuildingPanel.currentBuilding));
 			var move = panel.moveButton;
 			if (move != null)

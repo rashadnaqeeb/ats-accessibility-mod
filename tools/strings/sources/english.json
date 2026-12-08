@@ -1299,6 +1299,7 @@
     "other": "{count} Rain Collectors"
   },
   "931f40915aaf6ee7": "{relic}, {difficulty}",
+  "93386bc0474f4b10": "@GameUI_BuildingPanel_SleepButton_Label_WakeUp Activate",
   "934a6cc1cccaf43e": {
     "one": "{count} Lumber Mill",
     "other": "{count} Lumber Mills"
@@ -1773,6 +1774,7 @@
   "c92063f7721e5eb8": "You offer {offer}, you take {asked}, {state}",
   "c985d5648f5f8978": "{building} (no blueprint)",
   "c9a2fabf7184e253": "Locked, requires {order}",
+  "c9c66fa6819a243a": "@GameUI_BuildingPanel_SleepButton_Label_Sleep Deactivate",
   "c9cd78ce85fb31da": "@GameUI_BuildingPanel_Tabs_Main_Institution Services",
   "c9d78a7138769d6c": "Needs {good}, {stored} in storage",
   "ca184496974204a0": "Unavailable",

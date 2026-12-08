@@ -84,6 +84,7 @@ namespace ATSAccessibility.Tests {
 		// The word first, the icon after it.
 		[InlineData("Dangerous Glades (<sprite name=\"dangerous\">) is increased", "Dangerous Glades is increased")]
 		[InlineData("10 Seal Fragments <sprite name=seal_fragments>", "10 Seal Fragments")]
+		[InlineData("石工（<sprite name=\"no_such_icon\">）で熟練", "石工で熟練")]
 		[InlineData("<color=red>Seal Fragments</color>: 3 <sprite name=seal_fragments>", "Seal Fragments: 3")]
 		// Too far back to be the icon's own word.
 		[InlineData("Dangerous storms reduce the yield of glades (<sprite name=\"dangerous\">)", "Dangerous storms reduce the yield of glades (Dangerous)")]

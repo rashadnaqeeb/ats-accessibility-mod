@@ -9,6 +9,8 @@
   "buildings.section.active_effects": "Действующие эффекты",
   "buildings.section.statistics": "Статистика",
   "buildings.status.construction": "строится",
+  "buildings.status.deactivate": "Деактивировать",
+  "buildings.status.activate": "Активировать",
   "buildings.status.previous": "Предыдущее здание",
   "buildings.status.next": "Следующее здание",
   "buildings.construction.progress": "Прогресс",

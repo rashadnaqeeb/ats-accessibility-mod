@@ -294,8 +294,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		// The second counter under the name its tooltip gives it.
 		private static string BonusPoints(BuildingsPickScreen pick)
-			=> Fact(Details.NameOfControl(pick.bonusPointsCounter.transform.parent) ?? Loc.T("worldmap.embark.bonus_points"),
-				pick.bonusPointsCounter.text);
+			=> Fact(Loc.T("worldmap.embark.bonus_points"), pick.bonusPointsCounter.text);
 
 		// ---- setting off ----
 
