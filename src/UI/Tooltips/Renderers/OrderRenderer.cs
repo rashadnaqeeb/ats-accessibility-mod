@@ -270,7 +270,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// 3/5".</summary>
 		public static string Summary(OrderObjective objective) {
 			string text = Text(objective.Logic, objective.State);
-			string stored = Stored(objective.Logic);
+			// What is in storage no longer matters once the objective is met.
+			string stored = objective.Logic != null && objective.State != null && objective.Logic.IsCompleted(objective.State) ? null : Stored(objective.Logic);
 			return stored == null || string.IsNullOrEmpty(text)
 				? text
 				: Loc.T("tooltips.order.objective_stored", new { objective = text, stored });
@@ -324,7 +325,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// The game shows the stored amount only inside a settlement, where the storage is.
 		private static string Stored(OrderLogic logic) {
 			if (!GameData.InSettlement) return null;
-			return Read(() => logic.HasStoredAmount ? logic.GetStoredAmount.ToString() : null);
+			return Read(() => {
+				if (!logic.HasStoredAmount) return null;
+				string amount = logic.GetStoredAmount.ToString();
+				// An objective about a need does not name the good that is counted: "0 Ale".
+				var need = logic is NeedServedLogic served ? served.need : logic is NeedSatisfiedForTimeLogic timed ? timed.need : null;
+				return need != null && need.referenceGood != null ? GameData.Amount(amount, need.referenceGood.displayName.Text) : amount;
+			});
 		}
 
 		/// <summary>The objective slot's warning (a building the settlement cannot build), or
