@@ -58,7 +58,7 @@ These work the same in every menu, window and panel.
 - Backspace: the game's right click, where it has one. For example, it takes a worker out of a slot.
 - Space or F1: read the details of what you are on.
 - Home and End: first and last item.
-- Ctrl+Up and Ctrl+Down: jump between the sections of a long list or table, such as the categories of the build menu.
+- Ctrl+Up and Ctrl+Down: jump between the headings of a list, such as Video and Sound in the options.
 - Escape: back, or close.
 
 ### Details

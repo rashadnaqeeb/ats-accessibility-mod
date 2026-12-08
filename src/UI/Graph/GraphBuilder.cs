@@ -99,7 +99,8 @@ namespace ATSAccessibility.UI.Graph
         }
 
         /// <summary>Tag nodes added from here with a region (Ctrl+arrow jump target) within the current
-        /// stop; null clears. Region keys must be stable across rebuilds.</summary>
+        /// stop; null clears. Region keys must be stable across rebuilds. Without one, a node's region is
+        /// the heading it stands under (<see cref="PushContext"/>).</summary>
         public GraphBuilder SetRegion(object key)
         {
             _regionKey = key;
@@ -254,6 +255,15 @@ namespace ATSAccessibility.UI.Graph
             return this;
         }
 
+        // The nearest labelled level a node stands under, past any group it is in: its region when the
+        // screen set none, so Ctrl+arrows jump between the headings of any list that has them.
+        private object Heading()
+        {
+            for (var level = CurrentParent; level != null; level = level.Parent)
+                if (!level.Focusable) return level.Id;
+            return null;
+        }
+
         private GraphNode MakeNode(ControlId id, NodeVtable vtable)
         {
             if (id == null) throw new ArgumentNullException(nameof(id));
@@ -265,7 +275,7 @@ namespace ATSAccessibility.UI.Graph
                 Vtable = vtable,
                 Parent = CurrentParent,
                 StopKey = _stopKey,
-                RegionKey = _regionKey,
+                RegionKey = _regionKey ?? Heading(),
             };
             _declared.Add(node);
             return node;

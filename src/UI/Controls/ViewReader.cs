@@ -36,7 +36,8 @@ namespace ATSAccessibility.UI.Controls {
 	/// - <see cref="On{T}"/>: when an object carries the game component T (a slot class, a row
 	///   class), call the screen instead and do not read inside it;
 	/// - <see cref="At"/>: the same for one particular object;
-	/// - <see cref="Use"/>: use the screen's own node for one control.
+	/// - <see cref="Use"/>: use the screen's own node for one control;
+	/// - <see cref="Headings"/>: the view is made of sections with a heading each.
 	/// </summary>
 	public sealed class ViewReader {
 		private readonly GraphBuilder _b;
@@ -45,6 +46,8 @@ namespace ATSAccessibility.UI.Controls {
 		private readonly Dictionary<Component, NodeVtable> _own = new Dictionary<Component, NodeVtable>();
 		private readonly Dictionary<Transform, Action> _at = new Dictionary<Transform, Action>();
 		private readonly List<KeyValuePair<Type, Action<Component>>> _handlers = new List<KeyValuePair<Type, Action<Component>>>();
+
+		private bool _headings;
 
 		public ViewReader(GraphBuilder b) {
 			_b = b;
@@ -88,6 +91,14 @@ namespace ATSAccessibility.UI.Controls {
 			return this;
 		}
 
+		/// <summary>An object with a shown child text the game named "Header" is a section:
+		/// the text is spoken on entering the section and is no line of its own, and Ctrl+Up and
+		/// Ctrl+Down jump between sections.</summary>
+		public ViewReader Headings() {
+			_headings = true;
+			return this;
+		}
+
 		/// <summary>Declare everything shown under <paramref name="root"/>.</summary>
 		public void Read(Transform root) {
 			if (root == null || !root.gameObject.activeInHierarchy) return;
@@ -115,7 +126,21 @@ namespace ATSAccessibility.UI.Controls {
 		private void Walk(Transform t) {
 			if (!t.gameObject.activeSelf || _skip.Contains(t) || GraphBuilderControls.HiddenHere(t)) return;
 			if (Declare(t)) return;
-			for (int i = 0; i < t.childCount; i++) Walk(t.GetChild(i));
+			var heading = _headings ? HeadingOf(t) : null;
+			if (heading != null) _b.PushContext(heading.text);
+			for (int i = 0; i < t.childCount; i++)
+				if (heading == null || t.GetChild(i) != heading.transform) Walk(t.GetChild(i));
+			if (heading != null) _b.PopContext();
+		}
+
+		private TMP_Text HeadingOf(Transform section) {
+			for (int i = 0; i < section.childCount; i++) {
+				var child = section.GetChild(i);
+				if (!child.gameObject.activeSelf || !child.name.StartsWith("Header", StringComparison.Ordinal)) continue;
+				var text = child.GetComponent<TMP_Text>();
+				if (text != null && !_names.Contains(text) && !string.IsNullOrWhiteSpace(text.text)) return text;
+			}
+			return null;
 		}
 
 		// One list for every object's components: the walk runs several times a second.

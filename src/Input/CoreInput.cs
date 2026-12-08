@@ -53,7 +53,7 @@ namespace ATSAccessibility.Input {
 			InputManager.Register("ui.home", "common.bind.ui.home", InputCategory.UI).AddBinding(Key.Home);
 			InputManager.Register("ui.end", "common.bind.ui.end", InputCategory.UI).AddBinding(Key.End);
 			InputManager.Register("ui.back", "common.bind.ui.back", InputCategory.UI).AddBinding(Key.Escape);
-			// Ctrl+Up and Ctrl+Down jump between the regions of a table (only when focus is inside one).
+			// Ctrl+Up and Ctrl+Down jump between the headings of a list and the regions of a table.
 			InputManager.Register("ui.regionPrev", "common.bind.ui.regionPrev", InputCategory.UI)
 				.AddBinding(Key.UpArrow, ctrl: true).Repeating();
 			InputManager.Register("ui.regionNext", "common.bind.ui.regionNext", InputCategory.UI)
