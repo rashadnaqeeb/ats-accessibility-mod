@@ -130,7 +130,8 @@ namespace ATSAccessibility.Map.Tools {
 			string side = Footprint.EntranceSide(ghost);
 			if (side != null) parts.Add(side);
 			parts.Add(Footprint.Extent(ghost));
-			if (withVerdict) parts.Add(VerdictHere(ghost));
+			string verdict = withVerdict ? VerdictHere(ghost) : null;
+			if (verdict != null) parts.Add(verdict);
 			return string.Join(", ", parts);
 		}
 

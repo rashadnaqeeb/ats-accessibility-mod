@@ -8,10 +8,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>
 	/// A species, from a <see cref="RaceModel"/>. The description, then for a species living in
 	/// this settlement the numbers of the game's RaceSlotTooltip and RaceResolveBarTooltip
-	/// (population, free workers, homeless, resolve, where it is heading, reputation), then the
-	/// encyclopedia's attributes, abilities, specializations, needs and buildings, each a link.
-	/// Last, in a settlement, what the RaceTargetResolveTooltip sums up and every resolve effect
-	/// now acting on the species.
+	/// (population, abilities, then under "Resolve" where it stands and is heading, and under
+	/// "Future Resolve" what the RaceTargetResolveTooltip sums up and every resolve effect now
+	/// acting on the species). Then the encyclopedia's attributes, needs and buildings, each under
+	/// its heading.
 	/// </summary>
 	public sealed class SpeciesRenderer: DetailsRenderer<RaceModel> {
 		// Labels the game keeps in its tooltip and encyclopedia prefabs.
@@ -34,7 +34,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		private const string DecadentKey = "GameUI_VillagerPanel_Decadent";
 		private const string HungerToleranceKey = "GameUI_WikiPopup_Races_HungerStacksToDie";
 		private const string NeedsKey = "GameUI_VillagerPanel_Needs";
-		private const string BuildingsKey = "GameUI_WikiPopup_Buildings";
+		private const string BuildingsKey = "MenuUI_Wiki_Races_BuildingsHeader";
+		private const string AttributesKey = "GameUI_VillagerPanel_Stats";
 
 		// The plural, as the game's own species tooltip and panel are titled.
 		protected override string Name(RaceModel race) => race.pluralName.Text;
@@ -45,8 +46,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 			bool present = SpeciesText.Present(race);
 			if (present) RenderLive(race, doc);
+			RenderAbilities(race, doc);
+			RenderSpecializations(race, doc);
+			if (present) {
+				RenderResolve(race, doc);
+				RenderTarget(race, doc);
+			}
 
-			// The base is the first line of the resolve sums below when those are shown.
+			doc.Heading(SpeciesText.Label(AttributesKey));
+			// The base is in the resolve sums above when those are shown.
 			if (!present)
 				Attribute(doc, BaseResolveKey, race.initialResolve.ToString(), "BaseResolve");
 			Attribute(doc, BreakIntervalKey, GameData.MinSec(race.needsInterval), "BreakTime");
@@ -54,9 +62,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			Attribute(doc, DemandingKey, race.resolveForReputationTreshold.x.ToString(), "Demanding");
 			Attribute(doc, DecadentKey, race.reputationTresholdIncreasePerReputation.RoundToInt().ToString(), "Decadent");
 			Attribute(doc, HungerToleranceKey, race.hungerTolerance.ToString(), "HungerStacksToDie");
-
-			RenderAbilities(race, doc);
-			RenderSpecializations(race, doc);
 
 			if (race.needs != null && race.needs.Length > 0) {
 				bool any = false;
@@ -76,8 +81,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Heading(SpeciesText.Label(BuildingsKey));
 				foreach (BuildingModel building in race.racialBuildings) doc.Link(building);
 			}
-
-			if (present) RenderResolve(race, doc);
 		}
 
 		// An attribute of the encyclopedia's page; its line opens the game's explanation of it.
@@ -102,7 +105,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				: Loc.T("tooltips.species.need_available", new { need = line, amount = need.presentation.GetAmountFor(race) });
 		}
 
-		// What the HUD's species tooltip and resolve bar tooltip show.
+		// What the HUD's species tooltip shows.
 		private static void RenderLive(RaceModel race, DetailsDoc doc) {
 			string name = race.Name;
 			var villagers = GameMB.VillagersService;
@@ -112,6 +115,18 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Fact(SpeciesText.Label(PopulationKey), population.ToString());
 			doc.Fact(SpeciesText.Label(FreeWorkersKey), villagers.GetDefaultProfessionAmount(name).ToString());
 			doc.Fact(SpeciesText.Label(HomelessKey), villagers.GetHomelessAmount(name).ToString());
+			if (!race.canBeFavored)
+				doc.Line(GameData.Text(Texts.UI.FavoringButtonTexts.TooltipCantBeFavored_Desc));
+			else
+				doc.Line(Loc.T(resolve.IsFavored(name) ? "tooltips.species.favored" : "tooltips.species.not_favored"));
+		}
+
+		// What the game's resolve bar tooltip shows.
+		private static void RenderResolve(RaceModel race, DetailsDoc doc) {
+			string name = race.Name;
+			var resolve = GameMB.ResolveService;
+			int population = GameMB.VillagersService.GetRaceAmount(name);
+			doc.Heading(SpeciesText.Label(ResolveHeaderKey));
 
 			// The resolve bar's own sentence: leaving, giving reputation or neither.
 			bool leaving = resolve.IsRaceLeaving(name);
@@ -141,11 +156,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				? GameData.Text(Texts.NA)
 				: resolve.GetMinResolveForReputation(name).ToString());
 			doc.Fact(SpeciesText.Label(GainedKey), resolve.GetReputationGainFor(name).RoundTo(1).ToString());
-
-			if (!race.canBeFavored)
-				doc.Line(GameData.Text(Texts.UI.FavoringButtonTexts.TooltipCantBeFavored_Desc));
-			else
-				doc.Line(Loc.T(resolve.IsFavored(name) ? "tooltips.species.favored" : "tooltips.species.not_favored"));
 		}
 
 		// The starting ability, which the encyclopedia describes whether or not the player has
@@ -182,10 +192,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		// The sums of the game's target resolve tooltip, then each effect behind them.
-		private static void RenderResolve(RaceModel race, DetailsDoc doc) {
+		private static void RenderTarget(RaceModel race, DetailsDoc doc) {
 			string name = race.Name;
 			var resolve = GameMB.ResolveService;
-			doc.Heading(SpeciesText.Label(ResolveHeaderKey));
+			doc.Heading(SpeciesText.Label(TargetResolveKey));
 			doc.Fact(SpeciesText.Label(BaseResolveKey), race.initialResolve.ToString());
 			doc.Fact(SpeciesText.Label(PositiveKey),
 				SpeciesText.Signed(resolve.GetRawResolveChangeFor(name, positive: true).RoundToIntMath()));

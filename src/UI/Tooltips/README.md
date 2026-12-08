@@ -26,6 +26,8 @@ A renderer takes the game's own typed object and writes what the game's tooltip 
 8. Work from anywhere: a renderer may be called at the main menu, on the world map or in a settlement. Guard settlement services with `GameData.InSettlement`.
 9. No English in code, no tables of names, no caching of anything the game can change.
 
+10. `doc.Heading(text)` names the lines after it. Use it where the game's view has a heading over several lines. The lines that belong to no heading come first, or after `doc.EndSection()`.
+
 `GoodRenderer` is the example to follow.
 
 ## Testing

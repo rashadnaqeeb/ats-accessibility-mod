@@ -41,11 +41,10 @@
 	"maptools.bind.bookmark.jumpNumbered": "Jump to numbered bookmark",
 	"maptools.bind.bookmark.wayNumbered": "Direction to numbered bookmark",
 
-	"_maptools.place": "Placing a building. {shape} is the entrance side, the extent and whether it fits, joined with commas. The words under 'no' are spoken before a tile's readout while the cursor moves, so they are short.",
+	"_maptools.place": "Placing a building. {shape} is the entrance side, the extent and what is in the way if anything is, joined with commas. The words under 'no' are spoken before a tile's readout while the cursor moves, so they are short.",
 	"maptools.place.start": "Placing {name}, {shape}",
 	"maptools.place.start.path": "Placing {name}. {key} marks the start, {key} again lays to the cursor",
 	"maptools.place.start.area": "Placing {name}. {key} marks one corner, {key} again fills to the cursor",
-	"maptools.place.fits": "fits",
 	"maptools.place.no.offmap": "off the map",
 	"maptools.place.no.blocked": "blocked",
 	"maptools.place.no.blockedBy": "blocked by {name}",

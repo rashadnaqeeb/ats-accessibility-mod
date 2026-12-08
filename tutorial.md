@@ -112,7 +112,7 @@ Your objectives are:
 
 Press Tab to reach Build, the building menu. You can navigate categories with Up/Down and open one with Right, or type a building name directly. Type "wood" and the Woodcutters' Camp should appear. Press Enter to select it.
 
-You're now in build mode. Use arrow keys to move your cursor to where you want to place the building. Each tile starts with "fits", or tells you what is in the way. Press D to hear what resources would be in range of the camp at this location—for the Woodcutters' Camp, this tells you which trees the workers can reach.
+You're now in build mode. Use arrow keys to move your cursor to where you want to place the building. Each tile tells you if something is in the way. Press D to hear what resources would be in range of the camp at this location—for the Woodcutters' Camp, this tells you which trees the workers can reach.
 
 You will always be holding a building by the bottom left corner, no matter how you rotate it.
 

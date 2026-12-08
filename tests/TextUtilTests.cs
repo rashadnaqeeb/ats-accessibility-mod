@@ -149,5 +149,14 @@ namespace ATSAccessibility.Tests {
 			Assert.Equal("Seance", TextUtil.RemoveDiacritics("Séance"));
 			Assert.Equal("oeuvre", TextUtil.RemoveDiacritics("œuvre"));
 		}
-	}
+
+        [Theory]
+        [InlineData("<u><b>Condition:</b></u>", true)]
+        [InlineData("<b>HUD Shortcuts</b>:", true)]
+        [InlineData("<b>Wood</b> is needed", false)]
+        [InlineData("<b>Wood</b> and <b>Coal</b>", false)]
+        [InlineData("<b>This cannot be undone.</b>", false)]
+        [InlineData("Condition:", false)]
+        public void AParagraphAllInBoldIsAHeading(string paragraph, bool heading) => Assert.Equal(heading, TextUtil.IsHeading(paragraph));
+    }
 }

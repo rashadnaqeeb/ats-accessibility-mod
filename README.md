@@ -143,7 +143,7 @@ Shortcuts, from the map and from anywhere in the HUD:
 
 Choose a building in Build, or press C on one you already have. Then:
 
-- Arrows: move. Each tile starts with "fits", or with what is in the way. You hold the building by its south-west corner, so it extends east and north of the cursor.
+- Arrows: move. Each tile starts with what is in the way, if anything is. You hold the building by its south-west corner, so it extends east and north of the cursor.
 - R and Shift+R: rotate clockwise and counter-clockwise.
 - F: mirror.
 - D: what the building would reach from here.

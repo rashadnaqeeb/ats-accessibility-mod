@@ -104,13 +104,33 @@ namespace ATSAccessibility.UI.Tooltips {
 			// A line is known by what it says, numbers aside, so focus stays on "In storage: 31"
 			// when it becomes 32 and follows a line when another appears above it.
 			var seen = new Dictionary<string, int>();
-			foreach (var line in _doc.Lines) {
+			var lines = _doc.Lines;
+			bool inSection = false;
+			int section = 0;
+			b.SetRegion(prefix + section);
+			for (int i = 0; i < lines.Count; i++) {
+				var line = lines[i];
+				// The title stays a line. Any other heading is the name of the lines after it, as in
+				// every other list. One with no lines of its own is a line, or it would go unread.
+				bool names = line.Heading && i > 0;
+				if (names || line.EndsSection) {
+					if (inSection) b.PopContext();
+					inSection = false;
+					b.SetRegion(prefix + ++section);
+				}
+				if (names && i + 1 < lines.Count && !lines[i + 1].Heading && !lines[i + 1].EndsSection) {
+					b.PushContext(line.Spoken);
+					inSection = true;
+					continue;
+				}
 				string key = Digits.Replace(line.Spoken, "#");
 				seen.TryGetValue(key, out int count);
 				seen[key] = count + 1;
 				b.AddItem(ControlId.Structural(prefix + key + ":" + count), Node(line));
 			}
-			return _doc.Lines.Count > 0;
+			if (inSection) b.PopContext();
+			b.SetRegion(null);
+			return lines.Count > 0;
 		}
 
 		private static readonly System.Text.RegularExpressions.Regex Digits =

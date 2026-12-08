@@ -29,7 +29,11 @@ namespace ATSAccessibility.UI.Tooltips {
 			set { _text = value; _spoken = null; }
 		}
 
+		/// <summary>Names the lines after it, up to the next heading. A page's first line, its
+		/// title, is one too.</summary>
 		public bool Heading;
+		/// <summary>The line stands under no heading: the section before it has ended.</summary>
+		public bool EndsSection;
 		public readonly List<DetailLink> Links = new List<DetailLink>();
 
 		/// <summary>The line as it is spoken: cleaned, and with the game's mouse hints turned
@@ -56,11 +60,20 @@ namespace ATSAccessibility.UI.Tooltips {
 			return this;
 		}
 
-		/// <summary>A heading line over the lines that follow.</summary>
+		/// <summary>A heading over the lines that follow: the player hears it on entering them and
+		/// jumps between headings with Ctrl and the arrows.</summary>
 		public DetailsDoc Heading(string text) {
-			Add(text, heading: true, null);
+			Add(TextUtil.WithoutColon(text), heading: true, null);
 			return this;
 		}
+
+		/// <summary>The lines that follow do not belong to the last heading.</summary>
+		public DetailsDoc EndSection() {
+			_ended = true;
+			return this;
+		}
+
+		private bool _ended;
 
 		/// <summary>"Label: value". Nothing when the value is empty. Links as <see cref="Line"/>
 		/// does: the things given, or those the icons in the value name.</summary>
@@ -126,7 +139,14 @@ namespace ATSAccessibility.UI.Tooltips {
 				}
 				names.Sort((x, y) => y.Key.Length.CompareTo(x.Key.Length));
 			}
+			bool headed = false;
 			foreach (string paragraph in TextUtil.Paragraphs(raw)) {
+				// The game's own heading inside a text ("Condition:" in a forged cornerstone).
+				if (TextUtil.IsHeading(paragraph)) {
+					Heading(paragraph);
+					headed = true;
+					continue;
+				}
 				// The game separates the items of a list it breaks over lines with commas.
 				string line = paragraph.EndsWith(",") ? paragraph.Substring(0, paragraph.Length - 1) : paragraph;
 				int before = Lines.Count;
@@ -146,15 +166,16 @@ namespace ATSAccessibility.UI.Tooltips {
 				found.Sort((x, y) => x.Key.CompareTo(y.Key));
 				foreach (var mention in found) AddLink(added, mention.Value);
 			}
+			if (headed) EndSection();
 			return this;
 		}
 
 		// The icons are looked for in the text itself, unless the caller composed it from a text
 		// that still has them.
 		private void Add(string text, bool heading, object[] things, string icons = null) {
-			var line = new DetailLine { Text = text, Heading = heading };
+			var line = new DetailLine { Text = text, Heading = heading, EndsSection = _ended };
 			if (GameData.IsMissing(line.Spoken)) return; // nothing, or a text key the game has no text for
-			if (Lines.Count > 0 && Lines[Lines.Count - 1].Spoken == line.Spoken) return;
+			if (Lines.Count > 0 && !heading && Lines[Lines.Count - 1].Spoken == line.Spoken) return;
 			if (things != null)
 				foreach (object thing in things) AddLink(line, thing);
 			// Things named by icons in the text are linked when the caller named none itself: a
@@ -162,6 +183,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			if (line.Links.Count == 0)
 				foreach (object thing in TextLinks.In(icons ?? text)) AddLink(line, thing);
 			Lines.Add(line);
+			_ended = false;
 		}
 
 		private static void AddLink(DetailLine line, object thing) {

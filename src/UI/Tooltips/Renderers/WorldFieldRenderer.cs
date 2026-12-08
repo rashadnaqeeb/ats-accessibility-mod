@@ -228,6 +228,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Fact(Loc.T("worldmap.embark.points"), least.preparationPointsPenalty.ToString());
 			Biome(field, doc, withEffects: false);
 			int negative = Effects(field, doc);
+			doc.Heading(GameData.Text("WorldUI_FieldPanel_Rewards"));
 			if (negative > 0) doc.Fact(GameData.Text("WorldUI_ModifierRewardsPopup_Header"), negative.ToString());
 
 			// The tooltip counts the rewards at the difficulty last embarked with, if the field

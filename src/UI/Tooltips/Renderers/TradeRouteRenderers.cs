@@ -73,6 +73,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 			TradeRouteTexts.WriteBlocked(doc);
 			WriteOffers(town, doc);
+			doc.EndSection();
 			doc.Fact(GameData.Text(ExtendOffers), routes.ReachedMaxOffers(town)
 				? GameData.Text(ExtendOffersMax)
 				: GameData.Text(ExtendOffersDesc, routes.GetOfferExtendingPrice(town).ToIconNameString(settings)));

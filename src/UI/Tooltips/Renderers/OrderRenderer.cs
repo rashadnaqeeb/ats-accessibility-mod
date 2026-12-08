@@ -145,6 +145,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					if (sets.Length > 1) doc.Heading(Loc.T("tooltips.order.variant", new { number = i + 1 }));
 					WriteObjectives(doc, sets[i].logics, null);
 				}
+			doc.EndSection();
 			if (model.canBeFailed)
 				doc.Line(GameData.Text(TimeLeft, GameData.MinSec(model.timeToFail)));
 

@@ -77,10 +77,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				doc.Fact(Loc.T("tooltips.building.construction_time"),
 					GameData.MinSec(Mathf.RoundToInt(1f / model.constructionPerSec)));
 
-			RecipeLines(model, building, doc);
 			Housing(model, building, doc);
-			Effects(model, doc);
-			Upgrades(model, building, doc);
 
 			// The encyclopedia's species marker: the building comes with one species.
 			var races = GameData.Settings?.Races;
@@ -91,6 +88,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					doc.Line(GameData.Text("MenuUI_Buildings_LockedByRaceIcon_Tooltip_Desc", race.pluralName.Text), race);
 					break;
 				}
+
+			// Under the encyclopedia's headings.
+			RecipeLines(model, building, doc);
+			Effects(model, doc);
+			Upgrades(model, building, doc);
 		}
 
 		// What the building panel shows of a construction site: progress and the goods delivered.
@@ -222,6 +224,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 			// Whether it can be made here is asked of a blueprint, not of a building that stands.
 			var goods = owned != null && building == null && model is WorkshopModel workshop ? Producible.With(workshop) : null;
+			doc.Heading(GameData.Text("GameUI_BuildingPanel_Recipes"));
 			foreach (object recipe in recipes) {
 				string name = Recipes.Name(recipe);
 				if (string.IsNullOrEmpty(name)) continue;
@@ -329,6 +332,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// The effects a building gives while it stands or is staffed, as the encyclopedia lists
 		// them for an institution.
 		private static void Effects(BuildingModel model, DetailsDoc doc) {
+			bool any = model is InstitutionModel serving ? serving.activeEffects?.Length > 0
+				: model is DecorationModel adorning && adorning.activeEffects?.Length > 0;
+			if (!any) return;
+			doc.Heading(GameData.Text("GameUI_DecorationPanel_ActiveEffectsHeader"));
 			if (model is InstitutionModel institution && institution.activeEffects != null)
 				foreach (InstitutionEffectModel active in institution.activeEffects) {
 					if (active == null || active.effect == null) continue;
@@ -347,6 +354,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!(model is UpgradableBuildingModel upgradable) || upgradable.levels == null) return;
 			if (building != null ? !building.HasUpgrades : upgradable.hideUpgradesInWiki) return;
 			var upgraded = building as UpgradableBuilding;
+			if (upgradable.levels.Length > 1) doc.Heading(GameData.Text("GameUI_UpgradesPanel_Header"));
 			// The encyclopedia's help on them: how many may be chosen, and that the choice is final.
 			if (upgradable.wikiUpgradesTooltipDesc != null && upgradable.wikiUpgradesTooltipDesc.HasText) doc.Text(upgradable.wikiUpgradesTooltipDesc.Text);
 			// Level 0 is the building as built: the game lists from 1.

@@ -9,7 +9,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - In a settlement, Tab from the map reaches the build menu, pending rewards, stats, species, goods and windows. This replaces F1, F2 and F3.
 - On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
 - Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
-- While placing a building, each tile says whether it fits or what is in the way.
+- While placing a building, each tile says what is in the way, if anything is.
 - Roads and farm fields can be laid in a line or area, by marking two points.
 - On a building: C places another, Ctrl+P deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
 - Opening a glade tells you what is in it.

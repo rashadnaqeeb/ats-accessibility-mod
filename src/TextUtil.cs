@@ -97,6 +97,18 @@ namespace ATSAccessibility
             }
         }
 
+        /// <summary>Whether a paragraph of the game's text is a heading in it: all of it bold or
+        /// underlined, and no sentence.</summary>
+        public static bool IsHeading(string paragraph)
+        {
+            if (paragraph == null || !HeadingMarkup.IsMatch(paragraph)) return false;
+            string said = StripRichText(paragraph);
+            return said.Length > 0 && said.Length <= 80 && !said.EndsWith(".") && !said.EndsWith("\u3002");
+        }
+
+        private static readonly Regex HeadingMarkup =
+            new Regex(@"^(?:<[bu]>\s*)+(?:(?!</[bu]>).)+(?:</[bu]>\s*)+[:\uff1a]?$", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+
         /// <summary>The sprite names of the icons in a game string, in order.</summary>
         public static IEnumerable<string> IconsIn(string s)
         {

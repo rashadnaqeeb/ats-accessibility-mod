@@ -103,10 +103,11 @@ namespace ATSAccessibility.Map.Tools {
 			}
 		}
 
-		/// <summary>The verdict as the word spoken before a tile's readout while the cursor moves.
+		/// <summary>The verdict as the word spoken before a tile's readout while the cursor moves:
+		/// null when the building fits, since only what is in the way is worth a word.
 		/// What stands on the cursor's own tile is left to the readout that follows.</summary>
 		public static string Short(Verdict verdict, Vector2Int cursor) {
-			if (verdict.Fits) return Loc.T("maptools.place.fits");
+			if (verdict.Fits) return null;
 			switch (verdict.Why) {
 				case Refusal.OffMap: return Loc.T("maptools.place.no.offmap");
 				case Refusal.Occupied:
@@ -124,7 +125,6 @@ namespace ATSAccessibility.Map.Tools {
 
 		/// <summary>The verdict in full, for the answer to Space on a spot the game refuses.</summary>
 		public static string Long(Verdict verdict) {
-			if (verdict.Fits) return Loc.T("maptools.place.fits");
 			switch (verdict.Why) {
 				case Refusal.Occupied:
 					return verdict.Blocker == null ? Loc.T("maptools.place.no.blocked")

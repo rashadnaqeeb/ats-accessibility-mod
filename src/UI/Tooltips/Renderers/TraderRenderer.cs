@@ -52,6 +52,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.List(model.desiredGoods, goods => Loc.T("tooltips.trader.buys", new { goods }));
 			if (arrived) {
 				WriteOffer(visit, doc);
+				doc.EndSection();
 			} else {
 				// What the trader may bring. The visit has its goods rolled already, but the game
 				// shows them only once the trader is here.
