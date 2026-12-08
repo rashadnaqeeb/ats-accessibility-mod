@@ -9,7 +9,7 @@
 	"events.group.buildings": "@GameUI_WikiPopup_Buildings Buildings",
 	"events.group.threats": "@GameUI_RelicPanel_ActiveEffectsHeader Threats",
 	"events.group.progress": "Progress",
-	"events.group.game": "The game's alerts and news",
+	"events.group.game": "Game alerts and news",
 	"events.group.world": "@WorldUI_CustomGames_Modifiers_WorldMap World Map",
 
 	"events.setting.year": "Year changed",

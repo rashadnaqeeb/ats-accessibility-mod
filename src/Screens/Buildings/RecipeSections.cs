@@ -189,7 +189,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			});
 		}
 
-		/// <summary>"3 to choose from", for an ingredient with alternatives.</summary>
+		/// <summary>"3 alternatives", for an ingredient with alternatives.</summary>
 		internal static string Choices(IngredientSlot slot)
 			=> slot.state != null && slot.state.Length > 1 ? Loc.T("buildingscivic.goods.choices", new { count = slot.state.Length }) : null;
 

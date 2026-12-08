@@ -1,7 +1,7 @@
 {
 	"_goods": "Required goods, in the port and in glade events",
 	"_buildingscivic.goods.choices": "Spoken after a good that can be swapped for another. {count} includes the one picked now, so it is two or more.",
-	"buildingscivic.goods.choices": "{count} to choose from",
+	"buildingscivic.goods.choices": "{count} alternatives",
 	"buildingscivic.goods.stored": "{amount} in storage",
 	"_hearth": "The hearth's building panel",
 	"buildingscivic.hearth.section.fuels": "@GameUI_HearthPanel_Fuel Allowed Fuel",

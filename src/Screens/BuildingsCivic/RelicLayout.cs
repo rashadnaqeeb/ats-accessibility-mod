@@ -186,9 +186,9 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			node.SearchText = () => Spoken.GoodName(slot.current);
 			b.AddItem(BuildingNodes.Id(slot, "good"), node
 				.WithValue(inStorage, live: false)
-				.WithValue(choices, live: false)
 				// After the start the slot holds what was delivered, not what is needed: its mark tells.
 				.WithValue(() => (slot.set != null ? !enough(slot.current) : RecipeSections.Lacking(slot.highlight)) ? Loc.T("buildings.cost.lacking") : null)
+				.WithValue(choices, live: false)
 				.WithThing(() => slot.current));
 		}
 

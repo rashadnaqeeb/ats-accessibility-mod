@@ -89,6 +89,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				int set = i;
 				// Asked of the panel, not the slot: the slot learns of a pick a frame later.
 				Func<Good> good = () => side.GetCurrentGoodFor(set).ToGood();
+				Func<string> choices = () => null;
 				Func<string> lacking = () => side.HasEnoughGoods(good()) ? null : Loc.T("buildings.cost.lacking");
 				NodeVtable node;
 				if (side.port.WasDecisionMade()) {
@@ -100,13 +101,12 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 						need = good().amount,
 						have = GameMB.StorageService.GetStorage().GetAmount(good().name),
 					});
-					node = slot.button.enabled
-						? ControlNodes.Button(slot.button, label).WithValue(() => Loc.T("buildingscivic.goods.choices", new { count = side.Set[set].goods.Length }), live: false)
-						: GraphNodes.Text(label);
+					node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+					if (slot.button.enabled && side.Set[set].goods.Length > 1) choices = () => Loc.T("buildingscivic.goods.choices", new { count = side.Set[set].goods.Length });
 				}
 				node.SearchText = () => Spoken.GoodName(good());
 				// One identity in every phase, so focus stays when the decision is made or undone.
-				b.AddItem(BuildingNodes.Id(slot, "good"), node.WithValue(lacking).WithDetails(Details.Of(good)));
+				b.AddItem(BuildingNodes.Id(slot, "good"), node.WithValue(lacking).WithValue(choices, live: false).WithDetails(Details.Of(good)));
 			}
 			b.PopContext();
 		}

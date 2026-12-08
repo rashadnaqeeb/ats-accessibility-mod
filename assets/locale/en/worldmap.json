@@ -77,7 +77,7 @@
 	"_worldmap.embark.unknown_species": "How many of a caravan's species are not shown yet. It counts species, not villagers.",
 	"worldmap.embark.unknown_species": "{count} unknown species",
 	"worldmap.embark.points": "@Label_MetaReward_PreparationPoint Embarkation Points",
-	"worldmap.embark.bonus_limit": { "one": "No more than {count} bonus", "other": "No more than {count} bonuses" },
+	"worldmap.embark.bonus_limit": { "one": "Maximum {count} bonus", "other": "Maximum {count} bonuses" },
 	"worldmap.embark.bonus_points": "@GameUI_BuildingsPickScreen_BonusPoints_Tooltip_Header Reserve Embarkation Points",
 	"worldmap.embark.cost": {
 		"one": "{count} point",
@@ -104,9 +104,9 @@
 
 	"worldmap.resupply.title": "@WorldUI_ModifierRewardsPopup_Header Royal Resupply",
 	"_worldmap.resupply.owed": "How many Royal Resupply rewards the player may still pick.",
-	"worldmap.resupply.owed": "Rewards to pick: {count}",
-	"worldmap.resupply.picked_more": "Picked: {name}. {count} more to pick",
+	"worldmap.resupply.owed": "Rewards remaining: {count}",
+	"worldmap.resupply.picked_more": "Picked: {name}. {count} remaining",
 
 	"_worldmap.modifierpick.kind": "A dropdown: all modifiers, the positive or the negative ones.",
-	"worldmap.modifierpick.kind": "Kind"
+	"worldmap.modifierpick.kind": "Type"
 }

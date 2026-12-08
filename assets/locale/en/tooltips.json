@@ -90,7 +90,7 @@
 	"tooltips.recipe.in_building": "In {building}",
 	"tooltips.effect.stacks": { "one": "{name} x{stacks}", "other": "{name} x{stacks}" },
 	"tooltips.effect.ethereal": "@GameUI_CornerstonesPopup_EtherealTooltip_Header Ephemeral",
-	"tooltips.effect.concerns": "Concerns",
+	"tooltips.effect.concerns": "Related to",
 	"tooltips.effect.includes": "Includes",
 	"tooltips.modifier.reward": "@Label_Relic_Reward REWARD",
 	"tooltips.modifier.goal_completed": "Deed completed",

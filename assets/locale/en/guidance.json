@@ -30,7 +30,7 @@
 	"guidance.alert.new_orders": "Periodically, you'll be assigned new orders from the Citadel. Press {open} on the map to check the new objectives.",
 	"guidance.alert.no_builders": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
 	"guidance.alert.blueprint": "You can choose a new blueprint as a reward for earning Reputation Points. Press {next} until {stop}, then {press} on Blueprints.",
-	"guidance.alert.cornerstone": "From time to time, the Queen will offer you powerful cornerstones. Press {next} until {stop}, then {press} on Cornerstones to pick.",
+	"guidance.alert.cornerstone": "From time to time, the Queen will offer you powerful cornerstones. Press {next} until {stop}, then {press} on Cornerstones.",
 	"guidance.alert.hostility": "High Hostility of the Forest during the storm will crush your people's Resolve. To lower Hostility, unassign woodcutters, sacrifice fuel in the Ancient Hearth, or build additional hearths. For the sources of Hostility, press {go} on the map, then {details} on Hostility.",
 	"guidance.good.scrolls": "Service goods used for Education. Unavailable in this tutorial. Press {press} on it in the glade event to change to another resource.",
 

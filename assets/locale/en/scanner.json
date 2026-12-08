@@ -8,7 +8,7 @@
 	"scanner.gone": "no longer there",
 	"_scanner.count": "Which one of how many with the same name, nearest first.",
 	"scanner.count": "{index} of {total}",
-	"scanner.jump.no_return": "no jump to return from",
+	"scanner.jump.no_return": "no previous position",
 
 	"scanner.search.prompt": "Search",
 	"scanner.search.results": "Search results",
@@ -57,7 +57,7 @@
 	"scanner.bind.search": "Scanner: search by name",
 	"scanner.bind.info": "Scanner: quick info on entry",
 	"scanner.bind.details": "Scanner: details of entry",
-	"scanner.bind.look": "Scanner: describe what entry looks like",
+	"scanner.bind.look": "Scanner: describe entry's appearance",
 
 	"scanner.settlement.buildings": "@GameUI_WikiPopup_Buildings Buildings",
 	"scanner.settlement.construction": "Construction Sites",

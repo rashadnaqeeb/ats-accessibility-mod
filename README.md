@@ -265,7 +265,7 @@ Enter on a building opens its panel. Each section is one Tab stop, and only the 
 
 On a recipe's limit, Left and Right change it by one, with Ctrl by five and with Shift by ten. Enter types a number.
 
-An ingredient with alternatives says how many there are to choose from. Enter opens the choice. There, Enter allows or forbids a good, and Right and Left change its priority.
+An ingredient with alternatives says how many there are. Enter opens the choice. There, Enter allows or forbids a good, and Right and Left change its priority.
 
 ### Hearth
 
