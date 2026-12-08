@@ -17,10 +17,6 @@ namespace ATSAccessibility.Screens {
 	/// the focused screen.
 	/// </summary>
 	public abstract class Screen {
-		/// <summary>Whether Tab wraps from the last stop back to the first (set by screens that are
-		/// closed loops, such as a choice list).</summary>
-		public bool Wrap { get; set; }
-
 		/// <summary>Screen-level actions (Back/Escape handlers and the like), dispatched by id.</summary>
 		public virtual IEnumerable<ElementAction> GetActions() { yield break; }
 

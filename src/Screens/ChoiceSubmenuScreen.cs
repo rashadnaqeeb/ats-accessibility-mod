@@ -27,7 +27,6 @@ namespace ATSAccessibility.Screens {
 			_current = current;
 			_onSelect = onSelect;
 			_details = details;
-			Wrap = true;
 		}
 
 		/// <summary>Open the list as a child of the focused screen. <paramref name="current"/> is the

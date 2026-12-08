@@ -509,10 +509,7 @@ namespace ATSAccessibility.UI {
 					if (!string.IsNullOrEmpty(Screen.ScreenName)) Speak(Screen.ScreenName, interrupt: true);
 					return true;
 				}
-				if (Screen != null && Screen.Wrap)
-					ni = ((ni % stops.Count) + stops.Count) % stops.Count;
-				else
-					return true; // at the end; consume, no wrap
+				ni = ((ni % stops.Count) + stops.Count) % stops.Count;
 			}
 			return LandOnStop(stops[ni]);
 		}

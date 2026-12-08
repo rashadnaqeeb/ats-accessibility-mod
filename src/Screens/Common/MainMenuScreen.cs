@@ -5,6 +5,7 @@ using Eremite.Controller;
 using Eremite.View.GameNews;
 using Eremite.View.HUD;
 using Eremite.View.Menu;
+using Eremite.View.UI.Platforms;
 using Eremite.Voting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -56,12 +57,15 @@ namespace ATSAccessibility.Screens.Common {
 				if (string.IsNullOrWhiteSpace(ControlLabels.Of(button))) continue; // an unnamed decoration button
 
 				// The profile button says which profile is active beside it, the vote button how
-				// long the vote stays open.
+				// long the vote stays open. A DLC button shows by its color whether the DLC is active;
+				// its tooltip says so in words.
 				var profiles = button.GetComponentInParent<ProfilesPanel>();
 				var voting = button.GetComponentInParent<VotingPanel>();
+				var dlc = button.GetComponentInParent<DlcShopButton>();
 				var node = b.Button(button);
 				if (profiles != null) node.WithValue(() => profiles.profileText.text);
 				else if (voting != null) node.WithValue(() => voting.timeText.text);
+				else if (dlc != null) node.WithValue(() => dlc.GetTooltipDesc());
 			}
 
 			if (news != null) {
