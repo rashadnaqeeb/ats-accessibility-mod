@@ -58,11 +58,11 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 		/// <summary>A citadel resource slot as a line, with the good's details on Space.</summary>
 		public static NodeVtable Currency(this GraphBuilder b, MetaCurrencySlot slot)
-			=> b.Line(slot, () => Currency(slot.currency)).WithDetails(Details.Of(() => CurrencyGood(slot.currency)));
+			=> b.Line(slot, () => Currency(slot.currency)).WithThing(() => CurrencyGood(slot.currency));
 
 		/// <summary>A cycle effect slot as a line, with the effect's details on Space.</summary>
 		public static NodeVtable CycleEffect(this GraphBuilder b, CycleEffectSlot slot)
-			=> b.Line(slot, () => CycleEffect(slot.model)).WithDetails(Details.Of(() => slot.model));
+			=> b.Line(slot, () => CycleEffect(slot.model)).WithThing(() => slot.model);
 	}
 
 	/// <summary>
@@ -87,7 +87,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.Button(slot.button, () => option.nameText.text)
 					// The card's own description.
 					.WithValue(() => option.effectSlot.desc != null ? option.effectSlot.desc.text : null)
-					.WithDetails(Details.Of(() => option.model))
+					.WithThing(() => option.model)
 					.WithResult(() => option.nameText.text, name => Owed > 0
 						? Loc.T("worldmap.resupply.picked_more", new { name, count = Owed })
 						: Loc.T("common.pick.picked", new { name }));
@@ -162,7 +162,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.AddItem(ControlId.Referenced(model, "worldmap:modifier:" + model.Name),
 					ControlNodes.Choice(slot.button, () => popup.currentModel == model, () => slot.nameText.text)
 						.WithValue(() => MetaParts.Polarity(model.effect.IsPositive), live: false)
-						.WithDetails(Details.Of(model))
+						.WithThing(() => model)
 						.WithResult(() => Loc.T(popup.currentModel == model ? "common.state.selected" : "choices.limit.unmarked"))
 						.WithRefusal(() => slot.CanBePicked() ? null : slot.GetBlockedTooltipDesc()));
 			}
@@ -196,7 +196,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					ControlNodes.Toggle(slot.button, () => popup.IsPicked(effect), () => slot.nameText.text)
 						// The colour of the slot's frame.
 						.WithValue(() => MetaParts.Polarity(MB.Settings.GetSeasonalEffect(effect.name).IsPositive), live: false)
-						.WithDetails(Details.Of(() => MB.Settings.GetSeasonalEffect(effect.name))));
+						.WithThing(() => MB.Settings.GetSeasonalEffect(effect.name)));
 			}
 
 			b.BeginStop("buttons");

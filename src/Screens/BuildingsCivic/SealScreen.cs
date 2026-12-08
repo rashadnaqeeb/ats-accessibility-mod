@@ -139,7 +139,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var node = shown && GraphBuilderControls.Shown(slot.interactionButton)
 				? ControlNodes.Button(slot.interactionButton, label)
 				: GraphNodes.Text(label);
-			node.WithValue(() => slot.model.GetAmountText()).WithDetails(Details.Of(() => slot.model));
+			node.WithValue(() => slot.model.GetAmountText()).WithThing(() => slot.model);
 			if (shown) b.AddItem(BuildingNodes.Id(slot, "effect"), node);
 			return node;
 		}

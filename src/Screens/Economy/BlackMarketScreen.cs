@@ -46,7 +46,7 @@ namespace ATSAccessibility.Screens.Economy {
 			if (GraphBuilderControls.Shown(popup.amberSpentSlot))
 				b.Line("economy:blackmarket:spent", () => GameData.Text("GameUI_BlackMarketPopup_AmberSpent"))
 					.WithValue(() => popup.amberSpentSlot.good.amount.ToString())
-					.WithDetails(Details.Of(() => popup.amberSpentSlot.good));
+					.WithThing(() => popup.amberSpentSlot.good);
 			Reroll(b, popup);
 			b.Move(popup.moveButton);
 			b.Close(popup.closeButton);
@@ -64,7 +64,7 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithValue(() => Interest(offer.creditRating))
 				// Counts down by itself, so it is not a live part.
 				.WithValue(() => Loc.T("economy.blackmarket.time_left", new { time = TimeLeft(popup, offer) }), live: false)
-				.WithDetails(Details.Of(() => offer.good)));
+				.WithThing(() => offer.good));
 
 			var buy = ControlNodes.Button(slot.buyButton, () => GameData.Text("GameUI_BlackMarketPopup_Offer_Buy"))
 				.WithValue(() => Spoken.Good(offer.buyPrice))

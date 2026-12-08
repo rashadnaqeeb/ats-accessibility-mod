@@ -14,6 +14,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	public sealed class WorldModifierRenderer: DetailsRenderer<ModifierModel> {
 		protected override string Name(ModifierModel model) => model.DisplayName;
 
+		public override string Does(object thing) => EffectFacts.Does(((ModifierModel)thing).effect);
+
 		protected override void Render(ModifierModel model, DetailsDoc doc) {
 			var effect = model.effect;
 			if (effect == null) return;
@@ -63,6 +65,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? model.shortDesc.Text : name;
 		}
 
+		public override string Does(object thing) => EffectFacts.OneLine(((AscensionModifierModel)thing).shortDesc.Text);
+
 		protected override void Render(AscensionModifierModel model, DetailsDoc doc) {
 			doc.Text(model.shortDesc.Text);
 			if (model.effect != null) EffectFacts.Write(model.effect, doc);
@@ -99,6 +103,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		public override string Name(object thing) => Model(thing)?.DisplayName;
+
+		public override string Does(object thing) => Does(Model(thing));
 
 		public override string Title(object thing) {
 			var model = Model(thing);
@@ -147,7 +153,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		/// <summary>What a mystery does, on one line: its effect, or what it does to villagers and
 		/// the needs that keep it off.</summary>
-		internal static string Does(ISeasonalEffectModel mystery) {
+		private static string Does(ISeasonalEffectModel mystery) {
 			if (mystery is SimpleSeasonalEffectModel simple) return EffectFacts.Does(simple.effect);
 			if (!(mystery is ConditionalSeasonalEffectModel model)) return null;
 			var conditions = model.conditions ?? new NeedCategoryCondition[0];

@@ -285,7 +285,7 @@ namespace ATSAccessibility.Screens.Common {
 		protected override void Build(GraphBuilder b, BuildingsSmallListTooltip view) {
 			foreach (var slot in view.slots) {
 				if (!GraphBuilderControls.Shown(slot) || !slot.HasModel()) continue;
-				var node = b.Button(slot.button, () => slot.model.displayName.Text).WithDetails(Details.Of(() => slot.model));
+				var node = b.Button(slot.button, () => slot.model.displayName.Text).WithThing(() => slot.model);
 				// The slot only greys its picture: its button stays usable and answers with a sound.
 				node.With(GraphNodes.DisabledPart(() => !Press.Usable(slot.button) || slot.model.CanConstruct()));
 				if (GraphBuilderControls.Shown(slot.counter)) node.WithValue(() => slot.counter.text);

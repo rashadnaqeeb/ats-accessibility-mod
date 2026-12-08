@@ -96,10 +96,10 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				b.StartRow();
 				var node = b.Button(slot.mainButton, () => Resident(slot)).WithLiveName()
 					.WithResult(() => Spoken.Join(Resident(slot), panel.residentsText.text));
-				if (slot.villager != null) node.WithDetails(Details.Of(() => slot.villager));
+				if (slot.villager != null) node.WithThing(() => slot.villager);
 				else node.WithControlDetails(slot.mainButtonTrigger);
 				b.Button(slot.workplaceButton, () => BuildingNodes.Fact(Loc.T("buildingsservice.house.workplace"), Workplace(slot.villager)?.displayName.Text))
-					.WithDetails(Details.Of(() => Workplace(slot.villager)));
+					.WithThing(() => Workplace(slot.villager));
 				b.EndRow();
 			}
 		}
@@ -136,7 +136,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		internal static void HoldEffect(GraphBuilder b, ChargedButton button, EffectSlot effect, Func<bool> usable, Func<string> charges) {
 			if (!GraphBuilderControls.Shown(button) || effect.model == null) return;
 			Func<string> name = () => Spoken.Effect(effect.model);
-			var node = b.HoldButton(button, name).WithDetails(Details.Of(() => effect.model));
+			var node = b.HoldButton(button, name).WithThing(() => effect.model);
 			var hold = node.OnActivate;
 			node.OnActivate = () => {
 				if (usable()) hold();
@@ -167,7 +167,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				bool open = slot.IsConsumptionControlActive();
 				if (!Press.Left(slot.toggleButton) || !open) ControlNodes.Refuse();
 			};
-			head.WithDetails(Details.Of(() => slot.model)).WithRefusal(() => MB.MetaPerksService.IsConsumptionControlEnabled()
+			head.WithThing(() => slot.model).WithRefusal(() => MB.MetaPerksService.IsConsumptionControlEnabled()
 				? GameData.Text("GameUI_ConsumptionPopupButton_Blocked", GameMB.EffectsService.GetEffectsDisplayList(GameMB.StateService.Effects.consumptionControlLocks))
 				: GameData.Text("GameUI_ConsumptionPopupButton_LockedInMeta_Desc"));
 			b.BeginGroup(BuildingNodes.Id(recipe, "service"), head);
@@ -177,7 +177,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			else b.Line(recipe, "free", () => Loc.T("buildingsservice.service.free"));
 
 			b.Line(recipe, "species", () => Loc.T("buildingsservice.service.species", new { species = SpeciesWith(slot.model.servedNeed) }))
-				.WithDetails(Details.Of(() => slot.model.servedNeed));
+				.WithThing(() => slot.model.servedNeed);
 			RecipeSections.AllRecipes(b, recipe, slot.needSlot.button);
 			b.EndGroup();
 		}
@@ -194,7 +194,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// goods, or a line where there is only one.
 		private static NodeVtable Good(GraphBuilder b, ControlId id, GoodsSetSlot slot, Func<string> label) {
 			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
-			node.WithDetails(Details.Of(() => slot.current));
+			node.WithThing(() => slot.current);
 			b.AddItem(id, node);
 			return node;
 		}
@@ -206,7 +206,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				.WithValue(() => Loc.T("buildingsservice.effect.workers", new { workers = slot.model.minWorkers }), live: false)
 				.WithValue(() => Loc.T(slot.institution != null && slot.institution.CountWorkers() >= slot.model.minWorkers
 					? "buildingsservice.effect.active" : "buildingsservice.effect.inactive"))
-				.WithEffect(() => slot.model.effect);
+				.WithThing(() => slot.model.effect);
 		}
 
 		// ---- poro ----
@@ -222,7 +222,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				b.Line(slot, "effect", () => Spoken.Effect(slot.effect.effect))
 					.WithValue(() => Loc.T("buildingsservice.poro.effect", new { percent = Percent(slot.effect.minHappines) }), live: false)
 					.WithValue(() => slot.poro.IsEffectActive(slot.effect) ? Loc.T("buildingsservice.effect.active") : null)
-					.WithEffect(() => slot.effect.effect);
+					.WithThing(() => slot.effect.effect);
 			}
 		}
 
@@ -239,7 +239,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				.WithValue(level, live: false)
 				.WithValue(() => Loc.T("buildingsservice.poro.feed", new { goods = goods(), percent = Percent(Mathf.Clamp01(slot.state.level + slot.model.needPerServing)) }), live: false)
 				.WithValue(lacking)
-				.WithDetails(Details.Of(() => slot.good.current))
+				.WithThing(() => slot.good.current)
 				.WithRefusal(lacking);
 			if (slot.good.button.enabled)
 				Good(b, ControlNodes.Id(slot.good), slot.good, () => Loc.T("buildingsservice.poro.change")).WithValue(goods);
@@ -263,7 +263,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			var ingredient = bait.ingredientSlot;
 			b.Button(ingredient.goodSlot.button, () => Loc.T("buildings.recipe.ingredient", new { goods = Spoken.Good(ingredient.good) }))
 				.WithValue(() => ingredient.missingHighlight.gameObject.activeSelf ? Loc.T("buildings.cost.lacking") : null)
-				.WithDetails(Details.Of(() => ingredient.good));
+				.WithThing(() => ingredient.good);
 			b.Line(bait.productSlot, () => Loc.T("buildings.recipe.output", new { goods = Spoken.Good(bait.productSlot) }))
 				.WithDetails(Help(bait));
 		}
@@ -280,7 +280,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				b.AddItem(BuildingNodes.Id(slot.lake, "lake"),
 					ControlNodes.Button(slot.button, () => MB.Settings.GetGood(slot.lake.GetProducedGood()).displayName.Text)
 						.WithValue(() => slot.counter.text, live: false)
-						.WithDetails(Details.Of(() => slot.lake)));
+						.WithThing(() => slot.lake));
 			}
 			if (!any) b.Line(panel, "none", () => Loc.T("buildingsservice.ponds.none"));
 		}

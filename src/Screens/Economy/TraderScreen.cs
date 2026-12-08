@@ -171,7 +171,7 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithValue(() => !slot.state.sold && !slot.CanAfford() ? EconomyParts.NotEnough(MB.Settings.tradeCurrency.displayName.Text) : null, live: false)
 				.WithValue(() => GraphBuilderControls.Shown(slot.discountText) ? Loc.T("economy.trader.discount", new { percent = slot.discountText.text }) : null)
 				.With(GraphNodes.TooltipPart(() => slot.model.Description))
-				.WithDetails(Details.Of(() => slot.model));
+				.WithThing(() => slot.model);
 			var press = node.OnActivate;
 			node.OnActivate = () => {
 				bool refused = !slot.state.sold && !slot.CanAfford();

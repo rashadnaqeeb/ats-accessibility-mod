@@ -67,7 +67,7 @@ namespace ATSAccessibility.Screens.Economy {
 					// The button reads "Upgrade" when the pick replaces a cornerstone the player has.
 					.WithValue(() => slot.IsUpgrade() ? slot.buttonText.text : null)
 					.With(GraphNodes.TooltipPart(() => slot.desc.text))
-					.WithDetails(Details.Of(() => slot.model.upgradedEffect))
+					.WithThing(() => slot.model.upgradedEffect)
 					.OnActivate = () => Pick(panel, slot);
 			}
 		}
@@ -101,7 +101,7 @@ namespace ATSAccessibility.Screens.Economy {
 				var node = b.Toggle(slot.button, () => GameMB.AltarService.IsAllowed(slot.model),
 					() => Loc.T("common.pick.counted", new { name = slot.model.DisplayName, count = slot.counter.text }));
 				SayTotal(node, panel.currencyText);
-				node.WithDetails(Details.Of(() => slot.model.good));
+				node.WithThing(() => slot.model.good);
 			}
 			b.PopContext();
 		}
@@ -127,7 +127,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static void Species(GraphBuilder b, AltarPanel panel, AltarRaceSlot slot) {
 			var node = b.Toggle(slot.button, () => GameMB.AltarService.IsAllowed(slot.model),
 				() => Loc.T("common.pick.counted", new { name = slot.model.displayName.Text, count = slot.counter.text }));
-			node.WithDetails(Details.Of(() => slot.model));
+			node.WithThing(() => slot.model);
 			if (!panel.villagersBlend.activeSelf) {
 				SayTotal(node, panel.villagersText);
 				return;

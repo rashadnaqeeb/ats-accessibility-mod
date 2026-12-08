@@ -17,6 +17,10 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// say there.</summary>
 		public virtual string Title(object thing) => Name(thing);
 
+		/// <summary>What the thing does, on one line, for the lists that name it: for a thing like a
+		/// perk, whose name does not say. See <see cref="Details.DoesOf"/>.</summary>
+		public virtual string Does(object thing) => null;
+
 		/// <summary>The lines after the title.</summary>
 		public abstract void Render(object thing, DetailsDoc doc);
 	}

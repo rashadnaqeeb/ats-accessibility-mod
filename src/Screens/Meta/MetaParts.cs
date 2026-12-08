@@ -87,7 +87,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 		/// <summary>A reward slot of the level up and rewards popups as a line.</summary>
 		public static void Reward(this GraphBuilder b, MetaRewardSlot slot)
-			=> b.Line(slot, () => Reward(slot.model)).WithDetails(Details.Of(() => slot.model));
+			=> b.Line(slot, () => Reward(slot.model)).WithThing(() => slot.model);
 
 		/// <summary>"rewards: 6", for the shown slots of a reward popup. Null for none.</summary>
 		public static string Count(IEnumerable<MetaRewardSlot> slots) {
@@ -99,10 +99,16 @@ namespace ATSAccessibility.Screens.Meta {
 		public static NodeVtable NewUpgrades(this GraphBuilder b, ProgressionSlot slot)
 			=> b.Line(slot, () => Loc.T("meta.rewards.upgrades")).WithControlDetails(slot);
 
-		/// <summary>The names of an upgrade's rewards: what the upgrade is, since the game shows an
+		/// <summary>An upgrade's rewards and what they do: what the upgrade is, since the game shows an
 		/// upgrade as an icon. Last first: the game begins each with the small bonus that every
 		/// upgrade of a structure shares.</summary>
-		public static string Rewards(CapitalUpgradeModel upgrade) => Spoken.Join(upgrade.rewards.Reverse().Select(Reward));
+		public static string Rewards(CapitalUpgradeModel upgrade) => Spoken.Join(upgrade.rewards.Reverse().Select(Full));
+
+		// The amount is in the sentence that says what the reward does.
+		private static string Full(MetaRewardModel reward) {
+			string does = Details.DoesOf(reward);
+			return does == null ? Reward(reward) : Spoken.Join(MetaRewards.Said(reward), does);
+		}
 
 		/// <summary>The preview panel: the picked upgrade's name, its rewards with their
 		/// descriptions, its price and the Buy button. Present only while an upgrade is picked.
@@ -114,7 +120,7 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var slot in preview.rewardsSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				b.StartRow();
-				b.Line(slot, () => Spoken.Join(new[] { slot.nameText.text, slot.label != null ? slot.label.text : null, slot.descText.text })).WithDetails(Details.Of(() => slot.model));
+				b.Line(slot, () => Spoken.Join(new[] { slot.nameText.text, slot.label != null ? slot.label.text : null, slot.descText.text })).WithThing(() => slot.model);
 				b.Button(slot.interactButton, () => ControlLabels.Of(slot.interactButton) ?? Loc.T("meta.encyclopedia"));
 				b.EndRow();
 			}

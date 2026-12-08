@@ -54,7 +54,7 @@ namespace ATSAccessibility.Screens.Meta {
 				.WithValue(() => slot.counter.gameObject.activeSelf ? slot.counter.text : slot.lockedText.text)
 				.WithValue(() => slot.descText.gameObject.activeSelf ? slot.descText.text : null)
 				.WithValue(() => slot.achivMarker.activeSelf ? Loc.T("meta.deeds.achievement") : null)
-				.WithDetails(Details.Of(() => slot.model)));
+				.WithThing(() => slot.model));
 			// With the deed's name: Up and Down in this column go from switch to switch. Not searched,
 			// or every deed would be found twice.
 			b.Toggle(slot.trackToggle, () => Spoken.Join(slot.nameText.text, Loc.T("meta.deeds.track"))).ExcludeFromSearch = true;
@@ -63,7 +63,7 @@ namespace ATSAccessibility.Screens.Meta {
 				string Name() => MetaParts.Reward(simple.model);
 				// A reward the game can show more of carries a button that opens it.
 				var line = GraphBuilderControls.Shown(simple.interactButton) ? ControlNodes.Button(simple.interactButton, Name) : GraphNodes.Text(Name);
-				b.AddItem(ControlNodes.Id(reward), line.WithDetails(Details.Of(() => simple.model)));
+				b.AddItem(ControlNodes.Id(reward), line.WithThing(() => simple.model));
 			}
 			b.EndRow();
 		}

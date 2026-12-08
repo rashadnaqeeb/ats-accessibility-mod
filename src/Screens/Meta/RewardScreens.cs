@@ -84,7 +84,7 @@ namespace ATSAccessibility.Screens.Meta {
 			b.BeginStop("upgrades").PushContext(Loc.T("meta.ironman.unlocked"), Loc.T("common.role.list"));
 			foreach (var slot in popup.unlocksSlots)
 				b.Line(slot, () => Spoken.Join(slot.model.ironmanDisplayName.Text, MetaParts.Rewards(slot.model)))
-					.WithDetails(Details.Of(() => slot.model));
+					.WithThing(() => slot.model);
 			b.PopContext();
 			b.BeginStop("buttons");
 			b.Button(popup.button);

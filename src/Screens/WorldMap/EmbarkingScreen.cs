@@ -214,7 +214,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 			public int Amount;         // goods only: the same good may be offered in two sizes
 			public string Name;
 			public Func<string> Label;
-			public Action Details;
+			public object Thing;
 		}
 
 		private static void Bonuses(GraphBuilder b, BuildingsPickScreen pick) {
@@ -247,7 +247,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 						// The colour of the cost.
 						.WithValue(() => it.Picked() ? null : !pick.CanAfford(it.Cost) ? Loc.T("worldmap.embark.too_dear")
 							: it.Cost > pick.CalculateBasePointsLeft() ? Loc.T("worldmap.embark.uses_reserve") : null, live: false)
-						.WithDetails(it.Details)
+						.WithThing(() => it.Thing)
 						.WithResult(() => Loc.T(it.Picked() ? "worldmap.embark.bonus_picked" : "worldmap.embark.bonus_removed",
 							new { points = Spoken.Join(BasePoints(pick), pick.bonusPointsCounter.text == "0" ? null : BonusPoints(pick)) }))
 						.WithRefusal(() => it.Picked() || pick.CanPickMore() ? null : Localization.Plurals.Text("worldmap.embark.bonus_limit", pick.maxInOffer, new { count = pick.maxInOffer })));
@@ -270,7 +270,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					Amount = state.amount,
 					Name = state.name,
 					Label = () => Spoken.Good(new Good(state.name, state.amount)),
-					Details = Details.Of(new Good(state.name, state.amount)),
+					Thing = new Good(state.name, state.amount),
 				});
 			}
 		}
@@ -289,7 +289,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 					Cost = state.cost,
 					Name = state.name,
 					Label = () => Spoken.Effect(model),
-					Details = Details.Of(model),
+					Thing = model,
 				});
 			}
 		}

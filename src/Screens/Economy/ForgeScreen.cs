@@ -51,7 +51,7 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Line("economy:forge:price", () => Loc.T("common.pick.good", new {
 					name = Spoken.GoodName(popup.priceSlot.good), need = popup.priceSlot.good.amount,
 					have = GameMB.StorageService.Main.GetAmount(popup.priceSlot.good.name) }))
-				.WithDetails(Details.Of(() => popup.priceSlot.good));
+				.WithThing(() => popup.priceSlot.good);
 			// The name is read before the press: after it the window shows the next cornerstone.
 			b.Button(popup.craftButton, () => GameData.Text("GameUI_PerkCrafterPanel_Button"))
 				.WithResult(() => popup.perkCrafter.GetCurrentResult().DisplayName, name => Loc.T("economy.forge.forged", new { name }))
@@ -70,12 +70,12 @@ namespace ATSAccessibility.Screens.Economy {
 			b.Button(popup.hookButton.button, Condition)
 				.WithValue(() => popup.hookButton.desc.text)
 				.WithValue(() => Rating(popup, popup.hookButton.tierIcon, popup.CraftingState.GetPickedHook()))
-				.WithDetails(Details.Of(() => new ATSAccessibility.UI.Tooltips.Renderers.HookDetails(popup.perkCrafter)));
+				.WithThing(() => new ATSAccessibility.UI.Tooltips.Renderers.HookDetails(popup.perkCrafter));
 
 			b.Button(popup.positiveButton.button, Effect)
 				.WithValue(() => popup.positiveButton.desc.text)
 				.WithValue(() => Rating(popup, popup.positiveButton.tierIcon, popup.positiveButton.current))
-				.WithDetails(Details.Of(() => popup.perkCrafter.GetEffect(popup.positiveButton.current)));
+				.WithThing(() => popup.perkCrafter.GetEffect(popup.positiveButton.current));
 
 			// With no penalty picked the game's text there says what one is for.
 			var penalty = b.Button(popup.negativeButton.button, () => GameData.Text("GameUI_PerkCrafterPanel_Negative_Header"));
@@ -83,7 +83,7 @@ namespace ATSAccessibility.Screens.Economy {
 				penalty.WithValue(() => Loc.T("economy.forge.no_penalty")).With(GraphNodes.TooltipPart(() => popup.negativeButton.desc.text));
 			else
 				penalty.WithValue(() => popup.negativeButton.desc.text)
-					.WithDetails(Details.Of(() => popup.perkCrafter.GetEffect(popup.negativeButton.current)));
+					.WithThing(() => popup.perkCrafter.GetEffect(popup.negativeButton.current));
 
 			// The line the game draws from the penalty to the part it improves. Only one of the two
 			// is shown; the numbers on it appear once a penalty is picked.
@@ -111,7 +111,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static void Result(GraphBuilder b, PerkCrafterPopup popup) {
 			b.Line("economy:forge:result", () => popup.perkCrafter.GetCurrentResult().DisplayName)
 				.WithValue(() => popup.resultSlot.desc.text)
-				.WithDetails(Details.Of(() => popup.perkCrafter.GetCurrentResult()));
+				.WithThing(() => popup.perkCrafter.GetCurrentResult());
 			b.TextField(popup.namePanel.inputField, () => Loc.T("economy.forge.name"));
 			b.Button(popup.namePanel.randomButton, () => Loc.T("economy.forge.random_name")).StateText = () => popup.namePanel.inputField.text;
 			b.Button(popup.resultSlot.button, () => Loc.T("economy.forge.picture"));
@@ -125,7 +125,7 @@ namespace ATSAccessibility.Screens.Economy {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				b.AddItem(ControlNodes.Id(slot), GraphNodes.Text(() => slot.model.DisplayName)
 					.With(GraphNodes.TooltipPart(() => slot.model.Description))
-					.WithDetails(Details.Of(() => slot.model)));
+					.WithThing(() => slot.model));
 			}
 		}
 	}

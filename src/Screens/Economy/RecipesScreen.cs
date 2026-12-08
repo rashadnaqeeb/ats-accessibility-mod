@@ -302,7 +302,7 @@ namespace ATSAccessibility.Screens.Economy {
 			b.AddItem(ControlId.Structural(key), node
 				.WithValue(() => Lacking(slot.highlight) ? Loc.T("economy.recipes.lacking") : null)
 				.WithValue(() => RecipeSections.Choices(slot), live: false)
-				.WithDetails(Details.Of(() => slot.GetGood())));
+				.WithThing(() => slot.GetGood()));
 		}
 
 		// The slot marks an ingredient none of whose allowed goods is in stock.

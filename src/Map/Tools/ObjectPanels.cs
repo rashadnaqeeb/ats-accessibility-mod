@@ -126,7 +126,7 @@ namespace ATSAccessibility.Map.Tools {
 			b.Button(slot.button, () => slot.model.displayName.Text)
 				.WithValue(() => Dimmed(slot) ? Loc.T("maptools.panel.locked") : null)
 				.WithValue(() => GraphBuilderControls.Shown(slot.counter) ? Loc.T("maptools.panel.built", new { count = slot.counter.text }) : null, live: false)
-				.WithDetails(Details.Of(() => slot.model))
+				.WithThing(() => slot.model)
 				// A locked building's slot only plays the game's refusal sound: say why.
 				.WithResult(() => Dimmed(slot) ? Loc.T("maptools.panel.locked") : null, was => was);
 		}

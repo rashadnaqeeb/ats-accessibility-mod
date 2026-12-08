@@ -54,7 +54,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			Begin(b, "species", popup.racesPanel);
 			foreach (var slot in popup.racesPanel.slots)
-				b.Toggle(slot.toggle, () => slot.model.displayName.Text).WithDetails(Details.Of(() => slot.model))
+				b.Toggle(slot.toggle, () => slot.model.displayName.Text).WithThing(() => slot.model)
 					.WithRefusal(() => popup.racesPanel.picked.Count >= popup.racesPanel.GetMaxRacesAmount() ? Loc.T("meta.training.max_species") : null);
 			b.PopContext();
 
@@ -89,7 +89,7 @@ namespace ATSAccessibility.Screens.Meta {
 
 			Begin(b, "bonuses", popup.effectsPanel);
 			foreach (var slot in popup.effectsPanel.slots)
-				b.Toggle(slot.button, () => slot.isPicked, () => Spoken.Effect(slot.model)).WithEffect(() => slot.model);
+				b.Toggle(slot.button, () => slot.isPicked, () => Spoken.Effect(slot.model)).WithThing(() => slot.model);
 			b.PopContext();
 
 			Modifiers(b, popup.modifiersPanel);
@@ -134,7 +134,7 @@ namespace ATSAccessibility.Screens.Meta {
 				foreach (var slot in panel.slots)
 					b.Button(slot.button, () => slot.slot.model.DisplayName)
 						.WithValue(() => MetaParts.Polarity(slot.slot.model.IsPositive))
-						.WithDetails(Details.Of(() => slot.slot.model));
+						.WithThing(() => slot.slot.model);
 			}
 			b.PopContext();
 		}
@@ -149,7 +149,7 @@ namespace ATSAccessibility.Screens.Meta {
 				};
 				// Not after Enter, which has just said that the edit began.
 				node.StateText = ControlNodes.Unrefused(() => TextEntry.Active ? null : slot.input.text);
-				return node.WithDetails(Details.Of(() => slot.good));
+				return node.WithThing(() => slot.good);
 			});
 
 		// One by the game's plus and minus buttons, ten by writing the amount in the field, within
@@ -174,7 +174,7 @@ namespace ATSAccessibility.Screens.Meta {
 					if (slot.modifier != null && slot.modifier.type == category.type)
 						b.Toggle(slot.toggle, () => slot.label.text)
 							.WithValue(() => MetaParts.Polarity(slot.modifier.isPositive))
-							.WithDetails(Details.Of(() => slot.GetEffect()));
+							.WithThing(() => slot.GetEffect());
 				b.EndGroup();
 			}
 			b.PopContext();

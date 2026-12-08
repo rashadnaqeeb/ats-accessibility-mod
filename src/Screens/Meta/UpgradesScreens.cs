@@ -42,7 +42,7 @@ namespace ATSAccessibility.Screens.Meta {
 						b.Button(slot.button, () => Level(slot))
 							.WithValue(() => MetaParts.Rewards(slot.model))
 							.WithValue(() => State(slot))
-							.WithDetails(Details.Of(() => slot.model))
+							.WithThing(() => slot.model)
 							.Previewing(slot.button, preview);
 				b.EndGroup();
 			}
@@ -110,7 +110,7 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var slot in popup.unlockedSlots)
 				b.Button(slot.button, () => slot.model.ironmanDisplayName.Text)
 					.WithValue(() => MetaParts.Rewards(slot.model))
-					.WithDetails(Details.Of(() => slot.model))
+					.WithThing(() => slot.model)
 					.Previewing(slot.button, preview);
 			b.PopContext();
 
@@ -124,7 +124,7 @@ namespace ATSAccessibility.Screens.Meta {
 				.WithValue(() => slot.IsUnlocked() ? Loc.T("meta.upgrades.owned")
 					: Spoken.Join(MetaParts.Currencies(slot.priceSlots),
 						MB.IronmanService.CanAfford(slot.model) ? null : Loc.T("meta.upgrades.unaffordable")))
-				.WithDetails(Details.Of(() => slot.model))
+				.WithThing(() => slot.model)
 				.Previewing(slot.button, preview);
 	}
 }

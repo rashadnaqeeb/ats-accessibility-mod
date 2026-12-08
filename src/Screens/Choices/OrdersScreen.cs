@@ -118,12 +118,12 @@ namespace ATSAccessibility.Screens.Choices {
 					// the button's identity, so focus stays on the offer when it runs out.
 					b.AddItem(ControlNodes.Id(slot.pickButton), GraphNodes.Text(() => slot.nameText.text)
 						.WithValue(() => Spoken.Texts(slot.failedContent.transform), live: false)
-						.WithDetails(Details.Of(() => slot.pick)));
+						.WithThing(() => slot.pick));
 					continue;
 				}
 				b.Button(slot.pickButton, () => slot.nameText.text)
 					.WithValue(() => Value(slot), live: false)
-					.WithDetails(Details.Of(() => slot.pick))
+					.WithThing(() => slot.pick)
 					.WithPick(slot.pickButton, slot, popup.IsShown, null, () => slot.nameText.text, () => slot.nameText.text);
 			}
 

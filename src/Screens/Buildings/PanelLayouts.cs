@@ -109,7 +109,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			var field = panel.slot;
 			if (field != null)
 				b.Button(field.button, () => Loc.T("buildings.farm.build", new { building = field.nameText.text }))
-					.WithDetails(Details.Of(() => field.model));
+					.WithThing(() => field.model);
 		}
 	}
 }

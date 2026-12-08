@@ -79,13 +79,13 @@ namespace ATSAccessibility.Screens.Economy {
 				// Not live: the time ticks.
 				.WithValue(() => Loc.T("economy.payments.due", new {
 					season = state.dueDate.season.Localize(), state.dueDate.year, time = slot.timeText.text }), live: false)
-				.WithDetails(Details.Of(() => slot.model));
+				.WithThing(() => slot.model);
 			b.BeginGroup(Id(state, "payment"), Land(head));
 			b.AddItem(Id(state, "pay"), Land(Pay(popup, state, owed)));
 			b.AddItem(Id(state, "auto"), Land(Auto(popup, state)));
 			var penalty = GraphNodes.Text(() => Loc.T("economy.payments.penalty", new { effect = OrderRenderer.RewardLine(slot.penalty.model) }))
 				.With(GraphNodes.TooltipPart(() => slot.penalty.model.Description))
-				.WithDetails(Details.Of(() => slot.penalty.model));
+				.WithThing(() => slot.penalty.model);
 			b.AddItem(Id(state, "penalty"), Land(penalty));
 			b.EndGroup();
 		}
@@ -116,7 +116,7 @@ namespace ATSAccessibility.Screens.Economy {
 				() => {
 					var slot = Find(popup, state);
 					return slot == null || Press.Usable(slot.button);
-				}, pressWhenDisabled: true).WithDetails(Details.Of(() => state.payment));
+				}, pressWhenDisabled: true).WithThing(() => state.payment);
 		}
 
 		// An option's text. Some languages write "none" as a bare dash, which says nothing.

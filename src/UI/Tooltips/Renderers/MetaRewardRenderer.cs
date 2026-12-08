@@ -57,7 +57,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					headed = true;
 				}
 				if (!full) {
-					doc.Line(said, reward);
+					doc.Line(Spoken.Join(said, Details.DoesOf(reward)), reward);
 					continue;
 				}
 				doc.Line(reward.label != null ? Spoken.Join(said, reward.label.displayName.Text) : said, reward);
@@ -118,6 +118,24 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		private const string AmountLabel = "GameUI_TraderPanel_PickedAmount";
 
 		protected override string Name(MetaRewardModel reward) => reward.DisplayName;
+
+		// Not for a reward that is a thing the player knows by its name.
+		public override string Does(object thing) {
+			switch (thing) {
+				case CurrencyMetaRewardModel _:
+				case ExpMetaRewardModel _:
+				case BuildingMetaRewardModel _:
+				case EssentialBuildingMetaRewardModel _:
+				case EmbarkGoodMetaRewardModel _:
+				case EmbarkEffectMetaRewardModel _:
+				case RaceMetaRewardModel _:
+				case TraderMetaRewardModel _:
+				case MenuSkinMetaRewardModel _:
+				case CapitalHomeDecorationMetaRewardModel _:
+					return null;
+			}
+			return EffectFacts.OneLine(EffectFacts.Try(() => ((MetaRewardModel)thing).Description));
+		}
 
 		protected override void Render(MetaRewardModel reward, DetailsDoc doc) {
 			if (reward.label != null) doc.Line(reward.label.displayName.Text);

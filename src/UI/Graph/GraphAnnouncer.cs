@@ -178,7 +178,7 @@ namespace ATSAccessibility.UI.Graph
                 string t = PartText(anns[i]);
                 if (string.IsNullOrEmpty(t)) continue;
                 // A description that only says what the line has said already.
-                if (anns[i].Kind == AnnouncementKinds.Tooltip && sb.ToString().IndexOf(t, StringComparison.OrdinalIgnoreCase) >= 0) continue;
+                if (anns[i].Kind == AnnouncementKinds.Tooltip && Says(sb.ToString(), t)) continue;
                 if (sb.Length > 0) sb.Append(", ");
                 sb.Append(t);
             }
@@ -207,6 +207,10 @@ namespace ATSAccessibility.UI.Graph
             }
             return sb.Length > 0 ? sb.ToString() : null;
         }
+
+        // Compared as spoken: one of the two may still have the game's markup.
+        private static bool Says(string line, string text)
+            => TextUtil.StripRichText(line).IndexOf(TextUtil.StripRichText(text), StringComparison.OrdinalIgnoreCase) >= 0;
 
         /// <summary>Pluggable "n of m" wording (localized by the host); null = no auto positions.</summary>
         public static Func<int, int, string> PositionText;

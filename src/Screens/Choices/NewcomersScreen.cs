@@ -19,7 +19,7 @@ namespace ATSAccessibility.Screens.Choices {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				b.Button(slot.button, () => Details.NameOf(slot.group))
 					.WithValue(() => Goods(slot))
-					.WithDetails(Details.Of(() => slot.group))
+					.WithThing(() => slot.group)
 					.WithPick(slot.button, slot, popup.IsShown, null, () => Details.NameOf(slot.group), () => Details.NameOf(slot.group));
 			}
 

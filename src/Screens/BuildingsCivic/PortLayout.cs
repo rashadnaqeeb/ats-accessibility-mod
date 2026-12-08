@@ -176,7 +176,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var blueprint = box.blueprint;
 			if (GraphBuilderControls.Shown(blueprint))
 				b.Line(blueprint, "blueprint", () => BuildingNodes.Fact(Loc.T("buildingscivic.port.blueprint"), blueprint.model.displayName.Text))
-					.WithDetails(Details.Of(() => blueprint.model));
+					.WithThing(() => blueprint.model);
 			CommonSections.Effect(b, box.perkReward);
 			if (box.noneContent.activeInHierarchy)
 				foreach (var text in box.noneContent.GetComponentsInChildren<TMP_Text>(false)) b.Text(text);

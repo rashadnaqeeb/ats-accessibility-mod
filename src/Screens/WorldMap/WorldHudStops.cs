@@ -96,14 +96,14 @@ namespace ATSAccessibility.Screens.WorldMap {
 				var perk = slot;
 				b.Line(slot, () => Spoken.Join(WorldParts.CycleEffect(perk.model),
 						perk.state.stacks > 1 ? Localization.Plurals.Text("worldmap.effects.stacks", perk.state.stacks, new { count = perk.state.stacks }) : null))
-					.WithDetails(Details.Of(() => perk.state));
+					.WithThing(() => perk.state);
 			}
 			foreach (var slot in hud.abilitiesSlots) {
 				if (slot == null || slot.state == null) continue;
 				var ability = slot;
 				b.Line(slot, () => Spoken.Join(Details.NameOf(ability.model),
 						GameData.Text("WorldUI_CyclePerksHUD_ChargesLeft", ability.state.charges)))
-					.WithDetails(Details.Of(() => ability.state));
+					.WithThing(() => ability.state);
 			}
 			// The game folds a long list behind this button.
 			if (hud.expandButton != null)

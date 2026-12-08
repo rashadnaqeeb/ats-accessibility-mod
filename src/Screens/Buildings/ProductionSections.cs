@@ -44,7 +44,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					.WithValue(asked, live: false)
 					.WithResult(held.multiButton, now)
 					.WithModifiedClick(held.multiButton, ClickModifier.More, now)
-					.WithDetails(Details.Of(() => held.good));
+					.WithThing(() => held.good);
 				b.AddItem(BuildingNodes.Id(storage, "good:" + held.good.name), node);
 			}
 			if (!any) b.Line(storage, "empty", () => Loc.T("buildings.empty"));
@@ -64,7 +64,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				// Keyed by the good: a slot passes to the next good when one runs out.
 				b.AddItem(BuildingNodes.Id(panel, "good:" + held.good.name),
 					ControlNodes.Button(held.removeButton, () => Loc.T("buildings.ingredients.return", new { goods = Spoken.Good(held.good) }))
-						.WithDetails(Details.Of(() => held.good)));
+						.WithThing(() => held.good));
 			}
 			if (!any) b.Line(panel, "empty", () => Loc.T("buildings.empty"));
 		}
@@ -109,7 +109,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (water != null)
 				b.Line(water, "water", () => BuildingNodes.Fact(Spoken.GoodName(water.good),
 						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
-					.WithDetails(Details.Of(() => water.good));
+					.WithThing(() => water.good);
 			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithControlDetails(rainpunk.tankBar);
 			b.Line(rainpunk.blightBar, "blight", () => Loc.T("buildings.rainpunk.blight", new { percent = Mathf.RoundToInt(rainpunk.GetBlightBar() * 100f) }))
 				.WithControlDetails(rainpunk.blightBarTrigger);
@@ -145,7 +145,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				int at = ++level;
 				var slot = perk;
 				b.Line(slot, "perk", () => Loc.T("buildings.rainpunk.perk", new { level = at, name = PerkOf(slot)?.DisplayName }))
-					.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(PerkOf(slot), slot.workshop)));
+					.WithThing<object>(() => new BuildingPerkDetails(PerkOf(slot), slot.workshop));
 			}
 		}
 
@@ -161,11 +161,11 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.Button(rods.button)
 				.WithResult(rods.button, () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text))
 				.WithValue(() => Spoken.Good(rods.rodSlot.good))
-				.WithDetails(Details.Of(() => rods.rodSlot.good));
+				.WithThing(() => rods.rodSlot.good);
 			var gain = rods.positiveSlot;
 			if (GraphBuilderControls.Shown(gain) && gain.model != null)
 				b.Line(gain, "perk", () => gain.model.DisplayName)
-					.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(gain.model, gain.building)));
+					.WithThing<object>(() => new BuildingPerkDetails(gain.model, gain.building));
 			CommonSections.Effect(b, rods.negativeSlot);
 		}
 
@@ -181,7 +181,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				return Loc.T("buildings.blight.fuel", new {
 					goods = Spoken.Good(fuel.slot.good), cysts = Localization.Plurals.Text("map.tile.cysts", count, new { count }),
 				});
-			}).WithDetails(Details.Of(() => fuel.slot.good));
+			}).WithThing(() => fuel.slot.good);
 		}
 
 		// ---- water ----

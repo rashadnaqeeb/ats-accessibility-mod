@@ -98,7 +98,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				return GraphBuilderControls.Shown(slot.timeText) && !string.IsNullOrWhiteSpace(slot.timeText.text)
 					? Loc.T("buildings.recipe.output_timed", new { goods, time = slot.timeText.text })
 					: Loc.T("buildings.recipe.output", new { goods });
-			}).WithDetails(Details.Of(() => product.good));
+			}).WithThing(() => product.good);
 		}
 
 		/// <summary>The priority of a recipe among the building's recipes, 0 to 3. Shift and Ctrl

@@ -68,7 +68,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// specializations, then the header buttons: pause, move, previous and next building.</summary>
 		public static void Status(GraphBuilder b, BuildingPanel panel) {
 			b.Line(panel.nameText, "heading", () => Heading(panel))
-				.WithDetails(Details.Of(() => BuildingPanel.currentBuilding));
+				.WithThing(() => BuildingPanel.currentBuilding);
 			// Some buildings carry their own name as the label too.
 			if (panel.label != null && panel.label.text != panel.nameText.text) b.Text(panel.label);
 			b.Text(panel.descText);
@@ -120,7 +120,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void Material(GraphBuilder b, RangeGoodSlot slot) {
 			if (!GraphBuilderControls.Shown(slot)) return;
 			b.Line(slot, "material", () => BuildingNodes.Fact(Spoken.GoodName(slot.good), slot.counter.text))
-				.WithDetails(Details.Of(() => slot.good));
+				.WithThing(() => slot.good);
 		}
 
 		/// <summary>One of the game's priority panels (construction, deposits, lakes): a number
@@ -160,7 +160,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					bool none = worker.actor == null || worker.actor.IsBoundToWorkplace;
 					if (!Press.Right(worker.button) || none) ControlNodes.Refuse();
 				};
-				if (worker.actor is Villager) node.WithDetails(Details.Of(() => worker.actor));
+				if (worker.actor is Villager) node.WithThing(() => worker.actor);
 				else node.WithControlDetails(worker);
 			}
 		}
@@ -219,7 +219,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (!GraphBuilderControls.Shown(perk)) return;
 			b.Choice(perk.button, () => level.current == perk, () => perk.model.DisplayName)
 				.WithValue(() => perk.completedMarker.activeSelf ? Loc.T("buildings.upgrade.owned") : perk.model.GetAmountText())
-				.WithDetails(Details.Of<object>(() => new BuildingPerkDetails(perk.model, perk.building)))
+				.WithThing<object>(() => new BuildingPerkDetails(perk.model, perk.building))
 				.WithRefusal(() => level.Level > perk.building.GetCurrentLevel() + 1 ? Loc.T("buildings.upgrade.previous_first") : null);
 		}
 
@@ -234,7 +234,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			// One identity either way: the game switches the slot's button on and off as the
 			// picked perk changes.
 			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
-			b.AddItem(BuildingNodes.Id(slot, "cost"), node.WithValue(lacking).WithDetails(Details.Of(() => slot.current)));
+			b.AddItem(BuildingNodes.Id(slot, "cost"), node.WithValue(lacking).WithThing(() => slot.current));
 		}
 
 		// ---- effects ----
@@ -251,7 +251,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.Line(slot, "perk", () => slot.state != null && slot.state.stacks > 1
 					? Localization.Plurals.Text("buildings.effect.stacks", slot.state.stacks, new { name = slot.model.DisplayName, stacks = slot.state.stacks })
 					: slot.model.DisplayName)
-				.WithDetails(Details.Of<object>(() => new PerkDetails(slot.model, slot.state)));
+				.WithThing<object>(() => new PerkDetails(slot.model, slot.state));
 		}
 
 		/// <summary>One effect shown by a plain effect slot (a decoration's, a fuel rod's): its
@@ -264,7 +264,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			node.SearchText = name;
 			b.AddItem(BuildingNodes.Id(slot, "effect"), node
 				.WithValue(() => slot.amountText != null && slot.amountText.textMesh != null ? slot.amountText.textMesh.text : null)
-				.WithEffect(() => slot.model));
+				.WithThing(() => slot.model));
 		}
 
 		// ---- objectives ----
@@ -276,7 +276,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (!GraphBuilderControls.Shown(slot) || slot.logic == null) return;
 			b.Line(slot.state, "objective", () => OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)))
 				.WithValue(() => GraphBuilderControls.Shown(slot.warningMarker) ? slot.logic.GetWarningText() : null)
-				.WithDetails(Details.Of<object>(() => new OrderObjective(slot.logic, slot.state)));
+				.WithThing<object>(() => new OrderObjective(slot.logic, slot.state));
 		}
 
 		// ---- statistics ----

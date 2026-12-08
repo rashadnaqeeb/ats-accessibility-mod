@@ -131,11 +131,11 @@ namespace ATSAccessibility.UI.Controls {
 
 		/// <summary>A good slot as a line: "10 Planks", with the good's details on Space.</summary>
 		public static NodeVtable Good(this GraphBuilder b, GoodSlot slot)
-			=> b.Line(slot, () => Spoken.Good(slot)).WithDetails(Details.Of(() => slot.good));
+			=> b.Line(slot, () => Spoken.Good(slot)).WithThing(() => slot.good);
 
 		/// <summary>An effect slot as a line: its name and amount, with the effect's details.</summary>
 		public static NodeVtable Effect(this GraphBuilder b, EffectSlot slot)
-			=> b.Line(slot, () => Spoken.Effect(slot.model)).WithEffect(() => slot.model);
+			=> b.Line(slot, () => Spoken.Effect(slot.model)).WithThing(() => slot.model);
 
 		/// <summary>A view's close button. Most are a cross with no text and no tooltip, which
 		/// nothing would name: those read "Close".</summary>

@@ -147,7 +147,7 @@ namespace ATSAccessibility.Screens.Economy {
 				int segment = shown - 1 - age;
 				int seconds = age * SampleSeconds;
 				var node = ControlNodes.Choice(graph.button, () => graph.hasActivePick && graph.lastPickedSegment == segment, () => Ago(seconds))
-					.WithDetails(Details.Of(() => MB.Settings.GetGood(popup.currentGood)));
+					.WithThing(() => MB.Settings.GetGood(popup.currentGood));
 				Amounts(node, all, age, 1);
 				node.OnActivate = () => { if (!Pick(graph, segment)) ControlNodes.Refuse(); };
 				var state = node.StateText;

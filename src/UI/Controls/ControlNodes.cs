@@ -331,7 +331,8 @@ namespace ATSAccessibility.UI.Controls {
 			return node;
 		}
 
-		/// <summary>Set what Space reads. Usually <c>Details.Of(model)</c> or <c>Details.OfText(...)</c>.</summary>
+		/// <summary>Set what Space reads: <c>Details.OfText(...)</c> and the like. For a thing of the
+		/// game's use <see cref="WithThing{T}"/>, which also says what it does.</summary>
 		public static NodeVtable WithDetails(this NodeVtable node, Action details) {
 			node.OnDetails = details;
 			return node;
@@ -346,11 +347,19 @@ namespace ATSAccessibility.UI.Controls {
 			return node.With(GraphNodes.TooltipPart(() => TooltipReader.DescriptionOf(source, name?.Invoke())));
 		}
 
-		/// <summary>The node is an effect the game names: what it does is its description, and Space
-		/// opens its page.</summary>
-		public static NodeVtable WithEffect(this NodeVtable node, Func<Eremite.Model.EffectModel> model) => node
-			.With(GraphNodes.TooltipPart(() => Tooltips.Renderers.EffectFacts.Does(model())))
-			.WithDetails(Details.Of(model));
+		/// <summary>The node stands for a thing of the game's, looked up live: Space opens the thing's
+		/// page. Where its name alone does not say what it does (a perk, a mystery), that is the
+		/// node's description, unless it has one.</summary>
+		public static NodeVtable WithThing<T>(this NodeVtable node, Func<T> thing) {
+			node.OnDetails = Details.Of(thing);
+			Func<string> own = null;
+			foreach (var part in node.Announcements)
+				if (part.Kind == AnnouncementKinds.Tooltip) own = part.Text;
+			return node.With(GraphNodes.TooltipPart(() => {
+				string said = own?.Invoke();
+				return string.IsNullOrEmpty(said) ? Details.DoesOf(thing()) : said;
+			}));
+		}
 
 		/// <summary>Leave out the description the game's tooltip gave the node: its line says the same in
 		/// the mod's words.</summary>

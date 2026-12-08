@@ -58,7 +58,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					if (!GraphBuilderControls.Shown(indicator) || indicator.trader == null || indicator.visit == null) continue;
 					b.AddItem(HudViews.Shown("settlement:waiting:trader", indicator.visit),
 						ControlNodes.Button(indicator.button, () => Loc.T("settlement.waiting.trader", new { name = indicator.trader.displayName.Text }))
-							.WithDetails(Details.Of(() => indicator.visit)));
+							.WithThing(() => indicator.visit));
 				}
 
 			// A pick at the Forsaken Altar, open only while the storm lasts: the same kind of marker.
@@ -91,7 +91,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					b.AddItem(HudViews.Shown("settlement:waiting:deliver", slot.state),
 						ControlNodes.Button(slot.deliverButton, () => Loc.T("settlement.waiting.deliver", new { order = slot.nameText.text }))
 							.WithResult(() => slot.nameText.text, order => Loc.T("settlement.waiting.delivered", new { order }))
-							.WithDetails(Details.Of(() => slot.state)));
+							.WithThing(() => slot.state));
 				}
 			if (!delivering && windowShown && orders.IsAnyOrderReadyToComplete())
 				b.AddItem(ControlId.Referenced(window, "settlement:waiting:ready"), ControlNodes.Button(window.button,

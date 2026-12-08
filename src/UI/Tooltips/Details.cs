@@ -114,6 +114,19 @@ namespace ATSAccessibility.UI.Tooltips {
 			}
 		}
 
+		/// <summary>What a thing does, on one line, for a list that names it. Null for a thing whose
+		/// name says enough (a good, a building).</summary>
+		public static string DoesOf(object thing) {
+			if (!Present(thing)) return null;
+			try {
+				string text = DetailsRenderers.For(thing)?.Does(thing);
+				return GameData.IsMissing(text) ? null : text;
+			} catch (Exception e) {
+				Main.Log?.Error("[details] what " + thing.GetType().Name + " does threw: " + e);
+				return null;
+			}
+		}
+
 		/// <summary>The name the game's tooltip gives a live control, for labelling a control that
 		/// shows only an icon: the header of its plain tooltip, or the name of the model its slot
 		/// holds. Read at rest (no tooltip is shown), so a label may call it on every render. Null

@@ -87,7 +87,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var node = GraphBuilderControls.Shown(slot.interactionButton) ? ControlNodes.Button(slot.interactionButton, text) : GraphNodes.Text(text);
 			node.SearchText = name;
 			if (value != null) node.WithValue(value);
-			b.AddItem(BuildingNodes.Id(slot, part), node.WithEffect(() => slot.model));
+			b.AddItem(BuildingNodes.Id(slot, part), node.WithThing(() => slot.model));
 		}
 
 		// ---- the decision ----
@@ -188,7 +188,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				.WithValue(choices, live: false)
 				// After the start the slot holds what was delivered, not what is needed: its mark tells.
 				.WithValue(() => (slot.set != null ? !enough(slot.current) : RecipeSections.Lacking(slot.highlight)) ? Loc.T("buildings.cost.lacking") : null)
-				.WithDetails(Details.Of(() => slot.current)));
+				.WithThing(() => slot.current));
 		}
 
 		private static void WorkingEffect(GraphBuilder b, RelicWorkingEffectSlot slot) {
@@ -248,7 +248,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			Func<string> name = () => Spoken.Effect(model);
 			var node = GraphNodes.Text(name);
 			node.SearchText = name;
-			node.WithEffect(() => model);
+			node.WithThing(() => model);
 			if (slot.button.enabled)
 				Reorder(node, slot.button, () => {
 					int index = 0, count = 0;

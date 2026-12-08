@@ -27,7 +27,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
 					.WithValue(() => BuildingRenderer.NewProducts(slot.model), live: false)
-					.WithDetails(Details.Of(() => slot.model))
+					.WithThing(() => slot.model)
 					.WithPick(slot.button, slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup));
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();

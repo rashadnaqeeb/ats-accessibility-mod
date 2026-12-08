@@ -320,8 +320,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			b.AddItem(HudViews.Shown("settlement:status:mystery", slot.model), ControlNodes.Button(slot.button, () => slot.model.DisplayName)
 				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
 				.With(Kind(() => slot.model))
-				.With(GraphNodes.TooltipPart(() => SeasonalEffectRenderer.Does(slot.model)))
-				.WithDetails(Details.Of(() => slot.model)));
+				.WithThing(() => slot.model));
 		}
 
 		private static void Mystery(GraphBuilder b, SeasonConditionalEffectSlot slot) {
@@ -329,8 +328,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			b.AddItem(HudViews.Shown("settlement:status:mystery", slot.model), ControlNodes.Button(slot.button, () => slot.model.DisplayName)
 				.WithValue(() => When(slot.model, slot.seasonIconParent.activeSelf, slot.IsEffectActive(), slot.levelText.text))
 				.With(Kind(() => slot.model))
-				.With(GraphNodes.TooltipPart(() => SeasonalEffectRenderer.Does(slot.model)))
-				.WithDetails(Details.Of(() => slot.model)));
+				.WithThing(() => slot.model));
 		}
 
 		// The colour of the slot's frame: a mystery that helps or one that harms.
@@ -389,7 +387,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					if (effect == null) continue;
 					// The name and the amount the effect's icon carries ("Settler's Luck: +3").
 					var node = GraphNodes.Text(() => Spoken.Effect(effect)).WithValue(() => EffectFacts.Polarity(effect.IsPositive), live: false);
-					node.WithEffect(() => effect);
+					node.WithThing(() => effect);
 					b.AddItem(ControlId.Referenced(effect, "settlement:status:effect:" + effect.Name), node);
 				}
 			b.EndGroup();
@@ -409,8 +407,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					var node = GraphNodes.Text(() => PerkName(perk)).WithValue(() => {
 						var effect = GameData.Effect(perk.name);
 						return effect != null ? EffectFacts.Polarity(effect) : null;
-					}, live: false).With(GraphNodes.TooltipPart(() => EffectFacts.Does(GameData.Effect(perk.name))));
-					node.OnDetails = Details.Of(perk);
+					}, live: false).WithThing(() => perk);
 					b.AddItem(ControlId.Referenced(perk, "settlement:status:perk:" + perk.name), node);
 				}
 			b.EndGroup();

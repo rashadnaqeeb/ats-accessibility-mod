@@ -28,7 +28,7 @@ namespace ATSAccessibility.Screens.Choices {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var node = b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot))
-					.WithDetails(Details.Of(() => slot.model));
+					.WithThing(() => slot.model);
 				node.OnActivate = () => {
 					CornerstonesLimitScreen.Asked = popup.ShouldLimitPick() ? slot.nameText.text : null;
 					if (!Press.Left(slot.button)) ControlNodes.Refuse();
@@ -99,8 +99,7 @@ namespace ATSAccessibility.Screens.Choices {
 					// The amount written on the cornerstone's icon ("+50%"), where it has one.
 					.WithValue(() => slot.slot.model != null ? slot.slot.model.GetAmountText() : null)
 					.WithValue(() => CornerstonesScreen.Rarity(slot.slot.model))
-					.With(GraphNodes.TooltipPart(() => EffectFacts.Does(slot.slot.model)))
-					.WithDetails(Details.Of(() => slot.state))
+					.WithThing(() => slot.state)
 					// Unmarking speaks too, which the shared node leaves silent.
 					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
 			}

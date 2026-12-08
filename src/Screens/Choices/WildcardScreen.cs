@@ -35,7 +35,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Toggle(slot.button, () => popup.picks.Contains(slot.model), () => slot.nameText.text)
 					.WithValue(() => slot.rewardAlert.activeSelf ? Loc.T("choices.blueprints.wanted") : null)
 					.WithValue(() => BuildingRenderer.NewProducts(slot.model), live: false)
-					.WithDetails(Details.Of(() => slot.model));
+					.WithThing(() => slot.model);
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}

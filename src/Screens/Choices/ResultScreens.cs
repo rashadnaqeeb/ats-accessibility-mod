@@ -107,7 +107,7 @@ namespace ATSAccessibility.Screens.Choices {
 			.On<MetaRewardProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
 				.WithDetails(Details.OfText(() => slot.model.DisplayName, () => slot.model.Description)))
 			.On<MetaCurrencySlot>(slot => b.Line(slot, () => Currency(slot))
-				.WithDetails(Details.Of(() => MB.Settings.GetMetaCurrency(slot.currency.name).good)))
+				.WithThing(() => MB.Settings.GetMetaCurrency(slot.currency.name).good))
 			.On<SealFragmentsSlot>(slot => b.Line(slot, () => Loc.T("choices.result.seal_fragments", new { amount = slot.counter.text }))
 				.WithControlDetails(slot));
 

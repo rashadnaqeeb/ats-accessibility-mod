@@ -61,7 +61,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var fuel = fire.fuelSlot;
 			if (GraphBuilderControls.Shown(fuel))
 				b.Line(fuel, "fuel", () => Loc.T("buildingscivic.hearth.burning", new { good = Spoken.GoodName(fuel.good) }))
-					.WithDetails(Details.Of(() => fuel.good));
+					.WithThing(() => fuel.good);
 		}
 
 		// ---- fuels ----
@@ -153,10 +153,10 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			for (int i = 0; i < tiers.Length; i++) {
 				int at = i;
 				var tier = tiers[i];
-				// The level is named after its effect; Space reads what the effect does.
+				// The level is named after its effect.
 				b.Line(tier, "tier", () => tier.displayName.Text)
 					.WithValue(() => TierState(hub.hearth, at))
-					.WithDetails(Details.Of(tier.effect));
+					.WithThing(() => tier.effect);
 			}
 			b.Text(hub.requirmentsText);
 			b.Text(hub.nextLockedText);
@@ -213,7 +213,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var effect = blight.effect;
 			if (GraphBuilderControls.Shown(effect) && effect.model != null)
 				b.Line(effect, "effect", () => Loc.T("buildingscivic.hearth.corrupted", new { effect = effect.model.DisplayName }))
-					.WithDetails(Details.Of(() => effect.model));
+					.WithThing(() => effect.model);
 		}
 
 		// ---- services ----
@@ -243,12 +243,12 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					.WithValue(() => Spoken.Good(slot.goodSlot.good), live: false)
 					.WithValue(() => slot.model.grade != null && slot.model.grade.isVisible ? Icons.Stars(slot.model.grade.level) : null, live: false)
 					.WithValue(() => Loc.T(slot.GetToggleStatus() ? "common.value.on" : "common.value.off"))
-					.WithDetails(Details.Of(() => slot.model));
+					.WithThing(() => slot.model);
 				b.BeginGroup(BuildingNodes.Id(slot.model, "service"), head);
 				b.Button(slot.toggleButton, () => GameData.Text("MetaReward_ConsumptionControlActivation_Name"))
 					.WithControlDetails(slot.toggleTrigger);
 				b.Button(slot.needSlot.button, () => Loc.T("buildings.recipe.all"))
-					.WithDetails(Details.Of(() => slot.model.servedNeed));
+					.WithThing(() => slot.model.servedNeed);
 				b.EndGroup();
 			}
 			// No line here stands for the part as a whole, so its explanation is a line of its own.

@@ -61,6 +61,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		public override string Name(object thing) => Model(thing, out _)?.DisplayName;
 
+		public override string Does(object thing) => EffectFacts.Does(Model(thing, out _));
+
 		public override string Title(object thing) {
 			var model = Model(thing, out int stacks);
 			if (model == null) return null;
@@ -247,6 +249,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		public override string Name(object thing) => Model(thing, out _)?.DisplayName;
 
+		public override string Does(object thing) {
+			var model = Model(thing, out var building);
+			return model == null ? null : EffectFacts.OneLine(EffectFacts.Try(() => model.GetDescription(building)));
+		}
+
 		public override void Render(object thing, DetailsDoc doc) {
 			var model = Model(thing, out var building);
 			if (model == null) return;
@@ -259,6 +266,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>A villager perk: name and description, as the villager panel's slots show it.</summary>
 	public sealed class VillagerPerkRenderer: DetailsRenderer<VillagerPerkModel> {
 		protected override string Name(VillagerPerkModel model) => model.displayName.Text;
+
+		public override string Does(object thing) => EffectFacts.OneLine(EffectFacts.Try(() => ((VillagerPerkModel)thing).Description));
 
 		protected override void Render(VillagerPerkModel model, DetailsDoc doc) {
 			doc.Text(EffectFacts.Try(() => model.Description));
@@ -280,6 +289,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		public override string Name(object thing) => Model(thing, out _)?.DisplayName;
+
+		public override string Does(object thing) {
+			var model = Model(thing, out _);
+			return model == null ? null : EffectFacts.OneLine(EffectFacts.Try(() => model.Description));
+		}
 
 		public override string Title(object thing) {
 			var model = Model(thing, out var state);
