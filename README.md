@@ -141,7 +141,7 @@ Shortcuts, from the map and from anywhere in the HUD:
 
 - Shift+S: Status.
 - Shift+M: forest mysteries and effects.
-- Shift+V or Shift+W: Species.
+- Shift+V: Species.
 - Shift+G: Goods.
 - Shift+O: the orders window.
 - Shift+T: the trends window.

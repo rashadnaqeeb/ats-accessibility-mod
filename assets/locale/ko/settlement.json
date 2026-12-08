@@ -10,7 +10,6 @@
   "settlement.bind.go.status": "상태로 이동",
   "settlement.bind.go.modifiers": "수수께끼와 효과로 이동",
   "settlement.bind.go.species": "종족으로 이동",
-  "settlement.bind.go.workers": "종족과 가용 일꾼으로 이동",
   "settlement.bind.go.goods": "물품으로 이동",
   "settlement.bind.go.orders": "지령 열기",
   "settlement.bind.go.trends": "동향 열기",

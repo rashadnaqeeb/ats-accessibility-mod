@@ -10,7 +10,6 @@
   "settlement.bind.go.status": "ไปที่สถานะ",
   "settlement.bind.go.modifiers": "ไปที่ความลับของป่าและเอฟเฟกต์",
   "settlement.bind.go.species": "ไปที่เผ่าพันธุ์",
-  "settlement.bind.go.workers": "ไปที่เผ่าพันธุ์และคนงานว่าง",
   "settlement.bind.go.goods": "ไปที่สินค้า",
   "settlement.bind.go.orders": "เปิดคำสั่ง",
   "settlement.bind.go.trends": "เปิดแนวโน้ม",

@@ -10,7 +10,6 @@
   "settlement.bind.go.status": "До стану поселення",
   "settlement.bind.go.modifiers": "До таємниць та ефектів",
   "settlement.bind.go.species": "До рас",
-  "settlement.bind.go.workers": "До рас і вільних робітників",
   "settlement.bind.go.goods": "До товарів",
   "settlement.bind.go.orders": "Відкрити накази",
   "settlement.bind.go.trends": "Відкрити тенденції",

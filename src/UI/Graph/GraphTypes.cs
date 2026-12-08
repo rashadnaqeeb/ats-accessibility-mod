@@ -290,5 +290,16 @@ namespace ATSAccessibility.UI.Graph
         /// explicit state; the engine's expand/collapse operations mutate it. Screens hold NO expansion
         /// state of their own.</summary>
         public readonly HashSet<ControlId> Expanded = new HashSet<ControlId>();
+
+        /// <summary>Forget where focus was in every stop and close every group: the next way in starts
+        /// at the top.</summary>
+        public void Forget()
+        {
+            StopMemory.Clear();
+            Expanded.Clear();
+            LastColumn = -1;
+            LastLandGroup = null;
+            LastStopKey = null;
+        }
     }
 }

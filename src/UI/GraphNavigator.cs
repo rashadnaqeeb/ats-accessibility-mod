@@ -226,11 +226,24 @@ namespace ATSAccessibility.UI {
 
 		public override void Blur() {
 			_state.CurKey = null;
+			_state.Forget();
 			_lastSpokenKey = null;
 			_lastSpokenNode = null;
 			_pendingFocus = null;
 			_pendingStop = null;
 			_live.Rebaseline();
+		}
+
+		// The node a stop is entered at. A window keeps the player's place in each of its stops while it
+		// is open, as the game keeps its scrolled lists. The lists around a map are not a window the
+		// player has open: each is entered at its top, with its groups closed.
+		private GraphNode Enter(object stopKey) {
+			if (Screen != null && Screen.StartUnfocused) {
+				_state.Expanded.Clear();
+				if (!_graph.Rerender()) return null;
+				_state.StopMemory.Clear();
+			}
+			return KeyGraph.StopLanding(_graph.Current, _state, stopKey);
 		}
 
 		/// <summary>The per-frame pull: rebuild + reconcile, establish initial focus when content appears,
@@ -281,7 +294,7 @@ namespace ATSAccessibility.UI {
 					_pendingFocus = null;
 				}
 				if (_pendingStop != null) {
-					var land = KeyGraph.StopLanding(_graph.Current, _graph.State, _pendingStop);
+					var land = Enter(_pendingStop);
 					if (land != null) landed |= _graph.Focus(land.Id);
 					_pendingStop = null; // announce rides the normal differ below
 				}
@@ -556,7 +569,7 @@ namespace ATSAccessibility.UI {
 		private bool LandOnStop(object stopKey) {
 			// Remembered position → SELECTED member → first node (the shared StopLanding — so Tab
 			// into a radio/tab group lands on the current pick, not the top).
-			var land = KeyGraph.StopLanding(_graph.Current, _graph.State, stopKey);
+			var land = Enter(stopKey);
 			if (land == null || !_graph.Focus(land.Id)) return true;
 
 			var node = _graph.CurrentNode;
