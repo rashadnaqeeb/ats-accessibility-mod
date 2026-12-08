@@ -114,9 +114,10 @@ namespace ATSAccessibility.Screens.Settlement {
 					resolve = resolve.GetRoundedResolveFor(name),
 					threshold = resolve.GetMinResolveForReputation(name),
 				});
-			int target = resolve.GetTargetResolveFor(name);
+			int target = resolve.GetTargetResolveFor(name), current = resolve.GetRoundedResolveFor(name);
 			return Spoken.Join(line,
-				target != resolve.GetRoundedResolveFor(name) ? Loc.T("settlement.readout.species.target", new { target }) : null,
+				target > current ? Loc.T("settlement.readout.species.rising", new { target })
+					: target < current ? Loc.T("settlement.readout.species.falling", new { target }) : null,
 				resolve.IsRaceLeaving(name) ? Loc.T("settlement.species.leaving")
 					: SpeciesText.WillLeave(name) ? Loc.T("settlement.species.will_leave") : null);
 		}

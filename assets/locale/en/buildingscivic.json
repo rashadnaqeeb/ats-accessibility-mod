@@ -48,7 +48,7 @@
 	"_buildingscivic.port.phase": "What an expedition is doing: the port has no workers to bring the goods; they are bringing them; the strider is away; it is back.",
 	"buildingscivic.port.phase.workers": "waiting for workers",
 	"buildingscivic.port.phase.collecting": "collecting goods",
-	"buildingscivic.port.phase.traveling": "under way",
+	"buildingscivic.port.phase.traveling": "traveling",
 	"buildingscivic.port.phase.returned": "returned",
 	"_buildingscivic.port.no_category": "No blueprint category picked yet.",
 	"buildingscivic.port.no_category": "None",

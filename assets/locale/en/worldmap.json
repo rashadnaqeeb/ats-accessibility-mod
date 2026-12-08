@@ -3,7 +3,7 @@
 	"_worldmap.fact": "A label and its value, both from the game: \"Soil: Fertile\".",
 	"worldmap.fact": "{label}: {value}",
 
-	"worldmap.bind.readout.embark": "Embark status and the way to the last town",
+	"worldmap.bind.readout.embark": "Embark status and direction to the last town",
 	"worldmap.bind.readout.cycle": "Cycle info",
 	"worldmap.bind.readout.cycleAnywhere": "Cycle info from any world map menu",
 	"worldmap.bind.readout.seals": "Seal info",
@@ -35,7 +35,7 @@
 
 	"worldmap.effects.name": "Cycle effects",
 	"_worldmap.effects.stacks": "How many times the player holds a cycle effect.",
-	"worldmap.effects.stacks": { "one": "times {count}", "other": "times {count}" },
+	"worldmap.effects.stacks": { "one": "x{count}", "other": "x{count}" },
 	"_worldmap.effects.all": "A switch: whether the HUD shows every cycle effect or only the first few.",
 	"worldmap.effects.all": "@GameUI_RecipesPopup_ShowAll Show All",
 

@@ -4,7 +4,7 @@
 	"common.keys.unsupported": "The mod cannot take over the keyboard in this version of the game. Most of its keys will not work. Check for a mod update.",
 	"common.bind.speech.reset": "Reset speech to the screen reader",
 	"common.bind.mod.menu": "Open mod menu",
-	"common.bind.help.keys": "List the keys live now",
+	"common.bind.help.keys": "List available keys",
 	"common.bind.ui.up": "Navigate up",
 	"common.bind.ui.down": "Navigate down",
 	"common.bind.ui.left": "Navigate left, or decrease",

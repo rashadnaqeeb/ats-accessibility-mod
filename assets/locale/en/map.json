@@ -43,7 +43,7 @@
 	"map.cursor.coordinates": "{x}, {y}",
 	"map.cursor.coordinates.on": "Coordinates on",
 	"map.cursor.coordinates.off": "Coordinates off",
-	"map.cursor.skip.none": "no change till edge",
+	"map.cursor.skip.none": "no change until map edge",
 	"map.cursor.skip.tiles": {
 		"one": "{count} tile, {tile}",
 		"other": "{count} tiles, {tile}"

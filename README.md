@@ -310,7 +310,7 @@ Open this window from a trading post, or from the first part of the orders windo
 
 ### Trade routes
 
-Routes under way, offers by town, then the towns. Enter on a finished route collects it. Enter on an offer accepts it, and Right opens its amount.
+Active routes, offers by town, then the towns. Enter on a finished route collects it. Enter on an offer accepts it, and Right opens its amount.
 
 ### Recipes
 

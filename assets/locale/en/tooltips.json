@@ -73,7 +73,7 @@
 	"tooltips.species.need_impact": "{need}, resolve {impact}",
 	"tooltips.species.need_available": "{need}, {amount} available",
 	"_tooltips.available": "Marks in a list of buildings or species on a good's or need's page: the settlement has the blueprint; the building stands here though there is no blueprint for it; the species lives here.",
-	"tooltips.available.blueprint": "{name} (have blueprint)",
+	"tooltips.available.blueprint": "{name} (blueprint owned)",
 	"tooltips.available.standing": "{name} (built, no blueprint)",
 	"tooltips.available.here": "{name} (living here)",
 	"_tooltips.good.average": "Label of the average amount of a good in storage over the last ten minutes.",
@@ -168,8 +168,8 @@
 	"_tooltips.danger.threat": "A glade event that does harm but is not one of the dangerous ones.",
 	"tooltips.danger.threat": "threat",
 	"_tooltips.blast": "What an explosion of a glade event would hit: {targets} is a list such as 3 villagers, Lumber Mill.",
-	"tooltips.blast": "Within the blast: {targets}",
-	"tooltips.blast.none": "Nothing within the blast",
+	"tooltips.blast": "In blast radius: {targets}",
+	"tooltips.blast.none": "Nothing in blast radius",
 	"tooltips.blast.villagers": {
 		"one": "{count} villager",
 		"other": "{count} villagers"
