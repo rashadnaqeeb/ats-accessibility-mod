@@ -35,7 +35,7 @@ namespace ATSAccessibility.Screens.Common {
 
 			// The game's one yes or no popup: its title is the screen's name, focus lands on the
 			// question, and Escape is Cancel.
-			ScreenManager.Register(new PopupScreen<DecisionPopup>(title: p => p.titleText, close: p => p.cancelButton));
+			ScreenManager.Register(new DecisionScreen());
 
 			// The menus behind Escape in a settlement and on the world map.
 			// Only the menu itself is read: the game menu's content object also holds two HUD panels.
@@ -80,6 +80,23 @@ namespace ATSAccessibility.Screens.Common {
 		public static void RegisterInput() { }
 		public static void RegisterSettings() { }
 	}
+	/// <summary>
+	/// The game's question with Yes and No. Enter on the question itself answers Yes, so that a
+	/// player who knows it presses Enter once more. Not where Yes deletes a profile's progress.
+	/// </summary>
+	public sealed class DecisionScreen: PopupScreen<DecisionPopup> {
+		public DecisionScreen() : base(title: p => p.titleText, close: p => p.cancelButton) { }
+
+		public override ControlId DefaultOption => View == null || Deletes(View.titleText.text) ? null : ControlNodes.Id(View.confirmButton);
+
+		private static bool Deletes(string title) {
+			if (title == UI.Tooltips.GameData.Text("GameUI_GameMenu_ResetProgress_PopupHeader")) return true;
+			// "Do you want to remove this profile: {0}?"
+			string[] remove = UI.Tooltips.GameData.Text("GameUI_GameMenu_RemoveProfile_PopupHeader").Split(new[] { "{0}" }, System.StringSplitOptions.None);
+			return title.StartsWith(remove[0], System.StringComparison.Ordinal) && title.EndsWith(remove[remove.Length - 1], System.StringComparison.Ordinal);
+		}
+	}
+
 
 	/// <summary>
 	/// The game's error message (a save that would not load): not a popup, it sits on the game's

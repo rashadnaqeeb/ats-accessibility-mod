@@ -122,6 +122,10 @@ namespace ATSAccessibility.Screens {
 		/// presses the only control, or with none goes back.</summary>
 		public virtual bool EnterDoesOnlyOption => true;
 
+		/// <summary>The control Enter on a plain line presses, when the screen has an obvious one among
+		/// several. Null = none.</summary>
+		public virtual ATSAccessibility.UI.Graph.ControlId DefaultOption => null;
+
 		/// <summary>Whether the screen can be closed by something other than this control, its only
 		/// one: then the control is a choice, and Enter on a plain line must not make it.</summary>
 		public virtual bool HasCloseBeside(ATSAccessibility.UI.Graph.ControlId only) => false;

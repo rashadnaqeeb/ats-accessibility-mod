@@ -712,22 +712,29 @@ namespace ATSAccessibility.UI {
 			return true;
 		}
 
-		// Enter on a line with nothing of its own to press: on a screen with one thing to press, press
-		// it; on one with nothing to press at all, go back.
+		// Enter on a line with nothing of its own to press: on a screen with a usual choice, make it; on
+		// one with one thing to press, press it; on one with nothing to press at all, go back.
 		private void OnlyOption() {
 			if (Screen == null || Screen.StartUnfocused || !Screen.EnterDoesOnlyOption || _graph.Current == null) return;
 			GraphNode only = null;
+			var usual = Screen.DefaultOption;
+			if (usual != null && _graph.Current.Nodes.TryGetValue(usual, out var option) && option.Vtable.OnActivate != null) {
+				Press(option);
+				return;
+			}
 			foreach (var n in _graph.Current.Order) {
 				if (n.Vtable.OnActivate == null && n.Vtable.OnAdjust == null && n.Vtable.OnSecondary == null && !n.Expandable) continue;
 				if (only != null) return;
 				only = n;
 			}
 			if (only == null) Screen.InvokeAction(ActionIds.Back);
-			else if (only.Vtable.OnActivate != null && !Screen.HasCloseBeside(only.Id)) {
-				_live.Activated(only.Id, UnityEngine.Time.unscaledTime);
-				_pressedHere = only.Id;
-				only.Vtable.OnActivate();
-			}
+			else if (only.Vtable.OnActivate != null && !Screen.HasCloseBeside(only.Id)) Press(only);
+		}
+
+		private void Press(GraphNode node) {
+			_live.Activated(node.Id, UnityEngine.Time.unscaledTime);
+			_pressedHere = node.Id;
+			node.Vtable.OnActivate();
 		}
 
 		private bool VtableAdjust(int sign, bool large) {
