@@ -346,3 +346,4 @@ The owner's rules, 2026-12-07: write in this thread only for a question or somet
 - K1's last merge at 65aaf0d (Shift+letter jumps inside the HUD). Sent: smoke test of 65aaf0d to T1, the last strings to L1, documents and release notes to D1. Then: the owner's copy, release notes for approval, VM pass (ask).
 - D1 7337db7 merged. At the very end merge 375af7b (conflicts in the plan, `.map` and `tools/strings/state`: delete). The 2.0.0 notes go to the owner with the refreshed copy.
 - L1 2e7d42a merged: every string translated except counted names left out on purpose. L1 settled.
+- Smoke pass 65aaf0d, T1 settled. The owner's real copy refreshed from 9c46a30 (same code, final translations). With the owner: the 2.0.0 notes, their own play. Then the VM pass (ask).
