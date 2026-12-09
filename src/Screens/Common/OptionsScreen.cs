@@ -58,7 +58,7 @@ namespace ATSAccessibility.Screens.Common {
 
 		private ViewReader Page(GraphBuilder b, OptionsPopup popup) {
 			var service = MB.InputService;
-			return Reader(b, popup)
+			var reader = Reader(b, popup)
 				.Headings(groups: true)
 				.Skip(popup.closeButton, popup.twitchCloseButton, popup.resetButton, popup.tutorialSkipButton, popup.maxFPSCounter)
 				// The graphics card row is a label and a value: one line.
@@ -76,11 +76,17 @@ namespace ATSAccessibility.Screens.Common {
 					b.Dropdown(slot.dropdown, () => Loc.T("common.options.shortcut.building", args));
 					b.Button(slot.button, () => Loc.T("common.options.shortcut.key", args)).WithValue(() => slot.currentKeyText.text);
 					b.EndRow();
-				})
-				.On<HaulersPrioritySlot>(slot => b.Add(slot.input, () => BuildingsService.StorageLayout.Priority(slot)))
+				});
+			if (ATSAccessibility.UI.Tooltips.GameData.Has("Eremite.Buildings.UI.HaulersPrioritySlot")) Haulers(reader, b);
+			return reader
 				.On<AllowedFuelToggle>(slot => b.Toggle(slot.toggle, () => slot.label.text))
 				.On<OptionsGenderPicker>(picker => Relation(b, picker));
 		}
+
+		// Hauling priorities: not in the demo's older game (GameData.Has).
+		[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+		private static void Haulers(ViewReader reader, GraphBuilder b)
+			=> reader.On<HaulersPrioritySlot>(slot => b.Add(slot.input, () => BuildingsService.StorageLayout.Priority(slot)));
 
 		// The main menu's background behind an option: Automatic, Random, then the unlocked ones.
 		// What Random gives is known only while it is on show.

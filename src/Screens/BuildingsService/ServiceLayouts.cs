@@ -58,9 +58,14 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				sections.Add(BuildingSections.Recipes, BuildingSections.Order.Recipes, "buildings.section.recipes",
 					b => RecipeSections.Recipes(b, panel.recipesButtons), BuildingNodes.PanelOf(panel.recipesButtons));
 				sections.Add("bait", BuildingSections.Order.Recipes + 40, "buildingsservice.section.bait", b => Bait(b, panel.baitPanel), panel.baitPanel);
-				sections.Add("lakes", BuildingSections.Order.Recipes + 20, null, b => Lakes(b, panel.nearbyLakesPanel), hintPart: panel.nearbyLakesPanel);
+				if (GameData.Has("Eremite.Buildings.UI.NearbyLakesPanel")) AddLakes(sections, panel);
 			});
 		}
+
+		// Not in the demo's older game (GameData.Has).
+		[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+		private static void AddLakes(SectionList sections, FishingHutPanel panel)
+			=> sections.Add("lakes", BuildingSections.Order.Recipes + 20, null, b => Lakes(b, panel.nearbyLakesPanel), hintPart: panel.nearbyLakesPanel);
 
 		/// <summary>What the game explains about a part of a panel when the mouse is over its
 		/// background. The prefabs keep it as a child with no field pointing at it, so it is found

@@ -18,6 +18,12 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>True inside a running settlement, where the <c>GameMB</c> services exist.</summary>
 		public static bool InSettlement => GameController.IsGameActive;
 
+		/// <summary>Whether the running game has this type of its own ("Eremite.Buildings.UI.
+		/// HaulersPriorityPanel"). The demo is an older version that lacks a few: code that names one
+		/// sits in a method of its own (not inlined), called only when this says yes, so the rest of
+		/// its screen still works.</summary>
+		public static bool Has(string type) => typeof(GameController).Assembly.GetType(type) != null;
+
 		/// <summary>A text of the game's own, by its key, in the game's language.</summary>
 		public static string Text(string key) => MB.TextsService.GetLocaText(key);
 

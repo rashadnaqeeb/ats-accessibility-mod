@@ -29,9 +29,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
 			sections.Add("goods", BuildingSections.Order.Recipes, "buildingsservice.section.goods", b => Goods(b, panel), hintPart: panel.transform.Find("Content/Storage"));
 			sections.Add("view", BuildingSections.Order.Recipes + 20, "buildingsservice.section.view", b => View(b, panel));
-			// The haulers' header sits under the panel's "BG" object, which no field holds.
-			sections.Add("haulers", BuildingSections.Order.Recipes + 40, "buildingsservice.section.haulers", b => Haulers(b, panel.haulersPrioPanel),
-				panel.haulersPrioPanel.transform.Find("BG"), panel.haulersPrioPanel);
+			if (GameData.Has("Eremite.Buildings.UI.HaulersPriorityPanel")) AddHaulers(sections, panel);
 			// The panel holds no field for the parts of the tabs below.
 			var town = Shown<TownStatsPanel>(panel);
 			sections.Add("town", BuildingSections.Order.Recipes + 80, "buildings.section.statistics", b => Town(b, town), town);
@@ -139,6 +137,14 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		}
 
 		// ---- haulers ----
+
+		// Not in the demo's older game (GameData.Has).
+		[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+		private static void AddHaulers(SectionList sections, StoragePanel panel) {
+			// The haulers' header sits under the panel's "BG" object, which no field holds.
+			sections.Add("haulers", BuildingSections.Order.Recipes + 40, "buildingsservice.section.haulers", b => Haulers(b, panel.haulersPrioPanel),
+				panel.haulersPrioPanel.transform.Find("BG"), panel.haulersPrioPanel);
+		}
 
 		// Two switches, what is carried away and what is brought, each followed by the priority of
 		// every kind of building.
