@@ -10,6 +10,28 @@ namespace ATSAccessibility.Tests
     // and test_direction_and_mapscope_both_filter (the C# core has no map scope).
     public class ScannerNavigationTests
     {
+        // ===== Wrapping (the wrap sound) =====
+
+        [Fact]
+        public void ItemsWrapOnlyWhenGoingRoundTheEnd()
+        {
+            var rig = new ScanRig();
+            rig.Entries = new List<ScanEntry> {
+                rig.Entry("cities", "my", "Athens", 1, 0),
+                rig.Entry("cities", "my", "Rome", 2, 0),
+            };
+            rig.Nav.Wrapped = false;
+            rig.Nav.CycleItem(1); // from none: the first, no wrap
+            Assert.False(rig.Nav.Wrapped);
+            rig.Nav.CycleItem(1);
+            Assert.False(rig.Nav.Wrapped);
+            rig.Nav.CycleItem(1); // past the last: round to the first
+            Assert.True(rig.Nav.Wrapped);
+            rig.Nav.Wrapped = false;
+            rig.Nav.CycleItem(-1); // before the first: round to the last
+            Assert.True(rig.Nav.Wrapped);
+        }
+
         // ===== JumpCursorTo (shared cursor-jump primitive) =====
 
         [Fact]

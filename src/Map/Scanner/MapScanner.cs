@@ -144,12 +144,15 @@ namespace ATSAccessibility.Map.Scanner {
 		private void Run(Func<ScanNav, string> action) {
 			if (!Loaded) return;
 			string line;
+			Nav.Wrapped = false;
 			try {
 				line = action(Nav);
 			} catch (Exception e) {
 				Main.Log?.Error("[scanner] " + Id + ": " + e);
 				return;
 			}
+			// Gone round from one end to the other: the menus' wrap sound.
+			if (Nav.Wrapped) UI.Controls.FocusShow.Wrapped();
 			if (!string.IsNullOrEmpty(line)) Tts.Speak(line, interrupt: true);
 		}
 

@@ -335,11 +335,15 @@ namespace ATSAccessibility.Map.Scanner {
 
 		// ---- stepping ----
 
-		private static int Wrap(int index, int count, int direction) {
+		/// <summary>Whether the last step went round from one end of its list to the other. The
+		/// caller clears it before a key and plays the wrap sound after.</summary>
+		public bool Wrapped;
+
+		private int Wrap(int index, int count, int direction) {
 			if (count <= 0) return -1;
 			index += direction;
-			if (index < 0) index = count - 1;
-			if (index >= count) index = 0;
+			if (index < 0) { index = count - 1; Wrapped = true; }
+			if (index >= count) { index = 0; Wrapped = true; }
 			return index;
 		}
 
@@ -352,15 +356,20 @@ namespace ATSAccessibility.Map.Scanner {
 		// The next element from start in a direction, wrapping, that passes. -1 when none does.
 		// Categories and subcategories step this way, so an empty one is never landed on while a
 		// neighbour has something.
-		private static int NextMatching<T>(List<T> list, int start, int direction, Func<T, bool> passes) {
+		private int NextMatching<T>(List<T> list, int start, int direction, Func<T, bool> passes) {
 			int count = list.Count;
 			if (count <= 0) return -1;
 			int index = start;
+			bool round = false;
 			for (int step = 0; step < count; step++) {
 				index += direction;
-				if (index < 0) index = count - 1;
-				if (index >= count) index = 0;
-				if (passes(list[index])) return index;
+				// From no place (-1) the first step is no wrap.
+				if (index < 0) { index = count - 1; round = start >= 0; }
+				if (index >= count) { index = 0; round = start >= 0; }
+				if (passes(list[index])) {
+					if (round) Wrapped = true;
+					return index;
+				}
 			}
 			return -1;
 		}
