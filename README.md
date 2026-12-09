@@ -319,7 +319,7 @@ Active routes, offers by town, then the towns. Enter on a finished route collect
 
 ### Recipes
 
-Every good, and the buildings that make it. The window opens on the categories, or on the good when you open it from a building or a good. Right opens a good: its limits, then each recipe. You can list by product or by ingredient, and Show All includes buildings you do not have.
+Every good, and the buildings that make it, in closed groups by category. The window opens on the goods, or on the good itself when you open it from a building or a good. Right opens a category, and Right on a good its limits, then each recipe. You can list by product or by ingredient, and Show All includes buildings you do not have.
 
 ### Consumption
 

@@ -78,6 +78,7 @@
   "economy.recipes.found": "พบ {count} รายการ",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "ไม่พบอะไร",
+  "economy.recipes.other": "อื่นๆ",
   "economy.recipes.limited": "ขีดจำกัด {amount}",
   "economy.recipes.reserved": "สำรอง {amount}",
   "economy.recipes.graded": {

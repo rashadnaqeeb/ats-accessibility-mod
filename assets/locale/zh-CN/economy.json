@@ -78,6 +78,7 @@
   "economy.recipes.found": "找到 {count} 项",
   "economy.recipes.changed": "{state}，{found}",
   "economy.recipes.none": "未找到",
+  "economy.recipes.other": "其他",
   "economy.recipes.limited": "限额 {amount}",
   "economy.recipes.reserved": "储备下限 {amount}",
   "economy.recipes.graded": {

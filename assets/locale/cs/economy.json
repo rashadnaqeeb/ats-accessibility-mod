@@ -82,6 +82,7 @@
   "economy.recipes.found": "nalezeno: {count}",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Nic se nenašlo",
+  "economy.recipes.other": "Ostatní",
   "economy.recipes.limited": "limit {amount}",
   "economy.recipes.reserved": "rezerva {amount}",
   "economy.recipes.graded": {

@@ -79,6 +79,7 @@
   "economy.recipes.found": "{count} találat",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Nincs találat",
+  "economy.recipes.other": "Egyéb",
   "economy.recipes.limited": "korlát {amount}",
   "economy.recipes.reserved": "tartalék {amount}",
   "economy.recipes.graded": {

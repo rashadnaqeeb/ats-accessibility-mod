@@ -83,6 +83,7 @@
   "economy.recipes.found": "найдено: {count}",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Ничего не найдено",
+  "economy.recipes.other": "Прочее",
   "economy.recipes.limited": "лимит {amount}",
   "economy.recipes.reserved": "запас {amount}",
   "economy.recipes.graded": {

@@ -78,6 +78,7 @@
   "economy.recipes.found": "{count}개 찾음",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "찾은 항목 없음",
+  "economy.recipes.other": "기타",
   "economy.recipes.limited": "한도 {amount}",
   "economy.recipes.reserved": "최소 보유량 {amount}",
   "economy.recipes.graded": {

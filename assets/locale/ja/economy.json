@@ -78,6 +78,7 @@
   "economy.recipes.found": "{count}件",
   "economy.recipes.changed": "{state}、{found}",
   "economy.recipes.none": "該当なし",
+  "economy.recipes.other": "その他",
   "economy.recipes.limited": "上限 {amount}",
   "economy.recipes.reserved": "最低備蓄 {amount}",
   "economy.recipes.graded": {

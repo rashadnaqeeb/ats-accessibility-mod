@@ -79,6 +79,7 @@
   "economy.recipes.found": "{count} sonuç",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Sonuç yok",
+  "economy.recipes.other": "Diğer",
   "economy.recipes.limited": "limit {amount}",
   "economy.recipes.reserved": "asgari sınır {amount}",
   "economy.recipes.graded": {

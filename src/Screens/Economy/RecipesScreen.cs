@@ -18,10 +18,11 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The recipes window: every good that can be made (or, listed by ingredient, every good
-	/// that is used), and which buildings do it. The stops: the goods
-	/// categories, the filter (by product or by ingredient, Show All), the goods, the goods
-	/// related to the picked recipe, the window's buttons. Focus starts on the category shown, or on the good the window was
-	/// opened for.
+	/// that is used), and which buildings do it. The stops: the
+	/// filter (by product or by ingredient, Show All), the goods, the goods
+	/// related to the picked recipe, the window's buttons. The goods are in closed groups by category, the game's category
+	/// buttons left out and the game kept on All. Focus starts in the goods, or on the good the
+	/// window was opened for, its category open.
 	///
 	/// The game's search box is left out: typing finds a good. Where the game fills the box itself
 	/// (the window opened for one good, a related good pressed), the box is emptied again and focus
@@ -46,15 +47,17 @@ namespace ATSAccessibility.Screens.Economy {
 		// The good the window was opened for: focus starts on it.
 		private string _opened;
 
-		// Opened for a good (a building's recipe button, a good's own line), focus starts on it;
-		// otherwise on the category the window shows.
-		public override object InitialFocusStop => _opened == null ? "categories" : null;
+		public override object InitialFocusStop => _opened == null ? GoodsStop : null;
 
 		// What the game was asked to show and does not list, said after the window's name.
 		private string _missing;
 
 		public override void OnPush() {
 			_opened = _missing = null;
+			_started = false;
+			// The goods are grouped by category here: the game is kept on its first category, All.
+			var all = View.categoriesSlots.Count > 0 ? View.categoriesSlots[0] : null;
+			if (all != null && View.currentCategorySlot != all) View.OnCategoryClicked(all);
 			string asked = View.searchBar.inputField.text;
 			if (string.IsNullOrEmpty(View.searchBar.query)) return;
 			_opened = Unfilter(View);
@@ -83,7 +86,6 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
-			Categories(b, popup, _opened == null);
 			Filter(b, popup);
 			Goods(b, popup);
 			if (_opened != null) b.SetStart(GoodId(_opened));
@@ -121,15 +123,6 @@ namespace ATSAccessibility.Screens.Economy {
 			if (state != null) node.StateText = () => Changed(popup, state());
 		}
 
-		private static void Categories(GraphBuilder b, RecipesPopup popup, bool start) {
-			b.BeginStop("categories").PushContext(Loc.T("economy.recipes.categories"), Loc.T("common.role.list"));
-			foreach (var slot in popup.categoriesSlots) {
-				FiltersList(b.Choice(slot.button, () => popup.currentCategorySlot == slot, () => slot.GetTooltipDesc()), popup);
-				if (start && popup.currentCategorySlot == slot) b.SetStart(ControlNodes.Id(slot.button));
-			}
-			b.PopContext();
-		}
-
 		private static void Filter(GraphBuilder b, RecipesPopup popup) {
 			var bar = popup.searchBar;
 			b.BeginStop("filter");
@@ -145,16 +138,39 @@ namespace ATSAccessibility.Screens.Economy {
 
 		private static ControlId GoodId(string good) => ControlId.Structural("economy:recipes:good:" + good);
 
-		private static void Goods(GraphBuilder b, RecipesPopup popup) {
-			// The game's heading, "All (Product)": the category and what is listed by.
-			b.BeginStop(GoodsStop).PushContext(Spoken.Join(popup.GetCurrentCategoryText(), popup.GetCurrentTypeText()), Loc.T("common.role.list"));
-			bool any = false;
+		// The window has been built once since it opened: the good it was opened for has had its
+		// category opened.
+		private bool _started;
+
+		// The goods under a closed group per category, in the game's order of categories; the game's
+		// own category buttons are left out. The heading is what the list is by ("Product").
+		private void Goods(GraphBuilder b, RecipesPopup popup) {
+			b.BeginStop(GoodsStop).PushContext(popup.GetCurrentTypeText(), Loc.T("common.role.list"));
+			var groups = new List<KeyValuePair<GoodCategoryModel, List<GlobalRecipeSlot>>>();
 			foreach (var slot in popup.globalSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
-				any = true;
-				Good(b, popup, slot);
+				var category = MB.Settings.GetGood(slot.good).category;
+				int at = groups.FindIndex(g => g.Key == category);
+				if (at < 0) {
+					groups.Add(new KeyValuePair<GoodCategoryModel, List<GlobalRecipeSlot>>(category, new List<GlobalRecipeSlot>()));
+					at = groups.Count - 1;
+				}
+				groups[at].Value.Add(slot);
 			}
-			if (!any) b.Line("economy:recipes:none", () => Loc.T("economy.recipes.none"));
+			var order = new List<GoodCategoryModel>(MB.Settings.GoodsCategories);
+			groups.Sort((x, y) => order.IndexOf(x.Key).CompareTo(order.IndexOf(y.Key)));
+			foreach (var group in groups) {
+				var category = group.Key;
+				var id = ControlId.Structural("economy:recipes:category:" + (category != null ? category.Name : "none"));
+				if (!_started && _opened != null && group.Value.Exists(slot => slot.good == _opened)) b.Open(id);
+				b.BeginGroup(id, GraphNodes.Group(() => category != null ? category.displayName.Text : Loc.T("economy.recipes.other"), searchInside: true)
+					.WithValue(() => group.Value.Count.ToString(), live: false));
+				if (b.IsExpanded(id))
+					foreach (var slot in group.Value) Good(b, popup, slot);
+				b.EndGroup();
+			}
+			if (groups.Count == 0) b.Line("economy:recipes:none", () => Loc.T("economy.recipes.none"));
+			_started = true;
 			b.PopContext();
 		}
 

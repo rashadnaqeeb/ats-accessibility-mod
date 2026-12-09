@@ -80,6 +80,7 @@
   "economy.recipes.found": "resultados: {count}",
   "economy.recipes.changed": "{state}, {found}",
   "economy.recipes.none": "Sin resultados",
+  "economy.recipes.other": "Otros",
   "economy.recipes.limited": "límite {amount}",
   "economy.recipes.reserved": "reserva {amount}",
   "economy.recipes.graded": {
