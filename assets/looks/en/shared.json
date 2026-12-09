@@ -25,7 +25,22 @@
 			"Nothing of the ground beneath shows through.",
 			{
 				"marker=dangerous": "Above the middle of the mist floats the pale bone skull of a beast with a long, narrow snout and bared teeth, seen from the front. Two large, dark brown horns curl out from its head to either side and end in tight spirals, with small thorns along them.",
-				"marker=forbidden": "Above the middle of the mist floats a black, spiky shield shaped like a wolf's head with pointed ears, with a red glow around its edge. On it is the pale bone skull of a snarling beast, with glowing red eyes, a dark crack down its forehead and wide-open jaws full of long fangs."
+				"marker=forbidden": "Above the middle of the mist floats a black, spiky shield shaped like a wolf's head with pointed ears, with a red glow around its edge. On it is the pale bone skull of a snarling beast, with glowing red eyes, a dark crack down its forehead and wide-open jaws full of long fangs.",
+				"marker=none&info=yes": "Above the middle of the mist floats a small orange diamond with a dark rim and a black letter i."
+			},
+			{
+				"marker=dangerous&info=yes": "Beside the tip of the right horn is a small orange diamond with a dark rim and a black letter i.",
+				"marker=forbidden&info=yes": "At the upper right of the shield is a small orange diamond with a dark rim and a black letter i."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Dark blue storm clouds cover the land, in heavy, swirling layers of navy and slate gray.",
+			"Thin streaks of rain fall through them, and a few faint, dark zigzag lines run across them.",
+			"Nothing of the land below shows through.",
+			{
+				"marker=object": "A gold question mark floats above the clouds."
 			}
 		]
 	}

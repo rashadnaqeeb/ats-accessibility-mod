@@ -171,7 +171,9 @@ namespace ATSAccessibility.Looks {
 
 		// An unopened glade under its mist, with the game's danger marker over it where it shows one.
 		private static string OfFog(GladeState glade) => LookBook.Get("shared/fog")?.Say(state =>
-			state != "marker" || !GameMB.EffectsService.DangerousGladeInfo.Value ? null
+			!GameMB.EffectsService.DangerousGladeInfo.Value ? null
+			: state == "info" ? YesNo(GameMB.EffectsService.GladeInfo.Value)
+			: state != "marker" ? null
 			: glade.dangerLevel >= DangerLevel.Forbidden ? "forbidden"
 			: glade.dangerLevel >= DangerLevel.Dangerous ? "dangerous" : "none");
 
@@ -236,14 +238,23 @@ namespace ATSAccessibility.Looks {
 
 		// ---- the world map and the Smoldering City ----
 
+		// The storm clouds over a hex not yet explored, with the question mark of what they hide.
 		// What stands on the hex, then the land.
-		private static string OfField(WorldField field) => Join(WorldFieldRenderer.Seen(field).Select(seen => {
+		private static string OfField(WorldField field) => Join(new[] { WorldFog(field) }.Concat(WorldFieldRenderer.Seen(field).Select(seen => {
 			switch (seen) {
 				case WorldSealModel seal: return Said("worldseals/" + seal.Name);
 				case BiomeModel biome: return Said("hexes/" + biome.Name);
 				default: return Of(seen);
 			}
-		}));
+		})));
+
+		private static string WorldFog(WorldField field) {
+			var pos = field.CubicPos;
+			if (WorldMB.WorldMapService.IsRevealed(pos, 1)) return null;
+			var world = MB.WorldStateService;
+			bool hidden = !world.HasSeal(pos) && (world.HasModifier(pos) || world.HasEvent(pos));
+			return LookBook.Get("shared/worldfog")?.Say(state => state == "marker" ? hidden ? "object" : "none" : null);
+		}
 
 		// The game's name of a structure, and of its part of the painted city.
 		private static readonly Dictionary<string, string> City = new Dictionary<string, string> {
