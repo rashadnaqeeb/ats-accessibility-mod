@@ -8,7 +8,6 @@
   "scanner.search.results": "Wyniki wyszukiwania",
   "scanner.search.no_match": "brak wyników: {query}",
   "scanner.prompt.cancelled": "anulowano",
-  "scanner.prompt.space": "spacja",
   "scanner.custom.default_name": "Własna {number}",
   "scanner.custom.title": "Własne kategorie skanera, {map}",
   "scanner.custom.add": "Dodaj kategorię",

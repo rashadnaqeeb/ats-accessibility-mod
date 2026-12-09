@@ -8,7 +8,6 @@
   "scanner.search.results": "검색 결과",
   "scanner.search.no_match": "일치 항목 없음: {query}",
   "scanner.prompt.cancelled": "취소됨",
-  "scanner.prompt.space": "공백",
   "scanner.custom.default_name": "사용자 지정 {number}",
   "scanner.custom.title": "사용자 지정 탐색기 범주, {map}",
   "scanner.custom.add": "범주 추가",

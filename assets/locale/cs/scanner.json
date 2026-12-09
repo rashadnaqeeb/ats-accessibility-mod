@@ -9,7 +9,6 @@
   "scanner.search.results": "Výsledky hledání",
   "scanner.search.no_match": "nenalezeno: {query}",
   "scanner.prompt.cancelled": "zrušeno",
-  "scanner.prompt.space": "mezera",
   "scanner.custom.default_name": "Vlastní {number}",
   "scanner.custom.title": "Vlastní kategorie skeneru, {map}",
   "scanner.custom.add": "Přidat kategorii",

@@ -8,7 +8,6 @@
   "scanner.search.results": "Suchergebnisse",
   "scanner.search.no_match": "kein Treffer für {query}",
   "scanner.prompt.cancelled": "abgebrochen",
-  "scanner.prompt.space": "Leerzeichen",
   "scanner.custom.default_name": "Eigene {number}",
   "scanner.custom.title": "Eigene Scanner-Kategorien, {map}",
   "scanner.custom.add": "Kategorie hinzufügen",

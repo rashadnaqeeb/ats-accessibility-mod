@@ -8,7 +8,6 @@
   "scanner.search.results": "Risultati della ricerca",
   "scanner.search.no_match": "nessun risultato per {query}",
   "scanner.prompt.cancelled": "annullato",
-  "scanner.prompt.space": "spazio",
   "scanner.custom.default_name": "Personale {number}",
   "scanner.custom.title": "Categorie personali dello scanner, {map}",
   "scanner.custom.add": "Aggiungi categoria",

@@ -8,7 +8,6 @@
   "scanner.search.results": "Resultados de búsqueda",
   "scanner.search.no_match": "sin coincidencias para {query}",
   "scanner.prompt.cancelled": "cancelado",
-  "scanner.prompt.space": "espacio",
   "scanner.custom.default_name": "Personalizada {number}",
   "scanner.custom.title": "Categorías personalizadas del escáner, {map}",
   "scanner.custom.add": "Agregar categoría",

@@ -87,7 +87,7 @@ All off by default. Under "Scanner" in the mod settings:
 - `Core/`: no Unity and no game types. `ScanNav` (the navigator, one method per key, each answers the line to speak), `ScanSnap` (builds the sorted list), `ScanSearch`, `ScanFavorites` (custom categories), `SquareGeometry`, and the interfaces in `ScanTypes.cs`. The test project compiles this folder. Anything added here must stay free of game types.
 - `MapScanner`: one per map, `Scanners.Settlement` and `Scanners.World`. Holds the navigator, registers the keys, speaks.
 - `Settlement/` and `World/`: the taxonomy and the backends of each map.
-- `ScanPromptScreen`: a line of typed text for the mod itself (the search, a name). `ScanCustomScreens`: the editor.
+- `ScanPromptScreen`: a line of typed text for the mod itself (the search, a name, a text setting). It stands the mod's keys down and reads the keyboard itself, with a caret, speaking as `TextEntry` does. `ScanCustomScreens`: the editor.
 - `ScannerSettings`, `ScanBeep`, `ScanPrefsStore`.
 
 ### Add a backend

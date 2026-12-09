@@ -8,7 +8,6 @@
   "scanner.search.results": "Результати пошуку",
   "scanner.search.no_match": "збігів немає: {query}",
   "scanner.prompt.cancelled": "скасовано",
-  "scanner.prompt.space": "пробіл",
   "scanner.custom.default_name": "Власна {number}",
   "scanner.custom.title": "Власні категорії сканера, {map}",
   "scanner.custom.add": "Додати категорію",

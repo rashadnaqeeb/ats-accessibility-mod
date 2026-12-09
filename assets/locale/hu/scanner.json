@@ -8,7 +8,6 @@
   "scanner.search.results": "Keresési találatok",
   "scanner.search.no_match": "nincs találat: {query}",
   "scanner.prompt.cancelled": "elvetve",
-  "scanner.prompt.space": "szóköz",
   "scanner.custom.default_name": "{number}. egyéni",
   "scanner.custom.title": "Egyéni pásztázókategóriák, {map}",
   "scanner.custom.add": "Kategória hozzáadása",

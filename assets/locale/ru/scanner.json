@@ -8,7 +8,6 @@
   "scanner.search.results": "Результаты поиска",
   "scanner.search.no_match": "не найдено: {query}",
   "scanner.prompt.cancelled": "отменено",
-  "scanner.prompt.space": "пробел",
   "scanner.custom.default_name": "Своя {number}",
   "scanner.custom.title": "Свои категории сканера, {map}",
   "scanner.custom.add": "Добавить категорию",

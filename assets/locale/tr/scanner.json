@@ -8,7 +8,6 @@
   "scanner.search.results": "Arama sonuçları",
   "scanner.search.no_match": "eşleşme yok: {query}",
   "scanner.prompt.cancelled": "iptal edildi",
-  "scanner.prompt.space": "boşluk",
   "scanner.custom.default_name": "Özel {number}",
   "scanner.custom.title": "Özel tarayıcı kategorileri, {map}",
   "scanner.custom.add": "Kategori ekle",

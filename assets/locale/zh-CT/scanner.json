@@ -8,7 +8,6 @@
   "scanner.search.results": "搜尋結果",
   "scanner.search.no_match": "找不到 {query}",
   "scanner.prompt.cancelled": "已取消",
-  "scanner.prompt.space": "空格",
   "scanner.custom.default_name": "自訂 {number}",
   "scanner.custom.title": "自訂掃描器類別，{map}",
   "scanner.custom.add": "新增類別",

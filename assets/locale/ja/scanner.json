@@ -8,7 +8,6 @@
   "scanner.search.results": "検索結果",
   "scanner.search.no_match": "{query}に該当なし",
   "scanner.prompt.cancelled": "キャンセル",
-  "scanner.prompt.space": "スペース",
   "scanner.custom.default_name": "カスタム {number}",
   "scanner.custom.title": "スキャナーのカスタムカテゴリ、{map}",
   "scanner.custom.add": "カテゴリを追加",

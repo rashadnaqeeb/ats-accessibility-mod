@@ -14,7 +14,6 @@
 	"scanner.search.results": "Search results",
 	"scanner.search.no_match": "no match for {query}",
 	"scanner.prompt.cancelled": "cancelled",
-	"scanner.prompt.space": "space",
 
 
 	"scanner.custom.default_name": "Custom {number}",

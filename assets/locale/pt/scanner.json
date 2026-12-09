@@ -9,7 +9,6 @@
   "scanner.search.results": "Resultados da busca",
   "scanner.search.no_match": "nenhum resultado para {query}",
   "scanner.prompt.cancelled": "cancelado",
-  "scanner.prompt.space": "espaço",
   "scanner.custom.default_name": "Personalizada {number}",
   "scanner.custom.title": "Categorias personalizadas do scanner, {map}",
   "scanner.custom.add": "Adicionar categoria",

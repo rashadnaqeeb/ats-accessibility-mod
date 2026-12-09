@@ -8,7 +8,6 @@
   "scanner.search.results": "ผลการค้นหา",
   "scanner.search.no_match": "ไม่พบ {query}",
   "scanner.prompt.cancelled": "ยกเลิกแล้ว",
-  "scanner.prompt.space": "เว้นวรรค",
   "scanner.custom.default_name": "กำหนดเอง {number}",
   "scanner.custom.title": "หมวดหมู่ตัวสแกนที่กำหนดเอง, {map}",
   "scanner.custom.add": "เพิ่มหมวดหมู่",
