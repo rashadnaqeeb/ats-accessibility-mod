@@ -39,14 +39,18 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				BuildingCategoryModel category = slot.GetModel();
 				if (category == null) continue;
-				bool open = false;
+				bool open = false, expanded = false;
 				foreach (BuildingModel model in buildings) {
 					// What the game's own list shows for the category (BuildingsSmallListTooltip.ShouldShow).
 					if (model.category != category || !construction.ShouldShowInShop(model)) continue;
 					if (!open) {
-						b.BeginGroup(ControlId.Referenced(category, "settlement:build:category:" + category.Name),
-							GraphNodes.Group(() => category.displayName.Text, searchInside: true));
+						var id = ControlId.Referenced(category, "settlement:build:category:" + category.Name);
+						b.BeginGroup(id, GraphNodes.Group(() => category.displayName.Text, searchInside: true));
 						open = true;
+						// A closed category shows no buildings: they are not built at all, as the HUD
+						// is built several times a second. A search builds them all (RenderAll).
+						expanded = b.IsExpanded(id);
+						if (!expanded) break;
 					}
 					b.AddItem(ControlId.Referenced(model, "settlement:build:" + model.Name), Node(model, slot));
 				}

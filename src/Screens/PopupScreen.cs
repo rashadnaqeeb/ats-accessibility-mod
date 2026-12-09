@@ -83,8 +83,9 @@ namespace ATSAccessibility.Screens {
 		protected sealed override T Resolve() => Locate();
 
 		protected sealed override T Locate() {
-			foreach (var popup in PopupScreens.Shown)
-				if (popup is T mine) return mine;
+			var shown = PopupScreens.Shown;
+			for (int i = 0; i < shown.Count; i++) // by index: a foreach would box an enumerator, 65 times a frame
+				if (shown[i] is T mine) return mine;
 			return null;
 		}
 

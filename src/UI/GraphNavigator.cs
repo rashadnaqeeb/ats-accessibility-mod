@@ -157,11 +157,15 @@ namespace ATSAccessibility.UI {
 			_quietLanding = quiet ? id : null;
 		}
 
-		// Idle-rebuild throttle (see EnsureFocus): full immediate-mode rebuilds only every Nth frame.
-		private int _lastIdleRender;
+		// Idle-rebuild throttle (see EnsureFocus): full immediate-mode rebuilds only every so often.
+		private float _lastIdleRender = float.MinValue;
 		// Set by Attach: the next EnsureFocus renders and announces whatever the idle throttle says.
 		private bool _renderDue = true;
-		private const int IdleRenderEvery = 6; // ~100ms at 60fps
+		// Seconds. A rebuild of a big screen (the settlement HUD) makes a few hundred KB of garbage,
+		// and the collections that garbage brings are the mod's worst stutters: at 0.1 seconds the HUD
+		// alone forced one every few seconds. Structure changes the player did not make are heard
+		// up to this late; a key press rebuilds at once.
+		private const float IdleRenderEvery = 0.5f;
 
 		// A FocusStop request, applied by EnsureFocus at the next render that has content, like
 		// _pendingFocus: it resolves to the stop's landing node (remembered, else selected, else first)
@@ -294,16 +298,17 @@ namespace ATSAccessibility.UI {
 			// flips, none of which need 60Hz. A full screen.Build each frame costs milliseconds and
 			// garbage-collector churn on big tables. On throttled frames
 			// still watch the focused node's live parts against the cached render (closures read live
-			// game state, so value flips are caught at full rate; only structure lags ~100ms).
+			// game state, so value flips are caught at full rate; only structure lags, by IdleRenderEvery).
 			bool asked = _pendingFocus != null || _pendingStop != null;
 			bool mustRender = _renderDue || (!BuildFailing && (_state.CurKey == null || _pendingFocus != null || _pendingStop != null));
 			_renderDue = false;
-			if (!mustRender && UnityEngine.Time.frameCount - _lastIdleRender < IdleRenderEvery) {
+			float now = UnityEngine.Time.unscaledTime;
+			if (!mustRender && now - _lastIdleRender < IdleRenderEvery) {
 				var cached = _graph.CurrentNode;
 				if (cached != null) WatchLive(cached);
 				return;
 			}
-			_lastIdleRender = UnityEngine.Time.frameCount;
+			_lastIdleRender = now;
 
 			if (_state.CurKey == null && _pendingFocus == null && _pendingStop == null) {
 				// Unfocused screens (the map has the keyboard) stay unfocused until Tab seats a cursor.

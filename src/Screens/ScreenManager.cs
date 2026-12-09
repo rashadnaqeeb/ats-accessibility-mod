@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Linq;
 
 namespace ATSAccessibility.Screens {
 	/// <summary>
@@ -44,10 +43,19 @@ namespace ATSAccessibility.Screens {
 		/// screen's deepest child), then outward and down to the base screen. The input layer walks this
 		/// order, so a deeper screen's categories shadow a shallower one's.</summary>
 		public static IEnumerable<Screen> FocusedFirst() {
+			var into = new List<Screen>();
+			FocusedFirst(into);
+			return into;
+		}
+
+		/// <summary><see cref="FocusedFirst()"/> into a list the caller keeps, which is cleared
+		/// first: it is asked every frame, and must not make garbage.</summary>
+		public static void FocusedFirst(List<Screen> into) {
+			into.Clear();
 			for (int i = _stack.Count - 1; i >= 0; i--) {
-				var chain = new List<Screen>();
-				for (var s = _stack[i]; s != null; s = s.ActiveChild) chain.Add(s); // outer to deepest
-				for (int j = chain.Count - 1; j >= 0; j--) yield return chain[j];    // deepest to outer
+				int start = into.Count;
+				for (var s = _stack[i]; s != null; s = s.ActiveChild) into.Add(s); // outer to deepest
+				into.Reverse(start, into.Count - start);                             // deepest to outer
 			}
 		}
 
@@ -147,9 +155,10 @@ namespace ATSAccessibility.Screens {
 		/// so screens on the same layer keep their registration order. A screen whose IsActive or
 		/// Layer throws counts as inactive this frame.</summary>
 		private static List<Screen> Resolve() {
-			var active = new List<Screen>();
+			var active = _desired;
+			active.Clear();
+			_layers.Clear();
 			if (SafeSuspended()) return active;
-			var layers = new Dictionary<Screen, int>();
 			int floor = SafeFloor();
 			_underFloor.Clear();
 			for (int i = 0; i < _registered.Count; i++) {
@@ -163,12 +172,24 @@ namespace ATSAccessibility.Screens {
 					continue;
 				}
 				if (layer < floor) { _underFloor.Add(s); continue; } // still showing, only standing aside
-				{
-					active.Add(s);
-					layers[s] = layer;
-				}
+				// Insertion keeps the sort stable: after every screen of the same layer or lower.
+				int at = active.Count;
+				while (at > 0 && _layers[at - 1] > layer) at--;
+				active.Insert(at, s);
+				_layers.Insert(at, layer);
 			}
-			return active.OrderBy(s => layers[s]).ToList();
+			return active;
+		}
+
+		// Resolve's answer, kept from frame to frame so the poll makes no garbage, and its layers.
+		private static readonly List<Screen> _desired = new List<Screen>();
+		private static readonly List<int> _layers = new List<int>();
+
+		private static bool SameAsStack(List<Screen> desired) {
+			if (desired.Count != _stack.Count) return false;
+			for (int i = 0; i < desired.Count; i++)
+				if (!ReferenceEquals(desired[i], _stack[i])) return false;
+			return true;
 		}
 
 		// Screens that are showing but stand aside under the floor this frame. One that leaves the
@@ -226,6 +247,8 @@ namespace ATSAccessibility.Screens {
 		// The new stack is committed even when a hook throws, so the same screens never pop or push
 		// again next frame.
 		private static void ApplyDiff(List<Screen> desired) {
+			if (SameAsStack(desired)) return;
+			desired = new List<Screen>(desired); // Resolve's list is reused next frame
 			try {
 				for (int i = _stack.Count - 1; i >= 0; i--)
 					if (!desired.Contains(_stack[i])) { var s = _stack[i]; Safe(() => PopTree(s), s, "pop"); }
@@ -278,13 +301,35 @@ namespace ATSAccessibility.Screens {
 		// a frame, so one key plays one sound however many windows it opens or closes. A window that
 		// went only because what it stood on went (a loading screen, the map) is silent.
 		private static void WindowSounds() {
-			var windows = FocusedFirst().Where(s => s.IsModWindow).ToList();
+			FocusedFirst(_focusedNow);
+			var windows = _windowsSpare;
+			windows.Clear();
+			foreach (var s in _focusedNow)
+				if (s.IsModWindow) windows.Add(s);
 			var before = _windows;
 			_windows = windows;
-			if (windows.Except(before).Any())
+			_windowsSpare = before;
+			if (AnyNotIn(windows, before))
 				Eremite.MB.SoundsManager.PlaySoundEffect(Eremite.MB.Sounds.PopupShow);
-			else if (!SafeSuspended() && before.Except(windows).Any(s => s.OpenedFrom == null || FocusedFirst().Contains(s.OpenedFrom)))
+			else if (!SafeSuspended() && AnyClosedAlone(before, windows))
 				Eremite.MB.SoundsManager.PlayButtonSound();
+		}
+
+		// The lists WindowSounds swaps from frame to frame, so it makes no garbage.
+		private static List<Screen> _windowsSpare = new List<Screen>();
+		private static readonly List<Screen> _focusedNow = new List<Screen>();
+
+		private static bool AnyNotIn(List<Screen> these, List<Screen> those) {
+			foreach (var s in these)
+				if (!those.Contains(s)) return true;
+			return false;
+		}
+
+		// A window that closed by itself: it was not opened from a screen that has gone too.
+		private static bool AnyClosedAlone(List<Screen> before, List<Screen> now) {
+			foreach (var s in before)
+				if (!now.Contains(s) && (s.OpenedFrom == null || _focusedNow.Contains(s.OpenedFrom))) return true;
+			return false;
 		}
 
 		/// <summary>Run one screen hook, logging a throw instead of letting it escape the tick. Also
@@ -304,6 +349,9 @@ namespace ATSAccessibility.Screens {
 			for (int i = _stack.Count - 1; i >= 0; i--) PopTree(_stack[i]);
 			_stack = new List<Screen>();
 			_windows = new List<Screen>();
+			_windowsSpare = new List<Screen>();
+			_desired.Clear();
+			_layers.Clear();
 			_registered.Clear();
 			_focused = null;
 			ReturningFromChild = false;

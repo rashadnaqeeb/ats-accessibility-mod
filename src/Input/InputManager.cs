@@ -118,14 +118,17 @@ namespace ATSAccessibility.Input {
 		// exactly as if UI had bound them: typing S searches and does not
 		// also fire a map shortcut on S. Global ranks last unless a screen lists it, so the rule
 		// covers it too. Everything else (punctuation, digits, any key with a modifier) is untouched.
+		private static readonly List<ATSAccessibility.Screens.Screen> _focused = new List<ATSAccessibility.Screens.Screen>();
+
 		private static void RebuildLive() {
 			_activeCats.Clear();
 			if (FocusMode.Active) {
-				foreach (var screen in ATSAccessibility.Screens.ScreenManager.FocusedFirst()) {
+				ATSAccessibility.Screens.ScreenManager.FocusedFirst(_focused);
+				foreach (var screen in _focused) {
 					var cats = screen.InputCategories;
 					if (cats != null)
-						foreach (var c in cats)
-							if (!_activeCats.Contains(c)) _activeCats.Add(c);
+						for (int k = 0; k < cats.Count; k++) // by index: no boxed enumerator every frame
+							if (!_activeCats.Contains(cats[k])) _activeCats.Add(cats[k]);
 					if (screen.Exclusive) break;
 				}
 				var anywhere = LoadedMap();
@@ -176,7 +179,8 @@ namespace ATSAccessibility.Input {
 			int rank = _activeCats.Count;
 			foreach (var a in _actions) {
 				if (a.Category != jump.Value) continue;
-				foreach (var b in a.Bindings) {
+				for (int j = 0; j < a.Bindings.Count; j++) { // by index: no boxed enumerator every frame
+					var b = a.Bindings[j];
 					if (!(b is KeyboardBinding kb) || !kb.Shift || kb.Ctrl || kb.Alt) continue;
 					if (kb.Key < UnityEngine.InputSystem.Key.A || kb.Key > UnityEngine.InputSystem.Key.Z) continue;
 					if (_chordRank.ContainsKey(b.Chord)) continue;

@@ -148,6 +148,13 @@ namespace ATSAccessibility {
 
 		private static void Stage(string what, Action run) {
 			try {
+#if DEBUG
+				if (Dev.AllocMeter.On) {
+					if (what == "hitches") Dev.AllocMeter.Frame();
+					Dev.AllocMeter.Stage(what, run);
+					return;
+				}
+#endif
 				run();
 			} catch (Exception e) {
 				string message = e.GetType().Name + ": " + e.Message;
