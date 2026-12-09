@@ -55,7 +55,6 @@
     "other": "{name}, 중첩 {count}"
   },
   "settlement.species.all": "모든 종족",
-  "settlement.species.col.housing": "빈 주거 자리",
   "settlement.species.row": "결의 {resolve}, 주민 {population}명, 가용 {free}명",
   "settlement.species.row.homeless": "노숙자 {homeless}명",
   "settlement.species.leaving": "떠나는 중",

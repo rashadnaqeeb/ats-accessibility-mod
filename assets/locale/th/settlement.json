@@ -55,7 +55,6 @@
     "other": "{name}, สแตก {count}"
   },
   "settlement.species.all": "ทุกเผ่าพันธุ์",
-  "settlement.species.col.housing": "ที่อยู่อาศัยว่าง",
   "settlement.species.row": "กำลังใจ {resolve}, ชาวบ้าน {population} คน, ว่าง {free} คน",
   "settlement.species.row.homeless": "ไร้บ้าน {homeless} คน",
   "settlement.species.leaving": "กำลังจากไป",

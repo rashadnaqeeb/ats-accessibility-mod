@@ -59,7 +59,6 @@
   },
   "settlement.species.name": "Gatunki",
   "settlement.species.all": "Wszystkie gatunki",
-  "settlement.species.col.housing": "Wolne miejsca w domach",
   "settlement.species.row": "Determinacja {resolve}, mieszkańcy {population}, wolni {free}",
   "settlement.species.row.homeless": "bezdomni {homeless}",
   "settlement.species.leaving": "odchodzą",

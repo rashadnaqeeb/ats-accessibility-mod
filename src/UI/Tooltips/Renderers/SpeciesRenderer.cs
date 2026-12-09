@@ -91,7 +91,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		// What the species panel draws on a need's icon: the resolve it gives now, and how much there
 		// is of what meets it.
-		private static string NeedLine(RaceModel race, NeedModel need) {
+		internal static string NeedLine(RaceModel race, NeedModel need) {
 			string line = Loc.T("tooltips.species.need_met", new {
 				need = need.DisplayName,
 				count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),

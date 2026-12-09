@@ -56,7 +56,6 @@
     "other": "{name}, {count} veces"
   },
   "settlement.species.all": "Todas las especies",
-  "settlement.species.col.housing": "Vivienda libre",
   "settlement.species.row": "determinación {resolve}, aldeanos {population}, libres {free}",
   "settlement.species.row.homeless": "sin vivienda {homeless}",
   "settlement.species.leaving": "se van",

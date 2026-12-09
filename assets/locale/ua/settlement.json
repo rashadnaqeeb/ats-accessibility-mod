@@ -58,7 +58,6 @@
     "many": "{name}, {count} разів"
   },
   "settlement.species.all": "Усі раси",
-  "settlement.species.col.housing": "Вільне житло",
   "settlement.species.row": "настрій {resolve}, поселенців {population}, вільних {free}",
   "settlement.species.row.homeless": "бездомних {homeless}",
   "settlement.species.leaving": "залишають поселення",

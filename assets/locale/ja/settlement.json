@@ -55,8 +55,6 @@
     "other": "{name}、スタック {count}"
   },
   "settlement.species.all": "全ての種族",
-  "settlement.species.col.free": "手すきの労働者",
-  "settlement.species.col.housing": "住居の空き",
   "settlement.species.row": "士気 {resolve}、住民 {population}人、手すき {free}人",
   "settlement.species.row.homeless": "ホームレス {homeless}人",
   "settlement.species.leaving": "離脱中",

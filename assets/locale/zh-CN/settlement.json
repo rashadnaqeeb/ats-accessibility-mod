@@ -55,7 +55,6 @@
     "other": "{name}，{count} 层"
   },
   "settlement.species.all": "所有物种",
-  "settlement.species.col.housing": "空余住所",
   "settlement.species.row": "满意度 {resolve}，{population} 名村民，{free} 名可用",
   "settlement.species.row.homeless": "{homeless} 名无家可归",
   "settlement.species.leaving": "正在离开",

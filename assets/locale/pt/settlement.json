@@ -56,7 +56,6 @@
     "other": "{name}, {count} vezes"
   },
   "settlement.species.all": "Todas as espécies",
-  "settlement.species.col.housing": "Moradia livre",
   "settlement.species.row": "Determinação {resolve}, aldeões {population}, livres {free}",
   "settlement.species.row.homeless": "sem teto {homeless}",
   "settlement.species.leaving": "indo embora",

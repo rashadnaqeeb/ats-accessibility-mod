@@ -94,6 +94,23 @@ namespace ATSAccessibility.UI {
 			return this;
 		}
 
+		/// <summary>One row whose cells are nodes of their own: what the text cells of the other
+		/// <see cref="Row(NodeVtable, object, Func{string}[])"/> can't have, such as details on Space.
+		/// A null cell leaves its column empty. Each cell stays a value the player reads, not one
+		/// they change.</summary>
+		public GraphSheet Row(NodeVtable primary, object rowRef, NodeVtable[] cells) {
+			BeginRow(primary, rowRef);
+			if (cells != null)
+				for (int i = 0; i < cells.Length; i++) {
+					var cell = cells[i];
+					if (cell == null) continue;
+					if (cell.SearchText == null) cell.SearchText = _rowName;
+					EmitCell(cell, i + 1);
+				}
+			WireVertical();
+			return this;
+		}
+
 		private void BeginRow(NodeVtable primary, object rowRef) {
 			_rowRef = rowRef;
 			_row++;

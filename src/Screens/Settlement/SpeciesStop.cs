@@ -1,5 +1,6 @@
 using ATSAccessibility.UI.Tooltips.Renderers;
 using System;
+using System.Collections.Generic;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -11,21 +12,27 @@ using Eremite.View.HUD;
 namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// The HUD's fourth stop: the species living in the settlement. A table with a row for each
-	/// species slot the HUD shows and the columns of the HUD's own counters and tooltips: resolve,
-	/// where resolve is heading, the resolve that gives reputation, population, free workers,
-	/// homeless, and free places in the species' own houses. A last row has the settlement's
-	/// totals. Space on a species reads its details: needs, resolve effects and the rest.
+	/// species slot the HUD shows. Right goes along the row, each cell saying what it is: resolve
+	/// as V reads it, the villagers, free places in the species' own houses, then a cell for each
+	/// need with the numbers the species panel draws on its icon (<see cref="SpeciesNeeds"/>).
+	/// Then a row of the settlement's totals and a row of the needs two or more species share,
+	/// those under the species' own needs. Space on a species reads its details, on a need the
+	/// need's.
 	///
 	/// Under the table is the one thing here the player changes: which species is favoured. Each
 	/// line is the favouring button of that species' panel. The button lives inside the panel, so
 	/// when the panel is closed Enter opens it first, with the HUD's own button for that, and then
-	/// clicks. Under the switches are the needs, in <see cref="SpeciesNeeds"/>.
+	/// clicks.
 	/// </summary>
 	internal static class SpeciesStop {
 		public const string Key = "species";
 
-		// The row of the totals has no game object of its own.
+		// The rows of the totals and of the shared needs have no game object of their own.
 		private static readonly object TotalsRow = new object();
+		private static readonly object SharedRow = new object();
+
+		// The cells every species' row has before its needs: resolve, villagers, housing.
+		private const int Fixed = 3;
 
 		public static void Build(GraphBuilder b) {
 			var hud = HudViews.Get<RacesHUD>();
@@ -35,55 +42,50 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (Present(slot)) { any = true; break; }
 			if (!any) return;
 
-			var villagers = GameMB.VillagersService;
-			var resolve = GameMB.ResolveService;
+			var races = new List<RaceModel>();
+			foreach (RacesHUDSlot slot in hud.slots)
+				if (Present(slot)) races.Add(slot.GetRaceModel());
+			var shared = SpeciesNeeds.Shared(races);
+
+			// Every cell says what it is, so the columns have no headers: there are as many as the
+			// longest row has cells.
+			int width = Fixed + shared.Count;
+			foreach (RaceModel race in races) width = Math.Max(width, Fixed + SpeciesNeeds.Of(race).Count);
 			var sheet = new GraphSheet(b, "settlement:species:");
-			sheet.Region(Loc.T("settlement.species.name"), new[] {
-				Loc.T("settlement.species.col.resolve"),
-				Loc.T("settlement.species.col.target"),
-				Loc.T("settlement.species.col.threshold"),
-				Loc.T("settlement.species.col.population"),
-				Loc.T("settlement.species.col.free"),
-				Loc.T("settlement.species.col.homeless"),
-				Loc.T("settlement.species.col.housing"),
-			});
-			foreach (RacesHUDSlot slot in hud.slots) {
-				if (!Present(slot)) continue;
-				RaceModel race = slot.GetRaceModel();
+			sheet.Region(Loc.T("settlement.species.name"), new string[width]);
+			foreach (RaceModel race in races) {
 				string name = race.Name;
-				sheet.Row(Species(race), race,
-					() => resolve.GetRoundedResolveFor(name).ToString(),
-					() => resolve.GetTargetResolveFor(name).ToString(),
-					// The game writes a dash while resolve gives no reputation.
-					() => GameMB.EffectsService.IsReputationFromResolveBlocked() ? null : resolve.GetMinResolveForReputation(name).ToString(),
-					() => villagers.GetRaceAmount(name).ToString(),
-					() => villagers.GetDefaultProfessionAmount(name).ToString(),
-					() => villagers.GetHomelessAmount(name).ToString(),
-					() => Housing(tip => tip.CalculateRacialHousingLeft(race, onlyFinished: true), tip => tip.CalculateRacialHousingLeft(race, onlyFinished: false)));
+				var cells = new List<NodeVtable> {
+					GraphNodes.Text(() => Resolve(name)),
+					GraphNodes.Text(() => Villagers(name)),
+					GraphNodes.Text(() => SpeciesHousing(race)),
+				};
+				cells.AddRange(SpeciesNeeds.Cells(race));
+				sheet.Row(Species(race), race, cells.ToArray());
 			}
 			// The totals the HUD shows over the species, and the free places in houses anyone can
 			// live in, from the housing tooltip.
 			var totals = HudViews.Get<RacesStatsHUD>();
 			if (totals != null && GraphBuilderControls.Shown(totals))
-				sheet.Row(GraphNodes.Text(() => Loc.T("settlement.species.all")), TotalsRow,
-					null, null, null,
-					() => villagers.VillagerCount.ToString(),
-					() => villagers.GetDefaultProfessionAmount().ToString(),
-					() => villagers.GetHomelessAmount().ToString(),
+				sheet.Row(GraphNodes.Text(() => Loc.T("settlement.species.all")), TotalsRow, new[] {
+					null,
+					GraphNodes.Text(() => Villagers(null)),
 					// Only the houses any species can live in: the species' own are in the rows above.
-					() => Loc.T("settlement.species.housing.basic", new {
+					GraphNodes.Text(() => Loc.T("settlement.species.housing.basic", new {
 						places = Housing(tip => tip.CalculateBasicHousingLeft(onlyFinished: true), tip => tip.CalculateBasicHousingLeft(onlyFinished: false)),
-					}));
+					})),
+				});
+			// The needs that species share, lined up under the species' own needs.
+			if (shared.Count > 0) {
+				var cells = new NodeVtable[Fixed + shared.Count];
+				for (int i = 0; i < shared.Count; i++) cells[Fixed + i] = SpeciesNeeds.SharedCell(shared[i].Key, shared[i].Value);
+				sheet.Row(GraphNodes.Text(() => Loc.T("settlement.species.needs.shared")), SharedRow, cells);
+			}
 			// The favouring switches are rows of the same sheet, so Down leads into them from any
 			// column of the table.
 			sheet.Region(Loc.T("settlement.species.favoring"));
-			var races = new System.Collections.Generic.List<RaceModel>();
 			foreach (RacesHUDSlot slot in hud.slots)
-				if (Present(slot)) {
-					Favoring(sheet, slot);
-					races.Add(slot.GetRaceModel());
-				}
-			SpeciesNeeds.Build(sheet, races);
+				if (Present(slot)) Favoring(sheet, slot);
 			sheet.Finish();
 			b.SetRegion(null);
 		}
@@ -114,6 +116,42 @@ namespace ATSAccessibility.Screens.Settlement {
 			node.With(new NodeAnnouncement(() => GameMB.ResolveService.IsFavored(name) ? Loc.T("settlement.species.favored") : null, live: true));
 			node.OnDetails = Details.Of(race);
 			return node;
+		}
+
+		// Resolve as V says it: the resolve that gives reputation, and where resolve is heading.
+		private static string Resolve(string name) {
+			var resolve = GameMB.ResolveService;
+			int current = resolve.GetRoundedResolveFor(name), target = resolve.GetTargetResolveFor(name);
+			// The game writes a dash for the threshold while resolve gives no reputation.
+			string line = GameMB.EffectsService.IsReputationFromResolveBlocked()
+				? Loc.T("settlement.species.cell.resolve.unrewarded", new { resolve = current })
+				: Loc.T("settlement.species.cell.resolve", new { resolve = current, threshold = resolve.GetMinResolveForReputation(name) });
+			return Spoken.Join(line,
+				target > current ? Loc.T("settlement.readout.species.rising", new { target })
+					: target < current ? Loc.T("settlement.readout.species.falling", new { target }) : null);
+		}
+
+		// The species' villagers, or with no species all of them: how many, how many are free, and
+		// how many have no home.
+		private static string Villagers(string name) {
+			var villagers = GameMB.VillagersService;
+			int homeless = name != null ? villagers.GetHomelessAmount(name) : villagers.GetHomelessAmount();
+			return Spoken.Join(Loc.T("settlement.species.cell.villagers", new {
+					population = name != null ? villagers.GetRaceAmount(name) : villagers.VillagerCount,
+					free = name != null ? villagers.GetDefaultProfessionAmount(name) : villagers.GetDefaultProfessionAmount(),
+				}),
+				homeless > 0 ? Loc.T("settlement.species.row.homeless", new { homeless }) : null);
+		}
+
+		// Free places in the species' own houses.
+		private static string SpeciesHousing(RaceModel race) {
+			var tooltip = MB.TooltipsService.Get<HousingHUDTooltip>();
+			if (tooltip == null) return null;
+			int ready = tooltip.CalculateRacialHousingLeft(race, onlyFinished: true);
+			int building = tooltip.CalculateRacialHousingLeft(race, onlyFinished: false) - ready;
+			return building > 0
+				? Loc.T("settlement.species.cell.housing.building", new { ready, building })
+				: Loc.T("settlement.species.cell.housing", new { ready });
 		}
 
 		// Free places as the housing tooltip writes them: those in finished houses, and those in
