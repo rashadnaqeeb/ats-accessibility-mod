@@ -15,8 +15,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// species slot the HUD shows. Right goes along the row, each cell saying what it is: resolve
 	/// as V reads it, the villagers with free places in the species' own houses, the favouring
 	/// switch, then a cell for each need with the numbers the species panel draws on its icon
-	/// (<see cref="SpeciesNeeds"/>). Then a row of the settlement's totals and a row of the needs
-	/// two or more species share, those under the species' own needs. Space on a species reads
+	/// (<see cref="SpeciesNeeds"/>). Then a row of the needs two or more species share, those under
+	/// the species' own needs, and a last line of the settlement's totals. Space on a species reads
 	/// its details, on a need the need's.
 	///
 	/// The favouring switch is the one thing here the player changes, and the one exception to
@@ -28,8 +28,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	internal static class SpeciesStop {
 		public const string Key = "species";
 
-		// The rows of the totals and of the shared needs have no game object of their own.
-		private static readonly object TotalsRow = new object();
+		// The row of the shared needs has no game object of its own.
 		private static readonly object SharedRow = new object();
 
 		// The cells every species' row has before its needs: resolve, villagers, favouring.
@@ -69,19 +68,16 @@ namespace ATSAccessibility.Screens.Settlement {
 				cells.AddRange(SpeciesNeeds.Cells(race));
 				sheet.Row(Species(race), race, cells.ToArray());
 			}
-			// The totals the HUD shows over the species.
-			var totals = HudViews.Get<RacesStatsHUD>();
-			if (totals != null && GraphBuilderControls.Shown(totals))
-				sheet.Row(GraphNodes.Text(() => Loc.T("settlement.species.all")), TotalsRow, new[] {
-					null,
-					GraphNodes.Text(() => Villagers(null)),
-				});
 			// The needs that species share, lined up under the species' own needs.
 			if (shared.Count > 0) {
 				var cells = new NodeVtable[Fixed + shared.Count];
 				for (int i = 0; i < shared.Count; i++) cells[Fixed + i] = SpeciesNeeds.SharedCell(shared[i].Key, shared[i].Value);
 				sheet.Row(GraphNodes.Text(() => Loc.T("settlement.species.needs.shared")), SharedRow, cells);
 			}
+			// The totals the HUD shows over the species, last and on one line.
+			var totals = HudViews.Get<RacesStatsHUD>();
+			if (totals != null && GraphBuilderControls.Shown(totals))
+				sheet.Line(GraphNodes.Text(() => Spoken.Join(Loc.T("settlement.species.all"), Villagers(null))));
 			sheet.Finish();
 			b.SetRegion(null);
 		}
