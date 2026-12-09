@@ -19,6 +19,8 @@ namespace ATSAccessibility.Audio {
 	/// stacked), and can be stopped. Buffers are uploaded once and kept until <see cref="Dispose"/>.
 	/// </summary>
 	internal static class Cues {
+		private const float MasterGain = 0.5f;
+
 		private static AudioDevice _device;
 		private static uint _space, _bus;
 		private static bool _tried;
@@ -36,7 +38,9 @@ namespace ATSAccessibility.Audio {
 		private static void Open() {
 			_tried = true;
 			try {
-				var device = AudioDevice.Open(new DeviceConfig { MasterGain = 1f });
+				// Half: Loadstar plays past the game's own volume settings, and at full gain the cues
+				// were far louder than through Unity. A footstep slider at 100 is now what 50 was.
+				var device = AudioDevice.Open(new DeviceConfig { MasterGain = MasterGain });
 				_space = device.CreateSpace(SpaceMode.Planar, 1f, 1f);
 				device.SetListener(_space, new Vec3(0, 0, 0), new Vec3(0, 0, -1), new Vec3(0, 1, 0));
 				// No distance model: every cue sits on the listener and carries its own gain.
