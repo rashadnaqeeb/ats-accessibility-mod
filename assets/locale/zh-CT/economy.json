@@ -58,15 +58,10 @@
   "economy.consumption.impact": "目前影響 {current}，最大影響 {max}",
   "economy.consumption.not_needed": "沒有此需求",
   "economy.consumption.switched": "{state}，{impact}",
-  "economy.trends.changes": "{good}，增減",
-  "economy.trends.window.ten_seconds": "最近10秒",
   "economy.trends.window.minute": "最近1分鐘",
   "economy.trends.window.five_minutes": "最近5分鐘",
   "economy.trends.net": "淨變化 {amount}",
   "economy.trends.no_changes": "沒有變化",
-  "economy.trends.recent": "{good}，最近5分鐘",
-  "economy.trends.history": "{good}，最近30分鐘",
-  "economy.trends.range": "最高 {max}，最低 {min}",
   "economy.trends.latest": "最新",
   "economy.trends.ago.seconds": "{seconds}秒前",
   "economy.trends.ago.minutes": {
@@ -75,8 +70,6 @@
   "economy.trends.ago.both": {
     "other": "{minutes}分{seconds}秒前"
   },
-  "economy.trends.picked": "已選擇，變化：{count}",
-  "economy.trends.period": "變化，{time}",
   "economy.recipes.save": "儲存限額",
   "economy.recipes.saved": "限額已儲存",
   "economy.recipes.load": "載入限額",
@@ -112,6 +105,5 @@
   "economy.payments.auto_none": "無",
   "economy.payments.auto": "自動付款",
   "economy.stored": "庫存 {amount}",
-  "economy.trends.period_count": "總計：{count}",
   "economy.recipes.reserve_amount": "{name}數量"
 }

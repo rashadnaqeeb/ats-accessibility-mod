@@ -59,15 +59,10 @@
   "economy.consumption.not_needed": "немає такої потреби",
   "economy.consumption.switched": "{state}, {impact}",
   "economy.trends.goods": "Товари",
-  "economy.trends.changes": "{good}, надходження та витрати",
-  "economy.trends.window.ten_seconds": "Останні 10 секунд",
   "economy.trends.window.minute": "Остання хвилина",
   "economy.trends.window.five_minutes": "Останні 5 хвилин",
   "economy.trends.net": "підсумок {amount}",
   "economy.trends.no_changes": "без змін",
-  "economy.trends.recent": "{good}, останні 5 хвилин",
-  "economy.trends.history": "{good}, останні 30 хвилин",
-  "economy.trends.range": "Найбільше {max}, найменше {min}",
   "economy.trends.latest": "Зараз",
   "economy.trends.ago.seconds": "{seconds} секунд тому",
   "economy.trends.ago.minutes": {
@@ -80,8 +75,6 @@
     "few": "{minutes} хвилини {seconds} секунд тому",
     "many": "{minutes} хвилин {seconds} секунд тому"
   },
-  "economy.trends.picked": "вибрано, змін: {count}",
-  "economy.trends.period": "Зміни, {time}",
   "economy.recipes.save": "Зберегти обмеження",
   "economy.recipes.saved": "Обмеження збережено",
   "economy.recipes.load": "Завантажити обмеження",
@@ -122,6 +115,5 @@
   "economy.payments.auto_none": "Немає",
   "economy.payments.auto": "Автоплатіж",
   "economy.stored": "у сховищі {amount}",
-  "economy.trends.period_count": "Усього: {count}",
   "economy.recipes.reserve_amount": "{name}, кількість"
 }

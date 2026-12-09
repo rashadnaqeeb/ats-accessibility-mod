@@ -58,15 +58,10 @@
   "economy.consumption.impact": "현재 영향 {current}, 최대 영향 {max}",
   "economy.consumption.not_needed": "필요 없음",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.changes": "{good}, 증감",
-  "economy.trends.window.ten_seconds": "최근 10초",
   "economy.trends.window.minute": "최근 1분",
   "economy.trends.window.five_minutes": "최근 5분",
   "economy.trends.net": "순증감 {amount}",
   "economy.trends.no_changes": "변동 없음",
-  "economy.trends.recent": "{good}, 최근 5분",
-  "economy.trends.history": "{good}, 최근 30분",
-  "economy.trends.range": "최고 {max}, 최저 {min}",
   "economy.trends.latest": "최신",
   "economy.trends.ago.seconds": "{seconds}초 전",
   "economy.trends.ago.minutes": {
@@ -75,8 +70,6 @@
   "economy.trends.ago.both": {
     "other": "{minutes}분 {seconds}초 전"
   },
-  "economy.trends.picked": "선택됨, 변동 {count}건",
-  "economy.trends.period": "변동, {time}",
   "economy.recipes.save": "한도 저장",
   "economy.recipes.saved": "한도 저장됨",
   "economy.recipes.load": "한도 불러오기",
@@ -113,6 +106,5 @@
   "economy.payments.auto_none": "없음",
   "economy.payments.auto": "자동 지불",
   "economy.stored": "재고 {amount}",
-  "economy.trends.period_count": "총 {count}건",
   "economy.recipes.reserve_amount": "{name} 수량"
 }

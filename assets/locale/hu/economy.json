@@ -59,15 +59,10 @@
   "economy.consumption.not_needed": "nincs rá szükségük",
   "economy.consumption.switched": "{state}, {impact}",
   "economy.trends.goods": "Áruk",
-  "economy.trends.changes": "{good}, bevétel és kiadás",
-  "economy.trends.window.ten_seconds": "Utolsó 10 másodperc",
   "economy.trends.window.minute": "Utolsó perc",
   "economy.trends.window.five_minutes": "Utolsó 5 perc",
   "economy.trends.net": "egyenleg {amount}",
   "economy.trends.no_changes": "nincs változás",
-  "economy.trends.recent": "{good}, utolsó 5 perc",
-  "economy.trends.history": "{good}, utolsó 30 perc",
-  "economy.trends.range": "Legtöbb {max}, legkevesebb {min}",
   "economy.trends.latest": "Legutóbbi",
   "economy.trends.ago.seconds": "{seconds} másodperce",
   "economy.trends.ago.minutes": {
@@ -76,8 +71,6 @@
   "economy.trends.ago.both": {
     "other": "{minutes} perc {seconds} másodperce"
   },
-  "economy.trends.picked": "kiválasztva, változások: {count}",
-  "economy.trends.period": "Változások, {time}",
   "economy.recipes.save": "Korlátok mentése",
   "economy.recipes.saved": "Korlátok mentve",
   "economy.recipes.load": "Korlátok betöltése",
@@ -114,6 +107,5 @@
   "economy.payments.auto_none": "Nincs",
   "economy.payments.auto": "Automatikus fizetés",
   "economy.stored": "raktárban {amount}",
-  "economy.trends.period_count": "Összesen: {count}",
   "economy.recipes.reserve_amount": "{name}, mennyiség"
 }

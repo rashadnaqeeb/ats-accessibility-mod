@@ -59,15 +59,10 @@
   "economy.consumption.not_needed": "не входит в нужды",
   "economy.consumption.switched": "{state}, {impact}",
   "economy.trends.goods": "Товары",
-  "economy.trends.changes": "{good}, приход и расход",
-  "economy.trends.window.ten_seconds": "Последние 10 секунд",
   "economy.trends.window.minute": "Последняя минута",
   "economy.trends.window.five_minutes": "Последние 5 минут",
   "economy.trends.net": "итого {amount}",
   "economy.trends.no_changes": "без изменений",
-  "economy.trends.recent": "{good}, последние 5 минут",
-  "economy.trends.history": "{good}, последние 30 минут",
-  "economy.trends.range": "Максимум {max}, минимум {min}",
   "economy.trends.latest": "Сейчас",
   "economy.trends.ago.seconds": "{seconds} секунд назад",
   "economy.trends.ago.minutes": {
@@ -80,8 +75,6 @@
     "few": "{minutes} минуты {seconds} секунд назад",
     "many": "{minutes} минут {seconds} секунд назад"
   },
-  "economy.trends.picked": "выбрано, изменений: {count}",
-  "economy.trends.period": "Изменения, {time}",
   "economy.recipes.save": "Сохранить лимиты",
   "economy.recipes.saved": "Лимиты сохранены",
   "economy.recipes.load": "Загрузить лимиты",
@@ -122,6 +115,5 @@
   "economy.payments.auto_none": "Нет",
   "economy.payments.auto": "Автоплатёж",
   "economy.stored": "на складе {amount}",
-  "economy.trends.period_count": "Всего: {count}",
   "economy.recipes.reserve_amount": "{name}, количество"
 }

@@ -58,15 +58,10 @@
   "economy.consumption.impact": "現在の影響 {current}、影響の最大値 {max}",
   "economy.consumption.not_needed": "欲求の対象外",
   "economy.consumption.switched": "{state}、{impact}",
-  "economy.trends.changes": "{good}、増減",
-  "economy.trends.window.ten_seconds": "直近10秒",
   "economy.trends.window.minute": "直近1分",
   "economy.trends.window.five_minutes": "直近5分",
   "economy.trends.net": "差し引き {amount}",
   "economy.trends.no_changes": "変動なし",
-  "economy.trends.recent": "{good}、直近5分",
-  "economy.trends.history": "{good}、直近30分",
-  "economy.trends.range": "最高 {max}、最低 {min}",
   "economy.trends.latest": "最新",
   "economy.trends.ago.seconds": "{seconds}秒前",
   "economy.trends.ago.minutes": {
@@ -75,8 +70,6 @@
   "economy.trends.ago.both": {
     "other": "{minutes}分{seconds}秒前"
   },
-  "economy.trends.picked": "選択中、変動 {count}件",
-  "economy.trends.period": "変動、{time}",
   "economy.recipes.save": "上限を保存",
   "economy.recipes.saved": "上限を保存しました",
   "economy.recipes.load": "上限を読込",
@@ -113,6 +106,5 @@
   "economy.payments.auto_none": "なし",
   "economy.payments.auto": "自動支払い",
   "economy.stored": "在庫 {amount}",
-  "economy.trends.period_count": "合計 {count}件",
   "economy.recipes.reserve_amount": "{name}の数量"
 }

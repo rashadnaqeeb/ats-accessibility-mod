@@ -58,15 +58,10 @@
   "economy.consumption.impact": "aktuální dopad {current}, max. dopad {max}",
   "economy.consumption.not_needed": "nepatří k potřebám",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.changes": "{good}, přírůstky a úbytky",
-  "economy.trends.window.ten_seconds": "Posledních 10 sekund",
   "economy.trends.window.minute": "Poslední minuta",
   "economy.trends.window.five_minutes": "Posledních 5 minut",
   "economy.trends.net": "celkem {amount}",
   "economy.trends.no_changes": "beze změn",
-  "economy.trends.recent": "{good}, posledních 5 minut",
-  "economy.trends.history": "{good}, posledních 30 minut",
-  "economy.trends.range": "Nejvíc {max}, nejmíň {min}",
   "economy.trends.latest": "Nejnovější",
   "economy.trends.ago.seconds": "před {seconds} sekundami",
   "economy.trends.ago.minutes": {
@@ -79,8 +74,6 @@
     "few": "před {minutes} minutami a {seconds} sekundami",
     "other": "před {minutes} minutami a {seconds} sekundami"
   },
-  "economy.trends.picked": "vybráno, počet změn: {count}",
-  "economy.trends.period": "Změny, {time}",
   "economy.recipes.save": "Uložit limity",
   "economy.recipes.saved": "Limity uloženy",
   "economy.recipes.load": "Načíst limity",
@@ -120,6 +113,5 @@
   "economy.payments.auto_none": "Vypnuto",
   "economy.payments.auto": "Automatická platba",
   "economy.stored": "na skladě {amount}",
-  "economy.trends.period_count": "Počet změn: {count}",
   "economy.recipes.reserve_amount": "{name}, množství"
 }

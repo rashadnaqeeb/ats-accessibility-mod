@@ -58,15 +58,10 @@
   "economy.consumption.impact": "ผลกระทบในปัจจุบัน {current}, ผลกระทบสูงสุด {max}",
   "economy.consumption.not_needed": "ไม่ต้องการ",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.changes": "{good}, รายรับรายจ่าย",
-  "economy.trends.window.ten_seconds": "10 วินาทีล่าสุด",
   "economy.trends.window.minute": "1 นาทีล่าสุด",
   "economy.trends.window.five_minutes": "5 นาทีล่าสุด",
   "economy.trends.net": "สุทธิ {amount}",
   "economy.trends.no_changes": "ไม่เปลี่ยนแปลง",
-  "economy.trends.recent": "{good}, 5 นาทีล่าสุด",
-  "economy.trends.history": "{good}, 30 นาทีล่าสุด",
-  "economy.trends.range": "สูงสุด {max}, ต่ำสุด {min}",
   "economy.trends.latest": "ล่าสุด",
   "economy.trends.ago.seconds": "{seconds} วินาทีก่อน",
   "economy.trends.ago.minutes": {
@@ -75,8 +70,6 @@
   "economy.trends.ago.both": {
     "other": "{minutes} นาที {seconds} วินาทีก่อน"
   },
-  "economy.trends.picked": "เลือกอยู่, เปลี่ยนแปลง {count} รายการ",
-  "economy.trends.period": "การเปลี่ยนแปลง, {time}",
   "economy.recipes.save": "บันทึกขีดจำกัด",
   "economy.recipes.saved": "บันทึกขีดจำกัดแล้ว",
   "economy.recipes.load": "โหลดขีดจำกัด",
@@ -112,6 +105,5 @@
   "economy.payments.auto_none": "ไม่มี",
   "economy.payments.auto": "การชำระอัตโนมัติ",
   "economy.stored": "มีอยู่ {amount}",
-  "economy.trends.period_count": "ทั้งหมด: {count}",
   "economy.recipes.reserve_amount": "จำนวน {name}"
 }

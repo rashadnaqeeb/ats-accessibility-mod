@@ -12,19 +12,22 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The trends window: how the stored amount of one good went, and what added to it and took
-	/// from it. Tab stops: the goods, the good's gains and losses
-	/// summed by source over three spans, the recent graph, the changes of the period picked on it,
-	/// and the history graph.
+	/// from it. Two Tab stops: the goods, and the picked good, one list of closed groups:
+	///  - a first line: the amount stored, and the highest and lowest of the last thirty minutes;
+	///  - the last minute and the last five minutes, each its net change, Right its gains and
+	///    losses summed by source;
+	///  - every ten seconds: a line per sample of the last five minutes, the amount and its change,
+	///    and Right on one what changed in those ten seconds, as the game lists them when that
+	///    place of its graph is clicked;
+	///  - every minute: a line a minute of the last thirty, the amount and its change. The game
+	///    keeps what changed for five minutes only, so these do not open.
 	///
-	/// The game samples storage every ten seconds. Its two graphs are pictures of those samples, so
-	/// they are read as lists, newest first, from the points the graphs draw: every sample of the
-	/// last five minutes, and one a minute of the last thirty. A line stands for an age, as a place
-	/// on the graph does, not for one sample: a pick in the game keeps its place too, and its
-	/// changes move on with each new sample. These numbers therefore do not speak up by themselves.
+	/// The game samples storage every ten seconds; the lines are read from the points its graphs
+	/// draw and from its records of the changes. A line stands for an age, as a place on the graph
+	/// does, not for one sample, so these numbers do not speak up by themselves.
 	///
-	/// Enter on a recent line is the game's click on that place of the graph, which lists the
-	/// changes of those ten seconds. A change made by a building that still stands is a button:
-	/// the game shows the building and closes the window.
+	/// A change made by a building that still stands is a button: the game shows the building
+	/// and closes the window, as its own list does.
 	/// </summary>
 	public sealed class TrendsScreen: PopupScreen<TrendsPopup> {
 		private const int SampleSeconds = 10;
@@ -36,17 +39,16 @@ namespace ATSAccessibility.Screens.Economy {
 
 		protected override void Build(GraphBuilder b, TrendsPopup popup) {
 			Goods(b, popup);
-			if (!string.IsNullOrEmpty(popup.currentGood)) {
-				string good = MB.Settings.GetGood(popup.currentGood).displayName.Text;
-				b.BeginStop("changes").PushContext(Loc.T("economy.trends.changes", new { good }), Loc.T("common.role.list"));
-				Span(b, popup, 1, "economy.trends.window.ten_seconds");
-				Span(b, popup, SamplesPerMinute, "economy.trends.window.minute");
-				Span(b, popup, 5 * SamplesPerMinute, "economy.trends.window.five_minutes");
-				b.PopContext();
-				Recent(b, popup, good);
-				Period(b, popup);
-				History(b, popup, good);
-			}
+			if (string.IsNullOrEmpty(popup.currentGood)) return;
+			var model = MB.Settings.GetGood(popup.currentGood);
+			b.BeginStop("good").PushContext(model.displayName.Text, Loc.T("common.role.list"));
+			var points = popup.historyGraph.graph.points;
+			b.Line("economy:trends:summary", () => Summary(popup, points));
+			Span(b, popup, SamplesPerMinute, "economy.trends.window.minute");
+			Span(b, popup, 5 * SamplesPerMinute, "economy.trends.window.five_minutes");
+			Recent(b, popup);
+			History(b, popup);
+			b.PopContext();
 		}
 
 		// ---- the goods ----
@@ -69,61 +71,80 @@ namespace ATSAccessibility.Screens.Economy {
 			b.PopContext();
 		}
 
+		private static string Summary(TrendsPopup popup, List<Vector2> points) {
+			int amount = GameMB.StorageService.GetAmount(popup.currentGood);
+			if (!Sampled(0)) return Loc.T("economy.stored", new { amount });
+			float min = float.MaxValue, max = float.MinValue;
+			for (int age = 0; age < points.Count && Sampled(age); age++) {
+				float y = points[points.Count - 1 - age].y;
+				min = Mathf.Min(min, y);
+				max = Mathf.Max(max, y);
+			}
+			return Loc.T("economy.trends.summary", new { amount, max = Mathf.RoundToInt(max), min = Mathf.RoundToInt(min) });
+		}
+
 		// ---- gains and losses over a span ----
 
-		// The game lists the changes of one ten-second period at a time; the sums over a longer span
-		// are read from the same records. There is nothing to press for them.
+		// Summed by source name over the last so many samples. There is nothing in the game to
+		// press for these: they are read from its records.
 		private static void Span(GraphBuilder b, TrendsPopup popup, int samples, string labelKey) {
 			string key = "economy:trends:span:" + samples;
 			var id = ControlId.Structural(key);
-			b.BeginGroup(id, GraphNodes.Group(() => Loc.T(labelKey)).WithValue(() => Net(popup, samples), live: false));
-			if (b.IsExpanded(id)) {
-				var sources = Sources(popup, samples);
-				foreach (var source in sources) {
-					var sample = source.Operation;
-					string name = source.Name;
-					int amount = source.Amount;
-					b.AddItem(ControlId.Structural(key + (amount > 0 ? ":gain:" : ":loss:") + name), GraphNodes.Text(() => name)
-						.WithValue(() => Signed(amount), live: false)
-						.WithText(() => name, () => GameMB.StorageOperationsService.GetDescription(sample)));
-				}
-				if (sources.Count == 0) b.Line(key + ":none", () => Loc.T("economy.trends.no_changes"));
-			}
+			var trends = GameMB.StateService.Trends;
+			Func<StorageOperation, bool> within = op => op.trendTick >= trends.totalTicks - samples;
+			b.BeginGroup(id, GraphNodes.Group(() => Loc.T(labelKey)).WithValue(() => Net(popup, within), live: false));
+			if (b.IsExpanded(id)) Changes(b, key, Sources(popup, within, op => GameMB.StorageOperationsService.GetDisplayName(op)));
 			b.EndGroup();
 		}
 
 		private sealed class Source {
+			public string Key;
 			public string Name;
 			public int Amount;
 			public StorageOperation Operation;
 		}
 
-		// The records of the shown good in the last so many samples.
-		private static IEnumerable<StorageOperation> Operations(TrendsPopup popup, int samples) {
+		// The records of the shown good that pass the filter.
+		private static IEnumerable<StorageOperation> Operations(TrendsPopup popup, Func<StorageOperation, bool> filter) {
 			var trends = GameMB.StateService.Trends;
 			if (!trends.goodsOperations.TryGetValue(popup.currentGood, out var all)) yield break;
 			foreach (var operation in all)
-				if (operation.trendTick >= trends.totalTicks - samples) yield return operation;
+				if (filter(operation)) yield return operation;
 		}
 
-		// Summed by source name, gains first, the largest first in each. A source that both gives
-		// and takes has a line for each, as in the game's own list.
-		private static List<Source> Sources(TrendsPopup popup, int samples) {
+		// Summed by the key, gains and losses apart, gains first, the largest first in each.
+		private static List<Source> Sources(TrendsPopup popup, Func<StorageOperation, bool> filter, Func<StorageOperation, string> key) {
 			var sources = new List<Source>();
-			foreach (var operation in Operations(popup, samples)) {
-				string name = GameMB.StorageOperationsService.GetDisplayName(operation);
-				var source = sources.Find(s => s.Name == name && s.Amount > 0 == operation.amount > 0);
-				if (source == null) sources.Add(new Source { Name = name, Amount = operation.amount, Operation = operation });
+			foreach (var operation in Operations(popup, filter)) {
+				string k = key(operation) + (operation.amount > 0 ? ":gain" : ":loss");
+				var source = sources.Find(s => s.Key == k);
+				if (source == null) sources.Add(new Source { Key = k, Name = GameMB.StorageOperationsService.GetDisplayName(operation), Amount = operation.amount, Operation = operation });
 				else source.Amount += operation.amount;
 			}
 			sources.Sort((x, y) => x.Amount > 0 != y.Amount > 0 ? (x.Amount > 0 ? -1 : 1) : Math.Abs(y.Amount).CompareTo(Math.Abs(x.Amount)));
 			return sources;
 		}
 
-		private static string Net(TrendsPopup popup, int samples) {
+		// A line per source. One a building still standing made is a button that shows it.
+		private static void Changes(GraphBuilder b, string key, List<Source> sources) {
+			foreach (var source in sources) {
+				var operation = source.Operation;
+				string name = source.Name;
+				int amount = source.Amount;
+				var node = GameMB.StorageOperationsService.HasPreview(operation)
+					? GraphNodes.Button(() => name, () => { if (!GameMB.StorageOperationsService.ExecutePreview(operation)) ControlNodes.Refuse(); })
+					: GraphNodes.Text(() => name);
+				b.AddItem(ControlId.Structural(key + ":" + source.Key), node
+					.WithValue(() => Signed(amount), live: false)
+					.WithText(() => name, () => GameMB.StorageOperationsService.GetDescription(operation)));
+			}
+			if (sources.Count == 0) b.Line(key + ":none", () => Loc.T("economy.trends.no_changes"));
+		}
+
+		private static string Net(TrendsPopup popup, Func<StorageOperation, bool> filter) {
 			int net = 0;
 			bool any = false;
-			foreach (var operation in Operations(popup, samples)) {
+			foreach (var operation in Operations(popup, filter)) {
 				net += operation.amount;
 				any = true;
 			}
@@ -132,46 +153,41 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// ---- the graphs ----
 
-		private static void Recent(GraphBuilder b, TrendsPopup popup, string good) {
-			var graph = popup.recentGraph;
+		// Every sample of the last five minutes. A line opens to what changed in its ten seconds:
+		// the records the game lists when that place of its graph is clicked.
+		private static void Recent(GraphBuilder b, TrendsPopup popup) {
+			var graph = popup.recentGraph.graph;
 			var all = popup.historyGraph.graph.points;
-			int shown = graph.graph.points.Count;
-			b.BeginStop("recent").PushContext(Loc.T("economy.trends.recent", new { good }), Loc.T("common.role.list"));
-			for (int age = 0; age < shown && Sampled(age); age++) {
-				int segment = shown - 1 - age;
-				int seconds = age * SampleSeconds;
-				var node = ControlNodes.Choice(graph.button, () => graph.hasActivePick && graph.lastPickedSegment == segment, () => Ago(seconds))
-					.WithThing(() => MB.Settings.GetGood(popup.currentGood));
-				Amounts(node, all, age, 1);
-				node.OnActivate = () => { if (!Pick(graph, segment)) ControlNodes.Refuse(); };
-				var state = node.StateText;
-				node.StateText = () => state() == null ? null : Loc.T("economy.trends.picked", new { count = Changes(popup).Count });
-				b.AddItem(ControlId.Structural("economy:trends:recent:" + age), node);
+			var id = ControlId.Structural("economy:trends:recent");
+			b.BeginGroup(id, GraphNodes.Group(() => Loc.T("economy.trends.every_ten_seconds")));
+			if (b.IsExpanded(id)) {
+				int shown = graph.points.Count;
+				for (int age = 0; age < shown && Sampled(age); age++) {
+					int seconds = age * SampleSeconds;
+					// The game's own sum: the segment of the graph, then the tick its records carry.
+					int segment = shown - 1 - age;
+					int tick = GameMB.StateService.Trends.totalTicks - (graph.GetGridSize().x - segment) - 1;
+					string key = "economy:trends:recent:" + age;
+					var line = ControlId.Structural(key);
+					b.BeginGroup(line, Amounts(GraphNodes.Group(() => Ago(seconds)), all, age, 1));
+					if (b.IsExpanded(line)) Changes(b, key, Sources(popup, op => op.trendTick == tick, SourceKey));
+					b.EndGroup();
+				}
 			}
-			b.PopContext();
+			b.EndGroup();
 		}
 
-		// The graph is one button, and its click takes the place the graph's pointer last saw the
-		// mouse at. There is no object per place to press. So the pointer is told the place, as it
-		// would work it out from the mouse (the index, and the line the highlight is put on), and the
-		// graph's own button is clicked at once, before the pointer looks at the real mouse again.
-		private static bool Pick(RecentTrendsGraph graph, int segment) {
-			var pointer = graph.graph.pointer;
-			pointer.currentIndex = segment;
-			float x = segment * (pointer.RectTransform.rect.width / graph.graph.GetGridSize().x);
-			pointer.lineVertical.anchoredPosition = new Vector2(x, pointer.lineVertical.anchoredPosition.y);
-			return Press.Left(graph.button);
-		}
-
-		private static void History(GraphBuilder b, TrendsPopup popup, string good) {
+		// A line a minute of the last thirty minutes.
+		private static void History(GraphBuilder b, TrendsPopup popup) {
 			var points = popup.historyGraph.graph.points;
-			b.BeginStop("history").PushContext(Loc.T("economy.trends.history", new { good }), Loc.T("common.role.list"));
-			if (Sampled(0)) b.Line("economy:trends:range", () => Range(points));
-			for (int age = 0; age < points.Count && Sampled(age); age += SamplesPerMinute) {
-				int seconds = age * SampleSeconds;
-				b.AddItem(ControlId.Structural("economy:trends:history:" + age), Amounts(GraphNodes.Text(() => Ago(seconds)), points, age, SamplesPerMinute));
-			}
-			b.PopContext();
+			var id = ControlId.Structural("economy:trends:history");
+			b.BeginGroup(id, GraphNodes.Group(() => Loc.T("economy.trends.every_minute")));
+			if (b.IsExpanded(id))
+				for (int age = 0; age < points.Count && Sampled(age); age += SamplesPerMinute) {
+					int seconds = age * SampleSeconds;
+					b.AddItem(ControlId.Structural("economy:trends:history:" + age), Amounts(GraphNodes.Text(() => Ago(seconds)), points, age, SamplesPerMinute));
+				}
+			b.EndGroup();
 		}
 
 		// Early in a settlement the graphs' left part is zeros from before the first sample.
@@ -190,16 +206,6 @@ namespace ATSAccessibility.Screens.Economy {
 				}, live: false);
 		}
 
-		private static string Range(List<Vector2> points) {
-			float min = float.MaxValue, max = float.MinValue;
-			for (int age = 0; age < points.Count && Sampled(age); age++) {
-				float y = points[points.Count - 1 - age].y;
-				min = Mathf.Min(min, y);
-				max = Mathf.Max(max, y);
-			}
-			return Loc.T("economy.trends.range", new { max = Mathf.RoundToInt(max), min = Mathf.RoundToInt(min) });
-		}
-
 		private static string Ago(int total) {
 			int minutes = total / 60, seconds = total % 60;
 			if (total == 0) return Loc.T("economy.trends.latest");
@@ -210,42 +216,8 @@ namespace ATSAccessibility.Screens.Economy {
 
 		private static string Signed(int amount) => MB.RichTextService.GetFormatedCounter(amount);
 
-		// ---- the changes of the picked period ----
-
-		// The game's own list: gains, then losses. It is filled again with every sample, so a line is
-		// known by its source.
-		private static void Period(GraphBuilder b, TrendsPopup popup) {
-			if (!popup.operationsPanel.activeContent.activeInHierarchy) return;
-			int age = popup.recentGraph.graph.points.Count - 1 - popup.recentGraph.lastPickedSegment;
-			b.BeginStop("period").PushContext(Loc.T("economy.trends.period", new { time = Ago(age * SampleSeconds) }), Loc.T("common.role.list"));
-			var changes = Changes(popup);
-			// The list is filled again with every sample. Its first line is always there, so focus
-			// on a source that is gone stays in this list.
-			b.Line("economy:trends:period:count", () => Loc.T("economy.trends.period_count", new { count = Changes(popup).Count })).LandGroup = "economy:trends:period";
-			foreach (var slot in changes) {
-				string source = SourceKey(slot.operation);
-				Func<StorageOperationSlot> live = () => Changes(popup).Find(s => SourceKey(s.operation) == source);
-				Func<string> name = () => live()?.displayName.text;
-				// Only a change that leads somewhere is a button.
-				var node = slot.button.interactable ? GraphNodes.Button(name, () => Show(live())) : GraphNodes.Text(name);
-				node.LandGroup = "economy:trends:period";
-				b.AddItem(ControlId.Structural("economy:trends:period:" + source), node
-					.WithValue(() => live()?.counter.text, live: false)
-					.WithControlDetails(() => live()));
-			}
-			b.PopContext();
-		}
-
-		// A building gone since the list was filled: the game answers with its failed sound only.
-		private static void Show(StorageOperationSlot slot) {
-			bool there = slot != null && GameMB.StorageOperationsService.HasPreview(slot.operation);
-			if (slot == null || !Press.Left(slot.button) || !there) ControlNodes.Refuse();
-		}
-
-		private static List<StorageOperationSlot> Changes(TrendsPopup popup)
-			=> popup.operationsPanel.slots.FindAll(s => GraphBuilderControls.Shown(s) && s.operation != null);
-
+		// One building's change is its own line, as in the game's list.
 		private static string SourceKey(StorageOperation operation)
-			=> operation.type + ":" + operation.ownerModel + ":" + operation.ownerId + (operation.amount > 0 ? ":gain" : ":loss");
+			=> operation.type + ":" + operation.ownerModel + ":" + operation.ownerId;
 	}
 }

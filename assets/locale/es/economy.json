@@ -58,15 +58,10 @@
   "economy.consumption.impact": "impacto actual {current}, impacto máx. {max}",
   "economy.consumption.not_needed": "no es una necesidad",
   "economy.consumption.switched": "{state}, {impact}",
-  "economy.trends.changes": "{good}, ganancias y pérdidas",
-  "economy.trends.window.ten_seconds": "Últimos 10 segundos",
   "economy.trends.window.minute": "Último minuto",
   "economy.trends.window.five_minutes": "Últimos 5 minutos",
   "economy.trends.net": "neto {amount}",
   "economy.trends.no_changes": "sin cambios",
-  "economy.trends.recent": "{good}, últimos 5 minutos",
-  "economy.trends.history": "{good}, últimos 30 minutos",
-  "economy.trends.range": "Máximo {max}, mínimo {min}",
   "economy.trends.latest": "Más reciente",
   "economy.trends.ago.seconds": "hace {seconds} segundos",
   "economy.trends.ago.minutes": {
@@ -77,8 +72,6 @@
     "one": "hace {minutes} minuto y {seconds} segundos",
     "other": "hace {minutes} minutos y {seconds} segundos"
   },
-  "economy.trends.picked": "seleccionado, cambios: {count}",
-  "economy.trends.period": "Cambios, {time}",
   "economy.recipes.save": "Guardar límites",
   "economy.recipes.saved": "Límites guardados",
   "economy.recipes.load": "Cargar límites",
@@ -116,6 +109,5 @@
   "economy.payments.auto_none": "No",
   "economy.payments.auto": "Pago automático",
   "economy.stored": "{amount} en el almacén",
-  "economy.trends.period_count": "Total: {count}",
   "economy.recipes.reserve_amount": "{name}, cantidad"
 }

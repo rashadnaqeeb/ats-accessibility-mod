@@ -59,15 +59,10 @@
   "economy.consumption.not_needed": "ihtiyaç duymuyor",
   "economy.consumption.switched": "{state}, {impact}",
   "economy.trends.goods": "Ürünler",
-  "economy.trends.changes": "{good}, kazanç ve kayıplar",
-  "economy.trends.window.ten_seconds": "Son 10 saniye",
   "economy.trends.window.minute": "Son dakika",
   "economy.trends.window.five_minutes": "Son 5 dakika",
   "economy.trends.net": "net {amount}",
   "economy.trends.no_changes": "değişim yok",
-  "economy.trends.recent": "{good}, son 5 dakika",
-  "economy.trends.history": "{good}, son 30 dakika",
-  "economy.trends.range": "En yüksek {max}, en düşük {min}",
   "economy.trends.latest": "En son",
   "economy.trends.ago.seconds": "{seconds} saniye önce",
   "economy.trends.ago.minutes": {
@@ -76,8 +71,6 @@
   "economy.trends.ago.both": {
     "other": "{minutes} dakika {seconds} saniye önce"
   },
-  "economy.trends.picked": "seçili, değişim sayısı: {count}",
-  "economy.trends.period": "Değişimler, {time}",
   "economy.recipes.save": "Limitleri kaydet",
   "economy.recipes.saved": "Limitler kaydedildi",
   "economy.recipes.load": "Limitleri yükle",
@@ -114,6 +107,5 @@
   "economy.payments.auto_none": "Yok",
   "economy.payments.auto": "Otomatik ödeme",
   "economy.stored": "depoda {amount}",
-  "economy.trends.period_count": "Toplam: {count}",
   "economy.recipes.reserve_amount": "{name} miktarı"
 }
