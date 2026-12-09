@@ -63,7 +63,7 @@ namespace ATSAccessibility.Map.Footsteps {
 		private static string OfGround(TileInfo tile) {
 			switch (tile.Field.Type) {
 				case Eremite.Model.FieldType.Grass: return FootstepNames.Grass;
-				case Eremite.Model.FieldType.Sand: return FootstepNames.Sand;
+				case Eremite.Model.FieldType.Sand: return FootstepNames.Grass; // the game's Soil
 				case Eremite.Model.FieldType.Water: return FootstepNames.Water;
 				case Eremite.Model.FieldType.Ruins: return FootstepNames.Ruins;
 				default: return FootstepNames.Impassable;

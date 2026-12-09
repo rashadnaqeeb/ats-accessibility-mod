@@ -27,7 +27,6 @@ road.wav: "dirt/gravel footstep 3" by Yoyodaman234, Creative Commons 0, https://
 roots.wav: "Digging in wet course sand (1)" by f3bbbo, Creative Commons 0, https://freesound.org/people/f3bbbo/sounds/651292/
 ruins.wav: "Rubble Trouble" by magnuswaker, Creative Commons 0, https://freesound.org/people/magnuswaker/sounds/758580/
 salt.wav: "glass_shard_bounce_4.ogg" by C_Rogers, Creative Commons 0, https://freesound.org/people/C_Rogers/sounds/203381/
-sand.wav: made by the mod's author for the Civilization V accessibility mod
 shallow-water.wav: made by the mod's author for the Civilization V accessibility mod
 slimy.wav: "Slime 27.wav" by Archos, Creative Commons 0, https://freesound.org/people/Archos/sounds/433840/
 stone.wav: made by the mod's author for the Civilization V accessibility mod

@@ -8,7 +8,6 @@ namespace ATSAccessibility.Map.Footsteps {
 	internal static class FootstepNames {
 		public const string Fog = "fog";
 		public const string Grass = "grass";
-		public const string Sand = "sand";
 		public const string Water = "shallow-water";
 		public const string Ruins = "ruins";
 		public const string Impassable = "impassable";
