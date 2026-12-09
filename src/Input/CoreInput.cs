@@ -45,10 +45,10 @@ namespace ATSAccessibility.Input {
 				.AddBinding(Key.Backspace).AddBinding(Key.Backspace, shift: true).AddBinding(Key.Backspace, ctrl: true)
 				// Held, it repeats only on a node where it deletes typed text; a right click never repeats.
 				.RepeatingWhen(() => UI.Navigation.SecondaryRepeats);
-			// Space reads the focused control's details. While a type-ahead search is live, Space
-			// extends the search instead.
+			// Space reads the focused control's details. Just after a letter of a type-ahead search
+			// Space types a space into it instead; Shift+I reads the details even then.
 			InputManager.Register("ui.details", "common.bind.ui.details", InputCategory.UI).Fixed()
-				.AddBinding(Key.Space);
+				.AddBinding(Key.Space).AddBinding(Key.I, shift: true);
 			// Home and End: first and last item (a tree's current depth; a live search's first and last hit).
 			InputManager.Register("ui.look", "common.bind.look", InputCategory.UI).AddBinding(Key.F2);
 			InputManager.Register("ui.home", "common.bind.ui.ends", InputCategory.UI).Fixed().AddBinding(Key.Home);

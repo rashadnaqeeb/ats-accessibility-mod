@@ -56,7 +56,7 @@ These work the same in every menu, window and panel.
 - Left and Right on a number or slider: change it. Shift makes a large step. Ctrl steps by five where the game can. On a priority for building or gathering, Shift changes every one of that kind instead.
 - Enter: press a button, flip a switch, pick a choice. Some buttons must be held: keep Enter down. In a window with only one thing to press, Enter works from any line. On a question with Yes and No, it answers Yes, except where that deletes a profile's progress. With nothing to press, it closes the window.
 - Backspace: the game's right click, where it has one. For example, it takes a worker out of a slot.
-- Space: read the details of what you are on.
+- Space or Shift+I: read the details of what you are on.
 - F2: hear what it looks like.
 - Home and End: first and last item.
 - Ctrl+Up and Ctrl+Down: jump between the headings of a list.
@@ -76,7 +76,7 @@ F2 describes what something looks like, such as a building, villager, good, corn
 
 Type a name to jump to it, within the part of the screen you are in. You can type the starts of words: "wo ca" finds Woodcutters' Camp. Pressing one letter again goes to the next match.
 
-Right after typing, Up and Down move through the matches, Backspace removes a letter, Space adds a space, and Escape ends the search. Two seconds later the search is over and these keys do their usual work.
+Right after typing, Up and Down move through the matches, Backspace removes a letter, and Escape ends the search. Two seconds later the search is over and these keys do their usual work. Space adds a space only within a third of a second of a letter; after that it reads the details. Shift+I always reads the details.
 
 ### Text fields
 

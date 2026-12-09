@@ -241,7 +241,7 @@ To test without a keyboard: Enter on the node, set the field's `text` by eval (t
 
 ## Details (Space)
 
-Space on a node runs its `NodeVtable.OnDetails`. A screen never writes tooltip text and never speaks details itself. It sets the slot from `ATSAccessibility.UI.Tooltips.Details`, usually with `.WithDetails(...)` on the node:
+Space (or Shift+I) on a node runs its `NodeVtable.OnDetails`. A screen never writes tooltip text and never speaks details itself. It sets the slot from `ATSAccessibility.UI.Tooltips.Details`, usually with `.WithDetails(...)` on the node:
 
 - `Details.Of(model)`: the node shows a thing the game has an object for. Pass the game's own object as is: `GoodModel`, `Good`, `GoodRef`, `GoodsSet`, `BuildingModel`, a live `Building`, `RecipeModel`, `EffectModel`, `RaceModel`, `NeedModel`, `OrderModel`, `OrderState`, `OrderPickState`, `TraderModel`, `TraderVisitState`, `RelicModel`, a live `Relic`, `ModifierModel`, a seasonal effect model, a map object, a villager.
 - `Details.Of(() => slot.model)`: the same when the object under the node can be replaced: it is looked up when the key is pressed.
@@ -268,7 +268,7 @@ A screen's Escape presses the view's own close control.
 
 ## Type-ahead
 
-Letters typed on a screen search the focused Tab stop and land on the best match. A letter that takes the search past everything in the list is not searched anew: the search says nothing matches, stays on its hit, and keeps that letter aside (further letters join it, so typing a word that is not there never wanders off elsewhere). While a search is live, Backspace takes the last letter off and searches again (held, it keeps deleting; with nothing left it says "Search cleared"); it never right-clicks then. Backspace takes the letters that matched nothing off first. A search stays live for two seconds after the last letter typed or taken off, or the last step through its results; after that Backspace is the right click again, and the next letter starts a new search. A screen does nothing for any of this.
+Letters typed on a screen search the focused Tab stop and land on the best match. A letter that takes the search past everything in the list is not searched anew: the search says nothing matches, stays on its hit, and keeps that letter aside (further letters join it, so typing a word that is not there never wanders off elsewhere). While a search is live, Backspace takes the last letter off and searches again (held, it keeps deleting; with nothing left it says "Search cleared"); it never right-clicks then. Backspace takes the letters that matched nothing off first. A search stays live for two seconds after the last letter typed or taken off, or the last step through its results; after that Backspace is the right click again, and the next letter starts a new search. Space types a space into the search only within 0.3 seconds of the last letter typed or taken off; later it reads the details, and Shift+I reads them at any time. A screen does nothing for any of this.
 
 ## Speech
 

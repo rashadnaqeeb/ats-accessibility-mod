@@ -183,10 +183,17 @@ namespace ATSAccessibility.UI {
 		private void SearchKeyNow() => _lastSearchKey = UnityEngine.Time.unscaledTime;
 		private bool SearchFresh => UnityEngine.Time.unscaledTime - _lastSearchKey <= SearchEditWindow;
 
+		// How long after the last letter typed (or taken off) Space still types a space into the
+		// search. After that the search is over for Space, which reads the details again; Shift+I
+		// reads them whatever the search.
+		private const float SpaceWindow = 0.3f;
+		private float _lastTyped = -100f;
+		private bool SpaceTypes => _search.HasBuffer && UnityEngine.Time.unscaledTime - _lastTyped <= SpaceWindow;
+
 		// Backspace in a live search: one letter fewer, searched again and the landing read; with
 		// nothing left, the search ends and says so.
 		private void SearchBackspace() {
-			_lastSearchKey = UnityEngine.Time.unscaledTime;
+			_lastSearchKey = _lastTyped = UnityEngine.Time.unscaledTime;
 			if (!_search.Backspace()) {
 				// The buffer is already empty here, so the search is ended and said over explicitly.
 				ClearSearch(announce: false);
@@ -427,7 +434,7 @@ namespace ATSAccessibility.UI {
 #if DEBUG
 				else if (InputManager.Injecting && InjectedSearchKey(action)) return true;
 #endif
-				else if (FiredFromSearchKey(action, arrows: _search.ResultCount > 0)) return true; // reserved key: TickTypeahead owns it
+				else if (FiredFromSearchKey(action, arrows: _search.ResultCount > 0, space: SpaceTypes)) return true; // reserved key: TickTypeahead owns it
 				else ClearSearch(announce: false);
 			}
 
@@ -824,7 +831,7 @@ namespace ATSAccessibility.UI {
 				// letter altogether (Thai), it is typing.
 				if (shift && char.ToUpperInvariant(ch) != char.ToLowerInvariant(ch)) continue;
 				if (char.IsLetter(ch)) TypeChar(ch);
-				else if (ch == ' ' && _search.HasBuffer) TypeChar(ch);
+				else if (ch == ' ' && SpaceTypes) TypeChar(ch);
 			}
 		}
 
@@ -857,15 +864,16 @@ namespace ATSAccessibility.UI {
 			return true;
 		}
 
-		// A key the type-ahead reads for itself while a search is live (letters, Space, Escape, and
-		// Up/Down when <paramref name="arrows"/>: only while there are results to step through): the
+		// A key the type-ahead reads for itself while a search is live (letters, Escape, Space when
+		// <paramref name="space"/>: only just after typing, and Up/Down when <paramref name="arrows"/>:
+		// only while there are results to step through): the
 		// action it is also bound to stands aside. Physical keys only; an injected press has no held
 		// key, so OnInputJustPressed handles it directly.
-		private static bool FiredFromSearchKey(InputAction action, bool arrows) {
+		private static bool FiredFromSearchKey(InputAction action, bool arrows, bool space) {
 			foreach (var b in action.Bindings) {
 				if (!(b is KeyboardBinding kb) || kb.Ctrl || kb.Alt || kb.Shift || !(kb.Held() || kb.JustPressed())) continue;
 				if (kb.Key >= UnityEngine.InputSystem.Key.A && kb.Key <= UnityEngine.InputSystem.Key.Z) return true;
-				if (kb.Key == UnityEngine.InputSystem.Key.Space || kb.Key == UnityEngine.InputSystem.Key.Escape) return true;
+				if ((space && kb.Key == UnityEngine.InputSystem.Key.Space) || kb.Key == UnityEngine.InputSystem.Key.Escape) return true;
 				if (arrows && (kb.Key == UnityEngine.InputSystem.Key.UpArrow
 					|| kb.Key == UnityEngine.InputSystem.Key.DownArrow)) return true;
 			}
@@ -880,7 +888,7 @@ namespace ATSAccessibility.UI {
 				case "ui.up": if (_search.ResultCount > 0) { SearchKeyNow(); _search.NavigateResults(-1); return true; } return false;
 				case "ui.down": if (_search.ResultCount > 0) { SearchKeyNow(); _search.NavigateResults(1); return true; } return false;
 				case "ui.back": ClearSearch(announce: true); return true;
-				case "ui.details": if (_search.HasBuffer) { TypeChar(' '); return true; } return false;
+				case "ui.details": if (SpaceTypes) { TypeChar(' '); return true; } return false;
 				default: return false;
 			}
 		}
@@ -895,7 +903,7 @@ namespace ATSAccessibility.UI {
 				_searchColumn = _graph?.CurrentNode?.Vtable?.Column ?? -1;
 			RebuildSearchScope();
 			if (_searchNodes.Count > 0) {
-				_lastSearchKey = UnityEngine.Time.unscaledTime;
+				_lastSearchKey = _lastTyped = UnityEngine.Time.unscaledTime;
 				_search.AddChar(c);
 				_search.Search(_searchNodes.Count, i => SearchTextOf(_searchNodes[i]), SearchFocusNodeResult);
 			}
