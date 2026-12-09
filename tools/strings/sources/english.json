@@ -910,7 +910,6 @@
     "one": "{count} Teahouse",
     "other": "{count} Teahouses"
   },
-  "57e400c2c77c3ecc": "resolve {current} to {target}",
   "57fae5308822b51b": "@GameUI_PoroFullTooltip_Header Dirty",
   "57fd7a0cf33f2666": "Selected",
   "57fed3be9057f9e4": {
@@ -1392,7 +1391,6 @@
   "8b47045eb7b8ca42": "cancelled",
   "8b525a0501b4ed77": "{seconds} seconds ago",
   "8b9507f57685b278": "Name: {name}",
-  "8b9e3413a5a500ac": "from needs {current}, max {max}",
   "8bace123c06218bc": "{header}, possible",
   "8bdc11405e7ea1df": "No blueprint this expedition",
   "8bec262fd9b1ea10": "Removed: {name}",
@@ -1829,6 +1827,7 @@
     "other": "{count} Plant Fiber"
   },
   "b53557b24e111e0f": "no limit",
+  "b589ed53581b05ba": "current impact {current}, max impact {max}",
   "b595b214b5d4865e": "2x",
   "b59629af313134d1": "toggle",
   "b5c5f2f69bd399a9": "Need {need} seal fragments, have {have}",
@@ -1933,7 +1932,6 @@
   "c16b97505b7868f0": "Footstep sounds",
   "c16f3ce3c7e72918": "Assigned: {name}, {species}",
   "c17f8024427a2313": "Impatience is full, {time} left",
-  "c1a47284e30c3dcd": "resolve {current}, max {max}",
   "c1a5731485e11bdd": {
     "one": "{count} Noxious Machinery",
     "other": "{count} Noxious Machinery"

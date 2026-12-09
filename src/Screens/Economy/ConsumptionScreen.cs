@@ -76,7 +76,7 @@ namespace ATSAccessibility.Screens.Economy {
 		// species and need, not by slot.
 		private static void Species(GraphBuilder b, ConsumptionPopup popup, RaceConsumptionSlot slot) {
 			var race = slot.race;
-			Func<string> impact = () => Loc.T("economy.consumption.needs_impact", new { current = slot.curretnImpactText.text, max = slot.maxImpactText.text });
+			Func<string> impact = () => Loc.T("economy.consumption.impact", new { current = slot.curretnImpactText.text, max = slot.maxImpactText.text });
 			var header = ControlNodes.Toggle(slot.masterToggle, () => race.pluralName.Text)
 				// Not live: resolve creeps for a long time after a need is switched.
 				.WithValue(() => Resolve(race), live: false)
@@ -130,9 +130,9 @@ namespace ATSAccessibility.Screens.Economy {
 			if (GameMB.VillagersService.GetRaceAmount(race.Name) == 0) return null;
 			int current = GameMB.ResolveService.GetRoundedResolveFor(race.Name);
 			int target = GameMB.ResolveService.PreviewTargetResolveFor(race.Name);
-			return current == target
-				? Loc.T("economy.consumption.resolve", new { current })
-				: Loc.T("economy.consumption.resolve_target", new { current, target });
+			return Spoken.Join(Loc.T("economy.consumption.resolve", new { current }),
+				target > current ? Loc.T("settlement.readout.species.rising", new { target })
+					: target < current ? Loc.T("settlement.readout.species.falling", new { target }) : null);
 		}
 
 		// Forbidding a need costs resolve, which the game shows by changing the numbers beside the
