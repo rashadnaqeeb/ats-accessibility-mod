@@ -29,8 +29,6 @@
   "mod.help.range": "od {first} do {last}",
   "mod.help.search": "Szukaj",
   "mod.help.letters": "litery",
-  "mod.help.game": "Klawisze gry",
-  "mod.help.game.cancel": "Zamknij lub otwórz menu gry",
   "mod.help.close": "Zamknij tę listę",
   "mod.update.available": "Dostępna jest aktualizacja moda. Uruchom instalator.",
   "mod.update.current": "Mod jest aktualny"

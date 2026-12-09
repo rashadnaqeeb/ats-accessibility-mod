@@ -29,8 +29,6 @@
   "mod.help.range": "{first} ถึง {last}",
   "mod.help.search": "ค้นหา",
   "mod.help.letters": "พิมพ์ตัวอักษร",
-  "mod.help.game": "ปุ่มของเกม",
-  "mod.help.game.cancel": "ปิด หรือเปิดเมนูเกม",
   "mod.help.close": "ปิดรายการนี้",
   "mod.update.available": "มีอัปเดตม็อด โปรดเรียกใช้ตัวติดตั้ง",
   "mod.update.current": "ม็อดเป็นเวอร์ชันล่าสุดแล้ว"

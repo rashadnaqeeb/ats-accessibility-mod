@@ -29,8 +29,6 @@
   "mod.help.range": "{first} à {last}",
   "mod.help.search": "Recherche",
   "mod.help.letters": "lettres",
-  "mod.help.game": "Touches du jeu",
-  "mod.help.game.cancel": "Fermer, ou ouvrir le menu du jeu",
   "mod.help.close": "Fermer cette liste",
   "mod.update.available": "Une mise à jour du mod est disponible. Veuillez lancer le programme d'installation.",
   "mod.update.current": "Le mod est à jour"

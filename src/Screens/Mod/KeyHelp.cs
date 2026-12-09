@@ -20,9 +20,6 @@ namespace ATSAccessibility.Screens.Mod {
 		// Keys left out of the list: F9's speech reset is a way out for a developer, not a command.
 		private static readonly HashSet<string> Unlisted = new HashSet<string> { "speech.reset" };
 
-		// The game's name for Escape in its input config.
-		private const string GameCancel = "Cancel";
-
 		/// <summary>Read the keys now, before the help itself takes the keyboard.</summary>
 		public static List<Section> Capture() {
 			var sections = new List<Section>();
@@ -47,11 +44,6 @@ namespace ATSAccessibility.Screens.Mod {
 				if (category == InputCategory.UI && navigator != null && navigator.TypeaheadLive)
 					section.Lines.Add(Line(Loc.T("mod.help.search"), Loc.T("mod.help.letters")));
 				if (section.Lines.Count > 0) sections.Add(section);
-			}
-			if (screen != null && screen.AllowsGameAction(GameCancel)) {
-				var game = new Section { Title = Loc.T("mod.help.game") };
-				game.Lines.Add(Line(Loc.T("mod.help.game.cancel"), KeyboardBinding.KeyName(UnityEngine.InputSystem.Key.Escape)));
-				sections.Add(game);
 			}
 			return sections;
 		}

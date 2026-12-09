@@ -29,8 +29,6 @@
   "mod.help.range": "{first}부터 {last}까지",
   "mod.help.search": "검색",
   "mod.help.letters": "글자 키",
-  "mod.help.game": "게임 키",
-  "mod.help.game.cancel": "닫기, 또는 게임 메뉴 열기",
   "mod.help.close": "이 목록 닫기",
   "mod.update.available": "모드 업데이트가 있습니다. 설치 프로그램을 실행하세요.",
   "mod.update.current": "모드가 최신 버전입니다"

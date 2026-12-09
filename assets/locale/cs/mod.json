@@ -29,8 +29,6 @@
   "mod.help.range": "{first} až {last}",
   "mod.help.search": "Hledání",
   "mod.help.letters": "písmena",
-  "mod.help.game": "Klávesy hry",
-  "mod.help.game.cancel": "Zavřít, nebo otevřít herní nabídku",
   "mod.help.close": "Zavřít tento seznam",
   "mod.update.available": "Je k dispozici aktualizace modu. Spusť prosím instalátor.",
   "mod.update.current": "Mod je aktuální"

@@ -30,8 +30,6 @@
   "mod.help.range": "{first} és {last} között",
   "mod.help.search": "Keresés",
   "mod.help.letters": "betűk",
-  "mod.help.game": "A játék billentyűi",
-  "mod.help.game.cancel": "Bezárás, vagy a játékmenü megnyitása",
   "mod.help.close": "A lista bezárása",
   "mod.update.available": "Frissítés érhető el a modhoz. Futtasd a telepítőt.",
   "mod.update.current": "A mod naprakész"

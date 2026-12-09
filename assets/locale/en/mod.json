@@ -43,8 +43,6 @@
 	"mod.help.range": "{first} to {last}",
 	"mod.help.search": "Search",
 	"mod.help.letters": "letters",
-	"mod.help.game": "Game keys",
-	"mod.help.game.cancel": "Close, or open the game menu",
 	"mod.help.close": "Close this list",
 	"mod.update.available": "A mod update is available. Please run the installer.",
 	"mod.update.current": "Mod is up to date"

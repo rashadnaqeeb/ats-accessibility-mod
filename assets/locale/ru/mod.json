@@ -30,8 +30,6 @@
   "mod.help.range": "от {first} до {last}",
   "mod.help.search": "Поиск",
   "mod.help.letters": "буквы",
-  "mod.help.game": "Клавиши игры",
-  "mod.help.game.cancel": "Закрыть или открыть меню игры",
   "mod.help.close": "Закрыть этот список",
   "mod.update.available": "Доступно обновление мода. Запустите установщик.",
   "mod.update.current": "Установлена последняя версия мода"
