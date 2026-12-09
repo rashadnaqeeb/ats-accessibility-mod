@@ -110,9 +110,7 @@
   "maptools.range.institutions": {
     "other": "{count} 座服务建筑"
   },
-  "maptools.range.decorations": {
-    "other": "{count} 个装饰物"
-  },
+  "maptools.range.decoration_points": "{tier} {count}",
   "maptools.range.no_buildings": "范围内无建筑",
   "maptools.range.hearth_range": {
     "other": "火塘范围：{range} 格"

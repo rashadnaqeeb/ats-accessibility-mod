@@ -110,9 +110,7 @@
   "maptools.range.institutions": {
     "other": "{count} szolgáltatóépület"
   },
-  "maptools.range.decorations": {
-    "other": "{count} díszítés"
-  },
+  "maptools.range.decoration_points": "{count} {tier}",
   "maptools.range.no_buildings": "Nincs épület hatótávon belül",
   "maptools.range.hearth_range": {
     "other": "Tűzhely hatótávja: {range} mező"

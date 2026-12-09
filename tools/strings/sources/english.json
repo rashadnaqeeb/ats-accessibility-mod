@@ -2449,6 +2449,7 @@
     "other": "{count} seconds"
   },
   "f2c472a2980c0561": "Not enough: {goods}",
+  "f2d3dab9b03235d5": "{count} {tier}",
   "f34ba9fc922c5020": "Random name",
   "f34f5880a691d3be": {
     "one": "{count} Road Sign",
@@ -2497,10 +2498,6 @@
   "f6f3afa750116385": {
     "one": "{count} Trading Post",
     "other": "{count} Trading Posts"
-  },
-  "f700be083a4da979": {
-    "one": "{count} decoration",
-    "other": "{count} decorations"
   },
   "f73a0253f1e9ee98": "{amount} of {capacity}",
   "f76358b66d706f99": "Superscript Two",

@@ -216,22 +216,32 @@ namespace ATSAccessibility.Map.Tools {
 		// ---- hearth ----
 
 		// What counts for the hearth's level: finished houses, institutions and decorations whose
-		// every tile is in its range (the game's Hearth.IsInRange).
+		// every tile is in its range (the game's Hearth.IsInRange). Decorations as the hearth's
+		// level counts them: points of each type ("4 Comfort"), a decoration's points its size
+		// (HubsController.CountDecorationsFor); one with no type counts for nothing.
 		private static string HearthText(Hearth hearth) {
 			var service = GameMB.BuildingsService;
-			int houses = 0, institutions = 0, decorations = 0;
+			int houses = 0, institutions = 0;
+			var points = new Dictionary<DecorationTier, int>();
 			foreach (var house in service.Houses.Values)
 				if (house != null && house.IsFinished() && hearth.IsInRange(house)) houses++;
 			foreach (var institution in service.Institutions.Values)
 				if (institution != null && institution.IsFinished() && hearth.IsInRange(institution)) institutions++;
-			foreach (var decoration in service.Decorations.Values)
-				if (decoration != null && decoration.IsFinished() && hearth.IsInRange(decoration)) decorations++;
-			if (houses == 0 && institutions == 0 && decorations == 0) return Loc.T("maptools.range.no_buildings");
+			foreach (var decoration in service.Decorations.Values) {
+				if (decoration == null || !decoration.IsFinished() || !decoration.model.hasDecorationTier
+					|| decoration.model.tier == null || !hearth.IsInRange(decoration)) continue;
+				points.TryGetValue(decoration.model.tier, out int sum);
+				points[decoration.model.tier] = sum + decoration.model.decorationScore;
+			}
+			if (houses == 0 && institutions == 0 && points.Count == 0) return Loc.T("maptools.range.no_buildings");
 
-			var parts = new List<string>(3);
+			var parts = new List<string>(3 + points.Count);
 			if (houses > 0) parts.Add(Localization.Plurals.Text("maptools.range.houses", houses, new { count = houses }));
 			if (institutions > 0) parts.Add(Localization.Plurals.Text("maptools.range.institutions", institutions, new { count = institutions }));
-			if (decorations > 0) parts.Add(Localization.Plurals.Text("maptools.range.decorations", decorations, new { count = decorations }));
+			var tiers = new List<DecorationTier>(points.Keys);
+			tiers.Sort((x, y) => x.Order.CompareTo(y.Order));
+			foreach (var tier in tiers)
+				parts.Add(Loc.T("maptools.range.decoration_points", new { count = points[tier], tier = tier.displayName.Text }));
 			return string.Join(", ", parts);
 		}
 

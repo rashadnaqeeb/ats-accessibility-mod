@@ -120,11 +120,7 @@
     "few": "{count} обслуживающих здания",
     "many": "{count} обслуживающих зданий"
   },
-  "maptools.range.decorations": {
-    "one": "{count} украшение",
-    "few": "{count} украшения",
-    "many": "{count} украшений"
-  },
+  "maptools.range.decoration_points": "{count} {tier}",
   "maptools.range.no_buildings": "Нет зданий в радиусе",
   "maptools.range.hearth_range": {
     "one": "Радиус очага: {range} клетка",

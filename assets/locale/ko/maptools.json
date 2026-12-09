@@ -111,9 +111,7 @@
   "maptools.range.institutions": {
     "other": "용역 건물 {count}채"
   },
-  "maptools.range.decorations": {
-    "other": "장식 {count}개"
-  },
+  "maptools.range.decoration_points": "{tier} {count}",
   "maptools.range.no_buildings": "범위 안에 건물 없음",
   "maptools.range.hearth_range": {
     "other": "돌난로 범위: {range}칸"

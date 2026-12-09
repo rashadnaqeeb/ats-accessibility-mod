@@ -140,10 +140,8 @@
 		"one": "{count} service building",
 		"other": "{count} service buildings"
 	},
-	"maptools.range.decorations": {
-		"one": "{count} decoration",
-		"other": "{count} decorations"
-	},
+	"_maptools.range.decoration_points": "D on a hearth: the decoration points of one type in its range, as its level counts them. {tier} is the game's type name, such as Comfort.",
+	"maptools.range.decoration_points": "{count} {tier}",
 	"maptools.range.no_buildings": "No buildings in range",
 	"maptools.range.hearth_range": {
 		"one": "Hearth range: {range} tile",

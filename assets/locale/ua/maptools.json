@@ -120,11 +120,7 @@
     "few": "{count} службові будівлі",
     "many": "{count} службових будівель"
   },
-  "maptools.range.decorations": {
-    "one": "{count} прикраса",
-    "few": "{count} прикраси",
-    "many": "{count} прикрас"
-  },
+  "maptools.range.decoration_points": "{count} {tier}",
   "maptools.range.no_buildings": "У радіусі дії немає будівель",
   "maptools.range.hearth_range": {
     "one": "Радіус вогнища: {range} клітинка",

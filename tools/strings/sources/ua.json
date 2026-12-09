@@ -732,7 +732,7 @@
   "maptools.priority.none": "2fcefd2b3b1788b1 214dd83db1c1ae16",
   "maptools.priority.set": "7c355793f3d7a1c9 960ae50bd279737d",
   "maptools.range.connected": "5d699024835167a6 c6a16ea7011802d8",
-  "maptools.range.decorations": "f700be083a4da979 91d348fe2796fd59",
+  "maptools.range.decoration_points": "f2d3dab9b03235d5 f2d3dab9b03235d5",
   "maptools.range.farm_fields": "fc426c78a4ed9aee 74b0c1c89450897b",
   "maptools.range.fertile_soil": "c6db78f3c7f33c74 b76311fef1c056c3",
   "maptools.range.hearth_range": "efcf5b41dfe2c40d 03f3b33b5ef67a26",

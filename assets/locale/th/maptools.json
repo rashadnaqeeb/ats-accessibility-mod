@@ -111,9 +111,7 @@
   "maptools.range.institutions": {
     "other": "สิ่งปลูกสร้างบริการ {count} หลัง"
   },
-  "maptools.range.decorations": {
-    "other": "ของตกแต่ง {count} ชิ้น"
-  },
+  "maptools.range.decoration_points": "{count} {tier}",
   "maptools.range.no_buildings": "ไม่มีสิ่งปลูกสร้างในระยะ",
   "maptools.range.hearth_range": {
     "other": "ระยะหลุมไฟ: {range} ช่อง"

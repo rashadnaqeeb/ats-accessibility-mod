@@ -111,9 +111,7 @@
   "maptools.range.institutions": {
     "other": "サービス施設 {count}軒"
   },
-  "maptools.range.decorations": {
-    "other": "装飾 {count}個"
-  },
+  "maptools.range.decoration_points": "{tier} {count}",
   "maptools.range.no_buildings": "範囲内に建物なし",
   "maptools.range.hearth_range": {
     "other": "焚火の範囲：{range}タイル"

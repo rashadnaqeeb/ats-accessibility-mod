@@ -120,11 +120,7 @@
     "few": "{count} budynki usługowe",
     "many": "{count} budynków usługowych"
   },
-  "maptools.range.decorations": {
-    "one": "{count} dekoracja",
-    "few": "{count} dekoracje",
-    "many": "{count} dekoracji"
-  },
+  "maptools.range.decoration_points": "{count} {tier}",
   "maptools.range.no_buildings": "Brak budynków w zasięgu",
   "maptools.range.hearth_range": {
     "one": "Zasięg Paleniska: {range} pole",

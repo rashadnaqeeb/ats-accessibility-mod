@@ -116,10 +116,7 @@
     "one": "{count} Dienstgebäude",
     "other": "{count} Dienstgebäude"
   },
-  "maptools.range.decorations": {
-    "one": "{count} Dekoration",
-    "other": "{count} Dekorationen"
-  },
+  "maptools.range.decoration_points": "{count} {tier}",
   "maptools.range.no_buildings": "Keine Gebäude in Reichweite",
   "maptools.range.hearth_range": {
     "one": "Reichweite der Feuerstelle: {range} Feld",
