@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number}, tecla",
   "common.options.gender": "Opção {number}",
+  "common.options.relation": "Relação com a tia Lori",
   "common.options.keyprompt": "{prompt} Pressione a nova tecla, ou {escape} para cancelar",
   "common.gamemenu.title": "Menu do jogo",
   "common.worldmenu.title": "Menu do Mapa do Mundo",

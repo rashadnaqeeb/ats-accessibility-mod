@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number} 키",
   "common.options.gender": "선택지 {number}",
+  "common.options.relation": "로리 이모와의 관계",
   "common.options.keyprompt": "{prompt} 새 키를 누르세요. 취소하려면 {escape} 키를 누르세요",
   "common.gamemenu.title": "게임 메뉴",
   "common.worldmenu.title": "세계 지도 메뉴",

@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number}, klávesa",
   "common.options.gender": "Možnost {number}",
+  "common.options.relation": "Vztah k tetě Lori",
   "common.options.keyprompt": "{prompt} Stiskni novou klávesu, nebo {escape} pro zrušení",
   "common.gamemenu.title": "Herní nabídka",
   "common.worldmenu.title": "Nabídka mapy světa",

@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number} キー",
   "common.options.gender": "選択肢 {number}",
+  "common.options.relation": "ロリおばさんとの関係",
   "common.options.keyprompt": "{prompt} 新しいキーを押してください。{escape}でキャンセル",
   "common.gamemenu.title": "ゲームメニュー",
   "common.worldmenu.title": "ワールドマップメニュー",

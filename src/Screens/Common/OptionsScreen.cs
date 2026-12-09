@@ -79,9 +79,7 @@ namespace ATSAccessibility.Screens.Common {
 				})
 				.On<HaulersPrioritySlot>(slot => b.Add(slot.input, () => BuildingsService.StorageLayout.Priority(slot)))
 				.On<AllowedFuelToggle>(slot => b.Toggle(slot.toggle, () => slot.label.text))
-				.On<OptionsGenderPicker>(picker => {
-					foreach (var slot in picker.slots) Gender(b, slot);
-				});
+				.On<OptionsGenderPicker>(picker => Relation(b, picker));
 		}
 
 		// The main menu's background behind an option: Automatic, Random, then the unlocked ones.
@@ -92,13 +90,28 @@ namespace ATSAccessibility.Screens.Common {
 			return popup.unlockedMenuSkins[index - 2];
 		}
 
-		// The narrator addresses the player by one of the genders picked here. The buttons are
-		// pictures; one that carries no name is read by its number.
-		private static void Gender(GraphBuilder b, GenderPickSlot slot) {
-			if (!GraphBuilderControls.Shown(slot)) return;
-			int gender = slot.gender;
-			b.Choice(slot.button, () => MB.MetaStateService.Narration.handType == gender,
-				() => ControlLabels.Of(slot.button) ?? Loc.T("common.options.gender", new { number = gender + 1 }));
+		// How the narrator (Aunt Lori) addresses the player: one line with the row's own label and
+		// the pick ("Relation to Aunt Lori, Nephew"), Enter a list of the game's two buttons. The
+		// picker is the whole row, label included, so the label is read here.
+		private static void Relation(GraphBuilder b, OptionsGenderPicker picker) {
+			var slots = new System.Collections.Generic.List<GenderPickSlot>();
+			foreach (var slot in picker.slots)
+				if (GraphBuilderControls.Shown(slot)) slots.Add(slot);
+			if (slots.Count == 0) return;
+			TMPro.TMP_Text label = null;
+			foreach (var text in picker.GetComponentsInChildren<TMPro.TMP_Text>(false))
+				if (text.GetComponentInParent<GenderPickSlot>() == null) { label = text; break; }
+			System.Func<string> name = () => label != null && !string.IsNullOrWhiteSpace(label.text) ? label.text.Trim() : Loc.T("common.options.relation");
+			System.Func<GenderPickSlot, string> option = slot => {
+				var text = slot.GetComponentInChildren<TMPro.TMP_Text>(true);
+				return text != null && !string.IsNullOrWhiteSpace(text.text) ? text.text.Trim() : Loc.T("common.options.gender", new { number = slot.gender + 1 });
+			};
+			System.Func<int> picked = () => slots.FindIndex(slot => slot.gender == MB.MetaStateService.Narration.handType);
+			b.AddItem(ControlNodes.Id(picker), GraphNodes.Dropdown(name,
+				() => picked() >= 0 ? option(slots[picked()]) : Loc.T("common.value.blank"),
+				() => ChoiceSubmenuScreen.Open(name(), slots.ConvertAll(slot => option(slot)), picked(), i => {
+					if (!Press.Left(slots[i].button)) ControlNodes.Refuse();
+				})));
 		}
 	}
 

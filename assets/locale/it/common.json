@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number}, tasto",
   "common.options.gender": "Opzione {number}",
+  "common.options.relation": "Parentela con zia Lori",
   "common.options.keyprompt": "{prompt} Premi il nuovo tasto, o {escape} per annullare",
   "common.gamemenu.title": "Menu di gioco",
   "common.worldmenu.title": "Menu della mappa del mondo",

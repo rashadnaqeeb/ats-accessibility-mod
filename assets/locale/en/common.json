@@ -178,6 +178,8 @@
 	"common.options.shortcut.building": "{name} {number}",
 	"common.options.shortcut.key": "{name} {number} key",
 	"common.options.gender": "Option {number}",
+	"_common.options.relation": "The options row where the player picks how Aunt Lori addresses them, when the game's own label is missing.",
+	"common.options.relation": "Relation to Aunt Lori",
 	"common.options.keyprompt": "{prompt} Press the new key, or {escape} to cancel",
 	"common.gamemenu.title": "Game menu",
 	"common.worldmenu.title": "World map menu",

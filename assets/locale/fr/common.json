@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number}, touche",
   "common.options.gender": "Option {number}",
+  "common.options.relation": "Lien avec tante Lori",
   "common.options.keyprompt": "{prompt} Appuyez sur la nouvelle touche, ou {escape} pour annuler",
   "common.gamemenu.title": "Menu du jeu",
   "common.worldmenu.title": "Menu de la carte du monde",

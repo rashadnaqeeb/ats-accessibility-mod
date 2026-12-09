@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "ปุ่มของ {name} {number}",
   "common.options.gender": "ตัวเลือก {number}",
+  "common.options.relation": "ความสัมพันธ์กับป้าลอรี",
   "common.options.keyprompt": "{prompt} กดปุ่มใหม่ หรือกด {escape} เพื่อยกเลิก",
   "common.gamemenu.title": "เมนูเกม",
   "common.worldmenu.title": "เมนูแผนที่โลก",

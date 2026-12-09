@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number}, billentyű",
   "common.options.gender": "{number}. lehetőség",
+  "common.options.relation": "Kapcsolat Lori nénivel",
   "common.options.keyprompt": "{prompt} Nyomd meg az új billentyűt. Elvetés: {escape}",
   "common.gamemenu.title": "Játékmenü",
   "common.worldmenu.title": "Világtérkép menüje",

@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number}, клавіша",
   "common.options.gender": "Варіант {number}",
+  "common.options.relation": "Спорідненість з тіткою Лорі",
   "common.options.keyprompt": "{prompt} Натисніть нову клавішу або {escape}, щоб скасувати",
   "common.gamemenu.title": "Меню гри",
   "common.worldmenu.title": "Меню мапи світу",

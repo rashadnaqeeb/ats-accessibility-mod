@@ -166,6 +166,7 @@
   "common.options.shortcut.building": "{name} {number}",
   "common.options.shortcut.key": "{name} {number}, klawisz",
   "common.options.gender": "Opcja {number}",
+  "common.options.relation": "Pokrewieństwo z ciocią Lori",
   "common.options.keyprompt": "{prompt} Naciśnij nowy klawisz lub {escape}, aby anulować",
   "common.gamemenu.title": "Menu gry",
   "common.worldmenu.title": "Menu mapy świata",
