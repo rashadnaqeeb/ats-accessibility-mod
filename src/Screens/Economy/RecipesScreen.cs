@@ -19,7 +19,7 @@ namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The recipes window: every good that can be made (or, listed by ingredient, every good
 	/// that is used), and which buildings do it. The stops: the
-	/// filter (by product or by ingredient, Show All), the goods, the goods
+	/// goods, after the two switches of what is listed (by product or by ingredient, Show All), the goods
 	/// related to the picked recipe, the window's buttons. The goods are in closed groups by category, the game's category
 	/// buttons left out and the game kept on All. Focus starts in the goods, or on the good the
 	/// window was opened for, its category open.
@@ -86,7 +86,6 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
-			Filter(b, popup);
 			Goods(b, popup);
 			if (_opened != null) b.SetStart(GoodId(_opened));
 			Related(b, popup);
@@ -125,7 +124,6 @@ namespace ATSAccessibility.Screens.Economy {
 
 		private static void Filter(GraphBuilder b, RecipesPopup popup) {
 			var bar = popup.searchBar;
-			b.BeginStop("filter");
 			Func<string> type = () => GameData.Text(bar.GetSearchType() == SearchType.Ingredient
 				? "GameUI_RecipesPopup_SearchType_Ingredient" : "GameUI_RecipesPopup_SearchType_Result");
 			b.Button(bar.typeToggle.button, () => Loc.T("economy.recipes.list_by")).WithValue(type, live: false)
@@ -146,6 +144,8 @@ namespace ATSAccessibility.Screens.Economy {
 		// own category buttons are left out. The heading is what the list is by ("Product").
 		private void Goods(GraphBuilder b, RecipesPopup popup) {
 			b.BeginStop(GoodsStop).PushContext(popup.GetCurrentTypeText(), Loc.T("common.role.list"));
+			// First the two switches of what is listed: by product or ingredient, and Show All.
+			Filter(b, popup);
 			var groups = new List<KeyValuePair<GoodCategoryModel, List<GlobalRecipeSlot>>>();
 			foreach (var slot in popup.globalSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
