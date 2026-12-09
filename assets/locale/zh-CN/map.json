@@ -5,6 +5,8 @@
   "map.settings.coordinates": "在定居点地图上读出坐标",
   "map.settings.hexCoordinates": "在世界地图上读出坐标",
   "map.settings.longDirections": "完整方位",
+  "map.settings.footsteps": "脚步声",
+  "map.settings.footstepVolume": "脚步声音量",
   "map.bind.cursor.move": "移动光标",
   "map.bind.cursor.skip": "跳到下一个不同的地块",
   "map.bind.cursor.coordinates": "播报位置",

@@ -5,6 +5,8 @@
   "map.settings.coordinates": "อ่านพิกัดบนแผนที่ชุมชน",
   "map.settings.hexCoordinates": "อ่านพิกัดบนแผนที่โลก",
   "map.settings.longDirections": "บอกทิศแบบเต็ม",
+  "map.settings.footsteps": "เสียงฝีเท้า",
+  "map.settings.footstepVolume": "ความดังของเสียงฝีเท้า",
   "map.bind.cursor.move": "เลื่อนเคอร์เซอร์",
   "map.bind.cursor.skip": "ข้ามไปช่องถัดไปที่ต่างออกไป",
   "map.bind.cursor.coordinates": "บอกตำแหน่ง",

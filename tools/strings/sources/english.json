@@ -308,6 +308,7 @@
   "1eeee568f7ee4c5b": "not met",
   "1ef995a99156737a": "Right click",
   "1eff8f82bccb640c": "Scanner: describe entry's appearance",
+  "1f04bac0e4cb4044": "Footstep volume",
   "1f274c7571f26fb5": "Move cursor south-west",
   "1f4707c8ffd0276f": "Seals",
   "1f5c09a6e5299ce0": "Rerolled: {offers}",
@@ -1925,6 +1926,7 @@
     "other": "{count} Wormtongue Nests (Large)"
   },
   "c141faa80e43a119": "Fire",
+  "c16b97505b7868f0": "Footstep sounds",
   "c16f3ce3c7e72918": "Assigned: {name}, {species}",
   "c17f8024427a2313": "Impatience is full, {time} left",
   "c1a47284e30c3dcd": "resolve {current}, max {max}",

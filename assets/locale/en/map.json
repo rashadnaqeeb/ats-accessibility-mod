@@ -7,6 +7,8 @@
 	"map.settings.coordinates": "Read coordinates on the settlement map",
 	"map.settings.hexCoordinates": "Read coordinates on the world map",
 	"map.settings.longDirections": "Long compass directions",
+	"map.settings.footsteps": "Footstep sounds",
+	"map.settings.footstepVolume": "Footstep volume",
 
 	"map.bind.cursor.move": "Move cursor",
 	"map.bind.cursor.skip": "Skip to the next different tile",

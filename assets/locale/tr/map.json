@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Yerleşim haritasında koordinatları oku",
   "map.settings.hexCoordinates": "Dünya haritasında koordinatları oku",
   "map.settings.longDirections": "Uzun pusula yönleri",
+  "map.settings.footsteps": "Ayak sesleri",
+  "map.settings.footstepVolume": "Ayak sesi düzeyi",
   "map.bind.cursor.move": "İmleci hareket ettir",
   "map.bind.cursor.skip": "Sonraki farklı kareye atla",
   "map.bind.cursor.coordinates": "Konumu söyle",

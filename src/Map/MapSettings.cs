@@ -6,6 +6,8 @@ namespace ATSAccessibility.Map {
 		private static BoolSetting _coordinates;
 		private static BoolSetting _hexCoordinates;
 		private static BoolSetting _longDirections;
+		private static BoolSetting _footsteps;
+		private static IntSetting _footstepVolume;
 
 		/// <summary>Whether every tile readout of the settlement map ends with its coordinates.</summary>
 		public static bool Coordinates => _coordinates != null && _coordinates.Value;
@@ -16,6 +18,12 @@ namespace ATSAccessibility.Map {
 		/// <summary>Whether directions are spoken long ("2 northeast") instead of short ("2ne").</summary>
 		public static bool LongDirections => _longDirections != null && _longDirections.Value;
 
+		/// <summary>Whether the settlement map cursor plays a footstep sound on each arrow.</summary>
+		public static bool Footsteps => _footsteps != null && _footsteps.Value;
+
+		/// <summary>The footstep sounds' volume, 0 to 100.</summary>
+		public static int FootstepVolume => _footstepVolume != null ? _footstepVolume.Value : 100;
+
 		internal static void Register() {
 			var category = new CategorySetting("map", "map.settings", localizationKey: "map.settings");
 			_coordinates = new BoolSetting("coordinates", "map.settings.coordinates", true, "map.settings.coordinates");
@@ -23,7 +31,11 @@ namespace ATSAccessibility.Map {
 			_longDirections = new BoolSetting("longDirections", "map.settings.longDirections", false, "map.settings.longDirections");
 			category.Add(_coordinates);
 			category.Add(_hexCoordinates);
+			_footsteps = new BoolSetting("footsteps", "map.settings.footsteps", true, "map.settings.footsteps");
+			_footstepVolume = new IntSetting("footstepVolume", "map.settings.footstepVolume", 100, 0, 100, 10, "map.settings.footstepVolume");
 			category.Add(_longDirections);
+			category.Add(_footsteps);
+			category.Add(_footstepVolume);
 			ModSettings.Root.Add(category);
 		}
 
@@ -31,6 +43,8 @@ namespace ATSAccessibility.Map {
 			_coordinates = null;
 			_hexCoordinates = null;
 			_longDirections = null;
+			_footsteps = null;
+			_footstepVolume = null;
 		}
 	}
 }

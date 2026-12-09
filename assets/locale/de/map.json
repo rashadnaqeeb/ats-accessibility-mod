@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Koordinaten auf der Siedlungskarte ansagen",
   "map.settings.hexCoordinates": "Koordinaten auf der Weltkarte ansagen",
   "map.settings.longDirections": "Lange Himmelsrichtungen",
+  "map.settings.footsteps": "Schrittgeräusche",
+  "map.settings.footstepVolume": "Lautstärke der Schritte",
   "map.bind.cursor.move": "Cursor bewegen",
   "map.bind.cursor.skip": "Zum nächsten anderen Feld springen",
   "map.bind.cursor.coordinates": "Position ansagen",

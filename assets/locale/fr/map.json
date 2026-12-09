@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Lire les coordonnées sur la carte de la colonie",
   "map.settings.hexCoordinates": "Lire les coordonnées sur la carte du monde",
   "map.settings.longDirections": "Directions longues",
+  "map.settings.footsteps": "Bruits de pas",
+  "map.settings.footstepVolume": "Volume des pas",
   "map.bind.cursor.move": "Déplacer le curseur",
   "map.bind.cursor.skip": "Aller à la prochaine case différente",
   "map.bind.cursor.coordinates": "Annoncer la position",

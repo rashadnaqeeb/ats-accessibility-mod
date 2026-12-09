@@ -167,6 +167,7 @@ namespace ATSAccessibility {
 			Step("events", Events.EventsRegistration.Dispose);
 			Step("mod menu", Screens.Mod.ModRegistration.Dispose);
 			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
+			Step("footsteps", Map.Footsteps.Footsteps.Dispose);
 			Step("building layouts", Screens.Buildings.BuildingSections.Reset);
 			Step("screens", ScreenManager.Reset);
 			Step("navigation", UI.Navigation.Reset);

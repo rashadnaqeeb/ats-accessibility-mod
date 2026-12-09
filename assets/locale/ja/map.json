@@ -6,6 +6,8 @@
   "map.settings.coordinates": "入植地のマップで座標を読む",
   "map.settings.hexCoordinates": "ワールドマップで座標を読む",
   "map.settings.longDirections": "方角と距離を詳しく読む",
+  "map.settings.footsteps": "足音",
+  "map.settings.footstepVolume": "足音の音量",
   "map.bind.cursor.move": "カーソルを移動",
   "map.bind.cursor.skip": "次の異なるタイルまでスキップ",
   "map.bind.cursor.coordinates": "現在位置を読む",

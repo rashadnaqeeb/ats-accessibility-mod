@@ -29,6 +29,11 @@
     <Compile Include="../src/Map/Scanner/Core/**/*.cs" LinkBase="ScannerSources" />
   </ItemGroup>
 
+  <!-- The footstep sounds: the WAV reader and which model makes which sound. -->
+  <ItemGroup>
+    <Compile Include="../src/Audio/WavFile.cs;../src/Map/Footsteps/FootstepNames.cs" LinkBase="AudioSources" />
+  </ItemGroup>
+
   <!-- The world map's hex arithmetic: numbers only. -->
   <ItemGroup>
     <Compile Include="../src/Map/HexMath.cs" LinkBase="MapSources" />

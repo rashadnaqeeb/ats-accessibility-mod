@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Odczytuj współrzędne na mapie osady",
   "map.settings.hexCoordinates": "Odczytuj współrzędne na mapie świata",
   "map.settings.longDirections": "Długie kierunki świata",
+  "map.settings.footsteps": "Dźwięki kroków",
+  "map.settings.footstepVolume": "Głośność kroków",
   "map.bind.cursor.move": "Przesuń kursor",
   "map.bind.cursor.skip": "Przeskocz do następnego innego pola",
   "map.bind.cursor.coordinates": "Odczytaj pozycję",

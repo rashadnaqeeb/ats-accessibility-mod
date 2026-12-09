@@ -5,6 +5,8 @@
   "map.settings.coordinates": "在聚落地圖上報讀座標",
   "map.settings.hexCoordinates": "在世界地圖上報讀座標",
   "map.settings.longDirections": "完整方位說法",
+  "map.settings.footsteps": "腳步聲",
+  "map.settings.footstepVolume": "腳步聲音量",
   "map.bind.cursor.move": "移動游標",
   "map.bind.cursor.skip": "跳到下一個不同的地塊",
   "map.bind.cursor.coordinates": "報讀目前位置",

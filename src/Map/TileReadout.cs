@@ -102,7 +102,9 @@ namespace ATSAccessibility.Map {
 			Add("glade", Order.Glade, GladeText, PieceVisibility.Hidden);
 			Add("object", Order.Object, ObjectText);
 			Add("ground", Order.Ground, GroundText);
-			Add("impassable", Order.Impassable, t => t.Field.IsTraversable ? null : Loc.T("map.tile.impassable"));
+			// Water is never walkable: saying so adds nothing.
+			Add("impassable", Order.Impassable,
+				t => t.Field.IsTraversable || t.Field.Type == Eremite.Model.FieldType.Water ? null : Loc.T("map.tile.impassable"));
 			Add("blight", Order.Blight, BlightText);
 			Add("villagers", Order.Villagers, VillagersText, transient: true);
 			Add("coordinates", Order.Coordinates,

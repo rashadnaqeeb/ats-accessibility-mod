@@ -1,0 +1,39 @@
+Footstep sounds in ATS Accessibility
+
+The sounds in assets/sounds/footsteps are listed below with their sources. Three are under Creative Commons Attribution and are credited here: ancient-relic.wav (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/), ore-vein.wav and tree-mushwood.wav (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The others are under CC0 or were made by the mod's author.
+
+ancient-relic.wav: "Crystal Glass Clink" by Clearwavsound, Creative Commons Attribution 3.0, https://freesound.org/people/Clearwavsound/sounds/541032/
+battlefield-spirit.wav: "Whisper2.wav" by rafaelzimrp, Creative Commons 0, https://freesound.org/people/rafaelzimrp/sounds/570849/
+blight.wav: "Blorp" by Clagnar, Creative Commons 0, https://freesound.org/people/Clagnar/sounds/558578/
+building.wav: "Knocking on Wood Door (1)" by Flem0527, Creative Commons 0, https://freesound.org/people/Flem0527/sounds/629987/
+bush.wav: "Rustling foilage 4.wav" by GUS_MAN, Creative Commons 0, https://freesound.org/people/GUS_MAN/sounds/190638/
+carcass.wav: "BloodSquish.wav" by deoking, Creative Commons 0, https://freesound.org/people/deoking/sounds/411671/
+clay.wav: made by the mod's author for the Civilization V accessibility mod
+construction-site.wav: "impactPlank_medium_000.ogg" by Kenney (kenney.nl), CC0, https://kenney.nl/assets
+fog.wav: made by the mod's author for the Civilization V accessibility mod
+fossil.wav: "Skeleton bones (game).wav" by cribbler, Creative Commons 0, https://freesound.org/people/cribbler/sounds/381859/
+geyser.wav: "Bubbles 004.wav" by ristooooo1, Creative Commons 0, https://freesound.org/people/ristooooo1/sounds/539819/
+glade-event.wav: "fweeng + Reverb" by Fupicat, Creative Commons 0, https://freesound.org/people/Fupicat/sounds/607208/
+grass.wav: made by the mod's author for the Civilization V accessibility mod
+impassable.wav: "big thud2.wav" by Reitanna, Creative Commons 0, https://freesound.org/people/Reitanna/sounds/332668/
+molt.wav: "Egg Shell Crunch 9 Single Shot" by velcronator, Creative Commons 0, https://freesound.org/people/velcronator/sounds/733133/
+mushrooms.wav: "Squishy Foot Steps.wav" by newagesoup, Creative Commons 0, https://freesound.org/people/newagesoup/sounds/703678/
+nest.wav: "Twigs Breaking" by Elements-Library, Creative Commons 0, https://freesound.org/people/Elements-Library/sounds/683793/
+ore-vein.wav: "Pickaxe striking hard rock.wav" by bigal13, Creative Commons Attribution 4.0, https://freesound.org/people/bigal13/sounds/654499/
+paved-road.wav: "footstep_concrete_000.ogg" by Kenney (kenney.nl), CC0, https://kenney.nl/assets
+pond.wav: "Small Puddle Splash" by Robo9418, Creative Commons 0, https://freesound.org/people/Robo9418/sounds/841834/
+reinforced-road.wav: "Footstep_Metal_Crouch_5.wav" by GiocoSound, Creative Commons 0, https://freesound.org/people/GiocoSound/sounds/421151/
+road.wav: "dirt/gravel footstep 3" by Yoyodaman234, Creative Commons 0, https://freesound.org/people/Yoyodaman234/sounds/223154/
+roots.wav: "Digging in wet course sand (1)" by f3bbbo, Creative Commons 0, https://freesound.org/people/f3bbbo/sounds/651292/
+ruins.wav: "Rubble Trouble" by magnuswaker, Creative Commons 0, https://freesound.org/people/magnuswaker/sounds/758580/
+salt.wav: "glass_shard_bounce_4.ogg" by C_Rogers, Creative Commons 0, https://freesound.org/people/C_Rogers/sounds/203381/
+sand.wav: made by the mod's author for the Civilization V accessibility mod
+shallow-water.wav: made by the mod's author for the Civilization V accessibility mod
+slimy.wav: "Slime 27.wav" by Archos, Creative Commons 0, https://freesound.org/people/Archos/sounds/433840/
+stone.wav: made by the mod's author for the Civilization V accessibility mod
+tall-field.wav: "Rustling Grass 4.wav" by morganpurkis, Creative Commons 0, https://freesound.org/people/morganpurkis/sounds/396016/
+tree-bamboo.wav: "bamboo1.wav" by PercussionFiend, Creative Commons 0, https://freesound.org/people/PercussionFiend/sounds/66220/
+tree-kelp.wav: "Wet Splat 2.mp3" by nebulasnails, Creative Commons 0, https://freesound.org/people/nebulasnails/sounds/495117/
+tree-mushwood.wav: "LETTUCE_SQUISH_001.wav" by JoelAudio, Creative Commons Attribution 4.0, https://freesound.org/people/JoelAudio/sounds/135464/
+tree-stone.wav: "tap stone" by nettimato, Creative Commons 0, https://freesound.org/people/nettimato/sounds/350343/
+tree-wood.wav: made by the mod's author for the Civilization V accessibility mod

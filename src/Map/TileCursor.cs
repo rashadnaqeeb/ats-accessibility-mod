@@ -7,7 +7,7 @@ namespace ATSAccessibility.Map {
 	/// <summary>
 	/// The settlement map's tile cursor: one position on the game's field grid, moved by the arrows
 	/// and by the tools (scanner, bookmarks, jump to an event). Every move reads the tile aloud and
-	/// brings the camera along.
+	/// brings the camera along; an arrow also plays the footstep sound of the tile it lands on.
 	///
 	/// The position is the mod's own state and belongs to one loaded settlement: a new settlement
 	/// starts with the cursor on the main hearth. Everything else is read from the game at the
@@ -70,10 +70,12 @@ namespace ATSAccessibility.Map {
 			if (!SettlementMap.Loaded) return;
 			var target = Position + delta;
 			if (!GameMB.MapService.InBounds(target)) {
+				Footsteps.Footsteps.Edge();
 				Speak(Loc.T("map.cursor.edge"));
 				return;
 			}
 			Place(target);
+			Footsteps.Footsteps.Step(TileInfo.At(target));
 			Announce();
 		}
 
@@ -90,12 +92,14 @@ namespace ATSAccessibility.Map {
 				probe += delta;
 				count++;
 				if (!map.InBounds(probe)) {
+					Footsteps.Footsteps.Edge();
 					Speak(Loc.T("map.cursor.skip.none"));
 					return;
 				}
 				if (TileReadout.Describe(probe, includeTransient: false) != here) break;
 			}
 			Place(probe);
+			Footsteps.Footsteps.Step(TileInfo.At(probe));
 			Speak(Localization.Plurals.Text("map.cursor.skip.tiles", count, new { count, tile = Describe() }));
 		}
 

@@ -28,3 +28,9 @@ MIT: LICENSE-Loadstar.txt. It contains:
 
 WrathAccess, also known as Darkvision (parts of the mod's own code: menus, settings, input, speech).
 zlib: LICENSE-WrathAccess.txt. The parts were changed for this game.
+
+Footstep sounds (assets/sounds/footsteps). Freesound.org, Kenney.nl and the mod's author.
+CC0, except three under Creative Commons Attribution, credited with every source in SOUNDS.txt:
+- "Crystal Glass Clink" by Clearwavsound (ancient-relic.wav), CC BY 3.0.
+- "Pickaxe striking hard rock.wav" by bigal13 (ore-vein.wav), CC BY 4.0.
+- "LETTUCE_SQUISH_001.wav" by JoelAudio (tree-mushwood.wav), CC BY 4.0.

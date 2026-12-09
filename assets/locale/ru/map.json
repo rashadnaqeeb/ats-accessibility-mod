@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Называть координаты на карте поселения",
   "map.settings.hexCoordinates": "Называть координаты на карте мира",
   "map.settings.longDirections": "Направления полностью: «3 на восток»",
+  "map.settings.footsteps": "Звуки шагов",
+  "map.settings.footstepVolume": "Громкость шагов",
   "map.bind.cursor.move": "Переместить курсор",
   "map.bind.cursor.skip": "Перейти к первой непохожей клетке",
   "map.bind.cursor.coordinates": "Назвать координаты",

@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Ler as coordenadas no mapa da colônia",
   "map.settings.hexCoordinates": "Ler as coordenadas no Mapa do Mundo",
   "map.settings.longDirections": "Direções por extenso",
+  "map.settings.footsteps": "Sons de passos",
+  "map.settings.footstepVolume": "Volume dos passos",
   "map.bind.cursor.move": "Mover cursor",
   "map.bind.cursor.skip": "Saltar até o próximo bloco diferente",
   "map.bind.cursor.coordinates": "Dizer a posição",

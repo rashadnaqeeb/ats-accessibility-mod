@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Leer las coordenadas en el mapa del asentamiento",
   "map.settings.hexCoordinates": "Leer las coordenadas en el mapamundi",
   "map.settings.longDirections": "Direcciones largas",
+  "map.settings.footsteps": "Sonidos de pasos",
+  "map.settings.footstepVolume": "Volumen de los pasos",
   "map.bind.cursor.move": "Mover cursor",
   "map.bind.cursor.skip": "Saltar hasta la siguiente casilla distinta",
   "map.bind.cursor.coordinates": "Anunciar posición",

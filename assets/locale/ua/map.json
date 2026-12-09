@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Читати координати на мапі поселення",
   "map.settings.hexCoordinates": "Читати координати на мапі світу",
   "map.settings.longDirections": "Напрямки повністю: «3 на схід»",
+  "map.settings.footsteps": "Звуки кроків",
+  "map.settings.footstepVolume": "Гучність кроків",
   "map.bind.cursor.move": "Перемістити курсор",
   "map.bind.cursor.skip": "Перейти до клітинки з чимось іншим",
   "map.bind.cursor.coordinates": "Оголосити позицію",

@@ -96,7 +96,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 
 ### Moving around the map
 
-- Arrows: move the cursor one tile.
+- Arrows: move the cursor one tile. Each step plays a short sound for what is on the tile, or for the ground. A building with blight cysts also plays the blight sound. You can turn the sounds off or change their volume in the mod menu, under Settings, Map.
 - Ctrl+arrows: skip to the next different tile, and say how many tiles that was.
 - I: quick info on what is on the tile, such as construction progress, a building's problems, or the charges left in a resource.
 - Shift+I: its full details.
@@ -388,7 +388,7 @@ Ctrl+M opens the mod menu from anywhere. Settings are saved at once, in `BepInEx
 - Speech: the voice. Automatic uses your screen reader. You can choose another voice, and its rate, pitch and volume where it has them.
 - Announcements and Controls: what is said about each control, such as its type ("button") or its position ("3 of 10"). Hint text is the game's explanation of a section, spoken when you enter it.
 - Game events: a switch for each event.
-- Map: coordinates with every tile, separately for the settlement map and the world map, and compass directions in full words.
+- Map: coordinates with every tile, separately for the settlement map and the world map, compass directions in full words, and the footstep sounds and their volume.
 - Scanner: move the cursor along, coordinates, one compass direction, a direction beep, and your own categories.
 - General: menu wrap, Treeviews suck mode (see below), and the check for updates when the game starts.
 

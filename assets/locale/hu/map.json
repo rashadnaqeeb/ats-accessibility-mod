@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Koordináták felolvasása a település térképén",
   "map.settings.hexCoordinates": "Koordináták felolvasása a világtérképen",
   "map.settings.longDirections": "Hosszú égtájnevek",
+  "map.settings.footsteps": "Lépéshangok",
+  "map.settings.footstepVolume": "Lépéshangok hangereje",
   "map.bind.cursor.move": "Kurzor mozgatása",
   "map.bind.cursor.skip": "Ugrás a következő eltérő mezőre",
   "map.bind.cursor.coordinates": "Pozíció bemondása",

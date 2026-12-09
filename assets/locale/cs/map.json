@@ -5,6 +5,8 @@
   "map.settings.coordinates": "Číst souřadnice na mapě osady",
   "map.settings.hexCoordinates": "Číst souřadnice na mapě světa",
   "map.settings.longDirections": "Dlouhé názvy světových stran",
+  "map.settings.footsteps": "Zvuky kroků",
+  "map.settings.footstepVolume": "Hlasitost kroků",
   "map.bind.cursor.move": "Posunout kurzor",
   "map.bind.cursor.skip": "Skok na další odlišné políčko",
   "map.bind.cursor.coordinates": "Ohlásit pozici",

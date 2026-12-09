@@ -47,6 +47,7 @@ The two map screens and the seams the HUD, the scanner and the map tools build o
 - Read a place: `TileReadout.Describe(position)` or `HexReadout.Describe(position)`. The live facts: `TileInfo.At(position)` (field, object on it, hidden glade) and `HexInfo.At(position)`.
 - `SettlementMap.Cursor.CoordinatesOf(position)` gives the spoken coordinates, relative to the main hearth. `TileCursor.Home()` is that hearth tile.
 - The cursor's own action keys are constants in `SettlementMap.Actions` and `HexMap.Actions`.
+- Footsteps: an arrow (and Ctrl+arrow) plays a WAV from `assets/sounds/footsteps` for the tile it lands on, chosen by `Footsteps.Of(tile)`. Models are matched by internal name in `FootstepNames`; a new tree or node model needs a row there, and `FootstepsTests` checks every file is used. Credits are in `licenses/SOUNDS.txt`.
 
 ## Hex geometry
 
