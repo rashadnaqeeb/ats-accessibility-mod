@@ -64,6 +64,7 @@ namespace ATSAccessibility.Looks {
 				case ResourceModel model: return LookBook.GetObject(model.Name)?.Say();
 				case OreModel model: return LookBook.GetObject(model.Name)?.Say();
 				case SpringModel model: return LookBook.GetObject(model.Name)?.Say();
+				case GladeState glade: return glade.wasDiscovered ? null : OfFog(glade);
 				case Eremite.View.Field _: return GameData.InSettlement ? Of(GameMB.Biome) : null;
 
 				case Villager villager: return Said("villagers/" + villager.raceModel.Name + (villager.state.isMale ? " male" : " female"));
@@ -167,6 +168,12 @@ namespace ATSAccessibility.Looks {
 			return Join(new[] { now, LookBook.Get("shared/cysts")?.Say(state =>
 				state == "cysts" ? cysts == 1 ? "one" : "many" : YesNo(Storm)) });
 		}
+
+		// An unopened glade under its mist, with the game's danger marker over it where it shows one.
+		private static string OfFog(GladeState glade) => LookBook.Get("shared/fog")?.Say(state =>
+			state != "marker" || !GameMB.EffectsService.DangerousGladeInfo.Value ? null
+			: glade.dangerLevel >= DangerLevel.Forbidden ? "forbidden"
+			: glade.dangerLevel >= DangerLevel.Dangerous ? "dangerous" : "none");
 
 		private static bool Storm => GameMB.CalendarService.Season == Season.Storm;
 

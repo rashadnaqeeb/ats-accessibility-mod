@@ -99,8 +99,8 @@ namespace ATSAccessibility.Map {
 			if (tile != null) UI.Tooltips.Details.Open(DetailsThing(tile));
 		}
 
-		/// <summary>F2 on a tile: how what stands there looks, else the land around it. Under fog that
-		/// is the land too.</summary>
+		/// <summary>F2 on a tile: how what stands there looks, else the land around it. Under fog, the
+		/// mist and the glade's danger marker.</summary>
 		public static void SayLook(TileInfo tile) {
 			if (tile != null) Looks.Look.Say(new[] { DetailsThing(tile), GameMB.Biome });
 		}

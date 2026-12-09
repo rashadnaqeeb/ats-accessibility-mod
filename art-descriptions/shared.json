@@ -13,5 +13,14 @@
    "site=middle": "A tall wooden scaffold of plank decks on posts, fastened with metal joints, with a half-buried building rising out of the ground inside it.",
    "site=late": "Low wooden scaffolding stands around the walls."
   }
+ ],
+ "@fog": [
+  "Thick blue-gray mist covers the whole glade, right up to the trees around its edge.",
+  "Its surface is smooth, with faint darker streaks running across it in long, slanting bands.",
+  "Nothing of the ground beneath shows through.",
+  {
+   "marker=dangerous": "Above the middle of the mist floats the pale bone skull of a beast with a long, narrow snout and bared teeth, seen from the front. Two large, dark brown horns curl out from its head to either side and end in tight spirals, with small thorns along them.",
+   "marker=forbidden": "Above the middle of the mist floats a black, spiky shield shaped like a wolf's head with pointed ears, with a red glow around its edge. On it is the pale bone skull of a snarling beast, with glowing red eyes, a dark crack down its forehead and wide-open jaws full of long fangs."
+  }
  ]
 }
