@@ -31,7 +31,7 @@ namespace ATSAccessibility.Map.Scanner {
 #endif
 				// Through Loadstar when it has an output: Unity's mixer is late by tens of milliseconds.
 				if (ATSAccessibility.Audio.Cues.Available) {
-					uint buffer = ATSAccessibility.Audio.Cues.Buffer("scanner/beep", () => (ToneSamples(), 1, SampleRate));
+					uint? buffer = ATSAccessibility.Audio.Cues.Buffer("scanner/beep", () => (ToneSamples(), 1, SampleRate));
 					ATSAccessibility.Audio.Cues.Fire(ATSAccessibility.Audio.Cues.ScannerBeep, buffer, volume, pitch, pan);
 					return;
 				}

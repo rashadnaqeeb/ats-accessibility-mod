@@ -22,7 +22,7 @@ namespace ATSAccessibility.Audio {
 		private static AudioDevice _device;
 		private static uint _space, _bus;
 		private static bool _tried;
-		private static readonly Dictionary<string, uint> _buffers = new Dictionary<string, uint>();
+		private static readonly Dictionary<string, uint?> _buffers = new Dictionary<string, uint?>();
 		private static Finished[] _finished = new Finished[32];
 
 		/// <summary>Whether cues play through Loadstar. Opens the output the first time.</summary>
@@ -57,17 +57,13 @@ namespace ATSAccessibility.Audio {
 		public const ulong Footstep = 1, FootstepLayer = 2, ScannerBeep = 3;
 
 		/// <summary>The buffer for <paramref name="key"/>, made by <paramref name="make"/> the first
-		/// time: interleaved samples, their channels and rate. 0 when there is nothing to play (a
-		/// maker that fails logs why and returns no samples).</summary>
-		public static uint Buffer(string key, Func<(float[] samples, int channels, int rate)> make) {
-			if (_device == null) return 0;
-			if (_buffers.TryGetValue(key, out uint buffer)) return buffer;
+		/// time: interleaved samples, their channels and rate. Null when there is nothing to play (a
+		/// maker that fails logs why and returns no samples). Loadstar numbers buffers from 0.</summary>
+		public static uint? Buffer(string key, Func<(float[] samples, int channels, int rate)> make) {
+			if (_device == null) return null;
+			if (_buffers.TryGetValue(key, out uint? buffer)) return buffer;
 			var (samples, channels, rate) = make();
-			if (samples == null || samples.Length == 0) {
-				_buffers[key] = 0;
-				return 0;
-			}
-			buffer = _device.CreateBuffer(samples, (uint)channels, (uint)rate);
+			buffer = samples == null || samples.Length == 0 ? (uint?)null : _device.CreateBuffer(samples, (uint)channels, (uint)rate);
 			_buffers[key] = buffer;
 			return buffer;
 		}
@@ -75,9 +71,9 @@ namespace ATSAccessibility.Audio {
 		/// <summary>Play a buffer now. <paramref name="pitch"/> is the playback rate (1 as recorded),
 		/// <paramref name="pan"/> -1 left to 1 right. A nonzero <paramref name="id"/> cuts that id's
 		/// last sound.</summary>
-		public static void Fire(ulong id, uint buffer, float gain, float pitch, float pan) {
-			if (_device == null || buffer == 0) return;
-			var desc = SourceDesc.Buffer_(id, buffer, Bounds.Point(new Vec3(0, 0, 0)))
+		public static void Fire(ulong id, uint? buffer, float gain, float pitch, float pan) {
+			if (_device == null || buffer == null) return;
+			var desc = SourceDesc.Buffer_(id, buffer.Value, Bounds.Point(new Vec3(0, 0, 0)))
 				.Relative(Math.Max(-1f, Math.Min(1f, pan))).OnBus(_bus).WithGain(Math.Max(0f, gain));
 			desc.Pitch = pitch;
 			_device.Fire(_space, desc);

@@ -168,7 +168,7 @@ namespace ATSAccessibility.Map.Footsteps {
 			return clip;
 		}
 
-		private static uint CueBuffer(string name) => ATSAccessibility.Audio.Cues.Buffer("footsteps/" + name, () => {
+		private static uint? CueBuffer(string name) => ATSAccessibility.Audio.Cues.Buffer("footsteps/" + name, () => {
 			var wav = Read(name);
 			return wav == null ? (null, 1, 1) : (wav.Samples, wav.Channels, wav.SampleRate);
 		});
