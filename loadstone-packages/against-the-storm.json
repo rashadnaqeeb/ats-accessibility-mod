@@ -4,7 +4,10 @@
   "id": "against-the-storm",
   "name": "Against the Storm",
   "detect": {
-    "steam": { "appId": 1336490, "dirName": "Against the Storm" },
+    "steam": [
+      { "appId": 1336490, "dirName": "Against the Storm" },
+      { "appId": 1400860, "dirName": "Against the Storm Demo", "name": "demo" }
+    ],
     "gog": {},
     "epic": {},
     "markers": ["Against the Storm.exe"]
