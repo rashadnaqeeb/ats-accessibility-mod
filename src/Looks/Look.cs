@@ -107,6 +107,13 @@ namespace ATSAccessibility.Looks {
 				case CapitalHomeDecorationModel decoration: return Said("home/" + decoration.Name);
 				case MenuSkin background: return Said("menuskins/" + background.Name);
 				case MenuSkinMetaRewardModel reward: return Of(reward.menuSkin);
+				case CapitalHomeDecorationMetaRewardModel reward: return Of(reward.decoration);
+				case EmbarkGoodMetaRewardModel reward: return Of(reward.good);
+				case CaravanGoodMetaRewardModel reward: return Of(reward.good);
+				case EmbarkEffectMetaRewardModel reward: return Of(reward.effect);
+				// The citadel's currencies are described with the goods, as "_Meta" and their name.
+				case CurrencyMetaRewardModel reward: return reward.currency?.currency != null ? Said("goods/_Meta " + reward.currency.currency.Name) : null;
+				case MetaCurrencyModel currency: return Said("goods/_Meta " + currency.Name);
 				case MenuMapGenerator menu: return Of(menu.skin);
 				case LookKey key: return Said(key.Key);
 				case NPCPanel speaker: return OfSpeaker(speaker);

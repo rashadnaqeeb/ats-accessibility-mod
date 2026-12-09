@@ -33,6 +33,10 @@ namespace ATSAccessibility.UI.Tooltips {
 
 		public override IEnumerable<object> LookThings { get { yield return _thing; } }
 
+		// A line of the page that names nothing with a look is about the page's thing, never the
+		// window the page was opened over: that one's picture would answer for a reward or a number.
+		public override bool LooksStopHere => true;
+
 		public override string Key => "overlay.details";
 		// No screen name: opening lands on the first line, which is the thing's name.
 		public override bool IsActive() => false; // only ever a child screen

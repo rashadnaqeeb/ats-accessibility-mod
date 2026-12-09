@@ -505,8 +505,10 @@ namespace ATSAccessibility.UI {
 		// What the focused line is about, then what its screen is, then the screen that one is over.
 		private IEnumerable<object> LookThings(NodeVtable node) {
 			yield return node.Look != null ? node.Look() : Tooltips.Details.Behind(node.OnDetails);
-			for (var screen = Screen; screen != null; screen = screen.ParentScreen)
+			for (var screen = Screen; screen != null; screen = screen.ParentScreen) {
 				foreach (object thing in screen.LookThings) yield return thing;
+				if (screen.LooksStopHere) yield break;
+			}
 		}
 
 		private static GraphDir ToDir(NavDirection dir) {

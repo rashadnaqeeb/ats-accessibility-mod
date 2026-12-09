@@ -53,6 +53,10 @@ namespace ATSAccessibility.Screens {
 		/// the screen shows, the most fitting first.</summary>
 		public virtual IEnumerable<object> LookThings { get { yield break; } }
 
+		/// <summary>Whether F2 looks no further than this screen: the screens under it are not what
+		/// the focused line is about (a details page over a window).</summary>
+		public virtual bool LooksStopHere => false;
+
 		/// <summary>Spoken when the screen gains focus. Null/empty = silent.</summary>
 		public virtual string ScreenName => null;
 
