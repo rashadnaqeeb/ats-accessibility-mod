@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Gri kaya bloklarından oluşan bir halkanın içinde, parlak yeşil sulu bir gölet.",
+			"Kayaların yükseklikleri düzensizdir; bir yanda, sivri uçlu, çıkıntılı bir kaya diğerlerinin yaklaşık iki katı yüksekliğe çıkar.",
+			"Daha açık yeşil ışık dalgaları suyun üzerinde hareket eder ve çevredeki kayalara yeşil bir ton verir.",
+			"Su kenarında üç tane su kamışı öbeği bulunur; başları kalın ve kahverengi, sapları mavimsi yeşil, yaprakları sararmıştır.",
+			"Kayaların dış tarafında alçak, yapraklı yeşil bitkiler büyür."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Alçak bir kaba gri kaya halkasının içinde, parlak yeşil sulu küçük bir gölet.",
+			"Halka önde en alçaktır ve arkada geniş, tümsekli tek bir kaya bloğuna doğru yükselir.",
+			"Daha açık yeşil ışık dalgaları suyun üzerinde hareket eder ve suyun yanındaki taşlar yeşil bir tona sahiptir.",
+			"Su kenarında, içlerinde biraz mavi ve turuncu olan, koyu yeşil yapraklardan oluşan iki dikenli öbek büyür."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Gri kaya bloklarından oluşan bir halkanın içinde, parlak mavi sulu bir gölet.",
+			"Kayaların yükseklikleri düzensizdir; bir yanda, sivri uçlu, çıkıntılı bir kaya diğerlerinin yaklaşık iki katı yüksekliğe çıkar.",
+			"Açık mavi ışık dalgaları suyun üzerinde hareket eder ve çevredeki kayalara mavi bir ton verir.",
+			"Su kenarında üç tane su kamışı öbeği bulunur; başları kalın ve kahverengi, sapları mavimsi yeşil, yaprakları sararmıştır.",
+			"Kayaların dış tarafında alçak, yapraklı yeşil bitkiler büyür."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Alçak bir gri-kahverengi kaya bloğu halkasının içinde, parlak mavi sulu küçük bir gölet.",
+			"Halka önde en alçaktır ve arkada geniş, tümsekli tek bir kaya bloğuna doğru yükselir.",
+			"Daha açık mavi ışık dalgaları suyun üzerinde hareket eder ve suyun yanındaki taşlar mavi bir tona sahiptir.",
+			"Gölette ve çevresinde hiç bitki büyümez."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Gri kaya bloklarından oluşan bir halkanın içinde, parlayan turuncu ve altın renkli sulu bir gölet.",
+			"Kayaların yükseklikleri düzensizdir; bir yanda, sivri uçlu, çıkıntılı bir kaya diğerlerinin yaklaşık iki katı yüksekliğe çıkar.",
+			"Parlak sarı dalgalar suyun üzerinde hareket eder ve çevredeki kayalarda altın rengi ve pas rengi çizgiler vardır.",
+			"Yüzeyden küçük turuncu kıvılcımlar yukarı doğru yükselir.",
+			"Su kenarında üç tane su kamışı öbeği bulunur; başları kalın ve altın kahverengi, sapları mavimsi yeşildir; kayaların dış tarafında ise alçak, yapraklı yeşil bitkiler büyür."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Alçak gri bir kaya halkasının içinde, parlayan turuncu ve altın renkli sulu küçük bir gölet.",
+			"Halka önde en alçaktır ve arkada geniş, tümsekli tek bir kaya bloğuna doğru yükselir.",
+			"Parlak sarı dalgalar suyun üzerinde hareket eder ve suyun yanındaki taşlarda altın rengi ve turuncu lekeler vardır.",
+			"Yüzeyden küçük turuncu kıvılcımlar yukarı doğru yükselir.",
+			"Gölette ve çevresinde hiç bitki büyümez."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Gri kaya bloklarından oluşan bir halkanın içinde, parlak mavi sulu bir gölet.",
+			"Kayaların yükseklikleri düzensizdir; bir yanda, sivri uçlu, çıkıntılı bir kaya diğerlerinin yaklaşık iki katı yüksekliğe çıkar.",
+			"Açık mavi ışık dalgaları suyun üzerinde hareket eder ve çevredeki kayalara mavi bir ton verir.",
+			"Su kenarında üç tane su kamışı öbeği bulunur; başları kalın ve kahverengi, sapları mavimsi yeşil, yaprakları sararmıştır.",
+			"Kayaların dış tarafında alçak, yapraklı yeşil bitkiler büyür."
+		]
+	}
+}

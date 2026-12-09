@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Pirinç Demirhane adlı, soluk tuğladan kocaman, kare bir kule, Kale'nin sağındaki alçak kaya tepeciğinin üzerinde durur.",
+			"Kulenin çevresinde taş çıkıntılar dolanır, yanlarına pirinç yakalıklı kalın mavi borular sabitlenmiştir ve çatıda pirinç başlıklı iki kısa baca durur.",
+			"Sol yanına dayalı, mavi çatılı, küçük, ahşap çerçeveli bir salon var ve salonun arkasında bir sıra büyük dişli çark durur."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"Sağdaki kayalık yükseltinin tepesinde Uyanık Alev Manastırı duruyor; iki kare kulesi ve açık mavi, uzun, sivri kule uçları olan beyaz taş bir kilise.",
+			"Kemerli kapıdan ve kuleler arasındaki sivri pencere çiftinden altın ışık yayılıyor; arkadaki uzun, koyu salon mavi sisin içinde kayboluyor."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Altta Kale geniştir ve beyazdır; yüksek kemerli bir kapının her iki yanında kalın, eğik duvarlar ve kapının üstünde kıvrımlı koyu demir işçiliği var.",
+			"Oradan yukarı kule basamak basamak daralır, sıra sıra yüksek kemerlerle kaplıdır ve tepede iki ince yarıma ulaşır.",
+			"Yarımların iç kenarları turuncu parlar ve aralarındaki koyu bir panelde, yapraklı bir dalın turuncu amblemi parlar."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"Soldaki yüksek kayalığın en tepesinde, ovanın çok yukarısında, İlk Şafak Karargâhı duruyor.",
+			"Beyaz tuğla duvarlı, kıvrık mavi çatılı ve sivri mavi çatılı iki yuvarlak ahşap kulesi olan yüksek, ahşap çerçeveli bir salon; yanına üç büyük, kollu ahşap çark sabitlenmiş."
+		]
+	},
+	"Home": {
+		"text": [
+			"Ön planda, merkezin hemen solunda çimenlerin üzerinde senin evin, küçük bir ahşap ev duruyor.",
+			"Yosunlu, mavi padavralı çatısı yüksek, sivri bir tepeden her iki yanda yere kadar eğimli; turuncu-kahverengi ön yüzünde iki küçük sivri kapı açıklığı ve bunların üstünde dar bir pencere var.",
+			"Yanında, uzun bıyıklı ve sakallı, kaşları çatık yaşlı bir adamın başı biçiminde oyulmuş bir kaya var."
+		]
+	},
+	"Market": {
+		"text": [
+			"Loş Meydan'ın çevresindeki kasaba, canlı turuncu-kırmızı çatılı yüzlerce kereste ev ve kısa yuvarlak kule olarak, Kale'nin eteğindeki ovada birbirine yakın duruyor.",
+			"Duvarlarda minik pencereler sarı parlıyor ve sokaklardan mavi sis süzülüyor."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Birkaç kanadı olan büyük gri taş bir bina, Obsidyen Arşiv, soldaki yamacın dibinde çimenlerin üzerinde duruyor.",
+			"Yosunlu mavi çatılarının altın kenarlı kavisli tepeleri var ve çatıların altında sıra sıra sivri pencerelerde kehribar ışık parlıyor.",
+			"Kemerli kapılar kırmızı ve kalın yeşil sarmaşık binanın sağ ucunu kaplıyor."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"Sağ ön planda, ormanın kıyısında Öncüler Kapısı duruyor; beyaz duvarlı ve altta dışa doğru kıvrılan dik, yosunlu mavi çatılı, yüksek, ahşap çerçeveli bir ev.",
+			"Evin yanına, içinde örtülü vagonlar olan uzun, açık bir sundurma eklenmiş ve ön basamakların yanında canlı kırmızı örtülü bir vagon daha duruyor."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Kale'nin çok solunda, dar koyu kaya çıkıntısının tepesinde Ön Saf Kulesi durur.",
+			"Koyu mavi-gri, ince, yuvarlak bir kuledir; yukarıya kadar dik kaburgaları ve küçük kanca halkaları var ve tepede büyük pençelerden bir halka boş bir alanın çevresinde içe doğru kıvrılır."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Ortasında kocaman beyaz bir kule ve arkasında daha da büyük bir yanardağ olan, yukarıdan görülen geniş, sisli bir vadi.",
+			"Solda gökyüzü soluk mavi ve krem renklidir, bulutlarda biraz altın var ve sağa doğru koyu mavi bir fırtınaya dönüşerek kararır.",
+			"Yanardağ arka planın ortanın sağındaki kısmını doldurur; gri-yeşil yamaçlarında parlayan turuncu lav çizgileri var ve tepesi fırtınada gizlidir.",
+			"Eteğindeki beyaz kule, tepesinden ikiye bölünmüş olan Kale'dir.",
+			"Yarıkta canlı turuncu bir ışık yanar ve ondan bulutlara doğru dimdik turuncu bir ateş huzmesi fırlar.",
+			"Kale'nin solunda, alçak, puslu tepelerin önünde dar koyu bir kaya çıkıntısı durur ve sağında çıplak kayadan alçak bir tepecik uzanır.",
+			"Kulenin önünde düz bir ova uzanır ve sana daha yakın, vadiyi koyu bir orman kuşağı keser; ağaçların arasında sis var.",
+			"Sol ön planda, kayalarla serpilmiş yeşil bir yamaç yüksek bir kayalığa yükselir; kayalığın düz tepesi dik bir uçurumun üzerine eğilir ve açık renkli bir patika yol ona doğru kıvrılır.",
+			"Sağda, ormanın içinden ikinci bir kayalık yükselti çıkar ve ondan kalın sis süzülür."
+		]
+	}
+}

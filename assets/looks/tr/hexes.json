@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Hardal sarısı ve zeytin yeşili alçak arazi; üzerinde deniz mavisi ve koyu yeşil çizgiler var.",
+			"Zemin alçak ve hafif kırışık; daha koyu deniz mavisi sırtlar ve sarının arasında birkaç küçük, sivri deniz mavisi tepe var.",
+			"Bazı yerlerde deniz mavisi ortaya yakın tek bir leke halinde toplanıyor, bazı yerlerde sarının üzerinde çizgiler halinde dağılıyor.",
+			"Birçok kesimden, ince kollara ayrılan parlak mavi bir nehir geçiyor."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Bir yığın çıplak, soluk gri kaya.",
+			"Kaya kaba, köşeli bloklara kırılmış; bloklar gümüş grisi, üst yüzlerinde beyaz ışık ve hafif mavi bir ton var.",
+			"Blokların arasında derin siyah çatlaklar var ve bazı çatlaklarda biraz koyu yeşil görünüyor.",
+			"Bazı yerlerde bloklar uzun, kıvrımlı sıralar halinde uzanıyor, bazı yerlerde kayanın içine yuvarlak, koyu bir çukur çöküyor."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Yüksek, koyu renkli bir yanardağ; yamacının yarısında yuvarlak bir teras üzerinde soluk renkli taştan bir kale var.",
+			"Tepedeki krater parlayan turuncu-kırmızı lavla dolu ve aynı kırmızıdan çizgiler yamaçlardan aşağı iniyor; çizgiler siyah, gri ve mavi-yeşil kaya kıvrımlarının arasından geçiyor.",
+			"Kraterden siyah bir duman sütunu yükseliyor ve içinde turuncu kıvılcımlar var.",
+			"Teras dağın yamacından dışarı çıkıyor ve kenarında soluk renkli taştan alçak bir duvar var.",
+			"Hemen altında parlak sarı-yeşil zemin uzanıyor.",
+			"Kale terasın ortasında duruyor ve yan yana iki yüksek, dik, dar kulesi var.",
+			"Kulelerin arasında sivri kemerli bir kapı var ve kapının üstünde yapraklı bir dalın kırmızı arması duruyor.",
+			"Kulelerin iki yanında daha alçak, kare binalar duruyor; kapıdan döşeli bir yol çıkıyor ve duvara doğru genişliyor.",
+			"Yanardağın eteklerinde, kırışık çıplak kayadan daha küçük tepeler var ve kenarlarda yeşil arazi görünüyor."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Mor ve mavi tepeler.",
+			"Alçak, çıplak sırtlar arazinin ortasını kaplıyor; sırtlar gri-mavi ve kenarları daha soluk.",
+			"Etraflarında zemin yumuşak bir eğimle aşağı iniyor; renkler yumuşak lekeler halinde birbirine karışıyor.",
+			"Bazı yerler çoğunlukla mat mor, bazıları çoğunlukla güçlü, koyu mavi, bazıları ise ikisinin eşit karışımı.",
+			"Işık loş."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Koyu mavi tepeler ve mat kahverengi toprak lekeleri.",
+			"Yüksek arazi, neredeyse mora yakın çok koyu bir mavi renkte, alçak ve sivri sırtlardan oluşan bir yığın; sırtların üstünde daha soluk bir ışık var.",
+			"Sırtların arasında yumuşak haki ve açık kahverengi lekeler uzanıyor.",
+			"Bazı kesimler neredeyse tamamen mavi, bazılarında zeminin çoğunu kahverengi kaplıyor.",
+			"Çoğunda ince mavi dereler kıvrılarak geçiyor.",
+			"Neredeyse hiç yeşil yok ve arazi karanlık ve kasvetli."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Tuğla kırmızısı arazi; arduvaz grisi ve grimsi mor sırtlar var.",
+			"Kırmızı zemin alçak, kırışık yamaçlar halinde kıvrılıyor.",
+			"Sırtlar çıplak kaya olarak bu zeminden yükseliyor; bazıları küçük, sivri tepeler halinde ve birkaç vadide koyu deniz mavisi var.",
+			"Sırtlar uzun bir dağ silsilesi, sıkı bir tepe grubu ya da aralarında kırmızı toprak olan birkaç küçük grup oluşturabiliyor.",
+			"Mat mavi-mor ince dereler kırmızı zeminin bazı kısımlarında kıvrılarak ilerliyor."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Zeytin yeşili ve sarımsı yeşil arazi; üzerinde yuvarlak, neredeyse siyah noktalar var.",
+			"Zemin alçak ve yumuşak görünüyor; renkleri haki, zeytin yeşili ve altın.",
+			"Bir kısmı, suyu olmayan, yükseltilmiş, tümsekli bir yaylaya çıkıyor.",
+			"Başka yerlerde parlak mavi bir nehir arazide kıvrılıyor; yükseltilmiş bir kıyının etrafından dolanıyor ya da birçok kola ayrılıp araziyi adalara bölüyor."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Ortada alçak deniz mavisi dağlara yükselen yeşil yamaçlar.",
+			"Kenarlar düz ve çimenli; limon yeşilinden zümrüt yeşiline kadar birçok yeşil ton var ve zemin oradan hafifçe yükseliyor.",
+			"Ortada kaya çıplak; mavi-gri ve deniz mavisi, alçak, kırışık tepeler halinde.",
+			"Tepeler tek bir grup halinde durabiliyor, iki dağınık grup halinde uzanabiliyor ya da tek bir uzun sırt oluşturabiliyor.",
+			"Bazı yerlerde parlak mavi bir dere yeşilin arasından kıvrılıyor.",
+			"Arazi sakin görünüyor."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Parlayan damarlardan oluşan bir ağın altında koyu mavi tepeler.",
+			"Zemin, neredeyse mora yakın çok koyu mavi renkte, alçak ve sivri sırtlardan oluşan bir yığın; aralarında mat kahverengi lekeler var.",
+			{
+				"veins=red": "Parlak kırmızı ışık bütün araziyi kalın, kıvrımlı damarlar halinde kaplıyor ve her kenar boyunca düz bir kırmızı çizgi uzanıyor.",
+				"veins=lavender": "Parlak lavanta rengi ışık bütün araziyi kalın, kıvrımlı damarlar halinde kaplıyor ve her kenar boyunca düz bir lavanta rengi çizgi uzanıyor."
+			},
+			"Bazı yerlerde ince mavi dereler görünüyor.",
+			"Arazi karanlık ve kasvetli."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Soluk mavi-gri tepeler, soğuk ve sisli.",
+			"Renkler birbirine yakın kalıyor; arduvaz mavisinden hafif deniz mavisi tonlu soluk griye kadar değişiyor ve kırışık üst yüzlerde beyaz ışık var.",
+			"Alçak, kıvrımlı sırtlar zeminin çoğunu kaplıyor.",
+			"Birçok yerde parlak mavi dereler araziyi boydan boya dallanıyor ve ince kollara ayrılıyor."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Külrengi kayadan bir merkezin çevresinde pas renkli arazi.",
+			"Alçak zemin, yanık turuncu, koyu sarı ve koyu kırmızımsı kahverenginden oluşan bir yama işi gibi.",
+			"Ortaya doğru gri oluyor ve orada çıplak, tırtıklı tepeler duruyor.",
+			"Bazı kesimler çoğunlukla kömür grisi, bir yanında turuncu var.",
+			"Diğerleri daha parçalı ve taşın rengi yeşilimsi.",
+			"Birkaçında, turuncu girdapların arasında tek bir soluk sırt yükseliyor ve yanında parlak mavi, dallanan bir dere var."
+		]
+	}
+}

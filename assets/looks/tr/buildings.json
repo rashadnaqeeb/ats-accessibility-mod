@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Mavimsi gri taştan küçük bir kale; arkanın ortasında uzun bir kule, her ön köşede ise daha kısa bir kule vardır.",
+			"Üç kulenin hepsinin dik, sivri, mavi çatıları vardır; çatılar yuvarlak uçlu padavralarla kaplıdır ve uçlarında ince bir bakır sivri uç bulunur.",
+			"Her çatının alt kenarı boyunca bir sıra bakır diken uzanır ve her köşede daha uzun, çengelli bir diken vardır.",
+			"Her ön kulede neredeyse iki kat yüksekliğinde, sivri, parlak kırmızı bir vitray pencere vardır; pencerenin üzerinde dallanan siyah çizgiler uzanır.",
+			"Bu kulelerin arasında, geniş taş basamaklar üç yönden dalgalı bir bakır çerçevenin içindeki dar, koyu kırmızı çift kapıya çıkar.",
+			"Kapının üstünde gümüşi gri renkte bir yarasa oyması vardır; yarasa öne eğilmiştir, kanatları kalkıktır ve uzun kulakları diktir.",
+			"Arkada, bakır kenarlı mavi bir çatı uzun kulenin her iki yanında aşağı eğimlidir ve çatının altında bir çift küçük kırmızı pencere vardır."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Kısa, kalın direkler üzerinde, düz çatılı uzun bir ahşap baraka; barakanın sağ ucunda mavi metalden iki büyük, yuvarlak depo durur.",
+			"Depoların pirinç bantları vardır ve yükseklikleri yaklaşık barakanın yüksekliği kadardır.",
+			"Arkadaki deponun üstünde, içinde parlak mavi su olan geniş, açık bir huni vardır.",
+			"Ön deponun üstünden kalın bir boru kıvrılarak barakanın çatısına uzanır.",
+			"Çatı kalaslardan yapılmıştır; çatının arka kenarında, kavisli metal çubuklarla kapatılmış, parlayan mavi sulu iki yuvarlak havuz vardır.",
+			"Duvarlar sarı tahtadır ve altında yeşil bir şerit vardır.",
+			"Ön cephenin sol ucunda kısa bir ahşap merdiven, eğimli kırmızı bir çatının altındaki küçük bir sundurmaya ve kırmızı bir kapıya çıkar.",
+			"Sundurmanın sağında, duvardan iki mavi boru çıkar ve aşağı doğru kıvrılıp toprağa girer; yanlarında mavi su dolu iki fıçı ve birkaç yeşil kavanoz vardır.",
+			"Arka duvarda mavi camdan bir tüp, pirinç ve mavi renkte küçük bir motor ve büyük, kırmızı bir vana çarkı vardır."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mor çatılı, alçak, dikdörtgen biçimli beyaz bir bina; çok kalın, mavi bir boru çatının üstünden sağdaki metal bir depoya iner.",
+			"Çatı dört kenardan hafif eğimle yükselip küçük, düz bir tepeye varır ve tepede parlak pirinç bir kubbe vardır.",
+			{
+				"working=yes": "Kubbenin tabanının yanından beyaz buhar fışkırır."
+			},
+			"Boru kubbenin yanından çıkar, yana doğru uzanır, kırmızı bir vana çarkının yanından geçer ve dik biçimde depoya girer.",
+			"Depo, yan yatmış, donuk mavi metalden yuvarlak bir fıçıdır; üzerinde, parlak mavi gözlü ve geniş ağızlı pirinç kurbağa yüzleri vardır.",
+			{
+				"working=yes": "Deponun ön ucundaki bükülmüş bir borudan beyaz buhar fışkırır."
+			},
+			"Pirinçle birleştirilmiş koyu mavi tüpler çatının kenarı boyunca etrafı dolaşır.",
+			"Duvarların üst kısmında soluk petrol yeşili bir desen vardır; köşelerde, altta dışa doğru kıvrılan pirinç kaburgalar vardır.",
+			"Ön kapı dar, sivri bir kemerdir; yanındaki duvarda, parlak mavi su dolu iki cam silindir vardır.",
+			"Arkada pirinç çerçeveli iki dar, koyu pencere vardır."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Kısmen yıkılmış, uzun, yuvarlak bir taş tapınak; altta bir halka halinde kalın sütunlar, üstlerinde iki yuvarlak kat ve en üstte kırık bir kubbe vardır.",
+			"Taş yosunlu ve mavimsi yeşildir; bantları ve kenarları kararmış bakırdandır.",
+			"Sütunlar, bakır kıvrık çizgilerle kaplanmış, soluk renkli taş plakalardan yapılmış geniş, yuvarlak bir zeminin üzerinde durur.",
+			"Sütunlar alt katı, yani geniş bir duvar halkasını taşır.",
+			"Üst kat daha dardır; bakır çerçeveli birkaç sivri penceresi vardır ve kavisli taş kaburgalar alt duvarın üstünden ona doğru yaslanır.",
+			"Daha fazla taş kaburga kubbenin çevresinde yukarı kıvrılır ve tepede birleşmeden durur.",
+			"Kaburgaların arasında kubbenin soluk yeşil tuğlasından yalnızca düzensiz parçalar kalmıştır.",
+			"Arkada, kubbedeki bir boşlukta açık kahverengi bir taş levha durur; levhada dalgalı ışınları olan siyah bir güneş ve parlayan turuncu bir merkez vardır."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uçları yuvarlak, mor çatılı beyaz bir bina; çok kalın, mavi bir boru çatının üstünden çıkar ve ön tarafta yere kadar iner.",
+			"Çatı yumuşak, yuvarlak katmanlar halinde yükselir; her katman altındakinden küçüktür ve en üstte küçük, düz bir tepe vardır.",
+			"Çatının alt kenarının çevresinde pirinç ve soluk turkuaz renkli geniş bir kenar vardır; kenarın içinde koyu mavi tüp parçaları durur.",
+			"Düz tepede, yuvarlak mavi bir tabanın üzerinde pirinç bir kubbe oturur.",
+			{
+				"working=yes": "Kubbenin tepesinden gri duman yükselir."
+			},
+			"Boru kubbenin yanından çıkar ve kenarın üzerinden kıvrılır; duvarın yanından aşağı inen kısmında kırmızı bir vana çarkı vardır.",
+			"Pirinç kaburgalar beyaz duvarlara dayanır ve altta dışa doğru kıvrılır.",
+			"Ön taraftaki kapı girişi dar, sivri bir kemerdir; üstünde koyu mor bir kumaş sarkar ve yanında ahşap bir tabela vardır.",
+			"Kapı girişinin çevresinde parlayan mavi su dolu bir fıçı, yuvarlak mavi kavanozlar ve üstünde soluk renkli mantarlarla dolu bir sepet olan bir kasa durur.",
+			"Arka duvarda pirinç kapaklı iki mavi silindir üst üste yatar ve altlarında yuvarlak, mavi bir mücevher vardır.",
+			{
+				"working=yes": "Arka duvarda mücevherin yanından beyaz bir buhar jeti fışkırır."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Beyaz duvarlı ve çoğunlukla vitraydan yapılmış yuvarlak çatılı bir atölye.",
+			"Cam, arkada ve iki uçta aşağı doğru kıvrılır; mavi, mor ve limon yeşili desenli, şişkin camlar pirinç bir ızgarada tutulur.",
+			"Ön tarafta çatı, ortasında küçük mavi bir cam panel olan düz, beyaz bir duvarla biter.",
+			"En üst kısım düz ve koyudur; üstünde pirinç bir kubbe ve daha uzun, parlak mavi su dolu, sivri pirinç kapaklı bir cam silindir durur.",
+			{
+				"working=yes": "Kubbeden gri duman yükselir ve cam silindirin tabanında beyaz buhar püskürür."
+			},
+			"Mavi tüpler çatının alt kenarı boyunca dolanır ve duvarlar boyunca pirinç kaburgalar altta dışa doğru kıvrılır.",
+			{
+				"storm=no": "Sivri ön kapı girişinin üstünde mor bir tente, eklemli pirinç kolları üzerinde katlanmış durur; altında üst üste dizilmiş kasalar ve parlayan mavi su dolu bir fıçı vardır.",
+				"storm=yes": "Sivri ön kapı girişinin üstünde mor bir tente, eklemli pirinç kolları üzerinde uzağa kadar gerilir ve üst üste dizilmiş bazı kasaları ve su dolu bir fıçıyı örter."
+			},
+			"Ön duvarın sağ ucunda, çatıdan inen bir boru, üzerinde yuvarlak mavi mücevher olan kalın, dik, mavi bir buhar kazanına girer.",
+			{
+				"working=yes": "Buhar kazanının yanından beyaz buhar fışkırır."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Üç bölümlü beyaz taş bir kır evi; solda kalaslardan yapılmış bir teras, ortada düz çatılı bir oda ve sağda dik, mavi çatılı daha yüksek bir bölüm vardır.",
+			"Terasta, mavimsi gri tuğladan kubbeli bir ekmek fırını durur; fırının ağzında kıpkırmızı közler ve turuncu kille kapatılmış kısa bir taş baca vardır.",
+			"Fırının yanında kırmızı bir kapı ortadaki odaya açılır.",
+			"Terasın ön tarafına kısa bir taş basamak dizisi çıkar ve yanında, uzun bir koldan sarkan, kalkan biçimli ahşap bir tabela asılıdır.",
+			"Ortadaki odanın düz çatısında çuvallar, kasalar ve yarılmış tomruklar yığılıdır ve aralarında kalın, mavi, metal bir baca durur.",
+			{
+				"working=yes": "Metal bacadan ve fırının bacasından gri duman yükselir."
+			},
+			"Dik çatı yosunlu arduvaz parçalarla kaplıdır ve altta dışa doğru kıvrılır; her iki kenarı boyunca kalın, kavisli kirişler vardır.",
+			{
+				"working=no": "Beyaz taş duvarlarda kehribar camlı ve koyu, dallanan parmaklıklı sivri pencereler vardır.",
+				"working=yes": "Beyaz taş duvarlardaki sivri pencerelerden turuncu ışık dışarı yayılır."
+			},
+			"Kır evinin tamamı koyu taştan alçak kemerlerin üzerinde durur."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Kenarları bakırla çevrili, koyu mavimsi gri taştan uzun, dar bir kule; biri önde, biri yanda olmak üzere iki alçak kanadı vardır.",
+			"Kulenin çatısı altta geniştir ve dik biçimde uzun, ince bir uca doğru yükselir.",
+			"Çatı, uçları yuvarlak, koyu mavi padavralarla kaplıdır ve dört köşesindeki bakır kenarlar yukarı doğru çengel şeklinde kıvrılır.",
+			"Kanatların köşelerinde keskin bakır dikenler durur ve dar, sivri pencereler parlak kırmızıdır.",
+			{
+				"level=0,1": "Ön kanadın kendine ait küçük bir mavi çatısı vardır ve ön tarafında sivri bir bakır kemer bulunur.",
+				"level=2": "Ön kanadın kendine ait küçük bir mavi çatısı vardır; çatının tepesinde siyah demir dikenler ve ön tarafında sivri bir bakır kemer bulunur."
+			},
+			"Bu kemerin altında giriş vardır; giriş, dalgalı, sivri bir bakır çerçevenin içinde bir çift koyu kırmızı kapıdır.",
+			{
+				"level=2": "Ucu sivri, uzun, parlak kırmızı sancaklar kapıların her iki yanında asılıdır."
+			},
+			{
+				"level=0": "Yan kanadın düz çatısında kalın bir bakır buhar kazanı yatar.",
+				"level=1,2": "Yan kanadın düz çatısında kalın bir bakır buhar kazanı yatar ve ondan sivri kapaklı daha ince bir boru yukarı çıkar."
+			},
+			{
+				"level=0": "İki kanat arasındaki köşede alçak, yuvarlak bir bakır büyük fırın durur; yarıklarından turuncu ateş görünür ve hilal desenli koyu bir kapağı vardır.",
+				"level=1,2": "İki kanat arasındaki köşede, yarıklarından turuncu ateş görünen yuvarlak bir bakır büyük fırın durur; ondan kalın bir bakır baca, kulenin çatısının alt kenarını geçerek dört köşeli yıldız biçimli bir kenara kadar yükselir."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Köşeleri yuvarlak beyaz bir bina; solda iki katlı, sağda tek katlıdır.",
+			"Yüksek kısmın alçak, eğimli, mor bir çatısı vardır.",
+			"Bu çatıda üç şey durur: sivri pirinç kapaklı, parlayan mavi bir cam silindir, küçük bir pirinç kubbe ve kemer biçiminde bükülmüş kısa mavi bir boru.",
+			"Alçak kısmın, mavi, mor ve parlak yeşil camlardan oluşan, pirinç çerçeveli vitray yuvarlak bir çatısı vardır.",
+			{
+				"storm=no": "Cam çatının üstünde mor kumaştan bir gölgelik, pirinç çubuklar üzerinde yarı katlanmış asılıdır.",
+				"storm=yes": "Cam çatının üstünde mor kumaştan bir gölgelik, pirinç çubuklar üzerinde sonuna kadar açılmıştır."
+			},
+			"Her katın üst kısmı boyunca, içinde mavi boruların yattığı pirinç bir oluk dolanır.",
+			{
+				"storm=no": "Ön tarafta, zemin seviyesinde bir sıra kapı girişi vardır; üstlerinde mor bir tente, bükülmüş pirinç kollar üzerinde duvara doğru katlanmıştır.",
+				"storm=yes": "Ön tarafta, zemin seviyesinde bir sıra kapı girişi vardır; üstlerinde mor bir tente, pirinç kollar üzerinde uzağa kadar gerilmiştir."
+			},
+			"Sol uç duvarına kalın mavi borular yığılmıştır ve sağ uç duvarına parlayan mavi camdan iki tüp monte edilmiştir."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Koyu mavimsi gri taştan küçük, dar bir kale; zemin katı kare biçimlidir ve üstünde, biri ötekinden çok daha uzun, iki kare kule vardır.",
+			"Uzun kule arka köşede, kısa kule ise ona çapraz yönde, ön köşede durur.",
+			"Her kulenin mavi pullardan oluşan dik, sivri bir çatısı vardır; ucunda uzun bir bakır diken ve her köşede bir tane daha bulunur.",
+			"Uzun kulenin iki dış duvarının her birinde koyu kırmızı camdan uzun, sivri bir pencere vardır; kısa kulenin ise daha küçük, parlak kırmızı pencereleri vardır; hepsi bakır çerçevelidir.",
+			"Kısa kulenin her iki yanında küçük mavi bir çatı, dikenlerle kaplı bir bakır sivri uca doğru eğimlidir.",
+			"Bu çatıların altında zemin katın iki ön duvarı açıktır ve her birinde bir sıra alçak taş kemer vardır.",
+			"Kısa kulenin altında, boynuzlu ve yarasa kanatlı bir taş gargoyl köşeden dışarı eğilir.",
+			"Gargoylun altında ve iki dikenli sivri ucun altında dar kırmızı sancaklar asılıdır."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yuvarlak, yeşil çatılı küçük bir ahşap ev; sağında, üzerinde iki büyük kazan bulunan açık bir platform vardır.",
+			"Çatının tepesi boyunca ince daireler ve eşkenar dörtgenlerle oyulmuş, geniş, soluk yeşil bir taş şerit uzanır.",
+			"Şeridin altında çatı, parlak yeşil, yaprak biçimli padavralarla kaplıdır ve aynı padavralardan bir saçak duvarların üzerine sarkar.",
+			"Ön eğimin ortasında, içine parlayan mavi ovaller yerleştirilmiş, birbirine dolanmış kahverengi köklerden bir ağ vardır.",
+			"Sol uçta, çatının arkasından sivri kapaklı mavi metal bir baca yükselir.",
+			{
+				"working=yes": "Bacadan gri duman yükselir."
+			},
+			"Duvarlar, eğri ağaç gövdelerinin arasında gri-mavi ahşaptır ve ön gövdelerde mavi cam toplar vardır.",
+			{
+				"working=no": "Küçük, sivri pencerelerde biraz turuncu olan desenli mavi cam vardır.",
+				"working=yes": "Küçük, sivri pencerelerden parlak turkuaz ışık dışarı yayılır."
+			},
+			"Ön kapı, soluk renkli parmaklıklı küçük sivri bir kemerdir ve kendine ait küçük bir sundurmanın içindedir.",
+			"Platformdaki kazanlar kapaklı, koyu metaldendir ve alt yarıları donuk kırmızı parlar.",
+			"Ev ve platform, birbirine dolanmış sarmaşıklarla oyulmuş ortak bir taş tabana oturur."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Kalın, yuvarlak bir çatısı olan ve çatının üstünde çok geniş bir ağaç kütüğü bulunan, küçük, kare biçimli bir ahşap ev.",
+			"Kütük soluktur, kenarı düzensizdir ve içinde yıllık halkaları görünür; çevresini yosunlu kayalar ve yapraklı bitkiler sarar.",
+			{
+				"level=1,2": "Metal bantlarla bağlanmış kesilmiş tomruk demetleri, kütüğün iki yanına dayalıdır."
+			},
+			"Kütüğün altında çatı, düzensiz ahşap padavra katmanlarıyla genişler; padavralar üstte paslı turuncu, altta soluk gri kahverengidir.",
+			{
+				"level=1,2": "Çatının ön tarafında, kalın bir ahşap kemerin altında, üstü yuvarlak, içi karanlık küçük bir çatı katı penceresi vardır."
+			},
+			{
+				"level=0": "Uçları keskin sivri, kızılımsı dev tomruklar çatının ön ve arka kenarları boyunca yatar ve öndeki tomruğa kısa ışınları olan küçük bir yarım daire oyulmuştur.",
+				"level=1,2": "Uçları keskin sivri, mavi metalle bağlanmış, kızılımsı dev tomruklar çatının ön ve arka kenarları boyunca yatar ve öndeki tomruğa kısa ışınları olan küçük bir yarım daire oyulmuştur."
+			},
+			"Evin köşelerini, kırık dalların dikenli kalıntıları ve yere yayılan köklerle birlikte dört bütün ağaç gövdesi taşır.",
+			"Aralarındaki duvarlar gri kahverengi tahtadır ve altta zikzak biçiminde örülmüş ahşap şeritler vardır.",
+			"Ön kapı alçak ve yuvarlaktır, mavimsi yeşil kalaslardan yapılmıştır ve kalın bir ahşap çerçevesi vardır.",
+			{
+				"level=2": "Kapının üstünde sarı kıvrımlı ve mavi eşkenar dörtgenli turuncu kumaştan bir tente asılıdır; kapının yanında parlak mavi su dolu bir fıçı, bir kil kavanoz ve bir balta durur."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Bir yanında balkonu olan, sade ve yıpranmış, iki katlı bir ahşap ev.",
+			"Ön tarafta uzun, eğimli bir çatı evin tepesinden neredeyse kapıya kadar iner; çatı, solmuş petrol yeşili ve açık kahverengi, düzensiz padavralarla kaplıdır.",
+			{
+				"livedin=no": "Kendi sivri çatısı olan küçük bir pencere eğimden dışarı çıkar ve evin çevresinde daha fazla küçük pencere vardır; hepsinde kehribar cam bulunur.",
+				"livedin=yes": "Kendi sivri çatısı olan küçük bir pencere eğimden dışarı çıkar ve evin çevresinde daha fazla küçük pencere vardır; hepsinden turuncu ışık dışarı yayılır."
+			},
+			"Eğimin arkasında evin üst kısmı neredeyse düzdür ve kalaslarla kaplıdır; bir ucunda, geniş kenarlı, kalın, mavimsi gri metal bir baca durur.",
+			"Duvarlar, ağır kerestelerin arasında dik duran gri kahverengi tahtalardır ve ön tarafta kare biçimli kırmızı bir kapı vardır.",
+			"Balkon, üst kat seviyesinde, kalın direkler üzerinde durur.",
+			"İkinci kırmızı bir kapı, zikzak desenli küçük bir tentenin altında balkona açılır; altta kasalar ve yeşil kavanozlar saklanır."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Yuvarlak çatılı büyük bir ahşap vagon; sivriltilmiş kazıklardan oluşan dört kümenin arasına park edilmiştir.",
+			"Çatı parlak kırmızı tahtalardandır; altındaki yanlar koyu mavidir ve birbirine dolanan beyaz kurdelelerle boyanmıştır.",
+			"Çatının ortasına petrol yeşili bir kumaş serilidir ve her yanına sivri uçlu yeşil bir flama sarkar.",
+			"Vagonun sarımsı kalaslardan alçak bir kenarı ve telli dört büyük tekerleği vardır.",
+			"Bir uçta birkaç basamak yuvarlak bir ahşap kapıya çıkar ve basamakların üstündeki bir kirişte demir bir fener turuncu parlar.",
+			"Uzun yanlardan birinin yanında siyah demir çubuklardan uzun bir kafes durur; kapısı açıktır ve içi boştur.",
+			"Kazıklar, soluk renkli uçlu ve dikenli metal halkalı kalın direklerdir ve vagonun her köşesinin yanında bir küme vardır.",
+			"Kazıklarla vagon arasında kasalar, bir çuval, parlak mavi su dolu bir leğen ve kapalı bir hazine sandığı vardır."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Uzun, yabani otlardan oluşan sık bir küme.",
+			"Yapraklar geniş, sivri ve hafifçe kıvrıktır; köklerde koyu yeşil, uçlarda açık yeşildir.",
+			"O kadar sık büyürler ki aralarında toprak görünmez; her yöne eğilirler ve en uzunları ortada dik durur."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"L biçiminde, kenarları altınla çevrili siyah taştan bir demirhane; bir kanadı arkada boydan boya uzanır, bir kanadı sağda öne doğru çıkar.",
+			"Ön kanatta kalın, sekiz köşeli bir kule durur ve açık tepesinden uzun, sarı ve turuncu bir alev yükselir.",
+			"Kulenin yanlarındaki uzun, dar yarıklar sarı parlar; kulenin altının çevresinde çatı, içinden ateş parlayan siyah bir ızgaradır.",
+			"Bu kanadın önünde basamaklar, turuncu ışıkla aydınlanan geniş bir girişe çıkar.",
+			"Girişin üstünde büyük bir ejderha başı vardır; gözleri dar ve turuncudur, aşağı bakan gümüş bir burnu vardır ve alnından geriye doğru altın plakalardan bir yelpaze yayılır.",
+			"Arka kanadın ağır, koyu gri padavralardan yuvarlak bir çatısı vardır ve çatıda bir sıra parlayan yuva bulunur.",
+			"Kulenin arkasında, bu çatıdan koyu kırmızı bir baca yükselir; baca üste doğru daralır, boynunun çevresinde altın plakalar vardır ve yanından, çatı boyunca kalın siyah bir boru geçer.",
+			"Duvarlardaki altın çerçeveli küçük pencereler turuncu parlar."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Ayı gövdeli ve kısa, koyu renkli gagalı, küçük bir ağılda arka ayakları üzerinde dik duran, kocaman, ağır bir yaratık.",
+			"Pürüzsüz tüyü baş ve omuzlarda beyaz, bacaklarda açık mavidir; karnında aşağı doğru geniş, altın sarısı bir leke vardır.",
+			"Kafa yuvarlaktır; üstünde küçük bir tutam, küçük yuvarlak kulaklar ve her yanağın yanında sarkan koyu, sivri bir tutam vardır.",
+			"Büyük, koyu, yumuşak bakışlı gözleri vardır; gözlerle gaga arasında biraz sarı bulunur.",
+			"Kolları uzun ve kalındır, patilerinde koyu pençeler vardır, bacakları kısadır.",
+			"Ağılın yalnızca köşeleri çitle çevrilidir; kalın, oyulmuş ahşap direkler arasında alçak korkuluklar vardır.",
+			"Bir köşede büyük yeşil yapraklarla ve dallarla dolu ahşap bir yalak, bir diğer köşede parlak mavi su dolu bir yalak ve yuvarlak bir çömlek vardır."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dik, kırmızı bir çatısı, çatıdan yükselen kare bir gözetleme kulesi ve bir yanında yükseltilmiş bir ahşap platformu olan iki katlı bir bina.",
+			"Alt duvarlar beyaz taştır, üst duvarlar ise ağır kerestelerin arasındaki sarı tahtalardır.",
+			"Kulenin tepesinde korkuluklu açık bir platform vardır.",
+			"Ön tarafta, çatının tepe noktasının altında, koyu metalden yuvarlak bir kalkan iki dar kırmızı flamanın arasında asılıdır.",
+			"Kalkanın altında geniş basamaklar, mantar tıpalı yuvarlak mavi şişelerle dolu açık bir sundurmaya çıkar.",
+			"Platform, üst kat seviyesinde direkler üzerinde durur ve altında, iki uzun mavi depoyla birlikte çok daha fazla şişe saklanır.",
+			{
+				"working=yes": "Depoların altında beyaz buhar püskürür."
+			},
+			"Kaba bir merdiven zeminden platforma, bir başkası da platformdan kulenin tepesine çıkar.",
+			{
+				"level=0": "Platformda ahşap bir kasa ve birkaç şişe durur.",
+				"level=1": "Platformda, uzun petrol yeşili namlulu ve hortumlu ağır bir silah bir kasaya dayalı yatar ve çevresinde birkaç şişe vardır.",
+				"level=2": "Platformda, uzun petrol yeşili namlulu ve hortumlu ağır bir silah bir kasaya dayalı yatar ve yanında demir bantlı büyük bir ahşap sandık vardır."
+			},
+			"Binanın karşı tarafında, pirinç halkalı ve kırmızı vana çarklı kalın mavi bir boru duvar boyunca uzanır.",
+			{
+				"working=no": "Borunun altında kehribar camlı iki dar, sivri pencere vardır.",
+				"working=yes": "Borunun altında iki dar, sivri pencereden turuncu ışık dışarı yayılır."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dik, mavi çatılı küçük beyaz bir taş ev; solunda dev bir kazan durur ve kazanın kenarı duvarların tepesiyle neredeyse aynı seviyededir.",
+			"Kazan koyu metaldendir, altta donuk kırmızı parlar ve parlak mavi, kabaran bir sıvıyla doludur.",
+			{
+				"working=yes": "Kazandaki sıvıdan ince buhar yükselir."
+			},
+			"Kazanın altında yuvarlak, demir büyük bir fırın vardır; ızgaralarından kırmızı ışık görünür ve arkasından yere giren mavi bir boru uzanır.",
+			{
+				"working=yes": "Büyük fırının arkasındaki borudan beyaz buhar fışkırır."
+			},
+			"Daha kalın mavi bir boru çatının arkasından çıkar ve kazanın arkasına doğru kıvrılır; borunun ucuna yakın bir yerde kırmızı bir vana çarkı vardır.",
+			"Çatı yosunlu arduvaz parçalarla kaplıdır ve altta dışa doğru kıvrılır; her iki kenarı boyunca kalın, kavisli kirişler vardır.",
+			"Çatının tepesinin üstünde, içi oyulmuş dev bir tomruk yatar; tomruk kazan ucunda alçaktır ve diğer ucunda yukarı kıvrılır; orada bir ahşap direk onu taşır.",
+			"Ön tarafta, yanları pürüzsüz ve kavisli taş basamaklar kırmızı bir kapıya çıkar; basamakların solunda üç fıçı ve yeşil bir çömlek durur.",
+			{
+				"working=no": "Arka ve sağ duvarlarda kehribar camlı sivri pencereler vardır.",
+				"working=yes": "Arka ve sağ duvarlardaki sivri pencerelerden turuncu ışık dışarı yayılır."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Düz kalas çatılı, alçak, dikdörtgen biçimli bir taş kır evi; arkasına kısa bir kule bitişiktir ve kulenin üstünde tuğladan büyük, kubbeli bir fırın bulunur.",
+			"Fırın mavimsi gri tuğlalardan yapılmıştır; kubbenin tepesinden, turuncu kilden kalın bir başlığı olan uzun bir taş baca yükselir.",
+			{
+				"working=yes": "Kil başlıktan ince gri duman yükselir."
+			},
+			"Fırının altındaki kule beyaz taş ve kerestedendir, çok sayıda düz yüzü vardır ve arkasında kırmızı bir vana çarkı bulunur.",
+			"Fırının önünden kalın mavi bir boru çıkar, kır evinin çatısı boyunca uzanır ve kalaslardan aşağı kıvrılarak girer; borunun üstünde kırmızı bir vana çarkı daha vardır.",
+			"Kır evinin duvarları beyaz taştır ve kalın direkleri kerestedendir.",
+			"Ön tarafta kırmızı bir kapı vardır ve üstünde krem, sarı ve yeşil renkte küçük bir kumaş tente bulunur.",
+			{
+				"working=no": "Ön tarafta ve arka tarafta, kehribar camlı ve kavisli koyu parmaklıklı uzun, sivri birer pencere vardır.",
+				"working=yes": "Ön taraftaki uzun, sivri pencereden ve arka taraftaki bir diğerinden turuncu ışık dışarı yayılır."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Çevresinde alçak bir taş korkuluk bulunan, ön tarafında bir geçit olan ve arka sağ köşesinde dik çatılı küçük bir kulübe barındıran kare biçimli taş bir avlu.",
+			"Geçit, altı mavi boyalı iki sütundur; sütunlar, parlak mavi su dolu uzun bir taş yalağı taşır.",
+			"Kulübenin duvarları koyu taştır ve kapıya bakan açık bir kemerli girişi vardır.",
+			"Kemerli girişin üstünde, soluk yeşil taştan oyulmuş bir kurbağa başı çatının ön tarafından dışarı bakar; göz kapakları ağırdır ve geniş ağzı açıktır.",
+			"Kurbağanın arkasında çatı, üzerinde sarımsı yeşil yosun büyüyen koyu mavi padavralarla kaplıdır ve en tepe boyunca dar mavi bir su kanalı uzanır.",
+			"Turuncu ve gök mavisi renkte, kıvrım desenli bir kumaş tente, kulübenin sol yanından avlunun üzerine gerilir.",
+			"Avlunun yeşilimsi kaldırım taşlarının üzerinde, üstünde bir kazma yatan dev gri bir taş blok ve ahşap tahtalar üzerinde bazı koyu, pürüzsüz külçeler vardır."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Koyu mavimsi gri taştan, dik mavi çatılı küçük bir bina; açık ön tarafında bir sıra sütun vardır.",
+			"Çatı, uçları yuvarlak, büyük, koyu mavi padavralarla kaplıdır ve tepesi boyunca sivri çubuklu siyah bir demir çit uzanır.",
+			"Çatının her ucunda yukarı doğru, bir uca kadar kalın bir bakır kenar uzanır.",
+			"Çatının ön tarafında, aşağıda, iki ince bakır dikenin arasında, bakır çerçeveli küçük bir taş üçgen vardır.",
+			"Üçgenin altında koyu taş basamaklar, bakır tabanlı sütunlara çıkar.",
+			"Sütunların arkasında üst üste dizilmiş çuvallar, bir çömlek, mantar tıpalı bir şişe ve parlak mavi su dolu uzun bir fıçı vardır.",
+			"Binanın iki ucu da açıktır ve her birinin üstünden kırmızı bir perde ilmeklenmiştir; ön köşelerden birine bir kürek dayalıdır.",
+			"Arka duvar sağlam taştır ve ondan iki kalın mavi boru çıkıp yere kadar kıvrılır; her birinde kırmızı bir vana çarkı vardır."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dik, kırmızı çatılı, L biçimli bir kereste salonu; oyulmuş yılan başları ve uzun dişlerle süslüdür.",
+			"Bir kanat sağda önden arkaya uzanır, diğeri onun soluna doğru çıkar.",
+			"İki çatı da kırmızı ve küllü gri sivri pullarla kaplıdır ve aralarında sarımsı yeşil görünür.",
+			"Sağ kanadın çatısının her ucunda, oyulmuş tahtalar tepe noktasında çaprazlanır ve ağzı açık iki yılan başıyla biter.",
+			"Sol kanadın çatısının tepesi boyunca, dış uçlarında yukarı kıvrılan iki ahşap kiriş durur.",
+			"Çatının altından, sağ yan boyunca ve arkada uzun, soluk renkli defanslar dışarı çıkar.",
+			"Köşe direklerinin her yeri oyulmuştur ve küçük beyaz dikenlerle kaplıdır; aralarındaki duvarlar kahverengi tahta ve beyaz sıva lekeleridir.",
+			"Geniş bir kalas rampa, siyah, kavisli bir kemerin altından sağ kanadın açık ön ucuna çıkar.",
+			"Sol kanadın alçak, kırmızı bir kapısı vardır ve yakınında ahşap bir tabela asılıdır.",
+			{
+				"working=no": "Arkada kalın, mavi, metal bir baca yükselir.",
+				"working=yes": "Arkada kalın, mavi, metal bir baca yükselir ve bacadan ince gri duman çıkar."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mavi çatılı uzun, alçak bir taş bina; sol ucunda, küçük bir çatı havuzunun üstünde, dev, oyulmuş bir kurbağa başı olan bir kule vardır.",
+			"Kurbağa soluk renkli taştandır ve kulenin tepesindeki yuvarlak bir kemerin altına yerleştirilmiştir; gözleri ağır ve yarı kapalıdır, geniş ağzı açıktır.",
+			"Kemerden, iki yanda birer tane olmak üzere, dev, kavisli iki taş boynuz yükselir.",
+			"Başın altında koyu yeşil yosun havuza kadar sarkar; havuz berrak ve parlak mavidir ve çevresinde alçak bir taş korkuluk vardır.",
+			"Kulenin yanındaki uzun çatı yuvarlak, parlak mavi padavralarla kaplıdır ve alt kenarları boyunca sarımsı yeşil yosun vardır.",
+			"Kare, koyu mavi karolardan bir bant, çatının ve havuzun altında binanın tamamını dolaşır.",
+			"Bandın altında ön taraf, kare taş sütunlar arasında açıktır ve içeride turuncu perdeler asılıdır.",
+			"Soluk renkli döşeme zeminin üzerinde fıçılar, kasalar, şişeler ve büyük taş vazolar durur.",
+			{
+				"working=no": "Sağ uçta, kuru bir musluğun altında, koyu mavi su dolu bir taş havuz durur.",
+				"working=yes": "Sağ uçta, bir musluktan taş bir havuza mavi bir su tabakası düşer."
+			},
+			{
+				"working=no": "Arkada, kırmızı vana çarklı mavi bir boru, kemerli bir nişten aşağı kıvrılır.",
+				"working=yes": "Arkada, kırmızı vana çarklı mavi bir boru, kemerli bir nişten aşağı kıvrılır ve yanında hafif bir buhar bulutu vardır."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uzun, yuvarlak bir çatısı olan bir tomruk ev; sağ yanından, kalas bir platformun üstüne doğru eğimli, ikinci, daha alçak bir çatı çıkar.",
+			"Ev, her köşede bir tane olmak üzere dört bütün ağaç gövdesinin üzerinde durur; dalların ve köklerin kısa, sivri kalıntıları yere yayılır.",
+			"Gövdelerin tepelerinin üzerinde, soluk uçları sivriltilmiş, turuncu kahverengi dev tomruklar yatar.",
+			"Ana çatı bu tomrukların üzerinde oturur; kaba ahşap padavra katmanlarıyla kaplıdır; padavralar üstte paslı turuncu, altta soluktur ve üzerlerinde koyu metalden kavisli kayışlar vardır.",
+			{
+				"working=no": "En tepede kare bir delik vardır; delikten, mavi metal kanatlı ve keskin ahşap dikenli büyük bir çark dışarı çıkar ve hareketsizdir.",
+				"working=yes": "En tepede kare bir delik vardır; delikten, mavi metal kanatlı ve keskin ahşap dikenli büyük bir çark dışarı çıkar, düzenli biçimde döner ve üzerinden soluk mavi su akar."
+			},
+			"Ön tarafta, iki gövdenin arasında, kalın bir ahşap halkanın içinde küçük, yuvarlak, yeşil bir kapı vardır.",
+			"Yan çatı, açık kahverengi padavralardan düzgün, çukur bir kavistir; çatıdan kırmızı vana çarklı kalın mavi bir boru çıkar ve geri girer.",
+			{
+				"working=yes": "Vana çarkının yanındaki borudan beyaz buhar püskürür."
+			},
+			{
+				"working=no": "Yan çatının altında, ahşap çıtalı mavi metal çarklar platformun üstünde yatay yatar ve hareketsizdir.",
+				"working=yes": "Yan çatının altında, ahşap çıtalı mavi metal çarklar platformun üstünde yatay yatar ve dönmektedir."
+			},
+			"Platformun uzak ucunda koyu, yosunlu kayalar ve eğrelti otları yığılmıştır."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ön ve arkada yere kadar kıvrılan tek bir yuvarlak çatının altında küçük, alçak bir ahşap ev.",
+			"Çatı, kalın, kenarları pürüzlü ahşap levhalardan yapılmıştır; ortada turuncu kahverengi, uçlara doğru soluktur.",
+			"Çatının ortasından iki geniş gri-yeşil metal bant geçer.",
+			"Ön tarafın ortasında küçük bir sundurma, çatıdan dışarı çıkar; sundurmanın çerçevesi, kaba, krem renkli bloklardan yapılmış bir kemerdir.",
+			"Sundurmanın içinde yeşil kalaslardan yuvarlak bir kapı vardır; kapının altında yosun bulunur ve çevresinde kalın, kahverengi ahşap bir halka vardır.",
+			"Evin sol ve sağ uçları sarı tahtalardan düz duvarlardır ve her birinde küçük, yuvarlak, parmaklıklı bir pencere vardır.",
+			"Çatının sağ ucuna yakın bir yerde, koyu, sivri kapaklı kalın mavi bir metal baca durur.",
+			{
+				"working=yes": "Bacanın kapağının altından soluk gri duman çıkar."
+			},
+			"Arka tarafta, kalın mavi bir boru çatıdan çıkar ve doğrudan geri girer; ortasında kırmızı bir vana çarkı vardır.",
+			{
+				"working=yes": "Borunun bir ucundan beyaz bir buhar jeti fışkırır."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Düz çatılı büyük, kare biçimli bir ahşap salon; çatının üstünde, arka tarafa doğru, daha küçük bir ev durur.",
+			"Düz çatının geri kalanı, alçak korkuluklu bir kalas teras oluşturur.",
+			"Küçük evin, üst üste binen, kırmızı ve grimsi mor sivri padavralardan uzun, dik bir çatısı vardır.",
+			"Bu çatının tepesi ortada çöker ve kenarlarındaki kirişlerin uçları dışa doğru kıvrılır.",
+			"Alttaki salonun duvarları beyaz sıva ve kırmızı tahtadandır; koyu taş bir tabanın üzerinde mavimsi siyah keresteyle çerçevelenmiştir ve köşe direkleri küçük beyaz dikenlerle kaplıdır.",
+			"Her yan duvarda, damla biçimli koyu bir pencere vardır.",
+			"Ön tarafta, kısa ahşap merdivenler iki yandan yükseltilmiş bir sundurmaya ve kırmızı bir kapıya çıkar.",
+			"Sundurmanın dış kenarı boyunca iki kalın siyah direk durur ve üstlerinden kavisli, kırmızı bir panelle birleşir.",
+			"Her direkten, sivri beyaz desenlerle boyanmış uzun, kırmızı bir sancak asılıdır."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Uzun, dik, mavi çatılı küçük bir taş kulübe; solunda, çevresinde alçak bir taş korkuluk bulunan, ıslak, kırmızımsı kahverengi kilden açık bir çukur vardır.",
+			"Kulübe ve korkuluk kısa sütunlar üzerinde durur ve altlarında aynı kırmızı kil vardır.",
+			"Çatı, altındaki odadan daha yüksektir; her ucunda iki kalın taş kiriş birbirine yaslanarak bir uç oluşturur.",
+			"Padavraları üstte parlak mavidir; aşağı doğru üzerlerinde giderek daha fazla sarımsı yeşil yosun vardır ve tepe boyunca dar mavi bir su şeridi uzanır.",
+			"Odanın gri taş duvarları vardır ve ön ve arka tarafta geniş kemerli girişler bulunur.",
+			"Soluk yeşil taş zemininde mavi su dolu fıçılar, büyük yeşil çömlekler ve üst üste dizilmiş kasalar vardır.",
+			"Kare başlıklı direkleri olan bir taş yürüme yolu, kulübenin ve çukurun ön tarafı boyunca uzanır.",
+			"Çukurun üstünde, krem, sarı ve yeşil kumaştan bir şerit, kulübenin yanından çıkan bükülmüş ahşap çubuklar arasında asılıdır."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mor, beyaz ve altın renkli, dik çatılı, ön tarafı yuvarlak küçük bir ev; solda dışarıda parlak renkli kumaş asılıdır.",
+			"Çatı mordur ve tepesi boyunca kalın bir pirinç silindir yatar; üstünden daha kısa bir silindir geçer ve uçlarında mavi mücevherler vardır.",
+			"Ön duvarın ortası yarım daire biçiminde dışa doğru kıvrılır; içinde dar, sivri bir kapı girişi ve üstünde mavi, mor ve limon yeşili vitraydan bir kubbe vardır.",
+			"Duvarlar beyazdır ve soluk petrol yeşili bir bant vardır; koyu mavi tüpler duvarların çevresinde, çatının hemen altında dolanır.",
+			{
+				"storm=no": "Sol tarafta mor bir tente, kavisli pirinç kollar üzerinde duvara yakın katlanmıştır; altında üst üste çuvallar, kasalar ve bir fıçı vardır ve üstünde bir rulo mor kumaş durur.",
+				"storm=yes": "Sol tarafta mor bir tente, eklemli pirinç kollar üzerinde uzağa kadar uzanır; altında üst üste çuvallar, kasalar ve bir fıçı vardır ve üstünde bir rulo mor kumaş durur."
+			},
+			"Yığının çevresinde, ahşap direkler arasına bağlanmış iplerden mor ve mavi kumaş parçaları asılıdır.",
+			"Arkada iki dar, koyu pencere vardır ve çatının arkasından sivri kapaklı uzun mavi bir metal baca yükselir.",
+			{
+				"working=yes": "Bacadan soluk gri duman yükselir."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yuvarlak, yeşil çatılı ve bükülmüş dallardan bir çerçevesi olan ahşap bir kır evi; uzun bir ana kanadı ve ön tarafa doğru çıkan daha kısa bir kanadı vardır.",
+			"Her kanadın çatısının tepesi boyunca, daireler ve eşkenar dörtgenlerle oyulmuş geniş, soluk yeşil bir taş şerit uzanır ve yanları parlak yeşil, yaprak biçimli padavralar kaplar.",
+			"Üstte, iki kanadın birleştiği yerde, büyük, sivri, damla biçimli mavi bir kristal durur.",
+			"Düğümlü dallar çatıların her kenarı boyunca uzanır ve köşelerde yukarı kıvrılır; ana kanadın iki ucundaki en uzun iki dal, parlayan mavi toplar taşır.",
+			"Çatının arkasından siyah, sivri kapaklı ince, mavi bir metal baca yükselir.",
+			{
+				"working=yes": "Bacanın kapağının altından soluk gri duman çıkar."
+			},
+			"Duvarlar, bükülmüş gövdelerin arasında soluk gri-yeşil ahşaptır ve dolanan sarmaşıklarla oyulmuş bir taş tabanın üzerinde durur.",
+			{
+				"working=no": "Yanlarda ve arkada, desenli mavi camlı sivri pencereler vardır.",
+				"working=yes": "Yanlardaki ve arkadaki sivri pencerelerden parlak turkuaz ışık dışarı yayılır."
+			},
+			"Ön kapı, soluk renkli parmaklıklı küçük sivri bir kemerdir; kısa kanadın ucundadır ve her iki yanında uzun yeşil birer flama vardır.",
+			"Kanatların arasındaki köşede, üzerine parlak yeşil bir kumaş gerilmiş küçük bir kalas platform vardır; orada turuncu kumaş, çuvalların, kasaların ve kavanozların üstünde asılıdır."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Beyaz taş ve kerestedan yapılmış uzun, alçak bir ev; sol yarısı dik, mavi bir çatının altındadır ve sağ yarısının üstü düzdür.",
+			"Dik çatı yosunlu arduvaz parçalarla kaplıdır ve altta dışa doğru kıvrılır; her iki kenarı boyunca kalın, kavisli kirişler vardır.",
+			"Sol ucunda, koyu, sivri kapaklı uzun, mavi metal bir baca durur.",
+			"Düz yarının üstü kalaslarla kaplıdır ve yükseltilmiş bir ahşap kenarı vardır; geniş başlıklı ikinci bir bacanın çevresinde çuvallar ve kasalar yığılmıştır.",
+			{
+				"working=yes": "Her iki bacadan gri duman yükselir."
+			},
+			"Ön tarafta, dik çatının altında, yanları pürüzsüz ve kavisli taş basamaklar kırmızı bir kapıya çıkar.",
+			"Basamakların solunda, asılı bir ahşap tabelanın altında, parlak mavi su dolu bir fıçı ve kuru, saman renkli saplarla dolu mavi bir çömlek vardır.",
+			{
+				"working=no": "Duvarlardaki sivri pencerelerde kehribar cam ve koyu, dallanan parmaklıklar vardır.",
+				"working=yes": "Duvarlardaki sivri pencerelerden turuncu ışık dışarı yayılır."
+			},
+			"Sağ uç duvarına karşı, basit bir korkuluk çitinin arkasında, parlak yeşil tahtalardan küçük bir çatı daha fazla fıçıyı, kavanozu ve çuvalı örter.",
+			"Evin tamamı koyu taştan alçak kemerlerin üzerinde durur."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ortasında dik, mor bir çatısı ve her iki yanında vitraydan alçak, kavisli bir bant olan beyaz bir atölye.",
+			"En tepe boyunca uzun bir pirinç silindir yatar ve her ucunda yuvarlak, mavi bir mücevher vardır.",
+			"Mor eğimler silindirden dik biçimde iner ve altlarında iki cam bant mavi, mor ve limon yeşili renkte dışa doğru şişer.",
+			"Mavi tüpler çatının alt kenarının çevresinde dolanır.",
+			"Duvarlardaki beyaz sıva yer yer tuğlalara kadar aşınmıştır ve köşelerde mor ve altın renkli sütunlar vardır.",
+			"Ön kapı dar, sivri bir kemerdir ve pirinç çerçeveli dar, koyu pencereler arka ve sol duvarlardadır.",
+			"Sol tarafta, çatının kenarından sivri kapaklı uzun, mavi metal bir baca yükselir.",
+			{
+				"working=yes": "Bacanın kapağının altından soluk gri duman çıkar."
+			},
+			{
+				"working=no": "Sağ duvarın yanında, ahşap dişli büyük mavi metal çarklardan oluşan bir grup durur; bazıları diktir, biri yatay yatar ve hepsi hareketsizdir; yanlarında bükülmüş mavi bir boru vardır.",
+				"working=yes": "Sağ duvarın yanında, ahşap dişli büyük mavi metal çarklardan oluşan bir grup durur; bazıları diktir, biri yatay yatar ve hepsi dönmektedir; yanlarında bükülmüş mavi bir boru vardır."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Düz kalas çatılı ve açık ön tarafı olan, alçak, kabaca yapılmış bir ahşap baraka.",
+			"Hafifçe kavisli iki kalın, koyu kiriş çatının ön ve arka kenarları boyunca uzanır.",
+			{
+				"working=no": "Çatının sağ ucunda bir boşluk vardır; boşluktan, geniş çıtalı büyük bir ahşap çarkın üst yarısı dışarı çıkar ve hareketsizdir.",
+				"working=yes": "Çatının sağ ucunda bir boşluk vardır; boşluktan, geniş çıtalı büyük bir ahşap çarkın üst yarısı dışarı çıkar, düzenli biçimde döner ve üzerine soluk mavi su sıçrar."
+			},
+			"Duvarlar sarı tahtadır ve zemine yakın yeşil panelleri vardır; kalın köşe direkleri gri taş bloklar üzerinde durur.",
+			"Açık ön tarafın üstünde, ortasından aşağı parlak yeşil bir şerit inen, krem ve sarı renkte bir kumaş tente asılıdır.",
+			"Tentenin önünde, üstünde bir tokmak ve küçük bir leğen olan, kalın başlıklı bir ahşap masa durur.",
+			"Mavi bantlı yuvarlak yeşil çömlekler tentenin altında ve sağ köşenin çevresinde, üst üste dizilmiş kasaların ve iki büyük fıçının yanında durur."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yuvarlak, yeşil çatılı ve iki kanatlı bir ahşap salon; duvarlı bir ana kanat önden arkaya uzanır ve sağdaki yan kanat büyük metal depoların üstünde direkler üzerinde açık durur.",
+			"Soluk yeşil taştan, daireler ve yapraklarla oyulmuş bir şerit her çatının tepesi boyunca uzanır ve altında yeşil, yaprak biçimli padavralar vardır.",
+			"İki çatının birleştiği yerde parlak bir pirinç kubbe oturur ve eğri dallar çatıların köşelerinden yukarı kıvrılır.",
+			"Siyah, sivri kapaklı mavi bir metal baca ana çatının sol tarafından yükselir.",
+			{
+				"working=yes": "Bacadan gri duman yükselir."
+			},
+			"Ana kanadın duvarları, budaklı ağaç gövdelerinin arasında, girdap desenli damarları olan soluk renkli ahşaptır.",
+			{
+				"working=no": "Küçük, sivri pencerelerde desenli mavi ve mor cam vardır.",
+				"working=yes": "Küçük, sivri pencerelerden parlak turkuaz ışık dışarı yayılır."
+			},
+			"Dar, sivri ön kapının her iki yanında, parlak mavi tomurcuklu eğri saplar durur.",
+			"Arka duvarın yukarısında, tepeye doğru dallanan koyu parmaklıklı, mor ve mavi camdan büyük bir panel vardır.",
+			"Yan kanadın ucunda, çatının altından, oyulmuş bir tilki başı dışarı bakar; burnu sivridir ve kulakları uzundur.",
+			"Bu kanadın altında, yan yatmış bir metal depo durur; üzerinde mavi gözlü pirinç kurbağa yüzleri vardır ve yanında, kırmızı vana çarklı kalın, dik, mavi bir buhar kazanı durur.",
+			{
+				"working=yes": "Deponun arka ucundaki bükülmüş bir borudan beyaz buhar fışkırır."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yuvarlak, yeşil çatılı küçük bir ahşap ev; çatının her ucundan büyük, kavisli bir kiriş yükselir.",
+			"İki kiriş dışa ve yukarı doğru kıvrılır, sonra uçlarında birbirine doğru geri döner.",
+			"Soluk renkli oyulmuş taştan bir şerit çatının tepesi boyunca uzanır ve altında parlak yeşil, yaprak biçimli padavralar vardır.",
+			"Evin her ucunda, çatının altındaki duvar, içine biri büyük ve diğerleri küçük, parlak mavi ovaller yerleştirilmiş koyu bir kök ağıdır.",
+			"İnce, gök mavisi taç yaprak kümeleri bu ağların altında sarkar.",
+			"Alt duvarlar, bükülmüş ağaç gövdelerinin arasında soluk renkli ahşaptır; kıvrık mavi tomurcuklu eğri bir sap her ön köşeye dayalıdır.",
+			{
+				"working=no": "Ön ve arka duvarlarda mavi ve mor camlı sivri pencereler vardır.",
+				"working=yes": "Ön ve arka duvarlardaki sivri pencerelerden parlak turkuaz ışık dışarı yayılır."
+			},
+			"Ön pencerenin üstünde, solda, çatıdan dışarı çıkan küçük, sivri bir alınlık vardır ve içi mavi ovallerden bir ağ daha ile doludur.",
+			"Bu pencerenin sağında, yanları pürüzsüz ve kavisli taş basamaklar çatının altından koyu, oyulmuş bir kapıya çıkar; yanlarında soluk renkli mantarlarla dolu bir sepet vardır."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Kaba sürülmüş izlerle kaplı, kenarları ufalanmış, birkaç soluk çakıl taşı olan küçük, kare şeklinde kırmızımsı kahverengi toprak.",
+			{
+				"crop=none": "Tarlada hiçbir şey yetişmiyor.",
+				"crop=planted&plant=Swamp Wheat": "Tarlada dört bodur fide yetişiyor; yaprakları tırtıklı ve soluk saman sarısı renkte.",
+				"crop=ready&plant=Swamp Wheat": "Tarlayı, uzun ve tırtıklı kahverengi yapraklardan oluşan sık kümeler dolduruyor; kümelerin üstünde ince, altın rengi başaklar yükseliyor.",
+				"crop=planted&plant=Berries": "Tarlada dört bodur fide yetişiyor; yaprakların kenarları sarımsı yeşil, orta kısmı mavimsi yeşil ve kenarları tırtıklı.",
+				"crop=ready&plant=Berries": "Tarlanın ortasında yuvarlak, kabarık yeşil bir çalı yetişiyor; çalının her yerinde parlak kırmızı yemiş salkımları var.",
+				"crop=planted&plant=Crystal Tree": "Tarlada dört bodur bitki yetişiyor; her birinin gri-yeşil yaprakları, parlak mavi kristallerden oluşan bir kümeyi çevreliyor.",
+				"crop=ready&plant=Crystal Tree": "Tarlada küçük, burulmuş bir ağaç yetişiyor; gövdesi köklerde kahverengi, yukarıda soluk mavi; dalları boyunca sivri mavi kristaller var ve birkaç düzensiz, soluk mavi yaprağı bulunuyor.",
+				"crop=planted&plant=Flax": "Tarlada dört bodur fide yetişiyor; yaprakları pürüzsüz, mavimsi yeşil ve kenarları beyaz.",
+				"crop=ready&plant=Flax": "Tarlada uzun yeşil saplar birbirine yakın duruyor; saplar, her biri beş taç yapraklı çok sayıda yumuşak mavi çiçekle bitiyor.",
+				"crop=planted&plant=Herbs": "Tarlayı neredeyse tamamen, dört bodur fide kaplıyor; yaprakları geniş, pürüzsüz ve düz yeşil.",
+				"crop=ready&plant=Herbs": "Tarlada kalın yeşil saplar yükseliyor ve üstlerinden eğiliyor; her sapta, çan şeklinde büyük mor bir çiçek sarkıyor.",
+				"crop=planted&plant=Maggots": "Tarlaya dağılmış, kıvrık ve içi boş kabuklar yatıyor; kabukların krem ve kahverengi halkaları var ve her biri sivri uçla bitiyor.",
+				"crop=ready&plant=Maggots": "Tarlada şişman, soluk renkli larvalar kıvrılmış yatıyor; vücutları halkalı ve parlak, bir ucu krem, diğer ucu gri renkte.",
+				"crop=planted&plant=Roots": "Tarlada dört bodur fide yetişiyor; yerin yakınında düzensiz yeşil yaprakları var ve üstlerinden uzun, ince yapraklar kavis çizerek dışa doğru uzanıyor.",
+				"crop=ready&plant=Roots": "Tarlada kalın, soluk sarı kökler yerden yukarı çıkıyor; kökler birbirine dolanmış ve uzun, ince, kıvrılan uçları var.",
+				"crop=planted&plant=Moss Broccoli": "Tarlada dört bodur fide yetişiyor; yaprakların ortası koyu mavimsi yeşil, kenarları sarımsı yeşil.",
+				"crop=ready&plant=Moss Broccoli": "Tarlada kırışık yeşil topların büyük bir yığını yetişiyor; altında yuvarlak, düz yapraklar yayılmış.",
+				"crop=planted&plant=Mushrooms": "Tarlayı çok sayıda küçük mantar kaplıyor; sapları krem renkli, şapkaları koyu kahverengi ve turuncu benekli.",
+				"crop=ready&plant=Mushrooms": "Tarlada kalın mantarlardan oluşan bir küme duruyor; sapları damarlı ve krem renkli, geniş şapkaları koyu kahverengi ve turuncu benekli.",
+				"crop=planted&plant=Resin Tree": "Tarlada dört bodur bitki yetişiyor; yaprakları mavimsi yeşil ve kenarları beyaz; arkalarında birkaç çıplak, çatallı kahverengi dal yukarı çıkıyor.",
+				"crop=ready&plant=Resin Tree": "Tarlada küçük, koni şeklinde bir köknar ağacı duruyor; yeşil dalları düzensiz katmanlar halinde.",
+				"crop=planted&plant=Salt Plant": "Tarlada dört sert, küçük bitki yetişiyor; sivri yaprakların ortası koyu gri, kenarları beyaz.",
+				"crop=ready&plant=Salt Plant": "Tarlada, uçları küt, tebeşir gibi beyaz sivri başaklardan oluşan yoğun öbekler yetişiyor."
+			},
+			{
+				"plowed=yes": "Toprağın üstünde dört köşeli küçük altın yıldızlar parlıyor."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yuvarlak köşeli, uzun ve alçak beyaz bir salon; ortası gökyüzüne açık ve büyük bir mor gölgelikle kısmen örtülü.",
+			"Gölgelik, arkadaki mavi bir sütundan öne doğru yayılan yarım daire biçiminde bir kumaş; uzun, sivri pirinç kaburgalar üzerinde duruyor.",
+			"Gölgeliğin altında, çatıdaki açıklıktan kalas döşeme görünüyor.",
+			"Bu açıklığın çevresinde çatı, iki uçta mor tahtalardan, ön ve arka tarafta ise mavi, mor ve parlak yeşil renkli, yuvarlak bir vitray sırasından oluşuyor.",
+			"Çatının alt kenarı boyunca, içinde mavi borular yatan geniş bir pirinç oluk uzanıyor; oluğun altında pürüzsüz beyaz duvarlar var ve duvarların üst kenarında bir şerit turkuaz boya bulunuyor.",
+			{
+				"storm=no": "Ön duvarda yan yana beş açık kapı aralığı var; üstlerindeki mor tente, eğri pirinç kollar üzerinde duvara doğru katlanmış.",
+				"storm=yes": "Ön duvarda yan yana beş açık kapı aralığı var; üstlerindeki mor tente, pirinç kollar üzerinde dışarı doğru gerilmiş."
+			},
+			"Ön cephenin her iki ucunda taş bir saksıda sivri yeşil bir servi ağacı duruyor; her yan duvarda büyük bir vitray panel var."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yeşil çatılı, önü açık küçük bir ahşap kulübe; sağda büyük bir kazan, arka sol köşede uzun bir baca var.",
+			"Çatı düz ve parlak yeşil kalaslardan yapılmış; ön ve arka kenarlarında siyah demir şeritler var.",
+			"Önü, altta dışa doğru eğilen iki kalın, kavisli direk çerçeveliyor; aralarında koyu yeşil bir kumaş sarkıyor.",
+			"İçeride kalas zeminin üstünde, yarılmış bir tomruktan yapılmış kaba bir bank ve bazı metal tencereler var.",
+			"Diğer duvarlar sarı tahtadan, yere yakın kısımlarında yeşil panolar var.",
+			"Kazan koyu renkli metalden ve kapaklı; altı donuk kırmızı parlıyor; yuvarlak bir demir büyük fırının üstünde duruyor ve ızgaralardan kırmızı ışık görünüyor.",
+			"Baca mavi metal bir sütun; kulübeden çok daha uzun ve koyu renkli, sivri bir başlığı var.",
+			{
+				"working=yes": "Bacanın başlığının altından soluk gri duman çıkıyor."
+			},
+			"Kırmızı vana çarklı mavi bir boru, kulübenin arkasında yer boyunca bacanın dibine uzanıyor."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Birkaç katlı taş bir atölye; solda kavisli bir çatının altında yüksek bir oda, ön sağda alçak bir sundurma ve sundurmanın arkasında daha yüksek bir teras var.",
+			"Taş basamaklar sundurmaya çıkıyor; sundurmada kırmızı bir kapının yakınında birkaç kasa duruyor.",
+			"Kapı, kalın kerestelerle çerçevelenmiş beyaz taş duvarlı zemin kata açılıyor; teras bu katın düz çatısı.",
+			"Terasta, kızgın közlerle dolu kubbeli bir tuğla fırın ve mavi suyla dolu iki tekne var.",
+			{
+				"working=no": "Terasta kare metal başlıklı ağır bir çekiç, siyah bir örsün üstünde hareketsiz asılı duruyor; çekiç, büyük yuvarlak bir volana bağlı bir kolun ucunda.",
+				"working=yes": "Terasta kare metal başlıklı ağır bir çekiç, siyah bir örsün üstünde yukarı aşağı vuruyor; çekici büyük yuvarlak bir volan sürüyor."
+			},
+			"Volan, yüksek odanın yan duvarına monte edilmiş; odanın çatısı ortada kırmızı, kenarlarda gri-beyaz ve üstünde kısa bir baca var.",
+			{
+				"working=yes": "Fırının bacasından ve yüksek odadaki kısa bacadan ince gri duman çıkıyor."
+			},
+			{
+				"working=no": "Yüksek odanın önünde, arkasında ve terasın kenarının altında, kısa tahta kürekli büyük mavi çarklar hareketsiz duruyor.",
+				"working=yes": "Yüksek odanın önünde, arkasında ve terasın kenarının altında, kısa tahta kürekli büyük mavi çarklar dönüyor."
+			},
+			{
+				"working=no": "Yere yakın bir yerde, kırmızı vana çarklı kalın mavi bir boru ön duvardan çıkıyor ve geri içeri kıvrılıyor.",
+				"working=yes": "Yere yakın bir yerde, kırmızı vana çarklı kalın mavi bir boru ön duvardan çıkıyor ve geri içeri kıvrılıyor; borudan beyaz buhar püskürüyor."
+			},
+			"Yanlarda ve arkada kehribar renkli camlı sivri pencereler var."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Parlak balık pullarından yuvarlak bir çatısı olan, bir yanında tente bulunan ve çevresinde balıklar asılı duran kapalı bir vagon.",
+			"Pullar büyük, mavi ve turkuaz renkte; kemerli tahta kaburgaların arasında üst üste biniyor.",
+			"Tente aynı pullardan yapılmış; iki uzun direğe doğru gerilmiş ve kenarı tırtıklı.",
+			"Tentenin altında bir iple asılmış sarı ve mavi balıklar sıra halinde duruyor; onların altında içi daha fazla balıkla dolu bir fıçı, bazı kasalar ve küçük bir çömlek var.",
+			"Direklerden birine, açık çenesinden asılmış kocaman bir balık var; neredeyse vagonun boyunda, sırtı parlak turuncu, karnı beyaz.",
+			"Kuyruğunun altında, alçak bir tahta masanın üstünde daha küçük bir balık yatıyor.",
+			"Vagonun o ucunda bir çapa, bir olta ve uzun zıpkınlar asılı.",
+			"Karşı yanda, telli tekerleklerin üstünde bir sıra balık daha asılı."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Soluk, yeşilimsi taştan yuvarlak ve açık bir tapınak; ortasında büyük bir ateş yanıyor.",
+			"Tabanı geniş, daire biçimli basamaklardan oluşuyor; üstünde kalın, süssüz sütunlardan bir halka duruyor.",
+			"Sütunların üstünde, aynı şekilde basamaklı ağır bir taş halka duruyor.",
+			"Sütunlar gri-yeşil ve mor çizgili.",
+			"Sütunların arasında zeminin ortasında sığ, yuvarlak bir çukur var; çukurun kenarları altın rengi, dibi koyu ve üstü kavisli bakır çizgilerle desenli.",
+			"Çukurda yuvarlak bir taş havuz duruyor; içinden uzun sarı ve turuncu alevler yükseliyor; kıvılcımlar ve biraz siyah duman da var.",
+			"Ateşin üstünde çatı yok; taş halkada, içi donuk altınla kaplı geniş, yuvarlak bir açıklık var ve kenarında alçak bir taş korkuluk bulunuyor.",
+			"Ateşten gelen turuncu ışık sütunların arasından dışarı yayılıyor."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dik, mavi çatılı küçük beyaz bir taş ev; solda kocaman bir kazan duruyor ve kazanın ağzı neredeyse duvarların üst kenarıyla aynı seviyede.",
+			"Kazan koyu renkli metalden, altı donuk kırmızı parlıyor ve içi parlak mavi, kaynayan bir sıvıyla dolu.",
+			{
+				"working=yes": "Kazandaki sıvıdan ince buhar yükseliyor."
+			},
+			"Kazanın altında yuvarlak bir demir büyük fırın var; ızgaralarından kırmızı ışık görünüyor ve arkasından yere giren mavi bir boru çıkıyor.",
+			{
+				"working=yes": "Büyük fırının arkasındaki borudan beyaz buhar fışkırıyor."
+			},
+			"Daha kalın mavi bir boru çatının arkasından çıkıp kazanın arkasına doğru kıvrılıyor; ucuna yakın bir yerde kırmızı bir vana çarkı var.",
+			"Çatı yosunlu kayrak taşlarla kaplı; altta dışa doğru kavis yapıyor ve her iki kenarı boyunca kalın, kavisli kirişler var.",
+			"Çatının tepesinde, içi oyulmuş kocaman bir tomruk yatıyor; kazan tarafında alçak, öbür ucunda yukarı doğru kavisli ve orada bir tahta direk onu tutuyor.",
+			"Ön tarafta, yanları pürüzsüz ve kavisli taş basamaklar kırmızı bir kapıya çıkıyor; basamakların solunda üç fıçı ve yeşil bir çömlek duruyor.",
+			{
+				"working=no": "Arka ve sağ duvarlarda kehribar renkli camlı sivri pencereler var.",
+				"working=yes": "Arka ve sağ duvarlardaki sivri pencerelerden turuncu ışık dışarı yayılıyor."
+			},
+			"Evin çevresinde havada ince, soluk mavi ışık çizgileri yükseliyor ve aralarında küçük mavi kıvılcımlar süzülüyor."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ön ve arkada yere kadar kavis yapan tek bir yuvarlak çatının altında, küçük ve alçak bir ahşap ev.",
+			"Çatı, kalın ve kenarları pürüzlü tahta levhalardan yapılmış; ortada turuncumsu kahverengi, uçlara doğru soluk renkte.",
+			"Çatının ortasının üstünden gri-yeşil metalden iki geniş şerit geçiyor.",
+			"Ön cephenin ortasında küçük bir sundurma çatıdan dışarı çıkıyor; sundurmayı, kaba, krem renkli bloklardan bir kemer çerçeveliyor.",
+			"Sundurmanın içinde yeşil kalaslardan yuvarlak bir kapı var; kapının altında yosun ve çevresinde kalın kahverengi bir ahşap halka bulunuyor.",
+			"Evin sol ve sağ uçları sarı tahtalardan düz duvarlar; her birinde küçük, yuvarlak, parmaklıklı bir pencere var.",
+			"Çatının sağ ucuna yakın bir yerde, koyu renkli ve sivri başlıklı kalın mavi bir metal baca duruyor.",
+			{
+				"working=yes": "Bacanın başlığının altından soluk gri duman çıkıyor."
+			},
+			"Arka tarafta, kalın mavi bir boru çatıdan çıkıp düz bir şekilde geri içeri giriyor; ortasında kırmızı bir vana çarkı var.",
+			{
+				"working=yes": "Borunun bir ucundan beyaz buhar fışkırıyor."
+			},
+			"Evin çevresinde havada uzun, soluk mavi ışık çizgileri yükseliyor ve aralarında parlak mavi kıvılcımlar süzülüyor."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Alçak beyaz duvarlı ve üç şeritten oluşan büyük bir çatısı olan kare bir atölye; ortada dik, mor bir tepe, her iki yanda ise yuvarlak bir vitray şeridi var.",
+			"Tepenin üstünde kalın bir pirinç boru uzanıyor; iki ucunda yuvarlak birer mavi cam topuz var.",
+			"Yanlardaki cam, pirinç kaburgaların arasında aşağı doğru kavis yapıyor; mavi, mor ve limon yeşili bir desen var.",
+			"Çatının alt kenarında, pirinç bileziklerle donatılmış mavi bir boru tüm binanın çevresini dolaşıyor.",
+			"Çatının arka sol köşesinde, sivri başlıklı uzun mavi bir baca duruyor.",
+			{
+				"working=yes": "Bacanın başlığının altından soluk gri duman çıkıyor."
+			},
+			"Alttaki duvarlar aşınmış sıva; üst kenarında solmuş turkuaz bir şerit var.",
+			"Ön cephenin ortasında, üstü sivri, dar bir kapı aralığı var.",
+			{
+				"working=no": "Sağdaki duvarın dibinde, bir kasa yığını ile eğri bir mavi borunun arasında ağır dişli çarklar hareketsiz duruyor.",
+				"working=yes": "Sağdaki duvarın dibinde, bir kasa yığını ile eğri bir mavi borunun arasında ağır dişli çarklar dönüyor."
+			},
+			"Binanın çevresinde soluk mavi ışık dalgaları süzülüyor ve yere yakın yerde küçük, parlak mavi kıvılcımlar yüzüyor."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Soluk renkli oyma taştan küçük bir kulübe; köşe direkleri eğri ağaç gövdeleri, çatısı uzun, yuvarlak ve yeşil.",
+			"Çatının tepesi boyunca uzanan ahşap kiriş her iki uçtan dışarı taşıyor ve her uç yukarı doğru kıvrılıp uzun bir kanca oluyor.",
+			"Kirişin hemen altında çatı, sarmaşıklarla oyulmuş soluk renkli taştan; onun altı ise yaprak şeklinde, büyük, parlak yeşil padavralarla kaplı.",
+			"Ön cephenin sol yarısında, öne dönük daha küçük sivri bir çatı var.",
+			"O çatının altındaki ve ana çatının her iki ucunun altındaki boşluğu koyu renkli, budaklı ahşap dolduruyor; ahşabın içine pürüzsüz, oval mavi taşlar yerleştirilmiş.",
+			"Ana çatının her iki ucunun altında, ince damarlı, saydam büyük mavi yapraklar sarkıyor.",
+			"Pencerelerin üstü sivri ve camları mavi ile gümüş renkte.",
+			"Ön cephenin sağ yarısında beyaz taş basamaklar çatının altından koyu renkli bir kapıya çıkıyor.",
+			"Her ön köşe direğine, spiral oyulmuş turkuaz bir taş sabitlenmiş.",
+			"Binanın çevresinde soluk mavi ışık dalgaları süzülüyor ve yere yakın yerde küçük, parlak mavi kıvılcımlar yüzüyor."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"L harfi şeklinde, dik kırmızı çatılı bir kereste köşk.",
+			"Uzun kısım ana salon ve arka tarafta enine uzanıyor; kısa kısım solda öne doğru çıkıyor ve girişi barındırıyor.",
+			"Salonun çatısının tepesi ortada çukur; her iki ucunda kenar tahtaları çaprazlanıyor ve oyma yılan başlarıyla bitiyor.",
+			"Girişin üstündeki daha küçük çatının tepesi boyunca kalın ahşap kirişler uzanıyor ve yukarı doğru kıvrılıyor.",
+			"Her iki çatı da sivri, üst üste binen padavralarla kaplı; padavralar üstte parlak kırmızı, altta grimsi pembe ve aralarında sarımsı yeşil.",
+			"Duvarların üst kısmı beyaz sıva, alt kısmı kırmızı tahta; köşe direkleri ağır, koyu renkli taşla sarılmış.",
+			"Giriş kısmının ön tarafında, ağır bir ahşap kirişin altında geniş ve alçak kırmızı bir kapı var; kapının üstünde kalkan şeklinde bir tabela asılı.",
+			"Girişin sağında salonun duvarı yok, yalnızca direkler var.",
+			"Oradaki çatının altında, direkler arasındaki iplerden kırmızı deriler asılı; yanlarında kasalar, çuvallar, mavi bir çömlek ve parlak mavi suyla dolu bir fıçı duruyor.",
+			"Binanın çevresinde soluk mavi ışık dalgaları süzülüyor ve yere yakın yerde küçük, parlak mavi kıvılcımlar yüzüyor."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uzun ve dar bir kule; sağ yanında üst üste üç ahşap su çarkı, solunda düz çatılı alçak bir kanat var.",
+			"Kulenin tepesinde uzun, kavisli bir ahşap oluk soldan sağa doğru aşağı eğiliyor ve en yüksek çarkın hemen üstünde bitiyor.",
+			"En üstteki çark bir kapıdan daha yüksek, altındaki daha küçük, en alttaki ise yaklaşık bir fıçı büyüklüğünde.",
+			{
+				"working=no": "Çarkların hiçbiri hareket etmiyor.",
+				"working=yes": "Üç çark da dönüyor ve üstlerinden soluk mavi su akıyor."
+			},
+			"Kulenin en üst katı kahverengi kalaslardan, alt katlar kalın kerestelerin arasında beyaz taş bloklardan.",
+			{
+				"working=no": "Birkaç pencere küçük, üstleri sivri ve camları kehribar renkli.",
+				"working=yes": "Birkaç pencere küçük ve üstleri sivri; pencerelerden parlak turuncu ışık dışarı yayılıyor."
+			},
+			"Kulenin ön tarafında, sarı ve yeşil bir tentenin altında taş basamaklar kırmızı bir kapıya çıkıyor.",
+			"Kanadın çatısı korkuluklu bir teras; orada bir çuval yığını ikinci bir tentenin altında duruyor.",
+			"Eğri bir merdiven kanadın ön tarafına dayalı; dibinde kasalar ve parlak mavi suyla dolu açık bir fıçı var.",
+			"Binanın tamamı alçak taş kemerlerin üstünde duruyor.",
+			"Binanın çevresinde soluk mavi ışık dalgaları süzülüyor ve yere yakın yerde küçük, parlak mavi kıvılcımlar yüzüyor."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Kaba, koyu gri taştan, iki katlı küçük bir bina; dik mavi bir çatısı ve ön sağ köşesinde kocaman bir bakır bacası var.",
+			"Baca binadan daha uzun ve üst üste binen bakır levhalardan yapılmış; tepesinde yıldız şeklinde altın bir ağız, tabanının çevresinde ise içi kırmızı parlayan bir yarık halkası var.",
+			"Bacanın solunda alçak bir sundurma ve dalgalı altın çerçeveli, dar, koyu kırmızı bir kapı var.",
+			"Ana salon sundurmanın arkasında, koyu mavi padavralı bir çatının altında yükseliyor.",
+			"Geniş bir bakır süs, çatıyı önde ve arkada çerçeveliyor; üstü sivri, yanlarından büyük kancalar çıkıyor ve köşelerde ince bakır sivri kuleler duruyor.",
+			"Salonun önünden, sundurmanın üstünde, yuvarlak bir bakır kazan dışarı çıkıyor; ucunda sivri bir havalandırma var.",
+			{
+				"working=yes": "Kocaman bacadan, kazanın üstündeki havalandırmadan ve çatının sağ yanındaki ikinci bir havalandırmadan gri duman yükseliyor."
+			},
+			"Salonun pencereleri küçük, üstleri sivri ve camları parlak kırmızı.",
+			"Salonun sağ yanı boyunca, bacanın arkasında, kavisli altın korkuluklu yüksek bir teras var; orada küçük kubbeli bir sobanın yarıklarından ateş görünüyor.",
+			{
+				"working=yes": "Sobanın tepesinden beyaz buhar çıkıyor."
+			},
+			"Binanın çevresinde soluk mavi ışık dalgaları süzülüyor ve yere yakın yerde küçük, parlak mavi kıvılcımlar yüzüyor."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Parlak yeşil kumaştan yuvarlak bir çatısı olan ahşap bir vagon; bir yanında tente ve çalışma alanı, diğer yanında bitki kutuları var.",
+			"Kumaş ahşap kemerlerin üstüne serilmiş ve sarı eşkenar dörtgenlerle işaretli.",
+			"Tente, aynı kumaştan iki uzun şerit; bir çift uzun direğe doğru uzanıyor ve her şeridin ucu sarılı ve bağlı.",
+			"Aşağıda zeminde, üstünde orak olan alçak bir masa, bir bank, bir kürek, kuru otla dolu mavi bir çömlek ve burulmuş köklerle dolu bir kutu var.",
+			"Diğer yanda vagona sabitlenmiş iki sıra kutu var; kutular yapraklı mavimsi yeşil bitkilerle ve kuru kahverengi saplarla dolu.",
+			"Vagonun bir ucunda, daha küçük yeşil bir gölgeliğin altında kalas bir rampa yere iniyor; gölgelikten dar kumaş şeritleri sarkıyor.",
+			"Bitki kutularının olduğu yan boyunca ve diğer ucun çevresinde alçak bir çit uzanıyor."
+		]
+	},
+	"Forum": {
+		"text": [
+			"At nalı biçiminde, önü açık bir taş bina; kavisin içindeki avluda uzun, yuvarlak bir çeşme var.",
+			"Binanın çatısı parlak, koyu mavi ve sarımsı yeşil yosun lekeleri var; kenarı boyunca parlak mavi sudan bir kanal dolanıyor.",
+			"Çatının tepesi boyunca soluk renkli taş kemerlerden kavisli bir sıra duruyor.",
+			"Çeşme, alçak korkuluklu yuvarlak bir taş havuz; kısmen maviye boyanmış bir sütun halkası onu çatının kenarı yüksekliğinde tutuyor.",
+			"Havuzda soluk mavi su dönüyor; altında, sütunların arasında ikinci bir havuz daha var.",
+			"Açık ön taraftaki zemin soluk renkli taşla döşeli; her iki yanda, saksıda ince, sivri birer servi ağacı duruyor.",
+			"At nalının her iki ucunda birkaç basamak, yeşil yosunlarla örtülü bir kemerli geçide çıkıyor.",
+			"Arka tarafta, kavisli duvar kahverengi taştan ve üzerinde duvarla kapatılmış kemerlerden bir sıra var."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Büyük yeşil yapraklarla kaplı yuvarlak çatısı olan küçük, kare bir kulübe.",
+			"Çatı, dik açıyla birleşen iki yarıdan oluşuyor; biri ön duvarın üstüne, diğeri yan duvarın üstüne iniyor.",
+			"Yapraklar sıralar halinde üst üste biniyor; çatının tepesi soluk, gümüşi taştan ve kenarların üstünde bakır kahverengisi kirişler kemer yapıyor.",
+			{
+				"level=0": "Çatının yan yamacında yapraklar arasında bir boşluk var; boşlukta birbirine dolanmış kökler ve aralarında oval mavi camlar bulunuyor.",
+				"level=1": "Çatının yan yamacında yapraklar arasında bir boşluk var; boşlukta birbirine dolanmış kökler ve aralarında oval mavi camlar bulunuyor; ön yamaçta ise soluk renkli, dallanan çubuklu sivri bir çatı penceresi var.",
+				"level=2": "Çatıdan iki sivri çatı penceresi çıkıyor; biri ön yamaçta ve soluk renkli, dallanan çubuklu; diğeri yan yamaçta, daha uzun ve mavi ile mor vitraylı."
+			},
+			"Kulübenin köşe direkleri burulmuş ağaç gövdeleri; örgülü sarmaşıklar ve mavi ovallerle oyulmuş gri-yeşil taştan bir tabanın üstünde duruyorlar.",
+			"Direklerin arasında duvarlar yumuşak turkuaz renkte ve girdaplı çizgilerle boyanmış.",
+			"Dar ön kapı mor-gri renkte ve sivri bir başlığın altında; küçük, eşkenar dörtgen şeklinde bir camı var.",
+			"Çatının uçlarındaki diğer iki duvarda mavi ve mor vitraylar var; altta iki sivri pencere, üstte büyük, kavisli bir desen bulunuyor.",
+			{
+				"level=1": "Ön ve yan duvarların birleştiği köşede bir sap üzerinde parlak mavi bir çiçek tomurcuğu yetişiyor; altında soluk mavi taç yapraklar var.",
+				"level=2": "Her iki çatı penceresinin altında kocaman, soluk mavi taç yapraklar yayılıyor; ikisinin arasındaki köşede parlak mavi çiçek tomurcukları yetişiyor."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Düz çatısında yüzme havuzu olan kare bir taş ev; havuzun bir köşesinin üstünde küçük bir köşk var.",
+			"Havuz neredeyse tüm çatıyı kaplıyor; suyu parlak, soluk mavi ve çevresinde pas kırmızısı bir ahşap korkuluk var.",
+			{
+				"level=3,4": "Havuzun kenarında iki ince, sivri servi ağacı duruyor."
+			},
+			"Köşk taş sütunların üstünde duruyor; dik çatısı koyu mavi padavralarla kaplı ve üstlerinde sarımsı yeşil yosun yetişiyor.",
+			{
+				"level=0,1,2,3": "Köşkün çatısının tepesinin her iki ucunda kare bir taş direk duruyor.",
+				"level=4": "Köşkün çatısının tepesinin her iki ucunda bir taş direk duruyor; direkler mavi sulu yuvarlak bir havuzu taşıyor."
+			},
+			{
+				"level=0": "Köşkün çatısının ön kısmı, tepenin altında, düz ve soluk renkli taş.",
+				"level=1": "Köşkün çatısının ön kısmını, tepenin altında, büyük bir taş kurbağa başı dolduruyor; gözleri dışarı fırlamış ve ağzı geniş.",
+				"level=2,3,4": "Köşkün çatısının ön kısmını, tepenin altında, büyük bir taş kurbağa başı dolduruyor; gözleri dışarı fırlamış ve geniş ağzından havuza bir perde gibi mavi su akıyor."
+			},
+			"Havuzun altında, evin çevresini koyu mavi sırlı karolardan bir şerit dolanıyor; onun altında kalın gri sütunlar ve kahverengi taştan kemerler var.",
+			{
+				"level=0": "Giriş, ön tarafta içinde yeşil yosun sarkan bir kemer; düz, kavisli bir taş başlığın altında.",
+				"level=1,2,3,4": "Giriş, ön tarafta içinde yeşil yosun sarkan bir kemer; üçgen şeklinde bir taş başlığın altında."
+			},
+			{
+				"level=0,1,2,3": "Girişin yanında, zemin katın bir köşesi soluk renkli taşla döşeli açık bir sundurma.",
+				"level=4": "Girişin yanında, zemin katın bir köşesi soluk renkli taşla döşeli açık bir sundurma; içinde bir su havuzu ve büyük taş vazolar var."
+			},
+			{
+				"level=2,3,4": "Girişin köşesinin ardında, küçük bir şelale duvardan aşağı akıp taş bir havuza dökülüyor."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yüksek kırmızı çatılı küçük bir ev; sağ yanına dayanmış yuvarlak bir tuğla fırın var.",
+			"Çatının tepesi ortada çukur; kenar tahtaları her iki uçta çaprazlanıyor ve oyma yılan başlarıyla bitiyor.",
+			"Padavralar sivri ve üst üste biniyor; kırmızı ve soluk pembe renkte, aralarında sarımsı yeşil var.",
+			"Kısa, kırmızı vana çarklı mavi bir boru çatının önünden çıkıp geri çatıya giriyor; arka kısımdan sivri başlıklı uzun mavi bir baca yükseliyor.",
+			{
+				"working=yes": "Borunun alt ucundan beyaz buhar çıkıyor ve bacanın başlığının altından gri duman çıkıyor."
+			},
+			"Çatının altında ön duvar, kahverengi kirişlerin arasında beyaz sıva; en altta ağır ahşap çerçeveli, alçak, kırmızı bir kapı var.",
+			"Köşe direkleri koyu, kaba taşla sarılmış.",
+			"Fırın mavi tuğlalardan bir kubbe; pirinç uçlu dar bir tuğla bacası var.",
+			{
+				"working=yes": "Fırının bacasından gri duman yükseliyor."
+			},
+			"Fırının ön tarafındaki çubukların arasından kızgın kömürler görünüyor ve çevresindeki taş kenara turuncu bir ışık veriyor.",
+			"Fırının arkasında, aynı kırmızı padavralı alçak bir yan çatı tomrukları ve kasaları örtüyor."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Taş bir tabanın üstünde yükselen, küçük ve sağlam bir ambar; yüksek kayrak çatılı ve ön cephesinin sol yarısında açık bir sundurması var.",
+			"Çatı öne ve arkaya doğru dik bir şekilde iniyor ve altta dışa doğru kavis yapıyor.",
+			"Üç kalın ahşap kiriş çatının kavsini izliyor; biri her uçta, biri ortada; aralarında kırık mavimsi gri kayrak taşları ve biraz yosun var.",
+			"Duvarlarda pencere yok; altın kahverengisi tahtalardan yapılmışlar ve zemine yakın yerde yeşil panolardan bir şerit var.",
+			"Yanları kavisli beyaz taş basamaklar, iki direğin arasından sundurmaya çıkıyor.",
+			"Sundurmada üç büyük yeşil kil kavanoz, bir kasa ve birkaç fıçı var.",
+			"Taş tabanda bir sıra alçak kemer var."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Vitraydan yapılmış uzun bir bina; yuvarlak bir çatısı var ve tepesi düz.",
+			"Düz tepe boyunca mor bir tahta şeridi uzanıyor; iki yanında, uçları yuvarlak mavi cam topuzlarla biten iki kalın mavi boru var.",
+			"Şeridin her iki yanında çatı, pirinç çerçeveli cam panellerle aşağı doğru kavis yapıyor; turkuaz, mor ve limon yeşili bir desen var.",
+			"Alttaki yan duvarlar, alçak beyaz bir tabanın üstünde pembe yaprak desenli koyu mavi vitray.",
+			"Ön ve arka cephe aynı görünüyor; her biri, üstü sivri ve kararmış pirinçle çerçeveli üç açık kemerli geçidi olan beyaz ve turkuaz bir duvar.",
+			"Kemerli geçitlerin üstünde duvar boyunca mavi bir boru uzanıyor; borunun üstünde mavi, yeşil ve mor cam yapraklardan alçak, sivri bir pencere var.",
+			"Kemerli geçitlerden zeminin çıplak, kırmızımsı toprak olduğu ve izler halinde sürüldüğü görülüyor."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"İki bölümlü, küçük, koyu renkli bir taş bina; solda kapalı bir oda, sağda daha alçak, yanları açık bir oda var.",
+			"Her iki bölümün de bakırla kenarlanmış, mavi padavralı dik çatıları var; her birinin tepesi boyunca sivri çubuklu siyah bir demir çit uzanıyor.",
+			"Kapalı odadan sivri bakır başlıklı üç metal soba borusu çıkıyor; biri çatının önünden, biri arkasından, biri sol duvardan.",
+			{
+				"working=yes": "Üç soba borusundan da gri duman yükseliyor."
+			},
+			"Kapalı odanın ön duvarında dar, koyu kırmızı bir kapı ve parlak kırmızı bir pencere var; ikisinin de üstü sivri.",
+			"Açık odanın köşelerinde taş sütunlar var; içinde iki büyük bakır soba duruyor ve yanlarındaki yarıklardan ateş görünüyor."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Yüksek, kubbeli bir çatısı olan küçük, kare bir ahşap kulübe; çatıyı köşelerde dört kalın ağaç gövdesi taşıyor.",
+			"Kubbe, kalın ve pürüzlü ahşap padavra katmanlarından yapılmış; altta soluk, yukarıda paslı turuncu renkte ve aralarında yosun var.",
+			"Üstünden düz mavimsi gri metal şeritler kavis yapıyor; en tepede yapraklı yeşil bir bitki yetişiyor.",
+			"Kubbe, uçları sivri, ağır kırmızımsı tomruklardan oluşan bir karenin üstünde duruyor; tomrukların çaprazlandığı yerlerde küçük yapraklı bitkiler yetişiyor.",
+			"Köşelerin altındaki gövdelerde kırık dalların dikenli kalıntıları var ve kökleri zeminin üstüne yayılıyor.",
+			"Gövdelerin arasındaki duvarlar alçak; üstte soluk renkli tahtalar, altta zikzak şeklinde örülmüş ahşap şeritler var.",
+			"Ön tarafta geniş, açık bir kapı aralığı var; yanına bir balta dayalı; içeride ahşap bir fıçı, yeşil bir çömlek ve bir çuval yığını duruyor."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Tomruk ve kabuktan yapılmış büyük bir köşk; sağda yüksek bir ana ev, solda daha alçak bir kanat var ve ana çatıda üç kocaman ağaç kütüğü duruyor.",
+			"En büyük kütük arkada dik duruyor; kenarı soluk renkli ve tırtıklı; içinden sivri çatılı küçük, yuvarlak bir ahşap kule yükseliyor.",
+			"Diğer iki kütük önde dışarı doğru eğiliyor ve halkalarını gösteriyor; aralarında yosunlu kayalar var.",
+			"Kütüklerin altında çatı, kaba katmanlar halinde dışarı doğru şişkin; üstte turuncu, altta ten rengi.",
+			"Alçak kanadın tepesi düz; bu, korkuluklu ve iki banklı bir kalas teras.",
+			"Terasın yüksekliğinde, kalın kırmızımsı tomruklar tüm köşkün çevresini dolaşıyor; soluk renkli uçları, büyük burunlu, büyük ön dişli ve kızgın suratlı kunduz başları şeklinde oyulmuş.",
+			"Tomrukların altında, her köşede dikenli ve yayılan köklü bir ağaç gövdesi duruyor; duvarlarda küçük yuvarlak pencereler var.",
+			"Alçak kanadın ön tarafında, yeşil ve mavi şeritli ten rengi bir tentenin altında, yuvarlak mavimsi yeşil bir kapı var; solunda parlak mavi suyla dolu bir fıçı, sağında bir kasa yığını duruyor."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Hafif eğimli çatılı, önü açık, alçak ve geniş bir ahşap kulübe.",
+			"Kaba turuncu kabuklu çok kalın bir tomruk çatının tepesi boyunca önden arkaya uzanıyor ve sivri uçları duvarların ötesine çıkıyor.",
+			"Tomruğun her iki yanında, yosun lekeli, aşınmış ten rengi padavralardan bir yamaç, mavimsi gri metalden ağır bir kenara kadar iniyor.",
+			"Tomruğun ön ucunun altında oyma bir kurt başı asılı; gözleri eğik ve soluk renkli, kulakları uzun ve sivri, sakalı kabarık.",
+			"Başın altında, açık ön cephe boyunca parlak yeşil perdeler toplanmış.",
+			"Açıklığın bir yanında iki direk, üstünde sarı bir eşkenar dörtgen olan yeşil bir tenteyi tutuyor; tentenin altında üstünde bir orak bulunan küçük bir ahşap bank var.",
+			"Kulübenin içinde fıçılar, yapraklı otlarla dolu mavi bir çömlek, kahverengi bir torba ve beyaz çuvallardan bir yığın var.",
+			"Diğer üç duvar, koyu direklerin arasında turuncu kalaslardan ve koyu metal hilallerle süslü.",
+			"Kulübenin çevresinde ince, soluk mavi ışık çizgileri ve dalgaları yükseliyor ve havada parlak mavi kıvılcımlar süzülüyor."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Yüksek, yuvarlak çatılı çok küçük bir ahşap kulübe; bir yanında çitli küçük bir avlu var.",
+			"Çatının üst kısmı parlak yeşil padavralarla kaplı; dik alt kenarları soluk gri taştan ve ince demir şeritlerle tutturulmuş.",
+			"Duvarlar sarımsı turuncu tahtalardan; zemine yakın yerde bir sıra yeşil pano var.",
+			"Ön uçta koyu renkli ahşaptan kalın bir kemer, açık bir kapı aralığını çevreliyor; içinde bir fıçı ve üst üste iki kasa var.",
+			"Kemerin üstündeki ağır bir kirişten, altı sivri ahşap bir tabela asılı.",
+			"Kapı aralığının bir yanında yeşil bir kavanoz, diğer yanında soluk renkli, yuvarlak sebzelerle dolu küçük bir tekne duruyor.",
+			"Avlu, iki kalın direğin arasındaki bir parmaklıkla kapatılmış ve kısmen kumaş bir tentenin altında; tentede sarı ve gri zikzaklar ile yeşil ve mavi bir şerit var.",
+			"Tentenin altında ve çevresinde büyük bir fıçı, yeşil bir kavanoz daha, kahverengi bir testi ve beyaz çuvallar var.",
+			"Kulübenin çevresinde havada uzun, ince mavi ışık sütunları titriyor ve aralarında parlak mavi kıvılcımlar süzülüyor."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Beyaz duvarlı, yüksek ve dik mor çatılı küçük bir ev; bir ucunda vitraydan yarım bir kubbe var.",
+			"Kubbe evin yuvarlak ucunun üstünde duruyor, karşı uç ise düz.",
+			"Camı mavi, mor ve limon yeşili ve kavisli pirinç kaburgaların arasında.",
+			"Çatı mor tahtalardan yapılmış; tepesi boyunca kalın bir pirinç silindir uzanıyor; uçlarında mavi cam, üstünden sarkan sivri pirinç kopçalar var.",
+			{
+				"level=1,2": "Kavisli pirinç kaburgalar çatının yamaçlarını bölüyor ve kubbenin karşısındaki düz uca dayalı, mavi camdan uzun bir tüp duruyor."
+			},
+			"Çatının altında evin çevresini tamamen geniş bir pirinç oluk dolanıyor; oluğun içi yaşlanmaktan yeşillenmiş ve kısmen mavi borularla dolu.",
+			"Alttaki duvarlar beyaz, üst kısmında solmuş turkuaz bir şerit var; köşeleri koyu mavi ve pirinçten uzun paneller süslüyor.",
+			"Ön tarafta pirinç çerçeveli sivri bir kapı aralığı var; diğer duvarlarda ince, sivri pencereler bulunuyor.",
+			{
+				"level=1": "Kapı aralığının yanında alçak bir ahşap bank, yeşil bir kavanoz, ayrı duran mavi bir boru parçası ve üstünde küçük bir çömlek olan bir kasa var.",
+				"level=2&choice=0": "Kapı aralığının üstünde, soluk çiçek tomurcuklarıyla baskılı mor-mavi bir tente asılı.",
+				"level=2&choice=1": "Kapı aralığının üstünde mor bir tente, mafsallı pirinç kollar üzerinde, yarı katlanmış ve ön kenarı sarkık halde asılı."
+			},
+			{
+				"level=2": "Kapı aralığının yanında yeşil bir kavanoz, ayrı duran mavi bir boru parçası, bir kasa, parlak mavi suyla dolu bir fıçı ve üstünde bir top mor kumaş bulunan alçak bir bank var; düz uçta ve arka duvarda daha fazla mor kumaş asılı."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Dört uzun ahşap direğin taşıdığı geniş, turuncu kumaştan bir gölgeliğin altında duran açık bir vagon.",
+			"Kumaşta sarı girdaplar, mavi ve kırmızı eşkenar dörtgenler var ve kenarlarında gök mavisi tırtıklı şeritler uzanıyor.",
+			"Kumaştan uzun bir şerit vagonun üstünde önden arkaya kemer yapıyor; diğer ikisi onu yandan yana çaprazlıyor ve direklerin arasında sarkıyor.",
+			"Vagon, alçak kalas yanlı ve büyük telli tekerlekli bir platform.",
+			"Ön tarafta kalın bir ahşap kemer duruyor; içinde iki dar turuncu flama asılı ve içinden geniş bir kalas rampa yukarı çıkıyor.",
+			"Platformda yeşil bir kavanoz, bir kasa ve bazı çuvallar var.",
+			"Vagonun çevresindeki zeminde bir sazdan kutu, bir fıçı, bir kasa yığını, daha fazla çuval ve bir tekerleğe dayalı bir orak var."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Hafif eğimli çatılı, önü açık, alçak ve geniş bir ahşap kulübe.",
+			"Kaba turuncu kabuklu çok kalın bir tomruk çatının tepesi boyunca önden arkaya uzanıyor ve sivri uçları duvarların ötesine çıkıyor.",
+			"Tomruğun her iki yanında, yosun lekeli, aşınmış ten rengi padavralardan bir yamaç, mavimsi gri metalden ağır bir kenara kadar iniyor.",
+			"Tomruğun ön ucunun altında oyma bir kurt başı asılı; gözleri eğik ve soluk renkli, kulakları uzun ve sivri, sakalı kabarık.",
+			"Başın altında, açık ön cephe boyunca parlak yeşil perdeler toplanmış.",
+			"Açıklığın bir yanında iki direk, üstünde sarı bir eşkenar dörtgen olan yeşil bir tenteyi tutuyor; tentenin altında üstünde bir orak bulunan küçük bir ahşap bank var.",
+			"Kulübenin içinde fıçılar, yapraklı otlarla dolu mavi bir çömlek, kahverengi bir torba ve beyaz çuvallardan bir yığın var.",
+			"Diğer üç duvar, koyu direklerin arasında turuncu kalaslardan ve koyu metal hilallerle süslü."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Koyu mor kumaştan yuvarlak bir çatısı olan ahşap bir vagon; kumaş bir yanda tente olarak dışarı uzanıyor.",
+			"Kumaş kemerli ahşap kaburgaların üstüne serilmiş; üstüne mor-mavi kareler dikilmiş ve her birinde iki yaprağın arasında bir çiçek tomurcuğunun soluk dış çizgisi var.",
+			"Tente iki uzun direğin arasında asılı; altında birkaç boş ip gerilmiş.",
+			"Tentenin altındaki zeminde kasalar, kil kavanozlar, bir kürek ve kalın turuncu mantarlarla dolu ahşap bir kutu var.",
+			"Direklerden birinin hemen ötesinde, alçak bir masada beyaz çiçeklerle dolu büyük mavimsi gri bir çömlek ve bir orak duruyor.",
+			"Vagonun o ucunda bir kalas rampa yere iniyor.",
+			"Karşı yan boyunca, telli tekerleklerin üstünde bir sıra kutuyu daha fazla turuncu mantar dolduruyor."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Çevresinde alçak ahşap bir çit olan ve her köşesinde bir tezgah bulunan, küçük, kare bir pazar avlusu.",
+			"Giriş ön tarafta, iki gri direğin arasında; direklerin üstünde uzun, koyu renkli, boş bir tabela uzanıyor.",
+			"Tezgahlardan ikisi, yuvarlak kırmızı çatılı, gri kereste çerçeveli ve alt kısmında yeşil panolu sarı tahta duvarlı ahşap kabinler.",
+			"Küçük kabin ön sol köşede; sağ yanında, oyma bir bankın üstünde küçük bir kumaş tente var.",
+			"Büyük kabin arka sağ köşede; avluya bakan yanında kırmızı bir ahşap kanat açık tutuluyor ve bir direkten kalkan şeklinde bir tabela asılı.",
+			"Diğer iki tezgah masa; her biri dört direk üzerinde ten rengi bir kumaşla gölgelenmiş; kumaşta altın zikzaklar ve yeşil ile mavi bir şerit var.",
+			"Ön sağdaki masada bir balta, bir çekiç ve bir ahşap kase var; yanında kasalar istiflenmiş.",
+			"Arka soldaki masada uzun, kavisli beyaz dişler, küçük kemikler ve dolu bir ahşap kase var; yanında fıçılar ve yeşil kavanozlar duruyor.",
+			"Avlunun ortasını sisli mavi bir parıltı dolduruyor ve ondan uzun mavi ışık dalgaları yükseliyor."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Beyaz taş ve kahverengi kerestelerden küçük bir kilise; dik bir çatısı ve ön tarafa yakın çatıdan yükselen yuvarlak bir kulesi var.",
+			"Kulenin dar kehribar pencereleri, mavimsi gri kayraktan sivri bir çatısı ve yanlarında beyaz desenli uzun kırmızı flamalar var.",
+			"Ana çatı biraz yosunlu mavimsi gri kayrak; her yanı iki basamak halinde iniyor ve altta dışa doğru kavis yapıyor.",
+			"Çatının ön ve arka uçlarında kalın ahşap kirişler bu kavisleri izliyor ve uçlarda yukarı dönüyor.",
+			"Duvarlar, koyu kerestelerin arasında büyük beyaz taş bloklardan; geniş gri bir tuğla tabanın üstünde duruyorlar.",
+			"Duvarlara altın çerçeveli, kehribar camlı uzun, sivri pencereler yerleştirilmiş; her yanda üç tane, arkada bir, önde bir tane.",
+			"Ön pencerenin altında taş basamaklar, kapısı olmayan geniş ve alçak bir kemerli geçide çıkıyor; içeride kalas bir zemin var.",
+			"Basamakların ortasında pürüzsüz, dar, beyaz taştan bir rampa iniyor.",
+			"Duvarların dibinde birkaç küçük mavi kıvılcım süzülüyor."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uzun, dar, üç katlı bir çiftlik evi; ön tarafta bir sundurması, bir yanda depo sundurması ve depo sundurmasının üstünde duvara yüksekçe monte edilmiş büyük bir değirmen çarkı var.",
+			"Duvarlar kahverengi kerestelerin arasında beyaz taş.",
+			"Evin ve iki sundurmanın her birinin mavimsi gri kayraktan çatısı var; çatı üstte dik, altta dışa doğru kavisli ve kenarları boyunca kalın ahşap kirişler var.",
+			"Evin en tepesi boyunca uzun, kavisli bir kiriş uzanıyor ve bir ucunda yüksekçe kalkıyor.",
+			{
+				"working=no": "Değirmen çarkı ahşaptan ve kenarı boyunca geniş tahta çıtalar var; çark dönmüyor.",
+				"working=yes": "Değirmen çarkı ahşaptan ve kenarı boyunca geniş tahta çıtalar var; çark dönüyor ve üstünden soluk mavi su akıyor."
+			},
+			{
+				"working=no": "Beyaz duvarlarda kehribar renkli camlı küçük, sivri pencereler var.",
+				"working=yes": "Beyaz duvarlarda küçük, sivri pencereler var ve onlardan turuncu ışık dışarı yayılıyor."
+			},
+			"Geniş kalas basamaklar ön sundurmaya çıkıyor; iki sundurmanın arasında alçak, kırmızı bir kapı var.",
+			"Depo sundurmasında kasalar, çuvallar, bir fıçı ve büyük bir orak duruyor."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Altta dışa doğru kavis yapan dik bir çatısı olan, küçük, kare, tek katlı bir taş kulübe.",
+			"Çatı mavimsi gri kayrak taşlarla kaplı ve aralarında biraz yosun var.",
+			"Kalın ahşap kirişler çatının kavsini ön ve arka kenarı boyunca izliyor.",
+			{
+				"level=2": "Çatının bir yanında, sivri metal başlıklı yuvarlak mavi bir baca duruyor."
+			},
+			"Duvarlar, kahverengi kerestelerin arasında büyük, soluk renkli taş bloklardan; alçak taş kemerlerden bir tabanın üstünde duruyorlar.",
+			"Ön duvarda solda bir pencere, sağda kırmızı bir kapı var; kapıya birkaç taş basamak çıkıyor.",
+			{
+				"livedin=no": "Dört duvardaki pencerelerin hepsinin üstü sivri; camları kehribar renkli ve kavisli siyah çubukları var.",
+				"livedin=yes": "Dört duvardaki pencerelerin hepsinin üstü sivri ve kavisli siyah çubukları var; pencerelerden turuncu ışık dışarı yayılıyor."
+			},
+			{
+				"level=1": "Ön duvardan, pencerenin ve kapının üstünde, mavi metal başlıklı üç ahşap destek dışarı çıkıyor.",
+				"level=2": "Ön pencerenin üstünde yeşil ve mavi şeritli ten rengi bir tente asılı; kapının yanındaki bir destekte turuncu bir fener parlıyor."
+			},
+			{
+				"level=1": "Ön pencerenin altındaki zeminde ahşap bir kasa, büyük yeşil bir kavanoz ve boş bir bank duruyor.",
+				"level=2": "Tentenin altındaki zeminde ahşap bir kasa, büyük yeşil bir kavanoz ve üstünde bir orak ile küçük mavi bir çömlek olan bir bank duruyor."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Dört kalın ahşap direkle yerden yukarıda tutulan, mavi metalden küçük, yuvarlak bir depo.",
+			"Deponun pürüzsüz, kubbeli bir kapağı var; üst ve alt kısmında pirinç şeritler dolanıyor ve sol yanından büyük kırmızı bir vana çarkı çıkıyor.",
+			"Ön tarafta kısa bir ağız aşağı doğru kıvrılıyor.",
+			"Sağ yandan daha kalın bir boru yere doğru kavis yapıyor; üzerinde daha küçük kırmızı bir çark var.",
+			"Bu borunun önünde, zeminde boynu mantarlı yuvarlak mavi bir şişe duruyor."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"İki yarıyı kaplayan tek bir dik kırmızı çatısı olan küçük bir atölye; solda kapalı bir oda, sağda açık bir fırın odası var.",
+			"Çatının tepesi ortada çukur; kenar tahtaları her iki uçta çaprazlanıyor ve oyma yılan başlarıyla bitiyor.",
+			"Padavralar sivri ve üst üste biniyor; kırmızı ve soluk pembe renkte, aralarında sarımsı yeşil var.",
+			"Kalın mavi bir boru çatının önünden çıkıyor, çatının üstünden geçiyor ve geri içeri kıvrılıyor.",
+			"Çatının üstünde iki uzun mavi baca yükseliyor; biri arkada ve sivri başlıklı, diğeri sağ uçta ve üstü açık.",
+			{
+				"working=yes": "İki bacadan da gri duman yükseliyor."
+			},
+			"Kapalı odanın duvarları taş bir tabanın üstünde beyaz sıva ve kırmızı tahtalardan; ön tarafta kalın ahşap çerçeveli alçak, kırmızı bir kapı var.",
+			"Açık odanın duvarı yok; yalnızca kaba, koyu taşla sarılmış direkler var.",
+			{
+				"working=no": "Direklerin arasında mavi metal bir zeminin üstünde iki yuvarlak demir soba, biri diğerinin arkasında duruyor; yanlarında kırmızı yarıklar var ve üstlerinde alev yok.",
+				"working=yes": "Direklerin arasında mavi metal bir zeminin üstünde iki yuvarlak demir soba, biri diğerinin arkasında duruyor; üstlerinde uzun turuncu alevler yanıyor."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"L harfi şeklinde, dik kırmızı çatılı bir kereste köşk.",
+			"Uzun kısım ana salon ve arka tarafta enine uzanıyor; kısa kısım solda öne doğru çıkıyor ve girişi barındırıyor.",
+			"Salonun çatısının tepesi ortada çukur; her iki ucunda kenar tahtaları çaprazlanıyor ve oyma yılan başlarıyla bitiyor.",
+			"Girişin üstündeki daha küçük çatının tepesi boyunca kalın ahşap kirişler uzanıyor ve yukarı doğru kıvrılıyor.",
+			"Her iki çatı da sivri, üst üste binen padavralarla kaplı; padavralar üstte parlak kırmızı, altta grimsi pembe ve aralarında sarımsı yeşil.",
+			"Duvarların üst kısmı beyaz sıva, alt kısmı kırmızı tahta; köşe direkleri ağır, koyu renkli taşla sarılmış.",
+			"Giriş kısmının ön tarafında, ağır bir ahşap kirişin altında geniş ve alçak kırmızı bir kapı var; kapının üstünde kalkan şeklinde bir tabela asılı.",
+			"Girişin sağında salonun duvarı yok, yalnızca direkler var.",
+			"Oradaki çatının altında, direkler arasındaki iplerden kırmızı deriler asılı; yanlarında kasalar, çuvallar, mavi bir çömlek ve parlak mavi suyla dolu bir fıçı duruyor."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Dik bir çatısı olan, genişliğinden daha uzun, küçük, kare bir ahşap ev; çatının her iki ucunda oyma yılan başları var.",
+			"Çatının tepesi ortada çukur ve önde ve arkada yukarı kıvrılıyor; orada kenar tahtaları birleşiyor ve birbirinden ters yöne bakan, ağızları açık bir çift yılan başıyla bitiyor.",
+			"Çatı, üst üste binen sivri padavralarla kaplı; padavralar kırmızı ve grimsi mor, aralarında sarımsı yeşil görünüyor.",
+			{
+				"level=0": "Her yamacın ortasından aşağı düz, süssüz bir kiriş iniyor.",
+				"level=1,2": "Her yamacın ortasından aşağı oyma bir kiriş iniyor; kiriş üstte ve altta dışa doğru kıvrılıyor."
+			},
+			{
+				"level=1,2": "Çatının hemen altında, her duvardan bir sıra uzun, kavisli beyaz diş dışarı çıkıyor."
+			},
+			"Duvarlar üstte beyaz sıva, ortada kırmızı tahta, altta koyu taş; aralarında küçük beyaz dikenlerle kaplı mavimsi siyah köşe direkleri var.",
+			{
+				"level=2": "Köşelerde, sivri beyaz desenlerle boyanmış uzun kırmızı flamalar asılı; yan duvarlara kırmızı kumaş serilmiş."
+			},
+			{
+				"level=0,1": "Ön duvarın ortasında, kalın bir kalasın altında siyah demir şeritli küçük, kırmızı bir kapı var.",
+				"level=2": "Ön duvarın ortasında, kalın bir kalasın ve kırmızı bir tentenin altında siyah demir şeritli küçük, kırmızı bir kapı var."
+			},
+			"Kapının üstünde yan yana iki koyu renkli, damla şeklinde pencere var.",
+			{
+				"level=0,1": "Pencerelerin üstünde, çatının tepesinin altında, tek bir dik kerestesi olan beyaz sıvadan bir üçgen var.",
+				"level=2": "Pencerelerin üstünde, çatının tepesinin altında, bir canavarın büyük, soluk yeşil kafatası asılı; burnu aşağı bakıyor."
+			},
+			{
+				"level=0": "Arka duvarda iki damla şeklinde pencere daha var ve kapı yok.",
+				"level=1,2": "Arka duvarda iki damla şeklinde pencere daha ve onların üstünde daha büyük bir pencere var; kapı yok."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Önü ve arkası açık, küçük bir kereste fabrikası; tepesinden büyük bir su çarkı yukarı çıkıyor.",
+			"İki uzun yan, üst üste dizilmiş tomruklardan duvarlar; her açık ucun üstünde kalın, yuvarlak bir ahşap kemer duruyor.",
+			"Kemerlerin arasında çatı yok ve çarkın üst yarısı bu boşluktan yükseliyor.",
+			{
+				"working=no": "Çarkın mavi metal kürekleri var ve her kenarı boyunca bir sıra ahşap diken uzanıyor; çark dönmüyor.",
+				"working=yes": "Çarkın mavi metal kürekleri var ve her kenarı boyunca bir sıra ahşap diken uzanıyor; çark yavaşça dönüyor ve üstünden soluk mavi su akıyor."
+			},
+			"Çarkın mili, binanın tam karşısına uzanan oyma bir tomruk; her duvarın dışında uzun, çatallı bir ağaç gövdesinin üstünde duruyor.",
+			{
+				"working=no": "Ön kemerin içinde, uzun, tırtıklı çelik dişleri olan büyük bir daire testere, yerdeki iki koyu kirişin arasında dik duruyor ve dönmüyor.",
+				"working=yes": "Ön kemerin içinde, uzun, tırtıklı çelik dişleri olan büyük bir daire testere, yerdeki iki koyu kirişin arasında dik dönüyor; bir tomruk kirişlerin üstünde ona doğru kayıyor."
+			},
+			"Önde yerde solda üç kalın tomruk, sağda birkaç kesilmiş kalas yatıyor.",
+			"Her duvarın tepesi boyunca bir kiriş uzanıyor ve iki ucundan dışarı çıkıyor; dört ucun her biri, uzun ön dişli, somurtkan bir kunduz başı şeklinde oyulmuş.",
+			"Başların altındaki köşe direkleri kaba ağaç kütükleri ve kökleri zeminin üstüne yayılıyor."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Yuvarlak çatılı, kısa ve kalın direklerle yerden yukarı kaldırılmış, büyük ve uzun bir ahşap depo.",
+			"Çatı kalaslardan yapılmış; üstte kırmızı, altta gri-beyaz ve üzerinde demir şeritler var.",
+			"Tepede, ortada, kendi yuvarlak kırmızı çatısı olan küçük bir oda duruyor.",
+			"Ön tarafta geniş bir rampa açık bir platforma çıkıyor.",
+			"Rampanın her iki yanında, küçük yuvarlak çatılı ve alçak korkuluklu bir sundurma var.",
+			"İki sundurmanın arasında, platformun üstünde krem, sarı ve yeşil kumaştan şeritli bir tente asılı.",
+			"Platformda ve sundurmalarda kasalar, fıçılar, çuvallar, yeşil kil çömlekler ve gri taş blokları istiflenmiş.",
+			"Uç duvarlar sarı tahtalardan ve her birine koyu renkli telli bir tekerlek monte edilmiş; arka duvar sarı tahtalardan ve alt kısmında yeşil panoları var."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Önü açık, alçak ve yuvarlak kırmızı çatılı küçük bir ahşap tezgah.",
+			"Çatının ortası parlak kırmızı tahtalardan, alt kenarları soluk ve aşınmış kalaslardan; ikisini mavi demirden kısa şeritler birbirine tutturuyor.",
+			"Diğer üç yan, turuncumsu kahverengi tahtalardan duvarlar ve alt kısmında yeşil panolar var.",
+			"Açık ön tarafta kaba bir masa duruyor; üstünde küçük bir ahşap tekne var; arkasında kasalar, bir fıçı ve yeşil bir kil kavanoz bulunuyor.",
+			"Sol direğin yanından kısa bir çit parçası dışarı çıkıyor.",
+			"Tezgahın sağ yanında, daha küçük, eğimli kırmızı bir çatı daha fazla kasayı, ikinci bir fıçıyı ve mavi bantlı bir yeşil kavanozu örtüyor."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Beyaz duvarlı, mor çatılı, iki katlı bir atölye; her kenarı boyunca pirinç ve mavi borular uzanıyor.",
+			"Zemin kat geniş; üst kat, onun arkasında daha küçük bir blok ve pirinç şeritli, alçak, kubbeli bir mor çatısı var.",
+			{
+				"working=no": "Büyük dişli bir çarkın yarısı, kubbenin tepesindeki bir yarıktan yukarı çıkıyor ve dönmüyor.",
+				"working=yes": "Büyük dişli bir çarkın yarısı, kubbenin tepesindeki bir yarıktan yukarı çıkıyor; yavaşça dönüyor ve üstünden soluk mavi su sıçrıyor."
+			},
+			"Üst katın önünde dik mor bir çatı, zemin katın ön kısmını kapının üstünde örtüyor; tepesi boyunca ucu mavi camlı kalın bir pirinç boru uzanıyor.",
+			"Üst katın solunda zemin katın mavi ve yeşil vitraydan uzun, kavisli bir çatısı var.",
+			"Duvarlardaki pencereler dar ve üstleri sivri; pirinç çerçeveli.",
+			{
+				"storm=no": "Ön sol köşede fıçılar küçük bir ahşap platformda istiflenmiş; üstlerinde pirinç çubuklar üzerinde mor bir gölgelik yarı katlanmış halde asılı.",
+				"storm=yes": "Ön sol köşede fıçılar küçük bir ahşap platformda istiflenmiş; üstlerinde pirinç çubuklar üzerinde geniş mor bir gölgelik açık halde gerilmiş."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Çevresinde alçak ahşap bir çit olan ve her köşesinde bir tezgah bulunan, küçük, kare bir pazar avlusu.",
+			"Giriş ön tarafta, iki gri direğin arasında; direklerin üstünde uzun, koyu renkli, boş bir tabela uzanıyor.",
+			"Tezgahlardan ikisi, yuvarlak kırmızı çatılı, gri kereste çerçeveli ve alt kısmında yeşil panolu sarı tahta duvarlı ahşap kabinler.",
+			"Küçük kabin ön sol köşede; sağ yanında, oyma bir bankın üstünde küçük bir kumaş tente var.",
+			"Büyük kabin arka sağ köşede; avluya bakan yanında kırmızı bir ahşap kanat açık tutuluyor ve bir direkten kalkan şeklinde bir tabela asılı.",
+			"Diğer iki tezgah masa; her biri dört direk üzerinde ten rengi bir kumaşla gölgelenmiş; kumaşta altın zikzaklar ve yeşil ile mavi bir şerit var.",
+			"Ön sağdaki masada bir balta, bir çekiç ve bir ahşap kase var; yanında kasalar istiflenmiş.",
+			"Arka soldaki masada uzun, kavisli beyaz dişler, küçük kemikler ve dolu bir ahşap kase var; yanında fıçılar ve yeşil kavanozlar duruyor."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"İçinde kocaman bir matkap olan ve solunda üç büyük metal çarktan oluşan bir sıra bulunan küçük bir tomruk kulübe.",
+			"Kulübenin yuvarlak kırmızı bir çatısı var; kenarları soluk ahşap ve mavi metal şeritli.",
+			"Ön duvarın ortası açık ve matkap orada asılı; kırık topraktan bir çukura doğru aşağıyı gösteriyor.",
+			"Matkap, burulmuş bıçaklı, kalın, gri-mavi metalden bir koni.",
+			"Açıklığın sağında, pirinç halkalı kalın mavi bir boru çatıdan çıkıp öndeki zemine doğru aşağı kıvrılıyor; ucuna yakın bir yerde kırmızı bir vana çarkı var.",
+			"Üç çark önden arkaya doğru biri diğerinin arkasında duruyor.",
+			{
+				"working=no": "İlk ikisi pirinç ve mavi metalden dişli çarklar; biri daha küçük, biri daha büyük ve her biri iki oyma ahşap direğin arasında hareketsiz duruyor.",
+				"working=yes": "İlk ikisi pirinç ve mavi metalden dişli çarklar; biri daha küçük, biri daha büyük ve her biri iki oyma ahşap direğin arasında dönüyor."
+			},
+			"Arkadaki üçüncü çark en geniş olanı; iki kalın pirinç kenarın arasında düz metal bıçakları var ve alt yarısı koyu renkli metal bir tabana gömülü.",
+			{
+				"working=yes": "En geniş çark ile kulübe arasından beyaz buhar yükseliyor."
+			},
+			"Çarklar ile kulübenin açıklığı arasındaki zeminde iki kasa, parlak mavi suyla dolu bir fıçı, bir kürek ve bir kazma var."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Kahverengi kereste ve beyaz taştan iki katlı bir ev; sağ yanında, arka tarafa yakın, kalın, yuvarlak bir kule var.",
+			"Kule evden biraz daha uzun; mavimsi gri kayraktan sivri bir çatısı ve ahşap bir kenarı var.",
+			"Duvarları üstte kalas, altta beyaz taştan; çevresinde iki şerit kaba taş blok dolanıyor.",
+			"Ana çatı aynı mavimsi gri kayrak; dik ve biraz yosunlu, yanları altta dışa doğru kavis yapıyor.",
+			"Çatının ön ve arka uçlarında ahşap korkuluklar kavsi izliyor ve tepenin ötesine çıkıyor.",
+			"Her uçta çatının tepesinin altında, sivri beyaz desenli uzun kırmızı bir flama asılı.",
+			"Üst katta kehribar camlı dar, sivri pencereler var.",
+			"Zemin seviyesinde ön duvarda geniş, alçak, kırmızı bir kapı var.",
+			"Kulenin önünde üstünde küçük mavi bir çömlek olan oyma bir bank duruyor; arkasında bir fıçı ve bir kasa duruyor."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Soluk gri-yeşil taştan, dik mavi çatılı, iki katlı bir ev.",
+			"Sağ ön köşesi iki katta da açık; üstte bir balkon, altta bir sundurma var.",
+			"Çatı padavraları parlak mavi; alttakilerin üstünde kalın sarımsı yeşil yosun yetişiyor.",
+			"Ön ve arkada ağır taş kirişler çatının sivri ucunu çerçeveliyor.",
+			"Çatının arkasında sivri başlıklı mavi metal bir baca duruyor.",
+			{
+				"working=yes": "Bacanın başlığının altından soluk gri duman çıkıyor."
+			},
+			"Balkonun kırmızımsı kahverengi ahşap bir korkuluğu var; orada fıçılar ve kil kavanozlar, girdaplı desenli turuncu bir kumaşın altında duruyor.",
+			"Katların arasında, parlak mavi suyla dolu bir taş oluk evin çevresini tamamen dolanıyor.",
+			"Alttaki sundurmanın zemini döşeli ve üstünde çuvallar, mavi bir çömlek ve kasalar var; solunda, içinde düzensiz yeşil yosun sarkan koyu renkli bir kemerli geçit var.",
+			"Pencereler düz açıklıklar; üstleri yuvarlak ve içleri siyah."
+		]
+	},
+	"Path": {
+		"text": [
+			"Küçük, düz, kare şeklinde çıplak kahverengi toprak; ortasında daha soluk kuru çamur lekeleri var.",
+			"Kenarları boyunca küçük beyaz ve gri çakıl taşları yatıyor.",
+			"Birkaç kare birleştiğinde, iki yanında çakıl taşları olan tek bir toprak yol oluşturuyor."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Yuvarlak köşeli, soluk mavimsi gri bir kaldırım karesi; zemine düz yerleştirilmiş.",
+			"Pürüzsüz, hafif mor bloklar çevresinde geniş bir kenarlık oluşturuyor.",
+			"Kenarlığın içinde aşınmış, kare kaldırım taşları var; birbirine sıkıca oturuyorlar ve kenarlara doğru daha koyu."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Yuvarlak, parlak kırmızı çatılı ve bir yanından kumaş bir tente uzanan küçük bir çiftlik kulübesi.",
+			"Çatı kırmızı tahtalardan yapılmış ve üstünden yandan yana kavis yapan siyah şeritler var.",
+			"Her uçta, çatının kavsinin altında, kıvrılan yapraklardan oluşan koyu metal bir süs ahşaba sabitlenmiş.",
+			"Alttaki duvarlar sarımsı kahverengi kalaslar; zemine yakın yerde bir şerit yeşil pano var.",
+			"Ön uç iki koyu direğin arasında açık; bir yanda kasalar, diğer yanda yeşil çömlekler var.",
+			"Tente yan duvardan iki direğe uzanıyor; kumaşı krem renkli, sarı ve gri zikzaklı ve kenarı yeşil ile mavi.",
+			"Direklerin ötesinde, kumaşın düz kahverengi bir ucu yere kadar sarkıyor.",
+			"Tentenin altında fıçılar, beyaz çuvallar ve yeşil bir çömlek daha var."
+		]
+	},
+	"Port": {
+		"text": [
+			"Arkada yan yana iki kırmızı çatılı kulübesi olan ve ön solundan dar bir iskelenin uzandığı ahşap bir rıhtım.",
+			"Sağdaki kulübe uzun ve dar; dik, padavralı bir çatısı, sarı tahta duvarları ve soluk renkli kereste çerçevesi var.",
+			"Önü açık ve kırmızı perdeli; açıklığın yanına iki zıpkın dayalı ve üstünde turuncu parıltılı demir bir fener asılı.",
+			"Sol duvarı boyunca, diğer kulübeye bakan iki oyma bank duruyor.",
+			"Soldaki kulübe daha alçak; yuvarlak çatısını iki koyu metal şerit tutuyor ve önünde direkler üzerinde yamalı kırmızı bir tente var.",
+			"Tentenin önünde mavi ve sarı balıklarla dolu bir tekne ve metal şeritli bir sandık var.",
+			"Rıhtımın sağ kenarında, uzun kulübenin önünde, köpekbalığı biçiminde büyük turuncu bir balık çenesinden bir direğe asılı; yanında mavimsi gri bir çapa var.",
+			"Rıhtım ve iskele, koyu kubbeli başlıkları olan yuvarlak taş sütunların üstünde duruyor; iskelenin ucundaki iki sütundan ağır zincirler sarkıyor."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Sol kısmının üstünde dik mavi bir çatı olan ve sağ kısmının düz çatısında iki bakır makine duran, alçak ve geniş bir taş bina.",
+			"Dik çatının padavraları parlak mavi ve yarısı sarımsı yeşil yosunla kaplı; her uçta bir çift taş kiriş, kare bir bloğun altında birleşiyor.",
+			"Düz çatıdaki makineler yuvarlak ve kubbeli; alçak bir beyaz duvarın içinde duruyorlar.",
+			"Binanın tamamının çevresinde, duvarların tepesinde parlak mavi sulu bir taş kanal dolanıyor.",
+			"Duvarlar gri-yeşil sütunların arasında kahverengi ve altın rengi taştan; üstleri yuvarlak küçük siyah pencereler var.",
+			"Sol ön köşe, soluk renkli döşeli zemini ve geriye bağlanmış turuncu perdeleri olan açık bir sundurma; içinde kil kavanozlar duruyor.",
+			"Ön duvarın sağ ucunda ve arka duvarın ortasında, uçları bakır ve yuvarlak mavi cam topuzlu üç kalın mavi silindirden bir yığın var.",
+			{
+				"working=yes": "Cam topuzların yanından beyaz buhar çıkıyor."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Telli tekerlekler üstünde, yanları açık ve parlak balık pullarından yuvarlak çatılı küçük bir vagon.",
+			"Pullar büyük, mavi ve turkuaz renkte; kemerli ahşap kaburgaların arasında üst üste biniyor ve düzensiz alt kenarlarında boşluklar var.",
+			"Açık yanlardan vagonun kalas zemininde yeşil çömlekler, yamalı çuvallar ve kasalar görülüyor.",
+			"Bir yan boyunca, tekerleklerin üstünde, sarkan bir iple sarı karınlı beş şişman balık asılı.",
+			"Altlarındaki zeminde, içinden daha fazla balık çıkan parlak mavi suyla dolu bir fıçı ve üstlerinde kancalı bir bıçak ile küçük bir çömlek bulunan iki kasa var.",
+			"Kasaların yanında büyük bir balık alçak bir ahşap masanın üstünde yatıyor.",
+			"Vagonun masaya en yakın ucunda ağır bir demir çapa bir kancadan asılı; yanında uzun, çengelli bir zıpkın var."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Yeşil kumaştan kısa, yuvarlak bir çatısı ve açık yanları olan küçük bir ahşap vagon.",
+			"Çatı, dört ahşap kemerin üstüne gerilmiş ve sarı eşkenar dörtgenlerle boyanmış tek parlak yeşil bir kumaş şeridi.",
+			"Tepesi boyunca kalın, köşeli bir kiriş uzanıyor ve iki ucundan dışarı çıkıyor.",
+			"Vagonun alçak kalas duvarları var ve onların üstünden içeride bir fıçı, bazı kasalar ve kuru saplarla dolu mavi bir çömlek görülüyor.",
+			"Bir ucunda bir kalas rampa yere iniyor.",
+			"Bir yan boyunca zeminde üstünde orak olan üst üste iki çuval, üstünde kürek olan alçak bir bank ve küçük, boş bir çömleğin yanında kuru saplı ikinci bir çömlek var.",
+			"Karşı yan boyunca ve rampadan uzaktaki uç boyunca alçak korkuluklu bir çit uzanıyor."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Yanları açık, canlı mor kumaştan yuvarlak çatılı küçük bir ahşap vagon.",
+			"Kumaş, kemer biçimli dört kaburganın üzerine gerilmiş; alt kenarının bazı yerleri yukarı sarılı ve iki ucundan bağlı.",
+			"Üst kısım boyunca kalın bir kiriş uzanıyor ve önde ve arkada dışarı çıkıyor.",
+			"Vagonun koyu kalaslardan alçak duvarları var; duvarların üzerinden içeride yeşil çömlekler, açık renkli bir çuval, kasalar ve kalın turuncu mantarlarla dolu bir kutu görünüyor.",
+			"Vagonun bir ucunda, kalaslardan ve metal şeritlerden yapılmış bir rampa yere doğru eğimli.",
+			"Yerde, kollu tekerleklerin yanında, küçük beyaz çiçekli yuvarlak, mavi-gri bir çömlek duruyor.",
+			"Çömleğin yanında bir orak iki kasanın üzerinde yatıyor ve bir kürek alçak ahşap bir bankın üzerine dayalı."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Hayvan kafesi olarak yapılmış ağır bir ahşap vagon; önü açık, arkası demir parmaklıklarla kapalı.",
+			"Çerçevesi kalın, açık turuncu kerestedendir ve birleşim yerlerinde mavi-gri metal var; dört tekerleği masif metaldir.",
+			"Demir parmaklıklar çatının ortasından geçer ve iki yana doğru aşağı kıvrılır.",
+			"Bu parmaklıkların önünde ve arkasında, açık renkli çatlak ağı olan kırmızı post şeritleri çatının üzerine serilmiştir ve yırtık sivri uçlarla aşağı sarkar.",
+			"Açık ön kısmın hemen içinde, zemin tahtalarının üzerinde iki büyük beyaz kemik çapraz yatar; arkada kasalar üst üste yığılı.",
+			"Vagonun yanında yerde küçük boş demir kafesler, büyük bir balta, tırtıklı dişleri olan çelik bir tuzak ve içinde birkaç açık yeşil yumurta bulunan küçük bir tekne var."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Geniş ve yuvarlak çatılı ahşap bir atölye; sol tarafı kapalı, sağ tarafı açık.",
+			"Çatı canlı kırmızı ve aşınmış beyaz tahtalardan oluşur ve mavi demir şeritlerle tutulur; çatının orta şeridi yanlardan biraz daha yüksektir.",
+			"Bu şeritten sivri başlıklı mavi metal bir baca yükselir.",
+			{
+				"working=yes": "Bacanın başlığının altından açık gri duman çıkar."
+			},
+			"Çatının altında kalın, açık gri kerestelerden bir çerçeve var; çerçeve ön cepheyi üç bölüme ayırır.",
+			"Sol bölümün duvarı altın kahverengi tahtalardır; yüksekte yuvarlak, çıtalı bir pencere, aşağıda ise sarı ve yeşil kumaş bir tentenin altında geniş kırmızı bir kapı var.",
+			"Orta bölümün altında tahta ve yeşil panellerden bir duvar, üstünde açık bir çatı katı var; çatı katında fıçılar, bacanın alt kısmının yanında yığılı.",
+			{
+				"working=no": "Sağ bölüm yerden çatıya kadar açıktır; içinde kasalar, yeşil kil kavanozlar, kocaman bir demir örs ve bir çift büyük dişli çark var; çarklar dönmez.",
+				"working=yes": "Sağ bölüm yerden çatıya kadar açıktır; içinde kasalar, yeşil kil kavanozlar, kocaman bir demir örs ve bir çift büyük dişli çark var; çarklar döner."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Koyu mavi-gri taştan dar bir kule; kuleye bağlı iki alçak bölüm var: biri önde, kapının olduğu yerde, biri sol yanda.",
+			"Kulenin çatısı yüksek ve sivri, kenarları içe doğru kıvrılıyor ve büyük, yuvarlak mavi padavralarla kaplı.",
+			"Bakır sırtlar bu çatının köşelerinden aşağı iniyor ve yukarı dönük kancalarla bitiyor.",
+			"Duvarların çevresinde bakır bantlar var; iki alçak bölümün köşelerinde ise ince bakır sivri uçlar duruyor.",
+			"Bütün pencereler küçük, sivri ve canlı kırmızı.",
+			"Ön bölümde, dalgalı kenarlı sivri bir bakır çerçevenin içinde dar bir çift koyu kırmızı kapı var.",
+			{
+				"level=2": "Kapıların her iki yanında, ucu sivri uzun kırmızı birer flama asılı."
+			},
+			"Kapıların üstünde ön bölümün küçük, dik, mavi bir çatısı var.",
+			{
+				"level=2": "Küçük mavi çatının tepesi boyunca siyah demir sivri uçlar sıralanıyor."
+			},
+			{
+				"level=0": "İki alçak bölümün arasındaki köşede, koyu kapaklı yuvarlak bir bakır büyük fırın duruyor; yan tarafındaki yarıklardan ateş görünüyor.",
+				"level=1,2": "İki alçak bölümün arasındaki köşede yuvarlak bir bakır büyük fırın duruyor; yan tarafındaki yarıklardan ateş görünüyor ve kalın bir bakır baca kulenin çatısının yarısına kadar yükseliyor."
+			},
+			{
+				"level=0": "Sol bölümün düz tepesinde yuvarlak bir bakır tank yan yatıyor.",
+				"level=1,2": "Sol bölümün düz tepesinde yuvarlak bir bakır tank yan yatıyor ve üzerinden sivri başlıklı küçük bir boru yükseliyor."
+			},
+			"Kulenin çevresinde silik mavi ışık şeritleri yükseliyor; yere yakın yerde küçük, canlı mavi kıvılcımlar uçuşuyor."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Tomruklardan ve ağaç kabuğundan yapılmış alçak, kare bir kulübe; kalın, yuvarlak bir çatısı ve tepesinde duran kocaman bir ağaç kütüğü var.",
+			"Kütük açık renklidir, kenarı düzensizdir ve halkaları içinde görünür; dibinin çevresinde yapraklar, çimen ve yosunlu mavi-gri kayalar var.",
+			{
+				"level=1,2": "Kesilmiş tomruk demetleri kütüğün sol ve sağ yanlarına dayalıdır."
+			},
+			"Kütüğün altında çatı, katman katman kaba padavralarla dışa doğru şişer; padavralar tepede turuncu, altta açık kahverengidir.",
+			{
+				"level=1,2": "Çatının ön kısmında, geniş bir ahşap kemerin altında, üstü yuvarlak küçük, koyu bir açıklık var."
+			},
+			{
+				"level=0": "Dört kalın, kırmızımsı tomruk çatının alt kenarını çerçeveler; öndeki ve arkadakiler köşelerden dışarı çıkar ve uçları sivri kesilmiştir.",
+				"level=1,2": "Mavi metal bantlı dört kalın, kırmızımsı tomruk çatının alt kenarını çerçeveler; öndeki ve arkadakiler köşelerden dışarı çıkar ve uçları sivri kesilmiştir."
+			},
+			"Tomruklar her köşede bir ağaç gövdesinin üzerinde durur; gövdelerde kısa, sivri dal kalıntıları ve yere yayılan kökler var.",
+			"Gövdelerin arasında duvarlar üstte gri tahtalar, altta örülmüş ahşap şeritlerdir; iki yan duvarın her birinde küçük, yuvarlak bir pencere var.",
+			"Ön duvarın alt kısmında kalın ahşap çerçeveli, yuvarlak, mavi-yeşil bir kapı var.",
+			{
+				"level=2": "Kapının üzerinde altın girdaplar ve mavi eşkenar dörtgen desenli turuncu bir tente asılı; yerde kapının solunda bir balta ve bir kil kavanoz, sağında canlı mavi suyla dolu bir fıçı durur."
+			},
+			"Kulübenin çevresinde silik mavi ışık şeritleri yükselir; yere yakın yerde küçük, canlı mavi kıvılcımlar uçuşur."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Dik açıyla birleşen iki yuvarlak çatılı küçük, kare bir ev.",
+			"Her çatının tepesi boyunca geniş, açık renkli, oyma bir taş şerit, yanlarında ise üst üste binen yeşil yapraklar var.",
+			"Çatıların kenarları boyunca kırmızımsı kahverengi, kavisli ahşap kirişler uzanıyor.",
+			"Duvarlar petrol yeşili ve girdap gibi dönen çizgilerle oyulmuş; duvarlar, kahverengi ahşaptan kalın, burgulu köşe direklerinin arasında.",
+			"Evin alt kısmının çevresinde, iç içe geçen kavislerle oyulmuş gri-yeşil bir taş şerit dolanıyor.",
+			"Ön duvarın ortasında, elmas biçimli bir camı olan dar, menekşe-gri bir kapı var; kapı, kenarları kavisli, koyu, sivri bir çerçevede.",
+			{
+				"level=1": "Kapının üstünde, çatının içinde, açık renkli çatallı parmaklıkları olan sivri bir pencere var.",
+				"level=2": "Kapının üstünde, çatının içinde, açık renkli çatallı parmaklıkları olan sivri bir pencere var; pencerenin altında büyük, açık mavi taç yapraklar asılı."
+			},
+			{
+				"level=0,1": "Çatının sağ tarafında yapraklarda bir boşluk var; boşluk koyu köklerle ve mavi cam parçalarıyla dolu.",
+				"level=2": "Çatının sağ tarafında mavi ve menekşe camdan, yüksek, sivri bir pencere var; pencerenin altında büyük, açık mavi taç yapraklar var."
+			},
+			{
+				"level=1": "Ön sağ köşede direkten mavi bir çiçek tomurcuğu çıkıyor.",
+				"level=2": "Ön sağ köşede direkten iki mavi çiçek tomurcuğu çıkıyor."
+			},
+			"Sol duvarın ve arka duvarın her birinde mavi ve menekşe camdan iki sivri pencere ve bunların üstünde çiçek biçimli büyük bir pencere var.",
+			"Evin çevresinde silik mavi ışık şeritleri yükseliyor; yere yakın yerde küçük, canlı mavi kıvılcımlar uçuşuyor."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Gri taştan küçük, kare bir bina; düz tepesinde canlı mavi sulu açık bir havuz var.",
+			"Havuzu kırmızımsı kahverengi bir ahşap korkuluk çevreliyor; korkuluğun dışında dar bir su kanalı dolanıyor.",
+			{
+				"level=3,4": "Korkuluğun hemen içinde, sağ tarafta, iki ince, sivri servi ağacı büyüyor."
+			},
+			"Havuzun arka sol köşesinin üstünde, sütunlar üzerinde dik, mavi bir çatı duruyor; çatının alt yarısında sarı-yeşil yosun var.",
+			{
+				"level=0,1,2,3": "Mavi çatının tepesinin her iki ucunda kare bir taş direk yukarı çıkıyor.",
+				"level=4": "Mavi çatının tepesinin her iki ucunda bir taş direk, içinde su olan yuvarlak bir kase taşıyor."
+			},
+			{
+				"level=0": "Mavi çatının ön yüzü düz taştan bir üçgen.",
+				"level=1": "Mavi çatının ön yüzünde taşa oyulmuş büyük bir kurbağa başı var; ağır göz kapakları ve geniş bir gülümsemesi var.",
+				"level=2,3,4": "Mavi çatının ön yüzünde taşa oyulmuş büyük bir kurbağa başı var; ağır göz kapakları ve geniş bir ağzı var, ağızdan havuza mavi bir su akıntısı düşüyor."
+			},
+			"Havuzun altında, binanın çevresinde koyu mavi sırlı karelerden geniş bir şerit dolanıyor; şeridin altında kalın gri sütunlar ve aralarında kahverengi taş kemerler var.",
+			{
+				"level=0": "Ön duvarın solunda, düz taştan yarım halka biçimli bir kemerin altında, düzensiz yeşil yosunlar sarkan bir kapı açıklığı var.",
+				"level=1,2,3,4": "Ön duvarın solunda, sivri bir taş saçağın altında, düzensiz yeşil yosunlar sarkan bir kapı açıklığı var."
+			},
+			{
+				"level=0,1,2,3": "Ön sağ köşe, soluk taş levhalardan zemini olan açık, boş bir sundurma.",
+				"level=4": "Ön sağ köşe, soluk taş levhalardan zemini olan açık bir sundurma; burada bir taş leğen ve geniş urnalar suyla dolu duruyor."
+			},
+			{
+				"level=2,3,4": "Binanın sol yanında su duvardan bir taş leğene düşüyor."
+			},
+			"Binanın çevresinde silik mavi ışık şeritleri yükseliyor; yere yakın yerde küçük, canlı mavi kıvılcımlar uçuşuyor."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Sol ucu düz, sağ ucu yuvarlak küçük beyaz bir ev; canlı mor tahtalardan yüksek ve dik bir çatısı var.",
+			"Çatının tepesi boyunca uçları mavi camlı kalın bir pirinç tüp uzanır ve her yamaçta tüpün altında üç sivri pirinç levha asılıdır.",
+			{
+				"level=1,2": "Mor tahtaların üzerinden ince pirinç kaburgalar iner ve çatının düz ucuna dayalı, dik duran mavi bir cam silindir var."
+			},
+			"Mor çatı yuvarlak uca kadar varmaz; yuvarlak ucu mavi, menekşe ve canlı yeşil renkli vitray camdan yarım bir kubbe örter.",
+			"Çatıların alt kenarında, binanın tamamının çevresinde geniş bir pirinç oluk dolanır; olukta parlak mavi borular yatar.",
+			"Oluğun altında beyaz duvarların üst kenarında petrol yeşili bir şerit var; köşelerde kare kahverengi blokların üzerinde pirinç ve koyu mavi yüksek paneller durur.",
+			"Ön duvarda dar, sivri bir kapı açıklığı var.",
+			{
+				"level=2&choice=0": "Kapı açıklığının üzerinde, çiçek tomurcuklarının soluk dış çizgileri olan menekşe-mavi bir tente asılı.",
+				"level=2&choice=1": "Kapı açıklığının üzerinde mor bir tente asılı; tente, mafsallı pirinç kollar üzerinde kısmen katlanmış."
+			},
+			{
+				"level=1": "Ön duvar boyunca bir bank, yeşil bir kavanoz, mavi bir boru parçası ve üzerinde küçük bir çömlek olan bir kasa durur.",
+				"level=2": "Ön duvar boyunca üzerinde bir top mor kumaş olan bir bank, yeşil bir kavanoz, mavi bir boru parçası, üzerinde küçük bir çömlek olan bir kasa ve canlı mavi suyla dolu bir fıçı durur."
+			},
+			{
+				"level=2": "Düz uçtaki duvarın üzerine mor kumaş serilmiş ve arka duvarda iki uzun, sivri mor flama asılı."
+			},
+			"Evin çevresinde silik mavi ışık şeritleri yükselir; yere yakın yerde küçük, canlı mavi kıvılcımlar uçuşur."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Altta dışa doğru kıvrılan dik çatılı küçük, kare, tek katlı bir taş ev.",
+			"Çatı mavi-gri arduvazlarla kaplı ve arduvazların arasında az miktarda yosun var.",
+			"Kalın ahşap kirişler, çatının ön ve arka kenarlarında çatının kavisini izler.",
+			{
+				"level=2": "Çatının bir yanında sivri metal başlıklı yuvarlak, mavi bir baca duruyor."
+			},
+			"Duvarlar, kahverengi kerestelerin arasında büyük, açık renkli taş bloklar ve alçak taş kemerlerden oluşan bir kaide üzerinde duruyor.",
+			"Ön duvarın solunda bir pencere, sağında kırmızı bir kapı var; kapının önünde birkaç taş basamak var.",
+			{
+				"livedin=no": "Dört duvardaki pencerelerin üstü sivri; pencerelerde kehribar rengi cam ve kavisli siyah çubuklar var.",
+				"livedin=yes": "Dört duvardaki pencerelerin üstü sivri; pencerelerde kavisli siyah çubuklar var ve içlerinden turuncu ışık dışarı yayılıyor."
+			},
+			{
+				"level=1": "Ön duvarda, pencerenin ve kapının üzerinde, mavi metal başlıklı üç ahşap konsol dışarı çıkıyor.",
+				"level=2": "Ön pencerenin üzerinde yeşil ve mavi çizgili açık kahverengi bir tente asılı; kapının yanındaki bir konsolda turuncu bir fener parlıyor."
+			},
+			{
+				"level=1": "Ön pencerenin altında yerde ahşap bir kasa, büyük yeşil bir kavanoz ve boş bir bank duruyor.",
+				"level=2": "Tentenin altında yerde ahşap bir kasa, büyük yeşil bir kavanoz ve üzerinde bir orak ile küçük mavi bir çömlek olan bir bank duruyor."
+			},
+			"Evin çevresinde silik mavi ışık şeritleri yükseliyor; yere yakın yerde küçük, canlı mavi kıvılcımlar uçuşuyor."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Dik çatılı, genişliğinden yüksek, küçük, kare bir ahşap ev; çatının iki ucunda oyma yılan başları var.",
+			"Çatının tepesi ortada çöker, önde ve arkada yukarı kıvrılır; orada kenar tahtaları birleşir ve birbirine ters bakan, ağızları açık bir çift yılan başıyla biter.",
+			"Çatı, üst üste binen sivri padavralarla kaplıdır; padavralar kırmızı ve grimsi mordur, aralarından sarı-yeşil görünür.",
+			{
+				"level=0": "Her yamacın ortasından düz, sade bir kiriş iner.",
+				"level=1,2": "Her yamacın ortasından oyma bir kiriş iner ve üstte ve altta dışa doğru kıvrılır."
+			},
+			{
+				"level=1,2": "Çatının hemen altında, her duvardan bir sıra uzun, kıvrık, beyaz fildişi dışarı çıkar."
+			},
+			"Duvarlar üstte beyaz sıva, ortada kırmızı tahta, altta koyu taştır; duvarların arasında küçük beyaz sivri uçlarla bezeli mavi-siyah köşe direkleri var.",
+			{
+				"level=2": "Köşelerde sivri beyaz desenlerle boyanmış uzun kırmızı flamalar asılı ve yan duvarlara kırmızı kumaş serilmiş."
+			},
+			{
+				"level=0,1": "Ön duvarın ortasında, kalın bir kalasın altında, siyah demir bantlı küçük kırmızı bir kapı var.",
+				"level=2": "Ön duvarın ortasında, kalın bir kalasın ve kırmızı bir tentenin altında, siyah demir bantlı küçük kırmızı bir kapı var."
+			},
+			"Kapının üstünde yan yana iki koyu, damla biçimli pencere var.",
+			{
+				"level=0,1": "Pencerelerin üstünde, çatının tepesinin altında, tek dik kerestesi olan beyaz sıvadan bir üçgen var.",
+				"level=2": "Pencerelerin üstünde, çatının tepesinin altında, burnu aşağı bakan, açık yeşil renkli, bir canavarın büyük kafatası asılı."
+			},
+			{
+				"level=0": "Arka duvarda iki damla biçimli pencere daha var ve kapı yok.",
+				"level=1,2": "Arka duvarda iki damla biçimli pencere daha var, bunların üstünde daha büyük bir pencere var ve kapı yok."
+			},
+			"Evin çevresinde silik mavi ışık şeritleri yükselir; yere yakın yerde küçük, canlı mavi kıvılcımlar uçuşur."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"İki parçalı küçük bir su makinesi: önde açık ahşap bir kulübe, arkasında tepesinde kocaman mavi bir huni olan kalın bir metal tambur.",
+			"Huni gökyüzüne açıktır, kenarı yontulmuştur ve içinde canlı mavi su parlar.",
+			"Tambur yan yatar ve her ucundan pirinç halkalı kalın mavi bir boru yere doğru kıvrılır.",
+			"Kulübenin solunda yerden daha uzun bir boru yükselir ve kulübenin çatısına doğru eğilir.",
+			"Kulübenin düz kalas bir çatısı, eğik direkleri ve sarı ve yeşil tahtalardan yan duvarları var.",
+			"İçinde iki fıçı ve birkaç yuvarlak yeşil kavanoz var; sağında, canlı mavi suyla dolu iki fıçı daha durur.",
+			"Tamburun arkasında kıvırcık kaşlı, yuvarlak mavi gözlü ve çok geniş mavi sırıtışlı pirinç bir yüz var."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Sağ yanında üst üste üç ahşap su çarkı olan uzun, dar bir kule; solunda düz çatılı alçak bir kanat var.",
+			"Kulenin tepesinde uzun, kıvrık, ahşap bir oluk soldan sağa doğru eğimli ve en yüksek çarkın hemen üstünde bitiyor.",
+			"En üstteki çark bir kapıdan daha yüksek, altındaki daha küçük, en alttaki ise bir fıçı kadar.",
+			{
+				"working=no": "Çarkların hiçbiri hareket etmiyor.",
+				"working=yes": "Üç çark da dönüyor ve üzerlerinden açık mavi su akıyor."
+			},
+			"Kulenin en üst katı kahverengi kalaslar; alttaki katlar, kalın kerestelerin arasında beyaz taş bloklar.",
+			{
+				"working=no": "Az sayıdaki pencere küçük ve üstleri sivri; pencerelerde kehribar rengi cam var.",
+				"working=yes": "Az sayıdaki pencere küçük ve üstleri sivri; pencerelerden canlı turuncu ışık dışarı yayılıyor."
+			},
+			"Kulenin önünde, sarı ve yeşil bir tentenin altındaki kırmızı kapının önünde taş basamaklar var.",
+			"Kanadın çatısı korkuluklu bir teras; terasta ikinci bir tentenin altında bir yığın çuval duruyor.",
+			"Kanadın önüne eğri bir merdiven dayalı; merdivenin dibinde kasalar ve canlı mavi suyla dolu açık bir fıçı var.",
+			"Bütün bina alçak taş kemerler üzerinde duruyor."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Açık tepesinden kocaman dişli çarkların yukarı çıktığı ahşap bir baraka; solunda yerde, kalın bir boruyla barakaya bağlı büyük mavi bir kazan var.",
+			{
+				"working=no": "Çarklar mavi metalden, dişleri ise ahşap; birbirinin arkasında, yan yana yakın dizilmiş ve dönmüyor.",
+				"working=yes": "Çarklar mavi metalden, dişleri ise ahşap; birbirinin arkasında, yan yana yakın dizilmiş ve yavaşça dönüyor."
+			},
+			"Barakanın duvarları altın kahverengi tahtalar, altta yeşil bir şerit var ve duvarlar koyu demir çerçeveli; baraka kısa, kalın direkler üzerinde duruyor.",
+			"Önde, bir platformun ve kırmızı bir kapının önünde birkaç ahşap basamak var; kapının üstünde kavisli mavi bir boru var.",
+			"Sağ duvarda üstü açık mavi bir baca var.",
+			{
+				"working=yes": "Bacadan gri duman yükseliyor."
+			},
+			"Kazan fıçı biçimli ve yan yatıyor; yuvarlak mavi ön yüzünde parlayan kırmızı yarıklar var.",
+			{
+				"working=yes": "Kazanın kırmızı yarıklarının üstünden beyaz buhar fışkırıyor."
+			},
+			"Kazanın ortasında geniş bir altın bant dolanıyor; bandın her iki yanında birer kara kurbağası yüzü var; gözler ve geniş, sırıtan ağız canlı mavi.",
+			"Kazanın arkasında yüksek mavi bir tank duruyor; tankın tepesindeki huni biraz canlı mavi su tutuyor.",
+			{
+				"working=yes": "Huniden buhar telleri yükseliyor."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Basit korkuluk çitli kare bir ağıl; arka sağ köşede küçük çatılı bir barınak var ve yerde yatan üç büyük, tuhaf hayvan var.",
+			"Hayvanların gövdeleri deniz ineği gibi pürüzsüz ve ağırdır; iki geniş ön yüzgeçleri ve düz, çatallı bir kuyrukları var.",
+			"Derileri parlak turkuazdır ve boyna doğru halka biçimli kıvrımlar var.",
+			"Yüzleri yok; yalnızca küt, pas kırmızısı bir burunları var ve burun, küçük dişli yuvarlak bir ağızla biter.",
+			"Bir hayvan boynunu arka çitin yanındaki boş ahşap bir yalağa uzatır, biri kapının yakınında yatar, biri barınağın altında yatar.",
+			"Barınak, koyu taşla sarılı dört direk üzerinde dik, küçük bir çatıdır.",
+			"Padavraları kırmızı ve pembedir; kenar tahtaları iki ucunda çaprazlanır ve oyma yılan başlarıyla biter.",
+			"Kapı ön tarafın ortasındadır ve çıtaları çitin geri kalanından daha açık renklidir."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Zemine düz yerleştirilmiş küçük, yuvarlak bir kaldırım parçası.",
+			"Ortada yuvarlak, mavi-yeşil bir taş yatar; çevresinde birbirine oturan kavisli levhalardan iki halka ve dış kenar boyunca birkaç daha pürüzlü, daha gri parça var.",
+			"Canlı turuncu bakır damarları levhaların üzerinden ve kenarları boyunca uzanır."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dev tomruklardan yapılmış küçük, alçak bir kulübe; çatının her ön köşesinde bir kunduz başı dışarı çıkıyor.",
+			"Başlar, yanlar boyunca uzanan iki kalın turuncu-kahverengi tomruğun açık renkli, oyma uçları; kaşları çatık, büyük yuvarlak burunları ve uzun ön dişleri var.",
+			"Bunların arasında çatının ön yüzü, daha ince tomruklardan bir çerçeve içinde açık renkli, yosunlu padavralardan tek dik bir yamaç.",
+			"Çatının arkası yuvarlak ve kahverengi tahtalardan yapılmış; buradan sivri başlıklı mavi metal bir baca yükseliyor.",
+			{
+				"working=yes": "Bacanın başlığının altından açık gri duman yükseliyor."
+			},
+			"Dört köşeyi, yayılan kökleri olan dikenli ağaç kütükleri taşıyor.",
+			"Ön tarafın ortasında, yan yana dizilmiş kısa, kesilmiş tomruklardan bir çatının altında, mavi-yeşil kalaslardan alçak, yuvarlak bir kapı var.",
+			"Kulübenin sağ yanına karşı, direkler arasına gerilmiş turuncu ve mavi bir kumaş, ahşap bir sandığın, kasaların ve birkaç çuvalın üstünü örtüyor."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"İçinde yukarı bakan dev kırmızı bir göz olan kocaman, yuvarlak bir çukur.",
+			"Çukuru taş sütunlardan ve kavisli gri pençelerden bir duvar çevreler; duvarın dışında kapüşonlu dört uzun heykel durur.",
+			"Göz çukuru bir yandan bir yana doldurur; koyu kırmızı ve ıslaktır, parlayan turuncu bir irisi ve iki ucu yuvarlak, ortası dar siyah bir gözbebeği vardır.",
+			"Çukurun kenarında iki bronz halka sıralanır; kısa, dalgalı sivri uçlar gözün üstüne doğru içeri bakar.",
+			"Kenarda yuvarlak bir kapağın kırık parçaları yatar; kapak siyahtır, altın zikzakları ve kırmızı taşları var, kırık kenarları boyunca canlı turkuaz görünür.",
+			"Çevredeki sütunlar altı köşelidir, mavi-gridir ve yükseklikleri düzensizdir; pençeler sütunların arasından yükselir ve sütunlardan daha uzundur.",
+			"Heykellerin hepsi çukura bakar; uzun cüppeleri altta koyu, omuzlarda soluk altın rengindedir.",
+			"Kapüşonları siyahtır ve içleri boştur.",
+			"Her başın arkasında üstü açık büyük bir altın halka var; halkanın dış kenarında uzun altın tüyler var."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Kalın, yuvarlak bir kule; tepesine yakın çevresinde geniş mavi bir çatı var ve çatının üstünde ahşap kirişlerden bir halkanın içinde büyük bir ateş yanar.",
+			"Kirişler yukarı ve dışa doğru kıvrılır ve birbirini keser; aralarında boşluklar var.",
+			"Turuncu ve sarı alevler, soluk yeşil taştan bir zeminden kirişlerin uçlarının çok üstüne kadar yükselir.",
+			"Çatı her yandan aşağı ve dışa doğru eğimlidir ve yosunlu mavi arduvazlarla kaplıdır; çatının üzerinden inen kavisli kalaslar uçlarında yukarı döner.",
+			"Çatının altında kahverengi tahtalardan ve konsollardan bir şerit, onun altında geniş bir ahşap çıkıntı var.",
+			"Çıkıntıdan aşağıya duvarlar beyaz taştır; duvarlar koyu kereste direklerle, halkalarla ve eğik payandalarla çerçevelenmiştir ve kalın gri taş bir kaide üzerinde durur.",
+			"Önde, düzgün ve kıvrık yanlı taş basamaklar, üstünde kalın kemerli bir kiriş olan alçak bir kırmızı kapıya çıkar.",
+			"Diğer yanlarda, kaidenin hemen üstünde, içlerinden canlı turuncu ışık yayılan küçük, sivri pencereler var."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"L biçiminde, biraz eğri bir ahşap ev; köşesinde kare, iki katlı bir kule ve biri önde, biri sağda iki alçak kanat var.",
+			"Duvarlar yıpranmış gri-kahverengi tahtalardır.",
+			"Kulenin tepesi kalaslardan düzdür ve dört kalın kirişle çerçevelenmiştir.",
+			"Bu kirişlerin hemen altından her kanadın üzerine bir çatı kıvrılarak iner; çatı üstte diktir, altta daha düzdür.",
+			"Padavralar kalın ve düzensizdir; petrol yeşilidirler ve aşınmış yerlerde saman sarısı görünür; alt kenarları pürüzlüdür.",
+			{
+				"livedin=no": "Her kanadın çatısından kemerli ahşap başlıklı küçük bir pencere dışarı çıkar ve duvarlarda daha küçük pencereler var; hepsinin camı sarıdır.",
+				"livedin=yes": "Her kanadın çatısından kemerli ahşap başlıklı küçük bir pencere dışarı çıkar ve duvarlarda daha küçük pencereler var; hepsi sarı ışıkla parlar."
+			},
+			"Ön kanadın ucunda, üzerinden iki koyu metal bant geçen geniş, alçak, kırmızı bir kapı var.",
+			"Kanatların köşe direkleri düz gri taş blokların üzerinde durur."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yuvarlak bir ocak taşının üzerine eğilen, yarısı kaplumbağa yarısı ejderha olan bir canavarın dev taş heykeli.",
+			"Mavi-yeşil kayadan ve bir köylüden birkaç kat uzun.",
+			"Canavarın yüksek, kubbeli bir kabuğu var; kabukta düğümler ve spiraller oyulmuş ve her yanında bir göz var.",
+			"Boynuzlu bir ejderha başı, kalın bir boyun üzerinde kabuğun önünden ocak taşının üzerine uzanıyor; kavisli fildişleri ve küçük turuncu gözleri var.",
+			"Kaba dikili taşlardan bir yarım daire canavarı taşıyor; ocak taşının çevresinde kıvrılıyor ve ön tarafı açık bırakıyor.",
+			"Başın her iki yanında, solmuş turuncu girdapları olan geniş, düz birer ön bacak bu taşların üzerinde duruyor.",
+			{
+				"hub=0": "Canavarın başının altında ocak taşı çıplak toprağın üzerinde yatıyor.",
+				"hub=1,2,3": "Canavarın başının altında ocak taşı, mavi ve turuncu yuvarlak bir taş zeminin içine yerleştirilmiş; çevresinde geniş bir altın halka var."
+			},
+			{
+				"fire=lit": "Ocak taşı beyaz-altın renginde parlıyor; ondan ejderhanın çenesine doğru turuncu alevler yükseliyor ve ejderhanın boynuzlarının çevresinde ince duman süzülüyor.",
+				"fire=out": "Ocak taşında ateş yanmıyor; taş soğuk, mavi-gri ve oyma halkaları var.",
+				"fire=corrupted": "Ocak taşında canlı mavi ateş yanıyor ve çevresindeki koyu dumandan siyah dokunaçlar yukarı kıvrılıyor."
+			},
+			{
+				"hub=1,2,3": "Açık ön tarafta dört ince mavi sütun duruyor; dıştaki ikisi uzun, içtekiler kısa ve her birinin tepesinde altın bir hilal var."
+			},
+			{
+				"hub=2,3": "Büyük kırmızı çiçekli yapraklı yeşil çalılar her iki yandaki dikili taşları örtüyor ve kabuğun arkasında eğrelti otları büyüyor."
+			},
+			{
+				"hub=3": "Kabuğun arkasında spirallerle oyulmuş iki tombul kaide duruyor; her birinin üzerinde içinde üç küçük altın kase olan geniş bir altın tabak var ve zeminin çevresinde küçük oyma taşlar duruyor."
+			},
+			{
+				"sacrifice=yes": "Canavarın çevresinde havada büyük, ince turuncu bir ateş halkası asılı."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Yüksek, yuvarlak çatılı çok küçük bir ahşap kulübe; bir yanında küçük çitli bir avlusu var.",
+			"Çatının üstü canlı yeşil padavralarla kaplıdır; dik alt kenarları ince demir şeritlerle tutulan açık gri taştır.",
+			"Duvarlar sarı-turuncu tahtalardır ve yere yakın bir sıra yeşil panel var.",
+			"Ön uçta, koyu ahşaptan kalın bir kemer açık bir kapı açıklığını çevreler; içinde bir fıçı ve üst üste iki kasa var.",
+			"Kemerin üstündeki ağır bir kirişten alt ucu sivri bir ahşap tabela asılı.",
+			"Kapı açıklığının bir yanında yeşil bir kavanoz, diğer yanında açık renkli, yuvarlak sebzelerle dolu küçük bir tekne durur.",
+			"Avlu, iki kalın direk arasındaki bir korkulukla kapatılmıştır ve kısmen, sarı ve gri zikzaklı, yeşil ve mavi çizgili bir kumaş tentenin altındadır.",
+			"Tentenin altında ve çevresinde büyük bir fıçı, yeşil bir kavanoz daha, kahverengi bir testi ve beyaz çuvallar var."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Kaba, koyu gri taştan, dik mavi çatılı, iki katlı küçük bir bina; ön sağ köşesinde kocaman bir bakır baca duruyor.",
+			"Baca binadan yüksek ve üst üste binen bakır levhalardan yapılmış; tepesinde yıldız biçimli altın bir ağız, tabanının çevresinde içi kırmızı parlayan bir yarık halkası var.",
+			"Bacanın solunda alçak bir sundurma var; sundurmada dalgalı altın çerçeveli dar, koyu kırmızı bir kapı var.",
+			"Ana salon sundurmanın arkasında, koyu mavi padavralı bir çatının altında yükseliyor.",
+			"Geniş bir bakır süs çatıyı önde ve arkada çerçeveler; tepesi sivri, yanlardan büyük kancalar dışarı çıkıyor ve köşelerde ince bakır sivri kuleler duruyor.",
+			"Salonun önünden, sundurmanın üstünde, ucunda sivri bir havalandırması olan yuvarlak bir bakır kazan dışarı çıkıyor.",
+			{
+				"working=yes": "Kocaman bacadan, kazanın havalandırmasından ve çatının sağ yanındaki ikinci bir havalandırmadan gri duman yükseliyor."
+			},
+			"Salonun pencereleri küçük, üstleri sivri ve camları canlı kırmızı.",
+			"Salonun sağ yanı boyunca, bacanın arkasında, kavisli altın korkulukları olan yüksek bir teras var; terasta küçük kubbeli bir sobanın yarıklarından ateş görünüyor.",
+			{
+				"working=yes": "Sobanın tepesinden beyaz buhar fışkırıyor."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Koyu taştan, dik mavi çatılı bir demirhane; önünde geniş, açık bir giriş var ve sağ yanında dev bir çekiç duruyor.",
+			"Ana çatı koyu mavi padavralı ve iki basamaklıdır: girişin üstünde alçak bir bölüm, arkasında daha yüksek bir bölüm; her birinin tepesinde sivri çıtalı siyah demir bir çit var.",
+			"Geniş bir bakır süs her bölümün önünü çerçeveler; tepesinde yüksek sivri bir uç var ve yüksek bölümün yanlarından büyük kancalar dışarı çıkıyor.",
+			"Ön köşelerde iki ince bakır sivri kule duruyor ve çatının sol yanından sivri başlıklı mavi metal bir baca yükseliyor.",
+			{
+				"working=yes": "Bacanın başlığının altından açık gri duman çıkıyor."
+			},
+			"Girişte, kırmızı elmas biçimli bir pencerenin altında, taş sütunların arasında geniş, koyu basamaklar açık bir salona çıkıyor.",
+			{
+				"working=no": "Salonun sağ tarafında, direkler üzerindeki daha alçak bir mavi çatının altında, dev çekiç büyük bir örsün üzerinde kalkık ve hareketsiz duruyor; çekicin başında kızgın kırmızı yarıklar var.",
+				"working=yes": "Salonun sağ tarafında, direkler üzerindeki daha alçak bir mavi çatının altında, dev çekiç büyük bir örsün üzerine iniyor; çekicin başında kızgın kırmızı yarıklar var."
+			},
+			{
+				"working=no": "Arka duvardaki iki açıklığı iki dişli çark dolduruyor; çarkların üstünde kırmızı vanalı kalın mavi bir boru var.",
+				"working=yes": "Arka duvardaki iki açıklıkta, açık mavi suyla ıslak iki dişli çark dönüyor; çarkların üstünde kırmızı vanalı kalın mavi bir boru var ve yanlarından beyaz buhar fışkırıyor."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Koyu taş bir kaide üzerinde dik kırmızı çatılı küçük bir ev; üstünde iki kalın mavi baca var ve çatıdan öndeki demir bir sobaya doğru eğilen mavi bir boru var.",
+			"Çatının tepesi ortada çöker; kenar tahtaları her iki uçta çaprazlanır ve oyma yılan başlarıyla biter.",
+			"Padavralar sivri ve üst üste binmiştir, kırmızı ve soluk pembedir, aralarında sarı-yeşil var.",
+			"Bir baca çatının arkasından yükselir ve sivri metal başlığı vardır; diğeri sağ uçtan çıkar ve üstü açıktır.",
+			{
+				"working=yes": "İki bacadan da gri duman yükselir."
+			},
+			"Öndeki boru kırmızı bir vana çarkının yanından sobanın içine iner; soba alçak ve yuvarlaktır ve küçük ızgaraların arkasında ateş kırmızı parlar.",
+			"Sobanın solunda, kırmızı bir kapının önünde kıvrık yanlı, açık renkli taş basamaklar var.",
+			"Duvarlar, beyaz sıva şeridinin altında dar kırmızı ve kahverengi tahtalardır.",
+			"Evin sol yanında tomruklar, fıçılar ve yeşil kavanozlar olan küçük çitli bir avlu var; avlu kısmen sarı ve yeşil bir tentenin altındadır."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Tepesinde dev bir kurbağa başı olan, yosunlu, açık renkli taştan dar bir kule; sol yanında bir su çarkı ve iki kocaman çekiç var.",
+			"Kurbağa başı gri-yeşil taştan oyulmuş ve öne bakıyor; ağır göz kapakları ve geniş, yarı açık bir ağzı var.",
+			"Canlı mavi padavralı yuvarlak bir çatının ön ucunda, yuvarlak bir kemerin içine yerleştirilmiş.",
+			"Çatının hemen altında, canlı mavi suyla dolu bir oluk kulenin çevresinde dolanıyor.",
+			{
+				"working=no": "Su çarkı ahşap ve kulenin yarı yüksekliğinde, çatıdaki kuru bir taş ağzın altında hareketsiz duruyor.",
+				"working=yes": "Su çarkı ahşap ve kulenin yarı yüksekliğinde dönüyor; çatıdaki bir taş ağızdan üzerine bir su akıntısı dökülüyor."
+			},
+			{
+				"working=no": "Çarkın altında, mavi demir başlı iki çekiç, altın bantlı kalın tamburlara bağlı olarak koyu bir platformda yan yana duruyor.",
+				"working=yes": "Çarkın altında, mavi demir başlı iki çekiç koyu bir platformda aşağı yukarı vuruyor; çekiçleri altın bantlı kalın tamburlar çalıştırıyor."
+			},
+			"Çekiçlerin sağında, eğimli korkuluklu taş basamaklar kulede bir kemerli girişe çıkıyor; girişte düzensiz yeşil yosunlar sarkıyor.",
+			"Kulenin arkasında kırmızı vanalı mavi bir boru aşağı iniyor.",
+			{
+				"working=yes": "Borudan beyaz buhar fışkırıyor."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Canlı mavi brandadan yuvarlak çatılı uzun, ağır bir vagon; branda bir yanda tente olarak uzanır.",
+			"Branda beş ahşap kemerin üzerine serilidir ve tepesi boyunca kalın bir kiriş var.",
+			"Tente iki uzun direğe kadar uzanır ve aralarında tırtıklı bir kenarla sarkar.",
+			"Vagonun koyu metal kenarlı alçak kalas duvarları var; zemininde kasalar ve büyük, kaba kayalar durur.",
+			"Tekerlekler kalın metal çemberli masif ahşap disklerdir.",
+			"Tentenin altında, kırmızımsı kahverengi ve gri-yeşil bir kaya birkaç kalasın üzerinde durur ve ona bir kazma dayalı.",
+			"Bir tekerleğe bir kürek dayalı; diğer tekerleğin yanında içinde bir parça koyu taş olan küçük bir ahşap kutu var."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Yanları açık, büyük yuvarlak çatılı küçük bir ahşap sundurma; dört kısa, kalın direk üzerinde yerden yükseltilmiştir.",
+			"Çatı, sundurmanın yüksekliğinin yaklaşık yarısını oluşturur.",
+			"Kalaslardan yapılmıştır; tepesi canlı kırmızı, sonra gri-beyaz, altta koyu kahverengidir ve üzerinden siyah demir şeritler geçer.",
+			"Kalın, açık renkli kirişler çatının kavisini iki uçta izler ve kavisin altındaki boşluk sarı tahtalarla doldurulmuştur.",
+			"Çatının altında duvar yok; her köşede bir direk ve kalas zeminin çevresinde birkaç korkuluk var.",
+			"Zeminde fıçılar, kasalar, uzun yeşil çömlekler, çuvallar, bir yığın gri kaya, kare mavi-gri taşlar ve kayalarla dolu açık bir kutu durur.",
+			"Önde kısa bir kalas rampa yere doğru eğimlidir."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Altı taş, üstü ahşap iki katlı bir depo; üst katın önünü ve sağ yanını çevreleyen kalaslı bir teras var.",
+			"Üst katın dik, canlı kırmızı bir çatısı ve altın kahverengi tahtalardan ve yeşil panellerden duvarları var.",
+			"Ön tarafında, kendi küçük kırmızı çatısının altında kırmızı bir kapı terasa açılır; terasın ahşap bir korkuluğu var.",
+			"Terasın sağ yanında, çuvalların, bir fıçının ve yeşil kil kavanozların üstünde direklere sarı ve yeşil bir kumaş gerilmiştir.",
+			"Zemin kat, açık renkli kerestelerin arasında beyaz taştır; pencereleri kehribar ve turuncu camlıdır ve üstleri sivridir.",
+			"Önünün ortasında, kıvrık bir ahşap kirişin altındaki koyu kırmızı kapının önünde birkaç taş basamak var.",
+			"Bu kapının sağında, terasın altında, kasaların, kavanozların ve büyük fıçıların bulunduğu açık bir depo odası var; odanın önünde kalas bir rampa var.",
+			"Rampanın yanında kıvrık bir ahşap konsoldan turuncu parlayan bir fener asılı; bütün bina alçak taş kemerler üzerinde durur."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Sağ yanında kapalı bir sundurması olan uzun, dar, iki katlı bir taş ev.",
+			"Evin çatısı diktir, mavi-gridir ve biraz yosunludur; ön ve arka yamaçları altta dışa doğru kıvrılır.",
+			"Kalın ahşap kirişler çatının sol ve sağ kenarları boyunca uzanır ve tepenin ötesine çıkar.",
+			"Arka yamaçta pirinç halkalı ve sivri metal başlıklı yuvarlak, mavi bir baca durur.",
+			{
+				"working=yes": "Bacanın başlığının altından açık gri duman çıkar."
+			},
+			"Duvarlar kahverengi kereste çerçevede beyaz taştır ve alçak taş kemerlerden oluşan bir kaide üzerinde durur.",
+			{
+				"working=no": "İki kattaki pencerelerin üstü sivridir; pencerelerde kehribar rengi cam ve kavisli siyah çubuklar var.",
+				"working=yes": "İki kattaki pencerelerin üstü sivridir ve içlerinden turuncu ışık dışarı yayılır."
+			},
+			"Kırmızı ön kapının önünde birkaç taş basamak var ve basamakların solunda bir kasanın üzerinde küçük bir çömlek durur.",
+			"Sundurmanın çatısı evin yanından iki direğe doğru kıvrılarak iner ve ön köşesinden boş bir ahşap tabela asılıdır.",
+			"Sundurmanın çatısının altında ikinci kırmızı bir kapı ve banklı bir kalas masa var.",
+			"Sundurmanın hemen önünde yeşil bir kavanoz ve canlı mavi suyla dolu iki büyük fıçı durur."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Çatısında büyük bir kazan olan, L biçiminde, tek katlı bir ev.",
+			"Evin uzun kısmı arka tarafta yatıyor ve sol ucundan öne doğru kısa bir kanat geliyor.",
+			"Her iki kısmın da yuvarlak çatıları var; tepe boyunca açık renkli, oyma taş, yanlarda üst üste binen yeşil yapraklar ve kenarlarda kırmızımsı kahverengi kavisli ahşap kirişler var.",
+			"Kazan uzun çatının ortasında duruyor; mavi-gri ve parlayan mor sıvıyla dolu.",
+			"Kazanın arkasından ince bir baca yükseliyor ve kazanın yanından çatı boyunca ve arka duvardan aşağı kalın bir boru iniyor.",
+			{
+				"working=yes": "Kazandan petrol yeşili buhar yükseliyor, bacadan gri duman çıkıyor ve arkadaki borudan beyaz bir buhar jeti fışkırıyor."
+			},
+			{
+				"working=no": "Duvarlar petrol yeşili ve mavi ve menekşe camdan küçük, sivri pencereler var.",
+				"working=yes": "Duvarlar petrol yeşili ve küçük, sivri pencereler canlı mavi ışıkla parlıyor."
+			},
+			"Kısa kanadın ön duvarında iki uzun boynuzlu oyma bir tilki başı var ve başın iki yanındaki köşe direklerinin tepesinde mavi çiçek tomurcukları var.",
+			"Giriş, uzun kısımda, kanadın sağında ve büyük, açık mavi taç yapraklardan bir tentenin altında.",
+			"Giriş ile kanat arasında, yan tarafında bir emzik olan, mor sıvılı ikinci bir kazan küçük bir demir sobanın üzerinde duruyor.",
+			{
+				"working=yes": "İkinci kazandan petrol yeşili buhar yükseliyor."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Büyük yeşil yapraklardan kubbeli bir çatısı olan küçük bir ev; sağında, dışarıda bir kazan durur.",
+			"Yapraklar canlı yeşil ve sivridir, sıralar halinde üst üste biner ve en alttakiler duvarların üzerinden dışarı çıkar.",
+			"Bakır-kahverengi kirişler kubbenin dört köşesinden üstüne doğru kıvrılır ve tepede kesişir; kirişlerin üstünde açık renkli, oyma taştan bir başlık var.",
+			"Kubbenin sol yanından sivri başlıklı mavi metal bir baca çıkar.",
+			{
+				"working=yes": "Bacadan gri duman yükselir."
+			},
+			"Burgulu ağaç gövdeleri çatıyı taşır; gövdelerin arasında girdaplarla boyanmış petrol yeşili duvarlar var ve duvarlar, birbirine dolanan sarmaşıklarla oyulmuş taş bir kaide üzerinde durur.",
+			{
+				"working=no": "Alçak pencerelerin üstü sivridir ve pencereler mavi ve menekşe vitray camlıdır.",
+				"working=yes": "Alçak pencerelerin üstü sivridir ve içlerinden canlı, açık mavi ışık dışarı yayılır."
+			},
+			"Ön tarafın sağında, kendi küçük yaprak çatısının altında, içinde koyu yarıklar olan dar, sivri bir kapı var.",
+			"Kapıdan köşeyi dönünce kırmızı vana çarklı büyük mavi bir metal tank var.",
+			"Tankın arkasında, taş bir platformda kazan durur; kazan yuvarlak ve demirdendir ve canlı mor sıvıyla doludur.",
+			{
+				"working=yes": "Kazandan ince buhar yükselir."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Beyaz taştan ve kahverengi kerestelerden küçük bir kilise; dik bir çatısı ve çatıdan öne yakın yükselen yuvarlak bir kulesi var.",
+			"Kulenin dar kehribar pencereleri, mavi-gri arduvazdan sivri bir çatısı ve yanlarında beyaz desenli uzun kırmızı flamalar var.",
+			"Ana çatı biraz yosunlu mavi-gri arduvazdır ve her yanı altta dışa doğru kıvrılan iki basamakla iner.",
+			"Çatının ön ve arka uçlarında kalın ahşap kirişler bu kavisleri izler ve uçlarda yukarı döner.",
+			"Duvarlar, koyu kerestelerin arasında büyük beyaz taş bloklardır ve geniş, gri tuğla bir kaide üzerinde durur.",
+			"Altın çerçeveli, kehribar camlı uzun, sivri pencereler duvarlara yerleştirilmiştir: her yanda üç, arkada bir ve önde bir.",
+			"Ön pencerenin altında taş basamaklar, kapısı olmayan geniş, alçak bir kemerli girişe çıkar ve girişin içindeki zemin kalaslardandır.",
+			"Basamakların ortasında beyaz taştan düzgün, dar bir rampa uzanır."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Ahşap bir platform üzerinde küçük bir demirhane; sol yarısında küçük bir kulübe, sağ yarısında açık havada kubbeli bir tuğla büyük fırın var.",
+			"Platform, mavi-gri metalden kısa, kalın direkler üzerinde yerden yükseltilmiş.",
+			"Kulübenin kalaslardan alçak, yuvarlak bir çatısı var; çatı ortada canlı kırmızı, yanlarda aşınıp açık griye dönmüş.",
+			"Sol ve arka duvarları yeşil bir şeridin üzerinde sarı tahtalar ve büyük fırına bakan yanı açık.",
+			"Kulübenin önünde üç ahşap basamak açık bir kapı açıklığına çıkıyor ve sol köşede kehribar parlayan bir fener asılı.",
+			"İçinde kasalar, yuvarlak kavanozlar ve canlı mavi suyla dolu bir fıçı var.",
+			"Büyük fırın mavi-gri tuğlalardan bir kubbe; ızgarasının arkasında kor kırmızı parlıyor ve bakır başlıklı bir tuğla bacası var.",
+			"Büyük fırının önünde siyah bir örs duruyor.",
+			"Platformun altında uzun mavi bir tank var; arka tarafta yuvarlak kırmızı bir vana var."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Kubbeli çatılı, önü açık, bir ateşin çevresine kurulmuş küçük bir taş barınak.",
+			"Çatı, mavi-yeşil taştan kalın, kaba direkler üzerinde durur; direkler ateşin arkasında ve yanlarında yarım daire biçiminde dizilmiştir ve aralarında boşluklar var.",
+			"Direklerin tepelerinde uzun, ağır taşlar yatar ve kubbe bunların üzerinde durur.",
+			"Kubbenin arkasında, birbirinden uzağa bakan iki ejderha başı oyulmuştur; çeneleri açıktır ve dişleri görünür.",
+			{
+				"hub=0": "Barınağın ortasında, kavisli çizgilerle oyulmuş alçak, yuvarlak bir ocak taşı çıplak toprağın üzerinde yatar.",
+				"hub=1,2,3": "Barınağın ortasında, kavisli çizgilerle oyulmuş alçak, yuvarlak bir ocak taşı, mavi ve turuncu geniş bir taş zeminin içine yerleştirilmiştir; çevresinde geniş bir altın halka var."
+			},
+			{
+				"fire=lit": "Ocak taşından turuncu alevler yükselir.",
+				"fire=out": "Ocak taşında ateş yanmaz; taş soğuktur ve mavi-gridir."
+			},
+			{
+				"hub=1,2,3": "Açık ön tarafta dört ince mavi sütun durur; dıştaki ikisi uzun, içtekiler kısadır ve her birinin tepesinde altın bir hilal var."
+			},
+			{
+				"hub=2,3": "Büyük kırmızı çiçekli yapraklı yeşil çalılar her iki yandaki direkleri örter ve arka boyunca bir sıra eğrelti otu büyür."
+			},
+			{
+				"hub=3": "Barınağın arkasında spirallerle oyulmuş iki tombul kaide durur; her birinin üzerinde içinde üç küçük altın kase olan geniş bir altın tabak var ve zeminin çevresinde küçük oyma taşlar durur."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Her iki yanda yere kadar inen yuvarlak bir çatısı olan, kısa metal direkler üzerinde yükseltilmiş küçük bir kulübe; kulübeden dört kalın mavi boru dışarı çıkar.",
+			"Çatının üst kısmı canlı kırmızı tahtalardan, alt kısmı aşınmış beyaz kalaslardan oluşur.",
+			"Ön yüz, kalın bir ahşap kemerin altında altın kahverengi tahtalardan düz bir duvardır.",
+			"Duvarın ortasında kırmızı bir kapı, küçük bir sundurma ve üç ahşap basamak var.",
+			"Kapının solunda birinci boru çatının tepesinden çıkar, kenardan aşağı eğilir ve kırmızı bir vana çarkının yanından yere iner.",
+			{
+				"working=yes": "Vanalı borunun yanından beyaz buhar fışkırır."
+			},
+			"Kapının sağında daha kısa bir boru duvardan çıkar ve aşağı eğilir.",
+			"Çatının sol yanında üçüncü bir boru dimdik yukarı çıkar.",
+			{
+				"working=yes": "Dik borudan gri duman yükselir."
+			},
+			"Çatının sağ yanında dördüncü boru dışarı çıkar ve eğilir; geniş ağzı yere doğrudur.",
+			"Kulübenin çevresinde yerde yeşil kavanozlar, kasalar ve fıçılar durur ve fıçılardan ikisi canlı mavi suyla dolu."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dik mavi çatılı küçük, koyu taş bir ev; ön duvarında dişli çarklar ve sağ yanına dayalı dev bir mekanik çekiç var.",
+			"Çatı, üç kavisli bakır kaburganın arasında koyu mavi padavralardan oluşuyor ve tepesi boyunca sivri çıtalı siyah demir bir çit var.",
+			"Çatının alt kenarı boyunca her yanda kısa bakır sivri uçlar duruyor ve arkada sivri başlıklı mavi metal bir baca yükseliyor.",
+			{
+				"working=yes": "Bacanın başlığının altından açık gri duman çıkıyor."
+			},
+			"Ağır gri-mavi bloklardan yapılmış ön duvarda, dalgalı, sivri bir bakır çerçeveli dar, koyu kırmızı bir kapı var.",
+			{
+				"working=no": "Kapının sağında mavi metalden ve pirinçten iki dişli çark var; biri büyük, biri küçük, birbirine kilitli ve hareketsiz.",
+				"working=yes": "Kapının sağında mavi metalden ve pirinçten, biri büyük, biri küçük iki dişli çark duvarda birlikte dönüyor."
+			},
+			{
+				"working=no": "Çekiç tuğla bir kaide üzerinde, iki kalın pirinç diskin arasına monte edilmiş; kocaman başı kocaman bir örsün üzerinde kalkık ve hareketsiz.",
+				"working=yes": "Çekiç tuğla bir kaide üzerinde, iki kalın pirinç diskin arasına monte edilmiş ve kocaman başını kocaman bir örse indiriyor."
+			},
+			"Çekicin başının yanlarında kızgın kırmızı yarıklar parlıyor.",
+			"Evin sol duvarında içi kırmızı iki sivri pencere var ve arka duvardan kalın mavi bir boru geçiyor.",
+			{
+				"working=yes": "Borudan beyaz buhar fışkırıyor."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dik mavi çatılı koyu taş bir atölye; sağında düz taş bir teras var ve terastan kocaman bir bakır baca yükselir.",
+			"Çatı koyu mavi padavralarla kaplıdır ve alt kenarları aralarında keskin uçlar olan geniş kavislerle kesilmiştir.",
+			"Kavisli bakır süsler çatıyı iki uçta çerçeveler, tepesi boyunca sivri çıtalı siyah demir bir çit uzanır ve arkadan sivri başlıklı ince bir bakır soba borusu yükselir.",
+			"Çatının ön kenarının altında, alçak basamaklar dalgalı bakır çerçeveli koyu kırmızı bir kapıya çıkar; kapının solunda canlı kırmızı, sivri bir pencere var.",
+			"Terasın demir bir korkuluğu var ve bacanın çevresinde terasta canlı mavi suyla dolu fıçılar durur.",
+			"Baca yukarı doğru daralır ve yıldız biçimli altın bir ağzı var.",
+			{
+				"working=yes": "Bacadan ve soba borusundan gri duman yükselir."
+			},
+			"Terasın altında bina kalın taş sütunların arasında açıktır; orada bacanın alt kısmındaki büyük fırın, yarıklarından turuncu ateş parlarken görülür ve önünde bir örs var."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Yan yana boyalı bir vagonun ve ahşap bir tezgâhın bulunduğu küçük bir yol kenarı pazarı.",
+			"Vagon, dört büyük kollu tekerlek üzerinde, tepesi yuvarlak bir kabindir; ön ucunda üç basamak ve kemerli bir ahşap kapı var.",
+			"Çatısı kırmızıdır ve koyu mavi yanları, kıvrımlı beyaz kurdele desenleriyle boyanmıştır.",
+			"Ortası turkuaz olan yeşil bir kumaş vagonun tepesine serilmiştir ve iki yana sarkar.",
+			"Tezgâh, yuvarlak çatılı sarı tahtalardan küçük bir kulübedir; çatı tepede yeşil, altta gri-beyazdır.",
+			"Vagona bakan yanı bir tezgâhın üstünde açıktır; tezgâhta çuvallar ve bir kasa var.",
+			"Kalın bir direk tezgâhın çatısından yukarı çıkar ve direğin ahşap bir kolu, kalkan biçimli bir tabelayı tezgâhın üzerinde dışarıda tutar.",
+			"Alçak korkuluklu bir çit tezgâhın iki ucundan dışarı uzanır; çitin boyunca fıçılar, kasalar ve yeşil çömlekler var.",
+			"Çitin ön ucunda eğri bir tabela direği var; direğin tepesinde sivri metal bir ok ve altında turuncu parlayan bir fener var."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Hayvan kafesi olarak yapılmış, kereste ve demirden ağır bir vagon; önünde büyük bir hayvan kafatası ve tekerleklerinde sivri uçlar var.",
+			"Kafatası ön parmaklıkların üstüne monte edilmiştir; soluk yeşil-beyazdır ve kancalı bir gagası, derin göz çukurları ve aşağı sarkan uzun, kıvrık dişleri var.",
+			"Kafatasının arkasında, açık renkli çatlak ağı olan kırmızı post şeritleri çatının üzerine, kavisli demir parmaklıkların arasına serilidir ve arka uçta küçük, yuvarlak bir kafes durur.",
+			"Dik demir parmaklıklar vagonun iki ucunu kapatır ve parmaklıkların arasından kasalar, büyük beyaz kemikler ve içinde soluk bir yumurta olan bir tekne görünür.",
+			"Tekerlekler mavi-gri metaldir, arkada daha büyüktür ve kenarları boyunca keskin sivri uçlar var.",
+			"Kalın, sivri uçlu bir zincir önde alçakta asılı.",
+			"Bir yanda uzun kırmızı bir post şeridi çatıdan eğri bir direğin üzerinden yere kadar uzanır.",
+			"Şeridin altındaki boşlukta bir yığın demir kafes, bir balta ve tırtıklı dişli çelik tuzaklar var."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Mavi metalden, pirinçten ve camdan yapılmış, altı geniş, ortasından dar bir sütun yükselen uzun, yuvarlak bir makine.",
+			"Kalın, çöküklü bir pirinç halkanın üzerinde durur.",
+			"En alt kısım perçinli mavi levhalardan bir banttır; bandın üstünde pirinç kaburgalı geniş bir cam kubbe var.",
+			"Sütun kubbenin tepesinden yükselir; yarı yüksekliğinde pirinç çubukların içinde yuvarlak bir cam balon var ve tepesinde kenarına doğru genişleyen mavi bir baca var.",
+			"Kubbenin çevresine pirinç başlıklı üç küçük cam küre yerleştirilmiştir ve küreler sütuna eğri mavi borularla bağlanmıştır.",
+			{
+				"water=Drizzle Water": "Sarı girdaplı canlı limon yeşili sıvı balonu, kubbeyi ve küreleri doldurur.",
+				"water=Clearance Water": "Altın sarısı girdaplı kehribar-turuncu sıvı balonu, kubbeyi ve küreleri doldurur.",
+				"water=Storm Water": "Daha soluk girdaplı canlı mavi sıvı balonu, kubbeyi ve küreleri doldurur."
+			},
+			"Önde, mavi levhalardan geniş bir pirinç başlık dışarı çıkar; başlığın tepesinde yukarı ve dışarı bakan iki kısa boru var.",
+			"Başlığın altından kalın, kahverengi bir oluk çıkar ve yere doğru eğimlidir."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"İki parçalı bir kereste ev: sağda uzun bir kısım, solda alçak bir kısım; ikisinin de canlı kırmızı çatıları var.",
+			"Mavi-gri bir demir kiriş, uzun çatının her yanında, alt kenarının yakınında uzanır.",
+			"Uzun kısım iki katlıdır ve ön duvarı yoktur; iki kat da dışarıdan görünür.",
+			"Üst katta kalas zeminli ve korkuluklu bir çatı katı var; çatının tepesinin altındaki bir kirişten, kalkan biçimli ahşap bir tabela asılı.",
+			"Alt katta beyaz çuvallar, yeşil kil kavanozlar ve kasalar var.",
+			"Alçak kısmın geniş, kırmızı bir kapısı var ve önünde tek bir direk durur; direkten eve doğru ince, gevşek ipler gerilidir.",
+			"Duvarlar, yeşil panellerin üstünde altın kahverengi tahtalardır ve hepsi koyu ahşapla çerçevelenmiştir.",
+			{
+				"working=no": "Yanlarda ve arkada, her biri kendi küçük ahşap çatısının altında, sarı camlı küçük pencereler var.",
+				"working=yes": "Yanlarda ve arkada, her biri kendi küçük ahşap çatısının altında küçük pencereler var ve pencerelerden turuncu ışık dışarı yayılır."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Kırmızı tahtalardan yüksek, yuvarlak çatılı bir ahşap vagon; önü açıktır ve içi dışı tomruklarla yüklüdür.",
+			"Demir çemberli dört masif ahşap tekerlek üzerinde durur ve kalın, mavi-gri demir çemberler çatının üzerinden kıvrılır.",
+			"Uçları kabaca sivriltilmiş bütün huş ağacı gövdeleri kayışlarla dışarıya bağlanmıştır; biri tepede, diğerleri yanlar boyunca.",
+			"Ön, yüksek bir demir kemerdir; kemerin her iki yanına birer demet yarılmış odun bağlıdır.",
+			"Kemerin tepesinde çok büyük iki balta çaprazlanır ve altlarında turuncu parlayan bir fener var.",
+			"Kemerin içinden, vagonu neredeyse dolduran kalın bir tomruk yığınına kısa bir kalas rampa çıkar.",
+			"Vagonun yanında yerde iki kasa, bir yığın koyu tomruk ve tepesine bir balta saplanmış bir ağaç kütüğü var."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"L harfi biçiminde alçak, ağır bir tomruk bina; çatısından iki su çarkı ve kalın bir boru yukarı çıkar.",
+			"L'nin uzun kısmı solda öne gelir, kısa kısmı arkada sağa uzanır.",
+			{
+				"working=no": "Büyük çark uzun kısmın çatısına yarı gömülüdür; mavi metal kanatları ve sivri ahşap dişleri var ve dönmez.",
+				"working=yes": "Büyük çark uzun kısmın çatısına yarı gömülüdür; mavi metal kanatları ve sivri ahşap dişleri var ve üzerinden açık mavi su akarak döner."
+			},
+			"Çarkın her yanında, ortasındaki açık renkli ahşaba uzun burunlu, sert bir yüz oyulmuştur.",
+			"Bu çarkın arkasında mavi boru çatıdan yukarı çıkar ve tekrar çatının içine doğru aşağı eğilir; küçük çark kısa kısmın çatısındadır.",
+			{
+				"working=yes": "Küçük çarkın üzerine açık mavi su sıçrar."
+			},
+			"Çarkların çevresinde çatı yuvarlaktır ve düzensiz ağaç kabuğu katmanlarıyla kaplıdır; katmanlar tepede yosunlu ve pas renklidir, aşağıda açık renklidir.",
+			"Çatının alt kenarı boyunca kocaman kırmızımsı tomruklar yatar ve uçları küt sivri kesilmiştir.",
+			"Duvarlar, dikenli ağaç kütüklerinin arasında üst üste dizilmiş tomruklardır; uzun kısmın önünde mavi-yeşil kalaslardan alçak, yuvarlak bir kapı var.",
+			{
+				"working=no": "Kısa kısmın altı açıktır ve orada yerde iki uzun, koyu kirişin üzerinde kocaman, tırtıklı bir testere bıçağı hareketsiz asılı.",
+				"working=yes": "Kısa kısmın altı açıktır ve orada yerde iki uzun, koyu kirişin üzerinde kocaman, tırtıklı bir testere bıçağı döner."
+			}
+		]
+	}
+}

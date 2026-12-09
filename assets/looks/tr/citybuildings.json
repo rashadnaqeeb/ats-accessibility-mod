@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Mavi bir gökyüzünün altında, parlak turuncu çatılı, eğri ahşap iskeletli evler birbirine yakın duruyor.",
+			"Evlerin arkasında kocaman, gri taştan bir kule var; kule o kadar büyük ki görüntüye yalnızca tabanı sığıyor."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Beyaz tuğladan, kalın ve kare biçimli bir kule var; etrafında koyu renk metal bantlar, yan taraflarında pirinç borular bulunuyor.",
+			"Yanında koyu mavi çatılı, ahşap iskeletli bir ev duruyor; arkada gökyüzünde siyah duman yayılıyor."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"Yüksek, ahşap iskeletli bir binanın yan cephesi; kahverengi kirişlerin arası beyaz, mavi çatının altında ahşap bir balkon var.",
+			"Sağda daha alçak mavi çatılar uzanıyor; arkalarında sisli yeşil bir orman ve gri bir gökyüzü görünüyor."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Gri taştan, büyük bir giriş; üstünde, biri ötekinin üzerinde duran, kenarları altın renkli, iki kavisli çatı tepesi var.",
+			"Geniş basamaklar, kırmızı sivri kemerli bir kapıya çıkıyor; kapının iki yanında birer parlayan kehribar rengi pencere var, çıkıntıların üzerinden yeşil bitkiler sarkıyor."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Kalın, kare kuleleri ve dik, soluk mavi çatıları olan beyaz taştan bir kilise.",
+			"Kemerli kapısı ve sivri pencereleri turuncu ışıkla dolu; arkasındaki gökyüzü koyu bir griye bürünmüş."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Çimenli bir yükseltinin üzerinde, mavi çatılı ve iki yuvarlak ahşap kulecikli, büyük bir ahşap iskeletli salon.",
+			"Salonun yan tarafına üç ahşap tekerlek takılmış; en büyüğü salonun yüksekliğinin yarısı kadar."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Çıplak bir kayanın üzerinde ince, siyah bir kule var; tepesinden mavi şimşek fışkırıyor.",
+			"Dar pencerelerinde ve tepesindeki kavisli pençelerin arasında mavi ışık parlıyor; arkada koyu renkli bir dağdan turuncu lav akıyor."
+		]
+	}
+}

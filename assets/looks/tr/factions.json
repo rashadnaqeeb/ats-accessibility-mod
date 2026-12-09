@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Canlı mavi bir zemin üzerinde, soluk, damarlı taştan oyulmuş bir alev.",
+			"Alevin alt kenarı tırtıklı bir çizgi boyunca kesilmiş; altında ve yan tarafında zikzak biçimli şimşek çakmaları uzanıyor."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Canlı yeşil bir zemin üzerinde, soluk, damarlı taştan oyulmuş bir alev.",
+			"Alevin ortası, dikenli bir bitki biçiminde oyulmuş ve kıvrımlı dikenler ile saplar onun çevresinde kıvrılıyor."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Koyu turuncu bir zemin üzerinde, soluk, damarlı taştan oyulmuş bir alev.",
+			"Alevin içine aşağıdan üç keskin, dar aralık yukarı doğru kesilmiş; ortadaki açık ara en uzunu; altında taş bir piramidin ucu duruyor."
+		]
+	}
+}

@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Ağaç yerine yere kök salmış, parlak, mavimsi siyah bir deniz canavarı.",
+			"Her biri, yıldız gibi yayılmış kalın, sivri köklerden oluşan bir halkanın üzerinde durur. Halkanın ortasından yükselen kısım birkaç biçimde olur.",
+			"Bazıları dosdoğru yukarı bakan, ardına kadar açık, bir çift dev ve uzun çenedir; dişler yerine uzun, ince dikenler vardır.",
+			"Bazıları alt kenarı tırtıklı, uzun ve sivri birer konidir. Koninin bir yanında ya dişlerle dolu bir yarık ya da şişkin gözlü ve geniş, haykıran ağızlı bir balık yüzü vardır.",
+			"Bazıları kalın boyunlar üzerinde, başlıklı, geniş başlardır; önde geniş, köpek dişli bir ağız, arkada bir küme parlak, dışarı fırlamış göz bulunur.",
+			"Birkaçı kalın, pullu saplardır; sapın tepesi kırmızı bir çiçek olarak açılır ve çiçeğin yaprak kenarları dişlidir."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Soluk, kül beyazı kabuklu bir ağaç; çoğunlukla iri, üst üste binen yapraklardan oluşan sivri bir tacı var.",
+			"Yapraklar üstte mat sarı ya da koyu zeytin yeşilidir, tacın alt kısmında koyu mavimsi yeşildir.",
+			"Bazı taçlar o kadar geniş ve alçaktır ki gövdeyi neredeyse gizler. Bazıları çıplak bir gövdenin üzerinde yüksekte durur ve birkaç kısa, beyaz dalı vardır; bazılarının ilk sivrinin yanında ikinci, daha küçük bir sivri uç daha vardır.",
+			"Bu ağaçlardan birkaçının hiç tacı yoktur; yalnızca kırık kütüklerdir, tepeleri oyuk ve kıymıklıdır.",
+			"Kütüklerin ve bazı gövdelerin boyunca, kırmızı ve turuncu parlayan tırtıklı çatlaklar iner.",
+			"Köklerin çevresinde düzensiz, deri gibi sert yeşil bitkiler büyür."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Yarısı çıplak gri odun, yarısı mavi kaya olan tuhaf bir ağaç; çoğunlukla yaprak yerine tepesinde büyük bir kaya bloku vardır.",
+			"Kaya parlak mavi ve yumrulu görünümlüdür; bir ya da daha fazla keskin tepesi ve çatlaklarında sarımsı yeşil yosun vardır.",
+			"Bu ağaçların bazılarında kayanın altında kalın, bükülmüş bir gövde vardır; gövdenin çevresinde uzun kökler sarkar.",
+			"Bazılarında hiç gövde yoktur ve kaya havada, birkaç ince, eğri kökle tutulur.",
+			"Birkaçında kaya yerde durur ve çıplak gri dallar kayanın içinden dosdoğru yukarı büyür.",
+			"Alt kısmın çevresinde pürüzsüz mavi taşlar yığılıdır."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Mavimsi yeşil kabuklu, dikenli bir ağaç; geniş yaprakları büyük çiçekler biçiminde dizilmiş.",
+			"Çoğunun gövdesi kalın ve bükülmüştür; yer boyunca eğilir, sonra yukarı döner ve her yanı büyük dikenlerle kaplıdır.",
+			"Yapraklar geniş ve sivridir; dalların uçlarında katmanlı daireler halinde büyür. Ya parlak kırmızıdır ve uçları mordur, ya da grimsi lila renklidir ve kenarları soluk sarıdır.",
+			"Diğerlerinin gövdesi dik ve serttir; baştan sona tırtıklı halkalar vardır ve tepede üst üste binen gri-mor yapraklardan tek bir büyük top bulunur.",
+			"Alt kısmın çevresinde çıplak, düğümlü kökler vardır; çoğunlukla da pas renkli yapraklardan ince saplar ya da kırmızı veya parlak mavi eğrelti otları görünür."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Kalın, yeşil bir gövdenin üzerinde duran, parmakları yukarı bakan, avuç gibi kıvrık, dev pembe bir mercan.",
+			"Mercan, düzensiz, üstü açık bir kasedir; kenarından yüksek, kör uçlar yükselir ve en uzunları bir yandadır.",
+			"Koyu pembe ve kırmızıdır, altta mora döner; iç kısmında soluk lila çizgiler vardır.",
+			"Aynı mercandan daha küçük bir kase bir yandan dışarı çıkar.",
+			"Gövde kısa ve pürüzsüzdür; altta geniştir, koyu deniz yeşilidir ve mercanla birleştiği yerde mora döner.",
+			"Çevresinde, kıvırcık yapraklı, koyu yeşil deniz yosunu sapları dik durur."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Ölü görünen, yapraksız, mavi-gri bir ağaç; yalnızca çıplak odun ve sivri uçlar var.",
+			"Bazılarının tek, ince bir gövdesi vardır; gövde tepeye doğru sivrilir; iki üç kısa, dikenli dalı ve kabuğun alt kısmında altın sarısı bir leke bulunur.",
+			"Diğerlerinin gövdesi kalın ve derin oluklu olup bir yana eğilir ve birkaç kısa, kancalı dala ayrılır.",
+			"Alt kısmın çevresinde, soluk renkli düğümlü köklerin arasında, koyu mor ve uçları parlak mavi, dikenli eğrelti otları büyür."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Ağaç boyunda bir deniz bitkisi; yerde yatan uzun, koyu mavi yapraklardan oluşan geniş bir halkadan büyür.",
+			"Kelpwood oldukça farklı iki türde gelir.",
+			"Bazı bitkiler uzun yosun öbekleridir; ortadaki bir sapın çevresinde uzun, dalgalı yeşil yapraklar vardır. Yapraklar gevşek ve dar olabilir, kısa ve dikenli olup arada birkaç altın sarısı yaprak taşıyabilir ya da kalın ve sarkık olabilir.",
+			"Diğerleri, şişman bir sürahi biçimli sürahi bitkileridir.",
+			"Sürahinin üstü açıktır; kalın, damarlı bir dudağı kahverengi ya da parlak kırmızıdır, içinde turkuaz sıvı vardır ve açıklığın üzerine tek bir yaprak kemer yapar.",
+			"Derisi parlak yeşildir ya da mavi-gri benekli turuncu-kahverengidir."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Koyu yeşil bir orman ağacı; çoğunlukla uzun, çok sivri uçlu bir köknar.",
+			"Köknarların dalları düzensiz katmanlar halinde sarkar; üstte daha açık yeşil, altta daha koyudur.",
+			"Bazı köknarlar dik ve gürdür; dalları neredeyse yere kadar iner. Diğerlerinin uzun, çıplak bir gövdenin üzerinde yalnızca küçük, sivri bir tacı vardır; gövde eğilebilir ya da yanlara kıvrılabilir ve kısa, keskin, kırık dalları vardır.",
+			"Kabukları koyu kahverengidir; köklerde ve düğümlerde turuncuya döner.",
+			"Ağaçlardan birkaçı köknar değildir; geniş, kubbe biçimli yaprak tacı ve kalın, gri, derin kıvrımlı gövdesi olan kocaman yaşlı ağaçlardır.",
+			"Alt kısmın çevresinde geniş yapraklı yeşil bitkiler ve küçük, çıplak fidanlar büyür."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Çoğunlukla ağaç büyüklüğünde, koyu deliklerle benekli, mavi bir mantar.",
+			"Neredeyse hepsi, yerde yatan ve aynı koyu benekleri taşıyan düz, yuvarlak, mavimsi yeşil lobların oluşturduğu bir halkanın içinde durur.",
+			"Bazılarının şapkası sarkıktır ve kenarı düzensizdir; şapka, çevresinde kıvırcık bir yaka olan kalın, gri bir sapın üzerindedir. Bunların çoğunda şapkanın üstünde, damarlı turuncu kanatlı, dev, mavi-gri bir böcek yatar.",
+			"Bazılarının ince bir sap üzerinde çok geniş, düz bir şapkası vardır.",
+			"Diğerleri yukarı doğru geniş, kaburgalı bir kase gibi açılır; kasenin içinden uzun, kavisli saplarla küçük, parlak mavi mantarlar çıkar.",
+			"Bazıları ise hiç mantar değildir; tepesinden uzun, ince dikenler yükselen kocaman, soluk mavi salyangoz kabuklarıdır."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Kısa, kalın bir ağaç gövdesinin üzerinde büyüyen dev bir deniz kabuğu.",
+			"Gövde deniz yeşilidir, oluklu ve altta genişlemiştir. Tepesinin çevresinde çoğunlukla koyu yeşil deniz yosunu sarkar.",
+			"Kabuk, bir kenarı açık iki yuvarlak yarımdan oluşur. Gövdeden çok daha geniştir ve içi koyu mordur.",
+			"Bazı kabuklar yeşil, mavi ve tozlu pembe kavisli bantlarla çizgilidir; bazıları soluk yeşildir ve her yarımında bir spiral vardır.",
+			"Bazıları yalnızca biraz açıktır. Diğerleri daha geniş açıktır ve içlerinden geyik boynuzu gibi dallanan pürüzsüz lila mercan büyür.",
+			"Çoğunlukla gövdede ya da büyük kabuğun arkasında, bazen parlak mavi, daha küçük bir kabuk büyür."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Ağaç yerine, kalın, sivri, koyu mavi köklerden oluşan bir halkayla yere kök salmış, soluk ve etli bir canavar.",
+			"Derisi mavimsi beyazdır ve iki türü vardır.",
+			"Biri, timsah çenesi gibi dosdoğru yukarı bakan, ardına kadar açık bir çift dev çenedir; altında kırışık, şişmiş bir boğaz vardır. İç kısmı koyu kırmızıdır ve siyah kancalarla doludur; çeneler arasından uzun, koyu dikenler çıkar.",
+			"Diğeri, her biri siyahla çevrili beyaz pullarla kaplı kalın bir saptır. Tepesinde, ince, dikenli dallarla dolu siyah bir deliğin çevresinde, koyu kırmızı, kenarları beyaz, uçları uzun ipliklerle biten yapraklı büyük bir çiçek olarak açılır."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Ağaç boyunda bir bitki; uzun, eğik saplar üzerinde kocaman, yuvarlak yaprakları var.",
+			"Her sap koyu mavi ve pürüzsüzdür; tepede bükülür, böylece yaprak bir yana doğru eğimli durur.",
+			"Yaprakların kenarları dalgalıdır ve damarları koyudur. Bazıları parlak yeşildir, bazıları mor, mavimsi yeşil ve yeşil desenlidir.",
+			"Bir türün tek sapı ve tek mor-yeşil yaprağı vardır; alt kısmın çevresinde koyu yeşil deniz yosunu sapları dik durur.",
+			"Diğer tür bir sap demetidir; her yükseklikte yaprak vardır ve alt kısma yakın birkaç küçük turuncu yaprak bulunur."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Kalın bir bambu kümesi; üst yarısı uzun, sarkan yeşil yaprakların altında gizli.",
+			"Ortada, birbirine yakın duran birkaç kalın, halkalı kamış vardır; yeşil, mavi-gri ya da sarımsı renktedir.",
+			"Yapraklar dardır ve birçok üst üste binen katman halinde sarkar. Tepede sivrilir, aşağıda genişler; böylece bitkinin tamamı koni biçimlidir.",
+			"Bazıları tepede parlak yeşil, bazıları koyu yeşildir ve çoğu alt kenara doğru koyu maviye döner.",
+			"Dış tarafın çevresinde birkaç gevşek yapraklı, daha kısa, sivri filizler durur; altta zemini açık yeşil yapraklardan geniş yelpazeler kaplar."
+		]
+	}
+}

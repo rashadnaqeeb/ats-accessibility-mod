@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Alçak bir koyu kaya yığını; kayaların bir kısmı neredeyse siyah, bir kısmı mat gri-yeşildir.",
+			"Siyah olanlar kömürdür. Parlak ve dalgalıdırlar, ışık vurduğunda koyu mavi parlarlar.",
+			"Gri-yeşil olanlar sade kayadır; yuvarlaktırlar ve içlerinden daha koyu çizgiler geçer.",
+			"Her iki türden birkaç dar, sivri taş yığının içinde dik durur."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Alçak bir kaya yığını; kayaların bir kısmı koyu mavi taş, bir kısmı parlak turuncu bakırdır.",
+			"Bakır en büyük kayaların üst kısımlarını kaplar; dalgalı ve parlaktır, daha aşağıda koyu taş bantları görünür.",
+			"Kayaların arasında kalın, sivri, katı bakır kristaller durur; bazılarında yeşil pas çizgileri vardır.",
+			"Daha küçük, sade mavi taşlar boşlukları doldurur ve kenarda durur."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Alçak bir kaya yığını; kayaların bir kısmı koyu mavi taş, bir kısmı beyaz tuzdur.",
+			"Tuz en büyük kayaların üst kısımlarını kaplar; tebeşir gibi beyazdır, gri gölgeleri ve soluk sarı damarları vardır; daha aşağıda koyu mavi taş bantları görünür.",
+			"Kayaların arasında kalın, pürüzsüz, sivri beyaz tuz kristalleri durur.",
+			"Daha küçük, sade mavi taşlar boşlukları doldurur ve kenarda durur."
+		]
+	}
+}

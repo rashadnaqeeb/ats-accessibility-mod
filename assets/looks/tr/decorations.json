@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"Eklemli metal bacakları olan, büyük, mavi metal bir çaydanlık; kare, çitle çevrili bir çiçek tarhının ortasında duruyor.",
+			"Çit kahverengi ahşap çıtalardan yapılmış; kalın direkler mavi taş bloklara oturuyor.",
+			"Çitin içinde geniş yeşil yapraklar ve yuvarlak beyaz çiçeklerin sapları büyüyor.",
+			"Çaydanlığın bacakları koyu mavi ve bitkilerin arasında geniş açıyla yayılıyor; bacaklara küçük kahverengi kürekli tekerlekler takılmış.",
+			"Bacaklar çaydanlığın altında tek bir kalın gövdede birleşiyor.",
+			"Çaydanlık yuvarlak, geniş ve ezik; kıvrık ağzına doğru eğik duruyor.",
+			"Ağzın çevresinde açık mavi buhar yayılıyor.",
+			"Çaydanlığın kapağı yok; içi parlak yeşil sıvıyla dolu, açıklığın kenarında pirinç bir çerçeve var.",
+			"Açıklığın üzerinden bir çubuk geçiyor ve sivri yeşil yapraklı küçük bir pirinç saksıyı taşıyor.",
+			"Saksıdan kalın, parlak sarı duman havaya, yükseğe çıkıyor."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"Yuvarlak, mavi bir su tankı var; her yanında kalın bir boru, önünde de büyük bir tekerleğin üst yarısı duruyor.",
+			"Tankın etrafında üç pirinç çember ve mavi-yeşil, kubbe biçimli bir tepe var.",
+			"Borular tankın yanlarından çıkıyor ve aşağı doğru kıvrılıp yerdeki pirinç halkalara giriyor.",
+			"Her borunun kıvrımında kırmızı bir vana çarkı var; üçüncü kırmızı bir çark da tankın arkasında.",
+			"Yarım tekerlek koyu bir metal levhanın üzerinde duruyor; iki kabartmalı pirinç kenarın arasında yeşil metal kanatlar var."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"Altın rengi kumtaşından, kalın, dik bir levha; tepesi yuvarlak, sivri mavi kayalardan oluşan bir yığının içinde duruyor.",
+			"Tepenin kıvrımını, oyma kancalardan ve sarmallardan oluşan bir kenar süsü izliyor.",
+			"Levhanın ortasında, dalgalı ışınları olan siyah bir güneş taşa derin oyulmuş; güneşin ortasında küçük, turuncu-sarı bir ışık parlıyor.",
+			"Güneşten kayalara kadar düz, siyah bir oluk iniyor; oluğun iki yanındaki taş paslı turuncuya boyanmış.",
+			"Levhanın her iki yüzü de aynı biçimde oyulmuş."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"Mavi-siyah demirden, ağır bir demirci örsü.",
+			"Üstü uzun ve düz; bir ucunda, künt bir uca doğru daralan kısa bir boynuz var.",
+			"Örs üst kısmın altında dar, sonra düzensiz kenarlı geniş bir tabana doğru genişliyor.",
+			"Kenarlar aşınmış ve açık mavi renkte parlıyor; üstte ve yanlarda kırmızı pas lekeleri var."
+		]
+	},
+	"Arch": {
+		"text": [
+			"Yüksek bir taş kemer; iki kalın, kare payenin üzerinde tek başına duruyor.",
+			"Üst kısım çatlak, mavi-yeşil bloklardan yarım bir daire; payelere yakın yerde kahverengiye dönüyor; üzerinden bir yandan öbürüne altın renkli taştan kabarık bir bant geçiyor.",
+			"Payeler aynı mavi-yeşil bloklardan yapılmış; yanlarında aşağı inen altın renkli taş şeritler ve biraz sarı-yeşil yosun var.",
+			"Her payenin üstünde ve altında altın ve paslı kırmızı taştan dar çıkıntılar etrafını dolanıyor."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"Dev bir akrebin iskeleti, saldırmaya hazır duruşta; yükseltilmiş, yuvarlak bir platformun üzerinde duruyor.",
+			"Kemikler soluk fildişi rengi.",
+			"Önde, üstünde dikenler olan küçük, dar bir baş var; gözler siyah ve altın renkli yarıklar.",
+			"Başın her iki yanından birer kol uzanıyor; kolların ucunda, kıskaç yerine dişlerle dolu uzun bir kafatası var.",
+			"Bu kafataslarından biri yukarıda, öbürü aşağıda tutuluyor.",
+			"Arkada kuyruk, dikenli kemiklerden bir zincir; gövdenin üzerinde yükseğe kavisleniyor ve ağır, kancalı bir iğneyle bitiyor.",
+			"Kemiklerin arasında, platformun ortasından yukarı doğru altın rengi ışık yayılıyor.",
+			"Platform, koyu mavi metalden büyük bir dişli çark; kalın, yuvarlak bir sütunun üzerinde yatay duruyor ve dişlerinden turuncu fenerler sarkıyor.",
+			"Sütunun yanında yerde, bir yalakta dik duran daha küçük bir dişli çarktan buhar çıkıyor."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"Dev bir yılanın iskeleti; yükseltilmiş, yuvarlak bir platformun üzerinde, kıvrık kuyruğundan yukarı doğru dikilmiş.",
+			"Kuyruk, soluk fildişi rengi kemiklerden yassı bir sarmal biçiminde uzanıyor; boyunca sıra sıra ince, dik dikenler var; sarmalın ortasında parlak altın rengi bir ışık yanıyor.",
+			"Gövde oradan S biçiminde yükseliyor; başta ince kaburgalar birbirine yakın, daha yukarıda ise daha geniş ve açık.",
+			"Boyun tepede kıvrılıyor, arkasında kancalı dikenler var; uzun, sivri dişli kafatası aşağıya bakıyor.",
+			"Platform, koyu mavi metalden büyük bir dişli çark; kalın, yuvarlak bir sütunun üzerinde yatay duruyor ve dişlerinden turuncu fenerler sarkıyor.",
+			"Sütunun yanında yerde, bir yalakta dik duran daha küçük bir dişli çarktan buhar çıkıyor."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"Dev bir örümceğin iskeleti; yükseltilmiş, yuvarlak bir platformun üzerinde çömelmiş duruyor.",
+			"Kemikler soluk fildişi rengi.",
+			"Gövde, geniş ve yuvarlak bir kaburga kafesi; sırt boyunca bir sıra uzun, kıvrık diken var.",
+			"Önde, birkaç yuvarlak göz çukuru olan dar, sivri bir kafatası sarkıyor.",
+			"Uzun bacaklar iki yanda yükseğe kavisleniyor; eklemlerinde dikenler var ve uzun, kıvrık pençelerle bitiyorlar.",
+			"Kemiklerin arkasında, platformdan yukarı doğru parlak altın rengi ışık yayılıyor.",
+			"Platform, koyu mavi metalden büyük bir dişli çark; kalın, yuvarlak bir sütunun üzerinde yatay duruyor ve dişlerinden turuncu fenerler sarkıyor.",
+			"Sütunun yanında yerde, bir yalakta dik duran daha küçük bir dişli çarktan buhar çıkıyor."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"Soluk renkli taştan ve kahverengi kerestelerden, küçük ve kare bir ev; ön kapının üzerinde büyük bir hayvan kafatası, sağ tarafında çatılı bir sundurma var.",
+			"Evin arka yarısının çatısı düz ve kalaslardan; sağda yuvarlak, mavi bir baca, solda kavisli kapaklı, büyük ve koyu bir kutu var.",
+			"Ön yarı daha alçak; yosunlu mavi kaya levhalardan çatısı, kalın ahşap kirişlerin arasında öne doğru derin bir kavisle iniyor.",
+			"Kafatası, levhaların ön kenarında bir metal halkaya monte edilmiş; gagası var ve gaga açık sarkıyor.",
+			"Kafatasının altında, geniş kalas basamaklar kırmızı bir kapıya çıkıyor.",
+			"Basamakların solunda, evin köşesinde bir fener turuncu parlıyor; sağında bir yığın açık mavi kaya yatıyor.",
+			"Sundurmada ten rengi, yeşil ve sarı, desenli bir bez tente var.",
+			"Tentenin altında çuvallar, yeşil çanaklar, daha fazla kafatası ve mor gözlü, sırıtan bir yüz boyanmış yuvarlak bir kalkan var.",
+			"Sol ve arka duvardaki pencereler küçük ve üstü sivri; camları kehribar renkli."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"Küçük, kare bir tarhta, uzun bir bambu öbeği; altta çıplak gövdeler, üstte kalın, koni biçimli bir yaprak kümesi var.",
+			"Yapraklar sık, birbirinin üzerine binen katmanlar halinde aşağı sarkıyor.",
+			"Uçlarda parlak yeşil, aşağı doğru koyulaşıyor ve düzensiz alt kenarda koyu maviye dönüyor.",
+			"Gövdeler kalın ve mavi-yeşil, etraflarında koyu halkalar var; birkaç ince gövde yanlarda dışarı doğru eğiliyor.",
+			"Tarh, mavi-gri metal bir çerçevenin içinde çıplak kahverengi toprak; her köşesinde kare bir blok var."
+		]
+	},
+	"Bank": {
+		"text": [
+			"Arkalığı olmayan, sade bir bank; altın-kahverengi, kalın tek bir ahşap levhadan yapılmış, iki kalın ve koyu desteğin üzerinde duruyor.",
+			"Üstteki damarlar, oturağın her yarısında birer tane olmak üzere iki büyük oval girdap oluşturuyor.",
+			"Levhanın kenarları daha koyu, çatlak ve pürüzlü."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Üç ahşap fıçı birbirine yakın duruyor; yanlarında iki yeşil kil çömlek var.",
+			"Fıçılar koyu kırmızımsı kahverengi, her birinin etrafında iki kalın mavi çember var; kapakları altın rengi ahşap ve kenarın biraz altına oturuyor.",
+			"Çömlekler fıçıların yaklaşık yarısı kadar yüksek.",
+			"Boşlar ve hafif çatlaklar; geniş kenarları ve ortalarında bir şerit halinde petrol yeşili kareler var."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"Ağır taş bir çitin kısa bir parçası; iki koyu payenin arasında alçak bir duvar, duvarın üzerinde de büyük, altın renkli bir hilal duruyor.",
+			"Payeler pürüzlü mavi-siyah bloklardan; her biri geniş bir tabana oturuyor ve üstünde, benekli bakırdan kalın, kare bir başlık var.",
+			"Duvar aynı koyu taştan, üstünde bakır bir çıkıntı var.",
+			"Hilalin uçları yukarı bakıyor, her biri bir payeye dayanıyor; iç kenarı küçük basamaklar halinde oyulmuş."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"Ağır taş bir çitin köşesi; l biçiminde duran üç koyu paye, iki alçak duvarla birleşiyor.",
+			"Payeler pürüzlü mavi-siyah bloklardan; her biri geniş bir tabana oturuyor ve üstünde, benekli bakırdan kalın, kare bir başlık var.",
+			"Duvarlar aynı koyu taştan, üstlerinde bakır bir çıkıntı var.",
+			"Her duvarın üzerinde, uçları yukarı bakan, büyük, altın renkli bir hilal duruyor ve iki payenin arasındaki boşluğu dolduruyor.",
+			"Her hilalin iç kenarı küçük basamaklar halinde oyulmuş."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"Bir taş halkanın içinde bir kamp ateşi var; üzerinde büyük bir demir kazan asılı.",
+			"Taşlar pürüzlü ve mavi-gri; halkanın içinde, yanık tomrukların üzerinde küçük sarı alevler, altlarında parlayan turuncu bir köz yatağı var.",
+			"Ateşin üstünde, kalın, açık renkli bir ahşap direk var; iki ucundan, çapraz iki kazık onu tutuyor.",
+			"Kazan yuvarlak ve mavi-siyah, kapağı kapalı; direğin ortasından ağır bir kancayla asılı.",
+			"Her iki yanında küçük birer su kovası asılı.",
+			"Uzun saplı bir tava, kazıklardan birine dayalı."
+		]
+	},
+	"Bush": {
+		"text": [
+			"Kare bir bahçe tarhında, alçak, yapraklı bir çalı.",
+			"Yaprakları geniş, sivri ve açık çizgili koyu yeşil; daire biçiminde dışarı doğru yayılıyorlar.",
+			"Ortada çıplak, açık kahverengi bir dal yukarı doğru çıkıyor ve ikiye ayrılıyor.",
+			"Çalının çevresinde, kırmızımsı kahverengi toprakta ince, zeytin yeşili ot öbekleri büyüyor.",
+			"Tarhın çerçevesi pürüzlü ahşap kirişlerden; her köşesinde mavi-gri metalden bir blok var."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Koyu mavi demirden dört boş kafes, yerde birbirine yakın duruyor.",
+			"İkisi kare, biri büyük, biri küçük; kalın çerçeveleri ve ortası çökük, kapalı tepeleri var.",
+			"Diğer ikisi yuvarlak ve daha dar, alçak, sivri kapakları var.",
+			"Dördünün de kalın, dik parmaklıkları birbirine yakın dizilmiş ve hiçbirinin kapısı yok.",
+			"Metal lekeli ve bulanık, kenarlarda soluk mavi-yeşil."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"Küçük, kare bir bahçe tarhında, mavi bir kayanın tepesinden çıkan, çıplak, siyah-kahverengi bir ağaç.",
+			"Ağacın kalın ve eğri tek bir gövdesi var; etrafında, yaprağı olmayan daha ince dallar, yüksekliğinin yaklaşık yarısına kadar yukarı kıvrılıyor.",
+			"Kaya topaklı; tepesinde iki küt kaya ucu var, çatlaklarında sarı-yeşil yosun görünüyor.",
+			"Kayanın dibinde gri, dikenli sapları birbirine dolanmış yatıyor.",
+			"Tarh, paslı mavi-gri metal bir çerçevenin içinde kahverengi toprak."
+		]
+	},
+	"Chest": {
+		"text": [
+			"Yüksek, yuvarlak kapaklı, ahşap bir hazine sandığı; kapalı ve kilitli.",
+			"Kahverengi kalaslardan yapılmış ve kalın, petrol mavisi metal bantlarla bağlanmış.",
+			"Bantlardan, sandığın köşelerinde ve kapağın iki ucunda büyük altı köşeli cıvatalar çıkıyor.",
+			"Ön yüzün ortasında, büyük ve koyu bir anahtar deliği olan iri bir kilit var; her uçta, taşımak için yuvarlak bir metal halka sarkıyor."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"Ahşap ve metalden yapılmış, devasa bir hazine sandığı; yüksek, yuvarlak bir kapağı ve önünde büyük bir metal yüz var.",
+			"Taban, ağır mavi-gri metal bir çerçevenin içinde, kırmızı-kahverengi ahşaptan alçak bir kutu; önünde iki, arkasında iki büyük kilit daha var.",
+			"Kapak aynı kırmızı-kahverengi ahşap, üzerinde koyu, köşeli kancalar kakma; üzerinden iki geniş metal şerit geçiyor.",
+			"Kapağın her ucunu kalın bir metal kemer kaplıyor.",
+			"Yüz, ön tarafın ortasında yuvarlak, gri bir diskin içinde duruyor.",
+			"Kaşları ağır, bıyığı uzun, sakalı gür, gözleri parlayan turuncu, somurtkan yaşlı bir adam."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"Alçak, kare bir tarhta büyüyen, üstünde geniş, açık bir ağzı olan, kalın, vazo biçimli bir bitki.",
+			"Tek bir yaprak ağzın bir kısmını kapatıyor ve arkadaki kavisli bir sapla yukarıda tutuluyor.",
+			"Yaprak sarı-yeşil ve kenarları tırtıklı, ortası parlak kırmızı-turuncu.",
+			"Ağzın dudağı kalın, nervürlü ve kırmızımsı kahverengi, içi pürüzsüz ve petrol mavisi.",
+			"Ağzın altında bitki şişiyor; yanlarda ve arkada yeşil, önde krem beyazı ve kırışık.",
+			"Dibin etrafında uzun, koyu mavi yapraklardan bir halka yayılıyor; bazıları tarhın mavi-gri metal çerçevesinin üzerine uzanıyor."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"Sık ekilmiş, kare bir çiçek bahçesi; çevresinde çıtalı bir çit var.",
+			"Ortada parlak mor çiçek kümeleri büyüyor; aralarından yuvarlak beyaz çiçeklerin uzun sapları yükseliyor ve yanlara doğru eğiliyor.",
+			"Geniş yeşil yapraklar toprağın neredeyse tamamını kaplıyor.",
+			"Çit kahverengi ahşap; kalın direklerin arasında, yükseklikleri eşit olmayan çıtalar var.",
+			"Direklerin başlıkları sivri ve koyu mavi taş bloklara oturuyor."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"Kare bir tarhta büyüyen, bükülmüş mavi sapları ve geniş, yassı, yuvarlak yaprakları olan bir bitki.",
+			"Saplar topraktan tek bir kalın demet halinde çıkıyor, sonra dışarı doğru eğiliyor ve tepede keskin biçimde kıvrılıyor.",
+			"Her biri, kenarı kıvrımlı, koyu ve dallanan damarlı tek bir yaprakla bitiyor.",
+			"En büyük yapraklar tepede, biri ötekinin üzerinde; bazıları parlak yeşil, bazıları mor lekeli turkuaz.",
+			"Birkaç küçük turuncu yaprak yere yakın büyüyor.",
+			"Tarh, paslı mavi-gri metal bir çerçevenin içinde çıplak kahverengi toprak."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"Ahşap çıtalı bir çitin köşesi; üç kalın direk ve dik açıyla birleşen iki kısa çıta sırası var.",
+			"Direkler pürüzlü kahverengi ahşap, ortada biraz daha ince; dört yüzlü sivri başlıkları ve koyu mavi taştan tabanları var.",
+			"Çıtalar sivri ve yükseklikleri eşit değil; her yanlarında bir ahşap korkuluk uzanıyor.",
+			"Çıtalar, pasla lekelenmiş, mavi metalden alçak bir kirişin üzerinde duruyor."
+		]
+	},
+	"Crates": {
+		"text": [
+			"Dört büyük kasadan bir yığın; üçü yerde farklı açılarda, biri de bunların üstünde.",
+			"Hepsi birbirine benziyor; koyu mavi-yeşil metalden kalın çerçevelerin içinde, turuncu-kahverengi kalaslardan küpler.",
+			"Kalaslarda koyu lekeler var; çerçeveler çentikli ve kenarlarda açık renge kadar aşınmış."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"Mavi-yeşil taştan, kukuletalı bir figürün uzun heykeli; yuvarlak, basamaklı bir kaidenin üzerinde, bir ateş kasesinin arkasında duruyor.",
+			"Derin kukuletanın içinde yalnızca karanlık ve iki ince, pembe göz var.",
+			"Cüppe göğüste açık; içinde, mora çalan et kıvrımları görünüyor.",
+			"Heykelin sırtından kalın dokunaçlar çıkıyor ve her yöne kıvrılıyor; uçlarında koyu vantuzlar var.",
+			"Kaseyi, daha fazla dokunaça ayrılan bir taş gövde yukarıda tutuyor; kasenin kenarında taş sivri dişler duruyor.",
+			"Kasenin içi pembe ve turuncu parlıyor; ondan heykelin göğsüne kadar sarı alevler yükseliyor.",
+			"İnce, kırmızı bir ateş çizgisi kukuletanın yanından yukarı çıkıyor.",
+			"Kaidenin basamakları küçük sarmallarla oyulmuş."
+		]
+	},
+	"Fence": {
+		"text": [
+			"İki kalın direğin arasında, ahşap çıtalı bir çitin kısa bir parçası.",
+			"Direkler pürüzlü kahverengi ahşap, ortada biraz daha ince; dört yüzlü sivri başlıkları ve koyu mavi taştan tabanları var.",
+			"Aralarında dört sivri çıta duruyor, biri ötekilerden daha uzun; her yanlarında bir ahşap korkuluk uzanıyor.",
+			"Çıtalar, pasla lekelenmiş, mavi metalden alçak bir kirişin üzerinde duruyor."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"Alçak, kare bir taş çevrenin içinde büyük, açık bir ateş.",
+			"Her köşede, altta daha geniş, düz tepesi neredeyse beyaz olan, kalın, açık gri taş bir paye duruyor.",
+			"Payelerin arasında pürüzlü taş bloklardan alçak duvarlar var; her birinin üstünde, koyu, paslı demirden ağır bir kiriş uzanıyor.",
+			"Karşılıklı iki yanda, kirişin dış tarafında eski bir ahşap araba tekerleği asılı.",
+			"Parlak sarı ateş içerideki boşluğu dolduruyor; turuncu alevler, kıvılcımlar ve koyu dumanla birlikte payelerin çok üstüne yükseliyor."
+		]
+	},
+	"Fish": {
+		"text": [
+			"Kalın bir ahşap direkten ağzından asılı, kocaman, turuncu bir balık.",
+			"Balık, direğin yüksekliği kadar uzun denecek kadar büyük; başı yukarıda, karnı direğe dönük asılı.",
+			"Küçük bir metal kanca onu açık, soluk renkli çenesinden tutuyor.",
+			"Köpekbalığı biçiminde; geniş bir başı, turuncu ve kırmızı pulları ve krem beyazı bir karnı var.",
+			"Sırtı boyunca kıvrık dikenler çıkıyor, her iki yanından da büyük birer yüzgeç uzanıyor.",
+			"Direk gri ahşap; tepesine yakın yerde koyu mavi metalden kare bir yaka var; ağır, mavi bir taş kaidenin üzerinde duruyor."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"Kahverengi kalaslardan ve soluk renkli azı dişlerinden yapılmış, uzun, dar ve yuvarlak bir kule; tepesinde, sivri bir çatının altında bir ateş yanıyor.",
+			"Çatı, turuncu, pullu bir deriden; altta dışarı doğru kıvrılan uzun azı dişlerinin arasına gerilmiş.",
+			"Altında ateş, her yandan açık, geniş, petrol mavisi bir kasede yanıyor ve deriyi aydınlatıyor.",
+			"Kulenin etrafında kısa dikenli üç metal yaka var; biri kasenin altında, biri yarı yükseklikte, biri de dibe yakın.",
+			"Her yakadan yukarı bakan, büyük, kıvrık azı dişlerinden bir halka çıkıyor; en üstteki halka ateşin etrafında duruyor.",
+			"Yakaların arasında, kalasların çevresine beyaz kemik dizileri dolanmış.",
+			"Kule, koyu kayalardan oluşan bir höyüğün üzerinde duruyor; kayaların çevresinde, uçları kemikli ahşap kazıklar yerden her açıda çıkıyor."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Alçak, kare bir saksıda büyüyen beş büyük mor-pembe çiçek.",
+			"Taç yaprakları geniş ve yuvarlak, küçük yeşil bir merkeze doğru koyulaşıyor.",
+			"Altlarından parlak limon yeşili yapraklar çıkıyor, bazıları kenarın üzerine uzanıyor.",
+			"Saksı, ağır mavi-gri metal çubuklardan bir çerçeve; ezik ve pas benekli, her köşesinde kare bir blok, içinde kırmızımsı kahverengi toprak var."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"Koyu mavi-gri taştan bir çeşme; geniş bir havuzun üzerinde kalın bir gövdeyle yükseltilmiş küçük bir tas ve tepede dört açık renkli taş denizatı var.",
+			"Denizatları tasın kenarında, birbirine bakarak dik duruyor ve kuyrukları altlarında kıvrık.",
+			"Parlak turkuaz su, uzun burunlarından tasın ortasına akıyor.",
+			"Oradan kenardan taşıyor ve uzun, pürüzsüz akıntılar halinde havuza iniyor.",
+			"Damarları oyulmuş dev taş yapraklar havuzun çevresinde yerde yatıyor ve hepsi aynı yöne kıvrılıyor."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"Eğilmiş iki daldan oluşan alçak bir kemer; altında büyük turkuaz yapraklar sarkıyor.",
+			"Dallar kalın, pürüzlü ve kahverengi; birbirine yaslanıyor, tepede çaprazlanıyor ve biri ötekinden daha yüksek, uzun, kıvrık uçlarla bitiyor.",
+			"Yapraklar geniş ve yelpaze biçimli; koyu damarları, sapın yakınında kahverengi çizgileri ve açık renkli, dalgalı bir kenarı var.",
+			"Düzensiz katmanlar halinde sarkıyorlar ve yerden oldukça yukarıda bitiyorlar."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Eğilmiş dallardan iki alçak kemer, dik açıyla bir köşe oluşturuyor; altlarında büyük turkuaz yapraklar sarkıyor.",
+			"Kemerler, buluştukları yerde kalın bir direği paylaşıyor; direk, birbirine bastırılmış iki gövdeden yapılmış.",
+			"Her kemer, tepede çaprazlanan ve keskin, kıvrık uçlarla biten bir çift pürüzlü kahverengi daldan oluşuyor.",
+			"Yapraklar geniş ve yelpaze biçimli; koyu damarları, sapın yakınında kahverengi çizgileri ve açık renkli, dalgalı bir kenarı var.",
+			"Düzensiz katmanlar halinde sarkıyorlar ve yerden oldukça yukarıda bitiyorlar."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"Küçük bir taş saksıda, uzun, ince, herdem yeşil bir çalı.",
+			"Çalı pürüzsüz ve sık; saksının biraz üstünde en geniş, oradan sivri bir uca doğru daralıyor.",
+			"Yaprakları uçta parlak yeşil, aşağıda daha koyu mavi-yeşil.",
+			"Saksı alçak ve yuvarlak; çatlak gri taştan yapılmış, geniş, açık renkli bir kenarı var."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"Mavi-gri taştan, uzun ve ince bir yarasa iblisi heykeli; katlanmış kanatları uzun, geniş bir etek oluşturuyor.",
+			"Dik duran iki büyük, yuvarlak kulağı var; yüzü küt, gözleri yok, ağzı açık ve sivri dişli.",
+			"Omuzlar geniş, bel çok dar.",
+			"Kollar bükük, eller belde; oradan aşağı, neredeyse yere kadar son derece uzun parmaklar uzanıyor.",
+			"Kanatlar bu parmakların arasına gerilmiş ve eteğin iki yanını oluşturuyor; altta pençeler dışarı doğru kıvrılıyor.",
+			"Daha fazla taş kıvrım arkada aşağı sarkıyor ve yerde sürükleniyor.",
+			"Kanatların kenarları ve gövdenin çukurları koyu kırmızıya boyanmış.",
+			"Heykel alçak bir kaya levhanın üzerinde duruyor; önde ve yanlarda, farklı boylarda yanan mumlar sıralanmış."
+		]
+	},
+	"Gate": {
+		"text": [
+			"Taş bir kapı yapısı; iki kalın, kare kule, aralarındaki kısa bir duvar parçasıyla birleşiyor; duvarda dar, açık bir kemerli geçit var.",
+			"Taş gri-yeşil ve büyük, çatlak bloklardan; kuleler altta üsttekinden daha geniş.",
+			"Mavi kaya levhalardan tek bir uzun çatı, kuleleri ve duvarı kaplıyor; kalın kahverengi kirişlerle çerçevelenmiş, eğimleri altta dışarı doğru kıvrılıyor.",
+			"Her kulenin ön ve arka yüzünde çatının, iki kavisli kirişle çevrili küçük bir tepesi var.",
+			"Kulelerdeki koyu, kavisli destekler çatının kenarlarını taşıyor.",
+			"Sivri çubuklu demir bir korkuluk çatının tepesinde baştan başa uzanıyor; her kulenin üstünde, daha kısa bir korkuluk onu çaprazlıyor."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"Kare bir saksıda büyüyen, çok büyük, soluk altın renkli yaprakları olan alçak bir bitki.",
+			"Yapraklar merkezden her yöne yayılıyor ve dışarı doğru kavisleniyor; uçları saksının kenarlarından sarkıyor.",
+			"Her biri uzun ve kenarı sivri uçlardan ve kancalardan oluşan pürüzlü bir çizgi.",
+			"Bitkinin ortasında birkaç ince, çıplak dal yukarı doğru duruyor; bazıları siyah, bazıları pas kırmızısı; çevresindeki kahverengi topraktan daha fazlası çıkıyor.",
+			"Saksı, her köşesinde kare bir blok olan, hırpalanmış mavi-gri metalden yapılmış."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"Bir geyiğin taş heykeli; yuvarlak, basamaklı bir kaidenin üzerinde oturuyor; ön bacaklarının arasında bir ateş kasesi var.",
+			"Gövdesi pürüzsüz, mavi-yeşil taştan; küçük başı alevlere doğru eğik.",
+			"Boynuzlar çok büyük ve altın renkli; yukarı ve dışarı doğru kavisleniyor, uçları çengelli.",
+			"Geyiğin alnında sivri bir altın bant ve geniş bir altın yaka var.",
+			"Kasenin kenarında dört taş sivri diş duruyor.",
+			"Kasedeki ateş sarı ve turuncu; ince, kırmızı bir alev geyiğin burnunun yanından yukarı, boynuzların arasına yükseliyor.",
+			"Geyiğin sırtında, bir ağacın koyu bir resmi var; dalları ve kökleri sarmallar halinde kıvrılıyor.",
+			"Kaidenin basamakları girdaplarla oyulmuş ve yosunla benekli."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"Kalın, yuvarlak bir tuğla kule; tepesinde, şarap şişesi biçiminde, dar bir baca var.",
+			"Baca koyu kırmızı, altta siyaha doğru koyulaşıyor; pirinç bir kenarı ve açık tepesinin hemen altında bir halka pirinç pulu var.",
+			"Bacanın dibinde, kulenin tepesi yuvarlak ve birbirine binen koyu demir plakalarla kaplı.",
+			"Plakaların hemen altında kuleyi pirinç bantlar çevreliyor.",
+			"Bantlardan, pirinç çerçeveli uzun, dar yarıklar her yanda neredeyse yere kadar iniyor; yarıklar sarı ve turuncu parlıyor.",
+			"Aralarındaki tuğlalar üstte koyu kırmızı, aşağıda mavi-gri."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"Kalın, kavisli, ahşap bir lamba direği; kısa bir metal koldan tek bir fener sarkıyor.",
+			"Direk gri-kahverengi tek bir ahşap parça; testereyle kesilmiş tepesi koyu mavi bir metal yakanın içinden çıkıyor.",
+			"Mavi-yeşil kol yakanın bir yanından çıkıyor.",
+			"Fener altta üsttekinden daha geniş; koyu bir metal çerçevenin içinde turuncu camı var.",
+			"Direğin dibi, kırık mavi metalden ağır bir bloğa oturuyor."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"Neredeyse tamamen koyu taşla kaplı, devasa bir ahşap direk; tepesine yakın yerde iki uzun kırmızı flama asılı.",
+			"Taş mavi-siyah ve çatlak; üç ana parçadan oluşuyor: tepede kare bir başlık, aşağı indikçe genişleyen uzun bir blok ve kalın, yuvarlak bir taban.",
+			"Başlığın hemen altında ahşabın kısa bir bölümü çıplak; oradan, karşılıklı iki yana kavisli bir ahşap travers çıkıyor.",
+			"Her traversten bir flama sarkıyor.",
+			"Flamalar dar ve uçları çatallı; üzerleri keskin, kıvrık beyaz işaretlerle kaplı."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"Altın rengi kumtaşından, kalın, dik bir levha; tepesi yuvarlak, sivri mavi kayalardan oluşan bir yığının içinde duruyor.",
+			"Tepenin kıvrımını, oyma kancalardan ve sarmallardan oluşan bir kenar süsü izliyor.",
+			"Levhanın ortasında, dalgalı ışınları olan siyah bir güneş taşa derin oyulmuş; güneşin ortasında küçük, turuncu-sarı bir ışık parlıyor.",
+			"Güneşten kayalara kadar düz, siyah bir oluk iniyor; oluğun iki yanındaki taş paslı turuncuya boyanmış.",
+			"Levhanın her iki yüzü de aynı biçimde oyulmuş."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"Turkuaz taştan, kalın, dört yüzlü bir sütun; tepesi sivri, altı biraz daha geniş.",
+			"Her yüzünde, parlayan mavi bir simge taşıyan, uzun, çökük bir panel var; simge birbirine bağlı dairelerden ve sivri halkalardan oluşuyor.",
+			"Her simgenin altında, oyulmuş küçük, koyu kıvrımlardan bir sıra var.",
+			"Sütunun dibinde kahverengi toprak ve kaldırım dik kıvrımlar halinde yukarı itilmiş, kırık levhalar yerde yatıyor.",
+			"Sütunun çevresinde turkuaz ışık parlıyor, içinde küçük, parlak benekler süzülüyor; aynı ışıktan uzun, ince akıntılar tepenin yanından gökyüzüne yükseliyor."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"Kare bir mermer kaidenin üzerinde oturan, çok şişman, altın renkli bir kurbağanın heykeli.",
+			"Ağzı geniş, yassı ve kapalı; altında, ön ayaklarının arasında dışarı doğru şişen kabarık bir boğaz var.",
+			"Yarık gözbebekli iki soluk renkli göz, kalın kaşların altından dışarı bakıyor ve ona somurtkan bir görünüm veriyor.",
+			"Altın, ince çizgilerden bir ağla kaplı; kaş ve dizlerde parlak, altta daha koyu, mavi-yeşil kararma lekeleriyle.",
+			"Kaide, arasında daha dar bir altın bant olan, gri-yeşil mermerden iki levha; kurbağa kaidenin üstünü neredeyse dolduruyor."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"Kare bir saksıda, geniş, kase biçimli, turkuaz bir mantar; ortasından, küçük mavi mantarlardan bir küme yukarı çıkıyor.",
+			"Küçük mantarların başlıkları benekli ve parlak mavi; bazıları sivri, bazıları yuvarlak.",
+			"Uzun, ince, kıvrık saplar üzerinde farklı yüksekliklerde duruyorlar; saplar tepede mavi, ortada beyaz, altta kahverengi.",
+			"Kasenin içi nervürlü, zeytin yeşili ve koyu kahverengi.",
+			"Kasenin altında, siyah benekli, yassı turkuaz başlıklar kahverengi toprağın üzerine yayılıyor.",
+			"Saksı, her köşesinde kare bir blok olan, paslı mavi-gri metalden yapılmış."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"Alçak, kare bir saksıda dikenli, koyu mavi bir eğrelti otu; ortada, neredeyse dik duran tek bir uzun yaprak var.",
+			"Diğer yapraklar onun çevresinde yayılıyor; en alttakiler neredeyse yatay duruyor ve saksının kenarlarının ötesine uzanıyor.",
+			"Her yaprak uzun ve sert; her iki yanında kancalı dişler var ve altta koyu mordan uçta açık maviye geçiyor.",
+			"Soluk gri, dikenli saplar turuncu-kahverengi toprağın üzerinde kıvrılıyor.",
+			"Saksı, her köşesinde kare bir blok olan, ezik mavi-gri metal bir çerçeve."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"Altınla süslenmiş, yeşil taştan, kalın, kare bir sütun; tek başına duruyor, üstünde hiçbir şey yok.",
+			"Mavi benekli, soluk mermerden geniş, düz bir levhayla bitiyor; hemen altında dar bir altın bant ve bir mermer çıkıntı var.",
+			"Sütunun ortası koyu mavi-yeşil, üzerinde parlak yosun yeşili lekeler var.",
+			"Dibe yakın yerde, daha geniş bir altın bant, gri mermerden iki çıkıntının arasında dışarı doğru eğimleniyor.",
+			"Sütun, büyük, soluk yeşil bloklardan kare bir platformun üzerinde duruyor."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"Kısa, düz, çok kalın bir metal boru; iki tomruk onu yerden yukarıda tutuyor.",
+			"Metal mavi ve paslı lekeli; her ucun yakınına sivri bir plaka perçinlenmiş.",
+			"Her ucunda, kabartmalarla ve birbirine geçen plakalarla kaplı geniş bir pirinç yaka var; yuvarlak, siyah bir açıklığın çevresinde soluk, çizik bir çelik halka bulunuyor.",
+			"İki pürüzlü tomruk V biçimi oluşturuyor, altta birbirine yakın; boru ikisinin arasında duruyor."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Haç biçiminde birleşen dört kısa, kalın metal boru; yatay duruyorlar ve tomruklar onları yerden yukarıda tutuyor.",
+			"Borular pürüzsüz mavi metal ve biraz ezik.",
+			"Her biri geniş, perçinli bir pirinç yakayla bitiyor; yuvarlak, siyah bir açıklığın çevresinde çizik mavi çelik bir halka var.",
+			"Dört pürüzlü tomruk haçı taşıyor; borular arasındaki her köşede bir tomruk var.",
+			"Tomruklar altta birbirine yakın duruyor ve dışarı doğru eğiliyor."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"Bir köşeyi dönen, kısa, kalın bir metal boru; iki tomruk onu yerden yukarıda tutuyor.",
+			"Metal koyu mavi ve paslı lekeli; her ucun yakınında perçinli bir plaka var.",
+			"Her ucunda, kabartmalarla ve birbirine geçen plakalarla kaplı geniş bir pirinç yaka var; koyu, yuvarlak bir açıklığın çevresinde soluk mavi bir çelik halka bulunuyor.",
+			"İki pürüzlü tomruk V biçimi oluşturuyor, altta birbirine yakın; boru ikisinin arasında duruyor."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"Yerden dümdüz yukarı çıkan ve öne doğru kıvrılan kısa, kalın bir metal boru; açık ucu öne bakıyor.",
+			"Yerde yassı yatan, perçinlerle ve birbirine geçen plakalarla kaplı, geniş ve kalın bir pirinç halkadan yükseliyor.",
+			"Boru koyu mavi; arkasında iki perçinli plaka ve biraz pas var.",
+			"Yerdeki halkadan biraz daha küçük ikinci bir pirinç yaka açık ucu çevreliyor; yakanın içinde, çizik, soluk mavi çelikten bir kenar var."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"T biçiminde birleşen üç kısa, kalın metal boru; yatay duruyorlar ve tomruklar onları yerden yukarıda tutuyor.",
+			"Borular mavi-yeşil ve biraz ezik; düz kısımda kenarları paslı, perçinli plakalar var.",
+			"Üç ucun her birinde geniş bir pirinç yaka var; yuvarlak, siyah bir açıklığın çevresinde aşınmış mavi çelik bir halka bulunuyor.",
+			"Üç pürüzlü tomruk boruları taşıyor; altta birbirine yakın duruyorlar ve dışarı doğru eğiliyorlar."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"Üstünde büyük, kırmızı bir vana çarkı olan kısa, kalın, mavi bir boru; iki tomruk onu yerden yukarıda tutuyor.",
+			"Çark yatay duruyor ve koyu kırmızı; kalın parmaklıkları ve ortasında parlak kırmızı, parlak bir topuzu var.",
+			"Çarkın altında boru şişiyor; metali kırışık ve pas benekli.",
+			"Her ucunda, geniş, perçinli bir pirinç yaka var; yuvarlak, siyah bir açıklığın çevresinde soluk mavi çelik bir halka bulunuyor.",
+			"İki pürüzlü tomruk V biçimi oluşturuyor, altta birbirine yakın; boru ikisinin arasında duruyor."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"Kemiklerden ve ahşap direklerden yapılmış, dört ayaklı bir hayvanın kaba figürü; her ayağının yanında küçük bir ateş yanıyor.",
+			"Bacaklar kahverengi direkler, her yanda iki tane.",
+			"Her çift birbirine yaslanıyor ve tepede çaprazlanıyor; orada metal bantlar onu tutuyor, uçlarına uzun, keskin kemik dikenler sabitlenmiş.",
+			"Baş, iki çift bacağın arasında; boş göz çukurları ve ince, sarkık bir çenesi olan, uzun ve dar bir kafatası; kalın bir metal halkanın içine oturtulmuş.",
+			"Halkanın arkasında, büyük omurlardan bir omurga yere doğru kıvrılıyor; boyunca ince dikenler var.",
+			"Ateşler koyu kaselerde yanıyor; her kase, soluk gri tuğladan küçük, kare bir kaidenin üzerinde."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Yan yatmış üç ahşap fıçı bir yığın oluşturuyor; ikisi altta, biri üstte, hepsi aynı yöne bakıyor.",
+			"Kırmızımsı kahverengiler, tahta damarlarında budaklar ve girdaplar var; her birinin etrafında mavi metalden iki kalın çember bulunuyor.",
+			"Her fıçının ön ucunda soluk renkli ahşaptan pürüzlü bir kenar var; içine oturtulmuş, parlak, kabarık, koyu mavi bir disk bulunuyor.",
+			"Arka uçlar sade, koyu ahşap."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"Eğri bir tabela direği; birbirine dik açıyla bakan, ok biçimli iki tahtası var.",
+			"Tahtalar gri-kahverengi ahşap, parlak petrol mavisi metal çerçevelerin içinde, uçları sivri; her birinde bilinmeyen bir yazıyla yazılmış, koyu, kıvrımlı harflerden bir satır var.",
+			"Direğin tepesine yakın, koyu mavi bir metal yakaya sabitlenmişler.",
+			"Direk gri-kahverengi, tek bir kalın ahşap parça ve hafif S biçiminde kıvrık; dibi kırık mavi metalden ağır bir bloğa oturuyor."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"Çaprazlanmış iki ahşap direğe monte edilmiş, büyük bir kafatası; çevresinde dört küçük ateş yanıyor.",
+			"Kafatası yuvarlak, kaplumbağa gagası var; göz çukurları derin ve ince alt çenesi sonuna kadar açık sarkıyor.",
+			"Koyu metalden ağır bir halkanın içine oturtulmuş.",
+			"Halkadan, uçları soluk renkli kemikle kaplı ahşap dikenler çıkıyor, solda iki, sağda iki.",
+			"Halkanın altında kahverengi direkler X biçiminde çaprazlanıyor ve kemik uçları yere saplanmış.",
+			"Geniş omurlardan bir omurga arkada aşağı sarkıyor.",
+			"Ateşler uzun ve turuncu yanıyor; koyu kaselerde, soluk gri tuğladan kare kaidelerin üzerinde, her köşede bir tane."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"Alçak, kare bir saksıda dikenli bir bitki; ortada uzun gri sazlar ve çevrelerinde kırmızı uçlu yapraklardan bir halka var.",
+			"Sazlar sert ve sivri, bazıları dik, bazıları eğik.",
+			"Onlardan kenarları dişli dar yapraklar çıkıyor; gri, turuncu lekeli.",
+			"Alttaki halkadaki yapraklar kalın ve pürüzlü; ortası gri-mavi, uçlara doğru parlak kırmızı ve uçları aşağı kıvrılıyor.",
+			"Dikenli mavi-gri saplar kahverengi toprağın üzerinde kıvrılıyor ve saksının kenarından dışarı uzanıyor; saksı kalın, paslı metal çubuklardan yapılmış."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"Kukuletalı ve uzun cüppeli, uzun bir taş figür; omuzlarının arkasında dik duran büyük bir halka var ve halkadan kanatlar yayılıyor.",
+			"Sivri kukuletanın altında yüz yok, yalnızca karanlık ve eğik duran, parlak yeşil iki göz var.",
+			"Figürün oyma omuz plakaları ve göğsünde, gümüşi bir taş taşıyan, damla biçimli büyük bir broş var.",
+			"Cüppe yere kadar dik iniyor; üstte soluk yeşilimsi altın, aşağıda mat mavi; önünde aşağı inen siyah bir panel var.",
+			"Halka aynı soluk altın renkte; tepede açık ve iki ucu yukarı kıvrılarak ince dikenlere dönüşüyor.",
+			"Halkanın her iki yanında üç küçük kanat var; tüyleri yerine uzun, kıvrık bıçaklar taşıyorlar.",
+			"Kukuletanın üzerinde, halkanın içinde, parlak mavi bir ışık girdabı süzülüyor ve içinden bir yöne uzun, mavi bir ışın çıkıyor."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"Kalın, kavisli bir ahşap direk; kısa bir metal koldan küçük, boş bir tabela sarkıyor.",
+			"Tabelanın üstü düz, altı sivri; kalın, yeşil-mavi bir metal çerçevenin içinde sade, altın-kahverengi ahşaptan bir panel var.",
+			"Kol, direğin tepesine yakın koyu mavi bir metal yakadan çıkıyor.",
+			"Direk gri-kahverengi; dibi, aşınmış mavi metalden ağır bir bloğa oturuyor."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"İki kare payenin arasında, alçak taş bir korkuluğun kısa, düz bir parçası.",
+			"Payelerin tabanları basamaklı; mavi benekli, soluk renkli taştan geniş, düz tepeleri var.",
+			"Aralarında kalın bir tırabzan uzanıyor; iki sade, kare direğin üzerinde duruyor ve direklerin arasında boşluk var.",
+			"Direkler, sarımsı bir tonu olan alçak bir blok sırasının üzerinde duruyor.",
+			"Taşın geri kalanı gri ve deniz yeşili karışımı, kırık ve lekeli."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"Alçak taş bir korkuluğun köşesi; dik açıyla birleşen iki kısa, düz parça var.",
+			"Köşede bir kare paye, her uçta da bir tane daha duruyor; tabanları basamaklı, mavi benekli, soluk renkli taştan geniş, düz tepeleri var.",
+			"Payelerin arasında kalın tırabzanlar uzanıyor; her biri iki sade, kare direğin üzerinde duruyor ve direklerin arasında boşluk var.",
+			"Direkler, sarımsı bir tonu olan alçak bir blok sırasının üzerinde duruyor.",
+			"Taşın geri kalanı gri ve deniz yeşili karışımı, kırık ve lekeli."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"Yarasa kanatlarına benzeyen kanatları olan, büyük, mavi bir kuş; bir kayanın tepesindeki yuvada, yumurtalarının üzerine çömelmiş.",
+			"Yuva geniş, sığ ve kahverengi dallardan yapılmış; altındaki kaya gri-yeşil ve yosunlu, çevresinde daha küçük kayalar var.",
+			"Kuşun gövdesi düzensiz, koyu mavi tüylerle kaplı; arkada uzun, püsküllü bir kuyruk çıkıyor.",
+			"Başı ileri ve aşağı uzanmış; parlak mavi gözleri ve kancalı, soluk gri bir gagası var; gaga açık ve kırmızı bir ağız görünüyor.",
+			"Kanatlar, kenarları menekşe rengi, soluk mavi derili; iki yanda kavisleniyor ve yuvanın kenarının ötesine sarkıyor.",
+			"Üç benekli, soluk mavi yumurta, pençeli ayaklarının yanında yatıyor."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"Yuvarlak siyah deliklerle dolu, kahverengi topraktan uzun, pürüzlü bir koni; içinden kalın, mavi bir boru çıkıyor.",
+			"Koninin yanları derin oluklu ve birkaç pürüzlü tepeye doğru daralıyor.",
+			"Dibinde bir halka mavi metal yatıyor; üzerinde, koyu, kıvrımlı işaretlerle damgalanmış dört ağır destek var.",
+			"Boru bir yanda aşağıdan çıkıyor ve yere doğru kıvrılıyor; etrafında pirinç yakalar, üstünde parlak kırmızı bir vana çarkı var.",
+			"Koninin çevresindeki zemin koyu çamur."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"Koyu taştan, küçük, kare bir mezar; yüksek, sivri, mavi bir çatısı ve bakır kuleciklerinden var.",
+			"Çatı büyük, yuvarlak pullarla kaplı; tepesinde uzun bir bakır kulecik duruyor.",
+			"Dört daha kısa, dikenlerle çevrili kulecik, duvarların köşelerinde çatının çevresinde duruyor.",
+			"Ön iki kuleciğin arasında, boynuzlu, sivri burunlu ve yarasa kanatları açık gri taştan bir canavar, duvarın üzerinde çömelmiş.",
+			"Her duvarın ortasında, sivri, bakır-kahverengi bir kemerin içinde kapalı bir taş kapı var.",
+			"Ön ve arka kapıların iki yanında uzun, parlak kırmızı flamalar asılı.",
+			"Koyu taştan kare basamaklar her yandan yere iniyor."
+		]
+	},
+	"Tower": {
+		"text": [
+			"Gri-yeşil taştan, kısa, kalın, kare bir kule; dört yüzü de aynı ve mavi kaya levhalardan bir çatısı var.",
+			"Duvarlar büyük, çatlak bloklardan; kapı ya da pencere yok ve tepeye doğru içeri eğiliyor.",
+			"Çatının ortada kesişen iki sırtı var, bu yüzden her duvarın üstünde küçük bir tepe oluşuyor.",
+			"Kalın kahverengi kirişler her tepenin kenarını çevreliyor, aşağı ve köşelere doğru dışarı kıvrılıyor; orada koyu, kavisli destekler onları taşıyor.",
+			"Sivri çubuklu demir korkuluklar her iki sırt boyunca uzanıyor ve ortada kesişiyor."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"İki kalın direkte yükseltilmiş, geniş, ahşap bir ilan panosu; tepesinde bir sıra kırmızı diken ve her iki yanında kırmızı flamalar var.",
+			"Pano, koyu bir metal çerçevenin içinde kahverengi kalaslardan; üzerine yırtık kâğıtlar iğnelenmiş; bazılarında karalanmış çizgiler, küçük birinde kaba, siyah mürekkeple bir çizim var.",
+			"Dikenler, kenarları koyu metalle çevrili, kırmızı ahşaptan beş üçgen; en uzunu ortada.",
+			"Flamalar iki ahşap direkten sarkıyor; direkler panonun yanlarından yukarı ve dışarı eğimli, uçlarında çelik mızrak başları var.",
+			"Kâğıtların altında kalın bir ahşap çıkıntı var, direkler onun altında duruyor.",
+			"Arka yüz de aynı görünüyor, kâğıtlar dahil."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mor kumaştan ve pirinçten, dev bir mekanik şemsiye; kalın, mavi bir metal altlığın içinde dik duruyor.",
+			{
+				"storm=no": "Şemsiye kapalı ve uzun, dar bir koni oluşturuyor.",
+				"storm=yes": "Şemsiye tamamen açık ve altlıktan çok daha geniş, geniş, mor bir kubbe oluşturuyor."
+			},
+			{
+				"storm=no": "Ağır, eklemli pirinç iskeletler kumaşın dışında aşağı katlanmış; kumaş altta mor pililer halinde kabarıyor.",
+				"storm=yes": "Ağır, eklemli pirinç iskeletler kumaşın dışında tepeden aşağı iniyor; ince, kancalı uçları sivri kenarın ötesine uzanıyor."
+			},
+			"Kumaşın altında kısa bir pirinç sırık altlığın içine iniyor; altlık, tepesinde pirinç bir yaka ve dibinde pirinç bir kenarı olan, koyu mavi, pürüzsüz bir silin."
+		]
+	},
+	"Wall": {
+		"text": [
+			"Kalın, yüksek bir taş duvarın kısa bir parçası; tepesinde kendine ait dar bir çatı var.",
+			"Duvar büyük, çatlak, gri-yeşil bloklardan yapılmış; her ucunda, yere doğru genişleyen daha kalın bir paye var.",
+			"Çatı, ağır kahverengi kirişlerle çerçevelenmiş mavi kaya levhalardan; iki yana eğimli iniyor ve altta duvarın ötesine doğru dışarı kıvrılıyor.",
+			"Payelerdeki koyu, kavisli destekler çatının kenarlarını taşıyor.",
+			"Sivri çubuklu demir bir korkuluk çatının tepesinde uzanıyor."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"Kalın, yüksek bir taş duvarın köşesi; tepesinde, onunla birlikte dönen dar bir çatı var.",
+			"Duvar büyük, çatlak, gri-yeşil bloklardan yapılmış ve altta üsttekinden daha geniş.",
+			"Köşenin dış tarafında duvarın orta kısmı biraz geride duruyor.",
+			"Çatı, ağır kahverengi kirişlerle çerçevelenmiş mavi kaya levhalardan; eğimleri altta duvarın ötesine doğru dışarı kıvrılıyor.",
+			"Duvardaki koyu, kavisli destekler çatının kenarlarını taşıyor.",
+			"Sivri çubuklu demir bir korkuluk çatının tepesinde uzanıyor ve dik açıyla dönüyor."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Üç ahşap fıçı birbirine yakın duruyor; üstleri açık ve neredeyse ağzına kadar su dolu.",
+			"Su parlak turkuaz renkte, yüzeyinde her yerde küçük halkalar var.",
+			"Fıçılar koyu kahverengi, tahta damarlarında budaklar ve girdaplar var; kalın kenarları açık renkli ve kıymıklı.",
+			"Her fıçının etrafında ezik mavi metalden iki ağır çember var."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"Soluk renkli, yosunlu taştan yuvarlak, açık bir tapınak; çatısında parlak mavi bir havuz, altında zeminde bir havuz daha var.",
+			"Çatıdaki havuzun çevresinde alçak bir taş korkuluk var; korkuluğun dışında çatı, geniş ve dairesel basamaklarla aşağı iniyor.",
+			"Suyun içinde beyaz ışık dönüyor.",
+			"Bir sütun halkası çatıyı taşıyor; sütunlar üstte çıplak gri taş, altta koyu maviye boyalı.",
+			"Sütunların arasında duvar yok.",
+			"Alttaki havuz zeminin ortasını dolduruyor ve aynı açık mavi renkte parlıyor.",
+			"Yosundan yeşilleşmiş daha fazla dairesel basamak, yere iniyor."
+		]
+	},
+	"Well": {
+		"text": [
+			"Dik, kırmızı bir çatının altında, yuvarlak taş bir kuyu; çevresinde bitkiler büyüyor.",
+			"Kuyunun iki yanında birer tane olmak üzere, iki kalın ve eğri ağaç gövdesi çatıyı taşıyor.",
+			"Çatıda kalın, düzensiz kırmızı padavralar var, üzerlerinde sarı-yeşil yosun çizgileri görünüyor; tepede uzun bir kiriş uzanıyor ve iki ucunda sivri bir uca kadar yukarı kıvrılıyor.",
+			"Çatının bir ucunda, kısa bir kirişten parlayan turuncu camlı bir fener sarkıyor.",
+			"Gövdelerin arasında dört kollu bir kolu olan ahşap bir makara var; makaradan kuyunun içine bir ip sarkıyor.",
+			"Kuyu mavi taştan yapılmış, etrafında iki ahşap çember var.",
+			"Yapraklı sarmaşıklar kenarından sarkıyor, dibinde eğrelti otları büyüyor; zemin, mavi kaldırım taşlarından yuvarlak bir alan."
+		]
+	}
+}

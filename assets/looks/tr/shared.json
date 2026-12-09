@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Direkler üzerine kalas döşemelerle kurulmuş, metal bağlantılarla sabitlenmiş, boş bir ahşap iskele; çevresinde toz kabarıyor.",
+				"site=middle": "Direkler üzerine kalas döşemelerle kurulmuş, metal bağlantılarla sabitlenmiş, yüksek bir ahşap iskele; içinde, yarısı toprağa gömülü bir bina yerden yükseliyor.",
+				"site=late": "Duvarların çevresinde alçak bir ahşap iskele duruyor."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Binanın üzerinde, parlak yeşil yapraklardan bir halkanın içinde duran, kapalı, gri-mavi bir tomurcuk büyüyor.",
+				"cysts=many&storm=no": "Binanın üzerinde, her biri parlak yeşil yapraklardan bir halkanın içinde duran, kapalı, gri-mavi tomurcuklar büyüyor.",
+				"cysts=one&storm=yes": "Binanın üzerinde dev, açık bir çiçek büyüyor; çiçeğin yaprakları soluk mor, uçları koyu mavi ve kırmızı ile turkuaz lekeler taşıyor.",
+				"cysts=many&storm=yes": "Binanın üzerinde dev, açık çiçekler büyüyor; çiçeklerin yaprakları soluk mor, uçları koyu mavi ve kırmızı ile turkuaz lekeler taşıyor."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Kalın, koyu deniz mavisi-yeşili bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Bay&season=Clearance": "Kalın, açık deniz mavisi-yeşili bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Bay&season=Storm": "Kalın, koyu lacivert bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Cave&season=Drizzle": "Kalın, çelik mavisi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Cave&season=Clearance": "Kalın, soluk grimsi mavi, neredeyse beyaz bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Cave&season=Storm": "Kalın, koyu mavi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Coral Forest&season=Drizzle": "Kalın, mor-mavi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor; sisin içinde daha açık mavi lekeler var.",
+				"biome=Coral Forest&season=Clearance": "Kalın, eflatuna yakın mor bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Coral Forest&season=Storm": "Kalın, koyu mavi-mor bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Kalın, koyu lacivert bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Kalın, açık deniz mavisi-mavi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Kalın, koyu kraliyet mavisi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Moorlands&season=Drizzle": "Kalın, soluk gök mavisi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Moorlands&season=Clearance": "Kalın, çok soluk, beyazımsı mavi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Moorlands&season=Storm": "Kalın, orta tonda mavi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Poro Biome&season=Drizzle": "Kalın, deniz yeşili bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Poro Biome&season=Clearance": "Kalın, parlak deniz mavisi-yeşili bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Poro Biome&season=Storm": "Kalın, koyu deniz mavisi-yeşili bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor; sis kenarlara doğru laciverte dönüyor.",
+				"biome=Royal Woodlands&season=Drizzle": "Kalın, mavi-gri bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Royal Woodlands&season=Clearance": "Kalın, soluk gri, hafif lila tonlu bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Royal Woodlands&season=Storm": "Kalın, koyu mavi, hafif mor tonlu bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Sealed Biome&season=Drizzle": "Kalın, parlak mavi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor; sisin içinde daha açık renkli bantlar var.",
+				"biome=Sealed Biome&season=Clearance": "Kalın, loş mor bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Sealed Biome&season=Storm": "Kalın, çok koyu lacivert, neredeyse siyah bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Wasteland&season=Drizzle": "Kalın, tozlu açık kahverengi bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Wasteland&season=Clearance": "Kalın, hardal sarısına yakın, altın rengi koyu sarı bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=Wasteland&season=Storm": "Kalın, mat koyu kahverengi, hafif devetüyü-mor tonlu bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
+				"biome=The Marshlands&season=Drizzle": "Soluk mavi-gri ipliklerden oluşan bir ağ, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor. Ağın altında zemin koyu, neredeyse siyah bir mavi ve boşluklardan pas turuncusu görünüyor.",
+				"biome=The Marshlands&season=Clearance": "Soluk renkli ipliklerden oluşan bir ağ, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor. Ağın altında zemin çivit mavisi ve boşluklardan soluk bir pas turuncusu görünüyor.",
+				"biome=The Marshlands&season=Storm": "Soluk mavi-gri ipliklerden oluşan bir ağ, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor. Ağın altında zemin koyu laciver ve boşluklardan yalnızca biraz pas turuncusu görünüyor.",
+				"biome=other": "Kalın bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Sisin yüzeyi pürüzsüz; üzerinde uzun, eğik bantlar halinde belli belirsiz koyu çizgiler uzanıyor.",
+				"biome=Cursed Royal Woodlands": "Sisin yüzeyi boyunca uzun, eğik bantlar halinde çok sayıda koyu, neredeyse siyah çizgi uzanıyor.",
+				"biome=Moorlands": "Sisin yüzeyi pürüzsüz; üzerinde yumuşak, koyu bulut lekeleri sürükleniyor."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Altındaki zeminden hiçbir şey görünmez."
+			},
+			{
+				"marker=dangerous": "Açıklığın ortasının üzerinde, bir canavarın soluk renkli kemik kafatası havada duruyor; kafatası önden görünüyor; burnu uzun ve dar, dişleri açık. Başından iki yana iki büyük, koyu kahverengi boynuz kıvrılıyor; boynuzlar sıkı sarmallarla bitiyor ve üzerlerinde küçük dikenler var.",
+				"marker=forbidden": "Açıklığın ortasının üzerinde, sivri kulaklı bir kurt başı biçiminde, siyah ve dikenli bir kalkan havada duruyor; kenarında kırmızı bir ışıltı var. Kalkanın üzerinde, hırlayan bir canavarın soluk renkli kemik kafatası var; gözleri parlayan kırmızı, alnında aşağı inen koyu bir çatlak var ve ardına kadar açık çenesi uzun köpek dişleriyle dolu.",
+				"marker=none&info=yes": "Açıklığın ortasının üzerinde, koyu kenarlı, üzerinde siyah bir i harfi olan küçük, turuncu bir elmas şekli havada duruyor."
+			},
+			{
+				"marker=dangerous&info=yes": "Sağ boynuzun ucunun yanında, koyu kenarlı, üzerinde siyah bir i harfi olan küçük, turuncu bir elmas şekli var.",
+				"marker=forbidden&info=yes": "Kalkanın sağ üst tarafında, koyu kenarlı, üzerinde siyah bir i harfi olan küçük, turuncu bir elmas şekli var."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Koyu mavi fırtına bulutları, lacivert ve arduvaz grisi yoğun, dönen katmanlar halinde araziyi kaplıyor.",
+			"Bulutların içinden ince yağmur çizgileri düşüyor ve üzerlerinde birkaç belli belirsiz, koyu zikzak çizgi uzanıyor.",
+			"Aşağıdaki arazinin hiçbir yeri görünmez.",
+			{
+				"marker=object": "Bulutların üzerinde altın renkli bir soru işareti havada duruyor."
+			}
+		]
+	}
+}

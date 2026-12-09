@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, parlak yeşil bir rün; ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, parlak yeşil bir rün; bulutların üzerinde dik halde havada duruyor."
+			},
+			"Rünün sol yarısı, kenarları tırtıklı, sağa doğru açık, kalın bir hilal.",
+			"Hilalin tepesinde künt bir uç var ve alt ucu sağa doğru daralıyor.",
+			"Hilalin üst kısmından sağa doğru bir kol uzanıyor ve yolda biraz çöküyor.",
+			"Kolun ucunda kol yukarı dönüp ince, kavisli bir kancaya dönüşüyor.",
+			"Kolun altında, hilalin alt ucunun sağında, ayrı duran küçük bir elmas şekli havada duruyor.",
+			"Rünün çevresinde yeşil ışık parlıyor.",
+			"Rünün arkasında ince yeşil çizgilerden oluşan sihirli bir daire duruyor.",
+			"Çevresinde küçük yeşil kıvılcımlar uçuşuyor ve rünün üzerinden dosdoğru yukarı, soluk, açık yeşil bir ışık sütunu yükseliyor."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, parlak camgöbeği bir rün; ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, parlak camgöbeği bir rün; bulutların üzerinde dik halde havada duruyor."
+			},
+			"Rün, kenarında kancalı uçlar olan, geniş ve düzensiz bir biçim.",
+			"Sol tarafta, tepede büyük bir kanca aşağı kıvrılıyor, altında daha küçük bir kanca çıkıyor ve en altta geniş bir uç dışarı çıkıyor.",
+			"Sağda kalın bir kol, aşağı dönen iki uçla bitiyor.",
+			"Sağ alt tarafa büyük, yuvarlak bir çentik oyulmuş.",
+			"Çentiğin altında rün, en altta keskin bir köşeyle ve sağa doğru uzun bir uçla bitiyor.",
+			"Çevresindeki ışıltı koyu mavi.",
+			"Rünün arkasında ince mavi çizgilerden oluşan sihirli bir daire duruyor."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, parlak mavi bir rün; kalın, kırık bir halka biçiminde, ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, parlak mavi bir rün; kalın, kırık bir halka biçiminde, bulutların üzerinde dik halde havada duruyor."
+			},
+			"Halkanın dış tarafında beş köşe var ve çoğu keskin uçlar halinde dışarı çıkıyor.",
+			"Halka sağda açık; orada iki ucu ince noktalara daralıyor ve neredeyse birbirine değer.",
+			"Ortadaki boşluğun kenarı düzensiz ve mor ışıkla dolu.",
+			"Rün tepede camgöbeği ve en alt noktada mora dönüyor; çevresindeki ışıltı mor.",
+			"Rünün arkasında ince mavi çizgilerden oluşan sihirli bir daire duruyor."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, parlak kırmızı bir rün; iki kolu yukarı kalkmış bir kadeh biçiminde, ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, parlak kırmızı bir rün; iki kolu yukarı kalkmış bir kadeh biçiminde, bulutların üzerinde dik halde havada duruyor."
+			},
+			"Kadeh geniş ve ağır; dış tarafında keskin uçlar var.",
+			"Sol kol kavisli bir boynuzla, sağ kol geniş, sivri bir bıçakla bitiyor.",
+			"Kolların arasındaki boşlukta üç küçük nokta havada duruyor; kadehin sağ alt tarafında ayrı, sivri bir parça yatıyor.",
+			"Boynuz ve bıçak düz kırmızı; kadeh ise saydam ve çevresi parlak kırmızı çizgili.",
+			"Rünün çevresini loş, kırmızı bir pus sarıyor.",
+			"Rünün arkasında ince kırmızı çizgilerden oluşan sihirli bir daire duruyor."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, parlak eflatun bir rün; iki boynuzlu, kalın bir kemer biçiminde, ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, parlak eflatun bir rün; iki boynuzlu, kalın bir kemer biçiminde, bulutların üzerinde dik halde havada duruyor."
+			},
+			"Boynuzlar keskin ve dosdoğru yukarı bakıyor; kemerin her yanından bir tane çıkıyor ve soldaki daha uzun.",
+			"Kemerin sol ayağı uzun ve geniş, sivri bir tabanı var. Sağ ayak kısa ve sivriye daralıyor.",
+			"Kemerin altındaki boşlukta, ayrı bir kıvrım havada duruyor; üstte ince, altta kalın ve yuvarlak.",
+			"Rünün kenarları boyunca ikinci, daha soluk bir çizgi var; çevresindeki ışıltı koyu mavimsi mor.",
+			"Rünün arkasında ince mor çizgilerden oluşan sihirli bir daire duruyor."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, gümüşi beyaz bir rün; kaba bir kalp biçiminde, ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, gümüşi beyaz bir rün; kaba bir kalp biçiminde, bulutların üzerinde dik halde havada duruyor."
+			},
+			"Kalp kalın bir bant; altta sivri ve üstte açık.",
+			"İki üst köşesi keskin uçlar halinde dışarı çıkıyor ve sağdaki soldakinden daha yüksek.",
+			"Bu köşelerden bandın uçları içeri dönüyor, uzun, ince uçlara daralıyor ve aralarında küçük bir boşluk kalacak şekilde birbirine doğru eğiliyor.",
+			"Rünün çevresindeki ışıltı güçlü bir kızıl pembe ve kalbin içinde en parlak.",
+			"Rünün arkasında ince soluk pembe çizgilerden oluşan sihirli bir daire duruyor."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, parlak sarı bir rün; kalın bir kemer biçiminde, ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, parlak sarı bir rün; kalın bir kemer biçiminde, bulutların üzerinde dik halde havada duruyor."
+			},
+			"Kemerin üst kısmı ve sağ yanı boyunca büyük, keskin uçlar dışarı çıkıyor.",
+			"Sol ayak ince, tırtıklı ve bir uçla bitiyor.",
+			"Sağ ayak geniş ve yuvarlak; sağ altta keskin bir uca doğru kıvrılıyor.",
+			"Sol üstte, üç köşeli, ayrı duran küçük bir parça havada duruyor.",
+			"Rünün çevresindeki hava turuncu ve koyu kırmızı parlıyor.",
+			"Rünün arkasında ince altın rengi çizgilerden oluşan sihirli bir daire duruyor."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Dev, parlak beyaz bir rün; kapı geçidi biçiminde, ince altın-bronz kenarlı, siyah, altı köşeli bir çerçevenin üzerinde dik halde havada duruyor ve çerçevenin içinde arazi görünüyor.",
+				"fog=yes": "Dev, parlak beyaz bir rün; kapı geçidi biçiminde, bulutların üzerinde dik halde havada duruyor."
+			},
+			"İki uzun ayağı var; her biri altta keskin bir uca daralıyor.",
+			"Kalın bir kiriş onları tepede birleştirir ve ortada biraz çöküyor.",
+			"Kirişin uçları ayakların ötesine uzanıyor ve yukarı dönüp boynuzlara dönüşüyor; sağdaki soldakinden daha yüksek ve daha kalın.",
+			"Rünün kenarları soluk mavi ve çevresini mavimsi yeşil bir ışıltı sarıyor.",
+			"Rünün arkasında ince gri-beyaz çizgilerden oluşan sihirli bir daire duruyor."
+		]
+	}
+}

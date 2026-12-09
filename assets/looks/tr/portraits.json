@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"Başlıklı bir kadının önden görülen yüzü; yarısı güzel, yarısı biçimsizdir.",
+			"Sol yarıda pürüzsüz, açık tenli bir cilt, pembe bir yanak ve kırmızı çerçeveli menekşe mavisi bir göz vardır; yanında bakır renkli saç dalgaları durur.",
+			"Sağ yanda et mavimsi gridir ve çarpıktır.",
+			"Göz kapağı olmayan şişkin bir göz, kalın, kırışık bir sap üzerinde dışarı fırlar; sarımsı beyazdır ve küçük kırmızı bir gözbebeği vardır.",
+			"Bu gözün altında, ince, iğne gibi sivri dişlerden oluşan bir sıra yanağını yarar.",
+			"Üst dudağı kırmızı, alt dudağı parlak mavidir ve ağız çarpık tarafa doğru eğri çekilmiştir.",
+			"Mat mor bir başlık giyer ve omzunun yanında soluk mavi bir dokunaç yukarı kıvrılır."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Mavi başlıklı, çok yakından görünen bir yüz; burnun ve ağzın üzerinde metal bir maske vardır ve izleyiciye yandan bakar.",
+			"Başlığın kenarı altın rengidir ve derin kavisler halinde kesilmiştir; kavisler gözün yanında keskin bir uçta birleşir.",
+			"Yüz biçimce insana benzer; pürüzsüz gri-mor bir cildi ve ağır, koyu bir kaşı vardır.",
+			"Yalnızca bir göz görünür; parlak kırmızıdır, siyah bir kenarı vardır ve bakışı soğuk ve dikkatlidir.",
+			"Maske koyu metaldendir ve kama biçimindedir; önünden aşağı keskin bir çıkıntı iner ve alt kenarından iki uzun çelik köpek dişi sarkar.",
+			"Parlak mavi saç alnın üzerine düşer ve maskenin yanında bukleler halinde sarkar."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Neredeyse insana benzeyen yüzlü, mavi başlıklı ve metal maskeli bir yarasa; uzun kolları fırtınalı kırmızı bir gökyüzünün önünde iki yana açıktır.",
+			"Yarasa soldadır ve izleyiciye yandan bakar.",
+			"Cildi gri-mordur ve görünen tek göz parlak kırmızıdır.",
+			"Sivri maske burnu ve ağzı örter ve iki uzun köpek dişi vardır.",
+			"Başlığın kenarı altın rengidir ve alnın üzerinde kavisli altın bir gaga vardır.",
+			"Başlığın yanında dışı gri, içi kırmızı büyük bir kulak dik durur ve mavi saç tutamları rüzgârda ondan dışarı savrulur.",
+			"Göğsü altın bir zırh kaplar ve zırhın içine parlayan turuncu-kırmızı bir top yerleştirilmiştir.",
+			"Kollar çıplak ve soluk gridir; sağa doğru yukarı uzanan koldan koyu kırmızı kanat derisi sarkar."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"Koyu yeşil bir başlığın altında yaşlı bir kunduzun yüzü, çok yakından görünür.",
+			"Cildi kırmızımsı kahverengi ve derin çizgilidir; küçük, koyu, yarı kapalı gözlerinin altında torbalar vardır.",
+			"Kalın kaşları eşit olmayacak biçimde çatılmıştır ve ona kuşkulu bir bakış verir.",
+			"Yüzünün ortasında büyük, yuvarlak, parlak, mavimsi siyah bir burun vardır.",
+			"Kalın beyaz bir bıyık iki yana yayılır ve bir ucu yukarı kıvrıktır.",
+			"Bıyığın altında koyu renkli bir alt dudak ve dolgun beyaz bir sakal vardır.",
+			"Ağzının köşesinde bir pipoyu ince sarı sapından tutar."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Büyük, koyu yeşil bir başlıkta, loş mavi ışıkta pipo içen yaşlı bir kunduz.",
+			"Soldadır, başı bir yana eğiktir ve izleyiciye kuşkuyla bakar.",
+			"Yüzü kırmızımsı kahverengi ve kırışıktır; kalın kaşların altında küçük, kısık gözleri ve yuvarlak, parlak, mavimsi siyah bir burnu vardır.",
+			"Bir ucu yukarı kıvrık geniş beyaz bir bıyığı ve dolgun beyaz bir sakalı vardır.",
+			"Yüzünün sağında, kalın kahverengi eli piposunu tutar.",
+			"Pipoda sarı ahşaptan kalın bir hazne ve ağzının köşesine uzanan uzun bir sap vardır.",
+			"Sıcak ışık yanaklarına ve parmak eklemlerine düşer ve resmin sağ tarafı siyaha karışır."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"Dev bir böceğin önden görülen yüzü; sert, parlatılmış, ten renkli bir kabukla kaplıdır ve gözleri parlak kırmızıdır.",
+			"Kabuk üstte geniştir ve altta küt bir burna doğru daralır.",
+			"Her yan üstte uzun bir sivri uca yükselir ve uçların arasında, koyu kırmızı, benekli etle dolu derin bir çentik vardır.",
+			"Gözlerin gözbebekleri yarıktır ve buruna doğru aşağı eğiktir, bu yüzden yüz kızgın görünür.",
+			"İki büyük, kavisli siyah kıskaç yanakların altından sarkar ve uçları çenenin altında çaprazlanır.",
+			"Arkadaki gölgelerde kalın, çıkıntılı, kahverengi bir gövde görünür."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"Bir tilkinin çok yakından ve önden görülen yüzü; gözleri gözbebeksiz, parlayan mavidir.",
+			"Tüyleri ortada sarı-altın, yanaklarda koyu turuncudur ve alında yaprak biçimli tutamlar halinde büyür.",
+			"Yüzün bir kısmı ahşaptandır.",
+			"Sağdaki gözün altında cilt siyah, kırışık kabuktur ve üstünde gri bir kök alnın üzerinden yukarı uzanır.",
+			"Burun koyu petrol mavisidir ve burun deliklerinin içinde mavi ışık vardır.",
+			"Altında ağız asık bir biçimde aşağı kıvrılır ve kenarlarında küçük dişler vardır.",
+			"Çeneden ve kulaklardan gri, dikenli kancalar dışarı kıvrılır."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"Koyu mavi bir ormanda, tam karşıya bakan, parlayan mavi gözlü bir tilkinin başı ve omuzları.",
+			"Turuncu ve altın renkli tüyler yüzünün çevresinde sivri uçlar halinde dışarı çıkar ve kaşların üzerinde yaprak biçimli tutamlar vardır.",
+			"Sağdaki gözün altında cilt siyah, kırışık kabuktur ve üstünde eğri büğrü bir kök alnın üzerinden yukarı uzanır.",
+			"Burun deliklerinde mavi ışık parlar ve aşağıdaki ağız asık bir biçimde aşağı kıvrılır.",
+			"Yanaklardan koyu kancalar ve sarmaşık telleri dışarı kıvrılır.",
+			"Çenenin altında soluk tüylerden bir leke vardır ve her omuzdan büyük, çıkıntılı, gri bir boynuz dışa doğru sivri bir uca kıvrılır.",
+			"Tilkinin arkasında, iki yanda, eğri ağaç gövdeleri mavi sise karışır."
+		]
+	},
+	"Frog": {
+		"text": [
+			"Büyük yeşil bir kurbağanın yakından ve yandan görülen başı ve omzu; sağa bakar.",
+			"Sakin ve kendinden çok memnun görünür.",
+			"Gözü turuncu-kırmızıdır ve koyu bir gözbebeği vardır; mavimsi siyah cilt kıvrımlarının içine derin yerleşmiştir.",
+			"Gözün üstünden kalın bir boynuz dümdüz geriye bakar; dipte yeşil, sonra sarı, sonra turuncudur; arkasında ikinci bir boynuzun kırmızı ucu görünür.",
+			"Uzun ağız hafif bir gülümsemeyle kıvrılır ve içindeki kırmızıyı gösterecek kadar açıktır.",
+			"Ağzın altında devasa, soluk bir gerdan birçok ağır kıvrım halinde sarkar.",
+			"Altındaki omuz parlak yeşildir ve daha koyu benekleri vardır.",
+			"Arka plan düz krem rengidir."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Şiddetli yağmurda, yandan görülen, arkasında gri dağlar olan dev boynuzlu bir kurbağa.",
+			"Kurbağa soldadır, sağa bakar, çenesi yukarıdadır ve sakin, gururlu bir bakışı vardır.",
+			"Boynuzları gözlerin üstünden geriye bakar; dipte yeşil, sonra sarı, turuncu ve kırmızıdır.",
+			"Göz parlak kırmızıdır, koyu, kırışık göz kapakları vardır ve uzun, soluk ağız belli belirsiz, kendini beğenmiş bir gülümsemeyle kıvrılır.",
+			"Ağzın altında beyaz gerdan kalın kıvrımlar halinde, büyük kasları olan benekli yeşil bir omuza kadar sarkar.",
+			"Geniş sırt kayrak mavisidir.",
+			"Yağmur çizgileri koyu mavi bir gökyüzünü keser ve sağdaki tırtıklı dağlar gölgeye karışır."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"Gökyüzü mavisi tenli genç bir kadının çok yakından görülen yüzü; kehribar renkli gözlerle aşağı bakar.",
+			"Uzak ve biraz üzgün görünür.",
+			"Gözlerinin çevresindeki cilt siyahtır ve gözlerin altından burnunun köprüsü boyunca tırtıklı beyaz tüylerden bir bant geçer.",
+			"Daha küçük tüyler alnına ve yanaklarına yatık durur.",
+			"Burnunun ucu kahverengidir ve dudakları üstte koyu, altta pembedir.",
+			"Gevşek gümüş-gri saç, başlığın soluk kenarının altında yüzünün çevresine ve bir kaşının üzerine düşer."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Mavi tenli, büyük krem renkli bir başlık giyen, soğuk ve üzgün bir ifadeyle izleyiciye aşağı bakan bir kadın.",
+			"Gözleri kehribar renklidir ve çevrelerindeki cilt siyahtır; beyaz tüyler gözlerin altından burnuna ve yanaklarına yayılır.",
+			"Burnunun ucu kahverengi, dudakları pembedir ve dalgalı gümüş saç yüzünün iki yanından sarkar.",
+			"Başlığın astarı altın-ten rengindedir.",
+			"Önü başının üzerinde çok ileri uzanır, uzun bir uç oluşturur ve uç aşağı doğru bükülür.",
+			"Soluk tüyler omuzlarını kaplar ve uzun siyah tüyler arkasında yukarı doğru dikilir.",
+			"Gökyüzü fırtınalı mor ve mavidir ve sağda siyaha karışır."
+		]
+	},
+	"Human": {
+		"text": [
+			"Sarı yağmurluk başlıklı soluk tenli genç bir kadının yakından görülen yüzü; izleyiciye yandan bakar.",
+			"Yorgun görünür ama korkmuş değildir.",
+			"Ağır göz kapakları, altında gölgeler olan koyu kahverengi gözleri ve biraz pembe, uzun bir burnu vardır.",
+			"Kalın siyah kaşlarından biri hafifçe kalkıktır ve küçük, pembe ağzı kapalıdır.",
+			"Nemli siyah saç, dalgalı tutamlar halinde yüzünün iki yanından sarkar.",
+			"Başlık eskimiştir ve buruşuktur, bir dikişin boyunca kaba dikişler vardır.",
+			"Arkasında, sırtında taşıdığı büyük ahşap bir kabuğun koyu kırmızımsı kahverengi içi kıvrılır."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Sarı yağmurluk giyen, sırtında büyük ahşap bir kabuk olan, loş ve sisli bir ormandaki genç bir kadın.",
+			"Soldadır ve başlığının altından yorgun ve sakin bir şekilde izleyiciye bakar.",
+			"Cildi solgundur, burnu uzun ve biraz pembedir ve kahverengi gözlerinin altında gölgeler vardır.",
+			"Islak siyah saç tutamları geniş, yukarı kıvrık bir yakanın üzerine sarkar.",
+			"Yağmurluk buruşuk ve parlaktır ve başlıkta kaba dikişlerden bir dikiş yeri vardır.",
+			"Omzundan geçen kalın, koyu bir deri kayış kabuğu tutar ve kabuğun kırmızımsı kahverengi içi arkasında başının üzerine kadar kıvrılır.",
+			"Sağda, bulanık ağaç gövdelerinin arasından mavimsi yeşil ışık parlar."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"Geniş, koyu kahverengi bir şapka giyen bir kertenkelenin yandan görülen başı; çenesi açıktır.",
+			"Küçük, soluk gözü ağır, kızgın bir kaşın altından öfkeyle bakar.",
+			"Burnun uzun üst kısmı kırışık kahverengi deridir ve ucunun üzerinde pürüzsüz sarı bir plaka vardır.",
+			"Ağzın kenarlarında küçük, sivri dişlerden sıralar uzanır.",
+			"Alt çene soluk ve etlidir, yanağında kalın bir kas vardır ve çeneden ince siyah bir sakal ıslak bir uç halinde sarkar.",
+			"Boynu uzundur ve derin çizgileri vardır.",
+			"Kayrak grisi bir gökyüzünün önünde eğik yağmur yağar."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"Gece şiddetli yağmurda, kocaman, yuvarlak, koyu kahverengi bir şapka giyen, sakallı yaşlı bir kertenkelenin başı.",
+			"Soldadır, yandan görülür ve uzun burnu sağa bakar.",
+			"Cildi kahverengi ve deri gibidir; küçük, öfkeli bir gözün çevresinde kıvrımlar vardır ve burnun ucunu pürüzsüz sarı bir plaka kaplar.",
+			"Çene açıktır ve küçük sivri dişlerden sıralar vardır, bazıları kahverengiye boyanmıştır.",
+			"Alt çene beyazdır ve altında tırtıklı siyah bir sakal vardır; gerdan pembemsi gri ve derin kırışıktır.",
+			"Siyah saç boynun arkasından sarkar.",
+			"Resmin sağ tarafı boş, koyu gri gökyüzüdür."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"Çok yaşlı, uzun saçlı bir yaratığın başı; kırışık, neredeyse insana benzeyen bir yüzü ve ornitorenkinki gibi geniş, düz bir gagası vardır.",
+			"Sağa bakar ve kaşlarını çatar.",
+			"Gaga mavimsi gridir, ucu karedir ve her yanı kıvrılan sarmallarla oyulmuştur.",
+			"Üstünde gevşek, pembemsi cilt alnın üzerinde ve görünen tek gözün çevresinde derin kıvrımlar halinde sarkar.",
+			"O göz tırtıklı siyah bir kaşın altında parlak turkuaz parlar.",
+			"Gri-kahverengi çizgili uzun, koyu saç yüzün çevresinde sarkar ve gaganın altında kalın, kabarık gri bir sakal büyür.",
+			"Arka plan düz, sisli bir gridir."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Gözleri olmayan, çok geniş sırıtışlı, kalın kırmızı tüylerle çevrili, büyük, yuvarlak, kel bir baş.",
+			"Cildi ten rengindedir ve deri gibidir; çatlaklar ve küçük çıkıntılarla kaplıdır, mavimsi gölgeleri vardır.",
+			"Bir gözün olması gereken yerde cilt büyük bir sarmal biçiminde kabarıktır.",
+			"Onun altında dev bir ağız vardır; başın boyunca uzanan ve bir ucunda yukarı dönen eğri bir yarıktır.",
+			"İçinde birbirine sıkışmış, çok sayıda düzensiz sarı diş vardır ve üstünde kalın, mavimsi gri bir alt dudak durur.",
+			"Baş öne eğiktir ve sırıtış sinsidir."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"Dumanlı kırmızı bir ışıkta, yarı ejderha bir adamın başı.",
+			"Başı aşağıdadır ve hafifçe gülümser, kendinden emin ve acımasızdır.",
+			"Saçının yerini kalın, sivri, üst üste binen pullar kaplar; çelik mavisidirler ve kenarları pas rengindedir.",
+			"Kaşlarının üzerinde tırtıklı uçlar halinde dikilirler ve gözlerinin arasından burnunun ucuna kadar bir sırt oluştururlar.",
+			"Gözleri turuncu parlar.",
+			"Pulların altında yüzü insandır, soluk ve inceidir; yüksek elmacık kemikleri, ince dudakları ve güçlü bir çenesi vardır.",
+			"Çene boyunca birkaç küçük mavi pul büyür."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"Soğuk mavi bir gökyüzünün önünde yukarı kaldırılmış, iri, yaşlı bir morjun başı.",
+			"Burnunun üzerinden aşağı bakar, sert ve gururludur.",
+			"Küçük gözleri kalın beyaz bir kaşın altında soluk mavi parlar ve başının üstünü kısa, sert beyaz kıllar kaplar.",
+			"İki kalın uzun diş üst dudağından resmin alt kenarının ötesine sarkar ve ışık düştüğü yerde soluk altın rengindedir.",
+			"Kocaman yanaklarında bıyıklar ve eski yara izleri vardır ve burnundan altın bir halka geçer.",
+			"Boynunun derisi koyu mavimsi gridir ve ağır kıvrımlar halinde, mat bronz zırhın kavisli kenarlarının üzerinde sarkar."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"Küçük, yuvarlak gözlükler takan, hafif bir hoşnutsuzlukla sağa bakan parlak yeşil bir kurbağanın başı.",
+			"Gözlük burnunun üzerinde alçakta durur ve gözlerin arasından yukarı bir deri kayış çıkar.",
+			"Camları bulanıktır ve biri çatlaktır.",
+			"Çatlak camın arkasında, ama onun örtmediği yerde, dik siyah gözbebekli ve kalın koyu göz kapaklı büyük kırmızı bir göz vardır.",
+			"Gözlerin üzerinde, kenarları tırtıklı kırmızı iki uzun, sivri boynuz yükselir ve birinin iç yüzü koyu mavidir.",
+			"Geniş ağız sıkıca kapalıdır ve alt dudak ile gerdan tuğla kırmızısıdır.",
+			"Boynunun çevresinde beyaz bir yaka vardır.",
+			"Arka plan koyu yeşildir."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"Çok büyük bir şapka giyen, bir gözünün üzerinde mekanik bir gözlük camı olan sakallı bir adamın yüzü.",
+			"Sakin ve biraz kuşkulu görünür.",
+			"Şapka kalın, tümsekli ve sarımsı kahverengidir ve siperi resmin üst kısmının tamamını doldurur.",
+			"Altında turuncu-kırmızı bir başlık giyer.",
+			"Yüzünde hafif çizgiler, kırpılmış bir bıyık ve çenede griye dönen kısa, koyu bir sakal vardır.",
+			"Kahverengi bir gözü, dikdörtgen siyah bir gözlüğün yarısından bakar.",
+			"Öbür camın yerinde, ucunda parlayan kırmızı-turuncu bir cam olan kısa bir çelik tüp vardır ve alnından yukarı çıkan bir deri kayışla tutulur."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"Yandan görülen, sağa bakan, mavimsi siyah bir kuzgunun başı; tek bir gözü parlayan turuncudur.",
+			"Gaga uzun ve ağırdır ve aşağı doğru kıvrılıp sivri bir uçta biter.",
+			"Gözün üstünde, kenarları gümüş rengi tüyler geriye doğru kıvrılır.",
+			"Gözün çevresinde ve altında yüz pürüzsüz, mavimsi siyah plakalarla kaplıdır ve daha fazla plaka gerdan boyunca uzun çıkıntılar halinde iner.",
+			"Gözün arkasında, kalın siyah tüylerden geriye doğru çıkan uzun, sivri, gri-mor bir kulak vardır.",
+			"Gövde karanlıkta kaybolur ve kuzgunun arkasında soluk gri-mavi ışık çizgiler halinde düşer."
+		]
+	}
+}
