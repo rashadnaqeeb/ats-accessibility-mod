@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Senfgelbes und olivfarbenes Tiefland, von Türkis und Dunkelgrün durchzogen.",
+			"Der Boden ist niedrig und leicht gefaltet, mit dunkleren türkisen Rücken und einigen kleinen, spitzen türkisen Gipfeln zwischen dem Gelb.",
+			"An manchen Stellen sammelt sich das Türkis in einem Fleck nahe der Mitte, an anderen ist es in Streifen über das Gelb verstreut.",
+			"Viele Abschnitte werden von einem hellblauen Fluss durchzogen, der sich in dünne Arme teilt."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Ein Haufen aus kahlem, hellgrauem Fels.",
+			"Der Fels ist in grobe, kantige Blöcke gebrochen, silbergrau, mit weißem Licht auf den Oberseiten und einem schwachen Blaustich.",
+			"Tiefe schwarze Risse verlaufen zwischen den Blöcken, und in manchen Rissen ist ein wenig Dunkelgrün.",
+			"An manchen Stellen liegen die Blöcke in langen, gefalteten Reihen, an anderen senkt sich eine runde, dunkle Mulde in den Fels."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Ein hoher, dunkler Vulkan mit einer hellen Steinfestung auf einer runden Terrasse auf halber Höhe seiner Flanke.",
+			"Der Krater oben ist mit leuchtender orangeroter Lava gefüllt, und Streifen desselben Rots laufen die Hänge hinab, zwischen Falten aus schwarzem, grauem und blaugrünem Fels.",
+			"Eine Säule aus schwarzem Rauch steigt aus dem Krater auf, mit orangefarbenen Funken darin.",
+			"Die Terrasse ragt aus dem Berghang heraus und hat an ihrem Rand eine niedrige Mauer aus hellem Stein.",
+			"Hellgelbgrüner Boden liegt direkt darunter.",
+			"Die Zitadelle steht in der Mitte der Terrasse, mit zwei hohen, geraden, schmalen Türmen nebeneinander.",
+			"Zwischen den Türmen ist ein spitzes Tor, und über dem Tor ist ein rotes Zeichen, ein Zweig mit Blättern.",
+			"Niedrigere, quadratische Gebäude stehen zu beiden Seiten der Türme, und eine gepflasterte Straße führt vom Tor hinaus und wird zur Mauer hin breiter.",
+			"Um den Fuß des Vulkans liegen kleinere Hügel aus kahlem, gefaltetem Fels, mit grünem Land an den Rändern."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Hügel in Violett und Blau.",
+			"Niedrige, kahle Rücken bedecken die Mitte des Landes, graublau mit helleren Rändern.",
+			"Um sie herum fällt der Boden sanft ab, in weichen Farbflecken, die ineinander übergehen.",
+			"Manche Stellen sind überwiegend mattviolett, manche überwiegend kräftig tiefblau, und in anderen sind beide gleichmäßig gemischt.",
+			"Das Licht ist schwach."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Tiefblaue Hügel mit Flecken aus mattbrauner Erde.",
+			"Das höhere Land ist eine Masse aus niedrigen, scharfen Rücken in einem so tiefen Blau, dass es fast violett ist, mit hellerem Licht entlang der Oberseiten.",
+			"Dazwischen liegen weiche Flecken in Khaki und Braun.",
+			"Manche Abschnitte sind fast ganz blau, und in anderen bedeckt Braun den größten Teil des Bodens.",
+			"Dünne blaue Bäche winden sich durch viele von ihnen.",
+			"Es gibt kaum Grün, und das Land ist dunkel und düster."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Ziegelrotes Land mit Rücken in Schiefergrau und gräulichem Violett.",
+			"Der rote Boden ist zu niedrigen, gefalteten Hängen aufgeworfen.",
+			"Die Rücken erheben sich daraus als kahler Fels, manche in kleinen, scharfen Gipfeln, mit dunklem Türkis in einigen der Schluchten.",
+			"Die Rücken können eine lange Kette bilden, eine dichte Gruppe von Gipfeln oder mehrere kleine Gruppen mit roter Erde dazwischen.",
+			"Schmale Bäche in mattem Blauviolett winden sich über einen Teil des roten Bodens."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Olivfarbenes und gelbgrünes Land, mit runden, fast schwarzen Punkten übersät.",
+			"Der Boden ist niedrig und wirkt weich, in Khaki, Oliv und Gold.",
+			"Ein Teil davon steigt zu einem erhöhten, unebenen Plateau ohne Wasser an.",
+			"Anderswo windet sich ein hellblauer Fluss hindurch, der sich um eine erhöhte Uferböschung biegt oder sich in viele Arme teilt, die das Land in Inseln zerschneiden."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Grüne Hänge, die zu niedrigen türkisen Bergen in der Mitte ansteigen.",
+			"Die Ränder sind glatt und grasbewachsen, in vielen Grüntönen von Limette bis Smaragd, und der Boden steigt von dort sanft an.",
+			"In der Mitte ist der Fels kahl, in niedrigen, gefalteten Gipfeln aus Blaugrau und Türkis.",
+			"Die Gipfel können in einer Gruppe stehen, in zwei verstreuten Gruppen liegen oder einen langen Rücken bilden.",
+			"An manchen Stellen windet sich ein hellblauer Bach durch das Grün.",
+			"Das Land wirkt ruhig."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Tiefblaue Hügel unter einem Netz aus leuchtenden Adern.",
+			"Der Boden ist eine Masse aus niedrigen, scharfen Rücken in einem so tiefen Blau, dass es fast violett ist, mit Flecken aus mattem Braun dazwischen.",
+			{
+				"veins=red": "Hellrotes Licht läuft in dicken, gewundenen Adern über alles hinweg, und eine gerade rote Linie verläuft an jedem Rand entlang.",
+				"veins=lavender": "Helles Lavendellicht läuft in dicken, gewundenen Adern über alles hinweg, und eine gerade lavendelfarbene Linie verläuft an jedem Rand entlang."
+			},
+			"Dünne blaue Bäche scheinen an manchen Stellen hindurch.",
+			"Das Land ist dunkel und düster."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Hellblaugraue Hügel, kalt und neblig.",
+			"Die Farben liegen nah beieinander, von Schieferblau bis zu einem hellen Grau mit schwachem Türkisstich, und weißes Licht fällt auf die gefalteten Oberseiten.",
+			"Niedrige, gefaltete Rücken bedecken den größten Teil des Bodens.",
+			"An vielen Stellen verzweigen sich hellblaue Bäche über das Land und teilen sich in dünne Arme."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Rostfarbenes Land um eine Mitte aus aschgrauem Fels.",
+			"Der niedrige Boden ist ein Flickenteppich aus gebranntem Orange, Ocker und dunklem Rotbraun.",
+			"Zur Mitte hin wird er grau, und dort stehen kahle, zerklüftete Hügel.",
+			"Manche Abschnitte sind überwiegend anthrazitgrau, mit Orange an einer Seite.",
+			"Andere sind stärker zerbrochen, mit einem grünen Stich im Stein.",
+			"In einigen erhebt sich ein einzelner heller Rücken zwischen Wirbeln aus Orange, mit einem hellblauen, verzweigten Bach daneben."
+		]
+	}
+}

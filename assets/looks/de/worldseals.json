@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, leuchtend grüne Rune, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, leuchtend grüne Rune, die aufrecht über den Wolken schwebt."
+			},
+			"Die linke Hälfte der Rune ist eine dicke Mondsichel mit gezackten Rändern, nach rechts offen.",
+			"Die Sichel hat oben eine stumpfe Spitze, und ihr unteres Ende wird nach rechts schmaler.",
+			"Vom oberen Teil der Sichel reicht ein Arm nach rechts und senkt sich auf dem Weg ein wenig.",
+			"An seinem Ende biegt sich der Arm nach oben zu einem dünnen, gekrümmten Haken.",
+			"Eine kleine, getrennte Raute schwebt unter dem Arm, rechts vom unteren Ende der Sichel.",
+			"Grünes Licht leuchtet um die Rune.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen grünen Linien.",
+			"Kleine grüne Funken schweben um sie herum, und ein schwacher, hellgrüner Lichtstrahl steigt von der Rune senkrecht nach oben."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, leuchtend cyanfarbene Rune, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, leuchtend cyanfarbene Rune, die aufrecht über den Wolken schwebt."
+			},
+			"Die Rune ist eine breite, unregelmäßige Form mit hakenförmigen Spitzen rund um ihren Rand.",
+			"Auf der linken Seite biegt sich oben ein großer Haken nach unten, ein kleinerer ragt darunter heraus, und unten ragt eine breite Spitze heraus.",
+			"Rechts endet ein dicker Arm in zwei Spitzen, die nach unten zeigen.",
+			"In die untere rechte Seite ist eine große, runde Kerbe geschnitten.",
+			"Unterhalb der Kerbe endet die Rune unten in einer scharfen Ecke und rechts in einer langen Spitze.",
+			"Das Leuchten um sie ist tiefblau.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen blauen Linien."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, leuchtend blaue Rune in Form eines dicken, unterbrochenen Rings, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, leuchtend blaue Rune in Form eines dicken, unterbrochenen Rings, die aufrecht über den Wolken schwebt."
+			},
+			"Die Außenseite des Rings hat fünf Ecken, und die meisten davon ragen in scharfen Spitzen heraus.",
+			"Der Ring ist rechts offen, wo seine beiden Enden zu dünnen Spitzen schmal werden und sich fast berühren.",
+			"Der Raum in der Mitte hat einen unebenen Rand und ist mit violettem Licht gefüllt.",
+			"Die Rune ist oben cyanfarben und wird am tiefsten Punkt violett, und das Leuchten um sie ist purpurn.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen blauen Linien."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, leuchtend rote Rune in Form eines Kelchs mit zwei erhobenen Armen, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, leuchtend rote Rune in Form eines Kelchs mit zwei erhobenen Armen, die aufrecht über den Wolken schwebt."
+			},
+			"Der Kelch ist breit und schwer, mit scharfen Spitzen an der Außenseite.",
+			"Der linke Arm endet in einem gebogenen Horn und der rechte in einer breiten, spitzen Klinge.",
+			"Drei kleine Punkte schweben im Raum zwischen den Armen, und ein getrenntes, spitzes Teil liegt unten rechts am Kelch.",
+			"Das Horn und die Klinge sind durchgehend rot, während der Kelch durchsichtig ist, mit leuchtend roten Umrissen.",
+			"Ein schwacher roter Dunst umgibt die Rune.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen roten Linien."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, leuchtend magentafarbene Rune in Form eines dicken Bogens mit zwei Hörnern, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, leuchtend magentafarbene Rune in Form eines dicken Bogens mit zwei Hörnern, die aufrecht über den Wolken schwebt."
+			},
+			"Die Hörner sind scharf und zeigen gerade nach oben, eines auf jeder Seite des Bogens, und das linke ist höher.",
+			"Das linke Bein des Bogens ist lang, mit einem breiten, spitzen Fuß. Das rechte Bein ist kurz und läuft spitz zu.",
+			"Im Raum unter dem Bogen schwebt eine getrennte Windung, oben dünn und unten dick und rund.",
+			"Entlang ihrer Ränder hat die Rune einen zweiten, schwächeren Umriss, und das Leuchten um sie ist tief blauviolett.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen purpurnen Linien."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, silbrig weiße Rune in Form eines groben Herzens, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, silbrig weiße Rune in Form eines groben Herzens, die aufrecht über den Wolken schwebt."
+			},
+			"Das Herz ist ein dickes Band, unten spitz und oben offen.",
+			"Seine beiden oberen Ecken ragen in scharfen Spitzen heraus, und die rechte liegt höher als die linke.",
+			"Von diesen Ecken wenden sich die Enden des Bandes nach innen, werden zu langen, dünnen Spitzen schmal und neigen sich einander zu, mit einer kleinen Lücke dazwischen.",
+			"Das Leuchten um die Rune ist ein kräftiges Purpurrosa und innerhalb des Herzens am hellsten.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen blassrosa Linien."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, leuchtend gelbe Rune in Form eines dicken Bogens, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, leuchtend gelbe Rune in Form eines dicken Bogens, die aufrecht über den Wolken schwebt."
+			},
+			"Große, scharfe Spitzen ragen entlang der Oberseite und der rechten Seite des Bogens heraus.",
+			"Das linke Bein ist dünn und gezackt und endet in einer Spitze.",
+			"Das rechte Bein ist breit und rund und biegt sich unten rechts zu einer scharfen Spitze.",
+			"Ein kleines, getrenntes Teil mit drei Ecken schwebt oben links.",
+			"Die Luft um die Rune leuchtet orange und dunkelrot.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen goldenen Linien."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Eine riesige, leuchtend weiße Rune in Form eines Torbogens, die aufrecht über einem schwarzen, sechseckigen Rahmen mit dünnen gold-bronzefarbenen Rändern schwebt, in dem Land zu sehen ist.",
+				"fog=yes": "Eine riesige, leuchtend weiße Rune in Form eines Torbogens, die aufrecht über den Wolken schwebt."
+			},
+			"Sie hat zwei lange Beine, die unten jeweils zu einer scharfen Spitze schmal werden.",
+			"Ein dicker Balken verbindet sie oben und hängt in der Mitte ein wenig durch.",
+			"Die Enden des Balkens ragen über die Beine hinaus und biegen sich nach oben zu Hörnern, und das rechte ist höher und dicker als das linke.",
+			"Die Rune hat hellblaue Ränder, und ein blaugrünes Leuchten umgibt sie.",
+			"Hinter der Rune steht ein magischer Kreis aus dünnen grauweißen Linien."
+		]
+	}
+}

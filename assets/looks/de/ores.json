@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Ein niedriger Haufen dunkler Felsbrocken, einige fast schwarz und einige in mattem Graugrün.",
+			"Die schwarzen sind die Kohle. Sie sind glänzend und gewellt und schimmern dunkelblau, wo das Licht auf sie fällt.",
+			"Die graugrünen sind gewöhnliches Gestein, rund, mit dunkleren Linien, die hindurchlaufen.",
+			"Einige schmale, spitze Steine beider Arten stehen aufrecht im Haufen."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Ein niedriger Haufen Felsbrocken, teils dunkelblauer Stein und teils leuchtend oranges Kupfer.",
+			"Kupfer bedeckt die Oberseiten der größten Felsbrocken, gewellt und glänzend, und weiter unten zeigen sich Bänder aus dunklem Stein.",
+			"Dazwischen stehen dicke, spitze Kristalle aus reinem Kupfer, einige davon mit grünen Anlaufstreifen.",
+			"Kleinere, gewöhnliche blaue Steine füllen die Lücken und liegen am Rand herum."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Ein niedriger Haufen Felsbrocken, teils dunkelblauer Stein und teils weißes Salz.",
+			"Salz bedeckt die Oberseiten der größten Felsbrocken, kreidig weiß mit grauen Schatten und schwachen gelben Adern, und weiter unten zeigen sich dunkelblaue Bänder aus Stein.",
+			"Dazwischen stehen dicke, glatte, spitze Kristalle aus weißem Salz.",
+			"Kleinere, gewöhnliche blaue Steine füllen die Lücken und liegen am Rand herum."
+		]
+	}
+}

@@ -1,0 +1,190 @@
+{
+	"Ancient Artifact": {
+		"text": [
+			"Auf der inneren Ecke des rechten Tisches liegt ein uraltes Artefakt, ein dickes, flaches Oval aus mattem Gold, an beiden Enden spitz.",
+			"In der Mitte sitzt ein langer, polierter, tiefblauer Edelstein derselben Form."
+		]
+	},
+	"Board Game": {
+		"text": [
+			"Nahe dem inneren Ende des rechten Tisches steht eine große Brettspielfigur, in Blaugrau geschnitzt.",
+			"Es ist ein kräftiger, finster blickender Mann mit Kapuze, mit einem langen, herabhängenden Schnurrbart und einem Bart bis zur Brust, der eine Spitzhacke quer vor dem Körper hält."
+		]
+	},
+	"Domesticated Sea Tiger": {
+		"text": [
+			"Vor dem Feuer liegt ein Seetiger tief schlafend, so groß, dass er den Raum zwischen den Tischen ausfüllt.",
+			"Sein zotteliges Fell ist hell meergrün mit dunkelblauen Streifen, sein Kinn ruht neben einer großen Pfote mit schwarzen Krallen, und sein Körper läuft in einen dicken Schwanz mit gegabelter Flosse zu."
+		]
+	},
+	"Dueling Umbrella": {
+		"text": [
+			"An der rechten Wand hängt ein Duellschirm mit der Spitze nach unten, auf einer Holztafel befestigt.",
+			"Er hat einen gebogenen goldenen Griff, ein breites goldenes Stichblatt mit einem blauen Edelstein und einen fest eingerollten blauen Schirm, den eine runde goldene Schließe zusammenhält und in einer Stahlspitze endet."
+		]
+	},
+	"Empty room": {
+		"text": [
+			"Ein sonniger Raum aus dicken, alten Balken, mit einem steinernen Kamin in der Mitte der Rückwand, einem Fenster links und zwei großen Tischen im Vordergrund.",
+			"Schwere Balken verlaufen an der niedrigen Decke von vorn nach hinten und ruhen oben an der Rückwand auf geschnitzten Holzkonsolen.",
+			"Die Wände sind cremefarbener Putz, zwischen sehr dicken, geschwungenen Holzpfosten.",
+			"In der linken Wand steht ein kleines Bogenfenster offen zu einem hellblauen Himmel, mit grünen Pflanzen, die über seine Fensterbank hängen, und Sonnenlicht fällt hindurch auf die Dielen.",
+			"Der Kamin ist aus dunkelgrauem Stein, und sein Schornstein wird zur Decke hin schmaler.",
+			"Ein Feuer brennt hell unter einem runden Bogen und färbt die Steine rot und orange, und gespaltene Holzscheite sind links davon gestapelt.",
+			"Zwei strenge, schräge Augen mit gefiederten Brauen sind oberhalb des Bogens in den Stein gemeißelt.",
+			"Rechts vom Kamin steht ein robuster, gelbbrauner Schrank, vorn offen, mit zwei Spalten von Regalen.",
+			"Am nächsten bei Ihnen stehen die zwei schweren Tische aus dunklen, polierten Brettern, einer links und einer rechts, mit einem breiten Zwischenraum, der zum Feuer führt."
+		]
+	},
+	"Fishman Skull": {
+		"text": [
+			"Auf dem unteren rechten Regalbrett des Schranks steht ein Fischmenschenschädel.",
+			"Er ist glatt, gewölbt und cremeweiß, mit einer großen, runden Augenhöhle und breiten Kiefern voller krummer Fangzähne."
+		]
+	},
+	"Ibex Rug": {
+		"text": [
+			"Ein großer runder Teppich in Rot und Gold liegt zwischen den beiden Tischen, vor dem Kamin.",
+			"In seiner Mitte ist eine kleine, dunkle Sonne mit gewellten goldenen Strahlen und Reihen kleiner Sterne, und ein breites Band aus eckigen Mustern verläuft um den Rand."
+		]
+	},
+	"Inscribed Slab": {
+		"text": [
+			"Eine zerbrochene Platte aus blaugrauem Stein liegt nahe dem vorderen Ende des rechten Tisches.",
+			"Ihre Kanten sind angeschlagen und eingekerbt, und die Oberseite ist mit eingemeißelten Kreisen bedeckt, jeder von einem Ring umgeben oder mit winzigen, unlesbaren Zeichen gefüllt."
+		]
+	},
+	"Landscape Painting": {
+		"text": [
+			"Ein breites Landschaftsgemälde in einem goldenen Holzrahmen hängt an der Rückwand, auf der Seite zum Fenster hin.",
+			"Es zeigt einen hellen Bach, der an Felsblöcken vorbei in einen grünen Teich unter einem schwarzen Himmel fließt, mit dunklem Wald am fernen Ufer und einem verdrehten alten Baum rechts."
+		]
+	},
+	"Marshglow Fungite": {
+		"text": [
+			"Unter den Deckenbalken, gleich rechts vom Schornstein, hängt Sumpfglühpilz in zottigen Büscheln mit gekringelten Spitzen.",
+			"Ein Büschel ist dunkelgrün und die anderen sind hellblau, und kleine blaue Pilze wachsen um sie herum."
+		]
+	},
+	"Mole Trophy": {
+		"text": [
+			"Am Schornstein hängt der Kopf eines Maulwurfs, in einem spitzen, tropfenförmigen Holzrahmen befestigt.",
+			"Platten aus hellblauer Haut bedecken seine Stirn, seine kleinen roten Augen funkeln, und sein Kiefer ist weit geöffnet und zeigt einen gerippten roten Mund voller weißer Fangzähne."
+		]
+	},
+	"Painting of the Ancient Hearth": {
+		"text": [
+			"Nahe der linken Seite des Schornsteins hängt ein kleines, hochformatiges Gemälde in einem goldenen Rahmen, das den Uralten Herd zeigt.",
+			"Im Gemälde steht eine Gestalt in einer dunklen Kapuzenrobe mit einem aufgeschlagenen Buch vor einem gigantischen Steindrachen mit Hörnern und Hauern, in einem nebligen blaugrünen Tal.",
+			"Der Körper des Drachen wölbt sich über seinen Kopf zu einem hohen Steinbogen."
+		]
+	},
+	"Plate of Food": {
+		"text": [
+			"Eine breite türkise Schüssel, hoch mit Essen gefüllt, steht in der Mitte des rechten Tisches.",
+			"Runde orange und rote Früchte mit hellgrünen Blättern sind hinter grünen und dunkelroten Weintrauben aufgehäuft, neben einem runden goldenen Brotlaib mit einem eingeschnittenen Kreuz in der Kruste."
+		]
+	},
+	"Reefbloom": {
+		"text": [
+			"Ein riesiges, zotteliges Bündel Riffblüte hängt nahe dem Fenster von der Decke, mit dunkelgrünen Blättern, die unten limettengrün werden.",
+			"Dicke rosa Zweige, gegabelt und orange gespitzt, ragen zwischen den Blättern hervor, und zwei kleinere, dunklere Büschel hängen dahinter, mit violetten Punkten."
+		]
+	},
+	"Rosevine": {
+		"text": [
+			"Dicke Büschel Rosenranke mit grünen und blauen Blättern hängen rechts von den Deckenbalken herab.",
+			"Drei riesige, hellrote Blüten hängen daran herunter, mit spitzen Blütenblättern und dunklen Mitten, die mit hellem Gold gesprenkelt sind."
+		]
+	},
+	"Sparkdew Crystal": {
+		"text": [
+			"Auf dem unteren linken Regalbrett des Schranks liegt ein Funkentaukristall, ein roher Klumpen aus dunkelblauem Stein.",
+			"Eine Seite ist aufgeschnitten und zeigt eine glatte, hell türkise Fläche."
+		]
+	},
+	"Storm Orb": {
+		"text": [
+			"Am äußeren Ende des rechten Tisches steht eine Sturmkugel, eine große Glaskugel voll hellblauem Licht.",
+			"Darin flackern dünne weiße Blitze um eine dunkelblaue Feder, und der goldene Ständer ist wie ein Vogel mit einem langen Federkamm, der nach hinten zeigt, und mit Flügeln geformt, die sich um das Glas legen."
+		]
+	},
+	"The Sparkcaster": {
+		"text": [
+			"Ein großes, schweres Gewehr aus blauem Stahl, Messing und poliertem Holz, der Funkenwerfer, liegt quer auf dem Schrank.",
+			"Drei Läufe sind vorn zusammengefügt, eine dicke runde Trommel sitzt unter der Mitte, und ein gerippter Schlauch führt von der Trommel zurück zum hölzernen Schaft."
+		]
+	},
+	"Trade Contract": {
+		"text": [
+			"Nahe der Vorderkante des rechten Tisches liegt ein Handelsvertrag, einige gefaltete Blätter vergilbtes Pergament, das oberste mit einem runden Siegel aus hellrotem Wachs verschlossen."
+		]
+	},
+	"Uniform 0 - Standard Uniform": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer, senfgelber Regenmantel mit Bronzebesatz an den breiten Revers, großen umgeschlagenen Manschetten und einem schlichten dunklen Gürtel.",
+			"Die spitze Kapuze ist aufgesetzt, und darin ist nur schwarzer Schatten."
+		]
+	},
+	"Uniform 1 - Settler's Mask": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer gelber Regenmantel mit spitzer Kapuze, einem dunklen Gürtel und Bronzebesatz an den breiten Revers.",
+			"In der Kapuze ist eine Siedlermaske, schlicht weiß, mit einem scharfen Grat als Nase, ohne Mund und mit zwei dunklen Schlitzen als Augen."
+		]
+	},
+	"Uniform 2 - Pioneer's Mantle": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer, gegürteter gelber Mantel mit Bronzebesatz und eine helle Maske mit scharfer Nase in seiner spitzen Kapuze.",
+			"Über den Schultern liegt ein Pioniermantel, ein kurzes Cape aus tiefblauem Stoff mit steifem Kragen und einer gemusterten silbernen Borte."
+		]
+	},
+	"Uniform 3 - Veteran's Shoulder Guard": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer, gegürteter gelber Mantel mit breiten, bronzebesetzten Revers und einer spitzen Kapuze.",
+			"In der Kapuze ist eine helle Maske mit scharfer Nase und dunklen Augenschlitzen, und ein kurzer blauer Umhang mit silbernem Rand bedeckt die Schultern.",
+			"Über dem Umhang liegt auf einer Schulter der Schulterschutz eines Veteranen aus zwei gebogenen, sich überlappenden blauen Platten, mit Ringen graviert und silbern eingefasst."
+		]
+	},
+	"Uniform 4 - Viceroy's Cape": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer gelber Mantel mit Kapuze, Bronzebesatz und einem dunklen Gürtel, und eine leere weiße Maske in der Kapuze.",
+			"Ein kurzer blauer Umhang mit silbernem Rand bedeckt die Schultern, mit schwerer blauer Rüstung über einer von ihnen.",
+			"Von der anderen Schulter hängt das Cape des Vizekönigs, tiefblau und in dicken Falten fast bis zum Saum des Mantels fallend."
+		]
+	},
+	"Uniform 5 - Decorated Belt": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer gelber Mantel mit spitzer Kapuze und eine leere, helle Maske in der Kapuze.",
+			"Ein kurzer blauer Umhang mit silbernem Rand bedeckt die Schultern, mit geschichteter blauer Rüstung über einer Schulter und einem langen blauen Cape, das von der anderen hängt.",
+			"Ein breiter blauer Gürtel verläuft schräg über die Brust, mit einer großen silbernen Scheibe befestigt."
+		]
+	},
+	"Uniform 6 - Royal Visage": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer gelber Mantel mit Kapuze unter einem blauen Umhang, mit blauer Rüstung auf einer Schulter und einem langen blauen Cape, das von der anderen hängt.",
+			"Ein blauer Gürtel mit einer silbernen Scheibe kreuzt die Brust.",
+			"In der Kapuze ist eine weiße Maske, das königliche Antlitz, mit goldumrandeten Augen, einem rot-goldenen Stern dazwischen und weiterem Rot und Gold, das sich entlang der Wange kringelt."
+		]
+	},
+	"Uniform 7 - Stornshorud Attire": {
+		"text": [
+			"Hinter dem rechten Tisch steht auf einem hölzernen Ausstellungssockel das Sturmschleier-Gewand, ein langer, gegürteter, silbergrauer Mantel mit spitzer Kapuze, hellgolden eingefasst.",
+			"In der Kapuze ist eine weiße Maske mit einem rot-goldenen Stern.",
+			"Über dem Mantel liegen ein blauer Umhang, geschichtete blaue Rüstung auf einer Schulter, ein langes blaues Cape, das von der anderen hängt, und ein schräger blauer Gürtel mit einer großen silbernen Scheibe."
+		]
+	},
+	"Uniform 8 - Crimson Cloak": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer silbergrauer Mantel mit Kapuze, golden eingefasst, mit einer weißen Maske, die zwischen den Augen einen rot-goldenen Stern hat.",
+			"Ein blauer Umhang bedeckt die Schultern, und ein blauer Gürtel mit einer silbernen Scheibe kreuzt die Brust.",
+			"Eine Schulter hat eine Rüstung aus blauen, silbern eingefassten Platten, und von der anderen hängt ein hellroter Umhang, mit verblasstem Gold bestickt mit einem großen Wappen und gekringelten, blättrigen Zweigen."
+		]
+	},
+	"Uniform 9 - Queen's Hand Pauldron": {
+		"text": [
+			"Hinter dem rechten Tisch steht eine Uniform auf einem hölzernen Ausstellungssockel: ein langer silbergrauer Mantel mit Kapuze, golden eingefasst, und eine weiße Maske mit einem rot-goldenen Stern zwischen den Augen.",
+			"Auf einer Schulter sitzt die Schulterplatte der Hand der Königin, ein dunkler Stahlschädel mit hohlen Augen und hakenförmigen Kiefern, mit einem dichten Büschel roter und oranger Federn, das dahinter aufragt.",
+			"Ein hellroter, golden bestickter Umhang hängt unter dem Schädel herab, ein blauer Gürtel mit einer silbernen Scheibe kreuzt die Brust, und geschichtete blaue Rüstung bedeckt die andere Schulter."
+		]
+	}
+}

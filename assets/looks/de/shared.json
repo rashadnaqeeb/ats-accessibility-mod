@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Ein kahles Holzgerüst aus Plankenböden auf Pfosten, mit Metallverbindungen befestigt, und Staub wirbelt darum auf.",
+				"site=middle": "Ein hohes Holzgerüst aus Plankenböden auf Pfosten, mit Metallverbindungen befestigt, mit einem halb vergrabenen Gebäude, das darin aus dem Boden ragt.",
+				"site=late": "Ein niedriges Holzgerüst steht rings um die Mauern."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Eine geschlossene graublaue Knospe in einem Ring aus leuchtend grünen Blättern wächst auf dem Gebäude.",
+				"cysts=many&storm=no": "Geschlossene graublaue Knospen, jede in einem Ring aus leuchtend grünen Blättern, wachsen auf dem Gebäude.",
+				"cysts=one&storm=yes": "Eine riesige offene Blume wächst auf dem Gebäude, mit blassvioletten Blütenblättern, die an den Spitzen dunkelblau sind und rote und türkisfarbene Flecken haben.",
+				"cysts=many&storm=yes": "Riesige offene Blumen wachsen auf dem Gebäude, mit blassvioletten Blütenblättern, die an den Spitzen dunkelblau sind und rote und türkisfarbene Flecken haben."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Dichter, tief blaugrüner Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Bay&season=Clearance": "Dichter, hell blaugrüner Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Bay&season=Storm": "Dichter, tief marineblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Cave&season=Drizzle": "Dichter, stahlblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Cave&season=Clearance": "Dichter, blass graublauer Nebel, fast weiß, bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Cave&season=Storm": "Dichter, tiefblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Coral Forest&season=Drizzle": "Dichter, violettblauer Nebel mit helleren blauen Flecken bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Coral Forest&season=Clearance": "Dichter purpurner Nebel, nahe an Magenta, bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Coral Forest&season=Storm": "Dichter, tief blauvioletter Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Dichter, tief marineblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Dichter, hell türkisblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Dichter, tief königsblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Moorlands&season=Drizzle": "Dichter, blass himmelblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Moorlands&season=Clearance": "Dichter, sehr blasser, weißlich blauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Moorlands&season=Storm": "Dichter, mittelblauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Poro Biome&season=Drizzle": "Dichter, meergrüner Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Poro Biome&season=Clearance": "Dichter, leuchtend blaugrüner Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Poro Biome&season=Storm": "Dichter, dunkel blaugrüner Nebel, an den Rändern ins Marineblaue übergehend, bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Royal Woodlands&season=Drizzle": "Dichter, blaugrauer Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Royal Woodlands&season=Clearance": "Dichter, blassgrauer Nebel mit einem schwachen Fliederton bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Royal Woodlands&season=Storm": "Dichter, tiefblauer Nebel mit einem schwachen Violettton bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Sealed Biome&season=Drizzle": "Dichter, leuchtend blauer Nebel mit helleren Bändern bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Sealed Biome&season=Clearance": "Dichter, düster violetter Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Sealed Biome&season=Storm": "Dichter, sehr dunkel marineblauer Nebel, fast schwarz, bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Wasteland&season=Drizzle": "Dichter, staubig hellbrauner Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Wasteland&season=Clearance": "Dichter, goldockerfarbener Nebel, nahe an Senfgelb, bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=Wasteland&season=Storm": "Dichter, matt dunkelbrauner Nebel mit einem leichten Malventon bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand.",
+				"biome=The Marshlands&season=Drizzle": "Ein Netz aus blass blaugrauen Strängen bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand. Darunter ist der Boden dunkelblau, fast schwarz, und durch die Lücken scheint Rostorange hindurch.",
+				"biome=The Marshlands&season=Clearance": "Ein Netz aus blassen Strängen bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand. Darunter ist der Boden indigoblau, und durch die Lücken scheint mattes Rostorange hindurch.",
+				"biome=The Marshlands&season=Storm": "Ein Netz aus blass blaugrauen Strängen bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand. Darunter ist der Boden dunkel marineblau, und nur wenig Rostorange scheint durch die Lücken hindurch.",
+				"biome=other": "Dichter Nebel bedeckt die ganze Lichtung, bis an die Bäume an ihrem Rand."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Die Oberfläche des Nebels ist glatt, mit schwachen, dunkleren Streifen, die in langen, schrägen Bändern darüber verlaufen.",
+				"biome=Cursed Royal Woodlands": "Viele dunkle, fast schwarze Streifen verlaufen in langen, schrägen Bändern über die Oberfläche des Nebels.",
+				"biome=Moorlands": "Die Oberfläche des Nebels ist glatt, mit weichen, dunkleren Wolkenflecken, die darüber ziehen."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Vom Boden darunter ist nichts zu sehen."
+			},
+			{
+				"marker=dangerous": "Über der Mitte der Lichtung schwebt der blasse Knochenschädel eines Tieres mit langer, schmaler Schnauze und gefletschten Zähnen, von vorne gesehen. Zwei große, dunkelbraune Hörner biegen sich vom Kopf nach beiden Seiten und enden in engen Spiralen, mit kleinen Dornen daran.",
+				"marker=forbidden": "Über der Mitte der Lichtung schwebt ein schwarzer, stacheliger Schild in Form eines Wolfskopfes mit spitzen Ohren, mit einem roten Leuchten um seinen Rand. Darauf ist der blasse Knochenschädel eines knurrenden Tieres, mit rot leuchtenden Augen, einem dunklen Riss auf der Stirn und weit aufgerissenem Kiefer voller langer Fangzähne.",
+				"marker=none&info=yes": "Über der Mitte der Lichtung schwebt eine kleine orangefarbene Raute mit dunklem Rand und einem schwarzen Buchstaben i."
+			},
+			{
+				"marker=dangerous&info=yes": "Neben der Spitze des rechten Horns ist eine kleine orangefarbene Raute mit dunklem Rand und einem schwarzen Buchstaben i.",
+				"marker=forbidden&info=yes": "Oben rechts am Schild ist eine kleine orangefarbene Raute mit dunklem Rand und einem schwarzen Buchstaben i."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Dunkelblaue Sturmwolken bedecken das Land, in schweren, wirbelnden Schichten aus Marineblau und Schiefergrau.",
+			"Dünne Regenstreifen fallen durch sie hindurch, und einige schwache, dunkle Zickzacklinien verlaufen über sie.",
+			"Vom Land darunter ist nichts zu sehen.",
+			{
+				"marker=object": "Ein goldenes Fragezeichen schwebt über den Wolken."
+			}
+		]
+	}
+}

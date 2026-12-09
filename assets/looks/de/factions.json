@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Eine Flamme, aus hellem, geädertem Stein gemeißelt, auf einem leuchtend blauen Grund.",
+			"Ihr unterer Rand ist entlang einer gezackten Linie abgeschnitten, und Zickzack-Blitze verlaufen darunter und an der Seite hinab."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Eine Flamme, aus hellem, geädertem Stein gemeißelt, auf einem leuchtend grünen Grund.",
+			"Ihre Mitte ist in der Form einer stacheligen Pflanze ausgeschnitten, und gebogene Dornen und Stängel winden sich darum."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Eine Flamme, aus hellem, geädertem Stein gemeißelt, auf einem dunkelorangefarbenen Grund.",
+			"Drei scharfe, schmale Lücken sind von unten in sie hineingeschnitten, die mittlere viel höher als die anderen, und die Spitze einer Steinpyramide steht darunter."
+		]
+	}
+}

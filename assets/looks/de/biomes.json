@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein Wald aus Riesentang und riesigen Kannenpflanzen auf Sand und Moos.",
+			"Der Tang ist hellgrün und so hoch wie Bäume, mit langen, breiten, gewellten Blättern, und er wächst so dicht, dass er eine einzige verworrene Masse bildet.",
+			"Die Kannenpflanzen wachsen zwischen dem Tang und in großen eigenen Gruppen.",
+			"Jede ist ein dicker, hohler Beutel mit dicken rotbraunen Lippen um eine weit geöffnete Mündung.",
+			"Ein langes grünes Blatt wölbt sich als Deckel über die Mündung, mit einem rotorangen Streifen in der Mitte.",
+			"Die Lichtungen sind bedeckt von olivgrünem Tang und Moos, mit Streifen aus orangefarbenem Sand und dunkleren blaugrünen Flecken.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und das Licht ist weich und gräulich, mit tieferen Grüntönen.",
+				"season=Clearance": "Die Luft ist klar, und warmes, gelbliches Licht lässt die grünen Blätter und den orangefarbenen Sand heller wirken.",
+				"season=Storm": "Starker Regen fällt in kaltem blauem Dunkel, der Tang ist dunkel blaugrün, und die roten Lippen der Kannenpflanzen heben sich ab."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein Wald aus kahlen Bäumen, die an der Stelle ihrer Blätter große Felsbrocken tragen.",
+			"Die Stämme und Wurzeln sind verdreht und graubraun, und sie umklammern die blaugrauen Felsen und halten sie über dem Boden.",
+			"Viele der Felsen laufen in einer scharfen Spitze zu, sodass der Wald aus lauter zackigen, spitzen Steinen besteht.",
+			"Andere Stämme wachsen zwischen den Steinen als lange, blattlose Spitzen nach oben.",
+			"Es gibt überhaupt keine Blätter, nur leuchtend gelbgrünes Moos in den Rissen der Felsen.",
+			"Auf den Lichtungen scheinen Flecken aus dunklem Schiefer durch braune Erde.",
+			"Dünnes, moosiges Gras bedeckt den Rest, in Oliv und Gelbgrün.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und im trüben grauen Licht sind die Felsen kaltes Blaugrau, mit einem nassen Glanz an den Kanten.",
+				"season=Clearance": "Klares, warmes Licht zeigt jede Kante des Steins, die Felsen werden blasser grau, und der kahle Boden ist hellbraun.",
+				"season=Storm": "Starker Regen fällt, und alles ist dunkelblau und kalt."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein Wald aus bunten Korallen, Muscheln und riesigen Blättern, der auf trockenem Land wächst.",
+			"Hier wachsen drei Arten von Bäumen, jede in eigenen Hainen.",
+			"Die ersten sind leuchtend magentafarbene Korallen, jede mit einem dicken blaugrünen Stamm und einer Krone aus aufrechten, spitzen Ästen.",
+			"Die zweiten sind Stapel aus riesigen Muscheln, gestreiften Venusmuscheln und gewundenen Schneckenhäusern, in Grau, Violett und Blau.",
+			"Einige dieser Muscheln sind offen und innen tiefviolett, und blasslilafarbene Korallen mit gegabelten Ästen wachsen aus ihnen heraus.",
+			"Die dritten haben sehr große, herabhängende Blätter an gebogenen blauen Stielen, leuchtend grün mit violetten Flecken.",
+			"Dunkelblaugrüner Tang wächst am Fuß der Bäume.",
+			"Der freie Boden ist ein Gemisch aus braunem Schlamm, grünem Moos und blaugrünen Flecken.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und im weichen, gedämpften Licht ist das Magenta der Korallen etwas dunkler.",
+				"season=Clearance": "Das Licht ist hell und klar, und das Rosa, Violett und Grün sind am kräftigsten.",
+				"season=Storm": "Starker Regen fällt in blauer Dunkelheit, und die Farben werden kalt und matt."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein toter, blassgrauer Wald aus verdrehten Bäumen ohne ein einziges Blatt, um Lichtungen mit dunklem Boden.",
+			"Die Bäume sind krumm und gebeugt, mit kahlen, gebogenen Ästen, die in scharfen, hakenförmigen Spitzen enden.",
+			"Sie wachsen so dicht beieinander, dass der Wald ein einziges dichtes Gewirr aus blassen Ästen ist.",
+			"Auf einigen Stämmen liegt ein Fleck in mattem Gelb, die einzige warme Farbe im Wald.",
+			"Frostblaue Farne wachsen an den Rändern der Lichtungen.",
+			"Der freie Boden ist ein sehr dunkles Schieferblau, fast schwarz.",
+			"An manchen Stellen scheinen die Pflastersteine eines alten Wegs durch, in gebogenen Reihen verlegt.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und im grauen Licht heben sich die blassen Äste von tiefem Schatten ab.",
+				"season=Clearance": "Das Licht ist klar, aber kalt, und der ganze Wald wird blass blaugrün.",
+				"season=Storm": "Starker Regen fällt, und alles ist tiefes Mitternachtsblau, mit einem blassen Schimmer auf den kahlen Ästen."
+			},
+			"Das Land wirkt trauernd und feindselig."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein Wald aus riesigen Blumen, dunkelrot und blassgrau, um Lichtungen mit rostfarbener Erde.",
+			"Jede Blume ist so groß wie eine Baumkrone, und sie wachsen so dicht beieinander, dass sie von oben alles darunter verdecken.",
+			"Rote und blasse Blumen wachsen gemischt in Büscheln.",
+			"Die roten Blumen haben spitze Blütenblätter, an den Rändern leuchtend rot und zur Mitte hin dunkler.",
+			"Die blassen Blumen sind silbrig graulila, mit helleren Rändern an jedem Blütenblatt.",
+			"Dicke, graue, dornige Stängel winden sich an den Rändern der Lichtungen über den Boden.",
+			"Der freie Boden ist raue Erde in Rostrot und Orange, mit blaugrauen Streifen.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und das gedämpfte Licht macht sowohl die roten als auch die blassen Blumen matter.",
+				"season=Clearance": "Warmes, goldenes Licht lässt das Land heller wirken, die roten Blumen leuchten kräftig, und die blassen sehen cremefarben aus.",
+				"season=Storm": "Starker Regen fällt in dunklem, violettblauem Dunkel, die blassen Blumen sind schieferblau, und die roten sind tiefes, dunkles Rot."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein dichter grüner Bambuswald, der so weit reicht, wie das Auge sieht.",
+			"Jeder Baum ist ein hoher Büschel aus langen, schmalen, herabhängenden Blättern, der spitz zuläuft, oben hellgrün und unten tiefgrün.",
+			"Dünne, gegliederte Rohre zeigen sich hier und da an den Rändern des Waldes.",
+			"Die Bäume wachsen dicht beieinander, und die Zwischenräume liegen in dunkelgrünem Schatten.",
+			"Der freie Boden ist weiches grünes Moos in hellen und dunklen Flecken, mit Streifen aus orangebrauner Erde und einigen Platten aus blaugrauem Stein.",
+			"Der Wald wirkt ruhig und geschützt.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und im weichen Licht wirken die Blätter kühl und nass.",
+				"season=Clearance": "Die Luft ist klar, und warmes Licht gibt den Baumkronen einen Hauch von Gelb, über tiefblauen Schatten.",
+				"season=Storm": "Starker Regen fällt, die Ränder des Waldes sind schwarz, und nur die nächsten Blätter fangen ein kaltes, blaugrünes Licht ein."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein dichter, dunkelgrüner Wald, in dem große Bäume mit runden Kronen und spitze Tannen nebeneinander wachsen.",
+			"Die runden Bäume haben dicke, graue, knorrige Stämme, und ihre Kronen sind voll und glatt, fast vollkommene Kuppeln.",
+			"Die Tannen dazwischen haben zerzauste Astlagen. Einige reichen bis zum Boden, andere beginnen hoch oben an einem kahlen, rötlichen Stamm.",
+			"Breitblättrige Pflanzen und kahle kleine Schösslinge wachsen im Schatten um die Wurzeln.",
+			"Der Wald steht dicht um jede Lichtung.",
+			"Der freie Boden hat kurzes, sattes Gras, abgetretene Flecken aus brauner Erde und Flecken aus kleinen blauen Blumen.",
+			"Hier und da scheinen die Pflastersteine eines alten Wegs durch das Gras, moosig und uneben, und verschwinden unter den Bäumen.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und das Licht ist weich und grau, mit den Rändern des Waldes im Schatten.",
+				"season=Clearance": "Mildes, goldenes Licht wärmt die Baumkronen und lässt das Grün des Grases heller wirken.",
+				"season=Storm": "Starker Regen fällt, die Bäume sind blauschwarze Gestalten, und die Lichtungen liegen in kaltem, gedämpftem blauem Licht."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein albtraumhafter Wald aus blauschwarzen Bäumen, die Augen und Zähne haben.",
+			"Die Bäume stehen dicht gedrängt, glatt und dunkel, mit langen, dünnen Stacheln, die aus ihnen ragen.",
+			"Viele sind hohe, spitze Kapuzen mit einem Gesicht unter der Kapuze: Gruppen aus runden, hellblauen Augen und ein Maul, das offen hängt oder voller Reißzähne ist.",
+			"Andere sind gebeugte Buckel, bedeckt mit Gruppen aus denselben hellen Augen.",
+			"An manchen Stellen öffnen sich große weiße Pflanzen mit roter Innenseite zwischen den dunklen Bäumen, und kleine dunkelrote Pflanzen wachsen zwischen den Stämmen.",
+			"Der Boden auf den Lichtungen ist dunkelblau und grau, durchzogen von dünnen, blassen Wurzeln, mit federigen blaugrauen Farnformen und Flecken aus rostfarbenen Blättern.",
+			{
+				"season=Drizzle": "Leichter Regen fällt, und ein kaltes blaues Licht scheint auf die nassen Bäume.",
+				"season=Clearance": "Das Licht ist klar und violett getönt, der Boden wird dunkelviolett, und die schwarzen Umrisse der Bäume sind gut zu erkennen.",
+				"season=Storm": "Starker Regen fällt, und der Wald ist fast völlig schwarz, mit einem kalten blauen Licht auf den Lichtungen."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein Wald aus riesigen blauen Pilzen auf kaltem, blassem Boden.",
+			"Die Pilze sind so groß wie Bäume, und ihre Hüte sind mit runden, schwarzen Löchern übersät.",
+			"Einige haben breite, zerfranste Hüte, einige sind oben flach, und einige öffnen sich nach oben zu Trichtern, in denen Gruppen aus kleinen, leuchtend blauen Pilzen mit runden Köpfen wachsen.",
+			"Riesige, blasse Käfer sitzen auf vielen der Hüte, die langen bernsteinfarbenen Flügel aufgerichtet.",
+			"Hier und da stehen zwischen den Pilzen blassblaue Muscheln mit hohen, dünnen Stacheln oben.",
+			"Der Boden auf den Lichtungen ist hart und glatt, in Weiß, Grau und Türkis gestreift, und stellenweise liegen Kreise aus verlegten Steinen darauf.",
+			"Flecken aus goldorangefarbener Flechte wachsen darauf, mit kleinen grünen Punkten.",
+			{
+				"season=Drizzle": "Leichter Regen fällt durch ein trübes, blaugrünes Licht, und alles wirkt nass.",
+				"season=Clearance": "Klares, mildes Licht lässt den freien Boden in cremigem, blassem Türkis und die Flechte in Gold erscheinen.",
+				"season=Storm": "Starker Regen fällt, die Pilze sind mitternachtsblau, und der kahle Boden hat einen kalten, blassen Schimmer."
+			},
+			"Das Land wirkt kühl, feucht und fremdartig."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Ein halb zerstörter Wald, in dem olivgelbe Bäume zwischen riesigen, abgebrochenen Baumstümpfen stehen.",
+			"Die lebenden Bäume sind Kegel aus langen, herabhängenden Blättern in Lagen, oben senfgelb und oliv, darunter dunkler.",
+			"Die Baumstümpfe sind blassgrau und hohl, oben zu einem Ring aus langen Splittern abgebrochen.",
+			"In Rissen an den Seiten einiger Baumstümpfe glüht etwas in leuchtendem Rotorange.",
+			"Die Lichtungen haben olivgrünes Gras, dunklere Flecken aus Moos und Spuren aus braunem Schlamm.",
+			{
+				"season=Drizzle": "Leichter Regen fällt in einem flachen, trüben Licht, und die olivgrünen Blätter wirken matt.",
+				"season=Clearance": "Die Luft ist klar und warm, und die Blätter sind leuchtend gelbgolden.",
+				"season=Storm": "Starker Regen fällt, die Blätter sind fast schwarz, das tote Holz ist violettgrau, und das rotorange Glühen hebt sich im Dunkeln ab."
+			},
+			"Das Land wirkt verbrannt und schwermütig."
+		]
+	}
+}

@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Ein riesiger Schädel aus hellem, blaugrauem Fels, mit einer dunklen Höhle unter seinen oberen Zähnen.",
+			"Der Hinterkopf des Schädels ruht als rauer, runder Hügel auf dem Boden, und das Gesicht ist vorne angehoben.",
+			"Es gibt keinen Unterkiefer. Eine dicke Felsplatte neigt sich von jeder Wange zum Boden hinab, und die Höhle öffnet sich zwischen den beiden Platten.",
+			"Über der kurzen Reihe von Zähnen befinden sich das Nasenloch, dunkelrot verfärbt, und zwei tiefe, runde Augenhöhlen.",
+			"Die Stirn darüber ist von langen Falten überzogen.",
+			"Streifen aus gelbgrünem Moos und Rostrot laufen an den Wangen herab.",
+			"Der Schädel sitzt auf einer sechseckigen, gestuften Plattform aus hellem, rissigem Stein."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Ein kleines Fort ohne Dach: ein sechseckiger Ring aus Steinmauer um einen kahlen Hof, mit einem quadratischen Turm an einer Ecke.",
+			"Der Turm ist kurz und dick, ragt aber deutlich über die Mauer hinaus.",
+			"Er besteht aus dunkel blaugrauen Ziegeln und hat schmale, spitze Fenster.",
+			"Seine flache Spitze ist breiter als der Turm selbst und hat an jeder Ecke einen großen Steinblock.",
+			"Die Mauer besteht aus dunklem, rissigem Stein und ist mit hellgrünen Platten abgedeckt, und an jeder der anderen Ecken stützt sie ein dicker Pfosten.",
+			"Spitze Torbögen ohne Türen öffnen sich durch ihre Seiten.",
+			"Das Fort steht auf einer sechseckigen, gestuften Plattform aus abgenutztem blaugrünem Stein."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"Der Stumpf eines riesigen alten Baumes mit dem Gesicht eines traurigen alten Mannes.",
+			"Die Oberseite des Stumpfes ist schräg abgebrochen, und leuchtend grünes Moos bedeckt sie dort, wo sein Haar wäre.",
+			"Seine dicken Augenbrauen sind ebenfalls Moos. Sie steigen in der Mitte sorgenvoll schräg an, über kleinen, dunklen Augen mit schweren Tränensäcken darunter.",
+			"Er hat eine lange, schmale Nase und einen herabhängenden Schnurrbart aus grünem Moos.",
+			"Unter dem Schnurrbart verläuft die Rinde in tiefen Falten, die seinen Bart bilden und sich zum Fuß des Stumpfes hin verbreitern.",
+			"Die Rinde des Gesichts ist ein warmes, helles Braun.",
+			"Auf jeder Seite ragt ein dünner, kahler Ast heraus.",
+			"Der Stumpf steht in der Mitte einer sechseckigen, gestuften Plattform aus hellem blaugrünem Stein."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Drei winzige, leere Häuser, die in einem lockeren Dreieck stehen, mit dunklen Felsbrocken dazwischen.",
+			"Jedes hat grauweiße Putzwände zwischen hellen Pfosten und ein steiles, tiefblaues Dach mit dicken, erhöhten Rändern.",
+			"Ein Haus ist etwas größer als die anderen, mit einem kurzen Anbau an einer Seite.",
+			"Die Häuser neigen sich in unterschiedlichen Winkeln, und eines ist so tief eingesunken, dass seine Wände kaum über den Boden ragen.",
+			"Sie haben keine Türen und keine richtigen Fenster, nur ein paar kleine schwarze Löcher im Putz.",
+			"Die Felsbrocken sind scharfkantig und blauschwarz, und einige sind so lang wie ein Haus.",
+			"Alles steht auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein mit Flecken aus gelblichem Moos."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Ein einzelnes zerlumptes Zelt mit einem schwarzen Banner an einem Pfosten daneben.",
+			"Das Zelt ist lang und niedrig, mit zwei schrägen Seiten, die oben zusammentreffen, und es hängt zwischen zwei dicken Holzpfosten, einem an jedem Ende.",
+			"Die Seiten bestehen aus hellem, geflicktem Segeltuch.",
+			"Ein leuchtend roter Fleck mit gezackten Rändern zieht sich von oben an ihnen herab, und die beiden Enden des Zeltes sind dunkelrot.",
+			"Kurze Seile binden die Seiten an Zeltheringen fest.",
+			"Das Banner hängt an einer Querstange an einem dicken Pfosten, der höher ist als das Zelt. Es ist ein schlichtes schwarzes Tuch, unten spitz zugeschnitten.",
+			"Sonst steht nichts auf der Plattform, die sechseckig und gestuft ist und aus rissigem blaugrünem Stein besteht."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Ein riesiger menschenähnlicher Schädel mit zornigem Ausdruck, der zwischen Felsen liegt.",
+			"Der Knochen ist alt und vergilbt, und die Oberseite des Schädels ist breit, glatt und gewölbt.",
+			"Tiefe Falten verlaufen die Stirn hinauf, zwischen zwei stark schräg stehenden Brauen, über leeren schwarzen Augenhöhlen.",
+			"Die Nase ist ein dunkles dreieckiges Loch, und darunter ruht eine Reihe großer oberer Zähne auf dem Boden.",
+			"Der Unterkiefer fehlt.",
+			"Brocken aus dunkel blaugrauem Stein liegen an den Seiten und am Hinterkopf und reichen etwa bis zu den Wangenknochen.",
+			"Der Schädel und die Felsen liegen auf einer sechseckigen, gestuften Plattform aus hellem, rissigem Stein mit ein paar Moosflecken."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"Eine riesige Muschel, weit geöffnet, mit einer Perle so groß wie ein Felsbrocken darin.",
+			"Die untere Schale liegt flach, und scharfe Stacheln ragen rundum aus ihrem Rand.",
+			"Die obere Schale steht hinter der Perle aufrecht und krümmt sich nach vorne über sie, und ihr Rand hat stumpfe, hakenförmige Spitzen.",
+			"Innen sind beide Schalen leuchtend orange und glänzend.",
+			"Die Perle ist cremeweiß und sehr glänzend.",
+			"Die Außenseite der Muschel ist mattes Elfenbein, hinten grünlicher, wo lange Rippen vom Scharnier aus nach oben auseinanderlaufen.",
+			"Sie ruht auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Die kahlen Rippen und die zerbrochene Wirbelsäule eines großen Tieres, halb im Boden vergraben.",
+			"Die Wirbelsäule ist eine gebogene Reihe dicker, heller Knochen, die quer durch die Mitte liegt, mit einer Lücke darin.",
+			"Auf beiden Seiten ragen lange, scharfe Rippen aus dem Boden und krümmen sich aufeinander zu.",
+			"Einige sind hoch, andere sind kurz oder fast ganz vergraben.",
+			"Einen Schädel gibt es nicht.",
+			"Scharfkantige, blauschwarze Felsen liegen um die Knochen.",
+			"Darunter befindet sich eine sechseckige, gestufte Plattform aus blaugrünem Stein mit Flecken aus gelbem Moos."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Eine grobe Barrikade aus angespitzten Pfählen, mit einem leeren Schild an einem Pfosten daneben.",
+			"Die Barrikade ist ein langer Balken, der auf drei Paaren gekreuzter Pfähle über dem Boden liegt.",
+			"Jeder Pfahl ist eine dicke Holzstange, die zu einer scharfen Spitze zugeschnitten ist, mit einem blauen Band unterhalb der Spitze.",
+			"In jedem Paar ist ein Pfahl höher und ragt deutlich über den Balken hinaus.",
+			"Das Schild ist ein schlichtes Brett, das an seinem Pfosten befestigt ist, ohne dass etwas darauf geschrieben steht.",
+			"Dunkle, kantige Felsbrocken liegen am Fuß der Pfähle und rund um den Pfosten.",
+			"Alles steht auf einer sechseckigen, gestuften Plattform aus bemoostem blaugrünem Stein."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Eine einzige sehr große goldene Pflanze, ein dicker Büschel riesiger Blätter, der aus einer einzigen Stelle wächst.",
+			"Die Blätter sind breit und steif, mit tiefen, spitzen Zähnen an den Rändern, und viele der Spitzen biegen sich zu Haken um.",
+			"Die höchsten stehen in der Mitte aufrecht.",
+			"Die übrigen neigen sich in Schichten nach außen, bis hinunter zu kleinen, zerknitterten um den Fuß.",
+			"Sie sind ein helles, warmes Gold und werden im Inneren des Büschels orangebraun.",
+			"Die Pflanze wächst in der Mitte einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Eine Gruppe hoher, scharfer Eisspitzen, die senkrecht aus einer Steinplattform aufragen.",
+			"Sie sind leuchtend türkis, vollkommen glatt, und jede läuft in eine sehr feine Spitze aus.",
+			"Die höchste steht nahe an einem Rand der Plattform und ist mehrmals höher als die kleinste.",
+			"Die anderen stehen in allen Größen über den Rest der Plattform verteilt.",
+			"Unten verbreitern sich die größeren Spitzen zu dickem, knolligem Eis, das sich über den Stein ausbreitet.",
+			"Unter der höchsten reicht dieses Eis über die Stufen der Plattform hinaus.",
+			"Die Plattform ist sechseckig und besteht aus mattem graugrünem Stein."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Drei große Ringe aus dunkelblauem Stein, die sich in der Luft um eine leuchtende Kugel drehen, mit blauen Blitzen um sie herum.",
+			"Nichts hält sie oben oder verbindet sie miteinander.",
+			"Die Ringe liegen einer im anderen, jeder in seinem eigenen Winkel geneigt.",
+			"Die beiden äußeren Ringe sind schmal und schlicht, in gemischten Tönen aus Schwarz, Blaugrün und leuchtendem Blau.",
+			"Der innere Ring ist breit und flach, aus vier Segmenten gefertigt, mit gebogenen Runen, die leuchtend blau glühen.",
+			"Die Kugel in der Mitte ist mit einer Spirale verziert und glüht im gleichen Blau.",
+			"Gegabelte Blitze greifen von den Ringen aus und über den Boden, blaues Licht umgibt sie, und runde weiße Funken treiben vorbei.",
+			"Darunter befindet sich eine kahle, sechseckige, gestufte Plattform aus hellem, bemoostem Stein."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Ein großer Buckel aus kahlem grauem Fels mit einer niedrigen, dunklen Höhle an einem Ende und einem kurzen Holzsteg davor.",
+			"Der Fels ist über dem Höhleneingang am höchsten und fällt dahinter ab.",
+			"Seine Oberfläche ist gefurcht und gefaltet, mit Flecken aus grünem und gelblichem Moos.",
+			"Der Steg besteht aus ein paar gebogenen braunen Brettern.",
+			"Sein inneres Ende ist in die Höhle eingeklemmt, und sein äußeres Ende ruht auf zwei dicken Holzpfosten mit blauen Bändern nahe der Spitze.",
+			"Kleinere Felsbrocken liegen an den Seiten des Felsens.",
+			"Alles steht auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Zwei riesige Steinschwerter, die mit der Spitze nach unten im Boden stecken.",
+			"Sie neigen sich in verschiedene Richtungen, eines größer als das andere, und der untere Teil jeder Klinge ist vergraben.",
+			"Die Griffe sind aus hellem, abgenutztem Stein, mit langen runden Griffstücken, einer Kugel am Ende und breiten, angeschlagenen Parierstangen.",
+			"Die Klingen sind breit und stahlblau, mit Kerben an den Rändern und einem dunklen, rostfleckigen Feld in der Mitte.",
+			"Ein Riss verläuft quer durch die größere Klinge nahe dem Boden.",
+			"Blauschwarze Felsbrocken liegen um die Schwerter, auf einer sechseckigen, gestuften Plattform aus bemoostem blaugrünem Stein."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Ein dichtes Büschel sehr großer blauer Kristalle, die sich von der Mitte aus in alle Richtungen nach außen neigen.",
+			"Zwei von ihnen sind viel höher als die übrigen, unten dick und zu einer scharfen Spitze zulaufend.",
+			"Die kleineren wachsen um den unteren Teil dieser beiden herum.",
+			"Die Kristalle sind leuchtend und klar blau, mit einem Netz aus helleren Linien überall, und an den Spitzen werden sie dunkel marineblau.",
+			"Ihre Seiten sind flach, mit scharfen Kanten dazwischen.",
+			"Sie wachsen aus der Mitte einer sechseckigen, gestuften Plattform aus mattem graugrünem Stein."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Eine riesige, fette, goldene Kröte, die mit angezogenen Beinen sitzt und einen selbstgefälligen Ausdruck im Gesicht hat.",
+			"Ihr geschwollenes Kinn wölbt sich vorne heraus und nimmt fast die Hälfte ihres Körpers ein.",
+			"Über dem Kinn befindet sich ein sehr breites Maul, mit fest zusammengepressten Lippen, die an den Winkeln nach unten gezogen sind.",
+			"Darüber sind zwei runde, helle Augen mit dunklen Schlitzen als Pupillen, halb von schweren Lidern bedeckt.",
+			"Der Rücken fällt dahinter glatt ab, und die Beine sind schlichte, runde Wülste an ihren Seiten.",
+			"Das Gold ist tief und glänzend, mit braunen Schatten in den Falten, bläulichen Flecken und einem Netz aus helleren Linien über dem Kinn.",
+			"Die Kröte sitzt in der Mitte einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Ein hoher grüner Standstein, der in der Luft schwebt und den Ketten festhalten.",
+			"Der Stein ist etwas oberhalb der Mitte am breitesten. Er verjüngt sich oben zu einer hohen Spitze und unten zu einer stumpfen Spitze, und diese untere Spitze schwebt knapp über dem Boden.",
+			"Er ist smaragdgrün mit Anflügen von Türkis.",
+			"Die Vorderseite ist mit geschwungenen Linien verziert: ein kleines rautenförmiges Auge oben, zwei Stiele, die sich von dort nach unten kringeln, und eine breite Mondsichel, deren Enden nach oben zeigen.",
+			"Unterhalb der Mondsichel geht ein dicker, dunkler Eisenring um den Stein.",
+			"Drei schwere, blauschwarze Ketten neigen sich vom Ring hinab zu kurzen Holzpfählen.",
+			"Die Pfähle stehen am Rand einer kahlen, sechseckigen, gestuften Plattform aus hellem blaugrünem Stein."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"Ein kleines, massives Kloster mit zwei Stockwerken, mit großen Felsbrocken, die um seine Mauern aufgetürmt sind.",
+			"Das obere Stockwerk ist viel kleiner als das untere und steht in der Mitte von dessen Dach.",
+			"Jedes Stockwerk hat ein steiles, tiefblaues Dach mit zwei schrägen Seiten.",
+			"Die Wände bestehen aus glattem, hell graulila Putz, und dicke Pfosten, die sich zum Boden hin verbreitern, stützen die unteren Ecken.",
+			"Türen sind nicht zu sehen, und Fenster gibt es keine außer ein paar winzigen dunklen Löchern.",
+			"Die Felsbrocken sind dunkelgrau und blaugrün, und sie verdecken den unteren Teil der Wände.",
+			"Darunter befindet sich eine sechseckige, gestufte Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Ein riesiger Geier, der mit erhobenem Hals und halb ausgebreiteten Flügeln steht.",
+			"Sein kahler Kopf ist leuchtend rot, mit kleinen schwarzen Augen und einem dicken, hakenförmigen, blauschwarzen Schnabel.",
+			"Der lange, nackte Hals ist faltig und in einem matteren Rot.",
+			"Die Brust ist mit hellblauen Federn bedeckt, die zum Schwanz hin schwarz werden.",
+			"Die Flügel sind von den Schultern abgespreizt, schwarz und blau, mit runden Spitzen und einem zerfransten hinteren Rand.",
+			"Der Geier steht auf zwei rosa Füßen mit Krallen und starrt geradeaus.",
+			"Sonst befindet sich nichts auf der sechseckigen, gestuften Plattform aus hellgrünem, rissigem Stein."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Vier dunkle Grabsteine, die dicht beieinander zwischen zackigen grauen Felsbrocken stehen.",
+			"Einer steht hinten, viel höher als die übrigen, mit einer dreieckigen Spitze.",
+			"Die drei davor sind dicke Platten mit abgerundeten Oberseiten auf schweren Sockeln, und jede neigt sich in einem anderen Winkel.",
+			"Alle bestehen aus blaugrünem Stein, an den Rändern angeschlagen, mit einem tiefen, dunklen Feld in der Vorderseite.",
+			"Auf den Feldern stehen keine Namen, nur schwache Flecken in Rostrot.",
+			"Die Plattform darunter ist sechseckig und gestuft, aus dem gleichen kalten, bemoosten Stein."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Ein heller Wirbelwind, der sich über einer kahlen Steinplattform dreht und breit genug ist, um den größten Teil davon zu bedecken.",
+			"Der Wind ist halb durchsichtig, ein milchiges, staubiges Weiß.",
+			"Von oben gesehen bildet er Ringe in Ringen, mit einem leeren Raum in der Mitte.",
+			"Feine, helle Linien verlaufen durch die Ringe, und helle Flocken fliegen um den äußeren Rand.",
+			"Unter dem Wind liegen ein paar scharfkantige, blaugraue Felsbrocken nahe dem Rand der Plattform.",
+			"Die Plattform ist sechseckig, gestuft und blaugrün, mit einer flachen Mulde in der Mitte und ein paar gelben Flecken."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Ein dicker, quadratischer Wachturm aus Stein, mit einem leuchtend blauen Dach über einem offenen Ausguck oben.",
+			"Die Wände bestehen aus dunkelgrauen Ziegeln, und an jeder Ecke verbreitert sich eine dicke Ziegelstütze in Stufen zum Boden hin.",
+			"Zwischen diesen Stützen hat jede Seite ein schmales, spitzes Fenster, innen schwarz.",
+			"Oben verbreitern sich die Wände, um den Boden des Ausgucks zu tragen, der an jeder Ecke einen großen Block aus hellem Stein hat.",
+			"Auf jedem Block steht ein kurzer Holzpfosten, und die vier Pfosten halten das Dach, eine Pyramide aus blauen Schieferplatten.",
+			"Der Ausguck ist leer.",
+			"Ein paar kantige Felsbrocken liegen am Fuß des Turmes, auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Eine gestufte Pyramide aus hellem Stein, die von oben gesehen wie ein Stern geformt ist.",
+			"Sie erhebt sich in Stufen, jede kleiner als die darunter, und der Rand jeder Stufe verläuft in scharfen Ecken im Zickzack ein und aus.",
+			"Ein Kanal mit türkisfarbenem Wasser verläuft um den Absatz jeder Stufe.",
+			"Die Wände zwischen den Kanälen sind cremeweiß, mit kleinen dunklen Löchern darin, und leuchtend grüne Kriechpflanzen hängen stellenweise an ihnen herab.",
+			"Oben ist eine glatte, spitze Pyramide, fast weiß, mit einem schmalen dunklen Band darum und einer Reihe schmaler Schlitze unter dem Band.",
+			"Der Tempel steht auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Ein kleiner Kreis aus rauen Standsteinen, mit langen Platten, die quer über ihren Oberseiten liegen.",
+			"Die Standsteine sind kurze, dicke Pfeiler aus dunkel blaugrauem Fels, rissig und grob viereckig.",
+			"Die Platten sind heller grau, mit abgenutzten, abgerundeten Enden, und jede ruht auf zwei Pfeilern.",
+			"Der Kreis ist fast vollständig, aber es gibt Lücken, über denen keine Platte liegt.",
+			"In seinem Inneren liegen nur ein paar lose, dunkle Felsbrocken, und auf dem Boden ist etwas gelbes Moos.",
+			"Der Kreis steht auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Ein Bündel riesiger Tentakel, die aus einer Pfütze aus schwarzem Nebel aufragen.",
+			"Die dicksten stehen in der Mitte und knicken an der Spitze um.",
+			"Sie sind unten fast schwarz und oben glänzend blaugrün.",
+			"Ein Muster aus Pfeilspitzen verläuft an ihrem Rücken hinauf, und unter den Spitzen ist ein Fleck in leuchtendem Magenta.",
+			"Um sie herum ringeln sich dünnere, schlichtere Tentakel, mit runden schwarzen Löchern nahe ihren Enden.",
+			"Der Nebel unten ist schwarz mit einem Hauch von Violett, und kein Körper ist darin zu sehen.",
+			"Die Tentakel und der Nebel bedecken den größten Teil einer sechseckigen, gestuften Plattform aus hellem, rissigem Stein."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Eine riesige Schatztruhe mit einem hohen orangen Banner, das dahinter lehnt.",
+			"Die Truhe besteht aus rotbraunem Holz mit einem hohen, gewölbten Deckel, und dicke Bänder aus silbrigem Stahl verlaufen über den Deckel.",
+			"Auf der Vorderseite des Deckels befindet sich eine runde Metallplatte mit dem Gesicht eines zornigen Löwen, der leuchtend orange Augen hat.",
+			"Zwei schwere Schlösser, eines auf jeder Seite unter dem Gesicht, halten den Deckel geschlossen.",
+			"Das Banner ragt hinter einer Ecke auf, an einer schwarzen Eisenstange mit einer Speerspitze oben.",
+			"Sein Tuch ist schlicht und dunkelorange, hängt in weichen Falten von einer Querstange und ist unten in zwei lange Spitzen geschnitten.",
+			"Beide stehen auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Eine riesige Steinstatue einer Gestalt mit Kapuze, von der nur Kopf, Schultern und Brust über dem Boden zu sehen sind.",
+			"Die Kapuze ist hoch und schmal, mit einer weiten Öffnung vorne.",
+			"Darin ist kein Gesicht, nur massives Schwarz, mit zwei kleinen, schrägen Augen, die orange glühen.",
+			"Unterhalb der Kapuze bedeckt ein Umhang die runden, schweren Schultern und legt sich in tiefen Falten über die Brust.",
+			"Der Stein ist blaugrau, hinten glatt und vorne rissig, und Arme oder Hände sind nicht zu sehen.",
+			"Felsbrocken liegen um die Statue, auf einer sechseckigen, gestuften Plattform aus bemoostem blaugrünem Stein."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Ein kleines Steingebäude in der Form eines antiken Tempels: ein langes, steiles Dach auf vier Eckpfeilern, mit einem geschlossenen Raum, der darunter zurückversetzt liegt.",
+			"Das Dach ist mit dicken, unebenen Schieferplatten in dunklem Blaugrün gedeckt, mit Tupfen aus gelbgrünem Moos dazwischen.",
+			"Die Pfeiler stehen auf einem massiven Sockel aus grauen Blöcken, und die Wände des Raumes sind zwischen ihnen zu sehen.",
+			"Vorne führen breite Stufen zwischen zwei schrägen Mauern den Sockel hinauf.",
+			"Oben an den Stufen ist die Tür des Raumes. Sie ist dunkel, mit senkrechten Stäben, in einem blaugrauen Rahmen mit einer kleinen spitzen Oberseite.",
+			"Das Gebäude steht auf einer sechseckigen, gestuften Plattform aus hellem Stein mit Moosflecken."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Vier hohe, zerbrochene Platten aus hellem, fast weißem Stein, die nebeneinander in einer unregelmäßigen Reihe stehen.",
+			"Den beiden in der Mitte fehlt dazwischen ein großes, rundes Stück.",
+			"Die höhere dieser beiden ist in einer tiefen Kurve ausgeschnitten, und ihre Oberseite ragt über die Lücke hinaus.",
+			"Die daneben ist in einer passenden Kurve ausgeschnitten, sodass beide zusammen einen Teil eines Kreises bilden.",
+			"Eckige Runen sind bei beiden entlang der Kurve eingeritzt.",
+			"Die beiden äußeren Platten sind niedriger, rissig und leer, mit schrägen, abgebrochenen Oberseiten.",
+			"Dunkelblaue Felsbrocken liegen unten herum, auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein mit einem Fleck aus gelbem Moos."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Ein riesiger Schild aus Gold und Türkis in der Form eines Sarges, der über einer kahlen Steinplattform schwebt.",
+			"Er hängt aufrecht, ein wenig geneigt, und verjüngt sich unten zu einer Spitze knapp über dem Boden.",
+			"Der Rahmen besteht aus dickem, abgenutztem Gold, mit einer Kerbe an jeder oberen Ecke.",
+			"Innerhalb des Rahmens ist der Schild leuchtend türkis, mit dunklen, geschwungenen Rissen.",
+			"Aus der Mitte ragt der Kopf eines goldenen Ungeheuers, mit schweren, zornigen Brauen, leuchtend blauen Augen und einer langen, schmalen Schnauze, die gerade nach unten zeigt.",
+			"Die andere Seite des Schildes hat einen identischen Kopf.",
+			"Die Plattform darunter ist sechseckig, gestuft und besteht aus blaugrünem Stein."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Ein schmaler Turm aus stahlblauem Stein, mit vier hohen Spitzen oben und einem Ring kürzerer Spitzen rund um den Fuß.",
+			"Der Turm ist rund, mit schweren Steinbändern darum, und von gemeißelten, gewundenen Rillen überzogen.",
+			"Etwa auf halber Höhe leuchten ein paar schmale Fenster hellrot.",
+			"Die Spitze verbreitert sich zu einem flachen Dach, in das ein sternförmiges Zeichen gemeißelt ist.",
+			"Die vier Spitzen stehen um den Rand dieses Daches, dünn und zackig, mit rostroten Flecken.",
+			"Unten neigt sich der Ring aus Steinspitzen nach außen, vom Turm weg.",
+			"Alles steht auf einer sechseckigen, gestuften Plattform aus hellgrünem Stein."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"Die Ruine eines Steinhauses, von dem nur eine Ecke steht, mit einer roten Fahne, die darüber weht.",
+			"Zwei Wände aus großen, dunkel blaugrauen Blöcken treffen sich in der Ecke. Sie sind dort am höchsten und werden zu beiden Seiten niedriger.",
+			"Oben auf der Ecke trägt eine dünne Stange eine lange rote Fahne mit gespaltenem Ende.",
+			"Innerhalb der Ecke lehnen zerbrochene orangebraune Balken in schiefen Winkeln, und zwei krumme Holzstufen führen zu einem niedrigen Steinblock hinauf.",
+			"Davor steht eine unbeschädigte Lampe: ein schlanker blauer Pfosten mit einer kleinen orangen Laterne oben darauf, unter einem weiten Dach mit hochgebogenen Ecken.",
+			"Alles steht auf einer sechseckigen, gestuften Plattform aus hellem blaugrünem Stein."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Ein riesiges Vermessungsgerät aus Messing: ein Fernrohr, das auf vier langen Beinen ruht, mit einem Kompass darunter.",
+			"Die Beine stehen auf einem breiten Sockel aus Messing, je zwei auf jeder Seite, und eine Querstange verbindet sie oben.",
+			"Das Fernrohr liegt quer auf dieser Stange.",
+			"Es ist ein dickes goldenes Rohr mit einer dunklen Glaslinse am vorderen Ende, und ein schlankeres Rohr ist oben daran befestigt.",
+			"Neben dem Fernrohr hängt ein gebogener Messingbogen zum Messen von Winkeln an der Stange.",
+			"Der Kompass steht auf dem Sockel zwischen den Beinen. Er hat ein rundes weißes Zifferblatt und eine dicke, rautenförmige rote Nadel.",
+			"Der Sockel steht auf einer gestuften, sechseckigen Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"Ein kleines Steinfort aus zwei Teilen: ein breiter, niedriger Block und ein kleinerer, quadratischer Turm auf dessen Dach.",
+			"Zinnen aus quadratischen Steinblöcken verlaufen um die Oberseite beider Teile.",
+			"Der Turm steht zu einem Ende des Daches hin und hat oben einen Boden aus braunen Brettern.",
+			"Die Wände sind hell blaugrau mit kleinen dunklen Löchern und nahe dem Boden grün und gelb verfärbt.",
+			"Ein dicker Block aus dunklem Stein mit schrägen Seiten stützt jede Ecke des unteren Teils.",
+			"Eine schlichte Holztür in einer seiner langen Wände ist geschlossen.",
+			"Große, scharfkantige Felsbrocken liegen an den Wänden, auf einer sechseckigen, gestuften Plattform aus blaugrünem Stein."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Eine riesige grüne Wurzel, die aus dem Boden wächst, mit einem Ring kleinerer Wurzeln an ihrem Fuß.",
+			"Die große Wurzel ist unten so dick wie ein Baumstamm.",
+			"Sie steigt auf, biegt sich oben ganz um und reicht zur Seite hinaus, wobei sie sich zu einer scharfen, gekrümmten Spitze verjüngt.",
+			"Sie ist olivgrün mit tiefen Rillen und Knoten und wird zur Spitze hin leuchtend blaugrün.",
+			"Einige der kleineren Wurzeln liegen am Stein entlang, und andere heben ihre Enden und rollen sie zu Spiralen ein.",
+			"Alle wachsen von einer Stelle in der Mitte einer sechseckigen, gestuften Plattform aus hellem blaugrünem Stein."
+		]
+	}
+}

@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Ein Teich mit leuchtend grünem Wasser, umgeben von einem Ring aus grauen Felsbrocken.",
+			"Die Felsen sind unterschiedlich hoch, und auf einer Seite ragt ein zackiger, spitzer Felsen etwa doppelt so hoch auf wie die anderen.",
+			"Hellere grüne Lichtwirbel ziehen über das Wasser und färben die Felsen ringsum grünlich.",
+			"Am Wasserrand wachsen drei Büschel Rohrkolben mit dicken braunen Kolben, blaugrünen Stängeln und vergilbenden Blättern.",
+			"Niedrige, grüne Blattpflanzen wachsen an der Außenseite der Felsen entlang."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Ein kleiner Teich mit leuchtend grünem Wasser, umgeben von einem niedrigen Ring aus rauen grauen Felsen.",
+			"Der Ring ist vorne am niedrigsten und steigt nach hinten zu einem breiten, knolligen Felsbrocken an.",
+			"Hellere grüne Lichtwirbel ziehen über das Wasser, und die Steine daneben haben einen grünen Schimmer.",
+			"Am Wasserrand wachsen zwei stachelige Büschel aus dunkelgrünen Blättern mit etwas Blau und Orange darin."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Ein Teich mit leuchtend blauem Wasser, umgeben von einem Ring aus grauen Felsbrocken.",
+			"Die Felsen sind unterschiedlich hoch, und auf einer Seite ragt ein zackiger, spitzer Felsen etwa doppelt so hoch auf wie die anderen.",
+			"Hellblaue Lichtwirbel ziehen über das Wasser und färben die Felsen ringsum bläulich.",
+			"Am Wasserrand wachsen drei Büschel Rohrkolben mit dicken braunen Kolben, blaugrünen Stängeln und vergilbenden Blättern.",
+			"Niedrige, grüne Blattpflanzen wachsen an der Außenseite der Felsen entlang."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Ein kleiner Teich mit leuchtend blauem Wasser, umgeben von einem niedrigen Ring aus graubraunen Felsbrocken.",
+			"Der Ring ist vorne am niedrigsten und steigt nach hinten zu einem breiten, knolligen Felsbrocken an.",
+			"Hellere blaue Lichtwirbel ziehen über das Wasser, und die Steine daneben haben einen blauen Schimmer.",
+			"Weder im Teich noch um ihn herum wachsen Pflanzen."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Ein Teich mit leuchtend orangefarbenem und goldenem Wasser, umgeben von einem Ring aus grauen Felsbrocken.",
+			"Die Felsen sind unterschiedlich hoch, und auf einer Seite ragt ein zackiger, spitzer Felsen etwa doppelt so hoch auf wie die anderen.",
+			"Helle gelbe Wirbel ziehen über das Wasser, und die Felsen ringsum sind mit Gold und Rostrot gestreift.",
+			"Winzige orangefarbene Funken steigen von der Oberfläche auf.",
+			"Am Wasserrand wachsen drei Büschel Rohrkolben mit dicken goldbraunen Kolben und blaugrünen Stängeln, und niedrige, grüne Blattpflanzen wachsen an der Außenseite der Felsen entlang."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Ein kleiner Teich mit leuchtend orangefarbenem und goldenem Wasser, umgeben von einem niedrigen Ring aus grauen Felsen.",
+			"Der Ring ist vorne am niedrigsten und steigt nach hinten zu einem breiten, knolligen Felsbrocken an.",
+			"Helle gelbe Wirbel ziehen über das Wasser, und die Steine daneben sind gold und orange gefärbt.",
+			"Winzige orangefarbene Funken steigen von der Oberfläche auf.",
+			"Weder im Teich noch um ihn herum wachsen Pflanzen."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Ein Teich mit leuchtend blauem Wasser, umgeben von einem Ring aus grauen Felsbrocken.",
+			"Die Felsen sind unterschiedlich hoch, und auf einer Seite ragt ein zackiger, spitzer Felsen etwa doppelt so hoch auf wie die anderen.",
+			"Hellblaue Lichtwirbel ziehen über das Wasser und färben die Felsen ringsum bläulich.",
+			"Am Wasserrand wachsen drei Büschel Rohrkolben mit dicken braunen Kolben, blaugrünen Stängeln und vergilbenden Blättern.",
+			"Niedrige, grüne Blattpflanzen wachsen an der Außenseite der Felsen entlang."
+		]
+	}
+}

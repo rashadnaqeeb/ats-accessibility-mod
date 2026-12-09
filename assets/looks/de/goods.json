@@ -1,0 +1,446 @@
+{
+	"Blight Fuel": {
+		"text": [
+			"Ein Feuerstrahl, der aus dem Ende einer Stahldüse schießt.",
+			"Die Flammen sind dort, wo sie beginnen, fast weiß und breiten sich dann weit in Gelb, Orange und Rot aus, und hellblaue Bänder mit dünnen goldenen Rändern verlaufen um die Düse."
+		]
+	},
+	"Hearth Parts": {
+		"text": [
+			"Eine runde Glasflasche, mit einem Korken verschlossen und mit Golddraht umwickelt, voll von wirbelndem orangefarbenem Feuer.",
+			"Zwischen den Flammen im Inneren ist ein einzelnes großes, blasses Auge mit einer hellroten Iris."
+		]
+	},
+	"[Crafting] Coal": {
+		"text": [
+			"Eine kleine Pyramide aus schwarzen Klumpen, die von innen brennt.",
+			"Gelbes Licht scheint durch die Spalten zwischen ihnen, und ein rotorangefarbenes Glühen umgibt den ganzen Haufen."
+		]
+	},
+	"[Crafting] Dye": {
+		"text": [
+			"Drei steile Haufen farbigen Pulvers auf zerknitterten Bögen aus cremefarbenem Papier oder Stoff.",
+			"Der vordere Haufen ist anthrazitschwarz, und dahinter sind ein hellblauer und ein tiefroter."
+		]
+	},
+	"[Crafting] Flour": {
+		"text": [
+			"Ein voller Sack aus goldbraunem Stoff, oben aufgerollt, sodass ein Hügel aus weichem weißem Pulver zu sehen ist.",
+			"Auf der Vorderseite ist ein dunkelbrauner Kreis aufgestempelt, mit geschwungenen, blättrigen Stängeln darin."
+		]
+	},
+	"[Crafting] Oil": {
+		"text": [
+			"Eine Glasflasche mit einem Korken, schräg gekippt und fast voll mit klarer goldener Flüssigkeit.",
+			"Ihr breites cremefarbenes Etikett ist mit einer dünnen roten Linie eingefasst und mit einem gezackten, gekringelten roten Zeichen bedruckt."
+		]
+	},
+	"[Crafting] Salt": {
+		"text": [
+			"Zwei raue Brocken blauen Gesteins, ein kleiner, der sich an einen viel größeren lehnt.",
+			"Sie sind dort, wo das Licht hinfällt, hellblau und an den schattigen Seiten tiefblau."
+		]
+	},
+	"[Crafting] Sea Marrow": {
+		"text": [
+			"Der Schädel eines Tieres mit schwerem Kiefer, aus gelblichem Knochen, mit weit geöffnetem Maul.",
+			"Die Stirn ist glatt und gewölbt über einer kleinen, schrägen Augenhöhle, und an der Vorderseite beider Kiefer sitzen hakenförmige Fangzähne."
+		]
+	},
+	"[Food Processed] Biscuits": {
+		"text": [
+			"Drei dicke, runde Kekse, oben orangegolden gebacken.",
+			"Ihre hellen Seiten zeigen viele dünne, blättrige Schichten, und ein Keks lehnt an den beiden anderen."
+		]
+	},
+	"[Food Processed] Jerky": {
+		"text": [
+			"Zwei lange, flache Streifen getrockneten Fleisches, leicht gewellt.",
+			"Sie sind ziegelrot, mit dunklen Rillen, die schräg über sie verlaufen."
+		]
+	},
+	"[Food Processed] Paste": {
+		"text": [
+			"Eine schlichte graubraune Schüssel mit dicker, glänzender, hellorangebrauner Paste, zu einer weichen Spitze aufgehäuft.",
+			"Öl liegt um ihren Rand, und ein Zweig mit hellgrünen, spitzen Blättern steckt an einer Seite."
+		]
+	},
+	"[Food Processed] Pickled Goods": {
+		"text": [
+			"Ein dickes Glas, vollgepackt mit langen, gebogenen, orangeroten Streifen, die an der Seite durchscheinen.",
+			"Hellblauer Stoff bedeckt den Deckel, mit gerüschtem Rand, und ist mit braunem Bindfaden festgebunden."
+		]
+	},
+	"[Food Processed] Pie": {
+		"text": [
+			"Ein dickes Stück goldene Pastete, vom Rest abgezogen, sodass das Innere zu sehen ist.",
+			"Die Füllung ist dunkel rotbraun und glänzend, und die Kruste hat oben Schlitze und ist mit gehackten grünen Kräutern bestreut."
+		]
+	},
+	"[Food Processed] Porridge": {
+		"text": [
+			"Eine tiefgrüne Schüssel mit cremigem Haferbrei und drei Belägen nebeneinander: Scheiben hellrosa Frucht, eine Handvoll brauner Samen und ein kleiner Haufen orangefarbener Streifen.",
+			"Der blaugraue Griff eines Löffels ragt heraus."
+		]
+	},
+	"[Food Processed] Skewers": {
+		"text": [
+			"Zwei spitze Holzstäbe, vollgepackt mit Stücken gegrillter oranger Nahrung.",
+			"Dunkle Grillstreifen kreuzen die Stücke, und dazwischen sind einige runde Pilzköpfe, jeder mit einem hellen Stern in die Oberseite geschnitten."
+		]
+	},
+	"[Food Raw] Berries": {
+		"text": [
+			"Eine pralle, glänzende rote Beere, fast herzförmig, die unter zwei grünen Blättern hängt.",
+			"Ihr hellgrüner Stiel ist mit Dornen bedeckt und biegt sich in einem weiten Bogen herum, und ein Teil einer zweiten Beere ist oben zu sehen."
+		]
+	},
+	"[Food Raw] Eggs": {
+		"text": [
+			"Zwei große Eier nebeneinander.",
+			"Das vordere steht aufrecht, cremefarben mit braunen Sprenkeln und einem durchgehend braunen Boden, und das dahinter ist größtenteils mit braunen Flecken bedeckt."
+		]
+	},
+	"[Food Raw] Fish": {
+		"text": [
+			"Der Kopf eines großen, hellblauen Fisches, von der Seite gesehen.",
+			"Er hat ein rundes, dunkles Auge mit bernsteinfarbenem Rand und dicke türkise Lippen, am Mundwinkel nach unten gezogen, und überlappende Schuppen beginnen hinter der Stirn."
+		]
+	},
+	"[Food Raw] Grain": {
+		"text": [
+			"Ein Bündel reifer goldener Ähren, an den Halmen fest zusammengebunden und mit den Köpfen nach unten hängend.",
+			"Die prallen Körner sitzen dicht an jeder Ähre, und trockene, gekringelte Blätter ragen um den Knoten heraus."
+		]
+	},
+	"[Food Raw] Herbs": {
+		"text": [
+			"Drei Arten frischer grüner Kräuter, zu einem Bund zusammengefasst.",
+			"An einer Seite sind lange, weiche Blätter mit hellen Rändern, an der anderen ein Büschel glänzender, runder Blätter, und darüber biegt sich ein Zweig mit kurzen, dünnen Nadeln."
+		]
+	},
+	"[Food Raw] Insects": {
+		"text": [
+			"Eine dicke, glänzende Made, fast zu einem Ring gekrümmt.",
+			"Ihr Körper besteht aus bernsteinfarbenen und orangen Segmenten und läuft zu einem dünnen Schwanz zu, und ihr kleiner, heller Kopf endet in einem Paar stumpfer Zangen."
+		]
+	},
+	"[Food Raw] Meat": {
+		"text": [
+			"Ein dickes Stück rohes Fleisch, hellrot und mit Weiß durchzogen.",
+			"Eine Seite ist in einer glatten Rundung nach innen geschnitten, und ein Streifen cremefarbenes Fett verläuft entlang der Unterkante, über dunkler, purpurner Haut."
+		]
+	},
+	"[Food Raw] Mushrooms": {
+		"text": [
+			"Vier Pilze unterschiedlicher Größe, die dicht beieinander wachsen, mit glatten orangen Hüten.",
+			"Die Unterseiten sind fein mit Lamellen gezeichnet, die in dicke, cremefarbene Stiele übergehen, jeder mit zerrissenen Hautringen darum."
+		]
+	},
+	"[Food Raw] Roots": {
+		"text": [
+			"Eine dicke, orangebraune Wurzel, zu einem Haken gekrümmt.",
+			"Oben ist sie stumpf und läuft zu einer dünnen, gekringelten Spitze zu, mit feinen dunklen Falten, die an ihrer Seite eine Spirale bilden."
+		]
+	},
+	"[Food Raw] Vegetables": {
+		"text": [
+			"Ein dickes grünes Gemüse mit einem runden, knolligen Kopf, in der Form fast wie ein Blumenkohl.",
+			"Der Kopf ist limettengrün und sitzt zwischen großen, dunklen Blättern mit gerüschten Rändern, auf einem hellgrünen Strunk."
+		]
+	},
+	"[Mat Processed] Bricks": {
+		"text": [
+			"Eine Ecke eines dicken, hellbraunen Ziegels, aus der Nähe gesehen.",
+			"Runde Löcher gehen durch seine flache Oberseite nach unten, seine Kanten sind leicht abgenutzt, und die Oberfläche ist dunkelbraun gesprenkelt."
+		]
+	},
+	"[Mat Processed] Fabric": {
+		"text": [
+			"Hellblauer Stoff, der in breiten, glatten Falten liegt.",
+			"Die Oberseite jeder Falte ist im Licht hellblau, und die Vertiefungen dazwischen sind dunkelblau."
+		]
+	},
+	"[Mat Processed] Parts": {
+		"text": [
+			"Ein schweres Stahlzahnrad, gekippt, sodass seine Vorderseite zu sehen ist.",
+			"Dicke, weit auseinander stehende Zähne ragen rund um den Rand heraus, und erhabene Ringe umgeben das Loch in der Mitte, alles aus glattem grauem Metall."
+		]
+	},
+	"[Mat Processed] Pipe": {
+		"text": [
+			"Ein poliertes, orangebraunes Kupferrohr mit einem scharfen Knick.",
+			"Sein offenes Ende zeigt zur Seite, mit blauem Licht im Inneren, und leuchtende blaue Wassertropfen fallen vom Rand."
+		]
+	},
+	"[Mat Processed] Planks": {
+		"text": [
+			"Zwei dicke Bretter aus hellgelbem Holz, eines auf dem anderen liegend.",
+			"Sie sind an den Enden gerade abgeschnitten, aber ihre Längskanten sind mit rauer, dunkler Rinde bedeckt."
+		]
+	},
+	"[Mat Raw] Algae": {
+		"text": [
+			"Schleimige Stränge in hellem Grün, zu einer Spirale verwirbelt.",
+			"Die Mitte ist der hellste Teil, und dunklere, zerfranste Fäden hängen an den Rändern heraus."
+		]
+	},
+	"[Mat Raw] Clay": {
+		"text": [
+			"Ein grob zugeschnittener, goldorangefarbener Block mit weichen Kanten.",
+			"Seine Oberfläche ist uneben und leicht ausgehöhlt, und die vorderste Ecke ist glatt, hell und glänzend."
+		]
+	},
+	"[Mat Raw] Leather": {
+		"text": [
+			"Ein Stück weiche, kastanienbraune Haut, mit einem Teil, der über den Rest gefaltet ist.",
+			"Helle Falten und Schrammen sind auf der Oberfläche, und die Kanten sind dick und grob geschnitten."
+		]
+	},
+	"[Mat Raw] Plant Fibre": {
+		"text": [
+			"Ein dickes Bündel langer, strohfarbener Fasern.",
+			"Ein hellgraugrünes Band bindet es oben fest zusammen, und darunter wird es breiter, mit losen Strähnen, die herausragen."
+		]
+	},
+	"[Mat Raw] Reeds": {
+		"text": [
+			"Ein festes Bündel hellgrüner, gegliederter Halme, das schräg liegt.",
+			"Ein Streifen weißen Stoffes ist nahe den abgeschnittenen Enden um sie geknotet, und einige schmale Blätter ragen an den Seiten heraus."
+		]
+	},
+	"[Mat Raw] Resin": {
+		"text": [
+			"Ein flacher, runder, cremefarbener Topf, voll mit dunklem, rotbraunem Sirup.",
+			"Sein gewölbter Deckel ist zur Seite angehoben, und helle, klebrige Fäden spannen sich zwischen dem Deckel und dem Rand."
+		]
+	},
+	"[Mat Raw] Scales": {
+		"text": [
+			"Große blaugrüne Schuppen, an einem Ende rund und am anderen spitz, die einander überlappen.",
+			"Feine gebogene Rippen überziehen sie, und sie schimmern von Türkis bis Hellblau, mit Spuren von Rosa und Gold nahe den Rändern."
+		]
+	},
+	"[Mat Raw] Sparkdew": {
+		"text": [
+			"Eine tropfenförmige Glasflasche mit leuchtender blauer Flüssigkeit, mit rotem Band, das um ihren Hals gewickelt und verknotet ist.",
+			"Winzige helle Pünktchen schweben im Inneren, und nahe der Oberseite ist ein schwacher Schwung helleren Blaus in der dunkleren Flüssigkeit."
+		]
+	},
+	"[Mat Raw] Stone": {
+		"text": [
+			"Ein großer, blockiger grauer Felsbrocken mit flacher Oberseite und einem schwachen Violettstich.",
+			"Risse und Absätze verlaufen an seinen Seiten hinab, und kleinere Gesteinsbrocken liegen am Fuß herum."
+		]
+	},
+	"[Mat Raw] Wood": {
+		"text": [
+			"Frisch geschnittene Baumstämme, auf ihren Seiten aufgeschichtet, mit den Enden nach außen.",
+			"Die gesägten Enden sind hellgelb mit deutlichen Jahresringen, und die braune Rinde ist an einigen Stellen abgegangen und zeigt helles Holz darunter."
+		]
+	},
+	"[Metal] Copper Bar": {
+		"text": [
+			"Ein dicker, hellorangefarbener Metallbarren, geformt wie ein Ziegel mit abgerundeten Ecken.",
+			"In der Oberseite ist eine tiefe rechteckige Mulde, und die Kanten glänzen dort, wo das Licht hinfällt."
+		]
+	},
+	"[Metal] Copper Ore": {
+		"text": [
+			"Ein zackiger Klumpen hellorangefarbenes Erz, der an einer Seite in eine stumpfe Spitze ausläuft.",
+			"Seine rauen, gesplitterten Flächen sind im Licht hell pfirsichfarben und im Schatten dunkel rostrot."
+		]
+	},
+	"[Metal] Crystalized Dew": {
+		"text": [
+			"Ein glatter, hellblauer Metallbarren mit flacher Oberseite und schrägen Seiten.",
+			"Wellenlinien winden sich hindurch, die Kanten glänzen eisig weiß, und kleine blaue Funken sind darüber verstreut."
+		]
+	},
+	"[Needs] Ale": {
+		"text": [
+			"Ein robuster Holzkrug aus senkrechten Brettern, mit zwei dunklen Metallreifen und einem dicken Metallhenkel.",
+			"Cremiger Schaum läuft über den Rand und an einer Seite hinab, und in der Mitte ist ein wenig rötliches Getränk zu sehen."
+		]
+	},
+	"[Needs] Boots": {
+		"text": [
+			"Ein Paar feste braune Knöchelstiefel aus Leder, einer im Licht und der andere im Schatten dahinter.",
+			"Der vordere Stiefel hat eine glatte hellbraune Kappe, eine gekreuzte Schnürung an der Seite und eine breite, helle Stulpe, die zu einer Spitze nach unten gefaltet ist."
+		]
+	},
+	"[Needs] Coats": {
+		"text": [
+			"Der obere Teil eines hellgrünen Mantels mit Kapuze, der aufrecht steht, ohne dass jemand darin steckt.",
+			"Die offene Kapuze ist innen dunkel, gelber Besatz verläuft um sie und an der Vorderseite hinunter, und ein breiter gelber Streifen kreuzt die Brust."
+		]
+	},
+	"[Needs] Incense": {
+		"text": [
+			"Eine runde goldbraune Schachtel voll hellblauer Kristalle.",
+			"Der Deckel ist halb geöffnet darüber abgestützt, und sowohl Schachtel als auch Deckel sind rundum mit Spiralen und Schnörkeln beschnitzt."
+		]
+	},
+	"[Needs] Scrolls": {
+		"text": [
+			"Ein langer Streifen vergilbtes Pergament, unten aufgerollt und in losen Falten liegend.",
+			"Große, geschwungene blauschwarze Handschrift in einer unlesbaren Schrift bedeckt es, und seine Kanten sind eingerissen und zerfranst."
+		]
+	},
+	"[Needs] Scrolls - tutorial": {
+		"text": [
+			"Ein langer Streifen vergilbtes Pergament, unten aufgerollt und in losen Falten liegend.",
+			"Große, geschwungene blauschwarze Handschrift in einer unlesbaren Schrift bedeckt es, und seine Kanten sind eingerissen und zerfranst."
+		]
+	},
+	"[Needs] Tea": {
+		"text": [
+			"Eine blaugraue Tasse auf einer passenden Untertasse, voll mit leuchtendem grünem Tee.",
+			"Lichtfäden bilden ein Netz über seiner Oberfläche, grüne Funken steigen daraus auf, und frische Blätter mit gezackten Rändern stehen am Rand."
+		]
+	},
+	"[Needs] Training Gear": {
+		"text": [
+			"Ein Übungsschwert aus Bambusstreifen.",
+			"Weißer Stoff umwickelt den langen Griff und bindet die Klinge ein Stück weit hinunter, und rote Schnur ist unter dem runden hölzernen Handschutz geknotet, mit losem, ausgefranstem Ende."
+		]
+	},
+	"[Needs] Wine": {
+		"text": [
+			"Ein breiter, runder Glaskrug mit hellvioletter Flüssigkeit, mit seiner unteren Hälfte in einem geflochtenen Weidenkorb.",
+			"Der Wein wirbelt nach oben zum verkorkten Hals, und ein Henkel aus Weide verbindet den Hals mit dem Korb."
+		]
+	},
+	"[Other] Fertilizer": {
+		"text": [
+			"Ein voller, quadratischer Sack aus hellbraunem Stoff, an jeder seiner vier Ecken zu einer kleinen Spitze ausgezogen.",
+			"Ein weißer Ring mit einem Blattzweig darin ist auf die Vorderseite gestempelt, und eine Seite ist mit groben Kreuzstichen geschlossen."
+		]
+	},
+	"[Other] Fishing Bait": {
+		"text": [
+			"Ein quadratischer, blaugrauer Bottich, hoch aufgehäuft mit weichen Klumpen aus bröseligem, orangebraunem Schrot.",
+			"Eine hölzerne Schaufel steckt an einer Seite im Haufen, mit nach oben ragendem Stiel."
+		]
+	},
+	"[Other] Fuel Rod": {
+		"text": [
+			"Ein schmaler Metallstab mit einer scharfen, hellblauen Spitze an seinem Ende.",
+			"Dunkle, gekringelte Linien zieren den silbrigen Schaft, der Kragen unter der Spitze ist glänzend blau, und blaues Licht leuchtet rundherum."
+		]
+	},
+	"[Packs] Pack of Building Materials": {
+		"text": [
+			"Eine robuste, geschlossene Holzkiste mit flachem Deckel.",
+			"Abgenutzte graue Metallstreifen bedecken jede Kante, und weitere verlaufen schräg über die Bretter der Vorderseite und der Oberseite."
+		]
+	},
+	"[Packs] Pack of Crops": {
+		"text": [
+			"Ein voller, cremefarbener Sack, in einen runden Holzkorb gepackt.",
+			"Der Hals des Sacks ist mit brauner Schnur zugebunden, mit seinem gerüschten oberen Ende offen über dem Knoten, und der helle Stoff scheint durch Lücken zwischen den Latten des Korbs."
+		]
+	},
+	"[Packs] Pack of Luxury Goods": {
+		"text": [
+			"Die Ecke einer Truhe aus poliertem, rotbraunem Holz, in silbrigem Metall gefasst.",
+			"Eine quadratische Schlossplatte mit einem T-förmigen Schlüsselloch sitzt vorn neben einem rautenförmigen silbernen Beschlag, und ein weißes Funkeln blitzt an der oberen Ecke."
+		]
+	},
+	"[Packs] Pack of Provisions": {
+		"text": [
+			"Ein voller Rucksack aus hellrotem Stoff, mit einer Trageschlaufe oben.",
+			"Zotteliges, cremefarbenes Vlies besetzt die große Klappe, und ein brauner Lederriemen schnallt sie vorn fest."
+		]
+	},
+	"[Packs] Pack of Trade Goods": {
+		"text": [
+			"Eine geschlossene violette Truhe mit gewölbtem Deckel.",
+			"Dickes silbergraues Metall fasst ihre Kanten ein, dunkle Nieten sprenkeln die violetten Felder, und vorn sitzt ein schildförmiges Schloss."
+		]
+	},
+	"[Tools] Simple Tools": {
+		"text": [
+			"Das gebogene Ende eines Stahlbrecheisens, zu einem U geformt, mit flacher, gekerbter Spitze.",
+			"Das Metall hat einen blauen Glanz, und heller Stoff ist um den Schaft gewickelt."
+		]
+	},
+	"[Valuable] Amber": {
+		"text": [
+			"Ein dickes, rundes Stück Bernstein, am Rand mit flachen Flächen geschliffen.",
+			"Seine Seiten sind dunkelorange und seine flache Vorderseite ist golden, mit einem dunkleren Schwung tief im Inneren, und ein weißes Funkeln blitzt an seinem Rand."
+		]
+	},
+	"[Valuable] Ancient Tablet": {
+		"text": [
+			"Eine Platte aus hellgrünem Stein, an den Rändern angeschlagen und gebrochen.",
+			"Ihre Fläche ist mit eingemeißelten Kreisen bedeckt, großen und kleinen, mit Reihen winziger Symbole darin, und tiefe, gerade Rillen verlaufen zwischen ihnen über den Stein."
+		]
+	},
+	"[Valuable] Thunderblight Shard": {
+		"text": [
+			"Große, scharfe Kristallklingen, innen hellblau und violett, die nebeneinander schräg nach oben ragen.",
+			"Jede Kante leuchtet hellblau, und gezackte Blitze laufen durch die dunkelblaue Luft um sie herum."
+		]
+	},
+	"[Vessel] Barrels": {
+		"text": [
+			"Ein dickes Holzfass, schräg gekippt, sodass sein flaches Ende zu sehen ist.",
+			"Es besteht aus goldbraunen Brettern, die sich in der Mitte wölben, und wird von zwei schwarzen Metallreifen fest zusammengehalten."
+		]
+	},
+	"[Vessel] Pottery": {
+		"text": [
+			"Ein rundes Tongefäß in schlichtem, hellem Beige, unbemalt und glatt.",
+			"Er hat einen kurzen Hals, einen dicken Rand und an jeder Seite des Halses einen Henkel in Schlaufenform."
+		]
+	},
+	"[Vessel] Waterskin": {
+		"text": [
+			"Eine braune Lederflasche, am Ende nach oben gebogen, mit einem Korken im schmalen Hals.",
+			"Dicke, helle Schnur schnürt die Naht an der Innenkurve zu, und ein langer Lederriemen hängt vom Hals herab."
+		]
+	},
+	"[WE] Fuel Core": {
+		"text": [
+			"Eine tropfenförmige Glasflasche mit leuchtender blauer Flüssigkeit, mit rotem Band, das um ihren Hals gewickelt und verknotet ist.",
+			"Winzige helle Pünktchen schweben im Inneren, und nahe der Oberseite ist ein schwacher Schwung helleren Blaus in der dunkleren Flüssigkeit."
+		]
+	},
+	"[Water] Clearance Water": {
+		"text": [
+			"Eine große Welle goldener Flüssigkeit, die sich um eine tiefe, dunkle Mulde rollt.",
+			"Sie fließt in dicken gelben und orangen Streifen und bricht unten in helle Wellen und Spritzer."
+		]
+	},
+	"[Water] Drizzle Water": {
+		"text": [
+			"Ein breites grünes Blatt, vom Regen nass, mit einem zweiten im Schatten dahinter.",
+			"Runde Tropfen sitzen auf seiner glänzenden Oberfläche, und Wasser läuft an der Unterkante entlang und fällt in hellen, grünlich getönten Tropfen."
+		]
+	},
+	"[Water] Storm Water": {
+		"text": [
+			"Eine leuchtende Kugel aus blauem Wasser, die mitten in einem dunklen Windwirbel hängt.",
+			"Dunkelviolette Streifen winden sich spiralförmig um sie und tragen kleine helle Tropfen, und weißes Licht scheint auf ihrer gekräuselten Oberfläche."
+		]
+	},
+	"_Meta Artifacts": {
+		"text": [
+			"Ein glatter blauer Edelstein, oben und unten spitz, tief in einen schweren rautenförmigen Rahmen eingesetzt.",
+			"Der Rahmen hat Lagen aus Gold und Silber, mit einer kurzen Spitze an jeder Seite, und der Edelstein geht von Hellblau bis Schwarz."
+		]
+	},
+	"_Meta Food Stockpiles": {
+		"text": [
+			"Eine Schale mit runden, goldbraunen Brötchen, mit rot-weiß kariertem Tuch ausgelegt.",
+			"Jedes Brötchen hat ein tiefes Kreuz in der Kruste, die beim Backen aufgeplatzt ist und das hellgelbe Innere zeigt."
+		]
+	},
+	"_Meta Machinery": {
+		"text": [
+			"Drei schwere Stahlzahnräder unterschiedlicher Größe, dicht beieinander angeordnet.",
+			"Sie sind massiv und blaugrau, mit dicken, eckigen Zähnen und einem erhabenen Knauf in jeder Mitte, und im Schatten dahinter ist ein dunkles Metallgerüst."
+		]
+	}
+}

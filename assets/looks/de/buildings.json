@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Eine kleine Burg aus blaugrauem Stein, mit einem hohen Turm in der Mitte der Rückseite und einem niedrigeren Turm an jeder vorderen Ecke.",
+			"Alle drei Türme haben steile, spitze blaue Dächer mit abgerundeten Schindeln und einer dünnen Kupferspitze am Ende.",
+			"Eine Reihe aus Kupferspitzen verläuft um den unteren Rand jedes Dachs, mit einer höheren Spitze mit Widerhaken an jeder Ecke.",
+			"Jeder vordere Turm hat ein spitzes Buntglasfenster, fast zwei Stockwerke hoch, leuchtend rot, mit schwarzen Linien, die sich darüber verzweigen.",
+			"Zwischen diesen Türmen führen breite Steinstufen von drei Seiten zu einer schmalen, dunkelroten Doppeltür in einem gewellten Kupferrahmen hinauf.",
+			"Über der Tür ist ein silbergraues Relief einer Fledermaus, die sich mit erhobenen Flügeln und aufgerichteten langen Ohren nach vorn lehnt.",
+			"Auf der Rückseite fällt ein blaues, kupfergesäumtes Dach auf jeder Seite des hohen Turms ab, über einem Paar kleiner roter Fenster."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Ein langer Holzschuppen auf kurzen, dicken Pfosten, mit einem flachen Dach, und zwei große, runde Tanks aus blauem Metall stehen an seinem rechten Ende.",
+			"Die Tanks haben Messingbänder und sind etwa so hoch wie der Schuppen.",
+			"Oben auf dem hinteren Tank ist ein breiter, offener Trichter mit leuchtend blauem Wasser darin.",
+			"Von der Oberseite des vorderen Tanks biegt sich ein dickes Rohr zum Dach des Schuppens hinüber.",
+			"Das Dach besteht aus Brettern, und entlang seiner Hinterkante liegen zwei runde Becken mit leuchtend blauem Wasser, abgedeckt von gebogenen Metallstäben.",
+			"Die Wände sind gelbe Bretter mit einem grünen Streifen am unteren Rand.",
+			"Am linken Ende der Vorderseite führt eine kurze Holzleiter zu einem kleinen Vorbau und einer roten Tür, unter einem schrägen roten Dach.",
+			"Rechts vom Vorbau kommen zwei blaue Rohre aus der Wand und biegen sich nach unten in den Boden, neben zwei Fässern mit blauem Wasser und einigen grünen Gläsern.",
+			"An der Rückwand sind eine Röhre aus blauem Glas, eine kleine Maschine aus Messing und Blau und ein großes rotes Ventilrad."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein niedriges, rechteckiges weißes Gebäude mit einem violetten Dach und einem sehr dicken blauen Rohr, das von der Oberseite des Dachs hinunter zu einem Metalltank auf der rechten Seite verläuft.",
+			"Das Dach steigt von allen vier Seiten sanft zu einer kleinen flachen Spitze an, auf der eine glänzende Messingkuppel sitzt.",
+			{
+				"working=yes": "Weißer Dampf schießt neben dem Fuß der Kuppel hervor."
+			},
+			"Das Rohr kommt neben der Kuppel heraus, verläuft seitwärts an einem roten Ventilrad vorbei und biegt sich senkrecht nach unten in den Tank.",
+			"Der Tank ist ein rundes Fass aus mattem blauem Metall, das auf der Seite liegt, verziert mit Messingfroschgesichtern mit leuchtend blauen Augen und breiten Mäulern.",
+			{
+				"working=yes": "Weißer Dampf schießt aus einem gebogenen Rohr am vorderen Ende des Tanks."
+			},
+			"Dunkelblaue Röhren, mit Messing verbunden, verlaufen rings um den Rand des Dachs.",
+			"Die Wände haben oben ein blasses blaugrünes Muster und Messingrippen an den Ecken, die sich unten nach außen biegen.",
+			"Die Vordertür ist ein schmaler Spitzbogen, mit zwei Glaszylindern mit leuchtend blauem Wasser an der Wand daneben.",
+			"Auf der Rückseite sind zwei schmale, dunkle Fenster in Messingrahmen."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Ein hoher, runder Steintempel, teilweise zerfallen, mit einem Ring aus dicken Säulen unten, zwei runden Stockwerken darüber und einer zerbrochenen Kuppel oben.",
+			"Der Stein ist moosig und blaugrün, mit Bändern und Kanten aus angelaufenem Kupfer.",
+			"Die Säulen stehen auf einem breiten, runden Boden aus blassen Steinplatten, eingelegt mit gebogenen Kupferlinien.",
+			"Sie tragen das untere Stockwerk, einen breiten Wandring.",
+			"Das obere Stockwerk ist schmaler, mit einigen spitzen Fenstern in Kupferrahmen, und gebogene Steinrippen lehnen sich von der Oberkante der unteren Wand zu ihm hin.",
+			"Weitere Steinrippen biegen sich um die Kuppel nach oben und treffen sich oben nicht.",
+			"Dazwischen sind nur noch zackige Stücke der blassgrünen Ziegel der Kuppel übrig.",
+			"Auf der Rückseite steht in einer Lücke der Kuppel eine Platte aus hellbraunem Stein, die eine schwarze Sonne mit gewellten Strahlen und einer glühend orangen Mitte zeigt."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein weißes Gebäude mit abgerundeten Enden und einem violetten Dach und einem sehr dicken blauen Rohr, das oben herauskommt und sich vorn hinunter zum Boden biegt.",
+			"Das Dach steigt in weichen, runden Lagen an, jede kleiner als die darunter, bis zu einer kleinen flachen Spitze.",
+			"Um den unteren Rand des Dachs ist ein breiter Rand aus Messing und blassem Türkis, in dem Stücke dunkelblauer Röhren liegen.",
+			"Auf der flachen Spitze sitzt eine Messingkuppel auf einem runden blauen Sockel.",
+			{
+				"working=yes": "Grauer Rauch steigt von der Oberseite der Kuppel auf."
+			},
+			"Das Rohr kommt neben der Kuppel heraus und biegt sich über den Rand, mit einem roten Ventilrad an dem Teil, der an der Wand vorbei nach unten läuft.",
+			"Messingrippen stehen an den weißen Wänden und biegen sich unten nach außen.",
+			"Der Eingang auf der Vorderseite ist ein schmaler Spitzbogen, mit tiefviolettem Stoff darüber und einem Holzschild daneben.",
+			"Um den Eingang stehen ein Fass mit leuchtend blauem Wasser, runde blaue Gefäße und eine Kiste, auf der ein Korb mit blassen Pilzen steht.",
+			"An der Rückwand liegen zwei blaue Zylinder mit Messingkappen übereinander, mit einem runden blauen Edelstein darunter.",
+			{
+				"working=yes": "Ein Strahl weißen Dampfes schießt neben dem Edelstein an der Rückwand hervor."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine Werkstatt mit weißen Wänden und einem runden Dach, das größtenteils aus Buntglas besteht.",
+			"Das Glas wölbt sich hinten und an beiden Enden nach unten, in gewölbten Scheiben mit Mustern in Blau, Violett und Limettengrün, in einem Messinggitter.",
+			"Vorn endet das Dach in einer flachen weißen Wand mit einem kleinen Feld aus blauem Glas in der Mitte.",
+			"Die Oberseite ist flach und dunkel, und darauf stehen eine Messingkuppel und ein höherer Glaszylinder voll leuchtend blauem Wasser, mit einer spitzen Messingkappe.",
+			{
+				"working=yes": "Grauer Rauch steigt aus der Kuppel auf, und weißer Dampf pufft am Fuß des Glaszylinders heraus."
+			},
+			"Blaue Röhren verlaufen um den unteren Rand des Dachs, und Messingrippen an den Wänden biegen sich unten nach außen.",
+			{
+				"storm=no": "Über dem spitzen Eingang vorn ist eine violette Markise an ihren gegliederten Messingarmen zusammengeklappt, mit gestapelten Kisten und einem Fass mit leuchtend blauem Wasser darunter.",
+				"storm=yes": "Über dem spitzen Eingang vorn spannt sich eine violette Markise an gegliederten Messingarmen weit nach außen und bedeckt einige gestapelte Kisten und ein Fass mit Wasser."
+			},
+			"Am rechten Ende der Vorderwand kommt ein Rohr vom Dach herunter in einen dicken, aufrechten blauen Kessel mit einem runden blauen Edelstein darauf.",
+			{
+				"working=yes": "Weißer Dampf schießt neben dem Kessel hervor."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein weißes Steinhaus in drei Teilen: links eine Terrasse aus Brettern, in der Mitte ein Raum mit flachem Dach und rechts ein höherer Teil mit einem steilen blauen Dach.",
+			"Auf der Terrasse steht ein kuppelförmiger Backofen aus blaugrauen Ziegeln, mit rot glühender Glut in der Öffnung und einem kurzen Steinschornstein mit einer orangefarbenen Lehmkappe.",
+			"Neben dem Ofen führt eine rote Tür in den mittleren Raum.",
+			"Eine kurze Steintreppe führt vorn zur Terrasse hinauf, und ein schildförmiges Holzschild hängt daneben an einem langen Ausleger.",
+			"Auf dem flachen Dach des mittleren Raums sind Säcke, Kisten und gespaltene Holzscheite aufgestapelt, und ein dicker blauer Metallschornstein steht dazwischen.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem Metallschornstein und aus dem Schornstein des Ofens auf."
+			},
+			"Das steile Dach ist mit moosigen Schieferplatten gedeckt und biegt sich unten nach außen, mit dicken gebogenen Balken an beiden Kanten.",
+			{
+				"working=no": "Die weißen Steinwände haben spitze Fenster mit Bernsteinglas und dunklen, verzweigten Stäben.",
+				"working=yes": "Oranges Licht scheint aus den spitzen Fenstern in den weißen Steinwänden."
+			},
+			"Das ganze Haus steht auf niedrigen Bögen aus dunklem Stein."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Ein hoher, schmaler Turm aus dunklem blaugrauem Stein mit Kupferkanten und zwei niedrigeren Flügeln, einer vorn und einer an der Seite.",
+			"Das Dach des Turms ist unten breit und steigt steil zu einer langen, dünnen Spitze an.",
+			"Es ist mit tiefblauen Schindeln mit abgerundeten Enden gedeckt, und die Kupferkanten an seinen vier Ecken biegen sich zu Haken nach oben.",
+			"Scharfe Kupferspitzen stehen auf den Ecken der Flügel, und die schmalen, spitzen Fenster sind leuchtend rot.",
+			{
+				"level=0,1": "Der vordere Flügel hat ein eigenes kleines blaues Dach, mit einem spitzen Kupferbogen an der Vorderseite.",
+				"level=2": "Der vordere Flügel hat ein eigenes kleines blaues Dach, mit schwarzen Eisenspitzen oben und einem spitzen Kupferbogen an der Vorderseite."
+			},
+			"Unter diesem Bogen ist der Eingang, ein Paar dunkelroter Türen in einem gewellten, spitzen Kupferrahmen.",
+			{
+				"level=2": "Lange, leuchtend rote Banner mit spitzen Enden hängen auf beiden Seiten der Türen."
+			},
+			{
+				"level=0": "Auf dem flachen Dach des Seitenflügels liegt ein dicker Kupferkessel.",
+				"level=1,2": "Auf dem flachen Dach des Seitenflügels liegt ein dicker Kupferkessel, aus dem ein dünneres Rohr zu einer spitzen Kappe aufsteigt."
+			},
+			{
+				"level=0": "In der Ecke zwischen den beiden Flügeln steht ein niedriger, runder Kupferofen, durch dessen Schlitze oranges Feuer zu sehen ist, mit einem dunklen Deckel mit Mondsichelmuster.",
+				"level=1,2": "In der Ecke zwischen den beiden Flügeln steht ein runder Kupferofen, durch dessen Schlitze oranges Feuer zu sehen ist, und ein dicker Kupferschornstein steigt daraus auf, am unteren Rand des Turmdachs vorbei, bis zu einem Rand in der Form eines vierzackigen Sterns."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein weißes Gebäude mit abgerundeten Ecken, links zwei Stockwerke hoch und rechts ein Stockwerk hoch.",
+			"Der hohe Teil hat ein niedriges, schräges violettes Dach.",
+			"Drei Dinge stehen auf diesem Dach: ein leuchtender blauer Glaszylinder mit einer spitzen Messingkappe, eine kleine Messingkuppel und ein kurzes blaues Rohr, das zu einem Bogen gebogen ist.",
+			"Der niedrige Teil hat ein rundes Dach aus Buntglas, mit blauen, violetten und leuchtend grünen Scheiben in einem Messingrahmen.",
+			{
+				"storm=no": "Über dem Glasdach hängt ein violetter Stoffbaldachin halb zusammengefaltet an Messingstangen.",
+				"storm=yes": "Über dem Glasdach ist ein violetter Stoffbaldachin an Messingstangen weit aufgespannt."
+			},
+			"Eine Messingrinne, in der blaue Rohre liegen, verläuft um die Oberseite jedes Stockwerks.",
+			{
+				"storm=no": "Vorn auf Bodenhöhe ist eine Reihe von Eingängen, mit einer violetten Markise darüber, die an gebogenen Messingarmen an die Wand zurückgeklappt ist.",
+				"storm=yes": "Vorn auf Bodenhöhe ist eine Reihe von Eingängen, unter einer violetten Markise, die an Messingarmen weit nach außen gespannt ist."
+			},
+			"Dicke blaue Rohre sind an der linken Giebelwand gestapelt, und zwei Röhren aus leuchtend blauem Glas sind an der rechten befestigt."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Eine kleine, schmale Burg aus dunklem blaugrauem Stein, mit einem quadratischen Erdgeschoss und zwei quadratischen Türmen darauf, einer viel höher als der andere.",
+			"Der hohe Turm steht an der hinteren Ecke und der niedrige an der vorderen Ecke, diagonal gegenüber.",
+			"Jeder Turm hat ein steiles, spitzes Dach aus blauen Schuppen, mit einer langen Kupferspitze am Ende und einer weiteren an jeder Ecke.",
+			"Der hohe Turm hat in jeder seiner beiden Außenwände ein langes, spitzes Fenster aus dunkelrotem Glas, und der niedrige hat kleinere, leuchtend rote Fenster, alle in Kupfer gerahmt.",
+			"Auf beiden Seiten des niedrigen Turms fällt ein kleines blaues Dach zu einer mit Dornen bedeckten Kupferspitze ab.",
+			"Unter diesen Dächern sind die beiden Vorderwände des Erdgeschosses offen, jede mit einer Reihe niedriger Steinbögen.",
+			"Unter dem niedrigen Turm lehnt sich ein steinerner Wasserspeier mit Hörnern und Fledermausflügeln aus der Ecke.",
+			"Schmale rote Banner hängen unter dem Wasserspeier und unter den beiden dornigen Spitzen."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Holzhaus mit einem runden grünen Dach und einem offenen Deck auf der rechten Seite, auf dem zwei große Kessel stehen.",
+			"Ein breiter Streifen aus blassgrünem Stein verläuft oben am Dach entlang, mit feinen Kreisen und Rauten gemeißelt.",
+			"Darunter ist das Dach mit leuchtend grünen, blattförmigen Schindeln gedeckt, und ein Saum aus denselben Schindeln hängt über die Wände hinaus.",
+			"In der Mitte der Vorderseite des Dachs ist ein Geflecht aus verdrehten braunen Wurzeln, in dem glänzende blaue Ovale sitzen.",
+			"Am linken Ende steigt ein blauer Metallschornstein mit einer spitzen Kappe von der Rückseite des Dachs auf.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem Schornstein auf."
+			},
+			"Die Wände sind graublaues Holz zwischen krummen Baumstämmen, und die vorderen Stämme haben blaue Glaskugeln.",
+			{
+				"working=no": "Die kleinen, spitzen Fenster haben gemustertes blaues Glas mit etwas Orange darin.",
+				"working=yes": "Leuchtend türkises Licht scheint aus den kleinen, spitzen Fenstern."
+			},
+			"Die Vordertür ist ein kleiner Spitzbogen mit blassen Stäben, in einem eigenen kleinen Vorbau.",
+			"Die Kessel auf dem Deck sind aus dunklem Metall mit Deckeln, und ihre unteren Hälften glühen mattrot.",
+			"Haus und Deck stehen auf einem gemeinsamen Steinsockel, der mit ineinander verschlungenen Ranken gemeißelt ist."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches Holzhaus mit einem dicken, runden Dach und einem sehr breiten Baumstumpf oben darauf.",
+			"Der Stumpf ist hell, mit einem gezackten Rand und innen sichtbaren Jahresringen, und moosige Felsbrocken und Blattpflanzen umgeben ihn.",
+			{
+				"level=1,2": "Bündel aus gefällten Baumstämmen, mit Metallbändern gebunden, lehnen auf zwei Seiten am Stumpf."
+			},
+			"Unter dem Stumpf wird das Dach in zerzausten Lagen aus Holzschindeln breiter, rostorange oben und blass graubraun unten.",
+			{
+				"level=1,2": "Vorn am Dach ist ein kleines Dachfenster mit rundem Abschluss, innen dunkel, unter einem dicken Holzbogen."
+			},
+			{
+				"level=0": "Riesige rötliche Baumstämme mit scharf zugespitzten Enden liegen entlang der Vorder- und Hinterkante des Dachs, und in den vorderen ist ein kleiner Halbkreis mit kurzen Strahlen geschnitzt.",
+				"level=1,2": "Riesige rötliche Baumstämme mit scharf zugespitzten Enden, mit blauem Metall umbunden, liegen entlang der Vorder- und Hinterkante des Dachs, und in den vorderen ist ein kleiner Halbkreis mit kurzen Strahlen geschnitzt."
+			},
+			"Vier ganze Baumstämme tragen die Ecken des Hauses, mit spitzen Stummeln abgebrochener Äste und Wurzeln, die sich über den Boden ausbreiten.",
+			"Die Wände dazwischen sind graubraune Bretter, mit Holzstreifen, die unten im Zickzack geflochten sind.",
+			"Die Vordertür ist niedrig und rund, aus blaugrünen Brettern mit einem dicken Holzrand.",
+			{
+				"level=2": "Über der Tür hängt eine Markise aus orangefarbenem Stoff mit gelben Wirbeln und blauen Rauten, und neben der Tür stehen ein Fass mit leuchtend blauem Wasser, ein Lehmgefäß und eine Axt."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein zweistöckiges Holzhaus, schlicht und verwittert, mit einem Balkon auf einer Seite.",
+			"Vorn läuft ein langes, schräges Dach von der Oberseite des Hauses fast bis hinunter zur Tür, gedeckt mit unebenen Schindeln in verblasstem Blaugrün und Hellbraun.",
+			{
+				"livedin=no": "Ein kleines Fenster mit eigenem spitzem Dach ragt aus der Schräge heraus, und weitere kleine Fenster sind rings um das Haus, alle mit Bernsteinglas.",
+				"livedin=yes": "Ein kleines Fenster mit eigenem spitzem Dach ragt aus der Schräge heraus, und weitere kleine Fenster sind rings um das Haus, aus allen scheint oranges Licht."
+			},
+			"Hinter der Schräge ist die Oberseite des Hauses fast flach und mit Brettern bedeckt, und ein dicker blaugrauer Metallschornstein mit breitem Rand steht an einem Ende.",
+			"Die Wände sind senkrechte graubraune Bretter zwischen schweren Balken, mit einer quadratischen roten Tür vorn.",
+			"Der Balkon steht auf dicken Pfosten, auf Höhe des oberen Stockwerks.",
+			"Eine zweite rote Tür öffnet sich darauf, unter einer kleinen Markise mit Zickzackmuster, und darunter sind Kisten und grüne Gefäße gelagert."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Ein großer Holzwagen mit rundem Dach, abgestellt zwischen vier Gruppen aus angespitzten Pfählen.",
+			"Das Dach besteht aus leuchtend roten Brettern, und die Seiten darunter sind dunkelblau, bemalt mit weißen Bändern, die sich umeinander winden.",
+			"Ein blaugrünes Tuch liegt über der Mitte des Dachs, und auf jeder Seite hängt ein spitzer grüner Wimpel davon herab.",
+			"Der Wagen hat einen niedrigen Rand aus gelblichen Brettern und vier große Speichenräder.",
+			"An einem Ende führen einige Stufen zu einer runden Holztür hinauf, und eine Eisenlaterne glüht orange an einem Balken darüber.",
+			"Neben einer Längsseite steht ein hoher Käfig aus schwarzen Eisenstäben, mit offener Tür und nichts darin.",
+			"Die Pfähle sind dicke Pfosten mit hellen Spitzen und Metallkragen mit Stacheln, und an jeder Ecke des Wagens steht eine Gruppe.",
+			"Zwischen den Pfählen und dem Wagen sind Kisten, ein Sack, ein Bottich mit leuchtend blauem Wasser und eine geschlossene Schatztruhe."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Ein dichtes Büschel hohes, wildes Gras.",
+			"Die Halme sind breit, spitz und leicht gebogen, an den Wurzeln dunkelgrün und an den Spitzen hellgrün.",
+			"Sie wachsen so dicht beieinander, dass keine Erde dazwischen zu sehen ist, und sie neigen sich in alle Richtungen, wobei die höchsten in der Mitte aufrecht stehen."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"Eine Schmiede aus schwarzem Stein mit Goldkanten, in L-Form, mit einem Flügel quer über die Rückseite und einem, der rechts nach vorn kommt.",
+			"Ein dicker, achteckiger Turm steht auf dem vorderen Flügel, und eine hohe gelbe und orange Flamme steigt aus seiner offenen Oberseite auf.",
+			"Lange, schmale Schlitze in den Seiten des Turms leuchten gelb, und um den unteren Rand des Turms ist das Dach ein schwarzes Gitter, durch das Feuer glüht.",
+			"Vorn an diesem Flügel führen Stufen zu einem breiten, orange beleuchteten Eingang hinauf.",
+			"Über dem Eingang ist ein großer Drachenkopf, mit schmalen orangen Augen, einer silbernen Schnauze, die nach unten zeigt, und einem Fächer aus Goldplatten, der sich von seiner Stirn nach hinten ausbreitet.",
+			"Der hintere Flügel hat ein rundes Dach aus schweren, dunkelgrauen Schindeln, mit einer Reihe leuchtender Schlitze darin.",
+			"Hinter dem Turm steigt von diesem Dach ein dunkelroter Schornstein auf, der oben schmaler wird, mit Goldplatten um seinen Hals, und ein dickes schwarzes Rohr verläuft daran vorbei über das Dach.",
+			"Kleine Fenster in Goldrahmen leuchten orange in den Wänden."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Ein riesiges, schweres Wesen mit dem Körper eines Bären und einem kurzen, dunklen Schnabel, das aufrecht auf den Hinterbeinen in einem kleinen Gehege steht.",
+			"Sein glattes Fell ist am Kopf und an den Schultern weiß und an den Beinen hellblau, mit einem breiten goldgelben Fleck am Bauch entlang.",
+			"Der Kopf ist rund, mit einem kleinen Büschel oben darauf, kleinen runden Ohren und einem dunklen, spitzen Büschel, das neben jeder Wange hängt.",
+			"Es hat große, dunkle, sanfte Augen, mit etwas Gelb zwischen ihnen und dem Schnabel.",
+			"Seine Arme sind lang und dick, mit dunklen Krallen an den Pfoten, und seine Beine sind kurz.",
+			"Nur die Ecken des Geheges sind eingezäunt, mit niedrigen Latten zwischen dicken, geschnitzten Holzpfosten.",
+			"In einer Ecke ist ein Holztrog voll großer grüner Blätter und Stöcke, und in einer anderen sind ein Trog mit leuchtend blauem Wasser und ein runder Topf."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein zweistöckiges Gebäude mit einem steilen roten Dach, einem quadratischen Aussichtsturm, der durch das Dach ragt, und einem erhöhten Holzdeck an einer Seite.",
+			"Die unteren Wände sind weißer Stein, und die oberen Wände sind gelbe Bretter zwischen schweren Balken.",
+			"Oben auf dem Turm ist eine offene Plattform mit einem Geländer.",
+			"Vorn, unter dem First des Dachs, hängt ein runder Schild aus dunklem Metall zwischen zwei schmalen roten Wimpeln.",
+			"Unter dem Schild führen breite Stufen zu einem offenen Vorbau voller runder blauer Flaschen mit Korken.",
+			"Das Deck steht auf Pfosten, auf Höhe des oberen Stockwerks, und viele weitere Flaschen sind darunter gelagert, neben zwei hohen blauen Tanks.",
+			{
+				"working=yes": "Weißer Dampf pufft unten aus den Tanks."
+			},
+			"Eine grobe Leiter führt vom Boden zum Deck und eine weitere vom Deck zur Spitze des Turms.",
+			{
+				"level=0": "Eine Holzkiste und ein paar Flaschen stehen auf dem Deck.",
+				"level=1": "Auf dem Deck lehnt eine schwere Waffe mit langen blaugrünen Läufen und einem Schlauch an einer Kiste, mit ein paar Flaschen darum.",
+				"level=2": "Auf dem Deck lehnt eine schwere Waffe mit langen blaugrünen Läufen und einem Schlauch an einer Kiste, neben einer großen Holztruhe mit Eisenbändern."
+			},
+			"Auf der gegenüberliegenden Seite des Gebäudes verläuft ein dickes blaues Rohr mit Messingkragen und einem roten Ventilrad an der Wand entlang.",
+			{
+				"working=no": "Unter dem Rohr sind zwei schmale, spitze Fenster aus Bernsteinglas.",
+				"working=yes": "Unter dem Rohr scheint oranges Licht aus zwei schmalen, spitzen Fenstern."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines weißes Steinhaus mit einem steilen blauen Dach, und links steht ein riesiger Kessel, dessen Rand fast auf einer Höhe mit den Oberkanten der Wände liegt.",
+			"Der Kessel ist aus dunklem Metall, unten mattrot glühend, und voll mit leuchtend blauer, blubbernder Flüssigkeit.",
+			{
+				"working=yes": "Dünner Dampf steigt aus der Flüssigkeit im Kessel auf."
+			},
+			"Unter dem Kessel ist ein runder Eisenofen, durch dessen Roste rotes Licht scheint und aus dessen Rückseite ein blaues Rohr in den Boden führt.",
+			{
+				"working=yes": "Weißer Dampf schießt aus dem Rohr hinter dem Ofen."
+			},
+			"Ein dickeres blaues Rohr kommt aus der Rückseite des Dachs und biegt sich zur Rückseite des Kessels hinüber, mit einem roten Ventilrad nahe seinem Ende.",
+			"Das Dach ist mit moosigen Schieferplatten gedeckt und biegt sich unten nach außen, mit dicken gebogenen Balken an beiden Kanten.",
+			"Über der Spitze des Dachs liegt ein riesiger ausgehöhlter Baumstamm, am Kesselende niedrig und am anderen Ende nach oben gebogen, wo ein Holzpfosten ihn stützt.",
+			"Vorn führen Steinstufen mit glatten, gebogenen Seiten zu einer roten Tür hinauf, und links davon stehen drei Fässer und ein grüner Topf.",
+			{
+				"working=no": "In der Rückwand und der rechten Wand sind spitze Fenster mit Bernsteinglas.",
+				"working=yes": "Oranges Licht scheint aus den spitzen Fenstern in der Rückwand und der rechten Wand."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein niedriges, rechteckiges Steinhaus mit einem flachen Bretterdach und einem kurzen Turm, der hinten daran anschließt, mit einem großen kuppelförmigen Ziegelofen oben darauf.",
+			"Der Ofen ist aus blaugrauen Ziegeln gebaut, und ein hoher Steinschornstein mit einer dicken Kappe aus orangefarbenem Lehm steigt von der Spitze der Kuppel auf.",
+			{
+				"working=yes": "Dünner grauer Rauch steigt aus der Lehmkappe auf."
+			},
+			"Der Turm unter dem Ofen ist aus weißem Stein und Holz, mit vielen flachen Seiten und einem roten Ventilrad auf der Rückseite.",
+			"Ein dickes blaues Rohr kommt aus der Vorderseite des Ofens, liegt quer über dem Dach des Hauses und biegt sich durch die Bretter nach unten, mit einem weiteren roten Ventilrad oben darauf.",
+			"Das Haus hat weiße Steinwände und dicke Holzpfosten.",
+			"Vorn ist eine rote Tür, unter einer kleinen Stoffmarkise in Creme, Gelb und Grün.",
+			{
+				"working=no": "Die Vorder- und die Rückseite haben je ein hohes, spitzes Fenster mit Bernsteinglas und gebogenen dunklen Stäben.",
+				"working=yes": "Orangefarbenes Licht scheint aus einem hohen, spitzen Fenster vorn und einem weiteren hinten."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Ein quadratischer Steinhof mit einem niedrigen Steingeländer ringsum, einem Torweg vorn und einer kleinen Hütte mit steilem Dach in der hinteren rechten Ecke.",
+			"Der Torweg besteht aus zwei Pfeilern, unten blau gestrichen, die einen langen Steintrog voll leuchtend blauem Wasser tragen.",
+			"Die Hütte hat dunkle Steinwände und einen offenen Torbogen zum Tor hin.",
+			"Über dem Torbogen schaut ein Froschkopf, aus blassgrünem Stein gemeißelt, von der Vorderseite des Dachs, mit schweren Lidern und weit offenem Maul.",
+			"Hinter dem Frosch ist das Dach mit tiefblauen Schindeln gedeckt, über denen gelbgrünes Moos wächst, und ein schmaler Kanal mit blauem Wasser verläuft ganz oben am First.",
+			"Eine Markise aus orangefarbenem und himmelblauem Stoff mit Wirbelmuster spannt sich von der linken Seite der Hütte über den Hof.",
+			"Auf den grünlichen Pflastersteinen des Hofs liegen ein riesiger Block aus grauem Stein, auf dem eine Spitzhacke liegt, und einige dunkle, glatte Klumpen auf Holzbrettern."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Ein kleines Gebäude aus dunklem blaugrauem Stein mit einem steilen blauen Dach und einer Reihe von Säulen vor der offenen Vorderseite.",
+			"Das Dach ist mit großen, tiefblauen Schindeln mit abgerundeten Enden gedeckt, und ein schwarzer Eisenzaun mit spitzen Stäben verläuft oben entlang.",
+			"Eine dicke Kupferkante läuft an jedem Ende des Dachs zu einer Spitze hinauf.",
+			"Unten an der Vorderseite des Dachs ist ein kleines Dreieck aus Stein in Kupferrahmen, zwischen zwei dünnen Kupferspitzen.",
+			"Darunter führen dunkle Steinstufen zu den Säulen hinauf, die Kupfersockel haben.",
+			"Hinter den Säulen sind Säcke, ein Topf, eine Flasche mit Korken und ein hohes Fass mit leuchtend blauem Wasser gestapelt.",
+			"Auch die beiden Enden des Gebäudes sind offen, jedes mit einem roten Vorhang, der oben quer gerafft ist, und eine Schaufel lehnt an einer vorderen Ecke.",
+			"Die Rückwand ist massiver Stein, und zwei dicke blaue Rohre kommen daraus hervor und biegen sich zum Boden hinunter, jedes mit einem roten Ventilrad."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine L-förmige Holzhalle mit steilen roten Dächern, verziert mit geschnitzten Schlangenköpfen und Stoßzähnen.",
+			"Ein Flügel verläuft rechts von vorn nach hinten, und der andere geht links davon ab.",
+			"Beide Dächer sind mit spitzen Schuppen in Rot und Aschgrau gedeckt, zwischen denen Gelbgrün zu sehen ist.",
+			"An jedem Ende des Dachs des rechten Flügels kreuzen sich geschnitzte Bretter am First und enden in zwei Schlangenköpfen mit offenen Rachen.",
+			"Oben auf dem Dach des linken Flügels stehen zwei Holzbalken, die sich an ihren äußeren Enden nach oben biegen.",
+			"Lange, helle Stoßzähne ragen unter dem Dach an der rechten Seite und an der Rückseite heraus.",
+			"Die Eckpfosten sind rundum geschnitzt und mit kleinen weißen Spitzen besetzt, und die Wände dazwischen sind braune Bretter und Flächen aus weißem Putz.",
+			"Eine breite Bretterrampe führt unter einem schwarzen, gebogenen Bogen in das offene vordere Ende des rechten Flügels hinauf.",
+			"Der linke Flügel hat eine niedrige rote Tür, mit einem Holzschild, das in ihrer Nähe hängt.",
+			{
+				"working=no": "Ein dicker blauer Metallschornstein steigt hinten auf.",
+				"working=yes": "Ein dicker blauer Metallschornstein steigt hinten auf, aus dem dünner grauer Rauch kommt."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein langes, niedriges Steingebäude mit einem blauen Dach und einem Turm am linken Ende, auf dem ein riesiger gemeißelter Froschkopf sitzt, über einem kleinen Becken auf dem Dach.",
+			"Der Frosch ist aus hellem Stein, unter einem runden Bogen oben am Turm, mit schweren, halb geschlossenen Augen und weit offenem Maul.",
+			"Zwei riesige gebogene Steinhörner steigen aus dem Bogen auf, eines auf jeder Seite.",
+			"Unter dem Kopf hängt dunkelgrünes Moos hinunter bis zum Becken, das klar und leuchtend blau ist, mit einem niedrigen Steingeländer ringsum.",
+			"Das lange Dach neben dem Turm ist mit runden, leuchtend blauen Schindeln gedeckt, mit gelbgrünem Moos an den unteren Rändern.",
+			"Ein Band aus quadratischen, tiefblauen Fliesen verläuft um das ganze Gebäude unter dem Dach und dem Becken.",
+			"Unter dem Band ist die Vorderseite zwischen quadratischen Steinpfeilern offen, mit orangefarbenen Vorhängen, die innen hängen.",
+			"Fässer, Kisten, Flaschen und große Steinurnen stehen auf dem hellen gepflasterten Boden.",
+			{
+				"working=no": "Am rechten Ende steht ein Steinbecken mit tiefblauem Wasser unter einem trockenen Ausguss.",
+				"working=yes": "Am rechten Ende fällt eine Wand aus blauem Wasser aus einem Ausguss in ein Steinbecken."
+			},
+			{
+				"working=no": "Auf der Rückseite biegt sich ein blaues Rohr mit einem roten Ventilrad aus einer gewölbten Nische nach unten.",
+				"working=yes": "Auf der Rückseite biegt sich ein blaues Rohr mit einem roten Ventilrad aus einer gewölbten Nische nach unten, mit einer schwachen Dampfwolke daneben."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein Blockhaus mit einem hohen, runden Dach und einem zweiten, niedrigeren Dach, das von seiner rechten Seite über ein Bretterdeck abfällt.",
+			"Das Haus steht auf vier ganzen Baumstämmen, einer an jeder Ecke, mit kurzen, spitzen Stummeln von Ästen und Wurzeln, die sich über den Boden ausbreiten.",
+			"Riesige orangebraune Baumstämme liegen quer über den Oberseiten der Stämme, mit hellen, zugespitzten Enden.",
+			"Das Hauptdach sitzt auf diesen Stämmen, gedeckt mit Lagen aus groben Holzschindeln, oben rostorange und unten blass, mit gebogenen Bändern aus dunklem Metall darüber.",
+			{
+				"working=no": "Ganz oben ist ein quadratisches Loch, aus dem ein großes Rad mit blauen Metallschaufeln und scharfen Holzspitzen herausragt, unbewegt.",
+				"working=yes": "Ganz oben ist ein quadratisches Loch, aus dem ein großes Rad mit blauen Metallschaufeln und scharfen Holzspitzen herausragt, das sich gleichmäßig dreht, mit blassblauem Wasser, das darüber läuft."
+			},
+			"Vorn, zwischen zwei der Stämme, ist eine kleine, runde grüne Tür in einem dicken Holzring.",
+			"Das Seitendach ist eine glatte, hohle Wölbung aus hellbraunen Schindeln, und ein dickes blaues Rohr mit einem roten Ventilrad kommt daraus hervor und geht wieder hinein.",
+			{
+				"working=yes": "Weißer Dampf pufft aus dem Rohr neben dem Ventilrad."
+			},
+			{
+				"working=no": "Unter dem Seitendach liegen blaue Metallräder mit Holzlatten flach über dem Deck, unbewegt.",
+				"working=yes": "Unter dem Seitendach liegen blaue Metallräder mit Holzlatten flach über dem Deck und drehen sich."
+			},
+			"Dunkle, moosige Felsbrocken und Farne sind am hinteren Ende des Decks aufgehäuft."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines, niedriges Holzhaus unter einem runden Dach, das sich vorn und hinten ganz bis zum Boden hinunterwölbt.",
+			"Das Dach besteht aus dicken Holzplatten mit rauen Kanten, in der Mitte orangebraun und zu den Enden hin blass.",
+			"Zwei breite Bänder aus graugrünem Metall verlaufen über seine Mitte.",
+			"In der Mitte der Vorderseite ragt ein kleiner Vorbau durch das Dach, gerahmt von einem Bogen aus rauen, cremefarbenen Blöcken.",
+			"Im Vorbau ist eine runde Tür aus grünen Brettern, mit Moos am unteren Rand und einem dicken Ring aus braunem Holz darum.",
+			"Das linke und das rechte Ende des Hauses sind flache Wände aus gelben Brettern, jede mit einem kleinen, runden Fenster mit Gitterstäben.",
+			"Nahe dem rechten Ende des Dachs steht ein dicker blauer Metallschornstein mit einer dunklen, spitzen Kappe.",
+			{
+				"working=yes": "Blassgrauer Rauch zieht unter der Kappe des Schornsteins hervor."
+			},
+			"Auf der Rückseite kommt ein dickes blaues Rohr aus dem Dach und geht gerade wieder hinein, mit einem roten Ventilrad in der Mitte.",
+			{
+				"working=yes": "Ein Strahl weißen Dampfes schießt an einem Ende des Rohrs hervor."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Eine große, quadratische Holzhalle mit einem flachen Dach, und ein kleineres Haus steht oben darauf, zur Rückseite hin.",
+			"Der Rest des flachen Dachs ist eine Terrasse aus Brettern mit einem niedrigen Geländer.",
+			"Das kleine Haus hat ein hohes, steiles Dach aus überlappenden, spitzen Schindeln in Rot und gräulichem Violett.",
+			"Die Oberseite dieses Dachs senkt sich in der Mitte, und die Balken entlang seiner Kanten rollen sich an den Spitzen nach außen.",
+			"Die Halle darunter hat Wände aus weißem Putz und roten Brettern, gerahmt von blauschwarzem Holz auf einem dunklen Steinsockel, und ihre Eckpfosten sind mit kleinen weißen Spitzen besetzt.",
+			"Jede Seitenwand hat ein dunkles, tropfenförmiges Fenster.",
+			"Vorn führen kurze Holztreppen von beiden Seiten zu einem erhöhten Vorbau und einer roten Tür hinauf.",
+			"Am äußeren Rand des Vorbaus stehen zwei dicke schwarze Pfosten, die oben durch eine gebogene rote Tafel verbunden sind.",
+			"Von jedem Pfosten hängt ein langes rotes Banner herab, bemalt mit spitzen weißen Mustern."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Eine kleine Steinhütte mit einem hohen, steilen blauen Dach, und links davon eine offene Grube mit nassem, rotbraunem Lehm und einem niedrigen Steingeländer ringsum.",
+			"Hütte und Geländer stehen auf kurzen Pfeilern, mit demselben roten Lehm darunter.",
+			"Das Dach ist höher als der Raum darunter, und an jedem Ende lehnen zwei dicke Steinbalken zu einer Spitze zusammen.",
+			"Seine Schindeln sind oben leuchtend blau, mit nach unten immer mehr gelbgrünem Moos darüber, und ein schmaler Streifen blaues Wasser verläuft am First.",
+			"Der Raum hat graue Steinwände, mit breiten Torbögen vorn und hinten.",
+			"Auf seinem blassgrünen Steinboden stehen Fässer voll blauem Wasser, große grüne Töpfe und gestapelte Kisten.",
+			"Ein Steinweg mit Pfosten mit quadratischen Kappen verläuft an der Vorderseite der Hütte und der Grube entlang.",
+			"Über der Grube hängt ein Streifen aus cremefarbenem, gelbem und grünem Stoff zwischen gebogenen Holzstangen, die von der Seite der Hütte abstehen."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Haus in Violett, Weiß und Gold, mit einem steilen Dach, einer runden Vorderseite und leuchtend buntem Stoff, der links draußen hängt.",
+			"Das Dach ist violett, und oben darauf liegt ein dicker Messingzylinder, gekreuzt von einem kürzeren, mit blauen Edelsteinen in den Enden.",
+			"Die Mitte der Vorderwand wölbt sich in einem Halbkreis nach außen, mit einem schmalen, spitzen Eingang darin und einer Kuppel aus blauem, violettem und limettengrünem Buntglas oben darauf.",
+			"Die Wände sind weiß mit einem Band in blassem Blaugrün, und dunkelblaue Röhren verlaufen direkt unter dem Dach um sie herum.",
+			{
+				"storm=no": "An der linken Seite ist eine violette Markise an gebogenen Messingarmen dicht an die Wand geklappt, über einem Stapel aus Säcken, Kisten und einem Fass, mit einer Rolle violettem Stoff oben darauf.",
+				"storm=yes": "An der linken Seite reicht eine violette Markise an gegliederten Messingarmen weit nach außen, über einem Stapel aus Säcken, Kisten und einem Fass, mit einer Rolle violettem Stoff oben darauf."
+			},
+			"Um den Stapel hängen Bahnen aus violettem und blauem Stoff an Seilen, die zwischen Holzpfosten gespannt sind.",
+			"Auf der Rückseite sind zwei schmale, dunkle Fenster, und ein hoher blauer Metallschornstein mit einer spitzen Kappe steigt von der Rückseite des Dachs auf.",
+			{
+				"working=yes": "Blassgrauer Rauch steigt aus dem Schornstein auf."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein Holzhaus mit einem runden grünen Dach und einem Rahmen aus verdrehten Ästen, mit einem langen Hauptflügel und einem kürzeren Flügel, der vorn heraussteht.",
+			"Ein breiter Streifen aus blassgrünem Stein, mit Kreisen und Rauten gemeißelt, verläuft oben am Dach jedes Flügels entlang, und leuchtend grüne, blattförmige Schindeln bedecken die Seiten.",
+			"Oben, wo die beiden Flügel zusammentreffen, sitzt ein großer, spitzer, tropfenförmiger blauer Kristall.",
+			"Knotige Äste verlaufen an jeder Kante der Dächer und rollen sich an den Ecken nach oben, und die beiden höchsten, an beiden Enden des Hauptflügels, halten glänzende blaue Kugeln.",
+			"Ein dünner blauer Metallschornstein mit einer schwarzen, spitzen Kappe steigt von der Rückseite des Dachs auf.",
+			{
+				"working=yes": "Blassgrauer Rauch zieht unter der Kappe des Schornsteins hervor."
+			},
+			"Die Wände sind blass graugrünes Holz zwischen verdrehten Stämmen, auf einem Steinsockel, der mit sich windenden Ranken gemeißelt ist.",
+			{
+				"working=no": "Die Seiten und die Rückseite haben spitze Fenster aus gemustertem blauem Glas.",
+				"working=yes": "Leuchtend türkises Licht scheint aus spitzen Fenstern an den Seiten und der Rückseite."
+			},
+			"Die Vordertür ist ein kleiner Spitzbogen mit blassen Stäben, am Ende des kürzeren Flügels, mit einem langen grünen Wimpel auf jeder Seite.",
+			"In der Ecke zwischen den Flügeln ist eine kleine Plattform aus Brettern, über die ein leuchtend grünes Tuch gespannt ist; darüber hängt orangefarbener Stoff über Säcken, Kisten und Gläsern."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein langes, niedriges Haus aus weißem Stein und Holz, die linke Hälfte unter einem steilen blauen Dach und die rechte Hälfte oben flach.",
+			"Das steile Dach ist mit moosigen Schieferplatten gedeckt und biegt sich unten nach außen, mit dicken gebogenen Balken an beiden Kanten.",
+			"An seinem linken Ende steht ein hoher blauer Metallschornstein mit einer dunklen, spitzen Kappe.",
+			"Die flache Hälfte ist mit Brettern abgedeckt und hat einen erhöhten Holzrand, mit Säcken und Kisten, die um einen zweiten Schornstein mit breiter Oberseite gestapelt sind.",
+			{
+				"working=yes": "Grauer Rauch steigt aus beiden Schornsteinen auf."
+			},
+			"Vorn, unter dem steilen Dach, führen Steinstufen mit glatten, gebogenen Seiten zu einer roten Tür hinauf.",
+			"Links von den Stufen stehen ein Fass mit leuchtend blauem Wasser und ein blauer Topf voll trockener, strohfarbener Halme, unter einem hängenden Holzschild.",
+			{
+				"working=no": "Die spitzen Fenster in den Wänden haben Bernsteinglas und dunkle, verzweigte Stäbe.",
+				"working=yes": "Oranges Licht scheint aus den spitzen Fenstern in den Wänden."
+			},
+			"An der rechten Giebelwand bedeckt ein kleines Dach aus leuchtend grünen Brettern weitere Fässer, Gefäße und Säcke, hinter einem schlichten Lattenzaun.",
+			"Das ganze Haus steht auf niedrigen Bögen aus dunklem Stein."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine weiße Werkstatt mit einem steilen violetten Dach in der Mitte und einem niedrigeren, gebogenen Band aus Buntglas an jeder Seite davon.",
+			"Ganz oben liegt ein langer Messingzylinder, mit einem runden blauen Edelstein an jedem Ende.",
+			"Die violetten Flächen fallen steil vom Zylinder ab, und darunter wölben sich die beiden Glasbänder nach außen, in Blau, Violett und Limettengrün.",
+			"Blaue Röhren verlaufen rings um den unteren Rand des Dachs.",
+			"Der weiße Putz an den Wänden ist stellenweise bis auf die Ziegel abgetragen, und die Ecken haben Säulen in Violett und Gold.",
+			"Die Vordertür ist ein schmaler Spitzbogen, und schmale, dunkle Fenster in Messingrahmen sind in die Rückwand und die linke Wand eingesetzt.",
+			"Auf der linken Seite steigt ein hoher blauer Metallschornstein mit einer spitzen Kappe vom Rand des Dachs auf.",
+			{
+				"working=yes": "Blassgrauer Rauch zieht unter der Kappe des Schornsteins hervor."
+			},
+			{
+				"working=no": "An der rechten Wand ist eine Gruppe großer blauer Metallräder mit Holzzähnen, einige aufrecht und eines flach liegend, alle unbewegt, neben einem gebogenen blauen Rohr.",
+				"working=yes": "An der rechten Wand ist eine Gruppe großer blauer Metallräder mit Holzzähnen, einige aufrecht und eines flach liegend, alle sich drehend, neben einem gebogenen blauen Rohr."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein niedriger, grob gebauter Holzschuppen mit einem flachen Bretterdach und einer offenen Vorderseite.",
+			"Zwei dicke, dunkle, leicht gebogene Balken verlaufen an der Vorder- und Hinterkante des Dachs.",
+			{
+				"working=no": "Am rechten Ende des Dachs ist eine Lücke, aus der die obere Hälfte eines großen Holzrads mit breiten Latten herausragt, unbewegt.",
+				"working=yes": "Am rechten Ende des Dachs ist eine Lücke, aus der die obere Hälfte eines großen Holzrads mit breiten Latten herausragt, das sich gleichmäßig dreht, mit blassblauem Wasser, das darüber spritzt."
+			},
+			"Die Wände sind gelbe Bretter mit grünen Feldern nahe dem Boden, und dicke Eckpfosten stehen auf Blöcken aus grauem Stein.",
+			"Über der offenen Vorderseite hängt eine Stoffmarkise in Creme und Gelb, mit einem leuchtend grünen Streifen in der Mitte.",
+			"Vor der Markise steht ein Holztisch mit dicker Platte, auf dem ein Holzhammer und ein kleiner Zuber liegen.",
+			"Runde grüne Töpfe mit einem blauen Band stehen unter der Markise und um die rechte Ecke, neben gestapelten Kisten und zwei großen Fässern."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine Holzhalle mit runden grünen Dächern und zwei Flügeln: ein Hauptflügel mit Wänden, der von vorn nach hinten verläuft, und ein Seitenflügel rechts, der offen auf Pfosten über großen Metalltanks steht.",
+			"Ein Streifen aus blassgrünem Stein, mit Kreisen und Blättern gemeißelt, verläuft oben an jedem Dach entlang, über grünen, blattförmigen Schindeln.",
+			"Eine glänzende Messingkuppel sitzt dort, wo sich die beiden Dächer treffen, und krumme Äste rollen sich von den Ecken der Dächer nach oben.",
+			"Ein blauer Metallschornstein mit einer schwarzen, spitzen Kappe steigt von der linken Seite des Hauptdachs auf.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem Schornstein auf."
+			},
+			"Die Wände des Hauptflügels sind helles Holz mit wirbelnder Maserung, zwischen knorrigen Baumstämmen.",
+			{
+				"working=no": "Die kleinen spitzen Fenster haben gemustertes blaues und violettes Glas.",
+				"working=yes": "Leuchtend türkises Licht scheint aus den kleinen spitzen Fenstern."
+			},
+			"Krumme Stängel mit leuchtend blauen Knospen stehen zu beiden Seiten der schmalen, spitzen Vordertür.",
+			"Hoch an der Rückwand ist eine große Tafel aus violettem und blauem Glas, mit dunklen Stäben, die sich nach oben verzweigen.",
+			"Am Ende des Seitenflügels schaut ein geschnitzter Fuchskopf unter dem Dach hervor, mit spitzer Nase und langen Ohren.",
+			"Unter diesem Flügel liegt ein Metalltank auf der Seite, verziert mit Messingfroschgesichtern mit blauen Augen, und daneben steht ein dicker, aufrechter blauer Kessel mit einem roten Ventilrad.",
+			{
+				"working=yes": "Weißer Dampf schießt aus einem gebogenen Rohr am hinteren Ende des Tanks."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Holzhaus mit einem runden grünen Dach, und ein großer gebogener Balken steigt von jedem Ende des Dachs auf.",
+			"Die beiden Balken biegen sich nach außen und oben, dann an den Spitzen wieder aufeinander zu.",
+			"Ein Streifen aus hellem, gemeißeltem Stein verläuft oben am Dach entlang, über leuchtend grünen, blattförmigen Schindeln.",
+			"An jedem Ende des Hauses ist die Wand unter dem Dach ein dunkles Geflecht aus Wurzeln, in dem glänzende blaue Ovale sitzen, eines groß und die übrigen klein.",
+			"Büschel aus dünnen, himmelblauen Blütenblättern hängen unter diesen Geflechten.",
+			"Die unteren Wände sind helles Holz zwischen verdrehten Baumstämmen, und ein krummer Stängel mit einer eingerollten blauen Knospe lehnt an jeder vorderen Ecke.",
+			{
+				"working=no": "Spitze Fenster aus blauem und violettem Glas sind in die Vorder- und die Rückwand eingesetzt.",
+				"working=yes": "Leuchtend türkises Licht scheint aus spitzen Fenstern in der Vorder- und der Rückwand."
+			},
+			"Über dem vorderen Fenster, links, ragt ein kleiner spitzer Giebel aus dem Dach, gefüllt mit einem weiteren Geflecht aus blauen Ovalen.",
+			"Rechts von diesem Fenster führen Steinstufen mit glatten, gebogenen Seiten unter dem Dach zu einer dunklen, geschnitzten Tür hinauf, mit einem Korb mit blassen Pilzen daneben."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Quadrat aus rotbrauner Erde in groben Furchen, mit bröckelnden Rändern und einigen hellen Kieselsteinen.",
+			{
+				"crop=none": "Auf dem Feld wächst nichts.",
+				"crop=planted&plant=Swamp Wheat": "Vier niedrige Setzlinge wachsen auf dem Feld, mit gezackten Blättern in blassem Strohgelb.",
+				"crop=ready&plant=Swamp Wheat": "Dichte Büschel aus hohen, gezackten braunen Blättern füllen das Feld, mit dünnen goldenen Ähren, die darüber aufragen.",
+				"crop=planted&plant=Berries": "Vier niedrige Setzlinge wachsen auf dem Feld, mit gezackten Blättern, die an den Rändern gelbgrün und in der Mitte blaugrün sind.",
+				"crop=ready&plant=Berries": "Ein runder, zotteliger grüner Busch wächst in der Mitte des Felds, überall mit Büscheln aus glänzenden roten Beeren.",
+				"crop=planted&plant=Crystal Tree": "Vier niedrige Pflanzen wachsen auf dem Feld, jede mit graugrünen Blättern um ein Büschel aus leuchtend blauen Kristallen.",
+				"crop=ready&plant=Crystal Tree": "Ein kleiner, verdrehter Baum wächst auf dem Feld, mit einem Stamm, der an den Wurzeln braun und darüber hellblau ist, scharfen blauen Kristallen entlang seiner Äste und einigen zerzausten, hellblauen Blättern.",
+				"crop=planted&plant=Flax": "Vier niedrige Setzlinge wachsen auf dem Feld, mit glatten blaugrünen Blättern mit weißem Rand.",
+				"crop=ready&plant=Flax": "Hohe grüne Stängel stehen dicht beieinander auf dem Feld, oben mit vielen weichen blauen Blüten, jede mit fünf Blütenblättern.",
+				"crop=planted&plant=Herbs": "Vier niedrige Setzlinge mit breiten, glatten, einfarbig grünen Blättern bedecken das Feld fast ganz.",
+				"crop=ready&plant=Herbs": "Dicke grüne Stängel ragen aus dem Feld und biegen sich oben um, und von jedem hängt eine große, glockenförmige violette Blüte.",
+				"crop=planted&plant=Maggots": "Gebogene, hohle Hüllen liegen über das Feld verstreut, mit cremefarbenen und braunen Ringen, jede läuft spitz zu.",
+				"crop=ready&plant=Maggots": "Dicke, blasse Maden liegen eingerollt auf dem Feld, mit geringelten, glänzenden Körpern, die an einem Ende cremefarben und am anderen grau sind.",
+				"crop=planted&plant=Roots": "Vier niedrige Setzlinge wachsen auf dem Feld, mit zerzausten grünen Blättern nahe am Boden und langen, dünnen Halmen, die sich darüber wölben.",
+				"crop=ready&plant=Roots": "Dicke, hellgelbe Wurzeln ragen aus dem Feld, umeinander gewunden, mit langen, dünnen, gekringelten Spitzen.",
+				"crop=planted&plant=Moss Broccoli": "Vier niedrige Setzlinge wachsen auf dem Feld, mit Blättern, die in der Mitte dunkel blaugrün und an den Rändern gelbgrün sind.",
+				"crop=ready&plant=Moss Broccoli": "Ein großer Haufen aus runzligen grünen Kugeln wächst auf dem Feld, mit runden, flachen Blättern, die sich darunter ausbreiten.",
+				"crop=planted&plant=Mushrooms": "Viele winzige Pilze bedecken das Feld, mit cremefarbenen Stielen und Hüten, die dunkelbraun und orange gefleckt sind.",
+				"crop=ready&plant=Mushrooms": "Eine Gruppe dicker Pilze steht auf dem Feld, mit gerippten, cremefarbenen Stielen und breiten Hüten, die dunkelbraun und orange gefleckt sind.",
+				"crop=planted&plant=Resin Tree": "Vier niedrige Pflanzen wachsen auf dem Feld, mit blaugrünen Blättern mit weißem Rand, und einige kahle, gegabelte braune Zweige ragen dahinter auf.",
+				"crop=ready&plant=Resin Tree": "Eine kleine, kegelförmige Tanne steht auf dem Feld, mit ihren grünen Ästen in zerzausten Lagen.",
+				"crop=planted&plant=Salt Plant": "Vier steife kleine Pflanzen wachsen auf dem Feld, mit spitzen Blättern, die in der Mitte dunkelgrau und an den Rändern weiß sind.",
+				"crop=ready&plant=Salt Plant": "Dichte Büschel aus kreideweißen Stacheln mit stumpfen Enden wachsen auf dem Feld."
+			},
+			{
+				"plowed=yes": "Kleine goldene Sterne mit vier Zacken funkeln über der Erde."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine lange, niedrige weiße Halle mit abgerundeten Ecken, in der Mitte zum Himmel offen und teilweise von einem großen violetten Baldachin bedeckt.",
+			"Der Baldachin ist ein Halbkreis aus Stoff, der sich von einer blauen Säule hinten an langen, spitzen Messingrippen nach vorn ausbreitet.",
+			"Darunter ist durch die Öffnung im Dach ein Boden aus Holzbrettern zu sehen.",
+			"Um diese Öffnung besteht das Dach an den beiden Enden aus violetten Brettern und vorn und hinten aus einer gewölbten Reihe aus Buntglas, in Blau, Violett und leuchtendem Grün.",
+			"Eine breite Messingrinne, in der blaue Rohre liegen, verläuft um den unteren Rand des Dachs, über glatten weißen Wänden mit einem blaugrünen Streifen oben.",
+			{
+				"storm=no": "In der Vorderwand sind fünf offene Eingänge in einer Reihe, mit einer violetten Markise darüber, die an gebogenen Messingarmen an die Wand zurückgeklappt ist.",
+				"storm=yes": "In der Vorderwand sind fünf offene Eingänge in einer Reihe, unter einer violetten Markise, die an Messingarmen weit nach außen gespannt ist."
+			},
+			"An jedem Ende der Vorderseite steht eine spitze grüne Zypresse in einem Steintopf, und jede Seitenwand hat eine große Tafel aus Buntglas."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine kleine Holzhütte mit einem grünen Dach und einer offenen Vorderseite, mit einem großen Kessel rechts und einem hohen Schornstein an der hinteren linken Ecke.",
+			"Das Dach ist flach und besteht aus leuchtend grünen Brettern mit schwarzen Eisenbändern entlang der Vorder- und Hinterkante.",
+			"Die Vorderseite ist von zwei dicken, gebogenen Pfosten eingerahmt, die sich unten nach außen neigen, mit dunkelgrünem Stoff, der dazwischen hängt.",
+			"Auf dem Bretterboden darin stehen eine grobe Bank aus einem gespaltenen Baumstamm und einige Kochtöpfe aus Metall.",
+			"Die übrigen Wände sind gelbe Bretter mit grünen Feldern nahe dem Boden.",
+			"Der Kessel ist aus dunklem Metall mit einem Deckel, unten mattrot glühend, und er steht auf einem runden Eisenofen, durch dessen Roste rotes Licht scheint.",
+			"Der Schornstein ist eine blaue Metallsäule, viel höher als die Hütte, mit einer dunklen, spitzen Kappe.",
+			{
+				"working=yes": "Blassgrauer Rauch zieht unter der Kappe des Schornsteins hervor."
+			},
+			"Ein blaues Rohr mit einem roten Ventilrad verläuft hinter der Hütte am Boden entlang zum Fuß des Schornsteins."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine Steinwerkstatt auf mehreren Ebenen, mit einem hohen Raum links unter einem gebogenen Dach, einem niedrigen Deck vorn rechts und einer höheren Terrasse hinter dem Deck.",
+			"Steinstufen führen zum Deck hinauf, wo einige Kisten nahe einer roten Tür stehen.",
+			"Die Tür führt ins Erdgeschoss, das weiße Steinwände in dicken Holzrahmen hat, und die Terrasse ist sein flaches Dach.",
+			"Auf der Terrasse sind ein kuppelförmiger Ziegelofen voll rot glühender Glut und zwei Zuber mit blauem Wasser.",
+			{
+				"working=no": "Ein schwerer Hammer mit quadratischem Metallkopf hängt unbewegt über einem schwarzen Amboss auf der Terrasse, an einem Arm, der mit einem großen runden Schwungrad verbunden ist.",
+				"working=yes": "Ein schwerer Hammer mit quadratischem Metallkopf schlägt auf und ab über einem schwarzen Amboss auf der Terrasse, angetrieben von einem großen runden Schwungrad."
+			},
+			"Das Schwungrad ist an der Seite des hohen Raums befestigt, der ein Dach hat, das in der Mitte rot und an den Rändern grauweiß ist, mit einem kurzen Schornstein oben darauf.",
+			{
+				"working=yes": "Dünner grauer Rauch steigt aus dem Schornstein des Ofens und aus dem kurzen Schornstein auf dem hohen Raum auf."
+			},
+			{
+				"working=no": "Große blaue Räder mit kurzen Holzschaufeln stehen unbewegt vor dem hohen Raum, dahinter und unter dem Rand der Terrasse.",
+				"working=yes": "Große blaue Räder mit kurzen Holzschaufeln drehen sich vor dem hohen Raum, dahinter und unter dem Rand der Terrasse."
+			},
+			{
+				"working=no": "Nahe dem Boden kommt ein dickes blaues Rohr mit einem roten Ventilrad aus der Vorderwand und biegt sich wieder hinein.",
+				"working=yes": "Nahe dem Boden kommt ein dickes blaues Rohr mit einem roten Ventilrad aus der Vorderwand und biegt sich wieder hinein, und es pufft weißen Dampf."
+			},
+			"Spitze Fenster mit Bernsteinglas sind in die Seiten und die Rückseite eingesetzt."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Ein Planwagen mit einem runden Dach aus glänzenden Fischschuppen, einer Markise an einer Seite und Fischen, die ringsum hängen.",
+			"Die Schuppen sind groß, blau und türkis, und sie überlappen sich zwischen gewölbten Holzrippen.",
+			"Die Markise besteht aus denselben Schuppen, gespannt bis zu zwei hohen Stangen, mit einem zerfransten Rand.",
+			"Gelbe und blaue Fische hängen in einer Reihe an einem Seil unter der Markise, und darunter sind ein Fass voll weiterer Fische, einige Kisten und ein kleiner Topf.",
+			"An einer der Stangen hängt ein riesiger Fisch an seinem offenen Maul, fast so hoch wie der Wagen, mit einem leuchtend orangen Rücken und einem weißen Bauch.",
+			"Unter seinem Schwanz liegt ein kleinerer Fisch auf einem niedrigen Holztisch.",
+			"Ein Anker, eine Angelrute und lange Harpunen hängen an diesem Ende des Wagens.",
+			"Eine weitere Reihe Fische hängt an der gegenüberliegenden Seite, über den Speichenrädern."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Ein runder, offener Tempel aus blassem, grünlichem Stein, mit einem großen Feuer, das in der Mitte brennt.",
+			"Seine Basis besteht aus breiten, kreisrunden Stufen, auf denen ein Ring aus dicken, schlichten Säulen steht.",
+			"Ein schwerer Steinring, auf die gleiche Weise gestuft, ruht oben auf den Säulen.",
+			"Die Säulen sind graugrün, mit violetten Streifen.",
+			"In der Mitte des Bodens zwischen ihnen ist eine flache, runde Grube mit goldenen Seiten und einem dunklen Boden, gemustert mit gebogenen Kupferlinien.",
+			"Ein rundes Steinbecken sitzt in der Grube, und hohe gelbe und orange Flammen steigen daraus auf, mit Funken und ein wenig schwarzem Rauch.",
+			"Über dem Feuer gibt es kein Dach, nur eine breite runde Öffnung im Steinring, mit mattem Gold ausgekleidet und mit einem niedrigen Steingeländer um ihren Rand.",
+			"Oranges Licht vom Feuer scheint zwischen den Säulen hindurch."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines weißes Steinhaus mit einem steilen blauen Dach, und links steht ein riesiger Kessel, dessen Rand fast auf einer Höhe mit den Oberkanten der Wände liegt.",
+			"Der Kessel ist aus dunklem Metall, unten mattrot glühend, und voll mit leuchtend blauer, blubbernder Flüssigkeit.",
+			{
+				"working=yes": "Dünner Dampf steigt aus der Flüssigkeit im Kessel auf."
+			},
+			"Unter dem Kessel ist ein runder Eisenofen, durch dessen Roste rotes Licht scheint und aus dessen Rückseite ein blaues Rohr in den Boden führt.",
+			{
+				"working=yes": "Weißer Dampf schießt aus dem Rohr hinter dem Ofen."
+			},
+			"Ein dickeres blaues Rohr kommt aus der Rückseite des Dachs und biegt sich zur Rückseite des Kessels hinüber, mit einem roten Ventilrad nahe seinem Ende.",
+			"Das Dach ist mit moosigen Schieferplatten gedeckt und biegt sich unten nach außen, mit dicken gebogenen Balken an beiden Kanten.",
+			"Über der Spitze des Dachs liegt ein riesiger ausgehöhlter Baumstamm, am Kesselende niedrig und am anderen Ende nach oben gebogen, wo ein Holzpfosten ihn stützt.",
+			"Vorn führen Steinstufen mit glatten, gebogenen Seiten zu einer roten Tür hinauf, und links davon stehen drei Fässer und ein grüner Topf.",
+			{
+				"working=no": "In der Rückwand und der rechten Wand sind spitze Fenster mit Bernsteinglas.",
+				"working=yes": "Oranges Licht scheint aus den spitzen Fenstern in der Rückwand und der rechten Wand."
+			},
+			"Dünne, schwache Streifen aus blauem Licht steigen in der Luft um das Haus auf, und winzige blaue Funken treiben dazwischen."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines, niedriges Holzhaus unter einem runden Dach, das sich vorn und hinten ganz bis zum Boden hinunterwölbt.",
+			"Das Dach besteht aus dicken Holzplatten mit rauen Kanten, in der Mitte orangebraun und zu den Enden hin blass.",
+			"Zwei breite Bänder aus graugrünem Metall verlaufen über seine Mitte.",
+			"In der Mitte der Vorderseite ragt ein kleiner Vorbau durch das Dach, gerahmt von einem Bogen aus rauen, cremefarbenen Blöcken.",
+			"Im Vorbau ist eine runde Tür aus grünen Brettern, mit Moos am unteren Rand und einem dicken Ring aus braunem Holz darum.",
+			"Das linke und das rechte Ende des Hauses sind flache Wände aus gelben Brettern, jede mit einem kleinen, runden Fenster mit Gitterstäben.",
+			"Nahe dem rechten Ende des Dachs steht ein dicker blauer Metallschornstein mit einer dunklen, spitzen Kappe.",
+			{
+				"working=yes": "Blassgrauer Rauch zieht unter der Kappe des Schornsteins hervor."
+			},
+			"Auf der Rückseite kommt ein dickes blaues Rohr aus dem Dach und geht gerade wieder hinein, mit einem roten Ventilrad in der Mitte.",
+			{
+				"working=yes": "Ein Strahl weißen Dampfes schießt an einem Ende des Rohrs hervor."
+			},
+			"Hohe, schwache Streifen aus blauem Licht steigen in der Luft um das Haus auf, und leuchtend blaue Funken treiben dazwischen."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine quadratische Werkstatt mit niedrigen weißen Wänden und einem großen Dach in drei Streifen: einem steilen violetten First in der Mitte und einem gewölbten Streifen aus Buntglas an jeder Seite.",
+			"Ein dickes Messingrohr liegt oben auf dem First, mit einem runden Knauf aus blauem Glas an jedem Ende.",
+			"Das Glas an den Seiten wölbt sich zwischen Messingrippen nach unten, in einem Muster aus Blau, Violett und Limettengrün.",
+			"Am unteren Rand des Dachs verläuft ein blaues Rohr mit Messingkragen um das ganze Gebäude.",
+			"Ein hoher blauer Schornstein mit einer spitzen Kappe steht an der hinteren linken Ecke des Dachs.",
+			{
+				"working=yes": "Blassgrauer Rauch zieht unter der Kappe des Schornsteins hervor."
+			},
+			"Die Wände darunter sind abgenutzter Putz, mit einem verblassten blaugrünen Rand oben.",
+			"In der Mitte der Vorderseite ist ein schmaler Eingang mit einem spitzen Abschluss.",
+			{
+				"working=no": "An der rechten Wand stehen schwere Zahnräder unbewegt zwischen einem Stapel Kisten und einem gebogenen blauen Rohr.",
+				"working=yes": "An der rechten Wand drehen sich schwere Zahnräder zwischen einem Stapel Kisten und einem gebogenen blauen Rohr."
+			},
+			"Schwache Schleier aus blauem Licht treiben um das Gebäude, und winzige, leuchtend blaue Funken schweben nahe dem Boden."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Ein kleines Haus aus hellem, gemeißeltem Stein, mit krummen Baumstämmen als Eckpfosten und einem hohen, runden grünen Dach.",
+			"Der Holzbalken oben auf dem Dach ragt über beide Enden hinaus, und jedes Ende biegt sich nach oben zu einem langen Haken.",
+			"Direkt unter dem Balken ist das Dach aus hellem Stein, mit gemeißelten Ranken, und darunter ist es mit großen, leuchtend grünen Schindeln in Blattform gedeckt.",
+			"Ein kleineres spitzes Dach weist auf der linken Hälfte der Vorderseite nach vorn.",
+			"Dunkles, knotiges Holz füllt den Raum unter diesem Dach und unter beiden Enden des Hauptdachs, mit glatten, ovalen blauen Steinen darin.",
+			"Große, durchsichtige blaue Blätter mit feinen Adern hängen unter jedem Ende des Hauptdachs.",
+			"Die Fenster sind oben spitz, mit blauem und silbernem Glas.",
+			"Auf der rechten Hälfte der Vorderseite führen weiße Steinstufen unter dem Dach zu einer dunklen Tür hinauf.",
+			"Ein Türkisstein mit einer eingemeißelten Spirale ist an jedem vorderen Eckpfosten befestigt.",
+			"Schwache Schleier aus blauem Licht treiben um das Gebäude, und winzige, leuchtend blaue Funken schweben nahe dem Boden."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"Eine Holzhütte in der Form des Buchstabens L, mit steilen roten Dächern.",
+			"Der lange Teil ist die Haupthalle, die quer über die Rückseite liegt, und der kurze Teil kommt links nach vorn und enthält den Eingang.",
+			"Die Oberseite des Dachs der Halle senkt sich in der Mitte, und an beiden Enden kreuzen sich die Randbretter und enden in geschnitzten Schlangenköpfen.",
+			"Dicke Holzbalken verlaufen oben am kleineren Dach über dem Eingang und biegen sich nach oben.",
+			"Beide Dächer sind mit spitzen, überlappenden Schindeln gedeckt, nahe der Spitze leuchtend rot und weiter unten gräulich rosa, mit Gelbgrün dazwischen.",
+			"Die Wände sind oben weißer Putz und unten rote Bretter, und die Eckpfosten sind in schweren, dunklen Stein gehüllt.",
+			"Vorn am Eingangsteil ist eine breite, niedrige rote Tür unter einem schweren Holzbalken, und ein schildförmiges Schild hängt darüber.",
+			"Rechts vom Eingang hat die Halle keine Wände, nur Pfosten.",
+			"Unter ihrem Dach hängen dort rote Häute an Seilen zwischen Stangen, neben Kisten, Säcken, einem blauen Topf und einem Fass mit leuchtend blauem Wasser.",
+			"Schwache Schleier aus blauem Licht treiben um das Gebäude, und winzige, leuchtend blaue Funken schweben nahe dem Boden."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein hoher, schmaler Turm mit drei hölzernen Wasserrädern übereinander an seiner rechten Seite und einem niedrigen Flügel mit flachem Dach links.",
+			"Oben auf dem Turm neigt sich eine lange, gebogene Holzrinne von links nach rechts und endet knapp über dem obersten Rad.",
+			"Das oberste Rad ist höher als eine Tür, das darunter ist kleiner, und das unterste ist etwa so groß wie ein Fass.",
+			{
+				"working=no": "Keines der Räder bewegt sich.",
+				"working=yes": "Alle drei Räder drehen sich, und blassblaues Wasser strömt darüber."
+			},
+			"Das oberste Stockwerk des Turms besteht aus braunen Brettern, und die Stockwerke darunter sind weiße Steinblöcke zwischen dicken Balken.",
+			{
+				"working=no": "Die wenigen Fenster sind klein und oben spitz, mit Bernsteinglas.",
+				"working=yes": "Die wenigen Fenster sind klein und oben spitz, und leuchtend oranges Licht scheint aus ihnen."
+			},
+			"Vorn am Turm führen Steinstufen zu einer roten Tür hinauf, unter einer gelb-grünen Markise.",
+			"Das Dach des Flügels ist eine Terrasse mit Geländer, auf der ein Haufen Säcke unter einer zweiten Markise steht.",
+			"Eine krumme Leiter lehnt an der Vorderseite des Flügels, mit Kisten und einem offenen Fass mit leuchtend blauem Wasser am unteren Ende.",
+			"Das ganze Gebäude steht auf niedrigen Steinbögen.",
+			"Schwache Schleier aus blauem Licht treiben um das Gebäude, und winzige, leuchtend blaue Funken schweben nahe dem Boden."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines, zweistöckiges Gebäude aus rauem, dunkelgrauem Stein mit einem steilen blauen Dach und einem riesigen Kupferschornstein, der an seiner vorderen rechten Ecke steht.",
+			"Der Schornstein ist höher als das Gebäude und aus überlappenden Kupferplatten gebaut, mit einer sternförmigen goldenen Mündung oben und einem Ring aus Schlitzen um seinen Fuß, die innen rot glühen.",
+			"Links vom Schornstein ist ein niedriger Vorbau, mit einer schmalen dunkelroten Tür in einem gewellten Goldrahmen.",
+			"Die Haupthalle erhebt sich hinter dem Vorbau, unter einem Dach aus dunkelblauen Schindeln.",
+			"Eine breite Kupfereinfassung rahmt das Dach vorn und hinten, oben spitz, mit großen Haken, die seitlich herausragen, und dünne Kupferspitzen stehen an den Ecken.",
+			"Ein runder Kupferkessel ragt aus der Vorderseite der Halle, über dem Vorbau, mit einem spitzen Abzug an seinem Ende.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem riesigen Schornstein, aus dem Abzug am Kessel und aus einem zweiten Abzug an der rechten Seite des Dachs auf."
+			},
+			"Die Fenster der Halle sind klein und oben spitz, mit leuchtend rotem Glas.",
+			"Entlang der rechten Seite der Halle, hinter dem Schornstein, ist eine erhöhte Terrasse mit gebogenen goldenen Geländern, wo Feuer durch die Schlitze eines kleinen kuppelförmigen Ofens zu sehen ist.",
+			{
+				"working=yes": "Weißer Dampf pufft oben aus dem Ofen."
+			},
+			"Schwache Schleier aus blauem Licht treiben um das Gebäude, und winzige, leuchtend blaue Funken schweben nahe dem Boden."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Ein Holzwagen mit einem runden Dach aus leuchtend grünem Stoff, mit einer Markise und einem Arbeitsbereich auf einer Seite und Kisten mit Pflanzen auf der anderen.",
+			"Der Stoff liegt über Holzbögen und ist mit gelben Rauten gemustert.",
+			"Die Markise besteht aus zwei langen Streifen desselben Stoffs, die sich zu einem Paar hoher Stangen hin erstrecken, und das Ende jedes Streifens ist aufgerollt und festgebunden.",
+			"Auf dem Boden darunter stehen ein niedriger Tisch mit einer Sichel darauf, eine Bank, eine Schaufel, ein blauer Topf mit trockenem Gras und eine Kiste mit verdrehten Wurzeln.",
+			"Auf der anderen Seite sind zwei Reihen Kisten am Wagen befestigt, gefüllt mit belaubten blaugrünen Pflanzen und trockenen braunen Stängeln.",
+			"An einem Ende des Wagens neigt sich eine Bretterrampe zum Boden, unter einem kleineren grünen Baldachin, von dem schmale Stoffstreifen herabhängen.",
+			"Ein niedriger Zaun verläuft an der Seite mit den Pflanzenkisten und um das andere Ende."
+		]
+	},
+	"Forum": {
+		"text": [
+			"Ein hufeisenförmiges Steingebäude, vorn offen, mit einem hohen, runden Brunnen im Hof innerhalb der Rundung.",
+			"Das Dach des Gebäudes ist leuchtend tiefblau mit Flecken aus gelbgrünem Moos, und ein Kanal mit leuchtend blauem Wasser verläuft ganz um seinen Rand.",
+			"Eine gebogene Reihe heller Steinbögen steht oben auf dem Dach.",
+			"Der Brunnen ist ein rundes Steinbecken mit einem niedrigen Geländer, das ein Ring aus Säulen, die teilweise blau bemalt sind, auf der Höhe des Dachrands trägt.",
+			"Blassblaues Wasser wirbelt im Becken, und darunter, zwischen den Säulen, ist ein zweites Becken.",
+			"Der Boden an der offenen Vorderseite ist mit hellem Stein gepflastert, mit einer schlanken, spitzen Zypresse in einem Topf auf jeder Seite.",
+			"An jedem Ende des Hufeisens führen einige Stufen zu einem Torbogen hinauf, an dem grünes Moos hängt.",
+			"Auf der Rückseite ist die gebogene Wand aus braunem Stein, mit einer Reihe zugemauerter Bögen."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches Haus mit einem runden Dach, das mit großen grünen Blättern bedeckt ist.",
+			"Das Dach besteht aus zwei Hälften, die sich in einem rechten Winkel treffen, eine fällt über die Vorderwand ab und eine über die Seitenwand.",
+			"Die Blätter überlappen sich in Reihen, die Spitze des Dachs ist aus hellem, silbrigem Stein, und kupferbraune Balken wölben sich über die Kanten.",
+			{
+				"level=0": "In der seitlichen Dachfläche ist eine Lücke in den Blättern, mit einem Gewirr aus Wurzeln und Ovalen aus blauem Glas dazwischen.",
+				"level=1": "In der seitlichen Dachfläche ist eine Lücke in den Blättern, mit einem Gewirr aus Wurzeln und Ovalen aus blauem Glas dazwischen, und in der vorderen Dachfläche ist ein spitzes Dachfenster mit hellen, verzweigten Stäben.",
+				"level=2": "Zwei spitze Dachfenster ragen aus dem Dach, eines in der vorderen Dachfläche mit hellen, verzweigten Stäben und ein höheres in der seitlichen Dachfläche mit blauem und violettem Buntglas."
+			},
+			"Die Eckpfosten des Hauses sind verdrehte Baumstämme, die auf einem Sockel aus graugrünem Stein stehen, der mit geflochtenen Ranken und blauen Ovalen gemeißelt ist.",
+			"Zwischen den Pfosten sind die Wände in weichem Blaugrün, bemalt mit wirbelnden Linien.",
+			"Die schmale Vordertür ist violettgrau, unter einer spitzen Haube, mit einer kleinen rautenförmigen Scheibe.",
+			"Die beiden anderen Wände an den Enden des Dachs haben blaues und violettes Buntglas, in zwei spitzen Fenstern unten und einem großen geschwungenen Muster darüber.",
+			{
+				"level=1": "An der Ecke zwischen der Vorder- und der Seitenwand wächst eine leuchtend blaue Blütenknospe auf einem Stängel, mit hellblauen Blütenblättern darunter.",
+				"level=2": "Riesige, hellblaue Blütenblätter breiten sich unter beiden Dachfenstern aus, und leuchtend blaue Blütenknospen wachsen an der Ecke zwischen ihnen."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Ein quadratisches Steinhaus mit einem Schwimmbecken auf seinem flachen Dach und einem kleinen Pavillon über einer Ecke des Beckens.",
+			"Das Becken nimmt fast das ganze Dach ein, mit leuchtend hellblauem Wasser und einem rostroten Holzgeländer ringsum.",
+			{
+				"level=3,4": "Zwei schlanke, spitze Zypressen stehen am Rand des Beckens."
+			},
+			"Der Pavillon steht auf Steinsäulen, und sein steiles Dach ist mit tiefblauen Schindeln gedeckt, über denen gelbgrünes Moos wächst.",
+			{
+				"level=0,1,2,3": "Ein quadratischer Steinpfosten steht an jedem Ende der Oberseite des Pavillondachs.",
+				"level=4": "Ein Steinpfosten steht an jedem Ende der Oberseite des Pavillondachs und hält ein rundes Becken mit blauem Wasser."
+			},
+			{
+				"level=0": "Die Vorderseite des Pavillondachs unter seinem First ist schlichter, heller Stein.",
+				"level=1": "Ein großer steinerner Froschkopf füllt die Vorderseite des Pavillondachs unter seinem First, mit hervorquellenden Augen und einem weiten Maul.",
+				"level=2,3,4": "Ein großer steinerner Froschkopf füllt die Vorderseite des Pavillondachs unter seinem First, mit hervorquellenden Augen, und ein Schwall blauen Wassers ergießt sich aus seinem weiten Maul in das Becken."
+			},
+			"Unter dem Becken verläuft ein Band aus dunkelblau glasierten Fliesen um das Haus, und darunter sind dicke graue Säulen und Bögen aus braunem Stein.",
+			{
+				"level=0": "Der Eingang ist ein Bogen vorn, in dem grünes Moos hängt, unter einer schlichten, gebogenen Steinhaube.",
+				"level=1,2,3,4": "Der Eingang ist ein Bogen vorn, in dem grünes Moos hängt, unter einer dreieckigen Steinhaube."
+			},
+			{
+				"level=0,1,2,3": "Neben dem Eingang ist eine Ecke des Erdgeschosses ein offener Vorbau, der mit hellem Stein gepflastert ist.",
+				"level=4": "Neben dem Eingang ist eine Ecke des Erdgeschosses ein offener Vorbau, der mit hellem Stein gepflastert ist, mit einem Wasserbecken und großen Steinurnen darin."
+			},
+			{
+				"level=2,3,4": "Um die Ecke vom Eingang läuft ein kleiner Wasserfall die Wand hinunter in ein Steinbecken."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Haus mit einem hohen roten Dach und einem runden Ziegelofen, der an seiner rechten Seite steht.",
+			"Die Oberseite des Dachs senkt sich in der Mitte, und die Randbretter kreuzen sich an jedem Ende und enden in geschnitzten Schlangenköpfen.",
+			"Die Schindeln sind spitz und überlappend, rot und staubig rosa, mit Gelbgrün dazwischen.",
+			"Ein kurzes blaues Rohr mit einem roten Ventilrad kommt aus der Vorderseite des Dachs und biegt sich wieder hinein, und ein hoher blauer Schornstein mit einer spitzen Kappe steigt von der Rückseite auf.",
+			{
+				"working=yes": "Weißer Dampf pufft aus dem unteren Ende des Rohrs, und grauer Rauch zieht unter der Kappe des Schornsteins hervor."
+			},
+			"Unter dem Dach ist die Vorderwand weißer Putz zwischen braunen Balken, mit einer niedrigen roten Tür in einem schweren Holzrahmen darunter.",
+			"Die Eckpfosten sind in dunklen, rauen Stein gehüllt.",
+			"Der Ofen ist eine Kuppel aus blauen Ziegeln, mit einem schmalen Ziegelschornstein, der eine Messingspitze hat.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem Schornstein des Ofens auf."
+			},
+			"Rot glühende Kohlen sind durch die Stäbe an der Vorderseite des Ofens zu sehen und werfen ein oranges Leuchten auf den Steinrand um ihn.",
+			"Hinter dem Ofen bedeckt ein niedriges Seitendach mit denselben roten Schindeln Holzscheite und Kisten."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Eine kleine, massive Scheune auf einem Steinsockel, mit einem hohen Schieferdach und einem offenen Vorbau in der linken Hälfte ihrer Vorderseite.",
+			"Das Dach fällt nach vorn und hinten steil ab und biegt sich unten nach außen.",
+			"Drei dicke Holzbalken folgen der Wölbung des Dachs, einer an jedem Ende und einer in der Mitte, mit angeschlagenen blaugrauen Schieferplatten und etwas Moos dazwischen.",
+			"Die Wände haben keine Fenster und bestehen aus goldbraunen Brettern, mit einem Band aus grünen Feldern nahe dem Boden.",
+			"Weiße Steinstufen mit gebogenen Seiten führen zwischen zwei Pfosten zum Vorbau hinauf.",
+			"Auf dem Vorbau stehen drei große grüne Lehmgefäße, eine Kiste und einige Fässer.",
+			"Der Steinsockel hat eine Reihe niedriger Bögen."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Ein langes Gebäude aus Buntglas, mit einem runden Dach, das oben flach ist.",
+			"Entlang der flachen Oberseite verläuft ein Streifen aus violetten Brettern, zwischen zwei dicken blauen Rohren, die in runden blauen Glasknäufen enden.",
+			"Auf beiden Seiten des Streifens wölbt sich das Dach in Glasfeldern nach unten, in Messing gerahmt, mit einem Muster aus Türkis, Violett und Limettengrün.",
+			"Die Seitenwände darunter sind dunkelblaues Buntglas mit einem Muster aus rosa Blättern, über einem niedrigen weißen Sockel.",
+			"Die Vorder- und die Rückseite sehen gleich aus, jeweils eine weiße und blaugrüne Wand mit drei offenen Torbögen, oben spitz und in angelaufenes Messing gerahmt.",
+			"Über den Torbögen verläuft ein blaues Rohr quer über die Wand, und über dem Rohr ist ein niedriges, spitzes Fenster aus blauen, grünen und violetten Glasblättern.",
+			"Durch die Torbögen ist zu sehen, dass der Boden kahle, rötliche Erde ist, in Furchen gepflügt."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines, dunkles Steingebäude in zwei Teilen: links ein geschlossener Raum und rechts ein niedrigerer Raum mit offenen Seiten.",
+			"Beide Teile haben steile Dächer mit blauen Schindeln, kupfergesäumt, und ein schwarzer Eisenzaun mit spitzen Stäben verläuft oben an jedem entlang.",
+			"Drei Ofenrohre aus Metall mit spitzen Kupferkappen ragen aus dem geschlossenen Raum, eines aus der Vorderseite des Dachs, eines aus der Rückseite und eines aus der linken Wand.",
+			{
+				"working=yes": "Grauer Rauch steigt aus allen drei Ofenrohren auf."
+			},
+			"In der Vorderwand des geschlossenen Raums sind eine schmale, dunkelrote Tür und ein leuchtend rotes Fenster, beide oben spitz.",
+			"Der offene Raum hat Steinsäulen an seinen Ecken, und zwei große Kupferöfen stehen darin, mit Feuer, das durch die Schlitze in ihren Seiten zu sehen ist."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Eine kleine, quadratische Holzhütte mit einem hohen runden Dach, das an den Ecken auf vier dicken Baumstämmen ruht.",
+			"Die Kuppel besteht aus dicken, zerzausten Lagen aus Holzschindeln, unten blass und weiter oben rostorange, mit Moos dazwischen.",
+			"Flache Bänder aus blaugrauem Metall biegen sich darüber nach unten, und ganz oben wächst eine belaubte grüne Pflanze.",
+			"Die Kuppel ruht auf einem Quadrat aus schweren rötlichen Baumstämmen mit zugespitzten Enden, und kleine belaubte Pflanzen wachsen dort, wo sich die Stämme kreuzen.",
+			"Die Stämme unter den Ecken haben spitze Stummel abgebrochener Äste, und ihre Wurzeln breiten sich über den Boden aus.",
+			"Die Wände zwischen den Stämmen sind niedrig, mit hellen Brettern oben und im Zickzack geflochtenen Holzstreifen darunter.",
+			"Vorn ist ein breiter, offener Eingang, neben dem eine Axt lehnt, und darin sind ein Holzfass, ein grüner Topf und ein Haufen Säcke."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Ein großes Haus aus Baumstämmen und Rinde, mit einem hohen Haupthaus rechts, einem niedrigeren Flügel links und drei riesigen Baumstümpfen auf dem Hauptdach.",
+			"Der größte Stumpf steht hinten aufrecht, mit einem hellen, gezackten Rand, und ein kleiner runder Holzturm mit spitzem Dach ragt aus ihm auf.",
+			"Die beiden anderen Stümpfe neigen sich vorn nach außen und zeigen ihre Ringe, mit moosigen Felsen dazwischen.",
+			"Unter den Stümpfen wölbt sich das Dach in groben Lagen nach außen, oben orange und unten hellbraun.",
+			"Der niedrigere Flügel hat eine flache Oberseite, die eine Terrasse aus Brettern mit einem Geländer und zwei Bänken ist.",
+			"Auf Höhe der Terrasse verlaufen dicke rötliche Baumstämme um das ganze Haus, und ihre hellen Enden sind zu Biberköpfen geschnitzt, mit großen Nasen, großen Schneidezähnen und zornigen Stirnfalten.",
+			"Unter den Stämmen steht an jeder Ecke ein Baumstamm mit Dornen und sich ausbreitenden Wurzeln, und in den Wänden sind kleine runde Fenster.",
+			"Vorn am niedrigeren Flügel ist eine runde blaugrüne Tür, unter einer hellbraunen Markise mit einem grünen und blauen Streifen, mit einem Fass mit leuchtend blauem Wasser links und einem Stapel Kisten rechts."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Ein niedriger, breiter Holzschuppen mit einem leicht geneigten Dach und einer offenen Vorderseite.",
+			"Ein sehr dicker Baumstamm mit rauer orangefarbener Rinde verläuft oben am Dach von vorn nach hinten, und seine spitzen Enden ragen über die Wände hinaus.",
+			"Auf jeder Seite des Stamms läuft eine Fläche aus abgenutzten hellbraunen Schindeln mit Moosflecken zu einer schweren Kante aus blaugrauem Metall hinunter.",
+			"Der geschnitzte Kopf eines Wolfs hängt unter dem vorderen Ende des Stamms, mit schrägen hellen Augen, langen spitzen Ohren und einem zotteligen Bart.",
+			"Unter dem Kopf sind leuchtend grüne Vorhänge quer über die offene Vorderseite gerafft.",
+			"An einer Seite der Öffnung halten zwei Stangen eine grüne Markise mit einer gelben Raute, über einer kleinen Holzbank, auf der eine Sichel liegt.",
+			"Im Schuppen sind Fässer, ein blauer Topf mit belaubten Kräutern, ein brauner Beutel und ein Stapel weißer Säcke.",
+			"Die anderen drei Wände sind orangefarbene Bretter zwischen dunklen Pfosten, verziert mit Sicheln aus dunklem Metall.",
+			"Dünne Streifen und Schleier aus hellblauem Licht steigen um den Schuppen auf, und leuchtend blaue Funken schweben in der Luft."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Eine sehr kleine Holzhütte mit einem hohen, runden Dach und einem kleinen eingezäunten Hof an einer Seite.",
+			"Die Oberseite des Dachs ist mit leuchtend grünen Schindeln gedeckt, und seine steilen unteren Kanten sind heller grauer Stein mit dünnen Eisenbändern.",
+			"Die Wände sind gelborangefarbene Bretter, mit einer Reihe grüner Felder nahe dem Boden.",
+			"Am vorderen Ende umgibt ein dicker Bogen aus dunklem Holz einen offenen Eingang, und darin sind ein Fass und zwei gestapelte Kisten.",
+			"Ein Holzschild mit spitzer Unterkante hängt an einem schweren Balken über dem Bogen.",
+			"Ein grünes Gefäß steht auf einer Seite des Eingangs, und auf der anderen ist ein kleiner Zuber mit hellem, rundem Gemüse.",
+			"Der Hof ist durch eine Latte zwischen zwei dicken Pfosten abgeschlossen und teilweise von einer Stoffmarkise mit gelben und grauen Zickzacklinien und einem grünen und blauen Streifen bedeckt.",
+			"Unter und um die Markise sind ein großes Fass, ein weiteres grünes Gefäß, ein brauner Krug und weiße Säcke.",
+			"Rings um die Hütte schwanken hohe, dünne Schwaden aus blauem Licht in der Luft, und leuchtend blaue Funken treiben dazwischen."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Ein kleines Haus mit weißen Wänden, einem hohen, steilen violetten Dach und einer halben Kuppel aus Buntglas an einem Ende.",
+			"Die Kuppel sitzt über dem runden Ende des Hauses, und das gegenüberliegende Ende ist flach.",
+			"Ihr Glas ist blau, violett und limettengrün, zwischen gebogenen Messingrippen.",
+			"Das Dach besteht aus violetten Brettern, und ein dicker Messingzylinder liegt oben darauf, mit blauem Glas an seinen Enden und spitzen Messingklammern, die daran hängen.",
+			{
+				"level=1,2": "Gebogene Messingrippen teilen die Dachflächen, und eine hohe Röhre aus blauem Glas steht am flachen Ende, gegenüber der Kuppel."
+			},
+			"Eine breite Messingrinne verläuft unter dem Dach ganz um das Haus, innen vom Alter grün und teilweise mit blauen Rohren gefüllt.",
+			"Die Wände darunter sind weiß, mit einem Band aus verblasstem Blaugrün oben, und lange Tafeln aus Dunkelblau und Messing verzieren die Ecken.",
+			"Vorn ist ein spitzer Eingang in Messingrahmen, und die anderen Wände haben schlanke, spitze Fenster.",
+			{
+				"level=1": "Neben dem Eingang sind eine niedrige Holzbank, ein grünes Gefäß, ein loses Stück blaues Rohr und eine Kiste mit einem kleinen Topf darauf.",
+				"level=2&choice=0": "Eine violettblaue Markise hängt über dem Eingang, bedruckt mit hellen Blütenknospen.",
+				"level=2&choice=1": "Eine violette Markise hängt an gegliederten Messingarmen über dem Eingang, halb zusammengeklappt, mit herabhängender Vorderkante."
+			},
+			{
+				"level=2": "Neben dem Eingang sind ein grünes Gefäß, ein loses Stück blaues Rohr, eine Kiste, ein Fass mit leuchtend blauem Wasser und eine niedrige Bank mit einer Rolle violettem Stoff darauf, und weiterer violetter Stoff hängt am flachen Ende und an der Rückwand."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Ein offener Wagen, der unter einem breiten Baldachin aus orangefarbenem Stoff steht, den vier hohe Holzstangen tragen.",
+			"Der Stoff ist mit gelben Wirbeln und blauen und roten Rauten gemustert, mit gezackten himmelblauen Streifen an den Rändern.",
+			"Ein langer Streifen davon wölbt sich von vorn nach hinten über den Wagen, und zwei weitere kreuzen ihn von Seite zu Seite und hängen zwischen den Stangen durch.",
+			"Der Wagen ist eine Plattform mit niedrigen Bretterseiten und großen Speichenrädern.",
+			"Vorn steht ein dicker Holzbogen, in dem zwei schmale orangefarbene Bänder hängen, und eine breite Bretterrampe führt hindurch nach oben.",
+			"Auf der Plattform sind ein grünes Gefäß, eine Kiste und einige Säcke.",
+			"Auf dem Boden um den Wagen sind eine Kiste mit Schilf, ein Fass, ein Stapel Kisten, weitere Säcke und eine Sichel, die an einem Rad lehnt."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Ein niedriger, breiter Holzschuppen mit einem leicht geneigten Dach und einer offenen Vorderseite.",
+			"Ein sehr dicker Baumstamm mit rauer orangefarbener Rinde verläuft oben am Dach von vorn nach hinten, und seine spitzen Enden ragen über die Wände hinaus.",
+			"Auf jeder Seite des Stamms läuft eine Fläche aus abgenutzten hellbraunen Schindeln mit Moosflecken zu einer schweren Kante aus blaugrauem Metall hinunter.",
+			"Der geschnitzte Kopf eines Wolfs hängt unter dem vorderen Ende des Stamms, mit schrägen hellen Augen, langen spitzen Ohren und einem zotteligen Bart.",
+			"Unter dem Kopf sind leuchtend grüne Vorhänge quer über die offene Vorderseite gerafft.",
+			"An einer Seite der Öffnung halten zwei Stangen eine grüne Markise mit einer gelben Raute, über einer kleinen Holzbank, auf der eine Sichel liegt.",
+			"Im Schuppen sind Fässer, ein blauer Topf mit belaubten Kräutern, ein brauner Beutel und ein Stapel weißer Säcke.",
+			"Die anderen drei Wände sind orangefarbene Bretter zwischen dunklen Pfosten, verziert mit Sicheln aus dunklem Metall."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Ein Holzwagen mit einem runden Dach aus tief violettem Stoff, der sich auf einer Seite als Markise ausstreckt.",
+			"Der Stoff liegt über gewölbten Holzrippen, und Quadrate in Violettblau sind darauf genäht, jedes mit dem hellen Umriss einer Blütenknospe zwischen zwei Blättern.",
+			"Die Markise hängt zwischen zwei hohen Stangen, mit einigen leeren Seilen, die darunter gespannt sind.",
+			"Auf dem Boden unter der Markise sind Kisten, Lehmgefäße, eine Schaufel und eine Holzkiste mit dicken orangefarbenen Pilzen.",
+			"Gleich hinter einer der Stangen stehen ein großer blaugrauer Topf mit weißen Blumen und eine Sichel auf einem niedrigen Tisch.",
+			"An diesem Ende des Wagens neigt sich eine Bretterrampe zum Boden.",
+			"Entlang der gegenüberliegenden Seite füllen weitere orangefarbene Pilze eine Reihe von Kisten über den Speichenrädern."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Ein kleiner, quadratischer Marktplatz mit einem niedrigen Holzzaun ringsum und einem Stand in jeder Ecke.",
+			"Der Zugang ist vorn, zwischen zwei grauen Pfosten mit einem langen, dunklen, leeren Schild quer darüber.",
+			"Zwei der Stände sind Holzbuden mit runden roten Dächern, grauen Holzrahmen und Wänden aus gelben Brettern mit grünen Feldern unten.",
+			"Die kleinere Bude ist in der vorderen linken Ecke, mit einer kleinen Stoffmarkise über einer geschnitzten Bank auf ihrer rechten Seite.",
+			"Die größere Bude ist in der hinteren rechten Ecke, mit einer roten Holzklappe, die auf der Seite zum Hof hin aufgestützt ist, und einem schildförmigen Schild, das an einer Stange hängt.",
+			"Die anderen beiden Stände sind Tische, jeder beschattet von einem hellbraunen Tuch auf vier Stangen, mit goldenen Zickzacklinien und einem grünen und blauen Streifen.",
+			"Auf dem vorderen rechten Tisch liegen eine Axt, ein Hammer und eine Holzschale, mit Kisten, die daneben gestapelt sind.",
+			"Auf dem hinteren linken Tisch liegen gebogene weiße Stoßzähne, kleine Knochen und eine volle Holzschale, mit Fässern und grünen Gefäßen daneben.",
+			"Ein nebliges blaues Leuchten füllt die Mitte des Hofs, und hohe Schleier aus blauem Licht steigen daraus auf."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Eine kleine Kirche aus weißem Stein und braunem Holz, mit einem steilen Dach und einem runden Turm, der nahe der Vorderseite aus dem Dach ragt.",
+			"Der Turm hat schmale Bernsteinfenster, ein spitzes Dach aus blaugrauem Schiefer und lange rote Banner mit weißen Mustern an seinen Seiten.",
+			"Das Hauptdach ist blaugrauer Schiefer mit etwas Moos, und jede Seite fällt in zwei Stufen ab, die sich unten nach außen biegen.",
+			"An den vorderen und hinteren Enden des Dachs folgen dicke Holzbalken diesen Wölbungen und biegen sich an den Spitzen nach oben.",
+			"Die Wände sind große Blöcke aus weißem Stein zwischen dunklen Balken, auf einem breiten Sockel aus grauen Ziegeln.",
+			"Hohe, spitze Fenster aus Bernsteinglas in Goldrahmen sind in die Wände eingesetzt, drei an jeder Seite, eines hinten und eines vorn.",
+			"Unter dem vorderen Fenster führen Steinstufen zu einem breiten, niedrigen Torbogen ohne Tür hinauf, mit einem Boden aus Brettern darin.",
+			"Eine glatte, schmale Rampe aus weißem Stein verläuft in der Mitte der Stufen hinunter.",
+			"Einige kleine blaue Funken treiben um den unteren Rand der Wände."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein hohes, schmales, dreistöckiges Bauernhaus mit einem Vorbau vorn, einem Lagervorbau an einer Seite und einem großen Mühlrad, das hoch an der Wand über dem Lagervorbau befestigt ist.",
+			"Die Wände sind weißer Stein zwischen braunen Balken.",
+			"Das Haus und die beiden Veranden haben jeweils ein blaugraues Schieferdach, das oben steil ist und sich unten nach außen biegt, mit dicken Holzbalken an seinen Kanten.",
+			"Ein langer, gebogener Balken verläuft ganz oben am Haus und steigt an einem Ende hoch an.",
+			{
+				"working=no": "Das Mühlrad ist aus Holz, mit breiten Latten rings um seinen Rand, und es dreht sich nicht.",
+				"working=yes": "Das Mühlrad ist aus Holz, mit breiten Latten rings um seinen Rand, und es dreht sich, während blassblaues Wasser darüber strömt."
+			},
+			{
+				"working=no": "Kleine, spitze Fenster mit Bernsteinglas sind in die weißen Wände eingesetzt.",
+				"working=yes": "Kleine, spitze Fenster sind in die weißen Wände eingesetzt, und oranges Licht scheint aus ihnen."
+			},
+			"Breite Bretterstufen führen zum vorderen Vorbau hinauf, und zwischen den beiden Vorbauten ist eine niedrige rote Tür.",
+			"Kisten, Säcke, ein Fass und eine große Sichel werden auf der Lagerveranda aufbewahrt."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches, einstöckiges Steinhäuschen mit einem steilen Dach, das unten nach außen schwingt.",
+			"Das Dach ist mit blaugrauen Schieferplatten gedeckt, zwischen denen etwas Moos wächst.",
+			"Dicke Holzbalken folgen der Dachrundung an der vorderen und hinteren Kante.",
+			{
+				"level=2": "Auf einer Seite des Daches steht ein runder blauer Schornstein mit einer spitzen Metallkappe."
+			},
+			"Die Wände bestehen aus großen Blöcken aus hellem Stein zwischen braunen Balken, auf einem Sockel aus niedrigen Steinbögen.",
+			"Die Vorderwand hat links ein Fenster und rechts eine rote Tür, zu der ein paar Steinstufen hinaufführen.",
+			{
+				"livedin=no": "Die Fenster in allen vier Wänden sind oben spitz zulaufend, mit bernsteinfarbenem Glas und geschwungenen schwarzen Stäben.",
+				"livedin=yes": "Die Fenster in allen vier Wänden sind oben spitz zulaufend, mit geschwungenen schwarzen Stäben, und orangefarbenes Licht scheint aus ihnen heraus."
+			},
+			{
+				"level=1": "Drei hölzerne Konsolen mit blauer Metallkappe ragen aus der Vorderwand, über dem Fenster und der Tür.",
+				"level=2": "Eine hellbraune Markise mit einem grün-blauen Streifen hängt über dem vorderen Fenster, und eine Laterne leuchtet orange an einer Konsole neben der Tür."
+			},
+			{
+				"level=1": "Auf dem Boden unter dem vorderen Fenster stehen eine Holzkiste, ein großes grünes Gefäß und eine leere Bank.",
+				"level=2": "Auf dem Boden unter der Markise stehen eine Holzkiste, ein großes grünes Gefäß und eine Bank mit einer Sichel und einem kleinen blauen Topf darauf."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Ein kleiner, runder Tank aus blauem Metall, der auf vier dicken Holzpfosten über dem Boden steht.",
+			"Der Tank hat einen glatten, gewölbten Deckel und Messingbänder um den oberen und unteren Rand, und an seiner linken Seite ragt ein großes rotes Ventilrad heraus.",
+			"Vorne biegt sich ein kurzer Auslauf nach unten.",
+			"Von der rechten Seite führt ein dickeres Rohr bogenförmig zum Boden, mit einem kleineren roten Rad daran.",
+			"Eine runde blaue Flasche mit einem Korken im Hals steht auf dem Boden vor diesem Rohr."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine kleine Werkstatt mit einem steilen roten Dach über zwei Hälften, einem geschlossenen Raum links und einem offenen Ofenraum rechts.",
+			"Der First des Daches senkt sich in der Mitte, und die Giebelbretter kreuzen sich an jedem Ende und enden in geschnitzten Schlangenköpfen.",
+			"Die Schindeln sind spitz und überlappend, rot und staubig rosa, mit gelbgrün dazwischen.",
+			"Ein dickes blaues Rohr kommt vorne aus dem Dach, verläuft darüber und biegt sich wieder hinein.",
+			"Zwei hohe blaue Schornsteine ragen über das Dach, einer hinten mit einer spitzen Kappe und einer am rechten Ende, der oben offen ist.",
+			{
+				"working=yes": "Grauer Rauch steigt aus beiden Schornsteinen auf."
+			},
+			"Der geschlossene Raum hat Wände aus weißem Putz und roten Brettern auf einem Steinsockel, mit einer niedrigen roten Tür vorne in einem dicken Holzrahmen.",
+			"Der offene Raum hat keine Wände, nur Pfosten, die in raue, dunkle Steine gehüllt sind.",
+			{
+				"working=no": "Zwei runde Eisenöfen stehen zwischen den Pfosten auf einem Boden aus blauem Metall, einer hinter dem anderen, mit roten Schlitzen in den Seiten und ohne Flammen oben darauf.",
+				"working=yes": "Zwei runde Eisenöfen stehen zwischen den Pfosten auf einem Boden aus blauem Metall, einer hinter dem anderen, mit hohen orangefarbenen Flammen, die oben darauf brennen."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"Eine Holzhalle in Form des Buchstabens L, mit steilen roten Dächern.",
+			"Der lange Teil ist die Haupthalle, die quer an der Rückseite liegt, und der kurze Teil kommt links nach vorne und enthält den Eingang.",
+			"Der First des Hallendaches senkt sich in der Mitte, und an beiden Enden kreuzen sich die Giebelbretter und enden in geschnitzten Schlangenköpfen.",
+			"Dicke Holzbalken verlaufen entlang des Firstes des kleineren Daches über dem Eingang und schwingen nach oben.",
+			"Beide Dächer sind mit spitzen, überlappenden Schindeln gedeckt, oben leuchtend rot und weiter unten gräulich rosa, mit gelbgrün dazwischen.",
+			"Die Wände sind oben weißer Putz und unten rote Bretter, und die Eckpfosten sind in schwere, dunkle Steine gehüllt.",
+			"Vorne am Eingangsteil befindet sich eine breite, niedrige rote Tür unter einem schweren Holzbalken, und darüber hängt ein schildförmiges Schild.",
+			"Rechts vom Eingang hat die Halle keine Wände, nur Pfosten.",
+			"Unter ihrem Dach dort hängen rote Häute an Seilen zwischen Stangen, neben Kisten, Säcken, einem blauen Topf und einem Fass mit leuchtend blauem Wasser."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches Holzhaus, höher als breit, mit einem steilen Dach und geschnitzten Schlangenköpfen an beiden Enden des Daches.",
+			"Der First des Daches senkt sich in der Mitte und schwingt vorne und hinten nach oben, wo die Bretter an seinen Kanten zusammentreffen und in einem Paar Schlangenköpfe enden, die mit offenen Mäulern voneinander weg blicken.",
+			"Das Dach ist mit überlappenden, spitzen Schindeln gedeckt, rot und gräulich violett, mit gelbgrün dazwischen.",
+			{
+				"level=0": "Ein schlichter, gerader Balken verläuft mitten über jede Dachfläche.",
+				"level=1,2": "Ein geschnitzter Balken verläuft mitten über jede Dachfläche und rollt sich oben und unten nach außen."
+			},
+			{
+				"level=1,2": "Direkt unter dem Dach ragt aus jeder Wand eine Reihe langer, gebogener weißer Stoßzähne."
+			},
+			"Die Wände sind oben weißer Putz, in der Mitte rote Bretter und unten dunkler Stein, zwischen blauschwarzen Eckpfosten, die mit kleinen weißen Spitzen besetzt sind.",
+			{
+				"level=2": "Lange rote Banner mit spitzen weißen Mustern hängen an den Ecken, und rotes Tuch ist über die Seitenwände gelegt."
+			},
+			{
+				"level=0,1": "Mitten in der Vorderwand befindet sich eine kleine rote Tür mit schwarzen Eisenbändern, unter einer dicken Bohle.",
+				"level=2": "Mitten in der Vorderwand befindet sich eine kleine rote Tür mit schwarzen Eisenbändern, unter einer dicken Bohle und einer roten Markise."
+			},
+			"Über der Tür sind zwei dunkle, tropfenförmige Fenster nebeneinander.",
+			{
+				"level=0,1": "Über den Fenstern, unter der Dachspitze, befindet sich ein Dreieck aus weißem Putz mit einem aufrechten Balken.",
+				"level=2": "Über den Fenstern, unter der Dachspitze, hängt der große Schädel eines Tieres, hellgrün, mit der Schnauze nach unten."
+			},
+			{
+				"level=0": "Die Rückwand hat zwei weitere tropfenförmige Fenster und keine Tür.",
+				"level=1,2": "Die Rückwand hat zwei weitere tropfenförmige Fenster, ein größeres darüber und keine Tür."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Sägewerk, vorne und hinten offen, mit einem großen Wasserrad, das oben herausragt.",
+			"Die beiden langen Seiten sind Wände aus gestapelten Baumstämmen, und über jedem offenen Ende steht ein dicker, runder Holzbogen.",
+			"Zwischen den Bögen gibt es kein Dach, und die obere Hälfte des Rades ragt durch diese Lücke.",
+			{
+				"working=no": "Das Rad hat blaue Metallschaufeln, mit einer Reihe hölzerner Spitzen an jedem Rand, und es dreht sich nicht.",
+				"working=yes": "Das Rad hat blaue Metallschaufeln, mit einer Reihe hölzerner Spitzen an jedem Rand, und es dreht sich langsam, während hellblaues Wasser darüber strömt."
+			},
+			"Seine Achse ist ein geschnitzter Baumstamm, der quer durch das ganze Gebäude reicht und außerhalb jeder Wand auf einem hohen, gegabelten Baumstamm ruht.",
+			{
+				"working=no": "Hinter dem vorderen Bogen steht eine große Kreissäge mit langen, gezackten Stahlzähnen aufrecht zwischen zwei dunklen Balken auf dem Boden, und sie dreht sich nicht.",
+				"working=yes": "Hinter dem vorderen Bogen dreht sich eine große Kreissäge mit langen, gezackten Stahlzähnen aufrecht zwischen zwei dunklen Balken auf dem Boden, während ein Baumstamm an ihnen entlang auf sie zugleitet."
+			},
+			"Auf dem Boden davor liegen links drei dicke Baumstämme und rechts ein paar zugesägte Bretter.",
+			"Ein Balken verläuft oben an jeder Wand und ragt an beiden Enden heraus, und jedes der vier Enden ist zum Kopf eines finster blickenden Bibers mit langen Vorderzähnen geschnitzt.",
+			"Die Eckpfosten unter den Köpfen sind raue Baumstümpfe, deren Wurzeln sich über den Boden ausbreiten."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Ein großes, langes Holzlagerhaus mit einem gerundeten Dach, und es steht auf kurzen, dicken Pfosten über dem Boden.",
+			"Das Dach besteht aus Brettern, oben rot und weiter unten grauweiß, mit Eisenbändern darüber.",
+			"Ein kleiner Raum mit eigenem gerundetem roten Dach sitzt in der Mitte oben darauf.",
+			"Vorne führt eine breite Rampe zu einem offenen Deck hinauf.",
+			"Auf jeder Seite der Rampe befindet sich ein Vorbau mit einem kleinen gerundeten Dach und einem niedrigen Geländer.",
+			"Eine gestreifte Markise aus cremefarbenem, gelbem und grünem Stoff hängt über dem Deck, zwischen den beiden Vorbauten.",
+			"Kisten, Fässer, Säcke, grüne Tontöpfe und Blöcke aus grauem Stein sind auf dem Deck und in den Veranden gestapelt.",
+			"Die Stirnwände sind gelbe Bretter, an jeder ist ein dunkles Speichenrad angebracht, und die Rückwand besteht aus gelben Brettern mit grünen Paneelen am unteren Rand."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Ein kleiner hölzerner Stand, vorne offen, mit einem niedrigen, gerundeten roten Dach.",
+			"Die Mitte des Daches besteht aus leuchtend roten Brettern, die unteren Ränder aus hellen, abgenutzten Planken, und kurze Bänder aus blauem Eisen halten beide zusammen.",
+			"Die anderen drei Seiten sind Wände aus orangebraunen Brettern, mit grünen Paneelen am unteren Rand.",
+			"Vorne in der Öffnung steht ein roher Tisch mit einem kleinen Holzzuber darauf, und dahinter stehen Kisten, ein Fass und ein grüner Tongefäß.",
+			"Ein kurzes Stück Zaun ragt neben dem linken Pfosten heraus.",
+			"Auf der rechten Seite des Standes bedeckt ein kleineres, abfallendes rotes Dach weitere Kisten, ein zweites Fass und ein weiteres grünes Gefäß mit einem blauen Band."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine zweistöckige Werkstatt mit weißen Wänden, violetten Dächern und Rohren aus Messing und in Blau an jeder Kante.",
+			"Das Erdgeschoss ist breit, und das Obergeschoss ist ein kleinerer Block an dessen Rückseite, unter einem niedrigen, gewölbten violetten Dach mit Messingbändern.",
+			{
+				"working=no": "Die Hälfte eines großen Zahnrads ragt durch einen Schlitz oben in der Kuppel, und es dreht sich nicht.",
+				"working=yes": "Die Hälfte eines großen Zahnrads ragt durch einen Schlitz oben in der Kuppel und dreht sich langsam, während hellblaues Wasser davon spritzt."
+			},
+			"Vor dem Obergeschoss bedeckt ein steiles violettes Dach den vorderen Teil des Erdgeschosses, über der Tür, und ein dickes Messingrohr mit einem Ende aus blauem Glas liegt oben darauf.",
+			"Links vom Obergeschoss hat das Erdgeschoss ein langes, gebogenes Dach aus blauem und grünem Buntglas.",
+			"Die Fenster in den Wänden sind schmal und oben spitz zulaufend, in Messing gerahmt.",
+			{
+				"storm=no": "An der vorderen linken Ecke sind Fässer auf einem kleinen Holzdeck gestapelt, und ein violettes Sonnendach auf Messingstangen hängt halb zusammengefaltet darüber.",
+				"storm=yes": "An der vorderen linken Ecke sind Fässer auf einem kleinen Holzdeck gestapelt, und ein breites violettes Sonnendach ist auf Messingstangen darüber aufgespannt."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Ein kleiner, quadratischer Marktplatz mit einem niedrigen Holzzaun ringsum und einem Stand in jeder Ecke.",
+			"Der Eingang liegt vorne, zwischen zwei grauen Pfosten mit einem langen, dunklen, leeren Schild obendrüber.",
+			"Zwei der Stände sind Holzbuden mit gerundeten roten Dächern, grauen Holzrahmen und Wänden aus gelben Brettern mit grünen Paneelen am unteren Rand.",
+			"Die kleinere Bude steht in der vorderen linken Ecke, mit einer kleinen Stoffmarkise über einer geschnitzten Bank an ihrer rechten Seite.",
+			"Die größere Bude steht in der hinteren rechten Ecke, mit einer roten Holzklappe, die an der Seite zum Hof hin aufgestellt ist, und einem schildförmigen Schild, das an einer Stange hängt.",
+			"Die anderen beiden Stände sind Tische, jeder von einem hellbraunen Tuch auf vier Stangen beschattet, mit goldenen Zickzackmustern und einem grün-blauen Streifen.",
+			"Auf dem vorderen rechten Tisch liegen eine Axt, ein Hammer und eine Holzschale, mit Kisten, die daneben gestapelt sind.",
+			"Auf dem hinteren linken Tisch liegen gebogene weiße Stoßzähne, kleine Knochen und eine volle Holzschale, mit Fässern und grünen Gefäßen daneben."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine kleine Blockhütte mit einem riesigen Bohrer darin und einer Reihe von drei großen Metallrädern links davon.",
+			"Die Hütte hat ein gerundetes rotes Dach mit hellen Holzkanten und blauen Metallbändern.",
+			"Die Mitte ihrer Vorderwand ist offen, und der Bohrer hängt dort und zeigt nach unten auf eine Grube aus aufgebrochener Erde.",
+			"Der Bohrer ist ein dicker, graublauer Metallkegel mit gedrehten Klingen.",
+			"Rechts von der Öffnung kommt ein dickes blaues Rohr mit Messingringen aus dem Dach und biegt sich vorne zum Boden hinunter, mit einem roten Ventilrad nahe seinem Ende.",
+			"Die drei Räder stehen von vorne nach hinten hintereinander.",
+			{
+				"working=no": "Die ersten beiden sind Zahnräder aus Messing und blauem Metall, ein kleineres und ein größeres, jedes steht reglos zwischen zwei geschnitzten Holzpfosten.",
+				"working=yes": "Die ersten beiden sind Zahnräder aus Messing und blauem Metall, ein kleineres und ein größeres, jedes dreht sich zwischen zwei geschnitzten Holzpfosten."
+			},
+			"Das dritte Rad hinten ist das breiteste, mit flachen Metallschaufeln zwischen zwei dicken Messingrändern, und seine untere Hälfte steckt in einem dunklen Metallsockel.",
+			{
+				"working=yes": "Weißer Dampf steigt zwischen dem breitesten Rad und der Hütte auf."
+			},
+			"Auf dem Boden zwischen den Rädern und der Öffnung der Hütte stehen zwei Kisten, ein Fass mit leuchtend blauem Wasser, eine Schaufel und eine Spitzhacke."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Ein zweistöckiges Haus aus braunem Holz und weißem Stein, mit einem dicken, runden Turm an der rechten Seite, nahe der Rückseite.",
+			"Der Turm ist etwas höher als das Haus und hat ein spitzes Dach aus blaugrauem Schiefer mit einem Holzrand.",
+			"Seine Wände sind oben Bretter und unten weißer Stein, mit zwei Bändern aus rauen Steinblöcken darum.",
+			"Das Hauptdach besteht aus demselben blaugrauen Schiefer, ist steil und leicht bemoost, mit Seiten, die unten nach außen schwingen.",
+			"An der Vorder- und Rückseite des Daches folgen Holzleisten der Rundung und ragen über die Spitze hinaus.",
+			"Ein langes rotes Banner mit spitzen weißen Mustern hängt an jedem Ende unter der Dachspitze.",
+			"Im Obergeschoss gibt es schmale, spitz zulaufende Fenster aus Bernsteinglas.",
+			"Im Erdgeschoss der Vorderwand befindet sich eine breite, niedrige rote Tür.",
+			"Eine geschnitzte Bank mit einem kleinen blauen Topf darauf steht vor dem Turm, und ein Fass und eine Kiste stehen dahinter."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein zweistöckiges Haus aus hellem graugrünen Stein, mit einem steilen blauen Dach.",
+			"Seine rechte vordere Ecke ist in beiden Stockwerken offen, mit einem Balkon oben und einem Vorbau unten.",
+			"Die Dachschindeln sind leuchtend blau, und dichtes gelbgrünes Moos wächst über die unteren.",
+			"Vorne und hinten rahmen schwere Steinbalken ein spitzes Ende des Daches ein.",
+			"Ein blauer Metallschornstein mit einer spitzen Kappe steht hinten auf dem Dach.",
+			{
+				"working=yes": "Hellgrauer Rauch zieht unter der Kappe des Schornsteins heraus."
+			},
+			"Der Balkon hat ein rotbraunes Holzgeländer, und Fässer und Tongefäße sind dort unter einem orangefarbenen Tuch mit Wirbelmuster gelagert.",
+			"Zwischen den Stockwerken läuft eine Steinrinne voll leuchtend blauem Wasser rund um das ganze Haus.",
+			"Der Vorbau unten hat einen gepflasterten Boden, auf dem Säcke, ein blauer Topf und Kisten stehen, und links davon ist ein dunkler Torbogen, in dem zerfranztes grünes Moos hängt.",
+			"Die Fenster sind schlichte Öffnungen, oben gerundet und innen schwarz."
+		]
+	},
+	"Path": {
+		"text": [
+			"Ein kleines, flaches Quadrat aus nackter brauner Erde, mit helleren Flecken aus trockenem Schlamm in der Mitte.",
+			"Kleine weiße und graue Kiesel liegen an seinen Rändern.",
+			"Wo mehrere Quadrate zusammentreffen, verbinden sie sich zu einem Erdweg mit Kieseln auf beiden Seiten."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Ein Quadrat aus hellem blaugrauen Pflaster mit gerundeten Ecken, flach in den Boden eingelassen.",
+			"Glatte, leicht violette Blöcke bilden ringsum einen breiten Rand.",
+			"Innerhalb des Randes liegen abgenutzte, quadratische Pflastersteine, dicht aneinandergefügt und zu den Rändern hin dunkler."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Ein kleiner Farmschuppen mit einem gerundeten, leuchtend roten Dach und einer Stoffmarkise, die von einer Seite ausgespannt ist.",
+			"Das Dach besteht aus roten Brettern, über die sich schwarze Bänder von einer Seite zur anderen wölben.",
+			"An jedem Ende, unter der Wölbung des Daches, ist ein dunkles Metallornament aus gekräuselten Blättern am Holz befestigt.",
+			"Die Wände darunter sind gelbbraune Planken, mit einem Streifen grüner Paneele nahe dem Boden.",
+			"Das vordere Ende ist zwischen zwei dunklen Pfosten offen, mit Kisten auf der einen und grünen Töpfen auf der anderen Seite.",
+			"Die Markise reicht von der Seitenwand bis zu zwei Stangen, und ihr Stoff ist cremefarben mit gelben und grauen Zickzackmustern und einem grün-blauen Rand.",
+			"Hinter den Stangen hängt ein schlichtes braunes Stoffende bis zum Boden herab.",
+			"Unter der Markise stehen Fässer, weiße Säcke und ein weiterer grüner Topf."
+		]
+	},
+	"Port": {
+		"text": [
+			"Ein hölzerner Pier mit zwei Hütten mit roten Dächern nebeneinander an der Rückseite und einem schmalen Steg, der von der linken Seite der Vorderseite hinausreicht.",
+			"Die Hütte rechts ist hoch und schmal, mit einem steilen, geschindelten Dach, Wänden aus gelben Brettern und einem Rahmen aus hellem Holz.",
+			"Ihre Vorderseite ist offen, mit roten Vorhängen, zwei Harpunen, die neben der Öffnung lehnen, und einer Eisenlaterne mit orangefarbenem Schein, die darüber hängt.",
+			"Zwei geschnitzte Bänke stehen an ihrer linken Wand und blicken zur anderen Hütte.",
+			"Die Hütte links ist niedriger, mit einem gerundeten Dach, das zwei dunkle Metallbänder zusammenhalten, und einer geflickten roten Markise auf Stangen über ihrer Vorderseite.",
+			"Vor der Markise stehen ein Zuber mit blauen und gelben Fischen und eine Truhe mit Metallbändern.",
+			"Am rechten Rand des Piers, vor der hohen Hütte, hängt ein großer orangefarbener Fisch in der Form eines Hais an seinem Kiefer an einem Pfosten, mit einem blaugrauen Anker daneben.",
+			"Der Pier und der Steg stehen auf runden Steinpfeilern mit dunklen, gewölbten Kappen, und schwere Ketten hängen an den beiden Pfeilern am Ende des Stegs."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein niedriges, breites Steingebäude mit einem steilen blauen Dach über dem linken Teil und zwei Kupfermaschinen, die auf dem flachen Dach des rechten Teils stehen.",
+			"Das steile Dach hat leuchtend blaue Schindeln, halb mit gelbgrünem Moos bedeckt, und an jedem Ende treffen sich zwei Steinbalken unter einem quadratischen Block.",
+			"Die Maschinen auf dem flachen Dach sind gerundet und gewölbt, und sie stehen innerhalb einer niedrigen weißen Mauer.",
+			"Eine Steinrinne mit leuchtend blauem Wasser läuft oben an den Wänden rund um das ganze Gebäude.",
+			"Die Wände bestehen aus braunem und goldenem Stein zwischen graugrünen Pfeilern, mit kleinen schwarzen Fenstern, die oben gerundet sind.",
+			"Die linke vordere Ecke ist ein offener Vorbau mit hellem Pflasterboden und orangefarbenen Vorhängen, die zurückgebunden sind, und Tongefäße stehen darin.",
+			"Am rechten Ende der Vorderwand und in der Mitte der Rückwand befindet sich ein Stapel aus drei dicken blauen Zylindern mit Kupferenden und einem runden Knauf aus blauem Glas.",
+			{
+				"working=yes": "Weißer Dampf steigt neben den Glasknäufen auf."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Ein kleiner Wagen auf Speichenrädern, mit offenen Seiten und einem gerundeten Dach aus glänzenden Fischschuppen.",
+			"Die Schuppen sind groß, blau und türkis, und sie überlappen sich zwischen gewölbten Holzrippen, mit Lücken an ihren ausgefransten unteren Rändern.",
+			"Durch die offenen Seiten sind grüne Töpfe, geflickte Säcke und Kisten auf dem Bretterboden des Wagens zu sehen.",
+			"An einer Seite hängen fünf dicke Fische mit gelben Bäuchen an einem durchhängenden Seil, über den Rädern.",
+			"Auf dem Boden darunter stehen ein Fass mit leuchtend blauem Wasser, aus dem weitere Fische ragen, und zwei Kisten mit einer hakenförmigen Klinge und einem kleinen Topf oben darauf.",
+			"Neben den Kisten liegt ein großer Fisch auf einem niedrigen Holztisch.",
+			"An dem Ende des Wagens, das dem Tisch am nächsten ist, hängt ein schwerer Eisenanker an einem Haken, neben einer langen Harpune mit Widerhaken."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Ein kleiner Holzwagen mit einem kurzen, gerundeten Dach aus grünem Stoff und offenen Seiten.",
+			"Das Dach ist eine einzige Bahn aus leuchtend grünem Stoff, über vier Holzbögen gespannt und mit gelben Rauten bemalt.",
+			"Ein dicker, vierkantiger Balken verläuft oben entlang und ragt an beiden Enden heraus.",
+			"Der Wagen hat niedrige Plankenwände, und darüber sind innen ein Fass, einige Kisten und ein blauer Topf mit trockenen Halmen zu sehen.",
+			"An einem Ende führt eine Plankenrampe zum Boden hinab.",
+			"Auf dem Boden an einer Seite stehen zwei gestapelte Säcke mit einer Sichel oben darauf, eine niedrige Bank mit einer Schaufel darauf und ein zweiter Topf mit trockenen Halmen neben einem winzigen leeren.",
+			"Ein niedriger Lattenzaun verläuft an der gegenüberliegenden Seite und über das Ende, das von der Rampe abgewandt ist."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Ein kleiner Holzwagen mit offenen Seiten und einem gerundeten Dach aus leuchtend violettem Stoff.",
+			"Der Stoff ist über vier gewölbte Rippen gespannt, und Teile seines unteren Randes sind an beiden Enden aufgerollt und festgebunden.",
+			"Ein schwerer Balken verläuft oben entlang und ragt vorne und hinten heraus.",
+			"Der Wagen hat niedrige Wände aus dunklen Planken, und darüber sind innen grüne Töpfe, ein heller Sack, Kisten und eine Steige mit dicken orangefarbenen Pilzen zu sehen.",
+			"An einem Ende des Wagens führt eine Rampe aus Planken und Metallstreifen zum Boden hinab.",
+			"Auf dem Boden neben den Speichenrädern steht ein runder blaugrauer Topf mit kleinen weißen Blumen.",
+			"Neben dem Topf liegt eine Sichel quer über zwei Kisten, und eine Schaufel lehnt an einer niedrigen Holzbank."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Ein schwerer Holzwagen, gebaut als Tierkäfig, vorne offen und hinten mit Eisenstäben geschlossen.",
+			"Sein Rahmen besteht aus dickem, hellorangem Holz mit blaugrauem Metall an den Verbindungen, und seine vier Räder sind aus massivem Metall.",
+			"Eisenstäbe wölben sich über die Mitte des Daches und an beiden Seiten hinab.",
+			"Vor diesen Stäben und hinter ihnen liegen Streifen roter Haut mit einem Netz aus hellen Rissen über dem Dach und hängen in zerrissenen Zipfeln herab.",
+			"Direkt hinter der offenen Vorderseite liegen zwei große weiße Knochen gekreuzt auf den Bodenbrettern, und hinten sind Kisten gestapelt.",
+			"Auf dem Boden neben dem Wagen stehen kleine, leere Eisenkäfige, eine große Axt, eine Stahlfalle mit gezackten Zähnen und ein kleiner Zuber mit ein paar hellgrünen Eiern darin."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine hölzerne Werkstatt mit einem breiten, gerundeten Dach, links geschlossen und rechts offen.",
+			"Das Dach besteht aus leuchtend roten und abgenutzten weißen Brettern, die Bänder aus blauem Eisen zusammenhalten, und sein mittlerer Streifen liegt etwas höher als die Seiten.",
+			"Ein blauer Metallschornstein mit einer spitzen Kappe ragt aus diesem Streifen.",
+			{
+				"working=yes": "Hellgrauer Rauch zieht unter der Kappe des Schornsteins heraus."
+			},
+			"Unter dem Dach ist ein Rahmen aus dicken, hellgrauen Balken, der die Vorderseite in drei Teile teilt.",
+			"Der linke Teil ist mit goldbraunen Brettern verkleidet, mit einem runden Fenster mit Lamellen weit oben und einer breiten roten Tür darunter, unter einer gelb-grünen Stoffmarkise.",
+			"Der mittlere Teil hat unten eine Wand aus Brettern und grünen Paneelen und oben einen offenen Speicher, wo Fässer neben dem unteren Ende des Schornsteins gestapelt sind.",
+			{
+				"working=no": "Der rechte Teil ist vom Boden bis zum Dach offen, und darin sind Kisten, grüne Lehmgefäße, ein riesiger Eisenamboss und ein Paar große Zahnräder, die sich nicht drehen.",
+				"working=yes": "Der rechte Teil ist vom Boden bis zum Dach offen, und darin sind Kisten, grüne Lehmgefäße, ein riesiger Eisenamboss und ein Paar große Zahnräder, die sich drehen."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Ein schmaler Turm aus dunklem blaugrauen Stein mit zwei niedrigeren Teilen, die daran anschließen, einem vorne, wo die Tür ist, und einem an der linken Seite.",
+			"Das Dach des Turms ist hoch und spitz, mit nach innen geschwungenen Seiten, und mit großen, gerundeten blauen Schindeln gedeckt.",
+			"Kupferne Grate verlaufen an den Kanten dieses Daches hinab und enden in nach oben gebogenen Haken.",
+			"Kupferbänder laufen um die Wände, und dünne Kupferspitzen stehen an den Ecken beider niedrigerer Teile.",
+			"Alle Fenster sind klein, spitz und leuchtend rot.",
+			"Im vorderen Teil ist ein schmales Paar dunkelroter Türen in einen spitzen Kupferrahmen mit welligen Rändern eingesetzt.",
+			{
+				"level=2": "Ein langes rotes Banner mit spitzem Ende hängt an jeder Seite der Türen."
+			},
+			"Über den Türen hat der vordere Teil ein kleines, steiles blaues Dach.",
+			{
+				"level=2": "Schwarze Eisenspitzen verlaufen oben am kleinen blauen Dach entlang."
+			},
+			{
+				"level=0": "In der Ecke zwischen den beiden niedrigeren Teilen steht ein runder Kupferofen mit einem dunklen Deckel, und durch die Schlitze in seiner Seite ist Feuer zu sehen.",
+				"level=1,2": "In der Ecke zwischen den beiden niedrigeren Teilen steht ein runder Kupferofen, durch dessen seitliche Schlitze Feuer zu sehen ist, mit einem dicken Kupferschornstein, der bis zur Hälfte des Turmdaches aufsteigt."
+			},
+			{
+				"level=0": "Ein runder Kupfertank liegt auf der Seite auf dem flachen Dach des linken Teils.",
+				"level=1,2": "Ein runder Kupfertank liegt auf der Seite auf dem flachen Dach des linken Teils, und ein kleines Rohr mit einer spitzen Kappe ragt daraus auf."
+			},
+			"Schwache Schleier aus blauem Licht steigen rund um den Turm auf, und kleine, leuchtend blaue Funken schweben nahe am Boden."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Eine niedrige, quadratische Hütte aus Baumstämmen und Rinde, mit einem dicken, gerundeten Dach und einem riesigen Baumstumpf oben darauf.",
+			"Der Stumpf ist hell, mit einem gezackten Rand und sichtbaren Jahresringen innen, und um seinen Fuß liegen Blätter, Gras und bemooste blaugraue Felsen.",
+			{
+				"level=1,2": "Bündel geschnittener Baumstämme lehnen an der linken und rechten Seite des Stumpfes."
+			},
+			"Unter dem Stumpf wölbt sich das Dach in Schichten aus rauen Schindeln nach außen, oben orange und unten hellbraun.",
+			{
+				"level=1,2": "Vorne am Dach befindet sich eine kleine, dunkle Öffnung mit rundem Abschluss, unter einem breiten Holzbogen."
+			},
+			{
+				"level=0": "Vier dicke, rötliche Baumstämme rahmen den unteren Rand des Daches, und die vorderen und hinteren ragen über die Ecken hinaus, mit spitz zugeschnittenen Enden.",
+				"level=1,2": "Vier dicke, rötliche Baumstämme mit blauen Metallbändern rahmen den unteren Rand des Daches, und die vorderen und hinteren ragen über die Ecken hinaus, mit spitz zugeschnittenen Enden."
+			},
+			"Die Baumstämme ruhen an jeder Ecke auf einem Baumstamm, mit kurzen, spitzen Aststümpfen und Wurzeln, die sich über den Boden ausbreiten.",
+			"Zwischen den Stämmen bestehen die Wände oben aus grauen Brettern und unten aus geflochtenen Holzstreifen, mit einem kleinen runden Fenster in jeder Seitenwand.",
+			"Eine runde blaugrüne Tür mit einem dicken Holzrahmen ist tief in die Vorderwand eingesetzt.",
+			{
+				"level=2": "Über der Tür hängt eine orangefarbene Markise mit goldenen Wirbeln und blauen Rauten, und auf dem Boden liegen links der Tür eine Axt und ein Lehmgefäß und rechts steht ein Fass mit leuchtend blauem Wasser."
+			},
+			"Schwache Schleier aus blauem Licht steigen rund um die Hütte auf, und kleine, leuchtend blaue Funken schweben nahe am Boden."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches Haus mit zwei gerundeten Dächern, die im rechten Winkel aufeinandertreffen.",
+			"Jedes Dach hat oben einen breiten Streifen aus hellem, gemeißeltem Stein und an den Seiten überlappende grüne Blätter.",
+			"Gebogene Balken aus rötlich braunem Holz verlaufen an den Rändern der Dächer.",
+			"Die Wände sind blaugrün und mit Wirbellinien beschnitzt, zwischen dicken, gedrehten Eckpfosten aus braunem Holz.",
+			"Ein Band aus graugrünem Stein, mit ineinander verschlungenen Kurven gemeißelt, läuft um den unteren Rand des Hauses.",
+			"Mitten in der Vorderwand befindet sich eine schmale violettgraue Tür mit einer rautenförmigen Scheibe, in einem dunklen, spitzen Rahmen mit gebogenen Seiten.",
+			{
+				"level=1": "Über der Tür ist ein spitzes Fenster mit hellen, gegabelten Stäben in das Dach eingesetzt.",
+				"level=2": "Über der Tür ist ein spitzes Fenster mit hellen, gegabelten Stäben in das Dach eingesetzt, und große, hellblaue Blütenblätter hängen darunter."
+			},
+			{
+				"level=0,1": "Auf der rechten Seite des Daches gibt es eine Lücke in den Blättern, gefüllt mit dunklen Wurzeln und Stücken blauen Glases.",
+				"level=2": "Auf der rechten Seite des Daches ist ein hohes, spitzes Fenster aus blauem und violettem Glas, mit großen, hellblauen Blütenblättern darunter."
+			},
+			{
+				"level=1": "An der vorderen rechten Ecke wächst eine blaue Blütenknospe aus dem Pfosten.",
+				"level=2": "An der vorderen rechten Ecke wachsen zwei blaue Blütenknospen aus dem Pfosten."
+			},
+			"Die linke Wand und die Rückwand haben je zwei spitze Fenster aus blauem und violettem Glas, mit einem großen, blütenförmigen Fenster darüber.",
+			"Schwache Schleier aus blauem Licht steigen rund um das Haus auf, und kleine, leuchtend blaue Funken schweben nahe am Boden."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches Gebäude aus grauem Stein, mit einem offenen Becken aus leuchtend blauem Wasser auf seinem flachen Dach.",
+			"Ein rotbraunes Holzgeländer umgibt das Becken, und eine schmale Wasserrinne läuft um die Außenseite des Geländers.",
+			{
+				"level=3,4": "Zwei schlanke, spitze Zypressen wachsen rechts direkt innerhalb des Geländers."
+			},
+			"Über der hinteren linken Ecke des Beckens steht ein steiles blaues Dach auf Säulen, mit gelbgrünem Moos auf seiner unteren Hälfte.",
+			{
+				"level=0,1,2,3": "An jedem Ende des Firstes des blauen Daches ragt ein quadratischer Steinpfosten auf.",
+				"level=4": "An jedem Ende des Firstes des blauen Daches hält ein Steinpfosten eine runde Schale mit Wasser."
+			},
+			{
+				"level=0": "Die Vorderseite des blauen Daches ist ein Dreieck aus schlichtem Stein.",
+				"level=1": "Auf der Vorderseite des blauen Daches ist ein großer Froschkopf in Stein gehauen, mit schweren Lidern und einem breiten Lächeln.",
+				"level=2,3,4": "Auf der Vorderseite des blauen Daches ist ein großer Froschkopf in Stein gehauen, mit schweren Lidern und einem breiten Maul, und ein Strahl blauen Wassers fällt aus dem Maul in das Becken."
+			},
+			"Unterhalb des Beckens läuft ein breites Band aus dunkelblau glasierten Quadraten um das Gebäude, über dicken grauen Pfeilern mit braunen Steinbögen dazwischen.",
+			{
+				"level=0": "Links in der Vorderwand ist ein Durchgang, in dem zerfranztes grünes Moos hängt, unter einem halben Ring aus schlichtem Stein.",
+				"level=1,2,3,4": "Links in der Vorderwand ist ein Durchgang, in dem zerfranztes grünes Moos hängt, unter einer spitzen Steinhaube."
+			},
+			{
+				"level=0,1,2,3": "Die vordere rechte Ecke ist ein offener, leerer Vorbau mit einem Boden aus hellen Steinplatten.",
+				"level=4": "Die vordere rechte Ecke ist ein offener Vorbau mit einem Boden aus hellen Steinplatten, auf dem ein Steinbecken und breite Urnen voll Wasser stehen."
+			},
+			{
+				"level=2,3,4": "An der linken Seite des Gebäudes fällt Wasser aus der Wand in ein Steinbecken."
+			},
+			"Schwache Schleier aus blauem Licht steigen rund um das Gebäude auf, und kleine, leuchtend blaue Funken schweben nahe am Boden."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Ein kleines weißes Haus, am linken Ende flach und am rechten gerundet, mit einem hohen, steilen Dach aus leuchtend violetten Brettern.",
+			"Ein dickes Messingrohr mit Enden aus blauem Glas liegt oben auf dem Dach, und drei spitze Messingplatten hängen darunter an jeder Dachfläche.",
+			{
+				"level=1,2": "Dünne Messingrippen verlaufen über die violetten Bretter, und ein aufrechter Zylinder aus blauem Glas steht am flachen Ende des Daches."
+			},
+			"Das violette Dach hört vor dem gerundeten Ende auf, das von einer halben Kuppel aus Buntglas in Blau, Violett und leuchtendem Grün bedeckt ist.",
+			"Eine breite Messingrinne läuft am unteren Rand der Dächer um das ganze Gebäude, mit glänzenden blauen Rohren darin.",
+			"Unterhalb der Rinne haben die weißen Wände oben einen blaugrünen Streifen, und hohe Paneele aus Messing und Dunkelblau stehen an den Ecken auf quadratischen braunen Blöcken.",
+			"In der Vorderwand ist ein schmaler, spitzer Durchgang.",
+			{
+				"level=2&choice=0": "Eine violettblaue Markise mit hellen Umrissen von Blütenknospen hängt über dem Durchgang.",
+				"level=2&choice=1": "Eine violette Markise hängt über dem Durchgang, teilweise gefaltet auf gegliederten Messingarmen."
+			},
+			{
+				"level=1": "Eine Bank, ein grünes Gefäß, ein Stück blaues Rohr und eine Kiste mit einem kleinen Topf darauf stehen an der Vorderwand.",
+				"level=2": "An der Vorderwand stehen eine Bank mit einer Rolle violettem Stoff darauf, ein grünes Gefäß, ein Stück blaues Rohr, eine Kiste mit einem kleinen Topf darauf und ein Fass mit leuchtend blauem Wasser."
+			},
+			{
+				"level=2": "Violetter Stoff ist über die Wand am flachen Ende gelegt, und zwei lange, spitze violette Banner hängen an der Rückwand."
+			},
+			"Schwache Schleier aus blauem Licht steigen rund um das Haus auf, und kleine, leuchtend blaue Funken schweben nahe am Boden."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches, einstöckiges Steinhäuschen mit einem steilen Dach, das unten nach außen schwingt.",
+			"Das Dach ist mit blaugrauen Schieferplatten gedeckt, zwischen denen etwas Moos wächst.",
+			"Dicke Holzbalken folgen der Dachrundung an der vorderen und hinteren Kante.",
+			{
+				"level=2": "Auf einer Seite des Daches steht ein runder blauer Schornstein mit einer spitzen Metallkappe."
+			},
+			"Die Wände bestehen aus großen Blöcken aus hellem Stein zwischen braunen Balken, auf einem Sockel aus niedrigen Steinbögen.",
+			"Die Vorderwand hat links ein Fenster und rechts eine rote Tür, zu der ein paar Steinstufen hinaufführen.",
+			{
+				"livedin=no": "Die Fenster in allen vier Wänden sind oben spitz zulaufend, mit bernsteinfarbenem Glas und geschwungenen schwarzen Stäben.",
+				"livedin=yes": "Die Fenster in allen vier Wänden sind oben spitz zulaufend, mit geschwungenen schwarzen Stäben, und orangefarbenes Licht scheint aus ihnen heraus."
+			},
+			{
+				"level=1": "Drei hölzerne Konsolen mit blauer Metallkappe ragen aus der Vorderwand, über dem Fenster und der Tür.",
+				"level=2": "Eine hellbraune Markise mit einem grün-blauen Streifen hängt über dem vorderen Fenster, und eine Laterne leuchtet orange an einer Konsole neben der Tür."
+			},
+			{
+				"level=1": "Auf dem Boden unter dem vorderen Fenster stehen eine Holzkiste, ein großes grünes Gefäß und eine leere Bank.",
+				"level=2": "Auf dem Boden unter der Markise stehen eine Holzkiste, ein großes grünes Gefäß und eine Bank mit einer Sichel und einem kleinen blauen Topf darauf."
+			},
+			"Schwache Schleier aus blauem Licht steigen rund um das Haus auf, und kleine, leuchtend blaue Funken schweben nahe am Boden."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Ein kleines, quadratisches Holzhaus, höher als breit, mit einem steilen Dach und geschnitzten Schlangenköpfen an beiden Enden des Daches.",
+			"Der First des Daches senkt sich in der Mitte und schwingt vorne und hinten nach oben, wo die Bretter an seinen Kanten zusammentreffen und in einem Paar Schlangenköpfe enden, die mit offenen Mäulern voneinander weg blicken.",
+			"Das Dach ist mit überlappenden, spitzen Schindeln gedeckt, rot und gräulich violett, mit gelbgrün dazwischen.",
+			{
+				"level=0": "Ein schlichter, gerader Balken verläuft mitten über jede Dachfläche.",
+				"level=1,2": "Ein geschnitzter Balken verläuft mitten über jede Dachfläche und rollt sich oben und unten nach außen."
+			},
+			{
+				"level=1,2": "Direkt unter dem Dach ragt aus jeder Wand eine Reihe langer, gebogener weißer Stoßzähne."
+			},
+			"Die Wände sind oben weißer Putz, in der Mitte rote Bretter und unten dunkler Stein, zwischen blauschwarzen Eckpfosten, die mit kleinen weißen Spitzen besetzt sind.",
+			{
+				"level=2": "Lange rote Banner mit spitzen weißen Mustern hängen an den Ecken, und rotes Tuch ist über die Seitenwände gelegt."
+			},
+			{
+				"level=0,1": "Mitten in der Vorderwand befindet sich eine kleine rote Tür mit schwarzen Eisenbändern, unter einer dicken Bohle.",
+				"level=2": "Mitten in der Vorderwand befindet sich eine kleine rote Tür mit schwarzen Eisenbändern, unter einer dicken Bohle und einer roten Markise."
+			},
+			"Über der Tür sind zwei dunkle, tropfenförmige Fenster nebeneinander.",
+			{
+				"level=0,1": "Über den Fenstern, unter der Dachspitze, befindet sich ein Dreieck aus weißem Putz mit einem aufrechten Balken.",
+				"level=2": "Über den Fenstern, unter der Dachspitze, hängt der große Schädel eines Tieres, hellgrün, mit der Schnauze nach unten."
+			},
+			{
+				"level=0": "Die Rückwand hat zwei weitere tropfenförmige Fenster und keine Tür.",
+				"level=1,2": "Die Rückwand hat zwei weitere tropfenförmige Fenster, ein größeres darüber und keine Tür."
+			},
+			"Schwache Schleier aus blauem Licht steigen rund um das Haus auf, und kleine, leuchtend blaue Funken schweben nahe am Boden."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"Eine kleine Wassermaschine in zwei Teilen: eine offene Holzhütte vorne und dahinter eine dicke Metalltrommel mit einem riesigen blauen Trichter oben darauf.",
+			"Der Trichter ist zum Himmel hin offen, mit einem angeschlagenen Rand und leuchtend blauem Wasser, das darin glüht.",
+			"Die Trommel liegt auf der Seite, und von jedem ihrer Enden biegt sich ein dickes blaues Rohr mit Messingringen zum Boden hinab.",
+			"Links von der Hütte steigt ein höheres Rohr vom Boden auf und biegt sich auf das Dach der Hütte.",
+			"Die Hütte hat ein flaches Plankendach, schräge Pfosten und Seitenwände aus gelben und grünen Brettern.",
+			"Darin stehen zwei Fässer und mehrere runde grüne Gefäße, und zwei weitere Fässer, voll mit blauem Wasser, stehen rechts davon.",
+			"Auf der Rückseite der Trommel ist ein Messinggesicht mit gelockten Augenbrauen, runden blauen Augen und einem sehr breiten blauen Grinsen."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein hoher, schmaler Turm mit drei hölzernen Wasserrädern übereinander an seiner rechten Seite und einem niedrigen Anbau mit flachem Dach links.",
+			"Oben auf dem Turm senkt sich eine lange, gebogene Holzrinne von links nach rechts und endet direkt über dem höchsten Rad.",
+			"Das oberste Rad ist höher als eine Tür, das darunter ist kleiner, und das unterste ist etwa so groß wie ein Fass.",
+			{
+				"working=no": "Keines der Räder bewegt sich.",
+				"working=yes": "Alle drei Räder drehen sich, und hellblaues Wasser strömt über sie."
+			},
+			"Das oberste Stockwerk des Turms besteht aus braunen Planken, und die Stockwerke darunter bestehen aus weißen Steinblöcken zwischen dicken Balken.",
+			{
+				"working=no": "Die wenigen Fenster sind klein und oben spitz zulaufend, mit Bernsteinglas.",
+				"working=yes": "Die wenigen Fenster sind klein und oben spitz zulaufend, und leuchtend orangefarbenes Licht scheint aus ihnen heraus."
+			},
+			"Vorne am Turm führen Steinstufen zu einer roten Tür hinauf, unter einer gelb-grünen Markise.",
+			"Das Dach des Anbaus ist eine Terrasse mit einem Geländer, auf der ein Haufen Säcke unter einer zweiten Markise steht.",
+			"Eine schiefe Leiter lehnt an der Vorderseite des Anbaus, mit Kisten und einem offenen Fass mit leuchtend blauem Wasser am unteren Ende.",
+			"Das ganze Gebäude steht auf niedrigen Steinbögen."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein Holzschuppen mit riesigen Zahnrädern, die aus seiner offenen Oberseite ragen, und einem großen blauen Kessel auf dem Boden links davon, der durch ein dickes Rohr mit ihm verbunden ist.",
+			{
+				"working=no": "Die Räder sind aus blauem Metall mit Holzzähnen, dicht hintereinander angeordnet, und sie drehen sich nicht.",
+				"working=yes": "Die Räder sind aus blauem Metall mit Holzzähnen, dicht hintereinander angeordnet, und sie drehen sich langsam."
+			},
+			"Die Wände des Schuppens sind goldbraune Bretter mit einem grünen Streifen unten, in dunkles Eisen gefasst, und der Schuppen steht auf kurzen, dicken Pfosten.",
+			"Vorne führen ein paar Holzstufen zu einem Deck und einer roten Tür hinauf, mit einem gebogenen blauen Rohr darüber.",
+			"An der rechten Wand ist ein blauer Schornstein, der oben offen ist.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem Schornstein auf."
+			},
+			"Der Kessel ist fassförmig und liegt auf der Seite, mit glühenden roten Schlitzen in seiner gerundeten blauen Vorderseite.",
+			{
+				"working=yes": "Weißer Dampf steigt über den roten Schlitzen des Kessels auf."
+			},
+			"Um die Mitte des Kessels läuft ein breites Goldband mit einem Krötengesicht auf jeder Seite, und die Augen und das breite, grinsende Maul sind leuchtend blau.",
+			"Hinter dem Kessel steht ein hoher blauer Tank mit einem Trichter oben darauf, der ein wenig leuchtend blaues Wasser enthält.",
+			{
+				"working=yes": "Dampfschwaden steigen aus dem Trichter auf."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Eine quadratische Koppel mit einem einfachen Lattenzaun, einem kleinen überdachten Unterstand in der hinteren rechten Ecke und drei großen, seltsamen Tieren, die auf dem Boden liegen.",
+			"Die Tiere haben glatte, schwere Körper wie ein Manati, mit zwei breiten Vorderflossen und einem flachen, gegabelten Schwanz.",
+			"Ihre Haut ist glänzend türkis, mit ringförmigen Falten zum Hals hin.",
+			"Sie haben kein Gesicht, nur eine stumpfe, rostrote Schnauze, die in einem runden Maul mit kleinen Zähnen endet.",
+			"Ein Tier streckt seinen Hals zu einem leeren Holztrog am hinteren Zaun, eines liegt nahe am Tor, und eines liegt unter dem Unterstand.",
+			"Der Unterstand ist ein steiles kleines Dach auf vier Pfosten, die in dunklen Stein gehüllt sind.",
+			"Seine Schindeln sind rot und rosa, und die Giebelbretter kreuzen sich an beiden Enden und enden in geschnitzten Schlangenköpfen.",
+			"Das Tor befindet sich in der Mitte der Vorderseite, und seine Latten sind heller als der Rest des Zauns."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Eine kleine runde Pflasterfläche, flach in den Boden eingelassen.",
+			"Ein runder, blaugrüner Stein liegt in der Mitte, mit zwei Ringen aus gebogenen, dicht aneinandergefügten Platten darum und ein paar raueren, grauen Stücken außen.",
+			"Streifen aus leuchtend orangefarbenem Kupfer ziehen sich über die Platten und an ihren Rändern entlang."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine kleine, niedrige Hütte aus riesigen Baumstämmen, mit einem Biberkopf, der an jeder vorderen Ecke des Daches herausragt.",
+			"Die Köpfe sind die hellen, geschnitzten Enden zweier dicker orangebrauner Baumstämme, die an den Seiten entlanglaufen, und sie haben finstere Brauen, große runde Nasen und lange Vorderzähne.",
+			"Zwischen ihnen ist die Vorderseite des Daches eine einzige steile Fläche aus hellen, bemoosten Schindeln in einem Rahmen aus dünneren Baumstämmen.",
+			"Die Rückseite des Daches ist gerundet und besteht aus braunen Brettern, und ein blauer Metallschornstein mit einer spitzen Kappe ragt daraus auf.",
+			{
+				"working=yes": "Hellgrauer Rauch steigt unter der Kappe des Schornsteins auf."
+			},
+			"Dornige Baumstümpfe mit ausgebreiteten Wurzeln tragen die vier Ecken.",
+			"Mitten an der Vorderseite ist eine niedrige, runde Tür aus blaugrünen Planken, unter einem Vordach aus kurzen, abgesägten Baumstämmen, die nebeneinander liegen.",
+			"An der rechten Seite der Hütte ist ein orange-blaues Tuch zwischen Stangen gespannt, über einer Holztruhe, Kisten und ein paar Säcken."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"Eine riesige runde Grube mit einem gigantischen roten Auge darin, das nach oben blickt.",
+			"Eine Mauer aus Steinpfeilern und gebogenen grauen Klauen umgibt die Grube, und vier hohe Statuen mit Kapuzen stehen außerhalb der Mauer.",
+			"Das Auge füllt die Grube von einer Seite zur anderen aus, dunkelrot und feucht, mit einer leuchtend orangefarbenen Iris und einer schwarzen Pupille, die an beiden Enden rund und in der Mitte schmal ist.",
+			"Zwei Bronzereifen säumen den Rand der Grube, mit kurzen, welligen Spitzen, die über das Auge hinein zeigen.",
+			"Auf dem Rand liegen die zerbrochenen Stücke eines runden Deckels, schwarz mit goldenen Zickzackmustern und roten Edelsteinen, mit leuchtendem Türkis entlang der gebrochenen Kanten.",
+			"Die Pfeiler ringsum sind sechseckig, blaugrau und von ungleicher Höhe, und die Klauen ragen zwischen ihnen auf, höher als die Pfeiler.",
+			"Die Statuen blicken alle zur Grube, in langen Gewändern, die unten dunkel und an den Schultern hellgolden sind.",
+			"Ihre Kapuzen sind schwarz und innen leer.",
+			"Hinter jedem Kopf ist ein großer goldener Reif, oben offen, mit langen goldenen Federn an seinem äußeren Rand."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Ein dicker, runder Turm mit einem breiten blauen Dach rund um ihn nahe der Spitze, und einem großen Feuer, das über dem Dach in einem Ring aus Holzbalken brennt.",
+			"Die Balken schwingen nach oben und außen und kreuzen einander, mit Lücken dazwischen.",
+			"Orangefarbene und gelbe Flammen steigen hoch über ihre Spitzen auf, von einem Boden aus hellgrünem Stein.",
+			"Das Dach fällt nach allen Seiten nach unten und außen ab, gedeckt mit bemoosten blauen Schieferplatten, mit gebogenen Planken, die daran hinablaufen und an den Enden nach oben schwingen.",
+			"Unter dem Dach ist ein Band aus braunen Brettern und Konsolen, mit einem breiten hölzernen Sims darunter.",
+			"Vom Sims abwärts sind die Wände weißer Stein, gerahmt von dunklen Holzpfosten, Reifen und schrägen Streben, auf einem dicken grauen Steinsockel.",
+			"Vorne führen Steinstufen mit glatten, gebogenen Seiten zu einer niedrigen roten Tür hinauf, über der ein dicker, gewölbter Balken liegt.",
+			"Auf den anderen Seiten, direkt über dem Sockel, sind kleine spitze Fenster, aus denen leuchtend orangefarbenes Licht scheint."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein leicht schiefes Holzhaus in Form eines L, mit einem quadratischen, zweistöckigen Turm an der Ecke und zwei niedrigen Flügeln, einem vorne und einem rechts.",
+			"Die Wände sind verwitterte graubraune Bretter.",
+			"Der Turm hat eine flache Oberseite aus Planken, gerahmt von vier dicken Balken.",
+			"Direkt unterhalb dieser Balken wölbt sich ein Dach über jeden Flügel, oben steil und unten flacher.",
+			"Die Schindeln sind dick und uneben, blaugrün und bis zu strohgelb abgenutzt, mit ausgefransten unteren Rändern.",
+			{
+				"livedin=no": "Ein kleines Fenster mit einer gewölbten Holzhaube ragt aus dem Dach jedes Flügels, und es gibt weitere kleine Fenster in den Wänden, alle mit gelben Scheiben.",
+				"livedin=yes": "Ein kleines Fenster mit einer gewölbten Holzhaube ragt aus dem Dach jedes Flügels, und es gibt weitere kleine Fenster in den Wänden, die alle gelb leuchten."
+			},
+			"Am Ende des vorderen Flügels ist eine breite, niedrige rote Tür mit zwei dunklen Metallbändern darüber.",
+			"Die Eckpfosten der Flügel stehen auf schlichten Blöcken aus grauem Stein."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine riesige Steinstatue eines Tieres, halb Schildkröte und halb Drache, die sich über einen runden Herdstein beugt.",
+			"Sie besteht aus blaugrünem Fels und ist mehrmals so hoch wie ein Dorfbewohner.",
+			"Das Tier hat einen hohen, gewölbten Panzer, verziert mit Knoten und Spiralen und einem Auge an jeder Seite.",
+			"Ein gehörnter Drachenkopf auf einem dicken Hals reicht unter der Vorderseite des Panzers hervor über den Herdstein, mit gebogenen Stoßzähnen und kleinen orangefarbenen Augen.",
+			"Ein Halbkreis aus rauen Standsteinen stützt das Tier, biegt sich um den Herdstein und lässt die Vorderseite offen.",
+			"Zu beiden Seiten des Kopfes ruht ein breites, flaches Vorderbein mit verblassten orangefarbenen Wirbeln auf diesen Steinen.",
+			{
+				"hub=0": "Unter dem Kopf des Tieres liegt der Herdstein auf nackter Erde.",
+				"hub=1,2,3": "Unter dem Kopf des Tieres ist der Herdstein in einen runden Steinboden aus Blau und Orange eingelassen, mit einem breiten goldenen Ring darum."
+			},
+			{
+				"fire=lit": "Der Herdstein glüht weißgolden, orangefarbene Flammen steigen von ihm zum Kinn des Drachen auf, und dünner Rauch zieht um die Hörner des Drachen.",
+				"fire=out": "Auf dem Herdstein brennt kein Feuer, er ist kalt und blaugrau, mit eingemeißelten Ringen.",
+				"fire=corrupted": "Leuchtend blaues Feuer brennt auf dem Herdstein, und schwarze Tentakel winden sich aus dem dunklen Rauch darum empor."
+			},
+			{
+				"hub=1,2,3": "Vier schlanke blaue Säulen stehen quer vor der offenen Vorderseite, die äußeren beiden hoch und die inneren beiden niedrig, jede von einer goldenen Mondsichel gekrönt."
+			},
+			{
+				"hub=2,3": "Belaubte grüne Büsche mit großen roten Blüten bedecken die Standsteine auf beiden Seiten, und Farne wachsen rund um die Rückseite des Panzers."
+			},
+			{
+				"hub=3": "Hinter dem Panzer stehen zwei kräftige Sockel mit eingemeißelten Spiralen, jeder mit einer breiten goldenen Schale mit drei kleinen goldenen Näpfen darin, und kleine gemeißelte Steine liegen rund um den Boden."
+			},
+			{
+				"sacrifice=yes": "Ein großer, dünner Ring aus orangefarbenem Feuer schwebt in der Luft um das Tier."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Eine sehr kleine Holzhütte mit einem hohen, gerundeten Dach und einem kleinen eingezäunten Hof an einer Seite.",
+			"Der obere Teil des Daches ist mit leuchtend grünen Schindeln bedeckt, und seine steilen unteren Ränder sind aus hellgrauem Stein und dünne Eisenbänder halten sie zusammen.",
+			"Die Wände sind gelborangefarbene Bretter, mit einer Reihe grüner Paneele nahe dem Boden.",
+			"Am vorderen Ende umgibt ein dicker Bogen aus dunklem Holz einen offenen Eingang, und darin stehen ein Fass und zwei gestapelte Kisten.",
+			"Ein Holzschild mit spitzem unteren Ende hängt an einem schweren Balken über dem Bogen.",
+			"Ein grünes Gefäß steht auf einer Seite des Eingangs, und auf der anderen ist ein kleiner Zuber mit hellen, runden Gemüsen.",
+			"Der Hof ist durch eine Stange zwischen zwei dicken Pfosten abgeschlossen und teilweise von einer Stoffmarkise mit gelben und grauen Zickzackmustern und einem grün-blauen Streifen bedeckt.",
+			"Unter und um die Markise stehen ein großes Fass, ein weiteres grünes Gefäß, ein brauner Krug und weiße Säcke."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines, zweistöckiges Gebäude aus rauem, dunkelgrauem Stein mit einem steilen blauen Dach und einem riesigen Kupferschornstein an seiner vorderen rechten Ecke.",
+			"Der Schornstein ist höher als das Gebäude und aus überlappenden Kupferplatten gefertigt, mit einer sternförmigen goldenen Mündung oben und einem Ring aus Schlitzen um seinen Fuß, die innen rot glühen.",
+			"Links vom Schornstein ist ein niedriger Vorbau mit einer schmalen dunkelroten Tür in einem welligen Goldrahmen.",
+			"Die Haupthalle erhebt sich hinter dem Vorbau, unter einem Dach aus dunkelblauen Schindeln.",
+			"Eine breite Kupferverkleidung rahmt das Dach vorne und hinten, oben spitz, mit großen Haken, die an den Seiten herausragen, und dünne Kupfertürmchen stehen an den Ecken.",
+			"Ein runder Kupferkessel ragt über dem Vorbau aus der Vorderseite der Halle, mit einer spitzen Entlüftung an seinem Ende.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem riesigen Schornstein auf, aus der Entlüftung am Kessel und aus einer zweiten Entlüftung an der rechten Seite des Daches."
+			},
+			"Die Fenster der Halle sind klein und oben spitz zulaufend, mit leuchtend rotem Glas.",
+			"Entlang der rechten Seite der Halle, hinter dem Schornstein, ist eine erhöhte Terrasse mit gebogenen goldenen Geländern, auf der Feuer durch die Schlitze eines kleinen gewölbten Ofens zu sehen ist.",
+			{
+				"working=yes": "Weißer Dampf steigt oben aus dem Ofen auf."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine Schmiede aus dunklem Stein mit einem steilen blauen Dach und einem breiten offenen Eingang vorne, und einem riesigen Hammer, der an ihrer rechten Seite steht.",
+			"Das Hauptdach hat dunkelblaue Schindeln und ist in zwei Stufen gegliedert, einem niedrigen Teil über dem Eingang und einem höheren dahinter, jeder mit einem schwarzen Eisenzaun aus spitzen Stäben am First.",
+			"Eine breite Kupferverkleidung rahmt die Vorderseite jedes Teils, mit einer hohen Spitze oben, und große Haken ragen an den Seiten des höheren Teils heraus.",
+			"Zwei dünne Kupfertürmchen stehen an den vorderen Ecken, und ein blauer Metallschornstein mit einer spitzen Kappe ragt aus der linken Seite des Daches.",
+			{
+				"working=yes": "Hellgrauer Rauch zieht unter der Kappe des Schornsteins heraus."
+			},
+			"Am Eingang führen unter einem roten, rautenförmigen Fenster breite dunkle Stufen zwischen Steinpfeilern in eine offene Halle hinauf.",
+			{
+				"working=no": "Auf der rechten Seite der Halle, unter einem niedrigeren blauen Dach auf Pfosten, ist der riesige Hammer über einem großen Amboss erhoben, reglos, mit rot glühenden Schlitzen im Kopf.",
+				"working=yes": "Auf der rechten Seite der Halle, unter einem niedrigeren blauen Dach auf Pfosten, schwingt der riesige Hammer auf einen großen Amboss herab, mit rot glühenden Schlitzen im Kopf."
+			},
+			{
+				"working=no": "Zwei Zahnräder füllen die Öffnungen in der Rückwand, unter einem dicken blauen Rohr mit einem roten Ventil.",
+				"working=yes": "Zwei Zahnräder, nass von hellblauem Wasser, drehen sich in den Öffnungen in der Rückwand, unter einem dicken blauen Rohr mit einem roten Ventil, und weißer Dampf steigt daneben auf."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Häuschen mit einem steilen roten Dach auf einem dunklen Steinsockel, mit zwei dicken blauen Schornsteinen darüber und einem blauen Rohr, das sich vom Dach zu einem Eisenofen vorne hinabbiegt.",
+			"Der First des Daches senkt sich in der Mitte, und die Giebelbretter kreuzen sich an jedem Ende und enden in geschnitzten Schlangenköpfen.",
+			"Die Schindeln sind spitz und überlappend, rot und staubig rosa, mit gelbgrün dazwischen.",
+			"Ein Schornstein ragt hinten aus dem Dach und hat eine spitze Metallkappe, und der andere kommt aus dem rechten Ende und ist oben offen.",
+			{
+				"working=yes": "Grauer Rauch steigt aus beiden Schornsteinen auf."
+			},
+			"Das Rohr vorne läuft an einem roten Ventilrad vorbei in den Ofen hinab, der niedrig und rund ist, mit Feuer, das hinter kleinen Gittern rot glüht.",
+			"Links vom Ofen führen helle Steinstufen mit gebogenen Seiten zu einer roten Tür hinauf.",
+			"Die Wände sind schmale rote und braune Bretter unter einem Streifen weißen Putzes.",
+			"Auf der linken Seite des Häuschens ist ein kleiner eingezäunter Hof mit Baumstämmen, Fässern und grünen Gefäßen, teilweise von einer gelb-grünen Markise bedeckt."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein schmaler Turm aus bemoostem, hellem Stein mit einem riesigen Froschkopf an der Spitze, und einem Wasserrad und zwei riesigen Hämmern an seiner linken Seite.",
+			"Der Froschkopf ist aus graugrünem Stein gehauen und blickt nach vorne, mit schwer lidrigen Augen und einem breiten, halb offenen Maul.",
+			"Er sitzt in einem runden Bogen am vorderen Ende eines gerundeten Daches aus leuchtend blauen Schindeln.",
+			"Direkt unter dem Dach läuft eine Rinne voll leuchtend blauem Wasser um den Turm.",
+			{
+				"working=no": "Das Wasserrad ist aus Holz und steht reglos auf halber Höhe des Turms, unter einem trockenen Steinausguss im Dach.",
+				"working=yes": "Das Wasserrad ist aus Holz und dreht sich auf halber Höhe des Turms, während ein Wasserstrahl aus einem Steinausguss im Dach darauf strömt."
+			},
+			{
+				"working=no": "Unter dem Rad ruhen die beiden Hämmer mit blauen Eisenköpfen nebeneinander auf einer dunklen Plattform, befestigt an dicken Trommeln mit Goldbändern.",
+				"working=yes": "Unter dem Rad schlagen die beiden Hämmer mit blauen Eisenköpfen auf und ab auf eine dunkle Plattform, angetrieben von dicken Trommeln mit Goldbändern."
+			},
+			"Rechts von den Hämmern führen Steinstufen mit schrägen Geländern zu einem Torbogen im Turm hinauf, in dem zerfranztes grünes Moos hängt.",
+			"Ein blaues Rohr mit einem roten Ventil läuft an der Rückseite des Turms hinab.",
+			{
+				"working=yes": "Weißer Dampf steigt aus dem Rohr auf."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Ein langer, schwerer Wagen mit einem gerundeten Dach aus leuchtend blauer Plane, die sich an einer Seite als Markise ausstreckt.",
+			"Die Plane liegt über fünf Holzbögen, mit einem dicken Balken oben entlang.",
+			"Die Markise reicht bis zu zwei hohen Stangen und hängt dazwischen mit einem ausgefransten Rand herab.",
+			"Der Wagen hat niedrige Plankenwände mit dunklem Metall an den Rändern, und Kisten und große, raue Felsbrocken stehen auf seinem Boden.",
+			"Die Räder sind massive Holzscheiben mit dicken Metallrändern.",
+			"Unter der Markise liegt ein rotbrauner und graugrüner Felsbrocken auf ein paar Planken, mit einer Spitzhacke, die daran lehnt.",
+			"Eine Schaufel lehnt an einem Rad, und beim anderen steht eine kleine Holzkiste mit einem Stück dunklem Stein darin."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Ein kleiner, seitlich offener Holzschuppen mit einem großen gerundeten Dach, und es steht auf vier kurzen, dicken Pfosten über dem Boden.",
+			"Das Dach macht etwa die Hälfte der Höhe des Schuppens aus.",
+			"Es besteht aus Planken, oben leuchtend rot, dann grauweiß, unten dunkelbraun, mit schwarzen Eisenbändern darüber.",
+			"Dicke, helle Balken folgen der Wölbung des Daches an beiden Enden, und der Raum unter der Wölbung ist mit gelben Brettern gefüllt.",
+			"Unter dem Dach gibt es keine Wände, nur einen Pfosten an jeder Ecke und ein paar Stangen rund um den Bretterboden.",
+			"Fässer, Kisten, hohe grüne Töpfe, Säcke, ein Haufen grauer Felsen, quadratische blaugraue Steine und eine offene Kiste mit Felsen stehen auf dem Boden.",
+			"Vorne führt eine kurze Plankenrampe zum Boden hinab."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Ein zweistöckiges Lagerhaus, unten aus Stein und oben aus Holz, mit einer Plankenterrasse um die Vorderseite und die rechte Seite des Obergeschosses.",
+			"Das Obergeschoss hat ein steiles, leuchtend rotes Dach und Wände aus goldbraunen Brettern und grünen Paneelen.",
+			"An seiner Vorderseite öffnet sich eine rote Tür unter einem eigenen kleinen roten Dach zur Terrasse, die ein Holzgeländer hat.",
+			"Auf der rechten Seite der Terrasse ist ein gelb-grünes Tuch auf Stangen über Säcken, einem Fass und grünen Lehmgefäßen gespannt.",
+			"Das Erdgeschoss besteht aus weißem Stein zwischen hellen Balken, mit Fenstern aus Bernstein- und orangefarbenem Glas, oben spitz zulaufend.",
+			"Mitten an seiner Vorderseite führen ein paar Steinstufen zu einer dunkelroten Tür unter einem gebogenen Holzbalken hinauf.",
+			"Rechts von dieser Tür, unter der Terrasse, ist ein offener Lagerraum mit Kisten, Gefäßen und großen Fässern, und eine Plankenrampe führt zu ihm hinauf.",
+			"Eine orange leuchtende Laterne hängt neben der Rampe an einer gebogenen Holzkonsole, und das ganze Gebäude steht auf niedrigen Steinbögen."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein hohes, schmales Steinhaus, zwei Stockwerke hoch, mit einem überdachten Vorbau an seiner rechten Seite.",
+			"Das Dach des Hauses ist steil, blaugrau und leicht bemoost, und seine vorderen und hinteren Dachflächen schwingen unten nach außen.",
+			"Dicke Holzbalken verlaufen an der linken und rechten Kante des Daches und ragen über die Spitze hinaus.",
+			"Ein runder blauer Schornstein mit einem Messingring und einer spitzen Metallkappe steht auf der hinteren Dachfläche.",
+			{
+				"working=yes": "Hellgrauer Rauch zieht unter der Kappe des Schornsteins heraus."
+			},
+			"Die Wände sind weißer Stein in einem braunen Holzrahmen, auf einem Sockel aus niedrigen Steinbögen.",
+			{
+				"working=no": "Die Fenster in beiden Stockwerken sind oben spitz zulaufend, mit Bernsteinglas und geschwungenen schwarzen Stäben.",
+				"working=yes": "Die Fenster in beiden Stockwerken sind oben spitz zulaufend, und orangefarbenes Licht scheint aus ihnen heraus."
+			},
+			"Ein paar Steinstufen führen zur roten Eingangstür hinauf, und links davon steht ein kleiner Topf auf einer Kiste.",
+			"Das Vorbaudach schwingt von der Seite des Hauses zu zwei Pfosten hinab, und ein leeres Holzschild hängt an seiner vorderen Ecke.",
+			"Unter dem Vorbaudach sind eine zweite rote Tür und ein Plankentisch mit Bänken.",
+			"Ein grünes Gefäß und zwei große Fässer mit leuchtend blauem Wasser stehen direkt vor dem Vorbau."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein einstöckiges Haus in Form eines L, mit einem großen Kessel auf dem Dach.",
+			"Der lange Teil des Hauses liegt quer an der Rückseite, und ein kurzer Flügel kommt von seinem linken Ende nach vorne.",
+			"Beide Teile haben gerundete Dächer, mit hellem, gemeißeltem Stein am First, überlappenden grünen Blättern an den Seiten und gebogenen Balken aus rötlich braunem Holz an den Rändern.",
+			"Der Kessel steht in der Mitte des langen Daches, ist blaugrau und voll mit leuchtend violetter Flüssigkeit.",
+			"Dahinter ragt ein dünner Schornstein auf, und ein dickes Rohr läuft von der Seite des Kessels am Dach entlang und die Rückwand hinab.",
+			{
+				"working=yes": "Blaugrüner Dampf steigt aus dem Kessel auf, grauer Rauch zieht aus dem Schornstein, und ein Strahl weißen Dampfes schießt hinten aus dem Rohr."
+			},
+			{
+				"working=no": "Die Wände sind blaugrün, mit kleinen, spitzen Fenstern aus blauem und violettem Glas.",
+				"working=yes": "Die Wände sind blaugrün, mit kleinen, spitzen Fenstern, die in leuchtend blauem Licht scheinen."
+			},
+			"An der Vorderwand des kurzen Flügels ist der geschnitzte Kopf eines Fuchses mit zwei langen Hörnern, und die Eckpfosten zu beiden Seiten sind mit blauen Blütenknospen gekrönt.",
+			"Der Eingang befindet sich im langen Teil, rechts vom Flügel, unter einer Markise aus großen, hellblauen Blütenblättern.",
+			"Zwischen dem Eingang und dem Flügel steht ein zweiter Kessel mit violetter Flüssigkeit, mit einer Tülle an seiner Seite, auf einem kleinen Eisenofen.",
+			{
+				"working=yes": "Blaugrüner Dampf steigt aus dem zweiten Kessel auf."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Häuschen mit einem gewölbten Dach aus großen grünen Blättern und einem Kessel, der draußen rechts davon steht.",
+			"Die Blätter sind leuchtend grün und spitz, sie überlappen sich in Reihen, und die untersten ragen über die Wände hinaus.",
+			"Kupferbraune Balken schwingen von den vier Ecken über die Kuppel nach oben und kreuzen sich an der Spitze, über einer Kappe aus hellem, gemeißeltem Stein.",
+			"Ein blauer Metallschornstein mit einer spitzen Kappe ragt aus der linken Seite der Kuppel.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem Schornstein auf."
+			},
+			"Gedrehte Baumstämme tragen das Dach, und dazwischen sind blaugrüne Wände mit aufgemalten Wirbeln, auf einem Steinsockel mit verschlungenen Ranken.",
+			{
+				"working=no": "Die niedrigen Fenster sind oben spitz zulaufend, mit blauem und violettem Buntglas.",
+				"working=yes": "Die niedrigen Fenster sind oben spitz zulaufend, und leuchtendes, helles blaues Licht scheint aus ihnen heraus."
+			},
+			"Auf der rechten Seite der Vorderseite ist eine schmale, spitze Tür mit dunklen Schlitzen, unter einem eigenen kleinen Dach aus Blättern.",
+			"Um die Ecke von der Tür steht ein großer blauer Metalltank mit einem roten Ventilrad.",
+			"Hinter dem Tank steht auf einer Steinplattform der Kessel, der rund und aus Eisen ist und voll mit leuchtend violetter Flüssigkeit.",
+			{
+				"working=yes": "Dünner Dampf steigt aus dem Kessel auf."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Eine kleine Kirche aus weißem Stein und braunem Holz, mit einem steilen Dach und einem runden Turm, der nahe der Vorderseite aus dem Dach aufragt.",
+			"Der Turm hat schmale Bernsteinfenster, ein spitzes Dach aus blaugrauem Schiefer und lange rote Banner mit weißen Mustern an seinen Seiten.",
+			"Das Hauptdach besteht aus blaugrauem Schiefer mit etwas Moos, und jede Seite fällt in zwei Stufen ab, die unten nach außen schwingen.",
+			"An der Vorder- und Rückseite des Daches folgen dicke Holzbalken diesen Rundungen und biegen sich an den Spitzen nach oben.",
+			"Die Wände sind große Blöcke aus weißem Stein zwischen dunklen Balken, auf einem breiten Sockel aus grauen Ziegeln.",
+			"Hohe, spitze Fenster aus Bernsteinglas in goldenen Rahmen sind in die Wände eingesetzt, drei an jeder Seite, eines hinten und eines vorne.",
+			"Unter dem vorderen Fenster führen Steinstufen zu einem breiten, niedrigen Torbogen ohne Tür hinauf, mit einem Bretterboden dahinter.",
+			"Eine glatte, schmale Rampe aus weißem Stein verläuft mitten über die Stufen."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Eine kleine Schmiede auf einem Holzdeck, mit einer kleinen Hütte auf der linken Hälfte und einem gewölbten Ziegelofen unter freiem Himmel auf der rechten Hälfte.",
+			"Das Deck steht auf kurzen, dicken Pfosten aus blaugrauem Metall über dem Boden.",
+			"Die Hütte hat ein niedriges, gerundetes Dach aus Planken, in der Mitte leuchtend rot und an den Seiten zu hellem Grau abgenutzt.",
+			"Ihre linke und hintere Wand bestehen aus gelben Brettern über einem grünen Band, und die Seite zum Ofen hin ist offen.",
+			"Vorne an der Hütte führen drei Holzstufen zu einem offenen Eingang hinauf, und eine bernsteinfarben leuchtende Laterne hängt an der linken Ecke.",
+			"Darin sind Kisten, runde Gefäße und ein Fass mit leuchtend blauem Wasser.",
+			"Der Ofen ist eine Kuppel aus blaugrauen Ziegeln, mit Glut, die hinter seinem Rost rot glüht, und einem Ziegelschornstein mit einer Kupferkappe.",
+			"Ein schwarzer Amboss steht vor dem Ofen.",
+			"Unter dem Deck ist ein langer blauer Tank, mit einem runden roten Ventil an der Rückseite."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Eine kleine Unterkunft aus Stein mit einem gewölbten Dach, vorne offen, um ein Feuer gebaut.",
+			"Das Dach ruht auf dicken, rauen Pfosten aus blaugrünem Stein, die in einem Halbkreis um die Rückseite und die Seiten des Feuers stehen, mit Lücken dazwischen.",
+			"Lange, schwere Steine liegen quer auf den Spitzen der Pfosten, und die Kuppel ruht darauf.",
+			"Zwei Drachenköpfe sind in die Rückseite der Kuppel geschnitzt, die voneinander weg blicken, mit offenen Kiefern und gebleckten Zähnen.",
+			{
+				"hub=0": "In der Mitte der Unterkunft liegt ein niedriger, runder Herdstein mit eingemeißelten gebogenen Linien auf der nackten Erde.",
+				"hub=1,2,3": "In der Mitte der Unterkunft ist ein niedriger, runder Herdstein mit eingemeißelten gebogenen Linien in einen breiten Steinboden aus Blau und Orange eingelassen, mit einem breiten goldenen Ring darum."
+			},
+			{
+				"fire=lit": "Orangefarbene Flammen schlagen vom Herdstein auf.",
+				"fire=out": "Auf dem Herdstein brennt kein Feuer, er ist kalt und blaugrau."
+			},
+			{
+				"hub=1,2,3": "Vier schlanke blaue Säulen stehen quer vor der offenen Vorderseite, die äußeren beiden hoch und die inneren beiden niedrig, jede von einer goldenen Mondsichel gekrönt."
+			},
+			{
+				"hub=2,3": "Belaubte grüne Büsche mit großen roten Blüten bedecken die Pfosten auf beiden Seiten, und eine Reihe Farne wächst entlang der Rückseite."
+			},
+			{
+				"hub=3": "Hinter der Unterkunft stehen zwei kräftige Sockel mit eingemeißelten Spiralen, jeder mit einer breiten goldenen Schale mit drei kleinen goldenen Näpfen darin, und kleine gemeißelte Steine liegen rund um den Boden."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine kleine Hütte mit einem gerundeten Dach, das auf beiden Seiten bis zum Boden reicht, und die auf kurzen Metallpfosten steht, mit vier dicken blauen Rohren, die aus ihr herausragen.",
+			"Das Dach besteht oben aus leuchtend roten Brettern und weiter unten aus abgenutzten weißen Planken.",
+			"Die Vorderseite ist eine flache Wand aus goldbraunen Brettern unter einem dicken Holzbogen.",
+			"In ihrer Mitte ist eine rote Tür, mit einem kleinen Vorbau und drei Holzstufen.",
+			"Links von der Tür kommt das erste Rohr oben aus dem Dach, biegt sich über den Rand und läuft zum Boden hinab, an einem roten Ventilrad vorbei.",
+			{
+				"working=yes": "Weißer Dampf steigt neben dem Rohr mit dem Ventil auf."
+			},
+			"Rechts von der Tür kommt ein kürzeres Rohr aus der Wand und biegt sich nach unten.",
+			"Auf der linken Seite des Daches steht ein drittes Rohr senkrecht nach oben.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem senkrechten Rohr auf."
+			},
+			"Auf der rechten Seite des Daches ragt das vierte Rohr heraus und biegt sich um, und seine weite Öffnung zeigt zum Boden.",
+			"Grüne Gläser, Kisten und Fässer stehen auf dem Boden rund um die Hütte, und zwei der Fässer sind voll mit leuchtend blauem Wasser."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein kleines Haus aus dunklem Stein mit einem steilen blauen Dach, Zahnrädern an seiner Vorderwand und einem riesigen mechanischen Hammer, der an seiner rechten Seite steht.",
+			"Das Dach besteht aus dunkelblauen Schindeln zwischen drei gebogenen Kupferrippen, mit einem schwarzen Eisenzaun aus spitzen Stäben am First.",
+			"Kurze Kupferspitzen stehen auf allen Seiten an seinem unteren Rand, und ein blauer Metallschornstein mit einer spitzen Kappe ragt hinten auf.",
+			{
+				"working=yes": "Hellgrauer Rauch zieht unter der Kappe des Schornsteins heraus."
+			},
+			"In der Vorderwand aus schweren graublauen Blöcken ist eine schmale dunkelrote Tür in einem welligen, spitzen Kupferrahmen.",
+			{
+				"working=no": "Rechts von der Tür sind zwei Zahnräder aus blauem Metall und Messing, ein großes und ein kleines, ineinander verhakt und reglos.",
+				"working=yes": "Rechts von der Tür drehen sich zwei Zahnräder aus blauem Metall und Messing, ein großes und ein kleines, gemeinsam an der Wand."
+			},
+			{
+				"working=no": "Der Hammer ist auf einem Ziegelsockel montiert, zwischen zwei dicken Messingscheiben, und sein riesiger Kopf ist reglos über einem riesigen Amboss erhoben.",
+				"working=yes": "Der Hammer ist auf einem Ziegelsockel montiert, zwischen zwei dicken Messingscheiben, und er schwingt seinen riesigen Kopf auf einen riesigen Amboss herab."
+			},
+			"Rot glühende Schlitze leuchten in den Seiten des Hammerkopfes.",
+			"An der linken Wand des Hauses sind zwei spitze Fenster, innen rot, und ein dickes blaues Rohr verläuft über die Rückwand.",
+			{
+				"working=yes": "Weißer Dampf steigt aus dem Rohr auf."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Eine Werkstatt aus dunklem Stein mit einem steilen blauen Dach und einer flachen Steinterrasse rechts davon, durch die ein riesiger Kupferschornstein aufragt.",
+			"Das Dach ist mit dunkelblauen Schindeln gedeckt, und seine unteren Ränder sind in breiten Bögen mit scharfen Spitzen dazwischen geschnitten.",
+			"Gebogene Kupferverkleidungen rahmen das Dach an beiden Enden, ein schwarzer Eisenzaun aus spitzen Stäben läuft am First entlang, und ein dünnes Kupferofenrohr mit einer spitzen Kappe ragt hinten auf.",
+			"Unter der Vorderkante des Daches führen niedrige Stufen zu einer dunkelroten Tür in einem welligen Kupferrahmen hinauf, mit einem leuchtend roten, spitzen Fenster links davon.",
+			"Die Terrasse hat ein Eisengeländer, und Fässer mit leuchtend blauem Wasser stehen darauf rund um den Schornstein.",
+			"Der Schornstein wird nach oben schmaler und hat eine sternförmige goldene Mündung.",
+			{
+				"working=yes": "Grauer Rauch steigt aus dem Schornstein und aus dem Ofenrohr auf."
+			},
+			"Unter der Terrasse ist das Gebäude zwischen dicken Steinpfeilern offen, und dort sieht man den Ofen am unteren Ende des Schornsteins, dessen Schlitze orange glühen, und einen Amboss davor."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Ein kleiner Markt am Straßenrand, mit einem bemalten Wagen und einem Holzstand nebeneinander.",
+			"Der Wagen ist eine Hütte mit rundem Dach auf vier großen Speichenrädern, mit drei Stufen zu einer gewölbten Holztür am vorderen Ende.",
+			"Sein Dach ist rot, und seine dunkelblauen Seiten sind mit geschwungenen weißen Bändern bemalt.",
+			"Ein grünes Tuch mit türkisfarbener Mitte liegt quer über dem Wagen und hängt auf beiden Seiten herab.",
+			"Der Stand ist eine kleine Hütte aus gelben Brettern mit einem gerundeten Dach, oben grün und weiter unten grauweiß.",
+			"Die Seite zum Wagen hin ist über einer Theke offen, auf der Säcke und eine Kiste stehen.",
+			"Ein dicker Pfosten ragt durch das Dach des Standes, mit einem Holzarm, der ein schildförmiges Schild über die Theke hält.",
+			"Ein niedriger Lattenzaun läuft von beiden Enden des Standes nach außen, mit Fässern, Kisten und grünen Töpfen daran entlang.",
+			"Am vorderen Ende des Zauns steht ein schiefer Wegweiser, mit einem spitzen Metallpfeil oben und einer orange leuchtenden Laterne darunter."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Ein schwerer Wagen, gebaut als Tierkäfig, aus Holz und Eisen, mit einem großen Tierschädel vorne und Stacheln an seinen Rädern.",
+			"Der Schädel ist über den vorderen Stäben angebracht, hell grünlich weiß, mit einem Hakenschnabel, tiefen Augenhöhlen und langen, gebogenen Zähnen, die unten herabhängen.",
+			"Dahinter liegen Streifen roter Haut mit einem Netz aus hellen Rissen über dem Dach, zwischen gebogenen Eisenstäben, und ein kleiner runder Käfig steht am hinteren Ende.",
+			"Senkrechte Eisenstäbe schließen beide Enden des Wagens ab, und durch sie sind Kisten, große weiße Knochen und ein Zuber mit einem hellen Ei zu sehen.",
+			"Die Räder sind aus blaugrauem Metall, hinten größer, mit scharfen Stacheln rund um ihre Ränder.",
+			"Eine dicke, mit Stacheln besetzte Kette hängt tief quer über die Vorderseite.",
+			"An einer Seite spannt sich ein langer Streifen roter Haut vom Dach über eine gebogene Stange bis zum Boden.",
+			"Im Raum darunter sind ein Haufen Eisenkäfige, eine Axt und Stahlfallen mit gezackten Zähnen."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Eine hohe, runde Maschine aus blauem Metall, Messing und Glas, unten breit, mit einer schmalen Säule, die aus der Mitte aufragt.",
+			"Sie steht auf einem dicken, verbeulten Messingring.",
+			"Der unterste Teil ist ein Band aus vernieteten blauen Platten, und darüber ist eine breite Glaskuppel mit Messingrippen.",
+			"Die Säule ragt aus der Oberseite der Kuppel auf, mit einem runden Glaskolben auf halber Höhe, innerhalb von Messingstäben, und einem blauen Schornstein oben, der sich zum Rand hin weitet.",
+			"Drei kleinere Glaskugeln mit Messingkappen sind rund um die Kuppel angeordnet und durch gebogene blaue Rohre mit der Säule verbunden.",
+			{
+				"water=Drizzle Water": "Leuchtend limettengrüne Flüssigkeit mit gelben Schlieren füllt den Kolben, die Kuppel und die Kugeln.",
+				"water=Clearance Water": "Bernsteinorangefarbene Flüssigkeit mit goldgelben Schlieren füllt den Kolben, die Kuppel und die Kugeln.",
+				"water=Storm Water": "Leuchtend blaue Flüssigkeit mit helleren Schlieren füllt den Kolben, die Kuppel und die Kugeln."
+			},
+			"Vorne ragt eine breite Messinghaube aus den blauen Platten, mit zwei kurzen Rohren oben darauf, die nach oben und außen zeigen.",
+			"Ein dicker brauner Ausguss kommt unter der Haube hervor und fällt schräg zum Boden ab."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein Holzhaus in zwei Teilen, einem hohen rechts und einem niedrigen links, mit leuchtend roten Dächern über beiden.",
+			"Ein blaugrauer Eisenbalken verläuft an jeder Seite des höheren Daches, nahe seinem unteren Rand.",
+			"Der hohe Teil hat zwei Stockwerke und keine Vorderwand, sodass beide Stockwerke einsehbar sind.",
+			"Oben ist ein Speicher mit einem Bretterboden und einem Geländer, wo ein hölzernes Schild in Form eines Schildes an einem Balken unter der Dachspitze hängt.",
+			"Unten sind weiße Säcke, grüne Lehmgefäße und Kisten.",
+			"Der niedrige Teil hat eine breite rote Tür, und davor steht eine einzelne Stange, von der dünne, schlaffe Seile zum Haus gespannt sind.",
+			"Die Wände sind goldbraune Bretter über grünen Paneelen, alle in dunkles Holz gefasst.",
+			{
+				"working=no": "In den Seiten und der Rückseite sind kleine Fenster mit gelben Scheiben, jedes unter einem eigenen kleinen Holzdach.",
+				"working=yes": "In den Seiten und der Rückseite sind kleine Fenster, jedes unter einem eigenen kleinen Holzdach, und orangefarbenes Licht scheint aus ihnen heraus."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Ein Holzwagen mit einem hohen, gerundeten Dach aus roten Brettern, vorne offen und innen und außen mit Baumstämmen beladen.",
+			"Er steht auf vier massiven Holzrädern mit Eisenrändern, und dicke blaugraue Eisenreifen wölben sich über das Dach.",
+			"Ganze Birkenstämme mit grob zugespitzten Enden sind außen festgeschnallt, einer oben entlang und andere an den Seiten.",
+			"Die Vorderseite ist ein hoher Eisenbogen, mit einem Bündel gespaltenen Holzes, das an jeder Seite festgebunden ist.",
+			"Zwei sehr große Äxte sind oben am Bogen gekreuzt, und darunter leuchtet eine Laterne orange.",
+			"Eine kurze Plankenrampe führt durch den Bogen zu einem Haufen dicker Baumstämme hinauf, der den Wagen fast ausfüllt.",
+			"Auf dem Boden neben dem Wagen stehen zwei Kisten, ein Haufen dunkler Baumstämme und ein Baumstumpf mit einer Axt, die oben darin steckt."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein niedriges, schweres Blockhaus in Form des Buchstabens L, mit zwei Wasserrädern und einem dicken Rohr, die aus seinem Dach ragen.",
+			"Der lange Teil des L kommt links nach vorne, und der kurze Teil reicht hinten nach rechts.",
+			{
+				"working=no": "Das größere Rad ist halb im Dach des langen Teils versenkt, mit blauen Metallschaufeln und spitzen Holzzähnen, und es dreht sich nicht.",
+				"working=yes": "Das größere Rad ist halb im Dach des langen Teils versenkt, mit blauen Metallschaufeln und spitzen Holzzähnen, und es dreht sich, während hellblaues Wasser darüber strömt."
+			},
+			"An jeder Seite des Rades ist ein strenges Gesicht mit einer langen Nase in das helle Holz in seiner Mitte geschnitzt.",
+			"Hinter diesem Rad kommt das blaue Rohr aus dem Dach und biegt sich wieder hinein, und das kleinere Rad befindet sich im Dach des kurzen Teils.",
+			{
+				"working=yes": "Hellblaues Wasser spritzt über das kleinere Rad."
+			},
+			"Um die Räder ist das Dach gerundet und mit ausgefransten Rindenschichten bedeckt, oben bemoost und rostfarben und weiter unten hell.",
+			"Riesige rötliche Baumstämme liegen an seinem unteren Rand, mit stumpf zugeschnittenen Enden.",
+			"Die Wände sind gestapelte Baumstämme zwischen dornigen Baumstümpfen, mit einer niedrigen, runden Tür aus blaugrünen Planken vorne am langen Teil.",
+			{
+				"working=no": "Der kurze Teil ist unten offen, und ein riesiges, gezacktes Sägeblatt hängt dort reglos über zwei langen, dunklen Balken auf dem Boden.",
+				"working=yes": "Der kurze Teil ist unten offen, und ein riesiges, gezacktes Sägeblatt dreht sich dort über zwei langen, dunklen Balken auf dem Boden."
+			}
+		]
+	}
+}

@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Ein massiver quadratischer Turm aus hellem Ziegel, die Messingschmiede, steht auf dem niedrigen Felshügel rechts der Zitadelle.",
+			"Steinsimse laufen um den Turm, dicke blaue Rohre mit Messingmanschetten sind an seinen Seiten befestigt, und zwei kurze Schornsteine mit Messingkappen stehen auf dem Dach.",
+			"Eine kleine Fachwerkhalle mit einem blauen Dach ist an seine linke Seite gebaut, mit einer Reihe großer Zahnräder dahinter."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"Oben auf der felsigen Anhöhe rechts steht das Kloster der Wachsamen Flamme, eine weiße Steinkirche mit zwei quadratischen Türmen und hohen, spitzen Turmspitzen in hellem Blau.",
+			"Goldenes Licht scheint aus der gewölbten Tür und dem Paar spitzer Fenster zwischen den Türmen, und die lange, dunkle Halle dahinter verschwindet im blauen Nebel."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Unten ist die Zitadelle breit und weiß, mit dicken, schrägen Mauern auf beiden Seiten eines hohen Torbogens und geschwungenem dunklem Eisenwerk über dem Tor.",
+			"Von dort verjüngt sich der Turm in Stufen, gesäumt von Reihen hoher Bögen, bis zu den beiden schlanken Hälften oben.",
+			"Ihre Innenkanten glühen orange, und auf einer dunklen Tafel zwischen ihnen leuchtet ein orangefarbenes Zeichen in Form eines belaubten Zweiges."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"Ganz oben auf dem hohen Felsen links, weit über der Ebene, steht das Hauptquartier der Ersten Dämmerung.",
+			"Es ist eine hohe Fachwerkhalle mit weißen Ziegelwänden, einem geschwungenen blauen Dach und zwei runden Holztürmchen mit spitzen blauen Dächern, und drei große hölzerne Speichenräder sind an ihrer Seite befestigt."
+		]
+	},
+	"Home": {
+		"text": [
+			"Auf dem Gras im Vordergrund, knapp links der Mitte, steht dein Zuhause, ein kleines Holzhaus.",
+			"Sein bemoostes Dach aus blauen Schindeln fällt von einer hohen, scharfen Spitze auf beiden Seiten bis zum Boden ab, und seine orangebraune Vorderseite hat zwei kleine spitze Eingänge und darüber ein schmales Fenster.",
+			"Daneben liegt ein Felsbrocken, der zum Kopf eines finster blickenden alten Mannes mit langem Schnurrbart und Bart gemeißelt ist."
+		]
+	},
+	"Market": {
+		"text": [
+			"Hunderte Fachwerkhäuser und kurze runde Türme mit leuchtend orangeroten Dächern, die Stadt um den Dunklen Platz, stehen dicht beieinander auf der Ebene am Fuß der Zitadelle.",
+			"Winzige Fenster leuchten gelb in den Wänden, und blauer Nebel zieht durch die Straßen."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Ein großes graues Steingebäude mit mehreren Flügeln, das Obsidianarchiv, steht auf dem Gras am Fuß des linken Hügelhangs.",
+			"Seine bemoosten blauen Dächer enden in gebogenen Spitzen mit goldenem Rand, und darunter leuchtet Bernsteinlicht in Reihen spitzer Fenster.",
+			"Die Bogentüren sind rot, und dichter grüner Efeu bedeckt das rechte Ende des Gebäudes."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"Am Waldrand im rechten Vordergrund steht das Tor der Pioniere, ein hohes Fachwerkhaus mit weißen Wänden und steilen, bemoosten blauen Dächern, die unten nach außen schwingen.",
+			"Ein langer offener Schuppen mit Planwagen darin ist an seine Seite gebaut, und ein weiterer Wagen mit einer leuchtend roten Plane steht bei den vorderen Stufen."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Weit links der Zitadelle, oben auf dem schmalen Grat aus dunklem Fels, steht der Turm der Vorhut.",
+			"Es ist ein dünner, runder Turm in dunklem Blaugrau, mit aufrechten Rippen und Ringen kleiner Haken bis nach oben, und an der Spitze biegt sich ein Kreis großer Klauen nach innen um einen leeren Raum."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Ein weites, nebliges Tal von oben gesehen, mit einem riesigen weißen Turm in der Mitte und einem noch größeren Vulkan dahinter.",
+			"Links ist der Himmel hellblau und cremefarben, mit etwas Gold in den Wolken, und nach rechts hin wird er zu einem tiefblauen Sturm dunkler.",
+			"Der Vulkan füllt den Hintergrund rechts der Mitte aus, mit Streifen glühender orangefarbener Lava an seinen graugrünen Hängen und seiner im Sturm verborgenen Spitze.",
+			"Der weiße Turm an seinem Fuß ist die Zitadelle, die oben in zwei Hälften gespalten ist.",
+			"Ein leuchtend orangefarbenes Licht brennt in der Spalte, und ein Strahl orangefarbenen Feuers schießt von dort senkrecht in die Wolken.",
+			"Links der Zitadelle steht ein schmaler Grat aus dunklem Fels vor niedrigen, dunstigen Hügeln, und rechts liegt ein niedriger Hügel aus nacktem Fels.",
+			"Eine flache Ebene breitet sich vor dem Turm aus, und näher bei dir durchquert ein Gürtel dunklen Waldes das Tal, mit Nebel zwischen den Bäumen.",
+			"Im linken Vordergrund steigt ein grüner Hang, übersät mit Felsbrocken, zu einem hohen Felsen an, dessen flache Spitze über einen steilen Abgrund ragt, und ein heller Pfad windet sich hinauf.",
+			"Rechts erhebt sich eine zweite felsige Anhöhe aus dem Wald, von der dichter Nebel abzieht."
+		]
+	}
+}

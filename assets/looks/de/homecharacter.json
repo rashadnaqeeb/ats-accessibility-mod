@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Ihr Kopf ist leicht zur Seite gedreht, und sie wirft einen kalten Seitenblick, die Stirn gerunzelt und die Lippen fest zusammengepresst."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Sie starrt finster geradeaus, die Braue tief über ihr hellblaues linkes Auge gesenkt und die Lippen zu scharfen Worten geöffnet."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Sie schreit wütend, der Mund weit offen und ihr linkes Auge unter einer tiefen Stirnfalte zornig blitzend."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Sie blickt zur Seite, die Zähne zusammengebissen und entblößt, das ganze Gesicht vor Wut angespannt."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Sie lacht laut auf, auch ihr linkes Auge ist fest zugekniffen und ihr Mund zu einem breiten, fröhlichen Grinsen geöffnet."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"Ihr hellblaues linkes Auge sieht Sie ruhig an, und sie lächelt leicht und wissend mit geschlossenen Lippen."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Sie lächelt entspannt und freundlich, die Lippen leicht geöffnet."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Ihr Kopf ist zur Seite gedreht, und sie schaut herüber, mit einem schwachen, stillen Lächeln und einer hochgezogenen Augenbraue."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Sie neigt den Kopf und lächelt warm, ihr linkes Auge ein wenig zusammengekniffen."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Sie sieht Sie unter einem gesenkten linken Augenlid an, mit einem selbstbewussten, zufriedenen Lächeln."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"Sie strahlt vor Stolz, auch ihr linkes Auge ist geschlossen und ihr Lächeln breit, und kleine goldene Sterne funkeln um ihren Kopf."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Ihre Stirn ist sorgenvoll gerunzelt, ihr linkes Augenlid hängt herab, und die Mundwinkel zeigen nach unten."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Sie sieht gequält und reuevoll aus, die Brauen nach oben zusammengezogen und die Lippen geöffnet."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Ihr linkes Auge ist weit geöffnet unter einer hoch gezogenen Augenbraue, und sie lächelt in freudiger Überraschung."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Sie starrt erschrocken, das linke Auge weit aufgerissen, die Augenbraue hochgezogen und die Lippen geöffnet."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Ihr Kopf ist gedreht und leicht gesenkt, und sie blickt nach unten, ernst und tief in Gedanken."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Ihr Kopf ist gedreht und leicht gesenkt, und auch ihr linkes Auge ist geschlossen, während sie still nachdenkt."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Ihr Kopf ist gedreht und leicht gesenkt, aber sie blickt unter einer hochgezogenen Augenbraue nach oben, nachdenklich und ein wenig traurig."
+		]
+	},
+	"body": {
+		"text": [
+			"Eine Frau in einem leuchtend roten Umhang, kräftig und aufrecht, mit dem Schädel eines Tiers als Rüstung auf ihrer rechten Schulter.",
+			"Ihr langes, welliges Haar ist blaugrün, und es fällt über ihre Schultern hinaus und über einen Teil ihres Gesichts.",
+			"Darunter umgeben raue, rote, schuppige Narben ihr rechtes Auge, das geschlossen ist.",
+			"Der Schädel auf ihrer Schulter ist riesig und stahlblau, mit runden schwarzen Augenhöhlen und einer spitzen Schnauze.",
+			"Zwischen ihm und ihrem Hals liegt ein dicker Kragen aus Federn, an den Spitzen dunkelrot und an ihrem Hals leuchtend orange.",
+			"Der Umhang hängt unter dem Schädel hervor bis unter ihre Taille und verdeckt diesen Arm.",
+			"Auf ihrer linken Seite trägt sie eine eng anliegende dunkelblaue Tunika, braunes Leder mit Goldkante, und einen langen braunen Handschuh, und diese Hand ist neben ihr erhoben, mit der Handfläche nach oben."
+		]
+	}
+}
