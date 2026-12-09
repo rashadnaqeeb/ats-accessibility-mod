@@ -37,7 +37,16 @@ if [ -f "$stage/module/ATSAccessibility.Module.pdb" ]; then cp -f "$stage/module
 rsync -a --delete --exclude '*.map' "$repo/assets/" "$dest/assets/"
 
 if [ "$mode" = reload ]; then
-  curl -s -m 60 -X POST --data '' "$DEV_URL/reload"
+  out=$(curl -s -m 60 -X POST --data '' "$DEV_URL/reload")
+  # Only the assets changed: the game refuses the same module twice, and the assets are read only
+  # when a module loads. Build a module with a new name so the reload goes through.
+  if echo "$out" | grep -q unchanged; then
+    (cd "$repo" && dotnet build module/ATSAccessibility.Module.csproj -c $config --no-incremental -v q -nologo) || die "the build failed"
+    cp -f "$stage/module/ATSAccessibility.Module.dll" "$dest/module/"
+    if [ -f "$stage/module/ATSAccessibility.Module.pdb" ]; then cp -f "$stage/module/ATSAccessibility.Module.pdb" "$dest/module/"; fi
+    out=$(curl -s -m 60 -X POST --data '' "$DEV_URL/reload")
+  fi
+  echo "$out"
   exit
 fi
 
