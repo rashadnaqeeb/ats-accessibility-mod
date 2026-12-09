@@ -445,8 +445,6 @@ You learned:
 
 ## Second Tutorial Mission: Needs and Resolve
 
-The second mission picks up straight from the first. When it loads, press any key to start.
-
 This mission teaches:
 
 * Resolve and what happens when it is low or high
@@ -457,7 +455,7 @@ This mission teaches:
 
 ### Resolve
 
-Every species has a Resolve value: how content its villagers are. The tutorial shows you both ends of it.
+Every species has a Resolve value: how content its villagers are.
 
 * Low Resolve: villagers start leaving, and each one that leaves raises the Queen's Impatience.
 * High Resolve: above a species' reputation threshold, it slowly earns you Reputation on its own.
@@ -470,13 +468,13 @@ Tip: Enter on a species lists where its villagers are working. Enter on a buildi
 
 Villagers want complex food, homes and services. Each need they have met raises their Resolve. Each species has a different mix of needs, and it's hard to please everyone at once.
 
-You will meet three kinds in this mission: housing (Shelter), complex food (Jerky), and a service (Leisure, from a Tavern).
+You will fulfill three kinds in this mission: housing (Shelter), complex food (Jerky), and a service (Leisure, from a Tavern).
 
 ### Farming
 
-The last tutorial box is about farming. Farmers can only plant on Farm Fields, and Farm Fields can only be built on fertile soil. Crops are planted in Drizzle, the first season, and harvested in Clearance, the second.
+The last tutorial box is about farming. Farmers can only plant on Farm Fields, and Farm Fields can only be built on fertile soil. Crops are planted in Drizzle, the first season, and harvested in Clearance, the second. During storm, workers plow the fields, increasing the chances of a double harvest next year.
 
-The mission's goal: build a Farm, harvest Grain, and serve some Ale in a Tavern. Eight Orders lead you there, one after another.
+The mission's goal: build a Farm, harvest Grain, and serve some Ale in a Tavern.
 
 ### First Order: Farming
 
@@ -485,9 +483,9 @@ Requirements:
 * 1 Small Farm
 * 6 Farm Fields
 
-Use the scanner (Resources category) to find fertile soil, and press Home to jump there. Build a Small Farm next to it.
+Use the scanner (Resources category) to find fertile soil, and press Home to jump there. Build a Small Farm next to it, but not on top of it.
 
-Farm Fields are placed one tile at a time. Select Farm Field in the building menu, then press Space on each tile of fertile soil you want planted, and Enter when you're done. The farm only works the fields inside its area: press D on a field to hear which farms reach it.
+Select Farm Field in the building menu, then press Space on each tile of fertile soil you want planted, and Enter when you're done. Farm fields can only be planted on fertile soil, so it's best to leave it clear of other buildings. The farm only works the fields inside its limited range: press D on a field to hear which farms reach it. Don't forget to work the farm before the season changes, to make sure something is actually planted. Note that Humans have a farming bonus, giving them a better chance of doubled yields.
 
 Reward: 2 Humans.
 
@@ -498,7 +496,7 @@ Requirements:
 * 2 Woodcutters' Camps
 * 2 Shelters
 
-Shelters are housing, the most basic need. A house only counts if it stands within range of a hearth. Press D on a house to hear which hearth it belongs to. Press D on a hearth to hear how many villagers live in its range out of how many places there are, and its decorations.
+Shelters are housing, the most basic need. A house only counts if it stands within range of a hearth. Press D on a house to find out which hearth it belongs to. Press D on a hearth to find out how many villagers live in its range. In this case, each shelter can house 3 villagers. This fulfills their basic housing need: they'll be happier than living in the wild, but they'd prefer to live in their species-specific housing, which is sometimes unlocked as blueprints in the actual game. You won't be getting it in this tutorial, though.
 
 Reward: 3 Parts.
 
@@ -509,7 +507,7 @@ Requirements:
 * 1 Small Trappers' Camp
 * 5 Meat gathered by it
 
-Trappers work the small gathering nodes, like foragers do. Use the scanner to find a node that gives Meat (Alt+I tells you what a node gives), and place the camp in range with D, as before.
+Trappers work the small gathering nodes, like foragers do. Use the scanner to find a node that gives Meat (Alt+I tells you what a node gives), and place the camp in range with D, as before. Baby snail meat. Yummy. Lizards are better trappers and have a higher doubled yield chance.
 
 Reward: 10 Fabric.
 
@@ -523,7 +521,7 @@ Requirements:
 
 Jerky is your first complex food. The Smokehouse makes it from Meat or Insects, and burns fuel to do it: Wood, Coal and the like. You start this mission with Meat and Coal in storage.
 
-Open the Smokehouse's panel, go to Recipes, and press Right on Jerky. Press Enter on the meat ingredient and make sure Meat is allowed. Then turn the recipe on and assign workers.
+Open the Smokehouse's panel, go to Recipes, and press Right on Jerky. Press Enter on the insects ingredient to replace it with meat, which you actually have. Then assign some workers. Note that Lizards, who enjoy warmth, will be happier if you place them in this smokehouse. They gain a resolve bonus. Unlike the previous bonuses, they don't produce more goods, but more happiness never hurt anyone.
 
 Reward: Builder's Pack. Your builders carry 5 more goods each trip, so construction goes faster.
 
@@ -535,7 +533,7 @@ Requirements:
 * Barrels allowed in the Ale recipe
 * 20 Ale produced in it
 
-Ale is brewed from Grain or Roots, and needs a container: Pottery, Barrels or Waterskins. Allow Barrels in the Ale recipe the same way as the Meat before.
+Ale is brewed from Grain or Roots, and needs a container: Pottery, Barrels or Waterskins. Allow Barrels in the Ale recipe the same way as the Meat before. See why we were farming earlier? You'll need that grain to make ale in this step.
 
 Reward: 30 Mushrooms.
 
@@ -546,7 +544,7 @@ Requirements:
 * 1 Tavern
 * The need for Leisure fulfilled 20 times
 
-The Tavern is a service building. Assign workers, and villagers who need Leisure visit it on their breaks and drink your Ale.
+The Tavern is a service building. Assign workers, and villagers who need Leisure visit it on their breaks and drink your Ale (though they don't actually walk to it, all breaks are taken at the hearth). Something to note, if you were to fill all 3 slots in this building, all your villagers would receive a global happiness bonus, even if they never drank at the tavern. Sometimes the passive effects of service buildings like this are more useful than the actual service.
 
 Reward: 2 Beavers.
 
@@ -554,7 +552,7 @@ Reward: 2 Beavers.
 
 Requirement: Humans' Resolve at 25.
 
-Press Shift+V and go along the Humans' row to see which of their needs are met. Everything you have built so far helps: Shelter, Jerky and the Tavern. If you need a final push, favoring is in the same row: press Enter on it to favor the Humans. Favoring raises a species' Resolve, but the others like it less.
+Press Shift+V and go along the Humans' row to see which of their needs are met. Everything you have built so far helps: Shelter, Jerky and the Tavern. If you need a final push, favoring is in the same row: press Enter on it to favor the Humans. Favoring raises a species' Resolve by 5, but lowers the resolve of the other 2 species in your settlement by a corresponding 5. Useful to get to a threshold like this, but not something you want to keep on in the long term.
 
 Reward: +1 to Grain production.
 
@@ -562,7 +560,7 @@ Reward: +1 to Grain production.
 
 Requirement: deliver 10 Packs of Provisions.
 
-Packs are trade goods made from raw goods. To find which of your buildings can make a good, press Shift+R for the recipes window and type the good's name. Packs of Provisions are made from raw food such as Meat, Herbs, Berries or Eggs.
+Packs are trade goods made from raw goods. They have no game impact other than to be delivered as orders or sold for money. To find which of your buildings can make a good, press Shift+R for the recipes window and type the good's name. In this case, it's the Crude Workstation, which you'll now want to build. Packs of Provisions are made from raw food such as Meat, Herbs, Berries or Eggs, just switch on the ones you have the most of.
 
 Reward: +2 to Jerky production.
 
@@ -581,41 +579,7 @@ Press Tab until the buttons at the end, and press Enter to go to the world map.
 
 ## The World Map
 
-Between settlements, you're on the world map. Here you upgrade the Smoldering City, pick where to settle next, and watch the Blightstorm Cycle.
-
-### Hexes
-
-The world map uses hexagon tiles instead of square tiles. A hexagon is a six-sided shape, so each tile has six neighbors that you can choose to move to.
-
-If you've played audiogames like Tactical Battle or Castaways, you've used square grids. Squares have four neighbors. Arrow keys handle that naturally.
-
-Hexagons have six directions, and six doesn't fit the arrow key layout. So this mod uses six different keys: Q, W, E on the top row, to move northwest, north, and northeast, and Z, X, C on the bottom row, to move southwest, south, and southeast. The S key is the center. It represents where you currently are. Press one of the other six keys to move in that direction.
-
-The numpad, if you have one, mirrors this cluster: 7, 8, 9 on top, 1, 2, 3 below, and 5 in the center, which reads the hex you are on.
-
-Two things will feel strange at first.
-
-1. Hexes don't have a "straight east" or "straight west" direction. You cannot move directly left or right in a single step. To travel directly east, you have to travel northeast, then southeast, bringing you two tiles east of where you started.
-
-2. If instead you move northeast, then northwest, you've actually traveled only one tile north, and one press of X will bring you back to where you started.
-
-This is all you need to know to play, but if you're interested in understanding why this is the case, you can read the next section.
-
-#### The math
-
-A square tile only has four neighbors, the ones sharing an edge with it. If everything only ever happened in straight lines, this would be fine. But the second you start introducing diagonals into the mix, things start to fall apart.
-
-Imagine a caravan that can travel 5 tiles. Can it reach a spot 4 tiles directly north? Yes, 4 is less than 5. Can it reach a spot 4 tiles northeast? Your intuition says yes, but the math (and our old friend Pythagoras) says that spot is actually 5.66 units away (4 squared plus 4 squared equals 32, and the square root of 32 is approximately 5.66).
-
-The inconsistency gets worse as distances increase, and it gets harder and harder to understand how movement works. Strategy game designers solved this by introducing hex grids, where all six directions are exactly equidistant, with no weird corner interactions.
-
-The catch is that hex directions don't match compass directions. On a compass, northeast is 45 degrees east of north, halfway between them. On this hex grid, northeast is 60 degrees east of north, much closer to east than to north. The names are borrowed from the compass but describe different angles, and this mismatch is why new players constantly expect moves to go somewhere else.
-
-Picture the six directions on a clock face. North is 12 o'clock, south is 6 o'clock. The four hex diagonals are at the remaining even hours: northeast at 2, southeast at 4, southwest at 8, northwest at 10. There's no 3 or 9. Due east and west don't exist as single steps. Each direction is 60 degrees from the next.
-
-Now, here's the confusing part. Imagine starting at the center of the clock face. When you move northeast then southeast, you're moving from 2 o'clock to 4 o'clock, barely moving around the clock at all, just trading up for down while staying near the right side. Your east movements stack up, and your up-and-down movements cancel out, leaving you two tiles east. When you move northeast then northwest, you're moving from 2 o'clock to 10 o'clock, moving much farther around the clock. Your north movements stack up, and your side-to-side movements cancel out, but since you're traveling across so much of the clock, you only end up one tile north.
-
-This mod tries to make it easier to visualize by breaking the y (vertical) coordinate into half steps. Let's imagine we're at 0, 0. Moving northeast brings us to 1, 0.5. Southeast would then bring us to 2, 0. Now let's do the northeast/northwest case. Northeast brings us to 1, 0.5. Then northwest brings us to 0, 1. South from here would bring us back to 0, 0. The Smoldering City is 0, 0. Press K for your coordinates. You also hear them with every move, which you can turn off in the mod menu, under Settings, Map.
+Between settlements, you're on the world map. Here you upgrade the Smoldering City, pick where to settle next, and keep an eye on the Blightstorm Cycle.
 
 ### The Smoldering City
 
@@ -623,17 +587,33 @@ The first tutorial boxes introduce the Smoldering City, the Queen's capital at t
 
 Press H to jump to the city, then Enter to go in. Press Tab until Upgrades. Press Right on a structure to open it, find Obsidian Archive Level 1, and press Enter. This moves you to Unlock: press Enter again to buy it. Press Escape to leave the city.
 
-Upgrades cost the resources you bring back from your settlements. Press R on the world map to hear what you have.
+### How a Cycle Works
 
-### The Blightstorm Cycle
+Basically, the flow of this game goes something like this. A new cycle starts, resetting the map. The goal, in the given number of years, is to make it to one of the seals on the map and reforge it by settling right next to it and completing its challenge. Each time you embark, you can only move a certain number of tiles, so the goal is to plan out your path so that at the end of the cycle you'll be in range to actually attempt the seal.
 
-The world is governed by the Blightstorm Cycle. Each cycle, you found settlements until the Blightstorm arrives, and then the cycle ends. Your upgrades and unlocks carry over, but the world map changes.
+Meanwhile, as you complete settlements, you unlock meta currencies. These can be spent in the Citadel, as the game's tutorial has just taught you. This balances out the reality that further settlements are harder than closer ones. Press R to hear what you have.
 
-In the tutorial, the storm is almost upon you, so no caravans may embark. Press Shift+E for the cycle's summary, and end the cycle there. Press T at any time to hear where the cycle stands.
+In the tutorial, the storm is almost upon you, so no caravans may embark, and you're asked to end the cycle. Press Shift+E for the cycle's summary, and end it there. From then on, T tells you where the cycle stands, and S tells you about the seals.
 
-### Seals
+### Hexes
 
-Your long-term goal as a viceroy is to reach the Ancient Seals with your caravan and reforge them, pushing back the Blightstorm. Press S to hear about the seals.
+The world map uses hexagon tiles instead of square tiles. A hexagon is a six-sided shape, so each tile has six neighbors that you can choose to move to. If you were wondering why the arrow keys don't work, this is why.
+
+The settlement maps you've played on so far are what are called square grids, where each tile represents a square with 4 neighbours, matching up to the arrow keys.
+
+Hexagons have six directions, and six doesn't fit the arrow key layout. So this mod uses six different keys: Q, W, E on the top row, to move northwest, north, and northeast, and Z, X, C on the bottom row, to move southwest, south, and southeast. The S key is the center. It represents where you currently are. Press one of the other six keys to move in that direction.
+
+The numpad, if you have one, mirrors this cluster: 7, 8, 9 on top, 1, 2, 3 below, and 5 in the center.
+
+Two things will feel strange at first.
+
+1. Hexes don't have a "straight east" or "straight west" direction. You cannot move directly left or right in a single step. To travel directly east, you have to travel northeast, then southeast, bringing you two tiles east of where you started.
+
+2. If instead you move northeast, then northwest, you've actually traveled only one tile north, and one press of X will bring you back to where you started.
+
+Game designers make large overworld maps in this style because it looks visually more consistent. Squares get weird when scaled over large distances, especially when you're trying to calculate the distance between 2 points. If it were a square grid, diagonals would make for weird math, whereas a hex grid makes it trivially easy for a sighted person to count the distance between 2 points.
+
+As you move, you'll hear your coordinates, with the Smoldering City at 0, 0. North and south change the second number by 1. The diagonals change the first number by 1 and the second by a half.
 
 ### Embarking
 
