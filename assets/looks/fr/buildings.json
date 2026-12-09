@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Un petit château de pierre bleu-gris, avec une haute tour au milieu à l'arrière et une tour plus basse à chaque coin de la façade.",
+			"Les trois tours ont des toits bleus pointus et très inclinés, en bardeaux arrondis, avec une fine flèche de cuivre à la pointe.",
+			"Une rangée de pointes de cuivre fait le tour du bas de chaque toit, avec une pointe plus haute et barbelée à chaque coin.",
+			"Chaque tour de la façade a un vitrail pointu presque aussi haut que deux étages, rouge vif, avec des lignes noires qui s'y ramifient.",
+			"Entre ces tours, de larges marches de pierre montent depuis trois côtés jusqu'à une double porte étroite, rouge foncé, dans un cadre de cuivre ondulé.",
+			"Au-dessus de la porte se trouve une sculpture gris argent d'une chauve-souris, penchée en avant, les ailes levées et les longues oreilles dressées.",
+			"À l'arrière, un toit bleu bordé de cuivre descend de chaque côté de la haute tour, au-dessus d'une paire de petites fenêtres rouges."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Un long hangar en bois sur de courts et épais poteaux, avec un toit plat, et deux grands réservoirs ronds en métal bleu à son extrémité droite.",
+			"Les réservoirs ont des bandes de laiton et sont à peu près aussi hauts que le hangar.",
+			"Sur le dessus du réservoir arrière se trouve un large entonnoir ouvert avec de l'eau bleu vif dedans.",
+			"Depuis le haut du réservoir avant, un gros tuyau se courbe jusqu'au toit du hangar.",
+			"Le toit est fait de planches, et le long de son bord arrière il y a deux bassins ronds d'eau bleue lumineuse, recouverts de barres de métal courbes.",
+			"Les murs sont en planches jaunes, avec une bande verte en bas.",
+			"À l'extrémité gauche de la façade, une courte échelle en bois monte à un petit porche et à une porte rouge, sous un toit rouge en pente.",
+			"À droite du porche, deux tuyaux bleus sortent du mur et se courbent vers le bas jusque dans le sol, à côté de deux tonneaux d'eau bleue et de quelques jarres vertes.",
+			"Sur le mur arrière se trouvent un tube de verre bleu, un petit moteur en laiton et bleu, et un grand volant de vanne rouge."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un bâtiment blanc bas et rectangulaire, avec un toit violet, et un très gros tuyau bleu qui va du haut du toit jusqu'à un réservoir en métal sur la droite.",
+			"Le toit monte en pente douce depuis ses quatre côtés jusqu'à un petit sommet plat, surmonté d'un dôme de laiton brillant.",
+			{
+				"working=yes": "De la vapeur blanche jaillit à côté de la base du dôme."
+			},
+			"Le tuyau sort à côté du dôme, passe sur le côté devant un volant de vanne rouge, et se courbe droit vers le bas jusque dans le réservoir.",
+			"Le réservoir est un tonneau rond en métal bleu terne couché sur le côté, décoré de visages de grenouille en laiton, avec des yeux bleu vif et de larges bouches.",
+			{
+				"working=yes": "De la vapeur blanche jaillit d'un tuyau coudé à l'extrémité avant du réservoir."
+			},
+			"Des tubes bleu foncé reliés par du laiton font tout le tour du bord du toit.",
+			"Les murs ont un motif vert sarcelle pâle le long du haut, et des nervures de laiton aux coins, qui s'évasent vers l'extérieur en bas.",
+			"La porte de devant est une arche étroite pointue, avec deux cylindres de verre pleins d'eau bleu vif sur le mur à côté.",
+			"À l'arrière se trouvent deux fenêtres étroites et sombres, encadrées de laiton."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Un haut temple rond en pierre, en partie en ruine, avec un cercle de gros piliers en bas, deux étages ronds au-dessus, et un dôme brisé au sommet.",
+			"La pierre est moussue et bleu-vert, avec des bandes et des bords de cuivre terni.",
+			"Les piliers se trouvent sur un large sol rond de dalles pâles, incrusté de lignes courbes de cuivre.",
+			"Ils soutiennent l'étage inférieur, un large anneau de mur.",
+			"L'étage supérieur est plus étroit, avec quelques fenêtres pointues encadrées de cuivre, et des nervures de pierre courbes s'inclinent vers lui depuis le haut du mur inférieur.",
+			"D'autres nervures de pierre montent en courbe autour du dôme et s'arrêtent avant de se rejoindre au sommet.",
+			"Entre elles, il ne reste que des morceaux déchiquetés de la brique vert pâle du dôme.",
+			"À l'arrière, une dalle de pierre beige se trouve dans une brèche du dôme, et montre un soleil noir à rayons ondulés et au centre orange lumineux."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un bâtiment blanc aux extrémités arrondies et au toit violet, avec un très gros tuyau bleu qui sort du sommet et se courbe vers le sol à l'avant.",
+			"Le toit monte en couches douces et arrondies, chacune plus petite que celle du dessous, jusqu'à un petit sommet plat.",
+			"Autour du bas du toit se trouve un large rebord de laiton et de turquoise pâle, avec des morceaux de tube bleu foncé posés dedans.",
+			"Sur le sommet plat, un dôme de laiton repose sur une base ronde bleue.",
+			{
+				"working=yes": "De la fumée grise monte du haut du dôme."
+			},
+			"Le tuyau sort à côté du dôme et se courbe par-dessus le rebord, avec un volant de vanne rouge sur la partie qui descend le long du mur.",
+			"Des nervures de laiton se dressent contre les murs blancs et s'évasent vers l'extérieur en bas.",
+			"L'entrée à l'avant est une arche étroite pointue, avec un tissu violet foncé drapé au-dessus et une enseigne en bois à côté.",
+			"Autour de l'entrée se trouvent un tonneau d'eau bleue lumineuse, des jarres bleues rondes, et une caisse avec un panier de champignons pâles dessus.",
+			"Sur le mur arrière, deux cylindres bleus à bouts de laiton sont couchés l'un au-dessus de l'autre, avec une gemme bleue ronde en dessous.",
+			{
+				"working=yes": "Un jet de vapeur blanche jaillit à côté de la gemme sur le mur arrière."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un atelier aux murs blancs et au toit arrondi fait en grande partie de vitrail.",
+			"Le verre s'incurve vers le bas à l'arrière et aux deux extrémités, en vitres bombées à motifs bleus, violets et vert citron, tenues par un quadrillage de laiton.",
+			"À l'avant, le toit se termine par un mur blanc plat avec un petit panneau de verre bleu au milieu.",
+			"Le sommet est plat et sombre, et on y trouve un dôme de laiton et un cylindre de verre plus haut, plein d'eau bleu vif, avec un capuchon de laiton pointu.",
+			{
+				"working=yes": "De la fumée grise monte du dôme, et de la vapeur blanche s'échappe à la base du cylindre de verre."
+			},
+			"Des tubes bleus font le tour du bord inférieur du toit, et des nervures de laiton le long des murs s'évasent vers l'extérieur en bas.",
+			{
+				"storm=no": "Au-dessus de l'entrée pointue de devant, un auvent violet est replié sur ses bras articulés de laiton, avec des caisses empilées et un tonneau d'eau bleue lumineuse en dessous.",
+				"storm=yes": "Au-dessus de l'entrée pointue de devant, un auvent violet s'étend loin sur ses bras articulés de laiton, et couvre des caisses empilées et un tonneau d'eau."
+			},
+			"À l'extrémité droite du mur de devant, un tuyau descend du toit jusqu'à une grosse chaudière bleue verticale, avec une gemme bleue ronde sur le dessus.",
+			{
+				"working=yes": "De la vapeur blanche jaillit à côté de la chaudière."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maisonnette en pierre blanche en trois parties : une terrasse en planches à gauche, une pièce à toit plat au milieu, et une partie plus haute avec un toit bleu très incliné à droite.",
+			"Sur la terrasse se trouve un four à pain en dôme, en brique bleu-gris, avec des braises rouge vif dans son ouverture et une courte cheminée de pierre coiffée d'argile orange.",
+			"À côté du four, une porte rouge donne dans la pièce du milieu.",
+			"Une courte volée de marches de pierre monte à l'avant de la terrasse, et une enseigne en bois en forme d'écu est suspendue à côté, à un long support.",
+			"Le toit plat de la pièce du milieu est couvert de sacs, de caisses et de bûches fendues, et une grosse cheminée de métal bleu se trouve parmi eux.",
+			{
+				"working=yes": "De la fumée grise monte de la cheminée de métal et de la cheminée du four."
+			},
+			"Le toit très incliné est couvert d'ardoises moussues et s'évase vers l'extérieur en bas, avec de grosses poutres courbes le long des deux bords.",
+			{
+				"working=no": "Les murs de pierre blanche ont des fenêtres pointues avec du verre ambré et des barreaux sombres qui se ramifient.",
+				"working=yes": "Une lumière orange sort des fenêtres pointues dans les murs de pierre blanche."
+			},
+			"Toute la maisonnette repose sur de basses arches de pierre sombre."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une haute tour étroite en pierre bleu-gris foncé bordée de cuivre, avec deux ailes plus basses, une à l'avant et une sur le côté.",
+			"Le toit de la tour est large en bas et monte en forte pente jusqu'à une longue pointe fine.",
+			"Il est couvert de bardeaux bleu profond aux bouts arrondis, et les bords de cuivre à ses quatre coins se courbent vers le haut en crochets.",
+			"Des pointes de cuivre aiguës se trouvent aux coins des ailes, et les fenêtres étroites et pointues sont rouge vif.",
+			{
+				"level=0,1": "L'aile de devant a son propre petit toit bleu, avec une arche de cuivre pointue à l'avant.",
+				"level=2": "L'aile de devant a son propre petit toit bleu, avec des pointes de fer noires sur le dessus et une arche de cuivre pointue à l'avant."
+			},
+			"Sous cette arche se trouve l'entrée, une paire de portes rouge foncé dans un cadre de cuivre ondulé et pointu.",
+			{
+				"level=2": "De longues bannières rouge vif à bouts pointus pendent des deux côtés des portes."
+			},
+			{
+				"level=0": "Sur le toit plat de l'aile latérale se trouve une grosse chaudière de cuivre.",
+				"level=1,2": "Sur le toit plat de l'aile latérale se trouve une grosse chaudière de cuivre, avec un tuyau plus mince qui en sort vers un capuchon pointu."
+			},
+			{
+				"level=0": "Dans l'angle entre les deux ailes se trouve une fournaise de cuivre basse et ronde, avec du feu orange visible par ses fentes et un couvercle sombre orné de croissants.",
+				"level=1,2": "Dans l'angle entre les deux ailes se trouve une fournaise de cuivre ronde avec du feu orange visible par ses fentes, et une grosse cheminée de cuivre en sort, passe devant le bord inférieur du toit de la tour, jusqu'à un rebord en forme d'étoile à quatre branches."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un bâtiment blanc aux coins arrondis, à deux étages à gauche et à un étage à droite.",
+			"La partie haute a un toit violet bas et en pente.",
+			"Trois choses se trouvent sur ce toit : un cylindre de verre bleu lumineux avec un capuchon de laiton pointu, un petit dôme de laiton, et un court tuyau bleu courbé en arche.",
+			"La partie basse a un toit arrondi en vitrail, avec des vitres bleues, violettes et vert vif dans un cadre de laiton.",
+			{
+				"storm=no": "Au-dessus du toit de verre, un dais de tissu violet pend à moitié replié sur des tiges de laiton.",
+				"storm=yes": "Au-dessus du toit de verre, un dais de tissu violet est grand ouvert sur des tiges de laiton."
+			},
+			"Une gouttière de laiton avec des tuyaux bleus posés dedans fait le tour du haut de chaque étage.",
+			{
+				"storm=no": "Le long de la façade, au niveau du sol, se trouve une rangée d'entrées, avec un auvent violet au-dessus, replié contre le mur sur des bras de laiton courbés.",
+				"storm=yes": "Le long de la façade, au niveau du sol, se trouve une rangée d'entrées, sous un auvent violet tendu loin sur des bras de laiton."
+			},
+			"De gros tuyaux bleus sont empilés contre le mur de l'extrémité gauche, et deux tubes de verre bleu lumineux sont fixés sur celui de droite."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Un petit château étroit en pierre bleu-gris foncé, avec un rez-de-chaussée carré et deux tours carrées au-dessus, l'une beaucoup plus haute que l'autre.",
+			"La haute tour se trouve au coin arrière, et la basse au coin avant, en diagonale par rapport à elle.",
+			"Chaque tour a un toit très incliné et pointu en écailles bleues, avec une longue pointe de cuivre au sommet et une autre à chaque coin.",
+			"La haute tour a une longue fenêtre pointue en verre rouge foncé dans chacun de ses deux murs extérieurs, et la basse a de plus petites fenêtres rouge vif, toutes encadrées de cuivre.",
+			"De chaque côté de la tour basse, un petit toit bleu descend vers une flèche de cuivre couverte d'épines.",
+			"Sous ces toits, les deux murs de devant du rez-de-chaussée sont ouverts, chacun avec une rangée de basses arches de pierre.",
+			"Sous la tour basse, une gargouille de pierre avec des cornes et des ailes de chauve-souris se penche hors du coin.",
+			"D'étroites bannières rouges pendent sous la gargouille et sous les deux flèches épineuses."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison en bois avec un toit vert arrondi, et une plateforme ouverte à droite avec deux gros chaudrons dessus.",
+			"Une large bande de pierre vert pâle court le long du haut du toit, sculptée de fins cercles et losanges.",
+			"En dessous, le toit est couvert de bardeaux vert vif en forme de feuilles, et une frange des mêmes bardeaux pend au-dessus des murs.",
+			"Au milieu du pan avant, il y a un réseau de racines brunes tordues avec des ovales bleus brillants incrustés.",
+			"À l'extrémité gauche, une cheminée de métal bleu avec un capuchon pointu sort de l'arrière du toit.",
+			{
+				"working=yes": "De la fumée grise monte de la cheminée."
+			},
+			"Les murs sont en bois gris-bleu entre des troncs d'arbres tordus, et les troncs de devant ont des boules de verre bleu.",
+			{
+				"working=no": "Les petites fenêtres pointues ont du verre bleu à motifs avec un peu d'orange dedans.",
+				"working=yes": "Une lumière turquoise vif sort des petites fenêtres pointues."
+			},
+			"La porte de devant est une petite arche pointue avec des barreaux pâles, dans son propre petit porche.",
+			"Les chaudrons sur la plateforme sont en métal sombre avec des couvercles, et leur moitié inférieure brille d'un rouge terne.",
+			"La maison et la plateforme partagent une base de pierre sculptée de vignes entrelacées."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une petite maison carrée en bois avec un toit épais et arrondi, et une très large souche d'arbre dessus.",
+			"La souche est pâle, avec un bord déchiqueté et ses cernes de croissance visibles à l'intérieur, et des rochers moussus et des plantes feuillues l'entourent.",
+			{
+				"level=1,2": "Des fagots de bûches coupées, attachés par des bandes de métal, sont appuyés contre la souche sur deux côtés."
+			},
+			"Sous la souche, le toit s'élargit en couches irrégulières de bardeaux de bois, orange rouille en haut et gris-brun pâle en bas.",
+			{
+				"level=1,2": "À l'avant du toit se trouve une petite lucarne au sommet arrondi, sombre à l'intérieur, sous une épaisse arche de bois."
+			},
+			{
+				"level=0": "D'énormes bûches rougeâtres aux bouts très pointus sont posées le long des bords avant et arrière du toit, et un petit demi-cercle à courts rayons est sculpté dans celle de devant.",
+				"level=1,2": "D'énormes bûches rougeâtres aux bouts très pointus, cerclées de métal bleu, sont posées le long des bords avant et arrière du toit, et un petit demi-cercle à courts rayons est sculpté dans celle de devant."
+			},
+			"Quatre troncs d'arbres entiers soutiennent les coins de la maison, avec des moignons hérissés de branches cassées et des racines qui s'étalent sur le sol.",
+			"Les murs entre eux sont en planches gris-brun, avec des bandes de bois tressées en zigzag en dessous.",
+			"La porte de devant est basse et ronde, faite de planches bleu-vert avec un épais cadre de bois.",
+			{
+				"level=2": "Au-dessus de la porte pend un auvent de tissu orange à volutes jaunes et à losanges bleus, et à côté de la porte se trouvent un tonneau d'eau bleu vif, une jarre d'argile et une hache."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maison en bois à deux étages, simple et usée par le temps, avec un balcon sur un côté.",
+			"À l'avant, un long toit en pente va du haut de la maison presque jusqu'à la porte, couvert de bardeaux irréguliers vert sarcelle et beige délavés.",
+			{
+				"livedin=no": "Une petite fenêtre avec son propre toit pointu sort de la pente, et il y a d'autres petites fenêtres autour de la maison, toutes avec du verre ambré.",
+				"livedin=yes": "Une petite fenêtre avec son propre toit pointu sort de la pente, et il y a d'autres petites fenêtres autour de la maison, toutes avec une lumière orange qui en sort."
+			},
+			"Derrière la pente, le haut de la maison est presque plat et couvert de planches, et une grosse cheminée de métal gris-bleu avec un large rebord se trouve à une extrémité.",
+			"Les murs sont en planches verticales gris-brun entre de lourdes poutres, avec une porte rouge carrée à l'avant.",
+			"Le balcon repose sur de gros poteaux, au niveau de l'étage supérieur.",
+			"Une deuxième porte rouge s'ouvre sur lui, sous un petit auvent à motif en zigzag, et des caisses et des jarres vertes sont rangées en dessous."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Un grand chariot en bois avec un toit arrondi, garé entre quatre groupes de pieux aiguisés.",
+			"Le toit est en planches rouge vif, et les côtés en dessous sont bleu foncé, peints de rubans blancs qui s'enroulent les uns autour des autres.",
+			"Un tissu vert sarcelle recouvre le milieu du toit, et un fanion vert pointu en pend de chaque côté.",
+			"Le chariot a un bas rebord de planches jaunâtres et quatre grandes roues à rayons.",
+			"À une extrémité, quelques marches montent à une porte ronde en bois, et une lanterne de fer brille en orange sur une poutre au-dessus.",
+			"À côté d'un des longs côtés se trouve une haute cage de barreaux de fer noirs, sa porte ouverte et vide.",
+			"Les pieux sont de gros poteaux à pointes pâles et à colliers de métal hérissés de pointes, et il y a un groupe à chaque coin du chariot.",
+			"Entre les pieux et le chariot se trouvent des caisses, un sac, un baquet d'eau bleu vif et un coffre au trésor fermé."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Une épaisse touffe de hautes herbes sauvages.",
+			"Les brins sont larges, pointus et légèrement courbes, vert foncé à la racine et vert clair à la pointe.",
+			"Ils poussent si serrés qu'on ne voit pas de terre entre eux, et ils penchent dans toutes les directions, les plus hauts se dressant au milieu."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"Une forge en pierre noire bordée d'or, en forme de L, avec une aile en travers à l'arrière et une qui avance sur la droite.",
+			"Une grosse tour à huit côtés se trouve sur l'aile de devant, et une haute flamme jaune et orange monte de son sommet ouvert.",
+			"De longues fentes étroites sur les côtés de la tour brillent en jaune, et autour du bas de la tour le toit est une grille noire à travers laquelle brille du feu.",
+			"À l'avant de cette aile, des marches montent à une large entrée éclairée d'une lumière orange.",
+			"Au-dessus de l'entrée se trouve une grande tête de dragon, avec des yeux orange étroits, un museau argenté pointé vers le bas, et un éventail de plaques d'or qui s'étale vers l'arrière depuis son front.",
+			"L'aile arrière a un toit arrondi en lourds bardeaux gris foncé, avec une rangée de fentes lumineuses.",
+			"Derrière la tour, une cheminée rouge foncé monte de ce toit, plus étroite vers le haut, avec des plaques d'or autour de son col, et un gros tuyau noir longe le toit devant elle.",
+			"De petites fenêtres à cadres d'or brillent en orange dans les murs."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Une énorme créature massive, avec le corps d'un ours et un bec court et sombre, debout sur ses pattes arrière dans un petit enclos.",
+			"Son pelage lisse est blanc sur la tête et les épaules et bleu clair sur les pattes, avec une large tache jaune doré sur le ventre.",
+			"La tête est ronde, avec une petite touffe sur le dessus, de petites oreilles rondes, et une touffe sombre et pointue qui pend à côté de chaque joue.",
+			"Elle a de grands yeux sombres et doux, avec un peu de jaune entre eux et le bec.",
+			"Ses bras sont longs et épais, avec des griffes sombres aux pattes, et ses jambes sont courtes.",
+			"Seuls les coins de l'enclos sont clôturés, avec de basses barres entre de gros poteaux de bois sculptés.",
+			"Dans un coin se trouve une auge en bois pleine de grandes feuilles vertes et de bâtons, et dans un autre se trouvent une auge d'eau bleu vif et un pot rond."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un bâtiment à deux étages avec un toit rouge très incliné, une tour de guet carrée qui traverse le toit, et une plateforme de bois surélevée le long d'un côté.",
+			"Les murs du bas sont en pierre blanche, et les murs du haut sont en planches jaunes entre de lourdes poutres.",
+			"Au sommet de la tour se trouve une plateforme ouverte avec une rambarde.",
+			"À l'avant, sous le faîte du toit, un bouclier rond de métal sombre est suspendu entre deux étroits fanions rouges.",
+			"Sous le bouclier, de larges marches montent à un porche ouvert plein de flacons bleus ronds avec des bouchons de liège.",
+			"La plateforme repose sur des poteaux, au niveau de l'étage supérieur, et beaucoup d'autres flacons sont rangés en dessous, à côté de deux hauts réservoirs bleus.",
+			{
+				"working=yes": "De la vapeur blanche s'échappe au bas des réservoirs."
+			},
+			"Une échelle rudimentaire va du sol à la plateforme, et une autre de la plateforme au sommet de la tour.",
+			{
+				"level=0": "Une caisse en bois et quelques flacons se trouvent sur la plateforme.",
+				"level=1": "Sur la plateforme, une arme lourde à longs canons vert sarcelle et à tuyau souple est appuyée sur une caisse, avec quelques flacons autour.",
+				"level=2": "Sur la plateforme, une arme lourde à longs canons vert sarcelle et à tuyau souple est appuyée sur une caisse, à côté d'un gros coffre en bois à bandes de fer."
+			},
+			"Du côté opposé du bâtiment, un gros tuyau bleu avec des colliers de laiton et un volant de vanne rouge longe le mur.",
+			{
+				"working=no": "Sous le tuyau se trouvent deux fenêtres étroites pointues en verre ambré.",
+				"working=yes": "Sous le tuyau, une lumière orange sort de deux fenêtres étroites pointues."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison en pierre blanche avec un toit bleu très incliné, et un énorme chaudron à gauche, dont le bord arrive presque au niveau du haut des murs.",
+			"Le chaudron est en métal sombre, d'un rouge terne et brillant en bas, et plein d'un liquide bleu vif qui bouillonne.",
+			{
+				"working=yes": "Une fine vapeur monte du liquide dans le chaudron."
+			},
+			"Sous le chaudron se trouve une fournaise de fer ronde, avec de la lumière rouge visible à travers ses grilles et un tuyau bleu qui va de son arrière jusque dans le sol.",
+			{
+				"working=yes": "De la vapeur blanche jaillit du tuyau derrière la fournaise."
+			},
+			"Un tuyau bleu plus gros sort de l'arrière du toit et se courbe jusqu'à l'arrière du chaudron, avec un volant de vanne rouge près de son extrémité.",
+			"Le toit est couvert d'ardoises moussues et s'évase vers l'extérieur en bas, avec de grosses poutres courbes le long des deux bords.",
+			"Au-dessus du sommet du toit est posée une énorme bûche creusée, basse du côté du chaudron et qui se relève à l'autre bout, où un poteau de bois la soutient.",
+			"À l'avant, des marches de pierre aux côtés lisses et courbes montent à une porte rouge, et trois tonneaux et un pot vert se trouvent à leur gauche.",
+			{
+				"working=no": "Dans les murs arrière et droit se trouvent des fenêtres pointues avec du verre ambré.",
+				"working=yes": "Une lumière orange sort des fenêtres pointues dans les murs arrière et droit."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maisonnette basse et rectangulaire en pierre, avec un toit plat en planches, et une courte tour accolée à l'arrière, surmontée d'un grand four en brique en forme de dôme.",
+			"Le four est construit en briques bleu-gris, et une haute cheminée de pierre avec un épais capuchon d'argile orange monte du haut du dôme.",
+			{
+				"working=yes": "Une fine fumée grise monte du capuchon d'argile."
+			},
+			"La tour sous le four est en pierre blanche et en bois, avec de nombreux côtés plats et un volant de vanne rouge à l'arrière.",
+			"Un gros tuyau bleu sort de l'avant du four, passe en travers du toit de la maisonnette et se courbe vers le bas à travers les planches, avec un autre volant de vanne rouge sur le dessus.",
+			"La maisonnette a des murs de pierre blanche et de gros poteaux de bois.",
+			"À l'avant se trouve une porte rouge, sous un petit auvent de tissu crème, jaune et vert.",
+			{
+				"working=no": "L'avant et l'arrière ont chacun une haute fenêtre pointue avec du verre ambré et des barreaux sombres et courbes.",
+				"working=yes": "Une lumière orange sort d'une haute fenêtre pointue à l'avant et d'une autre à l'arrière."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Une cour carrée en pierre avec une basse balustrade de pierre tout autour, un portail à l'avant, et une petite cabane à toit très incliné dans le coin arrière droit.",
+			"Le portail est fait de deux piliers, peints en bleu en bas, qui soutiennent un long bac de pierre plein d'eau bleu vif.",
+			"La cabane a des murs de pierre sombre et une arche ouverte tournée vers le portail.",
+			"Au-dessus de l'arche, une tête de grenouille sculptée dans une pierre vert pâle regarde depuis l'avant du toit, avec des paupières lourdes et sa large bouche ouverte.",
+			"Derrière la grenouille, le toit est couvert de bardeaux bleu profond sur lesquels pousse de la mousse vert-jaune, et un étroit canal d'eau bleue court tout en haut.",
+			"Un auvent de tissu orange et bleu ciel, à motifs de volutes, s'étend au-dessus de la cour depuis le côté gauche de la cabane.",
+			"Sur les pavés verdâtres de la cour se trouvent un énorme bloc de pierre grise avec une pioche posée dessus, et quelques masses sombres et lisses sur des planches de bois."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Un petit bâtiment en pierre bleu-gris foncé avec un toit bleu très incliné et une rangée de piliers sur le devant ouvert.",
+			"Le toit est couvert de grands bardeaux bleu profond aux bouts arrondis, et une clôture de fer noire à barreaux pointus court sur le dessus.",
+			"Un épais bord de cuivre monte à chaque extrémité du toit jusqu'à une pointe.",
+			"En bas de l'avant du toit se trouve un petit triangle de pierre encadré de cuivre, entre deux fines pointes de cuivre.",
+			"En dessous, des marches de pierre sombre montent vers les piliers, qui ont des bases de cuivre.",
+			"Derrière les piliers se trouvent des sacs empilés, un pot, un flacon bouché et un haut tonneau d'eau bleu vif.",
+			"Les deux extrémités du bâtiment sont ouvertes aussi, chacune avec un rideau rouge retroussé en haut, et une pelle est appuyée contre un coin de la façade.",
+			"Le mur arrière est en pierre pleine, et deux gros tuyaux bleus en sortent et se courbent vers le sol, chacun avec un volant de vanne rouge."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une halle en bois en forme de L avec des toits rouges très inclinés, décorée de têtes de serpent et de défenses sculptées.",
+			"Une aile va de l'avant vers l'arrière sur la droite, et l'autre part sur sa gauche.",
+			"Les deux toits sont couverts d'écailles pointues rouges et gris cendré, avec du vert-jaune qui apparaît entre elles.",
+			"À chaque extrémité du toit de l'aile droite, des planches sculptées se croisent au faîte et se terminent par deux têtes de serpent aux mâchoires ouvertes.",
+			"Le long du haut du toit de l'aile gauche se trouvent deux poutres de bois qui se courbent vers le haut à leurs extrémités extérieures.",
+			"De longues défenses pâles sortent de sous le toit le long du côté droit et de l'arrière.",
+			"Les poteaux d'angle sont sculptés sur toute leur surface et bordés de petites pointes blanches, et les murs entre eux sont en planches brunes et en plaques de plâtre blanc.",
+			"Une large rampe de planches monte vers l'extrémité avant ouverte de l'aile droite, sous une arche noire et courbe.",
+			"L'aile gauche a une porte rouge basse, avec une enseigne en bois suspendue près d'elle.",
+			{
+				"working=no": "Une grosse cheminée de métal bleu s'élève à l'arrière.",
+				"working=yes": "Une grosse cheminée de métal bleu s'élève à l'arrière, avec une fine fumée grise qui en sort."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un long bâtiment bas en pierre avec un toit bleu, et une tour à l'extrémité gauche avec une tête de grenouille géante sculptée dessus, au-dessus d'un petit bassin sur le toit.",
+			"La grenouille est en pierre pâle, placée sous une arche ronde au sommet de la tour, avec des yeux lourds à moitié fermés et sa large bouche ouverte.",
+			"Deux énormes cornes de pierre courbes sortent de l'arche, une de chaque côté.",
+			"Sous la tête, de la mousse vert foncé pend jusqu'au bassin, qui est limpide et bleu vif, avec une basse balustrade de pierre autour.",
+			"Le long toit à côté de la tour est couvert de bardeaux arrondis bleu vif, avec de la mousse vert-jaune le long des bords inférieurs.",
+			"Une bande de carreaux carrés bleu profond fait le tour de tout le bâtiment sous le toit et le bassin.",
+			"Sous la bande, la façade est ouverte entre des piliers de pierre carrés, avec des rideaux orange qui pendent à l'intérieur.",
+			"Des tonneaux, des caisses, des flacons et de grandes urnes de pierre se trouvent sur le sol dallé pâle.",
+			{
+				"working=no": "À l'extrémité droite, un bassin de pierre rempli d'eau bleu profond se trouve sous un bec sec.",
+				"working=yes": "À l'extrémité droite, une nappe d'eau bleue tombe d'un bec dans un bassin de pierre."
+			},
+			{
+				"working=no": "À l'arrière, un tuyau bleu avec un volant de vanne rouge se courbe vers le bas hors d'une niche en arc.",
+				"working=yes": "À l'arrière, un tuyau bleu avec un volant de vanne rouge se courbe vers le bas hors d'une niche en arc, avec un léger nuage de vapeur à côté."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maison en rondins avec un haut toit arrondi, et un second toit plus bas qui s'incline vers l'extérieur depuis son côté droit au-dessus d'une plateforme en planches.",
+			"La maison repose sur quatre troncs d'arbres entiers, un à chaque coin, avec de courts moignons pointus de branches et des racines étalées sur le sol.",
+			"D'énormes bûches brun-orange sont posées en travers du haut des troncs, avec leurs bouts pâles taillés en pointe.",
+			"Le toit principal repose sur ces bûches, couvert de couches de bardeaux de bois bruts, orange rouille en haut et pâles en bas, avec des sangles courbes de métal sombre par-dessus.",
+			{
+				"working=no": "Tout en haut se trouve un trou carré, d'où sort, immobile, une grande roue à pales de métal bleu et à pointes de bois aiguës.",
+				"working=yes": "Tout en haut se trouve un trou carré, d'où sort une grande roue à pales de métal bleu et à pointes de bois aiguës, qui tourne régulièrement, avec de l'eau bleu pâle qui coule dessus."
+			},
+			"À l'avant, entre deux des troncs, se trouve une petite porte ronde verte dans un épais anneau de bois.",
+			"Le toit latéral est une courbe creuse et lisse de bardeaux beiges, et un gros tuyau bleu avec un volant de vanne rouge en sort et y rentre.",
+			{
+				"working=yes": "De la vapeur blanche s'échappe du tuyau à côté du volant de vanne."
+			},
+			{
+				"working=no": "Sous le toit latéral, des roues de métal bleu à lattes de bois sont posées à plat au-dessus de la plateforme, immobiles.",
+				"working=yes": "Sous le toit latéral, des roues de métal bleu à lattes de bois sont posées à plat au-dessus de la plateforme, en train de tourner."
+			},
+			"Des rochers sombres et moussus et des fougères sont entassés à l'autre extrémité de la plateforme."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison basse en bois sous un seul toit arrondi qui descend en courbe jusqu'au sol à l'avant et à l'arrière.",
+			"Le toit est fait de grosses dalles de bois aux bords bruts, brun-orange au milieu et pâles vers les bouts.",
+			"Deux larges bandes de métal gris-vert passent par-dessus son milieu.",
+			"Au milieu de la façade, un petit porche sort à travers le toit, encadré par une arche de blocs bruts de couleur crème.",
+			"Dans le porche se trouve une porte ronde en planches vertes, avec de la mousse en bas et un épais anneau de bois brun autour.",
+			"Les extrémités gauche et droite de la maison sont des murs plats en planches jaunes, chacun avec une petite fenêtre ronde à barreaux.",
+			"Près de l'extrémité droite du toit se trouve une grosse cheminée de métal bleu avec un capuchon sombre et pointu.",
+			{
+				"working=yes": "De la fumée gris pâle sort de sous le capuchon de la cheminée."
+			},
+			"Sur toute la largeur de l'arrière, un gros tuyau bleu sort du toit et y rentre aussitôt, avec un volant de vanne rouge au milieu.",
+			{
+				"working=yes": "Un jet de vapeur blanche jaillit à une extrémité du tuyau."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Une grande halle carrée en bois avec un toit plat, et une maison plus petite posée dessus, vers l'arrière.",
+			"Le reste du toit plat est une terrasse de planches avec une basse rambarde.",
+			"La petite maison a un haut toit très incliné de bardeaux pointus qui se chevauchent, rouges et violet grisâtre.",
+			"Le haut de ce toit s'incurve vers le bas au milieu, et les poutres le long de ses bords s'enroulent vers l'extérieur à leurs bouts.",
+			"La halle en dessous a des murs de plâtre blanc et de planches rouges, encadrés de bois bleu-noir sur une base de pierre sombre, et ses poteaux d'angle sont garnis de petites pointes blanches.",
+			"Chaque mur latéral a une fenêtre sombre en forme de goutte.",
+			"À l'avant, de courts escaliers de bois montent des deux côtés à un porche surélevé et à une porte rouge.",
+			"Le long du bord extérieur du porche se trouvent deux gros poteaux noirs, reliés en haut par un panneau rouge courbe.",
+			"Une longue bannière rouge peinte de motifs blancs pointus pend de chaque poteau."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Une petite cabane de pierre avec un haut toit bleu très incliné, et sur sa gauche une fosse ouverte d'argile mouillée brun-rouge avec une basse balustrade de pierre autour.",
+			"La cabane et la balustrade reposent sur de courts piliers, avec la même argile rouge en dessous.",
+			"Le toit est plus haut que la pièce en dessous, et à chaque extrémité deux grosses poutres de pierre s'appuient l'une contre l'autre pour former une pointe.",
+			"Ses bardeaux sont bleu vif en haut, avec de plus en plus de mousse vert-jaune par-dessus vers le bas, et une étroite bande d'eau bleue court le long du faîte.",
+			"La pièce a des murs de pierre grise, avec de larges arches à l'avant et à l'arrière.",
+			"Sur son sol de pierre vert pâle se trouvent des tonneaux pleins d'eau bleue, de grands pots verts et des caisses empilées.",
+			"Un chemin de pierre avec des poteaux à chapeau carré longe l'avant de la cabane et de la fosse.",
+			"Au-dessus de la fosse, une bande de tissu crème, jaune et vert pend entre des tiges de bois courbées qui sortent du côté de la cabane."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison violette, blanche et dorée, avec un toit très incliné, une façade arrondie, et du tissu aux couleurs vives qui pend à l'extérieur à gauche.",
+			"Le toit est violet, et le long de son sommet est posé un gros cylindre de laiton, croisé par un plus court, avec des gemmes bleues serties dans les bouts.",
+			"Le milieu du mur de devant s'incurve vers l'extérieur en demi-cercle, avec une entrée étroite pointue et un dôme de vitrail bleu, violet et vert citron au-dessus.",
+			"Les murs sont blancs avec une bande vert sarcelle pâle, et des tubes bleu foncé les entourent juste sous le toit.",
+			{
+				"storm=no": "Sur le côté gauche, un auvent violet est replié près du mur sur des bras de laiton courbes, au-dessus d'une pile de sacs, de caisses et d'un tonneau, avec un rouleau de tissu violet dessus.",
+				"storm=yes": "Sur le côté gauche, un auvent violet s'étend loin sur des bras de laiton articulés, au-dessus d'une pile de sacs, de caisses et d'un tonneau, avec un rouleau de tissu violet dessus."
+			},
+			"Autour de la pile, des pièces de tissu violet et bleu pendent à des cordes attachées entre des poteaux de bois.",
+			"À l'arrière se trouvent deux fenêtres étroites et sombres, et une haute cheminée de métal bleu avec un capuchon pointu sort de l'arrière du toit.",
+			{
+				"working=yes": "De la fumée gris pâle monte de la cheminée."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maisonnette en bois à toit vert arrondi et ossature de branches tordues, avec une longue aile principale et une aile plus courte qui avance à l'avant.",
+			"Une large bande de pierre vert pâle, sculptée de cercles et de losanges, court le long du haut du toit de chaque aile, et des bardeaux vert vif en forme de feuilles couvrent les côtés.",
+			"Au sommet, là où les deux ailes se rejoignent, se trouve un grand cristal bleu pointu en forme de goutte.",
+			"Des branches noueuses courent le long de chaque bord des toits et s'enroulent vers le haut aux coins, et les deux plus hautes, aux deux extrémités de l'aile principale, portent des boules bleues brillantes.",
+			"Une fine cheminée de métal bleu avec un capuchon noir et pointu sort de l'arrière du toit.",
+			{
+				"working=yes": "De la fumée gris pâle sort de sous le capuchon de la cheminée."
+			},
+			"Les murs sont en bois gris-vert pâle entre des troncs tordus, sur une base de pierre sculptée de vignes sinueuses.",
+			{
+				"working=no": "Les côtés et l'arrière ont des fenêtres pointues en verre bleu à motifs.",
+				"working=yes": "Une lumière turquoise vif sort des fenêtres pointues sur les côtés et à l'arrière."
+			},
+			"La porte de devant est une petite arche pointue avec des barreaux pâles, dans l'extrémité de l'aile plus courte, avec un long fanion vert de chaque côté.",
+			"Dans l'angle entre les ailes se trouve une petite plateforme en planches avec un tissu vert vif tendu au-dessus, où du tissu orange pend au-dessus de sacs, de caisses et de jarres."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une longue maison basse en pierre blanche et en bois, la moitié gauche sous un toit bleu très incliné et la moitié droite plate sur le dessus.",
+			"Le toit très incliné est couvert d'ardoises moussues et s'évase vers l'extérieur en bas, avec de grosses poutres courbes le long des deux bords.",
+			"À son extrémité gauche se trouve une haute cheminée de métal bleu avec un capuchon sombre et pointu.",
+			"La moitié plate est recouverte de planches et a un bord de bois surélevé, avec des sacs et des caisses entassés autour d'une seconde cheminée à large sommet.",
+			{
+				"working=yes": "De la fumée grise monte des deux cheminées."
+			},
+			"À l'avant, sous le toit très incliné, des marches de pierre aux côtés lisses et courbes montent à une porte rouge.",
+			"À gauche des marches se trouvent un tonneau d'eau bleu vif et un pot bleu plein de tiges sèches couleur paille, sous une enseigne de bois suspendue.",
+			{
+				"working=no": "Les fenêtres pointues dans les murs ont du verre ambré et des barreaux sombres qui se ramifient.",
+				"working=yes": "Une lumière orange sort des fenêtres pointues dans les murs."
+			},
+			"Contre le mur de l'extrémité droite, un petit toit de planches vert vif couvre d'autres tonneaux, jarres et sacs, derrière une simple clôture à barreaux.",
+			"Toute la maison repose sur de basses arches de pierre sombre."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un atelier blanc avec un toit violet très incliné au milieu et, de chaque côté, une bande de vitrail plus basse et courbe.",
+			"Tout en haut est posé un long cylindre de laiton, avec une gemme bleue ronde à chaque bout.",
+			"Les pentes violettes descendent raide depuis le cylindre, et en dessous les deux bandes de verre bombent vers l'extérieur, en bleu, violet et vert citron.",
+			"Des tubes bleus font tout le tour du bord inférieur du toit.",
+			"Le plâtre blanc des murs est parti par endroits et laisse voir les briques, et les coins ont des piliers violets et dorés.",
+			"La porte de devant est une arche étroite pointue, et de fines fenêtres sombres encadrées de laiton sont percées dans les murs arrière et gauche.",
+			"Sur le côté gauche, une haute cheminée de métal bleu avec un capuchon pointu sort du bord du toit.",
+			{
+				"working=yes": "De la fumée gris pâle sort de sous le capuchon de la cheminée."
+			},
+			{
+				"working=no": "Contre le mur droit se trouve un groupe de grandes roues de métal bleu à dents de bois, certaines debout et une couchée à plat, toutes immobiles, à côté d'un tuyau bleu coudé.",
+				"working=yes": "Contre le mur droit se trouve un groupe de grandes roues de métal bleu à dents de bois, certaines debout et une couchée à plat, toutes en train de tourner, à côté d'un tuyau bleu coudé."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un hangar en bois bas et de construction grossière, avec un toit plat en planches et un devant ouvert.",
+			"Deux grosses poutres sombres, légèrement courbes, courent le long des bords avant et arrière du toit.",
+			{
+				"working=no": "À l'extrémité droite du toit se trouve une ouverture, d'où sort, immobile, la moitié supérieure d'une grande roue de bois à larges lattes.",
+				"working=yes": "À l'extrémité droite du toit se trouve une ouverture, d'où sort la moitié supérieure d'une grande roue de bois à larges lattes, qui tourne régulièrement, avec de l'eau bleu pâle qui l'éclabousse."
+			},
+			"Les murs sont en planches jaunes avec des panneaux verts près du sol, et de gros poteaux d'angle reposent sur des blocs de pierre grise.",
+			"Un auvent de tissu crème et jaune, avec une bande vert vif au milieu, pend au-dessus du devant ouvert.",
+			"Devant l'auvent se trouve une table de bois à épais plateau, avec un maillet et un petit baquet dessus.",
+			"Des pots verts ronds avec une bande bleue se trouvent sous l'auvent et autour du coin droit, à côté de caisses empilées et de deux gros tonneaux."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une halle en bois avec des toits verts arrondis et deux ailes : une aile principale avec des murs, qui va de l'avant vers l'arrière, et une aile latérale à droite, ouverte sur des poteaux au-dessus de grands réservoirs de métal.",
+			"Une bande de pierre vert pâle, sculptée de cercles et de feuilles, court le long du haut de chaque toit, au-dessus de bardeaux verts en forme de feuilles.",
+			"Un dôme de laiton brillant se trouve là où les deux toits se rejoignent, et des branches tordues s'enroulent vers le haut depuis les coins des toits.",
+			"Une cheminée de métal bleu avec un capuchon noir et pointu sort du côté gauche du toit principal.",
+			{
+				"working=yes": "De la fumée grise monte de la cheminée."
+			},
+			"Les murs de l'aile principale sont en bois pâle aux veines tourbillonnantes, entre des troncs d'arbres noueux.",
+			{
+				"working=no": "Les petites fenêtres pointues ont du verre bleu et violet à motifs.",
+				"working=yes": "Une lumière turquoise vif sort des petites fenêtres pointues."
+			},
+			"Des tiges tordues avec des bourgeons bleu vif se trouvent de chaque côté de l'étroite porte de devant pointue.",
+			"Haut sur le mur arrière se trouve un grand panneau de verre violet et bleu, avec des barreaux sombres qui se ramifient vers le haut.",
+			"À l'extrémité de l'aile latérale, une tête de renard sculptée regarde depuis sous le toit, avec un nez pointu et de longues oreilles.",
+			"Sous cette aile se trouve un réservoir de métal couché sur le côté, décoré de visages de grenouille en laiton aux yeux bleus, et à côté se trouve une grosse chaudière bleue verticale avec un volant de vanne rouge.",
+			{
+				"working=yes": "De la vapeur blanche jaillit d'un tuyau coudé à l'extrémité arrière du réservoir."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison en bois avec un toit vert arrondi, et une grande poutre courbe qui monte à chaque extrémité du toit.",
+			"Les deux poutres se courbent vers l'extérieur et vers le haut, puis se rapprochent l'une de l'autre à leurs bouts.",
+			"Une bande de pierre pâle sculptée court le long du haut du toit, au-dessus de bardeaux vert vif en forme de feuilles.",
+			"À chaque extrémité de la maison, le mur sous le toit est un réseau sombre de racines avec des ovales bleus luisants incrustés, un grand et les autres petits.",
+			"Des grappes de fins pétales bleu ciel pendent sous ces réseaux.",
+			"Les murs du bas sont en bois pâle entre des troncs d'arbres tordus, et une tige tordue avec un bourgeon bleu enroulé est appuyée contre chaque coin de la façade.",
+			{
+				"working=no": "Des fenêtres pointues en verre bleu et violet sont percées dans les murs avant et arrière.",
+				"working=yes": "Une lumière turquoise vif sort des fenêtres pointues dans les murs avant et arrière."
+			},
+			"Au-dessus de la fenêtre de devant, à gauche, un petit pignon pointu sort du toit, rempli d'un autre réseau d'ovales bleus.",
+			"À droite de cette fenêtre, des marches de pierre aux côtés lisses et courbes montent sous le toit jusqu'à une porte sombre sculptée, avec un panier de champignons pâles à côté."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un petit carré de terre brun-rouge en sillons irréguliers, avec des bords émiettés et quelques cailloux pâles.",
+			{
+				"crop=none": "Rien ne pousse dans le champ.",
+				"crop=planted&plant=Swamp Wheat": "Quatre jeunes pousses basses poussent dans le champ, avec des feuilles dentelées jaune paille pâle.",
+				"crop=ready&plant=Swamp Wheat": "De épaisses touffes de hautes feuilles brunes dentelées remplissent le champ, avec de fins épis dorés qui dépassent au-dessus.",
+				"crop=planted&plant=Berries": "Quatre jeunes pousses basses poussent dans le champ, avec des feuilles dentelées jaune-vert sur les bords et bleu-vert au milieu.",
+				"crop=ready&plant=Berries": "Un buisson vert, rond et ébouriffé pousse au milieu du champ, avec des grappes de baies rouges brillantes sur toute sa surface.",
+				"crop=planted&plant=Crystal Tree": "Quatre petites plantes basses poussent dans le champ, chacune avec des feuilles gris-vert autour d'un amas de cristaux bleu vif.",
+				"crop=ready&plant=Crystal Tree": "Un petit arbre tordu pousse dans le champ, avec un tronc brun aux racines et bleu pâle au-dessus, des cristaux bleus pointus tout le long de ses branches et quelques feuilles bleu pâle en lambeaux.",
+				"crop=planted&plant=Flax": "Quatre jeunes pousses basses poussent dans le champ, avec des feuilles lisses bleu-vert bordées de blanc.",
+				"crop=ready&plant=Flax": "De hautes tiges vertes se tiennent serrées dans le champ, surmontées de nombreuses fleurs bleues douces, chacune à cinq pétales.",
+				"crop=planted&plant=Herbs": "Quatre jeunes pousses basses, aux feuilles larges, lisses et d'un vert uni, couvrent presque le champ.",
+				"crop=ready&plant=Herbs": "De épaisses tiges vertes sortent du champ et se courbent au sommet, et de chacune pend une grande fleur violette en forme de cloche.",
+				"crop=planted&plant=Maggots": "Des enveloppes creuses et courbes sont éparpillées sur le champ, avec des anneaux crème et bruns, chacune se terminant en pointe.",
+				"crop=ready&plant=Maggots": "De grosses larves pâles sont enroulées sur le champ, avec des corps annelés et luisants, crème à une extrémité et gris à l'autre.",
+				"crop=planted&plant=Roots": "Quatre jeunes pousses basses poussent dans le champ, avec des feuilles vertes en lambeaux près du sol et de longues lames fines qui s'arquent au-dessus d'elles.",
+				"crop=ready&plant=Roots": "D'épaisses racines jaune pâle sortent du champ, tordues les unes autour des autres, avec de longues pointes fines et recourbées.",
+				"crop=planted&plant=Moss Broccoli": "Quatre jeunes pousses basses poussent dans le champ, avec des feuilles bleu-vert foncé au milieu et jaune-vert sur les bords.",
+				"crop=ready&plant=Moss Broccoli": "Un gros tas de boules vertes ridées pousse sur le champ, avec des feuilles rondes et plates étalées en dessous.",
+				"crop=planted&plant=Mushrooms": "De nombreux minuscules champignons couvrent le champ, avec des pieds de couleur crème et des chapeaux tachetés de brun foncé et d'orange.",
+				"crop=ready&plant=Mushrooms": "Un groupe de gros champignons se trouve dans le champ, avec des pieds côtelés de couleur crème et de larges chapeaux tachetés de brun foncé et d'orange.",
+				"crop=planted&plant=Resin Tree": "Quatre petites plantes basses poussent dans le champ, avec des feuilles bleu-vert bordées de blanc, et quelques brindilles brunes nues et fourchues dépassent derrière elles.",
+				"crop=ready&plant=Resin Tree": "Un petit sapin en forme de cône se trouve dans le champ, avec ses branches vertes en couches irrégulières.",
+				"crop=planted&plant=Salt Plant": "Quatre petites plantes raides poussent dans le champ, avec des feuilles pointues gris foncé au milieu et blanches sur les bords.",
+				"crop=ready&plant=Salt Plant": "De denses touffes de pointes d'un blanc crayeux, à bouts émoussés, poussent dans le champ."
+			},
+			{
+				"plowed=yes": "De petites étoiles dorées à quatre pointes scintillent au-dessus de la terre."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un hall blanc, long et bas, aux angles arrondis, ouvert au ciel au milieu et en partie couvert par un grand auvent violet.",
+			"L'auvent est un demi-cercle de tissu qui s'étend vers l'avant à partir d'une colonne bleue à l'arrière, sur de longues nervures de laiton pointues.",
+			"Sous l'auvent, un sol de planches de bois apparaît à travers l'ouverture du toit.",
+			"Autour de cette ouverture, le toit est en planches violettes aux deux extrémités, avec une rangée arrondie de vitraux le long de l'avant et de l'arrière, en bleu, violet et vert vif.",
+			"Une large gouttière de laiton, où sont posés des tuyaux bleus, fait le tour du bas du toit, au-dessus de murs blancs lisses avec une bande de bleu sarcelle le long du haut.",
+			{
+				"storm=no": "Dans le mur de devant, il y a cinq portes ouvertes alignées, avec au-dessus un store violet replié contre le mur sur des bras de laiton courbés.",
+				"storm=yes": "Dans le mur de devant, il y a cinq portes ouvertes alignées, sous un store violet déployé loin vers l'avant sur des bras de laiton."
+			},
+			"Un cyprès vert pointu dans un pot de pierre se trouve à chaque extrémité de la façade, et chaque mur latéral a un grand panneau de vitraux."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite cabane en bois avec un toit vert et une façade ouverte, avec un gros chaudron à droite et une haute cheminée au coin arrière gauche.",
+			"Le toit est plat, fait de planches vert vif, avec des bandes de fer noires le long des bords avant et arrière.",
+			"La façade est encadrée par deux gros poteaux courbes qui penchent vers l'extérieur en bas, avec un tissu vert foncé tendu entre eux.",
+			"Sur le sol de planches à l'intérieur se trouvent un banc grossier fait d'une bûche fendue et quelques marmites en métal.",
+			"Les autres murs sont en planches jaunes avec des panneaux verts près du sol.",
+			"Le chaudron est en métal foncé, avec un couvercle, d'un rouge terne et lumineux en bas, et il repose sur une fournaise ronde en fer, avec une lumière rouge qui passe à travers les grilles.",
+			"La cheminée est une colonne de métal bleu, beaucoup plus haute que la cabane, avec un chapeau foncé et pointu.",
+			{
+				"working=yes": "Une fumée gris pâle sort de sous le chapeau de la cheminée."
+			},
+			"Un tuyau bleu avec un volant de vanne rouge passe sur le sol derrière la cabane, jusqu'au bas de la cheminée."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un atelier en pierre sur plusieurs niveaux, avec une haute salle à gauche sous un toit courbe, une terrasse basse à l'avant à droite et une terrasse plus haute derrière celle-ci.",
+			"Des marches de pierre montent vers la terrasse basse, où quelques caisses se trouvent près d'une porte rouge.",
+			"La porte donne sur le rez-de-chaussée, dont les murs de pierre blanche sont encadrés de gros bois, et la terrasse haute est son toit plat.",
+			"Sur la terrasse haute se trouvent un four en briques en forme de dôme plein de braises rouges et deux bacs d'eau bleue.",
+			{
+				"working=no": "Un lourd marteau à tête de métal carrée pend immobile au-dessus d'une enclume noire sur la terrasse haute, au bout d'un bras relié à un grand volant d'inertie rond.",
+				"working=yes": "Un lourd marteau à tête de métal carrée frappe de haut en bas au-dessus d'une enclume noire sur la terrasse haute, entraîné par un grand volant d'inertie rond."
+			},
+			"Le volant est monté sur le côté de la haute salle, dont le toit est rouge au milieu et gris-blanc sur les bords, avec une courte cheminée au sommet.",
+			{
+				"working=yes": "Une fumée grise et fine monte de la cheminée du four et de la courte cheminée de la haute salle."
+			},
+			{
+				"working=no": "De grandes roues bleues à courtes pales de bois sont immobiles devant la haute salle, derrière elle et sous le bord de la terrasse haute.",
+				"working=yes": "De grandes roues bleues à courtes pales de bois tournent devant la haute salle, derrière elle et sous le bord de la terrasse haute."
+			},
+			{
+				"working=no": "Près du sol, un gros tuyau bleu avec un volant de vanne rouge sort du mur de devant et y rentre en se courbant.",
+				"working=yes": "Près du sol, un gros tuyau bleu avec un volant de vanne rouge sort du mur de devant et y rentre en se courbant, en crachant de la vapeur blanche."
+			},
+			"Des fenêtres pointues avec du verre ambre sont percées dans les côtés et à l'arrière."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Un chariot couvert avec un toit arrondi en écailles de poisson brillantes, un auvent le long d'un côté et des poissons suspendus tout autour.",
+			"Les écailles sont grandes, bleues et turquoise, et elles se chevauchent entre des nervures de bois arquées.",
+			"L'auvent est fait des mêmes écailles, tendu jusqu'à deux hauts poteaux, avec un bord déchiré.",
+			"Des poissons jaunes et bleus pendent en rangée à une corde sous l'auvent, et en dessous se trouvent un tonneau plein d'autres poissons, quelques caisses et un petit pot.",
+			"À l'un des poteaux pend un énorme poisson, suspendu par sa mâchoire ouverte, presque aussi haut que le chariot, avec un dos orange vif et un ventre blanc.",
+			"Sous sa queue, un poisson plus petit est posé sur une table basse en bois.",
+			"Une ancre, une canne à pêche et de longs harpons sont accrochés à ce bout du chariot.",
+			"Une autre rangée de poissons pend le long du côté opposé, au-dessus des roues à rayons."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Un temple rond et ouvert en pierre pâle verdâtre, avec un grand feu qui brûle au milieu.",
+			"Sa base est un ensemble de larges marches circulaires, sur lesquelles se dresse un cercle de gros piliers sans ornement.",
+			"Un lourd anneau de pierre, à gradins de la même façon, repose sur le haut des piliers.",
+			"Les piliers sont gris-vert, striés de violet.",
+			"Au milieu du sol entre eux se trouve une fosse ronde peu profonde, aux côtés dorés et au fond sombre, ornée de lignes courbes de cuivre.",
+			"Un bassin rond en pierre est placé dans la fosse, et de hautes flammes jaunes et orange en sortent, avec des étincelles et un peu de fumée noire.",
+			"Il n'y a pas de toit au-dessus du feu, seulement une large ouverture ronde dans l'anneau de pierre, bordée d'or terne et entourée sur son bord d'une basse balustrade de pierre.",
+			"Une lumière orange venant du feu brille entre les piliers."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison de pierre blanche avec un toit bleu très incliné, et un énorme chaudron à gauche, dont le bord arrive presque au niveau du haut des murs.",
+			"Le chaudron est en métal foncé, d'un rouge terne et lumineux en bas, et plein d'un liquide bleu vif qui bouillonne.",
+			{
+				"working=yes": "Une fine vapeur monte du liquide dans le chaudron."
+			},
+			"Sous le chaudron se trouve une fournaise ronde en fer, avec une lumière rouge qui passe à travers ses grilles et un tuyau bleu qui part de son arrière et entre dans le sol.",
+			{
+				"working=yes": "De la vapeur blanche jaillit du tuyau derrière la fournaise."
+			},
+			"Un tuyau bleu plus gros sort de l'arrière du toit et se courbe jusqu'à l'arrière du chaudron, avec un volant de vanne rouge près de son bout.",
+			"Le toit est couvert d'ardoises moussues et s'évase vers l'extérieur en bas, avec de grosses poutres courbes le long des deux bords.",
+			"Au-dessus du haut du toit est posée une énorme bûche creusée, basse du côté du chaudron et qui monte en courbe à l'autre bout, où un poteau de bois la soutient.",
+			"À l'avant, des marches de pierre aux côtés lisses et courbes montent vers une porte rouge, et trois tonneaux et un pot vert se trouvent à gauche des marches.",
+			{
+				"working=no": "Dans les murs arrière et droit se trouvent des fenêtres pointues avec du verre ambre.",
+				"working=yes": "Une lumière orange brille à travers les fenêtres pointues des murs arrière et droit."
+			},
+			"De fines traînées pâles de lumière bleue montent dans l'air autour de la maison, et de minuscules étincelles bleues flottent entre elles."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison basse en bois sous un seul toit arrondi qui descend en courbe jusqu'au sol à l'avant et à l'arrière.",
+			"Le toit est fait de grosses plaques de bois aux bords irréguliers, brun-orange au milieu et pâles vers les extrémités.",
+			"Deux larges bandes de métal gris-vert passent sur le milieu du toit.",
+			"Au milieu de la façade, un petit porche traverse le toit, encadré par une arche de blocs bruts de couleur crème.",
+			"À l'intérieur du porche se trouve une porte ronde en planches vertes, avec de la mousse le long du bas et un épais anneau de bois brun autour.",
+			"Les extrémités gauche et droite de la maison sont des murs plats en planches jaunes, chacun avec une petite fenêtre ronde à barreaux.",
+			"Près de l'extrémité droite du toit se trouve une épaisse cheminée de métal bleu avec un chapeau foncé et pointu.",
+			{
+				"working=yes": "Une fumée gris pâle sort de sous le chapeau de la cheminée."
+			},
+			"À l'arrière, un gros tuyau bleu sort du toit et y rentre tout droit, avec un volant de vanne rouge au milieu.",
+			{
+				"working=yes": "Un jet de vapeur blanche jaillit à une extrémité du tuyau."
+			},
+			"De hautes traînées pâles de lumière bleue montent dans l'air autour de la maison, et des étincelles bleu vif flottent entre elles."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un atelier carré aux murs blancs bas et à un grand toit en trois bandes : un haut pignon violet au milieu, et une bande arrondie de vitraux de chaque côté.",
+			"Un gros tube de laiton se trouve le long du haut du pignon, avec un bouton rond en verre bleu à chaque bout.",
+			"Le verre des côtés descend en courbe entre des nervures de laiton, selon un motif de bleu, de violet et de vert citron.",
+			"Au bas du toit, un tuyau bleu à colliers de laiton fait le tour de tout le bâtiment.",
+			"Une haute cheminée bleue avec un chapeau pointu se trouve au coin arrière gauche du toit.",
+			{
+				"working=yes": "Une fumée gris pâle sort de sous le chapeau de la cheminée."
+			},
+			"Les murs en dessous sont en plâtre usé, avec une bordure bleu sarcelle délavée le long du haut.",
+			"Au milieu de la façade se trouve une porte étroite à sommet pointu.",
+			{
+				"working=no": "Contre le mur de droite, de lourdes roues dentées sont immobiles entre une pile de caisses et un tuyau bleu coudé.",
+				"working=yes": "Contre le mur de droite, de lourdes roues dentées tournent entre une pile de caisses et un tuyau bleu coudé."
+			},
+			"De fins filets pâles de lumière bleue flottent autour du bâtiment, et de minuscules étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Une petite maisonnette en pierre pâle sculptée, avec des troncs d'arbre tordus pour poteaux d'angle et un haut toit vert arrondi.",
+			"La poutre de bois le long du haut du toit dépasse aux deux bouts, et chaque bout se courbe vers le haut en un long crochet.",
+			"Juste sous la poutre, le toit est en pierre pâle sculptée de vignes, et en dessous il est couvert de grandes tuiles vert vif en forme de feuilles.",
+			"Un toit pointu plus petit est tourné vers l'avant sur la moitié gauche de la façade.",
+			"Du bois sombre et noueux remplit l'espace sous ce toit et sous les deux bouts du toit principal, avec des pierres bleues lisses et ovales incrustées dedans.",
+			"De grandes feuilles bleues transparentes, aux fines nervures, pendent sous chaque bout du toit principal.",
+			"Les fenêtres sont pointues en haut, avec du verre bleu et argenté.",
+			"Sur la moitié droite de la façade, des marches de pierre blanche montent sous le toit jusqu'à une porte sombre.",
+			"Une pierre turquoise sculptée d'une spirale est fixée à chaque poteau d'angle de la façade.",
+			"De fins filets pâles de lumière bleue flottent autour du bâtiment, et de minuscules étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"Un pavillon en bois en forme de lettre L, avec des toits rouges très inclinés.",
+			"La partie longue est la salle principale, qui s'étend sur l'arrière, et la partie courte avance sur la gauche et contient l'entrée.",
+			"Le haut du toit de la salle s'abaisse au milieu, et à ses deux bouts les planches de rive se croisent et se terminent par des têtes de serpent sculptées.",
+			"De grosses poutres de bois courent le long du haut du plus petit toit au-dessus de l'entrée et se courbent vers le haut.",
+			"Les deux toits sont couverts de bardeaux pointus qui se chevauchent, rouge vif près du haut et rose grisâtre plus bas, avec du jaune-vert entre les deux.",
+			"Les murs sont en plâtre blanc en haut et en planches rouges en bas, et les poteaux d'angle sont enveloppés de lourde pierre sombre.",
+			"À l'avant de la partie d'entrée se trouve une porte rouge large et basse sous une lourde poutre de bois, et une enseigne en forme d'écu pend au-dessus.",
+			"À droite de l'entrée, la salle n'a pas de murs, seulement des poteaux.",
+			"Sous son toit à cet endroit, des peaux rouges pendent à des cordes entre des perches, à côté de caisses, de sacs, d'un pot bleu et d'un tonneau d'eau bleu vif.",
+			"De fins filets pâles de lumière bleue flottent autour du bâtiment, et de minuscules étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une haute tour étroite avec trois roues à eau en bois l'une au-dessus de l'autre sur son côté droit, et une aile basse à toit plat sur son côté gauche.",
+			"Au sommet de la tour, une longue auge de bois courbe descend de gauche à droite et se termine juste au-dessus de la roue la plus haute.",
+			"La roue du haut est plus haute qu'une porte, celle en dessous est plus petite, et la plus basse a à peu près la taille d'un tonneau.",
+			{
+				"working=no": "Aucune des roues ne bouge.",
+				"working=yes": "Les trois roues tournent, et de l'eau bleu pâle ruisselle sur elles."
+			},
+			"L'étage du haut de la tour est en planches brunes, et les étages du dessous sont en blocs de pierre blanche entre de gros bois.",
+			{
+				"working=no": "Les quelques fenêtres sont petites et pointues en haut, avec du verre ambre.",
+				"working=yes": "Les quelques fenêtres sont petites et pointues en haut, et une lumière orange vif en sort."
+			},
+			"À l'avant de la tour, des marches de pierre montent vers une porte rouge, sous un auvent jaune et vert.",
+			"Le toit de l'aile est une terrasse avec une balustrade, où un tas de sacs se trouve sous un second auvent.",
+			"Une échelle tordue est appuyée contre l'avant de l'aile, avec des caisses et un tonneau ouvert d'eau bleu vif au pied.",
+			"Tout le bâtiment repose sur de basses arches de pierre.",
+			"De fins filets pâles de lumière bleue flottent autour du bâtiment, et de minuscules étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un petit bâtiment à deux étages en pierre brute gris foncé avec un toit bleu très incliné, et une énorme cheminée de cuivre au coin avant droit.",
+			"La cheminée est plus haute que le bâtiment et faite de plaques de cuivre qui se chevauchent, avec une bouche dorée en forme d'étoile au sommet et un cercle de fentes autour de sa base, rouges et lumineuses à l'intérieur.",
+			"À gauche de la cheminée se trouve un porche bas, avec une porte étroite rouge foncé dans un cadre doré ondulé.",
+			"La salle principale s'élève derrière le porche, sous un toit de bardeaux bleu foncé.",
+			"Une large bordure de cuivre encadre le toit à l'avant et à l'arrière, pointue en haut, avec de grands crochets qui dépassent sur les côtés, et de fines flèches de cuivre se trouvent aux angles.",
+			"Une chaudière ronde en cuivre sort de l'avant de la salle, au-dessus du porche, avec un évent pointu à son extrémité.",
+			{
+				"working=yes": "De la fumée grise monte de l'énorme cheminée, de l'évent de la chaudière et d'un second évent sur le côté droit du toit."
+			},
+			"Les fenêtres de la salle sont petites et pointues en haut, avec du verre rouge vif.",
+			"Le long du côté droit de la salle, derrière la cheminée, se trouve une terrasse surélevée avec des balustrades dorées courbes, où le feu se voit à travers les fentes d'un petit poêle en forme de dôme.",
+			{
+				"working=yes": "De la vapeur blanche sort en bouffées du haut du poêle."
+			},
+			"De fins filets pâles de lumière bleue flottent autour du bâtiment, et de minuscules étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Un chariot en bois avec un toit arrondi en tissu vert vif, avec un auvent et une zone de travail d'un côté et des caisses de plantes de l'autre.",
+			"Le tissu est posé sur des arches de bois et est marqué de losanges jaunes.",
+			"L'auvent est fait de deux longues bandes du même tissu, qui s'avancent vers deux hauts poteaux, et le bout de chaque bande est roulé et attaché.",
+			"Sur le sol en dessous se trouvent une table basse avec une faucille dessus, un banc, une pelle, un pot bleu d'herbe sèche et une caisse de racines tordues.",
+			"De l'autre côté, deux rangées de caisses sont fixées au chariot, remplies de plantes feuillues bleu-vert et de tiges brunes sèches.",
+			"À un bout du chariot, une rampe de planches descend jusqu'au sol, sous une plus petite bâche verte d'où pendent de fines bandes de tissu.",
+			"Une basse clôture longe le côté des caisses de plantes et fait le tour de l'autre bout."
+		]
+	},
+	"Forum": {
+		"text": [
+			"Un bâtiment de pierre en forme de fer à cheval, ouvert à l'avant, avec une haute fontaine ronde dans la cour à l'intérieur de la courbe.",
+			"Le toit du bâtiment est d'un bleu profond et vif avec des taches de mousse jaune-vert, et un canal d'eau bleu vif en fait tout le tour du bord.",
+			"Une rangée courbe d'arches de pierre pâle se trouve le long du haut du toit.",
+			"La fontaine est un bassin rond en pierre avec une basse balustrade, soutenu à la hauteur du bord du toit par un cercle de piliers, en partie peints en bleu.",
+			"De l'eau bleu pâle tourbillonne dans le bassin, et il y a un second bassin en dessous, entre les piliers.",
+			"Le sol à l'avant ouvert est pavé de pierre pâle, avec un cyprès mince et pointu dans un pot de chaque côté.",
+			"À chaque bout du fer à cheval, quelques marches montent vers une arcade garnie de mousse verte.",
+			"À l'arrière, le mur courbe est en pierre brune avec une rangée d'arches murées."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une petite maisonnette carrée avec un toit arrondi couvert de grandes feuilles vertes.",
+			"Le toit est en deux moitiés qui se rejoignent à angle droit, l'une qui descend sur le mur de devant et l'autre sur le mur de côté.",
+			"Les feuilles se chevauchent en rangées, le haut du toit est en pierre pâle argentée, et des poutres brun cuivré s'arquent au-dessus des bords.",
+			{
+				"level=0": "Dans le pan de côté du toit, il y a un trou dans les feuilles, avec un enchevêtrement de racines et des ovales de verre bleu entre elles.",
+				"level=1": "Dans le pan de côté du toit, il y a un trou dans les feuilles, avec un enchevêtrement de racines et des ovales de verre bleu entre elles, et dans le pan de devant il y a une lucarne pointue avec des barreaux pâles et ramifiés.",
+				"level=2": "Deux lucarnes pointues sortent du toit, une dans le pan de devant avec des barreaux pâles et ramifiés, et une plus haute dans le pan de côté avec des vitraux bleus et violets."
+			},
+			"Les poteaux d'angle de la maisonnette sont des troncs d'arbre tordus, posés sur une base de pierre gris-vert sculptée de vignes tressées et d'ovales bleus.",
+			"Entre les poteaux, les murs sont bleu sarcelle doux, peints de lignes en spirale.",
+			"L'étroite porte de devant est gris-violet, sous un auvent pointu, avec une petite vitre en forme de losange.",
+			"Les deux autres murs, aux bouts du toit, ont des vitraux bleus et violets, avec deux fenêtres pointues en bas et un grand motif courbe en haut.",
+			{
+				"level=1": "Au coin entre le mur de devant et le mur de côté, un bouton de fleur bleu vif pousse sur une tige, avec des pétales bleu pâle en dessous.",
+				"level=2": "D'énormes pétales bleu pâle s'étalent sous les deux lucarnes, et des boutons de fleur bleu vif poussent au coin entre elles."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Une maison carrée en pierre avec une piscine sur son toit plat, et un petit pavillon au-dessus d'un coin de la piscine.",
+			"La piscine occupe presque tout le toit, avec une eau bleu pâle vif et une balustrade de bois rouge rouille tout autour.",
+			{
+				"level=3,4": "Deux cyprès minces et pointus se trouvent au bord de la piscine."
+			},
+			"Le pavillon repose sur des piliers de pierre, et son toit très incliné est couvert de bardeaux bleu profond sur lesquels pousse de la mousse jaune-vert.",
+			{
+				"level=0,1,2,3": "Un poteau de pierre carré se trouve à chaque bout du haut du toit du pavillon.",
+				"level=4": "Un poteau de pierre se trouve à chaque bout du haut du toit du pavillon, et porte un bassin rond d'eau bleue."
+			},
+			{
+				"level=0": "L'avant du toit du pavillon, sous son faîte, est en pierre pâle unie.",
+				"level=1": "Une grande tête de grenouille en pierre remplit l'avant du toit du pavillon, sous son faîte, avec des yeux globuleux et une large bouche.",
+				"level=2,3,4": "Une grande tête de grenouille en pierre remplit l'avant du toit du pavillon, sous son faîte, avec des yeux globuleux, et une nappe d'eau bleue coule de sa large bouche dans la piscine."
+			},
+			"Sous la piscine, une bande de carreaux vernissés bleu foncé fait le tour de la maison, et en dessous se trouvent de gros piliers gris et des arches de pierre brune.",
+			{
+				"level=0": "L'entrée est une arche à l'avant où pend de la mousse verte, sous un auvent de pierre courbe et uni.",
+				"level=1,2,3,4": "L'entrée est une arche à l'avant où pend de la mousse verte, sous un auvent de pierre triangulaire."
+			},
+			{
+				"level=0,1,2,3": "À côté de l'entrée, un coin du rez-de-chaussée est un porche ouvert pavé de pierre pâle.",
+				"level=4": "À côté de l'entrée, un coin du rez-de-chaussée est un porche ouvert pavé de pierre pâle, avec un bassin d'eau et de grandes urnes de pierre."
+			},
+			{
+				"level=2,3,4": "Au coin à côté de l'entrée, une petite cascade descend le long du mur dans un bassin de pierre."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison avec un haut toit rouge, et un four rond en briques contre son côté droit.",
+			"Le haut du toit s'abaisse au milieu, et les planches de rive se croisent à chaque bout et se terminent par des têtes de serpent sculptées.",
+			"Les bardeaux sont pointus et se chevauchent, rouges et rose poussiéreux, avec du jaune-vert entre les deux.",
+			"Un court tuyau bleu avec un volant de vanne rouge sort de l'avant du toit et y rentre en se courbant, et une haute cheminée bleue avec un chapeau pointu s'élève à l'arrière.",
+			{
+				"working=yes": "De la vapeur blanche sort en bouffées du bas du tuyau, et de la fumée grise sort de sous le chapeau de la cheminée."
+			},
+			"Sous le toit, le mur de devant est en plâtre blanc entre des poutres brunes, avec une porte rouge basse dans un lourd cadre de bois en dessous.",
+			"Les poteaux d'angle sont enveloppés de pierre brute sombre.",
+			"Le four est un dôme de briques bleues, avec une étroite cheminée de briques qui a un sommet en laiton.",
+			{
+				"working=yes": "De la fumée grise monte de la cheminée du four."
+			},
+			"Des braises rouges ardentes se voient à travers les barreaux à l'avant du four et jettent une lueur orange sur le rebord de pierre autour.",
+			"Derrière le four, un petit toit latéral bas avec les mêmes bardeaux rouges couvre des bûches et des caisses."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Une petite grange solide surélevée sur une base de pierre, avec un haut toit d'ardoise et un porche ouvert dans la moitié gauche de sa façade.",
+			"Le toit descend en forte pente vers l'avant et l'arrière, et s'évase vers l'extérieur en bas.",
+			"Trois grosses poutres de bois suivent la courbe du toit, une à chaque bout et une au milieu, avec des ardoises bleu-gris ébréchées et un peu de mousse entre elles.",
+			"Les murs n'ont pas de fenêtres et sont faits de planches brun doré, avec une bande de panneaux verts près du sol.",
+			"Des marches de pierre blanche aux côtés courbes montent jusqu'au porche entre deux poteaux.",
+			"Sur le porche se trouvent trois grandes jarres vertes en argile, une caisse et quelques tonneaux.",
+			"La base de pierre a une rangée de basses arches."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Un long bâtiment en vitraux, avec un toit arrondi qui est plat sur le dessus.",
+			"Le long du dessus plat court une bande de planches violettes, entre deux gros tuyaux bleus qui se terminent par des boutons ronds en verre bleu.",
+			"De chaque côté de la bande, le toit descend en courbe en panneaux de verre encadrés de laiton, selon un motif de turquoise, de violet et de vert citron.",
+			"Les murs latéraux en dessous sont en vitraux bleu foncé avec un motif de feuilles roses, au-dessus d'une base blanche basse.",
+			"L'avant et l'arrière sont identiques, chacun un mur blanc et bleu sarcelle avec trois arcades ouvertes, pointues en haut et encadrées de laiton terni.",
+			"Au-dessus des arcades, un tuyau bleu traverse le mur, et au-dessus du tuyau se trouve une fenêtre basse et pointue faite de feuilles de verre bleu, vert et violet.",
+			"À travers les arcades, on voit que le sol est de la terre rougeâtre nue, labourée en sillons."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un petit bâtiment de pierre sombre en deux parties : une salle fermée à gauche, et une salle plus basse, ouverte sur les côtés, à droite.",
+			"Les deux parties ont des toits très inclinés à bardeaux bleus, bordés de cuivre, et une clôture de fer noir à barreaux pointus court sur le haut de chacun.",
+			"Trois tuyaux de poêle en métal avec des chapeaux de cuivre pointus sortent de la salle fermée, un de l'avant du toit, un de l'arrière et un du mur de gauche.",
+			{
+				"working=yes": "De la fumée grise monte des trois tuyaux de poêle."
+			},
+			"Dans le mur de devant de la salle fermée se trouvent une porte étroite rouge foncé et une fenêtre rouge vif, toutes deux pointues en haut.",
+			"La salle ouverte a des piliers de pierre à ses angles, et deux grands poêles de cuivre s'y trouvent, avec le feu qui se voit à travers les fentes de leurs côtés."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Une petite hutte carrée en bois avec un haut toit en dôme, soutenue aux angles par quatre gros troncs d'arbre.",
+			"Le dôme est fait de grosses couches irrégulières de bardeaux de bois, pâles en bas et orange rouille plus haut, avec de la mousse entre elles.",
+			"De plates bandes de métal bleu-gris descendent en courbe sur lui, et une plante verte feuillue pousse tout au sommet.",
+			"Le dôme repose sur un carré de lourdes bûches rougeâtres aux bouts pointus, et de petites plantes feuillues poussent là où les bûches se croisent.",
+			"Les troncs sous les angles ont des chicots hérissés de branches cassées, et leurs racines s'étalent sur le sol.",
+			"Les murs entre les troncs sont bas, avec des planches pâles en haut et des lanières de bois tressées en zigzag en dessous.",
+			"À l'avant se trouve une large porte ouverte avec une hache appuyée à côté, et à l'intérieur se trouvent un tonneau de bois, un pot vert et un tas de sacs."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Un grand pavillon de rondins et d'écorce, avec une haute maison principale à droite, une aile plus basse à gauche et trois énormes souches d'arbre sur le toit principal.",
+			"La plus grosse souche est dressée à l'arrière, avec un bord pâle et dentelé, et une petite tourelle ronde en bois à toit pointu en sort.",
+			"Les deux autres souches penchent vers l'extérieur à l'avant, montrant leurs anneaux, avec des rochers moussus entre elles.",
+			"Sous les souches, le toit bombe vers l'extérieur en couches irrégulières, orange en haut et beige en bas.",
+			"L'aile plus basse a un dessus plat, qui est une terrasse de planches avec une balustrade et deux bancs.",
+			"À la hauteur de la terrasse, de gros rondins rougeâtres font le tour de tout le pavillon, et leurs bouts pâles sont sculptés en têtes de castor avec de grands nez, de grandes dents de devant et des froncements de sourcils furieux.",
+			"Sous les rondins, un tronc d'arbre avec des épines et des racines étalées se trouve à chaque angle, et il y a de petites fenêtres rondes dans les murs.",
+			"À l'avant de l'aile plus basse se trouve une porte ronde bleu-vert, sous un auvent beige avec une rayure verte et bleue, avec un tonneau d'eau bleu vif à gauche et une pile de caisses à droite."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Un hangar de bois bas et large avec un toit en pente douce et une façade ouverte.",
+			"Un seul très gros rondin à l'écorce orange rugueuse court le long du haut du toit d'avant en arrière, et ses bouts pointus dépassent des murs.",
+			"De chaque côté du rondin, un pan de bardeaux beiges usés avec des plaques de mousse descend jusqu'à un lourd bord de métal bleu-gris.",
+			"La tête sculptée d'un loup pend sous le bout avant du rondin, avec des yeux pâles en biais, de longues oreilles pointues et une barbe hirsute.",
+			"Sous la tête, des rideaux vert vif sont relevés en boucles en travers de la façade ouverte.",
+			"D'un côté de l'ouverture, deux perches soutiennent un auvent vert avec un losange jaune, au-dessus d'un petit banc de bois avec une faucille dessus.",
+			"À l'intérieur du hangar se trouvent des tonneaux, un pot bleu d'herbes feuillues, un sac brun et une pile de sacs blancs.",
+			"Les trois autres murs sont en planches orange entre des poteaux sombres, décorés de croissants de métal sombre.",
+			"De fines traînées et des filets de lumière bleu pâle montent autour du hangar, et des étincelles bleu vif flottent dans l'air."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Une très petite cabane en bois avec un haut toit arrondi et une petite cour clôturée le long d'un côté.",
+			"Le haut du toit est couvert de bardeaux vert vif, et ses bords bas et raides sont en pierre gris pâle, maintenus par de fines bandes de fer.",
+			"Les murs sont en planches jaune-orange, avec une rangée de panneaux verts près du sol.",
+			"À l'avant, une grosse arche de bois sombre entoure une porte ouverte, et à l'intérieur se trouvent un tonneau et deux caisses empilées.",
+			"Une enseigne de bois à bas pointu pend à une lourde poutre au-dessus de l'arche.",
+			"Une jarre verte se trouve d'un côté de la porte, et de l'autre se trouve un petit bac de légumes ronds et pâles.",
+			"La cour est fermée par une barre entre deux gros poteaux, et en partie couverte par un auvent de tissu à zigzags jaunes et gris avec une rayure verte et bleue.",
+			"Sous l'auvent et autour de lui se trouvent un grand tonneau, une autre jarre verte, une cruche brune et des sacs blancs.",
+			"Tout autour de la cabane, de hauts et fins panaches de lumière bleue ondulent dans l'air, et des étincelles bleu vif flottent entre eux."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Une petite maison aux murs blancs, avec un haut toit violet très incliné, et un demi-dôme de vitraux à un bout.",
+			"Le dôme est au-dessus du bout arrondi de la maison, et le bout opposé est plat.",
+			"Son verre est bleu, violet et vert citron, entre des nervures de laiton courbes.",
+			"Le toit est fait de planches violettes, et un gros cylindre de laiton court le long de son sommet, avec du verre bleu à ses bouts et des fermoirs de laiton pointus qui en pendent.",
+			{
+				"level=1,2": "Des nervures de laiton courbes divisent les pans du toit, et un haut tube de verre bleu se dresse contre le bout plat, en face du dôme."
+			},
+			"Une large gouttière de laiton fait tout le tour de la maison sous le toit, verte de vieillesse à l'intérieur et en partie remplie de tuyaux bleus.",
+			"Les murs en dessous sont blancs, avec une bande bleu sarcelle délavé en haut, et de longs panneaux bleu foncé et laiton ornent les angles.",
+			"À l'avant se trouve une porte pointue encadrée de laiton, et les autres murs ont de minces fenêtres pointues.",
+			{
+				"level=1": "À côté de la porte se trouvent un banc de bois bas, une jarre verte, un morceau de tuyau bleu détaché et une caisse avec un petit pot dessus.",
+				"level=2&choice=0": "Un store bleu-violet pend au-dessus de la porte, imprimé de boutons de fleur pâles.",
+				"level=2&choice=1": "Un store violet pend au-dessus de la porte sur des bras de laiton articulés, à moitié replié, avec son bord de devant qui retombe."
+			},
+			{
+				"level=2": "À côté de la porte se trouvent une jarre verte, un morceau de tuyau bleu détaché, une caisse, un tonneau d'eau bleu vif et un banc bas avec un rouleau de tissu violet dessus, et du tissu violet supplémentaire pend sur le bout plat et sur le mur arrière."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Un chariot ouvert sous un large auvent de tissu orange, soutenu par quatre hauts poteaux de bois.",
+			"Le tissu est orné de spirales jaunes et de losanges bleus et rouges, avec des rayures dentelées bleu ciel le long des bords.",
+			"Une longue bande de ce tissu s'arque au-dessus du chariot d'avant en arrière, et deux autres la croisent d'un côté à l'autre, en s'affaissant entre les poteaux.",
+			"Le chariot est une plateforme à bas côtés de planches et à grandes roues à rayons.",
+			"À l'avant se trouve une grosse arche de bois où pendent deux étroites banderoles orange, et une large rampe de planches monte à travers elle.",
+			"Sur la plateforme se trouvent une jarre verte, une caisse et quelques sacs.",
+			"Sur le sol autour du chariot se trouvent une caisse de roseaux, un tonneau, une pile de caisses, d'autres sacs et une faucille appuyée contre une roue."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Un hangar de bois bas et large avec un toit en pente douce et une façade ouverte.",
+			"Un seul très gros rondin à l'écorce orange rugueuse court le long du haut du toit d'avant en arrière, et ses bouts pointus dépassent des murs.",
+			"De chaque côté du rondin, un pan de bardeaux beiges usés avec des plaques de mousse descend jusqu'à un lourd bord de métal bleu-gris.",
+			"La tête sculptée d'un loup pend sous le bout avant du rondin, avec des yeux pâles en biais, de longues oreilles pointues et une barbe hirsute.",
+			"Sous la tête, des rideaux vert vif sont relevés en boucles en travers de la façade ouverte.",
+			"D'un côté de l'ouverture, deux perches soutiennent un auvent vert avec un losange jaune, au-dessus d'un petit banc de bois avec une faucille dessus.",
+			"À l'intérieur du hangar se trouvent des tonneaux, un pot bleu d'herbes feuillues, un sac brun et une pile de sacs blancs.",
+			"Les trois autres murs sont en planches orange entre des poteaux sombres, décorés de croissants de métal sombre."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Un chariot en bois avec un toit arrondi en tissu violet profond qui se prolonge d'un côté en auvent.",
+			"Le tissu est posé sur des nervures de bois arquées, et des carrés bleu-violet y sont cousus, chacun avec le contour pâle d'un bouton de fleur entre deux feuilles.",
+			"L'auvent pend entre deux hauts poteaux, avec quelques cordes vides tendues en dessous.",
+			"Sur le sol sous l'auvent se trouvent des caisses, des jarres d'argile, une pelle et une caisse de bois de gros champignons orange.",
+			"Juste après l'un des poteaux, un grand pot bleu-gris de fleurs blanches et une faucille sont posés sur une table basse.",
+			"À ce bout du chariot, une rampe de planches descend jusqu'au sol.",
+			"Le long du côté opposé, d'autres champignons orange remplissent une rangée de caisses au-dessus des roues à rayons."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Une petite cour de marché carrée avec une basse clôture de bois tout autour et un étal à chaque angle.",
+			"L'entrée est à l'avant, entre deux poteaux gris avec une longue enseigne sombre et vierge en travers du haut.",
+			"Deux des étals sont des échoppes de bois à toits rouges arrondis, à charpentes grises, et à murs de planches jaunes avec des panneaux verts le long du bas.",
+			"La plus petite échoppe est à l'angle avant gauche, avec un petit auvent de tissu au-dessus d'un banc sculpté sur son côté droit.",
+			"La plus grande échoppe est à l'angle arrière droit, avec un volet de bois rouge maintenu ouvert sur le côté qui donne sur la cour, et une enseigne en forme d'écu suspendue à une perche.",
+			"Les deux autres étals sont des tables, chacune à l'ombre d'un tissu beige sur quatre perches, avec des zigzags dorés et une rayure verte et bleue.",
+			"Sur la table avant droite se trouvent une hache, un marteau et un bol de bois, avec des caisses empilées à côté.",
+			"Sur la table arrière gauche se trouvent des défenses blanches courbes, de petits os et un bol de bois plein, avec des tonneaux et des jarres vertes à côté.",
+			"Une lueur bleue brumeuse remplit le milieu de la cour, et de hauts filets de lumière bleue en montent."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Une petite église en pierre blanche et bois brun, avec un toit très incliné et une tour ronde qui s'élève du toit près de l'avant.",
+			"La tour a d'étroites fenêtres ambre, un toit pointu en ardoise bleu-gris et de longues bannières rouges à motifs blancs sur ses côtés.",
+			"Le toit principal est en ardoise bleu-gris avec un peu de mousse, et chaque côté descend en deux gradins qui s'évasent vers l'extérieur en bas.",
+			"Aux bouts avant et arrière du toit, de grosses poutres de bois suivent ces courbes et se relèvent aux extrémités.",
+			"Les murs sont de grands blocs de pierre blanche entre des bois sombres, sur une large base de briques grises.",
+			"De hautes fenêtres pointues en verre ambre dans des cadres dorés sont percées dans les murs, trois de chaque côté, une à l'arrière et une à l'avant.",
+			"Sous la fenêtre de devant, des marches de pierre montent jusqu'à une large arcade basse sans porte, avec un sol de planches à l'intérieur.",
+			"Une étroite rampe lisse de pierre blanche descend au milieu des marches.",
+			"Quelques petites étincelles bleues flottent autour du bas des murs."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une ferme haute et étroite à trois étages avec un porche à l'avant, un porche de stockage sur un côté et une grande roue de moulin montée haut sur le mur au-dessus du porche de stockage.",
+			"Les murs sont en pierre blanche entre des poutres brunes.",
+			"La maison et les deux porches ont chacun un toit d'ardoise bleu-gris très incliné en haut et qui s'évase vers l'extérieur en bas, avec de grosses poutres de bois le long de ses bords.",
+			"Une longue poutre courbe court tout en haut de la maison et se relève haut à un bout.",
+			{
+				"working=no": "La roue du moulin est en bois, avec de larges lattes autour de sa jante, et elle ne tourne pas.",
+				"working=yes": "La roue du moulin est en bois, avec de larges lattes autour de sa jante, et elle tourne, avec de l'eau bleu pâle qui ruisselle sur elle."
+			},
+			{
+				"working=no": "De petites fenêtres pointues avec du verre ambre sont percées dans les murs blancs.",
+				"working=yes": "De petites fenêtres pointues sont percées dans les murs blancs, et une lumière orange en sort."
+			},
+			"De larges marches de planches montent vers le porche de devant, et entre les deux porches se trouve une porte rouge basse.",
+			"Des caisses, des sacs, un tonneau et une grande faucille sont rangés sur le porche de stockage."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maisonnette carrée de pierre, à un seul étage, avec un toit très incliné qui s'évase vers l'extérieur en bas.",
+			"Le toit est couvert d'ardoises bleu-gris avec un peu de mousse entre elles.",
+			"De grosses poutres de bois suivent la courbe du toit le long de ses bords avant et arrière.",
+			{
+				"level=2": "Une cheminée ronde bleue avec un chapeau de métal pointu se trouve d'un côté du toit."
+			},
+			"Les murs sont de grands blocs de pierre pâle entre des poutres brunes, sur une base de basses arches de pierre.",
+			"Le mur de devant a une fenêtre à gauche et une porte rouge à droite, avec quelques marches de pierre jusqu'à la porte.",
+			{
+				"livedin=no": "Les fenêtres, dans les quatre murs, sont pointues en haut, avec du verre ambre et des barreaux noirs courbes.",
+				"livedin=yes": "Les fenêtres, dans les quatre murs, sont pointues en haut, avec des barreaux noirs courbes, et une lumière orange en sort."
+			},
+			{
+				"level=1": "Trois consoles de bois coiffées de métal bleu sortent du mur de devant, au-dessus de la fenêtre et de la porte.",
+				"level=2": "Un store beige avec une rayure verte et bleue pend au-dessus de la fenêtre de devant, et une lanterne luit en orange sur une console près de la porte."
+			},
+			{
+				"level=1": "Sur le sol sous la fenêtre de devant se trouvent une caisse de bois, une grande jarre verte et un banc vide.",
+				"level=2": "Sur le sol sous le store se trouvent une caisse de bois, une grande jarre verte et un banc avec une faucille et un petit pot bleu dessus."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Un petit réservoir rond en métal bleu, tenu au-dessus du sol par quatre gros poteaux de bois.",
+			"Le réservoir a un couvercle lisse en dôme et des bandes de laiton en haut et en bas, et un grand volant de vanne rouge sort de son côté gauche.",
+			"À l'avant, un court bec se courbe vers le bas.",
+			"Du côté droit, un tuyau plus gros descend en courbe jusqu'au sol, avec un volant rouge plus petit dessus.",
+			"Une fiole bleue ronde avec un bouchon de liège dans son goulot est posée sur le sol devant ce tuyau."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un petit atelier avec un seul toit rouge très incliné au-dessus de deux moitiés, une salle fermée à gauche et une salle de fournaise ouverte à droite.",
+			"Le haut du toit s'abaisse au milieu, et les planches de rive se croisent à chaque bout et se terminent par des têtes de serpent sculptées.",
+			"Les bardeaux sont pointus et se chevauchent, rouges et rose poussiéreux, avec du jaune-vert entre les deux.",
+			"Un gros tuyau bleu sort de l'avant du toit, le traverse et y rentre en se courbant.",
+			"Deux hautes cheminées bleues s'élèvent au-dessus du toit, une à l'arrière avec un chapeau pointu, et une à l'extrémité droite qui est ouverte en haut.",
+			{
+				"working=yes": "De la fumée grise monte des deux cheminées."
+			},
+			"La salle fermée a des murs de plâtre blanc et de planches rouges sur une base de pierre, avec une porte rouge basse à l'avant dans un gros cadre de bois.",
+			"La salle ouverte n'a pas de murs, seulement des poteaux enveloppés de pierre brute sombre.",
+			{
+				"working=no": "Deux poêles ronds en fer se trouvent entre les poteaux sur un sol de métal bleu, l'un derrière l'autre, avec des fentes rouges sur leurs côtés et sans flammes sur le dessus.",
+				"working=yes": "Deux poêles ronds en fer se trouvent entre les poteaux sur un sol de métal bleu, l'un derrière l'autre, avec de hautes flammes orange qui brûlent sur le dessus."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"Un pavillon en bois en forme de lettre L, avec des toits rouges très inclinés.",
+			"La partie longue est la salle principale, qui s'étend sur l'arrière, et la partie courte avance sur la gauche et contient l'entrée.",
+			"Le haut du toit de la salle s'abaisse au milieu, et à ses deux bouts les planches de rive se croisent et se terminent par des têtes de serpent sculptées.",
+			"De grosses poutres de bois courent le long du haut du plus petit toit au-dessus de l'entrée et se courbent vers le haut.",
+			"Les deux toits sont couverts de bardeaux pointus qui se chevauchent, rouge vif près du haut et rose grisâtre plus bas, avec du jaune-vert entre les deux.",
+			"Les murs sont en plâtre blanc en haut et en planches rouges en bas, et les poteaux d'angle sont enveloppés de lourde pierre sombre.",
+			"À l'avant de la partie d'entrée se trouve une porte rouge large et basse sous une lourde poutre de bois, et une enseigne en forme d'écu pend au-dessus.",
+			"À droite de l'entrée, la salle n'a pas de murs, seulement des poteaux.",
+			"Sous son toit à cet endroit, des peaux rouges pendent à des cordes entre des perches, à côté de caisses, de sacs, d'un pot bleu et d'un tonneau d'eau bleu vif."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une petite maison carrée en bois, plus haute que large, avec un toit très incliné et des têtes de serpent sculptées aux deux bouts du toit.",
+			"Le haut du toit s'abaisse au milieu et se relève en courbe à l'avant et à l'arrière, où les planches le long de ses bords se rejoignent et se terminent par deux têtes de serpent, tournées dos à dos, la gueule ouverte.",
+			"Le toit est couvert de bardeaux pointus qui se chevauchent, rouges et violet grisâtre, avec du jaune-vert qui apparaît entre eux.",
+			{
+				"level=0": "Une poutre droite et unie descend au milieu de chaque pan.",
+				"level=1,2": "Une poutre sculptée descend au milieu de chaque pan et s'enroule vers l'extérieur en haut et en bas."
+			},
+			{
+				"level=1,2": "Juste sous le toit, une rangée de longues défenses blanches courbes sort de chaque mur."
+			},
+			"Les murs sont en plâtre blanc en haut, en planches rouges au milieu et en pierre sombre en bas, entre des poteaux d'angle bleu-noir garnis de petites pointes blanches.",
+			{
+				"level=2": "De longues bannières rouges peintes de motifs blancs pointus pendent aux angles, et du tissu rouge est drapé en travers des murs latéraux."
+			},
+			{
+				"level=0,1": "Au milieu du mur de devant se trouve une petite porte rouge à bandes de fer noires, sous une épaisse planche.",
+				"level=2": "Au milieu du mur de devant se trouve une petite porte rouge à bandes de fer noires, sous une épaisse planche et un store rouge."
+			},
+			"Au-dessus de la porte se trouvent deux fenêtres sombres en forme de goutte, côte à côte.",
+			{
+				"level=0,1": "Au-dessus des fenêtres, sous le faîte du toit, il y a un triangle de plâtre blanc avec une poutre verticale.",
+				"level=2": "Au-dessus des fenêtres, sous le faîte du toit, pend le grand crâne d'une bête, vert pâle, avec son museau pointé vers le bas."
+			},
+			{
+				"level=0": "Le mur arrière a deux autres fenêtres en forme de goutte et pas de porte.",
+				"level=1,2": "Le mur arrière a deux autres fenêtres en forme de goutte, une plus grande au-dessus d'elles, et pas de porte."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite scierie, ouverte à l'avant et à l'arrière, avec une grande roue à eau qui dépasse par le haut.",
+			"Les deux longs côtés sont des murs de rondins empilés, et une grosse arche ronde de bois se dresse au-dessus de chaque bout ouvert.",
+			"Il n'y a pas de toit entre les arches, et la moitié haute de la roue sort par cet espace.",
+			{
+				"working=no": "La roue a des pales de métal bleu, avec une rangée de pointes de bois le long de chaque jante, et elle ne tourne pas.",
+				"working=yes": "La roue a des pales de métal bleu, avec une rangée de pointes de bois le long de chaque jante, et elle tourne lentement, avec de l'eau bleu pâle qui ruisselle sur elle."
+			},
+			"Son axe est un rondin sculpté qui traverse tout le bâtiment et repose sur un haut tronc d'arbre fourchu à l'extérieur de chaque mur.",
+			{
+				"working=no": "À l'intérieur de l'arche de devant, une grande scie circulaire à longues dents d'acier dentelées se dresse entre deux poutres sombres posées sur le sol, et elle ne tourne pas.",
+				"working=yes": "À l'intérieur de l'arche de devant, une grande scie circulaire à longues dents d'acier dentelées tourne debout entre deux poutres sombres posées sur le sol, pendant qu'un rondin glisse le long de celles-ci vers elle."
+			},
+			"Sur le sol devant se trouvent trois gros rondins à gauche et quelques planches coupées à droite.",
+			"Une poutre court le long du haut de chaque mur et dépasse aux deux bouts, et chacun des quatre bouts est sculpté en tête de castor renfrogné aux longues dents de devant.",
+			"Les poteaux d'angle sous les têtes sont de rudes souches d'arbre, avec leurs racines étalées sur le sol."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Un grand entrepôt de bois, long, avec un toit arrondi, surélevé au-dessus du sol sur de courts et gros poteaux.",
+			"Le toit est fait de planches, rouges sur le haut et gris-blanc plus bas, avec des bandes de fer en travers.",
+			"Une petite salle avec son propre toit rouge arrondi est posée sur le dessus, au milieu.",
+			"À l'avant, une large rampe monte vers une terrasse ouverte.",
+			"De chaque côté de la rampe se trouve un porche avec un petit toit arrondi et une basse balustrade.",
+			"Un store rayé de tissu crème, jaune et vert pend au-dessus de la terrasse, entre les deux porches.",
+			"Des caisses, des tonneaux, des sacs, des pots verts en argile et des blocs de pierre grise sont empilés sur la terrasse et dans les porches.",
+			"Les murs de bout sont en planches jaunes, chacun avec une roue sombre à rayons montée dessus, et le mur arrière est en planches jaunes avec des panneaux verts le long du bas."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Un petit étal de bois, ouvert à l'avant, avec un toit rouge bas et arrondi.",
+			"Le milieu du toit est en planches rouge vif, les bords inférieurs sont en planches pâles et usées, et de courtes bandes de fer bleu tiennent les deux ensemble.",
+			"Les trois autres côtés sont des murs de planches brun-orange, avec des panneaux verts le long du bas.",
+			"Une table brute se trouve à l'avant ouvert avec un petit baquet de bois dessus, et derrière elle se trouvent des caisses, un tonneau et une jarre verte en argile.",
+			"Un court morceau de clôture sort près du poteau de gauche.",
+			"Sur le côté droit de l'étal, un plus petit toit rouge en pente couvre d'autres caisses, un second tonneau et une autre jarre verte avec une bande bleue."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un atelier à deux étages avec des murs blancs, des toits violets, et des tuyaux de laiton et bleus le long de chaque bord.",
+			"Le rez-de-chaussée est large, et l'étage est un bloc plus petit à l'arrière de celui-ci, sous un toit violet bas en dôme avec des bandes de laiton.",
+			{
+				"working=no": "La moitié d'une grande roue dentée dépasse par une fente dans le haut du dôme, et elle ne tourne pas.",
+				"working=yes": "La moitié d'une grande roue dentée dépasse par une fente dans le haut du dôme, et tourne lentement, avec de l'eau bleu pâle qui éclabousse autour d'elle."
+			},
+			"Devant l'étage, un toit violet très incliné couvre la partie avant du rez-de-chaussée, au-dessus de la porte, et un gros tube de laiton avec un bout de verre bleu se trouve le long de son sommet.",
+			"À gauche de l'étage, le rez-de-chaussée a un long toit courbe de vitraux bleus et verts.",
+			"Les fenêtres dans les murs sont étroites et pointues en haut, encadrées de laiton.",
+			{
+				"storm=no": "Au coin avant gauche, des tonneaux sont empilés sur une petite terrasse de bois, et un auvent violet sur des tiges de laiton pend à moitié replié au-dessus d'eux.",
+				"storm=yes": "Au coin avant gauche, des tonneaux sont empilés sur une petite terrasse de bois, et un large auvent violet est déployé sur des tiges de laiton au-dessus d'eux."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Une petite cour de marché carrée avec une basse clôture de bois tout autour et un étal à chaque angle.",
+			"L'entrée est à l'avant, entre deux poteaux gris avec une longue enseigne sombre et vierge en travers du haut.",
+			"Deux des étals sont des échoppes de bois à toits rouges arrondis, à charpentes grises, et à murs de planches jaunes avec des panneaux verts le long du bas.",
+			"La plus petite échoppe est à l'angle avant gauche, avec un petit auvent de tissu au-dessus d'un banc sculpté sur son côté droit.",
+			"La plus grande échoppe est à l'angle arrière droit, avec un volet de bois rouge maintenu ouvert sur le côté qui donne sur la cour, et une enseigne en forme d'écu suspendue à une perche.",
+			"Les deux autres étals sont des tables, chacune à l'ombre d'un tissu beige sur quatre perches, avec des zigzags dorés et une rayure verte et bleue.",
+			"Sur la table avant droite se trouvent une hache, un marteau et un bol de bois, avec des caisses empilées à côté.",
+			"Sur la table arrière gauche se trouvent des défenses blanches courbes, de petits os et un bol de bois plein, avec des tonneaux et des jarres vertes à côté."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite cabane en rondins avec une énorme foreuse à l'intérieur, et une rangée de trois grandes roues de métal à gauche de celle-ci.",
+			"La cabane a un toit rouge arrondi avec des bords de bois pâle et des bandes de métal bleu.",
+			"Le milieu de son mur de devant est ouvert, et la foreuse y est suspendue, pointée vers le bas sur une fosse de terre brisée.",
+			"La foreuse est un gros cône de métal gris-bleu avec des lames torsadées.",
+			"À droite de l'ouverture, un gros tuyau bleu avec des anneaux de laiton sort du toit et descend en courbe jusqu'au sol devant, avec un volant de vanne rouge près de son bout.",
+			"Les trois roues se tiennent l'une derrière l'autre, de l'avant vers l'arrière.",
+			{
+				"working=no": "Les deux premières sont des roues dentées de laiton et de métal bleu, une plus petite et une plus grande, chacune immobile entre deux poteaux de bois sculptés.",
+				"working=yes": "Les deux premières sont des roues dentées de laiton et de métal bleu, une plus petite et une plus grande, chacune tournant entre deux poteaux de bois sculptés."
+			},
+			"La troisième roue, à l'arrière, est la plus large, avec des lames de métal plates entre deux gros rebords de laiton, et sa moitié basse est enfoncée dans une base de métal sombre.",
+			{
+				"working=yes": "De la vapeur blanche sort en bouffées entre la roue la plus large et la cabane."
+			},
+			"Sur le sol entre les roues et l'ouverture de la cabane se trouvent deux caisses, un tonneau d'eau bleu vif, une pelle et une pioche."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Une maison à deux étages en bois brun et pierre blanche, avec une grosse tour ronde sur son côté droit, près de l'arrière.",
+			"La tour est un peu plus haute que la maison et a un toit pointu en ardoise bleu-gris avec un rebord de bois.",
+			"Ses murs sont en planches en haut et en pierre blanche en dessous, avec deux bandes de blocs de pierre brute tout autour.",
+			"Le toit principal est de la même ardoise bleu-gris, raide et un peu moussu, avec des côtés qui s'évasent vers l'extérieur en bas.",
+			"Aux bouts avant et arrière du toit, des rails de bois suivent la courbe et dépassent au-dessus du sommet.",
+			"Une longue bannière rouge à motifs blancs pointus pend sous le faîte du toit à chaque bout.",
+			"Il y a d'étroites fenêtres pointues en verre ambre à l'étage.",
+			"Au rez-de-chaussée, dans le mur de devant, se trouve une porte rouge large et basse.",
+			"Un banc sculpté avec un petit pot bleu dessus se trouve devant la tour, et un tonneau et une caisse se trouvent derrière lui."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maison à deux étages en pierre pâle gris-vert, avec un toit bleu très incliné.",
+			"Son angle avant droit est ouvert aux deux étages, avec un balcon en haut et un porche en bas.",
+			"Les bardeaux du toit sont bleu vif, avec de la mousse épaisse jaune-vert qui pousse sur les plus bas.",
+			"À l'avant et à l'arrière, de lourdes poutres de pierre encadrent un bout pointu du toit.",
+			"Une cheminée de métal bleu avec un chapeau pointu se trouve à l'arrière du toit.",
+			{
+				"working=yes": "Une fumée gris pâle sort de sous le chapeau de la cheminée."
+			},
+			"Le balcon a une balustrade de bois brun-rouge, et des tonneaux et des jarres d'argile y sont rangés sous un tissu orange à motif en spirale.",
+			"Entre les étages, une gouttière de pierre pleine d'eau bleu vif fait tout le tour de la maison.",
+			"Le porche en bas a un sol pavé, avec des sacs, un pot bleu et des caisses dessus, et à gauche se trouve une arcade sombre où pend de la mousse verte en lambeaux.",
+			"Les fenêtres sont de simples ouvertures, arrondies en haut et noires à l'intérieur."
+		]
+	},
+	"Path": {
+		"text": [
+			"Un petit carré plat de terre brune nue, avec des plaques plus pâles de boue sèche au milieu.",
+			"De petits cailloux blancs et gris longent ses bords.",
+			"Là où plusieurs carrés se rejoignent, ils forment un seul chemin de terre avec des cailloux des deux côtés."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Un carré de pavage bleu-gris pâle aux coins arrondis, posé à plat dans le sol.",
+			"De lisses blocs légèrement violets forment une large bordure tout autour.",
+			"À l'intérieur de la bordure se trouvent des pavés carrés usés, serrés les uns contre les autres et plus sombres vers les bords."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Un petit hangar de ferme avec un toit rouge vif arrondi et un auvent de tissu tendu à partir d'un côté.",
+			"Le toit est fait de planches rouges, avec des bandes noires qui le traversent en courbe d'un côté à l'autre.",
+			"À chaque bout, sous la courbe du toit, un ornement de métal sombre en feuilles enroulées est fixé au bois.",
+			"Les murs en dessous sont en planches jaune-brun, avec une bande de panneaux verts près du sol.",
+			"L'avant est ouvert entre deux poteaux sombres, avec des caisses d'un côté et des pots verts de l'autre.",
+			"L'auvent va du mur latéral jusqu'à deux perches, et son tissu est crème avec des zigzags jaunes et gris et une bordure verte et bleue.",
+			"Après les perches, un bout uni et brun du tissu pend jusqu'au sol.",
+			"Sous l'auvent se trouvent des tonneaux, des sacs blancs et un autre pot vert."
+		]
+	},
+	"Port": {
+		"text": [
+			"Un quai de bois avec deux huttes à toit rouge côte à côte à l'arrière, et une étroite jetée qui s'avance depuis le côté gauche de l'avant.",
+			"La hutte de droite est haute et étroite, avec un toit très incliné en bardeaux, des murs de planches jaunes et une charpente de bois pâle.",
+			"Sa façade est ouverte, avec des rideaux rouges, deux harpons appuyés à côté de l'ouverture, et une lanterne de fer à lueur orange suspendue au-dessus.",
+			"Deux bancs sculptés se trouvent le long de son mur de gauche, face à l'autre hutte.",
+			"La hutte de gauche est plus basse, avec un toit arrondi maintenu par deux bandes de métal sombre, et un auvent rouge rapiécé sur des perches au-dessus de sa façade.",
+			"Devant l'auvent se trouvent un baquet de poissons bleus et jaunes et un coffre à bandes de métal.",
+			"Au bord droit du quai, devant la haute hutte, un gros poisson orange en forme de requin pend par la mâchoire à un poteau, avec une ancre bleu-gris à côté.",
+			"Le quai et la jetée reposent sur des piliers de pierre ronds à chapeaux sombres en dôme, et de lourdes chaînes pendent aux deux piliers au bout de la jetée."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un bâtiment de pierre bas et large avec un toit bleu très incliné au-dessus de sa partie gauche, et deux machines de cuivre sur le toit plat de sa partie droite.",
+			"Le toit très incliné a des bardeaux bleu vif, à moitié couverts de mousse jaune-vert, et à chaque bout deux poutres de pierre se rejoignent sous un bloc carré.",
+			"Les machines sur le toit plat sont arrondies et en forme de dôme, et elles se trouvent à l'intérieur d'un petit mur blanc bas.",
+			"Un canal de pierre d'eau bleu vif fait tout le tour du bâtiment, en haut des murs.",
+			"Les murs sont en pierre brune et dorée entre des piliers gris-vert, avec de petites fenêtres noires arrondies en haut.",
+			"L'angle avant gauche est un porche ouvert au sol pavé de pierre pâle, avec des rideaux orange attachés sur les côtés, et des jarres d'argile se trouvent à l'intérieur.",
+			"À l'extrémité droite du mur de devant, et au milieu du mur arrière, se trouve une pile de trois gros cylindres bleus aux bouts de cuivre et avec un bouton rond de verre bleu.",
+			{
+				"working=yes": "De la vapeur blanche sort en bouffées à côté des boutons de verre."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Un petit chariot sur des roues à rayons, avec des côtés ouverts et un toit arrondi en écailles de poisson brillantes.",
+			"Les écailles sont grandes, bleues et turquoise, et elles se chevauchent entre des nervures de bois arquées, avec des vides le long de leurs bords inférieurs déchiquetés.",
+			"À travers les côtés ouverts, on voit des pots verts, des sacs rapiécés et des caisses sur le plancher de planches du chariot.",
+			"Le long d'un côté, cinq gros poissons à ventre jaune pendent à une corde affaissée, au-dessus des roues.",
+			"Sur le sol en dessous se trouvent un tonneau d'eau bleu vif avec d'autres poissons qui en sortent, et deux caisses avec une lame à crochet et un petit pot dessus.",
+			"À côté des caisses, un grand poisson est posé sur une table basse en bois.",
+			"Au bout du chariot le plus proche de la table, une lourde ancre de fer pend à un crochet, à côté d'un long harpon barbelé."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Un petit chariot en bois avec un court toit arrondi en tissu vert et des côtés ouverts.",
+			"Le toit est une seule bande de tissu vert vif, tendue sur quatre arches de bois et peinte de losanges jaunes.",
+			"Une grosse poutre équarrie court le long du haut et dépasse aux deux bouts.",
+			"Le chariot a de basses parois de planches, et par-dessus on voit à l'intérieur un tonneau, quelques caisses et un pot bleu de tiges sèches.",
+			"À un bout, une rampe de planches descend jusqu'au sol.",
+			"Sur le sol le long d'un côté se trouvent deux sacs empilés avec une faucille dessus, un banc bas avec une pelle dessus, et un second pot de tiges sèches à côté d'un minuscule pot vide.",
+			"Une basse clôture à barres longe le côté opposé et traverse le bout éloigné de la rampe."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Un petit chariot en bois aux côtés ouverts, avec un toit arrondi en tissu violet vif.",
+			"Le tissu est tendu sur quatre arceaux courbes, et des parties de son bord inférieur sont roulées et attachées aux deux extrémités.",
+			"Une lourde poutre longe le haut et dépasse à l'avant et à l'arrière.",
+			"Le chariot a des murs bas en planches sombres, et par-dessus on voit à l'intérieur des pots verts, un sac clair, des caisses et une boîte de gros champignons orange.",
+			"À une extrémité du chariot, une rampe de planches et de bandes de métal descend jusqu'au sol.",
+			"Sur le sol, à côté des roues à rayons, se trouve un pot rond gris-bleu contenant de petites fleurs blanches.",
+			"À côté du pot, une faucille est posée en travers de deux caisses, et une pelle repose sur un banc bas en bois."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Un lourd chariot en bois construit comme une cage à animaux, ouvert à l'avant et fermé par des barreaux de fer à l'arrière.",
+			"Sa structure est faite de grosses poutres orange clair avec du métal gris-bleu aux joints, et ses quatre roues sont en métal plein.",
+			"Des barreaux de fer se courbent au milieu du toit et descendent des deux côtés.",
+			"Devant ces barreaux et derrière eux, des bandes de peau rouge avec un réseau de fissures claires recouvrent le toit et pendent en pointes déchirées.",
+			"Juste à l'intérieur de l'avant ouvert, deux grands os blancs sont croisés sur le plancher, et des caisses sont empilées au fond.",
+			"Sur le sol à côté du chariot se trouvent de petites cages en fer vides, une grande hache, un piège en acier aux dents irrégulières, et un petit baquet contenant quelques œufs vert clair."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un atelier en bois avec un large toit arrondi, fermé à gauche et ouvert à droite.",
+			"Le toit est fait de planches rouge vif et de planches blanches usées, tenues par des sangles de fer bleu, et sa bande centrale est un peu plus haute que les côtés.",
+			"Une cheminée en métal bleu avec un chapeau pointu s'élève de cette bande.",
+			{
+				"working=yes": "Une fumée gris clair sort de sous le chapeau de la cheminée."
+			},
+			"Sous le toit se trouve une charpente de grosses poutres gris clair, qui divise l'avant en trois parties.",
+			"La partie gauche est fermée par des planches brun doré, avec une fenêtre ronde à lattes en haut et une large porte rouge en bas, sous un auvent de tissu jaune et vert.",
+			"La partie du milieu a un mur de planches et de panneaux verts en bas et un grenier ouvert au-dessus, où des tonneaux sont empilés près du bas de la cheminée.",
+			{
+				"working=no": "La partie droite est ouverte du sol au toit, et on y voit des caisses, des jarres d'argile vertes, une énorme enclume en fer et une paire de grandes roues dentées, qui ne tournent pas.",
+				"working=yes": "La partie droite est ouverte du sol au toit, et on y voit des caisses, des jarres d'argile vertes, une énorme enclume en fer et une paire de grandes roues dentées, qui tournent."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une tour étroite en pierre gris-bleu foncé, avec deux parties plus basses qui lui sont jointes, une à l'avant, où se trouve la porte, et une sur le côté gauche.",
+			"Le toit de la tour est haut et pointu, avec des côtés qui se courbent vers l'intérieur, et il est couvert de grands bardeaux bleus arrondis.",
+			"Des arêtes de cuivre descendent aux coins de ce toit et se terminent par des crochets relevés.",
+			"Des bandes de cuivre font le tour des murs, et de fines pointes de cuivre sont placées aux coins des deux parties basses.",
+			"Toutes les fenêtres sont petites, pointues et rouge vif.",
+			"Dans la partie avant, une paire étroite de portes rouge foncé est placée dans un cadre de cuivre pointu aux bords ondulés.",
+			{
+				"level=2": "Une longue bannière rouge à bout pointu pend de chaque côté des portes."
+			},
+			"Au-dessus des portes, la partie avant a un petit toit bleu à forte pente.",
+			{
+				"level=2": "Des pointes de fer noir longent le haut du petit toit bleu."
+			},
+			{
+				"level=0": "Dans l'angle entre les deux parties basses se trouve une fournaise ronde en cuivre avec un couvercle sombre, et le feu se voit à travers les fentes de son côté.",
+				"level=1,2": "Dans l'angle entre les deux parties basses se trouve une fournaise ronde en cuivre, avec le feu visible à travers les fentes de son côté et une grosse cheminée de cuivre qui monte jusqu'à la moitié du toit de la tour."
+			},
+			{
+				"level=0": "Un réservoir rond en cuivre est couché sur le côté sur le dessus plat de la partie gauche.",
+				"level=1,2": "Un réservoir rond en cuivre est couché sur le côté sur le dessus plat de la partie gauche, et un petit tuyau à chapeau pointu en sort vers le haut."
+			},
+			"De fines volutes de lumière bleue montent autour de la tour, et de petites étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une loge basse et carrée en rondins et en écorce, avec un toit épais et arrondi et une énorme souche d'arbre posée dessus.",
+			"La souche est claire, avec un bord irrégulier et ses cernes visibles à l'intérieur, et il y a des feuilles, de l'herbe et des rochers moussus gris-bleu autour de sa base.",
+			{
+				"level=1,2": "Des fagots de rondins coupés sont appuyés contre les côtés gauche et droit de la souche."
+			},
+			"Sous la souche, le toit bombe vers l'extérieur en couches de bardeaux grossiers, orange en haut et beige en bas.",
+			{
+				"level=1,2": "À l'avant du toit se trouve une petite ouverture sombre à sommet rond, sous une large arche en bois."
+			},
+			{
+				"level=0": "Quatre gros rondins rougeâtres encadrent le bas du toit, et ceux de l'avant et de l'arrière dépassent des coins, avec leurs bouts taillés en pointe.",
+				"level=1,2": "Quatre gros rondins rougeâtres avec des bandes de métal bleu encadrent le bas du toit, et ceux de l'avant et de l'arrière dépassent des coins, avec leurs bouts taillés en pointe."
+			},
+			"Les rondins reposent sur un tronc d'arbre à chaque coin, avec de courts moignons de branches pointus, et des racines qui s'étalent sur le sol.",
+			"Entre les troncs, les murs sont en planches grises en haut et en lanières de bois tressées en bas, avec une petite fenêtre ronde dans chaque mur latéral.",
+			"Une porte ronde bleu-vert avec un épais cadre en bois est placée bas dans le mur de devant.",
+			{
+				"level=2": "Au-dessus de la porte pend un auvent orange à motifs de volutes dorées et de losanges bleus, et sur le sol se trouvent une hache et une jarre en argile à gauche de la porte et un tonneau d'eau bleu vif à droite."
+			},
+			"De fines volutes de lumière bleue montent autour de la loge, et de petites étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une petite maison carrée avec deux toits arrondis qui se rejoignent à angle droit.",
+			"Chaque toit a une large bande de pierre claire sculptée le long du haut et des feuilles vertes qui se chevauchent sur les côtés.",
+			"Des poutres courbes en bois brun rougeâtre longent les bords des toits.",
+			"Les murs sont bleu-vert sarcelle, sculptés de lignes en spirale, entre d'épais poteaux d'angle tordus en bois brun.",
+			"Une bande de pierre gris-vert, sculptée de courbes entrelacées, fait le tour du bas de la maison.",
+			"Au milieu du mur de devant, une porte étroite gris-violet avec une vitre en forme de losange est placée dans un cadre sombre pointu aux côtés courbes.",
+			{
+				"level=1": "Au-dessus de la porte, une fenêtre pointue à barreaux clairs en fourche est placée dans le toit.",
+				"level=2": "Au-dessus de la porte, une fenêtre pointue à barreaux clairs en fourche est placée dans le toit, et de grands pétales bleu clair pendent en dessous."
+			},
+			{
+				"level=0,1": "Sur le côté droit du toit, il y a un trou dans les feuilles, rempli de racines sombres et de morceaux de verre bleu.",
+				"level=2": "Sur le côté droit du toit se trouve une haute fenêtre pointue en verre bleu et violet, avec de grands pétales bleu clair en dessous."
+			},
+			{
+				"level=1": "Au coin avant droit, un bouton de fleur bleu sort du poteau.",
+				"level=2": "Au coin avant droit, deux boutons de fleur bleus sortent du poteau."
+			},
+			"Le mur gauche et le mur arrière ont chacun deux fenêtres pointues en verre bleu et violet, avec une grande fenêtre en forme de fleur au-dessus.",
+			"De fines volutes de lumière bleue montent autour de la maison, et de petites étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Un petit bâtiment carré en pierre grise, avec un bassin ouvert d'eau bleu vif sur son dessus plat.",
+			"Une balustrade en bois brun-rouge entoure le bassin, et un étroit canal d'eau fait le tour de l'extérieur de la balustrade.",
+			{
+				"level=3,4": "Deux cyprès minces et pointus poussent juste à l'intérieur de la balustrade, à droite."
+			},
+			"Au-dessus du coin arrière gauche du bassin, un toit bleu à forte pente repose sur des piliers, avec de la mousse jaune-vert sur sa moitié basse.",
+			{
+				"level=0,1,2,3": "Un poteau de pierre carré dépasse à chaque bout du haut du toit bleu.",
+				"level=4": "À chaque bout du haut du toit bleu, un poteau de pierre porte un bol rond rempli d'eau."
+			},
+			{
+				"level=0": "L'avant du toit bleu est un triangle de pierre unie.",
+				"level=1": "Sur l'avant du toit bleu se trouve une grande tête de grenouille sculptée dans la pierre, aux lourdes paupières et au large sourire.",
+				"level=2,3,4": "Sur l'avant du toit bleu se trouve une grande tête de grenouille sculptée dans la pierre, aux lourdes paupières et à la large bouche, et un filet d'eau bleue tombe de la bouche dans le bassin."
+			},
+			"Sous le bassin, une large bande de carreaux vernissés bleu foncé fait le tour du bâtiment, au-dessus de gros piliers gris entre lesquels il y a des arches de pierre brune.",
+			{
+				"level=0": "À gauche du mur de devant se trouve une entrée d'où pend de la mousse verte en lambeaux, sous un demi-anneau de pierre unie.",
+				"level=1,2,3,4": "À gauche du mur de devant se trouve une entrée d'où pend de la mousse verte en lambeaux, sous un auvent de pierre pointu."
+			},
+			{
+				"level=0,1,2,3": "Le coin avant droit est un porche ouvert et vide, avec un sol de dalles de pierre claire.",
+				"level=4": "Le coin avant droit est un porche ouvert avec un sol de dalles de pierre claire, où une vasque en pierre et de larges urnes sont pleines d'eau."
+			},
+			{
+				"level=2,3,4": "Sur le côté gauche du bâtiment, de l'eau tombe du mur dans une vasque en pierre."
+			},
+			"De fines volutes de lumière bleue montent autour du bâtiment, et de petites étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Une petite maison blanche, plate à l'extrémité gauche et arrondie à l'extrémité droite, avec un haut toit à forte pente de planches violet vif.",
+			"Un gros tube en laiton aux extrémités en verre bleu est posé le long du haut du toit, et trois plaques pointues en laiton pendent en dessous sur chaque pente.",
+			{
+				"level=1,2": "De fines nervures de laiton descendent sur les planches violettes, et un cylindre droit en verre bleu est appuyé contre le bout plat du toit."
+			},
+			"Le toit violet s'arrête avant le bout arrondi, qui est couvert d'un demi-dôme de vitrail bleu, violet et vert vif.",
+			"Une large gouttière en laiton fait le tour de tout le bâtiment au bas des toits, avec des tuyaux bleus brillants posés dedans.",
+			"Sous la gouttière, les murs blancs ont une bande sarcelle le long du haut, et de hauts panneaux de laiton et de bleu foncé sont placés aux coins sur des blocs bruns carrés.",
+			"Dans le mur de devant se trouve une entrée étroite pointue.",
+			{
+				"level=2&choice=0": "Un auvent bleu-violet avec des contours clairs de boutons de fleurs pend au-dessus de l'entrée.",
+				"level=2&choice=1": "Un auvent violet pend au-dessus de l'entrée, en partie replié sur des bras de laiton articulés."
+			},
+			{
+				"level=1": "Un banc, une jarre verte, un morceau de tuyau bleu et une caisse portant un petit pot se trouvent le long du mur de devant.",
+				"level=2": "Le long du mur de devant se trouvent un banc avec un rouleau de tissu violet dessus, une jarre verte, un morceau de tuyau bleu, une caisse portant un petit pot et un tonneau d'eau bleu vif."
+			},
+			{
+				"level=2": "Du tissu violet est drapé sur le mur du bout plat, et deux longues bannières violettes pointues pendent sur le mur arrière."
+			},
+			"De fines volutes de lumière bleue montent autour de la maison, et de petites étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maisonnette carrée en pierre, à un seul niveau, avec un toit à forte pente qui s'incurve vers l'extérieur en bas.",
+			"Le toit est couvert d'ardoises gris-bleu avec un peu de mousse entre elles.",
+			"De grosses poutres en bois suivent la courbe du toit le long de ses bords avant et arrière.",
+			{
+				"level=2": "Une cheminée ronde bleue à chapeau de métal pointu se trouve d'un côté du toit."
+			},
+			"Les murs sont de grands blocs de pierre claire entre des poutres brunes, sur une base de petites arches de pierre basses.",
+			"Le mur de devant a une fenêtre à gauche et une porte rouge à droite, avec quelques marches de pierre jusqu'à la porte.",
+			{
+				"livedin=no": "Les fenêtres, dans les quatre murs, sont pointues en haut, avec du verre ambre et des barreaux noirs courbes.",
+				"livedin=yes": "Les fenêtres, dans les quatre murs, sont pointues en haut, avec des barreaux noirs courbes, et une lumière orange en sort."
+			},
+			{
+				"level=1": "Trois consoles en bois coiffées de métal bleu dépassent du mur de devant, au-dessus de la fenêtre et de la porte.",
+				"level=2": "Un auvent beige à rayure verte et bleue pend au-dessus de la fenêtre de devant, et une lanterne brille en orange sur une console près de la porte."
+			},
+			{
+				"level=1": "Sur le sol sous la fenêtre de devant se trouvent une caisse en bois, une grande jarre verte et un banc vide.",
+				"level=2": "Sur le sol sous l'auvent se trouvent une caisse en bois, une grande jarre verte, et un banc avec une faucille et un petit pot bleu dessus."
+			},
+			"De fines volutes de lumière bleue montent autour de la maison, et de petites étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Une petite maison carrée en bois, plus haute que large, avec un toit à forte pente et des têtes de serpent sculptées aux deux bouts du toit.",
+			"Le haut du toit s'affaisse au milieu et se relève à l'avant et à l'arrière, où les planches de ses bords se rejoignent et se terminent par une paire de têtes de serpent, tournées dans des sens opposés, la gueule ouverte.",
+			"Le toit est couvert de bardeaux pointus qui se chevauchent, rouges et violet grisâtre, avec du jaune-vert entre eux.",
+			{
+				"level=0": "Une poutre simple et droite descend au milieu de chaque pente.",
+				"level=1,2": "Une poutre sculptée descend au milieu de chaque pente et s'enroule vers l'extérieur en haut et en bas."
+			},
+			{
+				"level=1,2": "Juste sous le toit, une rangée de longues défenses blanches courbes dépasse de chaque mur."
+			},
+			"Les murs sont en plâtre blanc en haut, en planches rouges au milieu et en pierre sombre en bas, entre des poteaux d'angle bleu-noir garnis de petites pointes blanches.",
+			{
+				"level=2": "De longues bannières rouges peintes de motifs blancs pointus pendent aux coins, et du tissu rouge est drapé sur les murs latéraux."
+			},
+			{
+				"level=0,1": "Au milieu du mur de devant se trouve une petite porte rouge à bandes de fer noires, sous une épaisse planche.",
+				"level=2": "Au milieu du mur de devant se trouve une petite porte rouge à bandes de fer noires, sous une épaisse planche et un auvent rouge."
+			},
+			"Au-dessus de la porte se trouvent deux fenêtres sombres en forme de goutte, côte à côte.",
+			{
+				"level=0,1": "Au-dessus des fenêtres, sous le sommet du toit, se trouve un triangle de plâtre blanc avec une poutre verticale.",
+				"level=2": "Au-dessus des fenêtres, sous le sommet du toit, pend le grand crâne d'une bête, vert pâle, le museau tourné vers le bas."
+			},
+			{
+				"level=0": "Le mur arrière a deux autres fenêtres en forme de goutte et pas de porte.",
+				"level=1,2": "Le mur arrière a deux autres fenêtres en forme de goutte, une plus grande au-dessus, et pas de porte."
+			},
+			"De fines volutes de lumière bleue montent autour de la maison, et de petites étincelles bleu vif flottent près du sol."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"Une petite machine à eau en deux parties : une cabane ouverte en bois à l'avant, et derrière elle un gros tambour en métal avec un énorme entonnoir bleu dessus.",
+			"L'entonnoir est ouvert vers le ciel, avec un bord ébréché et de l'eau bleu vif qui brille à l'intérieur.",
+			"Le tambour est couché sur le côté, et un gros tuyau bleu à anneaux de laiton descend en courbe jusqu'au sol à chacun de ses bouts.",
+			"À gauche de la cabane, un tuyau plus haut sort du sol et se courbe au-dessus du toit de la cabane.",
+			"La cabane a un toit plat en planches, des poteaux inclinés et des murs latéraux en planches jaunes et vertes.",
+			"À l'intérieur se trouvent deux tonneaux et plusieurs jarres rondes vertes, et deux autres tonneaux, pleins d'eau bleue, se trouvent à sa droite.",
+			"Sur l'arrière du tambour se trouve un visage en laiton avec des sourcils bouclés, des yeux ronds bleus et un très large sourire bleu."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une haute tour étroite avec trois roues à eau en bois l'une au-dessus de l'autre sur son côté droit, et une aile basse à toit plat sur son côté gauche.",
+			"Au sommet de la tour, une longue auge en bois courbe descend de gauche à droite et se termine juste au-dessus de la roue la plus haute.",
+			"La roue du haut est plus haute qu'une porte, celle du dessous est plus petite, et la plus basse a à peu près la taille d'un tonneau.",
+			{
+				"working=no": "Aucune des roues ne bouge.",
+				"working=yes": "Les trois roues tournent, et de l'eau bleu clair coule sur elles."
+			},
+			"L'étage du haut de la tour est en planches brunes, et les étages du dessous sont en blocs de pierre blanche entre de grosses poutres.",
+			{
+				"working=no": "Les quelques fenêtres sont petites et pointues en haut, avec du verre ambre.",
+				"working=yes": "Les quelques fenêtres sont petites et pointues en haut, et une vive lumière orange en sort."
+			},
+			"À l'avant de la tour, des marches de pierre montent à une porte rouge, sous un auvent jaune et vert.",
+			"Le toit de l'aile est une terrasse avec une balustrade, où un tas de sacs se trouve sous un second auvent.",
+			"Une échelle de travers est appuyée contre l'avant de l'aile, avec des caisses et un tonneau ouvert d'eau bleu vif en bas.",
+			"Tout le bâtiment repose sur de petites arches de pierre basses."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un hangar en bois dont d'énormes roues dentées dépassent de son dessus ouvert, avec une grosse chaudière bleue posée au sol à sa gauche, reliée à lui par un gros tuyau.",
+			{
+				"working=no": "Les roues sont en métal bleu avec des dents en bois, serrées l'une derrière l'autre, et elles ne tournent pas.",
+				"working=yes": "Les roues sont en métal bleu avec des dents en bois, serrées l'une derrière l'autre, et elles tournent lentement."
+			},
+			"Les murs du hangar sont en planches brun doré avec une bande verte en bas, encadrées de fer sombre, et le hangar repose sur de courts et gros poteaux.",
+			"À l'avant, quelques marches de bois montent à une plate-forme et à une porte rouge, avec un tuyau bleu courbe au-dessus.",
+			"Sur le mur de droite se trouve une cheminée bleue, ouverte en haut.",
+			{
+				"working=yes": "De la fumée grise monte de la cheminée."
+			},
+			"La chaudière a la forme d'un tonneau et est couchée sur le côté, avec des fentes rouges incandescentes dans son avant bleu arrondi.",
+			{
+				"working=yes": "De la vapeur blanche sort par bouffées au-dessus des fentes rouges de la chaudière."
+			},
+			"Autour du milieu de la chaudière il y a une large bande d'or avec un visage de crapaud de chaque côté, et les yeux et la large bouche souriante sont bleu vif.",
+			"Derrière la chaudière se trouve un haut réservoir bleu, avec un entonnoir au sommet qui contient un peu d'eau bleu vif.",
+			{
+				"working=yes": "De fines volutes de vapeur montent de l'entonnoir."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Un enclos carré avec une simple clôture à barres, un petit abri couvert dans le coin arrière droit, et trois grands animaux étranges couchés sur le sol.",
+			"Les animaux ont des corps lisses et lourds comme celui d'un lamantin, avec deux larges nageoires avant et une queue plate et fourchue.",
+			"Leur peau est turquoise brillant, avec des plis en forme d'anneaux vers le cou.",
+			"Ils n'ont pas de visage, seulement un museau court et émoussé rouge rouille qui se termine par une bouche ronde à petites dents.",
+			"Un animal tend son cou vers une auge en bois vide près de la clôture du fond, un est couché près du portail, et un est couché sous l'abri.",
+			"L'abri est un petit toit à forte pente sur quatre poteaux enveloppés de pierre sombre.",
+			"Ses bardeaux sont rouges et roses, et les planches de rive se croisent aux deux bouts et se terminent par des têtes de serpent sculptées.",
+			"Le portail est au milieu de l'avant, et ses barres sont plus claires que le reste de la clôture."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Une petite zone ronde de pavage, posée à plat dans le sol.",
+			"Une pierre ronde bleu-vert se trouve au milieu, avec deux anneaux de dalles courbes bien ajustées autour d'elle et quelques morceaux plus rugueux et plus gris le long de l'extérieur.",
+			"Des traînées de cuivre orange vif traversent les dalles et longent leurs bords."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite loge basse construite en énormes rondins, avec une tête de castor qui dépasse à chaque coin avant du toit.",
+			"Les têtes sont les bouts clairs et sculptés de deux gros rondins brun-orange qui courent le long des côtés, et elles ont des sourcils froncés, de gros nez ronds et de longues dents de devant.",
+			"Entre elles, l'avant du toit est une seule pente raide de bardeaux clairs et moussus dans un cadre de rondins plus minces.",
+			"L'arrière du toit est arrondi et fait de planches brunes, et une cheminée en métal bleu avec un chapeau pointu s'en élève.",
+			{
+				"working=yes": "De la fumée gris clair monte de sous le chapeau de la cheminée."
+			},
+			"Des souches d'arbre épineuses aux racines étalées soutiennent les quatre coins.",
+			"Au milieu de l'avant se trouve une porte basse et ronde en planches bleu-vert, sous un auvent de courts rondins sciés posés côte à côte.",
+			"Contre le côté droit de la loge, un tissu orange et bleu est tendu entre des perches, au-dessus d'un coffre en bois, de caisses et de quelques sacs."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"Une énorme fosse ronde avec un œil rouge géant à l'intérieur, qui regarde vers le haut.",
+			"Un mur de piliers de pierre et de griffes grises courbes entoure la fosse, et quatre hautes statues à capuche se trouvent à l'extérieur du mur.",
+			"L'œil remplit la fosse d'un côté à l'autre, rouge foncé et humide, avec un iris orange lumineux et une pupille noire arrondie aux deux bouts et étroite au milieu.",
+			"Deux cercles de bronze bordent le rebord de la fosse, avec de courtes pointes ondulées qui pointent vers l'intérieur au-dessus de l'œil.",
+			"Sur le rebord se trouvent les morceaux brisés d'un couvercle rond, noir avec des zigzags dorés et des gemmes rouges, avec du turquoise vif le long des bords brisés.",
+			"Les piliers autour sont à six côtés, gris-bleu et de hauteur inégale, et les griffes s'élèvent entre eux, plus hautes que les piliers.",
+			"Les statues font toutes face à la fosse, dans de longues robes sombres en bas et or pâle aux épaules.",
+			"Leurs capuches sont noires et vides à l'intérieur.",
+			"Derrière chaque tête se trouve un grand cercle doré, ouvert en haut, avec de longues plumes dorées sur son bord extérieur."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Une tour ronde et épaisse, avec un large toit bleu qui l'entoure près du haut, et un grand feu qui brûle au-dessus du toit dans un cercle de poutres en bois.",
+			"Les poutres se courbent vers le haut et vers l'extérieur et se croisent, avec des espaces entre elles.",
+			"Des flammes orange et jaunes montent haut au-dessus de leurs bouts, depuis un sol de pierre vert clair.",
+			"Le toit descend en pente vers l'extérieur de tous côtés, couvert d'ardoises bleues moussues, avec des planches courbes qui le descendent et se relèvent aux bouts.",
+			"Sous le toit se trouve une bande de planches brunes et de consoles, avec un large rebord en bois en dessous.",
+			"À partir du rebord, les murs sont en pierre blanche, encadrés de poteaux en bois sombre, de cercles et d'entretoises inclinées, sur une épaisse base de pierre grise.",
+			"À l'avant, des marches de pierre aux côtés lisses et courbes montent à une porte rouge basse surmontée d'une épaisse poutre en arc.",
+			"Sur les autres côtés, juste au-dessus de la base, il y a de petites fenêtres pointues d'où sort une vive lumière orange."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maison en bois légèrement de travers en forme de L, avec une tour carrée à deux étages à l'angle et deux ailes basses, une à l'avant et une à droite.",
+			"Les murs sont en planches gris-brun patinées.",
+			"La tour a un dessus plat en planches, encadré de quatre grosses poutres.",
+			"Depuis juste sous ces poutres, un toit descend en courbe sur chaque aile, raide en haut et plus plat en bas.",
+			"Les bardeaux sont épais et irréguliers, sarcelle, avec l'usure qui laisse voir le jaune paille, et des bords inférieurs déchiquetés.",
+			{
+				"livedin=no": "Une petite fenêtre à auvent en bois arqué sort du toit de chaque aile, et il y a d'autres petites fenêtres dans les murs, toutes à vitres jaunes.",
+				"livedin=yes": "Une petite fenêtre à auvent en bois arqué sort du toit de chaque aile, et il y a d'autres petites fenêtres dans les murs, toutes brillantes d'une lumière jaune."
+			},
+			"Au bout de l'aile avant se trouve une porte rouge large et basse avec deux bandes de métal sombres en travers.",
+			"Les poteaux d'angle des ailes reposent sur de simples blocs de pierre grise."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une énorme statue en pierre d'une bête, mi-tortue mi-dragon, penchée sur une pierre de foyer ronde.",
+			"Elle est en roche bleu-vert, plusieurs fois plus haute qu'un villageois.",
+			"La bête a une haute carapace bombée, sculptée de nœuds et de spirales et d'un œil de chaque côté.",
+			"Une tête de dragon à cornes, sur un cou épais, sort de sous l'avant de la carapace, au-dessus de la pierre de foyer, avec des défenses courbes et de petits yeux orange.",
+			"Un demi-cercle de pierres dressées brutes soutient la bête, courbé autour de la pierre de foyer et laissant l'avant ouvert.",
+			"De chaque côté de la tête, une patte avant large et plate aux volutes orange passées repose sur ces pierres.",
+			{
+				"hub=0": "Sous la tête de la bête, la pierre de foyer repose sur la terre nue.",
+				"hub=1,2,3": "Sous la tête de la bête, la pierre de foyer est posée dans un sol de pierre rond bleu et orange, avec un large anneau d'or autour."
+			},
+			{
+				"fire=lit": "La pierre de foyer brille d'un blanc doré, des flammes orange en montent vers le menton du dragon, et une fine fumée flotte autour des cornes du dragon.",
+				"fire=out": "Aucun feu ne brûle sur la pierre de foyer, qui est froide et gris-bleu, avec des anneaux sculptés.",
+				"fire=corrupted": "Un feu bleu vif brûle sur la pierre de foyer, et des tentacules noirs s'enroulent hors de la fumée sombre qui l'entoure."
+			},
+			{
+				"hub=1,2,3": "Quatre fins piliers bleus se trouvent en travers de l'avant ouvert, les deux extérieurs hauts et les deux intérieurs courts, chacun surmonté d'un croissant d'or."
+			},
+			{
+				"hub=2,3": "Des buissons verts feuillus à grandes fleurs rouges couvrent les pierres dressées des deux côtés, et des fougères poussent autour de l'arrière de la carapace."
+			},
+			{
+				"hub=3": "Derrière la carapace se trouvent deux piédestaux trapus sculptés de spirales, chacun portant un large plat d'or avec trois petits bols d'or dedans, et de petites pierres sculptées sont posées autour du sol."
+			},
+			{
+				"sacrifice=yes": "Un grand anneau mince de feu orange flotte dans l'air autour de la bête."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Une très petite cabane en bois avec un haut toit arrondi et une petite cour clôturée le long d'un côté.",
+			"Le dessus du toit est couvert de bardeaux vert vif, et ses bords inférieurs raides sont en pierre gris clair, tenus par de fines sangles de fer.",
+			"Les murs sont en planches jaune-orange, avec une rangée de panneaux verts près du sol.",
+			"À l'extrémité avant, une épaisse arche de bois sombre entoure une porte ouverte, et à l'intérieur se trouvent un tonneau et deux caisses empilées.",
+			"Une enseigne en bois à bas pointu pend à une lourde poutre au-dessus de l'arche.",
+			"Une jarre verte se trouve d'un côté de la porte, et de l'autre un petit baquet de légumes ronds et clairs.",
+			"La cour est fermée par une barre entre deux gros poteaux, et en partie couverte d'un auvent de tissu à zigzags jaunes et gris et à rayure verte et bleue.",
+			"Sous l'auvent et autour de lui se trouvent un grand tonneau, une autre jarre verte, une cruche brune et des sacs blancs."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un petit bâtiment à deux étages en pierre brute gris foncé avec un toit bleu très incliné, et une énorme cheminée de cuivre à son coin avant droit.",
+			"La cheminée est plus haute que le bâtiment et faite de plaques de cuivre qui se chevauchent, avec une bouche dorée en forme d'étoile au sommet et un cercle de fentes autour de sa base, rouges et incandescentes à l'intérieur.",
+			"À gauche de la cheminée se trouve un porche bas, avec une étroite porte rouge foncé dans un cadre doré ondulé.",
+			"La salle principale s'élève derrière le porche, sous un toit de bardeaux bleu foncé.",
+			"Une large bordure de cuivre encadre le toit à l'avant et à l'arrière, pointue en haut, avec de grands crochets qui dépassent sur les côtés, et de fines flèches de cuivre sont placées aux coins.",
+			"Une chaudière ronde en cuivre dépasse de l'avant de la salle, au-dessus du porche, avec un évent pointu à son bout.",
+			{
+				"working=yes": "De la fumée grise monte de l'énorme cheminée, de l'évent de la chaudière et d'un second évent sur le côté droit du toit."
+			},
+			"Les fenêtres de la salle sont petites et pointues en haut, avec du verre rouge vif.",
+			"Le long du côté droit de la salle, derrière la cheminée, se trouve une terrasse surélevée aux balustrades dorées courbes, où le feu se voit à travers les fentes d'un petit poêle à dôme.",
+			{
+				"working=yes": "De la vapeur blanche sort par bouffées du haut du poêle."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une forge en pierre sombre avec un toit bleu très incliné et une large entrée ouverte à l'avant, et un marteau géant à son côté droit.",
+			"Le toit principal est en bardeaux bleu foncé et se fait en deux niveaux, une partie basse au-dessus de l'entrée et une partie plus haute derrière, chacune avec une clôture de fer noir à barreaux pointus le long du haut.",
+			"Une large bordure de cuivre encadre l'avant de chaque partie, avec une haute pointe au sommet, et de grands crochets dépassent sur les côtés de la plus haute.",
+			"Deux fines flèches de cuivre sont placées aux coins avant, et une cheminée en métal bleu à chapeau pointu s'élève du côté gauche du toit.",
+			{
+				"working=yes": "De la fumée gris clair sort de sous le chapeau de la cheminée."
+			},
+			"À l'entrée, sous une fenêtre rouge en forme de losange, de larges marches sombres montent entre des piliers de pierre jusque dans une salle ouverte.",
+			{
+				"working=no": "Sur le côté droit de la salle, sous un toit bleu plus bas sur des poteaux, le marteau géant est levé au-dessus d'une grosse enclume, immobile, avec des fentes rouges incandescentes dans sa tête.",
+				"working=yes": "Sur le côté droit de la salle, sous un toit bleu plus bas sur des poteaux, le marteau géant s'abat sur une grosse enclume, avec des fentes rouges incandescentes dans sa tête."
+			},
+			{
+				"working=no": "Deux roues dentées remplissent les ouvertures du mur du fond, sous un gros tuyau bleu à vanne rouge.",
+				"working=yes": "Deux roues dentées, mouillées d'eau bleu clair, tournent dans les ouvertures du mur du fond, sous un gros tuyau bleu à vanne rouge, et de la vapeur blanche sort par bouffées à côté d'elles."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maisonnette à toit rouge très incliné sur une base de pierre sombre, avec deux grosses cheminées bleues au-dessus et un tuyau bleu qui descend en courbe du toit jusqu'à un poêle de fer à l'avant.",
+			"Le haut du toit s'affaisse au milieu, et les planches de rive se croisent à chaque bout et se terminent par des têtes de serpent sculptées.",
+			"Les bardeaux sont pointus et se chevauchent, rouges et rose poussiéreux, avec du jaune-vert entre eux.",
+			"Une cheminée sort de l'arrière du toit et a un chapeau de métal pointu, et l'autre sort de l'extrémité droite et est ouverte en haut.",
+			{
+				"working=yes": "De la fumée grise monte des deux cheminées."
+			},
+			"Le tuyau de devant descend devant un volant de vanne rouge jusque dans le poêle, qui est bas et rond, avec un feu rouge qui brille derrière de petites grilles.",
+			"À gauche du poêle, des marches de pierre claire aux côtés courbes montent à une porte rouge.",
+			"Les murs sont faits de planches étroites rouges et brunes sous une bande de plâtre blanc.",
+			"Sur le côté gauche de la maisonnette se trouve une petite cour clôturée avec des rondins, des tonneaux et des jarres vertes, en partie couverte d'un auvent jaune et vert."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une tour étroite en pierre claire moussue avec une tête de grenouille géante au sommet, et une roue à eau et deux énormes marteaux sur son côté gauche.",
+			"La tête de grenouille est sculptée dans une pierre gris-vert et regarde vers l'avant, avec des yeux aux lourdes paupières et une large bouche entrouverte.",
+			"Elle est placée dans une arche ronde, à l'extrémité avant d'un toit arrondi de bardeaux bleu vif.",
+			"Juste sous le toit, une gouttière pleine d'eau bleu vif fait le tour de la tour.",
+			{
+				"working=no": "La roue à eau est en bois, et elle est immobile à mi-hauteur de la tour, sous un bec de pierre sec dans le toit.",
+				"working=yes": "La roue à eau est en bois, et elle tourne à mi-hauteur de la tour, tandis qu'un jet d'eau tombe sur elle depuis un bec de pierre dans le toit."
+			},
+			{
+				"working=no": "Sous la roue, les deux marteaux, aux têtes de fer bleu, reposent côte à côte sur une plate-forme sombre, reliés à de gros tambours cerclés d'or.",
+				"working=yes": "Sous la roue, les deux marteaux, aux têtes de fer bleu, frappent de haut en bas sur une plate-forme sombre, entraînés par de gros tambours cerclés d'or."
+			},
+			"À droite des marteaux, des marches de pierre à rampes inclinées montent à une arcade de la tour, où pend de la mousse verte en lambeaux.",
+			"Un tuyau bleu à vanne rouge descend le long de l'arrière de la tour.",
+			{
+				"working=yes": "De la vapeur blanche sort par bouffées du tuyau."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Un long et lourd chariot avec un toit arrondi en toile bleu vif qui se prolonge d'un côté en auvent.",
+			"La toile est posée sur cinq arceaux de bois, avec une grosse poutre le long du haut.",
+			"L'auvent s'étend jusqu'à deux hauts poteaux et pend entre eux en un bord déchiré.",
+			"Le chariot a des murs bas en planches bordés de métal sombre, et des caisses et de gros rochers bruts sont posés sur son plancher.",
+			"Les roues sont des disques pleins de bois à épaisses jantes de métal.",
+			"Sous l'auvent, un rocher brun-rouge et gris-vert repose sur quelques planches, avec une pioche appuyée contre lui.",
+			"Une pelle est appuyée contre une roue, et près de l'autre se trouve une petite boîte en bois contenant un morceau de pierre sombre."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Un petit hangar en bois à côtés ouverts avec un grand toit arrondi, surélevé du sol sur quatre poteaux courts et épais.",
+			"Le toit fait environ la moitié de la hauteur du hangar.",
+			"Il est fait de planches, rouge vif en haut, puis gris-blanc, puis brun foncé en bas, avec des sangles de fer noires en travers.",
+			"D'épaisses poutres claires suivent la courbe du toit aux deux bouts, et l'espace sous la courbe est rempli de planches jaunes.",
+			"Sous le toit il n'y a pas de murs, seulement un poteau à chaque coin et quelques barres autour du plancher en planches.",
+			"Des tonneaux, des caisses, de grands pots verts, des sacs, un tas de roche grise, des pierres carrées gris-bleu et une boîte ouverte de rochers sont posés sur le plancher.",
+			"À l'avant, une courte rampe de planches descend jusqu'au sol."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Un entrepôt à deux étages, en pierre en bas et en bois en haut, avec une terrasse en planches autour de l'avant et du côté droit de l'étage.",
+			"L'étage a un toit rouge vif très incliné et des murs de planches brun doré et de panneaux verts.",
+			"À l'avant, une porte rouge sous son propre petit toit rouge ouvre sur la terrasse, qui a une balustrade en bois.",
+			"Sur le côté droit de la terrasse, un tissu jaune et vert est tendu sur des perches au-dessus de sacs, d'un tonneau et de jarres d'argile vertes.",
+			"Le rez-de-chaussée est en pierre blanche entre des poutres claires, avec des fenêtres de verre ambre et orange, pointues en haut.",
+			"Au milieu de son avant, quelques marches de pierre montent à une porte rouge foncé sous une poutre courbe en bois.",
+			"À droite de cette porte, sous la terrasse, se trouve un magasin ouvert avec des caisses, des jarres et de grands tonneaux, et une rampe de planches y monte.",
+			"Une lanterne qui brille en orange pend à côté de la rampe à une console en bois courbe, et tout le bâtiment repose sur de petites arches de pierre basses."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une haute maison étroite en pierre, à deux étages, avec un porche couvert sur son côté droit.",
+			"Le toit de la maison est raide, gris-bleu et un peu moussu, et ses pentes avant et arrière s'incurvent vers l'extérieur en bas.",
+			"D'épaisses poutres en bois longent les bords gauche et droit du toit et dépassent du sommet.",
+			"Une cheminée bleue ronde avec un anneau de laiton et un chapeau de métal pointu est placée sur la pente arrière.",
+			{
+				"working=yes": "De la fumée gris clair sort de sous le chapeau de la cheminée."
+			},
+			"Les murs sont en pierre blanche dans une ossature de bois brun, sur une base de petites arches de pierre basses.",
+			{
+				"working=no": "Les fenêtres des deux étages sont pointues en haut, avec du verre ambre et des barreaux noirs courbes.",
+				"working=yes": "Les fenêtres des deux étages sont pointues en haut, et une lumière orange en sort."
+			},
+			"Quelques marches de pierre montent à la porte d'entrée rouge, et un petit pot est posé sur une caisse à gauche des marches.",
+			"Le toit du porche descend en courbe depuis le côté de la maison jusqu'à deux poteaux, et une enseigne en bois vierge pend à son coin avant.",
+			"Sous le toit du porche se trouvent une seconde porte rouge et une table en planches avec des bancs.",
+			"Une jarre verte et deux grands tonneaux d'eau bleu vif se trouvent juste devant le porche."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maison à un étage en forme de L, avec un grand chaudron sur son toit.",
+			"La longue partie de la maison est placée en travers à l'arrière, et une courte aile avance depuis son extrémité gauche.",
+			"Les deux parties ont des toits arrondis, avec de la pierre claire sculptée le long du haut, des feuilles vertes qui se chevauchent sur les côtés, et des poutres courbes en bois brun rougeâtre le long des bords.",
+			"Le chaudron est au milieu du long toit, gris-bleu et plein d'un liquide violet brillant.",
+			"Une fine cheminée s'élève derrière lui, et un gros tuyau va du côté du chaudron le long du toit et descend le long du mur arrière.",
+			{
+				"working=yes": "De la vapeur sarcelle monte du chaudron, de la fumée grise sort de la cheminée, et un jet de vapeur blanche jaillit du tuyau à l'arrière."
+			},
+			{
+				"working=no": "Les murs sont sarcelle, avec de petites fenêtres pointues en verre bleu et violet.",
+				"working=yes": "Les murs sont sarcelle, avec de petites fenêtres pointues qui brillent d'une vive lumière bleue."
+			},
+			"Sur le mur avant de la courte aile se trouve la tête sculptée d'un renard à deux longues cornes, et les poteaux d'angle de chaque côté sont surmontés de boutons de fleurs bleus.",
+			"L'entrée est dans la longue partie, à droite de l'aile, sous un auvent de grands pétales bleu clair.",
+			"Entre l'entrée et l'aile, un second chaudron de liquide violet, avec un bec sur le côté, est posé sur un petit poêle de fer.",
+			{
+				"working=yes": "De la vapeur sarcelle monte du second chaudron."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maisonnette avec un toit en dôme de grandes feuilles vertes, et un chaudron posé à l'extérieur sur sa droite.",
+			"Les feuilles sont vert vif et pointues, elles se chevauchent en rangées, et les plus basses dépassent au-dessus des murs.",
+			"Des poutres brun cuivré se courbent sur le dôme depuis ses quatre coins et se croisent au sommet, au-dessus d'un chapeau de pierre claire sculptée.",
+			"Une cheminée en métal bleu à chapeau pointu sort du côté gauche du dôme.",
+			{
+				"working=yes": "De la fumée grise monte de la cheminée."
+			},
+			"Des troncs d'arbre tordus soutiennent le toit, et entre eux se trouvent des murs sarcelle peints de volutes, sur une base de pierre sculptée de vignes entrelacées.",
+			{
+				"working=no": "Les fenêtres basses sont pointues en haut, avec des vitraux bleus et violets.",
+				"working=yes": "Les fenêtres basses sont pointues en haut, et une vive lumière bleu clair en sort."
+			},
+			"Sur le côté droit de l'avant se trouve une porte étroite pointue avec des fentes sombres, sous son propre petit toit de feuilles.",
+			"Au détour du coin depuis la porte se trouve un gros réservoir en métal bleu avec un volant de vanne rouge.",
+			"Derrière le réservoir, sur une plate-forme de pierre, se trouve le chaudron, qui est rond, en fer et plein d'un liquide violet vif.",
+			{
+				"working=yes": "De fines volutes de vapeur montent du chaudron."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Une petite église en pierre blanche et bois brun, avec un toit très incliné et une tour ronde qui s'élève du toit près de l'avant.",
+			"La tour a d'étroites fenêtres ambre, un toit pointu en ardoise gris-bleu, et de longues bannières rouges à motifs blancs sur ses côtés.",
+			"Le toit principal est en ardoise gris-bleu avec un peu de mousse, et chaque côté descend en deux étapes qui s'incurvent vers l'extérieur en bas.",
+			"Aux extrémités avant et arrière du toit, d'épaisses poutres en bois suivent ces courbes et se relèvent aux bouts.",
+			"Les murs sont de grands blocs de pierre blanche entre des poutres sombres, sur une large base de brique grise.",
+			"De hautes fenêtres pointues en verre ambre à cadres dorés sont placées dans les murs, trois le long de chaque côté, une à l'arrière et une à l'avant.",
+			"Sous la fenêtre de devant, des marches de pierre montent à une large arcade basse sans porte, avec un plancher de planches à l'intérieur.",
+			"Une rampe lisse et étroite en pierre blanche descend au milieu des marches."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Une petite forge sur une plate-forme en bois, avec une petite cabane sur la moitié gauche et une fournaise de brique à dôme à l'air libre sur la moitié droite.",
+			"La plate-forme est surélevée du sol sur de courts et gros poteaux de métal gris-bleu.",
+			"La cabane a un toit bas et arrondi en planches, rouge vif au milieu et usé et pâli, gris clair, sur les côtés.",
+			"Ses murs gauche et arrière sont en planches jaunes au-dessus d'une bande verte, et le côté vers la fournaise est ouvert.",
+			"À l'avant de la cabane, trois marches de bois montent à une porte ouverte, et une lanterne qui brille en ambre pend au coin gauche.",
+			"À l'intérieur se trouvent des caisses, des jarres rondes et un tonneau d'eau bleu vif.",
+			"La fournaise est un dôme de briques gris-bleu, avec des braises rouges qui brillent derrière sa grille et une cheminée de brique à sommet de cuivre.",
+			"Une enclume noire est placée devant la fournaise.",
+			"Sous la plate-forme se trouve un long réservoir bleu, avec une vanne ronde rouge à l'arrière."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Un petit abri de pierre à toit en dôme, ouvert à l'avant, construit autour d'un feu.",
+			"Le toit repose sur de gros poteaux bruts en pierre bleu-vert, disposés en demi-cercle autour de l'arrière et des côtés du feu, avec des espaces entre eux.",
+			"De longues pierres lourdes sont posées en travers du haut des poteaux, et le dôme repose sur elles.",
+			"Deux têtes de dragon sont sculptées à l'arrière du dôme, tournées dans des sens opposés, la gueule ouverte et les dents découvertes.",
+			{
+				"hub=0": "Au milieu de l'abri, une pierre de foyer basse et ronde, sculptée de lignes courbes, repose sur la terre nue.",
+				"hub=1,2,3": "Au milieu de l'abri, une pierre de foyer basse et ronde, sculptée de lignes courbes, est posée dans un large sol de pierre bleu et orange, avec un large anneau d'or autour."
+			},
+			{
+				"fire=lit": "Des flammes orange jaillissent de la pierre de foyer.",
+				"fire=out": "Aucun feu ne brûle sur la pierre de foyer, qui est froide et gris-bleu."
+			},
+			{
+				"hub=1,2,3": "Quatre fins piliers bleus se trouvent en travers de l'avant ouvert, les deux extérieurs hauts et les deux intérieurs courts, chacun surmonté d'un croissant d'or."
+			},
+			{
+				"hub=2,3": "Des buissons verts feuillus à grandes fleurs rouges couvrent les poteaux des deux côtés, et une rangée de fougères pousse le long de l'arrière."
+			},
+			{
+				"hub=3": "Derrière l'abri se trouvent deux piédestaux trapus sculptés de spirales, chacun portant un large plat d'or avec trois petits bols d'or dedans, et de petites pierres sculptées sont posées autour du sol."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite cabane à toit arrondi qui descend jusqu'au plancher des deux côtés, surélevée sur de courts poteaux de métal, avec quatre gros tuyaux bleus qui en dépassent.",
+			"Le toit est fait de planches rouge vif au sommet et de planches blanches usées plus bas.",
+			"L'avant est un mur plat de planches brun doré sous une épaisse arche de bois.",
+			"Au milieu se trouve une porte rouge, avec un petit porche et trois marches de bois.",
+			"À gauche de la porte, le premier tuyau sort du haut du toit, se courbe par-dessus le bord et descend jusqu'au sol, en passant devant un volant de vanne rouge.",
+			{
+				"working=yes": "De la vapeur blanche sort par bouffées à côté du volant de vanne."
+			},
+			"À droite de la porte, un tuyau plus court sort du mur et se courbe vers le bas.",
+			"Sur le côté gauche du toit, un troisième tuyau se dresse tout droit.",
+			{
+				"working=yes": "De la fumée grise monte du tuyau vertical."
+			},
+			"Sur le côté droit du toit, le quatrième tuyau dépasse et se courbe, sa large bouche tournée vers le sol.",
+			"Des jarres vertes, des caisses et des tonneaux sont posés sur le sol autour de la cabane, et deux des tonneaux sont pleins d'eau bleu vif."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une petite maison en pierre sombre avec un toit bleu très incliné, des roues dentées sur son mur avant, et un marteau mécanique géant appuyé contre son côté droit.",
+			"Le toit est en bardeaux bleu foncé entre trois nervures de cuivre courbes, avec une clôture de fer noir à barreaux pointus le long du haut.",
+			"De courtes pointes de cuivre longent son bord inférieur de tous côtés, et une cheminée en métal bleu à chapeau pointu s'élève à l'arrière.",
+			{
+				"working=yes": "De la fumée gris clair sort de sous le chapeau de la cheminée."
+			},
+			"Dans le mur avant de lourds blocs gris-bleu se trouve une étroite porte rouge foncé dans un cadre de cuivre pointu et ondulé.",
+			{
+				"working=no": "À droite de la porte se trouvent deux roues dentées en métal bleu et laiton, une grande et une petite, emboîtées l'une dans l'autre et immobiles.",
+				"working=yes": "À droite de la porte, deux roues dentées en métal bleu et laiton, une grande et une petite, tournent ensemble sur le mur."
+			},
+			{
+				"working=no": "Le marteau est monté sur une base de briques, entre deux gros disques de laiton, et son énorme tête est levée, immobile, au-dessus d'une énorme enclume.",
+				"working=yes": "Le marteau est monté sur une base de briques, entre deux gros disques de laiton, et il abat son énorme tête sur une énorme enclume."
+			},
+			"Des fentes rouges incandescentes brillent sur les côtés de la tête du marteau.",
+			"Sur le mur gauche de la maison se trouvent deux fenêtres pointues, rouges à l'intérieur, et un gros tuyau bleu traverse le mur arrière.",
+			{
+				"working=yes": "De la vapeur blanche sort par bouffées du tuyau."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un atelier en pierre sombre avec un toit bleu très incliné, et une terrasse plate en pierre sur sa droite d'où s'élève une énorme cheminée de cuivre.",
+			"Le toit est couvert de bardeaux bleu foncé, et ses bords inférieurs sont découpés en larges courbes avec des pointes aiguës entre elles.",
+			"Des bordures de cuivre courbes encadrent le toit aux deux bouts, une clôture de fer noir à barreaux pointus longe le haut, et un fin tuyau de poêle en cuivre à chapeau pointu s'élève de l'arrière.",
+			"Sous le bord avant du toit, de basses marches montent à une porte rouge foncé dans un cadre de cuivre ondulé, avec une fenêtre pointue rouge vif à sa gauche.",
+			"La terrasse a une balustrade de fer, et des tonneaux d'eau bleu vif sont posés dessus autour de la cheminée.",
+			"La cheminée devient plus étroite vers le haut et a une bouche dorée en forme d'étoile.",
+			{
+				"working=yes": "De la fumée grise monte de la cheminée et du tuyau de poêle."
+			},
+			"Sous la terrasse, le bâtiment est ouvert entre d'épais piliers de pierre, et on y voit la fournaise au bas de la cheminée, avec un feu qui brille en orange à travers ses fentes, et une enclume devant elle."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Un petit marché au bord de la route, avec un chariot peint et un étal en bois côte à côte.",
+			"Le chariot est une cabine à toit rond sur quatre grandes roues à rayons, avec trois marches jusqu'à une porte en bois cintrée au bout avant.",
+			"Son toit est rouge, et ses côtés bleu foncé sont peints de rubans blancs en boucles.",
+			"Un tissu vert à milieu turquoise est posé sur le haut du chariot et pend des deux côtés.",
+			"L'étal est une petite cabane de planches jaunes avec un toit arrondi, vert le long du haut et gris-blanc plus bas.",
+			"Le côté tourné vers le chariot est ouvert au-dessus d'un comptoir, avec des sacs et une caisse dessus.",
+			"Un gros poteau dépasse à travers le toit de l'étal, avec un bras en bois qui tient une enseigne en forme d'écu au-dessus du comptoir.",
+			"Une basse clôture à barres part des deux bouts de l'étal, avec des tonneaux, des caisses et des pots verts le long.",
+			"Au bout avant de la clôture se trouve un poteau indicateur de travers, avec une flèche de métal pointue en haut et une lanterne qui brille en orange en dessous."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Un lourd chariot construit comme une cage à animaux, fait de bois et de fer, avec un grand crâne d'animal à l'avant et des pointes sur ses roues.",
+			"Le crâne est monté au-dessus des barreaux avant, et il est blanc-vert pâle, avec un bec crochu, de profondes orbites et de longues dents courbes qui pendent en dessous.",
+			"Derrière lui, des bandes de peau rouge avec un réseau de fissures claires recouvrent le toit, entre des barreaux de fer courbes, et une petite cage ronde se trouve au bout arrière.",
+			"Des barreaux de fer verticaux ferment les deux bouts du chariot, et à travers eux on voit des caisses, de gros os blancs et un baquet avec un œuf clair.",
+			"Les roues sont en métal gris-bleu, plus grandes à l'arrière, avec des pointes aiguës tout autour de leurs jantes.",
+			"Une grosse chaîne à pointes pend bas en travers de l'avant.",
+			"D'un côté, une longue bande de peau rouge s'étire du toit par-dessus une perche tordue jusqu'au sol.",
+			"Dans l'espace en dessous se trouvent un tas de cages en fer, une hache et des pièges en acier aux dents irrégulières."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Une haute machine ronde en métal bleu, laiton et verre, large en bas, avec une colonne étroite qui s'élève du milieu.",
+			"Elle repose sur un gros anneau de laiton bosselé.",
+			"La partie la plus basse est une bande de plaques bleues rivetées, et au-dessus se trouve un large dôme de verre à nervures de laiton.",
+			"La colonne s'élève du haut du dôme, avec un bulbe de verre rond à mi-hauteur, à l'intérieur de barres de laiton, et une cheminée bleue au sommet qui s'évase vers son bord.",
+			"Trois globes de verre plus petits à chapeaux de laiton sont placés autour du dôme, reliés à la colonne par des tuyaux bleus coudés.",
+			{
+				"water=Drizzle Water": "Un liquide vert citron vif aux volutes jaunes remplit le bulbe, le dôme et les globes.",
+				"water=Clearance Water": "Un liquide orange ambré aux volutes jaune doré remplit le bulbe, le dôme et les globes.",
+				"water=Storm Water": "Un liquide bleu vif aux volutes plus pâles remplit le bulbe, le dôme et les globes."
+			},
+			"À l'avant, un large capot de laiton dépasse des plaques bleues, avec deux courts tuyaux dessus qui pointent vers le haut et vers l'extérieur.",
+			"Un gros bec brun sort de sous le capot et descend en pente jusqu'au sol."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Une maison en bois en deux parties, une haute à droite et une basse à gauche, avec des toits rouge vif sur les deux.",
+			"Une poutre de fer gris-bleu longe chaque côté du toit le plus haut, près de son bord inférieur.",
+			"La partie haute a deux étages et pas de mur avant, de sorte que les deux étages sont visibles.",
+			"À l'étage se trouve un grenier avec un plancher de planches et une balustrade, où une enseigne en bois en forme d'écu pend à une poutre sous la pointe du toit.",
+			"En bas se trouvent des sacs blancs, des jarres d'argile vertes et des caisses.",
+			"La partie basse a une large porte rouge, et devant elle se trouve un seul poteau, avec de minces cordes lâches tendues de lui à la maison.",
+			"Les murs sont des planches brun doré au-dessus de panneaux verts, tous encadrés de bois sombre.",
+			{
+				"working=no": "Sur les côtés et à l'arrière, il y a de petites fenêtres à vitres jaunes, chacune sous son petit toit de bois.",
+				"working=yes": "Sur les côtés et à l'arrière, il y a de petites fenêtres, chacune sous son petit toit de bois, et une lumière orange en sort."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Un chariot en bois à haut toit arrondi de planches rouges, ouvert à l'avant et chargé de rondins à l'intérieur et à l'extérieur.",
+			"Il repose sur quatre roues pleines en bois à jantes de fer, et d'épais cerceaux de fer gris-bleu se courbent sur le toit.",
+			"Des troncs de bouleau entiers aux bouts grossièrement pointus sont sanglés à l'extérieur, un le long du haut et d'autres le long des côtés.",
+			"L'avant est une haute arche de fer, avec un fagot de bois fendu attaché de chaque côté.",
+			"Deux très grandes haches sont croisées au sommet de l'arche, et une lanterne brille en orange en dessous.",
+			"Une courte rampe de planches monte à travers l'arche jusqu'à un tas de gros rondins qui remplit presque le chariot.",
+			"Sur le sol à côté du chariot se trouvent deux caisses, un tas de rondins sombres, et une souche d'arbre avec une hache plantée dans le dessus."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un bâtiment bas et lourd en rondins en forme de la lettre L, avec deux roues à eau et un gros tuyau qui dépassent de son toit.",
+			"La longue partie du L avance à gauche, et la courte partie s'étend vers la droite à l'arrière.",
+			{
+				"working=no": "La plus grande roue est à moitié enfoncée dans le toit de la longue partie, avec des pales de métal bleu et des dents de bois pointues, et elle ne tourne pas.",
+				"working=yes": "La plus grande roue est à moitié enfoncée dans le toit de la longue partie, avec des pales de métal bleu et des dents de bois pointues, et elle tourne, de l'eau bleu clair coulant sur elle."
+			},
+			"De chaque côté de la roue, un visage sévère au long nez est sculpté dans le bois clair en son centre.",
+			"Derrière cette roue, le tuyau bleu sort du toit et se courbe pour y redescendre, et la plus petite roue est dans le toit de la courte partie.",
+			{
+				"working=yes": "De l'eau bleu clair éclabousse la plus petite roue."
+			},
+			"Autour des roues, le toit est arrondi et couvert de couches déchiquetées d'écorce, moussues et couleur rouille en haut et plus claires plus bas.",
+			"D'énormes rondins rougeâtres sont posés le long de son bord inférieur, avec leurs bouts taillés en pointes émoussées.",
+			"Les murs sont des rondins empilés entre des souches d'arbre épineuses, avec une porte basse et ronde en planches bleu-vert à l'avant de la longue partie.",
+			{
+				"working=no": "La courte partie est ouverte en dessous, et une énorme lame de scie dentée y est suspendue, immobile, au-dessus de deux longues poutres sombres posées au sol.",
+				"working=yes": "La courte partie est ouverte en dessous, et une énorme lame de scie dentée y tourne au-dessus de deux longues poutres sombres posées au sol."
+			}
+		]
+	}
+}

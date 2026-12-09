@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Une massive tour carrée en brique claire, la Forge de Laiton, se trouve sur le bas monticule de roche à droite de la Citadelle.",
+			"Des corniches de pierre font le tour de la tour, de gros tuyaux bleus à colliers de laiton sont fixés à ses côtés, et deux courtes cheminées à chapeau de laiton sont sur le toit.",
+			"Une petite salle à colombages au toit bleu est construite contre son côté gauche, avec une rangée de grandes roues dentées derrière elle."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"Au sommet de la hauteur rocheuse à droite se trouve le Monastère de la Flamme vigilante, une église en pierre blanche à deux tours carrées et de hautes flèches aiguës bleu clair.",
+			"Une lumière dorée brille de la porte cintrée et de la paire de fenêtres pointues entre les tours, et la longue salle sombre derrière elles disparaît dans une brume bleue."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"En bas, la Citadelle est large et blanche, avec d'épais murs inclinés des deux côtés d'une haute porte cintrée, et des ferronneries sombres enroulées au-dessus de la porte.",
+			"De là, la tour se rétrécit par paliers, bordée de rangées de hautes arches, jusqu'aux deux moitiés minces du sommet.",
+			"Leurs bords intérieurs brillent en orange, et sur un panneau sombre entre elles brille un emblème orange de brin feuillu."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"Tout en haut de la haute falaise à gauche, bien au-dessus de la plaine, se trouve le Quartier général de la Première Aube.",
+			"C'est une haute salle à colombages aux murs de brique blanche, avec un toit bleu courbe et deux tourelles rondes en bois à toits bleus pointus, et trois grandes roues en bois à rayons sont fixées à son côté."
+		]
+	},
+	"Home": {
+		"text": [
+			"Sur l'herbe au premier plan, juste à gauche du centre, se trouve votre maison, une petite maison en bois.",
+			"Son toit moussu à bardeaux bleus descend d'un haut sommet pointu jusqu'au sol des deux côtés, et sa façade brun-orange a deux petites entrées pointues et une fenêtre étroite au-dessus d'elles.",
+			"À côté se trouve un rocher sculpté en tête de vieil homme renfrogné avec une longue moustache et une barbe."
+		]
+	},
+	"Market": {
+		"text": [
+			"Des centaines de maisons à colombages et de courtes tours rondes aux toits orange-rouge vif, la ville autour de la Place Sombre, sont serrées les unes contre les autres sur la plaine au pied de la Citadelle.",
+			"De minuscules fenêtres brillent en jaune dans les murs, et une brume bleue flotte dans les rues."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Un grand bâtiment en pierre grise à plusieurs ailes, les Archives d'Obsidienne, se trouve sur l'herbe au bas du versant de gauche.",
+			"Ses toits bleus moussus se terminent par des sommets courbes bordés d'or, et en dessous une lumière ambre brille dans des rangées de fenêtres pointues.",
+			"Les portes cintrées sont rouges, et un épais lierre vert couvre l'extrémité droite du bâtiment."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"À la lisière de la forêt, au premier plan à droite, se trouve la Porte des Pionniers, une haute maison à colombages aux murs blancs et aux toits bleus très inclinés et moussus qui s'incurvent vers l'extérieur en bas.",
+			"Un long hangar ouvert avec des chariots bâchés à l'intérieur est construit contre son côté, et un autre chariot à bâche rouge vif est placé près des marches de devant."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Loin à gauche de la Citadelle, au sommet de l'étroit éperon de roche sombre, se trouve la Flèche de l'Avant-garde.",
+			"C'est une tour mince et ronde gris-bleu foncé, avec des nervures verticales et des anneaux de petits crochets tout du long, et au sommet un cercle de grandes griffes se courbe vers l'intérieur autour d'un espace vide."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Une large vallée brumeuse vue d'en haut, avec une énorme tour blanche au milieu et un volcan encore plus grand derrière elle.",
+			"À gauche le ciel est bleu pâle et crème, avec un peu d'or dans les nuages, et vers la droite il s'assombrit en une profonde tempête bleue.",
+			"Le volcan remplit l'arrière-plan à droite du centre, avec des traînées de lave orange incandescente sur ses pentes gris-vert et son sommet caché dans la tempête.",
+			"La tour blanche à son pied est la Citadelle, qui est fendue en deux au sommet.",
+			"Une lumière orange vif brûle dans la fente, et un faisceau de feu orange jaillit tout droit de là dans les nuages.",
+			"À gauche de la Citadelle, un étroit éperon de roche sombre se trouve devant de basses collines brumeuses, et à droite se trouve un bas monticule de roche nue.",
+			"Une plaine plate s'étend devant la tour, et plus près de vous une ceinture de forêt sombre traverse la vallée, avec de la brume entre les arbres.",
+			"Au premier plan à gauche, un versant vert parsemé de rochers monte jusqu'à une haute falaise, dont le sommet plat surplombe un à-pic, et un chemin clair y monte en serpentant.",
+			"À droite, une seconde hauteur rocheuse sort de la forêt, avec une épaisse brume qui s'en échappe."
+		]
+	}
+}

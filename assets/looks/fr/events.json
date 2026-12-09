@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"Un petit cimetière carré en ruines, ouvert sur le ciel, avec un muret bas et brisé tout autour et quatre pierres tombales à l'intérieur.",
+			"Un pilier court et épais se trouve à chaque coin du mur, avec un chapeau plat de cuivre orange en forme d'étoile dentelée.",
+			"Au milieu de chaque côté se trouve une arche, plus haute que les piliers, construite en pierre bleu-vert pâle avec un bord doré. Deux des arches sont entières. Les deux autres sont brisées à mi-hauteur, si bien qu'il n'en reste qu'une moitié courbe.",
+			"Les pierres tombales se trouvent sur un dallage fissuré, chacune dans un petit tas de rochers. Elles sont en pierre crème pâle, arrondies en haut, et chacune est sculptée d'un soleil noir hérissé de pointes au-dessus d'une longue ligne noire.",
+			"Deux grosses racines brunes sortent du sol. L'une se courbe sur une arche brisée, et l'autre est posée en travers du mur, à un coin."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"Une grande arche de pierre, remplie d'une vive lumière, au milieu d'un cercle de plus petites arches.",
+			"La grande arche se dresse seule sur deux lourds piliers. Elle est construite en blocs bleu-vert et brun-rouge, avec une bande dorée tout en haut.",
+			"La lumière remplit l'ouverture d'un côté à l'autre, turquoise au milieu et bleu violacé foncé sur les bords.",
+			"Les plus petites arches sont faites de la même pierre et du même or. Elles sont côte à côte, chacune partageant ses piliers avec la suivante, et le cercle est ouvert à l'avant pour laisser une entrée.",
+			"Le sol à l'intérieur du cercle est un large disque de pierre vert pâle, dans lequel sont incrustés des cercles de lignes de cuivre enroulées.",
+			"Derrière le cercle, une énorme racine brune sort d'un dallage brisé, et son bout se courbe au-dessus des arches."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Trois grandes arches de pierre, l'une derrière l'autre, restes d'un court passage qui a perdu presque tout son toit courbe.",
+			"La première et la dernière arche sont entières. Ce sont d'épais demi-cercles de blocs bleu-vert et brun-rouge, bordés d'or usé, et elles reposent sur des piliers carrés avec des bandes rouge rouille.",
+			"L'arche du milieu est brisée près du sommet, et le bout de son bord doré dépasse dans le vide.",
+			"D'un côté, un morceau courbe du toit reste entre l'arche du milieu et la dernière. Ses blocs pâles sont tachés de mousse jaune-vert.",
+			"Les murs qui relient les piliers sur les côtés sont pour la plupart écroulés, bas et déchiquetés.",
+			"Sur le sol du passage se trouve une petite plaque ronde avec des cercles de cuivre incrustés, et des morceaux pointus de pierre bleue se dressent dessus et autour."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"Les ruines d'un temple à peu près carré, ouvert sur le ciel, avec des arches brisées le long de ses côtés.",
+			"On y entre par deux arches rondes, côte à côte.",
+			"En face d'elles, au milieu du mur du fond, se trouve une arche plus grande, fermée par une énorme dalle dressée de roche crème et orange.",
+			"Un soleil noir aux rayons ondulés est taillé dans la dalle. Une tache de feu orange brille au milieu du soleil, et une longue fente noire descend de là. L'arrière de la dalle porte le même soleil.",
+			"Des deux côtés, les arches sont brisées à mi-hauteur, et des morceaux de toit courbe couverts de mousse restent entre elles.",
+			"Toutes les arches sont en pierre bleu-vert et brun-rouge avec des bords dorés.",
+			"Le sol au milieu est un large disque pâle avec des cercles de cuivre incrustés, et de chaque côté une grosse racine brune se courbe au-dessus du mur."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"Un grand coffre au trésor avec un couvercle haut et arrondi et un visage de lion sur le devant.",
+			"Le visage est sculpté dans une pierre argentée, sur une plaque ronde qui va du couvercle presque jusqu'au sol.",
+			"Il a l'air en colère, avec un front lourd, un large nez plat et d'étroits yeux orange, et la bouche est ouverte sous d'épaisses moustaches.",
+			"Le couvercle est en bois brun-rouge avec des lignes sombres, anguleuses et recourbées incrustées.",
+			"D'épais cerceaux de métal bleu-gris passent par-dessus, d'avant en arrière, deux autour du milieu et d'autres serrés à chaque bout.",
+			"La caisse sous le couvercle est basse, faite de planches rouges dans une lourde base de métal. Des serrures carrées avec des trous de clé retiennent les cerceaux extérieurs contre elle, devant et derrière."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"Deux chauves-souris mortes, de la taille de personnes, couchées sur le dos, les pieds joints et les ailes étalées sur le sol.",
+			"Leurs ailes ont de longs doigts osseux blancs avec de la peau rouge vif tendue entre eux. Leurs visages ont de longs museaux et sont sombres avec des marques blanches.",
+			"Une chauve-souris porte une courte cape rouge et un capuchon bordés d'or, et un pantalon brun. Sa tête repose contre un rocher gris.",
+			"L'autre est habillée de violet foncé du capuchon jusqu'aux bottes.",
+			"Une machine en laiton, avec une lentille ronde rouge lumineuse, est sanglée sur la poitrine de chaque chauve-souris. Elle a deux bras de métal articulés qui se terminent par des griffes, posés sur les côtés de la chauve-souris.",
+			"Une pioche à long fer d'acier est posée entre les deux corps, une pelle à manche court est posée à côté du rocher, et des brindilles nues et fourchues sortent du sol tout autour."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Deux castors trapus et morts, en manteaux à capuchon vert pâle, couchés sur le sol avec leurs haches à côté d'eux.",
+			"L'un est couché sur le dos, les bras et les jambes écartés. Dans son capuchon ouvert se trouvent une fourrure orange, un nez sombre et une longue barbe pâle qui couvre sa poitrine.",
+			"L'autre est couché face contre terre, avec une ceinture de cuir brun autour du manteau et de gros gants bruns. Une queue plate et ronde grise dépasse de sous l'ourlet.",
+			"Les deux haches ont des fers d'acier bleu foncé et d'épais manches brun-rouge.",
+			"Quelques brindilles pâles et sans feuilles sortent du sol autour des corps."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"Un cerf bleu-gris foncé avec des bois rouges lumineux et un visage d'os nu, debout, la tête haute.",
+			"Les bois sont sombres à la sortie de la tête, puis deviennent rouge vif. Ils se courbent loin vers les côtés et se ramifient vers le haut en pointes aiguës.",
+			"Entre eux est suspendue une étoile à quatre branches de lumière dorée, avec une lueur rouge autour.",
+			"Le visage est un crâne pâle et fissuré, avec un nez sombre et de grands yeux rouge vif cernés d'ombre.",
+			"Une épaisse crinière hirsute bleu-gris couvre le cou et la poitrine.",
+			"Le corps est fort et lisse, et les pattes foncent jusqu'au presque noir aux sabots.",
+			"Une lumière jaune brille sur le sol sous le cerf, et des étincelles dorées et orange montent dans l'air. De larges traînées courbes de lumière jaune tournent autour de tout l'animal."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"Un énorme tonneau couché sur le côté, dans un petit carré délimité par une corde et quatre courts poteaux de bois.",
+			"Le tonneau est en lourd bois brun doré avec deux larges cerceaux de métal bleu-gris, et il repose sur une grossière dalle de métal maintenue par de gros boulons.",
+			"Au milieu d'un bout se trouve un collier de laiton avec une manette de vanne rouge vif.",
+			"L'autre bout a un bouchon lisse jaune terne qui bombe vers l'extérieur.",
+			"La corde entre les poteaux est sombre et lâche, et un petit panneau de bois vierge se trouve devant la manette."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"Une grande fleur rouge sur une courte tige épaisse, avec de longs pétales qui pendent tout autour, presque jusqu'au sol.",
+			"Tout en haut se trouve un bouton noir et rouge brillant, avec un cercle de perles rouges brillantes autour.",
+			"De larges pétales rouge vif s'étalent sous le bouton et se courbent vers le bas de tous les côtés. Ils ont des nervures sombres et deviennent noirs au bout.",
+			"Entre eux pendent des pétales plus longs et plus minces qui se plient à mi-hauteur et se terminent en pointes aiguës.",
+			"La tige est en bois sombre et tordu, et en bas elle se divise en plusieurs grosses racines posées sur le sol."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"Un gros chaudron de fer posé sur quatre longues pattes mécaniques, avec cinq tentacules qui sortent du dessus.",
+			"Les pattes s'écartent largement sous la marmite, montent jusqu'à un genou et se plient brusquement vers le bas en pieds pointus. Elles sont couvertes de plaques de métal bleu bordées d'or terne, avec de gros boulons ronds aux articulations.",
+			"La marmite est bleu-gris, rayée, bosselée et tachée de rouille, avec un rebord épais et arrondi.",
+			"Quelque chose de magenta vif brille à l'intérieur, et les tentacules sortent de cette lueur.",
+			"Ils sont violet terne et craquelés sur le dessus, avec des dessous pâles et côtelés, et ils s'amincissent en bouts sombres et enroulés. Un se dresse tout droit, et les autres se courbent par-dessus le rebord et pendent vers le sol.",
+			"Un épais brouillard magenta monte en hautes traînées vacillantes et s'étale sur le sol de tous côtés, avec des points roses lumineux qui flottent dedans."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"Un petit camp simple, avec un cercle de pierres au milieu, une tente basse derrière et quelques villageois debout autour.",
+			"Le cercle est fait de rochers gris-bleu et contient un tas bien rangé de bois de chauffage. Il n'y a pas de flammes, mais une longue traînée de fumée grise monte vers le ciel.",
+			"Les villageois sont d'espèces différentes, et ils se tiennent près du bois qui fume.",
+			"La tente est une toile suspendue sur une grossière charpente de bois, ouverte aux deux bouts et affaissée au milieu. La toile est crème et jaune moutarde, avec une bande vert vif et turquoise.",
+			"D'un côté des pierres se trouve un coin de clôture à poteaux et lisses, avec un banc de planches à l'intérieur et un seau de bois sur le banc.",
+			"De l'autre côté se trouve un petit tas de bûches."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"Un camp simple avec un feu au milieu, deux tentes basses d'un côté et deux bancs de l'autre.",
+			"Le feu brûle en jaune et orange dans un cercle de rochers gris-bleu. Des étincelles en jaillissent, et une traînée de fumée gris pâle monte haut au-dessus. Quelques villageois d'espèces différentes se tiennent autour des flammes.",
+			"Les bancs sont de simples planches, posées près du feu.",
+			"Les tentes sont des toiles affaissées sur des charpentes de bois, ouvertes aux deux bouts. La toile est crème et jaune moutarde, avec des bandes vert vif et turquoise, et un seau de bois se trouve derrière une des tentes.",
+			"À côté de cette tente se trouve un tas de bûches, et à côté des bûches se trouve une grosse souche d'arbre avec une hache plantée dans le dessus.",
+			"D'épaisses clôtures de bois entourent deux coins opposés du camp, une derrière les tentes et une derrière les bancs."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"Un chariot couvert au toit arrondi, incliné vers le bas à un coin où une roue s'est détachée.",
+			"Le toit est fait de planches rouge vif avec des bords de métal bleu.",
+			"Au-dessus du milieu de chaque côté pend un fanion pointu vert et or, et les murs bleu foncé derrière sont peints de bandes blanches qui se croisent.",
+			"Une basse clôture de planches jaunes court autour du bas du chariot, sur un lourd châssis bleu.",
+			"Trois des roues sont en place, grandes et à rayons, avec des jantes bleues. La quatrième est appuyée contre le coin d'où elle s'est détachée.",
+			"Une cargaison est posée sur le sol des deux côtés du chariot : de petites caisses à bords de métal, un tonneau couché et des sacs ouverts. Une hache est appuyée sur une des caisses, et une pioche est posée dans la terre."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Deux chariots couverts aux toits arrondis, l'un derrière l'autre, le second tourné de biais.",
+			"Les toits sont faits de planches rouge vif avec des bords de métal bleu.",
+			"Au-dessus du milieu de chaque côté pend un fanion pointu vert et or, et les murs bleu foncé derrière sont peints de bandes blanches qui se croisent.",
+			"Une basse clôture de planches jaunes court autour du bas de chaque chariot.",
+			"Les deux chariots reposent à plat sur le sol sur leurs lourds châssis bleus, sans roues dessous.",
+			"Les grandes roues à rayons sont tout près, certaines enfoncées à moitié dans la terre et d'autres posées à plat.",
+			"Une petite porte de bois en arc est appuyée contre le bout d'un chariot.",
+			"Une cargaison est posée le long des deux côtés : des tonneaux, de petites caisses à bords de métal, des sacs bruns et des jarres rondes vertes. Il y a une pioche sur le sol, et une hache est posée en travers d'une des roues à plat."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Deux chariots détruits, serrés l'un contre l'autre, avec une énorme fleur qui pousse sur le toit de chacun et une troisième fleur sur les caisses derrière eux.",
+			"Les fleurs sont presque aussi larges que les chariots. Leurs pétales tombants sont violet pâle, bleu foncé au bout, avec des taches rondes rouges et turquoise.",
+			"Au milieu de chaque fleur se trouvent des mâchoires sombres et ouvertes avec des dents jaunâtres tordues, et de longues antennes minces qui s'enroulent vers le haut jusqu'à des bouts turquoise lumineux.",
+			"Les chariots sont des carcasses ouvertes de bois jaune-brun avec des joints de métal bleu.",
+			"L'un est debout, avec une toile orange déchirée sur son dessus arrondi, ornée de zigzags bleus.",
+			"L'autre est incliné vers l'avant, avec une toile rouge déchirée sur son toit, et une de ses roues pleines est posée à plat sur le sol à côté.",
+			"Sur le sol à côté des chariots, un castor barbu en manteau vert est couché mort sur le dos à côté d'une hache. Une personne en jaune est couchée face contre terre de l'autre côté."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"Une haute statue de pierre d'une silhouette à capuchon, debout au-dessus d'une coupe de lumière rose vif, avec des tentacules de pierre qui sortent de son dos.",
+			"Tout est sculpté dans de la pierre bleu-vert, sur une base ronde en gradins avec de petites spirales gravées.",
+			"Dans le profond capuchon il n'y a que du noir, avec deux fines fentes roses pour les yeux.",
+			"La robe est ouverte sous le capuchon, et la poitrine à l'intérieur est couverte de crêtes violettes, courbes et charnues.",
+			"Devant la silhouette, une épaisse tige monte de la base et se divise en tentacules enroulés qui tiennent la coupe de tous côtés. Des pointes de pierre aiguës se dressent autour du rebord.",
+			"Dans la coupe brûle une boule de lumière, blanche au milieu et rose vif autour, avec de fines flammes violettes et bleues qui s'en élèvent.",
+			"Les tentacules du dos de la silhouette sont épais et s'enroulent dans toutes les directions, et leurs bouts arrondis sont parsemés de ventouses sombres."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"Un petit camp autour d'un feu, avec deux hautes cages de fer vides derrière et deux tentes basses devant.",
+			"Les cages sont assez grandes pour qu'une personne s'y tienne debout, faites d'épais barreaux bleu-noir, avec une pointe à chaque coin du haut. La porte de l'une est à moitié ouverte, et le devant de l'autre est grand ouvert.",
+			"Des prisonniers évadés d'espèces différentes se tiennent près du feu. Il brûle en jaune et orange dans un cercle de rochers, avec des étincelles et une colonne de fumée grise qui en montent.",
+			"Les tentes sont des toiles affaissées crème et jaune moutarde, avec des bandes vertes et turquoise, ouvertes aux deux bouts.",
+			"D'un côté des cages se trouve un tas de caisses et de tonneaux, et de l'autre se trouvent un bouclier et une épée.",
+			"À chaque coin du camp se trouve une rangée d'épais pieux de bois, courbée autour du coin. Ils sont taillés en pointes pâles, et chacun porte un collier de fer à pointes."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"Un long hall bas aux coins arrondis, avec des murs blancs et un toit violet, et un grand auvent de toile violette déployé au-dessus.",
+			"L'auvent est un demi-cercle, soutenu par un épais poteau à l'arrière du toit. Cinq longues perches de laiton et bleues partent du haut du poteau, avec la toile affaissée entre elles.",
+			"Sous l'auvent, le milieu du toit est ouvert sur le ciel.",
+			"Le long de l'avant et de l'arrière de l'ouverture court une rangée de vitraux arrondis, bleus, violets, turquoise et verts.",
+			"Aux deux bouts, le toit descend en gradins violets, avec des tuyaux bleus et de laiton le long du bord.",
+			"Le mur de devant est une rangée d'étroites portes en arc entre des poteaux dorés courbes, à l'ombre d'une bande de toile violet clair. Un conifère pointu dans un pot blanc se trouve à chaque coin de devant."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"Un monticule de roche gris-bleu avec une petite porte de bois sur le devant, un crâne de poisson au-dessus de la porte et des pointes des deux côtés.",
+			"La roche est ridée et plissée, et elle monte en un sommet arrondi, avec des plaques de mousse verte le long du dos.",
+			"La porte est faite de simples planches brun foncé, enfoncée entre deux renflements de roche.",
+			"Le crâne pend au-dessus dans un cercle de métal, si grand qu'il couvre le haut de l'entrée. Il est pâle, avec des orbites rondes et noires et une mince mâchoire inférieure qui pend ouverte.",
+			"Les pointes sortent du sol en un groupe irrégulier de chaque côté de la porte, penchées vers l'extérieur. Chacune est une hampe de bois liée de métal gris, avec un long os pointu pour bout.",
+			"Sur le côté, au bas de la roche, se trouvent un crâne rond et un os détaché."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"Une haute et mince tour de bois couverte d'os et de défenses, posée sur un tas de rochers sombres, avec une lumière verte qui brille près du sommet.",
+			"Le toit est un chapeau pointu de peau écailleuse brun doré, découpé en pointes irrégulières le long du bas.",
+			"Huit longues défenses pâles maintiennent la peau. Elles sont réunies au sommet par un collier de métal, et de là elles se courbent sur le chapeau et vers l'extérieur jusqu'à des bouts aigus.",
+			"Juste sous le chapeau, la tour est ouverte tout autour, et une vive lumière verte et des étincelles vertes sortent de l'ouverture.",
+			"Le fût en dessous est en bois brun avec trois anneaux de fer cloutés autour. De longs os minces sont attachés en travers du bois, et trois rangées d'énormes crocs courbes se dressent autour, l'une au-dessus de l'autre.",
+			"Sur le sol autour des rochers, des fagots de pieux de bois à pointe d'os penchent vers l'extérieur."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"Un petit camp de guerre serré avec deux tentes à l'intérieur d'une clôture de hauts pieux, avec une entrée à chaque bout.",
+			"Les pieux sont en bois épais, cerclés de métal gris et terminés par de longues pointes fissurées d'os pâle.",
+			"Chaque entrée est faite de deux hauts poteaux et d'une traverse. Des pointes d'os se dressent sur les poteaux et sortent vers l'extérieur aux bouts de la traverse.",
+			"Au milieu de chaque traverse se trouve un grand crâne de poisson dans un cercle de métal, tourné vers l'extérieur, avec sa mince mâchoire qui pend ouverte.",
+			"Les tentes à l'intérieur sont des peaux inclinées sur des charpentes de bois. La peau est rouge brique en bas, puis jaune paille avec une rangée de pointes peintes, puis vert vif tout en haut.",
+			"À côté d'une porte se trouvent un tas de sacs blancs et deux jarres vertes. À côté de l'autre, un court poteau d'os empilés porte un bouclier rond."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"Une grande créature bossue, moitié homme et moitié anguille, avec une peau bleue brillante et une énorme queue.",
+			"Sa tête est longue et arrondie et avance sur un cou épais, avec de petits yeux ambre et une large bouche pleine de crocs tordus.",
+			"Sa mâchoire inférieure et les côtés de sa gorge sont rouge vif.",
+			"Une haute nageoire rouge va de l'arrière de sa tête jusqu'en bas de son dos arqué.",
+			"Il a la large poitrine musclée d'un homme, avec un ventre pâle, des avant-bras rouges et des mains rouges à griffes. Ses pieds sont palmés, avec du magenta entre les orteils.",
+			"Sa queue est plus épaisse que ses jambes et plus longue que lui n'est grand. Elle se courbe derrière lui, avec une nageoire rouge sur toute sa longueur.",
+			{
+				"working=no": "Le devin se tient courbé bas, les mains serrées devant lui.",
+				"working=Blue": "De fines nappes de lumière bleue tournoient autour du corps et de la queue du devin, et ses mains sont tendues devant lui.",
+				"working=Red": "Les mains du devin sont levées et brillent d'une lumière rouge. De fines nappes de lumière rouge tournoient autour de son corps, et des formes irrégulières rouge foncé montent dans l'air au-dessus de lui."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"Un court poteau fait d'os, avec un grand crâne de poisson sur le devant et une grosse pointe sur le dessus.",
+			"La pointe est un long cône d'os fissuré couleur ivoire, enfoncé dans un collier de bois dentelé et dressé tout droit.",
+			"Juste en dessous se trouve un bouclier de métal rond, et le crâne sort du milieu du bouclier.",
+			"Le crâne est lisse et bombé, avec de profondes orbites sombres, un petit museau arrondi et une mince mâchoire qui pend ouverte.",
+			"Sous le bouclier, le poteau est couvert par trois épais morceaux noueux de colonne vertébrale, l'un au-dessus de l'autre. Chacun a un os épais et court qui se courbe vers le haut de chaque côté, et une mince épine courbe qui sort de l'arrière.",
+			"Le bas du poteau est un simple manchon de métal."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"Un grand buste de pierre sur un piédestal, devant un mur plein à sommet arrondi.",
+			"Le buste est plus haut que son piédestal et sculpté dans une pierre grise lisse. Il représente une silhouette à profond capuchon, avec une cape rassemblée en lourds plis en dessous.",
+			"Sous le capuchon il n'y a pas de visage, seulement du noir et deux petits yeux orange en biais.",
+			"Le mur derrière est construit en blocs bleu-vert et brun-rouge, avec un bord doré autour de son sommet courbe.",
+			"En haut au milieu du mur se trouve un grand disque d'or avec des rivets sur son pourtour. Il porte le visage d'un monstre, avec quatre yeux violets étroits et un large sourire plein de longues dents pointues. L'arrière du mur porte le même visage.",
+			"Il ne reste que des moignons des murs de chaque côté, et des morceaux déchiquetés de pierre bleu pâle se dressent autour du sol nu devant."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"Deux renards morts, minces et aux membres longs, couchés à quelques pas l'un de l'autre, avec des pièges et des armes autour d'eux.",
+			"L'une est couchée sur le dos, les mains noires levées au-delà de la tête. Elle est habillée de vert feuille avec une ceinture brun-rouge, et elle a une crinière orange vif et des oreilles bleues.",
+			"L'autre est couché face contre terre dans une tunique bleu sarcelle à motif de feuilles. De sombres pointes se dressent autour de sa tête, et son étroit museau orange et blanc est tourné sur le côté.",
+			"Tous deux ont de longues queues épaisses striées d'orange et de gris et terminées de blanc.",
+			"Juste à côté du museau du second renard se trouve un piège d'acier ouvert, un cercle de dents pointues, et derrière le piège se dressent trois épais pieux taillés en pointe.",
+			"Près des mains des renards sont posés un bouclier rond de bois à large bord d'acier et une faucille à manche court. Des brindilles sèches et fourchues sortent du sol çà et là."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"Deux grenouilles mortes, de la taille de personnes, couchées l'une près de l'autre parmi des pierres de construction et des outils jetés.",
+			"L'une est très grosse, avec un corps nu vert pâle en gros plis. Elle porte un kilt blanc et bordeaux et des manchettes de cuir lacées.",
+			"Un œil rouge est ouvert sur le côté de sa large tête, et un bras est tendu vers un gros maillet de bois.",
+			"L'autre grenouille est plus mince, avec une crête rouge pointue et des marques rouges autour des yeux. Elle est habillée d'une tunique blanche avec un large col doré et des brassards dorés, et ses bras sont tendus droit sur les côtés.",
+			"Toutes deux ont des mains bleues et de longs pieds plats bleus.",
+			"D'un côté des corps se trouvent deux blocs gris taillés avec soin, l'un sur l'autre, avec une pelle à côté. De l'autre côté, un troisième bloc se dresse près d'une épaisse planche fendue."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"Un grand réservoir de métal, debout, avec des tuyaux courbés qui en sortent et des nuages de vapeur blanche des deux côtés.",
+			"Le réservoir est rond et épais, bleu poussiéreux, avec trois lourds cerceaux de laiton et un couvercle bombé lisse.",
+			"De chaque côté, un gros tuyau se courbe vers le sol, avec une petite manette de vanne rouge à mi-hauteur. Un fort jet de vapeur blanche jaillit vers l'extérieur à côté de chaque manette et s'étale en un épais nuage.",
+			"Un troisième tuyau descend en courbe depuis l'avant du réservoir jusqu'au dessus d'un brûleur bas et rond, et plus de vapeur monte là où ils se rejoignent.",
+			"Le brûleur est en métal bleu en haut et en planches sombres et roussies en bas, sur une plaque de laiton irrégulière, avec une lueur rouge terne autour de son sommet.",
+			"De courts becs sortent tout autour, et ils brillent d'orange à l'intérieur."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"Une haute statue de pierre d'une dame vêtue d'une longue robe ample, avec une tête de chauve-souris et des ailes à la place des mains.",
+			"Ses oreilles sont très grandes et dressées tout droit. En dessous, son visage n'est que museau et bouche, ridé et sans yeux visibles, et ses mâchoires sont ouvertes sur des crocs pointus.",
+			"Elle se tient très droite, avec une taille étroite, des épaules arrondies et bouffantes et un haut ajusté, avec un profond décolleté en V.",
+			"Ses bras descendent devant sa jupe, et là ses mains deviennent des ailes. De longs doigts osseux descendent presque jusqu'au sol, avec de la peau de pierre entre eux qui couvre les deux côtés de la jupe.",
+			"Derrière elle, la jupe pend en couches de longs panneaux pointus, jusqu'à une base basse, ronde et irrégulière.",
+			"La pierre est bleu-gris et finement fissurée. Il y a du rouge foncé dans les creux et le long des bords des ailes, et une grande tache rouge vif entre ses épaules."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"Le fantôme d'un cerf, fait de lumière bleu vif, debout et calme, la tête levée.",
+			"La lueur est la plus forte le long de son contour, et l'intérieur du corps est plus doux et plus sombre.",
+			"Les bois se courbent vers les côtés et se divisent vers le haut en pointes minces et aiguës, et ils deviennent rouges vers les bouts.",
+			"Une étoile dorée brille entre eux, dans une lueur ronde et chaude.",
+			"Le visage du cerf est long, osseux et fissuré partout, avec des orbites sombres et une faible lueur rouge dedans.",
+			"On distingue une fourrure hirsute le long du cou et de la poitrine.",
+			"Ses pattes deviennent blanches en bas, là où une lumière dorée brille sur le sol. Tout autour, de fines traînées de lumière bleu pâle montent dans l'air, avec de minuscules points dorés et bleus qui flottent parmi elles."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un énorme oiseau bleu debout au-dessus de ses œufs, dans un large nid posé sur un rocher pâle.",
+			"Elle est en partie corbeau et en partie dragon, avec des plumes bleu foncé en désordre, une crête hérissée et un lourd bec argenté crochu.",
+			{
+				"working=no": "La tête de l'oiseau est levée et son bec est fermé, et ses petits yeux bleu vif surveillent la terre autour d'elle.",
+				"working=yes": "L'oiseau est accroupi bas au-dessus du nid, le cou tendu et le bec grand ouvert dans un cri de colère, et ses petits yeux brillent de bleu vif."
+			},
+			"Ses ailes sont en peau nue et coriace, violettes le long du bras et bleu-gris pâle en dessous. Elles se courbent de chaque côté et pendent au-delà du bord du nid.",
+			"Une longue queue de plumes pointues dépasse derrière elle.",
+			"Devant ses pattes sombres à griffes se trouvent trois œufs tachetés turquoise pâle.",
+			"Le nid est une cuvette peu profonde de brindilles brunes serrées, avec des racines tordues qui dépassent autour de son bord.",
+			"Le rocher en dessous est plus étroit que le nid. C'est une roche blanchâtre tachée de jaune et de vert, avec de plus petites pierres autour de la base."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"Un renard mince et cornu en belle armure bleu sarcelle, debout à côté d'une lourde charrette de bois.",
+			"Son visage est orange vif, avec une mâchoire blanche et des yeux bleu vif, et deux longues cornes bleu sarcelle se courbent vers le haut et l'arrière depuis sa tête.",
+			"Il porte un plastron ajusté et de larges épaulières de bleu sarcelle brillant, bordées de cuivre enroulé, avec des plaques en forme de feuilles qui pendent des épaules.",
+			"Sous une ceinture brune, son pantalon bouffant bleu sarcelle est rapiécé de cuir et resserré au genou, avec un emblème tourbillonnant noir et or sur chaque cuisse.",
+			"Ses bras sont couverts de fourrure blanche, avec de longues mains noires, et ses pieds sont noirs et nus.",
+			"La charrette à côté de lui est ouverte sur le dessus, avec quatre grandes roues cerclées de fer, d'épais montants d'angle carrés et des côtés de bois courbes. Une rampe de planches descend d'un bout.",
+			"Elle est pleine de caisses, de pots et de sacs, avec une pioche, une pelle et un rouleau de toile bleue.",
+			"À côté de la charrette se trouve un banc grossier en bûche avec un pot de métal dessus."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"Une femme renard mince et cornue, debout à côté d'un chariot ouvert plein de pots et de sacs.",
+			"Elle a un étroit visage orange et blanc, un nez sombre et des yeux bleu vif, et deux longues cornes bleu-gris se courbent vers l'arrière depuis son front.",
+			"Ses cheveux orange pendent derrière elle en touffes pointues qui se chevauchent.",
+			"Elle porte un haut vert clair avec une épaulière en forme de feuilles, une ceinture brun-rouge et un legging vert serré à motif de nervures de feuilles sombres.",
+			"Ses bras sont blancs, avec des touffes pointues aux coudes et de longues mains noires, et derrière elle se trouve une épaisse queue rayée d'orange et de blanc.",
+			"Le chariot est une caisse basse et ouverte de bois doré sur quatre roues à rayons cerclées de fer, et une toile vert profond pend le long de chaque côté.",
+			"À l'intérieur se trouvent de grands pots argentés, des caisses, des sacs rapiécés et un rouleau de toile bleue.",
+			"À l'avant, deux épaisses poutres dépassent avec une chaîne de fer hérissée de pointes qui pend entre elles, et à l'arrière se trouve un hayon incliné de vieilles planches."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"Un lézard courbé en large chapeau de paille, qui tend une lanterne lumineuse à côté d'un chariot couvert.",
+			"Le chapeau est rond, avec une pointe de métal au milieu, et seul le bout de son long museau brun crochu et sa mâchoire inférieure pâle se voient dessous.",
+			"Il porte une tunique violet foncé croisée sur la poitrine, avec des pointes irrégulières aux épaules, et une peau hirsute couleur rouille sur le dos. Son pantalon est bouffant, et ses bottes sont hautes et sombres.",
+			"Ses bras et ses mains sont enveloppés de bandages gris, et la longue queue qui dépasse derrière lui l'est aussi.",
+			"La lanterne donne une chaude lumière orange.",
+			"Son chariot est haut et à côtés ouverts, sur quatre roues pleines de bois avec des jantes de métal bleu-vert. Une toile violet vif est tendue sur les arceaux courbes de son toit.",
+			"Des caisses, des pots et des sacs sont entassés à l'intérieur, et une rampe de planches monte à un bout.",
+			"À côté se trouve un petit banc en bûche avec une jarre d'argile dessus."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"Un cerf doré aux bois lumineux, debout, la tête haute.",
+			"Les bois sont jaune vif pâle. Ils se courbent loin vers les côtés et se ramifient vers le haut en longues pointes aiguës.",
+			"Une étoile à quatre longues pointes brille entre eux, avec une vive lueur dorée autour.",
+			"Le visage du cerf est sombre et lisse, d'un bleu fumé aux fines fissures, avec des marques brunes autour du front et d'étroits yeux bleu vif.",
+			"Une épaisse crinière blanche et bouclée couvre le cou et la poitrine.",
+			"Le pelage est d'un or chaud sur un corps fort et large et devient brun le long des pattes, et la queue est courte et touffue.",
+			"Une lumière dorée brille sur le sol sous le cerf, et de minuscules lumières jaunes flottent autour. De larges traînées courbes de lumière jaune tournent dans l'air de chaque côté."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"Une statue de pierre d'un cerf aux grands bois dorés, qui baisse la tête au-dessus d'une coupe à feu vide, sur une plate-forme basse et ronde.",
+			"Les bois sont presque aussi hauts que le reste de la statue. Ils sont larges et tordus, et ils se courbent vers le haut et l'extérieur jusqu'à des bouts crochus.",
+			"La tête est petite, avec un ornement doré pointu sur le front, et un collier doré en gradins autour du cou.",
+			"Sous le collier il n'y a pas de corps d'animal, seulement une cape creuse de pierre bleu-vert lisse, ouverte à l'avant. Ses deux bords se courbent vers l'avant et le bas de chaque côté de la coupe.",
+			"La coupe est large et ronde, avec des pierres pointues et courbes dressées autour de son rebord.",
+			"La plate-forme monte en gradins, sculptée de spirales et de cercles et tachée de mousse jaune-vert.",
+			"Sur le dos de la cape est peint un arbre noir, avec des branches et des racines qui s'enroulent en spirales."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Deux harpies mortes, couchées sur le dos, pieds contre pieds, avec leurs ailes blanches étalées sur le sol.",
+			"Elles sont grandes et très minces, moitié personne et moitié oiseau. À la place des bras elles ont des ailes, blanches à l'épaule et bleues au bout, et leurs longues pattes d'oiseau noires se terminent par des pieds à griffes bleu-gris.",
+			"Chacune porte un profond capuchon blanc en forme de bec d'oiseau, et les visages à l'intérieur sont bleu pâle.",
+			"Leurs vêtements sont des combinaisons violettes ajustées bordées d'or, sous des manteaux pâles et ouverts, et l'une a une bande rouge vif en travers de la poitrine.",
+			"D'un côté d'elles se dresse une caisse de bois à cadre d'acier, et de l'autre un gros tonneau est couché sur le côté.",
+			"Des brindilles nues sortent du sol autour d'elles."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Deux personnes mortes en manteaux jaune vif, couchées face contre terre, le capuchon relevé.",
+			"La plus grande est un homme large, les bras étendus des deux côtés et les mains nues. Son long manteau a une ceinture de cuir brun et s'étale autour de ses jambes, sur un pantalon sombre et de lourdes bottes brunes.",
+			"La plus petite personne est couchée à quelques pas, les deux bras pliés, dans une tunique gris foncé sur le jaune, avec des gants et des bottes noirs.",
+			"Aucun des visages ne se voit.",
+			"Une pioche à fer d'acier sombre est posée au-delà du capuchon de l'homme, et un seau de bois vide avec une bande bleue se trouve près de ses pieds. Des brindilles sèches et pâles sortent du sol autour des corps."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"Une taupe géante et malade dont la moitié avant du corps sort d'un trou dans le sol et dont le dos est fendu en deux sur toute la longueur.",
+			"Deux bras puissants reposent de chaque côté du trou, et se terminent par des mains osseuses blanches aux très longues griffes.",
+			"La peau est ridée, bleue et violette, et une croûte rouge vif couvre la bosse du dos.",
+			"La plaie court le long de la colonne vertébrale, des épaules jusqu'au cou. À l'intérieur, deux rangées de côtes pâles se rejoignent au milieu, avec de la chair rouge à vif autour.",
+			"La tête pend bas. Elle est pointue et tachée de rouge, avec un groupe d'yeux noirs brillants de tailles différentes et des dents tordues le long de la mâchoire.",
+			"À la place du nez elle a une touffe de tentacules roses et charnus.",
+			"Le reste du corps est caché dans le trou sombre, et un cercle irrégulier de terre brisée l'entoure."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"La souche épaisse, gonflée et bleue d'un arbre, grande ouverte et fendue au sommet.",
+			"Deux hauts pans d'écorce enroulés se dressent de chaque côté de l'ouverture, l'un plus haut que l'autre. Leur intérieur est une chair rose à l'aspect mouillé aux bords déchiquetés.",
+			"Entre eux, le tronc est creux et noir, et de minces branches mortes sortent du trou.",
+			"D'autres brindilles sombres et nues sortent des deux côtés, juste sous les pans.",
+			"Le tronc est court, avec une écorce bleu vif, ridée et tordue, et il y a un profond trou ovale à l'arrière.",
+			"En bas, à la place de racines ordinaires, quelques gros tentacules bleu terne sont enroulés sur le sol, aux bouts recourbés."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"Un cheval vert, lisse et fort, avec une nageoire à la place de la crinière et la longue queue d'un poisson.",
+			"Il est bleu sarcelle foncé sur le dos, vert vif sur les pattes, jaune-vert sur la poitrine et crème sous le ventre.",
+			"Le visage est long et étroit, avec des yeux pâles sous de lourdes paupières. Une dure crête jaune va du front jusqu'au nez, où elle se termine en bec.",
+			"Une haute nageoire sombre au bord ondulé se dresse le long du cou arqué, et des rayures noires traversent les côtés du cou en dessous.",
+			"Le corps et les sabots sont ceux d'un cheval, mais une nageoire irrégulière pend derrière chaque patte arrière.",
+			"La queue est épaisse et épineuse, et presque aussi longue que le reste de l'animal. Elle se courbe d'un côté et se termine par une nageoire bleue à deux pointes."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"Un gros chaudron bleu posé sur quatre longues pattes mécaniques, plein d'un liquide vert qui bouillonne.",
+			"La marmite est bosselée et piquée de partout, avec un rebord épais et rugueux.",
+			"Le liquide arrive presque en haut. Il est trouble et vert vif avec des traînées d'orange, et des bulles vertes brillantes en montent.",
+			"Une brume verte vive et lumineuse s'étale depuis la marmite sur tout ce qui est proche, avec des gouttes de lumière verte qui flottent dedans.",
+			"Les pattes s'écartent bas sous la marmite, montent jusqu'à un genou et redescendent en pointes étroites. Elles sont couvertes de plaques de métal bleu qui se chevauchent, aux bords de bronze, avec de grands boulons pâles dans les articulations.",
+			"Entre la marmite et le genou, chaque patte a une paire de petites roues à eau pâles, et du liquide vert éclabousse et goutte de certaines."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"Une haute et mince tour de métal en trois parties : une base ronde de fer, une cage dorée bombée au-dessus, et une fine colonne qui se termine par une pointe.",
+			"La pointe est un simple cône sombre.",
+			"En dessous, la colonne est en métal bleu-gris, avec trois épais colliers autour, le plus large en bas. Chaque collier est une paire de disques d'acier avec un cercle de dents de laiton entre eux.",
+			"Le collier le plus bas repose sur la cage. Une large bande dorée court autour du haut de la cage, découpée de motifs carrés, et des nervures dorées courbes descendent de la bande jusqu'à la base. Il y a de la machinerie dans l'espace sombre entre elles.",
+			"La base est un lourd anneau de fer noir autour du bas des nervures.",
+			"Quatre grosses poutres de fer en sortent en croix, et leurs dessus sont marqués de lignes déchiquetées rouge rouille."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Deux lézards morts en vêtements sombres, couchés près d'une haute bannière rouge.",
+			"La bannière pend à un épais poteau de bois, sur une traverse qui se relève aux bouts, et des marques blanches pointues courent sur sa longueur.",
+			"Un lézard est couché face contre terre devant elle, avec une peau brun-rouge sur les épaules. Un large chapeau rond à pointe d'acier cache sa tête.",
+			"Sa queue épaisse est posée entre ses jambes, et la queue et les bras sont enveloppés de tissu gris.",
+			"L'autre lézard est couché sur le dos, les bras écartés, habillé de violet foncé. Son museau osseux brun doré pointe vers le ciel, et son chapeau est renversé sur le sol derrière sa tête.",
+			"Un troisième chapeau est posé seul avec une hache en travers, et une deuxième hache est posée près de la bannière. Des brindilles pâles et fourchues sortent du sol autour d'eux."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"La moitié avant d'un petit navire de bois, posée sur un rocher, avec sa proue inclinée en l'air.",
+			"La coque est en planches brunes avec de lourds bastingages sombres, et des boucles de chaîne pendent le long de ses côtés.",
+			"Une longue perche pointe vers le haut depuis le bout de la proue. À l'autre bout, plus bas, la coque s'arrête en une rangée de planches brisées.",
+			"Le mât se dresse à ce bout brisé, penché vers l'arrière, avec une vergue près du sommet et une voile déchirée qui en pend.",
+			"La voile est orange-rouge vif et déchirée en longues bandes sur les côtés. Elle porte peint un masque doré en colère, avec des yeux en fente, des cornes et des joues pointues.",
+			"Sur le sol sous la proue relevée se trouve un autre morceau brisé de coque, couché sur le côté de sorte que son intérieur creux se voit, avec des planches manquantes.",
+			"Des rochers gris sont posés autour du rocher, et une pierre pointue dépasse à travers le pont."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"Un gros ver blanc court et épais, avec une énorme bouche pleine de dents, qui sort tout droit du sol.",
+			"Seules la tête et un peu du cou se voient. La tête est arrondie, et la peau est lâche et ridée et s'étale en plis en bas.",
+			"Il n'y a ni yeux ni nez.",
+			"La tête est rejetée en arrière, avec une large bouche sur le dessus. Au-dessus se trouve une rangée de longues dents d'ivoire dans une large bande de gencive rouge et humide, et en dessous se trouve une lourde lèvre qui retombe aux coins.",
+			"Vu de derrière, le ver est une bosse lisse, pâle et arrondie.",
+			"Tout autour se trouve un cercle surélevé de terre brune et de pierres brisées, aux bords déchiquetés."
+		]
+	},
+	"Mole": {
+		"text": [
+			"Une taupe géante bleue dont la moitié avant du corps sort d'un trou dans le sol.",
+			"Deux grands bras reposent de chaque côté du trou, bleus à l'épaule et pâles à partir du coude.",
+			"Les mains sont blanches et osseuses, avec de très longues griffes courbes étalées sur le sol.",
+			"Entre les bras se trouve un dos bossu, couvert d'une épaisse peau aux profondes crêtes ridées qui font le tour du corps.",
+			"La tête est petite pour sa taille et pend bas. Elle s'amincit en un long museau nu beige rosé avec un nez sombre et humide, et la bouche rouge en dessous est ouverte. On ne distingue pas d'yeux.",
+			"Le reste du corps est caché dans le trou sombre, et un cercle irrégulier de terre brune et de pierres l'entoure."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"Un épais pilier à quatre faces en pierre turquoise, terminé par une pointe aiguë, posé dans un monticule de roche brune.",
+			"La pointe est une haute pyramide lisse et pâle.",
+			"En dessous, chaque face du pilier a un haut panneau enfoncé à sommet pointu.",
+			"Dans chaque panneau le même signe brille en bleu vif : deux anneaux liés au-dessus d'une forme de feuille qui pointe vers le bas.",
+			"Une rangée de petites marques sombres court sous le signe.",
+			"Le pilier s'élargit légèrement vers le bas, où la roche brune l'entoure en lourdes couches plissées, avec un peu de vert dans les creux.",
+			"Quelques dalles brisées sont posées autour de la base."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"Un groupe de vieilles machines, un haut réservoir et une grosse chaudière reliés par un tuyau, avec trois énormes fleurs qui poussent dessus.",
+			"Le réservoir est debout, en métal bleu avec des cerceaux de laiton, et une des fleurs pousse sur son dessus.",
+			"La chaudière est couchée sur le côté sur de courts supports de métal, et les deux autres fleurs poussent sur son dessus, une à chaque bout.",
+			"Le milieu de la chaudière est couvert d'or, formé de chaque côté en un visage de grenouille souriante aux yeux turquoise vif.",
+			"Les fleurs sont presque aussi grandes que le réservoir. Leurs pétales tombants sont violet pâle, bleu foncé au bout, avec des taches rondes rouges et turquoise.",
+			"Au milieu de chaque fleur se trouvent des mâchoires grandes ouvertes avec des crocs jaunes tordus, et de longues antennes minces s'enroulent à côté des mâchoires, se terminant par des bouts turquoise plats et lumineux.",
+			"Devant le réservoir, les moitiés supérieures de deux roues dentées dépassent de bases de métal. Derrière les machines se trouvent un tonneau d'eau bleu vif, deux flacons ronds et quelques caisses."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"Un arbre épais et nu qui penche fortement d'un côté, ambre et brun-rouge en bas, avec des branches blanches.",
+			"Le tronc est lisse, ambre vif d'un côté et brun-rouge profond de l'autre, avec un veinage ondulé.",
+			"Il se courbe en montant, et au coude une seconde branche, plus petite, pousse dans l'autre sens, de sorte que l'arbre a la forme d'un Y déséquilibré.",
+			"À mi-longueur de chaque branche, le bois devient pierre blanche. À partir de là les branches sont courtes, aiguës et fourchues, sans une seule feuille.",
+			"Le blanc descend dans l'ambre en traînées irrégulières.",
+			"En bas, de grosses racines pointues s'étalent de tous côtés, et trois minces brindilles grises et mortes se dressent dans le sol autour d'elles."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"Une bête à quatre pattes construite avec des perches de bois et des os, avec un long crâne à l'avant et une queue de colonne vertébrale à l'arrière.",
+			"Le crâne est étroit et pâle, avec des orbites creuses et obliques et une mince mâchoire inférieure qui pend ouverte. Il pointe vers l'avant et le bas depuis le milieu d'un bouclier rond de métal gris.",
+			"Le bouclier est fixé au milieu d'une traverse de bois, avec une pointe d'os aiguë à chaque bout.",
+			"Les pattes sont des perches, deux à chaque bout de la traverse, croisées près du haut et écartées en bas.",
+			"Les perches se terminent en haut par de hautes pointes d'os fissurées, qui se dressent des deux côtés du crâne.",
+			"La colonne vertébrale commence derrière le bouclier, forme une arche et s'enroule vers le sol. Ses os pendent l'un après l'autre avec des espaces entre eux, et une mince épine courbe sort de chacun."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"Une perceuse géante, penchée en avant avec sa pointe dans la terre et son arrière posé sur un bas châssis de bois.",
+			"L'avant de la perceuse est un grand cône d'acier bleu-gris. De vives arêtes montent le long de ses côtés depuis la pointe et se courbent vers l'extérieur au bout large. Le métal est rayé et tacheté de rouille.",
+			"Derrière le cône se trouve la machinerie qui le fait tourner : un gros tambour à cerceaux d'acier, un cercle de dents bordées de laiton autour du milieu et un capuchon de fer sombre au bout.",
+			"Le châssis est fait de deux épais montants carrés reliés par une lourde poutre, le tout en bois doré. Les montants ont d'épais colliers de fer, et un motif rond est sculpté aux bouts du bois.",
+			"Des rochers sombres sont posés autour du bas des montants, et une pioche est posée sur le sol derrière eux."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"Une haute fabrique carrée en bois sans toit, avec du feu qui sort du dessus et une grosse chaudière posée sur le sol à côté.",
+			"Trois grandes roues sont dressées en rangée à l'intérieur du dessus ouvert et dépassent au-dessus des murs. Elles ont des dents de laiton et des rayons.",
+			"Une haute colonne de flamme orange monte d'entre elles, avec des étincelles dorées et une mince traînée de fumée grise.",
+			"Les murs sont en planches jaunes avec une bande verte en bas, dans un lourd cadre de fer sombre, et tout le bâtiment repose sur de courts et épais poteaux.",
+			"À l'avant, une porte rouge à bandes noires s'ouvre sur un porche de bois incliné, et une petite échelle est appuyée de travers contre le bord du porche.",
+			"La chaudière est couchée sur le côté. Elle a un avant arrondi bleu avec des fentes lumineuses, et un visage de grenouille souriante doré de chaque côté.",
+			"Un tuyau va du haut de la chaudière jusqu'au mur de la fabrique, et un morceau brisé d'un autre est posé sur le sol devant."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"Une grande caisse de bois, inclinée sur le sol, avec deux jarres tout à côté.",
+			"La caisse est un cube de planches brun orangé dans un épais cadre de métal bleu-gris écaillé.",
+			"Les deux jarres sont courtes et rondes, vert olive avec une bande turquoise autour du milieu, et leurs larges goulots sont ouverts.",
+			"L'une est debout, et l'autre penche vers la caisse."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"Un tas bien rangé de cargaison autour de trois grandes caisses, deux sur le sol et une par-dessus.",
+			"Les caisses sont en planches brun orangé dans d'épais cadres de métal bleu-gris écaillé, et un maillet de bois est posé sur l'une des deux du bas.",
+			"Devant se trouvent un sac brun ouvert et une jarre ronde verte à bande turquoise, et une autre jarre du même genre est derrière.",
+			"Sur le côté se trouvent un gros tonneau à deux cerceaux bleu foncé et un petit tas de sacs blancs plats, cousus avec de gros points bruns et rapiécés de jaune."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"Un grand tas désordonné de cargaison : des caisses, des tonneaux, des jarres et des sacs.",
+			"Au milieu, de grandes caisses sont empilées sur deux niveaux. Elles sont en planches brun orangé dans d'épais cadres de métal bleu-gris écaillé, et un maillet de bois est posé sur l'une d'elles.",
+			"Devant le tas, deux caisses plus petites sont couchées sur leurs côtés.",
+			"Une boîte de bois vide sans couvercle se trouve un peu plus loin sur le côté.",
+			"Autour du tas se trouvent deux gros tonneaux à cerceaux bleu foncé, des jarres rondes vertes à bandes turquoise, un sac brun ouvert et une petite cuve de bois. Il y a aussi un tas de sacs blancs plats, cousus avec de gros points et rapiécés de jaune."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"Un énorme crâne de poisson monté sur deux perches de bois croisées, avec de vives pointes d'os qui sortent de tous côtés.",
+			"Le crâne est bombé et jaune ivoire, avec des orbites rondes et noires et une mince mâchoire grande ouverte. Un cercle de métal gris écaillé l'entoure.",
+			"Les perches se croisent sous le menton, où des bandes de métal les maintiennent ensemble.",
+			"Chacun de leurs bouts est terminé par de l'os. Deux pointes reposent sur le sol, et deux autres pointent vers le haut de chaque côté du crâne.",
+			"Une traverse derrière le crâne se termine par une autre pointe à gauche et à droite.",
+			"À l'arrière, une lourde colonne de colonne vertébrale de poisson pend du cercle de métal jusqu'au sol. Chacune de ses pièces a un os épais et court de chaque côté et une mince épine courbe qui sort derrière."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"Un large tas de rochers gris-brun, avec une énorme dalle de roche qui en sort et un cercle de pointes de pierre autour du bord.",
+			"La dalle penche d'un côté et se termine en pointe aiguë.",
+			"Des rochers arrondis sont serrés autour de son bas.",
+			"Les pointes autour du bord sont de toutes hauteurs, de courts moignons à quelques-unes hautes et minces.",
+			"Entre les rochers, la roche en dessous est ridée et plissée, et quelques fines fissures y brillent d'orange rouge.",
+			"Aucun os n'est visible nulle part."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"Un large creux peu profond de roche sombre avec des os éparpillés dessus, et un cercle de pointes de pierre déchiquetées autour du bord.",
+			"Les pointes les plus hautes sont aux coins, et les autres sont courtes, émoussées et inégales.",
+			"La roche à l'intérieur du cercle est gris-brun et profondément ridée, avec de courtes fissures qui brillent d'orange rouge.",
+			"Sur une pente du creux est couché un grand crâne pâle, avec un front lourd, de profondes orbites et un museau plein de longs crocs courbes.",
+			"Des os de pattes détachés sont posés autour. Certains ont des bouts noueux, et certains s'amincissent en pointes crochues."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"Le squelette d'un scorpion géant, couché sur le ventre dans un large creux de roche sombre.",
+			"Une épaisse colonne vertébrale est étendue au milieu du creux.",
+			"À un bout elle se prolonge en une longue queue qui pend par-dessus le bord, avec une pointe blanche courbe à chaque articulation.",
+			"À l'autre bout il n'y a pas de crâne entier, seulement un morceau d'os creux et courbe entouré de gros crocs.",
+			"Des pattes articulées s'étalent de chaque côté de la colonne vertébrale, et certaines se terminent par de grandes lames d'os courbes qui pointent vers l'extérieur.",
+			"La roche sous les os est gris-brun et ridée, avec des fissures qui brillent d'orange rouge. Un cercle de pointes de pierre entoure le creux, avec les plus hautes aux coins."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"Une fosse ronde dans le sol d'un petit bâtiment en ruines, avec son énorme couvercle à moitié poussé de côté.",
+			"La fosse a un épais rebord de blocs de pierre pâle, avec une marche d'or usé autour.",
+			"Le couvercle est un lourd disque d'or avec des rivets sur son pourtour. Il porte le visage d'un monstre, avec quatre yeux violets obliques et un énorme sourire plein de dents déchiquetées.",
+			"Dans l'espace à côté du couvercle, la fosse est pleine de brins emmêlés de violet vif et de magenta.",
+			"Une partie d'un mur rond se dresse autour de la fosse, avec des piliers à chapeau de cuivre et des fenêtres pointues encadrées de cuivre.",
+			"Des morceaux moussus d'un dôme brisé montent du haut du mur et se courbent vers l'intérieur.",
+			"L'avant est grand ouvert, avec des blocs brisés posés sur le sol, et à l'arrière une grosse racine brune se courbe au-dessus du mur."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"Un large tas de rochers gris-brun, avec une énorme dalle de roche qui en sort et un cercle de pointes de pierre autour du bord.",
+			"La dalle penche d'un côté et se termine en pointe aiguë.",
+			"Des rochers arrondis sont serrés autour de son bas.",
+			"Les pointes autour du bord sont de toutes hauteurs, de courts moignons à quelques-unes hautes et minces.",
+			"Entre les rochers, la roche en dessous est ridée et plissée, et quelques fines fissures y brillent d'orange rouge.",
+			"Aucun os n'est visible nulle part."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"Un large creux peu profond de roche sombre avec des os éparpillés dessus, et un cercle de pointes de pierre déchiquetées autour du bord.",
+			"Les pointes les plus hautes sont aux coins, et les autres sont courtes, émoussées et inégales.",
+			"La roche à l'intérieur du cercle est gris-brun et profondément ridée, avec de courtes fissures qui brillent d'orange rouge.",
+			"Sur une pente du creux est couché un grand crâne pâle, avec un front lourd, de profondes orbites et un museau plein de longs crocs courbes.",
+			"Des os de pattes détachés sont posés autour. Certains ont des bouts noueux, et certains s'amincissent en pointes crochues."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"Le squelette d'un serpent géant, couché à moitié enfoui dans un large creux de roche sombre, de sorte que seuls la tête, un morceau du cou et le bout de la queue se voient.",
+			"Le crâne est d'un côté du creux, renversé en arrière, les mâchoires grandes ouvertes. Il a de longs crocs courbes, une profonde orbite ronde et une crête d'épines osseuses à l'arrière.",
+			"À côté du crâne, un court morceau de cou avec des côtes courbes sort de la roche et y rentre.",
+			"De l'autre côté du creux, le reste du corps monte en une haute arche de colonne vertébrale, avec une haute épine émoussée sur chaque os.",
+			"Les os deviennent plus petits vers le bout, et la pointe de la queue s'enroule sous l'arche.",
+			"La roche autour des os est gris-brun et ridée, avec des fissures qui brillent d'orange rouge, et un cercle de pointes de pierre déchiquetées entoure le bord."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"Un large tas de rochers gris-brun, avec une énorme dalle de roche qui en sort et un cercle de pointes de pierre autour du bord.",
+			"La dalle penche d'un côté et se termine en pointe aiguë.",
+			"Des rochers arrondis sont serrés autour de son bas.",
+			"Les pointes autour du bord sont de toutes hauteurs, de courts moignons à quelques-unes hautes et minces.",
+			"Entre les rochers, la roche en dessous est ridée et plissée, et quelques fines fissures y brillent d'orange rouge.",
+			"Aucun os n'est visible nulle part."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"Un large creux peu profond de roche sombre avec des os éparpillés dessus, et un cercle de pointes de pierre déchiquetées autour du bord.",
+			"Les pointes les plus hautes sont aux coins, et les autres sont courtes, émoussées et inégales.",
+			"La roche à l'intérieur du cercle est gris-brun et profondément ridée, avec de courtes fissures qui brillent d'orange rouge.",
+			"Sur une pente du creux est couché un grand crâne pâle, avec un front lourd, de profondes orbites et un museau plein de longs crocs courbes.",
+			"Des os de pattes détachés sont posés autour. Certains ont des bouts noueux, et certains s'amincissent en pointes crochues."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"Le squelette d'une araignée géante, couchée sur le dos, les pattes en l'air, dans un large creux de roche sombre.",
+			"À un bout, le ventre est une longue cage thoracique ouverte, avec les côtes pâles qui se courbent vers le haut et une rangée d'épines émoussées en dessous.",
+			"Quatre longues pattes articulées montent du milieu du corps. Elles se plient aux genoux et se terminent par de lourdes griffes crochues qui pendent au-dessus des côtes.",
+			"À l'autre bout se trouve une petite tête étroite, avec de minces épines dessus et une longue paire de mâchoires pointues.",
+			"La roche autour des os est gris-brun et ridée, avec de courtes fissures qui brillent d'orange rouge. Un cercle de pointes de pierre déchiquetées entoure le creux, avec les plus hautes aux coins."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"Une petite forge sombre de pierre noire et d'or, en deux parties : un bâtiment bas au toit arrondi, et une tour à haute cheminée accolée à son côté.",
+			"Le toit du bâtiment est couvert de plaques noires pointues qui se chevauchent. Dans son devant est encastrée une grille de fer à cinq fentes, et un feu orange vif se voit à travers.",
+			"Sous la grille, dans le mur de devant, une lourde arche dorée encadre une courte volée de marches de pierre, qui montent jusqu'à une seconde grille lumineuse.",
+			"La tour a de hautes et minces bandes orange lumineux qui la parcourent. Sa cheminée est rouge foncé, s'amincit vers le haut et se termine par un large bord doré.",
+			"Un gros tuyau noir sort de la tour, court le long du haut du toit arrondi et se plie vers le bas à l'autre bout.",
+			"Une enclume de fer est posée sur le sol près de la tour.",
+			"Une lumière bleu pâle et fantomatique flotte autour de la forge. Elle monte en traînées derrière le toit et à côté de l'enclume, et reste suspendue en brume bleue dans l'arche."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"Un haut cône raide de terre brune, plein de trous ronds.",
+			"Ses côtés sont profondément striés de haut en bas.",
+			"Le sommet se termine par un groupe de petits pics déchiquetés, et plus bas, des pics plus étroits sont appuyés contre les côtés à différentes hauteurs.",
+			"Les trous sont noirs et font tout le tour, petits près du sommet et plus larges vers le bas.",
+			"Autour du bas se trouve un cercle de terre et de pierres brun-rouge creusées, au bord irrégulier. Aucun insecte n'est en vue."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"Un gros monstre vert couvert de verrues, moitié limace et moitié crapaud, qui sort d'une petite flaque de bave lumineuse entourée d'un cercle de rochers gris.",
+			"La peau du monstre pend en gros plis humides, vert olive sur les côtés et crème sur la gorge et le ventre.",
+			"Sa bouche est grande ouverte, avec de petits crocs en haut et une mâchoire inférieure pleine de longues pointes bleu foncé qui sortent vers l'extérieur.",
+			"Deux longues antennes sombres à bouts en boule ondulent au-dessus de ses yeux globuleux.",
+			"Une nageoire épineuse et irrégulière bleu vif court le long de son dos.",
+			"La flaque est jaune-vert vif, et sa lumière et ses vapeurs montent au-dessus du monstre et des rochers.",
+			"Un des rochers est une haute dalle pointue qui se dresse derrière le monstre, et des plantes vertes feuillues poussent le long de l'extérieur du cercle."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Six tombes serrées, en deux rangées de trois, sur des plaques de dallage moussu et brisé.",
+			"Chacune est couverte d'une longue dalle blanche, fissurée en travers en bandes, avec une pierre tombale à un bout.",
+			"Cinq des pierres tombales sont basses et arrondies en haut, en pierre bleu-vert, avec un panneau enfoncé, sombre et vierge sur le devant. L'une d'elles est penchée.",
+			"La sixième, au milieu de la rangée du fond, est beaucoup plus haute. Elle a la forme d'une étroite porte avec un petit toit pointu, et deux jarres vertes sont posées à côté.",
+			"Un bouquet de fleurs bleues est posé sur l'une des dalles, et un bouclier rond de bois à bord de métal est appuyé contre une autre.",
+			"À une troisième tombe, une épée est plantée dans le sol à côté d'un énorme crâne jaunâtre."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"Une grande cage de fer dont un côté est arraché, avec deux corps et des tas d'os autour.",
+			"La cage est une caisse un peu plus longue que large, assez grande pour un ours, faite de grosses poutres bleu-gris avec une pointe émoussée à chaque coin. Les longues poutres sont tordues.",
+			"Tout un long côté est ouvert, et la grille est posée à plat sur le sol devant, une lourde grille de barreaux à bouts pointus.",
+			"Les corps sont couchés de chaque côté de la grille, face contre terre, les bras étendus.",
+			"L'un est habillé d'un manteau jaune à capuchon et de bottes, et une hache est posée près d'une main.",
+			"L'autre est un lézard en vêtements sombres, avec une peau hirsute couleur rouille sur les épaules, un large chapeau de paille rond sur la tête et une longue queue bandée.",
+			"Près de la tête du lézard, parmi de gros os pâles, se trouvent un crâne, un bouclier rond de bois et une épée plantée droite dans le sol."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"Un cerf blanc aux bois verts lumineux, debout et calme, la tête haute.",
+			"Les bois se courbent loin vers les côtés puis se divisent en minces pointes dressées. Ils sont vert pâle près de la tête et vert vif vers les bouts.",
+			"Un nuage de lumière verte les entoure, avec une étoile dorée à quatre branches qui brille au milieu.",
+			"Le visage du cerf est long, étroit et argenté, et ses yeux sont vert vif, sans pupilles.",
+			"La fourrure de son cou et de sa poitrine est épaisse et bouclée, avec des ombres bleu-gris dedans.",
+			"Le corps est solide et d'un blanc pur, avec une petite touffe en guise de queue, et les pattes deviennent grises à partir du genou.",
+			"Une lumière ambre brille sur le sol sous le cerf, et de petites étincelles dorées montent dans l'air. Une traînée courbe de lumière jaune tourne autour de lui."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"Le crâne d'un énorme monstre, qui flotte dans l'air au milieu d'un grand feu, avec sa mâchoire inférieure suspendue séparément en dessous.",
+			"L'os est bleu et violet, ridé et piqué, avec des bords orange lumineux.",
+			"Le dessus du crâne est un long dôme lisse qui se courbe vers l'arrière et s'élargit vers le fond.",
+			"Bas sur le visage se trouvent deux petits yeux orange lumineux et obliques, rapprochés dans un air furieux.",
+			"De chaque côté d'eux, un lourd os de joue se courbe vers l'arrière jusqu'à un bout crochu.",
+			"La mâchoire inférieure n'est pas du tout reliée au reste. Elle a la forme d'un V, avec deux hauts crocs à l'avant et quelques dents plus courtes derrière.",
+			"Le feu passe par chaque creux de l'os et monte haut derrière le crâne. Il est jaune vif au milieu, puis orange, puis rouge irrégulier sur les bords, et il éclaire le sol en dessous."
+		]
+	}
+}

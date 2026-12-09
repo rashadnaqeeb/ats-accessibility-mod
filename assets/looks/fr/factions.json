@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Une flamme sculptée dans une pierre pâle veinée, sur un fond bleu vif.",
+			"Son bord inférieur est coupé selon une ligne dentelée, et des éclairs en zigzag courent en dessous et le long du côté."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Une flamme sculptée dans une pierre pâle veinée, sur un fond vert vif.",
+			"Son milieu est découpé en forme de plante épineuse, et des épines et des tiges courbes s'enroulent autour."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Une flamme sculptée dans une pierre pâle veinée, sur un fond orange foncé.",
+			"Trois fentes étroites et pointues y remontent depuis le bas, celle du milieu étant de loin la plus haute, et la pointe d'une pyramide de pierre se trouve en dessous."
+		]
+	}
+}

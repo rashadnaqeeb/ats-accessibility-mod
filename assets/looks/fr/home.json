@@ -1,0 +1,190 @@
+{
+	"Ancient Artifact": {
+		"text": [
+			"Sur le coin intérieur de la table de droite se trouve un artefact ancien, un épais ovale plat d'or terne, pointu aux deux bouts.",
+			"Au milieu est serti un long joyau poli bleu foncé, de la même forme."
+		]
+	},
+	"Board Game": {
+		"text": [
+			"Près du bout intérieur de la table de droite se trouve une grande pièce de jeu de société, sculptée en bleu-gris.",
+			"C'est un homme trapu au regard sévère, avec une capuche, une longue moustache tombante et une barbe qui descend jusqu'à la poitrine, qui tient une pioche en travers du corps."
+		]
+	},
+	"Domesticated Sea Tiger": {
+		"text": [
+			"Devant le feu, un tigre des mers dort profondément, si grand qu'il remplit l'espace entre les tables.",
+			"Sa fourrure hirsute est vert mer pâle avec des rayures bleu foncé, son menton repose à côté d'une grosse patte aux griffes noires, et son corps se rétrécit en une épaisse queue qui se termine par une nageoire fourchue."
+		]
+	},
+	"Dueling Umbrella": {
+		"text": [
+			"Sur le mur de droite, un parapluie de duel est accroché pointe en bas, fixé sur une plaque de bois.",
+			"Il a une poignée crochue en or, une large garde dorée ornée d'un joyau bleu, et une toile bleue étroitement roulée, tenue par une agrafe ronde en or et terminée par une pointe d'acier."
+		]
+	},
+	"Empty room": {
+		"text": [
+			"Une pièce ensoleillée construite en épaisses poutres anciennes, avec une cheminée de pierre au milieu du mur du fond, une fenêtre à gauche et deux grandes tables au premier plan.",
+			"De lourdes poutres courent le long du plafond bas, de l'avant vers l'arrière, et reposent sur des consoles de bois sculpté en haut du mur du fond.",
+			"Les murs sont en plâtre crème, entre de très épais poteaux de bois courbes.",
+			"Dans le mur de gauche, une petite fenêtre pointue est ouverte sur un ciel bleu pâle, avec des plantes vertes qui pendent sur son appui, et la lumière du soleil la traverse et tombe sur le plancher.",
+			"La cheminée est en pierre gris foncé, et son conduit se rétrécit vers le plafond.",
+			"Un feu brûle vivement sous une arche ronde, colorant les pierres de rouge et d'orange, et des bûches fendues sont empilées à sa gauche.",
+			"Deux yeux sévères et obliques aux sourcils de plumes sont sculptés dans la pierre au-dessus de l'arche.",
+			"À droite de la cheminée se trouve un solide meuble jaune-brun, ouvert sur le devant, avec deux colonnes d'étagères.",
+			"Les plus proches de vous sont les deux lourdes tables de planches sombres et polies, une à gauche et une à droite, avec un large espace entre elles qui mène au feu."
+		]
+	},
+	"Fishman Skull": {
+		"text": [
+			"Sur l'étagère du bas à droite du meuble se trouve un crâne d'homme-poisson.",
+			"Il est lisse, bombé et blanc cassé, avec une grande orbite ronde et de larges mâchoires pleines de crocs tordus."
+		]
+	},
+	"Ibex Rug": {
+		"text": [
+			"Un grand tapis rond rouge et or est posé entre les deux tables, devant la cheminée.",
+			"En son centre, il y a un petit soleil sombre aux rayons dorés ondulés et des lignes de petites étoiles, et une large bande de motifs anguleux en fait le tour."
+		]
+	},
+	"Inscribed Slab": {
+		"text": [
+			"Une dalle brisée de pierre bleu-gris est posée près du devant de la table de droite.",
+			"Ses bords sont ébréchés et entaillés, et le dessus est couvert de cercles sculptés, chacun entouré ou rempli de minuscules signes illisibles."
+		]
+	},
+	"Landscape Painting": {
+		"text": [
+			"Un large tableau de paysage dans un cadre de bois doré est accroché au mur du fond, du côté de la fenêtre.",
+			"Il montre un ruisseau pâle qui coule entre des rochers vers un bassin vert sous un ciel noir, avec une forêt sombre sur la rive du fond et un vieil arbre tordu à droite."
+		]
+	},
+	"Marshglow Fungite": {
+		"text": [
+			"Sous les poutres du plafond, juste à droite de la cheminée, pend de la fongite luisante des marais, en touffes hirsutes aux bouts enroulés.",
+			"Une touffe est vert foncé et les autres sont bleu vif, et de petits champignons bleus poussent autour d'elles."
+		]
+	},
+	"Mole Trophy": {
+		"text": [
+			"Sur la cheminée est accrochée une tête de taupe, montée dans un cadre de bois pointu en forme de goutte.",
+			"Des plaques de peau bleu vif couvrent son front, ses petits yeux rouges lancent un regard furieux, et sa gueule est grande ouverte, montrant une bouche rouge striée pleine de crocs blancs."
+		]
+	},
+	"Painting of the Ancient Hearth": {
+		"text": [
+			"Près du côté gauche de la cheminée est accroché un petit tableau vertical dans un cadre doré, qui montre un ancien foyer.",
+			"Dans le tableau, un personnage en robe sombre à capuche se tient avec un livre ouvert devant un gigantesque dragon de pierre avec des cornes et des défenses, dans une vallée brumeuse bleue et verte.",
+			"Le corps du dragon se courbe au-dessus de sa tête en une haute arche de pierre."
+		]
+	},
+	"Plate of Food": {
+		"text": [
+			"Un large bol bleu sarcelle rempli de nourriture se trouve au milieu de la table de droite.",
+			"Des fruits ronds orange et rouges aux feuilles vert vif sont empilés derrière des raisins verts et rouge foncé, à côté d'un pain rond doré avec une croix entaillée dans sa croûte."
+		]
+	},
+	"Reefbloom": {
+		"text": [
+			"Une énorme botte hirsute de fleur de récif pend du plafond près de la fenêtre, avec des feuilles vert foncé qui deviennent vert citron en bas.",
+			"D'épaisses branches roses, fourchues et terminées d'orange, dépassent d'entre les feuilles, et deux touffes plus petites et plus sombres pendent derrière, parsemées de violet."
+		]
+	},
+	"Rosevine": {
+		"text": [
+			"D'épaisses touffes de vigne-rose, aux feuilles vertes et bleues, pendent des poutres du plafond à droite.",
+			"Trois énormes fleurs rouge vif en tombent, avec des pétales pointus et des centres sombres tachetés d'or pâle."
+		]
+	},
+	"Sparkdew Crystal": {
+		"text": [
+			"Sur l'étagère du bas à gauche du meuble se trouve un cristal de rosée étincelante, un morceau brut de pierre bleu foncé.",
+			"Un côté est coupé pour montrer une face lisse turquoise vif."
+		]
+	},
+	"Storm Orb": {
+		"text": [
+			"Au bout extérieur de la table de droite se trouve une sphère de tempête, un gros globe de verre plein de lumière bleu vif.",
+			"À l'intérieur, de minces éclairs blancs vacillent autour d'une plume bleu foncé, et le support doré a la forme d'un oiseau à longue crête pointant vers l'arrière, dont l'aile est enroulée autour du verre."
+		]
+	},
+	"The Sparkcaster": {
+		"text": [
+			"Une grande et lourde arme à feu d'acier bleu, de laiton et de bois poli, la Sparkcaster, est posée en travers du haut du meuble.",
+			"Trois canons sont fixés ensemble à l'avant, un épais tambour rond se trouve sous le milieu, et un tuyau nervuré se courbe du tambour jusqu'à la crosse de bois."
+		]
+	},
+	"Trade Contract": {
+		"text": [
+			"Près du bord avant de la table de droite se trouve un contrat commercial, quelques feuilles pliées de parchemin jauni, celle du dessus fermée par un sceau rond de cire rouge vif."
+		]
+	},
+	"Uniform 0 - Standard Uniform": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long imperméable jaune moutarde, avec une garniture de bronze sur ses larges revers, de grandes manchettes retournées et une simple ceinture sombre.",
+			"La capuche pointue est relevée, et il n'y a que de l'ombre noire à l'intérieur."
+		]
+	},
+	"Uniform 1 - Settler's Mask": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long imperméable jaune avec une capuche pointue, une ceinture sombre et une garniture de bronze sur ses larges revers.",
+			"Dans la capuche se trouve un masque de colon, simple et blanc, avec une arête aiguë en guise de nez, sans bouche, et deux fentes sombres pour les yeux."
+		]
+	},
+	"Uniform 2 - Pioneer's Mantle": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long manteau jaune ceinturé avec une garniture de bronze, et un masque pâle au nez pointu dans sa capuche pointue.",
+			"Sur les épaules repose un manteau de pionnier, une courte cape de tissu bleu foncé avec un col raide et une bordure argentée à motifs."
+		]
+	},
+	"Uniform 3 - Veteran's Shoulder Guard": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long manteau jaune ceinturé aux larges revers garnis de bronze et une capuche pointue.",
+			"Dans la capuche se trouve un masque pâle au nez pointu et aux fentes sombres pour les yeux, et une courte mante bleue bordée d'argent couvre les épaules.",
+			"Sur la mante, sur une épaule, il y a une protection de vétéran faite de deux plaques bleues courbes qui se chevauchent, gravées d'anneaux et bordées d'argent."
+		]
+	},
+	"Uniform 4 - Viceroy's Cape": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long manteau jaune à capuche avec une garniture de bronze et une ceinture sombre, et un masque blanc uni dans la capuche.",
+			"Une courte mante bleue bordée d'argent couvre les épaules, avec une lourde armure bleue sur l'une d'elles.",
+			"De l'autre épaule pend la cape du Vice-roi, bleu foncé, qui tombe en épais plis presque jusqu'à l'ourlet du manteau."
+		]
+	},
+	"Uniform 5 - Decorated Belt": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long manteau jaune avec une capuche pointue, et un masque pâle uni dans la capuche.",
+			"Une courte mante bleue bordée d'argent couvre les épaules, avec une armure bleue en couches sur l'une d'elles et une longue cape bleue qui pend de l'autre.",
+			"Une large ceinture bleue passe en biais sur la poitrine, fermée par un grand disque d'argent."
+		]
+	},
+	"Uniform 6 - Royal Visage": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long manteau jaune à capuche sous une mante bleue, avec une armure bleue sur une épaule et une longue cape bleue qui pend de l'autre.",
+			"Une ceinture bleue avec un disque d'argent croise la poitrine.",
+			"Dans la capuche se trouve un masque blanc, le visage royal, aux yeux cernés d'or, avec une étoile rouge et or entre eux et d'autres volutes rouges et or le long de la joue."
+		]
+	},
+	"Uniform 7 - Stornshorud Attire": {
+		"text": [
+			"Derrière la table de droite, sur un socle de présentation en bois, se trouve la tenue de Stormshroud, un long manteau ceinturé gris argent avec une capuche pointue, bordé d'or vif.",
+			"Dans la capuche se trouve un masque blanc marqué d'une étoile rouge et or.",
+			"Sur le manteau, il y a une mante bleue, une armure bleue en couches sur une épaule, une longue cape bleue qui pend de l'autre, et une ceinture bleue en biais avec un grand disque d'argent."
+		]
+	},
+	"Uniform 8 - Crimson Cloak": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long manteau et une capuche gris argent garnis d'or, avec un masque blanc qui a une étoile rouge et or entre les yeux.",
+			"Une mante bleue couvre les épaules, et une ceinture bleue avec un disque d'argent croise la poitrine.",
+			"Une épaule porte une armure de plaques bleues bordées d'argent, et de l'autre pend une cape rouge vif, brodée d'or passé d'un grand blason et de brins feuillus enroulés."
+		]
+	},
+	"Uniform 9 - Queen's Hand Pauldron": {
+		"text": [
+			"Derrière la table de droite, un uniforme est posé sur un socle de présentation en bois : un long manteau et une capuche gris argent garnis d'or, et un masque blanc avec une étoile rouge et or entre les yeux.",
+			"Sur une épaule se trouve l'épaulière de la Main de la Reine, un crâne d'acier sombre aux orbites creuses et aux mâchoires crochues, avec une épaisse touffe de plumes rouges et orange qui s'élève derrière lui.",
+			"Une cape rouge vif brodée d'or pend de sous le crâne, une ceinture bleue avec un disque d'argent croise la poitrine, et une armure bleue en couches couvre l'autre épaule."
+		]
+	}
+}

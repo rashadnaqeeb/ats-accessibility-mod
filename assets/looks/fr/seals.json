@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Une rune déchiquetée vert citron vif, avec une douce lueur verte.",
+			"Sa partie principale est un anneau épais et anguleux, ouvert en bas à droite, avec un petit losange séparé dans l'ouverture et un crochet courbe et pointu qui monte en haut à droite."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Une rune irrégulière et hérissée de pointes, bleu ciel, avec une lueur bleue.",
+			"Des pointes en crochet sortent de tous les côtés, et il y a une encoche ronde et profonde en bas à droite de la rune."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Un anneau bleu cobalt foncé à angles vifs, dans une lueur violette.",
+			"L'anneau ne se ferme pas tout à fait : à droite, ses deux longues extrémités pointues se tendent l'une vers l'autre."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Une rune lourde, rouge vif, en forme de U, avec des bras épais, déchiquetés et pointus.",
+			"Deux petits points rouges flottent l'un au-dessus de l'autre entre les bras, et un éclat courbe séparé se trouve en bas à droite."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Une rune haute, violet vif, avec deux longues pointes dirigées vers le haut.",
+			"En bas, elle se divise en deux dents, une longue à gauche et une courte à droite, avec une boucle séparée en forme de virgule entre elles."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Un anneau anguleux gris argent clair, ouvert en haut, dans une lueur rose foncé.",
+			"Il se termine en pointe en bas, et ses deux extrémités aiguës s'inclinent l'une vers l'autre en haut."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Une rune épaisse dorée, en forme d'arche, avec une lueur orange.",
+			"Le côté gauche de l'arche est mince et pointu, le côté droit est large et courbe, et un petit élément séparé se trouve en haut à gauche."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Une rune blanc glacé à pointes aiguës, dans une lueur bleu froid.",
+			"Deux longs montants se terminent en pointe en bas, et la barre qui les joint en haut s'abaisse au milieu et se relève en pointe à chaque bout."
+		]
+	}
+}

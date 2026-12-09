@@ -1,0 +1,372 @@
+{
+	"Marsh Infinite Node Grain 1": {
+		"text": [
+			"Une seule tige de blé géante, aussi épaisse qu'un tronc d'arbre, avec un énorme grain suspendu à son extrémité.",
+			"La tige est tordue et striée de sillons. Elle est bleu-vert foncé en bas, puis brune, puis jaune paille pâle, avec une traînée d'ambre lumineuse sur un côté.",
+			"Elle s'amincit vers le haut et se recourbe en crochet.",
+			"Le grain est lisse et en forme d'œuf, brun en haut et jaune doré en bas, et des feuilles déchiquetées couleur paille pendent autour de sa moitié supérieure.",
+			"D'autres feuilles dentelées de ce genre, jaunes et brunes, poussent en touffe épaisse autour du bas de la tige."
+		]
+	},
+	"Marsh Infinite Node Meat 1": {
+		"text": [
+			"Un monstre marin mort, en forme de baleine, couché en courbe dans une flaque de bave.",
+			"Sa peau est bleu-vert foncé, lisse et brillante sur le dos et profondément ridée autour de la tête.",
+			"La tête est large et arrondie, et tout à l'avant se trouve un énorme œil, blanc laiteux et injecté de sang, sous une épaisse paupière.",
+			"Sous l'œil, la gueule est grande ouverte, avec de courtes dents pointues et jaunies.",
+			"Il y a une petite nageoire derrière la gueule, et le corps se courbe jusqu'à une large nageoire caudale sombre qui repose sur le sol.",
+			"Une bave pâle et filandreuse couvre le ventre et une partie du dos, et s'étale sur le sol en nappe irrégulière. De fines pousses nues et ramifiées sortent de la bave et du dos."
+		]
+	},
+	"Marsh Infinite Node Mushrooms 1": {
+		"text": [
+			"Un champignon gris géant sur un pied tordu, avec une spirale bleue lumineuse sur le dessus de son chapeau.",
+			"Le chapeau est un large dôme lourd de chair grise rugueuse, en couches, et les bandes bleu vif de la spirale s'enroulent autour de son centre.",
+			"Le pied est plié en zigzag. Depuis une base très épaisse, il penche d'un côté, revient en arrière, puis remonte vers le chapeau.",
+			"De petits champignons bleus, chacun entouré d'une douce lueur bleue, poussent sur le pied au bout de tiges fines et enroulées.",
+			"Un cercle de gros lobes arrondis turquoise, avec des taches vives, se trouve sur le sol autour de la base."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Big 1": {
+		"text": [
+			"Une énorme sangsue grasse, avec des nageoires comme celles d'un phoque, couchée morte sur le ventre.",
+			"Sa peau est bleu-vert et brillante, avec de profondes rides tout autour du corps et des taches brunes sur le dos gonflé.",
+			"Les deux larges nageoires sont étalées sur ses côtés, et l'arrière se divise en deux nageoires caudales pointues.",
+			"À l'avant se trouve un cou épais et ridé, courbé sur le côté, qui devient rouge vif et à vif vers le bout.",
+			"Le cou n'a ni tête ni visage. Il se termine par une bouche ronde et ouverte, bordée de petits crocs blancs."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Small 1": {
+		"text": [
+			"Une grande sangsue grasse, avec des nageoires comme celles d'un phoque, couchée morte, son long cou étendu le long du sol.",
+			"Le corps est une bosse lisse bleu-vert couverte de fines rides, brunâtre vers la queue et marquée de quelques taches sombres.",
+			"Les deux larges nageoires reposent sur ses côtés, et la queue est formée de deux nageoires pointues.",
+			"Le cou est épais et profondément plissé sur toute sa longueur, et devient rouge vif et à vif vers le bout.",
+			"Il n'y a pas de visage, seulement une bouche ronde et ouverte avec un cercle de petites dents pointues à l'intérieur."
+		]
+	},
+	"Marsh Node Insect Nest - Big 1": {
+		"text": [
+			"Une cosse géante posée sur un monticule de boue brune, fendue au sommet en trois épaisses coques pointues.",
+			"Les coques sont dressées en cercle, avec de profonds espaces entre elles.",
+			"À l'extérieur, elles sont rayées d'orange, de crème et de violet, avec de petits trous sombres et des bosses rondes et pâles. À l'intérieur, elles sont rouge foncé et charnues.",
+			"De grosses larves jaunes et brillantes remplissent le fond de la cosse, et d'autres sont alignées en rangs sur le sol autour du pied du monticule.",
+			"De longues épines droites vert pâle sortent de la boue."
+		]
+	},
+	"Marsh Node Insect Nest - Small 1": {
+		"text": [
+			"Une grande cosse enfoncée dans une motte de boue brune, fendue au sommet en trois épaisses coques pointues.",
+			"Les coques sont dressées en cercle, avec de profonds espaces entre elles.",
+			"À l'extérieur, elles sont rayées d'orange, de crème et de violet, avec de petits trous sombres et des bosses rondes et pâles. À l'intérieur, elles sont rouge foncé et charnues.",
+			"Un petit tas de grosses larves jaunes et brillantes se trouve au fond de la cosse."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Un large massif d'une vingtaine de champignons à chapeau orange, grands et petits, qui poussent serrés.",
+			"Les chapeaux sont brillants, avec des anneaux ondulés orange vif et brun-rouge foncé, et chacun a un bord blanc déchiré.",
+			"Certains chapeaux sont de larges dômes bas, et d'autres montent en pointe courbée.",
+			"Les pieds sont épais, striés et blanc-gris, avec des taches vertes, et beaucoup penchent vers l'extérieur."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Un groupe d'une dizaine de champignons épais à chapeau orange brillant.",
+			"Des anneaux ondulés brun-rouge foncé entourent les chapeaux, qui sont d'un orange uni tout en haut et ont un bord blanc déchiré.",
+			"Certains chapeaux sont de larges dômes bas. Les autres sont hauts et pointus, et penchent dans des directions différentes.",
+			"Les pieds sont striés et gris pâle avec des taches vertes, et ils s'élargissent en bas."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Big 1": {
+		"text": [
+			"Un nid bas et rond de boue sombre, rempli de dizaines de petits œufs.",
+			"Les œufs sont dressés sur la pointe, serrés les uns contre les autres, dans des tons doux de rose, de crème et de gris-bleu.",
+			"Un rebord bosselé de terre brune court tout autour.",
+			"Au-delà du rebord, la boue s'étale à plat, avec des cailloux dedans et un bord irrégulier.",
+			"Il n'y a pas de serpent ici."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Small 1": {
+		"text": [
+			"Un nid bas et rond de boue sombre, avec un tas d'une douzaine de gros œufs au milieu.",
+			"Les œufs sont lisses et ovales, rose pâle et gris-bleu, et le plus gros se dresse au-dessus des autres.",
+			"Un rebord bosselé de terre brune court tout autour.",
+			"Au-delà du rebord, la boue s'étale à plat, avec des cailloux gris dedans et un bord irrégulier.",
+			"Il n'y a pas de serpent ici."
+		]
+	},
+	"Marsh Node Stone Deposit - Big 1": {
+		"text": [
+			"Un grand groupe de rochers gris foncé, en partie couverts de plantes vertes.",
+			"Le plus gros est un rocher bosselé à sommet arrondi, avec de la mousse vert vif et des feuilles sur le dessus et le long d'un côté.",
+			"Plusieurs hautes pierres pointues se dressent tout près de lui, et la plus haute dépasse le rocher.",
+			"À côté d'elles se trouve un rocher plus bas et plus plat, avec des feuilles touffues bleu-vert sur le dessus, et de petites pierres lisses sont posées autour de la base."
+		]
+	},
+	"Marsh Node Stone Deposit - Small 1": {
+		"text": [
+			"Un grand rocher rugueux avec des plantes vertes qui poussent sur le dessus.",
+			"De la mousse vert vif et de petites feuilles couvrent le dessus et retombent à l'arrière, et des brins de feuilles plus foncées dépassent sur les côtés.",
+			"La roche nue en dessous est gris foncé, avec de profondes rides.",
+			"Deux hautes pierres pointues s'appuient contre lui, une de chaque côté, et de plus petites pierres plates sont posées autour de la base."
+		]
+	},
+	"Moor Node Herbs - Big 1": {
+		"text": [
+			"Un épais massif de jacinthes géantes, avec leurs grandes fleurs toutes pendantes.",
+			"Chaque fleur est une cloche bleu violacé foncé, plus pâle vers le haut, avec des pétales pointus qui se retournent vers l'extérieur en bas et un petit collet vert à l'endroit où elle se joint à la tige.",
+			"Les tiges sont très épaisses, vert foncé en bas et vert vif là où elles se courbent en haut, et certaines se divisent en deux pour porter deux fleurs.",
+			"De larges feuilles vertes pointues poussent sur les tiges et remplissent l'espace sous les fleurs."
+		]
+	},
+	"Moor Node Herbs - Small 1": {
+		"text": [
+			"Quelques jacinthes géantes sur de grosses tiges vertes, avec leurs grandes fleurs pendantes.",
+			"Les tiges montent droit, certaines se divisent en deux, et chacune se courbe en haut en un crochet lisse.",
+			"De chaque crochet pend une grande fleur en forme de cloche, bleu foncé et violette, avec un collet vert en haut et de longues pointes de pétales qui se retournent vers l'extérieur.",
+			"Quelques larges feuilles à nervures poussent sur chaque tige, certaines pointues et d'autres presque rondes."
+		]
+	},
+	"Moor Node Reed Deposit - Big 1": {
+		"text": [
+			"Un grand massif épais de quenouilles, de hauts roseaux à longs épis bruns.",
+			"Les épis sont épais, arrondis et veloutés, et un long filament mince s'enroule au bout de chacun.",
+			"Il y en a des dizaines, qui penchent dans toutes les directions sur des tiges bleu-vert foncé.",
+			"De longues feuilles plates poussent bas entre les tiges, certaines vert grisâtre et d'autres jaune vif."
+		]
+	},
+	"Moor Node Reed Deposit - Small 1": {
+		"text": [
+			"Quelques touffes de quenouilles, de hauts roseaux à longs épis bruns.",
+			"Les épis sont épais et arrondis, et chacun s'amincit en une longue pointe fine.",
+			"Ils penchent vers l'extérieur dans tous les sens sur des tiges lisses bleu-vert foncé, qui poussent serrées en bas.",
+			"De longues feuilles plates s'incurvent autour d'eux, surtout d'un vert terne, avec quelques-unes jaune doré."
+		]
+	},
+	"Moor Node Swamp Wheat - Big 1": {
+		"text": [
+			"Un massif dense et désordonné de plantes couleur paille, avec de larges feuilles dentelées.",
+			"Elles poussent en touffes épaisses, côte à côte, et les touffes les plus hautes sont au milieu.",
+			"Dans chaque touffe, de longues feuilles aux bords en dents de scie partent de la racine et se courbent.",
+			"Les feuilles sont brun foncé en bas et or pâle au bout.",
+			"De fines pointes dorées et raides sortent entre elles dans toutes les directions."
+		]
+	},
+	"Moor Node Swamp Wheat - Small 1": {
+		"text": [
+			"Quelques touffes épaisses de céréale sauvage, de la couleur de la paille sèche.",
+			"De longues feuilles larges aux bords en dents de scie sortent du sol et se courbent vers l'extérieur.",
+			"Elles sont brun foncé en bas et or pâle vers le bout.",
+			"De fines pointes dorées et raides sortent entre elles dans tous les sens."
+		]
+	},
+	"Universal Node Clay Deposit - Big 1": {
+		"text": [
+			"Quatre gros monticules d'argile orange, serrés les uns contre les autres.",
+			"Trois sont hauts et un est bas. Ils sont lisses et arrondis, avec des plis et des replis, et les crêtes brillent d'un jaune doux.",
+			"La couleur fonce jusqu'au brun sur les côtés et jusqu'au gris foncé au niveau du sol.",
+			"De petites pierres gris-bleu sont posées sur les bords."
+		]
+	},
+	"Universal Node Clay Deposit - Small 1": {
+		"text": [
+			"Un seul grand monticule d'argile orange, avec des rochers gris-bleu autour.",
+			"Le monticule est haut et arrondi à un bout et descend en pente à l'autre, avec de doux plis et des creux partout.",
+			"Il est orange vif sur le dessus, puis brun rougeâtre, puis gris en bas.",
+			"Les rochers autour sont unis et aux bords rugueux, avec des veines plus sombres."
+		]
+	},
+	"Universal Node Dewberries - Big 1": {
+		"text": [
+			"Cinq buissons ronds et feuillus, serrés les uns contre les autres, couverts de baies rouges.",
+			"Chaque buisson est un épais dôme vert de feuilles en couches qui se chevauchent, vert clair sur le dessus et bleu-vert foncé à l'ombre.",
+			"Les baies sont rouge vif, brillantes et très grosses, et elles pendent partout sur les buissons en grappes de trois ou quatre.",
+			"Quelques brindilles grises et nues sortent entre les feuilles, avec d'autres baies dessus."
+		]
+	},
+	"Universal Node Dewberries - Small 1": {
+		"text": [
+			"Un seul buisson rond et feuillu, couvert de baies rouges brillantes.",
+			"Ses feuilles pendent en trois couches irrégulières, vert clair en haut et bleu-vert foncé vers le bas.",
+			"Les baies sont très grosses et parfaitement rondes, et poussent en grappes de deux, trois ou quatre.",
+			"Quelques brindilles grises et courbées sortent sur les côtés, et un court morceau de tronc se voit en bas."
+		]
+	},
+	"Universal Node Leather - Big 1": {
+		"text": [
+			"La peau vide d'un énorme insecte, debout sur six longues pattes minces.",
+			"Le corps est une carapace creuse et bossue, tenue au-dessus du sol, couverte de plaques couleur os avec des lignes brun foncé entre elles.",
+			"À l'arrière, elle est fendue en deux volets raides, très écartés, et l'intérieur est noir.",
+			"À l'avant, la petite tête pend vers le bas, avec un museau mince entre deux longues antennes en crochet.",
+			"Les pattes sont vertes et brunes. Elles se plient brusquement juste sous le corps, puis descendent vers de longs pieds minces qui reposent à plat sur le sol."
+		]
+	},
+	"Universal Node Leather - Big 2": {
+		"text": [
+			"La peau vide d'un énorme insecte, dressé sur six longues pattes minces.",
+			"Le corps est fortement incliné, avec la tête en haut et l'extrémité de la queue qui pend bas.",
+			"Deux longues antennes en crochet se dressent à partir de la tête.",
+			"Le dos est couvert de plaques couleur os, teintées de bleu-vert, avec des lignes brun foncé entre elles.",
+			"Au bout bas, la carapace est fendue en deux longs volets, et l'intérieur est noir.",
+			"Les pattes sont vertes et noueuses, avec de longs pieds minces étirés le long du sol."
+		]
+	},
+	"Universal Node Leather - Big 3": {
+		"text": [
+			"La peau vide d'un énorme insecte, accroupi sur six longues pattes pliées.",
+			"Les pattes sont minces et brun verdâtre. Les genoux sont à la hauteur du dos, et plus hauts d'un côté que de l'autre.",
+			"Le corps pend entre elles, une carapace creuse couverte de plaques couleur os avec des lignes brun foncé entre elles.",
+			"À l'arrière, elle est fendue en deux épais volets courbes, et l'intérieur est noir.",
+			"À l'avant, la petite tête est baissée vers le sol, avec un museau mince et deux antennes pâles en crochet qui pendent."
+		]
+	},
+	"Universal Node Leather - Small 1": {
+		"text": [
+			"La peau vide d'un grand insecte, accroupi sur six longues pattes pliées.",
+			"Les pattes sont minces et brun verdâtre. Les genoux sont à la hauteur du dos, et plus hauts d'un côté que de l'autre.",
+			"Le corps pend entre elles, une carapace creuse couverte de plaques couleur os avec des lignes brun foncé entre elles.",
+			"À l'arrière, elle est fendue en deux épais volets courbes, et l'intérieur est noir.",
+			"À l'avant, la petite tête est baissée vers le sol, avec un museau mince et deux antennes pâles en crochet qui pendent."
+		]
+	},
+	"Universal Node Leather - Small 2": {
+		"text": [
+			"La peau vide d'un grand insecte, debout sur six longues pattes minces.",
+			"Le corps est une carapace creuse et bossue, tenue au-dessus du sol, couverte de plaques couleur os avec des lignes brun foncé entre elles.",
+			"À l'arrière, elle est fendue en deux volets raides, très écartés, et l'intérieur est noir.",
+			"À l'avant, la petite tête pend vers le bas, avec un museau mince entre deux longues antennes en crochet.",
+			"Les pattes sont vertes et brunes. Elles se plient brusquement juste sous le corps, puis descendent vers de longs pieds minces qui reposent à plat sur le sol."
+		]
+	},
+	"Universal Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Un grand groupe de champignons blancs, avec des taches noires brillantes sur tous les chapeaux.",
+			"Les taches sont rondes et ont l'air mouillées, et de fines lignes orange rouille passent entre elles.",
+			"Elles sont les plus serrées vers le haut de chaque chapeau, autour d'une petite étoile blanche, et les bords sont striés de gris.",
+			"Certains chapeaux sont des dômes lisses et d'autres sont pointus.",
+			"Les pieds sont épais, striés et gris, avec des taches vertes, et se dressent serrés les uns contre les autres."
+		]
+	},
+	"Universal Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Un petit groupe de champignons blancs, avec des taches noires brillantes sur le dessus de chaque chapeau.",
+			"Des lignes orange rouille passent entre les taches, et le blanc devient des stries gris foncé au bord.",
+			"Un large champignon à sommet arrondi se dresse au milieu. Ceux qui l'entourent sont pour la plupart plus petits, et beaucoup sont pointus et penchent en s'éloignant de lui.",
+			"Les pieds sont striés et gris, épais en bas et tachés de vert."
+		]
+	},
+	"Universal Node Root Deposit - Big 1": {
+		"text": [
+			"Un grand enchevêtrement de grosses racines pâles, qui sortent du sol en boucles.",
+			"La plus grosse racine, très épaisse, forme une arche au milieu, et de plus petites s'enroulent autour d'elle.",
+			"Beaucoup de fines pousses enroulées en sortent, chacune s'amincissant en une pointe aiguë.",
+			"La peau est lisse et beige crème, avec des traînées brunes et des taches vert vif près de la terre, et quelques bouts de racines sont vert foncé ou rouge rouille."
+		]
+	},
+	"Universal Node Root Deposit - Small 1": {
+		"text": [
+			"Un enchevêtrement compact de grosses racines jaunâtres sur le sol.",
+			"Une grosse racine forme une arche au milieu, et les autres s'enroulent autour d'elle en boucles serrées.",
+			"De fines pousses sortent d'elles partout, courbées et très pointues.",
+			"Les racines sont brun sable avec des plaques vert vif, et leurs bouts sont vert foncé ou brun rougeâtre."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Big 1": {
+		"text": [
+			"Trois rochers bleu-vert, avec des squelettes de poissons épineux posés dessus.",
+			"Les roches sont striées de bandes gris foncé et jaune terne.",
+			"Sur chacun des deux plus grands se trouve une colonne vertébrale grise et noueuse, avec de courtes côtes et une rangée de longues épines dressées. À un bout se trouve un crâne lisse avec des orbites creuses et une bouche ouverte en forme de bec.",
+			"Le plus petit rocher n'a qu'un morceau de colonne vertébrale dessus, et d'autres os et un crâne détaché se trouvent sur le sol entre les rochers."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Small 1": {
+		"text": [
+			"Un grand rocher bleu-vert, avec le squelette d'un poisson épineux posé sur toute sa longueur.",
+			"La colonne vertébrale est épaisse et grise, avec de courtes côtes noueuses des deux côtés et une rangée de hautes épines minces dressées.",
+			"À un bout, un crâne lisse et pâle dépasse du bord du rocher, avec des orbites creuses et une bouche en forme de bec grande ouverte.",
+			"Le rocher a des fissures sombres et des taches jaune rouille."
+		]
+	},
+	"Universal Node Stone Deposit - Big 1": {
+		"text": [
+			"Un grand groupe de rochers nus gris-bleu, certains arrondis et d'autres pointus.",
+			"Au milieu se trouve un énorme rocher bosselé, arrondi sur le dessus et profondément plissé, avec un rocher bas à sommet plat à côté.",
+			"Plusieurs hautes pierres pointues se dressent tout près d'eux, et la plus haute dépasse le gros rocher.",
+			"De plus petits rochers, plus lisses, avec des veines sombres et de légères taches jaunes, sont posés autour de la base."
+		]
+	},
+	"Universal Node Stone Deposit - Small - Petrified Necropolis 1": {
+		"text": [
+			"Un grand rocher nu de pierre gris-bleu foncé, avec deux hautes pierres pointues à côté.",
+			"Le rocher est bosselé à un bout et descend en pente douce à l'autre, avec quelques taches couleur rouille.",
+			"Une des pierres pointues est dressée, et l'autre s'appuie contre le côté du rocher.",
+			"De plus petites pierres arrondies, avec des veines sombres et des taches jaune terne, sont posées autour de la base."
+		]
+	},
+	"Universal Node Stormbird Nest - Big 1": {
+		"text": [
+			"Un nid large, profond et rond, tissé serré de brindilles vert olive et plein d'œufs.",
+			"Il y a une douzaine d'œufs environ, les gros dressés et les petits glissés entre eux.",
+			"Ils sont bleus, bleu-vert et vert doux, avec des taches plus foncées et plus claires.",
+			"D'épais bâtons tordus sortent des côtés et dépassent le rebord, et des branches grises et nues sont posées à plat sur le sol en dessous. Il n'y a pas d'oiseau ici."
+		]
+	},
+	"Universal Node Stormbird Nest - Small 1": {
+		"text": [
+			"Un nid rond, tissé serré de brindilles vert olive, avec quelques gros œufs dedans.",
+			"Les œufs sont dressés, et les plus gros dépassent largement le rebord. Certains sont bleus et d'autres vert doux, tous avec des taches plus foncées et plus claires.",
+			"D'épais bâtons tordus sortent des côtés dans tous les sens.",
+			"En dessous, de minces branches grises et nues sont posées à plat sur le sol. Il n'y a pas d'oiseau ici."
+		]
+	},
+	"Wood Node Flax - Big 1": {
+		"text": [
+			"Un massif dense de hautes plantes à fleurs bleues douces.",
+			"Les fleurs poussent en grappes rondes au sommet des tiges. Chacune a cinq larges pétales bleu grisâtre, plus foncés vers le centre, autour d'un petit point jaune-vert.",
+			"Les tiges sont vert foncé et solides, et se divisent juste sous les fleurs.",
+			"De longues feuilles étroites vert vif poussent entre elles."
+		]
+	},
+	"Wood Node Flax - Small 1": {
+		"text": [
+			"Quelques hautes plantes, chacune avec une grappe de fleurs bleues au sommet.",
+			"Les fleurs sont grandes ouvertes, avec cinq pétales arrondis bleu grisâtre qui deviennent bleu foncé autour d'un point jaune-vert vif.",
+			"Les tiges sont vert foncé et épaisses, et elles se ramifient sous les fleurs.",
+			"De longues feuilles lisses vert vif poussent autour d'elles, certaines droites et d'autres qui se courbent vers l'extérieur."
+		]
+	},
+	"Wood Node Moss Broccoli - Big 1": {
+		"text": [
+			"Un massif de cinq plants de brocoli, chacun en forme de petit arbre.",
+			"Au sommet se trouve un groupe de têtes rondes vert foncé à la surface ridée, serrées les unes contre les autres.",
+			"En dessous, une courte tige beige se divise en grosses branches qui portent les têtes.",
+			"De grandes feuilles à bout arrondi s'étalent en cercle autour du bas de chaque tige, bleu-vert foncé au milieu et vert vif sur les bords."
+		]
+	},
+	"Wood Node Moss Broccoli - Small 1": {
+		"text": [
+			"Trois gros plants de brocoli qui poussent serrés, chacun en forme de petit arbre.",
+			"Chacun a une courte tige brun pâle qui se ramifie sous un groupe de têtes rondes vert foncé à la surface ridée.",
+			"Un plant est plus haut que les deux autres.",
+			"De larges feuilles aux bords vert clair s'étalent autour du bas des tiges, certaines presque aussi larges que les groupes de têtes au-dessus d'elles."
+		]
+	},
+	"Wood Node Snail Broodmother - Big 1": {
+		"text": [
+			"Une coquille d'escargot géante, posée sur une large base en forme d'étoile de chair bleue.",
+			"La coquille est haute et bombée, avec des bandes de crème, de vert grisâtre et de jaune terne, et une spirale de chaque côté.",
+			"Plusieurs courtes ouvertures carrées dépassent de son sommet et de son dos, noires à l'intérieur.",
+			"La chair en dessous est le corps même de l'escargot, ridée, brillante et turquoise. Elle s'étale tout autour en grosses pointes aux bouts rouge foncé.",
+			"De longues épines pâles sortent de la chair autour de la coquille. Aucune tête n'est visible."
+		]
+	},
+	"Wood Node Snail Broodmother - Small 1": {
+		"text": [
+			"Une grande coquille d'escargot, posée sur une large base en forme d'étoile de chair bleue.",
+			"La coquille est haute, bombée et fermée, vert pâle, crème et jaune terne.",
+			"Une large bande côtelée passe sur le dessus, et de chaque côté se trouve une spirale avec quelques creux à côté.",
+			"La chair en dessous est le corps même de l'escargot, ridée, brillante et turquoise. Elle s'étale tout autour en grosses pointes aux bouts rouge rouille. Aucune tête n'est visible."
+		]
+	}
+}

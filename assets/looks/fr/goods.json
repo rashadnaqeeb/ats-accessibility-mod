@@ -1,0 +1,446 @@
+{
+	"Blight Fuel": {
+		"text": [
+			"Un jet de feu qui jaillit du bout d'une buse d'acier.",
+			"Les flammes sont presque blanches à leur départ, puis s'élargissent en jaune, orange et rouge, et des bandes bleu vif aux fins bords dorés entourent la buse."
+		]
+	},
+	"Hearth Parts": {
+		"text": [
+			"Un flacon rond en verre, fermé par un bouchon de liège et ligaturé de fil d'or, plein d'un feu orange tourbillonnant.",
+			"Parmi les flammes à l'intérieur se trouve un seul grand œil pâle, à l'iris rouge vif."
+		]
+	},
+	"[Crafting] Coal": {
+		"text": [
+			"Une petite pyramide de morceaux noirs, qui brûle de l'intérieur.",
+			"Une lumière jaune brille à travers les fentes entre les morceaux, et une lueur rouge-orange entoure tout le tas."
+		]
+	},
+	"[Crafting] Dye": {
+		"text": [
+			"Trois tas pointus de poudre colorée, posés sur des feuilles froissées de papier ou de tissu crème.",
+			"Le tas de devant est noir charbon, et derrière lui il y a un tas bleu vif et un tas rouge foncé."
+		]
+	},
+	"[Crafting] Flour": {
+		"text": [
+			"Un sac plein de tissu brun doré, roulé et ouvert en haut pour montrer un monticule de poudre blanche et douce.",
+			"Un cercle brun foncé est imprimé sur le devant, avec des tiges courbes et feuillues à l'intérieur."
+		]
+	},
+	"[Crafting] Oil": {
+		"text": [
+			"Une bouteille de verre avec un bouchon de liège, penchée en biais et presque pleine d'un liquide doré clair.",
+			"Sa large étiquette crème est bordée d'un mince trait rouge et porte un emblème rouge, dentelé et enroulé."
+		]
+	},
+	"[Crafting] Salt": {
+		"text": [
+			"Deux gros morceaux de roche bleue brute, un petit appuyé contre un autre beaucoup plus grand.",
+			"Ils sont bleu pâle là où tombe la lumière et bleu foncé sur les côtés dans l'ombre."
+		]
+	},
+	"[Crafting] Sea Marrow": {
+		"text": [
+			"Le crâne d'une bête à la lourde mâchoire, en os jaunâtre, la gueule grande ouverte.",
+			"Le front est lisse et bombé au-dessus d'une petite orbite oblique, et il y a des crocs recourbés à l'avant des deux mâchoires."
+		]
+	},
+	"[Food Processed] Biscuits": {
+		"text": [
+			"Trois gros biscuits ronds, cuits jusqu'à un orange doré sur le dessus.",
+			"Leurs côtés pâles montrent de nombreuses fines couches feuilletées, et un biscuit est appuyé contre les deux autres."
+		]
+	},
+	"[Food Processed] Jerky": {
+		"text": [
+			"Deux longues bandes plates de viande séchée, légèrement recourbées.",
+			"Elles sont rouge brique, avec des stries sombres en biais."
+		]
+	},
+	"[Food Processed] Paste": {
+		"text": [
+			"Un bol uni gris-brun de pâte épaisse, brillante, orange beige, en tas terminé par un sommet doux.",
+			"De l'huile se trouve autour de ses bords, et une branche de feuilles pointues vert vif est glissée d'un côté."
+		]
+	},
+	"[Food Processed] Pickled Goods": {
+		"text": [
+			"Un gros bocal de verre rempli de longues lanières courbes rouge-orange, visibles à travers le côté.",
+			"Un tissu bleu vif couvre le couvercle, avec un bord à volants, et il est attaché par une ficelle brune."
+		]
+	},
+	"[Food Processed] Pie": {
+		"text": [
+			"Une grosse part de tarte dorée, tirée à l'écart du reste pour montrer l'intérieur.",
+			"La garniture est brun-rouge foncé et brillante, et la croûte a des fentes sur le dessus et est saupoudrée d'herbes vertes hachées."
+		]
+	},
+	"[Food Processed] Porridge": {
+		"text": [
+			"Un bol vert foncé de porridge crémeux avec trois garnitures côte à côte : des tranches de fruit rose vif, une poignée de graines brunes et un petit tas de lanières orange.",
+			"Le manche bleu-gris d'une cuillère en sort."
+		]
+	},
+	"[Food Processed] Skewers": {
+		"text": [
+			"Deux bâtons de bois pointus garnis de morceaux d'aliment orange grillé.",
+			"Des marques de gril sombres croisent les morceaux, et entre eux il y a quelques chapeaux de champignon ronds, chacun avec une étoile pâle découpée sur le dessus."
+		]
+	},
+	"[Food Raw] Berries": {
+		"text": [
+			"Une baie rouge, ronde et brillante, presque en forme de cœur, qui pend sous deux feuilles vertes.",
+			"Sa tige vert vif est couverte d'épines et fait une large courbe, et une partie d'une seconde baie se voit au-dessus."
+		]
+	},
+	"[Food Raw] Eggs": {
+		"text": [
+			"Deux gros œufs, côte à côte.",
+			"Celui de devant est debout, crème avec des taches brunes et une base brune pleine, et celui de derrière est surtout couvert de taches brunes."
+		]
+	},
+	"[Food Raw] Fish": {
+		"text": [
+			"La tête d'un gros poisson bleu vif, vue de côté.",
+			"Il a un œil rond et sombre au bord ambré et d'épaisses lèvres turquoise, abaissées au coin, et des écailles qui se chevauchent commencent derrière l'arcade."
+		]
+	},
+	"[Food Raw] Grain": {
+		"text": [
+			"Une gerbe d'épis dorés mûrs, liée serré aux tiges et pendue la tête en bas.",
+			"Les grains pleins sont serrés le long de chaque épi, et des feuilles sèches et recourbées dépassent autour du nœud."
+		]
+	},
+	"[Food Raw] Herbs": {
+		"text": [
+			"Trois sortes d'herbes vertes fraîches, réunies en botte.",
+			"D'un côté, il y a de longues feuilles douces aux bords pâles, de l'autre un groupe de feuilles rondes et brillantes, et au-dessus se courbe une branche aux aiguilles courtes et fines."
+		]
+	},
+	"[Food Raw] Insects": {
+		"text": [
+			"Une grosse larve brillante, enroulée presque en anneau.",
+			"Son corps est fait d'anneaux ambre et orange et se rétrécit en une queue mince, et sa petite tête pâle se termine par deux pinces émoussées."
+		]
+	},
+	"[Food Raw] Meat": {
+		"text": [
+			"Une épaisse tranche de viande crue, rouge vif et striée de blanc.",
+			"Un côté est coupé en une courbe lisse vers l'intérieur, et une bande de gras crème longe le bord du bas, au-dessus d'une peau sombre, violacée."
+		]
+	},
+	"[Food Raw] Mushrooms": {
+		"text": [
+			"Quatre champignons de tailles différentes, qui poussent serrés, avec des chapeaux orange lisses.",
+			"Le dessous est finement strié de lamelles qui descendent dans d'épais pieds crème, chacun avec des anneaux de peau en lambeaux autour."
+		]
+	},
+	"[Food Raw] Roots": {
+		"text": [
+			"Une épaisse racine brun-orange, courbée en crochet.",
+			"Elle est émoussée en haut et se rétrécit en une pointe fine et enroulée, avec de fins plis sombres qui forment une spirale sur son côté."
+		]
+	},
+	"[Food Raw] Vegetables": {
+		"text": [
+			"Un épais légume vert avec une tête arrondie et bosselée, proche d'un chou-fleur par la forme.",
+			"La tête est vert citron et se trouve parmi de grandes feuilles sombres aux bords ondulés, sur une tige vert pâle."
+		]
+	},
+	"[Mat Processed] Bricks": {
+		"text": [
+			"Un coin d'une épaisse brique beige, vu de près.",
+			"Des trous ronds traversent son dessus plat, ses bords sont un peu usés, et la surface est marbrée de brun plus foncé."
+		]
+	},
+	"[Mat Processed] Fabric": {
+		"text": [
+			"Du tissu bleu vif, étalé en plis larges et lisses.",
+			"Le haut de chaque pli est bleu pâle dans la lumière, et les creux entre eux sont bleu foncé."
+		]
+	},
+	"[Mat Processed] Parts": {
+		"text": [
+			"Un lourd engrenage d'acier, incliné pour montrer sa face.",
+			"De grosses dents très espacées dépassent autour du bord, et des anneaux en relief entourent le trou au milieu, le tout en métal gris lisse."
+		]
+	},
+	"[Mat Processed] Pipe": {
+		"text": [
+			"Un tuyau de cuivre poli, brun-orange, avec un coude brusque.",
+			"Son bout ouvert pointe d'un côté, avec une lumière bleue à l'intérieur, et des gouttes d'eau bleues et brillantes tombent du bord."
+		]
+	},
+	"[Mat Processed] Planks": {
+		"text": [
+			"Deux épaisses planches de bois jaune pâle, l'une posée sur l'autre.",
+			"Elles sont coupées droit aux bouts, mais leurs longs bords sont couverts d'une écorce sombre et rugueuse."
+		]
+	},
+	"[Mat Raw] Algae": {
+		"text": [
+			"Des filaments gluants vert vif, enroulés en spirale.",
+			"Le milieu est la partie la plus vive, et des fils plus sombres et en lambeaux traînent sur les bords."
+		]
+	},
+	"[Mat Raw] Clay": {
+		"text": [
+			"Un bloc orange doré, taillé grossièrement, aux bords doux.",
+			"Sa surface est irrégulière et un peu entaillée, et le coin le plus proche est lisse, pâle et brillant."
+		]
+	},
+	"[Mat Raw] Leather": {
+		"text": [
+			"Un morceau de peau douce, brun châtaigne, dont une partie est repliée sur le reste.",
+			"Des plis et des éraflures pâles marquent la surface, et les bords sont épais et coupés de façon irrégulière."
+		]
+	},
+	"[Mat Raw] Plant Fibre": {
+		"text": [
+			"Une grosse botte de longues fibres couleur paille.",
+			"Une bande gris-vert pâle la lie serré près du haut, et en dessous elle s'élargit, avec des brins libres qui dépassent."
+		]
+	},
+	"[Mat Raw] Reeds": {
+		"text": [
+			"Un faisceau serré de tiges articulées vert vif, posé en biais.",
+			"Une bande de tissu blanc est nouée autour d'elles près des bouts coupés, et quelques feuilles étroites dépassent sur les côtés."
+		]
+	},
+	"[Mat Raw] Resin": {
+		"text": [
+			"Un pot rond, peu profond, de couleur crème, plein d'un sirop rouge-brun foncé.",
+			"Son couvercle bombé est soulevé d'un côté, et des fils pâles et collants s'étirent entre le couvercle et le bord."
+		]
+	},
+	"[Mat Raw] Scales": {
+		"text": [
+			"De grandes écailles bleu-vert, arrondies à un bout et pointues à l'autre, posées les unes sur les autres.",
+			"De fines arêtes courbes les croisent, et elles brillent du turquoise au bleu vif, avec des touches de rose et d'or près des bords."
+		]
+	},
+	"[Mat Raw] Sparkdew": {
+		"text": [
+			"Une bouteille de verre en forme de goutte, pleine d'un liquide bleu lumineux, avec une cordelette rouge enroulée et nouée autour du col.",
+			"De minuscules points brillants flottent à l'intérieur, et il y a une faible volute de bleu plus clair dans le liquide plus foncé près du haut."
+		]
+	},
+	"[Mat Raw] Stone": {
+		"text": [
+			"Un gros rocher gris en forme de bloc, avec un dessus plat et une légère teinte violette.",
+			"Des fissures et des rebords courent le long de ses côtés, et de plus petits morceaux de roche gisent autour du bas."
+		]
+	},
+	"[Mat Raw] Wood": {
+		"text": [
+			"Des rondins fraîchement coupés, empilés sur le côté, les bouts tournés vers l'extérieur.",
+			"Les bouts sciés sont jaune pâle avec des cernes de croissance bien visibles, et l'écorce brune est partie par endroits pour montrer le bois clair dessous."
+		]
+	},
+	"[Metal] Copper Bar": {
+		"text": [
+			"Un épais lingot de métal orange vif, en forme de brique aux coins arrondis.",
+			"Il y a un profond creux rectangulaire sur le dessus, et les bords brillent là où tombe la lumière."
+		]
+	},
+	"[Metal] Copper Ore": {
+		"text": [
+			"Un morceau déchiqueté de minerai orange vif, qui monte en pointe émoussée d'un côté.",
+			"Ses faces rugueuses et éclatées sont pêche pâle dans la lumière et rouille foncé dans l'ombre."
+		]
+	},
+	"[Metal] Crystalized Dew": {
+		"text": [
+			"Un lingot de métal bleu vif et lisse, au dessus plat et aux côtés inclinés.",
+			"Des lignes ondulées le traversent en tourbillons, les bords brillent d'un blanc glacé, et de petites étincelles bleues sont éparpillées dessus."
+		]
+	},
+	"[Needs] Ale": {
+		"text": [
+			"Une robuste chope de bois faite de planches debout, avec deux cerceaux de métal sombre et une épaisse anse de métal.",
+			"Une mousse crémeuse déborde du bord et coule sur un côté, et un peu de boisson rougeâtre se voit au milieu."
+		]
+	},
+	"[Needs] Boots": {
+		"text": [
+			"Une paire de solides bottines de cuir brun, l'une dans la lumière et l'autre dans l'ombre derrière elle.",
+			"La botte de devant a un bout lisse beige, un laçage croisé sur le côté et un large revers pâle rabattu en pointe."
+		]
+	},
+	"[Needs] Coats": {
+		"text": [
+			"Le haut d'un manteau à capuche vert vif, tenu debout sans personne dedans.",
+			"La capuche ouverte est sombre à l'intérieur, une garniture jaune en fait le tour et descend le long du devant, et une large bande jaune croise la poitrine."
+		]
+	},
+	"[Needs] Incense": {
+		"text": [
+			"Une boîte ronde brun doré pleine de cristaux bleu vif.",
+			"Le couvercle est tenu à moitié ouvert au-dessus d'eux, et la boîte comme le couvercle sont sculptés tout autour de spirales et de volutes."
+		]
+	},
+	"[Needs] Scrolls": {
+		"text": [
+			"Une longue bande de parchemin jauni, enroulée en bas et posée en plis lâches.",
+			"Une grande écriture bouclée bleu-noir, dans une écriture illisible, la couvre, et ses bords sont déchirés et en lambeaux."
+		]
+	},
+	"[Needs] Scrolls - tutorial": {
+		"text": [
+			"Une longue bande de parchemin jauni, enroulée en bas et posée en plis lâches.",
+			"Une grande écriture bouclée bleu-noir, dans une écriture illisible, la couvre, et ses bords sont déchirés et en lambeaux."
+		]
+	},
+	"[Needs] Tea": {
+		"text": [
+			"Une tasse bleu-gris sur une soucoupe assortie, pleine d'un thé vert lumineux.",
+			"Des fils de lumière forment un filet sur sa surface, des étincelles vertes s'en élèvent, et des feuilles fraîches aux bords dentelés se dressent au bord."
+		]
+	},
+	"[Needs] Training Gear": {
+		"text": [
+			"Une épée d'entraînement faite de lamelles de bambou.",
+			"Un tissu blanc entoure la longue poignée et lie la lame sur une partie de sa longueur, et une cordelette rouge est nouée sous la garde ronde en bois, avec son bout effiloché qui pend."
+		]
+	},
+	"[Needs] Wine": {
+		"text": [
+			"Une large cruche ronde en verre pleine de vin violet vif, avec sa moitié basse dans un panier d'osier tressé.",
+			"Le vin tourbillonne vers le col bouché, et une anse d'osier relie le col au panier."
+		]
+	},
+	"[Other] Fertilizer": {
+		"text": [
+			"Un sac carré plein, en tissu beige, tiré en une petite pointe à chacun de ses quatre coins.",
+			"Un anneau blanc avec une branche feuillue à l'intérieur est imprimé sur le devant, et un côté est fermé par de grossiers points de croix."
+		]
+	},
+	"[Other] Fishing Bait": {
+		"text": [
+			"Un baquet carré bleu-gris, rempli à ras bord de tas mous de farine friable brun-orange.",
+			"Une pelle de bois est enfoncée d'un côté du tas, avec son manche qui dépasse."
+		]
+	},
+	"[Other] Fuel Rod": {
+		"text": [
+			"Une fine tige de métal avec une pointe aiguë bleu pâle au bout.",
+			"Des lignes sombres et enroulées décorent la tige argentée, le collier sous la pointe est d'un bleu brillant, et une lumière bleue luit tout autour."
+		]
+	},
+	"[Packs] Pack of Building Materials": {
+		"text": [
+			"Une solide caisse de bois fermée, au dessus plat.",
+			"Des bandes de métal gris éraflé couvrent chaque arête, et d'autres courent en biais sur les planches du devant et du dessus."
+		]
+	},
+	"[Packs] Pack of Crops": {
+		"text": [
+			"Un sac plein de couleur crème, calé dans un panier rond en bois.",
+			"Le col du sac est fermé par une cordelette brune, avec son haut froissé ouvert au-dessus du nœud, et le tissu pâle se voit dans les interstices entre les lattes du panier."
+		]
+	},
+	"[Packs] Pack of Luxury Goods": {
+		"text": [
+			"Le coin d'un coffre en bois poli brun-rouge, encadré de métal argenté.",
+			"Une plaque de serrure carrée avec un trou de clé en forme de T est placée sur le devant, à côté d'un clou argenté en forme de losange, et une étincelle blanche brille au coin du haut."
+		]
+	},
+	"[Packs] Pack of Provisions": {
+		"text": [
+			"Un sac à dos plein, en tissu rouge vif, avec une boucle de portage sur le dessus.",
+			"Une toison hirsute de couleur crème garnit le grand rabat, et une lanière de cuir brun le boucle sur le devant."
+		]
+	},
+	"[Packs] Pack of Trade Goods": {
+		"text": [
+			"Un coffre violet fermé, au couvercle arrondi.",
+			"Un épais métal gris argenté encadre ses arêtes, des clous sombres parsèment les panneaux violets, et il y a une serrure en forme d'écu sur le devant."
+		]
+	},
+	"[Tools] Simple Tools": {
+		"text": [
+			"Le bout crochu d'un pied-de-biche d'acier, courbé en forme de lettre U, avec une pointe plate et entaillée.",
+			"Le métal a un reflet bleu, et un tissu pâle est enroulé autour de la tige."
+		]
+	},
+	"[Valuable] Amber": {
+		"text": [
+			"Un gros morceau rond d'ambre, taillé avec des faces plates autour du bord.",
+			"Ses côtés sont orange foncé et sa face plate est dorée, avec une volute plus foncée au fond, et une étincelle blanche brille sur son bord."
+		]
+	},
+	"[Valuable] Ancient Tablet": {
+		"text": [
+			"Une dalle de pierre vert pâle, ébréchée et cassée aux bords.",
+			"Sa face est couverte de cercles sculptés, grands et petits, avec des rangées de minuscules symboles à l'intérieur, et de profondes rainures droites croisent la pierre entre eux."
+		]
+	},
+	"[Valuable] Thunderblight Shard": {
+		"text": [
+			"De grandes lames de cristal pointues, bleu vif et violettes à l'intérieur, inclinées vers le haut côte à côte.",
+			"Chaque arête brille d'un bleu pâle, et des éclairs déchiquetés traversent l'air bleu foncé autour d'elles."
+		]
+	},
+	"[Vessel] Barrels": {
+		"text": [
+			"Un gros tonneau de bois, penché en biais pour montrer son fond plat.",
+			"Il est fait de planches brun doré qui bombent au milieu, maintenues serrées par deux cerceaux de métal noir."
+		]
+	},
+	"[Vessel] Pottery": {
+		"text": [
+			"Une jarre ronde en argile, d'un beige pâle uni, sans peinture et lisse.",
+			"Il a un col court, un bord épais et une anse en boucle de chaque côté du col."
+		]
+	},
+	"[Vessel] Waterskin": {
+		"text": [
+			"Une gourde de cuir brun, courbée vers le haut au bout, avec un bouchon de liège dans son col étroit.",
+			"Un épais cordon pâle lace la couture le long de la courbe intérieure, et une longue lanière de cuir pend du col."
+		]
+	},
+	"[WE] Fuel Core": {
+		"text": [
+			"Une bouteille de verre en forme de goutte, pleine d'un liquide bleu lumineux, avec une cordelette rouge enroulée et nouée autour du col.",
+			"De minuscules points brillants flottent à l'intérieur, et il y a une faible volute de bleu plus clair dans le liquide plus foncé près du haut."
+		]
+	},
+	"[Water] Clearance Water": {
+		"text": [
+			"Une grande vague de liquide doré, qui s'enroule autour d'un creux profond et sombre.",
+			"Elle coule en épaisses traînées jaunes et orange et se brise en vives ondulations et éclaboussures en bas."
+		]
+	},
+	"[Water] Drizzle Water": {
+		"text": [
+			"Une large feuille verte, mouillée de pluie, avec une seconde dans l'ombre derrière elle.",
+			"Des gouttes rondes se posent sur sa surface brillante, et l'eau coule le long du bord du bas et tombe en gouttes vives teintées de vert."
+		]
+	},
+	"[Water] Storm Water": {
+		"text": [
+			"Une boule brillante d'eau bleue, suspendue au milieu d'un sombre tourbillon de vent.",
+			"Des traînées violet foncé tournent en spirale autour d'elle, portant de petites gouttes vives, et une lumière blanche brille sur sa surface ondulante."
+		]
+	},
+	"_Meta Artifacts": {
+		"text": [
+			"Une gemme bleue lisse, pointue en haut et en bas, sertie profondément dans un lourd cadre en forme de losange.",
+			"Le cadre a des couches d'or et d'argent, avec une courte pointe de chaque côté, et la gemme va du bleu pâle au noir."
+		]
+	},
+	"_Meta Food Stockpiles": {
+		"text": [
+			"Un bol de petits pains ronds brun doré, tapissé d'un tissu à carreaux rouges et blancs.",
+			"Chaque petit pain a une profonde croix entaillée dans sa croûte, qui s'est fendue à la cuisson pour montrer l'intérieur jaune pâle."
+		]
+	},
+	"_Meta Machinery": {
+		"text": [
+			"Trois lourds engrenages d'acier de tailles différentes, placés tout près les uns des autres.",
+			"Ils sont pleins et bleu-gris, avec de grosses dents carrées et un bouton en relief au centre de chacun, et il y a une structure de métal sombre dans l'ombre derrière eux."
+		]
+	}
+}

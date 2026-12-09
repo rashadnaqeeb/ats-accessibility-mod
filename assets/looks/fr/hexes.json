@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Une plaine basse jaune moutarde et vert olive, striée de bleu sarcelle et de vert foncé.",
+			"Le terrain est bas et légèrement plissé, avec des crêtes bleu sarcelle plus foncé et quelques petits pics pointus bleu sarcelle parmi le jaune.",
+			"À certains endroits, le bleu sarcelle se rassemble en une seule zone près du milieu, et à d'autres il est éparpillé en traînées à travers le jaune.",
+			"De nombreuses parties sont traversées par une rivière bleu vif qui se divise en fines branches."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Un tas de roche nue gris pâle.",
+			"La roche est brisée en blocs bruts et anguleux, gris argent avec de la lumière blanche sur le dessus et une légère teinte bleue.",
+			"De profondes fissures noires courent entre les blocs, et certaines fissures contiennent un peu de vert foncé.",
+			"À certains endroits, les blocs forment de longues rangées plissées, et à d'autres un creux rond et sombre s'enfonce dans la roche."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Un haut volcan sombre avec une forteresse de pierre pâle sur une terrasse ronde à mi-hauteur de son flanc.",
+			"Le cratère au sommet est rempli de lave orange-rouge lumineuse, et des traînées du même rouge descendent les pentes, entre des plis de roche noire, grise et bleu-vert.",
+			"Une colonne de fumée noire s'élève du cratère, avec des étincelles orange dedans.",
+			"La terrasse avance sur le flanc de la montagne et a un mur bas de pierre pâle sur son bord.",
+			"Un terrain vert-jaune vif se trouve juste en dessous.",
+			"La Citadelle se trouve au milieu de la terrasse, avec deux hautes tours droites et étroites côte à côte.",
+			"Entre les tours se trouve une porte pointue, et au-dessus de la porte il y a un emblème rouge représentant une branche avec des feuilles.",
+			"Des bâtiments carrés plus bas se trouvent de chaque côté des tours, et une rue pavée part de la porte et s'élargit vers le mur.",
+			"Autour du pied du volcan, il y a de plus petites collines de roche nue et plissée, avec de la terre verte sur les bords."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Des collines violettes et bleues.",
+			"De basses crêtes nues couvrent le milieu du terrain, gris-bleu avec des bords plus pâles.",
+			"Autour d'elles, le sol descend en pente douce, en taches de couleur douces qui se fondent les unes dans les autres.",
+			"À certains endroits, c'est surtout un violet terne, à d'autres surtout un bleu profond et fort, et ailleurs les deux sont mélangés à parts égales.",
+			"La lumière est faible."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Des collines bleu foncé avec des taches de terre brune terne.",
+			"Les hauteurs forment un ensemble de basses crêtes aiguës d'un bleu si profond qu'il est presque violet, avec une lumière plus pâle le long des sommets.",
+			"Entre elles se trouvent des taches douces de kaki et de brun clair.",
+			"Certaines parties sont presque entièrement bleues, et dans d'autres le brun couvre la plus grande partie du sol.",
+			"De minces ruisseaux bleus serpentent à travers beaucoup d'entre elles.",
+			"Il n'y a presque pas de vert, et le terrain est sombre et lugubre."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Un terrain rouge brique avec des crêtes gris ardoise et violet grisâtre.",
+			"Le sol rouge est plissé en pentes basses et froissées.",
+			"Les crêtes en sortent en roche nue, certaines en petits pics pointus, avec du bleu sarcelle foncé dans quelques ravines.",
+			"Les crêtes peuvent former une longue chaîne, un seul groupe serré de pics, ou plusieurs petits groupes avec de la terre rouge entre eux.",
+			"De minces ruisseaux bleu-violet terne serpentent sur une partie du sol rouge."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Un pays vert olive et vert-jaune, parsemé de taches rondes presque noires.",
+			"Le terrain est bas et d'aspect mou, en kaki, vert olive et or.",
+			"Une partie monte en un plateau surélevé et bosselé, sans eau.",
+			"Ailleurs, une rivière bleu vif le traverse en serpentant, en contournant un talus surélevé ou en se divisant en de nombreuses branches qui découpent la terre en îles."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Des pentes vertes qui montent vers de basses montagnes bleu sarcelle au milieu.",
+			"Les bords sont lisses et herbeux, en de nombreux verts du vert citron à l'émeraude, et le sol monte doucement à partir de là.",
+			"Au milieu, la roche est nue, en pics bas et plissés gris-bleu et bleu sarcelle.",
+			"Les pics peuvent former un seul groupe, deux groupes éparpillés, ou une longue crête.",
+			"À certains endroits, un ruisseau bleu vif serpente à travers le vert.",
+			"Le terrain a l'air calme."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Des collines bleu foncé sous un réseau de veines lumineuses.",
+			"Le sol forme un ensemble de basses crêtes aiguës d'un bleu si profond qu'il est presque violet, avec des taches de brun terne entre elles.",
+			{
+				"veins=red": "Une lumière rouge vif court sur tout le terrain en épaisses veines tordues, et une ligne rouge droite longe chaque bord.",
+				"veins=lavender": "Une lumière lavande vive court sur tout le terrain en épaisses veines tordues, et une ligne lavande droite longe chaque bord."
+			},
+			"De minces ruisseaux bleus apparaissent par endroits.",
+			"Le terrain est sombre et lugubre."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Des collines bleu-gris pâle, froides et brumeuses.",
+			"Les couleurs restent proches les unes des autres, du bleu ardoise à un gris pâle avec une légère teinte sarcelle, et la lumière blanche accroche les sommets plissés.",
+			"De basses crêtes pliées couvrent la plus grande partie du sol.",
+			"À de nombreux endroits, des ruisseaux bleu vif se ramifient à travers le terrain, en se divisant en fins bras."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Un terrain couleur rouille autour d'un centre de roche gris cendre.",
+			"Le sol bas est une mosaïque d'orange brûlé, d'ocre et de brun rougeâtre foncé.",
+			"Vers le milieu, il devient gris, et des collines nues et déchiquetées s'y trouvent.",
+			"Certaines parties sont surtout gris charbon, avec de l'orange sur un côté.",
+			"D'autres sont plus morcelées, avec une teinte verte sur la pierre.",
+			"Dans quelques-unes, une seule crête pâle s'élève parmi des tourbillons d'orange, avec un ruisseau bleu vif ramifié à côté."
+		]
+	}
+}

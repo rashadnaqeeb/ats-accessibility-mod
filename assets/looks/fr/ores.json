@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Un tas bas de gros rochers sombres, certains presque noirs et d'autres d'un gris-vert terne.",
+			"Les noirs sont le charbon. Ils sont brillants et ondulés, et luisent en bleu foncé là où la lumière les touche.",
+			"Les gris-vert sont de la roche ordinaire, arrondie, traversée de lignes plus sombres.",
+			"Quelques pierres étroites et pointues des deux sortes se dressent à la verticale dans le tas."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Un tas bas de gros rochers, en partie de la pierre bleu foncé et en partie du cuivre orange vif.",
+			"Le cuivre recouvre le haut des plus gros rochers, ondulé et brillant, avec des bandes de pierre sombre visibles plus bas.",
+			"Entre eux se trouvent d'épais cristaux pointus de cuivre pur, certains striés de vert-de-gris.",
+			"De plus petites pierres bleues ordinaires remplissent les creux et se trouvent sur le pourtour."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Un tas bas de gros rochers, en partie de la pierre bleu foncé et en partie du sel blanc.",
+			"Le sel recouvre le haut des plus gros rochers, d'un blanc crayeux avec des ombres grises et de faibles veines jaunes, et des bandes bleu foncé de pierre sont visibles plus bas.",
+			"Entre eux se trouvent d'épais cristaux lisses et pointus de sel blanc.",
+			"De plus petites pierres bleues ordinaires remplissent les creux et se trouvent sur le pourtour."
+		]
+	}
+}

@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"Une grande théière de métal bleu sur des pattes de métal articulées, au milieu d'un parterre de fleurs carré et clôturé.",
+			"La clôture est faite de lattes de bois brun, avec d'épais poteaux fixés dans des blocs de pierre bleue.",
+			"À l'intérieur poussent de larges feuilles vertes et des tiges de fleurs blanches rondes.",
+			"Les pattes de la théière sont bleu foncé et s'écartent largement parmi les plantes, avec de petites roues à aubes brunes fixées dessus.",
+			"Elles se rejoignent sous la théière en une seule tige épaisse.",
+			"La théière est ronde, large et cabossée, et elle penche vers son bec courbe.",
+			"De la vapeur bleu pâle flotte autour du bec.",
+			"La théière n'a pas de couvercle, elle est pleine d'un liquide vert vif, avec un rebord de laiton autour de l'ouverture.",
+			"Une barre traverse l'ouverture et tient une petite jardinière de laiton avec des feuilles vertes pointues.",
+			"Une épaisse fumée jaune vif monte de la jardinière, haut dans l'air."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"Un réservoir d'eau rond et bleu avec un épais tuyau de chaque côté, et la moitié supérieure d'une grande roue devant lui.",
+			"Le réservoir a trois cerclages de laiton autour de lui et un dessus bombé bleu-vert.",
+			"Les tuyaux sortent de ses côtés et se courbent vers le bas jusqu'à des anneaux de laiton posés au sol.",
+			"Chaque tuyau a un volant de vanne rouge au coude, et une troisième roue rouge se trouve à l'arrière du réservoir.",
+			"La demi-roue repose sur une dalle de métal sombre, et elle a des pales de métal vert entre deux jantes de laiton gravées."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"Une épaisse dalle droite de grès doré au sommet arrondi, posée dans un tas de roches bleues déchiquetées.",
+			"Une bordure de crochets et de spirales sculptés suit la courbe du sommet.",
+			"Au milieu de la dalle, un soleil noir aux rayons ondulés est creusé profondément dans la pierre, et une petite lumière orange-jaune brille en son centre.",
+			"Une rainure noire droite va du soleil jusqu'aux roches, et la pierre des deux côtés de la rainure est tachée d'orange rouille.",
+			"Les deux faces de la dalle sont sculptées de la même façon."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"Une lourde enclume de forgeron en fer bleu-noir.",
+			"Elle a un long dessus plat, et une courte corne à une extrémité qui se rétrécit jusqu'à un bout émoussé.",
+			"Sous le dessus, l'enclume est étroite, et elle s'élargit en une large base aux bords irréguliers.",
+			"Les bords sont usés et brillent d'un bleu pâle, et il y a des plaques de rouille rouge sur le dessus et les côtés."
+		]
+	},
+	"Arch": {
+		"text": [
+			"Une haute arche de pierre, seule sur deux épais piliers carrés.",
+			"Le haut est un demi-cercle de blocs fissurés bleu-vert, qui deviennent bruns près des piliers, et une bande en relief de pierre dorée le traverse d'un côté à l'autre.",
+			"Les piliers sont construits avec les mêmes blocs bleu-vert, avec des bandes de pierre dorée le long de leurs côtés et un peu de mousse jaune-vert.",
+			"De étroits rebords de pierre dorée et rouge rouille font le tour de chaque pilier, en haut et en bas."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"Le squelette d'un énorme scorpion, en position d'attaque, sur une plateforme ronde surélevée.",
+			"Les os sont d'un ivoire pâle.",
+			"À l'avant se trouve une petite tête étroite avec des pointes sur le dessus et des fentes noires et dorées en guise d'yeux.",
+			"Un bras sort de chaque côté de la tête, et se termine par un long crâne plein de crocs à la place d'une pince.",
+			"L'un de ces crânes est levé, et l'autre est tenu bas.",
+			"À l'arrière, la queue est une chaîne d'os épineux qui forme une arche haute au-dessus du corps et se termine par un lourd dard crochu.",
+			"Une lumière dorée brille vers le haut depuis le milieu de la plateforme, entre les os.",
+			"La plateforme est une grande roue dentée de métal bleu foncé, posée à plat sur un épais pilier rond, avec des lanternes orange suspendues à ses dents.",
+			"Au sol à côté du pilier, de la vapeur monte d'une roue dentée plus petite, posée debout dans un bac."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"Le squelette d'un serpent géant, dressé depuis sa queue enroulée sur une plateforme ronde surélevée.",
+			"La queue forme une spirale plate d'os d'un ivoire pâle, avec une rangée de fines épines droites le long, et une lumière dorée vive brille au milieu de la spirale.",
+			"De là, le corps monte en forme de S, avec de fines côtes serrées au début, puis des côtes plus larges et plus ouvertes plus haut.",
+			"Le cou se courbe au sommet, avec des épines en crochet le long de son dos, et le long crâne à crocs regarde vers le bas.",
+			"La plateforme est une grande roue dentée de métal bleu foncé, posée à plat sur un épais pilier rond, avec des lanternes orange suspendues à ses dents.",
+			"Au sol à côté du pilier, de la vapeur monte d'une roue dentée plus petite, posée debout dans un bac."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"Le squelette d'une énorme araignée, accroupie sur une plateforme ronde surélevée.",
+			"Les os sont d'un ivoire pâle.",
+			"Son corps est une large cage de côtes arrondie, avec une rangée de hautes épines courbes le long du dos.",
+			"À l'avant pend un crâne étroit et pointu avec plusieurs orbites rondes.",
+			"Les longues pattes forment une arche haute de chaque côté, avec des épines aux articulations, et se terminent par de longues griffes courbes.",
+			"Une vive lumière dorée brille vers le haut depuis la plateforme, derrière les os.",
+			"La plateforme est une grande roue dentée de métal bleu foncé, posée à plat sur un épais pilier rond, avec des lanternes orange suspendues à ses dents.",
+			"Au sol à côté du pilier, de la vapeur monte d'une roue dentée plus petite, posée debout dans un bac."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"Une petite maison carrée en pierre pâle et en bois brun, avec un grand crâne d'animal au-dessus de la porte d'entrée et une terrasse couverte du côté droit.",
+			"La moitié arrière de la maison a un toit plat en planches, avec une cheminée ronde et bleue à droite et une grande boîte sombre au couvercle courbe à gauche.",
+			"La moitié avant est plus basse, et son toit d'ardoises bleues couvertes de mousse descend vers l'avant en une courbe profonde, entre d'épaisses poutres de bois.",
+			"Le crâne est fixé dans un anneau de métal au bord avant des ardoises, et il a un bec, qui pend ouvert.",
+			"En dessous, de larges marches en planches mènent à une porte rouge.",
+			"À gauche des marches, une lanterne brille en orange sur le coin de la maison, et à droite se trouve un tas de roches bleu pâle.",
+			"La terrasse a un auvent en tissu à motifs beige, vert et jaune.",
+			"Sous l'auvent il y a des sacs, des pots verts, d'autres crânes, et un bouclier rond peint d'un visage grimaçant aux yeux violets.",
+			"Les fenêtres, dans les murs de gauche et de l'arrière, sont petites et pointues en haut, avec du verre ambre."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"Une grande touffe de bambou dans un petit parterre carré, avec des tiges nues en bas et un épais cône de feuilles au-dessus.",
+			"Les feuilles pendent en couches denses qui se chevauchent.",
+			"Elles sont vert vif à la pointe et foncent en descendant, jusqu'à un bleu profond sur le bord inférieur déchiqueté.",
+			"Les tiges sont épaisses et bleu-vert, avec des anneaux sombres autour, et quelques tiges plus minces se penchent vers l'extérieur sur les côtés.",
+			"Le parterre est de la terre brune nue dans un cadre de métal gris-bleu, avec un bloc carré à chaque coin."
+		]
+	},
+	"Bank": {
+		"text": [
+			"Un banc simple sans dossier, fait d'une seule épaisse dalle de bois brun doré sur deux épais supports sombres.",
+			"Les veines du bois sur le dessus forment deux grands tourbillons ovales, un sur chaque moitié du siège.",
+			"Les bords de la dalle sont plus sombres, fissurés et rugueux."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Trois tonneaux en bois serrés les uns contre les autres, avec deux pots d'argile verts à côté.",
+			"Les tonneaux sont brun rougeâtre foncé, chacun avec deux épais cerceaux bleus autour, et leurs couvercles sont en bois doré, posés un peu sous le bord.",
+			"Les pots font environ la moitié de la hauteur des tonneaux.",
+			"Ils sont vides et légèrement fissurés, avec de larges bords et une bande de carrés bleu-vert au milieu."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"Un court morceau de lourde clôture de pierre : deux piliers sombres avec un mur bas entre eux, et un grand croissant doré posé sur le mur.",
+			"Les piliers sont des blocs bruts bleu-noir, chacun sur une large base et surmonté d'un épais chapeau carré de cuivre tacheté.",
+			"Le mur est de la même pierre sombre, avec un rebord de cuivre.",
+			"Le croissant a ses pointes vers le haut, une contre chaque pilier, et son bord intérieur est taillé en petites marches."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"Un angle de lourde clôture de pierre : trois piliers sombres disposés en L, reliés par deux murs bas.",
+			"Les piliers sont des blocs bruts bleu-noir, chacun sur une large base et surmonté d'un épais chapeau carré de cuivre tacheté.",
+			"Les murs sont de la même pierre sombre, avec un rebord de cuivre.",
+			"Sur chaque mur se trouve un grand croissant doré avec ses pointes vers le haut, qui remplit l'espace entre deux piliers.",
+			"Le bord intérieur de chaque croissant est taillé en petites marches."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"Un feu de camp dans un cercle de pierres, avec un grand chaudron de fer suspendu au-dessus.",
+			"Les pierres sont brutes et gris-bleu, et à l'intérieur du cercle de petites flammes jaunes brûlent sur des bûches carbonisées, au-dessus d'un lit de braises orange rougeoyantes.",
+			"Au-dessus du feu se trouve une épaisse perche de bois pâle, tenue à chaque bout par deux poteaux croisés.",
+			"Le chaudron est rond et bleu-noir, avec son couvercle fermé, et pend au milieu de la perche à un lourd crochet.",
+			"Un petit seau d'eau pend de chaque côté.",
+			"Une poêle à long manche est appuyée contre l'un des poteaux."
+		]
+	},
+	"Bush": {
+		"text": [
+			"Un buisson bas et feuillu dans un parterre carré.",
+			"Ses feuilles sont larges, pointues et vert foncé avec des rayures plus claires, et elles s'étalent vers l'extérieur en cercle.",
+			"Une branche nue brun pâle se dresse au milieu et se divise en deux.",
+			"Autour du buisson, des touffes de fines mauvaises herbes vert olive poussent dans une terre brun rougeâtre.",
+			"Le parterre a un cadre de poutres de bois brutes, avec un bloc de métal gris-bleu à chaque coin."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Quatre cages vides en fer bleu foncé, serrées les unes contre les autres sur le sol.",
+			"Deux sont carrées, une grande et une petite, avec de épais cadres et des dessus pleins qui sont creusés au milieu.",
+			"Les deux autres sont rondes et plus étroites, avec des couvercles bas et pointus.",
+			"Les quatre ont d'épais barreaux droits très rapprochés, et aucune n'a de porte.",
+			"Le métal est taché et trouble, et d'un bleu-vert pâle le long des bords."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"Un arbre nu noir-brun qui pousse au sommet d'un rocher bleu, dans un petit parterre carré.",
+			"L'arbre a un seul tronc épais et tordu, avec des branches plus minces sans feuilles qui se courbent vers le haut autour de lui jusqu'à environ la moitié de sa hauteur.",
+			"Le rocher est bosselé, avec deux pointes de roche émoussées au sommet et de la mousse jaune-vert dans les fissures.",
+			"Des tiges grises et épineuses sont emmêlées autour du bas du rocher.",
+			"Le parterre est de la terre brune dans un cadre de métal gris-bleu rouillé."
+		]
+	},
+	"Chest": {
+		"text": [
+			"Un coffre au trésor en bois avec un haut couvercle arrondi, fermé à clé.",
+			"Il est fait de planches brunes et renforcé par d'épaisses bandes de métal bleu-vert.",
+			"De gros boulons à six pans sortent des bandes, aux coins du coffre et le long des deux bouts du couvercle.",
+			"Une grosse serrure avec un grand trou de serrure sombre se trouve au milieu de l'avant, et un anneau de métal rond pend à chaque bout pour le porter."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"Un énorme coffre au trésor en bois et en métal, avec un haut couvercle arrondi et un grand visage de métal sur l'avant.",
+			"La base est une caisse basse en bois brun-rouge dans un lourd cadre de métal gris-bleu, avec deux grosses serrures à l'avant et deux autres à l'arrière.",
+			"Le couvercle est du même bois brun-rouge, incrusté de crochets sombres et anguleux, et deux larges sangles de métal le traversent.",
+			"Une épaisse arche de métal couvre chaque bout du couvercle.",
+			"Le visage est placé dans un disque gris rond au milieu de l'avant.",
+			"C'est un vieil homme renfrogné avec un sourcil lourd, une longue moustache, une épaisse barbe et des yeux orange lumineux."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"Une plante épaisse en forme de vase, avec une large ouverture au sommet, qui pousse dans un parterre carré bas.",
+			"Une seule feuille couvre une partie de l'ouverture, tenue par une tige courbe à l'arrière.",
+			"La feuille est jaune-vert avec des bords déchiquetés, et rouge-orange vif au milieu.",
+			"La lèvre de l'ouverture est épaisse, striée et brun rougeâtre, et l'intérieur est lisse et bleu sarcelle.",
+			"Sous l'ouverture la plante se renfle, verte sur les côtés et à l'arrière, et blanc crème et ridée à l'avant.",
+			"Un cercle de longues feuilles bleu profond s'étale autour du bas, et certaines passent par-dessus le cadre de métal gris-bleu du parterre."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"Un jardin de fleurs carré, densément planté, avec une clôture de lattes autour.",
+			"Des groupes de fleurs violet vif poussent au milieu, et de hautes tiges de fleurs blanches rondes s'élèvent parmi elles et se penchent par-dessus les côtés.",
+			"De larges feuilles vertes couvrent presque toute la terre.",
+			"La clôture est en bois brun, avec des lattes de hauteur inégale entre d'épais poteaux.",
+			"Les poteaux ont des chapeaux pointus et sont fixés dans des blocs de pierre bleu foncé."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"Une plante aux tiges bleues tordues et aux feuilles larges, plates et arrondies, qui pousse dans un parterre carré.",
+			"Les tiges sortent de la terre en un seul faisceau épais, puis se penchent vers l'extérieur et se courbent brusquement au sommet.",
+			"Chacune se termine par une seule feuille au bord froncé et aux nervures sombres et ramifiées.",
+			"Les plus grandes feuilles sont en haut, l'une au-dessus de l'autre, certaines vert vif et d'autres turquoise avec des taches violettes.",
+			"Quelques petites feuilles orange poussent près du sol.",
+			"Le parterre est de la terre brune nue dans un cadre de métal gris-bleu rouillé."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"Un angle de clôture de bois à lattes, avec trois épais poteaux et deux courtes rangées de lattes qui se rejoignent à angle droit.",
+			"Les poteaux sont en bois brun brut, un peu plus étroits au milieu, avec des chapeaux pointus à quatre côtés et des bases en pierre bleu foncé.",
+			"Les lattes sont pointues et de hauteur inégale, et une traverse de bois longe chaque côté.",
+			"Elles reposent sur une poutre basse de métal bleu, tachée de rouille."
+		]
+	},
+	"Crates": {
+		"text": [
+			"Un tas de quatre grandes caisses, trois au sol, orientées différemment, et une sur le dessus.",
+			"Elles sont toutes pareilles : des cubes de planches brun-orange dans d'épais cadres de métal bleu-vert foncé.",
+			"Les planches ont des taches sombres, et les cadres sont entaillés, pâles et usés le long des bords."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"Une haute statue d'une silhouette à capuche en pierre bleu-vert, derrière une vasque de feu sur une base ronde à gradins.",
+			"Dans la profonde capuche, il n'y a que du noir et deux fins yeux roses.",
+			"La robe est ouverte sur la poitrine, sur des plis de chair teintés de violet.",
+			"D'épais tentacules poussent dans le dos de la statue et s'enroulent dans toutes les directions, avec des ventouses sombres à leurs bouts.",
+			"La vasque est tenue par une tige de pierre qui se divise en d'autres tentacules, et des crocs de pierre se dressent autour de son bord.",
+			"Elle brille de rose et d'orange à l'intérieur, et des flammes jaunes montent jusqu'à la poitrine de la statue.",
+			"Une fine traînée de feu rouge passe au-dessus de la capuche.",
+			"Les marches de la base sont sculptées de petites spirales."
+		]
+	},
+	"Fence": {
+		"text": [
+			"Un court morceau de clôture de bois à lattes entre deux épais poteaux.",
+			"Les poteaux sont en bois brun brut, un peu plus étroits au milieu, avec des chapeaux pointus à quatre côtés et des bases en pierre bleu foncé.",
+			"Entre eux se tiennent quatre lattes pointues, dont une plus haute que les autres, et une traverse de bois longe chaque côté.",
+			"Les lattes reposent sur une poutre basse de métal bleu, tachée de rouille."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"Un grand feu ouvert à l'intérieur d'une enceinte de pierre carrée et basse.",
+			"À chaque coin se trouve un épais pilier de pierre gris pâle, plus large en bas, avec un dessus plat presque blanc.",
+			"Entre les piliers, il y a des murs bas en blocs de pierre bruts, avec une lourde poutre de fer sombre et rouillé le long du haut de chacun.",
+			"Sur deux côtés opposés, une vieille roue de chariot en bois est accrochée à l'extérieur de la poutre.",
+			"Un feu jaune vif remplit l'espace à l'intérieur, et des flammes orange montent haut au-dessus des piliers, avec des étincelles et de la fumée sombre."
+		]
+	},
+	"Fish": {
+		"text": [
+			"Un énorme poisson orange, pendu par la bouche à un épais poteau de bois.",
+			"Le poisson est presque aussi long que le poteau est haut, et pend la tête en haut, le ventre vers le poteau.",
+			"Un petit crochet de métal le tient par sa mâchoire pâle ouverte.",
+			"Il a la forme d'un requin, avec une large tête, des écailles orange et rouges et un ventre blanc crème.",
+			"Des épines courbes sortent le long de son dos, et une grande nageoire sort de chaque côté.",
+			"Le poteau est en bois gris avec un collier carré de métal bleu foncé près du haut, et il repose sur une lourde base de pierre bleue."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"Une haute tour ronde et étroite en planches brunes et en défenses pâles, avec un feu qui brûle au sommet sous un toit pointu.",
+			"Le toit est fait de peau orange écailleuse, tendue entre de longues défenses qui se courbent vers l'extérieur en bas.",
+			"Sous le toit, le feu brûle dans une large vasque bleu sarcelle, ouverte à l'air de tous les côtés, et éclaire la peau.",
+			"Trois colliers de métal à courtes pointes entourent la tour, un sous la vasque, un à mi-hauteur et un près du bas.",
+			"Un cercle de grandes défenses courbes pointe vers le haut depuis chaque collier, et le cercle du haut entoure le feu.",
+			"Entre les colliers, des chaînes d'os blancs sont enroulées autour des planches.",
+			"La tour se trouve sur un monticule de rochers sombres, et autour d'eux des pieux de bois à bouts d'os sortent du sol dans tous les sens."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Cinq grandes fleurs violet-rose qui poussent dans une jardinière carrée et basse.",
+			"Leurs pétales sont larges et arrondis, et foncent vers un petit centre vert.",
+			"De feuilles vert citron vif sortent en dessous d'elles, et certaines passent par-dessus le bord.",
+			"La jardinière est un cadre de lourdes barres de métal gris-bleu, cabossées et tachetées de rouille, avec un bloc carré à chaque coin et de la terre brun rougeâtre à l'intérieur."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"Une fontaine en pierre gris-bleu foncé, avec un petit bassin surélevé sur une épaisse tige au-dessus d'un large bassin, et quatre hippocampes de pierre pâle au sommet.",
+			"Les hippocampes se tiennent droits autour du bord du petit bassin, face à face, la queue enroulée sous eux.",
+			"De l'eau turquoise vif coule de leurs longs museaux au milieu du petit bassin.",
+			"De là, elle déborde en longs filets lisses, jusque dans le grand bassin.",
+			"D'énormes feuilles de pierre, sculptées de nervures, sont posées au sol autour du bassin, toutes courbées dans le même sens."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"Une arche basse de deux branches courbées, avec de grandes feuilles turquoise qui pendent dessous.",
+			"Les branches sont épaisses, rugueuses et brunes, et elles se penchent l'une vers l'autre, se croisent au sommet et se terminent par de longues pointes courbes, l'une plus haute que l'autre.",
+			"Les feuilles sont larges et en éventail, avec des nervures sombres, des traînées brunes près de la tige et un bord pâle et ondulé.",
+			"Elles pendent en couches déchiquetées et s'arrêtent bien au-dessus du sol."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Deux arches basses de branches courbées, placées à angle droit pour former un angle, avec de grandes feuilles turquoise qui pendent dessous.",
+			"Les arches partagent un épais poteau là où elles se rejoignent, fait de deux troncs serrés l'un contre l'autre.",
+			"Chaque arche est une paire de branches brunes rugueuses qui se croisent au sommet et se terminent par des pointes courbes et aiguës.",
+			"Les feuilles sont larges et en éventail, avec des nervures sombres, des traînées brunes près de la tige et un bord pâle et ondulé.",
+			"Elles pendent en couches déchiquetées et s'arrêtent bien au-dessus du sol."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"Un grand arbuste mince à feuillage persistant dans un petit pot de pierre.",
+			"L'arbuste est lisse et dense, plus large un peu au-dessus du pot, puis il se rétrécit jusqu'à une pointe aiguë.",
+			"Ses feuilles sont vert vif à la pointe et d'un bleu-vert plus foncé plus bas.",
+			"Le pot est bas et rond, en pierre grise fissurée avec un large bord pâle."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"Une haute statue élancée d'un démon chauve-souris en pierre gris-bleu, avec ses ailes repliées qui forment une longue et large jupe.",
+			"Il a deux grandes oreilles arrondies qui se dressent tout droit, et un visage émoussé sans yeux avec une bouche ouverte à crocs.",
+			"Les épaules sont larges et la taille est très étroite.",
+			"Les bras sont pliés, avec les mains à la taille, et de là des doigts extrêmement longs descendent presque jusqu'au sol.",
+			"Les ailes sont tendues entre ces doigts et forment les deux côtés de la jupe, avec des griffes qui se courbent vers l'extérieur le long du bas.",
+			"D'autres plis de pierre pendent derrière et traînent sur le sol.",
+			"Les bords des ailes et les creux du corps sont tachés de rouge foncé.",
+			"La statue se trouve sur une dalle de roche basse, avec des bougies allumées de hauteurs différentes le long de l'avant et des côtés."
+		]
+	},
+	"Gate": {
+		"text": [
+			"Une porterie en pierre : deux épaisses tours carrées, reliées par un court morceau de mur avec un passage étroit et ouvert en arche.",
+			"La pierre est gris-vert, en gros blocs fissurés, et les tours sont plus larges en bas qu'en haut.",
+			"Un long toit d'ardoise bleue couvre les tours et le mur, encadré d'épaisses poutres brunes, et ses pentes se courbent vers l'extérieur en bas.",
+			"Au-dessus de l'avant et de l'arrière de chaque tour, le toit a une petite pointe, bordée de deux poutres courbes.",
+			"Des jambes de force sombres et courbes sur les tours soutiennent les bords du toit.",
+			"Une rambarde de fer à barreaux pointus longe le haut du toit d'un bout à l'autre, et une rambarde plus courte la croise au-dessus de chaque tour."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"Une plante basse aux très grandes feuilles or pâle, qui pousse dans une jardinière carrée.",
+			"Les feuilles partent du centre dans toutes les directions et s'arquent vers l'extérieur, et leurs bouts pendent par-dessus les côtés de la jardinière.",
+			"Chacune est longue, avec un bord irrégulier de pointes et de crochets.",
+			"Quelques fines brindilles nues se dressent au milieu de la plante, certaines noires et d'autres rouge rouille, et d'autres poussent dans la terre brune autour.",
+			"La jardinière est faite de métal gris-bleu cabossé, avec un bloc carré à chaque coin."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"Une statue de pierre d'un cerf, assis sur une base ronde à gradins, avec une vasque de feu entre ses pattes avant.",
+			"Son corps est en pierre lisse bleu-vert, et sa petite tête est baissée vers les flammes.",
+			"Les bois sont énormes et dorés, et se courbent vers le haut et l'extérieur jusqu'à des bouts barbelés.",
+			"Le cerf a un bandeau doré pointu sur le front et un large collier doré.",
+			"Quatre crocs de pierre se dressent autour du bord de la vasque.",
+			"Le feu dedans est jaune et orange, et une fine flamme rouge monte devant le nez du cerf, puis entre les bois.",
+			"Sur le dos du cerf se trouve une peinture sombre d'un arbre, dont les branches et les racines s'enroulent en spirales.",
+			"Les marches de la base sont sculptées de tourbillons et parsemées de mousse."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"Une épaisse tour ronde en brique avec une cheminée étroite au sommet, en forme de bouteille de vin.",
+			"La cheminée est rouge foncé, noircissant vers le bas, avec un rebord de laiton et un cercle d'écailles de laiton juste sous son sommet ouvert.",
+			"Autour du bas de la cheminée, le haut de la tour est arrondi et couvert de plaques de fer sombre qui se chevauchent.",
+			"Des bandes de laiton entourent la tour juste sous les plaques.",
+			"Depuis les bandes, de hautes fentes étroites dans des cadres de laiton descendent presque jusqu'au sol de tous les côtés, et brillent de jaune et d'orange.",
+			"Les briques entre elles sont rouge foncé en haut et gris-bleu plus bas."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"Un épais poteau de lampe en bois courbe, avec une lanterne suspendue à un court bras de métal.",
+			"Le poteau est d'une seule pièce de bois gris-brun, et son sommet scié dépasse d'un collier de métal bleu foncé.",
+			"Le bras bleu-vert sort d'un côté du collier.",
+			"La lanterne est plus large en bas qu'en haut, avec du verre orange dans un cadre de métal sombre.",
+			"Le bas du poteau est fixé dans un lourd bloc de métal bleu ébréché."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"Un énorme poteau de bois, presque entièrement couvert de pierre sombre, avec deux longues bannières rouges qui pendent près du sommet.",
+			"La pierre est bleu-noir et fissurée, et se compose de trois pièces principales : un chapeau carré en haut, un long bloc qui s'élargit en descendant, et une épaisse base arrondie.",
+			"Juste sous le chapeau, un court morceau de bois est nu, et de là une traverse de bois courbe sort de deux côtés opposés.",
+			"Une bannière pend à chaque traverse.",
+			"Les bannières sont étroites, avec des bouts fourchus, et sont couvertes de marques blanches, courbes et pointues."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"Une épaisse dalle droite de grès doré au sommet arrondi, posée dans un tas de roches bleues déchiquetées.",
+			"Une bordure de crochets et de spirales sculptés suit la courbe du sommet.",
+			"Au milieu de la dalle, un soleil noir aux rayons ondulés est creusé profondément dans la pierre, et une petite lumière orange-jaune brille en son centre.",
+			"Une rainure noire droite va du soleil jusqu'aux roches, et la pierre des deux côtés de la rainure est tachée d'orange rouille.",
+			"Les deux faces de la dalle sont sculptées de la même façon."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"Un épais pilier à quatre côtés en pierre turquoise, au sommet pointu, un peu plus large en bas.",
+			"Dans chaque côté se trouve un haut panneau en creux avec un symbole bleu lumineux, fait de cercles reliés et de boucles pointues.",
+			"Sous chaque symbole se trouve une rangée de petits griffonnages sombres sculptés.",
+			"Autour du bas du pilier, la terre brune et le pavage sont soulevés en plis raides, et des dalles brisées sont posées au sol.",
+			"Une lumière turquoise brille autour du pilier, avec de petites particules brillantes qui y flottent, et de longs filets minces de la même lumière montent au-delà de la pointe vers le ciel."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"Une statue d'un crapaud doré très gras, assis sur un piédestal de marbre carré.",
+			"Sa bouche est large, plate et fermée, au-dessus d'une gorge gonflée qui ressort entre les pattes avant.",
+			"Deux yeux pâles aux pupilles en fente regardent sous d'épais sourcils, et lui donnent un air boudeur.",
+			"L'or est couvert d'un réseau de fines lignes, brillant sur le front et les genoux et plus sombre en dessous, avec des plaques de ternissure bleu-vert.",
+			"Le piédestal est fait de deux dalles de marbre gris-vert avec une bande dorée plus étroite entre elles, et le crapaud en remplit presque le dessus."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"Un large champignon turquoise en forme de bol dans une jardinière carrée, avec un groupe de petits champignons bleus qui sortent du milieu.",
+			"Les petits champignons ont des chapeaux bleu vif tachetés, certains pointus et d'autres arrondis.",
+			"Ils se tiennent à différentes hauteurs sur de longs pieds minces et courbes, qui passent du bleu en haut au blanc puis au brun.",
+			"L'intérieur du bol est strié, de couleur vert olive et brun foncé.",
+			"Sous le bol, des chapeaux turquoise plats, tachetés de noir, s'étalent sur la terre brune.",
+			"La jardinière est faite de métal gris-bleu rouillé, avec un bloc carré à chaque coin."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"Une fougère bleu foncé et épineuse dans une jardinière carrée et basse, avec une haute fronde presque droite au milieu.",
+			"D'autres frondes s'étalent autour d'elle, et les plus basses sont presque à plat et dépassent les bords de la jardinière.",
+			"Chaque fronde est longue et raide, avec des dents en crochet des deux côtés, et passe du violet foncé en bas au bleu clair à la pointe.",
+			"Des tiges grises pâles et épineuses s'enroulent sur la terre brun orangé.",
+			"La jardinière est un cadre de métal gris-bleu cabossé, avec un bloc carré à chaque coin."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"Une épaisse colonne carrée en pierre verte garnie d'or, seule, sans rien au-dessus.",
+			"Elle se termine par une large dalle plate de marbre pâle moucheté de bleu, avec une étroite bande dorée et un rebord de marbre juste en dessous.",
+			"Le milieu de la colonne est bleu-vert foncé, avec des plaques de vert mousse vif.",
+			"Près du bas, une bande dorée plus large s'évase entre deux rebords de marbre gris.",
+			"La colonne repose sur une plateforme carrée de grands blocs vert pâle."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"Un court tuyau de métal droit et très épais, maintenu au-dessus du sol par deux rondins.",
+			"Le métal est bleu et marbré de rouille, avec une plaque pointue rivetée près de chaque bout.",
+			"Chaque bout a un large collier de laiton, couvert de stries et de plaques imbriquées, avec un anneau d'acier pâle éraflé autour d'une ouverture ronde noire.",
+			"Les deux rondins bruts forment un V, serrés en bas, et le tuyau repose entre eux."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Quatre courts tuyaux de métal épais assemblés en croix, posés à l'horizontale et maintenus au-dessus du sol par des rondins.",
+			"Les tuyaux sont en métal bleu lisse, un peu cabossé.",
+			"Chacun se termine par un large collier de laiton riveté, avec un anneau d'acier bleu éraflé autour d'une ouverture ronde noire.",
+			"Quatre rondins bruts soutiennent la croix, un dans chaque angle entre les tuyaux.",
+			"Les rondins sont serrés en bas et penchent vers l'extérieur."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"Un court tuyau de métal épais qui tourne à un angle, maintenu au-dessus du sol par deux rondins.",
+			"Le métal est bleu profond et taché de rouille, avec une plaque rivetée près de chaque bout.",
+			"Chaque bout a un large collier de laiton, couvert de stries et de plaques imbriquées, avec un anneau d'acier bleu pâle autour d'une ouverture ronde sombre.",
+			"Les deux rondins bruts forment un V, serrés en bas, et le tuyau repose entre eux."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"Un court tuyau de métal épais qui sort tout droit du sol et se courbe vers l'avant, son bout ouvert tourné vers l'avant.",
+			"Il part d'un large et épais anneau de laiton posé à plat sur le sol, couvert de rivets et de plaques imbriquées.",
+			"Le tuyau est bleu profond, avec deux plaques rivetées le long de l'arrière et un peu de rouille.",
+			"Un deuxième collier de laiton, un peu plus petit que l'anneau posé au sol, entoure le bout ouvert, avec un rebord d'acier bleu pâle rayé à l'intérieur."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"Trois courts tuyaux de métal épais assemblés en T, posés à l'horizontale et maintenus au-dessus du sol par des rondins.",
+			"Les tuyaux sont bleu-vert et légèrement cabossés, et la partie droite a des plaques rivetées bordées de rouille.",
+			"Chacun des trois bouts a un large collier de laiton, avec un anneau d'acier bleu usé autour d'une ouverture ronde noire.",
+			"Trois rondins bruts soutiennent les tuyaux, serrés en bas et penchés vers l'extérieur."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"Un court tuyau bleu épais avec une grand volant de vanne rouge sur le dessus, maintenu au-dessus du sol par deux rondins.",
+			"La roue est à plat, rouge foncé, avec d'épais rayons et un bouton rouge vif brillant au milieu.",
+			"En dessous, le tuyau se renfle, et son métal est plissé et moucheté de rouille.",
+			"Chaque bout a un large collier de laiton riveté, avec un anneau d'acier bleu pâle autour d'une ouverture ronde noire.",
+			"Les deux rondins bruts forment un V, serrés en bas, et le tuyau repose entre eux."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"Une figure grossière d'une bête à quatre pattes, construite avec des os et des perches de bois, avec un petit feu à chaque pied.",
+			"Les pattes sont des perches brunes, deux de chaque côté.",
+			"Chaque paire se penche l'une vers l'autre et se croise au sommet, où des bandes de métal la tiennent, et de longues pointes aiguës en os sont fixées aux bouts.",
+			"La tête est entre les deux paires de pattes : un long crâne étroit avec des orbites vides et une mâchoire mince qui pend, placé dans un épais anneau de métal.",
+			"Derrière l'anneau, une colonne vertébrale de grosses vertèbres descend en courbe vers le sol, avec de fines épines le long.",
+			"Les feux brûlent dans des vasques sombres, chacune sur un petit piédestal carré en brique gris pâle."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Trois tonneaux en bois couchés sur le côté en tas, deux en dessous et un dessus, tous tournés dans le même sens.",
+			"Ils sont brun rougeâtre, avec des nœuds et des tourbillons dans les veines du bois, et chacun a deux épais cerceaux de métal bleu autour.",
+			"Le bout avant de chaque tonneau a un bord brut de bois pâle, avec un disque bleu foncé brillant et bombé placé à l'intérieur.",
+			"Les bouts arrière sont en bois sombre uni."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"Un poteau indicateur de travers avec deux panneaux en forme de flèche, qui pointent à angle droit l'un de l'autre.",
+			"Les panneaux sont en bois gris-brun dans des cadres de métal bleu-vert vif, avec des pointes aiguës, et chacun porte une ligne de lettres sombres et bouclées dans une écriture inconnue.",
+			"Ils sont fixés à un collier de métal bleu foncé près du haut du poteau.",
+			"Le poteau est d'une seule épaisse pièce de bois gris-brun avec une légère courbe en S, et son bas est fixé dans un lourd bloc de métal bleu ébréché."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"Un grand crâne monté sur deux perches de bois croisées, avec quatre petits feux autour.",
+			"Le crâne est rond et a un bec de tortue, avec de profondes orbites et une mince mâchoire inférieure qui pend grande ouverte.",
+			"Il est placé dans un lourd anneau de métal sombre.",
+			"Des pointes de bois à bout d'os pâle sortent de l'anneau, deux à gauche et deux à droite.",
+			"Sous l'anneau, les perches brunes se croisent en X, et leurs bouts d'os sont plantés dans le sol.",
+			"Une colonne vertébrale de larges vertèbres pend derrière.",
+			"Les feux brûlent haut et orange, dans des vasques sombres sur des piédestaux carrés en brique gris pâle, un à chaque coin."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"Une plante épineuse dans une jardinière carrée et basse, avec de hauts roseaux gris au milieu et un cercle de feuilles à bout rouge autour.",
+			"Les roseaux sont raides et pointus, certains droits et d'autres penchés.",
+			"De étroites feuilles aux bords dentés en sortent, grises avec des plaques d'orange.",
+			"Les feuilles du cercle en dessous sont épaisses et déchiquetées, gris-bleu au milieu et rouge vif vers les bouts, qui se courbent vers le bas.",
+			"Des tiges épineuses gris-bleu s'enroulent sur la terre brune et dépassent le bord de la jardinière, qui est faite d'épaisses barres de métal rouillées."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"Une grande figure de pierre en capuche et longue robe, avec un grand anneau debout derrière ses épaules et des ailes qui s'étalent depuis l'anneau.",
+			"Sous la capuche pointue il n'y a pas de visage, seulement du noir et deux yeux verts vifs et obliques.",
+			"La figure a des épaulières sculptées, et une grande broche en forme de goutte avec une pierre argentée sur la poitrine.",
+			"La robe tombe droit jusqu'au sol, or pâle verdâtre en haut et bleu terne plus bas, avec un panneau noir sur le devant.",
+			"L'anneau est du même or pâle, et ouvert au sommet, où ses deux bouts se relèvent en fines pointes.",
+			"De chaque côté de l'anneau se trouvent trois petites ailes, avec de longues lames courbes en guise de plumes.",
+			"Un tourbillon de lumière bleu vif flotte au-dessus de la capuche, à l'intérieur de l'anneau, et un long rayon bleu en sort dans une direction."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"Un épais poteau de bois courbe avec une petite enseigne vierge suspendue à un court bras de métal.",
+			"L'enseigne est plate en haut et pointue en bas, avec un panneau de bois uni brun doré dans un épais cadre de métal vert-bleu.",
+			"Le bras sort d'un collier de métal bleu foncé près du haut du poteau.",
+			"Le poteau est gris-brun, et son bas est fixé dans un lourd bloc de métal bleu éraflé."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"Un court morceau droit de balustrade de pierre basse entre deux piliers carrés.",
+			"Les piliers ont des bases à gradins et de larges dessus plats en pierre pâle moucheté de bleu.",
+			"Entre eux court une épaisse main courante, posée sur deux montants carrés unis, avec un espace ouvert entre eux.",
+			"Les montants reposent sur une rangée basse de blocs à teinte jaune.",
+			"Le reste de la pierre est un mélange de gris et de vert mer, ébréché et taché."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"Un angle de balustrade de pierre basse, avec deux courts morceaux droits qui se rejoignent à angle droit.",
+			"Un pilier carré se dresse à l'angle et un autre à chaque bout, avec des bases à gradins et de larges dessus plats en pierre pâle moucheté de bleu.",
+			"Entre les piliers courent d'épaisses mains courantes, chacune posée sur deux montants carrés unis, avec un espace ouvert entre eux.",
+			"Les montants reposent sur une rangée basse de blocs à teinte jaune.",
+			"Le reste de la pierre est un mélange de gris et de vert mer, ébréché et taché."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"Un grand oiseau bleu aux ailes de chauve-souris, accroupi sur ses œufs dans un nid au sommet d'un rocher.",
+			"Le nid est large, peu profond et fait de brindilles brunes, et le rocher en dessous est gris-vert et couvert de mousse, avec de plus petites roches autour.",
+			"Le corps de l'oiseau est couvert de plumes déchiquetées bleu profond, et une longue queue en touffe sort derrière.",
+			"Sa tête est tendue vers l'avant et basse, avec des yeux bleu vif et un bec crochu gris pâle, ouvert sur une bouche rouge.",
+			"Les ailes sont en peau bleu pâle aux bords violets, et elles s'arquent de chaque côté et pendent au-delà du rebord du nid.",
+			"Trois œufs bleu pâle tachetés sont posés près de ses pattes à griffes."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"Un haut cône brut de terre brune, plein de trous ronds noirs, avec un épais tuyau bleu qui en sort.",
+			"Les côtés du cône sont profondément rainurés, et il se rétrécit en plusieurs sommets déchiquetés.",
+			"Un anneau de métal bleu est posé autour du bas, avec quatre lourdes équerres dessus, marquées de signes sombres et bouclés.",
+			"Le tuyau sort bas d'un côté et se courbe vers le bas dans le sol, avec des colliers de laiton autour et un volant de vanne rouge vif sur le dessus.",
+			"Le sol tout autour du cône est de la boue sombre."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"Un petit tombeau carré en pierre sombre avec un haut toit pointu bleu et des flèches de cuivre.",
+			"Le toit est couvert de grandes écailles arrondies, et une longue flèche de cuivre se dresse à son sommet.",
+			"Quatre flèches plus courtes, entourées d'épines, se tiennent autour du toit, aux coins des murs.",
+			"Entre les deux de devant, une bête de pierre grise avec des cornes, un museau pointu et des ailes de chauve-souris déployées est accroupie sur le haut du mur.",
+			"Au milieu de chaque mur se trouve une porte de pierre fermée, dans une arche pointue brun cuivré.",
+			"De longues bannières rouge vif pendent des deux côtés des portes de devant et de derrière.",
+			"Des marches carrées de pierre sombre descendent jusqu'au sol de tous les côtés."
+		]
+	},
+	"Tower": {
+		"text": [
+			"Une courte et épaisse tour carrée en pierre gris-vert, pareille sur ses quatre côtés, avec un toit d'ardoise bleue.",
+			"Les murs sont de grands blocs fissurés sans portes ni fenêtres, et ils penchent vers l'intérieur vers le haut.",
+			"Le toit a deux faîtages qui se croisent au milieu, de sorte qu'il y a une petite pointe au-dessus de chaque mur.",
+			"D'épaisses poutres brunes bordent chaque pointe, et descendent en courbe vers l'extérieur jusqu'aux coins, où des jambes de force sombres et courbes les soutiennent.",
+			"Des rambardes de fer à barreaux pointus longent les deux faîtages et se croisent au milieu."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"Un large panneau d'affichage en bois surélevé sur deux épais poteaux, avec une rangée de pointes rouges le long du haut et des bannières rouges de chaque côté.",
+			"Le panneau est fait de planches brunes dans un cadre de métal sombre, et des papiers en lambeaux y sont épinglés, certains couverts de lignes griffonnées et un petit avec un dessin grossier à l'encre noire.",
+			"Les pointes sont cinq triangles de bois rouge bordés de métal sombre, avec la plus haute au milieu.",
+			"Les bannières pendent à deux perches de bois, qui montent en biais vers l'extérieur depuis les côtés du panneau et ont des fers de lance d'acier aux bouts.",
+			"Sous les papiers se trouve un épais rebord de bois, et les poteaux se tiennent en dessous.",
+			"L'arrière est pareil, papiers compris."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un parapluie mécanique géant en tissu violet et laiton, debout dans un épais support de métal bleu.",
+			{
+				"storm=no": "Le parapluie est fermé, et forme un haut cône étroit.",
+				"storm=yes": "Le parapluie est grand ouvert, et forme un large dôme violet, bien plus large que le support."
+			},
+			{
+				"storm=no": "Les lourdes baleines articulées de laiton du parapluie sont repliées autour de l'extérieur du tissu, qui gonfle en plis violets en bas.",
+				"storm=yes": "Les lourdes baleines articulées de laiton du parapluie descendent le long de l'extérieur du tissu depuis le sommet, et leurs fins bouts crochus dépassent le bord pointu."
+			},
+			"Sous le tissu, un court mât de laiton descend dans le support, un cylindre lisse bleu profond avec un collier de laiton en haut et un rebord de laiton en bas."
+		]
+	},
+	"Wall": {
+		"text": [
+			"Un court morceau de mur de pierre épais et haut, avec son propre toit étroit le long du haut.",
+			"Le mur est construit de grands blocs fissurés gris-vert, avec un pilier plus épais à chaque bout qui s'élargit vers le sol.",
+			"Le toit est en ardoise bleue encadrée de lourdes poutres brunes, et descend des deux côtés, en se courbant vers l'extérieur au-delà du mur en bas.",
+			"Des jambes de force sombres et courbes sur les piliers soutiennent les bords du toit.",
+			"Une rambarde de fer à barreaux pointus longe le haut du toit."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"Un angle de mur de pierre épais et haut, avec un toit étroit le long du haut qui tourne avec lui.",
+			"Le mur est construit de grands blocs fissurés gris-vert, et il est plus large en bas qu'en haut.",
+			"À l'extérieur de l'angle, la partie du milieu du mur est un peu en retrait.",
+			"Le toit est en ardoise bleue encadrée de lourdes poutres brunes, et ses pentes se courbent vers l'extérieur au-delà du mur en bas.",
+			"Des jambes de force sombres et courbes sur le mur soutiennent les bords du toit.",
+			"Une rambarde de fer à barreaux pointus longe le haut du toit et tourne à angle droit."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Trois tonneaux en bois serrés les uns contre les autres, ouverts sur le dessus et presque pleins d'eau.",
+			"L'eau est turquoise vif, avec de petits cercles sur toute la surface.",
+			"Les tonneaux sont brun foncé, avec des nœuds et des tourbillons dans les veines du bois, et leurs épais bords sont pâles et éclatés.",
+			"Chacun a deux lourds cerceaux de métal bleu cabossé autour."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"Un temple rond et ouvert en pierre pâle couverte de mousse, avec un bassin bleu vif sur son toit et un autre sur le sol en dessous.",
+			"Le bassin du toit a une basse balustrade de pierre autour, et à l'extérieur de la balustrade le toit descend en larges gradins circulaires.",
+			"Une lumière blanche tourbillonne dans l'eau.",
+			"Un cercle de colonnes soutient le toit, en pierre grise nue en haut et peintes en bleu profond en bas.",
+			"Il n'y a pas de murs entre les colonnes.",
+			"Le bassin du bas remplit le milieu du sol, et brille du même bleu clair.",
+			"D'autres gradins circulaires, verts de mousse, descendent jusqu'au sol."
+		]
+	},
+	"Well": {
+		"text": [
+			"Un puits rond en pierre sous un toit rouge très pentu, avec des plantes qui poussent autour.",
+			"Deux épais troncs d'arbre tordus, un de chaque côté du puits, soutiennent le toit.",
+			"Le toit a d'épais bardeaux rouges irréguliers, striés de mousse jaune-vert, et une longue poutre le long du faîte qui se relève en pointe aux deux bouts.",
+			"Une lanterne au verre orange lumineux pend à une courte poutre à un bout du toit.",
+			"Entre les troncs se trouve un rouleau de bois avec une manivelle à quatre bras, et une corde en pend dans le puits.",
+			"Le puits est construit en pierre bleue, avec deux cerceaux de bois autour.",
+			"Des plantes grimpantes feuillues pendent sur son rebord et des fougères poussent autour du bas, sur un sol rond de pavés bleus."
+		]
+	}
+}

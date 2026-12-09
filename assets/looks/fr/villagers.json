@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Une grande chauve-souris mince qui se tient sur deux jambes, habillée de bleu foncé, avec des ailes à la place des bras et une seconde paire de bras en laiton.",
+			"Deux courtes oreilles pointues se dressent sur son capuchon, qui a un bord bleu pâle.",
+			"Dans le capuchon, il y a deux yeux rouges, une pièce d'argent pointue sur son front, et un masque de métal gris à deux longs crocs qui couvre son nez et sa bouche.",
+			"Ses épaules sont nues, et les ailes commencent là : de longs bras gris à griffes crochues, avec une peau rouge foncé tendue entre les os des doigts.",
+			"Une plaque de laiton est sanglée autour de sa taille, avec une lentille ronde rouge qui brille au milieu.",
+			"Les bras de laiton sont attachés sur ses côtés, et ont d'épais manchons carrés et des pinces courbes en guise de mains.",
+			"Son pantalon est bleu, et ses hautes bottes noires se terminent par des griffes."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Une chauve-souris maigre qui se tient sur deux jambes, avec de longues ailes à la place des bras et une seconde paire de bras en laiton.",
+			"Il porte un capuchon rouge qui s'élargit en une courte cape au bord or terne, et deux hautes oreilles étroites grises sortent par le haut.",
+			"Dans le capuchon, un masque de métal gris percé de trous pour respirer et orné de deux longs crocs blancs couvre son visage.",
+			"Les ailes sortent de sous la cape : de longs bras gris pâle à griffes bleu ardoise, avec une peau rouge foncé tendue entre les os des doigts.",
+			"Une plaque de laiton couvre le devant de son corps, avec une lentille ronde rouge qui brille au milieu.",
+			"Les bras de laiton sont attachés sur ses côtés, et ont d'épais manchons carrés et des pinces courbes en guise de mains.",
+			"Son pantalon est brun, et ses bottes sombres se terminent par des griffes."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Une petite femelle castor trapue qui se tient sur deux jambes, dans un capuchon vert vif.",
+			"Son visage rond et poilu est orange doré sur les joues et blanc autour des yeux et au-dessus de la bouche.",
+			"Elle a des yeux bruns aux cils foncés, un nez étroit gris-bleu, et une petite bouche dont les coins tombent.",
+			"Le capuchon s'étale en une courte cape effilochée sur ses épaules, et en dessous il y a des manches vertes et de longs gants bruns.",
+			"Elle porte un haut matelassé bleu, et sur son ventre un corset de cuir brun lacé sur le devant.",
+			"En dessous, il y a une large ceinture à boucle d'argent, un pantalon de cuir brun et des bottes grises boueuses.",
+			"Une longue jupe verte pend à l'arrière de la ceinture, ouverte devant, et une large queue plate grise, marquée d'écailles, dépasse sous son ourlet."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Un vieux castor petit et très large qui se tient sur deux jambes, dans un long manteau vert à profond capuchon.",
+			"Son visage est couvert d'une fourrure brun orangé, avec de petits yeux, un nez brillant gris-bleu et une mine renfrognée.",
+			"Il a une épaisse moustache blanche et une longue barbe crème qui se termine en pointe sous sa poitrine.",
+			"Le manteau pend ouvert sur une chemise brun foncé, et une ceinture de cuir brun le tient à la taille.",
+			"Ses manches sont cousues à gros points, et de lourds gants de cuir couvrent ses mains et ses avant-bras.",
+			"Ses jambes sont courtes et épaisses, dans un pantalon noir et de grandes bottes brunes à bout rond.",
+			"Une large queue plate grise dépasse de sous l'arrière du manteau."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Une renarde mince qui se tient sur deux jambes, habillée de vert, avec de longues épines courbes qui poussent sur ses avant-bras et ses mollets.",
+			"Son visage est orange en haut et blanc en bas, avec des yeux obliques, lumineux, bleu pâle, et une tache bleue sous chacun.",
+			"Ses oreilles vert sarcelle sont longues, raides et pointées en arrière.",
+			"Ses cheveux sont faits de grandes feuilles orange à pointes blanches, en couches jusqu'aux omoplates.",
+			"Elle porte un court haut vert à motif de feuilles, qui laisse nue sa taille brun-rouge, et une plaque sur l'épaule droite.",
+			"Sous sa ceinture, il y a des plaques de hanches brunes et un legging vert ajusté.",
+			"Ses bras ont une fourrure pâle et hirsute qui devient noire aux mains, et ses pieds nus sont noirs.",
+			"Une épaisse queue orange pend jusqu'au sol derrière elle, avec des pointes de flèche vertes au milieu et un bout blanc."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Un renard maigre qui se tient sur deux jambes, habillé d'une armure vert sarcelle et cuivre, avec de longues épines courbes qui poussent sur ses avant-bras et ses mollets.",
+			"Son visage est orange en haut et blanc en bas, avec un nez noir bleuté et des yeux obliques, lumineux, bleu pâle.",
+			"Ses oreilles vert sarcelle sont longues, raides et pointées en arrière, et en dessous deux cornes grises courbées poussent sur son cou.",
+			"De larges plaques pointues couvrent ses épaules, avec des plumes vert sarcelle qui pendent sous celle de droite, et son plastron vert sarcelle a un motif de feuilles.",
+			"Il porte un pantalon ample vert sarcelle et brun, resserré au genou.",
+			"Ses bras ont une fourrure blanche qui devient noire aux mains, et ses tibias sont rouge rouille, au-dessus de pieds nus noirs.",
+			"Une longue queue orange pend jusqu'au sol derrière lui, avec des pointes de flèche vert sarcelle au milieu et un bout blanc."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Une grenouille robuste aux hanches larges qui se tient sur deux jambes, avec une corne rouge pointue au-dessus de chaque œil, dans une courte robe bleu pâle.",
+			"Sa tête est lisse et verte, avec une large bouche pâle qui tombe légèrement, et des yeux rouges aux paupières lourdes et au bord noir.",
+			"Les cornes sont minces, et se courbent vers le haut et vers l'extérieur.",
+			"De petites taches jaunes parsèment ses joues, et des rayures rouges descendent à l'arrière de sa tête.",
+			"La robe n'a pas de manches.",
+			"Elle a un large col doré qui se termine en pointe devant, et une ceinture dorée avec une boucle ronde en forme de feuille de nénuphar.",
+			"Des bandes dorées et brunes entourent le haut de ses bras, ses poignets et ses chevilles.",
+			"Ses avant-bras sont épais et forts, avec de grandes mains bleues, et ses jambes musclées sont vert terne, avec de longs pieds plats et nus."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Une énorme grenouille lourde qui se tient sur deux jambes, avec une corne au-dessus de chaque œil, un gros ventre rond et des bras très musclés.",
+			"Sa tête est large et plate, sans cou, et sa large bouche tombe au-dessus d'un double menton.",
+			"Ses yeux sont rouge vif, ses cornes sont épaisses et vertes avec des bouts noir bleuté, et il y a un disque pâle de chaque côté de sa tête en guise d'oreille.",
+			"Son dos et ses bras sont vert vif, et sa poitrine et son ventre sont nus, pâles et lisses.",
+			"Il porte seulement un court kilt blanc plissé orné de pans rouge foncé bordés d'or, des protections lacées rouge foncé sur les avant-bras, et des bandes rouge foncé autour des tibias.",
+			"Ses grandes mains sont bleues, avec de gros doigts épais et émoussés.",
+			"Ses pieds nus sont bleu-vert, longs et plats, et larges aux orteils."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Une grande femme mince à la peau bleue, aux bras couverts de plumes et aux longues jambes fines d'un oiseau, dans un capuchon et un manteau blancs.",
+			"Le capuchon dépasse au-dessus de son front en une longue pointe, en forme de bec, avec une petite crête bleue sur le dessus et une doublure dorée.",
+			"À l'intérieur, des cheveux blancs encadrent un délicat visage humain aux sourcils foncés et arqués, aux yeux ambre et à la petite bouche sombre.",
+			"Elle porte un corsage violet ajusté à garniture dorée, et un legging violet foncé à bandes dorées.",
+			"Le manteau blanc est ouvert devant et s'évase derrière elle.",
+			"Des plumes blanches couvrent ses bras jusqu'à ses mains bleues.",
+			"De plus longues plumes pendent derrière les mains jusque sous ses genoux, bleu ardoise aux bouts.",
+			"Sous le legging, ses jambes sont noires et très fines, avec de grands pieds d'oiseau gris-bleu."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Un grand homme mince à la peau bleue, aux bras couverts de plumes et aux jambes d'un oiseau, dans un capuchon et une queue-de-pie blancs.",
+			"Le capuchon dépasse au-dessus de son front en une longue pointe, en forme de bec, avec une petite crête bleue sur le dessus.",
+			"À l'intérieur, il y a un visage humain mince aux sourcils foncés, aux yeux creux brun-rouge et à la bouche sans sourire, et une longue mèche de cheveux blancs pend de chaque côté.",
+			"La queue-de-pie pâle a des revers foncés bordés d'or, et est ouverte sur un gilet rouge.",
+			"D'épaisses plumes blanches couvrent ses bras jusqu'à ses mains brun-rouge.",
+			"De plus longues plumes pendent derrière les mains jusque sous ses genoux, blanches devenant bleu ardoise.",
+			"Son pantalon bleu-violet est resserré sous le genou.",
+			"À partir de là, ses jambes sont noires et très fines, avec de grands pieds d'oiseau bleu-gris."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Une jeune femme dans un long manteau jaune, avec une coquille de bois sur le dos presque aussi haute qu'elle.",
+			"La coquille a la forme d'une demi-coquille d'œuf, avec la pointe en haut et le côté creux tourné vers elle.",
+			"Elle est faite de planches usées par le temps et de bandes de bois entrecroisées.",
+			"Son sommet avance au-dessus de sa tête et ses côtés se courbent autour d'elle, de sorte que par derrière on ne voit que son ourlet et ses bottes.",
+			"Sous son capuchon jaune, une frange foncée tombe sur un visage pâle et étroit aux yeux bruns et au menton pointu.",
+			"Du cuir foncé couvre une grande partie du manteau : un gilet clouté sur sa poitrine, un corset à fermoirs d'acier, une épaisse ceinture brune, et des panneaux sur les côtés de la jupe.",
+			"Les manches se terminent par de larges poignets, et l'ourlet est boueux.",
+			"Ses gants et ses bottes sont noirs."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Un homme solidement bâti dans un long imperméable jaune, avec une énorme coquille de bois sanglée sur le dos.",
+			"La coquille a la forme d'une demi-coquille d'œuf, avec la pointe en haut et le côté creux tourné vers lui.",
+			"Son sommet avance au-dessus de sa tête, ses côtés se courbent autour de lui, et elle descend presque jusqu'à ses bottes.",
+			"L'extérieur est fait de planches usées par le temps et de bandes de bois entrecroisées, de sorte que par derrière il est presque entièrement caché.",
+			"Sous son capuchon jaune, il y a un visage pâle, maigre et fatigué, aux sourcils bruns baissés, à la barbe grise de quelques jours et à la bouche qui tombe.",
+			"Les sangles sombres de la coquille passent sur la courte cape boutonnée du manteau.",
+			"Le manteau a des coutures grossières sur les manches, de larges poignets, une ceinture brun-rouge et un ourlet boueux.",
+			"Il porte des gants bruns et des bottes de caoutchouc grises."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Un lézard robuste qui se tient sur deux jambes, avec un large chapeau de paille peu profond à pointe d'acier.",
+			"Elle a un museau lisse beige, une mâchoire inférieure pâle et des yeux dorés.",
+			"De longs cheveux roux et raides tombent dans son dos sous le chapeau.",
+			"Elle porte une courte veste noire bordée de fourrure blanche, sur un haut rouge vif lacé à la taille.",
+			"Son legging est rouge devant et sombre sur les côtés, bordé de la même fourrure blanche.",
+			"Ses mains sont sombres, et ses hautes bottes sombres ont une plaque pâle sur les orteils.",
+			"Une épaisse queue beige se courbe derrière elle, presque jusqu'au sol."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Un lézard trapu qui se tient sur deux jambes, dans un large chapeau de paille, le dos voûté et les genoux pliés.",
+			"Le chapeau est un large cône peu profond à pointe d'acier, et il est posé si bas qu'il cache ses yeux.",
+			"Sous le bord, il y a un lourd museau émoussé, brun orangé en haut et crème en bas, avec une longue bouche fermée et ondulée.",
+			"Une toison hirsute brun-rouge se dresse autour de son cou épais et descend dans son dos en une pointe déchiquetée.",
+			"Il porte une tunique bleu-violet foncé, croisée sur la poitrine et serrée par une ceinture brune, avec des pointes dentelées aux épaules et de courtes manches beiges.",
+			"Des bandages gris sont enroulés autour de ses avant-bras et de ses mains.",
+			"Son pantalon ample est rentré dans de hautes bottes noires.",
+			"Une longue et épaisse queue pend derrière lui, enveloppée de bandages gris d'un bout à l'autre."
+		]
+	}
+}

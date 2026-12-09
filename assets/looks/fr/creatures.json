@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Un gros bourgeon de fleur rond, gris-bleu et bien fermé, avec un cercle de pointes bleu foncé sur le dessus et cinq feuilles vertes étalées en dessous.",
+				"storm=yes": "Une énorme fleur bleue et violette, grande ouverte, avec une bouche à crocs en son centre."
+			},
+			{
+				"storm=no": "Le bourgeon est enveloppé de pétales qui se chevauchent, couverts de rangées de crêtes pâles, en relief, en forme de V.",
+				"storm=yes": "Les pétales de la fleur sont longs et pointus, et leurs bouts bleu foncé se recourbent vers l'extérieur."
+			},
+			{
+				"storm=no": "Les pointes sombres sur le dessus sont les bouts des pétales du bourgeon, qui se recourbent vers l'extérieur.",
+				"storm=yes": "À l'extérieur, les pétales de la fleur sont gris-violet, avec des rangées de crêtes pâles, en relief, en forme de V."
+			},
+			{
+				"storm=no": "Entre les pointes du bourgeon il y a un petit espace, où l'on voit un peu de rouge et de turquoise à l'intérieur.",
+				"storm=yes": "À l'intérieur, les pétales de la fleur sont violets, et chacun a un groupe de taches turquoise entourées de rouge."
+			},
+			{
+				"storm=yes": "La bouche de la fleur a de épaisses lèvres violettes autour d'une gorge sombre, avec des crocs courbes couleur ivoire qui sortent dans tous les sens et quelque chose de brillant et de bleu enroulé entre eux."
+			},
+			{
+				"storm=no": "Les feuilles du bourgeon sont larges et pointues, vertes au milieu et jaunes sur les bords.",
+				"storm=yes": "Seul le bout d'une feuille verte dépasse sous la fleur."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Un grand homme de métal mince, dans une armure bleu-vert cabossée, avec un court canon qui sort tout droit du milieu de sa poitrine.",
+			"Sur sa tête se trouve un entonnoir de métal ouvert, large en haut et rempli d'eau turquoise vif.",
+			"Le visage en dessous est un masque de fer étroit avec deux yeux ronds d'un vert lumineux.",
+			"Des planches cassées sont fixées des deux côtés du cou, et une plaque de métal déchiquetée se dresse sur chaque épaule.",
+			"Les bras sont minces, avec d'autres planches attachées autour des avant-bras, et ils se terminent par d'épais doigts de métal articulés.",
+			"Les jambes sont minces jusqu'au genou, avec de larges protections rivetées sur les tibias.",
+			"Dans son dos se trouve une grosse chaudière ronde en métal bleu et cuivré, avec des tuyaux en crochet qui sortent tout autour."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Moitié chaton, moitié requin : un animal robuste sans poil, sur quatre grosses pattes, avec une nageoire de requin sur le dos et une queue de requin.",
+			"Sa peau lisse est orange doré avec des taches roux foncé, et le menton, la gorge et le ventre sont blancs.",
+			"La tête est large, avec deux petites oreilles en forme de nageoires, et de grands yeux bleu pâle entourés de lignes sombres.",
+			"Des taches de rousseur brunes parsèment les joues, avec une rangée de fentes de branchies courbes derrière chacune, et la large bouche se relève en un sourire.",
+			"La nageoire se dresse entre les épaules, haute et pointue.",
+			"Les pattes deviennent brun foncé vers le bas et se terminent par de grosses pattes rondes.",
+			"L'épaisse queue s'étend derrière et se termine par deux lobes pointus."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Une petite charrette profonde à quatre roues, ouverte sur le dessus et sur le devant, avec quatre bras de métal minces qui sortent de l'avant.",
+			"Son cadre est en métal gris-bleu bosselé, avec un épais rebord autour du haut et un solide montant à chaque coin.",
+			"Les côtés sont des planches brun-orange irrégulières, aux bouts déchiquetés et avec un espace entre elles, et de belles planches droites ferment l'arrière.",
+			"L'intérieur est sombre, et deux bandes de métal courbes traversent le haut de l'avant ouvert.",
+			"Chaque bras a plusieurs articulations et se termine par une seule longue griffe courbe. Un bras monte au-dessus du rebord, et les trois autres pendent bas devant.",
+			"Les roues sont épaisses, à huit côtés, et se tiennent bien à l'écart de la caisse."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Un grand homme de métal mince, dans une armure bleu-vert éraflée, avec une énorme scie circulaire à la place de la main gauche.",
+			"Sur sa tête se trouve un entonnoir de métal ouvert, large en haut et rempli d'eau turquoise.",
+			"Le visage en dessous est un masque de fer étroit avec deux yeux ronds d'un vert lumineux.",
+			"La poitrine est un pot de fer rond avec une rangée de fentes verticales, et une plaque de métal déchiquetée se dresse sur chaque épaule.",
+			"La scie pend presque jusqu'au sol : un disque d'acier brillant avec de longues dents en crochet et une lourde protection arrondie sur sa moitié supérieure.",
+			"Le bras droit se termine par d'épais doigts de métal, et son poignet est entouré de planches éclatées.",
+			"Les jambes sont minces, avec des protections rivetées sur les tibias.",
+			"Dans son dos se trouve une grosse chaudière ronde en métal bleu et cuivré, avec de courts tuyaux pointus qui sortent tout autour."
+		]
+	}
+}

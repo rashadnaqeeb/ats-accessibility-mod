@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt de varech géant et de plantes carnivores géantes, sur du sable et de la mousse.",
+			"Le varech est vert vif et aussi haut que des arbres, avec de longues feuilles larges et ondulées, et il pousse si dru qu'il forme une seule masse enchevêtrée.",
+			"Les plantes carnivores poussent parmi le varech et en grands groupes à part.",
+			"Chacune est une grosse poche creuse, avec d'épaisses lèvres rouge-brun autour d'une large ouverture.",
+			"Une longue feuille verte se courbe au-dessus de l'ouverture comme un couvercle, avec une bande rouge-orange au milieu.",
+			"Les clairières sont couvertes d'algues et de mousse vert olive, avec des bandes de sable orange et des taches plus sombres, bleu-vert.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et la lumière est douce et grisâtre, avec des verts plus profonds.",
+				"season=Clearance": "L'air est clair, et une lumière chaude, jaunâtre, éclaire les feuilles vertes et le sable orange.",
+				"season=Storm": "Une pluie battante tombe dans une pénombre bleue et froide, le varech est vert sarcelle foncé, et les lèvres rouges des plantes carnivores ressortent."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt d'arbres nus qui tiennent de gros rochers là où il devrait y avoir des feuilles.",
+			"Les troncs et les racines sont tordus et gris-brun, et ils serrent les rochers bleu-gris et les maintiennent au-dessus du sol.",
+			"Beaucoup de rochers se terminent en pointe aiguë, si bien que la forêt est une foule de pierres déchiquetées et pointues.",
+			"D'autres troncs poussent entre les pierres en longues pointes sans feuilles.",
+			"Il n'y a aucune feuille, seulement de la mousse vert-jaune vif dans les fissures des rochers.",
+			"Dans les clairières, des plaques d'ardoise sombre apparaissent à travers la terre brune.",
+			"Une herbe fine et moussue couvre le reste, en olive et vert-jaune.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et dans la lumière grise et terne les rochers sont d'un bleu-gris froid, avec un reflet mouillé le long de leurs bords.",
+				"season=Clearance": "Une lumière claire et chaude montre chaque arête de la pierre, les rochers deviennent d'un gris plus pâle, et le sol nu est d'un brun clair.",
+				"season=Storm": "Une pluie battante tombe, et tout est d'un bleu sombre et froid."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt de coraux, de coquillages et d'énormes feuilles aux couleurs vives, qui pousse sur la terre ferme.",
+			"Trois sortes d'arbres poussent ici, chacune en bosquets séparés.",
+			"Les premiers sont des coraux magenta vif, chacun avec une épaisse tige bleu sarcelle et une couronne de branches dressées et pointues.",
+			"Les deuxièmes sont des piles de coquillages géants, des palourdes rayées et des coquilles d'escargot enroulées, en gris, violet et bleu.",
+			"Certaines de ces coquilles sont ouvertes et violet foncé à l'intérieur, et du corail lilas pâle à branches fourchues en sort.",
+			"Les troisièmes ont de très grandes feuilles pendantes sur des tiges bleues courbes, vert vif avec des taches violettes.",
+			"Du varech vert sarcelle foncé pousse au pied des arbres.",
+			"Le sol dégagé est un mélange de boue brune, de mousse verte et de taches bleu sarcelle.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et dans la lumière douce et faible le magenta des coraux est un peu plus foncé.",
+				"season=Clearance": "La lumière est vive et claire, et le rose, le violet et le vert sont à leur plus fort.",
+				"season=Storm": "Une pluie battante tombe dans une obscurité bleue, et les couleurs deviennent froides et ternes."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt morte, gris pâle, d'arbres tordus sans une seule feuille, autour de clairières au sol sombre.",
+			"Les arbres sont tordus et penchés, avec des branches nues et courbes qui se terminent par des pointes aiguës en crochet.",
+			"Ils poussent si près les uns des autres que la forêt est un seul enchevêtrement dense de branches pâles.",
+			"Quelques troncs ont une tache jaune terne, la seule couleur chaude de la forêt.",
+			"Des fougères bleu givré poussent au bord des clairières.",
+			"Le sol dégagé est d'un bleu ardoise très sombre, presque noir.",
+			"Par endroits, les pavés d'une vieille chaussée apparaissent, posés en rangées courbes.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et dans la lumière grise les branches pâles ressortent sur l'ombre profonde.",
+				"season=Clearance": "La lumière est claire mais froide, et toute la forêt devient d'un bleu-vert pâle.",
+				"season=Storm": "Une pluie battante tombe, et tout est d'un bleu nuit profond, avec un reflet pâle sur les branches nues."
+			},
+			"Le territoire a un aspect lugubre et hostile."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt de fleurs gigantesques, rouge foncé et gris pâle, autour de clairières à la terre couleur rouille.",
+			"Chaque fleur a la taille de la cime d'un arbre, et elles poussent si près les unes des autres que, vues d'en haut, elles cachent tout ce qui se trouve dessous.",
+			"Les fleurs rouges et les fleurs pâles poussent mélangées en touffes.",
+			"Les fleurs rouges ont des pétales pointus, rouge vif sur les bords et plus foncés vers le centre.",
+			"Les fleurs pâles sont d'un lilas grisâtre argenté, avec des bords plus clairs sur chaque pétale.",
+			"De grosses tiges grises et épineuses serpentent sur le sol au bord des clairières.",
+			"Le sol dégagé est une terre rugueuse rouge rouille et orange, striée de bleu-gris.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et la lumière atténuée ternit les fleurs rouges comme les fleurs pâles.",
+				"season=Clearance": "Une lumière chaude et dorée éclaire le territoire, les fleurs rouges sont éclatantes, et les fleurs pâles paraissent crème.",
+				"season=Storm": "Une pluie battante tombe dans une pénombre bleu-violet sombre, les fleurs pâles sont bleu ardoise, et les rouges sont d'un rouge foncé profond."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une épaisse forêt de bambous verts qui s'étend à perte de vue.",
+			"Chaque arbre est une grande touffe de feuilles longues, étroites et pendantes, qui s'effile en pointe, vert vif en haut et vert profond en bas.",
+			"De fines cannes à nœuds apparaissent çà et là au bord de la forêt.",
+			"Les arbres poussent serrés, et les espaces entre eux sont dans l'ombre vert foncé.",
+			"Le sol dégagé est de la mousse verte et douce, en taches claires et foncées, avec des traînées de terre brun-orange et quelques dalles de pierre bleu-gris.",
+			"La forêt paraît calme et abritée.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et dans la lumière douce les feuilles paraissent fraîches et mouillées.",
+				"season=Clearance": "L'air est clair, et une lumière chaude donne aux cimes une touche de jaune, au-dessus d'ombres bleu profond.",
+				"season=Storm": "Une pluie battante tombe, le bord de la forêt est noir, et seules les feuilles les plus proches captent une lumière froide, bleu-vert."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt dense, vert foncé, où de grands arbres à cime ronde et des sapins pointus poussent côte à côte.",
+			"Les arbres ronds ont de gros troncs gris et noueux, et leurs couronnes sont pleines et lisses, presque des dômes parfaits.",
+			"Les sapins entre eux ont des étages de branches ébouriffés. Certains descendent jusqu'au sol, et d'autres commencent très haut sur un tronc nu, rougeâtre.",
+			"Des plantes à larges feuilles et de petits arbrisseaux nus poussent dans l'ombre autour des racines.",
+			"La forêt entoure de près chaque clairière.",
+			"Le sol dégagé a une herbe courte et riche, des plaques usées de terre brune, et des taches de petites fleurs bleues.",
+			"Çà et là, les pavés d'une vieille route apparaissent dans l'herbe, moussus et inégaux, et disparaissent sous les arbres.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et la lumière est douce et grise, avec le bord de la forêt dans l'ombre.",
+				"season=Clearance": "Une lumière douce et dorée réchauffe les cimes et avive le vert de l'herbe.",
+				"season=Storm": "Une pluie battante tombe, les arbres sont des formes bleu-noir, et les clairières sont dans une lumière bleue, froide et faible."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt cauchemardesque d'arbres bleu-noir qui ont des yeux et des dents.",
+			"Les arbres sont serrés les uns contre les autres, luisants et sombres, avec de longues pointes fines qui en sortent.",
+			"Beaucoup sont de grandes capuches pointues avec un visage sous la capuche : des groupes d'yeux ronds bleu pâle, et une bouche ouverte ou pleine de crocs.",
+			"D'autres sont des bosses courbées couvertes de groupes des mêmes yeux pâles.",
+			"Par endroits, de grandes plantes blanches à l'intérieur rouge s'ouvrent parmi les arbres sombres, et de petites plantes rouge foncé poussent entre les troncs.",
+			"Le sol des clairières est bleu foncé et gris, traversé de fines racines pâles, avec des formes de fougères plumeuses bleu-gris et des plaques de feuilles couleur rouille.",
+			{
+				"season=Drizzle": "Une pluie légère tombe, et une lumière bleue et froide brille sur les arbres mouillés.",
+				"season=Clearance": "La lumière est claire et teintée de violet, le sol devient violet foncé, et les formes noires des arbres se voient facilement.",
+				"season=Storm": "Une pluie battante tombe, et la forêt est presque entièrement noire, avec une lumière bleue et froide dans les clairières."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt de champignons bleus géants sur un sol froid et pâle.",
+			"Les champignons sont aussi gros que des arbres, et leurs chapeaux sont parsemés de trous ronds et noirs.",
+			"Certains ont de larges chapeaux déchiquetés, certains sont plats sur le dessus, et certains s'ouvrent vers le haut en entonnoirs, avec des groupes de petits champignons bleu vif à tête ronde qui poussent à l'intérieur.",
+			"D'énormes scarabées pâles sont posés sur beaucoup de chapeaux, leurs longues ailes ambrées levées.",
+			"Çà et là, entre les champignons, se trouvent des coquilles bleu pâle avec de hautes pointes fines sur le dessus.",
+			"Le sol des clairières est dur et lisse, strié de blanc, de gris et de turquoise, avec par endroits des cercles de pierres posées.",
+			"Des plaques de lichen jaune-orangé y poussent, avec de petites taches vertes.",
+			{
+				"season=Drizzle": "Une pluie légère tombe dans une lumière faible, bleu-vert, et tout paraît mouillé.",
+				"season=Clearance": "Une lumière claire et douce éclaire le sol dégagé en un turquoise pâle et crémeux, et le lichen en or.",
+				"season=Storm": "Une pluie battante tombe, les champignons sont bleu nuit, et le sol nu a un reflet froid et pâle."
+			},
+			"Le territoire paraît froid, humide et étrange."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Une forêt à moitié en ruine, où des arbres jaune olive se trouvent parmi d'énormes souches brisées.",
+			"Les arbres vivants sont des cônes de longues feuilles pendantes en étages, moutarde et olive en haut et plus foncées en dessous.",
+			"Les souches sont gris pâle et creuses, brisées au sommet en un cercle de longues échardes.",
+			"Dans des fentes sur le côté de certaines souches, quelque chose brille d'un rouge-orange vif.",
+			"Les clairières ont de l'herbe vert olive, des plaques de mousse plus sombres, et des traînées de boue brune.",
+			{
+				"season=Drizzle": "Une pluie légère tombe dans une lumière plate et faible, et les feuilles olive paraissent ternes.",
+				"season=Clearance": "L'air est clair et chaud, et les feuilles sont d'un jaune doré vif.",
+				"season=Storm": "Une pluie battante tombe, les feuilles sont presque noires, le bois mort est gris-violet, et la lueur rouge-orange ressort dans l'obscurité."
+			},
+			"Le territoire paraît brûlé et mélancolique."
+		]
+	}
+}
