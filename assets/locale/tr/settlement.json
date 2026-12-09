@@ -70,6 +70,7 @@
   "settlement.species.leaving": "ayrılıyor",
   "settlement.species.will_leave": "ayrılmaya başlayacak",
   "settlement.species.favored": "ayrıcalıklı",
+  "settlement.species.favor_cooldown": "{time} sonra kullanılabilir",
   "settlement.goods.name": "Ürünler",
   "settlement.goods.rising": "artıyor",
   "settlement.goods.falling": "azalıyor",

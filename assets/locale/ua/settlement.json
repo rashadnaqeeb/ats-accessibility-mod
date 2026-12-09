@@ -73,6 +73,7 @@
   "settlement.species.leaving": "залишають поселення",
   "settlement.species.will_leave": "почнуть залишати поселення",
   "settlement.species.favored": "у фаворі",
+  "settlement.species.favor_cooldown": "доступно через {time}",
   "settlement.goods.name": "Товари",
   "settlement.goods.rising": "зростає",
   "settlement.goods.falling": "спадає",

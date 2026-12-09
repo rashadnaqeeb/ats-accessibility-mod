@@ -71,6 +71,7 @@
   "settlement.species.leaving": "ziehen weg",
   "settlement.species.will_leave": "werden bald wegziehen",
   "settlement.species.favored": "bevorzugt",
+  "settlement.species.favor_cooldown": "verfügbar in {time}",
   "settlement.goods.name": "Waren",
   "settlement.goods.rising": "steigend",
   "settlement.goods.falling": "fallend",

@@ -71,6 +71,7 @@
   "settlement.species.leaving": "indo embora",
   "settlement.species.will_leave": "vão começar a ir embora",
   "settlement.species.favored": "favorecida",
+  "settlement.species.favor_cooldown": "disponível em {time}",
   "settlement.goods.name": "Materiais",
   "settlement.goods.rising": "subindo",
   "settlement.goods.falling": "caindo",

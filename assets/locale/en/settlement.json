@@ -88,6 +88,8 @@
 	"_settlement.species.will_leave": "The species' resolve is falling to where villagers leave.",
 	"settlement.species.will_leave": "will start leaving",
 	"settlement.species.favored": "favored",
+	"_settlement.species.favor_cooldown": "Said with a species' favoring switch while the game makes the player wait after favoring: how long until it can be changed again.",
+	"settlement.species.favor_cooldown": "available in {time}",
 	"settlement.species.favoring": "@GameUI_UnfairTreatment_Header Favoring",
 	"_settlement.species.needs.shared": "The name of the species table's row of the needs two or more species in the settlement have.",
 	"settlement.species.needs.shared": "Shared needs",

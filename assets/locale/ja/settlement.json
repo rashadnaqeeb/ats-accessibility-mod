@@ -70,6 +70,7 @@
   "settlement.species.leaving": "離脱中",
   "settlement.species.will_leave": "まもなく離脱開始",
   "settlement.species.favored": "えこひいき中",
+  "settlement.species.favor_cooldown": "あと{time}で使用可能",
   "settlement.species.favoring": "えこひいき",
   "settlement.goods.rising": "増加中",
   "settlement.goods.falling": "減少中",

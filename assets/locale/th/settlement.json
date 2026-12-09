@@ -70,6 +70,7 @@
   "settlement.species.leaving": "กำลังจากไป",
   "settlement.species.will_leave": "จะเริ่มจากไป",
   "settlement.species.favored": "ได้สิทธิพิเศษ",
+  "settlement.species.favor_cooldown": "ใช้ได้ในอีก {time}",
   "settlement.goods.rising": "เพิ่มขึ้น",
   "settlement.goods.falling": "ลดลง",
   "settlement.goods.limit": "ตั้งเกณฑ์สำรองไว้",

@@ -71,6 +71,7 @@
   "settlement.species.leaving": "in partenza",
   "settlement.species.will_leave": "inizieranno ad andarsene",
   "settlement.species.favored": "favorita",
+  "settlement.species.favor_cooldown": "disponibile tra {time}",
   "settlement.goods.rising": "in aumento",
   "settlement.goods.falling": "in calo",
   "settlement.goods.limit": "riserva minima",

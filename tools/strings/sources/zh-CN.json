@@ -1548,6 +1548,7 @@
   "settlement.species.cell.shelters": "72812086917c1416 9aff81ef063980ad",
   "settlement.species.cell.shelters.building": "465145f16e6eeb50 eaea3ecd47b2a8d1",
   "settlement.species.cell.villagers": "4453f5fbd8d2ea20 fa42b8e69c1a03d1",
+  "settlement.species.favor_cooldown": "182faa6ba4e2c510 5d31d944cc2f9a17",
   "settlement.species.favored": "530690114b41bdf1 10373a6c678ad8a1",
   "settlement.species.leaving": "b353c86ecca83ccd e1cbb083ac42fb06",
   "settlement.species.needs.shared": "c5456a4b89187827 9a8b7efc89304def",

@@ -72,6 +72,7 @@
   "settlement.species.leaving": "odchází",
   "settlement.species.will_leave": "začnou odcházet",
   "settlement.species.favored": "upřednostněno",
+  "settlement.species.favor_cooldown": "dostupné za {time}",
   "settlement.goods.rising": "přibývá",
   "settlement.goods.falling": "ubývá",
   "settlement.goods.limit": "nastavena rezerva",

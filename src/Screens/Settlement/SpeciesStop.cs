@@ -166,9 +166,19 @@ namespace ATSAccessibility.Screens.Settlement {
 				announceOnActivate: false);
 			node.OnActivate = () => Favor(slot, favoring); // also when disabled, to say "Unavailable"
 			node.OnDetails = Details.OfText(() => favoring.GetTooltipHeader(), () => favoring.GetTooltipDesc());
+			// After a change the game makes the player wait, and shows it only as a picture filling
+			// up: the time left is said with the switch, and is the answer to Enter meanwhile.
+			node.With(new NodeAnnouncement(FavorCooldown));
+			node.WithRefusal(FavorCooldown);
 			// Type-ahead finds the row by its species, not every row by the switch's name.
 			node.SearchText = null;
 			return node;
+		}
+
+		private static string FavorCooldown() {
+			var resolve = GameMB.ResolveService;
+			if (!resolve.IsFavoringOnCooldown()) return null;
+			return Loc.T("settlement.species.favor_cooldown", new { time = TextUtil.StripRichText(MB.RichTextService.GetMinSecTimer(resolve.GetFavorCooldownLeft())) });
 		}
 
 		private static void Favor(RacesHUDSlot slot, FavoringButton favoring) {

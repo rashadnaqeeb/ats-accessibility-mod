@@ -230,6 +230,7 @@
     "one": "{count} Open Vault",
     "other": "{count} Open Vaults"
   },
+  "182faa6ba4e2c510": "available in {time}",
   "18309bee72d13f32": {
     "one": "{count} Coal Vein",
     "other": "{count} Coal Veins"

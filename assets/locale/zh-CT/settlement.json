@@ -70,6 +70,7 @@
   "settlement.species.leaving": "正在離開",
   "settlement.species.will_leave": "將開始離開",
   "settlement.species.favored": "偏袒中",
+  "settlement.species.favor_cooldown": "{time}後可用",
   "settlement.goods.rising": "上升",
   "settlement.goods.falling": "下降",
   "settlement.goods.limit": "已設儲備",

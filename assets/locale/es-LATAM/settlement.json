@@ -71,6 +71,7 @@
   "settlement.species.leaving": "se van",
   "settlement.species.will_leave": "empezarán a irse",
   "settlement.species.favored": "especie favorecida",
+  "settlement.species.favor_cooldown": "disponible en {time}",
   "settlement.goods.rising": "subiendo",
   "settlement.goods.falling": "bajando",
   "settlement.goods.limit": "con reserva",
