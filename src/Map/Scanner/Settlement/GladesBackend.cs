@@ -243,9 +243,12 @@ namespace ATSAccessibility.Map.Scanner {
 			=> trees.TryGetValue(tile, out var tree) && !IsAvailable(tree);
 
 		/// <summary>
-		/// A tree that can be cut now and touches a glade (one of four straight neighbours) gives 1.
-		/// Otherwise a breadth-first search from those trees through trees that cannot be cut yet:
-		/// a tree at depth D touching a glade gives D. Gives up beyond 50.
+		/// The fewest trees to cut to open each glade, by the game's rules (GladesService): cutting
+		/// a tree opens what touches it straight on (not diagonally), a glade touched is revealed
+		/// whole, a revealed glade reveals any glade it touches and frees the trees around it. So
+		/// a search that costs one per tree and nothing per glade: a tree that can be cut now costs
+		/// 1, a tree behind it one more, and once a glade is reached every tile of it is reached at
+		/// that cost, so the trees and glades beyond it count from there. Gives up beyond 50.
 		/// </summary>
 		private static Dictionary<GladeState, int> ComputeDepths() {
 			var result = new Dictionary<GladeState, int>();
@@ -261,49 +264,40 @@ namespace ATSAccessibility.Map.Scanner {
 			var trees = GameMB.ResourcesService.NaturalResources;
 			if (trees.Count == 0) return result;
 
-			// The trees that can be cut now: those touching a glade give 1, and those touching a tree
-			// that cannot be cut yet start the search.
-			var visited = new HashSet<Vector2Int>();
-			var queue = new Queue<KeyValuePair<Vector2Int, int>>();
-			foreach (var pair in trees) {
-				if (!IsAvailable(pair.Value)) continue;
-				var tile = pair.Key;
-				bool frontier = false;
+			// Each tile reached (a tree cut, or a glade's tile) with the trees it took. Steps that
+			// cost nothing (into a glade) go to the front of the queue, so tiles come out in order
+			// of cost and the first cost found for a glade is its least.
+			var cost = new Dictionary<Vector2Int, int>();
+			var queue = new LinkedList<KeyValuePair<Vector2Int, int>>();
+			foreach (var pair in trees)
+				if (IsAvailable(pair.Value)) {
+					cost[pair.Key] = 1;
+					queue.AddLast(new KeyValuePair<Vector2Int, int>(pair.Key, 1));
+				}
+
+			while (queue.Count > 0 && remaining > 0) {
+				var item = queue.First.Value;
+				queue.RemoveFirst();
+				var tile = item.Key;
+				int depth = item.Value;
+				if (cost.TryGetValue(tile, out int best) && best < depth) continue;
 				foreach (var step in Directions4) {
 					var neighbour = tile + step;
 					if (tileToGlade.TryGetValue(neighbour, out var glade)) {
-						if (!result.ContainsKey(glade)) {
-							result[glade] = 1;
-							if (--remaining == 0) return result;
-						}
-						frontier = true;
-					} else if (IsBlocked(trees, neighbour)) {
-						frontier = true;
-					}
-				}
-				if (!frontier) continue;
-				visited.Add(tile);
-				// 2: the tree that can be cut now, and this one.
-				foreach (var step in Directions4) {
-					var neighbour = tile + step;
-					if (IsBlocked(trees, neighbour) && visited.Add(neighbour)) queue.Enqueue(new KeyValuePair<Vector2Int, int>(neighbour, 2));
-				}
-			}
-
-			while (queue.Count > 0 && remaining > 0) {
-				var item = queue.Dequeue();
-				var tile = item.Key;
-				int depth = item.Value;
-				foreach (var step in Directions4) {
-					if (tileToGlade.TryGetValue(tile + step, out var glade) && !result.ContainsKey(glade)) {
+						if (result.ContainsKey(glade)) continue;
+						// Revealed whole, at no further cost.
 						result[glade] = depth;
 						if (--remaining == 0) return result;
+						foreach (var field in glade.fields) {
+							cost[field] = depth;
+							queue.AddFirst(new KeyValuePair<Vector2Int, int>(field, depth));
+						}
+					} else if (depth < MaxDepth && IsBlocked(trees, neighbour)) {
+						int next = depth + 1;
+						if (cost.TryGetValue(neighbour, out int known) && known <= next) continue;
+						cost[neighbour] = next;
+						queue.AddLast(new KeyValuePair<Vector2Int, int>(neighbour, next));
 					}
-				}
-				if (depth >= MaxDepth) continue;
-				foreach (var step in Directions4) {
-					var neighbour = tile + step;
-					if (IsBlocked(trees, neighbour) && visited.Add(neighbour)) queue.Enqueue(new KeyValuePair<Vector2Int, int>(neighbour, depth + 1));
 				}
 			}
 			return result;
