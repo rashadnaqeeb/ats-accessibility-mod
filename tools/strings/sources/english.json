@@ -275,6 +275,7 @@
   "1b16b1df538ba12d": "n",
   "1b6303794163663c": "Speed 1x",
   "1b68642840467354": "Scroll Lock",
+  "1b727bd9e3ad234f": "{need}, {count}/{population}",
   "1b82bc2ac586b05a": {
     "one": "{count} Clay Node (Small)",
     "other": "{count} Clay Nodes (Small)"
@@ -1513,7 +1514,6 @@
     "one": "{count} Forsaken Altar",
     "other": "{count} Forsaken Altars"
   },
-  "99a6a4044fe30fe3": "{effect}: {impact}, {affected} of {population}",
   "99aa804ef17c5bfd": {
     "one": "{text} ({count} time)",
     "other": "{text} ({count} times)"
@@ -1576,6 +1576,7 @@
   "9efd79d341a9489c": "Unmarked",
   "9f1be205830b17e7": "{text} deleted",
   "9f377c66c7f2ca12": "Ruins",
+  "9f4816ba225de344": "{effect}: {impact}, {affected}/{population}",
   "9f5cac3cf2edba63": "Nothing found",
   "9f6cadd57edfe0cd": "No settlements yet",
   "9f816513e5302c9f": {
@@ -1695,7 +1696,6 @@
   },
   "aa1a88fb4b9e388e": "Cannot pause now",
   "aa1f08df42f99c2d": "Go to status",
-  "aa44d756f7272023": "{need}, {count} of {population}",
   "aa79eb2ae3b5c15e": "A mod update is available. Please run the installer.",
   "aa995fff491ee100": "{n} is north, {ne} northeast, {se} southeast, {s} south, {sw} southwest and {nw} northwest. Press {press} on a tile in range. {status} says whether you can embark on a tile, or why not. It also gives your embarkation range, the number of tiles your caravan can travel, and the way to the town it leaves from.",
   "aaaff45ee0b50d87": "{text}: {detail}",

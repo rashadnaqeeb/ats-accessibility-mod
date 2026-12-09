@@ -212,8 +212,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		// The resolve effects that are not needs, positive or negative, as the species panel's
-		// "Other" slots group them: the combined impact on the heading, then each effect, the
-		// largest first. Nothing when there are none.
+		// "Other" slots group them, each effect the largest first. Their combined impact is left
+		// out: read on the heading it ran into the first effect's. Nothing when there are none.
 		private static void RenderOthers(RaceModel race, DetailsDoc doc, bool positive) {
 			string name = race.Name;
 			var resolve = GameMB.ResolveService;
@@ -227,10 +227,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			foreach (var entry in shown) impacts[entry.Key] = resolve.GetRoundedAverageResolveImpact(name, entry.Key);
 			shown.Sort((a, b) => System.Math.Abs(impacts[b.Key]).CompareTo(System.Math.Abs(impacts[a.Key])));
 
-			doc.Heading(Loc.T("tooltips.fact", new {
-				label = SpeciesText.Label(positive ? OthersPositiveKey : OthersNegativeKey),
-				value = SpeciesText.Signed(resolve.GetOthersImpact(name, positive)),
-			}));
+			doc.Heading(SpeciesText.Label(positive ? OthersPositiveKey : OthersNegativeKey));
 			int population = GameMB.VillagersService.GetRaceAmount(name);
 			foreach (var entry in shown)
 				doc.Line(Loc.T("tooltips.species.effect", new {
