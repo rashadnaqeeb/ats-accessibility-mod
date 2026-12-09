@@ -775,7 +775,6 @@
     "other": "{count} Small Warehouses"
   },
   "4c9fea0c0a290d39": "no blueprint",
-  "4cbec57895ce070e": "{places} in shelters",
   "4cc927fd2d9c7e6d": {
     "one": "{name}, {count} tile",
     "other": "{name}, {count} tiles"
@@ -1892,7 +1891,6 @@
     "one": "{count} Copper Ore",
     "other": "{count} Copper Ore"
   },
-  "bda9bbc2cb205e0b": "Free housing",
   "bdbfc729c8b204ac": "No fishing ponds in range",
   "bdd254b65baac169": "Build",
   "bded50094180a59a": "{hearth} leveled down",
@@ -1938,7 +1936,6 @@
     "one": "{count} Drizzlewing Nest (Large)",
     "other": "{count} Drizzlewing Nests (Large)"
   },
-  "c1cb4b5ef2272c01": "@GameUI_RaceSlotTooltip_FreeWorkers Free workers",
   "c1edde6fe0f5d978": {
     "one": "{count} Clearance Water Geyser",
     "other": "{count} Clearance Water Geysers"
@@ -1992,7 +1989,6 @@
   "c6c094bc0054f9cb": "Empty",
   "c6cf7de52182949a": "{price} each",
   "c6db78f3c7f33c74": "{count} fertile soil",
-  "c71694df8e2e8f87": "{ready}, {building} under construction",
   "c72f0bf0e20c9ba0": "{category} x{amount}: {species}",
   "c736b01b722dc836": "{hearth} ignited",
   "c73b47260b7555b8": "Read coordinates on the settlement map",
