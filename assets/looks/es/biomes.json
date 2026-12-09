@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque de algas gigantes y plantas carnívoras de jarro gigantes, sobre arena y musgo.",
+			"Las algas son de un verde vivo y tan altas como árboles, con hojas largas, anchas y onduladas, y crecen tan juntas que forman una sola masa enredada.",
+			"Las plantas de jarro crecen entre las algas y también en grandes grupos propios.",
+			"Cada una es una bolsa hueca y gruesa, con labios gruesos de color rojo parduzco alrededor de una boca ancha y abierta.",
+			"Una hoja larga y verde se curva sobre la boca como una tapa, con una franja rojo anaranjado por el centro.",
+			"Los claros están cubiertos de algas y musgo de color verde oliva, con franjas de arena naranja y manchas más oscuras de color verde azulado.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y la luz es suave y grisácea, con verdes más intensos.",
+				"season=Clearance": "El aire está despejado, y una luz cálida y amarillenta ilumina las hojas verdes y la arena naranja.",
+				"season=Storm": "Cae una lluvia fuerte en una penumbra fría y azul, las algas son de un verde azulado oscuro, y los labios rojos de las plantas de jarro destacan."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque de árboles desnudos que sostienen grandes rocas en el lugar donde deberían estar sus hojas.",
+			"Los troncos y las raíces son retorcidos y de color pardo grisáceo, y agarran las rocas gris azulado y las mantienen separadas del suelo.",
+			"Muchas de las rocas terminan en una punta afilada, de modo que el bosque es una multitud de piedras dentadas y puntiagudas.",
+			"Otros troncos crecen entre las piedras en largas espigas sin hojas.",
+			"No hay ninguna hoja, solo musgo de un verde amarillento vivo en las grietas de las rocas.",
+			"En los claros, manchas de pizarra oscura asoman entre la tierra marrón.",
+			"El resto está cubierto de hierba fina y musgosa, de color verde oliva y verde amarillento.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y con la luz gris y apagada las rocas son de un gris azulado frío, con un brillo húmedo en los bordes.",
+				"season=Clearance": "Una luz clara y cálida muestra cada borde de la piedra, las rocas se vuelven de un gris más pálido y el suelo desnudo es de color marrón claro.",
+				"season=Storm": "Cae una lluvia fuerte, y todo es de un azul oscuro y frío."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque de coral de colores vivos, conchas marinas y hojas enormes, que crece en tierra firme.",
+			"Aquí crecen tres tipos de árbol, cada uno en sus propios grupos.",
+			"El primero son corales de un magenta vivo, cada uno con un tallo grueso de color verde azulado oscuro y una copa de ramas erguidas y puntiagudas.",
+			"El segundo son montones de conchas marinas gigantes, almejas rayadas y caracolas enroscadas, en gris, violeta y azul.",
+			"Algunas de estas conchas están abiertas y son de un morado intenso por dentro, y de ellas sale coral lila pálido con ramas bifurcadas.",
+			"El tercero tiene hojas muy grandes y colgantes sobre tallos azules y curvados, de un verde vivo con manchas violetas.",
+			"Alrededor del pie de los árboles crecen algas de color verde azulado oscuro.",
+			"El terreno abierto es una mezcla en espiral de barro marrón, musgo verde y manchas de color verde azulado.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y con la luz suave y tenue el magenta de los corales es algo más oscuro.",
+				"season=Clearance": "La luz es intensa y clara, y el rosa, el violeta y el verde están en su punto más intenso.",
+				"season=Storm": "Cae una lluvia fuerte en una oscuridad azul, y los colores se vuelven fríos y apagados."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque muerto, de un gris pálido, con árboles retorcidos sin una sola hoja, alrededor de claros de suelo oscuro.",
+			"Los árboles son torcidos y combados, con ramas desnudas y curvas que terminan en puntas afiladas y ganchudas.",
+			"Crecen tan juntos que el bosque es una sola maraña densa de ramas pálidas.",
+			"Algunos troncos tienen una mancha de amarillo apagado, el único color cálido del bosque.",
+			"Helechos de un azul escarchado crecen a lo largo de los bordes de los claros.",
+			"El terreno abierto es de un azul pizarra muy oscuro, casi negro.",
+			"En algunos lugares asoman los adoquines de un pavimento antiguo, colocados en hileras curvas.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y con la luz gris las ramas pálidas destacan contra la sombra profunda.",
+				"season=Clearance": "La luz es clara pero fría, y todo el bosque se vuelve de un verde azulado pálido.",
+				"season=Storm": "Cae una lluvia fuerte, y todo es de un azul profundo de medianoche, con un brillo pálido en las ramas desnudas."
+			},
+			"El terreno parece lúgubre y hostil."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque de flores gigantescas, de color rojo oscuro y gris pálido, alrededor de claros de tierra de color óxido.",
+			"Cada flor tiene el tamaño de la copa de un árbol, y crecen tan juntas que, vistas desde arriba, ocultan todo lo que hay debajo.",
+			"Las flores rojas y las pálidas crecen mezcladas en matas.",
+			"Las flores rojas tienen pétalos puntiagudos, de un rojo vivo en los bordes y más oscuros hacia el centro.",
+			"Las flores pálidas son de un lila grisáceo plateado, con los bordes más claros en cada pétalo.",
+			"Tallos gruesos, grises y espinosos serpentean por el suelo en los bordes de los claros.",
+			"El terreno abierto es tierra áspera de color rojo óxido y naranja, con vetas gris azulado.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y la luz tenue apaga tanto las flores rojas como las pálidas.",
+				"season=Clearance": "Una luz cálida y dorada ilumina el terreno, las flores rojas son vivas y las pálidas parecen de color crema.",
+				"season=Storm": "Cae una lluvia fuerte en una penumbra oscura de azul violáceo, las flores pálidas son de un azul pizarra y las rojas son de un rojo intenso y oscuro."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque espeso de bambú verde que se extiende hasta donde alcanza la vista.",
+			"Cada árbol es una mata alta de hojas largas, estrechas y colgantes que se afinan hasta formar una punta, de un verde vivo arriba y de un verde intenso abajo.",
+			"Cañas finas y con nudos asoman aquí y allá en los bordes del bosque.",
+			"Los árboles crecen juntos, y los espacios entre ellos están en sombra de color verde oscuro.",
+			"El terreno abierto es de musgo verde suave en manchas claras y oscuras, con vetas de tierra marrón anaranjada y algunas losas de piedra gris azulado.",
+			"El bosque parece tranquilo y resguardado.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y con la luz suave las hojas parecen frescas y mojadas.",
+				"season=Clearance": "El aire está despejado, y una luz cálida da a las copas un toque amarillo, sobre sombras de un azul intenso.",
+				"season=Storm": "Cae una lluvia fuerte, los bordes del bosque son negros, y solo las hojas más cercanas reciben una luz fría de color verde azulado."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque denso, de un verde oscuro, donde crecen juntos árboles grandes de copa redonda y abetos puntiagudos.",
+			"Los árboles redondos tienen troncos gruesos, grises y nudosos, y sus copas son llenas y lisas, casi cúpulas perfectas.",
+			"Los abetos que hay entre ellos tienen capas irregulares de ramas. Algunas llegan hasta el suelo, y otras empiezan en lo alto de un tronco desnudo y rojizo.",
+			"Plantas de hoja ancha y pequeños árboles jóvenes sin hojas crecen a la sombra, alrededor de las raíces.",
+			"El bosque rodea de cerca cada claro.",
+			"El terreno abierto tiene hierba corta y frondosa, manchas desgastadas de tierra marrón y grupos de pequeñas flores azules.",
+			"Aquí y allá asoman entre la hierba los adoquines de un camino antiguo, cubiertos de musgo y desiguales, que desaparecen bajo los árboles.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y la luz es suave y gris, con los bordes del bosque en sombra.",
+				"season=Clearance": "Una luz suave y dorada calienta las copas de los árboles y realza el verde de la hierba.",
+				"season=Storm": "Cae una lluvia fuerte, los árboles son formas de color azul negruzco, y los claros quedan en una luz azul fría y tenue."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque de pesadilla, de árboles de color azul negruzco que tienen ojos y dientes.",
+			"Los árboles están muy juntos, relucientes y oscuros, con púas largas y delgadas que sobresalen de ellos.",
+			"Muchos son capuchas altas y puntiagudas con una cara bajo la capucha: racimos de ojos redondos de color azul pálido y una boca que cuelga abierta o llena de colmillos.",
+			"Otros son jorobas encorvadas cubiertas de racimos de los mismos ojos pálidos.",
+			"En algunos lugares se abren, entre los árboles oscuros, grandes plantas blancas con el interior rojo, y entre los troncos crecen pequeñas plantas de color rojo oscuro.",
+			"El suelo de los claros es de color azul oscuro y gris, cruzado por raíces finas y pálidas, con formas de helecho plumoso de color gris azulado y manchas de hojas de color óxido.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera, y una luz fría y azul brilla sobre los árboles mojados.",
+				"season=Clearance": "La luz es clara y de tono violeta, el suelo se vuelve de un morado oscuro y las formas negras de los árboles se distinguen con facilidad.",
+				"season=Storm": "Cae una lluvia fuerte, y el bosque es casi completamente negro, con una luz fría y azul en los claros."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque de setas azules gigantes sobre un suelo frío y pálido.",
+			"Las setas son tan grandes como árboles, y sus sombreros están salpicados de agujeros redondos y negros.",
+			"Algunas tienen sombreros anchos e irregulares, otras son planas por arriba, y otras se abren hacia arriba como embudos, con racimos de setas pequeñas, de un azul vivo y de cabeza redonda, creciendo dentro.",
+			"Escarabajos enormes y pálidos se posan sobre muchos de los sombreros con sus largas alas de color ámbar levantadas.",
+			"Aquí y allá, entre las setas, hay conchas de color azul pálido con púas altas y delgadas encima.",
+			"El suelo de los claros es duro y liso, con vetas blancas, grises y turquesa, y con círculos de piedras colocadas en algunos lugares.",
+			"Sobre él crecen manchas de liquen de color naranja dorado, con pequeños puntos verdes.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera bajo una luz tenue de color verde azulado, y todo parece mojado.",
+				"season=Clearance": "Una luz clara y suave ilumina el terreno abierto hasta dejarlo de un turquesa pálido y cremoso, y el liquen, de color dorado.",
+				"season=Storm": "Cae una lluvia fuerte, las setas son de un azul de medianoche, y el suelo desnudo tiene un brillo frío y pálido."
+			},
+			"El terreno parece frío, húmedo y extraño."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Un bosque medio en ruinas, donde árboles de color amarillo oliva se alzan entre enormes tocones rotos.",
+			"Los árboles vivos son conos de hojas largas y colgantes dispuestas en capas, de color mostaza y oliva arriba y más oscuras debajo.",
+			"Los tocones son de un gris pálido y huecos, rotos en la parte de arriba en un anillo de astillas largas.",
+			"En las grietas de los lados de algunos tocones, algo brilla con un rojo anaranjado vivo.",
+			"Los claros tienen hierba de color verde oliva, manchas más oscuras de musgo y rastros de barro marrón.",
+			{
+				"season=Drizzle": "Cae una lluvia ligera bajo una luz plana y tenue, y las hojas de color oliva parecen apagadas.",
+				"season=Clearance": "El aire está despejado y cálido, y las hojas son de un amarillo dorado vivo.",
+				"season=Storm": "Cae una lluvia fuerte, las hojas son casi negras, la madera muerta es de un gris violáceo, y el brillo rojo anaranjado destaca en la oscuridad."
+			},
+			"El terreno parece quemado y melancólico."
+		]
+	}
+}

@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de un verde vivo, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de un verde vivo, que flota en vertical sobre las nubes."
+			},
+			"La mitad izquierda de la runa es una media luna gruesa de bordes dentados, abierta hacia la derecha.",
+			"La media luna tiene una punta roma arriba, y su extremo inferior se estrecha hacia la derecha.",
+			"De la parte superior de la media luna sale un brazo hacia la derecha, que se hunde un poco por el camino.",
+			"En su extremo, el brazo gira hacia arriba en un gancho fino y curvo.",
+			"Un pequeño rombo separado flota debajo del brazo, a la derecha del extremo inferior de la media luna.",
+			"Una luz verde brilla alrededor de la runa.",
+			"Un círculo mágico de finas líneas verdes se alza detrás de la runa.",
+			"Pequeñas chispas verdes flotan a su alrededor, y un tenue haz de luz de color verde pálido sube desde la runa en línea recta hacia arriba."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de color cian vivo, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de color cian vivo, que flota en vertical sobre las nubes."
+			},
+			"La runa es una forma ancha e irregular con puntas en forma de gancho alrededor del borde.",
+			"En el lado izquierdo, un gran gancho se curva hacia abajo en la parte superior, uno más pequeño sobresale debajo de él y una punta ancha sobresale en la parte inferior.",
+			"A la derecha, un brazo grueso termina en dos puntas que se vuelven hacia abajo.",
+			"Una muesca grande y redonda está cortada en el lado inferior derecho.",
+			"Debajo de la muesca, la runa termina en una esquina afilada abajo y una punta larga hacia la derecha.",
+			"El resplandor que la rodea es de un azul intenso.",
+			"Un círculo mágico de finas líneas azules se alza detrás de la runa."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de un azul vivo con forma de un anillo grueso y roto, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de un azul vivo con forma de un anillo grueso y roto, que flota en vertical sobre las nubes."
+			},
+			"El exterior del anillo tiene cinco esquinas, y la mayoría sobresalen en puntas afiladas.",
+			"El anillo está abierto a la derecha, donde sus dos extremos se estrechan en puntas finas y casi se tocan.",
+			"El espacio del centro tiene el borde irregular y está lleno de luz violeta.",
+			"La runa es de color cian arriba y se vuelve hacia el violeta en el punto más bajo, y el resplandor que la rodea es púrpura.",
+			"Un círculo mágico de finas líneas azules se alza detrás de la runa."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de un rojo vivo con forma de copa con dos brazos levantados, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de un rojo vivo con forma de copa con dos brazos levantados, que flota en vertical sobre las nubes."
+			},
+			"La copa es ancha y pesada, con puntas afiladas por el exterior.",
+			"El brazo izquierdo termina en un cuerno curvo, y el derecho en una hoja ancha y puntiaguda.",
+			"Tres pequeños puntos flotan en el espacio entre los brazos, y una pieza separada y puntiaguda queda abajo a la derecha de la copa.",
+			"El cuerno y la hoja son de un rojo macizo, mientras que la copa es transparente, con contornos de un rojo vivo.",
+			"Una tenue neblina roja rodea la runa.",
+			"Un círculo mágico de finas líneas rojas se alza detrás de la runa."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de un magenta vivo con forma de arco grueso con dos cuernos, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de un magenta vivo con forma de arco grueso con dos cuernos, que flota en vertical sobre las nubes."
+			},
+			"Los cuernos son afilados y apuntan rectos hacia arriba, uno a cada lado del arco, y el izquierdo es más alto.",
+			"La pata izquierda del arco es larga, con un pie ancho y puntiagudo. La pata derecha es corta y se estrecha en punta.",
+			"En el espacio bajo el arco flota un rizo separado, fino arriba y grueso y redondo abajo.",
+			"A lo largo de sus bordes la runa tiene un segundo contorno, más tenue, y el resplandor que la rodea es de color azul violáceo intenso.",
+			"Un círculo mágico de finas líneas púrpura se alza detrás de la runa."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de color blanco plateado con forma de corazón tosco, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de color blanco plateado con forma de corazón tosco, que flota en vertical sobre las nubes."
+			},
+			"El corazón es una banda gruesa, puntiaguda abajo y abierta arriba.",
+			"Sus dos esquinas superiores sobresalen en puntas afiladas, y la derecha está más alta que la izquierda.",
+			"Desde estas esquinas, los extremos de la banda se vuelven hacia dentro, se estrechan en largas puntas finas y se inclinan el uno hacia el otro, con un pequeño hueco entre ellos.",
+			"El resplandor que rodea la runa es de un rosa carmesí intenso, y es más brillante dentro del corazón.",
+			"Un círculo mágico de finas líneas rosa pálido se alza detrás de la runa."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de un amarillo vivo con forma de arco grueso, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de un amarillo vivo con forma de arco grueso, que flota en vertical sobre las nubes."
+			},
+			"Grandes puntas afiladas sobresalen a lo largo de la parte superior y del lado derecho del arco.",
+			"La pata izquierda es delgada y dentada, y termina en punta.",
+			"La pata derecha es ancha y redondeada, y se curva hasta una punta afilada abajo a la derecha.",
+			"Una pequeña pieza separada de tres esquinas flota arriba a la izquierda.",
+			"El aire que rodea la runa brilla en naranja y rojo oscuro.",
+			"Un círculo mágico de finas líneas doradas se alza detrás de la runa."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de un blanco vivo con forma de portal, que flota en vertical sobre un marco negro de seis lados con finos bordes de oro y bronce, con tierra visible en su interior.",
+				"fog=yes": "Una runa enorme de un blanco vivo con forma de portal, que flota en vertical sobre las nubes."
+			},
+			"Tiene dos patas largas, cada una de las cuales se estrecha en una punta afilada abajo.",
+			"Una viga gruesa las une por arriba y se hunde un poco en el medio.",
+			"Los extremos de la viga sobresalen más allá de las patas y se vuelven hacia arriba en cuernos, y el derecho es más alto y más grueso que el izquierdo.",
+			"La runa tiene los bordes de color azul pálido, y un resplandor de color azul verdoso la rodea.",
+			"Un círculo mágico de finas líneas de color blanco grisáceo se alza detrás de la runa."
+		]
+	}
+}

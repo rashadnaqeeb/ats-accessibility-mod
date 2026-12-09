@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Un andamio de madera desnudo, de plataformas de tablones sobre postes, sujeto con uniones de metal, con polvo que se levanta a su alrededor.",
+				"site=middle": "Un andamio de madera alto, de plataformas de tablones sobre postes, sujeto con uniones de metal, con un edificio medio enterrado que surge del suelo dentro de él.",
+				"site=late": "Un andamio bajo de madera rodea las paredes."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Un capullo cerrado de color gris azulado, rodeado de un anillo de hojas de un verde vivo, crece en el edificio.",
+				"cysts=many&storm=no": "Capullos cerrados de color gris azulado, cada uno rodeado de un anillo de hojas de un verde vivo, crecen en el edificio.",
+				"cysts=one&storm=yes": "Una flor enorme y abierta crece en el edificio, con pétalos de color violeta pálido que son azul oscuro en las puntas y están marcados con manchas rojas y turquesa.",
+				"cysts=many&storm=yes": "Flores enormes y abiertas crecen en el edificio, con pétalos de color violeta pálido que son azul oscuro en las puntas y están marcados con manchas rojas y turquesa."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Una niebla espesa de un verde azulado intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Bay&season=Clearance": "Una niebla espesa de color verde azulado claro cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Bay&season=Storm": "Una niebla espesa de color azul marino intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cave&season=Drizzle": "Una niebla espesa de color azul acero cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cave&season=Clearance": "Una niebla espesa de color azul grisáceo pálido, casi blanca, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cave&season=Storm": "Una niebla espesa de un azul intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Coral Forest&season=Drizzle": "Una niebla espesa de color azul violáceo, con manchas de azul más claro, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Coral Forest&season=Clearance": "Una niebla espesa de color morado, cercano al magenta, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Coral Forest&season=Storm": "Una niebla espesa de color azul violáceo intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Una niebla espesa de color azul marino intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Una niebla espesa de color azul verdoso claro cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Una niebla espesa de color azul real intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Moorlands&season=Drizzle": "Una niebla espesa de color azul cielo pálido cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Moorlands&season=Clearance": "Una niebla espesa de color azul muy pálido y blanquecino cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Moorlands&season=Storm": "Una niebla espesa de color azul medio cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Poro Biome&season=Drizzle": "Una niebla espesa de color verde mar cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Poro Biome&season=Clearance": "Una niebla espesa de un verde azulado vivo cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Poro Biome&season=Storm": "Una niebla espesa de color verde azulado oscuro, que se vuelve azul marino hacia los bordes, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Royal Woodlands&season=Drizzle": "Una niebla espesa de color gris azulado cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Royal Woodlands&season=Clearance": "Una niebla espesa de color gris pálido, con un leve matiz lila, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Royal Woodlands&season=Storm": "Una niebla espesa de un azul intenso, con un leve matiz violeta, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Sealed Biome&season=Drizzle": "Una niebla espesa de un azul vivo, con bandas más claras, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Sealed Biome&season=Clearance": "Una niebla espesa de color violeta oscuro cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Sealed Biome&season=Storm": "Una niebla espesa de color azul marino muy oscuro, casi negra, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Wasteland&season=Drizzle": "Una niebla espesa de color beige polvoriento cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Wasteland&season=Clearance": "Una niebla espesa de color ocre dorado, cercano al amarillo mostaza, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Wasteland&season=Storm": "Una niebla espesa de color marrón oscuro apagado, con un leve matiz malva, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=The Marshlands&season=Drizzle": "Una red de hebras de color gris azulado pálido cubre todo el claro, hasta los árboles de su borde. Debajo, el suelo es de un azul oscuro, casi negro, con naranja óxido que se ve por los huecos.",
+				"biome=The Marshlands&season=Clearance": "Una red de hebras pálidas cubre todo el claro, hasta los árboles de su borde. Debajo, el suelo es de color azul índigo, con naranja óxido tenue que se ve por los huecos.",
+				"biome=The Marshlands&season=Storm": "Una red de hebras de color gris azulado pálido cubre todo el claro, hasta los árboles de su borde. Debajo, el suelo es de color azul marino oscuro, y solo se ve un poco de naranja óxido por los huecos.",
+				"biome=other": "Una niebla espesa cubre todo el claro, hasta los árboles de su borde."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Su superficie es lisa, con tenues vetas más oscuras que la cruzan en largas bandas inclinadas.",
+				"biome=Cursed Royal Woodlands": "Muchas vetas oscuras, casi negras, cruzan su superficie en largas bandas inclinadas.",
+				"biome=Moorlands": "Su superficie es lisa, con suaves manchas de nube más oscuras que se desplazan sobre ella."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "No se ve nada del suelo que hay debajo."
+			},
+			{
+				"marker=dangerous": "Sobre el centro del claro flota el cráneo de hueso pálido de una bestia con el hocico largo y estrecho y los dientes al descubierto, visto de frente. Dos grandes cuernos de color marrón oscuro salen de su cabeza hacia ambos lados y se enroscan en espirales cerradas, con pequeñas espinas a lo largo.",
+				"marker=forbidden": "Sobre el centro del claro flota un escudo negro y erizado de púas con forma de cabeza de lobo de orejas puntiagudas, con un resplandor rojo alrededor del borde. En él está el cráneo de hueso pálido de una bestia que gruñe, con ojos rojos brillantes, una grieta oscura por la frente y las fauces muy abiertas, llenas de largos colmillos.",
+				"marker=none&info=yes": "Sobre el centro del claro flota un pequeño rombo naranja con el borde oscuro y una letra i negra."
+			},
+			{
+				"marker=dangerous&info=yes": "Junto a la punta del cuerno derecho hay un pequeño rombo naranja con el borde oscuro y una letra i negra.",
+				"marker=forbidden&info=yes": "En la parte superior derecha del escudo hay un pequeño rombo naranja con el borde oscuro y una letra i negra."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Oscuras nubes de tormenta de color azul cubren la tierra, en capas densas y arremolinadas de azul marino y gris pizarra.",
+			"Finas estrías de lluvia caen a través de ellas, y unas pocas líneas oscuras y tenues en zigzag las cruzan.",
+			"No se ve nada de la tierra que hay debajo.",
+			{
+				"marker=object": "Un signo de interrogación dorado flota sobre las nubes."
+			}
+		]
+	}
+}

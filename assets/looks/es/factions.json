@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Una llama tallada en piedra clara con vetas, sobre un fondo azul vivo.",
+			"Su borde inferior está cortado en una línea irregular, y unos rayos en zigzag corren por debajo y por un lado."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Una llama tallada en piedra clara con vetas, sobre un fondo verde vivo.",
+			"En su centro hay un hueco con forma de planta espinosa, y unas espinas curvas y unos tallos se enroscan alrededor."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Una llama tallada en piedra clara con vetas, sobre un fondo naranja oscuro.",
+			"Tres huecos afilados y estrechos suben desde abajo, el del medio mucho más alto, y debajo se ve la punta de una pirámide de piedra."
+		]
+	}
+}

@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Una runa dentada de color verde lima vivo, con un suave resplandor verde.",
+			"Su parte principal es un anillo grueso y anguloso, abierto abajo a la derecha, con un pequeño rombo separado en el hueco y un gancho curvo y puntiagudo que sube desde la parte superior derecha."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Una runa irregular y erizada de picos, de color azul cielo, con un resplandor azul.",
+			"Puntas en forma de gancho sobresalen por todos los lados, y hay una muesca redonda y profunda en su parte inferior derecha."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Un anillo de azul cobalto intenso con esquinas afiladas, con un resplandor violeta.",
+			"El anillo no llega a cerrarse: a la derecha, sus dos largos extremos puntiagudos se acercan el uno al otro."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Una runa pesada de un rojo vivo con forma de U, con brazos gruesos, dentados y puntiagudos.",
+			"Dos pequeños puntos rojos flotan, uno encima del otro, entre los brazos, y una astilla curva separada queda abajo a la derecha."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Una runa alta de un morado vivo, con dos largas púas que apuntan hacia arriba en la parte superior.",
+			"Abajo se divide en dos puntas, una larga a la izquierda y una corta a la derecha, con un rizo separado en forma de coma entre ellas."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Un anillo anguloso de color plata pálido, abierto por arriba, con un resplandor rosa intenso.",
+			"Termina en punta por abajo, y sus dos extremos afilados se inclinan el uno hacia el otro en la parte superior."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Una runa gruesa y dorada con forma de arco, con un resplandor naranja.",
+			"El lado izquierdo del arco es delgado y puntiagudo, el lado derecho es ancho y curvo, y una pequeña pieza separada queda arriba a la izquierda."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Una runa de blanco helado con puntas afiladas, con un resplandor azul frío.",
+			"Dos largos montantes se estrechan en punta por abajo, y la barra que los une por arriba se hunde en el centro y se eleva en punta en cada extremo."
+		]
+	}
+}

@@ -1,0 +1,235 @@
+{
+	"Ashen Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque medio arruinado con un pequeño asentamiento en un claro arriba a la derecha.",
+			"Los árboles son conos de hojas caídas de color amarillo oliva, y entre ellos se alzan enormes tocones de árbol pálidos y rotos.",
+			"Entre los grupos de árboles, una niebla gris verdosa se arremolina sobre amplios huecos del bosque, y manchas de luz roja y ardiente brillan a través de ella.",
+			"Una gran estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, está en medio del claro, inclinada sobre una hoguera viva.",
+			"Cinco personas rana verdes están de pie alrededor de la hoguera.",
+			"Detrás de la estatua, a la izquierda, hay una herrería de piedra negra con adornos de un naranja vivo.",
+			"Salen llamas de su torre, y la cabeza de un dragón dorado cuelga sobre su puerta.",
+			"A la derecha de la estatua hay un almacén largo de madera con un tejado redondeado rojo.",
+			"Al fondo, entre rocas, hay una charca de agua verde resplandeciente.",
+			"La luz es de un marrón polvoriento, y cae un poco de lluvia."
+		]
+	},
+	"Bay Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre una espesa selva verde en la orilla de un mar azul oscuro.",
+			"La selva está formada por algas gigantes y plantas carnívoras gigantes, que tienen bocas rojas abiertas y tapas a rayas doradas y verdes.",
+			"Una niebla verde azulado oscuro llena amplios huecos en ella.",
+			"Un pequeño asentamiento está en un claro de hierba arriba a la derecha.",
+			"En el claro, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una hoguera viva, y cinco personas rana verdes están de pie alrededor de la hoguera.",
+			"Una charca de agua verde resplandeciente está detrás de la estatua.",
+			"A su derecha hay un almacén largo de madera con un tejado redondeado rojo.",
+			"Debajo del almacén, dos cabañas de madera con tejados rojos se alzan sobre un muelle de madera que avanza sobre una playa de arena y entra en el agua.",
+			"Junto al muelle, un insecto gigante amarillo pardo con patas muy largas y finas está de pie en el mar poco profundo, con ondas alrededor de sus patas.",
+			"Un pequeño jinete con capucha azul va sentado en su lomo, con un barril a cada lado.",
+			"Las esquinas de la vista son oscuras."
+		]
+	},
+	"Calm Settlement Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque verde oscuro con una pequeña aldea en un claro arriba a la derecha.",
+			"Árboles de copa redonda y abetos puntiagudos crecen muy juntos, y una niebla gris azulado flota sobre grandes huecos entre ellos.",
+			"En el centro de la aldea, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una hoguera viva.",
+			"Tres edificios con paredes de piedra blanca y vigas de madera marrón se alzan detrás de ella.",
+			"El de la izquierda es una casa baja con un tejado azul y dos chimeneas.",
+			"El del medio es un molino estrecho, con un piso superior de madera y ruedas de madera en su costado.",
+			"El de la derecha es el más grande, un templo con un tejado azul empinado, una pequeña torre redonda y altas ventanas naranjas resplandecientes.",
+			"Delante del templo hay un tablón de anuncios con estandartes rojos.",
+			"Un almacén largo con un tejado redondeado rojo está en primer plano.",
+			"Aldeanos con sombreros de paja, capas de paja y capuchas verdes están de pie entre los edificios, y uno se inclina sobre un cubo junto a una pequeña charca azul resplandeciente.",
+			"Cae una lluvia ligera."
+		]
+	},
+	"Cat Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque de flores gigantescas rojas y gris pálido, con un pequeño asentamiento en un claro arriba a la derecha.",
+			"Cada flor tiene el tamaño de la copa de un árbol, y una niebla de un azul vivo flota sobre grandes huecos entre ellas.",
+			"En el centro del claro, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una hoguera viva.",
+			"Ocho animales marrón dorado, mitad gato y mitad tiburón, están por todo el asentamiento.",
+			"Tienen el cuerpo y las patas de un gato, una aleta en el lomo y la cola de un tiburón.",
+			"Seis de ellos están reunidos delante de la estatua, alrededor de dos personas con ropa amarilla y capas de paja.",
+			"Uno está en el borde de una charca azul resplandeciente detrás de la estatua, y otro está junto a una gran olla negra que cuelga sobre brasas calientes a la izquierda.",
+			"Un almacén largo con un tejado redondeado rojo está a la derecha.",
+			"Cerca de la olla hay una choza de pesca con un tejado de escamas de pescado azules, y en el extremo derecho hay un pequeño carro bajo un tejado de tela naranja.",
+			"El suelo es azul oscuro y marrón."
+		]
+	},
+	"Cave Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque de roca azul oscuro, con un pequeño asentamiento en un claro arriba a la derecha.",
+			"Los árboles tienen grandes rocas puntiagudas y cubiertas de musgo donde deberían estar sus hojas, así que el bosque parece hileras de pequeñas montañas irregulares.",
+			"Una niebla azul intenso llena grandes huecos entre ellos.",
+			"En el centro del claro hay una gran estatua de piedra verdeazulada de una bestia parecida a una tortuga, vista desde atrás.",
+			"Su caparazón alto y abombado está tallado con nudos y espirales, y dos pedestales de piedra con platos de oro están a su lado.",
+			"Detrás de ella, a la izquierda, hay un almacén largo con un tejado redondeado rojo, y junto a él un carro cubierto con un farol, una jaula de metal y hileras de estacas afiladas.",
+			"A la derecha hay dos edificios de piedra oscura, con tejados azul intenso bordeados de cobre curvo y puntiagudo.",
+			"Uno de ellos tiene una enorme chimenea redonda de cobre, más alta que su tejado.",
+			"Tres personas murciélago con capuchas rojas, con petos de latón, brazos de latón y alas pálidas, están en el claro, y un montón de arcilla naranja está en primer plano."
+		]
+	},
+	"Coral Forest Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque muy colorido de coral y enormes hojas, con un pequeño asentamiento en un claro arriba a la derecha.",
+			"Corales de un rosa intenso, hojas de un verde vivo y violeta, y corales lila pálido con ramas bifurcadas crecen muy juntos.",
+			"Una niebla azul brillante y púrpura flota sobre grandes huecos entre ellos.",
+			"Al fondo del claro, a la derecha, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una hoguera viva.",
+			"A la izquierda hay un almacén largo con un tejado redondeado rojo, junto a una charca de agua verde resplandeciente.",
+			"Delante se alza una gran casa de madera marrón con varias alas, una parte superior ancha y plana y muchas ventanas pequeñas de un amarillo resplandeciente.",
+			"Una choza de pesca con un tejado de escamas de pescado azules y pescados colgados debajo está en el extremo derecho.",
+			"Varios aldeanos están de pie alrededor, y uno con capucha verde está junto a un gran cofre de madera y unas pocas cajas.",
+			"Los bordes de la vista se difuminan en una niebla rosa y violeta."
+		]
+	},
+	"Cursed Royal Woodlands Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque muerto de noche, con un claro oscuro arriba a la derecha.",
+			"Los árboles no tienen hojas, solo troncos retorcidos y desnudos y afiladas púas curvas.",
+			"Una espesa niebla azul con dibujos pálidos como de humo llena grandes huecos entre ellos.",
+			"En el claro se alza una enorme estatua de piedra de una figura con capucha sin ninguna cara visible.",
+			"Gruesos tentáculos salen enroscados de su espalda.",
+			"Delante de ella, un grueso soporte de piedra se divide en brazos curvos que sostienen un gran cuenco de piedra.",
+			"Una bola de luz blanca, rosa y azul arde en el cuenco.",
+			"Un fantasma rojo y resplandeciente con capucha está inclinado hacia delante delante de la estatua, en un charco de luz roja.",
+			"Aldeanos están de pie en semicírculo alrededor del fantasma, la mayoría con los brazos levantados.",
+			"A la izquierda hay una jaula de metal rota con la puerta arrancada, y dos aldeanos y algunos huesos están en el suelo a su lado.",
+			"Uno de los dos brilla en amarillo, y un hacha está junto a ellos.",
+			"En primer plano, a la derecha, hay seis tumbas con losas blancas y lápidas oscuras.",
+			"Tres jaulas más están detrás de las tumbas.",
+			"No hay casas."
+		]
+	},
+	"Default Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque verde oscuro con un pequeño claro arriba a la derecha.",
+			"Árboles de copa redonda y abetos puntiagudos crecen muy juntos, y una niebla gris azulado flota sobre grandes huecos entre ellos.",
+			"En el claro, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una hoguera viva.",
+			"Detrás de ella hay una charca de agua verde resplandeciente entre altas rocas grises.",
+			"A su derecha hay un almacén largo de madera con un tejado redondeado rojo.",
+			"No hay otros edificios.",
+			"Unos pocos aldeanos trabajan alrededor del claro.",
+			"Un humano con una capa de paja recoge grandes setas moteadas a la izquierda.",
+			"En primer plano, un lagarto con un sombrero de paja está de pie entre altas flores azules, y otro lagarto cava en un montón de roca verde pálido con espinas de pescado.",
+			"Un segundo humano está de pie en el centro con los dos brazos levantados.",
+			"Los adoquines de un viejo camino asoman entre la hierba.",
+			"La luz es tenue, y cae una lluvia ligera."
+		]
+	},
+	"Default Skin All DLC": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque verde oscuro con una pequeña aldea en un claro arriba a la derecha.",
+			"Árboles de copa redonda y abetos puntiagudos crecen muy juntos, y una niebla gris azulado flota sobre grandes huecos entre ellos.",
+			"Hay edificios alrededor del borde del claro.",
+			"Al fondo, a la izquierda, hay un almacén largo con un tejado redondeado rojo.",
+			"Junto a él hay un taller de piedra oscura con un tejado azul intenso, bordeado de cobre curvo y puntiagudo.",
+			"A la derecha, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una hoguera viva.",
+			"Debajo de la estatua hay un edificio bajo con tejas azules, una pequeña piscina en su tejado y una cabeza de animal de piedra tallada sobre la piscina.",
+			"Después vienen una cabaña de techo redondo de madera marrón rojiza con barriles a su lado, y un pequeño cobertizo de granja con un tejado verde.",
+			"Un campo cuadrado de cereal alto y dorado ocupa el centro.",
+			"Siete aldeanos están en el claro, uno de cada clase: un humano, un castor, un lagarto, una arpía, un zorro, una rana y un murciélago.",
+			"Cae una lluvia ligera."
+		]
+	},
+	"Industrial Settlement Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque oscuro al anochecer, con una pequeña ciudad de talleres en un claro arriba a la derecha.",
+			"Árboles de copa redonda y abetos puntiagudos crecen muy juntos, y una niebla azul intenso flota sobre grandes huecos entre ellos.",
+			"En el centro de la ciudad hay una gran estatua de piedra verdeazulada de una bestia parecida a una tortuga, vista desde atrás, con un caparazón alto y tallado.",
+			"Detrás de ella, a la izquierda, hay un almacén largo con un tejado redondeado rojo y un edificio de piedra blanca con un tejado rojo.",
+			"A la derecha hay un taller construido con gruesos troncos y una pequeña fábrica con una hilera de ruedas de metal en su tejado.",
+			"Gruesas tuberías azules unen los dos, y un depósito de metal con una cara dorada está delante de la fábrica.",
+			"Tres enormes flores moradas, con colmillos en el centro y tallos azules resplandecientes, crecen sobre los edificios, dos en el almacén y una en la fábrica.",
+			"Dos lagartos con sombreros redondos queman dos de las flores con chorros de fuego.",
+			"Cae una lluvia ligera."
+		]
+	},
+	"Marshlands Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque de setas azules gigantes, con un claro arriba a la derecha.",
+			"Las setas son tan grandes como árboles y están llenas de agujeros redondos y negros.",
+			"Enormes escarabajos con largas alas de color ámbar se posan en muchas de ellas, y entre ellas hay conchas grises de caracol con altas púas.",
+			"Los grandes huecos del bosque son negros, con una red de finos hilos azules sobre un resplandor naranja apagado.",
+			"En el centro del claro hay una criatura muerta gigantesca que parece una ballena.",
+			"Es de color azul pálido, con un ojo blanco, una boca abierta llena de dientes afilados y largas y finas espinas en el lomo.",
+			"Su costado se ha podrido en hebras blancas que se pegan al suelo.",
+			"Un humano y un lagarto están de pie junto a su boca, diminutos a su lado.",
+			"Tres pequeños carros de madera con techos de tela, uno azul, uno rojo y uno morado, están alrededor de la criatura.",
+			"Crecen setas naranjas a la izquierda, y a la derecha un lagarto trabaja en una gran sanguijuela muerta.",
+			"El suelo es pálido y verdeazulado, con manchas de liquen dorado."
+		]
+	},
+	"Paradise Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque de altos abetos verdes, con una aldea concurrida en un claro arriba a la derecha.",
+			"Una niebla gris azulado flota sobre grandes huecos a la izquierda y en primer plano.",
+			"La aldea es luminosa y está cálidamente iluminada, y sus edificios están muy juntos.",
+			"Al fondo hay un almacén largo con un tejado redondeado rojo y un campo de cereal alto y dorado.",
+			"A la derecha del campo, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una gran hoguera amarilla.",
+			"En el centro hay un mercado con dos puestos de tejado rojo y toldos de tela, y junto a él un tablón de anuncios con estandartes rojos.",
+			"Alrededor del mercado se alzan una casa larga con un tejado morado y dorado y vidrieras, una casa redonda de troncos con un tocón de árbol encima y una casa blanca con un tejado azul.",
+			"Un pozo con un tejado de un rojo vivo está en primer plano.",
+			"Humanos, lagartos, arpías, un castor y un zorro están de pie alrededor de la aldea, y una máquina de metal azul con forma de persona está junto al cereal.",
+			"Cerca del pozo, un animal mitad gato y mitad tiburón está frente a una pequeña persona ornitorrinco con capucha azul."
+		]
+	},
+	"Poro Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque de bambú de un verde vivo con una pequeña granja en un claro arriba a la derecha.",
+			"El bambú tiene hojas caídas y plumosas, y una niebla verde azulado flota sobre grandes huecos del bosque.",
+			"Al fondo del claro, a la izquierda, una estatua de piedra verdeazulada de una bestia, mitad tortuga y mitad dragón, se inclina sobre una hoguera viva.",
+			"A su derecha hay barriles de agua azul resplandeciente y un almacén largo de madera con un tejado redondeado rojo.",
+			"En primer plano hay un campo cuadrado de cereal dorado y un pequeño cobertizo de granja con un tejado verde.",
+			"A la derecha, un enorme animal peludo está de pie erguido sobre sus cortas patas traseras, en un corral con vallas bajas de madera solo en las esquinas.",
+			"Es tan alto como el almacén y de color azul claro, con el cuerpo de un oso, la barriga amarillo dorado, orejas pequeñas, grandes ojos oscuros y un pico corto y oscuro.",
+			"Un humano con una capa de paja está de pie delante del animal, y un abrevadero de madera con agua de un azul vivo está a su lado.",
+			"Tres personas murciélago con capuchas rojas y alas pálidas están en el claro."
+		]
+	},
+	"Salt Mining Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque muy colorido de coral y enormes hojas, con un campamento minero en un claro arriba a la derecha.",
+			"Corales de un rosa intenso, hojas de un verde vivo y violeta, y corales lila pálido con ramas bifurcadas crecen muy juntos.",
+			"Una niebla azul intenso y púrpura flota sobre grandes huecos entre ellos.",
+			"En el centro del campamento hay una gran estatua de piedra verdeazulada de una bestia parecida a una tortuga, vista desde atrás, con un caparazón alto y tallado y dos platos de oro sobre pedestales a su lado.",
+			"Al fondo, a la izquierda, hay un almacén largo con un tejado redondeado rojo.",
+			"Hay dos minas, una detrás de la estatua y otra a su derecha.",
+			"Cada una es un pequeño cobertizo de troncos con un tejado rojo, conectado a grandes engranajes de metal y tuberías azules, con una vagoneta de mina a su lado.",
+			"Entre las minas hay una herrería hecha de gruesos troncos, con dos tocones de árbol huecos en su tejado.",
+			"Montones de roca gris pálido están en primer plano.",
+			"Una alta máquina de metal azul con forma de persona está a la izquierda, cerca de dos castores con capuchas verdes.",
+			"A la derecha, un humano de amarillo blande un pico junto a un montón de roca."
+		]
+	},
+	"Scarlet Orchard Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque de flores gigantescas rojas y gris pálido, con un claro arriba a la derecha.",
+			"Cada flor tiene el tamaño de la copa de un árbol, y una niebla de un azul vivo flota sobre grandes huecos entre ellas.",
+			"En el centro del claro, el esqueleto de un escorpión gigante está medio enterrado en un montículo de roca negra.",
+			"Un lagarto, un castor y un humano están de pie a su alrededor y cavan.",
+			"Detrás, a la izquierda, hay una pequeña casa de piedra blanca con un tejado azul que se curva hacia abajo en el medio.",
+			"Un gran cráneo de animal cuelga sobre su entrada, y un farol arde junto a los escalones.",
+			"A la derecha hay un carro de tejado rojo cargado de troncos, con hachas fijadas en su parte delantera.",
+			"Un humano de amarillo recoge bayas rojas de unos arbustos verdes y redondos a la izquierda.",
+			"En primer plano hay un montón de roca verde con espinas de pescado.",
+			"El suelo es azul oscuro y marrón, y cae una lluvia ligera."
+		]
+	},
+	"Sealed Forest Skin": {
+		"text": [
+			"Una vista amplia desde muy arriba, sobre un bosque de noche, tan oscuro que gran parte de él es casi negra.",
+			"Los árboles son azul negruzco y resbaladizos.",
+			"Algunos tienen caras con grandes ojos pálidos y bocas abiertas y colgantes, y otros son fauces abiertas llenas de largas púas.",
+			"Flores espinosas de color rojo oscuro crecen entre ellos, y una niebla azul oscuro llena grandes huecos del bosque.",
+			"En un claro arriba a la derecha hay un enorme foso redondo.",
+			"Columnas de piedra azul de seis lados y largas garras azules y curvas se alzan alrededor de su borde, y un anillo de metal marrón anaranjado con puntas en forma de gancho está dentro.",
+			"En lo hondo del foso, algo rojo se ve entre trozos rotos de metal azul.",
+			"Cuatro altas estatuas de figuras con capucha y túnicas negras están alrededor del foso, cada una con un gran anillo de púas doradas detrás de la cabeza.",
+			"Cinco aldeanos están muertos en el suelo, en primer plano.",
+			"A la derecha hay una charca tenue de agua verde resplandeciente.",
+			"Las púas doradas son lo más brillante de la vista.",
+			"No hay casas ni hoguera."
+		]
+	}
+}

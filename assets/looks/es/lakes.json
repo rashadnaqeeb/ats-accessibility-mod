@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Una charca de agua de un verde vivo dentro de un anillo de grandes rocas grises.",
+			"Las rocas tienen alturas desiguales, y en un lado se alza una irregular y puntiaguda, de casi el doble de altura que las demás.",
+			"Remolinos de luz verde más pálida se mueven sobre el agua y tiñen las rocas que la rodean.",
+			"Tres macollas de espadañas crecen en la orilla del agua, con cabezuelas marrones y gruesas, tallos verdeazulados y hojas amarillentas.",
+			"Plantas bajas de hojas verdes crecen por fuera de las rocas."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Una charca pequeña de agua de un verde vivo dentro de un anillo bajo de rocas grises y ásperas.",
+			"El anillo es más bajo por delante y se eleva por detrás hasta una gran roca ancha y llena de bultos.",
+			"Remolinos de luz verde más pálida se mueven sobre el agua, y las piedras junto a ella tienen un tinte verde.",
+			"Dos matas erizadas de hojas verde oscuro, con algo de azul y de naranja, crecen en la orilla del agua."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Una charca de agua de un azul vivo dentro de un anillo de grandes rocas grises.",
+			"Las rocas tienen alturas desiguales, y en un lado se alza una irregular y puntiaguda, de casi el doble de altura que las demás.",
+			"Remolinos de luz azul pálido se mueven sobre el agua y tiñen las rocas que la rodean.",
+			"Tres macollas de espadañas crecen en la orilla del agua, con cabezuelas marrones y gruesas, tallos verdeazulados y hojas amarillentas.",
+			"Plantas bajas de hojas verdes crecen por fuera de las rocas."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Una charca pequeña de agua de un azul vivo dentro de un anillo bajo de grandes rocas gris pardo.",
+			"El anillo es más bajo por delante y se eleva por detrás hasta una gran roca ancha y llena de bultos.",
+			"Remolinos de luz azul más pálida se mueven sobre el agua, y las piedras junto a ella tienen un tinte azul.",
+			"No crece ninguna planta en la charca ni a su alrededor."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Una charca de agua naranja y dorada, resplandeciente, dentro de un anillo de grandes rocas grises.",
+			"Las rocas tienen alturas desiguales, y en un lado se alza una irregular y puntiaguda, de casi el doble de altura que las demás.",
+			"Remolinos amarillo brillante se mueven sobre el agua, y las rocas que la rodean tienen vetas doradas y color óxido.",
+			"Diminutas chispas naranjas suben desde la superficie.",
+			"Tres macollas de espadañas crecen en la orilla del agua, con cabezuelas marrón dorado y gruesas y tallos verdeazulados, y plantas bajas de hojas verdes crecen por fuera de las rocas."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Una charca pequeña de agua naranja y dorada, resplandeciente, dentro de un anillo bajo de rocas grises.",
+			"El anillo es más bajo por delante y se eleva por detrás hasta una gran roca ancha y llena de bultos.",
+			"Remolinos amarillo brillante se mueven sobre el agua, y las piedras junto a ella están manchadas de dorado y naranja.",
+			"Diminutas chispas naranjas suben desde la superficie.",
+			"No crece ninguna planta en la charca ni a su alrededor."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Una charca de agua de un azul vivo dentro de un anillo de grandes rocas grises.",
+			"Las rocas tienen alturas desiguales, y en un lado se alza una irregular y puntiaguda, de casi el doble de altura que las demás.",
+			"Remolinos de luz azul pálido se mueven sobre el agua y tiñen las rocas que la rodean.",
+			"Tres macollas de espadañas crecen en la orilla del agua, con cabezuelas marrones y gruesas, tallos verdeazulados y hojas amarillentas.",
+			"Plantas bajas de hojas verdes crecen por fuera de las rocas."
+		]
+	}
+}

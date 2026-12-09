@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Tiene la cabeza algo girada hacia un lado y lanza una mirada fría de reojo, con el ceño fruncido y los labios apretados."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Mira con gesto severo hacia delante, con la ceja bajada con fuerza sobre su ojo izquierdo azul claro y los labios entreabiertos, como si hablara con dureza."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Grita con enfado, con la boca muy abierta y el ojo izquierdo mirando con furia bajo un ceño muy fruncido."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Mira de reojo con los dientes apretados y a la vista, y toda la cara tensa de ira."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Se ríe a carcajadas, con el ojo izquierdo también cerrado con fuerza y la boca abierta en una sonrisa ancha y llena de alegría."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"Su ojo izquierdo azul claro te mira con calma, y sonríe un poco con los labios cerrados, con aire de saber algo."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Sonríe de forma relajada y amable, con los labios algo entreabiertos."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Tiene la cabeza girada hacia un lado y mira de reojo, con una sonrisa leve y tranquila y una ceja levantada."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Inclina la cabeza y sonríe con calidez, con el ojo izquierdo algo entrecerrado."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Te mira desde debajo del párpado izquierdo bajado, con una sonrisa segura y satisfecha."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"Sonríe radiante de orgullo, con el ojo izquierdo también cerrado y una sonrisa ancha, y pequeñas estrellas doradas brillan alrededor de su cabeza."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Tiene la frente arrugada por la preocupación, el párpado izquierdo caído y las comisuras de la boca hacia abajo."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Tiene un gesto de dolor y arrepentimiento, con las cejas levantadas y juntas y los labios entreabiertos."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Tiene el ojo izquierdo muy abierto bajo una ceja alta, y sonríe con una sorpresa alegre."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Mira fijamente con alarma, con el ojo izquierdo muy abierto, la ceja levantada y los labios entreabiertos."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Tiene la cabeza girada y algo inclinada hacia abajo, y mira hacia abajo, seria y sumida en sus pensamientos."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Tiene la cabeza girada y algo inclinada hacia abajo, y el ojo izquierdo también cerrado, mientras piensa en silencio."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Tiene la cabeza girada y algo inclinada hacia abajo, pero mira hacia arriba bajo una ceja levantada, pensativa y un poco triste."
+		]
+	},
+	"body": {
+		"text": [
+			"Una mujer con una capa rojo vivo, fuerte y erguida, con el cráneo de una bestia a modo de armadura sobre el hombro derecho.",
+			"Su pelo largo y ondulado es azul verdoso, y le cae por debajo de los hombros y le cubre parte de la cara.",
+			"Debajo del pelo, unas cicatrices rojas, ásperas y escamosas rodean su ojo derecho, que está cerrado.",
+			"El cráneo del hombro es enorme y de color azul acero, con cuencas de los ojos negras y redondas y un hocico puntiagudo.",
+			"Entre el cráneo y el cuello lleva un gran collar de plumas, rojo oscuro en las puntas y naranja vivo en la garganta.",
+			"La capa cuelga desde debajo del cráneo hasta por debajo de la cintura y tapa ese brazo.",
+			"En su lado izquierdo lleva una túnica ajustada azul oscuro, de cuero marrón con el borde dorado, y un guante largo marrón, y esa mano está levantada junto a ella, con la palma hacia arriba."
+		]
+	}
+}
