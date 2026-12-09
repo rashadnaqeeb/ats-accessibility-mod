@@ -110,11 +110,7 @@
   "maptools.range.no_resources": "У радіусі дії немає ресурсів",
   "maptools.range.no_deposits": "У радіусі дії немає джерел збору",
   "maptools.range.no_lakes": "У радіусі дії немає рибальських ставків",
-  "maptools.range.houses": {
-    "one": "{count} дім",
-    "few": "{count} доми",
-    "many": "{count} домів"
-  },
+  "maptools.range.housed": "{residents}/{capacity} мешканців",
   "maptools.range.institutions": {
     "one": "{count} службова будівля",
     "few": "{count} службові будівлі",

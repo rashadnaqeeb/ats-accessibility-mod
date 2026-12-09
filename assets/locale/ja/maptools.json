@@ -105,9 +105,7 @@
   "maptools.range.no_resources": "範囲内に資源なし",
   "maptools.range.no_deposits": "範囲内に採集ノードなし",
   "maptools.range.no_lakes": "範囲内に釣り用の池なし",
-  "maptools.range.houses": {
-    "other": "住居 {count}軒"
-  },
+  "maptools.range.housed": "住民 {residents}/{capacity}",
   "maptools.range.institutions": {
     "other": "サービス施設 {count}軒"
   },

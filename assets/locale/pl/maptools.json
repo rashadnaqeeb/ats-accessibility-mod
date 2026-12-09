@@ -110,11 +110,7 @@
   "maptools.range.no_resources": "Brak zasobów w zasięgu",
   "maptools.range.no_deposits": "Brak węzłów zbierackich w zasięgu",
   "maptools.range.no_lakes": "Brak stawów rybnych w zasięgu",
-  "maptools.range.houses": {
-    "one": "{count} dom",
-    "few": "{count} domy",
-    "many": "{count} domów"
-  },
+  "maptools.range.housed": "{residents}/{capacity} mieszkańców",
   "maptools.range.institutions": {
     "one": "{count} budynek usługowy",
     "few": "{count} budynki usługowe",

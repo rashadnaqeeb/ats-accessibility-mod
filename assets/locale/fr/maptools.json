@@ -109,10 +109,7 @@
   "maptools.range.no_resources": "Aucune ressource à portée",
   "maptools.range.no_deposits": "Aucun dépôt de collecte à portée",
   "maptools.range.no_lakes": "Aucun vivier à portée",
-  "maptools.range.houses": {
-    "one": "{count} maison",
-    "other": "{count} maisons"
-  },
+  "maptools.range.housed": "{residents}/{capacity} résidents",
   "maptools.range.institutions": {
     "one": "{count} bâtiment de service",
     "other": "{count} bâtiments de service"

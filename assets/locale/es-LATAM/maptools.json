@@ -107,10 +107,7 @@
   "maptools.range.no_resources": "Sin recursos al alcance",
   "maptools.range.no_deposits": "Sin nodos de recolección al alcance",
   "maptools.range.no_lakes": "Sin estanques de pesca al alcance",
-  "maptools.range.houses": {
-    "one": "{count} casa",
-    "other": "{count} casas"
-  },
+  "maptools.range.housed": "{residents}/{capacity} residentes",
   "maptools.range.institutions": {
     "one": "{count} edificación comunal",
     "other": "{count} edificaciones comunales"

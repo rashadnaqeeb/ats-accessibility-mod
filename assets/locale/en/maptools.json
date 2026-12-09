@@ -132,10 +132,8 @@
 	"maptools.range.no_resources": "No resources in range",
 	"maptools.range.no_deposits": "No gathering nodes in range",
 	"maptools.range.no_lakes": "No fishing ponds in range",
-	"maptools.range.houses": {
-		"one": "{count} house",
-		"other": "{count} houses"
-	},
+	"_maptools.range.housed": "D on a hearth: villagers living in the houses in its range, out of the places those houses have. The hearth's level counts the villagers.",
+	"maptools.range.housed": "{residents}/{capacity} residents",
 	"maptools.range.institutions": {
 		"one": "{count} service building",
 		"other": "{count} service buildings"

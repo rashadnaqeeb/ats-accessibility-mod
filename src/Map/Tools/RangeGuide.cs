@@ -216,15 +216,20 @@ namespace ATSAccessibility.Map.Tools {
 		// ---- hearth ----
 
 		// What counts for the hearth's level: finished houses, institutions and decorations whose
-		// every tile is in its range (the game's Hearth.IsInRange). Decorations as the hearth's
+		// every tile is in its range (the game's Hearth.IsInRange). Houses as the villagers living in
+		// them, which the level counts (HubsController.CountPopulationFor), out of the places they have. Decorations as the hearth's
 		// level counts them: points of each type ("4 Comfort"), a decoration's points its size
 		// (HubsController.CountDecorationsFor); one with no type counts for nothing.
 		private static string HearthText(Hearth hearth) {
 			var service = GameMB.BuildingsService;
-			int houses = 0, institutions = 0;
+			int houses = 0, residents = 0, capacity = 0, institutions = 0;
 			var points = new Dictionary<DecorationTier, int>();
 			foreach (var house in service.Houses.Values)
-				if (house != null && house.IsFinished() && hearth.IsInRange(house)) houses++;
+				if (house != null && house.IsFinished() && hearth.IsInRange(house)) {
+					houses++;
+					residents += house.state.residents.Count;
+					capacity += house.GetHousingPlaces();
+				}
 			foreach (var institution in service.Institutions.Values)
 				if (institution != null && institution.IsFinished() && hearth.IsInRange(institution)) institutions++;
 			foreach (var decoration in service.Decorations.Values) {
@@ -236,7 +241,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (houses == 0 && institutions == 0 && points.Count == 0) return Loc.T("maptools.range.no_buildings");
 
 			var parts = new List<string>(3 + points.Count);
-			if (houses > 0) parts.Add(Localization.Plurals.Text("maptools.range.houses", houses, new { count = houses }));
+			if (houses > 0) parts.Add(Loc.T("maptools.range.housed", new { residents, capacity }));
 			if (institutions > 0) parts.Add(Localization.Plurals.Text("maptools.range.institutions", institutions, new { count = institutions }));
 			var tiers = new List<DecorationTier>(points.Keys);
 			tiers.Sort((x, y) => x.Order.CompareTo(y.Order));

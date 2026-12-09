@@ -515,6 +515,7 @@
   "33b93476cf597a33": "Time",
   "33fb9171095b9b43": "Blueprints, {count} remaining",
   "34ca0e76608842ff": "Group",
+  "34e2bcaaee4c0e64": "{residents}/{capacity} residents",
   "34e47349c14007e7": "{minutes} {seconds}",
   "350f8cbf7387ce3d": "Fulfilling your duties will increase the town's Reputation, unlock new buildings and eventually bring you to victory. You can check both of these stats on the fly by pressing {map} at any time outside these popups, or {anywhere} inside them. For more details, press {next} on the map until you hear {stop}.",
   "3565fcc6c17d4558": "Speech",
@@ -598,10 +599,6 @@
   "3d3b71c5b5a1372a": {
     "one": "{count} Algae",
     "other": "{count} Algae"
-  },
-  "3d5f5bdeed4221bf": {
-    "one": "{count} house",
-    "other": "{count} houses"
   },
   "3db6cdd303b68f98": "Cannot mirror",
   "3dffb66796d6bbd6": "Unpaused",

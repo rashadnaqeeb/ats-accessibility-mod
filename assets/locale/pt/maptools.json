@@ -107,10 +107,7 @@
   "maptools.range.no_resources": "Nenhum recurso no alcance",
   "maptools.range.no_deposits": "Nenhum nó de colheita no alcance",
   "maptools.range.no_lakes": "Nenhuma lagoa de pesca no alcance",
-  "maptools.range.houses": {
-    "one": "{count} casa",
-    "other": "{count} casas"
-  },
+  "maptools.range.housed": "{residents}/{capacity} moradores",
   "maptools.range.institutions": {
     "one": "{count} construção de serviços",
     "other": "{count} construções de serviços"

@@ -104,9 +104,7 @@
   "maptools.range.no_resources": "范围内无资源",
   "maptools.range.no_deposits": "范围内无采集节点",
   "maptools.range.no_lakes": "范围内无捕鱼池塘",
-  "maptools.range.houses": {
-    "other": "{count} 座房屋"
-  },
+  "maptools.range.housed": "居民 {residents}/{capacity}",
   "maptools.range.institutions": {
     "other": "{count} 座服务建筑"
   },

@@ -105,9 +105,7 @@
   "maptools.range.no_resources": "ไม่มีทรัพยากรในระยะ",
   "maptools.range.no_deposits": "ไม่มีโหนดทรัพยากรในระยะ",
   "maptools.range.no_lakes": "ไม่มีบ่อตกปลาในระยะ",
-  "maptools.range.houses": {
-    "other": "บ้าน {count} หลัง"
-  },
+  "maptools.range.housed": "ผู้อยู่อาศัย {residents}/{capacity}",
   "maptools.range.institutions": {
     "other": "สิ่งปลูกสร้างบริการ {count} หลัง"
   },

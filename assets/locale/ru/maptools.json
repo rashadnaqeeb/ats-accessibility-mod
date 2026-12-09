@@ -110,11 +110,7 @@
   "maptools.range.no_resources": "Нет ресурсов в радиусе",
   "maptools.range.no_deposits": "Нет источников ресурсов в радиусе",
   "maptools.range.no_lakes": "Нет рыбных прудов в радиусе",
-  "maptools.range.houses": {
-    "one": "{count} дом",
-    "few": "{count} дома",
-    "many": "{count} домов"
-  },
+  "maptools.range.housed": "{residents}/{capacity} жителей",
   "maptools.range.institutions": {
     "one": "{count} обслуживающее здание",
     "few": "{count} обслуживающих здания",

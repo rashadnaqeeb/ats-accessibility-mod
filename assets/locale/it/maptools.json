@@ -107,10 +107,7 @@
   "maptools.range.no_resources": "Nessuna risorsa nel raggio d'azione",
   "maptools.range.no_deposits": "Nessun nodo di raccolta nel raggio d'azione",
   "maptools.range.no_lakes": "Nessuno stagno per la pesca nel raggio d'azione",
-  "maptools.range.houses": {
-    "one": "{count} casa",
-    "other": "{count} case"
-  },
+  "maptools.range.housed": "{residents}/{capacity} residenti",
   "maptools.range.institutions": {
     "one": "{count} edificio di servizio",
     "other": "{count} edifici di servizio"

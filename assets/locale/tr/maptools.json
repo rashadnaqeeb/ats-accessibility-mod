@@ -105,9 +105,7 @@
   "maptools.range.no_resources": "Menzilde kaynak yok",
   "maptools.range.no_deposits": "Menzilde toplama noktası yok",
   "maptools.range.no_lakes": "Menzilde balıkçı göleti yok",
-  "maptools.range.houses": {
-    "other": "{count} ev"
-  },
+  "maptools.range.housed": "{residents}/{capacity} sakin",
   "maptools.range.institutions": {
     "other": "{count} hizmet binası"
   },

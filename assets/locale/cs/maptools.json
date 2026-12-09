@@ -111,11 +111,7 @@
   "maptools.range.no_resources": "V dosahu nejsou žádné suroviny",
   "maptools.range.no_deposits": "V dosahu nejsou žádné uzly surovin",
   "maptools.range.no_lakes": "V dosahu nejsou žádné rybníčky",
-  "maptools.range.houses": {
-    "one": "{count} dům",
-    "few": "{count} domy",
-    "other": "{count} domů"
-  },
+  "maptools.range.housed": "{residents}/{capacity} obyvatel",
   "maptools.range.institutions": {
     "one": "{count} služební budova",
     "few": "{count} služební budovy",

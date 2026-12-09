@@ -105,9 +105,7 @@
   "maptools.range.no_resources": "範圍內沒有資源",
   "maptools.range.no_deposits": "範圍內沒有採集節點",
   "maptools.range.no_lakes": "範圍內沒有魚池",
-  "maptools.range.houses": {
-    "other": "{count}棟住宅"
-  },
+  "maptools.range.housed": "居民 {residents}/{capacity}",
   "maptools.range.institutions": {
     "other": "{count}棟服務設施"
   },

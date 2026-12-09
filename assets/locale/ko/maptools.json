@@ -105,9 +105,7 @@
   "maptools.range.no_resources": "범위 안에 자원 없음",
   "maptools.range.no_deposits": "범위 안에 채집 노드 없음",
   "maptools.range.no_lakes": "범위 안에 낚시 연못 없음",
-  "maptools.range.houses": {
-    "other": "집 {count}채"
-  },
+  "maptools.range.housed": "주민 {residents}/{capacity}",
   "maptools.range.institutions": {
     "other": "용역 건물 {count}채"
   },

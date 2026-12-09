@@ -108,10 +108,7 @@
   "maptools.range.no_resources": "Keine Ressourcen in Reichweite",
   "maptools.range.no_deposits": "Keine Sammelknoten in Reichweite",
   "maptools.range.no_lakes": "Keine Fischteiche in Reichweite",
-  "maptools.range.houses": {
-    "one": "{count} Haus",
-    "other": "{count} Häuser"
-  },
+  "maptools.range.housed": "{residents}/{capacity} Bewohner",
   "maptools.range.institutions": {
     "one": "{count} Dienstgebäude",
     "other": "{count} Dienstgebäude"
