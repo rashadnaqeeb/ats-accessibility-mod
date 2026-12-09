@@ -4,13 +4,13 @@ This guide walks you through the first tutorial mission using the ATS Accessibil
 
 If you're feeling confused about why certain things are happening, this guide attempts to answer those questions. Skip around using heading navigation if you're already familiar with some concepts.
 
-Before you begin, familiarize yourself with the basic navigation model: Tab moves between the parts of a screen, arrow keys move inside a part, Enter presses what you are on, Space reads its details, and Escape backs out. The question mark at any time gives you a list of available hotkeys for the screen you're on, useful if you're completely lost.
+Before you begin, familiarize yourself with the basic navigation model: Tab moves between the parts of a screen, arrow keys move inside a part, Enter presses what you are on, Space reads its details, and Escape backs out. Shift+/ (question mark) at any time gives you a list of available hotkeys for the screen you're on, useful if you're completely lost.
 
 ## Starting the Tutorial
 
 From the main menu, navigate to Play and press Enter. After loading, an intro sequence plays explaining the game's premise: the world is plagued by the Blightstorm, and you are a viceroy sent to establish settlements for the Scorched Queen.
 
-Once in the tutorial, the game will begin displaying tooltips. With many of these, a limitation of the game is that you cannot press Enter to continue unless the animation is finished (the handwriting sound). The mod says "Continue" when you can. If you want to look around first, press Escape, and press F1 to bring the tooltip back. Fortunately, there are only 6 or so tooltips in the entire tutorial.
+Once in the tutorial, the game will begin displaying its tutorial boxes, which have been rewritten with the mod in mind. If at any point you accidentally close these, or forget what the tutorial wants from you, press F1.
 
 ## Orientation
 
@@ -35,16 +35,16 @@ Key commands for navigation:
 
 ### The Parts Around the Map
 
-The keyboard starts on the map. Press Tab to go through the other parts of the screen:
+The keyboard starts on the map. Press Tab to go through the other parts of the screen, the game HUD:
 
-1. Waiting: pending rewards and other choices. It is only there when something waits.
+1. Waiting: pending rewards and other choices. It is only there when something is collectable.
 2. Build: the building menu.
 3. Status: reputation, impatience, season and more.
 4. Species: your villagers.
 5. Goods: what you have in storage.
 6. Game screens: orders, recipes and others, and when the next rewards and newcomers come.
 
-Some of these are hidden during the tutorial. Press Escape to return to the map. Map keys, such as S and the scanner, only work there.
+Some of these are hidden during the tutorial. Press Escape to return to the map.
 
 ### The Queen's Impatience and Losing
 
@@ -123,7 +123,7 @@ Tip: If you place the building and want to place another of the same type, use s
 
 #### Construction by Villagers
 
-Once placed, villagers without other jobs will automatically collect the required materials (2 Parts from the Main Warehouse) and construct the camp. Unpause if you haven't already and wait for construction to finish. You can press Enter on a building to view its construction status. If the game refuses, close the last tutorial tooltip first: the game opens no building panels while one is up.
+Once placed, villagers without other jobs will automatically collect the required materials (2 Parts from the Main Warehouse) and construct the camp. Unpause if you haven't already and wait for construction to finish. You can press I on a building to view its construction status.
 
 The mod will announce when the building is complete.
 
@@ -167,7 +167,7 @@ Tip: all stat keys, S, V, T, and O, can be accessed from inside menus (simply pr
 
 Press Tab until Build, type "wood," select Woodcutters' Camp, and place a second one. Assign workers to both camps.
 
-Press O periodically to check your Order progress. When both objectives show as complete, the Order is ready to deliver. The mod will announce this, but there is a delay (this is a game design).
+Press O periodically to check your Order progress. When both objectives show as complete, the Order is ready to deliver. The mod will announce the completion status, as well. To review mod announcements, use Alt+Up and Down arrows.
 
 ### Delivering Your First Order
 
@@ -327,7 +327,7 @@ The Crude Workstation can produce:
 * Bricks (from Clay or Stone)
 * Pipes (from Copper Bars or Crystalized Dew)
 
-Many recipes have swappable ingredients. Press Right on a recipe to open it. An ingredient names the goods it may use, and says how many others are switched off. Press Enter on it to hear all of them, and Enter on each one to allow or forbid it. You can use any combination, for example both Clay and Stone for Bricks, and your workers will use whatever happens to be available.
+Many recipes have swappable ingredients. Press Right on a recipe to open it. An ingredient names the goods it may use, and says how many others are switched off. Press Enter on it to hear all of them, and Enter on each one to allow or forbid it. You can use any combination, for example both Clay and Stone for Bricks, and your workers will use whatever happens to be available. You can also adjust the priorities in which the ingredients are used, and in which the recipes are worked on, but I'll leave you to mess with that some other time.
 
 Enable the recipes you want by pressing Enter to toggle them on. Make sure you enable ingredients you actually have.
 
@@ -363,13 +363,9 @@ Navigate to the Ancient Shrine using arrow keys or the scanner (Glade Events and
 
 Glade Events have multiple sections that you navigate with Tab:
 
-#### Phase A: Before Investigation
-
-Sections available:
-
 * **Threats**: What the event does now (as long as it is on the map), and what it does next and when.
 * **Decision**: If multiple options exist, choose one with Enter. This determines required goods and effects. The tutorial only has one decision, so this section is called Requirements instead.
-* **Requirements**: Goods needed, and the working effects (during investigation). Press Enter on a good with alternatives to choose another.
+* **Requirements**: Goods needed, and the working effects (things that'll happen during investigation). Press Enter on a good with alternatives to choose another.
 * **Rewards**: What you receive upon completion.
 * **Workers**: The event needs at least one worker before it can start.
 * **The start button**: Press Enter to begin. If something is missing, it says what.
@@ -378,7 +374,7 @@ Sections available:
 
 Glade Events have threat timers (active effects) that start when you open the Glade—not when you interact with the event. The tutorial's Ancient Shrine has a short threat timer you cannot beat, demonstrating how threats work.
 
-The threat here: after the timer expires, 3 random villagers die to magic missiles. This is unavoidable in the tutorial.
+The threat here: after the timer expires, 3 random villagers die to magic missiles. This is unavoidable in the tutorial. In a regular game, the goal would be to complete the event before this timer goes off, thus avoiding the negative effects.
 
 #### Swapping Required Goods
 
@@ -388,14 +384,7 @@ The Ancient Shrine requires Scrolls, which you don't have. Navigate to Requireme
 
 Assign workers in the Workers section—more workers means faster completion. Then navigate to the start button and press Enter.
 
-#### Phase B: During Investigation
-
-Sections change to:
-
-* **Threats**: Effects still active, and the next threat
-* **Requirements**: Delivery progress for required goods, time remaining and progress
-* **Workers**: Manage worker assignments
-* **Cancel**: Hold Enter to stop the investigation
+Once started, Requirements shows delivery progress for the required goods, and the start button becomes Cancel. Hold Enter on it to stop the investigation.
 
 Workers will fetch the required goods from your Warehouse and begin working the event.
 
@@ -405,7 +394,7 @@ The mod warns you 30 seconds before a threat strikes. When the threat timer expi
 
 With workers assigned and goods delivered, the investigation should complete before the second timer expires.
 
-#### Phase C: Completion
+#### Completion
 
 When investigation finishes, the Goods to collect section shows goods remaining for pickup. Workers will automatically collect the rewards (the Ancient Tablet) and return them to storage.
 
@@ -452,4 +441,4 @@ You learned:
 * **Recipes**: Can have swappable ingredients, have efficiency ratings
 * **Seasons**: Storm reduces Resolve, prepare accordingly
 * **Cornerstones**: Yearly perks from "Waiting", adapt to options given
-* **Glade Events**: Multi-phase interactions with threats, requirements, and rewards
+* **Glade Events**: Interactions with threats, requirements, and rewards
