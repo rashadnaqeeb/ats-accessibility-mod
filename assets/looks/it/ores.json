@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Un basso cumulo di massi scuri, alcuni quasi neri e altri di un grigio-verde opaco.",
+			"I massi neri sono il carbone. Sono lucidi e ondulati, e brillano di blu scuro dove prendono la luce.",
+			"I massi grigio-verdi sono roccia comune, arrotondati, con linee più scure che li attraversano.",
+			"Alcune pietre strette e appuntite di entrambi i tipi stanno in piedi nel cumulo."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Un basso cumulo di massi, in parte di pietra blu scuro e in parte di rame arancione vivo.",
+			"Il rame copre la parte alta dei massi più grandi, ondulato e lucido, con fasce di pietra scura che si vedono più in basso.",
+			"Tra i massi si alzano grossi cristalli appuntiti di rame puro, alcuni striati di verderame.",
+			"Pietre blu più piccole e comuni riempiono gli spazi e stanno lungo il bordo."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Un basso cumulo di massi, in parte di pietra blu scuro e in parte di sale bianco.",
+			"Il sale copre la parte alta dei massi più grandi, bianco gessoso con ombre grigie e deboli venature gialle, e fasce blu scuro di pietra si vedono più in basso.",
+			"Tra i massi si alzano grossi cristalli lisci e appuntiti di sale bianco.",
+			"Pietre blu più piccole e comuni riempiono gli spazi e stanno lungo il bordo."
+		]
+	}
+}

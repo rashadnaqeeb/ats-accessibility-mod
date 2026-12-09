@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Una pozza d'acqua verde vivo all'interno di un anello di massi grigi.",
+			"Le rocce hanno altezze irregolari, e su un lato una roccia aguzza e frastagliata si alza fino a circa il doppio delle altre.",
+			"Riflessi di luce verde più chiaro si muovono sull'acqua e colorano le rocce intorno.",
+			"Tre ciuffi di tife crescono sul bordo dell'acqua, con spighe spesse marroni, steli verde-azzurri e foglie ingiallite.",
+			"Piante basse a foglia verde crescono lungo l'esterno delle rocce."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Una piccola pozza d'acqua verde vivo all'interno di un basso anello di rocce grigie e ruvide.",
+			"L'anello è più basso sul davanti e sale fino a un unico masso largo e bitorzoluto sul retro.",
+			"Riflessi di luce verde più chiaro si muovono sull'acqua, e le pietre accanto hanno una sfumatura verde.",
+			"Due ciuffi spinosi di foglie verde scuro, con un po' di blu e di arancione, crescono sul bordo dell'acqua."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Una pozza d'acqua blu vivo all'interno di un anello di massi grigi.",
+			"Le rocce hanno altezze irregolari, e su un lato una roccia aguzza e frastagliata si alza fino a circa il doppio delle altre.",
+			"Riflessi di luce azzurro chiaro si muovono sull'acqua e colorano le rocce intorno.",
+			"Tre ciuffi di tife crescono sul bordo dell'acqua, con spighe spesse marroni, steli verde-azzurri e foglie ingiallite.",
+			"Piante basse a foglia verde crescono lungo l'esterno delle rocce."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Una piccola pozza d'acqua blu vivo all'interno di un basso anello di massi grigio-marroni.",
+			"L'anello è più basso sul davanti e sale fino a un unico masso largo e bitorzoluto sul retro.",
+			"Riflessi di luce azzurro più chiaro si muovono sull'acqua, e le pietre accanto hanno una sfumatura blu.",
+			"Nessuna pianta cresce nella pozza o intorno."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Una pozza d'acqua arancione e oro luminosa all'interno di un anello di massi grigi.",
+			"Le rocce hanno altezze irregolari, e su un lato una roccia aguzza e frastagliata si alza fino a circa il doppio delle altre.",
+			"Riflessi di un giallo vivo si muovono sull'acqua, e le rocce intorno sono striate di oro e ruggine.",
+			"Minuscole scintille arancioni salgono dalla superficie.",
+			"Tre ciuffi di tife crescono sul bordo dell'acqua, con spighe spesse marrone dorato e steli verde-azzurri, e piante basse a foglia verde crescono lungo l'esterno delle rocce."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Una piccola pozza d'acqua arancione e oro luminosa all'interno di un basso anello di rocce grigie.",
+			"L'anello è più basso sul davanti e sale fino a un unico masso largo e bitorzoluto sul retro.",
+			"Riflessi di un giallo vivo si muovono sull'acqua, e le pietre accanto sono macchiate di oro e arancione.",
+			"Minuscole scintille arancioni salgono dalla superficie.",
+			"Nessuna pianta cresce nella pozza o intorno."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Una pozza d'acqua blu vivo all'interno di un anello di massi grigi.",
+			"Le rocce hanno altezze irregolari, e su un lato una roccia aguzza e frastagliata si alza fino a circa il doppio delle altre.",
+			"Riflessi di luce azzurro chiaro si muovono sull'acqua e colorano le rocce intorno.",
+			"Tre ciuffi di tife crescono sul bordo dell'acqua, con spighe spesse marroni, steli verde-azzurri e foglie ingiallite.",
+			"Piante basse a foglia verde crescono lungo l'esterno delle rocce."
+		]
+	}
+}

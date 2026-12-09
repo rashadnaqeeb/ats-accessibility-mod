@@ -1,0 +1,190 @@
+{
+	"Ancient Artifact": {
+		"text": [
+			"Sull'angolo interno del tavolo di destra c'è un manufatto antico, un ovale spesso e piatto di oro opaco, appuntito a entrambe le estremità.",
+			"Al centro è incastonata una gemma lunga, lucida, blu intenso, della stessa forma."
+		]
+	},
+	"Board Game": {
+		"text": [
+			"Vicino all'estremità interna del tavolo di destra c'è un grande pezzo di un gioco da tavolo, scolpito in blu-grigio.",
+			"È un uomo tozzo e accigliato con il cappuccio, con lunghi baffi cadenti e una barba che gli arriva al petto, che tiene un piccone di traverso sul corpo."
+		]
+	},
+	"Domesticated Sea Tiger": {
+		"text": [
+			"Davanti al fuoco una tigre di mare dorme profondamente, così grande che riempie lo spazio tra i tavoli.",
+			"Il pelo ispido è verde mare chiaro con strisce blu scuro, il mento è appoggiato accanto a una grossa zampa con artigli neri, e il corpo si restringe in una spessa coda che finisce in una pinna biforcuta."
+		]
+	},
+	"Dueling Umbrella": {
+		"text": [
+			"Sul muro di destra un ombrello da duello è appeso con la punta verso il basso, montato su una targa di legno.",
+			"Ha un'impugnatura a uncino d'oro, un'ampia guardia d'oro con una gemma blu, e una copertura blu arrotolata stretta, tenuta da un fermaglio rotondo d'oro e terminante in una punta di acciaio."
+		]
+	},
+	"Empty room": {
+		"text": [
+			"Una stanza soleggiata costruita con vecchie travi spesse, con un camino di pietra al centro del muro di fondo, una finestra a sinistra e due grandi tavoli in primo piano.",
+			"Pesanti travi corrono lungo il soffitto basso da davanti a dietro e poggiano su mensole di legno scolpito in alto sul muro di fondo.",
+			"I muri sono di intonaco color crema, tra pali di legno molto spessi e curvi.",
+			"Nel muro di sinistra una piccola finestra ad arco è aperta su un cielo azzurro chiaro, con piante verdi che pendono sul suo davanzale, e la luce del sole cade attraverso di essa sulle assi del pavimento.",
+			"Il camino è di pietra grigio scuro, e la sua canna fumaria si restringe verso il soffitto.",
+			"Un fuoco arde vivace sotto un arco tondo, colorando le pietre di rosso e arancione, e tronchi spaccati sono accatastati alla sua sinistra.",
+			"Due occhi severi e obliqui con sopracciglia piumate sono scolpiti nella pietra sopra l'arco.",
+			"A destra del camino c'è un robusto armadio giallo-marrone, aperto davanti, con due colonne di ripiani.",
+			"Più vicini a te ci sono i due pesanti tavoli di assi scure e lucide, uno a sinistra e uno a destra, con un ampio spazio in mezzo che porta al fuoco."
+		]
+	},
+	"Fishman Skull": {
+		"text": [
+			"Sul ripiano in basso a destra dell'armadio c'è un teschio di uomo pesce.",
+			"È liscio, a cupola e bianco sporco, con una grande orbita rotonda e ampie mascelle piene di zanne storte."
+		]
+	},
+	"Ibex Rug": {
+		"text": [
+			"Un grande tappeto rotondo rosso e oro si trova tra i due tavoli, davanti al camino.",
+			"Al suo centro c'è un piccolo sole scuro con raggi dorati ondulati e file di piccole stelle, e un'ampia fascia di motivi angolari corre intorno al bordo."
+		]
+	},
+	"Inscribed Slab": {
+		"text": [
+			"Una lastra rotta di pietra blu-grigio si trova vicino al lato anteriore del tavolo di destra.",
+			"I suoi bordi sono scheggiati e dentellati, e la faccia superiore è coperta di cerchi scolpiti, ciascuno circondato o riempito da minuscoli segni illeggibili."
+		]
+	},
+	"Landscape Painting": {
+		"text": [
+			"Un ampio dipinto di paesaggio in una cornice di legno dorato è appeso al muro di fondo, dal lato verso la finestra.",
+			"Mostra un ruscello chiaro che scorre oltre dei massi in una pozza verde sotto un cielo nero, con una foresta scura sulla riva lontana e un vecchio albero contorto a destra."
+		]
+	},
+	"Marshglow Fungite": {
+		"text": [
+			"Sotto le travi del soffitto, subito a destra della canna fumaria, pende della marshglow fungite, in ciuffi ispidi con le punte arricciate.",
+			"Un ciuffo è verde scuro e gli altri sono blu vivo, e piccoli funghi blu crescono intorno."
+		]
+	},
+	"Mole Trophy": {
+		"text": [
+			"Sulla canna fumaria è appesa la testa di una talpa, montata in una cornice di legno a punta, a forma di goccia.",
+			"Placche di pelle blu vivo le coprono la fronte, i piccoli occhi rossi sono torvi e le mascelle sono spalancate, e mostrano una bocca rossa nervata piena di zanne bianche."
+		]
+	},
+	"Painting of the Ancient Hearth": {
+		"text": [
+			"Vicino al lato sinistro della canna fumaria è appeso un piccolo dipinto verticale in una cornice dorata, che mostra un focolare antico.",
+			"Nel dipinto, una figura con una veste scura con il cappuccio sta in piedi con un libro aperto davanti a un gigantesco drago di pietra con corna e zanne, in una valle nebbiosa blu e verde.",
+			"Il corpo del drago si curva sopra la testa in un alto arco di pietra."
+		]
+	},
+	"Plate of Food": {
+		"text": [
+			"Una larga ciotola verde acqua colma di cibo sta al centro del tavolo di destra.",
+			"Frutti rotondi arancioni e rossi con foglie verde vivo sono ammucchiati dietro a uva verde e rosso scuro, accanto a una pagnotta rotonda dorata con una croce incisa nella crosta."
+		]
+	},
+	"Reefbloom": {
+		"text": [
+			"Un enorme fascio ispido di reefbloom pende dal soffitto vicino alla finestra, con foglie verde scuro che diventano verde lime in basso.",
+			"Spessi rami rosa, biforcuti e con la punta arancione, sporgono tra le foglie, e due mazzi più piccoli e più scuri pendono dietro, punteggiati di viola."
+		]
+	},
+	"Rosevine": {
+		"text": [
+			"Spessi grappoli di rosevine, con foglie verdi e blu, pendono dalle travi del soffitto a destra.",
+			"Tre enormi fiori rosso vivo ricadono da essi, con petali a punta e centri scuri punteggiati di oro chiaro."
+		]
+	},
+	"Sparkdew Crystal": {
+		"text": [
+			"Sul ripiano in basso a sinistra dell'armadio c'è un cristallo di Scintilgiada, un grezzo blocco di pietra blu scuro.",
+			"Un lato è tagliato per mostrare una faccia liscia turchese vivo."
+		]
+	},
+	"Storm Orb": {
+		"text": [
+			"All'estremità esterna del tavolo di destra c'è una sfera della tempesta, un grosso globo di vetro pieno di luce blu vivo.",
+			"Al suo interno, sottili fulmini bianchi guizzano intorno a una piuma blu scuro, e il sostegno dorato ha la forma di un uccello con una lunga cresta rivolta all'indietro, con l'ala avvolta intorno al vetro."
+		]
+	},
+	"The Sparkcaster": {
+		"text": [
+			"Un'arma grande e pesante di acciaio blu, ottone e legno lucido, lo Sparkcaster, è appoggiata di traverso in cima all'armadio.",
+			"Tre canne sono fissate insieme sul davanti, un grosso tamburo rotondo sta sotto la parte centrale, e un tubo flessibile scanalato si curva dal tamburo fino al calcio di legno."
+		]
+	},
+	"Trade Contract": {
+		"text": [
+			"Vicino al bordo anteriore del tavolo di destra c'è un contratto commerciale, alcuni fogli ripiegati di pergamena ingiallita, il primo chiuso con un sigillo rotondo di ceralacca rosso vivo."
+		]
+	},
+	"Uniform 0 - Standard Uniform": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo impermeabile giallo senape, con rifiniture di bronzo sui larghi risvolti, grandi polsini rivoltati e una semplice cintura scura.",
+			"Il cappuccio a punta è alzato, e al suo interno c'è solo ombra nera."
+		]
+	},
+	"Uniform 1 - Settler's Mask": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo impermeabile giallo con un cappuccio a punta, una cintura scura e rifiniture di bronzo sui larghi risvolti.",
+			"Dentro il cappuccio c'è una maschera da colono, bianca semplice, con una cresta aguzza al posto del naso, senza bocca e con due fessure scure al posto degli occhi."
+		]
+	},
+	"Uniform 2 - Pioneer's Mantle": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo cappotto giallo con la cintura e rifiniture di bronzo, e una maschera chiara dal naso aguzzo dentro il cappuccio a punta.",
+			"Sulle spalle c'è un mantello da pioniere, una corta cappa di stoffa blu intenso con un colletto rigido e un bordo argentato decorato."
+		]
+	},
+	"Uniform 3 - Veteran's Shoulder Guard": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo cappotto giallo con la cintura, larghi risvolti rifiniti di bronzo e un cappuccio a punta.",
+			"Dentro il cappuccio c'è una maschera chiara con un naso aguzzo e fessure scure per gli occhi, e una corta mantellina blu bordata d'argento copre le spalle.",
+			"Sopra la mantellina, su una spalla, c'è una protezione da veterano fatta di due piastre blu curve e sovrapposte, incise con anelli e bordate d'argento."
+		]
+	},
+	"Uniform 4 - Viceroy's Cape": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo cappotto giallo con il cappuccio, con rifiniture di bronzo e una cintura scura, e una maschera bianca senza tratti dentro il cappuccio.",
+			"Una corta mantellina blu bordata d'argento copre le spalle, con una pesante armatura blu su una di esse.",
+			"Dall'altra spalla pende la cappa del Viceré, blu intenso, che cade in spesse pieghe quasi fino all'orlo del cappotto."
+		]
+	},
+	"Uniform 5 - Decorated Belt": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo cappotto giallo con un cappuccio a punta, e una maschera chiara senza tratti dentro il cappuccio.",
+			"Una corta mantellina blu bordata d'argento copre le spalle, con un'armatura blu a strati su una di esse e una lunga cappa blu che pende dall'altra.",
+			"Un'ampia cintura blu corre in diagonale sul petto, fissata con un grande disco d'argento."
+		]
+	},
+	"Uniform 6 - Royal Visage": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo cappotto giallo con il cappuccio sotto una mantellina blu, con un'armatura blu su una spalla e una lunga cappa blu che pende dall'altra.",
+			"Una cintura blu con un disco d'argento attraversa il petto.",
+			"Dentro il cappuccio c'è una maschera bianca, il volto reale, con gli occhi contornati d'oro, una stella rossa e oro in mezzo e altro rosso e oro che si arriccia lungo la guancia."
+		]
+	},
+	"Uniform 7 - Stornshorud Attire": {
+		"text": [
+			"Dietro il tavolo di destra, su una base di legno da esposizione, sta la tenuta Stormshroud, un lungo cappotto grigio argento con la cintura e un cappuccio a punta, bordato d'oro vivo.",
+			"Dentro il cappuccio c'è una maschera bianca segnata da una stella rossa e oro.",
+			"Sopra il cappotto ci sono una mantellina blu, un'armatura blu a strati su una spalla, una lunga cappa blu che pende dall'altra e una cintura blu in diagonale con un grande disco d'argento."
+		]
+	},
+	"Uniform 8 - Crimson Cloak": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo cappotto grigio argento con il cappuccio, rifinito d'oro, con una maschera bianca che ha una stella rossa e oro tra gli occhi.",
+			"Una mantellina blu copre le spalle, e una cintura blu con un disco d'argento attraversa il petto.",
+			"Una spalla ha un'armatura di piastre blu bordate d'argento, e dall'altra pende un mantello rosso vivo, ricamato in oro sbiadito con un grande stemma e rametti ricurvi con foglie."
+		]
+	},
+	"Uniform 9 - Queen's Hand Pauldron": {
+		"text": [
+			"Dietro il tavolo di destra, una divisa sta su una base di legno da esposizione: un lungo cappotto grigio argento con il cappuccio, rifinito d'oro, e una maschera bianca con una stella rossa e oro tra gli occhi.",
+			"Su una spalla c'è la spallina della Mano della Regina, un teschio di acciaio scuro con orbite vuote e mascelle ad uncino, con un folto ciuffo di piume rosse e arancioni che si alza dietro.",
+			"Un mantello rosso vivo ricamato d'oro pende da sotto il teschio, una cintura blu con un disco d'argento attraversa il petto e un'armatura blu a strati copre l'altra spalla."
+		]
+	}
+}

@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"Il volto di una donna con il cappuccio, visto di fronte, per metà bello e per metà deforme.",
+			"La metà sinistra ha la pelle liscia e chiara, una guancia rosa e un occhio blu-viola bordato di rosso, con onde di capelli color rame accanto.",
+			"A destra, la carne è blu-grigia e contorta.",
+			"Un occhio gonfio senza palpebre sporge da essa su un grosso stelo rugoso, bianco giallastro con una piccola pupilla rossa.",
+			"Sotto quell'occhio, una fila di denti sottili e aguzzi come aghi spacca la guancia.",
+			"Il labbro superiore è rosso e il labbro inferiore è di un blu lucido, e la bocca è tirata di traverso verso il lato contorto.",
+			"Indossa un cappuccio viola opaco, e un tentacolo azzurro chiaro si arriccia vicino alla spalla."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Un volto con un cappuccio blu, visto molto da vicino, con una maschera di metallo sul naso e sulla bocca, che guarda di lato verso chi osserva.",
+			"Il cappuccio ha un bordo dorato, tagliato in profonde curve che si incontrano in una punta aguzza accanto all'occhio.",
+			"Il volto ha forma umana, con pelle liscia grigio-viola e una pesante arcata sopraccigliare scura.",
+			"Si vede un solo occhio, rosso vivo con un bordo nero, e il suo sguardo è freddo e attento.",
+			"La maschera è di metallo scuro e a forma di cuneo, con una cresta aguzza lungo il davanti, e due lunghe zanne d'acciaio pendono dal suo bordo inferiore.",
+			"Capelli blu lucidi cadono sulla fronte e pendono in riccioli accanto alla maschera."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Un pipistrello con un volto quasi umano, con un cappuccio blu e una maschera di metallo, con lunghe braccia spalancate davanti a un cielo rosso e tempestoso.",
+			"Il pipistrello è a sinistra e guarda di lato verso chi osserva.",
+			"La pelle è grigio-viola, e l'unico occhio che si vede è rosso vivo.",
+			"La maschera appuntita copre il naso e la bocca e ha due lunghe zanne.",
+			"Il cappuccio è bordato d'oro, con un becco curvo dorato sopra la fronte.",
+			"Un grande orecchio, grigio fuori e rosso dentro, si alza accanto al cappuccio, e ciuffi di capelli blu sventolano al vento.",
+			"Un'armatura dorata copre il petto, con una sfera arancio-rossa luminosa incastonata al centro.",
+			"Le braccia sono nude e grigio chiaro, e pelle d'ala rosso scuro pende da quello che si alza verso destra."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"Il volto di un vecchio castoro sotto un cappuccio verde scuro, visto molto da vicino.",
+			"La pelle è marrone rossiccia e piena di rughe profonde, con borse sotto i piccoli occhi scuri e semichiusi.",
+			"Le folte sopracciglia sono aggrottate in modo irregolare, e questo gli dà un'aria dubbiosa.",
+			"Al centro del volto c'è un grande naso rotondo e lucido blu-nero.",
+			"Dei folti baffi bianchi si allargano da entrambi i lati, con un'estremità arricciata verso l'alto.",
+			"Sotto i baffi ci sono un labbro inferiore scuro e una barba bianca e piena.",
+			"Tiene nell'angolo della bocca il sottile cannello giallo di una pipa."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Un vecchio castoro con un grande cappuccio verde scuro, che fuma una pipa in una luce blu fioca.",
+			"Il castoro è a sinistra, con la testa inclinata da un lato, e guarda con sospetto chi osserva.",
+			"Il volto è marrone rossiccio e rugoso, con piccoli occhi socchiusi sotto folte sopracciglia, e un naso rotondo e lucido blu-nero.",
+			"Ha dei larghi baffi bianchi, arricciati a un'estremità, e una barba bianca e piena.",
+			"A destra del volto, la spessa mano marrone tiene la pipa.",
+			"La pipa ha un grosso fornello di legno giallo e un lungo cannello che arriva all'angolo della bocca.",
+			"Una luce calda cade sulle guance e sulle nocche, e il lato destro dell'immagine sfuma nel nero."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"Il volto di un enorme insetto, visto di fronte, coperto da un duro guscio lucido color marrone chiaro, con occhi rosso vivo.",
+			"Il guscio è largo in alto e si restringe in un muso smussato in basso.",
+			"Ogni lato sale in una alta punta in alto, e tra le punte c'è una profonda tacca, riempita di carne rosso scuro e macchiata.",
+			"Gli occhi hanno pupille a fessura e sono inclinati verso il muso, così il volto sembra arrabbiato.",
+			"Due grandi pinze nere e curve pendono sotto le guance, e le loro punte si incrociano sotto il mento.",
+			"Un grosso corpo marrone e a creste si vede nell'ombra dietro."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"Il volto di una volpe, visto molto da vicino e di fronte, con occhi blu luminosi senza pupille.",
+			"Il pelo è giallo oro al centro e arancione intenso sulle guance, e sulla fronte cresce in ciuffi a forma di foglia.",
+			"Una parte del volto è fatta di legno.",
+			"Sotto l'occhio a destra, la pelle è nera corteccia rugosa, e una radice grigia sale sulla fronte sopra.",
+			"Il naso è verde acqua scuro, con luce blu dentro le narici.",
+			"Sotto il naso, la bocca è rivolta verso il basso con aria truce, con piccoli denti ai lati.",
+			"Uncini grigi e spinosi si arricciano fuori dalla mascella e dalle orecchie."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"La testa e le spalle di una volpe, rivolta dritta davanti a sé, con occhi blu luminosi, in una foresta blu scuro.",
+			"Pelo arancione e oro sporge in punte tutt'intorno al volto, con ciuffi a forma di foglia sopra le sopracciglia.",
+			"Sotto l'occhio a destra, la pelle è nera corteccia rugosa, e una radice contorta sale sulla fronte sopra.",
+			"Una luce blu brilla nelle narici, e la bocca sotto è rivolta verso il basso con aria truce.",
+			"Uncini scuri e viticci si arricciano fuori dalle guance.",
+			"Sotto il mento c'è una chiazza di pelo chiaro, e da ogni spalla un grande corno grigio a creste si curva verso l'esterno fino a una punta.",
+			"Dietro la volpe, da entrambi i lati, tronchi d'albero storti sfumano nella nebbia blu."
+		]
+	},
+	"Frog": {
+		"text": [
+			"La testa e la spalla di una grande rana verde, vista da vicino e di lato, rivolta a destra.",
+			"Sembra calma e molto soddisfatta di sé.",
+			"L'occhio è rosso-arancione con una pupilla scura, incassato in pieghe di pelle blu-nere.",
+			"Da sopra l'occhio un grosso corno punta dritto all'indietro, verde alla base, poi giallo, poi arancione, e la punta rossa di un secondo corno si vede dietro.",
+			"La lunga bocca si curva in un leggero sorriso, aperta appena abbastanza da mostrare il rosso all'interno.",
+			"Sotto la bocca, un'enorme gola chiara pende in molte pesanti pieghe.",
+			"La spalla sotto è verde vivo con macchie più scure.",
+			"Lo sfondo è color crema, semplice."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Un'enorme rana con le corna sotto una forte pioggia, vista di lato, con montagne grigie dietro di lei.",
+			"La rana è a sinistra, rivolta a destra, con il mento sollevato e un'espressione calma e fiera.",
+			"Le corna puntano all'indietro da sopra gli occhi, verdi alla base, poi gialle, arancioni e rosse.",
+			"L'occhio è rosso vivo, con palpebre scure e rugose, e la lunga bocca chiara si curva in un debole sorriso compiaciuto.",
+			"Sotto la bocca, la gola bianca pende in spesse pieghe, fino a una spalla verde macchiata con grandi muscoli.",
+			"L'ampia schiena è blu ardesia.",
+			"Strisce di pioggia attraversano un cielo blu intenso, e le montagne frastagliate a destra sfumano nell'ombra."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"Il volto di una giovane donna con la pelle azzurro cielo, visto molto da vicino, che guarda in basso con occhi color ambra.",
+			"Ha un'aria distante e un po' triste.",
+			"La pelle intorno ai occhi è nera, e una fascia di piume bianche e scomposte corre sotto e attraverso la base del naso.",
+			"Piume più piccole stanno piatte sulla fronte e sulle guance.",
+			"La punta del naso è marrone, e le sue labbra sono scure sopra e rosa sotto.",
+			"Capelli sciolti grigio argento cadono intorno al volto e su un sopracciglio, sotto il bordo chiaro di un cappuccio."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Una donna con la pelle blu, con un grande cappuccio color crema, che guarda in basso verso chi osserva con un'espressione fredda e triste.",
+			"Gli occhi sono color ambra e la pelle intorno è nera, e piume bianche si allargano sotto sul naso e sulle guance.",
+			"La punta del naso è marrone, le sue labbra sono rosa, e capelli argentati e ondulati pendono da entrambi i lati del volto.",
+			"Il cappuccio è foderato di marrone dorato chiaro.",
+			"Il suo davanti si protende molto in avanti sopra la testa in una lunga punta che si piega verso il basso all'estremità.",
+			"Piume chiare coprono le spalle, e lunghe piume nere si alzano dietro di lei.",
+			"Il cielo è viola e blu tempestoso, e sfuma nel nero a destra."
+		]
+	},
+	"Human": {
+		"text": [
+			"Il volto di una giovane donna pallida con un cappuccio impermeabile giallo, visto da vicino, che guarda di lato verso chi osserva.",
+			"Sembra stanca ma non spaventata.",
+			"Ha palpebre pesanti, occhi marrone scuro con ombre sotto, e un lungo naso un po' rosato.",
+			"Una delle folte sopracciglia nere è leggermente alzata, e la piccola bocca rosa è chiusa.",
+			"Capelli neri umidi pendono in ciocche ondulate da entrambi i lati del volto.",
+			"Il cappuccio è consumato e pieno di pieghe, con punti grossolani lungo una cucitura.",
+			"Dietro si curva l'interno rosso-marrone scuro di un grande guscio di legno che lei porta sulla schiena."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Una giovane donna con un impermeabile giallo, con un grande guscio di legno sulla schiena, in una foresta fioca e nebbiosa.",
+			"Lei è a sinistra, e guarda chi osserva da sotto il cappuccio, stanca e calma.",
+			"La pelle è pallida, il naso è lungo e un po' rosato, e ci sono ombre sotto gli occhi marroni.",
+			"Ciocche bagnate di capelli neri pendono sopra un largo colletto rialzato.",
+			"L'impermeabile è pieno di pieghe e lucido, con una cucitura di punti grossolani sul cappuccio.",
+			"Una spessa cinghia di cuoio scuro sulla spalla regge il guscio, e il suo interno rosso-marrone si curva verso l'alto dietro di lei, più in alto della testa.",
+			"A destra, una luce blu-verde brilla tra tronchi d'albero sfocati."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"La testa di una lucertola con un largo cappello marrone scuro, vista di lato, con le fauci aperte.",
+			"Il piccolo occhio chiaro fulmina da sotto sopracciglia aggrottate.",
+			"La lunga parte superiore del muso è di pelle marrone rugosa, con una placca gialla e liscia sulla punta.",
+			"File di piccoli denti aguzzi bordano la bocca.",
+			"La mascella inferiore è chiara e carnosa, con un grosso muscolo alla guancia, e una sottile barba nera pende dal mento in una punta bagnata.",
+			"Il collo è lungo, con profonde pieghe.",
+			"Una pioggia obliqua cade davanti a un cielo grigio ardesia."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"La testa di una vecchia lucertola con la barba, con un enorme cappello rotondo marrone scuro, sotto una forte pioggia di notte.",
+			"È a sinistra, vista di lato, con il lungo muso rivolto a destra.",
+			"La pelle è marrone e coriacea, con pieghe intorno a un piccolo occhio fulminante, e una placca gialla e liscia copre la punta del muso.",
+			"Le fauci sono aperte, con file di piccoli denti appuntiti, alcuni macchiati di marrone.",
+			"La mascella inferiore è bianca, con una barba nera e ispida sotto, e la gola è grigio rosato e profondamente rugosa.",
+			"Capelli neri pendono dietro il collo.",
+			"Il lato destro dell'immagine è cielo grigio scuro e vuoto."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"La testa di una creatura molto vecchia e con i capelli lunghi, con un volto rugoso, quasi umano, e un largo becco piatto come quello di un ornitorinco.",
+			"È rivolta a destra e ha un'aria torva.",
+			"Il becco è blu-grigio e squadrato all'estremità, ed è scolpito su tutta la superficie con spirali arricciate.",
+			"Sopra il becco, pelle rosata e floscia pende in profonde pieghe sulla fronte e intorno all'unico occhio che si vede.",
+			"Quell'occhio brilla di turchese vivo sotto un sopracciglio nero e ispido.",
+			"Lunghi capelli scuri striati di grigio-marrone pendono intorno al volto, e una folta barba grigia e arruffata cresce sotto il becco.",
+			"Lo sfondo è un semplice grigio nebbioso."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Una grande testa rotonda e calva, senza occhi e con un sorriso molto largo, circondata da folto pelo rosso.",
+			"La pelle è marrone chiaro e coriacea, coperta di crepe e piccoli bozzi, con ombre bluastre.",
+			"Dove dovrebbe esserci un occhio, la pelle è rialzata in una grande spirale.",
+			"Sotto c'è una bocca enorme, una fessura storta che attraversa la testa e si alza a un'estremità.",
+			"Dentro ci sono molti denti gialli e irregolari, ammassati, sopra un grosso labbro inferiore blu-grigio.",
+			"La testa è inclinata in avanti, e il sorriso è furbo."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"La testa di un uomo mezzo drago, in una luce rossa e fumosa.",
+			"Ha la testa abbassata e sorride appena, sicuro di sé e cattivo.",
+			"Spesse squame appuntite e sovrapposte coprono la testa al posto dei capelli, blu acciaio con bordi color ruggine.",
+			"Sopra le sopracciglia si alzano in punte frastagliate, e una cresta di squame scende tra gli occhi fino alla punta del naso.",
+			"Gli occhi brillano di arancione.",
+			"Sotto le squame il volto è umano, pallido e magro, con zigomi alti, labbra sottili e una mascella forte.",
+			"Alcune piccole squame blu crescono lungo la mascella."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"La testa di un massiccio vecchio tricheco, tenuta alta davanti a un freddo cielo blu.",
+			"Guarda in basso oltre il naso, severo e fiero.",
+			"I piccoli occhi brillano di azzurro chiaro sotto folte sopracciglia bianche, e corti peli bianchi e rigidi coprono la parte alta della testa.",
+			"Due grosse zanne pendono dal labbro superiore oltre il bordo inferiore dell'immagine, oro chiaro dove la luce cade sopra.",
+			"Le enormi guance hanno baffi e vecchie cicatrici, e un anello d'oro passa attraverso il naso.",
+			"La pelle del collo è blu-grigio scuro e pende in pesanti pieghe, sopra i bordi curvi di un'armatura di bronzo opaco."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"La testa di una rana verde vivo con piccoli occhiali rotondi, che guarda a destra con una leggera disapprovazione.",
+			"Gli occhiali stanno bassi sul muso, e una cinghia di cuoio sale da essi tra gli occhi.",
+			"Le loro lenti sono opache, e una è crepata.",
+			"Dietro la lente crepata, e non coperto da essa, c'è un grande occhio rosso con una pupilla nera verticale e una spessa palpebra scura.",
+			"Due alte corna appuntite si alzano sopra gli occhi, con bordi rossi e frastagliati, e il lato interno di uno è blu intenso.",
+			"L'ampia bocca è serrata, e il labbro inferiore e la gola sono rosso mattone.",
+			"Intorno al collo c'è un colletto bianco.",
+			"Lo sfondo è verde intenso."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"Il volto di un uomo con la barba e un cappello molto grande, con un oculare meccanico su un occhio.",
+			"Sembra calmo e un po' dubbioso.",
+			"Il cappello è spesso, bitorzoluto e marrone giallastro, e la sua tesa riempie tutta la parte alta dell'immagine.",
+			"Sotto porta un cappuccio rosso-arancione.",
+			"Il volto ha lievi rughe, con baffi curati e una corta barba scura, che diventa grigia sul mento.",
+			"Un occhio marrone guarda attraverso metà di un paio di occhiali rettangolari neri.",
+			"Al posto dell'altra lente c'è un corto tubo d'acciaio con un vetro rosso-arancione luminoso all'estremità, tenuto da una cinghia di cuoio che sale sulla fronte."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"La testa di un corvo, vista di lato e rivolta a destra, blu-nera, con un occhio arancione luminoso.",
+			"Il becco è lungo e pesante, e si curva verso il basso fino a una punta aguzza.",
+			"Sopra l'occhio, piume bordate d'argento si curvano all'indietro.",
+			"Intorno e sotto l'occhio, il volto è coperto di placche lisce blu-nere, e altre placche scendono lungo la gola in lunghe creste.",
+			"Dietro l'occhio c'è un lungo orecchio appuntito grigio-viola, che sporge all'indietro da folte piume nere.",
+			"Il corpo si perde nell'oscurità, e dietro il corvo una luce grigio-azzurra chiara cade a strisce."
+		]
+	}
+}

@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Un mostro marino lucido, blu-nero, radicato nel terreno al posto di un albero.",
+			"Ognuno poggia su un anello di radici spesse e appuntite, aperte a stella. Ciò che sale dal centro dell'anello ha varie forme.",
+			"Alcuni sono un paio di enormi mascelle lunghe, rivolte dritte verso l'alto e spalancate, con spine lunghe e sottili al posto dei denti.",
+			"Altri sono alti coni appuntiti con il bordo inferiore frastagliato. Su un lato del cono c'è una fessura piena di denti, oppure la faccia di un pesce con occhi sporgenti e una bocca larga e lamentosa.",
+			"Altri ancora sono teste larghe e incappucciate su colli spessi, con una bocca larga e fornita di zanne davanti e un gruppo di occhi lucidi e sporgenti dietro.",
+			"Pochi sono grossi steli squamosi che in cima si aprono in un fiore rosso, con i petali bordati di denti."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Un albero con la corteccia pallida, bianco cenere, il più delle volte sotto una chioma appuntita di grandi foglie sovrapposte.",
+			"Le foglie sono giallo spento o verde oliva scuro sopra, e blu-verde scuro intorno alla parte bassa della chioma.",
+			"Alcune chiome sono così larghe e basse che nascondono quasi il tronco. Altre stanno in alto su un tronco nudo con pochi rami bianchi e corti, e alcune hanno una seconda punta più piccola accanto alla prima.",
+			"Alcuni di questi alberi non hanno affatto la chioma, e sono solo ceppi spezzati, cavi e scheggiati in cima.",
+			"Crepe frastagliate che brillano di rosso e arancione corrono lungo i ceppi e lungo alcuni tronchi.",
+			"Piante verdi dall'aspetto coriaceo e frastagliato crescono intorno alle radici."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Un albero strano, per metà legno grigio spoglio e per metà roccia blu, il più delle volte con un grosso masso in cima al posto delle foglie.",
+			"Il masso è blu vivo e bitorzoluto, con una o più punte acuminate e muschio giallo-verde nelle crepe.",
+			"Alcuni di questi alberi hanno un tronco spesso e contorto sotto il masso, con lunghe radici che pendono intorno al tronco.",
+			"Altri non hanno alcun tronco, e il masso è sostenuto in aria da diverse radici sottili e storte.",
+			"In pochi, il masso poggia a terra, e rami grigi spogli crescono dritti verso l'alto dal masso.",
+			"Pietre blu e lisce sono ammucchiate intorno alla base."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Un albero spinoso con la corteccia blu-verde, e foglie larghe disposte a forma di grandi fiori.",
+			"La maggior parte ha un tronco spesso e contorto che si piega lungo il terreno e poi si volge verso l'alto, con grosse spine su tutta la superficie.",
+			"Le foglie sono larghe e appuntite, e crescono in cerchi a strati alle estremità dei rami. Sono rosso vivo con le punte viola, oppure lilla grigiastro con i bordi giallo pallido.",
+			"Altri hanno un tronco dritto e rigido con anelli frastagliati fino alla sommità, e una sola grande sfera di foglie sovrapposte grigio-viola in cima.",
+			"Alla base ci sono radici nude e nodose, spesso con sottili steli di foglie color ruggine, oppure felci rosse o blu vivo."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Un enorme corallo rosa sopra un tronco verde spesso, a forma di mano a coppa con le dita rivolte verso l'alto.",
+			"Il corallo è una ciotola sfrangiata, aperta in alto, con alte punte smussate che salgono dal bordo, più lunghe su un lato.",
+			"Il corallo è rosa scuro e rosso, e diventa viola nella parte inferiore, e l'interno è striato di lilla pallido.",
+			"Una ciotola più piccola dello stesso corallo sporge da un lato.",
+			"Il tronco è corto e liscio, largo alla base, e verde mare scuro, e diventa viola dove incontra il corallo.",
+			"Steli eretti di alghe verde scuro con foglie increspate stanno intorno all'albero."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Un albero dall'aspetto morto, grigio-blu, senza foglie, con solo legno nudo e punte aguzze.",
+			"Alcuni hanno un solo tronco sottile che si restringe a punta in cima, con due o tre rami corti e spinosi e una macchia giallo dorato sulla corteccia, in basso.",
+			"Altri hanno un tronco spesso e profondamente solcato che si inclina da un lato e si divide in pochi rami corti e uncinati.",
+			"Felci spinose crescono alla base, viola scuro con le punte blu vivo, in mezzo a un groviglio di radici pallide e nodose."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Una pianta marina grande come un albero, che cresce da un largo anello di lunghe foglie blu scuro che stanno sul terreno.",
+			"Il Kelpwood si presenta in due tipi molto diversi.",
+			"Alcune piante sono alti ciuffi di kelp, con lunghe foglie verdi ondulate intorno a un fusto centrale. Le foglie possono essere sciolte e strette, corte e appuntite con alcune foglie giallo dorato, oppure spesse e ricadenti.",
+			"Altre sono piante a brocca, a forma di una grossa brocca.",
+			"La brocca è aperta in cima, con un labbro spesso e a coste marrone o rosso vivo e liquido turchese all'interno, e una sola foglia si incurva sopra l'apertura.",
+			"La pelle della brocca è verde vivo, oppure arancione-marrone con macchie grigio-blu."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Un albero di foresta verde intenso, il più delle volte un alto abete dalla punta acuta.",
+			"I rami degli abeti pendono in strati irregolari, verde più chiaro in alto e più scuro in basso.",
+			"Alcuni abeti sono dritti e folti, con rami che arrivano quasi a terra. Altri hanno solo una piccola chioma appuntita su un lungo tronco nudo, che può inclinarsi o curvarsi da una parte all'altra, con rami corti, aguzzi e spezzati.",
+			"La corteccia degli abeti è marrone scuro, e diventa arancione alle radici e ai nodi.",
+			"Alcuni alberi non sono abeti, ma enormi alberi vecchi con un'ampia chioma di foglie a cupola e un tronco grigio, spesso e pieno di profonde pieghe.",
+			"Piante verdi a foglie larghe e piccoli alberelli nudi crescono alla base."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Il più delle volte un fungo blu grande come un albero, punteggiato di buchi scuri.",
+			"Quasi tutti stanno su un anello di lobi piatti, arrotondati, blu-verde, che giacciono a terra e hanno gli stessi buchi scuri.",
+			"Alcuni hanno un cappello ricadente con il bordo sfrangiato, su un gambo grigio e spesso con un colletto increspato intorno. Su molti di questi un gigantesco insetto blu-grigio con ali arancioni venate poggia sopra il cappello.",
+			"Alcuni hanno un cappello molto largo e piatto su un gambo sottile.",
+			"Altri si aprono verso l'alto in una larga ciotola a coste, con piccoli funghi blu vivo che crescono da essa su lunghi steli curvi.",
+			"E alcuni non sono funghi, ma enormi gusci di lumaca azzurro pallido, con alte spine sottili che salgono dalla sommità."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Una conchiglia gigante che cresce sopra un tronco d'albero corto e spesso.",
+			"Il tronco è verde mare e scanalato, e si allarga alla base. Alghe verde scuro spesso pendono intorno alla sommità del tronco.",
+			"La conchiglia è fatta di due metà arrotondate, aperte su un bordo. È molto più larga del tronco, e viola scuro all'interno.",
+			"Alcune conchiglie sono a strisce in bande curve di verde, blu e rosa polveroso, e altre sono verde pallido con una spirale su ogni metà.",
+			"Alcune sono aperte solo un poco. Le altre sono aperte di più, con corallo lilla liscio che cresce fuori da esse, ramificato come i palchi di un cervo.",
+			"Spesso una conchiglia più piccola, a volte blu vivo, cresce sul tronco o sul dorso di quella grande."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Un mostro pallido e carnoso, radicato nel terreno al posto di un albero da un anello di radici spesse, appuntite, blu scuro.",
+			"La pelle è bianco bluastro, e il mostro si presenta in due tipi.",
+			"Uno è un paio di mascelle giganti come quelle di un coccodrillo, rivolte dritte verso l'alto e spalancate, con una gola rugosa e gonfia sotto. L'interno è rosso scuro e rivestito di uncini neri, e lunghe spine scure sporgono tra le mascelle.",
+			"L'altro è un grosso stelo coperto di squame bianche, ciascuna con il contorno nero. In cima si apre in un grande fiore con petali rosso scuro dal bordo bianco che finiscono in lunghi fili, intorno a un buco nero pieno di ramoscelli sottili e aguzzi."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Una pianta grande come un albero con enormi foglie rotonde su alti steli piegati.",
+			"Ogni stelo è blu scuro e liscio, e si piega in cima, così la foglia scende inclinata da un lato.",
+			"Le foglie hanno i bordi ondulati e nervature scure. Alcune sono verde vivo, e altre hanno un motivo di viola, blu-verde e verde.",
+			"Un tipo ha un solo stelo con una sola foglia viola e verde, e steli eretti di alghe verde scuro intorno alla base.",
+			"L'altro tipo è un gruppo di steli, con foglie a ogni altezza e alcune piccole foglie arancioni vicino alla base."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Un fitto gruppo di bambù, con la metà superiore nascosta sotto lunghe foglie verdi ricadenti.",
+			"Diverse canne spesse e anellate stanno vicine al centro, verdi, grigio-blu o giallastre.",
+			"Le foglie sono strette e pendono in molti strati sovrapposti. Finiscono a punta in cima e si allargano più in basso, così l'intera pianta ha forma di cono.",
+			"Alcune sono verde vivo in cima e altre verde scuro, e molte diventano blu scuro verso il bordo inferiore.",
+			"Germogli più corti e appuntiti con poche foglie sciolte stanno intorno all'esterno, e larghi ventagli di foglie verde chiaro coprono il terreno sotto."
+		]
+	}
+}

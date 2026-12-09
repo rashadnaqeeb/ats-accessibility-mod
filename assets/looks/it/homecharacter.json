@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Ha la testa girata leggermente di lato e lancia uno sguardo freddo di traverso, con la fronte corrugata e le labbra strette."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Guarda dritto davanti a sé con aria torva: la fronte è abbassata con forza sull'occhio sinistro azzurro chiaro e le labbra sono socchiuse in una parola secca."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Sta gridando con rabbia, con la bocca spalancata e l'occhio sinistro che fulmina sotto una profonda smorfia accigliata."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Guarda di traverso con i denti stretti e scoperti, e tutto il viso è teso per la rabbia."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Sta ridendo a voce alta, con anche l'occhio sinistro chiuso e la bocca aperta in un largo sorriso di gioia."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"L'occhio sinistro azzurro chiaro ti guarda con calma, e lei ha un piccolo sorriso d'intesa a labbra chiuse."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Sorride in modo rilassato e cordiale, con le labbra un po' socchiuse."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Ha la testa girata di lato e lancia uno sguardo in obliquo, con un lieve sorriso tranquillo e un sopracciglio alzato."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Inclina la testa e sorride con calore, con l'occhio sinistro un po' socchiuso."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Ti guarda da sotto la palpebra sinistra abbassata, con un sorriso sicuro e soddisfatto."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"È raggiante di orgoglio, con anche l'occhio sinistro chiuso e un largo sorriso, e piccole stelle dorate brillano intorno alla testa."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Ha la fronte corrugata per la preoccupazione, la palpebra sinistra calata e gli angoli della bocca rivolti verso il basso."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Ha un'espressione addolorata e dispiaciuta, con la fronte contratta verso l'alto e le labbra socchiuse."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Ha l'occhio sinistro spalancato sotto un sopracciglio alzato, e sorride con lieta sorpresa."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Fissa con allarme, con l'occhio sinistro spalancato, il sopracciglio alzato e le labbra socchiuse."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Ha la testa girata e leggermente china, e guarda in basso, seria e assorta nei suoi pensieri."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Ha la testa girata e leggermente china, e anche l'occhio sinistro è chiuso, mentre pensa in silenzio."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Ha la testa girata e leggermente china, ma guarda in alto da sotto un sopracciglio alzato, pensierosa e un po' triste."
+		]
+	},
+	"body": {
+		"text": [
+			"Una donna con un mantello rosso vivo, forte e dritta, con il teschio di una bestia come armatura sulla spalla destra.",
+			"I lunghi capelli ondulati sono blu-verde, le scendono oltre le spalle e le coprono una parte del viso.",
+			"Sotto i capelli, cicatrici ruvide, rosse e squamose circondano l'occhio destro, che è chiuso.",
+			"Il teschio sulla spalla è enorme e di colore blu acciaio, con orbite nere e rotonde e un muso appuntito.",
+			"Tra il teschio e il collo c'è un grosso collare di piume, rosso scuro sulle punte e arancione vivo alla gola.",
+			"Il mantello scende da sotto il teschio fino sotto la vita e nasconde quel braccio.",
+			"Sul lato sinistro lei indossa una tunica aderente blu scuro, di pelle marrone con bordo dorato, e un lungo guanto marrone, e quella mano è alzata accanto a lei, con il palmo verso l'alto."
+		]
+	}
+}

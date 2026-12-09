@@ -1,0 +1,372 @@
+{
+	"Marsh Infinite Node Grain 1": {
+		"text": [
+			"Un unico gigantesco stelo di grano, grosso come il tronco di un albero, con un enorme chicco appeso alla punta.",
+			"Lo stelo è contorto e scanalato, blu-verde scuro in basso, poi marrone, poi giallo paglierino chiaro, con una striscia ambra luminosa lungo un lato.",
+			"Lo stelo si restringe verso l'alto e si piega a uncino.",
+			"Il chicco è liscio e a forma di uovo, marrone sopra e giallo dorato sotto, e foglie frastagliate color paglia pendono intorno alla sua metà superiore.",
+			"Altre foglie frastagliate di questo tipo, gialle e marroni, crescono fitte intorno alla base dello stelo."
+		]
+	},
+	"Marsh Infinite Node Meat 1": {
+		"text": [
+			"Un mostro marino morto, a forma di balena, disteso e piegato a curva in una pozza di melma.",
+			"La pelle è blu-verde scuro, liscia e lucida lungo il dorso e molto rugosa intorno alla testa.",
+			"La testa è smussata, e proprio davanti c'è un occhio enorme, bianco opaco e iniettato di sangue, sotto una palpebra spessa.",
+			"Sotto l'occhio la bocca pende spalancata, con denti corti, aguzzi e ingialliti.",
+			"Dietro la bocca c'è una piccola pinna, e il corpo si curva fino a una larga coda scura che poggia a terra.",
+			"Una melma pallida e filamentosa copre il ventre e una parte del dorso, e si allarga sul terreno in una distesa irregolare. Sottili escrescenze spoglie e ramificate spuntano dalla melma e dal dorso."
+		]
+	},
+	"Marsh Infinite Node Mushrooms 1": {
+		"text": [
+			"Un fungo grigio gigante su un gambo storto, con una spirale blu luminosa sopra il cappello.",
+			"Il cappello è una cupola larga e pesante di carne grigia ruvida a strati, e le bande blu vivo della spirale si avvolgono intorno al suo centro.",
+			"Il gambo è piegato a zigzag. Parte da una base molto spessa, si inclina da un lato, torna indietro e poi risale fino al cappello.",
+			"Piccoli funghi blu, ciascuno con un tenue bagliore blu intorno, crescono dal gambo su steli sottili e arricciati.",
+			"Un anello di spessi lobi arrotondati color turchese, con macchie vivaci, sta sul terreno intorno alla base."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Big 1": {
+		"text": [
+			"Una sanguisuga enorme e grassa, con pinne come quelle di una foca, distesa morta sul ventre.",
+			"La pelle è blu-verde e lucida, con rughe profonde intorno al corpo e chiazze marroni sul dorso gonfio.",
+			"Le due larghe pinne sono aperte ai lati, e la parte posteriore si divide in due pinne caudali appuntite.",
+			"Davanti c'è un collo spesso e rugoso, piegato da un lato, che diventa rosso carne verso la fine.",
+			"Il collo non ha né testa né faccia. Termina in una bocca rotonda e aperta, bordata di piccole zanne bianche."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Small 1": {
+		"text": [
+			"Una grande sanguisuga grassa, con pinne come quelle di una foca, distesa morta con il lungo collo steso a terra.",
+			"Il corpo è una gobba liscia blu-verde coperta di rughe sottili, tendente al marrone verso la coda e segnata da alcune macchie scure.",
+			"Le due larghe pinne sono ai lati, e la coda è formata da due pinne appuntite.",
+			"Il collo è spesso e profondamente piegato in pieghe per tutta la lunghezza, e diventa rosso carne verso la fine.",
+			"Il collo non ha faccia, ma solo una bocca rotonda e aperta con un anello di piccoli denti aguzzi all'interno."
+		]
+	},
+	"Marsh Node Insect Nest - Big 1": {
+		"text": [
+			"Un baccello gigante sopra un cumulo di fango marrone, aperto in alto in tre spessi gusci appuntiti.",
+			"I gusci stanno dritti in cerchio, con profondi spazi tra l'uno e l'altro.",
+			"All'esterno sono a strisce arancioni, crema e viola, con piccoli fori scuri e bernoccoli rotondi e chiari. All'interno sono rosso scuro e carnosi.",
+			"Larve gialle, paffute e lucide riempiono il fondo del baccello, e altre sono disposte in file sul terreno intorno alla base del cumulo.",
+			"Lunghe spine dritte, verde chiaro, spuntano dal fango."
+		]
+	},
+	"Marsh Node Insect Nest - Small 1": {
+		"text": [
+			"Un grande baccello posato su un grumo di fango marrone, aperto in alto in tre spessi gusci appuntiti.",
+			"I gusci stanno dritti in cerchio, con profondi spazi tra l'uno e l'altro.",
+			"All'esterno sono a strisce arancioni, crema e viola, con piccoli fori scuri e bernoccoli rotondi e chiari. All'interno sono rosso scuro e carnosi.",
+			"Un piccolo mucchio di larve gialle, paffute e lucide giace sul fondo del baccello."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Una larga macchia di circa venti funghi dal cappello arancione, grandi e piccoli, che crescono vicini.",
+			"I cappelli sono lucidi, con anelli ondulati arancione vivo e marrone-rosso scuro, e ognuno ha un bordo bianco frastagliato.",
+			"Alcuni cappelli sono cupole larghe e basse, altri si alzano fino a una punta piegata.",
+			"I gambi sono spessi, scanalati e grigio-bianchi, con macchie verdi, e molti si inclinano verso l'esterno."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Un gruppo di circa dieci funghi spessi con cappelli arancioni lucidi.",
+			"Anelli ondulati marrone-rosso scuro corrono intorno ai cappelli, che sono arancioni uniti proprio in cima e hanno un bordo bianco frastagliato.",
+			"Alcuni cappelli sono cupole larghe e basse. Gli altri sono alti e appuntiti, e si inclinano in direzioni diverse.",
+			"I gambi sono scanalati e grigio chiaro con macchie verdi, e si allargano alla base."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Big 1": {
+		"text": [
+			"Un nido basso e rotondo di fango scuro, pieno di decine di piccole uova.",
+			"Le uova stanno in piedi, strette l'una all'altra, in tenui tonalità di rosa, crema e grigio-blu.",
+			"Un bordo irregolare di terra marrone le circonda.",
+			"Fuori dal bordo il fango si stende piatto, con dei sassolini e un margine frastagliato.",
+			"Qui non c'è nessun serpente."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Small 1": {
+		"text": [
+			"Un nido basso e rotondo di fango scuro, con un mucchio di circa una dozzina di grandi uova al centro.",
+			"Le uova sono lisce e ovali, rosa pallido e grigio-blu, e quella più grande sta in piedi sopra le altre.",
+			"Un bordo irregolare di terra marrone le circonda.",
+			"Fuori dal bordo il fango si stende piatto, con sassolini grigi e un margine frastagliato.",
+			"Qui non c'è nessun serpente."
+		]
+	},
+	"Marsh Node Stone Deposit - Big 1": {
+		"text": [
+			"Un grande gruppo di rocce grigio scuro, in parte coperte di piante verdi.",
+			"La più grande è un masso bitorzoluto con la sommità arrotondata, con muschio e foglie verde vivo sulla cima e lungo un lato.",
+			"Diverse pietre alte e appuntite stanno vicine intorno al masso, e la più alta supera il masso.",
+			"Accanto a loro c'è una roccia più bassa e piatta con folte foglie blu-verde in cima, e piccole pietre lisce giacciono intorno alla base."
+		]
+	},
+	"Marsh Node Stone Deposit - Small 1": {
+		"text": [
+			"Un grande masso ruvido con piante verdi che crescono sulla cima.",
+			"Muschio verde vivo e piccole foglie coprono la cima e pendono sul retro, e ciuffi di foglie più scure spuntano dai lati.",
+			"La roccia nuda sotto è grigio scuro, con profonde pieghe.",
+			"Due pietre alte e appuntite si appoggiano al masso, una per lato, e pietre più piccole e piatte giacciono intorno alla base."
+		]
+	},
+	"Moor Node Herbs - Big 1": {
+		"text": [
+			"Una fitta macchia di giganteschi giacinti, con i grandi fiori tutti penduli.",
+			"Ogni fiore è una campanella blu-viola intenso, più chiara intorno alla sommità, con petali appuntiti che si ripiegano verso l'esterno in basso e un piccolo collare verde dove si attacca allo stelo.",
+			"Gli steli sono molto spessi, verde scuro in basso e verde vivo dove si curvano in alto, e alcuni si biforcano per reggere due fiori.",
+			"Foglie larghe e appuntite, verdi, crescono dagli steli e riempiono lo spazio sotto i fiori."
+		]
+	},
+	"Moor Node Herbs - Small 1": {
+		"text": [
+			"Pochi giganteschi giacinti su spessi steli verdi, con i grandi fiori penduli.",
+			"Gli steli salgono dritti, alcuni si biforcano in due, e ognuno si curva in alto in un uncino liscio.",
+			"Da ogni uncino pende un grande fiore a forma di campana, blu scuro e viola, con un collare verde in cima e lunghe punte dei petali che si ripiegano verso l'esterno.",
+			"Poche foglie larghe e venate crescono da ogni stelo, alcune appuntite e altre quasi rotonde."
+		]
+	},
+	"Moor Node Reed Deposit - Big 1": {
+		"text": [
+			"Una grande e fitta macchia di tife, canne alte con lunghe spighe marroni.",
+			"Le spighe sono spesse, arrotondate e vellutate, e un filamento lungo e sottile si arriccia dalla punta di ciascuna.",
+			"Ce ne sono decine, inclinate in tutte le direzioni su steli blu-verde scuro.",
+			"Foglie lunghe e piatte crescono in basso tra gli steli, alcune verde grigiastro e altre giallo vivo."
+		]
+	},
+	"Moor Node Reed Deposit - Small 1": {
+		"text": [
+			"Alcuni ciuffi di tife, canne alte con lunghe spighe marroni.",
+			"Le spighe sono spesse e arrotondate, e ognuna si restringe in una punta lunga e sottile.",
+			"Le tife si inclinano verso l'esterno con ogni angolazione su steli lisci blu-verde scuro, che crescono vicini alla base.",
+			"Foglie lunghe e piatte si curvano all'esterno intorno alle tife, per lo più di un verde spento, con alcune giallo dorato."
+		]
+	},
+	"Moor Node Swamp Wheat - Big 1": {
+		"text": [
+			"Una fitta macchia disordinata di piante color paglia con foglie larghe e frastagliate.",
+			"Le piante crescono in folti ciuffi, uno accanto all'altro, e i ciuffi più alti sono al centro.",
+			"In ogni ciuffo lunghe foglie con i bordi seghettati si aprono dalla radice e si piegano verso il basso.",
+			"Le foglie sono marrone scuro alla base e oro pallido sulle punte.",
+			"Sottili spighe dorate e rigide spuntano tra le foglie in tutte le direzioni."
+		]
+	},
+	"Moor Node Swamp Wheat - Small 1": {
+		"text": [
+			"Pochi folti ciuffi di cereale selvatico, del colore della paglia secca.",
+			"Foglie lunghe e larghe con i bordi seghettati crescono dal terreno e si piegano verso l'esterno.",
+			"Le foglie sono marrone scuro in basso e oro pallido verso le punte.",
+			"Sottili spighe dorate e rigide spuntano tra le foglie in tutte le direzioni."
+		]
+	},
+	"Universal Node Clay Deposit - Big 1": {
+		"text": [
+			"Quattro grandi cumuli di argilla arancione, vicini tra loro.",
+			"Tre sono alti e uno è basso. Sono lisci e arrotondati, con pieghe e grinze, e le creste brillano di un giallo tenue.",
+			"Il colore diventa marrone sui fianchi e grigio scuro a terra.",
+			"Piccole pietre grigio-blu giacciono intorno ai bordi."
+		]
+	},
+	"Universal Node Clay Deposit - Small 1": {
+		"text": [
+			"Un unico grande cumulo di argilla arancione, con rocce grigio-blu intorno.",
+			"Il cumulo è alto e rotondo a un'estremità e scende in pendenza all'altra, con morbide pieghe e ammaccature su tutta la superficie.",
+			"È arancione vivo in cima, poi marrone rossiccio, poi grigio in basso.",
+			"Le rocce intorno sono semplici e dai bordi ruvidi, con venature più scure."
+		]
+	},
+	"Universal Node Dewberries - Big 1": {
+		"text": [
+			"Cinque cespugli rotondi e frondosi, vicini tra loro, coperti di bacche rosse.",
+			"Ogni cespuglio è una spessa cupola verde di foglie a strati sovrapposti, verde chiaro in cima e blu-verde scuro all'ombra.",
+			"Le bacche sono rosso vivo, lucide e molto grandi, e pendono su tutti i cespugli in grappoli di tre o quattro.",
+			"Alcuni rametti grigi e spogli spuntano tra le foglie, con altre bacche sopra."
+		]
+	},
+	"Universal Node Dewberries - Small 1": {
+		"text": [
+			"Un unico cespuglio rotondo e frondoso, coperto di bacche rosse e lucide.",
+			"Le sue foglie pendono in tre strati irregolari, verde chiaro in alto e blu-verde scuro verso il basso.",
+			"Le bacche sono molto grandi e perfettamente rotonde, e crescono in grappoli di due, tre o quattro.",
+			"Alcuni rametti grigi e piegati spuntano ai lati, e un pezzo corto di tronco si vede in basso."
+		]
+	},
+	"Universal Node Leather - Big 1": {
+		"text": [
+			"La pelle vuota di un enorme insetto, in piedi su sei zampe lunghe e sottili.",
+			"Il corpo è un guscio cavo e gobbo, sollevato da terra e coperto di placche color osso con linee marrone scuro tra l'una e l'altra.",
+			"Sul retro il guscio è aperto in due rigide falde, divaricate, e l'interno è nero.",
+			"Davanti la piccola testa pende verso il basso, con un muso sottile tra due lunghe antenne a uncino.",
+			"Le zampe sono verdi e marroni. Si piegano bruscamente subito sotto il corpo, poi scendono fino a piedi lunghi e sottili che poggiano piatti sul terreno."
+		]
+	},
+	"Universal Node Leather - Big 2": {
+		"text": [
+			"La pelle vuota di un enorme insetto, impennato su sei zampe lunghe e sottili.",
+			"Il corpo è inclinato in modo ripido, con la testa in alto e la parte della coda che pende in basso.",
+			"Due lunghe antenne a uncino si alzano dalla testa.",
+			"Il dorso è coperto di placche color osso, con una sfumatura blu-verde, e linee marrone scuro tra l'una e l'altra.",
+			"Nella parte bassa il guscio è aperto in due lunghe falde, e l'interno è nero.",
+			"Le zampe sono verdi e nodose, con piedi lunghi e sottili stesi lungo il terreno."
+		]
+	},
+	"Universal Node Leather - Big 3": {
+		"text": [
+			"La pelle vuota di un enorme insetto, accovacciato su sei lunghe zampe piegate.",
+			"Le zampe sono sottili e marrone verdastro. Le ginocchia sono all'altezza del dorso, e più alte da un lato che dall'altro.",
+			"Il corpo pende tra le zampe, un guscio cavo coperto di placche color osso con linee marrone scuro tra l'una e l'altra.",
+			"Sul retro il guscio è aperto in due spesse falde curve, e l'interno è nero.",
+			"Davanti la piccola testa è china verso il terreno, con un muso sottile e due antenne chiare a uncino che pendono da essa."
+		]
+	},
+	"Universal Node Leather - Small 1": {
+		"text": [
+			"La pelle vuota di un grande insetto, accovacciato su sei lunghe zampe piegate.",
+			"Le zampe sono sottili e marrone verdastro. Le ginocchia sono all'altezza del dorso, e più alte da un lato che dall'altro.",
+			"Il corpo pende tra le zampe, un guscio cavo coperto di placche color osso con linee marrone scuro tra l'una e l'altra.",
+			"Sul retro il guscio è aperto in due spesse falde curve, e l'interno è nero.",
+			"Davanti la piccola testa è china verso il terreno, con un muso sottile e due antenne chiare a uncino che pendono da essa."
+		]
+	},
+	"Universal Node Leather - Small 2": {
+		"text": [
+			"La pelle vuota di un grande insetto, in piedi su sei zampe lunghe e sottili.",
+			"Il corpo è un guscio cavo e gobbo, sollevato da terra e coperto di placche color osso con linee marrone scuro tra l'una e l'altra.",
+			"Sul retro il guscio è aperto in due rigide falde, divaricate, e l'interno è nero.",
+			"Davanti la piccola testa pende verso il basso, con un muso sottile tra due lunghe antenne a uncino.",
+			"Le zampe sono verdi e marroni. Si piegano bruscamente subito sotto il corpo, poi scendono fino a piedi lunghi e sottili che poggiano piatti sul terreno."
+		]
+	},
+	"Universal Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Un grande gruppo di funghi bianchi, con lucide macchie nere su tutti i cappelli.",
+			"Le macchie sono rotonde e sembrano bagnate, e sottili linee arancione ruggine corrono tra l'una e l'altra.",
+			"Sono più fitte vicino alla sommità di ogni cappello, intorno a una piccola stella bianca, e i bordi sono striati di grigio.",
+			"Alcuni cappelli sono cupole lisce e altri sono appuntiti.",
+			"I gambi sono spessi, scanalati e grigi, con macchie verdi, e stanno vicini."
+		]
+	},
+	"Universal Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Un piccolo gruppo di funghi bianchi, con lucide macchie nere sulla parte alta di ogni cappello.",
+			"Linee arancione ruggine corrono tra le macchie, e il bianco diventa strisce grigio scuro sul bordo.",
+			"Un fungo largo con la sommità arrotondata sta al centro. Quelli intorno sono per lo più più piccoli, e molti sono appuntiti e si inclinano lontano da esso.",
+			"I gambi sono scanalati e grigi, spessi alla base e macchiati di verde."
+		]
+	},
+	"Universal Node Root Deposit - Big 1": {
+		"text": [
+			"Un grande groviglio di spesse radici chiare, che escono dal terreno ad anelli.",
+			"La radice più grande, molto spessa, forma un arco al centro, e radici più piccole si attorcigliano intorno a essa.",
+			"Molti germogli sottili e arricciati crescono da esse, ognuno con una punta acuta.",
+			"La pelle è liscia e color crema-marroncino, con strisce marroni e macchie verde vivo vicino al terreno, e alcune estremità delle radici sono verde scuro o rosso ruggine."
+		]
+	},
+	"Universal Node Root Deposit - Small 1": {
+		"text": [
+			"Un compatto groviglio di spesse radici giallastre sul terreno.",
+			"Una grande radice forma un arco al centro, e le altre si arricciano intorno a essa in anelli stretti.",
+			"Sottili germogli crescono da tutte le radici, curvi e con la punta acuta.",
+			"Le radici sono marrone sabbia con chiazze verde vivo, e le loro estremità sono verde scuro o marrone rossiccio."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Big 1": {
+		"text": [
+			"Tre massi blu-verde, con gli scheletri di pesci spinosi sopra.",
+			"Le rocce sono striate di bande grigio scuro e giallo spento.",
+			"Su ciascuno dei due più grandi c'è una colonna vertebrale grigia e nodosa, con costole corte e una fila di lunghe spine erette. A un'estremità c'è un teschio liscio con orbite vuote e una bocca aperta a forma di becco.",
+			"La roccia più piccola ha sopra solo un pezzo di colonna vertebrale, e altre ossa e un teschio staccato giacciono sul terreno tra le rocce."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Small 1": {
+		"text": [
+			"Una grande roccia blu-verde, con lo scheletro di un pesce spinoso steso lungo la sommità.",
+			"La colonna vertebrale è spessa e grigia, con costole corte e nodose su entrambi i lati e una fila di spine alte e sottili che si alzano da essa.",
+			"A un'estremità un teschio liscio e chiaro pende oltre il bordo della roccia, con orbite vuote e una bocca a forma di becco, spalancata.",
+			"La roccia ha crepe scure e chiazze giallo ruggine."
+		]
+	},
+	"Universal Node Stone Deposit - Big 1": {
+		"text": [
+			"Un grande gruppo di rocce nude grigio-blu, alcune arrotondate e altre appuntite.",
+			"Al centro c'è un enorme masso bitorzoluto, arrotondato in cima e profondamente segnato da pieghe, con una roccia bassa dalla cima piatta accanto.",
+			"Diverse pietre alte e appuntite stanno dritte vicino a entrambi, e la più alta supera il masso.",
+			"Rocce più piccole e più lisce, con venature scure e deboli macchie gialle, giacciono intorno alla base."
+		]
+	},
+	"Universal Node Stone Deposit - Small - Petrified Necropolis 1": {
+		"text": [
+			"Un grande masso nudo di pietra grigio-blu scuro, con due alte pietre appuntite accanto.",
+			"Il masso è bitorzoluto a un'estremità e scende liscio all'altra, con alcune macchie color ruggine.",
+			"Una delle pietre appuntite sta dritta, e l'altra si appoggia al fianco del masso.",
+			"Pietre più piccole e arrotondate, con venature scure e macchie giallo spento, giacciono intorno alla base."
+		]
+	},
+	"Universal Node Stormbird Nest - Big 1": {
+		"text": [
+			"Un nido largo, profondo e rotondo, intrecciato fitto con rametti verde oliva e pieno di uova.",
+			"Ci sono circa una dozzina di uova, quelle grandi in piedi e quelle piccole infilate in mezzo.",
+			"Sono blu, blu-verde e verde tenue, con chiazze più scure e più chiare.",
+			"Spessi bastoni storti spuntano dai lati e oltre il bordo, e rami grigi e spogli giacciono piatti sul terreno sotto il nido. Qui non c'è nessun uccello."
+		]
+	},
+	"Universal Node Stormbird Nest - Small 1": {
+		"text": [
+			"Un nido rotondo, intrecciato fitto con rametti verde oliva, con alcune grandi uova dentro.",
+			"Le uova stanno in piedi, e le più grandi si alzano ben sopra il bordo. Alcune sono blu e altre verde tenue, tutte con chiazze più scure e più chiare.",
+			"Spessi bastoni storti spuntano dai lati in tutte le direzioni.",
+			"Sotto il nido, rami grigi, sottili e spogli giacciono piatti sul terreno. Qui non c'è nessun uccello."
+		]
+	},
+	"Wood Node Flax - Big 1": {
+		"text": [
+			"Una fitta macchia di piante alte con fiori blu tenue.",
+			"I fiori crescono in grappoli rotondi in cima agli steli. Ognuno ha cinque larghi petali blu grigiastro, più scuri verso il centro, intorno a un piccolo punto giallo-verde.",
+			"Gli steli sono verde scuro e robusti, e si biforcano appena sotto i fiori.",
+			"Foglie lunghe, strette e verde vivo crescono tra gli steli."
+		]
+	},
+	"Wood Node Flax - Small 1": {
+		"text": [
+			"Poche piante alte, ognuna con un grappolo di fiori blu in cima.",
+			"I fiori sono ben aperti, con cinque petali rotondi blu grigiastro che diventano blu scuro intorno a un punto giallo-verde vivo.",
+			"Gli steli sono verde scuro e spessi, e si ramificano sotto i fiori.",
+			"Foglie lunghe, lisce e verde vivo crescono intorno agli steli, alcune dritte e altre curve verso l'esterno."
+		]
+	},
+	"Wood Node Moss Broccoli - Big 1": {
+		"text": [
+			"Una macchia di cinque piante di broccolo, ognuna a forma di piccolo albero.",
+			"In cima c'è un gruppo di teste rotonde verde scuro con la superficie rugosa, strette l'una all'altra.",
+			"Sotto, un stelo corto marrone chiaro si biforca in spessi rami che reggono le teste.",
+			"Grandi foglie dalle estremità arrotondate si aprono in cerchio intorno alla base di ogni stelo, blu-verde scuro al centro e verde vivo ai bordi."
+		]
+	},
+	"Wood Node Moss Broccoli - Small 1": {
+		"text": [
+			"Tre piante di broccolo spesse che crescono vicine, ognuna a forma di piccolo albero.",
+			"Ognuna ha un stelo corto marrone chiaro che si ramifica sotto un gruppo di teste rotonde verde scuro con la superficie rugosa.",
+			"Una pianta è più alta delle altre due.",
+			"Foglie larghe con i bordi verde chiaro si aprono intorno alla base degli steli, alcune quasi larghe quanto i gruppi di teste sopra."
+		]
+	},
+	"Wood Node Snail Broodmother - Big 1": {
+		"text": [
+			"Un guscio di lumaca gigante, posato su un'ampia base a forma di stella di carne blu.",
+			"Il guscio è alto e a cupola, con bande crema, verde grigiastro e giallo spento, e una spirale su ogni lato.",
+			"Diverse aperture corte e quadrate sporgono dalla sommità e dal dorso, nere all'interno.",
+			"La carne sotto il guscio è il corpo stesso della lumaca, rugosa, lucida e color turchese. Si allarga tutto intorno in spesse punte con estremità rosso scuro.",
+			"Lunghe spine chiare spuntano dalla carne intorno al guscio. Non si vede nessuna testa."
+		]
+	},
+	"Wood Node Snail Broodmother - Small 1": {
+		"text": [
+			"Un grande guscio di lumaca, posato su un'ampia base a forma di stella di carne blu.",
+			"Il guscio è alto, a cupola e chiuso, verde pallido, crema e giallo spento.",
+			"Una larga banda a coste passa sopra la sommità, e su ogni lato c'è una spirale con alcune ammaccature accanto.",
+			"La carne sotto il guscio è il corpo stesso della lumaca, rugosa, lucida e color turchese. Si allarga tutto intorno in spesse punte con estremità rosso ruggine. Non si vede nessuna testa."
+		]
+	}
+}

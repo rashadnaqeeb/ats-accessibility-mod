@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"Un piccolo cimitero quadrato in rovina, aperto verso il cielo, con un muro basso e rotto intorno e quattro lapidi all'interno.",
+			"A ogni angolo del muro c'è un pilastro corto e spesso, con un cappello piatto di rame arancione a forma di stella frastagliata.",
+			"A metà di ogni lato c'è un arco, più alto dei pilastri, costruito con pietra blu-verde chiaro e con un bordo dorato. Due degli archi sono interi. Gli altri due sono spezzati a metà altezza, e ne resta soltanto una metà curva.",
+			"Le lapidi stanno su un lastricato crepato, ciascuna in un piccolo mucchio di rocce. Sono di pietra color crema chiaro, arrotondate in alto, e ognuna è scolpita con un sole nero con le punte sopra una lunga linea nera.",
+			"Due spesse radici marroni escono dal terreno. Una si piega sopra un arco spezzato, e l'altra poggia di traverso sul muro in un angolo."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"Un grande arco di pietra, pieno di luce intensa, al centro di un cerchio di archi più piccoli.",
+			"L'arco grande sta da solo su due pesanti pilastri. È costruito con blocchi blu-verde e marrone-rosso, con una fascia dorata intorno alla sommità.",
+			"La luce riempie l'apertura da un lato all'altro, turchese al centro e blu-viola intenso ai bordi.",
+			"Gli archi più piccoli sono fatti della stessa pietra e dello stesso oro. Stanno uno accanto all'altro, ognuno condivide i pilastri con il successivo, e il cerchio è aperto sul davanti per lasciare un passaggio.",
+			"Il pavimento dentro il cerchio è un ampio disco di pietra verde chiaro, con anelli di linee di rame arricciate incastonati.",
+			"Dietro il cerchio un'enorme radice marrone esce da un lastricato rotto, e la sua punta si piega sopra gli archi."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Tre grandi archi di pietra, uno dietro l'altro, rimasti di un breve passaggio che ha perso quasi tutto il tetto curvo.",
+			"Il primo e l'ultimo arco sono interi. Sono spessi semicerchi di blocchi blu-verde e marrone-rosso, bordati di oro consumato, e poggiano su pilastri quadrati con fasce rosso ruggine.",
+			"L'arco di mezzo è spezzato vicino alla sommità, e l'estremità del suo bordo dorato sporge nell'aria.",
+			"Su un lato resta un pezzo curvo di tetto tra l'arco di mezzo e l'ultimo. I suoi blocchi chiari sono macchiati di muschio giallo-verde.",
+			"I muri che uniscono i pilastri lungo i lati sono per lo più crollati, bassi e frastagliati.",
+			"Sul pavimento del passaggio c'è una piccola piastra rotonda con anelli di rame incastonati, e pezzi aguzzi di pietra blu stanno dritti sopra e intorno."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"Le rovine di un tempio dalla forma più o meno quadrata, aperto verso il cielo, con archi spezzati lungo i lati.",
+			"L'ingresso è formato da due archi rotondi, uno accanto all'altro.",
+			"Di fronte a loro, al centro del muro in fondo, c'è un arco più grande, chiuso da un enorme lastrone eretto di roccia crema e arancione.",
+			"Sul lastrone è scolpito un sole nero con raggi ondulati. Una macchia di fuoco arancione brilla al centro del sole, e una lunga fessura nera scende da essa. Il retro del lastrone ha lo stesso sole.",
+			"Lungo entrambi i lati gli archi sono spezzati a metà altezza, e tra di loro restano pezzi di tetto curvo coperti di muschio.",
+			"Tutti gli archi sono di pietra blu-verde e marrone-rosso con bordi dorati.",
+			"Il pavimento al centro è un ampio disco chiaro con anelli di rame incastonati, e su ogni lato una spessa radice marrone si piega sopra il muro."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"Un grande baule del tesoro con un coperchio alto e arrotondato e il muso di un leone sul davanti.",
+			"Il muso è scolpito in pietra argentea, su una piastra rotonda che va dal coperchio quasi fino a terra.",
+			"Ha un aspetto arrabbiato, con sopracciglia folte, un naso largo e piatto e occhi arancioni stretti, e la bocca pende aperta sotto spessi baffi.",
+			"Il coperchio è di legno marrone-rosso con linee scure, angolari e a uncino incastonate.",
+			"Spessi cerchi di metallo blu-grigio passano sopra il coperchio da davanti a dietro, due intorno alla parte centrale e altri ravvicinati a ciascuna estremità.",
+			"La cassa sotto il coperchio è bassa, fatta di assi rosse su una pesante base di metallo. Serrature quadrate con buchi della chiave fissano i cerchi esterni alla cassa, davanti e dietro."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"Due pipistrelli morti, grandi come persone, distesi sulla schiena con i piedi uniti e le ali aperte a terra.",
+			"Le loro ali hanno lunghe dita ossute bianche con pelle rosso vivo tesa tra le dita. I loro musi sono lunghi e scuri con segni bianchi.",
+			"Un pipistrello indossa un mantello rosso corto con cappuccio bordato d'oro, e pantaloni marroni. La testa è appoggiata a un masso grigio.",
+			"L'altro è vestito di viola scuro dal cappuccio agli stivali.",
+			"Legata al petto di ciascun pipistrello c'è una macchina di ottone con una lente rotonda rossa e luminosa. La macchina ha due bracci di metallo snodati che finiscono in artigli, e questi stanno ai fianchi del pipistrello.",
+			"Un piccone con una lunga testa d'acciaio giace tra i due corpi, una pala dal manico corto giace accanto al masso, e rametti spogli e biforcuti spuntano dal terreno tutto intorno."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Due castori robusti e morti, con mantelli verde chiaro con cappuccio, distesi a terra con le loro asce accanto.",
+			"Uno giace sulla schiena con braccia e gambe ben aperte. Dentro il cappuccio aperto ci sono pelo arancione, un naso scuro e una lunga barba chiara che gli copre il petto.",
+			"L'altro giace a faccia in giù, con una cintura di cuoio marrone intorno al mantello e grossi guanti marroni. Una coda piatta e rotonda grigia spunta da sotto l'orlo.",
+			"Entrambe le asce hanno teste d'acciaio blu scuro e spessi manici marrone-rosso.",
+			"Alcuni rametti chiari e senza foglie spuntano dal terreno intorno ai corpi."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"Un cervo blu-grigio scuro con corna rosse luminose e una faccia di osso nudo, in piedi con la testa alta.",
+			"Le corna sono scure dove escono dalla testa, poi diventano rosso vivo. Si curvano molto verso i lati e si ramificano verso l'alto in punte aguzze.",
+			"Tra le corna pende una stella a quattro punte di luce dorata, con un bagliore rosso intorno.",
+			"La faccia è un teschio chiaro e screpolato, con un naso scuro e grandi occhi rosso vivo circondati da ombra.",
+			"Una folta criniera ispida blu-grigia copre il collo e il petto.",
+			"Il corpo è forte e liscio, e le zampe diventano quasi nere agli zoccoli.",
+			"Una luce gialla brilla sul terreno sotto il cervo, e scintille dorate e arancioni salgono nell'aria. Larghe strisce curve di luce gialla girano intorno a tutto l'animale."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"Un enorme barile disteso su un fianco, dentro un piccolo quadrato delimitato da una corda e da quattro corti pali di legno.",
+			"Il barile è di legno pesante marrone dorato con due larghi cerchi di metallo blu-grigio, e poggia su una grezza lastra di metallo fissata da grossi bulloni.",
+			"Al centro di un'estremità c'è un collare di ottone con sopra un volantino di valvola rosso vivo.",
+			"L'altra estremità ha un coperchio liscio, giallo spento, che sporge verso l'esterno.",
+			"La corda tra i pali è scura e allentata, e un piccolo cartello di legno senza scritte sta davanti al volantino."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"Un grande fiore rosso su uno stelo corto e spesso, con lunghi petali che pendono tutto intorno, quasi fino a terra.",
+			"In cima c'è un bulbo lucido nero e rosso, con un anello di perline rosse lucenti intorno.",
+			"Larghi petali rosso vivo si aprono da sotto il bulbo e si curvano verso il basso su ogni lato. Hanno venature scure e sfumano al nero sulle punte.",
+			"In mezzo pendono petali più lunghi e sottili che si piegano a metà e finiscono in punte aguzze.",
+			"Lo stelo è di legno scuro e contorto, e in basso si divide in diverse spesse radici che poggiano sul terreno."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"Un grasso calderone di ferro su quattro lunghe zampe meccaniche, con cinque tentacoli che crescono dalla parte superiore.",
+			"Le zampe si allargano da sotto la pentola, salgono fino a un ginocchio e scendono bruscamente piegate in piedi appuntiti. Sono coperte di placche di metallo blu bordate di oro spento, con grossi bulloni rotondi alle giunture.",
+			"La pentola è blu-grigia, graffiata, ammaccata e macchiata di ruggine, con un bordo spesso e arrotondato.",
+			"Qualcosa di magenta vivo brilla al suo interno, e i tentacoli crescono verso l'alto dal bagliore.",
+			"I tentacoli sono viola spento e screpolati sopra, con la parte inferiore chiara e a coste, e si restringono in punte scure e arricciate. Uno si alza dritto, e gli altri si curvano oltre il bordo e pendono verso il terreno.",
+			"Una fitta nebbia magenta sale in alte strisce tremolanti e si stende sul terreno da ogni lato, con puntini rosa luminosi che vi fluttuano dentro."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"Un piccolo accampamento semplice, con un cerchio di pietre al centro, una tenda bassa dietro e alcuni abitanti in piedi intorno.",
+			"Il cerchio è fatto di rocce grigio-blu e contiene una catasta ordinata di legna a cono. Non ci sono fiamme, ma da essa sale verso il cielo una lunga scia di fumo grigio.",
+			"Gli abitanti sono di specie diverse, e stanno vicino alla legna che fuma.",
+			"La tenda è un telo di stoffa steso su un grezzo telaio di legno, aperta a entrambe le estremità e incavata al centro. La stoffa è color crema e giallo senape, con una striscia verde vivo e turchese.",
+			"Da un lato delle pietre c'è un angolo di recinzione a pali e traverse, con una panca di assi all'interno e un secchio di legno sulla panca.",
+			"Dall'altro lato c'è una piccola pila di tronchi."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"Un accampamento semplice con un fuoco al centro, due tende basse da un lato e due panche dall'altro.",
+			"Il fuoco brucia giallo e arancione in un cerchio di rocce grigio-blu. Ne volano scintille, e una scia di fumo grigio chiaro sale molto in alto. Alcuni abitanti di specie diverse stanno intorno alle fiamme.",
+			"Le panche sono semplici assi, vicine al fuoco.",
+			"Le tende sono teli di stoffa incavati su telai di legno, aperti a entrambe le estremità. La stoffa è color crema e giallo senape, con strisce verde vivo e turchese, e un secchio di legno sta dietro una delle tende.",
+			"Accanto a quella tenda c'è una pila di tronchi, e accanto ai tronchi c'è un grande ceppo d'albero con un'ascia conficcata in cima.",
+			"Spesse recinzioni di legno stanno intorno a due angoli opposti dell'accampamento, una dietro le tende e una dietro le panche."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"Un carro coperto con un tetto arrotondato, inclinato verso il basso a un angolo dove si è staccata una ruota.",
+			"Il tetto è fatto di tavole rosso vivo con bordi di metallo blu.",
+			"A metà di ogni lato pende un gagliardetto appuntito verde e dorato, e i muri blu scuro dietro sono dipinti con bande bianche che si incrociano.",
+			"Una bassa recinzione di assi gialle corre intorno alla parte inferiore del carro, su un pesante telaio blu.",
+			"Tre delle ruote sono al loro posto, grandi e a raggi, con cerchioni blu. La quarta è appoggiata all'angolo da cui si è staccata.",
+			"Il carico giace a terra su entrambi i lati del carro: piccole casse con bordi di metallo, un barile su un fianco e sacchi aperti. Un'ascia è appoggiata a una delle casse, e un piccone giace nella terra."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Due carri coperti con tetti arrotondati, uno dietro l'altro, con il secondo girato di traverso.",
+			"I tetti sono fatti di tavole rosso vivo con bordi di metallo blu.",
+			"A metà di ogni lato pende un gagliardetto appuntito verde e dorato, e i muri blu scuro dietro sono dipinti con bande bianche che si incrociano.",
+			"Una bassa recinzione di assi gialle corre intorno alla parte inferiore di ogni carro.",
+			"Entrambi i carri poggiano piatti a terra sui loro pesanti telai blu, senza ruote sotto.",
+			"Le grandi ruote a raggi sono lì vicino, alcune affondate a metà nella terra e altre distese in piano.",
+			"Una piccola porta di legno ad arco è appoggiata all'estremità di un carro.",
+			"Il carico giace lungo entrambi i lati: barili, piccole casse con bordi di metallo, sacchi marroni e giare rotonde verdi. C'è un piccone a terra, e un'ascia giace di traverso su una delle ruote piatte."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Due carri distrutti vicini tra loro, con un enorme fiore che cresce sul tetto di ciascuno e un terzo fiore sulle casse dietro.",
+			"I fiori sono larghi quasi quanto i carri. I loro petali penduli sono viola chiaro, blu scuro sulle punte, con macchie rotonde rosse e turchesi.",
+			"Al centro di ogni fiore ci sono fauci scure e aperte con denti storti giallastri, e antenne lunghe e sottili che si arricciano fino a punte turchesi luminose.",
+			"I carri sono telai aperti di legno giallo-marrone con giunture di metallo blu.",
+			"Uno sta dritto, con un telo arancione strappato sopra la parte superiore arrotondata, decorato con zigzag blu.",
+			"L'altro è inclinato in avanti, con un telo rosso strappato sul tetto, e una delle sue ruote piene giace piatta a terra accanto.",
+			"A terra accanto ai carri, un castoro con la barba e un mantello verde giace morto sulla schiena accanto a un'ascia. Una persona in giallo giace a faccia in giù sul lato più lontano."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"Un'alta statua di pietra di una figura con cappuccio, in piedi sopra una coppa di luce rosa vivo, con tentacoli di pietra che crescono dalla schiena.",
+			"Tutto è scolpito in pietra blu-verde, su una base rotonda a gradini con piccole spirali incise.",
+			"Dentro il profondo cappuccio c'è solo oscurità, con due sottili fessure rosa al posto degli occhi.",
+			"La veste è aperta sotto il cappuccio, e il petto all'interno è coperto di creste viola curve e carnose.",
+			"Davanti alla figura, un grosso stelo sale dalla base e si divide in tentacoli arricciati che reggono la coppa da tutti i lati. Aguzze punte di pietra stanno erette intorno al bordo.",
+			"Nella coppa brucia una palla di luce, bianca al centro e rosa vivo intorno, con sottili fiamme viola e blu che si alzano da essa.",
+			"I tentacoli sulla schiena della figura sono spessi e si arricciano in ogni direzione, e le loro punte smussate sono punteggiate di ventose scure."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"Un piccolo accampamento intorno a un fuoco, con due alte gabbie di ferro vuote dietro e due tende basse davanti.",
+			"Le gabbie sono abbastanza grandi perché ci stia in piedi una persona, fatte di spesse sbarre blu-nere, con una punta su ogni angolo superiore. La porta di una è socchiusa, e il davanti dell'altra è spalancato.",
+			"Prigionieri evasi di specie diverse stanno vicino al fuoco. Il fuoco brucia giallo e arancione in un cerchio di rocce, con scintille e una colonna di fumo grigio che si alzano da esso.",
+			"Le tende sono teli incavati di stoffa color crema e giallo senape con strisce verdi e turchesi, aperti a entrambe le estremità.",
+			"Da un lato delle gabbie c'è un mucchio di casse e barili, e dall'altro stanno uno scudo e una spada.",
+			"A ogni angolo dell'accampamento c'è una fila di spessi pali di legno, piegata intorno all'angolo. Sono affilati in punte chiare, e ognuno ha un collare di ferro con punte."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"Una sala lunga e bassa con angoli arrotondati, muri bianchi e un tetto viola, con un grande baldacchino di stoffa viola steso sopra.",
+			"Il baldacchino è un semicerchio, sostenuto da un grosso palo sul retro del tetto. Cinque lunghe aste di ottone e blu si aprono dalla cima del palo, con la stoffa incavata tra l'una e l'altra.",
+			"Sotto il baldacchino la parte centrale del tetto è aperta verso il cielo.",
+			"Lungo il davanti e il retro dell'apertura corre una fila di finestre arrotondate con vetri colorati, blu, viola, turchesi e verdi.",
+			"A entrambe le estremità il tetto scende a gradini viola, con tubi blu e di ottone lungo il bordo.",
+			"Il muro anteriore è una fila di strette porte ad arco tra pali dorati e curvi, ombreggiata da una striscia di stoffa viola chiaro. Un sempreverde appuntito in un vaso bianco sta a ogni angolo anteriore."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"Un cumulo di roccia grigio-blu con una piccola porta di legno sul davanti, un teschio di pesce sopra la porta e punte su entrambi i lati.",
+			"La roccia è rugosa e piegata, e sale fino a un picco smussato, con chiazze di muschio verde lungo il retro.",
+			"La porta è semplice, fatta di assi marrone scuro, incassata in profondità tra due rigonfiamenti di roccia.",
+			"Il teschio pende sopra in un bordo rotondo di metallo, così grande che copre la parte alta della porta. È chiaro, con orbite rotonde nere e una sottile mascella inferiore che pende aperta.",
+			"Le punte spuntano dal terreno in un gruppo irregolare ai due lati della porta, inclinate verso l'esterno. Ognuna è un'asta di legno legata con metallo grigio, con un lungo osso aguzzo come punta.",
+			"Sul lato, in basso accanto alla roccia, giacciono un teschio rotondo e un osso staccato."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"Una torre di legno alta e snella coperta di ossa e zanne, su un mucchio di massi scuri, con una luce verde che brilla vicino alla sommità.",
+			"Il tetto è un cappuccio appuntito di pelle squamosa marrone dorato, tagliata in punte irregolari lungo il bordo inferiore.",
+			"Otto lunghe zanne chiare tengono ferma la pelle. Sono unite alla punta da un collare di metallo, e da lì si curvano sul cappuccio e verso l'esterno fino a punte aguzze.",
+			"Subito sotto il cappuccio la torre è aperta tutto intorno, e una luce verde vivo e scintille verdi escono dall'apertura.",
+			"Il fusto sotto è di legno marrone con tre anelli di ferro borchiati intorno. Lunghe e sottili ossa sono legate di traverso sul legno, e tre file di enormi zanne curve stanno erette intorno, una fila sopra l'altra.",
+			"A terra intorno ai massi, gruppi di pali di legno con la punta d'osso sono inclinati verso l'esterno."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"Un piccolo e affollato campo di guerra con due tende dentro una recinzione di alti pali, con un ingresso a ciascuna estremità.",
+			"I pali sono di legno spesso, fasciati di metallo grigio e con lunghe punte screpolate di osso chiaro.",
+			"Ogni ingresso è fatto di due alti pali e una traversa. Punte d'osso puntano verso l'alto dai pali e verso l'esterno dalle estremità della traversa.",
+			"Al centro di ogni traversa c'è un grande teschio di pesce in un bordo rotondo di metallo, rivolto verso l'esterno, con la sottile mascella che pende aperta.",
+			"Le tende all'interno sono teli inclinati di pelle su telai di legno. La pelle è rosso mattone in basso, poi giallo paglierino con una fila di punte dipinte, poi verde vivo lungo la sommità.",
+			"Accanto a un ingresso ci sono un mucchio di sacchi bianchi e due giare verdi. Accanto all'altro, un corto palo di ossa impilate regge uno scudo rotondo."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"Una grande creatura ingobbita, metà uomo e metà anguilla, con pelle blu lucida e un'enorme coda.",
+			"La testa è lunga e smussata e sporge in avanti su un collo spesso, con piccoli occhi color ambra e una larga bocca piena di zanne storte.",
+			"La mascella inferiore e i lati della gola sono rosso vivo.",
+			"Una alta pinna rossa corre dalla parte posteriore della testa lungo la schiena arcuata.",
+			"Ha il largo e muscoloso petto di un uomo, con il ventre chiaro, avambracci rossi e mani rosse con artigli. I piedi sono palmati, con del magenta tra le dita.",
+			"La coda è più spessa delle gambe e più lunga della sua altezza. Si curva dietro di lui, con una pinna rossa lungo tutta la sua lunghezza.",
+			{
+				"working=no": "L'indovino sta curvo, con le mani tenute vicine davanti a sé.",
+				"working=Blue": "Sottili veli di luce blu vorticano intorno al corpo e alla coda dell'indovino, e le mani si tendono davanti a lui.",
+				"working=Red": "Le mani dell'indovino sono alzate e brillano di luce rossa. Sottili veli di luce rossa vorticano intorno al corpo, e forme irregolari rosso scuro salgono nell'aria sopra di lui."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"Un corto palo fatto di ossa, con un grande teschio di pesce davanti e una grossa punta in cima.",
+			"La punta è un lungo cono di osso screpolato color avorio, incastonato in un collare di legno frastagliato e rivolto dritto verso l'alto.",
+			"Subito sotto c'è uno scudo rotondo di metallo, e il teschio sporge dal centro dello scudo.",
+			"Il teschio è liscio e a cupola, con profonde orbite scure, un piccolo muso smussato e una sottile mascella che pende aperta.",
+			"Sotto lo scudo il palo è coperto da tre spessi pezzi nodosi di colonna vertebrale, uno sopra l'altro. Ognuno ha un osso spesso e corto che si curva verso l'alto su entrambi i lati, e una sottile spina curva che sporge dal retro.",
+			"La parte inferiore del palo è un semplice manicotto di metallo."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"Un grande busto di pietra su un piedistallo, davanti a un muro pieno con la sommità arrotondata.",
+			"Il busto è più alto del suo piedistallo ed è scolpito in liscia pietra grigia. Raffigura una figura con un profondo cappuccio, con un mantello raccolto in pesanti pieghe più in basso.",
+			"Sotto il cappuccio non c'è nessun volto, solo oscurità e due piccoli occhi arancioni obliqui.",
+			"Il muro dietro è costruito con blocchi blu-verde e marrone-rosso, con un bordo dorato intorno alla sommità curva.",
+			"In alto al centro del muro c'è un grande disco d'oro con rivetti intorno al bordo. Sul disco c'è il volto di un mostro, con quattro occhi viola stretti e un largo ghigno pieno di lunghi denti appuntiti. Il retro del muro ha lo stesso volto.",
+			"Dei muri su entrambi i lati restano solo dei monconi, e pezzi frastagliati di pietra azzurro chiaro stanno intorno al terreno nudo davanti."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"Due volpi morte, snelle e dalle lunghe zampe, distese a pochi passi di distanza con trappole e armi intorno.",
+			"Una giace sulla schiena con le mani nere alzate oltre la testa. È vestita di verde foglia con una cintura marrone-rosso, e ha una criniera arancione vivo e orecchie blu.",
+			"L'altra giace a faccia in giù con una tunica verde acqua con un motivo di foglie. Aguzze punte scure stanno erette intorno alla testa, e lo stretto muso arancione e bianco è girato di lato.",
+			"Entrambe hanno code lunghe e spesse, striate di arancione e grigio e con la punta bianca.",
+			"Proprio accanto al muso della seconda volpe c'è una trappola d'acciaio aperta, un anello di denti appuntiti, e dietro la trappola stanno tre spessi pali affilati.",
+			"Vicino alle mani delle volpi giacciono uno scudo rotondo di legno con un largo bordo d'acciaio e una falce dal manico corto. Rametti secchi e biforcuti spuntano dal terreno qua e là."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"Due rane morte, grandi come persone, distese vicine tra pietre da costruzione e attrezzi caduti.",
+			"Una è molto grassa, con un corpo nudo verde chiaro in pesanti pieghe. Indossa un gonnellino bianco e bordeaux e polsini di cuoio allacciati.",
+			"Un occhio rosso è aperto sul lato della larga testa, e un braccio si tende verso un grande maglio di legno.",
+			"L'altra rana è più snella, con una cresta rossa appuntita e segni rossi intorno agli occhi. È vestita con una tunica bianca con un largo collare dorato e bracciali dorati, e le braccia sono tese dritte ai lati.",
+			"Entrambe hanno mani blu e lunghi piedi piatti blu.",
+			"Da un lato dei corpi ci sono due blocchi grigi tagliati con cura, uno sopra l'altro, con una pala accanto. Dall'altro lato un terzo blocco sta accanto a una spessa asse screpolata."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"Un grande serbatoio di metallo, in piedi, con tubi piegati che ne escono e nuvole di vapore bianco su entrambi i lati.",
+			"Il serbatoio è rotondo e spesso, blu polveroso, con tre pesanti cerchi di ottone e un coperchio liscio a cupola.",
+			"Da ogni lato un grosso tubo si piega verso il terreno, con un piccolo volantino di valvola rosso a metà altezza. Un forte getto di vapore bianco esce verso l'esterno accanto a ogni volantino e si allarga in una fitta nuvola.",
+			"Un terzo tubo scende curvando dal davanti del serbatoio fino alla parte superiore di un bruciatore basso e rotondo, e altro vapore sale dove si incontrano.",
+			"Il bruciatore è di metallo blu sopra e di assi scure e bruciacchiate sotto, su una lastra irregolare di ottone, con un debole bagliore rosso intorno alla sommità.",
+			"Brevi beccucci sporgono tutto intorno, e brillano di arancione all'interno."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"Un'alta statua di pietra di una signora in una veste lunga e ampia, con la testa di pipistrello e ali al posto delle mani.",
+			"Le orecchie sono molto grandi e stanno dritte verso l'alto. Sotto le orecchie il volto è tutto muso e bocca, rugoso e senza occhi visibili, e le fauci sono aperte e mostrano zanne aguzze.",
+			"Sta molto eretta, con la vita stretta, spalle arrotondate e gonfie e una parte superiore aderente con una profonda scollatura a V.",
+			"Le braccia scendono davanti alla gonna, e lì le mani diventano ali. Lunghe dita ossute arrivano quasi a terra, con pelle di pietra tra le dita che copre entrambi i lati della gonna.",
+			"Dietro di lei la gonna pende a strati di lunghi pannelli appuntiti, fino a una base bassa, rotonda e irregolare.",
+			"La pietra è blu-grigia e finemente screpolata. C'è del rosso scuro negli incavi e lungo i bordi delle ali, e una grande macchia rosso vivo tra le spalle."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"Il fantasma di un cervo, fatto di luce blu vivo, in piedi con calma e la testa alta.",
+			"Il bagliore è più forte lungo il suo contorno, e l'interno del corpo è più tenue e più scuro.",
+			"Le corna si curvano verso i lati e si biforcano verso l'alto in punte sottili e aguzze, e diventano rosse verso le estremità.",
+			"Una stella dorata brilla in mezzo, in un bagliore rotondo e caldo.",
+			"Il muso del cervo è lungo e ossuto e screpolato dappertutto, con orbite scure e un debole lucore rosso al loro interno.",
+			"Lungo il collo e il petto si distingue un pelo ispido.",
+			"Le zampe diventano bianche in basso, dove una luce dorata brilla sul terreno. Tutto intorno, sottili strisce di luce azzurra salgono nell'aria, con minuscoli punti dorati e blu che fluttuano in mezzo."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un enorme uccello blu in piedi sopra le sue uova, in un largo nido sopra un masso chiaro.",
+			"È in parte corvo e in parte drago, con piume irregolari blu scuro, una cresta spinosa e un pesante becco argenteo a uncino.",
+			{
+				"working=no": "La testa dell'uccello è alzata e il becco è chiuso, e i piccoli occhi blu vivo osservano la terra intorno a lei.",
+				"working=yes": "L'uccello è accovacciato sul nido con il collo teso e il becco spalancato in un urlo furioso, e i piccoli occhi brillano di blu vivo."
+			},
+			"Le ali sono di pelle nuda e coriacea, viola lungo il braccio e blu-grigio chiaro sotto. Si curvano ai due lati e pendono oltre il bordo del nido.",
+			"Una lunga coda di piume appuntite sporge dietro di lei.",
+			"Davanti alle zampe scure e artigliate giacciono tre uova screziate turchese chiaro.",
+			"Il nido è una conca poco profonda di rametti marroni compattati, con radici storte che sporgono intorno al bordo.",
+			"Il masso sotto è più stretto del nido. È roccia biancastra macchiata di giallo e verde, con pietre più piccole intorno alla base."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"Una volpe magra e con le corna, in una bella armatura verde acqua, in piedi accanto a un pesante carretto di legno.",
+			"Il volto è arancione vivo, con la mascella bianca e occhi blu vivo, e due lunghe corna verde acqua si curvano verso l'alto e all'indietro dalla testa.",
+			"Indossa un pettorale aderente e larghe spalliere di verde acqua lucido, bordate di rame arricciato, con piastre a forma di foglia che pendono dalle spalle.",
+			"Sotto una cintura marrone, i larghi pantaloni verde acqua sono rattoppati con cuoio e raccolti al ginocchio, con uno stemma nero e dorato a spirale su ogni coscia.",
+			"Le braccia sono coperte di pelo bianco, con lunghe mani nere, e i piedi sono neri e nudi.",
+			"Il carretto accanto a lui è aperto in alto, con quattro grandi ruote fasciate di ferro, spessi montanti quadrati agli angoli e fianchi curvi di legno. Una rampa di assi scende da un'estremità.",
+			"Il carretto è pieno di casse, pentole e sacchi, con un piccone, una pala e un rotolo di stoffa blu.",
+			"Accanto al carretto c'è una grezza panca di tronchi con una pentola di metallo sopra."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"Una snella donna volpe con le corna, in piedi accanto a un carro aperto pieno di pentole e sacchi.",
+			"Ha un volto stretto arancione e bianco, un naso scuro e occhi blu vivo, e due lunghe corna blu-grigie si curvano all'indietro dalla fronte.",
+			"I capelli arancioni pendono dietro di lei in ciuffi appuntiti e sovrapposti.",
+			"Indossa una parte superiore verde chiaro con una spalliera a foglie, una fascia in vita marrone-rosso e aderenti calzamaglie verdi con un motivo di venature di foglia scure.",
+			"Le braccia sono bianche, con ciuffi appuntiti ai gomiti e lunghe mani nere, e dietro di lei c'è una spessa coda a strisce arancioni e bianche.",
+			"Il carro è una cassa bassa e aperta di legno dorato su quattro ruote a raggi con cerchioni di ferro, e un telo verde intenso pende lungo ogni lato.",
+			"Dentro ci sono grandi pentole argentee, casse, sacchi rattoppati e un rotolo di stoffa blu.",
+			"Davanti, due spesse travi sporgono con una catena di ferro con punte appesa in mezzo, e dietro c'è una sponda inclinata fatta di vecchie assi."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"Una lucertola curva con un largo cappello di paglia, che tende una lanterna luminosa accanto a un carro coperto.",
+			"Il cappello è rotondo, con una punta di metallo al centro, e sotto si vedono solo la punta del lungo muso marrone a uncino e la mascella inferiore chiara.",
+			"Indossa una tunica viola scuro incrociata sul petto, con punte irregolari alle spalle, e una pelliccia ispida color ruggine sulla schiena. I pantaloni sono larghi, e gli stivali sono alti e scuri.",
+			"Le braccia e le mani sono avvolte in bende grigie, come la lunga coda che sporge dietro di lui.",
+			"La lanterna emette una calda luce arancione.",
+			"Il suo carro è alto e con i lati aperti, su quattro ruote piene di legno con cerchioni di metallo blu-verde. Una stoffa viola vivo è tesa sulle costole curve del suo tetto.",
+			"Casse, pentole e sacchi sono ammassati all'interno, e una rampa di assi sale a un'estremità.",
+			"Accanto al carro c'è una piccola panca di tronchi con una giara di argilla sopra."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"Un cervo dorato con corna luminose, in piedi con la testa alta.",
+			"Le corna sono giallo vivo chiaro. Si curvano molto verso i lati e si ramificano verso l'alto in lunghe punte aguzze.",
+			"Una stella con quattro lunghe punte brilla in mezzo, con un vivo bagliore dorato intorno.",
+			"Il muso del cervo è scuro e liscio, blu fumo con sottili crepe, con segni marroni intorno alla fronte e stretti occhi blu vivo.",
+			"Una folta criniera bianca e riccia copre il collo e il petto.",
+			"Il manto è oro caldo su un corpo forte e largo e diventa marrone lungo le zampe, e la coda è corta e soffice.",
+			"Una luce dorata brilla sul terreno sotto il cervo, e minuscole luci gialle fluttuano intorno a esso. Larghe strisce curve di luce gialla girano nell'aria su entrambi i lati."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"Una statua di pietra di un cervo con grandi corna dorate, che china la testa su una coppa del fuoco vuota, su una bassa piattaforma rotonda.",
+			"Le corna sono alte quasi quanto il resto della statua. Sono larghe e contorte, e si curvano verso l'alto e verso l'esterno fino a punte a uncino.",
+			"La testa è piccola, con un ornamento dorato appuntito sulla fronte, e c'è un collare dorato a gradini intorno al collo.",
+			"Sotto il collare non c'è nessun corpo di animale, solo un mantello cavo di liscia pietra blu-verde, aperto sul davanti. I suoi due bordi si curvano in avanti e verso il basso ai due lati della coppa.",
+			"La coppa è larga e rotonda, con pietre appuntite e curve erette intorno al bordo.",
+			"La piattaforma sale a gradini, scolpita con spirali e cerchi e macchiata di muschio giallo-verde.",
+			"Sul retro del mantello è dipinto un albero nero, con rami e radici che si arricciano in spirali."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Due arpie morte, distese sulla schiena, piede contro piede, con le loro ali bianche aperte a terra.",
+			"Sono alte e molto magre, metà persona e metà uccello. Al posto delle braccia hanno ali, bianche alla spalla e blu sulle punte, e le loro lunghe zampe nere da uccello finiscono in piedi artigliati blu-grigi.",
+			"Ognuna indossa un profondo cappuccio bianco a forma di becco di uccello, e i volti al suo interno sono azzurri.",
+			"I loro vestiti sono tute viola aderenti bordate d'oro, sotto mantelli chiari e aperti, e una ha una fascia rosso vivo attraverso il petto.",
+			"Da un lato di loro c'è una cassa di legno con un telaio d'acciaio, e dall'altro un grosso barile giace su un fianco.",
+			"Rametti spogli spuntano dal terreno intorno a loro."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Due persone morte con mantelli giallo vivo, distese a faccia in giù con i cappucci alzati.",
+			"La più grande è un uomo robusto con le braccia tese ai due lati e le mani nude. Il lungo mantello ha una cintura di cuoio marrone e si apre intorno alle gambe, sopra pantaloni scuri e pesanti stivali marroni.",
+			"La persona più piccola giace a pochi passi di distanza con entrambe le braccia piegate, con una tunica grigio scuro sopra il giallo, con guanti e stivali neri.",
+			"Di nessuno dei due si vede il volto.",
+			"Un piccone con una testa d'acciaio scura giace oltre il cappuccio dell'uomo, e un secchio di legno vuoto con una fascia blu sta accanto ai piedi. Rametti secchi e chiari spuntano dal terreno intorno ai corpi."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"Una talpa gigante e malata con la metà anteriore del corpo fuori da una buca nel terreno e la schiena aperta in due lungo il centro.",
+			"Due possenti braccia poggiano ai due lati della buca, e finiscono in mani bianche e ossute con artigli lunghissimi.",
+			"La pelle è rugosa, blu e viola, e una crosta rosso vivo copre la gobba della schiena.",
+			"La ferita corre lungo la spina dorsale dalle spalle al collo. Al suo interno, due file di costole chiare si incontrano al centro, con carne rossa e viva intorno.",
+			"La testa pende bassa. È appuntita e chiazzata di rosso, con un gruppo di occhi neri e lucidi di diverse dimensioni e denti storti lungo la mascella.",
+			"Al posto del naso ha un fascio di tentacoli rosa e carnosi.",
+			"Il resto del corpo è nascosto nella buca scura, e un anello irregolare di terra smossa giace intorno."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"Il grosso ceppo gonfio e blu di un albero, spaccato in due in cima.",
+			"Due alte falde arricciate di corteccia stanno erette ai lati dell'apertura, una più alta dell'altra. Il loro interno è carne rosa, dall'aspetto bagnato, con bordi frastagliati.",
+			"In mezzo il tronco è cavo e nero, e sottili rami morti spuntano dal buco.",
+			"Altri rametti scuri e spogli sporgono ai due lati, appena sotto le falde.",
+			"Il tronco è corto, con corteccia blu vivo, rugosa e contorta, e sul retro c'è un profondo buco ovale.",
+			"In basso, al posto delle radici comuni, alcuni grossi tentacoli blu spento giacciono arrotolati a terra, con le punte arricciate."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"Un elegante e forte cavallo verde con una pinna al posto della criniera e la lunga coda di un pesce.",
+			"È verde acqua scuro lungo il dorso, verde vivo sulle zampe, giallo-verde sul petto e crema sotto la pancia.",
+			"Il muso è lungo e stretto, con occhi chiari sotto palpebre pesanti. Una dura cresta gialla corre dalla fronte al naso, dove termina in un becco.",
+			"Una alta pinna scura dal bordo ondulato sta lungo il collo arcuato, e strisce nere attraversano i lati del collo sotto.",
+			"Il corpo e gli zoccoli sono quelli di un cavallo, ma una pinna irregolare pende dietro ogni zampa posteriore.",
+			"La coda è spessa e spinosa, e lunga quasi quanto il resto dell'animale. Si curva da un lato e finisce in una pinna blu con due punte."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"Un grasso calderone blu su quattro lunghe zampe meccaniche, pieno di liquido verde che ribolle.",
+			"La pentola è ammaccata e butterata dappertutto, con un bordo spesso e ruvido.",
+			"Il liquido arriva quasi fino in cima. È torbido e verde vivo con strisce arancioni, e lucide bolle verdi salgono da esso.",
+			"Una nebbia verde brillante e luminosa si allarga dalla pentola su tutto ciò che sta vicino, con gocce di luce verde che vi fluttuano dentro.",
+			"Le zampe si allargano in basso da sotto la pentola, salgono fino a un ginocchio e scendono fino a punte strette. Sono coperte di placche di metallo blu sovrapposte con bordi di bronzo, con grossi bulloni chiari attraverso le giunture.",
+			"Tra la pentola e il ginocchio, ogni zampa ha un paio di piccole ruote idrauliche chiare, e liquido verde schizza e gocciola da alcune di esse."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"Una torre di metallo alta e snella in tre parti: una base rotonda di ferro, sopra una gabbia dorata a cupola, e una sottile colonna che finisce in una punta.",
+			"La punta è un semplice cono scuro.",
+			"Sotto la punta la colonna è di metallo blu-grigio, con tre spessi collari intorno, il più largo in basso. Ogni collare è una coppia di dischi d'acciaio con un anello di denti d'ottone in mezzo.",
+			"Il collare più basso poggia sulla gabbia. Una larga fascia dorata corre intorno alla sommità della gabbia, incisa con motivi quadrati, e nervature dorate curve scendono dalla fascia alla base. C'è del macchinario nello spazio scuro in mezzo.",
+			"La base è un pesante anello di ferro nero intorno alla parte inferiore delle nervature.",
+			"Quattro spesse travi di ferro sporgono da essa a croce, e le loro parti superiori sono segnate da linee frastagliate rosso ruggine."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Due lucertole morte con vestiti scuri, distese vicino a un alto stendardo rosso.",
+			"Lo stendardo pende da un grosso palo di legno, su una traversa che si curva verso l'alto alle estremità, e aguzzi segni bianchi corrono lungo tutta la sua lunghezza.",
+			"Una lucertola giace a faccia in giù davanti, con una pelliccia marrone-rosso sulle spalle. Un largo cappello rotondo con una punta d'acciaio le nasconde la testa.",
+			"La spessa coda giace tra le gambe, e la coda e le braccia sono avvolte in stoffa grigia.",
+			"L'altra lucertola giace sulla schiena con le braccia aperte, vestita di viola scuro. Il muso ossuto marrone dorato punta verso il cielo, e il cappello è rovesciato all'indietro a terra dietro la testa.",
+			"Un terzo cappello giace da solo con un'ascia sopra, e una seconda ascia giace vicino allo stendardo. Rametti chiari e biforcuti spuntano dal terreno intorno a loro."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"La metà anteriore di una piccola nave di legno, sopra un masso con la prua inclinata verso l'alto nell'aria.",
+			"Lo scafo è fatto di assi marroni con pesanti parapetti scuri, e anelli di catena pendono lungo i fianchi.",
+			"Un lungo palo punta verso l'alto dalla punta della prua. All'altra estremità, più bassa, lo scafo finisce in una fila di tavole rotte.",
+			"L'albero sta a quell'estremità rotta, inclinato all'indietro, con una traversa vicino alla cima e una vela strappata che pende da esso.",
+			"La vela è arancione-rosso vivo e strappata in lunghe strisce ai lati. Su di essa è dipinta una furiosa maschera dorata, con occhi a fessura, corna e zigomi aguzzi.",
+			"A terra sotto la prua sollevata giace un altro pezzo rotto di scafo, rovesciato su un fianco in modo che si veda il suo interno cavo, con delle assi mancanti.",
+			"Rocce grigie giacciono intorno al masso, e una pietra aguzza spunta attraverso il ponte."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"Un verme bianco, spesso e corto, con un'enorme bocca piena di denti, che spunta dritto dal terreno.",
+			"Si vedono solo la testa e un po' del collo. La testa è smussata, e la pelle è floscia e rugosa e si allarga in pieghe in basso.",
+			"Non ci sono occhi né naso.",
+			"La testa è inclinata all'indietro, con un'ampia bocca sulla sommità. Sopra c'è una fila di lunghi denti color avorio in una larga fascia di gengiva rossa e umida, e sotto c'è un pesante labbro che si piega verso il basso agli angoli.",
+			"Visto da dietro, il verme è una gobba liscia, chiara e arrotondata.",
+			"Tutto intorno c'è un anello rialzato di terra marrone e pietre rotte, con bordi frastagliati."
+		]
+	},
+	"Mole": {
+		"text": [
+			"Una talpa blu gigante con la metà anteriore del corpo fuori da una buca nel terreno.",
+			"Due grandi braccia poggiano ai due lati della buca, blu alla spalla e chiare dal gomito in giù.",
+			"Le mani sono bianche e ossute, con lunghissimi artigli curvi aperti sul terreno.",
+			"Tra le braccia c'è una schiena gobba, coperta da una spessa pelle con profonde creste rugose che corrono intorno al corpo.",
+			"La testa è piccola rispetto alle sue dimensioni e pende bassa. Si restringe in un lungo muso nudo marrone-rosato con un naso scuro e umido, e la bocca rossa sotto è aperta. Non si distinguono occhi.",
+			"Il resto del corpo è nascosto nella buca scura, e un anello irregolare di terra marrone e pietre giace intorno."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"Un pilastro spesso, a quattro lati, di pietra turchese con una punta aguzza, in un cumulo di roccia marrone.",
+			"La punta è una piramide alta, liscia e chiara.",
+			"Sotto, ogni lato del pilastro ha un alto pannello incassato con la sommità appuntita.",
+			"In ogni pannello lo stesso segno brilla di blu vivo: due anelli collegati sopra una forma di foglia che punta verso il basso.",
+			"Una fila di piccoli segni scuri corre sotto il segno.",
+			"Il pilastro si allarga leggermente verso il basso, dove la roccia marrone gli sta intorno in pesanti strati piegati, con del verde negli incavi.",
+			"Alcune lastre rotte giacciono intorno alla base."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"Un gruppo di vecchie macchine, un alto serbatoio e una grossa caldaia uniti da un tubo, con tre enormi fiori che crescono sopra.",
+			"Il serbatoio sta dritto, di metallo blu con cerchi di ottone, e uno dei fiori cresce sopra.",
+			"La caldaia giace su un fianco su corti sostegni di metallo, e gli altri due fiori crescono sopra, uno a ciascuna estremità.",
+			"La parte centrale della caldaia è coperta d'oro, modellato su ogni lato nel volto sogghignante di una rana con occhi turchesi vivo.",
+			"I fiori sono grandi quasi quanto il serbatoio. I loro petali penduli sono viola chiaro, blu scuro sulle punte, con macchie rotonde rosse e turchesi.",
+			"Al centro di ogni fiore ci sono fauci spalancate con zanne gialle storte, e antenne lunghe e sottili si arricciano accanto alle fauci, finendo in punte turchesi piatte e luminose.",
+			"Davanti al serbatoio, le metà superiori di due ruote dentate spuntano da basi di metallo. Dietro le macchine ci sono un barile di acqua blu vivo, due boccette rotonde e alcune casse."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"Un albero spesso e spoglio che si inclina molto da un lato, ambra e marrone-rosso in basso, con rami bianchi.",
+			"Il tronco è liscio, ambra vivo da un lato e marrone-rosso intenso dall'altro, con una venatura ondulata.",
+			"Si curva mentre sale, e nella curva un secondo ramo più piccolo cresce nella direzione opposta, così l'albero ha la forma di una Y storta.",
+			"A metà di ogni ramo principale il legno diventa pietra bianca. Da lì in poi i rami sono corti, aguzzi e biforcuti, senza una sola foglia.",
+			"Il bianco scende nell'ambra in strisce irregolari.",
+			"In basso, spesse radici appuntite si allargano su tutti i lati, e tre sottili rametti grigi e morti stanno nel terreno intorno."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"Una bestia a quattro zampe costruita con pali di legno e ossa, con un lungo teschio davanti e una coda di colonna vertebrale dietro.",
+			"Il teschio è stretto e chiaro, con occhi obliqui e vuoti e una sottile mascella inferiore che pende aperta. Punta in avanti e verso il basso dal centro di uno scudo rotondo di metallo grigio.",
+			"Lo scudo è fissato al centro di una traversa di legno, con una punta aguzza d'osso a ciascuna estremità.",
+			"Le zampe sono pali, due a ogni estremità della traversa, incrociati vicino alla cima e divaricati in basso.",
+			"I pali finiscono in alto in alte punte screpolate d'osso, che stanno erette ai due lati del teschio.",
+			"La colonna vertebrale parte da dietro lo scudo, si inarca e si arriccia verso il terreno. Le ossa pendono una dopo l'altra con degli spazi tra di loro, e da ciascuna sporge una sottile spina curva."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"Una trivella gigante, inclinata in avanti con la punta nella terra e l'estremità posteriore poggiata su un basso telaio di legno.",
+			"La parte anteriore della trivella è un grande cono di acciaio blu-grigio. Aguzze creste salgono lungo i fianchi dalla punta e si curvano verso l'esterno all'estremità larga. Il metallo è graffiato e macchiato di ruggine.",
+			"Dietro il cono c'è il macchinario che lo fa girare: un grosso tamburo con cerchi d'acciaio, un anello di denti bordati d'ottone intorno alla parte centrale e un coperchio scuro di ferro all'estremità.",
+			"Il telaio è fatto di due spessi pali quadrati uniti da una pesante trave trasversale, tutti di legno dorato. I pali hanno spessi collari di ferro, e un motivo rotondo è scolpito nelle estremità del legno.",
+			"Rocce scure giacciono intorno alla base dei pali, e un piccone giace a terra dietro."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"Un'alta officina quadrata di legno senza tetto, con il fuoco che sale dalla parte superiore e una grossa caldaia distesa a terra accanto.",
+			"Tre grandi ruote stanno erette in fila dentro la parte superiore aperta e sporgono sopra i muri. Hanno denti d'ottone e raggi.",
+			"Un'alta colonna di fiamma arancione sale da lì in mezzo, con scintille dorate e una sottile scia di fumo grigio.",
+			"I muri sono di assi gialle con una striscia verde lungo il fondo, dentro un pesante telaio di ferro scuro, e l'intero edificio poggia su pali corti e spessi.",
+			"Sul davanti, una porta rossa con bande nere si apre su un portico di legno inclinato, e una piccola scala è appoggiata di traverso al bordo del portico.",
+			"La caldaia giace su un fianco. Ha una parte anteriore arrotondata blu con fessure luminose, e il volto sogghignante di una rana dorata su ogni lato.",
+			"Un tubo va dalla parte superiore della caldaia al muro dell'officina, e un pezzo rotto di un altro giace a terra davanti."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"Una grande cassa di legno, inclinata a terra, con due giare vicine accanto.",
+			"La cassa è un cubo di assi marrone-arancione in un spesso telaio di metallo blu-grigio scheggiato.",
+			"Entrambe le giare sono basse e rotonde, verde oliva con una fascia turchese intorno alla parte centrale, e le loro larghe bocche sono aperte.",
+			"Una sta dritta, e l'altra è inclinata verso la cassa."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"Un ordinato mucchio di carico intorno a tre grandi casse, due a terra e una sopra.",
+			"Le casse sono di assi marrone-arancione in spessi telai di metallo blu-grigio scheggiato, e un maglio di legno giace su una delle due casse inferiori.",
+			"Davanti stanno un sacco marrone aperto e una giara rotonda verde con una fascia turchese, e un'altra giara dello stesso tipo sta dietro.",
+			"Di lato ci sono un grosso barile con due cerchi blu scuro e una piccola pila di sacchi bianchi piatti, cuciti con grossi punti marroni e rattoppati di giallo."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"Un grande e disordinato mucchio di carico: casse, barili, giare e sacchi.",
+			"Al centro, grandi casse sono impilate in due strati. Sono di assi marrone-arancione in spessi telai di metallo blu-grigio scheggiato, e un maglio di legno giace su una di esse.",
+			"Davanti alla pila, due casse più piccole giacciono rovesciate sul bordo.",
+			"Una scatola di legno vuota e senza coperchio sta un po' discosta, di lato.",
+			"Intorno alla pila ci sono due grossi barili con cerchi blu scuro, giare rotonde verdi con fasce turchesi, un sacco marrone aperto e una piccola tinozza di legno. C'è anche un mucchio di sacchi bianchi piatti, cuciti con grossi punti e rattoppati di giallo."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"Un enorme teschio di pesce montato su due pali di legno incrociati, con aguzze punte d'osso che sporgono da tutti i lati.",
+			"Il teschio è a cupola e giallo avorio, con orbite rotonde nere e una sottile mascella che pende spalancata. Un anello di metallo grigio scheggiato lo circonda.",
+			"I pali si incrociano sotto il mento, dove fasce di metallo li tengono insieme.",
+			"Ogni loro estremità finisce con una punta d'osso. Due punte poggiano a terra, e altre due puntano verso l'alto ai due lati del teschio.",
+			"Una traversa dietro il teschio finisce in un'altra punta a sinistra e a destra.",
+			"Sul retro, una pesante colonna di colonna vertebrale di pesce pende dall'anello di metallo fino a terra. Ogni suo pezzo ha un osso spesso e corto su entrambi i lati e una sottile spina curva che sporge dietro."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"Un largo mucchio di massi grigio-marrone, con un enorme lastrone di roccia che si alza da esso e un anello di punte di pietra intorno al bordo.",
+			"Il lastrone è inclinato da un lato e termina in una punta aguzza.",
+			"Massi arrotondati sono ammassati intorno alla sua base.",
+			"Le punte intorno al bordo sono di tutte le altezze, da corti mozziconi ad alcune alte e sottili.",
+			"Tra i massi, la roccia sottostante è rugosa e piegata, e alcune sottili crepe al suo interno brillano di rosso-arancione.",
+			"Non si vede nessun osso da nessuna parte."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"Un'ampia e bassa cavità di roccia scura con ossa sparse sopra, e un anello di frastagliate punte di pietra intorno al bordo.",
+			"Le punte più alte stanno agli angoli, e le altre sono corte, smussate e irregolari.",
+			"La roccia dentro l'anello è grigio-marrone e profondamente rugosa, con crepe corte che brillano di rosso-arancione.",
+			"Su un pendio della cavità giace un grande teschio chiaro, con arcate sopraccigliari prominenti, profonde orbite e un muso pieno di lunghe zanne curve.",
+			"Ossa di zampe staccate giacciono intorno. Alcune hanno le estremità nodose, e altre si restringono in punte a uncino."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"Lo scheletro di uno scorpione gigante, disteso sul ventre in un'ampia cavità di roccia scura.",
+			"Una spessa colonna vertebrale giace attraverso il centro della cavità.",
+			"A un'estremità prosegue in una lunga coda che pende oltre il bordo, con una spina bianca curva su ogni giuntura.",
+			"All'altra estremità non c'è un teschio intero, ma solo un pezzo d'osso cavo e curvo con grosse zanne intorno.",
+			"Zampe snodate si aprono ai due lati della colonna vertebrale, e alcune finiscono in grandi lame d'osso curve che puntano verso l'esterno.",
+			"La roccia sotto le ossa è grigio-marrone e rugosa, con crepe che brillano di rosso-arancione. Un anello di punte di pietra sta intorno alla cavità, con le più alte agli angoli."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"Una fossa rotonda nel pavimento di un piccolo edificio in rovina, con il suo enorme coperchio spostato a metà di lato.",
+			"La fossa ha uno spesso bordo di blocchi di pietra chiara, con un gradino d'oro consumato intorno.",
+			"Il coperchio è un pesante disco d'oro con rivetti intorno al bordo. Sul disco c'è il volto di un mostro, con quattro occhi viola obliqui e un enorme ghigno pieno di denti frastagliati.",
+			"Nello spazio accanto al coperchio, la fossa è piena di fili aggrovigliati viola vivo e magenta.",
+			"Una parte di un muro rotondo sta intorno alla fossa, con pilastri con cappello di rame e finestre ad arco acuto con cornice di rame.",
+			"Pezzi muschiosi di una cupola rotta si alzano dalla sommità del muro e si curvano verso l'interno.",
+			"Il davanti è spalancato, con blocchi rotti a terra, e sul retro una spessa radice marrone si piega sopra il muro."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"Un largo mucchio di massi grigio-marrone, con un enorme lastrone di roccia che si alza da esso e un anello di punte di pietra intorno al bordo.",
+			"Il lastrone è inclinato da un lato e termina in una punta aguzza.",
+			"Massi arrotondati sono ammassati intorno alla sua base.",
+			"Le punte intorno al bordo sono di tutte le altezze, da corti mozziconi ad alcune alte e sottili.",
+			"Tra i massi, la roccia sottostante è rugosa e piegata, e alcune sottili crepe al suo interno brillano di rosso-arancione.",
+			"Non si vede nessun osso da nessuna parte."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"Un'ampia e bassa cavità di roccia scura con ossa sparse sopra, e un anello di frastagliate punte di pietra intorno al bordo.",
+			"Le punte più alte stanno agli angoli, e le altre sono corte, smussate e irregolari.",
+			"La roccia dentro l'anello è grigio-marrone e profondamente rugosa, con crepe corte che brillano di rosso-arancione.",
+			"Su un pendio della cavità giace un grande teschio chiaro, con arcate sopraccigliari prominenti, profonde orbite e un muso pieno di lunghe zanne curve.",
+			"Ossa di zampe staccate giacciono intorno. Alcune hanno le estremità nodose, e altre si restringono in punte a uncino."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"Lo scheletro di un serpente gigante, disteso e in parte sepolto in un'ampia cavità di roccia scura, così che si vedono solo la testa, un pezzo del collo e l'estremità della coda.",
+			"Il teschio giace su un lato della cavità, inclinato all'indietro con le mascelle spalancate. Ha lunghe zanne curve, un'orbita profonda e rotonda, e una cresta di spine ossee sul retro.",
+			"Accanto al teschio, un pezzo corto di collo con costole curve esce dalla roccia e vi rientra.",
+			"Dall'altra parte della cavità, il resto del corpo si alza in un unico alto arco di colonna vertebrale, con un'alta spina smussata su ogni osso.",
+			"Le ossa diventano più piccole verso la fine, e la punta della coda si arriccia sotto l'arco.",
+			"La roccia intorno alle ossa è grigio-marrone e rugosa, con crepe che brillano di rosso-arancione, e un anello di frastagliate punte di pietra sta intorno al bordo."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"Un largo mucchio di massi grigio-marrone, con un enorme lastrone di roccia che si alza da esso e un anello di punte di pietra intorno al bordo.",
+			"Il lastrone è inclinato da un lato e termina in una punta aguzza.",
+			"Massi arrotondati sono ammassati intorno alla sua base.",
+			"Le punte intorno al bordo sono di tutte le altezze, da corti mozziconi ad alcune alte e sottili.",
+			"Tra i massi, la roccia sottostante è rugosa e piegata, e alcune sottili crepe al suo interno brillano di rosso-arancione.",
+			"Non si vede nessun osso da nessuna parte."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"Un'ampia e bassa cavità di roccia scura con ossa sparse sopra, e un anello di frastagliate punte di pietra intorno al bordo.",
+			"Le punte più alte stanno agli angoli, e le altre sono corte, smussate e irregolari.",
+			"La roccia dentro l'anello è grigio-marrone e profondamente rugosa, con crepe corte che brillano di rosso-arancione.",
+			"Su un pendio della cavità giace un grande teschio chiaro, con arcate sopraccigliari prominenti, profonde orbite e un muso pieno di lunghe zanne curve.",
+			"Ossa di zampe staccate giacciono intorno. Alcune hanno le estremità nodose, e altre si restringono in punte a uncino."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"Lo scheletro di un ragno gigante, disteso sulla schiena con le zampe in aria, in un'ampia cavità di roccia scura.",
+			"A un'estremità, il ventre è una lunga gabbia toracica aperta, con le costole chiare che si curvano verso l'alto e una fila di spine smussate sotto.",
+			"Quattro lunghe zampe snodate salgono dal centro del corpo. Si piegano alle ginocchia e finiscono in pesanti artigli a uncino che pendono sopra le costole.",
+			"All'altra estremità c'è una testa piccola e stretta, con sottili spine sopra e un lungo paio di mascelle appuntite.",
+			"La roccia intorno alle ossa è grigio-marrone e rugosa, con crepe corte che brillano di rosso-arancione. Un anello di frastagliate punte di pietra sta intorno alla cavità, con le più alte agli angoli."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"Una piccola fucina scura di pietra nera e oro, in due parti: un edificio basso con un tetto arrotondato, e una torre con un alto camino unita al fianco.",
+			"Il tetto dell'edificio è coperto di placche nere appuntite e sovrapposte. Sul suo davanti è incastonata una griglia di ferro con cinque fessure, e un fuoco arancione vivo si vede attraverso le fessure.",
+			"Sotto la griglia, nel muro anteriore, un pesante arco dorato incornicia una rampa corta di gradini di pietra, che salgono a una seconda griglia luminosa.",
+			"La torre ha strisce alte e sottili di arancione luminoso che scendono lungo di essa. Il suo camino è rosso intenso, si restringe verso l'alto e termina in un largo bordo dorato.",
+			"Un grosso tubo nero esce dalla torre, corre lungo la sommità del tetto arrotondato e si piega verso il basso all'estremità opposta.",
+			"Un'incudine di ferro sta a terra vicino alla torre.",
+			"Una luce azzurra e spettrale fluttua intorno alla fucina. Sale in strisce dietro il tetto e accanto all'incudine, e resta come una nebbia blu nell'arco."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"Un cono alto e ripido di terra marrone, pieno di buchi rotondi.",
+			"I fianchi sono profondamente scanalati dall'alto al basso.",
+			"La sommità finisce in un gruppo di piccole punte frastagliate, e più in basso punte più strette stanno contro i fianchi a diverse altezze.",
+			"I buchi sono neri e vanno tutto intorno, piccoli vicino alla sommità e più larghi verso il basso.",
+			"Intorno alla base c'è un anello di terra scavata e pietre marrone rossiccio, con un bordo irregolare. Non si vede nessun insetto."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"Un grasso mostro verde e verrucoso, metà lumaca e metà rospo, che emerge da una piccola pozza di melma luminosa con un anello di massi grigi intorno.",
+			"La pelle del mostro pende in spesse pieghe bagnate, verde oliva sui fianchi e crema sulla gola e sul ventre.",
+			"La bocca è spalancata, con piccole zanne sopra e una mascella inferiore piena di lunghe spine blu scuro che sporgono verso l'esterno.",
+			"Due lunghe antenne scure con nodi rotondi alle estremità ondeggiano sopra gli occhi sporgenti.",
+			"Una pinna irregolare, spinosa e blu vivo corre lungo la schiena.",
+			"La pozza è giallo-verde vivo, e la sua luce e i suoi fumi salgono sopra il mostro e le rocce.",
+			"Uno dei massi è un alto lastrone appuntito che sta eretto dietro il mostro, e piante verdi e frondose crescono lungo l'esterno dell'anello."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Sei tombe vicine tra loro, in due file da tre, su chiazze di lastricato muschioso e rotto.",
+			"Ognuna è coperta da una lunga lastra bianca, spaccata in strisce, con una lapide a un'estremità.",
+			"Cinque delle lapidi sono basse e arrotondate in alto, di pietra blu-verde, con un pannello incassato, scuro e senza scritte sul davanti. Una di queste è inclinata.",
+			"La sesta, al centro della fila posteriore, è molto più alta. Ha la forma di una stretta porta con un piccolo tetto appuntito, e due giare verdi stanno accanto.",
+			"Un mazzo di fiori blu giace su una delle lastre, e uno scudo rotondo di legno con un bordo di metallo è appoggiato a un'altra.",
+			"A una terza tomba, una spada è conficcata nel terreno accanto a un enorme teschio giallastro."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"Una grande gabbia di ferro con un lato strappato e aperto, e due corpi e mucchi di ossa distesi intorno.",
+			"La gabbia è una scatola un po' più lunga che larga, abbastanza grande per un orso, costruita con spesse travi blu-grigie con una punta smussata su ogni angolo. Le travi lunghe sono piegate e deformate.",
+			"Un intero lato lungo è aperto, e il cancello giace piatto a terra davanti, una pesante griglia di sbarre con punte aguzze.",
+			"I corpi giacciono ai due lati del cancello, a faccia in giù con le braccia tese.",
+			"Uno è vestito con un mantello giallo con cappuccio e stivali, e un'ascia giace vicino a una mano.",
+			"L'altro è una lucertola con vestiti scuri, con una pelliccia ispida color ruggine sulle spalle, un largo cappello rotondo di paglia sulla testa e una lunga coda bendata.",
+			"Vicino alla testa della lucertola, tra le grandi ossa chiare, ci sono un teschio, uno scudo rotondo di legno e una spada conficcata dritta nel terreno."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"Un cervo bianco con corna verdi luminose, in piedi con calma e la testa alta.",
+			"Le corna si curvano molto verso i lati e poi si dividono in sottili punte erette. Sono verde chiaro vicino alla testa e verde vivo verso le estremità.",
+			"Una nuvola di luce verde le circonda, con una stella dorata a quattro punte che brilla al centro.",
+			"Il muso del cervo è lungo, stretto e argenteo, e gli occhi sono verde vivo, senza pupille.",
+			"Il pelo sul collo e sul petto è folto e riccio, con ombre blu-grigie.",
+			"Il corpo è robusto e bianco puro, con un piccolo ciuffo come coda, e le zampe diventano grigie dal ginocchio in giù.",
+			"Una luce ambra brilla sul terreno sotto il cervo, e piccole scintille dorate salgono nell'aria. Una striscia curva di luce gialla gira intorno a esso."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"Un enorme teschio di mostro, che fluttua nell'aria al centro di un grande fuoco, con la mascella inferiore che pende separata sotto.",
+			"L'osso è blu e viola, rugoso e butterato, con bordi arancioni luminosi.",
+			"La sommità del teschio è una lunga cupola liscia che si curva all'indietro e si allarga verso la parte posteriore.",
+			"In basso sul muso ci sono due piccoli occhi obliqui, arancioni e luminosi, vicini tra loro in un cipiglio furioso.",
+			"Ai due lati uno spesso zigomo si curva all'indietro fino a un'estremità a uncino.",
+			"La mascella inferiore non è affatto unita al resto. Ha la forma di una V, con due alte zanne davanti e alcuni denti più corti dietro.",
+			"Il fuoco passa attraverso ogni cavità dell'osso e sale alto dietro il teschio. È giallo vivo al centro, poi arancione, poi rosso irregolare ai bordi, e illumina il terreno sotto."
+		]
+	}
+}
