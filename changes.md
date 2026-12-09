@@ -23,6 +23,13 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - Enter on a villager opens their panel.
 - Bookmarks are saved with your settlement, and the world map has bookmarks too.
 - New languages: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. If you don't play in English, the intro's subtitles are read in your language.
+- The tutorial and read me are no longer in the game folder. Press Ctrl+M and choose Help to open them on GitHub.
+- The question mark lists the keys that work right now, each kind in a group that Right opens.
+- From the map, Shift+O, Shift+R, Shift+T, Shift+C, Shift+Y and Shift+P open orders, recipes, trends, consumption, trade routes and payments.
+- Enter on a species in the HUD lists where its villagers work.
+- D on a hearth says how many live in its range out of its places, and its decoration points of each type.
+- Typed text, such as the scanner's search, edits like a text box.
+- The mod works with the game's free demo.
 - Fixed: the mod could get stuck after leveling up at the end of a settlement.
 
 ## v1.8.0
