@@ -302,7 +302,7 @@ namespace ATSAccessibility.Map.Tools {
 					new { name = storage.DisplayName, way = WayTo(EntranceTile(storage)) }));
 			else if (preview)
 				parts.Add(Loc.T("maptools.range.no_storage"));
-			return parts.Count == 0 ? Loc.T("maptools.range.no_info") : string.Join(". ", parts);
+			return parts.Count == 0 ? Loc.T("maptools.range.no_info") : string.Join(", ", parts);
 		}
 
 		private static List<GoodModel> Inputs(Building building, bool preview) {
