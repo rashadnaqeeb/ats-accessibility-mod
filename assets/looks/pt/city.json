@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Uma torre quadrada enorme de tijolo claro, a Forja de Latão, fica no baixo morro de rocha à direita da Cidadela.",
+			"Saliências de pedra dão a volta na torre, canos azuis grossos com colares de latão estão presos aos lados dela, e duas chaminés curtas com tampas de latão ficam no telhado.",
+			"Um pequeno salão de madeira com telhado azul está construído junto ao lado esquerdo da torre, com uma fileira de rodas dentadas grandes atrás dele."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"No alto da elevação rochosa à direita fica o Monastério da Chama Vigilante, uma igreja de pedra branca com duas torres quadradas e flechas altas e agudas em azul-claro.",
+			"Luz dourada brilha da porta em arco e do par de janelas pontudas entre as torres, e o salão longo e escuro atrás delas some na névoa azul."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Na base, a Cidadela é larga e branca, com paredes grossas e inclinadas dos dois lados de um portão alto em arco, e ferragens escuras e encaracoladas acima do portão.",
+			"Dali a torre se estreita em degraus, ladeada por fileiras de arcos altos, até as duas metades esguias no alto.",
+			"As bordas internas delas brilham em laranja, e em um painel escuro entre elas brilha um emblema laranja de um ramo com folhas."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"No topo do alto penhasco à esquerda, bem acima da planície, fica a Sede do Primeiro Amanhecer.",
+			"É um salão alto de estrutura de madeira, com paredes de tijolo branco, um telhado azul curvo e duas torrinhas redondas de madeira com telhados azuis pontudos, e três grandes rodas de madeira com raios estão presas ao lado dele."
+		]
+	},
+	"Home": {
+		"text": [
+			"Na grama, em primeiro plano, um pouco à esquerda do centro, fica a sua casa, uma pequena casa de madeira.",
+			"O telhado dela, coberto de musgo e de telhas azuis, desce de um pico alto e agudo até o chão dos dois lados, e a frente marrom-alaranjada tem duas pequenas entradas pontudas e uma janela estreita acima delas.",
+			"Ao lado dela há uma rocha entalhada na forma da cabeça de um velho de testa franzida, com bigode e barba compridos."
+		]
+	},
+	"Market": {
+		"text": [
+			"Centenas de casas de madeira e torres redondas baixas, com telhados laranja-avermelhados vivos, a cidade em volta da Praça Escura, ficam juntas na planície, ao pé da Cidadela.",
+			"Janelas minúsculas brilham em amarelo nas paredes, e névoa azul flutua pelas ruas."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Um grande edifício de pedra cinza com várias alas, o Arquivo de Obsidiana, fica na grama, ao pé da encosta da esquerda.",
+			"Os telhados azuis cobertos de musgo terminam em pontas curvas com bordas douradas, e abaixo deles luz âmbar brilha em fileiras de janelas pontudas.",
+			"As portas em arco são vermelhas, e hera verde grossa cobre a extremidade direita do edifício."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"Na beira da floresta, em primeiro plano à direita, fica o Portão dos Pioneiros, uma casa alta de estrutura de madeira, com paredes brancas e telhados azuis íngremes cobertos de musgo, que se curvam para fora na base.",
+			"Um galpão longo e aberto com carroças cobertas dentro está construído junto ao lado dela, e outra carroça com uma cobertura vermelho-vivo fica perto dos degraus da frente."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Bem longe, à esquerda da Cidadela, no alto de um espigão estreito de rocha escura, fica a Torre da Vanguarda.",
+			"É uma torre fina e redonda, azul-acinzentada escura, com nervuras verticais e anéis de pequenos ganchos até o alto, e no topo um círculo de garras grandes se curva para dentro em volta de um espaço vazio."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Um vale largo e enevoado visto de cima, com uma torre branca enorme no meio e um vulcão ainda maior atrás dela.",
+			"Do lado esquerdo o céu é azul-claro e creme, com um pouco de dourado nas nuvens, e em direção à direita ele escurece até uma tempestade de azul-profundo.",
+			"O vulcão preenche o fundo à direita do centro, com faixas de lava laranja-brilhante nas encostas verde-acinzentadas e o cume escondido na tempestade.",
+			"A torre branca ao pé dele é a Cidadela, que é dividida em duas no alto.",
+			"Uma luz laranja-viva arde na divisão, e um feixe de fogo laranja sobe direto dela até as nuvens.",
+			"À esquerda da Cidadela, um espigão estreito de rocha escura fica diante de colinas baixas e enevoadas, e à direita há um morro baixo de rocha nua.",
+			"Uma planície plana se estende diante da torre, e mais perto de você uma faixa de floresta escura atravessa o vale, com névoa entre as árvores.",
+			"Em primeiro plano à esquerda, uma encosta verde salpicada de pedregulhos sobe até um penhasco alto, cujo topo plano se projeta sobre um precipício, e um caminho claro serpenteia até ele.",
+			"À direita, uma segunda elevação rochosa se ergue da floresta, com névoa espessa flutuando a partir dela."
+		]
+	}
+}

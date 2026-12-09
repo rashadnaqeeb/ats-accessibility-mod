@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Uma morcega alta e esguia que fica em pé sobre duas pernas, vestida de azul-escuro, com asas no lugar dos braços e um segundo par de braços feito de latão.",
+			"Duas orelhas curtas e pontudas se erguem do capuz, que tem a borda azul-clara.",
+			"Dentro do capuz há dois olhos vermelhos, uma peça pontuda de prata na testa e uma máscara de metal cinza, com duas presas longas, que cobre o nariz e a boca.",
+			"Os ombros estão nus, e as asas começam ali: braços longos e cinza, com garras em forma de gancho, e pele vermelho-escura esticada entre os ossos dos dedos.",
+			"Uma placa de latão está presa em volta da cintura, com uma lente vermelha e redonda brilhando no meio.",
+			"Os braços de latão estão presos aos lados da placa, e têm punhos grossos e quadrados e pinças curvas no lugar das mãos.",
+			"As calças são azuis, e as botas pretas e altas terminam em garras."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Um morcego magro que fica em pé sobre duas pernas, com asas longas no lugar dos braços e um segundo par de braços feito de latão.",
+			"Ele usa um capuz vermelho que se alarga em uma capa curta com borda dourada opaca, e duas orelhas cinza, altas e estreitas, saem pelo alto.",
+			"Dentro do capuz, uma máscara de metal cinza com furos para respirar e duas presas brancas e longas cobre o rosto.",
+			"As asas saem de baixo da capa: braços longos, cinza-claro, com garras azul-ardósia, e pele vermelho-escura esticada entre os ossos dos dedos.",
+			"Uma placa de latão cobre a frente do corpo, com uma lente vermelha e redonda brilhando no meio.",
+			"Os braços de latão estão presos aos lados da placa, e têm punhos grossos e quadrados e pinças curvas no lugar das mãos.",
+			"As calças são marrons, e as botas escuras terminam em garras."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Uma castora baixa e robusta que fica em pé sobre duas pernas, com um capuz verde-vivo.",
+			"O rosto redondo e peludo é laranja dourado nas bochechas e branco em volta dos olhos e acima da boca.",
+			"Ela tem olhos marrons com cílios escuros, um nariz estreito azul-acinzentado e uma boca pequena com os cantos virados para baixo.",
+			"O capuz se abre em uma capa curta e esfiapada sobre os ombros, e abaixo dela há mangas verdes e luvas marrons e compridas.",
+			"Ela usa uma blusa azul acolchoada e, sobre a barriga, um corselete de couro marrom amarrado na frente.",
+			"Abaixo há um cinto largo com fivela de prata, calças de couro marrom e botas cinza e enlameadas.",
+			"Uma saia verde e longa pende da parte de trás do cinto, aberta na frente, e uma cauda larga, chata e cinza, marcada com escamas, sai por baixo da barra da saia."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Um castor velho, baixo e muito largo, que fica em pé sobre duas pernas, com um casaco verde e comprido de capuz fundo.",
+			"O rosto é coberto de pelo marrom-alaranjado, com olhos pequenos, um nariz azul-acinzentado e brilhante e uma expressão fechada.",
+			"Ele tem um bigode branco e grosso e uma barba comprida, cor de creme, que termina em ponta abaixo do peito.",
+			"O casaco fica aberto sobre uma camisa marrom-escura, e um cinto de couro marrom o prende na cintura.",
+			"As mangas do casaco são costuradas com pontos grosseiros, e luvas pesadas de couro cobrem as mãos e os antebraços.",
+			"As pernas são curtas e grossas, em calças pretas e botas marrons grandes, de bico redondo.",
+			"Uma cauda larga, chata e cinza sai por baixo da parte de trás do casaco."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Uma raposa esguia que fica em pé sobre duas pernas, vestida de verde, com espinhos longos e curvos crescendo dos antebraços e das panturrilhas.",
+			"O rosto é laranja em cima e branco embaixo, com olhos inclinados, brilhantes, azul-claro, e uma mancha azul embaixo de cada um.",
+			"As orelhas verde-azuladas são longas, rígidas e apontam para trás.",
+			"O cabelo é feito de folhas grandes e laranja com pontas brancas, em camadas até as omoplatas.",
+			"Ela usa uma blusa verde e curta com desenho de folhas, que deixa a cintura marrom-avermelhada à mostra, e uma placa no ombro direito.",
+			"Abaixo do cinto há placas marrons nos quadris e calças justas verdes.",
+			"Os braços têm pelos claros e desgrenhados que escurecem até ficarem pretos nas mãos, e os pés descalços são pretos.",
+			"Uma cauda laranja e grossa pende até o chão atrás dela, com pontas de flecha verdes no meio e a ponta branca."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Uma raposa magra que fica em pé sobre duas pernas, vestida com armadura verde-azulada e cor de cobre, com espinhos longos e curvos crescendo dos antebraços e das panturrilhas.",
+			"O rosto é laranja em cima e branco embaixo, com um nariz azul-escuro quase preto e olhos inclinados, brilhantes, azul-claro.",
+			"As orelhas verde-azuladas são longas, rígidas e apontam para trás, e abaixo delas dois chifres cinza e tortos crescem do pescoço.",
+			"Placas largas e pontudas cobrem os ombros, com penas verde-azuladas pendendo de baixo da placa direita, e a couraça verde-azulada tem desenho de folhas.",
+			"Ele usa calças folgadas verde-azuladas e marrons, franzidas no joelho.",
+			"Os braços têm pelos brancos que escurecem até ficarem pretos nas mãos, e as canelas são vermelho-ferrugem, acima de pés pretos e descalços.",
+			"Uma cauda laranja e longa pende até o chão atrás dele, com pontas de flecha verde-azuladas no meio e a ponta branca."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Uma sapa forte, de quadris largos, que fica em pé sobre duas pernas, com um chifre vermelho e afiado acima de cada olho, em um vestido curto azul-claro.",
+			"A cabeça é lisa e verde, com uma boca larga e clara que se vira um pouco para baixo, e olhos vermelhos com pálpebras pesadas e bordas pretas.",
+			"Os chifres são finos e se curvam para cima e para fora.",
+			"Pequenas manchas amarelas pontilham as bochechas, e listras vermelhas descem pela parte de trás da cabeça.",
+			"O vestido não tem mangas.",
+			"O vestido tem uma gola larga e dourada que termina em ponta na frente e um cinto dourado com um fecho redondo em forma de folha de vitória-régia.",
+			"Faixas douradas e marrons circundam os braços, os pulsos e os tornozelos.",
+			"Os antebraços são grossos e fortes, com mãos grandes e azuis, e as pernas musculosas são verde opaco, com pés longos, chatos e descalços."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Um sapo enorme e pesado, que fica em pé sobre duas pernas, com um chifre acima de cada olho, uma barriga grande e redonda e braços muito musculosos.",
+			"A cabeça é larga e chata, sem pescoço, e a boca larga se vira para baixo sobre um queixo duplo.",
+			"Os olhos são vermelho-vivo, os chifres são grossos e verdes com pontas azul-escuras quase pretas, e há um disco claro de cada lado da cabeça no lugar da orelha.",
+			"As costas e os braços são verde-vivo, e o peito e a barriga são nus, claros e lisos.",
+			"Ele veste apenas um saiote branco, curto e plissado, com abas vermelho-escuras de borda dourada penduradas, protetores amarrados vermelho-escuros nos antebraços e faixas vermelho-escuras nas canelas.",
+			"As mãos grandes são azuis, com dedos grossos e rombudos.",
+			"Os pés descalços são azul-esverdeados, longos e chatos, e largos nos dedos."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Uma mulher alta e esguia, de pele azul, braços com penas e as pernas longas e finas de uma ave, com um capuz e um casaco brancos.",
+			"O capuz se projeta sobre a testa em uma ponta longa, com formato de bico, com uma pequena crista azul no alto e um forro dourado.",
+			"Dentro dele, cabelo branco emoldura um rosto humano delicado, com sobrancelhas escuras e arqueadas, olhos âmbar e uma boca pequena e escura.",
+			"Ela usa um corpete justo violeta com acabamento dourado e calças justas violeta-escuras com faixas douradas.",
+			"O casaco branco é aberto na frente e se abre em leque atrás dela.",
+			"Penas brancas cobrem os braços até as mãos azuis.",
+			"Penas mais longas pendem de trás das mãos até abaixo dos joelhos, azul-ardósia nas pontas.",
+			"Abaixo das calças justas as pernas são pretas e muito finas, com grandes pés de ave azul-acinzentados."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Um homem alto e magro, de pele azul, braços com penas e as pernas de uma ave, com um capuz e uma casaca brancos.",
+			"O capuz se projeta sobre a testa em uma ponta longa, com formato de bico, com uma pequena crista azul no alto.",
+			"Dentro dele há um rosto humano magro, com sobrancelhas escuras, olhos fundos marrom-avermelhados e uma boca sem sorriso, e uma mecha longa de cabelo branco pende de cada lado.",
+			"A casaca clara tem lapelas escuras com acabamento dourado e fica aberta sobre um colete vermelho.",
+			"Penas brancas e grossas cobrem os braços até as mãos marrom-avermelhadas.",
+			"Penas mais longas pendem de trás das mãos até abaixo dos joelhos, de branco passando a azul-ardósia.",
+			"As calças azul-violeta são franzidas abaixo do joelho.",
+			"Dali para baixo as pernas são pretas e muito finas, com grandes pés de ave azul-acinzentados."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Uma jovem com um casaco amarelo e comprido, com uma carapaça de madeira nas costas, quase da altura dela.",
+			"A carapaça tem a forma de meio ovo, com a ponta para cima e o lado oco voltado para ela.",
+			"Ela é feita de tábuas desgastadas pelo tempo e de tiras de madeira cruzadas.",
+			"A parte de cima da carapaça se projeta para a frente sobre a cabeça e as laterais se curvam em volta dela, de modo que, por trás, só se veem a barra do casaco e as botas.",
+			"Sob o capuz amarelo, uma franja escura cai sobre um rosto pálido e estreito, com olhos castanhos e queixo pontudo.",
+			"Couro escuro cobre boa parte do casaco: um colete com tachas no peito, um corselete com fechos de aço, um cinto marrom e grosso e painéis nas laterais da saia.",
+			"As mangas terminam em punhos largos, e a barra do casaco está enlameada.",
+			"As luvas e as botas são pretas."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Um homem de corpo forte, com uma capa de chuva amarela e comprida, com uma enorme carapaça de madeira presa às costas.",
+			"A carapaça tem a forma de meio ovo, com a ponta para cima e o lado oco voltado para ele.",
+			"A parte de cima dela se projeta para a frente sobre a cabeça dele, as laterais se curvam em volta dele, e ela desce quase até as botas.",
+			"O lado de fora é feito de tábuas desgastadas pelo tempo e de tiras de madeira cruzadas, de modo que, por trás, ele fica quase totalmente escondido.",
+			"Sob o capuz amarelo há um rosto pálido, magro e cansado, com sobrancelhas castanhas abaixadas, barba rala grisalha e uma boca virada para baixo.",
+			"As correias escuras da carapaça passam sobre a capa curta e abotoada do casaco.",
+			"O casaco tem pontos grosseiros nas mangas, punhos largos, um cinto marrom-avermelhado e a barra enlameada.",
+			"Ele usa luvas marrons e botas de borracha cinza."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Uma lagarta robusta que fica em pé sobre duas pernas, com um chapéu de palha largo e raso com uma ponta de aço.",
+			"Ela tem um focinho liso cor de areia, a mandíbula inferior clara e olhos dourados.",
+			"Cabelo vermelho, longo e liso cai pelas costas, saindo de baixo do chapéu.",
+			"Ela usa uma jaqueta preta e curta com acabamento de pelo branco, sobre uma blusa vermelho-viva amarrada na cintura.",
+			"As calças justas são vermelhas na frente e escuras nas laterais, com bordas do mesmo pelo branco.",
+			"As mãos são escuras, e as botas altas e escuras têm uma placa clara sobre os dedos dos pés.",
+			"Uma cauda grossa cor de areia se curva para baixo atrás dela, quase até o chão."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Um lagarto atarracado que fica em pé sobre duas pernas, com um chapéu de palha largo, as costas curvadas e os joelhos dobrados.",
+			"O chapéu é um cone largo e raso com uma ponta de aço, e fica tão baixo que esconde os olhos.",
+			"Abaixo da aba há um focinho pesado e rombudo, marrom-alaranjado em cima e cor de creme embaixo, com uma boca longa, ondulada e fechada.",
+			"Uma pelagem desgrenhada marrom-avermelhada se ergue em volta do pescoço grosso e desce pelas costas até uma ponta irregular.",
+			"Ele usa uma túnica azul-violeta-escura, cruzada no peito e presa por um cinto marrom, com pontas irregulares nos ombros e mangas curtas cor de areia.",
+			"Bandagens cinza estão enroladas nos antebraços e nas mãos.",
+			"As calças folgadas estão enfiadas em botas pretas e altas.",
+			"Uma cauda longa e grossa pende atrás dele, enrolada em bandagens cinza de uma ponta à outra."
+		]
+	}
+}

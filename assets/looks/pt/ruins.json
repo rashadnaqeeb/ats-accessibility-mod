@@ -1,0 +1,1180 @@
+{
+	"Haunted Ruined Bat House": {
+		"text": [
+			"Uma torre estreita de pedra escura, com um bloco de entrada mais baixo na frente e um bloco baixo com topo plano e pavimentado do lado esquerdo.",
+			"A torre tem um telhado alto e pontudo de escamas azul-escuras, com tiras de cobre ao longo das bordas que se curvam para cima em ganchos nos cantos.",
+			"O bloco de entrada tem um par de portas vermelho-escuras fechadas, em uma moldura ondulada de cobre, e finos espinhos de cobre ao longo do topo.",
+			"No canto entre os dois blocos há uma fornalha redonda de cobre, com laranja aparecendo pelas fendas.",
+			"As paredes estão quase sem danos, e as poucas janelas pequenas e pontudas são vermelho-vivo.",
+			"Finos fiapos de névoa azul se enrolam na base das paredes, e um brilho azul cobre o chão na frente das portas."
+		]
+	},
+	"Haunted Ruined Beaver House": {
+		"text": [
+			"Uma casa quadrada de toras, da qual restam apenas um telhado grosso sobre quatro troncos de árvore.",
+			"Quatro toras enormes, avermelhadas, ficam em um quadrado sobre o topo dos troncos, e as extremidades delas saem nos cantos, cortadas em pontas afiadas.",
+			"O telhado apoia-se nessas toras, com lados arredondados cobertos de telhas esfiapadas, marrom-acinzentadas embaixo e laranja-ferrugem em cima.",
+			"No topo coberto de musgo, um toco de árvore largo e claro está tombado, com os anéis voltados para a frente, e há samambaias e pedras azuis em volta dele.",
+			"Abaixo do telhado, galhos curtos e quebrados saem dos troncos.",
+			"A frente está totalmente aberta, e apenas alguns painéis de tábuas cinza e de madeira trançada ficam nos lados e nos fundos.",
+			"Por dentro, uma luz azul cobre o chão nu, e pontinhos azuis sobem flutuando.",
+			"Atrás da casa, um fino feixe de luz azul sobe reto para o alto."
+		]
+	},
+	"Haunted Ruined Brewery": {
+		"text": [
+			"Uma pequena casa de pedra branca com um telhado de ardósia inclinado, e uma fornalha de ferro redonda e baixa no chão, do lado esquerdo.",
+			"O telhado desce para a frente e para trás, com ardósias azuis cobertas de musgo entre vigas grossas e curvas.",
+			"No meio da parede da frente, degraus de pedra tortos levam a uma porta vermelha.",
+			"Entre os degraus e a fornalha, um barril e um pote verde estão deitados de lado.",
+			"A fornalha tem o topo plano e barras vermelhas nas grades.",
+			"No alto, acima dela, um cano azul grosso se curva para fora da parte de trás do telhado e termina no ar.",
+			"Logo atrás da fornalha, uma enorme viga oca desce em diagonal do lado da casa até o chão.",
+			"Uma coluna alta de névoa azul-viva sobe atrás do telhado, e um feixe de luz azul cobre a grama abaixo dos degraus."
+		]
+	},
+	"Haunted Ruined Cellar": {
+		"text": [
+			"Uma cabana baixa de madeira, em forma de barril deitado de lado, meio afundada no chão, com uma porta redonda no meio de um dos lados compridos.",
+			"O telhado e as paredes curvos são de madeira bruta, marrom-alaranjada no meio e clara e esfiapada perto das extremidades, com duas cintas de metal azul-esverdeado por cima.",
+			"A cabana escorregou para o lado, saindo da estrutura de metal enferrujado em que ficava, e por isso ela passa da estrutura na extremidade direita.",
+			"A porta é verde-musgo, em um pequeno alpendre com um arco inclinado de blocos cor de creme.",
+			"Nos fundos, um cano azul grosso se partiu em dois, e as duas peças saem da parede, a mais comprida com uma roda de válvula vermelha.",
+			"Faíscas azuis flutuam na frente da porta, e fitas altas e onduladas de luz azul sobem atrás da cabana."
+		]
+	},
+	"Haunted Ruined Cooperage": {
+		"text": [
+			"Uma oficina quadrada, de um andar, com paredes brancas e telhado roxo.",
+			"Uma cumeeira roxa, alta e íngreme, vai da frente até os fundos, no meio do telhado, e dos dois lados dela há vitrais curvos em azul, violeta e verde-limão.",
+			"Canos azuis grossos correm por toda a borda do telhado, e o reboco abaixo deles está manchado de ferrugem.",
+			"No meio da parede da frente há uma entrada estreita e pontuda, sem porta, sob um pequeno toldo de latão que pende inclinado.",
+			"No lado direito, onde falta um pedaço da parede, grandes rodas dentadas estão encostadas em um monte, junto com um caixote inclinado.",
+			"Nos fundos, metade da parede está faltando, deixando à mostra as tábuas do piso.",
+			"Uma longa faixa de luz azul sai da porta e se estende pelo chão, e dois feixes azuis largos e enevoados sobem atrás do telhado."
+		]
+	},
+	"Haunted Ruined Druid": {
+		"text": [
+			"Uma pequena casa com telhado arredondado e duas vigas de madeira grossas e curvas, que sobem das extremidades da cumeeira e se enrolam para cima.",
+			"O telhado é de pedra clara entalhada na parte de cima e de telhas verde-vivas em forma de folha nos lados.",
+			"Sob a curva do telhado, em cada extremidade, há madeira escura e nodosa, com ovais azuis brilhantes encaixados.",
+			"Troncos de árvore tortos sustentam a borda do telhado em toda a volta.",
+			"As paredes entre eles são entalhadas e verde-acinzentadas, e nos fundos uma das duas janelas de vidro azul está torta.",
+			"O canto direito da frente é um alpendre aberto, onde degraus de pedra inclinados levam a uma porta escura e estreita.",
+			"Ao pé dos degraus há uma tina vazia.",
+			"Um brilho azul-claro paira sobre os degraus, e algumas faíscas azuis flutuam em volta das paredes."
+		]
+	},
+	"Haunted Ruined Fox House": {
+		"text": [
+			"Uma casa pequena e quadrada, com um telhado verde, alto e arredondado, paredes azul-esverdeadas e uma base pesada de pedra.",
+			"O telhado tem duas partes curvas que se encontram em ângulo reto, com pedra clara entalhada na parte de cima e telhas verde-vivas em forma de folha nos lados.",
+			"Um tronco de árvore retorcido fica em cada canto, e as paredes entre eles são entalhadas com linhas em espiral.",
+			"Na frente, a porta estreita e pontuda saiu do lugar e está encostada na parede, e uma janela de vidro azul do lado esquerdo também.",
+			"No lado direito, grandes pétalas azuis com nervuras claras pendem da borda do telhado, sobre uma janela que brilha em turquesa-vivo.",
+			"Névoa azul cobre o chão abaixo dessa janela, e um pequeno fio de luz azul sobe atrás do telhado."
+		]
+	},
+	"Haunted Ruined Frog House": {
+		"text": [
+			"Uma casa quadrada de pedra com uma piscina vazia no topo plano, e um pequeno pavilhão de pedra no canto de trás à esquerda da piscina.",
+			"O pavilhão tem um telhado azul inclinado só dele, com musgo grosso verde-amarelado nas telhas.",
+			"A piscina em volta dele tem o fundo azul-vivo e paredes baixas de blocos claros, e um canal estreito azul-vivo corre por fora das paredes.",
+			"Abaixo da piscina, uma faixa de quadrados azul-escuros rachados rodeia a casa.",
+			"O andar térreo é de pedra, entre pilares cinza grossos, alguns deles inclinados.",
+			"A metade esquerda da frente é uma porta em arco com ervas verdes esfiapadas pendendo nela, e a metade direita é um alpendre aberto, pavimentada com pedra esverdeada.",
+			"Finos fiapos de névoa azul-clara se enroscam em volta da casa, e faíscas azuis flutuam entre os pilares."
+		]
+	},
+	"Haunted Ruined Guild House": {
+		"text": [
+			"Uma casa grande de toras, com uma parte principal alta, de dois andares, e uma ala mais baixa à esquerda, com um terraço em cima.",
+			"A parte principal tem um telhado grosso e arredondado de telhas esfiapadas, laranja e cinza.",
+			"No topo coberto de musgo, uma torre redonda de madeira com tampa pontuda fica ao lado de dois tocos de árvore tombados.",
+			"O andar de cima se apoia em toras enormes, avermelhadas, com as extremidades entalhadas em cabeças de castores de cara fechada e dentes grandes na frente.",
+			"Abaixo dele, o andar térreo não tem parede na frente, e uma luz azul-escura enche o espaço.",
+			"O terraço da ala mais baixa é feito de tábuas, com um guarda-corpo quebrado e um banco virado.",
+			"Abaixo do terraço, um toldo listrado desabou na frente de uma porta redonda, entre caixotes caídos e um barril de água azul-viva.",
+			"Dois feixes de luz azul sobem atrás do terraço."
+		]
+	},
+	"Haunted Ruined Harpy House": {
+		"text": [
+			"Uma casa pequena com paredes brancas e um telhado roxo alto, quadrada na extremidade esquerda e arredondada na direita.",
+			"O telhado desce para a frente e para trás, entre duas bordas curvas de latão.",
+			"Ao lado dele, no alto da extremidade arredondada da casa, há uma meia cúpula de vidro colorido em azul, violeta e verde-limão.",
+			"Uma calha de latão enferrujada corre em toda a volta, e o reboco abaixo dela está manchado de ferrugem.",
+			"Na frente há uma entrada estreita e pontuda, sem porta.",
+			"À direita da porta, um pedaço de toldo roxo pende de hastes de metal tortas, e mais hastes estão no chão, abaixo.",
+			"Uma luz azul enche a porta.",
+			"Névoa azul rodopia em volta da extremidade arredondada da casa, e atrás da outra extremidade um fino feixe azul sobe reto para o alto."
+		]
+	},
+	"Haunted Ruined Herb Garden": {
+		"text": [
+			"Um abrigo de madeira baixo e largo, com um telhado inteiro sobre postes grossos e quase sem paredes.",
+			"Uma tora enorme com casca laranja áspera forma a cumeeira do telhado, e telhas gastas e cobertas de musgo descem dela dos dois lados.",
+			"Na frente, sob a extremidade do telhado, pende uma cabeça de animal entalhada em madeira, torta, com orelhas compridas e um rosto fechado, parecido com o de um lobo.",
+			"À esquerda da cabeça, um toldo verde com um losango amarelo caiu e desce inclinado até o chão, acima de um pequeno banco de madeira.",
+			"Em volta do banco há um pote azul vazio, sacos brancos, uma vara solta e uma foice curva.",
+			"Alguns painéis de tábuas laranja restam nos fundos e em um dos lados.",
+			"Uma névoa azul cobre todo o chão e sai flutuando entre os postes, e uma única linha fina de luz azul sobe bem acima do telhado."
+		]
+	},
+	"Haunted Ruined Human House": {
+		"text": [
+			"Uma pequena casa de pedra branca com um telhado de ardósia inclinado, cujos dois lados se curvam para fora na parte de baixo.",
+			"As ardósias são azul-acinzentadas e cobertas de musgo, com vigas grossas e curvas nas bordas da frente e de trás e trilhos curvos mais finos soltos sobre as águas do telhado.",
+			"Na frente, à direita, degraus de pedra tortos levam a uma porta vermelha.",
+			"Ao lado da porta, um trilho caído do telhado está encostado na casa.",
+			"À esquerda da porta, um toldo estampado pende inclinado sobre uma janela, acima de um caixote e de um pote verde inclinado.",
+			"Na esquina à esquerda, uma mesa está virada de pé contra a parede.",
+			"As janelas são pontudas em cima, e os vidros cor de âmbar estão inteiros.",
+			"Uma névoa azul fraca cobre o chão em volta dos degraus, e duas colunas azul-vivas sobem lado a lado atrás do telhado."
+		]
+	},
+	"Haunted Ruined Leatherworks": {
+		"text": [
+			"Uma casa de madeira com tábuas vermelhas e reboco branco, com um telhado vermelho inclinado que está reduzido a vigas nuas na extremidade direita.",
+			"Cabeças de serpente entalhadas se curvam para cima nas duas extremidades da cumeeira comprida.",
+			"O telhado é coberto de escamas em forma de losango, vermelhas e rosa-acinzentadas, com verde de musgo entre elas.",
+			"Um telhado menor se projeta para a frente sobre a entrada, com duas madeiras curvas subindo da cumeeira quebrada dele.",
+			"Abaixo dele, as tábuas estão descascando e o reboco está rachado, e a porta vermelha e baixa está torta para o lado, com um pequeno brilho azul no chão na frente dela.",
+			"Sob as vigas nuas não há paredes, apenas cordas soltas entre postes e dois caixotes caídos.",
+			"Névoa azul enche esse espaço aberto, e dele uma coluna alta de luz azul sobe entre as vigas até o céu."
+		]
+	},
+	"Haunted Ruined Lizard House": {
+		"text": [
+			"Uma casa pequena e quadrada de madeira escura, com um telhado vermelho inclinado e vigas tortas e fora do lugar.",
+			"Na frente e atrás, as tábuas de borda do telhado se cruzam na extremidade e terminam em um par de cabeças de serpente entalhadas, de mandíbulas abertas.",
+			"A viga da cumeeira entre elas rachou no meio, e vigas soltas saem das águas do telhado, feitas de escamas vermelhas e roxo-acinzentadas.",
+			"Abaixo do telhado, uma estrutura grossa de vigas azul-pretas corre em volta do alto das paredes, inclinada para um lado, com presas brancas compridas e curvas saindo dela.",
+			"Os postes dos cantos são cravejados de pequenos espinhos brancos, e as paredes entre eles são de reboco branco rachado e tábuas vermelhas descascando.",
+			"Há duas janelas pretas em forma de gota na frente e mais duas atrás, mas não há porta.",
+			"Uma pequena luz azul-viva brilha no chão, na frente."
+		]
+	},
+	"Haunted Ruined Market": {
+		"text": [
+			"Um círculo de barracas de mercado destruídas em volta de um pequeno pátio cheio de mercadorias espalhadas.",
+			"Duas das barracas são cabines de madeira com armações de madeira cinza desgastada, tábuas amarelas e painéis verdes.",
+			"A cabine maior, nos fundos, tem um telhado arredondado vermelho-vivo, mas algumas paredes estão faltando.",
+			"A menor, na frente, não tem telhado, e as armações das duas extremidades se erguem em arcos nus.",
+			"As outras barracas são apenas panos estampados cor de areia caídos entre postes, um deles sobre uma mesa tombada de lado.",
+			"Pedaços de uma cerca baixa ficam entre elas, e ao lado da cabine menor há um portão com uma tábua grossa e escura no alto, escorregada em uma das extremidades.",
+			"Caixotes, barris, potes verdes e um saco branco estão espalhados por toda parte.",
+			"No meio do pátio, colunas onduladas de luz azul sobem muito acima dos telhados."
+		]
+	},
+	"Haunted Ruined Rainmill": {
+		"text": [
+			"Uma torre de moinho alta e quadrada, com uma grande roda-d'água de madeira no alto, do lado direito, e uma ala baixa de pedra do lado esquerdo.",
+			"A torre é de pedra clara embaixo e de tábuas marrons rachadas em cima, com o topo plano.",
+			"A roda-d'água pende um pouco torta, e no chão, abaixo dela, uma segunda roda menor está encostada em duas estacas grossas, em meio a uma névoa azul-escura.",
+			"A ala baixa tem um terraço de tábuas em cima, onde uma viga comprida e oca está encostada na torre.",
+			"Um toldo listrado caiu na frente da ala, atrás de um saco e dois caixotes.",
+			"Na base da torre, degraus de pedra levam a uma porta vermelha, e um feixe de luz azul-viva cobre a grama na frente deles.",
+			"As janelas são pontudas em cima, com vidros cor de âmbar."
+		]
+	},
+	"Haunted Ruined SmallFarm": {
+		"text": [
+			"Uma minúscula cabana de madeira com telhado arredondado, e um pequeno pátio bagunçado do lado esquerdo.",
+			"O alto do telhado é coberto de telhas verde-vivas, e as bordas inclinadas de baixo são de pedra clara presa por cintas de ferro.",
+			"A frente é uma parede em arco de tábuas amarelo-alaranjadas, com uma porta aberta, e uma viga grossa e clara se projeta torta acima dela.",
+			"Uma luz turquesa enche o interior, onde um barril está deitado de lado ao lado de um saco marrom.",
+			"No pátio, um toldo estampado caiu contra a parede da cabana, entre um barril, uma tina vazia e sacos brancos.",
+			"Na beira do pátio, um poste da cerca está inclinado para fora, e a travessa escorregou para baixo.",
+			"Fiapos de névoa azul sobem da cerca, e feixes altos de luz azul sobem atrás do telhado."
+		]
+	},
+	"Haunted Ruined Smelter": {
+		"text": [
+			"Um prédio estreito de pedra escura e espinhos de cobre, com um bloco de entrada baixo na frente.",
+			"O prédio principal tem um telhado inclinado de escamas azul-escuras, e as bordas de cobre da frente e de trás saem para os lados em grandes ganchos afiados.",
+			"No alto da frente, uma caldeira grossa de cobre tombou para a frente, e a extremidade dela se apoia no pequeno telhado azul do bloco de entrada.",
+			"Abaixo desse telhado, um par de portas estreitas e vermelho-escuras está fechado em uma moldura ondulada dourada, com um brilho azul no chão na frente.",
+			"À direita das portas, uma chaminé alta e amassada de cobre se ergue do chão, inclinada, com névoa azul atrás dela.",
+			"Atrás da chaminé há uma ala lateral baixa com o topo pavimentado, onde ficam um tanque de cobre e um espinho caído.",
+			"As janelas são pontudas em cima e vermelho-vivo."
+		]
+	},
+	"Haunted Ruined Temple": {
+		"text": [
+			"Uma pequena igreja de pedra branca e madeira, com uma torre estreita que se inclina para um lado.",
+			"A torre se ergue através do telhado perto da frente, e tem uma ponta de ardósia azul, com falhas nas tábuas logo abaixo.",
+			"O telhado principal é de ardósia cinza-azulada coberta de musgo, em dois níveis, um acima do outro, cada um se curvando para fora na parte de baixo entre vigas marrons grossas.",
+			"Janelas altas e pontudas, com molduras douradas e vidros cor de âmbar, ficam nos dois lados, todas inteiras.",
+			"No meio da parede da frente há uma grande abertura com madeiras cruzadas, e por dentro feixes de luz azul-clara descem em diagonal sobre o assoalho nu e um estandarte vermelho rasgado.",
+			"Os degraus de pedra que levam à abertura estão quebrados e torcidos, e uma luz azul cobre os degraus.",
+			"Fiapos azuis flutuam ao longo do lado direito do telhado."
+		]
+	},
+	"Ruined Academy": {
+		"text": [
+			"Um pequeno castelo de pedra azul-preta com três torres quadradas, duas na frente e uma mais alta atrás.",
+			"A torre alta tem um telhado inclinado e pontudo de escamas azul-escuras.",
+			"A torre da frente à direita também tem um telhado azul pontudo, e a da esquerda é plana em cima.",
+			"Altos espinhos de cobre cobertos de espinhos menores se erguem dos cantos das três torres, e alguns estão inclinados.",
+			"Cada torre da frente tem uma janela alta e estreita de vidro vermelho-vivo, pontuda em cima.",
+			"Entre as duas torres da frente, largos degraus de pedra levam a um par de portas vermelho-escuras em uma moldura ondulada dourada.",
+			"Um dos espinhos de cobre caiu sobre os degraus, e no alto dos degraus fica uma estátua cinza de morcego com as asas meio abertas, inclinada para um lado."
+		]
+	},
+	"Ruined Advanced Rain Catcher": {
+		"text": [
+			"Um prédio baixo de madeira em forma de caixa, sobre postes curtos de metal, com canos e tanques quebrados em volta da extremidade direita.",
+			"As paredes são de tábuas amarelas e painéis verdes, em uma armação de vigas azul-pretas enferrujadas.",
+			"No telhado plano, uma bacia redonda de água azul-viva fica sob barras de metal.",
+			"Ao lado do prédio, um tanque de metal azul, um pouco mais alto que o telhado, está inclinado para trás, com água no funil largo que fica em cima dele.",
+			"Um segundo tanque tombou ao lado dele, perto de um barril de água e de um pote verde virado.",
+			"Um cano azul grosso se curva para fora do telhado e termina no ar, e mais dois se dobram para baixo saindo da parede da frente.",
+			"A porta vermelha da frente se abre para um minúsculo alpendre, com quase todo o guarda-corpo faltando e os degraus de madeira em pedaços."
+		]
+	},
+	"Ruined Alchemist": {
+		"text": [
+			"Uma oficina baixa e retangular com paredes brancas quebradas e um telhado roxo baixo, e uma grande caldeira azul deitada no chão, do lado direito.",
+			"O telhado é plano no meio, onde uma cúpula de cobre fica ao lado de um cano azul grosso, que se projeta para a direita e termina no ar.",
+			"Na parede da frente há uma entrada estreita e pontuda, sem porta, e dois grandes cilindros azuis estão à direita dela.",
+			"Faltam painéis inteiros nas paredes laterais e de trás, deixando à mostra o assoalho nu por dentro.",
+			"A caldeira é um grande tambor sobre suportes curtos de ferro, com um cano quebrado na extremidade.",
+			"Uma faixa dourada em volta do meio dela tem, de cada lado, a forma de um rosto largo de sapo, com olhos azul-vivos e a boca aberta."
+		]
+	},
+	"Ruined Apothecary": {
+		"text": [
+			"Um prédio baixo e branco com cantos arredondados e telhado roxo, e um cano azul grosso que se soltou do alto e caiu em pedaços.",
+			"O telhado sobe em degraus largos e arredondados até um pequeno topo plano, onde fica uma cúpula de cobre inclinada.",
+			"Ao lado da cúpula, o primeiro trecho do cano se dobra para cima e para o lado e termina.",
+			"Um segundo pedaço está apoiado na borda direita do telhado, e um terceiro, com uma roda de válvula vermelha, está torto no chão, abaixo dele.",
+			"Uma calha larga de latão, em parte verde pelo tempo, corre em volta do telhado.",
+			"Sobre a porta pontuda da frente pende um pedaço solto de pano roxo.",
+			"No chão há uma placa de loja de madeira, um caixote tombado e um pote azul vazio."
+		]
+	},
+	"Ruined Artisan": {
+		"text": [
+			"Uma oficina comprida e baixa, com paredes brancas e um telhado curvo de vidro colorido, reto na frente e arredondado nos fundos.",
+			"O vidro corre em volta dos fundos e das duas extremidades do telhado, em painéis curvos de azul, violeta e verde-limão, e nenhum está faltando.",
+			"O meio do telhado é plano, de tábuas gastas, com uma cúpula de cobre inclinada em cima.",
+			"Canos azuis correm em volta da borda do telhado.",
+			"Na frente há uma entrada estreita e pontuda, sem porta.",
+			"À direita dela, uma faixa curta de toldo roxo pende entre duas hastes de latão.",
+			"No chão, na frente, há um caixote, um cilindro azul com tampas de latão e um grande tambor azul-escuro inclinado para um lado."
+		]
+	},
+	"Ruined Bakery": {
+		"text": [
+			"Uma pequena casa de pedra branca com um terraço baixo de tábuas na extremidade esquerda, e um forno redondo de tijolos nos fundos do terraço.",
+			"O forno é uma cúpula azul-acinzentada com uma chaminé curta, e brasas vermelhas brilham na abertura dele.",
+			"Degraus de pedra tortos levam da frente até o terraço, com uma placa de loja caída sobre eles.",
+			"Do terraço, uma porta vermelha dá para dentro da casa.",
+			"A parte da casa acima da porta tem um telhado plano de tábuas, onde um cano de chaminé azul grosso tombou, com a extremidade aberta voltada para a frente.",
+			"O resto da casa tem um telhado inclinado de ardósias azuis cobertas de musgo, entre grandes vigas curvas.",
+			"As janelas são pontudas em cima, e os vidros cor de âmbar estão inteiros."
+		]
+	},
+	"Ruined Bat House": {
+		"text": [
+			"Uma torre estreita de pedra escura, com um bloco de entrada mais baixo na frente e um bloco baixo com topo plano e pavimentado do lado esquerdo.",
+			"A torre tem um telhado alto e pontudo de escamas azul-escuras, com tiras de cobre ao longo das bordas que se curvam para cima em ganchos nos cantos.",
+			"O bloco de entrada tem um par de portas vermelho-escuras fechadas, em uma moldura ondulada de cobre, e finos espinhos de cobre ao longo do topo.",
+			"No canto entre os dois blocos há uma fornalha redonda de cobre, com laranja aparecendo pelas fendas.",
+			"As paredes estão quase sem danos, e as poucas janelas pequenas e pontudas são vermelho-vivo."
+		]
+	},
+	"Ruined Bath House": {
+		"text": [
+			"Um prédio grande com paredes brancas e cantos arredondados, de dois andares na extremidade esquerda e de um andar na direita, todo manchado de ferrugem.",
+			"A extremidade alta tem um telhado roxo, com uma cúpula de cobre inclinada e uma tampa plana de cobre em cima.",
+			"A extremidade baixa tem um telhado arredondado de vidro colorido, azul, violeta e verde-limão, em uma grade de latão.",
+			"Um toldo roxo em forma de leque caiu sobre o vidro, com as varetas saindo além da borda do telhado.",
+			"Ao longo da frente do andar térreo há uma fileira de portas pontudas sem folha, sob uma faixa torcida de toldo roxo presa a algumas hastes de latão.",
+			"Em volta do lado esquerdo há um monte de cilindros azuis com tampas de latão."
+		]
+	},
+	"Ruined Beanery": {
+		"text": [
+			"Uma pequena casa com telhado arredondado e paredes entalhadas azul-esverdeadas, e um deque de cozinha aberto na extremidade direita.",
+			"O telhado é de pedra clara entalhada na parte de cima e de telhas verde-vivas em forma de folha nos lados, com ovais azuis brilhantes encaixados entre raízes emaranhadas na água da frente.",
+			"Ao longo da borda de baixo do telhado, uma franja de folhas verdes pende sobre as paredes da frente e de trás.",
+			"A minúscula porta da frente, com barras pretas, está inclinada para um lado.",
+			"No deque fica um caldeirão grande, redondo, de metal escuro, cheio de água azul-viva, com a tampa apoiada nele.",
+			"Ao lado do caldeirão há um suporte de ferro vazio, e acima do deque um cano azul quebrado sai da parede da extremidade da casa."
+		]
+	},
+	"Ruined Beaver House": {
+		"text": [
+			"Uma casa quadrada de toras, da qual restam apenas um telhado grosso sobre quatro troncos de árvore.",
+			"Quatro toras enormes, avermelhadas, ficam em um quadrado sobre o topo dos troncos, e as extremidades delas saem nos cantos, cortadas em pontas afiadas.",
+			"O telhado apoia-se nessas toras, com lados arredondados cobertos de telhas esfiapadas, marrom-acinzentadas embaixo e laranja-ferrugem em cima.",
+			"No topo coberto de musgo, um toco de árvore largo e claro está tombado, com os anéis voltados para a frente, e há samambaias e pedras azuis em volta dele.",
+			"Abaixo do telhado, galhos curtos e quebrados saem dos troncos.",
+			"A frente está totalmente aberta, e apenas alguns painéis de tábuas cinza e de madeira trançada ficam nos lados e nos fundos."
+		]
+	},
+	"Ruined Big Shelter": {
+		"text": [
+			"Uma casa de madeira de dois andares, com um telhado largo que desce baixo sobre a frente, e uma sacada caída no lado direito.",
+			"O telhado da frente é coberto de telhas irregulares azul-petróleo e bege, e uma pequena janela com vidros amarelos e um telhadinho próprio se projeta dele.",
+			"Atrás disso, o topo da casa é plano, coberto de tábuas rachadas entre vigas grossas e curvas.",
+			"As paredes são de tábuas marrom-acinzentadas em armações de madeira empenadas.",
+			"Abaixo do telhado da frente, a metade esquerda é um alpendre aberto sobre postes inclinados, e a metade direita tem uma porta vermelha quadrada.",
+			"A sacada se apoia em postes inclinados, e sobre ela um toldo estampado desabou, com alguns pedaços de madeira quebrados, na frente de uma porta do andar de cima.",
+			"Um pote verde virado e um caixote estão embaixo."
+		]
+	},
+	"Ruined Brewery": {
+		"text": [
+			"Uma pequena casa de pedra branca com um telhado de ardósia inclinado, e uma fornalha de ferro redonda e baixa no chão, do lado esquerdo.",
+			"O telhado desce para a frente e para trás, com ardósias azuis cobertas de musgo entre vigas grossas e curvas.",
+			"No meio da parede da frente, degraus de pedra tortos levam a uma porta vermelha.",
+			"Entre os degraus e a fornalha, um barril e um pote verde estão deitados de lado.",
+			"A fornalha tem o topo plano e barras vermelhas nas grades.",
+			"No alto, acima dela, um cano azul grosso se curva para fora da parte de trás do telhado e termina no ar.",
+			"Logo atrás da fornalha, uma enorme viga oca desce em diagonal do lado da casa até o chão."
+		]
+	},
+	"Ruined Brick Oven": {
+		"text": [
+			"Uma casa baixa de pedra com um telhado plano de tábuas, ligada no canto direito dos fundos a uma torre curta e redonda com um grande forno de tijolos em cima.",
+			"A torre não é mais alta que a casa, e é construída de pedra branca entre postes marrons.",
+			"O forno é uma cúpula de tijolos azul-acinzentados, com uma chaminé alta de pedra coberta por argila laranja.",
+			"A abertura dele fica voltada para o telhado da casa e está fechada por uma placa redonda de metal, com um brilho de brasa na borda da frente.",
+			"No telhado da casa, um cano azul grosso com uma roda de válvula vermelha sobe das tábuas, se dobra para a direita e termina no ar.",
+			"Sobre a porta vermelha da frente, um toldo de pano listrado escorregou para um lado.",
+			"À direita da porta há uma janela pontuda com vidros cor de âmbar."
+		]
+	},
+	"Ruined Brickyard": {
+		"text": [
+			"Um pátio quadrado pavimentado com pedra esverdeada, com uma pequena cabana de pedra no canto direito dos fundos e ferramentas espalhadas pelo chão.",
+			"A cabana tem paredes de pedra escura e um telhado inclinado azul-vivo, com musgo grosso verde-amarelado ao longo da borda de baixo.",
+			"Uma grande cabeça de sapo, entalhada em pedra, fica sob a extremidade do telhado, um pouco torta, com os olhos meio fechados e a boca bem aberta.",
+			"Um pedaço rasgado de toldo laranja pende do lado esquerdo da cabana.",
+			"Na frente da cabana, dois pilares inclinados, azuis na metade de baixo, sustentam um longo cocho de pedra com água azul-viva.",
+			"Blocos de pedra cinza, uma picareta, uma pá e um banco virado estão espalhados pelo pátio.",
+			"Um guarda-corpo baixo e quebrado de pedra corre pelos fundos."
+		]
+	},
+	"Ruined Brineworks": {
+		"text": [
+			"Um pequeno salão aberto de pedra escura, com pilares grossos sob um telhado azul alto e inclinado.",
+			"O telhado é coberto de escamas grandes azul-escuras, e as bordas de cobre de cada extremidade sobem até um pico alto.",
+			"A frente e as duas extremidades são abertas entre os pilares, e os fundos são uma parede maciça.",
+			"Por dentro, sacos brancos, um caixote, um pote azul virado e um frasco grande com rolha estão sobre um piso de tábuas.",
+			"Uma cortina vermelha pende na extremidade esquerda.",
+			"Degraus largos correm ao longo da frente.",
+			"Sobre eles estão uma pá e uma peça caída do prédio, um pequeno arco pontudo de pedra com bordas de cobre e um fino espinho de cada lado."
+		]
+	},
+	"Ruined Butcher": {
+		"text": [
+			"Um prédio de madeira em forma de L, com duas alas sob telhados vermelhos inclinados, e com cerca de metade das paredes faltando.",
+			"Os telhados são cobertos de escamas vermelhas e acinzentadas, e os postes dos cantos são cravejados de pequenos espinhos brancos.",
+			"A ala direita fica voltada para a frente, e em cada extremidade da cumeeira dela há um par de cabeças de serpente entalhadas, de mandíbulas abertas.",
+			"Sob a extremidade da frente dela, uma rampa de tábuas leva para dentro, abaixo de um arco preto e vermelho caído.",
+			"A outra ala se estende para a esquerda, e a viga da cumeeira dela está partida em duas.",
+			"No canto entre as alas há uma porta vermelha baixa, com um machado, uma placa de madeira e um caixote espalhados em volta de um cepo na frente dela.",
+			"Presas brancas compridas e curvas saem abaixo do telhado no lado direito e nos fundos."
+		]
+	},
+	"Ruined Cannery": {
+		"text": [
+			"Um prédio comprido de pedra com um telhado azul baixo, e uma pequena torre em cima, na extremidade esquerda.",
+			"A torre tem um telhado arredondado de telhas azuis entre dois arcos de pedra grossos, e musgo verde-escuro pende na passagem em arco abaixo dela.",
+			"Na frente dessa passagem em arco, no mesmo nível, há uma pequena piscina vazia com um guarda-corpo de pedra em volta, e um canal estreito de água turquesa corre por fora do guarda-corpo.",
+			"Uma grande peça curva de pedra quebrada está na piscina, com uma das extremidades se erguendo sobre o guarda-corpo.",
+			"O resto do telhado é azul-vivo, com musgo ao longo da borda de baixo.",
+			"Embaixo, o andar térreo é aberto na frente, entre pilares pesados de pedra, alguns deles inclinados.",
+			"Barris, caixotes e frascos caídos estão ali.",
+			"Na extremidade direita do prédio há uma bacia de pedra cheia de água azul."
+		]
+	},
+	"Ruined Carpenter": {
+		"text": [
+			"Um prédio de toras sobre troncos de árvore grossos, com um telhado principal alto e arredondado à esquerda e um telhado mais baixo que desce para a direita.",
+			"O telhado principal é coberto de telhas esfiapadas, laranja-ferrugem em cima e marrom-acinzentadas embaixo, com uma abertura retangular no topo, emoldurada por metal azul.",
+			"No telhado mais baixo há uma grande roda de madeira, com espinhos afiados em volta do aro e pás de metal azul.",
+			"Pedaços quebrados de cano azul estão ao lado dela.",
+			"Sob o telhado principal, a frente tem uma porta verde redonda em um grosso anel de madeira, mas os fundos não têm parede nenhuma.",
+			"Sob o telhado mais baixo há duas rodas de metal planas com ripas e um caixote, sobre um piso de tábuas.",
+			"Um monte de pedras cobertas de musgo está abaixo da borda externa dele."
+		]
+	},
+	"Ruined Cellar": {
+		"text": [
+			"Uma cabana baixa de madeira com um telhado arredondado que se curva até o chão, e um pequeno alpendre em arco no meio de um dos lados compridos.",
+			"O telhado é feito de pedaços grossos e esfiapados de madeira, marrom-alaranjados no meio e claros perto das extremidades.",
+			"Duas cintas largas de metal azul-esverdeado passam sobre ele, da frente até os fundos.",
+			"As duas extremidades da cabana são paredes planas de tábuas amarelas.",
+			"O alpendre tem bordas de blocos cor de creme, e a porta verde e redonda está fechada, com musgo ao longo da parte de baixo.",
+			"Nos fundos, dois canos azuis quebrados saem da madeira, dobrados um em direção ao outro, com um vão entre eles.",
+			"Um deles desce até o chão e tem uma roda de válvula vermelha na extremidade."
+		]
+	},
+	"Ruined Clan Hall": {
+		"text": [
+			"Um salão de madeira em forma de caixa, com telhado plano, uma casa menor em cima dele e um portão quebrado em uma das extremidades.",
+			"As paredes são de tábuas vermelho-amarronzadas e reboco branco entre madeiras azul-pretas, e pequenos espinhos brancos ficam nos postes dos cantos.",
+			"O telhado plano é um terraço de tábuas com um guarda-corpo quebrado, e a casa pequena ocupa metade dele.",
+			"Essa casa tem um telhado inclinado com telhas vermelhas e roxo-acinzentadas, e cabeças de serpente entalhadas nas duas extremidades da cumeeira.",
+			"Na extremidade do portão, uma curta passarela de tábuas leva até a porta vermelha do salão.",
+			"Na frente dela, dois postes pretos grossos estão inclinados em ângulos diferentes, e um painel vermelho curvo pende de lado entre eles.",
+			"Um longo estandarte vermelho pende de um dos postes, e outro está no chão."
+		]
+	},
+	"Ruined Clay Pit": {
+		"text": [
+			"Um pequeno pavilhão quadrado de pedra com um telhado alto e inclinado, ao lado de um poço raso de lama vermelha.",
+			"O telhado tem telhas azul-vivas, com musgo verde-amarelado ao longo da borda de baixo, e um triângulo de vigas grossas de pedra em cada extremidade.",
+			"Abaixo dele, pilares e largos arcos cinza cercam um piso de lajes verde-claras.",
+			"Um caixote está no piso, ao lado de um grande pote verde deitado de lado.",
+			"O poço tem um parapeito baixo de pedra em volta.",
+			"Na lama, outro caixote está inclinado sobre um canto, perto de um segundo pote verde.",
+			"Acima deles, uma faixa de pano creme, amarelo e verde se projeta em diagonal do pavilhão, presa a hastes de madeira tortas."
+		]
+	},
+	"Ruined Cobbler": {
+		"text": [
+			"Uma casa com paredes verde-acinzentadas, telhados verdes arredondados e troncos de árvore como postes de canto, feita de duas alas curtas que se encontram em L.",
+			"Ela tem pouquíssimos danos.",
+			"Os dois telhados têm pedra clara entalhada na parte de cima e telhas verde-vivas em forma de folha nos lados.",
+			"Um cristal azul pontudo fica onde eles se encontram.",
+			"Galhos nodosos contornam os telhados e se curvam para cima nos cantos, e um deles segura uma bola azul brilhante.",
+			"As janelas são pontudas em cima, todas com vidro azul.",
+			"A porta da frente é estreita e pontuda, com grossas barras verticais, e uma longa flâmula verde pende à direita dela.",
+			"No canto entre as alas, um pote de metal está deitada de lado ao lado de um caixote e de um saco."
+		]
+	},
+	"Ruined Cookhouse": {
+		"text": [
+			"Uma casa comprida e baixa de pedra branca e madeira, com um telhado inclinado sobre os dois terços da esquerda e um terraço plano de tábuas sobre o resto.",
+			"O telhado é de ardósia azul com um pouco de musgo, e os trilhos curvos de madeira ao longo da borda direita dele pendem soltos sobre as ardósias.",
+			"Na água de trás, uma chaminé azul alta com tampa pontuda está deitada.",
+			"Pedaços de uma segunda chaminé estão no terraço, entre caixotes.",
+			"No meio da parede da frente, degraus de pedra branca levam a uma porta vermelha, com uma placa caída no chão na frente deles.",
+			"Um barril está deitado de lado sob a janela da esquerda.",
+			"Junto à extremidade direita da casa, um pequeno telhado de tábuas verdes desce sobre postes, sobre dois potes verdes e um saco."
+		]
+	},
+	"Ruined Cooperage": {
+		"text": [
+			"Uma oficina quadrada com paredes brancas, um telhado roxo alto e inclinado no meio, e uma faixa arredondada de vidro colorido de cada lado dele.",
+			"O telhado roxo está arranhado, mas inteiro, com bordas de latão, e o vidro é azul, violeta e verde-limão.",
+			"Canos azuis correm em toda a volta do alto das paredes, em uma calha de latão.",
+			"Acima da calha, em um canto dos fundos, está o toco de uma chaminé de metal azul.",
+			"A porta pontuda da frente não tem folha, e o capuz de latão sobre ela pende torto.",
+			"Nos fundos, metade da parede está faltando, e um piso nu de tábuas aparece pelo buraco largo.",
+			"Fora da parede direita, grandes rodas dentadas estão em um monte com um caixote tombado, sob um cano azul quebrado."
+		]
+	},
+	"Ruined Crude Workstation (no reward)": {
+		"text": [
+			"Uma barraca baixa de madeira sem telhado, com três paredes de tábuas dentro de uma estrutura pesada de vigas, e aberta na frente.",
+			"As vigas formam um quadrado vazio no alto, rachadas e um pouco dobradas, e se apoiam em postes curtos e grossos com blocos de pedra embaixo.",
+			"As paredes são de tábuas laranja com uma faixa verde na parte de baixo.",
+			"No meio da barraca, uma grande roda de madeira com raios está inclinada entre tábuas soltas.",
+			"Um toldo está caído em diagonal na frente, um pedaço de pano creme preso a hastes de madeira, pintado com ziguezagues amarelos e faixas verdes e azuis.",
+			"Em volta dele há um martelo de madeira e uma pequena tina, e no lado direito da barraca há um caixote, um pote verde e um barril deitado de lado."
+		]
+	},
+	"Ruined Distillery": {
+		"text": [
+			"Um prédio com dois telhados verdes arredondados que se encontram em L, um sobre uma casa com paredes e o outro sobre um abrigo aberto em postes.",
+			"Os dois telhados têm pedra clara entalhada na parte de cima e telhas verdes em forma de folha embaixo, e uma pequena cúpula de latão fica onde eles se encontram.",
+			"A casa tem paredes verde-acinzentadas, com troncos de árvore como postes de canto.",
+			"A porta da frente dela é estreita e pontuda, com grossas barras verticais, e um longo caule com um botão azul-vivo está no chão na frente dela.",
+			"No ângulo entre a casa e o abrigo fica uma grande caldeira redonda azul com uma roda de válvula vermelha.",
+			"Atrás da caldeira, sob o abrigo, um tanque de metal está deitado de lado, com um rosto de sapo de latão na extremidade, sorrindo, com olhos azuis.",
+			"Ao lado do rosto de sapo, uma cabeça de raposa entalhada em madeira está no chão, com o focinho pontudo apontado para cima."
+		]
+	},
+	"Ruined Druid": {
+		"text": [
+			"Uma pequena casa com telhado arredondado, e uma grande trompa curva de madeira que sobe de cada extremidade da cumeeira.",
+			"O telhado tem pedra clara entalhada na parte de cima e telhas verde-vivas em forma de folha embaixo.",
+			"Sob a curva do telhado, o alto de cada parede da extremidade é uma trama de raízes escuras, com ovais azuis lisos encaixados entre elas.",
+			"Grandes folhas azuis transparentes pendem abaixo disso.",
+			"Troncos de árvore retorcidos sustentam a borda do telhado.",
+			"A metade direita da frente é um alpendre aberto, com uma porta escura ao fundo.",
+			"Os degraus de pedra branca até a porta estão quebrados, e o tronco de árvore no canto do alpendre está inclinado para fora.",
+			"Ao pé dos degraus há uma cesta vazia e um longo caule torto com um botão azul.",
+			"Nos fundos há duas janelas pontudas de vidro azul, uma delas pendendo inclinada."
+		]
+	},
+	"Ruined Farm": {
+		"text": [
+			"Uma casa alta e estreita de pedra branca e madeira marrom, com uma enorme roda de madeira deitada inclinada contra o lado direito.",
+			"A roda é uma roda-d'água de moinho, um tambor largo de ripas com raios nas extremidades, e se apoia nas vigas quebradas de um telhado lateral baixo.",
+			"O telhado de cima da casa é de ardósia azul inclinada com um pouco de musgo, se curvando para fora na parte de baixo entre vigas grossas e curvas.",
+			"Uma longa calha curva de madeira pende da extremidade direita desse telhado, bem acima da roda.",
+			"Mais embaixo, um segundo telhado de ardósia desce para a frente sobre um alpendre aberto.",
+			"Os degraus de tábuas até o alpendre estão tortos, entre sacos e um pote azul tombado."
+		]
+	},
+	"Ruined Feast Hall (no reward)": {
+		"text": [
+			"Um salão comprido e baixo com paredes brancas e cantos arredondados, com uma grande abertura no meio do telhado.",
+			"O que resta do telhado são tábuas roxas nas duas extremidades e faixas arredondadas de vidro colorido, azul, violeta e verde, ao longo da frente e dos fundos.",
+			"No fundo da abertura fica uma coluna grossa azul e de latão com a armação de um enorme guarda-chuva em cima.",
+			"Os longos braços articulados de latão dela se abrem sobre o salão e além das paredes, e duas peças de pano roxo pendem entre eles.",
+			"Na parede da frente há uma fileira de portas estreitas e pontudas de latão, todas sem folha.",
+			"No chão, no canto esquerdo da frente, um pequeno cipreste pontudo está deitado de lado em um vaso branco."
+		]
+	},
+	"Ruined Field Kitchen (no reward)": {
+		"text": [
+			"Uma cabana de cozinha muito pequena, aberta na frente, com a chaminé e o fogão caídos do lado de fora.",
+			"Ela tem um telhado plano, um pouco inclinado, de tábuas verde-vivas, arranhadas e presas com ferro, sobre quatro postes marrons grossos.",
+			"O piso é de tábuas nuas, com alguma madeira clara e um caixote sobre ele, e a única parede é de tábuas laranja nos fundos.",
+			"Do lado de fora dessa parede está encostada uma chaminé de metal cinza com uma tampa preta pontuda e torta.",
+			"Perto da base da chaminé estão um pedaço quebrado de cano azul com uma roda de válvula vermelha, uma tampa redonda de panela de ferro e o fogão, tombado de lado.",
+			"Na frente da cabana, um barril e uma panela de metal estão no chão."
+		]
+	},
+	"Ruined Finesmith": {
+		"text": [
+			"Uma oficina baixa e larga de pedra branca com um terraço plano de tábuas em cima, e um pequeno cômodo de pé na extremidade esquerda do terraço.",
+			"O cômodo tem um telhado levemente curvo, vermelho-vivo no meio e branco desbotado nas bordas.",
+			"No terraço, ao lado dele, uma bigorna preta e um grande martelo azul estão deitados de lado.",
+			"Embaixo, a frente da oficina é um alpendre aberto com uma porta vermelha ao fundo, e uma grande roda azul com pás nas bordas está deitada plana na frente da porta.",
+			"À esquerda do alpendre há uma pequena baia de pedra sem telhado, e uma segunda roda está inclinada dentro dela.",
+			"No chão, na frente do alpendre, estão um pedaço de cano azul grosso com uma roda de válvula vermelha e os pedaços brancos quebrados dos degraus."
+		]
+	},
+	"Ruined Fishing Hut": {
+		"text": [
+			"Uma carroça de madeira com telhado arredondado, à qual falta quase toda a cobertura, deixando as nervuras em arco à mostra.",
+			"Os trechos que restam entre as nervuras são feitos de grandes escamas de peixe, redondas, azuis e turquesa.",
+			"A carroça inteira está inclinada para baixo em direção a uma das extremidades, onde as rodas se inclinam para fora.",
+			"Na extremidade alta, um gancho de ferro sai do alto, com um peso de ferro pesado e escuro pendurado nele.",
+			"Ao longo de um dos lados da carroça há dois postes altos e inclinados, com uma corda frouxa entre eles.",
+			"Dois peixes pendem da corda, turquesa com a barriga amarela, e um terceiro está sozinho no chão.",
+			"Na base dos postes há um caixote, um pote tombado, uma pá, um arpão, um pequeno banco virado e um grande gancho com cabo de madeira."
+		]
+	},
+	"Ruined Fishing Hut Primitive (no reward)": {
+		"text": [
+			"Uma carroça de madeira com telhado arredondado, inclinada para baixo em uma das extremidades, à qual falta quase toda a cobertura, com peixes espalhados em volta.",
+			"Nervuras em arco de madeira dourada, presas com ferro escuro, sustentam uma longa viga ao longo do alto.",
+			"Entre algumas das nervuras pendem trechos de cobertura feitos de grandes escamas de peixe, redondas, turquesa e brilhantes.",
+			"Abaixo delas, as laterais de tábuas da carroça são baixas, com a borda de cima ondulada, e as rodas com raios estão inclinadas em ângulos irregulares.",
+			"Dois peixes gordos, amarelos e turquesa, com olhos vermelhos, pendem de uma linha ao longo de um dos lados.",
+			"Mais peixes estão no chão, junto com um arpão farpado, uma pequena âncora, um gancho curvo de ferro com cabo de madeira e um caixote."
+		]
+	},
+	"Ruined Foragers Camp": {
+		"text": [
+			"Uma carroça de madeira com telhado arredondado, à qual falta quase todo o pano, deixando as nervuras em arco à mostra.",
+			"Alguns painéis de pano verde-vivo restam sobre o alto, cada um pintado com um losango amarelo.",
+			"A viga grossa ao longo do alto do telhado se projeta bem para fora em uma das extremidades, com um pequeno toldo verde ao lado dela, e abaixo dela uma rampa de tábuas está encostada na carroça.",
+			"Na outra extremidade, uma roda está deitada no chão.",
+			"Acima dessa roda, uma faixa de pano se estende do telhado até um poste alto e forma um toldo.",
+			"Um segundo poste não sustenta nada e está inclinado contra o lado da carroça.",
+			"Em volta dos postes há uma caixa vazia, um banco, um grande pote azul, uma foice e uma pá."
+		]
+	},
+	"Ruined Foragers Camp Primitive (no reward)": {
+		"text": [
+			"Uma carroça de madeira com telhado arredondado, à qual falta quase todo o pano, deixando as nervuras em arco à mostra.",
+			"As nervuras são de madeira dourada presa com ferro escuro, sob uma longa viga ao longo do alto.",
+			"Alguns painéis curtos de pano verde-vivo pendem da viga, cada um pintado com um losango amarelo.",
+			"As laterais de tábuas são baixas, com a borda de cima ondulada, e um barril e alguns caixotes estão dentro.",
+			"Uma das rodas com raios está deitada no chão, ao lado da carroça.",
+			"Em uma das extremidades, uma rampa de tábuas gastas desce até o chão.",
+			"Perto dela há uma foice, um saco, um caixote inclinado e um pote redondo de metal.",
+			"Uma cerca baixa de madeira corre ao longo do lado oposto da carroça."
+		]
+	},
+	"Ruined Forum": {
+		"text": [
+			"Um prédio de pedra em forma de ferradura, com uma fonte redonda e alta no pátio.",
+			"O telhado é azul-escuro e sobe em degraus, com listras de musgo verde-amarelado, e um canal de água azul-viva corre em volta da borda dele.",
+			"Ao longo do alto do telhado há uma fileira de pequenos arcos de pedra clara que segue a mesma curva.",
+			"Em cada extremidade da ferradura, escadas curtas levam a uma passagem em arco cheia de musgo verde grosso.",
+			"No pátio, um círculo de pilares, azuis na metade de baixo, sustenta a bacia redonda de pedra da fonte na altura do telhado.",
+			"A bacia está seca, com o fundo azul-escuro, e a piscina ao pé dos pilares também.",
+			"Na frente da fonte, um cipreste fino e pontudo está deitado no chão, em seu vaso, e outro está de pé em seu vaso atrás do prédio."
+		]
+	},
+	"Ruined Fox House": {
+		"text": [
+			"Uma pequena casa quase quadrada com dois telhados altos e arredondados que se encontram em ângulo reto.",
+			"Ela tem pouquíssimos danos.",
+			"Os dois telhados têm pedra clara entalhada na parte de cima e grandes telhas verdes em forma de folha nos lados, entre vigas curvas marrom-cobre.",
+			"As paredes são azul-petróleo, com um tronco de árvore retorcido em cada canto.",
+			"A porta estreita, cinza-violeta, saiu da moldura e está encostada no meio da parede da frente.",
+			"No lado esquerdo e nos fundos, a extremidade arredondada de um telhado tem vidro colorido azul e violeta no desenho de uma flor.",
+			"No lado direito, um conjunto de enormes pétalas azul-claras pende da borda do telhado e esconde em parte uma janela que brilha em turquesa-vivo."
+		]
+	},
+	"Ruined Frog House (no reward)": {
+		"text": [
+			"Uma casa quadrada de pedra, de dois andares, com o topo plano e aberto e um pequeno cômodo com telhado em um dos cantos dele.",
+			"Esse cômodo tem um telhado inclinado sobre pilares curtos, com telhas azul-escuras meio cobertas de musgo verde-amarelado, e um bloco quadrado de pedra em cada extremidade da cumeeira.",
+			"O resto do topo é um terraço aberto, pavimentado de azul-vivo.",
+			"Uma borda de pedra clara corre em volta do terraço, e do lado de fora dela há um canal estreito de água turquesa-viva.",
+			"Abaixo disso, uma faixa de quadrados azuis rodeia a casa.",
+			"O andar térreo tem pilares grossos e uma porta em arco com musgo verde esfiapado pendendo nela.",
+			"À direita da porta, um canto do andar térreo não tem paredes, apenas piso nu e um único pilar torto."
+		]
+	},
+	"Ruined Furnace": {
+		"text": [
+			"Uma pequena casa com um telhado vermelho inclinado, e canos azuis quebrados saindo dele.",
+			"As telhas são pontudas, vermelhas e rosa-acinzentadas, e cabeças de serpente entalhadas se erguem nas duas extremidades da cumeeira.",
+			"Na água da frente, uma viga entalhada pende torta ao lado de um toco de cano com uma roda de válvula vermelha.",
+			"Na água de trás, uma chaminé azul com tampa pontuda está deitada.",
+			"A parede da frente é de reboco branco e vigas marrons, com uma porta vermelha baixa, entre grossos postes de canto de pedra azul-preta.",
+			"No lado esquerdo, um tanque azul redondo está embutido na parede, com um toco de cano dobrado acima dele, e o pedaço de cano que falta está no chão.",
+			"No lado direito, um telhado baixo com as mesmas telhas vermelhas desce até dois postes curtos, sobre uma pilha de toras e um caixote."
+		]
+	},
+	"Ruined Granary": {
+		"text": [
+			"Um celeiro de madeira sobre uma base de pedra, com telhado sobre a metade esquerda e apenas vigas nuas sobre a metade direita.",
+			"O telhado é de ardósia cinza-azulada com um pouco de musgo, inclinado no alto e se curvando para fora embaixo, entre enormes vigas curvas.",
+			"À direita, o mesmo tipo de vigas fica de pé sem nada entre elas.",
+			"Sob o telhado, o celeiro é aberto na frente e nos fundos, e um barril e alguns sacos remendados estão sobre o piso de tábuas.",
+			"A metade direita tem paredes de tábuas marrom-douradas com painéis verdes perto do piso, mas a parede da extremidade está faltando.",
+			"Na frente, os degraus de pedra branca estão quebrados em pedaços, com um caixote inclinado e um grande pote verde ao lado."
+		]
+	},
+	"Ruined Greenhouse": {
+		"text": [
+			"Uma longa estufa de vidro com telhado arredondado, à qual falta quase todo o vidro, deixando as nervuras à mostra.",
+			"Dois canos azuis grossos correm ao longo do alto do telhado, com uma faixa de tábuas roxas entre eles.",
+			"Nos lados curvos abaixo dos canos restam alguns vidros coloridos, azuis, violeta e verde-limão.",
+			"A parede da frente é branca e azul-petróleo, com três portas pontudas de latão, sem folhas.",
+			"As paredes laterais são pouco mais que fileiras de postes.",
+			"Os fundos são totalmente abertos, exceto por uma janela de vidro colorido em forma de leque no alto, sob o telhado.",
+			"Um painel inteiro do telhado de vidro está no chão, por dentro, sem quebrar."
+		]
+	},
+	"Ruined Grill": {
+		"text": [
+			"Um pequeno prédio de pedra escura em duas partes: um cômodo fechado à esquerda e um cômodo mais baixo, de lados abertos, à direita.",
+			"As duas partes têm telhados inclinados com telhas azuis, entre vigas de cobre com bordas irregulares e em gancho.",
+			"Uma cerca de ferro preto com grades pontudas corre ao longo do alto do telhado mais alto.",
+			"Dois tubos de fogão de cobre com tampas pontudas estão quebrados: um está deitado na água da frente do telhado mais alto, e o outro sai torto na parte de trás.",
+			"Na parede da frente do cômodo fechado há uma porta estreita vermelho-escura em uma moldura ondulada de cobre e uma janela vermelho-viva, as duas pontudas em cima.",
+			"No cômodo aberto, entre pilares de pedra, um grande fogão redondo de cobre está deitado de lado, com laranja aparecendo pelas fendas dele."
+		]
+	},
+	"Ruined Grove": {
+		"text": [
+			"Uma pequena cabana em forma de cúpula, de madeira e casca de árvore, sobre quatro grossos tocos de árvore, um em cada canto.",
+			"A cúpula é feita de camadas esfiapadas de casca, claras embaixo e laranja-ferrugem em cima, com musgo e um arbusto de folhas verdes no alto.",
+			"Ela se apoia em uma armação quadrada de toras enormes, avermelhadas, com mais plantas crescendo nos cantos.",
+			"Os tocos sob a armação têm pequenos cotos pontudos de galhos, e as raízes deles se espalham pelo chão.",
+			"Paredes baixas de tábuas ficam entre eles, com vãos largos.",
+			"Por dentro, um barril está deitado de lado junto a um pote verde, e sacos brancos estão no chão nu."
+		]
+	},
+	"Ruined Guild House": {
+		"text": [
+			"Uma grande casa de dois andares, de toras e casca de árvore, com um telhado grosso e arredondado e um terraço de tábuas do lado esquerdo.",
+			"O telhado é feito de camadas esfiapadas de casca, laranja-ferrugem e bege, e o topo plano é coberto de grama e pedras com musgo.",
+			"Tocos de árvore ocos com bordas irregulares ficam entre elas, e uma minúscula torre redonda com tampa pontuda se ergue do mais alto.",
+			"Entre os dois andares, toras enormes, avermelhadas, correm em volta de toda a casa, e as extremidades delas são entalhadas em cabeças de castores de cara fechada.",
+			"O terraço fica no mesmo nível dessas toras, e tem um guarda-corpo quebrado e um banco virado de pé.",
+			"Sob o terraço, um toldo listrado pende sobre uma porta redonda azul-esverdeada, atrás de um barril de água azul-viva e de dois caixotes."
+		]
+	},
+	"Ruined Harpy House": {
+		"text": [
+			"Uma casa pequena com paredes brancas e um telhado roxo alto, quadrada na extremidade esquerda e arredondada na direita.",
+			"O telhado é feito de tábuas roxas arranhadas, com bordas de latão.",
+			"Ele para antes da extremidade arredondada, que é coberta por uma meia cúpula mais baixa de vidro colorido, sem quebrar, em azul, violeta e verde-limão.",
+			"Uma larga calha de latão corre em toda a volta do alto das paredes, com canos azuis deitados em partes dela, e está rachada e separada no canto esquerdo da frente.",
+			"As paredes abaixo estão riscadas de ferrugem.",
+			"No meio da frente há uma porta pontuda de latão, sem folha, e à direita dela um toldo roxo pende amassado entre braços de latão tortos.",
+			"Outro desses braços está no chão, na frente, ao lado de um pedaço curto e curvo de cano azul."
+		]
+	},
+	"Ruined Harvester Camp": {
+		"text": [
+			"Uma carroça plana e aberta com um alto arco de madeira em cada extremidade, sob os restos de um toldo laranja-vivo.",
+			"Quatro postes altos estão inclinados em volta da carroça, dois de cada lado, e hastes dobradas cruzam o alto de um lado ao outro.",
+			"À esquerda, duas faixas de pano laranja estão sobre as hastes, com espirais amarelas e bordas irregulares azul-céu.",
+			"À direita as hastes estão nuas, exceto por um pedaço rasgado e pontudo de pano.",
+			"Abaixo desse pedaço, a roda da frente está deitada no chão, e a roda grande atrás dela está inclinada para longe da carroça.",
+			"A rampa de tábuas sob o arco da frente está torcida para um lado.",
+			"Caixotes, sacos e um pote verde estão espalhados no piso da carroça."
+		]
+	},
+	"Ruined Herb Garden": {
+		"text": [
+			"Um galpão largo de madeira com um telhado pesado e inclinado sobre postes grossos, aberto na frente e com metade das paredes faltando.",
+			"Uma tora gigantesca com casca laranja corre ao longo do alto do telhado, e as águas dos dois lados são de telhas bege com musgo nas frestas.",
+			"Sob a extremidade da frente da tora pende a cabeça entalhada de uma raposa com dois longos chifres pontudos, inclinada para um lado e de cara fechada.",
+			"À esquerda da cabeça, um toldo verde-vivo com um losango amarelo pende quase até o chão, sobre um pequeno banco virado.",
+			"Na frente está uma vara de madeira, com uma foice atravessada sobre ela.",
+			"Dentro do galpão há um pote azul vazio, um barril e alguns sacos brancos."
+		]
+	},
+	"Ruined Herbalist Camp": {
+		"text": [
+			"Uma carroça de madeira com telhado arredondado, à qual falta quase todo o pano, restando nervuras em arco e alguns pedaços de pano roxo-vivo.",
+			"Sobre o meio há uma faixa azul-violeta, com o contorno claro de um botão de flor de cada lado.",
+			"No lado mais próximo, a extremidade dessa faixa está amarrada a uma haste torta entre dois postes altos e inclinados e forma um toldo.",
+			"Uma rampa de tábuas fica meio levantada em cada extremidade da carroça.",
+			"No chão, junto aos postes, uma caixa de madeira vazia está deitada de lado, entre um pequeno pote azul, um vaso de argila, uma pá, uma foice e um banco virado.",
+			"No lado oposto da carroça há duas caixas de madeira rasas e vazias, uma delas pendendo inclinada."
+		]
+	},
+	"Ruined Herbalist Camp primitive (no reward)": {
+		"text": [
+			"Uma carroça quebrada de madeira dourada com telhado arredondado, com uma das extremidades afundada no chão e quase todo o pano roxo faltando.",
+			"Nervuras em arco ficam ao longo da carroça, presas com ferro escuro, e alguns painéis de pano roxo-vivo restam no alto delas.",
+			"Em cada lado, um longo rolo do mesmo pano está amarrado abaixo dos painéis.",
+			"As rodas da extremidade alta estão inclinadas em ângulos irregulares.",
+			"Na extremidade baixa, uma rampa de tábuas desce até o chão, e uma roda solta está ao lado dela, com parte do aro quebrada.",
+			"Em volta da carroça há uma foice, um pote redondo de metal, um caixote e um saco remendado."
+		]
+	},
+	"Ruined Human House": {
+		"text": [
+			"Uma pequena casa de pedra clara e madeira marrom, com um telhado inclinado que se curva para fora na parte de baixo.",
+			"O telhado é coberto de ardósias cinza-azuladas com um pouco de musgo, e nenhuma está faltando.",
+			"Vigas grossas e curvas contornam o telhado na frente e atrás, e trilhos soltos de madeira estão tortos sobre elas.",
+			"Um desses trilhos está encostado na frente da casa, à direita da porta vermelha, e é mais alto que a porta.",
+			"Os degraus de pedra até a porta estão rachados e irregulares.",
+			"À esquerda da porta, um toldo de pano bege, verde e azul pende inclinado sobre uma janela cor de âmbar.",
+			"Abaixo dele há um caixote e um pote verde, e na esquina um banco de madeira está encostado na parede."
+		]
+	},
+	"Ruined Kiln": {
+		"text": [
+			"Uma pequena casa com um telhado vermelho inclinado, com paredes na metade esquerda e aberta na direita.",
+			"As telhas são pontudas, vermelhas e rosa-acinzentadas, a cumeeira está arqueada no meio, e cabeças de serpente entalhadas se erguem nas duas extremidades dela.",
+			"Na água da frente, dois tocos de cano azul se dobram um em direção ao outro, com um vão entre eles.",
+			"Na água de trás, uma chaminé azul grossa está inclinada para um lado, com a extremidade aberta aparecendo acima da cumeeira.",
+			"Sob a metade esquerda há paredes de reboco branco e tábuas vermelho-amarronzadas, com uma porta vermelha baixa em uma grossa moldura de madeira.",
+			"A metade direita do telhado se apoia em grossos postes de pedra escura.",
+			"No chão, entre eles, estão outro pedaço de chaminé, uma viga caída e um fogão de ferro redondo e baixo com pontas em cima."
+		]
+	},
+	"Ruined Leatherworks": {
+		"text": [
+			"Uma casa de madeira com um telhado vermelho inclinado, com paredes à esquerda e apenas vigas nuas à direita.",
+			"As telhas são pontudas, vermelho-vivo e rosa-acinzentadas, com verde de musgo entre elas, e cabeças de serpente entalhadas se erguem nas duas extremidades da cumeeira.",
+			"Sobre a extremidade direita não há telhas, apenas a cumeeira e os caibros.",
+			"À esquerda, um telhado menor avança sobre a entrada, e a viga grossa ao longo do alto dele está quebrada no meio.",
+			"Abaixo dele há paredes de tábuas vermelhas e reboco branco, e uma porta vermelha baixa que pende torta na moldura.",
+			"À direita, sob os caibros nus, cordas pendem frouxas entre postes finos sem nada pendurado nelas, e dois caixotes estão entre trilhos caídos."
+		]
+	},
+	"Ruined Lizard House": {
+		"text": [
+			"Um pequeno salão quadrado de madeira com um telhado inclinado, com o prédio inteiro inclinado para um lado.",
+			"O telhado tem telhas vermelhas e roxo-acinzentadas, e está fora do centro, de modo que um poste de canto fica mais alto que a borda dele.",
+			"A cumeeira está rachada no meio, e em cada extremidade dela há um par de cabeças de serpente entalhadas, de mandíbulas abertas, olhando para fora.",
+			"Logo abaixo do telhado, presas compridas e curvas de marfim saem das quatro paredes.",
+			"As paredes são de reboco claro e tábuas vermelhas descascando sobre pedra escura, entre pesados postes de canto cobertos de pequenos espinhos brancos.",
+			"Cada parede da extremidade tem duas janelas pretas em forma de gota, lado a lado.",
+			"Não há porta em nenhuma das paredes."
+		]
+	},
+	"Ruined Lumbermill": {
+		"text": [
+			"Uma pequena serraria em forma de túnel curto, com uma grande roda-d'água inclinada em um vão no telhado.",
+			"Os lados compridos são paredes de toras empilhadas, e as duas extremidades são abertas, cada uma sob um arco de madeira grosso e redondo.",
+			"A roda fica entre os arcos, com pás de metal azul e longos espinhos de madeira ao longo dos aros.",
+			"O eixo dela, uma tora grossa entalhada, sobe em ângulo acentuado para fora do telhado, à esquerda.",
+			"Do lado de fora de cada parede há um tronco de árvore claro e bifurcado, sem nada apoiado na forquilha.",
+			"No arco da frente, uma enorme serra circular com dentes de aço irregulares está no chão, atrás de uma tora e de duas rampas escuras.",
+			"Os postes dos cantos são tocos de árvore, e no alto de cada um fica a cabeça entalhada de um castor de cara fechada."
+		]
+	},
+	"Ruined Makeshift Post (no reward)": {
+		"text": [
+			"Um galpão simples com um telhado levemente curvo, aberto em três lados e inclinado sobre os postes.",
+			"O telhado tem tábuas vermelhas arranhadas em cima, tábuas brancas gastas nas bordas e cintas de ferro escuras atravessadas.",
+			"Postes rachados e inclinados o sustentam na frente, e nos fundos há uma única parede de tábuas laranja.",
+			"Entre os postes da frente, um grande painel claro de madeira com veios em espiral está caído em diagonal.",
+			"Na extremidade direita, um pedaço solto de tábua vermelha está apoiado.",
+			"Em volta há caixotes, um pote verde, uma pequena tina, um barril e pedaços quebrados de madeira."
+		]
+	},
+	"Ruined Manufatory": {
+		"text": [
+			"Uma oficina de dois andares com paredes brancas, telhados roxos e canos de latão e azuis ao longo de todas as bordas.",
+			"O telhado de cima é baixo, com uma longa abertura vazia no meio das tábuas roxas.",
+			"Uma grande roda dentada está inclinada no canto esquerdo da frente desse telhado.",
+			"Abaixo da roda, ao longo do lado esquerdo, há um telhado baixo e arredondado de vidro colorido azul e verde, sem quebrar.",
+			"Na frente, um telhado roxo menor desce sobre uma porta pontuda sem folha, e a calha dele está caída em uma das extremidades.",
+			"Um caixote tombado está junto à porta, e dois barris e outro caixote estão no canto à esquerda."
+		]
+	},
+	"Ruined Market": {
+		"text": [
+			"Quatro pequenas barracas destruídas em volta de um pátio cheio de coisas espalhadas.",
+			"A maior é uma cabine de madeira com telhado arredondado vermelho, aberta em uma das extremidades, com uma aba vermelha pendendo torta sobre o balcão.",
+			"Do outro lado do pátio fica uma cabine menor de tábuas amarelas e painéis verdes, sem telhado, apenas com dois arcos nus.",
+			"As outras duas barracas ficam de frente uma para a outra entre as cabines, e são apenas panos creme, dourados e verdes, caídos entre postes.",
+			"Sob um dos panos uma mesa está de pé, e sob o outro a mesa está deitada de lado.",
+			"Na entrada do pátio, uma tábua grossa e escura está atravessada em diagonal sobre dois postes tortos.",
+			"Barris, caixotes e potes verdes estão espalhados pelo pátio, e uma placa em forma de escudo está no meio."
+		]
+	},
+	"Ruined Mine (no reward)": {
+		"text": [
+			"Uma larga plataforma de madeira com bordas de ferro escuro, rente ao chão, com um pequeno galpão nos fundos e enormes engrenagens na frente.",
+			"O galpão tem um telhado levemente curvo de tábuas vermelhas e brancas arranhadas, presas com ferro, e uma parede de trás de toras empilhadas.",
+			"Sob o telhado dele, uma escotilha redonda de metal escuro, coberta de desenhos em espiral, está encaixada nas tábuas.",
+			"Canos azuis grossos com colares de latão se dobram para fora do telhado, do lado do galpão e do piso da plataforma, alguns com rodas de válvula vermelhas.",
+			"À esquerda da plataforma, duas rodas enormes revestidas de latão ficam lado a lado, ligadas por um tambor grosso e escuro.",
+			"As engrenagens da frente são de latão e metal azul.",
+			"Uma está deitada plana sobre as tábuas, e a outra está inclinada no chão, no canto esquerdo."
+		]
+	},
+	"Ruined Monastery": {
+		"text": [
+			"Uma casa alta de dois andares, de madeira e pedra clara, com uma torre redonda no lado direito.",
+			"A torre é tão alta quanto as paredes da casa, e o telhado cônico de ardósia cinza-azulada está inclinado para longe da casa.",
+			"O grande telhado da casa é inclinado, se curvando para fora na parte de baixo, com um pouco de musgo e sem buracos.",
+			"Os trilhos curvos de madeira ao longo das bordas dele estão soltos e ficam em ângulos irregulares.",
+			"No andar de cima há janelas estreitas e pontudas de vidro cor de âmbar, todas sem quebrar.",
+			"Abaixo delas, no meio da frente, uma larga porta vermelha está fechada.",
+			"Ao pé da torre, um banco virado está sobre um estandarte vermelho com sinais brancos irregulares."
+		]
+	},
+	"Ruined Pantry": {
+		"text": [
+			"Uma casa de dois andares de pedra verde-acinzentada, coberta de musgo, com uma sacada caída no canto direito da frente.",
+			"A sacada pende sobre um alpendre aberto, e o pilar grosso embaixo dela está quebrado e fora de alinhamento.",
+			"Na sacada, um barril está deitado de lado atrás de um guarda-corpo marrom-avermelhado, e no alpendre, embaixo, há um saco remendado e um caixote inclinado.",
+			"À esquerda do alpendre há uma passagem em arco escura com musgo esfiapado pendendo nela.",
+			"Uma calha de pedra cheia de água azul-viva corre em toda a volta da casa, entre os dois andares.",
+			"As janelas acima dela são pretas e vazias.",
+			"O telhado inclinado é azul-vivo, com musgo verde-amarelado ao longo da borda de baixo, e uma chaminé azul com tampa pontuda se inclina para fora dele, nos fundos."
+		]
+	},
+	"Ruined Plantation": {
+		"text": [
+			"Um pequeno galpão de fazenda com um telhado vermelho arredondado, aberto nas duas extremidades e levemente inclinado sobre os postes.",
+			"A tinta vermelha está descascando.",
+			"As paredes laterais são de tábuas amarelo-amarronzadas sobre uma faixa de painéis verdes.",
+			"Da parede esquerda, um toldo de pano creme, amarelo e verde se estende até dois postes, com a borda marrom lisa pendendo quase até o chão.",
+			"Sacos brancos, um saco marrom aberto, potes verdes e um caixote inclinado estão dentro do galpão, na frente dele e sob o pano.",
+			"Entre eles há uma viga preta, grossa e curva.",
+			"No canto direito da frente, um pedaço curto de cerca quebrada pende de um poste torto."
+		]
+	},
+	"Ruined Press": {
+		"text": [
+			"Um prédio baixo de pedra com um telhado inclinado sobre a parte esquerda e um topo plano sobre a direita.",
+			"O telhado inclinado é azul-vivo, meio coberto de musgo verde-amarelado, e está torto sobre as paredes.",
+			"Abaixo dele, um canal de água azul-viva corre em volta do alto do prédio inteiro.",
+			"Dois grandes tanques azuis ficam na extremidade direita, visíveis entre os pilares.",
+			"As tampas redondas de latão deles aparecem no topo plano, e uma cúpula de latão está deitada de lado entre eles.",
+			"Na parede da frente, ao lado dos tanques, pendem três cilindros grossos azuis e de latão, um acima do outro, o mais baixo pendendo torto.",
+			"O canto esquerdo da frente é um alpendre aberto, onde um pote de argila e um frasco azul estão perto de cortinas laranja."
+		]
+	},
+	"Ruined Provisioner": {
+		"text": [
+			"Uma oficina de madeira em três partes: uma baixa à esquerda, uma mais alta no meio e uma armação nua à direita.",
+			"As partes da esquerda e do meio têm telhados curvos de tábuas vermelho-vivas e brancas desbotadas, e uma chaminé azul com tampa pontuda se ergue da parte do meio.",
+			"Logo sob o telhado do meio há um sótão aberto, onde dois barris estão deitados de lado.",
+			"A armação da direita é feita de vigas cinza grossas, e uma das nervuras curvas dela está quebrada na metade.",
+			"No piso de tábuas dentro dela, uma enorme bigorna de ferro está deitada de lado entre caixotes, um pote verde e uma grande roda dentada.",
+			"Na extremidade esquerda da frente, um toldo de pano amarelo, verde e azul pende inclinado sobre a porta vermelha."
+		]
+	},
+	"Ruined Rain Catcher (no reward)": {
+		"text": [
+			"Uma estrutura de madeira em forma de mesa grande e alta, com um tanque de metal atrás dela que tem um rosto de sapo sorridente.",
+			"A estrutura é uma armação grossa e clara em volta de um tampo de tábuas, sobre quatro postes pesados, dois deles inclinados e rachados.",
+			"Um cano azul gordo com colares de latão sobe pelo tampo, se dobra sobre a borda e termina no ar.",
+			"O tanque é um grande cilindro deitado de lado sobre suportes de ferro, azul-acinzentado e enferrujado.",
+			"O rosto de sapo é de latão e ocupa o meio do tanque, com olhos azuis brilhantes e um enorme sorriso aberto.",
+			"Sob a estrutura e em volta dela há curvas soltas de cano, dois potes verdes e barris, um deles cheio de água azul-viva."
+		]
+	},
+	"Ruined Rainmill": {
+		"text": [
+			"Uma torre esbelta e quadrada de pedra branca e madeira marrom, com uma ala baixa de telhado plano à esquerda e uma enorme roda-d'água de madeira no alto, à direita.",
+			"A roda é um tambor de ripas de madeira com raios nas extremidades, e pende levemente torta.",
+			"Uma menor está no chão abaixo dela, presa entre dois postes inclinados.",
+			"O topo da torre é plano e nu.",
+			"Uma longa calha curva de madeira está encostada no lado esquerdo da torre, com a extremidade de baixo sobre o telhado da ala.",
+			"Sob a calha, um toldo de pano amarelo, verde e azul está amassado contra a torre.",
+			"Um segundo toldo está no chão, na frente da ala, entre caixotes, ao lado dos degraus de pedra até a porta vermelha da torre."
+		]
+	},
+	"Ruined Ranch": {
+		"text": [
+			"Um curral destruído, um quadrado de cerca baixa de madeira, com um pequeno abrigo aberto no canto direito dos fundos.",
+			"O abrigo é pouco mais que um telhado inclinado, muito virado para um lado.",
+			"As telhas dele são pontudas, vermelhas e roxo-acinzentadas, e as vigas marrons terminam em cabeças de serpente entalhadas nas duas extremidades da cumeeira.",
+			"Três postes curtos azul-pretos o sustentam em ângulos irregulares, e um quarto está no chão, na frente.",
+			"A cerca está em pedaços: todo o lado da frente está deitado, as travessas da esquerda e da direita pendem com uma extremidade no chão, e um único poste está inclinado no canto direito da frente.",
+			"No canto esquerdo dos fundos, um cocho de madeira vazio está torto."
+		]
+	},
+	"Ruined Scribe": {
+		"text": [
+			"Uma pequena cabana de toras com um telhado inclinado, e troncos de árvore inteiros com raízes abertas como postes de canto.",
+			"A água da frente do telhado é de pequenas telhas bege com musgo verde entre elas, e a água de trás é de tábuas nuas.",
+			"Uma tora grossa marrom-avermelhada desce por cada borda lateral do telhado, e na frente essas toras terminam em cabeças de castor claras entalhadas, com narizes grandes e redondos, dentes da frente compridos e olhos severos.",
+			"Abaixo das cabeças há uma porta baixa, redonda, azul-esverdeada, e um pequeno toldo de toras amarradas pende torto sobre ela.",
+			"Contra o lado direito da cabana há um abrigo caído de varas de madeira.",
+			"Um pedaço de pano laranja pende frouxo de duas das varas, e outras estão atravessadas sobre um baú fechado, uma almofada e um caixote."
+		]
+	},
+	"Ruined Sewer": {
+		"text": [
+			"Um pequeno prédio com paredes brancas, um telhado roxo inclinado e a frente arredondada, inteiro, exceto pela porta que falta.",
+			"Um cano de latão grosso está ao longo da cumeeira do telhado, e um mais curto o cruza, com vidro azul encaixado nas extremidades deles.",
+			"No meio da frente, a parede se curva para fora em meio círculo, sob uma cúpula baixa de vidro colorido azul e verde.",
+			"Abaixo da cúpula há uma porta estreita e pontuda de latão, sem folha.",
+			"Nos fundos, uma janela azul alta está pendendo inclinada na parede.",
+			"No pátio à esquerda há postes inclinados com uma corda frouxa esticada entre eles, caixotes empilhados, um barril tombado e um saco.",
+			"Entre eles ficam ganchos curvos de latão, com uma faixa de pano roxo presa neles."
+		]
+	},
+	"Ruined Shelter": {
+		"text": [
+			"Uma casa alta e torta de madeira em forma de L, com duas alas curtas ligadas a um bloco quadrado no canto.",
+			"O bloco tem o topo plano, um quadrado de tábuas velhas emoldurado por vigas grossas e caídas.",
+			"Dali, um telhado inclinado desce sobre cada ala e se curva para fora na parte de baixo.",
+			"As telhas de madeira são esfiapadas, azul-esverdeadas com a tinta desgastada até o bege nas bordas, e uma pequena janela com vidros amarelo-vivos se projeta de cada vertente do telhado.",
+			"As paredes são de tábuas marrom-acinzentadas, rachadas e marcadas por toda parte.",
+			"A ala da frente tem uma porta vermelha com faixas de ferro escuras atravessadas.",
+			"A ala lateral não tem parede na extremidade, e fica aberta entre dois postes de canto sobre blocos de pedra."
+		]
+	},
+	"Ruined SmallFarm": {
+		"text": [
+			"Um pequeno celeiro de madeira com um telhado alto e arredondado e uma porta aberta na frente, com mercadorias de fazenda ao longo do lado esquerdo.",
+			"O telhado é de tábuas verde-vivas, lascadas nas bordas, e de cada lado abaixo delas há uma faixa de madeira clara com cintas de ferro escuras.",
+			"Uma viga cinza se projeta torta acima da porta.",
+			"Por dentro, um barril está deitado de lado ao lado de um pote de argila.",
+			"Ao longo da parede esquerda, um toldo de pano estampado bege e verde desce inclinado até o chão.",
+			"Em volta da borda de baixo dele há dois postes de madeira com uma travessa caída, sacos brancos, um barril, um pote tombado e uma pequena tina."
+		]
+	},
+	"Ruined Smelter": {
+		"text": [
+			"Um salão alto e estreito de pedra escura com um telhado azul inclinado, e uma enorme chaminé de cobre no canto direito da frente.",
+			"O telhado é coberto de telhas azul-escuras, entre vigas de cobre com bordas irregulares e em gancho.",
+			"No alto da frente, sob a extremidade do telhado, a extremidade redonda de um tanque de latão em forma de barril sai da parede.",
+			"Abaixo do tanque, um pequeno telhado azul esfiapado cobre uma porta estreita e vermelho-escura.",
+			"A chaminé é feita de cobre rebitado, mais larga embaixo, com uma borda quadrada no alto, e está um pouco inclinada.",
+			"Atrás dela há uma ala baixa com um telhado plano de ardósia, onde um longo espinho de cobre está deitado de lado.",
+			"Nos fundos, dois canos azuis quebrados, um enorme e um pequeno, saem da parede de pedra."
+		]
+	},
+	"Ruined Smithy": {
+		"text": [
+			"Um salão de pedra escura com um telhado azul inclinado, um alpendre aberto na frente e um galpão de lados abertos encostado na parede direita.",
+			"Os telhados são cobertos de telhas azul-escuras, entre vigas de cobre com bordas irregulares e em gancho, e espinhos de ferro pretos correm ao longo da cumeeira mais alta.",
+			"Uma chaminé curta e grossa com tampa pontuda se inclina para fora da água da esquerda.",
+			"Degraus largos levam ao alpendre, que tem piso pavimentado e um pequeno telhado inclinado próprio.",
+			"No alpendre, uma bigorna está tombada entre caixotes de madeira.",
+			"O galpão tem um telhado baixo e inclinado sobre pilares de pedra, e grandes rodas dentadas estão no piso de tábuas dele.",
+			"Entre o galpão e o alpendre, um enorme martelo de metal azul está no chão, com uma fileira de fendas vermelhas na cabeça."
+		]
+	},
+	"Ruined Smokehouse": {
+		"text": [
+			"Uma pequena casa de madeira com um telhado vermelho inclinado, inteira, exceto pelos canos quebrados e pela chaminé caída.",
+			"As telhas são pontudas, vermelhas e roxo-acinzentadas, e cabeças de serpente entalhadas se erguem nas duas extremidades da cumeeira arqueada.",
+			"Uma chaminé azul-preta com tampa pontuda está deitada sobre a água de trás.",
+			"Na água da frente, um cano azul grosso sai do telhado, se dobra para baixo e termina no ar.",
+			"Abaixo dele, um fogão de ferro redondo e baixo está no chão, com vermelho aparecendo atrás das grades.",
+			"À esquerda do fogão, degraus de pedra clara levam a uma porta vermelha.",
+			"Na esquina, ao longo da parede esquerda, há uma cerca quebrada, um pedaço solto de cano, um barril tombado e um toldo estampado verde e bege pendendo torto."
+		]
+	},
+	"Ruined Stamping Mill": {
+		"text": [
+			"Uma torre estreita de pedra no lado direito de uma plataforma pavimentada, com as partes quebradas de uma grande máquina no lado esquerdo.",
+			"A torre tem um pequeno telhado arredondado de telhas azul-vivas com trechos de musgo, e uma calha de água azul-viva em volta da base do telhado.",
+			"Abaixo da calha, parte do andar de cima é aberta, com piso nu entre as colunas dos cantos.",
+			"Embaixo, escadas curtas levam a uma porta em arco com musgo verde-escuro pendendo nela.",
+			"Ao lado da torre, uma grande roda-d'água de madeira está inclinada sobre um bloco de alvenaria quebrada.",
+			"Na frente da roda, um enorme martelo de metal azul está apoiado com a cabeça no chão, e uma roda dentada de latão e metal azul está encostada nas escadas."
+		]
+	},
+	"Ruined Stonecutter Camp": {
+		"text": [
+			"Uma carroça de madeira com telhado arredondado, à qual falta quase toda a lona, restando nervuras em arco e alguns pedaços azul-vivos.",
+			"As nervuras são unidas com ferro azul-preto, sob uma longa viga que corre ao longo do alto.",
+			"No lado mais próximo, um pedaço de lona pende em uma extremidade rasgada, e outro se estende sobre uma barra transversal para fazer um pequeno toldo, entre dois postes grossos.",
+			"As duas rodas estão fora do lugar neste lado.",
+			"Elas são de madeira maciça com aro de ferro, e uma está encostada na carroça enquanto a outra está deitada no chão.",
+			"No lado oposto, as duas rodas estão no lugar.",
+			"Pedras cinza-escuras estão no piso da carroça e em volta dos postes, entre caixotes, tábuas soltas e uma picareta."
+		]
+	},
+	"Ruined Storage": {
+		"text": [
+			"Um galpão de armazenamento aberto, com piso de tábuas, erguido sobre postes de ferro curtos e grossos, sob um grande telhado arredondado que está torto.",
+			"O telhado tem tábuas vermelhas rachadas em cima e uma faixa de tábuas brancas gastas embaixo, com cintas de ferro escuras atravessadas.",
+			"Postes cinza o sustentam nos cantos, sem paredes entre eles.",
+			"No piso há caixotes, um barril deitado de lado, sacos, potes, uma tora e um trilho caído.",
+			"Na frente, a borda do piso está quebrada, e uma rampa de tábuas lascadas está no chão, abaixo do vão, com uma tora e um bloco de rocha cinza sobre ela."
+		]
+	},
+	"Ruined Supplier": {
+		"text": [
+			"Um armazém de dois andares, com paredes de pedra embaixo e um andar de cima quase todo aberto, e um deque de madeira em dois níveis no lado direito.",
+			"O andar de cima é de tábuas nuas, e apenas a metade de trás é coberta, por um telhado vermelho-vivo e inclinado sobre postes cinza.",
+			"Alguns painéis de tábuas amarelas e verdes ficam sob esse telhado, e um pedaço menor de telhado vermelho pende inclinado sobre um deles.",
+			"O andar de baixo tem paredes de pedra clara, janelas pontudas cor de âmbar e uma porta vermelha na frente.",
+			"Os dois níveis do deque têm guarda-corpos quebrados, e barris, potes verdes e sacos estão espalhados sobre eles.",
+			"Na frente da porta há degraus rachados, uma rampa de madeira caída, um caixote inclinado e uma lanterna de ferro deitada de lado, brilhando em laranja-vivo."
+		]
+	},
+	"Ruined Tavern": {
+		"text": [
+			"Uma casa alta e estreita de pedra branca e madeira escura, com um telhado lateral baixo que desce para fora a partir da parede direita.",
+			"O telhado principal é inclinado, com ardósias azuis e um pouco de musgo, entre vigas grossas e curvas, e uma chaminé azul com tampa pontuda se ergue da parte de trás dele.",
+			"Um trilho curvo solto está atravessado na água da frente, com os pequenos pinos de madeira para fora.",
+			"Os dois andares têm janelas pontudas de vidro cor de âmbar, e degraus de pedra levam a uma porta vermelha da frente.",
+			"O telhado lateral também é azul, sustentado por dois postes externos, e sob ele há uma segunda porta vermelha.",
+			"Uma escora solta está inclinada sob esse telhado, e no chão estão uma placa caída, um caixote, algumas toras e alguns potes."
+		]
+	},
+	"Ruined Tea Doctor": {
+		"text": [
+			"Um salão escuro com duas alas que se encontram em L, e um grande caldeirão redondo de pedra inclinado sobre o telhado.",
+			"Dentro da boca aberta do caldeirão há uma espiral magenta vivo.",
+			"Em volta dele, os telhados arredondados têm pedra clara rachada na parte de cima e telhas verdes em forma de folha embaixo.",
+			"As paredes são painéis azul-acinzentados com entalhes nodosos e pequenas janelas violeta, entre postes feitos de troncos de árvore.",
+			"A ala da esquerda avança, e na frente dela pende a cabeça entalhada de uma raposa com dois longos chifres, inclinada para um lado.",
+			"No canto entre as alas, um toldo de pétalas azuis transparentes pende sobre um fogão de ferro e uma panela virada.",
+			"À direita do fogão há uma porta preta e pontuda com grossas barras verticais, inclinada para um lado."
+		]
+	},
+	"Ruined Tea House": {
+		"text": [
+			"Um pequeno pavilhão quadrado com um telhado verde em forma de cúpula.",
+			"O telhado é coberto de grandes telhas verdes em forma de folha entre quatro nervuras marrons curvas, e se alarga embaixo em uma franja esfiapada em toda a volta.",
+			"Sob a franja, postes tortos de madeira emolduram paredes azul-acinzentadas, com uma janela violeta pendendo torta na da frente.",
+			"À direita da janela há uma porta estreita e pontuda com grossas barras verticais, preta por dentro.",
+			"Ao lado da porta há dois postes ásperos com lanternas azuis, um inclinado e outro deitado no chão.",
+			"Na esquina à direita, um grande tanque de metal azul com uma roda de válvula vermelha está encostado em uma plataforma baixa de pedra, e acima dele há um cano azul grosso quebrado."
+		]
+	},
+	"Ruined Temple": {
+		"text": [
+			"Uma pequena igreja de pedra branca e madeira escura, com um campanário redondo inclinado para um lado no meio do telhado comprido e inclinado.",
+			"O telhado é cinza-azulado, e o campanário tem uma ponta azul pontuda, falhas nas tábuas e pequenas janelas cor de âmbar.",
+			"Ao longo das duas paredes laterais há janelas altas e pontudas de vidro cor de âmbar.",
+			"A parede da frente tem uma larga abertura no meio e nenhuma porta, com vigas nuas atravessadas no vão.",
+			"Por dentro há um piso de tábuas vazio, com um estandarte vermelho rasgado sobre ele.",
+			"Os degraus da frente estão tortos, e um pedaço do parapeito de pedra branca deles está no meio.",
+			"Nos fundos há uma janela pontuda, e a parede abaixo dela está faltando."
+		]
+	},
+	"Ruined Temporary Engineering Station (no reward)": {
+		"text": [
+			"Um deque elevado de tábuas sobre postes de ferro curtos e grossos, metade sob um telhado curvo e metade aberto, com uma fornalha de tijolos brilhando na metade aberta.",
+			"O telhado tem tábuas vermelhas arranhadas no meio e brancas gastas nas bordas, presas com ferro escuro.",
+			"Ele está um pouco torto sobre os postes, sobre uma parede de tábuas amarelas e verdes.",
+			"A fornalha é uma cúpula de tijolos azul-acinzentados com uma chaminé alta e estreita em cima, e uma luz vermelho-incandescente brilha na grade de baixo.",
+			"O guarda-corpo ao lado dela pende em uma das extremidades.",
+			"Alguns caixotes estão no deque, e na frente os degraus quebrados de madeira estão em um monte abaixo da borda."
+		]
+	},
+	"Ruined Tinctury": {
+		"text": [
+			"Uma cabana baixa e larga com um telhado arredondado, erguida sobre postes de ferro curtos e grossos, com canos azuis gordos saindo dela em várias direções.",
+			"O telhado é de tábuas vermelhas rachadas em cima e brancas sujas nos lados, com algumas cintas de ferro dobradas e soltas.",
+			"A frente é uma parede plana de tábuas amarelas, com uma porta vermelho-escura no meio e um pequeno degrau de tábuas na frente dela.",
+			"À esquerda, um cano se curva do telhado até a parede da frente, e outro sai baixo e aponta reto para a frente, ao longo do chão.",
+			"À direita, um terceiro cano sai do telhado, se dobra para longe da cabana e termina no ar.",
+			"Uma escada curta de madeira está quebrada na frente do degrau, perto de um caixote, barris tombados, um pote verde e um barril de pé cheio de água azul-viva."
+		]
+	},
+	"Ruined Tinkerer": {
+		"text": [
+			"Uma pequena casa de pedra escura com um telhado azul inclinado, e maquinário pesado empilhado contra a extremidade direita.",
+			"Grandes telhas azuis arredondadas cobrem o telhado, e três nervuras curvas de cobre o cruzam da frente até os fundos, a do meio inclinada.",
+			"Uma fileira de espinhos curtos de cobre corre ao longo da borda de baixo do telhado, e uma chaminé azul-preta com tampa pontuda se inclina para fora da água de trás.",
+			"Na parede da frente há uma porta estreita e vermelho-escura, e uma roda dentada de latão e metal azul está encostada na parede ao lado dela.",
+			"Contra a extremidade direita da casa, duas grandes rodas com aro de latão ficam sobre um bloco de pedra.",
+			"Na frente do bloco, um enorme martelo de metal com uma fileira de fendas vermelhas na cabeça está sobre uma bigorna caída."
+		]
+	},
+	"Ruined Toolshop": {
+		"text": [
+			"Uma oficina de pedra escura, com a metade esquerda sob um telhado azul inclinado e a metade direita um terraço plano sobre pilares grossos, com uma grande chaminé de cobre subindo pelo terraço.",
+			"O telhado tem grandes telhas azuis arredondadas com a borda de baixo esfiapada, entre vigas de cobre em gancho nas extremidades, e espinhos de ferro pretos correm ao longo da cumeeira.",
+			"Abaixo dele há janelas vermelhas pontudas e uma porta estreita e vermelho-escura, com uma bigorna tombada na frente.",
+			"O terraço é pavimentado com ardósia, e um caixote, um barril e um trilho de ferro quebrado estão sobre ele.",
+			"O espaço sob o terraço é aberto, e uma fornalha redonda de cobre fica ali, sobre o piso pavimentado, com fendas laranja nos lados.",
+			"A chaminé fica acima dessa fornalha, mas está quebrada e inclinada para um lado."
+		]
+	},
+	"Ruined Trading Post (no reward)": {
+		"text": [
+			"Um pequeno acampamento de mercado destruído: uma carroça de comerciante sem as rodas, um pequeno abrigo vazio atrás dela e uma placa de sinalização torta à direita.",
+			"A carroça está rente ao chão, e o corpo tem forma de barril deitado de lado, com tábuas vermelhas em cima e laterais azul-escuras pintadas com fitas brancas retorcidas.",
+			"Degraus de madeira levam a uma porta de topo redondo na extremidade da frente, com uma grande roda de raios inclinada à esquerda deles e outra deitada à direita.",
+			"O abrigo tem um telhado verde arredondado preso com ferro, e uma viga quebrada pende de um poste no alto dele.",
+			"A placa de sinalização tem uma seta de metal azul saindo no alto e um braço de madeira que pende até o chão.",
+			"Barris, sacos e caixotes estão entre os três."
+		]
+	},
+	"Ruined Trappers Camp": {
+		"text": [
+			"Uma carroça construída como uma jaula sobre rodas, com grandes buracos no telhado.",
+			"A armação é de madeira dourada grossa unida com ferro azul, e barras curvas de ferro passam por cima e descem pelos lados, com grandes vãos entre elas.",
+			"Tiras esfarrapadas de couro vermelho pendem sobre o que resta do telhado, e uma está esticada em varas tortas no lado esquerdo, como um pequeno toldo.",
+			"Sob o toldo estão duas pequenas jaulas de ferro e, ao lado delas, uma armadilha redonda com dentes irregulares.",
+			"As rodas são de ferro azul, com longos espinhos em toda a volta dos aros.",
+			"No piso de tábuas por dentro há caixotes, uma tina e um grande osso claro, e um longo machado está no chão, atravessado na frente."
+		]
+	},
+	"Ruined Trappers Camp Primitive (no reward)": {
+		"text": [
+			"Uma carroça de madeira construída como uma jaula, totalmente aberta em uma das extremidades, com quase todo o telhado faltando.",
+			"A armação é de madeira dourada grossa, unida nos cantos com ferro escuro, e uma viga pesada corre ao longo do alto.",
+			"Sobre o meio da viga há uma seção arredondada de barras curvas de ferro.",
+			"Tiras esfarrapadas de pano ou couro vermelho pendem da viga pelos dois lados.",
+			"Dentro da extremidade aberta há um piso de tábuas, dois caixotes e um osso claro.",
+			"Barras verticais de ferro fecham a outra extremidade, e as de um dos lados estão tortas.",
+			"As rodas são grossas e azul-acinzentadas, e se inclinam para fora em ângulos irregulares.",
+			"No chão, ao lado delas, estão duas pequenas jaulas de ferro, um machado com uma lâmina larga e brilhante e uma tina redonda vazia."
+		]
+	},
+	"Ruined Weaver": {
+		"text": [
+			"Uma casa de madeira de dois andares com paredes apenas em volta da metade de trás, sendo a metade da frente apenas postes e vigas nus.",
+			"A metade de trás está inteira, com paredes de tábuas amarelas e verdes, um telhado vermelho-vivo e pequenas janelas cor de âmbar, uma delas pendendo torta.",
+			"A metade da frente tem pisos, mas não tem paredes nem telhado, apenas duas vigas que se encontram em ponta, com uma solta pendendo delas.",
+			"No andar de cima, um pano marrom opaco pende ao lado de uma porta vermelha que dá para a metade de trás.",
+			"No andar de baixo há uma pilha de sacos brancos, um pote verde deitado de lado e um caixote.",
+			"Contra o lado esquerdo da casa, um telhado vermelho baixo está inclinado sobre postes curtos, e uma placa está no chão, na frente dele."
+		]
+	},
+	"Ruined Woodcutters Camp": {
+		"text": [
+			"Uma carroça de madeira com telhado arredondado, inclinada para um lado, com uma roda faltando e metade do telhado faltando.",
+			"O telhado é uma fileira de arcos de ferro azul, com apenas alguns trechos de tábuas vermelhas entre eles, e toras grossas estão empilhadas por dentro.",
+			"Troncos inteiros de bétula, cortados em pontas ásperas, estão presos ao longo dos dois lados.",
+			"A extremidade da frente é um arco aberto com uma rampa de tábuas.",
+			"Um enorme machado está atravessado em diagonal no alto do arco, e um feixe de lenha rachada pende torto ao lado dele.",
+			"No chão, à esquerda da carroça, há um toco de árvore com um machado comum encostado nele, algumas toras escuras e um pedaço quebrado de cerca."
+		]
+	},
+	"Ruined Workshop": {
+		"text": [
+			"Uma grande construção de toras em forma de L, sob grossos telhados arredondados de casca de árvore que têm grandes aberturas quadradas no alto.",
+			"Os telhados são feitos de camadas onduladas de casca, laranja e cobertas de musgo em cima e claras embaixo, e uma armação de ferro azul contorna cada abertura.",
+			"Na abertura da frente, um enorme tambor de madeira e metal azul está deitado em ângulo.",
+			"O aro dele tem grandes espinhos de madeira, e a extremidade redonda é entalhada como o rosto de um velho severo, com nariz grande e barba comprida.",
+			"Abaixo dos telhados, troncos de árvore inteiros ficam nos cantos das paredes de toras, e a porta da frente é redonda, azul-esverdeada e muito pequena.",
+			"A extremidade direita do prédio é aberta por baixo, e uma roda dentada de metal e uma enorme serra circular com dentes curvos e irregulares estão ali."
+		]
+	}
+}

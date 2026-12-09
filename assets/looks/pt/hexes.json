@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Planície baixa amarelo-mostarda e verde-oliva, riscada de verde-azulado e verde-escuro.",
+			"O terreno é baixo e suavemente ondulado, com cristas verde-azuladas mais escuras e alguns picos pequenos e pontudos verde-azulados entre o amarelo.",
+			"Em alguns lugares o verde-azulado se concentra em uma mancha perto do meio, e em outros ele aparece espalhado em riscos pelo amarelo.",
+			"Muitos trechos são cruzados por um rio azul-vivo que se divide em braços finos."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Um monte de rocha nua, cinza-claro.",
+			"A rocha está quebrada em blocos ásperos e angulosos, cinza-prateados, com luz branca no topo e um leve tom azulado.",
+			"Rachaduras pretas e fundas passam entre os blocos, e algumas rachaduras guardam um pouco de verde-escuro.",
+			"Em alguns lugares os blocos ficam em longas fileiras dobradas, e em outros uma cavidade redonda e escura afunda na rocha."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Um vulcão alto e escuro com uma fortaleza de pedra clara em um terraço redondo na metade da encosta.",
+			"A cratera no alto está cheia de lava laranja-avermelhada brilhante, e riscos do mesmo vermelho descem pelas encostas, entre dobras de rocha preta, cinza e verde-azulada.",
+			"Uma coluna de fumaça preta sobe da cratera, com faíscas laranja dentro dela.",
+			"O terraço se projeta da encosta da montanha e tem um muro baixo de pedra clara em volta da borda.",
+			"Terreno verde-amarelado vivo fica logo abaixo dele.",
+			"A Cidadela fica no meio do terraço, com duas torres altas, retas e estreitas lado a lado.",
+			"Entre as torres há um portão pontudo, e acima do portão há um emblema vermelho de um ramo com folhas.",
+			"Construções quadradas e mais baixas ficam dos dois lados das torres, e uma estrada pavimentada sai do portão e se alarga em direção ao muro.",
+			"Em volta da base do vulcão há morros menores de rocha nua e ondulada, com terra verde nas bordas."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Morros de violeta e azul.",
+			"Cristas baixas e nuas cobrem o meio do terreno, azul-acinzentadas com bordas mais claras.",
+			"Em volta delas o terreno desce de modo suave, em manchas macias de cor que se misturam umas às outras.",
+			"Alguns lugares são em sua maior parte violeta-fosco, outros são em sua maior parte um azul forte e escuro, e em outros os dois estão misturados por igual.",
+			"A luz é fraca."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Morros azul-escuro com manchas de terra marrom-fosca.",
+			"O terreno alto é um conjunto de cristas baixas e afiadas em um azul tão escuro que é quase violeta, com luz mais clara ao longo do topo.",
+			"Entre elas há manchas macias de cáqui e marrom areia.",
+			"Alguns trechos são quase todos azuis, e em outros o marrom cobre a maior parte do terreno.",
+			"Riachos azuis e finos serpenteiam por muitos deles.",
+			"Quase não há verde, e a terra é escura e sombria."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Terra vermelho-tijolo com cristas cinza-ardósia e violeta-acinzentado.",
+			"O terreno vermelho forma encostas baixas e onduladas.",
+			"As cristas se erguem dele em rocha nua, algumas em picos pequenos e afiados, com verde-azulado escuro em alguns vales estreitos.",
+			"As cristas podem formar uma cordilheira longa, um grupo compacto de picos ou vários grupos pequenos com terra vermelha entre eles.",
+			"Riachos estreitos de azul-violeta-fosco serpenteiam por parte do terreno vermelho."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Terreno verde-oliva e verde-amarelado, pontilhado de manchas redondas, quase pretas.",
+			"O terreno é baixo e de aparência macia, em cáqui, verde-oliva e dourado.",
+			"Parte dele sobe até um planalto elevado e cheio de calombos, sem água.",
+			"Em outros trechos um rio azul-vivo serpenteia por ele, contornando uma margem elevada ou se dividindo em muitos braços que cortam a terra em ilhas."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Encostas verdes que sobem até montanhas baixas verde-azuladas no meio.",
+			"As bordas são lisas e cobertas de grama, em muitos tons de verde, do verde-limão ao verde-esmeralda, e o terreno sobe suavemente a partir delas.",
+			"No meio a rocha é nua, em picos baixos e ondulados de azul-acinzentado e verde-azulado.",
+			"Os picos podem formar um só grupo, ficar em dois grupos espalhados ou formar uma só crista longa.",
+			"Em alguns lugares um riacho azul-vivo serpenteia pelo verde.",
+			"A terra parece tranquila."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Morros azul-escuro sob uma rede de veios brilhantes.",
+			"O terreno é um conjunto de cristas baixas e afiadas em um azul tão escuro que é quase violeta, com manchas de marrom-fosco entre elas.",
+			{
+				"veins=red": "Luz vermelho-vivo corre por tudo isso em veios grossos e retorcidos, e uma linha vermelha reta corre ao longo de cada borda.",
+				"veins=lavender": "Luz lavanda viva corre por tudo isso em veios grossos e retorcidos, e uma linha lavanda reta corre ao longo de cada borda."
+			},
+			"Riachos azuis e finos aparecem em alguns pontos.",
+			"A terra é escura e sombria."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Morros azul-acinzentados claros, frios e enevoados.",
+			"As cores ficam bem próximas, do azul-ardósia a um cinza-claro com um leve tom verde-azulado, e luz branca atinge os topos ondulados.",
+			"Cristas baixas e dobradas cobrem a maior parte do terreno.",
+			"Em muitos lugares riachos azul-vivo se ramificam pelo terreno, dividindo-se em braços finos."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Terra cor de ferrugem em volta de um centro de rocha cor de cinza de cinzas.",
+			"O terreno baixo é uma colcha de retalhos de laranja queimado, ocre e marrom-avermelhado escuro.",
+			"Em direção ao meio ele fica cinza, e há morros nus e recortados ali.",
+			"Alguns trechos são em sua maior parte cinza-carvão, com laranja em um dos lados.",
+			"Outros são mais fragmentados, com um tom esverdeado na pedra.",
+			"Em alguns, uma única crista clara se ergue entre redemoinhos de laranja, com um riacho azul-vivo e ramificado ao lado."
+		]
+	}
+}

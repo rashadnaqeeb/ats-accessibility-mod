@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Uma runa irregular em verde-limão vivo, com um brilho verde suave.",
+			"A parte principal é um anel grosso e anguloso, aberto na parte inferior direita, com um pequeno losango separado no vão e um gancho curvo e pontiagudo que sobe a partir da parte superior direita."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Uma runa irregular e cheia de pontas, em azul-celeste, com um brilho azul.",
+			"Pontas em forma de gancho saem para todos os lados, e há um entalhe fundo e redondo no lado inferior direito da runa."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Um anel de azul-cobalto escuro com cantos afiados, com um brilho violeta.",
+			"O anel não chega a se fechar: à direita, as duas pontas longas e afiadas ficam voltadas uma para a outra."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Uma runa pesada, em vermelho-vivo, com formato de U e braços grossos, irregulares e pontiagudos.",
+			"Dois pontos vermelhos pequenos ficam um acima do outro entre os braços, e uma lasca curva separada fica na parte inferior direita."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Uma runa alta, em roxo-vivo, com dois espinhos longos apontando para cima na parte de cima.",
+			"Na parte de baixo, a runa se divide em duas pontas, uma longa à esquerda e uma curta à direita, com uma curva separada em forma de vírgula entre elas."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Um anel anguloso de prata-clara, aberto na parte de cima, com um brilho rosa-escuro.",
+			"O anel termina em ponta na parte de baixo, e as duas pontas afiadas se inclinam uma na direção da outra na parte de cima."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Uma runa grossa e dourada, em forma de arco, com um brilho laranja.",
+			"O lado esquerdo do arco é fino e pontiagudo, o lado direito é largo e curvo, e uma pequena peça separada fica na parte superior esquerda."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Uma runa branca como gelo, com pontas afiadas, com um brilho azul frio.",
+			"Duas hastes longas se estreitam até uma ponta na parte de baixo, e a barra que as une na parte de cima afunda no meio e sobe em uma ponta em cada extremidade."
+		]
+	}
+}

@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta de algas gigantes e plantas carnívoras gigantes, sobre areia e musgo.",
+			"As algas são verde-vivo e altas como árvores, com folhas longas, largas e onduladas, e crescem tão densas que formam uma massa emaranhada.",
+			"As plantas carnívoras crescem entre as algas e também em grandes grupos só delas.",
+			"Cada planta carnívora é uma bolsa gorda e oca, com lábios grossos vermelho-amarronzados em volta de uma boca larga e aberta.",
+			"Uma folha verde comprida se curva sobre a boca como uma tampa, com uma listra vermelho-alaranjada no meio.",
+			"As clareiras são cobertas de ervas e musgo verde-oliva, com faixas de areia laranja e manchas mais escuras de verde-azulado.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e a luz é suave e acinzentada, com verdes mais escuros.",
+				"season=Clearance": "O ar está limpo, e uma luz quente e amarelada deixa as folhas verdes e a areia laranja mais claras.",
+				"season=Storm": "Uma chuva forte cai em uma penumbra azul e fria, as algas são verde-azulado escuro, e os lábios vermelhos das plantas carnívoras se destacam."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta de árvores sem folhas que seguram grandes rochas no lugar onde deveriam estar as folhas.",
+			"Os troncos e as raízes são retorcidos e cinza-amarronzados, e agarram as rochas cinza-azuladas e as mantêm longe do chão.",
+			"Muitas das rochas terminam em uma ponta afiada, então a floresta é um amontoado de pedras pontudas e irregulares.",
+			"Outros troncos crescem entre as pedras em espinhos longos, sem folhas.",
+			"Não há folhas nenhuma, só musgo verde-amarelo-vivo nas fendas das rochas.",
+			"Nas clareiras, manchas de ardósia escura aparecem na terra marrom.",
+			"Uma grama fina e musgosa cobre o resto, em verde-oliva e verde-amarelo.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e, na luz cinza e opaca, as rochas são cinza-azuladas e frias, com um brilho molhado nas bordas.",
+				"season=Clearance": "Uma luz limpa e quente mostra cada borda da pedra, as rochas ficam de um cinza mais claro, e o chão sem vegetação é marrom-claro.",
+				"season=Storm": "Uma chuva forte cai, e tudo fica de um azul-escuro e frio."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta de corais de cores vivas, conchas do mar e folhas enormes, que cresce em terra firme.",
+			"Três tipos de árvore crescem aqui, cada um em seu próprio bosque.",
+			"O primeiro tipo são corais magenta vivo, cada um com um caule grosso verde-azulado e uma copa de galhos pontudos e eretos.",
+			"O segundo tipo são pilhas de conchas gigantes, mariscos listrados e conchas de caracol enroladas, em cinza, violeta e azul.",
+			"Algumas dessas conchas estão abertas e são roxo-escuro por dentro, e um coral lilás-claro com galhos bifurcados cresce para fora delas.",
+			"O terceiro tipo tem folhas muito grandes e caídas, sobre hastes azuis e curvas, verde-vivo com manchas de violeta.",
+			"Algas verde-azulado escuro crescem em volta da base das árvores.",
+			"O chão aberto é uma mistura de lama marrom, musgo verde e manchas de verde-azulado.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e, na luz suave e fraca, o magenta dos corais fica um pouco mais escuro.",
+				"season=Clearance": "A luz é forte e limpa, e o rosa, o violeta e o verde estão em seu tom mais intenso.",
+				"season=Storm": "Uma chuva forte cai em uma escuridão azul, e as cores ficam frias e fracas."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta morta, cinza-claro, de árvores retorcidas sem uma única folha, em volta de clareiras de chão escuro.",
+			"As árvores são tortas e curvadas, com galhos nus e curvos que terminam em pontas afiadas em forma de gancho.",
+			"Elas crescem tão juntas que a floresta é um emaranhado denso de galhos claros.",
+			"Alguns troncos têm uma mancha de amarelo-opaco, a única cor quente da floresta.",
+			"Samambaias azul-gelo crescem nas bordas das clareiras.",
+			"O chão aberto é azul-ardósia muito escuro, quase preto.",
+			"Em alguns pontos aparecem os paralelepípedos de um calçamento antigo, dispostos em fileiras curvas.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e, na luz cinza, os galhos claros se destacam contra a sombra profunda.",
+				"season=Clearance": "A luz é limpa, mas fria, e toda a floresta fica de um verde-azulado claro.",
+				"season=Storm": "Uma chuva forte cai, e tudo fica de um azul-profundo, da cor da meia-noite, com um brilho claro nos galhos nus."
+			},
+			"A terra parece triste e hostil."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta de flores gigantescas, vermelho-escuro e cinza-claro, em volta de clareiras de terra cor de ferrugem.",
+			"Cada flor tem o tamanho da copa de uma árvore, e elas crescem tão juntas que, vistas de cima, escondem tudo que está embaixo.",
+			"Flores vermelhas e claras crescem misturadas em tufos.",
+			"As flores vermelhas têm pétalas pontudas, vermelho-vivo nas bordas e mais escuras em direção ao meio.",
+			"As flores claras são lilás acinzentado e prateado, com bordas mais claras em cada pétala.",
+			"Caules grossos, cinza e espinhosos se retorcem pelo chão nas bordas das clareiras.",
+			"O chão aberto é terra áspera em vermelho ferrugem e laranja, com listras de cinza-azulado.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e a luz fosca deixa sem brilho tanto as flores vermelhas quanto as claras.",
+				"season=Clearance": "Uma luz quente e dourada ilumina a terra, as flores vermelhas ficam vívidas, e as flores claras parecem cor de creme.",
+				"season=Storm": "Uma chuva forte cai em uma penumbra escura de azul-violeta, as flores claras ficam azul-ardósia, e as vermelhas ficam de um vermelho-escuro e profundo."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta densa de bambu verde, que se estende até onde a vista alcança.",
+			"Cada árvore é um tufo alto de folhas longas, estreitas e caídas, que termina em ponta, verde-vivo no alto e verde-escuro embaixo.",
+			"Hastes finas e articuladas aparecem aqui e ali nas bordas da floresta.",
+			"As árvores crescem juntas, e os espaços entre elas ficam na sombra verde-escura.",
+			"O chão aberto é musgo verde macio, em manchas claras e escuras, com listras de terra marrom-alaranjada e algumas lajes de pedra cinza-azulada.",
+			"A floresta parece quieta e protegida.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e, na luz suave, as folhas parecem frescas e molhadas.",
+				"season=Clearance": "O ar está limpo, e uma luz quente dá um toque de amarelo ao alto das árvores, acima de sombras azul-escuro.",
+				"season=Storm": "Uma chuva forte cai, as bordas da floresta ficam pretas, e só as folhas mais próximas recebem uma luz fria, verde-azulada."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta densa, verde-escura, onde árvores grandes de copa redonda e abetos pontudos crescem lado a lado.",
+			"As árvores redondas têm troncos grossos, cinza e nodosos, e suas copas são cheias e lisas, quase cúpulas perfeitas.",
+			"Os abetos entre elas têm camadas irregulares de galhos. Alguns chegam até o chão, e outros começam no alto de um tronco nu e avermelhado.",
+			"Plantas de folhas largas e pequenas mudas sem folhas crescem na sombra, em volta das raízes.",
+			"A floresta se fecha em volta de cada clareira.",
+			"O chão aberto tem grama curta e viçosa, manchas gastas de terra marrom e manchas de pequenas flores azuis.",
+			"Aqui e ali aparecem na grama os paralelepípedos de uma estrada antiga, cobertos de musgo e irregulares, que somem debaixo das árvores.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e a luz é suave e cinza, com as bordas da floresta na sombra.",
+				"season=Clearance": "Uma luz amena e dourada esquenta o alto das árvores e deixa o verde da grama mais claro.",
+				"season=Storm": "Uma chuva forte cai, as árvores são formas azul-escuras quase pretas, e as clareiras ficam em uma luz azul, fria e fraca."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta de pesadelo, de árvores azul-escuras quase pretas, que têm olhos e dentes.",
+			"As árvores ficam apertadas umas contra as outras, lisas e escuras, com espinhos longos e finos saindo delas.",
+			"Muitas são capuzes altos e pontudos com um rosto sob o capuz: grupos de olhos redondos azul-claro e uma boca aberta ou cheia de presas.",
+			"Outras são corcundas curvadas, cobertas de grupos dos mesmos olhos claros.",
+			"Em alguns pontos, grandes plantas brancas com o interior vermelho se abrem entre as árvores escuras, e pequenas plantas vermelho-escuro crescem entre os troncos.",
+			"O chão das clareiras é azul-escuro e cinza, cruzado por raízes finas e claras, com formas de samambaia plumosas em cinza-azulado e manchas de folhas cor de ferrugem.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai, e uma luz azul e fria brilha sobre as árvores molhadas.",
+				"season=Clearance": "A luz é limpa e tem um tom violeta, o chão fica roxo-escuro, e as formas pretas das árvores se veem com facilidade.",
+				"season=Storm": "Uma chuva forte cai, e a floresta fica quase toda preta, com uma luz azul e fria nas clareiras."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta de cogumelos azuis gigantes sobre um chão frio e claro.",
+			"Os cogumelos são grandes como árvores, e seus chapéus são salpicados de buracos redondos e pretos.",
+			"Alguns têm chapéus largos e irregulares, alguns são planos em cima, e alguns se abrem para cima em forma de funil, com grupos de cogumelos pequenos, azul-vivo e de cabeça redonda crescendo dentro.",
+			"Besouros enormes e claros ficam sobre muitos dos chapéus, com as longas asas cor de âmbar levantadas.",
+			"Aqui e ali, entre os cogumelos, há conchas azul-claro com espinhos altos e finos em cima.",
+			"O chão das clareiras é duro e liso, com listras de branco, cinza e turquesa, e em alguns pontos há círculos de pedras assentadas.",
+			"Manchas de líquen laranja dourado crescem sobre ele, com pequenos pontos de verde.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai em uma luz fraca, verde-azulada, e tudo parece molhado.",
+				"season=Clearance": "Uma luz limpa e amena deixa o chão aberto turquesa-claro, cor de creme, e o líquen dourado.",
+				"season=Storm": "Uma chuva forte cai, os cogumelos ficam azul meia-noite, e o chão sem vegetação tem um brilho frio e claro."
+			},
+			"A terra parece fria, úmida e estranha."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Uma floresta meio em ruínas, onde árvores amarelo-oliva ficam entre tocos enormes e quebrados.",
+			"As árvores vivas são cones de folhas longas e caídas, em camadas, mostarda e oliva no alto e mais escuras embaixo.",
+			"Os tocos são cinza-claro e ocos, quebrados no alto em um anel de longas lascas.",
+			"Em rachaduras nas laterais de alguns tocos, algo brilha em vermelho-alaranjado vivo.",
+			"As clareiras têm grama verde-oliva, manchas mais escuras de musgo e trilhas de lama marrom.",
+			{
+				"season=Drizzle": "Uma chuva fraca cai em uma luz fraca e sem contraste, e as folhas oliva parecem foscas.",
+				"season=Clearance": "O ar está limpo e quente, e as folhas são amarelo-ouro vivo.",
+				"season=Storm": "Uma chuva forte cai, as folhas ficam quase pretas, a madeira morta é cinza-violeta, e o brilho vermelho-alaranjado se destaca no escuro."
+			},
+			"A terra parece queimada e melancólica."
+		]
+	}
+}

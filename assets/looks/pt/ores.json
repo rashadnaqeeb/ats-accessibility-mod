@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Um monte baixo de pedregulhos escuros, alguns quase pretos e outros de um cinza-esverdeado opaco.",
+			"Os pretos são o carvão. Eles são brilhantes e ondulados, e reluzem em azul-escuro onde a luz os atinge.",
+			"Os cinza-esverdeados são rocha comum, arredondada, com linhas mais escuras que os atravessam.",
+			"Algumas pedras estreitas e pontiagudas, dos dois tipos, ficam em pé no monte."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Um monte baixo de pedregulhos, em parte de pedra azul-escura e em parte de cobre laranja-vivo.",
+			"O cobre cobre o alto dos pedregulhos maiores, ondulado e brilhante, com faixas de pedra escura aparecendo mais embaixo.",
+			"Entre eles ficam cristais grossos e pontiagudos de cobre maciço, alguns com listras de azinhavre verde.",
+			"Pedras azuis menores e lisas enchem os vãos e ficam em volta da borda."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Um monte baixo de pedregulhos, em parte de pedra azul-escura e em parte de sal branco.",
+			"O sal cobre o alto dos pedregulhos maiores, branco como giz, com sombras cinza e veios amarelos fracos, e faixas azul-escuras de pedra aparecem mais embaixo.",
+			"Entre eles ficam cristais grossos, lisos e pontiagudos de sal branco.",
+			"Pedras azuis menores e lisas enchem os vãos e ficam em volta da borda."
+		]
+	}
+}

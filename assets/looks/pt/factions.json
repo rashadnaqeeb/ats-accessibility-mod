@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Uma chama entalhada em pedra clara, com veios, sobre um fundo azul-vivo.",
+			"A borda inferior da chama é cortada em uma linha irregular, e raios em zigue-zague correm abaixo dela e pela lateral."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Uma chama entalhada em pedra clara, com veios, sobre um fundo verde-vivo.",
+			"O meio da chama é recortado em forma de uma planta espinhosa, e espinhos curvos e hastes se enrolam em volta dela."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Uma chama entalhada em pedra clara, com veios, sobre um fundo laranja-escuro.",
+			"Três vãos afiados e estreitos sobem para dentro dela a partir de baixo, o do meio bem mais alto que os outros, e a ponta de uma pirâmide de pedra aparece embaixo."
+		]
+	}
+}
