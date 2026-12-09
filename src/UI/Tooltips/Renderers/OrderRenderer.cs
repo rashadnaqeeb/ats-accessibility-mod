@@ -319,9 +319,30 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// clock in the number's place; one that must happen again in time has both.
 		private static string Progress(OrderLogic logic, ObjectiveState state) {
 			string shown = TextUtil.StripRichText(Read(() => logic.GetAmountText(state)));
-			if (state.completed || state.complyTime <= 0f || !(logic.Timed || logic.IsInTimeLogic)) return shown;
+			if (state.completed || !(logic.Timed || logic.IsInTimeLogic)) return shown;
+			if (state.complyTime <= 0f) {
+				// Met, and the clock not started yet: it runs only while the game does, so a paused
+				// game shows "7/6" for an order that holds. Say how long it has to hold.
+				float? hold = logic.Timed && state.complying ? HoldTime(logic) : null;
+				return hold == null ? shown
+					: Spoken.Join(shown, Loc.T("tooltips.order.time_left", new { time = TextUtil.StripRichText(MB.RichTextService.GetMinSecTimer(hold.Value)) }));
+			}
 			string left = Loc.T("tooltips.order.time_left", new { time = shown });
 			return logic.IsInTimeLogic ? Spoken.Join(state.amount + "/" + TextUtil.StripRichText(Read(() => logic.GetAmountText())), left) : left;
+		}
+
+		// How long a timed objective must hold: a "time" field each such logic declares for itself
+		// (RaceAmountForTimeLogic, HostilityForTimeLogic and the rest), with no common base.
+		private static readonly Dictionary<Type, System.Reflection.FieldInfo> _holdFields = new Dictionary<Type, System.Reflection.FieldInfo>();
+
+		private static float? HoldTime(OrderLogic logic) {
+			var type = logic.GetType();
+			if (!_holdFields.TryGetValue(type, out var field)) {
+				field = type.GetField("time", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance);
+				if (field != null && field.FieldType != typeof(float)) field = null;
+				_holdFields[type] = field;
+			}
+			return field != null ? (float)field.GetValue(logic) : (float?)null;
 		}
 
 		// The game shows the stored amount only inside a settlement, where the storage is.
