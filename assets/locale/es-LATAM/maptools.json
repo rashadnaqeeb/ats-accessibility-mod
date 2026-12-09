@@ -115,7 +115,7 @@
     "one": "{count} edificación comunal",
     "other": "{count} edificaciones comunales"
   },
-  "maptools.range.decoration_points": "{count} {tier}",
+  "maptools.range.decoration_points": "{count} adornos de tipo {tier}",
   "maptools.range.no_buildings": "Sin edificaciones al alcance",
   "maptools.range.hearth_range": {
     "one": "Alcance del hogar: {range} casilla",

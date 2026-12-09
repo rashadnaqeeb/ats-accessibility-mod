@@ -115,7 +115,7 @@
     "one": "{count} construção de serviços",
     "other": "{count} construções de serviços"
   },
-  "maptools.range.decoration_points": "{count} {tier}",
+  "maptools.range.decoration_points": "{count} decorações do tipo {tier}",
   "maptools.range.no_buildings": "Nenhuma construção no alcance",
   "maptools.range.hearth_range": {
     "one": "Alcance da Lareira: {range} bloco",

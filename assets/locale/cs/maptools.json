@@ -121,7 +121,7 @@
     "few": "{count} služební budovy",
     "other": "{count} služebních budov"
   },
-  "maptools.range.decoration_points": "{count} {tier}",
+  "maptools.range.decoration_points": "{count}x dekorace typu {tier}",
   "maptools.range.no_buildings": "V dosahu nejsou žádné budovy",
   "maptools.range.hearth_range": {
     "one": "Dosah krbu: {range} políčko",

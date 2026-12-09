@@ -111,7 +111,7 @@
   "maptools.range.institutions": {
     "other": "{count} hizmet binası"
   },
-  "maptools.range.decoration_points": "{count} {tier}",
+  "maptools.range.decoration_points": "{count} {tier} dekorasyon",
   "maptools.range.no_buildings": "Menzilde bina yok",
   "maptools.range.hearth_range": {
     "other": "Ocak menzili: {range} kare"

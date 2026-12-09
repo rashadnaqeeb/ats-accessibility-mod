@@ -115,7 +115,7 @@
     "one": "{count} edificio de servicios",
     "other": "{count} edificios de servicios"
   },
-  "maptools.range.decoration_points": "{count} {tier}",
+  "maptools.range.decoration_points": "{count} adornos de tipo {tier}",
   "maptools.range.no_buildings": "No hay edificios al alcance",
   "maptools.range.hearth_range": {
     "one": "Alcance del hogar: {range} casilla",

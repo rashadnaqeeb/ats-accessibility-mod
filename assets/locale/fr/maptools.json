@@ -117,7 +117,7 @@
     "one": "{count} bâtiment de service",
     "other": "{count} bâtiments de service"
   },
-  "maptools.range.decoration_points": "{count} {tier}",
+  "maptools.range.decoration_points": "{count} décorations de type {tier}",
   "maptools.range.no_buildings": "Aucun bâtiment à portée",
   "maptools.range.hearth_range": {
     "one": "Portée du foyer : {range} case",

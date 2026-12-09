@@ -115,7 +115,7 @@
     "one": "{count} edificio di servizio",
     "other": "{count} edifici di servizio"
   },
-  "maptools.range.decoration_points": "{count} {tier}",
+  "maptools.range.decoration_points": "{count} decorazioni di tipo {tier}",
   "maptools.range.no_buildings": "Nessun edificio nel raggio d'azione",
   "maptools.range.hearth_range": {
     "one": "Raggio d'azione del focolare: {range} casella",

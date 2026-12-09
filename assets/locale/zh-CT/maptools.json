@@ -111,7 +111,7 @@
   "maptools.range.institutions": {
     "other": "{count}棟服務設施"
   },
-  "maptools.range.decoration_points": "{tier} {count}",
+  "maptools.range.decoration_points": "{count} 件{tier}裝飾",
   "maptools.range.no_buildings": "範圍內沒有建築",
   "maptools.range.hearth_range": {
     "other": "爐床範圍：{range}格"
