@@ -327,7 +327,7 @@ Switches for what villagers may eat and use: raw food, each good for everyone, a
 
 ### Trends
 
-Pick a good, then Tab to it: how much is stored, then closed groups for the gains and losses of the last minute and the last 5 minutes, the amount every 10 seconds, where Right on a line shows what changed then, and the amount every minute.
+Each good says whether it is rising or falling. Moving onto one picks it; Tab then reaches it: how much is stored, then closed groups for the gains and losses of the last minute and the last 5 minutes, the amount every 10 seconds, where Right on a line shows what changed then, and the amount every minute.
 
 ## World map
 

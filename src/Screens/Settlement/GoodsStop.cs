@@ -70,6 +70,16 @@ namespace ATSAccessibility.Screens.Settlement {
 			return node;
 		}
 
+		/// <summary>Whether a good is rising or falling, as the goods HUD marks it; null for neither.
+		/// For other screens that list goods (the trends window).</summary>
+		internal static string TrendOf(GoodModel good) {
+			var hud = HudViews.Get<GoodsHUD>();
+			if (hud == null) return null;
+			foreach (GoodsCategoryHUDSlot slot in hud.categoriesSlots)
+				if (slot != null && slot.trendMarker != null) return Trend(good, slot.trendMarker);
+			return null;
+		}
+
 		// GoodTrendMarker.GetTrendIcon, for a good whose slot the HUD may not be showing. The three
 		// settings are the marker's own; a good's marker and its category's are set alike.
 		private static string Trend(GoodModel good, GoodsCategoryTrendMarker settings) {

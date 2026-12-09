@@ -7,12 +7,14 @@ using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.Model;
 using Eremite.View.Trends;
+using Eremite.View.HUD;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The trends window: how the stored amount of one good went, and what added to it and took
-	/// from it. Two Tab stops: the goods, and the picked good, one list of closed groups:
+	/// from it. Two Tab stops: the goods, each with its trend (moving onto one picks it), and the
+	/// picked good, one list of closed groups:
 	///  - a first line: the amount stored, and the highest and lowest of the last thirty minutes;
 	///  - the last minute and the last five minutes, each its net change, Right its gains and
 	///    losses summed by source;
@@ -37,8 +39,21 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public override object InitialFocusStop => "goods";
 
+		// The goods' lines of the last build, by their ids: moving onto one picks it.
+		private readonly Dictionary<ControlId, GoodSlotButton> _goods = new Dictionary<ControlId, GoodSlotButton>();
+
+		public override void OnUpdate() {
+			base.OnUpdate();
+			var popup = View;
+			var id = (Navigation.Active as GraphNavigator)?.FocusedNodeId;
+			if (popup == null || id == null || !_goods.TryGetValue(id, out var slot) || slot == null) return;
+			// The slot's own click, without its sound: the good shows in the next stop.
+			if (slot.GetGood().name != popup.currentGood) popup.OnSlotCliked(slot);
+		}
+
 		protected override void Build(GraphBuilder b, TrendsPopup popup) {
-			Goods(b, popup);
+			_goods.Clear();
+			Goods(b, popup, _goods);
 			if (string.IsNullOrEmpty(popup.currentGood)) return;
 			var model = MB.Settings.GetGood(popup.currentGood);
 			b.BeginStop("good").PushContext(model.displayName.Text, Loc.T("common.role.list"));
@@ -54,7 +69,7 @@ namespace ATSAccessibility.Screens.Economy {
 		// ---- the goods ----
 
 		// The game deals the slots out again, so a line is known by its good.
-		private static void Goods(GraphBuilder b, TrendsPopup popup) {
+		private static void Goods(GraphBuilder b, TrendsPopup popup, Dictionary<ControlId, GoodSlotButton> lines) {
 			b.BeginStop("goods").PushContext(Loc.T("economy.trends.goods"), Loc.T("common.role.list"));
 			bool any = false;
 			foreach (var slot in popup.slots) {
@@ -62,8 +77,11 @@ namespace ATSAccessibility.Screens.Economy {
 				any = true;
 				var good = MB.Settings.GetGood(slot.good.name);
 				var id = ControlId.Structural("economy:trends:good:" + good.Name);
-				b.AddItem(id, ControlNodes.Choice(slot.button, () => popup.currentGood == good.Name, () => good.displayName.Text)
+				lines[id] = slot;
+				// Picked by moving onto it, so it is not said to be selected.
+				b.AddItem(id, GraphNodes.Text(() => good.displayName.Text)
 					.WithValue(() => GameMB.StorageService.GetAmount(good.Name).ToString(), live: false)
+					.With(new NodeAnnouncement(() => Settlement.GoodsStop.TrendOf(good)))
 					.WithDetails(Details.Of(good)));
 				if (popup.currentGood == good.Name) b.SetStart(id);
 			}
