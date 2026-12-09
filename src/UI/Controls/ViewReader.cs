@@ -48,6 +48,7 @@ namespace ATSAccessibility.UI.Controls {
 		private readonly List<KeyValuePair<Type, Action<Component>>> _handlers = new List<KeyValuePair<Type, Action<Component>>>();
 
 		private string _headings; // how the names of heading texts start, or null
+		private bool _groups;     // sections are groups that open and close, not headings
 
 		public ViewReader(GraphBuilder b) {
 			_b = b;
@@ -93,9 +94,11 @@ namespace ATSAccessibility.UI.Controls {
 
 		/// <summary>An object with a shown child text the game named "Header", or
 		/// <paramref name="name"/>, is a section: the text is spoken on entering the section and is no line of its own, and Ctrl+Up and
-		/// Ctrl+Down jump between sections.</summary>
-		public ViewReader Headings(string name = "Header") {
+		/// Ctrl+Down jump between sections. With <paramref name="groups"/> each section is instead a
+		/// group, closed until Right opens it; typing still finds what is inside a closed one.</summary>
+		public ViewReader Headings(string name = "Header", bool groups = false) {
 			_headings = name;
+			_groups = groups;
 			return this;
 		}
 
@@ -127,6 +130,16 @@ namespace ATSAccessibility.UI.Controls {
 			if (!t.gameObject.activeSelf || _skip.Contains(t) || GraphBuilderControls.HiddenHere(t)) return;
 			if (Declare(t)) return;
 			var heading = _headings != null ? HeadingOf(t) : null;
+			if (heading != null && _groups) {
+				var id = ControlId.Referenced(t, "view:section:" + t.GetInstanceID());
+				_b.BeginGroup(id, GraphNodes.Group(() => heading.text, searchInside: true));
+				// A closed section is not walked: the walk runs several times a second.
+				if (_b.IsExpanded(id))
+					for (int i = 0; i < t.childCount; i++)
+						if (t.GetChild(i) != heading.transform) Walk(t.GetChild(i));
+				_b.EndGroup();
+				return;
+			}
 			if (heading != null) _b.PushContext(heading.text);
 			for (int i = 0; i < t.childCount; i++)
 				if (heading == null || t.GetChild(i) != heading.transform) Walk(t.GetChild(i));

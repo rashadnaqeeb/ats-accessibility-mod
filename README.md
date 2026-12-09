@@ -59,7 +59,7 @@ These work the same in every menu, window and panel.
 - Space: read the details of what you are on.
 - F2: hear what it looks like.
 - Home and End: first and last item.
-- Ctrl+Up and Ctrl+Down: jump between the headings of a list, such as Video and Sound in the options.
+- Ctrl+Up and Ctrl+Down: jump between the headings of a list.
 - Escape: back, or close.
 
 ### Details
@@ -394,7 +394,7 @@ Ctrl+M opens the mod menu from anywhere. Settings are saved at once, in `BepInEx
 
 ### Treeviews suck mode
 
-For players who prefer nested menus to groups that open and close. It is off until you turn it on in the settings, under General. It changes every list with groups, such as the build menu, goods and the encyclopedia.
+For players who prefer nested menus to groups that open and close. It is off until you turn it on in the settings, under General. It changes every list with groups, such as the build menu, goods, the options and the encyclopedia.
 
 - Right, or Enter on a line that does nothing else: go into the submenu.
 - Left: go back to the line you came in by. On a line where Left changes a number, move to another line first.

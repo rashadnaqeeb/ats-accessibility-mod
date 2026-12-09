@@ -17,8 +17,8 @@ namespace ATSAccessibility.Screens.Common {
 	/// tutorial).
 	///
 	/// The pages hold about 130 controls laid out as rows of a label and one control under section
-	/// headers, so the page is read from the live popup (<see cref="ViewReader"/>): each header as
-	/// a heading, each row as its control named by the row's label. The rows that are not one plain
+	/// headers, so the page is read from the live popup (<see cref="ViewReader"/>): each section as
+	/// a group that Right opens, each row as its control named by the row's label. The rows that are not one plain
 	/// control are declared here: key binding rows, the building shortcut rows, the hauler
 	/// priorities, the fuel list, the narrator's gender, the frame rate slider with its counter.
 	///
@@ -59,7 +59,7 @@ namespace ATSAccessibility.Screens.Common {
 		private ViewReader Page(GraphBuilder b, OptionsPopup popup) {
 			var service = MB.InputService;
 			return Reader(b, popup)
-				.Headings()
+				.Headings(groups: true)
 				.Skip(popup.closeButton, popup.twitchCloseButton, popup.resetButton, popup.tutorialSkipButton, popup.maxFPSCounter)
 				// The graphics card row is a label and a value: one line.
 				.At(popup.gpuText.transform.parent, () => b.Line("options:gpu", () => Spoken.Texts(popup.gpuText.transform.parent)).WithControlDetails(popup.gpuText.transform.parent))
