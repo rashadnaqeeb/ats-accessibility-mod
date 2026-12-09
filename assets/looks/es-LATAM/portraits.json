@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"El rostro de una mujer con capucha, visto de frente, una mitad hermosa y la otra mitad deforme.",
+			"La mitad izquierda tiene piel lisa y clara, una mejilla rosada y un ojo azul violáceo bordeado de rojo, con ondas de cabello color cobre a su lado.",
+			"A la derecha, la carne es gris azulada y retorcida.",
+			"Un ojo hinchado y sin párpados sobresale de ella en un tallo grueso y arrugado, de color blanco amarillento con una pequeña pupila roja.",
+			"Debajo de ese ojo, una hilera de dientes delgados y afilados como agujas le parte la mejilla.",
+			"Su labio superior es rojo y su labio inferior es de un azul brillante, y la boca está torcida hacia el lado retorcido.",
+			"Lleva una capucha de color morado opaco, y un tentáculo azul pálido se enrosca junto a su hombro."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Un rostro con capucha azul, visto muy de cerca, con una máscara de metal sobre la nariz y la boca, que mira de lado a quien lo observa.",
+			"La capucha tiene un borde dorado, cortado en curvas profundas que se unen en una punta afilada junto al ojo.",
+			"El rostro tiene forma humana, con piel lisa gris violácea y una ceja oscura y pesada.",
+			"Solo se ve un ojo, rojo vivo con el borde negro, y su mirada es fría y atenta.",
+			"La máscara es de metal oscuro y en forma de cuña, con una cresta afilada por el frente, y dos largos colmillos de acero cuelgan de su borde inferior.",
+			"Cabello azul brillante cae sobre la frente y cuelga en rizos junto a la máscara."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Un murciélago con un rostro casi humano, con capucha azul y máscara de metal, con los brazos largos bien abiertos frente a un cielo rojo de tormenta.",
+			"El murciélago está a la izquierda y mira de lado a quien lo observa.",
+			"La piel es gris violácea, y el único ojo que se ve es rojo vivo.",
+			"La máscara puntiaguda cubre la nariz y la boca, y tiene dos colmillos largos.",
+			"La capucha está bordeada de dorado, con un pico dorado y curvo sobre la frente.",
+			"Una oreja grande, gris por fuera y roja por dentro, se levanta junto a la capucha, y mechones de cabello azul salen de ella con el viento.",
+			"Una armadura dorada cubre el pecho, con una esfera luminosa de color rojo anaranjado incrustada en ella.",
+			"Los brazos están desnudos y de color gris pálido, y piel de ala de color rojo oscuro cuelga del que sube hacia la derecha."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"El rostro de un castor viejo bajo una capucha verde oscuro, visto muy de cerca.",
+			"Su piel es de color marrón rojizo y está muy arrugada, con bolsas bajo sus ojos pequeños, oscuros y entrecerrados.",
+			"Sus cejas gruesas están juntas de forma despareja, lo que le da una expresión de duda.",
+			"En medio de su rostro hay una nariz grande, redonda y brillante, de color azul negruzco.",
+			"Un grueso bigote blanco se extiende a ambos lados, con un extremo enroscado hacia arriba.",
+			"Debajo hay un labio inferior oscuro y una barba blanca y abundante.",
+			"Sostiene en la comisura de la boca la boquilla delgada y amarilla de una pipa."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Un castor viejo con una capucha grande de color verde oscuro, que fuma una pipa bajo una luz azul tenue.",
+			"Está a la izquierda, con la cabeza ladeada, y mira con desconfianza a quien lo observa.",
+			"Su rostro es de color marrón rojizo y arrugado, con ojos pequeños y entrecerrados bajo cejas gruesas, y una nariz redonda y brillante de color azul negruzco.",
+			"Tiene un bigote blanco y ancho, enroscado hacia arriba en un extremo, y una barba blanca y abundante.",
+			"A la derecha de su rostro, su mano gruesa y marrón sostiene la pipa.",
+			"Tiene una cazoleta gruesa de madera amarilla y una boquilla larga que llega hasta la comisura de su boca.",
+			"Una luz cálida cae sobre sus mejillas y sus nudillos, y el lado derecho de la imagen se desvanece en negro."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"El rostro de un insecto enorme, visto de frente, cubierto por un caparazón duro y pulido de color beige, con ojos rojo vivo.",
+			"El caparazón es ancho arriba y se estrecha hasta un hocico romo abajo.",
+			"Cada lado se eleva hasta una punta alta en la parte superior, y entre las puntas hay una muesca profunda, llena de carne de color rojo oscuro y con manchas.",
+			"Los ojos tienen pupilas en forma de rendija y se inclinan hacia abajo, hacia el hocico, así que el rostro parece enojado.",
+			"Dos pinzas negras, grandes y curvas cuelgan bajo las mejillas, y sus puntas se cruzan debajo del mentón.",
+			"Un cuerpo marrón, grueso y con crestas se ve en las sombras de atrás."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"El rostro de un zorro, visto muy de cerca y de frente, con ojos azules luminosos y sin pupilas.",
+			"Su pelaje es amarillo dorado por el centro y naranja intenso en las mejillas, y en la frente crece en mechones con forma de hoja.",
+			"Una parte del rostro es de madera.",
+			"Debajo del ojo derecho, la piel es corteza negra y arrugada, y una raíz gris sube por la frente sobre ella.",
+			"La nariz es de color verde azulado oscuro, con luz azul dentro de las fosas nasales.",
+			"Debajo, la boca se curva hacia abajo con aspecto severo, con dientes pequeños en los bordes.",
+			"Ganchos grises y espinosos se enroscan hacia afuera desde la mandíbula y las orejas."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"La cabeza y los hombros de un zorro, que mira de frente, con ojos azules luminosos, en un bosque azul oscuro.",
+			"Pelaje naranja y dorado sobresale en puntas alrededor de su rostro, con mechones con forma de hoja sobre las cejas.",
+			"Debajo del ojo derecho, la piel es corteza negra y arrugada, y una raíz retorcida sube por la frente sobre ella.",
+			"Una luz azul brilla en las fosas nasales, y la boca de abajo se curva hacia abajo con aspecto severo.",
+			"Ganchos oscuros y zarcillos se enroscan hacia afuera desde las mejillas.",
+			"Debajo del mentón hay una mancha de pelaje pálido, y desde cada hombro un gran cuerno gris con crestas se curva hacia afuera hasta una punta.",
+			"Detrás del zorro, a ambos lados, troncos de árbol torcidos se desvanecen en una niebla azul."
+		]
+	},
+	"Frog": {
+		"text": [
+			"La cabeza y el hombro de una rana verde grande, vistos de cerca y de lado, mirando hacia la derecha.",
+			"Se ve tranquila y muy satisfecha de sí misma.",
+			"Su ojo es de color rojo anaranjado con una pupila oscura, hundido en pliegues de piel azul negruzca.",
+			"Desde arriba del ojo, un cuerno grueso apunta directo hacia atrás, verde en la base, luego amarillo, luego naranja, y la punta roja de un segundo cuerno se ve detrás de él.",
+			"La boca larga se curva en una leve sonrisa, abierta lo justo para mostrar rojo por dentro.",
+			"Debajo de la boca cuelga una enorme garganta pálida en muchos pliegues pesados.",
+			"El hombro que está debajo es verde vivo con manchas más oscuras.",
+			"El fondo es de color crema liso."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Una enorme rana con cuernos bajo una lluvia intensa, vista de lado, con montañas grises detrás.",
+			"La rana está a la izquierda, mirando hacia la derecha, con el mentón levantado y una expresión tranquila y orgullosa.",
+			"Sus cuernos apuntan hacia atrás desde arriba de los ojos, verdes en la base, luego amarillos, naranjas y rojos.",
+			"El ojo es rojo vivo, con párpados oscuros y arrugados, y la boca larga y pálida se curva en una leve sonrisa de satisfacción.",
+			"Debajo de la boca, la garganta blanca cuelga en pliegues gruesos, hasta un hombro verde con manchas y grandes músculos.",
+			"La espalda ancha es de color azul pizarra.",
+			"Rayas de lluvia cruzan un cielo azul intenso, y las montañas dentadas de la derecha se desvanecen en la sombra."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"El rostro de una mujer joven con piel de color azul cielo, visto muy de cerca, que mira hacia abajo con ojos de color ámbar.",
+			"Se ve distante y un poco triste.",
+			"La piel alrededor de sus ojos es negra, y una franja de plumas blancas y desordenadas pasa debajo de ellos y por el puente de su nariz.",
+			"Plumas más pequeñas están pegadas sobre su frente y sus mejillas.",
+			"La punta de su nariz es marrón, y sus labios son oscuros arriba y rosados abajo.",
+			"Cabello suelto de color gris plateado cae alrededor de su rostro y sobre una ceja, bajo el borde pálido de una capucha."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Una mujer de piel azul, con una capucha grande de color crema, que mira hacia abajo a quien la observa con una expresión fría y triste.",
+			"Sus ojos son de color ámbar y la piel alrededor de ellos es negra, y plumas blancas se extienden debajo de ellos por su nariz y sus mejillas.",
+			"La punta de su nariz es marrón, sus labios son rosados, y cabello plateado y ondulado cuelga a ambos lados de su rostro.",
+			"La capucha está forrada de beige dorado.",
+			"Su parte delantera se extiende mucho hacia adelante sobre su cabeza en una larga punta que se dobla hacia abajo en el extremo.",
+			"Plumas pálidas cubren sus hombros, y largas plumas negras están detrás de ella.",
+			"El cielo es de un morado y azul de tormenta, y se desvanece en negro a la derecha."
+		]
+	},
+	"Human": {
+		"text": [
+			"El rostro de una mujer joven y pálida con una capucha amarilla para la lluvia, visto de cerca, que mira de lado a quien la observa.",
+			"Se ve cansada pero no asustada.",
+			"Tiene párpados pesados, ojos de color marrón oscuro con sombras debajo y una nariz larga que es un poco rosada.",
+			"Una de sus cejas negras y gruesas está ligeramente levantada, y su boca pequeña y rosada está cerrada.",
+			"Cabello negro y húmedo cuelga en mechones ondulados a ambos lados de su rostro.",
+			"La capucha está gastada y arrugada, con puntadas toscas a lo largo de una costura.",
+			"Detrás se curva el interior de color rojo amarronado oscuro de un gran caparazón de madera que lleva en la espalda."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Una mujer joven con un impermeable amarillo, con un gran caparazón de madera en la espalda, en un bosque tenue y con niebla.",
+			"Está a la izquierda y mira a quien la observa desde debajo de su capucha, cansada y tranquila.",
+			"Su piel es pálida, su nariz es larga y un poco rosada, y hay sombras debajo de sus ojos marrones.",
+			"Mechones mojados de cabello negro cuelgan sobre un cuello ancho y vuelto hacia arriba.",
+			"El impermeable está arrugado y brillante, con una costura de puntadas toscas en la capucha.",
+			"Una correa gruesa de cuero oscuro sobre su hombro sostiene el caparazón, y su interior rojo amarronado se curva hacia arriba detrás de ella, más alto que su cabeza.",
+			"A la derecha, luz azul verdosa brilla entre troncos de árbol borrosos."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"La cabeza de un lagarto con un sombrero ancho de color marrón oscuro, vista de lado, con las fauces abiertas.",
+			"Su ojo pequeño y pálido mira con furia bajo una ceja pesada y enojada.",
+			"La parte superior larga del hocico es de piel marrón arrugada, con una placa amarilla y lisa sobre la punta.",
+			"Hileras de dientes pequeños y afilados recubren la boca.",
+			"La mandíbula inferior es pálida y carnosa, con un músculo grueso en la mejilla, y una barba negra y delgada cuelga del mentón en una punta mojada.",
+			"El cuello es largo, con arrugas profundas.",
+			"Una lluvia inclinada cae frente a un cielo gris pizarra."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"La cabeza de un lagarto viejo y barbudo con un sombrero enorme, redondo y de color marrón oscuro, bajo una lluvia intensa de noche.",
+			"Está a la izquierda, visto de lado, con su largo hocico apuntando hacia la derecha.",
+			"Su piel es marrón y curtida, con pliegues alrededor de un ojo pequeño y furioso, y una placa amarilla y lisa cubre la punta del hocico.",
+			"Las fauces están abiertas, con hileras de dientes pequeños y puntiagudos, algunos manchados de marrón.",
+			"La mandíbula inferior es blanca, con una barba negra y desaliñada debajo, y la garganta es gris rosado y muy arrugada.",
+			"Cabello negro cuelga detrás del cuello.",
+			"El lado derecho de la imagen es cielo gris oscuro y vacío."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"La cabeza de una criatura muy vieja y de cabello largo, con un rostro arrugado y casi humano y un pico ancho y plano como el de un ornitorrinco.",
+			"Mira hacia la derecha y frunce el ceño.",
+			"El pico es gris azulado y cuadrado en el extremo, y está tallado por completo con espirales enroscadas.",
+			"Sobre él, piel rosada y suelta cuelga en pliegues profundos por la frente y alrededor del único ojo que se ve.",
+			"Ese ojo brilla en turquesa vivo bajo una ceja negra y desordenada.",
+			"Cabello largo y oscuro con vetas de gris amarronado cuelga alrededor del rostro, y una barba gris, gruesa y desgreñada crece bajo el pico.",
+			"El fondo es de un gris liso y brumoso."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Una cabeza grande, redonda y calva, sin ojos y con una sonrisa muy ancha, rodeada de pelaje rojo y grueso.",
+			"Su piel es de color beige y curtida, cubierta de grietas y pequeños bultos, con sombras azuladas.",
+			"Donde debería haber un ojo, la piel se levanta en una gran espiral.",
+			"Debajo hay una boca enorme, una rendija torcida que cruza la cabeza y se curva hacia arriba en un extremo.",
+			"Adentro tiene muchos dientes amarillos y desiguales, apretados entre sí, sobre un labio inferior grueso y gris azulado.",
+			"La cabeza está inclinada hacia adelante, y la sonrisa es astuta."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"La cabeza de un hombre mitad dragón, bajo una luz roja y humeante.",
+			"Tiene la cabeza baja y sonríe levemente, seguro de sí mismo y cruel.",
+			"Escamas gruesas, puntiagudas y superpuestas cubren su cabeza en lugar de cabello, de color azul acero con bordes color óxido.",
+			"Sobre las cejas están en puntas dentadas, y una cresta de ellas baja entre sus ojos hasta la punta de la nariz.",
+			"Sus ojos brillan en naranja.",
+			"Debajo de las escamas su rostro es humano, pálido y delgado, con pómulos altos, labios delgados y una mandíbula fuerte.",
+			"Unas pocas escamas azules pequeñas crecen a lo largo de la mandíbula."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"La cabeza de una morsa vieja y enorme, en alto frente a un cielo azul frío.",
+			"Mira hacia abajo por encima de la nariz, severo y orgulloso.",
+			"Sus ojos pequeños brillan en azul pálido bajo una ceja blanca y pesada, y pelo corto y rígido de color blanco cubre la parte superior de su cabeza.",
+			"Dos colmillos gruesos cuelgan de su labio superior más allá del borde inferior de la imagen, de color dorado pálido donde les da la luz.",
+			"Sus enormes mejillas tienen bigotes y cicatrices viejas, y un aro de oro le atraviesa la nariz.",
+			"La piel de su cuello es de color gris azulado oscuro y cuelga en pliegues pesados, sobre los bordes curvos de una armadura de bronce opaco."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"La cabeza de una rana de color verde vivo con anteojos pequeños y redondos, que mira hacia la derecha con leve desaprobación.",
+			"Los anteojos están bajos sobre su hocico, y una correa de cuero sube desde ellos entre los ojos.",
+			"Sus lentes están empañados, y uno está agrietado.",
+			"Detrás del lente agrietado, y sin quedar cubierto por él, hay un gran ojo rojo con una pupila negra vertical y un párpado grueso y oscuro.",
+			"Dos cuernos altos y puntiagudos se elevan sobre los ojos, con bordes rojos y desiguales, y el lado interior de uno es azul intenso.",
+			"La boca ancha está cerrada con fuerza, y el labio inferior y la garganta son de color rojo ladrillo.",
+			"Un collar blanco rodea el cuello.",
+			"El fondo es verde intenso."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"El rostro de un hombre con barba y un sombrero muy grande, con un lente mecánico sobre un ojo.",
+			"Se ve tranquilo y un poco dudoso.",
+			"El sombrero es grueso, abultado y de color marrón amarillento, y su ala llena toda la parte superior de la imagen.",
+			"Debajo lleva una capucha de color rojo anaranjado.",
+			"Su rostro tiene arrugas leves, con un bigote recortado y una barba corta y oscura, que se vuelve gris en el mentón.",
+			"Un ojo marrón mira a través de la mitad de unos anteojos rectangulares negros.",
+			"En lugar del otro lente hay un tubo corto de acero con un vidrio luminoso de color rojo anaranjado en su extremo, sujeto por una correa de cuero que sube por su frente."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"La cabeza de un cuervo, vista de lado y mirando hacia la derecha, de color azul negruzco, con un ojo naranja luminoso.",
+			"El pico es largo y pesado, y se curva hacia abajo hasta una punta afilada.",
+			"Sobre el ojo, plumas con borde plateado se curvan hacia atrás.",
+			"Alrededor y debajo del ojo, el rostro está cubierto de placas lisas de color azul negruzco, y más placas bajan por la garganta en largas crestas.",
+			"Detrás del ojo hay una oreja larga y puntiaguda de color gris violáceo, que sobresale hacia atrás de plumas negras y espesas.",
+			"El cuerpo se pierde en la oscuridad, y detrás del cuervo cae una luz gris azulada pálida en rayas."
+		]
+	}
+}

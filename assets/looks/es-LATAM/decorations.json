@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"Una gran tetera de metal azul sobre patas articuladas de metal, que está en medio de un cantero de flores cuadrado y cercado.",
+			"La valla es de estacas de madera marrón, con postes gruesos fijados en bloques de piedra azul.",
+			"Dentro crecen hojas verdes anchas y tallos de flores blancas redondas.",
+			"Las patas de la tetera son azul oscuro y se abren mucho entre las plantas, con pequeñas ruedas de paletas marrones unidas a ellas.",
+			"Se juntan bajo la tetera en un solo tallo grueso.",
+			"La tetera es redonda, ancha y abollada, y se inclina hacia su pico curvo.",
+			"Un vapor azul pálido flota alrededor del pico.",
+			"La tetera no tiene tapa y está llena de un líquido verde vivo, con un borde de latón alrededor de la abertura.",
+			"Una barra cruza la abertura y sostiene una pequeña maceta de latón con hojas verdes espinosas.",
+			"Un humo espeso de amarillo vivo sale de la maceta y sube muy alto en el aire."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"Un tanque de agua redondo y azul con una tubería gruesa a cada lado, y la mitad superior de una gran rueda frente a él.",
+			"El tanque tiene tres aros de latón alrededor y una parte superior abovedada de color azul verdoso.",
+			"Las tuberías salen de sus costados y se doblan hacia abajo hasta unos anillos de latón en el suelo.",
+			"Cada tubería tiene una rueda de válvula roja en la curva, y una tercera rueda roja está en la parte de atrás del tanque.",
+			"La media rueda se apoya sobre una losa de metal oscuro y tiene paletas verdes de metal entre dos bordes de latón grabados."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"Una losa gruesa y vertical de arenisca dorada con la parte superior redondeada, en medio de un montón de rocas azules irregulares.",
+			"Un borde de ganchos y espirales tallados sigue la curva de la parte superior.",
+			"En el centro de la losa, un sol negro con rayos ondulados está cortado profundamente en la piedra, y una pequeña luz amarillo anaranjado brilla en su centro.",
+			"Un surco negro y recto va desde el sol hasta las rocas, y la piedra a ambos lados del surco está manchada de naranja óxido.",
+			"Ambas caras de la losa están talladas de la misma manera."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"Un pesado yunque de herrero, de hierro azul negruzco.",
+			"Tiene una parte superior larga y plana, y un cuerno corto en un extremo que se estrecha hasta una punta roma.",
+			"Debajo de la parte superior el yunque es angosto, y se ensancha en una base amplia con bordes irregulares.",
+			"Los bordes están gastados hasta un brillo azul pálido, y hay manchas de óxido rojo en la parte superior y en los costados."
+		]
+	},
+	"Arch": {
+		"text": [
+			"Un arco alto de piedra, que está solo sobre dos pilares gruesos y cuadrados.",
+			"La parte superior es un semicírculo de bloques agrietados azul verdosos, que se vuelven marrones cerca de los pilares, y una banda elevada de piedra dorada lo recorre de un lado al otro.",
+			"Los pilares están construidos con los mismos bloques azul verdosos, con franjas de piedra dorada por los costados y un poco de musgo amarillo verdoso.",
+			"Cornisas angostas de piedra dorada y rojo óxido rodean cada pilar en la parte superior y en la inferior."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"El esqueleto de un escorpión enorme, en posición de ataque, sobre una plataforma redonda y elevada.",
+			"Los huesos son de color marfil pálido.",
+			"Al frente hay una cabeza pequeña y angosta con púas arriba y ranuras negras y doradas como ojos.",
+			"A cada lado de la cabeza sale un brazo que termina en un cráneo largo lleno de colmillos, donde estaría una pinza.",
+			"Uno de estos cráneos está levantado y el otro está bajo.",
+			"Atrás, la cola es una cadena de huesos espinosos que se arquea muy alto sobre el cuerpo y termina en un aguijón pesado y ganchudo.",
+			"Una luz dorada brilla hacia arriba desde el centro de la plataforma, entre los huesos.",
+			"La plataforma es una gran rueda dentada de metal azul oscuro, plana sobre un pilar grueso y redondo, con faroles naranja que cuelgan de sus dientes.",
+			"En el suelo, junto al pilar, sale vapor de una rueda dentada más pequeña, colocada de pie en una artesa."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"El esqueleto de una serpiente gigante, que sale desde su cola enroscada sobre una plataforma redonda y elevada.",
+			"La cola está en una espiral plana de huesos de color marfil pálido, con una hilera de espinas delgadas y erguidas a lo largo, y una luz dorada brillante en el centro de la espiral.",
+			"Desde allí el cuerpo sube en forma de S, con costillas delgadas muy juntas al principio y más anchas y abiertas más arriba.",
+			"El cuello se curva en la parte superior, con espinas ganchudas en la parte de atrás, y el cráneo largo y con colmillos mira hacia abajo.",
+			"La plataforma es una gran rueda dentada de metal azul oscuro, plana sobre un pilar grueso y redondo, con faroles naranja que cuelgan de sus dientes.",
+			"En el suelo, junto al pilar, sale vapor de una rueda dentada más pequeña, colocada de pie en una artesa."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"El esqueleto de una araña enorme, agazapada sobre una plataforma redonda y elevada.",
+			"Los huesos son de color marfil pálido.",
+			"Su cuerpo es una jaula de costillas ancha y redondeada, con una hilera de espinas altas y curvas a lo largo del lomo.",
+			"Al frente cuelga un cráneo angosto y puntiagudo con varias cuencas redondas.",
+			"Las patas largas se arquean muy alto a ambos lados, con espinas en las articulaciones, y terminan en garras largas y curvas.",
+			"Una luz dorada brillante sube desde la plataforma, detrás de los huesos.",
+			"La plataforma es una gran rueda dentada de metal azul oscuro, plana sobre un pilar grueso y redondo, con faroles naranja que cuelgan de sus dientes.",
+			"En el suelo, junto al pilar, sale vapor de una rueda dentada más pequeña, colocada de pie en una artesa."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"Una casa pequeña y cuadrada de piedra pálida y madera marrón, con un cráneo grande de animal sobre la puerta principal y una terraza cubierta en el lado derecho.",
+			"La mitad trasera de la casa tiene un techo plano de tablas, con una chimenea redonda azul a la derecha y una caja grande y oscura con tapa curva a la izquierda.",
+			"La mitad delantera es más baja, y su techo de pizarras azules cubiertas de musgo baja hacia el frente en una curva profunda, entre gruesas vigas de madera.",
+			"El cráneo está montado en un aro de metal en el borde delantero de las pizarras, y tiene un pico que cuelga abierto.",
+			"Debajo, escalones anchos de tablas suben hasta una puerta roja.",
+			"A la izquierda de los escalones, un farol brilla en naranja en la esquina de la casa, y a la derecha hay un montón de rocas azul pálido.",
+			"La terraza tiene un toldo de tela con dibujos en beige, verde y amarillo.",
+			"Bajo el toldo hay sacos, macetas verdes, más cráneos y un escudo redondo pintado con una cara sonriente de ojos morados.",
+			"Las ventanas, en las paredes izquierda y trasera, son pequeñas y apuntadas en la parte superior, con vidrio de ámbar."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"Un grupo alto de bambú en un cantero pequeño y cuadrado, con tallos sin hojas abajo y un cono espeso de hojas arriba.",
+			"Las hojas cuelgan en capas densas y superpuestas.",
+			"Son verde vivo en la punta y se oscurecen hacia abajo, hasta un azul intenso en el borde inferior irregular.",
+			"Los tallos son gruesos y azul verdosos, con anillos oscuros alrededor, y unos pocos tallos más delgados se inclinan hacia afuera a los lados.",
+			"El cantero es de tierra marrón desnuda en un marco de metal azul grisáceo, con un bloque cuadrado en cada esquina."
+		]
+	},
+	"Bank": {
+		"text": [
+			"Un banco sencillo sin respaldo, hecho de una sola losa gruesa de madera marrón dorado sobre dos soportes gruesos y oscuros.",
+			"La veta de la parte superior forma dos grandes remolinos ovalados, uno en cada mitad del asiento.",
+			"Los bordes de la losa son más oscuros, agrietados y rugosos."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Tres barriles de madera muy juntos, con dos macetas verdes de arcilla a su lado.",
+			"Los barriles son marrón rojizo oscuro, cada uno con dos aros gruesos azules alrededor, y sus tapas son de madera dorada, colocadas un poco por debajo del borde.",
+			"Las macetas tienen aproximadamente la mitad de la altura de los barriles.",
+			"Están vacías y un poco agrietadas, con bordes anchos y una banda de cuadrados verde azulado en el centro."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"Un tramo corto de valla pesada de piedra: dos pilares oscuros con un muro bajo entre ellos, y una gran media luna dorada sobre el muro.",
+			"Los pilares son de bloques rugosos azul negruzcos, cada uno sobre una base ancha y rematado con una tapa gruesa y cuadrada de cobre moteado.",
+			"El muro es de la misma piedra oscura, con una cornisa de cobre.",
+			"La media luna tiene las puntas hacia arriba, una contra cada pilar, y su borde interior está cortado en pequeños escalones."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"Una esquina de valla pesada de piedra: tres pilares oscuros dispuestos en forma de L, unidos por dos muros bajos.",
+			"Los pilares son de bloques rugosos azul negruzcos, cada uno sobre una base ancha y rematado con una tapa gruesa y cuadrada de cobre moteado.",
+			"Los muros son de la misma piedra oscura, con una cornisa de cobre.",
+			"Sobre cada muro hay una gran media luna dorada con las puntas hacia arriba, que ocupa el espacio entre dos pilares.",
+			"El borde interior de cada media luna está cortado en pequeños escalones."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"Una fogata dentro de un círculo de piedras, con un gran caldero de hierro colgado encima.",
+			"Las piedras son rugosas y azul grisáceas, y dentro del círculo pequeñas llamas amarillas arden sobre troncos carbonizados, encima de un lecho de brasas naranja brillante.",
+			"Sobre el fuego hay una vara gruesa de madera pálida, sostenida en cada extremo por dos postes cruzados.",
+			"El caldero es redondo y azul negruzco, con su tapa puesta, y cuelga del centro de la vara de un gancho pesado.",
+			"A cada lado cuelga un pequeño balde de agua.",
+			"Una sartén con un mango largo está apoyada contra uno de los postes."
+		]
+	},
+	"Bush": {
+		"text": [
+			"Un arbusto bajo y frondoso en un cantero cuadrado.",
+			"Sus hojas son anchas, puntiagudas y verde oscuro con rayas más claras, y se extienden hacia afuera en círculo.",
+			"Una rama desnuda de color marrón pálido está en el centro y se bifurca en dos.",
+			"Alrededor del arbusto, matas de maleza delgada verde oliva crecen en tierra marrón rojiza.",
+			"El cantero tiene un marco de vigas rugosas de madera, con un bloque de metal azul grisáceo en cada esquina."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Cuatro jaulas vacías de hierro azul oscuro, muy juntas en el suelo.",
+			"Dos son cuadradas, una grande y una pequeña, con marcos gruesos y techos sólidos que están hundidos en el centro.",
+			"Las otras dos son redondas y más angostas, con tapas bajas y puntiagudas.",
+			"Las cuatro tienen barrotes gruesos y verticales, muy juntos, y ninguna tiene puerta.",
+			"El metal está manchado y opaco, y de un azul verdoso pálido en los bordes."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"Un árbol desnudo, negro amarronado, que crece desde la parte superior de una roca grande azul, en un cantero pequeño y cuadrado.",
+			"El árbol tiene un solo tronco grueso y torcido, con ramas más delgadas y sin hojas que se curvan hacia arriba a su alrededor hasta cerca de la mitad de su altura.",
+			"La roca es irregular, con dos puntas romas de piedra en la parte superior y musgo amarillo verdoso en las grietas.",
+			"Tallos grises y espinosos yacen enredados alrededor de la base de la roca.",
+			"El cantero es de tierra marrón en un marco de metal azul grisáceo oxidado."
+		]
+	},
+	"Chest": {
+		"text": [
+			"Un cofre del tesoro de madera con una tapa alta y redondeada, cerrado con llave.",
+			"Está hecho de tablas marrones y reforzado con gruesas bandas de metal azul verdoso.",
+			"Grandes pernos de seis lados sobresalen de las bandas, en las esquinas del cofre y a lo largo de ambos extremos de la tapa.",
+			"Una gran cerradura con un ojo de llave grande y oscuro está en el centro del frente, y un aro redondo de metal cuelga en cada extremo para cargarlo."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"Un cofre del tesoro enorme, de madera y metal, con una tapa alta y redondeada y una gran cara de metal en el frente.",
+			"La base es una caja baja de madera marrón rojiza en un pesado marco de metal azul grisáceo, con dos grandes cerraduras en el frente y dos más atrás.",
+			"La tapa es de la misma madera marrón rojiza, con incrustaciones de ganchos oscuros y angulosos, y dos anchas correas de metal la cruzan.",
+			"Un arco grueso de metal cubre cada extremo de la tapa.",
+			"La cara está en un disco gris redondo en el centro del frente.",
+			"Es un anciano ceñudo con las cejas pobladas, un bigote largo, una barba espesa y ojos naranja brillante."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"Una planta gruesa en forma de jarrón, con una boca ancha y abierta arriba, que crece en un cantero bajo y cuadrado.",
+			"Una sola hoja cubre parte de la boca, sostenida por un tallo curvo en la parte de atrás.",
+			"La hoja es amarillo verdosa con bordes irregulares, y rojo anaranjado vivo por el centro.",
+			"El labio de la boca es grueso, estriado y marrón rojizo, y el interior es liso y verde azulado.",
+			"Debajo de la boca la planta se abulta, verde a los lados y atrás, y blanco cremoso y arrugado al frente.",
+			"Un anillo de hojas largas de azul intenso se extiende alrededor de la base, y algunas sobrepasan el marco de metal azul grisáceo del cantero."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"Un jardín cuadrado de flores, densamente plantado, con una valla de estacas alrededor.",
+			"Racimos de flores violeta vivo crecen en el centro, y tallos altos de flores blancas redondas están entre ellos y se inclinan sobre los costados.",
+			"Hojas verdes anchas cubren casi toda la tierra.",
+			"La valla es de madera marrón, con estacas de altura despareja entre postes gruesos.",
+			"Los postes tienen tapas puntiagudas y están fijados en bloques de piedra azul oscuro."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"Una planta con tallos azules retorcidos y hojas anchas, planas y redondeadas, que crece en un cantero cuadrado.",
+			"Los tallos salen de la tierra en un solo haz grueso, luego se inclinan hacia afuera y se doblan bruscamente en la parte superior.",
+			"Cada uno termina en una sola hoja con un borde ondulado y venas oscuras y ramificadas.",
+			"Las hojas más grandes están arriba, una sobre otra, algunas verde vivo y otras turquesa con manchas moradas.",
+			"Unas pocas hojas pequeñas naranja crecen cerca del suelo.",
+			"El cantero es de tierra marrón desnuda en un marco de metal azul grisáceo oxidado."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"Una esquina de valla de estacas de madera, con tres postes gruesos y dos hileras cortas de estacas que se unen en ángulo recto.",
+			"Los postes son de madera marrón rugosa, un poco más angostos en el centro, con tapas puntiagudas de cuatro lados y bases de piedra azul oscuro.",
+			"Las estacas son puntiagudas y de altura despareja, y un travesaño de madera recorre cada lado de ellas.",
+			"Se apoyan sobre una viga baja de metal azul, manchada de óxido."
+		]
+	},
+	"Crates": {
+		"text": [
+			"Una pila de cuatro cajones grandes, tres en el suelo en distintos ángulos y uno encima de ellos.",
+			"Son todos iguales: cubos de tablas marrón anaranjado en gruesos marcos de metal azul verdoso oscuro.",
+			"Las tablas tienen manchas oscuras, y los marcos están mellados y desgastados hasta quedar pálidos en los bordes."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"Una estatua alta de una figura con capucha, de piedra azul verdosa, de pie detrás de un cuenco de fuego sobre una base redonda y escalonada.",
+			"Dentro de la capucha profunda solo hay oscuridad y dos ojos rosados y delgados.",
+			"La túnica está abierta en el pecho, sobre pliegues de carne con un tinte morado.",
+			"Gruesos tentáculos salen de la espalda de la estatua y se enroscan hacia todos lados, con ventosas oscuras en las puntas.",
+			"El cuenco está sostenido por un pie de piedra que se divide en más tentáculos, y colmillos de piedra rodean su borde.",
+			"Brilla en rosa y naranja por dentro, y llamas amarillas suben desde él hasta el pecho de la estatua.",
+			"Una delgada franja roja de fuego sube junto a la capucha.",
+			"Los escalones de la base están tallados con pequeñas espirales."
+		]
+	},
+	"Fence": {
+		"text": [
+			"Un tramo corto de valla de estacas de madera entre dos postes gruesos.",
+			"Los postes son de madera marrón rugosa, un poco más angostos en el centro, con tapas puntiagudas de cuatro lados y bases de piedra azul oscuro.",
+			"Entre ellos hay cuatro estacas puntiagudas, una más alta que las demás, y un travesaño de madera recorre cada lado de ellas.",
+			"Las estacas se apoyan sobre una viga baja de metal azul, manchada de óxido."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"Una gran fogata abierta dentro de un recinto bajo y cuadrado de piedra.",
+			"En cada esquina hay un pilar grueso de piedra gris pálido, más ancho abajo, con una parte superior plana casi blanca.",
+			"Entre los pilares hay muros bajos de bloques rugosos de piedra, con una viga pesada de hierro oscuro y oxidado a lo largo de la parte superior de cada uno.",
+			"En dos lados opuestos, una vieja rueda de carreta de madera cuelga por fuera de la viga.",
+			"Un fuego amarillo vivo llena el espacio interior, y llamas naranja suben muy por encima de los pilares, con chispas y humo oscuro."
+		]
+	},
+	"Fish": {
+		"text": [
+			"Un pez naranja enorme, colgado por la boca de un poste grueso de madera.",
+			"El pez es casi tan largo como el poste de alto, y cuelga con la cabeza hacia arriba y el vientre hacia el poste.",
+			"Un pequeño gancho de metal lo sostiene por su mandíbula abierta y pálida.",
+			"Tiene forma de tiburón, con una cabeza ancha, escamas naranja y rojas y un vientre blanco cremoso.",
+			"Espinas curvas sobresalen a lo largo del lomo, y una aleta grande sobresale a cada lado.",
+			"El poste es de madera gris con un collar cuadrado de metal azul oscuro cerca de la parte superior, y está sobre una base pesada de piedra azul."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"Una torre alta, angosta y redonda de tablas marrones y colmillos pálidos, con un fuego que arde en la parte superior bajo un techo puntiagudo.",
+			"El techo está hecho de piel naranja con escamas, estirada entre largos colmillos que se curvan hacia afuera en la parte de abajo.",
+			"Debajo, el fuego arde en un ancho cuenco verde azulado, abierto al aire por todos lados, e ilumina la piel.",
+			"Tres collares de metal con púas cortas rodean la torre, uno bajo el cuenco, uno a media altura y uno cerca de la base.",
+			"Un anillo de grandes colmillos curvos apunta hacia arriba desde cada collar, y el anillo superior rodea el fuego.",
+			"Entre los collares, cuerdas con huesos blancos están enrolladas alrededor de las tablas.",
+			"La torre está sobre un montículo de rocas oscuras, y alrededor de ellas sobresalen del suelo, en todos los ángulos, estacas de madera con puntas de hueso."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Cinco grandes flores rosa moradas que crecen en una jardinera baja y cuadrada.",
+			"Sus pétalos son anchos y redondeados, y se oscurecen hacia un pequeño centro verde.",
+			"Hojas verde lima vivo sobresalen debajo de ellas, y algunas pasan por encima del borde.",
+			"La jardinera es un marco de pesadas barras de metal azul grisáceo, abolladas y salpicadas de óxido, con un bloque cuadrado en cada esquina y tierra marrón rojiza en el interior."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"Una fuente de piedra azul grisáceo oscuro, con una pila pequeña elevada sobre un pie grueso encima de un estanque ancho, y cuatro caballitos de mar de piedra pálida en la parte superior.",
+			"Los caballitos de mar están erguidos alrededor del borde de la pila, uno frente a otro, con las colas enroscadas debajo.",
+			"Agua turquesa brillante sale de sus largos hocicos hacia el centro de la pila.",
+			"Desde allí corre por el borde en chorros largos y lisos, hacia abajo, hasta el estanque.",
+			"Enormes hojas de piedra, talladas con venas, están en el suelo alrededor del estanque, todas curvadas hacia el mismo lado."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"Un arco bajo de dos ramas dobladas, con grandes hojas turquesa que cuelgan debajo.",
+			"Las ramas son gruesas, rugosas y marrones, y se inclinan una hacia la otra, se cruzan arriba y terminan en largas puntas curvas, una más alta que la otra.",
+			"Las hojas son anchas y en forma de abanico, con venas oscuras, vetas marrones cerca del tallo y un borde pálido y ondulado.",
+			"Cuelgan en capas irregulares y terminan bien por encima del suelo."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Dos arcos bajos de ramas dobladas, colocados en ángulo recto para formar una esquina, con grandes hojas turquesa que cuelgan debajo.",
+			"Los arcos comparten un poste grueso donde se unen, hecho de dos troncos pegados entre sí.",
+			"Cada arco es un par de ramas marrones rugosas que se cruzan arriba y terminan en puntas afiladas y curvas.",
+			"Las hojas son anchas y en forma de abanico, con venas oscuras, vetas marrones cerca del tallo y un borde pálido y ondulado.",
+			"Cuelgan en capas irregulares y terminan bien por encima del suelo."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"Un arbusto de hoja perenne, alto y delgado, en una maceta pequeña de piedra.",
+			"El arbusto es liso y denso, más ancho un poco por encima de la maceta, y desde allí se estrecha hasta una punta afilada.",
+			"Sus hojas son verde vivo en la punta y azul verdoso más oscuro más abajo.",
+			"La maceta es baja y redonda, de piedra gris agrietada con un borde ancho y pálido."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"Una estatua alta y esbelta de un demonio murciélago, de piedra azul grisácea, con las alas plegadas que forman una falda larga y ancha.",
+			"Tiene dos grandes orejas redondeadas que están paradas, y un rostro romo sin ojos y con una boca abierta con colmillos.",
+			"Los hombros son anchos y la cintura es muy angosta.",
+			"Los brazos están doblados, con las manos en la cintura, y desde allí unos dedos larguísimos bajan casi hasta el suelo.",
+			"Las alas están extendidas entre estos dedos y forman los dos lados de la falda, con garras que se curvan hacia afuera a lo largo del borde inferior.",
+			"Más pliegues de piedra cuelgan por detrás y se arrastran por el suelo.",
+			"Los bordes de las alas y los huecos del cuerpo están manchados de rojo oscuro.",
+			"La estatua está sobre una losa baja de roca, con velas encendidas de distintas alturas a lo largo del frente y los costados."
+		]
+	},
+	"Gate": {
+		"text": [
+			"Una caseta de entrada de piedra: dos torres gruesas y cuadradas, unidas por un tramo corto de muro con un arco angosto y abierto que lo atraviesa.",
+			"La piedra es gris verdosa, en bloques grandes y agrietados, y las torres son más anchas abajo que arriba.",
+			"Un solo techo largo de pizarra azul cubre las torres y el muro, enmarcado por gruesas vigas marrones, y sus faldones se curvan hacia afuera en la parte de abajo.",
+			"Sobre el frente y la parte trasera de cada torre, el techo tiene un pequeño pico, bordeado por dos vigas curvas.",
+			"Unos soportes oscuros y curvos en las torres sostienen los bordes del techo.",
+			"Una reja de hierro con barrotes puntiagudos recorre la parte superior del techo de un extremo a otro, y una reja más corta la cruza sobre cada torre."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"Una planta baja con hojas muy grandes de color dorado pálido, que crece en una maceta cuadrada.",
+			"Las hojas se extienden desde el centro en todas direcciones y se arquean hacia afuera, y sus puntas cuelgan sobre los costados de la maceta.",
+			"Cada una es larga, con un borde irregular de puntas y ganchos.",
+			"Unas ramitas delgadas y sin hojas están en el centro de la planta, algunas negras y otras rojo óxido, y más crecen de la tierra marrón alrededor.",
+			"La maceta es de metal azul grisáceo maltratado, con un bloque cuadrado en cada esquina."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"Una estatua de piedra de un ciervo, sentado sobre una base redonda y escalonada, con un cuenco de fuego entre sus patas delanteras.",
+			"Su cuerpo es de piedra lisa azul verdosa, y su cabeza pequeña está inclinada hacia las llamas.",
+			"Las astas son enormes y doradas, y se curvan hacia arriba y hacia afuera hasta terminar en puntas con púas.",
+			"El ciervo tiene una banda dorada en punta sobre la frente y un ancho collar dorado.",
+			"Cuatro colmillos de piedra rodean el borde del cuenco.",
+			"El fuego del cuenco es amarillo y naranja, y una delgada llama roja sube junto al hocico del ciervo y entre las astas.",
+			"En el lomo del ciervo hay una pintura oscura de un árbol, con ramas y raíces que se enroscan en espirales.",
+			"Los escalones de la base están tallados con remolinos y salpicados de musgo."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"Una torre redonda y gruesa de ladrillo con una chimenea angosta encima, con forma de botella de vino.",
+			"La chimenea es rojo intenso, y se oscurece hasta el negro en la parte de abajo, con un borde de latón y un anillo de escamas de latón justo debajo de su abertura superior.",
+			"Alrededor de la base de la chimenea, la parte superior de la torre es redondeada y está cubierta de placas superpuestas de hierro oscuro.",
+			"Bandas de latón rodean la torre justo debajo de las placas.",
+			"Desde las bandas, ranuras altas y angostas en marcos de latón bajan casi hasta el suelo por todos lados, y brillan en amarillo y naranja.",
+			"Los ladrillos entre ellas son rojo oscuro arriba y azul grisáceo más abajo."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"Un poste de madera grueso y curvo, con un farol que cuelga de un brazo corto de metal.",
+			"El poste es una sola pieza de madera gris amarronada, y su extremo superior aserrado sobresale por un collar de metal azul oscuro.",
+			"El brazo azul verdoso sale de un lado del collar.",
+			"El farol es más ancho abajo que arriba, con vidrio naranja en un marco de metal oscuro.",
+			"La base del poste está fijada en un bloque pesado de metal azul astillado."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"Un poste de madera enorme, casi totalmente cubierto de piedra oscura, con dos largos estandartes rojos que cuelgan cerca de la parte superior.",
+			"La piedra es negro azulada y está agrietada, y consta de tres piezas principales: una tapa cuadrada arriba, un bloque largo que se ensancha hacia abajo y una base gruesa y redondeada.",
+			"Justo debajo de la tapa queda al descubierto un tramo corto de madera, y de él sobresale un travesaño curvo de madera en dos lados opuestos.",
+			"De cada travesaño cuelga un estandarte.",
+			"Los estandartes son angostos, con los extremos bifurcados, y están cubiertos de marcas blancas, afiladas y curvas."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"Una losa gruesa y vertical de arenisca dorada con la parte superior redondeada, en medio de un montón de rocas azules irregulares.",
+			"Un borde de ganchos y espirales tallados sigue la curva de la parte superior.",
+			"En el centro de la losa, un sol negro con rayos ondulados está cortado profundamente en la piedra, y una pequeña luz amarillo anaranjado brilla en su centro.",
+			"Un surco negro y recto va desde el sol hasta las rocas, y la piedra a ambos lados del surco está manchada de naranja óxido.",
+			"Ambas caras de la losa están talladas de la misma manera."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"Un pilar grueso de cuatro lados, de piedra turquesa, con la parte superior en punta y un poco más ancho en la base.",
+			"En cada lado hay un panel alto y hundido con un símbolo azul brillante, formado por círculos enlazados y lazos puntiagudos.",
+			"Debajo de cada símbolo hay una fila de pequeños garabatos oscuros tallados.",
+			"Alrededor de la base del pilar, la tierra marrón y el pavimento están levantados en pliegues empinados, y hay losas rotas en el suelo.",
+			"Una luz turquesa brilla alrededor del pilar, con pequeñas motas brillantes que flotan en ella, y corrientes largas y delgadas de la misma luz suben más allá de la punta hacia el cielo."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"Una estatua de un sapo dorado muy gordo, sentado sobre un pedestal cuadrado de mármol.",
+			"Su boca es ancha, plana y cerrada, sobre una garganta hinchada que sobresale entre las patas delanteras.",
+			"Dos ojos pálidos con pupilas rasgadas miran desde debajo de unas cejas gruesas, y le dan un aspecto malhumorado.",
+			"El oro está cubierto por una red de líneas finas, brillante en la frente y las rodillas y más oscuro debajo, con manchas de deslustre azul verdoso.",
+			"El pedestal son dos losas de mármol gris verdoso con una banda dorada más angosta entre ellas, y el sapo casi llena su parte superior."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"Un hongo turquesa ancho, con forma de cuenco, en una maceta cuadrada, con un grupo de hongos azules pequeños que crece desde el centro.",
+			"Los hongos pequeños tienen sombreros azul vivo moteados, algunos puntiagudos y otros redondeados.",
+			"Están a distintas alturas sobre tallos largos, delgados y curvos, que pasan del azul arriba al blanco y al marrón abajo.",
+			"El interior del cuenco tiene estrías, y es de color verde oliva y marrón oscuro.",
+			"Debajo del cuenco, sombreros turquesa planos con manchas negras se extienden sobre la tierra marrón.",
+			"La maceta es de metal azul grisáceo oxidado, con un bloque cuadrado en cada esquina."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"Un helecho azul oscuro y espinoso en una maceta baja y cuadrada, con una fronda alta que está casi vertical en el centro.",
+			"Otras frondas se extienden alrededor, y las más bajas quedan casi planas y sobrepasan los bordes de la maceta.",
+			"Cada fronda es larga y rígida, con dientes ganchudos a ambos lados, y va del violeta oscuro en la base al azul claro en la punta.",
+			"Tallos espinosos de color gris pálido se enroscan sobre la tierra marrón anaranjada.",
+			"La maceta es un marco de metal azul grisáceo abollado, con un bloque cuadrado en cada esquina."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"Una columna gruesa y cuadrada de piedra verde con adornos dorados, que está sola y sin nada encima.",
+			"Termina en una losa ancha y plana de mármol pálido con motas azules, con una banda dorada angosta y una cornisa de mármol justo debajo.",
+			"El centro de la columna es azul verdoso oscuro, con manchas de verde musgo vivo.",
+			"Cerca de la base, una banda dorada más ancha se inclina hacia afuera entre dos cornisas de mármol gris.",
+			"La columna se levanta sobre una plataforma cuadrada de grandes bloques verde pálido."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"Una tubería de metal corta, recta y muy gruesa, sostenida sobre el suelo por dos troncos.",
+			"El metal es azul y está manchado de óxido, con una placa en punta remachada cerca de cada extremo.",
+			"Cada extremo tiene un ancho collar de latón, cubierto de resaltos y placas encajadas, con un anillo de acero pálido y rayado alrededor de una abertura redonda y negra.",
+			"Los dos troncos rugosos forman una V, juntos abajo, y la tubería descansa entre ellos."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Cuatro tuberías de metal cortas y gruesas unidas en cruz, en posición horizontal y sostenidas sobre el suelo por troncos.",
+			"Las tuberías son de metal azul liso, un poco abollado.",
+			"Cada una termina en un ancho collar de latón remachado, con un anillo de acero azul rayado alrededor de una abertura redonda y negra.",
+			"Cuatro troncos rugosos sostienen la cruz, uno en cada rincón entre las tuberías.",
+			"Los troncos están juntos abajo y se inclinan hacia afuera."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"Una tubería de metal corta y gruesa que dobla en una esquina, sostenida sobre el suelo por dos troncos.",
+			"El metal es azul intenso y está manchado de óxido, con una placa remachada cerca de cada extremo.",
+			"Cada extremo tiene un ancho collar de latón, cubierto de resaltos y placas encajadas, con un anillo de acero azul pálido alrededor de una abertura redonda y oscura.",
+			"Los dos troncos rugosos forman una V, juntos abajo, y la tubería descansa entre ellos."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"Una tubería de metal corta y gruesa que sale recta del suelo y se dobla hacia adelante, con su extremo abierto de cara al frente.",
+			"Sale de un anillo de latón ancho y grueso que está plano sobre el suelo, cubierto de remaches y placas encajadas.",
+			"La tubería es azul intenso, con dos placas remachadas en la parte de atrás y un poco de óxido.",
+			"Un segundo collar de latón, un poco más pequeño que el anillo del suelo, rodea el extremo abierto, con un borde de acero azul pálido y rayado en su interior."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"Tres tuberías de metal cortas y gruesas unidas en una T, en posición horizontal y sostenidas sobre el suelo por troncos.",
+			"Las tuberías son azul verdoso y están un poco abolladas, y la parte recta tiene placas remachadas con bordes oxidados.",
+			"Cada uno de los tres extremos tiene un ancho collar de latón, con un anillo de acero azul desgastado alrededor de una abertura redonda y negra.",
+			"Tres troncos rugosos sostienen las tuberías, juntos abajo y inclinados hacia afuera."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"Una tubería azul corta y gruesa con una gran rueda de válvula roja encima, sostenida sobre el suelo por dos troncos.",
+			"La rueda está plana, es rojo oscuro, con radios gruesos y una perilla brillante de rojo vivo en el centro.",
+			"Debajo de ella la tubería se ensancha, y su metal está arrugado y salpicado de óxido.",
+			"Cada extremo tiene un ancho collar de latón remachado, con un anillo de acero azul pálido alrededor de una abertura redonda y negra.",
+			"Los dos troncos rugosos forman una V, juntos abajo, y la tubería descansa entre ellos."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"Una figura tosca de una bestia de cuatro patas, hecha de huesos y postes de madera, con una pequeña fogata junto a cada pata.",
+			"Las patas son postes marrones, dos a cada lado.",
+			"Cada par se inclina hacia el otro y se cruza arriba, donde lo sujetan bandas de metal, y en los extremos hay clavadas largas púas afiladas de hueso.",
+			"La cabeza está entre los dos pares de patas, un cráneo largo y angosto con cuencas vacías y una mandíbula delgada que cuelga, colocado en un grueso anillo de metal.",
+			"Detrás del anillo, una columna de vértebras grandes se curva hacia el suelo, con espinas delgadas a lo largo.",
+			"Los fuegos arden en cuencos oscuros, cada uno sobre un pequeño pedestal cuadrado de ladrillo gris pálido."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Tres barriles de madera acostados de lado en una pila, dos abajo y uno encima, todos mirando hacia el mismo lado.",
+			"Son marrón rojizo, con nudos y remolinos en la veta, y cada uno tiene dos aros gruesos de metal azul alrededor.",
+			"El extremo delantero de cada barril tiene un borde rugoso de madera pálida, con un disco azul oscuro, brillante y abombado colocado en su interior.",
+			"Los extremos traseros son lisos, de madera oscura."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"Un poste de señales torcido con dos tablas en forma de flecha, que apuntan en ángulo recto una de la otra.",
+			"Las tablas son de madera gris amarronada en marcos de metal verde azulado vivo, con puntas afiladas, y cada una tiene una línea de letras oscuras y rizadas en una escritura desconocida.",
+			"Están fijadas a un collar de metal azul oscuro cerca de la parte superior del poste.",
+			"El poste es una sola pieza gruesa de madera gris amarronada con una leve curva en forma de S, y su base está fijada en un bloque pesado de metal azul astillado."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"Un cráneo grande montado sobre dos postes de madera cruzados, con cuatro pequeñas fogatas alrededor.",
+			"El cráneo es redondo y tiene un pico de tortuga, con cuencas profundas y una mandíbula inferior delgada que cuelga bien abierta.",
+			"Está colocado en un pesado anillo de metal oscuro.",
+			"Del anillo sobresalen púas de madera con puntas de hueso pálido, dos hacia la izquierda y dos hacia la derecha.",
+			"Debajo del anillo los postes marrones se cruzan en una X, y sus puntas de hueso están clavadas en el suelo.",
+			"Una columna de vértebras anchas cuelga por detrás.",
+			"Los fuegos arden altos y anaranjados, en cuencos oscuros sobre pedestales cuadrados de ladrillo gris pálido, uno en cada esquina."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"Una planta espinosa en una maceta baja y cuadrada, con juncos grises y altos en el centro y un anillo de hojas de puntas rojas alrededor.",
+			"Los juncos son rígidos y puntiagudos, algunos erguidos y otros inclinados.",
+			"De ellos salen hojas angostas de borde dentado, grises con manchas anaranjadas.",
+			"Las hojas del anillo de abajo son gruesas e irregulares, gris azuladas en el centro y rojo vivo hacia las puntas, que se curvan hacia abajo.",
+			"Tallos espinosos azul grisáceo se retuercen sobre la tierra marrón y salen por el borde de la maceta, que está hecha de gruesas barras de metal oxidado."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"Una figura alta de piedra con capucha y una túnica larga, con un gran anillo erguido detrás de los hombros y alas que se extienden desde el anillo.",
+			"Bajo la capucha puntiaguda no hay rostro, solo oscuridad y dos ojos verde vivo inclinados.",
+			"La figura tiene hombreras talladas y un gran broche en forma de lágrima con una piedra plateada en el pecho.",
+			"La túnica cuelga recta hasta el suelo, de un dorado verdoso pálido arriba y azul apagado más abajo, con un panel negro por el frente.",
+			"El anillo es del mismo dorado pálido y está abierto en la parte superior, donde sus dos extremos se curvan hacia arriba en púas delgadas.",
+			"A cada lado hay tres alas pequeñas, con hojas largas y curvas en lugar de plumas.",
+			"Un remolino de luz azul brillante flota sobre la capucha, dentro del anillo, y un largo rayo azul sale de él en una dirección."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"Un poste de madera grueso y curvo con un cartel pequeño y en blanco que cuelga de un brazo corto de metal.",
+			"El cartel es plano arriba y puntiagudo abajo, con un panel de madera lisa marrón dorado en un grueso marco de metal verde azulado.",
+			"El brazo sale de un collar de metal azul oscuro cerca de la parte superior del poste.",
+			"El poste es gris amarronado, y su base está fijada en un bloque pesado de metal azul rayado."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"Un tramo corto y recto de baranda baja de piedra entre dos pilares cuadrados.",
+			"Los pilares tienen bases escalonadas y tapas anchas y planas de piedra pálida con motas azules.",
+			"Entre ellos corre un pasamanos grueso, apoyado sobre dos postes cuadrados y lisos con espacio abierto entre ellos.",
+			"Los postes se apoyan sobre una hilera baja de bloques con un tono amarillento.",
+			"El resto de la piedra es una mezcla de gris y verde mar, astillada y manchada."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"Una esquina de baranda baja de piedra, con dos tramos cortos y rectos que se unen en ángulo recto.",
+			"Hay un pilar cuadrado en la esquina y otro en cada extremo, con bases escalonadas y tapas anchas y planas de piedra pálida con motas azules.",
+			"Entre los pilares corren pasamanos gruesos, cada uno apoyado sobre dos postes cuadrados y lisos con espacio abierto entre ellos.",
+			"Los postes se apoyan sobre una hilera baja de bloques con un tono amarillento.",
+			"El resto de la piedra es una mezcla de gris y verde mar, astillada y manchada."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"Un ave azul grande con alas como las de un murciélago, agachada sobre sus huevos en un nido encima de una roca grande.",
+			"El nido es ancho y poco profundo, y está hecho de ramitas marrones, y la roca debajo es gris verdosa y tiene musgo, con rocas más pequeñas alrededor.",
+			"El cuerpo del ave está cubierto de plumas azul intenso y desordenadas, y una cola larga con mechones sobresale por detrás.",
+			"Tiene la cabeza estirada hacia adelante y baja, con ojos azul vivo y un pico ganchudo de gris pálido, abierto para mostrar una boca roja.",
+			"Las alas son de piel azul pálido con bordes violetas, y se arquean hacia ambos lados y cuelgan más allá del borde del nido.",
+			"Tres huevos moteados de azul pálido están junto a sus patas con garras."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"Un cono alto y rugoso de tierra marrón, lleno de agujeros negros y redondos, del que sale una tubería azul gruesa.",
+			"Los costados del cono tienen surcos profundos, y se estrecha en varios picos irregulares.",
+			"Un anillo de metal azul rodea la base, con cuatro soportes pesados, marcados con signos oscuros y rizados.",
+			"La tubería sale en la parte baja de un lado y se dobla hacia abajo, hacia la tierra, con collares de latón alrededor y una rueda de válvula rojo vivo encima.",
+			"El suelo alrededor del cono es barro oscuro."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"Una tumba pequeña y cuadrada de piedra oscura, con un techo azul alto y puntiagudo y agujas de cobre.",
+			"El techo está cubierto de escamas grandes y redondeadas, y una larga aguja de cobre está en su parte superior.",
+			"Cuatro agujas más cortas, rodeadas de espinas, están alrededor del techo, en las esquinas de las paredes.",
+			"Entre las dos delanteras, una bestia de piedra gris con cuernos, hocico puntiagudo y alas de murciélago extendidas está agachada sobre la pared.",
+			"En el centro de cada pared hay una puerta de piedra cerrada, en un arco apuntado de color marrón cobrizo.",
+			"Largos estandartes de rojo vivo cuelgan a ambos lados de las puertas delantera y trasera.",
+			"Escalones cuadrados de piedra oscura bajan hasta el suelo por todos los lados."
+		]
+	},
+	"Tower": {
+		"text": [
+			"Una torre cuadrada, baja y gruesa, de piedra gris verdosa, igual por los cuatro lados, con un techo de pizarra azul.",
+			"Las paredes son de bloques grandes y agrietados, sin puertas ni ventanas, y se inclinan hacia adentro en la parte superior.",
+			"El techo tiene dos cumbreras que se cruzan en el centro, así que hay un pequeño pico sobre cada pared.",
+			"Gruesas vigas marrones bordean cada pico, y se curvan hacia abajo y hacia afuera hasta las esquinas, donde soportes oscuros y curvos las sostienen.",
+			"Rejas de hierro con barrotes puntiagudos recorren las dos cumbreras y se cruzan en el centro."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"Un ancho tablón de anuncios de madera, elevado sobre dos postes gruesos, con una hilera de púas rojas en la parte superior y estandartes rojos a cada lado.",
+			"El tablón es de tablas marrones en un marco de metal oscuro, y tiene papeles rotos clavados, algunos cubiertos de líneas garabateadas y uno pequeño con un dibujo tosco en tinta negra.",
+			"Las púas son cinco triángulos de madera roja bordeados de metal oscuro, con la más alta en el centro.",
+			"Los estandartes cuelgan de dos varas de madera, que se inclinan hacia arriba y hacia afuera desde los costados del tablón y tienen puntas de lanza de acero en los extremos.",
+			"Debajo de los papeles hay una repisa gruesa de madera, y los postes están debajo de ella.",
+			"La parte de atrás se ve igual, con los papeles incluidos."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un paraguas mecánico gigante de tela morada y latón, erguido en un grueso soporte de metal azul.",
+			{
+				"storm=no": "El paraguas está cerrado y forma un cono alto y angosto.",
+				"storm=yes": "El paraguas está bien abierto y forma una cúpula morada y ancha, mucho más ancha que el soporte."
+			},
+			{
+				"storm=no": "Pesadas varillas de latón articuladas están plegadas hacia abajo por fuera de la tela, que se abulta en pliegues morados en la parte de abajo.",
+				"storm=yes": "Pesadas varillas de latón articuladas bajan por fuera de la tela desde arriba, y sus puntas delgadas y ganchudas sobrepasan el borde en punta."
+			},
+			"Bajo la tela, un mástil corto de latón baja hasta el soporte, un cilindro liso de azul intenso con un collar de latón arriba y un borde de latón abajo."
+		]
+	},
+	"Wall": {
+		"text": [
+			"Un tramo corto de muro de piedra grueso y alto, con su propio techo angosto en la parte superior.",
+			"El muro está construido con bloques grandes, agrietados y gris verdosos, con un pilar más grueso en cada extremo que se ensancha hacia el suelo.",
+			"El techo es de pizarra azul enmarcada en pesadas vigas marrones, y desciende hacia ambos lados, curvándose hacia afuera más allá del muro en la parte de abajo.",
+			"Soportes oscuros y curvos en los pilares sostienen los bordes del techo.",
+			"Una reja de hierro con barrotes puntiagudos recorre la parte superior del techo."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"Una esquina de muro de piedra grueso y alto, con un techo angosto en la parte superior que gira junto con él.",
+			"El muro está construido con bloques grandes, agrietados y gris verdosos, y es más ancho abajo que arriba.",
+			"En el lado exterior de la esquina, la parte central del muro está un poco más hacia adentro.",
+			"El techo es de pizarra azul enmarcada en pesadas vigas marrones, y sus faldones se curvan hacia afuera más allá del muro en la parte de abajo.",
+			"Soportes oscuros y curvos en el muro sostienen los bordes del techo.",
+			"Una reja de hierro con barrotes puntiagudos recorre la parte superior del techo y gira en ángulo recto."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Tres barriles de madera muy juntos, abiertos por arriba y casi llenos de agua.",
+			"El agua es de un turquesa vivo, con pequeños anillos por toda la superficie.",
+			"Los barriles son de color marrón oscuro, con nudos y remolinos en la veta, y sus bordes gruesos son pálidos y astillados.",
+			"Cada uno tiene dos aros pesados de metal azul abollado alrededor."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"Un templo redondo y abierto, de piedra pálida y cubierta de musgo, con una poza de un azul vivo en su techo y otra en el suelo, debajo.",
+			"La poza del techo tiene una baranda baja de piedra alrededor, y fuera de la baranda el techo desciende en escalones anchos y circulares.",
+			"Una luz blanca gira a través del agua.",
+			"Un círculo de columnas sostiene el techo; son de piedra gris sin pintar arriba y están pintadas de azul intenso abajo.",
+			"No hay paredes entre las columnas.",
+			"La poza inferior llena el centro del suelo y brilla con el mismo azul claro.",
+			"Más escalones circulares, verdes de musgo, bajan hasta el suelo."
+		]
+	},
+	"Well": {
+		"text": [
+			"Un pozo redondo de piedra bajo un techo rojo empinado, con plantas que crecen alrededor.",
+			"Dos troncos gruesos y torcidos, uno a cada lado del pozo, sostienen el techo.",
+			"El techo tiene tejas rojas gruesas y desiguales, veteadas de musgo amarillo verdoso, y una viga larga a lo largo de la parte superior que se curva hacia arriba hasta terminar en punta en ambos extremos.",
+			"Una linterna con vidrio naranja brillante cuelga de una viga corta en un extremo del techo.",
+			"Entre los troncos hay un rodillo de madera con una manivela de cuatro brazos, y una soga cuelga de él hacia el interior del pozo.",
+			"El pozo está construido de piedra azul, con dos aros de madera alrededor.",
+			"Enredaderas frondosas cuelgan sobre su borde y crecen helechos alrededor de la base, sobre un suelo redondo de adoquines azules."
+		]
+	}
+}

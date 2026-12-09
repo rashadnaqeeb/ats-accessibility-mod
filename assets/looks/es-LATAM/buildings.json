@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Un castillo pequeño de piedra gris azulada, con una torre alta en el centro de la parte trasera y una más baja en cada esquina delantera.",
+			"Las tres torres tienen techos azules empinados y puntiagudos, con tejas redondeadas y una aguja delgada de cobre en la punta.",
+			"Una hilera de púas de cobre rodea la parte inferior de cada techo, con una púa más alta y con ganchos en cada esquina.",
+			"Cada torre delantera tiene un vitral apuntado de casi dos pisos de altura, de color rojo vivo, con líneas negras que se ramifican por él.",
+			"Entre estas torres, anchos escalones de piedra suben desde tres lados hasta una puerta doble angosta de color rojo oscuro, en un marco ondulado de cobre.",
+			"Sobre la puerta hay un relieve tallado de un murciélago de color gris plateado, inclinado hacia adelante con las alas levantadas y las orejas largas erguidas.",
+			"En la parte trasera, un techo azul con borde de cobre baja a cada lado de la torre alta, sobre un par de ventanas rojas pequeñas."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Un cobertizo largo de madera sobre postes cortos y gruesos, con techo plano, y dos tanques grandes y redondos de metal azul en su extremo derecho.",
+			"Los tanques tienen bandas de latón y tienen más o menos la altura del cobertizo.",
+			"Encima del tanque trasero hay un embudo ancho y abierto con agua de color azul vivo.",
+			"Desde la parte superior del tanque delantero, una tubería gruesa se dobla hasta el techo del cobertizo.",
+			"El techo es de tablas, y a lo largo de su borde trasero hay dos estanques redondos de agua azul brillante, cubiertos por barras curvas de metal.",
+			"Las paredes son de tablones amarillos con una franja verde en la parte inferior.",
+			"En el extremo izquierdo del frente, una escalera corta de madera sube a un pequeño porche y a una puerta roja, bajo un techo rojo inclinado.",
+			"A la derecha del porche, dos tuberías azules salen de la pared y se doblan hacia el suelo, junto a dos barriles de agua azul y unos frascos verdes.",
+			"En la pared trasera hay un tubo de vidrio azul, un pequeño motor de latón y azul, y una gran rueda de válvula roja."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio blanco, bajo y rectangular, con techo morado y una tubería azul muy gruesa que va desde la parte superior del techo hasta un tanque de metal a la derecha.",
+			"El techo sube con suavidad desde los cuatro lados hasta una pequeña parte superior plana, con una cúpula de latón brillante encima.",
+			{
+				"working=yes": "Sale vapor blanco a presión junto a la base de la cúpula."
+			},
+			"La tubería sale junto a la cúpula, pasa de lado por una rueda de válvula roja y se dobla recta hacia abajo hasta el tanque.",
+			"El tanque es un barril redondo de metal azul opaco, acostado de lado, decorado con caras de rana de latón que tienen ojos de color azul vivo y bocas anchas.",
+			{
+				"working=yes": "Sale vapor blanco a presión de una tubería doblada en el extremo delantero del tanque."
+			},
+			"Tubos azul oscuro unidos con latón rodean todo el borde del techo.",
+			"Las paredes tienen un patrón verde azulado pálido en la parte superior, y costillas de latón en las esquinas que se curvan hacia afuera en la parte inferior.",
+			"La puerta delantera es un arco apuntado angosto, con dos cilindros de vidrio llenos de agua de color azul vivo en la pared a su lado.",
+			"En la parte trasera hay dos ventanas angostas y oscuras con marco de latón."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Un templo de piedra alto y redondo, en parte en ruinas, con un anillo de pilares gruesos en la parte inferior, dos pisos redondos encima y una cúpula rota en lo alto.",
+			"La piedra está cubierta de musgo y es de color verde azulado, con bandas y bordes de cobre deslustrado.",
+			"Los pilares se apoyan sobre un piso amplio y redondo de losas pálidas, con incrustaciones de líneas curvas de cobre.",
+			"Sostienen el piso inferior, un ancho anillo de pared.",
+			"El piso superior es más angosto, con unas pocas ventanas apuntadas enmarcadas en cobre, y costillas curvas de piedra se inclinan hacia él desde lo alto de la pared inferior.",
+			"Más costillas de piedra se curvan hacia arriba alrededor de la cúpula y se detienen antes de unirse en la cima.",
+			"Entre ellas solo quedan manchones irregulares del ladrillo verde pálido de la cúpula.",
+			"En la parte trasera, una losa de piedra color arena está en una abertura de la cúpula, y muestra un sol negro con rayos ondulados y un centro anaranjado brillante."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio blanco con los extremos redondeados y techo morado, y una tubería azul muy gruesa que sale de la parte superior y se dobla hacia el suelo en el frente.",
+			"El techo sube en capas suaves y redondeadas, cada una más pequeña que la de abajo, hasta una pequeña parte superior plana.",
+			"Alrededor de la parte inferior del techo hay un borde ancho de latón y turquesa pálido, con trozos de tubo azul oscuro dentro.",
+			"En la parte superior plana, una cúpula de latón se asienta sobre una base redonda azul.",
+			{
+				"working=yes": "Sale humo gris de la parte superior de la cúpula."
+			},
+			"La tubería sale junto a la cúpula y se curva sobre el borde, con una rueda de válvula roja en el tramo que baja por la pared.",
+			"Costillas de latón se apoyan contra las paredes blancas y se curvan hacia afuera en la parte inferior.",
+			"La entrada del frente es un arco apuntado angosto, con tela morada oscura colgada encima y un letrero de madera a su lado.",
+			"Alrededor de la entrada hay un barril de agua azul brillante, frascos azules redondos y un cajón con una canasta de hongos pálidos encima.",
+			"En la pared trasera, dos cilindros azules con tapas de latón están uno sobre otro, con una gema azul redonda debajo.",
+			{
+				"working=yes": "Un chorro de vapor blanco sale junto a la gema en la pared trasera."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller con paredes blancas y un techo redondeado hecho en su mayor parte de vitral.",
+			"El vidrio se curva hacia abajo en la parte trasera y en ambos extremos, en paneles abombados con un patrón azul, violeta y verde lima, sostenidos por una cuadrícula de latón.",
+			"En el frente, el techo termina en una pared blanca plana con un pequeño panel de vidrio azul en el centro.",
+			"La parte más alta es plana y oscura, y sobre ella hay una cúpula de latón y un cilindro de vidrio más alto, lleno de agua de color azul vivo, con una tapa puntiaguda de latón.",
+			{
+				"working=yes": "Sale humo gris de la cúpula, y salen bocanadas de vapor blanco en la base del cilindro de vidrio."
+			},
+			"Tubos azules rodean el borde inferior del techo, y costillas de latón a lo largo de las paredes se curvan hacia afuera en la parte inferior.",
+			{
+				"storm=no": "Sobre la entrada apuntada del frente, un toldo morado está plegado sobre sus brazos articulados de latón, con cajones apilados y un barril de agua azul brillante debajo.",
+				"storm=yes": "Sobre la entrada apuntada del frente, un toldo morado se extiende hacia afuera sobre sus brazos articulados de latón, y cubre unos cajones apilados y un barril de agua."
+			},
+			"En el extremo derecho de la pared delantera, una tubería baja desde el techo hasta una caldera azul gruesa y vertical con una gema azul redonda.",
+			{
+				"working=yes": "Sale vapor blanco a presión junto a la caldera."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casita de piedra blanca en tres partes: una terraza de tablas a la izquierda, una habitación de techo plano en el medio y una parte más alta con un techo azul empinado a la derecha.",
+			"En la terraza hay un horno de pan con cúpula, de ladrillo gris azulado, con brasas al rojo vivo en su abertura y una chimenea corta de piedra con una tapa de arcilla anaranjada.",
+			"Junto al horno, una puerta roja da a la habitación del medio.",
+			"Un corto tramo de escalones de piedra sube hasta el frente de la terraza, y un letrero de madera con forma de escudo cuelga a su lado de un soporte largo.",
+			"El techo plano de la habitación del medio está lleno de sacos, cajones y troncos partidos, y entre ellos hay una chimenea gruesa de metal azul.",
+			{
+				"working=yes": "Sale humo gris de la chimenea de metal y de la chimenea del horno."
+			},
+			"El techo empinado está cubierto de pizarras con musgo y se curva hacia afuera en la parte inferior, con vigas gruesas y curvas a lo largo de ambos bordes.",
+			{
+				"working=no": "Las paredes de piedra blanca tienen ventanas apuntadas con vidrio de color ámbar y barras oscuras que se ramifican.",
+				"working=yes": "Sale luz anaranjada de las ventanas apuntadas en las paredes de piedra blanca."
+			},
+			"Toda la casita se apoya sobre arcos bajos de piedra oscura."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una torre alta y angosta de piedra gris azulada oscura con bordes de cobre, con dos alas más bajas, una en el frente y otra en el costado.",
+			"El techo de la torre es ancho en la parte inferior y sube de forma empinada hasta una punta larga y delgada.",
+			"Está cubierto de tejas azul intenso con los extremos redondeados, y los bordes de cobre en sus cuatro esquinas se curvan hacia arriba en forma de ganchos.",
+			"Púas afiladas de cobre están en las esquinas de las alas, y las ventanas angostas y apuntadas son de color rojo vivo.",
+			{
+				"level=0,1": "El ala delantera tiene un pequeño techo azul propio, con un arco apuntado de cobre en el frente.",
+				"level=2": "El ala delantera tiene un pequeño techo azul propio, con púas de hierro negro a lo largo de la parte superior y un arco apuntado de cobre en el frente."
+			},
+			"Debajo de ese arco está la entrada, un par de puertas rojo oscuro en un marco de cobre ondulado y apuntado.",
+			{
+				"level=2": "Largos estandartes de color rojo vivo con los extremos puntiagudos cuelgan a ambos lados de las puertas."
+			},
+			{
+				"level=0": "Sobre el techo plano del ala lateral hay una caldera gruesa de cobre.",
+				"level=1,2": "Sobre el techo plano del ala lateral hay una caldera gruesa de cobre, con una tubería más delgada que sube desde ella hasta una tapa puntiaguda."
+			},
+			{
+				"level=0": "En la esquina entre las dos alas hay un horno bajo y redondo de cobre, con fuego anaranjado que se ve por sus rendijas y una tapa oscura con un patrón de medias lunas.",
+				"level=1,2": "En la esquina entre las dos alas hay un horno redondo de cobre con fuego anaranjado que se ve por sus rendijas, y de él sube una chimenea gruesa de cobre, pasando junto al borde inferior del techo de la torre, hasta un borde con forma de estrella de cuatro puntas."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio blanco con las esquinas redondeadas, de dos pisos de altura a la izquierda y de un piso de altura a la derecha.",
+			"La parte alta tiene un techo morado bajo e inclinado.",
+			"Sobre este techo hay tres cosas: un cilindro de vidrio azul brillante con una tapa puntiaguda de latón, una pequeña cúpula de latón y una tubería azul corta doblada en forma de arco.",
+			"La parte baja tiene un techo redondeado de vitral, con paneles azules, violeta y verde vivo en un marco de latón.",
+			{
+				"storm=no": "Sobre el techo de vidrio, un toldo de tela morada cuelga a medio plegar sobre varillas de latón.",
+				"storm=yes": "Sobre el techo de vidrio, un toldo de tela morada está totalmente abierto sobre varillas de latón."
+			},
+			"Un canalón de latón con tuberías azules dentro rodea la parte superior de cada piso.",
+			{
+				"storm=no": "A lo largo del frente, a nivel del suelo, hay una hilera de entradas, con un toldo morado encima, plegado contra la pared sobre brazos doblados de latón.",
+				"storm=yes": "A lo largo del frente, a nivel del suelo, hay una hilera de entradas, bajo un toldo morado que se extiende hacia afuera sobre brazos de latón."
+			},
+			"Tuberías azules gruesas están apiladas contra la pared del extremo izquierdo, y dos tubos de vidrio azul brillante están montados en la del derecho."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Un castillo pequeño y angosto de piedra gris azulada oscura, con una planta baja cuadrada y dos torres cuadradas encima, una mucho más alta que la otra.",
+			"La torre alta está en la esquina trasera, y la baja en la esquina delantera, en diagonal a ella.",
+			"Cada torre tiene un techo empinado y puntiagudo de escamas azules, con una larga púa de cobre en la punta y otra en cada esquina.",
+			"La torre alta tiene una ventana larga y apuntada de vidrio rojo oscuro en cada una de sus dos paredes exteriores, y la baja tiene ventanas más pequeñas de color rojo vivo, todas con marco de cobre.",
+			"A cada lado de la torre baja, un pequeño techo azul baja hasta una aguja de cobre cubierta de espinas.",
+			"Debajo de estos techos, las dos paredes delanteras de la planta baja están abiertas, cada una con una hilera de arcos bajos de piedra.",
+			"Bajo la torre baja, una gárgola de piedra con cuernos y alas de murciélago se asoma desde la esquina.",
+			"Estandartes rojos angostos cuelgan debajo de la gárgola y bajo las dos agujas con espinas."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa pequeña de madera con un techo verde redondeado, y una terraza abierta a la derecha con dos grandes calderos encima.",
+			"Una franja ancha de piedra verde pálido recorre la parte superior del techo, tallada con círculos y rombos finos.",
+			"Debajo, el techo está cubierto de tejas de color verde vivo con forma de hoja, y un fleco de las mismas tejas cuelga sobre las paredes.",
+			"En el centro de la vertiente delantera hay una red de raíces marrones retorcidas con óvalos azules brillantes engastados.",
+			"En el extremo izquierdo, una chimenea de metal azul con una tapa puntiaguda sale de la parte trasera del techo.",
+			{
+				"working=yes": "Sale humo gris de la chimenea."
+			},
+			"Las paredes son de madera gris azulada entre troncos de árbol torcidos, y los troncos delanteros tienen bolas de vidrio azul.",
+			{
+				"working=no": "Las ventanas pequeñas y apuntadas tienen vidrio azul con dibujos y un poco de anaranjado.",
+				"working=yes": "Sale una luz turquesa brillante de las ventanas pequeñas y apuntadas."
+			},
+			"La puerta delantera es un pequeño arco apuntado con barras pálidas, en un pequeño porche propio.",
+			"Los calderos de la terraza son de metal oscuro con tapas, y su mitad inferior brilla en rojo opaco.",
+			"La casa y la terraza comparten una base de piedra tallada con enredaderas entrelazadas."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una casa pequeña y cuadrada de madera con un techo grueso y redondeado y un tocón de árbol muy ancho encima.",
+			"El tocón es pálido, con el borde irregular y sus anillos de crecimiento a la vista por dentro, y lo rodean rocas con musgo y plantas con hojas.",
+			{
+				"level=1,2": "Haces de troncos cortados, atados con bandas de metal, se apoyan contra el tocón en dos lados."
+			},
+			"Debajo del tocón, el techo se ensancha en capas irregulares de tejas de madera, de color naranja oxidado arriba y gris pardo pálido abajo.",
+			{
+				"level=1,2": "En el frente del techo hay una pequeña ventana de buhardilla con la parte superior redondeada, oscura por dentro, bajo un grueso arco de madera."
+			},
+			{
+				"level=0": "Enormes troncos rojizos con los extremos muy puntiagudos están a lo largo de los bordes delantero y trasero del techo, y en el delantero hay tallado un pequeño semicírculo con rayos cortos.",
+				"level=1,2": "Enormes troncos rojizos con los extremos muy puntiagudos, atados con metal azul, están a lo largo de los bordes delantero y trasero del techo, y en el delantero hay tallado un pequeño semicírculo con rayos cortos."
+			},
+			"Cuatro troncos de árbol enteros sostienen las esquinas de la casa, con muñones puntiagudos de ramas rotas y raíces que se extienden por el suelo.",
+			"Las paredes entre ellos son de tablones gris pardo, con tiras de madera entretejidas en zigzag debajo.",
+			"La puerta delantera es baja y redonda, hecha de tablas verde azuladas con un borde grueso de madera.",
+			{
+				"level=2": "Sobre la puerta cuelga un toldo de tela anaranjada con espirales amarillas y rombos azules, y junto a la puerta hay un barril de agua azul brillante, una vasija de arcilla y un hacha."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de madera de dos pisos, sencilla y desgastada por el tiempo, con un balcón en un costado.",
+			"En el frente, un techo largo e inclinado va desde la parte alta de la casa casi hasta la puerta, cubierto de tejas desiguales de color verde azulado y beige desteñidos.",
+			{
+				"livedin=no": "Una ventana pequeña con su propio techo puntiagudo sobresale de la pendiente, y hay más ventanas pequeñas alrededor de la casa, todas con vidrio de color ámbar.",
+				"livedin=yes": "Una ventana pequeña con su propio techo puntiagudo sobresale de la pendiente, y hay más ventanas pequeñas alrededor de la casa, todas con luz anaranjada que sale de ellas."
+			},
+			"Detrás de la pendiente, la parte alta de la casa es casi plana y está cubierta de tablas, y en un extremo hay una chimenea gruesa de metal gris azulado con un borde ancho.",
+			"Las paredes son de tablones verticales gris pardo entre vigas pesadas, con una puerta roja cuadrada en el frente.",
+			"El balcón se apoya sobre postes gruesos, a la altura del piso superior.",
+			"Una segunda puerta roja da a él, bajo un pequeño toldo con un patrón en zigzag, y debajo se guardan cajones y frascos verdes."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Una carreta grande de madera con un techo redondeado, estacionada entre cuatro grupos de estacas afiladas.",
+			"El techo es de tablones rojo vivo, y los lados de abajo son azul oscuro, pintados con cintas blancas que se enroscan unas con otras.",
+			"Una tela verde azulado cubre el centro del techo, y un banderín verde y puntiagudo cuelga de ella por cada lado.",
+			"La carreta tiene un borde bajo de tablas amarillentas y cuatro ruedas grandes con rayos.",
+			"En un extremo, unos escalones suben a una puerta redonda de madera, y un farol de hierro brilla en naranja sobre una viga encima de ellos.",
+			"Junto a uno de los lados largos hay una jaula alta de barras de hierro negro, con la puerta abierta y nada dentro.",
+			"Las estacas son postes gruesos con puntas pálidas y collares de metal con púas, y hay un grupo junto a cada esquina de la carreta.",
+			"Entre las estacas y la carreta hay cajones, un saco, una tina de agua azul brillante y un cofre del tesoro cerrado."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Una mata espesa de pasto alto y silvestre.",
+			"Las hojas son anchas, puntiagudas y ligeramente curvas, de color verde oscuro en la base y verde claro en las puntas.",
+			"Crecen tan juntas que no se ve tierra entre ellas, y se inclinan en todas direcciones, con las más altas erguidas en el centro."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"Una forja de piedra negra con bordes dorados, con forma de L, con un ala a lo largo de la parte trasera y otra que sale hacia el frente a la derecha.",
+			"Una torre gruesa de ocho lados está sobre el ala delantera, y una llama alta de color amarillo y naranja sube desde su parte superior abierta.",
+			"Ranuras largas y angostas en los lados de la torre brillan en amarillo, y alrededor de la base de la torre el techo es una rejilla negra con fuego que brilla a través de ella.",
+			"En el frente de esta ala, unos escalones suben a una entrada ancha iluminada con luz anaranjada.",
+			"Sobre la entrada hay una gran cabeza de dragón, con ojos angostos anaranjados, un hocico plateado que apunta hacia abajo y un abanico de placas doradas que se extiende hacia atrás desde la frente.",
+			"El ala trasera tiene un techo redondeado de tejas gruesas gris oscuro, con una hilera de ranuras brillantes.",
+			"Detrás de la torre, una chimenea rojo oscuro sube desde este techo, más angosta hacia arriba, con placas doradas alrededor del cuello, y una tubería gruesa y negra recorre el techo a su lado.",
+			"Pequeñas ventanas con marcos dorados brillan en anaranjado en las paredes."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Una criatura enorme y pesada con el cuerpo de un oso y un pico corto y oscuro, de pie sobre las patas traseras en un pequeño corral.",
+			"Su pelaje liso es blanco en la cabeza y los hombros y azul claro en las patas, con una amplia mancha amarillo dorado por el vientre.",
+			"La cabeza es redonda, con un pequeño mechón arriba, orejas pequeñas y redondas, y un mechón oscuro y puntiagudo que cuelga junto a cada mejilla.",
+			"Tiene ojos grandes, oscuros y suaves, con un poco de amarillo entre ellos y el pico.",
+			"Sus brazos son largos y gruesos, con garras oscuras en las patas, y sus piernas son cortas.",
+			"Solo las esquinas del corral tienen cerca, con barandas bajas entre postes gruesos de madera tallada.",
+			"En una esquina hay un comedero de madera lleno de hojas verdes grandes y ramas, y en otra hay un bebedero con agua azul brillante y una olla redonda."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio de dos pisos con un techo rojo empinado, una torre de vigilancia cuadrada que sube a través del techo y una plataforma de madera elevada a lo largo de un costado.",
+			"Las paredes inferiores son de piedra blanca, y las superiores son de tablones amarillos entre vigas pesadas.",
+			"En lo alto de la torre hay una plataforma abierta con una baranda.",
+			"En el frente, bajo el pico del techo, un escudo redondo de metal oscuro cuelga entre dos banderines rojos angostos.",
+			"Debajo del escudo, unos escalones anchos suben a un porche abierto lleno de botellas azules redondas con tapones de corcho.",
+			"La plataforma se apoya en postes, a la altura del piso superior, y debajo se guardan muchas más botellas, junto a dos tanques azules altos.",
+			{
+				"working=yes": "Salen bocanadas de vapor blanco en la parte inferior de los tanques."
+			},
+			"Una escalera tosca va del suelo a la plataforma, y otra de la plataforma a lo alto de la torre.",
+			{
+				"level=0": "Un cajón de madera y unas pocas botellas están sobre la plataforma.",
+				"level=1": "Sobre la plataforma, un arma pesada con largos cañones verde azulados y una manguera está apoyada sobre un cajón, con unas pocas botellas alrededor.",
+				"level=2": "Sobre la plataforma, un arma pesada con largos cañones verde azulados y una manguera está apoyada sobre un cajón, junto a un gran cofre de madera con bandas de hierro."
+			},
+			"En el lado opuesto del edificio, una tubería azul gruesa con collares de latón y una rueda de válvula roja recorre la pared.",
+			{
+				"working=no": "Debajo de la tubería hay dos ventanas angostas y apuntadas de vidrio de color ámbar.",
+				"working=yes": "Debajo de la tubería sale luz anaranjada de dos ventanas angostas y apuntadas."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa pequeña de piedra blanca con un techo azul empinado, y un caldero enorme a la izquierda, con el borde casi a la altura de la parte superior de las paredes.",
+			"El caldero es de metal oscuro, brilla en rojo opaco en la parte inferior y está lleno de un líquido azul vivo que burbujea.",
+			{
+				"working=yes": "Sube un vapor fino del líquido del caldero."
+			},
+			"Bajo el caldero hay una fragua redonda de hierro, con luz roja que se ve a través de sus rejillas y una tubería azul que va desde su parte trasera hasta el suelo.",
+			{
+				"working=yes": "Sale vapor blanco a presión de la tubería detrás de la fragua."
+			},
+			"Una tubería azul más gruesa sale de la parte trasera del techo y se dobla hasta la parte trasera del caldero, con una rueda de válvula roja cerca de su extremo.",
+			"El techo está cubierto de pizarras con musgo y se curva hacia afuera en la parte inferior, con vigas gruesas y curvas a lo largo de ambos bordes.",
+			"Sobre la parte alta del techo hay un enorme tronco ahuecado, bajo en el extremo del caldero y curvado hacia arriba en el otro, donde lo sostiene un poste de madera.",
+			"En el frente, unos escalones de piedra con costados lisos y curvos suben a una puerta roja, y a su izquierda hay tres barriles y una olla verde.",
+			{
+				"working=no": "En las paredes trasera y derecha hay ventanas apuntadas con vidrio de color ámbar.",
+				"working=yes": "Sale luz anaranjada de las ventanas apuntadas de las paredes trasera y derecha."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casita de piedra baja y rectangular con un techo plano de tablas, y una torre corta unida a su parte trasera, con un gran horno de ladrillo con cúpula encima.",
+			"El horno está construido con ladrillos gris azulados, y una chimenea alta de piedra con una tapa gruesa de arcilla anaranjada sube desde lo alto de la cúpula.",
+			{
+				"working=yes": "Sube un humo gris fino de la tapa de arcilla."
+			},
+			"La torre bajo el horno es de piedra blanca y madera, con muchos lados planos y una rueda de válvula roja en la parte trasera.",
+			"Una tubería azul gruesa sale del frente del horno, cruza el techo de la casita y se dobla hacia abajo a través de las tablas, con otra rueda de válvula roja encima.",
+			"La casita tiene paredes de piedra blanca y gruesos postes de madera.",
+			"En el frente hay una puerta roja, bajo un pequeño toldo de tela de color crema, amarillo y verde.",
+			{
+				"working=no": "El frente y la parte trasera tienen cada uno una ventana alta y apuntada con vidrio de color ámbar y barras oscuras y curvas.",
+				"working=yes": "Sale luz anaranjada de una ventana alta y apuntada en el frente y de otra en la parte trasera."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Un patio cuadrado de piedra con una baranda baja de piedra alrededor, una entrada en el frente y una cabaña pequeña con un techo empinado en la esquina trasera derecha.",
+			"La entrada son dos pilares, pintados de azul en la parte inferior, que sostienen un largo abrevadero de piedra lleno de agua de color azul vivo.",
+			"La cabaña tiene paredes de piedra oscura y un arco abierto que da a la entrada.",
+			"Sobre el arco, una cabeza de rana tallada en piedra verde pálido se asoma desde el frente del techo, con párpados pesados y la boca ancha abierta.",
+			"Detrás de la rana, el techo está cubierto de tejas azul intenso con musgo verde amarillento encima, y un canal angosto de agua azul recorre la parte más alta.",
+			"Un toldo de tela anaranjada y azul cielo, con un patrón de espirales, se extiende sobre el patio desde el lado izquierdo de la cabaña.",
+			"Sobre las losas verdosas del patio hay un enorme bloque de piedra gris con un pico encima, y unos bultos oscuros y lisos sobre tablones de madera."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Un edificio pequeño de piedra gris azulada oscura con un techo azul empinado y una hilera de pilares en el frente abierto.",
+			"El techo está cubierto de grandes tejas azul intenso con los extremos redondeados, y una valla de hierro negro con barrotes puntiagudos recorre la parte superior.",
+			"Un grueso borde de cobre sube por cada extremo del techo hasta una punta.",
+			"En la parte baja del frente del techo hay un pequeño triángulo de piedra con marco de cobre, entre dos púas delgadas de cobre.",
+			"Debajo, escalones de piedra oscura suben hasta los pilares, que tienen bases de cobre.",
+			"Detrás de los pilares hay sacos apilados, una olla, una botella con corcho y un barril alto de agua azul brillante.",
+			"Los dos extremos del edificio también están abiertos, cada uno con una cortina roja recogida en lo alto, y una pala se apoya contra una esquina delantera.",
+			"La pared trasera es de piedra sólida, y de ella salen dos tuberías azules gruesas que se doblan hacia el suelo, cada una con una rueda de válvula roja."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un salón de madera en forma de L con techos rojos empinados, decorado con cabezas de serpiente y colmillos tallados.",
+			"Un ala va de adelante hacia atrás a la derecha, y la otra sale hacia la izquierda de ella.",
+			"Ambos techos están cubiertos de escamas puntiagudas de color rojo y gris ceniza, con verde amarillento entre ellas.",
+			"En cada extremo del techo del ala derecha, tablones tallados se cruzan en el pico y terminan en dos cabezas de serpiente con las fauces abiertas.",
+			"A lo largo de la parte superior del techo del ala izquierda hay dos vigas de madera que se curvan hacia arriba en sus extremos exteriores.",
+			"Largos colmillos pálidos sobresalen bajo el techo a lo largo del lado derecho y de la parte trasera.",
+			"Los postes de las esquinas están tallados por completo y bordeados de pequeñas púas blancas, y las paredes entre ellos son de tablones marrones y manchones de yeso blanco.",
+			"Una rampa ancha de tablas sube al extremo delantero abierto del ala derecha, bajo un arco negro y curvo.",
+			"El ala izquierda tiene una puerta roja baja, con un letrero de madera colgado cerca.",
+			{
+				"working=no": "Una chimenea gruesa de metal azul está en la parte trasera.",
+				"working=yes": "Una chimenea gruesa de metal azul está en la parte trasera, y de ella sale un humo gris fino."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio de piedra largo y bajo con un techo azul, y una torre en el extremo izquierdo con una cabeza gigante de rana tallada, sobre una pequeña piscina en el techo.",
+			"La rana es de piedra pálida, colocada bajo un arco redondo en lo alto de la torre, con ojos pesados y entrecerrados y la boca ancha abierta.",
+			"Dos enormes cuernos curvos de piedra suben desde el arco, uno a cada lado.",
+			"Debajo de la cabeza, musgo verde oscuro cuelga hasta la piscina, que es de agua clara y azul brillante, con una baranda baja de piedra alrededor.",
+			"El techo largo junto a la torre está cubierto de tejas redondeadas de color azul vivo, con musgo verde amarillento a lo largo de los bordes inferiores.",
+			"Una banda de baldosas cuadradas de color azul intenso rodea todo el edificio bajo el techo y la piscina.",
+			"Debajo de la banda, el frente está abierto entre pilares cuadrados de piedra, con cortinas anaranjadas colgadas dentro.",
+			"Barriles, cajones, botellas y grandes urnas de piedra están sobre el piso pavimentado de color pálido.",
+			{
+				"working=no": "En el extremo derecho, una pila de piedra con agua azul intenso está bajo un caño seco.",
+				"working=yes": "En el extremo derecho, una lámina de agua azul cae de un caño a una pila de piedra."
+			},
+			{
+				"working=no": "En la parte trasera, una tubería azul con una rueda de válvula roja se dobla hacia abajo saliendo de un nicho con arco.",
+				"working=yes": "En la parte trasera, una tubería azul con una rueda de válvula roja se dobla hacia abajo saliendo de un nicho con arco, con una tenue nube de vapor a su lado."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de troncos con un techo alto y redondeado, y un segundo techo más bajo que se inclina hacia afuera desde su lado derecho sobre una terraza de tablas.",
+			"La casa se apoya en cuatro troncos de árbol enteros, uno en cada esquina, con muñones cortos y puntiagudos de ramas y raíces que se extienden por el suelo.",
+			"Enormes troncos de color marrón anaranjado están atravesados sobre la parte alta de los troncos, con sus extremos pálidos cortados en punta.",
+			"El techo principal se asienta sobre estos troncos, cubierto de capas de tejas ásperas de madera, de color naranja oxidado arriba y pálidas debajo, con correas curvas de metal oscuro encima.",
+			{
+				"working=no": "En lo más alto hay un agujero cuadrado, del que sobresale, inmóvil, una gran rueda con paletas de metal azul y afiladas púas de madera.",
+				"working=yes": "En lo más alto hay un agujero cuadrado, del que sobresale una gran rueda con paletas de metal azul y afiladas púas de madera, que gira sin parar, con agua azul pálido que corre sobre ella."
+			},
+			"En el frente, entre dos de los troncos, hay una pequeña puerta redonda de color verde en un aro grueso de madera.",
+			"El techo lateral es una curva lisa y hueca de tejas color arena, y una tubería azul gruesa con una rueda de válvula roja sale de él y vuelve a entrar.",
+			{
+				"working=yes": "Sale vapor blanco a presión de la tubería junto a la rueda de válvula."
+			},
+			{
+				"working=no": "Bajo el techo lateral, ruedas de metal azul con listones de madera están planas sobre la terraza, inmóviles.",
+				"working=yes": "Bajo el techo lateral, ruedas de metal azul con listones de madera están planas sobre la terraza, y giran."
+			},
+			"Rocas oscuras con musgo y helechos están amontonados en el extremo lejano de la terraza."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de madera pequeña y baja bajo un solo techo redondeado que se curva hasta el suelo en el frente y en la parte trasera.",
+			"El techo está hecho de gruesas losas de madera de bordes ásperos, de color marrón anaranjado en el centro y pálidas hacia los extremos.",
+			"Dos bandas anchas de metal gris verdoso lo cruzan por el medio.",
+			"En el centro del frente, un pequeño porche sobresale a través del techo, enmarcado por un arco de bloques ásperos de color crema.",
+			"Dentro del porche hay una puerta redonda de tablas verdes, con musgo en la parte inferior y un aro grueso de madera marrón alrededor.",
+			"Los extremos izquierdo y derecho de la casa son paredes planas de tablones amarillos, cada una con una pequeña ventana redonda con barrotes.",
+			"Cerca del extremo derecho del techo hay una chimenea gruesa de metal azul con una tapa oscura y puntiaguda.",
+			{
+				"working=yes": "Sale humo gris pálido por debajo de la tapa de la chimenea."
+			},
+			"En la parte trasera, una tubería azul gruesa sale del techo y vuelve a entrar recta, con una rueda de válvula roja en el medio.",
+			{
+				"working=yes": "Un chorro de vapor blanco sale a presión por un extremo de la tubería."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Un salón grande y cuadrado de madera con un techo plano, y una casa más pequeña encima, hacia la parte trasera.",
+			"El resto del techo plano es una terraza de tablas con una baranda baja.",
+			"La casa pequeña tiene un techo alto y empinado de tejas puntiagudas superpuestas, de color rojo y morado grisáceo.",
+			"La parte superior de este techo se hunde en el medio, y las vigas a lo largo de sus bordes se enroscan hacia afuera en las puntas.",
+			"El salón de abajo tiene paredes de yeso blanco y tablones rojos, enmarcadas en vigas azul negruzco sobre una base de piedra oscura, y sus postes de las esquinas están cubiertos de pequeñas púas blancas.",
+			"Cada pared lateral tiene una ventana oscura con forma de gota.",
+			"En el frente, unas escaleras cortas de madera suben desde ambos lados a un porche elevado y a una puerta roja.",
+			"A lo largo del borde exterior del porche hay dos postes negros gruesos, unidos en lo alto por un panel rojo y curvo.",
+			"De cada poste cuelga un largo estandarte rojo pintado con diseños blancos puntiagudos."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Una cabaña pequeña de piedra con un techo azul alto y empinado, y a su izquierda un pozo abierto de arcilla húmeda de color marrón rojizo con una baranda baja de piedra alrededor.",
+			"La cabaña y la baranda se apoyan sobre pilares cortos, con la misma arcilla roja debajo.",
+			"El techo es más alto que la habitación de abajo, y en cada extremo dos gruesas vigas de piedra se inclinan una hacia la otra hasta formar una punta.",
+			"Sus tejas son de color azul vivo en la parte superior, con cada vez más musgo verde amarillento encima hacia la parte inferior, y una franja angosta de agua azul recorre el pico.",
+			"La habitación tiene paredes de piedra gris, con arcos anchos en el frente y en la parte trasera.",
+			"Sobre su piso de piedra verde pálido hay barriles llenos de agua azul, grandes ollas verdes y cajones apilados.",
+			"Un camino de piedra con postes de remate cuadrado recorre el frente de la cabaña y del pozo.",
+			"Sobre el pozo, una tira de tela de color crema, amarillo y verde cuelga entre varas dobladas de madera que sobresalen del costado de la cabaña."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa pequeña en morado, blanco y dorado, con un techo empinado, el frente redondeado y telas de colores vivos colgadas afuera a la izquierda.",
+			"El techo es morado, y a lo largo de su parte superior hay un cilindro grueso de latón, cruzado por otro más corto, con gemas azules en los extremos.",
+			"El centro de la pared delantera se curva hacia afuera en un semicírculo, con una entrada angosta y apuntada y una cúpula de vitral azul, violeta y verde lima encima.",
+			"Las paredes son blancas con una banda de verde azulado pálido, y tubos azul oscuro las rodean justo bajo el techo.",
+			{
+				"storm=no": "En el lado izquierdo, un toldo morado está plegado cerca de la pared sobre brazos curvos de latón, sobre una pila de sacos, cajones y un barril, con un rollo de tela violeta encima.",
+				"storm=yes": "En el lado izquierdo, un toldo morado se extiende lejos sobre brazos articulados de latón, sobre una pila de sacos, cajones y un barril, con un rollo de tela violeta encima."
+			},
+			"Alrededor de la pila, tiras de tela morada y azul cuelgan de cuerdas atadas entre postes de madera.",
+			"En la parte trasera hay dos ventanas angostas y oscuras, y una chimenea alta de metal azul con una tapa puntiaguda sale de la parte trasera del techo.",
+			{
+				"working=yes": "Sale humo gris pálido de la chimenea."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casita de madera con un techo verde redondeado y un armazón de ramas retorcidas, con un ala principal larga y un ala más corta que sobresale en el frente.",
+			"Una franja ancha de piedra verde pálido, tallada con círculos y rombos, recorre la parte superior del techo de cada ala, y tejas de color verde vivo con forma de hoja cubren los lados.",
+			"Arriba, donde se unen las dos alas, hay un cristal azul grande y puntiagudo con forma de gota.",
+			"Ramas nudosas recorren todos los bordes de los techos y se enroscan hacia arriba en las esquinas, y las dos más altas, en cada extremo del ala principal, sostienen bolas azules brillantes.",
+			"Una chimenea delgada de metal azul con una tapa negra y puntiaguda sale de la parte trasera del techo.",
+			{
+				"working=yes": "Sale humo gris pálido por debajo de la tapa de la chimenea."
+			},
+			"Las paredes son de madera verde grisácea pálida entre troncos retorcidos, sobre una base de piedra tallada con enredaderas sinuosas.",
+			{
+				"working=no": "Los costados y la parte trasera tienen ventanas apuntadas de vidrio azul con dibujos.",
+				"working=yes": "Sale una luz turquesa brillante de las ventanas apuntadas a lo largo de los costados y la parte trasera."
+			},
+			"La puerta delantera es un pequeño arco apuntado con barras pálidas, en el extremo del ala más corta, con un largo banderín verde a cada lado.",
+			"En la esquina entre las alas hay una pequeña terraza de tablas con una tela verde vivo extendida encima, donde una tela anaranjada cuelga sobre sacos, cajones y frascos."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa larga y baja de piedra blanca y madera, con la mitad izquierda bajo un techo azul empinado y la mitad derecha plana por arriba.",
+			"El techo empinado está cubierto de pizarras con musgo y se curva hacia afuera en la parte inferior, con vigas gruesas y curvas a lo largo de ambos bordes.",
+			"En su extremo izquierdo hay una chimenea alta de metal azul con una tapa oscura y puntiaguda.",
+			"La mitad plana está cubierta de tablas y tiene un borde elevado de madera, con sacos y cajones amontonados alrededor de una segunda chimenea de parte superior ancha.",
+			{
+				"working=yes": "Sale humo gris de ambas chimeneas."
+			},
+			"En el frente, bajo el techo empinado, escalones de piedra con costados lisos y curvos suben a una puerta roja.",
+			"A la izquierda de los escalones hay un barril de agua azul brillante y una olla azul llena de tallos secos color paja, bajo un letrero de madera colgado.",
+			{
+				"working=no": "Las ventanas apuntadas de las paredes tienen vidrio de color ámbar y barras oscuras que se ramifican.",
+				"working=yes": "Sale luz anaranjada de las ventanas apuntadas de las paredes."
+			},
+			"Contra la pared del extremo derecho, un pequeño techo de tablones verde vivo cubre más barriles, frascos y sacos, detrás de una valla sencilla de barandas.",
+			"Toda la casa se apoya sobre arcos bajos de piedra oscura."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller blanco con un techo morado empinado en el centro y una banda baja y curva de vitral a cada lado.",
+			"A lo largo de la parte más alta hay un cilindro largo de latón, con una gema azul redonda en cada extremo.",
+			"Las pendientes moradas bajan de forma empinada desde el cilindro, y debajo de ellas las dos bandas de vidrio se abomban hacia afuera, en azul, violeta y verde lima.",
+			"Tubos azules recorren todo el borde inferior del techo.",
+			"El yeso blanco de las paredes se ha desgastado hasta dejar ver los ladrillos en algunos lugares, y las esquinas tienen pilares morados y dorados.",
+			"La puerta delantera es un arco apuntado angosto, y ventanas angostas y oscuras con marco de latón están en las paredes trasera e izquierda.",
+			"En el lado izquierdo, una chimenea alta de metal azul con una tapa puntiaguda sale del borde del techo.",
+			{
+				"working=yes": "Sale humo gris pálido por debajo de la tapa de la chimenea."
+			},
+			{
+				"working=no": "Contra la pared derecha hay un grupo de grandes ruedas de metal azul con dientes de madera, algunas verticales y una plana, todas inmóviles, junto a una tubería azul doblada.",
+				"working=yes": "Contra la pared derecha hay un grupo de grandes ruedas de metal azul con dientes de madera, algunas verticales y una plana, todas girando, junto a una tubería azul doblada."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un cobertizo bajo de madera, de construcción tosca, con un techo plano de tablas y el frente abierto.",
+			"Dos vigas gruesas y oscuras, ligeramente curvas, recorren los bordes delantero y trasero del techo.",
+			{
+				"working=no": "En el extremo derecho del techo hay una abertura, de la que sobresale, inmóvil, la mitad superior de una gran rueda de madera con listones anchos.",
+				"working=yes": "En el extremo derecho del techo hay una abertura, de la que sobresale la mitad superior de una gran rueda de madera con listones anchos, que gira sin parar, con agua azul pálido que salpica sobre ella."
+			},
+			"Las paredes son de tablones amarillos con paneles verdes cerca del suelo, y gruesos postes en las esquinas se apoyan sobre bloques de piedra gris.",
+			"Sobre el frente abierto cuelga un toldo de tela de color crema y amarillo, con una franja verde vivo por el medio.",
+			"Frente al toldo hay una mesa de madera de superficie gruesa con un mazo y una pequeña tina encima.",
+			"Ollas redondas verdes con una banda azul están bajo el toldo y alrededor de la esquina derecha, junto a cajones apilados y dos barriles grandes."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un salón de madera con techos verdes redondeados y dos alas: un ala principal con paredes, que va de adelante hacia atrás, y un ala lateral a la derecha que está abierta sobre postes, encima de grandes tanques de metal.",
+			"Una franja de piedra verde pálido, tallada con círculos y hojas, recorre la parte superior de cada techo, sobre tejas verdes con forma de hoja.",
+			"Una cúpula de latón brillante se asienta donde se unen los dos techos, y ramas torcidas se enroscan hacia arriba desde las esquinas de los techos.",
+			"Una chimenea de metal azul con una tapa negra y puntiaguda sale del lado izquierdo del techo principal.",
+			{
+				"working=yes": "Sale humo gris de la chimenea."
+			},
+			"Las paredes del ala principal son de madera pálida con vetas en espiral, entre troncos de árbol nudosos.",
+			{
+				"working=no": "Las pequeñas ventanas apuntadas tienen vidrio azul y violeta con diseños.",
+				"working=yes": "Sale una luz turquesa brillante de las pequeñas ventanas apuntadas."
+			},
+			"Tallos torcidos con capullos de color azul vivo están a ambos lados de la puerta delantera, angosta y apuntada.",
+			"En lo alto de la pared trasera hay un gran panel de vidrio violeta y azul, con barras oscuras que se ramifican hacia arriba.",
+			"En el extremo del ala lateral, una cabeza de zorro tallada se asoma bajo el techo, con la nariz afilada y las orejas largas.",
+			"Bajo esta ala hay un tanque de metal acostado de lado, decorado con caras de rana de latón con ojos azules, y junto a él hay una caldera azul gruesa y vertical con una rueda de válvula roja.",
+			{
+				"working=yes": "Sale vapor blanco a presión de una tubería doblada en el extremo trasero del tanque."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa pequeña de madera con un techo verde redondeado, y una gran viga curva que sube desde cada extremo del techo.",
+			"Las dos vigas se curvan hacia afuera y hacia arriba, y luego otra vez hacia adentro, una hacia la otra, en las puntas.",
+			"Una franja de piedra pálida tallada recorre la parte superior del techo, sobre tejas de color verde vivo con forma de hoja.",
+			"En cada extremo de la casa, la pared bajo el techo es una red oscura de raíces con óvalos azules brillantes engastados, uno grande y el resto pequeños.",
+			"Racimos de pétalos delgados de color azul cielo cuelgan debajo de estas redes.",
+			"Las paredes inferiores son de madera pálida entre troncos de árbol retorcidos, y un tallo torcido con un capullo azul enroscado se apoya contra cada esquina delantera.",
+			{
+				"working=no": "Ventanas apuntadas de vidrio azul y violeta están en las paredes delantera y trasera.",
+				"working=yes": "Sale una luz turquesa brillante de las ventanas apuntadas de las paredes delantera y trasera."
+			},
+			"Sobre la ventana delantera, a la izquierda, un pequeño frontón apuntado sobresale del techo, lleno de otra red de óvalos azules.",
+			"A la derecha de esa ventana, escalones de piedra con costados lisos y curvos suben bajo el techo hasta una puerta oscura y tallada, con una canasta de hongos pálidos a su lado."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un pequeño cuadrado de tierra marrón rojiza con surcos irregulares, bordes desmenuzados y unas pocas piedritas claras.",
+			{
+				"crop=none": "No crece nada en el campo.",
+				"crop=planted&plant=Swamp Wheat": "Cuatro plántulas bajas crecen en el campo, con hojas dentadas de color amarillo paja claro.",
+				"crop=ready&plant=Swamp Wheat": "Densos manojos de hojas altas, dentadas y marrones llenan el campo, con espigas delgadas y doradas que sobresalen por encima.",
+				"crop=planted&plant=Berries": "Cuatro plántulas bajas crecen en el campo, con hojas dentadas de color verde amarillento en los bordes y verde azulado en el centro.",
+				"crop=ready&plant=Berries": "Un arbusto verde, redondo y desgreñado crece en medio del campo, con racimos de bayas rojas y brillantes por todas partes.",
+				"crop=planted&plant=Crystal Tree": "Cuatro plantas bajas crecen en el campo, cada una con hojas verde grisáceo alrededor de un racimo de cristales azul vivo.",
+				"crop=ready&plant=Crystal Tree": "Un árbol pequeño y retorcido crece en el campo, con un tronco marrón en las raíces y azul claro más arriba, cristales azules y afilados a lo largo de sus ramas y unas pocas hojas desgarradas de color azul claro.",
+				"crop=planted&plant=Flax": "Cuatro plántulas bajas crecen en el campo, con hojas lisas de color verde azulado y bordes blancos.",
+				"crop=ready&plant=Flax": "Altos tallos verdes están juntos en el campo, coronados por muchas flores azules y suaves, cada una con cinco pétalos.",
+				"crop=planted&plant=Herbs": "Cuatro plántulas bajas, con hojas anchas, lisas y de un verde uniforme, cubren casi todo el campo.",
+				"crop=ready&plant=Herbs": "Gruesos tallos verdes están del campo y se doblan en la punta, y de cada uno cuelga una flor violeta grande en forma de campana.",
+				"crop=planted&plant=Maggots": "Cáscaras curvas y huecas están esparcidas por el campo, con anillos color crema y marrón, y cada una se va angostando hasta terminar en punta.",
+				"crop=ready&plant=Maggots": "Larvas gordas y pálidas están enroscadas sobre el campo, con cuerpos anillados y lustrosos, color crema en un extremo y gris en el otro.",
+				"crop=planted&plant=Roots": "Cuatro plántulas bajas crecen en el campo, con hojas verdes y desgarradas cerca del suelo y hojas largas y delgadas que se arquean por encima.",
+				"crop=ready&plant=Roots": "Gruesas raíces amarillo claro sobresalen del campo, retorcidas unas con otras, con puntas largas, delgadas y rizadas.",
+				"crop=planted&plant=Moss Broccoli": "Cuatro plántulas bajas crecen en el campo, con hojas de color verde azulado oscuro en el centro y verde amarillento en los bordes.",
+				"crop=ready&plant=Moss Broccoli": "Un gran montón de bolas verdes y arrugadas crece en el campo, con hojas redondas y planas extendidas debajo.",
+				"crop=planted&plant=Mushrooms": "Muchos hongos diminutos cubren el campo, con tallos color crema y sombreros moteados de marrón oscuro y naranja.",
+				"crop=ready&plant=Mushrooms": "Un grupo de hongos gruesos se levanta en el campo, con tallos acanalados color crema y sombreros anchos moteados de marrón oscuro y naranja.",
+				"crop=planted&plant=Resin Tree": "Cuatro plantas bajas crecen en el campo, con hojas verde azuladas de bordes blancos, y unas pocas ramitas marrones, desnudas y bifurcadas sobresalen detrás de ellas.",
+				"crop=ready&plant=Resin Tree": "Un abeto pequeño en forma de cono se levanta en el campo, con sus ramas verdes en capas irregulares.",
+				"crop=planted&plant=Salt Plant": "Cuatro plantitas rígidas crecen en el campo, con hojas puntiagudas de color gris oscuro en el centro y blanco en los bordes.",
+				"crop=ready&plant=Salt Plant": "Densos grupos de espinas blancas como tiza, con puntas romas, crecen en el campo."
+			},
+			{
+				"plowed=yes": "Pequeñas estrellas doradas de cuatro puntas centellean sobre la tierra."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un salón blanco, largo y bajo, con esquinas redondeadas, abierto al cielo en el centro y cubierto en parte por un gran toldo morado.",
+			"El toldo es un semicírculo de tela que se extiende hacia el frente desde una columna azul en la parte trasera, sobre largas costillas de latón en punta.",
+			"Debajo, un piso de tablas de madera se ve por la abertura del techo.",
+			"Alrededor de esta abertura, el techo es de tablones morados en los dos extremos, y una hilera redondeada de vitral recorre el frente y la parte trasera, en azul, violeta y verde vivo.",
+			"Una canaleta ancha de latón con tubos azules apoyados en ella rodea la parte baja del techo, sobre paredes blancas y lisas con una franja verde azulado en la parte superior.",
+			{
+				"storm=no": "En la pared del frente hay cinco entradas abiertas en fila, con un toldo morado encima, recogido contra la pared sobre brazos de latón doblados.",
+				"storm=yes": "En la pared del frente hay cinco entradas abiertas en fila, bajo un toldo morado que está extendido hacia afuera sobre brazos de latón."
+			},
+			"Un ciprés verde y puntiagudo en una maceta de piedra está en cada extremo del frente, y cada pared lateral tiene un gran panel de vitral."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una pequeña choza de madera con techo verde y el frente abierto, con un caldero grande a la derecha y una chimenea alta en la esquina trasera izquierda.",
+			"El techo es plano, de tablas verde vivo, con correas de hierro negras a lo largo de los bordes delantero y trasero.",
+			"El frente está enmarcado por dos postes gruesos y curvos que se inclinan hacia afuera en la base, con una tela verde oscuro colgada entre ellos.",
+			"En el piso de tablas del interior hay un banco rústico hecho con un tronco partido y algunas ollas de metal.",
+			"Las otras paredes son de tablas amarillas con paneles verdes cerca del suelo.",
+			"El caldero es de metal oscuro, con tapa, y brilla en rojo opaco en la parte inferior; está sobre una fragua redonda de hierro, con luz roja que se ve a través de las rejillas.",
+			"La chimenea es una columna de metal azul, mucho más alta que la choza, con un remate oscuro y puntiagudo.",
+			{
+				"working=yes": "Humo gris claro sale por debajo del remate de la chimenea."
+			},
+			"Un tubo azul con una rueda de válvula roja corre por el suelo detrás de la choza hasta la base de la chimenea."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller de piedra de varios niveles, con una sala alta a la izquierda bajo un techo curvo, una plataforma baja en el frente a la derecha y una terraza más alta detrás de la plataforma.",
+			"Unos escalones de piedra suben a la plataforma, donde unos cajones están cerca de una puerta roja.",
+			"La puerta da a la planta baja, que tiene paredes de piedra blanca enmarcadas en gruesos maderos, y la terraza es su techo plano.",
+			"En la terraza hay un horno de ladrillo con forma de cúpula, lleno de brasas al rojo vivo, y dos tinas de agua azul.",
+			{
+				"working=no": "Un martillo pesado con cabeza cuadrada de metal cuelga inmóvil sobre un yunque negro en la terraza, en un brazo unido a un gran volante redondo.",
+				"working=yes": "Un martillo pesado con cabeza cuadrada de metal golpea hacia arriba y hacia abajo sobre un yunque negro en la terraza, impulsado por un gran volante redondo."
+			},
+			"El volante está montado en el costado de la sala alta, que tiene un techo rojo en el centro y gris blanquecino en los bordes, con una chimenea corta encima.",
+			{
+				"working=yes": "Humo gris tenue sube de la chimenea del horno y de la chimenea corta de la sala alta."
+			},
+			{
+				"working=no": "Grandes ruedas azules con cortas paletas de madera están inmóviles frente a la sala alta, detrás de ella y bajo el borde de la terraza.",
+				"working=yes": "Grandes ruedas azules con cortas paletas de madera giran frente a la sala alta, detrás de ella y bajo el borde de la terraza."
+			},
+			{
+				"working=no": "Cerca del suelo, un grueso tubo azul con una rueda de válvula roja sale de la pared del frente y vuelve a entrar doblado.",
+				"working=yes": "Cerca del suelo, un grueso tubo azul con una rueda de válvula roja sale de la pared del frente y vuelve a entrar doblado, soltando vapor blanco."
+			},
+			"En los costados y en la parte trasera hay ventanas apuntadas con vidrio de ámbar."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Un carromato cubierto con un techo redondeado de brillantes escamas de pescado, un toldo a lo largo de un lado y pescados colgando por todo alrededor.",
+			"Las escamas son grandes, azules y turquesa, y se superponen entre costillas de madera arqueadas.",
+			"El toldo está hecho de las mismas escamas, extendido hasta dos postes altos, con el borde desgarrado.",
+			"Pescados amarillos y azules cuelgan en fila de una cuerda bajo el toldo, y debajo hay un barril lleno de más pescados, unos cajones y una olla pequeña.",
+			"De uno de los postes cuelga por la mandíbula abierta un pescado enorme, casi tan alto como el carromato, con el lomo naranja vivo y el vientre blanco.",
+			"Debajo de su cola, un pescado más pequeño está sobre una mesa baja de madera.",
+			"Un ancla, una caña de pescar y largos arpones cuelgan en ese extremo del carromato.",
+			"Otra fila de pescados cuelga a lo largo del lado opuesto, sobre las ruedas de radios."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Un templo redondo y abierto de piedra clara, verdosa, con un gran fuego ardiendo en el centro.",
+			"Su base es un conjunto de anchos escalones circulares, con un anillo de columnas gruesas y lisas encima.",
+			"Un pesado anillo de piedra, escalonado de la misma manera, descansa sobre las columnas.",
+			"Las columnas son verde grisáceo, con vetas moradas.",
+			"En el centro del piso, entre ellas, hay un foso redondo y poco profundo con costados dorados y fondo oscuro, decorado con líneas curvas de cobre.",
+			"Una pila redonda de piedra está en el foso, y de ella se elevan altas llamas amarillas y naranjas, con chispas y un poco de humo negro.",
+			"No hay techo sobre el fuego, solo una amplia abertura redonda en el anillo de piedra, bordeada de dorado opaco y con una baja barandilla de piedra alrededor del borde.",
+			"La luz naranja del fuego brilla hacia afuera entre las columnas."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa pequeña de piedra blanca con un techo azul de mucha pendiente, y un caldero enorme a la izquierda, con el borde casi al nivel de la parte superior de las paredes.",
+			"El caldero es de metal oscuro, brilla en rojo opaco en la parte inferior y está lleno de un líquido azul vivo que burbujea.",
+			{
+				"working=yes": "Sale vapor tenue del líquido del caldero."
+			},
+			"Debajo del caldero hay una fragua redonda de hierro, con luz roja que se ve a través de las rejillas y un tubo azul que sale de su parte trasera y entra en el suelo.",
+			{
+				"working=yes": "Vapor blanco sale disparado del tubo detrás de la fragua."
+			},
+			"Un tubo azul más grueso sale de la parte trasera del techo y se dobla hasta la parte trasera del caldero, con una rueda de válvula roja cerca del extremo.",
+			"El techo está cubierto de pizarras con musgo y se curva hacia afuera en la parte inferior, con gruesas vigas curvas a lo largo de ambos bordes.",
+			"Sobre la parte superior del techo hay un enorme tronco ahuecado, bajo del lado del caldero y curvado hacia arriba en el otro, donde un poste de madera lo sostiene.",
+			"En el frente, unos escalones de piedra con costados lisos y curvos suben a una puerta roja, y tres barriles y una olla verde están a la izquierda de los escalones.",
+			{
+				"working=no": "En las paredes trasera y derecha hay ventanas apuntadas con vidrio de ámbar.",
+				"working=yes": "Luz naranja brilla desde las ventanas apuntadas de las paredes trasera y derecha."
+			},
+			"Finas y tenues vetas de luz azul se elevan en el aire alrededor de la casa, y diminutas chispas azules flotan entre ellas."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de madera pequeña y baja, bajo un solo techo redondeado que se curva hasta el suelo en el frente y en la parte trasera.",
+			"El techo está hecho de gruesas planchas de madera de bordes ásperos, marrón anaranjado en el centro y claras hacia los extremos.",
+			"Dos anchas bandas de metal verde grisáceo cruzan la parte central del techo.",
+			"En el centro del frente, un pequeño pórtico sobresale a través del techo, enmarcado por un arco de bloques rústicos color crema.",
+			"Dentro del pórtico hay una puerta redonda de tablas verdes, con musgo en la parte inferior y un grueso aro de madera marrón alrededor.",
+			"Los extremos izquierdo y derecho de la casa son paredes planas de tablas amarillas, cada una con una pequeña ventana redonda con barrotes.",
+			"Cerca del extremo derecho del techo hay una gruesa chimenea de metal azul con un remate oscuro y puntiagudo.",
+			{
+				"working=yes": "Humo gris claro sale por debajo del remate de la chimenea."
+			},
+			"A lo largo de la parte trasera, un grueso tubo azul sale del techo y vuelve a entrar en línea recta, con una rueda de válvula roja en el medio.",
+			{
+				"working=yes": "Un chorro de vapor blanco sale disparado por un extremo del tubo."
+			},
+			"Altas y tenues vetas de luz azul se elevan en el aire alrededor de la casa, y chispas azul vivo flotan entre ellas."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller cuadrado con paredes blancas y bajas y un gran techo en tres franjas: un pico morado de mucha pendiente en el centro y una franja redondeada de vitral a cada lado.",
+			"Un grueso tubo de latón está a lo largo de la parte superior del pico, con una perilla redonda de vidrio azul en cada extremo.",
+			"El vidrio de los lados se curva hacia abajo entre costillas de latón, con un diseño en azul, violeta y verde lima.",
+			"En la parte inferior del techo, un tubo azul con collares de latón rodea todo el edificio.",
+			"Una alta chimenea azul con remate puntiagudo está en la esquina trasera izquierda del techo.",
+			{
+				"working=yes": "Humo gris claro sale por debajo del remate de la chimenea."
+			},
+			"Las paredes de abajo son de yeso desgastado, con un borde verde azulado desteñido en la parte superior.",
+			"En el centro del frente hay una entrada angosta con la parte superior en punta.",
+			{
+				"working=no": "Contra la pared de la derecha, pesadas ruedas dentadas están inmóviles entre una pila de cajones y un tubo azul doblado.",
+				"working=yes": "Contra la pared de la derecha, pesadas ruedas dentadas giran entre una pila de cajones y un tubo azul doblado."
+			},
+			"Tenues hilos de luz azul flotan alrededor del edificio, y diminutas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Una cabaña pequeña de piedra clara tallada, con troncos torcidos como postes de las esquinas y un techo verde, alto y redondeado.",
+			"La viga de madera a lo largo de la parte superior del techo sobresale por ambos extremos, y cada extremo se curva hacia arriba formando un largo gancho.",
+			"Justo debajo de la viga, el techo es de piedra clara tallada con enredaderas, y más abajo está cubierto de grandes tejas verde vivo con forma de hojas.",
+			"Un techo más pequeño y puntiagudo mira hacia el frente en la mitad izquierda de la fachada.",
+			"Madera oscura y nudosa llena el espacio bajo ese techo y bajo ambos extremos del techo principal, con piedras azules, lisas y ovaladas incrustadas.",
+			"Grandes hojas azules y transparentes, con finas nervaduras, cuelgan bajo cada extremo del techo principal.",
+			"Las ventanas son apuntadas en la parte superior, con vidrio azul y plateado.",
+			"En la mitad derecha del frente, unos escalones de piedra blanca suben bajo el techo hasta una puerta oscura.",
+			"Una piedra turquesa tallada con una espiral está fijada a cada poste de las esquinas del frente.",
+			"Tenues hilos de luz azul flotan alrededor del edificio, y diminutas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"Una cabaña de madera con forma de letra L, con techos rojos de mucha pendiente.",
+			"La parte larga es el salón principal, que se extiende por la parte trasera, y la parte corta sale hacia el frente por la izquierda y contiene la entrada.",
+			"La parte superior del techo del salón se hunde en el centro, y en ambos extremos las tablas del borde se cruzan y terminan en cabezas de serpiente talladas.",
+			"Gruesas vigas de madera recorren la parte superior del techo más pequeño sobre la entrada y se curvan hacia arriba.",
+			"Ambos techos están cubiertos de tejas puntiagudas y superpuestas, rojo vivo cerca de la parte superior y rosa grisáceo más abajo, con verde amarillento entre ellas.",
+			"Las paredes son de yeso blanco arriba y de tablas rojas abajo, y los postes de las esquinas están envueltos en pesada piedra oscura.",
+			"En el frente de la parte de la entrada hay una puerta roja, ancha y baja, bajo una pesada viga de madera, y un letrero con forma de escudo cuelga encima.",
+			"A la derecha de la entrada, el salón no tiene paredes, solo postes.",
+			"Bajo su techo allí, cueros rojos cuelgan de cuerdas entre palos, junto a cajones, sacos, una olla azul y un barril de agua azul vivo.",
+			"Tenues hilos de luz azul flotan alrededor del edificio, y diminutas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una torre alta y angosta con tres ruedas hidráulicas de madera, una sobre otra, en su lado derecho, y un ala baja con techo plano a su izquierda.",
+			"En la parte superior de la torre, un canal de madera largo y curvo baja en pendiente de izquierda a derecha y termina justo encima de la rueda más alta.",
+			"La rueda de arriba es más alta que una puerta, la de debajo es más pequeña y la más baja tiene más o menos el tamaño de un barril.",
+			{
+				"working=no": "Ninguna de las ruedas se mueve.",
+				"working=yes": "Las tres ruedas están girando, y agua azul claro corre sobre ellas."
+			},
+			"El piso superior de la torre es de tablas marrones, y los pisos de abajo son de bloques de piedra blanca entre gruesos maderos.",
+			{
+				"working=no": "Las pocas ventanas son pequeñas y apuntadas en la parte superior, con vidrio de ámbar.",
+				"working=yes": "Las pocas ventanas son pequeñas y apuntadas en la parte superior, y una luz naranja vivo brilla desde ellas."
+			},
+			"En el frente de la torre, unos escalones de piedra suben a una puerta roja, bajo un toldo amarillo y verde.",
+			"El techo del ala es una terraza con barandilla, donde una pila de sacos está bajo un segundo toldo.",
+			"Una escalera torcida está apoyada contra el frente del ala, con cajones y un barril abierto de agua azul vivo en la base.",
+			"Todo el edificio se apoya sobre arcos bajos de piedra.",
+			"Tenues hilos de luz azul flotan alrededor del edificio, y diminutas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio pequeño de dos pisos, de piedra gris oscura y áspera, con un techo azul de mucha pendiente y una enorme chimenea de cobre en su esquina delantera derecha.",
+			"La chimenea es más alta que el edificio y está hecha de placas de cobre superpuestas, con una boca dorada en forma de estrella en la parte superior y un anillo de ranuras alrededor de su base, que brillan en rojo por dentro.",
+			"A la izquierda de la chimenea hay un pórtico bajo, con una puerta angosta de color rojo oscuro en un marco dorado ondulado.",
+			"El salón principal se eleva detrás del pórtico, bajo un techo de tejas azul oscuro.",
+			"Un ancho borde de cobre enmarca el techo en el frente y en la parte trasera, con punta en la parte superior y grandes ganchos que sobresalen a los lados, y delgadas agujas de cobre están en las esquinas.",
+			"Una caldera redonda de cobre sobresale del frente del salón, sobre el pórtico, con un respiradero puntiagudo en su extremo.",
+			{
+				"working=yes": "Sale humo gris de la enorme chimenea, del respiradero de la caldera y de un segundo respiradero en el lado derecho del techo."
+			},
+			"Las ventanas del salón son pequeñas y apuntadas en la parte superior, con vidrio rojo vivo.",
+			"A lo largo del lado derecho del salón, detrás de la chimenea, hay una terraza elevada con barandillas doradas curvas, donde se ve fuego por las ranuras de una pequeña estufa con forma de cúpula.",
+			{
+				"working=yes": "Salen bocanadas de vapor blanco de la parte superior de la estufa."
+			},
+			"Tenues hilos de luz azul flotan alrededor del edificio, y diminutas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Un carromato de madera con un techo redondeado de tela verde vivo, con un toldo y un área de trabajo a un lado y cajas de plantas en el otro.",
+			"La tela está sobre arcos de madera y tiene rombos amarillos.",
+			"El toldo son dos largas tiras de la misma tela, que se extienden hacia un par de postes altos, y el extremo de cada tira está enrollado y atado.",
+			"En el suelo, debajo, hay una mesa baja con una hoz encima, un banco, una pala, una olla azul con pasto seco y una caja de raíces retorcidas.",
+			"Del otro lado, dos filas de cajas están fijadas al carromato, llenas de plantas frondosas de color verde azulado y tallos secos marrones.",
+			"En un extremo del carromato, una rampa de tablas baja hasta el suelo, bajo un toldo verde más pequeño del que cuelgan angostas tiras de tela.",
+			"Una valla baja recorre el lado de las cajas de plantas y rodea el otro extremo."
+		]
+	},
+	"Forum": {
+		"text": [
+			"Un edificio de piedra con forma de herradura, abierto en el frente, con una fuente alta y redonda en el patio dentro de la curva.",
+			"El techo del edificio es de un azul intenso y vivo con manchas de musgo verde amarillento, y un canal de agua azul vivo recorre todo su borde.",
+			"Una hilera curva de arcos de piedra clara está a lo largo de la parte superior del techo.",
+			"La fuente es una pila redonda de piedra con una barandilla baja, sostenida a la altura del borde del techo por un anillo de pilares, que están pintados en parte de azul.",
+			"Agua azul claro se agita en la pila, y hay una segunda alberca debajo, entre los pilares.",
+			"El suelo en el frente abierto está pavimentado con piedra clara, con un ciprés delgado y puntiagudo en una maceta a cada lado.",
+			"En cada extremo de la herradura, unos escalones suben hasta un arco cubierto de musgo verde.",
+			"En la parte trasera, la pared curva es de piedra marrón con una hilera de arcos tapiados."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una cabaña pequeña y cuadrada con un techo redondeado cubierto de grandes hojas verdes.",
+			"El techo tiene dos mitades que se unen en ángulo recto, una inclinada sobre la pared del frente y otra sobre la pared lateral.",
+			"Las hojas se superponen en hileras, la parte superior del techo es de piedra clara y plateada, y vigas marrón cobre se arquean sobre los bordes.",
+			{
+				"level=0": "En la pendiente lateral del techo hay un hueco entre las hojas, con una maraña de raíces y óvalos de vidrio azul entre ellas.",
+				"level=1": "En la pendiente lateral del techo hay un hueco entre las hojas, con una maraña de raíces y óvalos de vidrio azul entre ellas, y en la pendiente del frente hay una ventana apuntada de buhardilla con barrotes claros y ramificados.",
+				"level=2": "Dos ventanas apuntadas de buhardilla sobresalen del techo, una en la pendiente del frente con barrotes claros y ramificados, y otra más alta en la pendiente lateral con vitral azul y violeta."
+			},
+			"Los postes de las esquinas de la cabaña son troncos de árbol retorcidos, apoyados en una base de piedra verde grisácea tallada con enredaderas trenzadas y óvalos azules.",
+			"Entre los postes, las paredes son de color verde azulado suave, pintadas con líneas en espiral.",
+			"La puerta angosta del frente es gris violáceo, bajo una cubierta puntiaguda, con un pequeño cristal en forma de rombo.",
+			"Las otras dos paredes, en los extremos del techo, tienen vitrales azules y violetas, en dos ventanas apuntadas abajo y un gran diseño curvo arriba.",
+			{
+				"level=1": "En la esquina entre la pared del frente y la lateral, un capullo de flor azul vivo crece en un tallo, con pétalos azul claro debajo.",
+				"level=2": "Enormes pétalos azul claro se extienden bajo ambas ventanas de buhardilla, y capullos de flor azul vivo crecen en la esquina entre ellas."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Una casa cuadrada de piedra con una piscina en su techo plano y un pequeño pabellón sobre una esquina de la piscina.",
+			"La piscina ocupa casi toda la azotea, con agua azul claro y vivo y una barandilla de madera rojo óxido alrededor.",
+			{
+				"level=3,4": "Dos cipreses delgados y puntiagudos están en el borde de la piscina."
+			},
+			"El pabellón se apoya en pilares de piedra, y su techo de mucha pendiente está cubierto de tejas azul intenso con musgo verde amarillento creciendo encima.",
+			{
+				"level=0,1,2,3": "Un poste cuadrado de piedra está en cada extremo de la parte superior del techo del pabellón.",
+				"level=4": "Un poste de piedra está en cada extremo de la parte superior del techo del pabellón, y cada uno sostiene una pila redonda de agua azul."
+			},
+			{
+				"level=0": "El frente del techo del pabellón, bajo su cumbrera, es de piedra clara y lisa.",
+				"level=1": "Una gran cabeza de rana de piedra llena el frente del techo del pabellón, bajo su cumbrera, con ojos saltones y una boca ancha.",
+				"level=2,3,4": "Una gran cabeza de rana de piedra llena el frente del techo del pabellón, bajo su cumbrera, con ojos saltones, y una lámina de agua azul cae de su boca ancha a la piscina."
+			},
+			"Debajo de la piscina, una banda de azulejos esmaltados azul oscuro rodea la casa, y debajo hay gruesos pilares grises y arcos de piedra marrón.",
+			{
+				"level=0": "La entrada es un arco en el frente con musgo verde colgando en él, bajo una cubierta curva y lisa de piedra.",
+				"level=1,2,3,4": "La entrada es un arco en el frente con musgo verde colgando en él, bajo una cubierta triangular de piedra."
+			},
+			{
+				"level=0,1,2,3": "Junto a la entrada, una esquina de la planta baja es un pórtico abierto pavimentado con piedra clara.",
+				"level=4": "Junto a la entrada, una esquina de la planta baja es un pórtico abierto pavimentado con piedra clara, con una pila de agua y grandes urnas de piedra."
+			},
+			{
+				"level=2,3,4": "Al doblar la esquina desde la entrada, una pequeña cascada baja por la pared hasta una pila de piedra."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa pequeña con un techo rojo alto y un horno redondo de ladrillo apoyado contra su lado derecho.",
+			"La parte superior del techo se hunde en el centro, y las tablas del borde se cruzan en cada extremo y terminan en cabezas de serpiente talladas.",
+			"Las tejas son puntiagudas y superpuestas, rojas y rosa polvoriento, con verde amarillento entre ellas.",
+			"Un tubo azul corto con una rueda de válvula roja sale del frente del techo y vuelve a entrar en él, y una alta chimenea azul con remate puntiagudo se eleva desde la parte trasera.",
+			{
+				"working=yes": "Salen bocanadas de vapor blanco del extremo inferior del tubo, y humo gris sale por debajo del remate de la chimenea."
+			},
+			"Bajo el techo, la pared del frente es de yeso blanco entre vigas marrones, con una puerta roja y baja en un pesado marco de madera abajo.",
+			"Los postes de las esquinas están envueltos en piedra oscura y áspera.",
+			"El horno es una cúpula de ladrillos azules, con una chimenea angosta de ladrillo que tiene la parte superior de latón.",
+			{
+				"working=yes": "Humo gris sube de la chimenea del horno."
+			},
+			"Brasas al rojo vivo se ven a través de las barras en el frente del horno y proyectan un resplandor naranja sobre el borde de piedra que lo rodea.",
+			"Detrás del horno, un techo lateral bajo con las mismas tejas rojas cubre troncos y cajones."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Un granero pequeño y sólido, elevado sobre una base de piedra, con un techo alto de pizarra y un pórtico abierto en la mitad izquierda del frente.",
+			"El techo baja con mucha pendiente hacia el frente y hacia atrás, y se curva hacia afuera en la parte inferior.",
+			"Tres gruesas vigas de madera siguen la curva del techo, una en cada extremo y una en el medio, con pizarras azul grisáceo astilladas y un poco de musgo entre ellas.",
+			"Las paredes no tienen ventanas y son de tablas marrón dorado, con una banda de paneles verdes cerca del piso.",
+			"Unos escalones de piedra blanca con costados curvos suben al pórtico entre dos postes.",
+			"En el pórtico hay tres grandes tinajas verdes de arcilla, un cajón y unos barriles.",
+			"La base de piedra tiene una hilera de arcos bajos."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Un edificio largo de vitral, con un techo redondeado que es plano en la parte superior.",
+			"A lo largo de la parte superior plana corre una franja de tablas moradas, entre dos gruesos tubos azules que terminan en perillas redondas de vidrio azul.",
+			"A ambos lados de la franja, el techo se curva hacia abajo en paneles de vidrio enmarcados en latón, con un diseño en turquesa, violeta y verde lima.",
+			"Las paredes laterales de abajo son de vitral azul oscuro con un diseño de hojas rosadas, sobre una base baja y blanca.",
+			"El frente y la parte trasera son iguales, cada uno una pared blanca y verde azulada con tres entradas abiertas en arco, apuntadas en la parte superior y enmarcadas en latón deslustrado.",
+			"Sobre las entradas, un tubo azul cruza la pared, y encima del tubo hay una ventana baja y apuntada con hojas de vidrio azul, verde y violeta.",
+			"Por las entradas se ve que el piso es de tierra rojiza y desnuda, arada en surcos."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio pequeño de piedra oscura en dos partes: una sala cerrada a la izquierda y una sala más baja, con los lados abiertos, a la derecha.",
+			"Ambas partes tienen techos de mucha pendiente con tejas azules, bordeados de cobre, y una valla de hierro negro con barrotes puntiagudos recorre la parte superior de cada uno.",
+			"Tres tubos de estufa de metal con remates puntiagudos de cobre sobresalen de la sala cerrada, uno del frente del techo, otro de la parte trasera y otro de la pared izquierda.",
+			{
+				"working=yes": "Sale humo gris de los tres tubos de estufa."
+			},
+			"En la pared del frente de la sala cerrada hay una puerta angosta de color rojo oscuro y una ventana rojo vivo, ambas apuntadas en la parte superior.",
+			"La sala abierta tiene pilares de piedra en las esquinas, y dentro hay dos grandes estufas de cobre, con fuego que se ve por las ranuras de sus costados."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Una choza de madera pequeña y cuadrada con un techo de cúpula alto, sostenido en las esquinas por cuatro gruesos troncos de árbol.",
+			"La cúpula está hecha de gruesas capas irregulares de tejas de madera, claras abajo y naranja oxidado más arriba, con musgo entre ellas.",
+			"Bandas planas de metal azul grisáceo se curvan hacia abajo sobre ella, y una planta verde y frondosa crece en la cima.",
+			"La cúpula descansa sobre un cuadrado de pesados troncos rojizos con extremos puntiagudos, y pequeñas plantas frondosas crecen donde los troncos se cruzan.",
+			"Los troncos bajo las esquinas tienen muñones puntiagudos de ramas rotas, y sus raíces se extienden sobre el suelo.",
+			"Las paredes entre los troncos son bajas, con tablas claras en la parte superior y tiras de madera tejidas en zigzag debajo.",
+			"En el frente hay una entrada ancha y abierta con un hacha apoyada a su lado, y dentro hay un barril de madera, una olla verde y una pila de sacos."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Una gran cabaña de troncos y corteza, con una casa principal alta a la derecha, un ala más baja a la izquierda y tres enormes tocones de árbol sobre el techo principal.",
+			"El tocón más grande está erguido en la parte trasera, con un borde claro y dentado, y una pequeña torrecilla redonda de madera con techo puntiagudo está sobre él.",
+			"Los otros dos tocones se inclinan hacia afuera en el frente y muestran sus anillos, con rocas musgosas entre ellos.",
+			"Debajo de los tocones, el techo se abulta hacia afuera en capas irregulares, naranja arriba y beige abajo.",
+			"El ala baja tiene la parte superior plana, que es una terraza de tablas con barandilla y dos bancos.",
+			"A la altura de la terraza, gruesos troncos rojizos rodean toda la cabaña, y sus extremos claros están tallados como cabezas de castor con narices grandes, dientes delanteros grandes y ceños fruncidos de enojo.",
+			"Bajo los troncos, un tronco de árbol con espinas y raíces extendidas está en cada esquina, y hay pequeñas ventanas redondas en las paredes.",
+			"En el frente del ala baja hay una puerta redonda verde azulada, bajo un toldo beige con una franja verde y azul, con un barril de agua azul vivo a la izquierda y una pila de cajones a la derecha."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Un cobertizo de madera bajo y ancho, con un techo de poca pendiente y el frente abierto.",
+			"Un tronco muy grueso con corteza naranja y áspera recorre la parte superior del techo de adelante hacia atrás, y sus extremos puntiagudos sobresalen de las paredes.",
+			"A cada lado del tronco, una pendiente de tejas beige desgastadas con manchas de musgo baja hasta un pesado borde de metal azul grisáceo.",
+			"La cabeza tallada de un lobo cuelga bajo el extremo delantero del tronco, con ojos claros e inclinados, orejas largas y puntiagudas y una barba desgreñada.",
+			"Debajo de la cabeza, cortinas verde vivo están recogidas a lo ancho del frente abierto.",
+			"En un lado de la abertura, dos postes sostienen un toldo verde con un rombo amarillo, sobre un pequeño banco de madera con una hoz encima.",
+			"Dentro del cobertizo hay barriles, una olla azul con hierbas frondosas, una bolsa marrón y una pila de sacos blancos.",
+			"Las otras tres paredes son de tablas naranjas entre postes oscuros, decoradas con medias lunas de metal oscuro.",
+			"Delgadas vetas y hilos de luz azul claro se elevan alrededor del cobertizo, y chispas azul vivo flotan en el aire."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Una cabaña de madera muy pequeña con un techo alto y redondeado y un pequeño patio cercado a lo largo de un lado.",
+			"La parte superior del techo está cubierta de tejas verde vivo, y sus bordes inferiores, de mucha pendiente, son de piedra gris clara sujeta con delgadas correas de hierro.",
+			"Las paredes son de tablas amarillo anaranjado, con una hilera de paneles verdes cerca del suelo.",
+			"En el extremo del frente, un grueso arco de madera oscura rodea una entrada abierta, y dentro hay un barril y dos cajones apilados.",
+			"Un letrero de madera con la parte inferior en punta cuelga de una pesada viga sobre el arco.",
+			"Una tinaja verde está a un lado de la entrada, y al otro lado hay una pequeña tina con verduras claras y redondas.",
+			"El patio está cerrado con un travesaño entre dos gruesos postes, y cubierto en parte por un toldo de tela con zigzags amarillos y grises y una franja verde y azul.",
+			"Debajo y alrededor del toldo hay un barril grande, otra tinaja verde, un jarro marrón y sacos blancos.",
+			"Alrededor de toda la cabaña, altas y delgadas columnas de luz azul ondulan en el aire, y chispas azul vivo flotan entre ellas."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Una casa pequeña con paredes blancas, un techo morado alto y de mucha pendiente, y una media cúpula de vitral en un extremo.",
+			"La cúpula está sobre el extremo redondeado de la casa, y el extremo opuesto es plano.",
+			"Su vidrio es azul, violeta y verde lima, entre costillas curvas de latón.",
+			"El techo está hecho de tablas moradas, y un grueso cilindro de latón está a lo largo de su parte superior, con vidrio azul en sus extremos y broches puntiagudos de latón colgando de él.",
+			{
+				"level=1,2": "Costillas curvas de latón dividen las pendientes del techo, y un alto tubo de vidrio azul está contra el extremo plano, opuesto a la cúpula."
+			},
+			"Una ancha canaleta de latón rodea toda la casa bajo el techo, verde por el tiempo en su interior y llena en parte de tubos azules.",
+			"Las paredes de abajo son blancas, con una banda de verde azulado desteñido en la parte superior, y largos paneles de azul oscuro y latón decoran las esquinas.",
+			"En el frente hay una entrada apuntada enmarcada en latón, y las otras paredes tienen ventanas delgadas y apuntadas.",
+			{
+				"level=1": "Junto a la entrada hay un banco bajo de madera, una tinaja verde, un trozo suelto de tubo azul y un cajón con una olla pequeña encima.",
+				"level=2&choice=0": "Un toldo azul violáceo cuelga sobre la entrada, estampado con capullos de flor claros.",
+				"level=2&choice=1": "Un toldo morado cuelga sobre la entrada, sostenido por brazos articulados de latón, a medio recoger, con su borde delantero caído."
+			},
+			{
+				"level=2": "Junto a la entrada hay una tinaja verde, un trozo suelto de tubo azul, un cajón, un barril de agua azul vivo y un banco bajo con un rollo de tela morada encima, y más tela morada cuelga en el extremo plano y en la pared trasera."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Un carromato abierto bajo un amplio toldo de tela naranja, sostenido por cuatro altos postes de madera.",
+			"La tela tiene un diseño de espirales amarillas y rombos azules y rojos, con franjas dentadas de azul cielo en los bordes.",
+			"Una larga tira se arquea sobre el carromato de adelante hacia atrás, y otras dos la cruzan de lado a lado, combadas entre los postes.",
+			"El carromato es una plataforma con costados bajos de tablas y grandes ruedas de radios.",
+			"En el frente hay un grueso arco de madera con dos angostas cintas naranjas colgando en él, y una ancha rampa de tablas sube a través de él.",
+			"En la plataforma hay una tinaja verde, un cajón y unos sacos.",
+			"En el suelo alrededor del carromato hay una caja de juncos, un barril, una pila de cajones, más sacos y una hoz apoyada en una rueda."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Un cobertizo de madera bajo y ancho, con un techo de poca pendiente y el frente abierto.",
+			"Un tronco muy grueso con corteza naranja y áspera recorre la parte superior del techo de adelante hacia atrás, y sus extremos puntiagudos sobresalen de las paredes.",
+			"A cada lado del tronco, una pendiente de tejas beige desgastadas con manchas de musgo baja hasta un pesado borde de metal azul grisáceo.",
+			"La cabeza tallada de un lobo cuelga bajo el extremo delantero del tronco, con ojos claros e inclinados, orejas largas y puntiagudas y una barba desgreñada.",
+			"Debajo de la cabeza, cortinas verde vivo están recogidas a lo ancho del frente abierto.",
+			"En un lado de la abertura, dos postes sostienen un toldo verde con un rombo amarillo, sobre un pequeño banco de madera con una hoz encima.",
+			"Dentro del cobertizo hay barriles, una olla azul con hierbas frondosas, una bolsa marrón y una pila de sacos blancos.",
+			"Las otras tres paredes son de tablas naranjas entre postes oscuros, decoradas con medias lunas de metal oscuro."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Un carromato de madera con un techo redondeado de tela morado intenso que se extiende por un lado como toldo.",
+			"La tela está sobre costillas de madera arqueadas, y tiene cosidos cuadrados azul violáceo, cada uno con el contorno claro de un capullo de flor entre dos hojas.",
+			"El toldo cuelga entre dos postes altos, con unas pocas cuerdas vacías tendidas debajo.",
+			"En el suelo bajo el toldo hay cajones, tinajas de arcilla, una pala y una caja de madera con gruesos hongos naranjas.",
+			"Un poco más allá de uno de los postes, una gran olla azul grisácea con flores blancas y una hoz están sobre una mesa baja.",
+			"En ese extremo del carromato, una rampa de tablas baja hasta el suelo.",
+			"A lo largo del lado opuesto, más hongos naranjas llenan una hilera de cajas sobre las ruedas de radios."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Un pequeño patio de mercado cuadrado, con una valla baja de madera alrededor y un puesto en cada esquina.",
+			"La entrada está en el frente, entre dos postes grises con un letrero largo, oscuro y en blanco en la parte superior.",
+			"Dos de los puestos son casetas de madera con techos redondeados rojos, armazones grises de madera y paredes de tablas amarillas con paneles verdes en la parte inferior.",
+			"La caseta más pequeña está en la esquina delantera izquierda, con un pequeño toldo de tela sobre un banco tallado en su lado derecho.",
+			"La caseta más grande está en la esquina trasera derecha, con una tapa roja de madera sostenida abierta en el lado que da al patio, y un letrero con forma de escudo colgando de un poste.",
+			"Los otros dos puestos son mesas, cada una con sombra de una tela beige sobre cuatro postes, con zigzags dorados y una franja verde y azul.",
+			"En la mesa delantera derecha hay un hacha, un martillo y un tazón de madera, con cajones apilados al lado.",
+			"En la mesa trasera izquierda hay colmillos blancos y curvos, huesos pequeños y un tazón de madera lleno, con barriles y tinajas verdes al lado.",
+			"Un resplandor azul brumoso llena el centro del patio, y altos hilos de luz azul se elevan de él."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Una pequeña iglesia de piedra blanca y madera marrón, con un techo de mucha pendiente y una torre redonda que sale desde el techo cerca del frente.",
+			"La torre tiene angostas ventanas de ámbar, un techo puntiagudo de pizarra azul grisácea y largos estandartes rojos con diseños blancos en sus lados.",
+			"El techo principal es de pizarra azul grisácea con un poco de musgo, y cada lado baja en dos escalones que se curvan hacia afuera en la parte inferior.",
+			"En los extremos delantero y trasero del techo, gruesas vigas de madera siguen estas curvas y se vuelven hacia arriba en las puntas.",
+			"Las paredes son grandes bloques de piedra blanca entre maderos oscuros, sobre una ancha base de ladrillo gris.",
+			"En las paredes hay altas ventanas apuntadas de vidrio de ámbar con marcos dorados, tres a lo largo de cada lado, una atrás y una adelante.",
+			"Debajo de la ventana del frente, unos escalones de piedra suben a un arco ancho y bajo sin puerta, con un piso de tablas adentro.",
+			"Una rampa lisa y angosta de piedra blanca baja por el centro de los escalones.",
+			"Unas pocas chispas azules flotan alrededor de la base de las paredes."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de campo alta y angosta de tres pisos, con un pórtico en el frente, un pórtico de almacenamiento en un lado y una gran rueda de molino montada en lo alto de la pared sobre el pórtico de almacenamiento.",
+			"Las paredes son de piedra blanca entre vigas marrones.",
+			"La casa y los dos pórticos tienen cada uno un techo de pizarra azul grisácea con mucha pendiente arriba que se curva hacia afuera abajo, con gruesas vigas de madera a lo largo de sus bordes.",
+			"Una viga larga y curva recorre la parte más alta de la casa y se eleva mucho en un extremo.",
+			{
+				"working=no": "La rueda del molino es de madera, con anchas tablillas alrededor del borde, y no está girando.",
+				"working=yes": "La rueda del molino es de madera, con anchas tablillas alrededor del borde, y gira con agua azul claro corriendo sobre ella."
+			},
+			{
+				"working=no": "Pequeñas ventanas apuntadas con vidrio de ámbar están en las paredes blancas.",
+				"working=yes": "Pequeñas ventanas apuntadas están en las paredes blancas, y una luz naranja brilla desde ellas."
+			},
+			"Anchos escalones de tablas suben al pórtico del frente, y entre los dos pórticos hay una puerta roja y baja.",
+			"En el pórtico de almacenamiento hay cajones, sacos, un barril y una gran hoz."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una cabaña de piedra pequeña, cuadrada y de un piso, con un techo de mucha pendiente que se curva hacia afuera en la parte inferior.",
+			"El techo está cubierto de pizarras azul grisáceo con un poco de musgo entre ellas.",
+			"Gruesas vigas de madera siguen la curva del techo a lo largo de sus bordes delantero y trasero.",
+			{
+				"level=2": "Una chimenea azul y redonda con un remate puntiagudo de metal está en un lado del techo."
+			},
+			"Las paredes son grandes bloques de piedra clara entre vigas marrones, sobre una base de arcos bajos de piedra.",
+			"La pared del frente tiene una ventana a la izquierda y una puerta roja a la derecha, con unos pocos escalones de piedra hasta la puerta.",
+			{
+				"livedin=no": "Las ventanas, en las cuatro paredes, son apuntadas en la parte superior, con vidrio de ámbar y barrotes negros curvos.",
+				"livedin=yes": "Las ventanas, en las cuatro paredes, son apuntadas en la parte superior, con barrotes negros curvos, y una luz naranja brilla desde ellas."
+			},
+			{
+				"level=1": "Tres soportes de madera rematados con metal azul sobresalen de la pared del frente, sobre la ventana y la puerta.",
+				"level=2": "Un toldo beige con una franja verde y azul cuelga sobre la ventana del frente, y un farol brilla en naranja sobre un soporte junto a la puerta."
+			},
+			{
+				"level=1": "En el suelo bajo la ventana del frente hay un cajón de madera, una gran tinaja verde y un banco vacío.",
+				"level=2": "En el suelo bajo el toldo hay un cajón de madera, una gran tinaja verde y un banco con una hoz y una pequeña olla azul encima."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Un tanque pequeño y redondo de metal azul, separado del suelo por cuatro gruesos postes de madera.",
+			"El tanque tiene una tapa lisa en forma de cúpula y bandas de latón en la parte superior e inferior, y una gran rueda de válvula roja sobresale de su lado izquierdo.",
+			"En el frente, un pequeño pico se dobla hacia abajo.",
+			"Del lado derecho, un tubo más grueso se curva hacia el suelo, con una rueda roja más pequeña.",
+			"Una botella azul y redonda con un corcho en el cuello está en el suelo, frente a este tubo."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller pequeño con un techo rojo de mucha pendiente sobre dos mitades: una sala cerrada a la izquierda y una sala abierta con hornos a la derecha.",
+			"La parte superior del techo se hunde en el centro, y las tablas del borde se cruzan en cada extremo y terminan en cabezas de serpiente talladas.",
+			"Las tejas son puntiagudas y superpuestas, rojas y rosa polvoriento, con verde amarillento entre ellas.",
+			"Un grueso tubo azul sale del frente del techo, lo cruza y vuelve a entrar doblado.",
+			"Dos altas chimeneas azules se elevan sobre el techo, una atrás con remate puntiagudo y otra en el extremo derecho que está abierta en la parte superior.",
+			{
+				"working=yes": "Sale humo gris de ambas chimeneas."
+			},
+			"La sala cerrada tiene paredes de yeso blanco y tablas rojas sobre una base de piedra, con una puerta roja y baja en el frente, en un grueso marco de madera.",
+			"La sala abierta no tiene paredes, solo postes envueltos en piedra áspera y oscura.",
+			{
+				"working=no": "Dos estufas redondas de hierro están entre los postes sobre un piso de metal azul, una detrás de la otra, con ranuras rojas en sus costados y sin llamas arriba.",
+				"working=yes": "Dos estufas redondas de hierro están entre los postes sobre un piso de metal azul, una detrás de la otra, con altas llamas naranjas ardiendo encima."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"Una cabaña de madera con forma de letra L, con techos rojos de mucha pendiente.",
+			"La parte larga es el salón principal, que se extiende por la parte trasera, y la parte corta sale hacia el frente por la izquierda y contiene la entrada.",
+			"La parte superior del techo del salón se hunde en el centro, y en ambos extremos las tablas del borde se cruzan y terminan en cabezas de serpiente talladas.",
+			"Gruesas vigas de madera recorren la parte superior del techo más pequeño sobre la entrada y se curvan hacia arriba.",
+			"Ambos techos están cubiertos de tejas puntiagudas y superpuestas, rojo vivo cerca de la parte superior y rosa grisáceo más abajo, con verde amarillento entre ellas.",
+			"Las paredes son de yeso blanco arriba y de tablas rojas abajo, y los postes de las esquinas están envueltos en pesada piedra oscura.",
+			"En el frente de la parte de la entrada hay una puerta roja, ancha y baja, bajo una pesada viga de madera, y un letrero con forma de escudo cuelga encima.",
+			"A la derecha de la entrada, el salón no tiene paredes, solo postes.",
+			"Bajo su techo allí, cueros rojos cuelgan de cuerdas entre palos, junto a cajones, sacos, una olla azul y un barril de agua azul vivo."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una casa de madera pequeña y cuadrada, más alta que ancha, con un techo de mucha pendiente y cabezas de serpiente talladas en ambos extremos del techo.",
+			"La parte superior del techo se hunde en el centro y se curva hacia arriba en el frente y en la parte trasera, donde las tablas de los bordes se unen y terminan en un par de cabezas de serpiente, que miran en direcciones opuestas con la boca abierta.",
+			"El techo está cubierto de tejas puntiagudas y superpuestas, rojas y morado grisáceo, con verde amarillento visible entre ellas.",
+			{
+				"level=0": "Una viga lisa y recta recorre el centro de cada pendiente.",
+				"level=1,2": "Una viga tallada recorre el centro de cada pendiente y se enrosca hacia afuera arriba y abajo."
+			},
+			{
+				"level=1,2": "Justo bajo el techo, una hilera de largos colmillos blancos y curvos sobresale de cada pared."
+			},
+			"Las paredes son de yeso blanco arriba, tablas rojas en el medio y piedra oscura abajo, entre postes de las esquinas azul negruzco con pequeñas púas blancas incrustadas.",
+			{
+				"level=2": "Largos estandartes rojos pintados con diseños blancos puntiagudos cuelgan en las esquinas, y tela roja está tendida sobre las paredes laterales."
+			},
+			{
+				"level=0,1": "En el centro de la pared del frente hay una puerta roja pequeña con bandas de hierro negro, bajo una gruesa tabla.",
+				"level=2": "En el centro de la pared del frente hay una puerta roja pequeña con bandas de hierro negro, bajo una gruesa tabla y un toldo rojo."
+			},
+			"Sobre la puerta hay dos ventanas oscuras con forma de lágrima, una al lado de la otra.",
+			{
+				"level=0,1": "Sobre las ventanas, bajo la cumbrera del techo, hay un triángulo de yeso blanco con un madero vertical.",
+				"level=2": "Sobre las ventanas, bajo la cumbrera del techo, cuelga el gran cráneo de una bestia, verde claro, con el hocico apuntando hacia abajo."
+			},
+			{
+				"level=0": "La pared trasera tiene otras dos ventanas con forma de lágrima y no tiene puerta.",
+				"level=1,2": "La pared trasera tiene otras dos ventanas con forma de lágrima, una más grande encima de ellas, y no tiene puerta."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un pequeño aserradero, abierto en el frente y en la parte trasera, con una gran rueda hidráulica que sobresale por la parte superior.",
+			"Los dos lados largos son paredes de troncos apilados, y un grueso arco redondo de madera está sobre cada extremo abierto.",
+			"No hay techo entre los arcos, y la mitad superior de la rueda se eleva por ese hueco.",
+			{
+				"working=no": "La rueda tiene paletas de metal azul, con una hilera de púas de madera a lo largo de cada borde, y no está girando.",
+				"working=yes": "La rueda tiene paletas de metal azul, con una hilera de púas de madera a lo largo de cada borde, y gira lentamente, con agua azul claro corriendo sobre ella."
+			},
+			"Su eje es un tronco tallado que cruza todo el edificio y descansa sobre un alto tronco de árbol bifurcado fuera de cada pared.",
+			{
+				"working=no": "Dentro del arco delantero, una gran sierra circular con largos dientes dentados de acero está erguida entre dos vigas oscuras en el suelo, y no está girando.",
+				"working=yes": "Dentro del arco delantero, una gran sierra circular con largos dientes dentados de acero gira erguida entre dos vigas oscuras en el suelo, mientras un tronco se desliza por ellas hacia la sierra."
+			},
+			"En el suelo, al frente, hay tres gruesos troncos a la izquierda y unas pocas tablas cortadas a la derecha.",
+			"Una viga recorre la parte superior de cada pared y sobresale por ambos extremos, y cada uno de los cuatro extremos está tallado como la cabeza de un castor con el ceño fruncido y largos dientes delanteros.",
+			"Los postes de las esquinas bajo las cabezas son toscos tocones de árbol, con sus raíces extendidas sobre el suelo."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Un gran almacén de madera, largo y con techo redondeado, elevado del suelo sobre postes cortos y gruesos.",
+			"El techo está hecho de tablas, rojas en la parte superior y gris blanquecino más abajo, con correas de hierro que lo cruzan.",
+			"Una pequeña sala con su propio techo rojo redondeado está encima, en el centro.",
+			"En el frente, una ancha rampa sube a una plataforma abierta.",
+			"A cada lado de la rampa hay un pórtico con un pequeño techo redondeado y una barandilla baja.",
+			"Un toldo de rayas de tela color crema, amarillo y verde cuelga sobre la plataforma, entre los dos pórticos.",
+			"Cajones, barriles, sacos, ollas verdes de arcilla y bloques de piedra gris están apilados en la plataforma y en los pórticos.",
+			"Las paredes de los extremos son de tablas amarillas, cada una con una rueda oscura de radios montada en ella, y la pared trasera es de tablas amarillas con paneles verdes en la parte inferior."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Un pequeño puesto de madera, abierto en el frente, con un techo rojo, bajo y redondeado.",
+			"El centro del techo es de tablas rojo vivo, los bordes inferiores son de tablas claras y desgastadas, y cortas correas de hierro azul unen ambas partes.",
+			"Los otros tres lados son paredes de tablas marrón anaranjado, con paneles verdes en la parte inferior.",
+			"Una mesa tosca está en el frente abierto con una pequeña tina de madera encima, y detrás hay cajones, un barril y una tinaja verde de arcilla.",
+			"Un tramo corto de valla sobresale junto al poste izquierdo.",
+			"En el lado derecho del puesto, un techo rojo más pequeño e inclinado cubre más cajones, un segundo barril y otra tinaja verde con una banda azul."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller de dos pisos con paredes blancas, techos morados y tubos de latón y azules a lo largo de cada borde.",
+			"La planta baja es ancha, y el piso superior es un bloque más pequeño en la parte trasera, bajo un techo morado bajo, en forma de cúpula, con correas de latón.",
+			{
+				"working=no": "La mitad de una gran rueda dentada sobresale por una ranura en la parte superior de la cúpula, y no está girando.",
+				"working=yes": "La mitad de una gran rueda dentada sobresale por una ranura en la parte superior de la cúpula, girando lentamente, con agua azul claro que salpica desde ella."
+			},
+			"Delante del piso superior, un techo morado de mucha pendiente cubre la parte delantera de la planta baja, sobre la puerta, y un grueso tubo de latón con un extremo de vidrio azul está a lo largo de su parte superior.",
+			"A la izquierda del piso superior, la planta baja tiene un techo largo y curvo de vitral azul y verde.",
+			"Las ventanas de las paredes son angostas y apuntadas en la parte superior, enmarcadas en latón.",
+			{
+				"storm=no": "En la esquina delantera izquierda, hay barriles apilados sobre una pequeña plataforma de madera, y un toldo morado sobre varillas de latón cuelga a medio recoger encima de ellos.",
+				"storm=yes": "En la esquina delantera izquierda, hay barriles apilados sobre una pequeña plataforma de madera, y un amplio toldo morado está extendido sobre varillas de latón encima de ellos."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Un pequeño patio de mercado cuadrado, con una valla baja de madera alrededor y un puesto en cada esquina.",
+			"La entrada está en el frente, entre dos postes grises con un letrero largo, oscuro y en blanco en la parte superior.",
+			"Dos de los puestos son casetas de madera con techos redondeados rojos, armazones grises de madera y paredes de tablas amarillas con paneles verdes en la parte inferior.",
+			"La caseta más pequeña está en la esquina delantera izquierda, con un pequeño toldo de tela sobre un banco tallado en su lado derecho.",
+			"La caseta más grande está en la esquina trasera derecha, con una tapa roja de madera sostenida abierta en el lado que da al patio, y un letrero con forma de escudo colgando de un poste.",
+			"Los otros dos puestos son mesas, cada una con sombra de una tela beige sobre cuatro postes, con zigzags dorados y una franja verde y azul.",
+			"En la mesa delantera derecha hay un hacha, un martillo y un tazón de madera, con cajones apilados al lado.",
+			"En la mesa trasera izquierda hay colmillos blancos y curvos, huesos pequeños y un tazón de madera lleno, con barriles y tinajas verdes al lado."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una pequeña cabaña de troncos con un enorme taladro dentro, y una hilera de tres grandes ruedas de metal a su izquierda.",
+			"La cabaña tiene un techo rojo redondeado con bordes de madera clara y correas de metal azul.",
+			"El centro de su pared delantera está abierto, y el taladro cuelga allí, apuntando hacia abajo a un foso de tierra removida.",
+			"El taladro es un grueso cono de metal gris azulado con hojas retorcidas.",
+			"A la derecha de la abertura, un grueso tubo azul con anillos de latón sale del techo y baja doblado hasta el suelo, al frente, con una rueda de válvula roja cerca del extremo.",
+			"Las tres ruedas están una detrás de otra, de adelante hacia atrás.",
+			{
+				"working=no": "Las dos primeras son ruedas dentadas de latón y metal azul, una más pequeña y otra más grande, cada una inmóvil entre dos postes de madera tallados.",
+				"working=yes": "Las dos primeras son ruedas dentadas de latón y metal azul, una más pequeña y otra más grande, cada una girando entre dos postes de madera tallados."
+			},
+			"La tercera rueda, al fondo, es la más ancha, con paletas planas de metal entre dos gruesos bordes de latón, y su mitad inferior está hundida en una base de metal oscuro.",
+			{
+				"working=yes": "Bocanadas de vapor blanco suben entre la rueda más ancha y la cabaña."
+			},
+			"En el suelo, entre las ruedas y la abertura de la cabaña, hay dos cajones, un barril de agua azul vivo, una pala y un pico."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Una casa de dos pisos de madera marrón y piedra blanca, con una torre gruesa y redonda en su lado derecho, cerca de la parte trasera.",
+			"La torre es un poco más alta que la casa y tiene un techo puntiagudo de pizarra azul grisácea con un borde de madera.",
+			"Sus paredes son de tablas en la parte superior y de piedra blanca abajo, con dos bandas de bloques de piedra áspera alrededor.",
+			"El techo principal es de la misma pizarra azul grisácea, de mucha pendiente y con un poco de musgo, con lados que se curvan hacia afuera en la parte inferior.",
+			"En los extremos delantero y trasero del techo, barandas de madera siguen la curva y sobresalen por encima de la parte superior.",
+			"Un largo estandarte rojo con diseños blancos puntiagudos cuelga bajo la cumbrera del techo en cada extremo.",
+			"Hay ventanas angostas y apuntadas de vidrio de ámbar en el piso superior.",
+			"A nivel del suelo, en la pared del frente, hay una puerta roja, ancha y baja.",
+			"Un banco tallado con una pequeña olla azul encima está frente a la torre, y un barril y un cajón están detrás de él."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de dos pisos de piedra clara verde grisácea, con un techo azul de mucha pendiente.",
+			"Su esquina delantera derecha está abierta en ambos pisos, con un balcón arriba y un pórtico abajo.",
+			"Las tejas del techo son azul vivo, con espeso musgo verde amarillento creciendo sobre las más bajas.",
+			"En el frente y en la parte trasera, pesadas vigas de piedra enmarcan un extremo puntiagudo del techo.",
+			"Una chimenea de metal azul con remate puntiagudo está en la parte trasera del techo.",
+			{
+				"working=yes": "Humo gris claro sale por debajo del remate de la chimenea."
+			},
+			"El balcón tiene una barandilla de madera marrón rojiza, y allí se guardan barriles y tinajas de arcilla bajo una tela naranja con un diseño en espiral.",
+			"Entre los pisos, una canaleta de piedra llena de agua azul vivo rodea toda la casa.",
+			"El pórtico de abajo tiene el piso pavimentado, con sacos, una olla azul y cajones encima, y a su izquierda hay un arco oscuro con musgo verde desgarrado colgando en él.",
+			"Las ventanas son simples aberturas, redondeadas en la parte superior y negras por dentro."
+		]
+	},
+	"Path": {
+		"text": [
+			"Un pequeño cuadrado plano de tierra marrón desnuda, con manchas más claras de barro seco en el centro.",
+			"Pequeñas piedras blancas y grises están a lo largo de sus bordes.",
+			"Donde se unen varios cuadrados, forman un solo sendero de tierra con piedritas a ambos lados."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Un cuadrado de pavimento azul grisáceo claro con esquinas redondeadas, colocado a ras del suelo.",
+			"Bloques lisos, algo morados, forman un ancho borde alrededor.",
+			"Dentro del borde hay adoquines cuadrados y gastados, muy juntos entre sí y más oscuros hacia los bordes."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Un pequeño cobertizo de campo con un techo redondeado de color rojo vivo y un toldo de tela extendido desde un lado.",
+			"El techo está hecho de tablas rojas, con bandas negras que lo curvan de lado a lado.",
+			"En cada extremo, bajo la curva del techo, un adorno de metal oscuro con hojas enroscadas está fijado a la madera.",
+			"Las paredes de abajo son de tablas marrón amarillento, con una franja de paneles verdes cerca del suelo.",
+			"El extremo delantero está abierto entre dos postes oscuros, con cajones a un lado y ollas verdes al otro.",
+			"El toldo va desde la pared lateral hasta dos postes, y su tela es color crema con zigzags amarillos y grises y un borde verde y azul.",
+			"Más allá de los postes, un extremo liso y marrón de la tela cuelga hasta el suelo.",
+			"Debajo del toldo hay barriles, sacos blancos y otra olla verde."
+		]
+	},
+	"Port": {
+		"text": [
+			"Un muelle de madera con dos casetas de techo rojo, una al lado de la otra, en la parte trasera, y un angosto embarcadero que se extiende desde el lado izquierdo del frente.",
+			"La caseta de la derecha es alta y angosta, con un techo de mucha pendiente cubierto de tejas, paredes de tablas amarillas y un armazón de madera clara.",
+			"Su frente está abierto, con cortinas rojas, dos arpones apoyados junto a la abertura y un farol de hierro con resplandor naranja colgando encima.",
+			"Dos bancos tallados están a lo largo de su pared izquierda, frente a la otra caseta.",
+			"La caseta de la izquierda es más baja, con un techo redondeado sostenido por dos bandas de metal oscuro, y un toldo rojo remendado sobre postes en su frente.",
+			"Frente al toldo hay una tina con pescados azules y amarillos y un cofre con bandas de metal.",
+			"En el borde derecho del muelle, frente a la caseta alta, un gran pescado naranja con forma de tiburón cuelga por la mandíbula de un poste, con un ancla azul grisácea al lado.",
+			"El muelle y el embarcadero se apoyan en pilares redondos de piedra con remates oscuros en forma de cúpula, y pesadas cadenas cuelgan de los dos pilares del extremo del embarcadero."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio de piedra bajo y ancho con un techo azul de mucha pendiente sobre su parte izquierda, y dos máquinas de cobre sobre el techo plano de su parte derecha.",
+			"El techo de mucha pendiente tiene tejas azul vivo, cubiertas a medias de musgo verde amarillento, y en cada extremo un par de vigas de piedra se une bajo un bloque cuadrado.",
+			"Las máquinas del techo plano son redondeadas y con forma de cúpula, y están dentro de un muro blanco bajo.",
+			"Un canal de piedra con agua azul vivo rodea todo el edificio, en la parte superior de las paredes.",
+			"Las paredes son de piedra marrón y dorada entre pilares verde grisáceo, con pequeñas ventanas negras redondeadas en la parte superior.",
+			"La esquina delantera izquierda es un pórtico abierto con piso pavimentado claro y cortinas naranjas recogidas, y tinajas de arcilla dentro.",
+			"En el extremo derecho de la pared del frente, y en el centro de la pared trasera, hay una pila de tres gruesos cilindros azules con extremos de cobre y una perilla redonda de vidrio azul.",
+			{
+				"working=yes": "Salen bocanadas de vapor blanco junto a las perillas de vidrio."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Un pequeño carromato con ruedas de radios, con los lados abiertos y un techo redondeado de brillantes escamas de pescado.",
+			"Las escamas son grandes, azules y turquesa, y se superponen entre costillas de madera arqueadas, con huecos a lo largo de sus bordes inferiores irregulares.",
+			"A través de los lados abiertos se ven ollas verdes, sacos remendados y cajones sobre el piso de tablas del carromato.",
+			"A lo largo de un lado, cinco pescados gordos con el vientre amarillo cuelgan de una cuerda combada, sobre las ruedas.",
+			"En el suelo, debajo de ellos, hay un barril de agua azul vivo con más pescados que sobresalen de él, y dos cajones con una hoja en forma de gancho y una olla pequeña encima.",
+			"Junto a los cajones, un pescado grande está sobre una mesa baja de madera.",
+			"En el extremo del carromato más cercano a la mesa, un ancla pesada de hierro cuelga de un gancho, junto a un arpón largo con ganchos."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Un pequeño carromato de madera con un techo corto y redondeado de tela verde y los lados abiertos.",
+			"El techo es una sola banda de tela verde vivo, extendida sobre cuatro arcos de madera y pintada con rombos amarillos.",
+			"Una gruesa viga cuadrada recorre la parte superior y sobresale por ambos extremos.",
+			"El carromato tiene paredes bajas de tablas, y sobre ellas se ven dentro un barril, unos cajones y una olla azul con tallos secos.",
+			"En un extremo, una rampa de tablas baja hasta el suelo.",
+			"En el suelo, a lo largo de un lado, hay dos sacos apilados con una hoz encima, un banco bajo con una pala encima y una segunda olla con tallos secos junto a una diminuta vacía.",
+			"Una valla baja de travesaños recorre el lado opuesto y cruza el extremo contrario a la rampa."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Una pequeña carreta de madera con los costados abiertos y un techo redondeado de tela morado vivo.",
+			"La tela está tensada sobre cuatro arcos, y partes de su borde inferior están enrolladas y atadas en ambos extremos.",
+			"Una viga gruesa recorre la parte superior y sobresale por delante y por detrás.",
+			"La carreta tiene paredes bajas de tablones oscuros, y por encima de ellas se ven dentro macetas verdes, un saco claro, cajones y una caja de hongos naranjas y gruesos.",
+			"En un extremo de la carreta, una rampa de tablones y tiras de metal baja hasta el suelo.",
+			"En el suelo, junto a las ruedas de radios, hay una maceta redonda gris azulado con florecitas blancas.",
+			"Junto a la maceta, una hoz está atravesada sobre dos cajones, y una pala descansa sobre un banco bajo de madera."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Una carreta pesada de madera construida como jaula para animales, abierta al frente y cerrada con barrotes de hierro atrás.",
+			"Su armazón es de troncos gruesos de color naranja pálido con metal gris azulado en las uniones, y sus cuatro ruedas son de metal macizo.",
+			"Unos barrotes de hierro se curvan sobre el centro del techo y bajan por ambos lados.",
+			"Delante y detrás de esos barrotes, tiras de cuero rojo con una red de grietas claras cubren el techo y cuelgan en puntas desgarradas.",
+			"Justo dentro del frente abierto, dos huesos blancos y grandes están cruzados sobre el piso de tablas, y hay cajones apilados al fondo.",
+			"En el suelo junto a la carreta hay jaulas pequeñas de hierro, vacías, un hacha grande, una trampa de acero con dientes irregulares y una tina pequeña con unos pocos huevos verde claro."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller de madera con un techo ancho y redondeado, cerrado a la izquierda y abierto a la derecha.",
+			"El techo es de tablas rojo vivo y blancas desgastadas, sujetas con correas de hierro azul, y su franja central queda un poco más alta que los lados.",
+			"De esa franja sale una chimenea de metal azul con tapa puntiaguda.",
+			{
+				"working=yes": "Sale humo gris claro por debajo de la tapa de la chimenea."
+			},
+			"Bajo el techo hay un armazón de vigas gruesas gris claro, que divide el frente en tres partes.",
+			"La parte izquierda tiene paredes de tablas marrón dorado, con una ventana redonda de listones en lo alto y una puerta roja ancha abajo, bajo un toldo de tela amarillo y verde.",
+			"La parte central tiene abajo una pared de tablas y paneles verdes, y arriba un desván abierto, donde hay barriles apilados junto a la base de la chimenea.",
+			{
+				"working=no": "La parte derecha está abierta del piso al techo, y dentro hay cajones, frascos verdes de arcilla, un yunque de hierro enorme y un par de ruedas dentadas grandes, que no están girando.",
+				"working=yes": "La parte derecha está abierta del piso al techo, y dentro hay cajones, frascos verdes de arcilla, un yunque de hierro enorme y un par de ruedas dentadas grandes, que están girando."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una torre angosta de piedra gris azulado oscuro con dos cuerpos más bajos unidos a ella, uno al frente, donde está la puerta, y otro en el lado izquierdo.",
+			"El techo de la torre es alto y puntiagudo, con los lados curvados hacia adentro, y está cubierto de tejas azules grandes y redondeadas.",
+			"Unas cumbreras de cobre recorren las esquinas de este techo y terminan en ganchos curvados hacia arriba.",
+			"Unas bandas de cobre rodean las paredes, y unas púas delgadas de cobre están en las esquinas de los dos cuerpos bajos.",
+			"Todas las ventanas son pequeñas, apuntadas y de color rojo vivo.",
+			"En el cuerpo del frente, un par angosto de puertas rojo oscuro está dentro de un marco apuntado de cobre con bordes ondulados.",
+			{
+				"level=2": "Un estandarte rojo largo con el extremo en punta cuelga a cada lado de las puertas."
+			},
+			"Sobre las puertas, el cuerpo del frente tiene un techo azul pequeño y empinado.",
+			{
+				"level=2": "Unas púas de hierro negro recorren la parte superior del techo azul pequeño."
+			},
+			{
+				"level=0": "En el rincón entre los dos cuerpos bajos hay una fragua redonda de cobre con una tapa oscura, y se ve fuego por las ranuras de su costado.",
+				"level=1,2": "En el rincón entre los dos cuerpos bajos hay una fragua redonda de cobre, con fuego visible por las ranuras de su costado y una chimenea gruesa de cobre que sube hasta la mitad del techo de la torre."
+			},
+			{
+				"level=0": "Un tanque redondo de cobre está acostado sobre la parte superior plana del cuerpo izquierdo.",
+				"level=1,2": "Un tanque redondo de cobre está acostado sobre la parte superior plana del cuerpo izquierdo, y de él sale una tubería pequeña con tapa puntiaguda."
+			},
+			"Unos hilos tenues de luz azul se elevan alrededor de la torre, y pequeñas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una cabaña baja y cuadrada de leños y corteza, con un techo grueso y redondeado y un enorme tocón de árbol encima.",
+			"El tocón es claro, con el borde irregular y sus anillos visibles por dentro, y hay hojas, hierba y rocas cubiertas de musgo gris azulado alrededor de su base.",
+			{
+				"level=1,2": "Unos haces de leños cortados se apoyan contra los lados izquierdo y derecho del tocón."
+			},
+			"Debajo del tocón, el techo se abulta hacia afuera en capas de tejas toscas, naranjas arriba y beige abajo.",
+			{
+				"level=1,2": "En el frente del techo hay una abertura pequeña y oscura con la parte superior redonda, bajo un arco ancho de madera."
+			},
+			{
+				"level=0": "Cuatro leños gruesos de color rojizo enmarcan la parte inferior del techo, y los del frente y de atrás sobresalen de las esquinas, con los extremos cortados en punta.",
+				"level=1,2": "Cuatro leños gruesos de color rojizo con bandas de metal azul enmarcan la parte inferior del techo, y los del frente y de atrás sobresalen de las esquinas, con los extremos cortados en punta."
+			},
+			"Los leños descansan sobre un tronco de árbol en cada esquina, con muñones cortos y puntiagudos de ramas, y con raíces que se extienden por el suelo.",
+			"Entre los troncos, las paredes son de tablas grises arriba y de tiras de madera tejidas abajo, con una pequeña ventana redonda en cada pared lateral.",
+			"Una puerta redonda azul verdoso con un marco grueso de madera está colocada abajo en la pared del frente.",
+			{
+				"level=2": "Sobre la puerta cuelga un toldo naranja con un diseño de espirales doradas y rombos azules, y en el suelo hay un hacha y un frasco de arcilla a la izquierda de la puerta y un barril de agua azul vivo a la derecha."
+			},
+			"Unos hilos tenues de luz azul se elevan alrededor de la cabaña, y pequeñas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una casa pequeña y cuadrada con dos techos redondeados que se unen en ángulo recto.",
+			"Cada techo tiene una franja ancha de piedra clara tallada en la parte superior y hojas verdes superpuestas por los lados.",
+			"Unas vigas curvas de madera marrón rojizo recorren los bordes de los techos.",
+			"Las paredes son verde azulado, talladas con líneas en espiral, entre gruesos postes de esquina retorcidos de madera marrón.",
+			"Una banda de piedra gris verdoso, tallada con curvas entrelazadas, rodea la parte inferior de la casa.",
+			"En el centro de la pared del frente hay una puerta angosta gris violáceo con un vidrio en forma de rombo, dentro de un marco oscuro y apuntado con los lados curvos.",
+			{
+				"level=1": "Sobre la puerta, una ventana apuntada con barrotes claros y bifurcados está colocada en el techo.",
+				"level=2": "Sobre la puerta, una ventana apuntada con barrotes claros y bifurcados está colocada en el techo, y debajo de ella cuelgan grandes pétalos azul claro."
+			},
+			{
+				"level=0,1": "En el lado derecho del techo hay un hueco entre las hojas, lleno de raíces oscuras y trozos de vidrio azul.",
+				"level=2": "En el lado derecho del techo hay una ventana alta y apuntada de vidrio azul y violeta, con grandes pétalos azul claro debajo."
+			},
+			{
+				"level=1": "En la esquina delantera derecha, un capullo de flor azul crece del poste.",
+				"level=2": "En la esquina delantera derecha, dos capullos de flor azul crecen del poste."
+			},
+			"La pared izquierda y la pared trasera tienen cada una dos ventanas apuntadas de vidrio azul y violeta, con una ventana grande en forma de flor encima.",
+			"Unos hilos tenues de luz azul se elevan alrededor de la casa, y pequeñas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Un edificio pequeño y cuadrado de piedra gris, con una piscina abierta de agua azul vivo en su parte superior plana.",
+			"Una barandilla de madera marrón rojizo rodea la piscina, y un canal angosto de agua corre alrededor del exterior de la barandilla.",
+			{
+				"level=3,4": "Dos cipreses delgados y puntiagudos crecen justo dentro de la barandilla, a la derecha."
+			},
+			"Sobre la esquina trasera izquierda de la piscina, un techo azul empinado se apoya en pilares, con musgo amarillo verdoso en su mitad inferior.",
+			{
+				"level=0,1,2,3": "Un poste cuadrado de piedra sobresale en cada extremo de la parte superior del techo azul.",
+				"level=4": "En cada extremo de la parte superior del techo azul, un poste de piedra sostiene un cuenco redondo de agua."
+			},
+			{
+				"level=0": "El frente del techo azul es un triángulo de piedra lisa.",
+				"level=1": "En el frente del techo azul hay una gran cabeza de rana tallada en piedra, con párpados pesados y una sonrisa amplia.",
+				"level=2,3,4": "En el frente del techo azul hay una gran cabeza de rana tallada en piedra, con párpados pesados y una boca ancha, y un chorro de agua azul cae de la boca a la piscina."
+			},
+			"Debajo de la piscina, una banda ancha de cuadros esmaltados azul oscuro rodea el edificio, sobre gruesos pilares grises con arcos de piedra marrón entre ellos.",
+			{
+				"level=0": "A la izquierda de la pared del frente hay una entrada cubierta de musgo verde desgarrado, bajo un semicírculo de piedra lisa.",
+				"level=1,2,3,4": "A la izquierda de la pared del frente hay una entrada cubierta de musgo verde desgarrado, bajo una cubierta apuntada de piedra."
+			},
+			{
+				"level=0,1,2,3": "La esquina delantera derecha es un porche abierto y vacío con un piso de losas de piedra clara.",
+				"level=4": "La esquina delantera derecha es un porche abierto con un piso de losas de piedra clara, donde hay una pila de piedra y anchas urnas llenas de agua."
+			},
+			{
+				"level=2,3,4": "En el lado izquierdo del edificio, el agua cae desde la pared a una pila de piedra."
+			},
+			"Unos hilos tenues de luz azul se elevan alrededor del edificio, y pequeñas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Una casa pequeña y blanca, plana en el extremo izquierdo y redondeada en el derecho, con un techo alto y empinado de tablas morado vivo.",
+			"Un tubo grueso de latón con extremos de vidrio azul está tendido a lo largo de la parte superior del techo, y tres placas puntiagudas de latón cuelgan debajo de él en cada vertiente.",
+			{
+				"level=1,2": "Unas costillas delgadas de latón bajan sobre las tablas moradas, y un cilindro vertical de vidrio azul se apoya contra el extremo plano del techo."
+			},
+			"El techo morado se detiene antes del extremo redondeado, que está cubierto por media cúpula de vitral azul, violeta y verde vivo.",
+			"Un canalón ancho de latón rodea todo el edificio en la parte inferior de los techos, con tuberías azules brillantes tendidas en él.",
+			"Debajo del canalón, las paredes blancas tienen una franja verde azulado en la parte superior, y en las esquinas hay paneles altos de latón y azul oscuro sobre bloques cuadrados marrones.",
+			"En la pared del frente hay una entrada angosta y apuntada.",
+			{
+				"level=2&choice=0": "Sobre la entrada cuelga un toldo azul violáceo con contornos claros de capullos de flores.",
+				"level=2&choice=1": "Sobre la entrada cuelga un toldo morado, parcialmente plegado sobre brazos articulados de latón."
+			},
+			{
+				"level=1": "A lo largo de la pared del frente hay un banco, un frasco verde, un trozo de tubería azul y un cajón con una maceta pequeña encima.",
+				"level=2": "A lo largo de la pared del frente hay un banco con un rollo de tela morada encima, un frasco verde, un trozo de tubería azul, un cajón con una maceta pequeña encima y un barril de agua azul vivo."
+			},
+			{
+				"level=2": "Tela morada cuelga sobre la pared del extremo plano, y dos estandartes morados, largos y puntiagudos, cuelgan de la pared trasera."
+			},
+			"Unos hilos tenues de luz azul se elevan alrededor de la casa, y pequeñas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casita pequeña y cuadrada de piedra, de un piso, con un techo empinado que se curva hacia afuera en la parte inferior.",
+			"El techo está cubierto de pizarras gris azulado con un poco de musgo entre ellas.",
+			"Unas vigas gruesas de madera siguen la curva del techo a lo largo de sus bordes delantero y trasero.",
+			{
+				"level=2": "Una chimenea azul redonda con una tapa de metal puntiaguda está en un lado del techo."
+			},
+			"Las paredes son grandes bloques de piedra clara entre vigas marrones, sobre una base de arcos bajos de piedra.",
+			"La pared del frente tiene una ventana a la izquierda y una puerta roja a la derecha, con unos pocos escalones de piedra que suben a la puerta.",
+			{
+				"livedin=no": "Las ventanas, en las cuatro paredes, son apuntadas arriba, con vidrio ámbar y barrotes negros curvos.",
+				"livedin=yes": "Las ventanas, en las cuatro paredes, son apuntadas arriba, con barrotes negros curvos, y sale de ellas una luz naranja."
+			},
+			{
+				"level=1": "Tres ménsulas de madera rematadas con metal azul sobresalen de la pared del frente, sobre la ventana y la puerta.",
+				"level=2": "Un toldo beige con una franja verde y azul cuelga sobre la ventana del frente, y un farol brilla en naranja sobre una ménsula junto a la puerta."
+			},
+			{
+				"level=1": "En el suelo, bajo la ventana del frente, hay un cajón de madera, un frasco verde grande y un banco vacío.",
+				"level=2": "En el suelo, bajo el toldo, hay un cajón de madera, un frasco verde grande y un banco con una hoz y una maceta azul pequeña encima."
+			},
+			"Unos hilos tenues de luz azul se elevan alrededor de la casa, y pequeñas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Una casa pequeña y cuadrada de madera, más alta que ancha, con un techo empinado y cabezas de serpiente talladas en ambos extremos del techo.",
+			"La parte superior del techo se hunde en el medio y se curva hacia arriba al frente y atrás, donde las tablas de sus bordes se unen y terminan en un par de cabezas de serpiente, que miran en direcciones opuestas con la boca abierta.",
+			"El techo está cubierto de tejas puntiagudas superpuestas, rojas y gris violáceo, con amarillo verdoso visible entre ellas.",
+			{
+				"level=0": "Una viga lisa y recta recorre el centro de cada vertiente.",
+				"level=1,2": "Una viga tallada recorre el centro de cada vertiente y se enrolla hacia afuera en la parte superior y en la inferior."
+			},
+			{
+				"level=1,2": "Justo bajo el techo, una hilera de colmillos largos, curvos y blancos sobresale de cada pared."
+			},
+			"Las paredes son de yeso blanco arriba, de tablas rojas en el medio y de piedra oscura abajo, entre postes de esquina azul negruzco cubiertos de pequeñas púas blancas.",
+			{
+				"level=2": "Largos estandartes rojos pintados con diseños blancos puntiagudos cuelgan en las esquinas, y tela roja cuelga sobre las paredes laterales."
+			},
+			{
+				"level=0,1": "En el centro de la pared del frente hay una puerta roja pequeña con bandas de hierro negro, bajo un tablón grueso.",
+				"level=2": "En el centro de la pared del frente hay una puerta roja pequeña con bandas de hierro negro, bajo un tablón grueso y un toldo rojo."
+			},
+			"Sobre la puerta hay dos ventanas oscuras en forma de gota, una al lado de la otra.",
+			{
+				"level=0,1": "Sobre las ventanas, bajo el pico del techo, hay un triángulo de yeso blanco con una viga vertical.",
+				"level=2": "Sobre las ventanas, bajo el pico del techo, cuelga el gran cráneo de una bestia, verde claro, con el hocico hacia abajo."
+			},
+			{
+				"level=0": "La pared trasera tiene otras dos ventanas en forma de gota y no tiene puerta.",
+				"level=1,2": "La pared trasera tiene otras dos ventanas en forma de gota, una más grande sobre ellas, y no tiene puerta."
+			},
+			"Unos hilos tenues de luz azul se elevan alrededor de la casa, y pequeñas chispas azul vivo flotan cerca del suelo."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"Una pequeña máquina de agua en dos partes: una cabaña abierta de madera al frente, y detrás un tambor grueso de metal con un enorme embudo azul encima.",
+			"El embudo está abierto al cielo, con el borde astillado y agua azul vivo que brilla en su interior.",
+			"El tambor está acostado de lado, y de cada uno de sus extremos baja hasta el suelo una tubería azul gruesa con anillos de latón, doblada en curva.",
+			"A la izquierda de la cabaña, una tubería más alta sale del suelo y se dobla hacia el techo de la cabaña.",
+			"La cabaña tiene un techo plano de tablones, postes inclinados y paredes laterales de tablas amarillas y verdes.",
+			"Dentro hay dos barriles y varias frascos verdes redondos, y a la derecha hay otros dos barriles llenos de agua azul.",
+			"En la parte de atrás del tambor hay una cara de latón con cejas rizadas, ojos azules redondos y una sonrisa azul muy ancha."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una torre alta y angosta con tres ruedas hidráulicas de madera, una sobre otra, en su lado derecho, y un ala baja con techo plano a la izquierda.",
+			"En lo alto de la torre, un canal largo y curvo de madera baja de izquierda a derecha y termina justo sobre la rueda más alta.",
+			"La rueda superior es más alta que una puerta, la de abajo es más pequeña, y la más baja es del tamaño de un barril.",
+			{
+				"working=no": "Ninguna de las ruedas se mueve.",
+				"working=yes": "Las tres ruedas están girando, y agua azul claro corre sobre ellas."
+			},
+			"El piso superior de la torre es de tablones marrones, y los pisos de abajo son de bloques de piedra blanca entre vigas gruesas.",
+			{
+				"working=no": "Las pocas ventanas son pequeñas y apuntadas arriba, con vidrio ámbar.",
+				"working=yes": "Las pocas ventanas son pequeñas y apuntadas arriba, y sale de ellas una luz naranja intensa."
+			},
+			"Al frente de la torre, unos escalones de piedra suben a una puerta roja, bajo un toldo amarillo y verde.",
+			"El techo del ala es una terraza con barandilla, donde hay una pila de sacos bajo un segundo toldo.",
+			"Una escalera torcida se apoya contra el frente del ala, con cajones y un barril abierto de agua azul vivo al pie.",
+			"Todo el edificio se apoya sobre arcos bajos de piedra."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un cobertizo de madera con enormes ruedas dentadas que sobresalen de su parte superior abierta, y una gran caldera azul en el suelo a su izquierda, unida a él por una tubería gruesa.",
+			{
+				"working=no": "Las ruedas son de metal azul con dientes de madera, puestas muy juntas una detrás de otra, y no están girando.",
+				"working=yes": "Las ruedas son de metal azul con dientes de madera, puestas muy juntas una detrás de otra, y giran despacio."
+			},
+			"Las paredes del cobertizo son de tablas marrón dorado con una franja verde abajo, enmarcadas en hierro oscuro, y el cobertizo se apoya sobre postes cortos y gruesos.",
+			"Al frente, unos escalones de madera suben a una plataforma y a una puerta roja, con una tubería azul curva encima.",
+			"En la pared derecha hay una chimenea azul, abierta en la parte superior.",
+			{
+				"working=yes": "Sale humo gris de la chimenea."
+			},
+			"La caldera tiene forma de barril y está acostada de lado, con ranuras rojas brillantes en su frente azul redondeado.",
+			{
+				"working=yes": "Sale vapor blanco en bocanadas sobre las ranuras rojas de la caldera."
+			},
+			"Alrededor del centro de la caldera hay una banda ancha dorada con una cara de sapo a cada lado, y los ojos y la boca ancha y sonriente son azul vivo.",
+			"Detrás de la caldera hay un tanque azul alto, con un embudo encima que contiene un poco de agua azul vivo.",
+			{
+				"working=yes": "Hilos de vapor suben del embudo."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Un corral cuadrado con una valla sencilla de travesaños, un pequeño refugio techado en la esquina trasera derecha y tres animales grandes y extraños echados en el suelo.",
+			"Los animales tienen cuerpos lisos y pesados como el de un manatí, con dos aletas delanteras anchas y una cola plana y bifurcada.",
+			"Su piel es de un turquesa brillante, con pliegues en forma de anillo hacia el cuello.",
+			"No tienen cara, solo un hocico romo de color rojo óxido que termina en una boca redonda con dientes pequeños.",
+			"Un animal estira el cuello hacia un comedero de madera vacío junto a la valla trasera, otro está echado cerca de la puerta y otro está echado bajo el refugio.",
+			"El refugio es un techo pequeño y empinado sobre cuatro postes envueltos en piedra oscura.",
+			"Sus tejas son rojas y rosadas, y las tablas del borde se cruzan en ambos extremos y terminan en cabezas de serpiente talladas.",
+			"La puerta está en el centro del frente, y sus travesaños son más claros que el resto de la valla."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Un pequeño parche redondo de pavimento, colocado a ras del suelo.",
+			"Una piedra redonda azul verdosa está en el centro, con dos anillos de losas curvas muy ajustadas a su alrededor y unas pocas piezas más toscas y grisáceas por el exterior.",
+			"Vetas de cobre naranja vivo cruzan las losas y recorren sus bordes."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una cabaña pequeña y baja construida con enormes leños, con una cabeza de castor que sobresale en cada esquina delantera del techo.",
+			"Las cabezas son los extremos claros y tallados de dos leños gruesos marrón anaranjado que corren a lo largo de los lados, y tienen cejas fruncidas, narices grandes y redondas y dientes largos al frente.",
+			"Entre ellas, el frente del techo es una sola vertiente empinada de tejas claras cubiertas de musgo, dentro de un marco de leños más delgados.",
+			"La parte trasera del techo es redondeada y de tablas marrones, y de ella sale una chimenea de metal azul con tapa puntiaguda.",
+			{
+				"working=yes": "Sale humo gris claro por debajo de la tapa de la chimenea."
+			},
+			"Tocones espinosos con raíces extendidas sostienen las cuatro esquinas.",
+			"En el centro del frente hay una puerta baja y redonda de tablones azul verdoso, bajo un cobertizo de leños cortos aserrados puestos uno al lado del otro.",
+			"Contra el lado derecho de la cabaña, una tela naranja y azul está tendida entre postes, sobre un cofre de madera, cajones y un par de sacos."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"Un enorme foso redondo con un ojo rojo gigante en su interior, que mira hacia arriba.",
+			"Un muro de pilares de piedra y garras grises curvas rodea el foso, y cuatro estatuas altas con capucha están fuera del muro.",
+			"El ojo llena el foso de lado a lado, rojo oscuro y húmedo, con un iris naranja brillante y una pupila negra que es redonda en ambos extremos y angosta en el medio.",
+			"Dos aros de bronce bordean el borde del foso, con púas cortas y onduladas que apuntan hacia adentro sobre el ojo.",
+			"En el borde hay trozos rotos de una tapa redonda, negra con zigzags dorados y gemas rojas, con turquesa brillante a lo largo de los bordes rotos.",
+			"Los pilares que los rodean son hexagonales, gris azulado y de altura despareja, y las garras están entre ellos, más altas que los pilares.",
+			"Todas las estatuas miran hacia el foso, con túnicas largas que son oscuras abajo y dorado pálido en los hombros.",
+			"Sus capuchas son negras y están vacías por dentro.",
+			"Detrás de cada cabeza hay un gran aro dorado, abierto arriba, con largas plumas doradas en su borde exterior."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Una torre gruesa y redonda con un techo azul ancho a su alrededor cerca de la parte superior, y un gran fuego que arde sobre el techo dentro de un anillo de vigas de madera.",
+			"Las vigas se curvan hacia arriba y hacia afuera y se cruzan entre sí, con espacios entre ellas.",
+			"Llamas naranjas y amarillas se elevan muy por encima de sus puntas, desde un piso de piedra verde claro.",
+			"El techo baja hacia afuera por todos los lados, cubierto de pizarras azules con musgo, con tablones curvos que bajan por él y se doblan hacia arriba en los extremos.",
+			"Bajo el techo hay una banda de tablas marrones y ménsulas, con una cornisa ancha de madera debajo.",
+			"Desde la cornisa hacia abajo, las paredes son de piedra blanca, enmarcadas por postes de madera oscura, aros y tirantes inclinados, sobre una base gruesa de piedra gris.",
+			"Al frente, unos escalones de piedra con costados lisos y curvos suben a una puerta roja baja con una viga gruesa en arco encima.",
+			"En los otros lados, justo sobre la base, hay ventanas pequeñas y apuntadas de las que sale una luz naranja intensa."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de madera algo torcida con forma de L, con una torre cuadrada de dos pisos en la esquina y dos alas bajas, una al frente y otra a la derecha.",
+			"Las paredes son de tablas desgastadas gris amarronado.",
+			"La torre tiene una parte superior plana de tablones, enmarcada por cuatro vigas gruesas.",
+			"Desde justo debajo de estas vigas, un techo se curva hacia abajo sobre cada ala, empinado arriba y más plano abajo.",
+			"Las tejas son gruesas y desiguales, verde azulado desgastado hasta un amarillo paja, con los bordes inferiores irregulares.",
+			{
+				"livedin=no": "Una ventana pequeña con una cubierta de madera en arco sobresale del techo de cada ala, y hay más ventanas pequeñas en las paredes, todas con vidrios amarillos.",
+				"livedin=yes": "Una ventana pequeña con una cubierta de madera en arco sobresale del techo de cada ala, y hay más ventanas pequeñas en las paredes, todas brillando con luz amarilla."
+			},
+			"Al extremo del ala delantera hay una puerta roja ancha y baja con dos bandas de metal oscuro que la cruzan.",
+			"Los postes de las esquinas de las alas se apoyan sobre bloques lisos de piedra gris."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una enorme estatua de piedra de una bestia, mitad tortuga y mitad dragón, inclinada sobre una piedra de hogar redonda.",
+			"Es de roca azul verdosa y varias veces más alta que un aldeano.",
+			"La bestia tiene un caparazón alto y abovedado, tallado con nudos y espirales y un ojo a cada lado.",
+			"Una cabeza de dragón con cuernos, sobre un cuello grueso, sale de debajo del frente del caparazón, sobre la piedra de hogar, con colmillos curvos y ojos pequeños de color naranja.",
+			"Un semicírculo de piedras toscas erguidas sostiene a la bestia, curvándose alrededor de la piedra de hogar y dejando el frente abierto.",
+			"A cada lado de la cabeza, una pata delantera ancha y plana con espirales naranjas desteñidos descansa sobre estas piedras.",
+			{
+				"hub=0": "Bajo la cabeza de la bestia, la piedra de hogar está sobre tierra desnuda.",
+				"hub=1,2,3": "Bajo la cabeza de la bestia, la piedra de hogar está colocada en un piso redondo de piedra azul y naranja, con un anillo dorado ancho a su alrededor."
+			},
+			{
+				"fire=lit": "La piedra de hogar brilla en blanco dorado, llamas naranjas suben de ella hacia el mentón del dragón, y humo tenue flota alrededor de los cuernos del dragón.",
+				"fire=out": "No arde ningún fuego en la piedra de hogar, que está fría y gris azulada, con anillos tallados.",
+				"fire=corrupted": "Un fuego azul vivo arde en la piedra de hogar, y tentáculos negros se enroscan hacia arriba desde el humo oscuro que la rodea."
+			},
+			{
+				"hub=1,2,3": "Cuatro pilares azules y delgados están a lo ancho del frente abierto, los dos exteriores altos y los dos interiores bajos, cada uno rematado con una media luna dorada."
+			},
+			{
+				"hub=2,3": "Arbustos verdes frondosos con grandes flores rojas cubren las piedras erguidas a ambos lados, y helechos crecen alrededor de la parte trasera del caparazón."
+			},
+			{
+				"hub=3": "Detrás del caparazón hay dos pedestales robustos tallados con espirales, cada uno con un plato dorado ancho que contiene tres cuencos dorados pequeños, y unas piedras pequeñas talladas están alrededor del piso."
+			},
+			{
+				"sacrifice=yes": "Un anillo grande y delgado de fuego naranja cuelga en el aire alrededor de la bestia."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Una cabaña de madera muy pequeña con un techo alto y redondeado y un patio pequeño cercado a lo largo de un lado.",
+			"La parte superior del techo está cubierta de tejas verde vivo, y sus bordes inferiores empinados son de piedra gris clara, sujetos con tiras delgadas de hierro.",
+			"Las paredes son de tablas amarillo anaranjado, con una hilera de paneles verdes cerca del suelo.",
+			"En el extremo delantero, un arco grueso de madera oscura rodea una entrada abierta, y dentro hay un barril y dos cajones apilados.",
+			"Un letrero de madera con la parte inferior en punta cuelga de una viga gruesa sobre el arco.",
+			"Un frasco verde está a un lado de la entrada, y al otro lado hay una tina pequeña con verduras claras y redondas.",
+			"El patio está cerrado por un travesaño entre dos postes gruesos, y parcialmente cubierto por un toldo de tela con zigzags amarillos y grises y una franja verde y azul.",
+			"Bajo el toldo y a su alrededor hay un barril grande, otro frasco verde, una jarra marrón y sacos blancos."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio pequeño de dos pisos de piedra gris oscura y tosca con un techo azul empinado, y una enorme chimenea de cobre en su esquina delantera derecha.",
+			"La chimenea es más alta que el edificio y está hecha de placas de cobre superpuestas, con una boca dorada en forma de estrella en la parte superior y un anillo de ranuras alrededor de su base, que brillan en rojo por dentro.",
+			"A la izquierda de la chimenea hay un porche bajo, con una puerta angosta rojo oscuro dentro de un marco dorado ondulado.",
+			"La sala principal está detrás del porche, bajo un techo de tejas azul oscuro.",
+			"Un ancho borde de cobre enmarca el techo al frente y atrás, apuntado en la parte superior, con grandes ganchos que sobresalen a los lados, y unas agujas delgadas de cobre están en las esquinas.",
+			"Una caldera redonda de cobre sobresale del frente de la sala, sobre el porche, con un respiradero puntiagudo en su extremo.",
+			{
+				"working=yes": "Sale humo gris de la enorme chimenea, del respiradero de la caldera y de un segundo respiradero en el lado derecho del techo."
+			},
+			"Las ventanas de la sala son pequeñas y apuntadas arriba, con vidrio rojo vivo.",
+			"A lo largo del lado derecho de la sala, detrás de la chimenea, hay una terraza elevada con barandillas doradas curvas, donde se ve fuego por las ranuras de una pequeña estufa con cúpula.",
+			{
+				"working=yes": "Sale vapor blanco en bocanadas de la parte superior de la estufa."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una forja de piedra oscura con un techo azul empinado y una amplia entrada abierta al frente, y un martillo gigante en su lado derecho.",
+			"El techo principal tiene tejas azul oscuro y baja en dos escalones, una parte baja sobre la entrada y una parte más alta detrás, cada una con una valla de hierro negro de travesaños puntiagudos a lo largo de la parte superior.",
+			"Un ancho borde de cobre enmarca el frente de cada parte, con una punta alta arriba, y grandes ganchos sobresalen a los lados de la parte más alta.",
+			"Dos agujas delgadas de cobre están en las esquinas delanteras, y una chimenea de metal azul con tapa puntiaguda sale del lado izquierdo del techo.",
+			{
+				"working=yes": "Sale humo gris claro por debajo de la tapa de la chimenea."
+			},
+			"En la entrada, bajo una ventana roja en forma de rombo, unos escalones anchos y oscuros suben entre pilares de piedra hacia una sala abierta.",
+			{
+				"working=no": "En el lado derecho de la sala, bajo un techo azul más bajo sobre postes, el martillo gigante está levantado sobre un gran yunque, inmóvil, con ranuras al rojo vivo en su cabeza.",
+				"working=yes": "En el lado derecho de la sala, bajo un techo azul más bajo sobre postes, el martillo gigante cae sobre un gran yunque, con ranuras al rojo vivo en su cabeza."
+			},
+			{
+				"working=no": "Dos ruedas dentadas llenan las aberturas de la pared trasera, bajo una tubería azul gruesa con una válvula roja.",
+				"working=yes": "Dos ruedas dentadas, mojadas con agua azul claro, giran en las aberturas de la pared trasera, bajo una tubería azul gruesa con una válvula roja, y sale vapor blanco en bocanadas a su lado."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casita con un techo rojo empinado sobre una base de piedra oscura, con dos chimeneas azules gruesas encima y una tubería azul que baja curvándose desde el techo hasta una estufa de hierro al frente.",
+			"La parte superior del techo se hunde en el medio, y las tablas de los bordes se cruzan en cada extremo y terminan en cabezas de serpiente talladas.",
+			"Las tejas son puntiagudas y superpuestas, rojas y rosa apagado, con amarillo verdoso entre ellas.",
+			"Una chimenea sale de la parte trasera del techo y tiene una tapa de metal puntiaguda, y la otra sale del extremo derecho y está abierta arriba.",
+			{
+				"working=yes": "Sale humo gris de ambas chimeneas."
+			},
+			"La tubería del frente baja pasando junto a una rueda de válvula roja hasta la estufa, que es baja y redonda, con fuego rojo brillante detrás de pequeñas rejillas.",
+			"A la izquierda de la estufa, unos escalones de piedra clara con costados curvos suben a una puerta roja.",
+			"Las paredes son de tablas angostas rojas y marrones bajo una franja de yeso blanco.",
+			"En el lado izquierdo de la casita hay un patio pequeño cercado con leños, barriles y frascos verdes, parcialmente cubierto por un toldo amarillo y verde."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una torre angosta de piedra clara con musgo y una cabeza gigante de rana en la parte superior, y una rueda hidráulica y dos enormes martillos en su lado izquierdo.",
+			"La cabeza de rana está tallada en piedra gris verdosa y mira hacia el frente, con ojos de párpados pesados y una boca ancha entreabierta.",
+			"Está colocada en un arco redondo, en el extremo delantero de un techo redondeado de tejas azul vivo.",
+			"Justo debajo del techo, un canalón lleno de agua azul vivo rodea la torre.",
+			{
+				"working=no": "La rueda hidráulica es de madera y está inmóvil a media altura de la torre, bajo un caño seco de piedra en el techo.",
+				"working=yes": "La rueda hidráulica es de madera y gira a media altura de la torre, mientras un chorro de agua cae sobre ella desde un caño de piedra en el techo."
+			},
+			{
+				"working=no": "Bajo la rueda, los dos martillos, con cabezas de hierro azul, descansan uno junto al otro sobre una plataforma oscura, unidos a tambores gruesos con bandas doradas.",
+				"working=yes": "Bajo la rueda, los dos martillos, con cabezas de hierro azul, golpean hacia arriba y hacia abajo sobre una plataforma oscura, movidos por tambores gruesos con bandas doradas."
+			},
+			"A la derecha de los martillos, unos escalones de piedra con barandas inclinadas suben a un arco en la torre, del que cuelga musgo verde desgarrado.",
+			"Una tubería azul con una válvula roja baja por la parte trasera de la torre.",
+			{
+				"working=yes": "Sale vapor blanco en bocanadas de la tubería."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Una carreta larga y pesada con un techo redondeado de lona azul vivo que se extiende en un lado como toldo.",
+			"La lona está sobre cinco arcos de madera, con una viga gruesa a lo largo de la parte superior.",
+			"El toldo se extiende hasta dos postes altos y cuelga entre ellos con un borde irregular.",
+			"La carreta tiene paredes bajas de tablones con bordes de metal oscuro, y sobre su piso hay cajones y grandes rocas toscas.",
+			"Las ruedas son discos macizos de madera con llantas gruesas de metal.",
+			"Bajo el toldo, una roca marrón rojizo y verde grisáceo está sobre unos pocos tablones, con un pico apoyado contra ella.",
+			"Una pala se apoya en una rueda, y junto a la otra hay una caja pequeña de madera con un trozo de piedra oscura dentro."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Un pequeño cobertizo de madera con los costados abiertos y un techo grande y redondeado, elevado del suelo sobre cuatro postes cortos y gruesos.",
+			"El techo ocupa aproximadamente la mitad de la altura del cobertizo.",
+			"Está hecho de tablones, rojo vivo en la parte superior, luego gris blanquecino y marrón oscuro abajo, con tiras de hierro negro que los cruzan.",
+			"Vigas gruesas y claras siguen la curva del techo en ambos extremos, y el espacio bajo la curva está relleno con tablas amarillas.",
+			"Debajo del techo no hay paredes, solo un poste en cada esquina y unos pocos travesaños alrededor del piso de tablones.",
+			"Sobre el piso hay barriles, cajones, macetas verdes altas, sacos, un montón de roca gris, piedras cuadradas gris azulado y una caja abierta de rocas.",
+			"Al frente, una rampa corta de tablones baja hasta el suelo."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Un almacén de dos pisos, de piedra abajo y de madera arriba, con una terraza de tablones alrededor del frente y del lado derecho del piso superior.",
+			"El piso superior tiene un techo rojo vivo y empinado y paredes de tablas marrón dorado y paneles verdes.",
+			"Al frente, una puerta roja bajo su propio techo rojo pequeño da a la terraza, que tiene una barandilla de madera.",
+			"En el lado derecho de la terraza, una tela amarilla y verde está tendida sobre postes, sobre sacos, un barril y frascos verdes de arcilla.",
+			"El piso inferior es de piedra blanca entre vigas claras, con ventanas de vidrio ámbar y naranja, apuntadas arriba.",
+			"En el centro de su frente, unos pocos escalones de piedra suben a una puerta rojo oscuro bajo una viga curva de madera.",
+			"A la derecha de esa puerta, bajo la terraza, hay un depósito abierto con cajones, frascos y barriles grandes, y una rampa de tablones sube hasta él.",
+			"Un farol que brilla en naranja cuelga junto a la rampa de una ménsula curva de madera, y todo el edificio se apoya sobre arcos bajos de piedra."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de piedra alta y angosta, de dos pisos, con un porche cubierto en su lado derecho.",
+			"El techo de la casa es empinado, gris azulado y con un poco de musgo, y sus vertientes delantera y trasera se curvan hacia afuera en la parte inferior.",
+			"Vigas gruesas de madera recorren los bordes izquierdo y derecho del techo y sobresalen por encima de la cumbre.",
+			"Una chimenea azul redonda con un anillo de latón y una tapa de metal puntiaguda está en la vertiente trasera.",
+			{
+				"working=yes": "Sale humo gris claro por debajo de la tapa de la chimenea."
+			},
+			"Las paredes son de piedra blanca en un armazón de vigas marrones, sobre una base de arcos bajos de piedra.",
+			{
+				"working=no": "Las ventanas de ambos pisos son apuntadas arriba, con vidrio ámbar y barrotes negros curvos.",
+				"working=yes": "Las ventanas de ambos pisos son apuntadas arriba, y sale de ellas una luz naranja."
+			},
+			"Unos pocos escalones de piedra suben a la puerta roja del frente, y una maceta pequeña está sobre un cajón a su izquierda.",
+			"El techo del porche baja desde el lado de la casa hasta dos postes, y un letrero de madera en blanco cuelga de su esquina delantera.",
+			"Bajo el techo del porche hay una segunda puerta roja y una mesa de tablones con bancos.",
+			"Un frasco verde y dos barriles grandes de agua azul vivo están justo frente al porche."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de un piso con forma de L, con un gran caldero sobre su techo.",
+			"La parte larga de la casa se extiende por la parte trasera, y un ala corta sale hacia adelante desde su extremo izquierdo.",
+			"Ambas partes tienen techos redondeados, con piedra clara tallada a lo largo de la parte superior, hojas verdes superpuestas por los lados y vigas curvas de madera marrón rojizo a lo largo de los bordes.",
+			"El caldero está en el centro del techo largo, gris azulado y lleno de un líquido morado brillante.",
+			"Una chimenea delgada está detrás de él, y una tubería gruesa va desde el costado del caldero a lo largo del techo y baja por la pared trasera.",
+			{
+				"working=yes": "Sale vapor verde azulado del caldero, humo gris sale de la chimenea y un chorro de vapor blanco sale disparado de la tubería de atrás."
+			},
+			{
+				"working=no": "Las paredes son verde azulado, con ventanas pequeñas y apuntadas de vidrio azul y violeta.",
+				"working=yes": "Las paredes son verde azulado, con ventanas pequeñas y apuntadas que brillan con luz azul intensa."
+			},
+			"En la pared delantera del ala corta está la cabeza tallada de un zorro con dos cuernos largos, y los postes de esquina a cada lado están rematados con capullos de flor azules.",
+			"La entrada está en la parte larga, a la derecha del ala, bajo un toldo de grandes pétalos azul claro.",
+			"Entre la entrada y el ala, un segundo caldero de líquido morado, con un pico en su costado, está sobre una pequeña estufa de hierro.",
+			{
+				"working=yes": "Sale vapor verde azulado del segundo caldero."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casita con un techo abovedado de grandes hojas verdes, y un caldero afuera, a su derecha.",
+			"Las hojas son verde vivo y puntiagudas, se superponen en hileras, y las más bajas sobresalen sobre las paredes.",
+			"Vigas marrón cobre se curvan sobre la cúpula desde sus cuatro esquinas y se cruzan arriba, sobre un remate de piedra clara tallada.",
+			"Una chimenea de metal azul con tapa puntiaguda sobresale del lado izquierdo de la cúpula.",
+			{
+				"working=yes": "Sale humo gris de la chimenea."
+			},
+			"Troncos de árbol retorcidos sostienen el techo, y entre ellos hay paredes verde azulado pintadas con espirales, sobre una base de piedra tallada con enredaderas entrelazadas.",
+			{
+				"working=no": "Las ventanas bajas son apuntadas arriba, con vitrales azules y violeta.",
+				"working=yes": "Las ventanas bajas son apuntadas arriba, y sale de ellas una luz azul claro intensa."
+			},
+			"En el lado derecho del frente hay una puerta angosta y apuntada con ranuras oscuras, bajo su propio techo pequeño de hojas.",
+			"Pasando la esquina desde la puerta hay un gran tanque de metal azul con una rueda de válvula roja.",
+			"Detrás del tanque, sobre una plataforma de piedra, está el caldero, que es redondo, de hierro y está lleno de un líquido morado vivo.",
+			{
+				"working=yes": "Sale vapor tenue del caldero."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Una iglesia pequeña de piedra blanca y vigas marrones, con un techo empinado y una torre redonda que sale desde el techo cerca del frente.",
+			"La torre tiene ventanas angostas de ámbar, un techo puntiagudo de pizarra gris azulado y largos estandartes rojos con diseños blancos en sus lados.",
+			"El techo principal es de pizarra gris azulado con un poco de musgo, y cada lado baja en dos escalones que se curvan hacia afuera en la parte inferior.",
+			"En los extremos delantero y trasero del techo, vigas gruesas de madera siguen estas curvas y se doblan hacia arriba en las puntas.",
+			"Las paredes son grandes bloques de piedra blanca entre vigas oscuras, sobre una base ancha de ladrillo gris.",
+			"Ventanas altas y apuntadas de vidrio ámbar con marcos dorados están colocadas en las paredes, tres a lo largo de cada lado, una atrás y una al frente.",
+			"Bajo la ventana del frente, unos escalones de piedra suben a un arco ancho y bajo sin puerta y con un piso de tablones adentro.",
+			"Una rampa lisa y angosta de piedra blanca baja por el centro de los escalones."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Una pequeña forja sobre una plataforma de madera, con una cabaña pequeña en la mitad izquierda y una fragua abovedada de ladrillo al aire libre en la mitad derecha.",
+			"La plataforma está elevada del suelo sobre postes cortos y gruesos de metal gris azulado.",
+			"La cabaña tiene un techo bajo y redondeado de tablones, rojo vivo por el centro y desgastado hasta gris claro a los lados.",
+			"Sus paredes izquierda y trasera son de tablas amarillas sobre una banda verde, y el lado hacia la fragua está abierto.",
+			"Al frente de la cabaña, tres escalones de madera suben a una entrada abierta, y un farol que brilla en ámbar cuelga en la esquina izquierda.",
+			"Dentro hay cajones, frascos redondos y un barril de agua azul vivo.",
+			"La fragua es una cúpula de ladrillos gris azulado, con brasas que brillan en rojo detrás de su parrilla y una chimenea de ladrillo con remate de cobre.",
+			"Un yunque negro está frente a la fragua.",
+			"Bajo la plataforma hay un tanque azul largo, con una válvula roja redonda en la parte de atrás."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Un pequeño refugio de piedra con un techo abovedado, abierto al frente, construido alrededor de un fuego.",
+			"El techo se apoya sobre postes gruesos y toscos de piedra azul verdosa, colocados en semicírculo alrededor de la parte trasera y los lados del fuego, con espacios entre ellos.",
+			"Piedras largas y pesadas están tendidas sobre las puntas de los postes, y la cúpula descansa sobre ellas.",
+			"Dos cabezas de dragón están talladas en la parte trasera de la cúpula, mirando en direcciones opuestas, con las fauces abiertas y los dientes al descubierto.",
+			{
+				"hub=0": "En el centro del refugio, una piedra de hogar baja y redonda, tallada con líneas curvas, está sobre la tierra desnuda.",
+				"hub=1,2,3": "En el centro del refugio, una piedra de hogar baja y redonda, tallada con líneas curvas, está colocada en un amplio piso de piedra azul y naranja, con un anillo dorado ancho a su alrededor."
+			},
+			{
+				"fire=lit": "Llamas naranjas se elevan de la piedra de hogar.",
+				"fire=out": "No arde ningún fuego en la piedra de hogar, que está fría y gris azulada."
+			},
+			{
+				"hub=1,2,3": "Cuatro pilares azules y delgados están a lo ancho del frente abierto, los dos exteriores altos y los dos interiores bajos, cada uno rematado con una media luna dorada."
+			},
+			{
+				"hub=2,3": "Arbustos verdes frondosos con grandes flores rojas cubren los postes a ambos lados, y una hilera de helechos crece a lo largo de la parte trasera."
+			},
+			{
+				"hub=3": "Detrás del refugio hay dos pedestales robustos tallados con espirales, cada uno con un plato dorado ancho que contiene tres cuencos dorados pequeños, y unas piedras pequeñas talladas están alrededor del piso."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una cabaña pequeña con un techo redondeado que llega hasta el piso por ambos lados, elevada sobre postes cortos de metal, con cuatro tuberías azules gruesas que sobresalen de ella.",
+			"El techo es de tablas rojo vivo arriba y de tablones blancos desgastados más abajo.",
+			"El frente es una pared plana de tablas marrón dorado bajo un arco grueso de madera.",
+			"En el medio hay una puerta roja, con un pequeño porche y tres escalones de madera.",
+			"A la izquierda de la puerta, la primera tubería sale de la parte superior del techo, se dobla sobre el borde y baja hasta el suelo, pasando junto a una rueda de válvula roja.",
+			{
+				"working=yes": "Sale vapor blanco en bocanadas junto a la tubería con la válvula."
+			},
+			"A la derecha de la puerta, una tubería más corta sale de la pared y se dobla hacia abajo.",
+			"En el lado izquierdo del techo, una tercera tubería va recta hacia arriba.",
+			{
+				"working=yes": "Sale humo gris de la tubería vertical."
+			},
+			"En el lado derecho del techo, la cuarta tubería sobresale y se dobla, con su boca ancha apuntando al suelo.",
+			"Frascos verdes, cajones y barriles están en el suelo alrededor de la cabaña, y dos de los barriles están llenos de agua azul vivo."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa pequeña de piedra oscura con un techo azul empinado, ruedas dentadas en su pared delantera y un martillo mecánico gigante apoyado contra su lado derecho.",
+			"El techo es de tejas azul oscuro entre tres costillas curvas de cobre, con una valla de hierro negro de travesaños puntiagudos a lo largo de la parte superior.",
+			"Unas púas cortas de cobre están a lo largo de su borde inferior por todos los lados, y una chimenea de metal azul con tapa puntiaguda sale en la parte trasera.",
+			{
+				"working=yes": "Sale humo gris claro por debajo de la tapa de la chimenea."
+			},
+			"En la pared delantera de bloques pesados gris azulado hay una puerta angosta rojo oscuro dentro de un marco de cobre ondulado y apuntado.",
+			{
+				"working=no": "A la derecha de la puerta hay dos ruedas dentadas de metal azul y latón, una grande y una pequeña, engranadas entre sí e inmóviles.",
+				"working=yes": "A la derecha de la puerta, dos ruedas dentadas de metal azul y latón, una grande y una pequeña, giran juntas sobre la pared."
+			},
+			{
+				"working=no": "El martillo está montado sobre una base de ladrillo, entre dos gruesos discos de latón, y su enorme cabeza está levantada, inmóvil, sobre un enorme yunque.",
+				"working=yes": "El martillo está montado sobre una base de ladrillo, entre dos gruesos discos de latón, y baja su enorme cabeza sobre un enorme yunque."
+			},
+			"Ranuras al rojo vivo brillan en los costados de la cabeza del martillo.",
+			"En la pared izquierda de la casa hay dos ventanas apuntadas, rojas por dentro, y una tubería azul gruesa cruza la pared trasera.",
+			{
+				"working=yes": "Sale vapor blanco en bocanadas de la tubería."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un taller de piedra oscura con un techo azul empinado, y una terraza plana de piedra a su derecha, atravesada por una enorme chimenea de cobre.",
+			"El techo está cubierto de tejas azul oscuro, y sus bordes inferiores están cortados en amplias curvas con puntas agudas entre ellas.",
+			"Bordes curvos de cobre enmarcan el techo en ambos extremos, una valla de hierro negro de travesaños puntiagudos recorre la parte superior, y un tubo delgado de cobre con tapa puntiaguda sale de la parte trasera.",
+			"Bajo el borde delantero del techo, unos escalones bajos suben a una puerta rojo oscuro dentro de un marco de cobre ondulado, con una ventana apuntada rojo vivo a su izquierda.",
+			"La terraza tiene una barandilla de hierro, y sobre ella, alrededor de la chimenea, hay barriles de agua azul vivo.",
+			"La chimenea se hace más angosta hacia arriba y tiene una boca dorada en forma de estrella.",
+			{
+				"working=yes": "Sale humo gris de la chimenea y del tubo."
+			},
+			"Bajo la terraza, el edificio está abierto entre gruesos pilares de piedra, y ahí se ve la fragua al pie de la chimenea, con fuego que brilla en naranja por sus ranuras, y un yunque frente a ella."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Un pequeño mercado junto al camino, con una carreta pintada y un puesto de madera uno al lado del otro.",
+			"La carreta es una cabina de techo redondeado sobre cuatro grandes ruedas de radios, con tres escalones que suben a una puerta de madera en arco en el extremo delantero.",
+			"Su techo es rojo, y sus costados azul oscuro están pintados con cintas blancas en espiral.",
+			"Una tela verde con el centro turquesa cubre la parte superior de la carreta y cuelga por ambos lados.",
+			"El puesto es una pequeña cabaña de tablas amarillas con un techo redondeado, verde en la parte superior y gris blanquecino más abajo.",
+			"El lado que da a la carreta está abierto sobre un mostrador, con sacos y un cajón encima.",
+			"Un poste grueso sobresale por el techo del puesto, con un brazo de madera que sostiene un letrero en forma de escudo sobre el mostrador.",
+			"Una valla baja de travesaños sale de ambos extremos del puesto, con barriles, cajones y macetas verdes a lo largo de ella.",
+			"En el extremo delantero de la valla hay un poste indicador torcido, con una flecha de metal puntiaguda arriba y un farol que brilla en naranja debajo."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Una carreta pesada construida como jaula para animales, hecha de madera y hierro, con un gran cráneo de animal al frente y púas en las ruedas.",
+			"El cráneo está montado sobre los barrotes delanteros, y es blanco verdoso pálido, con un pico ganchudo, órbitas profundas y dientes largos y curvos que cuelgan debajo.",
+			"Detrás de él, tiras de cuero rojo con una red de grietas claras cubren el techo, entre barrotes curvos de hierro, y una jaula pequeña y redonda está en el extremo trasero.",
+			"Barrotes verticales de hierro cierran ambos extremos de la carreta, y a través de ellos se ven cajones, grandes huesos blancos y una tina con un huevo claro.",
+			"Las ruedas son de metal gris azulado, más grandes atrás, con púas afiladas por todo el borde.",
+			"Una cadena gruesa con púas cuelga baja a lo ancho del frente.",
+			"En un lado, una tira larga de cuero rojo se extiende desde el techo sobre un poste doblado y baja hasta el suelo.",
+			"En el espacio bajo ella hay un montón de jaulas de hierro, un hacha y trampas de acero con dientes irregulares."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Una máquina alta y redonda de metal azul, latón y vidrio, ancha en la parte inferior, con una columna angosta que sale desde el centro.",
+			"Se apoya sobre un anillo grueso y abollado de latón.",
+			"La parte más baja es una banda de placas azules remachadas, y encima hay una amplia cúpula de vidrio con costillas de latón.",
+			"La columna sale desde la parte superior de la cúpula, con un bulbo redondo de vidrio a medio camino, dentro de barras de latón, y una chimenea azul arriba que se ensancha hacia su borde.",
+			"Tres globos de vidrio más pequeños con tapas de latón están colocados alrededor de la cúpula, unidos a la columna por tuberías azules dobladas.",
+			{
+				"water=Drizzle Water": "Un líquido verde lima vivo con espirales amarillas llena el bulbo, la cúpula y los globos.",
+				"water=Clearance Water": "Un líquido naranja ámbar con espirales amarillo dorado llena el bulbo, la cúpula y los globos.",
+				"water=Storm Water": "Un líquido azul vivo con espirales más claras llena el bulbo, la cúpula y los globos."
+			},
+			"Al frente, una campana ancha de latón sobresale de las placas azules, con dos tuberías cortas encima que apuntan hacia arriba y hacia afuera.",
+			"Un caño grueso marrón sale de debajo de la campana y baja en diagonal hasta el suelo."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Una casa de madera en dos partes, una alta a la derecha y una baja a la izquierda, con techos rojo vivo sobre ambas.",
+			"Una viga de hierro gris azulado recorre cada lado del techo más alto, cerca de su borde inferior.",
+			"La parte alta tiene dos pisos y no tiene pared delantera, así que ambos pisos están a la vista.",
+			"Arriba hay un desván con un piso de tablones y una barandilla, donde un letrero de madera con forma de escudo cuelga de una viga bajo la punta del techo.",
+			"Abajo hay sacos blancos, frascos verdes de arcilla y cajones.",
+			"La parte baja tiene una puerta roja ancha, y frente a ella hay un solo poste, con cuerdas delgadas y flojas tendidas desde él hasta la casa.",
+			"Las paredes son de tablas marrón dorado sobre paneles verdes, todas enmarcadas en madera oscura.",
+			{
+				"working=no": "En los lados y atrás hay ventanas pequeñas con vidrios amarillos, cada una bajo su propio techito de madera.",
+				"working=yes": "En los lados y atrás hay ventanas pequeñas, cada una bajo su propio techito de madera, y sale de ellas una luz naranja."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Una carreta de madera con un techo alto y redondeado de tablas rojas, abierta al frente y cargada de leños por dentro y por fuera.",
+			"Se apoya sobre cuatro ruedas macizas de madera con llantas de hierro, y gruesos aros de hierro gris azulado se curvan sobre el techo.",
+			"Troncos enteros de abedul con los extremos cortados en punta tosca están atados por fuera, uno a lo largo de la parte superior y otros a lo largo de los lados.",
+			"El frente es un arco alto de hierro, con un haz de leña partida atado a cada lado.",
+			"Dos hachas muy grandes están cruzadas en lo alto del arco, y un farol brilla en naranja debajo de ellas.",
+			"Una rampa corta de tablones sube a través del arco hasta un montón de leños gruesos que casi llena la carreta.",
+			"En el suelo junto a la carreta hay dos cajones, un montón de leños oscuros y un tocón de árbol con un hacha clavada en la parte superior."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Un edificio bajo y pesado de leños con forma de letra L, con dos ruedas hidráulicas y una tubería gruesa que sobresalen de su techo.",
+			"La parte larga de la L avanza hacia el frente a la izquierda, y la parte corta se extiende hacia la derecha en la parte trasera.",
+			{
+				"working=no": "La rueda más grande está hundida hasta la mitad en el techo de la parte larga, con paletas de metal azul y dientes puntiagudos de madera, y no está girando.",
+				"working=yes": "La rueda más grande está hundida hasta la mitad en el techo de la parte larga, con paletas de metal azul y dientes puntiagudos de madera, y gira mientras agua azul claro corre sobre ella."
+			},
+			"A cada lado de la rueda, una cara severa de nariz larga está tallada en la madera clara de su centro.",
+			"Detrás de esta rueda, la tubería azul sale del techo y se dobla de nuevo hacia adentro, y la rueda más pequeña está en el techo de la parte corta.",
+			{
+				"working=yes": "Agua azul claro salpica sobre la rueda más pequeña."
+			},
+			"Alrededor de las ruedas, el techo es redondeado y está cubierto de capas irregulares de corteza, con musgo y color óxido en la parte superior y más clara abajo.",
+			"Enormes leños rojizos están a lo largo de su borde inferior, con los extremos cortados en puntas romas.",
+			"Las paredes son de leños apilados entre tocones espinosos, con una puerta baja y redonda de tablones azul verdoso al frente de la parte larga.",
+			{
+				"working=no": "La parte corta está abierta por debajo, y una enorme hoja de sierra dentada cuelga allí inmóvil sobre dos vigas largas y oscuras en el suelo.",
+				"working=yes": "La parte corta está abierta por debajo, y una enorme hoja de sierra dentada gira allí sobre dos vigas largas y oscuras en el suelo."
+			}
+		]
+	}
+}

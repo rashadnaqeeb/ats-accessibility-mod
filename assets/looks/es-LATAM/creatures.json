@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Un capullo de flor grueso y redondo, gris azulado y bien cerrado, con un anillo de puntas azul oscuro en la parte superior y cinco hojas verdes extendidas debajo.",
+				"storm=yes": "Una enorme flor azul y violeta, bien abierta, con una boca con colmillos en el centro."
+			},
+			{
+				"storm=no": "El capullo está envuelto en pétalos superpuestos, cubiertos de hileras de relieves pálidos con forma de V.",
+				"storm=yes": "Los pétalos son largos y puntiagudos, y sus puntas azul oscuro se curvan hacia afuera."
+			},
+			{
+				"storm=no": "Las puntas oscuras de la parte superior son los extremos de los pétalos, que se curvan hacia afuera.",
+				"storm=yes": "Por fuera, los pétalos son gris violáceo, con hileras de relieves pálidos con forma de V."
+			},
+			{
+				"storm=no": "Entre las puntas hay una pequeña abertura, por la que se ve un poco de rojo y turquesa en el interior.",
+				"storm=yes": "Por dentro, los pétalos son violetas, y cada uno tiene un grupo de manchas turquesa rodeadas de rojo."
+			},
+			{
+				"storm=yes": "La boca tiene gruesos labios violetas alrededor de una garganta oscura, con colmillos curvos de color marfil que sobresalen en todos los ángulos y algo brillante y azul enroscado entre ellos."
+			},
+			{
+				"storm=no": "Las hojas son anchas y puntiagudas, verdes en el centro y amarillas en los bordes.",
+				"storm=yes": "Solo se ve la punta de una hoja verde debajo de la flor."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Un hombre de metal alto y delgado, con una armadura azul verdosa maltrecha y un cañón corto que sale recto del centro de su pecho.",
+			"En la cabeza tiene un embudo de metal abierto, ancho arriba y lleno de agua turquesa vivo.",
+			"El rostro de abajo es una máscara de hierro angosta con dos ojos verdes redondos y brillantes.",
+			"A ambos lados del cuello hay tablas rotas fijadas, y de cada hombro sale una placa de metal dentada.",
+			"Los brazos son delgados, con más tablas atadas alrededor de los antebrazos, y terminan en dedos de metal gruesos y articulados.",
+			"Las piernas son delgadas hasta la rodilla, con anchas protecciones remachadas sobre las espinillas.",
+			"En la espalda lleva una gran caldera redonda de metal azul y cobre, con tuberías en forma de gancho que sobresalen por todos lados."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Mitad gatito, mitad tiburón: un animal robusto y sin pelo, con cuatro patas gruesas, una aleta de tiburón en el lomo y una cola de tiburón.",
+			"Su piel lisa es naranja dorado, con manchas más oscuras color óxido, y la barbilla, la garganta y la panza son blancas.",
+			"La cabeza es ancha, con dos orejas pequeñas en forma de aleta y grandes ojos azul pálido rodeados de líneas oscuras.",
+			"Pecas marrones salpican las mejillas, con una hilera de branquias curvas detrás de cada una, y la boca ancha se curva hacia arriba en una sonrisa.",
+			"La aleta está entre los hombros, alta y afilada.",
+			"Las patas se vuelven marrón oscuro hacia abajo y terminan en grandes almohadillas redondas.",
+			"La cola gruesa se balancea hacia atrás y termina en dos lóbulos puntiagudos."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Un carro pequeño y hondo, de cuatro ruedas, abierto por arriba y por delante, con cuatro brazos de metal delgados que salen del frente.",
+			"Su armazón es de metal azul grisáceo abollado, con un borde grueso en la parte superior y un poste robusto en cada esquina.",
+			"Los costados son tablas marrón anaranjado desiguales, con los extremos desgarrados y un espacio entre ellas, y tablones ordenados en posición vertical cierran la parte de atrás.",
+			"El interior es oscuro, y dos bandas curvas de metal cruzan la parte superior del frente abierto.",
+			"Cada brazo tiene varias articulaciones y termina en una sola garra larga y curva. Un brazo se estira hacia arriba, más allá del borde, y los otros tres cuelgan bajos al frente.",
+			"Las ruedas son gruesas y de ocho lados, y sobresalen bien lejos del cuerpo."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Un hombre de metal alto y delgado, con una armadura azul verdosa rayada y una enorme sierra circular en lugar de la mano izquierda.",
+			"En la cabeza tiene un embudo de metal abierto, ancho arriba y lleno de agua turquesa.",
+			"El rostro de abajo es una máscara de hierro angosta con dos ojos verdes redondos y brillantes.",
+			"El pecho es una olla redonda de hierro con una hilera de ranuras verticales, y de cada hombro sale una placa de metal dentada.",
+			"La sierra cuelga casi hasta el suelo: un disco de acero brillante con dientes largos y ganchudos y una protección pesada y redondeada sobre su mitad superior.",
+			"El brazo derecho termina en dedos de metal gruesos, y la muñeca está envuelta en tablas astilladas.",
+			"Las piernas son delgadas, con protecciones remachadas sobre las espinillas.",
+			"En la espalda lleva una gran caldera redonda de metal azul y cobre, con tuberías cortas y puntiagudas que sobresalen por todos lados."
+		]
+	}
+}
