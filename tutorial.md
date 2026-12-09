@@ -1,6 +1,6 @@
 # Against the Storm Tutorial Walkthrough for Screen Reader Users
 
-This guide walks you through the first tutorial mission using the ATS Accessibility Mod.
+This guide walks you through the two tutorial missions and your first visit to the world map using the ATS Accessibility Mod.
 
 If you're feeling confused about why certain things are happening, this guide attempts to answer those questions. Skip around using heading navigation if you're already familiar with some concepts.
 
@@ -442,3 +442,208 @@ You learned:
 * **Seasons**: Storm reduces Resolve, prepare accordingly
 * **Cornerstones**: Yearly perks from "Waiting", adapt to options given
 * **Glade Events**: Interactions with threats, requirements, and rewards
+
+## Second Tutorial Mission: Needs and Resolve
+
+The second mission picks up straight from the first. When it loads, press any key to start.
+
+This mission teaches:
+
+* Resolve and what happens when it is low or high
+* Species needs
+* Housing and hearths
+* Farming
+* Production chains and services
+
+### Resolve
+
+Every species has a Resolve value: how content its villagers are. The tutorial shows you both ends of it.
+
+* Low Resolve: villagers start leaving, and each one that leaves raises the Queen's Impatience.
+* High Resolve: above a species' reputation threshold, it slowly earns you Reputation on its own.
+
+Press V to hear each species' Resolve, as before. For the full picture, press Shift+V to jump to the Species part of the HUD. Each species is a row. Press Right to move along it: Resolve, villagers, favoring, then each of its needs, with how many villagers have it met. Press Space on a species for its full Resolve breakdown: where it stands, what pushes it up and what pulls it down.
+
+Tip: Enter on a species lists where its villagers are working. Enter on a building in that list jumps your cursor to it.
+
+### Needs
+
+Villagers want complex food, homes and services. Each need they have met raises their Resolve. Each species has a different mix of needs, and it's hard to please everyone at once.
+
+You will meet three kinds in this mission: housing (Shelter), complex food (Jerky), and a service (Leisure, from a Tavern).
+
+### Farming
+
+The last tutorial box is about farming. Farmers can only plant on Farm Fields, and Farm Fields can only be built on fertile soil. Crops are planted in Drizzle, the first season, and harvested in Clearance, the second.
+
+The mission's goal: build a Farm, harvest Grain, and serve some Ale in a Tavern. Eight Orders lead you there, one after another.
+
+### First Order: Farming
+
+Requirements:
+
+* 1 Small Farm
+* 6 Farm Fields
+
+Use the scanner (Resources category) to find fertile soil, and press Home to jump there. Build a Small Farm next to it.
+
+Farm Fields are placed one tile at a time. Select Farm Field in the building menu, then press Space on each tile of fertile soil you want planted, and Enter when you're done. The farm only works the fields inside its area: press D on a field to hear which farms reach it.
+
+Reward: 2 Humans.
+
+### Second Order: Home and Hearth
+
+Requirements:
+
+* 2 Woodcutters' Camps
+* 2 Shelters
+
+Shelters are housing, the most basic need. A house only counts if it stands within range of a hearth. Press D on a house to hear which hearth it belongs to. Press D on a hearth to hear how many villagers live in its range out of how many places there are, and its decorations.
+
+Reward: 3 Parts.
+
+### Third Order: First Yield
+
+Requirements:
+
+* 1 Small Trappers' Camp
+* 5 Meat gathered by it
+
+Trappers work the small gathering nodes, like foragers do. Use the scanner to find a node that gives Meat (Alt+I tells you what a node gives), and place the camp in range with D, as before.
+
+Reward: 10 Fabric.
+
+### Fourth Order: Smokehouse
+
+Requirements:
+
+* 1 Smokehouse
+* Meat allowed in the Jerky recipe
+* 20 Jerky produced in it
+
+Jerky is your first complex food. The Smokehouse makes it from Meat or Insects, and burns fuel to do it: Wood, Coal and the like. You start this mission with Meat and Coal in storage.
+
+Open the Smokehouse's panel, go to Recipes, and press Right on Jerky. Press Enter on the meat ingredient and make sure Meat is allowed. Then turn the recipe on and assign workers.
+
+Reward: Builder's Pack. Your builders carry 5 more goods each trip, so construction goes faster.
+
+### Fifth Order: Brewing Ale
+
+Requirements:
+
+* 1 Brewery
+* Barrels allowed in the Ale recipe
+* 20 Ale produced in it
+
+Ale is brewed from Grain or Roots, and needs a container: Pottery, Barrels or Waterskins. Allow Barrels in the Ale recipe the same way as the Meat before.
+
+Reward: 30 Mushrooms.
+
+### Sixth Order: A Place for Rest
+
+Requirements:
+
+* 1 Tavern
+* The need for Leisure fulfilled 20 times
+
+The Tavern is a service building. Assign workers, and villagers who need Leisure visit it on their breaks and drink your Ale.
+
+Reward: 2 Beavers.
+
+### Seventh Order: High Society
+
+Requirement: Humans' Resolve at 25.
+
+Press Shift+V and go along the Humans' row to see which of their needs are met. Everything you have built so far helps: Shelter, Jerky and the Tavern. If you need a final push, favoring is in the same row: press Enter on it to favor the Humans. Favoring raises a species' Resolve, but the others like it less.
+
+Reward: +1 to Grain production.
+
+### Eighth Order: Provisions
+
+Requirement: deliver 10 Packs of Provisions.
+
+Packs are trade goods made from raw goods. To find which of your buildings can make a good, press Shift+R for the recipes window and type the good's name. Packs of Provisions are made from raw food such as Meat, Herbs, Berries or Eggs.
+
+Reward: +2 to Jerky production.
+
+### Finishing the Training
+
+With enough Reputation, the second mission is won: "Your training is hereby complete." You've permanently unlocked:
+
+* Shelter
+* Small Trappers' Camp
+* Small Herbalists' Camp
+* Small Fishing Hut
+* Makeshift Post
+* Embarkation bonuses for Wood, Eggs and Roots
+
+Press Tab until the buttons at the end, and press Enter to go to the world map.
+
+## The World Map
+
+Between settlements, you're on the world map. Here you upgrade the Smoldering City, pick where to settle next, and watch the Blightstorm Cycle.
+
+### Hexes
+
+The world map uses hexagon tiles instead of square tiles. A hexagon is a six-sided shape, so each tile has six neighbors that you can choose to move to.
+
+If you've played audiogames like Tactical Battle or Castaways, you've used square grids. Squares have four neighbors. Arrow keys handle that naturally.
+
+Hexagons have six directions, and six doesn't fit the arrow key layout. So this mod uses six different keys: Q, W, E on the top row, to move northwest, north, and northeast, and Z, X, C on the bottom row, to move southwest, south, and southeast. The S key is the center. It represents where you currently are. Press one of the other six keys to move in that direction.
+
+The numpad, if you have one, mirrors this cluster: 7, 8, 9 on top, 1, 2, 3 below, and 5 in the center, which reads the hex you are on.
+
+Two things will feel strange at first.
+
+1. Hexes don't have a "straight east" or "straight west" direction. You cannot move directly left or right in a single step. To travel directly east, you have to travel northeast, then southeast, bringing you two tiles east of where you started.
+
+2. If instead you move northeast, then northwest, you've actually traveled only one tile north, and one press of X will bring you back to where you started.
+
+This is all you need to know to play, but if you're interested in understanding why this is the case, you can read the next section.
+
+#### The math
+
+A square tile only has four neighbors, the ones sharing an edge with it. If everything only ever happened in straight lines, this would be fine. But the second you start introducing diagonals into the mix, things start to fall apart.
+
+Imagine a caravan that can travel 5 tiles. Can it reach a spot 4 tiles directly north? Yes, 4 is less than 5. Can it reach a spot 4 tiles northeast? Your intuition says yes, but the math (and our old friend Pythagoras) says that spot is actually 5.66 units away (4 squared plus 4 squared equals 32, and the square root of 32 is approximately 5.66).
+
+The inconsistency gets worse as distances increase, and it gets harder and harder to understand how movement works. Strategy game designers solved this by introducing hex grids, where all six directions are exactly equidistant, with no weird corner interactions.
+
+The catch is that hex directions don't match compass directions. On a compass, northeast is 45 degrees east of north, halfway between them. On this hex grid, northeast is 60 degrees east of north, much closer to east than to north. The names are borrowed from the compass but describe different angles, and this mismatch is why new players constantly expect moves to go somewhere else.
+
+Picture the six directions on a clock face. North is 12 o'clock, south is 6 o'clock. The four hex diagonals are at the remaining even hours: northeast at 2, southeast at 4, southwest at 8, northwest at 10. There's no 3 or 9. Due east and west don't exist as single steps. Each direction is 60 degrees from the next.
+
+Now, here's the confusing part. Imagine starting at the center of the clock face. When you move northeast then southeast, you're moving from 2 o'clock to 4 o'clock, barely moving around the clock at all, just trading up for down while staying near the right side. Your east movements stack up, and your up-and-down movements cancel out, leaving you two tiles east. When you move northeast then northwest, you're moving from 2 o'clock to 10 o'clock, moving much farther around the clock. Your north movements stack up, and your side-to-side movements cancel out, but since you're traveling across so much of the clock, you only end up one tile north.
+
+This mod tries to make it easier to visualize by breaking the y (vertical) coordinate into half steps. Let's imagine we're at 0, 0. Moving northeast brings us to 1, 0.5. Southeast would then bring us to 2, 0. Now let's do the northeast/northwest case. Northeast brings us to 1, 0.5. Then northwest brings us to 0, 1. South from here would bring us back to 0, 0. The Smoldering City is 0, 0. Press K for your coordinates. You also hear them with every move, which you can turn off in the mod menu, under Settings, Map.
+
+### The Smoldering City
+
+The first tutorial boxes introduce the Smoldering City, the Queen's capital at the heart of the world, and your goal as a viceroy: to help rebuild it. They then ask you to buy the Obsidian Archive Level 1 upgrade.
+
+Press H to jump to the city, then Enter to go in. Press Tab until Upgrades. Press Right on a structure to open it, find Obsidian Archive Level 1, and press Enter. This moves you to Unlock: press Enter again to buy it. Press Escape to leave the city.
+
+Upgrades cost the resources you bring back from your settlements. Press R on the world map to hear what you have.
+
+### The Blightstorm Cycle
+
+The world is governed by the Blightstorm Cycle. Each cycle, you found settlements until the Blightstorm arrives, and then the cycle ends. Your upgrades and unlocks carry over, but the world map changes.
+
+In the tutorial, the storm is almost upon you, so no caravans may embark. Press Shift+E for the cycle's summary, and end the cycle there. Press T at any time to hear where the cycle stands.
+
+### Seals
+
+Your long-term goal as a viceroy is to reach the Ancient Seals with your caravan and reforge them, pushing back the Blightstorm. Press S to hear about the seals.
+
+### Embarking
+
+Now you choose where to found your next settlement. You can embark on any tile inside your embarkation range. Press D on a tile to hear whether you can embark there, how far your caravan can travel, and the way to the town it leaves from. Press I to hear what a tile offers: its biome, and anything else there.
+
+Press Enter on a tile in range to open the embark screen. Tab through it:
+
+1. The tabs: Caravans, Summary and Conditions.
+2. The page of that tab. On Caravans, each caravan is a different group of villagers and goods, and it becomes the foundation of your town's population. Press Space on a caravan to hear what it brings, and Enter to pick it.
+3. Embark bonuses: spend all your Embarkation Points on extra goods to take with you.
+4. Difficulty, the settlement's name, and Embark. The higher the difficulty, the greater the reward, but an inexperienced viceroy won't last long on the higher ones.
+
+Press Enter on Embark to set off. From here on, you're on your own. Remember, there is always a way out. Experiment and adapt.
