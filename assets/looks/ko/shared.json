@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "아무것도 없는 목재 비계가 있는데, 기둥 위에 판자 단이 놓여 있고 금속 이음쇠로 고정되어 있으며, 그 주위에 먼지가 일고 있다.",
+				"site=middle": "키 큰 목재 비계가 있는데, 기둥 위에 판자 단이 놓여 있고 금속 이음쇠로 고정되어 있으며, 그 안쪽에 반쯤 묻힌 건물이 땅에서 솟아 있다.",
+				"site=late": "낮은 목재 비계가 벽 둘레에 서 있다."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "건물에 회청색의 닫힌 꽃봉오리가 하나 자라고 있으며, 선명한 초록색 잎이 고리 모양으로 둘러싸고 있다.",
+				"cysts=many&storm=no": "건물에 회청색의 닫힌 꽃봉오리들이 자라고 있으며, 각각 선명한 초록색 잎이 고리 모양으로 둘러싸고 있다.",
+				"cysts=one&storm=yes": "건물에 거대한 활짝 핀 꽃이 하나 자라고 있으며, 꽃잎은 옅은 보라색이고 끝은 짙은 파란색이며 빨간색과 청록색 반점이 있다.",
+				"cysts=many&storm=yes": "건물에 거대한 활짝 핀 꽃들이 자라고 있으며, 꽃잎은 옅은 보라색이고 끝은 짙은 파란색이며 빨간색과 청록색 반점이 있다."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "짙은 청록색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Bay&season=Clearance": "밝은 청록색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Bay&season=Storm": "짙은 남색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Cave&season=Drizzle": "강철빛 파란색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Cave&season=Clearance": "거의 흰색에 가까운 옅은 회청색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Cave&season=Storm": "짙은 파란색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Coral Forest&season=Drizzle": "더 밝은 파란색 얼룩이 섞인 청보라색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Coral Forest&season=Clearance": "자홍색에 가까운 보라색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Coral Forest&season=Storm": "짙은 청보라색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "짙은 남색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "밝은 청록빛 파란색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Cursed Royal Woodlands&season=Storm": "짙은 로열 블루색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Moorlands&season=Drizzle": "옅은 하늘색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Moorlands&season=Clearance": "매우 옅은 흰빛 파란색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Moorlands&season=Storm": "중간 밝기의 파란색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Poro Biome&season=Drizzle": "바다처럼 푸른 초록색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Poro Biome&season=Clearance": "선명한 청록색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Poro Biome&season=Storm": "어두운 청록색에 가장자리로 갈수록 남색이 되는 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Royal Woodlands&season=Drizzle": "푸른빛이 도는 회색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Royal Woodlands&season=Clearance": "연한 라일락빛이 살짝 도는 옅은 회색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Royal Woodlands&season=Storm": "보랏빛이 살짝 도는 짙은 파란색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Sealed Biome&season=Drizzle": "더 밝은 띠가 섞인 선명한 파란색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Sealed Biome&season=Clearance": "어둑한 보라색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Sealed Biome&season=Storm": "거의 검은색에 가까운 매우 짙은 남색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Wasteland&season=Drizzle": "먼지 낀 황갈색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Wasteland&season=Clearance": "겨자색에 가까운 황토빛 금색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=Wasteland&season=Storm": "연보라빛이 살짝 도는 칙칙한 짙은 갈색의 두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다.",
+				"biome=The Marshlands&season=Drizzle": "옅은 청회색 가닥들이 그물처럼 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다. 그 아래 땅은 거의 검은빛이 도는 어두운 파란색이고, 틈새로 녹슨 주황색이 보인다.",
+				"biome=The Marshlands&season=Clearance": "옅은 색의 가닥들이 그물처럼 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다. 그 아래 땅은 남색이고, 틈새로 흐릿한 녹슨 주황색이 보인다.",
+				"biome=The Marshlands&season=Storm": "옅은 청회색 가닥들이 그물처럼 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다. 그 아래 땅은 어두운 남색이고, 틈새로 녹슨 주황색이 조금만 보인다.",
+				"biome=other": "두꺼운 안개가 빈터 전체를 덮고 있으며, 가장자리를 둘러싼 나무들 바로 앞까지 닿아 있다."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "안개 표면은 매끄럽고, 더 어두운 희미한 줄무늬가 길고 비스듬한 띠 모양으로 가로질러 있다.",
+				"biome=Cursed Royal Woodlands": "거의 검은색에 가까운 어두운 줄무늬가 많이 있으며, 안개 표면을 길고 비스듬한 띠 모양으로 가로지른다.",
+				"biome=Moorlands": "안개 표면은 매끄럽고, 더 어두운 부드러운 구름 덩어리들이 그 위에 걸쳐 있다."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "아래의 땅은 전혀 보이지 않는다."
+			},
+			{
+				"marker=dangerous": "빈터 한가운데 위에는 길고 좁은 주둥이와 드러난 이빨을 가진 짐승의 옅은 뼈색 해골이 정면을 향해 떠 있다. 크고 짙은 갈색 뿔 두 개가 머리 양쪽으로 휘어져 나와 단단한 나선형으로 끝나며, 뿔을 따라 작은 가시가 나 있다.",
+				"marker=forbidden": "빈터 한가운데 위에는 뾰족한 귀가 달린 늑대 머리 모양의 검고 뾰족한 방패가 떠 있으며, 가장자리 둘레에 붉은빛이 난다. 방패 위에는 으르렁거리는 짐승의 옅은 뼈색 해골이 있는데, 눈은 붉게 빛나고 이마에는 어두운 금이 세로로 나 있으며, 크게 벌린 턱에는 긴 송곳니가 가득하다.",
+				"marker=none&info=yes": "빈터 한가운데 위에는 어두운 테두리와 검은 글자 i가 있는 작은 주황색 마름모가 떠 있다."
+			},
+			{
+				"marker=dangerous&info=yes": "오른쪽 뿔 끝 옆에는 어두운 테두리와 검은 글자 i가 있는 작은 주황색 마름모가 있다.",
+				"marker=forbidden&info=yes": "방패의 오른쪽 위에는 어두운 테두리와 검은 글자 i가 있는 작은 주황색 마름모가 있다."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"짙은 파란색 폭풍 구름이 땅을 덮고 있으며, 남색과 슬레이트 회색의 무거운 층이 소용돌이치듯 겹쳐 있다.",
+			"그 사이로 가는 빗줄기가 떨어지고, 어둡고 희미한 지그재그 선 몇 개가 구름을 가로지른다.",
+			"아래의 땅은 전혀 보이지 않는다.",
+			{
+				"marker=object": "구름 위에 금색 물음표가 떠 있다."
+			}
+		]
+	}
+}
