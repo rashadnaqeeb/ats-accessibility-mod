@@ -70,9 +70,10 @@ namespace ATSAccessibility.Map.Scanner {
 	/// own icon objects, so a listed problem is one the game is showing (blight has no such icon: its
 	/// active cysts are counted). A glade event nobody has started is listed only while a threat of it
 	/// is counting down: a ruin or a cache can wait for ever. A building with two problems is listed under each.
+	/// Missing workers are left out: a building waiting for workers is most of a settlement at
+	/// times, and W tells. Idle workers are in.
 	/// </summary>
 	internal sealed class AttentionBackend: IScanBackend {
-		public const string NoWorkers = "no_workers";
 		public const string Idle = "idle";
 		public const string Paused = "paused";
 		public const string NoFuel = "no_fuel";
@@ -99,7 +100,6 @@ namespace ATSAccessibility.Map.Scanner {
 				case NoBuilders: return view.noBuildersIcon;
 				case Paused: return view.sleepingIcon;
 				case NoGoods: return view.noGoodsIcon;
-				case NoWorkers: return view is ProductionBuildingView production ? production.noWorkersIcon : null;
 				case Idle: return view is ProductionBuildingView idle ? idle.idleIcon : null;
 				case NoFuel: return view is HearthView hearth ? hearth.noFuelIcon : null;
 				case NoHearth: return view is HouseView house ? house.noHearthIcon : null;
@@ -136,7 +136,7 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		private static readonly string[] Problems = {
-			NoWorkers, Idle, Paused, NoFuel, NoGoods, NoBuilders, NoHearth, NoFields, LowWater, Blight,
+			Idle, Paused, NoFuel, NoGoods, NoBuilders, NoHearth, NoFields, LowWater, Blight,
 			NotStarted, Unhappy, Full,
 		};
 
@@ -144,7 +144,7 @@ namespace ATSAccessibility.Map.Scanner {
 		/// the cysts, which the tile readout counts, nor missing workers, which W tells.</summary>
 		public static IEnumerable<string> ProblemsOf(Building building) {
 			foreach (string problem in Problems)
-				if (problem != Blight && problem != NoWorkers && Has(building, problem)) yield return ProblemText(building, problem);
+				if (problem != Blight && Has(building, problem)) yield return ProblemText(building, problem);
 		}
 
 		public IEnumerable<ScanEntry> Scan() {

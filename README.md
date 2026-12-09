@@ -237,7 +237,7 @@ Settlement categories:
 
 - Buildings, by build menu category.
 - Construction Sites.
-- Needs Attention: buildings with a problem, such as no workers, no fuel, missing goods or Blightrot, and glade events nobody has started while their timer runs.
+- Needs Attention: buildings with a problem, such as idle workers, no fuel, missing goods or Blightrot, and glade events nobody has started while their timer runs.
 - Resources: trees and plants, small and large gathering nodes, ore and geysers, fertile soil.
 - Glades you have not opened, by danger, with how many trees deep they lie. Also places that effects have revealed.
 - Glade Events and Ruins.

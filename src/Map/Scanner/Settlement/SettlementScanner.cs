@@ -72,7 +72,6 @@ namespace ATSAccessibility.Map.Scanner {
 			taxonomy.Add(new ScanCategoryDef(Construction, ScanLabel.Key("scanner.settlement.construction")));
 
 			taxonomy.Add(new ScanCategoryDef(Attention, ScanLabel.Key("scanner.settlement.attention")))
-				.Sub(AttentionBackend.NoWorkers, ScanLabel.Key("scanner.settlement.attention.no_workers"))
 				.Sub(AttentionBackend.Idle, ScanLabel.Key("scanner.settlement.attention.idle"))
 				.Sub(AttentionBackend.Paused, ScanLabel.Key("scanner.settlement.attention.paused"))
 				.Sub(AttentionBackend.NoFuel, ScanLabel.Key("scanner.settlement.attention.no_fuel"))

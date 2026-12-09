@@ -44,7 +44,6 @@
   "scanner.bind.look": "탐색기: 항목의 겉모습 설명",
   "scanner.settlement.construction": "건설 현장",
   "scanner.settlement.attention": "확인 필요",
-  "scanner.settlement.attention.no_workers": "일꾼 없음",
   "scanner.settlement.attention.no_goods": "물품 부족",
   "scanner.settlement.attention.not_started": "시작 안 한 이벤트",
   "scanner.settlement.attention.entry": "{name}, {problem}",
