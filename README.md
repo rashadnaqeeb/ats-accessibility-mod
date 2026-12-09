@@ -52,7 +52,7 @@ Run Set Up in Sommelier again after each update of the mod.
 
 ## Navigation Model
 
-Every menu, window and panel in the game works the same way, so once you know these keys you know them everywhere.
+Every menu, window and panel in the game works the same way.
 
 A screen is split into parts. Tab and Shift+Tab move between the parts, and the arrow keys move around inside one. Some lists are trees: a group starts closed, Right opens it and Left closes it again. If you would rather have plain submenus than groups that open and close, see Treeviews suck mode under Settings.
 
@@ -80,11 +80,11 @@ A few things about Enter worth knowing:
 
 Space opens the details of whatever you are on, as a list of lines. Many lines name something else, such as a good in a recipe or a building in an effect. Press Space or Enter on such a line to read that thing too, and Escape to go back one step. If a link leads to a page you already opened on the way, it takes you back to it rather than opening another copy.
 
-This works for goods, buildings, recipes, effects, species, orders, glade events, traders and more, wherever they appear. When in doubt, press Space.
+This works for goods, buildings, recipes, effects, species, orders, glade events, traders and more, wherever they appear.
 
 ### Descriptions
 
-F2 describes what something looks like: a building, villager, good, cornerstone, forest mystery, trader, world event and so on. In the main menu it describes the background. It works in every menu and on both maps. A standing building is described as it looks right now, whether upgraded, at work, in the storm or half built. On a line with no look of its own, F2 describes what the window is about, or the character shown in it. For now, the descriptions are only in English.
+F2 describes what something looks like, in every menu and on both maps. For now, the descriptions are only in English.
 
 ### Type-ahead search
 
@@ -132,7 +132,7 @@ When a settlement loads, the keyboard is on the map. Tab leaves the map for the 
 
 You hear the coordinates with every tile too. If you find that noisy, turn it off in the mod menu, under Settings, Map.
 
-Every step also plays a short footstep sound for what is on the tile, or for the ground, and so does every other move of the cursor, such as a jump, a bookmark or the scanner. A building with blight cysts also plays the blight sound. Over an unexplored glade you hear fog, lower for a dangerous glade and lower again for a forbidden one, once the game tells you its danger. You can turn the sounds off or change their volume in the mod menu, under Settings, Map.
+Every move of the cursor also plays a short sound for what is on the tile. Glade fog is lower the more dangerous the glade. You can turn the sounds off or change their volume in the mod menu, under Settings, Map.
 
 ### Time
 
@@ -156,7 +156,7 @@ Press Tab to go through its parts. A part with nothing in it is skipped.
 1. Waiting: Everything that waits for you. Blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect, a trader in the village, a pick at the Forsaken Altar.
 2. Build: The buildings you can build, with their cost. Right opens a category, or type a building's name from anywhere in Build. Enter starts placing it.
 3. Status: Reputation, impatience, hostility, season, difficulty, corruption, rainwater, woodcutters and alerts. Then lists that Right opens: forest mysteries, the biome's land, effects, and cornerstones and perks.
-4. Species: A row for each species. Right goes along it: resolve, villagers with any free housing, favoring, which Enter switches, then each need with how many have it met. After the species, the Shared needs row has the needs two or more species share, and a last line has the totals for all species. Enter on a species lists where its villagers work, and Enter on a building there takes you to it on the map. This is handy for tracking down villagers you have lost track of.
+4. Species: A row for each species, with its resolve, villagers, favoring and needs. Enter on a species lists where its villagers work, and Enter on a building there takes you to it on the map.
 5. Goods: What is in storage, by category, and whether each is rising or falling. Type a good's name to find it. Enter on a good opens its recipes.
 6. Game screens: Orders, recipes, trade routes, consumption, payments and trends. Then when the next blueprints, cornerstones, newcomers, trader and altar charge come. Each moves to Waiting once it needs you. At the end are the game's Read More topics: Enter opens one, Backspace dismisses it.
 
@@ -314,19 +314,13 @@ On a fuel, Enter allows or forbids it, and Left and Right change its priority. O
 
 ### Glade Events
 
-Glade events are what you find when you open a glade: shrines, caches, wrecks and the like. Most of them do something nasty on a timer until you solve them. Their panel has these parts:
+Glade events are what you find when you open a glade. Pick a way to solve one under Decision, with Enter. Right on it tells you what it needs and rewards. If there is only one way, this part is called Requirements. Enter on a needed good with alternatives lets you swap it. If there are rewards to choose from, pick one before you start. Assign at least one worker, then press the start button. If something is missing, it tells you what.
 
-1. Threats: What the event does now, and what comes next and when.
-2. Decision: When there are several ways to solve it, each says "not selected" until you pick one with Enter. Right opens it: the goods needed, the effects while working, and the rewards. With only one way, this part is called Requirements instead. Enter on a needed good with alternatives lets you choose another.
-3. Rewards, when they are a part of their own. If there are rewards to choose from, or an Accept rewards line, press Enter on one before you start.
-4. Workers: The event needs at least one before it can start.
-5. The start button. If something is missing, it tells you what.
-
-Once started, the panel shows the progress, and Cancel, which you hold. The mod warns you 30 seconds before a threat strikes. When the event is solved, a Goods to collect part lists what is left, and workers carry it to the warehouse. Most glade events disappear once everything has been carried away.
+Once started, the start button becomes Cancel, which you hold. When it is solved, workers carry the rewards to the warehouse.
 
 ### Strider Port
 
-Set the expedition's level with Left and Right, choose the goods for the strider and the crew, pick a blueprint category if one is asked for, and press the start button. Then assign workers to bring the goods. When the strider comes back, the rewards are listed before you claim them.
+Set the level with Left and Right, choose the goods, and press the start button. Then assign workers to bring the goods. When the strider comes back, claim the rewards.
 
 ### Warehouse
 
@@ -378,7 +372,7 @@ Switches for what villagers may eat and use: raw food, each good for everyone, a
 
 ### Trends
 
-Each good says whether it is rising or falling. Moving onto one picks it, and Tab then reaches its numbers: how much is stored, then closed groups for the gains and losses of the last minute and the last 5 minutes, the amount every 10 seconds, where Right on a line shows what changed then, and the amount every minute.
+Each good says whether it is rising or falling. Moving onto one picks it, and Tab then reaches its gains and losses over time.
 
 ---
 
@@ -445,12 +439,7 @@ Each announcement can be turned on or off in the mod menu, under Settings, Game 
 
 Ctrl+M opens the mod menu from anywhere. Settings are saved as soon as you change them, in `BepInEx\config\ATSAccessibility\settings.json`.
 
-- Speech: The voice. Automatic uses your screen reader, but you can choose another voice, and its rate, pitch and volume where it has them.
-- Announcements and Controls: What is said about each control, such as its type ("button") or its position ("3 of 10"). Hint text is the game's explanation of a section, spoken when you enter it.
-- Game events: A switch for each announcement.
-- Map: Coordinates with every tile, separately for the settlement map and the world map, compass directions as full words, and the footstep sounds and their volume.
-- Scanner: Moving the cursor along, coordinates, one compass direction, a direction beep and how far away it fades out, and your own categories.
-- General: Menu wrap, Treeviews suck mode (see below), and the check for updates when the game starts.
+Speech is set to Automatic, which uses your screen reader, but you can choose another voice. The rest covers what is announced, the map, the scanner and menu behaviour.
 
 Key Bindings lists the keys you can change. Enter sets a new one, and Backspace adds another, clears it or resets it. The menu keys other than F2, the map arrows, the scanner's Page keys, the numbered bookmarks and the event history keys are fixed.
 
