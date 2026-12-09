@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "一座光禿禿的木製鷹架，在柱子上架著木板平台，用金屬接頭固定，周圍揚著灰塵。",
+				"site=middle": "一座高大的木製鷹架，在柱子上架著木板平台，用金屬接頭固定，鷹架內有一棟半埋在地裡的建築從地面升起。",
+				"site=late": "低矮的木製鷹架立在牆壁四周。"
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "建築上長著一個閉合的灰藍色花苞，周圍圍著一圈鮮綠色的葉子。",
+				"cysts=many&storm=no": "建築上長著幾個閉合的灰藍色花苞，每個花苞周圍都圍著一圈鮮綠色的葉子。",
+				"cysts=one&storm=yes": "建築上長著一朵巨大的盛開花朵，花瓣是淡紫羅蘭色，尖端是深藍色，上面有紅色和青綠色的斑點。",
+				"cysts=many&storm=yes": "建築上長著幾朵巨大的盛開花朵，花瓣是淡紫羅蘭色，尖端是深藍色，上面有紅色和青綠色的斑點。"
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "整片林間空地都覆蓋著濃厚的深藍綠色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Bay&season=Clearance": "整片林間空地都覆蓋著濃厚的淺藍綠色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Bay&season=Storm": "整片林間空地都覆蓋著濃厚的深海軍藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Cave&season=Drizzle": "整片林間空地都覆蓋著濃厚的鋼藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Cave&season=Clearance": "整片林間空地都覆蓋著濃厚的淡灰藍色霧，幾乎是白色，一直延伸到空地邊緣的樹木旁。",
+				"biome=Cave&season=Storm": "整片林間空地都覆蓋著濃厚的深藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Coral Forest&season=Drizzle": "整片林間空地都覆蓋著濃厚的紫藍色霧，中間有較淺的藍色斑塊，一直延伸到空地邊緣的樹木旁。",
+				"biome=Coral Forest&season=Clearance": "整片林間空地都覆蓋著濃厚的紫色霧，接近洋紅色，一直延伸到空地邊緣的樹木旁。",
+				"biome=Coral Forest&season=Storm": "整片林間空地都覆蓋著濃厚的深藍紫色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "整片林間空地都覆蓋著濃厚的深海軍藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Cursed Royal Woodlands&season=Clearance": "整片林間空地都覆蓋著濃厚的淺青藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Cursed Royal Woodlands&season=Storm": "整片林間空地都覆蓋著濃厚的深寶藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Moorlands&season=Drizzle": "整片林間空地都覆蓋著濃厚的淡天藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Moorlands&season=Clearance": "整片林間空地都覆蓋著濃厚的非常淡、偏白的藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Moorlands&season=Storm": "整片林間空地都覆蓋著濃厚的中藍色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Poro Biome&season=Drizzle": "整片林間空地都覆蓋著濃厚的海綠色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Poro Biome&season=Clearance": "整片林間空地都覆蓋著濃厚的鮮藍綠色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Poro Biome&season=Storm": "整片林間空地都覆蓋著濃厚的深藍綠色霧，邊緣逐漸變成海軍藍色，一直延伸到空地邊緣的樹木旁。",
+				"biome=Royal Woodlands&season=Drizzle": "整片林間空地都覆蓋著濃厚的藍灰色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Royal Woodlands&season=Clearance": "整片林間空地都覆蓋著濃厚的淡灰色霧，帶有淡淡的淺紫丁香色，一直延伸到空地邊緣的樹木旁。",
+				"biome=Royal Woodlands&season=Storm": "整片林間空地都覆蓋著濃厚的深藍色霧，帶有淡淡的紫羅蘭色，一直延伸到空地邊緣的樹木旁。",
+				"biome=Sealed Biome&season=Drizzle": "整片林間空地都覆蓋著濃厚的鮮藍色霧，中間有較淺的條帶，一直延伸到空地邊緣的樹木旁。",
+				"biome=Sealed Biome&season=Clearance": "整片林間空地都覆蓋著濃厚的暗紫羅蘭色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Sealed Biome&season=Storm": "整片林間空地都覆蓋著濃厚的非常深的海軍藍色霧，幾乎是黑色，一直延伸到空地邊緣的樹木旁。",
+				"biome=Wasteland&season=Drizzle": "整片林間空地都覆蓋著濃厚的灰黃褐色霧，一直延伸到空地邊緣的樹木旁。",
+				"biome=Wasteland&season=Clearance": "整片林間空地都覆蓋著濃厚的金赭色霧，接近芥末黃色，一直延伸到空地邊緣的樹木旁。",
+				"biome=Wasteland&season=Storm": "整片林間空地都覆蓋著濃厚的暗深棕色霧，帶有一點淡紫褐色，一直延伸到空地邊緣的樹木旁。",
+				"biome=The Marshlands&season=Drizzle": "整片林間空地都覆蓋著一張淡藍灰色的絲網，一直延伸到空地邊緣的樹木旁。絲網下方的地面是深得近乎黑色的藍色，縫隙間露出鏽橙色。",
+				"biome=The Marshlands&season=Clearance": "整片林間空地都覆蓋著一張淡色的絲網，一直延伸到空地邊緣的樹木旁。絲網下方的地面是靛藍色，縫隙間露出暗淡的鏽橙色。",
+				"biome=The Marshlands&season=Storm": "整片林間空地都覆蓋著一張淡藍灰色的絲網，一直延伸到空地邊緣的樹木旁。絲網下方的地面是深海軍藍色，縫隙間只露出少許鏽橙色。",
+				"biome=other": "整片林間空地都覆蓋著濃厚的霧，一直延伸到空地邊緣的樹木旁。"
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "霧的表面平滑，有淡淡的深色條紋，呈長長的斜帶橫過霧面。",
+				"biome=Cursed Royal Woodlands": "霧的表面有許多深色、近乎黑色的條紋，呈長長的斜帶橫過霧面。",
+				"biome=Moorlands": "霧的表面平滑，有柔和的深色雲塊飄過霧面。"
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "下方的地面完全看不見。"
+			},
+			{
+				"marker=dangerous": "空地中央上方飄著一個淡骨色的野獸頭骨，口鼻又長又窄，露出牙齒，從正面看。兩支深棕色的大角從頭部向兩側彎曲，末端捲成緊密的螺旋，角上有小刺。",
+				"marker=forbidden": "空地中央上方飄著一面黑色帶刺的盾牌，形狀像有尖耳朵的狼頭，邊緣有紅色光芒。盾上有一個淡骨色的野獸頭骨，正在咆哮，眼睛發出紅光，額頭上有一道深色裂痕，大張的嘴裡滿是長長的尖牙。",
+				"marker=none&info=yes": "空地中央上方飄著一個橙色小菱形，有深色邊框，中間有一個黑色的字母i。"
+			},
+			{
+				"marker=dangerous&info=yes": "右角的尖端旁有一個橙色小菱形，有深色邊框，中間有一個黑色的字母i。",
+				"marker=forbidden&info=yes": "盾牌的右上方有一個橙色小菱形，有深色邊框，中間有一個黑色的字母i。"
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"深藍色的風暴雲覆蓋著大地，雲層厚重，呈海軍藍色和石板灰色，並不斷翻捲。",
+			"細細的雨絲從雲中落下，雲上有幾條淡淡的深色鋸齒線橫過。",
+			"下方的大地完全看不見。",
+			{
+				"marker=object": "雲層上方飄著一個金色的問號。"
+			}
+		]
+	}
+}
