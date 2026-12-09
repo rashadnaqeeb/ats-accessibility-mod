@@ -96,13 +96,18 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				need = need.DisplayName,
 				count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),
 				population = GameMB.VillagersService.GetRaceAmount(race.Name) });
-			var resolve = GameMB.ResolveService;
-			int impact = need.fallbackEffect != null
-				? resolve.GetRoundedAverageResolveImpact(race.Name, need.effect, need.fallbackEffect)
-				: resolve.GetRoundedAverageResolveImpact(race.Name, need.effect);
-			line = Loc.T("tooltips.species.need_impact", new { need = line, impact = SpeciesText.Signed(impact) });
+			line = Loc.T("tooltips.species.need_impact", new { need = line, impact = SpeciesText.Signed(Impact(race, need)) });
 			return need.presentation == null ? line
 				: Loc.T("tooltips.species.need_available", new { need = line, amount = need.presentation.GetAmountFor(race) });
+		}
+
+		/// <summary>The resolve a need gives the species now, on average, as the species panel
+		/// writes it on the need's icon.</summary>
+		public static int Impact(RaceModel race, NeedModel need) {
+			var resolve = GameMB.ResolveService;
+			return need.fallbackEffect != null
+				? resolve.GetRoundedAverageResolveImpact(race.Name, need.effect, need.fallbackEffect)
+				: resolve.GetRoundedAverageResolveImpact(race.Name, need.effect);
 		}
 
 		// What the HUD's species tooltip shows.

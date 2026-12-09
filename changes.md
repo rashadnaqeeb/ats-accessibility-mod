@@ -12,6 +12,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - Treeviews suck mode, in the settings under General, turns groups that open and close into submenus you move in and out of.
 - Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
 - On both maps, each step plays a short sound for what is on the tile or hex.
+- The species part of the settlement HUD lists each species' needs and how many have them met, and the needs species share.
 - While placing a building, each tile says what is in the way, if anything is.
 - On a building: C places another, Ctrl+D deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
 - A building's background sound keeps playing while the game is paused.

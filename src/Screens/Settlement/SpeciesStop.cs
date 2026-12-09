@@ -19,7 +19,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// Under the table is the one thing here the player changes: which species is favoured. Each
 	/// line is the favouring button of that species' panel. The button lives inside the panel, so
 	/// when the panel is closed Enter opens it first, with the HUD's own button for that, and then
-	/// clicks.
+	/// clicks. Under the switches are the needs, in <see cref="SpeciesNeeds"/>.
 	/// </summary>
 	internal static class SpeciesStop {
 		public const string Key = "species";
@@ -77,8 +77,13 @@ namespace ATSAccessibility.Screens.Settlement {
 			// The favouring switches are rows of the same sheet, so Down leads into them from any
 			// column of the table.
 			sheet.Region(Loc.T("settlement.species.favoring"));
+			var races = new System.Collections.Generic.List<RaceModel>();
 			foreach (RacesHUDSlot slot in hud.slots)
-				if (Present(slot)) Favoring(sheet, slot);
+				if (Present(slot)) {
+					Favoring(sheet, slot);
+					races.Add(slot.GetRaceModel());
+				}
+			SpeciesNeeds.Build(sheet, races);
 			sheet.Finish();
 			b.SetRegion(null);
 		}
