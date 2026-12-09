@@ -20,7 +20,8 @@ namespace ATSAccessibility.Screens.Economy {
 	/// The recipes window: every good that can be made (or, listed by ingredient, every good
 	/// that is used), and which buildings do it. The stops: the goods
 	/// categories, the filter (by product or by ingredient, Show All), the goods, the goods
-	/// related to the picked recipe, the window's buttons. Focus starts in the goods.
+	/// related to the picked recipe, the window's buttons. Focus starts on the category shown, or on the good the window was
+	/// opened for.
 	///
 	/// The game's search box is left out: typing finds a good. Where the game fills the box itself
 	/// (the window opened for one good, a related good pressed), the box is emptied again and focus
@@ -45,7 +46,9 @@ namespace ATSAccessibility.Screens.Economy {
 		// The good the window was opened for: focus starts on it.
 		private string _opened;
 
-		public override object InitialFocusStop => _opened == null ? GoodsStop : null;
+		// Opened for a good (a building's recipe button, a good's own line), focus starts on it;
+		// otherwise on the category the window shows.
+		public override object InitialFocusStop => _opened == null ? "categories" : null;
 
 		// What the game was asked to show and does not list, said after the window's name.
 		private string _missing;
@@ -80,7 +83,7 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
-			Categories(b, popup);
+			Categories(b, popup, _opened == null);
 			Filter(b, popup);
 			Goods(b, popup);
 			if (_opened != null) b.SetStart(GoodId(_opened));
@@ -118,10 +121,12 @@ namespace ATSAccessibility.Screens.Economy {
 			if (state != null) node.StateText = () => Changed(popup, state());
 		}
 
-		private static void Categories(GraphBuilder b, RecipesPopup popup) {
+		private static void Categories(GraphBuilder b, RecipesPopup popup, bool start) {
 			b.BeginStop("categories").PushContext(Loc.T("economy.recipes.categories"), Loc.T("common.role.list"));
-			foreach (var slot in popup.categoriesSlots)
+			foreach (var slot in popup.categoriesSlots) {
 				FiltersList(b.Choice(slot.button, () => popup.currentCategorySlot == slot, () => slot.GetTooltipDesc()), popup);
+				if (start && popup.currentCategorySlot == slot) b.SetStart(ControlNodes.Id(slot.button));
+			}
 			b.PopContext();
 		}
 
