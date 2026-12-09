@@ -661,6 +661,7 @@
   },
   "42f605c65f6945d9": "Unexplored, {seal}",
   "444893f42fe6c3af": "Difficulty {name}",
+  "4453f5fbd8d2ea20": "{population} villagers, {free} free",
   "4486fa3af0ba5380": {
     "one": "{count} Sparkdew",
     "other": "{count} Sparkdew"
@@ -696,6 +697,7 @@
   "4610cad515389634": "Text field",
   "4637d3572e1bb749": "Citadel resources from any world map menu",
   "464ee6cc13713f10": "ATS Accessibility {version}",
+  "465145f16e6eeb50": "{building} shelter places under construction",
   "4657912180d34c7f": "Needed by: {species}",
   "4659cc046ab88b65": {
     "one": "{count} Fallen Fox Scouts",
@@ -1021,6 +1023,7 @@
     "other": "{count} Advanced Rain Collectors"
   },
   "63cdbf0ebd1d2d8e": "Needs Attention",
+  "63d3c5d6f0ce633d": "resolve {resolve} of {threshold}",
   "640ae4baf96061fe": "Decision",
   "6412aa4504ecb157": "Page Up",
   "6418c3fed412d219": "Cornerstones, next in {time}, {season}, Year {year}",
@@ -1149,6 +1152,7 @@
   "71f2180393295917": "@GameUI_Stats_ForbiddenGladesDiscovered Forbidden Glades",
   "7220e6a4a15efd11": "Menu wrap",
   "726aed34dce2d051": "Read the current hex",
+  "72812086917c1416": "{ready} free in shelters",
   "7293b7cff46f28d5": "not enough {goods}",
   "72a37ea2264d12cf": "{action}. Press the new key, or {escape} to cancel",
   "72ac68ec9bcdf7a8": "won",
@@ -1216,6 +1220,7 @@
   },
   "77f52a269eccd1e6": "World Events",
   "7804f7a79a9eee32": "Finished",
+  "783f22f5b7e8adbf": "resolve {resolve}",
   "78470abde5f3b554": "requires the previous upgrade",
   "7865b7e6b9d241d7": "sw",
   "7871b480bcded1e5": {
@@ -1420,6 +1425,7 @@
   "8deb0e6addac9b9b": "At entrance of {name}",
   "8e37953d23daca5f": "Value",
   "8e5ea509893e6dfd": "Tabs",
+  "8e9436c73654da18": "{ready} free housing",
   "8ec3092cc381b9f9": "{x}, {y}",
   "8eddda868fa5acb0": "Seal candidate",
   "8eddde9b019c14cd": "Seal info",
@@ -1976,6 +1982,7 @@
   "c4f2663a1ad39ee6": "Small Glade",
   "c5103b8a6be56d7f": "nw",
   "c535329ad58fcc87": "Show tutorials",
+  "c5456a4b89187827": "Shared needs",
   "c553afaec3e5fb4f": "needs ore",
   "c5f5dec5dac842d9": "Cycle info from any world map menu",
   "c62333e7627cc610": {
@@ -2319,6 +2326,7 @@
   "e6704dddcf10b96a": "Penalty improves: {part}",
   "e67463370e8fcb5d": "no match for {query}",
   "e67ab71482f104c5": "fertile soil marker",
+  "e68291ce03c839c9": "{building} housing under construction",
   "e68403e1e0e173a2": "Welcome to Against the Storm! You are now in tutorial mode. You can press Continue to dismiss these tutorial boxes, though you will have to wait for the animations to finish. Now, explore your new settlement with the arrow keys.",
   "e6f7a57919de9fb2": "Cycle info",
   "e6fa3678b748a8fe": "Stage {number}",
@@ -2376,6 +2384,7 @@
     "one": "{count} Fishmen Totem",
     "other": "{count} Fishmen Totems"
   },
+  "ebc8e3fd529b20ce": "{count} of {population} {species}",
   "ebe5c2b712e11bd8": "{action}: {keys}",
   "ec2c09e5a94db658": "{relic}, {time} left",
   "ec3625e75e39ca86": "Queen's Hand trial complete",
