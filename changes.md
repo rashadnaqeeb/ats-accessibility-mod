@@ -11,7 +11,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
 - Treeviews suck mode, in the settings under General, turns groups that open and close into submenus you move in and out of.
 - Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
-- On the settlement map, each arrow plays a short sound for what is on the tile.
+- On both maps, each step plays a short sound for what is on the tile or hex.
 - While placing a building, each tile says what is in the way, if anything is.
 - On a building: C places another, Ctrl+D deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
 - A building's background sound keeps playing while the game is paused.

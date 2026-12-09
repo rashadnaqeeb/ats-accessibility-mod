@@ -119,6 +119,23 @@ namespace ATSAccessibility.Tests {
 			Assert.Equal("building", FootstepNames.OfBuilding(null, false));
 		}
 
+		[Fact]
+		public void BiomesSoundAsTheirMainTree() {
+			Assert.Equal("tree-wood", FootstepNames.OfBiome("Coral Forest", "CoralForest_Plateleaf"));
+			Assert.Equal("tree-kelp", FootstepNames.OfBiome("Bay", "Bay Tree 1"));
+			Assert.Equal("tree-stone", FootstepNames.OfBiome("Cave", "Cave Tree 2"));
+			Assert.Equal("tree-mushwood", FootstepNames.OfBiome("The Marshlands", "Mushroom Tree Bugs"));
+			Assert.Equal("tree-bamboo", FootstepNames.OfBiome("Poro Biome", "Poro Biome Tree 1"));
+			Assert.Equal("tree-wood", FootstepNames.OfBiome("Royal Woodlands", "Woodlands Tree"));
+		}
+
+		[Fact]
+		public void GladesArePitchedLowerByDanger() {
+			Assert.Equal(1f, FootstepNames.GladePitch(0));
+			Assert.True(FootstepNames.GladePitch(1) < 1f);
+			Assert.True(FootstepNames.GladePitch(2) < FootstepNames.GladePitch(1));
+		}
+
 		// Every sound named in code has a file, and every file is used.
 		[Fact]
 		public void TheFilesAndTheNamesMatch() {

@@ -6,7 +6,7 @@ namespace ATSAccessibility.Map {
 	/// <summary>
 	/// The world map's hex cursor: one position in the game's cube coordinates, moved by the six
 	/// direction keys and by the tools (the scanner). Every move reads the hex and brings the
-	/// camera along. Fog does not stop the cursor; only the edge of the map does.
+	/// camera along, and every move plays the hex's footstep sound. Fog does not stop the cursor; only the edge of the map does.
 	///
 	/// The grid is flat-topped, so the six steps are north, north-east, south-east, south,
 	/// south-west and north-west (<see cref="HexGeometry"/>). The arrow keys do not move it.
@@ -42,6 +42,7 @@ namespace ATSAccessibility.Map {
 			if (!HexMap.Loaded) return;
 			var target = HexGeometry.Neighbour(Position, direction);
 			if (!WorldMB.WorldMapService.InBounds(target)) {
+				Footsteps.Footsteps.Edge();
 				Speak(Loc.T("map.cursor.edge"));
 				return;
 			}
@@ -67,6 +68,7 @@ namespace ATSAccessibility.Map {
 		private void Place(Vector3Int position) {
 			Ensure();
 			_position = position;
+			Footsteps.Footsteps.Step(HexInfo.At(position));
 			// Not GetField: it throws for a hex the state has and the map has not built yet.
 			if (WorldMB.WorldMapService.FieldsMap.TryGetValue(position, out var field) && field != null)
 				HexMap.Camera.GoTo(field.transform.position);

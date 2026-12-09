@@ -96,7 +96,7 @@ The map has the keyboard at first. Tab leaves the map for the parts of the scree
 
 ### Moving around the map
 
-- Arrows: move the cursor one tile. Each step plays a short sound for what is on the tile, or for the ground. A building with blight cysts also plays the blight sound. You can turn the sounds off or change their volume in the mod menu, under Settings, Map.
+- Arrows: move the cursor one tile. Each step plays a short sound for what is on the tile, or for the ground, and so does every other move of the cursor, such as a jump, a bookmark or the scanner. A building with blight cysts also plays the blight sound. Over an unexplored glade you hear mist, lower for a dangerous glade and lower again for a forbidden one, when the game tells you its danger. You can turn the sounds off or change their volume in the mod menu, under Settings, Map.
 - Ctrl+arrows: skip to the next different tile, and say how many tiles that was.
 - I: quick info on what is on the tile, such as construction progress, a building's problems, or the charges left in a resource.
 - Shift+I: its full details.
@@ -330,7 +330,7 @@ Pick a good, then Tab: gains and losses over the last 10 seconds, minute and 5 m
 
 ## World map
 
-The world map is made of hexes. The arrow keys do not move on it.
+The world map is made of hexes. The arrow keys do not move on it. Each move of the cursor plays a short sound: storm clouds while a hex is unexplored, stone for the Smoldering City, and elsewhere the trees that grow most in that land.
 
 - Q, W and E: north-west, north, north-east.
 - Z, X and C: south-west, south, south-east.

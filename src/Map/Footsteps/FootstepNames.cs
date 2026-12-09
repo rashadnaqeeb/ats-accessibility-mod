@@ -56,6 +56,26 @@ namespace ATSAccessibility.Map.Footsteps {
 		/// <summary>An ore vein: salt, or any other.</summary>
 		public static string OfOre(string model) => model != null && model.Contains("Salt") ? "salt" : "ore-vein";
 
+		/// <summary>The citadel's hex on the world map.</summary>
+		public const string Citadel = "stone";
+
+		/// <summary>The pitch of the fog over a glade by its danger: a small glade at the
+		/// sound's own pitch, each level above it four semitones lower.</summary>
+		public static float GladePitch(int level) => level <= 0 ? 1f : level == 1 ? 0.7937f : 0.63f;
+
+		/// <summary>A world map hex by its biome: the sound of the tree most of the biome's forest
+		/// is made of. That is the biome's first tree, the one that grows wherever no other does,
+		/// except where another tree wins more ground. Measured from the game's own forest rules
+		/// (December 2026): Coral Forest is 45% Musselsprout, 39% Plateleaf, 14% Crimsonreach.
+		/// The Marshlands and the Sealed Forest also lean to a later tree, but one that sounds
+		/// the same.</summary>
+		public static string OfBiome(string biome, string firstTree) {
+			switch (biome) {
+				case "Coral Forest": return OfTree("CoralForest_Musselsprout");
+				default: return OfTree(firstTree);
+			}
+		}
+
 		public const string Spring = "geyser";
 		public const string Lake = "pond";
 

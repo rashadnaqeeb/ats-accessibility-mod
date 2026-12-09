@@ -7,7 +7,7 @@ namespace ATSAccessibility.Map {
 	/// <summary>
 	/// The settlement map's tile cursor: one position on the game's field grid, moved by the arrows
 	/// and by the tools (scanner, bookmarks, jump to an event). Every move reads the tile aloud and
-	/// brings the camera along; an arrow also plays the footstep sound of the tile it lands on.
+	/// brings the camera along, and every move plays the footstep sound of the tile it lands on.
 	///
 	/// The position is the mod's own state and belongs to one loaded settlement: a new settlement
 	/// starts with the cursor on the main hearth. Everything else is read from the game at the
@@ -75,7 +75,6 @@ namespace ATSAccessibility.Map {
 				return;
 			}
 			Place(target);
-			Footsteps.Footsteps.Step(TileInfo.At(target));
 			Announce();
 		}
 
@@ -99,7 +98,6 @@ namespace ATSAccessibility.Map {
 				if (TileReadout.Describe(probe, includeTransient: false) != here) break;
 			}
 			Place(probe);
-			Footsteps.Footsteps.Step(TileInfo.At(probe));
 			Speak(Localization.Plurals.Text("map.cursor.skip.tiles", count, new { count, tile = Describe() }));
 		}
 
@@ -117,6 +115,7 @@ namespace ATSAccessibility.Map {
 			Ensure();
 			bool moved = position != _position;
 			_position = position;
+			Footsteps.Footsteps.Step(TileInfo.At(position));
 			// The game's own camera target (set by its "show on map" controls) would pull the camera
 			// back every frame. Moving the cursor drops it, as a camera key does.
 			var controller = GameController.Instance;

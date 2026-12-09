@@ -10,10 +10,12 @@ using UnityEngine;
 
 namespace ATSAccessibility.Map.Footsteps {
 	/// <summary>
-	/// A short sound for what the settlement map cursor lands on, played as it moves with the
-	/// arrows: the thing on the tile if there is one, else the ground. A building with active
-	/// blight cysts also plays the blight sound, at the same time. On by default; the Map settings
-	/// switch it off and set its volume.
+	/// A short sound for what the map cursor lands on. On the settlement map, as it moves with
+	/// the arrows: the thing on the tile if there is one, else the ground; a building with active
+	/// blight cysts also plays the blight sound, at the same time; the fog over a glade is pitched
+	/// lower for each level of danger. On the world map, for each step: fog while unexplored,
+	/// stone for the citadel, else the biome's trees. On by default; the Map settings switch it
+	/// off and set its volume.
 	///
 	/// The sounds are WAV files in assets/sounds/footsteps, read on first use and kept. They play
 	/// on an audio source of the mod's own, also while the game is paused, and each step cuts off
@@ -74,11 +76,43 @@ namespace ATSAccessibility.Map.Footsteps {
 			return building != null && building.HasBlight() && building.GetBuildingBlight().GetActiveCysts() > 0;
 		}
 
+		// The fog over a glade is lower the more dangerous the glade, as far as the player knows:
+		// without the game's danger information every glade sounds as a small one.
+		private static float PitchOf(TileInfo tile) {
+			if (!tile.Hidden || !GameMB.EffectsService.DangerousGladeInfo.Value) return 1f;
+			var level = GameMB.GladesService.GetDangerLevel(tile.HiddenGlade);
+			return FootstepNames.GladePitch(level >= Eremite.Model.DangerLevel.Forbidden ? 2
+				: level >= Eremite.Model.DangerLevel.Dangerous ? 1 : 0);
+		}
+
+		/// <summary>The sound of a world map hex: fog while unexplored, stone for the citadel,
+		/// else its biome's trees. Null with no hex.</summary>
+		public static string Of(HexInfo hex) {
+			if (hex == null) return null;
+			if (!hex.Revealed) return FootstepNames.Fog;
+			if (hex.IsCapital) return FootstepNames.Citadel;
+			var biome = hex.Field.Biome;
+			if (biome == null) return FootstepNames.Impassable;
+			var rules = biome.mapResources != null ? biome.mapResources.resourcesRules : null;
+			string firstTree = rules != null && rules.Length > 0 && rules[0].resource != null ? rules[0].resource.Name : null;
+			return FootstepNames.OfBiome(biome.Name, firstTree);
+		}
+
+		/// <summary>The step onto a world map hex.</summary>
+		public static void Step(HexInfo hex) {
+			if (!MapSettings.Footsteps || hex == null) return;
+			try {
+				Play(Of(hex), null, 1f);
+			} catch (Exception e) {
+				Main.Log?.Error("[footsteps] " + e.Message);
+			}
+		}
+
 		/// <summary>The step onto a tile.</summary>
 		public static void Step(TileInfo tile) {
 			if (!MapSettings.Footsteps || tile == null) return;
 			try {
-				Play(Of(tile), Blighted(tile) ? FootstepNames.Blight : null);
+				Play(Of(tile), Blighted(tile) ? FootstepNames.Blight : null, PitchOf(tile));
 			} catch (Exception e) {
 				Main.Log?.Error("[footsteps] " + e.Message);
 			}
@@ -88,22 +122,23 @@ namespace ATSAccessibility.Map.Footsteps {
 		public static void Edge() {
 			if (!MapSettings.Footsteps) return;
 			try {
-				Play(FootstepNames.Impassable, null);
+				Play(FootstepNames.Impassable, null, 1f);
 			} catch (Exception e) {
 				Main.Log?.Error("[footsteps] " + e.Message);
 			}
 		}
 
-		private static void Play(string sound, string layer) {
+		private static void Play(string sound, string layer, float pitch) {
 			if (_source == null) Create();
 			_source.Stop();
 			_source.volume = MapSettings.FootstepVolume / 100f;
+			_source.pitch = pitch;
 			var clip = Clip(sound);
 			if (clip != null) _source.PlayOneShot(clip);
 			var layered = layer != null ? Clip(layer) : null;
 			if (layered != null) _source.PlayOneShot(layered);
 #if DEBUG
-			LastPlayed = layer != null ? sound + " + " + layer : sound;
+			LastPlayed = (layer != null ? sound + " + " + layer : sound) + (pitch != 1f ? " at " + pitch.ToString("F2") : "");
 #endif
 		}
 
