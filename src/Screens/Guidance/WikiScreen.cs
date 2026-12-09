@@ -15,10 +15,11 @@ namespace ATSAccessibility.Screens.Guidance {
 	/// fields are not here. The game fills a category's list only when it shows that category;
 	/// the screen has each list filled, one a frame, when the encyclopedia opens.
 	///
-	/// Enter on an entry shows it in the game and moves to the article; Escape goes back to the
-	/// entry, and from the tree it closes the encyclopedia. Space reads the article as a page over the tree. A locked entry reads what the game
-	/// shows in its place ("Locked", the level that unlocks it) and refuses. Opened on a particular
-	/// article, the encyclopedia starts in it.
+	/// Moving onto an unlocked entry shows it in the game, so Tab finds its article. Enter on an
+	/// entry moves to the article. Escape closes the encyclopedia from either stop. Space reads the
+	/// article as a page over the tree. A locked entry reads what the game shows in its place
+	/// ("Locked", the level that unlocks it), shows nothing, and Enter refuses. Opened on a
+	/// particular article, the encyclopedia starts in it.
 	///
 	/// An article is not read from the game's preview views. An entry that is a thing (a building,
 	/// a glade event, a species, an effect, a trader) opens that thing's details page, the same
@@ -29,6 +30,9 @@ namespace ATSAccessibility.Screens.Guidance {
 		private bool _started; // the tree has been built once since the encyclopedia opened
 		private UnityEngine.Object _shown; // what the article lines are of
 		private DetailsLines _article;
+		// The entries of the last build, by their ids: which one the focus is on.
+		private readonly Dictionary<ControlId, KeyValuePair<WikiCategoryButton, WikiSlot>> _entries =
+			new Dictionary<ControlId, KeyValuePair<WikiCategoryButton, WikiSlot>>();
 
 		public WikiScreen() : base(titleKey: "guidance.wiki.title", close: p => p.closeButton) { }
 
@@ -43,6 +47,27 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		public override void OnUpdate() {
 			if (_toFill.Count > 0) Fill(_toFill.Dequeue());
+			ShowFocused();
+		}
+
+		// The game shows the unlocked entry the focus is on, as a click on it would.
+		private void ShowFocused() {
+			var popup = View;
+			var id = (Navigation.Active as GraphNavigator)?.FocusedNodeId;
+			if (popup == null || id == null || !_entries.TryGetValue(id, out var entry)) return;
+			WikiCategoryButton category = entry.Key;
+			WikiSlot slot = entry.Value;
+			if (slot == null || !slot.IsUnlocked()) return;
+			Slots(category.Panel, out _, out var shown);
+			if (ReferenceEquals(popup.current, category.Panel) && ReferenceEquals(shown, slot)) return;
+			Show(popup, category, slot);
+		}
+
+		// Show an entry without the clicks' sounds: the category's own click turns the game to its
+		// list, and the slot's pick is what its button does.
+		private static void Show(WikiPopup popup, WikiCategoryButton category, WikiSlot slot) {
+			if (!ReferenceEquals(popup.current, category.Panel)) category.OnClick();
+			slot.Pick();
 		}
 
 		// In the article, a line that names nothing with a look is about the article's own thing.
@@ -64,6 +89,7 @@ namespace ATSAccessibility.Screens.Guidance {
 
 		protected override void Build(GraphBuilder b, WikiPopup popup) {
 			Slots(popup.current, out _, out var shown);
+			_entries.Clear();
 			b.BeginStop("tree");
 			foreach (var category in popup.categoryButtons) {
 				if (!GraphBuilderControls.Shown(category)) continue;
@@ -75,8 +101,9 @@ namespace ATSAccessibility.Screens.Guidance {
 				if (b.IsExpanded(id))
 					foreach (var slot in slots) {
 						if (Thing(slot) == null || !slot.gameObject.activeSelf) continue;
-						var entry = slot;
-						b.AddItem(EntryId(slot), Entry(popup, button, slot).With(GraphNodes.SelectedPart(() => ReferenceEquals(entry, shown))));
+						var entryId = EntryId(slot);
+						_entries[entryId] = new KeyValuePair<WikiCategoryButton, WikiSlot>(button, slot);
+						b.AddItem(entryId, Entry(popup, button, slot));
 					}
 				b.EndGroup();
 			}
@@ -94,14 +121,6 @@ namespace ATSAccessibility.Screens.Guidance {
 			}
 		}
 
-		// Enter on an entry led into the article: Escape leads out of it.
-		protected override void Close(WikiPopup popup) {
-			if (InArticle) {
-				Tts.Stop(); // the entry answers the key
-				Navigation.FocusStop("tree");
-			} else base.Close(popup);
-		}
-
 		// An entry: the slot's own text, which is the name or what the game shows for a locked one.
 		// Its category may not be the one the game shows, so the slot's button is not asked whether
 		// it can be pressed.
@@ -112,15 +131,8 @@ namespace ATSAccessibility.Screens.Guidance {
 					ControlNodes.Refuse();
 					return;
 				}
-				if (!ReferenceEquals(popup.current, category.Panel)) Press.Left(category.button);
-				if (!Press.Left(slot.button)) {
-					ControlNodes.Refuse();
-					return;
-				}
-				// A slot the game has shown for the first time in this very press does not listen to its
-				// button until its next frame: pick it as the button would.
 				Slots(category.Panel, out _, out var picked);
-				if (!ReferenceEquals(picked, slot)) slot.Pick();
+				if (!ReferenceEquals(popup.current, category.Panel) || !ReferenceEquals(picked, slot)) Show(popup, category, slot);
 				Tts.Stop(); // the article's first line answers the key
 				Navigation.FocusStop("article");
 			}, () => slot.IsUnlocked(), pressWhenDisabled: true);
