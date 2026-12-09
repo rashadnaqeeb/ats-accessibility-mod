@@ -24,6 +24,8 @@
   "mod.rebind.needed": "{action}: нужна хотя бы одна клавиша",
   "mod.rebind.types": "{key} служит для поиска в меню. Нажмите другую клавишу",
   "mod.help.title": "Клавиши",
+  "mod.docs.readme": "Readme",
+  "mod.docs.opening": "Открывается в браузере",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "от {first} до {last}",
   "mod.help.search": "Поиск",

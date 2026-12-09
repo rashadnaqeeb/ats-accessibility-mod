@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action}: 키가 하나는 필요합니다",
   "mod.rebind.types": "{key} 키는 메뉴에서 검색에 쓰입니다. 다른 키를 누르세요",
   "mod.help.title": "키",
+  "mod.docs.readme": "읽어보기",
+  "mod.docs.opening": "브라우저에서 여는 중",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first}부터 {last}까지",
   "mod.help.search": "검색",

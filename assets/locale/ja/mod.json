@@ -23,6 +23,8 @@
   "mod.rebind.needed": "「{action}」にはキーが必要です",
   "mod.rebind.types": "{key}はメニューの検索に使われます。別のキーを押してください",
   "mod.help.title": "キー",
+  "mod.docs.readme": "README",
+  "mod.docs.opening": "ブラウザーで開いています",
   "mod.help.line": "{action}：{keys}",
   "mod.help.range": "{first}から{last}",
   "mod.help.search": "検索",

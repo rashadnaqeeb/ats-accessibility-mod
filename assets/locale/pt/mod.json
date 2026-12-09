@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action}: precisa ter uma tecla",
   "mod.rebind.types": "{key} é usada para buscar nos menus. Pressione outra tecla",
   "mod.help.title": "Teclas",
+  "mod.docs.readme": "Leia-me",
+  "mod.docs.opening": "Abrindo no navegador",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first} a {last}",
   "mod.help.search": "Buscar",

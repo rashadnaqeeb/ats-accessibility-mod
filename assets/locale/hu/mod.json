@@ -24,6 +24,8 @@
   "mod.rebind.needed": "Billentyű nélkül nem maradhat: {action}",
   "mod.rebind.types": "{key} a menükben keresésre szolgál. Nyomj másikat",
   "mod.help.title": "Billentyűk",
+  "mod.docs.readme": "Olvass el",
+  "mod.docs.opening": "Megnyitás a böngészőben",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first} és {last} között",
   "mod.help.search": "Keresés",

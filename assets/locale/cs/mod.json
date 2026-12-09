@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action}: klávesa je povinná",
   "mod.rebind.types": "{key} slouží v nabídkách k hledání. Stiskni jinou klávesu",
   "mod.help.title": "Klávesy",
+  "mod.docs.readme": "Čti mě",
+  "mod.docs.opening": "Otevírá se v prohlížeči",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first} až {last}",
   "mod.help.search": "Hledání",

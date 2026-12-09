@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action}: Taste erforderlich",
   "mod.rebind.types": "{key} dient in Menüs zur Suche. Andere Taste drücken",
   "mod.help.title": "Tasten",
+  "mod.docs.readme": "Liesmich",
+  "mod.docs.opening": "Wird im Browser geöffnet",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first} bis {last}",
   "mod.help.search": "Suche",

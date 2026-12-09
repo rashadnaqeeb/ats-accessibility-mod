@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action}: klawisz jest konieczny",
   "mod.rebind.types": "{key} służy do wyszukiwania w menu. Naciśnij inny klawisz",
   "mod.help.title": "Klawisze",
+  "mod.docs.readme": "Przeczytaj mnie",
+  "mod.docs.opening": "Otwieranie w przeglądarce",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "od {first} do {last}",
   "mod.help.search": "Szukaj",

@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action} : une touche est nécessaire",
   "mod.rebind.types": "{key} sert à la recherche dans les menus. Appuyez sur une autre touche",
   "mod.help.title": "Touches",
+  "mod.docs.readme": "Lisez-moi",
+  "mod.docs.opening": "Ouverture dans le navigateur",
   "mod.help.line": "{action} : {keys}",
   "mod.help.range": "{first} à {last}",
   "mod.help.search": "Recherche",

@@ -17,6 +17,9 @@ namespace ATSAccessibility.Screens.Mod {
 			public readonly List<string> Lines = new List<string>();
 		}
 
+		// Keys left out of the list: F9's speech reset is a way out for a developer, not a command.
+		private static readonly HashSet<string> Unlisted = new HashSet<string> { "speech.reset" };
+
 		// The game's name for Escape in its input config.
 		private const string GameCancel = "Cancel";
 
@@ -34,7 +37,7 @@ namespace ATSAccessibility.Screens.Mod {
 				var section = new Section { Title = CategoryName(category) };
 				var said = new HashSet<string>(); // the lines already given
 				foreach (var action in InputManager.Actions) {
-					if (action.Category != category) continue;
+					if (action.Category != category || Unlisted.Contains(action.Key)) continue;
 					if (category == InputCategory.UI && !MenuKeyWorks(action.Key, screen, node, tab)) continue;
 					// Actions that belong together (the four arrows, the ten numbered bookmarks) are one line.
 					if (!said.Add(action.HelpKey)) continue;

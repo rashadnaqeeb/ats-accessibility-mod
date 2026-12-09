@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action}: потрібна клавіша",
   "mod.rebind.types": "{key} у меню слугує для пошуку. Натисніть іншу клавішу",
   "mod.help.title": "Клавіші",
+  "mod.docs.readme": "Readme",
+  "mod.docs.opening": "Відкривається в браузері",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "від {first} до {last}",
   "mod.help.search": "Пошук",

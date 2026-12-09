@@ -71,13 +71,15 @@ The question mark opens and closes it, anywhere except in a text field, in the s
 The help reads the registered actions, the live bindings the dispatcher uses, and the focused control:
 
 - actions that belong together share a line ("Move cursor: arrow keys"): give fixed ones the same label, and others `.HelpAs("area.bind.both")`;
-- one Tab stop per live category, with the focused screen's own first;
+- one closed group per live category, with the focused screen's own first, in a single list that ends with the Escape line and the Tutorial and Read me buttons;
 - a key that another category has taken at that moment is left out;
 - Backspace, Space, Enter and the table keys are listed only when the focused control answers them, Escape only when the screen closes on it.
 
 A `UI` category action of your own is listed on every menu. If it belongs to one screen only, give that screen an input category of its own.
 
-In the mod menu, "Help" shows the same list for the screen the menu was opened from.
+F9 (speech reset) is never listed (`KeyHelp.Unlisted`).
+
+In the mod menu, "Help" offers the tutorial and the read me, which open on GitHub in the browser (`DocsScreen`). They no longer come with the mod.
 
 ## Speech
 

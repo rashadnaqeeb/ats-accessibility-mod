@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action}: en az bir tuş gerekli",
   "mod.rebind.types": "{key} menülerde arama için kullanılıyor. Başka bir tuşa bas",
   "mod.help.title": "Tuşlar",
+  "mod.docs.readme": "Beni oku",
+  "mod.docs.opening": "Tarayıcıda açılıyor",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first} ile {last} arası",
   "mod.help.search": "Ara",

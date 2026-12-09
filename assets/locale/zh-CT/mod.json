@@ -23,6 +23,8 @@
   "mod.rebind.needed": "「{action}」至少需要一個按鍵",
   "mod.rebind.types": "{key} 在選單中用於搜尋。請按其他按鍵",
   "mod.help.title": "按鍵",
+  "mod.docs.readme": "讀我檔案",
+  "mod.docs.opening": "正在瀏覽器中開啟",
   "mod.help.line": "{action}：{keys}",
   "mod.help.range": "{first} 到 {last}",
   "mod.help.search": "搜尋",

@@ -23,6 +23,8 @@
   "mod.rebind.needed": "Serve un tasto per: {action}",
   "mod.rebind.types": "{key} serve per la ricerca nei menu. Premi un altro tasto",
   "mod.help.title": "Tasti",
+  "mod.docs.readme": "Leggimi",
+  "mod.docs.opening": "Apertura nel browser",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "da {first} a {last}",
   "mod.help.search": "Ricerca",

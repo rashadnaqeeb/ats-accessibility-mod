@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action} 必须有一个按键",
   "mod.rebind.types": "{key} 用于菜单内搜索。请按其他键",
   "mod.help.title": "按键",
+  "mod.docs.readme": "自述文件",
+  "mod.docs.opening": "正在浏览器中打开",
   "mod.help.line": "{action}：{keys}",
   "mod.help.range": "{first} 到 {last}",
   "mod.help.search": "搜索",

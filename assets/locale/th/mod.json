@@ -23,6 +23,8 @@
   "mod.rebind.needed": "{action} ต้องมีปุ่ม",
   "mod.rebind.types": "{key} ใช้ค้นหาในเมนู, กดปุ่มอื่น",
   "mod.help.title": "ปุ่ม",
+  "mod.docs.readme": "อ่านก่อน",
+  "mod.docs.opening": "กำลังเปิดในเบราว์เซอร์",
   "mod.help.line": "{action}: {keys}",
   "mod.help.range": "{first} ถึง {last}",
   "mod.help.search": "ค้นหา",
