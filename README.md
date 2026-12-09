@@ -64,7 +64,7 @@ These work the same in every menu, window and panel.
 
 ### Details
 
-Space opens the details as a list of lines. Many lines name another thing, such as a good in a recipe or a building in an effect. Press Space on such a line to read that thing too. Escape goes back one step.
+Space opens the details as a list of lines. Many lines name another thing, such as a good in a recipe or a building in an effect. Press Space on such a line to read that thing too. Escape goes back one step. A link to a page you already opened on the way goes back to that page.
 
 This works for goods, buildings, recipes, effects, species, orders, glade events, traders and more, wherever they appear.
 

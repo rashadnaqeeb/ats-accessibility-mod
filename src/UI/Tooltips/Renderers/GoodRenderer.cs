@@ -31,6 +31,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
+		// "5 Wood" in a recipe and Wood itself are the one page.
+		public override object Identity(object thing) => (object)Model(thing, out _) ?? thing;
+
 		public override string Name(object thing) {
 			var model = Model(thing, out int amount);
 			if (model == null) return null;

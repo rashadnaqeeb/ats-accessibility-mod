@@ -27,6 +27,10 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>What the map's quick info key says of the thing, all of it at once and without
 		/// the name: what changes first, what it is for last. The whole page, unless a renderer picks.</summary>
 		public virtual void Quick(object thing, DetailsDoc doc) => Render(thing, doc);
+
+		/// <summary>What the thing's page is about, for telling two pages apart: the thing
+		/// itself, unless several kinds of thing show the same page.</summary>
+		public virtual object Identity(object thing) => thing;
 	}
 
 	/// <summary>Typed base: a renderer for every thing of type <typeparamref name="T"/>.</summary>

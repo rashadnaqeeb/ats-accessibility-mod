@@ -8,7 +8,8 @@ namespace ATSAccessibility.UI.Tooltips {
 	/// The details reader: one page of lines to arrow through, opened with Space on a
 	/// focused thing. A page is a child screen of whatever was focused, so opening a line's own
 	/// details pushes another page on top and Escape goes back one, to the line it was opened
-	/// from.
+	/// from. A link to a page already open further back goes back to that page instead
+	/// (<see cref="Details"/>), so following links round in a circle never piles pages up.
 	///
 	/// The lines are a <see cref="DetailsLines"/>, so a page left open follows the game.
 	/// </summary>
@@ -17,11 +18,16 @@ namespace ATSAccessibility.UI.Tooltips {
 
 		/// <param name="written">The lines the source has just written, when the caller already
 		/// ran it to see what there is to open.</param>
-		/// <param name="thing">What the page is about, when it is one thing.</param>
-		public DetailsScreen(Action<DetailsDoc> source, DetailsDoc written = null, object thing = null) {
+		/// <param name="thing">What the page looks like, when it is one thing.</param>
+		/// <param name="about">The thing the page is the details of, if any.</param>
+		public DetailsScreen(Action<DetailsDoc> source, DetailsDoc written = null, object thing = null, object about = null) {
 			_lines = new DetailsLines(source, written);
 			_thing = thing;
+			About = about;
 		}
+
+		/// <summary>The thing the page is the details of; null for a page of links or of text.</summary>
+		internal object About { get; }
 
 		private readonly object _thing;
 

@@ -106,6 +106,7 @@ namespace ATSAccessibility.UI.Tooltips {
 
 		private static void OpenPage(Action<DetailsDoc> source, object thing) {
 			if (_seeking) return;
+			if (BackTo(thing)) return;
 			bool failed = false;
 			var doc = DetailsLines.Run(source, ref failed);
 			// Nothing, or nothing but the thing's own title (the name the player was already on):
@@ -127,7 +128,28 @@ namespace ATSAccessibility.UI.Tooltips {
 			// Opening answers a key: the page's first line is not kept waiting behind whatever was
 			// being read.
 			Tts.Stop();
-			host.PushChild(new DetailsScreen(source, doc, OpenedFrom ?? thing));
+			host.PushChild(new DetailsScreen(source, doc, OpenedFrom ?? thing, thing));
+		}
+
+		// A link to a page already open further back closes the pages above it, so it is back on
+		// top, to the line the player left it on. True when it did.
+		private static bool BackTo(object thing) {
+			if (thing == null || thing is string) return false;
+			for (var page = ScreenManager.Current as DetailsScreen; page != null; page = page.ParentScreen as DetailsScreen) {
+				if (!SamePage(page.About, thing)) continue;
+				Tts.Stop();
+				if (page.ActiveChild != null) page.RemoveChild(page.ActiveChild);
+				return true;
+			}
+			return false;
+		}
+
+		private static bool SamePage(object a, object b) {
+			if (a == null || b == null) return false;
+			if (Equals(a, b)) return true;
+			var ra = DetailsRenderers.For(a);
+			var rb = DetailsRenderers.For(b);
+			return ra != null && ra == rb && Equals(ra.Identity(a), rb.Identity(b));
 		}
 
 		/// <summary>Speak a thing's quick info at once (<see cref="DetailsRenderer.Quick"/>), with no page
