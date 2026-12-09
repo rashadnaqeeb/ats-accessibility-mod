@@ -92,7 +92,7 @@ Enter starts typing. Enter again keeps the text, Escape restores the old text. I
 
 ## Settlement
 
-The map has the keyboard at first. Tab leaves the map for the parts of the screen around it, called the HUD here. Escape, or Tab past the last part, returns to the map. Escape on the map opens the game menu.
+The map has the keyboard at first. Tab leaves the map for the parts of the screen around it, called the HUD here. Escape, or Tab past the last part, returns to the map. Escape on the map opens the game menu. In a settlement, Tab in the game menu reaches the deeds you track, with their progress.
 
 ### Moving around the map
 

@@ -41,8 +41,7 @@ namespace ATSAccessibility.Screens.Common {
 			// Only the menu itself is read: the game menu's content object also holds two HUD panels.
 			// The game hides the menu while the options are open and shows it again after, so the
 			// menu keeps its place for that time. Opened afresh it starts at the top.
-			ScreenManager.Register(new PopupScreen<GameMenuPopup>(titleKey: "common.gamemenu.title",
-				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: OptionsOpen));
+			ScreenManager.Register(new GameMenuScreen(OptionsOpen));
 			ScreenManager.Register(new PopupScreen<WorldMenuPopup>(titleKey: "common.worldmenu.title",
 				close: p => p.closeButton, content: p => p.closeButton.transform.parent, keepPlace: OptionsOpen));
 
