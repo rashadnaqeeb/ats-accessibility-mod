@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "Otevřít zakázky",
   "settlement.bind.go.recipes": "Otevřít recepty",
   "settlement.bind.go.trends": "Otevřít trendy",
+  "settlement.bind.go.routes": "Otevřít obchodní stezky",
+  "settlement.bind.go.payments": "Otevřít platby",
   "settlement.bind.go.consumption": "Otevřít spotřebu",
   "settlement.build.name": "Výstavba",
   "settlement.build.built": "postaveno: {amount}",

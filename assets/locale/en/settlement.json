@@ -13,6 +13,8 @@
 	"settlement.bind.go.orders": "Open orders",
 	"settlement.bind.go.recipes": "Open recipes",
 	"settlement.bind.go.trends": "Open trends",
+	"settlement.bind.go.routes": "Open trade routes",
+	"settlement.bind.go.payments": "Open payments",
 	"settlement.bind.go.consumption": "Open consumption",
 	"settlement.build.name": "Build",
 	"settlement.build.built": "{amount} built",

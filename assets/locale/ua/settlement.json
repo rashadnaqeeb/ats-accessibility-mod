@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "Відкрити накази",
   "settlement.bind.go.recipes": "Відкрити рецептуру",
   "settlement.bind.go.trends": "Відкрити тенденції",
+  "settlement.bind.go.routes": "Відкрити торгові шляхи",
+  "settlement.bind.go.payments": "Відкрити платежі",
   "settlement.bind.go.consumption": "Відкрити споживання",
   "settlement.build.name": "Будівництво",
   "settlement.build.built": "побудовано: {amount}",

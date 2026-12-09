@@ -14,8 +14,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// Straight from the map into a part of the HUD, the old mod's Shift and letter keys:
 	/// Shift+S the status stop, Shift+V the species (resolve, free workers),
 	/// Shift+G the goods in storage.
-	/// Shift+O, Shift+R, Shift+T and Shift+C press the HUD's own Orders, Recipes, Trends and
-	/// Consumption buttons.
+	/// Shift+O, Shift+R, Shift+T, Shift+C, Shift+Y and Shift+P press the HUD's own Orders, Recipes,
+	/// Trends, Consumption, Trade routes and Payments buttons.
 	/// </summary>
 	internal static class HudShortcuts {
 		public static void RegisterInput() {
@@ -40,6 +40,14 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("trends", "settlement.bind.go.trends", Key.T, () => {
 				var window = HudViews.Control<TrendsPopupButton>();
+				Open(window != null ? window.button : null);
+			});
+			Register("routes", "settlement.bind.go.routes", Key.Y, () => {
+				var window = HudViews.Control<TradeRoutesPopupButton>();
+				Open(window != null ? window.button : null);
+			});
+			Register("payments", "settlement.bind.go.payments", Key.P, () => {
+				var window = HudViews.Control<PaymentsPopupButton>();
 				Open(window != null ? window.button : null);
 			});
 		}

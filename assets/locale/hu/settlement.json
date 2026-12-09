@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "Parancsok megnyitása",
   "settlement.bind.go.recipes": "Receptek megnyitása",
   "settlement.bind.go.trends": "Trendek megnyitása",
+  "settlement.bind.go.routes": "Kereskedőutak megnyitása",
+  "settlement.bind.go.payments": "Kifizetések megnyitása",
   "settlement.bind.go.consumption": "Fogyasztás megnyitása",
   "settlement.build.name": "Építés",
   "settlement.build.built": "{amount} megépítve",

@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "지령 열기",
   "settlement.bind.go.recipes": "제조법 열기",
   "settlement.bind.go.trends": "동향 열기",
+  "settlement.bind.go.routes": "교역로 열기",
+  "settlement.bind.go.payments": "지불 열기",
   "settlement.bind.go.consumption": "소비 열기",
   "settlement.build.name": "건설",
   "settlement.build.built": "{amount}개 있음",

@@ -146,7 +146,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			else if (element.TryGetComponent(out RecipesPopupButton recipes))
 				b.Button(recipes.button, () => Loc.T("settlement.windows.recipes")).With(Shortcut("recipes"));
 			else if (element.TryGetComponent(out TradeRoutesPopupButton routes))
-				b.Button(routes.button, () => Loc.T("settlement.windows.routes"))
+				b.Button(routes.button, () => Loc.T("settlement.windows.routes")).With(Shortcut("routes"))
 					// The two counters on the button: routes to collect and routes that can start.
 					.With(Counter(routes.toCollectCounter, "settlement.windows.routes.collect"))
 					.With(Counter(routes.toStartCounter, "settlement.windows.routes.start"))
@@ -156,7 +156,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					.With(Shortcut("consumption"))
 					.WithRefusal(() => consumption.IsUnlocked() ? null : consumption.GetTooltipDesc());
 			else if (element.TryGetComponent(out PaymentsPopupButton payments))
-				b.Button(payments.button, () => Loc.T("settlement.windows.payments"))
+				b.Button(payments.button, () => Loc.T("settlement.windows.payments")).With(Shortcut("payments"))
 					.WithValue(() => GameMB.StateService.Effects.payments.Count.ToString(), live: false);
 			else if (element.TryGetComponent(out TrendsPopupButton trends))
 				b.Button(trends.button, () => Loc.T("settlement.windows.trends")).With(Shortcut("trends"));

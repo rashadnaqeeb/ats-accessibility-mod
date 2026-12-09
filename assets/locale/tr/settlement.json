@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "Görevleri aç",
   "settlement.bind.go.recipes": "Tarifleri aç",
   "settlement.bind.go.trends": "Trendleri aç",
+  "settlement.bind.go.routes": "Ticaret rotalarını aç",
+  "settlement.bind.go.payments": "Ödemeleri aç",
   "settlement.bind.go.consumption": "Tüketimi aç",
   "settlement.build.name": "İnşa et",
   "settlement.build.built": "{amount} inşa edildi",

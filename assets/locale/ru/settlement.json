@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "Открыть указы",
   "settlement.bind.go.recipes": "Открыть рецептуры",
   "settlement.bind.go.trends": "Открыть окно «Курс»",
+  "settlement.bind.go.routes": "Открыть окно «Торговые пути»",
+  "settlement.bind.go.payments": "Открыть окно «Платежи»",
   "settlement.bind.go.consumption": "Открыть потребление",
   "settlement.build.name": "Строительство",
   "settlement.build.built": "построено: {amount}",

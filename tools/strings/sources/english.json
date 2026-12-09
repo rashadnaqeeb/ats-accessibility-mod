@@ -1843,6 +1843,7 @@
   },
   "b7caccf4297631f7": "Bait mode",
   "b7ed8245ce214dcd": "Experience: {exp} of {target}",
+  "b84f181f5d35364a": "Open payments",
   "b86d11af79188e58": "Down",
   "b87b4be21c42e5b2": "Choose a cornerstone",
   "b890387da0b93114": {
@@ -2433,6 +2434,7 @@
   "f19badb6df2335de": "Rewards: {rewards}",
   "f19ec0808a95e2ee": "Next or previous part of the screen",
   "f21ada92aa118282": "Next activation at {reputation} reputation.",
+  "f25e410c7a8bf2a4": "Open trade routes",
   "f25f9131c3c33642": {
     "one": "x{count}",
     "other": "x{count}"

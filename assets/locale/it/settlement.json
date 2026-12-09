@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "Apri ordini",
   "settlement.bind.go.recipes": "Apri ricette",
   "settlement.bind.go.trends": "Apri tendenze",
+  "settlement.bind.go.routes": "Apri vie commerciali",
+  "settlement.bind.go.payments": "Apri pagamenti",
   "settlement.bind.go.consumption": "Apri consumo",
   "settlement.build.name": "Costruisci",
   "settlement.build.built": "costruiti {amount}",

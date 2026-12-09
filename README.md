@@ -173,6 +173,8 @@ Direct shortcuts, from the map and from anywhere in the HUD:
 - Shift+R: The recipes window
 - Shift+T: The trends window
 - Shift+C: The consumption window
+- Shift+Y: The trade routes window
+- Shift+P: The payments window
 
 ### Placing a Building
 

@@ -13,6 +13,8 @@
   "settlement.bind.go.orders": "Abrir órdenes",
   "settlement.bind.go.recipes": "Abrir recetas",
   "settlement.bind.go.trends": "Abrir tendencias",
+  "settlement.bind.go.routes": "Abrir rutas comerciales",
+  "settlement.bind.go.payments": "Abrir pagos",
   "settlement.bind.go.consumption": "Abrir consumo",
   "settlement.build.name": "Construir",
   "settlement.build.built": "construidas: {amount}",
