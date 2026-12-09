@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using ATSAccessibility.Input;
 using ATSAccessibility.Screens;
@@ -36,6 +37,7 @@ namespace ATSAccessibility.Map {
 		private readonly MapModes _modes;
 		private readonly MapKeys _keys;
 		private int _mapOwedSince;
+		private Action _onReturn;
 		private bool _mapOwedDropsOnLock;
 
 		private object _map;           // the loaded map this screen last stood on
@@ -186,7 +188,19 @@ namespace ATSAccessibility.Map {
 			_mapOwedAt = -1;
 		}
 
+		/// <summary>Once the map has the keyboard again, after the screen that asks closes onto it: run
+		/// <paramref name="then"/> in place of saying "Map" (a jump of the cursor, whose answer says
+		/// where the player now is).</summary>
+		public void OnReturn(Action then) => _onReturn = then;
+
 		public override void OnUpdate() {
+			if (_onReturn != null && !HudFocused) {
+				var then = _onReturn;
+				_onReturn = null;
+				_returning = false;
+				_mapOwedAt = -1;
+				then();
+			}
 			if (_returning) {
 				_returning = false;
 				// Not into a mode (placing, moving, marking trees): the player is still in it, and

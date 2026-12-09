@@ -17,7 +17,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// switch, then a cell for each need with the numbers the species panel draws on its icon
 	/// (<see cref="SpeciesNeeds"/>). Then a row of the needs two or more species share, those under
 	/// the species' own needs, and a last line of the settlement's totals. Space on a species reads
-	/// its details, on a need the need's.
+	/// its details, on a need the need's. Enter on a species lists where its
+	/// villagers work (<see cref="WorkplacesScreen"/>).
 	///
 	/// The favouring switch is the one thing here the player changes, and the one exception to
 	/// keeping changeable values out of tables, at the owner's wish: a toggle takes Enter, so
@@ -107,6 +108,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				: SpeciesText.WillLeave(name) ? Loc.T("settlement.species.will_leave") : null, live: true));
 			node.With(new NodeAnnouncement(() => GameMB.ResolveService.IsFavored(name) ? Loc.T("settlement.species.favored") : null, live: true));
 			node.OnDetails = Details.Of(race);
+			// Enter: where the species' villagers work, to find one that went missing.
+			node.OnActivate = () => WorkplacesScreen.Open(race);
 			return node;
 		}
 

@@ -281,6 +281,7 @@
   },
   "1b90b65d4d53e9aa": "Collected {amount} {currency}",
   "1bdea0e8626a892f": "nothing selected from the trader",
+  "1c7a06cdcaed2c00": "nobody employed",
   "1c9d6fc71a627c52": "Tile details",
   "1d1a0fca9635864b": {
     "one": "{count} Trappers' Camp",
@@ -299,6 +300,7 @@
     "one": "{count} Destroyed Rainpunk Foundry",
     "other": "{count} Destroyed Rainpunk Foundries"
   },
+  "1ea381a538b80b88": "{profession} x{count}",
   "1ea78f2a43b87684": "Add keyword",
   "1ec65ceeaafdd84d": "Deed completed",
   "1edeeed189976861": {
@@ -1495,6 +1497,7 @@
   "976f018e79957773": "Costs {value} {currency}",
   "97a5c6dcd86cdde1": "Search cleared",
   "97b0560280ed60a5": "current",
+  "97c5e2724d0fd368": "{profession} x{count}, {building}",
   "98fe37050f9b520c": "5, highest",
   "993f17afaf1fa379": {
     "one": "{count} Workshop",
