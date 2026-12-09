@@ -613,7 +613,7 @@ Two things will feel strange at first.
 
 Game designers make large overworld maps in this style because it looks visually more consistent. Squares get weird when scaled over large distances, especially when you're trying to calculate the distance between 2 points. If it were a square grid, diagonals would make for weird math, whereas a hex grid makes it trivially easy for a sighted person to count the distance between 2 points.
 
-As you move, you'll hear your coordinates, with the Smoldering City at 0, 0. North and south change the second number by 1. The diagonals change the first number by 1 and the second by a half.
+As you move, you'll hear your coordinates, x then y, with the Smoldering City at 0, 0. North and south change y by 1. The diagonals change x by 1 and y by a half.
 
 ### Embarking
 
@@ -627,3 +627,5 @@ Press Enter on a tile in range to open the embark screen. Tab through it:
 4. Difficulty, the settlement's name, and Embark. The higher the difficulty, the greater the reward, but an inexperienced viceroy won't last long on the higher ones.
 
 Press Enter on Embark to set off. From here on, you're on your own. Remember, there is always a way out. Experiment and adapt.
+
+The read me has a full key list as a reference.
