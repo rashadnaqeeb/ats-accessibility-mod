@@ -290,7 +290,11 @@ namespace ATSAccessibility.Screens {
 		/// <summary>Run one screen hook, logging a throw instead of letting it escape the tick. Also
 		/// used by <see cref="Screen"/> for its child screens' hooks.</summary>
 		internal static void Safe(Action a, Screen s, string hook) {
-			try { a(); } catch (Exception e) { LogOnce("Screen." + hook + " threw for '" + (s?.Key ?? "?") + "': " + e); }
+			try { a(); } catch (Exception e) {
+				// The stack is only written out for a new fault, not on every frame it repeats.
+				string what = "Screen." + hook + " threw for '" + (s?.Key ?? "?") + "': ";
+				if (_logged.Count < 256 && _logged.Add(what + UI.Graph.GraphErrors.Brief(e))) Main.Log?.Error(what + e);
+			}
 		}
 
 		/// <summary>Pop every screen (children first, then top to bottom), unfocus, and forget every

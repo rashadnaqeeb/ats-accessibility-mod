@@ -27,7 +27,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	internal static class HudViews {
 		// A class the walk did not find is not looked for again at once: every HUD view is in the
 		// scene from the start, so a miss is nearly always a view this game does not have.
-		private const float WalkAgainAfter = 5f;
+		private const float WalkAgainAfter = 30f;
 
 		private static readonly Dictionary<Type, List<Component>> _views = new Dictionary<Type, List<Component>>();
 		private static readonly List<MonoBehaviour> _found = new List<MonoBehaviour>();

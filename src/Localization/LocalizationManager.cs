@@ -101,9 +101,12 @@ namespace ATSAccessibility.Localization {
 		/// dev error, logged; <see cref="Message"/> then falls back to the raw key).</summary>
 		public static string Get(string table, string key) {
 			string v = GetOrDefault(table, key, null);
-			if (v == null) Main.Log?.Warning("[loc] missing string: " + table + "." + key);
+			// Once per key: a missing string in a live part would be asked for every frame.
+			if (v == null && _missing.Count < 256 && _missing.Add(table + "." + key)) Main.Log?.Warning("[loc] missing string: " + table + "." + key);
 			return v;
 		}
+
+		private static readonly HashSet<string> _missing = new HashSet<string>();
 
 		/// <summary>Like <see cref="Get"/> but quiet, returning the given fallback instead of null:
 		/// for callers that carry a default on purpose.</summary>

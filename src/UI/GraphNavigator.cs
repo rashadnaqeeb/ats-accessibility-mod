@@ -50,7 +50,7 @@ namespace ATSAccessibility.UI {
 		private readonly HashSet<string> _loggedErrors = new HashSet<string>();
 		private const int MaxLoggedErrors = 256; // a fault whose message varies cannot grow this forever
 
-		private void LogOnce(Screens.Screen screen, string message) {
+		private void LogOnce(Screens.Screen screen, string message, Exception full = null) {
 			string key;
 			try {
 				key = screen?.Key ?? "no screen";
@@ -58,7 +58,7 @@ namespace ATSAccessibility.UI {
 				key = screen.GetType().Name;
 			}
 			if (_loggedErrors.Count >= MaxLoggedErrors || !_loggedErrors.Add(key + "|" + message)) return;
-			Main.Log?.Error("[nav] " + key + ": " + message);
+			Main.Log?.Error("[nav] " + key + ": " + (full != null ? message + "\n" + full : message));
 		}
 
 
@@ -240,7 +240,7 @@ namespace ATSAccessibility.UI {
 				_failingSince = -1f;
 				return render;
 			} catch (Exception e) {
-				LogOnce(screen, "build threw: " + e);
+				LogOnce(screen, "build threw: " + GraphErrors.Brief(e), e);
 				float now = UnityEngine.Time.unscaledTime;
 				if (_failingSince < 0f) _failingSince = now;
 				if (now - _failingSince < SalvageAfter) return null;
@@ -908,7 +908,7 @@ namespace ATSAccessibility.UI {
 				try {
 					t = n.Vtable.SearchText();
 				} catch (Exception e) {
-					GraphErrors.Report("search text threw: " + e);
+					GraphErrors.Report("search text threw", e);
 					t = null;
 				}
 			} else t = GraphAnnouncer.FirstPartText(n);

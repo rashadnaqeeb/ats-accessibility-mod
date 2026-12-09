@@ -120,6 +120,7 @@ namespace ATSAccessibility {
 				if (FocusMode.Active) _bootFocusPending = false; // silent: the first screen name says we're live
 			}
 
+			Stage("hitches", Hitches.FrameStart); // first: times the mod's tick, notes a long last frame
 			// Each stage is contained: one that throws must not take the others down with it (a bad
 			// screen must not silence the keys, and the keys must not stop the screens).
 			Stage("localization", Localization.LocalizationManager.Tick); // pick up a game language change
@@ -136,6 +137,7 @@ namespace ATSAccessibility {
 			Stage("mute", Speech.SpeechManager.MuteWatch);
 			Stage("dev keys", Dev.DevGameRoutes.Tick);       // last: a key queued now is seen by next frame's poll
 #endif
+			Stage("hitches end", Hitches.FrameEnd);
 		}
 
 		// The last failure of each stage, so a stage that throws every frame is logged once, not 60 times a second.

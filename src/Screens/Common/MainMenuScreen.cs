@@ -36,9 +36,15 @@ namespace ATSAccessibility.Screens.Common {
 		public override string Key => "common.mainmenu";
 		public override int Layer => Layers.Base;
 
+		private float _searchAt;
+
 		public override bool IsActive() {
 			if (SceneManager.GetActiveScene().buildIndex != Scenes.MenuIndex) { _anchor = null; return false; }
-			if (_anchor == null) _anchor = Object.FindObjectOfType<LoadGameButton>();
+			// Searched for at most twice a second while the menu is still loading.
+			if (_anchor == null && UnityEngine.Time.unscaledTime >= _searchAt) {
+				_searchAt = UnityEngine.Time.unscaledTime + 0.5f;
+				_anchor = Object.FindObjectOfType<LoadGameButton>();
+			}
 			return _anchor != null && _anchor.gameObject.activeInHierarchy;
 		}
 

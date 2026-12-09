@@ -430,7 +430,7 @@ Quit the game and delete `BepInEx\config\ATSAccessibility\settings.json`. Every 
 
 ### Reporting a problem
 
-Open an issue at https://github.com/rashadnaqeeb/ats-accessibility-mod/issues. Say what you did, what you heard, and what you expected. Attach `BepInEx\LogOutput.log` from the game folder, copied before you start the game again.
+Open an issue at https://github.com/rashadnaqeeb/ats-accessibility-mod/issues. Say what you did, what you heard, and what you expected. Attach `BepInEx\LogOutput.log` from the game folder, copied before you start the game again. For lag, say roughly when it happened: the log notes slow frames.
 
 ## License
 

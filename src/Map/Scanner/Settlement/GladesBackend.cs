@@ -32,7 +32,7 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>Forgets the game objects held between key presses. Call on dispose.</summary>
 		public static void Reset() {
 			_indicators = null;
-			_indicatorsFrame = -1;
+			_indicatorsAt = -1f;
 			_depths = null;
 			_depthFrame = -1;
 			_seal = null;
@@ -196,15 +196,15 @@ namespace ATSAccessibility.Map.Scanner {
 		// ---- Highlighted relics ----
 
 		// The game's indicators over highlighted relics. Nothing in the game holds the controller, so
-		// it is found once and kept; found again (at most once a frame) when it is gone, as it is
+		// it is found once and kept; found again (at most once a second) when it is gone, as it is
 		// with every new settlement.
 		private static RelicsIndicatorsController _indicators;
-		private static int _indicatorsFrame = -1;
+		private static float _indicatorsAt = -1f;
 
 		internal static RelicsIndicatorsController Indicators {
 			get {
-				if (_indicators == null && _indicatorsFrame != Time.frameCount) {
-					_indicatorsFrame = Time.frameCount;
+				if (_indicators == null && Time.unscaledTime >= _indicatorsAt) {
+					_indicatorsAt = Time.unscaledTime + 1f;
 					_indicators = Object.FindObjectOfType<RelicsIndicatorsController>();
 				}
 				return _indicators;

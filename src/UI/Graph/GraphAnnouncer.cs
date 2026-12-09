@@ -121,7 +121,7 @@ namespace ATSAccessibility.UI.Graph
             }
             catch (Exception e)
             {
-                GraphErrors.Report("control type " + type.Key + " common parts threw: " + e);
+                GraphErrors.Report("control type " + type.Key + " common parts threw", e);
             }
             if (common != null)
                 foreach (var c in common)
@@ -259,7 +259,7 @@ namespace ATSAccessibility.UI.Graph
             }
             catch (Exception e)
             {
-                GraphErrors.Report("announcement part threw: " + e);
+                GraphErrors.Report("announcement part threw", e);
                 return null;
             }
         }
