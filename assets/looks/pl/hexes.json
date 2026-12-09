@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Musztardowożółta i oliwkowa nizina z smugami w kolorze morskiej zieleni i ciemnej zieleni.",
+			"Ziemia jest niska i lekko pomarszczona, z ciemniejszymi grzbietami w kolorze morskiej zieleni i kilkoma małymi, spiczastymi szczytami w tym kolorze wśród żółci.",
+			"W niektórych miejscach zieleń morska zbiera się w jednej plamie blisko środka, a w innych jest rozrzucona smugami po żółci.",
+			"Wiele odcinków przecina jaskrawoniebieska rzeka, która rozdziela się na cienkie odnogi."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Stos nagiej, bladoszarej skały.",
+			"Skała jest połamana na nierówne, kanciaste bloki, srebrnoszare, z białym światłem na wierzchu i lekkim niebieskim odcieniem.",
+			"Głębokie czarne pęknięcia biegną między blokami, a w niektórych pęknięciach jest trochę ciemnej zieleni.",
+			"W niektórych miejscach bloki leżą w długich, pofałdowanych rzędach, a w innych w skale zapada się okrągłe, ciemne zagłębienie."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Wysoki, ciemny wulkan z bladą kamienną twierdzą na okrągłym tarasie w połowie wysokości jego zbocza.",
+			"Krater na szczycie jest wypełniony świecącą pomarańczowoczerwoną lawą, a smugi tej samej czerwieni spływają po zboczach, między fałdami czarnej, szarej i niebieskozielonej skały.",
+			"Z krateru unosi się słup czarnego dymu z pomarańczowymi iskrami.",
+			"Taras wystaje ze zbocza góry i ma niski mur z bladego kamienia wokół krawędzi.",
+			"Tuż pod tarasem leży jaskrawa żółtozielona ziemia.",
+			"Cytadela stoi pośrodku tarasu, z dwiema wysokimi, prostymi, wąskimi wieżami obok siebie.",
+			"Między wieżami jest spiczasta brama, a nad bramą czerwony znak w kształcie gałęzi z liśćmi.",
+			"Niższe, kwadratowe budynki stoją po obu stronach wież, a brukowana droga prowadzi od bramy i rozszerza się w stronę muru.",
+			"Wokół podnóża wulkanu leżą mniejsze wzgórza z nagiej, pomarszczonej skały, a na brzegach jest zielona ziemia."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Wzgórza w kolorze fioletu i błękitu.",
+			"Niskie, nagie grzbiety pokrywają środek terenu, szaroniebieskie z jaśniejszymi brzegami.",
+			"Wokół nich ziemia łagodnie opada w miękkich plamach koloru, które zlewają się ze sobą.",
+			"Niektóre miejsca są głównie matowofioletowe, niektóre głównie mocnego, głębokiego niebieskiego, a w innych oba kolory są równo wymieszane.",
+			"Światło jest przyćmione."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Głęboko niebieskie wzgórza z plamami matowej brązowej ziemi.",
+			"Wyższy teren to masa niskich, ostrych grzbietów w tak głębokim niebieskim, że jest prawie fioletowy, z jaśniejszym światłem wzdłuż szczytów.",
+			"Między nimi leżą miękkie plamy koloru khaki i jasnobrązowego.",
+			"Niektóre odcinki są prawie całkiem niebieskie, a w innych brąz pokrywa większość ziemi.",
+			"Przez wiele z nich wiją się cienkie niebieskie strumienie.",
+			"Prawie nie ma zieleni, a teren jest ciemny i ponury."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Ziemia w kolorze cegły z grzbietami w kolorze łupkowoszarym i szarofioletowym.",
+			"Czerwona ziemia jest pofałdowana w niskie, pomarszczone stoki.",
+			"Grzbiety wznoszą się z niej w nagiej skale, niektóre w małych, ostrych szczytach, z ciemną zielenią morską w kilku wąwozach.",
+			"Grzbiety mogą tworzyć jedno długie pasmo, jedną zwartą grupę szczytów albo kilka małych grup z czerwoną ziemią między nimi.",
+			"Wąskie strumienie w matowym niebieskofioletowym kolorze wiją się po części czerwonej ziemi."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Oliwkowy i żółtozielony teren, usiany okrągłymi, prawie czarnymi plamami.",
+			"Ziemia jest niska i wygląda na miękką, w kolorach khaki, oliwkowym i złotym.",
+			"Część z niej wznosi się w uniesione, bryłowate płaskowzgórze bez wody.",
+			"Gdzie indziej przez teren wije się jaskrawoniebieska rzeka, która obiega wyniesiony brzeg albo rozdziela się na wiele odnóg dzielących ziemię na wyspy."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Zielone stoki wznoszą się ku niskim górom w kolorze morskiej zieleni pośrodku.",
+			"Brzegi są gładkie i trawiaste, w wielu odcieniach zieleni od limonkowej do szmaragdowej, a stąd ziemia łagodnie się wznosi.",
+			"Pośrodku skała jest naga, w niskich, pomarszczonych szczytach w kolorze niebieskoszarym i morskiej zieleni.",
+			"Szczyty mogą stać w jednej grupie, leżeć w dwóch rozproszonych grupach albo tworzyć jeden długi grzbiet.",
+			"W niektórych miejscach jaskrawoniebieski strumień wije się przez zieleń.",
+			"Teren wygląda spokojnie."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Głęboko niebieskie wzgórza pod siecią świecących żył.",
+			"Ziemia jest masą niskich, ostrych grzbietów w tak głębokim niebieskim, że jest prawie fioletowy, z plamami matowego brązu między nimi.",
+			{
+				"veins=red": "Jaskrawoczerwone światło biegnie po całości w grubych, powykręcanych żyłach, a prosta czerwona linia biegnie wzdłuż każdej krawędzi.",
+				"veins=lavender": "Jaskrawolawendowe światło biegnie po całości w grubych, powykręcanych żyłach, a prosta lawendowa linia biegnie wzdłuż każdej krawędzi."
+			},
+			"Cienkie niebieskie strumienie przebijają gdzieniegdzie.",
+			"Teren jest ciemny i ponury."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Bladoniebieskoszare wzgórza, zimne i mgliste.",
+			"Kolory są do siebie bardzo zbliżone, od łupkowego błękitu do bladej szarości z lekkim odcieniem morskiej zieleni, a białe światło pada na pomarszczone szczyty.",
+			"Niskie, pofałdowane grzbiety pokrywają większość ziemi.",
+			"W wielu miejscach jaskrawoniebieskie strumienie rozgałęziają się po niej, rozdzielając się na cienkie ramiona."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Ziemia w kolorze rdzy wokół środka z popielatoszarej skały.",
+			"Niski teren to patchwork spalonej pomarańczy, ochry i ciemnego czerwonawego brązu.",
+			"Ku środkowi robi się szara i stoją tam nagie, poszarpane wzgórza.",
+			"Niektóre odcinki są głównie w kolorze grafitowoszarym, z pomarańczowym wzdłuż jednej strony.",
+			"Inne są bardziej poszarpane, z zielonkawym odcieniem kamienia.",
+			"W kilku z nich jeden blady grzbiet wznosi się wśród zawirowań pomarańczu, a obok niego płynie jaskrawoniebieski rozgałęziony strumień."
+		]
+	}
+}

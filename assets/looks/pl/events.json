@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"Mały, kwadratowy cmentarz w ruinie, otwarty ku niebu, z niskim, zniszczonym murem wokół i czterema nagrobkami w środku.",
+			"Na każdym rogu muru stoi krótki, gruby filar z płaskim, pomarańczowym miedzianym zwieńczeniem w kształcie postrzępionej gwiazdy.",
+			"Pośrodku każdego boku znajduje się łuk, wyższy od filarów, zbudowany z jasnego niebieskozielonego kamienia, ze złotym obrzeżem. Dwa łuki są całe. Pozostałe dwa są odłamane w połowie, tak że została tylko jedna zakrzywiona połowa.",
+			"Nagrobki stoją na popękanym bruku, każdy w małym stosie skał. Są z jasnego kremowego kamienia, zaokrąglone u góry, a na każdym jest wyrzeźbione kolczaste czarne słońce nad długą czarną kreską.",
+			"Dwa grube brązowe korzenie wychodzą z ziemi. Jeden zwisa nad zniszczonym łukiem, a drugi leży w poprzek muru na rogu."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"Duży kamienny łuk, wypełniony jasnym światłem, stoi pośrodku kręgu mniejszych łuków.",
+			"Duży łuk stoi osobno na dwóch ciężkich filarach. Jest zbudowany z niebieskozielonych i czerwonobrązowych bloków, ze złotym pasem wokół góry.",
+			"Światło wypełnia otwór od jednego boku do drugiego, pośrodku turkusowe, a na brzegach głęboko fioletowoniebieskie.",
+			"Mniejsze łuki są zrobione z tego samego kamienia i złota. Stoją obok siebie, każdy dzieli swoje filary z następnym, a krąg jest otwarty z przodu, tworząc wejście.",
+			"Podłoga wewnątrz kręgu to szeroki dysk z jasnozielonego kamienia, z wtopionymi pierścieniami zwijanych miedzianych linii.",
+			"Za kręgiem ogromny brązowy korzeń wyrasta ze zniszczonego bruku, a jego czubek wygina się nad łukami."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Trzy duże kamienne łuki, jeden za drugim, pozostałość krótkiego przejścia, które utraciło większość swojego łukowatego sklepienia.",
+			"Pierwszy i ostatni łuk są całe. To grube półkola z niebieskozielonych i czerwonobrązowych bloków, obrzeżone wytartym złotem, i stoją na kwadratowych filarach z rdzawoczerwonymi pasami.",
+			"Środkowy łuk jest odłamany blisko góry, a koniec jego złotego obrzeża sterczy w powietrzu.",
+			"Z jednej strony, między środkowym łukiem a ostatnim, została zakrzywiona część sklepienia. Jej jasne bloki są pokryte plamami żółtozielonego mchu.",
+			"Mury łączące filary po bokach są w większości rozsypane, niskie i postrzępione.",
+			"Na podłodze przejścia leży mała okrągła płyta z wtopionymi miedzianymi pierścieniami, a ostre kawałki niebieskiego kamienia stoją pionowo na niej i wokół niej."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"Ruiny świątyni na planie mniej więcej kwadratu, otwartej ku niebu, ze zniszczonymi łukami wzdłuż boków.",
+			"Wejście prowadzi przez dwa okrągłe łuki, obok siebie.",
+			"Naprzeciw nich, pośrodku tylnej ściany, stoi większy łuk, zamknięty ogromną pionową płytą z kremowej i pomarańczowej skały.",
+			"Na płycie jest wykute czarne słońce z falistymi promieniami. Pośrodku słońca jarzy się plamka pomarańczowego ognia, a od niej w dół biegnie długa czarna szczelina. Tył płyty ma to samo słońce.",
+			"Po obu bokach łuki są odłamane w połowie, a między nimi zostały fragmenty zakrzywionego, omszałego sklepienia.",
+			"Wszystkie łuki są z niebieskozielonego i czerwonobrązowego kamienia, ze złotymi obrzeżami.",
+			"Podłoga pośrodku to szeroki, jasny dysk z wtopionymi miedzianymi pierścieniami, a po każdej jego stronie gruby brązowy korzeń wygina się nad murem."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"Duża skrzynia skarbów z wysokim, zaokrąglonym wiekiem i twarzą lwa z przodu.",
+			"Twarz jest wyrzeźbiona w srebrzystym kamieniu, na okrągłej płycie, która sięga od wieka prawie do ziemi.",
+			"Wygląda na gniewną, z ciężkimi brwiami, szerokim, płaskim nosem i wąskimi pomarańczowymi oczami, a pysk zwisa otwarty pod grubymi wąsami.",
+			"Wieko jest z czerwonobrązowego drewna, z wtopionymi ciemnymi, kanciastymi, zakrzywionymi liniami.",
+			"Grube obręcze z niebieskoszarego metalu przechodzą przez nie od przodu do tyłu, dwie pośrodku, a więcej blisko siebie na każdym końcu.",
+			"Skrzynia pod wiekiem jest niska, zrobiona z czerwonych desek w ciężkiej metalowej podstawie. Kwadratowe zamki z dziurkami na klucz przytrzymują zewnętrzne obręcze przy niej, z przodu i z tyłu."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"Dwa martwe nietoperze wielkości ludzi leżą na plecach, ze stopami razem i rozłożonymi na ziemi skrzydłami.",
+			"Ich skrzydła mają długie, kościste białe palce z jaskrawoczerwoną skórą rozpiętą między nimi. Twarze mają z długimi pyskami, ciemne z białymi znaczeniami.",
+			"Jeden nietoperz nosi krótką czerwoną pelerynę z kapturem, obszytą złotem, i brązowe spodnie. Jego głowa opiera się o szary głaz.",
+			"Drugi jest ubrany na ciemnofioletowo od kaptura po buty.",
+			"Do klatki piersiowej każdego nietoperza jest przypasana mosiężna maszyna z okrągłą, jarzącą się czerwoną soczewką. Ma dwa przegubowe metalowe ramiona zakończone szponami, które leżą po bokach nietoperza.",
+			"Kilof z długą stalową głowicą leży między dwoma ciałami, łopata z krótkim trzonkiem leży obok głazu, a gołe, rozwidlone gałązki sterczą z ziemi dookoła."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Dwa krępe, martwe bobry w jasnozielonych płaszczach z kapturem leżą na ziemi, a obok nich ich topory.",
+			"Jeden leży na plecach z szeroko rozłożonymi rękami i nogami. W jego otwartym kapturze widać pomarańczowe futro, ciemny nos i długą, jasną brodę, która zakrywa jego pierś.",
+			"Drugi leży twarzą w dół, z brązowym skórzanym pasem wokół płaszcza i dużymi brązowymi rękawicami. Spod brzegu płaszcza sterczy płaski, okrągły szary ogon.",
+			"Oba topory mają ciemnoniebieskie stalowe głowice i grube, czerwonobrązowe trzonki.",
+			"Kilka jasnych, bezlistnych gałązek sterczy z ziemi wokół ciał."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"Ciemny niebieskoszary jeleń z jarzącymi się czerwonymi rogami i twarzą z gołej kości stoi z wysoko uniesioną głową.",
+			"Rogi są ciemne tam, gdzie wychodzą z głowy, a potem robią się jaskrawoczerwone. Wyginają się szeroko na boki i rozgałęziają ku górze w ostre czubki.",
+			"Między nimi wisi czteroramienna gwiazda ze złotego światła, z czerwonym blaskiem wokół niej.",
+			"Twarz to jasna, popękana czaszka, z ciemnym nosem i dużymi, jaskrawoczerwonymi oczami otoczonymi cieniem.",
+			"Gruba, kudłata niebieskoszara grzywa pokrywa szyję i pierś.",
+			"Ciało jest silne i gładkie, a nogi ciemnieją prawie do czerni przy kopytach.",
+			"Żółte światło jarzy się na ziemi pod jeleniem, a złote i pomarańczowe iskry unoszą się w górę. Szerokie, zakrzywione smugi żółtego światła krążą wokół całego zwierzęcia."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"Ogromna beczka leży na boku, wewnątrz małego kwadratu ogrodzonego liną na czterech krótkich drewnianych słupkach.",
+			"Beczka jest z ciężkiego, złotobrązowego drewna, z dwiema szerokimi obręczami z niebieskoszarego metalu, i spoczywa na surowej metalowej płycie przytrzymanej wielkimi śrubami.",
+			"Pośrodku jednego końca jest mosiężny kołnierz z jaskrawoczerwonym kołem zaworu.",
+			"Drugi koniec ma gładką, matową żółtą pokrywę, która wybrzusza się na zewnątrz.",
+			"Lina między słupkami jest ciemna i luźna, a przed kołem stoi mała, pusta drewniana tabliczka."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"Duży czerwony kwiat na krótkiej, grubej łodydze, z długimi płatkami zwisającymi wokół niego, prawie do ziemi.",
+			"Na samej górze jest błyszcząca czarno-czerwona gałka, otoczona pierścieniem błyszczących czerwonych kulek.",
+			"Szerokie, jaskrawoczerwone płatki rozchodzą się spod gałki i opadają łukiem na każdą stronę. Mają ciemne żyłki i ku końcom przechodzą w czerń.",
+			"Między nimi zwisają dłuższe, cieńsze płatki, które zginają się do połowy w dół i kończą ostrymi czubkami.",
+			"Łodyga to ciemne, skręcone drewno, a u dołu rozdziela się na kilka grubych korzeni, które stoją na ziemi."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"Gruby żelazny kocioł stoi na czterech długich mechanicznych nogach, a z jego wierzchu wyrasta pięć macek.",
+			"Nogi rozchodzą się szeroko spod garnka, unoszą się do kolana i zginają ostro w dół do spiczastych stóp. Są pokryte niebieskimi metalowymi płytami obrzeżonymi matowym złotem, z dużymi okrągłymi śrubami na stawach.",
+			"Garnek jest niebieskoszary, porysowany, wgnieciony i poplamiony rdzą, z grubym, zaokrąglonym brzegiem.",
+			"Coś jaskrawego w kolorze magenty jarzy się w jego wnętrzu, a macki wyrastają w górę z tego blasku.",
+			"Macki są matowofioletowe i popękane na wierzchu, z bladymi, żebrowanymi spodami, i zwężają się do ciemnych, zakręconych końców. Jedna sterczy prosto w górę, a pozostałe wyginają się nad brzegiem i zwisają ku ziemi.",
+			"Gęsta mgła w kolorze magenty unosi się w wysokich, migoczących smugach i rozlewa po ziemi na wszystkie strony, a przez nią dryfują jarzące się różowe punkciki."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"Mały, prosty obóz, z kręgiem kamieni pośrodku, jednym niskim namiotem za nim i kilkoma mieszkańcami stojącymi wokół.",
+			"Krąg jest zrobiony z szaroniebieskich skał i zawiera schludny stożek drewna na opał. Nie ma płomieni, ale z drewna unosi się w niebo długa smuga szarego dymu.",
+			"Mieszkańcy są różnych gatunków i stoją blisko dymiącego drewna.",
+			"Namiot to płachta materiału zawieszona na surowej drewnianej ramie, otwarta z obu końców i zwisająca pośrodku. Materiał jest kremowy i musztardowożółty, z jaskrawozielonym i turkusowym pasem.",
+			"Po jednej stronie kamieni jest narożnik płotu ze słupków i żerdzi, a w nim ława z desek i drewniane wiadro na ławie.",
+			"Po drugiej stronie leży mały stos kłód."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"Prosty obóz z ogniskiem pośrodku, dwoma niskimi namiotami po jednej jego stronie i dwiema ławami po drugiej.",
+			"Ognisko płonie na żółto i pomarańczowo w kręgu szaroniebieskich skał. Unoszą się z niego iskry, a smuga jasnoszarego dymu wznosi się wysoko w górę. Kilku mieszkańców różnych gatunków stoi wokół płomieni.",
+			"Ławy są z zwykłych desek, ustawione blisko ogniska.",
+			"Namioty to zwisające płachty materiału na drewnianych ramach, otwarte z obu końców. Materiał jest kremowy i musztardowożółty, z jaskrawozielonymi i turkusowymi pasami, a za jednym z namiotów stoi drewniane wiadro.",
+			"Obok tego namiotu leży stos kłód, a obok kłód jest duży pień drzewa z toporem wbitym w wierzch.",
+			"Grube drewniane płoty stoją wokół dwóch przeciwległych narożników obozu, jeden za namiotami, a drugi za ławami."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"Wóz kryty z zaokrąglonym dachem, przechylony w dół na jednym rogu, gdzie odpadło koło.",
+			"Dach jest z jaskrawoczerwonych desek z niebieskimi metalowymi krawędziami.",
+			"Pośrodku każdego boku wisi spiczasty zielono-złoty proporczyk, a ciemnoniebieskie ściany za nim są pomalowane białymi pasami, które się krzyżują.",
+			"Niski płot z żółtych desek biegnie wokół dolnej części wozu, na ciężkiej niebieskiej ramie.",
+			"Trzy koła są na miejscu, duże, szprychowe, z niebieskimi obręczami. Czwarte opiera się o róg, z którego odpadło.",
+			"Ładunek leży na ziemi po obu stronach wozu: małe skrzynie z metalowymi krawędziami, beczka na boku i otwarte worki. Topór opiera się o jedną ze skrzyń, a kilof leży w ziemi."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Dwa kryte wozy z zaokrąglonymi dachami stoją jeden za drugim, a drugi jest ustawiony ukośnie.",
+			"Dachy są z jaskrawoczerwonych desek z niebieskimi metalowymi krawędziami.",
+			"Pośrodku każdego boku wisi spiczasty zielono-złoty proporczyk, a ciemnoniebieskie ściany za nim są pomalowane białymi pasami, które się krzyżują.",
+			"Niski płot z żółtych desek biegnie wokół dolnej części każdego wozu.",
+			"Oba wozy stoją płasko na ziemi na swoich ciężkich niebieskich ramach, bez kół pod spodem.",
+			"Duże szprychowe koła leżą w pobliżu, niektóre zapadnięte do połowy w ziemię, a inne leżą płasko.",
+			"Małe drewniane drzwi z łukowatym wierzchem opierają się o koniec jednego wozu.",
+			"Ładunek leży po obu bokach: beczki, małe skrzynie z metalowymi krawędziami, brązowe worki i okrągłe zielone słoje. Na ziemi leży kilof, a topór leży w poprzek jednego z płaskich kół."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Dwa rozbite wozy stoją blisko siebie, z ogromnym kwiatem rosnącym na dachu każdego z nich i trzecim kwiatem na skrzyniach za nimi.",
+			"Kwiaty są prawie tak szerokie jak wozy. Ich zwisające płatki są jasnofioletowe, na końcach ciemnoniebieskie, z okrągłymi czerwonymi i turkusowymi plamami.",
+			"Pośrodku każdego kwiatu są ciemne, otwarte szczęki z krzywymi, żółtawymi zębami oraz długie, cienkie czułki, które zwijają się w górę do jarzących się turkusowych końców.",
+			"Wozy to otwarte ramy z żółtobrązowego drewna z niebieskimi metalowymi łączeniami.",
+			"Jeden stoi prosto, z podartym pomarańczowym płótnem na zaokrąglonym wierzchu, ze wzorem niebieskich zygzaków.",
+			"Drugi jest przechylony do przodu, z podartym czerwonym płótnem na dachu, a jedno z jego pełnych kół leży płasko na ziemi obok niego.",
+			"Na ziemi obok wozów brodaty bóbr w zielonym płaszczu leży martwy na plecach obok topora. Osoba w żółtym leży twarzą w dół po dalszej stronie."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"Wysoki kamienny posąg postaci w kapturze stoi nad misą jaskraworóżowego światła, a z jego pleców wyrastają kamienne macki.",
+			"Wszystko jest wyrzeźbione z niebieskozielonego kamienia, na okrągłej, schodkowej podstawie z wyrzeźbionymi małymi spiralami.",
+			"Wewnątrz głębokiego kaptura jest tylko czerń, z dwiema cienkimi różowymi szczelinami zamiast oczu.",
+			"Szata jest rozchylona pod kapturem, a pierś w środku jest pokryta zakrzywionymi, mięsistymi fioletowymi prążkami.",
+			"Przed postacią gruba łodyga wyrasta z podstawy i rozdziela się na zwijające się macki, które trzymają misę ze wszystkich stron. Ostre kamienne kolce sterczą wokół brzegu.",
+			"W misie płonie kula światła, biała pośrodku i jaskraworóżowa wokół, a cienkie fioletowe i niebieskie płomienie wznoszą się z niej.",
+			"Macki na plecach postaci są grube i zwijają się w każdą stronę, a ich tępe końce są usiane ciemnymi przyssawkami."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"Mały obóz wokół ogniska, z dwiema wysokimi żelaznymi klatkami stojącymi pustymi za nim i dwoma niskimi namiotami z przodu.",
+			"Klatki są na tyle duże, że może w nich stanąć człowiek, zrobione z grubych niebieskoczarnych prętów, z kolcem na każdym górnym rogu. Drzwi jednej są częściowo otwarte, a przód drugiej jest szeroko otwarty.",
+			"Zbiegli więźniowie różnych gatunków stoją przy ognisku. Płonie ono na żółto i pomarańczowo w kręgu skał, a unoszą się z niego iskry i słup szarego dymu.",
+			"Namioty to zwisające płachty kremowego i musztardowożółtego materiału z zielonymi i turkusowymi pasami, otwarte z obu końców.",
+			"Po jednej stronie klatek jest stos skrzyń i beczek, a po drugiej stoją tarcza i miecz.",
+			"Na każdym rogu obozu jest rząd grubych drewnianych palisadowych pali, wygiętych wokół rogu. Są zaostrzone do jasnych szpiców, a każdy ma żelazną obrożę z kolcami."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"Długa, niska sala z zaokrąglonymi narożnikami, białymi ścianami i fioletowym dachem, a nad nią rozpięty duży baldachim z fioletowego materiału.",
+			"Baldachim ma kształt półkola i jest podtrzymywany przez gruby słup z tyłu dachu. Pięć długich mosiężnych i niebieskich tyczek rozchodzi się od szczytu słupa, a materiał zwisa między nimi.",
+			"Pod baldachimem środek dachu jest otwarty ku niebu.",
+			"Wzdłuż przodu i tyłu otworu biegnie rząd zaokrąglonych witrażowych okien w kolorach niebieskim, fioletowym, turkusowym i zielonym.",
+			"Na obu końcach dach opada w dół fioletowymi stopniami, z niebieskimi i mosiężnymi rurami wzdłuż krawędzi.",
+			"Przednia ściana to rząd wąskich łukowych drzwi między zakrzywionymi złotymi słupami, osłoniętych pasem jasnofioletowego materiału. Spiczasta wiecznie zielona roślina w białej donicy stoi na każdym przednim rogu."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"Kopiec szaroniebieskiej skały z małymi drewnianymi drzwiami z przodu, rybią czaszką nad drzwiami i kolcami po obu ich stronach.",
+			"Skała jest pomarszczona i pofałdowana, wznosi się do tępego szczytu, a na tyle ma plamy zielonego mchu.",
+			"Drzwi są zwyczajne, z ciemnobrązowych desek, osadzone głęboko między dwoma wybrzuszeniami skały.",
+			"Czaszka wisi nad nimi w okrągłej metalowej oprawie, tak dużej, że zakrywa górę wejścia. Jest blada, z okrągłymi czarnymi oczodołami i cienką dolną szczęką, która zwisa otwarta.",
+			"Kolce sterczą z ziemi nierównym pękiem po każdej stronie drzwi, pochylone na zewnątrz. Każdy z nich to drewniany drzewiec obwiązany szarym metalem, z długą, ostrą kością zamiast czubka.",
+			"Z boku, u podstawy skały, leżą okrągła czaszka i luźna kość."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"Wysoka, smukła drewniana wieża pokryta kośćmi i kłami stoi na stosie ciemnych głazów, z zielonym światłem świecącym blisko szczytu.",
+			"Dach to spiczasta czapa z łuskowatej, złotobrązowej skóry, wycięta na dole w postrzępione szpice.",
+			"Osiem długich, jasnych kłów przytrzymuje skórę. Łączy je u szczytu metalowy kołnierz, a stamtąd wyginają się w dół nad czapą i na zewnątrz do ostrych końców.",
+			"Tuż pod czapą wieża jest otwarta dookoła, a jaskrawozielone światło i zielone iskry wydobywają się ze szczeliny.",
+			"Trzon pod spodem jest z brązowego drewna, z trzema nabijanymi żelaznymi obręczami wokół. Długie, cienkie kości są przywiązane w poprzek drewna, a trzy rzędy ogromnych, zakrzywionych kłów stoją wokół niego, jeden rząd nad drugim.",
+			"Na ziemi wokół głazów kępy drewnianych palików zakończonych kością pochylają się na zewnątrz."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"Mały, ciasny obóz wojenny z dwoma namiotami wewnątrz ogrodzenia z wysokich pali, z bramą na każdym końcu.",
+			"Pale są z grubego drewna, opasane szarym metalem i zakończone długimi, popękanymi szpicami z jasnej kości.",
+			"Każda brama to dwa wysokie słupy i poprzeczka. Kościane szpice wskazują w górę ze słupów i na zewnątrz z końców poprzeczki.",
+			"Pośrodku każdej poprzeczki jest duża rybia czaszka w okrągłej metalowej oprawie, zwrócona na zewnątrz, z cienką szczęką zwisającą otwartą.",
+			"Namioty wewnątrz to pochyłe płachty skóry na drewnianych ramach. Skóra jest ceglastoczerwona u dołu, potem słomkowożółta z rzędem malowanych szpiców, a wzdłuż góry jaskrawozielona.",
+			"Obok jednej bramy leżą stos białych worków i dwa zielone słoje. Obok drugiej krótki słup ze stosu kości podtrzymuje okrągłą tarczę."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"Duże, zgarbione stworzenie, pół człowiek, pół węgorz, z błyszczącą niebieską skórą i ogromnym ogonem.",
+			"Jego głowa jest długa i tępa, wysunięta do przodu na grubej szyi, z małymi bursztynowymi oczami i szerokim pyskiem pełnym krzywych kłów.",
+			"Jego dolna szczęka i boki gardła są jaskrawoczerwone.",
+			"Wysoka czerwona płetwa biegnie od tyłu jego głowy w dół wygiętego grzbietu.",
+			"Ma szeroką, umięśnioną pierś jak człowiek, z jasnym brzuchem, czerwonymi przedramionami i czerwonymi dłońmi z pazurami. Jego stopy są płetwiaste, z kolorem magenty między palcami.",
+			"Jego ogon jest grubszy od nóg i dłuższy niż on jest wysoki. Wygina się za nim, z czerwoną płetwą na całej długości.",
+			{
+				"working=no": "Wróżbita garbi się nisko, z dłońmi blisko przed sobą.",
+				"working=Blue": "Cienkie płachty niebieskiego światła wirują wokół ciała i ogona wróżbity, a jego dłonie są wyciągnięte przed nim.",
+				"working=Red": "Dłonie wróżbity są uniesione i jarzą się czerwonym światłem. Cienkie płachty czerwonego światła wirują wokół jego ciała, a postrzępione, ciemnoczerwone kształty unoszą się w powietrzu nad nim."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"Krótki słup zrobiony z kości, z dużą rybią czaszką z przodu i jednym wielkim kolcem na górze.",
+			"Kolec to długi stożek z popękanej kości w kolorze kości słoniowej, osadzony w postrzępionym drewnianym kołnierzu i skierowany prosto w górę.",
+			"Tuż pod nim jest okrągła metalowa tarcza, a czaszka sterczy ze środka tarczy.",
+			"Czaszka jest gładka i kopulasta, z głębokimi, ciemnymi oczodołami, małym, tępym pyskiem i cienką szczęką, która zwisa otwarta.",
+			"Pod tarczą słup jest pokryty trzema grubymi, guzowatymi kawałkami kręgosłupa, jeden nad drugim. Każdy ma grubą, krótką kość wygiętą w górę po obu stronach i cienki, zakrzywiony kolec sterczący z tyłu.",
+			"Dół słupa to zwykła metalowa tuleja."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"Duże kamienne popiersie na piedestale stoi przed pełną ścianą z zaokrąglonym wierzchem.",
+			"Popiersie jest wyższe od swojego piedestału i wyrzeźbione z gładkiego szarego kamienia. Przedstawia postać w głębokim kapturze, z płaszczem zebranym w ciężkie fałdy poniżej.",
+			"Pod kapturem nie ma twarzy, tylko czerń i dwoje małych, skośnych pomarańczowych oczu.",
+			"Ściana za nim jest zbudowana z niebieskozielonych i czerwonobrązowych bloków, ze złotym obrzeżem wokół zakrzywionej góry.",
+			"Wysoko pośrodku ściany znajduje się duży złoty dysk z nitami wokół krawędzi. Na nim jest twarz potwora, z czterema wąskimi fioletowymi oczami i szerokim uśmiechem pełnym długich, spiczastych zębów. Tył ściany ma tę samą twarz.",
+			"Z murów po obu stronach zostały tylko kikuty, a postrzępione kawałki jasnoniebieskiego kamienia stoją wokół gołej ziemi z przodu."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"Dwa martwe lisy, smukłe i długonogie, leżą w odległości kilku kroków od siebie, a wokół nich są pułapki i broń.",
+			"Jeden leży na plecach, z czarnymi dłońmi uniesionymi ponad głowę. Jest ubrany na zielono jak liść, z czerwonobrązowym pasem, i ma jaskrawopomarańczową grzywę i niebieskie uszy.",
+			"Drugi leży twarzą w dół, w morskozielonej tunice we wzór liści. Ciemne, spiczaste kolce sterczą wokół jego głowy, a wąski pomarańczowo-biały pysk jest odwrócony na bok.",
+			"Obie mają długie, grube ogony w pomarańczowe i szare smugi, z białymi końcówkami.",
+			"Tuż przy pysku drugiego lisa leży otwarta stalowa pułapka, pierścień spiczastych zębów, a za pułapką stoją trzy grube, zaostrzone pale.",
+			"Blisko dłoni lisów leżą okrągła drewnianą tarcza z szerokim stalowym brzegiem i sierp z krótkim trzonkiem. Suche, rozwidlone gałązki sterczą z ziemi tu i tam."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"Dwie martwe żaby wielkości ludzi leżą blisko siebie wśród kamieni budowlanych i porzuconych narzędzi.",
+			"Jedna jest bardzo gruba, z gołym, jasnozielonym ciałem w ciężkich fałdach. Ma na sobie biało-bordową spódniczkę i sznurowane skórzane mankiety.",
+			"Czerwone oko jest otwarte z boku jej szerokiej głowy, a jedna ręka sięga ku dużemu drewnianemu młotowi.",
+			"Druga żaba jest szczuplejsza, ze spiczastym czerwonym grzebieniem i czerwonymi znaczeniami wokół oczu. Jest ubrana w białą tunikę z szerokim złotym kołnierzem i złotymi opaskami na ramionach, a jej ręce są wyciągnięte prosto na boki.",
+			"Obie mają niebieskie dłonie i długie, płaskie niebieskie stopy.",
+			"Po jednej stronie ciał leżą dwa równo ociosane szare bloki, jeden na drugim, a obok nich łopata. Po drugiej stronie trzeci blok stoi obok grubej, popękanej deski."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"Duży metalowy zbiornik stoi pionowo, z wygiętymi rurami wychodzącymi z niego i kłębami białej pary po obu stronach.",
+			"Zbiornik jest okrągły i gruby, w kolorze zakurzonego błękitu, z trzema ciężkimi mosiężnymi obręczami i gładką kopulastą pokrywą.",
+			"Z każdego boku gruba rura zagina się w dół do ziemi, z małym czerwonym kołem zaworu w połowie drogi. Silny strumień białej pary tryska na zewnątrz obok każdego koła i rozlewa się w gęsty obłok.",
+			"Trzecia rura zagina się w dół z przodu zbiornika do wierzchu niskiego, okrągłego palnika, a więcej pary unosi się tam, gdzie się spotykają.",
+			"Palnik jest z niebieskiego metalu u góry i z ciemnych, osmolonych desek u dołu, na postrzępionej mosiężnej blasze, z matowoczerwonym blaskiem wokół jego wierzchu.",
+			"Krótkie dysze sterczą dookoła niego i jarzą się pomarańczowo w środku."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"Wysoki kamienny posąg damy w długiej, szerokiej sukni, z głową nietoperza i skrzydłami zamiast dłoni.",
+			"Jej uszy są bardzo duże i sterczą prosto w górę. Poniżej nich twarz to sam pysk i usta, pomarszczone i bez widocznych oczu, a jej szczęki są otwarte i pokazują ostre kły.",
+			"Stoi bardzo prosto, z wąską talią, zaokrąglonymi, bufiastymi ramionami i dopasowaną górą z głębokim wycięciem w literę V.",
+			"Jej ramiona opadają na przód spódnicy i tam dłonie zamieniają się w skrzydła. Długie, kościste palce sięgają prawie do ziemi, a kamienna skóra między nimi pokrywa obie strony spódnicy.",
+			"Z tyłu spódnica zwisa warstwami długich, spiczastych pasów, aż do niskiej, okrągłej, nierównej podstawy.",
+			"Kamień jest niebieskoszary i drobno popękany. W zagłębieniach i wzdłuż brzegów skrzydeł jest ciemna czerwień, a duża jaskrawoczerwona plama znajduje się między jej ramionami."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"Duch jelenia, zrobiony z jaskrawoniebieskiego światła, stoi spokojnie z uniesioną głową.",
+			"Blask jest najsilniejszy wzdłuż jego zarysu, a wnętrze ciała jest łagodniejsze i ciemniejsze.",
+			"Rogi wyginają się na boki i rozwidlają ku górze w cienkie, ostre czubki, a ku końcom robią się czerwone.",
+			"Złota gwiazda świeci między nimi, w okrągłym, ciepłym blasku.",
+			"Twarz jelenia jest długa, koścista i cała popękana, z ciemnymi oczodołami i słabym czerwonym połyskiem w nich.",
+			"Kudłate futro można dostrzec wzdłuż szyi i piersi.",
+			"Jego nogi na dole robią się białe, a na ziemi pod nim jarzy się złote światło. Dookoła niego cienkie smugi jasnoniebieskiego światła unoszą się w powietrze, a wśród nich dryfują maleńkie złote i niebieskie punkciki."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ogromny niebieski ptak stoi nad swoimi jajami, w szerokim gnieździe na wierzchu jasnego głazu.",
+			"Jest po części krukiem, a po części smokiem, z postrzępionymi, ciemnoniebieskimi piórami, kolczastym grzebieniem i ciężkim, haczykowatym srebrnym dziobem.",
+			{
+				"working=no": "Głowa ptaka jest uniesiona, a dziób zamknięty, a jego małe, jaskrawoniebieskie oczy obserwują ziemię wokół niego.",
+				"working=yes": "Ptak kuli się nisko nad gniazdem z wyciągniętą szyją i szeroko otwartym dziobem w gniewnym krzyku, a jego małe oczy świecą jaskrawym błękitem."
+			},
+			"Jej skrzydła są z nagiej, skórzastej skóry, fioletowa wzdłuż ramienia i jasna niebieskoszara od spodu. Wyginają się na obie strony i zwisają poza brzeg gniazda.",
+			"Długi ogon ze spiczastych piór sterczy za nią.",
+			"Przed jej ciemnymi, szponiastymi stopami leżą trzy nakrapiane, jasnoturkusowe jaja.",
+			"Gniazdo to płytka misa z ubitych brązowych gałązek, z krzywymi korzeniami sterczącymi wokół jego brzegu.",
+			"Głaz pod nim jest węższy od gniazda. To biaława skała poplamiona żółcią i zielenią, z mniejszymi kamieniami u podstawy."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"Szczupły, rogaty lis w wytwornej morskozielonej zbroi stoi obok ciężkiego drewnianego wozu.",
+			"Jego twarz jest jaskrawopomarańczowa, z białą szczęką i jaskrawoniebieskimi oczami, a dwa długie morskozielone rogi wyginają się w górę i do tyłu od jego głowy.",
+			"Ma na sobie dopasowany napierśnik i szerokie naramienniki z błyszczącej morskiej zieleni, obrzeżone zwijaną miedzią, z płytkami w kształcie liści zwisającymi z ramion.",
+			"Poniżej brązowego pasa jego workowate morskozielone spodnie są połatane skórą i zebrane na kolanie, z wirującym czarno-złotym godłem na każdym udzie.",
+			"Jego ramiona są pokryte białym futrem, z długimi czarnymi dłońmi, a jego stopy są czarne i bose.",
+			"Wóz obok niego jest otwarty od góry, z czterema dużymi kołami opasanymi żelazem, grubymi, kwadratowymi słupkami narożnymi i zakrzywionymi drewnianymi burtami. Rampa z desek prowadzi w dół od jednego końca.",
+			"Jest pełen skrzyń, garnków i worków, z kilofem, łopatą i zwojem niebieskiego materiału.",
+			"Obok wozu stoi surowa ława z kłód, a na niej metalowy garnek."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"Smukła, rogata lisica stoi obok otwartego wozu pełnego garnków i worków.",
+			"Ma wąską pomarańczowo-białą twarz, ciemny nos i jaskrawoniebieskie oczy, a dwa długie niebieskoszare rogi wyginają się do tyłu od jej czoła.",
+			"Jej pomarańczowe włosy zwisają za nią w nakładających się, spiczastych kępach.",
+			"Ma na sobie jasnozieloną górę z liściastym naramiennikiem, czerwonobrązowy pas i obcisłe zielone legginsy ze wzorem ciemnych żyłek liści.",
+			"Jej ramiona są białe, ze spiczastymi kępkami na łokciach i długimi czarnymi dłońmi, a za nią jest gruby ogon w pomarańczowe i białe pasy.",
+			"Wóz to niska, otwarta skrzynia ze złotego drewna na czterech szprychowych kołach z żelaznymi obręczami, a głęboko zielony materiał zwisa wzdłuż każdego boku.",
+			"W środku są duże srebrzyste garnki, skrzynie, połatane worki i zwój niebieskiego materiału.",
+			"Z przodu sterczą dwie grube belki z kolczastym żelaznym łańcuchem zwisającym między nimi, a z tyłu jest przechylona klapa ze starych desek."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"Zgarbiona jaszczurka w szerokim słomkowym kapeluszu trzyma jarzącą się latarnię obok krytego wozu.",
+			"Kapelusz jest okrągły, z metalowym szpicem pośrodku, a pod nim widać tylko czubek jego długiego, haczykowatego brązowego pyska i jasną dolną szczękę.",
+			"Ma na sobie ciemnofioletową tunikę skrzyżowaną na piersi, z postrzępionymi szpicami na ramionach, i kudłatą rdzawą skórę na plecach. Jego spodnie są workowate, a buty wysokie i ciemne.",
+			"Jego ramiona i dłonie są owinięte szarymi bandażami, tak samo jak długi ogon, który sterczy za nim.",
+			"Latarnia daje ciepłe pomarańczowe światło.",
+			"Jego wóz jest wysoki i ma otwarte boki, na czterech pełnych drewnianych kołach z niebieskozielonymi metalowymi obręczami. Jaskrawofioletowy materiał jest naciągnięty na zakrzywione żebra jego dachu.",
+			"Skrzynie, garnki i worki są upchnięte w środku, a rampa z desek prowadzi w górę na jednym końcu.",
+			"Obok niego stoi mała ława z kłód z glinianym słojem na niej."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"Złoty jeleń z jarzącymi się rogami stoi z wysoko uniesioną głową.",
+			"Rogi są jasne, jaskrawożółte. Wyginają się szeroko na boki i rozgałęziają ku górze w długie, ostre czubki.",
+			"Gwiazda z czterema długimi ramionami świeci między nimi, z jasnym złotym blaskiem wokół.",
+			"Twarz jelenia jest ciemna i gładka, dymnoniebieska z drobnymi pęknięciami, z brązowymi znaczeniami wokół czoła i wąskimi, jaskrawoniebieskimi oczami.",
+			"Gruba, kędzierzawa biała grzywa pokrywa szyję i pierś.",
+			"Sierść jest ciepłozłota na silnym, szerokim ciele, a na nogach robi się brązowa, a ogon jest krótki i puszysty.",
+			"Złote światło jarzy się na ziemi pod jeleniem, a maleńkie żółte światełka unoszą się wokół niego. Szerokie, zakrzywione smugi żółtego światła krążą w powietrzu po obu stronach."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"Kamienny posąg jelenia z dużymi złotymi rogami, pochylającego głowę nad pustą misą na ogień, stoi na niskiej, okrągłej platformie.",
+			"Rogi są prawie tak wysokie jak reszta posągu. Są szerokie i poskręcane, i wyginają się w górę i na zewnątrz do haczykowatych końców.",
+			"Głowa jest mała, ze spiczastą złotą ozdobą na czole, a wokół szyi jest schodkowy złoty kołnierz.",
+			"Poniżej kołnierza nie ma ciała zwierzęcia, tylko pusty płaszcz z gładkiego niebieskozielonego kamienia, otwarty z przodu. Jego dwa brzegi wyginają się do przodu i w dół po obu stronach misy.",
+			"Misa jest szeroka i okrągła, a spiczaste, zakrzywione kamienie sterczą wokół jej brzegu.",
+			"Platforma wznosi się stopniami, wyrzeźbionymi w spirale i koła i pokrytymi plamami żółtozielonego mchu.",
+			"Na plecach płaszcza jest namalowane czarne drzewo, z gałęziami i korzeniami, które zwijają się w spirale."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Dwie martwe harpie leżą na plecach, stopa przy stopie, z białymi skrzydłami rozłożonymi na ziemi.",
+			"Są wysokie i bardzo szczupłe, pół człowiek, pół ptak. Zamiast ramion mają skrzydła, białe przy ramieniu i niebieskie na końcach, a ich długie czarne ptasie nogi kończą się szponiastymi niebieskoszarymi stopami.",
+			"Każda ma na sobie głęboki biały kaptur w kształcie ptasiego dzioba, a twarze w środku są jasnoniebieskie.",
+			"Ich ubrania to obcisłe fioletowe stroje obrzeżone złotem, pod jasnymi, rozpiętymi płaszczami, a jedna ma jaskrawoczerwony pas w poprzek piersi.",
+			"Po jednej ich stronie stoi drewniana skrzynia ze stalową ramą, a po drugiej duża beczka leży na boku.",
+			"Gołe gałązki sterczą z ziemi wokół nich."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Dwoje martwych ludzi w jaskrawożółtych płaszczach leży twarzą w dół, z kapturami na głowach.",
+			"Większy to szeroki mężczyzna z rękami wyciągniętymi na obie strony i gołymi dłońmi. Jego długi płaszcz ma brązowy skórzany pas i rozkłada się wokół jego nóg, nad ciemnymi spodniami i ciężkimi brązowymi butami.",
+			"Mniejsza osoba leży kilka kroków dalej z obiema rękami zgiętymi, w ciemnoszarej tunice na żółtym, z czarnymi rękawiczkami i butami.",
+			"Żadnej twarzy nie widać.",
+			"Kilof z ciemną stalową głowicą leży za kapturem mężczyzny, a puste drewniane wiadro z niebieskim pasem stoi przy jego stopach. Suche, jasne gałązki sterczą z ziemi wokół ciał."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"Olbrzymi, chory kret z przednią połową ciała wystającą z dziury w ziemi i z grzbietem rozciętym wzdłuż środka.",
+			"Dwie potężne łapy spoczywają po obu stronach dziury i kończą się kościstymi białymi dłońmi z bardzo długimi pazurami.",
+			"Skóra jest pomarszczona, niebieska i fioletowa, a jaskrawoczerwony strup pokrywa garb grzbietu.",
+			"Rana biegnie wzdłuż kręgosłupa od ramion do szyi. W jej wnętrzu dwa rzędy jasnych żeber spotykają się pośrodku, a wokół nich jest surowe czerwone mięso.",
+			"Głowa zwisa nisko. Jest spiczasta i pokryta czerwonymi plamami, z grupą błyszczących czarnych oczu różnej wielkości i krzywymi zębami wzdłuż szczęki.",
+			"Zamiast nosa ma pęk mięsistych różowych macek.",
+			"Reszta ciała jest niewidoczna w ciemnej dziurze, a wokół niej leży postrzępiony pierścień rozkopanej ziemi."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"Gruby, obrzmiały niebieski pień drzewa, rozszczepiony szeroko na górze.",
+			"Dwa wysokie, zwinięte płaty kory sterczą po obu stronach otworu, jeden wyższy od drugiego. Ich wnętrza to różowe, wyglądające na mokre mięso z postrzępionymi brzegami.",
+			"Między nimi pień jest pusty i czarny, a cienkie, martwe gałęzie sterczą z dziury.",
+			"Więcej gołych, ciemnych gałązek sterczy na obie strony, tuż pod płatami.",
+			"Pień jest krótki, z jaskrawoniebieską korą, pomarszczoną i skręconą, a z tyłu ma głęboki owalny otwór.",
+			"U dołu, zamiast zwykłych korzeni, kilka grubych, matowoniebieskich macek leży zwiniętych na ziemi, z zakręconymi końcami."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"Smukły, silny zielony koń z płetwą zamiast grzywy i długim ogonem ryby.",
+			"Jest ciemnomorskozielony wzdłuż grzbietu, jaskrawozielony na nogach, żółtozielony na piersi i kremowy pod brzuchem.",
+			"Twarz jest długa i wąska, z jasnymi oczami pod ciężkimi powiekami. Twardy żółty grzbiet biegnie od czoła do nosa, gdzie kończy się dziobem.",
+			"Wysoka, ciemna płetwa z falistym brzegiem stoi wzdłuż wygiętej szyi, a czarne pasy przecinają boki szyi poniżej niej.",
+			"Ciało i kopyta są końskie, ale za każdą tylną nogą zwisa postrzępiona płetwa.",
+			"Ogon jest gruby i kolczasty, i prawie tak długi jak reszta zwierzęcia. Wygina się na jedną stronę i kończy niebieską płetwą z dwoma czubkami."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"Gruby niebieski kocioł stoi na czterech długich mechanicznych nogach, pełen bulgoczącej zielonej cieczy.",
+			"Garnek jest cały powgniatany i podziurawiony, z grubym, szorstkim brzegiem.",
+			"Ciecz sięga prawie do góry. Jest mętna i jaskrawozielona, z pomarańczowymi smugami, a błyszczące zielone bąbelki unoszą się z niej.",
+			"Jasna, jarząca się zielona mgła rozchodzi się z garnka na wszystko w pobliżu, a w niej unoszą się krople zielonego światła.",
+			"Nogi rozchodzą się nisko spod garnka, unoszą się do kolana i opadają do wąskich czubków. Są pokryte zachodzącymi na siebie niebieskimi metalowymi płytami z krawędziami z brązu, z dużymi, jasnymi śrubami w stawach.",
+			"Między garnkiem a kolanem każda noga ma parę małych, jasnych kół wodnych, a zielona ciecz chlupie i kapie z niektórych z nich."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"Wysoka, smukła metalowa wieża z trzech części: okrągłej żelaznej podstawy, kopulastej złotej klatki na niej i cienkiej kolumny kończącej się szpicem.",
+			"Szpic to zwykły, ciemny stożek.",
+			"Pod nim kolumna jest z niebieskoszarego metalu, z trzema grubymi kołnierzami wokół, najszerszym na dole. Każdy kołnierz to para stalowych dysków z pierścieniem mosiężnych zębów między nimi.",
+			"Najniższy kołnierz spoczywa na klatce. Szeroki złoty pas biegnie wokół góry klatki, wycięty w kwadratowe wzory, a zakrzywione złote żebra schodzą z pasa do podstawy. W ciemnej przestrzeni między nimi jest maszyneria.",
+			"Podstawa to ciężki pierścień z czarnego żelaza wokół dołu żeber.",
+			"Cztery grube żelazne belki sterczą z niej na kształt krzyża, a ich wierzchy są oznaczone postrzępionymi, rdzawoczerwonymi liniami."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Dwie martwe jaszczurki w ciemnych ubraniach leżą blisko wysokiego czerwonego sztandaru.",
+			"Sztandar zwisa z grubego drewnianego słupa, na poprzeczce, która wygina się w górę na końcach, a ostre białe znaczenia biegną wzdłuż jego długości.",
+			"Jedna jaszczurka leży przed nim twarzą w dół, z czerwonobrązową skórą na ramionach. Szeroki, okrągły kapelusz ze stalowym szpicem zakrywa jej głowę.",
+			"Jej gruby ogon leży między nogami, a ogon i ramiona są owinięte szarym materiałem.",
+			"Druga jaszczurka leży na plecach z rozpostartymi ramionami, ubrana na ciemnofioletowo. Jej kościsty, złotobrązowy pysk wskazuje na niebo, a kapelusz leży odchylony na ziemi za jej głową.",
+			"Trzeci kapelusz leży sam z toporem w poprzek, a drugi topór leży blisko sztandaru. Jasne, rozwidlone gałązki sterczą z ziemi wokół nich."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"Przednia połowa małego drewnianego statku leży na wierzchu głazu, z dziobem przechylonym w powietrze.",
+			"Kadłub jest z brązowych desek z ciężkimi, ciemnymi relingami, a pętle łańcucha zwisają wzdłuż jego boków.",
+			"Długi drąg wskazuje w górę od czubka dziobu. Na drugim, niższym końcu kadłub kończy się rzędem połamanych desek.",
+			"Maszt stoi na tym złamanym końcu, pochylony do tyłu, z poprzeczką blisko wierzchu i podartym żaglem zwisającym z niej.",
+			"Żagiel jest jaskrawopomarańczowoczerwony i rozdarty na długie pasy po bokach. Jest na nim namalowana gniewna złota maska, ze szparami zamiast oczu, rogami i ostrymi policzkami.",
+			"Na ziemi pod uniesionym dziobem leży kolejny złamany kawałek kadłuba, przewrócony na bok, tak że widać jego pusty środek, z brakującymi deskami.",
+			"Szare skały leżą wokół głazu, a jeden ostry kamień sterczy przez pokład."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"Gruby, krótki biały robak z ogromnym pyskiem pełnym zębów sterczy prosto z ziemi.",
+			"Widać tylko głowę i trochę szyi. Głowa jest tępa, a skóra luźna i pomarszczona, i rozchodzi się w fałdy u dołu.",
+			"Nie ma oczu ani nosa.",
+			"Głowa jest odchylona do tyłu, z jednym szerokim pyskiem na wierzchu. Powyżej jest rząd długich zębów w kolorze kości słoniowej w szerokim pasie mokrych czerwonych dziąseł, a poniżej ciężka warga, która opada w dół w kącikach.",
+			"Od tyłu robak jest gładkim, jasnym, zaokrąglonym garbem.",
+			"Dookoła niego jest podniesiony pierścień brązowej ziemi i połamanych kamieni, z postrzępionymi brzegami."
+		]
+	},
+	"Mole": {
+		"text": [
+			"Olbrzymi niebieski kret z przednią połową ciała wystającą z dziury w ziemi.",
+			"Dwie duże łapy spoczywają po obu stronach dziury, niebieskie przy ramieniu i jasne od łokcia w dół.",
+			"Dłonie są białe i kościste, z bardzo długimi, zakrzywionymi pazurami rozpostartymi na ziemi.",
+			"Między łapami jest garbaty grzbiet, pokryty grubą skórą z głębokimi, pomarszczonymi fałdami biegnącymi wokół ciała.",
+			"Głowa jest mała jak na jego rozmiar i zwisa nisko. Zwęża się w długi, goły, różowobeżowy pysk z ciemnym, mokrym nosem, a czerwona paszcza pod spodem jest otwarta. Nie widać oczu.",
+			"Reszta ciała jest niewidoczna w ciemnej dziurze, a wokół niej leży postrzępiony pierścień brązowej ziemi i kamieni."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"Gruby, czterościenny filar z turkusowego kamienia z ostrym szczytem stoi w kopcu brązowej skały.",
+			"Szczyt to wysoka, gładka, jasna piramida.",
+			"Poniżej niego każdy bok filaru ma wysoki, zagłębiony panel ze spiczastym wierzchem.",
+			"W każdym panelu jaskrawoniebieski znak jarzy się tak samo: dwa połączone pierścienie nad kształtem liścia skierowanym w dół.",
+			"Rząd małych ciemnych znaków biegnie pod tym znakiem.",
+			"Filar lekko rozszerza się ku dołowi, gdzie brązowa skała leży wokół niego w ciężkich, pofałdowanych warstwach, z odrobiną zieleni w zagłębieniach.",
+			"Kilka połamanych płyt leży wokół podstawy."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"Grupa starych maszyn, wysoki zbiornik i gruby kocioł połączone rurą, z trzema ogromnymi kwiatami rosnącymi na wierzchu.",
+			"Zbiornik stoi pionowo, z niebieskiego metalu z mosiężnymi obręczami, a jeden z kwiatów rośnie na jego wierzchu.",
+			"Kocioł leży na boku na krótkich metalowych podporach, a pozostałe dwa kwiaty rosną na jego wierzchu, po jednym na każdym końcu.",
+			"Środek kotła jest pokryty złotem, ukształtowanym po każdej stronie w uśmiechniętą twarz żaby z jaskrawoturkusowymi oczami.",
+			"Kwiaty są prawie tak duże jak zbiornik. Ich zwisające płatki są jasnofioletowe, na końcach ciemnoniebieskie, z okrągłymi czerwonymi i turkusowymi plamami.",
+			"Pośrodku każdego kwiatu są szeroko otwarte szczęki z krzywymi żółtymi kłami, a obok szczęk wyginają się długie, cienkie czułki, kończące się płaskimi, jarzącymi się turkusowymi końcówkami.",
+			"Przed zbiornikiem górne połowy dwóch zębatych kół sterczą z metalowych podstaw. Za maszynami są beczka jaskrawoniebieskiej wody, dwie okrągłe kolby i kilka skrzyń."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"Gruby, nagi pień drzewa pochyla się mocno na jedną stronę, na dole bursztynowy i czerwonobrązowy, z białymi gałęziami.",
+			"Pień jest gładki, z jednej strony jaskrawobursztynowy, a z drugiej głęboko czerwonobrązowy, z falistym usłojeniem.",
+			"Drzewo zakrzywia się w miarę wznoszenia, a w miejscu zagięcia druga, mniejsza gałąź wyrasta w drugą stronę, tak że drzewo ma kształt krzywego Y.",
+			"W połowie każdej gałęzi drewno zamienia się w biały kamień. Stamtąd gałązki są krótkie, ostre i rozwidlone, bez ani jednego liścia.",
+			"Biel schodzi w dół w bursztyn postrzępionymi smugami.",
+			"U dołu grube, spiczaste korzenie rozchodzą się na wszystkie strony, a trzy cienkie, martwe szare gałązki stoją w ziemi wokół nich."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"Czworonożna bestia zbudowana z drewnianych tyczek i kości, z długą czaszką z przodu i ogonem z kręgosłupa z tyłu.",
+			"Czaszka jest wąska i jasna, ze skośnymi, pustymi oczodołami i cienką dolną szczęką zwisającą otwartą. Wystaje do przodu i w dół ze środka okrągłej, szarej metalowej tarczy.",
+			"Tarcza jest przymocowana do środka drewnianej poprzeczki, z ostrym kościanym kolcem na każdym końcu.",
+			"Nogi to tyczki, po dwie na każdym końcu poprzeczki, skrzyżowane blisko góry i rozstawione u dołu.",
+			"Tyczki kończą się u góry wysokimi, popękanymi kościanymi kolcami, które sterczą po obu stronach czaszki.",
+			"Kręgosłup zaczyna się za tarczą, wygina się łukiem i zakręca w dół ku ziemi. Jego kości wiszą jedna za drugą z odstępami między nimi, a z każdej sterczy cienki, zakrzywiony kolec."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"Olbrzymie wiertło pochylone do przodu z czubkiem w ziemi i tylnym końcem spoczywającym na niskiej drewnianej ramie.",
+			"Przód wiertła to duży stożek z niebieskoszarej stali. Ostre żebra biegną w górę po jego bokach od czubka i wyginają się na zewnątrz na szerokim końcu. Metal jest porysowany i pokryty plamami rdzy.",
+			"Za stożkiem jest maszyneria, która go obraca: gruby bęben ze stalowymi obręczami, pierścień zębów z mosiężnymi krawędziami wokół środka i ciemna żelazna nasadka na końcu.",
+			"Rama to dwa grube, kwadratowe słupy połączone jedną ciężką poprzeczną belką, wszystko ze złotego drewna. Słupy mają grube żelazne kołnierze, a na końcach drewna jest wyrzeźbiony okrągły wzór.",
+			"Ciemne skały leżą wokół podstawy słupów, a za nimi na ziemi leży kilof."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"Wysoki, kwadratowy drewniany warsztat bez dachu, z ogniem wznoszącym się z góry i dużym kotłem leżącym na ziemi obok.",
+			"Trzy duże koła stoją pionowo w rzędzie wewnątrz otwartej góry i sterczą ponad ścianami. Mają mosiężne zęby i szprychy.",
+			"Wysoki słup pomarańczowego płomienia wznosi się spomiędzy nich, ze złotymi iskrami i cienką smugą szarego dymu.",
+			"Ściany są z żółtych desek z pasem zieleni u dołu, w ciężkiej ramie z ciemnego żelaza, a cały budynek stoi na krótkich, grubych słupach.",
+			"Z przodu czerwone drzwi z czarnymi pasami prowadzą na przechyloną drewnianą werandę, a mała drabina jest krzywo oparta o brzeg werandy.",
+			"Kocioł leży na boku. Ma zaokrąglony niebieski przód z jarzącymi się szczelinami i uśmiechniętą złotą twarz żaby po każdej stronie.",
+			"Jedna rura biegnie od góry kotła do ściany warsztatu, a złamany kawałek drugiej leży na ziemi przed nią."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"Jedna duża drewniana skrzynia, przechylona na ziemi, z dwoma słojami tuż obok niej.",
+			"Skrzynia to sześcian z pomarańczowobrązowych desek w grubej ramie z wyszczerbionego niebieskoszarego metalu.",
+			"Oba słoje są niskie i okrągłe, oliwkowozielone z pasem turkusu wokół środka, a ich szerokie otwory są otwarte.",
+			"Jeden stoi pionowo, a drugi opiera się o skrzynię."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"Schludny stos ładunku wokół trzech dużych skrzyń, dwóch na ziemi i jednej na nich.",
+			"Skrzynie są z pomarańczowobrązowych desek w grubych ramach z wyszczerbionego niebieskoszarego metalu, a drewniany młot leży na jednej z dwóch dolnych.",
+			"Z przodu stoją otwarty brązowy worek i okrągły zielony słój z turkusowym pasem, a drugi słój tego samego rodzaju stoi z tyłu.",
+			"Z boku są gruba beczka z dwiema ciemnoniebieskimi obręczami i mały stos płaskich białych worków, zaszytych grubymi brązowymi ściegami i połatanych żółtym."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"Duży, nieporządny stos ładunku: skrzynie, beczki, słoje i worki.",
+			"Pośrodku duże skrzynie są ułożone po dwie na wysokość. Są z pomarańczowobrązowych desek w grubych ramach z wyszczerbionego niebieskoszarego metalu, a drewniany młot leży na jednej z nich.",
+			"Przed stosem dwie mniejsze skrzynie leżą przewrócone na krawędzie.",
+			"Puste drewniane pudło bez wieka stoi trochę dalej z boku.",
+			"Wokół stosu są dwie grube beczki z ciemnoniebieskimi obręczami, okrągłe zielone słoje z turkusowymi pasami, otwarty brązowy worek i mała drewniana kadź. Jest tam też stos płaskich białych worków, zaszytych grubymi ściegami i połatanych żółtym."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"Ogromna rybia czaszka zamontowana na dwóch skrzyżowanych drewnianych tyczkach, z ostrymi kościanymi kolcami sterczącymi na wszystkie strony.",
+			"Czaszka jest kopulasta i w kolorze kości słoniowej, z okrągłymi czarnymi oczodołami i cienką szczęką zwisającą szeroko otwartą. Otacza ją pierścień z wyszczerbionego szarego metalu.",
+			"Tyczki krzyżują się pod brodą, gdzie metalowe opaski trzymają je razem.",
+			"Każdy ich koniec jest zakończony kością. Dwa kolce spoczywają na ziemi, a dwa kolejne sterczą w górę po obu stronach czaszki.",
+			"Poprzeczka za czaszką kończy się kolejnym kolcem po lewej i po prawej stronie.",
+			"Z tyłu ciężka kolumna z rybiego kręgosłupa zwisa z metalowego pierścienia aż do ziemi. Każdy jej człon ma grubą, krótką kość po obu stronach i cienki, zakrzywiony kolec sterczący z tyłu."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"Szeroki stos szarobrązowych głazów, z jedną ogromną płytą skalną wznoszącą się z niego i pierścieniem kamiennych kolców wokół brzegu.",
+			"Płyta pochyla się na jedną stronę i kończy ostrym czubkiem.",
+			"Zaokrąglone głazy są upakowane wokół jej podstawy.",
+			"Kolce wokół brzegu mają różną wysokość, od krótkich kikutów po kilka wysokich i smukłych.",
+			"Między głazami skała pod spodem jest pomarszczona i pofałdowana, a kilka cienkich pęknięć w niej jarzy się czerwonopomarańczowo.",
+			"Nigdzie nie widać żadnych kości."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"Szerokie, płytkie zagłębienie w ciemnej skale z rozrzuconymi po nim kośćmi i pierścieniem postrzępionych kamiennych kolców wokół brzegu.",
+			"Najwyższe kolce stoją na rogach, a pozostałe są krótkie, tępe i nierówne.",
+			"Skała wewnątrz pierścienia jest szarobrązowa i głęboko pomarszczona, z krótkimi pęknięciami, które jarzą się czerwonopomarańczowo.",
+			"Na jednym zboczu zagłębienia leży duża, jasna czaszka, z ciężkim czołem, głębokimi oczodołami i pyskiem pełnym długich, zakrzywionych kłów.",
+			"Luźne kości nóg leżą wokół niej. Niektóre mają guzowate końce, a niektóre zwężają się do haczykowatych czubków."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"Szkielet olbrzymiego skorpiona leży na brzuchu w szerokim zagłębieniu w ciemnej skale.",
+			"Gruby kręgosłup leży w poprzek środka zagłębienia.",
+			"Na jednym końcu przechodzi w długi ogon, który zwisa przez krawędź, z zakrzywionym białym kolcem na każdym stawie.",
+			"Na drugim końcu nie ma całej czaszki, tylko pusty, zakrzywiony kawałek kości z dużymi kłami wokół niego.",
+			"Przegubowe nogi rozchodzą się po obu stronach kręgosłupa, a niektóre z nich kończą się dużymi, zakrzywionymi kościanymi ostrzami skierowanymi na zewnątrz.",
+			"Skała pod kośćmi jest szarobrązowa i pomarszczona, z pęknięciami, które jarzą się czerwonopomarańczowo. Pierścień kamiennych kolców stoi wokół zagłębienia, a najwyższe są na rogach."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"Okrągły dół w podłodze małego zrujnowanego budynku, z jego ogromną pokrywą przesuniętą w połowie na bok.",
+			"Dół ma gruby brzeg z jasnych kamiennych bloków, z wytartym złotym stopniem wokół niego.",
+			"Pokrywa to ciężki złoty dysk z nitami wokół krawędzi. Jest na nim twarz potwora, z czterema skośnymi fioletowymi oczami i ogromnym uśmiechem pełnym postrzępionych zębów.",
+			"W szczelinie obok pokrywy dół jest pełen splątanych pasm jaskrawego fioletu i magenty.",
+			"Część okrągłej ściany stoi wokół dołu, z filarami zwieńczonymi miedzią i spiczastymi oknami w miedzianych ramach.",
+			"Omszałe kawałki zniszczonej kopuły wznoszą się od góry ściany i wyginają do wewnątrz.",
+			"Przód jest szeroko otwarty, z połamanymi blokami leżącymi na ziemi, a z tyłu gruby brązowy korzeń wygina się nad ścianą."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"Szeroki stos szarobrązowych głazów, z jedną ogromną płytą skalną wznoszącą się z niego i pierścieniem kamiennych kolców wokół brzegu.",
+			"Płyta pochyla się na jedną stronę i kończy ostrym czubkiem.",
+			"Zaokrąglone głazy są upakowane wokół jej podstawy.",
+			"Kolce wokół brzegu mają różną wysokość, od krótkich kikutów po kilka wysokich i smukłych.",
+			"Między głazami skała pod spodem jest pomarszczona i pofałdowana, a kilka cienkich pęknięć w niej jarzy się czerwonopomarańczowo.",
+			"Nigdzie nie widać żadnych kości."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"Szerokie, płytkie zagłębienie w ciemnej skale z rozrzuconymi po nim kośćmi i pierścieniem postrzępionych kamiennych kolców wokół brzegu.",
+			"Najwyższe kolce stoją na rogach, a pozostałe są krótkie, tępe i nierówne.",
+			"Skała wewnątrz pierścienia jest szarobrązowa i głęboko pomarszczona, z krótkimi pęknięciami, które jarzą się czerwonopomarańczowo.",
+			"Na jednym zboczu zagłębienia leży duża, jasna czaszka, z ciężkim czołem, głębokimi oczodołami i pyskiem pełnym długich, zakrzywionych kłów.",
+			"Luźne kości nóg leżą wokół niej. Niektóre mają guzowate końce, a niektóre zwężają się do haczykowatych czubków."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"Szkielet olbrzymiego węża leży częściowo zakopany w szerokim zagłębieniu w ciemnej skale, tak że widać tylko głowę, kawałek szyi i koniec ogona.",
+			"Czaszka leży po jednej stronie zagłębienia, odchylona do tyłu z szeroko otwartymi szczękami. Ma długie, zakrzywione kły, głęboki, okrągły oczodół i grzebień kościstych kolców z tyłu.",
+			"Obok czaszki krótki kawałek szyi z zakrzywionymi żebrami wychodzi ze skały i wchodzi z powrotem.",
+			"Po drugiej stronie zagłębienia reszta ciała wznosi się jednym wysokim łukiem kręgosłupa, z wysokim, tępym kolcem na każdej kości.",
+			"Kości robią się mniejsze ku końcowi, a czubek ogona zwija się pod łukiem.",
+			"Skała wokół kości jest szarobrązowa i pomarszczona, z pęknięciami, które jarzą się czerwonopomarańczowo, a wokół brzegu stoi pierścień postrzępionych kamiennych kolców."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"Szeroki stos szarobrązowych głazów, z jedną ogromną płytą skalną wznoszącą się z niego i pierścieniem kamiennych kolców wokół brzegu.",
+			"Płyta pochyla się na jedną stronę i kończy ostrym czubkiem.",
+			"Zaokrąglone głazy są upakowane wokół jej podstawy.",
+			"Kolce wokół brzegu mają różną wysokość, od krótkich kikutów po kilka wysokich i smukłych.",
+			"Między głazami skała pod spodem jest pomarszczona i pofałdowana, a kilka cienkich pęknięć w niej jarzy się czerwonopomarańczowo.",
+			"Nigdzie nie widać żadnych kości."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"Szerokie, płytkie zagłębienie w ciemnej skale z rozrzuconymi po nim kośćmi i pierścieniem postrzępionych kamiennych kolców wokół brzegu.",
+			"Najwyższe kolce stoją na rogach, a pozostałe są krótkie, tępe i nierówne.",
+			"Skała wewnątrz pierścienia jest szarobrązowa i głęboko pomarszczona, z krótkimi pęknięciami, które jarzą się czerwonopomarańczowo.",
+			"Na jednym zboczu zagłębienia leży duża, jasna czaszka, z ciężkim czołem, głębokimi oczodołami i pyskiem pełnym długich, zakrzywionych kłów.",
+			"Luźne kości nóg leżą wokół niej. Niektóre mają guzowate końce, a niektóre zwężają się do haczykowatych czubków."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"Szkielet olbrzymiego pająka leży na plecach z nogami w powietrzu, w szerokim zagłębieniu w ciemnej skale.",
+			"Na jednym końcu brzuch to długa, otwarta klatka żeber, z jasnymi żebrami wygiętymi ku górze i rzędem tępych kolców pod spodem.",
+			"Cztery długie, przegubowe nogi wznoszą się ze środka ciała. Zginają się w kolanach i kończą ciężkimi, haczykowatymi pazurami, które zwisają nad żebrami.",
+			"Na drugim końcu jest mała, wąska głowa, z cienkimi kolcami na niej i długą parą spiczastych szczęk.",
+			"Skała wokół kości jest szarobrązowa i pomarszczona, z krótkimi pęknięciami, które jarzą się czerwonopomarańczowo. Pierścień postrzępionych kamiennych kolców stoi wokół zagłębienia, a najwyższe są na rogach."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"Mała, ciemna kuźnia z czarnego kamienia i złota, w dwóch częściach: niski budynek z zaokrąglonym dachem i wieża z wysokim kominem dołączona do jego boku.",
+			"Dach budynku jest pokryty zachodzącymi na siebie, spiczastymi czarnymi płytami. W jego przód wbudowana jest żelazna krata z pięcioma szczelinami, a przez nie widać jaskrawopomarańczowy ogień.",
+			"Pod kratą, w przedniej ścianie, ciężki złoty łuk obramowuje krótki ciąg kamiennych schodów, które prowadzą w górę do drugiej jarzącej się kraty.",
+			"Wieża ma wysokie, cienkie pasy jarzącej się pomarańczy biegnące w dół. Jej komin jest głęboko czerwony, zwęża się ku górze i kończy szerokim złotym brzegiem.",
+			"Gruba czarna rura wychodzi z wieży, biegnie wzdłuż wierzchu zaokrąglonego dachu i zagina się w dół na dalekim końcu.",
+			"Żelazne kowadło stoi na ziemi przy wieży.",
+			"Jasnoniebieskie, upiorne światło unosi się wokół kuźni. Wznosi się smugami za dachem i obok kowadła, a w łuku wisi jako niebieska mgła."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"Wysoki, stromy stożek brązowej ziemi, pełen okrągłych dziur.",
+			"Jego boki są głęboko żłobione od góry do dołu.",
+			"Szczyt kończy się grupą małych, postrzępionych wierzchołków, a niżej węższe wierzchołki stoją przy bokach na różnych wysokościach.",
+			"Dziury są czarne i biegną dookoła, małe blisko góry i szersze ku dołowi.",
+			"Wokół podstawy leży pierścień wykopanej, czerwonobrązowej ziemi i kamieni, z postrzępionym brzegiem. Nie widać żadnych owadów."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"Gruby, brodawkowaty zielony potwór, pół ślimak, pół ropucha, wyłania się z małej kałuży jarzącego się śluzu z pierścieniem szarych głazów wokół niej.",
+			"Skóra potwora zwisa w grubych, mokrych fałdach, oliwkowozielona po bokach i kremowa na gardle i brzuchu.",
+			"Jego pysk jest szeroko otwarty, z małymi kłami u góry i dolną szczęką pełną długich, ciemnoniebieskich kolców sterczących na zewnątrz.",
+			"Dwa długie, ciemne czułki z okrągłymi gałkami na końcach poruszają się nad jego wypukłymi oczami.",
+			"Postrzępiona, kolczasta, jaskrawoniebieska płetwa biegnie wzdłuż jego grzbietu.",
+			"Kałuża jest jaskrawożółtozielona, a jej światło i opary unoszą się nad potworem i skałami.",
+			"Jeden z głazów to wysoka, spiczasta płyta, która stoi wysoko za potworem, a liściaste zielone rośliny rosną po zewnętrznej stronie pierścienia."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Sześć grobów blisko siebie, w dwóch rzędach po trzy, na płatach omszałego, popękanego bruku.",
+			"Każdy jest przykryty długą białą płytą, popękaną w poprzek na pasy, z nagrobkiem na jednym końcu.",
+			"Pięć nagrobków jest niskich i zaokrąglonych u góry, z niebieskozielonego kamienia, z ciemnym, pustym, zagłębionym panelem z przodu. Jeden z nich jest przechylony.",
+			"Szósty, pośrodku tylnego rzędu, jest znacznie wyższy. Ma kształt wąskich drzwi z małym spiczastym dachem, a obok niego stoją dwa zielone słoje.",
+			"Wiązka niebieskich kwiatów leży na jednej z płyt, a okrągła drewniana tarcza z metalowym brzegiem opiera się o inną.",
+			"Przy trzecim grobie miecz jest wbity w ziemię obok ogromnej, żółtawej czaszki."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"Duża żelazna klatka z jedną stroną rozerwaną, a wokół niej leżą dwa ciała i stosy kości.",
+			"Klatka to skrzynia nieco dłuższa niż szeroka, dość duża na niedźwiedzia, zbudowana z grubych niebieskoszarych belek z tępym kolcem na każdym rogu. Długie belki są powyginane.",
+			"Cała jedna długa strona jest otwarta, a brama leży płasko na ziemi przed nią, ciężka krata z prętów ze spiczastymi końcami.",
+			"Ciała leżą po obu stronach bramy, twarzą w dół, z rękami wyciągniętymi na boki.",
+			"Jedno jest ubrane w żółty płaszcz z kapturem i buty, a topór leży blisko jednej dłoni.",
+			"Drugie to jaszczurka w ciemnych ubraniach, z kudłatą rdzawą skórą na ramionach, szerokim, okrągłym słomkowym kapeluszem na głowie i długim, obandażowanym ogonem.",
+			"Blisko głowy jaszczurki, wśród dużych, jasnych kości, są czaszka, okrągła drewniana tarcza i miecz wbity pionowo w ziemię."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"Biały jeleń z jarzącymi się zielonymi rogami stoi spokojnie z wysoko uniesioną głową.",
+			"Rogi wyginają się szeroko na boki, a potem dzielą się na smukłe, pionowe czubki. Są jasnozielone przy głowie i jaskrawozielone ku końcom.",
+			"Chmura zielonego światła otacza je, a złota, czteroramienna gwiazda świeci pośrodku.",
+			"Twarz jelenia jest długa, wąska i srebrna, a jego oczy są jaskrawozielone, bez źrenic.",
+			"Futro na jego szyi i piersi jest gęste i kędzierzawe, z niebieskoszarymi cieniami.",
+			"Ciało jest krzepkie i czysto białe, z małą kępką zamiast ogona, a nogi robią się szare od kolana w dół.",
+			"Bursztynowe światło jarzy się na ziemi pod jeleniem, a małe złote iskry unoszą się w powietrzu. Zakrzywiona smuga żółtego światła krąży wokół niego."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"Ogromna czaszka potwora unosi się w powietrzu pośrodku wielkiego ognia, a jej dolna szczęka zwisa osobno pod nią.",
+			"Kość jest niebieska i fioletowa, pomarszczona i podziurawiona, z jarzącymi się pomarańczowymi brzegami.",
+			"Wierzch czaszki to długa, gładka kopuła, która wygina się do tyłu i rozszerza ku tyłowi.",
+			"Nisko na twarzy są dwa małe, skośne, jarzące się pomarańczowe oczy, blisko siebie, w gniewnym spojrzeniu.",
+			"Po obu ich stronach ciężka kość policzkowa wygina się do tyłu do haczykowatego końca.",
+			"Dolna szczęka nie jest w ogóle połączona z resztą. Ma kształt litery V, z dwoma wysokimi kłami z przodu i kilkoma krótszymi zębami za nimi.",
+			"Ogień wydobywa się przez każde zagłębienie w kości i wznosi się wysoko za czaszką. Jest jaskrawożółty pośrodku, potem pomarańczowy, a na brzegach postrzępiony czerwony, i oświetla ziemię poniżej."
+		]
+	}
+}

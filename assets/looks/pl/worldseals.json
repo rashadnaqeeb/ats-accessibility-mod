@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w jaskrawozielonym kolorze, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w jaskrawozielonym kolorze, unosząca się pionowo nad chmurami."
+			},
+			"Lewa połowa runy to gruby półksiężyc o postrzępionych brzegach, otwarty w prawo.",
+			"Półksiężyc ma tępy szczyt u góry, a jego dolny koniec zwęża się ku prawej.",
+			"Z górnej części półksiężyca wysuwa się ramię w prawo i po drodze lekko opada.",
+			"Na końcu ramię jest zagięte w górę w cienki, zakrzywiony hak.",
+			"Mały, osobny romb unosi się pod ramieniem, na prawo od dolnego końca półksiężyca.",
+			"Zielone światło świeci wokół runy.",
+			"Magiczny krąg z cienkich zielonych linii stoi za runą.",
+			"Małe zielone iskry unoszą się wokół niej, a słaba, blada zielona wiązka światła wznosi się z runy prosto w górę."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w jasnym cyjanowym kolorze, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w jasnym cyjanowym kolorze, unosząca się pionowo nad chmurami."
+			},
+			"Runa ma szeroki, nierówny kształt z zakrzywionymi szpicami wokół brzegu.",
+			"Po lewej stronie duży hak jest zagięty w dół u góry, mniejszy wystaje pod nim, a szeroki szpic wystaje u dołu.",
+			"Po prawej gruba ręka kończy się dwoma szpicami zagiętymi w dół.",
+			"Duże, okrągłe wcięcie jest wycięte w dolnej prawej stronie.",
+			"Pod wcięciem runa kończy się ostrym narożnikiem u dołu i długim szpicem w prawo.",
+			"Poświata wokół niej jest głęboko niebieska.",
+			"Magiczny krąg z cienkich niebieskich linii stoi za runą."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w jaskrawoniebieskim kolorze w kształcie grubego, przerwanego pierścienia, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w jaskrawoniebieskim kolorze w kształcie grubego, przerwanego pierścienia, unosząca się pionowo nad chmurami."
+			},
+			"Zewnętrzna strona pierścienia ma pięć narożników, a większość z nich wystaje w ostre szpice.",
+			"Pierścień jest otwarty po prawej, gdzie jego dwa końce zwężają się do cienkich szpiców i prawie się stykają.",
+			"Przestrzeń pośrodku ma nierówny brzeg i jest wypełniona fioletowym światłem.",
+			"Runa jest cyjanowa u góry, a w najniższym punkcie przechodzi ku fioletowi, a poświata wokół niej jest purpurowa.",
+			"Magiczny krąg z cienkich niebieskich linii stoi za runą."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w jaskrawoczerwonym kolorze w kształcie kielicha z dwoma uniesionymi ramionami, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w jaskrawoczerwonym kolorze w kształcie kielicha z dwoma uniesionymi ramionami, unosząca się pionowo nad chmurami."
+			},
+			"Kielich jest szeroki i ciężki, z ostrymi szpicami po zewnętrznej stronie.",
+			"Lewe ramię kończy się zakrzywionym rogiem, a prawe szerokim, spiczastym ostrzem.",
+			"Trzy małe kropki unoszą się w przestrzeni między ramionami, a osobny, spiczasty element leży w prawym dolnym rogu kielicha.",
+			"Róg i ostrze są pełne, czerwone, a kielich jest przezroczysty, z jaskrawoczerwonymi konturami.",
+			"Przygaszona czerwona mgiełka otacza runę.",
+			"Magiczny krąg z cienkich czerwonych linii stoi za runą."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w jasnym kolorze magenta w kształcie grubego łuku z dwoma rogami, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w jasnym kolorze magenta w kształcie grubego łuku z dwoma rogami, unosząca się pionowo nad chmurami."
+			},
+			"Rogi są ostre i skierowane prosto w górę, po jednym z każdej strony łuku, a lewy jest wyższy.",
+			"Lewa noga łuku jest długa, z szeroką, spiczastą stopą. Prawa noga jest krótka i zwęża się do szpica.",
+			"W przestrzeni pod łukiem unosi się osobny zwój, cienki u góry, a gruby i okrągły u dołu.",
+			"Wzdłuż brzegów runa ma drugi, słabszy kontur, a poświata wokół niej jest głęboka niebieskofioletowa.",
+			"Magiczny krąg z cienkich purpurowych linii stoi za runą."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w srebrzystobiałym kolorze w kształcie nierównego serca, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w srebrzystobiałym kolorze w kształcie nierównego serca, unosząca się pionowo nad chmurami."
+			},
+			"Serce to gruba wstęga, zakończona szpicem u dołu i otwarta u góry.",
+			"Jego dwa górne narożniki wystają w ostre szpice, a prawy jest wyższy niż lewy.",
+			"Od tych narożników końce wstęgi zakręcają do środka, zwężają się do długich, cienkich szpiców i pochylają się ku sobie, z małą szczeliną między nimi.",
+			"Poświata wokół runy jest w intensywnym karmazynoworóżowym kolorze i jest najjaśniejsza wewnątrz serca.",
+			"Magiczny krąg z cienkich bladoróżowych linii stoi za runą."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w jaskrawożółtym kolorze w kształcie grubego łuku, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w jaskrawożółtym kolorze w kształcie grubego łuku, unosząca się pionowo nad chmurami."
+			},
+			"Duże, ostre szpice wystają wzdłuż góry i prawej strony łuku.",
+			"Lewa noga jest cienka i postrzępiona i kończy się szpicem.",
+			"Prawa noga jest szeroka i zaokrąglona i zakrzywia się do ostrego czubka w prawym dolnym rogu.",
+			"Mały, osobny element z trzema narożnikami unosi się w lewym górnym rogu.",
+			"Powietrze wokół runy świeci na pomarańczowo i ciemnoczerwono.",
+			"Magiczny krąg z cienkich złotych linii stoi za runą."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Ogromna runa w jaskrawobiałym kolorze w kształcie bramy, unosząca się pionowo nad czarną, sześciokątną ramą z cienkimi złotobrązowymi obrzeżami, z widocznym wewnątrz lądem.",
+				"fog=yes": "Ogromna runa w jaskrawobiałym kolorze w kształcie bramy, unosząca się pionowo nad chmurami."
+			},
+			"Runa ma dwie długie nogi, z których każda zwęża się u dołu do ostrego szpica.",
+			"Gruba belka łączy je u góry i lekko zwisa pośrodku.",
+			"Końce belki wystają poza nogi i zaginają się w górę w rogi, a prawy jest wyższy i grubszy niż lewy.",
+			"Runa ma blade niebieskie brzegi, a otacza ją niebieskozielona poświata.",
+			"Magiczny krąg z cienkich szarobiałych linii stoi za runą."
+		]
+	}
+}

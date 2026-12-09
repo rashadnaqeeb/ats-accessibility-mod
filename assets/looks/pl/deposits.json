@@ -1,0 +1,372 @@
+{
+	"Marsh Infinite Node Grain 1": {
+		"text": [
+			"Pojedyncza olbrzymia łodyga pszenicy, gruba jak pień drzewa, z jednym ogromnym ziarnem wiszącym na jej czubku.",
+			"Łodyga jest skręcona i żłobiona. Na dole ma ciemny niebieskozielony kolor, wyżej brązowy, a na górze jasny słomkowożółty, z jarzącym się bursztynowym pasem wzdłuż jednego boku.",
+			"Łodyga zwęża się ku górze i zagina się w haczyk.",
+			"Ziarno jest gładkie i jajowate, u góry brązowe, a u dołu złotożółte. Wokół jego górnej połowy zwisają postrzępione liście w kolorze słomy.",
+			"Więcej takich zadziorowatych liści, żółtych i brązowych, rośnie gęsto wokół dolnej części łodygi."
+		]
+	},
+	"Marsh Infinite Node Meat 1": {
+		"text": [
+			"Martwy morski potwór w kształcie wieloryba leży wygięty w łuk w kałuży śluzu.",
+			"Jego skóra jest ciemna niebieskozielona, gładka i błyszcząca na grzbiecie, a wokół głowy głęboko pomarszczona.",
+			"Głowa jest tępa, a na samym przodzie ma ogromne oko, mętnie białe i przekrwione, pod grubą powieką.",
+			"Pod okiem pysk zwisa szeroko otwarty, z krótkimi, ostrymi, zażółconymi zębami.",
+			"Za pyskiem jest mała płetwa, a ciało zakręca się w szeroką, ciemną płetwę ogonową, która leży na ziemi.",
+			"Blady, włóknisty śluz pokrywa brzuch i część grzbietu oraz rozlewa się po ziemi w postrzępioną płachtę. Z śluzu i z grzbietu sterczą cienkie, gołe, rozgałęzione narośla."
+		]
+	},
+	"Marsh Infinite Node Mushrooms 1": {
+		"text": [
+			"Olbrzymi szary grzyb na krzywej nodze, z jarzącą się niebieską spiralą na kapeluszu.",
+			"Kapelusz to szeroka, ciężka kopuła z chropowatego szarego miąższu ułożonego w warstwy, a jaskrawoniebieskie pasma spirali zwijają się wokół jego środka.",
+			"Noga jest wygięta w zygzak. Od bardzo grubej podstawy pochyla się w jedną stronę, zawraca, a potem skręca w górę ku kapeluszowi.",
+			"Małe niebieskie grzyby, każdy z miękkim niebieskim blaskiem wokół siebie, rosną z nogi na cienkich, kręconych trzonkach.",
+			"Pierścień grubych, zaokrąglonych turkusowych płatów z jasnymi plamkami leży na ziemi wokół podstawy."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Big 1": {
+		"text": [
+			"Ogromna, gruba pijawka z płetwami jak u foki leży martwa na brzuchu.",
+			"Jej skóra jest niebieskozielona i błyszcząca, z głębokimi zmarszczkami wokół ciała i brązowymi plamami na obrzmiałym grzbiecie.",
+			"Dwie szerokie płetwy leżą rozłożone po bokach, a tył ciała dzieli się na parę spiczastych płetw ogonowych.",
+			"Z przodu jest gruba, pomarszczona szyja, wygięta na bok, która ku końcowi robi się surowo czerwona.",
+			"Szyja nie ma głowy ani twarzy. Kończy się okrągłym, otwartym pyskiem obstawionym małymi białymi kłami."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Small 1": {
+		"text": [
+			"Duża, gruba pijawka z płetwami jak u foki leży martwa, z długą szyją wyciągniętą wzdłuż ziemi.",
+			"Ciało to gładki niebieskozielony garb pokryty drobnymi zmarszczkami, w stronę ogona brązowawy, z kilkoma ciemnymi plamami.",
+			"Dwie szerokie płetwy leżą po bokach, a ogon to para spiczastych płetw.",
+			"Szyja jest gruba i głęboko pofałdowana na całej długości, a ku końcowi robi się surowo czerwona.",
+			"Szyja nie ma twarzy, tylko okrągły, otwarty pysk z pierścieniem ostrych ząbków w środku."
+		]
+	},
+	"Marsh Node Insect Nest - Big 1": {
+		"text": [
+			"Olbrzymi strąk na kopcu z brązowego błota, rozwarty u góry na trzy grube, spiczaste skorupy.",
+			"Skorupy stoją pionowo w kręgu, z głębokimi szczelinami między nimi.",
+			"Z zewnątrz mają pasy w kolorze pomarańczowym, kremowym i fioletowym, z małymi ciemnymi dziurkami i okrągłymi, bladymi guzkami. Od wewnątrz są ciemnoczerwone i mięsiste.",
+			"Tłuste, błyszczące żółte larwy wypełniają dno strąka, a kolejne leżą rzędami na ziemi wokół podstawy kopca.",
+			"Długie, proste, jasnozielone ciernie sterczą z błota."
+		]
+	},
+	"Marsh Node Insect Nest - Small 1": {
+		"text": [
+			"Duży strąk osadzony w bryle brązowego błota, rozwarty u góry na trzy grube, spiczaste skorupy.",
+			"Skorupy stoją pionowo w kręgu, z głębokimi szczelinami między nimi.",
+			"Z zewnątrz mają pasy w kolorze pomarańczowym, kremowym i fioletowym, z małymi ciemnymi dziurkami i okrągłymi, bladymi guzkami. Od wewnątrz są ciemnoczerwone i mięsiste.",
+			"Mały stos tłustych, błyszczących żółtych larw leży na dnie strąka."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Szeroka kępa około dwudziestu grzybów z pomarańczowymi kapeluszami, dużych i małych, rosnących blisko siebie.",
+			"Kapelusze są błyszczące, z falistymi pierścieniami jaskrawej pomarańczy i ciemnej czerwonobrązowej barwy, a każdy ma postrzępiony biały brzeg.",
+			"Niektóre kapelusze to szerokie, niskie kopuły, a inne unoszą się ku wygiętemu szpicowi.",
+			"Nogi są grube, żłobione i szarobiałe, z zielonymi plamami, a wiele z nich pochyla się na zewnątrz."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Grupa około dziesięciu grubych grzybów z błyszczącymi pomarańczowymi kapeluszami.",
+			"Faliste pierścienie ciemnej czerwonobrązowej barwy biegną wokół kapeluszy, które na samym czubku są jednolicie pomarańczowe i mają postrzępiony biały brzeg.",
+			"Niektóre kapelusze to szerokie, niskie kopuły. Pozostałe są wysokie i spiczaste i przechylają się w różne strony.",
+			"Nogi są żłobione i jasnoszare, z zielonymi plamami, a u dołu się rozszerzają."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Big 1": {
+		"text": [
+			"Niskie, okrągłe gniazdo z ciemnego błota, wypełnione dziesiątkami małych jaj.",
+			"Jaja stoją na sztorc, ciasno upakowane, w łagodnych odcieniach różu, kremu i niebieskoszarego.",
+			"Wokół nich biegnie grudkowata krawędź z brązowej ziemi.",
+			"Za krawędzią błoto rozciąga się płasko, z kamyczkami w środku i postrzępionym brzegiem.",
+			"Nie ma tu węża."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Small 1": {
+		"text": [
+			"Niskie, okrągłe gniazdo z ciemnego błota, ze stosem około tuzina dużych jaj pośrodku.",
+			"Jaja są gładkie i owalne, jasnoróżowe i niebieskoszare, a największe stoi pionowo ponad pozostałymi.",
+			"Wokół nich biegnie grudkowata krawędź z brązowej ziemi.",
+			"Za krawędzią błoto rozciąga się płasko, z szarymi kamyczkami w środku i postrzępionym brzegiem.",
+			"Nie ma tu węża."
+		]
+	},
+	"Marsh Node Stone Deposit - Big 1": {
+		"text": [
+			"Duża grupa ciemnoszarych skał, częściowo porośniętych zielonymi roślinami.",
+			"Największa to bryłowaty głaz z zaokrąglonym wierzchem, z jaskrawozielonym mchem i liśćmi na górze i wzdłuż jednego boku.",
+			"Kilka wysokich, spiczastych kamieni stoi blisko wokół niego, a najwyższy jest wyższy od głazu.",
+			"Obok nich jest niższa, bardziej płaska skała z krzaczastymi niebieskozielonymi liśćmi na wierzchu, a małe, gładkie kamienie leżą u jej podstawy."
+		]
+	},
+	"Marsh Node Stone Deposit - Small 1": {
+		"text": [
+			"Duży, chropowaty głaz z zielonymi roślinami rosnącymi na wierzchu.",
+			"Jaskrawozielony mech i małe liście pokrywają górę i zwisają z tyłu, a po bokach sterczą gałązki ciemniejszych liści.",
+			"Gołą skałę niżej ma ciemnoszarą, z głębokimi bruzdami.",
+			"Dwa wysokie, spiczaste kamienie opierają się o głaz, po jednym z każdej strony, a mniejsze, płaskie kamienie leżą u jego podstawy."
+		]
+	},
+	"Moor Node Herbs - Big 1": {
+		"text": [
+			"Gęsta kępa olbrzymich dzwonków, z dużymi kwiatami zwisającymi w dół.",
+			"Każdy kwiat to głęboki fioletowoniebieski dzwonek, jaśniejszy u góry, ze spiczastymi płatkami odgiętymi na zewnątrz na dole i małym zielonym kołnierzykiem tam, gdzie łączy się z łodygą.",
+			"Łodygi są bardzo grube, na dole ciemnozielone, a jaskrawozielone tam, gdzie wyginają się łukiem u góry, i niektóre rozwidlają się, by unieść dwa kwiaty.",
+			"Szerokie, spiczaste zielone liście rosną z łodyg i wypełniają przestrzeń pod kwiatami."
+		]
+	},
+	"Moor Node Herbs - Small 1": {
+		"text": [
+			"Kilka olbrzymich dzwonków na grubych zielonych łodygach, z dużymi kwiatami zwisającymi w dół.",
+			"Łodygi sterczą prosto w górę, niektóre rozwidlają się na dwie, a każda wygina się u góry w gładki haczyk.",
+			"Z każdego haczyka zwisa jeden duży kwiat w kształcie dzwonka, ciemnoniebieski i fioletowy, z zielonym kołnierzykiem u góry i długimi końcami płatków odgiętymi na zewnątrz.",
+			"Z każdej łodygi rośnie kilka szerokich, unerwionych liści, niektóre spiczaste, a niektóre prawie okrągłe."
+		]
+	},
+	"Moor Node Reed Deposit - Big 1": {
+		"text": [
+			"Duża, gęsta kępa pałek wodnych, wysokich trzcin z długimi brązowymi kolbami.",
+			"Kolby są grube, zaokrąglone i aksamitne, a z czubka każdej zwisa długi, cienki kosmyk.",
+			"Są ich dziesiątki, pochylonych we wszystkie strony na ciemnych niebieskozielonych łodygach.",
+			"Długie, płaskie liście rosną nisko między łodygami, jedne szarawozielone, a inne jaskrawożółte."
+		]
+	},
+	"Moor Node Reed Deposit - Small 1": {
+		"text": [
+			"Kilka kęp pałek wodnych, wysokich trzcin z długimi brązowymi kolbami.",
+			"Kolby są grube i zaokrąglone, a każda zwęża się w długi, cienki czubek.",
+			"Pochylają się na zewnątrz pod każdym kątem na gładkich, ciemnych niebieskozielonych łodygach, które u dołu rosną blisko siebie.",
+			"Długie, płaskie liście wyginają się na zewnątrz wokół nich, w większości matowozielone, z kilkoma złotożółtymi."
+		]
+	},
+	"Moor Node Swamp Wheat - Big 1": {
+		"text": [
+			"Gęsta, nieuporządkowana kępa roślin w kolorze słomy, z szerokimi, zadziorowatymi liśćmi.",
+			"Rosną w grubych kępkach, obok siebie, a najwyższe kępki są pośrodku.",
+			"W każdej kępce długie liście o piłkowanych brzegach rozchodzą się od korzenia i wyginają się w łuk.",
+			"Liście są u dołu ciemnobrązowe, a na końcach jasnozłote.",
+			"Cienkie, sztywne złote kolce sterczą między nimi we wszystkie strony."
+		]
+	},
+	"Moor Node Swamp Wheat - Small 1": {
+		"text": [
+			"Kilka grubych kępek dzikiego zboża w kolorze suchej słomy.",
+			"Długie, szerokie liście o piłkowanych brzegach rosną z ziemi w górę i wyginają się na zewnątrz.",
+			"Nisko są ciemnobrązowe, a ku końcom jasnozłote.",
+			"Cienkie, sztywne złote kolce sterczą między nimi pod każdym kątem."
+		]
+	},
+	"Universal Node Clay Deposit - Big 1": {
+		"text": [
+			"Cztery duże kopce pomarańczowej gliny, blisko siebie.",
+			"Trzy z nich są wysokie, a jeden niski. Są gładkie i zaokrąglone, z bruzdami i fałdami, a ich grzbiety lśnią łagodną żółcią.",
+			"Kolor ciemnieje do brązowego na ich bokach i do ciemnoszarego przy ziemi.",
+			"Małe niebieskoszare kamienie leżą wokół krawędzi."
+		]
+	},
+	"Universal Node Clay Deposit - Small 1": {
+		"text": [
+			"Pojedynczy duży kopiec pomarańczowej gliny, z niebieskoszarymi skałami leżącymi wokół niego.",
+			"Kopiec jest wysoki i okrągły na jednym końcu, a na drugim opada w dół, z miękkimi fałdami i wgłębieniami na całej powierzchni.",
+			"Na górze jest jaskrawopomarańczowy, niżej czerwonawobrązowy, a na dole szary.",
+			"Skały wokół niego są gładkie w kształcie, o chropowatych brzegach, z ciemniejszymi żyłami."
+		]
+	},
+	"Universal Node Dewberries - Big 1": {
+		"text": [
+			"Pięć okrągłych, gęsto ulistnionych krzaków rośnie blisko siebie, pokrytych czerwonymi jagodami.",
+			"Każdy krzak to gruba zielona kopuła z liści ułożonych warstwami, jasnozielona na górze i ciemna niebieskozielona w cieniu.",
+			"Jagody są jaskrawoczerwone, błyszczące i bardzo duże, a zwisają po całych krzakach w kiściach po trzy lub cztery.",
+			"Kilka gołych szarych gałązek sterczy między liśćmi, a na nich są kolejne jagody."
+		]
+	},
+	"Universal Node Dewberries - Small 1": {
+		"text": [
+			"Pojedynczy okrągły, gęsto ulistniony krzak, pokryty błyszczącymi czerwonymi jagodami.",
+			"Jego liście zwisają w trzech postrzępionych warstwach, jasnozielonych u góry i ciemnych niebieskozielonych ku dołowi.",
+			"Jagody są bardzo duże i idealnie okrągłe, a rosną w kiściach po dwie, trzy lub cztery.",
+			"Kilka wygiętych szarych gałązek sterczy po bokach, a u dołu widać krótki kawałek pnia."
+		]
+	},
+	"Universal Node Leather - Big 1": {
+		"text": [
+			"Pusta skóra ogromnego owada stoi na sześciu długich, cienkich odnóżach.",
+			"Ciało to garbata, pusta skorupa, uniesiona nad ziemią i pokryta płytkami w kolorze kości, z ciemnobrązowymi liniami między nimi.",
+			"Z tyłu jest rozdarta na dwie sztywne klapy, szeroko rozstawione, a wnętrze jest czarne.",
+			"Z przodu zwisa mała głowa, z cienkim ryjkiem między dwiema długimi, haczykowatymi czułkami.",
+			"Odnóża są zielone i brązowe. Tuż pod ciałem zginają się ostro, a potem biegną w dół do długich, cienkich stóp, które leżą płasko na ziemi."
+		]
+	},
+	"Universal Node Leather - Big 2": {
+		"text": [
+			"Pusta skóra ogromnego owada wzniesiona na sześciu długich, cienkich odnóżach.",
+			"Ciało jest mocno przechylone, z głową u góry i tylną częścią zwisającą nisko.",
+			"Dwa długie, haczykowate czułki sterczą w górę z głowy.",
+			"Grzbiet jest pokryty płytkami w kolorze kości, z niebieskozielonym odcieniem, z ciemnobrązowymi liniami między nimi.",
+			"Na niskim końcu skorupa jest rozdarta na dwie długie klapy, a wnętrze jest czarne.",
+			"Odnóża są zielone i guzowate, a długie, cienkie stopy leżą wyciągnięte wzdłuż ziemi."
+		]
+	},
+	"Universal Node Leather - Big 3": {
+		"text": [
+			"Pusta skóra ogromnego owada przycupnęła na sześciu długich, zgiętych odnóżach.",
+			"Odnóża są cienkie i zielonobrązowe. Kolana są na wysokości grzbietu, a po jednej stronie wyżej niż po drugiej.",
+			"Między nimi wisi ciało, pusta skorupa pokryta płytkami w kolorze kości, z ciemnobrązowymi liniami między nimi.",
+			"Z tyłu jest rozdarta na dwie grube, zakrzywione klapy, a wnętrze jest czarne.",
+			"Z przodu mała głowa jest pochylona ku ziemi, a z niej zwisają cienki ryjek i dwa jasne, haczykowate czułki."
+		]
+	},
+	"Universal Node Leather - Small 1": {
+		"text": [
+			"Pusta skóra dużego owada przycupnęła na sześciu długich, zgiętych odnóżach.",
+			"Odnóża są cienkie i zielonobrązowe. Kolana są na wysokości grzbietu, a po jednej stronie wyżej niż po drugiej.",
+			"Między nimi wisi ciało, pusta skorupa pokryta płytkami w kolorze kości, z ciemnobrązowymi liniami między nimi.",
+			"Z tyłu jest rozdarta na dwie grube, zakrzywione klapy, a wnętrze jest czarne.",
+			"Z przodu mała głowa jest pochylona ku ziemi, a z niej zwisają cienki ryjek i dwa jasne, haczykowate czułki."
+		]
+	},
+	"Universal Node Leather - Small 2": {
+		"text": [
+			"Pusta skóra dużego owada stoi na sześciu długich, cienkich odnóżach.",
+			"Ciało to garbata, pusta skorupa, uniesiona nad ziemią i pokryta płytkami w kolorze kości, z ciemnobrązowymi liniami między nimi.",
+			"Z tyłu jest rozdarta na dwie sztywne klapy, szeroko rozstawione, a wnętrze jest czarne.",
+			"Z przodu zwisa mała głowa, z cienkim ryjkiem między dwiema długimi, haczykowatymi czułkami.",
+			"Odnóża są zielone i brązowe. Tuż pod ciałem zginają się ostro, a potem biegną w dół do długich, cienkich stóp, które leżą płasko na ziemi."
+		]
+	},
+	"Universal Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Duża grupa białych grzybów z błyszczącymi czarnymi plamami na całych kapeluszach.",
+			"Plamy są okrągłe i wyglądają na mokre, a między nimi biegną cienkie linie w kolorze rdzawej pomarańczy.",
+			"Najgęściej występują blisko środka każdego kapelusza, wokół małej białej gwiazdki, a brzegi mają szare smugi.",
+			"Niektóre kapelusze to gładkie kopuły, a inne są spiczaste.",
+			"Nogi są grube, żłobione i szare, z zielonymi plamami, i stoją blisko siebie."
+		]
+	},
+	"Universal Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Mała grupa białych grzybów z błyszczącymi czarnymi plamami na wierzchu każdego kapelusza.",
+			"Rdzawopomarańczowe linie biegną między plamami, a biel przechodzi w ciemnoszare smugi przy brzegu.",
+			"Jeden szeroki grzyb z zaokrąglonym wierzchem stoi pośrodku. Te wokół niego są w większości mniejsze, a wiele z nich jest spiczastych i odchylonych od niego na zewnątrz.",
+			"Nogi są żłobione i szare, grube u dołu i poplamione zielenią."
+		]
+	},
+	"Universal Node Root Deposit - Big 1": {
+		"text": [
+			"Duży splot grubych, bladych korzeni wyłania się z ziemi w pętlach.",
+			"Największy korzeń, bardzo gruby, wygina się łukiem pośrodku, a mniejsze skręcają się wokół niego.",
+			"Wiele cienkich, zakręconych pędów rośnie z nich, a każdy zwęża się do ostrego czubka.",
+			"Skórka jest gładka i kremowobeżowa, z brązowymi smugami i jaskrawozielonymi plamami blisko ziemi, a kilka końców korzeni jest ciemnozielonych lub rdzawoczerwonych."
+		]
+	},
+	"Universal Node Root Deposit - Small 1": {
+		"text": [
+			"Zwarty splot grubych, żółtawych korzeni leży na ziemi.",
+			"Jeden duży korzeń wygina się łukiem pośrodku, a pozostałe zwijają się wokół niego w ciasne pętle.",
+			"Cienkie pędy rosną z nich wszędzie, zakrzywione i ostro zakończone.",
+			"Korzenie są piaskowobrązowe, z plamami jaskrawej zieleni, a ich końce są ciemnozielone lub czerwonawobrązowe."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Big 1": {
+		"text": [
+			"Trzy niebieskozielone głazy, a na nich leżą szkielety kolczastych ryb.",
+			"Skały są pokryte smugami pasów ciemnoszarych i matowożółtych.",
+			"Na każdej z dwóch największych leży guzowaty szary kręgosłup z krótkimi żebrami i rzędem długich, sterczących kolców. Na jednym końcu jest gładka czaszka z pustymi oczodołami i otwartym pyskiem w kształcie dzioba.",
+			"Na najmniejszej skale leży tylko kawałek kręgosłupa, a więcej kości i luźna czaszka leżą na ziemi między skałami."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Small 1": {
+		"text": [
+			"Duża niebieskozielona skała, a wzdłuż jej wierzchu leży szkielet kolczastej ryby.",
+			"Kręgosłup jest gruby i szary, z krótkimi, guzowatymi żebrami po obu stronach i rzędem wysokich, cienkich kolców sterczących z niego w górę.",
+			"Na jednym końcu gładka, blada czaszka zwisa przez krawędź skały, z pustymi oczodołami i szeroko otwartym pyskiem w kształcie dzioba.",
+			"Skała ma ciemne pęknięcia i plamy rdzawożółtego koloru."
+		]
+	},
+	"Universal Node Stone Deposit - Big 1": {
+		"text": [
+			"Duża grupa gołych niebieskoszarych skał, niektóre zaokrąglone, a inne spiczaste.",
+			"Pośrodku jest ogromny, bryłowaty głaz, zaokrąglony na wierzchu i głęboko pobruzdowany, a obok niego niska skała z płaskim wierzchem.",
+			"Kilka wysokich, spiczastych kamieni stoi pionowo blisko wokół nich, a najwyższy jest wyższy od głazu.",
+			"Mniejsze, gładsze skały z ciemnymi żyłami i bladożółtymi plamami leżą u ich podstawy."
+		]
+	},
+	"Universal Node Stone Deposit - Small - Petrified Necropolis 1": {
+		"text": [
+			"Duży, goły głaz z ciemnego niebieskoszarego kamienia, a obok niego dwa wysokie, spiczaste kamienie.",
+			"Głaz jest bryłowaty na jednym końcu, a na drugim opada gładko w dół, z kilkoma rdzawymi plamami.",
+			"Jeden ze spiczastych kamieni stoi pionowo, a drugi opiera się o bok głazu.",
+			"Mniejsze, zaokrąglone kamienie z ciemnymi żyłami i matowożółtymi plamami leżą u ich podstawy."
+		]
+	},
+	"Universal Node Stormbird Nest - Big 1": {
+		"text": [
+			"Szerokie, głębokie, okrągłe gniazdo, ciasno uplecione z oliwkowozielonych gałązek i pełne jaj.",
+			"Jest tam około tuzina jaj, duże stoją pionowo, a małe są wciśnięte między nie.",
+			"Są niebieskie, niebieskozielone i łagodnie zielone, z ciemniejszymi i jaśniejszymi plamami.",
+			"Grube, krzywe patyki sterczą z boków i ponad brzegiem, a gołe szare gałęzie leżą płasko na ziemi pod spodem. Nie ma tu ptaka."
+		]
+	},
+	"Universal Node Stormbird Nest - Small 1": {
+		"text": [
+			"Okrągłe gniazdo, ciasno uplecione z oliwkowozielonych gałązek, z kilkoma dużymi jajami w środku.",
+			"Jaja stoją pionowo, a największe wystają wysoko ponad brzeg. Jedne są niebieskie, a inne łagodnie zielone, wszystkie z ciemniejszymi i jaśniejszymi plamami.",
+			"Grube, krzywe patyki sterczą z boków pod każdym kątem.",
+			"Pod spodem cienkie, gołe szare gałęzie leżą płasko na ziemi. Nie ma tu ptaka."
+		]
+	},
+	"Wood Node Flax - Big 1": {
+		"text": [
+			"Gęsta kępa wysokich roślin z miękkimi niebieskimi kwiatami.",
+			"Kwiaty rosną w okrągłych kwiatostanach na szczytach łodyg. Każdy ma pięć szerokich, szarawoniebieskich płatków, ciemniejszych ku środkowi, wokół małej żółtozielonej kropki.",
+			"Łodygi są ciemnozielone i mocne, a tuż pod kwiatami się rozwidlają.",
+			"Długie, wąskie, jaskrawozielone liście rosną w górę między nimi."
+		]
+	},
+	"Wood Node Flax - Small 1": {
+		"text": [
+			"Kilka wysokich roślin, każda z kiścią niebieskich kwiatów na wierzchu.",
+			"Kwiaty są szeroko rozchylone, z pięcioma zaokrąglonymi, szarawoniebieskimi płatkami, które ciemnieją do ciemnoniebieskiego wokół jaskrawej żółtozielonej kropki.",
+			"Łodygi są ciemnozielone i grube, a pod kwiatami się rozgałęziają.",
+			"Długie, gładkie, jaskrawozielone liście rosną wokół nich, jedne proste, a inne wyginające się na zewnątrz."
+		]
+	},
+	"Wood Node Moss Broccoli - Big 1": {
+		"text": [
+			"Kępa pięciu roślin brokułu, każda w kształcie małego drzewa.",
+			"Na górze jest skupisko okrągłych, ciemnozielonych róż o pomarszczonej powierzchni, ciasno upakowanych razem.",
+			"Pod nim krótka beżowa łodyga rozwidla się na grube gałęzie, które unoszą róże.",
+			"Duże liście o zaokrąglonych końcach rozchodzą się w krąg wokół podstawy każdej łodygi, w środku ciemne niebieskozielone, a na brzegach jaskrawozielone."
+		]
+	},
+	"Wood Node Moss Broccoli - Small 1": {
+		"text": [
+			"Trzy grube rośliny brokułu rosną blisko siebie, każda w kształcie małego drzewa.",
+			"Każda ma krótką, jasnobrązową łodygę, która rozgałęzia się pod skupiskiem okrągłych, ciemnozielonych róż o pomarszczonej powierzchni.",
+			"Jedna roślina jest wyższa od pozostałych dwóch.",
+			"Szerokie liście o jasnozielonych brzegach rozchodzą się wokół podstawy łodyg, a niektóre są prawie tak szerokie jak skupiska nad nimi."
+		]
+	},
+	"Wood Node Snail Broodmother - Big 1": {
+		"text": [
+			"Olbrzymia muszla ślimaka stoi na szerokiej, gwiaździstej podstawie z niebieskiego ciała.",
+			"Muszla jest wysoka i kopulasta, z pasami koloru kremowego, szarawozielonego i matowożółtego, z jedną spiralą po każdej stronie.",
+			"Kilka krótkich, kwadratowych otworów sterczy z jej wierzchu i tyłu, czarnych w środku.",
+			"Ciało pod nią to własne ciało ślimaka, pomarszczone, błyszczące i turkusowe. Rozchodzi się dookoła w grube szpice o ciemnoczerwonych końcówkach.",
+			"Długie, blade ciernie sterczą z ciała wokół muszli. Nigdzie nie widać głowy."
+		]
+	},
+	"Wood Node Snail Broodmother - Small 1": {
+		"text": [
+			"Duża muszla ślimaka stoi na szerokiej, gwiaździstej podstawie z niebieskiego ciała.",
+			"Muszla jest wysoka, kopulasta i zamknięta, w kolorze jasnozielonym, kremowym i matowożółtym.",
+			"Szeroki żebrowany pas biegnie po jej wierzchu, a po każdej stronie jest spirala z kilkoma wgłębieniami obok niej.",
+			"Ciało pod nią to własne ciało ślimaka, pomarszczone, błyszczące i turkusowe. Rozchodzi się dookoła w grube szpice o rdzawoczerwonych końcówkach. Nigdzie nie widać głowy."
+		]
+	}
+}

@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"Twarz kobiety w kapturze, widziana z przodu, w połowie piękna, a w połowie zdeformowana.",
+			"Lewa połowa ma gładką, jasną skórę, różowy policzek i fioletowoniebieskie oko obrysowane czerwienią, a obok niego fale miedzianych włosów.",
+			"Po prawej stronie ciało jest niebieskoszare i powykręcane.",
+			"Z niego wybrzusza się opuchnięte oko bez powiek, na grubej, pomarszczonej szypułce, żółtawobiałe, z małą czerwoną źrenicą.",
+			"Pod tym okiem rząd cienkich, ostrych jak igły zębów rozcina jej policzek.",
+			"Jej górna warga jest czerwona, a dolna lśniąco niebieska, a usta są wykrzywione w stronę powykręcanej połowy twarzy.",
+			"Ma na sobie matowofioletowy kaptur, a przy jej ramieniu zwija się blada niebieska macka."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Twarz w niebieskim kapturze, widziana z bardzo bliska, z metalową maską na nosie i ustach, patrząca z boku na widza.",
+			"Kaptur ma złoty brzeg, wycięty w głębokie łuki, które schodzą się w ostry szpic obok oka.",
+			"Twarz ma ludzki kształt, gładką szarofioletową skórę i ciężką ciemną brew.",
+			"Widać tylko jedno oko, jaskrawoczerwone z czarną obwódką, a jego spojrzenie jest chłodne i czujne.",
+			"Maska jest z ciemnego metalu i ma kształt klina, z ostrym grzbietem na przodzie, a z jej dolnej krawędzi zwisają dwa długie stalowe kły.",
+			"Lśniące niebieskie włosy opadają na czoło i zwisają w lokach obok maski."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Nietoperz o twarzy niemal ludzkiej, w niebieskim kapturze i metalowej masce, z długimi rozpostartymi szeroko ramionami, na tle burzowego czerwonego nieba.",
+			"Nietoperz jest po lewej stronie i patrzy z boku na widza.",
+			"Skóra jest szarofioletowa, a jedno widoczne oko jest jaskrawoczerwone.",
+			"Spiczasta maska zakrywa nos i usta i ma dwa długie kły.",
+			"Kaptur ma złoty brzeg, z zakrzywionym złotym dziobem nad czołem.",
+			"Duże ucho, szare na zewnątrz i czerwone w środku, sterczy obok kaptura, a z kaptura wiatr rozwiewa kosmyki niebieskich włosów.",
+			"Złota zbroja okrywa pierś, a w niej osadzona jest świecąca pomarańczowoczerwona kula.",
+			"Ramiona są nagie i jasnoszare, a z tego, które sięga w górę w prawo, zwisa ciemnoczerwona błona skrzydła."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"Twarz starego bobra pod ciemnozielonym kapturem, widziana z bardzo bliska.",
+			"Jego skóra jest czerwonobrązowa i głęboko pobruzdowana, z workami pod małymi, ciemnymi, na wpół przymkniętymi oczami.",
+			"Jego grube brwi są nierówno ściągnięte, co nadaje mu niepewny wyraz.",
+			"Pośrodku twarzy ma duży, okrągły, lśniący niebieskoczarny nos.",
+			"Gruby biały wąs rozciąga się po obu stronach, a jeden jego koniec jest podkręcony w górę.",
+			"Pod nim są ciemna dolna warga i pełna biała broda.",
+			"W kąciku ust trzyma cienki żółty cybuch fajki."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Stary bóbr w dużym ciemnozielonym kapturze pali fajkę w przytłumionym niebieskim świetle.",
+			"Jest po lewej stronie, z głową przechyloną na bok, i patrzy na widza z podejrzliwością.",
+			"Jego twarz jest czerwonobrązowa i pomarszczona, z małymi, zmrużonymi oczami pod grubymi brwiami i okrągłym, lśniącym niebieskoczarnym nosem.",
+			"Ma szeroki biały wąs, podkręcony na jednym końcu, i pełną białą brodę.",
+			"Po prawej stronie jego twarzy gruba brązowa dłoń trzyma fajkę.",
+			"Fajka ma gruby cybuch z żółtego drewna i długi ustnik sięgający kącika jego ust.",
+			"Ciepłe światło pada na jego policzki i knykcie, a prawa strona obrazu ciemnieje do czerni."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"Twarz ogromnego owada, widziana z przodu, pokryta twardym, wypolerowanym jasnobrązowym pancerzem, z jaskrawoczerwonymi oczami.",
+			"Pancerz jest szeroki u góry i zwęża się w tępy pysk na dole.",
+			"Każda strona wznosi się u góry w wysoki szpic, a między szpicami jest głębokie wcięcie, wypełnione ciemnoczerwonym, nakrapianym ciałem.",
+			"Oczy mają szczeliny zamiast źrenic i skośnie opadają ku pyskowi, więc twarz wygląda na gniewną.",
+			"Dwa duże, zakrzywione czarne szczypce zwisają pod policzkami, a ich końce krzyżują się pod podbródkiem.",
+			"W cieniu z tyłu widać grube, żebrowane brązowe ciało."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"Twarz lisa, widziana z bardzo bliska i z przodu, ze świecącymi niebieskimi oczami bez źrenic.",
+			"Jego futro jest żółtozłote pośrodku i ciemnopomarańczowe na policzkach, a na czole rośnie w kępkach w kształcie liści.",
+			"Część twarzy jest zrobiona z drewna.",
+			"Pod okiem po prawej stronie skóra jest czarną, pomarszczoną korą, a nad nią biegnie w poprzek czoła szary korzeń.",
+			"Nos jest ciemnoturkusowy, z niebieskim światłem w nozdrzach.",
+			"Pod nim usta opadają posępnie, z małymi zębami po brzegach.",
+			"Szare, cierniste haki są wygięte na zewnątrz od szczęki i uszu."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"Głowa i ramiona lisa, zwrócone prosto przed siebie, ze świecącymi niebieskimi oczami, w ciemnoniebieskim lesie.",
+			"Pomarańczowe i złote futro sterczy szpicami wokół jego twarzy, z kępkami w kształcie liści nad brwiami.",
+			"Pod okiem po prawej stronie skóra jest czarną, pomarszczoną korą, a nad nią po czole biegnie powykręcany korzeń.",
+			"Niebieskie światło świeci w nozdrzach, a usta poniżej opadają posępnie.",
+			"Ciemne haki i wąsy pnączy są wygięte na zewnątrz od policzków.",
+			"Pod brodą jest płat jasnego futra, a od każdego ramienia wygina się na zewnątrz ku szpicowi duży, żebrowany szary róg.",
+			"Za lisem, po obu stronach, krzywe pnie drzew zanikają w niebieskiej mgle."
+		]
+	},
+	"Frog": {
+		"text": [
+			"Głowa i bark dużej zielonej żaby, widziane z bliska i z boku, zwróconej w prawo.",
+			"Żaba wygląda na spokojną i bardzo z siebie zadowoloną.",
+			"Jej oko jest pomarańczowoczerwone z ciemną źrenicą, osadzone głęboko w niebieskoczarnych fałdach skóry.",
+			"Znad oka grubo wystaje prosto do tyłu róg, zielony u podstawy, potem żółty, potem pomarańczowy, a za nim widać czerwony czubek drugiego rogu.",
+			"Długi pysk wygina się w lekki uśmiech, otwarty tylko tyle, by pokazać czerwień w środku.",
+			"Pod pyskiem ogromne jasne gardło zwisa w wielu ciężkich fałdach.",
+			"Bark pod nim jest jaskrawozielony, z ciemniejszymi plamami.",
+			"Tło jest zwykłe, kremowe."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Ogromna rogata żaba w ulewnym deszczu, widziana z boku, a za nią szare góry.",
+			"Żaba jest po lewej stronie, zwrócona w prawo, z uniesionym podbródkiem i spokojnym, dumnym wyrazem.",
+			"Jej rogi sterczą do tyłu znad oczu, zielone u podstawy, potem żółte, pomarańczowe i czerwone.",
+			"Oko jest jaskrawoczerwone, z ciemnymi, pomarszczonymi powiekami, a długi, jasny pysk wygina się w słaby, zadowolony z siebie uśmiech.",
+			"Pod pyskiem białe gardło zwisa w grubych fałdach, aż do nakrapianego zielonego barku z dużymi mięśniami.",
+			"Szeroki grzbiet ma kolor łupkowoniebieski.",
+			"Smugi deszczu przecinają głębokie niebieskie niebo, a postrzępione góry po prawej stronie zanikają w cieniu."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"Twarz młodej kobiety o błękitnej skórze, widziana z bardzo bliska, patrzącej w dół bursztynowymi oczami.",
+			"Wygląda na nieobecną i trochę smutną.",
+			"Skóra wokół jej oczu jest czarna, a pod nimi i w poprzek grzbietu nosa biegnie pas postrzępionych białych piór.",
+			"Mniejsze pióra leżą płasko na jej czole i policzkach.",
+			"Czubek jej nosa jest brązowy, a jej wargi są ciemne u góry i różowe na dole.",
+			"Rozpuszczone srebrnoszare włosy opadają wokół jej twarzy i na jedną brew, spod jasnego brzegu kaptura."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Kobieta o niebieskiej skórze, w dużym kremowym kapturze, patrzy w dół na widza z chłodnym, smutnym wyrazem.",
+			"Jej oczy są bursztynowe, a skóra wokół nich jest czarna, a pod nimi białe pióra rozchodzą się po jej nosie i policzkach.",
+			"Czubek jej nosa jest brązowy, wargi są różowe, a falujące srebrne włosy zwisają po obu stronach jej twarzy.",
+			"Kaptur jest podszyty złotobeżowym materiałem.",
+			"Jego przód sięga daleko do przodu nad jej głową w długi szpic, który zagina się w dół na końcu.",
+			"Jasne pióra pokrywają jej ramiona, a za nią sterczą długie czarne pióra.",
+			"Niebo jest burzowe, fioletowe i niebieskie, i po prawej stronie ciemnieje do czerni."
+		]
+	},
+	"Human": {
+		"text": [
+			"Twarz bladej młodej kobiety w żółtym kapturze przeciwdeszczowym, widziana z bliska, patrzącej z boku na widza.",
+			"Wygląda na zmęczoną, ale nie przestraszoną.",
+			"Ma ciężkie powieki, ciemnobrązowe oczy z cieniami pod spodem i długi nos, trochę różowy.",
+			"Jedna z jej grubych czarnych brwi jest lekko uniesiona, a jej małe, różowe usta są zamknięte.",
+			"Wilgotne czarne włosy zwisają falującymi pasmami po obu stronach jej twarzy.",
+			"Kaptur jest znoszony i pognieciony, z grubymi ściegami wzdłuż szwu.",
+			"Za nim wygina się ciemna czerwonobrązowa wewnętrzna strona dużej drewnianej skorupy, którą nosi na plecach."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Młoda kobieta w żółtym płaszczu przeciwdeszczowym, z dużą drewnianą skorupą na plecach, w przyciemnionym, mglistym lesie.",
+			"Jest po lewej stronie i patrzy na widza spod kaptura, zmęczona i spokojna.",
+			"Jej skóra jest blada, nos długi i trochę różowy, a pod brązowymi oczami są cienie.",
+			"Mokre pasma czarnych włosów opadają na szeroki, odwinięty kołnierz.",
+			"Płaszcz jest pognieciony i lśniący, a na kapturze jest szew z grubych ściegów.",
+			"Gruby, ciemny skórzany pas przez jej ramię trzyma skorupę, a jej czerwonobrązowa wewnętrzna strona wygina się w górę za nią, wyżej niż jej głowa.",
+			"Po prawej stronie niebieskozielone światło przebija się między rozmytymi pniami drzew."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"Głowa jaszczurki w szerokim, ciemnobrązowym kapeluszu, widziana z boku, z otwartą paszczą.",
+			"Jej małe, jasne oko patrzy groźnie spod ciężkiej, gniewnej brwi.",
+			"Długa górna część pyska to pomarszczona brązowa skóra, z gładką żółtą płytką na czubku.",
+			"Rzędy małych, ostrych zębów wypełniają paszczę.",
+			"Dolna szczęka jest jasna i mięsista, z grubym mięśniem przy policzku, a z brody zwisa cienka czarna broda, mokra, zakończona szpicem.",
+			"Szyja jest długa, z głębokimi bruzdami.",
+			"Ukośny deszcz pada na tle łupkowoszarego nieba."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"Głowa starej, brodatej jaszczurki w ogromnym, okrągłym, ciemnobrązowym kapeluszu, w ulewnym deszczu nocą.",
+			"Jest po lewej stronie, widziana z boku, z długim pyskiem skierowanym w prawo.",
+			"Jej skóra jest brązowa i skórzasta, z fałdami wokół małego, groźnie patrzącego oka, a gładka żółta płytka pokrywa czubek pyska.",
+			"Paszcza jest otwarta, z rzędami małych spiczastych zębów, z których niektóre są poplamione na brązowo.",
+			"Dolna szczęka jest biała, a pod nią jest postrzępiona czarna broda, a gardło jest różowoszare i głęboko pomarszczone.",
+			"Czarne włosy zwisają za szyją.",
+			"Prawa strona obrazu to puste, ciemnoszare niebo."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"Głowa bardzo starego, długowłosego stworzenia o pomarszczonej, niemal ludzkiej twarzy i szerokim, płaskim dziobie jak u dziobaka.",
+			"Jest zwrócone w prawo i marszczy brwi.",
+			"Dziób jest niebieskoszary i kwadratowy na końcu, a po całej powierzchni ma rzeźbione zwijające się spirale.",
+			"Nad nim luźna różowawa skóra zwisa w głębokich fałdach na czole i wokół jedynego widocznego oka.",
+			"To oko świeci jasnym turkusem pod postrzępioną czarną brwią.",
+			"Długie ciemne włosy z szarobrązowymi pasmami zwisają wokół twarzy, a pod dziobem rośnie gruba, kudłata szara broda.",
+			"Tło jest zwykłe, mgliste, szare."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Duża, okrągła, łysa głowa bez oczu, z bardzo szerokim uśmiechem, otoczona gęstym czerwonym futrem.",
+			"Jej skóra jest jasnobrązowa i skórzasta, pokryta pęknięciami i małymi guzkami, z niebieskawymi cieniami.",
+			"Tam, gdzie powinno być oko, skóra jest wzniesiona w dużą spiralę.",
+			"Pod nią jest ogromna paszcza, krzywa szczelina biegnąca w poprzek głowy i unosząca się w górę na jednym końcu.",
+			"W środku jest wiele nierównych żółtych zębów, ściśniętych razem, nad grubą, niebieskoszarą dolną wargą.",
+			"Głowa jest pochylona do przodu, a uśmiech jest chytry."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"Głowa człowieka-półsmoka, w dymnym czerwonym świetle.",
+			"Jego głowa jest pochylona, a on uśmiecha się lekko, pewny siebie i nieżyczliwy.",
+			"Grube, spiczaste, zachodzące na siebie łuski pokrywają jego głowę zamiast włosów, stalowoniebieskie, z rdzawymi brzegami.",
+			"Nad brwiami sterczą postrzępionymi szpicami, a ich grzbiet biegnie w dół między oczami aż do czubka nosa.",
+			"Jego oczy świecą na pomarańczowo.",
+			"Pod łuskami jego twarz jest ludzka, blada i szczupła, z wysokimi kośćmi policzkowymi, cienkimi wargami i mocną szczęką.",
+			"Kilka małych niebieskich łusek rośnie wzdłuż szczęki."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"Głowa potężnego starego morsa, uniesiona wysoko na tle zimnego niebieskiego nieba.",
+			"Patrzy w dół ponad nosem, surowy i dumny.",
+			"Jego małe oczy świecą jasnoniebiesko pod ciężką białą brwią, a krótkie, sztywne białe włosy pokrywają czubek jego głowy.",
+			"Dwa grube kły zwisają z jego górnej wargi poza dolną krawędź obrazu, jasnozłote tam, gdzie pada na nie światło.",
+			"Jego ogromne policzki mają wąsy i stare blizny, a przez nos przechodzi złoty pierścień.",
+			"Skóra jego szyi jest ciemnoniebieskoszara i zwisa w ciężkich fałdach, nad zakrzywionymi brzegami matowej zbroi z brązu."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"Głowa jaskrawozielonej żaby w małych, okrągłych okularach, patrzącej w prawo z lekką dezaprobatą.",
+			"Okulary siedzą nisko na jej pysku, a skórzany pasek biegnie od nich w górę między oczami.",
+			"Ich szkła są zmętniałe, a jedno jest pęknięte.",
+			"Za pękniętym szkłem, nie przez nie zakryte, jest duże czerwone oko z pionową czarną źrenicą i grubą ciemną powieką.",
+			"Dwa wysokie, spiczaste rogi wznoszą się nad oczami, z postrzępionymi czerwonymi brzegami, a wewnętrzna strona jednego jest głębokiego niebieskiego koloru.",
+			"Szeroki pysk jest zaciśnięty, a dolna warga i gardło są ceglastoczerwone.",
+			"Wokół szyi ma biały kołnierz.",
+			"Tło jest głęboko zielone."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"Twarz brodatego mężczyzny w bardzo dużym kapeluszu, z mechanicznym okiem nałożonym na jedno oko.",
+			"Wygląda na spokojnego i trochę niepewnego.",
+			"Kapelusz jest gruby, nierówny i żółtawobrązowy, a jego rondo wypełnia całą górę obrazu.",
+			"Pod nim ma pomarańczowoczerwony kaptur.",
+			"Jego twarz jest lekko pobruzdowana, z przystrzyżonym wąsem i krótką ciemną brodą, siwiejącą na podbródku.",
+			"Jedno brązowe oko patrzy przez połowę pary prostokątnych czarnych okularów.",
+			"W miejscu drugiego szkła jest krótka stalowa rurka ze świecącym czerwonopomarańczowym szkłem na końcu, zamocowana na skórzanym pasku, który biegnie w górę po jego czole."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"Głowa kruka, widziana z boku, zwróconego w prawo, niebieskoczarna, z jednym świecącym pomarańczowym okiem.",
+			"Dziób jest długi i ciężki, i zakrzywia się w dół w ostry czubek.",
+			"Nad okiem pióra o srebrnych brzegach wyginają się do tyłu.",
+			"Wokół oka i pod nim twarz pokrywają gładkie, niebieskoczarne płytki, a kolejne płytki biegną w dół po gardle w długich grzbietach.",
+			"Za okiem jest długie, spiczaste, szarofioletowe ucho, które sterczy do tyłu spośród gęstych czarnych piór.",
+			"Ciało ginie w ciemności, a za krukiem jasnoszaroniebieskie światło pada smugami."
+		]
+	}
+}

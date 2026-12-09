@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"Duży niebieski metalowy imbryk na przegubowych metalowych nogach, stojący pośrodku kwadratowej, ogrodzonej grządki z kwiatami.",
+			"Ogrodzenie jest zrobione z brązowych drewnianych sztachet, z grubymi słupkami osadzonymi w blokach z niebieskiego kamienia.",
+			"Wewnątrz rosną szerokie zielone liście i łodygi okrągłych białych kwiatów.",
+			"Nogi imbryka są ciemnoniebieskie i rozstawione szeroko wśród roślin, a przymocowane są do nich małe brązowe koła łopatkowe.",
+			"Nogi schodzą się pod imbrykiem w jedną grubą łodygę.",
+			"Imbryk jest okrągły, szeroki i wgnieciony, i jest przechylony w stronę zakrzywionego dzióbka.",
+			"Wokół dzióbka unosi się jasnoniebieska para.",
+			"Imbryk nie ma pokrywki i jest pełen jaskrawozielonego płynu, a wokół otworu biegnie mosiężne obrzeże.",
+			"Poprzeczka leży w poprzek otworu i podtrzymuje małą mosiężną doniczkę z kolczastymi zielonymi liśćmi.",
+			"Z doniczki unosi się wysoko w powietrze gęsty, jaskrawożółty dym."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"Okrągły niebieski zbiornik na wodę z grubą rurą po każdej stronie i górną połową dużego koła stojącą przed nim.",
+			"Zbiornik ma wokół siebie trzy mosiężne obręcze i kopulastą, niebieskozieloną górę.",
+			"Rury wychodzą z jego boków i wyginają się w dół do mosiężnych pierścieni na ziemi.",
+			"Każda rura ma czerwone kółko zaworu na zgięciu, a trzecie czerwone kółko jest z tyłu zbiornika.",
+			"Półkole stoi na ciemnej metalowej płycie i ma zielone metalowe łopatki między dwoma rytymi mosiężnymi obręczami."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"Gruba, pionowa płyta ze złotego piaskowca z zaokrąglonym wierzchołkiem, stojąca w stosie postrzępionych niebieskich skał.",
+			"Obwódka z rzeźbionych haków i spiral biegnie wzdłuż krzywizny wierzchołka.",
+			"Pośrodku płyty głęboko w kamieniu jest wyryte czarne słońce z falistymi promieniami, a w jego środku świeci małe pomarańczowożółte światło.",
+			"Prosty czarny rów biegnie od słońca w dół do skał, a kamień po obu stronach rowu jest zabarwiony na rdzawy pomarańcz.",
+			"Obie strony płyty są wyrzeźbione tak samo."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"Ciężkie kowalskie kowadło z niebieskoczarnego żelaza.",
+			"Ma długą, płaską górną powierzchnię i krótki róg na jednym końcu, który zwęża się do tępego czubka.",
+			"Pod górną powierzchnią kowadło jest wąskie i poszerza się w szeroką podstawę o nierównych brzegach.",
+			"Brzegi są wytarte do bladoniebieskiego połysku, a na górnej powierzchni i bokach są plamy czerwonej rdzy."
+		]
+	},
+	"Arch": {
+		"text": [
+			"Wysoki kamienny łuk stojący samodzielnie na dwóch grubych, kwadratowych filarach.",
+			"Górna część to półkole z popękanych niebieskozielonych bloków, brązowiejących przy filarach, a nad nim biegnie od jednej strony do drugiej wypukły pas złotego kamienia.",
+			"Filary są zbudowane z tych samych niebieskozielonych bloków, z pasami złotego kamienia wzdłuż boków i odrobiną żółtozielonego mchu.",
+			"Wąskie występy ze złotego i rdzawoczerwonego kamienia otaczają każdy filar u góry i u dołu."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"Szkielet ogromnego skorpiona, ustawiony do ataku, na wierzchu podwyższonej, okrągłej platformy.",
+			"Kości są w kolorze bladej kości słoniowej.",
+			"Z przodu jest mała, wąska głowa z kolcami na wierzchu i czarno-złotymi szczelinami zamiast oczu.",
+			"Po każdej stronie głowy wychodzi ramię, które w miejscu szczypiec kończy się długą czaszką pełną kłów.",
+			"Jedna z tych czaszek jest uniesiona, a druga opuszczona.",
+			"Z tyłu ogon jest łańcuchem kolczastych kości, który wygina się wysoko nad ciałem i kończy się ciężkim, haczykowatym żądłem.",
+			"Złote światło świeci w górę ze środka platformy, między kośćmi.",
+			"Platforma to duże koło zębate z ciemnoniebieskiego metalu, leżące płasko na grubym, okrągłym filarze, z pomarańczowymi latarniami zwisającymi z jego zębów.",
+			"Na ziemi obok filara para unosi się z mniejszego koła zębatego, ustawionego pionowo w korycie."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"Szkielet olbrzymiego węża, wznoszący się ze zwiniętego ogona na wierzchu podwyższonej, okrągłej platformy.",
+			"Ogon leży w płaskiej spirali z bladych kości słoniowej, z rzędem cienkich, pionowych kolców wzdłuż niego, a pośrodku spirali świeci jasne złote światło.",
+			"Stamtąd ciało wznosi się w kształcie litery S, z cienkimi żebrami ułożonymi najpierw blisko siebie, a wyżej szerszymi i bardziej rozstawionymi.",
+			"Szyja wygina się łukiem na górze, z haczykowatymi kolcami wzdłuż jej tylnej strony, a długa czaszka z kłami patrzy w dół.",
+			"Platforma to duże koło zębate z ciemnoniebieskiego metalu, leżące płasko na grubym, okrągłym filarze, z pomarańczowymi latarniami zwisającymi z jego zębów.",
+			"Na ziemi obok filara z mniejszego koła zębatego, ustawionego pionowo w korycie, unosi się para."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"Szkielet ogromnego pająka, przycupniętego na wierzchu podwyższonej, okrągłej platformy.",
+			"Kości są w kolorze bladej kości słoniowej.",
+			"Jego ciało to szeroka, zaokrąglona klatka z żeber, z rzędem wysokich, zakrzywionych kolców wzdłuż grzbietu.",
+			"Z przodu zwisa wąska, spiczasta czaszka z kilkoma okrągłymi oczodołami.",
+			"Długie nogi wyginają się wysoko po obu stronach, z cierniami w stawach, i kończą się długimi, zakrzywionymi pazurami.",
+			"Jasne złote światło świeci w górę z platformy za kośćmi.",
+			"Platforma to duże koło zębate z ciemnoniebieskiego metalu, leżące płasko na grubym, okrągłym filarze, z pomarańczowymi latarniami zwisającymi z jego zębów.",
+			"Na ziemi obok filara z mniejszego koła zębatego, ustawionego pionowo w korycie, unosi się para."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"Mały, kwadratowy dom z jasnego kamienia i brązowego drewna, z dużą czaszką zwierzęcia nad drzwiami wejściowymi i zadaszonym tarasem po prawej stronie.",
+			"Tylna połowa domu ma płaski dach z desek, z okrągłym niebieskim kominem po prawej i dużą, ciemną skrzynią z wygiętą pokrywą po lewej.",
+			"Przednia połowa jest niższa, a jej dach z omszałych niebieskich łupków opada ku przodowi głębokim łukiem, między grubymi drewnianymi belkami.",
+			"Czaszka jest zamocowana w metalowym pierścieniu na przednim brzegu łupków i ma dziób, który zwisa otwarty.",
+			"Pod nią szerokie schody z desek prowadzą do czerwonych drzwi.",
+			"Na lewo od schodów na rogu domu świeci pomarańczowa latarnia, a na prawo leży stos bladoniebieskich skał.",
+			"Taras ma wzorzysty materiałowy daszek w kolorach beżowym, zielonym i żółtym.",
+			"Pod daszkiem są worki, zielone garnki, kolejne czaszki i okrągła tarcza z namalowaną uśmiechniętą od ucha do ucha twarzą o fioletowych oczach.",
+			"Okna w lewej i tylnej ścianie są małe, zakończone u góry ostrym łukiem, z bursztynowym szkłem."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"Wysoka kępa bambusa w małej, kwadratowej grządce, z gołymi łodygami na dole i gęstym stożkiem liści na górze.",
+			"Liście zwisają w gęstych, zachodzących na siebie warstwach.",
+			"Na czubku są jaskrawozielone i ciemnieją ku dołowi, aż do głębokiego błękitu na postrzępionym dolnym brzegu.",
+			"Łodygi są grube i niebieskozielone, z ciemnymi pierścieniami wokół, a kilka cieńszych łodyg odchyla się na boki.",
+			"Grządka to goła brązowa ziemia w ramie z niebieskoszarego metalu, z kwadratowym blokiem w każdym rogu."
+		]
+	},
+	"Bank": {
+		"text": [
+			"Prosta ławka bez oparcia, zrobiona z jednej grubej płyty złotobrązowego drewna na dwóch grubych, ciemnych podporach.",
+			"Słoje na wierzchu tworzą dwa duże owalne wzory, po jednym na każdej połowie siedziska.",
+			"Brzegi płyty są ciemniejsze, popękane i szorstkie."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Trzy drewniane beczki stoją blisko siebie, a obok nich dwa zielone gliniane garnki.",
+			"Beczki są ciemne, czerwonawobrązowe, każda ma wokół siebie dwie grube niebieskie obręcze, a ich pokrywy są ze złotego drewna, osadzone nieco poniżej brzegu.",
+			"Garnki są mniej więcej o połowę niższe od beczek.",
+			"Są puste i lekko popękane, z szerokimi brzegami i pasem turkusowych kwadratów wokół środka."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"Krótki odcinek ciężkiego kamiennego ogrodzenia: dwa ciemne filary z niskim murkiem między nimi i dużym złotym półksiężycem stojącym na murku.",
+			"Filary są z surowych niebieskoczarnych bloków, każdy na szerokiej podstawie, zwieńczony grubą, kwadratową czapą z cętkowanej miedzi.",
+			"Murek jest z tego samego ciemnego kamienia, z miedzianym występem.",
+			"Półksiężyc ma rogi skierowane do góry, po jednym przy każdym filarze, a jego wewnętrzna krawędź jest wycięta w małe stopnie."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"Narożnik ciężkiego kamiennego ogrodzenia: trzy ciemne filary ustawione w kształt litery L, połączone dwoma niskimi murkami.",
+			"Filary są z surowych niebieskoczarnych bloków, każdy na szerokiej podstawie, zwieńczony grubą, kwadratową czapą z cętkowanej miedzi.",
+			"Murki są z tego samego ciemnego kamienia, z miedzianym występem.",
+			"Na każdym murku stoi duży złoty półksiężyc z rogami skierowanymi do góry, który wypełnia przestrzeń między dwoma filarami.",
+			"Wewnętrzna krawędź każdego półksiężyca jest wycięta w małe stopnie."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"Ognisko w kręgu z kamieni, z dużym żelaznym kotłem wiszącym nad nim.",
+			"Kamienie są surowe i niebieskoszare, a wewnątrz kręgu małe żółte płomienie palą się na zwęglonych kłodach, nad warstwą żarzących się pomarańczowych węgli.",
+			"Nad ogniem jest gruby, jasny drewniany drąg, podtrzymywany na każdym końcu przez dwa skrzyżowane słupki.",
+			"Kocioł jest okrągły i niebieskoczarny, z założoną pokrywą, i wisi na ciężkim haku pośrodku drąga.",
+			"Po obu jego stronach wisi małe wiaderko z wodą.",
+			"Patelnia z długą rączką jest oparta o jeden ze słupków."
+		]
+	},
+	"Bush": {
+		"text": [
+			"Niski, liściasty krzew w kwadratowej grządce.",
+			"Jego liście są szerokie, spiczaste i ciemnozielone z jaśniejszymi paskami, i rozchodzą się na zewnątrz w kole.",
+			"Goła, jasnobrązowa gałąź stoi pośrodku i rozwidla się na dwie.",
+			"Wokół krzewu kępy cienkich oliwkowozielonych chwastów rosną w czerwonawobrązowej glebie.",
+			"Grządka ma ramę z surowych drewnianych belek, z blokiem z niebieskoszarego metalu w każdym rogu."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Cztery puste klatki z ciemnoniebieskiego żelaza, stojące blisko siebie na ziemi.",
+			"Dwie są kwadratowe, jedna duża i jedna mała, z grubymi ramami i pełnymi wierzchami, które są zapadnięte pośrodku.",
+			"Pozostałe dwie są okrągłe i węższe, z niskimi, spiczastymi pokrywami.",
+			"Wszystkie cztery mają grube, pionowe pręty ustawione blisko siebie i żadna nie ma drzwi.",
+			"Metal jest poplamiony i zmatowiały, a wzdłuż brzegów bladoniebieskozielony."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"Nagie, czarnobrązowe drzewo rosnące ze szczytu niebieskiego głazu, w małej, kwadratowej grządce.",
+			"Drzewo ma jeden gruby, krzywy pień, z cieńszymi, bezlistnymi gałęziami wyginającymi się wokół niego do mniej więcej połowy jego wysokości.",
+			"Głaz jest nierówny, z dwoma tępymi szpicami skały na górze i żółtozielonym mchem w pęknięciach.",
+			"Szare, cierniste łodygi leżą w splątanych kępach wokół podstawy głazu.",
+			"Grządka to brązowa ziemia w ramie z zardzewiałego niebieskoszarego metalu."
+		]
+	},
+	"Chest": {
+		"text": [
+			"Drewniana skrzynia skarbów z wysoką, zaokrągloną pokrywą, zamknięta na zamek.",
+			"Jest zrobiona z brązowych desek i obita grubymi pasami turkusowoniebieskiego metalu.",
+			"Duże sześciokątne śruby sterczą z pasów, w rogach skrzyni i wzdłuż obu końców pokrywy.",
+			"Duży zamek z dużą, ciemną dziurką od klucza znajduje się pośrodku przodu, a na każdym końcu wisi okrągły metalowy pierścień do noszenia."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"Masywna skrzynia skarbów z drewna i metalu, z wysoką, zaokrągloną pokrywą i dużą metalową twarzą na przodzie.",
+			"Podstawa to niskie pudło z czerwonobrązowego drewna w ciężkiej ramie z niebieskoszarego metalu, z dwoma dużymi zamkami z przodu i dwoma kolejnymi z tyłu.",
+			"Pokrywa jest z tego samego czerwonobrązowego drewna, inkrustowana ciemnymi, kanciastymi hakami, a przez nią biegną dwa szerokie metalowe pasy.",
+			"Gruby metalowy łuk przykrywa każdy koniec pokrywy.",
+			"Twarz jest osadzona w okrągłym szarym krążku pośrodku przodu.",
+			"To gniewny starzec z ciężkimi brwiami, długim wąsem, gęstą brodą i świecącymi pomarańczowymi oczami."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"Gruba roślina w kształcie wazonu, z szeroką, otwartą paszczą u góry, rosnąca w niskiej, kwadratowej grządce.",
+			"Pojedynczy liść zakrywa część paszczy, podtrzymywany przez zakrzywioną łodygę z tyłu.",
+			"Liść jest żółtozielony, z postrzępionymi brzegami, a pośrodku jaskrawoczerwonopomarańczowy.",
+			"Warga paszczy jest gruba, żebrowana i czerwonawobrązowa, a wnętrze jest gładkie i turkusowe.",
+			"Pod paszczą roślina wybrzusza się, zielona po bokach i z tyłu, a kremowobiała i pomarszczona z przodu.",
+			"Pierścień długich, głęboko niebieskich liści rozchodzi się wokół dołu, a niektóre z nich sięgają nad niebieskoszarą metalową ramę grządki."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"Kwadratowy ogród kwiatowy, gęsto obsadzony, z ogrodzeniem ze sztachet wokół.",
+			"Kępy jaskrawofioletowych kwiatów rosną pośrodku, a wysokie łodygi okrągłych białych kwiatów wznoszą się wśród nich i wychylają się na boki.",
+			"Szerokie zielone liście pokrywają prawie całą glebę.",
+			"Ogrodzenie jest z brązowego drewna, ze sztachetami o nierównej wysokości między grubymi słupkami.",
+			"Słupki mają spiczaste czapy i są osadzone w blokach z ciemnoniebieskiego kamienia."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"Roślina ze skręconymi niebieskimi łodygami i szerokimi, płaskimi, zaokrąglonymi liśćmi, rosnąca w kwadratowej grządce.",
+			"Łodygi wyrastają z ziemi w jednej grubej wiązce, potem odchylają się na zewnątrz i zaginają ostro na górze.",
+			"Każda kończy się pojedynczym liściem z falbaniastym brzegiem i ciemnymi, rozgałęzionymi żyłkami.",
+			"Największe liście są na górze, jeden nad drugim, niektóre jaskrawozielone, a inne turkusowe z fioletowymi plamami.",
+			"Kilka małych pomarańczowych liści rośnie tuż przy ziemi.",
+			"Grządka to goła brązowa ziemia w ramie z zardzewiałego niebieskoszarego metalu."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"Narożnik drewnianego płotu ze sztachet, z trzema grubymi słupkami i dwoma krótkimi rzędami sztachet, które spotykają się pod kątem prostym.",
+			"Słupki są z surowego brązowego drewna, nieco węższe pośrodku, ze spiczastymi, czterostronnymi czapami i podstawami z ciemnoniebieskiego kamienia.",
+			"Sztachety są spiczaste i mają nierówną wysokość, a wzdłuż każdej strony biegnie drewniana poprzeczka.",
+			"Stoją na niskiej belce z niebieskiego metalu, poplamionej rdzą."
+		]
+	},
+	"Crates": {
+		"text": [
+			"Stos czterech dużych skrzyń, trzy na ziemi pod różnymi kątami i jedna na wierzchu.",
+			"Wszystkie są takie same: sześciany z pomarańczowobrązowych desek w grubych ramach z ciemnoniebieskozielonego metalu.",
+			"Deski mają ciemne plamy, a ramy są wyszczerbione i wytarte do jasnego koloru wzdłuż krawędzi."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"Wysoki posąg postaci w kapturze z niebieskozielonego kamienia, stojący za misą z ogniem na okrągłej, schodkowej podstawie.",
+			"Wewnątrz głębokiego kaptura jest tylko czerń i dwoje cienkich, różowych oczu.",
+			"Szata jest rozchylona na piersi, nad fałdami ciała o fioletowym odcieniu.",
+			"Grube macki wyrastają z pleców posągu i zwijają się na wszystkie strony, z ciemnymi przyssawkami na końcach.",
+			"Misa jest podtrzymywana przez kamienną nóżkę, która rozdziela się na kolejne macki, a wokół jej brzegu stoją kamienne kły.",
+			"W środku świeci na różowo i pomarańczowo, a żółte płomienie unoszą się z niej do piersi posągu.",
+			"Jedna cienka czerwona smuga ognia wznosi się obok kaptura.",
+			"Stopnie podstawy są rzeźbione w małe spirale."
+		]
+	},
+	"Fence": {
+		"text": [
+			"Krótki odcinek drewnianego płotu ze sztachet między dwoma grubymi słupkami.",
+			"Słupki są z surowego brązowego drewna, nieco węższe pośrodku, ze spiczastymi, czterostronnymi czapami i podstawami z ciemnoniebieskiego kamienia.",
+			"Między nimi stoją cztery spiczaste sztachety, jedna wyższa od pozostałych, a wzdłuż każdej ich strony biegnie drewniana poprzeczka.",
+			"Sztachety stoją na niskiej belce z niebieskiego metalu, poplamionej rdzą."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"Duże otwarte ognisko wewnątrz niskiej, kwadratowej kamiennej obudowy.",
+			"W każdym rogu stoi gruby, jasnoszary kamienny filar, szerszy u dołu, z płaskim wierzchem, który jest prawie biały.",
+			"Między filarami są niskie murki z surowych kamiennych bloków, z ciężką belką z ciemnego, zardzewiałego żelaza wzdłuż góry każdego z nich.",
+			"Po dwóch przeciwległych stronach stare drewniane koło od wozu wisi na zewnętrznej stronie belki.",
+			"Jaskrawożółty ogień wypełnia przestrzeń w środku, a pomarańczowe płomienie wznoszą się wysoko ponad filarami, z iskrami i ciemnym dymem."
+		]
+	},
+	"Fish": {
+		"text": [
+			"Ogromna pomarańczowa ryba, wisząca za pysk na grubym drewnianym słupie.",
+			"Ryba jest prawie tak długa, jak słup wysoki, i wisi głową do góry, brzuchem zwrócona do słupa.",
+			"Mały metalowy hak trzyma ją za otwartą, bladą szczękę.",
+			"Ma kształt rekina, z szeroką głową, pomarańczowymi i czerwonymi łuskami i kremowobiałym brzuchem.",
+			"Zakrzywione kolce sterczą wzdłuż jej grzbietu, a duża płetwa sterczy z każdego boku.",
+			"Słup jest z szarego drewna, z kwadratowym kołnierzem z ciemnoniebieskiego metalu blisko wierzchołka, i stoi na ciężkiej podstawie z niebieskiego kamienia."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"Wysoka, wąska, okrągła wieża z brązowych desek i jasnych kłów, z ogniem płonącym na szczycie pod spiczastym dachem.",
+			"Dach jest zrobiony z pomarańczowej, łuskowatej skóry, rozpiętej między długimi kłami, które u dołu wyginają się na zewnątrz.",
+			"Pod nim ogień płonie w szerokiej turkusowej misie, otwartej z każdej strony, i oświetla skórę.",
+			"Trzy metalowe kołnierze z krótkimi kolcami otaczają wieżę, jeden pod misą, jeden w połowie wysokości i jeden blisko dołu.",
+			"Pierścień dużych, zakrzywionych kłów wystaje do góry z każdego kołnierza, a górny pierścień stoi wokół ognia.",
+			"Między kołnierzami sznury białych kości są owinięte wokół desek.",
+			"Wieża stoi na kopcu ciemnych głazów, a wokół nich drewniane pale z kościanymi końcówkami sterczą z ziemi pod różnymi kątami."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Pięć dużych fioletoworóżowych kwiatów rosnących w niskiej, kwadratowej donicy.",
+			"Ich płatki są szerokie i zaokrąglone, i ciemnieją ku małemu zielonemu środkowi.",
+			"Jaskrawe, limonkowozielone liście sterczą pod nimi, a niektóre sięgają nad brzeg.",
+			"Donica to rama z ciężkich niebieskoszarych metalowych prętów, wgnieciona i nakrapiana rdzą, z kwadratowym blokiem w każdym rogu i czerwonawobrązową ziemią w środku."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"Fontanna z ciemnoniebieskoszarego kamienia, z małą czaszą uniesioną na grubej nóżce nad szerokim basenem i czterema jasnymi kamiennymi konikami morskimi na górze.",
+			"Koniki morskie stoją prosto wokół brzegu czaszy, zwrócone ku sobie, z ogonami zwiniętymi pod sobą.",
+			"Jaskrawoturkusowa woda leje się z ich długich pysków do środka czaszy.",
+			"Stamtąd spływa przez brzeg długimi, gładkimi strumieniami w dół do basenu.",
+			"Ogromne kamienne liście, rzeźbione w żyłki, leżą na ziemi wokół basenu, wszystkie wygięte w tę samą stronę."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"Niski łuk z dwóch wygiętych gałęzi, z dużymi turkusowymi liśćmi zwisającymi pod nim.",
+			"Gałęzie są grube, szorstkie i brązowe, nachylają się ku sobie, krzyżują się na górze i kończą się długimi, zakrzywionymi szpicami, jednym wyżej niż drugim.",
+			"Liście są szerokie i wachlarzowate, z ciemnymi żyłkami, brązowymi smugami przy ogonku i jasnym, falistym brzegiem.",
+			"Zwisają w postrzępionych warstwach i kończą się wysoko nad ziemią."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Dwa niskie łuki z wygiętych gałęzi, ustawione pod kątem prostym tworząc narożnik, z dużymi turkusowymi liśćmi zwisającymi pod nimi.",
+			"Łuki mają wspólny gruby słup tam, gdzie się spotykają, zrobiony z dwóch pni przyciśniętych do siebie.",
+			"Każdy łuk to para surowych brązowych gałęzi, które krzyżują się na górze i kończą ostrymi, zakrzywionymi szpicami.",
+			"Liście są szerokie i wachlarzowate, z ciemnymi żyłkami, brązowymi smugami przy ogonku i jasnym, falistym brzegiem.",
+			"Zwisają w postrzępionych warstwach i kończą się wysoko nad ziemią."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"Wysoki, smukły wiecznie zielony krzew w małej kamiennej donicy.",
+			"Krzew jest gładki i gęsty, najszerszy tuż nad donicą, a stamtąd zwęża się do ostrego czubka.",
+			"Jego liście są jaskrawozielone na czubku, a niżej ciemniejsze, niebieskozielone.",
+			"Donica jest niska i okrągła, zrobiona z popękanego szarego kamienia, z szerokim, jasnym brzegiem."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"Wysoki, smukły posąg nietoperzego demona z niebieskoszarego kamienia, ze złożonymi skrzydłami tworzącymi długą, szeroką spódnicę.",
+			"Ma dwoje dużych, zaokrąglonych uszu stojących prosto w górę i tępą twarz bez oczu, z otwartą paszczą pełną kłów.",
+			"Ramiona są szerokie, a talia bardzo wąska.",
+			"Ręce są zgięte, z dłońmi przy talii, a stamtąd bardzo długie palce sięgają w dół prawie do ziemi.",
+			"Skrzydła są rozpięte między tymi palcami i tworzą dwie strony spódnicy, z pazurami zwijającymi się na zewnątrz wzdłuż dołu.",
+			"Kolejne kamienne fałdy zwisają z tyłu i wloką się po ziemi.",
+			"Brzegi skrzydeł i zagłębienia ciała są zabarwione na ciemnoczerwono.",
+			"Posąg stoi na niskiej skalnej płycie, z zapalonymi świecami o różnej wysokości wzdłuż przodu i boków."
+		]
+	},
+	"Gate": {
+		"text": [
+			"Kamienna brama: dwie grube, kwadratowe wieże połączone krótkim odcinkiem muru z wąskim, otwartym przejściem w łuku.",
+			"Kamień jest szarozielony, w dużych, popękanych blokach, a wieże są szersze u dołu niż u góry.",
+			"Jeden długi dach z niebieskiego łupka przykrywa wieże i mur, w ramie z grubych brązowych belek, a jego połacie wyginają się na zewnątrz u dołu.",
+			"Nad przodem i tyłem każdej wieży dach ma mały szczyt, obramowany dwiema wygiętymi belkami.",
+			"Ciemne, wygięte zastrzały na wieżach podtrzymują brzegi dachu.",
+			"Żelazna balustrada ze spiczastymi prętami biegnie wzdłuż szczytu dachu od końca do końca, a krótsza balustrada przecina ją nad każdą wieżą."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"Niska roślina z bardzo dużymi, bladozłotymi liśćmi, rosnąca w kwadratowej donicy.",
+			"Liście rozchodzą się ze środka na wszystkie strony i wyginają się na zewnątrz, a ich końce zwisają nad bokami donicy.",
+			"Każdy z nich jest długi, z postrzępionym brzegiem ze szpiców i haków.",
+			"Kilka cienkich, gołych gałązek stoi pośrodku rośliny, niektóre czarne, a inne rdzawoczerwone, a więcej ich rośnie z brązowej gleby wokół.",
+			"Donica jest zrobiona z poobijanego niebieskoszarego metalu, z kwadratowym blokiem w każdym rogu."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"Kamienny posąg jelenia, siedzącego na okrągłej, schodkowej podstawie, z misą z ogniem między jego przednimi nogami.",
+			"Jego ciało jest z gładkiego, niebieskozielonego kamienia, a mała głowa jest pochylona ku płomieniom.",
+			"Poroże jest ogromne i złote, wygina się w górę i na zewnątrz i kończy się zadziorami.",
+			"Jeleń ma spiczastą złotą opaskę na czole i szeroki złoty kołnierz.",
+			"Cztery kamienne kły stoją wokół brzegu misy.",
+			"Ogień w niej jest żółty i pomarańczowy, a jeden cienki czerwony płomień wznosi się obok nosa jelenia i w górę między porożem.",
+			"Na grzbiecie jelenia jest ciemny obraz drzewa, z gałęziami i korzeniami, które zwijają się w spirale.",
+			"Stopnie podstawy są rzeźbione w wirujące wzory i pokryte plamami mchu."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"Gruba, okrągła ceglana wieża z wąskim kominem na szczycie, w kształcie butelki po winie.",
+			"Komin jest głęboko czerwony, ciemniejący do czerni u dołu, z mosiężnym brzegiem i pierścieniem mosiężnych łusek tuż pod otwartym szczytem.",
+			"Wokół dołu komina wierzch wieży jest zaokrąglony i pokryty zachodzącymi na siebie płytami z ciemnego żelaza.",
+			"Pasy mosiądzu biegną wokół wieży tuż pod płytami.",
+			"Od pasów wysokie, wąskie szczeliny w mosiężnych ramach sięgają prawie do ziemi ze wszystkich stron i świecą na żółto i pomarańczowo.",
+			"Cegły między nimi są ciemnoczerwone u góry i niebieskoszare niżej."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"Gruby, wygięty drewniany słup latarni, z jedną latarnią wiszącą na krótkim metalowym wysięgniku.",
+			"Słup jest z jednego kawałka szarobrązowego drewna, a jego ścięty wierzch wystaje przez ciemnoniebieski metalowy kołnierz.",
+			"Niebieskozielony wysięgnik wychodzi z jednej strony kołnierza.",
+			"Latarnia jest szersza u dołu niż u góry, z pomarańczowym szkłem w ciemnej metalowej ramie.",
+			"Dół słupa jest osadzony w ciężkim bloku z wyszczerbionego niebieskiego metalu."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"Masywny drewniany słup, prawie całkiem pokryty ciemnym kamieniem, z dwiema długimi czerwonymi chorągwiami wiszącymi blisko szczytu.",
+			"Kamień jest niebieskoczarny i popękany, i składa się z trzech głównych części: kwadratowej czapy na górze, długiego bloku, który poszerza się ku dołowi, i grubej, zaokrąglonej podstawy.",
+			"Tuż pod czapą krótki odcinek drewna jest odsłonięty, a z niego po dwóch przeciwległych stronach wystaje zakrzywiona drewniana poprzeczka.",
+			"Z każdej poprzeczki zwisa chorągiew.",
+			"Chorągwie są wąskie, z rozwidlonymi końcami, i pokryte ostrymi, zakrzywionymi białymi znakami."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"Gruba, pionowa płyta ze złotego piaskowca z zaokrąglonym wierzchołkiem, stojąca w stosie postrzępionych niebieskich skał.",
+			"Obwódka z rzeźbionych haków i spiral biegnie wzdłuż krzywizny wierzchołka.",
+			"Pośrodku płyty głęboko w kamieniu jest wyryte czarne słońce z falistymi promieniami, a w jego środku świeci małe pomarańczowożółte światło.",
+			"Prosty czarny rów biegnie od słońca w dół do skał, a kamień po obu stronach rowu jest zabarwiony na rdzawy pomarańcz.",
+			"Obie strony płyty są wyrzeźbione tak samo."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"Gruby, czterostronny filar z turkusowego kamienia ze spiczastym wierzchołkiem, nieco szerszy u dołu.",
+			"W każdej ścianie jest wysoki, wpuszczony panel ze świecącym niebieskim symbolem, zrobionym z połączonych kół i spiczastych pętli.",
+			"Pod każdym symbolem jest rząd małych, ciemnych, rzeźbionych zawijasów.",
+			"Wokół dołu filara brązowa ziemia i bruk są wypchnięte w strome fałdy, a na ziemi leżą połamane płyty.",
+			"Turkusowe światło świeci wokół filara, z małymi jasnymi punkcikami unoszącymi się w nim, a długie, cienkie strumienie tego samego światła wznoszą się obok czubka w niebo."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"Posąg bardzo grubej złotej ropuchy, siedzącej na kwadratowym marmurowym cokole.",
+			"Jej paszcza jest szeroka, płaska i zamknięta, nad obrzmiałym gardłem, które wybrzusza się między przednimi łapami.",
+			"Dwoje jasnych oczu ze szczelinowatymi źrenicami patrzy spod grubych brwi i nadaje jej naburmuszony wyraz.",
+			"Złoto jest pokryte siecią drobnych linii, jasnych na brwiach i kolanach, a ciemniejszych pod spodem, z plamami niebieskozielonego nalotu.",
+			"Cokół to dwie płyty szarozielonego marmuru z węższym złotym pasem między nimi, a ropucha prawie całkiem wypełnia jego górną powierzchnię."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"Szeroki, miseczkowaty turkusowy grzyb w kwadratowej donicy, z kępą małych niebieskich grzybów wyrastającą ze środka.",
+			"Małe grzyby mają nakrapiane, jaskrawoniebieskie kapelusze, niektóre spiczaste, a inne zaokrąglone.",
+			"Stoją na różnych wysokościach na długich, cienkich, wygiętych trzonach, które przechodzą od niebieskiego u góry przez biały do brązowego.",
+			"Wnętrze miseczki jest żebrowane i ma kolor oliwkowy i ciemnobrązowy.",
+			"Pod miseczką płaskie turkusowe kapelusze nakrapiane na czarno rozchodzą się nad brązową glebą.",
+			"Donica jest zrobiona z zardzewiałego niebieskoszarego metalu, z kwadratowym blokiem w każdym rogu."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"Kolczasta, ciemnoniebieska paproć w niskiej, kwadratowej donicy, z jedną wysoką liściastą wiechą stojącą prawie pionowo pośrodku.",
+			"Inne wiechy rozchodzą się wokół niej, a najniższe leżą prawie płasko i sięgają poza brzegi donicy.",
+			"Każda wiecha jest długa i sztywna, z haczykowatymi ząbkami po obu stronach, i przechodzi od ciemnofioletowego u dołu do jasnoniebieskiego na czubku.",
+			"Blade szare, cierniste łodygi zwijają się nad pomarańczowobrązową glebą.",
+			"Donica to rama z wgniecionego niebieskoszarego metalu, z kwadratowym blokiem w każdym rogu."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"Gruba, kwadratowa kolumna z zielonego kamienia ze złotymi zdobieniami, stojąca samodzielnie, bez niczego na górze.",
+			"Kończy się szeroką, płaską płytą z jasnego marmuru nakrapianego na niebiesko, z wąskim złotym pasem i marmurowym występem tuż pod nią.",
+			"Środek kolumny jest ciemny niebieskozielony, z plamami jaskrawego mchowozielonego koloru.",
+			"Blisko dołu szerszy złoty pas pochyla się na zewnątrz między dwoma występami z szarego marmuru.",
+			"Kolumna stoi na kwadratowej platformie z dużych, jasnozielonych bloków."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"Krótka, prosta, bardzo gruba metalowa rura, uniesiona nad ziemią przez dwie kłody.",
+			"Metal jest niebieski i pokryty plamami rdzy, ze spiczastą płytą przynitowaną blisko każdego końca.",
+			"Każdy koniec ma szeroki mosiężny kołnierz, pokryty żebrami i zachodzącymi na siebie płytami, z pierścieniem jasnej, wytartej stali wokół okrągłego czarnego otworu.",
+			"Dwie surowe kłody tworzą kształt litery V, blisko siebie u dołu, a rura spoczywa między nimi."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Cztery krótkie, grube metalowe rury połączone w krzyż, leżące poziomo i uniesione nad ziemią przez kłody.",
+			"Rury są z gładkiego niebieskiego metalu, trochę powgniatane.",
+			"Każda kończy się szerokim, nitowanym mosiężnym kołnierzem, z pierścieniem wytartej niebieskiej stali wokół okrągłego czarnego otworu.",
+			"Cztery surowe kłody podtrzymują krzyż, po jednej w każdym rogu między rurami.",
+			"Kłody stoją blisko siebie u dołu i pochylają się na zewnątrz."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"Krótka, gruba metalowa rura, która zakręca za róg, uniesiona nad ziemią przez dwie kłody.",
+			"Metal jest głęboko niebieski i poplamiony rdzą, z nitowaną płytą blisko każdego końca.",
+			"Każdy koniec ma szeroki mosiężny kołnierz, pokryty żebrami i zachodzącymi na siebie płytami, z pierścieniem jasnoniebieskiej stali wokół ciemnego, okrągłego otworu.",
+			"Dwie surowe kłody tworzą kształt litery V, blisko siebie u dołu, a rura spoczywa między nimi."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"Krótka, gruba metalowa rura, która wychodzi prosto w górę z ziemi i zagina się do przodu, z otwartym końcem zwróconym do przodu.",
+			"Wznosi się z szerokiego, grubego mosiężnego pierścienia leżącego płasko na ziemi, pokrytego nitami i zachodzącymi na siebie płytami.",
+			"Rura jest głęboko niebieska, z dwiema nitowanymi płytami z tyłu i odrobiną rdzy.",
+			"Drugi mosiężny kołnierz, nieco mniejszy niż pierścień na ziemi, otacza otwarty koniec, z brzegiem z porysowanej, jasnoniebieskiej stali w środku."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"Trzy krótkie, grube metalowe rury połączone w kształt litery T, leżące poziomo i uniesione nad ziemią przez kłody.",
+			"Rury są niebieskozielone i lekko powgniatane, a prosta część ma nitowane płyty obrzeżone rdzą.",
+			"Każdy z trzech końców ma szeroki mosiężny kołnierz, z pierścieniem wytartej niebieskiej stali wokół okrągłego czarnego otworu.",
+			"Trzy surowe kłody podtrzymują rury, blisko siebie u dołu i pochylone na zewnątrz."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"Krótka, gruba niebieska rura z dużym czerwonym kółkiem zaworu na górze, uniesiona nad ziemią przez dwie kłody.",
+			"Kółko leży płasko, jest ciemnoczerwone, z grubymi szprychami i błyszczącą, jaskrawoczerwoną gałką pośrodku.",
+			"Pod nim rura wybrzusza się, a jej metal jest pomarszczony i usiany plamkami rdzy.",
+			"Każdy koniec ma szeroki, nitowany mosiężny kołnierz, z pierścieniem jasnoniebieskiej stali wokół okrągłego czarnego otworu.",
+			"Dwie surowe kłody tworzą kształt litery V, blisko siebie u dołu, a rura spoczywa między nimi."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"Prymitywna figura czworonożnej bestii, zbudowana z kości i drewnianych drągów, z małym ogniem przy każdej stopie.",
+			"Nogi to brązowe drągi, po dwa z każdej strony.",
+			"Każda para pochyla się ku sobie i krzyżuje się na górze, gdzie trzymają ją metalowe opaski, a do końców są przymocowane długie, ostre kolce z kości.",
+			"Głowa jest między dwiema parami nóg, to długa, wąska czaszka z pustymi oczodołami i cienką, zwisającą szczęką, osadzona w grubym metalowym pierścieniu.",
+			"Za pierścieniem kręgosłup z dużych kręgów wygina się w dół ku ziemi, z cienkimi kolcami wzdłuż niego.",
+			"Ogniska palą się w ciemnych misach, każda na małym, kwadratowym cokole z jasnoszarej cegły."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Trzy drewniane beczki leżące na bokach w stosie, dwie na dole i jedna na wierzchu, wszystkie zwrócone w tę samą stronę.",
+			"Są czerwonawobrązowe, z sękami i wzorami słojów, a każda ma wokół siebie dwie grube obręcze z niebieskiego metalu.",
+			"Przedni koniec każdej beczki ma surowy brzeg z jasnego drewna, z błyszczącym, wypukłym ciemnoniebieskim krążkiem osadzonym w środku.",
+			"Tylne końce są gładkie, z ciemnego drewna."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"Krzywy słup ze znakami z dwiema deskami w kształcie strzałek, wskazującymi pod kątem prostym względem siebie.",
+			"Deski są z szarobrązowego drewna w ramach z jaskrawego turkusowego metalu, z ostrymi czubkami, a każda ma linię ciemnych, zakręconych liter w nieznanym piśmie.",
+			"Są przymocowane do ciemnoniebieskiego metalowego kołnierza blisko wierzchołka słupa.",
+			"Słup to jeden gruby kawałek szarobrązowego drewna z lekkim zgięciem w kształcie litery S, a jego dół jest osadzony w ciężkim bloku z wyszczerbionego niebieskiego metalu."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"Duża czaszka zamocowana na dwóch skrzyżowanych drewnianych drągach, z czterema małymi ogniskami wokół.",
+			"Czaszka jest okrągła i ma żółwi dziób, z głębokimi oczodołami i cienką dolną szczęką zwisającą szeroko otwartą.",
+			"Jest osadzona w ciężkim pierścieniu z ciemnego metalu.",
+			"Drewniane kolce zakończone jasną kością sterczą z pierścienia, dwa w lewo i dwa w prawo.",
+			"Pod pierścieniem brązowe drągi krzyżują się w kształt litery X, a ich kościane końce są wbite w ziemię.",
+			"Kręgosłup z szerokich kręgów zwisa z tyłu.",
+			"Ogniska palą się wysokimi, pomarańczowymi płomieniami, w ciemnych misach na kwadratowych cokołach z jasnoszarej cegły, po jednym w każdym rogu."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"Kolczasta roślina w niskiej, kwadratowej donicy, z wysokimi szarymi trzcinami pośrodku i pierścieniem liści o czerwonych końcach wokół nich.",
+			"Trzciny są sztywne i spiczaste, niektóre pionowe, a inne pochylone.",
+			"Wąskie liście z ząbkowanymi brzegami sterczą z nich, szare z plamami pomarańczowego.",
+			"Liście w dolnym pierścieniu są grube i postrzępione, szaroniebieskie pośrodku i jaskrawoczerwone ku końcom, które zawijają się w dół.",
+			"Cierniste niebieskoszare łodygi skręcają się nad brązową glebą i na zewnątrz przez brzeg donicy, która jest zrobiona z grubych, zardzewiałych metalowych prętów."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"Wysoka kamienna postać w kapturze i długiej szacie, z dużym pierścieniem stojącym pionowo za jej ramionami i skrzydłami rozpościerającymi się z pierścienia.",
+			"Pod spiczastym kapturem nie ma twarzy, tylko czerń i dwoje ukośnych, jaskrawozielonych oczu.",
+			"Postać ma rzeźbione naramienniki i dużą broszę w kształcie łzy ze srebrzystym kamieniem na piersi.",
+			"Szata zwisa prosto do ziemi, zielonkawozłota u góry i matowoniebieska niżej, z czarnym panelem wzdłuż przodu.",
+			"Pierścień jest tego samego jasnozłotego koloru i otwarty u góry, gdzie jego dwa końce zagina się w cienkie kolce.",
+			"Po każdej jego stronie są trzy małe skrzydła, z długimi, zakrzywionymi ostrzami zamiast piór.",
+			"Wir jaskrawoniebieskiego światła unosi się nad kapturem, wewnątrz pierścienia, a z niego wychodzi w jednym kierunku długi niebieski promień."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"Gruby, wygięty drewniany słup z małą, pustą tablicą wiszącą na krótkim metalowym wysięgniku.",
+			"Tablica jest płaska u góry i spiczasta u dołu, z panelem z gładkiego, złotobrązowego drewna w grubej ramie z zielononiebieskiego metalu.",
+			"Wysięgnik wystaje z ciemnoniebieskiego metalowego kołnierza blisko wierzchołka słupa.",
+			"Słup jest szarobrązowy, a jego dół jest osadzony w ciężkim bloku z wytartego niebieskiego metalu."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"Krótki, prosty odcinek niskiej kamiennej balustrady między dwoma kwadratowymi filarami.",
+			"Filary mają schodkowe podstawy i szerokie, płaskie wierzchy z jasnego kamienia nakrapianego na niebiesko.",
+			"Między nimi biegnie gruba poręcz, oparta na dwóch gładkich, kwadratowych słupkach z wolną przestrzenią między nimi.",
+			"Słupki stoją na niskim rzędzie bloków o żółtawym odcieniu.",
+			"Reszta kamienia to mieszanka szarości i morskiej zieleni, wyszczerbiona i poplamiona."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"Narożnik niskiej kamiennej balustrady, z dwoma krótkimi, prostymi odcinkami, które spotykają się pod kątem prostym.",
+			"Kwadratowy filar stoi w narożniku i kolejny na każdym końcu, ze schodkowymi podstawami i szerokimi, płaskimi wierzchami z jasnego kamienia nakrapianego na niebiesko.",
+			"Między filarami biegną grube poręcze, każda oparta na dwóch gładkich, kwadratowych słupkach z wolną przestrzenią między nimi.",
+			"Słupki stoją na niskim rzędzie bloków o żółtawym odcieniu.",
+			"Reszta kamienia to mieszanka szarości i morskiej zieleni, wyszczerbiona i poplamiona."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"Duży niebieski ptak ze skrzydłami jak u nietoperza, przycupnięty nad swoimi jajami w gnieździe na szczycie głazu.",
+			"Gniazdo jest szerokie, płytkie i zrobione z brązowych gałązek, a głaz pod nim jest szarozielony i omszały, z mniejszymi skałami wokół.",
+			"Ciało ptaka jest pokryte postrzępionymi, głęboko niebieskimi piórami, a z tyłu sterczy długi, pierzasty ogon.",
+			"Jego głowa jest wyciągnięta do przodu i nisko, z jaskrawoniebieskimi oczami i haczykowatym, jasnoszarym dziobem, otwartym tak, że widać czerwone wnętrze.",
+			"Skrzydła są z bladoniebieskiej skóry z fioletowymi brzegami, wyginają się na obie strony i zwisają poza brzeg gniazda.",
+			"Trzy nakrapiane, bladoniebieskie jaja leżą przy jego pazurzastych łapach."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"Wysoki, szorstki stożek z brązowej ziemi, pełen okrągłych czarnych dziur, z grubą niebieską rurą wychodzącą z niego.",
+			"Boki stożka są głęboko żłobkowane, a on sam zwęża się do kilku postrzępionych szczytów.",
+			"Pierścień z niebieskiego metalu leży wokół dołu, z czterema ciężkimi wspornikami, oznaczonymi ciemnymi, zakręconymi znakami.",
+			"Rura wychodzi nisko z jednej strony i zagina się w dół do ziemi, z mosiężnymi kołnierzami wokół niej i jaskrawoczerwonym kółkiem zaworu na górze.",
+			"Ziemia wokół stożka jest ciemnym błotem."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"Mały, kwadratowy grobowiec z ciemnego kamienia z wysokim, spiczastym niebieskim dachem i miedzianymi iglicami.",
+			"Dach jest pokryty dużymi, zaokrąglonymi łuskami, a na jego szczycie stoi długa miedziana iglica.",
+			"Cztery krótsze iglice, otoczone cierniami, stoją wokół dachu na rogach ścian.",
+			"Między dwiema przednimi na szczycie ściany przycupnęła szara kamienna bestia z rogami, spiczastym pyskiem i rozpostartymi nietoperzymi skrzydłami.",
+			"Pośrodku każdej ściany są zamknięte kamienne drzwi, w spiczastym łuku w kolorze miedzianobrązowym.",
+			"Długie, jaskrawoczerwone chorągwie wiszą po obu stronach przednich i tylnych drzwi.",
+			"Kwadratowe stopnie z ciemnego kamienia prowadzą w dół do ziemi ze wszystkich stron."
+		]
+	},
+	"Tower": {
+		"text": [
+			"Niska, gruba, kwadratowa wieża z szarozielonego kamienia, jednakowa ze wszystkich czterech stron, z niebieskim dachem z łupka.",
+			"Ściany to duże, popękane bloki bez drzwi i okien, które pochylają się do środka ku górze.",
+			"Dach ma dwie kalenice, które krzyżują się pośrodku, więc nad każdą ścianą jest mały szczyt.",
+			"Grube brązowe belki obramowują każdy szczyt i wyginają się w dół i na zewnątrz do rogów, gdzie podtrzymują je ciemne, wygięte zastrzały.",
+			"Żelazne balustrady ze spiczastymi prętami stoją wzdłuż obu kalenic i krzyżują się pośrodku."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"Szeroka drewniana tablica ogłoszeń uniesiona na dwóch grubych słupach, z rzędem czerwonych kolców wzdłuż góry i czerwonymi chorągwiami po bokach.",
+			"Tablica jest z brązowych desek w ciemnej metalowej ramie, a do niej przypięte są postrzępione papiery, niektóre pokryte zamazanymi liniami, a jeden mały z surowym rysunkiem czarnym atramentem.",
+			"Kolce to pięć trójkątów z czerwonego drewna obrzeżonych ciemnym metalem, z najwyższym pośrodku.",
+			"Chorągwie zwisają z dwóch drewnianych drągów, które odchylają się ukośnie w górę i na zewnątrz od boków tablicy i mają stalowe groty na końcach.",
+			"Pod papierami jest gruby drewniany występ, a pod nim stoją słupy.",
+			"Tył wygląda tak samo, razem z papierami."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Gigantyczny mechaniczny parasol z fioletowego materiału i mosiądzu, stojący pionowo w grubej niebieskiej metalowej podstawie.",
+			{
+				"storm=no": "Parasol jest zamknięty i tworzy wysoki, wąski stożek.",
+				"storm=yes": "Parasol jest szeroko otwarty i tworzy szeroką fioletową kopułę, znacznie szerszą niż podstawa."
+			},
+			{
+				"storm=no": "Ciężkie, przegubowe mosiężne żebra są złożone wokół zewnętrznej strony materiału, który u dołu wybrzusza się w fioletowe fałdy.",
+				"storm=yes": "Ciężkie, przegubowe mosiężne żebra biegną w dół po zewnętrznej stronie materiału od wierzchołka, a ich cienkie, haczykowate końce sięgają poza spiczasty brzeg."
+			},
+			"Pod materiałem krótki mosiężny drąg schodzi w dół do podstawy, która jest gładkim walcem w głębokim kolorze niebieskim z mosiężnym kołnierzem u góry i mosiężnym brzegiem u dołu."
+		]
+	},
+	"Wall": {
+		"text": [
+			"Krótki odcinek grubego, wysokiego kamiennego muru, z własnym wąskim dachem wzdłuż góry.",
+			"Mur jest zbudowany z dużych, popękanych, szarozielonych bloków, z grubszym filarem na każdym końcu, który poszerza się ku ziemi.",
+			"Dach jest z niebieskiego łupka w ramie z ciężkich brązowych belek i opada na obie strony, wyginając się na zewnątrz poza mur u dołu.",
+			"Ciemne, wygięte zastrzały na filarach podtrzymują brzegi dachu.",
+			"Żelazna balustrada ze spiczastymi prętami biegnie wzdłuż szczytu dachu."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"Narożnik grubego, wysokiego kamiennego muru, z wąskim dachem wzdłuż góry, który skręca razem z nim.",
+			"Mur jest zbudowany z dużych, popękanych, szarozielonych bloków i jest szerszy u dołu niż u góry.",
+			"Na zewnątrz narożnika środkowa część muru jest nieco cofnięta.",
+			"Dach jest z niebieskiego łupka w ramie z ciężkich brązowych belek, a jego połacie wyginają się na zewnątrz poza mur u dołu.",
+			"Ciemne, wygięte zastrzały na murze podtrzymują brzegi dachu.",
+			"Żelazna balustrada ze spiczastymi prętami biegnie wzdłuż szczytu dachu i zagina się pod kątem prostym."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Trzy drewniane beczki stoją blisko siebie, otwarte u góry i prawie pełne wody.",
+			"Woda jest jaskrawoturkusowa, z małymi kręgami na całej powierzchni.",
+			"Beczki są ciemnobrązowe, z sękami i wzorami słojów, a ich grube brzegi są jasne i postrzępione.",
+			"Każda beczka ma dwie ciężkie obręcze z wgniecionego niebieskiego metalu."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"Okrągła, otwarta świątynia z jasnego, omszałego kamienia, z jednym jaskrawoniebieskim basenem na dachu i drugim na podłodze pod nim.",
+			"Basen na dachu ma wokół siebie niską kamienną balustradę, a za balustradą dach opada szerokimi, okrągłymi stopniami.",
+			"Białe światło wiruje w wodzie.",
+			"Krąg kolumn podtrzymuje dach. Kolumny są z gołego szarego kamienia u góry i pomalowane na ciemnoniebiesko u dołu.",
+			"Między kolumnami nie ma ścian.",
+			"Dolny basen wypełnia środek podłogi i świeci tym samym jasnoniebieskim światłem.",
+			"Kolejne okrągłe stopnie, zielone od mchu, prowadzą w dół do ziemi."
+		]
+	},
+	"Well": {
+		"text": [
+			"Okrągła kamienna studnia pod stromym czerwonym dachem, z roślinami rosnącymi wokół.",
+			"Dwa grube, krzywe pnie drzew, po jednym z każdej strony studni, podtrzymują dach.",
+			"Dach ma grube, nierówne czerwone gonty, pokryte żółtozielonym mchem, oraz długą belkę wzdłuż szczytu, która po obu końcach wygina się ku górze i kończy się szpicem.",
+			"Latarnia ze świecącym pomarańczowym szkłem wisi na krótkiej belce przy jednym końcu dachu.",
+			"Między pniami jest drewniany walec z rączką o czterech ramionach, a z walca zwisa do studni lina.",
+			"Studnia jest zbudowana z niebieskiego kamienia i ma dwie drewniane obręcze wokół siebie.",
+			"Liściaste pnącza zwisają nad jej brzegiem, a paprocie rosną wokół jej podstawy, na okrągłej podłodze z niebieskich płyt brukowych."
+		]
+	}
+}

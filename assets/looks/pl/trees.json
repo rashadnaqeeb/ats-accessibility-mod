@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Błyszczący, niebieskoczarny morski potwór, zakorzeniony w ziemi zamiast drzewa.",
+			"Każdy stoi na pierścieniu grubych, spiczastych korzeni, rozłożonych w kształcie gwiazdy. To, co wyrasta ze środka pierścienia, ma kilka postaci.",
+			"Niektóre to para ogromnych, długich szczęk, skierowanych prosto w górę i szeroko otwartych, z długimi, cienkimi kolcami zamiast zębów.",
+			"Niektóre to wysokie, spiczaste stożki z postrzępionym dolnym brzegiem. Z jednej strony stożka jest szczelina pełna zębów albo twarz ryby z wyłupiastymi oczami i szeroko otwartym, wyjącym pyskiem.",
+			"Inne to szerokie głowy z kapturem na grubych szyjach, z szerokim pyskiem pełnym kłów z przodu i skupiskiem błyszczących, wyłupiastych oczu z tyłu.",
+			"Kilka to grube, łuskowate łodygi, które u góry kończą się czerwonym kwiatem o ząbkowanych płatkach."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Drzewo z bladą korą w kolorze popiołu, najczęściej pod spiczastą koroną z dużych, zachodzących na siebie liści.",
+			"Liście są od góry matowożółte lub ciemnooliwkowozielone, a wokół dolnej części korony ciemne niebieskozielone.",
+			"Niektóre korony są tak szerokie i niskie, że prawie zasłaniają pień. Inne siedzą wysoko na gołym pniu z kilkoma krótkimi białymi gałęziami, a niektóre mają drugi, mniejszy szczyt obok pierwszego.",
+			"Kilka z tych drzew nie ma korony wcale i są tylko złamanymi, pustymi i poszczerbionymi u góry pniakami.",
+			"Postrzępione pęknięcia, które świecą na czerwono i pomarańczowo, biegną w dół pniaków i niektórych pni.",
+			"Wokół korzeni rosną postrzępione, skórzaste zielone rośliny."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Dziwne drzewo, w połowie z gołego szarego drewna, w połowie z niebieskiej skały, najczęściej z wielkim głazem na wierzchu zamiast liści.",
+			"Głaz jest jaskrawoniebieski i bryłowaty, z jednym lub kilkoma ostrymi szczytami i żółtozielonym mchem w szczelinach.",
+			"Niektóre z tych drzew mają gruby, skręcony pień pod głazem, a wokół niego zwisają długie korzenie.",
+			"Inne w ogóle nie mają pnia, a głaz jest utrzymywany w powietrzu przez kilka cienkich, krzywych korzeni.",
+			"W kilku głaz leży na ziemi, a z niego prosto w górę wyrastają gołe szare gałęzie.",
+			"Wokół dołu leżą gładkie niebieskie kamienie."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Cierniste drzewo z niebieskozieloną korą i szerokimi liśćmi ułożonymi w kształt dużych kwiatów.",
+			"Większość ma gruby, skręcony pień, który biegnie przy ziemi, a potem skręca w górę, z dużymi cierniami na całej długości.",
+			"Liście są szerokie i spiczaste i rosną w warstwowych kręgach na końcach gałęzi. Są albo jaskrawoczerwone z fioletowymi końcami, albo szarawoliliowe z bladożółtymi brzegami.",
+			"Inne mają prosty, sztywny pień z postrzępionymi pierścieniami na całej wysokości i jedną dużą kulę zachodzących na siebie szarofioletowych liści na wierzchu.",
+			"U dołu rosną gołe, powiązane w supły korzenie, często z cienkimi łodygami liści w rdzawym kolorze albo paprocie w kolorze czerwonym lub jaskrawoniebieskim."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Ogromny różowy koral na grubym zielonym pniu, w kształcie złożonej dłoni z palcami skierowanymi w górę.",
+			"Koral jest postrzępioną misą, otwartą u góry, z wysokimi, tępymi szpicami wyrastającymi z jej brzegu, najdłuższymi po jednej stronie.",
+			"Jest ciemnoróżowy i czerwony, a od spodu fioletowy, a wnętrze ma smugi bladego liliowego koloru.",
+			"Mniejsza misa z tego samego koralu wystaje z jednej strony.",
+			"Pień jest krótki i gładki, szeroki u dołu, w ciemnym morskim zielonym kolorze, który tam, gdzie styka się z koralem, przechodzi w fioletowy.",
+			"Wokół pnia stoją pionowe łodygi ciemnozielonych wodorostów z falbaniastymi liśćmi."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Drzewo w niebieskoszarym kolorze, wyglądające na martwe, bez liści, tylko z gołym drewnem i ostrymi szpicami.",
+			"Niektóre mają jeden cienki pień, który u góry zwęża się do szpica, z dwiema lub trzema krótkimi, cierniowymi gałęziami i złocistożółtą plamą na korze nisko przy ziemi.",
+			"Inne mają gruby, głęboko żłobiony pień, który pochyla się na bok i rozdziela na kilka krótkich, zakrzywionych gałęzi.",
+			"U dołu rosną kolczaste paprocie, ciemnofioletowe z jaskrawoniebieskimi końcami, wśród plątaniny bladych, powiązanych w supły korzeni."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Roślina morska duża jak drzewo, wyrastająca z szerokiego pierścienia długich, ciemnoniebieskich liści, które leżą na ziemi.",
+			"Kelpwood występuje w dwóch całkiem różnych odmianach.",
+			"Niektóre rośliny to wysokie kępy wodorostów, z długimi, falistymi zielonymi liśćmi wokół środkowej łodygi. Liście mogą być luźne i wąskie, krótkie i kolczaste z kilkoma złocistożółtymi albo grube i zwisające.",
+			"Inne to dzbanecznik w kształcie grubego dzbana.",
+			"Dzban jest otwarty u góry, z grubą, żebrowaną wargą w kolorze brązowym lub jaskrawoczerwonym i turkusową cieczą w środku, a jeden liść wygina się nad otworem.",
+			"Jego skóra jest jaskrawozielona albo pomarańczowobrązowa z niebieskoszarymi plamami."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Głęboko zielone leśne drzewo, najczęściej wysoka, ostro zakończona jodła.",
+			"Gałęzie jodeł zwisają w postrzępionych warstwach, jaśniejsze zielone u góry i ciemniejsze niżej.",
+			"Niektóre jodły są proste i gęste, z gałęziami sięgającymi prawie do ziemi. Inne mają tylko małą, spiczastą koronę na długim, gołym pniu, który może się pochylać lub wyginać na boki, z krótkimi, ostrymi, połamanymi gałęziami.",
+			"Ich kora jest ciemnobrązowa, a przy korzeniach i sękach robi się pomarańczowa.",
+			"Kilka drzew to nie jodły, tylko potężne stare drzewa z szeroką, kopulastą koroną z liści i grubym, szarym, głęboko pofałdowanym pniem.",
+			"Wokół dołu rosną szerokolistne zielone rośliny i małe, gołe sadzonki."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Najczęściej niebieski grzyb wielkości drzewa, nakrapiany ciemnymi dziurami.",
+			"Prawie wszystkie stoją w pierścieniu płaskich, zaokrąglonych, niebieskozielonych płatów, które leżą na ziemi i mają takie same ciemne plamy.",
+			"Niektóre mają zwisający kapelusz z postrzępionym brzegiem, na grubej szarej łodydze z falbaniastym kołnierzem wokół niej. Na wielu z nich leży na kapeluszu gigantyczny niebieskoszary owad z użyłkowanymi pomarańczowymi skrzydłami.",
+			"Niektóre mają bardzo szeroki, płaski kapelusz na cienkiej łodydze.",
+			"Inne są u góry rozszerzone w szeroką, żebrowaną misę, z której na długich, zakrzywionych szypułkach wyrastają małe, jaskrawoniebieskie grzyby.",
+			"A niektóre w ogóle nie są grzybami, tylko ogromnymi bladoniebieskimi muszlami ślimaków, z wysokimi, cienkimi kolcami sterczącymi z wierzchu."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Gigantyczna muszla morska rosnąca na krótkim, grubym pniu drzewa.",
+			"Pień jest w morskim zielonym kolorze i żłobiony, a u dołu się rozszerza. Ciemnozielone wodorosty często zwisają wokół jego górnej części.",
+			"Muszla składa się z dwóch zaokrąglonych połówek, otwartych z jednego brzegu. Jest dużo szersza od pnia, a w środku ciemnofioletowa.",
+			"Niektóre muszle mają zakrzywione pasy zielone, niebieskie i w kolorze przygaszonego różu, a inne są bladozielone ze spiralą na każdej połówce.",
+			"Niektóre są otwarte tylko trochę. Pozostałe są otwarte szerzej, a z nich wyrasta gładki liliowy koral, rozgałęziony jak rogi jelenia.",
+			"Często mniejsza muszla, czasem jaskrawoniebieska, rośnie na pniu albo na grzbiecie dużej."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Blady, mięsisty potwór, zakorzeniony w ziemi zamiast drzewa przez pierścień grubych, spiczastych, ciemnoniebieskich korzeni.",
+			"Jego skóra jest niebieskawobiała, a występuje w dwóch odmianach.",
+			"Jedna to para gigantycznych szczęk jak u krokodyla, skierowanych prosto w górę i szeroko otwartych, z pomarszczonym, obrzmiałym gardłem poniżej. Wnętrze jest ciemnoczerwone i pokryte czarnymi hakami, a spomiędzy szczęk sterczą długie, ciemne ciernie.",
+			"Druga to gruba łodyga pokryta białymi łuskami, każda obrysowana na czarno. U góry otwiera się w duży kwiat z ciemnoczerwonymi płatkami z białymi brzegami, które kończą się długimi nitkami, wokół czarnego otworu pełnego cienkich, kolczastych gałązek."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Roślina wielkości drzewa z ogromnymi okrągłymi liśćmi na wysokich, wygiętych łodygach.",
+			"Każda łodyga jest ciemnoniebieska i gładka, a u góry się zagina, więc liść opada ukośnie na jedną stronę.",
+			"Liście mają faliste brzegi i ciemne żyłki. Niektóre są jaskrawozielone, a inne mają wzór w kolorach fioletowym, niebieskozielonym i zielonym.",
+			"Jedna odmiana ma pojedynczą łodygę z jednym fioletowo-zielonym liściem i pionowymi łodygami ciemnozielonych wodorostów wokół dołu.",
+			"Druga odmiana to pęk łodyg z liśćmi na każdej wysokości i kilkoma małymi pomarańczowymi liśćmi blisko dołu."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Gęsta kępa bambusa, z górną połową ukrytą pod długimi, zwisającymi zielonymi liśćmi.",
+			"Kilka grubych, pierścieniowanych łodyg stoi blisko siebie pośrodku, zielonych, niebieskoszarych albo żółtawych.",
+			"Liście są wąskie i zwisają w wielu zachodzących na siebie warstwach. U góry kończą się szpicem, a niżej się rozszerzają, więc cała roślina ma kształt stożka.",
+			"Niektóre są jaskrawozielone u góry, a inne ciemnozielone, a wiele ciemnieje do niebieskiego ku dolnemu brzegowi.",
+			"Krótsze, spiczaste pędy z kilkoma luźnymi liśćmi stoją na zewnątrz, a szerokie wachlarze jasnozielonych liści pokrywają ziemię pod spodem."
+		]
+	}
+}

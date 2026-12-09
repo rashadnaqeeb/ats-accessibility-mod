@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Gigantyczna czaszka z jasnej, niebieskoszarej skały, z ciemną jaskinią pod górnymi zębami.",
+			"Tył czaszki leży na ziemi jako szorstki, zaokrąglony kopiec, a przód twarzy jest uniesiony.",
+			"Nie ma żuchwy. Gruba płyta skały opada od każdego policzka do ziemi, a jaskinia otwiera się między tymi dwiema płytami.",
+			"Nad krótkim rzędem zębów widać otwór nosowy, poplamiony ciemnoczerwono, i dwa głębokie, okrągłe oczodoły.",
+			"Czoło nad nimi pokrywają długie bruzdy.",
+			"Smugi żółtozielonego mchu i rdzawej czerwieni biegną w dół po policzkach.",
+			"Czaszka stoi na sześciokątnej, stopniowanej platformie z jasnego, popękanego kamienia."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Mały fort bez dachu: sześciokątny pierścień kamiennego muru wokół pustego dziedzińca, z kwadratową wieżą w jednym narożniku.",
+			"Wieża jest niska i gruba, ale wznosi się wyraźnie ponad mur.",
+			"Zbudowana jest z ciemnoniebieskoszarej cegły i ma wąskie, ostrołukowe okna.",
+			"Jej płaski szczyt jest szerszy niż sama wieża i ma duży kamienny blok w każdym narożniku.",
+			"Mur jest z ciemnego, popękanego kamienia, a na wierzchu ma jasnozielone płyty. W każdym z pozostałych narożników podpiera go gruby słup.",
+			"W jego bokach są ostrołukowe przejścia bez drzwi.",
+			"Fort stoi na sześciokątnej, stopniowanej platformie z wytartego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"Pień ogromnego starego drzewa z twarzą smutnego starego człowieka.",
+			"Wierzch pnia jest odłamany ukośnie, a jaskrawozielony mech pokrywa go w miejscu, gdzie byłyby włosy.",
+			"Jego grube brwi to też mech. Pośrodku unoszą się ukośnie w górę ze zmartwienia, nad małymi, ciemnymi oczami z ciężkimi workami pod spodem.",
+			"Ma długi, wąski nos i obwisłe wąsy z zielonego mchu.",
+			"Pod wąsami kora spływa w dół głębokimi fałdami, które tworzą brodę i rozszerzają się w podstawę pnia.",
+			"Kora twarzy ma ciepły, jasnobrązowy kolor.",
+			"Z każdej strony wystaje cienka, naga gałąź.",
+			"Pień stoi pośrodku sześciokątnej, stopniowanej platformy z jasnego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Trzy maleńkie, puste domy stoją w luźnym trójkącie, a między nimi leżą ciemne głazy.",
+			"Każdy dom ma szarobiałe tynkowane ściany między jasnymi słupami i stromy, ciemnoniebieski dach z grubymi, wypukłymi krawędziami.",
+			"Jeden dom jest nieco większy od pozostałych i ma krótkie skrzydło z jednej strony.",
+			"Domy są przechylone pod różnymi kątami, a jeden jest zapadnięty tak głęboko, że jego ściany ledwo wystają nad ziemię.",
+			"Domy nie mają drzwi ani prawdziwych okien, tylko kilka małych czarnych otworów w tynku.",
+			"Głazy mają ostre krawędzie i są niebieskoczarne, a niektóre są długie jak dom.",
+			"Wszystko stoi na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia z plamami żółtawego mchu."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Jeden postrzępiony namiot, a obok niego czarny sztandar na słupie.",
+			"Namiot jest długi i niski, ma dwie skośne ściany, które łączą się na górze, i jest rozpięty między dwoma grubymi drewnianymi słupami, po jednym na każdym końcu.",
+			"Ściany namiotu są z jasnego, łatanego płótna.",
+			"Jaskrawoczerwona plama o postrzępionych brzegach biegnie po nich od góry w dół, a oba końce namiotu są ciemnoczerwone.",
+			"Krótkie liny przywiązują ściany namiotu do kołków.",
+			"Sztandar wisi na poprzeczce przy grubym słupie, który jest wyższy od namiotu. To zwykły czarny materiał, ścięty w szpic na dole.",
+			"Na platformie nie stoi nic więcej. Jest sześciokątna, stopniowana i zrobiona z popękanego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Gigantyczna czaszka podobna do ludzkiej, o gniewnym wyrazie, leży wśród skał.",
+			"Kość jest stara i zżółkła, a góra czaszki jest szeroka, gładka i kopulasta.",
+			"Głębokie bruzdy biegną w górę czoła między dwiema ostro skośnymi brwiami, nad pustymi czarnymi oczodołami.",
+			"Nos to ciemny trójkątny otwór, a pod nim rząd dużych górnych zębów spoczywa na ziemi.",
+			"Brakuje żuchwy.",
+			"Bryły ciemnego niebieskoszarego kamienia leżą przy bokach i z tyłu czaszki, sięgając mniej więcej do kości policzkowych.",
+			"Czaszka i skały leżą na sześciokątnej, stopniowanej platformie z jasnego, popękanego kamienia z kilkoma plamami mchu."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"Gigantyczna małża, szeroko otwarta, a w środku perła wielkości głazu.",
+			"Dolna muszla leży płasko, a wokół jej brzegu sterczą ostre kolce.",
+			"Górna muszla stoi za perłą i zakrzywia się do przodu nad nią, a jej brzeg ma tępe, haczykowate końce.",
+			"W środku obie muszle są jaskrawopomarańczowe i świecą.",
+			"Perła jest kremowobiała i bardzo lśniąca.",
+			"Zewnętrzna strona małży ma matowy kolor kości słoniowej, z tyłu bardziej zielonkawy, gdzie od zawiasu rozchodzą się w górę długie żebra.",
+			"Małża spoczywa na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Nagie żebra i połamany kręgosłup dużej bestii, do połowy zagrzebane w ziemi.",
+			"Kręgosłup to zakrzywiony rząd grubych, jasnych kości, leżący w poprzek pośrodku, z przerwą.",
+			"Po obu stronach długie, ostre żebra sterczą z ziemi i zakrzywiają się ku sobie.",
+			"Niektóre są wysokie, a inne niskie albo prawie całkiem zagrzebane.",
+			"Nie ma czaszki.",
+			"Wokół kości leżą niebieskoczarne skały o ostrych krawędziach.",
+			"Pod nimi jest sześciokątna, stopniowana platforma z niebieskozielonego kamienia z plamami żółtego mchu."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Prosta barykada z zaostrzonych pali, a obok niej pusta tablica na słupie.",
+			"Barykada to jedna długa belka, uniesiona nad ziemię przez trzy pary skrzyżowanych pali.",
+			"Każdy pal to gruby drewniany słup zaostrzony na czubku, z niebieskim pasem pod końcówką.",
+			"W każdej parze jeden pal jest wyższy i sięga wyraźnie ponad belkę.",
+			"Tablica to zwykła deska przymocowana do słupa, bez żadnego napisu.",
+			"Ciemne, kanciaste głazy leżą u podstawy pali i wokół słupa.",
+			"Wszystko stoi na sześciokątnej, stopniowanej platformie z omszałego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Jedna bardzo duża złota roślina, gęsta kępa ogromnych liści, rosnących z jednego miejsca.",
+			"Liście są szerokie i sztywne, z głębokimi, spiczastymi zębami wzdłuż brzegów, a wiele końcówek zwija się w haczyki.",
+			"Najwyższe stoją pionowo pośrodku.",
+			"Pozostałe pochylają się na zewnątrz warstwami, aż do małych, pomarszczonych liści wokół podstawy.",
+			"Mają jasny, ciepły złoty kolor, który wewnątrz kępy przechodzi w pomarańczowobrązowy.",
+			"Roślina rośnie pośrodku sześciokątnej, stopniowanej platformy z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Grupa wysokich, ostrych kolców lodu, wznoszących się prosto w górę z kamiennej platformy.",
+			"Mają jasny turkusowy kolor, świecą, są zupełnie gładkie, a każdy zwęża się w bardzo cienki czubek.",
+			"Najwyższy stoi przy jednej krawędzi platformy i jest kilka razy wyższy od najmniejszego.",
+			"Pozostałe stoją rozproszone na reszcie platformy, w różnych rozmiarach.",
+			"Przy podstawie większe kolce rozszerzają się w grubą, nierówną warstwę lodu, która rozlewa się po kamieniu.",
+			"Pod najwyższym kolcem ten lód sięga na stopnie platformy.",
+			"Platforma jest sześciokątna i zrobiona z matowego szarozielonego kamienia."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Trzy duże pierścienie z ciemnoniebieskiego kamienia obracają się w powietrzu wokół świecącej kuli, a wokół nich są niebieskie błyskawice.",
+			"Nic ich nie podtrzymuje ani nie łączy.",
+			"Pierścienie leżą jeden w drugim, każdy przechylony pod własnym kątem.",
+			"Dwa zewnętrzne pierścienie są wąskie i proste, w mieszanych odcieniach czerni, turkusu i jasnego błękitu.",
+			"Wewnętrzny pierścień jest szeroki i płaski, złożony z czterech segmentów, z zakrzywionymi runami, które świecą jaskrawoniebiesko.",
+			"Kula pośrodku ma wyrzeźbioną spiralę i świeci takim samym niebieskim światłem.",
+			"Rozwidlone błyskawice sięgają od pierścieni nad ziemię, wokół nich jest niebieskie światło, a obok przepływają okrągłe białe iskry.",
+			"Pod spodem jest pusta, sześciokątna, stopniowana platforma z jasnego, omszałego kamienia."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Duży garb nagiej szarej skały z niską, ciemną jaskinią na jednym końcu i krótkim drewnianym pomostem przed nią.",
+			"Skała jest najwyższa nad wejściem do jaskini i opada w dół za nim.",
+			"Jej powierzchnia jest pobruzdowana i pofałdowana, z plamami zielonego i żółtawego mchu.",
+			"Pomost składa się z kilku zakrzywionych brązowych desek.",
+			"Jego wewnętrzny koniec jest wciśnięty w jaskinię, a zewnętrzny spoczywa na dwóch grubych drewnianych słupach z niebieskimi pasami blisko szczytu.",
+			"Mniejsze głazy leżą przy bokach skały.",
+			"Wszystko stoi na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Dwa gigantyczne kamienne miecze wbite ostrzem w dół w ziemię.",
+			"Pochylają się w różne strony, jeden jest większy od drugiego, a dolna część każdego ostrza jest zakopana.",
+			"Rękojeści są z jasnego, wytartego kamienia, z długimi okrągłymi chwytami, kulą na końcu i szerokimi, wyszczerbionymi jelcami.",
+			"Ostrza są szerokie i stalowoniebieskie, z wycięciami wzdłuż krawędzi i ciemnym, poplamionym rdzą pasem pośrodku.",
+			"Pęknięcie biegnie w poprzek większego ostrza blisko ziemi.",
+			"Niebieskoczarne głazy leżą wokół mieczy, na sześciokątnej, stopniowanej platformie z omszałego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Zbita kępa bardzo dużych niebieskich kryształów, pochylonych na zewnątrz od środka we wszystkich kierunkach.",
+			"Dwa z nich są znacznie wyższe od reszty, grube u podstawy i zwężające się w ostry czubek.",
+			"Mniejsze rosną wokół podstawy tych dwóch.",
+			"Kryształy są jaskrawoniebieskie i przejrzyste, pokryte siatką jaśniejszych linii, a na czubkach ciemnieją do granatowego.",
+			"Ich boki są płaskie, z ostrymi krawędziami między nimi.",
+			"Rosną ze środka sześciokątnej, stopniowanej platformy z matowego szarozielonego kamienia."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Ogromna, tłusta, złota ropucha siedzi ze złożonymi nogami i zadowolonym wyrazem pyska.",
+			"Jej obrzmiała broda wybrzusza się z przodu i zajmuje prawie połowę ciała.",
+			"Nad brodą jest bardzo szeroka paszcza z zaciśniętymi wargami, opuszczonymi w kącikach.",
+			"Wyżej są dwoje okrągłych, jasnych oczu z ciemnymi szparami zamiast źrenic, do połowy przykrytych ciężkimi powiekami.",
+			"Grzbiet opada gładko z tyłu, a nogi to proste zaokrąglone bryły po bokach ciała.",
+			"Złoto jest głębokie i lśniące, z brązowymi cieniami w fałdach, niebieskawymi plamami i siatką jaśniejszych linii na brodzie.",
+			"Ropucha siedzi pośrodku sześciokątnej, stopniowanej platformy z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Wysoki zielony głaz stojący unosi się w powietrzu, przytrzymywany łańcuchami.",
+			"Głaz jest najszerszy trochę powyżej środka. Zwęża się w wysoki szczyt u góry i tępy czubek na dole, a ten dolny czubek wisi tuż nad ziemią.",
+			"Jest szmaragdowozielony, z odcieniami turkusu.",
+			"Przód jest rzeźbiony w zakrzywione linie: mały oko w kształcie rombu na górze, dwie łodygi, które zwijają się od niego w dół, i szeroki półksiężyc z końcami skierowanymi w górę.",
+			"Pod półksiężycem gruba, ciemna żelazna obroża opasuje głaz.",
+			"Trzy ciężkie, niebieskoczarne łańcuchy opadają ukośnie od obroży do krótkich drewnianych kołków.",
+			"Kołki stoją przy brzegu pustej, sześciokątnej, stopniowanej platformy z jasnego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"Mały, solidny klasztor o dwóch kondygnacjach, z wielkimi głazami usypanymi wokół ścian.",
+			"Górna kondygnacja jest znacznie mniejsza od dolnej i stoi pośrodku jej dachu.",
+			"Każda kondygnacja ma stromy, ciemnoniebieski dach o dwóch skośnych połaciach.",
+			"Ściany są z gładkiego, jasnego szaroliliowego tynku, a dolne narożniki podpierają grube słupy, które rozszerzają się ku ziemi.",
+			"Nie widać żadnych drzwi ani okien, tylko kilka maleńkich ciemnych otworów.",
+			"Głazy są ciemnoszare i niebieskozielone i zasłaniają dół ścian.",
+			"Pod nimi jest sześciokątna, stopniowana platforma z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Gigantyczny sęp stoi z uniesioną szyją i do połowy rozpostartymi skrzydłami.",
+			"Jego łysa głowa jest jaskrawoczerwona, z małymi czarnymi oczami i grubym, haczykowatym, niebieskoczarnym dziobem.",
+			"Długa, naga szyja jest pomarszczona i ma ciemniejszy czerwony kolor.",
+			"Pierś pokrywają jasnoniebieskie pióra, które ciemnieją do czarnego ku ogonowi.",
+			"Skrzydła są wysunięte od ramion, czarne i niebieskie, z zaokrąglonymi końcami i postrzępioną tylną krawędzią.",
+			"Sęp stoi na dwóch różowych, pazurzastych łapach i patrzy prosto przed siebie.",
+			"Na sześciokątnej, stopniowanej platformie z jasnozielonego, popękanego kamienia nie ma niczego więcej."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Cztery ciemne nagrobki stoją blisko siebie wśród postrzępionych szarych głazów.",
+			"Jeden stoi z tyłu, znacznie wyższy od reszty, z trójkątnym szczytem.",
+			"Trzy przed nim to grube płyty z zaokrąglonymi szczytami, na ciężkich podstawach, a każda jest przechylona pod innym kątem.",
+			"Wszystkie są z niebieskozielonego kamienia, wyszczerbionego na brzegach, z głębokim, ciemnym polem wciętym w przód.",
+			"Na polach nie ma imion, tylko blade plamy rdzawej czerwieni.",
+			"Platforma pod spodem jest sześciokątna i stopniowana, z takiego samego zimnego, omszałego kamienia."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Jasny wir powietrzny wiruje nad pustą kamienną platformą i jest na tyle szeroki, że zakrywa większą jej część.",
+			"Wiatr jest na wpół przezroczysty, mlecznobiały i zakurzony.",
+			"Widziany z góry, tworzy pierścienie w pierścieniach, z pustym miejscem pośrodku.",
+			"Cienkie, jasne linie biegną przez pierścienie, a jasne drobinki lecą wokół zewnętrznej krawędzi.",
+			"Pod wiatrem kilka niebieskoszarych głazów o ostrych krawędziach leży blisko brzegu platformy.",
+			"Platforma jest sześciokątna, stopniowana i niebieskozielona, z płytkim zagłębieniem pośrodku i kilkoma żółtymi plamami."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Gruba, kwadratowa kamienna wieża strażnicza z jaskrawoniebieskim dachem nad otwartym punktem widokowym na górze.",
+			"Ściany są z ciemnoszarej cegły, a w każdym narożniku gruba ceglana podpora rozszerza się stopniami ku ziemi.",
+			"Między tymi podporami każda strona ma jedno wąskie, ostrołukowe okno, czarne w środku.",
+			"Na górze ściany rozszerzają się, by utrzymać podłogę punktu widokowego, która ma duży blok jasnego kamienia w każdym narożniku.",
+			"Na każdym bloku stoi krótki drewniany słup, a cztery słupy podtrzymują dach, piramidę z niebieskich łupkowych płytek.",
+			"Punkt widokowy jest pusty.",
+			"Kilka kanciastych głazów leży u podstawy wieży, na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Stopniowana piramida z jasnego kamienia, w kształcie gwiazdy widzianej z góry.",
+			"Wznosi się tarasami, każdy mniejszy od poprzedniego, a krawędź każdego tarasu biegnie zygzakiem z ostrymi narożnikami.",
+			"Kanał turkusowej wody biegnie wokół występu każdego tarasu.",
+			"Ściany między kanałami są kremowobiałe, z małymi ciemnymi otworami, a w niektórych miejscach zwisają po nich jaskrawozielone pnącza.",
+			"Na szczycie jest gładka, spiczasta piramida, prawie biała, z cienkim ciemnym pasem wokół niej i rzędem wąskich szczelin poniżej pasa.",
+			"Świątynia stoi na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Mały krąg szorstkich stojących kamieni, z długimi płytami leżącymi w poprzek ich wierzchołków.",
+			"Stojące kamienie to krótkie, grube filary z ciemnej niebieskoszarej skały, popękane i z grubsza kanciaste.",
+			"Płyty są jaśniejsze, szare, z wytartymi, zaokrąglonymi końcami, a każda spoczywa na dwóch filarach.",
+			"Krąg jest prawie kompletny, ale są w nim przerwy, nad którymi nie ma płyty.",
+			"Wewnątrz jest tylko kilka luźnych, ciemnych głazów i żółty mech na ziemi.",
+			"Krąg stoi na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Skupisko ogromnych macek wznosi się z kałuży czarnej mgły.",
+			"Najgrubsze stoją pośrodku i uginają się na czubkach.",
+			"Są prawie czarne u dołu i lśniąco turkusowe u góry.",
+			"Wzór z grotów strzał biegnie w górę po ich grzbietach, a pod czubkami jest plama jaskrawej magenty.",
+			"Wokół nich zwijają się cieńsze, prostsze macki z okrągłymi czarnymi otworami blisko końców.",
+			"Mgła na dole jest czarna z odcieniem fioletu i nie widać w niej żadnego ciała.",
+			"Macki i mgła zakrywają większą część sześciokątnej, stopniowanej platformy z jasnego, popękanego kamienia."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Gigantyczna skrzynia ze skarbem, a za nią oparty wysoki pomarańczowy sztandar.",
+			"Skrzynia jest z czerwonobrązowego drewna, z wysoką, zaokrągloną pokrywą, a po pokrywie biegną grube srebrzyste stalowe pasy.",
+			"Na przodzie pokrywy jest okrągła metalowa płyta z twarzą gniewnego lwa, który ma świecące pomarańczowe oczy.",
+			"Dwa ciężkie zamki, po jednym z każdej strony pod twarzą, trzymają pokrywę zamkniętą.",
+			"Sztandar wznosi się zza jednego narożnika, na czarnym żelaznym drzewcu z grotem włóczni na szczycie.",
+			"Jego płótno jest zwykłe, ciemnopomarańczowe, zwisa z poprzeczki w miękkich fałdach i jest ścięte na dole w dwa długie szpice.",
+			"Oba stoją na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Gigantyczny kamienny posąg postaci w kapturze, z której nad ziemią widać tylko głowę, ramiona i pierś.",
+			"Kaptur jest wysoki i wąski, z szerokim otworem z przodu.",
+			"W środku nie ma twarzy, tylko lita czerń z dwojgiem małych, skośnych oczu, które świecą na pomarańczowo.",
+			"Pod kapturem płaszcz okrywa okrągłe, ciężkie ramiona i opada głębokimi fałdami po piersi.",
+			"Kamień jest niebieskoszary, z tyłu gładki, a z przodu popękany, i nie widać ani rąk, ani dłoni.",
+			"Bryły skały leżą wokół posągu, na sześciokątnej, stopniowanej platformie z omszałego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Mały kamienny budynek w kształcie starożytnej świątyni: długi, stromy dach na czterech narożnych filarach, a pod nim zamknięte pomieszczenie, cofnięte w głąb.",
+			"Dach pokrywają grube, nierówne łupkowe płytki w ciemnym turkusie, z plamkami żółtozielonego mchu między nimi.",
+			"Filary stoją na litej podstawie z szarych bloków, a między nimi widać ściany pomieszczenia.",
+			"Z przodu szerokie schody prowadzą w górę podstawy między dwiema skośnymi ścianami.",
+			"Na szczycie schodów są drzwi pomieszczenia. Są ciemne, z pionowymi prętami, w niebieskoszarej ościeżnicy z małym ostrołukowym zakończeniem.",
+			"Budynek stoi na sześciokątnej, stopniowanej platformie z jasnego kamienia z plamami mchu."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Cztery wysokie, połamane płyty z jasnego kamienia, prawie białego, stoją obok siebie w nierównym rzędzie.",
+			"W dwóch środkowych brakuje między nimi dużego, okrągłego kawałka.",
+			"Wyższa z tych dwóch jest wycięta głębokim łukiem, a jej szczyt wystaje nad szczeliną.",
+			"Ta obok jest wycięta pasującym łukiem, więc razem tworzą część okręgu.",
+			"Kanciaste runy są wyrzeźbione wzdłuż łuku na obu.",
+			"Dwie zewnętrzne płyty są niższe, popękane i puste, ze skośnymi, połamanymi szczytami.",
+			"Ciemnoniebieskie głazy leżą u podstawy, na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia z plamą żółtego mchu."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Gigantyczna tarcza ze złota i turkusu, w kształcie trumny, unosi się nad pustą kamienną platformą.",
+			"Wisi pionowo, lekko przechylona, i zwęża się u dołu do czubka tuż nad ziemią.",
+			"Rama jest z grubego, wytartego złota, z wcięciem w każdym górnym narożniku.",
+			"Wewnątrz ramy tarcza jest jaskrawoturkusowa, z ciemnymi, zwiniętymi pęknięciami.",
+			"Ze środka wystaje złota głowa potwora z ciężkimi, gniewnymi brwiami, jaskrawoniebieskimi oczami i długim, wąskim pyskiem skierowanym prosto w dół.",
+			"Druga strona tarczy ma identyczną głowę.",
+			"Platforma poniżej jest sześciokątna, stopniowana i zrobiona z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Wąska wieża ze stalowoniebieskiego kamienia, z czterema wysokimi kolcami na szczycie i pierścieniem krótszych wokół podstawy.",
+			"Wieża jest okrągła, opasana ciężkimi kamiennymi pasami i pokryta rzeźbionymi, wirującymi rowkami.",
+			"Mniej więcej w połowie wysokości kilka wąskich okien świeci jaskrawoczerwono.",
+			"Góra rozszerza się w płaski dach, na którym wyrzeźbiony jest znak w kształcie gwiazdy.",
+			"Cztery kolce stoją wokół krawędzi tego dachu, cienkie i postrzępione, z rdzawoczerwonymi plamami.",
+			"U podstawy pierścień kamiennych kolców pochyla się na zewnątrz, od wieży.",
+			"Wszystko stoi na sześciokątnej, stopniowanej platformie z jasnozielonego kamienia."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"Ruina kamiennego domu, z której został tylko jeden narożnik, a nad nim powiewa czerwona flaga.",
+			"Dwie ściany z dużych, ciemnych niebieskoszarych bloków łączą się w narożniku. Są tam najwyższe i obniżają się na obie strony.",
+			"Na wierzchu narożnika cienki drąg niesie długą czerwoną flagę z rozwidlonym końcem.",
+			"Wewnątrz narożnika połamane pomarańczowobrązowe belki opierają się pod dziwnymi kątami, a dwa krzywe drewniane stopnie prowadzą w górę do niskiego bloku kamienia.",
+			"Z przodu stoi nieuszkodzona lampa: smukły niebieski słup z małą pomarańczową latarnią na górze, pod szerokim dachem z podwiniętymi w górę rogami.",
+			"Wszystko stoi na sześciokątnej, stopniowanej platformie z jasnego niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Wielki mosiężny przyrząd pomiarowy: luneta uniesiona na czterech długich nogach, a pod nią leży kompas.",
+			"Nogi stoją na szerokiej mosiężnej podstawie, po dwie z każdej strony, a u góry łączy je poprzeczka.",
+			"Luneta leży w poprzek tej poprzeczki.",
+			"Luneta to gruba złota rura z ciemną szklaną soczewką z przodu, a wzdłuż jej górnej strony przymocowana jest smuklejsza rura.",
+			"Obok lunety z poprzeczki zwisa zakrzywiony mosiężny łuk do mierzenia kątów.",
+			"Kompas leży na podstawie między nogami. Ma okrągłą białą tarczę i grubą czerwoną igłę w kształcie rombu.",
+			"Podstawa stoi na stopniowanej, sześciokątnej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"Mały kamienny fort z dwóch części: szerokiego, niskiego bloku i mniejszej kwadratowej wieży na jego dachu.",
+			"Wokół górnej krawędzi obu części biegną blanki z kwadratowych kamiennych bloków.",
+			"Wieża stoi przy jednym końcu dachu, a na jej szczycie jest podłoga z brązowych desek.",
+			"Ściany są jasnoniebieskoszare, z małymi ciemnymi otworami, a przy ziemi mają zielone i żółte plamy.",
+			"Każdy narożnik niższej części podpiera gruby blok z ciemnego kamienia o skośnych bokach.",
+			"Proste drewniane drzwi w jednej z jego długich ścian są zamknięte.",
+			"Duże głazy o ostrych krawędziach leżą przy ścianach, na sześciokątnej, stopniowanej platformie z niebieskozielonego kamienia."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Jeden ogromny zielony korzeń wyrasta z ziemi, a wokół jego podstawy jest pierścień mniejszych korzeni.",
+			"Duży korzeń przy ziemi jest gruby jak pień drzewa.",
+			"Wznosi się w górę, na szczycie wygina się mocno w bok i sięga na zewnątrz, zwężając się w ostry, zakrzywiony czubek.",
+			"Jest oliwkowozielony, z głębokimi bruzdami i sękami, a ku czubkowi staje się jasnym turkusem.",
+			"Niektóre z mniejszych korzeni leżą na kamieniu, a inne unoszą końce i zwijają je w spirale.",
+			"Wszystkie wyrastają z jednego miejsca pośrodku sześciokątnej, stopniowanej platformy z jasnego niebieskozielonego kamienia."
+		]
+	}
+}

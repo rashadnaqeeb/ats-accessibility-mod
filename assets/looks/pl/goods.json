@@ -1,0 +1,446 @@
+{
+	"Blight Fuel": {
+		"text": [
+			"Strumień ognia wystrzeliwuje z końca stalowej dyszy.",
+			"Płomienie są prawie białe tam, gdzie się zaczynają, potem rozszerzają się w żółci, pomarańczu i czerwieni, a jaskrawoniebieskie pasy z cienkimi złotymi brzegami otaczają dyszę."
+		]
+	},
+	"Hearth Parts": {
+		"text": [
+			"Okrągła szklana flaszka, zamknięta korkiem i owinięta złotym drutem, pełna wirującego pomarańczowego ognia.",
+			"Wśród płomieni w środku jest pojedyncze, duże, blade oko z jaskrawoczerwoną tęczówką."
+		]
+	},
+	"[Crafting] Coal": {
+		"text": [
+			"Mała piramida z czarnych brył, płonąca od środka.",
+			"Żółte światło prześwituje przez szczeliny między bryłami, a czerwonopomarańczowa poświata otacza cały stos."
+		]
+	},
+	"[Crafting] Dye": {
+		"text": [
+			"Trzy strome kopczyki kolorowego proszku, na pomarszczonych arkuszach papieru lub materiału w kolorze kremowym.",
+			"Kopczyk z przodu jest czarny jak węgiel, a za nim stoją jaskrawoniebieski i głęboko czerwony."
+		]
+	},
+	"[Crafting] Flour": {
+		"text": [
+			"Pełny worek ze złotobrązowego materiału, zwinięty na górze i otwarty, żeby pokazać stos miękkiego białego proszku.",
+			"Na przodzie jest wytłoczony ciemnobrązowy krąg z wijącymi się, liściastymi łodygami w środku."
+		]
+	},
+	"[Crafting] Oil": {
+		"text": [
+			"Szklana butelka z korkiem, przechylona pod kątem, prawie pełna przezroczystego złotego płynu.",
+			"Jej szeroka kremowa etykieta jest obramowana cienką czerwoną linią i zadrukowana poszarpanym, zwiniętym czerwonym znakiem."
+		]
+	},
+	"[Crafting] Salt": {
+		"text": [
+			"Dwie nierówne bryły niebieskiej skały, mała oparta o znacznie większą.",
+			"Są bladoniebieskie tam, gdzie pada światło, i głęboko niebieskie po stronach w cieniu."
+		]
+	},
+	"[Crafting] Sea Marrow": {
+		"text": [
+			"Czaszka ciężkoszczękiego zwierzęcia, z żółtawej kości, z szeroko otwartym pyskiem.",
+			"Czoło jest gładkie i kopulaste nad małym, skośnym oczodołem, a z przodu obu szczęk są haczykowate kły."
+		]
+	},
+	"[Food Processed] Biscuits": {
+		"text": [
+			"Trzy grube, okrągłe ciastka, upieczone na pomarańczowozłoty kolor na wierzchu.",
+			"Ich blade boki pokazują wiele cienkich, kruchych warstw, a jedno ciastko opiera się o dwa pozostałe."
+		]
+	},
+	"[Food Processed] Jerky": {
+		"text": [
+			"Dwa długie, płaskie paski suszonego mięsa, lekko zwinięte.",
+			"Mają kolor cegły, z ciemnymi prążkami biegnącymi skośnie w poprzek."
+		]
+	},
+	"[Food Processed] Paste": {
+		"text": [
+			"Zwykła szarobrązowa miska gęstej, błyszczącej pasty w kolorze jasnobrązowo-pomarańczowym, usypanej w miękki szczyt.",
+			"Olej zbiera się wokół jej brzegów, a z jednej strony wetknięta jest gałązka jaskrawozielonych, spiczastych liści."
+		]
+	},
+	"[Food Processed] Pickled Goods": {
+		"text": [
+			"Gruby szklany słoik wypełniony długimi, wygiętymi, pomarańczowoczerwonymi paskami, które widać przez ściankę.",
+			"Jaskrawoniebieski materiał zakrywa pokrywkę, ma falbaniasty brzeg i jest przywiązany brązowym sznurkiem."
+		]
+	},
+	"[Food Processed] Pie": {
+		"text": [
+			"Gruby kawałek złotego placka, odsunięty od reszty, żeby pokazać wnętrze.",
+			"Nadzienie jest ciemnoczerwonobrązowe i błyszczące, a ciasto ma na wierzchu nacięcia i jest posypane posiekanymi zielonymi ziołami."
+		]
+	},
+	"[Food Processed] Porridge": {
+		"text": [
+			"Głęboko zielona miska kremowej owsianki z trzema dodatkami obok siebie: plasterkami jaskraworóżowego owocu, garścią brązowych nasion i małym kopczykiem pomarańczowych wiórków.",
+			"Z owsianki sterczy niebieskoszara rączka łyżki."
+		]
+	},
+	"[Food Processed] Skewers": {
+		"text": [
+			"Dwa spiczaste drewniane patyki nabite kawałkami grillowanego pomarańczowego jedzenia.",
+			"Ciemne ślady z grilla przecinają kawałki, a między nimi jest kilka okrągłych kapeluszy grzybów, każdy z bladą gwiazdą wyciętą na wierzchu."
+		]
+	},
+	"[Food Raw] Berries": {
+		"text": [
+			"Jedna pulchna, błyszcząca czerwona jagoda, prawie w kształcie serca, wisząca pod dwoma zielonymi liśćmi.",
+			"Jej jaskrawozielona łodyga jest pokryta cierniami i zakrzywia się szerokim łukiem, a nad nią widać część drugiej jagody."
+		]
+	},
+	"[Food Raw] Eggs": {
+		"text": [
+			"Dwa duże jajka obok siebie.",
+			"Bliższe stoi pionowo, w kolorze kremowym z brązowymi plamkami i z jednolicie brązową podstawą, a to za nim jest w większości pokryte brązowymi plamami."
+		]
+	},
+	"[Food Raw] Fish": {
+		"text": [
+			"Głowa dużej, jaskrawoniebieskiej ryby, widziana z boku.",
+			"Ryba ma okrągłe, ciemne oko z bursztynową obwódką i grube turkusowe wargi, opuszczone w kąciku, a nachodzące na siebie łuski zaczynają się za czołem."
+		]
+	},
+	"[Food Raw] Grain": {
+		"text": [
+			"Snop dojrzałych złotych kłosów, mocno związany przy łodygach i zwisający kłosami w dół.",
+			"Pulchne ziarna są gęsto ułożone wzdłuż każdego kłosa, a suche, zwinięte liście sterczą wokół węzła."
+		]
+	},
+	"[Food Raw] Herbs": {
+		"text": [
+			"Trzy rodzaje świeżych zielonych ziół, związane razem w pęk.",
+			"Z jednej strony są długie, miękkie liście z jasnymi brzegami, z drugiej kępa błyszczących, okrągłych liści, a nad nimi wygina się gałązka z krótkimi, cienkimi igłami."
+		]
+	},
+	"[Food Raw] Insects": {
+		"text": [
+			"Gruba, błyszcząca larwa, zwinięta prawie w pierścień.",
+			"Jej ciało składa się z bursztynowych i pomarańczowych segmentów i zwęża się w cienki ogon, a jej mała, blada głowa kończy się parą tępych szczypiec."
+		]
+	},
+	"[Food Raw] Meat": {
+		"text": [
+			"Gruby płat surowego mięsa, jaskrawoczerwony i przeżyłkowany bielą.",
+			"Jedna strona jest odcięta gładkim łukiem do wewnątrz, a pas kremowego tłuszczu biegnie wzdłuż dolnej krawędzi, nad ciemną, purpurowawą skórą."
+		]
+	},
+	"[Food Raw] Mushrooms": {
+		"text": [
+			"Cztery grzyby różnej wielkości, rosnące blisko siebie, z gładkimi pomarańczowymi kapeluszami.",
+			"Spody są drobno prążkowane blaszkami, które schodzą w grube kremowe trzonki, a wokół każdego z nich jest postrzępiony pierścień skórki."
+		]
+	},
+	"[Food Raw] Roots": {
+		"text": [
+			"Jeden gruby, pomarańczowobrązowy korzeń, wygięty w haczyk.",
+			"Jest tępy u góry i zwęża się w cienki, zwinięty czubek, z drobnymi ciemnymi zmarszczkami tworzącymi spiralę na jego boku."
+		]
+	},
+	"[Food Raw] Vegetables": {
+		"text": [
+			"Grube zielone warzywo z zaokrągloną, guzowatą główką, kształtem zbliżone do kalafiora.",
+			"Główka jest limonkowozielona i leży wśród dużych, ciemnych liści z falbaniastymi brzegami, na bladozielonej łodydze."
+		]
+	},
+	"[Mat Processed] Bricks": {
+		"text": [
+			"Jeden róg grubej jasnobrązowej cegły, widziany z bliska.",
+			"Okrągłe otwory biegną w dół przez jej płaski wierzch, jej krawędzie są lekko wytarte, a powierzchnia jest cętkowana ciemniejszym brązem."
+		]
+	},
+	"[Mat Processed] Fabric": {
+		"text": [
+			"Jaskrawoniebieski materiał, leżący w szerokich, gładkich fałdach.",
+			"Szczyt każdego fałdu jest bladoniebieski w świetle, a zagłębienia między nimi są ciemnoniebieskie."
+		]
+	},
+	"[Mat Processed] Parts": {
+		"text": [
+			"Ciężkie stalowe koło zębate, przechylone, żeby pokazać jego przód.",
+			"Grube, szeroko rozstawione zęby sterczą wokół obrzeża, a wypukłe pierścienie otaczają otwór pośrodku, wszystko z gładkiego szarego metalu."
+		]
+	},
+	"[Mat Processed] Pipe": {
+		"text": [
+			"Wypolerowana, pomarańczowobrązowa miedziana rura z ostrym zgięciem.",
+			"Jej otwarty koniec wskazuje w bok, z niebieskim światłem w środku, a świecące niebieskie krople wody spadają z krawędzi."
+		]
+	},
+	"[Mat Processed] Planks": {
+		"text": [
+			"Dwie grube deski z bladożółtego drewna, jedna leży na drugiej.",
+			"Na końcach są ucięte prosto, ale ich długie krawędzie są pokryte szorstką, ciemną korą."
+		]
+	},
+	"[Mat Raw] Algae": {
+		"text": [
+			"Śliskie pasma jasnej zieleni, zawinięte w spiralę.",
+			"Środek jest najjaśniejszą częścią, a ciemniejsze, postrzępione nitki ciągną się na brzegach."
+		]
+	},
+	"[Mat Raw] Clay": {
+		"text": [
+			"Nierówno ciosany, złotopomarańczowy blok z miękkimi krawędziami.",
+			"Jego powierzchnia jest nierówna i lekko wyżłobiona, a najbliższy róg jest gładki, blady i błyszczący."
+		]
+	},
+	"[Mat Raw] Leather": {
+		"text": [
+			"Kawałek miękkiej skóry w kolorze kasztanowego brązu, z jedną częścią zagiętą na resztę.",
+			"Na powierzchni widać jasne zagięcia i otarcia, a krawędzie są grube i nierówno ucięte."
+		]
+	},
+	"[Mat Raw] Plant Fibre": {
+		"text": [
+			"Gruby pęk długich włókien w kolorze słomy.",
+			"Blady szarozielony pas ciasno go wiąże blisko góry, a niżej pęk się rozszerza, z luźnymi pasmami sterczącymi na boki."
+		]
+	},
+	"[Mat Raw] Reeds": {
+		"text": [
+			"Ciasny pęk jaskrawozielonych, członowanych łodyg, leżący ukośnie.",
+			"Pasek białego materiału jest zawiązany wokół nich blisko ściętych końców, a kilka wąskich liści sterczy po bokach."
+		]
+	},
+	"[Mat Raw] Resin": {
+		"text": [
+			"Płytki, okrągły, kremowy garnek, pełen ciemnego, czerwonobrązowego syropu.",
+			"Jego kopulasta pokrywka jest uniesiona z jednej strony, a blade, lepkie nitki ciągną się między pokrywką a brzegiem."
+		]
+	},
+	"[Mat Raw] Scales": {
+		"text": [
+			"Duże niebieskozielone łuski, zaokrąglone z jednego końca i spiczaste z drugiego, leżące jedna na drugiej.",
+			"Drobne zakrzywione prążki przecinają je, a one błyszczą od turkusu do jaskrawego błękitu, z odrobiną różu i złota blisko brzegów."
+		]
+	},
+	"[Mat Raw] Sparkdew": {
+		"text": [
+			"Szklana butelka w kształcie łzy ze świecącym niebieskim płynem, z czerwonym sznurkiem owiniętym i zawiązanym wokół szyjki.",
+			"Maleńkie jasne drobinki unoszą się w środku, a blisko góry w ciemniejszym płynie jest słaba smuga jaśniejszego niebieskiego."
+		]
+	},
+	"[Mat Raw] Stone": {
+		"text": [
+			"Duży, kanciasty szary głaz z płaskim wierzchem i słabym odcieniem fioletu.",
+			"Pęknięcia i stopnie biegną po jego bokach, a mniejsze kawałki skały leżą wokół podstawy."
+		]
+	},
+	"[Mat Raw] Wood": {
+		"text": [
+			"Świeżo ścięte kłody, ułożone w stos na bokach, końcami na zewnątrz.",
+			"Przecięte końce są bladożółte, z wyraźnymi słojami, a brązowa kora odpadła w niektórych miejscach i odsłania jasne drewno pod spodem."
+		]
+	},
+	"[Metal] Copper Bar": {
+		"text": [
+			"Gruba, jaskrawopomarańczowa metalowa sztabka, w kształcie cegły z zaokrąglonymi rogami.",
+			"Na wierzchu jest głębokie prostokątne zagłębienie, a krawędzie błyszczą tam, gdzie pada światło."
+		]
+	},
+	"[Metal] Copper Ore": {
+		"text": [
+			"Poszarpana bryła jaskrawopomarańczowej rudy, wznosząca się z jednej strony do tępego szczytu.",
+			"Jej szorstkie, rozszczepione ściany są jasnobrzoskwiniowe w świetle i ciemnordzawe w cieniu."
+		]
+	},
+	"[Metal] Crystalized Dew": {
+		"text": [
+			"Gładka, jaskrawoniebieska metalowa sztabka z płaskim wierzchem i skośnymi bokami.",
+			"Faliste linie wirują w jej wnętrzu, krawędzie błyszczą lodowatą bielą, a małe niebieskie iskierki są rozsiane po jej powierzchni."
+		]
+	},
+	"[Needs] Ale": {
+		"text": [
+			"Krępy drewniany kufel zrobiony z pionowych desek, z dwoma ciemnymi metalowymi obręczami i grubym metalowym uchem.",
+			"Kremowa piana przelewa się przez brzeg i spływa po jednej stronie, a pośrodku widać trochę czerwonawego napoju."
+		]
+	},
+	"[Needs] Boots": {
+		"text": [
+			"Para mocnych brązowych skórzanych trzewików, jeden w świetle, a drugi w cieniu za nim.",
+			"Bliższy but ma gładki jasnobrązowy czubek, krzyżowe sznurowanie po boku i szeroki, blady mankiet zawinięty w dół do szpicu."
+		]
+	},
+	"[Needs] Coats": {
+		"text": [
+			"Górna część jaskrawozielonego płaszcza z kapturem, stojąca prosto, bez nikogo w środku.",
+			"Otwarty kaptur jest ciemny w środku, żółte obszycie biegnie wokół niego i w dół przodu, a szeroki żółty pas przecina pierś."
+		]
+	},
+	"[Needs] Incense": {
+		"text": [
+			"Okrągłe złotobrązowe pudełko pełne jaskrawoniebieskich kryształów.",
+			"Wieczko jest podparte w połowie otwarte nad nimi, a pudełko i wieczko są wokół rzeźbione w spirale i zawijasy."
+		]
+	},
+	"[Needs] Scrolls": {
+		"text": [
+			"Jeden długi pas pożółkłego pergaminu, zwinięty na dole i leżący w luźnych fałdach.",
+			"Duże, zakręcone niebieskoczarne pismo w nieczytelnym alfabecie pokrywa go, a jego krawędzie są podarte i postrzępione."
+		]
+	},
+	"[Needs] Scrolls - tutorial": {
+		"text": [
+			"Jeden długi pas pożółkłego pergaminu, zwinięty na dole i leżący w luźnych fałdach.",
+			"Duże, zakręcone niebieskoczarne pismo w nieczytelnym alfabecie pokrywa go, a jego krawędzie są podarte i postrzępione."
+		]
+	},
+	"[Needs] Tea": {
+		"text": [
+			"Niebieskoszara filiżanka na pasującej podstawce, pełna świecącej zielonej herbaty.",
+			"Nitki światła tworzą siatkę na jej powierzchni, zielone iskry unoszą się z niej, a świeże liście o postrzępionych brzegach stoją przy brzegu."
+		]
+	},
+	"[Needs] Training Gear": {
+		"text": [
+			"Miecz treningowy zrobiony z pasków bambusa.",
+			"Biały materiał owija długą rękojeść i wiąże ostrze do połowy jego długości, a czerwony sznurek jest zawiązany pod okrągłą drewnianą osłoną, z postrzępionym końcem zwisającym luźno."
+		]
+	},
+	"[Needs] Wine": {
+		"text": [
+			"Szeroki, okrągły szklany dzban jaskrawofioletowego wina, z dolną połową w plecionym wiklinowym koszu.",
+			"Wino wiruje w górę ku szyjce zamkniętej korkiem, a wiklinowe ucho łączy szyjkę z koszem."
+		]
+	},
+	"[Other] Fertilizer": {
+		"text": [
+			"Pełny, kwadratowy worek z jasnobrązowego materiału, wyciągnięty w mały szpic w każdym z czterech rogów.",
+			"Na przodzie jest wytłoczony biały krąg z listkową gałązką w środku, a jedna strona jest zamknięta grubymi ściegami krzyżykowymi."
+		]
+	},
+	"[Other] Fishing Bait": {
+		"text": [
+			"Kwadratowa, niebieskoszara kadź wypełniona po brzegi miękkimi grudkami kruchej, pomarańczowobrązowej mączki.",
+			"Drewniana łopatka jest wbita z jednej strony kopca, z rączką sterczącą w górę."
+		]
+	},
+	"[Other] Fuel Rod": {
+		"text": [
+			"Smukły metalowy pręt z ostrym, bladoniebieskim kolcem na końcu.",
+			"Ciemne, zwinięte linie zdobią srebrzysty trzon, kołnierz pod kolcem jest błyszczący niebieski, a niebieskie światło świeci wokół niego."
+		]
+	},
+	"[Packs] Pack of Building Materials": {
+		"text": [
+			"Mocna, zamknięta drewniana skrzynia z płaskim wierzchem.",
+			"Wytarte szare metalowe pasy pokrywają każdą krawędź, a kolejne biegną ukośnie przez deski z przodu i z wierzchu."
+		]
+	},
+	"[Packs] Pack of Crops": {
+		"text": [
+			"Pełny, kremowy worek, upchnięty w okrągłym drewnianym koszu.",
+			"Szyja worka jest zawiązana brązowym sznurkiem, a jego pomarszczony wierzch jest otwarty nad węzłem, a blady materiał prześwituje przez szczeliny między listwami kosza."
+		]
+	},
+	"[Packs] Pack of Luxury Goods": {
+		"text": [
+			"Róg skrzyni z wypolerowanego czerwonobrązowego drewna, oprawiony w srebrzysty metal.",
+			"Kwadratowa płytka zamka z otworem na klucz w kształcie litery T jest osadzona z przodu, obok srebrnego ćwieka w kształcie rombu, a biała iskra błyska w górnym rogu."
+		]
+	},
+	"[Packs] Pack of Provisions": {
+		"text": [
+			"Pełny plecak z jaskrawoczerwonego materiału, z uchwytem do niesienia na górze.",
+			"Kudłate, kremowe runo obrzeża dużą klapę, a brązowy skórzany pasek spina ją z przodu klamrą."
+		]
+	},
+	"[Packs] Pack of Trade Goods": {
+		"text": [
+			"Zamknięta fioletowa skrzynia z zaokrąglonym wiekiem.",
+			"Gruby srebrnoszary metal obramowuje jej krawędzie, ciemne ćwieki zdobią fioletowe panele, a z przodu jest zamek w kształcie tarczy."
+		]
+	},
+	"[Tools] Simple Tools": {
+		"text": [
+			"Haczykowaty koniec stalowego łomu, wygięty w kształt litery U, z płaskim, karbowanym czubkiem.",
+			"Metal ma niebieski połysk, a blady materiał jest owinięty wokół trzonu."
+		]
+	},
+	"[Valuable] Amber": {
+		"text": [
+			"Gruby, okrągły kawałek bursztynu, szlifowany płaskimi ściankami wokół krawędzi.",
+			"Jego boki są ciemnopomarańczowe, a płaski przód złoty, z ciemniejszym zawijasem głęboko w środku, a biała iskra błyska na jego brzegu."
+		]
+	},
+	"[Valuable] Ancient Tablet": {
+		"text": [
+			"Płyta z bladozielonego kamienia, wyszczerbiona i złamana na brzegach.",
+			"Jej powierzchnia jest pokryta wyrzeźbionymi kołami, dużymi i małymi, z rzędami maleńkich znaków w środku, a głębokie, proste rowki biegną w poprzek kamienia między nimi."
+		]
+	},
+	"[Valuable] Thunderblight Shard": {
+		"text": [
+			"Duże, ostre ostrza kryształu, jaskrawoniebieskie i fioletowe w środku, ułożone skośnie w górę obok siebie.",
+			"Każda krawędź świeci bladoniebiesko, a poszarpana błyskawica przebiega przez ciemnoniebieskie powietrze wokół nich."
+		]
+	},
+	"[Vessel] Barrels": {
+		"text": [
+			"Gruba drewniana beczka, przechylona pod kątem, żeby pokazać swoje płaskie denko.",
+			"Jest zrobiona ze złotobrązowych desek, które wybrzuszają się pośrodku i są mocno ściśnięte dwiema czarnymi metalowymi obręczami."
+		]
+	},
+	"[Vessel] Pottery": {
+		"text": [
+			"Okrągły gliniany słoik w zwykłym, bladym beżu, niemalowany i gładki.",
+			"Ma krótką szyjkę, gruby brzeg i uchwyt w kształcie pętli z każdej strony szyjki."
+		]
+	},
+	"[Vessel] Waterskin": {
+		"text": [
+			"Brązowa skórzana butelka, wygięta ku górze na końcu, z korkiem w wąskiej szyjce.",
+			"Gruby, blady sznurek sznuruje szew wzdłuż wewnętrznego łuku, a długi skórzany pasek zwisa z szyjki."
+		]
+	},
+	"[WE] Fuel Core": {
+		"text": [
+			"Szklana butelka w kształcie łzy ze świecącym niebieskim płynem, z czerwonym sznurkiem owiniętym i zawiązanym wokół szyjki.",
+			"Maleńkie jasne drobinki unoszą się w środku, a blisko góry w ciemniejszym płynie jest słaba smuga jaśniejszego niebieskiego."
+		]
+	},
+	"[Water] Clearance Water": {
+		"text": [
+			"Duża fala złotego płynu, zwijająca się wokół głębokiego, ciemnego zagłębienia.",
+			"Płynie w grubych żółtych i pomarańczowych smugach i rozpada się na jasne zmarszczki i bryzgi na dole."
+		]
+	},
+	"[Water] Drizzle Water": {
+		"text": [
+			"Szeroki zielony liść, mokry od deszczu, z drugim w cieniu za nim.",
+			"Okrągłe krople leżą na jego błyszczącej powierzchni, a woda spływa wzdłuż dolnej krawędzi i spada w jasnych, zielonkawych kroplach."
+		]
+	},
+	"[Water] Storm Water": {
+		"text": [
+			"Lśniąca kula niebieskiej wody, wisząca pośrodku ciemnego wiru wiatru.",
+			"Ciemnofioletowe smugi wirują wokół niej, niosąc małe jasne krople, a białe światło świeci na jej falującej powierzchni."
+		]
+	},
+	"_Meta Artifacts": {
+		"text": [
+			"Gładki niebieski klejnot, zaostrzony u góry i u dołu, osadzony głęboko w ciężkiej ramie w kształcie rombu.",
+			"Rama ma warstwy złota i srebra, z krótkim szpicem z każdej strony, a klejnot przechodzi od bladoniebieskiego do czarnego."
+		]
+	},
+	"_Meta Food Stockpiles": {
+		"text": [
+			"Miska okrągłych, złotobrązowych bułek, wyłożona czerwono-białą kraciastą tkaniną.",
+			"Każda bułka ma głębokie nacięcie w kształcie krzyża na skórce, która pękła podczas pieczenia i pokazuje bladożółte wnętrze."
+		]
+	},
+	"_Meta Machinery": {
+		"text": [
+			"Trzy ciężkie stalowe koła zębate różnej wielkości, ustawione blisko siebie.",
+			"Są pełne i niebieskoszare, z grubymi, kwadratowymi zębami i wypukłą gałką pośrodku każdego, a w cieniu za nimi jest ciemna metalowa konstrukcja."
+		]
+	}
+}

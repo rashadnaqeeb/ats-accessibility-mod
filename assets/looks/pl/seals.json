@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Postrzępiona runa w jasnym limonkowozielonym kolorze, z miękką zieloną poświatą.",
+			"Jej główną częścią jest gruby, kanciasty pierścień, otwarty w prawym dolnym rogu. W otworze leży mały, osobny romb, a z prawej góry wznosi się zakrzywiony, ostro zakończony hak."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Nieregularna, najeżona kolcami runa w kolorze nieba, z niebieską poświatą.",
+			"Zakrzywione szpice sterczą na wszystkie strony, a po prawej stronie u dołu runa ma głębokie, okrągłe wcięcie."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Pierścień w głębokim kobaltowym niebieskim kolorze, z ostrymi narożnikami, w fioletowej poświacie.",
+			"Pierścień nie jest do końca zamknięty. Po prawej stronie jego dwa długie, ostro zakończone końce sięgają ku sobie."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Ciężka runa w jaskrawoczerwonym kolorze, w kształcie litery U, z grubymi, postrzępionymi, ostro zakończonymi ramionami.",
+			"Dwie małe czerwone kropki unoszą się jedna nad drugą między ramionami, a osobny zakrzywiony odłamek leży w prawym dolnym rogu."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Wysoka runa w jasnym fioletowym kolorze, z dwoma długimi kolcami skierowanymi w górę.",
+			"U dołu runa rozdziela się na dwa zęby, długi po lewej i krótki po prawej, a między nimi leży osobny zwinięty element w kształcie przecinka."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Kanciasty pierścień w bladym srebrnym kolorze, otwarty u góry, w głęboko różowej poświacie.",
+			"Pierścień kończy się ostrym szpicem u dołu, a jego dwa ostre końce u góry pochylają się ku sobie."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Gruba złota runa w kształcie łuku, z pomarańczową poświatą.",
+			"Lewa strona łuku jest cienka i ostro zakończona, prawa jest szeroka i zaokrąglona, a mały osobny element leży w lewym górnym rogu."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Lodowobiała runa z ostrymi szpicami, w zimnej niebieskiej poświacie.",
+			"Dwa długie słupki zwężają się ku dołowi do ostrych końców, a poprzeczka łącząca je u góry ugina się pośrodku i unosi się w ostry szpic na każdym końcu."
+		]
+	}
+}

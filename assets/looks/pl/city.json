@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Masywna kwadratowa wieża z jasnej cegły, Mosiężna Kuźnia, stoi na niskim kopcu skalnym na prawo od Cytadeli.",
+			"Kamienne występy otaczają wieżę, grube niebieskie rury z mosiężnymi kołnierzami są przymocowane do jej boków, a dwa krótkie kominy z mosiężnymi nasadkami stoją na dachu.",
+			"Mała hala z belek z niebieskim dachem jest zbudowana przy lewym boku wieży, a za nią jest rząd dużych kół zębatych."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"Na szczycie skalistego wzniesienia po prawej stoi Klasztor Czujnego Płomienia, biały kamienny kościół z dwiema kwadratowymi wieżami i wysokimi, ostrymi iglicami w bladoniebieskim kolorze.",
+			"Złote światło świeci z łukowych drzwi i pary ostrołukowych okien między wieżami, a długa, ciemna sala za nimi znika w niebieskiej mgle."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"U dołu Cytadela jest szeroka i biała, z grubymi, pochylonymi ścianami po obu stronach wysokiej łukowej bramy i zwijającym się ciemnym żelaznym ornamentem nad bramą.",
+			"Stamtąd wieża zwęża się stopniami, obramowana rzędami wysokich łuków, do dwóch smukłych połówek na szczycie.",
+			"Ich wewnętrzne krawędzie świecą na pomarańczowo, a na ciemnym panelu między nimi świeci pomarańczowy emblemat w kształcie listkowej gałązki."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"Na samym szczycie wysokiej skały po lewej, wysoko nad równiną, stoi Siedziba Pierwszego Świtu.",
+			"Jest to wysoka hala o szkielecie z belek, z białymi ceglanymi ścianami, wygiętym niebieskim dachem i dwiema okrągłymi drewnianymi wieżyczkami ze spiczastymi niebieskimi dachami, a trzy duże szprychowe drewniane koła są przymocowane do jej boku."
+		]
+	},
+	"Home": {
+		"text": [
+			"Na trawie na pierwszym planie, tuż na lewo od środka, stoi twój dom, mały drewniany domek.",
+			"Jego omszały dach z niebieskich gontów opada od wysokiego, ostrego szczytu do ziemi po obu stronach, a jego pomarańczowobrązowy przód ma dwa małe ostrołukowe wejścia i jedno wąskie okno nad nimi.",
+			"Obok domu jest głaz wyrzeźbiony w głowę starca ze zmarszczonymi brwiami, z długim wąsem i brodą."
+		]
+	},
+	"Market": {
+		"text": [
+			"Setki domów z belek i niskich okrągłych wież z jaskrawopomarańczowoczerwonymi dachami, miasto wokół Przyćmionego Placu, stoją blisko siebie na równinie u stóp Cytadeli.",
+			"Maleńkie okna świecą na żółto w ścianach, a niebieska mgła unosi się nad ulicami."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Duży szary kamienny budynek z kilkoma skrzydłami, Archiwum Obsydianu, stoi na trawie u podnóża lewego wzgórza.",
+			"Jego omszałe niebieskie dachy kończą się wygiętymi szczytami ze złotym obrzeżem, a pod nimi bursztynowe światło świeci w rzędach ostrołukowych okien.",
+			"Łukowe drzwi są czerwone, a gruby zielony bluszcz pokrywa prawy koniec budynku."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"Na skraju lasu na prawym pierwszym planie stoi Brama Pionierów, wysoki dom o szkielecie z belek, z białymi ścianami i stromymi, omszałymi niebieskimi dachami, które u dołu wyginają się na zewnątrz.",
+			"Do jego boku jest dobudowana długa otwarta szopa z krytymi wozami w środku, a przy przednich schodach stoi jeszcze jeden wóz z jaskrawoczerwonym przykryciem."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Daleko na lewo od Cytadeli, na szczycie wąskiej ostrogi z ciemnej skały, stoi Iglica Straży Przedniej.",
+			"Jest to cienka, okrągła wieża w kolorze ciemnego niebieskoszarego, z pionowymi żebrami i pierścieniami małych haków aż do góry, a na szczycie krąg dużych szponów wygina się do środka wokół pustej przestrzeni."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Szeroka, zamglona dolina widziana z góry, z ogromną białą wieżą pośrodku i jeszcze większym wulkanem za nią.",
+			"Po lewej niebo jest bladoniebieskie i kremowe, z odrobiną złota w chmurach, a ku prawej ciemnieje w głęboką niebieską burzę.",
+			"Wulkan wypełnia tło na prawo od środka, ze smugami świecącej pomarańczowej lawy na szarozielonych zboczach i ze szczytem ukrytym w burzy.",
+			"Biała wieża u jego stóp to Cytadela, która jest rozdzielona na dwoje na szczycie.",
+			"Jaskrawopomarańczowe światło płonie w rozdzieleniu, a smuga pomarańczowego ognia strzela z niego prosto w górę w chmury.",
+			"Na lewo od Cytadeli wąska ostroga z ciemnej skały stoi przed niskimi, zamglonymi wzgórzami, a na prawo leży niski kopiec z gołej skały.",
+			"Płaska równina rozciąga się przed wieżą, a bliżej ciebie pas ciemnego lasu przecina dolinę, z mgłą między drzewami.",
+			"Na lewym pierwszym planie zielone zbocze usiane głazami wznosi się do wysokiej skały, której płaski wierzch wychyla się nad urwiskiem, a jasna ścieżka kręci się w górę ku niej.",
+			"Po prawej druga skalista wyżyna wznosi się z lasu, a gęsta mgła unosi się znad niej."
+		]
+	}
+}

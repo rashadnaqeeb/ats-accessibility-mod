@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Las gigantycznych wodorostów i gigantycznych dzbanecznic, rosnący na piasku i mchu.",
+			"Wodorosty są jaskrawozielone i wysokie jak drzewa, mają długie, szerokie, faliste liście i rosną tak gęsto, że tworzą jedną splątaną masę.",
+			"Dzbanecznice rosną wśród wodorostów oraz w dużych własnych skupiskach.",
+			"Każda z nich to gruby, pusty w środku worek z grubymi czerwonobrązowymi brzegami wokół szeroko otwartego otworu.",
+			"Długi zielony liść wygina się nad otworem jak pokrywka, z czerwonopomarańczowym pasem pośrodku.",
+			"Polany pokrywają oliwkowozielone wodorosty i mech, z pasami pomarańczowego piasku i ciemniejszymi niebieskozielonymi plamami.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a światło jest miękkie i szarawe, z głębszymi zieleniami.",
+				"season=Clearance": "Powietrze jest czyste, a ciepłe, żółtawe światło rozjaśnia zielone liście i pomarańczowy piasek.",
+				"season=Storm": "Pada ulewny deszcz w zimnym niebieskim mroku, wodorosty są ciemne, morskozielone, a czerwone brzegi dzbanecznic wyraźnie się wyróżniają."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Las nagich drzew, które trzymają duże głazy w miejscu, gdzie powinny być liście.",
+			"Pnie i korzenie są powykręcane i szarobrązowe, obejmują niebieskoszare skały i trzymają je nad ziemią.",
+			"Wiele skał wznosi się ku ostrym szczytom, więc las to tłum postrzępionych, szpiczastych kamieni.",
+			"Inne pnie wyrastają między kamieniami jako długie, bezlistne kolce.",
+			"Nie ma żadnych liści, tylko jaskrawy żółtozielony mech w szczelinach skał.",
+			"Na polanach spod brązowej ziemi wyglądają plamy ciemnego łupku.",
+			"Resztę pokrywa cienka, omszona trawa w kolorze oliwkowym i żółtozielonym.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a w matowym szarym świetle skały są zimne, niebieskoszare, z mokrym połyskiem wzdłuż krawędzi.",
+				"season=Clearance": "Czyste, ciepłe światło pokazuje każdą krawędź kamienia, skały stają się jaśniejsze, szare, a gołe podłoże jest jasnobrązowe.",
+				"season=Storm": "Pada ulewny deszcz, a wszystko jest ciemnoniebieskie i zimne."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Las jaskrawo ubarwionych koralowców, muszli i ogromnych liści, rosnący na suchym lądzie.",
+			"Rosną tu trzy rodzaje drzew, każdy we własnych gajach.",
+			"Pierwsze to jaskrawe purpurowe koralowce, każdy z grubym morskozielonym pniem i koroną wyprostowanych, ostro zakończonych gałęzi.",
+			"Drugie to stosy gigantycznych muszli, małży w paski i zwiniętych muszli ślimaków, w kolorach szarym, fioletowym i niebieskim.",
+			"Niektóre z tych muszli są otwarte i ciemnofioletowe w środku, a z nich wyrastają jasnoliliowe koralowce z rozwidlonymi gałęziami.",
+			"Trzecie mają bardzo duże, opadające liście na wygiętych niebieskich łodygach, jaskrawozielone z fioletowymi plamami.",
+			"U podstawy drzew rosną ciemne morskozielone wodorosty.",
+			"Otwarty teren to wir brązowego błota, zielonego mchu i morskozielonych plam.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a w miękkim, przyćmionym świetle purpura koralowców jest nieco ciemniejsza.",
+				"season=Clearance": "Światło jest jasne i czyste, a róż, fiolet i zieleń mają najmocniejsze barwy.",
+				"season=Storm": "Pada ulewny deszcz w niebieskim mroku, a kolory stają się zimne i przyciemnione."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Martwy, jasnoszary las powykręcanych drzew bez ani jednego liścia, wokół polan z ciemną ziemią.",
+			"Drzewa są krzywe i wygięte, mają nagie, zakrzywione konary kończące się ostrymi, haczykowatymi końcówkami.",
+			"Rosną tak blisko siebie, że las to jedna gęsta plątanina jasnych gałęzi.",
+			"Na kilku pniach jest plama matowej żółci, jedyny ciepły kolor w lesie.",
+			"Wzdłuż brzegów polan rosną szronowoniebieskie paprocie.",
+			"Otwarty teren jest bardzo ciemnym, łupkowoniebieskim kolorem, prawie czarnym.",
+			"W niektórych miejscach spod ziemi wyglądają kamienie starego brukowania, ułożone w zakrzywione rzędy.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a w szarym świetle jasne gałęzie odcinają się od głębokiego cienia.",
+				"season=Clearance": "Światło jest czyste, ale zimne, a cały las staje się jasnoniebieskozielony.",
+				"season=Storm": "Pada ulewny deszcz, a wszystko jest głęboko granatowe, z jasnym połyskiem na nagich gałęziach."
+			},
+			"Ta kraina wygląda ponuro i wrogo."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Las gigantycznych kwiatów, ciemnoczerwonych i jasnoszarych, wokół polan z rdzawą ziemią.",
+			"Każdy kwiat ma wielkość korony drzewa i rosną tak blisko siebie, że z góry ukrywają wszystko pod sobą.",
+			"Czerwone i jasne kwiaty rosną wymieszane w kępach.",
+			"Czerwone kwiaty mają ostre płatki, jaskrawoczerwone na brzegach i ciemniejsze ku środkowi.",
+			"Jasne kwiaty są srebrzystym, szarawym liliowym kolorem, z jaśniejszymi brzegami każdego płatka.",
+			"Grube, szare, kolczaste łodygi wiją się po ziemi na brzegach polan.",
+			"Otwarty teren to szorstka ziemia w kolorze rdzawoczerwonym i pomarańczowym, z niebieskoszarymi smugami.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a przytłumione światło przyciemnia zarówno czerwone kwiaty, jak i jasne.",
+				"season=Clearance": "Ciepłe, złote światło rozjaśnia krainę, czerwone kwiaty są żywe, a jasne wyglądają na kremowe.",
+				"season=Storm": "Pada ulewny deszcz w ciemnym, fioletowoniebieskim mroku, jasne kwiaty są łupkowoniebieskie, a czerwone mają głęboką, ciemną czerwień."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Gęsty zielony las bambusowy, który sięga tak daleko, jak okiem sięgnąć.",
+			"Każde drzewo to wysoka kępa długich, wąskich, opadających liści, która zwęża się do czubka, jaskrawozielona na górze i głęboko zielona niżej.",
+			"Gdzieniegdzie na brzegach lasu widać cienkie, członowane pędy.",
+			"Drzewa rosną blisko siebie, a przestrzenie między nimi toną w ciemnozielonym cieniu.",
+			"Otwarty teren to miękki zielony mech w jasnych i ciemnych plamach, z smugami pomarańczowobrązowej ziemi i kilkoma płytami niebieskoszarego kamienia.",
+			"Las wygląda spokojnie i zacisznie.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a w miękkim świetle liście wyglądają chłodno i mokro.",
+				"season=Clearance": "Powietrze jest czyste, a ciepłe światło nadaje czubkom drzew odrobinę żółci, nad głęboko niebieskimi cieniami.",
+				"season=Storm": "Pada ulewny deszcz, brzegi lasu są czarne, a tylko najbliższe liście łapią zimne, niebieskozielone światło."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Gęsty, ciemnozielony las, w którym duże drzewa o okrągłych koronach i spiczaste jodły rosną obok siebie.",
+			"Okrągłe drzewa mają grube, szare, sękate pnie, a ich korony są pełne i gładkie, prawie idealne kopuły.",
+			"Jodły między nimi mają postrzępione warstwy gałęzi. Niektóre sięgają do ziemi, a inne zaczynają się wysoko na nagim, czerwonawym pniu.",
+			"W cieniu wokół korzeni rosną rośliny o szerokich liściach i gołe małe sadzonki.",
+			"Las stoi gęsto wokół każdej polany.",
+			"Otwarty teren ma krótką, bujną trawę, wydeptane płaty brązowej ziemi i skupiska małych niebieskich kwiatów.",
+			"Gdzieniegdzie spod trawy wyglądają kamienie starej drogi, omszałe i nierówne, i znikają pod drzewami.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a światło jest miękkie i szare, z brzegami lasu w cieniu.",
+				"season=Clearance": "Łagodne, złote światło ogrzewa czubki drzew i rozjaśnia zieleń trawy.",
+				"season=Storm": "Pada ulewny deszcz, drzewa są niebieskoczarnymi kształtami, a polany leżą w zimnym, przyćmionym niebieskim świetle."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Koszmarny las niebieskoczarnych drzew, które mają oczy i zęby.",
+			"Drzewa stoją ściśnięte, śliskie i ciemne, a z nich sterczą długie, cienkie kolce.",
+			"Wiele z nich to wysokie, szpiczaste kaptury z twarzą pod kapturem: skupiskami okrągłych, jasnoniebieskich oczu i otwartą lub pełną kłów paszczą.",
+			"Inne to zgarbione garby pokryte skupiskami takich samych jasnych oczu.",
+			"W niektórych miejscach między ciemnymi drzewami widać duże, otwarte białe rośliny z czerwonym wnętrzem, a między pniami rosną małe ciemnoczerwone rośliny.",
+			"Ziemia na polanach jest ciemnoniebieska i szara, przecięta cienkimi, jasnymi korzeniami, z pierzastymi niebieskoszarymi kształtami paproci i plamami rdzawych liści.",
+			{
+				"season=Drizzle": "Pada lekki deszcz, a zimne niebieskie światło pada na mokre drzewa.",
+				"season=Clearance": "Światło jest czyste i ma fioletowy odcień, ziemia staje się ciemnofioletowa, a czarne kształty drzew łatwo dostrzec.",
+				"season=Storm": "Pada ulewny deszcz, a las jest prawie zupełnie czarny, z zimnym niebieskim światłem na polanach."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Las gigantycznych niebieskich grzybów na zimnym, jasnym podłożu.",
+			"Grzyby są wielkie jak drzewa, a ich kapelusze są usiane okrągłymi, czarnymi dziurami.",
+			"Niektóre mają szerokie, postrzępione kapelusze, niektóre są płaskie na górze, a niektóre są otwarte ku górze jak lejki, z kępami małych, jaskrawoniebieskich grzybków o okrągłych główkach rosnącymi w środku.",
+			"Ogromne, jasne chrząszcze siedzą na wielu kapeluszach z uniesionymi długimi bursztynowymi skrzydłami.",
+			"Gdzieniegdzie między grzybami stoją jasnoniebieskie muszle z wysokimi, cienkimi kolcami na górze.",
+			"Ziemia na polanach jest twarda i gładka, w smugach bieli, szarości i turkusu, a miejscami leżą kręgi z ułożonych kamieni.",
+			"Rosną na niej plamy złotopomarańczowego porostu, z małymi zielonymi plamkami.",
+			{
+				"season=Drizzle": "Pada lekki deszcz w przyćmionym, niebieskozielonym świetle, a wszystko wygląda na mokre.",
+				"season=Clearance": "Czyste, łagodne światło rozjaśnia otwarty teren do kremowego, jasnoturkusowego koloru, a porost do złotego.",
+				"season=Storm": "Pada ulewny deszcz, grzyby są granatowe, a goła ziemia ma zimny, jasny połysk."
+			},
+			"Ta kraina wygląda chłodno, wilgotno i dziwnie."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Na wpół zniszczony las, w którym oliwkowożółte drzewa stoją wśród ogromnych, złamanych pni.",
+			"Żywe drzewa to stożki długich, opadających liści ułożonych w warstwy, musztardowych i oliwkowych na górze, a ciemniejszych pod spodem.",
+			"Pnie są jasnoszare i puste w środku, a na górze złamane w pierścień długich drzazg.",
+			"W pęknięciach po bokach niektórych pni coś żarzy się jaskrawym czerwonopomarańczowym światłem.",
+			"Polany mają oliwkowozieloną trawę, ciemniejsze plamy mchu i smugi brązowego błota.",
+			{
+				"season=Drizzle": "Pada lekki deszcz w płaskim, przyćmionym świetle, a oliwkowe liście wyglądają matowo.",
+				"season=Clearance": "Powietrze jest czyste i ciepłe, a liście są jaskrawożółtozłote.",
+				"season=Storm": "Pada ulewny deszcz, liście są prawie czarne, martwe drewno jest fioletowoszare, a czerwonopomarańczowy blask wyróżnia się w ciemności."
+			},
+			"Ta kraina wygląda na spaloną i ponurą."
+		]
+	}
+}

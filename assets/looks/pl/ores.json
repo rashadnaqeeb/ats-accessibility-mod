@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Niski stos ciemnych głazów, jedne prawie czarne, inne matowe szarozielone.",
+			"Czarne głazy to węgiel. Są błyszczące i pofalowane, a tam, gdzie pada na nie światło, lśnią ciemnoniebiesko.",
+			"Szarozielone głazy to zwykła skała, zaokrąglona, z ciemniejszymi pasmami biegnącymi w środku.",
+			"W stosie stoi pionowo kilka wąskich, spiczastych kamieni obu rodzajów."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Niski stos głazów, częściowo z ciemnoniebieskiego kamienia, częściowo z jaskrawopomarańczowej miedzi.",
+			"Miedź pokrywa wierzchy największych głazów, jest pofalowana i błyszcząca, a niżej widać pasma ciemnego kamienia.",
+			"Pomiędzy nimi stoją grube, spiczaste kryształy z litej miedzi, niektóre z zielonymi smugami nalotu.",
+			"Mniejsze, zwykłe niebieskie kamienie wypełniają przerwy i leżą wokół brzegu stosu."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Niski stos głazów, częściowo z ciemnoniebieskiego kamienia, częściowo z białej soli.",
+			"Sól pokrywa wierzchy największych głazów, jest kredowobiała, z szarymi cieniami i bladożółtymi żyłkami, a niżej widać ciemnoniebieskie pasma kamienia.",
+			"Pomiędzy nimi stoją grube, gładkie, spiczaste kryształy białej soli.",
+			"Mniejsze, zwykłe niebieskie kamienie wypełniają przerwy i leżą wokół brzegu stosu."
+		]
+	}
+}

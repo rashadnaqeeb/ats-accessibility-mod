@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Gołe drewniane rusztowanie z platform z desek na słupach, połączonych metalowymi złączami, a wokół niego unosi się kurz.",
+				"site=middle": "Wysokie drewniane rusztowanie z platform z desek na słupach, połączonych metalowymi złączami, a w jego wnętrzu wyłania się z ziemi do połowy zagrzebany budynek.",
+				"site=late": "Niskie drewniane rusztowanie stoi wokół ścian."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Na budynku rośnie zamknięty szaroniebieski pąk, otoczony kołnierzem jaskrawozielonych liści.",
+				"cysts=many&storm=no": "Na budynku rosną zamknięte szaroniebieskie pąki, każdy otoczony kołnierzem jaskrawozielonych liści.",
+				"cysts=one&storm=yes": "Na budynku rośnie ogromny otwarty kwiat o bladofioletowych płatkach, które na końcach są ciemnoniebieskie i mają czerwone i turkusowe plamki.",
+				"cysts=many&storm=yes": "Na budynku rosną ogromne otwarte kwiaty o bladofioletowych płatkach, które na końcach są ciemnoniebieskie i mają czerwone i turkusowe plamki."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Gęsta, głęboka niebieskozielona mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Bay&season=Clearance": "Gęsta, jasna niebieskozielona mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Bay&season=Storm": "Gęsta, głęboka granatowa mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Cave&season=Drizzle": "Gęsta, stalowoniebieska mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Cave&season=Clearance": "Gęsta, blada szarawoniebieska mgła, prawie biała, pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Cave&season=Storm": "Gęsta, głęboka niebieska mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Coral Forest&season=Drizzle": "Gęsta, fioletowoniebieska mgła z jaśniejszymi niebieskimi plamami pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Coral Forest&season=Clearance": "Gęsta purpurowa mgła, bliska magenty, pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Coral Forest&season=Storm": "Gęsta, głęboka niebieskofioletowa mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Gęsta, głęboka granatowa mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Gęsta, jasna niebieskozielona mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Gęsta, głęboka chabrowa mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Moorlands&season=Drizzle": "Gęsta, blada błękitna mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Moorlands&season=Clearance": "Gęsta, bardzo blada, białawoniebieska mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Moorlands&season=Storm": "Gęsta, średnioniebieska mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Poro Biome&season=Drizzle": "Gęsta, morskozielona mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Poro Biome&season=Clearance": "Gęsta, jaskrawa niebieskozielona mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Poro Biome&season=Storm": "Gęsta, ciemna niebieskozielona mgła, przechodząca przy brzegach w granat, pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Royal Woodlands&season=Drizzle": "Gęsta, niebieskoszara mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Royal Woodlands&season=Clearance": "Gęsta, blada szara mgła z lekkim liliowym odcieniem pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Royal Woodlands&season=Storm": "Gęsta, głęboka niebieska mgła z lekkim fioletowym odcieniem pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Sealed Biome&season=Drizzle": "Gęsta, jaskrawa niebieska mgła z jaśniejszymi pasmami pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Sealed Biome&season=Clearance": "Gęsta, mroczna fioletowa mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Sealed Biome&season=Storm": "Gęsta, bardzo ciemna granatowa mgła, prawie czarna, pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Wasteland&season=Drizzle": "Gęsta, zakurzona jasnobrązowa mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Wasteland&season=Clearance": "Gęsta, złocistoochrowa mgła, bliska musztardowożółtej, pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=Wasteland&season=Storm": "Gęsta, matowa ciemnobrązowa mgła z lekkim fioletowoszarym odcieniem pokrywa całą polanę, aż do drzew rosnących na jej skraju.",
+				"biome=The Marshlands&season=Drizzle": "Sieć bladych niebieskoszarych nitek pokrywa całą polanę, aż do drzew rosnących na jej skraju. Pod nią ziemia ma ciemny, prawie czarny niebieski kolor, a przez szpary prześwieca rdzawy pomarańczowy.",
+				"biome=The Marshlands&season=Clearance": "Sieć bladych nitek pokrywa całą polanę, aż do drzew rosnących na jej skraju. Pod nią ziemia ma kolor indygo, a przez szpary prześwieca przygaszony rdzawy pomarańczowy.",
+				"biome=The Marshlands&season=Storm": "Sieć bladych niebieskoszarych nitek pokrywa całą polanę, aż do drzew rosnących na jej skraju. Pod nią ziemia jest ciemnogranatowa, a przez szpary prześwieca tylko trochę rdzawego pomarańczowego.",
+				"biome=other": "Gęsta mgła pokrywa całą polanę, aż do drzew rosnących na jej skraju."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Powierzchnia mgły jest gładka, z delikatnymi, ciemniejszymi smugami, które biegną w poprzek w długich, ukośnych pasach.",
+				"biome=Cursed Royal Woodlands": "Wiele ciemnych, prawie czarnych smug biegnie w poprzek powierzchni mgły w długich, ukośnych pasach.",
+				"biome=Moorlands": "Powierzchnia mgły jest gładka, z miękkimi, ciemniejszymi plamami chmur, które przesuwają się po niej."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Z ziemi pod mgłą nic nie jest widać."
+			},
+			{
+				"marker=dangerous": "Nad środkiem polany unosi się blada, kościana czaszka zwierzęcia z długim, wąskim pyskiem i obnażonymi zębami, widziana od przodu. Dwa duże, ciemnobrązowe rogi zakrzywiają się od jej głowy na boki i kończą ciasnymi spiralami, a wzdłuż nich rosną małe ciernie.",
+				"marker=forbidden": "Nad środkiem polany unosi się czarna, najeżona kolcami tarcza w kształcie wilczej głowy ze spiczastymi uszami, z czerwoną poświatą wokół krawędzi. Na tarczy znajduje się blada, kościana czaszka warczącego zwierzęcia, ze świecącymi czerwonymi oczami, ciemnym pęknięciem wzdłuż czoła i szeroko otwartą paszczą pełną długich kłów.",
+				"marker=none&info=yes": "Nad środkiem polany unosi się mały pomarańczowy romb z ciemną obwódką i czarną literą i."
+			},
+			{
+				"marker=dangerous&info=yes": "Obok czubka prawego rogu znajduje się mały pomarańczowy romb z ciemną obwódką i czarną literą i.",
+				"marker=forbidden&info=yes": "W prawym górnym rogu tarczy znajduje się mały pomarańczowy romb z ciemną obwódką i czarną literą i."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Ciemnoniebieskie chmury burzowe pokrywają ziemię w ciężkich, wirujących warstwach granatu i łupkowej szarości.",
+			"Przez chmury spadają cienkie smugi deszczu, a w poprzek nich biegnie kilka słabych, ciemnych zygzakowatych linii.",
+			"Z ziemi pod chmurami nic nie jest widać.",
+			{
+				"marker=object": "Nad chmurami unosi się złoty znak zapytania."
+			}
+		]
+	}
+}
