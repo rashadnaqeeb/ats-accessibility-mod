@@ -86,14 +86,6 @@
         {
           "from": ".doorstop_version",
           "to": "${gameDir}/.doorstop_version"
-        },
-        {
-          "from": "README.md",
-          "to": "${gameDir}/BepInEx/plugins/ATSAccessibility/README.md"
-        },
-        {
-          "from": "tutorial.html",
-          "to": "${gameDir}/BepInEx/plugins/ATSAccessibility/tutorial.html"
         }
       ]
     },
@@ -137,17 +129,17 @@
     {
       "step": "notice",
       "message": {
-        "en": "The tutorial is in the game folder under BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "de": "Das Tutorial befindet sich im Spielverzeichnis unter BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "es": "El tutorial está en la carpeta del juego, en BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "es-419": "El tutorial está en la carpeta del juego, en BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "fr": "Le tutoriel se trouve dans le dossier du jeu, sous BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "pl": "Samouczek znajduje się w folderze gry, w BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "pt-BR": "O tutorial está na pasta do jogo, em BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "ru": "Обучающее руководство находится в папке игры: BepInEx, plugins, ATSAccessibility, tutorial.html.",
-        "th": "บทช่วยสอนอยู่ในโฟลเดอร์เกม ภายใต้ BepInEx, plugins, ATSAccessibility, tutorial.html",
-        "zh-Hans": "教程位于游戏目录下：BepInEx、plugins、ATSAccessibility、tutorial.html。",
-        "zh-Hant": "教學位於遊戲目錄下：BepInEx、plugins、ATSAccessibility、tutorial.html。"
+        "en": "For the tutorial and the read me, press Ctrl+M in the game and choose Help.",
+        "de": "Tutorial und Liesmich findest du im Spiel: Drücke Strg+M und wähle Hilfe.",
+        "es": "Para el tutorial y el léeme, pulsa Ctrl+M en el juego y elige Ayuda.",
+        "es-419": "Para el tutorial y el léeme, presiona Ctrl+M en el juego y elige Ayuda.",
+        "fr": "Pour le tutoriel et le Lisez-moi, appuyez sur Ctrl+M dans le jeu et choisissez Aide.",
+        "pl": "Aby otworzyć samouczek lub plik readme, naciśnij w grze Ctrl+M i wybierz Pomoc.",
+        "pt-BR": "Para o tutorial e o leia-me, pressione Ctrl+M no jogo e escolha Ajuda.",
+        "ru": "Обучение и описание мода: нажмите в игре Ctrl+M и выберите «Помощь».",
+        "th": "หากต้องการอ่านบทช่วยสอนและไฟล์อ่านก่อน ให้กด Ctrl+M ในเกมแล้วเลือก ความช่วยเหลือ",
+        "zh-Hans": "如需查看教程和自述文件，请在游戏中按 Ctrl+M，然后选择“帮助”。",
+        "zh-Hant": "如需查看教學和讀我檔案，請在遊戲中按 Ctrl+M，然後選擇「幫助」。"
       }
     }
   ],

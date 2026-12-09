@@ -29,7 +29,6 @@ esac
 version="$(sed -n 's/.*const string Version = "\(.*\)".*/\1/p' src/Host/Plugin.cs | head -1)"
 echo "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || die "Main.Version in src/Host/Plugin.cs must be X.Y.Z, got: $version"
 
-tools/release/tutorial.sh --check
 if [ "$tests" = 1 ]; then
     python3 tools/strings/loc.py check
     dotnet test tests/ATSAccessibility.Tests.csproj -v quiet
@@ -63,7 +62,6 @@ rm -f "$stage/changelog.txt"
 cp build/Release/ATSAccessibility.dll prism/native/win-x64/prism.dll vendor/loadstar.dll "$plugin/"
 cp build/Release/module/ATSAccessibility.Module.dll build/Release/module/ATSAccessibility.Module.pdb "$plugin/module/"
 rsync -a --exclude .DS_Store assets/ "$plugin/assets/"
-cp README.md tutorial.html "$stage/"
 cp LICENSE "$plugin/licenses/LICENSE.txt"
 cp licenses/*.txt "$plugin/licenses/"
 cp prism/NOTICE "$plugin/licenses/prism/"

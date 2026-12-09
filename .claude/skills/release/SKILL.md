@@ -30,13 +30,13 @@ Stop and report if any of these fails.
 
 ## Phase 2: build and package
 
-8. `./package-release.sh`. If it says `tutorial.html` is out of date, run `tools/release/tutorial.sh` and start this step again. Any other failure stops the release.
+8. `./package-release.sh`. Any failure stops the release.
 9. `./package-loadstone.sh <version>`. Expect one warning, `releaseNotes: not translated`. A warning that the version differs from `Main.Version` means step 5 did not take: stop. If the zip is built again, run this again.
 10. Ask the user whether this build has been heard in the game. Do not go on without a yes.
 
 ## Phase 3: commit, tag, push
 
-11. Commit `src/Host/Plugin.cs`, `changes.md` and, if it changed, `tutorial.html` as `Release v<version>`, with the usual co-author line.
+11. Commit `src/Host/Plugin.cs` and `changes.md` as `Release v<version>`, with the usual co-author line.
 12. `git tag v<version>`, then `git push origin master v<version>`. Never let `gh release create` make the tag.
 
 ## Phase 4: publish
@@ -45,7 +45,7 @@ Stop and report if any of these fails.
     - `# ATS Accessibility v<version>`, then the README's bold "fully playable" line.
     - `## What's changed`, then the `## v<version>` section of `changes.md`, word for word.
     - `## Installing`, shortened from the README: Loadstone first, then by hand, naming this release's zip. Keep the step that deletes the old plugin folder.
-    - A last line: the README lists the keys, and `tutorial.html` walks new players through the first mission.
+    - A last line: the [README](https://github.com/rashadnaqeeb/ats-accessibility-mod#readme) lists the keys, and the [tutorial](https://github.com/rashadnaqeeb/ats-accessibility-mod/blob/master/tutorial.md) walks new players through the first mission. In the game, Ctrl+M then Help opens either.
 14. `gh release create v<version> ATSAccessibility-v<version>-with-BepInEx.zip loadstone-release.json --title "v<version>" --notes-file <notes file>`
 
 ## Phase 5: check and clean up
