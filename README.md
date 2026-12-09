@@ -322,7 +322,7 @@ Every good, and the buildings that make it. Right opens a good: its limits, then
 
 ### Consumption
 
-Switches for what villagers may eat and use: raw food, each good for everyone, and each species on its own.
+Switches for what villagers may eat and use: raw food, each good for everyone, and each species on its own. Goods are in closed groups by category, such as Complex food and Clothing. A species' line switches everything for it, and Right opens its categories.
 
 ### Trends
 

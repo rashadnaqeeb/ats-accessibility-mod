@@ -12,8 +12,9 @@ using UnityEngine;
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
 	/// The consumption window: what the villagers may eat and use. Three Tab stops of switches: raw
-	/// food (all of it, then each food), each good for all species at once, and the species, a tree:
-	/// a species' line is its own "everything" switch, Right opens its goods under their categories.
+	/// food (all of it, then each food), each good for all species at once, a closed group per
+	/// category, and the species, a tree: a species' line is its own "everything" switch, Right
+	/// opens its categories, and Right on a category its goods.
 	///
 	/// Every switch is the popup's own toggle. Backspace on a food or good clicks its picture, which
 	/// opens the game's recipes window for it. While an effect blocks consumption control the game
@@ -42,19 +43,24 @@ namespace ATSAccessibility.Screens.Economy {
 			b.BeginStop("all").PushContext(Loc.T("economy.consumption.all_species"));
 			foreach (var category in popup.categoriesSlots) {
 				if (!GraphBuilderControls.Shown(category)) continue;
-				bool any = false;
-				foreach (var slot in category.slots) {
-					if (!GraphBuilderControls.Shown(slot)) continue;
-					var need = slot.model;
-					// The category's header text is hidden while consumption control is blocked.
-					if (!any) b.PushContext(need.category.displayName.Text, Loc.T("common.role.list"));
-					any = true;
-					var node = b.Toggle(slot.toggle, () => need.DisplayName)
-						.WithValue(() => Stored(need.presentation.GetAmount()), live: false)
-						.WithDetails(Details.Of(need));
-					Recipes(Explain(popup, node), slot.needSlot.button);
-				}
-				if (any) b.PopContext();
+				NeedCategoryModel model = null;
+				foreach (var slot in category.slots)
+					if (GraphBuilderControls.Shown(slot)) { model = slot.model.category; break; }
+				if (model == null) continue;
+				// Named from the model: the category's header text is hidden while consumption
+				// control is blocked.
+				var id = ControlId.Structural("economy:consumption:all:" + model.Name);
+				b.BeginGroup(id, GraphNodes.Group(() => model.displayName.Text, searchInside: true));
+				if (b.IsExpanded(id))
+					foreach (var slot in category.slots) {
+						if (!GraphBuilderControls.Shown(slot)) continue;
+						var need = slot.model;
+						var node = b.Toggle(slot.toggle, () => need.DisplayName)
+							.WithValue(() => Stored(need.presentation.GetAmount()), live: false)
+							.WithDetails(Details.Of(need));
+						Recipes(Explain(popup, node), slot.needSlot.button);
+					}
+				b.EndGroup();
 			}
 			b.PopContext();
 
@@ -84,20 +90,21 @@ namespace ATSAccessibility.Screens.Economy {
 			string race = slot.race.Name;
 			foreach (var category in slot.slots) {
 				if (!GraphBuilderControls.Shown(category)) continue;
-				bool any = false;
-				foreach (var need in category.slots) {
-					// A good the species neither needs nor eats has a dead toggle and dashes: nothing to say.
-					if (!GraphBuilderControls.Shown(need) || (!need.IsFeltNeed() && !need.IsSecondary())) continue;
-					// A line, not a context: Right on the species goes to its first direct child.
-					if (!any) {
-						var model = need.need.category;
-						b.AddItem(ControlId.Structural("economy:consumption:category:" + race + ":" + model.Name), GraphNodes.Heading(() => model.displayName.Text));
-					}
-					any = true;
-					b.AddItem(ControlId.Structural("economy:consumption:need:" + race + ":" + need.need.Name), Need(popup, need));
-				}
+				NeedCategoryModel model = null;
+				foreach (var need in category.slots)
+					if (Listed(need)) { model = need.need.category; break; }
+				if (model == null) continue;
+				var id = ControlId.Structural("economy:consumption:category:" + race + ":" + model.Name);
+				b.BeginGroup(id, GraphNodes.Group(() => model.displayName.Text, searchInside: true));
+				if (b.IsExpanded(id))
+					foreach (var need in category.slots)
+						if (Listed(need)) b.AddItem(ControlId.Structural("economy:consumption:need:" + race + ":" + need.need.Name), Need(popup, need));
+				b.EndGroup();
 			}
 		}
+
+		// A good the species neither needs nor eats has a dead toggle and dashes: nothing to say.
+		private static bool Listed(NeedConsumptionSlot need) => GraphBuilderControls.Shown(need) && (need.IsFeltNeed() || need.IsSecondary());
 
 		private static NodeVtable Need(ConsumptionPopup popup, NeedConsumptionSlot slot) {
 			var need = slot.need;
