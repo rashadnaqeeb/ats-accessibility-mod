@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Marquage d'arbres : rectangle ou arbre par arbre",
   "maptools.bind.mode.all": "Marquage d'arbres : sélectionner tous les arbres marqués",
   "maptools.bind.rotate": "Pivoter dans le sens horaire",
-  "maptools.bind.rotateBack": "Pivoter dans le sens antihoraire",
-  "maptools.bind.rotateEither": "Pivoter dans le sens horaire ou antihoraire",
   "maptools.bind.mirror": "Retourner le bâtiment en miroir",
   "maptools.bind.destroy": "Détruire le bâtiment ou retirer la ressource",
   "maptools.bind.entrance": "Infos sur l'entrée",

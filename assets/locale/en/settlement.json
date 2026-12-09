@@ -11,6 +11,7 @@
 	"settlement.bind.go.species": "Go to species",
 	"settlement.bind.go.goods": "Go to goods",
 	"settlement.bind.go.orders": "Open orders",
+	"settlement.bind.go.recipes": "Open recipes",
 	"settlement.bind.go.trends": "Open trends",
 	"settlement.bind.go.consumption": "Open consumption",
 	"settlement.build.name": "Build",

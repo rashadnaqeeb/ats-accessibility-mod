@@ -135,11 +135,16 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// One button of the row. Each is a small view class of its own that holds the Button; the
 		// buttons are pictures, so each gets its name here.
+		// The mod's key that opens the window from the map (HudShortcuts), said with its button. The
+		// game's own key is left out of the button's tooltip while the mod holds the keyboard.
+		private static NodeAnnouncement Shortcut(string name)
+			=> new NodeAnnouncement(() => Input.InputManager.KeyOf("settlement.go." + name));
+
 		private static void Window(GraphBuilder b, SimpleLayoutsElement element) {
 			if (element.TryGetComponent(out OrdersPopupButton orders))
-				b.Button(orders.button, () => Loc.T("settlement.windows.orders"));
+				b.Button(orders.button, () => Loc.T("settlement.windows.orders")).With(Shortcut("orders"));
 			else if (element.TryGetComponent(out RecipesPopupButton recipes))
-				b.Button(recipes.button, () => Loc.T("settlement.windows.recipes"));
+				b.Button(recipes.button, () => Loc.T("settlement.windows.recipes")).With(Shortcut("recipes"));
 			else if (element.TryGetComponent(out TradeRoutesPopupButton routes))
 				b.Button(routes.button, () => Loc.T("settlement.windows.routes"))
 					// The two counters on the button: routes to collect and routes that can start.
@@ -148,12 +153,13 @@ namespace ATSAccessibility.Screens.Settlement {
 					.WithRefusal(routes.GetTooltipDesc);
 			else if (element.TryGetComponent(out ConsumptionPopupButton consumption))
 				b.Button(consumption.button, () => Loc.T("settlement.windows.consumption"))
+					.With(Shortcut("consumption"))
 					.WithRefusal(() => consumption.IsUnlocked() ? null : consumption.GetTooltipDesc());
 			else if (element.TryGetComponent(out PaymentsPopupButton payments))
 				b.Button(payments.button, () => Loc.T("settlement.windows.payments"))
 					.WithValue(() => GameMB.StateService.Effects.payments.Count.ToString(), live: false);
 			else if (element.TryGetComponent(out TrendsPopupButton trends))
-				b.Button(trends.button, () => Loc.T("settlement.windows.trends"));
+				b.Button(trends.button, () => Loc.T("settlement.windows.trends")).With(Shortcut("trends"));
 			else if (element.TryGetComponent(out GameMenuButton _))
 				return; // Escape on the map
 			else if (element.TryGetComponent(out SeasonRewardsButton _) || element.TryGetComponent(out NewcomersPopupButton _))

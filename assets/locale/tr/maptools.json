@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Ağaç işaretleme: dikdörtgen veya tek ağaçlar",
   "maptools.bind.mode.all": "Ağaç işaretleme: tüm işaretlileri seç",
   "maptools.bind.rotate": "Saat yönünde döndür",
-  "maptools.bind.rotateBack": "Saat yönünün tersine döndür",
-  "maptools.bind.rotateEither": "Saat yönünde veya tersine döndür",
   "maptools.bind.destroy": "Binayı yık veya kaynağı kaldır",
   "maptools.bind.entrance": "Giriş bilgisi",
   "maptools.bind.sleep": "Binayı etkinleştir veya devre dışı bırak",

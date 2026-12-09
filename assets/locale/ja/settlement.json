@@ -11,6 +11,7 @@
   "settlement.bind.go.species": "種族へ移動",
   "settlement.bind.go.goods": "物資へ移動",
   "settlement.bind.go.orders": "指令を開く",
+  "settlement.bind.go.recipes": "レシピを開く",
   "settlement.bind.go.trends": "傾向を開く",
   "settlement.bind.go.consumption": "消費物の管理を開く",
   "settlement.build.name": "建設",

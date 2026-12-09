@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Позначення дерев: прямокутник або окремі дерева",
   "maptools.bind.mode.all": "Позначення дерев: вибрати всі позначені",
   "maptools.bind.rotate": "Повернути за годинниковою стрілкою",
-  "maptools.bind.rotateBack": "Повернути проти годинникової стрілки",
-  "maptools.bind.rotateEither": "Повернути за годинниковою стрілкою або проти неї",
   "maptools.bind.destroy": "Знести будівлю або прибрати ресурс",
   "maptools.bind.entrance": "Відомості про вхід",
   "maptools.bind.blight": "Відомості про гниль",

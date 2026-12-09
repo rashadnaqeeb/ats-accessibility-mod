@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Segnatura alberi: rettangolo o alberi singoli",
   "maptools.bind.mode.all": "Segnatura alberi: seleziona tutti quelli segnati",
   "maptools.bind.rotate": "Ruota in senso orario",
-  "maptools.bind.rotateBack": "Ruota in senso antiorario",
-  "maptools.bind.rotateEither": "Ruota in senso orario o antiorario",
   "maptools.bind.destroy": "Distruggi edificio o rimuovi risorsa",
   "maptools.bind.entrance": "Informazioni sull'ingresso",
   "maptools.bind.blight": "Informazioni sulla Piagamarcia",

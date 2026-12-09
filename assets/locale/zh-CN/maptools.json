@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "标记树木：矩形或单棵",
   "maptools.bind.mode.all": "标记树木：选择全部已标记的树木",
   "maptools.bind.rotate": "顺时针旋转",
-  "maptools.bind.rotateBack": "逆时针旋转",
-  "maptools.bind.rotateEither": "顺时针或逆时针旋转",
   "maptools.bind.destroy": "移除建筑或资源",
   "maptools.bind.entrance": "入口信息",
   "maptools.bind.blight": "疫腐病信息",

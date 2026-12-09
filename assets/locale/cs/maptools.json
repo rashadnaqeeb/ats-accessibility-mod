@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Označování stromů: obdélník nebo jednotlivé stromy",
   "maptools.bind.mode.all": "Označování stromů: vybrat všechny označené",
   "maptools.bind.rotate": "Otočit po směru hodinových ručiček",
-  "maptools.bind.rotateBack": "Otočit proti směru hodinových ručiček",
-  "maptools.bind.rotateEither": "Otočit po směru nebo proti směru hodinových ručiček",
   "maptools.bind.destroy": "Zbourat budovu nebo odstranit surovinu",
   "maptools.bind.entrance": "Informace o vchodu",
   "maptools.bind.sleep": "Aktivovat nebo deaktivovat budovu",

@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Метки деревьев: прямоугольник или по одному",
   "maptools.bind.mode.all": "Метки деревьев: выбрать все отмеченные",
   "maptools.bind.rotate": "Повернуть по часовой стрелке",
-  "maptools.bind.rotateBack": "Повернуть против часовой стрелки",
-  "maptools.bind.rotateEither": "Повернуть по часовой стрелке или против неё",
   "maptools.bind.destroy": "Снести здание или убрать ресурс",
   "maptools.bind.entrance": "Сведения о входе",
   "maptools.bind.blight": "Сведения о гнили",

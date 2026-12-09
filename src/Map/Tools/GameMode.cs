@@ -74,7 +74,6 @@ namespace ATSAccessibility.Map.Tools {
 				case ModeKeys.Place: Place(finish: false); return true;
 				case ModeKeys.Finish: Place(finish: true); return true;
 				case BuildTools.Rotate: Turn(clockwise: true); return true;
-				case BuildTools.RotateBack: Turn(clockwise: false); return true;
 				case BuildTools.Mirror: Flip(); return true;
 				case BuildTools.Entrance: {
 					var ghost = Ghost;

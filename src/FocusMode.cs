@@ -119,6 +119,8 @@ namespace ATSAccessibility {
 			_harmony.Patch(AccessTools.Method(type, nameof(InputService.IsTriggering)), prefix: new HarmonyMethod(self, nameof(IsTriggeringPrefix)));
 			_harmony.Patch(AccessTools.Method(type, nameof(InputService.GetKey)), prefix: new HarmonyMethod(self, nameof(KeyPrefix)));
 			_harmony.Patch(AccessTools.Method(type, nameof(InputService.GetKeyDown)), prefix: new HarmonyMethod(self, nameof(KeyPrefix)));
+			// The game's key in a tooltip ("Orders [O]"): not while the mod has that key.
+			_harmony.Patch(AccessTools.Method(type, nameof(InputService.GetOptionalControlDisplayString)), prefix: new HarmonyMethod(self, nameof(KeyHintPrefix)));
 
 			var overlay = new HarmonyMethod(self, nameof(OverlayStartPrefix));
 			PatchOverlay(typeof(RainpunkOverlaysManager), nameof(RainpunkOverlaysManager.OnHighlightStarted), overlay);
@@ -164,6 +166,12 @@ namespace ATSAccessibility {
 		}
 
 		private static bool _swallowFailed;
+
+		private static bool KeyHintPrefix(InputAction action, ref string __result) {
+			if (!Swallows(action)) return true;
+			__result = null;
+			return false;
+		}
 
 		private static bool WasTriggeredPrefix(InputAction action, ref bool __result) {
 			if (!Swallows(action)) return true;

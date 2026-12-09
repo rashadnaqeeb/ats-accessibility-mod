@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Zaznaczanie drzew: prostokąt lub pojedyncze drzewa",
   "maptools.bind.mode.all": "Zaznaczanie drzew: wybierz wszystkie zaznaczone",
   "maptools.bind.rotate": "Obróć w prawo",
-  "maptools.bind.rotateBack": "Obróć w lewo",
-  "maptools.bind.rotateEither": "Obróć w prawo lub w lewo",
   "maptools.bind.destroy": "Zniszcz budynek lub usuń zasób",
   "maptools.bind.entrance": "Informacje o wejściu",
   "maptools.bind.blight": "Informacje o Zgniliźnie",

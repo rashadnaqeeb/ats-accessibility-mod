@@ -899,7 +899,6 @@
   "568102b94d4671e5": "Long compass directions",
   "568348631eee5124": "Decision {number}",
   "56db3898eac9ead6": "off. {points}",
-  "56ed6275b950b6a1": "Rotate clockwise or counter-clockwise",
   "5712a176735b815b": "Enable reserve",
   "572e4a47e73a3a9f": "reserve {amount}",
   "57d455e511fa8d3d": "Anywhere on the world map",
@@ -2055,6 +2054,7 @@
     "one": "{count} Dead Leviathan",
     "other": "{count} Dead Leviathans"
   },
+  "cf6c9d0ef776ed80": "Open recipes",
   "cfcc5eb87ee9c7ae": "Placing {name}",
   "cfe08e7496187f02": "No entrance",
   "cff2749704c1269a": "uses reserve points",
@@ -2346,7 +2346,6 @@
   "e99226dde80d774e": "{name} placed",
   "e9ec62903902193a": "Rating raised by the penalty: {from} to {to}",
   "ea1b3df0e3f1a761": "location revealed: {name}",
-  "ea2b3062479788f4": "Rotate counter-clockwise",
   "ea3851f9a94db6cb": {
     "one": "{count} Swamp Wheat Field (Small)",
     "other": "{count} Swamp Wheat Fields (Small)"

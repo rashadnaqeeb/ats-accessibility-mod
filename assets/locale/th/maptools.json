@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "ทำเครื่องหมายต้นไม้: สี่เหลี่ยมหรือทีละต้น",
   "maptools.bind.mode.all": "ทำเครื่องหมายต้นไม้: เลือกทุกต้นที่มีเครื่องหมาย",
   "maptools.bind.rotate": "หมุนตามเข็มนาฬิกา",
-  "maptools.bind.rotateBack": "หมุนทวนเข็มนาฬิกา",
-  "maptools.bind.rotateEither": "หมุนตามหรือทวนเข็มนาฬิกา",
   "maptools.bind.destroy": "รื้อสิ่งปลูกสร้างหรือลบทรัพยากร",
   "maptools.bind.entrance": "ข้อมูลทางเข้า",
   "maptools.bind.sleep": "เปิดใช้หรือปิดใช้สิ่งปลูกสร้าง",

@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Marcar árboles: rectángulo o uno a uno",
   "maptools.bind.mode.all": "Marcar árboles: seleccionar todos los marcados",
   "maptools.bind.rotate": "Rotar en sentido horario",
-  "maptools.bind.rotateBack": "Rotar en sentido antihorario",
-  "maptools.bind.rotateEither": "Rotar en sentido horario o antihorario",
   "maptools.bind.destroy": "Destruir edificio o retirar recurso",
   "maptools.bind.entrance": "Información de la entrada",
   "maptools.bind.blight": "Información de la putrefacción",

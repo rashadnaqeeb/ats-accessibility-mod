@@ -11,6 +11,7 @@
   "settlement.bind.go.species": "Aller aux espèces",
   "settlement.bind.go.goods": "Aller aux marchandises",
   "settlement.bind.go.orders": "Ouvrir les missions",
+  "settlement.bind.go.recipes": "Ouvrir les recettes",
   "settlement.bind.go.trends": "Ouvrir les tendances",
   "settlement.bind.go.consumption": "Ouvrir la consommation",
   "settlement.build.name": "Construire",

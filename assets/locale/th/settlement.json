@@ -11,6 +11,7 @@
   "settlement.bind.go.species": "ไปที่เผ่าพันธุ์",
   "settlement.bind.go.goods": "ไปที่สินค้า",
   "settlement.bind.go.orders": "เปิดคำสั่ง",
+  "settlement.bind.go.recipes": "เปิดสูตร",
   "settlement.bind.go.trends": "เปิดแนวโน้ม",
   "settlement.bind.go.consumption": "เปิดการใช้ทรัพยากร",
   "settlement.build.name": "สร้าง",

@@ -11,6 +11,7 @@
   "settlement.bind.go.species": "Türlere git",
   "settlement.bind.go.goods": "Ürünlere git",
   "settlement.bind.go.orders": "Görevleri aç",
+  "settlement.bind.go.recipes": "Tarifleri aç",
   "settlement.bind.go.trends": "Trendleri aç",
   "settlement.bind.go.consumption": "Tüketimi aç",
   "settlement.build.name": "İnşa et",

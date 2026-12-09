@@ -11,6 +11,7 @@
   "settlement.bind.go.species": "前往種族",
   "settlement.bind.go.goods": "前往貨物",
   "settlement.bind.go.orders": "開啟詔令",
+  "settlement.bind.go.recipes": "開啟製造配方",
   "settlement.bind.go.trends": "開啟趨勢",
   "settlement.bind.go.consumption": "開啟配給",
   "settlement.build.name": "建造",

@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "標記樹木：矩形或單棵",
   "maptools.bind.mode.all": "標記樹木：選擇所有已標記的",
   "maptools.bind.rotate": "順時針旋轉",
-  "maptools.bind.rotateBack": "逆時針旋轉",
-  "maptools.bind.rotateEither": "順時針或逆時針旋轉",
   "maptools.bind.destroy": "摧毀建築或移除資源",
   "maptools.bind.entrance": "入口資訊",
   "maptools.bind.sleep": "啟用或閒置建築",

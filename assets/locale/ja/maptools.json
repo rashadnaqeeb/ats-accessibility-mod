@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "伐採指定：範囲選択と個別選択の切り替え",
   "maptools.bind.mode.all": "伐採指定：指定済みの木をすべて選択",
   "maptools.bind.rotate": "時計回りに回転",
-  "maptools.bind.rotateBack": "反時計回りに回転",
-  "maptools.bind.rotateEither": "時計回りまたは反時計回りに回転",
   "maptools.bind.destroy": "建物の解体、または資源の除去",
   "maptools.bind.entrance": "入り口の情報",
   "maptools.bind.sleep": "建物の有効化と無効化",

@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Marcação de árvores: retângulo ou uma a uma",
   "maptools.bind.mode.all": "Marcação de árvores: selecionar todas as marcadas",
   "maptools.bind.rotate": "Girar no sentido horário",
-  "maptools.bind.rotateBack": "Girar no sentido anti-horário",
-  "maptools.bind.rotateEither": "Girar no sentido horário ou anti-horário",
   "maptools.bind.destroy": "Destruir construção ou remover recurso",
   "maptools.bind.entrance": "Informações da entrada",
   "maptools.bind.blight": "Informações de Podripraga",

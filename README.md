@@ -141,6 +141,7 @@ Shortcuts, from the map and from anywhere in the HUD:
 - Shift+V: Species.
 - Shift+G: Goods.
 - Shift+O: the orders window.
+- Shift+R: the recipes window.
 - Shift+T: the trends window.
 - Shift+C: the consumption window.
 
@@ -149,7 +150,7 @@ Shortcuts, from the map and from anywhere in the HUD:
 Choose a building in Build, or press C on one you already have. Then:
 
 - Arrows: move. Each tile starts with what is in the way, if anything is. You hold the building by its south-west corner, so it extends east and north of the cursor.
-- R and Shift+R: rotate clockwise and counter-clockwise.
+- R: rotate.
 - F: mirror.
 - D: what the building would reach from here.
 - Space: place it, and keep placing more.
@@ -160,7 +161,7 @@ Choose a building in Build, or press C on one you already have. Then:
 
 - Enter: open its panel.
 - M: move it. Arrows choose the place, Space or Enter puts it down, Escape cancels. If moving costs goods, press twice to confirm.
-- R, Shift+R and F: rotate and mirror it where it stands.
+- R and F: rotate and mirror it where it stands.
 - C: place another one, turned the same way.
 - Ctrl+D: deactivate or activate it.
 - Shift+Space: destroy it. The game asks first. This also removes gathering nodes, fishing ponds and geysers.

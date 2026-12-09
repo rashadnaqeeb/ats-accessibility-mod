@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "나무 표시: 사각형 또는 한 그루씩",
   "maptools.bind.mode.all": "나무 표시: 표시된 나무 모두 선택",
   "maptools.bind.rotate": "시계 방향으로 회전",
-  "maptools.bind.rotateBack": "시계 반대 방향으로 회전",
-  "maptools.bind.rotateEither": "시계 방향 또는 반대 방향으로 회전",
   "maptools.bind.destroy": "건물 파괴 또는 자원 제거",
   "maptools.bind.entrance": "입구 정보",
   "maptools.bind.sleep": "건물 활성화 또는 비활성화",

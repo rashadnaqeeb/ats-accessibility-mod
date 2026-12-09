@@ -5,6 +5,7 @@ using ATSAccessibility.Map.Tools;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using Eremite.View.HUD;
+using Eremite.View.Popups.Recipes;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -13,7 +14,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// Straight from the map into a part of the HUD, the old mod's Shift and letter keys:
 	/// Shift+S the status stop, Shift+V the species (resolve, free workers),
 	/// Shift+G the goods in storage.
-	/// Shift+O, Shift+T and Shift+C press the HUD's own Orders, Trends and Consumption buttons.
+	/// Shift+O, Shift+R, Shift+T and Shift+C press the HUD's own Orders, Recipes, Trends and
+	/// Consumption buttons.
 	/// </summary>
 	internal static class HudShortcuts {
 		public static void RegisterInput() {
@@ -26,6 +28,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("orders", "settlement.bind.go.orders", Key.O, () => {
 				var window = HudViews.Control<OrdersPopupButton>();
+				Open(window != null ? window.button : null);
+			});
+			Register("recipes", "settlement.bind.go.recipes", Key.R, () => {
+				var window = HudViews.Control<RecipesPopupButton>();
 				Open(window != null ? window.button : null);
 			});
 			Register("consumption", "settlement.bind.go.consumption", Key.C, () => {

@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Bäume markieren: Rechteck oder einzelne Bäume",
   "maptools.bind.mode.all": "Bäume markieren: alle markierten auswählen",
   "maptools.bind.rotate": "Im Uhrzeigersinn drehen",
-  "maptools.bind.rotateBack": "Gegen den Uhrzeigersinn drehen",
-  "maptools.bind.rotateEither": "Im oder gegen den Uhrzeigersinn drehen",
   "maptools.bind.destroy": "Gebäude abreißen oder Ressource entfernen",
   "maptools.bind.entrance": "Eingangsinfo",
   "maptools.bind.sleep": "Gebäude aktivieren oder deaktivieren",

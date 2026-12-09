@@ -4,8 +4,6 @@
   "maptools.bind.mode.toggle": "Fák megjelölése: téglalap vagy egyes fák",
   "maptools.bind.mode.all": "Fák megjelölése: minden megjelölt kiválasztása",
   "maptools.bind.rotate": "Forgatás jobbra",
-  "maptools.bind.rotateBack": "Forgatás balra",
-  "maptools.bind.rotateEither": "Forgatás jobbra vagy balra",
   "maptools.bind.destroy": "Épület lerombolása vagy nyersanyag eltávolítása",
   "maptools.bind.entrance": "Bejárat adatai",
   "maptools.bind.blight": "Üszögkór adatai",

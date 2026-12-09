@@ -8,8 +8,6 @@
 	"maptools.bind.mode.all": "Tree marking: select all marked",
 	"maptools.bind.move": "@MenuUI_KeyBindings_Action_MoveBuilding Move Building",
 	"maptools.bind.rotate": "Rotate clockwise",
-	"maptools.bind.rotateBack": "Rotate counter-clockwise",
-	"maptools.bind.rotateEither": "Rotate clockwise or counter-clockwise",
 	"maptools.bind.mirror": "@MenuUI_KeyBindings_Action_BuildingMirroring Mirror Building",
 	"maptools.bind.destroy": "Destroy building or remove resource",
 	"maptools.bind.entrance": "Entrance info",
