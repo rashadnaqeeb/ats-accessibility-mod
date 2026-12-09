@@ -23,7 +23,7 @@ ore-vein.wav: "Pickaxe striking hard rock.wav" by bigal13, Creative Commons Attr
 paved-road.wav: "footstep_concrete_000.ogg" by Kenney (kenney.nl), CC0, https://kenney.nl/assets
 pond.wav: "Small Puddle Splash" by Robo9418, Creative Commons 0, https://freesound.org/people/Robo9418/sounds/841834/
 reinforced-road.wav: "Footstep_Metal_Crouch_5.wav" by GiocoSound, Creative Commons 0, https://freesound.org/people/GiocoSound/sounds/421151/
-road.wav: "dirt/gravel footstep 3" by Yoyodaman234, Creative Commons 0, https://freesound.org/people/Yoyodaman234/sounds/223154/
+road.wav: made by the mod's author for the Civilization V accessibility mod (plains.wav)
 roots.wav: "Digging in wet course sand (1)" by f3bbbo, Creative Commons 0, https://freesound.org/people/f3bbbo/sounds/651292/
 ruins.wav: "Rubble Trouble" by magnuswaker, Creative Commons 0, https://freesound.org/people/magnuswaker/sounds/758580/
 salt.wav: "glass_shard_bounce_4.ogg" by C_Rogers, Creative Commons 0, https://freesound.org/people/C_Rogers/sounds/203381/
