@@ -7,11 +7,12 @@ using Eremite.Model;
 namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// <summary>
 	/// A species, from a <see cref="RaceModel"/>. The description, then for a species living in
-	/// this settlement the numbers of the game's RaceSlotTooltip and RaceResolveBarTooltip
-	/// (population, abilities, then under "Resolve" where it stands and is heading, and under
-	/// "Future Resolve" what the RaceTargetResolveTooltip sums up and every resolve effect now
-	/// acting on the species). Then the encyclopedia's attributes, needs and buildings, each under
-	/// its heading.
+	/// this settlement what the game's HUD shows of it: the RaceSlotTooltip's counts; under
+	/// "Resolve" the RaceResolveBarTooltip's numbers with the RaceTargetResolveTooltip's sums;
+	/// the needs as the species panel draws them; then, as its "Other Positive" and "Other
+	/// Negative" slots group them, every other resolve effect acting on the species, the largest
+	/// first. Then the abilities and specializations, and the encyclopedia's attributes and
+	/// buildings, each under its heading.
 	/// </summary>
 	public sealed class SpeciesRenderer: DetailsRenderer<RaceModel> {
 		// Labels the game keeps in its tooltip and encyclopedia prefabs.
@@ -36,6 +37,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		private const string NeedsKey = "GameUI_VillagerPanel_Needs";
 		private const string BuildingsKey = "MenuUI_Wiki_Races_BuildingsHeader";
 		private const string AttributesKey = "GameUI_VillagerPanel_Stats";
+		private const string OthersPositiveKey = "GameUI_VillagerPanel_OthersPositive";
+		private const string OthersNegativeKey = "GameUI_VillagerPanel_OthersNegative";
 
 		// The plural, as the game's own species tooltip and panel are titled.
 		protected override string Name(RaceModel race) => race.pluralName.Text;
@@ -45,13 +48,18 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Text(race.description.Text);
 
 			bool present = SpeciesText.Present(race);
-			if (present) RenderLive(race, doc);
+			if (present) {
+				RenderLive(race, doc);
+				RenderResolve(race, doc);
+			}
+			RenderNeeds(race, doc, present);
+			if (present) {
+				RenderOthers(race, doc, positive: true);
+				RenderOthers(race, doc, positive: false);
+			}
+			doc.EndSection();
 			RenderAbilities(race, doc);
 			RenderSpecializations(race, doc);
-			if (present) {
-				RenderResolve(race, doc);
-				RenderTarget(race, doc);
-			}
 
 			doc.Heading(SpeciesText.Label(AttributesKey));
 			// The base is in the resolve sums above when those are shown.
@@ -63,23 +71,24 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			Attribute(doc, DecadentKey, race.reputationTresholdIncreasePerReputation.RoundToInt().ToString(), "Decadent");
 			Attribute(doc, HungerToleranceKey, race.hungerTolerance.ToString(), "HungerStacksToDie");
 
-			if (race.needs != null && race.needs.Length > 0) {
-				bool any = false;
-				// In a settlement the needs the game's own species panel shows; outside one every
-				// need, as the encyclopedia lists them.
-				bool settled = GameData.InSettlement;
-				foreach (NeedModel need in race.needs) {
-					if (need == null || (settled && !need.isVisible)) continue;
-					if (!any) doc.Heading(SpeciesText.Label(NeedsKey));
-					any = true;
-					if (!present) doc.Link(need);
-					else doc.Link(new RaceNeed(race, need), NeedLine(race, need));
-				}
-			}
-
 			if (race.racialBuildings != null && race.racialBuildings.Length > 0) {
 				doc.Heading(SpeciesText.Label(BuildingsKey));
 				foreach (BuildingModel building in race.racialBuildings) doc.Link(building);
+			}
+		}
+
+		// In a settlement the needs the game's own species panel shows; outside one every need, as
+		// the encyclopedia lists them.
+		private static void RenderNeeds(RaceModel race, DetailsDoc doc, bool present) {
+			if (race.needs == null) return;
+			bool any = false;
+			bool settled = GameData.InSettlement;
+			foreach (NeedModel need in race.needs) {
+				if (need == null || (settled && !need.isVisible)) continue;
+				if (!any) doc.Heading(SpeciesText.Label(NeedsKey));
+				any = true;
+				if (!present) doc.Link(need);
+				else doc.Link(new RaceNeed(race, need), NeedLine(race, need));
 			}
 		}
 
@@ -156,6 +165,12 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (!leaving && SpeciesText.WillLeave(race.Name)) doc.Line(Loc.T("settlement.species.will_leave"));
 			doc.Fact(SpeciesText.Label(CurrentResolveKey), resolve.GetRoundedResolveFor(name).ToString());
 			doc.Fact(SpeciesText.Label(TargetResolveKey), resolve.GetTargetResolveFor(name).ToString());
+			// What the target resolve tooltip sums it from.
+			doc.Fact(SpeciesText.Label(BaseResolveKey), race.initialResolve.ToString());
+			doc.Fact(SpeciesText.Label(PositiveKey),
+				SpeciesText.Signed(resolve.GetRawResolveChangeFor(name, positive: true).RoundToIntMath()));
+			doc.Fact(SpeciesText.Label(NegativeKey),
+				SpeciesText.Signed(resolve.GetRawResolveChangeFor(name, positive: false).RoundToIntMath()));
 			// The game writes a dash while resolve gives no reputation.
 			doc.Fact(SpeciesText.Label(ThresholdKey), GameMB.EffectsService.IsReputationFromResolveBlocked()
 				? GameData.Text(Texts.NA)
@@ -196,28 +211,34 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			}
 		}
 
-		// The sums of the game's target resolve tooltip, then each effect behind them.
-		private static void RenderTarget(RaceModel race, DetailsDoc doc) {
+		// The resolve effects that are not needs, positive or negative, as the species panel's
+		// "Other" slots group them: the combined impact on the heading, then each effect, the
+		// largest first. Nothing when there are none.
+		private static void RenderOthers(RaceModel race, DetailsDoc doc, bool positive) {
 			string name = race.Name;
 			var resolve = GameMB.ResolveService;
-			doc.Heading(SpeciesText.Label(TargetResolveKey));
-			doc.Fact(SpeciesText.Label(BaseResolveKey), race.initialResolve.ToString());
-			doc.Fact(SpeciesText.Label(PositiveKey),
-				SpeciesText.Signed(resolve.GetRawResolveChangeFor(name, positive: true).RoundToIntMath()));
-			doc.Fact(SpeciesText.Label(NegativeKey),
-				SpeciesText.Signed(resolve.GetRawResolveChangeFor(name, positive: false).RoundToIntMath()));
-
 			if (!resolve.Effects.TryGetValue(name, out Dictionary<ResolveEffectModel, int> effects)) return;
+			var shown = new List<KeyValuePair<ResolveEffectModel, int>>();
+			foreach (KeyValuePair<ResolveEffectModel, int> entry in effects)
+				if (entry.Key != null && resolve.ShouldDisplayAsOther(entry.Key, entry.Value, positive)) shown.Add(entry);
+			if (shown.Count == 0) return;
+
+			var impacts = new Dictionary<ResolveEffectModel, int>();
+			foreach (var entry in shown) impacts[entry.Key] = resolve.GetRoundedAverageResolveImpact(name, entry.Key);
+			shown.Sort((a, b) => System.Math.Abs(impacts[b.Key]).CompareTo(System.Math.Abs(impacts[a.Key])));
+
+			doc.Heading(Loc.T("tooltips.fact", new {
+				label = SpeciesText.Label(positive ? OthersPositiveKey : OthersNegativeKey),
+				value = SpeciesText.Signed(resolve.GetOthersImpact(name, positive)),
+			}));
 			int population = GameMB.VillagersService.GetRaceAmount(name);
-			foreach (KeyValuePair<ResolveEffectModel, int> entry in effects) {
-				if (entry.Key == null || entry.Value <= 0) continue;
+			foreach (var entry in shown)
 				doc.Line(Loc.T("tooltips.species.effect", new {
 					effect = entry.Key.displayName.Text,
-					impact = SpeciesText.Signed(resolve.GetRoundedAverageResolveImpact(name, entry.Key)),
+					impact = SpeciesText.Signed(impacts[entry.Key]),
 					affected = entry.Value,
 					population,
 				}), new RaceResolveEffect(race, entry.Key));
-			}
 		}
 	}
 }
