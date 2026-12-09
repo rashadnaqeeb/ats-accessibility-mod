@@ -129,6 +129,17 @@ namespace ATSAccessibility.Map.Footsteps {
 		}
 
 		private static void Play(string sound, string layer, float pitch) {
+			// Through Loadstar when it has an output: Unity's mixer is late by tens of milliseconds.
+			if (ATSAccessibility.Audio.Cues.Available) {
+				float gain = MapSettings.FootstepVolume / 50f;
+				ATSAccessibility.Audio.Cues.Fire(ATSAccessibility.Audio.Cues.Footstep, CueBuffer(sound), gain, pitch, 0f);
+				if (layer != null) ATSAccessibility.Audio.Cues.Fire(ATSAccessibility.Audio.Cues.FootstepLayer, CueBuffer(layer), gain, pitch, 0f);
+				else ATSAccessibility.Audio.Cues.Stop(ATSAccessibility.Audio.Cues.FootstepLayer);
+#if DEBUG
+				LastPlayed = (layer != null ? sound + " + " + layer : sound) + (pitch != 1f ? " at " + pitch.ToString("F2") : "");
+#endif
+				return;
+			}
 			if (_source == null) Create();
 			_source.Stop();
 			// The source's own volume stops at 1; a one-shot's scale goes past it, so the slider's
@@ -149,14 +160,24 @@ namespace ATSAccessibility.Map.Footsteps {
 		private static AudioClip Clip(string name) {
 			if (name == null) return null;
 			if (_clips.TryGetValue(name, out var clip)) return clip;
-			if (_missing.Contains(name)) return null;
+			var wav = Read(name);
+			if (wav == null) return null;
+			clip = AudioClip.Create(ObjectName + "." + name, wav.Frames, wav.Channels, wav.SampleRate, false);
+			clip.SetData(wav.Samples, 0);
+			_clips[name] = clip;
+			return clip;
+		}
+
+		private static uint CueBuffer(string name) => ATSAccessibility.Audio.Cues.Buffer("footsteps/" + name, () => {
+			var wav = Read(name);
+			return wav == null ? (null, 1, 1) : (wav.Samples, wav.Channels, wav.SampleRate);
+		});
+
+		private static WavFile Read(string name) {
+			if (name == null || _missing.Contains(name)) return null;
 			try {
 				string path = Path.Combine(Path.Combine(Path.Combine(Main.ModDir, "assets"), "sounds"), Path.Combine("footsteps", name + ".wav"));
-				var wav = WavFile.Parse(File.ReadAllBytes(path));
-				clip = AudioClip.Create(ObjectName + "." + name, wav.Frames, wav.Channels, wav.SampleRate, false);
-				clip.SetData(wav.Samples, 0);
-				_clips[name] = clip;
-				return clip;
+				return WavFile.Parse(File.ReadAllBytes(path));
 			} catch (Exception e) {
 				_missing.Add(name);
 				Main.Log?.Error("[footsteps] " + name + ".wav: " + e.Message);

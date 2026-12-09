@@ -26,15 +26,21 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public static void Play(float pan, float pitch, float volume) {
 			try {
+#if DEBUG
+				LastPlayed = "pan " + pan.ToString("F2") + " pitch " + pitch.ToString("F3") + " volume " + volume.ToString("F2");
+#endif
+				// Through Loadstar when it has an output: Unity's mixer is late by tens of milliseconds.
+				if (ATSAccessibility.Audio.Cues.Available) {
+					uint buffer = ATSAccessibility.Audio.Cues.Buffer("scanner/beep", () => (ToneSamples(), 1, SampleRate));
+					ATSAccessibility.Audio.Cues.Fire(ATSAccessibility.Audio.Cues.ScannerBeep, buffer, volume, pitch, pan);
+					return;
+				}
 				if (_source == null) Create();
 				_source.panStereo = pan;
 				_source.pitch = pitch;
 				_source.volume = volume;
 				_source.Stop();
 				_source.Play();
-#if DEBUG
-				LastPlayed = "pan " + pan.ToString("F2") + " pitch " + pitch.ToString("F3") + " volume " + volume.ToString("F2");
-#endif
 			} catch (Exception e) {
 				Main.Log?.Error("[scanner] beep: " + e.Message);
 			}
@@ -59,6 +65,13 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		private static AudioClip MakeTone() {
+			var samples = ToneSamples();
+			var clip = AudioClip.Create(ObjectName, samples.Length, 1, SampleRate, false);
+			clip.SetData(samples, 0);
+			return clip;
+		}
+
+		private static float[] ToneSamples() {
 			const float seconds = 0.075f, fade = 0.005f, frequency = 700f, peak = 0.5f;
 			int count = (int)(SampleRate * seconds);
 			int fadeCount = (int)(SampleRate * fade);
@@ -73,9 +86,7 @@ namespace ATSAccessibility.Map.Scanner {
 				else if (i >= count - fadeCount) envelope = (float)(count - 1 - i) / fadeCount;
 				samples[i] = wave / 1.73f * peak * envelope;
 			}
-			var clip = AudioClip.Create(ObjectName, count, 1, SampleRate, false);
-			clip.SetData(samples, 0);
-			return clip;
+			return samples;
 		}
 
 		public static void Dispose() {

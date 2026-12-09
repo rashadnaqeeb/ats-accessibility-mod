@@ -1,4 +1,4 @@
-# normalize.py DIR TARGET_DB [--dry]: trim silence, match K-weighted loudness (loudest 100 ms), limit peaks to -1 dBFS.
+# normalize.py DIR TARGET_DB [--dry]: trim all leading and trailing silence (below -60 dBFS), match K-weighted loudness (loudest 100 ms), limit peaks to -1 dBFS.
 import sys,wave,glob,os,math,numpy as np
 def load(p):
     w=wave.open(p); assert w.getnchannels()==1 and w.getsampwidth()==2
@@ -21,13 +21,13 @@ def loud(x,fs):
     ms=np.convolve(k*k,np.ones(n)/n,mode='valid').max() if len(k)>n else (k*k).mean()
     return 10*math.log10(max(ms,1e-12))
 def env(x,fs): n=max(1,int(fs*0.005)); return np.sqrt(np.convolve(x*x,np.ones(n)/n,mode='same'))
-def trim(x,fs,thr_db=-50):
-    e=env(x,fs); on=np.where(e>10**(thr_db/20))[0]
+def trim(x,fs,thr_db=-60):
+    # From the first sample above the threshold to the last: no silence left at either end. A 2 ms
+    # fade-out so the cut does not click.
+    on=np.where(np.abs(x)>10**(thr_db/20))[0]
     if not len(on): return x
-    a=max(0,on[0]-int(fs*0.002)); b=min(len(x),on[-1]+int(fs*0.010))
-    y=x[a:b].copy()
-    if a>0: f=int(fs*0.002); y[:f]*=np.linspace(0,1,f)
-    f=min(int(fs*0.010),len(y)); y[-f:]*=np.linspace(1,0,f)
+    y=x[on[0]:on[-1]+1].copy()
+    f=min(int(fs*0.002),len(y)); y[-f:]*=np.linspace(1,0,f)
     return y
 def limit(x,fs,ceil_db=-1.0):
     c=10**(ceil_db/20); need=np.minimum(1.0,c/np.maximum(np.abs(x),1e-12))

@@ -137,6 +137,7 @@ namespace ATSAccessibility {
 			Stage("mute", Speech.SpeechManager.MuteWatch);
 			Stage("dev keys", Dev.DevGameRoutes.Tick);       // last: a key queued now is seen by next frame's poll
 #endif
+			Stage("audio", Audio.Cues.Tick);
 			Stage("hitches end", Hitches.FrameEnd);
 		}
 
@@ -170,6 +171,7 @@ namespace ATSAccessibility {
 			Step("mod menu", Screens.Mod.ModRegistration.Dispose);
 			Step("scanner", Map.Scanner.ScannerRegistration.Dispose);
 			Step("footsteps", Map.Footsteps.Footsteps.Dispose);
+			Step("cues", Audio.Cues.Dispose); // after the footsteps and the scanner, which play through it
 			Step("building layouts", Screens.Buildings.BuildingSections.Reset);
 			Step("screens", ScreenManager.Reset);
 			Step("navigation", UI.Navigation.Reset);
