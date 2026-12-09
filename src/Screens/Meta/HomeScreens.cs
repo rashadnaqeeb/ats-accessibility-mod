@@ -22,6 +22,10 @@ namespace ATSAccessibility.Screens.Meta {
 	public sealed class HomeScreen: PopupScreen<HomePopup> {
 		public HomeScreen() : base(titleKey: "meta.home.title") { }
 
+		// The speech is the only button, but Enter on a decoration in the room must not go on with
+		// the conversation behind the player's back.
+		public override bool EnterDoesOnlyOption => false;
+
 		protected override void Build(GraphBuilder b, HomePopup popup) {
 			var npc = popup.npcPanel;
 			var speech = ControlNodes.Id(npc.button);
