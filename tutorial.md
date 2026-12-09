@@ -4,7 +4,7 @@ This guide walks you through the first tutorial mission using the ATS Accessibil
 
 If you're feeling confused about why certain things are happening, this guide attempts to answer those questions. Skip around using heading navigation if you're already familiar with some concepts.
 
-Before you begin, familiarize yourself with the basic navigation model: Tab moves between the parts of a screen, arrow keys move inside a part, Enter presses what you are on, Space reads its details, and Escape backs out. The question mark at any time gives you a list of available hotkeys for the screen your on, useful if you're completely lost.
+Before you begin, familiarize yourself with the basic navigation model: Tab moves between the parts of a screen, arrow keys move inside a part, Enter presses what you are on, Space reads its details, and Escape backs out. The question mark at any time gives you a list of available hotkeys for the screen you're on, useful if you're completely lost.
 
 ## Starting the Tutorial
 
@@ -123,7 +123,7 @@ Tip: If you place the building and want to place another of the same type, use s
 
 #### Construction by Villagers
 
-Once placed, villagers without other jobs will automatically collect the required materials (2 Parts from the Main Warehouse) and construct the camp. Unpause if you haven't already and wait for construction to finish. You can press Enter on a building to view its construction status.
+Once placed, villagers without other jobs will automatically collect the required materials (2 Parts from the Main Warehouse) and construct the camp. Unpause if you haven't already and wait for construction to finish. You can press Enter on a building to view its construction status. If the game refuses, close the last tutorial tooltip first: the game opens no building panels while one is up.
 
 The mod will announce when the building is complete.
 
@@ -327,7 +327,7 @@ The Crude Workstation can produce:
 * Bricks (from Clay or Stone)
 * Pipes (from Copper Bars or Crystalized Dew)
 
-Many recipes have swappable ingredients. Press Right on a recipe to open it. An ingredient with alternatives says how many there are to choose from. Press Enter on it to hear them, and Enter on each one to allow or forbid it. You can use any combination, for example both Clay and Stone for Bricks, and your workers will use whatever happens to be available.
+Many recipes have swappable ingredients. Press Right on a recipe to open it. An ingredient names the goods it may use, and says how many others are switched off. Press Enter on it to hear all of them, and Enter on each one to allow or forbid it. You can use any combination, for example both Clay and Stone for Bricks, and your workers will use whatever happens to be available.
 
 Enable the recipes you want by pressing Enter to toggle them on. Make sure you enable ingredients you actually have.
 
