@@ -63,8 +63,6 @@
   "settlement.species.leaving": "залишають поселення",
   "settlement.species.will_leave": "почнуть залишати поселення",
   "settlement.species.favored": "у фаворі",
-  "settlement.species.housing.building": "{ready}, ще {building} будується",
-  "settlement.species.housing.basic": "у притулках {places}",
   "settlement.goods.name": "Товари",
   "settlement.goods.rising": "зростає",
   "settlement.goods.falling": "спадає",

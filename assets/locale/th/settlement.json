@@ -60,8 +60,6 @@
   "settlement.species.leaving": "กำลังจากไป",
   "settlement.species.will_leave": "จะเริ่มจากไป",
   "settlement.species.favored": "ได้สิทธิพิเศษ",
-  "settlement.species.housing.building": "{ready}, กำลังก่อสร้าง {building}",
-  "settlement.species.housing.basic": "ในที่พักพิง {places}",
   "settlement.goods.rising": "เพิ่มขึ้น",
   "settlement.goods.falling": "ลดลง",
   "settlement.goods.limit": "ตั้งเกณฑ์สำรองไว้",

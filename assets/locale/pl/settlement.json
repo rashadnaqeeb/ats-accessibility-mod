@@ -64,8 +64,6 @@
   "settlement.species.leaving": "odchodzą",
   "settlement.species.will_leave": "zaczną odchodzić",
   "settlement.species.favored": "faworyzowany gatunek",
-  "settlement.species.housing.building": "{ready}, w budowie {building}",
-  "settlement.species.housing.basic": "w Chatach: {places}",
   "settlement.goods.name": "Towary",
   "settlement.goods.rising": "rośnie",
   "settlement.goods.falling": "spada",

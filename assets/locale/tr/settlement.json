@@ -60,8 +60,6 @@
   "settlement.species.leaving": "ayrılıyor",
   "settlement.species.will_leave": "ayrılmaya başlayacak",
   "settlement.species.favored": "ayrıcalıklı",
-  "settlement.species.housing.building": "{ready}, inşa edilen {building}",
-  "settlement.species.housing.basic": "barınaklarda {places}",
   "settlement.goods.name": "Ürünler",
   "settlement.goods.rising": "artıyor",
   "settlement.goods.falling": "azalıyor",

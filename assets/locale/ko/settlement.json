@@ -60,8 +60,6 @@
   "settlement.species.leaving": "떠나는 중",
   "settlement.species.will_leave": "곧 떠나기 시작함",
   "settlement.species.favored": "편드는 중",
-  "settlement.species.housing.building": "{ready}, 건설 중 {building}",
-  "settlement.species.housing.basic": "쉼터 {places}",
   "settlement.goods.rising": "증가 중",
   "settlement.goods.falling": "감소 중",
   "settlement.goods.limit": "최소 보유량 설정됨",

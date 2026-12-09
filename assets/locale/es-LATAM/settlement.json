@@ -61,8 +61,6 @@
   "settlement.species.leaving": "se van",
   "settlement.species.will_leave": "empezarán a irse",
   "settlement.species.favored": "especie favorecida",
-  "settlement.species.housing.building": "{ready}, {building} en construcción",
-  "settlement.species.housing.basic": "{places} en refugios",
   "settlement.goods.rising": "subiendo",
   "settlement.goods.falling": "bajando",
   "settlement.goods.limit": "con reserva",

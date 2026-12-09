@@ -62,8 +62,6 @@
   "settlement.species.leaving": "se marchan",
   "settlement.species.will_leave": "empezarán a marcharse",
   "settlement.species.favored": "favorecida",
-  "settlement.species.housing.building": "{ready}, {building} en construcción",
-  "settlement.species.housing.basic": "{places} en refugios",
   "settlement.goods.rising": "subiendo",
   "settlement.goods.falling": "bajando",
   "settlement.goods.limit": "con reserva mínima",

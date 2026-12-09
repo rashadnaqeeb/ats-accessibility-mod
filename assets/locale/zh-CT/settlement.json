@@ -60,8 +60,6 @@
   "settlement.species.leaving": "正在離開",
   "settlement.species.will_leave": "將開始離開",
   "settlement.species.favored": "偏袒中",
-  "settlement.species.housing.building": "{ready}，另有 {building} 建造中",
-  "settlement.species.housing.basic": "庇護所 {places}",
   "settlement.goods.rising": "上升",
   "settlement.goods.falling": "下降",
   "settlement.goods.limit": "已設儲備",

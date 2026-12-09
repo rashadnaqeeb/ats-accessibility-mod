@@ -61,8 +61,6 @@
   "settlement.species.leaving": "ziehen weg",
   "settlement.species.will_leave": "werden bald wegziehen",
   "settlement.species.favored": "bevorzugt",
-  "settlement.species.housing.building": "{ready}, {building} im Bau",
-  "settlement.species.housing.basic": "{places} in Unterkünften",
   "settlement.goods.name": "Waren",
   "settlement.goods.rising": "steigend",
   "settlement.goods.falling": "fallend",

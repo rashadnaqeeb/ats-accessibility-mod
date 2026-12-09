@@ -62,8 +62,6 @@
   "settlement.species.leaving": "távozik",
   "settlement.species.will_leave": "hamarosan távozni kezd",
   "settlement.species.favored": "favorizált",
-  "settlement.species.housing.building": "{ready}, {building} építés alatt",
-  "settlement.species.housing.basic": "menedékekben {places}",
   "settlement.goods.name": "Áruk",
   "settlement.goods.rising": "növekszik",
   "settlement.goods.falling": "csökken",

@@ -61,8 +61,6 @@
   "settlement.species.leaving": "in partenza",
   "settlement.species.will_leave": "inizieranno ad andarsene",
   "settlement.species.favored": "favorita",
-  "settlement.species.housing.building": "{ready}, {building} in costruzione",
-  "settlement.species.housing.basic": "nei ripari {places}",
   "settlement.goods.rising": "in aumento",
   "settlement.goods.falling": "in calo",
   "settlement.goods.limit": "riserva minima",

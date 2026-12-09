@@ -62,8 +62,6 @@
   "settlement.species.leaving": "odchází",
   "settlement.species.will_leave": "začnou odcházet",
   "settlement.species.favored": "upřednostněno",
-  "settlement.species.housing.building": "{ready}, ve výstavbě {building}",
-  "settlement.species.housing.basic": "v přístřešcích {places}",
   "settlement.goods.rising": "přibývá",
   "settlement.goods.falling": "ubývá",
   "settlement.goods.limit": "nastavena rezerva",

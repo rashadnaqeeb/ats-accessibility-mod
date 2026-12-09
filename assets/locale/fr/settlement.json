@@ -61,8 +61,6 @@
   "settlement.species.leaving": "départs en cours",
   "settlement.species.will_leave": "départs à venir",
   "settlement.species.favored": "favorisée",
-  "settlement.species.housing.building": "{ready}, {building} en construction",
-  "settlement.species.housing.basic": "abris : {places}",
   "settlement.goods.name": "Marchandises",
   "settlement.goods.rising": "en hausse",
   "settlement.goods.falling": "en baisse",

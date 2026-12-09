@@ -62,8 +62,6 @@
   "settlement.species.leaving": "уходят",
   "settlement.species.will_leave": "начнут уходить",
   "settlement.species.favored": "благосклонность",
-  "settlement.species.housing.building": "{ready}, строится ещё {building}",
-  "settlement.species.housing.basic": "в укрытиях {places}",
   "settlement.goods.name": "Товары",
   "settlement.goods.rising": "рост",
   "settlement.goods.falling": "убыль",
