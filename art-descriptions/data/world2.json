@@ -33,103 +33,176 @@
  },
  "worldseals/0 Normal Seal": {
   "text": [
-   "A huge, bright green rune, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, bright green rune, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, bright green rune, floating upright above the clouds."
+   },
    "The left half of the rune is a thick crescent with jagged edges, open to the right.",
    "The crescent has a blunt point at the top, and its lower end narrows toward the right.",
    "From the upper part of the crescent, an arm reaches out to the right and dips a little on the way.",
    "At its end the arm turns up into a thin, curved hook.",
    "A small, separate diamond floats below the arm, to the right of the crescent's lower end.",
    "Green light glows around the rune.",
-   "A magic circle of thin green lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin green lines stands behind the rune.",
+   "Small green sparks float around it, and a faint, pale green shaft of light rises from the rune straight up."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "worldseals/1 Hard Seal": {
   "text": [
-   "A huge, bright cyan rune, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, bright cyan rune, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, bright cyan rune, floating upright above the clouds."
+   },
    "The rune is a broad, uneven shape with hooked points around its edge.",
    "On the left side, a large hook curves down at the top, a smaller one sticks out below it, and a wide point sticks out at the bottom.",
    "At the right, a thick arm ends in two points that turn down.",
    "A large, round notch is cut into the lower right side.",
    "Below the notch, the rune ends in a sharp corner at the bottom and a long point to the right.",
    "The glow around it is deep blue.",
-   "A magic circle of thin blue lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin blue lines stands behind the rune."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "worldseals/2 Very Hard Seal": {
   "text": [
-   "A huge, bright magenta rune in the shape of a thick arch with two horns, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, bright magenta rune in the shape of a thick arch with two horns, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, bright magenta rune in the shape of a thick arch with two horns, floating upright above the clouds."
+   },
    "The horns are sharp and point straight up, one from each side of the arch, and the left one is taller.",
    "The left leg of the arch is long, with a wide, pointed foot. The right leg is short and narrows to a point.",
    "In the space under the arch floats a separate curl, thin at the top and thick and round at the bottom.",
    "Along its edges the rune has a second, fainter outline, and the glow around it is deep blue-violet.",
-   "A magic circle of thin purple lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin purple lines stands behind the rune."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "worldseals/3 Impossible Seal": {
   "text": [
-   "A huge, bright yellow rune in the shape of a thick arch, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, bright yellow rune in the shape of a thick arch, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, bright yellow rune in the shape of a thick arch, floating upright above the clouds."
+   },
    "Large, sharp points stick out along the top and the right side of the arch.",
    "The left leg is thin and jagged, and ends in a point.",
    "The right leg is wide and rounded, and curves to a sharp tip at the bottom right.",
    "A small, separate piece with three corners floats at the upper left.",
    "The air around the rune glows orange and dark red.",
-   "A magic circle of thin gold lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin gold lines stands behind the rune."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "worldseals/8 Ascension V Seal": {
   "text": [
-   "A huge, bright white rune in the shape of a gateway, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, bright white rune in the shape of a gateway, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, bright white rune in the shape of a gateway, floating upright above the clouds."
+   },
    "It has two long legs, each narrowing to a sharp point at the bottom.",
    "A thick beam joins them at the top and sags a little in the middle.",
    "The ends of the beam reach out past the legs and turn up into horns, and the right one is higher and thicker than the left.",
    "The rune has pale blue edges, and a blue-green glow surrounds it.",
-   "A magic circle of thin gray-white lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin gray-white lines stands behind the rune."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "worldseals/13 Ascension X Seal": {
   "text": [
-   "A huge, bright blue rune in the shape of a thick, broken ring, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, bright blue rune in the shape of a thick, broken ring, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, bright blue rune in the shape of a thick, broken ring, floating upright above the clouds."
+   },
    "The outside of the ring has five corners, and most of them stick out in sharp points.",
    "The ring is open at the right, where its two ends narrow to thin points and almost touch.",
    "The space in the middle has an uneven edge and is filled with violet light.",
    "The rune is cyan at the top and turns toward violet at the lowest point, and the glow around it is purple.",
-   "A magic circle of thin blue lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin blue lines stands behind the rune."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "worldseals/18 Ascension XV Seal": {
   "text": [
-   "A huge, bright red rune in the shape of a cup with two raised arms, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, bright red rune in the shape of a cup with two raised arms, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, bright red rune in the shape of a cup with two raised arms, floating upright above the clouds."
+   },
    "The cup is wide and heavy, with sharp points along the outside.",
    "The left arm ends in a curved horn, and the right arm in a broad, pointed blade.",
    "Three small dots float in the space between the arms, and a separate, pointed piece lies at the lower right of the cup.",
    "The horn and the blade are solid red, while the cup is see-through, with bright red outlines.",
    "A dim red haze surrounds the rune.",
-   "A magic circle of thin red lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin red lines stands behind the rune."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "worldseals/23 Ascension XX Seal": {
   "text": [
-   "A huge, silvery white rune in the shape of a rough heart, floating upright above a black, six-sided frame that lies on the ground.",
+   {
+    "fog=no": "A huge, silvery white rune in the shape of a rough heart, floating upright above a black, six-sided frame with thin gold-bronze rims, with land showing inside it.",
+    "fog=yes": "A huge, silvery white rune in the shape of a rough heart, floating upright above the clouds."
+   },
    "The heart is a thick band, pointed at the bottom and open at the top.",
    "Its two upper corners stick out in sharp points, and the right one is higher than the left.",
    "From these corners the ends of the band turn inward, narrow to long, thin points and lean toward each other, with a small gap between them.",
    "The glow around the rune is a strong crimson pink, and it is brightest inside the heart.",
-   "A magic circle of thin pale pink lines stands behind the rune, and white and violet lightning flickers around the frame."
-  ]
+   "A magic circle of thin pale pink lines stands behind the rune."
+  ],
+  "states": {
+   "fog": [
+    "no",
+    "yes"
+   ]
+  }
  },
  "hexes/Coastal Grove": {
   "text": [
-   "Yellow-green lowland around a center of blue and teal hills.",
-   "Along the edges the ground is smooth and olive gold, and it rises gently toward the middle.",
-   "There it breaks up into sharp little ridges, deep blue in the hollows and paler along the tops.",
-   "In some places the blue hills form one solid group, and in others two rough patches with yellow ground between them.",
-   "Here and there the blue reaches right out to the edge."
+   "Mustard-yellow and olive lowland, streaked with teal and dark green.",
+   "The ground is low and gently creased, with darker teal ridges and a few small, pointed teal peaks among the yellow.",
+   "In some places the teal gathers in one patch near the middle, and in others it is scattered in streaks across the yellow.",
+   "Many stretches are crossed by a bright blue river that splits into thin branches."
   ]
  },
  "hexes/Citadel": {
   "text": [
    "A tall, dark volcano with a pale stone fortress on a round terrace halfway up its side.",
    "The crater at the top is filled with glowing orange-red lava, and streaks of the same red run down the slopes, between folds of black, gray and blue-green rock.",
+   "A column of black smoke rises from the crater, with orange sparks in it.",
    "The terrace sticks out from the mountainside and has a low wall of pale stone around its edge.",
    "Bright yellow-green ground lies just below it.",
    "The Citadel stands in the middle of the terrace, with two tall, straight, narrow towers side by side.",
@@ -140,15 +213,15 @@
  },
  "hexes/Rocky Ravine": {
   "text": [
-   "Bare, dark gray stone from edge to edge.",
-   "The ground is split by black cracks and gullies, with rough blocks of paler, blue-gray rock standing between them.",
-   "The only other color is a little dull green or yellow on some of the rocks.",
-   "Some stretches are low and cracked, some are folded into long, dark ledges, and some rise to a steep ring of pale peaks."
+   "A heap of bare, pale gray rock.",
+   "The rock is broken into rough, angular blocks, silver-gray with white light on their tops and a faint blue tint.",
+   "Deep black cracks run between the blocks, and some cracks hold a little dark green.",
+   "In some places the blocks lie in long, folded rows, and in others a round, dark hollow sinks into the rock."
   ]
  },
  "hexes/Coral Forest": {
   "text": [
-   "Dark hills of purple and blue.",
+   "Hills of violet and blue.",
    "Low, bare ridges cover the middle of the land, gray-blue with paler edges.",
    "Around them the ground slopes down smoothly, in soft patches of color that blend into one another.",
    "Some places are mostly dull violet, some are mostly a strong, deep blue, and in others the two are evenly mixed.",
@@ -157,57 +230,65 @@
  },
  "hexes/Cursed Royal Woodlands": {
   "text": [
-   "Dark blue mountains with rusty brown earth around them.",
-   "The high ground in the middle is a mass of low, sharp ridges, in a blue so deep that it is almost violet, with paler light along the tops.",
-   "Lower down, the blue gives way to brown in soft, uneven patches.",
-   "In some places the peaks form one tight group, and in others two loose ones.",
-   "Elsewhere a single long ridge runs through the middle, with swirls of blue and brown around it.",
+   "Deep blue hills with patches of dull brown earth.",
+   "The high ground is a mass of low, sharp ridges in a blue so deep that it is almost violet, with paler light along the tops.",
+   "Between them lie soft patches of khaki and tan brown.",
+   "Some stretches are almost all blue, and in others brown covers most of the ground.",
+   "Thin blue streams wind through many of them.",
    "There is hardly any green, and the land is dark and gloomy."
   ]
  },
  "hexes/Scarlet Orchard": {
   "text": [
-   "Brick-red land with cold blue hills in the middle.",
-   "The red ground is smooth along the edges, then rises into folds and small, steep ridges.",
-   "At the top the rock is bare, in slate blue and grayish violet, with patches of dark teal in the gullies.",
-   "The hills may be one long range, one star-shaped group of peaks, or two smaller groups with red earth between them."
+   "Brick-red land with ridges of slate gray and grayish violet.",
+   "The red ground is folded into low, creased slopes.",
+   "The ridges rise out of it in bare rock, some in small, sharp peaks, with dark teal in a few of the gullies.",
+   "The ridges may form one long range, one tight group of peaks, or several small groups with red earth between them.",
+   "Narrow streams of dull blue-violet wind across some of the red ground."
   ]
  },
  "hexes/Bamboo Flats": {
   "text": [
-   "Dark green country, dotted with round patches of deeper green.",
-   "The open ground is mossy, with touches of olive and gold, and blue water runs through it.",
-   "Some of it is steep, with sharp, grassy peaks around a winding stream.",
-   "Some of it rises to a high, rough plateau of yellow-green crags, with a little water at the foot.",
-   "The rest is almost flat, crossed by a bright blue river with many branches."
+   "Olive and yellow-green country, dotted with round, almost black spots.",
+   "The ground is low and soft-looking, in khaki, olive and gold.",
+   "Some of it rises to a raised, lumpy plateau with no water.",
+   "Elsewhere a bright blue river winds across it, curving around a raised bank or splitting into many branches that cut the land into islands."
   ]
  },
  "hexes/Royal Woodlands": {
   "text": [
-   "Green slopes rising to low blue mountains in the middle.",
+   "Green slopes rising to low teal mountains in the middle.",
    "The edges are smooth and grassy, in many greens from lime to emerald, and the ground rises gently from there.",
-   "In the middle the rock is bare, in low, creased peaks of blue-gray and teal, with a little violet where the light falls.",
-   "The peaks may stand in one group, lie in two scattered groups, or form one long ridge, with streaks of brown and blue in the green around it.",
+   "In the middle the rock is bare, in low, creased peaks of blue-gray and teal.",
+   "The peaks may stand in one group, lie in two scattered groups, or form one long ridge.",
+   "In some places a bright blue stream winds through the green.",
    "The land looks calm."
   ]
  },
  "hexes/Sealed Forest": {
   "text": [
-   "Dark blue mountains with rusty brown earth around them.",
-   "The high ground in the middle is a mass of low, sharp ridges, in a blue so deep that it is almost violet, with paler light along the tops.",
-   "Lower down, the blue gives way to brown in soft, uneven patches.",
-   "In some places the peaks form one tight group, and in others two loose ones.",
-   "Elsewhere a single long ridge runs through the middle, with swirls of blue and brown around it.",
-   "There is hardly any green, and the land is dark and gloomy."
-  ]
+   "Deep blue hills under a web of glowing veins.",
+   "The ground is a mass of low, sharp ridges in a blue so deep that it is almost violet, with patches of dull brown between them.",
+   {
+    "veins=red": "Bright red light runs over all of it in thick, twisting veins, and a straight red line runs along each edge.",
+    "veins=lavender": "Bright lavender light runs over all of it in thick, twisting veins, and a straight lavender line runs along each edge."
+   },
+   "Thin blue streams show through in places.",
+   "The land is dark and gloomy."
+  ],
+  "states": {
+   "veins": [
+    "red",
+    "lavender"
+   ]
+  }
  },
  "hexes/Marshlands": {
   "text": [
-   "Cold, blue-green hills, dim and damp.",
-   "All the colors are close to one another, from dark slate to pale sea green, with a hint of lilac on the rocky tops.",
-   "Smooth slopes rise from the edges to creased ridges in the middle.",
-   "In many places the lower ground is full of round, dark holes, packed close together.",
-   "Elsewhere there are only bare folds of blue-gray rock."
+   "Pale blue-gray hills, cold and misty.",
+   "The colors stay close together, from slate blue to a pale gray with a faint teal tint, and white light catches the creased tops.",
+   "Low, folded ridges cover most of the ground.",
+   "In many places bright blue streams branch across it, splitting into thin arms."
   ]
  },
  "hexes/Ashen Thicket": {
@@ -217,7 +298,7 @@
    "Toward the middle it turns gray, and bare, jagged hills stand there.",
    "Some stretches are mostly charcoal gray, with orange along one side.",
    "Others are more broken up, with a green tinge to the stone.",
-   "In a few, a single pale ridge rises among swirls of orange, with bright blue pools beside it."
+   "In a few, a single pale ridge rises among swirls of orange, with a bright blue branching stream beside it."
   ]
  },
  "biomes/Bay": {

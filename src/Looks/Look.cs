@@ -253,8 +253,13 @@ namespace ATSAccessibility.Looks {
 		// What stands on the hex, then the land.
 		private static string OfField(WorldField field) => Join(new[] { WorldFog(field) }.Concat(WorldFieldRenderer.Seen(field).Select(seen => {
 			switch (seen) {
-				case WorldSealModel seal: return Said("worldseals/" + seal.Name);
-				case BiomeModel biome: return Said("hexes/" + biome.Name);
+				// Under the fog only the part of a seal above the clouds shows.
+				case WorldSealModel seal: return LookBook.Get("worldseals/" + seal.Name)?.Say(state =>
+					state == "fog" ? YesNo(!WorldMB.WorldMapService.IsRevealed(field.CubicPos, 1)) : null);
+				// The veins around a seal glow red, and lavender on a hex that can be embarked on.
+				case BiomeModel biome: return LookBook.Get("hexes/" + biome.Name)?.Say(state =>
+					state == "veins" && !MB.WorldStateService.HasSeal(field.CubicPos)
+						? WorldMB.WorldMapService.CanBePicked(field.CubicPos) ? "lavender" : "red" : null);
 				default: return Of(seen);
 			}
 		})));
