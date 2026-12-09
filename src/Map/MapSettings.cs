@@ -21,8 +21,9 @@ namespace ATSAccessibility.Map {
 		/// <summary>Whether the settlement map cursor plays a footstep sound on each arrow.</summary>
 		public static bool Footsteps => _footsteps != null && _footsteps.Value;
 
-		/// <summary>The footstep sounds' volume, 0 to 100.</summary>
-		public static int FootstepVolume => _footstepVolume != null ? _footstepVolume.Value : 100;
+		/// <summary>The footstep sounds' volume, 0 to 100. At 50 they play as the files are; 100 is
+		/// twice as loud.</summary>
+		public static int FootstepVolume => _footstepVolume != null ? _footstepVolume.Value : 50;
 
 		internal static void Register() {
 			var category = new CategorySetting("map", "map.settings", localizationKey: "map.settings");
@@ -32,7 +33,8 @@ namespace ATSAccessibility.Map {
 			category.Add(_coordinates);
 			category.Add(_hexCoordinates);
 			_footsteps = new BoolSetting("footsteps", "map.settings.footsteps", true, "map.settings.footsteps");
-			_footstepVolume = new IntSetting("footstepVolume", "map.settings.footstepVolume", 100, 0, 100, 10, "map.settings.footstepVolume");
+			_footstepVolume = new IntSetting("footstepVolume", "map.settings.footstepVolume", 50, 0, 100, 5, "map.settings.footstepVolume");
+			_footstepVolume.VisibleWhen = () => Footsteps;
 			category.Add(_longDirections);
 			category.Add(_footsteps);
 			category.Add(_footstepVolume);

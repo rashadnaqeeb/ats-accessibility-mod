@@ -131,12 +131,15 @@ namespace ATSAccessibility.Map.Footsteps {
 		private static void Play(string sound, string layer, float pitch) {
 			if (_source == null) Create();
 			_source.Stop();
-			_source.volume = MapSettings.FootstepVolume / 100f;
+			// The source's own volume stops at 1; a one-shot's scale goes past it, so the slider's
+			// top half can make the sounds louder than the files.
+			_source.volume = 1f;
+			float scale = MapSettings.FootstepVolume / 50f;
 			_source.pitch = pitch;
 			var clip = Clip(sound);
-			if (clip != null) _source.PlayOneShot(clip);
+			if (clip != null) _source.PlayOneShot(clip, scale);
 			var layered = layer != null ? Clip(layer) : null;
-			if (layered != null) _source.PlayOneShot(layered);
+			if (layered != null) _source.PlayOneShot(layered, scale);
 #if DEBUG
 			LastPlayed = (layer != null ? sound + " + " + layer : sound) + (pitch != 1f ? " at " + pitch.ToString("F2") : "");
 #endif
