@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, jasně zelená runa, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, jasně zelená runa, vznášející se vzpřímeně nad mraky."
+			},
+			"Levá polovina runy je tlustý půlměsíc se zubatými okraji, otevřený doprava.",
+			"Půlměsíc má nahoře tupý hrot a jeho dolní konec se zužuje směrem doprava.",
+			"Z horní části půlměsíce vybíhá doprava rameno, které se cestou trochu prohýbá.",
+			"Na konci se rameno stáčí vzhůru v tenký, zakřivený hák.",
+			"Malý, oddělený kosočtverec se vznáší pod ramenem, vpravo od dolního konce půlměsíce.",
+			"Kolem runy září zelené světlo.",
+			"Za runou stojí magický kruh z tenkých zelených čar.",
+			"Kolem ní se vznášejí malé zelené jiskry a z runy stoupá přímo vzhůru slabý, světle zelený sloup světla."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, jasně azurová runa, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, jasně azurová runa, vznášející se vzpřímeně nad mraky."
+			},
+			"Runa je široký, nepravidelný tvar s hákovitými hroty po obvodu.",
+			"Na levé straně se nahoře dolů zakřivuje velký hák, pod ním vyčnívá menší a dole vyčnívá široký hrot.",
+			"Vpravo končí tlusté rameno dvěma hroty, které se obracejí dolů.",
+			"Do pravé dolní strany je vyříznut velký, kulatý zářez.",
+			"Pod zářezem runa končí ostrým rohem dole a dlouhým hrotem doprava.",
+			"Záře kolem ní je tmavě modrá.",
+			"Za runou stojí magický kruh z tenkých modrých čar."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, jasně modrá runa ve tvaru tlustého, přerušeného prstence, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, jasně modrá runa ve tvaru tlustého, přerušeného prstence, vznášející se vzpřímeně nad mraky."
+			},
+			"Vnější strana prstence má pět rohů a většina z nich vyčnívá v ostrých hrotech.",
+			"Prstenec je vpravo otevřený, kde se jeho dva konce zužují do tenkých hrotů a téměř se dotýkají.",
+			"Prostor uprostřed má nerovný okraj a je vyplněn fialovým světlem.",
+			"Runa je nahoře azurová a v nejnižším bodě přechází k fialové a záře kolem ní je nachová.",
+			"Za runou stojí magický kruh z tenkých modrých čar."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, jasně červená runa ve tvaru poháru se dvěma zdviženými rameny, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, jasně červená runa ve tvaru poháru se dvěma zdviženými rameny, vznášející se vzpřímeně nad mraky."
+			},
+			"Pohár je široký a těžký, s ostrými hroty po vnější straně.",
+			"Levé rameno končí zakřiveným rohem a pravé širokou, špičatou čepelí.",
+			"Tři malé tečky se vznášejí v prostoru mezi rameny a oddělený, špičatý kus leží vpravo dole od poháru.",
+			"Roh a čepel jsou plně červené, zatímco pohár je průhledný, s jasně červenými obrysy.",
+			"Runu obklopuje matný červený opar.",
+			"Za runou stojí magický kruh z tenkých červených čar."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, jasně magentová runa ve tvaru tlustého oblouku se dvěma rohy, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, jasně magentová runa ve tvaru tlustého oblouku se dvěma rohy, vznášející se vzpřímeně nad mraky."
+			},
+			"Rohy jsou ostré a míří přímo vzhůru, jeden z každé strany oblouku, a levý je vyšší.",
+			"Levá noha oblouku je dlouhá, se širokou, špičatou patou. Pravá noha je krátká a zužuje se do špičky.",
+			"V prostoru pod obloukem se vznáší oddělená kudrlina, nahoře tenká a dole tlustá a kulatá.",
+			"Podél okrajů má runa druhý, slabší obrys a záře kolem ní je sytě modrofialová.",
+			"Za runou stojí magický kruh z tenkých nachových čar."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, stříbřitě bílá runa ve tvaru hrubého srdce, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, stříbřitě bílá runa ve tvaru hrubého srdce, vznášející se vzpřímeně nad mraky."
+			},
+			"Srdce je tlustý pás, dole zašpičatělý a nahoře otevřený.",
+			"Jeho dva horní rohy vyčnívají v ostrých hrotech a pravý je výše než levý.",
+			"Od těchto rohů se konce pásu stáčejí dovnitř, zužují se do dlouhých, tenkých hrotů a naklánějí se k sobě, s malou mezerou mezi nimi.",
+			"Záře kolem runy je silná karmínově růžová a nejjasnější je uvnitř srdce.",
+			"Za runou stojí magický kruh z tenkých světle růžových čar."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, jasně žlutá runa ve tvaru tlustého oblouku, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, jasně žlutá runa ve tvaru tlustého oblouku, vznášející se vzpřímeně nad mraky."
+			},
+			"Velké, ostré hroty vyčnívají podél horní a pravé strany oblouku.",
+			"Levá noha je tenká a zubatá a končí hrotem.",
+			"Pravá noha je široká a zaoblená a zakřivuje se do ostré špičky vpravo dole.",
+			"Vlevo nahoře se vznáší malý, oddělený kus se třemi rohy.",
+			"Vzduch kolem runy září oranžově a tmavě červeně.",
+			"Za runou stojí magický kruh z tenkých zlatých čar."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Obrovská, jasně bílá runa ve tvaru brány, vznášející se vzpřímeně nad černým šestibokým rámem s tenkými zlatobronzovými okraji, v němž je vidět krajina.",
+				"fog=yes": "Obrovská, jasně bílá runa ve tvaru brány, vznášející se vzpřímeně nad mraky."
+			},
+			"Má dvě dlouhé nohy, z nichž se každá dole zužuje do ostrého hrotu.",
+			"Tlustý trám je nahoře spojuje a uprostřed se trochu prohýbá.",
+			"Konce trámu sahají za nohy a obracejí se vzhůru v rohy, a pravý je vyšší a tlustší než levý.",
+			"Runa má světle modré okraje a obklopuje ji modrozelená záře.",
+			"Za runou stojí magický kruh z tenkých šedobílých čar."
+		]
+	}
+}

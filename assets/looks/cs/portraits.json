@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"Obličej ženy s kapucí, vidět zepředu, z jedné poloviny krásný a z druhé poloviny znetvořený.",
+			"Levá polovina má hladkou, světlou pleť, růžovou tvář a fialovomodré oko s červeným okrajem a vedle něj vlny měděných vlasů.",
+			"Vpravo je maso modrošedé a zkroucené.",
+			"Z něj vystupuje oteklé oko bez víček na tlusté, vrásčité stopce, žlutavě bílé s malou červenou zornicí.",
+			"Pod tím okem jí tvář rozděluje řada tenkých zubů ostrých jako jehly.",
+			"Horní ret má červený a spodní ret lesklý modrý a ústa jsou křivě stažená na zkroucenou stranu.",
+			"Má na sobě matně fialovou kapuci a vedle jejího ramene se vzhůru stáčí světle modré chapadlo."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Obličej v modré kapuci, vidět zblízka, s kovovou maskou přes nos a ústa, který se dívá stranou na pozorovatele.",
+			"Kapuce má zlatý okraj, vystřižený do hlubokých oblouků, které se u oka setkávají v ostrém hrotu.",
+			"Obličej má lidský tvar, hladkou šedofialovou kůži a těžké tmavé obočí.",
+			"Je vidět jen jedno oko, jasně červené s černým okrajem, a jeho pohled je chladný a bdělý.",
+			"Maska je z tmavého kovu a má tvar klínu s ostrým hřebenem uprostřed, a z jejího dolního okraje visí dva dlouhé ocelové tesáky.",
+			"Lesklé modré vlasy padají do čela a visí v kadeřích vedle masky."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Netopýr s téměř lidským obličejem, v modré kapuci a kovové masce, s dlouhýma rukama široce rozpaženýma před bouřlivou červenou oblohou.",
+			"Netopýr je vlevo a dívá se stranou na pozorovatele.",
+			"Kůže je šedofialová a to jedno oko, které je vidět, je jasně červené.",
+			"Špičatá maska zakrývá nos a ústa a má dva dlouhé tesáky.",
+			"Kapuce má zlatý okraj a nad čelem zakřivený zlatý zobák.",
+			"Vedle kapuce vzhůru stojí velké ucho, zvenku šedé a uvnitř červené, a z kapuce vlají ve větru prameny modrých vlasů.",
+			"Hruď kryje zlatá zbroj se zasazenou zářící oranžovočervenou koulí.",
+			"Paže jsou holé a světle šedé a z té, která sahá vzhůru doprava, visí tmavě červená létací blána."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"Obličej starého bobra pod tmavě zelenou kapucí, vidět zblízka.",
+			"Jeho kůže je rudohnědá a hluboce zvrásněná, pod malýma, tmavýma, napůl zavřenýma očima má váčky.",
+			"Husté obočí má nerovnoměrně stažené k sobě, takže vypadá pochybovačně.",
+			"Uprostřed obličeje má velký, kulatý, lesklý modročerný nos.",
+			"Po obou stranách se rozbíhá hustý bílý knír, jehož jeden konec je stočený nahoru.",
+			"Pod ním je tmavý spodní ret a plný bílý plnovous.",
+			"V koutku úst drží tenkou žlutou troubelku dýmky."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Starý bobr ve velké tmavě zelené kapuci kouří dýmku v tlumeném modrém světle.",
+			"Je vlevo, hlavu má nakloněnou na stranu a dívá se na pozorovatele s podezřením.",
+			"Obličej má rudohnědý a vrásčitý, s malýma, přivřenýma očima pod hustým obočím a s kulatým, lesklým modročerným nosem.",
+			"Má široký bílý knír, na jednom konci stočený nahoru, a plný bílý plnovous.",
+			"Vpravo od jeho obličeje drží dýmku jeho tlustá hnědá ruka.",
+			"Dýmka má tlustý kotlík ze žlutého dřeva a dlouhou troubelku, která sahá až do koutku jeho úst.",
+			"Teplé světlo dopadá na jeho tváře a hánky a pravá strana obrazu přechází do černé."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"Obličej obrovského hmyzu, vidět zepředu, pokrytý tvrdým, uhlazeným světle hnědým krunýřem, s jasně červenýma očima.",
+			"Krunýř je nahoře široký a dole se zužuje v tupý čumák.",
+			"Každá strana nahoře stoupá v dlouhý hrot a mezi hroty je hluboký zářez vyplněný tmavě červeným, skvrnitým masem.",
+			"Oči mají štěrbiny místo zorniček a šikmo se svažují k čumáku, takže obličej vypadá rozzlobeně.",
+			"Pod tvářemi visí dvě velká, zakřivená černá kleště a jejich špičky se kříží pod bradou.",
+			"Ve stínu vzadu je vidět tlusté, rýhované hnědé tělo."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"Obličej lišky, vidět zblízka a zepředu, se zářícíma modrýma očima bez zorniček.",
+			"Srst má uprostřed žlutozlatou a na tvářích sytě oranžovou a na čele jí roste v chomáčcích tvaru listů.",
+			"Část obličeje je ze dřeva.",
+			"Pod okem vpravo je kůže černá, svraštělá kůra a nad ní přes čelo vede šedý kořen.",
+			"Nos je tmavě modrozelený, s modrým světlem uvnitř nozder.",
+			"Pod ním se ústa zachmuřeně stáčejí dolů, s malými zuby po stranách.",
+			"Z čelisti a z uší se vinou šedé trnité háky."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"Hlava a ramena lišky, hledící přímo vpřed, se zářícíma modrýma očima, v temně modrém lese.",
+			"Oranžová a zlatá srst jí kolem celého obličeje trčí ve špicích a nad obočím je v chomáčcích tvaru listů.",
+			"Pod okem vpravo je kůže černá, svraštělá kůra a nad ní po čele vede zkroucený kořen.",
+			"V nozdrách svítí modré světlo a ústa pod nimi se zachmuřeně stáčejí dolů.",
+			"Z tváří se vinou tmavé háky a úponky.",
+			"Pod bradou je skvrna světlé srsti a z každého ramene se směrem ven zakřivuje velký, rýhovaný šedý roh do špičky.",
+			"Za liškou, na obou stranách, se křivé kmeny stromů ztrácejí v modré mlze."
+		]
+	},
+	"Frog": {
+		"text": [
+			"Hlava a rameno velké zelené žáby, vidět zblízka a z boku, otočené doprava.",
+			"Vypadá klidně a velmi spokojeně sama se sebou.",
+			"Oko má oranžovočervené s tmavou zornicí, hluboko zasazené v modročerných záhybech kůže.",
+			"Nad okem míří přímo dozadu tlustý roh, u kořene zelený, pak žlutý, pak oranžový, a za ním je vidět červený hrot druhého rohu.",
+			"Dlouhá ústa se mírně usmívají a jsou otevřená jen tolik, aby bylo vidět červenou uvnitř.",
+			"Pod ústy visí v mnoha těžkých záhybech obrovské světlé hrdlo.",
+			"Rameno pod ním je jasně zelené s tmavšími skvrnami.",
+			"Pozadí je jednoduše krémové."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Obrovská rohatá žába v silném dešti, vidět z boku, se šedými horami za sebou.",
+			"Žába je vlevo, otočená doprava, s bradou zvednutou a s klidným, hrdým výrazem.",
+			"Rohy jí míří dozadu od místa nad očima, u kořene zelené, pak žluté, oranžové a červené.",
+			"Oko je jasně červené, s tmavými, svraštělými víčky, a dlouhá, světlá ústa se slabě a samolibě usmívají.",
+			"Pod ústy visí bílé hrdlo v tlustých záhybech, dolů k zelenému, skvrnitému rameni s velkými svaly.",
+			"Široká záda jsou břidlicově modrá.",
+			"Pruhy deště křižují sytě modrou oblohu a zubaté hory vpravo mizí ve stínu."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"Obličej mladé ženy s nebesky modrou kůží, vidět zblízka, hledící dolů jantarovýma očima.",
+			"Vypadá odtažitě a trochu smutně.",
+			"Kůže kolem jejích očí je černá a pod nimi a přes hřbet nosu vede pás rozcuchaných bílých peří.",
+			"Menší peří jí leží přilehle na čele a na tvářích.",
+			"Špička nosu je hnědá a rty má nahoře tmavé a dole růžové.",
+			"Volné stříbrnošedé vlasy jí padají kolem obličeje a přes jedno obočí, pod světlým okrajem kapuce."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Žena s modrou kůží, ve velké krémové kapuci, hledící dolů na pozorovatele s chladným, smutným výrazem.",
+			"Oči má jantarové a kůže kolem nich je černá a pod nimi se přes nos a tváře rozprostírá bílé peří.",
+			"Špička nosu je hnědá, rty jsou růžové a vlnité stříbrné vlasy jí visí po obou stranách obličeje.",
+			"Kapuce je vystlaná zlatavě hnědou barvou.",
+			"Její přední část sahá daleko dopředu nad hlavou v dlouhý hrot, který se na konci ohýbá dolů.",
+			"Světlé peří jí pokrývá ramena a za ní trčí vzhůru dlouhé černé peří.",
+			"Obloha je bouřlivě fialová a modrá a vpravo přechází do černé."
+		]
+	},
+	"Human": {
+		"text": [
+			"Obličej bledé mladé ženy ve žluté kapuci do deště, vidět zblízka, hledící stranou na pozorovatele.",
+			"Vypadá unaveně, ale ne vyděšeně.",
+			"Má těžká víčka, tmavě hnědé oči se stíny pod nimi a dlouhý nos, který je trochu růžový.",
+			"Jedno z jejích hustých černých obočí je mírně zvednuté a její malá, růžová ústa jsou zavřená.",
+			"Vlhké černé vlasy jí visí ve vlnitých pramenech po obou stranách obličeje.",
+			"Kapuce je ošoupaná a pomačkaná, s hrubými stehy podél švu.",
+			"Za ní se vzadu zakřivuje tmavě rudohnědá vnitřní strana velké dřevěné lastury, kterou nese na zádech."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Mladá žena ve žlutém plášti do deště, s velkou dřevěnou lasturou na zádech, v šerém, mlžném lese.",
+			"Je vlevo a dívá se na pozorovatele zpod kapuce, unaveně a klidně.",
+			"Její pleť je bledá, nos je dlouhý a trochu růžový a pod hnědýma očima má stíny.",
+			"Mokré prameny černých vlasů jí visí přes široký, odhrnutý límec.",
+			"Plášť je pomačkaný a lesklý a na kapuci má šev z hrubých stehů.",
+			"Tlustý tmavý kožený popruh přes její rameno drží lasturu a její rudohnědá vnitřní strana se za ní zakřivuje výš než její hlava.",
+			"Vpravo svítí mezi rozmazanými kmeny stromů modrozelené světlo."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"Hlava ještěra v širokém tmavě hnědém klobouku, vidět z boku, s otevřenými čelistmi.",
+			"Jeho malé, světlé oko se zlobně dívá zpod těžkého, rozzlobeného obočí.",
+			"Dlouhá horní část tlamy je svraštělá hnědá kůže s hladkou žlutou destičkou přes špičku.",
+			"Ústa lemují řady malých, ostrých zubů.",
+			"Dolní čelist je světlá a masitá, s tlustým svalem u tváře, a z brady visí tenký černý vous ve vlhkém hrotu.",
+			"Krk je dlouhý, s hlubokými záhyby.",
+			"Šikmý déšť padá před břidlicově šedou oblohou."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"Hlava starého vousatého ještěra v obrovském, kulatém, tmavě hnědém klobouku, v silném dešti za noci.",
+			"Je vlevo, vidět z boku, s dlouhou tlamou namířenou doprava.",
+			"Jeho kůže je hnědá a kožovitá, se záhyby kolem malého, zlobného oka, a hladká žlutá destička kryje špičku tlamy.",
+			"Čelisti jsou otevřené, s řadami malých špičatých zubů, z nichž některé jsou zbarvené do hněda.",
+			"Dolní čelist je bílá, s rozcuchaným černým vousem pod ní, a hrdlo je narůžovělé šedé a hluboce zvrásněné.",
+			"Za krkem visí černé vlasy.",
+			"Pravá strana obrazu je prázdná, tmavě šedá obloha."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"Hlava velmi starého tvora s dlouhými vlasy, se svraštělým, téměř lidským obličejem a širokým, plochým zobákem jako u ptakopyska.",
+			"Je otočený doprava a mračí se.",
+			"Zobák je modrošedý, na konci hranatý a celý pokrytý vyrytými stočenými spirálami.",
+			"Nad ním visí v hlubokých záhybech přes čelo a kolem jediného oka, které je vidět, volná narůžovělá kůže.",
+			"Toto oko jasně září tyrkysově pod rozcuchaným černým obočím.",
+			"Dlouhé tmavé vlasy se šedohnědými pruhy mu visí kolem obličeje a pod zobákem mu roste hustý, huňatý šedý plnovous.",
+			"Pozadí je jednolitě šedá mlha."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Velká, kulatá, holá hlava bez očí a s velmi širokým úšklebkem, obklopená hustou červenou srstí.",
+			"Její kůže je světle hnědá a kožovitá, pokrytá prasklinami a drobnými hrbolky, s namodralými stíny.",
+			"Tam, kde by mělo být oko, je kůže zvednutá ve velkou spirálu.",
+			"Pod tím je obrovská tlama, křivá štěrbina, která vede přes hlavu a na jednom konci se zvedá nahoru.",
+			"Uvnitř je mnoho nestejných žlutých zubů namačkaných k sobě nad tlustým, modrošedým dolním rtem.",
+			"Hlava je skloněná dopředu a úšklebek je lstivý."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"Hlava napůl dračího muže v kouřovém červeném světle.",
+			"Hlavu má skloněnou a slabě se usmívá, sebejistě a nelaskavě.",
+			"Tlusté, špičaté, překrývající se šupiny mu pokrývají hlavu místo vlasů, ocelově modré s okraji barvy rzi.",
+			"Nad obočím stojí v zubatých hrotech a hřeben z nich vede dolů mezi očima až ke špičce nosu.",
+			"Oči mu září oranžově.",
+			"Pod šupinami je jeho obličej lidský, bledý a hubený, s vysokými lícními kostmi, tenkými rty a silnou čelistí.",
+			"Podél čelisti mu roste několik malých modrých šupin."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"Hlava mohutného starého mrože, nesená vysoko před studenou modrou oblohou.",
+			"Dívá se dolů přes nos, přísně a hrdě.",
+			"Jeho malé oči svítí světle modře pod těžkým bílým obočím a krátké, tuhé bílé chlupy mu pokrývají temeno hlavy.",
+			"Dva tlusté kly mu visí z horního rtu přes dolní okraj obrazu, světle zlaté tam, kde na ně dopadá světlo.",
+			"Jeho obrovské tváře mají vousky a staré jizvy a nosem mu prochází zlatý kroužek.",
+			"Kůže na jeho krku je tmavě modrošedá a visí v těžkých záhybech nad zakřivenými okraji matné bronzové zbroje."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"Hlava jasně zelené žáby v malých, kulatých brýlích, hledící doprava s mírným nesouhlasem.",
+			"Brýle jí sedí nízko na tlamě a mezi očima od nich vede nahoru kožený řemínek.",
+			"Jejich skla jsou zakalená a jedno je prasklé.",
+			"Za prasklým sklem, a jím nezakryté, je velké červené oko se svislou černou zornicí a tlustým tmavým víčkem.",
+			"Nad očima se zdvíhají dva vysoké, špičaté rohy s rozcuchanými červenými okraji a vnitřní strana jednoho je sytě modrá.",
+			"Široká ústa jsou pevně stisknutá a spodní ret a hrdlo jsou cihlově červené.",
+			"Kolem krku má bílý límec.",
+			"Pozadí je sytě zelené."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"Obličej vousatého muže ve velmi velkém klobouku, s mechanickým okulárem přes jedno oko.",
+			"Vypadá klidně a trochu pochybovačně.",
+			"Klobouk je tlustý, hrbolatý a žlutavě hnědý a jeho krempa vyplňuje celou horní část obrazu.",
+			"Pod ním má na sobě oranžovočervenou kapuci.",
+			"Jeho obličej je lehce zvrásněný, s upraveným knírem a krátkým tmavým plnovousem, který na bradě šedivá.",
+			"Jedno hnědé oko se dívá skrz polovinu páru obdélníkových černých brýlí.",
+			"Místo druhého skla je krátká ocelová trubice se zářícím červenooranžovým sklem na konci, držená koženým řemínkem, který mu vede přes čelo nahoru."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"Hlava krkavce, vidět z boku a otočená doprava, modročerná, s jedním zářícím oranžovým okem.",
+			"Zobák je dlouhý a těžký a zakřivuje se dolů do ostrého hrotu.",
+			"Nad okem se dozadu zakřivují peří se stříbrným okrajem.",
+			"Kolem oka a pod ním je obličej pokrytý hladkými, modročernými destičkami a další destičky vedou dolů po hrdle v dlouhých hřebenech.",
+			"Za okem je dlouhé, špičaté, šedofialové ucho, které dozadu vystupuje z hustého černého peří.",
+			"Tělo se ztrácí ve tmě a za krkavcem dopadá světlé šedomodré světlo v pruzích."
+		]
+	}
+}

@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Les obřích mořských řas a obřích láčkovek na písku a mechu.",
+			"Mořské řasy jsou jasně zelené a vysoké jako stromy, mají dlouhé, široké, zvlněné listy a rostou tak hustě, že tvoří jednu spletitou hmotu.",
+			"Láčkovky rostou mezi řasami a také ve vlastních velkých skupinách.",
+			"Každá je tlustý, dutý vak s tlustými červenohnědými okraji kolem širokého otevřeného ústí.",
+			"Dlouhý zelený list se klene nad ústím jako víko a má uprostřed červenooranžový pruh.",
+			"Mýtiny pokrývá olivově zelená řasa a mech, s pruhy oranžového písku a tmavšími modrozelenými skvrnami.",
+			{
+				"season=Drizzle": "Padá slabý déšť a světlo je měkké a našedlé, se sytějšími zelenými odstíny.",
+				"season=Clearance": "Vzduch je čistý a teplé, nažloutlé světlo zjasňuje zelené listy a oranžový písek.",
+				"season=Storm": "Padá silný déšť ve studeném modrém šeru, mořské řasy jsou tmavě modrozelené a červené okraje láčkovek vynikají."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Les holých stromů, které místo listí drží velké balvany.",
+			"Kmeny a kořeny jsou pokroucené a šedohnědé, svírají modrošedé kameny a drží je nad zemí.",
+			"Mnoho kamenů se zužuje do ostrého hrotu, takže les je změť zubatých, špičatých kamenů.",
+			"Jiné kmeny vyrůstají mezi kameny v dlouhých bezlistých hrotech.",
+			"Listí tu není vůbec žádné, jen jasně žlutozelený mech v prasklinách kamenů.",
+			"Na mýtinách prosvítají skvrny tmavé břidlice skrz hnědou zem.",
+			"Zbytek pokrývá řídká, mechovitá tráva v olivové a žlutozelené barvě.",
+			{
+				"season=Drizzle": "Padá slabý déšť a v matném šedém světle jsou kameny studeně modrošedé, s vlhkým leskem podél hran.",
+				"season=Clearance": "Čisté, teplé světlo ukazuje každou hranu kamene, kameny zesvětlají do bledší šedé a holá zem je světle hnědá.",
+				"season=Storm": "Padá silný déšť a všechno je tmavě a studeně modré."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Les pestrobarevných korálů, mušlí a obrovských listů, který roste na suché zemi.",
+			"Rostou tu tři druhy stromů, každý ve vlastních hájích.",
+			"První jsou jasně purpurové korály, každý s tlustým modrozeleným kmenem a korunou vzpřímených, špičatých větví.",
+			"Druhé jsou hromady obřích mušlí, pruhovaných škeblí a stočených ulit hlemýžďů, v šedé, fialové a modré barvě.",
+			"Některé z těchto mušlí jsou otevřené a uvnitř tmavě purpurové a vyrůstá z nich bledý šeříkový korál s rozvětvenými větvemi.",
+			"Třetí mají velmi velké, převislé listy na zakřivených modrých stoncích, jasně zelené s fialovými skvrnami.",
+			"Kolem paty stromů rostou tmavé modrozelené mořské řasy.",
+			"Otevřenou zemi tvoří směsice hnědého bláta, zeleného mechu a modrozelených skvrn.",
+			{
+				"season=Drizzle": "Padá slabý déšť a v měkkém, tlumeném světle je purpurová barva korálů o trochu tmavší.",
+				"season=Clearance": "Světlo je jasné a čisté a růžová, fialová a zelená mají nejsytější odstín.",
+				"season=Storm": "Padá silný déšť v modré tmě a barvy jsou studené a matné."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Mrtvý, bledě šedý les pokroucených stromů bez jediného listu, kolem mýtin s tmavou zemí.",
+			"Stromy jsou křivé a ohnuté, s holými, zakřivenými větvemi, které končí ostrými, zahnutými hroty.",
+			"Rostou tak blízko u sebe, že les je jedna hustá změť bledých větví.",
+			"Na několika kmenech je skvrna matné žluté barvy, jediné teplé barvy v lese.",
+			"Podél okrajů mýtin rostou mrazivě modré kapradiny.",
+			"Otevřená země je velmi tmavě břidlicově modrá, skoro černá.",
+			"Místy prosvítají dlažební kostky staré dlažby, uložené v zakřivených řadách.",
+			{
+				"season=Drizzle": "Padá slabý déšť a v šedém světle vynikají bledé větve proti hlubokému stínu.",
+				"season=Clearance": "Světlo je čisté, ale studené a celý les zbledne do modrozelené barvy.",
+				"season=Storm": "Padá silný déšť a všechno je hluboce temně modré, s bledým leskem na holých větvích."
+			},
+			"Krajina působí smutně a nepřátelsky."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Les gigantických květů, tmavě červených a bledě šedých, kolem mýtin s rezavou zemí.",
+			"Každý květ je velký jako koruna stromu a rostou tak blízko u sebe, že shora skrývají všechno pod sebou.",
+			"Červené a bledé květy rostou promíchané ve skupinách.",
+			"Červené květy mají špičaté okvětní lístky, na okrajích jasně červené a směrem do středu tmavší.",
+			"Bledé květy jsou stříbrně našedlé šeříkové barvy, s po okrajích světlejším každým okvětním lístkem.",
+			"Tlusté, šedé, trnité stonky se vinou po zemi na okrajích mýtin.",
+			"Otevřená země je hrubá zem v rezavě červené a oranžové barvě, protkaná modrošedými pruhy.",
+			{
+				"season=Drizzle": "Padá slabý déšť a tlumené světlo matní červené i bledé květy.",
+				"season=Clearance": "Teplé, zlaté světlo zjasňuje krajinu, červené květy jsou sytě červené a bledé vypadají krémově.",
+				"season=Storm": "Padá silný déšť v tmavém, fialově modrém šeru, bledé květy jsou břidlicově modré a červené jsou hluboce tmavě červené."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Hustý zelený bambusový les, který sahá, kam oko dohlédne.",
+			"Každý strom je vysoká změť dlouhých, úzkých, převislých listů, která se zužuje do špičky, nahoře jasně zelená a dole sytě zelená.",
+			"Tenké, kloubnaté stonky místy vykukují na okrajích lesa.",
+			"Stromy rostou těsně u sebe a prostory mezi nimi jsou v tmavě zeleném stínu.",
+			"Otevřená země je měkký zelený mech ve světlých a tmavých skvrnách, s pruhy oranžovohnědé zeminy a několika deskami modrošedého kamene.",
+			"Les působí tiše a chráněně.",
+			{
+				"season=Drizzle": "Padá slabý déšť a v měkkém světle vypadají listy chladně a mokře.",
+				"season=Clearance": "Vzduch je čistý a teplé světlo dodává korunám stromů nádech žluté, nad sytě modrými stíny.",
+				"season=Storm": "Padá silný déšť, okraje lesa jsou černé a jen nejbližší listy zachytí studené, modrozelené světlo."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Hustý, tmavě zelený les, kde vedle sebe rostou velké stromy s kulatými korunami a špičaté jedle.",
+			"Kulaté stromy mají tlusté, šedé kmeny pokryté suky a jejich koruny jsou plné a hladké, skoro dokonalé kopule.",
+			"Jedle mezi nimi mají rozcuchané patra větví. Některé sahají až k zemi a jiné začínají vysoko na holém, narudlém kmeni.",
+			"Rostliny se širokými listy a holé malé stromky rostou ve stínu kolem kořenů.",
+			"Les stojí těsně kolem každé mýtiny.",
+			"Otevřená země má krátkou, bohatou trávu, vyšlapané plochy hnědé zeminy a skvrny malých modrých květů.",
+			"Tu a tam prosvítají z trávy dlažební kostky staré cesty, mechové a nerovné, a mizí pod stromy.",
+			{
+				"season=Drizzle": "Padá slabý déšť a světlo je měkké a šedé, s okraji lesa ve stínu.",
+				"season=Clearance": "Mírné, zlaté světlo ohřívá koruny stromů a zjasňuje zeleň trávy.",
+				"season=Storm": "Padá silný déšť, stromy jsou modročerné tvary a mýtiny leží ve studeném, tlumeném modrém světle."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Děsivý les modročerných stromů, které mají oči a zuby.",
+			"Stromy stojí natěsnané u sebe, kluzké a tmavé, z nich trčí dlouhé, tenké hroty.",
+			"Mnohé jsou vysoké, špičaté kápě s tváří pod kápí: shluky kulatých, bledě modrých očí a ústa, která visí otevřená nebo jsou plná tesáků.",
+			"Jiné jsou ohnuté hrby pokryté shluky stejných bledých očí.",
+			"Místy se mezi tmavými stromy otevírají velké bílé rostliny s červeným vnitřkem a mezi kmeny rostou malé tmavě červené rostliny.",
+			"Zem na mýtinách je tmavě modrá a šedá, protkaná tenkými, bledými kořeny, s peřovitými modrošedými tvary kapradin a skvrnami rezavých listů.",
+			{
+				"season=Drizzle": "Padá slabý déšť a na mokré stromy svítí studené modré světlo.",
+				"season=Clearance": "Světlo je čisté a zabarvené do fialova, zem je tmavě purpurová a černé tvary stromů jsou dobře vidět.",
+				"season=Storm": "Padá silný déšť a les je skoro úplně černý, se studeným modrým světlem na mýtinách."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Les obřích modrých hub na studené, bledé zemi.",
+			"Houby jsou velké jako stromy a jejich klobouky jsou pokryté kulatými černými dírami.",
+			"Některé mají široké, rozcuchané klobouky, některé jsou nahoře ploché a některé se nahoru otevírají jako trychtýře, v nichž rostou shluky malých, jasně modrých hub s kulatými hlavičkami.",
+			"Na mnoha kloboucích sedí obrovští bledí brouci s vztyčenými dlouhými jantarovými křídly.",
+			"Tu a tam mezi houbami stojí bledě modré ulity s vysokými, tenkými hroty nahoře.",
+			"Zem na mýtinách je tvrdá a hladká, protkaná bílými, šedými a tyrkysovými pruhy, místy s kruhy z kladených kamenů.",
+			"Rostou na ní skvrny zlatooranžového lišejníku s malými zelenými tečkami.",
+			{
+				"season=Drizzle": "Padá slabý déšť v tlumeném, modrozeleném světle a všechno vypadá mokře.",
+				"season=Clearance": "Čisté, mírné světlo zjasňuje otevřenou zem do krémově bledé tyrkysové a lišejník do zlaté.",
+				"season=Storm": "Padá silný déšť, houby jsou temně modré a holá zem má studený, bledý lesk."
+			},
+			"Krajina působí chladně, vlhce a podivně."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Napůl zničený les, kde olivově žluté stromy stojí mezi obrovskými, zlomenými pahýly.",
+			"Živé stromy jsou kužele dlouhých, převislých listů v patrech, nahoře hořčicově a olivově zbarvené a dole tmavší.",
+			"Pahýly jsou bledě šedé a duté, nahoře ulomené do kruhu dlouhých třísek.",
+			"V prasklinách na bocích některých pahýlů něco září jasně červenooranžově.",
+			"Mýtiny mají olivově zelenou trávu, tmavší skvrny mechu a stopy hnědého bláta.",
+			{
+				"season=Drizzle": "Padá slabý déšť v plochém, tlumeném světle a olivové listy vypadají matně.",
+				"season=Clearance": "Vzduch je čistý a teplý a listy jsou jasně žlutozlaté.",
+				"season=Storm": "Padá silný déšť, listy jsou skoro černé, mrtvé dřevo je fialově šedé a červenooranžová záře vyniká ve tmě."
+			},
+			"Krajina působí spáleně a skličujícím dojmem."
+		]
+	}
+}

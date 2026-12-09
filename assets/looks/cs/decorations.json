@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"Velká modrá kovová konvice na čaj na kloubových kovových nohou, stojící uprostřed čtvercového oploceného záhonu s květinami.",
+			"Plot je z hnědých dřevěných laťek, s tlustými sloupky zasazenými do modrých kamenných bloků.",
+			"Uvnitř rostou široké zelené listy a stonky kulatých bílých květů.",
+			"Nohy konvice jsou tmavě modré, široce rozkročené mezi rostlinami, a jsou k nim připevněna malá hnědá lopatková kola.",
+			"Pod konvicí se spojují v jediný tlustý stonek.",
+			"Konvice je kulatá, široká a promáčknutá a naklání se k zakřivenému výlevu.",
+			"Kolem výlevu se vznáší světle modrá pára.",
+			"Konvice nemá víko a je plná jasně zelené tekutiny, s mosazným okrajem kolem otvoru.",
+			"Přes otvor leží tyč, která drží malý mosazný květináč s ostnatými zelenými listy.",
+			"Z květináče stoupá vysoko do vzduchu hustý, jasně žlutý kouř."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"Kulatá modrá nádrž na vodu s tlustou rourou na každé straně a horní polovinou velkého kola, které stojí před ní.",
+			"Nádrž má kolem sebe tři mosazné obruče a klenutý modrozelený vrch.",
+			"Potrubí vychází z jejích boků a ohýbá se dolů do mosazných kruhů na zemi.",
+			"Každá roura má v ohybu červené ventilové kolo a třetí červené kolo je na zadní straně nádrže.",
+			"Poloviční kolo stojí na tmavé kovové desce a má zelené kovové lopatky mezi dvěma vyrytými mosaznými obručemi."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"Tlustá, svislá deska ze zlatého pískovce se zaobleným vrcholem, stojící v hromadě zubatých modrých skal.",
+			"Okraj z vytesaných háčků a spirál sleduje oblouk vrcholu.",
+			"Uprostřed desky je hluboko do kamene vytesáno černé slunce s vlnitými paprsky a v jeho středu září malé oranžovožluté světlo.",
+			"Od slunce ke skalám vede přímá černá rýha a kámen po obou stranách rýhy je zbarvený do rezavě oranžova.",
+			"Obě strany desky jsou vytesané stejně."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"Těžká kovářská kovadlina z modročerného železa.",
+			"Má dlouhou, plochou horní plochu a na jednom konci krátký roh, který se zužuje do tupé špičky.",
+			"Pod horní plochou je kovadlina úzká a rozšiřuje se do široké základny s nerovnými okraji.",
+			"Okraje jsou ohlazené do světle modrého lesku a na horní ploše a bocích jsou skvrny červené rzi."
+		]
+	},
+	"Arch": {
+		"text": [
+			"Vysoký kamenný oblouk, který stojí osamoceně na dvou tlustých čtvercových pilířích.",
+			"Vrch je půlkruh z popraskaných modrozelených bloků, které u pilířů přecházejí do hněda, a přes něj od jedné strany ke druhé vede vystouplý pás zlatého kamene.",
+			"Pilíře jsou postavené ze stejných modrozelených bloků, s pásy zlatého kamene po bocích a trochou žlutozeleného mechu.",
+			"Kolem každého pilíře nahoře i dole vedou úzké římsy ze zlatého a rezavě červeného kamene."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"Kostra obrovského štíra, připraveného k útoku, na vyvýšené kulaté plošině.",
+			"Kosti jsou světle slonovinové.",
+			"Vpředu je malá, úzká hlava s hroty nahoře a černými a zlatými štěrbinami místo očí.",
+			"Po každé straně hlavy sahá paže, která místo klepeta končí dlouhou lebkou plnou tesáků.",
+			"Jedna z těchto lebek je zvednutá a druhá je nízko.",
+			"Vzadu tvoří ocas řetěz ostnitých kostí, který se vysoko klene nad tělem a končí těžkým, zahnutým žihadlem.",
+			"Zlaté světlo září vzhůru ze středu plošiny, mezi kostmi.",
+			"Plošina je velké ozubené kolo z tmavě modrého kovu, ležící naplocho na tlustém kulatém pilíři, s oranžovými lucernami zavěšenými na jeho zubech.",
+			"Na zemi vedle pilíře stoupá pára z menšího ozubeného kola, postaveného svisle ve žlabu."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"Kostra obřího hada, vztyčená ze stočeného ocasu na vyvýšené kulaté plošině.",
+			"Ocas leží v ploché spirále ze světle slonovinových kostí, s řadou tenkých svislých ostnů podél něj, a uprostřed spirály září jasné zlaté světlo.",
+			"Odtud se tělo zvedá do tvaru S, nejprve s tenkými žebry blízko u sebe a výše se širšími, otevřenějšími.",
+			"Krk se nahoře ohýbá a podél jeho zadní strany jsou zahnuté ostny a dlouhá lebka s tesáky se dívá dolů.",
+			"Plošina je velké ozubené kolo z tmavě modrého kovu, ležící naplocho na tlustém kulatém pilíři, s oranžovými lucernami zavěšenými na jeho zubech.",
+			"Na zemi vedle pilíře stoupá pára z menšího ozubeného kola, postaveného svisle ve žlabu."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"Kostra obrovského pavouka, přikrčeného na vyvýšené kulaté plošině.",
+			"Kosti jsou světle slonovinové.",
+			"Jeho tělo je široká, zaoblená klec ze žeber, s řadou vysokých, zakřivených ostnů podél hřbetu.",
+			"Vpředu visí úzká, špičatá lebka s několika kulatými očními důlky.",
+			"Dlouhé nohy se klenou vysoko po obou stranách, s trny v kloubech, a končí dlouhými, zakřivenými drápy.",
+			"Jasné zlaté světlo září vzhůru z plošiny za kostmi.",
+			"Plošina je velké ozubené kolo z tmavě modrého kovu, ležící naplocho na tlustém kulatém pilíři, s oranžovými lucernami zavěšenými na jeho zubech.",
+			"Na zemi vedle pilíře stoupá pára z menšího ozubeného kola, postaveného svisle ve žlabu."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"Malý čtvercový dům ze světlého kamene a hnědého dřeva, s velkou zvířecí lebkou nad předními dveřmi a krytou verandou na pravé straně.",
+			"Zadní polovina domu má plochou střechu z prken, s kulatým modrým komínem vpravo a velkou tmavou bednou se zakřiveným víkem vlevo.",
+			"Přední polovina je nižší a její střecha z mechem porostlých modrých břidlic se mezi tlustými dřevěnými trámy svažuje k přední straně v hlubokém oblouku.",
+			"Lebka je upevněná v kovovém kruhu na předním okraji břidlic a má zobák, který visí otevřený.",
+			"Pod ní vedou široké schody z prken k červeným dveřím.",
+			"Nalevo od schodů září na rohu domu oranžová lucerna a napravo leží hromada světle modrých kamenů.",
+			"Veranda má vzorovanou látkovou stříšku v odstínech hnědé, zelené a žluté.",
+			"Pod stříškou jsou pytle, zelené hrnce, další lebky a kulatý štít s namalovaným šklebícím se obličejem s fialovýma očima.",
+			"Okna v levé a zadní stěně jsou malá a nahoře špičatá, s jantarovým sklem."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"Vysoký trs bambusu v malém čtvercovém záhonu, s holými stonky dole a hustým kuželem listů nahoře.",
+			"Listy visí dolů v hustých, překrývajících se vrstvách.",
+			"Na špičce jsou jasně zelené a směrem dolů tmavnou, až k sytě modré na rozedraném spodním okraji.",
+			"Stonky jsou tlusté a modrozelené, s tmavými kroužky kolem, a několik tenčích stonků se na stranách naklání ven.",
+			"Záhon je holá hnědá hlína v rámu z modrošedého kovu, s čtvercovým blokem v každém rohu."
+		]
+	},
+	"Bank": {
+		"text": [
+			"Jednoduchá lavice bez opěradla, vyrobená z jediné tlusté desky zlatohnědého dřeva na dvou tlustých tmavých podpěrách.",
+			"Kresba dřeva nahoře tvoří dvě velké oválné vlnky, jednu na každé polovině sedadla.",
+			"Okraje desky jsou tmavší, popraskané a drsné."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Tři dřevěné sudy stojící těsně u sebe a vedle nich dva zelené hliněné hrnce.",
+			"Sudy jsou tmavě červenohnědé, každý se dvěma tlustými modrými obručemi kolem, a jejich víka jsou ze zlatého dřeva, usazená trochu pod okrajem.",
+			"Hrnce jsou asi poloviční oproti sudům.",
+			"Jsou prázdné a lehce popraskané, se širokými okraji a pásem tyrkysových čtverců kolem středu."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"Kratší kus těžkého kamenného plotu: dva tmavé pilíře s nízkou zdí mezi nimi a velkým zlatým půlměsícem stojícím na zdi.",
+			"Pilíře jsou z hrubých modročerných bloků, každý na široké základně a zakončený tlustou čtvercovou hlavicí ze skvrnité mědi.",
+			"Zeď je ze stejného tmavého kamene, s měděnou římsou.",
+			"Půlměsíc má hroty vzhůru, každý u jednoho pilíře, a jeho vnitřní okraj je vyřezaný do malých stupínků."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"Roh těžkého kamenného plotu: tři tmavé pilíře uspořádané do tvaru L, spojené dvěma nízkými zdmi.",
+			"Pilíře jsou z hrubých modročerných bloků, každý na široké základně a zakončený tlustou čtvercovou hlavicí ze skvrnité mědi.",
+			"Zdi jsou ze stejného tmavého kamene, s měděnou římsou.",
+			"Na každé zdi stojí velký zlatý půlměsíc s hroty vzhůru, který vyplňuje prostor mezi dvěma pilíři.",
+			"Vnitřní okraj každého půlměsíce je vyřezaný do malých stupínků."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"Táborák v kruhu z kamenů, s velkým železným kotlem zavěšeným nad ním.",
+			"Kameny jsou hrubé a modrošedé a uvnitř kruhu hoří malé žluté plameny na ohořelých polenech, nad vrstvou žhnoucího oranžového žhavého popela.",
+			"Nad ohněm je tlustá, světlá dřevěná tyč, podepřená na každém konci dvěma zkříženými sloupky.",
+			"Kotel je kulatý a modročerný, s nasazeným víkem, a visí uprostřed tyče na těžkém háku.",
+			"Po každé straně od něj visí malý kbelík s vodou.",
+			"O jeden ze sloupků je opřená pánev s dlouhou rukojetí."
+		]
+	},
+	"Bush": {
+		"text": [
+			"Nízký, listnatý keř ve čtvercovém záhonu.",
+			"Jeho listy jsou široké, špičaté a tmavě zelené se světlejšími pruhy a rozprostírají se ven v kruhu.",
+			"Uprostřed stojí holá, světle hnědá větev, která se dole větví na dvě.",
+			"Kolem keře rostou v červenohnědé půdě chomáče tenkého olivově zeleného plevele.",
+			"Záhon má rám z hrubých dřevěných trámů, s blokem modrošedého kovu v každém rohu."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Čtyři prázdné klece z tmavě modrého železa, stojící těsně u sebe na zemi.",
+			"Dvě jsou čtvercové, jedna velká a jedna malá, s tlustými rámy a pevnými střechami, které jsou uprostřed prohnuté.",
+			"Další dvě jsou kulaté a užší, s nízkými, špičatými víky.",
+			"Všechny čtyři mají tlusté, svislé pruty usazené těsně vedle sebe a žádná nemá dvířka.",
+			"Kov je zašpiněný a zakalený a podél okrajů světle modrozelený."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"Holý, černohnědý strom rostoucí z vrcholu modrého balvanu, v malém čtvercovém záhonu.",
+			"Strom má jeden tlustý, křivý kmen a kolem něj se do zhruba poloviny jeho výšky vzhůru zakřivují tenčí větve bez listí.",
+			"Balvan je hrbolatý, se dvěma tupými skalními hroty nahoře a žlutozeleným mechem v prasklinách.",
+			"Šedé, trnité stonky leží v změti kolem spodní části balvanu.",
+			"Záhon je hnědá hlína v rámu z rezavého modrošedého kovu."
+		]
+	},
+	"Chest": {
+		"text": [
+			"Dřevěná truhla s pokladem s vysokým, zaobleným víkem, zavřená a zamčená.",
+			"Je vyrobená z hnědých prken a ovázaná tlustými pásy tyrkysově modrého kovu.",
+			"Z pásů čnějí velké šestihranné šrouby, na rozích truhly a podél obou konců víka.",
+			"Uprostřed přední strany je velký zámek s velkým, tmavým klíčovým otvorem a na každém konci visí kulatý kovový kruh k nošení."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"Mohutná truhla s pokladem ze dřeva a kovu, s vysokým, zaobleným víkem a velkým kovovým obličejem na přední straně.",
+			"Spodek je nízká bedna z červenohnědého dřeva v těžkém modrošedém kovovém rámu, se dvěma velkými zámky vpředu a dvěma dalšími vzadu.",
+			"Víko je ze stejného červenohnědého dřeva, vykládané tmavými, hranatými háčky, a přes něj vedou dva široké kovové pásy.",
+			"Tlustý kovový oblouk kryje každý konec víka.",
+			"Obličej je usazen v kulatém šedém kotouči uprostřed přední strany.",
+			"Je to zamračený starý muž s těžkým obočím, dlouhým knírem, hustým plnovousem a zářícíma oranžovýma očima."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"Tlustá rostlina tvaru vázy se širokým, otevřeným ústím nahoře, rostoucí v nízkém čtvercovém záhonu.",
+			"Jediný list zakrývá část ústí, držený zakřiveným stonkem vzadu.",
+			"List je žlutozelený se zubatými okraji a uprostřed jasně červenooranžový.",
+			"Okraj ústí je tlustý, žebrovaný a červenohnědý a vnitřek je hladký a tyrkysový.",
+			"Pod ústím se rostlina vydouvá, po stranách a vzadu je zelená a vpředu krémově bílá a svraštělá.",
+			"Kruh dlouhých, sytě modrých listů se rozprostírá kolem spodní části a některé z nich sahají přes modrošedý kovový rám záhonu."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"Čtvercová květinová zahrada, hustě osázená, s laťkovým plotem kolem dokola.",
+			"Uprostřed rostou shluky jasně fialových květů a mezi nimi vyčnívají vysoké stonky kulatých bílých květů, které se naklánějí přes strany.",
+			"Široké zelené listy pokrývají téměř všechnu zem.",
+			"Plot je z hnědého dřeva, s laťkami nestejné výšky mezi tlustými sloupky.",
+			"Sloupky mají špičaté hlavice a jsou zasazeny do tmavě modrých kamenných bloků."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"Rostlina s točenými modrými stonky a širokými, plochými, zaoblenými listy, rostoucí ve čtvercovém záhonu.",
+			"Stonky vyrůstají z půdy v jednom tlustém svazku, pak se naklánějí ven a nahoře se ostře ohýbají.",
+			"Každý končí jediným listem s vlnitým okrajem a tmavými, větvícími se žilkami.",
+			"Největší listy jsou nahoře, jeden nad druhým, některé jasně zelené a některé tyrkysové s fialovými skvrnami.",
+			"Těsně nad zemí roste několik malých oranžových listů.",
+			"Záhon je holá hnědá hlína v rámu z rezavého modrošedého kovu."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"Roh dřevěného laťkového plotu, se třemi tlustými sloupky a dvěma krátkými řadami laťek, které se stýkají v pravém úhlu.",
+			"Sloupky jsou z hrubého hnědého dřeva, uprostřed o něco užší, se špičatými čtyřbokými hlavicemi a podstavci z tmavě modrého kamene.",
+			"Laťky jsou špičaté a nestejně vysoké a po každé jejich straně vede dřevěná příčka.",
+			"Stojí na nízkém trámu z modrého kovu, potřísněném rzí."
+		]
+	},
+	"Crates": {
+		"text": [
+			"Hromada čtyř velkých beden, tři na zemi v různých úhlech a jedna na nich.",
+			"Všechny jsou stejné: kostky z oranžovohnědých prken v tlustých rámech z tmavě modrozeleného kovu.",
+			"Prkna mají tmavé skvrny a rámy jsou naštípnuté a podél okrajů ošoupané do světlé barvy."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"Vysoká socha postavy s kápí z modrozeleného kamene, stojící za miskou s ohněm na kulaté, stupňovité základně.",
+			"Uvnitř hluboké kápě je jen tma a dvě tenké růžové oči.",
+			"Roucho je na hrudi rozevřené, nad záhyby masa s nádechem fialové.",
+			"Ze zad sochy vyrůstají tlustá chapadla a stáčejí se do všech stran, s tmavými přísavkami na koncích.",
+			"Miska je držena kamenným stonkem, který se větví do dalších chapadel, a kolem jejího okraje stojí kamenné tesáky.",
+			"Uvnitř září růžově a oranžově a stoupají z ní žluté plameny až k hrudi sochy.",
+			"Jeden tenký červený pruh ohně stoupá kolem kápě.",
+			"Stupně základny jsou vytesané s malými spirálami."
+		]
+	},
+	"Fence": {
+		"text": [
+			"Kratší kus dřevěného laťkového plotu mezi dvěma tlustými sloupky.",
+			"Sloupky jsou z hrubého hnědého dřeva, uprostřed o něco užší, se špičatými čtyřbokými hlavicemi a podstavci z tmavě modrého kamene.",
+			"Mezi nimi stojí čtyři špičaté laťky, jedna vyšší než ostatní, a po každé jejich straně vede dřevěná příčka.",
+			"Laťky stojí na nízkém trámu z modrého kovu, potřísněném rzí."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"Velký otevřený oheň uvnitř nízké čtvercové kamenné ohrady.",
+			"V každém rohu stojí tlustý, světle šedý kamenný pilíř, dole širší, s plochým vrcholem téměř bílé barvy.",
+			"Mezi pilíři jsou nízké zdi z hrubých kamenných bloků, s těžkým trámem z tmavého, rezavého železa podél horního okraje každé z nich.",
+			"Na dvou protilehlých stranách visí na vnější straně trámu staré dřevěné kolo od vozu.",
+			"Jasně žlutý oheň vyplňuje prostor uvnitř a oranžové plameny šlehají vysoko nad pilíře, s jiskrami a tmavým kouřem."
+		]
+	},
+	"Fish": {
+		"text": [
+			"Obrovská oranžová ryba, zavěšená za tlamu na tlustém dřevěném sloupu.",
+			"Ryba je téměř tak dlouhá, jak je sloup vysoký, a visí hlavou vzhůru, břichem ke sloupu.",
+			"Drží ji malý kovový hák za otevřenou, světlou čelist.",
+			"Má tvar žraloka, se širokou hlavou, oranžovými a červenými šupinami a krémově bílým břichem.",
+			"Zakřivené ostny čnějí podél hřbetu a po každé straně čouhá velká ploutev.",
+			"Sloup je ze šedého dřeva, s čtvercovou obručí z tmavě modrého kovu blízko vrcholu, a stojí na těžké modré kamenné základně."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"Vysoká, úzká, kulatá věž z hnědých prken a světlých klů, s ohněm hořícím nahoře pod špičatou střechou.",
+			"Střecha je z oranžové, šupinaté kůže, napjaté mezi dlouhými kly, které se dole zakřivují ven.",
+			"Pod ní hoří oheň v široké tyrkysové misce, na všech stranách otevřené do vzduchu, a osvětluje kůži.",
+			"Kolem věže vedou tři kovové obruče s krátkými hroty, jedna pod miskou, jedna v polovině výšky a jedna blízko dna.",
+			"Z každé obruče míří vzhůru kruh velkých, zakřivených klů a horní kruh stojí kolem ohně.",
+			"Mezi obručemi jsou kolem prken ovinuty provazce bílých kostí.",
+			"Věž stojí na návrší z tmavých balvanů a kolem nich vyčnívají ze země do všech úhlů dřevěné kůly s kostěnými hroty."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Pět velkých fialovorůžových květů rostoucích v nízkém čtvercovém záhonu.",
+			"Jejich okvětní lístky jsou široké a zaoblené a ztmavují se k malému zelenému středu.",
+			"Pod nimi čnějí jasně limetkově zelené listy a některé sahají přes okraj.",
+			"Záhon je rám z těžkých modrošedých kovových tyčí, promáčknutých a posetých rzí, s čtvercovým blokem v každém rohu a červenohnědou půdou uvnitř."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"Fontána z tmavě modrošedého kamene, s malou mísou zvednutou na tlustém stonku nad širokým bazénem a čtyřmi světlými kamennými mořskými koníky nahoře.",
+			"Mořští koníci stojí vzpřímeně kolem okraje mísy, čelem k sobě, s ocasy stočenými pod sebou.",
+			"Jasně tyrkysová voda se z jejich dlouhých čenichů line do středu mísy.",
+			"Odtud stéká přes okraj v dlouhých, hladkých proudech dolů do bazénu.",
+			"Obrovské kamenné listy, vytesané se žilkami, leží na zemi kolem bazénu, všechny zakřivené stejným směrem."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"Nízký oblouk ze dvou ohnutých větví, s velkými tyrkysovými listy visícími pod ním.",
+			"Větve jsou tlusté, hrubé a hnědé, naklánějí se k sobě, nahoře se kříží a končí dlouhými, zakřivenými hroty, jedním vyšším než druhý.",
+			"Listy jsou široké a vějířovité, s tmavými žilkami, hnědými pruhy u stonku a světlým, vlnitým okrajem.",
+			"Visí v rozedraných vrstvách a končí hodně vysoko nad zemí."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Dva nízké oblouky z ohnutých větví, postavené v pravém úhlu do tvaru rohu, s velkými tyrkysovými listy visícími pod nimi.",
+			"Oblouky sdílejí tlustý sloupek tam, kde se stýkají, vyrobený ze dvou kmenů přitisknutých k sobě.",
+			"Každý oblouk je dvojice hrubých hnědých větví, které se nahoře kříží a končí ostrými, zakřivenými hroty.",
+			"Listy jsou široké a vějířovité, s tmavými žilkami, hnědými pruhy u stonku a světlým, vlnitým okrajem.",
+			"Visí v rozedraných vrstvách a končí hodně vysoko nad zemí."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"Vysoký, štíhlý stálezelený keř v malém kamenném květináči.",
+			"Keř je hladký a hustý, nejširší kousek nad květináčem, a odtud se zužuje do ostré špičky.",
+			"Jeho listy jsou na špičce jasně zelené a níže tmavší, modrozelené.",
+			"Květináč je nízký a kulatý, z popraskaného šedého kamene se širokým, světlým okrajem."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"Vysoká, štíhlá socha netopýřího démona z modrošedého kamene, s přeloženými křídly tvořícími dlouhou, širokou sukni.",
+			"Má dvě velké, zaoblené uši, které stojí rovně vzhůru, a tupý obličej bez očí s otevřenou tlamou plnou tesáků.",
+			"Ramena jsou široká a pas je velmi úzký.",
+			"Paže jsou ohnuté, s rukama u pasu, a odtud sahají extrémně dlouhé prsty dolů téměř až k zemi.",
+			"Křídla jsou napjatá mezi těmito prsty a tvoří obě strany sukně, s drápy zakřivenými ven podél spodního okraje.",
+			"Další kamenné záhyby visí vzadu a vlečou se po zemi.",
+			"Okraje křídel a prohlubně těla jsou zbarvené do tmavě červena.",
+			"Socha stojí na nízké skalní desce, s hořícími svícemi různé výšky podél přední strany a boků."
+		]
+	},
+	"Gate": {
+		"text": [
+			"Kamenná vrátnice: dvě tlusté čtvercové věže spojené krátkým úsekem zdi s úzkým otevřeným průchodem.",
+			"Kámen je šedozelený, ve velkých, popraskaných blocích, a věže jsou dole širší než nahoře.",
+			"Jedna dlouhá střecha z modré břidlice kryje věže i zeď, je orámovaná tlustými hnědými trámy a její svahy se dole zakřivují směrem ven.",
+			"Nad přední i zadní stranou každé věže má střecha malý štít, lemovaný dvěma zakřivenými trámy.",
+			"Tmavé, zakřivené vzpěry na věžích drží okraje střechy.",
+			"Železné zábradlí se špičatými pruty vede po horní straně střechy od jednoho konce ke druhému a nad každou věží ho kříží kratší zábradlí."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"Nízká rostlina s velmi velkými, světle zlatými listy, rostoucí ve čtvercovém záhonu.",
+			"Listy se rozbíhají ze středu do všech stran a klenou se ven a jejich špičky visí přes okraje záhonu.",
+			"Každý je dlouhý, s rozedraným okrajem z hrotů a háčků.",
+			"Uprostřed rostliny stojí vzhůru několik tenkých, holých větviček, některé černé a některé rezavě červené, a další rostou z hnědé půdy kolem ní.",
+			"Záhon je z potlučeného modrošedého kovu, s čtvercovým blokem v každém rohu."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"Kamenná socha jelena, sedícího na kulaté, stupňovité základně s miskou ohně mezi předními nohami.",
+			"Jeho tělo je z hladkého modrozeleného kamene a jeho malá hlava je skloněná k plamenům.",
+			"Paroží je obrovské a zlaté a zakřivuje se vzhůru a ven až k ostnatým hrotům.",
+			"Jelen má přes čelo špičatý zlatý pás a široký zlatý obojek.",
+			"Kolem okraje misky stojí čtyři kamenné tesáky.",
+			"Oheň v ní je žlutý a oranžový a jeden tenký červený plamen stoupá kolem jelenova čenichu a vzhůru mezi paroží.",
+			"Na jelenových zádech je tmavá malba stromu, s větvemi a kořeny, které se stáčejí do spirál.",
+			"Stupně základny jsou vytesané s vířivými obrazci a poseté mechem."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"Tlustá, kulatá věž z cihel s úzkým komínem nahoře, tvarovaným jako láhev od vína.",
+			"Komín je sytě červený, dole tmavnoucí do černé, s mosazným okrajem a kruhem mosazných šupin těsně pod otevřeným vrcholem.",
+			"Kolem spodní části komína je vrchol věže zaoblený a pokrytý překrývajícími se plechy z tmavého železa.",
+			"Pásy mosazi vedou kolem věže těsně pod plechy.",
+			"Od pásů vedou na všech stranách vysoké, úzké štěrbiny v mosazných rámech téměř až k zemi, zářící žlutě a oranžově.",
+			"Cihly mezi nimi jsou nahoře tmavě červené a níže modrošedé."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"Tlustý, zakřivený dřevěný sloup lampy, s jednou lucernou visící na krátkém kovovém rameni.",
+			"Sloup je jediný kus šedohnědého dřeva a jeho uříznutý vrchol vyčnívá z tmavě modré kovové obruče.",
+			"Modrozelené rameno vychází z jedné strany obruče.",
+			"Lucerna je dole širší než nahoře, s oranžovým sklem v tmavém kovovém rámu.",
+			"Spodek sloupu je zasazen do těžkého bloku z odštípnutého modrého kovu."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"Mohutný dřevěný sloup, téměř celý pokrytý tmavým kamenem, se dvěma dlouhými červenými praporci visícími blízko vrcholu.",
+			"Kámen je modročerný a popraskaný a skládá se ze tří hlavních částí: čtvercové hlavice nahoře, dlouhého bloku, který se směrem dolů rozšiřuje, a tlusté, zaoblené základny.",
+			"Těsně pod hlavicí je krátký úsek dřeva holý a z něj vyčnívá na dvou protilehlých stranách zakřivená dřevěná příčka.",
+			"Z každé příčky visí jeden prapor.",
+			"Praporce jsou úzké, s rozeklanými konci, a jsou pokryté ostrými, zakřivenými bílými znaky."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"Tlustá, svislá deska ze zlatého pískovce se zaobleným vrcholem, stojící v hromadě zubatých modrých skal.",
+			"Okraj z vytesaných háčků a spirál sleduje oblouk vrcholu.",
+			"Uprostřed desky je hluboko do kamene vytesáno černé slunce s vlnitými paprsky a v jeho středu září malé oranžovožluté světlo.",
+			"Od slunce ke skalám vede přímá černá rýha a kámen po obou stranách rýhy je zbarvený do rezavě oranžova.",
+			"Obě strany desky jsou vytesané stejně."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"Tlustý, čtyřboký pilíř z tyrkysového kamene se špičatým vrcholem, dole o něco širší.",
+			"V každé straně je vysoký, zapuštěný panel se zářícím modrým symbolem z propojených kruhů a špičatých smyček.",
+			"Pod každým symbolem je řada malých, tmavých vytesaných čmáranic.",
+			"Kolem spodní části pilíře je hnědá země a dlažba vytlačená do strmých záhybů a na zemi leží rozbité desky.",
+			"Tyrkysové světlo září kolem pilíře, s malými jasnými tečkami, které se v něm vznášejí, a dlouhé, tenké proudy stejného světla stoupají kolem špičky do oblohy."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"Socha velmi tlusté zlaté ropuchy, sedící na čtvercovém mramorovém podstavci.",
+			"Její tlama je široká, plochá a zavřená, nad nafouklým hrdlem, které se vydouvá mezi předníma nohama.",
+			"Dvě světlé oči se štěrbinovými zorničkami se dívají zpod tlustého obočí a dávají jí nevrlý výraz.",
+			"Zlato je pokryté sítí jemných čar, jasných na čele a kolenou a tmavších dole, se skvrnami modrozelené patiny.",
+			"Podstavec tvoří dvě desky šedozeleného mramoru s užším zlatým pásem mezi nimi a ropucha téměř vyplňuje jeho vrch."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"Široká, miskovitá tyrkysová houba ve čtvercovém záhonu, s hrstí malých modrých hub vyrůstajících z jejího středu.",
+			"Malé houby mají skvrnité, jasně modré klobouky, některé špičaté a některé zaoblené.",
+			"Stojí v různých výškách na dlouhých, tenkých, zakřivených nožkách, které od modré nahoře přecházejí přes bílou do hnědé.",
+			"Vnitřek misky je žebrovaný a zbarvený olivově a tmavě hnědě.",
+			"Pod miskou se po hnědé půdě rozprostírají ploché tyrkysové klobouky s černými skvrnami.",
+			"Záhon je z rezavého modrošedého kovu, s čtvercovým blokem v každém rohu."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"Ostnitá, tmavě modrá kapradina v nízkém čtvercovém záhonu, s jednou vysokou řapíkatou větví stojící téměř svisle uprostřed.",
+			"Další větve se rozprostírají kolem ní a nejnižší leží téměř naplocho a sahají za okraje záhonu.",
+			"Každá větev je dlouhá a tuhá, se zahnutými zuby po obou stranách, a přechází od tmavě fialové dole ke světle modré na špičce.",
+			"Světle šedé, trnité stonky se vinou po oranžovohnědé půdě.",
+			"Záhon je rám z promáčknutého modrošedého kovu, s čtvercovým blokem v každém rohu."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"Tlustý, čtvercový sloup ze zeleného kamene zdobený zlatem, stojící osamoceně, bez ničeho nahoře.",
+			"Končí širokou, plochou deskou ze světlého mramoru s modrými flíčky, s úzkým zlatým pásem a mramorovou římsou těsně pod ní.",
+			"Střed sloupu je tmavě modrozelený, se skvrnami jasně zeleného mechu.",
+			"Blízko spodku se širší zlatý pás svažuje ven mezi dvěma římsami ze šedého mramoru.",
+			"Sloup stojí na čtvercové plošině z velkých, světle zelených bloků."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"Krátká, rovná, velmi tlustá kovová roura, zvednutá nad zem dvěma kládami.",
+			"Kov je modrý a skvrnitý od rzi, se špičatou deskou přinýtovanou blízko každého konce.",
+			"Každý konec má široký mosazný nákružek, pokrytý žebry a do sebe zapadajícími plechy, s kruhem světlé, ošoupané oceli kolem kulatého černého otvoru.",
+			"Dvě hrubé klády tvoří V, dole těsně u sebe, a roura leží mezi nimi."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Čtyři krátké, tlusté kovové roury spojené do kříže, ležící vodorovně a zvednuté nad zem kládami.",
+			"Potrubí je z hladkého modrého kovu, trochu promáčknuté.",
+			"Každé končí širokým, nýtovaným mosazným nákružkem, s kruhem ošoupané modré oceli kolem kulatého černého otvoru.",
+			"Čtyři hrubé klády drží kříž, jedna v každém rohu mezi rourami.",
+			"Polena stojí dole těsně u sebe a naklánějí se ven."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"Krátká, tlustá kovová roura, která se ohýbá za roh, zvednutá nad zem dvěma kládami.",
+			"Kov je sytě modrý a potřísněný rzí, s nýtovanou deskou blízko každého konce.",
+			"Každý konec má široký mosazný nákružek, pokrytý žebry a do sebe zapadajícími plechy, s kruhem světle modré oceli kolem tmavého, kulatého otvoru.",
+			"Dvě hrubé klády tvoří V, dole těsně u sebe, a roura leží mezi nimi."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"Krátká, tlustá kovová roura, která vychází rovně vzhůru ze země a ohýbá se dopředu, s otevřeným koncem směřujícím dopředu.",
+			"Vyrůstá ze širokého, tlustého mosazného kruhu, který leží naplocho na zemi, pokrytého nýty a do sebe zapadajícími plechy.",
+			"Potrubí je sytě modré, se dvěma nýtovanými deskami vzadu a trochou rzi.",
+			"Druhý mosazný nákružek, o něco menší než kruh na zemi, obepíná otevřený konec, s okrajem z poškrábané, světle modré oceli uvnitř."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"Tři krátké, tlusté kovové roury spojené do tvaru T, ležící vodorovně a zvednuté nad zem kládami.",
+			"Potrubí je modrozelené a mírně promáčknuté a rovná část má nýtované desky s okraji od rzi.",
+			"Každý ze tří konců má široký mosazný nákružek, s kruhem ošoupané modré oceli kolem kulatého černého otvoru.",
+			"Tři hrubé klády drží roury, dole těsně u sebe a naklánějí se ven."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"Krátká, tlustá modrá roura s velkým červeným ventilovým kolem nahoře, zvednutá nad zem dvěma kládami.",
+			"Kolo leží naplocho, je tmavě červené, s tlustými paprsky a lesklým, jasně červeným knoflíkem uprostřed.",
+			"Pod ním se roura vydouvá a jeho kov je zvrásněný a poset rzí.",
+			"Každý konec má široký, nýtovaný mosazný nákružek, s kruhem světle modré oceli kolem kulatého černého otvoru.",
+			"Dvě hrubé klády tvoří V, dole těsně u sebe, a roura leží mezi nimi."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"Hrubá figura čtyřnohé šelmy, postavená z kostí a dřevěných tyčí, s malým ohněm u každé nohy.",
+			"Nohy jsou hnědé tyče, dvě na každé straně.",
+			"Každý pár se naklání k sobě a nahoře se kříží, kde ho drží kovové pásy, a na jeho konce jsou připevněny dlouhé, ostré kostěné hroty.",
+			"Hlava je mezi oběma páry nohou, dlouhá, úzká lebka s prázdnými očními důlky a tenkou, visící čelistí, usazená v tlustém kovovém kruhu.",
+			"Za kruhem se k zemi zakřivuje páteř z velkých obratlů, s tenkými ostny podél ní.",
+			"Ohně hoří v tmavých miskách, každá na malém čtvercovém podstavci ze světle šedých cihel."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Tři dřevěné sudy ležící na bocích v hromadě, dva dole a jeden nahoře, všechny otočené stejným směrem.",
+			"Jsou červenohnědé, se suky a vlnkami v kresbě dřeva, a každý má kolem sebe dvě tlusté obruče z modrého kovu.",
+			"Přední dno každého sudu má hrubý okraj ze světlého dřeva, s lesklým, vypouklým tmavě modrým kotoučem usazeným uvnitř.",
+			"Zadní dna jsou hladká, z tmavého dřeva."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"Křivý ukazatel se dvěma tabulemi ve tvaru šipek, které míří k sobě v pravém úhlu.",
+			"Tabule jsou ze šedohnědého dřeva v rámech z jasně tyrkysového kovu, s ostrými hroty, a každá má řádek tmavých, zvlněných písmen v neznámém písmu.",
+			"Jsou připevněné k tmavě modré kovové obruči blízko vrcholu sloupku.",
+			"Sloupek je jeden tlustý kus šedohnědého dřeva s mírným ohybem do tvaru S a jeho spodek je zasazen do těžkého bloku z odštípnutého modrého kovu."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"Velká lebka upevněná na dvou zkřížených dřevěných tyčích, se čtyřmi malými ohni kolem.",
+			"Lebka je kulatá a má želví zobák, hluboké oční důlky a tenkou spodní čelist, která visí dokořán.",
+			"Je usazená v těžkém kruhu z tmavého kovu.",
+			"Z kruhu čnějí dřevěné hroty zakončené světlou kostí, dva vlevo a dva vpravo.",
+			"Pod kruhem se hnědé tyče kříží do tvaru X a jejich kostěné hroty jsou zapíchnuté do země.",
+			"Vzadu visí páteř ze širokých obratlů.",
+			"Ohně hoří vysoko a oranžově, v tmavých miskách na čtvercových podstavcích ze světle šedých cihel, jeden v každém rohu."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"Ostnitá rostlina v nízkém čtvercovém záhonu, s vysokým šedým rákosem uprostřed a kruhem listů s červenými špičkami kolem něj.",
+			"Rákos je tuhý a špičatý, část stojí svisle a část se naklání.",
+			"Z něj vyčnívají úzké listy se zubatými okraji, šedé se skvrnami oranžové.",
+			"Listy v kruhu níže jsou tlusté a rozedrané, uprostřed šedomodré a směrem ke špičkám jasně červené, přičemž se špičky stáčejí dolů.",
+			"Trnité modrošedé stonky se vinou po hnědé půdě a ven přes okraj záhonu, který je z tlustých, rezavých kovových tyčí."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"Vysoká kamenná postava v kápi a dlouhém rouchu, s velkým kruhem stojícím svisle za jejími rameny a křídly rozprostřenými z kruhu.",
+			"Pod špičatou kápí není žádný obličej, jen tma a dvě šikmé, jasně zelené oči.",
+			"Postava má vytesané ramenní pláty a na hrudi velkou brož ve tvaru slzy se stříbřitým kamenem.",
+			"Roucho visí rovně k zemi, nahoře světle zelenavě zlaté a níže matně modré, s černým panelem po celé přední straně.",
+			"Kruh je stejně světle zlatý a nahoře otevřený, kde se jeho dva konce stáčejí vzhůru do tenkých hrotů.",
+			"Na každé jeho straně jsou tři malá křídla s dlouhými, zakřivenými čepelemi místo peří.",
+			"Nad kápí, uvnitř kruhu, se vznáší vír jasně modrého světla a jedním směrem z něj míří dlouhý modrý paprsek."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"Tlustý, zakřivený dřevěný sloupek s malou, prázdnou cedulí visící na krátkém kovovém rameni.",
+			"Ceduli tvoří shora plochá a dole špičatá deska z hladkého, zlatohnědého dřeva v tlustém rámu ze zelenomodrého kovu.",
+			"Rameno vyčnívá z tmavě modré kovové obruče blízko vrcholu sloupku.",
+			"Sloupek je šedohnědý a jeho spodek je zasazen do těžkého bloku z ošoupaného modrého kovu."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"Krátký, rovný kus nízkého kamenného zábradlí mezi dvěma čtvercovými pilíři.",
+			"Pilíře mají stupňovité základny a široké, ploché vrcholy ze světlého kamene s modrými flíčky.",
+			"Mezi nimi vede tlusté madlo, spočívající na dvou hladkých, čtvercových sloupcích s volným prostorem mezi nimi.",
+			"Sloupky stojí na nízké řadě bloků se žlutým nádechem.",
+			"Zbytek kamene je směs šedé a mořsky zelené, odštípnutý a zašpiněný."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"Roh nízkého kamenného zábradlí se dvěma krátkými, rovnými úseky, které se stýkají v pravém úhlu.",
+			"Čtvercový pilíř stojí v rohu a další na každém konci, se stupňovitými základnami a širokými, plochými vrcholy ze světlého kamene s modrými flíčky.",
+			"Mezi pilíři vedou tlustá madla, každé spočívající na dvou hladkých, čtvercových sloupcích s volným prostorem mezi nimi.",
+			"Sloupky stojí na nízké řadě bloků se žlutým nádechem.",
+			"Zbytek kamene je směs šedé a mořsky zelené, odštípnutý a zašpiněný."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"Velký modrý pták s křídly jako netopýr, přikrčený nad svými vejci v hnízdě na vrcholu balvanu.",
+			"Hnízdo je široké, mělké a z hnědých větviček a balvan pod ním je šedozelený a porostlý mechem, s menšími kameny kolem.",
+			"Tělo ptáka je pokryté rozcuchaným, sytě modrým peřím a vzadu čouhá dlouhý, střapatý ocas.",
+			"Jeho hlava je natažená dopředu a nízko, s jasně modrýma očima a zahnutým, světle šedým zobákem, otevřeným tak, že je vidět červená tlama.",
+			"Křídla jsou ze světle modré kůže s fialovými okraji, klenou se ven po obou stranách a visí dolů přes okraj hnízda.",
+			"U jeho drápatých nohou leží tři skvrnitá, světle modrá vejce."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"Vysoký, hrubý kužel z hnědé hlíny, plný kulatých černých děr, s tlustou modrou rourou vycházející z něj.",
+			"Strany kužele jsou hluboce rýhované a zužuje se do několika rozedraných vrcholů.",
+			"Kolem spodní části leží kruh z modrého kovu, se čtyřmi těžkými konzolami, označenými tmavými, zvlněnými znaky.",
+			"Potrubí vychází nízko na jedné straně a ohýbá se dolů do země, s mosaznými nákružky kolem a jasně červeným ventilovým kolem nahoře.",
+			"Země všude kolem kužele je tmavé bahno."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"Malá, čtvercová hrobka z tmavého kamene s vysokou, špičatou modrou střechou a měděnými věžičkami.",
+			"Střecha je pokrytá velkými, zaoblenými šupinami a nahoře na ní stojí dlouhá měděná věžička.",
+			"Čtyři kratší věžičky, obepnuté trny, stojí kolem střechy na rozích zdí.",
+			"Mezi předními dvěma přikrčená na vrcholu zdi sedí šedá kamenná šelma s rohy, špičatým čenichem a rozprostřenými netopýřími křídly.",
+			"Uprostřed každé zdi jsou zavřené kamenné dveře ve špičatém, měděnohnědém oblouku.",
+			"Dlouhé, jasně červené praporce visí po obou stranách předních i zadních dveří.",
+			"Čtvercové schody z tmavého kamene vedou dolů k zemi na všech stranách."
+		]
+	},
+	"Tower": {
+		"text": [
+			"Nízká, tlustá, čtvercová věž ze šedozeleného kamene, na všech čtyřech stranách stejná, s modrou břidlicovou střechou.",
+			"Stěny jsou z velkých, popraskaných bloků bez dveří a oken a nahoře se naklánějí dovnitř.",
+			"Střecha má dva hřebeny, které se uprostřed kříží, takže nad každou stěnou je malý štít.",
+			"Tlusté hnědé trámy lemují každý štít a zakřivují se dolů a ven k rohům, kde je drží tmavé, zakřivené vzpěry.",
+			"Železná zábradlí se špičatými pruty stojí podél obou hřebenů a uprostřed se kříží."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"Široká dřevěná nástěnka zvednutá na dvou tlustých sloupcích, s řadou červených hrotů podél horního okraje a červenými praporci na každé straně.",
+			"Nástěnka je z hnědých prken v tmavém kovovém rámu a jsou na ní připíchnuty potrhané papíry, některé pokryté čmáranicemi a jeden malý s hrubou kresbou černým inkoustem.",
+			"Hroty jsou pět trojúhelníků z červeného dřeva s okrajem z tmavého kovu, přičemž nejvyšší je uprostřed.",
+			"Praporce visí na dvou dřevěných tyčích, které se šikmo zvedají ven z boků nástěnky a mají na koncích ocelové hroty kopí.",
+			"Pod papíry je tlustá dřevěná římsa a pod ní stojí sloupky.",
+			"Zadní strana vypadá stejně, včetně papírů."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Obří mechanický deštník z fialové látky a mosazi, stojící vzpřímeně v tlustém modrém kovovém stojanu.",
+			{
+				"storm=no": "Deštník je zavřený a tvoří vysoký, úzký kužel.",
+				"storm=yes": "Deštník je dokořán otevřený a tvoří širokou fialovou kupoli, mnohem širší než stojan."
+			},
+			{
+				"storm=no": "Těžká, kloubová mosazná žebra jsou složena dolů kolem vnější strany látky, která se dole nadouvá do fialových záhybů.",
+				"storm=yes": "Těžká, kloubová mosazná žebra vedou po vnější straně látky od vrcholu dolů a jejich tenké, zahnuté špičky sahají za špičatý okraj."
+			},
+			"Pod látkou vede krátká mosazná tyč dolů do stojanu, hladkého válce sytě modré barvy s mosazným nákružkem nahoře a mosazným okrajem dole."
+		]
+	},
+	"Wall": {
+		"text": [
+			"Krátký kus tlusté, vysoké kamenné zdi s vlastní úzkou střechou po celé délce nahoře.",
+			"Zeď je postavená z velkých, popraskaných, šedozelených bloků, s tlustším pilířem na každém konci, který se směrem k zemi rozšiřuje.",
+			"Střecha je z modré břidlice, orámovaná těžkými hnědými trámy, a svažuje se na obě strany a dole se zakřivuje ven přes zeď.",
+			"Tmavé, zakřivené vzpěry na pilířích drží okraje střechy.",
+			"Železné zábradlí se špičatými pruty vede po horní straně střechy."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"Roh tlusté, vysoké kamenné zdi, s úzkou střechou nahoře, která se zdí stáčí.",
+			"Zeď je postavená z velkých, popraskaných, šedozelených bloků a dole je širší než nahoře.",
+			"Na vnější straně rohu je prostřední část zdi o něco odsazená.",
+			"Střecha je z modré břidlice, orámovaná těžkými hnědými trámy, a její svahy se dole zakřivují ven přes zeď.",
+			"Tmavé, zakřivené vzpěry na zdi drží okraje střechy.",
+			"Železné zábradlí se špičatými pruty vede po horní straně střechy a v pravém úhlu se ohýbá."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Tři dřevěné sudy stojící těsně u sebe, nahoře otevřené a téměř plné vody.",
+			"Voda je jasně tyrkysová, s malými kruhy po celém povrchu.",
+			"Sudy jsou tmavě hnědé, se suky a vlnkami v kresbě dřeva, a jejich tlusté okraje jsou světlé a roztřepené.",
+			"Každý má kolem sebe dvě těžké obruče z promáčknutého modrého kovu."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"Kulatý, otevřený chrám ze světlého, mechem porostlého kamene, s jedním jasně modrým jezírkem na střeše a dalším na podlaze pod ním.",
+			"Jezírko na střeše má kolem sebe nízké kamenné zábradlí a za zábradlím střecha klesá v širokých, kruhových stupních.",
+			"Bílé světlo víří vodou.",
+			"Střechu drží kruh sloupů, nahoře z holého šedého kamene a dole natřených sytě modře.",
+			"Mezi sloupy nejsou žádné zdi.",
+			"Spodní jezírko vyplňuje střed podlahy a září stejnou světle modrou barvou.",
+			"Další kruhové stupně, zelené mechem, vedou dolů k zemi."
+		]
+	},
+	"Well": {
+		"text": [
+			"Kulatá kamenná studna pod strmou červenou střechou, s rostlinami rostoucími kolem ní.",
+			"Střechu drží dva tlusté, křivé kmeny stromů, jeden na každé straně studny.",
+			"Střecha má tlusté, nestejné červené šindele, pruhované žlutozeleným mechem, a nahoře dlouhý trám, který se na obou koncích zakřivuje vzhůru do špičky.",
+			"Z krátkého trámu na jednom konci střechy visí lucerna se zářícím oranžovým sklem.",
+			"Mezi kmeny je dřevěný válec se čtyřramennou klikou a z něj visí do studny lano.",
+			"Studna je postavená z modrého kamene, se dvěma dřevěnými obručemi kolem.",
+			"Přes její okraj visí listnaté popínavé rostliny a kolem spodní části rostou kapradiny, na kulaté podlaze z modrých dlaždic."
+		]
+	}
+}

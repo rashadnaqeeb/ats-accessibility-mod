@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Jezírko jasně zelené vody uvnitř kruhu šedých balvanů.",
+			"Kameny mají nestejnou výšku a na jedné straně vyčnívá zubatý, špičatý balvan, který je asi dvakrát vyšší než ostatní.",
+			"Světlejší zelené vlny světla se pohybují po vodě a barví okolní kameny do zelena.",
+			"Na břehu rostou tři trsy orobince s tlustými hnědými palicemi, modrozelenými stonky a žloutnoucími listy.",
+			"Podél vnější strany kamenů rostou nízké zelené listnaté rostliny."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Malé jezírko jasně zelené vody uvnitř nízkého kruhu hrubých šedých kamenů.",
+			"Kruh je vpředu nejnižší a vzadu stoupá k jednomu širokému, hrbolatému balvanu.",
+			"Světlejší zelené vlny světla se pohybují po vodě a kameny vedle ní mají zelený nádech.",
+			"Na břehu rostou dva ostnaté trsy tmavě zelených listů s trochou modré a oranžové barvy."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Jezírko jasně modré vody uvnitř kruhu šedých balvanů.",
+			"Kameny mají nestejnou výšku a na jedné straně vyčnívá zubatý, špičatý balvan, který je asi dvakrát vyšší než ostatní.",
+			"Světle modré vlny světla se pohybují po vodě a barví okolní kameny do modra.",
+			"Na břehu rostou tři trsy orobince s tlustými hnědými palicemi, modrozelenými stonky a žloutnoucími listy.",
+			"Podél vnější strany kamenů rostou nízké zelené listnaté rostliny."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Malé jezírko jasně modré vody uvnitř nízkého kruhu šedohnědých balvanů.",
+			"Kruh je vpředu nejnižší a vzadu stoupá k jednomu širokému, hrbolatému balvanu.",
+			"Světlejší modré vlny světla se pohybují po vodě a kameny vedle ní mají modrý nádech.",
+			"V jezírku ani kolem něj nerostou žádné rostliny."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Jezírko zářivě oranžové a zlaté vody uvnitř kruhu šedých balvanů.",
+			"Kameny mají nestejnou výšku a na jedné straně vyčnívá zubatý, špičatý balvan, který je asi dvakrát vyšší než ostatní.",
+			"Jasně žluté vlny se pohybují po vodě a okolní kameny jsou protkané zlatými a rezavými pruhy.",
+			"Z hladiny stoupají drobné oranžové jiskry.",
+			"Na břehu rostou tři trsy orobince s tlustými zlatohnědými palicemi a modrozelenými stonky a podél vnější strany kamenů rostou nízké zelené listnaté rostliny."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Malé jezírko zářivě oranžové a zlaté vody uvnitř nízkého kruhu šedých kamenů.",
+			"Kruh je vpředu nejnižší a vzadu stoupá k jednomu širokému, hrbolatému balvanu.",
+			"Jasně žluté vlny se pohybují po vodě a kameny vedle ní jsou zabarvené do zlatova a do oranžova.",
+			"Z hladiny stoupají drobné oranžové jiskry.",
+			"V jezírku ani kolem něj nerostou žádné rostliny."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Jezírko jasně modré vody uvnitř kruhu šedých balvanů.",
+			"Kameny mají nestejnou výšku a na jedné straně vyčnívá zubatý, špičatý balvan, který je asi dvakrát vyšší než ostatní.",
+			"Světle modré vlny světla se pohybují po vodě a barví okolní kameny do modra.",
+			"Na břehu rostou tři trsy orobince s tlustými hnědými palicemi, modrozelenými stonky a žloutnoucími listy.",
+			"Podél vnější strany kamenů rostou nízké zelené listnaté rostliny."
+		]
+	}
+}

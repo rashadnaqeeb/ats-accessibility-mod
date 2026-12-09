@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Lesklá modročerná mořská příšera, zakořeněná v zemi na místě stromu.",
+			"Každá stojí na kruhu tlustých, špičatých kořenů rozprostřených do hvězdy. To, co vyrůstá ze středu kruhu, má několik podob.",
+			"Některé jsou dvojice obrovských, dlouhých čelistí, které míří přímo vzhůru, jsou doširoka otevřené a místo zubů mají dlouhé, tenké trny.",
+			"Některé jsou vysoké, špičaté kužely s rozeklaným dolním okrajem. Na jedné straně kužele je buď štěrbina plná zubů, nebo rybí tvář s vypouklýma očima a širokou, naříkající tlamou.",
+			"Jiné jsou široké hlavy s kápí na tlustých krcích, se širokou tlamou s tesáky vpředu a shlukem lesklých, vypouklých očí vzadu.",
+			"Několik jich je tlustých, šupinatých stonků, které se nahoře otevírají v červený květ s okvětními lístky lemovanými zuby."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Strom se světlou, popelavě bílou kůrou, nejčastěji pod špičatou korunou z velkých, překrývajících se listů.",
+			"Listy jsou nahoře matně žluté nebo tmavě olivově zelené a kolem spodní části koruny tmavě modrozelené.",
+			"Některé koruny jsou tak široké a nízké, že téměř skrývají kmen. Jiné sedí vysoko na holém kmeni s několika krátkými bílými větvemi a některé mají vedle prvního hrotu druhý, menší.",
+			"Několik těchto stromů nemá žádnou korunu a jsou jen zlomené pahýly, uvnitř duté a nahoře roztříštěné.",
+			"Zubaté praskliny, které svítí červeně a oranžově, vedou dolů po pahýlech a po některých kmenech.",
+			"Kolem kořenů rostou rozcuchané, kožovité zelené rostliny."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Zvláštní strom, z poloviny holé šedé dřevo a z poloviny modrá skála, nejčastěji s velkým balvanem nahoře místo listů.",
+			"Balvan je jasně modrý a hrbolatý, s jedním nebo více ostrými vrcholy a žlutozeleným mechem v prasklinách.",
+			"Některé z těchto stromů mají pod balvanem tlustý, zkroucený kmen a kolem něj visí dlouhé kořeny.",
+			"Jiné nemají kmen vůbec a balvan drží ve vzduchu několik tenkých, křivých kořenů.",
+			"U několika balvan leží na zemi a přímo z něj vyrůstají vzhůru holé šedé větve.",
+			"Dole kolem jsou nahromaděny hladké modré kameny."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Trnitý strom s modrozelenou kůrou a širokými listy uspořádanými do tvaru velkých květů.",
+			"Většina má tlustý, zkroucený kmen, který se ohýbá podél země a pak se obrací vzhůru, a je celý pokrytý velkými trny.",
+			"Listy jsou široké a špičaté a rostou ve vrstvených kruzích na koncích větví. Jsou buď jasně červené s fialovými špičkami, nebo našedlé šeříkové se světle žlutými okraji.",
+			"Jiné mají rovný, tuhý kmen se zubatými kruhy po celé délce a nahoře jedinou velkou kouli překrývajících se šedofialových listů.",
+			"Dole kolem jsou holé, uzlovité kořeny, často s tenkými stonky rezavě zbarvených listů nebo s kapradinami červené nebo jasně modré barvy."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Obrovský růžový korál na tlustém zeleném kmeni, tvarem podobný dlani složené do misky s prsty směřujícími nahoru.",
+			"Korál je rozcuchaná miska, nahoře otevřená, s vysokými, tupými hroty vybíhajícími z jejího okraje, na jedné straně nejdelšími.",
+			"Je tmavě růžový a červený, dole přechází do fialova, a uvnitř je protkán světle šeříkovými pruhy.",
+			"Z jedné strany vyčnívá menší miska ze stejného korálu.",
+			"Kmen je krátký a hladký, dole široký a tmavě mořsky zelený, a tam, kde se stýká s korálem, přechází do purpurova.",
+			"Kolem stojí vzpřímené stonky tmavě zelených mořských řas s nařasenými listy."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Strom, který vypadá mrtvě, modrošedý, bez listů, jen holé dřevo a ostré hroty.",
+			"Některé mají jediný tenký kmen, který se nahoře zužuje do špičky, se dvěma nebo třemi krátkými trnitými větvemi a nízko na kůře skvrnou zlatožluté barvy.",
+			"Jiné mají tlustý, hluboce rýhovaný kmen, který se naklání na jednu stranu a dělí se na několik krátkých, hákovitých větví.",
+			"Dole rostou ostnaté kapradiny, tmavě fialové s jasně modrými špičkami, mezi změtí světlých, uzlovitých kořenů."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Mořská rostlina velká jako strom, rostoucí ze širokého kruhu dlouhých tmavě modrých listů, které leží na zemi.",
+			"Kelpwood se vyskytuje ve dvou docela odlišných druzích.",
+			"Některé rostliny jsou vysoké trsy kelpu s dlouhými, vlnitými zelenými listy kolem středního stonku. Listy mohou být volné a úzké, krátké a ostnaté s několika zlatožlutými, nebo tlusté a svěšené.",
+			"Jiné jsou láčkovky, tvarem jako tlustý džbán.",
+			"Džbán je nahoře otevřený, s tlustým, žebrovaným okrajem hnědé nebo jasně červené barvy a tyrkysovou tekutinou uvnitř, a nad otvorem se klene jediný list.",
+			"Jeho kůže je jasně zelená nebo oranžovohnědá s modrošedými skvrnami."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Tmavě zelený lesní strom, nejčastěji vysoká, ostře zašpičatělá jedle.",
+			"Větve jedlí visí dolů v rozcuchaných vrstvách, nahoře světlejší zelené a dole tmavší.",
+			"Některé jedle jsou rovné a plné, s větvemi sahajícími téměř k zemi. Jiné mají jen malou, špičatou korunu na dlouhém, holém kmeni, který se může naklánět nebo zakřivovat ze strany na stranu, s krátkými, ostrými, zlomenými větvemi.",
+			"Jejich kůra je tmavě hnědá, u kořenů a suků přechází do oranžova.",
+			"Několik stromů nejsou jedle, ale mohutné staré stromy se širokou, klenutou korunou z listů a tlustým, šedým, hluboce zvrásněným kmenem.",
+			"Dole rostou zelené rostliny se širokými listy a malé, holé stromky."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Nejčastěji modrá houba velká jako strom, skvrnitá tmavými otvory.",
+			"Téměř všechny stojí v kruhu plochých, zaoblených, modrozelených laloků, které leží na zemi a mají stejné tmavé skvrny.",
+			"Některé mají svěšený klobouk s rozcuchaným okrajem na tlusté šedé nožce s nařaseným límcem kolem ní. Na mnoha z nich leží na klobouku obří modrošedý hmyz s oranžovými křídly se žilkami.",
+			"Některé mají velmi široký, plochý klobouk na tenké nožce.",
+			"Jiné se nahoře otevírají do široké, žebrované misky, z níž na dlouhých, zakřivených stopkách vyrůstají malé, jasně modré houby.",
+			"A některé nejsou houby vůbec, ale obrovské světle modré ulity šneků, z jejichž vrcholu vyčnívají vysoké, tenké hroty."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Obří mořská lastura rostoucí na krátkém, tlustém kmeni stromu.",
+			"Kmen je mořsky zelený a rýhovaný a dole se rozšiřuje. Tmavě zelené mořské řasy často visí kolem jeho horní části.",
+			"Lastura se skládá ze dvou zaoblených polovin, na jednom okraji otevřených. Je mnohem širší než kmen a uvnitř tmavě fialová.",
+			"Některé lastury jsou pruhované v zakřivených pruzích zelené, modré a špinavě růžové a jiné jsou světle zelené se spirálou na každé polovině.",
+			"Některé jsou otevřené jen málo. Ostatní jsou otevřené šířeji a rostou z nich hladké šeříkové korály, rozvětvené jako paroží.",
+			"Často na kmeni nebo na zadní straně velké lastury roste menší lastura, někdy jasně modrá."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Bledá, masitá příšera, zakořeněná v zemi na místě stromu kruhem tlustých, špičatých, tmavě modrých kořenů.",
+			"Její kůže je modrobílá a vyskytuje se ve dvou druzích.",
+			"Jedním je dvojice obřích čelistí jako u krokodýla, které míří přímo vzhůru, jsou doširoka otevřené a pod nimi je svraštělé, oteklé hrdlo. Vnitřek je tmavě červený a lemovaný černými háky a mezi čelistmi vyčnívají dlouhé, tmavé trny.",
+			"Druhým je tlustý stonek pokrytý bílými šupinami, z nichž každá je ohraničená černě. Nahoře se otevírá ve velký květ s tmavě červenými, bíle lemovanými okvětními lístky, které končí dlouhými vlákny, kolem černé díry plné tenkých, ostnatých větviček."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Rostlina velká jako strom s obrovskými kulatými listy na vysokých, ohnutých stoncích.",
+			"Každý stonek je tmavě modrý a hladký a nahoře se ohýbá, takže list se svažuje na jednu stranu.",
+			"Listy mají vlnité okraje a tmavé žilky. Některé jsou jasně zelené a jiné mají vzor z fialové, modrozelené a zelené.",
+			"Jeden druh má jediný stonek s jediným fialovozeleným listem a kolem dolní části vzpřímené stonky tmavě zelených mořských řas.",
+			"Druhý druh je svazek stonků s listy v každé výšce a několika malými oranžovými listy poblíž spodku."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Hustý trs bambusu, jehož horní polovinu skrývají dlouhé, visící zelené listy.",
+			"Uprostřed stojí těsně vedle sebe několik tlustých, článkovaných stébel, zelených, modrošedých nebo nažloutlých.",
+			"Listy jsou úzké a visí dolů v mnoha překrývajících se vrstvách. Nahoře se zužují do špičky a níže se rozšiřují, takže celá rostlina má tvar kuželu.",
+			"Některé jsou nahoře jasně zelené a jiné tmavě zelené a mnohé se směrem ke spodnímu okraji barví tmavě modře.",
+			"Kolem vnější strany stojí kratší, špičaté výhony s několika volnými listy a pod nimi zem pokrývají široké vějíře světle zelených listů."
+		]
+	}
+}

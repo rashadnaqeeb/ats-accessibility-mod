@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Nízká hromada tmavých balvanů, některé téměř černé a některé matně šedozelené.",
+			"Černé jsou uhlí. Jsou lesklé a zvlněné a tam, kde na ně dopadá světlo, se lesknou tmavě modře.",
+			"Šedozelené jsou obyčejná skála, zaoblené, s tmavšími čárami, které jimi prostupují.",
+			"Několik úzkých, špičatých kamenů obou druhů stojí v hromadě svisle."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Nízká hromada balvanů, zčásti z tmavě modrého kamene a zčásti z jasně oranžové mědi.",
+			"Měď pokrývá vršky největších balvanů, zvlněná a lesklá, a níž jsou vidět pásy tmavého kamene.",
+			"Mezi nimi stojí tlusté, špičaté krystaly z čisté mědi, některé se zelenými pruhy patiny.",
+			"Menší, obyčejné modré kameny vyplňují mezery a leží kolem okraje."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Nízká hromada balvanů, zčásti z tmavě modrého kamene a zčásti z bílé soli.",
+			"Sůl pokrývá vršky největších balvanů, křídově bílá, se šedými stíny a slabými žlutými žilkami, a níž jsou vidět tmavě modré pásy kamene.",
+			"Mezi nimi stojí tlusté, hladké, špičaté krystaly bílé soli.",
+			"Menší, obyčejné modré kameny vyplňují mezery a leží kolem okraje."
+		]
+	}
+}

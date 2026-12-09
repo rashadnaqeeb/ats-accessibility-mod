@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Zubatá runa v jasné limetkově zelené barvě, s jemnou zelenou září.",
+			"Její hlavní část je tlustý, hranatý kruh, otevřený vpravo dole, s malým samostatným kosočtvercem v mezeře a zakřiveným, špičatým hákem, který vystupuje z pravého horního rohu."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Nepravidelná, ostnatá runa v barvě nebeské modři, s modrou září.",
+			"Háčkovité hroty trčí na všechny strany a vpravo dole má hluboký, kulatý zářez."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Kruh hluboké kobaltově modré barvy s ostrými rohy, ve fialové záři.",
+			"Kruh se úplně neuzavírá: vpravo se k sobě natahují jeho dva dlouhé, špičaté konce."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Těžká, jasně červená runa ve tvaru U s tlustými, zubatými, špičatými rameny.",
+			"Dvě malé červené tečky se vznášejí nad sebou mezi rameny a samostatná zakřivená tříska leží vpravo dole."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Vysoká, jasně purpurová runa se dvěma dlouhými hroty směřujícími nahoru.",
+			"Dole se rozdvojuje na dva hroty, dlouhý vlevo a krátký vpravo, a mezi nimi je samostatná kudrlinka ve tvaru čárky."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Hranatý kruh bledé stříbrné barvy, nahoře otevřený, v sytě růžové záři.",
+			"Dole končí špičkou a jeho dva ostré konce se nahoře naklánějí k sobě."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Tlustá zlatá runa ve tvaru oblouku, s oranžovou září.",
+			"Levá strana oblouku je tenká a špičatá, pravá je široká a zakřivená a vlevo nahoře leží malý samostatný kus."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Ledově bílá runa s ostrými hroty, ve studené modré záři.",
+			"Dva dlouhé svislé sloupky se dole zužují do hrotů a příčka, která je nahoře spojuje, se uprostřed prohýbá a na každém konci stoupá do špičky."
+		]
+	}
+}

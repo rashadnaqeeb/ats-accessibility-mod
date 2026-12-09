@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Hlavu má mírně odvrácenou a vrhá chladný pohled stranou, se staženým obočím a pevně sevřenými rty."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Mračí se přímo před sebe, obočí má silně stažené dolů nad světle modrým levým okem a rty pootevřené k ostré řeči."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Hněvivě křičí, ústa má dokořán a levé oko jí zlostně hledí pod hlubokým zamračením."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Dívá se stranou se zaťatými a vyceněnými zuby a celý obličej má napjatý vztekem."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Nahlas se směje, levé oko má také zavřené a ústa otevřená v širokém, radostném úsměvu."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"Světle modré levé oko se na vás dívá klidně a žena má malý, vědoucí úsměv se zavřenými rty."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Usmívá se uvolněně a přátelsky, rty má trochu pootevřené."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Hlavu má natočenou na stranu a pohlíží stranou se slabým, tichým úsměvem a zvednutým obočím."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Nakloní hlavu a vřele se usmívá, levé oko má trochu přimhouřené."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Dívá se na vás zpod spuštěného levého víčka a má sebevědomý, spokojený úsměv."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"Září hrdostí, levé oko má také zavřené a úsměv široký, a kolem hlavy se jí třpytí malé zlaté hvězdy."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Čelo má svraštělé starostmi, levé víčko jí klesá a koutky úst směřují dolů."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Tváří se bolestně a omluvně, obočí má stažené nahoru a rty pootevřené."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Levé oko má dokořán pod vysoko zdviženým obočím a usmívá se radostným překvapením."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Zírá vyděšeně, levé oko má dokořán, obočí zdvižené a rty pootevřené."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Hlavu má natočenou a mírně skloněnou a dívá se dolů, vážně a hluboce zamyšlená."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Hlavu má natočenou a mírně skloněnou a levé oko má také zavřené, zatímco tiše přemýšlí."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Hlavu má natočenou a mírně skloněnou, ale dívá se vzhůru zpod zdviženého obočí, zamyšleně a trochu smutně."
+		]
+	},
+	"body": {
+		"text": [
+			"Žena v jasně červeném plášti, silná a vzpřímená, s lebkou šelmy jako brnění na pravém rameni.",
+			"Dlouhé vlnité vlasy má modrozelené, splývají jí přes ramena a zakrývají část obličeje.",
+			"Pod nimi se kolem jejího pravého oka, které je zavřené, táhnou drsné, červené, šupinaté jizvy.",
+			"Lebka na jejím rameni je obrovská a ocelově modrá, s kulatými černými důlky po očích a špičatým čenichem.",
+			"Mezi lebkou a krkem má silný límec z peří, na konci tmavě červený a u krku jasně oranžový.",
+			"Plášť visí zpod lebky až pod pas a zakrývá tu paži.",
+			"Na levé straně nosí přiléhavou tmavě modrou tuniku, hnědou kůži lemovanou zlatem a dlouhou hnědou rukavici a tato ruka je zvednutá vedle ní dlaní vzhůru."
+		]
+	}
+}

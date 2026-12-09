@@ -1,0 +1,372 @@
+{
+	"Marsh Infinite Node Grain 1": {
+		"text": [
+			"Jediné obří stéblo pšenice, tlusté jako kmen stromu, s jedním obrovským zrnem, které visí na jeho špičce.",
+			"Stéblo je zkroucené a rýhované, dole tmavě modrozelené, výš hnědé a nahoře světle slámově žluté, se zářivým jantarovým pruhem po jedné straně.",
+			"Směrem nahoru se zužuje a ohýbá se do háku.",
+			"Zrno je hladké a vejčitého tvaru, nahoře hnědé a dole zlatožluté. Kolem jeho horní poloviny visí potrhané listy slámové barvy.",
+			"Další takové zubaté listy, žluté a hnědé, rostou husté kolem spodní části stébla."
+		]
+	},
+	"Marsh Infinite Node Meat 1": {
+		"text": [
+			"Mrtvá mořská obluda ve tvaru velryby, která leží prohnutá do oblouku v kaluži slizu.",
+			"Její kůže je tmavě modrozelená, na hřbetě hladká a lesklá, kolem hlavy hluboce svraštělá.",
+			"Hlava je tupá a docela vpředu je obrovské oko, mléčně bílé a podlité krví, pod silným víčkem.",
+			"Pod okem visí dokořán otevřená tlama s krátkými, ostrými, zažloutlými zuby.",
+			"Za tlamou je malá ploutev a tělo se stáčí do oblouku k široké, tmavé ocasní ploutvi, která leží na zemi.",
+			"Světlý, vláknitý sliz pokrývá břicho a část hřbetu a rozlévá se po zemi v roztřepené vrstvě. Ze slizu i z hřbetu trčí tenké, holé, větvené výrůstky."
+		]
+	},
+	"Marsh Infinite Node Mushrooms 1": {
+		"text": [
+			"Obří šedá houba na křivém třemenu, se zářivou modrou spirálou na klobouku.",
+			"Klobouk je široká, těžká kupole z drsné šedé dužiny ve vrstvách a jasně modré pásy spirály se stáčejí kolem jeho středu.",
+			"Třeň je ohnutý do cikcaku. Od velmi tlusté paty se nakloní na jednu stranu, zalomí se zpět a pak se zvedá ke klobouku.",
+			"Malé modré houby, každá s jemnou modrou září kolem sebe, rostou z třeně na tenkých, stočených stopkách.",
+			"Kruh tlustých, zaoblených tyrkysových laloků se světlými skvrnami leží na zemi kolem paty."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Big 1": {
+		"text": [
+			"Obrovská, tlustá pijavice s ploutvemi jako u tuleně, která leží mrtvá na břiše.",
+			"Její kůže je modrozelená a lesklá, s hlubokými záhyby kolem těla a hnědými skvrnami na nafouklém hřbetě.",
+			"Dvě široké ploutve leží rozložené po stranách a zadní konec se dělí na dvojici špičatých ocasních ploutví.",
+			"Vpředu je tlustý, svraštělý krk, ohnutý na stranu, který směrem ke konci rudne jako syrové maso.",
+			"Na krku není hlava ani obličej. Končí kulatou, otevřenou tlamou lemovanou malými bílými tesáky."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Small 1": {
+		"text": [
+			"Velká, tlustá pijavice s ploutvemi jako u tuleně, která leží mrtvá s dlouhým krkem nataženým po zemi.",
+			"Tělo je hladký modrozelený hrb pokrytý jemnými vráskami, směrem k ocasu hnědavý a označený několika tmavými skvrnami.",
+			"Dvě široké ploutve leží po stranách a ocas tvoří dvojice špičatých ploutví.",
+			"Krk je tlustý a po celé délce hluboce přeložený a směrem ke konci rudne jako syrové maso.",
+			"Nemá obličej, jen kulatou, otevřenou tlamu s kruhem ostrých malých zubů uvnitř."
+		]
+	},
+	"Marsh Node Insect Nest - Big 1": {
+		"text": [
+			"Obří lusk na hromadě hnědého bahna, nahoře rozevřený do tří tlustých, špičatých skořepin.",
+			"Skořepiny stojí svisle v kruhu, s hlubokými mezerami mezi sebou.",
+			"Zvenku jsou pruhované oranžově, krémově a fialově, s malými tmavými otvory a kulatými, světlými hrbolky. Zevnitř jsou tmavě červené a masité.",
+			"Buclaté, lesklé žluté larvy vyplňují dno lusku a další leží v řadách na zemi kolem paty hromady.",
+			"Z bahna trčí dlouhé, rovné, světle zelené trny."
+		]
+	},
+	"Marsh Node Insect Nest - Small 1": {
+		"text": [
+			"Velký lusk zasazený do hroudy hnědého bahna, nahoře rozevřený do tří tlustých, špičatých skořepin.",
+			"Skořepiny stojí svisle v kruhu, s hlubokými mezerami mezi sebou.",
+			"Zvenku jsou pruhované oranžově, krémově a fialově, s malými tmavými otvory a kulatými, světlými hrbolky. Zevnitř jsou tmavě červené a masité.",
+			"Na dně lusku leží malá hromádka buclatých, lesklých žlutých larev."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Rozlehlá skupina asi dvaceti hub s oranžovými klobouky, velkých i malých, které rostou těsně u sebe.",
+			"Klobouky jsou lesklé, s vlnitými kruhy jasně oranžové a tmavě červenohnědé barvy, a každý má potrhaný bílý okraj.",
+			"Některé klobouky jsou široké, nízké kupole a jiné se zvedají do ohnuté špičky.",
+			"Třeně jsou tlusté, rýhované a šedobílé, se zelenými skvrnami, a mnohé z nich se naklánějí ven."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Skupina asi deseti tlustých hub s lesklými oranžovými klobouky.",
+			"Kolem klobouků probíhají vlnité kruhy tmavě červenohnědé barvy, nahoře jsou klobouky jednolitě oranžové a mají potrhaný bílý okraj.",
+			"Některé klobouky jsou široké, nízké kupole. Ostatní jsou vysoké a špičaté a naklánějí se různými směry.",
+			"Třeně jsou rýhované a světle šedé se zelenými skvrnami a dole se rozšiřují."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Big 1": {
+		"text": [
+			"Nízké, kulaté hnízdo z tmavého bahna, naplněné desítkami malých vajec.",
+			"Vejce stojí na špičce, těsně nacpaná k sobě, v jemných odstínech růžové, krémové a modrošedé.",
+			"Kolem nich se táhne hrbolatý okraj z hnědé hlíny.",
+			"Za okrajem se bahno rozlévá naplocho, s oblázky v něm a potrhaným okrajem.",
+			"Není tu žádný had."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Small 1": {
+		"text": [
+			"Nízké, kulaté hnízdo z tmavého bahna, s hromadou asi tuctu velkých vajec uprostřed.",
+			"Vejce jsou hladká a oválná, světle růžová a modrošedá, a největší stojí nad ostatními zpříma.",
+			"Kolem nich se táhne hrbolatý okraj z hnědé hlíny.",
+			"Za okrajem se bahno rozlévá naplocho, se šedými oblázky v něm a potrhaným okrajem.",
+			"Není tu žádný had."
+		]
+	},
+	"Marsh Node Stone Deposit - Big 1": {
+		"text": [
+			"Velká skupina tmavě šedých skal, zčásti porostlých zelenými rostlinami.",
+			"Největší je hrbolatý balvan se zaobleným vrcholem, s jasně zeleným mechem a listy na vrcholu a po jedné straně dolů.",
+			"Několik vysokých, špičatých kamenů stojí těsně kolem něj a nejvyšší je vyšší než balvan.",
+			"Vedle nich je nižší, plošší skála s košatými modrozelenými listy nahoře a kolem její paty leží malé, hladké kameny."
+		]
+	},
+	"Marsh Node Stone Deposit - Small 1": {
+		"text": [
+			"Velký, drsný balvan se zelenými rostlinami, které rostou přes jeho vrchol.",
+			"Jasně zelený mech a drobné listy pokrývají vrchol a visí dolů po zadní straně a po stranách vyčnívají větvičky tmavších listů.",
+			"Holá skála pod nimi je tmavě šedá, s hlubokými rýhami.",
+			"Dva vysoké, špičaté kameny se o něj opírají, jeden z každé strany, a kolem paty leží menší, ploché kameny."
+		]
+	},
+	"Moor Node Herbs - Big 1": {
+		"text": [
+			"Hustý porost obřích zvonků, jejichž velké květy všechny visí dolů.",
+			"Každý květ je sytě fialovomodrý zvonek, kolem horní části světlejší, se špičatými okvětními plátky, které se dole ohýbají ven, a s malým zeleným límcem tam, kde se spojuje se stonkem.",
+			"Stonky jsou velmi tlusté, dole tmavě zelené a tam, kde se nahoře ohýbají, jasně zelené, a některé se větví, aby nesly dva květy.",
+			"Široké, špičaté zelené listy rostou ze stonků a vyplňují prostor pod květy."
+		]
+	},
+	"Moor Node Herbs - Small 1": {
+		"text": [
+			"Několik obřích zvonků na tlustých zelených stoncích, jejichž velké květy visí dolů.",
+			"Stonky se zvedají přímo vzhůru, některé se dělí na dvě a každý se nahoře ohýbá do hladkého háku.",
+			"Z každého háku visí jeden velký květ ve tvaru zvonku, tmavě modrý a fialový, se zeleným límcem nahoře a dlouhými konci plátků, které se ohýbají ven.",
+			"Z každého stonku roste několik širokých žilnatých listů, některé špičaté a jiné skoro kulaté."
+		]
+	},
+	"Moor Node Reed Deposit - Big 1": {
+		"text": [
+			"Velký, hustý porost orobince, vysokého rákosu s dlouhými hnědými palicemi.",
+			"Palice jsou tlusté, zaoblené a sametové a z konce každé z nich se stáčí dlouhý, tenký chomáček.",
+			"Je jich desítky a naklánějí se na všechny strany na tmavě modrozelených stéblech.",
+			"Dlouhé, ploché listy rostou nízko mezi stébly, některé šedozelené a jiné jasně žluté."
+		]
+	},
+	"Moor Node Reed Deposit - Small 1": {
+		"text": [
+			"Několik trsů orobince, vysokého rákosu s dlouhými hnědými palicemi.",
+			"Palice jsou tlusté a zaoblené a každá se zužuje do dlouhé, tenké špičky.",
+			"Naklánějí se ven v každém úhlu na hladkých, tmavě modrozelených stéblech, která dole rostou těsně u sebe.",
+			"Dlouhé, ploché listy se kolem nich ohýbají ven, většinou matně zelené, s několika zlatožlutými."
+		]
+	},
+	"Moor Node Swamp Wheat - Big 1": {
+		"text": [
+			"Hustý, neupravený porost rostlin slámové barvy se širokými, zubatými listy.",
+			"Rostou v hustých trsech vedle sebe a nejvyšší trsy jsou uprostřed.",
+			"V každém trsu se od kořene rozbíhají dlouhé listy s pilovitými okraji a ohýbají se.",
+			"Listy jsou dole tmavě hnědé a na špičkách světle zlaté.",
+			"Mezi nimi trčí na všechny strany tenké, tuhé zlaté klasy."
+		]
+	},
+	"Moor Node Swamp Wheat - Small 1": {
+		"text": [
+			"Několik hustých trsů divokého obilí, barvy suché slámy.",
+			"Dlouhé, široké listy s pilovitými okraji rostou ze země a ohýbají se ven.",
+			"Dole jsou tmavě hnědé a směrem ke špičkám světle zlaté.",
+			"Mezi nimi trčí do všech stran tenké, tuhé zlaté klasy."
+		]
+	},
+	"Universal Node Clay Deposit - Big 1": {
+		"text": [
+			"Čtyři velké hromady oranžového jílu těsně u sebe.",
+			"Tři z nich jsou vysoké a jedna nízká. Jsou hladké a zaoblené, s rýhami a záhyby, a hřebeny se jemně žlutě lesknou.",
+			"Barva tmavne do hněda na jejich bocích a do tmavě šedé u země.",
+			"Kolem okrajů leží malé modrošedé kameny."
+		]
+	},
+	"Universal Node Clay Deposit - Small 1": {
+		"text": [
+			"Jediná velká hromada oranžového jílu, kolem které leží modrošedé skály.",
+			"Hromada je na jednom konci vysoká a kulatá a na druhém se svažuje dolů, s jemnými záhyby a důlky všude po povrchu.",
+			"Nahoře je jasně oranžová, pak červenohnědá a dole šedá.",
+			"Skály kolem ní jsou jednoduché, s drsnými okraji a tmavšími žilkami."
+		]
+	},
+	"Universal Node Dewberries - Big 1": {
+		"text": [
+			"Pět kulatých, olistěných keřů, které rostou těsně u sebe, celé pokryté červenými bobulemi.",
+			"Každý keř je tlustá zelená kupole z listů v překrývajících se vrstvách, nahoře světle zelená a ve stínu tmavě modrozelená.",
+			"Bobule jsou jasně červené, lesklé a velmi velké a visí po celých keřích ve svazcích po třech nebo čtyřech.",
+			"Mezi listy trčí několik holých šedých větviček a na nich jsou další bobule."
+		]
+	},
+	"Universal Node Dewberries - Small 1": {
+		"text": [
+			"Jediný kulatý, olistěný keř, celý pokrytý lesklými červenými bobulemi.",
+			"Jeho listy visí ve třech potrhaných vrstvách, nahoře světle zelené a směrem dolů tmavě modrozelené.",
+			"Bobule jsou velmi velké a dokonale kulaté a rostou ve svazcích po dvou, třech nebo čtyřech.",
+			"Po stranách trčí několik ohnutých šedých větviček a dole je vidět krátký kus kmene."
+		]
+	},
+	"Universal Node Leather - Big 1": {
+		"text": [
+			"Prázdná kůže obrovského hmyzu, která stojí na šesti dlouhých, tenkých nohou.",
+			"Tělo je hrbatá, dutá schránka, zvednutá nad zem a pokrytá destičkami barvy kosti s tmavě hnědými čarami mezi nimi.",
+			"Vzadu je rozpůlená na dvě tuhé chlopně, které jsou široce rozevřené, a uvnitř je černá.",
+			"Vpředu visí dolů malá hlava s tenkým rypákem mezi dvěma dlouhými, zahnutými tykadly.",
+			"Nohy jsou zelené a hnědé. Hned pod tělem se ostře ohýbají a pak jdou dolů k dlouhým, tenkým chodidlům, která leží naplocho na zemi."
+		]
+	},
+	"Universal Node Leather - Big 2": {
+		"text": [
+			"Prázdná kůže obrovského hmyzu, který se vzpíná na šesti dlouhých, tenkých nohou.",
+			"Tělo je prudce nakloněné, s hlavou nahoře a zadečkem visícím nízko.",
+			"Z hlavy vybíhají vzhůru dvě dlouhá, zahnutá tykadla.",
+			"Hřbet je pokrytý destičkami barvy kosti, s modrozeleným nádechem, s tmavě hnědými čarami mezi nimi.",
+			"Na nízkém konci je schránka rozpůlená na dvě dlouhé chlopně a uvnitř je černá.",
+			"Nohy jsou zelené a hrbolaté, s dlouhými, tenkými chodidly nataženými po zemi."
+		]
+	},
+	"Universal Node Leather - Big 3": {
+		"text": [
+			"Prázdná kůže obrovského hmyzu, který se krčí na šesti dlouhých, ohnutých nohou.",
+			"Nohy jsou tenké a zelenohnědé. Kolena jsou ve výši hřbetu, na jedné straně výš než na druhé.",
+			"Tělo visí mezi nimi, dutá schránka pokrytá destičkami barvy kosti s tmavě hnědými čarami mezi nimi.",
+			"Vzadu je rozpůlená na dvě tlusté, zakřivené chlopně a uvnitř je černá.",
+			"Vpředu je malá hlava sklopená k zemi, s tenkým rypákem a dvěma světlými, zahnutými tykadly, která z ní visí."
+		]
+	},
+	"Universal Node Leather - Small 1": {
+		"text": [
+			"Prázdná kůže velkého hmyzu, který se krčí na šesti dlouhých, ohnutých nohou.",
+			"Nohy jsou tenké a zelenohnědé. Kolena jsou ve výši hřbetu, na jedné straně výš než na druhé.",
+			"Tělo visí mezi nimi, dutá schránka pokrytá destičkami barvy kosti s tmavě hnědými čarami mezi nimi.",
+			"Vzadu je rozpůlená na dvě tlusté, zakřivené chlopně a uvnitř je černá.",
+			"Vpředu je malá hlava sklopená k zemi, s tenkým rypákem a dvěma světlými, zahnutými tykadly, která z ní visí."
+		]
+	},
+	"Universal Node Leather - Small 2": {
+		"text": [
+			"Prázdná kůže velkého hmyzu stojí na šesti dlouhých, tenkých nohou.",
+			"Tělo je hrbatá, dutá schránka, zvednutá nad zem a pokrytá destičkami barvy kosti s tmavě hnědými čarami mezi nimi.",
+			"Vzadu je rozpůlená na dvě tuhé chlopně, které jsou široce rozevřené, a uvnitř je černá.",
+			"Vpředu visí dolů malá hlava s tenkým rypákem mezi dvěma dlouhými, zahnutými tykadly.",
+			"Nohy jsou zelené a hnědé. Hned pod tělem se ostře ohýbají a pak jdou dolů k dlouhým, tenkým chodidlům, která leží naplocho na zemi."
+		]
+	},
+	"Universal Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Velká skupina bílých hub s lesklými černými skvrnami po celých kloboucích.",
+			"Skvrny jsou kulaté a vypadají mokře a mezi nimi vedou tenké linky rezavě oranžové barvy.",
+			"Jsou nejhustší u vrcholu každého klobouku, kolem malé bílé hvězdy, a okraje jsou pruhované šedě.",
+			"Některé klobouky jsou hladké kupole a jiné jsou špičaté.",
+			"Třeně jsou tlusté, rýhované a šedé, se zelenými skvrnami, a stojí těsně u sebe."
+		]
+	},
+	"Universal Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Malá skupina bílých hub s lesklými černými skvrnami na vrcholu každého klobouku.",
+			"Mezi skvrnami vedou rezavě oranžové linky a bílá barva přechází na okraji do tmavě šedých pruhů.",
+			"Uprostřed stojí jedna široká houba se zaobleným vrcholem. Ty kolem ní jsou většinou menší a mnohé z nich jsou špičaté a naklánějí se od ní pryč.",
+			"Třeně jsou rýhované a šedé, dole tlusté a zeleně zbarvené."
+		]
+	},
+	"Universal Node Root Deposit - Big 1": {
+		"text": [
+			"Velký změtený shluk tlustých, světlých kořínků, které vystupují ze země ve smyčkách.",
+			"Největší kořínek, velmi tlustý, se uprostřed klene vzhůru a menší se kolem něj kroutí.",
+			"Z nich roste mnoho tenkých, stočených výhonků, z nichž se každý zužuje do ostré špičky.",
+			"Slupka je hladká a krémově béžová, s hnědými pruhy a jasně zelenými skvrnami u půdy, a několik konců kořínků je tmavě zelených nebo rezavě červených."
+		]
+	},
+	"Universal Node Root Deposit - Small 1": {
+		"text": [
+			"Malý, kompaktní shluk tlustých, nažloutlých kořínků na zemi.",
+			"Jeden velký kořínek se uprostřed klene vzhůru a ostatní se kolem něj stáčejí v těsných smyčkách.",
+			"Tenké výhonky z nich rostou všude, zakřivené a ostře zašpičatělé.",
+			"Kořínky jsou pískově hnědé se skvrnami jasně zelené barvy a jejich konce jsou tmavě zelené nebo červenohnědé."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Big 1": {
+		"text": [
+			"Tři modrozelené balvany, na nichž leží kostry ostnitých ryb.",
+			"Skály jsou protkané pruhy tmavě šedé a matně žluté barvy.",
+			"Na každém ze dvou největších leží hrbolatá šedá páteř s krátkými žebry a řadou dlouhých, vzpřímených ostnů. Na jednom konci je hladká lebka s prázdnými očnicemi a otevřenými ústy ve tvaru zobáku.",
+			"Na nejmenší skále je jen kus páteře a další kosti a volná lebka leží na zemi mezi skalami."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Small 1": {
+		"text": [
+			"Velká modrozelená skála, na jejímž vrcholu leží kostra ostnité ryby.",
+			"Páteř je tlustá a šedá, s krátkými, hrbolatými žebry po obou stranách a řadou vysokých, tenkých ostnů, které z ní vyčnívají vzhůru.",
+			"Na jednom konci visí přes okraj skály hladká, světlá lebka s prázdnými očnicemi a dokořán otevřenými ústy ve tvaru zobáku.",
+			"Skála má tmavé trhliny a skvrny rezavě žluté barvy."
+		]
+	},
+	"Universal Node Stone Deposit - Big 1": {
+		"text": [
+			"Velká skupina holých modrošedých skal, některých zaoblených a jiných špičatých.",
+			"Uprostřed je obrovský, hrbolatý balvan, nahoře zaoblený a hluboce rýhovaný, a vedle něj nízká skála s plochým vrcholem.",
+			"Několik vysokých, špičatých kamenů stojí vzpřímeně těsně kolem nich a nejvyšší je vyšší než balvan.",
+			"Menší, hladší skály s tmavými žilkami a slabými žlutými skvrnami leží kolem paty."
+		]
+	},
+	"Universal Node Stone Deposit - Small - Petrified Necropolis 1": {
+		"text": [
+			"Velký, holý balvan z tmavě modrošedého kamene, vedle něj dva vysoké, špičaté kameny.",
+			"Balvan je na jednom konci hrbolatý a na druhém se hladce svažuje dolů, s několika rezavými skvrnami.",
+			"Jeden ze špičatých kamenů stojí vzpřímeně a druhý se opírá o bok balvanu.",
+			"Menší, zaoblené kameny s tmavými žilkami a matně žlutými skvrnami leží kolem paty."
+		]
+	},
+	"Universal Node Stormbird Nest - Big 1": {
+		"text": [
+			"Široké, hluboké, kulaté hnízdo, pevně spletené z olivově zelených větviček a plné vajec.",
+			"Je tam asi tucet vajec, velká stojí zpříma a malá jsou zasazená mezi nimi.",
+			"Jsou modrá, modrozelená a jemně zelená, s tmavšími a světlejšími skvrnami.",
+			"Z boků a přes okraj trčí tlusté, křivé tyče a pod hnízdem leží naplocho na zemi holé šedé větve. Není tu žádný pták."
+		]
+	},
+	"Universal Node Stormbird Nest - Small 1": {
+		"text": [
+			"Kulaté hnízdo, pevně spletené z olivově zelených větviček, s několika velkými vejci.",
+			"Vejce stojí zpříma a největší se zvedají hodně nad okraj. Některá jsou modrá a jiná jemně zelená, všechna s tmavšími a světlejšími skvrnami.",
+			"Z boků trčí pod všemi úhly tlusté, křivé tyče.",
+			"Pod hnízdem leží naplocho na zemi tenké, holé šedé větve. Není tu žádný pták."
+		]
+	},
+	"Wood Node Flax - Big 1": {
+		"text": [
+			"Hustý porost vysokých rostlin s jemně modrými květy.",
+			"Květy rostou v kulatých svazcích na vrcholech stonků. Každý má pět širokých, šedomodrých okvětních plátků, ke středu tmavších, kolem malé žlutozelené tečky.",
+			"Stonky jsou tmavě zelené a pevné a těsně pod květy se větví.",
+			"Mezi nimi rostou dlouhé, úzké, jasně zelené listy."
+		]
+	},
+	"Wood Node Flax - Small 1": {
+		"text": [
+			"Několik vysokých rostlin, z nichž každá má nahoře svazek modrých květů.",
+			"Květy jsou dokořán otevřené, s pěti zaoblenými, šedomodrými okvětními plátky, které kolem jasně žlutozelené tečky tmavnou do tmavě modré.",
+			"Stonky jsou tmavě zelené a tlusté a pod květy se větví.",
+			"Kolem nich rostou dlouhé, hladké, jasně zelené listy, některé rovné a jiné ohnuté ven."
+		]
+	},
+	"Wood Node Moss Broccoli - Big 1": {
+		"text": [
+			"Porost pěti rostlin brokolice, z nichž každá má tvar malého stromu.",
+			"Nahoře je shluk kulatých, tmavě zelených hlavic se svraštělým povrchem, těsně nacpaných k sobě.",
+			"Pod ním se krátký béžový stonek dělí na tlusté větve, které hlavice drží nahoře.",
+			"Velké listy se zaoblenými konci se rozprostírají v kruhu kolem spodní části každého stonku, uprostřed tmavě modrozelené a na okrajích jasně zelené."
+		]
+	},
+	"Wood Node Moss Broccoli - Small 1": {
+		"text": [
+			"Tři tlusté rostliny brokolice, které rostou těsně u sebe a z nichž každá má tvar malého stromu.",
+			"Každá má krátký, světle hnědý stonek, který se větví pod shlukem kulatých, tmavě zelených hlavic se svraštělým povrchem.",
+			"Jedna rostlina je vyšší než ostatní dvě.",
+			"Široké listy se světle zelenými okraji se rozprostírají kolem spodní části stonků, některé skoro tak široké jako shluky nad nimi."
+		]
+	},
+	"Wood Node Snail Broodmother - Big 1": {
+		"text": [
+			"Obří ulita šneka, která sedí na široké základně ve tvaru hvězdy z modrého masa.",
+			"Ulita je vysoká a klenutá, s pruhy krémové, šedozelené a matně žluté barvy a se spirálou na každé straně.",
+			"Z jejího vrcholu a zadní strany vyčnívá několik krátkých, hranatých otvorů, uvnitř černých.",
+			"Maso pod ní je vlastní tělo šneka, svraštělé, lesklé a tyrkysové. Rozprostírá se všude kolem v tlustých výběžcích s tmavě červenými konci.",
+			"Z masa kolem ulity trčí dlouhé, světlé trny. Nikde není vidět hlava."
+		]
+	},
+	"Wood Node Snail Broodmother - Small 1": {
+		"text": [
+			"Velká ulita šneka, která sedí na široké základně ve tvaru hvězdy z modrého masa.",
+			"Ulita je vysoká, klenutá a uzavřená, světle zelená, krémová a matně žlutá.",
+			"Přes vrch vede široký žebrovaný pruh a na každé straně je spirála a vedle ní několik prohlubní.",
+			"Maso pod ní je vlastní tělo šneka, svraštělé, lesklé a tyrkysové. Rozprostírá se všude kolem v tlustých výběžcích s rezavě červenými konci. Nikde není vidět hlava."
+		]
+	}
+}

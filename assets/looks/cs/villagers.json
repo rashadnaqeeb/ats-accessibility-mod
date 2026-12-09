@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Vysoká, štíhlá netopýřice, která stojí na dvou nohou, oblečená v tmavě modré, s křídly místo paží a druhým párem paží z mosazi.",
+			"Z její kapuce vyčnívají dvě krátké, špičaté uši a kapuce má světle modrý lem.",
+			"Uvnitř kapuce jsou dvě červené oči, špičatý kus stříbra na čele a šedá kovová maska se dvěma dlouhými tesáky, která zakrývá nos a ústa.",
+			"Má holá ramena a právě tam začínají křídla: dlouhé šedé paže se zahnutými drápy a tmavě červenou kůží nataženou mezi kostmi prstů.",
+			"Kolem pasu má připevněnou mosaznou desku s kulatou červenou čočkou, která uprostřed svítí.",
+			"Mosazné paže jsou připevněny po stranách desky a mají tlusté, hranaté manžety a zahnuté kleště místo rukou.",
+			"Kalhoty má modré a její vysoké černé boty končí drápy."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Hubený netopýr, který stojí na dvou nohou, s dlouhými křídly místo paží a druhým párem paží z mosazi.",
+			"Nosí červenou kapuci, která se rozšiřuje do krátké pelerínky s matným zlatým lemem, a skrz její horní část vyčnívají dvě vysoké, úzké šedé uši.",
+			"Uvnitř kapuce mu obličej zakrývá šedá kovová maska s otvory na dýchání a dvěma dlouhými bílými tesáky.",
+			"Křídla vycházejí zpod pelerínky: dlouhé, světle šedé paže s břidlicově modrými drápy a tmavě červenou kůží nataženou mezi kostmi prstů.",
+			"Mosazná deska mu zakrývá přední část těla, s kulatou červenou čočkou, která uprostřed svítí.",
+			"Mosazné paže jsou připevněny po stranách desky a mají tlusté, hranaté manžety a zahnuté kleště místo rukou.",
+			"Kalhoty má hnědé a jeho tmavé boty končí drápy."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Nízká, zavalitá bobřice, která stojí na dvou nohou, v jasně zelené kapuci.",
+			"Její kulatý, chlupatý obličej je na tvářích zlatooranžový a kolem očí a nad ústy bílý.",
+			"Má hnědé oči s tmavými řasami, úzký modrošedý nos a malá ústa s koutky staženými dolů.",
+			"Kapuce se rozšiřuje do krátké, roztřepené pelerínky přes ramena a pod ní jsou zelené rukávy a dlouhé hnědé rukavice.",
+			"Nosí prošívanou modrou halenu a přes břicho hnědý kožený korzet šněrovaný vpředu.",
+			"Pod tím jsou široký pásek se stříbrnou přezkou, hnědé kožené kalhoty a zablácené šedé boty.",
+			"Zezadu od pásku visí dlouhá zelená sukně, vepředu rozevřená, a pod jejím lemem vyčnívá široký, plochý šedý ocas se vzorem šupin."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Nízký, velmi široký starý bobr, který stojí na dvou nohou, v dlouhém zeleném plášti s hlubokou kapucí.",
+			"Obličej má pokrytý oranžovohnědou srstí, s malýma očima, lesklým modrošedým nosem a zamračeným výrazem.",
+			"Má hustý bílý knír a dlouhý krémový plnovous, který se pod hrudí zužuje do špičky.",
+			"Plášť visí rozevřený přes tmavě hnědou košili a hnědý kožený pás ho drží v pase.",
+			"Jeho rukávy jsou sešity hrubými stehy a těžké kožené rukavice mu zakrývají ruce a předloktí.",
+			"Nohy má krátké a tlusté, v černých kalhotách a velkých hnědých botách s kulatými špičkami.",
+			"Zpod zadní části pláště vyčnívá široký, plochý šedý ocas."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Štíhlá liška, která stojí na dvou nohou, oblečená v zeleném, s dlouhými, zahnutými trny vyrůstajícími z předloktí a lýtek.",
+			"Její obličej je nahoře oranžový a dole bílý, se šikmýma, zářícíma, světle modrýma očima a modrou skvrnou pod každým z nich.",
+			"Její zelenomodré uši jsou dlouhé, tuhé a špičaté dozadu.",
+			"Vlasy má z velkých oranžových listů s bílými konci, ve vrstvách až po lopatky.",
+			"Nosí krátký zelený živůtek se vzorem listů, který nechává její červenohnědý pas odhalený, a plát na pravém rameni.",
+			"Pod pásem má hnědé bederní pláty a přiléhavé zelené legíny.",
+			"Paže má pokryté světlou, huňatou srstí, která se k rukám ztmavuje do černa, a bosé nohy má černé.",
+			"Za ní až k zemi visí hustý oranžový ocas se zelenými hroty šípů uprostřed a bílou špičkou."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Hubený lišák, který stojí na dvou nohou, oblečený v zelenomodrém a měděném brnění, s dlouhými, zahnutými trny vyrůstajícími z předloktí a lýtek.",
+			"Jeho obličej je nahoře oranžový a dole bílý, s modročerným nosem a šikmýma, zářícíma, světle modrýma očima.",
+			"Jeho zelenomodré uši jsou dlouhé, tuhé a špičaté dozadu a pod nimi mu z krku vyrůstají dva ohnuté šedé rohy.",
+			"Ramena mu zakrývají široké, špičaté pláty, zpod pravého visí zelenomodrá pera, a jeho zelenomodrý náprsník má vzor listů.",
+			"Nosí volné zelenomodré a hnědé kalhoty, stažené u kolen.",
+			"Paže má pokryté bílou srstí, která se k rukám ztmavuje do černa, a holeně má rezavě červené, nad bosýma černýma nohama.",
+			"Za ním až k zemi visí dlouhý oranžový ocas se zelenomodrými hroty šípů uprostřed a bílou špičkou."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Statná žába se širokými boky, která stojí na dvou nohou, s ostrým červeným rohem nad každým okem, v krátkých, světle modrých šatech.",
+			"Hlava je hladká a zelená, se širokými, světlými ústy mírně staženými dolů a červenýma očima s těžkými víčky a černými okraji.",
+			"Rohy jsou tenké a zakřivují se nahoru a ven.",
+			"Na tvářích má drobné žluté skvrnky a po zadní straně hlavy jí vedou červené pruhy.",
+			"Šaty nemají rukávy.",
+			"Mají široký zlatý límec, který se vpředu zužuje do špičky, a zlatý pásek s kulatou sponou ve tvaru listu leknínu.",
+			"Zlaté a hnědé pásky obepínají její nadloktí, zápěstí a kotníky.",
+			"Předloktí má tlustá a silná, s velkýma modrýma rukama, a svalnaté nohy matně zelené, s dlouhými, plochými, bosýma chodidly."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Obrovská, těžká žába, která stojí na dvou nohou, s rohem nad každým okem, velkým kulatým břichem a velmi svalnatými pažemi.",
+			"Hlava je široká a plochá, bez krku, a široká ústa se stahují dolů nad dvojitou bradou.",
+			"Oči má jasně červené, rohy tlusté a zelené s modročernými špičkami a na každé straně hlavy je světlý kotouč místo ucha.",
+			"Záda a paže má jasně zelené a hruď a břicho holé, světlé a hladké.",
+			"Nosí jen krátkou, skládanou bílou sukni s tmavě červenými cípy lemovanými zlatem, šněrované tmavě červené chrániče na předloktích a tmavě červené obvazy kolem holení.",
+			"Jeho velké ruce jsou modré, s tlustými, tupými prsty.",
+			"Bosá chodidla má modrozelená, dlouhá a plochá, u prstů široká."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Vysoká, štíhlá žena s modrou kůží, pernatýma rukama a dlouhýma, tenkýma nohama ptáka, v bílé kapuci a plášti.",
+			"Kapuce jí vyčnívá nad čelem do dlouhého hrotu ve tvaru zobáku, s malým modrým chocholem nahoře a zlatou podšívkou.",
+			"Uvnitř bílé vlasy rámují jemný lidský obličej s tmavým, obloukovitým obočím, jantarovýma očima a malými tmavými ústy.",
+			"Nosí přiléhavý fialový živůtek se zlatým lemem a tmavě fialové legíny se zlatými pásky.",
+			"Bílý plášť je vpředu rozevřený a za ní se rozšiřuje.",
+			"Bílá pera jí pokrývají paže až po modré ruce.",
+			"Delší pera visí zpoza rukou až pod kolena, na koncích břidlicově modrá.",
+			"Pod legínami má nohy černé a velmi tenké, s velkými šedomodrými ptačími chodidly."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Vysoký, hubený muž s modrou kůží, pernatýma rukama a nohama ptáka, v bílé kapuci a fraku.",
+			"Kapuce mu vyčnívá nad čelem do dlouhého hrotu ve tvaru zobáku, s malým modrým chocholem nahoře.",
+			"Uvnitř je hubený lidský obličej s tmavým obočím, propadlýma červenohnědýma očima a nesmějícími se ústy a po každé straně visí dlouhý pramen bílých vlasů.",
+			"Světlý frak má tmavé klopy zdobené zlatem a je rozevřený přes červenou vestu.",
+			"Husté bílé peří mu pokrývá paže až po červenohnědé ruce.",
+			"Delší pera visí zpoza rukou až pod kolena, bílá přecházející do břidlicově modré.",
+			"Jeho modrofialové kalhoty jsou stažené pod kolenem.",
+			"Odtud dolů jsou jeho nohy černé a velmi tenké, s velkými modrošedými ptačími chodidly."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Mladá žena v dlouhém žlutém plášti s dřevěnou skořepinou na zádech, která je skoro stejně vysoká jako ona.",
+			"Skořepina má tvar poloviny vejce, špičkou nahoře a dutou stranou k ní.",
+			"Je vyrobena z ošlehaných prken a křížících se dřevěných pásků.",
+			"Její horní část sahá dopředu nad hlavu a boky se kolem ní zakřivují, takže zezadu je vidět jen lem pláště a boty.",
+			"Pod žlutou kapucí jí tmavá ofina padá přes bledý, úzký obličej s hnědýma očima a špičatou bradou.",
+			"Tmavá kůže pokrývá velkou část pláště: vestu s cvočky na hrudi, korzet s ocelovými sponami, tlustý hnědý pásek a pruhy po stranách sukně.",
+			"Rukávy končí širokými manžetami a lem je zablácený.",
+			"Rukavice a boty má černé."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Pevně stavěný muž v dlouhém žlutém plášti do deště s obrovskou dřevěnou skořepinou připevněnou na zádech.",
+			"Skořepina má tvar poloviny vejce, špičkou nahoře a dutou stranou k němu.",
+			"Její horní část sahá dopředu nad jeho hlavu, boky se kolem něj zakřivují a skořepina sahá téměř k jeho botám.",
+			"Vnější strana je vyrobena z ošlehaných prken a křížících se dřevěných pásků, takže zezadu je téměř úplně skrytý.",
+			"Pod žlutou kapucí je bledý, hubený, unavený obličej se staženým hnědým obočím, šedým strništěm a ústy staženými dolů.",
+			"Tmavé popruhy skořepiny vedou přes krátkou, zapínanou pelerínku pláště.",
+			"Plášť má hrubé stehy na rukávech, široké manžety, červenohnědý pásek a zablácený lem.",
+			"Nosí hnědé rukavice a šedé gumové boty."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Statná ještěrka, která stojí na dvou nohou, v širokém, mělkém slaměném klobouku s ocelovým hrotem.",
+			"Má hladký světle hnědý čenich, světlou dolní čelist a zlaté oči.",
+			"Zpod klobouku jí po zádech spadají dlouhé, rovné červené vlasy.",
+			"Nosí krátkou černou bundu lemovanou bílou kožešinou přes jasně červený živůtek, který je v pase šněrovaný.",
+			"Její legíny jsou vpředu červené a po stranách tmavé, lemované stejnou bílou kožešinou.",
+			"Ruce má tmavé a její vysoké tmavé boty mají přes špičky světlý plát.",
+			"Za ní se dolů, skoro až k zemi, ohýbá tlustý světle hnědý ocas."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Podsaditý ještěr, který stojí na dvou nohou, v širokém slaměném klobouku, se shrbenými zády a pokrčenými koleny.",
+			"Klobouk je široký, mělký kužel s ocelovým hrotem a sedí tak nízko, že mu skrývá oči.",
+			"Pod okrajem je těžký, tupý čenich, nahoře oranžovohnědý a dole krémový, s dlouhými, vlnitými, zavřenými ústy.",
+			"Kolem tlustého krku mu stojí rozcuchaná červenohnědá srst a visí mu po zádech až do potrhané špičky.",
+			"Nosí tmavou modrofialovou tuniku, přes hruď přeloženou a hnědě opásanou, se zubatými hroty na ramenou a krátkými světle hnědými rukávy.",
+			"Šedé obvazy má omotané kolem předloktí a rukou.",
+			"Volné kalhoty má zasunuté do vysokých černých bot.",
+			"Za ním visí dlouhý, tlustý ocas, od jednoho konce k druhému omotaný šedými obvazy."
+		]
+	}
+}

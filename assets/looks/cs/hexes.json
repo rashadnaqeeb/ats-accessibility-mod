@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Hořčicově žlutá a olivová nížina, protkaná tyrkysovými a tmavě zelenými pruhy.",
+			"Země je nízká a mírně zvrásněná, s tmavšími tyrkysovými hřebeny a několika malými, špičatými tyrkysovými vrcholky mezi žlutou.",
+			"Na některých místech se tyrkysová shromažďuje v jedné skvrně poblíž středu a na jiných je rozptýlená v pruzích přes žlutou.",
+			"Mnoho úseků protíná jasně modrá řeka, která se větví do tenkých ramen."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Hromada holé, světle šedé skály.",
+			"Skála je rozlámaná na hrubé, hranaté bloky, stříbrošedé, s bílým světlem na vrcholech a slabým modrým nádechem.",
+			"Mezi bloky vedou hluboké černé trhliny a v některých trhlinách je trochu tmavě zelené.",
+			"Na některých místech leží bloky v dlouhých, zvrásněných řadách a na jiných se do skály noří kulatá, tmavá prohlubeň."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Vysoká, tmavá sopka se světlou kamennou pevností na kulaté terase v polovině jejího svahu.",
+			"Kráter nahoře je plný zářící oranžovočervené lávy a pruhy téže červené stékají po svazích, mezi záhyby černé, šedé a modrozelené skály.",
+			"Z kráteru stoupá sloup černého kouře s oranžovými jiskrami.",
+			"Terasa vyčnívá ze svahu hory a po jejím okraji vede nízká zeď ze světlého kamene.",
+			"Těsně pod ní leží jasně žlutozelená země.",
+			"Citadela stojí uprostřed terasy, se dvěma vysokými, rovnými, úzkými věžemi vedle sebe.",
+			"Mezi věžemi je špičatá brána a nad branou je červený znak větve s listy.",
+			"Po obou stranách věží stojí nižší, čtvercové budovy a z brány vede dlážděná cesta, která se směrem ke zdi rozšiřuje.",
+			"Kolem úpatí sopky jsou menší kopce z holé, zvrásněné skály a na okrajích je zelená země."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Fialové a modré kopce.",
+			"Nízké, holé hřbety pokrývají střed krajiny, šedomodré, s bledšími okraji.",
+			"Kolem nich se země hladce svažuje, v měkkých skvrnách barev, které do sebe splývají.",
+			"Některá místa jsou převážně matně fialová, některá převážně sytě hluboce modrá a na jiných jsou obě barvy rovnoměrně smíšené.",
+			"Světlo je tlumené."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Hluboce modré kopce se skvrnami matné hnědé země.",
+			"Vysoká země je změť nízkých, ostrých hřbetů v modré tak hluboké, že je téměř fialová, s bledším světlem podél vrcholů.",
+			"Mezi nimi leží měkké skvrny khaki a světle hnědé.",
+			"Některé úseky jsou téměř celé modré a v jiných pokrývá většinu země hnědá.",
+			"Tenké modré potoky se vinou mnoha z nich.",
+			"Zelené je tam sotva něco a krajina je tmavá a ponurá."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Cihlově červená země s hřebeny břidlicově šedé a našedlé fialové.",
+			"Červená půda je složena do nízkých, zvrásněných svahů.",
+			"Hřebeny z ní vystupují v holé skále, některé v malých, ostrých vrcholcích, s tmavě tyrkysovou v několika roklích.",
+			"Hřebeny mohou tvořit jedno dlouhé pohoří, jednu těsnou skupinu vrcholů nebo několik malých skupin s červenou zemí mezi nimi.",
+			"Úzké potoky matné modrofialové se vinou přes část červené země."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Olivová a žlutozelená krajina, posetá kulatými, téměř černými skvrnami.",
+			"Země je nízká a vypadá měkce, v odstínech khaki, olivové a zlaté.",
+			"Část z ní stoupá do vyvýšené, hrbolaté náhorní plošiny bez vody.",
+			"Jinde se jí vine jasně modrá řeka, která se stáčí kolem vyvýšeného břehu nebo se dělí na mnoho ramen, jež rozřezávají zemi na ostrovy."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Zelené svahy stoupající uprostřed k nízkým tyrkysovým horám.",
+			"Okraje jsou hladké a travnaté, v mnoha odstínech zelené od limetkové po smaragdovou, a odtud země mírně stoupá.",
+			"Uprostřed je skála holá, v nízkých, zvrásněných vrcholech modrošedé a tyrkysové.",
+			"Vrcholy mohou stát v jedné skupině, ležet ve dvou roztroušených skupinách nebo tvořit jeden dlouhý hřbet.",
+			"Na některých místech se zelení vine jasně modrý potok.",
+			"Krajina vypadá klidně."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Hluboce modré kopce pod sítí zářících žil.",
+			"Země je změť nízkých, ostrých hřbetů v modré tak hluboké, že je téměř fialová, se skvrnami matné hnědé mezi nimi.",
+			{
+				"veins=red": "Jasně červené světlo probíhá po všem v tlustých, kroutících se žilách a podél každého okraje vede rovná červená čára.",
+				"veins=lavender": "Jasně levandulové světlo probíhá po všem v tlustých, kroutících se žilách a podél každého okraje vede rovná levandulová čára."
+			},
+			"Místy prosvítají tenké modré potoky.",
+			"Krajina je tmavá a ponurá."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Světle modrošedé kopce, studené a zamlžené.",
+			"Barvy zůstávají blízko sebe, od břidlicově modré po bledou šedou se slabým tyrkysovým nádechem, a bílé světlo zachytává zvrásněné vrcholy.",
+			"Nízké, zvrásněné hřbety pokrývají většinu země.",
+			"Na mnoha místech se přes ni větví jasně modré potoky, které se dělí na tenká ramena."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Rezavě zbarvená země kolem středu z popelavě šedé skály.",
+			"Nízká země je mozaika spálené oranžové, okrové a tmavé červenohnědé.",
+			"Směrem ke středu přechází do šedé a stojí tam holé, zubaté kopce.",
+			"Některé úseky jsou převážně uhlově šedé, s oranžovou podél jedné strany.",
+			"Jiné jsou více rozbité, se zeleným nádechem kamene.",
+			"V několika z nich se uprostřed vírů oranžové zvedá jediný světlý hřbet a vedle něj je jasně modrý, větvící se potok."
+		]
+	}
+}

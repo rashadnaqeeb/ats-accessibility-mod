@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Holé dřevěné lešení z podlah z prken na sloupech, spojené kovovými spoji, a kolem něj se zvedají obláčky prachu.",
+				"site=middle": "Vysoké dřevěné lešení z podlah z prken na sloupech, spojené kovovými spoji, a uvnitř něj vyrůstá ze země napůl zasypaná budova.",
+				"site=late": "Kolem zdí stojí nízké dřevěné lešení."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Zavřený šedomodrý pupen, usazený v kruhu jasně zelených listů, roste na budově.",
+				"cysts=many&storm=no": "Zavřené šedomodré pupeny, každý usazený v kruhu jasně zelených listů, rostou na budově.",
+				"cysts=one&storm=yes": "Na budově roste obrovský otevřený květ s bledě fialovými okvětními lístky, které jsou na špičkách tmavě modré a označené červenými a tyrkysovými skvrnami.",
+				"cysts=many&storm=yes": "Na budově rostou obrovské otevřené květy s bledě fialovými okvětními lístky, které jsou na špičkách tmavě modré a označené červenými a tyrkysovými skvrnami."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Hustá, tmavá modrozelená mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Bay&season=Clearance": "Hustá, světle modrozelená mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Bay&season=Storm": "Hustá, sytě tmavomodrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Cave&season=Drizzle": "Hustá, ocelově modrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Cave&season=Clearance": "Hustá, bledá šedavě modrá mlha, téměř bílá, pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Cave&season=Storm": "Hustá, sytě modrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Coral Forest&season=Drizzle": "Hustá, fialovomodrá mlha se světlejšími modrými skvrnami pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Coral Forest&season=Clearance": "Hustá purpurová mlha, blížící se barvě magenta, pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Coral Forest&season=Storm": "Hustá, sytě modrofialová mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Hustá, sytě tmavomodrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Hustá, světle zelenomodrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Hustá, sytě královsky modrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Moorlands&season=Drizzle": "Hustá, bledě nebesky modrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Moorlands&season=Clearance": "Hustá, velmi bledá, bělavě modrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Moorlands&season=Storm": "Hustá, středně modrá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Poro Biome&season=Drizzle": "Hustá, mořsky zelená mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Poro Biome&season=Clearance": "Hustá, jasně modrozelená mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Poro Biome&season=Storm": "Hustá, tmavá modrozelená mlha, ke krajům přecházející do tmavě modré, pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Royal Woodlands&season=Drizzle": "Hustá, modrošedá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Royal Woodlands&season=Clearance": "Hustá, bledě šedá mlha se slabým šeříkovým nádechem pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Royal Woodlands&season=Storm": "Hustá, sytě modrá mlha se slabým fialovým nádechem pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Sealed Biome&season=Drizzle": "Hustá, jasně modrá mlha se světlejšími pásy pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Sealed Biome&season=Clearance": "Hustá, temně fialová mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Sealed Biome&season=Storm": "Hustá, velmi tmavá námořnicky modrá mlha, téměř černá, pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Wasteland&season=Drizzle": "Hustá, prašně světle hnědá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Wasteland&season=Clearance": "Hustá, zlatavě okrová mlha, blížící se hořčicově žluté, pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=Wasteland&season=Storm": "Hustá, matná tmavě hnědá mlha s lehkým nafialovělým nádechem pokrývá celou mýtinu až ke stromům kolem jejího okraje.",
+				"biome=The Marshlands&season=Drizzle": "Síť bledých modrošedých vláken pokrývá celou mýtinu až ke stromům kolem jejího okraje. Pod ní je země tmavě, téměř černě modrá a mezerami prosvítá rezavě oranžová.",
+				"biome=The Marshlands&season=Clearance": "Síť bledých vláken pokrývá celou mýtinu až ke stromům kolem jejího okraje. Pod ní je země indigově modrá a mezerami prosvítá matná rezavě oranžová.",
+				"biome=The Marshlands&season=Storm": "Síť bledých modrošedých vláken pokrývá celou mýtinu až ke stromům kolem jejího okraje. Pod ní je země tmavě námořnicky modrá a mezerami prosvítá jen trochu rezavě oranžové.",
+				"biome=other": "Hustá mlha pokrývá celou mýtinu až ke stromům kolem jejího okraje."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Její povrch je hladký, se slabými tmavšími pruhy, které ho křižují v dlouhých šikmých pásech.",
+				"biome=Cursed Royal Woodlands": "Přes její povrch se táhnou v dlouhých šikmých pásech četné tmavé, téměř černé pruhy.",
+				"biome=Moorlands": "Její povrch je hladký a přes něj se vznášejí měkké, tmavší shluky mraků."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Nic ze země pod ní neprosvítá."
+			},
+			{
+				"marker=dangerous": "Nad středem mýtiny se vznáší bledá kostěná lebka šelmy s dlouhým, úzkým čenichem a vyceněnými zuby, vidět zepředu. Dva velké tmavě hnědé rohy se jí zakřivují z hlavy na obě strany a končí těsnými spirálami, podél nichž jsou malé trny.",
+				"marker=forbidden": "Nad středem mýtiny se vznáší černý, ostnatý štít ve tvaru vlčí hlavy se špičatýma ušima, s červenou září kolem okraje. Na něm je bledá kostěná lebka vrčící šelmy se zářícíma červenýma očima, tmavou prasklinou na čele a dokořán otevřenými čelistmi plnými dlouhých tesáků.",
+				"marker=none&info=yes": "Nad středem mýtiny se vznáší malý oranžový kosočtverec s tmavým okrajem a černým písmenem i."
+			},
+			{
+				"marker=dangerous&info=yes": "Vedle špičky pravého rohu je malý oranžový kosočtverec s tmavým okrajem a černým písmenem i.",
+				"marker=forbidden&info=yes": "Vpravo nahoře na štítu je malý oranžový kosočtverec s tmavým okrajem a černým písmenem i."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Tmavě modré bouřkové mraky pokrývají krajinu v těžkých, vířících vrstvách námořnické modři a břidlicově šedé.",
+			"Skrz ně padají tenké pruhy deště a přes ně vede několik slabých tmavých klikatých čar.",
+			"Nic z krajiny pod nimi neprosvítá.",
+			{
+				"marker=object": "Nad mraky se vznáší zlatý otazník."
+			}
+		]
+	}
+}
