@@ -24,7 +24,7 @@ A service is called directly only where the player has no button to press: build
 ## Keys
 
 - The same keys in every menu. `src/Input/CoreInput.cs` has them.
-- No Plus and Minus keys. Left and Right change a value. A value that can change never sits in a table, where Left and Right move between columns.
+- No Plus and Minus keys. Left and Right change a value. A value Left and Right change never sits in a table, where they move between columns. A switch, which takes Enter, may: the favouring switches in the HUD's species table.
 - Space reads details, Enter acts. There are no special keys for one window.
 - The map has the keyboard by default. Tab enters the HUD.
 - World map: six keys for six directions, since its hexes are flat-topped. No arrow keys.

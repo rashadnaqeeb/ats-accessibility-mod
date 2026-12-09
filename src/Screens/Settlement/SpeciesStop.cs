@@ -13,16 +13,17 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// The HUD's fourth stop: the species living in the settlement. A table with a row for each
 	/// species slot the HUD shows. Right goes along the row, each cell saying what it is: resolve
-	/// as V reads it, the villagers with free places in the species' own houses, then a cell for each
-	/// need with the numbers the species panel draws on its icon (<see cref="SpeciesNeeds"/>).
-	/// Then a row of the settlement's totals and a row of the needs two or more species share,
-	/// those under the species' own needs. Space on a species reads its details, on a need the
-	/// need's.
+	/// as V reads it, the villagers with free places in the species' own houses, the favouring
+	/// switch, then a cell for each need with the numbers the species panel draws on its icon
+	/// (<see cref="SpeciesNeeds"/>). Then a row of the settlement's totals and a row of the needs
+	/// two or more species share, those under the species' own needs. Space on a species reads
+	/// its details, on a need the need's.
 	///
-	/// Under the table is the one thing here the player changes: which species is favoured. Each
-	/// line is the favouring button of that species' panel. The button lives inside the panel, so
-	/// when the panel is closed Enter opens it first, with the HUD's own button for that, and then
-	/// clicks.
+	/// The favouring switch is the one thing here the player changes, and the one exception to
+	/// keeping changeable values out of tables, at the owner's wish: a toggle takes Enter, so
+	/// Left and Right still move along the row. It is the favouring button of that species'
+	/// panel. The button lives inside the panel, so when the panel is closed Enter opens it
+	/// first, with the HUD's own button for that, and then clicks.
 	/// </summary>
 	internal static class SpeciesStop {
 		public const string Key = "species";
@@ -31,8 +32,8 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static readonly object TotalsRow = new object();
 		private static readonly object SharedRow = new object();
 
-		// The cells every species' row has before its needs: resolve, villagers.
-		private const int Fixed = 2;
+		// The cells every species' row has before its needs: resolve, villagers, favouring.
+		private const int Fixed = 3;
 
 		public static void Build(GraphBuilder b) {
 			var hud = HudViews.Get<RacesHUD>();
@@ -42,9 +43,13 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (Present(slot)) { any = true; break; }
 			if (!any) return;
 
+			var slots = new List<RacesHUDSlot>();
 			var races = new List<RaceModel>();
 			foreach (RacesHUDSlot slot in hud.slots)
-				if (Present(slot)) races.Add(slot.GetRaceModel());
+				if (Present(slot)) {
+					slots.Add(slot);
+					races.Add(slot.GetRaceModel());
+				}
 			var shared = SpeciesNeeds.Shared(races);
 
 			// Every cell says what it is, so the columns have no headers: there are as many as the
@@ -53,11 +58,13 @@ namespace ATSAccessibility.Screens.Settlement {
 			foreach (RaceModel race in races) width = Math.Max(width, Fixed + SpeciesNeeds.Of(race).Count);
 			var sheet = new GraphSheet(b, "settlement:species:");
 			sheet.Region(Loc.T("settlement.species.name"), new string[width]);
-			foreach (RaceModel race in races) {
+			foreach (RacesHUDSlot slot in slots) {
+				RaceModel race = slot.GetRaceModel();
 				string name = race.Name;
 				var cells = new List<NodeVtable> {
 					GraphNodes.Text(() => Resolve(name)),
 					GraphNodes.Text(() => Villagers(race)),
+					Favoring(slot),
 				};
 				cells.AddRange(SpeciesNeeds.Cells(race));
 				sheet.Row(Species(race), race, cells.ToArray());
@@ -75,11 +82,6 @@ namespace ATSAccessibility.Screens.Settlement {
 				for (int i = 0; i < shared.Count; i++) cells[Fixed + i] = SpeciesNeeds.SharedCell(shared[i].Key, shared[i].Value);
 				sheet.Row(GraphNodes.Text(() => Loc.T("settlement.species.needs.shared")), SharedRow, cells);
 			}
-			// The favouring switches are rows of the same sheet, so Down leads into them from any
-			// column of the table.
-			sheet.Region(Loc.T("settlement.species.favoring"));
-			foreach (RacesHUDSlot slot in hud.slots)
-				if (Present(slot)) Favoring(sheet, slot);
 			sheet.Finish();
 			b.SetRegion(null);
 		}
@@ -153,11 +155,13 @@ namespace ATSAccessibility.Screens.Settlement {
 				all > ready ? Loc.T("settlement.species.cell." + kind + ".building", new { building = all - ready }) : null);
 		}
 
-		private static void Favoring(GraphSheet sheet, RacesHUDSlot slot) {
-			RaceModel race = slot.GetRaceModel();
+		// The species' favouring switch, a cell of its row: the button of the species' panel. The
+		// button's explanation is on Space only, to keep the cell short.
+		private static NodeVtable Favoring(RacesHUDSlot slot) {
 			FavoringButton favoring = slot.racePanel != null ? slot.racePanel.favoringButton : null;
-			if (favoring == null) return;
-			var node = GraphNodes.Toggle(() => race.pluralName.Text,
+			if (favoring == null) return null;
+			RaceModel race = slot.GetRaceModel();
+			var node = GraphNodes.Toggle(() => Loc.T("settlement.species.favoring"),
 				() => GameMB.ResolveService.IsFavored(race.Name),
 				null,
 				// The button's own rule for being usable (its cooldown, a species that cannot be
@@ -165,8 +169,10 @@ namespace ATSAccessibility.Screens.Settlement {
 				() => favoring.ShouldBeInteractable(),
 				announceOnActivate: false);
 			node.OnActivate = () => Favor(slot, favoring); // also when disabled, to say "Unavailable"
-			node.WithText(() => favoring.GetTooltipHeader(), () => favoring.GetTooltipDesc());
-			sheet.Row(node, favoring);
+			node.OnDetails = Details.OfText(() => favoring.GetTooltipHeader(), () => favoring.GetTooltipDesc());
+			// Type-ahead finds the row by its species, not every row by the switch's name.
+			node.SearchText = null;
+			return node;
 		}
 
 		private static void Favor(RacesHUDSlot slot, FavoringButton favoring) {

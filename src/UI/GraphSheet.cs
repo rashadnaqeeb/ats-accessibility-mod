@@ -19,7 +19,8 @@ namespace ATSAccessibility.UI {
 	/// Every cell is stamped with its column (0 = the primary). A table is for values the player
 	/// reads and compares. A value the player changes does not go in a cell: a node that adjusts
 	/// takes Left and Right for itself and would block the way between columns. Give such a value a
-	/// line of its own, in a list or under a tree group.
+	/// line of its own, in a list or under a tree group. A switch takes Enter, not Left and Right,
+	/// so it may be a cell.
 	/// </summary>
 	public sealed class GraphSheet {
 		private readonly GraphBuilder _b;
@@ -96,8 +97,8 @@ namespace ATSAccessibility.UI {
 
 		/// <summary>One row whose cells are nodes of their own: what the text cells of the other
 		/// <see cref="Row(NodeVtable, object, Func{string}[])"/> can't have, such as details on Space.
-		/// A null cell leaves its column empty. Each cell stays a value the player reads, not one
-		/// they change.</summary>
+		/// A null cell leaves its column empty. No cell takes Left and Right for itself; a switch,
+		/// which takes Enter, may be one.</summary>
 		public GraphSheet Row(NodeVtable primary, object rowRef, NodeVtable[] cells) {
 			BeginRow(primary, rowRef);
 			if (cells != null)
