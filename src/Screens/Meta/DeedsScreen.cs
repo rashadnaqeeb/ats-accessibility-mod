@@ -12,8 +12,8 @@ namespace ATSAccessibility.Screens.Meta {
 	/// currencies, the deeds (where focus starts), the categories, the order
 	/// of the list.
 	///
-	/// A deed reads its name, its progress, what it asks and its rewards. Enter claims a finished one, in the
-	/// citadel. Right of it: whether it is tracked, then its rewards.
+	/// A deed is one line: its name, its progress, what it asks and its rewards. Enter claims a
+	/// finished one, in the citadel, and switches tracking on any other. Space reads its rewards.
 	///
 	/// A claimed deed goes to the end of the list. Focus stays in its place, so the next deed
 	/// to claim is under it.
@@ -38,13 +38,24 @@ namespace ATSAccessibility.Screens.Meta {
 			b.Dropdown(popup.searchBar.typeDropdown, () => Loc.T("meta.sort"));
 		}
 
+		// One line a deed: its name, progress, what it asks and its rewards. Enter claims a finished
+		// one; on any other it is the deed's tracking switch, which says "tracked" while on. Space
+		// reads the deed with its rewards.
 		private static void Deed(GraphBuilder b, GoalSlot slot) {
-			b.StartRow("deeds");
-			// A deed that cannot be claimed now is a plain line, or most of the list would say "disabled".
-			var node = slot.completeButton.CanInteract
-				? ControlNodes.Button(slot.completeButton, () => slot.nameText.text)
-					.WithResult(() => slot.nameText.text, name => Loc.T("meta.deeds.claimed", new { name }))
-				: GraphNodes.Text(() => slot.nameText.text);
+			NodeVtable node;
+			if (slot.completeButton.CanInteract)
+				node = ControlNodes.Button(slot.completeButton, () => slot.nameText.text)
+					.WithResult(() => slot.nameText.text, name => Loc.T("meta.deeds.claimed", new { name }));
+			else if (GraphBuilderControls.Shown(slot.trackToggle)) {
+				var toggle = slot.trackToggle;
+				node = ControlNodes.Toggle(toggle, () => slot.nameText.text);
+				// Off is every deed's usual state: only "tracked" is said.
+				var parts = new System.Collections.Generic.List<NodeAnnouncement>(node.Announcements);
+				parts[1] = GraphNodes.ValuePart(() => toggle.isOn ? Loc.T("meta.deeds.track") : null);
+				node.Announcements = parts;
+				node.StateText = () => Loc.T(toggle.isOn ? "meta.deeds.track" : "meta.deeds.untracked");
+			} else
+				node = GraphNodes.Text(() => slot.nameText.text);
 			b.AddItem(ControlNodes.Id(slot), node
 				.WithValue(() => slot.counter.gameObject.activeSelf ? slot.counter.text : slot.lockedText.text)
 				.WithValue(() => slot.descText.gameObject.activeSelf ? slot.descText.text : null)
@@ -55,17 +66,6 @@ namespace ATSAccessibility.Screens.Meta {
 				.WithValue(() => slot.achivMarker.activeSelf ? Loc.T("meta.deeds.achievement") : null)
 				// Not WithThing, which says the objective: the game hides a locked deed's.
 				.WithDetails(Details.Of(() => slot.model)));
-			// With the deed's name: Up and Down in this column go from switch to switch. Not searched,
-			// or every deed would be found twice.
-			b.Toggle(slot.trackToggle, () => Spoken.Join(slot.nameText.text, Loc.T("meta.deeds.track"))).ExcludeFromSearch = true;
-			foreach (var reward in slot.rewardsSlots.Where(GraphBuilderControls.Shown)) {
-				var simple = reward.slot;
-				string Name() => MetaParts.Reward(simple.model);
-				// A reward the game can show more of carries a button that opens it.
-				var line = GraphBuilderControls.Shown(simple.interactButton) ? ControlNodes.Button(simple.interactButton, Name) : GraphNodes.Text(Name);
-				b.AddItem(ControlNodes.Id(reward), line.WithThing(() => simple.model));
-			}
-			b.EndRow();
 		}
 	}
 }

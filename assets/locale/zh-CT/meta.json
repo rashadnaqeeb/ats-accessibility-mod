@@ -25,6 +25,7 @@
   "meta.cutscene.title": "過場動畫",
   "meta.rewards.count": "獎勵：{count}",
   "meta.deeds.claimed": "已領取：{name}",
+  "meta.deeds.untracked": "未追蹤",
   "meta.deeds.track": "追蹤",
   "meta.history.none": "尚無聚落",
   "meta.history.won": "勝利",

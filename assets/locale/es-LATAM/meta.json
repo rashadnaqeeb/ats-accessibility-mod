@@ -25,6 +25,7 @@
   "meta.cutscene.title": "Cinemática",
   "meta.rewards.count": "recompensas: {count}",
   "meta.deeds.claimed": "Recompensa reclamada: {name}",
+  "meta.deeds.untracked": "Sin seguimiento",
   "meta.deeds.track": "En seguimiento",
   "meta.history.none": "Aún no hay asentamientos",
   "meta.history.won": "victoria",

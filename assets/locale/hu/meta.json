@@ -25,6 +25,7 @@
   "meta.cutscene.title": "Átvezető jelenet",
   "meta.rewards.count": "jutalmak: {count}",
   "meta.deeds.claimed": "Beváltva: {name}",
+  "meta.deeds.untracked": "Nem követett",
   "meta.history.none": "Még nincs település",
   "meta.history.won": "győzelem",
   "meta.history.lost": "vereség",

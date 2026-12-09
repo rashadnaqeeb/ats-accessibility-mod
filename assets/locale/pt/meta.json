@@ -25,6 +25,7 @@
   "meta.cutscene.title": "Cena",
   "meta.rewards.count": "recompensas: {count}",
   "meta.deeds.claimed": "Resgatado: {name}",
+  "meta.deeds.untracked": "Não acompanhado",
   "meta.history.none": "Nenhuma colônia ainda",
   "meta.history.won": "vitória",
   "meta.history.lost": "derrota",

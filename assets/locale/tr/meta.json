@@ -25,6 +25,7 @@
   "meta.cutscene.title": "Ara sahne",
   "meta.rewards.count": "ödüller: {count}",
   "meta.deeds.claimed": "Ödül alındı: {name}",
+  "meta.deeds.untracked": "Takip edilmiyor",
   "meta.deeds.track": "Takip",
   "meta.history.none": "Henüz yerleşim yok",
   "meta.history.won": "zafer",

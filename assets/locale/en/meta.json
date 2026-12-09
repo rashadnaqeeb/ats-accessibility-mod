@@ -44,6 +44,8 @@
 	"_meta.deeds.achievement": "Marks a deed that is also an achievement on Steam.",
 	"meta.deeds.achievement": "@GameUI_AchievementTooltip_Header Achievement",
 	"meta.deeds.track": "@Label_DeedsTracked Tracked",
+	"_meta.deeds.untracked": "Said when the player switches tracking off on a deed.",
+	"meta.deeds.untracked": "Not tracked",
 	"meta.history.title": "@MenuUI_GameHistoryPopup_Header Game History",
 	"meta.history.none": "No settlements yet",
 	"meta.history.won": "won",

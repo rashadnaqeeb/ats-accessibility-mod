@@ -25,6 +25,7 @@
   "meta.cutscene.title": "Animace",
   "meta.rewards.count": "odměny: {count}",
   "meta.deeds.claimed": "Vyzvednuto: {name}",
+  "meta.deeds.untracked": "Nesledováno",
   "meta.history.none": "Zatím žádné osady",
   "meta.history.won": "výhra",
   "meta.history.lost": "prohra",
