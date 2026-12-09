@@ -1,0 +1,190 @@
+{
+	"Ancient Artifact": {
+		"text": [
+			"A jobb oldali asztal belső sarkán egy ősi ereklye fekszik, egy vastag, lapos, tompa arany ovális, mindkét végén hegyes.",
+			"A közepébe egy hosszú, fényezett, mélykék drágakő van foglalva, ugyanilyen alakú."
+		]
+	},
+	"Board Game": {
+		"text": [
+			"A jobb oldali asztal belső végének közelében egy nagy társasjátékfigura áll, kékesszürkére faragva.",
+			"Zömök, mogorva férfi csuklyában, hosszú, lógó bajusszal és a melléig érő szakállal, és egy csákányt tart a teste előtt keresztben."
+		]
+	},
+	"Domesticated Sea Tiger": {
+		"text": [
+			"A tűz előtt egy tengeri tigris fekszik mélyen alva, olyan nagy, hogy kitölti az asztalok közötti teret.",
+			"Bozontos szőre halvány tengerzöld sötétkék csíkokkal, az álla egy nagy, fekete karmú mancs mellett nyugszik, és a teste vastag farokban végződik, amelynek a vége villás uszony."
+		]
+	},
+	"Dueling Umbrella": {
+		"text": [
+			"A jobb oldali falon egy párbajesernyő függ hegyével lefelé, fa táblára szerelve.",
+			"Kampós arany nyele van, széles arany keresztvasa kék drágakővel, és szorosan összetekert kék ernyővászna, amelyet kerek arany csat tart, és acéltüskében végződik."
+		]
+	},
+	"Empty room": {
+		"text": [
+			"Napsütötte szoba vastag, öreg gerendákból építve, kőkandallóval a hátsó fal közepén, ablakkal bal oldalon és két nagy asztallal előtérben.",
+			"Nehéz gerendák futnak az alacsony mennyezeten elölről hátrafelé, és faragott fa konzolokon nyugszanak a hátsó fal tetején.",
+			"A falak krémszínű vakolatból vannak, nagyon vastag, ívelt faoszlopok között.",
+			"A bal oldali falban egy kis, ívelt ablak áll nyitva halványkék égre, zöld növények lógnak a párkánya fölött, és napfény esik át rajta a padlódeszkákra.",
+			"A kandalló sötétszürke kőből van, és a kéménye a mennyezet felé keskenyedik.",
+			"Tűz ég fényesen egy kerek ív alatt, pirosra és narancssárgára színezve a köveket, és hasított rönkök vannak mellette balra felhalmozva.",
+			"Két szigorú, ferde szem, tollas szemöldökkel, van kifaragva a kőbe az ív fölött.",
+			"A kandalló jobb oldalán erős, sárgásbarna szekrény áll, elöl nyitva, két oszlop polccal.",
+			"Hozzád legközelebb a két nehéz asztal áll sötét, fényezett deszkákból, az egyik balra, a másik jobbra, köztük széles hellyel, amely a tűzhöz vezet."
+		]
+	},
+	"Fishman Skull": {
+		"text": [
+			"A szekrény jobb alsó polcán egy halember koponyája áll.",
+			"Sima, domború és törtfehér, nagy, kerek szemüreggel és széles állkapoccsal, tele görbe szemfogakkal."
+		]
+	},
+	"Ibex Rug": {
+		"text": [
+			"Egy nagy kerek szőnyeg pirosban és aranyban fekszik a két asztal között, a kandalló előtt.",
+			"A közepén kis, sötét nap van hullámos arany sugarakkal és apró csillagok soraival, és szögletes minták széles sávja fut körbe a szélén."
+		]
+	},
+	"Inscribed Slab": {
+		"text": [
+			"Egy törött kékesszürke kőlap fekszik a jobb oldali asztal elülső része közelében.",
+			"A szélei kicsorbultak és bevágottak, és a tetejét faragott körök borítják, mindegyik gyűrűvel övezve vagy apró, olvashatatlan jelekkel kitöltve."
+		]
+	},
+	"Landscape Painting": {
+		"text": [
+			"Egy széles tájkép arany fakeretben függ a hátsó falon, az ablak felőli oldalon.",
+			"Halvány patakot mutat, amely sziklák mellett folyik egy zöld tóba fekete ég alatt, a túlsó parton sötét erdővel, és jobbra egy girbegurba öreg fával."
+		]
+	},
+	"Marshglow Fungite": {
+		"text": [
+			"A mennyezeti gerendák alatt, közvetlenül a kémény jobb oldalán mocsárfény gombakő lóg, bozontos csomókban, kunkorodó csúcsokkal.",
+			"Az egyik csomó sötétzöld, a többi élénkkék, és kis kék gombák nőnek körülöttük."
+		]
+	},
+	"Mole Trophy": {
+		"text": [
+			"A kéményen egy vakond feje függ, hegyes, cseppformájú fakeretbe szerelve.",
+			"Élénkkék bőrlemezek fedik a szemöldökét, kis piros szeme villog, és az állkapcsa tágra nyitva, bordázott piros szájat mutat tele fehér szemfogakkal."
+		]
+	},
+	"Painting of the Ancient Hearth": {
+		"text": [
+			"A kémény bal oldalához közel egy kis, álló festmény függ arany keretben, amely egy ősi tűzhelyet ábrázol.",
+			"A festményen sötét, csuklyás köpenyes alak áll nyitott könyvvel egy gigantikus, szarvas és agyaras hatalmas kősárkány előtt, ködös kék és zöld völgyben.",
+			"A sárkány teste a feje fölött magas kőívben görbül."
+		]
+	},
+	"Plate of Food": {
+		"text": [
+			"Egy széles kékeszöld tál, étellel megrakva, a jobb oldali asztal közepén áll.",
+			"Kerek narancssárga és piros gyümölcs élénkzöld levelekkel van felhalmozva zöld és sötétpiros szőlő mögött, egy kerek arany cipó mellett, amelynek héjába kereszt van vágva."
+		]
+	},
+	"Reefbloom": {
+		"text": [
+			"Egy hatalmas, bozontos köteg zátonyvirág lóg a mennyezetről az ablak közelében, sötétzöld levelekkel, amelyek az alján lime-zölddé válnak.",
+			"Vastag rózsaszín ágak, elágazva és narancssárgával végződve, állnak ki a levelek közül, és két kisebb, sötétebb csokor lóg mögöttük, lila pöttyökkel."
+		]
+	},
+	"Rosevine": {
+		"text": [
+			"Egy vastag rózsainda-csokrok, zöld és kék levelekkel, lógnak a mennyezeti gerendákról jobb oldalon.",
+			"Három hatalmas, élénkpiros virág csüng le róluk, hegyes szirmokkal és sötét közepekkel, halvány arany foltokkal."
+		]
+	},
+	"Sparkdew Crystal": {
+		"text": [
+			"A szekrény bal alsó polcán egy szikraharmat kristály fekszik, egy durva darab sötétkék kő.",
+			"Az egyik oldala fel van vágva, hogy sima, élénk türkiz lap látsszon."
+		]
+	},
+	"Storm Orb": {
+		"text": [
+			"A jobb oldali asztal külső végén egy vihargömb áll, egy nagy üveggömb tele élénkkék fénnyel.",
+			"Benne vékony fehér villám cikázik egy sötétkék toll körül, és az arany talp madár alakú, hosszú, hátrafelé mutató tarajjal, a szárnya az üveg köré tekeredik."
+		]
+	},
+	"The Sparkcaster": {
+		"text": [
+			"Egy nagy, nehéz fegyver kék acélból, sárgarézből és fényezett fából, a Szikravető, keresztben fekszik a szekrény tetején.",
+			"Három cső van elöl összeerősítve, vastag, kerek dob van a közepe alatt, és bordázott tömlő görbül a dobból vissza a fa tusához."
+		]
+	},
+	"Trade Contract": {
+		"text": [
+			"A jobb oldali asztal elülső széle közelében egy kereskedelmi szerződés fekszik, néhány összehajtott lap megsárgult pergamen, a felsőt élénkpiros viasz kerek pecsétje zárja."
+		]
+	},
+	"Uniform 0 - Standard Uniform": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú, mustársárga esőkabát, bronz szegéllyel a széles hajtókáján, nagy, felhajtott mandzsettával és egyszerű sötét övvel.",
+			"A hegyes csuklya fel van húzva, és csak fekete árnyék van benne."
+		]
+	},
+	"Uniform 1 - Settler's Mask": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú sárga esőkabát hegyes csuklyával, sötét övvel és bronz szegéllyel a széles hajtókáján.",
+			"A csuklyában egy telepes álarca van, egyszerű fehér, éles orrgerinccel, száj nélkül, és két sötét résszel szemnek."
+		]
+	},
+	"Uniform 2 - Pioneer's Mantle": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú, övvel átkötött sárga kabát bronz szegéllyel, és halvány, éles orrú álarc a hegyes csuklyájában.",
+			"A vállán egy úttörő palástja fekszik, rövid köpeny mélykék szövetből, merev gallérral és mintás ezüst szegéllyel."
+		]
+	},
+	"Uniform 3 - Veteran's Shoulder Guard": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú, övvel átkötött sárga kabát széles, bronz szegélyű hajtókával és hegyes csuklyával.",
+			"A csuklyában halvány álarc van éles orral és sötét szemrésekkel, és rövid kék palást, ezüsttel szegve, takarja a vállát.",
+			"A palást fölött, az egyik vállon, egy veterán vállvédője van, két ívelt, egymást átfedő kék lemezből, gyűrűkkel faragva és ezüsttel szegve."
+		]
+	},
+	"Uniform 4 - Viceroy's Cape": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú, csuklyás sárga kabát bronz szegéllyel és sötét övvel, és üres fehér álarc a csuklyában.",
+			"Rövid kék palást, ezüsttel szegve, takarja a vállát, az egyiken nehéz kék páncéllal.",
+			"A másik vállról a Helytartó köpenye lóg, mélykék, vastag redőkben, szinte a kabát szegélyéig."
+		]
+	},
+	"Uniform 5 - Decorated Belt": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú sárga kabát hegyes csuklyával, és üres, halvány álarc a csuklyában.",
+			"Rövid kék palást, ezüsttel szegve, takarja a vállát, az egyiken réteges kék páncéllal, és a másikról hosszú kék köpeny lóg.",
+			"Széles kék öv fut ferdén a mellkasán, nagy ezüst koronggal rögzítve."
+		]
+	},
+	"Uniform 6 - Royal Visage": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú, csuklyás sárga kabát kék palást alatt, az egyik vállán kék páncéllal, a másikról hosszú kék köpeny lóg.",
+			"Ezüst koronggal ellátott kék öv keresztezi a mellkasát.",
+			"A csuklyában fehér álarc van, a királyi arc, aranyba szegett szemekkel, köztük piros-arany csillaggal, és még több piros és arany kunkorodik az arcán."
+		]
+	},
+	"Uniform 7 - Stornshorud Attire": {
+		"text": [
+			"A jobb oldali asztal mögött, fa bemutatóalapzaton áll a viharlepel öltözet, hosszú, övvel átkötött, ezüstszürke kabát hegyes csuklyával, élénk arannyal szegve.",
+			"A csuklyában fehér álarc van, piros-arany csillaggal jelölve.",
+			"A kabát fölött kék palást van, az egyik vállon réteges kék páncél, a másikról hosszú kék köpeny lóg, és ferde kék öv nagy ezüst koronggal."
+		]
+	},
+	"Uniform 8 - Crimson Cloak": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú ezüstszürke kabát és csuklya arannyal szegve, fehér álarccal, amelynek a szemei között piros-arany csillag van.",
+			"Kék palást takarja a vállát, és ezüst koronggal ellátott kék öv keresztezi a mellkasát.",
+			"Az egyik vállon ezüsttel szegett kék lemezekből álló páncél van, a másikról élénkpiros köpeny lóg, kifakult arannyal hímezve, nagy címerrel és kunkorodó, leveles ágacskákkal."
+		]
+	},
+	"Uniform 9 - Queen's Hand Pauldron": {
+		"text": [
+			"A jobb oldali asztal mögött egy egyenruha áll fa bemutatóalapzaton: hosszú ezüstszürke kabát és csuklya arannyal szegve, és fehér álarc, amelynek a szemei között piros-arany csillag van.",
+			"Az egyik vállon a Királynő Kezének vállvértje van, egy sötét acél koponya üreges szemmel és horgas állkapoccsal, mögötte vastag piros és narancssárga tollcsomó emelkedik.",
+			"Élénkpiros, arannyal hímzett köpeny lóg a koponya alól, ezüst koronggal ellátott kék öv keresztezi a mellkasát, és réteges kék páncél borítja a másik vállat."
+		]
+	}
+}

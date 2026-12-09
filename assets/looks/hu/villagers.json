@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Egy magas, karcsú denevér, aki két lábon áll, sötétkék ruhában, karok helyett szárnyakkal és egy második pár, sárgarézből készült karral.",
+			"Két rövid, hegyes fül áll fel a csuklyájából, amelynek halványkék a pereme.",
+			"A csuklyában két piros szem van, egy hegyes ezüstdarab a homlokán, és egy szürke fémálarc két hosszú szemfoggal, amely az orrát és a száját takarja.",
+			"A válla csupasz, és innen indulnak a szárnyak: hosszú szürke karok horgas karmokkal, és a csontos ujjak között sötétpiros bőr feszül.",
+			"Egy sárgaréz lemez van a dereka köré szíjazva, a közepén egy kerek, pirosan izzó lencsével.",
+			"A sárgaréz karok a lemez oldalaihoz vannak erősítve, vastag, dobozszerű mandzsettáik és kezek helyett ívelt csípőfogóik vannak.",
+			"A nadrágja kék, magas fekete csizmája pedig karmokban végződik."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Egy sovány denevér, aki két lábon áll, karok helyett hosszú szárnyakkal és egy második pár, sárgarézből készült karral.",
+			"Piros csuklyát visel, amely rövid köpennyé szélesedik tompa arany széllel, és két magas, keskeny szürke fül áll ki a tetején.",
+			"A csuklyában egy szürke fémálarc van légzőlyukakkal és két hosszú fehér szemfoggal, amely az arcát takarja.",
+			"A szárnyak a köpeny alól jönnek ki: hosszú, halványszürke karok palakék karmokkal, és a csontos ujjak között sötétpiros bőr feszül.",
+			"Egy sárgaréz lemez fedi a teste elejét, a közepén egy kerek, pirosan izzó lencsével.",
+			"A sárgaréz karok a lemez oldalaihoz vannak erősítve, vastag, dobozszerű mandzsettáik és kezek helyett ívelt csípőfogóik vannak.",
+			"A nadrágja barna, sötét csizmája pedig karmokban végződik."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Egy alacsony, zömök hód, aki két lábon áll, élénkzöld csuklyában.",
+			"Kerek, szőrös arca az arcán aranynarancssárga, a szeme körül és a szája felett fehér.",
+			"Barna szeme sötét szempillákkal, keskeny kékesszürke orra és kis szája van, amely a sarkaiban lefelé húzódik.",
+			"A csuklya rövid, rojtos köpennyé szélesedik a vállán, alatta zöld ujjak és hosszú barna kesztyűk vannak.",
+			"Steppelt kék felsőt visel, és a hasán egy barna bőr fűzőt, amely elöl be van fűzve.",
+			"Alatta széles öv ezüst csattal, barna bőrnadrág és sáros szürke csizma van.",
+			"Egy hosszú zöld szoknya lóg az öv hátuljától, elöl nyitott, és alóla egy széles, lapos, pikkelyekkel mintázott szürke farok áll ki."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Egy alacsony, nagyon széles öreg hód, aki két lábon áll, hosszú zöld kabátban mély csuklyával.",
+			"Az arcát narancsbarna szőr borítja, kis szeme, fényes kékesszürke orra és összeráncolt homloka van.",
+			"Vastag fehér bajusza és hosszú krémszínű szakálla van, amely a mellkasa alatt hegyben végződik.",
+			"A kabát nyitva lóg egy sötétbarna ing felett, és egy barna bőr öv tartja a derekán.",
+			"Az ujjait durva öltésekkel varrták, és nehéz bőrkesztyű fedi a kezét és az alkarját.",
+			"A lába rövid és vastag, fekete nadrágban és nagy, kerek orrú barna csizmában.",
+			"Egy széles, lapos szürke farok áll ki a kabát hátulja alól."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Egy karcsú róka, aki két lábon áll, zöld ruhában, az alkarjából és a vádliból hosszú, ívelt tövisek nőnek.",
+			"Az arca felül narancssárga, alul fehér, ferde, izzó, halványkék szemekkel, mindegyik alatt egy kék folttal.",
+			"Kékeszöld füle hosszú, merev és hátrafelé mutat.",
+			"A haja nagy narancssárga levelekből áll fehér hegyekkel, rétegekben a lapockájáig.",
+			"Rövid zöld felsőt visel levélmintával, amely csupaszon hagyja a vörösesbarna derekát, és a jobb vállán egy lemezt.",
+			"Az öve alatt barna csípővértek és szűk zöld leggingsek vannak.",
+			"A karján halvány, bozontos szőr van, amely a kezénél feketére sötétedik, csupasz lába fekete.",
+			"Egy vastag narancssárga farok lóg le a földig mögötte, közepén zöld nyílhegyekkel és fehér véggel."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Egy sovány róka, aki két lábon áll, kékeszöld és réz páncélban, az alkarjából és a vádliból hosszú, ívelt tövisek nőnek.",
+			"Az arca felül narancssárga, alul fehér, kékesfekete orra és ferde, izzó, halványkék szeme van.",
+			"Kékeszöld füle hosszú, merev és hátrafelé mutat, alattuk pedig két görbe szürke szarv nő a nyakából.",
+			"Széles, hegyes lemezek fedik a vállát, a jobb alól kékeszöld tollak lógnak, és kékeszöld mellvértjén levélminta van.",
+			"Bő kékeszöld és barna nadrágot visel, a térdnél összefogva.",
+			"A karján fehér szőr van, amely a kezénél feketére sötétedik, a sípcsontja rozsdavörös, csupasz fekete lába felett.",
+			"Egy hosszú narancssárga farok lóg le a földig mögötte, közepén kékeszöld nyílhegyekkel és fehér véggel."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Egy erős, széles csípőjű béka, aki két lábon áll, mindkét szeme felett egy éles piros szarvval, rövid, halványkék ruhában.",
+			"A feje sima és zöld, széles, halvány szája kissé lefelé húzódik, a szeme piros, nehéz szemhéjjal és fekete szegéllyel.",
+			"A szarvak vékonyak, és felfelé és kifelé ívelnek.",
+			"Apró sárga foltok pettyezik az arcát, és piros csíkok futnak le a feje hátulján.",
+			"A ruhának nincs ujja.",
+			"Széles arany gallérja elöl hegyben végződik, és arany öve van tavirózsalevél alakú, kerek csattal.",
+			"Arany és barna szalagok veszik körbe a felkarját, a csuklóját és a bokáját.",
+			"Az alkarja vastag és erős, nagy kék kezekkel, izmos lába tompa zöld, hosszú, lapos, csupasz lábfejjel."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Egy hatalmas, nehéz béka, aki két lábon áll, mindkét szeme felett egy szarvval, nagy kerek hassal és nagyon izmos karokkal.",
+			"A feje széles és lapos, nyaka nincs, széles szája lefelé húzódik egy dupla álla felett.",
+			"A szeme élénkpiros, a szarva vastag és zöld kékesfekete hegyekkel, és a feje mindkét oldalán egy halvány korong van fül gyanánt.",
+			"A háta és a karja élénkzöld, a mellkasa és a hasa csupasz, halvány és sima.",
+			"Csak egy rövid, redőzött fehér szoknyát visel, amelyről sötétpiros, arannyal szegett lapok lógnak, sötétpiros, fűzött védőket az alkarján, és sötétpiros pólyákat a sípcsontján.",
+			"Nagy kezei kékek, vastag, tompa ujjakkal.",
+			"Csupasz lába kékeszöld, hosszú és lapos, és az ujjainál széles."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Egy magas, karcsú nő kék bőrrel, tollas karokkal és egy madár hosszú, vékony lábaival, fehér csuklyában és kabátban.",
+			"A csuklya hosszú hegyben áll ki a homloka fölé, csőr alakú, a tetején egy kis kék tarajjal és arany béléssel.",
+			"Benne fehér haj keretez egy finom emberi arcot sötét, ívelt szemöldökkel, borostyánszínű szemmel és kis, sötét szájjal.",
+			"Szűk ibolyaszínű fűzőt visel arany díszítéssel, és sötét ibolyaszínű leggingset arany szalagokkal.",
+			"A fehér kabát elöl nyitott, és mögötte kiszélesedik.",
+			"Fehér tollak borítják a karját egészen a kék kezéig.",
+			"Hosszabb tollak lógnak a kezek mögül a térde alá, a hegyükön palakékek.",
+			"A leggings alatt a lába fekete és nagyon vékony, nagy szürkéskék madárlábakkal."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Egy magas, vékony férfi kék bőrrel, tollas karokkal és egy madár lábaival, fehér csuklyában és frakkban.",
+			"A csuklya hosszú hegyben áll ki a homloka fölé, csőr alakú, a tetején egy kis kék tarajjal.",
+			"Benne egy vékony emberi arc van sötét szemöldökkel, besüppedt vörösesbarna szemmel és mosolytalan szájjal, és egy hosszú fehér hajtincs lóg mindkét oldalán.",
+			"A halvány frakk sötét hajtókáit arany szegi, és egy piros mellény felett nyitva van.",
+			"Vastag fehér tollak borítják a karját egészen a vörösesbarna kezéig.",
+			"Hosszabb tollak lógnak a kezek mögül a térde alá, fehérből palakékbe fordulnak.",
+			"Kékesibolya nadrágja a térd alatt össze van fogva.",
+			"Onnan lefelé a lába fekete és nagyon vékony, nagy kékesszürke madárlábakkal."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Egy fiatal nő hosszú sárga kabátban, a hátán egy fa héjjal, amely majdnem olyan magas, mint ő maga.",
+			"A héj fél tojás alakú, a csúcsa felül van, és az üreges oldala felé fordul.",
+			"Viharvert deszkákból és keresztezett fa szalagokból készült.",
+			"A teteje előre nyúlik a feje fölé, az oldalai körbeölelik, így hátulról csak a szegélye és a csizmája látszik.",
+			"A sárga csuklyája alatt sötét frufru hullik egy sápadt, keskeny arcra, barna szemmel és hegyes állal.",
+			"Sötét bőr borítja a kabát nagy részét: egy szegecselt mellény a mellkasán, egy fűző acélcsatokkal, egy vastag barna öv, és lapok a szoknya oldalán.",
+			"Az ujjak széles mandzsettában végződnek, és a szegély sáros.",
+			"A kesztyűje és a csizmája fekete."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Egy erős testalkatú férfi hosszú sárga esőkabátban, a hátára hatalmas fa héjat szíjaztak.",
+			"A héj fél tojás alakú, a csúcsa felül van, és az üreges oldala felé fordul.",
+			"A teteje előre nyúlik a feje fölé, az oldalai körbeölelik, és majdnem a csizmájáig ér.",
+			"A külseje viharvert deszkákból és keresztezett fa szalagokból készült, így hátulról szinte teljesen el van rejtve.",
+			"A sárga csuklyája alatt sápadt, sovány, fáradt arc van, lesüllyedt barna szemöldökkel, szürke borostával és lefelé húzódó szájjal.",
+			"A héj sötét szíjai a kabát rövid, begombolt köpenyén futnak át.",
+			"A kabát ujjain durva varrás van, széles mandzsetták, vörösesbarna öv és sáros szegély.",
+			"Barna kesztyűt és szürke gumicsizmát visel."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Egy erős gyík, aki két lábon áll, széles, lapos szalmakalapban acélheggyel.",
+			"Sima barna orra, halvány alsó állkapcsa és aranyszínű szeme van.",
+			"Hosszú, egyenes piros haja a kalap alól a hátára hull.",
+			"Rövid fekete kabátot visel fehér szőrmével szegve, élénkpiros felső felett, amely a derekánál be van fűzve.",
+			"A leggingsje elöl piros, az oldalán sötét, ugyanazzal a fehér szőrmével szegve.",
+			"A keze sötét, magas sötét csizmáján az orrrésznél halvány lemez van.",
+			"Egy vastag barna farok ível le mögötte, majdnem a földig."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Egy zömök gyík, aki két lábon áll, széles szalmakalapban, görnyedt háttal és hajlított térddel.",
+			"A kalap széles, lapos kúp acélheggyel, és olyan mélyen ül, hogy eltakarja a szemét.",
+			"A karima alatt nehéz, tompa orr van, felül narancsbarna, alul krémszínű, hosszú, hullámos, zárt szájjal.",
+			"Bozontos vörösesbarna bunda áll fel vastag nyaka körül, és a hátán lóg le egy rongyos hegyig.",
+			"Sötét kékesibolya tunikát visel, a mellkasán keresztbe csavarva és barnával övezve, a vállánál szaggatott hegyekkel és rövid barna ujjakkal.",
+			"Szürke kötések vannak az alkarjára és a kezére tekerve.",
+			"Bő nadrágját magas fekete csizmába tűrte.",
+			"Egy hosszú, vastag farok lóg mögötte, szürke kötésekkel végig betekerve."
+		]
+	}
+}

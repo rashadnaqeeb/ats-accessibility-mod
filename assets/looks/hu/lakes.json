@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Élénkzöld vizű tó szürke sziklatömbök gyűrűjében.",
+			"A sziklák egyenlőtlen magasak, az egyik oldalon egy szögletes, hegyes szikla körülbelül kétszer olyan magas, mint a többi.",
+			"Halványabb zöld fényörvények mozognak a vízen, és színezik a körülötte lévő sziklákat.",
+			"A víz szélén három gyékénycsomó nő vastag barna fejjel, kékeszöld szárral és sárguló levelekkel.",
+			"A sziklák külső oldalán alacsony, levelekben gazdag zöld növények nőnek."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Kis, élénkzöld vizű tó alacsony, durva szürke sziklák gyűrűjében.",
+			"A gyűrű elöl a legalacsonyabb, hátul egy széles, göcsörtös sziklatömbbé emelkedik.",
+			"Halványabb zöld fényörvények mozognak a vízen, és a mellette lévő kövek zöldes árnyalatúak.",
+			"A víz szélén két tüskés, sötétzöld levélcsomó nő, amelyekben van egy kevés kék és narancssárga is."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Élénkkék vizű tó szürke sziklatömbök gyűrűjében.",
+			"A sziklák egyenlőtlen magasak, az egyik oldalon egy szögletes, hegyes szikla körülbelül kétszer olyan magas, mint a többi.",
+			"Halványkék fényörvények mozognak a vízen, és színezik a körülötte lévő sziklákat.",
+			"A víz szélén három gyékénycsomó nő vastag barna fejjel, kékeszöld szárral és sárguló levelekkel.",
+			"A sziklák külső oldalán alacsony, levelekben gazdag zöld növények nőnek."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Kis, élénkkék vizű tó alacsony, szürkésbarna sziklatömbök gyűrűjében.",
+			"A gyűrű elöl a legalacsonyabb, hátul egy széles, göcsörtös sziklatömbbé emelkedik.",
+			"Halványabb kék fényörvények mozognak a vízen, és a mellette lévő kövek kékes árnyalatúak.",
+			"A tóban és körülötte nem nő semmilyen növény."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Izzó narancs és arany vizű tó szürke sziklatömbök gyűrűjében.",
+			"A sziklák egyenlőtlen magasak, az egyik oldalon egy szögletes, hegyes szikla körülbelül kétszer olyan magas, mint a többi.",
+			"Élénksárga örvények mozognak a vízen, és a körülötte lévő sziklákon arany és rozsdaszínű csíkok futnak.",
+			"Apró narancssárga szikrák szállnak fel a víz színéről.",
+			"A víz szélén három gyékénycsomó nő vastag aranybarna fejjel és kékeszöld szárral, a sziklák külső oldalán pedig alacsony, levelekben gazdag zöld növények nőnek."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Kis, izzó narancs és arany vizű tó alacsony, szürke sziklák gyűrűjében.",
+			"A gyűrű elöl a legalacsonyabb, hátul egy széles, göcsörtös sziklatömbbé emelkedik.",
+			"Élénksárga örvények mozognak a vízen, és a mellette lévő kövek arany és narancssárga foltosak.",
+			"Apró narancssárga szikrák szállnak fel a víz színéről.",
+			"A tóban és körülötte nem nő semmilyen növény."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Élénkkék vizű tó szürke sziklatömbök gyűrűjében.",
+			"A sziklák egyenlőtlen magasak, az egyik oldalon egy szögletes, hegyes szikla körülbelül kétszer olyan magas, mint a többi.",
+			"Halványkék fényörvények mozognak a vízen, és színezik a körülötte lévő sziklákat.",
+			"A víz szélén három gyékénycsomó nő vastag barna fejjel, kékeszöld szárral és sárguló levelekkel.",
+			"A sziklák külső oldalán alacsony, levelekben gazdag zöld növények nőnek."
+		]
+	}
+}

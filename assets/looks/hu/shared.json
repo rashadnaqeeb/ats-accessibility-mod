@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Egy csupasz fa állványzat, deszkapadlókkal oszlopokon, fém csatlakozókkal összerögzítve, körülötte porfelhők szállnak.",
+				"site=middle": "Egy magas fa állványzat, deszkapadlókkal oszlopokon, fém csatlakozókkal összerögzítve, belsejében egy félig a földbe temetett épület emelkedik ki a talajból.",
+				"site=late": "Alacsony fa állványzat áll a falak körül."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Egy zárt, szürkéskék bimbó nő az épületen, élénkzöld levelek gyűrűjében.",
+				"cysts=many&storm=no": "Zárt, szürkéskék bimbók nőnek az épületen, mindegyik élénkzöld levelek gyűrűjében.",
+				"cysts=one&storm=yes": "Egy hatalmas, nyílt virág nő az épületen, halvány ibolyaszínű szirmokkal, amelyek a végükön sötétkékek, és piros és türkiz foltok tarkítják őket.",
+				"cysts=many&storm=yes": "Hatalmas, nyílt virágok nőnek az épületen, halvány ibolyaszínű szirmokkal, amelyek a végükön sötétkékek, és piros és türkiz foltok tarkítják őket."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Sűrű, mély kékeszöld köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Bay&season=Clearance": "Sűrű, világos kékeszöld köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Bay&season=Storm": "Sűrű, mély tengerészkék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Cave&season=Drizzle": "Sűrű, acélkék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Cave&season=Clearance": "Sűrű, halvány szürkéskék köd, szinte fehér, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Cave&season=Storm": "Sűrű, mélykék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Coral Forest&season=Drizzle": "Sűrű, ibolyakék köd, világosabb kék foltokkal, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Coral Forest&season=Clearance": "Sűrű lila köd, majdnem bíborszínű, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Coral Forest&season=Storm": "Sűrű, mély kékesibolya köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Sűrű, mély tengerészkék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Sűrű, világos kékeszöldeskék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Sűrű, mély királykék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Moorlands&season=Drizzle": "Sűrű, halvány égszínkék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Moorlands&season=Clearance": "Sűrű, nagyon halvány, fehéresen kék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Moorlands&season=Storm": "Sűrű, közepes kék köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Poro Biome&season=Drizzle": "Sűrű, tengerzöld köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Poro Biome&season=Clearance": "Sűrű, élénk kékeszöld köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Poro Biome&season=Storm": "Sűrű, sötét kékeszöld köd, a szélek felé sötétkékbe váltva, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Royal Woodlands&season=Drizzle": "Sűrű, kékesszürke köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Royal Woodlands&season=Clearance": "Sűrű, halvány szürke köd, halvány orgonaszínű árnyalattal, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Royal Woodlands&season=Storm": "Sűrű, mélykék köd, halvány ibolyaszínű árnyalattal, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Sealed Biome&season=Drizzle": "Sűrű, élénkkék köd, világosabb sávokkal, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Sealed Biome&season=Clearance": "Sűrű, tompa sötét ibolyaszínű köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Sealed Biome&season=Storm": "Sűrű, nagyon sötét tengerészkék köd, majdnem fekete, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Wasteland&season=Drizzle": "Sűrű, poros barnássárga köd borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Wasteland&season=Clearance": "Sűrű, aranyos okkersárga köd, majdnem mustársárga, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=Wasteland&season=Storm": "Sűrű, tompa sötétbarna köd, enyhe mályvaszínű árnyalattal, borítja az egész tisztást, egészen a szélén álló fákig.",
+				"biome=The Marshlands&season=Drizzle": "Halvány kékesszürke szálakból álló háló borítja az egész tisztást, egészen a szélén álló fákig. Alatta a talaj sötét, szinte fekete kék, és a réseken rozsdanarancs látszik át.",
+				"biome=The Marshlands&season=Clearance": "Halvány szálakból álló háló borítja az egész tisztást, egészen a szélén álló fákig. Alatta a talaj indigókék, és a réseken tompa rozsdanarancs látszik át.",
+				"biome=The Marshlands&season=Storm": "Halvány kékesszürke szálakból álló háló borítja az egész tisztást, egészen a szélén álló fákig. Alatta a talaj sötét tengerészkék, és a réseken csak egy kevés rozsdanarancs látszik át.",
+				"biome=other": "Sűrű köd borítja az egész tisztást, egészen a szélén álló fákig."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "A felszíne sima, halvány, sötétebb csíkok futnak át rajta hosszú, ferde sávokban.",
+				"biome=Cursed Royal Woodlands": "Sok sötét, majdnem fekete csík fut át a felszínén hosszú, ferde sávokban.",
+				"biome=Moorlands": "A felszíne sima, puha, sötétebb felhőfoltok vonulnak át rajta."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Az alatta lévő talajból semmi sem látszik."
+			},
+			{
+				"marker=dangerous": "A tisztás közepe felett egy vadállat halvány csontkoponyája lebeg, hosszú, keskeny orral és kivicsorított fogakkal, elölről nézve. Két nagy, sötétbarna szarv kunkorodik ki a fejéből két oldalra, szoros spirálban végződnek, és apró tövisek vannak rajtuk.",
+				"marker=forbidden": "A tisztás közepe felett egy fekete, tüskés pajzs lebeg, farkasfej alakú, hegyes fülekkel, a szélén piros fénnyel. Rajta egy morgó vadállat halvány csontkoponyája látható, izzó piros szemekkel, sötét repedéssel a homlokán és tágra nyitott, hosszú agyarakkal teli állkapoccsal.",
+				"marker=none&info=yes": "A tisztás közepe felett egy kis narancssárga rombusz lebeg sötét szegéllyel és fekete i betűvel."
+			},
+			{
+				"marker=dangerous&info=yes": "A jobb oldali szarv hegye mellett egy kis narancssárga rombusz van sötét szegéllyel és fekete i betűvel.",
+				"marker=forbidden&info=yes": "A pajzs jobb felső részén egy kis narancssárga rombusz van sötét szegéllyel és fekete i betűvel."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Sötétkék viharfelhők borítják a tájat, nehéz, kavargó rétegekben, tengerészkék és palaszürke színben.",
+			"Vékony esőcsíkok hullanak át rajtuk, és néhány halvány, sötét cikcakkvonal fut át rajtuk.",
+			"Az alatta lévő tájból semmi sem látszik.",
+			{
+				"marker=object": "Egy arany kérdőjel lebeg a felhők felett."
+			}
+		]
+	}
+}

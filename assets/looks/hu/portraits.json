@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"Egy csuklyás nő arca, elölről nézve, az egyik fele szép, a másik fele torz.",
+			"A bal fele sima, világos bőrű, rózsaszín arcú, pirossal szegélyezett ibolyakék szemű, mellette rézszínű hullámos hajjal.",
+			"A jobb oldalon a hús kékesszürke és csavarodott.",
+			"Egy duzzadt, szemhéj nélküli szem dülled ki belőle egy vastag, ráncos száron, sárgásfehér, kis piros pupillával.",
+			"Az a szem alatt egy sor vékony, tűéles fog hasítja az arcát.",
+			"A felső ajka piros, az alsó fényes kék, és a száj ferdén húzódik a csavarodott oldal felé.",
+			"Tompa lila csuklyát visel, és egy halványkék csáp kunkorodik fel a válla mellett."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Egy kék csuklyás arc, nagyon közelről, az orrot és a szájat fém maszk takarja, oldalra néz a nézőre.",
+			"A csuklya széle arany, mély ívekre vágva, amelyek a szem mellett éles hegyben találkoznak.",
+			"Az arc alakja emberi, sima szürkéslila bőrrel és nehéz, sötét szemöldökkel.",
+			"Csak az egyik szem látszik, élénkpiros, fekete szegéllyel, és a tekintete hűvös és figyelő.",
+			"A maszk sötét fémből van, ék alakú, élesen kiemelkedő gerinccel az elején, és két hosszú acél szemfog lóg az alsó széléről.",
+			"Fényes kék haj hullik a homlokára, és fürtökben lóg a maszk mellett."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Egy denevér szinte emberi arccal, kék csuklyában és fém maszkban, hosszú karokkal szélesen kitárva, viharos piros ég előtt.",
+			"A denevér a bal oldalon van, és oldalra néz a nézőre.",
+			"A bőr szürkéslila, és az egyetlen szem, amely látszik, élénkpiros.",
+			"A hegyes maszk az orrot és a szájat takarja, és két hosszú szemfoga van.",
+			"A csuklya szélén arany szegély van, a homlok fölött ívelt arany csőrrel.",
+			"Egy nagy fül, kívül szürke, belül piros, áll fel a csuklya mellett, és kék hajfürtök lobognak ki belőle a szélben.",
+			"Arany páncél borítja a mellkasát, benne egy izzó narancspiros gömbbel.",
+			"A karok csupaszok és halványszürkék, és sötétpiros szárnybőr lóg abból, amelyik jobbra felnyúlik."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"Egy öreg hód arca sötétzöld csuklya alatt, nagyon közelről.",
+			"A bőre vörösesbarna és mélyen ráncos, az apró, sötét, félig csukott szemei alatt táskákkal.",
+			"Vastag szemöldöke egyenetlenül összehúzódik, ami kétkedő kifejezést ad neki.",
+			"Az arca közepén egy nagy, kerek, fényes kékesfekete orr van.",
+			"Vastag fehér bajusz terül szét mindkét oldalon, az egyik vége felkunkorodik.",
+			"Alatta egy sötét alsó ajak és egy teljes fehér szakáll van.",
+			"A szája sarkában egy pipa vékony sárga szárát tartja."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Egy öreg hód egy nagy sötétzöld csuklyában pipázik, homályos kék fényben.",
+			"A bal oldalon van, a feje az egyik oldalra billenve, és gyanakodva néz a nézőre.",
+			"Az arca vörösesbarna és ráncos, apró, összehúzott szemekkel vastag szemöldök alatt, és egy kerek, fényes kékesfekete orral.",
+			"Széles fehér bajusza van, az egyik végén felkunkorodva, és teljes fehér szakálla.",
+			"Az arcától jobbra vastag barna keze tartja a pipát.",
+			"A pipának vastag, sárga fából készült feje és hosszú szára van, amely a szája sarkáig ér.",
+			"Meleg fény esik az arcára és az ujjperceire, és a kép jobb oldala feketébe halványul."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"Egy hatalmas rovar arca, elölről nézve, kemény, csiszolt, barnássárga páncéllal borítva, élénkpiros szemekkel.",
+			"A páncél felül széles, és alul tompa orrban keskenyedik.",
+			"Mindkét oldala felül magas csúcsba emelkedik, és a csúcsok között mély bevágás van, amelyet sötétpiros, foltos hús tölt ki.",
+			"A szemeknek résszerű pupillájuk van, és az orr felé lejtenek, így az arc dühösnek látszik.",
+			"Két nagy, ívelt fekete fogó lóg az arcok alatt, és a hegyük az áll alatt keresztezi egymást.",
+			"Vastag, bordázott barna test látszik az árnyékban mögötte."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"Egy róka arca, nagyon közelről és elölről nézve, pupilla nélküli, izzó kék szemekkel.",
+			"A szőre középen sárgásarany, az arcán mélynarancs, és a homlokán levél alakú csomókban nő.",
+			"Az arc egy része fából van.",
+			"A jobb oldali szem alatt a bőr fekete, ráncos kéreg, és fölötte egy szürke gyökér fut át a homlokon.",
+			"Az orra sötét kékeszöld, az orrlyukakban kék fénnyel.",
+			"Alatta a száj komoran lefelé görbül, a szélein kis fogakkal.",
+			"Szürke, tüskés horgok kunkorodnak ki az állkapcsból és a fülekből."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"Egy róka feje és válla, egyenesen előre nézve, izzó kék szemekkel, sötétkék erdőben.",
+			"Narancs és arany szőr áll ki hegyekben az arca körül, a szemöldök fölött levél alakú csomókkal.",
+			"A jobb oldali szem alatt a bőr fekete, ráncos kéreg, és fölötte egy csavarodott gyökér fut fel a homlokon.",
+			"Kék fény ragyog az orrlyukakban, és az alatta lévő száj komoran lefelé görbül.",
+			"Sötét horgok és indák kunkorodnak ki az arcából.",
+			"Az álla alatt egy folt halvány szőr van, és mindkét válláról egy nagy, bordázott szürke szarv ível kifelé hegyben végződve.",
+			"A róka mögött, mindkét oldalon, görbe fatörzsek halványulnak kék ködbe."
+		]
+	},
+	"Frog": {
+		"text": [
+			"Egy nagy zöld béka feje és válla, közelről és oldalról nézve, jobbra fordulva.",
+			"Nyugodtnak és nagyon elégedettnek látszik magával.",
+			"A szeme narancspiros, sötét pupillával, mélyen a kékesfekete bőrredők között.",
+			"A szem fölül egy vastag szarv mutat egyenesen hátra, az alján zöld, azután sárga, azután narancssárga, és egy második szarv piros hegye látszik mögötte.",
+			"A hosszú száj enyhe mosolyban ível, éppen annyira nyitva, hogy belül a piros látszik.",
+			"A száj alatt egy hatalmas, halvány torok lóg sok nehéz redőben.",
+			"Az alatta lévő váll élénkzöld, sötétebb foltokkal.",
+			"A háttér sima krémszínű."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Egy hatalmas szarvas béka erős esőben, oldalról nézve, mögötte szürke hegyekkel.",
+			"A béka a bal oldalon van, jobbra fordulva, felemelt állal, nyugodt, büszke tekintettel.",
+			"A szarvai a szemek fölül mutatnak hátra, az alján zöldek, azután sárgák, narancssárgák és pirosak.",
+			"A szeme élénkpiros, sötét, ráncos szemhéjjal, és a hosszú, halvány száj halvány, önelégült mosolyban ível.",
+			"A száj alatt a fehér torok vastag redőkben lóg, egy foltos zöld vállig, amelyen nagy izmok vannak.",
+			"A széles hát palakék.",
+			"Esőcsíkok szelik át a mélykék eget, és a jobb oldali csipkézett hegyek árnyékba halványulnak."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"Egy fiatal nő arca égkék bőrrel, nagyon közelről, borostyánszínű szemmel lefelé nézve.",
+			"Távolinak és kissé szomorúnak látszik.",
+			"A szeme körül a bőr fekete, alattuk és az orrnyergén át egy sáv szakadozott fehér toll fut.",
+			"Kisebb tollak simulnak a homlokára és az arcára.",
+			"Az orra hegye barna, az ajka fent sötét, lent rózsaszín.",
+			"Laza ezüstszürke haj hullik az arca körül és az egyik szemöldökén át, egy csuklya halvány széle alatt."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Egy kék bőrű nő, egy nagy krémszínű csuklyában, hűvös, szomorú arckifejezéssel lefelé néz a nézőre.",
+			"A szeme borostyánszínű, és a körülötte lévő bőr fekete, és fehér tollak terülnek el alattuk az orrán és az arcán át.",
+			"Az orra hegye barna, az ajka rózsaszín, és hullámos ezüst haj lóg le az arca mindkét oldalán.",
+			"A csuklya bélése aranybarna.",
+			"Az eleje messze előre nyúlik a feje fölött hosszú hegyben, amely a végén lehajlik.",
+			"Halvány tollak borítják a vállát, és hosszú fekete tollak állnak fel mögötte.",
+			"Az ég viharos lila és kék, és jobbra feketébe halványul."
+		]
+	},
+	"Human": {
+		"text": [
+			"Egy sápadt fiatal nő arca sárga esőcsuklyában, közelről, oldalra néz a nézőre.",
+			"Fáradtnak látszik, de nem fél.",
+			"Nehéz szemhéja van, sötétbarna szeme alatta árnyékokkal, és hosszú orra, amely kissé rózsaszín.",
+			"Az egyik vastag fekete szemöldöke kissé felemelkedett, és a kis rózsaszín szája zárva van.",
+			"Nedves fekete haj lóg hullámos tincsekben az arca mindkét oldalán.",
+			"A csuklya kopott és gyűrött, a varrás mentén durva öltésekkel.",
+			"Mögötte ível a sötét vörösesbarna belseje egy nagy fa héjnak, amelyet a hátán hord."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Egy fiatal nő sárga esőkabátban, a hátán egy nagy fa héjjal, homályos, ködös erdőben.",
+			"A bal oldalon van, és a csuklyája alól néz a nézőre, fáradtan és nyugodtan.",
+			"A bőre sápadt, az orra hosszú és kissé rózsaszín, és árnyékok vannak a barna szeme alatt.",
+			"Nedves fekete hajtincsek lógnak le egy széles, felhajtott gallérra.",
+			"A kabát gyűrött és fényes, a csuklyán durva öltésekből álló varrással.",
+			"Egy vastag, sötét bőrpánt a vállán tartja a héjat, és a vörösesbarna belseje a feje fölé ível mögötte.",
+			"A jobb oldalon kékeszöld fény ragyog elmosódott fatörzsek között."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"Egy gyík feje egy széles, sötétbarna kalapban, oldalról nézve, nyitott állkapoccsal.",
+			"Kis, halvány szeme dühösen mered egy nehéz, mérges szemöldök alól.",
+			"A pofa hosszú felső része ráncos barna bőr, a hegyén sima sárga lemezzel.",
+			"Apró, éles fogak sora szegélyezi a szájat.",
+			"Az alsó állkapocs halvány és húsos, az arcnál vastag izommal, és egy vékony fekete szakáll lóg az állról nedves hegyben.",
+			"A nyaka hosszú, mély ráncokkal.",
+			"Ferde eső esik egy palaszürke ég előtt."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"Egy öreg, szakállas gyík feje egy hatalmas, kerek, sötétbarna kalapban, erős éjszakai esőben.",
+			"A bal oldalon van, oldalról nézve, hosszú pofája jobbra mutat.",
+			"A bőre barna és bőrszerű, egy kis, dühösen meredő szem körül redőkkel, és egy sima sárga lemez borítja a pofa hegyét.",
+			"Az állkapcsok nyitva vannak, apró hegyes fogak soraival, némelyik barnára foltosodott.",
+			"Az alsó állkapocs fehér, alatta szakadozott fekete szakállal, és a torka rózsaszínes szürke és mélyen ráncos.",
+			"Fekete haj lóg le a nyaka mögött.",
+			"A kép jobb oldala üres, sötétszürke ég."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"Egy nagyon öreg, hosszú hajú lény feje ráncos, majdnem emberi arccal és széles, lapos csőrrel, mint a kacsacsőrű emlősé.",
+			"Jobbra néz, és összeráncolja a homlokát.",
+			"A csőr kékesszürke és a végén szögletes, és mindenütt kunkorodó spirálokkal van kifaragva.",
+			"Fölötte laza, rózsaszínes bőr lóg mély redőkben a homlokon és az egyetlen látszó szem körül.",
+			"Az a szem élénk türkizkéken izzik egy szakadozott fekete szemöldök alatt.",
+			"Hosszú, sötét, szürkésbarna csíkos haj lóg az arca körül, és vastag, bozontos szürke szakáll nő a csőr alatt.",
+			"A háttér sima, ködös szürke."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Egy nagy, kerek, kopasz fej szemek nélkül és nagyon széles vigyorral, vastag piros szőrrel körülvéve.",
+			"A bőre barnássárga és bőrszerű, repedésekkel és kis dudorokkal borított, kékes árnyékokkal.",
+			"Ahol a szemnek lennie kellene, a bőr egy nagy spirálban kiemelkedik.",
+			"Alatta egy hatalmas száj van, egy ferde rés, amely átfut a fejen, és az egyik végén felfelé kunkorodik.",
+			"Benne sok egyenetlen sárga fog zsúfolódik, egy vastag, kékesszürke alsó ajak fölött.",
+			"A fej előre van billentve, és a vigyor ravasz."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"Egy félig sárkány férfi feje, füstös piros fényben.",
+			"A feje lehajtva, és halványan mosolyog, magabiztosan és kegyetlenül.",
+			"Vastag, hegyes, egymást fedő pikkelyek borítják a fejét a haj helyett, acélkékek, rozsdaszínű szélekkel.",
+			"A szemöldöke fölött szaggatott hegyekben állnak fel, és egy sor pikkely fut le a szemei között az orra hegyéig.",
+			"A szemei narancssárgán izzanak.",
+			"A pikkelyek alatt az arca emberi, sápadt és vékony, magas arccsontokkal, vékony ajkakkal és erős állkapoccsal.",
+			"Néhány kis kék pikkely nő az állkapocs mentén."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"Egy hatalmas öreg rozmár feje, magasra tartva egy hideg kék ég előtt.",
+			"Az orrán át lenéz, szigorúan és büszkén.",
+			"Apró szemei halványkéken csillognak egy vastag fehér szemöldök alatt, és rövid, merev fehér haj borítja a feje tetejét.",
+			"Két vastag agyar lóg a felső ajkából a kép alsó szélén túlra, halvány aranyszínűek, ahol a fény éri őket.",
+			"Hatalmas orcáin bajuszszálak és régi sebhelyek vannak, és az orrán arany gyűrű van átfűzve.",
+			"A nyakának bőre sötét kékesszürke, és nehéz redőkben lóg, a matt bronz páncél ívelt szélei fölött."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"Egy élénkzöld béka feje kis, kerek szemüvegben, jobbra néz, enyhe rosszallással.",
+			"A szemüveg lent ül a pofáján, és egy bőrszíj fut fel róla a szemek között.",
+			"A lencséi homályosak, és az egyik megrepedt.",
+			"A megrepedt lencse mögött, és nem takarva általa, egy nagy piros szem van függőleges fekete pupillával és vastag, sötét szemhéjjal.",
+			"Két magas, hegyes szarv emelkedik a szemek fölé, szaggatott piros szélekkel, és az egyiknek a belső oldala mélykék.",
+			"A széles száj összeszorítva, és az alsó ajak és a torok téglavörös.",
+			"A nyaka körül fehér gallér van.",
+			"A háttér mélyzöld."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"Egy szakállas férfi arca egy nagyon nagy kalapban, az egyik szemén gépi szemlencsével.",
+			"Nyugodtnak és kissé kétkedőnek látszik.",
+			"A kalap vastag, göcsörtös és sárgásbarna, és a karimája kitölti a kép egész tetejét.",
+			"Alatta narancspiros csuklyát visel.",
+			"Az arca enyhén ráncos, nyírt bajusszal és rövid sötét szakállal, amely az állán őszül.",
+			"Az egyik barna szeme egy négyszögletes fekete szemüveg egyik felén át néz.",
+			"A másik lencse helyén egy rövid acélcső van, a végén izzó piros-narancssárga üveggel, amelyet egy bőrszíj tart, amely felfut a homlokán."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"Egy holló feje, oldalról nézve és jobbra fordulva, kékesfekete, egy izzó narancssárga szemmel.",
+			"A csőre hosszú és nehéz, és éles hegyben hajlik lefelé.",
+			"A szem fölött ezüst szélű tollak ívelnek hátrafelé.",
+			"A szem körül és alatta az arcot sima, kékesfekete lemezek borítják, és további lemezek futnak le a torkon hosszú gerincekben.",
+			"A szem mögött egy hosszú, hegyes, szürkéslila fül van, amely hátrafelé áll ki vastag fekete tollakból.",
+			"A test elvész a sötétségben, és a holló mögött halvány szürkéskék fény esik csíkokban."
+		]
+	}
+}

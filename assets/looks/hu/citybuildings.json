@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Egy ferde, favázas házak élénk narancssárga tetővel, szorosan egymás mellett, kék ég alatt.",
+			"Mögöttük egy hatalmas, szürke kőtorony áll, olyan nagy, hogy csak az alja fér a képbe."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Egy vastag, négyzet alakú torony fehér téglából, sötét fémpántokkal körülötte és sárgaréz csövekkel az oldalán.",
+			"Mellette egy favázas ház áll mélykék tetővel, és fekete füst vonul át az ég előtt mögötte."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"Egy magas, favázas épület oldala, a barna gerendák között fehér, fa erkéllyel egy kék tető alatt.",
+			"Alacsonyabb kék tetők vannak jobbra, egy párás zöld erdő és egy szürke ég előtt."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Egy nagy, szürke kő bejárat, tetején két ívelt, arany szegélyű tetőcsúcs egymás fölött.",
+			"Széles lépcső vezet fel egy piros, ívelt ajtóhoz, két oldalán izzó borostyánszínű ablak van, és zöld növények lógnak le a párkányokról."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Egy fehér kő templom vastag, négyzet alakú tornyokkal és meredek, halvány kék tetőkkel.",
+			"Narancssárga fény tölti meg az ívelt ajtónyílását és a csúcsíves ablakait, mögötte az ég nehéz szürke."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Egy nagy, favázas csarnok egy füves emelkedőn, kék tetővel és két kerek, fa toronnyal.",
+			"Három fa kerék van az oldalához erősítve, a legnagyobb a csarnok magasságának fele."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Egy vékony fekete torony egy csupasz sziklán, tetejéről kék villám csap ki.",
+			"Kék fény világít a keskeny ablakaiban és a tetején lévő ívelt karmok között, és narancssárga láva folyik le egy sötét hegyen mögötte."
+		]
+	}
+}

@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Egy óriási koponya halvány, kékesszürke sziklából, a felső fogai alatt sötét barlanggal.",
+			"A koponya hátsó része durva, lekerekített dombként fekszik a földön, az arca pedig elöl felemelkedik.",
+			"Alsó állkapocs nincs. Egy vastag sziklalap lejt le mindkét arccsonttól a földig, és a barlang a két lap között nyílik.",
+			"A rövid fogsor fölött van az orrlyuk, sötétpirosre festve, és két mély, kerek szemgödör.",
+			"A fölöttük lévő homlokot hosszú ráncok borítják.",
+			"Sárgászöld moha és rozsdavörös csíkok futnak le az arccsontokon.",
+			"A koponya egy hatszögletű, lépcsős talapzaton áll, amely halvány, repedezett kőből van."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Egy kis, tető nélküli erőd: egy hatszögletű kőfalgyűrű egy csupasz udvar körül, az egyik sarkán egy négyszögletes toronnyal.",
+			"A torony alacsony és vastag, de jóval a fal fölé emelkedik.",
+			"Sötét kékesszürke téglából épült, keskeny, csúcsíves ablakokkal.",
+			"Lapos teteje szélesebb, mint maga a torony, és mindegyik sarkán egy nagy kőtömb van.",
+			"A fal sötét, repedezett kőből van, a tetején halványzöld lapokkal, és a többi sarkon egy-egy vastag oszlop támasztja.",
+			"Ajtó nélküli csúcsíves bejáratok nyílnak az oldalain.",
+			"Az erőd egy hatszögletű, lépcsős talapzaton áll, amely kopott kékeszöld kőből van."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"Egy hatalmas öreg fa tönkje egy szomorú öregember arcával.",
+			"A tönk teteje ferdén letört, és élénkzöld moha borítja ott, ahol a haja lenne.",
+			"Vastag szemöldöke is moha. A közepén aggodalmasan felfelé ível, apró, sötét szemek fölött, amelyek alatt nehéz táskák vannak.",
+			"Hosszú, keskeny orra és lecsüngő, zöld mohából álló bajusza van.",
+			"A bajusz alatt a kéreg mély redőkben fut le, amelyek a szakállát alkotják, és a tönk talpában kiszélesednek.",
+			"Az arc kérge meleg, világosbarna.",
+			"Mindkét oldalon egy vékony, csupasz ág áll ki.",
+			"A tönk egy hatszögletű, lépcsős talapzat közepén áll, amely halvány kékeszöld kőből van."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Három apró, üres ház áll laza háromszögben, közöttük sötét sziklatömbökkel.",
+			"Mindegyiknek szürkésfehér vakolt fala van halvány oszlopok között, és meredek, mélykék teteje vastag, kiemelkedő szélekkel.",
+			"Az egyik ház valamivel nagyobb a többinél, az egyik oldalán egy rövid szárnnyal.",
+			"A házak különböző szögben dőlnek, és az egyik olyan mélyen süllyedt, hogy a falai alig emelkednek a föld fölé.",
+			"Nincs ajtajuk és rendes ablakuk, csak néhány kis fekete lyuk a vakolatban.",
+			"A sziklatömbök éles szélűek és kékesfeketék, és némelyik olyan hosszú, mint egy ház.",
+			"Az egész egy hatszögletű, lépcsős talapzaton áll, amely kékeszöld kőből van, sárgás moha foltjaival."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Egyetlen rongyos sátor, mellette egy oszlopon fekete zászlóval.",
+			"A sátor hosszú és alacsony, két lejtős oldala a tetején találkozik, és két vastag fa rúd között függ, mindkét végén egy-egy.",
+			"Az oldalai halvány, foltozott vászonból vannak.",
+			"Éles szélű, élénkpiros folt fut le rajtuk a tetejétől, és a sátor két vége sötétpiros.",
+			"Rövid kötelek kötik le az oldalakat cölöpökhöz.",
+			"A zászló egy keresztrúdról lóg egy vastag oszlopon, amely magasabb a sátornál. Sima fekete szövet, az alján hegyesre vágva.",
+			"A talapzaton más nem áll, amely hatszögletű, lépcsős és repedezett kékeszöld kőből van."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Egy óriási, emberszerű koponya dühös arckifejezéssel, sziklák között fekve.",
+			"A csont régi és megsárgult, a koponya teteje széles, sima és boltozatos.",
+			"Mély ráncok futnak fel a homlokon két élesen ferde szemöldök között, az üres fekete szemgödrök fölött.",
+			"Az orr egy sötét, háromszögletű lyuk, alatta pedig egy sor nagy felső fog nyugszik a földön.",
+			"Az alsó állkapocs hiányzik.",
+			"Sötét kékesszürke kőtömbök fekszenek az oldalához és a hátához, nagyjából az arccsontok magasságáig.",
+			"A koponya és a sziklák egy hatszögletű, lépcsős talapzaton fekszenek, amely halvány, repedezett kőből van, néhány mohafolttal."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"Egy óriási kagyló, tágra nyitva, benne egy sziklatömb méretű gyönggyel.",
+			"Az alsó héj laposan fekszik, és éles tüskék állnak ki a pereme mentén mindenfelé.",
+			"A felső héj a gyöngy mögött áll fel, és előre hajlik fölötte, a szélén tompa, horgas hegyek vannak.",
+			"Belül mindkét héj élénk, izzó narancssárga.",
+			"A gyöngy krémfehér és nagyon fényes.",
+			"A kagyló külseje tompa elefántcsontszínű, hátul zöldesebb, ahol hosszú bordák terjednek felfelé a zsanértól.",
+			"Egy hatszögletű, lépcsős talapzaton nyugszik, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Egy nagy fenevad csupasz bordái és törött gerince, félig a földbe temetve.",
+			"A gerinc vastag, halvány csontokból álló ívelt sor, amely középen keresztben fekszik, egy hézaggal.",
+			"Mindkét oldalon hosszú, éles bordák állnak ki a földből, és egymás felé hajlanak.",
+			"Némelyik magas, mások alacsonyak vagy nagyrészt eltemetettek.",
+			"Koponya nincs.",
+			"Éles szélű, kékesfekete sziklák fekszenek a csontok körül.",
+			"Alattuk egy hatszögletű, lépcsős talapzat van kékeszöld kőből, sárga moha foltjaival."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Kihegyezett cölöpökből álló durva torlasz, mellette egy oszlopon üres táblával.",
+			"A torlasz egy hosszú gerenda, amelyet három pár keresztezett cölöp tart a föld fölött.",
+			"Mindegyik cölöp egy vastag fa rúd, éles hegyre faragva, a hegy alatt kék szalaggal.",
+			"Minden párban az egyik cölöp magasabb, és jóval a gerenda fölé nyúlik.",
+			"A tábla egy sima deszka, az oszlopára erősítve, rajta semmi sincs írva.",
+			"Sötét, szögletes sziklatömbök fekszenek a cölöpök tövében és az oszlop körül.",
+			"Az egész egy hatszögletű, lépcsős talapzaton áll, amely mohás kékeszöld kőből van."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Egyetlen nagyon nagy aranyszínű növény, hatalmas levelek vastag csomója, amely egyetlen pontból nő.",
+			"A levelek szélesek és merevek, a szélükön mély, hegyes fogakkal, és sok hegyük horogként kunkorodik le.",
+			"A legmagasabbak egyenesen állnak középen.",
+			"A többi rétegekben kifelé hajlik, egészen az alul lévő kicsi, gyűrött levelekig.",
+			"Halvány, meleg aranyszínűek, a csomó belsejében narancsbarnára váltanak.",
+			"A növény egy hatszögletű, lépcsős talapzat közepén nő, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Magas, éles jégtüskék csoportja, amelyek egyenesen felfelé nőnek egy kő talapzatból.",
+			"Élénk, izzó türkizkékek, tökéletesen simák, és mindegyik nagyon finom hegyben végződik.",
+			"A legmagasabb a talapzat egyik széle közelében áll, és többszöröse a legkisebb magasságának.",
+			"A többi szétszórva áll a talapzat többi részén, mindenféle méretben.",
+			"Alul a nagyobb tüskék vastag, göcsörtös jéggé szélesednek, amely szétterül a köveken.",
+			"A legmagasabb alatt ez a jég kinyúlik a talapzat lépcsői fölé.",
+			"A talapzat hatszögletű, és tompa szürkészöld kőből van."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Három nagy sötétkék kőgyűrű forog a levegőben egy izzó golyó körül, körülöttük kék villámokkal.",
+			"Semmi sem tartja őket, és semmi sem köti össze őket.",
+			"A gyűrűk egymásban vannak, mindegyik a saját szögében megdöntve.",
+			"A két külső gyűrű keskeny és sima, fekete, kékeszöld és élénkkék keverék árnyalataiban.",
+			"A belső gyűrű széles és lapos, négy szakaszból áll, ívelt rúnákkal, amelyek élénkkéken izzanak.",
+			"A középen lévő golyó spirállal van kifaragva, és ugyanolyan kéken izzik.",
+			"Villás villámok nyúlnak ki a gyűrűkből a föld fölé, kék fény veszi körül őket, és kerek fehér szikrák sodródnak el mellettük.",
+			"Alattuk egy csupasz, hatszögletű, lépcsős talapzat van halvány, mohás kőből."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Egy nagy csupasz szürke sziklahalom, az egyik végén alacsony, sötét barlanggal és előtte egy rövid fa teraszszal.",
+			"A szikla a barlang szája fölött a legmagasabb, mögötte lejt le.",
+			"A felülete ráncos és redőzött, zöld és sárgás moha foltjaival.",
+			"A terasz néhány ívelt barna deszka.",
+			"A belső vége a barlangba van ékelve, a külső vége pedig két vastag fa oszlopon nyugszik, amelyeknek a tetejük közelében kék szalag van.",
+			"Kisebb sziklatömbök fekszenek a szikla oldalainak támaszkodva.",
+			"Az egész egy hatszögletű, lépcsős talapzaton áll, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Két óriási kőkard, hegyével lefelé a földbe szúrva.",
+			"Különböző irányokba dőlnek, az egyik nagyobb a másiknál, és mindegyik pengéjének az alsó része el van temetve.",
+			"A markolatuk halvány, kopott kőből van, hosszú, kerek fogóval, a végén gombbal, és széles, kicsorbult keresztvassal.",
+			"A pengék szélesek és acélkékek, a szélükön csorbákkal, és a közepükön végig egy sötét, rozsdafoltos mezővel.",
+			"A nagyobb penge egészen át van repedve a föld közelében.",
+			"Kékesfekete sziklatömbök fekszenek a kardok körül, egy hatszögletű, lépcsős talapzaton, amely mohás kékeszöld kőből van."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Nagyon nagy kék kristályok szoros csomója, amelyek a középponttól mindenfelé kifelé dőlnek.",
+			"Kettő közülük sokkal magasabb a többinél, az alján vastag, és éles hegyben keskenyedik.",
+			"A kisebbek e kettő alja körül nőnek.",
+			"A kristályok élénk, tiszta kékek, rajtuk mindenütt halványabb vonalak hálójával, és a hegyük felé sötétkékre sötétednek.",
+			"Az oldaluk lapos, köztük éles élekkel.",
+			"Egy hatszögletű, lépcsős talapzat közepéből nőnek, amely tompa szürkészöld kőből van."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Egy hatalmas, kövér, aranyszínű varangy, összehajtott lábakkal ül, az arcán önelégült kifejezéssel.",
+			"Duzzadt álla kidülled elöl, és majdnem a teste felét kitölti.",
+			"Az áll fölött egy nagyon széles száj van, összeszorított ajkakkal, amelyek a sarkokban lefelé görbülnek.",
+			"Fölötte két kerek, halvány szem van sötét, résszerű pupillával, félig nehéz szemhéjjal takarva.",
+			"A hát mögötte simán lejt le, a lábak pedig az oldalán sima, kerek dudorok.",
+			"Az arany mély és fényes, a redőkben barna árnyékokkal, kékes foltokkal, és az állon világosabb vonalak hálójával.",
+			"A varangy egy hatszögletű, lépcsős talapzat közepén ül, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Egy magas zöld menhir lebeg a levegőben, láncokkal lefelé tartva.",
+			"A kő valamivel a közepe fölött a legszélesebb. Fölül magas csúcsban, alul tompa hegyben keskenyedik, és ez az alsó hegy közvetlenül a föld fölött lebeg.",
+			"Smaragdzöld, türkizkék árnyalatokkal.",
+			"Az eleje ívelt vonalakkal van kifaragva: egy kis rombusz alakú szem fent, két szár, amely onnan lefelé kunkorodik, és egy széles holdsarló, amelynek a végei felfelé néznek.",
+			"A holdsarló alatt egy vastag, sötét vas gallér fut körül a kövön.",
+			"Három nehéz, kékesfekete lánc lejt le a gallértól rövid fa cölöpökhöz.",
+			"A cölöpök egy csupasz, hatszögletű, lépcsős talapzat szélén állnak, amely halvány kékeszöld kőből van."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"Egy kicsi, szilárd kolostor, két emeletes, falai körül nagy sziklatömbökkel felhalmozva.",
+			"A felső emelet sokkal kisebb, mint az alsó, és a teteje közepén áll.",
+			"Mindegyik emeletnek meredek, mélykék, kétoldalt lejtő teteje van.",
+			"A falak sima, halvány szürkéslila vakolatból vannak, és a föld felé szélesedő vastag oszlopok támasztják az alsó sarkokat.",
+			"Ajtó nem látszik, és ablak sincs, csak néhány apró sötét lyuk.",
+			"A sziklatömbök sötétszürkék és kékeszöldek, és eltakarják a falak alját.",
+			"Alattuk egy hatszögletű, lépcsős talapzat van kékeszöld kőből."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Egy óriási keselyű áll felemelt nyakkal és félig kiterjesztett szárnyakkal.",
+			"Kopasz feje élénkpiros, apró fekete szemekkel és vastag, horgas, kékesfekete csőrrel.",
+			"A hosszú, csupasz nyaka ráncos, tompább piros.",
+			"A mellét halványkék tollak borítják, amelyek a farok felé feketére sötétednek.",
+			"A szárnyai a vállaktól kinyújtva állnak, feketék és kékek, lekerekített végekkel és szaggatott hátsó széllel.",
+			"A keselyű két rózsaszín, karmos lábon áll, és egyenesen előre néz.",
+			"A hatszögletű, lépcsős, halványzöld, repedezett kőből álló talapzaton semmi más nincs."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Négy sötét sírkő áll szorosan egymás mellett szögletes szürke sziklatömbök között.",
+			"Az egyik hátul áll, sokkal magasabb a többinél, háromszögletű tetővel.",
+			"A három előtte vastag, lekerekített tetejű lap, nehéz talapzaton, és mindegyik más szögben dől.",
+			"Mind kékeszöld kőből van, a szélein kicsorbulva, az elején mély, sötét mezővel.",
+			"A mezőkön nincsenek nevek, csak halvány rozsdavörös foltok.",
+			"Az alatta lévő talapzat hatszögletű és lépcsős, ugyanabból a hideg, mohás kőből."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Egy halvány forgószél kavarog egy csupasz kő talapzat fölött, és elég széles ahhoz, hogy a nagy részét eltakarja.",
+			"A szél félig átlátszó, tejszerű, poros fehér.",
+			"Felülről nézve gyűrűket alkot gyűrűkön belül, a közepén üres hellyel.",
+			"Finom, fényes vonalak futnak át a gyűrűkön, és halvány pelyhek szállnak a külső szélén.",
+			"A szél alatt néhány éles szélű, kékesszürke sziklatömb fekszik a talapzat pereme közelében.",
+			"A talapzat hatszögletű, lépcsős és kékeszöld, a közepén sekély mélyedéssel és néhány sárga folttal."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Egy vastag, négyzet alapú kő őrtorony, a tetején nyitott kilátóval, amely fölött élénkkék tető van.",
+			"A falak sötétszürke téglából vannak, és minden sarkon egy vastag téglapillér szélesedik lépcsőzetesen a föld felé.",
+			"E pillérek között minden oldalon egy keskeny, csúcsíves ablak van, belül feketén.",
+			"A tetején a falak kiszélesednek, hogy tartsák a kilátó padlóját, amelynek mindegyik sarkán egy nagy, halvány kőtömb van.",
+			"Mindegyik tömbön egy rövid fa oszlop áll, és a négy oszlop tartja a tetőt, amely kék pala piramis.",
+			"A kilátó üres.",
+			"Néhány szögletes sziklatömb fekszik a torony alja körül, egy hatszögletű, lépcsős talapzaton, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Halvány kőből épült lépcsős piramis, felülről nézve csillag alakú.",
+			"Szintekben emelkedik, mindegyik kisebb az alatta lévőnél, és minden szint széle éles sarkokkal cikkcakkban ki-be megy.",
+			"Türkizkék vizű csatorna fut minden szint párkánya mentén.",
+			"A csatornák közötti falak krémfehérek, kis sötét lyukakkal, és élénkzöld kúszónövények lógnak le rajtuk helyenként.",
+			"A tetején egy sima, hegyes, majdnem fehér piramis van, körülötte egy vékony sötét sávval, és a sáv alatt egy sor keskeny résszel.",
+			"A templom egy hatszögletű, lépcsős talapzaton áll, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Durva állókövek kis köre, a tetejükön fekvő hosszú lapokkal.",
+			"Az állókövek rövid, vastag oszlopok sötét kékesszürke sziklából, repedezettek és durván négyszögletesek.",
+			"A lapok világosabb szürkék, kopott, lekerekített végekkel, és mindegyik két oszlopon nyugszik.",
+			"A kör majdnem teljes, de vannak hézagok, ahol nincs lap fölül.",
+			"Belül csak néhány különálló, sötét sziklatömb van és egy kevés sárga moha a földön.",
+			"A kör egy hatszögletű, lépcsős talapzaton áll, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Hatalmas csápok csoportja emelkedik ki egy fekete ködtócsából.",
+			"A legvastagabbak középen állnak, és a hegyüknél meghajlanak.",
+			"Alul majdnem feketék, felül fényes kékeszöldek.",
+			"Nyílhegyek mintája fut fel a hátukon, és a hegyük alatt élénk bíbor folt van.",
+			"Körülöttük vékonyabb, simább csápok kunkorodnak, a végük közelében kerek fekete lyukakkal.",
+			"A köd alul fekete, ibolyaszínű árnyalattal, és nem látszik benne test.",
+			"A csápok és a köd egy hatszögletű, lépcsős, halvány, repedezett kőből álló talapzat nagy részét beborítják."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Egy óriási kincsesláda, mögötte egy magas narancssárga zászló dől.",
+			"A láda vörösesbarna fából van, magas, lekerekített fedéllel, és vastag, ezüstös acélpántok futnak át a fedelén.",
+			"A fedél elején egy kerek fém lemez van egy dühös oroszlán arcával, amelynek izzó narancssárga szemei vannak.",
+			"Két nehéz zár, mindkét oldalon egy, az arc alatt, tartja zárva a fedelet.",
+			"A zászló az egyik sarok mögül emelkedik, egy fekete vas rúdon, amelynek a tetején lándzsahegy van.",
+			"A szövete sima, sötét narancssárga, puha redőkben lóg egy keresztrúdról, és az alján két hosszú hegyre van vágva.",
+			"Mindkettő egy hatszögletű, lépcsős talapzaton áll, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Egy csuklyás alak óriási kőszobra, amelyből csak a feje, a válla és a mellkasa látszik a föld fölött.",
+			"A csuklya magas és keskeny, elöl széles nyílással.",
+			"Benne nincs arc, csak tömör fekete, két kicsi, ferde, narancssárgán izzó szemmel.",
+			"A csuklya alatt egy köpeny borítja a kerek, nehéz vállakat, és mély redőkben gyűlik össze a mellkason.",
+			"A kő kékesszürke, hátul sima, elöl repedezett, és nem látszanak karok vagy kezek.",
+			"Sziklatömbök fekszenek a szobor körül, egy hatszögletű, lépcsős talapzaton, amely mohás kékeszöld kőből van."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Egy kis kő épület, amely egy ősi templom alakú: hosszú, meredek tető négy sarokoszlopon, alatta hátrébb egy zárt szobával.",
+			"A tetőt vastag, egyenetlen, sötét kékeszöld palák borítják, köztük sárgászöld moha foltjaival.",
+			"Az oszlopok szürke tömbökből álló szilárd alapon állnak, és köztük látszanak a szoba falai.",
+			"Elöl széles lépcsők vezetnek fel az alapon két lejtős fal között.",
+			"A lépcső tetején van a szoba ajtaja. Sötét, függőleges rudakkal, kékesszürke keretben, amelynek a teteje kicsi és csúcsíves.",
+			"Az épület egy hatszögletű, lépcsős talapzaton áll, amely halvány kőből van, moha foltjaival."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Négy magas, törött, halvány, majdnem fehér kőlap áll egymás mellett egyenetlen sorban.",
+			"A középső kettő között egy nagy, kerek darab hiányzik.",
+			"E kettő közül a magasabb mély ívben ki van vágva, és a teteje kinyúlik a hézag fölé.",
+			"A mellette lévő hozzá illő ívben ki van vágva, így együtt egy kör részét alkotják.",
+			"Szögletes rúnák vannak kifaragva az ív mentén mindkettőn.",
+			"A két külső lap alacsonyabb, repedezett és üres, ferde, törött tetővel.",
+			"Sötétkék sziklatömbök fekszenek az alsó részük körül, egy hatszögletű, lépcsős talapzaton, amely kékeszöld kőből van, sárga moha egy foltjával."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Egy arany és türkiz óriási pajzs, koporsó alakú, egy csupasz kő talapzat fölött lebeg.",
+			"Függőlegesen lóg, kissé megdöntve, és alul hegyben keskenyedik, közvetlenül a föld fölött.",
+			"A keret vastag, kopott arany, minden felső sarkán egy bevágással.",
+			"A kereten belül a pajzs élénk türkiz, sötét, kunkorodó repedésekkel.",
+			"Egy arany szörnyfej áll ki a közepéből, nehéz, dühös szemöldökkel, élénkkék szemekkel és hosszú, keskeny orral, amely egyenesen lefelé mutat.",
+			"A pajzs másik oldalán ugyanilyen fej van.",
+			"Az alatta lévő talapzat hatszögletű, lépcsős, és kékeszöld kőből van."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Egy keskeny acélkék kő torony, a tetején négy magas tüskével, az alján pedig egy gyűrű rövidebb tüskével.",
+			"A torony kerek, nehéz kőpántok futnak körülötte, és kifaragott, örvénylő barázdák borítják.",
+			"Nagyjából félmagasságban néhány keskeny ablak élénkpirosen izzik.",
+			"A teteje lapos tetővé szélesedik, csillag alakú jellel kifaragva.",
+			"A négy tüske e tető széle körül áll, vékonyak és szaggatottak, rozsdavörös foltokkal.",
+			"Alul a kő tüskék gyűrűje kifelé dől, el a toronytól.",
+			"Az egész egy hatszögletű, lépcsős talapzaton áll, amely halványzöld kőből van."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"Egy kő ház romja, amelyből csak egy sarok áll még, fölötte piros zászlóval.",
+			"Két nagy, sötét kékesszürke tömbökből álló fal találkozik a sarokban. Ott a legmagasabbak, és mindkét irányban alacsonyodnak.",
+			"A sarok tetején egy vékony rúd egy hosszú, villás végű piros zászlót tart.",
+			"A sarok belsejében törött narancsbarna gerendák dőlnek furcsa szögekben, és két görbe fa lépcső vezet fel egy alacsony kőtömbhöz.",
+			"Elöl egy ép lámpás áll: egy vékony kék oszlop a tetején egy kis narancssárga lámpával, széles tető alatt, felhajló sarkokkal.",
+			"Az egész egy hatszögletű, lépcsős talapzaton áll, amely halvány kékeszöld kőből van."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Egy óriási sárgaréz mérőműszer: egy négy hosszú lábon álló távcső, alatta egy iránytűvel.",
+			"A lábak egy széles sárgaréz alapon állnak, oldalanként kettő, és a tetejükön egy keresztrúd köti össze őket.",
+			"A távcső ezen a rúdon fekszik át.",
+			"Vastag arany cső, az elülső végén sötét üveglencsével, és egy karcsúbb cső van a tetejére rögzítve.",
+			"A távcső mellett egy ívelt sárgaréz szögmérő ív lóg a rúdról.",
+			"Az iránytű az alapon áll a lábak között. Kerek fehér számlapja és vastag, rombusz alakú piros mutatója van.",
+			"Az alap egy lépcsős, hatszögletű talapzaton áll, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"Egy kis kő erőd két részből: egy széles, alacsony tömbből és a tetején egy kisebb négyzetes toronyból.",
+			"Négyzetes kőtömbökből álló mellvéd fut mindkét rész teteje körül.",
+			"A torony a tető egyik vége felé áll, és a tetején barna deszkákból álló padló van.",
+			"A falak halvány kékesszürkék, kis sötét lyukakkal, a föld közelében zölddel és sárgával foltosak.",
+			"Egy vastag, lejtős oldalú sötét kőtömb támasztja az alsó rész mindegyik sarkát.",
+			"Az egyik hosszú falában egy sima fa ajtó zárva van.",
+			"Nagy, éles szélű sziklatömbök fekszenek a falaknak támaszkodva, egy hatszögletű, lépcsős talapzaton, amely kékeszöld kőből van."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Egy hatalmas zöld gyökér nő fel a földből, a talpa körül kisebb gyökerek gyűrűjével.",
+			"A nagy gyökér alul olyan vastag, mint egy fatörzs.",
+			"Felemelkedik, a tetején egészen elhajlik, oldalra nyúlik, és éles, ívelt hegyben keskenyedik.",
+			"Olajzöld, mély barázdákkal és csomókkal, és a hegye felé élénk kékeszöldre vált.",
+			"Néhány kisebb gyökér a kövön fekszik, mások felemelik a végüket, és spirálba kunkorítják.",
+			"Mind egyetlen pontból nőnek egy hatszögletű, lépcsős talapzat közepén, amely halvány kékeszöld kőből van."
+		]
+	}
+}

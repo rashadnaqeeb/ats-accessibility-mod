@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, élénkzöld rúna függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, élénkzöld rúna függőlegesen lebeg a felhők fölött."
+			},
+			"A rúna bal fele vastag, csipkézett szélű félhold, jobbra nyitva.",
+			"A félhold tetején tompa csúcs van, az alsó vége pedig jobbra keskenyedik.",
+			"A félhold felső részéből egy kar nyúlik ki jobbra, és útközben egy kicsit lesüllyed.",
+			"A végén a kar vékony, ívelt horogban fordul felfelé.",
+			"Egy kis, különálló rombusz lebeg a kar alatt, a félhold alsó végétől jobbra.",
+			"Zöld fény ragyog a rúna körül.",
+			"Vékony zöld vonalakból álló varázskör áll a rúna mögött.",
+			"Kis zöld szikrák lebegnek körülötte, és egy halvány, világoszöld fénynyaláb emelkedik a rúnából egyenesen felfelé."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, élénk ciánkék rúna függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, élénk ciánkék rúna függőlegesen lebeg a felhők fölött."
+			},
+			"A rúna széles, szabálytalan alakú, a szélén horgas hegyekkel.",
+			"A bal oldalon egy nagy horog felül lefelé ível, alatta egy kisebb áll ki, és alul egy széles hegy áll ki.",
+			"Jobbra egy vastag kar két lefelé fordított hegyben végződik.",
+			"Egy nagy, kerek bemélyedés van bevágva a jobb alsó oldalba.",
+			"A bemélyedés alatt a rúna alul éles sarokban, jobbra pedig hosszú hegyben végződik.",
+			"A körülötte lévő fény mélykék.",
+			"Vékony kék vonalakból álló varázskör áll a rúna mögött."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, élénkkék rúna vastag, megszakadt gyűrű alakban függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, élénkkék rúna vastag, megszakadt gyűrű alakban függőlegesen lebeg a felhők fölött."
+			},
+			"A gyűrű külső oldalának öt sarka van, és legtöbbjük éles hegyben áll ki.",
+			"A gyűrű jobb oldalon nyitott, ahol a két vége vékony hegyre keskenyedik, és majdnem összeér.",
+			"A közepén lévő tér széle egyenetlen, és ibolyaszínű fénnyel van tele.",
+			"A rúna felül ciánkék, és a legalsó pontján ibolyaszínűbe vált, a körülötte lévő fény lila.",
+			"Vékony kék vonalakból álló varázskör áll a rúna mögött."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, élénkpiros rúna kehely alakban, két felemelt karral, függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, élénkpiros rúna kehely alakban, két felemelt karral, függőlegesen lebeg a felhők fölött."
+			},
+			"A kehely széles és nehéz, a külsején éles hegyekkel.",
+			"A bal kar ívelt szarvban végződik, a jobb kar széles, hegyes pengében.",
+			"Három kis pont lebeg a karok közötti térben, és egy különálló, hegyes darab fekszik a kehely jobb alsó részén.",
+			"A szarv és a penge tömör piros, a kehely viszont átlátszó, élénkpiros körvonalakkal.",
+			"Halvány piros homály veszi körül a rúnát.",
+			"Vékony piros vonalakból álló varázskör áll a rúna mögött."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, élénk bíborszínű rúna vastag, két szarvú boltív alakban függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, élénk bíborszínű rúna vastag, két szarvú boltív alakban függőlegesen lebeg a felhők fölött."
+			},
+			"A szarvak élesek és egyenesen felfelé mutatnak, a boltív mindkét oldalából egy-egy, és a bal oldali magasabb.",
+			"A boltív bal szára hosszú, széles, hegyes talppal. A jobb szár rövid, és hegyre keskenyedik.",
+			"A boltív alatti térben egy különálló kunkor lebeg, felül vékony, alul vastag és kerek.",
+			"A szélein a rúnának van egy második, halványabb körvonala is, és a körülötte lévő fény mély kékesibolya.",
+			"Vékony lila vonalakból álló varázskör áll a rúna mögött."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, ezüstösfehér rúna durva szív alakban függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, ezüstösfehér rúna durva szív alakban függőlegesen lebeg a felhők fölött."
+			},
+			"A szív vastag sáv, alul hegyes és felül nyitott.",
+			"A két felső sarka éles hegyben áll ki, és a jobb magasabb, mint a bal.",
+			"Ezekből a sarkokból a sáv végei befelé fordulnak, hosszú, vékony hegyre keskenyednek, és egymás felé hajlanak, köztük kis réssel.",
+			"A rúna körüli fény erős bíborrózsaszín, és a szív belsejében a legfényesebb.",
+			"Vékony halvány rózsaszín vonalakból álló varázskör áll a rúna mögött."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, élénksárga rúna vastag boltív alakban függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, élénksárga rúna vastag boltív alakban függőlegesen lebeg a felhők fölött."
+			},
+			"Nagy, éles hegyek állnak ki a boltív tetején és jobb oldalán.",
+			"A bal szár vékony és csipkézett, és hegyben végződik.",
+			"A jobb szár széles és kerek, és éles csúcsba hajlik jobbra lent.",
+			"Egy kis, különálló háromsarkú darab lebeg balra fent.",
+			"A rúna körüli levegő narancssárgán és sötétpirosen izzik.",
+			"Vékony arany vonalakból álló varázskör áll a rúna mögött."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Egy hatalmas, élénkfehér rúna kapu alakban függőlegesen lebeg egy fekete, hatszögletű keret fölött, amelynek vékony arany-bronz pereme van, belsejében föld látszik.",
+				"fog=yes": "Egy hatalmas, élénkfehér rúna kapu alakban függőlegesen lebeg a felhők fölött."
+			},
+			"Két hosszú szára van, mindegyik alul éles hegyre keskenyedik.",
+			"Egy vastag gerenda köti össze őket felül, és középen kissé lesüllyed.",
+			"A gerenda végei túlnyúlnak a száron, és szarvakká fordulnak felfelé, és a jobb magasabb és vastagabb, mint a bal.",
+			"A rúna szélei halványkékek, és kékeszöld fény veszi körül.",
+			"Vékony szürkésfehér vonalakból álló varázskör áll a rúna mögött."
+		]
+	}
+}

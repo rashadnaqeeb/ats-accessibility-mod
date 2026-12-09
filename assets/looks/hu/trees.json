@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Egy fényes, kékesfekete tengeri szörny, amely fa helyett a földbe gyökerezik.",
+			"Mindegyik vastag, hegyes gyökerek gyűrűjén áll, amely csillag alakban szétterül. Ami a gyűrű közepéből kiemelkedik, többféle alakú.",
+			"Némelyik egy pár hatalmas, hosszú állkapocs, egyenesen felfelé mutat és tágra nyitva van, fogak helyett hosszú, vékony tüskékkel.",
+			"Némelyik magas, hegyes kúp, szaggatott alsó széllel. A kúp egyik oldalán vagy egy fogakkal teli rés van, vagy egy hal arca kidülledő szemekkel és tág, kiabáló szájjal.",
+			"Mások széles, csuklyás fejek vastag nyakon, elöl széles, szemfogas szájjal, mögötte fényes, kidülledő szemek csoportjával.",
+			"Néhány vastag, pikkelyes szár, amely felül piros virággá nyílik, a szirmai fogakkal szegettek."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Egy fa halvány, hamufehér kéreggel, leggyakrabban nagy, egymást fedő levelekből álló hegyes korona alatt.",
+			"A levelek felül tompa sárgák vagy sötét olívazöldek, a korona alsó részén pedig sötét kékeszöldek.",
+			"Néhány korona olyan széles és alacsony, hogy majdnem elrejti a törzset. Mások magasan ülnek egy csupasz törzsön néhány rövid fehér ággal, és némelyiknek az első mellett van egy második, kisebb csúcsa is.",
+			"E fák közül néhánynak egyáltalán nincs koronája, csak letört, belül üreges és a tetején szálkás csonk.",
+			"Vörösen és narancssárgán izzó, szaggatott repedések futnak le a csonkokon és néhány törzsön.",
+			"Rongyos, bőrszerű zöld növények nőnek a gyökerek körül."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Egy különös fa, félig csupasz szürke fa, félig kék kő, leggyakrabban egy nagy sziklatömbbel a tetején a levelek helyett.",
+			"A sziklatömb élénkkék és göcsörtös, egy vagy több éles csúccsal, a repedéseiben sárgászöld moha van.",
+			"E fák némelyikének vastag, csavarodott törzse van a sziklatömb alatt, körülötte hosszú gyökerek lógnak le.",
+			"Másoknak egyáltalán nincs törzsük, és a sziklatömböt több vékony, görbe gyökér tartja a levegőben.",
+			"Néhánynál a sziklatömb a földön ül, és csupasz szürke ágak nőnek ki belőle egyenesen felfelé.",
+			"Sima kék kövek halmozódnak fel az alján."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Egy tövises fa kékeszöld kéreggel, és nagy virágok alakjában elrendezett széles levelekkel.",
+			"A legtöbbnek vastag, csavarodott törzse van, amely a földön hajlik el, majd felfelé fordul, és nagy tövisek vannak rajta mindenütt.",
+			"A levelek szélesek és hegyesek, rétegzett körökben nőnek az ágak végén. Vagy élénkpirosak ibolyaszínű hegyekkel, vagy szürkés orgonaszínűek halványsárga szélekkel.",
+			"Másoknak egyenes, merev törzsük van, végig szaggatott gyűrűkkel, és a tetején egyetlen nagy gömb áll egymást fedő, szürkéslila levelekből.",
+			"Az alján csupasz, csomós gyökerek vannak, gyakran vékony szárakkal, amelyeken rozsdaszínű levelek nőnek, vagy piros vagy élénkkék páfrányokkal."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Egy hatalmas rózsaszín korall egy vastag zöld törzs tetején, csésze alakban tartott kéz formájú, az ujjai felfelé mutatnak.",
+			"A korall egy rongyos tál, felül nyitott, a pereméből magas, tompa hegyek emelkednek, az egyik oldalon a leghosszabbak.",
+			"Sötét rózsaszín és piros, alul ibolyaszínűbe fordul, a belseje halvány orgonaszínű csíkokkal tarkított.",
+			"Ugyanebből a korallból egy kisebb tál áll ki az egyik oldalán.",
+			"A törzs rövid és sima, alul széles, sötét tengerzöld, és ibolyaszínűbe fordul, ahol a koralllal találkozik.",
+			"Sötétzöld tengeri hínár felálló szárai, fodros levelekkel, állnak körülötte."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Egy halottnak tűnő, kékesszürke fa levelek nélkül, csak csupasz fával és éles hegyekkel.",
+			"Némelyiknek egyetlen vékony törzse van, amely felül hegyesre keskenyedik, két-három rövid, tövises ággal, és az alján a kérgén egy aranysárga folt van.",
+			"Másoknak vastag, mélyen barázdált törzsük van, amely az egyik oldalra dől, és néhány rövid, horgas ágra hasad.",
+			"Tüskés páfrányok nőnek az alján, sötét ibolyaszínűek élénkkék hegyekkel, halvány, csomós gyökerek gubancában."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Egy fa nagyságú tengeri növény, amely a földön fekvő hosszú, sötétkék levelek széles gyűrűjéből nő.",
+			"A Kelpwood két egészen különböző fajtában fordul elő.",
+			"Egyes növények magas moszatcsomók, hosszú, hullámos zöld levelekkel egy középső szár körül. A levelek lehetnek lazák és keskenyek, rövidek és tüskések néhány aranysárgával, vagy vastagok és lekonyulók.",
+			"Mások kancsóvirágok, kövér kancsó alakúak.",
+			"A kancsó felül nyitott, vastag, bordázott barna vagy élénkpiros peremmel, benne türkiz folyadékkal, és egyetlen levél hajlik át a nyílás felett.",
+			"A héja élénkzöld, vagy narancsbarna kékesszürke foltokkal."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Egy mélyzöld erdei fa, leggyakrabban magas, élesen hegyes fenyő.",
+			"A fenyők ágai rongyos rétegekben lógnak le, felül világosabb zöldek, alul sötétebbek.",
+			"Néhány fenyő egyenes és teli, ágai majdnem a földig érnek. Másoknak csak egy kis, hegyes koronájuk van egy hosszú, csupasz törzsön, amely oldalra dőlhet vagy görbülhet, rövid, éles, letört ágakkal.",
+			"A kérgük sötétbarna, a gyökereknél és a csomóknál narancssárgába fordul.",
+			"A fák egy része nem fenyő, hanem hatalmas öreg fa, széles, kupola alakú lombkoronával és vastag, szürke, mélyen redőzött törzzsel.",
+			"Széles levelű zöld növények és kis, csupasz csemeték nőnek az alján."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Leggyakrabban egy fa nagyságú kék gomba, sötét lyukakkal pettyezve.",
+			"Szinte mind lapos, lekerekített, kékeszöld lebenyek gyűrűjében áll, amelyek a földön fekszenek, és ugyanilyen sötét pöttyök vannak rajtuk.",
+			"Némelyiknek lekonyuló kalapja van rongyos széllel, vastag szürke száron, amely körül fodros gallér van. Ezek közül soknál egy óriási kékesszürke bogár, erezett narancssárga szárnyakkal, fekszik a kalap tetején.",
+			"Némelyiknek nagyon széles, lapos kalapja van vékony száron.",
+			"Mások felfelé széles, bordázott tállá nyílnak, amelyből kis, élénkkék gombák nőnek ki hosszú, ívelt száron.",
+			"Néhány pedig egyáltalán nem gomba, hanem hatalmas halványkék csigaház, a tetejéből magas, vékony tüskék emelkednek."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Egy óriási kagylóhéj nő egy rövid, vastag fatörzs tetején.",
+			"A törzs tengerzöld és barázdált, alul kiszélesedik. Sötétzöld tengeri hínár gyakran lóg a teteje körül.",
+			"A héj két lekerekített felből áll, az egyik szélén nyitott. Sokkal szélesebb, mint a törzs, belül sötétlila.",
+			"Néhány héj zöld, kék és poros rózsaszín ívelt sávokkal csíkozott, mások halványzöldek, mindkét felükön egy-egy spirállal.",
+			"Néhány csak egy kicsit nyitott. A többi szélesebbre nyílik, belőlük sima orgonaszínű korall nő ki, agancsszerűen elágazva.",
+			"Gyakran egy kisebb héj, néha élénkkék, nő a törzsön vagy a nagy héj hátán."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Egy halvány, húsos szörny, amely fa helyett vastag, hegyes, sötétkék gyökerek gyűrűjével a földbe gyökerezik.",
+			"A bőre kékesfehér, és két fajtában fordul elő.",
+			"Az egyik egy pár óriási, krokodilszerű állkapocs, egyenesen felfelé mutat és tágra nyitva van, alatta ráncos, duzzadt torokkal. A belseje sötétpiros, fekete horgokkal szegett, és hosszú, sötét tövisek állnak ki az állkapcsok között.",
+			"A másik egy vastag szár, fehér pikkelyekkel borítva, mindegyik fekete körvonallal. A tetején nagy virággá nyílik, sötétpiros, fehér szélű szirmokkal, amelyek hosszú szálakban végződnek, egy fekete lyuk körül, amely vékony, tüskés ágakkal van tele."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Egy fa nagyságú növény hatalmas kerek levelekkel magas, meghajlott száron.",
+			"Minden szár sötétkék és sima, a tetején lehajlik, így a levél az egyik oldalra lejt.",
+			"A levelek széle hullámos, erezetük sötét. Némelyik élénkzöld, mások ibolyaszínű, kékeszöld és zöld mintázatúak.",
+			"Az egyik fajtának egyetlen szára és egyetlen lila és zöld levele van, az alján pedig sötétzöld tengeri hínár felálló szárai állnak.",
+			"A másik fajta szárak csokra, minden magasságban levelekkel, és néhány kis narancssárgával az alján."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Vastag bambuszbokor, felső felét hosszú, lelógó zöld levelek rejtik el.",
+			"Több vastag, gyűrűs szár áll szorosan egymás mellett a közepén, zöld, kékesszürke vagy sárgás színűek.",
+			"A levelek keskenyek, és sok egymást fedő rétegben lógnak le. A tetején hegyben végződnek, lejjebb szélesebbre terülnek, így az egész növény kúp alakú.",
+			"Némelyik felül élénkzöld, mások sötétzöldek, és sok sötétkékbe fordul az alsó széle felé.",
+			"Rövidebb, hegyes hajtások néhány laza levéllel állnak kívül körben, és világoszöld levelek széles legyezői borítják a talajt alattuk."
+		]
+	}
+}
