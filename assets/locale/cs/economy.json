@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}, {offer}",
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Nabídka přidána",
-  "economy.consumption.raw_all": "Všechno syrové jídlo",
   "economy.consumption.all_species": "Všechny druhy",
   "economy.consumption.resolve": "odhodlání {current}",
   "economy.consumption.resolve_target": "odhodlání {current}, míří na {target}",

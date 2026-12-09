@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}, {offer}",
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Oferta agregada",
-  "economy.consumption.raw_all": "Toda la comida cruda",
   "economy.consumption.all_species": "Todas las especies",
   "economy.consumption.resolve": "determinación {current}",
   "economy.consumption.resolve_target": "determinación {current}, rumbo a {target}",

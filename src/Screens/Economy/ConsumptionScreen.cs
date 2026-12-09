@@ -11,10 +11,11 @@ using UnityEngine;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The consumption window: what the villagers may eat and use. Three Tab stops of switches: raw
-	/// food (all of it, then each food), each good for all species at once, a closed group per
-	/// category, and the species, a tree: a species' line is its own "everything" switch, Right
-	/// opens its categories, and Right on a category its goods.
+	/// The consumption window: what the villagers may eat and use. Two Tab stops of switches. All
+	/// species: raw food, a group whose line is the switch for all of it and Right opens each
+	/// food, then each good for all species at once, a closed group per category. And the species,
+	/// a tree: a species' line is its own "everything" switch, Right opens its categories, and
+	/// Right on a category its goods.
 	///
 	/// Every switch is the popup's own toggle. Backspace on a food or good clicks its picture, which
 	/// opens the game's recipes window for it. While an effect blocks consumption control the game
@@ -23,24 +24,25 @@ namespace ATSAccessibility.Screens.Economy {
 	public sealed class ConsumptionScreen: PopupScreen<ConsumptionPopup> {
 		public ConsumptionScreen() : base(titleKey: "economy.consumption.title", close: p => p.hideButton) { }
 
-		public override object InitialFocusStop => "raw";
+		public override object InitialFocusStop => "all";
 
 		protected override void Build(GraphBuilder b, ConsumptionPopup popup) {
-			b.BeginStop("raw");
+			b.BeginStop("all");
 			b.Text(popup.lockedText);
-			b.PushContext(Loc.T("economy.consumption.raw"), Loc.T("common.role.list"));
-			Explain(popup, b.Toggle(popup.rawFoodMasterToggle, () => Loc.T("economy.consumption.raw_all")));
-			foreach (var slot in popup.rawFoodToggles) {
-				if (!GraphBuilderControls.Shown(slot)) continue;
-				var good = MB.Settings.GetGood(slot.good);
-				var node = b.Toggle(slot.toggle, () => good.displayName.Text)
-					.WithValue(() => Stored(GameMB.StorageService.GetAmount(good.Name)), live: false)
-					.WithDetails(Details.Of(good));
-				Recipes(Explain(popup, node), slot.button.button);
-			}
-			b.PopContext();
-
-			b.BeginStop("all").PushContext(Loc.T("economy.consumption.all_species"));
+			b.PushContext(Loc.T("economy.consumption.all_species"));
+			// Raw food first: its line is the switch for all of it, Right opens each food.
+			var raw = ControlId.Structural("economy:consumption:raw");
+			b.BeginGroup(raw, Explain(popup, ControlNodes.Toggle(popup.rawFoodMasterToggle, () => Loc.T("economy.consumption.raw"))));
+			if (b.IsExpanded(raw))
+				foreach (var slot in popup.rawFoodToggles) {
+					if (!GraphBuilderControls.Shown(slot)) continue;
+					var good = MB.Settings.GetGood(slot.good);
+					var node = b.Toggle(slot.toggle, () => good.displayName.Text)
+						.WithValue(() => Stored(GameMB.StorageService.GetAmount(good.Name)), live: false)
+						.WithDetails(Details.Of(good));
+					Recipes(Explain(popup, node), slot.button.button);
+				}
+			b.EndGroup();
 			foreach (var category in popup.categoriesSlots) {
 				if (!GraphBuilderControls.Shown(category)) continue;
 				NeedCategoryModel model = null;

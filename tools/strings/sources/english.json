@@ -1904,7 +1904,6 @@
     "one": "{count} Blight Bomb",
     "other": "{count} Blight Bombs"
   },
-  "bec1ca56d8e5c8e3": "All raw food",
   "becfc2410ef235bb": "Already settled",
   "bf98116896a845a3": "Open orders",
   "c001caa85382fbec": "Now, you will have to build a Woodcutters' Camp. Press {next} until {stop}, type the building's name and press {press}. Then choose a place with the arrow keys and press {place}. The read me has more building instructions. The rest of this tutorial involves completing orders, which you can open with {orders}. This is the last tooltip.",

@@ -67,7 +67,6 @@
 	"economy.routes.extended": "Offer added",
 	"economy.consumption.title": "@GameUI_ConsumptionPopup_Header Consumption",
 	"economy.consumption.raw": "@GoodCategory_RawFood_Name Raw Food",
-	"economy.consumption.raw_all": "All raw food",
 	"economy.consumption.all_species": "All species",
 	"economy.consumption.species": "@Common_Species Species",
 	"economy.consumption.resolve": "resolve {current}",

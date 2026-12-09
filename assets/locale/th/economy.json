@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}, {offer}",
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "เพิ่มข้อเสนอแล้ว",
-  "economy.consumption.raw_all": "อาหารดิบทั้งหมด",
   "economy.consumption.all_species": "ทุกเผ่าพันธุ์",
   "economy.consumption.resolve": "กำลังใจ {current}",
   "economy.consumption.resolve_target": "กำลังใจ {current} กำลังเปลี่ยนเป็น {target}",

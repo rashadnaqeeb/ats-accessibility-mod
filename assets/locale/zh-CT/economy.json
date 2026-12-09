@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}，{offer}",
   "economy.routes.stepped_blocked": "{number}，{reason}，{offer}",
   "economy.routes.extended": "已增加提案",
-  "economy.consumption.raw_all": "所有生食",
   "economy.consumption.all_species": "所有種族",
   "economy.consumption.resolve": "信念 {current}",
   "economy.consumption.resolve_target": "信念 {current}，將達 {target}",

@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}, {offer}",
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Предложение добавлено",
-  "economy.consumption.raw_all": "Вся сырая пища",
   "economy.consumption.all_species": "Все расы",
   "economy.consumption.resolve": "настрой {current}",
   "economy.consumption.resolve_target": "настрой {current}, станет {target}",

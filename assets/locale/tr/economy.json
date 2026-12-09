@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}, {offer}",
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Teklif eklendi",
-  "economy.consumption.raw_all": "Tüm çiğ yiyecekler",
   "economy.consumption.all_species": "Tüm türler",
   "economy.consumption.resolve": "memnuniyet {current}",
   "economy.consumption.resolve_target": "memnuniyet {current}, gelecekte {target}",

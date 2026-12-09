@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}, {offer}",
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Пропозицію додано",
-  "economy.consumption.raw_all": "Уся сира їжа",
   "economy.consumption.all_species": "Усі раси",
   "economy.consumption.resolve": "настрій {current}",
   "economy.consumption.resolve_target": "настрій {current}, прямує до {target}",

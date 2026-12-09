@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}、{offer}",
   "economy.routes.stepped_blocked": "{number}、{reason}、{offer}",
   "economy.routes.extended": "オファーを追加",
-  "economy.consumption.raw_all": "全ての生食料",
   "economy.consumption.all_species": "全ての種族",
   "economy.consumption.resolve": "士気 {current}",
   "economy.consumption.resolve_target": "士気 {current}から{target}へ",

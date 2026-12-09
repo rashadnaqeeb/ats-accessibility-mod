@@ -52,7 +52,6 @@
   "economy.routes.stepped": "{number}, {offer}",
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Angebot hinzugefügt",
-  "economy.consumption.raw_all": "Rohe Nahrung, alles",
   "economy.consumption.all_species": "Alle Spezies",
   "economy.consumption.resolve": "Entschlossenheit {current}",
   "economy.consumption.resolve_target": "Entschlossenheit {current}, Zielwert {target}",
