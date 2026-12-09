@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "一座光秃秃的木脚手架，由立在柱子上的木板平台搭成，用金属接头固定，周围有尘土扬起。",
+				"site=middle": "一座高大的木脚手架，由立在柱子上的木板平台搭成，用金属接头固定，架子里面有一座半埋在地里的建筑正从地面升起。",
+				"site=late": "低矮的木脚手架立在墙壁周围。"
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "建筑上长着一个闭合的灰蓝色花苞，花苞周围围着一圈鲜绿色的叶子。",
+				"cysts=many&storm=no": "建筑上长着几个闭合的灰蓝色花苞，每个花苞周围都围着一圈鲜绿色的叶子。",
+				"cysts=one&storm=yes": "建筑上长着一朵巨大的盛开的花，花瓣是淡紫罗兰色，尖端是深蓝色，上面有红色和青绿色的斑点。",
+				"cysts=many&storm=yes": "建筑上长着几朵巨大的盛开的花，花瓣是淡紫罗兰色，尖端是深蓝色，上面有红色和青绿色的斑点。"
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "浓厚的深青绿色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Bay&season=Clearance": "浓厚的浅青绿色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Bay&season=Storm": "浓厚的深海军蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Cave&season=Drizzle": "浓厚的钢蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Cave&season=Clearance": "浓厚的淡灰蓝色薄雾，几乎是白色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Cave&season=Storm": "浓厚的深蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Coral Forest&season=Drizzle": "浓厚的紫罗兰蓝色薄雾，带有一些较浅的蓝色斑块，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Coral Forest&season=Clearance": "浓厚的紫色薄雾，接近洋红色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Coral Forest&season=Storm": "浓厚的深蓝紫色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "浓厚的深海军蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Cursed Royal Woodlands&season=Clearance": "浓厚的浅青蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Cursed Royal Woodlands&season=Storm": "浓厚的深宝蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Moorlands&season=Drizzle": "浓厚的淡天蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Moorlands&season=Clearance": "浓厚的非常淡的泛白蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Moorlands&season=Storm": "浓厚的中蓝色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Poro Biome&season=Drizzle": "浓厚的海绿色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Poro Biome&season=Clearance": "浓厚的鲜青绿色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Poro Biome&season=Storm": "浓厚的深青绿色薄雾，在边缘渐变成海军蓝色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Royal Woodlands&season=Drizzle": "浓厚的蓝灰色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Royal Woodlands&season=Clearance": "浓厚的淡灰色薄雾，带有一点淡淡的淡紫色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Royal Woodlands&season=Storm": "浓厚的深蓝色薄雾，带有一点淡淡的紫罗兰色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Sealed Biome&season=Drizzle": "浓厚的鲜蓝色薄雾，带有一些较浅的条带，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Sealed Biome&season=Clearance": "浓厚的暗紫罗兰色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Sealed Biome&season=Storm": "浓厚的非常深的海军蓝色薄雾，几乎是黑色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Wasteland&season=Drizzle": "浓厚的灰扑扑的黄褐色薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Wasteland&season=Clearance": "浓厚的金赭色薄雾，接近芥末黄色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=Wasteland&season=Storm": "浓厚的暗淡深棕色薄雾，带有一点淡淡的淡紫红色，覆盖了整片林间空地，一直延伸到空地边缘的树下。",
+				"biome=The Marshlands&season=Drizzle": "一张由淡蓝灰色细丝织成的网覆盖了整片林间空地，一直延伸到空地边缘的树下。网下的地面是深蓝色，几乎是黑色，缝隙里透出铁锈橙色。",
+				"biome=The Marshlands&season=Clearance": "一张由浅色细丝织成的网覆盖了整片林间空地，一直延伸到空地边缘的树下。网下的地面是靛蓝色，缝隙里透出暗淡的铁锈橙色。",
+				"biome=The Marshlands&season=Storm": "一张由淡蓝灰色细丝织成的网覆盖了整片林间空地，一直延伸到空地边缘的树下。网下的地面是深海军蓝色，缝隙里只透出少许铁锈橙色。",
+				"biome=other": "浓厚的薄雾覆盖了整片林间空地，一直延伸到空地边缘的树下。"
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "薄雾表面平滑，上面有淡淡的较深色条纹，呈长长的斜带状横穿而过。",
+				"biome=Cursed Royal Woodlands": "薄雾表面有许多深色的、几乎是黑色的条纹，呈长长的斜带状横穿而过。",
+				"biome=Moorlands": "薄雾表面平滑，上面有柔和的较深色云块飘过。"
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "下面的地面完全看不到。"
+			},
+			{
+				"marker=dangerous": "空地中央上方悬着一个野兽的淡骨色头骨，从正面看，口鼻又长又窄，露出牙齿。两只深棕色的大角从头两侧向外弯曲，末端卷成紧密的螺旋，角上有小刺。",
+				"marker=forbidden": "空地中央上方悬着一面黑色的尖刺盾牌，形状像长着尖耳朵的狼头，边缘有红色光芒。盾牌上是一个咆哮野兽的淡骨色头骨，眼睛发着红光，额头上有一道深色裂缝，大张的嘴里长满长长的尖牙。",
+				"marker=none&info=yes": "空地中央上方悬着一个深色边缘的橙色小菱形，里面有一个黑色字母i。"
+			},
+			{
+				"marker=dangerous&info=yes": "右角的尖端旁边有一个深色边缘的橙色小菱形，里面有一个黑色字母i。",
+				"marker=forbidden&info=yes": "盾牌的右上方有一个深色边缘的橙色小菱形，里面有一个黑色字母i。"
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"深蓝色的风暴云覆盖着大地，是厚重的、翻涌的海军蓝色和石板灰色云层。",
+			"细细的雨丝从云中落下，云层上还有几条淡淡的深色锯齿线。",
+			"下面的大地完全看不到。",
+			{
+				"marker=object": "云层上方悬着一个金色的问号。"
+			}
+		]
+	}
+}
