@@ -20,13 +20,51 @@
 	},
 	"fog": {
 		"text": [
-			"Thick blue-gray mist covers the whole glade, right up to the trees around its edge.",
-			"Its surface is smooth, with faint darker streaks running across it in long, slanting bands.",
-			"Nothing of the ground beneath shows through.",
 			{
-				"marker=dangerous": "Above the middle of the mist floats the pale bone skull of a beast with a long, narrow snout and bared teeth, seen from the front. Two large, dark brown horns curl out from its head to either side and end in tight spirals, with small thorns along them.",
-				"marker=forbidden": "Above the middle of the mist floats a black, spiky shield shaped like a wolf's head with pointed ears, with a red glow around its edge. On it is the pale bone skull of a snarling beast, with glowing red eyes, a dark crack down its forehead and wide-open jaws full of long fangs.",
-				"marker=none&info=yes": "Above the middle of the mist floats a small orange diamond with a dark rim and a black letter i."
+				"biome=Bay&season=Drizzle": "Thick, deep teal mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Bay&season=Clearance": "Thick, light teal mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Bay&season=Storm": "Thick, deep navy-blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Cave&season=Drizzle": "Thick, steel-blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Cave&season=Clearance": "Thick, pale grayish blue mist, almost white, covers the whole glade, right up to the trees around its edge.",
+				"biome=Cave&season=Storm": "Thick, deep blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Coral Forest&season=Drizzle": "Thick, violet-blue mist, with lighter blue patches, covers the whole glade, right up to the trees around its edge.",
+				"biome=Coral Forest&season=Clearance": "Thick purple mist, close to magenta, covers the whole glade, right up to the trees around its edge.",
+				"biome=Coral Forest&season=Storm": "Thick, deep blue-violet mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Thick, deep navy-blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Thick, light teal-blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Thick, deep royal-blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Moorlands&season=Drizzle": "Thick, pale sky-blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Moorlands&season=Clearance": "Thick, very pale, whitish blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Moorlands&season=Storm": "Thick, medium blue mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Poro Biome&season=Drizzle": "Thick, sea-green mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Poro Biome&season=Clearance": "Thick, bright teal mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Poro Biome&season=Storm": "Thick, dark teal mist, shading to navy at the edges, covers the whole glade, right up to the trees around its edge.",
+				"biome=Royal Woodlands&season=Drizzle": "Thick, blue-gray mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Royal Woodlands&season=Clearance": "Thick, pale gray mist with a faint lilac tint covers the whole glade, right up to the trees around its edge.",
+				"biome=Royal Woodlands&season=Storm": "Thick, deep blue mist with a faint violet tint covers the whole glade, right up to the trees around its edge.",
+				"biome=Sealed Biome&season=Drizzle": "Thick, bright blue mist, with lighter bands, covers the whole glade, right up to the trees around its edge.",
+				"biome=Sealed Biome&season=Clearance": "Thick, dusky violet mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Sealed Biome&season=Storm": "Thick, very dark navy mist, almost black, covers the whole glade, right up to the trees around its edge.",
+				"biome=Wasteland&season=Drizzle": "Thick, dusty tan mist covers the whole glade, right up to the trees around its edge.",
+				"biome=Wasteland&season=Clearance": "Thick, golden ochre mist, close to mustard yellow, covers the whole glade, right up to the trees around its edge.",
+				"biome=Wasteland&season=Storm": "Thick, dull dark brown mist with a slight mauve tint covers the whole glade, right up to the trees around its edge.",
+				"biome=The Marshlands&season=Drizzle": "A net of pale blue-gray strands covers the whole glade, right up to the trees around its edge. Beneath it the ground is a dark, nearly black blue, with rust orange showing through the gaps.",
+				"biome=The Marshlands&season=Clearance": "A net of pale strands covers the whole glade, right up to the trees around its edge. Beneath it the ground is indigo blue, with dim rust orange showing through the gaps.",
+				"biome=The Marshlands&season=Storm": "A net of pale blue-gray strands covers the whole glade, right up to the trees around its edge. Beneath it the ground is dark navy, and only a little rust orange shows through the gaps.",
+				"biome=other": "Thick mist covers the whole glade, right up to the trees around its edge."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Its surface is smooth, with faint darker streaks running across it in long, slanting bands.",
+				"biome=Cursed Royal Woodlands": "Many dark, almost black streaks run across its surface in long, slanting bands.",
+				"biome=Moorlands": "Its surface is smooth, with soft, darker patches of cloud drifting across it."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Nothing of the ground beneath shows through."
+			},
+			{
+				"marker=dangerous": "Above the middle of the glade floats the pale bone skull of a beast with a long, narrow snout and bared teeth, seen from the front. Two large, dark brown horns curl out from its head to either side and end in tight spirals, with small thorns along them.",
+				"marker=forbidden": "Above the middle of the glade floats a black, spiky shield shaped like a wolf's head with pointed ears, with a red glow around its edge. On it is the pale bone skull of a snarling beast, with glowing red eyes, a dark crack down its forehead and wide-open jaws full of long fangs.",
+				"marker=none&info=yes": "Above the middle of the glade floats a small orange diamond with a dark rim and a black letter i."
 			},
 			{
 				"marker=dangerous&info=yes": "Beside the tip of the right horn is a small orange diamond with a dark rim and a black letter i.",

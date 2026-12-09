@@ -171,7 +171,9 @@ namespace ATSAccessibility.Looks {
 
 		// An unopened glade under its mist, with the game's danger marker over it where it shows one.
 		private static string OfFog(GladeState glade) => LookBook.Get("shared/fog")?.Say(state =>
-			!GameMB.EffectsService.DangerousGladeInfo.Value ? null
+			state == "biome" ? BiomeName(GameMB.Biome) ?? "other"
+			: state == "season" ? GameMB.CalendarService.Season.ToString()
+			: !GameMB.EffectsService.DangerousGladeInfo.Value ? null
 			: state == "info" ? YesNo(GameMB.EffectsService.GladeInfo.Value)
 			: state != "marker" ? null
 			: glade.dangerLevel >= DangerLevel.Forbidden ? "forbidden"
@@ -230,11 +232,20 @@ namespace ATSAccessibility.Looks {
 			BiomeLook(biome)?.Say(state =>
 				state == "season" && GameData.InSettlement && GameMB.Biome == biome ? GameMB.CalendarService.Season.ToString() : null);
 
-		// The tutorials' maps are biomes of their own, drawn with the graphics of the Royal Woodlands.
-		private static LookText BiomeLook(BiomeModel biome) =>
-			LookBook.Get("biomes/" + biome.Name) ?? GameData.Settings.biomes
+		private static LookText BiomeLook(BiomeModel biome) {
+			string name = BiomeName(biome);
+			return name == null ? null : LookBook.Get("biomes/" + name);
+		}
+
+		// The name a biome is described under. The tutorials' maps are biomes of their own, drawn
+		// with the graphics of the Royal Woodlands. Null for one with no description.
+		private static string BiomeName(BiomeModel biome) {
+			if (biome == null) return null;
+			if (LookBook.Get("biomes/" + biome.Name) != null) return biome.Name;
+			return GameData.Settings.biomes
 				.Where(other => other.graphics?.AssetGUID == biome.graphics?.AssetGUID)
-				.Select(other => LookBook.Get("biomes/" + other.Name)).FirstOrDefault(look => look != null);
+				.Select(other => other.Name).FirstOrDefault(name => LookBook.Get("biomes/" + name) != null);
+		}
 
 		// ---- the world map and the Smoldering City ----
 
