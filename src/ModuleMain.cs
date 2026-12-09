@@ -138,6 +138,7 @@ namespace ATSAccessibility {
 			Stage("dev keys", Dev.DevGameRoutes.Tick);       // last: a key queued now is seen by next frame's poll
 #endif
 			Stage("audio", Audio.Cues.Tick);
+			Stage("speech", Speech.SpeechManager.Flush); // last: everything said this frame, as one line
 			Stage("hitches end", Hitches.FrameEnd);
 		}
 

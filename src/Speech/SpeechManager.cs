@@ -136,6 +136,7 @@ namespace ATSAccessibility.Speech {
 		/// partly failed <see cref="Initialize"/> and safe to call twice. The next module load
 		/// registers the settings and opens the backend again.</summary>
 		public static void Shutdown() {
+			Flush();
 			_initialized = false;
 			CloseBackends();
 			_opened = false;
@@ -197,7 +198,34 @@ namespace ATSAccessibility.Speech {
 		/// <summary>Cut what is speaking and what is pending. Does nothing while muted, so a muted test
 		/// rig never stops the user's screen reader.</summary>
 		public static void Silence() {
+			_batch.Clear();
+			_batchInterrupts = false;
 			if (!Muted && Ready) StopBackend();
+		}
+
+		// The lines of this frame, spoken as one utterance at its end (Flush). Lines queued one by
+		// one each wait for the last to finish, so the screen reader's stop key (Ctrl) silenced only
+		// the first and the next one started; joined, one stop silences them all. An interrupting
+		// line drops what the frame had before it, as it would have cut it off.
+		private static readonly List<string> _batch = new List<string>();
+		private static bool _batchInterrupts;
+
+		/// <summary>Speak what this frame has said, as one utterance. Once a frame, from the module's
+		/// tick, after everything else.</summary>
+		public static void Flush() {
+			if (_batch.Count == 0) return;
+			var text = new System.Text.StringBuilder();
+			foreach (string line in _batch) {
+				if (text.Length > 0) {
+					char last = text[text.Length - 1];
+					text.Append(last == '.' || last == '!' || last == '?' || last == ':' || last == ';' || last == ',' ? " " : ". ");
+				}
+				text.Append(line.Trim());
+			}
+			bool interrupt = _batchInterrupts;
+			_batch.Clear();
+			_batchInterrupts = false;
+			Send(text.ToString(), interrupt);
 		}
 
 		/// <summary>
@@ -221,6 +249,17 @@ namespace ATSAccessibility.Speech {
 #endif
 			if (Muted) return true;
 			if (!Ready) return false;
+			if (interrupt) {
+				_batch.Clear();
+				_batchInterrupts = true;
+			}
+			_batch.Add(text);
+			return true;
+		}
+
+		private static bool Send(string text, bool interrupt) {
+			if (Muted || !Ready) return false;
+			var config = Default;
 			try {
 				switch (Active) {
 					case SpeechBackend.Loadstar: {
