@@ -86,6 +86,7 @@ public sealed class HearthScreen: ViewScreen<HearthPanel> {
 
 - `b.BeginStop("name")`: start a Tab stop. Everything added until the next `BeginStop` belongs to it. Up and Down move inside a stop; Tab moves between stops.
 - `b.PushContext(label, Loc.T("common.role.list"))` ... `b.PopContext()`: names a block. The name is spoken once, when focus enters it.
+  A stop of two or more lines that no context names gets one of no name, "list", by itself (`GraphBuilder.ListUnnamedStops`), so Tab into it never sounds like a lone control. Naming the stop is still better.
 - `b.StartRow()` ... `b.EndRow()`: controls side by side, moved through with Left and Right.
 - `b.SetStart(id)`: where focus lands first (for example the picked tab).
 - `b.BeginGroup(id, GraphNodes.Group(label))` ... `b.EndGroup()`: a tree section that Right expands and Left collapses. Enter does both too, unless the header has an activation of its own (a recipe line that Enter switches on and off).

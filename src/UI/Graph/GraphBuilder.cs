@@ -343,6 +343,7 @@ namespace ATSAccessibility.UI.Graph
             if (_rawNodes.Count == 0 && _rows.Count == 0) return null;
 
             var render = new GraphRender();
+            if (ListRole != null) ListUnnamedStops();
             foreach (var node in _declared) AddNodeTo(render, node);
 
             WireMenuEdges(render);
@@ -454,6 +455,47 @@ namespace ATSAccessibility.UI.Graph
                 siblings[i].PositionIndex = i + 1;
                 siblings[i].PositionCount = siblings.Count;
             }
+        }
+
+        /// <summary>The role word said on entering a stop of several lines that no heading names
+        /// ("list"), so Tab into it does not sound like a lone control. Set by the host; null leaves
+        /// such stops as they are (the core has no strings of its own).</summary>
+        public static Func<string> UnnamedListRole;
+
+        /// <summary>This builder's <see cref="UnnamedListRole"/>.</summary>
+        public Func<string> ListRole = UnnamedListRole;
+
+        // A stop with two or more lines at its top and no heading anywhere in it: its top lines go
+        // under a heading of no name that is only the role word.
+        private void ListUnnamedStops()
+        {
+            var counts = new Dictionary<object, int>();
+            var named = new HashSet<object>();
+            foreach (var n in _declared)
+            {
+                if (UnderHeading(n)) { named.Add(n.StopKey); continue; }
+                if (n.Parent == null && n.Focusable) counts[n.StopKey] = (counts.TryGetValue(n.StopKey, out int c) ? c : 0) + 1;
+            }
+            foreach (var pair in counts)
+            {
+                if (pair.Value < 2 || named.Contains(pair.Key)) continue;
+                var role = ListRole;
+                var list = new GraphNode
+                {
+                    Id = ControlId.Structural("ctx:" + pair.Key + ":list"),
+                    Vtable = new NodeVtable { Announcements = new List<NodeAnnouncement> { new NodeAnnouncement(() => role(), kind: AnnouncementKinds.Role) } },
+                    Focusable = false,
+                };
+                foreach (var n in _declared)
+                    if (n.Parent == null && Equals(n.StopKey, pair.Key)) n.Parent = list;
+            }
+        }
+
+        private static bool UnderHeading(GraphNode node)
+        {
+            for (var p = node.Parent; p != null; p = p.Parent)
+                if (!p.Focusable) return true;
+            return false;
         }
 
         private static void AddNodeTo(GraphRender render, GraphNode node)

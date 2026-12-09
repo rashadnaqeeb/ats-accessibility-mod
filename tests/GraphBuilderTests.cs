@@ -28,6 +28,24 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void UnnamedStopOfSeveralLinesSaysItIsAList()
+        {
+            var b = new GraphBuilder { ListRole = () => "list" };
+            var render = b
+                .BeginStop("one").AddItem(Id("a"), Vt("A"))
+                .BeginStop("two").AddItem(Id("b"), Vt("B")).AddItem(Id("c"), Vt("C"))
+                .BeginStop("three").PushContext("Named").AddItem(Id("d"), Vt("D")).AddItem(Id("e"), Vt("E")).PopContext()
+                .Build();
+
+            Assert.Null(render.Nodes[Id("a")].Parent);              // a lone line stays as it is
+            var list = render.Nodes[Id("b")].Parent;
+            Assert.NotNull(list);
+            Assert.False(list.Focusable);
+            Assert.Same(list, render.Nodes[Id("c")].Parent);
+            Assert.Equal("Named", render.Nodes[Id("d")].Parent.Vtable.Announcements[0].Text()); // its own heading kept
+        }
+
+        [Fact]
         public void RowsWireHorizontally()
         {
             var render = new GraphBuilder()
