@@ -53,6 +53,7 @@
   "economy.routes.stepped_blocked": "{number}、{reason}、{offer}",
   "economy.routes.extended": "オファーを追加",
   "economy.consumption.all_species": "全ての種族",
+  "economy.consumption.species": "種族ごと",
   "economy.consumption.resolve": "士気 {current}",
   "economy.consumption.resolve_target": "士気 {current}から{target}へ",
   "economy.consumption.needs_impact": "欲求による士気 {current}、最大 {max}",

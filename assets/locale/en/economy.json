@@ -68,7 +68,7 @@
 	"economy.consumption.title": "@GameUI_ConsumptionPopup_Header Consumption",
 	"economy.consumption.raw": "@GoodCategory_RawFood_Name Raw Food",
 	"economy.consumption.all_species": "All species",
-	"economy.consumption.species": "@Common_Species Species",
+	"economy.consumption.species": "Individual species",
 	"economy.consumption.resolve": "resolve {current}",
 	"economy.consumption.resolve_target": "resolve {current} to {target}",
 	"economy.consumption.needs_impact": "from needs {current}, max {max}",

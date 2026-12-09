@@ -53,6 +53,7 @@
   "economy.routes.stepped_blocked": "{number}，{reason}，{offer}",
   "economy.routes.extended": "已增加报价",
   "economy.consumption.all_species": "所有物种",
+  "economy.consumption.species": "各个物种",
   "economy.consumption.resolve": "满意度 {current}",
   "economy.consumption.resolve_target": "满意度 {current}，趋向 {target}",
   "economy.consumption.needs_impact": "来自需求 {current}，最大 {max}",

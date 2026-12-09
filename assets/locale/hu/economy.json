@@ -53,7 +53,7 @@
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Ajánlat hozzáadva",
   "economy.consumption.all_species": "Minden faj",
-  "economy.consumption.species": "Fajok",
+  "economy.consumption.species": "Egyes fajok",
   "economy.consumption.resolve": "Eltökéltség {current}",
   "economy.consumption.resolve_target": "Eltökéltség {current}, várható {target}",
   "economy.consumption.needs_impact": "szükségletekből {current}, legfeljebb {max}",

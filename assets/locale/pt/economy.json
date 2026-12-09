@@ -53,6 +53,7 @@
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Oferta adicionada",
   "economy.consumption.all_species": "Todas as espécies",
+  "economy.consumption.species": "Espécies individuais",
   "economy.consumption.resolve": "Determinação {current}",
   "economy.consumption.resolve_target": "Determinação {current}, rumo a {target}",
   "economy.consumption.needs_impact": "pelas necessidades {current}, máximo {max}",

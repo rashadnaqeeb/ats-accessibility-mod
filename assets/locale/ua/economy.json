@@ -53,6 +53,7 @@
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Пропозицію додано",
   "economy.consumption.all_species": "Усі раси",
+  "economy.consumption.species": "Окремі раси",
   "economy.consumption.resolve": "настрій {current}",
   "economy.consumption.resolve_target": "настрій {current}, прямує до {target}",
   "economy.consumption.needs_impact": "від потреб {current}, максимум {max}",

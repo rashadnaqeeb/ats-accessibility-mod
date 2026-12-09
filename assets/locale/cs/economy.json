@@ -53,6 +53,7 @@
   "economy.routes.stepped_blocked": "{number}, {reason}, {offer}",
   "economy.routes.extended": "Nabídka přidána",
   "economy.consumption.all_species": "Všechny druhy",
+  "economy.consumption.species": "Jednotlivé druhy",
   "economy.consumption.resolve": "odhodlání {current}",
   "economy.consumption.resolve_target": "odhodlání {current}, míří na {target}",
   "economy.consumption.needs_impact": "z potřeb {current}, maximum {max}",
