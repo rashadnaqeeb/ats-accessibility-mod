@@ -156,6 +156,8 @@
   "common.mainmenu.version": "Versão {version}",
   "common.press.unavailable": "Indisponível",
   "common.press.hold": "Continue segurando",
+  "common.press.nothing_to_collect": "Nada para coletar",
+  "common.press.blocked": "Bloqueado: {effects}",
   "common.edit.begin": "Editando {label}, {value}",
   "common.edit.begin_lines": "Editando {label}, {value}. {escape} para concluir",
   "common.edit.deleted": "{text} apagado",
@@ -184,5 +186,8 @@
   "common.pick.priority_state": "prioridade {number}, {state}",
   "common.pick.picked": "Escolhido: {name}",
   "common.pick.picked_next": "Escolhido: {name}. Próxima escolha: {next}",
-  "common.pick.rating": "classificação {rating} de {max}"
+  "common.pick.rating": "classificação {rating} de {max}",
+  "common.pick.nothing": "Nada escolhido",
+  "common.pick.other_slot": "Escolhido em outro espaço",
+  "common.pick.all_owned": "Todos em mãos"
 }

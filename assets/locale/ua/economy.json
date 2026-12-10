@@ -63,6 +63,7 @@
   "economy.trends.window.five_minutes": "Останні 5 хвилин",
   "economy.trends.net": "підсумок {amount}",
   "economy.trends.no_changes": "без змін",
+  "economy.trends.gone": "Більше не існує",
   "economy.trends.latest": "Зараз",
   "economy.trends.ago.seconds": "{seconds} секунд тому",
   "economy.trends.ago.minutes": {

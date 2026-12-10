@@ -83,6 +83,8 @@
 	"economy.trends.every_ten_seconds": "Every 10 seconds",
 	"economy.trends.every_minute": "Every minute",
 	"economy.trends.no_changes": "no changes",
+	"_economy.trends.gone": "A source of goods in the trends window whose building has been removed since, so it cannot be shown on the map.",
+	"economy.trends.gone": "No longer exists",
 	"economy.trends.latest": "Latest",
 	"economy.trends.ago.seconds": "{seconds} seconds ago",
 	"economy.trends.ago.minutes": { "one": "{minutes} minute ago", "other": "{minutes} minutes ago" },

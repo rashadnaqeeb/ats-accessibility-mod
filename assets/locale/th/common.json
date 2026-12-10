@@ -156,6 +156,8 @@
   "common.mainmenu.version": "เวอร์ชัน {version}",
   "common.press.unavailable": "ไม่พร้อมใช้งาน",
   "common.press.hold": "กดค้างไว้",
+  "common.press.nothing_to_collect": "ไม่มีอะไรให้เก็บ",
+  "common.press.blocked": "ถูกบล็อก: {effects}",
   "common.edit.begin": "แก้ไข {label}, {value}",
   "common.edit.begin_lines": "แก้ไข {label}, {value}, กด {escape} เมื่อเสร็จ",
   "common.edit.deleted": "ลบ {text} แล้ว",
@@ -184,5 +186,8 @@
   "common.pick.priority_state": "ความสำคัญ {number}, {state}",
   "common.pick.picked": "เลือกแล้ว: {name}",
   "common.pick.picked_next": "เลือกแล้ว: {name}, เลือกต่อ: {next}",
-  "common.pick.rating": "{rating} จาก {max} ดาว"
+  "common.pick.rating": "{rating} จาก {max} ดาว",
+  "common.pick.nothing": "ยังไม่ได้เลือกอะไร",
+  "common.pick.other_slot": "เลือกในช่องอื่นแล้ว",
+  "common.pick.all_owned": "มีครบแล้ว"
 }

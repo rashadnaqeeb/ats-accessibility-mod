@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "ระดับความยาก {name}",
   "settlement.status.corruption": "ความวิบัติ {percent}",
   "settlement.status.tank": "{amount} จาก {capacity}",
+  "settlement.status.tank.no_pump": "ไม่มีปั๊มน้ำพุร้อนที่ตรงกัน",
   "settlement.status.woodcutters": "คนตัดไม้, {count} จาก {places}",
   "settlement.status.woodcutters.hint": "{press} นำคนตัดไม้ออกทั้งหมด, {secondary} มอบหมายหนึ่งคน",
   "settlement.status.woodcutters.red": "เพิ่มอีกคนความเป็นศัตรูจะเพิ่มเลเวล",
+  "settlement.status.woodcutters.none": "ไม่มีคนตัดไม้",
+  "settlement.status.woodcutters.full": "ไม่มีที่ทำงานว่าง",
   "settlement.status.goal.done": "สำเร็จ",
   "settlement.status.soil": "ดิน: {soil}",
   "settlement.status.deposits": "โหนดทรัพยากร",
@@ -76,6 +79,7 @@
   "settlement.species.will_leave": "จะเริ่มจากไป",
   "settlement.species.favored": "ได้สิทธิพิเศษ",
   "settlement.species.favor_cooldown": "ใช้ได้ในอีก {time}",
+  "settlement.species.no_villagers": "ไม่มีชาวบ้าน",
   "settlement.goods.rising": "เพิ่มขึ้น",
   "settlement.goods.falling": "ลดลง",
   "settlement.goods.limit": "ตั้งเกณฑ์สำรองไว้",
@@ -106,5 +110,7 @@
   "settlement.time.seconds": {
     "other": "{count} วินาที"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "ยังไม่มีคำสั่ง",
+  "settlement.status.alert.stays": "จะอยู่จนกว่าจะแก้ไข"
 }

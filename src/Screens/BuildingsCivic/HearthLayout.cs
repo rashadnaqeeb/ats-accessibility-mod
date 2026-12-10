@@ -126,6 +126,12 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 						.Text(slot.GetRecipeDesc())
 						.Link(recipe.goodPerMin.good)
 						.Link(recipe.effect))));
+				// The game greys the raise while the warehouse lacks the good. Lowering is refused
+				// only at 0, which stays silent: the reason is for a raise alone.
+				int sign = 0;
+				var adjust = node.OnAdjust;
+				node.OnAdjust = (step, large) => { sign = step; adjust(step, large); };
+				node.WithRefusal(() => sign > 0 && !hearth.HaveGoodsFor(state) ? EconomyParts.NotEnough(recipe.goodPerMin.good.displayName.Text) : null);
 				b.AddItem(BuildingNodes.Id(state, "sacrifice"), node);
 			}
 			b.Text(panel.noEffectsTexts).WithDetails(Help(part));

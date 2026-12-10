@@ -26,6 +26,7 @@
   "buildingscivic.relic.active": "активно",
   "buildingscivic.relic.started": "Начато",
   "buildingscivic.relic.finished": "Завершено",
+  "buildingscivic.already_started": "Уже идёт",
   "buildingscivic.port.progress": "Прогресс",
   "buildingscivic.port.duration": "Длительность",
   "buildingscivic.port.time_left": "Осталось",

@@ -11,10 +11,13 @@
   "buildings.status.construction": "ve výstavbě",
   "buildings.status.previous": "Předchozí budova",
   "buildings.status.next": "Další budova",
+  "buildings.status.only_one": "Jediná budova svého druhu",
   "buildings.construction.progress": "Postup",
   "buildings.worker.empty": "Volné místo",
+  "buildings.worker.bound": "Natrvalo obsazeno",
   "buildings.upgrade.level": "Úroveň {level}",
   "buildings.upgrade.previous_first": "Nejdřív dokonči předchozí úroveň",
+  "buildings.upgrade.already": "Už vylepšeno",
   "buildings.upgrade.owned": "zakoupeno",
   "buildings.cost.lacking": "nedostatek",
   "buildings.effect.stacks": {

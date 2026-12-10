@@ -10,6 +10,7 @@
   "maptools.bind.engines": "Información de motores pluviales",
   "maptools.bind.enginesStop": "Detener motores pluviales",
   "maptools.copy.cannot": "No se puede construir más: {name}",
+  "maptools.copy.no_blueprint": "Sin plano",
   "maptools.sleep.cannot": "No se puede desactivar: {name}",
   "maptools.sleep.paused": "{name}, desactivado",
   "maptools.sleep.resumed": "{name}, activo",
@@ -195,6 +196,8 @@
   "maptools.priority.highest": "5 (máxima)",
   "maptools.priority.default": "0 (predeterminada)",
   "maptools.panel.locked": "sin desbloquear",
+  "maptools.panel.no_workplace": "Sin puesto de trabajo",
+  "maptools.panel.no_house": "Sin casa",
   "maptools.panel.built": "construidas: {count}",
   "maptools.panel.unmet": "sin satisfacer"
 }

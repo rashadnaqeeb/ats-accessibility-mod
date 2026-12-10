@@ -2,6 +2,7 @@ using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
 using Eremite.View.HUD;
 
 namespace ATSAccessibility.Screens.Choices {
@@ -45,8 +46,10 @@ namespace ATSAccessibility.Screens.Choices {
 			b.PopContext();
 
 			b.BeginStop("buttons");
+			// The game takes exactly as many as the player has picks: its count ("Picked 1/2") says so.
 			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text)
-				.WithResult(popup.confirmButton, () => Loc.T("choices.wildcard.done"));
+				.WithResult(popup.confirmButton, () => Loc.T("choices.wildcard.done"))
+				.WithRefusal(() => popup.picks.Count != GameMB.EffectsService.GetWildcardPicksLeft() ? popup.picksText.text : null);
 		}
 	}
 }

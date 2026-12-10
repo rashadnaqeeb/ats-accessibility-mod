@@ -63,6 +63,7 @@
   "economy.trends.window.five_minutes": "Son 5 dakika",
   "economy.trends.net": "net {amount}",
   "economy.trends.no_changes": "değişim yok",
+  "economy.trends.gone": "Artık yok",
   "economy.trends.latest": "En son",
   "economy.trends.ago.seconds": "{seconds} saniye önce",
   "economy.trends.ago.minutes": {

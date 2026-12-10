@@ -10,6 +10,7 @@
   "maptools.bind.engines": "Informações dos Motores de Chuva",
   "maptools.bind.enginesStop": "Parar os Motores de Chuva",
   "maptools.copy.cannot": "Não é possível construir mais: {name}",
+  "maptools.copy.no_blueprint": "Sem Projeto",
   "maptools.sleep.cannot": "Não é possível desativar: {name}",
   "maptools.sleep.paused": "{name}: inativo",
   "maptools.sleep.resumed": "{name}: ativo",
@@ -197,6 +198,8 @@
   "maptools.priority.highest": "5 (máxima)",
   "maptools.priority.default": "0 (padrão)",
   "maptools.panel.locked": "bloqueado",
+  "maptools.panel.no_workplace": "Sem local de trabalho",
+  "maptools.panel.no_house": "Sem casa",
   "maptools.panel.built": "construídas: {count}",
   "maptools.panel.unmet": "não cumprida"
 }

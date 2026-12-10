@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Obtížnost {name}",
   "settlement.status.corruption": "Nákaza {percent}",
   "settlement.status.tank": "{amount} z {capacity}",
+  "settlement.status.tank.no_pump": "Žádné odpovídající gejzírové čerpadlo",
   "settlement.status.woodcutters": "Dřevorubci, {count} z {places}",
   "settlement.status.woodcutters.hint": "{press} odebere všechny dřevorubce, {secondary} přiřadí jednoho",
   "settlement.status.woodcutters.red": "přidání dalšího zvýší nevraživost",
+  "settlement.status.woodcutters.none": "Žádní dřevorubci",
+  "settlement.status.woodcutters.full": "Žádná volná pracoviště",
   "settlement.status.goal.done": "dokončeno",
   "settlement.status.soil": "Půda: {soil}",
   "settlement.status.deposits": "Uzly surovin",
@@ -78,6 +81,7 @@
   "settlement.species.will_leave": "začnou odcházet",
   "settlement.species.favored": "upřednostněno",
   "settlement.species.favor_cooldown": "dostupné za {time}",
+  "settlement.species.no_villagers": "Žádní vesničané",
   "settlement.goods.rising": "přibývá",
   "settlement.goods.falling": "ubývá",
   "settlement.goods.limit": "nastavena rezerva",
@@ -114,5 +118,7 @@
     "few": "{count} sekundy",
     "other": "{count} sekund"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Zatím žádné zakázky",
+  "settlement.status.alert.stays": "Zůstane do vyřešení"
 }

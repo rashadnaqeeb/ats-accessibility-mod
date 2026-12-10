@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Poziom trudności: {name}",
   "settlement.status.corruption": "Zepsucie {percent}",
   "settlement.status.tank": "{amount} z {capacity}",
+  "settlement.status.tank.no_pump": "Brak pasującej pompy gejzerowej",
   "settlement.status.woodcutters": "Drwale, {count} z {places}",
   "settlement.status.woodcutters.hint": "{press} usuwa wszystkich drwali, {secondary} przypisuje jednego",
   "settlement.status.woodcutters.red": "jeszcze jeden zwiększy Wrogość",
+  "settlement.status.woodcutters.none": "Brak drwali",
+  "settlement.status.woodcutters.full": "Brak wolnych miejsc pracy",
   "settlement.status.goal.done": "ukończono",
   "settlement.status.soil": "Żyzna gleba: {soil}",
   "settlement.status.deposits": "Węzły zbierackie",
@@ -80,6 +83,7 @@
   "settlement.species.will_leave": "zaczną odchodzić",
   "settlement.species.favored": "faworyzowany gatunek",
   "settlement.species.favor_cooldown": "dostępne za {time}",
+  "settlement.species.no_villagers": "Brak mieszkańców",
   "settlement.goods.name": "Towary",
   "settlement.goods.rising": "rośnie",
   "settlement.goods.falling": "spada",
@@ -117,5 +121,7 @@
     "few": "{count} sekundy",
     "many": "{count} sekund"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Jeszcze brak rozkazów",
+  "settlement.status.alert.stays": "Zostaje do rozwiązania"
 }

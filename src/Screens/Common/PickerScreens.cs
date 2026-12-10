@@ -6,6 +6,7 @@ using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.Buildings.UI;
+using Eremite.Buildings.UI.Ports;
 using Eremite.Controller;
 using Eremite.Services;
 using Eremite.View.HUD;
@@ -53,8 +54,9 @@ namespace ATSAccessibility.Screens.Common {
 				if (slot != pick && slot.ActiveInHierarchy) Press.PointerExit(slot);
 			Press.PointerEnter(pick);
 			bool allowed = pick.isAllowed;
+			bool current = IsCurrent(menu, pick);
 			menu.OnClicked();
-			if (!allowed) ControlNodes.Refuse();
+			if (!allowed) ControlNodes.Refuse(() => Loc.T(current ? "common.state.selected" : "common.pick.other_slot"));
 		}
 	}
 
@@ -131,7 +133,8 @@ namespace ATSAccessibility.Screens.Common {
 				.On<RadialMenuSlot>(slot => {
 					int option = ++number;
 					b.Choice(slot.button, () => slot.highlight.activeSelf, () => NameOf(slot, option))
-						.WithValue(() => Rating(slot), live: false);
+						.WithValue(() => Rating(slot), live: false)
+						.WithRefusal(() => Refusal(slot));
 				})
 				.On<RacesMenuSlot>(slot => {
 					if (slot.IsHidden()) return;
@@ -144,7 +147,8 @@ namespace ATSAccessibility.Screens.Common {
 						() => Free(slot) > 0 && Press.CanReceive(slot.button), pressWhenDisabled: true);
 					node.OnDetails = Details.Of(() => slot.race);
 					b.AddItem(ControlNodes.Id(slot.button),
-						node.WithValue(() => WorkerKeys.SpecialtyOf(slot.race, slot.building), live: false));
+						node.WithValue(() => WorkerKeys.SpecialtyOf(slot.race, slot.building), live: false)
+							.WithRefusal(() => Free(slot) > 0 ? null : Loc.T("maptools.workers.no_free")));
 				});
 			// The rings' extra buttons are pictures.
 			if (menu is RacesMenu races) reader.Use(races.removalButton, ControlNodes.Button(races.removalButton, () => Loc.T("common.pick.remove")));
@@ -164,6 +168,11 @@ namespace ATSAccessibility.Screens.Common {
 			if (string.IsNullOrWhiteSpace(name)) return Loc.T("common.pick.option", new { number = option });
 			return name.Trim().TrimEnd('.'); // a description used as a name: no full stop before what follows
 		}
+
+		// Why the game greys a choice of the ring: a port's category of which every blueprint is
+		// owned already. Null for any other.
+		private static string Refusal(RadialMenuSlot slot)
+			=> slot is BuildingCategoryRadialSlot category && !category.IsInteractable() ? Loc.T("common.pick.all_owned") : null;
 
 		// The stars on a forge choice (its tier): two choices can share their text and differ only
 		// by these. The game hides them where they do not apply (the penalty).

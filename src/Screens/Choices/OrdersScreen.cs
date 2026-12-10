@@ -4,6 +4,7 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using Eremite;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Orders;
 
@@ -64,7 +65,8 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithValue(() => ChoiceParts.Rewards(active.rewards, active.reputationReward), live: false)
 					.WithValue(() => active.readyToCompleteContent.activeSelf ? Loc.T("choices.orders.ready") : null)
 					.WithDetails(details)
-					.WithResult(active.completeButton, () => Loc.T("choices.orders.delivered", new { name = Details.NameOf(slot.state) })));
+					.WithResult(active.completeButton, () => Loc.T("choices.orders.delivered", new { name = Details.NameOf(slot.state) }))
+					.WithRefusal(() => ChoiceParts.NotComplete(active.objectives)));
 				b.Toggle(active.trackToggle, () => Loc.T("choices.orders.track"));
 				b.EndRow();
 			} else if (GraphBuilderControls.Shown(slot.toPick)) {
@@ -120,7 +122,8 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.pickButton, () => slot.nameText.text)
 					.WithValue(() => Value(slot), live: false)
 					.WithThing(() => slot.pick)
-					.WithPick(slot.pickButton, slot, popup.IsShown, null, () => slot.nameText.text, () => slot.nameText.text);
+					.WithPick(slot.pickButton, slot, popup.IsShown, null, () => slot.nameText.text, () => slot.nameText.text)
+					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.OrdersService.GetCurrentlyPickedOrder(), slot.index));
 			}
 
 			b.BeginStop("buttons");

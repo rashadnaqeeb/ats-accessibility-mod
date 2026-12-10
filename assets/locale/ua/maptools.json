@@ -10,6 +10,7 @@
   "maptools.bind.engines": "Відомості про дощові двигуни",
   "maptools.bind.enginesStop": "Зупинити дощові двигуни",
   "maptools.copy.cannot": "{name}: більше побудувати не можна",
+  "maptools.copy.no_blueprint": "Немає креслення",
   "maptools.sleep.cannot": "{name}: не можна деактивувати",
   "maptools.sleep.paused": "{name}: неактивно",
   "maptools.sleep.resumed": "{name}: активно",
@@ -201,6 +202,8 @@
   "maptools.priority.highest": "5, найвищий",
   "maptools.priority.default": "0, стандартний",
   "maptools.panel.locked": "заблоковано",
+  "maptools.panel.no_workplace": "Немає місця роботи",
+  "maptools.panel.no_house": "Немає дому",
   "maptools.panel.built": "побудовано: {count}",
   "maptools.panel.unmet": "не задоволено"
 }

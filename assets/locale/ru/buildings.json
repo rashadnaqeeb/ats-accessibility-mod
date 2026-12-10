@@ -12,10 +12,13 @@
   "buildings.status.activate": "Активировать",
   "buildings.status.previous": "Предыдущее здание",
   "buildings.status.next": "Следующее здание",
+  "buildings.status.only_one": "Единственное здание такого типа",
   "buildings.construction.progress": "Прогресс",
   "buildings.worker.empty": "Свободно",
+  "buildings.worker.bound": "Занято навсегда",
   "buildings.upgrade.level": "Уровень {level}",
   "buildings.upgrade.previous_first": "Сначала нужен предыдущий уровень",
+  "buildings.upgrade.already": "Уже улучшено",
   "buildings.upgrade.owned": "куплено",
   "buildings.cost.lacking": "не хватает",
   "buildings.effect.stacks": {

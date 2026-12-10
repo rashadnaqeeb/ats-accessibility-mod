@@ -156,6 +156,8 @@
   "common.mainmenu.version": "버전 {version}",
   "common.press.unavailable": "이용 불가",
   "common.press.hold": "계속 누르고 있으세요",
+  "common.press.nothing_to_collect": "수거할 것 없음",
+  "common.press.blocked": "차단됨: {effects}",
   "common.edit.begin": "{label} 편집, {value}",
   "common.edit.begin_lines": "{label} 편집, {value}. {escape} 키로 마침",
   "common.edit.deleted": "{text} 삭제",
@@ -185,5 +187,8 @@
   "common.pick.priority_state": "우선도 {number}, {state}",
   "common.pick.picked": "선택: {name}",
   "common.pick.picked_next": "선택: {name}. 다음 선택: {next}",
-  "common.pick.rating": "별 {max}개 중 {rating}개"
+  "common.pick.rating": "별 {max}개 중 {rating}개",
+  "common.pick.nothing": "선택한 것 없음",
+  "common.pick.other_slot": "다른 칸에서 선택됨",
+  "common.pick.all_owned": "모두 보유"
 }

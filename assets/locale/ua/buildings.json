@@ -11,10 +11,13 @@
   "buildings.status.construction": "будується",
   "buildings.status.previous": "Попередня будівля",
   "buildings.status.next": "Наступна будівля",
+  "buildings.status.only_one": "Єдина будівля такого типу",
   "buildings.construction.progress": "Прогрес",
   "buildings.worker.empty": "Вільне місце",
+  "buildings.worker.bound": "Зайнято назавжди",
   "buildings.upgrade.level": "Рівень {level}",
   "buildings.upgrade.previous_first": "Спершу завершіть попередній рівень",
+  "buildings.upgrade.already": "Уже покращено",
   "buildings.upgrade.owned": "придбано",
   "buildings.cost.lacking": "недостатньо",
   "buildings.effect.stacks": {

@@ -11,6 +11,7 @@
   "maptools.bind.engines": "雨力エンジンの情報",
   "maptools.bind.enginesStop": "雨力エンジンを停止",
   "maptools.copy.cannot": "{name}はこれ以上建設できません",
+  "maptools.copy.no_blueprint": "設計図なし",
   "maptools.sleep.cannot": "{name}は無効化できません",
   "maptools.sleep.paused": "{name}を無効化",
   "maptools.sleep.resumed": "{name}を有効化",
@@ -191,6 +192,8 @@
   "maptools.priority.highest": "5、最高",
   "maptools.priority.default": "0、標準",
   "maptools.panel.locked": "ロック中",
+  "maptools.panel.no_workplace": "作業場なし",
+  "maptools.panel.no_house": "住居なし",
   "maptools.panel.built": "建設済み {count}",
   "maptools.panel.unmet": "満たされていない"
 }

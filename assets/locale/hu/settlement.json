@@ -41,10 +41,14 @@
   "settlement.status.difficulty": "Nehézség: {name}",
   "settlement.status.corruption": "Rontás {percent}",
   "settlement.status.tank": "{amount} per {capacity}",
+  "settlement.status.tank.no_pump": "Nincs megfelelő gejzírszivattyú",
   "settlement.status.woodcutters": "Favágók, {count} per {places}",
   "settlement.status.woodcutters.hint": "Minden favágó eltávolítása: {press}, egy kirendelése: {secondary}",
   "settlement.status.woodcutters.red": "még egy hozzáadása növeli a Fenyegetést",
+  "settlement.status.woodcutters.none": "Nincsenek favágók",
+  "settlement.status.woodcutters.full": "Nincs szabad munkahely",
   "settlement.status.alerts": "Figyelmeztetések",
+  "settlement.status.alert.stays": "Megoldásig marad",
   "settlement.status.goal.done": "teljesítve",
   "settlement.status.soil": "Termőföld: {soil}",
   "settlement.status.deposits": "Gyűjtőhelyek",
@@ -78,6 +82,7 @@
   "settlement.species.will_leave": "hamarosan távozni kezd",
   "settlement.species.favored": "favorizált",
   "settlement.species.favor_cooldown": "{time} múlva elérhető",
+  "settlement.species.no_villagers": "Nincsenek falusiak",
   "settlement.goods.name": "Áruk",
   "settlement.goods.rising": "növekszik",
   "settlement.goods.falling": "csökken",
@@ -109,5 +114,6 @@
   "settlement.time.seconds": {
     "other": "{count} másodperc"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Még nincsenek parancsok"
 }

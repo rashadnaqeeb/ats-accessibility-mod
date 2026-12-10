@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Eltávolítva: {removed}. Kiválasztva: {picked}",
   "choices.newcomers.goods": "hozott áruk: {goods}",
   "choices.orders.ready": "teljesíthető",
+  "choices.orders.not_complete": "Nincs teljesítve: {objectives}",
   "choices.orders.delivered": "Teljesítve: {name}",
   "choices.orders.track": "Követés",
   "choices.orders.rewards": "Jutalmak: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Szabad lap, tervrajzok",
   "choices.wildcard.category": "Kategória",
   "choices.wildcard.done": "Tervrajzok feloldva",
-  "choices.result.seal_fragments": "Pecséttöredék: {amount}"
+  "choices.result.seal_fragments": "Pecséttöredék: {amount}",
+  "choices.poll.running": "Szavazás folyamatban",
+  "choices.poll.lost": "Vesztett a szavazáson",
+  "choices.cornerstones.no_rerolls": "Nincs több újradobás"
 }

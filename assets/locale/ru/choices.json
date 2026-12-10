@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Убрано: {removed}. Выбрано: {picked}",
   "choices.newcomers.goods": "приносят: {goods}",
   "choices.orders.ready": "можно доставить",
+  "choices.orders.not_complete": "Не выполнено: {objectives}",
   "choices.orders.delivered": "Доставлено: {name}",
   "choices.orders.track": "Отслеживание",
   "choices.orders.rewards": "Награды: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Чертежи по шальной карте",
   "choices.wildcard.category": "Категория",
   "choices.wildcard.done": "Чертежи открыты",
-  "choices.result.seal_fragments": "Фрагменты печати: {amount}"
+  "choices.result.seal_fragments": "Фрагменты печати: {amount}",
+  "choices.poll.running": "Идёт голосование",
+  "choices.poll.lost": "Не победило в голосовании",
+  "choices.cornerstones.no_rerolls": "Перевыборов не осталось"
 }

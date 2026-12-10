@@ -77,11 +77,13 @@
     "other": "{count} Feast Halls"
   },
   "06a36a5b95e61da9": "Numpad Multiply",
+  "06fd4d743da11b33": "Picked in another slot",
   "074602b763f2dc06": "Ruin or cache location revealed",
   "074b06362fac969c": "Direction to numbered bookmark",
   "0757be2f06bdbf09": "impassable",
   "075c4271224a1f6e": "trader accepts",
   "075db25907640249": "{range} {count} from {name}, {way}",
+  "075dc1500fb22477": "Blocked: {effects}",
   "078d987061445426": "Acute",
   "07b568af3e93eb8e": "No free {species} workers",
   "08351dfff41ee36f": "{count} {species}",
@@ -99,6 +101,7 @@
     "one": "{count} Fishmen Outpost",
     "other": "{count} Fishmen Outposts"
   },
+  "08ed9a9db2d1bd9e": "No free workplaces",
   "098f2c4099edd732": "Citadel level {level}, upgrades {upgrades}",
   "09b8e5c18235d4ac": "Blightrot Cyst on {building}",
   "09cf3fa73b1b5acf": "Seal: {name}",
@@ -151,6 +154,7 @@
   "100f35e0af0d6c69": "Next building with workers",
   "10382e7f9acdfcc2": "Altar pick during the storm",
   "10419e51f2903cfe": "Soil: {soil}",
+  "104b6eb41be38459": "No orders yet",
   "1053b1dc2d81b30f": {
     "one": "{count} Forsaken Crypt",
     "other": "{count} Forsaken Crypts"
@@ -168,6 +172,7 @@
   "110e4bd0e5a19de3": "{name} (built, no blueprint)",
   "11507a0e2f5e69d5": "new",
   "1153acbe2221e22c": "Extra: {good}, {chance} chance",
+  "115f2fddb7670df4": "No matching Geyser Pump",
   "116680fb97995353": {
     "one": "{count} Stone Node (Large)",
     "other": "{count} Stone Nodes (Large)"
@@ -230,6 +235,7 @@
     "one": "{count} Open Vault",
     "other": "{count} Open Vaults"
   },
+  "1824db13bf85b52b": "Already owned",
   "182faa6ba4e2c510": "available in {time}",
   "18309bee72d13f32": {
     "one": "{count} Coal Vein",
@@ -303,6 +309,7 @@
   },
   "1ea381a538b80b88": "{profession} x{count}",
   "1ea78f2a43b87684": "Add keyword",
+  "1ea8ade3963ccbf3": "Stays until resolved",
   "1ec65ceeaafdd84d": "Deed completed",
   "1edeeed189976861": {
     "one": "{count} Big Shelter",
@@ -339,6 +346,7 @@
   "2086e0e0f5910b29": "Building full",
   "20adf5a088ad40fc": "{good}, not enough",
   "20b054f7e9037dd0": "Limits loaded",
+  "20e7eec1f6325b8f": "Not unlocked yet",
   "20eac5aae274985f": "Space",
   "21078c5fd42a3c84": {
     "one": "{count} Mushroom",
@@ -377,6 +385,7 @@
     "one": "{count} forbidden",
     "other": "{count} forbidden"
   },
+  "23eb169edf05d5fb": "No rerolls left",
   "23ed4e77851f9c7b": "Claimed {rewards}",
   "23fde6031da44a11": "Change good",
   "24182237201a68d2": {
@@ -468,6 +477,7 @@
   "2eb3dc75bdb2bb6a": "Raise priority of all of this type",
   "2ee2a7a7da62d752": "{what}: reset",
   "2f30854318a0b29d": "{name}, lost",
+  "2f3747ba3bf41698": "No blueprint",
   "2f545ab779fd04aa": {
     "one": "Maximum {count} bonus",
     "other": "Maximum {count} bonuses"
@@ -514,6 +524,7 @@
   "339904e5a9ae55a8": "Seal Candidates",
   "33b93476cf597a33": "Time",
   "33fb9171095b9b43": "Blueprints, {count} remaining",
+  "34c4037fc71c9eec": "Vote in progress",
   "34ca0e76608842ff": "Group",
   "34e2bcaaee4c0e64": "{residents}/{capacity} residents",
   "34e47349c14007e7": "{minutes} {seconds}",
@@ -590,6 +601,7 @@
     "other": "{count} Slickshell Broodmothers (Small)"
   },
   "3c8b6dfa8b5ce995": "Bought {good}",
+  "3c96a3232654ef80": "Already full",
   "3ccd680861244e4e": {
     "one": "{count} Snake Nest (Small)",
     "other": "{count} Snake Nests (Small)"
@@ -659,6 +671,7 @@
     "other": "{count} Large Encampments"
   },
   "42f605c65f6945d9": "Unexplored, {seal}",
+  "432c973943c11393": "Already upgraded",
   "4367a6002fa787de": "Not tracked",
   "444893f42fe6c3af": "Difficulty {name}",
   "4453f5fbd8d2ea20": "{population} villagers, {free} free",
@@ -740,6 +753,7 @@
     "other": "{minutes} minutes {seconds} seconds ago"
   },
   "48d2278d84eb667b": "northeast",
+  "491f1181497b877a": "No villagers",
   "49201126feeececa": {
     "one": "{count} Haunted Small Farm",
     "other": "{count} Haunted Small Farms"
@@ -813,6 +827,7 @@
     "other": "{count} Mines"
   },
   "4fc52a3c4c558b51": "Duration",
+  "5005a40f18013502": "Lost the vote",
   "504e68ec8e6177d2": "{hearth} leveled down: {level}",
   "5082a6cb6a840d2d": {
     "one": "{count} Haunted Frog House",
@@ -1092,6 +1107,7 @@
   "6b7abd2b1a04392c": "{count} unknown species",
   "6bdb262b0201799a": "east",
   "6c1ff09db3a73dc4": "low",
+  "6c3272eb77d7bd8f": "All owned",
   "6c6906639ab6f2df": "Deselected",
   "6ccf38823ffd1d6c": {
     "one": "{count} Smokehouse",
@@ -1179,6 +1195,7 @@
     "other": "{count} Paths"
   },
   "745ad4bd0bd6a84a": "-{value}",
+  "74620652f09b2509": "Nothing to collect",
   "74a883a037bc227f": "Settings",
   "74c007de69fe2d59": {
     "one": "{count} Leaking Cauldron",
@@ -1289,6 +1306,7 @@
     "one": "{count} Resin",
     "other": "{count} Resin"
   },
+  "8057cd1b1ff22ad7": "Permanently occupied",
   "80cbce7128bd313f": {
     "one": "{count} Brick",
     "other": "{count} Bricks"
@@ -1749,6 +1767,7 @@
     "other": "{count} Haunted Breweries"
   },
   "adf98516efef61a1": "Geyser location revealed",
+  "ae066a42ce0695d9": "Already started",
   "ae4fed06a11d3aa8": "{name} {number}",
   "ae9403074ff772d8": "Moving {name}, cost {cost}, {shape}",
   "aecfcb96b4a0a9dc": "Cost: {good}, {stored} in storage, not enough",
@@ -1890,6 +1909,7 @@
   "bcf3b68e507478b9": "{glade}: {contents}",
   "bd422d509b125078": "{name} removed",
   "bd60a620676604bc": "{text}. {news}",
+  "bd631e1f88b44192": "No charges left",
   "bd6d407a1ea48c1d": {
     "one": "{count} Copper Ore",
     "other": "{count} Copper Ore"
@@ -1899,6 +1919,7 @@
   "bded50094180a59a": "{hearth} leveled down",
   "be027807e7910405": "Dangerous glade revealed",
   "be176b0015c424b7": "Map",
+  "be25aac0f13a7479": "No workplace",
   "be82159f2a173e66": {
     "one": "{count} Beaver House",
     "other": "{count} Beaver Houses"
@@ -1909,6 +1930,7 @@
   },
   "becfc2410ef235bb": "Already settled",
   "bf98116896a845a3": "Open orders",
+  "c002e88cb071f6cb": "No longer exists",
   "c014ee37d0d80ca2": "ready in {time}",
   "c05c69fe7e2b84c8": "{ore}, {charges} of {max} charges",
   "c08431714df238ca": "Remove worker",
@@ -1941,6 +1963,7 @@
     "other": "{count} Clearance Water Geysers"
   },
   "c1f88e9d6c4145cf": "In progress",
+  "c227ef544b642696": "No woodcutters",
   "c2554b62a0045771": "limit {amount}",
   "c261c45580dfee41": {
     "one": "{count} Small Destroyed Caravan",
@@ -2332,6 +2355,7 @@
   },
   "e7534aa1236e4646": "Trader departed",
   "e7940cf6babedf18": "geyser marker",
+  "e799fd9b42ce17d6": "Only one of its kind",
   "e7a0aacf61246db5": "Picked: {name}. {count} remaining",
   "e7aa07381c77ec70": {
     "one": "{count} Haunted Rain Mill",
@@ -2404,6 +2428,7 @@
   "edc843e36ef77eca": "Distance at which the beep fades out",
   "ede76a47060bf7df": "combo box",
   "ee1ae22b445cf1cc": "Underscore",
+  "ee5682f47240d2ce": "Nothing picked",
   "ef41b24fb569d658": {
     "one": "{count} Butcher",
     "other": "{count} Butchers"
@@ -2497,9 +2522,11 @@
     "other": "{count} Trading Posts"
   },
   "f73a0253f1e9ee98": "{amount} of {capacity}",
+  "f759f550f778c09c": "No house",
   "f76358b66d706f99": "Superscript Two",
   "f789088eac5ecda0": "High Hostility of the Forest during the storm will crush your people's Resolve. To lower Hostility, unassign woodcutters, sacrifice fuel in the Ancient Hearth, or build additional hearths. For the sources of Hostility, press {go} on the map, then {details} on Hostility.",
   "f794608137d1facd": "Accept rewards",
+  "f7a7655b94d6ac17": "Not complete: {objectives}",
   "f7abbd2bb61d1c95": "{text}, no match",
   "f7b4a44b28141edd": "Cornerstones and perks",
   "f7c0f8f48f9070f8": "{feature}, done",

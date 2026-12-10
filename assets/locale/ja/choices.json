@@ -10,6 +10,7 @@
   "choices.limit.replaced": "{removed}を取り除きました。選択：{picked}",
   "choices.newcomers.goods": "持参 {goods}",
   "choices.orders.ready": "配達可能",
+  "choices.orders.not_complete": "未達成：{objectives}",
   "choices.orders.delivered": "配達完了：{name}",
   "choices.orders.track": "追跡",
   "choices.orders.rewards": "報酬：{rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "ワイルドカードの設計図",
   "choices.wildcard.category": "カテゴリ",
   "choices.wildcard.done": "設計図をアンロック",
-  "choices.result.seal_fragments": "封印の欠片：{amount}"
+  "choices.result.seal_fragments": "封印の欠片：{amount}",
+  "choices.poll.running": "投票中",
+  "choices.poll.lost": "投票で敗北",
+  "choices.cornerstones.no_rerolls": "再抽選の残りなし"
 }

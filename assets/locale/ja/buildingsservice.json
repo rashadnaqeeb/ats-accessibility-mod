@@ -12,10 +12,12 @@
   "buildingsservice.poro.effect": "{percent}以上で発動",
   "buildingsservice.poro.feed": "{goods}で{percent}に上昇",
   "buildingsservice.poro.change": "物資を変更",
+  "buildingsservice.poro.full": "既に最大",
   "buildingsservice.bait.mode": "餌の設定",
   "buildingsservice.goods.minimum_value": "最低備蓄 {amount}",
   "buildingsservice.goods.keep": "最低備蓄量を適用",
   "buildingsservice.goods.tracked": "追跡中",
   "buildingsservice.effect.inactive": "無効",
-  "buildingsservice.shrine.used": "合計使用回数：{count}"
+  "buildingsservice.shrine.used": "合計使用回数：{count}",
+  "buildingsservice.charges.none": "残り使用回数なし"
 }

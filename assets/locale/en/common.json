@@ -168,6 +168,10 @@
 	"common.press.unavailable": "Unavailable",
 	"common.press.tutorial_locked": "@Tutorial_LockedContent Locked for now",
 	"common.press.hold": "Keep holding",
+	"_common.press.nothing_to_collect": "A button that collects goods (the Fluffbeak's fertilizer, a fishing pond's nets) pressed while there are none.",
+	"common.press.nothing_to_collect": "Nothing to collect",
+	"_common.press.blocked": "Why the game refuses a pause or moving a building: an effect forbids it. {effects} is the effect's name, or several joined with commas, such as 'Blocked: Shattered Obelisk'.",
+	"common.press.blocked": "Blocked: {effects}",
 	"common.edit.begin": "Editing {label}, {value}",
 	"common.edit.begin_lines": "Editing {label}, {value}. {escape} to finish",
 	"common.edit.deleted": "{text} deleted",
@@ -207,5 +211,11 @@
 	"_common.pick.picked_next": "Spoken after a pick when another pick follows at once. {next} is the first option of the next pick.",
 	"common.pick.picked_next": "Picked: {name}. Next pick: {next}",
 	"_common.pick.rating": "The stars on a part of a cornerstone in the forge's pick rings.",
-	"common.pick.rating": "rating {rating} of {max}"
+	"common.pick.rating": "rating {rating} of {max}",
+	"_common.pick.nothing": "A Confirm button pressed before anything was picked (a cornerstone to remove, a world modifier).",
+	"common.pick.nothing": "Nothing picked",
+	"_common.pick.other_slot": "In the ring of alternative goods: a good another slot of the same requirement already uses, which the game will not take twice.",
+	"common.pick.other_slot": "Picked in another slot",
+	"_common.pick.all_owned": "In a port's ring of blueprint categories: every blueprint of that category is owned already, so the game will not pick it.",
+	"common.pick.all_owned": "All owned"
 }

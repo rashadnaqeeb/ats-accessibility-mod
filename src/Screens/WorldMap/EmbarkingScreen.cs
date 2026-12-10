@@ -91,7 +91,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 				b.Choice(slot.button, () => ReferenceEquals(caravans.current, caravan),
 						() => Loc.T("worldmap.embark.caravan", new { number = index }))
 					.WithValue(() => CaravanContents(caravan))
-					.WithDetails((System.Action)(() => Details.OpenPage(doc => CaravanPage(doc, caravan))));
+					.WithDetails((System.Action)(() => Details.OpenPage(doc => CaravanPage(doc, caravan))))
+					.WithRefusal(() => ChoiceParts.PollRefusal(WorldMB.WorldPollsService.GetCaravanPickState(), caravans.slots.IndexOf(caravan)));
 			}
 			foreach (var slot in caravans.lockedSlots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;

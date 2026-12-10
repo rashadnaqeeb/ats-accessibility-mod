@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Dificultad {name}",
   "settlement.status.corruption": "Corrupción {percent}",
   "settlement.status.tank": "{amount} de {capacity}",
+  "settlement.status.tank.no_pump": "Sin bomba de géiser compatible",
   "settlement.status.woodcutters": "Taladores, {count} de {places}",
   "settlement.status.woodcutters.hint": "{press} quita a todos los taladores, {secondary} asigna uno",
   "settlement.status.woodcutters.red": "uno más sube la hostilidad",
+  "settlement.status.woodcutters.none": "Sin taladores",
+  "settlement.status.woodcutters.full": "Sin puestos de trabajo libres",
   "settlement.status.goal.done": "completado",
   "settlement.status.soil": "Suelo: {soil}",
   "settlement.status.deposits": "Nodos de recolección",
@@ -77,6 +80,7 @@
   "settlement.species.will_leave": "empezarán a irse",
   "settlement.species.favored": "especie favorecida",
   "settlement.species.favor_cooldown": "disponible en {time}",
+  "settlement.species.no_villagers": "Sin aldeanos",
   "settlement.goods.rising": "subiendo",
   "settlement.goods.falling": "bajando",
   "settlement.goods.limit": "con reserva",
@@ -110,5 +114,7 @@
     "one": "{count} segundo",
     "other": "{count} segundos"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Aún no hay órdenes",
+  "settlement.status.alert.stays": "Se mantiene hasta resolverse"
 }

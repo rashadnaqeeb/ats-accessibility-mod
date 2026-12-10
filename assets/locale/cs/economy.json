@@ -62,6 +62,7 @@
   "economy.trends.window.five_minutes": "Posledních 5 minut",
   "economy.trends.net": "celkem {amount}",
   "economy.trends.no_changes": "beze změn",
+  "economy.trends.gone": "Už neexistuje",
   "economy.trends.latest": "Nejnovější",
   "economy.trends.ago.seconds": "před {seconds} sekundami",
   "economy.trends.ago.minutes": {

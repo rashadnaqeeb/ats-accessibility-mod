@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "難易度 {name}",
   "settlement.status.corruption": "汚染 {percent}",
   "settlement.status.tank": "{amount}、容量 {capacity}",
+  "settlement.status.tank.no_pump": "対応する噴出孔ポンプなし",
   "settlement.status.woodcutters": "木こり、{places}人中{count}人",
   "settlement.status.woodcutters.hint": "{press}で木こりを全員外す、{secondary}で1人割り当て",
   "settlement.status.woodcutters.red": "もう1人割り当てると敵意レベルが上昇",
+  "settlement.status.woodcutters.none": "木こりなし",
+  "settlement.status.woodcutters.full": "空いている作業場なし",
   "settlement.status.goal.done": "達成済み",
   "settlement.status.soil": "土壌：{soil}",
   "settlement.status.deposits": "採集ノード",
@@ -76,6 +79,7 @@
   "settlement.species.will_leave": "まもなく離脱開始",
   "settlement.species.favored": "えこひいき中",
   "settlement.species.favor_cooldown": "あと{time}で使用可能",
+  "settlement.species.no_villagers": "住民なし",
   "settlement.species.favoring": "えこひいき",
   "settlement.goods.rising": "増加中",
   "settlement.goods.falling": "減少中",
@@ -107,5 +111,7 @@
   "settlement.time.seconds": {
     "other": "{count}秒"
   },
-  "settlement.time.both": "{minutes}{seconds}"
+  "settlement.time.both": "{minutes}{seconds}",
+  "settlement.windows.no_orders": "まだ指令なし",
+  "settlement.status.alert.stays": "解決するまで残る"
 }

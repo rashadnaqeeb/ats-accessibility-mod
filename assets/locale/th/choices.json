@@ -10,6 +10,7 @@
   "choices.limit.replaced": "นำ {removed} ออกแล้ว, เลือกแล้ว: {picked}",
   "choices.newcomers.goods": "นำ {goods} มาด้วย",
   "choices.orders.ready": "พร้อมส่งมอบ",
+  "choices.orders.not_complete": "ยังไม่สำเร็จ: {objectives}",
   "choices.orders.delivered": "ส่งมอบแล้ว: {name}",
   "choices.orders.track": "ติดตาม",
   "choices.orders.rewards": "รางวัล: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "พิมพ์เขียวไวลด์การ์ด",
   "choices.wildcard.category": "หมวดหมู่",
   "choices.wildcard.done": "ปลดล็อกพิมพ์เขียวแล้ว",
-  "choices.result.seal_fragments": "ชิ้นส่วนผนึก: {amount}"
+  "choices.result.seal_fragments": "ชิ้นส่วนผนึก: {amount}",
+  "choices.poll.running": "กำลังโหวต",
+  "choices.poll.lost": "แพ้โหวต",
+  "choices.cornerstones.no_rerolls": "ไม่มีการสุ่มเปลี่ยนเหลือ"
 }

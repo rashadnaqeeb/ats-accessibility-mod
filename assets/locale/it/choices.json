@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Pietra distrutta: {removed}. Scelta: {picked}",
   "choices.newcomers.goods": "portano {goods}",
   "choices.orders.ready": "pronto da consegnare",
+  "choices.orders.not_complete": "Non completato: {objectives}",
   "choices.orders.delivered": "Consegnato: {name}",
   "choices.orders.track": "Tracciato",
   "choices.orders.rewards": "Ricompense: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Progetti jolly",
   "choices.wildcard.category": "Categoria",
   "choices.wildcard.done": "Progetti sbloccati",
-  "choices.result.seal_fragments": "Frammenti di sigillo: {amount}"
+  "choices.result.seal_fragments": "Frammenti di sigillo: {amount}",
+  "choices.poll.running": "Votazione in corso",
+  "choices.poll.lost": "Ha perso la votazione",
+  "choices.cornerstones.no_rerolls": "Nessun cambio rimasto"
 }

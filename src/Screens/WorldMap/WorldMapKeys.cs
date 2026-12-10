@@ -59,7 +59,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 		// Queen's Hand trial, the game's question about giving the trial up).
 		private static void EndCycle() {
 			var calendar = WorldViews.Calendar;
+			string why = CycleStop.Refusal();
 			if (calendar == null || !Press.Left(calendar.finishButton)) ControlNodes.Refuse();
+			else if (why != null) ControlNodes.Refuse(() => why);
 		}
 	}
 }

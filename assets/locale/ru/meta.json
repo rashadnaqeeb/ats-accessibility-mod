@@ -13,6 +13,7 @@
   "meta.citadel.home": "новый диалог",
   "meta.citadel.affordable": "доступно улучшение",
   "meta.upgrades.owned": "куплено",
+  "meta.upgrades.already_owned": "Уже куплено",
   "meta.upgrades.owned_of": "{owned} из {total}",
   "meta.upgrades.ready": "доступно: {count}",
   "meta.upgrades.previous": "нужно предыдущее улучшение",
@@ -44,5 +45,6 @@
   "meta.training.random_seed": "Случайное семя",
   "meta.training.max_species": "Выбрано максимальное число рас",
   "meta.training.max_towns": "Выбрано максимальное число соседних поселений",
-  "meta.training.pick": "Выбрать тайны"
+  "meta.training.pick": "Выбрать тайны",
+  "meta.profiles.trial_locked": "Ещё не открыто"
 }

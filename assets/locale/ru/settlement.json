@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Сложность: {name}",
   "settlement.status.corruption": "Поражение {percent}",
   "settlement.status.tank": "{amount} из {capacity}",
+  "settlement.status.tank.no_pump": "Нет подходящего гейзерного насоса",
   "settlement.status.woodcutters": "Дровосеки, {count} из {places}",
   "settlement.status.woodcutters.hint": "{press}: снять всех дровосеков, {secondary}: назначить одного",
   "settlement.status.woodcutters.red": "ещё один повысит враждебность",
+  "settlement.status.woodcutters.none": "Нет дровосеков",
+  "settlement.status.woodcutters.full": "Нет свободных рабочих мест",
   "settlement.status.goal.done": "завершено",
   "settlement.status.soil": "Почва: {soil}",
   "settlement.status.deposits": "Источники ресурсов",
@@ -78,6 +81,7 @@
   "settlement.species.will_leave": "начнут уходить",
   "settlement.species.favored": "благосклонность",
   "settlement.species.favor_cooldown": "доступно через {time}",
+  "settlement.species.no_villagers": "Нет поселенцев",
   "settlement.goods.name": "Товары",
   "settlement.goods.rising": "рост",
   "settlement.goods.falling": "убыль",
@@ -115,5 +119,7 @@
     "few": "{count} секунды",
     "many": "{count} секунд"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Указов пока нет",
+  "settlement.status.alert.stays": "Останется до решения проблемы"
 }

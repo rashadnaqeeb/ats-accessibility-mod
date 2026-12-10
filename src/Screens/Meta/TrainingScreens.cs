@@ -195,7 +195,9 @@ namespace ATSAccessibility.Screens.Meta {
 				b.StartRow("layouts");
 				b.Button(slot.button, Name)
 					.WithValue(() => slot.layout.lastChange == 0L ? Loc.T("meta.layouts.empty") : slot.dateText.text)
-					.WithResult(Name, name => Loc.T(slot.isSave ? "meta.layouts.saved" : "meta.layouts.loaded", new { name }));
+					.WithResult(Name, name => Loc.T(slot.isSave ? "meta.layouts.saved" : "meta.layouts.loaded", new { name }))
+					// An empty slot has nothing to load.
+					.WithRefusal(() => !slot.isSave && slot.layout.lastChange == 0L ? Loc.T("meta.layouts.empty") : null);
 				b.TextField(slot.nameInput, () => Loc.T("meta.name"));
 				b.EndRow();
 			}

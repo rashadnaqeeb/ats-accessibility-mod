@@ -10,10 +10,13 @@
   "buildings.status.construction": "inşa ediliyor",
   "buildings.status.previous": "Önceki bina",
   "buildings.status.next": "Sonraki bina",
+  "buildings.status.only_one": "Bu türden tek bina",
   "buildings.construction.progress": "İlerleme",
   "buildings.worker.empty": "Boş",
+  "buildings.worker.bound": "Kalıcı olarak dolu",
   "buildings.upgrade.level": "Seviye {level}",
   "buildings.upgrade.previous_first": "Önce önceki seviyeyi tamamla",
+  "buildings.upgrade.already": "Zaten yükseltildi",
   "buildings.upgrade.owned": "satın alındı",
   "buildings.cost.lacking": "yetersiz",
   "buildings.effect.stacks": {

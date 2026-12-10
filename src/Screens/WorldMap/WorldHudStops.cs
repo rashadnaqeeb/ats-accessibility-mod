@@ -43,9 +43,20 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.Text(calendar.finishHeader);
 			foreach (var slot in calendar.citiesSlots) City(b, slot);
 			City(b, calendar.finalGameSlot);
-			b.Button(calendar.finishButton, EndLabel).WithControlDetails(calendar.finishButtonTrigger);
+			var end = b.Button(calendar.finishButton, EndLabel).WithControlDetails(calendar.finishButtonTrigger);
+			var press = end.OnActivate;
+			end.OnActivate = () => {
+				string why = Refusal();
+				press();
+				if (why != null) ControlNodes.Refuse(() => why);
+			};
 			b.PopContext();
 		}
+
+		/// <summary>Why the button does nothing: the Queen's Hand trial is won, and the game takes the
+		/// click with its failed sound only. Null otherwise.</summary>
+		internal static string Refusal() => MB.IsIronman && MB.IronmanService.IsIronmanWon()
+			? GameData.Text("WorldUI_IronmanResult_Header_Won") : null;
 
 		// In the Queen's Hand trial the same button gives the trial up.
 		private static string EndLabel() => MB.IsIronman

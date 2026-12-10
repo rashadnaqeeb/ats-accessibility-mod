@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Difficoltà {name}",
   "settlement.status.corruption": "Corruzione {percent}",
   "settlement.status.tank": "{amount} su {capacity}",
+  "settlement.status.tank.no_pump": "Nessuna pompa di geyser adatta",
   "settlement.status.woodcutters": "Taglialegna, {count} su {places}",
   "settlement.status.woodcutters.hint": "{press} toglie tutti i taglialegna, {secondary} ne assegna uno",
   "settlement.status.woodcutters.red": "uno in più aumenta l'ostilità",
+  "settlement.status.woodcutters.none": "Nessun taglialegna",
+  "settlement.status.woodcutters.full": "Nessun posto di lavoro libero",
   "settlement.status.goal.done": "completata",
   "settlement.status.soil": "Terreno: {soil}",
   "settlement.status.deposits": "Nodi di raccolta",
@@ -77,6 +80,7 @@
   "settlement.species.will_leave": "inizieranno ad andarsene",
   "settlement.species.favored": "favorita",
   "settlement.species.favor_cooldown": "disponibile tra {time}",
+  "settlement.species.no_villagers": "Nessun abitante",
   "settlement.goods.rising": "in aumento",
   "settlement.goods.falling": "in calo",
   "settlement.goods.limit": "riserva minima",
@@ -110,5 +114,7 @@
     "one": "{count} secondo",
     "other": "{count} secondi"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Ancora nessun ordine",
+  "settlement.status.alert.stays": "Resta finché non si risolve"
 }

@@ -63,6 +63,7 @@
   "economy.trends.window.five_minutes": "Последние 5 минут",
   "economy.trends.net": "итого {amount}",
   "economy.trends.no_changes": "без изменений",
+  "economy.trends.gone": "Больше не существует",
   "economy.trends.latest": "Сейчас",
   "economy.trends.ago.seconds": "{seconds} секунд назад",
   "economy.trends.ago.minutes": {

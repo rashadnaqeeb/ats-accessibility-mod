@@ -13,6 +13,7 @@
   "meta.citadel.home": "neuer Dialog",
   "meta.citadel.affordable": "Upgrade verfügbar",
   "meta.upgrades.owned": "im Besitz",
+  "meta.upgrades.already_owned": "Bereits im Besitz",
   "meta.upgrades.owned_of": "{owned} von {total}",
   "meta.upgrades.ready": "{count} verfügbar",
   "meta.upgrades.previous": "benötigt das vorherige Upgrade",
@@ -43,5 +44,6 @@
   "meta.training.random_seed": "Neuer Kartenzufallswert",
   "meta.training.max_species": "Höchstzahl an Spezies ausgewählt",
   "meta.training.max_towns": "Höchstzahl benachbarter Städte ausgewählt",
-  "meta.training.pick": "Waldgeheimnisse wählen"
+  "meta.training.pick": "Waldgeheimnisse wählen",
+  "meta.profiles.trial_locked": "Noch nicht freigeschaltet"
 }

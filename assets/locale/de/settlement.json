@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Schwierigkeit {name}",
   "settlement.status.corruption": "Verderbnis {percent}",
   "settlement.status.tank": "{amount} von {capacity}",
+  "settlement.status.tank.no_pump": "Keine passende Geysirpumpe",
   "settlement.status.woodcutters": "Holzfäller, {count} von {places}",
   "settlement.status.woodcutters.hint": "{press} zieht alle Holzfäller ab, {secondary} weist einen zu",
   "settlement.status.woodcutters.red": "einer mehr erhöht die Feindseligkeit",
+  "settlement.status.woodcutters.none": "Keine Holzfäller",
+  "settlement.status.woodcutters.full": "Keine freien Arbeitsplätze",
   "settlement.status.goal.done": "abgeschlossen",
   "settlement.status.soil": "Nährboden: {soil}",
   "settlement.status.deposits": "Sammelknoten",
@@ -77,6 +80,7 @@
   "settlement.species.will_leave": "werden bald wegziehen",
   "settlement.species.favored": "bevorzugt",
   "settlement.species.favor_cooldown": "verfügbar in {time}",
+  "settlement.species.no_villagers": "Keine Dorfbewohner",
   "settlement.goods.name": "Waren",
   "settlement.goods.rising": "steigend",
   "settlement.goods.falling": "fallend",
@@ -111,5 +115,7 @@
     "one": "{count} Sekunde",
     "other": "{count} Sekunden"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Noch keine Aufträge",
+  "settlement.status.alert.stays": "Bleibt bis zur Lösung"
 }

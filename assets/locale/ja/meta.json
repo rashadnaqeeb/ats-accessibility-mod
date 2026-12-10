@@ -13,6 +13,7 @@
   "meta.citadel.home": "新しい会話",
   "meta.citadel.affordable": "アップグレード購入可能",
   "meta.upgrades.owned": "購入済み",
+  "meta.upgrades.already_owned": "購入済み",
   "meta.upgrades.owned_of": "購入済み {owned}件、全{total}件",
   "meta.upgrades.ready": "購入可能 {count}件",
   "meta.upgrades.previous": "前のアップグレードが必要",
@@ -44,5 +45,6 @@
   "meta.training.random_seed": "ランダムなシード値",
   "meta.training.max_species": "種族の選択数が上限です",
   "meta.training.max_towns": "近隣の街の選択数が上限です",
-  "meta.training.pick": "森の神秘を選択"
+  "meta.training.pick": "森の神秘を選択",
+  "meta.profiles.trial_locked": "未アンロック"
 }

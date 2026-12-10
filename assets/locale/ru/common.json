@@ -156,6 +156,8 @@
   "common.mainmenu.version": "Версия {version}",
   "common.press.unavailable": "Недоступно",
   "common.press.hold": "Удерживайте",
+  "common.press.nothing_to_collect": "Нечего забирать",
+  "common.press.blocked": "Заблокировано: {effects}",
   "common.edit.begin": "Редактирование: {label}, {value}",
   "common.edit.begin_lines": "Редактирование: {label}, {value}. {escape}, чтобы закончить",
   "common.edit.deleted": "{text} удалено",
@@ -186,5 +188,8 @@
   "common.pick.priority_state": "приоритет {number}, {state}",
   "common.pick.picked": "Выбрано: {name}",
   "common.pick.picked_next": "Выбрано: {name}. Следующий выбор: {next}",
-  "common.pick.rating": "рейтинг {rating} из {max}"
+  "common.pick.rating": "рейтинг {rating} из {max}",
+  "common.pick.nothing": "Ничего не выбрано",
+  "common.pick.other_slot": "Выбрано в другой ячейке",
+  "common.pick.all_owned": "Всё в наличии"
 }

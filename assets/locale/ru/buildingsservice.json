@@ -12,10 +12,12 @@
   "buildingsservice.poro.effect": "при {percent} и выше",
   "buildingsservice.poro.feed": "{goods}, станет {percent}",
   "buildingsservice.poro.change": "Сменить товар",
+  "buildingsservice.poro.full": "Уже на максимуме",
   "buildingsservice.bait.mode": "Режим приманки",
   "buildingsservice.goods.minimum_value": "запас {amount}",
   "buildingsservice.goods.keep": "Держать запас",
   "buildingsservice.goods.tracked": "отслеживается",
   "buildingsservice.effect.inactive": "неактивно",
-  "buildingsservice.shrine.used": "всего использований: {count}"
+  "buildingsservice.shrine.used": "всего использований: {count}",
+  "buildingsservice.charges.none": "Использований не осталось"
 }

@@ -47,7 +47,15 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (panel == null) return;
 			// The new building's first line answers the key.
 			if (Press.Left(next ? panel.nextButton : panel.prevButton)) Tts.Stop();
-			else ControlNodes.Refuse();
+			else ControlNodes.Refuse(() => OnlyOne(BuildingPanel.currentBuilding));
+		}
+
+		// The game hides both buttons while the building is the only one of its kind
+		// (ConstructionService.CanMoveBetween).
+		private static string OnlyOne(Building building) {
+			var model = building != null ? building.BuildingModel : null;
+			return model != null && model.canBeMovedBetween && GameMB.ConstructionService.GetAggregatedAmount(model) <= 1
+				? Loc.T("buildings.status.only_one") : null;
 		}
 
 		// The game holds the panel that is up in a static; reading it costs nothing, and it is a

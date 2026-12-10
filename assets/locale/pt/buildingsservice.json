@@ -12,10 +12,12 @@
   "buildingsservice.poro.effect": "a partir de {percent}",
   "buildingsservice.poro.feed": "{goods} para chegar a {percent}",
   "buildingsservice.poro.change": "Trocar material",
+  "buildingsservice.poro.full": "Já no máximo",
   "buildingsservice.bait.mode": "Modo de isca",
   "buildingsservice.goods.minimum_value": "reserva {amount}",
   "buildingsservice.goods.keep": "Ativar reserva",
   "buildingsservice.goods.tracked": "rastreado",
   "buildingsservice.effect.inactive": "inativo",
-  "buildingsservice.shrine.used": "total de usos: {count}"
+  "buildingsservice.shrine.used": "total de usos: {count}",
+  "buildingsservice.charges.none": "Nenhum uso restante"
 }

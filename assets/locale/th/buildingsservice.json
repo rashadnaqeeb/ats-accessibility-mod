@@ -11,10 +11,12 @@
   "buildingsservice.poro.effect": "ตั้งแต่ {percent} ขึ้นไป",
   "buildingsservice.poro.feed": "ให้ {goods} เพื่อเพิ่มเป็น {percent}",
   "buildingsservice.poro.change": "เปลี่ยนสินค้า",
+  "buildingsservice.poro.full": "เต็มแล้ว",
   "buildingsservice.bait.mode": "โหมดเหยื่อ",
   "buildingsservice.goods.minimum_value": "สำรอง {amount}",
   "buildingsservice.goods.keep": "ใช้เกณฑ์สำรอง",
   "buildingsservice.goods.tracked": "ติดตามอยู่",
   "buildingsservice.effect.inactive": "ไม่ทำงาน",
-  "buildingsservice.shrine.used": "ใช้ไปทั้งหมด: {count} ครั้ง"
+  "buildingsservice.shrine.used": "ใช้ไปทั้งหมด: {count} ครั้ง",
+  "buildingsservice.charges.none": "ไม่มีจำนวนการใช้เหลือ"
 }

@@ -63,6 +63,7 @@
   "economy.trends.window.five_minutes": "Últimos 5 minutos",
   "economy.trends.net": "saldo {amount}",
   "economy.trends.no_changes": "sem mudanças",
+  "economy.trends.gone": "Não existe mais",
   "economy.trends.latest": "Mais recente",
   "economy.trends.ago.seconds": "há {seconds} segundos",
   "economy.trends.ago.minutes": {

@@ -150,7 +150,10 @@ namespace ATSAccessibility.Screens.Economy {
 				string name = source.Name;
 				int amount = source.Amount;
 				var node = GameMB.StorageOperationsService.HasPreview(operation)
-					? GraphNodes.Button(() => name, () => { if (!GameMB.StorageOperationsService.ExecutePreview(operation)) ControlNodes.Refuse(); })
+					// Only a building's line is ever refused: the building is gone.
+					? GraphNodes.Button(() => name, () => {
+						if (!GameMB.StorageOperationsService.ExecutePreview(operation)) ControlNodes.Refuse(() => Loc.T("economy.trends.gone"));
+					})
 					: GraphNodes.Text(() => name);
 				b.AddItem(ControlId.Structural(key + ":" + source.Key), node
 					.WithValue(() => Signed(amount), live: false)

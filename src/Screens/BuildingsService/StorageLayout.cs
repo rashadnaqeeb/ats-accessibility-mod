@@ -174,7 +174,10 @@ namespace ATSAccessibility.Screens.BuildingsService {
 					return large ? Press.CanPress(button) && Set.Text(slot.input, (slot.prio + sign * 10).ToString(), commit: false) : Press.Left(button);
 				},
 				// While its switch is off the game draws a blend over the row, which takes the clicks.
-				() => !slot.blend.activeSelf);
+				() => !slot.blend.activeSelf)
+				// Then the answer is the switch, as the panel shows it: "Haul Products: off".
+				.WithRefusal(() => slot.blend.activeSelf ? BuildingNodes.Fact(GameData.Text(slot.isProduct
+					? "GameUI_HaulersPriorityPanel_HaulProducts" : "GameUI_HaulersPriorityPanel_HaulIngredients"), Loc.T("common.value.off")) : null);
 
 		// ---- abilities ----
 
@@ -186,7 +189,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				if (!GraphBuilderControls.Shown(shown) || shown.state == null) continue;
 				var slot = shown;
 				ServiceLayouts.HoldEffect(b, slot.button, slot.effectSlot, () => true,
-					() => GameData.Text("WorldUI_CyclePerksHUD_ChargesLeft", slot.state.charges));
+					() => GameData.Text("WorldUI_CyclePerksHUD_ChargesLeft", slot.state.charges),
+					() => slot.state.charges <= 0);
 			}
 		}
 	}

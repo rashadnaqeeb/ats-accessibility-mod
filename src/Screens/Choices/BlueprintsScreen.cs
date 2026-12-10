@@ -29,7 +29,8 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => slot.nameText.text)
 					.WithValue(() => Value(slot), live: false)
 					.WithThing(() => slot.model)
-					.WithPick(slot.button, slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup));
+					.WithPick(slot.button, slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup))
+					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.StateService.ReputationRewards.currentPick, slot.index));
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}

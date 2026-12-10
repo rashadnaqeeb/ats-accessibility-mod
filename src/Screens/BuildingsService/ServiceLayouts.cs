@@ -131,14 +131,16 @@ namespace ATSAccessibility.Screens.BuildingsService {
 					HoldEffect(b, effect.button, effect.slot, () => tier.CanBeUsed(),
 						() => tier.model.charges > 0 ? GameData.Text("GameUI_ShrinePanel_ChargesLeft", tier.state.chargesLeft)
 							// No limit: the state counts the uses all the same.
-							: tier.state.chargesLeft < tier.model.charges ? Loc.T("buildingsservice.shrine.used", new { count = tier.model.charges - tier.state.chargesLeft }) : null);
+							: tier.state.chargesLeft < tier.model.charges ? Loc.T("buildingsservice.shrine.used", new { count = tier.model.charges - tier.state.chargesLeft }) : null,
+						() => tier.model.charges > 0 && tier.state.chargesLeft <= 0);
 				b.PopContext();
 			}
 		}
 
 		/// <summary>An effect the player uses by holding its button down, with the charges left.
-		/// The charges are live: they are what says the effect was used.</summary>
-		internal static void HoldEffect(GraphBuilder b, ChargedButton button, EffectSlot effect, Func<bool> usable, Func<string> charges) {
+		/// The charges are live: they are what says the effect was used. <paramref name="spent"/>:
+		/// no charges are left, which is then the answer to Enter.</summary>
+		internal static void HoldEffect(GraphBuilder b, ChargedButton button, EffectSlot effect, Func<bool> usable, Func<string> charges, Func<bool> spent) {
 			if (!GraphBuilderControls.Shown(button) || effect.model == null) return;
 			Func<string> name = () => Spoken.Effect(effect.model);
 			var node = b.HoldButton(button, name).WithThing(() => effect.model);
@@ -155,6 +157,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				GraphNodes.DisabledPart(() => usable() && Press.Usable(button)),
 				GraphNodes.TooltipPart(() => EffectFacts.Does(effect.model)),
 			};
+			node.WithRefusal(() => spent() ? Loc.T("buildingsservice.charges.none") : null);
 		}
 
 		// ---- service building ----
@@ -245,7 +248,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				.WithValue(() => Loc.T("buildingsservice.poro.feed", new { goods = goods(), percent = Percent(Mathf.Clamp01(slot.state.level + slot.model.needPerServing)) }), live: false)
 				.WithValue(lacking)
 				.WithThing(() => slot.good.current)
-				.WithRefusal(lacking);
+				// The game takes no feeding while the need is full.
+				.WithRefusal(() => slot.state.level >= 1f ? Loc.T("buildingsservice.poro.full") : lacking());
 			if (slot.good.button.enabled)
 				Good(b, ControlNodes.Id(slot.good), slot.good, () => Loc.T("buildingsservice.poro.change")).WithValue(goods);
 			b.EndRow();
@@ -255,7 +259,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			if (!GraphBuilderControls.Shown(panel)) return;
 			CommonSections.Material(b, panel.good);
 			b.Line(panel, "progress", () => BuildingNodes.Fact(Loc.T("buildings.construction.progress"), panel.barCounter.text)).WithDetails(Help(panel));
-			b.Button(panel.button).WithResult(() => BuildingNodes.Fact(Spoken.GoodName(panel.good.good), panel.good.counter.text));
+			b.Button(panel.button).WithResult(() => BuildingNodes.Fact(Spoken.GoodName(panel.good.good), panel.good.counter.text))
+				.WithRefusal(() => panel.poro.CanGatherProducts() ? null : Loc.T("common.press.nothing_to_collect"));
 		}
 
 		// ---- fishing hut ----

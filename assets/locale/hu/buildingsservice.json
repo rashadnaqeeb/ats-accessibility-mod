@@ -12,10 +12,12 @@
   "buildingsservice.poro.effect": "legalább {percent} esetén",
   "buildingsservice.poro.feed": "{goods}, utána {percent}",
   "buildingsservice.poro.change": "Áru cseréje",
+  "buildingsservice.poro.full": "Már a maximumon",
   "buildingsservice.bait.mode": "Csali mód",
   "buildingsservice.goods.minimum_value": "tartalék {amount}",
   "buildingsservice.goods.keep": "Tartalék használata",
   "buildingsservice.goods.tracked": "követett",
   "buildingsservice.effect.inactive": "nem aktív",
-  "buildingsservice.shrine.used": "eddigi használat: {count}"
+  "buildingsservice.shrine.used": "eddigi használat: {count}",
+  "buildingsservice.charges.none": "Nincs több használat"
 }

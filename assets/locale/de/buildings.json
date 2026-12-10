@@ -10,10 +10,13 @@
   "buildings.status.construction": "im Bau",
   "buildings.status.previous": "Vorheriges Gebäude",
   "buildings.status.next": "Nächstes Gebäude",
+  "buildings.status.only_one": "Einziges seiner Art",
   "buildings.construction.progress": "Fortschritt",
   "buildings.worker.empty": "Frei",
+  "buildings.worker.bound": "Dauerhaft belegt",
   "buildings.upgrade.level": "Stufe {level}",
   "buildings.upgrade.previous_first": "Erst die vorherige Stufe abschließen",
+  "buildings.upgrade.already": "Bereits abgeschlossen",
   "buildings.upgrade.owned": "gekauft",
   "buildings.cost.lacking": "nicht genug",
   "buildings.effect.stacks": {

@@ -11,10 +11,12 @@
   "buildingsservice.poro.effect": "při {percent} a více",
   "buildingsservice.poro.feed": "{goods}, po doplnění {percent}",
   "buildingsservice.poro.change": "Změnit zboží",
+  "buildingsservice.poro.full": "Už na maximu",
   "buildingsservice.bait.mode": "Režim návnad",
   "buildingsservice.goods.minimum_value": "rezerva {amount}",
   "buildingsservice.goods.keep": "Zapnout rezervu",
   "buildingsservice.goods.tracked": "sledováno",
   "buildingsservice.effect.inactive": "neaktivní",
-  "buildingsservice.shrine.used": "celkem použito: {count}"
+  "buildingsservice.shrine.used": "celkem použito: {count}",
+  "buildingsservice.charges.none": "Nezbývá žádné použití"
 }

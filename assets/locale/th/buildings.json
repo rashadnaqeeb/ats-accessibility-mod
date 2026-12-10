@@ -11,10 +11,13 @@
   "buildings.status.construction": "กำลังก่อสร้าง",
   "buildings.status.previous": "สิ่งปลูกสร้างก่อนหน้า",
   "buildings.status.next": "สิ่งปลูกสร้างถัดไป",
+  "buildings.status.only_one": "มีสิ่งปลูกสร้างประเภทนี้เพียงหลังเดียว",
   "buildings.construction.progress": "ความคืบหน้า",
   "buildings.worker.empty": "ว่าง",
+  "buildings.worker.bound": "ถูกครองอย่างถาวร",
   "buildings.upgrade.level": "เลเวล {level}",
   "buildings.upgrade.previous_first": "ต้องอัปเกรดเลเวลก่อนหน้าก่อน",
+  "buildings.upgrade.already": "อัปเกรดไปแล้ว",
   "buildings.upgrade.owned": "ซื้อแล้ว",
   "buildings.cost.lacking": "ไม่พอ",
   "buildings.effect.stacks": {

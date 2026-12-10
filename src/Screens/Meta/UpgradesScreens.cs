@@ -120,6 +120,8 @@ namespace ATSAccessibility.Screens.Meta {
 					: Spoken.Join(MetaParts.Currencies(slot.priceSlots),
 						MB.IronmanService.CanAfford(slot.model) ? null : Loc.T("meta.upgrades.unaffordable")))
 				.WithThing(() => slot.model)
-				.Previewing(slot.button, preview);
+				.Previewing(slot.button, preview)
+				// The game greys an upgrade the player owns already.
+				.WithRefusal(() => slot.IsUnlocked() ? Loc.T("meta.upgrades.already_owned") : null);
 	}
 }

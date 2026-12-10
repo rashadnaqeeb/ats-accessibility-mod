@@ -12,10 +12,12 @@
   "buildingsservice.poro.effect": "ab {percent}",
   "buildingsservice.poro.feed": "{goods} für {percent}",
   "buildingsservice.poro.change": "Ware wechseln",
+  "buildingsservice.poro.full": "Bereits voll",
   "buildingsservice.bait.mode": "Ködermodus",
   "buildingsservice.goods.minimum_value": "Reserve {amount}",
   "buildingsservice.goods.keep": "Reserve aktivieren",
   "buildingsservice.goods.tracked": "verfolgt",
   "buildingsservice.effect.inactive": "inaktiv",
-  "buildingsservice.shrine.used": "insgesamt genutzt: {count}"
+  "buildingsservice.shrine.used": "insgesamt genutzt: {count}",
+  "buildingsservice.charges.none": "Keine Nutzungen übrig"
 }

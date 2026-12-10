@@ -107,6 +107,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				press();
 				if (seal.IsKitCompleted(kit) && !seal.IsSealCompleted()) Navigation.FocusNode(PartId(popup.slots[0]));
 			};
+			node.WithRefusal(() => ChoiceParts.NotComplete(slot.objectivesSlots));
 
 			b.BeginGroup(PartId(slot), node);
 			foreach (var objective in slot.objectivesSlots) CommonSections.Objective(b, objective);

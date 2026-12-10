@@ -124,7 +124,7 @@ Adjusting a node, chained after any of the above:
 - `.Pressing(control)` or `.Pressing(control, ClickModifier.More)`: make Enter click this control, for a node that was not built over it.
 - `.WithPrice(goodSlot)`: the price a good slot shows, after the name ("Reroll, 10 Amber").
 - `.WithResult(() => text)`: what to say after a press the control took (see "Saying what a press did").
-- `.WithRefusal(() => reason)`: when the press is refused, say the game's own reason (what it shows the player: "Not enough Amber") instead of "Unavailable". Return null when that reason does not hold, so other refusals fall through. Put it last in the line.
+- `.WithRefusal(() => reason)`: when the press is refused, say why instead of "Unavailable": the game's own reason where it shows one ("Not enough Amber"), else a few words of the mod's own in the game's terms ("No charges left"). Return null when that reason does not hold, so other refusals fall through. Put it last in the line.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 - A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
@@ -220,7 +220,7 @@ The game's click handlers ask its input service, at the moment of the click, whe
 
 The game has small widgets that pop up under the mouse and take it over. They are covered already, in `src/Screens/Common/PickerScreens.cs`, whoever opens them. Your screen only presses the slot that opens one; the widget's screen takes the focus and gives it back when the widget closes. Do not declare their content in your screen.
 
-- The ring of alternative goods (`GoodsMenu`: a glade event's or the poro's requirement that takes one of several goods). Each good reads its name, the amount needed and the amount in storage ("Stone 20, 36 in storage"). Enter picks it. The game has nothing to click here: it marks the good under the mouse and watches the raw mouse button. So the mod sends the slot the pointer through the event system, which marks it, and then runs the ring's own click handler, which takes the marked good, refuses a locked one with the game's failed sound, and closes the ring. This is the one place the mod calls a view's handler instead of pressing a control.
+- The ring of alternative goods (`GoodsMenu`: a glade event's or the poro's requirement that takes one of several goods). Each good reads its name, the amount needed and the amount in storage ("Stone 20, 36 in storage"). Enter picks it. The game has nothing to click here: it marks the good under the mouse and watches the raw mouse button. So the mod sends the slot the pointer through the event system, which marks it, and then runs the ring's own click handler, which takes the marked good, refuses a locked one with the game's failed sound (the mod says why: selected already, or picked in another slot), and closes the ring. This is the one place the mod calls a view's handler instead of pressing a control.
 - The ring of alternative ingredients (`IngredientsMenu`, from a recipe's ingredient slot). Each ingredient is a switch: Enter allows or forbids it. Right or Backspace is the game's Shift and click, which moves its priority one step round 0 to 3; Left goes the other way (three such clicks).
 - Every ring built on `RadialMenu`: a worker slot's species (`RacesMenu`, with "Remove worker"), the cornerstone forge's hook, effect and picture rings, a port's building category. One screen serves them all. The picked choice says "selected"; a species reads its name and how many are free.
 - The storage good editor (`SimpleStorageGoodSlotTooltip`, a right click on a good in the main storage's grid view): the amount to keep back as a switch and a number, and tracked on or off, under the game's own labels.
@@ -318,7 +318,7 @@ Check every time:
 
 - A popup the game opens by itself is announced without cutting off speech.
 - Escape closes it, and focus returns where it was.
-- A disabled control says "disabled", and refuses with the game's reason when it has one, else "Unavailable" ("Locked for now" during a tutorial). Left and Right on a value that is at its end stay silent.
+- A disabled control says "disabled", and refuses with its reason (the game's words where it has them, else the mod's own), else "Unavailable" ("Locked for now" during a tutorial). Left and Right on a value that is at its end stay silent.
 - Nothing is read twice.
 
 ## Changing the shared code

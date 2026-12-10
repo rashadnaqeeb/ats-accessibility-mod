@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Yok edildi: {removed}. Seçildi: {picked}",
   "choices.newcomers.goods": "getirdikleri: {goods}",
   "choices.orders.ready": "teslime hazır",
+  "choices.orders.not_complete": "Tamamlanmadı: {objectives}",
   "choices.orders.delivered": "Teslim edildi: {name}",
   "choices.orders.track": "Takip",
   "choices.orders.rewards": "Ödüller: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Joker Kartı planları",
   "choices.wildcard.category": "Kategori",
   "choices.wildcard.done": "Planların kilidi açıldı",
-  "choices.result.seal_fragments": "Mühür Parçaları: {amount}"
+  "choices.result.seal_fragments": "Mühür Parçaları: {amount}",
+  "choices.poll.running": "Oylama sürüyor",
+  "choices.poll.lost": "Oylamayı kaybetti",
+  "choices.cornerstones.no_rerolls": "Kalan yenileme hakkı yok"
 }

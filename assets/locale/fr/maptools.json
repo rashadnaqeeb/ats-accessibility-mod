@@ -12,6 +12,7 @@
   "maptools.bind.engines": "Infos sur les moteurs à pluie",
   "maptools.bind.enginesStop": "Arrêter les moteurs à pluie",
   "maptools.copy.cannot": "Impossible d'en construire un autre : {name}",
+  "maptools.copy.no_blueprint": "Pas de plan",
   "maptools.sleep.cannot": "{name} : désactivation impossible",
   "maptools.sleep.paused": "{name} : désactivé",
   "maptools.sleep.resumed": "{name} : activé",
@@ -198,6 +199,8 @@
   "maptools.priority.highest": "5 (maximum)",
   "maptools.priority.default": "0 (par défaut)",
   "maptools.panel.locked": "verrouillé",
+  "maptools.panel.no_workplace": "Aucun lieu de travail",
+  "maptools.panel.no_house": "Aucune maison",
   "maptools.panel.built": "{count} construits",
   "maptools.panel.unmet": "non satisfait"
 }

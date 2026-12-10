@@ -23,6 +23,7 @@
   "buildingscivic.relic.active": "発動中",
   "buildingscivic.relic.started": "開始",
   "buildingscivic.relic.finished": "完了",
+  "buildingscivic.already_started": "開始済み",
   "buildingscivic.port.progress": "進捗",
   "buildingscivic.port.duration": "所要時間",
   "buildingscivic.port.time_left": "残り時間",

@@ -11,10 +11,12 @@
   "buildingsservice.poro.effect": "{percent} 及以上时生效",
   "buildingsservice.poro.feed": "{goods}，可提升到 {percent}",
   "buildingsservice.poro.change": "更换物品",
+  "buildingsservice.poro.full": "已满",
   "buildingsservice.bait.mode": "鱼饵模式",
   "buildingsservice.goods.minimum_value": "储备下限 {amount}",
   "buildingsservice.goods.keep": "启用储备下限",
   "buildingsservice.goods.tracked": "追踪中",
   "buildingsservice.effect.inactive": "未生效",
-  "buildingsservice.shrine.used": "累计使用：{count}"
+  "buildingsservice.shrine.used": "累计使用：{count}",
+  "buildingsservice.charges.none": "无剩余使用次数"
 }

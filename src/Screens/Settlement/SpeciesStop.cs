@@ -173,8 +173,9 @@ namespace ATSAccessibility.Screens.Settlement {
 			// up: the time left is said with the switch, and is the answer to Enter meanwhile.
 			node.With(new NodeAnnouncement(FavorCooldown));
 			// A refusal says why: what the button's tooltip says when the species cannot be
-			// favoured at all, otherwise the wait.
-			node.WithRefusal(() => FavorBlocked(favoring) ?? FavorCooldown());
+			// favoured at all, otherwise the wait, or that the species has no villagers.
+			node.WithRefusal(() => FavorBlocked(favoring) ?? FavorCooldown()
+				?? (favoring.HasAnyMembers() ? null : Loc.T("settlement.species.no_villagers")));
 			// Type-ahead finds the row by its species, not every row by the switch's name.
 			node.SearchText = null;
 			return node;

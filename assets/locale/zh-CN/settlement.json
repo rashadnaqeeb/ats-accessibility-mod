@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "难度 {name}",
   "settlement.status.corruption": "腐蚀 {percent}",
   "settlement.status.tank": "{amount}，容量 {capacity}",
+  "settlement.status.tank.no_pump": "没有对应的间歇泉泵",
   "settlement.status.woodcutters": "伐木工 {count}，工位 {places}",
   "settlement.status.woodcutters.hint": "按 {press} 移除所有伐木工，按 {secondary} 分派一名",
   "settlement.status.woodcutters.red": "再加一名会提高敌意",
+  "settlement.status.woodcutters.none": "没有伐木工",
+  "settlement.status.woodcutters.full": "没有空闲工作地",
   "settlement.status.goal.done": "已完成",
   "settlement.status.soil": "沃土：{soil}",
   "settlement.status.deposits": "采集节点",
@@ -76,6 +79,7 @@
   "settlement.species.will_leave": "将开始离开",
   "settlement.species.favored": "受偏袒",
   "settlement.species.favor_cooldown": "{time}后可用",
+  "settlement.species.no_villagers": "没有村民",
   "settlement.goods.rising": "上升",
   "settlement.goods.falling": "下降",
   "settlement.goods.limit": "已设储备下限",
@@ -106,5 +110,7 @@
   "settlement.time.seconds": {
     "other": "{count} 秒"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "尚无指令",
+  "settlement.status.alert.stays": "问题解决前会一直保留"
 }

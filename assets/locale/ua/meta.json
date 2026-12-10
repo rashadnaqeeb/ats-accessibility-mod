@@ -13,6 +13,7 @@
   "meta.citadel.home": "нова розмова",
   "meta.citadel.affordable": "доступне покращення",
   "meta.upgrades.owned": "придбано",
+  "meta.upgrades.already_owned": "Уже придбано",
   "meta.upgrades.owned_of": "{owned} з {total}",
   "meta.upgrades.ready": "доступно: {count}",
   "meta.upgrades.previous": "потрібне попереднє покращення",
@@ -43,5 +44,6 @@
   "meta.training.random_seed": "Випадковий висів",
   "meta.training.max_species": "Вибрано максимум рас",
   "meta.training.max_towns": "Вибрано максимум сусідніх міст",
-  "meta.training.pick": "Вибрати таємниці"
+  "meta.training.pick": "Вибрати таємниці",
+  "meta.profiles.trial_locked": "Ще не розблоковано"
 }

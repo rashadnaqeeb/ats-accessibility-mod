@@ -12,10 +12,13 @@
   "buildings.status.paused": "未啟用",
   "buildings.status.previous": "上一棟建築",
   "buildings.status.next": "下一棟建築",
+  "buildings.status.only_one": "同類建築僅此一棟",
   "buildings.construction.progress": "進度",
   "buildings.worker.empty": "空位",
+  "buildings.worker.bound": "已永久佔據",
   "buildings.upgrade.level": "等級 {level}",
   "buildings.upgrade.previous_first": "請先完成上一個等級",
+  "buildings.upgrade.already": "此等級已升級",
   "buildings.upgrade.owned": "已購買",
   "buildings.cost.lacking": "不足",
   "buildings.effect.stacks": {

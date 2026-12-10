@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Retiré : {removed}. Choisi : {picked}",
   "choices.newcomers.goods": "apportent {goods}",
   "choices.orders.ready": "prête à livrer",
+  "choices.orders.not_complete": "Incomplet : {objectives}",
   "choices.orders.delivered": "Livrée : {name}",
   "choices.orders.track": "Suivie",
   "choices.orders.rewards": "Récompenses : {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Plans joker",
   "choices.wildcard.category": "Catégorie",
   "choices.wildcard.done": "Plans débloqués",
-  "choices.result.seal_fragments": "Fragments de sceau : {amount}"
+  "choices.result.seal_fragments": "Fragments de sceau : {amount}",
+  "choices.poll.running": "Sondage en cours",
+  "choices.poll.lost": "Sondage perdu",
+  "choices.cornerstones.no_rerolls": "Aucune nouvelle donne restante"
 }

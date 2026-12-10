@@ -24,6 +24,7 @@
   "buildingscivic.relic.active": "attivo",
   "buildingscivic.relic.started": "Avviato",
   "buildingscivic.relic.finished": "Completato",
+  "buildingscivic.already_started": "Già in corso",
   "buildingscivic.port.progress": "Avanzamento",
   "buildingscivic.port.duration": "Durata",
   "buildingscivic.port.time_left": "Tempo rimasto",

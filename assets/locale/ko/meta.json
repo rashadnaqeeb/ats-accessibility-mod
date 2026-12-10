@@ -13,6 +13,7 @@
   "meta.citadel.home": "새 대화",
   "meta.citadel.affordable": "업그레이드 구매 가능",
   "meta.upgrades.owned": "보유",
+  "meta.upgrades.already_owned": "이미 보유",
   "meta.upgrades.owned_of": "{total}개 중 {owned}개",
   "meta.upgrades.ready": "구매 가능 {count}개",
   "meta.upgrades.previous": "이전 업그레이드 필요",
@@ -44,5 +45,6 @@
   "meta.training.random_seed": "무작위 시드",
   "meta.training.max_species": "종족을 최대로 선택함",
   "meta.training.max_towns": "이웃 마을을 최대로 선택함",
-  "meta.training.pick": "수수께끼 선택"
+  "meta.training.pick": "수수께끼 선택",
+  "meta.profiles.trial_locked": "아직 해제 안 됨"
 }

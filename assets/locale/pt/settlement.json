@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Dificuldade {name}",
   "settlement.status.corruption": "Corrupção {percent}",
   "settlement.status.tank": "{amount} de {capacity}",
+  "settlement.status.tank.no_pump": "Nenhuma Bomba Gêiser correspondente",
   "settlement.status.woodcutters": "Lenhadores, {count} de {places}",
   "settlement.status.woodcutters.hint": "{press} remove todos os lenhadores, {secondary} adiciona um",
   "settlement.status.woodcutters.red": "mais um aumenta a Hostilidade",
+  "settlement.status.woodcutters.none": "Nenhum lenhador",
+  "settlement.status.woodcutters.full": "Nenhum local de trabalho livre",
   "settlement.status.goal.done": "concluído",
   "settlement.status.soil": "Solo: {soil}",
   "settlement.status.deposits": "Nós de colheita",
@@ -77,6 +80,7 @@
   "settlement.species.will_leave": "vão começar a ir embora",
   "settlement.species.favored": "favorecida",
   "settlement.species.favor_cooldown": "disponível em {time}",
+  "settlement.species.no_villagers": "Nenhum aldeão",
   "settlement.goods.name": "Materiais",
   "settlement.goods.rising": "subindo",
   "settlement.goods.falling": "caindo",
@@ -111,5 +115,7 @@
     "one": "{count} segundo",
     "other": "{count} segundos"
   },
-  "settlement.time.both": "{minutes} e {seconds}"
+  "settlement.time.both": "{minutes} e {seconds}",
+  "settlement.windows.no_orders": "Ainda sem ordens",
+  "settlement.status.alert.stays": "Fica até ser resolvido"
 }

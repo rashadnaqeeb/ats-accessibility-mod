@@ -24,7 +24,13 @@ namespace ATSAccessibility.Screens.Meta {
 		protected override void Build(GraphBuilder b, ProfilesPopup popup) {
 			var tabs = popup.ironmanTab.GetComponentInParent<Eremite.View.UI.TabsPanel>();
 			b.BeginStop("tabs");
-			if (tabs != null) foreach (var tab in tabs.buttons) b.Tab(tab);
+			if (tabs != null)
+				foreach (var tab in tabs.buttons) {
+					var node = b.Tab(tab);
+					// The game greys the trial's tab until the trial is unlocked.
+					if (tab == popup.ironmanTab)
+						node.WithRefusal(() => MB.ProfilesService.IsIronmanUnlocked() ? null : Loc.T("meta.profiles.trial_locked"));
+				}
 
 			b.BeginStop("profiles");
 			Slots(b, popup.slots);

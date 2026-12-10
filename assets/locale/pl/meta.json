@@ -13,6 +13,7 @@
   "meta.citadel.home": "nowy dialog",
   "meta.citadel.affordable": "dostępne ulepszenie",
   "meta.upgrades.owned": "posiadane",
+  "meta.upgrades.already_owned": "Już posiadane",
   "meta.upgrades.owned_of": "{owned} z {total}",
   "meta.upgrades.ready": "dostępne: {count}",
   "meta.upgrades.previous": "wymaga poprzedniego ulepszenia",
@@ -43,5 +44,6 @@
   "meta.training.random_seed": "Losowe ziarno generatora",
   "meta.training.max_species": "Wybrano już maksymalną liczbę gatunków",
   "meta.training.max_towns": "Wybrano już maksymalną liczbę sąsiednich miast",
-  "meta.training.pick": "Wybierz tajemnice"
+  "meta.training.pick": "Wybierz tajemnice",
+  "meta.profiles.trial_locked": "Jeszcze nieodblokowane"
 }

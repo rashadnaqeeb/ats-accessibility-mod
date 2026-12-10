@@ -19,7 +19,14 @@ namespace ATSAccessibility.Map {
 			time.SwitchPause();
 			bool now = time.IsPaused();
 			if (now != was) Speak(Loc.T(now ? "map.time.paused" : "map.time.unpaused"));
-			else Speak(Loc.T(was ? "map.time.cannot_unpause" : "map.time.cannot_pause"));
+			else Speak(was ? Loc.T("map.time.cannot_unpause") : PauseBlock(time) ?? Loc.T("map.time.cannot_pause"));
+		}
+
+		// An effect that forbids pausing, by its name, when that is what refused the pause: the
+		// game asks it only after the locks a window holds on time (TimeScaleService.Change).
+		private static string PauseBlock(TimeScaleService time) {
+			if (time.timeLock.IsLocked() || time.IsLocked() || !time.IsPauseBlocked()) return null;
+			return Loc.T("common.press.blocked", new { effects = GameMB.EffectsService.GetEffectsDisplayList(GameMB.StateService.Effects.pauseBlockOwners) });
 		}
 
 		/// <summary>1 to 4: the game's four speeds (1x, 1.5x, 2x, 3x).</summary>

@@ -156,6 +156,8 @@
   "common.mainmenu.version": "Verzió: {version}",
   "common.press.unavailable": "Nem elérhető",
   "common.press.hold": "Tartsd lenyomva",
+  "common.press.nothing_to_collect": "Nincs mit begyűjteni",
+  "common.press.blocked": "Blokkolva: {effects}",
   "common.edit.begin": "Szerkesztés: {label}, {value}",
   "common.edit.begin_lines": "Szerkesztés: {label}, {value}. Befejezés: {escape}",
   "common.edit.deleted": "{text} törölve",
@@ -186,5 +188,8 @@
   "common.pick.priority_state": "prioritás {number}, {state}",
   "common.pick.picked": "Kiválasztva: {name}",
   "common.pick.picked_next": "Kiválasztva: {name}. Következő választás: {next}",
-  "common.pick.rating": "értékelés {rating} per {max}"
+  "common.pick.rating": "értékelés {rating} per {max}",
+  "common.pick.nothing": "Nincs kiválasztva semmi",
+  "common.pick.other_slot": "Másik helyen kiválasztva",
+  "common.pick.all_owned": "Mind megvan"
 }

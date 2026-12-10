@@ -156,6 +156,8 @@
   "common.mainmenu.version": "Версія {version}",
   "common.press.unavailable": "Недоступно",
   "common.press.hold": "Не відпускайте",
+  "common.press.nothing_to_collect": "Нічого забирати",
+  "common.press.blocked": "Заблоковано: {effects}",
   "common.edit.begin": "Редагування: {label}, {value}",
   "common.edit.begin_lines": "Редагування: {label}, {value}. {escape}, щоб завершити",
   "common.edit.deleted": "{text} видалено",
@@ -185,5 +187,8 @@
   "common.pick.priority_state": "пріоритет {number}, {state}",
   "common.pick.picked": "Вибрано: {name}",
   "common.pick.picked_next": "Вибрано: {name}. Наступний вибір: {next}",
-  "common.pick.rating": "рейтинг {rating} з {max}"
+  "common.pick.rating": "рейтинг {rating} з {max}",
+  "common.pick.nothing": "Нічого не вибрано",
+  "common.pick.other_slot": "Вибрано в іншій комірці",
+  "common.pick.all_owned": "Усе є"
 }

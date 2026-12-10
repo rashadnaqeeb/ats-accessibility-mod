@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Difficulté {name}",
   "settlement.status.corruption": "Corruption {percent}",
   "settlement.status.tank": "{amount} sur {capacity}",
+  "settlement.status.tank.no_pump": "Aucune pompe à geyser correspondante",
   "settlement.status.woodcutters": "Bûcherons, {count} sur {places}",
   "settlement.status.woodcutters.hint": "{press} retire tous les bûcherons, {secondary} en affecte un",
   "settlement.status.woodcutters.red": "un de plus augmente l'Hostilité",
+  "settlement.status.woodcutters.none": "Aucun bûcheron",
+  "settlement.status.woodcutters.full": "Aucun lieu de travail libre",
   "settlement.status.goal.done": "accompli",
   "settlement.status.soil": "Sol : {soil}",
   "settlement.status.deposits": "Dépôts de collecte",
@@ -77,6 +80,7 @@
   "settlement.species.will_leave": "départs à venir",
   "settlement.species.favored": "favorisée",
   "settlement.species.favor_cooldown": "disponible dans {time}",
+  "settlement.species.no_villagers": "Aucun villageois",
   "settlement.goods.name": "Marchandises",
   "settlement.goods.rising": "en hausse",
   "settlement.goods.falling": "en baisse",
@@ -111,5 +115,7 @@
     "one": "{count} seconde",
     "other": "{count} secondes"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Pas encore de missions",
+  "settlement.status.alert.stays": "Reste jusqu'à résolution"
 }

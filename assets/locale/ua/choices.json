@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Прибрано: {removed}. Вибрано: {picked}",
   "choices.newcomers.goods": "приносять: {goods}",
   "choices.orders.ready": "можна доставити",
+  "choices.orders.not_complete": "Не виконано: {objectives}",
   "choices.orders.delivered": "Доставлено: {name}",
   "choices.orders.track": "Відстеження",
   "choices.orders.rewards": "Нагороди: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Креслення шаленої карти",
   "choices.wildcard.category": "Категорія",
   "choices.wildcard.done": "Креслення відкрито",
-  "choices.result.seal_fragments": "Фрагменти печатки: {amount}"
+  "choices.result.seal_fragments": "Фрагменти печатки: {amount}",
+  "choices.poll.running": "Триває голосування",
+  "choices.poll.lost": "Не перемогло в голосуванні",
+  "choices.cornerstones.no_rerolls": "Переоборів не залишилося"
 }

@@ -74,7 +74,9 @@ namespace ATSAccessibility.Map {
 			// but ignore it.
 			if (!target.CanBePicked() || MB.InputService.IsLocked()
 				|| MB.TutorialService.IsActive() || GameMB.ModeService.HarvestMode.Value) {
-				Speak(Loc.T("map.activate.refused"));
+				// A tutorial's hold is the game's "Locked for now", as on a control.
+				bool tutorial = MB.TutorialService.IsActive() && !MB.InputService.IsLocked();
+				Speak(Loc.T(tutorial ? "common.press.tutorial_locked" : "map.activate.refused"));
 				return true;
 			}
 			GameMB.GameInputService.Pick(target);

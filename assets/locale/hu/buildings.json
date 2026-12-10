@@ -10,10 +10,13 @@
   "buildings.status.construction": "építés alatt",
   "buildings.status.previous": "Előző épület",
   "buildings.status.next": "Következő épület",
+  "buildings.status.only_one": "Egyetlen ilyen épület",
   "buildings.construction.progress": "Haladás",
   "buildings.worker.empty": "Üres hely",
+  "buildings.worker.bound": "Véglegesen foglalt",
   "buildings.upgrade.level": "{level}. szint",
   "buildings.upgrade.previous_first": "Előbb az előző szint kell",
+  "buildings.upgrade.already": "Már fejlesztve",
   "buildings.upgrade.owned": "megvéve",
   "buildings.cost.lacking": "nincs elég",
   "buildings.effect.stacks": {

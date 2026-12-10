@@ -64,7 +64,9 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					() => Loc.T("common.amount.of", new { amount = port.state.expeditionLevel, max = port.GetCurrentExpeditionModel().maxLevel }),
 					box.minusButton, box.plusButton)
 				.WithValue(duration, live: false)
-				.WithDetails(Hint(box));
+				.WithDetails(Hint(box))
+				// The game fixes the level once the expedition is started.
+				.WithRefusal(() => port.WasDecisionMade() ? Loc.T("buildingscivic.already_started") : null);
 			var stepped = level.StateText;
 			level.StateText = () => {
 				string now = stepped?.Invoke();

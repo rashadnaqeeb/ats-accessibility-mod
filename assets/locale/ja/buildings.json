@@ -11,10 +11,13 @@
   "buildings.status.paused": "無効化中",
   "buildings.status.previous": "前の建物",
   "buildings.status.next": "次の建物",
+  "buildings.status.only_one": "同種の建物はこれのみ",
   "buildings.construction.progress": "進捗",
   "buildings.worker.empty": "空き",
+  "buildings.worker.bound": "永久に占有",
   "buildings.upgrade.level": "レベル {level}",
   "buildings.upgrade.previous_first": "先に前のレベルが必要",
+  "buildings.upgrade.already": "アップグレード済み",
   "buildings.upgrade.owned": "購入済み",
   "buildings.cost.lacking": "不足",
   "buildings.effect.stacks": {

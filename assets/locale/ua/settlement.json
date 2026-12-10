@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Складність: {name}",
   "settlement.status.corruption": "Загнивання {percent}",
   "settlement.status.tank": "{amount} з {capacity}",
+  "settlement.status.tank.no_pump": "Немає відповідного гейзерного насоса",
   "settlement.status.woodcutters": "Лісоруби, {count} з {places}",
   "settlement.status.woodcutters.hint": "{press} знімає всіх лісорубів, {secondary} призначає одного",
   "settlement.status.woodcutters.red": "ще один підвищить ворожість",
+  "settlement.status.woodcutters.none": "Немає лісорубів",
+  "settlement.status.woodcutters.full": "Немає вільних робочих місць",
   "settlement.status.goal.done": "завершено",
   "settlement.status.soil": "Родючий ґрунт: {soil}",
   "settlement.status.soil.none": "немає",
@@ -79,6 +82,7 @@
   "settlement.species.will_leave": "почнуть залишати поселення",
   "settlement.species.favored": "у фаворі",
   "settlement.species.favor_cooldown": "доступно через {time}",
+  "settlement.species.no_villagers": "Немає поселенців",
   "settlement.goods.name": "Товари",
   "settlement.goods.rising": "зростає",
   "settlement.goods.falling": "спадає",
@@ -116,5 +120,7 @@
     "few": "{count} секунди",
     "many": "{count} секунд"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Наказів поки немає",
+  "settlement.status.alert.stays": "Залишиться до розв'язання"
 }

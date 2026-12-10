@@ -10,6 +10,7 @@
   "maptools.bind.engines": "Informacje o Silnikach Deszczowych",
   "maptools.bind.enginesStop": "Zatrzymaj Silniki Deszczowe",
   "maptools.copy.cannot": "Nie można zbudować więcej: {name}",
+  "maptools.copy.no_blueprint": "Brak planu budynku",
   "maptools.sleep.cannot": "Nie można dezaktywować: {name}",
   "maptools.sleep.paused": "{name}: nieaktywne",
   "maptools.sleep.resumed": "{name}: aktywne",
@@ -201,6 +202,8 @@
   "maptools.priority.highest": "5, najwyższy",
   "maptools.priority.default": "0, domyślny",
   "maptools.panel.locked": "zablokowane",
+  "maptools.panel.no_workplace": "Brak miejsca pracy",
+  "maptools.panel.no_house": "Brak domu",
   "maptools.panel.built": "zbudowano: {count}",
   "maptools.panel.unmet": "niespełnione"
 }

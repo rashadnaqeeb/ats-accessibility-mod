@@ -156,6 +156,8 @@
   "common.mainmenu.version": "バージョン {version}",
   "common.press.unavailable": "使用不能",
   "common.press.hold": "押し続けてください",
+  "common.press.nothing_to_collect": "回収するものなし",
+  "common.press.blocked": "ブロック中：{effects}",
   "common.edit.begin": "{label}を編集、{value}",
   "common.edit.begin_lines": "{label}を編集、{value}。{escape}で終了",
   "common.edit.deleted": "{text} 削除",
@@ -185,5 +187,8 @@
   "common.pick.priority_state": "優先度 {number}、{state}",
   "common.pick.picked": "選択：{name}",
   "common.pick.picked_next": "選択：{name}。次の選択：{next}",
-  "common.pick.rating": "星{max}個中{rating}個"
+  "common.pick.rating": "星{max}個中{rating}個",
+  "common.pick.nothing": "選択なし",
+  "common.pick.other_slot": "他の枠で選択済み",
+  "common.pick.all_owned": "すべて所有済み"
 }

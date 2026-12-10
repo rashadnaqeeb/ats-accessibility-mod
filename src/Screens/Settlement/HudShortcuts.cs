@@ -4,6 +4,7 @@ using ATSAccessibility.Map;
 using ATSAccessibility.Map.Tools;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
+using Eremite;
 using Eremite.View.HUD;
 using Eremite.View.Popups.Recipes;
 using UnityEngine;
@@ -28,7 +29,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("orders", "settlement.bind.go.orders", Key.O, () => {
 				var window = HudViews.Control<OrdersPopupButton>();
-				Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
+				// The game shows the button only once an order has started (or orders are locked).
+				var orders = GameMB.OrdersService;
+				if (!orders.WasAnyOrderStarted() && !orders.AreOrdersLocked()) ControlNodes.Refuse(() => Loc.T("settlement.windows.no_orders"));
+				else Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
 			});
 			Register("recipes", "settlement.bind.go.recipes", Key.R, () => {
 				var window = HudViews.Control<RecipesPopupButton>();

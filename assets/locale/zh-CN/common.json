@@ -156,6 +156,8 @@
   "common.mainmenu.version": "版本 {version}",
   "common.press.unavailable": "不可用",
   "common.press.hold": "继续按住",
+  "common.press.nothing_to_collect": "没有可收取的东西",
+  "common.press.blocked": "已被阻止：{effects}",
   "common.edit.begin": "正在编辑 {label}，{value}",
   "common.edit.begin_lines": "正在编辑 {label}，{value}。按 {escape} 结束",
   "common.edit.deleted": "已删除 {text}",
@@ -185,5 +187,8 @@
   "common.pick.priority_state": "优先级 {number}，{state}",
   "common.pick.picked": "已选择：{name}",
   "common.pick.picked_next": "已选择：{name}。下一次选择：{next}",
-  "common.pick.rating": "评级 {rating} 星，最高 {max} 星"
+  "common.pick.rating": "评级 {rating} 星，最高 {max} 星",
+  "common.pick.nothing": "未选择任何项",
+  "common.pick.other_slot": "已在其他栏位选择",
+  "common.pick.all_owned": "已全部拥有"
 }

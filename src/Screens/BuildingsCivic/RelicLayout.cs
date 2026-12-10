@@ -99,7 +99,9 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			foreach (var slot in decision.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var option = slot;
-				var head = Option(relic, option.button, option.label, option.tooltipTrigger, option.decisionIndex);
+				var head = Option(relic, option.button, option.label, option.tooltipTrigger, option.decisionIndex)
+					// The game locks the decision once the event is started.
+					.WithRefusal(() => relic.IsInvestigationStarted() ? Loc.T("buildingscivic.already_started") : null);
 				b.BeginGroup(BuildingNodes.Id(option, "option"), head);
 				if (AnyShown(option.goodsSlots) || AnyShown(option.workingEffects)) {
 					b.PushContext(GameData.Text(RequirementsHeader), null, positions: false);

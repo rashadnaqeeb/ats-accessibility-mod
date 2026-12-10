@@ -10,6 +10,7 @@
   "maptools.bind.engines": "雨发动机信息",
   "maptools.bind.enginesStop": "停止雨发动机",
   "maptools.copy.cannot": "无法再建造 {name}",
+  "maptools.copy.no_blueprint": "没有蓝图",
   "maptools.sleep.cannot": "{name} 无法停用",
   "maptools.sleep.paused": "{name} 已停用",
   "maptools.sleep.resumed": "{name} 已启用",
@@ -189,6 +190,8 @@
   "maptools.priority.highest": "5，最高",
   "maptools.priority.default": "0，默认",
   "maptools.panel.locked": "已锁定",
+  "maptools.panel.no_workplace": "没有工作地",
+  "maptools.panel.no_house": "没有房屋",
   "maptools.panel.built": "已建 {count}",
   "maptools.panel.unmet": "未满足"
 }

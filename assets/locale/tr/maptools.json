@@ -11,6 +11,7 @@
   "maptools.bind.engines": "Yağmur Motoru bilgisi",
   "maptools.bind.enginesStop": "Yağmur Motorlarını durdur",
   "maptools.copy.cannot": "{name}: bir tane daha inşa edilemez",
+  "maptools.copy.no_blueprint": "Plan yok",
   "maptools.sleep.cannot": "{name} devre dışı bırakılamaz",
   "maptools.sleep.paused": "{name} devre dışı bırakıldı",
   "maptools.sleep.resumed": "{name} etkinleştirildi",
@@ -190,6 +191,8 @@
   "maptools.priority.highest": "5 (en yüksek)",
   "maptools.priority.default": "0 (varsayılan)",
   "maptools.panel.locked": "kilitli",
+  "maptools.panel.no_workplace": "Çalışma sahası yok",
+  "maptools.panel.no_house": "Ev yok",
   "maptools.panel.built": "{count} inşa edildi",
   "maptools.panel.unmet": "karşılanmadı"
 }

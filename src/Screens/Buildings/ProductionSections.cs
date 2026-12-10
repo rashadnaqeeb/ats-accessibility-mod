@@ -106,7 +106,8 @@ namespace ATSAccessibility.Screens.Buildings {
 				bool running = rainpunk.GetRequestedPressure() > 0;
 				if (!Press.Left(rainpunk.stopButton) || !running) ControlNodes.Refuse();
 			};
-			stop.WithResult(() => Loc.T("buildings.rainpunk.stopped"));
+			stop.WithResult(() => Loc.T("buildings.rainpunk.stopped"))
+				.WithRefusal(() => rainpunk.GetRequestedPressure() > 0 ? null : Loc.T("maptools.engines.already_stopped"));
 			var water = rainpunk.waterSlot;
 			// The water bar: how much of the water this workshop has drawn is left.
 			if (water != null)
@@ -127,19 +128,22 @@ namespace ATSAccessibility.Screens.Buildings {
 				? engine.labelText.text
 				: Loc.T("buildings.rainpunk.engine", new { number });
 			Func<string> value = () => Loc.T("buildings.rainpunk.asked", new { level = Mathf.RoundToInt(engine.RequestedLevel) });
-			// At either end the game takes the click and only plays its failed sound.
-			Action raise = () => {
+			// At either end the game takes the click and only plays its failed sound. Enter and
+			// Backspace say which end; Left and Right stay silent there, as on any value.
+			Action<bool> raise = told => {
 				bool full = engine.RequestedLevel >= engine.MaxLevel;
-				if (!Press.Left(gauge) || full) ControlNodes.Refuse();
+				if (!Press.Left(gauge)) ControlNodes.Refuse();
+				else if (full) ControlNodes.Refuse(() => told ? Loc.T("maptools.priority.maximum") : null);
 			};
-			Action lower = () => {
+			Action<bool> lower = told => {
 				bool off = engine.RequestedLevel <= 0f;
-				if (!Press.Right(gauge) || off) ControlNodes.Refuse();
+				if (!Press.Right(gauge)) ControlNodes.Refuse();
+				else if (off) ControlNodes.Refuse(() => told ? Loc.T("maptools.priority.minimum") : null);
 			};
-			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(); else lower(); }, () => Press.Usable(gauge));
+			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(false); else lower(false); }, () => Press.Usable(gauge));
 			node.StateText = ControlNodes.Unrefused(value);
-			node.OnActivate = raise;
-			node.OnSecondary = lower;
+			node.OnActivate = () => raise(true);
+			node.OnSecondary = () => lower(true);
 			if (engine.usageTooltipTrigger != null) node.WithControlDetails(engine.usageTooltipTrigger);
 			b.AddItem(ControlNodes.Id(gauge), node);
 

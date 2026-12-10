@@ -203,7 +203,8 @@ namespace ATSAccessibility.Screens.Settlement {
 					// With no pump for this water the game's click does nothing at all: say so.
 					Action click = tank.OnActivate;
 					tank.OnActivate = () => {
-						if (bar.GetMatchingExtractor() == null && !MB.InputService.IsTriggering(MB.InputConfig.InputModifierMore)) ControlNodes.Refuse();
+						if (bar.GetMatchingExtractor() == null && !MB.InputService.IsTriggering(MB.InputConfig.InputModifierMore))
+							ControlNodes.Refuse(() => Loc.T("settlement.status.tank.no_pump"));
 						else click?.Invoke();
 					};
 				}
@@ -213,13 +214,31 @@ namespace ATSAccessibility.Screens.Settlement {
 			var woodcutters = HudViews.Get<WoodcuttersHUD>();
 			if (woodcutters != null && GraphBuilderControls.Shown(woodcutters))
 				b.Button(woodcutters.button, () => Woodcutters(woodcutters))
+					.WoodcutterClicks(woodcutters)
 					.WithResult(() => Woodcutters(woodcutters))
-					.WithRightClick(woodcutters.button, () => Woodcutters(woodcutters))
 					// The button's axe turns red when one more would raise the hostility level.
 					.With(new NodeAnnouncement(() => woodcutters.WillNextWoodcutterRaiseHostilityLevel() ? Loc.T("settlement.status.woodcutters.red") : null))
 					.With(GraphNodes.TooltipPart(() => WoodcuttersHint()))
 					// The game's tooltip explains the button by mouse buttons: the mod's own words.
 					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => WoodcuttersHint()));
+		}
+
+		// The game takes both clicks, and answers one it cannot carry out only with its failed
+		// sound (WoodcuttersHUD.OnClick, OnRightClick): say why. The right click says the count after.
+		private static NodeVtable WoodcutterClicks(this NodeVtable node, WoodcuttersHUD hud) {
+			node.OnActivate = () => {
+				bool none = hud.CountWoodcutters() <= 0;
+				if (!Press.Left(hud.button)) ControlNodes.Refuse();
+				else if (none) ControlNodes.Refuse(() => Loc.T("settlement.status.woodcutters.none"));
+			};
+			node.OnSecondary = () => {
+				string why = GameMB.VillagersService.GetDefaultProfessionAmount() <= 0 ? Loc.T("maptools.workers.no_free")
+					: hud.CountWoodcutters() >= hud.CountWorkplaces() ? Loc.T("settlement.status.woodcutters.full") : null;
+				if (!Press.Right(hud.button)) ControlNodes.Refuse();
+				else if (why != null) ControlNodes.Refuse(() => why);
+			};
+			node.SecondaryText = ControlNodes.Unrefused(() => Woodcutters(hud));
+			return node;
 		}
 
 		private static string WoodcuttersHint() => Loc.T("settlement.status.woodcutters.hint", new {
@@ -273,7 +292,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (dismiss != null)
 				node.OnSecondary = () => {
 					if (slot.CanBeDismissed()) dismiss();
-					else ControlNodes.Refuse();
+					else ControlNodes.Refuse(() => Loc.T("settlement.status.alert.stays"));
 				};
 			b.AddItem(HudViews.Shown("settlement:status:alert", shown), node);
 		}

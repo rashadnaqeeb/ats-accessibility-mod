@@ -11,6 +11,7 @@
   "maptools.bind.engines": "빗물 엔진 정보",
   "maptools.bind.enginesStop": "빗물 엔진 정지",
   "maptools.copy.cannot": "{name}: 더 지을 수 없음",
+  "maptools.copy.no_blueprint": "설계도 없음",
   "maptools.sleep.cannot": "{name}: 비활성화할 수 없음",
   "maptools.sleep.paused": "{name} 비활성",
   "maptools.sleep.resumed": "{name} 활성화됨",
@@ -191,6 +192,8 @@
   "maptools.priority.highest": "5, 최고",
   "maptools.priority.default": "0, 기본",
   "maptools.panel.locked": "잠김",
+  "maptools.panel.no_workplace": "일터 없음",
+  "maptools.panel.no_house": "집 없음",
   "maptools.panel.built": "{count}개 있음",
   "maptools.panel.unmet": "충족 안 됨"
 }

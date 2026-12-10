@@ -152,14 +152,17 @@ namespace ATSAccessibility.Screens.Buildings {
 					GraphNodes.DisabledPart(() => Press.Usable(worker.button)),
 				};
 				// The game answers a click on a worker bound to the building (an automaton), and a
-				// right click on an empty slot, only with its failed sound.
+				// right click on an empty slot, only with its failed sound: say why.
 				node.OnActivate = () => {
 					bool bound = worker.actor != null && worker.actor.IsBoundToWorkplace;
-					if (!Press.Left(worker.button) || bound) ControlNodes.Refuse();
+					if (!Press.Left(worker.button)) ControlNodes.Refuse();
+					else if (bound) ControlNodes.Refuse(() => Loc.T("buildings.worker.bound"));
 				};
 				node.OnSecondary = () => {
-					bool none = worker.actor == null || worker.actor.IsBoundToWorkplace;
-					if (!Press.Right(worker.button) || none) ControlNodes.Refuse();
+					bool none = worker.actor == null;
+					bool bound = !none && worker.actor.IsBoundToWorkplace;
+					if (!Press.Right(worker.button)) ControlNodes.Refuse();
+					else if (none || bound) ControlNodes.Refuse(() => Loc.T(none ? "maptools.destroy.nothing" : "buildings.worker.bound"));
 				};
 				if (worker.actor is Villager) node.WithThing(() => worker.actor);
 				else node.WithControlDetails(worker);
@@ -213,7 +216,18 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (upgrades.noGoodsText != null && upgrades.noGoodsText.activeInHierarchy)
 				foreach (var text in upgrades.noGoodsText.GetComponentsInChildren<TMPro.TMP_Text>(false)) b.Text(text);
 			for (int i = 0; i < upgrades.goods.Count; i++) UpgradeCost(b, upgrades, i);
-			b.Button(upgrades.upgradeButton).WithResult(upgrades.upgradeButton, () => Loc.T("buildings.upgrade.done"));
+			b.Button(upgrades.upgradeButton).WithResult(upgrades.upgradeButton, () => Loc.T("buildings.upgrade.done"))
+				.WithRefusal(() => UpgradeRefusal(upgrades));
+		}
+
+		// Why the game greys the Upgrade button: no perk picked, or the warehouse lacks a good of
+		// its cost. (Only the next level's perks can be picked, and none of them is owned yet.)
+		private static string UpgradeRefusal(BuildingUpgradesPanel upgrades) {
+			if (upgrades.currentPerkSlot == null) return Loc.T("buildings.upgrade.pick");
+			var lacking = new List<string>();
+			for (int i = 0; i < upgrades.currentLevelSlot.Model.requiredGoods.Length; i++)
+				if (!upgrades.HasEnoughGoodsFor(i)) lacking.Add(Spoken.GoodName(upgrades.GetGoodPickedAt(i)));
+			return lacking.Count == 0 ? null : EconomyParts.NotEnough(Spoken.Join(lacking));
 		}
 
 		private static void UpgradePerk(GraphBuilder b, BuildingLevelSlot level, UpgradePerkSlot perk) {
@@ -221,7 +235,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.Choice(perk.button, () => level.current == perk, () => perk.model.DisplayName)
 				.WithValue(() => perk.completedMarker.activeSelf ? Loc.T("buildings.upgrade.owned") : perk.model.GetAmountText())
 				.WithThing<object>(() => new BuildingPerkDetails(perk.model, perk.building))
-				.WithRefusal(() => level.Level > perk.building.GetCurrentLevel() + 1 ? Loc.T("buildings.upgrade.previous_first") : null);
+				.WithRefusal(() => level.Level > perk.building.GetCurrentLevel() + 1 ? Loc.T("buildings.upgrade.previous_first")
+					: level.Level <= perk.building.GetCurrentLevel() ? Loc.T("buildings.upgrade.already") : null);
 		}
 
 		// One good of the picked perk's cost. Where the game offers alternatives the slot is a

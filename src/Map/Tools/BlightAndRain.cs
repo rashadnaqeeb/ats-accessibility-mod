@@ -103,7 +103,7 @@ namespace ATSAccessibility.Map.Tools {
 				MB.SoundsManager.PlayFailedSound();
 				return Loc.T("maptools.engines.already_stopped");
 			}
-			if (MB.InputService.IsLocked()) return Loc.T("common.press.unavailable");
+			if (MB.InputService.IsLocked()) return Loc.T(MB.TutorialService.IsActive() ? "common.press.tutorial_locked" : "common.press.unavailable");
 			foreach (var engine in workshop.state.engines) engine.requestedLevel = 0;
 			MB.SoundsManager.PlaySoundEffect(MB.Sounds.RainpunkStopButton);
 			return Loc.T("maptools.engines.stopped");

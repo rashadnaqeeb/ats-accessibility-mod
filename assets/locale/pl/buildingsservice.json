@@ -12,10 +12,12 @@
   "buildingsservice.poro.effect": "przy {percent} lub więcej",
   "buildingsservice.poro.feed": "{goods}, wzrost do {percent}",
   "buildingsservice.poro.change": "Zmień towar",
+  "buildingsservice.poro.full": "Już na maksimum",
   "buildingsservice.bait.mode": "Tryb zanęty",
   "buildingsservice.goods.minimum_value": "rezerwa {amount}",
   "buildingsservice.goods.keep": "Włącz rezerwę",
   "buildingsservice.goods.tracked": "śledzone",
   "buildingsservice.effect.inactive": "nieaktywne",
-  "buildingsservice.shrine.used": "łącznie użyć: {count}"
+  "buildingsservice.shrine.used": "łącznie użyć: {count}",
+  "buildingsservice.charges.none": "Brak pozostałych użyć"
 }

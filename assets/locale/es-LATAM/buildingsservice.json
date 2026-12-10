@@ -11,10 +11,12 @@
   "buildingsservice.poro.effect": "a partir de {percent}",
   "buildingsservice.poro.feed": "{goods} para llegar a {percent}",
   "buildingsservice.poro.change": "Cambiar bien",
+  "buildingsservice.poro.full": "Ya al máximo",
   "buildingsservice.bait.mode": "Modo de carnada",
   "buildingsservice.goods.minimum_value": "reserva {amount}",
   "buildingsservice.goods.keep": "Activar reserva",
   "buildingsservice.goods.tracked": "en seguimiento",
   "buildingsservice.effect.inactive": "inactivo",
-  "buildingsservice.shrine.used": "usos totales: {count}"
+  "buildingsservice.shrine.used": "usos totales: {count}",
+  "buildingsservice.charges.none": "No quedan usos"
 }

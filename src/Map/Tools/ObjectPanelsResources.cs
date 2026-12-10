@@ -112,7 +112,8 @@ namespace ATSAccessibility.Map.Tools {
 			// Content/StoragePanel: Content/DeliveryButton/Button, then Content/Slots.
 			PanelParts.Block(b, "nets", panel.retrieveButton.transform.parent.parent.parent, () => {
 				// The button's name is the label beside it ("Retrieve Nets"). The game asks to confirm.
-				b.Button(panel.retrieveButton, () => ControlLabels.RowLabel(panel.retrieveButton));
+				b.Button(panel.retrieveButton, () => ControlLabels.RowLabel(panel.retrieveButton))
+					.WithRefusal(() => panel.current != null && panel.current.State.goods.Sum() <= 0 ? Loc.T("common.press.nothing_to_collect") : null);
 				foreach (var slot in panel.storageSlots) Net(b, panel, slot);
 			});
 

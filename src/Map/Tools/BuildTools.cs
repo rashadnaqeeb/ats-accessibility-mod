@@ -186,9 +186,10 @@ namespace ATSAccessibility.Map.Tools {
 			var building = BuildingHere();
 			if (building == null) return;
 			var construction = GameMB.ConstructionService;
-			if (!construction.CanBeMoved(building)) {
+			string unmovable = MoveRefusal(building);
+			if (unmovable != null) {
 				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.move.cannot", new { name = building.DisplayName }));
+				MapToolsRegistration.Say(unmovable);
 				return;
 			}
 			if (!construction.CanAffordMove(building)) {
@@ -208,6 +209,15 @@ namespace ATSAccessibility.Map.Tools {
 			}
 		}
 
+		// Why the game will not move a building (ConstructionService.CanBeMoved): an effect forbids
+		// moving buildings, named, or it is a kind that stays where it is. Null when it can be moved.
+		private static string MoveRefusal(Building building) {
+			if (GameMB.ConstructionService.CanBeMoved(building)) return null;
+			var locks = GameMB.StateService.Effects.movingBuildingsLocks;
+			return locks.Count > 0 ? Loc.T("common.press.blocked", new { effects = GameMB.EffectsService.GetEffectsDisplayList(locks) })
+				: Loc.T("maptools.move.cannot", new { name = building.DisplayName });
+		}
+
 		/// <summary>Turn a building a quarter, with the game's sound. The mod's R is
 		/// clockwise; the game's own key turns the other way unless its "reverse rotation" option is on.</summary>
 		public static void RotateOnce(Building building, bool clockwise) {
@@ -224,10 +234,13 @@ namespace ATSAccessibility.Map.Tools {
 			if (building == null) return;
 			int rotation = (building.Rotation + (clockwise ? 3 : 1)) % 4;
 			var construction = GameMB.ConstructionService as ConstructionService;
-			if (construction == null || !building.BuildingModel.canRotate || !construction.CanBeMoved(building)
-				|| !construction.IsGridEmptyToRotate(building, building.Field, rotation, building.IsMirrored)) {
+			// The turned footprint must be free: what is in the way says "blocked", as in placing.
+			string refusal = construction == null || !building.BuildingModel.canRotate ? Loc.T("maptools.rotate.cannot")
+				: MoveRefusal(building)
+				?? (construction.IsGridEmptyToRotate(building, building.Field, rotation, building.IsMirrored) ? null : Loc.T("maptools.place.no.blocked"));
+			if (refusal != null) {
 				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.rotate.cannot"));
+				MapToolsRegistration.Say(refusal);
 				return;
 			}
 			var mover = new BuildingMover();
@@ -243,9 +256,12 @@ namespace ATSAccessibility.Map.Tools {
 			var building = BuildingHere();
 			if (building == null) return;
 			var model = building.BuildingModel;
-			if (!model.canRotate || !model.canBeMirrored || !GameMB.ConstructionService.CanBeMirroredInPlace(building)) {
+			string refusal = !model.canRotate || !model.canBeMirrored ? Loc.T("maptools.mirror.cannot")
+				: MoveRefusal(building)
+				?? (GameMB.ConstructionService.CanBeMirroredInPlace(building) ? null : Loc.T("maptools.place.no.blocked"));
+			if (refusal != null) {
 				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.mirror.cannot"));
+				MapToolsRegistration.Say(refusal);
 				return;
 			}
 			new BuildingMover().MirrorBuildingInPlace(building);
@@ -265,7 +281,7 @@ namespace ATSAccessibility.Map.Tools {
 				if (SettlementMap.BeginPlacement(model)) return; // the placement announces itself
 			}
 			Eremite.MB.SoundsManager.PlayFailedSound();
-			string reason = unlocked ? model.GetConstructionBlockDesc() : null;
+			string reason = unlocked ? model.GetConstructionBlockDesc() : Loc.T("maptools.copy.no_blueprint");
 			MapToolsRegistration.Say(string.IsNullOrEmpty(reason) ? Loc.T("maptools.copy.cannot", new { name = building.DisplayName }) : reason);
 		}
 

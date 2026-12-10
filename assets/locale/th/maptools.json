@@ -11,6 +11,7 @@
   "maptools.bind.engines": "ข้อมูลเครื่องยนต์พลังน้ำฝน",
   "maptools.bind.enginesStop": "หยุดเครื่องยนต์พลังน้ำฝน",
   "maptools.copy.cannot": "สร้าง {name} เพิ่มไม่ได้",
+  "maptools.copy.no_blueprint": "ไม่มีพิมพ์เขียว",
   "maptools.sleep.cannot": "ปิดใช้ {name} ไม่ได้",
   "maptools.sleep.paused": "{name} ไม่ทำงาน",
   "maptools.sleep.resumed": "{name} ทำงานอยู่",
@@ -191,6 +192,8 @@
   "maptools.priority.highest": "5 (สูงสุด)",
   "maptools.priority.default": "0 (ค่าเริ่มต้น)",
   "maptools.panel.locked": "ล็อก",
+  "maptools.panel.no_workplace": "ไม่มีที่ทำงาน",
+  "maptools.panel.no_house": "ไม่มีบ้าน",
   "maptools.panel.built": "สร้างแล้ว {count}",
   "maptools.panel.unmet": "ยังไม่ได้รับ"
 }

@@ -10,6 +10,7 @@
   "maptools.bind.engines": "Сведения о дождевых двигателях",
   "maptools.bind.enginesStop": "Остановить дождевые двигатели",
   "maptools.copy.cannot": "{name}: больше построить нельзя",
+  "maptools.copy.no_blueprint": "Нет чертежа",
   "maptools.sleep.cannot": "{name}: нельзя деактивировать",
   "maptools.sleep.paused": "{name}: неактивно",
   "maptools.sleep.resumed": "{name}: активно",
@@ -201,6 +202,8 @@
   "maptools.priority.highest": "5, самый высокий",
   "maptools.priority.default": "0, по умолчанию",
   "maptools.panel.locked": "заблокировано",
+  "maptools.panel.no_workplace": "Нет места работы",
+  "maptools.panel.no_house": "Нет дома",
   "maptools.panel.built": "построено: {count}",
   "maptools.panel.unmet": "не удовлетворено"
 }

@@ -23,6 +23,7 @@
   "buildingscivic.relic.active": "etkin",
   "buildingscivic.relic.started": "Başladı",
   "buildingscivic.relic.finished": "Tamamlandı",
+  "buildingscivic.already_started": "Zaten başladı",
   "buildingscivic.port.progress": "İlerleme",
   "buildingscivic.port.duration": "Süre",
   "buildingscivic.port.time_left": "Kalan süre",

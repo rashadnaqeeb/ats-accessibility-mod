@@ -162,7 +162,8 @@ namespace ATSAccessibility.Screens.WorldMap {
 
 			b.BeginStop("buttons");
 			b.Button(popup.confirmButton)
-				.WithValue(() => popup.currentModel != null ? popup.currentModel.effect.DisplayName : null);
+				.WithValue(() => popup.currentModel != null ? popup.currentModel.effect.DisplayName : null)
+				.WithRefusal(() => popup.currentModel == null ? Loc.T("common.pick.nothing") : null);
 		}
 	}
 
@@ -187,7 +188,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 			}
 
 			b.BeginStop("buttons");
-			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text);
+			// Too many picked: the game's count says so ("4 out of max. 3 selected").
+			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text)
+				.WithRefusal(() => popup.picks.Count > popup.maxPicks ? popup.picksText.text : null);
 		}
 	}
 

@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Odstraněno: {removed}. Vybráno: {picked}",
   "choices.newcomers.goods": "přináší: {goods}",
   "choices.orders.ready": "připraveno k doručení",
+  "choices.orders.not_complete": "Nesplněno: {objectives}",
   "choices.orders.delivered": "Doručeno: {name}",
   "choices.orders.track": "Sledovat",
   "choices.orders.rewards": "Odměny: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Nákresy divoké karty",
   "choices.wildcard.category": "Kategorie",
   "choices.wildcard.done": "Nákresy odemčeny",
-  "choices.result.seal_fragments": "Úlomky pečetě: {amount}"
+  "choices.result.seal_fragments": "Úlomky pečetě: {amount}",
+  "choices.poll.running": "Hlasování probíhá",
+  "choices.poll.lost": "V hlasování neuspělo",
+  "choices.cornerstones.no_rerolls": "Nezbývá žádná obměna"
 }

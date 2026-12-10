@@ -10,6 +10,7 @@
   "maptools.bind.engines": "Esőmotorok adatai",
   "maptools.bind.enginesStop": "Esőmotorok leállítása",
   "maptools.copy.cannot": "Nem építhető több: {name}",
+  "maptools.copy.no_blueprint": "Nincs tervrajz",
   "maptools.sleep.cannot": "{name} nem deaktiválható",
   "maptools.sleep.paused": "{name} inaktív",
   "maptools.sleep.resumed": "{name} újra aktív",
@@ -189,6 +190,8 @@
   "maptools.priority.highest": "5 (legmagasabb)",
   "maptools.priority.default": "0 (alapértelmezett)",
   "maptools.panel.locked": "zárolt",
+  "maptools.panel.no_workplace": "Nincs munkahely",
+  "maptools.panel.no_house": "Nincs ház",
   "maptools.panel.built": "{count} megépítve",
   "maptools.panel.unmet": "nem teljesül"
 }

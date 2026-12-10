@@ -13,6 +13,7 @@
   "meta.citadel.home": "有新对话",
   "meta.citadel.affordable": "可购买升级",
   "meta.upgrades.owned": "已拥有",
+  "meta.upgrades.already_owned": "已拥有",
   "meta.upgrades.owned_of": "已有 {owned} 项，共 {total} 项",
   "meta.upgrades.ready": "{count} 项可购买",
   "meta.upgrades.previous": "需要先购买前一项升级",
@@ -44,5 +45,6 @@
   "meta.training.random_seed": "随机种子",
   "meta.training.max_species": "所选物种已达上限",
   "meta.training.max_towns": "所选邻近城镇已达上限",
-  "meta.training.pick": "选择森林之谜"
+  "meta.training.pick": "选择森林之谜",
+  "meta.profiles.trial_locked": "尚未解锁"
 }

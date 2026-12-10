@@ -40,8 +40,9 @@ namespace ATSAccessibility.Map.Tools {
 			b.BeginStop("buttons");
 			b.Button(panel.targetUnitButton);
 			ActorParts.BuildingButton(b, panel.targetWorkplaceButton,
-				() => VillagerPanel.current != null ? PanelParts.BuildingOf(VillagerPanel.current.state.workId) : null);
-			ActorParts.BuildingButton(b, panel.targetHouseButton, () => House(VillagerPanel.current));
+				() => VillagerPanel.current != null ? PanelParts.BuildingOf(VillagerPanel.current.state.workId) : null,
+				() => Loc.T("maptools.panel.no_workplace"));
+			ActorParts.BuildingButton(b, panel.targetHouseButton, () => House(VillagerPanel.current), () => Loc.T("maptools.panel.no_house"));
 
 			Effects(b, "needs", panel.needsEffectsSlots);
 			Effects(b, "species", panel.racialEffectsSlots);
@@ -117,7 +118,8 @@ namespace ATSAccessibility.Map.Tools {
 			b.BeginStop("buttons");
 			b.Button(panel.targetUnitButton);
 			ActorParts.BuildingButton(b, panel.targetWorkplaceButton,
-				() => panel.automaton != null ? PanelParts.BuildingOf(panel.automaton.state.workId) : null);
+				() => panel.automaton != null ? PanelParts.BuildingOf(panel.automaton.state.workId) : null,
+				() => Loc.T("maptools.panel.no_workplace"));
 		}
 	}
 
@@ -139,14 +141,16 @@ namespace ATSAccessibility.Map.Tools {
 		}
 
 		/// <summary>A picture button that shows a building on the map and opens its panel, named by
-		/// its tooltip, with the building's name as its value. Space reads the building's page.</summary>
-		public static void BuildingButton(GraphBuilder b, Button button, Func<Building> building) {
+		/// its tooltip, with the building's name as its value. Space reads the building's page. The
+		/// game greys it while there is no such building; <paramref name="none"/> says so.</summary>
+		public static void BuildingButton(GraphBuilder b, Button button, Func<Building> building, Func<string> none) {
 			b.Button(button)
 				.WithValue(() => {
 					var target = building();
 					return target != null ? target.DisplayName : null;
 				}, live: false)
-				.WithDetails(Details.Of(() => building()));
+				.WithDetails(Details.Of(() => building()))
+				.WithRefusal(() => building() == null ? none() : null);
 		}
 	}
 }

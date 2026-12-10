@@ -11,6 +11,7 @@
   "maptools.bind.engines": "Regenmaschinen-Info",
   "maptools.bind.enginesStop": "Regenmaschinen stoppen",
   "maptools.copy.cannot": "Kein weiterer Bau möglich: {name}",
+  "maptools.copy.no_blueprint": "Kein Entwurf",
   "maptools.sleep.cannot": "{name} lässt sich nicht deaktivieren",
   "maptools.sleep.paused": "{name} inaktiv",
   "maptools.sleep.resumed": "{name} aktiv",
@@ -196,6 +197,8 @@
   "maptools.priority.highest": "5 (höchste)",
   "maptools.priority.default": "0 (Standard)",
   "maptools.panel.locked": "gesperrt",
+  "maptools.panel.no_workplace": "Kein Arbeitsplatz",
+  "maptools.panel.no_house": "Kein Haus",
   "maptools.panel.built": "{count} gebaut",
   "maptools.panel.unmet": "nicht erfüllt"
 }

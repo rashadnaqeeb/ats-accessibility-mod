@@ -10,6 +10,7 @@
   "choices.limit.replaced": "已移除 {removed}。已选择：{picked}",
   "choices.newcomers.goods": "带来 {goods}",
   "choices.orders.ready": "可交付",
+  "choices.orders.not_complete": "未完成：{objectives}",
   "choices.orders.delivered": "已交付 {name}",
   "choices.orders.track": "追踪",
   "choices.orders.rewards": "奖励：{rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "万能牌蓝图",
   "choices.wildcard.category": "类别",
   "choices.wildcard.done": "蓝图已解锁",
-  "choices.result.seal_fragments": "封印碎片：{amount}"
+  "choices.result.seal_fragments": "封印碎片：{amount}",
+  "choices.poll.running": "投票进行中",
+  "choices.poll.lost": "投票落选",
+  "choices.cornerstones.no_rerolls": "无剩余重选次数"
 }

@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "난이도 {name}",
   "settlement.status.corruption": "변질 {percent}",
   "settlement.status.tank": "{amount}, 용량 {capacity}",
+  "settlement.status.tank.no_pump": "맞는 간헐천 펌프 없음",
   "settlement.status.woodcutters": "나무꾼, {places}명 중 {count}명",
   "settlement.status.woodcutters.hint": "{press} 키로 나무꾼 모두 빼기, {secondary} 키로 1명 배정",
   "settlement.status.woodcutters.red": "1명 더 배정하면 적의 상승",
+  "settlement.status.woodcutters.none": "나무꾼 없음",
+  "settlement.status.woodcutters.full": "빈 일터 없음",
   "settlement.status.goal.done": "완료됨",
   "settlement.status.soil": "비옥토: {soil}",
   "settlement.status.deposits": "채집 노드",
@@ -76,6 +79,7 @@
   "settlement.species.will_leave": "곧 떠나기 시작함",
   "settlement.species.favored": "편드는 중",
   "settlement.species.favor_cooldown": "{time} 후 사용 가능",
+  "settlement.species.no_villagers": "주민 없음",
   "settlement.goods.rising": "증가 중",
   "settlement.goods.falling": "감소 중",
   "settlement.goods.limit": "최소 보유량 설정됨",
@@ -106,5 +110,7 @@
   "settlement.time.seconds": {
     "other": "{count}초"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "아직 지령 없음",
+  "settlement.status.alert.stays": "해결될 때까지 유지"
 }

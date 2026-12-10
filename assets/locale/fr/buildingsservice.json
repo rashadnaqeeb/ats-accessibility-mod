@@ -12,10 +12,12 @@
   "buildingsservice.poro.effect": "dès {percent}",
   "buildingsservice.poro.feed": "{goods} pour atteindre {percent}",
   "buildingsservice.poro.change": "Changer de marchandise",
+  "buildingsservice.poro.full": "Déjà au maximum",
   "buildingsservice.bait.mode": "Mode d'amorce",
   "buildingsservice.goods.minimum_value": "réserve {amount}",
   "buildingsservice.goods.keep": "Activer la réserve",
   "buildingsservice.goods.tracked": "suivie",
   "buildingsservice.effect.inactive": "inactif",
-  "buildingsservice.shrine.used": "utilisations au total : {count}"
+  "buildingsservice.shrine.used": "utilisations au total : {count}",
+  "buildingsservice.charges.none": "Aucune utilisation restante"
 }

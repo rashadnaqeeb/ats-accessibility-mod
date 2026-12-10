@@ -62,6 +62,7 @@
   "economy.trends.window.five_minutes": "5 นาทีล่าสุด",
   "economy.trends.net": "สุทธิ {amount}",
   "economy.trends.no_changes": "ไม่เปลี่ยนแปลง",
+  "economy.trends.gone": "ไม่มีอยู่แล้ว",
   "economy.trends.latest": "ล่าสุด",
   "economy.trends.ago.seconds": "{seconds} วินาทีก่อน",
   "economy.trends.ago.minutes": {

@@ -62,6 +62,7 @@
   "economy.trends.window.five_minutes": "최근 5분",
   "economy.trends.net": "순증감 {amount}",
   "economy.trends.no_changes": "변동 없음",
+  "economy.trends.gone": "더 이상 존재하지 않음",
   "economy.trends.latest": "최신",
   "economy.trends.ago.seconds": "{seconds}초 전",
   "economy.trends.ago.minutes": {

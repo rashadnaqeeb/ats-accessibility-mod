@@ -11,10 +11,13 @@
   "buildings.status.construction": "建造中",
   "buildings.status.previous": "上一座建筑",
   "buildings.status.next": "下一座建筑",
+  "buildings.status.only_one": "同类建筑仅此一座",
   "buildings.construction.progress": "进度",
   "buildings.worker.empty": "空位",
+  "buildings.worker.bound": "已永久占据",
   "buildings.upgrade.level": "等级 {level}",
   "buildings.upgrade.previous_first": "请先完成上一等级",
+  "buildings.upgrade.already": "此等级已升级",
   "buildings.upgrade.owned": "已购买",
   "buildings.cost.lacking": "不足",
   "buildings.effect.stacks": {

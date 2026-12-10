@@ -35,11 +35,13 @@ namespace ATSAccessibility.Screens.Choices {
 					CornerstonesLimitScreen.Asked = popup.ShouldLimitPick() ? slot.nameText.text : null;
 					if (!Press.Left(slot.button)) ControlNodes.Refuse();
 				};
-				node.WithPick(slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup));
+				node.WithPick(slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup))
+					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.CornerstonesService.GetCurrentPick(), slot.index));
 			}
 
 			b.BeginStop("buttons");
-			b.Button(popup.rerollButton).WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup));
+			b.Button(popup.rerollButton).WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup))
+				.WithRefusal(() => GameMB.CornerstonesService.GetRerollsLeft() > 0 ? null : Loc.T("choices.cornerstones.no_rerolls"));
 			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
 				.WithControlDetails(popup.extendSlot)
 				.WithResult(popup.extendSlot.button, () => Names(popup))
@@ -112,7 +114,8 @@ namespace ATSAccessibility.Screens.Choices {
 			b.Button(popup.confirmButton)
 				.WithValue(() => popup.currentPerk != null ? Details.NameOf(popup.currentPerk) : null)
 				.WithResult(popup.confirmButton, () => Details.NameOf(popup.currentPerk), name => Asked == null ? Loc.T("choices.limit.removed", new { name })
-					: Loc.T("choices.limit.replaced", new { removed = name, picked = Asked }));
+					: Loc.T("choices.limit.replaced", new { removed = name, picked = Asked }))
+				.WithRefusal(() => popup.currentPerk == null ? Loc.T("common.pick.nothing") : null);
 			b.Button(popup.cancelButton);
 		}
 	}

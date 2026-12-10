@@ -23,6 +23,7 @@
   "buildingscivic.relic.active": "적용 중",
   "buildingscivic.relic.started": "시작됨",
   "buildingscivic.relic.finished": "완료됨",
+  "buildingscivic.already_started": "이미 시작됨",
   "buildingscivic.port.progress": "진행도",
   "buildingscivic.port.duration": "소요 시간",
   "buildingscivic.port.time_left": "남은 시간",

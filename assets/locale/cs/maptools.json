@@ -11,6 +11,7 @@
   "maptools.bind.engines": "Informace o dešťových motorech",
   "maptools.bind.enginesStop": "Zastavit dešťové motory",
   "maptools.copy.cannot": "{name}: další postavit nelze",
+  "maptools.copy.no_blueprint": "Chybí nákres",
   "maptools.sleep.cannot": "{name}: nelze deaktivovat",
   "maptools.sleep.paused": "{name}: neaktivní",
   "maptools.sleep.resumed": "{name}: aktivní",
@@ -202,6 +203,8 @@
   "maptools.priority.highest": "5 (nejvyšší)",
   "maptools.priority.default": "0 (výchozí)",
   "maptools.panel.locked": "zamčeno",
+  "maptools.panel.no_workplace": "Žádné pracoviště",
+  "maptools.panel.no_house": "Žádné bydlení",
   "maptools.panel.built": "postaveno: {count}",
   "maptools.panel.unmet": "neuspokojeno"
 }

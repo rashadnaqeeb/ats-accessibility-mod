@@ -13,6 +13,7 @@
   "meta.citadel.home": "új párbeszéd",
   "meta.citadel.affordable": "van megvehető fejlesztés",
   "meta.upgrades.owned": "megvan",
+  "meta.upgrades.already_owned": "Már megvan",
   "meta.upgrades.owned_of": "{owned} per {total}",
   "meta.upgrades.ready": "{count} megvehető",
   "meta.upgrades.previous": "az előző fejlesztés szükséges hozzá",
@@ -43,5 +44,6 @@
   "meta.training.random_seed": "Véletlenszerű mag",
   "meta.training.max_species": "Nem választható több faj",
   "meta.training.max_towns": "Nem választható több szomszédos város",
-  "meta.training.pick": "Rejtélyek választása"
+  "meta.training.pick": "Rejtélyek választása",
+  "meta.profiles.trial_locked": "Még nincs feloldva"
 }

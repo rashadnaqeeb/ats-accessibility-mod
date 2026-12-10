@@ -13,6 +13,7 @@
   "meta.citadel.home": "มีบทสนทนาใหม่",
   "meta.citadel.affordable": "มีอัปเกรดที่ซื้อได้",
   "meta.upgrades.owned": "ซื้อแล้ว",
+  "meta.upgrades.already_owned": "ซื้อไปแล้ว",
   "meta.upgrades.owned_of": "{owned} จาก {total}",
   "meta.upgrades.ready": "ซื้อได้ {count}",
   "meta.upgrades.previous": "ต้องมีอัปเกรดก่อนหน้าก่อน",
@@ -44,5 +45,6 @@
   "meta.training.random_seed": "สุ่มซีด",
   "meta.training.max_species": "เลือกเผ่าพันธุ์ครบแล้ว",
   "meta.training.max_towns": "เลือกเมืองข้างเคียงครบแล้ว",
-  "meta.training.pick": "เลือกความลับของป่า"
+  "meta.training.pick": "เลือกความลับของป่า",
+  "meta.profiles.trial_locked": "ยังไม่ได้ปลดล็อก"
 }

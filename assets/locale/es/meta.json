@@ -13,6 +13,7 @@
   "meta.citadel.home": "nueva conversación",
   "meta.citadel.affordable": "mejora disponible",
   "meta.upgrades.owned": "comprada",
+  "meta.upgrades.already_owned": "Ya comprada",
   "meta.upgrades.owned_of": "{owned} de {total}",
   "meta.upgrades.ready": "disponibles: {count}",
   "meta.upgrades.previous": "requiere la mejora anterior",
@@ -44,5 +45,6 @@
   "meta.training.random_seed": "Semilla aleatoria",
   "meta.training.max_species": "Máximo de especies seleccionado",
   "meta.training.max_towns": "Máximo de poblados vecinos seleccionado",
-  "meta.training.pick": "Elegir misterios"
+  "meta.training.pick": "Elegir misterios",
+  "meta.profiles.trial_locked": "Aún sin desbloquear"
 }

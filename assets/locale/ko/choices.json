@@ -10,6 +10,7 @@
   "choices.limit.replaced": "제거됨: {removed}. 선택: {picked}",
   "choices.newcomers.goods": "가져오는 물품: {goods}",
   "choices.orders.ready": "배달 가능",
+  "choices.orders.not_complete": "미완료: {objectives}",
   "choices.orders.delivered": "배달 완료: {name}",
   "choices.orders.track": "추적",
   "choices.orders.rewards": "보상: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "와일드카드 설계도",
   "choices.wildcard.category": "범주",
   "choices.wildcard.done": "설계도 해제됨",
-  "choices.result.seal_fragments": "봉인 조각: {amount}"
+  "choices.result.seal_fragments": "봉인 조각: {amount}",
+  "choices.poll.running": "투표 진행 중",
+  "choices.poll.lost": "투표에서 패배",
+  "choices.cornerstones.no_rerolls": "남은 재배정 없음"
 }

@@ -156,6 +156,8 @@
   "common.mainmenu.version": "Sürüm {version}",
   "common.press.unavailable": "Kullanılamıyor",
   "common.press.hold": "Basılı tutmaya devam et",
+  "common.press.nothing_to_collect": "Toplanacak bir şey yok",
+  "common.press.blocked": "Engellendi: {effects}",
   "common.edit.begin": "Düzenleniyor: {label}, {value}",
   "common.edit.begin_lines": "Düzenleniyor: {label}, {value}. Bitirmek için {escape}",
   "common.edit.deleted": "{text} silindi",
@@ -185,5 +187,8 @@
   "common.pick.priority_state": "öncelik {number}, {state}",
   "common.pick.picked": "Seçildi: {name}",
   "common.pick.picked_next": "Seçildi: {name}. Sonraki seçim: {next}",
-  "common.pick.rating": "derece {max} üzerinden {rating}"
+  "common.pick.rating": "derece {max} üzerinden {rating}",
+  "common.pick.nothing": "Hiçbir şey seçilmedi",
+  "common.pick.other_slot": "Başka bir yuvada seçili",
+  "common.pick.all_owned": "Hepsi mevcut"
 }

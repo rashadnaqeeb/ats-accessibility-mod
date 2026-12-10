@@ -11,6 +11,7 @@
   "maptools.bind.engines": "雨水引擎資訊",
   "maptools.bind.enginesStop": "停止雨水引擎",
   "maptools.copy.cannot": "無法再建造{name}",
+  "maptools.copy.no_blueprint": "沒有藍圖",
   "maptools.sleep.cannot": "無法閒置{name}",
   "maptools.sleep.paused": "{name}，未啟用",
   "maptools.sleep.resumed": "{name}，已啟用",
@@ -191,6 +192,8 @@
   "maptools.priority.highest": "5，最高",
   "maptools.priority.default": "0，預設",
   "maptools.panel.locked": "已鎖定",
+  "maptools.panel.no_workplace": "沒有工作地點",
+  "maptools.panel.no_house": "沒有房屋",
   "maptools.panel.built": "已建造 {count}",
   "maptools.panel.unmet": "未滿足"
 }

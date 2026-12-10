@@ -1,6 +1,7 @@
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using Eremite;
 using Eremite.View.HUD;
 
 namespace ATSAccessibility.Screens.Choices {
@@ -20,7 +21,8 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.button, () => Details.NameOf(slot.group))
 					.WithValue(() => Goods(slot))
 					.WithThing(() => slot.group)
-					.WithPick(slot.button, slot, popup.IsShown, null, () => Details.NameOf(slot.group), () => Details.NameOf(slot.group));
+					.WithPick(slot.button, slot, popup.IsShown, null, () => Details.NameOf(slot.group), () => Details.NameOf(slot.group))
+					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.StateService.Newcomers, slot.index));
 			}
 
 			b.BeginStop("buttons");

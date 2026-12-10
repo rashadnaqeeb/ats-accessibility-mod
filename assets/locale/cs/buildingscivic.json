@@ -25,6 +25,7 @@
   "buildingscivic.relic.active": "aktivní",
   "buildingscivic.relic.started": "Zahájeno",
   "buildingscivic.relic.finished": "Dokončeno",
+  "buildingscivic.already_started": "Už probíhá",
   "buildingscivic.port.progress": "Postup",
   "buildingscivic.port.duration": "Trvání",
   "buildingscivic.port.time_left": "Zbývající čas",

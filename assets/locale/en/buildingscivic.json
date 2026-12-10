@@ -38,6 +38,8 @@
 	"buildingscivic.relic.active": "active",
 	"buildingscivic.relic.started": "Started",
 	"buildingscivic.relic.finished": "Completed",
+	"_buildingscivic.already_started": "A glade event's decision, or a port expedition's level, which the game fixes once the event or the expedition is started.",
+	"buildingscivic.already_started": "Already started",
 	"_port": "The port's building panel",
 	"buildingscivic.port.requirements": "@GameUI_PortPanel_RequirementsHeader Requirements",
 	"buildingscivic.port.progress": "Progress",

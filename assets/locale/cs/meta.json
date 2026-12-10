@@ -13,6 +13,7 @@
   "meta.citadel.home": "nový rozhovor",
   "meta.citadel.affordable": "dostupné vylepšení",
   "meta.upgrades.owned": "získáno",
+  "meta.upgrades.already_owned": "Už získáno",
   "meta.upgrades.owned_of": "{owned} z {total}",
   "meta.upgrades.ready": "k dispozici: {count}",
   "meta.upgrades.previous": "vyžaduje předchozí vylepšení",
@@ -43,5 +44,6 @@
   "meta.training.random_seed": "Náhodný kód",
   "meta.training.max_species": "Už je vybrán nejvyšší počet druhů",
   "meta.training.max_towns": "Už je vybrán nejvyšší počet sousedních měst",
-  "meta.training.pick": "Vybrat tajemství"
+  "meta.training.pick": "Vybrat tajemství",
+  "meta.profiles.trial_locked": "Zatím neodemčeno"
 }

@@ -17,6 +17,8 @@
 	"maptools.bind.engines": "Rain Engine info",
 	"maptools.bind.enginesStop": "Stop Rain Engines",
 	"maptools.copy.cannot": "Cannot build another {name}",
+	"_maptools.copy.no_blueprint": "Copying a building on the map when the settlement has no blueprint for it (it came from an event, say).",
+	"maptools.copy.no_blueprint": "No blueprint",
 	"maptools.sleep.cannot": "{name} cannot be deactivated",
 	"maptools.sleep.paused": "{name} inactive",
 	"maptools.sleep.resumed": "{name} active",
@@ -238,6 +240,10 @@
 
 	"_maptools.panel": "The panels of map objects (villager, automaton, resource node, ore, geyser, pond). Only words the panel shows as icons, not as text.",
 	"maptools.panel.locked": "locked",
+	"_maptools.panel.no_workplace": "A villager's or automaton's Workplace button, pressed while it has none.",
+	"maptools.panel.no_workplace": "No workplace",
+	"_maptools.panel.no_house": "A villager's House button, pressed while the villager has no home.",
+	"maptools.panel.no_house": "No house",
 	"maptools.panel.built": "{count} built",
 	"maptools.panel.resolve": "@GameUI_RaceResolveBarTooltip_MainHeader Resolve",
 	"maptools.panel.unmet": "not met"

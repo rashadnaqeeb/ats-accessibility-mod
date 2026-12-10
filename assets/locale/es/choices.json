@@ -5,12 +5,14 @@
   "choices.blueprints.wanted": "necesario para una orden",
   "choices.cornerstones.title": "Elige un elemento clave",
   "choices.cornerstones.ethereal": "Efímero",
+  "choices.cornerstones.no_rerolls": "No quedan renovaciones",
   "choices.limit.title": "Elige el elemento clave que quieres eliminar",
   "choices.limit.unmarked": "no seleccionado",
   "choices.limit.removed": "Eliminado: {name}",
   "choices.limit.replaced": "Eliminado: {removed}. Elegido: {picked}",
   "choices.newcomers.goods": "traen {goods}",
   "choices.orders.ready": "lista para entregar",
+  "choices.orders.not_complete": "Sin completar: {objectives}",
   "choices.orders.delivered": "Entregada: {name}",
   "choices.orders.track": "Rastreada",
   "choices.orders.rewards": "Recompensas: {rewards}",
@@ -18,5 +20,7 @@
   "choices.wildcard.title": "Planos comodín",
   "choices.wildcard.category": "Categoría",
   "choices.wildcard.done": "Planos desbloqueados",
-  "choices.result.seal_fragments": "Fragmentos de sello: {amount}"
+  "choices.result.seal_fragments": "Fragmentos de sello: {amount}",
+  "choices.poll.running": "Votación en curso",
+  "choices.poll.lost": "Perdió la votación"
 }

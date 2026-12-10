@@ -11,10 +11,13 @@
   "buildings.status.paused": "edificio desactivado",
   "buildings.status.previous": "Edificio anterior",
   "buildings.status.next": "Edificio siguiente",
+  "buildings.status.only_one": "Único de su tipo",
   "buildings.construction.progress": "Progreso",
   "buildings.worker.empty": "Vacío",
+  "buildings.worker.bound": "Ocupado permanentemente",
   "buildings.upgrade.level": "Nivel {level}",
   "buildings.upgrade.previous_first": "Completa primero el nivel anterior",
+  "buildings.upgrade.already": "Ya mejorado",
   "buildings.upgrade.owned": "comprada",
   "buildings.cost.lacking": "insuficiente",
   "buildings.effect.stacks": {

@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Usunięto: {removed}. Wybrano: {picked}",
   "choices.newcomers.goods": "z towarami: {goods}",
   "choices.orders.ready": "gotowe do dostarczenia",
+  "choices.orders.not_complete": "Niewykonane: {objectives}",
   "choices.orders.delivered": "Dostarczono: {name}",
   "choices.orders.track": "Śledzenie",
   "choices.orders.rewards": "Nagrody: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Dzika Karta, plany budynków",
   "choices.wildcard.category": "Kategoria",
   "choices.wildcard.done": "Plany budynków odblokowane",
-  "choices.result.seal_fragments": "Fragmenty Pieczęci: {amount}"
+  "choices.result.seal_fragments": "Fragmenty Pieczęci: {amount}",
+  "choices.poll.running": "Trwa głosowanie",
+  "choices.poll.lost": "Przegrało w głosowaniu",
+  "choices.cornerstones.no_rerolls": "Brak przelosowań"
 }

@@ -10,10 +10,13 @@
   "buildings.status.construction": "건설 중",
   "buildings.status.previous": "이전 건물",
   "buildings.status.next": "다음 건물",
+  "buildings.status.only_one": "같은 종류의 건물이 하나뿐",
   "buildings.construction.progress": "진행도",
   "buildings.worker.empty": "빈자리",
+  "buildings.worker.bound": "영구적으로 점유됨",
   "buildings.upgrade.level": "레벨 {level}",
   "buildings.upgrade.previous_first": "이전 레벨을 먼저 완료해야 함",
+  "buildings.upgrade.already": "이미 업그레이드됨",
   "buildings.upgrade.owned": "구매 완료",
   "buildings.cost.lacking": "부족",
   "buildings.effect.stacks": {

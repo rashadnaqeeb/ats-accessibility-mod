@@ -13,6 +13,7 @@
   "meta.citadel.home": "有新對話",
   "meta.citadel.affordable": "可購買升級",
   "meta.upgrades.owned": "已擁有",
+  "meta.upgrades.already_owned": "已擁有",
   "meta.upgrades.owned_of": "已擁有{owned}項，共{total}項",
   "meta.upgrades.ready": "{count}項可購買",
   "meta.upgrades.previous": "需要前一項升級",
@@ -44,5 +45,6 @@
   "meta.training.random_seed": "隨機種子",
   "meta.training.max_species": "已選擇的種族達到上限",
   "meta.training.max_towns": "已選擇的鄰近城鎮達到上限",
-  "meta.training.pick": "選擇森林之謎"
+  "meta.training.pick": "選擇森林之謎",
+  "meta.profiles.trial_locked": "尚未解鎖"
 }

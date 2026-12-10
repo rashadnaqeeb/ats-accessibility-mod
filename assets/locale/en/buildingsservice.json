@@ -21,11 +21,15 @@
 	"buildingsservice.poro.effect": "at {percent} or higher",
 	"buildingsservice.poro.feed": "{goods} to reach {percent}",
 	"buildingsservice.poro.change": "Change good",
+	"_buildingsservice.poro.full": "A need of the Fluffbeak that is at 100% already, so the game takes no more food for it.",
+	"buildingsservice.poro.full": "Already full",
 	"buildingsservice.bait.mode": "Bait mode",
 	"buildingsservice.goods.minimum": "@GameUI_MainStoragePanel_LockTooltip_Header Minimum Reserve",
 	"buildingsservice.goods.minimum_value": "reserve {amount}",
 	"buildingsservice.goods.keep": "Enable reserve",
 	"buildingsservice.goods.tracked": "tracked",
 	"buildingsservice.effect.inactive": "inactive",
-	"buildingsservice.shrine.used": "total uses: {count}"
+	"buildingsservice.shrine.used": "total uses: {count}",
+	"_buildingsservice.charges.none": "An effect of a shrine, or a cycle ability in the warehouse, whose uses are all spent.",
+	"buildingsservice.charges.none": "No charges left"
 }

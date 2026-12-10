@@ -10,6 +10,7 @@
   "choices.limit.replaced": "Removido: {removed}. Escolhido: {picked}",
   "choices.newcomers.goods": "trazendo {goods}",
   "choices.orders.ready": "pronta para entrega",
+  "choices.orders.not_complete": "Incompleto: {objectives}",
   "choices.orders.delivered": "Entregue: {name}",
   "choices.orders.track": "Rastreada",
   "choices.orders.rewards": "Recompensas: {rewards}",
@@ -17,5 +18,8 @@
   "choices.wildcard.title": "Projetos curinga",
   "choices.wildcard.category": "Categoria",
   "choices.wildcard.done": "Projetos desbloqueados",
-  "choices.result.seal_fragments": "Fragmentos de Selo: {amount}"
+  "choices.result.seal_fragments": "Fragmentos de Selo: {amount}",
+  "choices.poll.running": "Votação em andamento",
+  "choices.poll.lost": "Perdeu a votação",
+  "choices.cornerstones.no_rerolls": "Sem Mais Opções restantes"
 }

@@ -7,6 +7,7 @@ using ATSAccessibility.UI.Tooltips;
 using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Model;
+using Eremite.Services.Twitch;
 using Eremite.View.HUD;
 using Eremite.View.HUD.Orders;
 using Eremite.View.Popups;
@@ -25,11 +26,31 @@ namespace ATSAccessibility.Screens.Choices {
 		public static string Objectives(IEnumerable<ObjectiveSlot> slots) {
 			var parts = new List<string>();
 			foreach (var slot in slots)
-				if (GraphBuilderControls.Shown(slot) && slot.logic != null)
-					// The marker on an objective the settlement cannot meet yet (a building it lacks).
-					parts.Add(Spoken.Join(OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)),
-						GraphBuilderControls.Shown(slot.warningMarker) ? OrderObjectiveRenderer.Warning(slot.logic) : null));
+				if (GraphBuilderControls.Shown(slot) && slot.logic != null) parts.Add(Objective(slot));
 			return Spoken.Join(parts);
+		}
+
+		// One objective. The marker is on one the settlement cannot meet yet (a building it lacks).
+		private static string Objective(ObjectiveSlot slot)
+			=> Spoken.Join(OrderObjectiveRenderer.Summary(new OrderObjective(slot.logic, slot.state)),
+				GraphBuilderControls.Shown(slot.warningMarker) ? OrderObjectiveRenderer.Warning(slot.logic) : null);
+
+		/// <summary>Why an order (or a seal's part) cannot be delivered yet: the objectives it has not
+		/// met, as the game tests them (OrdersService.CanComplete). Null when all are met.</summary>
+		public static string NotComplete(IEnumerable<ObjectiveSlot> slots) {
+			var parts = new List<string>();
+			foreach (var slot in slots)
+				if (GraphBuilderControls.Shown(slot) && slot.logic != null && slot.state != null && !slot.logic.IsCompleted(slot.state))
+					parts.Add(Objective(slot));
+			return parts.Count == 0 ? null : Loc.T("choices.orders.not_complete", new { objectives = Spoken.Join(parts) });
+		}
+
+		/// <summary>Why a Twitch poll holds an option of a pick back: the vote is not over, or the
+		/// option lost it. Null when the poll lets it be picked, or there is no poll.</summary>
+		public static string PollRefusal(IPickState pick, int index) {
+			var polls = MB.TwitchPollService;
+			if (pick == null || polls.CanPick(pick, index)) return null;
+			return Loc.T(polls.GetPhaseFor(pick) == TwitchPollPhase.Done ? "choices.poll.lost" : "choices.poll.running");
 		}
 
 		/// <summary>An order's rewards, each with what it does.</summary>
@@ -46,7 +67,8 @@ namespace ATSAccessibility.Screens.Choices {
 		/// only with the game's Twitch integration on.</summary>
 		public static void Poll(this GraphBuilder b, BasePollPanel panel) {
 			if (!GraphBuilderControls.Shown(panel)) return;
-			b.Button(panel.startVoteButton);
+			// The game greys it while any poll runs.
+			b.Button(panel.startVoteButton).WithRefusal(() => MB.TwitchPollService.AnyPollActive() ? Loc.T("choices.poll.running") : null);
 			b.Text(panel.statusText);
 		}
 	}

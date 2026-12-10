@@ -41,9 +41,12 @@
   "settlement.status.difficulty": "Zorluk {name}",
   "settlement.status.corruption": "Çürüme {percent}",
   "settlement.status.tank": "{capacity} üzerinden {amount}",
+  "settlement.status.tank.no_pump": "Uygun Gayzer Pompası yok",
   "settlement.status.woodcutters": "Oduncular {count}, yer {places}",
   "settlement.status.woodcutters.hint": "{press} tüm oduncuları çıkarır, {secondary} bir oduncu atar",
   "settlement.status.woodcutters.red": "bir oduncu daha Düşmanlık seviyesini artırır",
+  "settlement.status.woodcutters.none": "Oduncu yok",
+  "settlement.status.woodcutters.full": "Boş çalışma sahası yok",
   "settlement.status.goal.done": "tamamlandı",
   "settlement.status.soil": "Toprak: {soil}",
   "settlement.status.deposits": "Toplama noktaları",
@@ -76,6 +79,7 @@
   "settlement.species.will_leave": "ayrılmaya başlayacak",
   "settlement.species.favored": "ayrıcalıklı",
   "settlement.species.favor_cooldown": "{time} sonra kullanılabilir",
+  "settlement.species.no_villagers": "Köylü yok",
   "settlement.goods.name": "Ürünler",
   "settlement.goods.rising": "artıyor",
   "settlement.goods.falling": "azalıyor",
@@ -108,5 +112,7 @@
   "settlement.time.seconds": {
     "other": "{count} saniye"
   },
-  "settlement.time.both": "{minutes} {seconds}"
+  "settlement.time.both": "{minutes} {seconds}",
+  "settlement.windows.no_orders": "Henüz görev yok",
+  "settlement.status.alert.stays": "Çözülene kadar kalır"
 }

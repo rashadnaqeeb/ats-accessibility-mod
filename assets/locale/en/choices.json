@@ -7,6 +7,8 @@
 	"choices.blueprints.wanted": "needed for an order",
 	"choices.cornerstones.title": "Choose a cornerstone",
 	"choices.cornerstones.ethereal": "@GameUI_CornerstonesPopup_EtherealTooltip_Header Ephemeral",
+	"_choices.cornerstones.no_rerolls": "The cornerstone pick's Reroll button, pressed when the settlement has used all its rerolls.",
+	"choices.cornerstones.no_rerolls": "No rerolls left",
 	"choices.limit.title": "Choose cornerstone to remove",
 	"choices.limit.unmarked": "not selected",
 	"choices.limit.removed": "Removed {name}",
@@ -17,6 +19,8 @@
 	"choices.newcomers.goods": "bringing {goods}",
 	"choices.orders.title": "@GameUI_Orders Orders",
 	"choices.orders.ready": "ready to deliver",
+	"_choices.orders.not_complete": "Why an order, or a part of a seal, cannot be delivered yet. {objectives} lists the objectives not met yet, each with its progress, joined with commas.",
+	"choices.orders.not_complete": "Not complete: {objectives}",
 	"choices.orders.delivered": "Delivered {name}",
 	"_choices.orders.track": "A switch: whether the order is shown in the tracked list on the main screen.",
 	"choices.orders.track": "Tracked",
@@ -27,5 +31,9 @@
 	"choices.wildcard.category": "Category",
 	"choices.wildcard.done": "Blueprints unlocked",
 	"_choices.result.seal_fragments": "A reward line of the end of a settlement.",
-	"choices.result.seal_fragments": "{amount} Seal Fragments"
+	"choices.result.seal_fragments": "{amount} Seal Fragments",
+	"_choices.poll.running": "With the game's Twitch polls on: an option, or the Vote button, held back while a poll is still being voted on or its result fetched.",
+	"choices.poll.running": "Vote in progress",
+	"_choices.poll.lost": "With the game's Twitch polls on: an option that did not win the poll, which the game will not let the player pick.",
+	"choices.poll.lost": "Lost the vote"
 }

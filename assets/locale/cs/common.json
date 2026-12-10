@@ -156,6 +156,8 @@
   "common.mainmenu.version": "Verze {version}",
   "common.press.unavailable": "Nedostupné",
   "common.press.hold": "Drž dál",
+  "common.press.nothing_to_collect": "Není co vyzvednout",
+  "common.press.blocked": "Blokováno: {effects}",
   "common.edit.begin": "Úprava: {label}, {value}",
   "common.edit.begin_lines": "Úprava: {label}, {value}. {escape} pro dokončení",
   "common.edit.deleted": "Smazáno: {text}",
@@ -184,5 +186,8 @@
   "common.pick.priority_state": "priorita {number}, {state}",
   "common.pick.picked": "Vybráno: {name}",
   "common.pick.picked_next": "Vybráno: {name}. Další výběr: {next}",
-  "common.pick.rating": "hodnocení {rating} z {max}"
+  "common.pick.rating": "hodnocení {rating} z {max}",
+  "common.pick.nothing": "Nic nevybráno",
+  "common.pick.other_slot": "Vybráno v jiném slotu",
+  "common.pick.all_owned": "Vlastníš všechny"
 }
