@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}, 배달 완료",
   "settlement.waiting.ready": "배달 가능한 지령",
   "settlement.waiting.routes": "수집 가능한 교역로, {count}건",
+  "settlement.waiting.routes_start": "이용 가능한 교역로, {count}건",
   "settlement.waiting.trader": "상인 방문 중: {name}",
   "settlement.waiting.altar": "{altar}, 남은 시간 {time}",
   "settlement.status.name": "상태",

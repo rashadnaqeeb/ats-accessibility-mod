@@ -14,7 +14,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// The HUD's second stop: what the game is holding for the player. Each line is the game's own
 	/// indicator or button, present only while the game shows it and something waits behind it:
 	/// blueprints to pick, a cornerstone to pick, newcomers at the gate, orders to pick, orders
-	/// ready to hand in, trade routes to collect, a trader, the Forsaken Altar. Enter presses the game's control, which opens
+	/// ready to hand in, trade routes to collect or to start, a trader, the Forsaken Altar. Enter presses the game's control, which opens
 	/// the game's popup. With nothing waiting the stop declares nothing and is not in the Tab order.
 	/// </summary>
 	internal static class WaitingStop {
@@ -49,6 +49,10 @@ namespace ATSAccessibility.Screens.Settlement {
 				// The same button is a line of the "windows" stop: this one has a key of its own.
 				b.AddItem(ControlId.Referenced(routes, "settlement:waiting:routes"), ControlNodes.Button(routes.button,
 					() => Loc.T("settlement.waiting.routes", new { count = GameMB.TradeRoutesService.CountRoutesToCollect() })));
+			// Routes that can start: while the button's own counter shows them.
+			if (routes != null && GraphBuilderControls.Shown(routes.button) && GraphBuilderControls.Shown(routes.toStartCounter))
+				b.AddItem(ControlId.Referenced(routes, "settlement:waiting:routes_start"), ControlNodes.Button(routes.button,
+					() => Loc.T("settlement.waiting.routes_start", new { count = routes.toStartCounter.text })));
 
 			// A trader in the village: the marker the game puts on the screen's edge. Its click
 			// opens the trading post, its right click puts the marker away.

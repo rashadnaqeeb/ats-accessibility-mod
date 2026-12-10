@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}，已交付",
   "settlement.waiting.ready": "可交付的指令",
   "settlement.waiting.routes": "待收集的贸易路线，{count}",
+  "settlement.waiting.routes_start": "可用的贸易路线，{count}",
   "settlement.waiting.trader": "商人在村中：{name}",
   "settlement.waiting.altar": "{altar}，剩余 {time}",
   "settlement.status.name": "状态",

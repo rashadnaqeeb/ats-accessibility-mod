@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}、配達完了",
   "settlement.waiting.ready": "配達可能な指令",
   "settlement.waiting.routes": "回収待ちの交易ルート、{count}件",
+  "settlement.waiting.routes_start": "利用可能な交易ルート、{count}件",
   "settlement.waiting.trader": "交易商人が滞在中：{name}",
   "settlement.waiting.altar": "{altar}、残り {time}",
   "settlement.status.name": "状況",

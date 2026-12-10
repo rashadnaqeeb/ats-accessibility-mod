@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}, livrée",
   "settlement.waiting.ready": "Missions prêtes à livrer",
   "settlement.waiting.routes": "Routes commerciales à récupérer, {count}",
+  "settlement.waiting.routes_start": "Routes commerciales disponibles, {count}",
   "settlement.waiting.trader": "Négociant présent : {name}",
   "settlement.waiting.altar": "{altar}, reste {time}",
   "settlement.status.name": "État de la colonie",

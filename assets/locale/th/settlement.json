@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}, ส่งมอบแล้ว",
   "settlement.waiting.ready": "คำสั่งพร้อมส่งมอบ",
   "settlement.waiting.routes": "เส้นทางการค้าพร้อมเก็บ, {count}",
+  "settlement.waiting.routes_start": "เส้นทางการค้าที่พร้อมใช้, {count}",
   "settlement.waiting.trader": "ผู้ค้าอยู่ในชุมชน: {name}",
   "settlement.waiting.altar": "{altar}, เหลือ {time}",
   "settlement.status.name": "สถานะ",

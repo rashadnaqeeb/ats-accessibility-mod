@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}, dostarczono",
   "settlement.waiting.ready": "Rozkazy gotowe do dostarczenia",
   "settlement.waiting.routes": "Szlaki Handlowe do odebrania, {count}",
+  "settlement.waiting.routes_start": "Dostępne Szlaki Handlowe, {count}",
   "settlement.waiting.trader": "Kupiec w osadzie: {name}",
   "settlement.waiting.altar": "{altar}, jeszcze {time}",
   "settlement.status.name": "Status",

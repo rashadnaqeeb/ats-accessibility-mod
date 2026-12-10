@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}, consegnato",
   "settlement.waiting.ready": "Ordini pronti da consegnare",
   "settlement.waiting.routes": "Vie commerciali da raccogliere, {count}",
+  "settlement.waiting.routes_start": "Vie commerciali disponibili, {count}",
   "settlement.waiting.trader": "Mercante presente: {name}",
   "settlement.waiting.altar": "{altar}, ancora {time}",
   "settlement.status.name": "Stato",

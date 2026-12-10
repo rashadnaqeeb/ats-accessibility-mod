@@ -31,6 +31,7 @@
 	"settlement.waiting.delivered": "{order}, delivered",
 	"settlement.waiting.ready": "Orders ready to deliver",
 	"settlement.waiting.routes": "Trade routes ready to collect, {count}",
+	"settlement.waiting.routes_start": "Trade routes available, {count}",
 	"settlement.waiting.trader": "Trader present: {name}",
 	"_settlement.waiting.altar": "Cornerstone upgrades are on offer at the Forsaken Altar, only until the storm ends. {time} is a spoken duration.",
 	"settlement.waiting.altar": "{altar}, {time} left",

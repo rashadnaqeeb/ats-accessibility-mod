@@ -1564,7 +1564,6 @@
     "other": "{count} Insects"
   },
   "9c006b70dc607901": "{count} {race}",
-  "9c1302b26341d804": "Show related goods",
   "9c1b398ec53e8aed": "No Blightrot Cysts",
   "9c643ee5a3bc7bd8": "{category} x{amount}: {species}, {met} of {total} villagers",
   "9c9060a2cd33ca55": "@MenuUI_KeyBindings_Action_SleepBuilding Activate/Deactivate Building",
@@ -2501,6 +2500,7 @@
     "one": "{count} Forester's Hut",
     "other": "{count} Forester's Huts"
   },
+  "f54df78807f05773": "Trade routes available, {count}",
   "f5643868de42be0c": {
     "one": "{count} Fishmen Lighthouse",
     "other": "{count} Fishmen Lighthouses"

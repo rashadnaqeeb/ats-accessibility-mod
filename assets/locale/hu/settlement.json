@@ -28,6 +28,7 @@
   "settlement.waiting.delivered": "{order}, teljesítve",
   "settlement.waiting.ready": "Teljesíthető parancsok",
   "settlement.waiting.routes": "Begyűjthető kereskedőutak, {count}",
+  "settlement.waiting.routes_start": "Elérhető kereskedőutak, {count}",
   "settlement.waiting.trader": "Kereskedő a településen: {name}",
   "settlement.waiting.altar": "{altar}, még {time}",
   "settlement.status.name": "Állapot",

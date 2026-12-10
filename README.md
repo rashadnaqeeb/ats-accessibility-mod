@@ -155,7 +155,7 @@ Alt+S, Alt+V, Alt+T and Alt+O do the same from inside menus and building panels,
 
 Press Tab to go through its parts. A part with nothing in it is skipped.
 
-1. Waiting: Everything that waits for you. Blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect, a trader in the village, a pick at the Forsaken Altar.
+1. Waiting: Everything that waits for you. Blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect or start, a trader in the village, a pick at the Forsaken Altar.
 2. Build: The buildings you can build, with their cost. Right opens a category, or type a building's name from anywhere in Build. Enter starts placing it.
 3. Status: Reputation, impatience, hostility, season, difficulty, corruption, rainwater, woodcutters. Then lists that Right opens: alerts, forest mysteries, the biome's land, effects, and cornerstones and perks.
 4. Species: A row for each species, with its resolve, villagers, favoring and needs. Enter on a species lists where its villagers work, and Enter on a building there takes you to it on the map.
