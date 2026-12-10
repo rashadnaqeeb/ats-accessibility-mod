@@ -133,7 +133,7 @@
   "common.settings.input.settlementanywhere": "入植地のどこでも",
   "common.settings.input.worldmapanywhere": "ワールドマップのどこでも",
   "common.settings.menu_wrap": "メニューの端でループ",
-  "common.settings.submenus": "ツリービューは最悪モード",
+  "common.settings.submenus": "Rashadはツリービューが嫌いモード",
   "common.settings.submenus.description": "グループがサブメニューになります。右矢印で入り、左矢印で戻ります。上矢印と下矢印では、サブメニューの端から隣のサブメニューへそのまま進みます。",
   "common.settings.announcements": "読み上げ項目",
   "common.settings.ui": "コントロール",

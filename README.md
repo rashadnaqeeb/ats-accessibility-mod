@@ -54,7 +54,7 @@ Run Set Up in Sommelier again after each update of the mod.
 
 Every menu, window and panel in the game works the same way.
 
-A screen is split into parts. Tab and Shift+Tab move between the parts, and the arrow keys move around inside one. Some lists are trees: a group starts closed, Right opens it and Left closes it again. If you would rather have plain submenus than groups that open and close, see Treeviews suck mode under Settings.
+A screen is split into parts. Tab and Shift+Tab move between the parts, and the arrow keys move around inside one. Some lists are trees: a group starts closed, Right opens it and Left closes it again. If you would rather have plain submenus than groups that open and close, see Rashad hates treeviews mode under Settings.
 
 - Tab / Shift+Tab: Next and previous part of the screen
 - Up/Down: Move through a list. Past the end you wrap round to the other end, with a sound. A setting turns this off.
@@ -450,7 +450,7 @@ Speech is set to Automatic, which uses your screen reader, but you can choose an
 
 Key Bindings lists the keys you can change. Enter sets a new one, and Backspace adds another, clears it or resets it. The menu keys other than F2, the map arrows, the scanner's Page keys, the numbered bookmarks and the event history keys are fixed.
 
-### Treeviews Suck Mode
+### Rashad Hates Treeviews Mode
 
 For players who prefer nested menus to groups that open and close. It is off until you turn it on in the settings, under General. It changes every list with groups, such as the build menu, goods, the options and the encyclopedia.
 

@@ -805,6 +805,7 @@
     "one": "{count} Copperfin Trout Pond (Small)",
     "other": "{count} Copperfin Trout Ponds (Small)"
   },
+  "4e4ddd9740f6760d": "Rashad hates treeviews mode",
   "4e5b6556eda12ada": "Return {goods}",
   "4e8d1a7260782cb2": "Markers",
   "4ea402a4d7838116": "Cycle calendar changed",
@@ -1685,7 +1686,6 @@
     "one": "{count} Root Node (Small)",
     "other": "{count} Root Nodes (Small)"
   },
-  "a795b5f4672b7739": "Treeviews suck mode",
   "a7ca631b3db4bfcb": "under construction",
   "a7e3f0f5964ea6bb": "@GameUI_BuildingsPickScreen_BonusPoints_Tooltip_Header Reserve Embarkation Points",
   "a80390cb496911cb": "Page Down",
