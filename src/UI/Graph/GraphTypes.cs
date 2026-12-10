@@ -143,6 +143,11 @@ namespace ATSAccessibility.UI.Graph
         /// Asynchronous/game-driven changes ride the Live announcement watch instead.</summary>
         public Func<string> StateText;
 
+        /// <summary>Optional. Asked when the player moves the focus onto the control (arrows, Tab to a
+        /// stop, a search result), not when a screen opens on it: true presses it. A tab picks its
+        /// page on arrival, as tabs do in Windows.</summary>
+        public Func<bool> PressOnFocus;
+
         /// <summary>Optional. The text type-ahead matches against; null = the first announcement part
         /// (the label). (A cell whose label is a bare number can search as its row's name, etc.)</summary>
         public Func<string> SearchText;

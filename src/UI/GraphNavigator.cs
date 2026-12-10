@@ -701,6 +701,14 @@ namespace ATSAccessibility.UI {
 			Speak(ComposeMove(result.From, node, entry: false, transitionLabel: result.TransitionLabel), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
+			PressOnArrival(node);
+		}
+
+		// A node that is pressed as the player moves onto it (a tab), after its name is said.
+		private void PressOnArrival(GraphNode node) {
+			var ask = node?.Vtable.PressOnFocus;
+			if (ask == null || node.Vtable.OnActivate == null || !ask()) return;
+			Controls.ControlNodes.Queued(() => Press(node));
 		}
 
 		// Speak a press's answer, and tell the live watch it was answered: the change was just said.
@@ -979,6 +987,7 @@ namespace ATSAccessibility.UI {
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
 			_searchFocusId = node.Id; // the staleness check clears results if focus moves off this
+			PressOnArrival(node);
 		}
 
 		// The groups a search opened to land inside them. The next result elsewhere closes them again,

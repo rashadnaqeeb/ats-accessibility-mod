@@ -178,6 +178,7 @@ namespace ATSAccessibility.UI {
 				SearchText = label,
 				StateText = () => selected != null && selected() ? Loc.T("common.state.selected") : null,
 				OnActivate = () => select?.Invoke(),
+				PressOnFocus = () => selected == null || !selected(),
 			};
 		}
 

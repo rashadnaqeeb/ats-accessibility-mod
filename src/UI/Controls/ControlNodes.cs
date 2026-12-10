@@ -58,7 +58,20 @@ namespace ATSAccessibility.UI.Controls {
 				// holds back: the game's words for that, "Locked for now".
 				why = Loc.T(InTutorial() ? "common.press.tutorial_locked" : "common.press.unavailable");
 			}
-			Tts.Speak(why, interrupt: true);
+			Tts.Speak(why, interrupt: !_queued);
+		}
+
+		private static bool _queued;
+
+		/// <summary>Run a press whose refusal must not cut off what was just said: a tab pressed as the
+		/// focus lands on it says why it is locked after its name.</summary>
+		public static void Queued(Action press) {
+			_queued = true;
+			try {
+				press();
+			} finally {
+				_queued = false;
+			}
 		}
 
 		// The game's own test for a tutorial in progress, when its services are up.
@@ -346,6 +359,7 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable Choice(Component button, Func<bool> selected, Func<string> label = null) {
 			var node = Tab(button, selected, label);
 			node.ControlType = ControlTypes.RadioButton;
+			node.PressOnFocus = null; // a choice is made with Enter
 			return node;
 		}
 
