@@ -190,7 +190,7 @@ namespace ATSAccessibility.UI {
 		// How long after the last letter typed (or taken off) Space still types a space into the
 		// search. After that the search is over for Space, which reads the details again; Shift+I
 		// reads them whatever the search.
-		private const float SpaceWindow = 0.3f;
+		private const float SpaceWindow = 0.2f;
 		private float _lastTyped = -100f;
 		private bool SpaceTypes => _search.HasBuffer && UnityEngine.Time.unscaledTime - _lastTyped <= SpaceWindow;
 
