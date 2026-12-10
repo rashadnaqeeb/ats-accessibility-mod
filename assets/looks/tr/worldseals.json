@@ -55,7 +55,7 @@
 				"fog=yes": "Dev, parlak mavi bir rün; kalın, kırık bir halka biçiminde, bulutların üzerinde dik halde havada duruyor."
 			},
 			"Halkanın dış tarafında beş köşe var ve çoğu keskin uçlar halinde dışarı çıkıyor.",
-			"Halka sağda açık; orada iki ucu ince noktalara daralıyor ve neredeyse birbirine değer.",
+			"Halka sağda açık; orada iki ucu ince noktalara daralıyor ve neredeyse birbirine değiyor.",
 			"Ortadaki boşluğun kenarı düzensiz ve mor ışıkla dolu.",
 			"Rün tepede camgöbeği ve en alt noktada mora dönüyor; çevresindeki ışıltı mor.",
 			"Rünün arkasında ince mavi çizgilerden oluşan sihirli bir daire duruyor."
@@ -94,7 +94,7 @@
 				"fog=yes": "Dev, parlak eflatun bir rün; iki boynuzlu, kalın bir kemer biçiminde, bulutların üzerinde dik halde havada duruyor."
 			},
 			"Boynuzlar keskin ve dosdoğru yukarı bakıyor; kemerin her yanından bir tane çıkıyor ve soldaki daha uzun.",
-			"Kemerin sol ayağı uzun ve geniş, sivri bir tabanı var. Sağ ayak kısa ve sivriye daralıyor.",
+			"Kemerin sol ayağı uzun; geniş, sivri bir tabanı var. Sağ ayak kısa ve sivriye daralıyor.",
 			"Kemerin altındaki boşlukta, ayrı bir kıvrım havada duruyor; üstte ince, altta kalın ve yuvarlak.",
 			"Rünün kenarları boyunca ikinci, daha soluk bir çizgi var; çevresindeki ışıltı koyu mavimsi mor.",
 			"Rünün arkasında ince mor çizgilerden oluşan sihirli bir daire duruyor."
@@ -152,7 +152,7 @@
 				"fog=yes": "Dev, parlak beyaz bir rün; kapı geçidi biçiminde, bulutların üzerinde dik halde havada duruyor."
 			},
 			"İki uzun ayağı var; her biri altta keskin bir uca daralıyor.",
-			"Kalın bir kiriş onları tepede birleştirir ve ortada biraz çöküyor.",
+			"Kalın bir kiriş onları tepede birleştiriyor ve ortada biraz çöküyor.",
 			"Kirişin uçları ayakların ötesine uzanıyor ve yukarı dönüp boynuzlara dönüşüyor; sağdaki soldakinden daha yüksek ve daha kalın.",
 			"Rünün kenarları soluk mavi ve çevresini mavimsi yeşil bir ışıltı sarıyor.",
 			"Rünün arkasında ince gri-beyaz çizgilerden oluşan sihirli bir daire duruyor."

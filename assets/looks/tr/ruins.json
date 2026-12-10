@@ -59,7 +59,7 @@
 			"Yuvarlak çatılı küçük bir kulübe var; çatı sırtının uçlarından yukarı çıkıp kıvrılan iki kalın, kavisli ahşap kiriş var.",
 			"Çatının üst kısmı açık renkli oyma taştan, yanları ise parlak yeşil, yaprak biçimli padavralardan yapılmış.",
 			"Çatının her iki ucundaki kavisin altında, parlak mavi ovaller işlenmiş koyu renkli budaklı ahşap var.",
-			"Eğri ağaç gövdeleri çatının kenarını baştan sona çevresinde taşıyor.",
+			"Eğri ağaç gövdeleri çatının kenarını çepeçevre taşıyor.",
 			"Aralarındaki duvarlar oyma ve gri-yeşil; arkada iki mavi cam pencereden biri eğri asılı duruyor.",
 			"Sağ ön köşe açık bir sundurma; orada eğik taş basamaklar koyu renkli, dar bir kapıya çıkıyor.",
 			"Basamakların dibinde boş bir tekne duruyor.",
@@ -114,7 +114,7 @@
 	"Haunted Ruined Herb Garden": {
 		"text": [
 			"Alçak ve geniş, ahşap bir barınak var; kalın direklerin üzerinde bütün bir çatı var, duvarlar ise neredeyse hiç yok.",
-			"Pürüzlü turuncu kabuklu kocaman bir tomruk çatının sırtını oluşturuyor; tomrukten iki yana yıpranmış, yosunlu padavralar aşağı iniyor.",
+			"Pürüzlü turuncu kabuklu kocaman bir tomruk çatının sırtını oluşturuyor; tomruktan iki yana yıpranmış, yosunlu padavralar aşağı iniyor.",
 			"Ön tarafta, çatının tepesinin altında, eğri asılı, oyma bir ahşap hayvan başı duruyor; uzun kulakları ve kaşlarını çatmış, kurt benzeri bir yüzü var.",
 			"Başın solunda, üzerinde sarı bir baklava deseni olan yeşil bir gölgelik aşağı inmiş ve yere doğru eğimli duruyor; altında küçük bir ahşap bank var.",
 			"Bankın çevresinde boş mavi bir tencere, beyaz çuvallar, gevşek bir direk ve kavisli bir orak yatıyor.",
@@ -342,7 +342,7 @@
 		"text": [
 			"Düz, kalaslardan bir çatısı olan alçak bir taş kulübe var; arka sağ köşesinde, üstünde büyük bir tuğla fırın bulunan kısa, yuvarlak bir kuleye bitişik.",
 			"Kule kulübeden daha yüksek değil ve kahverengi direkler arasında beyaz taştan yapılmış.",
-			"Fırın, mavimsi gri tuğlalardan bir kubbe ve turuncu kil başlıklı yüksek bir taş bacası var.",
+			"Fırın mavimsi gri tuğlalardan bir kubbe; turuncu kil başlıklı yüksek bir taş bacası var.",
 			"Fırının açıklığı kulübenin çatısına bakıyor ve yuvarlak bir metal levhayla kapalı, önündeki çıkıntıda kor gibi kırmızı bir parıltı var.",
 			"Kulübenin çatısında, kırmızı vana çarklı kalın mavi bir boru kalaslardan yükseliyor, sağa doğru bükülüyor ve havada bitiyor.",
 			"Kırmızı ön kapının üzerinde çizgili bir kumaş gölgelik bir yana kaymış.",
@@ -364,7 +364,7 @@
 		"text": [
 			"Koyu taştan, küçük, açık bir salon var; yüksek, dik mavi bir çatının altında kalın sütunlar duruyor.",
 			"Çatı büyük, koyu mavi pullarla kaplı ve her iki ucundaki bakır kenarlar yüksek bir sivri uca doğru yükseliyor.",
-			"Ön ve iki uç sütunların arasında açık, arka ise tek parça, kapalı bir duvar.",
+			"Ön taraf ve iki uç, sütunların arasında açık; arka taraf ise tek parça, kapalı bir duvar.",
 			"İçeride, kalaslardan bir zeminde beyaz çuvallar, bir kasa, ters dönmüş mavi bir tencere ve mantarla kapatılmış büyük bir şişe yatıyor.",
 			"Sol uçta kırmızı bir perde asılı.",
 			"Ön cephe boyunca geniş basamaklar uzanıyor.",
@@ -423,7 +423,7 @@
 			"Düz çatı, korkuluğu kırık kalaslardan bir teras; küçük ev terasın yarısını kaplıyor.",
 			"O evin kırmızı ve grimsi mor padavralardan yapılmış dik bir çatısı var; çatı sırtının her iki ucunda oyma yılan başları var.",
 			"Kapı geçidi ucunda, kısa bir kalas yürüyüş yolu salonun kırmızı kapısına çıkıyor.",
-			"Önünde iki kalın siyah direk farklı açılarla eğik duruyor; aralarında kavisli kırmızı bir panel yan yana sarkıyor.",
+			"Önünde iki kalın siyah direk farklı açılarla eğik duruyor; aralarında kavisli kırmızı bir panel yan dönmüş halde sarkıyor.",
 			"Uzun kırmızı bir bayrak direklerden birinden sarkıyor; bir başkası yerde yatıyor."
 		]
 	},
@@ -434,7 +434,7 @@
 			"Altında sütunlar ve geniş gri kemerler, soluk yeşil taş döşemeli bir zemini çevreliyor.",
 			"Zeminde bir kasa duruyor; yanında yan yatmış büyük yeşil bir tencere var.",
 			"Çukurun çevresinde alçak bir taş korkuluk var.",
-			"Çamurun içinde bir köşesi üstüne eğik duran başka bir kasa, ikinci yeşil bir çömleğin yanında oturuyor.",
+			"Çamurun içinde başka bir kasa, bir köşesinin üstünde eğik halde, ikinci bir yeşil çömleğin yakınında duruyor.",
 			"Onların yukarısında krem, sarı ve yeşil kumaştan bir şerit, eğri ahşap çubuklar üzerinde köşkten dışarı doğru eğik uzanıyor."
 		]
 	},
@@ -532,7 +532,7 @@
 			"Dört kalın kahverengi direk üzerinde, parlak yeşil tahtalardan, düz ve hafifçe eğik bir çatısı var; çatı çizilmiş ve demir kayışlarla bağlanmış.",
 			"Zemin çıplak kalaslar; üzerinde biraz açık renkli odun ile bir kasa var; tek duvar, arkada boydan boya turuncu tahtalar.",
 			"O duvarın dışına, bükülmüş, sivri siyah başlıklı gri bir metal baca yaslanıyor.",
-			"Bacanın dibine yakın bir yerde, kırmızı vana çarklı kırık mavi bir boru parçası, yuvarlak bir demir tencere kapağı ve yan devrilmiş ocak yatıyor.",
+			"Bacanın dibine yakın bir yerde, kırmızı vana çarklı kırık mavi bir boru parçası, yuvarlak bir demir tencere kapağı ve yana devrilmiş ocak yatıyor.",
 			"Kulübenin önünde yerde bir fıçı ile metal bir tencere yatıyor."
 		]
 	},
@@ -553,7 +553,7 @@
 			"Vagonun tamamı bir uca doğru eğilmiş; orada tekerlekler dışarı doğru yaslanıyor.",
 			"Yüksek uçta, tepeden bir demir kanca dışarı çıkıyor; kancadan ağır, koyu renkli bir demir ağırlık sarkıyor.",
 			"Vagonun bir yanında, aralarında sarkmış bir halat olan iki yüksek, eğik direk duruyor.",
-			"Halattan iki balık sarkıyor; turkuaz renkli ve karınları sarı; üçüncüsü tek başına yerde yatıyor.",
+			"Halattan turkuaz renkli, sarı karınlı iki balık sarkıyor; üçüncü bir balık tek başına yerde yatıyor.",
 			"Direklerin dibinde bir kasa, devrilmiş bir tencere, bir kürek, bir zıpkın, küçük, ters dönmüş bir bank ve ahşap saplı büyük bir kanca var."
 		]
 	},
@@ -616,7 +616,7 @@
 		"text": [
 			"İki katlı, kare, taştan bir ev var; üstü düz ve açık; bir köşesinde çatılı küçük bir oda duruyor.",
 			"O odanın kısa sütunlar üzerinde dik bir çatısı var; çatının koyu mavi padavraları yarı yarıya sarımsı yeşil yosunla kaplı; çatı sırtının her iki ucunda birer kare taş blok var.",
-			"Üst kısmın geri kalanı parlak mavi döşenmiş açık bir teras.",
+			"Üst kısmın geri kalanı parlak mavi döşemeli açık bir teras.",
 			"Terasın çevresinde açık renkli taştan bir kenarlık dolaşıyor; dışında parlak turkuaz sudan dar bir kanal var.",
 			"Onun altında, mavi karelerden bir şerit evin çevresini dolaşıyor.",
 			"Zemin katta kalın sütunlar ve içinde düzensiz yeşil yosun sarkan kemerli bir kapı açıklığı var.",
@@ -637,7 +637,7 @@
 	"Ruined Granary": {
 		"text": [
 			"Taş bir temel üzerinde ahşap bir ambar var; sol yarısının üstünde çatı, sağ yarısının üstünde yalnızca çıplak kirişler var.",
-			"Çatı biraz yosunlu mavimsi gri arduvazdan; üstte dik, altta dışarı doğru kıvrılıyor; ağır, kavisli kirişlerin arasında.",
+			"Ağır, kavisli kirişlerin arasındaki çatı biraz yosunlu mavimsi gri arduvazdan; üstte dik, altta ise dışarı doğru kıvrılıyor.",
 			"Sağda, aynı tür kirişler aralarında hiçbir şey olmadan duruyor.",
 			"Çatının altında ambar önde ve arkada açık; kalas zeminde bir fıçı ve bazı yamalı çuvallar yatıyor.",
 			"Sağ yarının duvarları altın kahverengi tahtalardan; zemine yakın yeşil paneller var; ama uç duvarı eksik.",
@@ -709,7 +709,7 @@
 	},
 	"Ruined Herb Garden": {
 		"text": [
-			"Kalın direkler üzerinde ağır, eğimli bir çatısı olan geniş bir ahşap barakası var; ön tarafı açık, duvarlarının yarısı eksik.",
+			"Kalın direkler üzerinde ağır, eğimli bir çatısı olan geniş bir ahşap baraka var; ön tarafı açık, duvarlarının yarısı eksik.",
 			"Turuncu kabuklu dev bir tomruk çatının üst kenarı boyunca uzanıyor; iki yandaki eğimli yüzeyler açık kahverengi padavralardan; aralarında yosun var.",
 			"Kütüğün ön ucunun altında, iki uzun, sivri boynuzlu bir tilki başı oyması asılı; bir yana eğik ve kaşlarını çatmış.",
 			"Başın solunda, üzerinde sarı bir baklava deseni olan parlak yeşil bir gölgelik neredeyse yere kadar sarkıyor; altında ters dönmüş küçük bir bank var.",
@@ -892,7 +892,7 @@
 			"Büyük, yüksek bir masa biçiminde ahşap bir sehpa var; arkasında, gülümseyen bir kurbağa yüzü olan metal bir depo duruyor.",
 			"Sehpa, kalas bir üst yüzeyin çevresinde kalın, açık renkli bir çerçeve; dört ağır direk üzerinde duruyor; ikisi eğik ve çatlak.",
 			"Pirinç halkalı kalın mavi bir boru üst yüzeyden geçerek yükseliyor, kenarın üzerinden bükülüyor ve havada bitiyor.",
-			"Depo, demir destekler üzerinde yan yatan büyük bir silin; mavimsi gri ve paslı.",
+			"Depo, demir destekler üzerinde yan yatan büyük bir silindir; mavimsi gri ve paslı.",
 			"Kurbağa yüzü pirinçten ve deponun ortasını kaplıyor; parlak mavi gözleri ve kocaman, açık bir gülümsemesi var.",
 			"Sehpanın altında ve çevresinde gevşek boru dirsekleri, iki yeşil kavanoz ve fıçılar var; fıçılardan biri parlak mavi su dolu."
 		]
@@ -904,7 +904,7 @@
 			"Daha küçük bir çark altındaki zeminde, iki eğik direğin arasına sıkışmış yatıyor.",
 			"Kulenin üstü düz ve çıplak.",
 			"Uzun, kavisli bir ahşap oluk kulenin sol yanına yaslanıyor; alt ucu kanadın çatısında duruyor.",
-			"Olukun altında, sarı, yeşil ve mavi bir kumaş gölgelik kuleye karşı ezilmiş yatıyor.",
+			"Oluğun altında, sarı, yeşil ve mavi bir kumaş gölgelik kuleye karşı ezilmiş yatıyor.",
 			"İkinci bir gölgelik kanadın önünde, kasaların arasında, kulenin kırmızı kapısına çıkan taş basamakların yanında yerde yatıyor."
 		]
 	},
@@ -997,7 +997,7 @@
 		"text": [
 			"Döşeli bir platformun sağ yanında dar, taştan bir kule var; solda büyük bir makinenin kırık parçaları yatıyor.",
 			"Kulenin, yer yer yosunlu parlak mavi padavralardan yuvarlak, küçük bir çatısı ve çatının alt kenarında parlak mavi sudan bir oluk var.",
-			"Olukun altında, üst katın bir kısmı açık; köşe sütunlarının arasında çıplak döşeme var.",
+			"Oluğun altında, üst katın bir kısmı açık; köşe sütunlarının arasında çıplak döşeme var.",
 			"Altta, kısa merdivenler içinde koyu yeşil yosun sarkan kemerli bir kapı açıklığına çıkıyor.",
 			"Kulenin yanında büyük bir ahşap su çarkı, kırık taş işçiliğinden bir bloğun üzerinde eğik yatıyor.",
 			"Çarkın önünde kocaman mavi bir metal çekiç başı aşağıda zeminde duruyor; pirinç ve mavi metalden dişli bir çark da merdivenlere yaslanıyor."
@@ -1092,7 +1092,7 @@
 			"Ön cephe sarı kalaslardan düz bir duvar, ortasında koyu kırmızı bir kapı ve önünde küçük bir kalas basamak var.",
 			"Solda bir boru çatıdan ön duvara doğru kavis çiziyor, bir başkası ise alçaktan çıkıp zemin boyunca dümdüz öne bakıyor.",
 			"Sağda üçüncü bir boru çatıdan çıkıyor, kulübeden uzağa bükülüyor ve havada bitiyor.",
-			"Kısa bir ahşap merdiven, bir kasa, devrilmiş fıçılar, yeşil bir kavanoz ve parlak mavi su dolu, dik duran bir fıçının yakınında, basamağın önünde kırık yatıyor."
+			"Basamağın önünde, bir kasanın, devrilmiş fıçıların, yeşil bir kavanozun ve parlak mavi su dolu, dik duran bir fıçının yakınında, kısa bir ahşap merdiven kırık halde yatıyor."
 		]
 	},
 	"Ruined Tinkerer": {
@@ -1160,7 +1160,7 @@
 	"Ruined Woodcutters Camp": {
 		"text": [
 			"Yuvarlak çatılı, bir yana eğilmiş bir kereste vagon var; bir tekerleği eksik ve çatısının yarısı yok.",
-			"Çatı, kemerli mavi demir halkalardan bir sıra, aralarında yalnızca birkaç kırmızı tahta parçası var ve içeride kalın tomruklar yığılmış.",
+			"Çatı, kemerli mavi demir halkalardan bir sıra; aralarında yalnızca birkaç kırmızı tahta parçası var ve içeride kalın tomruklar yığılmış.",
 			"Uçları kabaca sivriltilmiş bütün huş ağacı gövdeleri iki yan boyunca kayışlarla bağlanmış.",
 			"Ön uç, kalas rampalı açık bir kemer.",
 			"Kemerin üstünde kocaman bir balta eğik yatıyor ve yanında yarılmış odun demeti eğri asılı duruyor.",

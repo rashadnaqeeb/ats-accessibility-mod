@@ -116,7 +116,7 @@
 			"Üç ahşap fıçı birbirine yakın duruyor; yanlarında iki yeşil kil çömlek var.",
 			"Fıçılar koyu kırmızımsı kahverengi, her birinin etrafında iki kalın mavi çember var; kapakları altın rengi ahşap ve kenarın biraz altına oturuyor.",
 			"Çömlekler fıçıların yaklaşık yarısı kadar yüksek.",
-			"Boşlar ve hafif çatlaklar; geniş kenarları ve ortalarında bir şerit halinde petrol yeşili kareler var."
+			"Boş ve hafifçe çatlamış durumdalar; geniş kenarları ve ortalarında bir şerit halinde petrol yeşili kareler var."
 		]
 	},
 	"Bat Fence": {
@@ -169,7 +169,7 @@
 			"Küçük, kare bir bahçe tarhında, mavi bir kayanın tepesinden çıkan, çıplak, siyah-kahverengi bir ağaç.",
 			"Ağacın kalın ve eğri tek bir gövdesi var; etrafında, yaprağı olmayan daha ince dallar, yüksekliğinin yaklaşık yarısına kadar yukarı kıvrılıyor.",
 			"Kaya topaklı; tepesinde iki küt kaya ucu var, çatlaklarında sarı-yeşil yosun görünüyor.",
-			"Kayanın dibinde gri, dikenli sapları birbirine dolanmış yatıyor.",
+			"Kayanın dibinde gri, dikenli saplar birbirine dolanmış yatıyor.",
 			"Tarh, paslı mavi-gri metal bir çerçevenin içinde kahverengi toprak."
 		]
 	},
@@ -456,7 +456,7 @@
 	"Pipe": {
 		"text": [
 			"Kısa, düz, çok kalın bir metal boru; iki tomruk onu yerden yukarıda tutuyor.",
-			"Metal mavi ve paslı lekeli; her ucun yakınına sivri bir plaka perçinlenmiş.",
+			"Metal mavi ve pas lekeli; her ucun yakınına sivri bir plaka perçinlenmiş.",
 			"Her ucunda, kabartmalarla ve birbirine geçen plakalarla kaplı geniş bir pirinç yaka var; yuvarlak, siyah bir açıklığın çevresinde soluk, çizik bir çelik halka bulunuyor.",
 			"İki pürüzlü tomruk V biçimi oluşturuyor, altta birbirine yakın; boru ikisinin arasında duruyor."
 		]
@@ -473,7 +473,7 @@
 	"Pipe Elbow": {
 		"text": [
 			"Bir köşeyi dönen, kısa, kalın bir metal boru; iki tomruk onu yerden yukarıda tutuyor.",
-			"Metal koyu mavi ve paslı lekeli; her ucun yakınında perçinli bir plaka var.",
+			"Metal koyu mavi ve pas lekeli; her ucun yakınında perçinli bir plaka var.",
 			"Her ucunda, kabartmalarla ve birbirine geçen plakalarla kaplı geniş bir pirinç yaka var; koyu, yuvarlak bir açıklığın çevresinde soluk mavi bir çelik halka bulunuyor.",
 			"İki pürüzlü tomruk V biçimi oluşturuyor, altta birbirine yakın; boru ikisinin arasında duruyor."
 		]
@@ -607,10 +607,10 @@
 	},
 	"Tomb": {
 		"text": [
-			"Koyu taştan, küçük, kare bir mezar; yüksek, sivri, mavi bir çatısı ve bakır kuleciklerinden var.",
+			"Koyu taştan, küçük, kare bir mezar; yüksek, sivri, mavi bir çatısı ve bakır kulecikleri var.",
 			"Çatı büyük, yuvarlak pullarla kaplı; tepesinde uzun bir bakır kulecik duruyor.",
 			"Dört daha kısa, dikenlerle çevrili kulecik, duvarların köşelerinde çatının çevresinde duruyor.",
-			"Ön iki kuleciğin arasında, boynuzlu, sivri burunlu ve yarasa kanatları açık gri taştan bir canavar, duvarın üzerinde çömelmiş.",
+			"Ön iki kuleciğin arasında, boynuzlu, sivri burunlu, yarasa kanatlarını açmış, gri taştan bir canavar, duvarın üzerinde çömelmiş.",
 			"Her duvarın ortasında, sivri, bakır-kahverengi bir kemerin içinde kapalı bir taş kapı var.",
 			"Ön ve arka kapıların iki yanında uzun, parlak kırmızı flamalar asılı.",
 			"Koyu taştan kare basamaklar her yandan yere iniyor."
@@ -652,7 +652,7 @@
 				"storm=no": "Ağır, eklemli pirinç iskeletler kumaşın dışında aşağı katlanmış; kumaş altta mor pililer halinde kabarıyor.",
 				"storm=yes": "Ağır, eklemli pirinç iskeletler kumaşın dışında tepeden aşağı iniyor; ince, kancalı uçları sivri kenarın ötesine uzanıyor."
 			},
-			"Kumaşın altında kısa bir pirinç sırık altlığın içine iniyor; altlık, tepesinde pirinç bir yaka ve dibinde pirinç bir kenarı olan, koyu mavi, pürüzsüz bir silin."
+			"Kumaşın altında kısa bir pirinç sırık altlığın içine iniyor; altlık, tepesinde pirinç bir yaka ve dibinde pirinç bir kenarı olan, koyu mavi, pürüzsüz bir silindir."
 		]
 	},
 	"Wall": {

@@ -104,7 +104,7 @@
 			"Tek bir çok büyük altın renkli bitki: tek bir noktadan büyüyen, kalın bir dev yaprak öbeği.",
 			"Yapraklar geniş ve serttir; kenarlarında derin, sivri dişler vardır ve uçların çoğu kancalar halinde kıvrılır.",
 			"En uzunları ortada dik durur.",
-			"Geri kalanlar katmanlar halinde dışa doğru eğilir; en altta etraftaki küçük, buruşuk yapraklara kadar iner.",
+			"Geri kalanlar katmanlar halinde dışa doğru eğilir; dibin çevresindeki küçük, buruşuk yapraklara kadar alçalırlar.",
 			"Soluk, sıcak bir altın renktedirler ve öbeğin içinde turuncumsu kahverengiye döner.",
 			"Bitki, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun ortasında büyür."
 		]
@@ -318,7 +318,7 @@
 			"Çerçeve kalın, aşınmış altındır ve her üst köşesinde bir çentik vardır.",
 			"Çerçevenin içinde kalkan parlak turkuazdır ve koyu, kıvrımlı çatlakları vardır.",
 			"Ortasından altın renkli bir canavar başı çıkar; ağır, kızgın kaşları, parlak mavi gözleri ve dümdüz aşağı bakan uzun, dar bir burnu vardır.",
-			"Kalkanın öbür yüzünde de aynı bir baş vardır.",
+			"Kalkanın öbür yüzünde de tıpatıp aynı bir baş vardır.",
 			"Alttaki platform altı köşelidir, basamaklıdır ve mavimsi yeşil taştandır."
 		]
 	},
@@ -357,7 +357,7 @@
 	"Modifier_TraderAttack": {
 		"text": [
 			"İki bölümlü küçük bir taş kale: geniş, alçak bir blok ve onun çatısında daha küçük, kare bir kule.",
-			"Her iki bölümün üst kenarında kare taş bloklardan siperler çevreyi sarar.",
+			"Her iki bölümün üst kenarını kare taş bloklardan siperler çevreler.",
 			"Kule çatının bir ucuna doğru durur ve üstünde kahverengi kalaslardan bir zemin vardır.",
 			"Duvarlar açık mavimsi gridir, üzerlerinde küçük koyu delikler vardır ve zemine yakın yerlerde yeşil ve sarı lekelidir.",
 			"Alt bölümün her köşesini, yanları eğimli kalın bir koyu taş blok destekler.",

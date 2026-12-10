@@ -73,9 +73,9 @@
 	},
 	"Bankrupt Trader": {
 		"text": [
-			"Yağmurlu bir ormanda, başlıklı bir tüccar; kamburu çıkmış, elleri kavuşturulmuş halde duruyor, size dönük ve geniş, sinsi bir gülümsemeyle gülüyor.",
+			"Yağmurlu bir ormanda, başlıklı bir tüccar; kamburu çıkmış, elleri kavuşturulmuş halde duruyor, size dönük ve geniş, sinsi bir biçimde gülümsüyor.",
 			"Başlık yeşil; içindeki yüz soluk yeşil ve derin kırışık, uzun burnu ağzının üzerine doğru kancalanıyor.",
-			"Yuvarlak, koyu çerçeveli gözlükler gözleri gizler ve camlar altın renginde parlıyor.",
+			"Yuvarlak, koyu çerçeveli gözlükler gözleri gizliyor ve camlar altın renginde parlıyor.",
 			"Tüccar koyu, dikişli deri bir kaban giyiyor; kolları yeşil; üzerinde, kendi başlığı olan ince, saydam bir yağmur pelerini var.",
 			"Kahverengi deri eldivenli eller, belin hizasında birbirinin üzerinde duruyor.",
 			"Çevrede uzun ağaç gövdeleri duruyor ve soğuk, mavimsi yeşil yağmurun içinde silikleşiyor."
@@ -110,7 +110,7 @@
 			"Tartışıyor; eldivenli bir elini avuç içi yukarı bakacak şekilde uzatmış.",
 			"Otomat sağda, kunduzun arkasında, eklemli metal bacaklar üzerinde ve çok daha uzun boylu.",
 			"Küçük başında yuvarlak, parlayan yeşil gözler ve üst ağzı açık, yukarı doğru genişleyen uzun bir metal şapka var.",
-			"Şapka yağmur suyuyla dolu; su kenarından taşar ve makinenin açık göğsünden aşağı akıyor.",
+			"Şapka yağmur suyuyla dolu; su kenarından taşıyor ve makinenin açık göğsünden aşağı akıyor.",
 			"Gövde, ezik, paslı bir zırh; sağ omuz bir şövalye miğferi biçiminde ve üzerinde bir sıra yuva var.",
 			"Ufuk boyunca, gökyüzünün ince bir şeridi soluk sarı parlıyor."
 		]
@@ -162,8 +162,8 @@
 			"Fırtınaya karşı eğilmiş, başlıklı yaşlı bir kunduz; bir yumruğu başının çok üzerinde, koyu renkli bir asayı kavrıyor.",
 			"Geniş ve güçlü, belden yukarısı görünüyor; geriye doğru bükülen sivri başlıklı mavi bir pelerin giyiyor.",
 			"Başlığın altında yuvarlak, mavi bir burun ve çizgili yanaklar görünüyor; gözlerinden biri boş, beyaz parlıyor, diğeri gölgede.",
-			"Kalın, beyaz bıyığı ve çok uzun sakalı vücudunun üzerinden aşağı savrulur ve resmin alt köşesine ulaşıyor.",
-			"Kaldırdığı kolunun kolu geri kaymış; kalın, tüylü, kırmızımsı kahverengi bir ön kol görünüyor; öbür kolu arkasında alçakta uzanıyor.",
+			"Kalın, beyaz bıyığı ve çok uzun sakalı vücudunun üzerinden aşağı savruluyor ve resmin alt köşesine ulaşıyor.",
+			"Kaldırdığı kolundaki yen geri kaymış; kalın, tüylü, kırmızımsı kahverengi bir ön kol görünüyor; öbür kolu arkasında alçakta uzanıyor.",
 			"Bütün sahne eğik; ışık ve yağmur soğuk, koyu mavi ve soluk yeşil tonlarda sahneyi çapraz geçiyor; hava sert ve kararlı."
 		]
 	},
@@ -182,7 +182,7 @@
 		"text": [
 			"Yağmurda üç asık suratlı yolcu; koyu gri-yeşil ve krem renginde kaba fırça darbeleriyle boyanmış.",
 			"Ortadaki çok daha uzundur; iki dar siyah göz yarığı ve ortasında keskin bir sırt olan soluk, sivri bir maskesi vardır.",
-			"Koyu başlığı uzun, ince bir uca yükselir; ağır bir pelerin açık halde katmanlı omuz zırhının, düğmeli bir tunik ve geniş bir kemerin üzerinden sarkar.",
+			"Koyu başlığı uzun, ince bir uca yükselir; ağır bir pelerin açık halde katmanlı omuz zırhının, düğmeli bir tuniğin ve geniş bir kemerin üzerinden sarkar.",
 			"Koyu eldivenli bir elini, parmakları kıvrık halde, bir şeyi vurgularken kaldırmıştır.",
 			"Solda, tepesinde soluk renkli bir bohça olan çok geniş, yuvarlak bir şapka takan bir kertenkele durur ve yana bakar.",
 			"Sağda, daha küçük ve daha alçakta, uzun beyaz bıyıklı, başlıklı yaşlı bir kunduz kaşlarının altından hiddetle bakar.",
@@ -193,7 +193,7 @@
 		"text": [
 			"Ahşap baston değneğini başının üzerinde yüksekçe kaldırmış, öfkeyle ileri atılan yaşlı bir adam.",
 			"İnsan ve kel; kalın beyaz kaşları ve ters ters bakan mavi gözleri var; ağzı bağırırken ardına kadar açık.",
-			"Uzun beyaz sakalı bir yana savrulur ve bir kıvrımla bitiyor.",
+			"Uzun beyaz sakalı bir yana savruluyor ve bir kıvrımla bitiyor.",
 			"İçi turuncu astarlı, çok geniş ve bol kollu, parlak yeşil, başlıklı bir cübbe giyiyor; boştaki eli parmakları açık halde önüne uzatılmış.",
 			"Değnek kalın ve kahverengi; büyük, kancalı bir sapı var.",
 			"Arkasında, koyu mavi, beyaz bulutlu ve ince, eğik yağmurlu bir gökyüzünün altında, iki köknar ağacı olan sarımsı yeşil bir çayıra güneş ışığı düşüyor.",
@@ -237,10 +237,10 @@
 		"text": [
 			"Soluk ve fırtınalı bir gökyüzüne karşı, kocaman, bükülmüş yaşlı bir ağaçtan sarkan boş bir ilmik.",
 			"Gövde solda durur ve sağa doğru açık bir C harfi biçiminde kıvrılır; mavi-gri kabuğu derin oluklu ve bükülmüştür.",
-			"Dalları sahnenin üst kısmının tamamına yayılır ve ölü kahverengi yapraklarla yoğundur.",
+			"Dalları sahnenin üst kısmının tamamına yayılır ve sık, ölü kahverengi yapraklarla kaplıdır.",
 			"Uzun, çıplak bir daldan tek bir koyu ip sarkar; ucu bir ilmik olarak bağlıdır, dosdoğru durur ve içinde kimse yoktur.",
 			"Aşağıda, kalın kökler yerden yukarı kemer yapar; üzerlerinde karışık kahverengi çalılık vardır.",
-			"İlmiğin arkasındaki parlak beyaz bulut onu net biçimde öne çıkarır; geri kalan her şey sessiz ve çıplaktır."
+			"İlmiğin arkasındaki parlak beyaz bulut onu net biçimde öne çıkarır; geri kalan her şey sessiz ve kasvetlidir."
 		]
 	},
 	"Loremaster": {
@@ -251,7 +251,7 @@
 			"Solda, yeşil bir vadinin karşısında ejderha yatıyor; bir tepe büyüklüğünde; gövdesi başının üzerinden, çatlak, yosunlu taş bloklardan oluşan yüksek bir kemer halinde kıvrılıyor.",
 			"Eğilmiş başının üstünde uzun dikenler, sivri, gagalı bir burnu, her iki yanında kıvrık birer uzun diş ve okuyucuya dönük soluk, yuvarlak bir gözü var.",
 			"İkisinin arasındaki çimenlerin üzerine sarı bir güneş ışığı lekesi düşüyor.",
-			"Yukarıda beyaz bulutlar aralanır ve parlak mavi gökyüzü görünüyor; sahne sessiz ve huzurlu."
+			"Yukarıda beyaz bulutlar aralanıyor ve parlak mavi gökyüzü görünüyor; sahne sessiz ve huzurlu."
 		]
 	},
 	"Mosquito Nest": {
@@ -271,7 +271,7 @@
 			"Derileri ıslak ve tüysüzdür; sarımsı yeşil ve deniz mavisi-yeşili tonlardadır; dışarı fırlamış pembe-kırmızı gözleri, geniş ve düz başlarında birbirinden uzak durur.",
 			"Sol altta duran en yakın olanın derisi kırışık ve sarımsı yeşildir; geniş, aşağı dönük ağzı açıktır ve birkaç kısa, kör diş görünür.",
 			"Onun üstündeki bir diğeri kalın boynunu uzatır ve uzun bir sıra küçük, keskin diş gösterir.",
-			"Sağdaki üçüncünün göğsü iri yapılıdır ve ağzını somurtkan bir çatık ifadeyle kapalı tutar.",
+			"Sağdaki üçüncünün göğsü iri yapılıdır ve ağzını somurtkan bir ifadeyle kapalı tutar.",
 			"Bakışları boştur.",
 			"Soluk yağmur çizgileri, köknar ağaçlarının koyu uçlarının üstünde, kasvetli yeşil bir gökyüzünü geçer."
 		]
@@ -311,9 +311,9 @@
 	"Stormbird Egg": {
 		"text": [
 			"Dallardan yapılmış kaba bir yuvanın içinde dik duran dev bir yumurta; yıldırım ona çarpıyor.",
-			"Kabuk kenarlarda koyu ve taş gibi, ama ortası koyu, berrak mavi bir parlıyor.",
+			"Kabuk kenarlarda koyu ve taş gibi, ama ortası koyu, berrak bir mavi parlıyor.",
 			"Tabanın çevresi yuvarlak, taş gibi plakalarla kaplı.",
-			"Sağ üstten tırtıklı, beyaz bir yıldırım iniyor ve bir ışık patlamasıyla yumurtanın yan tarafına çarpıyor; daha ince bir tanesi sol yana değer ve küçük bir kıvılcım kabuğun ön yüzünde zikzak çiziyor.",
+			"Sağ üstten tırtıklı, beyaz bir yıldırım iniyor ve bir ışık patlamasıyla yumurtanın yan tarafına çarpıyor; daha ince bir tanesi sol yana değiyor ve küçük bir kıvılcım kabuğun ön yüzünde zikzak çiziyor.",
 			"Yuva, kalın, çıplak, kırık dalların karmakarışık yığını; aralarında birkaç büyük, gri-kahverengi yaprak sıkışmış.",
 			"Arkasında gökyüzü, tepede mavi-griden ufka yakın yerde soluk, mat yeşile soluyor; hava gergin."
 		]

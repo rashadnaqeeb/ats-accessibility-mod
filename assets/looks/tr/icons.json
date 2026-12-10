@@ -185,7 +185,7 @@
 	},
 	"BlueLootBox_17_b": {
 		"text": [
-			"Dar, keskin çelik bir bıçağı sağ üste bakan küçük bir bıçak.",
+			"Dar, keskin çelik namlusu sağ üste bakan küçük bir bıçak.",
 			"Kalın sapının çevresine kızıl-kahverengi deri sarılı; sapın ucunda yuvarlak bir metal başlık var.",
 			"Arka plan koyu yeşil."
 		]
@@ -237,7 +237,7 @@
 			"Koyu renkli, ahşap bir ev; dik, düzensiz çatısı kırmızı ve kahverengi padavralarla kaplı.",
 			"Çatının üzerinde kaba tomruklar yatıyor; birkaçı ortaya yakın bir noktada çaprazlanıyor.",
 			"Çatı sırtından ve evin iki ucundan uzun, soluk renkli, kavisli dikenler dışarı çıkıyor.",
-			"Kısa ahşap basamaklar öne çıkıyor."
+			"Kısa ahşap basamaklar ön tarafa çıkıyor."
 		]
 	},
 	"ForestIcons_100_b": {
@@ -260,7 +260,7 @@
 		"text": [
 			"Siyah arka plan üzerinde yeşil yapraklardan bir çelenk; önünde büyük, beyaz bir çiçek var.",
 			"Çiçeğin soluk sarı ve turuncu bir merkezi ve çevresinde çok sayıda dar, sivri taç yaprağı var.",
-			"Çelenğin iki yanında birkaç minik beyaz çiçek açıyor."
+			"Çelengin iki yanında birkaç minik beyaz çiçek açıyor."
 		]
 	},
 	"ForestIcons_32_b": {
@@ -470,7 +470,7 @@
 			"Gri bir taş bloğu oyan, yeşil tenli bir el.",
 			"El, metal bir keski tutuyor ve ucundan beyaz kırıntılar uçuşuyor.",
 			"Keskinin hemen üstünde, resmin üst kısmında ahşap bir tokmak duruyor.",
-			"Bloğun üst kısmında oyulmuş bir bordür, yan yüzünde ise köşeli harfler kazınmış.",
+			"Bloğun üst kısmında oyma bir bordür var, yan yüzüne ise köşeli harfler kazınmış.",
 			"Kolda altın kenarlı, koyu mavi-yeşil bir yen var."
 		]
 	},
@@ -545,7 +545,7 @@
 	"Icon_Cornerstone_ZhorgsIngredient": {
 		"text": [
 			"Düz, ahşap kapaklı yuvarlak, yeşil bir kavanozun üst kısmı; yakından görünüyor.",
-			"Krem rengi bir kâğıt şeridi kapağın üzerine ve kavanozun üstüne yapıştırılarak mühürlüyor.",
+			"Krem rengi bir kâğıt şeridi kapağın üzerinden kavanoza yapıştırılmış ve onu mühürlüyor.",
 			"Şeridin üzerine garip kırmızı harfler ve kırmızı bir çizgi boyanmış.",
 			"Şeridin altında, kavanozun çevresinden soluk yeşil, çatlak lekelerden oluşan bir bant geçiyor."
 		]
@@ -632,7 +632,7 @@
 		"text": [
 			"El sıkışan iki kişi; yalnızca elleri ve bilekleri görünüyor.",
 			"İki elin de teni açık renk.",
-			"Soldaki kişinin yeni pembe, sağdakinin yeni sarı kenarlı yeşil.",
+			"Soldaki kişinin kolunda pembe, sağdakinin kolunda sarı kenarlı yeşil bir yen var.",
 			"Arka plan koyu yeşil ve kahverengi."
 		]
 	},
@@ -817,7 +817,7 @@
 	},
 	"ScrollsAndBooks_23": {
 		"text": [
-			"Kalın krem bir rengi kâğıt destesi; bir köşesi izleyene bakıyor.",
+			"Kalın, krem rengi bir kâğıt destesi; bir köşesi izleyene bakıyor.",
 			"Üstteki yaprağı koyu el yazısı kaplıyor.",
 			"Üstteki yaprakta, ön köşeye yakın, yuvarlak, turuncu-kırmızı bir mühür var ve ondan kısa bir şerit kenardan aşağı sarkıyor."
 		]
@@ -1467,7 +1467,7 @@
 	"book_05_b": {
 		"text": [
 			"Yassı yatan, kalın, parlak yeşil bir kitap.",
-			"Ortasına geniş krem bir rengi kâğıt bant sarılı ve üzerinde bir spiral çizilmiş.",
+			"Ortasına geniş, krem rengi bir kâğıt bant sarılı ve üzerine bir spiral çizilmiş.",
 			"Sayfalar kalın ve düzensiz.",
 			"Açık mavi bir ışıltı kitabı çiziyor."
 		]
@@ -1556,7 +1556,7 @@
 	},
 	"en_craft_62": {
 		"text": [
-			"Yuvarlak, koyu kahverengi, demir bir büyük fırın.",
+			"Demirden, yuvarlak, koyu kahverengi bir büyük fırın.",
 			"İçinde, kalın metal çubuklu kare bir açıklığın arkasında turuncu ateş yanıyor.",
 			"Üstünde ibreli küçük bir kadran ve kısa bir metal baca duruyor."
 		]
@@ -1662,8 +1662,8 @@
 	"folder_b": {
 		"text": [
 			"Üst ve altında altın şeritler olan, yassı, koyu kahverengi, deri bir dosya.",
-			"Büyük, altın bir kapak sağ taraftan üzerine uzanıyor.",
-			"Kapağın kavisli, kancalı uçları ve içinde sivri, eşkenar dörtgen biçiminde bir çivisi olan bir halkası var.",
+			"Büyük, altın bir toka sağ taraftan üzerine uzanıyor.",
+			"Tokanın kavisli, kancalı uçları ve içinde sivri, eşkenar dörtgen biçiminde bir çivisi olan bir halkası var.",
 			"Arka plan koyu mavi."
 		]
 	},

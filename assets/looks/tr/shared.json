@@ -13,8 +13,8 @@
 			{
 				"cysts=one&storm=no": "Binanın üzerinde, parlak yeşil yapraklardan bir halkanın içinde duran, kapalı, gri-mavi bir tomurcuk büyüyor.",
 				"cysts=many&storm=no": "Binanın üzerinde, her biri parlak yeşil yapraklardan bir halkanın içinde duran, kapalı, gri-mavi tomurcuklar büyüyor.",
-				"cysts=one&storm=yes": "Binanın üzerinde dev, açık bir çiçek büyüyor; çiçeğin yaprakları soluk mor, uçları koyu mavi ve kırmızı ile turkuaz lekeler taşıyor.",
-				"cysts=many&storm=yes": "Binanın üzerinde dev, açık çiçekler büyüyor; çiçeklerin yaprakları soluk mor, uçları koyu mavi ve kırmızı ile turkuaz lekeler taşıyor."
+				"cysts=one&storm=yes": "Binanın üzerinde dev, açık bir çiçek büyüyor; çiçeğin yaprakları soluk mor, uçları koyu mavi ve üzerlerinde kırmızı ile turkuaz lekeler var.",
+				"cysts=many&storm=yes": "Binanın üzerinde dev, açık çiçekler büyüyor; çiçeklerin yaprakları soluk mor, uçları koyu mavi ve üzerlerinde kırmızı ile turkuaz lekeler var."
 			}
 		]
 	},
@@ -50,7 +50,7 @@
 				"biome=Wasteland&season=Storm": "Kalın, mat koyu kahverengi, hafif devetüyü-mor tonlu bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor.",
 				"biome=The Marshlands&season=Drizzle": "Soluk mavi-gri ipliklerden oluşan bir ağ, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor. Ağın altında zemin koyu, neredeyse siyah bir mavi ve boşluklardan pas turuncusu görünüyor.",
 				"biome=The Marshlands&season=Clearance": "Soluk renkli ipliklerden oluşan bir ağ, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor. Ağın altında zemin çivit mavisi ve boşluklardan soluk bir pas turuncusu görünüyor.",
-				"biome=The Marshlands&season=Storm": "Soluk mavi-gri ipliklerden oluşan bir ağ, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor. Ağın altında zemin koyu laciver ve boşluklardan yalnızca biraz pas turuncusu görünüyor.",
+				"biome=The Marshlands&season=Storm": "Soluk mavi-gri ipliklerden oluşan bir ağ, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor. Ağın altında zemin koyu lacivert ve boşluklardan yalnızca biraz pas turuncusu görünüyor.",
 				"biome=other": "Kalın bir sis, açıklığın tamamını kaplıyor ve kenarlardaki ağaçlara kadar uzanıyor."
 			},
 			{

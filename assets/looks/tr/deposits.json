@@ -3,14 +3,14 @@
 		"text": [
 			"Tek bir dev buğday sapı; sap ağaç gövdesi kadar kalın ve ucundan tek bir kocaman tane sarkıyor.",
 			"Sap burgulu ve oluklu; altı koyu mavi-yeşil, sonra kahverengi, sonra soluk saman sarısı; bir yanında aşağı doğru inen parlayan bir kehribar çizgisi var.",
-			"Sap yukarıya doğru incelir ve kanca gibi öne doğru bükülüyor.",
+			"Sap yukarıya doğru inceliyor ve kanca gibi öne doğru bükülüyor.",
 			"Tane pürüzsüz ve yumurta biçiminde; üstü kahverengi, altı altın sarısı; tanenin üst yarısının çevresinde saman renginde, düzensiz yapraklar sarkıyor.",
-			"Sapın altında, çevresinde bu tırtıklı yapraklardan daha fazlası sık sık bitiyor; yapraklar sarı ve kahverengi."
+			"Sapın dibinin çevresinde bu tırtıklı yapraklardan daha fazlası sık bir şekilde bitiyor; yapraklar sarı ve kahverengi."
 		]
 	},
 	"Marsh Infinite Node Meat 1": {
 		"text": [
-			"Ölü bir deniz canavarı; balina biçiminde ve bir sümük birikintisinin içinde kavisli bir kavis çizerek yatıyor.",
+			"Ölü bir deniz canavarı; balina biçiminde ve bir sümük birikintisinin içinde bir kavis çizerek yatıyor.",
 			"Derisi koyu mavi-yeşil; sırtı boyunca pürüzsüz ve parlak, başının çevresi ise derin kırışık.",
 			"Baş künt; tam ön tarafta, kalın bir göz kapağının altında kocaman, bulanık beyaz ve kanlanmış bir göz var.",
 			"Gözün altında ağız sonuna kadar açık duruyor; içinde kısa, sivri, sararmış dişler var.",
@@ -23,7 +23,7 @@
 			"Eğri bir sap üzerinde dev gri bir mantar; şapkasının üstünde parlayan mavi bir sarmal var.",
 			"Şapka geniş, ağır bir kubbe; katmanlı, pürüzlü gri etten oluşuyor; sarmalın canlı mavi şeritleri şapkanın ortasının çevresinde kıvrılıyor.",
 			"Sap zikzak şeklinde bükülmüş. Çok kalın bir tabandan bir yöne eğiliyor, geri dönüyor, sonra yukarı doğru şapkaya ulaşıyor.",
-			"Her birinin çevresinde yumuşak mavi bir parıltı olan küçük mavi mantarlar, ince ve kıvrımlı saplar üzerinde ana sapın üzerinde bitiyor.",
+			"Her birinin çevresinde yumuşak mavi bir parıltı olan küçük mavi mantarlar, ince ve kıvrımlı saplarla ana saptan çıkıyor.",
 			"Tabanın çevresinde yerde, parlak benekli, kalın, yuvarlak firuze renkli loblardan oluşan bir halka duruyor."
 		]
 	},
@@ -115,7 +115,7 @@
 	"Moor Node Herbs - Big 1": {
 		"text": [
 			"Dev çan çiçeklerinden oluşan sık bir küme; büyük çiçeklerin hepsi aşağı doğru sarkıyor.",
-			"Her çiçek koyu menekşe-mavi bir çan; üst kısmı daha soluk; sivri taç yaprakları altta dışa doğru dönük; saplanma yerinde küçük yeşil bir yaka var.",
+			"Her çiçek koyu menekşe-mavi bir çan; üst kısmı daha soluk; sivri taç yaprakları altta dışa doğru dönük; sapa bağlandığı yerde küçük yeşil bir yaka var.",
 			"Saplar çok kalın; altta koyu yeşil, üstte kıvrıldıkları yerde canlı yeşil; bazıları ikiye ayrılıp iki çiçek taşıyor.",
 			"Saplardan geniş, sivri yeşil yapraklar çıkıyor ve çiçeklerin altındaki boşluğu dolduruyor."
 		]
