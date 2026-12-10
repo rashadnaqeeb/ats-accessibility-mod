@@ -32,7 +32,6 @@
   "buildings.recipe.limit.own": "ขีดจำกัดแยกต่างหาก",
   "buildings.recipe.limited": "ขีดจำกัด {limit}",
   "buildings.recipe.limited_shared": "ขีดจำกัดส่วนกลาง {limit}",
-  "buildings.recipe.lacking": "มีไม่พอ: {goods}",
   "buildings.recipe.ingredient": "วัตถุดิบ: {goods}",
   "buildings.recipe.all": "แสดงในหน้าสูตร",
   "buildings.storage.requested": "บังคับส่งมอบ",

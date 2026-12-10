@@ -284,7 +284,7 @@ namespace ATSAccessibility.Screens.Economy {
 			string key = prefix + slot.workshop.Base.Id + ":" + state.model;
 			var head = ControlNodes.Toggle(view.toggleButton, () => state.active, () => slot.buildingNameText.text);
 			Describe(head, owner, recipe, slot.workshop.Base);
-			head.WithValue(() => RecipeSections.Missing(view.ingredientsSlots), live: false);
+			head.WithValue(() => RecipeSections.Cost(view.ingredientsSlots), live: false);
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.goodSlot.good, view.timeText);
 			if (GraphBuilderControls.Shown(view.limitPanel)) {
@@ -325,6 +325,13 @@ namespace ATSAccessibility.Screens.Economy {
 				// The game shows the build button only for a building the player has the blueprint of.
 				.WithValue(() => Loc.T(slot.buildButton.gameObject.activeSelf ? "economy.recipes.not_built" : "economy.recipes.no_blueprint"));
 			Describe(head, owner, recipe);
+			// What one run costs: each ingredient's first good.
+			head.WithValue(() => {
+				var parts = new List<string>();
+				foreach (var set in recipe.requiredGoods)
+					if (set.goods.Length > 0) parts.Add(GameData.Amount(set.goods[0].amount, set.goods[0].DisplayName));
+				return parts.Count == 0 ? null : string.Join(", ", parts);
+			}, live: false);
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.finalGood.good, view.timeText);
 			// Clicking one of these in the game only changes which alternative it pictures: the line

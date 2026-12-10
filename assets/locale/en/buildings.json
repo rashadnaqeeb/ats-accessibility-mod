@@ -49,8 +49,6 @@
 	"_buildings.recipe.limited": "The production limit of a recipe, on the recipe's own line. \"Shared\" is the limit all buildings share.",
 	"buildings.recipe.limited": "limit {limit}",
 	"buildings.recipe.limited_shared": "global limit {limit}",
-	"_buildings.recipe.lacking": "On a recipe's own line, when it cannot run: the goods there is not enough of.",
-	"buildings.recipe.lacking": "not enough {goods}",
 	"buildings.recipe.ingredient": "Ingredient: {goods}",
 	"buildings.recipe.ingredient.none": "@Common_None_NoDash None",
 	"buildings.recipe.all": "Show in recipes",

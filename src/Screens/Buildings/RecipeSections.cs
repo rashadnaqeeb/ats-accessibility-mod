@@ -81,7 +81,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				head.WithValue(() => !GraphBuilderControls.Shown(limit) || limit.Limit <= 0 ? null
 					: Loc.T(limit.IsLimitLocal ? "buildings.recipe.limited" : "buildings.recipe.limited_shared", new { limit = limit.Limit }), live: false);
 			var ingredients = (slot as WorkshopRecipeSlot)?.ingredientsSlots ?? (slot as BlightPostRecipeSlot)?.ingredientsSlots;
-			if (ingredients != null) head.WithValue(() => Missing(ingredients), live: false);
+			if (ingredients != null) head.WithValue(() => Cost(ingredients), live: false);
 			if (slot is MineRecipeSlot mine)
 				head.WithValue(() => BuildingNodes.Fact(Loc.T("buildings.recipe.charges"), mine.progressText.text), live: false);
 			b.BeginGroup(BuildingNodes.Id(slot.recipeState, "recipe"), head);
@@ -172,23 +172,26 @@ namespace ATSAccessibility.Screens.Buildings {
 			}
 		}
 
-		/// <summary>What keeps a recipe from running, for its own line: the goods of every ingredient
-		/// the game marks as short ("not enough Dye"), or that an ingredient has every good switched
-		/// off. Null when nothing is missing.</summary>
-		internal static string Missing(IEnumerable<IngredientSlot> slots) {
-			var goods = new List<string>();
-			bool off = false;
+		/// <summary>What one run costs, for the recipe's own line: each ingredient's good the workers
+		/// take first, with "not enough" after one the game marks as short ("2 Grain, not enough,
+		/// 1 Drizzle Water"). An ingredient with every good switched off says so.</summary>
+		internal static string Cost(IEnumerable<IngredientSlot> slots) {
+			var parts = new List<string>();
 			foreach (var slot in slots) {
-				if (!GraphBuilderControls.Shown(slot) || slot.state == null || !Lacking(slot.highlight)) continue;
-				int before = goods.Count;
-				foreach (var option in slot.state)
-					if (option.allowed) goods.Add(Spoken.GoodName(option.good));
-				off |= goods.Count == before;
+				if (!GraphBuilderControls.Shown(slot) || slot.state == null) continue;
+				string first = First(slot.state);
+				if (first == null) parts.Add(Loc.T("buildings.recipe.ingredient", new { goods = Loc.T("buildings.recipe.ingredient.none") }));
+				else parts.Add(Spoken.Join(first, Lacking(slot.highlight) ? Loc.T("buildings.cost.lacking") : null));
 			}
-			return Spoken.Join(new[] {
-				goods.Count == 0 ? null : Loc.T("buildings.recipe.lacking", new { goods = string.Join(", ", goods) }),
-				off ? Loc.T("buildings.recipe.ingredient", new { goods = Loc.T("buildings.recipe.ingredient.none") }) : null,
-			});
+			return parts.Count == 0 ? null : string.Join(", ", parts);
+		}
+
+		// The allowed good of highest priority, with its amount, as the slot pictures it. Null when none is allowed.
+		private static string First(IngredientState[] options) {
+			for (int priority = 3; priority >= 0; priority--)
+				foreach (var option in options)
+					if (option.allowed && option.priority == priority) return Spoken.Good(option.good);
+			return null;
 		}
 
 		/// <summary>"1 alternative": the goods of an ingredient that are switched off. Those allowed

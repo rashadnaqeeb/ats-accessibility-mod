@@ -32,7 +32,6 @@
   "buildings.recipe.limit.own": "個別の上限",
   "buildings.recipe.limited": "上限 {limit}",
   "buildings.recipe.limited_shared": "全体の上限 {limit}",
-  "buildings.recipe.lacking": "不足：{goods}",
   "buildings.recipe.ingredient": "素材：{goods}",
   "buildings.recipe.all": "レシピ画面で表示",
   "buildings.storage.requested": "直ちに配送",

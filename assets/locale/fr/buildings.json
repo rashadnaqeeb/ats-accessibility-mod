@@ -32,7 +32,6 @@
   "buildings.recipe.limit.own": "Limite locale",
   "buildings.recipe.limited": "limite {limit}",
   "buildings.recipe.limited_shared": "limite globale {limit}",
-  "buildings.recipe.lacking": "quantité insuffisante : {goods}",
   "buildings.recipe.ingredient": "Ingrédient : {goods}",
   "buildings.recipe.all": "Voir dans les recettes",
   "buildings.storage.requested": "livraison forcée",

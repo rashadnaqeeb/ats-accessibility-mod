@@ -34,7 +34,6 @@
   "buildings.recipe.limit.own": "Vlastní limit",
   "buildings.recipe.limited": "limit {limit}",
   "buildings.recipe.limited_shared": "globální limit {limit}",
-  "buildings.recipe.lacking": "nedostatek: {goods}",
   "buildings.recipe.ingredient": "Přísada: {goods}",
   "buildings.recipe.all": "Zobrazit v receptech",
   "buildings.storage.requested": "vynucená dodávka",

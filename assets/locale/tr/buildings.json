@@ -31,7 +31,6 @@
   "buildings.recipe.limit.own": "Kendi limiti",
   "buildings.recipe.limited": "limit {limit}",
   "buildings.recipe.limited_shared": "küresel limit {limit}",
-  "buildings.recipe.lacking": "yetersiz: {goods}",
   "buildings.recipe.ingredient": "Malzeme: {goods}",
   "buildings.recipe.ingredient.none": "Yok",
   "buildings.recipe.all": "Tariflerde göster",

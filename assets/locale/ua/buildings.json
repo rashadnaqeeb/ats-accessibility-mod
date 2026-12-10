@@ -34,7 +34,6 @@
   "buildings.recipe.limit.own": "Власне обмеження",
   "buildings.recipe.limited": "обмеження {limit}",
   "buildings.recipe.limited_shared": "загальне обмеження {limit}",
-  "buildings.recipe.lacking": "недостатньо: {goods}",
   "buildings.recipe.ingredient": "Інгредієнт: {goods}",
   "buildings.recipe.ingredient.none": "Немає",
   "buildings.recipe.all": "Показати в рецептурі",

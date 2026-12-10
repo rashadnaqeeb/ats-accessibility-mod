@@ -34,7 +34,6 @@
   "buildings.recipe.limit.own": "Własny limit",
   "buildings.recipe.limited": "limit {limit}",
   "buildings.recipe.limited_shared": "limit globalny {limit}",
-  "buildings.recipe.lacking": "za mało: {goods}",
   "buildings.recipe.ingredient": "Składnik: {goods}",
   "buildings.recipe.all": "Pokaż w przepisach",
   "buildings.storage.requested": "wymuszony transport",

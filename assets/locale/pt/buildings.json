@@ -32,7 +32,6 @@
   "buildings.recipe.limit.own": "Limite próprio",
   "buildings.recipe.limited": "limite {limit}",
   "buildings.recipe.limited_shared": "limite global {limit}",
-  "buildings.recipe.lacking": "insuficiente: {goods}",
   "buildings.recipe.ingredient": "Ingrediente: {goods}",
   "buildings.recipe.all": "Mostrar nas Receitas",
   "buildings.storage.requested": "entrega forçada",

@@ -32,7 +32,6 @@
   "buildings.recipe.limit.own": "单独限额",
   "buildings.recipe.limited": "限额 {limit}",
   "buildings.recipe.limited_shared": "全局限额 {limit}",
-  "buildings.recipe.lacking": "不足：{goods}",
   "buildings.recipe.ingredient": "原料：{goods}",
   "buildings.recipe.all": "在配方窗口中显示",
   "buildings.storage.requested": "强制交付",
