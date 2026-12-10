@@ -1,8 +1,10 @@
 using System.Collections.Generic;
+using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
 using Eremite.View.HUD;
 
 namespace ATSAccessibility.Screens.Choices {
@@ -34,12 +36,17 @@ namespace ATSAccessibility.Screens.Choices {
 			b.PopContext();
 
 			b.BeginStop("buttons");
+			// The game greys both while the warehouse lacks their price.
 			b.Button(popup.rerollButton).WithPrice(popup.rerollPrice)
-				.WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup));
+				.WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup))
+				.WithRefusal(() => GameMB.ReputationRewardsService.CanAffordReroll() ? null
+					: EconomyParts.NotEnough(Spoken.GoodName(GameMB.ReputationRewardsService.GetRerollPrice())));
 			// The extra option: its own header names it, and its page is the slot's explanation.
 			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
 				.WithControlDetails(popup.extendSlot)
-				.WithResult(popup.extendSlot.button, () => Names(popup));
+				.WithResult(popup.extendSlot.button, () => Names(popup))
+				.WithRefusal(() => GameMB.ReputationRewardsService.CanAffordExtend() ? null
+					: EconomyParts.NotEnough(Spoken.GoodName(popup.extendSlot.good.good)));
 			b.Poll(popup.pollPanel);
 		}
 

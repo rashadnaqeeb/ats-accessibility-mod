@@ -124,7 +124,7 @@ Adjusting a node, chained after any of the above:
 - `.Pressing(control)` or `.Pressing(control, ClickModifier.More)`: make Enter click this control, for a node that was not built over it.
 - `.WithPrice(goodSlot)`: the price a good slot shows, after the name ("Reroll, 10 Amber").
 - `.WithResult(() => text)`: what to say after a press the control took (see "Saying what a press did").
-- `.WithRefusal(() => reason)`: when the press is refused, say the game's own reason (what it shows the player: "Not enough Amber") instead of "Unavailable". Put it last in the line.
+- `.WithRefusal(() => reason)`: when the press is refused, say the game's own reason (what it shows the player: "Not enough Amber") instead of "Unavailable". Return null when that reason does not hold, so other refusals fall through. Put it last in the line.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 - A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
@@ -193,7 +193,7 @@ Reader(b, popup)                       // in a PopupScreen; or new ViewReader(b)
 
 All in `ATSAccessibility.UI.Controls`. The one-line methods already use them; you need them only for a node you build yourself.
 
-- `Press.Left(control)`, `Press.Right(control)`: a real pointer click through Unity's event system. Returns false when the control could not be used; then call `ControlNodes.Refuse()`, which says "Unavailable".
+- `Press.Left(control)`, `Press.Right(control)`: a real pointer click through Unity's event system. Returns false when the control could not be used; then call `ControlNodes.Refuse()`, which says "Unavailable", or "Locked for now" while a tutorial runs. A key that presses a control outside any node gives its reason with `ControlNodes.Refuse(() => reason)`.
 - `Press.CanPress(control)`: shown, enabled, not blocked from above (the tutorial's locks), and its own gate open.
 - `Press.Usable(control)`: what a node's `enabled` should be: `CanPress`, or the control is not shown at all. A control the game hides is going away with the next render and must not be read as "disabled" meanwhile. Combine your own conditions with it (`model.CanConstruct() && Press.Usable(slot.button)`).
 - `Press.Hold(chargedButton)`: for hold-to-confirm buttons.
@@ -318,7 +318,7 @@ Check every time:
 
 - A popup the game opens by itself is announced without cutting off speech.
 - Escape closes it, and focus returns where it was.
-- A disabled control says "disabled", and refuses with "Unavailable". Left and Right on a value that is at its end stay silent.
+- A disabled control says "disabled", and refuses with the game's reason when it has one, else "Unavailable" ("Locked for now" during a tutorial). Left and Right on a value that is at its end stay silent.
 - Nothing is read twice.
 
 ## Changing the shared code

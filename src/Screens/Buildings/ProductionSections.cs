@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -85,6 +86,8 @@ namespace ATSAccessibility.Screens.Buildings {
 					if (!Press.Left(rainpunk.unlockButton)) { ControlNodes.Refuse(); return; }
 					if (!rainpunk.lockedContent.activeSelf) Navigation.FocusStop(BuildingSections.StopKey(BuildingSections.Rainpunk));
 				};
+				// The game greys the button while the village cannot pay the price it shows.
+				unlock.WithRefusal(() => EconomyParts.NotEnough(rainpunk.workshop.GetRainpunkUnlockPrice()));
 				foreach (var type in rainpunk.waterSlots) {
 					if (!GraphBuilderControls.Shown(type) || type.water == null) continue;
 					var shown = type;
@@ -162,7 +165,9 @@ namespace ATSAccessibility.Screens.Buildings {
 			b.Button(rods.button)
 				.WithResult(rods.button, () => BuildingNodes.Fact(Loc.T("buildings.rods.charge"), rods.counter.text))
 				.WithValue(() => Spoken.Good(rods.rodSlot.good))
-				.WithThing(() => rods.rodSlot.good);
+				.WithThing(() => rods.rodSlot.good)
+				// The game greys the button while the warehouse lacks the rod's price.
+				.WithRefusal(() => EconomyParts.NotEnough(rods.rodSlot.good));
 			var gain = rods.positiveSlot;
 			if (GraphBuilderControls.Shown(gain) && gain.model != null)
 				b.Line(gain, "perk", () => gain.model.DisplayName)

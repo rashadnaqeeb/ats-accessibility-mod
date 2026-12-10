@@ -1,9 +1,11 @@
 using System.Collections.Generic;
+using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
 using ATSAccessibility.UI.Tooltips.Renderers;
+using Eremite;
 using Eremite.Model;
 using Eremite.View.HUD;
 using Eremite.View.Popups.CornerstonesLimitPick;
@@ -40,7 +42,10 @@ namespace ATSAccessibility.Screens.Choices {
 			b.Button(popup.rerollButton).WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup));
 			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
 				.WithControlDetails(popup.extendSlot)
-				.WithResult(popup.extendSlot.button, () => Names(popup));
+				.WithResult(popup.extendSlot.button, () => Names(popup))
+				// The game greys it while the warehouse lacks its price.
+				.WithRefusal(() => GameMB.CornerstonesService.CanAffordExtend() ? null
+					: EconomyParts.NotEnough(Spoken.GoodName(popup.extendSlot.good.good)));
 			b.Button(popup.skipButton).WithPrice(popup.declineGoodSlot)
 				.WithResult(popup.skipButton, () => popup.IsShown() ? Loc.T("choices.next_pick", new { options = Names(popup) }) : null)
 				.ThenFocus(() => popup.IsShown() ? First(popup) : null);

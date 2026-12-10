@@ -54,10 +54,23 @@ namespace ATSAccessibility.UI.Controls {
 			}
 			if (string.IsNullOrWhiteSpace(why)) {
 				if (_stepping) return;
-				why = Loc.T("common.press.unavailable");
+				// While a tutorial runs, a control with no reason of its own is one the tutorial
+				// holds back: the game's words for that, "Locked for now".
+				why = Loc.T(InTutorial() ? "common.press.tutorial_locked" : "common.press.unavailable");
 			}
 			Tts.Speak(why, interrupt: true);
 		}
+
+		// The game's own test for a tutorial in progress, when its services are up.
+		private static bool InTutorial() {
+			var meta = Eremite.Controller.MetaController.Instance;
+			var tutorial = meta != null && meta.MetaServices != null ? meta.MetaServices.TutorialService : null;
+			return tutorial != null && tutorial.IsActive();
+		}
+
+		/// <summary>Refuse a press that is not made on a node (a key straight from the map), giving
+		/// the reason a node's <see cref="WithRefusal"/> would.</summary>
+		public static void Refuse(Func<string> reason) => Reasoned(reason, Refuse);
 
 		private static bool _stepping;
 
@@ -79,8 +92,8 @@ namespace ATSAccessibility.UI.Controls {
 		/// <summary>When a press on this node is refused, say the game's own reason instead of
 		/// "Unavailable": what the game shows the player for it (a price in red, the tooltip on the
 		/// greyed button: "Not enough Amber"). <paramref name="reason"/> is asked at the moment of
-		/// the refusal; when it has nothing to say (a tutorial lock) the node says "Unavailable" as
-		/// everywhere. Put it last in the line: it covers the node's Enter, Backspace and Left and
+		/// the refusal; when it has nothing to say the node says "Unavailable" as everywhere, or
+		/// "Locked for now" while a tutorial runs. Put it last in the line: it covers the node's Enter, Backspace and Left and
 		/// Right as they are at that point.</summary>
 		public static NodeVtable WithRefusal(this NodeVtable node, Func<string> reason) {
 			var activate = node.OnActivate;

@@ -51,7 +51,9 @@ namespace ATSAccessibility.Screens.Meta {
 			node.With(GraphNodes.SelectedPart(() => slot.profile == MB.ProfilesService.Current));
 			if (slot is IronmanProfileSlot trial)
 				node.WithValue(() => Spoken.Join(trial.status.text, Loc.T("meta.profiles.losses", new { count = trial.losses.text })))
-					.WithControlDetails(trial.lossesTrigger);
+					.WithControlDetails(trial.lossesTrigger)
+					// A trial that is over cannot be picked: its status says how it ended.
+					.WithRefusal(() => trial.IsPickable() ? null : trial.status.text);
 			node.WithValue(() => slot.dateText.text);
 
 			b.BeginGroup(id, node);

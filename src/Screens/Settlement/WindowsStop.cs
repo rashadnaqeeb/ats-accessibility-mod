@@ -142,7 +142,8 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static void Window(GraphBuilder b, SimpleLayoutsElement element) {
 			if (element.TryGetComponent(out OrdersPopupButton orders))
-				b.Button(orders.button, () => Loc.T("settlement.windows.orders")).With(Shortcut("orders"));
+				b.Button(orders.button, () => Loc.T("settlement.windows.orders")).With(Shortcut("orders"))
+					.WithRefusal(() => Refusal(orders));
 			else if (element.TryGetComponent(out RecipesPopupButton recipes))
 				b.Button(recipes.button, () => Loc.T("settlement.windows.recipes")).With(Shortcut("recipes"));
 			else if (element.TryGetComponent(out TradeRoutesPopupButton routes))
@@ -150,11 +151,11 @@ namespace ATSAccessibility.Screens.Settlement {
 					// The two counters on the button: routes to collect and routes that can start.
 					.With(Counter(routes.toCollectCounter, "settlement.windows.routes.collect"))
 					.With(Counter(routes.toStartCounter, "settlement.windows.routes.start"))
-					.WithRefusal(routes.GetTooltipDesc);
+					.WithRefusal(() => Refusal(routes));
 			else if (element.TryGetComponent(out ConsumptionPopupButton consumption))
 				b.Button(consumption.button, () => Loc.T("settlement.windows.consumption"))
 					.With(Shortcut("consumption"))
-					.WithRefusal(() => consumption.IsUnlocked() ? null : consumption.GetTooltipDesc());
+					.WithRefusal(() => Refusal(consumption));
 			else if (element.TryGetComponent(out PaymentsPopupButton payments))
 				b.Button(payments.button, () => Loc.T("settlement.windows.payments")).With(Shortcut("payments"))
 					.WithValue(() => GameMB.StateService.Effects.payments.Count.ToString(), live: false);
@@ -172,6 +173,18 @@ namespace ATSAccessibility.Screens.Settlement {
 				if (!string.IsNullOrWhiteSpace(name)) b.Button(button, () => Details.NameOfControl(button));
 			}
 		}
+
+		// Why the game holds a window's button greyed, in its tooltip's words; null while it does
+		// not (another refusal, a tutorial lock, then says its own). The map's keys for the same
+		// windows say the same (HudShortcuts).
+		internal static string Refusal(OrdersPopupButton orders)
+			=> GameMB.OrdersService.AreOrdersLocked() ? orders.GetTooltipDesc() : null;
+
+		internal static string Refusal(TradeRoutesPopupButton routes)
+			=> routes.ShouldBeInteractable() ? null : routes.GetTooltipDesc();
+
+		internal static string Refusal(ConsumptionPopupButton consumption)
+			=> consumption.IsUnlocked() ? null : consumption.GetTooltipDesc();
 
 		// loc-used: settlement.windows.routes.collect, settlement.windows.routes.start
 		private static NodeAnnouncement Counter(TMP_Text counter, string textKey)

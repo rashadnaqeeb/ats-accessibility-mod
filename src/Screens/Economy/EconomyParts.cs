@@ -15,15 +15,21 @@ namespace ATSAccessibility.Screens.Economy {
 		/// windows. It is a picture; the game's tooltip for it (Space) says what moving costs.</summary>
 		public static void Move(this GraphBuilder b, BuildingMoveButton move) {
 			if (move == null || !GraphBuilderControls.Shown(move)) return;
-			var node = b.Button(move.button, () => Loc.T("economy.building.move"));
-			// The game answers a move the village cannot pay for with its failed sound only; the
-			// button's own tooltip has the words.
+			b.Button(move.button, () => Loc.T("economy.building.move")).WithMoveRefusal(move);
+		}
+
+		/// <summary>Make a node over a building's move button say why a move is refused. The game
+		/// answers a move the village cannot pay for with its failed sound only; the button's own
+		/// tooltip has the words ("Can't afford to move").</summary>
+		public static NodeVtable WithMoveRefusal(this NodeVtable node, BuildingMoveButton move) {
 			var press = node.OnActivate;
+			if (press == null) return node;
 			node.OnActivate = () => {
 				bool refused = move.CantAffordToMove();
 				press();
-				if (refused) Tts.Speak(move.GetMovingButtonDescSufix(), interrupt: true);
+				if (refused) ControlNodes.Refuse(move.GetMovingButtonDescSufix);
 			};
+			return node;
 		}
 
 		/// <summary>Why a price is refused: "Not enough Amber". Null when the storage has it.</summary>

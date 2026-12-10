@@ -77,7 +77,9 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithDetails(details)
 					.WithResult(toPick.pickButton, () => GraphBuilderControls.Shown(slot.active)
 						? Loc.T("common.pick.picked", new { name = slot.active.nameText.text })
-						: null));
+						: null)
+					// Held back while another order's pick is open: the header the game writes then.
+					.WithRefusal(() => toPick.IsLocked() ? toPick.header.text : null));
 			} else if (GraphBuilderControls.Shown(slot.locked)) {
 				// "Locked", then for a slot on a timer the slot's own "unlocks in" and time. Not live: it ticks.
 				b.AddItem(id, GraphNodes.Text(() => Details.NameOf(slot.state))

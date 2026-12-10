@@ -137,6 +137,8 @@ namespace ATSAccessibility.Screens.Guidance {
 				Navigation.FocusStop("article");
 			}, () => slot.IsUnlocked(), pressWhenDisabled: true);
 			node.ExcludeFromSearch = !unlocked;
+			// Enter on a locked entry: what the game writes in its place ("Unlocked at level 3").
+			node.WithRefusal(() => slot.IsUnlocked() ? null : slot.GetLockedText());
 			// A locked entry has no article; the game explains some locks in a tooltip on the slot.
 			if (!unlocked) return node.WithText(() => slot.textMesh.text, () => slot.tooltiTrigger.enabled ? slot.GetTooltipDesc() : null);
 			node.OnDetails = () => Details.OpenPage(Article(slot));

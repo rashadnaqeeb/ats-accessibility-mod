@@ -1,5 +1,6 @@
 using System;
 using ATSAccessibility.Screens.Buildings;
+using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -234,6 +235,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					if (!Press.Left(services.button)) { ControlNodes.Refuse(); return; }
 					if (!services.lockedContent.activeSelf) Navigation.FocusStop(BuildingSections.StopKey(Services));
 				};
+				// The game greys the button while the warehouse lacks the price it shows.
+				unlock.WithRefusal(() => EconomyParts.NotEnough(services.hearth.model.extraRecipesUnlockPrice.ToGood()));
 				return;
 			}
 			foreach (var each in services.recipesSlots) {

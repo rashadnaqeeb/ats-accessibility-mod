@@ -166,6 +166,7 @@
 	"common.mainmenu.news": "@MenuUI_News_Header News",
 	"common.mainmenu.version": "Version {version}",
 	"common.press.unavailable": "Unavailable",
+	"common.press.tutorial_locked": "@Tutorial_LockedContent Locked for now",
 	"common.press.hold": "Keep holding",
 	"common.edit.begin": "Editing {label}, {value}",
 	"common.edit.begin_lines": "Editing {label}, {value}. {escape} to finish",

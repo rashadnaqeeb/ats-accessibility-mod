@@ -15,7 +15,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// Shift+S the status stop, Shift+V the species (resolve, free workers),
 	/// Shift+G the goods in storage.
 	/// Shift+O, Shift+R, Shift+T, Shift+C, Shift+Y and Shift+P press the HUD's own Orders, Recipes,
-	/// Trends, Consumption, Trade routes and Payments buttons.
+	/// Trends, Consumption, Trade routes and Payments buttons. A greyed one says why.
 	/// </summary>
 	internal static class HudShortcuts {
 		public static void RegisterInput() {
@@ -28,7 +28,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("orders", "settlement.bind.go.orders", Key.O, () => {
 				var window = HudViews.Control<OrdersPopupButton>();
-				Open(window != null ? window.button : null);
+				Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
 			});
 			Register("recipes", "settlement.bind.go.recipes", Key.R, () => {
 				var window = HudViews.Control<RecipesPopupButton>();
@@ -36,7 +36,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("consumption", "settlement.bind.go.consumption", Key.C, () => {
 				var window = HudViews.Control<ConsumptionPopupButton>();
-				Open(window != null ? window.button : null);
+				Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
 			});
 			Register("trends", "settlement.bind.go.trends", Key.T, () => {
 				var window = HudViews.Control<TrendsPopupButton>();
@@ -44,7 +44,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			});
 			Register("routes", "settlement.bind.go.routes", Key.Y, () => {
 				var window = HudViews.Control<TradeRoutesPopupButton>();
-				Open(window != null ? window.button : null);
+				Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
 			});
 			Register("payments", "settlement.bind.go.payments", Key.P, () => {
 				var window = HudViews.Control<PaymentsPopupButton>();
@@ -67,11 +67,15 @@ namespace ATSAccessibility.Screens.Settlement {
 			else Navigation.FocusStop(SpeciesStop.Key);
 		}
 
-		// The player's Shift is part of the key, not of the click.
-		private static void Open(Component button) {
+		// The player's Shift is part of the key, not of the click. A button the game shows greyed
+		// says why, as it does in the HUD's row (WindowsStop).
+		private static void Open(Component button, Func<string> reason = null) {
 			bool pressed = false;
-			if (GraphBuilderControls.Shown(button)) HeldModifiers.WithoutMore(() => pressed = Press.Left(button));
-			if (!pressed) ControlNodes.Refuse();
+			bool shown = GraphBuilderControls.Shown(button);
+			if (shown) HeldModifiers.WithoutMore(() => pressed = Press.Left(button));
+			if (pressed) return;
+			if (shown && reason != null) ControlNodes.Refuse(reason);
+			else ControlNodes.Refuse();
 		}
 	}
 }

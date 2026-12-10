@@ -63,7 +63,9 @@ namespace ATSAccessibility.Screens.Economy {
 					GraphNodes.Button(() => Loc.T("economy.trader.perks"), () => ScreenManager.Current?.PushChild(new TradePerksScreen(panel))));
 			b.Line("economy:trade:balance", () => Balance(panel));
 			b.Add(panel.confirmButton, () => Confirm(panel));
-			b.Button(panel.assaultButton, () => ControlLabels.Of(panel.assaultButton) ?? Loc.T("economy.trader.assault"));
+			// A trader that cannot be attacked: the game's tooltip on the greyed button says why.
+			b.Button(panel.assaultButton, () => ControlLabels.Of(panel.assaultButton) ?? Loc.T("economy.trader.assault"))
+				.WithRefusal(() => panel.CanAssaultTrader() ? null : panel.GetAssaultTooltipDesc());
 			b.Move(panel.moveButton);
 		}
 

@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
@@ -84,7 +85,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					.WithResult(() => SleepState(BuildingPanel.currentBuilding));
 			var move = panel.moveButton;
 			if (move != null)
-				b.Button(move.button).WithControlDetails(move.trigger);
+				b.Button(move.button).WithControlDetails(move.trigger).WithMoveRefusal(move);
 			// The panel turns to another building: its first line answers the key.
 			b.Button(panel.prevButton, () => Loc.T("buildings.status.previous")).WithResult(Hush);
 			b.Button(panel.nextButton, () => Loc.T("buildings.status.next")).WithResult(Hush);

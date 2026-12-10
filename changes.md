@@ -31,6 +31,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 - Typed text, such as the scanner's search, edits like a text box.
 - The mod works with the game's free demo.
 - Fewer stutters: the mod makes far less memory garbage, most of all while you are in the settlement's Tab stops.
+- A button you cannot press says why, such as "Not enough Amber". During the tutorial, a locked control says "Locked for now".
 - Fixed: the mod could get stuck after leveling up at the end of a settlement.
 
 ## v1.8.0
